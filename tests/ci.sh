@@ -8,6 +8,7 @@ ART=${1:-voll}
 python3 src/bauen.py alles
 python3 src/ki_material.py
 node tests/ki_kern_test.mjs
+node tests/olat_test.mjs
 node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
 if [ "$ART" = "voll" ]; then
   T=$(mktemp -d); B=$(mktemp -d)
