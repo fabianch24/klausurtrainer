@@ -1,0 +1,519 @@
+{
+ "meta": {
+  "nr": 5,
+  "titel": "Differenzielles Lernpotenzial",
+  "datum": "",
+  "datei": "Eingang/BW-A Sb1/05 Differenzielles Lernpotenzial WiSe 26_27.pdf",
+  "folien": 56,
+  "erstellt": "2026-11-16",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Kognitive Voraussetzungen\nSchülerinnen und Schüler unterscheiden sich in kognitiven Merkmalen wie **Arbeitsgedächtniskapazität**, **Verarbeitungsgeschwindigkeit**, **Vorwissen**, **metakognitivem Wissen** und **Intelligenz** (F9). Intelligenz wird definiert als zusammengesetzte oder globale Fähigkeit des Individuums, zweckvoll zu handeln, vernünftig zu denken und sich mit seiner Umgebung wirkungsvoll auseinanderzusetzen (Wechsler, 1964; F10). Der Binet-Simon-Test wurde 1905 entwickelt, um förderbedürftige Kinder im schulischen Kontext zu identifizieren (F11). Während Intelligenz stark mit Schulleistungen zusammenhängt, wird dieser Zusammenhang im Verlauf der Schullaufbahn geringer, da **bereichsspezifisches Vorwissen** an Bedeutung gewinnt und Unterschiede in der Intelligenz kompensieren kann (Schneider, Körkel & Weinert, 1989; F11–16).\n\n:::vergleich Vorwissen vs. Intelligenz (F11–16)\n# Bereichsspezifisches Vorwissen\n- Gewinnt im Verlauf der Schullaufbahn an Bedeutung\n- Kann Unterschiede in Intelligenz kompensieren\n# Generelle Intelligenz\n- Starker Zusammenhang mit Schulleistung zu Beginn\n- Zusammenhang wird im Verlauf der Schullaufbahn geringer\n:::\n\n### Sprachliche Voraussetzungen\nSprache dient im Unterricht gleichzeitig als **individuelle Lernvoraussetzung**, als **Lernziel** (Erwerb von Fachsprache, kommunikativer Fähigkeit und Redemitteln) sowie als **Lernmedium** (F21). Die **Bildungssprache** („Sprache der Schule“) zeichnet sich durch Fachwortschatz, fächerübergreifenden Wortschatz mit Komposita, komplexe Verben und spezifische grammatikalische Strukturen aus (F22). Sie stellt eine besondere Hürde für Kinder mit niedriger Sprachkompetenz, mehrsprachige Kinder und Kinder aus bildungsfernen Familien dar (F22).\n\n### Motivationale Voraussetzungen\nMotivation wird verstanden als Verhaltensbereitschaft, welche die Zielrichtung, Ausdauer und Intensität von Verhalten beeinflusst (Schiefele, 2009; F26). Man unterscheidet zwischen **aktueller Motivation** (z. B. Anstrengungsbereitschaft, Neugier, intrinsisch/extrinsisch) und **überdauernder Motivation** bzw. motivationalen Orientierungen (z. B. individuelles Interesse, Fähigkeitsselbstkonzept, Zielorientierungen) (F28, F34).\n\n:::baum Motivationale Konstrukte (F28, F34–37)\nMotivation\n  Aktuelle Motivation :: Wie motiviert bin ich gerade? (Neugier, Anstrengungsbereitschaft)\n  Überdauernde Motivation :: Motivationale Orientierungen (relativ stabil)\n    Individuelles Interesse :: Dauerhafte Wertschätzung eines Gegenstandsfeldes\n    Fähigkeitsselbstkonzept :: Kognitive Repräsentationen der eigenen Fähigkeiten\n    Zielorientierungen :: Lernziel- vs. Leistungszielorientierung\n:::\n\n### Formen der Differenzierung\nUm der Heterogenität in heterogenen Lerngruppen zu begegnen, unterscheidet man **äußere Differenzierung** (administrative Vorgaben/strukturelle Bedingungen wie Schulformen, Fördermaßnahmen oder Neigungsdifferenzierung) von **innerer Differenzierung** innerhalb der Klasse (F46–47).\n\n:::matrix\nDifferenzierungsform | Merkmale & Beispiele (F47)\nQuantitative Differenzierung | Aufgabenumfang („mache so viele Umkehraufgaben wie dir einfallen“)\nQualitative Differenzierung | Schwierigkeits- und Komplexitätsgrad\nMethodische Differenzierung | Methodeneinsatz und Grad an Lehrerhilfe\nMediale Differenzierung | Abstraktionsgrad der Unterrichtsmittel/Repräsentationen\nZeitliche Differenzierung | Staffelung der Lern-/Bearbeitungszeit\n:::\n\n### Adaptivität von Unterricht\nDie **Aptitude-Treatment-Interaction (ATI)**-Forschung zeigt, dass Unterricht nicht für alle Lernenden gleichermaßen wirksam ist (F48). Schülerinnen und Schüler mit geringeren kognitiven Voraussetzungen profitieren von einem höheren Grad an Strukturierung (F48). **Adaptiver Unterricht** passt Unterrichtsangebote auf der **Makroebene** (Planung, Gruppierung, Methoden) und der **Mikroebene** (laufende Interaktionsanpassung, Scaffolding, Impulse) an die Lernenden an (F50).\n\n:::kette Adaptivität im Unterricht (F49–50)\nGeringe Schülerfähigkeit :: Benötigt hohe Strukturierung\n-> Unterrichtsangebot\nDirekte Instruktion & kognitives Strategietraining :: Gezielte Unterstützung\n-> Entwicklung zur Selbstregulation\nOffenes Lernangebot & entdeckendes Lernen :: Höhere Eigenständigkeit bei hoher Fähigkeit\n:::",
+ "karten": [
+  {
+   "id": "sb1-v5-k01",
+   "vl": 5,
+   "vorne": "Wie definierte Wechsler (1964) die Intelligenz?",
+   "hinten": "Als zusammengesetzte oder globale Fähigkeit des Individuums, zweckvoll zu handeln, vernünftig zu denken und sich mit seiner Umgebung wirkungsvoll auseinanderzusetzen.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v5-k02",
+   "vl": 5,
+   "vorne": "Wann und durch wen wurde der erste moderne Intelligenztest entwickelt?",
+   "hinten": "1905 von Alfred Binet und Théodore Simon im Auftrag des französischen Unterrichtsministeriums.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-k03",
+   "vl": 5,
+   "vorne": "Binet-Simon-Test (1905)",
+   "hinten": "Erster moderner Intelligenztest zur Identifikation förderbedürftiger Kinder im schulischen Kontext.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-k04",
+   "vl": 5,
+   "vorne": "Kognitives Merkmal mit kompensatorischer Wirkung für Intelligenz",
+   "hinten": "Bereichsspezifisches Vorwissen.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-k05",
+   "vl": 5,
+   "vorne": "Drei Rollen der Sprache im Unterricht",
+   "hinten": "Individuelle Lernvoraussetzung, Lernziel und Lernmedium.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v5-k06",
+   "vl": 5,
+   "vorne": "Merkmale der Bildungssprache",
+   "hinten": "Fachwortschatz, fächerübergreifender Wortschatz mit Komposita, komplexe Verben, spezifische grammatikalische Strukturen.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v5-k07",
+   "vl": 5,
+   "vorne": "Definition Motivation (Schiefele, 2009)",
+   "hinten": "Verhaltensbereitschaft, die die Zielrichtung, die Ausdauer und die Intensität des Verhaltens beeinflusst.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v5-k08",
+   "vl": 5,
+   "vorne": "Intrinsische Motivation",
+   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, weil die Handlung selbst als interessant, spannend oder herausfordernd erscheint.",
+   "folie": 29
+  },
+  {
+   "id": "sb1-v5-k09",
+   "vl": 5,
+   "vorne": "Extrinsische Motivation",
+   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, um positive Folgen herbeizuführen oder negative Folgen zu vermeiden.",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v5-k10",
+   "vl": 5,
+   "vorne": "Individuelles Interesse",
+   "hinten": "Relativ dauerhaftes, dispositionales Merkmal einer Person; drückt sich in Wertschätzung eines Gegenstandsbereichs aus.",
+   "folie": 35
+  },
+  {
+   "id": "sb1-v5-k11",
+   "vl": 5,
+   "vorne": "Situationales Interesse",
+   "hinten": "Durch äußere Umstände hervorgerufener Zustand des Interessiertseins mit erhöhter Aufmerksamkeit, Neugier und Faszination.",
+   "folie": 35
+  },
+  {
+   "id": "sb1-v5-k12",
+   "vl": 5,
+   "vorne": "Fähigkeitsselbstkonzept",
+   "hinten": "Kognitive Repräsentationen über die eigenen Fähigkeiten.",
+   "folie": 37,
+   "paar": [
+    "Fähigkeitsselbstkonzept",
+    "Kognitive Repräsentationen über die eigenen Fähigkeiten."
+   ]
+  },
+  {
+   "id": "sb1-v5-k13",
+   "vl": 5,
+   "vorne": "Bezugsnormen in Selbstkonzept-Skalen",
+   "hinten": "Individuelle, kriteriale und soziale Bezugsnorm.",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v5-k14",
+   "vl": 5,
+   "vorne": "Äußere Differenzierung",
+   "hinten": "Differenzierung durch administrative Vorgaben oder strukturelle Bedingungen (z. B. Schulformen, Fördermaßnahmen).",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v5-k15",
+   "vl": 5,
+   "vorne": "Erfolgsfaktoren von Fördermaßnahmen (Klieme & Warwas, 2011)",
+   "hinten": "Strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v5-k16",
+   "vl": 5,
+   "vorne": "Quantitative Differenzierung",
+   "hinten": "Differenzierung nach Aufgabenumfang (z. B. „mache so viele Aufgaben wie dir einfallen“).",
+   "folie": 47,
+   "paar": [
+    "Quantitative Differenzierung",
+    "Differenzierung nach Aufgabenumfang (z. B. „mache so viele Aufgaben wie dir einfallen“)."
+   ]
+  },
+  {
+   "id": "sb1-v5-k17",
+   "vl": 5,
+   "vorne": "Qualitative Differenzierung",
+   "hinten": "Differenzierung nach Schwierigkeit oder Komplexitätsgrad.",
+   "folie": 47,
+   "paar": [
+    "Qualitative Differenzierung",
+    "Differenzierung nach Schwierigkeit oder Komplexitätsgrad."
+   ]
+  },
+  {
+   "id": "sb1-v5-k18",
+   "vl": 5,
+   "vorne": "ATI-Forschung (Cronbach & Snow, 1977)",
+   "hinten": "Aptitude-Treatment-Interaction: Untersuchung der Wechselwirkung zwischen individuellen Voraussetzungen (Aptitudes) und Lernumgebungen (Treatments).",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-k19",
+   "vl": 5,
+   "vorne": "Befund von Tetzlaff et al. (2025) zu kognitiven Voraussetzungen",
+   "hinten": "Schüler:innen mit geringeren kognitiven Voraussetzungen profitieren von einem höheren Grad an Strukturierung.",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-k20",
+   "vl": 5,
+   "vorne": "Makroebene der Adaptivität",
+   "hinten": "Maßnahmen auf Klassenebene, wie Gruppierungen nach Leistungsniveau, Anpassung des Curriculums und Unterrichtsplanung.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v5-k21",
+   "vl": 5,
+   "vorne": "Mikroebene der Adaptivität",
+   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und zusätzliche Impulse.",
+   "folie": 50
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb1-v5-f01",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Lehrkraft Fabian plant eine Unterrichtseinheit im Sachunterricht. Schüler Jan verfügt über sehr geringes allgemeines Vorwissen und niedrige kognitive Grundfähigkeiten. Wie sollte Fabian laut den Befunden zur Aptitude-Treatment-Interaction (ATI) die Lernumgebung für Jan gestalten?",
+   "antworten": [
+    "Er stellt eine stark strukturierte Lernumgebung mit direkter Instruktion bereit.",
+    "Er bietet ein vollständig offenes Lernangebot ohne Vorgaben an.",
+    "Er setzt ausschließlich auf entdeckendes Lernen in Partnerarbeit.",
+    "Er verzichtet auf strukturierende Impulse, um das Selbstkonzept zu stärken.",
+    "Er teilt Jan ausschließlich Aufgaben mit vermindertem Umfang bei hoher Komplexität zu."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach der ATI-Forschung (Tetzlaff et al., 2025; Corno, 2008) profitieren Schüler:innen mit geringeren kognitiven Voraussetzungen von einem höheren Grad an Strukturierung und direkter Instruktion. Offene Lernangebote erfordern eine höhere individuelle Fähigkeit zur Selbstregulation.",
+   "folie": "48–49"
+  },
+  {
+   "id": "sb1-v5-f02",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "In einer Mathematikstunde fordert die Lehrkraft die Klasse auf: „Rechnet so viele Umkehraufgaben wie möglich in euer Heft.“ Welche Differenzierungsform wendet die Lehrkraft hier an?",
+   "antworten": [
+    "Quantitative Differenzierung",
+    "Qualitative Differenzierung",
+    "Mediale Differenzierung",
+    "Methodische Differenzierung",
+    "Äußere Differenzierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Aufforderung unterscheidet den Bearbeitungsumfang („so viele wie dir einfallen“) und ist somit laut Folie 47 ein Beispiel für quantitative Differenzierung.",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v5-f03",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Fabian beobachtet im Deutschunterricht, dass Schüler Lisa einen Fachtext besonders gründlich liest und tiefgreifende Verarbeitungsstrategien nutzt, weil sie das Fach liest und liebt. Welche Wirkungskette nach Schiefele & Schaffner (2020) zeigt sich hier?",
+   "antworten": [
+    "Hohes individuelles Interesse führt zu tieferen Verarbeitungsstrategien beim Lernen.",
+    "Situationales Interesse bewirkt eine spontane Reduktion der Leseanstrengung.",
+    "Extrinsische Motivation ersetzt den Bedarf an sprachlichem Vorwissen komplett.",
+    "Fähigkeitsselbstkonzept führt ausschließlich zu besserer Vorwissensaktivierung.",
+    "Kriteriale Bezugsnormierung steigert das situationale Interesse am Text."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Schülerinnen und Schüler mit hohem individuellem Interesse lernen nachhaltiger aus Texten und wählen tiefere Verarbeitungsstrategien (= Nutzung im Angebots-Nutzungs-Modell) (Folie 36).",
+   "folie": 36
+  },
+  {
+   "id": "sb1-v5-f04",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Während einer Gruppenarbeitsphase bemerkt die Lehrkraft, dass eine Gruppe bei der Aufgabenstellung verunsichert ist. Sie greift spontan ein, gibt einen klärenden Impuls und passt das Scaffolding an. Auf welcher Ebene findet diese Adaptivität statt?",
+   "antworten": [
+    "Mikroebene",
+    "Makroebene",
+    "Äußere Differenzierungsebene",
+    "Administrative Ebene",
+    "Systemische Ebene"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laufende Anpassungen innerhalb des Unterrichts durch Interaktionssteuerung, Scaffolding und zusätzliche Impulse gehören zur Mikroebene der Adaptivität (Folie 50).",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v5-f05",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welcher Intelligenztest wurde 1905 im Auftrag des französischen Unterrichtsministeriums entwickelt?",
+   "antworten": [
+    "Binet-Simon-Test",
+    "Wechsler-Intelligenztest",
+    "ATI-Leistungstest",
+    "C-Test zur Sprachkompetenz",
+    "Klieme-Warwas-Test"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Binet-Simon-Test wurde 1905 von Alfred Binet und Théodore Simon entwickelt, um förderbedürftige Kinder im schulischen Kontext zu identifizieren (Folie 11).",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-f06",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie verändert sich der Zusammenhang zwischen Intelligenz und Schulleistung im Verlauf der Schullaufbahn?",
+   "antworten": [
+    "Der Zusammenhang wird immer geringer, weil Faktoren wie Vorwissen und Motivation an Bedeutung gewinnen.",
+    "Der Zusammenhang nimmt kontinuierlich zu, da der Abstraktionsgrad der Fächer steigt.",
+    "Der Zusammenhang bleibt über die gesamte Schullaufbahn hinweg exakt konstant.",
+    "Der Zusammenhang kehrt sich ins Gegenteil um, sodass Intelligenz Schulleistungen hemmt.",
+    "Der Zusammenhang hängt ausschließlich von der Schulform ab und nicht von der Schulstufe."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zwar steht kaum ein Merkmal so eng im Zusammenhang mit Schulleistungen wie Intelligenz, doch wird dieser Zusammenhang im Verlauf der Schullaufbahn geringer, da Vorwissen und Motivation bedeutsamer werden (Folie 11).",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-f07",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was versteht man unter dem Begriff Bildungssprache?",
+   "antworten": [
+    "Die „Sprache der Schule“ mit Fachwortschatz, Komposita, komplexen Verben und spezifischen grammatikalischen Strukturen.",
+    "Die reine Umgangssprache, die Grundschulkinder im Alltag untereinander sprechen.",
+    "Ein sprachliches Testverfahren zur Messung von Intelligenzunterschieden.",
+    "Die ausschließliche Nutzung von Fremdsprachen im multilingualen Unterricht.",
+    "Ein Förderprogramm zur Unterdrückung von Dialekten an Grundschulen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bildungssprache bzw. „Sprache der Schule“ zeichnet sich durch Fachwortschatz, fächerübergreifenden Wortschatz mit Komposita, komplexe Verben und grammatikalische Strukturen aus (Folie 22).",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v5-f08",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie unterscheiden sich intrinsische und extrinsische Motivation primär nach den Vorlesungsfolien?",
+   "antworten": [
+    "Bei intrinsischer Motivation liegt der Grund in der Handlung selbst, bei extrinsischer außerhalb der Handlung.",
+    "Intrinsische Motivation basiert auf Noten, extrinsische Motivation auf persönlichem Interesse.",
+    "Extrinsische Motivation tritt nur bei Grundschulkindern auf, intrinsische nur bei Erwachsenen.",
+    "Intrinsische Motivation führt nie zu Anstrengung, extrinsische Motivation zu hoher Konzentration.",
+    "Extrinsische Motivation bezeichnet stabile Orientierungen, intrinsische nur aktuelle Zustände."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Intrinsisch bedeutet, dass die Handlung selbst Belohnung/interessant ist; extrinsisch bedeutet, dass die Gründe außerhalb der Handlung liegen (externe Folgen/Belohnungen) (Folie 29–30).",
+   "folie": "29–30"
+  },
+  {
+   "id": "sb1-v5-f09",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Worin unterscheidet sich individuelles Interesse von situationalem Interesse?",
+   "antworten": [
+    "Individuelles Interesse ist ein dauerhaftes Merkmal, situationales Interesse ein durch äußere Umstände erzeugter Zustand.",
+    "Individuelles Interesse entsteht spontan durch einen Vortrag, situationales Interesse ist angeboren.",
+    "Individuelles Interesse bezieht sich nur auf Noten, situationales Interesse auf Schulfächer.",
+    "Situationales Interesse ist eine motivationale Orientierung, individuelles Interesse eine aktuelle Motivation.",
+    "Beide Begriffe bezeichnen exakt denselben Sachverhalt ohne theoretischen Unterschied."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Individuelles Interesse ist ein relativ dauerhaftes, dispositionales Merkmal einer Person; situationales Interesse ist ein durch äußere Umstände hervorgerufener Zustand (Folie 35).",
+   "folie": 35
+  },
+  {
+   "id": "sb1-v5-f10",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Zielorientierung zeichnet sich dadurch aus, dass Lernende den Inhalt grundlegend verstehen wollen?",
+   "antworten": [
+    "Lernzielorientierung",
+    "Leistungszielorientierung",
+    "Extrinsische Ausführungsorientierung",
+    "Soziale Annäherungsorientierung",
+    "Kriteriale Selbstkonzeptorientierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Lernzielorientierung bedeutet, etwas verstehen zu wollen, während Leistungszielorientierung bedeutet, besser als andere zu sein oder nicht negativ aufzufallen (Folie 37).",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v5-f11",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Differenzierungsform liegt vor, wenn Aufgaben nach ihrem Abstraktionsgrad der Unterrichtsmittel oder Repräsentationen variiert werden?",
+   "antworten": [
+    "Mediale Differenzierung",
+    "Quantitative Differenzierung",
+    "Qualitative Differenzierung",
+    "Zeitliche Differenzierung",
+    "Äußere Differenzierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Abstraktionsgrad der Unterrichtsmittel/Repräsentationen betrifft die mediale Differenzierung (Folie 47).",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v5-f12",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welche der folgenden Maßnahmen zählt zur äußeren Differenzierung?",
+   "antworten": [
+    "Differenzierung nach Schulformen",
+    "Staffelung der Bearbeitungszeit im Unterricht",
+    "Variation des Lehrerhilfegrades in der Gruppenarbeit",
+    "Anpassung des Abstraktionsgrads von Arbeitsblättern",
+    "Quantitative Erweiterung der Aufgabenstellung für Schnelllerner"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Äußere Differenzierung erfolgt durch administrative Vorgaben oder strukturelle Bedingungen, wie Differenzierung nach Schulformen, Fördermaßnahmen oder Neigungsdifferenzierung (Folie 46).",
+   "folie": 46
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v5-a01",
+   "vl": 5,
+   "text": "Bereichsspezifisches Vorwissen kann Unterschiede in der Intelligenz beim Lernen kompensieren.",
+   "wahr": true,
+   "erklaerung": "Studien (z. B. Schneider, Körkel & Weinert, 1989) zeigen, dass hohes Vorwissen Intelligenzunterschiede bei Lernleistungen ausgleichen kann.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-a02",
+   "vl": 5,
+   "text": "Der Binet-Simon-Test wurde 1905 entwickelt, um hochbegabte Kinder für Universitäten zu rekrutieren.",
+   "wahr": false,
+   "erklaerung": "Der Test wurde entwickelt, um im schulischen Kontext förderbedürftige Kinder zu identifizieren.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-a03",
+   "vl": 5,
+   "text": "Sprache fungiert im Unterricht sowohl als Lernvoraussetzung als auch als Lernziel und Lernmedium.",
+   "wahr": true,
+   "erklaerung": "Sprache hat im Unterricht diese Dreifachfunktion (Folie 21).",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v5-a04",
+   "vl": 5,
+   "text": "Extrinsische Motivation beschreibt den Wunsch, eine Handlung durchzuführen, weil die Handlung selbst belohnend wirkt.",
+   "wahr": false,
+   "erklaerung": "Dies beschreibt die intrinsische Motivation. Extrinsische Motivation zielt auf Folgen außerhalb der Handlung ab.",
+   "folie": "29–30"
+  },
+  {
+   "id": "sb1-v5-a05",
+   "vl": 5,
+   "text": "Aktuelle Motivation umfasst überdauernde Orientierungen wie das Fähigkeitsselbstkonzept.",
+   "wahr": false,
+   "erklaerung": "Das Fähigkeitsselbstkonzept gehört zur überdauernden Motivation (motivationale Orientierungen), nicht zur aktuellen Motivation.",
+   "folie": 28
+  },
+  {
+   "id": "sb1-v5-a06",
+   "vl": 5,
+   "text": "Schülerinnen und Schüler mit hohem Fachinteresse wählen in der Regel tiefere Verarbeitungsstrategien.",
+   "wahr": true,
+   "erklaerung": "Hohes individuelles Interesse führt laut Schiefele & Schaffner (2020) zu tieferen Verarbeitungsstrategien und nachhaltigerem Lernen.",
+   "folie": 36
+  },
+  {
+   "id": "sb1-v5-a07",
+   "vl": 5,
+   "text": "Nach Klieme & Warwas (2011) sind Fördermaßnahmen besonders erfolgreich, wenn sie unstrukturiert und offen gestaltet sind.",
+   "wahr": false,
+   "erklaerung": "Sie sind erfolgreich, wenn sie strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont durchgeführt werden.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v5-a08",
+   "vl": 5,
+   "text": "Qualitative Differenzierung bezeichnet die Variation des Aufgabenumfangs.",
+   "wahr": false,
+   "erklaerung": "Die Variation des Aufgabenumfangs ist quantitative Differenzierung. Qualitative Differenzierung variiert den Schwierigkeits- oder Komplexitätsgrad.",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v5-a09",
+   "vl": 5,
+   "text": "Schüler:innen mit geringeren kognitiven Voraussetzungen profitieren laut ATI-Forschung von einem höheren Grad an Strukturierung.",
+   "wahr": true,
+   "erklaerung": "Dies ist ein zentrales Ergebnis der ATI-Forschung (z. B. Tetzlaff et al., 2025; Folie 48).",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-a10",
+   "vl": 5,
+   "text": "Makroebene der Adaptivität umfasst die laufende Anpassung von Interaktionen und Scaffolding während einer Unterrichtsphase.",
+   "wahr": false,
+   "erklaerung": "Spontane Interaktionen und Scaffolding gehören zur Mikroebene. Die Makroebene umfasst geplante Maßnahmen auf Klassenebene und Unterrichtsplanung.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v5-a11",
+   "vl": 5,
+   "text": "Laut der KMK-Gesamtstrategie (2016) gehört der Umgang mit Heterogenität zu den Schlüsselfragen der Schul- und Unterrichtsentwicklung.",
+   "wahr": true,
+   "erklaerung": "Dies wird auf Folie 44 explizit aus der KMK-Gesamtstrategie zitiert.",
+   "folie": 44
+  },
+  {
+   "id": "sb1-v5-a12",
+   "vl": 5,
+   "text": "Der Zusammenhang zwischen Intelligenz und Schulleistung nimmt im Verlauf der Schullaufbahn zu.",
+   "wahr": false,
+   "erklaerung": "Dieser Zusammenhang wird im Verlauf der Schullaufbahn geringer, da Vorwissen und Motivation an Bedeutung gewinnen.",
+   "folie": 11
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb1-v5-r01",
+   "vl": 5,
+   "frage": "In welcher Reihenfolge ordnen sich die Stufen des Kontinuums von geringer zu hoher Ausprägung individueller Fähigkeiten und deren passenden Lernumgebungen ein (nach Corno, 2008)?",
+   "schritte": [
+    "Geringere individuelle Fähigkeit / Höhere Struktur der Lernumgebung (Direkte Instruktion & Strategietraining)",
+    "Mittlere individuelle Fähigkeit / Mittlere Strukturierung (Modellierung & Begleitung)",
+    "Höhere individuelle Fähigkeit / Geringere Struktur der Lernumgebung (Entdeckendes Lernen & Offenes Lernangebot)"
+   ],
+   "erklaerung": "Das Kontinuum nach Corno (2008) zeigt, dass bei geringerer individueller Fähigkeit eine höhere Strukturierung nötig ist, während mit steigender Fähigkeit/Selbstregulation offenere Lernumgebungen mit geringerer Strukturierung adäquat sind (Folie 49).",
+   "folie": 49
+  }
+ ]
+}

@@ -155,37 +155,31 @@
   "1-8CAbkKBZ177ym6ipyF8DU5IhqQhpM0f": {
    "name": "Neu_BWA_Bildung.pdf",
    "ort": "Eingang/BW-A Sb2",
-   "ergebnis": "fehler",
-   "nr": 5,
-   "titel": "Bildung",
-   "neu": true,
-   "dateien": [
-    "src/inhalt/sb2/v05.json",
-    "material/sb2-v05.k.txt"
-   ],
-   "grund": "Prüfungen der App waren rot",
+   "ergebnis": "schon-da",
+   "nr": 1,
+   "grund": "Einordnung: entspricht Vorlesung 1",
    "versuche": 2,
-   "zeit": "2026-11-16T22:10"
+   "zeit": "2026-11-16T22:31"
   },
   "1vaXvF186FLUUvVyMVHYzYIrI9K7Ok--p": {
    "name": "05 Differenzielles Lernpotenzial WiSe 26_27.pdf",
    "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 5,
-   "titel": "Differenzielles Lernpotential",
+   "titel": "Differenzielles Lernpotenzial",
    "neu": true,
    "dateien": [
     "src/inhalt/sb1/v05.json",
     "material/sb1-v05.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "21 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "versuche": 2,
-   "zeit": "2026-11-16T22:11"
+   "zeit": "2026-11-16T22:32"
   },
   "14gaDc9QWNE7ta3Y3T6WfjqKtL4YBv9Da": {
    "name": "Folien zur Sitzung 05.pdf",
    "ort": "Eingang/FD1 Literaturdidaktik",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 5,
    "titel": "Textverstehen und Textverständlichkeit",
    "neu": true,
@@ -193,24 +187,17 @@
     "src/inhalt/fd1/v05.json",
     "material/fd1-v05.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "11 Karten, 10 Fragen, 9 Aussagen, 1 Reihenfolgen · 10 beim Prüfen entfernt",
    "versuche": 2,
-   "zeit": "2026-11-16T22:14"
+   "zeit": "2026-11-16T22:46"
   },
   "1BJy-Jg8rqsK4bJZLrXU0NINM06G8_iQ1": {
    "name": "EV6_morpho1.pdf",
    "ort": "Eingang/FW1 Sprachwissenschaft",
    "ergebnis": "fehler",
-   "nr": 6,
-   "titel": "Morphologie I",
-   "neu": true,
-   "dateien": [
-    "src/inhalt/fw1/v06.json",
-    "material/fw1-v06.k.txt"
-   ],
-   "grund": "Prüfungen der App waren rot",
-   "versuche": 2,
-   "zeit": "2026-11-16T22:16"
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "versuche": 3,
+   "zeit": "2026-11-16T22:55"
   }
  }
 }

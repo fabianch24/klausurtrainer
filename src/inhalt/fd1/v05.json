@@ -1,0 +1,374 @@
+{
+ "meta": {
+  "nr": 5,
+  "titel": "Textverstehen und Textverständlichkeit",
+  "datum": "09.11.2026",
+  "datei": "Eingang/FD1 Literaturdidaktik/Folien zur Sitzung 05.pdf",
+  "folien": 24,
+  "erstellt": "2026-11-16",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "groq/gpt-oss-120b"
+  },
+  "entfernt": 10
+ },
+ "recap": "### Übersicht der Sitzung\nIn Sitzung 5 wird der Themenblock **Lesekompetenz** mit den Schwerpunkten **Textverstehen von Sachtexten** und **Textverständlichkeit** abgeschlossen (F1–F3).\n\n### Textverstehen als aktive Konstruktion\nTextverstehen ist ein aktiver **Konstruktionsprozess** (F8). Das Experiment von Bransford & Johnson (1972) zeigt die Rolle des Vorwissens bzw. des Titels/Themas vor dem Lesen:\n\n:::matrix Bransford & Johnson (1972) Verstehensscores (F9)\n | Treatment | Ø-Score (von 7)\nI. | no topic (kein Thema) | 2,29\nII. | topic after (Thema danach) | 2,12\nIII. | topic before (Thema davor) | 4,50\n:::\n\nEin Thema *vor* dem Lesen verdoppelt nahezu den Verstehenswert, wogegen ein Thema *nach* dem Lesen keinen nennenswerten Vorteil bringt (F9).\n\n### Erklärungsansätze für Verstehensschwierigkeiten\nObwohl Lesestrategien nachweislich trainierbar sind, zeigten deutsche Schüler:innen bei PISA 2018 hohes Strategiewissen, aber nur durchschnittliches Textverstehen (F13). Zur Erklärung gibt es zwei Richtungen:\n- **Strategietheoretisch 1 (Miller/Seyer 1994):** Bei der ersten Nutzung neuer Strategien fällt die Leseleistung zunächst in ein **Motivationstal** (F14).\n- **Strategietheoretisch 2 (Konditionalisierung):** Strategieunterricht erzeugt oft nur **deklaratives Wissen**. Die situationsangemessene Anwendung erfordert Vorbilder (z. B. **reziprokes Lehren**) (F15).\n- **Wissenstheoretisch (Willingham & Lovette 2014):** Verstehen hängt primär vom Vorwissen ab. Strategien erzeugen ein Bewusstsein für aktive Konstruktion, ersetzen aber kein fehlendes Wissen. Gefordert wird ein **Core Curriculum** zur gezielten Wissensvermittlung (F16).\n\n:::vergleich Strategie- vs. Wissensansatz (F15–F16)\n# Strategieorientierung\n- Fokus auf kognitive/metakognitive Techniken\n- Benötigt Vorbilder (reziprokes Lehren)\n- Gefahr: Nur deklaratives Wissen ohne Anwendung\n# Wissensorientierung (Core Curriculum)\n- Fokus auf kumulativen Wissensaufbau\n- Bewusstsein für Konstruktionsarbeit schaffen\n- Strategien bringen nichts ohne Vorwissen\n:::\n\n### Befunde und Kritik am Core-Curriculum-Ansatz\nEine Längsschnittstudie von Grissmer et al. (2023) an *Core Knowledge charter schools* zeigte signifikant bessere Leseverstehensleistungen (+16 Prozentpunkte) (F17). Limitationen und Kritikpunkte betreffen den Wissenskanon, die Rolle von *lottery schools* (Elternhaus), Mobilitätshürden und die notwendige Lehrkraft-Fidelity (F18).\n\n### Dimensionen der Textverständlichkeit\nNach Sander & Rosebrock (2016) bestimmen sechs Faktoren die Verständlichkeit bzw. Schwierigkeit von Texten (F20):\n- Lesbarkeit der sprachlichen Oberfläche\n- Anforderungen an die Etablierung lokaler Kohärenz\n- Anforderungen an die Etablierung globaler Kohärenz\n- Anforderungen an die Erkennung von Superstrukturen\n- Anforderungen an die Interpretation von Darstellungsintentionen\n- Subjektive Zugänglichkeit",
+ "karten": [
+  {
+   "id": "fd1-v5-k01",
+   "vl": 5,
+   "vorne": "Welche Rolle spielt ein Thema vor dem Lesen laut Bransford & Johnson (1972)?",
+   "hinten": "Es steigert den Verstehensscore signifikant (4,50 vs 2,29 ohne Thema).",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v5-k02",
+   "vl": 5,
+   "vorne": "Was beschreibt das 'Motivationstal' nach Miller & Seyer (1994)?",
+   "hinten": "Vorübergehender Abfall der Leseleistung bei erster Nutzung einer neuen Lesestrategie.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v5-k03",
+   "vl": 5,
+   "vorne": "Was fordert die Konditionalisierungserklärung nach Strategietheorie 2?",
+   "hinten": "Vermittlung an Vorbildern (z.B. reziprokes Lehren) statt rein deklarativem Wissen.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-k04",
+   "vl": 5,
+   "vorne": "Hauptaussage Willingham & Lovette (2014)",
+   "hinten": "Textverstehen hängt am stärksten vom vorhandenen Wissen ab, nicht von Strategien.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-k05",
+   "vl": 5,
+   "vorne": "Kernforderung des 'Core Curriculum'-Ansatzes",
+   "hinten": "Gezielt, kumulativ und vernetzt viel Wissen vermitteln.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-k06",
+   "vl": 5,
+   "vorne": "Studie Grissmer et al. (2023): Stichprobengröße",
+   "hinten": "N = 2310 Schülerinnen und Schüler an 9 Core Knowledge charter schools.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-k07",
+   "vl": 5,
+   "vorne": "Ergebnis Grissmer et al. (2023)",
+   "hinten": "16 Prozentpunkte höhere Leseverstehensleistungen in der Interventionsgruppe.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-k08",
+   "vl": 5,
+   "vorne": "Kritikpunkt am 'Core Curriculum'-Ansatz",
+   "hinten": "Kritik am Wissenskanon, hohe Lehrkraft-Fidelity, Mobilitätshürden.",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v5-k09",
+   "vl": 5,
+   "vorne": "Ebene der Kohärenz: Lokale Kohärenz",
+   "hinten": "Herstellung von Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen.",
+   "folie": "4–20",
+   "paar": [
+    "Ebene der Kohärenz: Lokale Kohärenz",
+    "Herstellung von Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen."
+   ]
+  },
+  {
+   "id": "fd1-v5-k10",
+   "vl": 5,
+   "vorne": "Ebene der Kohärenz: Globale Kohärenz",
+   "hinten": "Herstellung des durchgehenden Textzusammenhangs und Aufbauseines Gesamtsinns.",
+   "folie": "4–20",
+   "paar": [
+    "Ebene der Kohärenz: Globale Kohärenz",
+    "Herstellung des durchgehenden Textzusammenhangs und Aufbauseines Gesamtsinns."
+   ]
+  },
+  {
+   "id": "fd1-v5-k11",
+   "vl": 5,
+   "vorne": "Welche 6 Dimensionen der Textverständlichkeit nennen Sander & Rosebrock (2016)?",
+   "hinten": "Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen, subjektive Zugänglichkeit.",
+   "folie": 20
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v5-f01",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welches Ergebnis erbrachte das Experiment zum Textverstehen von Bransford & Johnson (1972)?",
+   "antworten": [
+    "Die Gruppe 'topic before' erzielte signifikant höhere Verstehensscores als 'no topic' oder 'topic after'.",
+    "Die Gruppe 'topic after' erzielte den höchsten Durchschnittsscore aller drei Gruppen.",
+    "Das Nennen des Titels nach dem Lesen führte zu einer Verdopplung des Verstehensscores.",
+    "Zwischen den verschiedenen Treatments zeigten sich keinerlei messbare Unterschiede."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut den Folien erzielte die Gruppe 'topic before' einen Ø-Score von 4,50, während 'no topic' (2,29) und 'topic after' (2,12) deutlich darunter lagen.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v5-f02",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was besagt das Befundmuster der PISA-Studie 2018 bezüglich deutscher Schülerinnen und Schüler?",
+   "antworten": [
+    "Sie wiesen Spitzenleistungen im Lesestrategiewissen auf, aber nur durchschnittliche Textverstehensleistungen.",
+    "Sie hatten sehr schwache Lesestrategiewerte, aber überdurchschnittliche Textverstehensleistungen.",
+    "Sie zeigten sowohl im Strategiewissen als auch in der Textverstehensleistung Spitzenwerte.",
+    "Sie zeigten in beiden Bereichen unterdurchschnittliche Leistungen im internationalen Vergleich."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13 dokumentiert genau diese Diskrepanz zwischen hohem Strategiewissen und durchschnittlichem Verstehen.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v5-f03",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Fabian führt in einer 4. Klasse eine neue Lesestrategie ein. In den ersten Wochen verschlechtern sich die Leseleistungen einiger Kinder leicht. Welches Modell erklärt dieses Phänomen?",
+   "antworten": [
+    "Das Modell des Motivationstals nach Miller & Seyer (1994)",
+    "Der Core-Curriculum-Ansatz nach Willingham & Lovette (2014)",
+    "Das Mehrebenenmodell nach Sander & Rosebrock (2016)",
+    "Das Reziproke Lehren nach Bransford & Johnson (1972)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14 zeigt das Modell von Miller/Seyer (1994): Bei der ersten Nutzung einer neuen Lesestrategie fällt die Leseleistung zunächst ab ('Motivationstal'), bevor sie durch Übung ansteigt.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v5-f04",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft stellt fest, dass ihre Schützlinge zwar alle Namen von Lesestrategien aufzählen können, diese beim selbstständigen Lesen aber nicht nutzen. Welches methodische Vorgehen wird auf den Folien zur Behebung genannt?",
+   "antworten": [
+    "Einsatz von Lernen an Vorbildern durch reziprokes Lehren.",
+    "Reines Auswendiglernen von Strategiedefinitionen im Vorfeld.",
+    "Vollständiger Verzicht auf kognitive und metakognitive Strategien.",
+    "Reduzierung der Leseumgebung auf reine Textarbeit ohne Hilfsmittel."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15 erklärt, dass bloßes deklaratives Wissen oft nicht zur Anwendung führt und Lernen an Vorbildern (reziprokes Lehren) erfordert.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-f05",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Grundannahme vertreten Willingham & Lovette (2014) hinsichtlich des Textverstehens?",
+   "antworten": [
+    "Textverstehen hängt am stärksten vom vorhandenen Wissen ab.",
+    "Lesestrategietrainings können fehlendes Vorwissen vollständig ersetzen.",
+    "Der Sinn des Lesens besteht vor allem darin, 'bis zum letzten Wort zu kommen'.",
+    "Vorwissen ist für die aktive Konstruktionsarbeit eines Textes vernachlässigbar."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Willingham & Lovette (2014) betonen auf Folie 16, dass Textverstehen primär vom Wissen abhängt und Strategien kein fehlendes Vorwissen ersetzen können.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-f06",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Eine Sachunterrichtslehrkraft möchte das Textverstehen ihrer Schülerinnen und Schüler durch den 'Core Curriculum'-Ansatz fördern. Wie baut sie den Unterricht auf?",
+   "antworten": [
+    "Sie vermittelt gezielt, kumulativ und vernetzt viel inhaltliches Wissen.",
+    "Sie trainiert ausschließlich allgemeine Metakognitionsstrategien ohne Fachinhalte.",
+    "Sie lässt die Schülerinnen und Schüler ohne Vorbereitung völlig freie Texte lesen.",
+    "Sie beschränkt sich auf das reine Dekodieren von Buchstaben und Satzbausteinen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der 'Core Curriculum'-Ansatz fordert laut Folie 16, gezielt, kumulativ und vernetzt viel Wissen zu vermitteln.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-f07",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welcher Befund ergab sich in der Längsschnittstudie von Grissmer et al. (2023) an 'Core Knowledge charter schools'?",
+   "antworten": [
+    "Die Leseverstehensleistungen der Interventionsgruppe lagen 16 Prozentpunkte höher im Landesvergleich.",
+    "Es konnten keine signifikanten Unterschiede im Landesvergleich nachgewiesen werden.",
+    "Nur in den High-Income-Distrikten gab es Zuwächse, in der Low-Income-School gab es Abnahme.",
+    "Die Leseverstehensleistungen verschlechterten sich um 16 Prozentpunkte."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Grissmer et al. (2023) zeigten hoch signifikant bessere Leistungen (16 Prozentpunkte höher im Landesvergleich) für die gesamte Interventionsgruppe (Folie 17).",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-f08",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Limitation der Studie von Grissmer et al. (2023) wird bezüglich der Stichprobe genannt?",
+   "antworten": [
+    "Alle beteiligten Charter Schools waren 'lottery schools' (Einfluss des Elternhauses).",
+    "Es wurden ausschließlich Kinder aus überdurchschnittlich reichen Familien untersucht.",
+    "Die Studie war keine Längsschnittstudie, sondern nur eine Querschnittserhebung.",
+    "Die Stichprobe war mit N=10 Schülerinnen und Schülern viel zu klein."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18 hebt als Limitation die Rolle des Elternhauses hervor, da alle beteiligten Schulen 'lottery schools' waren.",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v5-f09",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Fabian vereinfacht einen Sachtext, indem er schwierige Wörter durch einfache ersetzt und Sätze verkürzt. Welche Verständlichkeitsdimension nach Sander & Rosebrock (2016) verändert er damit primär?",
+   "antworten": [
+    "Lesbarkeit der sprachlichen Oberfläche",
+    "Erkennung von Superstrukturen",
+    "Interpretation von Darstellungsintentionen",
+    "Etablierung globaler Kohärenz"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Veränderungen im Wortschatz und Satzbau betreffen direkt die 'Lesbarkeit der sprachlichen Oberfläche' (Folie 20).",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v5-f10",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welcher der folgenden Punkte gehört laut Sander & Rosebrock (2016) NICHT zu den Dimensionen der Textverständlichkeit bzw. Textschwierigkeit?",
+   "antworten": [
+    "Geschwindigkeit des peripheren Sehens beim Dekodieren",
+    "Anforderungen an die Etablierung lokaler Kohärenz",
+    "Anforderungen an die Erkennung von Superstrukturen",
+    "Anforderungen an die Interpretation von Darstellungsintentionen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 20 sind Lesbarkeit der Oberfläche, lokale/globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit gelistet.",
+   "folie": 20
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v5-a01",
+   "vl": 5,
+   "text": "Beim Experiment von Bransford & Johnson (1972) führte das Angeben des Themas NACH dem Lesen zu fast dem gleichen Verstehensscore wie VOR dem Lesen.",
+   "wahr": false,
+   "erklaerung": "Das Thema nach dem Lesen erbrachte einen Score von 2,12 (nahezu identisch mit keinem Thema: 2,29), während das Thema vor dem Lesen zu 4,50 führte.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v5-a02",
+   "vl": 5,
+   "text": "Stützstrategien befassen sich primär mit der Analyse syntaktischer Satzstrukturen.",
+   "wahr": false,
+   "erklaerung": "Stützstrategien beinhalten das günstige Gestalten der Leseumgebung und das Bereithalten von Hilfsmitteln.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v5-a03",
+   "vl": 5,
+   "text": "Meta-Analysen zeigen, dass Lesestrategietrainings weder bei leseschwachen noch bei durchschnittlichen Grundschulkindern Wirksamkeit zeigen.",
+   "wahr": false,
+   "erklaerung": "Wirksamkeitsstudien zeigen positive Effekte sowohl bei leseschwachen (Suggate 2010) als auch durchschnittlichen Schüler:innen (Fukkink/de Glopper 1998; Mayer/Marks 2019).",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v5-a04",
+   "vl": 5,
+   "text": "Nach Miller & Seyer (1994) führt der Ersteinsatz einer neuen Lesestrategie sofort zu einer linearen Steigerung der Leseleistung.",
+   "wahr": false,
+   "erklaerung": "Der Ersteinsatz führt zunächst zu einem Leistungsabfall, dem sogenannten 'Motivationstal'.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v5-a05",
+   "vl": 5,
+   "text": "Reziprokes Lehren nutzt Lernen an Vorbildern, um die situationsangemessene Anwendung von Lesestrategien zu vermitteln.",
+   "wahr": true,
+   "erklaerung": "Strategietheoretische Erklärung 2 verweist auf reziprokes Lehren als Vorbildlernen gegen rein deklaratives Wissen.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-a06",
+   "vl": 5,
+   "text": "Laut Willingham & Lovette (2014) können gute Lesestrategien fehlendes Fach- und Vorwissen vollständig ausgleichen.",
+   "wahr": false,
+   "erklaerung": "Sie betonen ausdrücklich: Strategien können kein Verstehen herstellen, wo nötiges Vorwissen fehlt.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-a07",
+   "vl": 5,
+   "text": "In der Längsschnittstudie von Grissmer et al. (2023) zeigten auch Kinder an der untersuchten Low-Income-School extrem hohe Zuwächse im Leseverstehen.",
+   "wahr": true,
+   "erklaerung": "Trotz kleiner Stichprobengröße waren die Zuwächse an der Low-Income-School noch signifikant.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-a08",
+   "vl": 5,
+   "text": "Ein Kritikpunkt am Core-Curriculum-Ansatz betrifft die Erforderlichkeit einer hohen Lehrkraft-Fidelity.",
+   "wahr": true,
+   "erklaerung": "Folie 18 listet u.a. die Kritik am Wissenskanon, hohe Lehrkraft-Fidelity und Mobilitätshürden auf.",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v5-a09",
+   "vl": 5,
+   "text": "Die subjektive Zugänglichkeit ist eine der sechs Dimensionen der Textverständlichkeit nach Sander & Rosebrock (2016).",
+   "wahr": true,
+   "erklaerung": "Folie 20 nennt als sechsten Punkt die 'subjektive Zugänglichkeit'.",
+   "folie": 20
+  }
+ ],
+ "reihen": [
+  {
+   "id": "fd1-v5-r01",
+   "vl": 5,
+   "frage": "In welcher Reihenfolge steigen die Hierarchieebenen der Leseprozesse nach Lenhard & Lenhard (2019) im Mehrebenenmodell auf?",
+   "schritte": [
+    "Allgemeine kognitive Voraussetzungen (Arbeitsgedächtnis, Vorwissen)",
+    "Hierarchieniedrigere Prozesse (Rekodieren, Dekodieren, Lokale Kohärenz)",
+    "Hierarchiehohe Prozesse (Vorwissen aktivieren, Selbstregulation, Globale Kohärenz, Inferenzen)",
+    "Situationsmodell"
+   ],
+   "erklaerung": "Das Modell baut von den allgemeinen Voraussetzungen über die niederen und höheren Prozesse bis zum finalen Situationsmodell auf (Folie 4, 10).",
+   "folie": 4
+  }
+ ]
+}
