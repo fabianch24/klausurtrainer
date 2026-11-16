@@ -20,6 +20,8 @@ jobs:
       NETLIFY_SITE_ID: eac656a9-cb38-4ca3-a80b-2b7acb5c74a2
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main # immer der neueste Stand: Ein wartender Lauf soll keine neueren Einheiten des Lernpfads zurückdrehen
       - uses: actions/setup-node@v5
         with:
           node-version: 22
