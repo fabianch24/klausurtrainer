@@ -1,0 +1,14 @@
+Studium-Helfer (OLAT) – Chrome-Erweiterung
+
+Was sie tut: Alle 3 Stunden (und beim Start von Chrome, nach der Anmeldung bei OLAT oder per Klick auf das Symbol)
+schaut sie in deinen OLAT-Kursen nach neuen Dateien und lädt sie in den Download-Ordner von Chrome
+(bei dir: Studium/Eingang/<Fach>/). Google Drive für Desktop bringt sie von dort in die Cloud.
+Sie nutzt nur deine Anmeldung in Chrome, liest nur und reicht nichts ein.
+
+Einrichten (einmalig):
+1. In Chrome die Adresse chrome://extensions öffnen.
+2. Oben rechts „Entwicklermodus“ einschalten.
+3. „Entpackte Erweiterung laden“ und diesen Ordner wählen (olat-helfer).
+
+Symbol in der Leiste: Zahl = so viele neue Dateien beim letzten Lauf, ! = bitte bei OLAT anmelden.
+Beim ersten Lauf gilt alles, was älter als 10 Tage ist, als schon vorhanden.

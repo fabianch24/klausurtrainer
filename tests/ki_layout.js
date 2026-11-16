@@ -28,7 +28,7 @@ function zustand({ stufe, art, LANG }) {
     { r: 'k', modus: 'gruendlich', t: '**Lösung:** 4 Grapheme [1].', stellen, spur, urteil: 'ok', hinweise: [], pruefstand: false },
     { r: 's', t: 'Prüfstand: 5 von 6 Aufgaben richtig gelöst.' },
   ];
-  S.ki.bereich = art === 'werk' ? 'website' : art === 'allg' ? 'allgemein' : 'lernen';
+  S.ki.bwahl = 'auto'; S.ki.mwahl = 'auto'; S.ki.extras = art === 'info' || art === 'allg'; // Einstellungen offen zeigen
   S.ki.gh = { liste: art === 'werk' ? { auftraege: [{ nr: 9, titel: 'Vorlesefunktion für Antworten im KI-Chat mit langem Titel', url: 'https://github.com/x/issues/9' }],
     aenderungen: [{ nr: 21, titel: 'Reiter KI mit Funken-Symbol und neuer Erweiterung „Würfel“', url: 'https://github.com/x/pull/21', auftrag: 7, pruefung: 'gruen', vorschau: 'https://ki-7--prufungstrainer.netlify.app' },
       { nr: 22, titel: 'Rot', url: 'https://github.com/x/pull/22', auftrag: 8, pruefung: 'rot' }] } : null, laedt: false, fehler: null, nach: art === 'werk' ? 21 : null, text: 'Bitte kleiner', t: Date.now() };
@@ -53,11 +53,23 @@ function zustand({ stufe, art, LANG }) {
       stellen: [{ nr: 1, i: 'b1', a: 'b', name: 'Bauplan · Aufbau der App (Version 5)', auszug: 'Plain-JS-App aus src/app/NN-*.js …' }, { nr: 2, i: 'd1', a: 'd', name: 'Datei src/app/10-kern.js', auszug: 'Kern: Hilfsfunktionen, Symbole …' }], spur, urteil: 'ok', hinweise: [] },
   ] : [];
   S.ki.laeuft = art === 'laeuft' ? { text: 'Ein zweites Modell prüft' } : null;
+  if (art === 'werk') S.ki.chat = S.ki.werk.map((n) => ({ ...n, bereich: 'website' })); // ein Verlauf für alles (ab 5.13)
+  if (art === 'allg') S.ki.chat = S.ki.allg.map((n) => ({ ...n, bereich: 'allgemein' }));
+  if (art === 'chat') S.ki.chat.push({ r: 'k', bereich: 'lernen', modus: 'gruendlich', t: 'Antwort mit kaputter Quelle.', stellen: [{ nr: 1, name: '' }], spur: [{ rolle: 'Antwort' }] });
   S.ki.info = art === 'info'; S.ki.test = art === 'info' ? { 'gemini-lite': { ok: true, ms: 720 }, 'groq-gpt': { ok: false, fehler: 'limit' } } : null;
   S.ki.entwurf = art === 'leer' ? '' : 'Eine angefangene Frage, die etwas länger ist und in der Eingabe umbrechen muss, damit man sieht, ob alles passt.';
+  window.__routing = [];
+  // Automatische Wahl des Bereichs (ab 5.13): Website-Wünsche, Folgenachrichten, Fachfragen
+  if (art === 'werk') {
+    const B = kt.kiBereichFuer, f = [];
+    if (B('Das Interface bei KI ist mir zu kompliziert, kann man das benutzerfreundlicher machen?') !== 'website') f.push('Interface-Wunsch');
+    if (B('du hast viel Freiraum') !== 'website') f.push('Folgenachricht');
+    if (B('Was ist der Unterschied zwischen Phon und Phonem?') !== 'lernen') f.push('Fachfrage nach Website-Gespräch');
+    window.__routing = f;
+  }
   kt.geh('ki');
   document.querySelectorAll('.ki-fuss').forEach((d) => { d.open = true; });
-  return { funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth, reiter: document.querySelectorAll('#tabs .tab').length, aktiv: (document.querySelector('#tabs [aria-current="page"]') || {}).textContent || '' };
+  return { routing: window.__routing || [], funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth, reiter: document.querySelectorAll('#tabs .tab').length, aktiv: (document.querySelector('#tabs [aria-current="page"]') || {}).textContent || '' };
 }
 (async () => {
   const b = await chromium.launch(), alle = [];
@@ -69,6 +81,7 @@ function zustand({ stufe, art, LANG }) {
     for (const [stufe, art] of [['voll', 'leer'], ['voll', 'chat'], ['voll', 'info'], ['voll', 'laeuft'], ['voll', 'werk'], ['voll', 'allg'], ['voll', 'netz'], ['voll', 'netzleer'], ['offen', 'chat']]) {
       const r = await p.evaluate(zustand, { stufe, art, LANG }), wo = name + ' ' + thema + ' ' + stufe + '/' + art;
       for (const f of r.funde) alle.push(wo + ' → ' + f);
+      for (const f of r.routing) alle.push(wo + ' → Bereichswahl falsch: ' + f);
       if (r.quer > 0) alle.push(wo + ' → Seite scrollt quer (' + r.quer + ' px)');
       if (r.reiter !== 5 || r.aktiv.trim() !== 'KI') alle.push(wo + ' → Reiter: ' + r.reiter + ', aktiv „' + r.aktiv + '“');
       if (OUT && (art !== 'laeuft')) await p.screenshot({ path: OUT + '/ki-' + name + '-' + thema + '-' + stufe + '-' + art + '.png', fullPage: true });

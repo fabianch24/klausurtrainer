@@ -6,27 +6,48 @@
      gruendlich: plan (Zentrale) → antwort (Fachmodell) → pruefung (Modell einer anderen Familie) → bei Fehlern korrektur
      rat:        plan → mehrere Modelle antworten gleichzeitig → urteil (Vorsitz führt zusammen)
    Den Reiter gibt es nur, wenn die Zentrale für dieses Konto „erlaubt“ meldet. Der Verlauf liegt nur in diesem Browser.
-   Werkstatt (nur Besitzer, Bereich „Website“): Fragen zum Projekt und Aufträge für Änderungen, mit Wissen aus Bauplan und Dateiübersicht.
-   Eigener Verlauf; der Auftrag lässt sich kopieren oder als GitHub-Issue an den Programmier-Agenten geben.
-   Allgemein (nur Besitzer): persönlicher Assistent ohne Vorlesungsbezug, mit Gedächtnis-Netz (86-gedaechtnis.js) und auf Wunsch Websuche. */
+   Ein Eingabefeld für alles (ab 5.13): Bereich und Gründlichkeit wählt die App selbst (kiBereichFuer, kiModusFuer). Wer will, stellt sie
+   unter „Einstellungen“ (Knopf oben) fest, dort liegen auch Websuche und Rat.
+   Website (nur Besitzer, früher „Werkstatt“): Fragen zum Projekt und Aufträge für Änderungen, mit Wissen aus Bauplan und Dateiübersicht;
+   der Auftrag lässt sich kopieren oder als GitHub-Issue an den Programmier-Agenten geben. Erkannt an Wörtern wie „Website“, „Layout“,
+   „Knopf“ mit einem Änderungswunsch; kurze Folgenachrichten bleiben im Bereich der letzten Antwort.
+   Allgemein (nur Besitzer): persönlicher Assistent ohne Vorlesungsbezug, mit Gedächtnis-Netz (86-gedaechtnis.js); entscheidet die Zentrale
+   im Plan (aufgabe „allgemein“). Websuche bei aktuellen Themen von selbst. */
 const KI_PFAD = "/.netlify/functions/ki", KI_MAX = 40;
-const KI_MODI = { schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
-S.ki = { status: ls.get("kt-ki-status", null), chat: ls.get("kt-ki-chat", []), werk: ls.get("kt-ki-werk", []), allg: ls.get("kt-ki-allg", []), bereich: ls.get("kt-ki-bereich", "lernen"),
-  modus: ls.get("kt-ki-modus", "gruendlich"), websuche: ls.get("kt-ki-websuche", false), laeuft: null, entwurf: "", info: false, test: null,
+const KI_MODI = { auto: ["Auto", "Die KI wählt selbst."], schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
+S.ki = { status: ls.get("kt-ki-status", null), chat: ls.get("kt-ki-chat", []), werk: ls.get("kt-ki-werk", []), allg: ls.get("kt-ki-allg", []), bwahl: ls.get("kt-ki-bwahl", "auto"),
+  mwahl: ls.get("kt-ki-mwahl", "auto"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
   gh: { liste: null, laedt: false, fehler: null, nach: null, text: "", t: 0 } }; // gh: Änderungen des Programmier-Agenten
-const kiBereiche = () => { const st = S.ki.status || {}; return [["lernen", "Lernen"], ...(st.allgemein ? [["allgemein", "Allgemein"]] : []), ...(st.werkstatt ? [["website", "Website"]] : [])]; };
-const kiBereich = () => (kiBereiche().some(([b]) => b === S.ki.bereich) ? S.ki.bereich : "lernen");
-const kiWerkstatt = () => kiBereich() === "website", kiAllgemein = () => kiBereich() === "allgemein";
+const kiBereiche = () => { const st = S.ki.status || {}; return [["auto", "Auto"], ["lernen", "Lernen"], ...(st.allgemein ? [["allgemein", "Allgemein"]] : []), ...(st.werkstatt ? [["website", "Website"]] : [])]; };
 const kiVoll = () => !!(S.ki.status && S.ki.status.stufe === "voll");
-const kiListe = () => (kiWerkstatt() ? S.ki.werk : kiAllgemein() ? S.ki.allg : S.ki.chat);
+const kiListe = () => S.ki.chat;
+// Bereich einer Nachricht (ältere Nachrichten ohne Angabe: aus den alten Merkmalen)
+const kiNBereich = (n) => n.bereich || (n.werk ? "website" : n.modus === "allgemein" ? "allgemein" : "lernen");
+const kiLetzterBereich = () => { for (let i = S.ki.chat.length - 1; i >= 0; i--) if (S.ki.chat[i].r === "k") return kiNBereich(S.ki.chat[i]); return null; };
+const KI_WEB_NOMEN = /\b(website|webseite|web-?app|klausurtrainer|interface|oberfläche|layout|design|darkmode|dunkelmodus|button|buttons|knopf|knöpfe|menü|reiter|startseite|ki-chat|ki-zentrale|werkstatt|programmier-agent|github|netlify|quellcode|bug)\b|\b(die|der|meine[rn]?|in der|deine[rn]?) (app|ki)\b/i;
+const KI_WEB_WUNSCH = /änder|einbau|\bbau|hinzufüg|ergänz|verbesser|entfern|umbau|vereinfach|benutzerfreundlich|kompliziert|unübersichtlich|\bsoll|möchte|\bwill\b|wünsch|fehlt|kaputt|funktioniert nicht|geht nicht|aufgebaut|doof|blöd|schlecht|auftrag/i;
+const KI_FACH = /vorlesung|folie|klausur|definition|erkläre|was ist|was sind|was bedeutet|unterschied|beispiel|phon|graph|morph|silbe|lesen|literatur|bildung|lern|didaktik|frag mich/i;
+const KI_AKTUELL = /\b(aktuell\w*|neueste\w*|neuigkeit\w*|news|nachrichten|preis\w*|kostet|wetter|wer ist|wer hat|wann (ist|kommt|findet))\b/i;
+function kiBereichFuer(frage) {
+  const st = S.ki.status || {}, wahl = S.ki.bwahl;
+  if (wahl !== "auto") return kiBereiche().some(([b]) => b === wahl) ? wahl : "lernen";
+  if (st.werkstatt && KI_WEB_NOMEN.test(frage) && KI_WEB_WUNSCH.test(frage)) return "website";
+  // Kurze Folgenachricht („du hast Freiraum“, „mach einfach“) bleibt beim Website-Gespräch
+  if (st.werkstatt && kiLetzterBereich() === "website" && frage.length < 200 && !KI_FACH.test(frage)) return "website";
+  return "lernen"; // „Allgemein“ erkennt die Zentrale im Plan
+}
+function kiModusFuer(bereich) {
+  const modi = (S.ki.status && S.ki.status.modi) || [], w = S.ki.mwahl;
+  if (bereich === "allgemein") return "schnell";
+  if (w !== "auto" && modi.includes(w) && !(bereich === "website" && w === "rat")) return w;
+  return modi.includes("gruendlich") ? "gruendlich" : modi[0] || "schnell";
+}
 
 function kiSichtbar() {
   // Vor der Anmeldung zählt das Konto, das zuletzt in diesem Browser angemeldet war. So springt die Leiste beim Laden nicht.
   const s = S.ki.status, uid = S.uid || (ls.get("kt-fb", false) ? ls.get("kt-uid", null) : null);
   return !!(S.cloud && s && s.erlaubt && s.uid && s.uid === uid);
 }
-const kiModiJetzt = () => (kiAllgemein() ? [] : ((S.ki.status && S.ki.status.modi) || []).filter((m) => !kiWerkstatt() || m !== "rat"));
-const kiModus = () => { const modi = kiModiJetzt(); return kiAllgemein() ? "schnell" : modi.includes(S.ki.modus) ? S.ki.modus : modi.includes("gruendlich") ? "gruendlich" : modi[0] || "schnell"; };
 const kiSichern = () => { for (const [k, key] of [["chat", "kt-ki-chat"], ["werk", "kt-ki-werk"], ["allg", "kt-ki-allg"]]) { S.ki[k] = S.ki[k].slice(-KI_MAX); ls.set(key, S.ki[k]); } };
 function kiVergessen() {
   S.ki.status = null; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.laeuft = null; S.ki.entwurf = ""; S.ki.test = null;
@@ -81,65 +102,74 @@ function kiLernstand() {
 async function kiSenden(text) {
   const frage = String(text == null ? S.ki.entwurf : text).trim();
   if (!frage || S.ki.laeuft || !S.ki.status) return;
-  const liste = kiListe(), werkstatt = kiWerkstatt(), allgemein = kiAllgemein();
-  const verlauf = liste.filter((n) => n.r === "n" || n.r === "k").slice(-8).map((n) => ({ r: n.r, t: n.t.slice(0, 1500) }));
-  const modus = kiModus(), lauf = (S.ki.laeuft = { text: "" }), spur = [], vorname = meinName().split(/\s+/)[0] || (S.nutzer && S.nutzer.vorname) || "";
-  liste.push({ r: "n", t: frage }); S.ki.entwurf = "";
+  const liste = S.ki.chat, lauf = (S.ki.laeuft = { text: "" }), spur = [], vorname = meinName().split(/\s+/)[0] || (S.nutzer && S.nutzer.vorname) || "";
+  let bereich = kiBereichFuer(frage), modus = kiModusFuer(bereich);
+  const frageN = { r: "n", t: frage, bereich }; liste.push(frageN); S.ki.entwurf = "";
   const feld = $app.querySelector('[data-k="ki-frage"]'); if (feld) { feld.value = ""; feld.style.height = ""; }
   const zeige = (t) => { lauf.text = t; kiZeichne(true); };
   const merke = (rolle, r) => spur.push({ rolle, name: r.von.name, anbieter: r.von.anbieter, ms: r.ms });
-  const basis = { frage, verlauf, ...(vorname ? { name: vorname } : {}), ...(werkstatt ? { bereich: "website" } : allgemein ? { bereich: "allgemein" } : {}) };
+  // Verlauf nur aus demselben Bereich, sonst verwechselt das Modell Website-Wünsche mit Fachfragen
+  const verlauf = () => liste.slice(0, -1).filter((n) => (n.r === "n" || n.r === "k") && kiNBereich(n) === bereich).slice(-8).map((n) => ({ r: n.r, t: n.t.slice(0, 1500) }));
+  const basis = () => ({ frage, verlauf: verlauf(), ...(vorname ? { name: vorname } : {}), ...(bereich !== "lernen" ? { bereich } : {}) });
+  const allgemein = async () => {
+    const suche = S.ki.websuche || KI_AKTUELL.test(frage);
+    zeige(suche ? "Suche im Web" : "Antwort wird geschrieben");
+    const ged = gdAuszug(frage + "\n" + verlauf().slice(-2).map((n) => n.t).join("\n"));
+    const a = await kiMitAusweichen({ was: "antwort", ...basis(), ...(ged ? { gedaechtnis: ged } : {}), ...(suche ? { suche: true } : {}) });
+    merke("Antwort", a);
+    return { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt, ...(a.suche ? { suche: a.suche } : {}), ...(ged ? { ged: true } : {}), ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) };
+  };
   let aus;
   try {
-    if (allgemein) {
-      zeige(S.ki.websuche ? "Suche im Web" : "Antwort wird geschrieben");
-      const ged = gdAuszug(frage + "\n" + verlauf.slice(-2).map((n) => n.t).join("\n"));
-      const a = await kiMitAusweichen({ was: "antwort", ...basis, ...(ged ? { gedaechtnis: ged } : {}), ...(S.ki.websuche ? { suche: true } : {}) });
-      merke("Antwort", a); aus = { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt, ...(a.suche ? { suche: a.suche } : {}), ...(ged ? { ged: true } : {}), ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) };
-    } else if (modus === "schnell" && !werkstatt) {
+    if (bereich === "allgemein") aus = await allgemein();
+    else if (modus === "schnell" && bereich === "lernen") {
       zeige("Antwort wird geschrieben");
-      const a = await kiMitAusweichen({ was: "antwort", ...basis, ...(KI_PLANFRAGE.test(frage) ? { lernstand: kiLernstand() } : {}) });
+      const a = await kiMitAusweichen({ was: "antwort", ...basis(), ...(KI_PLANFRAGE.test(frage) ? { lernstand: kiLernstand() } : {}) });
       merke("Antwort", a); aus = { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt };
     } else {
-      zeige(werkstatt ? "Suche im Bauplan" : "Zentrale ordnet die Frage ein");
-      const p = await kiRuf({ was: "plan", ...basis });
+      zeige(bereich === "website" ? "Suche im Bauplan" : "Zentrale ordnet die Frage ein");
+      const p = await kiRuf({ was: "plan", ...basis() });
       if (p.spur && p.spur.name) spur.push({ rolle: "Zentrale", name: p.spur.name, anbieter: p.spur.anbieter, ms: p.spur.ms });
-      const mit = { ...basis, plan: p.plan, stellen: p.stellen.map((s) => s.i) }, lernstand = p.plan.aufgabe === "lernplan" ? kiLernstand() : "";
-      aus = { stellen: p.stellen };
-      if (modus === "rat" && !werkstatt) {
-        const stimmen = (S.ki.status.stimmen || []).slice(0, 3);
-        zeige(mehrzahl(stimmen.length, "Modell antwortet", "Modelle antworten"));
-        const gut = (await Promise.all(stimmen.map((s) => kiRuf({ was: "antwort", ...mit, lernstand, stimme: s.id }).catch(() => null)))).filter(Boolean);
-        if (!gut.length) throw { meldung: "Gerade antwortet kein Modell." };
-        gut.forEach((a) => merke("Stimme", a));
-        Object.assign(aus, { t: gut[0].text, gekuerzt: !!gut[0].gekuerzt });
-        if (gut.length > 1) {
-          zeige("Vorsitz führt die Antworten zusammen");
-          const u = await kiRuf({ was: "urteil", ...mit, lernstand, antworten: gut.map((a) => ({ text: a.text })) }).catch(() => null);
-          if (u) { merke("Vorsitz", u); Object.assign(aus, { t: u.text, rat: gut.length, gekuerzt: !!u.gekuerzt }); }
-        }
+      if (bereich === "lernen" && p.plan.aufgabe === "allgemein" && S.ki.status.allgemein && S.ki.bwahl === "auto") {
+        bereich = frageN.bereich = "allgemein"; modus = "schnell"; aus = await allgemein();
       } else {
-        zeige("Antwort wird geschrieben");
-        const a = await kiMitAusweichen({ was: "antwort", ...mit, lernstand });
-        merke("Antwort", a); Object.assign(aus, { t: a.text, gekuerzt: !!a.gekuerzt, ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) });
-        if (p.plan.aufgabe !== "allgemein" && modus !== "schnell") { // „Gründlich“ heißt immer mit Prüfer (die Zentrale setzt pruefen zu oft auf false)
-          zeige("Ein zweites Modell prüft");
-          const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: a.text, von: a.von.id, plan: p.plan, ...(werkstatt ? { bereich: "website" } : {}) };
-          let pr = await kiMitAusweichen(pd).catch(() => null);
-          if (pr && pr.urteil === "unklar") pr = await kiRuf({ ...pd, ohne: [pr.von.id] }).catch(() => pr);
-          if (pr && pr.urteil !== "unklar") {
-            merke("Prüfung", pr); Object.assign(aus, { urteil: pr.urteil, hinweise: pr.hinweise || [] });
-            if (pr.urteil === "fehler") {
-              zeige("Antwort wird verbessert");
-              const k = await kiRuf({ was: "korrektur", ...mit, antwort: a.text, hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
-              if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text, verbessert: true, gekuerzt: !!k.gekuerzt }); }
+        const mit = { ...basis(), plan: p.plan, stellen: p.stellen.map((s) => s.i) }, lernstand = p.plan.aufgabe === "lernplan" ? kiLernstand() : "";
+        aus = { stellen: p.stellen };
+        if (modus === "rat" && bereich === "lernen") {
+          const stimmen = (S.ki.status.stimmen || []).slice(0, 3);
+          zeige(mehrzahl(stimmen.length, "Modell antwortet", "Modelle antworten"));
+          const gut = (await Promise.all(stimmen.map((s) => kiRuf({ was: "antwort", ...mit, lernstand, stimme: s.id }).catch(() => null)))).filter(Boolean);
+          if (!gut.length) throw { meldung: "Gerade antwortet kein Modell." };
+          gut.forEach((a) => merke("Stimme", a));
+          Object.assign(aus, { t: gut[0].text, gekuerzt: !!gut[0].gekuerzt });
+          if (gut.length > 1) {
+            zeige("Vorsitz führt die Antworten zusammen");
+            const u = await kiRuf({ was: "urteil", ...mit, lernstand, antworten: gut.map((a) => ({ text: a.text })) }).catch(() => null);
+            if (u) { merke("Vorsitz", u); Object.assign(aus, { t: u.text, rat: gut.length, gekuerzt: !!u.gekuerzt }); }
+          }
+        } else {
+          zeige("Antwort wird geschrieben");
+          const a = await kiMitAusweichen({ was: "antwort", ...mit, lernstand });
+          merke("Antwort", a); Object.assign(aus, { t: a.text, gekuerzt: !!a.gekuerzt, ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) });
+          if (p.plan.aufgabe !== "allgemein" && modus !== "schnell") { // „Gründlich“ heißt immer mit Prüfer (die Zentrale setzt pruefen zu oft auf false)
+            zeige("Ein zweites Modell prüft");
+            const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: a.text, von: a.von.id, plan: p.plan, ...(bereich === "website" ? { bereich, verlauf: mit.verlauf } : {}) };
+            let pr = await kiMitAusweichen(pd).catch(() => null);
+            if (pr && pr.urteil === "unklar") pr = await kiRuf({ ...pd, ohne: [pr.von.id] }).catch(() => pr);
+            if (pr && pr.urteil !== "unklar") {
+              merke("Prüfung", pr); Object.assign(aus, { urteil: pr.urteil, hinweise: pr.hinweise || [] });
+              if (pr.urteil === "fehler") {
+                zeige("Antwort wird verbessert");
+                const k = await kiRuf({ was: "korrektur", ...mit, antwort: a.text, hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
+                if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text, verbessert: true, gekuerzt: !!k.gekuerzt }); }
+              }
             }
           }
         }
       }
     }
-    liste.push({ r: "k", modus: allgemein ? "allgemein" : modus, spur, ...aus, ...(werkstatt ? { werk: true } : {}) });
-    if (kiVoll() && !werkstatt && S.gd.aktiv) kiMerken(frage, aus.t);
+    liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
+    if (kiVoll() && bereich !== "website" && S.gd.aktiv) kiMerken(frage, aus.t);
   } catch (e) {
     liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
   }
@@ -160,7 +190,7 @@ const KI_PRUEFSTAND = [
 ];
 async function kiPruefstand() {
   if (S.ki.laeuft) return;
-  S.ki.bereich = "lernen"; S.ki.modus = "gruendlich"; S.ki.info = false; render();
+  const vorher = [S.ki.bwahl, S.ki.mwahl]; S.ki.bwahl = "lernen"; S.ki.mwahl = "gruendlich"; S.ki.info = false; render();
   let gut = 0;
   for (const t of KI_PRUEFSTAND) {
     await kiSenden(t.frage);
@@ -168,9 +198,10 @@ async function kiPruefstand() {
     if (n && n.r === "k") n.pruefstand = ok;
     if (ok) gut++;
   }
+  [S.ki.bwahl, S.ki.mwahl] = vorher;
   S.ki.chat.push({ r: "s", t: "Prüfstand: " + gut + " von " + KI_PRUEFSTAND.length + " Aufgaben richtig gelöst." }); kiSichern(); kiZeichne(true);
 }
-function kiNeu() { if (S.ki.laeuft) return; if (kiWerkstatt()) S.ki.werk = []; else if (kiAllgemein()) S.ki.allg = []; else S.ki.chat = []; kiSichern(); render(); }
+function kiNeu() { if (S.ki.laeuft) return; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; kiSichern(); render(); }
 // Gedächtnis: Die Zentrale schlägt Knoten und Kanten vor, die App führt sie zusammen. Läuft nebenher, Fehler bleiben still.
 async function kiMerken(frage, antwort) {
   try {
@@ -279,7 +310,7 @@ function kiZurStelle(s) {
   if (E && E.v && E.v.recap) geh("recap", { pid: p.id, mid: s.m, nr: s.v }); else geh("pruefung", { pid: p.id });
 }
 function kiAntwort(n) {
-  const stellen = n.stellen || [], letzter = (n.spur || []).filter((x) => ["Antwort", "Korrektur", "Vorsitz", "Stimme"].includes(x.rolle)).pop();
+  const stellen = (n.stellen || []).filter((s) => s && s.name), spurL = (n.spur || []).filter((x) => x && x.name), letzter = spurL.filter((x) => ["Antwort", "Korrektur", "Vorsitz", "Stimme"].includes(x.rolle)).pop();
   const marke = n.modus === "allgemein" ? (stellen.length ? ["", "Mit Websuche"] : ["leer", n.ged ? "Mit Gedächtnis" : "Allgemein"]) : n.rat ? ["", "Rat aus " + n.rat + " Modellen"] : n.verbessert ? ["gruen", "Geprüft und verbessert"] : n.urteil === "ok" ? ["gruen", "Geprüft"]
     : n.urteil === "kleinigkeit" ? ["", "Geprüft, mit Hinweis"] : n.urteil === "fehler" ? ["rot", "Prüfer hat Zweifel"] : ["leer", "Ungeprüft"];
   const offeneHinweise = !n.verbessert && (n.urteil === "kleinigkeit" || n.urteil === "fehler") ? n.hinweise || [] : [];
@@ -291,38 +322,31 @@ function kiAntwort(n) {
         : S.ki.status && S.ki.status.github ? h("button", { class: "knopf klein", type: "button", "data-k": "ki-github", onclick: (ev) => kiAnGitHub(ev.currentTarget, n) }, "An GitHub senden") : null) : null,
     n.suche === "nicht möglich" ? h("p", { class: "mini leise" }, "Die Websuche war gerade nicht möglich. Antwort ohne Suche.") : null,
     h("details", { class: "ki-fuss" },
-      h("summary", null, h("span", { class: "marker " + marke[0] }, marke[0] === "gruen" ? ic("check") : null, marke[1]),
+      h("summary", null, n.werk ? h("span", { class: "marker leer" }, "Website") : null, h("span", { class: "marker " + marke[0] }, marke[0] === "gruen" ? ic("check") : null, marke[1]),
         n.pruefstand != null ? h("span", { class: "marker " + (n.pruefstand ? "gruen" : "rot") }, n.pruefstand ? "Prüfstand: richtig" : "Prüfstand: falsch") : null,
         h("span", null, stellen.length ? mehrzahl(stellen.length, "Quelle", "Quellen") : n.modus === "allgemein" ? "ohne Quellen" : n.werk ? "ohne Quelle aus dem Bauplan" : "ohne Quelle aus den Folien"), letzter ? h("span", null, letzter.name) : null),
       stellen.length ? h("ol", { class: "ki-quellen" }, stellen.map((s) => h("li", { "data-nr": s.nr },
         s.a === "w" ? [h("a", { class: "ki-quelle", href: s.url, target: "_blank", rel: "noopener noreferrer" }, s.name), h("p", { class: "mini leiser" }, kiHost(s.url))]
           : s.a === "b" || s.a === "d" ? h("strong", null, s.name) : h("button", { class: "ki-quelle", type: "button", onclick: () => kiZurStelle(s) }, s.name), s.auszug ? h("p", { class: "mini leise" }, s.auszug) : null))) : null,
       n.verbessert && (n.hinweise || []).length ? h("p", { class: "mini leise" }, "Der Prüfer hatte angemerkt: " + n.hinweise.join(" ")) : null,
-      (n.spur || []).length ? h("ul", { class: "ki-spur mini leise" }, n.spur.map((x) => h("li", null, x.rolle + ": " + x.name + " · über " + x.anbieter + " · " + (x.ms / 1000).toFixed(1).replace(".", ",") + " s")),
+      spurL.length ? h("ul", { class: "ki-spur mini leise" }, spurL.map((x) => h("li", null, x.rolle + ": " + x.name + " · über " + x.anbieter + " · " + ((x.ms || 0) / 1000).toFixed(1).replace(".", ",") + " s")),
         (n.erw || []).length ? h("li", null, "Erweiterungen: " + n.erw.join(", ")) : null) : null,
       n.gekuerzt ? h("p", { class: "mini leise" }, "Die Antwort wurde an der Längengrenze abgeschnitten.") : null));
 }
 function kiVorschlaege() {
-  if (kiAllgemein()) return ["Was weißt du schon über mich?", "Plane meine Lernwochen bis zu den Klausuren im Februar.", "Erkläre mir, wie ein Wissensgraph funktioniert."];
-  if (kiWerkstatt()) return ["Wie ist die App aufgebaut?", "Wie kommt eine neue Version online?", "Auftrag: Im KI-Chat soll man Antworten vorlesen lassen können."];
   const z = ziel(), aus = [];
   if (z && z.next) { const wo = teilName(S.module[z.next.E.mid], true) === z.p.kurz ? z.p.kurz : z.p.kurz + ", " + teilName(S.module[z.next.E.mid], true); aus.push("Frag mich ab: " + wo + ", Vorlesung " + z.next.E.nr); }
   aus.push("Was soll ich heute lernen?");
   if (z && z.next) aus.push("Erkläre mir „" + z.next.E.titel + "“ einfach.");
+  if ((S.ki.status || {}).werkstatt) aus.push("Auftrag: Im KI-Chat soll man Antworten vorlesen lassen können.");
   return aus;
 }
 function kiNachrichten() {
-  const st = S.ki.status || {}, aus = [];
-  const liste = kiListe(), werkstatt = kiWerkstatt();
+  const st = S.ki.status || {}, aus = [], liste = kiListe();
   if (!liste.length && !S.ki.laeuft) {
     const anbieter = [...new Set((st.modelle || []).map((m) => m.anbieter))].join(", ");
-    if (kiAllgemein()) return [h("div", { class: "ki-leer" }, figur("froh"), h("p", null, mitName("Frag mich, was du willst.")),
-      h("div", { class: "ki-vorschlaege" }, kiVorschlaege().map((v, i) => h("button", { class: "ki-vorschlag", type: "button", "data-k": "ki-vorschlag-" + i, onclick: () => kiSenden(v) }, v))),
-      h("p", { class: "mini leiser" }, "Ich merke mir Wichtiges über dich als Netz (Knopf mit dem Netz oben). Fragen gehen an Google und Groq, mit Websuche auch an deren Suche."))];
-    if (werkstatt) return [h("div", { class: "ki-leer" }, figur("froh"), h("p", null, "Was soll sich an der Website ändern? Ich schreibe daraus einen Auftrag."),
-      h("div", { class: "ki-vorschlaege" }, kiVorschlaege().map((v, i) => h("button", { class: "ki-vorschlag", type: "button", "data-k": "ki-vorschlag-" + i, onclick: () => kiSenden(v) }, v))))];
     return [h("div", { class: "ki-leer" }, figur("froh"),
-      h("p", null, mitName("Frag mich etwas zu deinen Vorlesungen.")),
+      h("p", null, mitName(st.werkstatt ? "Frag mich etwas: zu deinen Vorlesungen, zur App oder einfach so." : "Frag mich etwas zu deinen Vorlesungen.")),
       h("div", { class: "ki-vorschlaege" }, kiVorschlaege().map((v, i) => h("button", { class: "ki-vorschlag", type: "button", "data-k": "ki-vorschlag-" + i, onclick: () => kiSenden(v) }, v))),
       h("p", { class: "mini leiser" }, "Antworten mit Quellen aus den Folien. Fragen gehen an KI-Anbieter (" + (anbieter || "Groq") + "), bitte nichts Persönliches eingeben."))];
   }
@@ -345,19 +369,21 @@ function kiZeichne(unten) {
   if (unten) requestAnimationFrame(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }));
 }
 function viewKi() {
-  const st = S.ki.status || {}, modus = kiModus(), modi = kiModiJetzt().filter((m) => KI_MODI[m]), werkstatt = kiWerkstatt();
+  const st = S.ki.status || {}, modi = ["auto", ...(st.modi || [])].filter((m) => KI_MODI[m]), bereiche = kiBereiche();
+  const zeigGh = st.github && (kiLetzterBereich() === "website" || !!(S.ki.gh.liste && (S.ki.gh.liste.aenderungen || []).length));
   const kopf = h("section", { class: "stapel ki-kopf" },
     h("div", { class: "zeile", style: "flex-wrap:nowrap" }, h("h1", { class: "dehn" }, "KI-Chat"), h("span", { class: "marker" }, "Beta"),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
       kiVoll() ? h("button", { class: "ki-rund", type: "button", "data-k": "ki-gedaechtnis", "aria-label": "Gedächtnis", title: "Gedächtnis", "aria-expanded": S.gd.zeig ? "true" : "false", onclick: () => { S.gd.zeig = !S.gd.zeig; render(); } }, ic("netz")) : null,
+      h("button", { class: "ki-rund", type: "button", "data-k": "ki-extras", "aria-label": "Einstellungen", title: "Einstellungen", "aria-expanded": S.ki.extras ? "true" : "false", onclick: () => { S.ki.extras = !S.ki.extras; render(); } }, ic("liste")),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-info", "aria-label": "Modelle und Verbindung", title: "Modelle und Verbindung", "aria-expanded": S.ki.info ? "true" : "false", onclick: () => { S.ki.info = !S.ki.info; render(); } }, ic("info"))),
-    kiBereiche().length > 1 ? h("div", { class: "segment ki-modi", role: "group", "aria-label": "Bereich" }, kiBereiche().map(([b, t]) =>
-      h("button", { type: "button", "data-k": "ki-bereich-" + b, "aria-pressed": kiBereich() === b ? "true" : "false", disabled: !!S.ki.laeuft, onclick: () => { S.ki.bereich = b; ls.set("kt-ki-bereich", b); render(); } }, t))) : null,
-    modi.length > 1 ? h("div", { class: "segment ki-modi", role: "group", "aria-label": "Modus" }, modi.map((m) =>
-      h("button", { type: "button", "data-k": "ki-modus-" + m, "aria-pressed": m === modus ? "true" : "false", onclick: () => { S.ki.modus = m; ls.set("kt-ki-modus", m); render(); } }, KI_MODI[m][0]))) : null,
-    kiAllgemein() ? h("div", { class: "zeile ki-zeile" }, h("p", { class: "mini leise dehn" }, "Persönlicher Assistent, unabhängig von den Vorlesungen."),
-      h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche"))
-      : h("p", { class: "mini leise" }, werkstatt ? "Werkstatt: Fragen und Aufträge zur Website. " + KI_MODI[modus][1] : KI_MODI[modus][1]));
+    S.ki.extras ? h("section", { class: "blatt stapel klein", "data-k": "ki-extras-box" },
+      bereiche.length > 2 ? [h("p", { class: "mini leise" }, "Worum geht es?"), h("div", { class: "segment ki-modi", role: "group", "aria-label": "Bereich" }, bereiche.map(([b, t]) =>
+        h("button", { type: "button", "data-k": "ki-bereich-" + b, "aria-pressed": S.ki.bwahl === b ? "true" : "false", disabled: !!S.ki.laeuft, onclick: () => { S.ki.bwahl = b; ls.set("kt-ki-bwahl", b); render(); } }, t)))] : null,
+      modi.length > 2 ? [h("p", { class: "mini leise" }, "Wie gründlich?"), h("div", { class: "segment ki-modi", role: "group", "aria-label": "Gründlichkeit" }, modi.map((m) =>
+        h("button", { type: "button", "data-k": "ki-modus-" + m, "aria-pressed": S.ki.mwahl === m ? "true" : "false", title: KI_MODI[m][1], onclick: () => { S.ki.mwahl = m; ls.set("kt-ki-mwahl", m); render(); } }, KI_MODI[m][0])))] : null,
+      st.allgemein ? h("div", { class: "zeile ki-zeile" }, h("p", { class: "mini leise dehn" }, "Websuche immer an (sonst nur bei aktuellen Themen)"),
+        h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche")) : null) : null);
   if (!S.nutzer) return [kopf, h("section", { class: "blatt leise" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, um den KI-Chat zu nutzen.")];
   let info = null;
   if (S.ki.info) {
@@ -373,14 +399,14 @@ function viewKi() {
         knopf("Prüfstand starten", kiPruefstand, "ki-pruefstand", "klein zweit", { disabled: !!S.ki.laeuft })) : null,
       st.stufe === "voll" ? h("p", { class: "mini leise" }, "Prüfstand: " + KI_PRUEFSTAND.length + " Aufgaben zum Anwenden und Übertragen. Zeigt, ob die KI sie richtig löst.") : null);
   }
-  const feld = h("textarea", { class: "eingabe", "data-k": "ki-frage", rows: "1", maxlength: st.stufe === "voll" ? "4000" : "1500", placeholder: werkstatt ? "Wunsch oder Frage zur Website …" : kiAllgemein() ? "Frag mich etwas …" : "Deine Frage …", "aria-label": werkstatt ? "Wunsch oder Frage zur Website" : "Deine Frage", enterkeyhint: "send",
+  const feld = h("textarea", { class: "eingabe", "data-k": "ki-frage", rows: "1", maxlength: st.stufe === "voll" ? "4000" : "1500", placeholder: "Frag mich etwas …", "aria-label": "Deine Frage", enterkeyhint: "send",
     oninput: (ev) => { S.ki.entwurf = ev.target.value; ev.target.style.height = "auto"; ev.target.style.height = Math.min(ev.target.scrollHeight + 4, 150) + "px"; },
     // Am Rechner sendet die Eingabetaste, Umschalt+Eingabe macht eine neue Zeile. Am Handy macht die Eingabetaste eine neue Zeile.
     onkeydown: (ev) => { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)) { ev.preventDefault(); kiSenden(); } } });
   feld.value = S.ki.entwurf;
   if (S.ki.entwurf) requestAnimationFrame(() => { feld.style.height = "auto"; feld.style.height = Math.min(feld.scrollHeight + 4, 150) + "px"; });
-  if (werkstatt && st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
-  return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, werkstatt && st.github ? kiGhBox() : null,
+  if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
+  return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe", "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, feld,
       h("button", { class: "knopf ki-los", type: "submit", "data-k": "ki-senden", "aria-label": "Senden", disabled: !!S.ki.laeuft }, ic("pfeil-r")))];

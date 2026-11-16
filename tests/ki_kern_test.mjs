@@ -264,6 +264,13 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   r = await ruf(w, { was: "antwort", bereich: "website", frage: "Der Reiter KI soll ein anderes Symbol bekommen.", plan: r.body.plan, stellen: ids });
   const sys = w.anfragen[w.anfragen.length - 1].body.messages[0].content;
   ok(r.body.ok && sys.startsWith("Du bist die Werkstatt") && /Heute ist/.test(sys) && w.anfragen[w.anfragen.length - 1].body.messages.slice(-1)[0].content.includes("AUSZÜGE aus Bauplan und Dateiübersicht"), "Werkstatt: eigene Anweisungen und Auszüge aus dem Bauplan");
+  ok(/keine Rückfragen zu Umsetzungsdetails/.test(sys) && /Freiraum/.test(sys), "Werkstatt: entscheidet Details selbst, „Freiraum“ heißt Auftrag schreiben");
+  const vorP = w.anfragen.length;
+  r = await ruf(w, { was: "pruefung", bereich: "website", frage: "du hast viel Freiraum", antwort: "Welche Änderungen wünschst du?", stellen: ids, von: "groq-gpt",
+    verlauf: [{ r: "n", t: "Das Interface der KI ist mir zu kompliziert." }, { r: "k", t: "Welchen Ansatz bevorzugst du?" }] });
+  const pa = w.anfragen.slice(vorP).pop(), pText = JSON.stringify(pa.body);
+  ok(r.body.ok && /Prüfer der Werkstatt/.test(pText) && !/strenge, faire Dozentin/.test(pText) && /GESPRÄCH davor/.test(pText) && /Interface der KI/.test(pText) && /NACHRICHT von Fabian/.test(pText),
+    "Werkstatt-Prüfer: eigener Maßstab (keine Fachfrage), sieht das Gespräch davor");
   const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
   ok((await ruf(w, { was: "plan", bereich: "website", frage: "Wie geht das Deploy?" }, GAST)).status === 403, "Werkstatt ist für andere gesperrt");
   const ohne = welt({}, { ohneProjekt: true });
@@ -317,7 +324,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
     gh.auth.push(a.kopf.authorization); const pfad = new URL(a.url).pathname.replace("/repos/fabianch24/klausurtrainer", "");
     if (pfad === "/git/ref/heads/main") return gh.refs.main ? json(200, { object: { sha: gh.refs.main } }) : json(409, { message: "Git Repository is empty." });
     if (pfad === "/contents/README.md") { gh.refs.main = "c0"; return json(201, { commit: { sha: "c0" } }); }
-    if (pfad === "/git/commits/c0") return json(200, { sha: "c0", tree: { sha: "t0" } });
+    if (/^\/git\/commits\/c\d+$/.test(pfad)) return json(200, { sha: pfad.slice(13), tree: { sha: "t0" } });
     if (pfad === "/git/blobs") { gh.blobs++; return json(201, { sha: "b" + gh.blobs }); }
     if (pfad === "/git/trees") { gh.trees.push(a.body); return json(201, { sha: "t1" }); }
     if (pfad === "/git/commits") { gh.commits.push(a.body); return json(201, { sha: "c1", html_url: "https://github.com/fabianch24/klausurtrainer/commit/c1" }); }
@@ -334,6 +341,9 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
     && gh.trees[0].tree.some((x) => x.path === ".github/workflows/veroeffentlichen.yml") && gh.trees[0].tree.some((x) => x.path === ".gitignore") && gh.commits[0].parents[0] === "c0" && gh.commits[0].message === "Erster Stand",
     "Repo: leeres Repository bekommt einen ersten Commit, dann alle Dateien in einem Commit (mit .github und .gitignore, ohne ../ und .git)");
   ok(gh.auth.every((x) => x === "Bearer github_pat_geheim") && !JSON.stringify(r.body).includes("github_pat"), "Repo: Schlüssel nur im Kopf der Anfrage, nie in der Antwort");
+  r = await ruf(g, { was: "repo", dateien: [{ p: "neu.txt", b64: "eA==" }], loeschen: ["alt/weg.mjs", "neu.txt", "../boese.txt"], nachricht: "Aufräumen" });
+  ok(r.body.ok && r.body.dateien === 1 && r.body.geloescht === 1 && gh.trees[1].tree.some((x) => x.path === "alt/weg.mjs" && x.sha === null) && !gh.trees[1].tree.some((x) => x.path === "../boese.txt"),
+    "Repo: Dateien löschen im selben Commit (sha null), unsichere Pfade und gleichzeitig hochgeladene Dateien nicht");
   r = await ruf(g, { was: "auftrag", titel: "Vorlesefunktion", text: "### Ziel\nVorlesen" });
   ok(r.body.ok && r.body.nummer === 7 && gh.issues[0].labels[0] === "ki-auftrag" && gh.issues[0].body.startsWith("### Ziel"), "Auftrag wird ein GitHub-Issue");
   ok((await ruf(w, { was: "auftrag", titel: "x", text: "y" })).body.fehler === "github", "Ohne GitHub-Schlüssel: klare Meldung");

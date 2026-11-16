@@ -1,0 +1,101 @@
+// Test des Lernpfad-Ablaufs (werkzeug/vorlesung/neu.mjs) mit nachgestellter Web-App, nachgestellten Modellen und Folien. Kein Netz.
+// Prüft auch, dass daten.py die erzeugte Einheit (vNN.json) in die Lerndaten übernimmt.
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import * as V from "../werkzeug/vorlesung/neu.mjs";
+let fehler = 0, n = 0;
+const ok = (b, t) => { n++; if (!b) { fehler++; console.log("FEHLER " + t); } };
+const WURZEL = path.resolve(new URL("..", import.meta.url).pathname);
+
+// Dateinamen
+ok(V.regelUrteil("Aufgabe3_WiSe2627.pdf", "sb2")?.ergebnis === "keine-vorlesung" && V.regelUrteil("Standke 2022.pdf", "fd1")?.ergebnis === "keine-vorlesung", "Aufgabenblatt und Literatur am Namen erkannt");
+ok(V.regelUrteil("4. Tut_Graphematik.pdf", "fw1")?.ergebnis === "tutorium" && V.regelUrteil("Tutorium 2.pdf", "sb1")?.ergebnis === "kein-lernpfad", "Tutorien erkannt (nur Sprachwissenschaft ins KI-Material)");
+ok(["EV6_morpho1.pdf", "Folien zur Sitzung 05.pdf", "05 Differenzielles Lernpotenzial WiSe 26_27.pdf", "Neu_BWA_Bildung.pdf"].every((x) => V.regelUrteil(x, "fw1") === null), "Vorlesungsfolien werden genauer angesehen");
+ok(V.nummerAusName("EV6_morpho1.pdf") === 6 && V.nummerAusName("Folien zur Sitzung 05.pdf") === 5 && V.nummerAusName("05 Differenzielles Lernpotenzial WiSe 26_27.pdf") === 5
+  && V.nummerAusName("G1-A_WiSe26-27_V05_Stellenwertsysteme-online.pdf") === 5 && V.nummerAusName("04. Vorlesung – Lerntheorien.pdf") === 4 && V.nummerAusName("Neu_BWA_Bildung.pdf") === null, "Sitzungsnummer aus dem Dateinamen");
+ok(V.waehleNr([6, 7], [1, 2, 3, 4, 5]) === 6 && V.waehleNr([5, null], [1, 2, 3, 4, 5]) === 6 && V.waehleNr([null, 9], [1, 2]) === 9, "Nummer: Vorschlag, sonst die nächste freie");
+const alt = fs.readFileSync(path.join(WURZEL, "material", "fw1-v05.k.txt"), "utf8");
+ok(V.aehnlichkeit(alt, alt) > 0.99 && V.aehnlichkeit("Die Morphologie untersucht den Aufbau der Wörter aus Morphemen und ihre Bildung", alt) < 0.2, "Gleiche Folien werden erkannt, andere nicht");
+ok(V.folie("12", 20) === 12 && V.folie("F3-5", 20) === "3–5" && V.folie("25", 20) === null && V.folie("", 20) === null, "Folienangaben geprüft");
+const r = V.recapSaeubern("### A\n- x (F3) und (F99)\n:::vergleich Gut (F2)\n# L\n- a\n:::\n:::wolke Unbekannt\neins :: zwei\n:::\n:::baum Offen\nA", 10);
+ok(r.includes(":::vergleich Gut (F2)") && !r.includes("(F99)") && !r.includes(":::wolke") && r.includes("- eins: zwei") && !/:::baum/.test(r), "Überblick: unbekannte und offene Grafik-Blöcke werden zu Listen, falsche Folien fallen weg");
+
+// Einheit aus einer Rohantwort
+const roh = (k = 10, f = 8, a = 6) => ({ titel: "Morphologie I", recap: "### Morphem\n- **Morphem**: kleinste bedeutungstragende Einheit (F3).\n:::baum Morpheme (F4)\nMorphem\n  frei :: Haus\n  gebunden :: -heit\n:::\n### Wortbildung\n- Komposition und Derivation (F6–7). " + "Mehr Text zur Länge. ".repeat(15),
+  karten: Array.from({ length: k }, (_, i) => ({ vorne: "Begriff " + i, hinten: "Bedeutung " + i, folie: String(1 + (i % 12)), paar: i < 6 })),
+  fragen: Array.from({ length: f }, (_, i) => ({ stufe: 1 + (i % 3), frage: "Frage " + i + "?", richtig: i === 0 ? ["A", "B"] : ["A"], falsch: ["C", "D", "E"], erklaerung: "Weil A.", folie: "5-6" })),
+  aussagen: Array.from({ length: a }, (_, i) => ({ text: "Aussage " + i, wahr: i % 2 === 0, erklaerung: "So steht es da.", folie: 7 })),
+  reihen: [{ frage: "Reihenfolge?", schritte: ["eins", "zwei", "drei"], erklaerung: "So.", folie: "9" }, { frage: "Zu kurz", schritte: ["a", "b"], erklaerung: "x", folie: 2 }] });
+const fw1 = V.baueEinheit(roh(), { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
+ok(fw1.genug && fw1.einheit.karten.length === 10 && fw1.einheit.karten[0].id === "fw1-v6-k01" && fw1.einheit.karten[0].paar && !fw1.einheit.karten[7].paar, "Karten mit IDs und Zuordnungspaaren");
+ok(fw1.einheit.fragen[0].antworten.length === 5 && fw1.einheit.fragen[0].mehrfach && fw1.einheit.fragen[1].richtig.join() === "0" && fw1.einheit.fragen[0].folie === "5–6", "Fragen: richtige Antworten zuerst, mehrere erlaubt (Sprachwissenschaft)");
+ok(fw1.einheit.reihen.length === 1 && fw1.weg.some((w) => /Reihenfolge: Zu kurz/.test(w)), "Kaputte Reihenfolge wird verworfen");
+const fd1 = V.baueEinheit(roh(), { kz: "fd1", nr: 5, folien: 12, format: { optionen: [4], einfach: true } });
+ok(fd1.einheit.fragen.length === 7 && fd1.einheit.fragen.every((q) => q.antworten.length === 4 && q.richtig.length === 1 && !q.mehrfach), "Literaturdidaktik: genau 4 Antworten, eine richtig");
+ok(!V.baueEinheit(roh(3, 2, 1), { kz: "fw1", nr: 6, folien: 12 }).genug, "Zu wenig Aufgaben wird erkannt");
+const geprueft = V.anwenden(fw1.einheit, [{ id: "[k02]", urteil: "falsch" }, { id: "F03", urteil: "Unbelegt" }, { id: "u2", urteil: "mehrdeutig" }, { id: "a01", urteil: "ok" }], { kz: "fw1", nr: 6 });
+ok(geprueft.karten.length === 9 && geprueft.karten[1].id === "fw1-v6-k02" && geprueft.karten[1].vorne === "Begriff 2" && geprueft.fragen.length === 7 && geprueft.aussagen.length === 6, "Prüfung: Beanstandetes fällt weg, IDs lückenlos");
+ok(!geprueft.recap.includes("### Wortbildung") && geprueft.recap.includes("### Morphem"), "Prüfung: beanstandeter Überblick-Abschnitt fällt weg");
+
+// Ganzer Lauf mit Web-App, Modellen und Folien zum Nachstellen
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lernpfad-"));
+fs.mkdirSync(path.join(tmp, "material")); fs.mkdirSync(path.join(tmp, "src", "inhalt", "fw1"), { recursive: true }); fs.mkdirSync(path.join(tmp, "vorlesungen"));
+fs.copyFileSync(path.join(WURZEL, "material", "fw1-v05.k.txt"), path.join(tmp, "material", "fw1-v05.k.txt"));
+fs.copyFileSync(path.join(WURZEL, "material", "fw1tut-v03.k.txt"), path.join(tmp, "material", "fw1tut-v03.k.txt"));
+const DATEIEN = [
+  { id: "d1", name: "EV5_graphematik.pdf", fach: "FW1 Sprachwissenschaft", ort: "Eingang/FW1 Sprachwissenschaft", erstellt: 1 },
+  { id: "d2", name: "EV6_morpho1.pdf", fach: "FW1 Sprachwissenschaft", ort: "Eingang/FW1 Sprachwissenschaft", erstellt: 2 },
+  { id: "d3", name: "Aufgabe 3.pdf", fach: "FW1 Sprachwissenschaft", ort: "Eingang/FW1 Sprachwissenschaft", erstellt: 3 },
+  { id: "d4", name: "05. Vorlesung – Graphematik.pdf", fach: "FW1 Sprachwissenschaft", ort: "FW1 Sprachwissenschaft/Vorlesungen", erstellt: 0 },
+  { id: "d5", name: "4. Tut_Graphematik.pdf", fach: "FW1 Sprachwissenschaft", ort: "Eingang/FW1 Sprachwissenschaft", erstellt: 4 },
+  { id: "d6", name: "V05_Stellenwert.pdf", fach: "G1 Arithmetik", ort: "Eingang/G1 Arithmetik", erstellt: 5 }];
+const SEITEN = { d1: alt.split(/^## F\d+$/m).slice(1), d2: Array.from({ length: 12 }, (_, i) => "Morphologie Folie " + i + ": Morpheme, Wortbildung, Komposition und Derivation im Deutschen. ".repeat(4)),
+  d5: Array.from({ length: 8 }, (_, i) => "Tutorium Graphematik Seite " + i) };
+const aufrufe = [];
+const holen = async (url, opt = {}) => {
+  const body = opt.body ? JSON.parse(opt.body) : {};
+  aufrufe.push(url.includes("webapp") ? "webapp:" + body.was : url.includes("gemini") ? "gemini" : url);
+  if (url.startsWith("https://webapp.test")) {
+    if (body.was === "liste") return new Response(JSON.stringify({ ok: true, dateien: DATEIEN }));
+    return new Response(JSON.stringify({ ok: true, name: "x", daten: Buffer.from("PDF:" + body.id).toString("base64") }));
+  }
+  const system = body.systemInstruction.parts[0].text, antwort = (o) => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify(o) }] } }] }));
+  ok(/^https:\/\/gemini\.test\/models\/gemini-[\w.-]+:generateContent$/.test(url) && opt.headers["x-goog-api-key"] === "test", "Gemini-Aufruf mit Schlüssel im Kopf");
+  if (/ordnest/.test(system)) return antwort({ art: "vorlesung", nr: 6, titel: "Morphologie I", datum: "16.11.2026", entspricht: null });
+  if (/erstellst Lernmaterial/.test(system)) { ok(body.contents[0].parts[0].inline_data?.mime_type === "application/pdf", "Das PDF geht an das Modell"); return antwort(roh(12, 10, 8)); }
+  if (/prüfst Lernmaterial/.test(system)) return antwort({ probleme: [{ id: "k02", urteil: "falsch", grund: "steht so nicht da" }] });
+  return new Response("?", { status: 500 });
+};
+const MODULE = { fw1: { id: "fw1-spr", titel: "Einführung in die Sprachwissenschaft", format: { optionen: [4, 5, 6], einfach: false },
+  vorlesungen: [1, 2, 3, 4, 5].map((nr) => ({ nr, titel: "Vorlesung " + nr, datei: nr === 5 ? "FW1 Sprachwissenschaft/Vorlesungen/05. Vorlesung – Graphematik.pdf" : "x" })) } };
+let ausgabe = {};
+const K = { env: { STUDIUM_URL: "https://webapp.test/exec", GEMINI_API_KEY: "test", GEMINI_BASIS: "https://gemini.test" }, wurzel: tmp, holen, warte: async () => {}, log: () => {},
+  seitenAus: (datei) => SEITEN[fs.readFileSync(datei, "utf8").slice(4)] || [], ladeModule: () => JSON.parse(JSON.stringify(MODULE)), ausgabe: (o) => { ausgabe = o; } };
+const erg = await V.lauf(K);
+const z = JSON.parse(fs.readFileSync(path.join(tmp, "vorlesungen", "verarbeitet.json"), "utf8")).dateien;
+ok(z.d1.ergebnis === "schon-da" && /Vorlesung 5/.test(z.d1.grund) && z.d4.ergebnis === "schon-da" && z.d3.ergebnis === "keine-vorlesung" && !z.d6, "Bekanntes, Aufgaben und Fächer ohne Lernpfad werden ohne Modell erledigt");
+ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" && fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")), "Neue Vorlesung wird Einheit 6, Tutorium 4 kommt ins KI-Material");
+const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
+ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 1, "Einheit gespeichert, beanstandete Karte entfernt");
+ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "fw1-v06.k.txt"), "utf8")), "Folientext fürs KI-Material im Format ## F<n>");
+ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 3, "Genau drei Modellaufrufe (Einordnen, Bauen, Prüfen), Ausgabe für den Workflow");
+const vorher = aufrufe.length;
+await V.lauf(K);
+ok(ausgabe.neu === "0" && aufrufe.length === vorher + 1, "Zweiter Lauf: nur die Liste, nichts doppelt");
+fs.writeFileSync(path.join(tmp, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu: erg.neu }));
+const verworfen = V.rot(tmp), z2 = JSON.parse(fs.readFileSync(path.join(tmp, "vorlesungen", "verarbeitet.json"), "utf8")).dateien;
+ok(verworfen === 2 && !fs.existsSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json")) && !fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")) && z2.d2.ergebnis === "fehler" && z2.d2.versuche === 1, "Rote Prüfungen: neue Dateien verworfen, als Fehler gemerkt");
+
+// daten.py übernimmt eine erzeugte Einheit (in einer Kopie, das Repository bleibt unberührt)
+const kopie = fs.mkdtempSync(path.join(os.tmpdir(), "daten-"));
+fs.cpSync(path.join(WURZEL, "src"), path.join(kopie, "src"), { recursive: true, filter: (q) => !q.includes("__pycache__") });
+fs.writeFileSync(path.join(kopie, "src", "inhalt", "fw1", "v06.json"), JSON.stringify({ ...e6, meta: { ...e6.meta, erstellt: "2099-01-01" } }));
+const py = spawnSync("python3", ["src/daten.py"], { cwd: kopie, encoding: "utf8" });
+const m = JSON.parse(fs.readFileSync(path.join(kopie, "fragen", "fw1-spr.json"), "utf8")), v6 = m.vorlesungen.find((v) => v.nr === 6);
+ok(py.status === 0 && v6 && v6.auto === true && /Folie/.test(v6.recap) && m.fragen.some((q) => q.id === "fw1-v6-f01") && m.stand === "2099-01-01", "daten.py übernimmt die Einheit (automatisch erstellt, F12 wird „Folie 12“, Stand aktualisiert)");
+ok(m.vorlesungen.map((v) => v.nr).join() === "1,2,3,4,5,6", "Vorlesungen nach Nummer sortiert");
+fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: true, force: true });
+console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
+process.exit(fehler ? 1 : 0);

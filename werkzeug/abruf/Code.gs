@@ -1,13 +1,15 @@
-// Studium-Abruf · holt neue Dateien aus Moodle und OLAT nach Google Drive › Studium › Eingang.
+// Studium-Abruf · holt neue Dateien aus Moodle nach Google Drive › Studium › Eingang.
 // Google Drive für Desktop bringt sie von dort automatisch in den Ordner „Studium“ auf dem PC.
+// OLAT holt der Studium-Helfer in Chrome (werkzeug/olat-helfer): Der WebDAV-Zugang der Uni liefert von außen nur leere Antworten.
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
-// Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App, OLAT über WebDAV. Es wird nichts eingereicht oder geändert.
-// Zugänge stehen nur in den Benutzer-Eigenschaften dieses Skripts (nicht in der Tabelle, nicht im Code).
+// Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App. Es wird nichts eingereicht oder geändert.
+// Zugänge stehen nur in den Eigenschaften dieses Skripts (nicht in der Tabelle, nicht im Code).
+// Lernpfad: Die Web-App dieses Skripts (doPost) nennt GitHub die Vorlesungsfolien in den Fachordnern und gibt sie heraus.
+// Zugang ohne gemeinsames Geheimnis: nur mit dem signierten Ausweis (OIDC-Token) des Lernpfad-Workflows aus Fabians Repository.
 var MOODLE = 'https://moodle.studiumdigitale.uni-frankfurt.de/moodle';
-var OLAT = 'https://olat-ce.server.uni-frankfurt.de/olat/webdav/';
-var HELFER = 'https://prufungstrainer.netlify.app/.netlify/functions/ki'; // listet OLAT-Ordner (Apps Script kann kein PROPFIND)
-var HELFER_TOR = 'GJz0f_cO_Q8k_fuIrqfLw7haimGKT-4b';
 var EINGANG = '1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX'; // Drive › Computer › Studium › Eingang
+var STUDIUM = '18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV'; // Drive › Computer › Studium
+var LERNPFAD_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik', 'FW1 Sprachwissenschaft']; // Fachordner mit Einheiten in der App
 var GRENZE = 45 * 1024 * 1024, NEU_TAGE = 10, LAUFZEIT = 5 * 60 * 1000;
 var FAECHER = [[/Sb ?1\b|Studienbaustein ?1\b/i, 'BW-A Sb1'], [/Sb ?2\b|Studienbaustein ?2\b/i, 'BW-A Sb2'], [/Literaturdidaktik|Lese- und Literatur/i, 'FD1 Literaturdidaktik'],
   [/Sprachwissenschaft/i, 'FW1 Sprachwissenschaft'], [/\bG1\b|Arithmetik/i, 'G1 Arithmetik'], [/Ästhetische Bildung/i, 'Ästhetische Bildung'], [/Tutorien|LOV/i, 'Tutorien']];
@@ -38,8 +40,8 @@ function lauf_() {
   var schreiben = function () { if (zeilen.length) { blatt.getRange(blatt.getLastRow() + 1, 1, zeilen.length, zeilen[0].length).setValues(zeilen); zeilen = []; } };
   if (p.getProperty('MOODLE_TOKEN')) { try { dateien = dateien.concat(moodleDateien_(p.getProperty('MOODLE_TOKEN'))); } catch (e) { meldungen.push('Moodle: ' + e.message); } }
   else meldungen.push('Moodle: noch nicht verbunden');
-  if (p.getProperty('OLAT_USER')) { try { dateien = dateien.concat(olatDateien_(p.getProperty('OLAT_USER'), p.getProperty('OLAT_PASS'))); } catch (e) { meldungen.push('OLAT: ' + e.message); } }
-  else meldungen.push('OLAT: noch nicht verbunden');
+  // OLAT läuft über den Studium-Helfer in Chrome. Ein früher hier gespeichertes WebDAV-Passwort wird nicht mehr gebraucht.
+  ['OLAT_USER', 'OLAT_PASS', 'START_OLAT'].forEach(function (k) { if (p.getProperty(k)) p.deleteProperty(k); });
   // 1. Durchgang: Bekanntes überspringen. Beim ersten Lauf je Quelle gilt alles Ältere als schon vorhanden
   // (liegt meist längst einsortiert im Studium-Ordner). Erst danach wird geladen, damit der Start vollständig ist.
   var offen = [];
@@ -121,32 +123,87 @@ function moodleEintrag_(token, fach, c) {
     } };
 }
 
-/* ---------- OLAT (WebDAV, nur lesend) ---------- */
-function olatListe_(user, pass) {
-  var liste = [], offen = null, runden = 0;
-  do {
-    var r = UrlFetchApp.fetch(HELFER, { method: 'post', contentType: 'application/json', muteHttpExceptions: true,
-      payload: JSON.stringify({ was: 'olat-liste', schluessel: HELFER_TOR, benutzer: user, passwort: pass, offen: offen }) });
-    var j = JSON.parse(r.getContentText() || '{}');
-    if (r.getResponseCode() === 401) throw new Error('Anmeldung abgelehnt, bitte WebDAV-Passwort prüfen');
-    if (!j.ok) throw new Error('Fehler ' + (j.fehler || 'HTTP ' + r.getResponseCode()));
-    liste = liste.concat(j.dateien || []);
-    offen = j.offen && j.offen.length ? j.offen : null;
-  } while (offen && ++runden < 8);
-  return liste;
+/* ---------- Web-App für GitHub: Vorlesungsfolien für den Lernpfad (nur lesend) ----------
+   Anmeldung ohne gemeinsames Geheimnis: GitHub Actions schickt sein OIDC-Token (JWT, von GitHub signiert, wenige Minuten gültig).
+   Geprüft werden Signatur (RS256 mit den öffentlichen Schlüsseln von GitHub), Aussteller, Zielgruppe, Ablauf und dass es genau
+   der Lernpfad-Workflow aus fabianch24/klausurtrainer auf main ist.
+   POST {token, was: "liste"}          -> {ok, dateien: [{id, name, fach, ort, groesse, erstellt, geaendert}]}
+   POST {token, was: "datei", id: "…"} -> {ok, name, daten (base64)}   nur PDFs aus den Fachordnern unten */
+var GITHUB_REPO = 'fabianch24/klausurtrainer', GITHUB_AUD = 'studium-abruf';
+var GITHUB_WORKFLOW = GITHUB_REPO + '/.github/workflows/vorlesungen.yml@refs/heads/main';
+function doPost(e) {
+  var aus;
+  try {
+    var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), ok = githubToken_(String(d.token || ''));
+    if (ok !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
+    else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
+    else if (d.was === 'datei') {
+      var f = folienListe_().filter(function (x) { return x.id === d.id; })[0];
+      if (!f) aus = { ok: false, fehler: 'unbekannt' };
+      else if (f.groesse > 30 * 1024 * 1024) aus = { ok: false, fehler: 'zu-gross' };
+      else aus = { ok: true, name: f.name, daten: Utilities.base64Encode(DriveApp.getFileById(f.id).getBlob().getBytes()) };
+    } else aus = { ok: false, fehler: 'was' };
+  } catch (err) { aus = { ok: false, fehler: 'intern' }; }
+  return ContentService.createTextOutput(JSON.stringify(aus)).setMimeType(ContentService.MimeType.JSON);
 }
-function olatDateien_(user, pass) {
-  var auth = 'Basic ' + Utilities.base64Encode(user + ':' + pass, Utilities.Charset.UTF_8);
-  return olatListe_(user, pass).filter(function (d) { return !auslassen_(d.pfad); }).map(function (d) {
-    var teile = d.pfad.split('/').filter(String), kurs = teile.length > 2 ? teile[1] : (teile[0] || 'OLAT');
-    return { quelle: 'OLAT', fach: fach_(d.pfad, kurs), ordner: teile.slice(2, -1).slice(-2), name: teile[teile.length - 1], groesse: d.groesse || 0,
-      geaendert: Date.parse(d.geaendert) || 0, schluessel: 'O|' + d.pfad + '|' + d.geaendert, web: '',
-      laden: function () {
-        var r = UrlFetchApp.fetch(OLAT + d.href, { headers: { Authorization: auth }, muteHttpExceptions: true });
-        if (r.getResponseCode() !== 200) throw new Error('HTTP ' + r.getResponseCode());
-        return r.getBlob();
-      } };
+// true oder ein kurzer Grund, warum das Token nicht passt.
+function githubToken_(jwt) {
+  var t = jwt.split('.');
+  if (t.length !== 3) return 'form';
+  var kopf = JSON.parse(text_(t[0])), inhalt = JSON.parse(text_(t[1])), jetzt = Date.now() / 1000;
+  if (kopf.alg !== 'RS256') return 'alg';
+  if (inhalt.iss !== 'https://token.actions.githubusercontent.com') return 'iss';
+  if (inhalt.aud !== GITHUB_AUD) return 'aud';
+  if (inhalt.repository !== GITHUB_REPO || inhalt.ref !== 'refs/heads/main') return 'repo';
+  if (inhalt.workflow_ref !== GITHUB_WORKFLOW) return 'workflow';
+  if (!(inhalt.exp > jetzt) || !(inhalt.iat < jetzt + 300)) return 'zeit';
+  if (typeof BigInt === 'undefined') return 'bigint';
+  var k = githubSchluessel_(kopf.kid, false) || githubSchluessel_(kopf.kid, true);
+  if (!k) return 'kid';
+  return rsaOk_(t[0] + '.' + t[1], bytes_(t[2]), k) ? true : 'signatur';
+}
+function githubSchluessel_(kid, neu) {
+  var c = CacheService.getScriptCache(), roh = neu ? null : c.get('gh-jwks');
+  if (!roh) { roh = UrlFetchApp.fetch('https://token.actions.githubusercontent.com/.well-known/jwks').getContentText(); c.put('gh-jwks', roh, 3600); }
+  var keys = JSON.parse(roh).keys || [];
+  for (var i = 0; i < keys.length; i++) if (keys[i].kid === kid && keys[i].kty === 'RSA') return keys[i];
+  return null;
+}
+function bytes_(b64url) { return Utilities.base64DecodeWebSafe(b64url + '==='.slice((b64url.length + 3) % 4)); }
+function text_(b64url) { return Utilities.newBlob(bytes_(b64url)).getDataAsString('UTF-8'); }
+function hex_(bytes) { var h = ''; for (var i = 0; i < bytes.length; i++) h += ((bytes[i] & 255) + 256).toString(16).slice(1); return h; }
+function zahl_(bytes) { return BigInt('0x' + (hex_(bytes) || '0')); }
+function potenz_(b, e, m) { var r = BigInt(1), n0 = BigInt(0), n1 = BigInt(1); b = b % m; while (e > n0) { if ((e & n1) === n1) r = r * b % m; e = e >> n1; b = b * b % m; } return r; }
+// RSASSA-PKCS1-v1_5 mit SHA-256 (RFC 8017): s^e mod n muss 00 01 FF…FF 00 DigestInfo Hash ergeben.
+function rsaOk_(daten, sig, jwk) {
+  var nb = bytes_(jwk.n), n = zahl_(nb), k = hex_(nb).replace(/^(00)+/, '').length / 2;
+  if (sig.length !== k) return false;
+  var m = potenz_(zahl_(sig), zahl_(bytes_(jwk.e)), n).toString(16);
+  while (m.length < 2 * k) m = '0' + m;
+  var t = '3031300d060960864801650304020105000420' + hex_(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, daten, Utilities.Charset.UTF_8));
+  if (k < t.length / 2 + 11) return false;
+  return m === '0001' + new Array(k - t.length / 2 - 3 + 1).join('ff') + '00' + t;
+}
+// PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien und Eingang/<Fach> (mit Unterordnern), nur für Fächer mit Lernpfad.
+function folienListe_() {
+  var wurzel = DriveApp.getFolderById(STUDIUM), eingang = DriveApp.getFolderById(EINGANG), aus = [];
+  var unter = function (o, name) { if (!o) return null; var it = o.getFoldersByName(name); return it.hasNext() ? it.next() : null; };
+  var sammle = function (ordner, fach, ort, tiefe) {
+    if (!ordner) return;
+    var it = ordner.getFilesByType(MimeType.PDF);
+    while (it.hasNext()) {
+      var f = it.next();
+      aus.push({ id: f.getId(), name: f.getName(), fach: fach, ort: ort, groesse: f.getSize(), erstellt: f.getDateCreated().getTime(), geaendert: f.getLastUpdated().getTime() });
+    }
+    if (tiefe > 0) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); sammle(o, fach, ort + '/' + o.getName(), tiefe - 1); } }
+  };
+  LERNPFAD_FAECHER.forEach(function (fach) {
+    var o = unter(wurzel, fach);
+    sammle(unter(o, 'Vorlesungen'), fach, fach + '/Vorlesungen', 1);
+    sammle(unter(o, 'Tutorien'), fach, fach + '/Tutorien', 1);
+    sammle(unter(eingang, fach), fach, 'Eingang/' + fach, 2);
   });
+  return aus;
 }
 
 /* ---------- Ablage in Drive ---------- */
@@ -191,12 +248,12 @@ function mail_(betreff, text) { MailApp.sendEmail(Session.getEffectiveUser().get
 
 /* ---------- Einrichten ---------- */
 function zugaenge() {
-  var html = HtmlService.createHtmlOutput(DIALOG_).setWidth(460).setHeight(470);
+  var html = HtmlService.createHtmlOutput(DIALOG_).setWidth(460).setHeight(300);
   SpreadsheetApp.getUi().showModalDialog(html, 'Zugänge eintragen');
 }
 function zugaengeStand() {
   var p = PropertiesService.getUserProperties();
-  return { moodle: !!p.getProperty('MOODLE_TOKEN'), olat: p.getProperty('OLAT_USER') || '', stand: p.getProperty('STAND') || '' };
+  return { moodle: !!p.getProperty('MOODLE_TOKEN'), stand: p.getProperty('STAND') || '' };
 }
 function speichern(d) {
   var p = PropertiesService.getUserProperties(), aus = [];
@@ -207,11 +264,6 @@ function speichern(d) {
     var info = moodle_(t, 'core_webservice_get_site_info');
     p.setProperty('MOODLE_TOKEN', t);
     aus.push('Moodle verbunden (' + info.fullname + ').');
-  }
-  if (d.olatUser && d.olatPass) {
-    var n = olatListe_(d.olatUser.trim(), d.olatPass).length;
-    p.setProperty('OLAT_USER', d.olatUser.trim()); p.setProperty('OLAT_PASS', d.olatPass);
-    aus.push('OLAT verbunden (' + n + ' Dateien sichtbar).');
   }
   return aus.join('\n') || 'Nichts eingetragen.';
 }
@@ -245,23 +297,17 @@ function zugaengeAusTabelle() {
         aus.push('Moodle verbunden (' + info.fullname + ').');
       } else if (/\/admin\/tool\/mobile\/launch\.php/.test(v)) {
         b.getRange(r + 1, c + 1).clearContent();
-      } else if (/^s\d{7}$/i.test(v) && c + 1 < werte[r].length && String(werte[r][c + 1] === null ? '' : werte[r][c + 1]) !== '') {
-        var pw = String(werte[r][c + 1]), n = olatListe_(v, pw).length;
-        p.setProperty('OLAT_USER', v); p.setProperty('OLAT_PASS', pw); b.getRange(r + 1, c + 1, 1, 2).clearContent();
-        aus.push('OLAT verbunden (' + n + ' Dateien sichtbar).');
       }
     }
   });
   Logger.log(aus.join(' ') || 'Keine Zugänge in der Tabelle gefunden.');
   return aus.join('\n');
 }
-// Zur Fehlersuche: zeigt, welche OLAT-Ordner die WebDAV-Schnittstelle liefert (nur Namen und Antwortcodes, keine Zugangsdaten).
-function olatDiagnose() {
-  var p = PropertiesService.getUserProperties();
-  var r = UrlFetchApp.fetch(HELFER, { method: 'post', contentType: 'application/json', muteHttpExceptions: true,
-    payload: JSON.stringify({ was: 'olat-liste', schluessel: HELFER_TOR, benutzer: p.getProperty('OLAT_USER'), passwort: p.getProperty('OLAT_PASS'), diagnose: true }) });
-  var j = JSON.parse(r.getContentText() || '{}');
-  Logger.log('HTTP ' + r.getResponseCode() + ' · Antwortcodes ' + JSON.stringify(j.stati || {}) + ' · Dateien ' + (j.dateien || []).length + ' · offen ' + (j.offen || []).length + ' · Hinweise ' + JSON.stringify(j.hinweise || []) + ' · Ordner: ' + (j.ordner || []).slice(0, 80).join(' | '));
+// Probe für die Web-App: zählt die Folien, die GitHub sehen würde (ohne Schlüssel, nur im Editor).
+function lernpfadProbe() {
+  var l = folienListe_(), je = {};
+  l.forEach(function (x) { je[x.ort] = (je[x.ort] || 0) + 1; });
+  Logger.log(l.length + ' PDFs · ' + JSON.stringify(je) + ' · BigInt: ' + typeof BigInt);
 }
 function automatikAn() {
   automatikAus_();
@@ -275,11 +321,10 @@ function automatikAus_() { ScriptApp.getProjectTriggers().forEach(function (t) {
 var DIALOG_ = '<style>body{font:14px Arial,sans-serif;margin:0 4px}label{display:block;margin:12px 0 4px;font-weight:bold}input{width:100%;box-sizing:border-box;padding:7px}'
   + 'p{margin:4px 0;color:#555;font-size:12px}button{margin-top:16px;padding:8px 16px;background:#1a73e8;color:#fff;border:0;border-radius:4px;cursor:pointer}#aus{white-space:pre-wrap;margin-top:12px}</style>'
   + '<label>Moodle</label><input id="m" type="password" autocomplete="off" placeholder="moodlemobile://token=…"><p id="ms">Wert aus den Entwicklertools (Anleitung im Chat).</p>'
-  + '<label>OLAT: WebDAV-Benutzername</label><input id="u" autocomplete="off" placeholder="z. B. s1234567">'
-  + '<label>OLAT: WebDAV-Passwort</label><input id="w" type="password" autocomplete="new-password"><p>Das eigene WebDAV-Passwort aus OLAT › Einstellungen › WebDAV-Zugang.</p>'
+  + '<p>OLAT holt der Studium-Helfer in Chrome, dafür braucht es hier nichts.</p>'
   + '<button id="b" onclick="los()">Speichern und testen</button><div id="aus"></div>'
-  + '<script>google.script.run.withSuccessHandler(function(s){if(s.moodle)document.getElementById("ms").textContent="Moodle ist verbunden. Nur für einen neuen Zugang ausfüllen.";if(s.olat)document.getElementById("u").value=s.olat;}).zugaengeStand();'
+  + '<script>google.script.run.withSuccessHandler(function(s){if(s.moodle)document.getElementById("ms").textContent="Moodle ist verbunden. Nur für einen neuen Zugang ausfüllen.";}).zugaengeStand();'
   + 'function los(){var b=document.getElementById("b"),a=document.getElementById("aus");b.disabled=true;a.textContent="Prüfe …";'
-  + 'google.script.run.withSuccessHandler(function(t){a.textContent=t;b.disabled=false;document.getElementById("m").value="";document.getElementById("w").value="";})'
+  + 'google.script.run.withSuccessHandler(function(t){a.textContent=t;b.disabled=false;document.getElementById("m").value="";})'
   + '.withFailureHandler(function(e){a.textContent="Fehler: "+e.message;b.disabled=false;})'
-  + '.speichern({moodle:document.getElementById("m").value,olatUser:document.getElementById("u").value,olatPass:document.getElementById("w").value});}</script>';
+  + '.speichern({moodle:document.getElementById("m").value});}</script>';

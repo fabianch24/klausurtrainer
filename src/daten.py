@@ -1,6 +1,8 @@
 # Baut die Lerndaten der App aus den Inhaltsdateien und prüft sie.
 # Aufruf: python3 daten.py   -> schreibt ../fragen/index.json und ../fragen/<modul>.json
-# Inhalte: inhalt/<kürzel>/modul.py (Stammdaten) und inhalt/<kürzel>/vNN.py (eine Datei pro Vorlesung).
+# Inhalte: inhalt/<kürzel>/modul.py (Stammdaten) und inhalt/<kürzel>/vNN.py (eine Datei pro Vorlesung, von Hand).
+# Dazu inhalt/<kürzel>/vNN.json: automatisch erstellte Einheiten (werkzeug/vorlesung/neu.mjs). Gibt es vNN.py, gilt die.
+# Aufruf mit --liste: gibt nur die Vorlesungen je Modul als JSON aus (für den Lernpfad-Ablauf), schreibt nichts.
 import glob, importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -36,14 +38,29 @@ def modul(kz):
     m["stand"] = STAND
     m["fragen"], m["karten"], m["aussagen"], m["reihen"] = [], [], [], []
     vls = {v["nr"]: v for v in m["vorlesungen"]}
+    hand = set()
     for pfad in sorted(glob.glob(os.path.join(ordner, "v[0-9][0-9].py"))):
         e = lade(pfad, kz + "_" + os.path.basename(pfad)[:-3]).E
         if e.vl not in vls:
             raise SystemExit(f"{pfad}: Vorlesung {e.vl} fehlt in modul.py")
+        hand.add(e.vl)
         if e.recap_text:
             vls[e.vl]["recap"] = ausschreiben(e.recap_text)
         for art in ("fragen", "karten", "aussagen", "reihen"):
             m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in getattr(e, art)]
+    for pfad in sorted(glob.glob(os.path.join(ordner, "v[0-9][0-9].json"))):
+        j = json.load(open(pfad, encoding="utf-8"))
+        nr = j["meta"]["nr"]
+        if nr in hand or os.path.basename(pfad) != f"v{nr:02d}.json":
+            continue
+        vls[nr] = {**vls.get(nr, {}), **j["meta"], "auto": True}
+        if j.get("recap"):
+            vls[nr]["recap"] = ausschreiben(j["recap"])
+        if j["meta"].get("erstellt", "") > m["stand"]:
+            m["stand"] = j["meta"]["erstellt"]
+        for art in ("fragen", "karten", "aussagen", "reihen"):
+            m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in j.get(art, [])]
+    m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 
 
@@ -120,6 +137,11 @@ def pruefen(m, alle_ids):
 
 
 if __name__ == "__main__":
+    if "--liste" in sys.argv:
+        print(json.dumps({kz: {"id": m["id"], "titel": m["titel"], "format": m.get("format", {}),
+                               "vorlesungen": [{"nr": v["nr"], "titel": v["titel"], "datei": v.get("datei", ""), "auto": bool(v.get("auto"))} for v in m["vorlesungen"]]}
+                          for kz, m in ((kz, modul(kz)) for kz in REIHENFOLGE) if m}, ensure_ascii=False))
+        sys.exit(0)
     os.makedirs(OUT, exist_ok=True)
     module = [m for m in (modul(kz) for kz in REIHENFOLGE) if m]
     ids, alle_fehler, summe = set(), [], {"fragen": 0, "karten": 0, "aussagen": 0, "reihen": 0}
@@ -135,7 +157,7 @@ if __name__ == "__main__":
         if hinweise and "-v" in sys.argv: print("  Hinweise:", "; ".join(hinweise))
         elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
     pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
-    index = {"stand": STAND, "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
+    index = {"stand": max([STAND] + [m["stand"] for m in module]), "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
     print("Summe:", summe, "· Fehler:", alle_fehler or "keine")

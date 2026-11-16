@@ -1,0 +1,72 @@
+# Neue Vorlesungen → Lernpfad: Alle 6 Stunden fragt GitHub die Web-App des Google-Skripts „Studium-Abruf“ nach neuen
+# Vorlesungsfolien (Moodle über das Skript, OLAT über den Studium-Helfer in Chrome, beides landet in Google Drive › Studium).
+# Aus jeder neuen Vorlesung baut werkzeug/vorlesung/neu.mjs mit kostenlosen Modellen eine Einheit für den Lernpfad,
+# prüft sie gegen die Folien, dann laufen alle Prüfungen der App. Nur bei Grün wird gespeichert und veröffentlicht.
+# Anmeldung bei der Web-App mit dem OIDC-Ausweis dieses Workflows (id-token), ohne gemeinsames Geheimnis.
+name: Neue Vorlesungen
+on:
+  schedule:
+    - cron: "41 5,11,17,23 * * *"
+  workflow_dispatch:
+concurrency:
+  group: veroeffentlichen
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+  id-token: write
+jobs:
+  lernpfad:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      STUDIUM_URL: https://script.google.com/macros/s/AKfycbw8qGL_2ooRcPt2hhEBnpM047w_ORZHtj9-3R-qmagGQlj9CbOYD6IGIU1biz3Vfeib/exec
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: eac656a9-cb38-4ca3-a80b-2b7acb5c74a2
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Folien lesen können
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Neue Vorlesungen suchen und Einheiten bauen
+        id: neu
+        run: node werkzeug/vorlesung/neu.mjs
+      - name: Werkzeuge für die Prüfungen
+        if: steps.neu.outputs.neu == '1'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Bauen und prüfen
+        id: pruefen
+        if: steps.neu.outputs.neu == '1'
+        continue-on-error: true
+        run: bash tests/ci.sh voll
+      - name: Bei Rot verwerfen
+        if: steps.neu.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
+        run: |
+          node werkzeug/vorlesung/neu.mjs --rot
+          gh issue create --title "Lernpfad: neue Einheit nicht übernommen" --body "Die automatisch erstellte Einheit hat die Prüfungen der App nicht bestanden und wurde verworfen. Nächster Versuch beim nächsten Lauf (höchstens 3). Protokoll: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+      - name: Speichern
+        if: steps.neu.outputs.zustand == '1' || steps.neu.outputs.neu == '1'
+        run: |
+          git config user.name "Lernpfad-Automatik"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vorlesungen/verarbeitet.json src/inhalt material
+          if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
+          git commit -q -m "${{ steps.neu.outputs.nachricht }}"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+      - name: Veröffentlichen
+        if: steps.neu.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
+        run: npx --yes netlify-cli@27.16.1 deploy --prod --dir website --functions netlify/functions --site "$NETLIFY_SITE_ID" --message "Lernpfad ${GITHUB_SHA::7}"
+      - name: Live prüfen
+        if: steps.neu.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
+        run: node tests/live_check5.js

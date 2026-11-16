@@ -1,0 +1,408 @@
+// Neue Vorlesungen → Lernpfad. Läuft in GitHub Actions (.github/workflows/vorlesungen.yml), nie auf der Website.
+// 1. Fragt die Web-App des Google-Skripts „Studium-Abruf“ (werkzeug/abruf/Code.gs, doPost) nach den PDFs in den Fachordnern.
+//    Anmeldung mit dem OIDC-Ausweis dieses Workflows (kein gemeinsames Geheimnis). Adresse: STUDIUM_URL.
+// 2. Überspringt Bekanntes (vorlesungen/verarbeitet.json), Aufgabenblätter und Literatur (nach Dateiname) und Folien, die schon
+//    im Lernpfad sind (gleicher Pfad oder fast gleicher Folientext). Tutorien der Sprachwissenschaft kommen nur ins KI-Material.
+// 3. Liest die Folien (pdftotext, eine PDF-Seite = eine Folie). Ein Modell ordnet ein (Vorlesung? welche Nummer?), ein starkes
+//    Modell baut die Einheit nach Fabians Regeln (Bauplan, „Regeln für gute Aufgaben“), ein Prüfdurchgang vergleicht jede Aufgabe
+//    mit den Folien. Strittiges fliegt raus. Kostenlose Modelle: Gemini (PDF und Text), Ausweichen auf Groq (nur Text).
+// 4. Schreibt src/inhalt/<kürzel>/vNN.json und material/<kürzel>-vNN.k.txt. Bauen, Prüfen, Veröffentlichen macht der Workflow.
+// Aufruf: node werkzeug/vorlesung/neu.mjs          neue Vorlesungen verarbeiten
+//         node werkzeug/vorlesung/neu.mjs --rot    Prüfungen waren rot: neue Dateien verwerfen, als Fehler merken
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+
+export const FAECHER = { "BW-A Sb1": "sb1", "BW-A Sb2": "sb2", "FD1 Literaturdidaktik": "fd1", "FW1 Sprachwissenschaft": "fw1" };
+const GEMINI = "https://generativelanguage.googleapis.com/v1beta";
+const STARK = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
+const LEICHT = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"];
+const GRAFIKEN = ["kette", "reihe", "baum", "matrix", "stufen", "zeit", "vergleich", "kreis"];
+const MIN = { karten: 8, fragen: 6, aussagen: 5 };
+const zwei = (n) => String(n).padStart(2, "0");
+
+/* ---------- Reine Hilfen (getestet in tests/vorlesung_test.mjs) ---------- */
+
+// Urteil allein aus dem Dateinamen. null = genauer ansehen.
+export function regelUrteil(name, kz) {
+  const n = name.normalize("NFC");
+  if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return { ergebnis: kz === "fw1" ? "tutorium" : "kein-lernpfad", grund: "Tutorium" };
+  if (/aufgabe|übung|uebung|selbsteinsch|vorlage|lösung|loesung|protokoll|klausur|handout|reader|leitfaden|anleitung|formular|bogen|zulassung|termine/i.test(n))
+    return { ergebnis: "keine-vorlesung", grund: "Dateiname: Aufgabe oder Material" };
+  if (/\b(19|20)\d\d\b/.test(n) && !/vorlesung|sitzung|folien|\bv\s?\d|ev\s?\d/i.test(n)) return { ergebnis: "keine-vorlesung", grund: "Dateiname: Literatur" };
+  return null;
+}
+
+// Nummer der Sitzung aus dem Dateinamen (EV6_…, Folien zur Sitzung 05, 05 Thema …, …_V05_…, 3. Vorlesung …).
+export function nummerAusName(name) {
+  const muster = [/(?:^|[^a-z])ev\s?(\d{1,2})(?!\d)/i, /sitzung\s*(\d{1,2})(?!\d)/i, /(\d{1,2})\.?\s*vorlesung/i, /vorlesung\s*(\d{1,2})(?!\d)/i,
+    /(?:^|[_\s-])v(\d{1,2})(?=[_\s.-]|$)/i, /^(\d{1,2})(?=[\s._-])/];
+  for (const m of muster) { const t = m.exec(name); if (t && +t[1] >= 1 && +t[1] <= 40) return +t[1]; }
+  return null;
+}
+
+// Wie viel des neuen Textes steckt schon im alten? Anteil gemeinsamer Wort-Dreiergruppen (0 bis 1).
+export function aehnlichkeit(neu, alt) {
+  const gruppen = (t) => { const w = String(t).toLowerCase().match(/[a-zäöüß]{3,}/g) || [], s = new Set(); for (let i = 0; i + 2 < w.length; i++) s.add(w[i] + " " + w[i + 1] + " " + w[i + 2]); return s; };
+  const a = gruppen(neu), b = gruppen(alt);
+  if (!a.size) return 0;
+  let gemeinsam = 0; for (const g of a) if (b.has(g)) gemeinsam++;
+  return gemeinsam / a.size;
+}
+
+export function waehleNr(vorschlaege, vorhanden) {
+  for (const n of vorschlaege) if (Number.isInteger(n) && n >= 1 && n <= 40 && !vorhanden.includes(n)) return n;
+  return Math.max(0, ...vorhanden) + 1;
+}
+
+export function jsonAus(text) {
+  const t = String(text || "").replace(/^\s*```(?:json)?/i, "").replace(/```\s*$/, "");
+  const a = t.indexOf("{"), b = t.lastIndexOf("}");
+  if (a < 0 || b <= a) return null;
+  try { return JSON.parse(t.slice(a, b + 1)); } catch (e) { return null; }
+}
+
+const text = (s, max) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim().slice(0, max) : "");
+const ohneMarkdown = (s) => s.replace(/\*\*|\*|`/g, "").trim();
+
+// Folienangabe prüfen: "12", 12, "12-14", "12–14", "F12". Ergebnis: Zahl, "12–14" oder null.
+export function folie(f, folien) {
+  const z = (String(f ?? "").match(/\d+/g) || []).map(Number);
+  if (!z.length || z.length > 2 || z.some((n) => n < 1 || n > folien)) return null;
+  return z.length === 2 && z[1] > z[0] ? z[0] + "–" + z[1] : z[0];
+}
+
+// Recap säubern: nur bekannte Grafik-Typen und geschlossene Blöcke, Folienangaben im gültigen Bereich.
+export function recapSaeubern(md, folien) {
+  const zeilen = String(md || "").replace(/```[a-z]*\n?/gi, "").split("\n"), aus = [];
+  for (let i = 0; i < zeilen.length; i++) {
+    const z = zeilen[i], kopf = /^:::\s*(\S+)\s*(.*)$/.exec(z.trim());
+    if (!kopf || z.trim() === ":::") { if (z.trim() !== ":::") aus.push(z); continue; }
+    let ende = i + 1; while (ende < zeilen.length && zeilen[ende].trim() !== ":::") ende++;
+    const block = zeilen.slice(i + 1, ende);
+    if (GRAFIKEN.includes(kopf[1]) && ende < zeilen.length && block.some((x) => x.trim())) aus.push(":::" + kopf[1] + (kopf[2] ? " " + kopf[2] : ""), ...block, ":::");
+    else { if (kopf[2]) aus.push("**" + kopf[2].replace(/\*/g, "") + "**"); for (const x of block) if (x.trim()) aus.push("- " + x.replace(/^\s*[#-]\s*/, "").replace(/\s*::\s*/, ": ").replace(/\s*\|\s*/g, " · ").trim()); }
+    i = ende;
+  }
+  return aus.join("\n").replace(/\(F(\d+)(?:[–-](\d+))?\)/g, (m, a, b) => (+a >= 1 && +a <= folien && (!b || (+b > +a && +b <= folien)) ? m : ""))
+    .replace(/\n{3,}/g, "\n\n").trim().slice(0, 14000);
+}
+
+// Rohantwort des Modells → Einheit im Format der Inhaltsdateien (IDs, richtige Antworten zuerst, Folien geprüft).
+// format: { optionen: [Anzahlen], einfach: nur eine richtige Antwort }.
+export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
+  const id = (e) => `${kz}-v${nr}-${e}`, weg = [];
+  const r = roh && typeof roh === "object" ? roh : {};
+  const liste = (x) => (Array.isArray(x) ? x : []);
+  const karten = [], fragen = [], aussagen = [], reihen = [];
+  for (const k of liste(r.karten)) {
+    const vorne = text(k && k.vorne, 200), hinten = text(k && k.hinten, 500), f = folie(k && k.folie, folien);
+    if (!vorne || !hinten || f == null) { weg.push("Karte: " + (vorne || "leer")); continue; }
+    const d = { id: id("k" + zwei(karten.length + 1)), vl: nr, vorne, hinten, folie: f };
+    if (k.paar && ohneMarkdown(vorne).length <= 40 && ohneMarkdown(hinten).length <= 90) d.paar = [ohneMarkdown(vorne), ohneMarkdown(hinten)];
+    karten.push(d);
+  }
+  const erlaubt = Array.isArray(format.optionen) && format.optionen.length ? format.optionen : [4, 5, 6];
+  for (const q of liste(r.fragen)) {
+    const frage = text(q && q.frage, 700), erkl = text(q && q.erklaerung, 700), f = folie(q && q.folie, folien);
+    let richtig = liste(q && q.richtig).map((x) => text(x, 300)).filter(Boolean), falsch = liste(q && q.falsch).map((x) => text(x, 300)).filter(Boolean);
+    falsch = falsch.filter((x) => !richtig.includes(x));
+    if (format.einfach) richtig = richtig.slice(0, richtig.length === 1 ? 1 : 0);
+    const max = Math.max(...erlaubt);
+    if (richtig.length + falsch.length > max) falsch = falsch.slice(0, Math.max(0, max - richtig.length));
+    const antworten = [...richtig, ...falsch];
+    if (!frage || !erkl || f == null || !richtig.length || !falsch.length || !erlaubt.includes(antworten.length) || new Set(antworten).size !== antworten.length) { weg.push("Frage: " + (frage || "leer").slice(0, 60)); continue; }
+    const stufe = [1, 2, 3].includes(q.stufe) ? q.stufe : 2;
+    fragen.push({ id: id("f" + zwei(fragen.length + 1)), vl: nr, stufe, frage, antworten, richtig: richtig.map((_, i) => i), mehrfach: richtig.length > 1, erklaerung: erkl, folie: f });
+  }
+  for (const a of liste(r.aussagen)) {
+    const t = text(a && a.text, 400), erkl = text(a && a.erklaerung, 600), f = folie(a && a.folie, folien);
+    const wahr = a && (a.wahr === true || a.wahr === "true" || a.wahr === "wahr") ? true : a && (a.wahr === false || a.wahr === "false" || a.wahr === "falsch") ? false : null;
+    if (!t || !erkl || f == null || wahr === null) { weg.push("Aussage: " + (t || "leer").slice(0, 60)); continue; }
+    aussagen.push({ id: id("a" + zwei(aussagen.length + 1)), vl: nr, text: t, wahr, erklaerung: erkl, folie: f });
+  }
+  for (const s of liste(r.reihen)) {
+    const frage = text(s && s.frage, 300), schritte = liste(s && s.schritte).map((x) => text(x, 200)).filter(Boolean), erkl = text(s && s.erklaerung, 600), f = folie(s && s.folie, folien);
+    if (!frage || !erkl || f == null || schritte.length < 3 || schritte.length > 8 || new Set(schritte).size !== schritte.length) { weg.push("Reihenfolge: " + (frage || "leer").slice(0, 60)); continue; }
+    reihen.push({ id: id("r" + zwei(reihen.length + 1)), vl: nr, frage, schritte, erklaerung: erkl, folie: f });
+  }
+  const recap = recapSaeubern(r.recap, folien);
+  const einheit = { titel: text(r.titel, 80), datum: text(r.datum, 30), recap, karten, fragen, aussagen, reihen };
+  return { einheit, weg, genug: genug(einheit) };
+}
+export const genug = (e) => e.karten.length >= MIN.karten && e.fragen.length >= MIN.fragen && e.aussagen.length >= MIN.aussagen && e.recap.length >= 300;
+
+// Überblick in Abschnitte je ###-Überschrift (für den Prüfdurchgang), und wieder zusammen.
+export function abschnitte(recap) {
+  const teile = []; let akt = null;
+  for (const z of String(recap).split("\n")) { if (/^###\s/.test(z) || !akt) { akt = { titel: z.replace(/^###\s*/, ""), zeilen: [] }; teile.push(akt); } akt.zeilen.push(z); }
+  return teile.map((t, i) => ({ id: "u" + (i + 1), titel: t.titel, text: t.zeilen.join("\n") }));
+}
+
+// Ergebnis des Prüfdurchgangs anwenden: beanstandete Aufgaben und Abschnitte fallen weg, IDs werden neu durchgezählt.
+export function anwenden(einheit, probleme, { kz, nr }) {
+  const raus = new Set(probleme.filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => String(p.id).replace(/[^a-z0-9]/gi, "").toLowerCase()));
+  const kurz = (d) => d.id.split("-").pop();
+  const neu = (arr, b) => arr.filter((d) => !raus.has(kurz(d))).map((d, i) => ({ ...d, id: `${kz}-v${nr}-${b}${zwei(i + 1)}` }));
+  const recap = abschnitte(einheit.recap).filter((a) => !raus.has(a.id)).map((a) => a.text).join("\n").trim();
+  return { ...einheit, recap, karten: neu(einheit.karten, "k"), fragen: neu(einheit.fragen, "f"), aussagen: neu(einheit.aussagen, "a"), reihen: neu(einheit.reihen, "r"), entfernt: raus.size };
+}
+
+export const kTxt = (seiten) => seiten.map((t, i) => `## F${i + 1}\n${String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim()}`).join("\n\n") + "\n";
+const folientext = (seiten, max = 1500, gesamt = 90000) => {
+  let aus = ""; for (let i = 0; i < seiten.length && aus.length < gesamt; i++) aus += `=== Folie ${i + 1} ===\n${String(seiten[i]).replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, max)}\n`;
+  return aus;
+};
+
+/* ---------- Anweisungen an die Modelle ---------- */
+const ERZEUGEN = `Du erstellst Lernmaterial für Fabian, Lehramtsstudent (Grundschule), aus EINER Vorlesung. Grundlage sind ausschließlich die Folien (PDF und Folientext mit Markierungen „=== Folie n ===“; n ist die Seitenzahl im PDF).
+Regeln:
+1. Nur was auf den Folien steht. Nichts erfinden, kein Allgemeinwissen ergänzen, keine Prüfungsanforderungen behaupten. Fehlt etwas, lass es weg.
+2. Jede Karte, Frage, Aussage und Reihenfolge nennt in "folie" die Folie, auf der der Inhalt steht: eine Zahl ("12") oder einen Bereich ("12-14").
+3. Rollen: Karten fragen Begriffe, Definitionen, Namen, Zahlen. Auswahlfragen prüfen Anwenden und Abgrenzen, am besten mit einer kurzen Unterrichtssituation oder einem Fallbeispiel (zwei bis drei Sätze, gern mit Namen). Aussagen prüfen typische Verwechslungen.
+4. Falsche Antworten sind plausible Fehlvorstellungen: Begriffe derselben Folie oder Begriffsfamilie, der verwechselte Nachbarbegriff, die umgedrehte Richtung. Keine Unsinn-Optionen. Alle Antworten etwa gleich lang und gleich gebaut; die richtige ist nicht die längste. Absolute Wörter („immer“, „nie“) sparsam.
+5. Fragestamm so, dass man die Antwort selbst erinnern kann („Welches Prinzip zeigt sich hier?“). Erklärung: ein bis zwei Sätze, warum die Lösung stimmt und warum die verlockendste falsche Antwort nicht stimmt.
+6. Fachbegriffe genau wie auf den Folien. Mehrdeutige Begriffe auseinanderhalten (Wort: Wortform, syntaktisches Wort, Lexem; Laut: Phon, Phonem; Buchstabe: Graph, Graphem).
+7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
+Gib NUR ein JSON-Objekt zurück.`;
+
+function erzeugenAuftrag(modul, nr, titel, folien) {
+  const fmt = modul.format || {};
+  const antworten = fmt.einfach ? `Jede Frage hat genau ${(fmt.optionen || [4])[0]} Antworten, davon genau EINE richtig (Liste "richtig" mit einem Eintrag).`
+    : `Jede Frage hat ${(fmt.optionen || [4, 5, 6]).join(", ").replace(/, (\d+)$/, " oder $1")} Antworten; eine oder mehrere können richtig sein (Klausurformat: alle zutreffenden ankreuzen).`;
+  return `Kurs: ${modul.titel}. Vorlesung ${nr}${titel ? " („" + titel + "“)" : ""}, ${folien} Folien.
+Schon im Lernpfad: ${modul.vorlesungen.map((v) => v.nr + ". " + v.titel).join("; ")}. Wiederhole deren Stoff nicht.
+${antworten}
+
+Antworte mit genau diesem JSON:
+{"titel": "Thema der Vorlesung, 1 bis 4 Wörter",
+ "datum": "Datum der Sitzung, falls auf den Folien, sonst leer",
+ "recap": "Überblick in Markdown (siehe unten)",
+ "karten": [{"vorne": "Begriff oder kurze Frage", "hinten": "Definition oder Antwort, knapp", "folie": "12", "paar": true}],
+ "fragen": [{"stufe": 3, "frage": "…", "richtig": ["…"], "falsch": ["…", "…", "…"], "erklaerung": "…", "folie": "12-14"}],
+ "aussagen": [{"text": "…", "wahr": false, "erklaerung": "…", "folie": "7"}],
+ "reihen": [{"frage": "In welcher Reihenfolge …?", "schritte": ["…", "…", "…"], "erklaerung": "…", "folie": "20"}]}
+Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": true, nur wenn Vorder- und Rückseite kurz sind), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3), 10 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
+
+Überblick ("recap"): 4 bis 7 Abschnitte, jeder beginnt mit "### Überschrift". Listen mit "- ", **fett** für Fachbegriffe, Tabellen mit | Spalte | Spalte |. Folienangaben im Text als (F12) oder (F12–14).
+Dazu 2 bis 4 Grafiken, genau in dieser Form (Zeilen ohne Einrückung, außer beim Baum):
+:::vergleich Titel (F5–7)
+# Erste Seite
+- Punkt
+# Zweite Seite
+- Punkt
+:::
+:::baum Titel (F9)
+Oberbegriff
+  Unterbegriff :: kurze Erklärung
+  Unterbegriff :: kurze Erklärung
+:::
+:::kette Titel (F3)
+Erster Schritt :: Erklärung
+-> Text am Pfeil
+Zweiter Schritt :: Erklärung
+:::
+:::matrix Titel (F4)
+ | Spalte A | Spalte B
+Zeile 1 | Zelle | Zelle
+Zeile 2 | Zelle | Zelle
+:::
+:::zeit Titel (F2)
+1900 :: Ereignis
+:::
+
+Folien:
+`;
+}
+const EINORDNEN = `Du ordnest eine PDF-Datei aus einem Uni-Kurs ein. Gib NUR ein JSON-Objekt zurück.`;
+const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas?
+Gib NUR JSON zurück: {"probleme": [{"id": "f03", "urteil": "falsch" | "unbelegt" | "mehrdeutig", "grund": "kurz"}]}. Nenne nur Elemente mit echtem Problem. Ist alles in Ordnung: {"probleme": []}.`;
+
+/* ---------- Modelle ---------- */
+async function gemini(K, modelle, { system, teile, maxTokens = 32000, denken = "low" }) {
+  const key = K.env.GEMINI_API_KEY; if (!key) throw new Error("GEMINI_API_KEY fehlt");
+  let letzter = "";
+  for (const modell of modelle) {
+    let mitDenken = !!denken;
+    for (let versuch = 0; versuch < 3; versuch++) {
+      const body = { systemInstruction: { parts: [{ text: system }] }, contents: [{ role: "user", parts: teile }],
+        generationConfig: { responseMimeType: "application/json", temperature: 0.3, maxOutputTokens: maxTokens, ...(mitDenken ? { thinkingConfig: { thinkingLevel: denken } } : {}) } };
+      let r, t;
+      try { r = await K.holen(`${K.env.GEMINI_BASIS || GEMINI}/models/${modell}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key }, body: JSON.stringify(body), signal: AbortSignal.timeout(300000) }); t = await r.text(); }
+      catch (e) { letzter = modell + ": " + e.name; await K.warte(10000); continue; }
+      if (r.status === 400 && mitDenken && /thinking/i.test(t)) { mitDenken = false; versuch--; continue; }
+      if (r.status === 404 || (r.status === 400 && /model|not found|not supported/i.test(t))) { letzter = modell + ": nicht verfügbar"; break; }
+      if (r.status === 429 || r.status >= 500) { letzter = modell + ": HTTP " + r.status; await K.warte(versuch ? 60000 : 20000); continue; }
+      if (!r.ok) { letzter = modell + ": HTTP " + r.status + " " + t.slice(0, 160); break; }
+      const k = (JSON.parse(t).candidates || [])[0];
+      if (k && k.finishReason === "MAX_TOKENS") { letzter = modell + ": Antwort zu lang"; break; }
+      const daten = jsonAus(((k && k.content && k.content.parts) || []).filter((p) => !p.thought && typeof p.text === "string").map((p) => p.text).join(""));
+      if (daten) return { daten, modell };
+      letzter = modell + ": kein JSON";
+    }
+  }
+  throw new Error("Gemini: " + letzter);
+}
+async function groq(K, { system, text: inhalt, maxTokens = 16000 }) {
+  const key = K.env.GROQ_API_KEY; if (!key) throw new Error("GROQ_API_KEY fehlt");
+  for (let versuch = 0; versuch < 3; versuch++) {
+    const r = await K.holen((K.env.GROQ_BASIS || "https://api.groq.com/openai/v1") + "/chat/completions", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + key },
+      body: JSON.stringify({ model: "openai/gpt-oss-120b", messages: [{ role: "system", content: system }, { role: "user", content: inhalt }], response_format: { type: "json_object" }, max_completion_tokens: maxTokens, temperature: 0.3, reasoning_effort: "medium" }),
+      signal: AbortSignal.timeout(300000) });
+    const t = await r.text();
+    if (r.status === 429 || r.status >= 500) { await K.warte(60000); continue; }
+    if (!r.ok) throw new Error("Groq: HTTP " + r.status + " " + t.slice(0, 160));
+    const daten = jsonAus(((JSON.parse(t).choices || [])[0] || {}).message?.content);
+    if (daten) return { daten, modell: "groq/gpt-oss-120b" };
+  }
+  throw new Error("Groq: keine Antwort");
+}
+// Erst Gemini (mit PDF, wenn vorhanden), dann Groq (nur Text). Liefert {daten, modell}.
+async function frage(K, { modelle, system, text: inhalt, pdf, maxTokens }) {
+  const teile = [...(pdf && pdf.length <= 14 * 1024 * 1024 ? [{ inline_data: { mime_type: "application/pdf", data: pdf.toString("base64") } }] : []), { text: inhalt }];
+  try { return await gemini(K, modelle, { system, teile, maxTokens }); }
+  catch (e) { K.log("Gemini fiel aus (" + e.message + "), versuche Groq"); return await groq(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) }); }
+}
+
+/* ---------- Ablauf ---------- */
+async function webApp(K, body) {
+  let token = "";
+  if (K.env.ACTIONS_ID_TOKEN_REQUEST_URL) {
+    const r = await K.holen(K.env.ACTIONS_ID_TOKEN_REQUEST_URL + "&audience=studium-abruf", { headers: { authorization: "bearer " + K.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN } });
+    token = (await r.json()).value;
+  }
+  const r = await K.holen(K.env.STUDIUM_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...body, token }), redirect: "follow", signal: AbortSignal.timeout(180000) });
+  const t = await r.text(); let j;
+  try { j = JSON.parse(t); } catch (e) { throw new Error("Web-App antwortet nicht mit JSON (HTTP " + r.status + ")"); }
+  if (!j.ok) throw new Error("Web-App: " + j.fehler + (j.grund ? " (" + j.grund + ")" : ""));
+  return j;
+}
+export function pdfSeiten(datei) {
+  const r = spawnSync("pdftotext", ["-layout", "-enc", "UTF-8", datei, "-"], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+  if (r.status !== 0) throw new Error("pdftotext: " + (r.stderr || "").slice(0, 160));
+  const s = r.stdout.split("\f"); if (s.length && !s[s.length - 1].trim()) s.pop();
+  return s;
+}
+function ladeModule(wurzel) {
+  const r = spawnSync("python3", ["src/daten.py", "--liste"], { cwd: wurzel, encoding: "utf8" });
+  if (r.status !== 0) throw new Error("daten.py --liste: " + r.stderr.slice(0, 300));
+  return JSON.parse(r.stdout);
+}
+
+async function verarbeite(K, d, kz, modul) {
+  const { daten } = await webApp(K, { was: "datei", id: d.id });
+  const pdf = Buffer.from(daten, "base64"), tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "vl-")), "folien.pdf");
+  fs.writeFileSync(tmp, pdf);
+  const seiten = K.seitenAus(tmp), alles = seiten.join("\n");
+  const regel = regelUrteil(d.name, kz);
+  if (regel && regel.ergebnis === "tutorium") {
+    const nr = nummerAusName(d.name), ziel = path.join(K.wurzel, "material", `${kz}tut-v${zwei(nr || 0)}.k.txt`);
+    if (!nr) return { ergebnis: "kein-lernpfad", grund: "Tutorium ohne Nummer" };
+    if (fs.existsSync(ziel)) return { ergebnis: "schon-da", grund: "Tutorium " + nr + " ist schon im KI-Material" };
+    fs.writeFileSync(ziel, kTxt(seiten));
+    return { ergebnis: "tutorium", nr, dateien: [path.relative(K.wurzel, ziel)], neu: true, grund: "Tutorium " + nr + " ins KI-Material" };
+  }
+  if (seiten.length < 6 || alles.replace(/\s/g, "").length < 1500) return { ergebnis: "keine-vorlesung", grund: "zu kurz (" + seiten.length + " Seiten)" };
+  for (const v of modul.vorlesungen) {
+    const m = path.join(K.wurzel, "material", `${kz}-v${zwei(v.nr)}.k.txt`);
+    if (fs.existsSync(m) && aehnlichkeit(alles, fs.readFileSync(m, "utf8")) >= 0.5) return { ergebnis: "schon-da", nr: v.nr, grund: "gleiche Folien wie Vorlesung " + v.nr };
+  }
+  // Einordnen
+  const anfang = folientext([...seiten.slice(0, 4), ...(seiten.length > 4 ? [seiten[seiten.length - 1]] : [])], 700, 4000);
+  const e = (await frage(K, { modelle: LEICHT, system: EINORDNEN, maxTokens: 2000, text:
+    `Kurs: ${modul.titel}. Schon im Lernpfad: ${modul.vorlesungen.map((v) => v.nr + ". " + v.titel).join("; ")}.
+Datei: ${d.name} (${seiten.length} Seiten). Anfang (und letzte Seite):
+${anfang}
+Antworte mit {"art": "vorlesung" | "tutorium" | "aufgabe" | "literatur" | "sonstiges", "nr": Zahl oder null, "titel": "Thema, 1 bis 4 Wörter", "datum": "TT.MM.JJJJ" oder "", "entspricht": Zahl oder null}.
+vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Sitzung, wenn sie auf den Folien oder im Dateinamen steht. entspricht = Nummer einer schon vorhandenen Vorlesung, wenn diese Datei dieselbe Sitzung (dasselbe Thema) ist.` })).daten;
+  if (e.art !== "vorlesung") return { ergebnis: e.art === "tutorium" ? "kein-lernpfad" : "keine-vorlesung", grund: "Einordnung: " + e.art };
+  if (Number.isInteger(e.entspricht) && modul.vorlesungen.some((v) => v.nr === e.entspricht)) return { ergebnis: "schon-da", nr: e.entspricht, grund: "Einordnung: entspricht Vorlesung " + e.entspricht };
+  const nr = waehleNr([nummerAusName(d.name), e.nr], modul.vorlesungen.map((v) => v.nr));
+  // Einheit bauen (ein Versuch mit Korrektur, falls zu wenig brauchbar ist)
+  let { daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length) + folientext(seiten) });
+  let bau = baueEinheit(roh, { kz, nr, folien: seiten.length, format: modul.format });
+  if (!bau.genug || bau.weg.length > 6) {
+    K.log(`Erster Entwurf unbrauchbar (${bau.weg.length} verworfen), Korrektur`);
+    ({ daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length) +
+      `\nDein letzter Entwurf hatte Fehler bei: ${bau.weg.slice(0, 12).join("; ")}. Halte Format, Antwortzahl und Folienangaben genau ein.\n\n` + folientext(seiten) }));
+    bau = baueEinheit(roh, { kz, nr, folien: seiten.length, format: modul.format });
+  }
+  if (!bau.genug) throw new Error(`zu wenig brauchbare Aufgaben (Karten ${bau.einheit.karten.length}, Fragen ${bau.einheit.fragen.length}, Aussagen ${bau.einheit.aussagen.length})`);
+  // Prüfen
+  const E = bau.einheit, kurz = (x) => x.id.split("-").pop();
+  const elemente = [
+    ...E.karten.map((k) => `[${kurz(k)}] Karte: ${k.vorne} → ${k.hinten} (Folie ${k.folie})`),
+    ...E.fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage} | richtig: ${f.antworten.filter((_, i) => f.richtig.includes(i)).join(" / ")} | falsch: ${f.antworten.filter((_, i) => !f.richtig.includes(i)).join(" / ")} | Erklärung: ${f.erklaerung} (Folie ${f.folie})`),
+    ...E.aussagen.map((a) => `[${kurz(a)}] Aussage (${a.wahr ? "wahr" : "falsch"}): ${a.text} | Erklärung: ${a.erklaerung} (Folie ${a.folie})`),
+    ...E.reihen.map((r) => `[${kurz(r)}] Reihenfolge: ${r.frage}: ${r.schritte.join(" → ")} (Folie ${r.folie})`),
+    ...abschnitte(E.recap).map((a) => `[${a.id}] Überblick-Abschnitt: ${a.text.replace(/\n/g, " ").slice(0, 900)}`)].join("\n");
+  const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
+  const probleme = Array.isArray(p.daten.probleme) ? p.daten.probleme : [];
+  const fertig = anwenden(E, probleme, { kz, nr });
+  if (!genug(fertig)) throw new Error(`nach der Prüfung zu wenig übrig (${probleme.length} beanstandet)`);
+  const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
+    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell }, entfernt: fertig.entfernt };
+  const ziel = path.join(K.wurzel, "src", "inhalt", kz, `v${zwei(nr)}.json`), mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
+  fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen }, null, 1) + "\n");
+  fs.writeFileSync(mat, kTxt(seiten));
+  return { ergebnis: "einheit", nr, titel: meta.titel, neu: true, dateien: [path.relative(K.wurzel, ziel), path.relative(K.wurzel, mat)],
+    grund: `${fertig.karten.length} Karten, ${fertig.fragen.length} Fragen, ${fertig.aussagen.length} Aussagen, ${fertig.reihen.length} Reihenfolgen · ${fertig.entfernt} beim Prüfen entfernt` };
+}
+
+export async function lauf(K) {
+  const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
+  const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
+  const module = K.ladeModule(K.wurzel), { dateien } = await webApp(K, { was: "liste" });
+  const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...x, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
+  let geaendert = false; const kandidaten = [], bericht = [], neu = [];
+  for (const d of dateien) {
+    const kz = FAECHER[d.fach], alt = zustand.dateien[d.id];
+    if (!kz || (alt && (alt.ergebnis !== "fehler" || alt.versuche >= 3))) continue;
+    const modul = module[kz]; if (!modul) continue;
+    if (modul.vorlesungen.some((v) => v.datei === d.ort + "/" + d.name)) { merke(d, { ergebnis: "schon-da", grund: "Datei ist im Lernpfad" }); continue; }
+    const regel = regelUrteil(d.name, kz);
+    if (regel && regel.ergebnis !== "tutorium") { merke(d, regel); bericht.push(`${d.name}: ${regel.grund}`); continue; }
+    kandidaten.push({ d, kz });
+  }
+  kandidaten.sort((a, b) => a.d.erstellt - b.d.erstellt);
+  const max = Number(K.env.VORLESUNG_MAX) || 4;
+  for (const { d, kz } of kandidaten.slice(0, max)) {
+    K.log("Verarbeite", d.ort + "/" + d.name);
+    try {
+      const x = await verarbeite(K, d, kz, module[kz]);
+      merke(d, x); bericht.push(`${d.name}: ${x.grund}`);
+      if (x.neu) { neu.push({ id: d.id, kz, nr: x.nr, ergebnis: x.ergebnis, titel: x.titel, dateien: x.dateien }); if (x.ergebnis === "einheit") module[kz].vorlesungen.push({ nr: x.nr, titel: x.titel, datei: d.ort + "/" + d.name }); }
+    } catch (e) { merke(d, { ergebnis: "fehler", grund: String(e.message).slice(0, 300) }); bericht.push(`${d.name}: FEHLER ${e.message}`); K.log("Fehler:", e.message); }
+  }
+  if (kandidaten.length > max) bericht.push(`${kandidaten.length - max} weitere Dateien kommen beim nächsten Lauf.`);
+  if (geaendert) { fs.mkdirSync(path.dirname(zustandPfad), { recursive: true }); fs.writeFileSync(zustandPfad, JSON.stringify(zustand, null, 1) + "\n"); }
+  fs.writeFileSync(path.join(K.wurzel, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu, bericht }, null, 1) + "\n");
+  const einheiten = neu.filter((x) => x.ergebnis === "einheit");
+  const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt" : neu.length ? "Lernpfad: Tutorium ins KI-Material" : "Lernpfad: Stand der Folien";
+  K.ausgabe({ neu: neu.length ? "1" : "0", zustand: geaendert ? "1" : "0", nachricht });
+  K.log(bericht.length ? bericht.join("\n") : "Nichts Neues.");
+  return { neu, bericht };
+}
+
+// Tests waren rot: die neuen Dateien des letzten Laufs verwerfen und als Fehler merken (höchstens 3 Versuche je Datei).
+export function rot(wurzel) {
+  const lauf = JSON.parse(fs.readFileSync(path.join(wurzel, "vorlesungen", "letzter-lauf.json"), "utf8"));
+  const zp = path.join(wurzel, "vorlesungen", "verarbeitet.json"), z = JSON.parse(fs.readFileSync(zp, "utf8"));
+  for (const x of lauf.neu) {
+    for (const f of x.dateien || []) fs.rmSync(path.join(wurzel, f), { force: true });
+    const alt = z.dateien[x.id] || {}; z.dateien[x.id] = { ...alt, ergebnis: "fehler", grund: "Prüfungen der App waren rot", versuche: (alt.versuche || 0) + 1 };
+  }
+  fs.writeFileSync(zp, JSON.stringify(z, null, 1) + "\n");
+  return lauf.neu.length;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+  const wurzel = process.cwd(), env = process.env;
+  const ausgabe = (o) => { if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${String(v).replace(/\n/g, " ")}`).join("\n") + "\n"); };
+  if (process.argv.includes("--rot")) { console.log("[vorlesung] verworfen:", rot(wurzel)); process.exit(0); }
+  if (!env.STUDIUM_URL) { console.log("[vorlesung] STUDIUM_URL fehlt"); process.exit(2); }
+  lauf({ env, wurzel, holen: fetch, warte: (ms) => new Promise((r) => setTimeout(r, ms)), log: (...x) => console.log("[vorlesung]", ...x), seitenAus: pdfSeiten, ladeModule, ausgabe })
+    .then((r) => { if (env.GITHUB_STEP_SUMMARY) fs.appendFileSync(env.GITHUB_STEP_SUMMARY, "### Neue Vorlesungen\n" + (r.bericht.map((b) => "- " + b).join("\n") || "Nichts Neues.") + "\n"); })
+    .catch((e) => { console.error("[vorlesung] Abbruch:", e.message); process.exit(1); });
+}
