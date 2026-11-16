@@ -3,7 +3,7 @@
    INFERRED = geschlossen, AMBIGUOUS = unsicher). Nach jeder Antwort schlägt die KI-Zentrale neue Knoten und Kanten vor (Schritt
    „merken“), die App führt sie hier zusammen. Vor einer Frage im Bereich „Allgemein“ geht der passende Ausschnitt mit (gdAuszug).
    Nur für den vollen Zugang (Fabian). Gespeichert in Firestore unter nutzer/<uid>/daten/ki-gedaechtnis, Kopie im Browser.
-   Gruppen: Label Propagation (graphify nimmt Leiden), Bild: einfache Kräfte-Anordnung, beides ohne fremde Bibliothek. */
+   Gruppen: Label Propagation (graphify nimmt Leiden), Bild: Kräfte-Anordnung in 3D, drehbar, mit Pfad, beides ohne fremde Bibliothek. */
 const GD_MAX = { knoten: 600, kanten: 1500 };
 const gdLeer = () => ({ v: 1, knoten: {}, kanten: [], t: 0, uid: null });
 S.gd = { netz: ls.get("kt-ki-netz", null) || gdLeer(), aktiv: ls.get("kt-ki-merken", true), zeig: false, offen: null };
@@ -120,30 +120,116 @@ function gdGruppen(ids, kanten) { // Label Propagation: jeder Knoten übernimmt 
   }
   return lab;
 }
-function gdAnordnen(ids, kanten, B, H) { // Fruchterman-Reingold, reicht für bis zu 120 Knoten
-  const n = ids.length, pos = new Map(), k = Math.sqrt((B * H) / Math.max(1, n)) * 0.8;
-  ids.forEach((id, i) => { const w = (2 * Math.PI * i) / Math.max(1, n); pos.set(id, { x: B / 2 + Math.cos(w) * B * 0.32 + (i % 7), y: H / 2 + Math.sin(w) * H * 0.32 + (i % 5) }); });
-  let temp = B / 9;
-  for (let it = 0; it < 200; it++) {
-    const d = new Map(ids.map((id) => [id, { x: 0, y: 0 }]));
+function gdAnordnen3(ids, kanten) { // Fruchterman-Reingold in drei Dimensionen, Würfel von -1 bis 1, reicht für bis zu 120 Knoten
+  const n = ids.length, pos = new Map(), k = 2.4 / Math.cbrt(Math.max(1, n)), gold = Math.PI * (3 - Math.sqrt(5));
+  ids.forEach((id, i) => { const y = 1 - (2 * (i + 0.5)) / Math.max(1, n), r = Math.sqrt(Math.max(0, 1 - y * y)), w = gold * i; pos.set(id, { x: Math.cos(w) * r, y, z: Math.sin(w) * r }); });
+  let temp = 0.3;
+  for (let it = 0; it < 220; it++) {
+    const d = new Map(ids.map((id) => [id, { x: 0, y: 0, z: 0 }]));
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
-      const a = pos.get(ids[i]), b = pos.get(ids[j]); let dx = a.x - b.x, dy = a.y - b.y;
-      const dist = Math.max(0.5, Math.hypot(dx, dy)), f = (k * k) / dist; dx /= dist; dy /= dist;
-      d.get(ids[i]).x += dx * f; d.get(ids[i]).y += dy * f; d.get(ids[j]).x -= dx * f; d.get(ids[j]).y -= dy * f;
+      const a = pos.get(ids[i]), b = pos.get(ids[j]); let dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
+      const dist = Math.max(0.01, Math.hypot(dx, dy, dz)), f = (k * k) / dist; dx /= dist; dy /= dist; dz /= dist;
+      const p = d.get(ids[i]), q = d.get(ids[j]); p.x += dx * f; p.y += dy * f; p.z += dz * f; q.x -= dx * f; q.y -= dy * f; q.z -= dz * f;
     }
     for (const e of kanten) {
-      const a = pos.get(e.von), b = pos.get(e.zu); let dx = a.x - b.x, dy = a.y - b.y;
-      const dist = Math.max(0.5, Math.hypot(dx, dy)), f = (dist * dist) / k; dx /= dist; dy /= dist;
-      d.get(e.von).x -= dx * f; d.get(e.von).y -= dy * f; d.get(e.zu).x += dx * f; d.get(e.zu).y += dy * f;
+      const a = pos.get(e.von), b = pos.get(e.zu); let dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z;
+      const dist = Math.max(0.01, Math.hypot(dx, dy, dz)), f = (dist * dist) / k; dx /= dist; dy /= dist; dz /= dist;
+      const p = d.get(e.von), q = d.get(e.zu); p.x -= dx * f; p.y -= dy * f; p.z -= dz * f; q.x += dx * f; q.y += dy * f; q.z += dz * f;
     }
     for (const id of ids) {
-      const p = pos.get(id), v = d.get(id), len = Math.max(0.01, Math.hypot(v.x, v.y));
-      p.x = Math.min(B - 40, Math.max(40, p.x + (v.x / len) * Math.min(len, temp)));
-      p.y = Math.min(H - 16, Math.max(26, p.y + (v.y / len) * Math.min(len, temp)));
+      const p = pos.get(id), v = d.get(id), len = Math.max(0.0001, Math.hypot(v.x, v.y, v.z)), m = Math.min(len, temp) / len;
+      p.x += v.x * m; p.y += v.y * m; p.z += v.z * m;
     }
-    temp *= 0.97;
+    temp *= 0.965;
   }
+  const mitte = { x: 0, y: 0, z: 0 }; for (const p of pos.values()) { mitte.x += p.x / n; mitte.y += p.y / n; mitte.z += p.z / n; }
+  const radien = []; for (const p of pos.values()) { p.x -= mitte.x; p.y -= mitte.y; p.z -= mitte.z; radien.push(Math.hypot(p.x, p.y, p.z)); }
+  radien.sort((a, b) => a - b);
+  const mass = Math.max(0.0001, radien[Math.floor((radien.length - 1) * 0.85)]); // Ausreißer sollen nicht alles in die Mitte drücken
+  for (const p of pos.values()) { const r = Math.hypot(p.x, p.y, p.z) / mass, f = r > 1.15 ? 1.15 / r : 1; p.x *= f / mass; p.y *= f / mass; p.z *= f / mass; }
   return pos;
+}
+// 3D-Netz auf einer Zeichenfläche: Ziehen dreht (auf dem Handy waagerecht, damit die Seite senkrecht scrollen kann),
+// langsames Kreisen (nicht bei „Bewegung reduzieren“), Antippen wählt den nächsten Knoten. Der gewählte Pfad leuchtet.
+function gdNetz3(ids, kanten, farbe, grad, sel, beschriftet, B, H) {
+  const N = S.gd.netz, sig = ids.join(",") + "|" + kanten.map((e) => e.von + ">" + e.zu).join(",");
+  if (!S.gd.lage3 || S.gd.lage3.sig !== sig) S.gd.lage3 = { sig, pos: gdAnordnen3(ids, kanten) };
+  const pos = S.gd.lage3.pos, blick = S.gd.blick || (S.gd.blick = { yaw: 0.6, pitch: -0.3 }), dpr = Math.min(2, window.devicePixelRatio || 1);
+  const c = h("canvas", { class: "gd-netz gd-3d", role: "img", "data-k": "gd-3d", width: Math.round(B * dpr), height: Math.round(H * dpr),
+    "aria-label": "Netz mit " + ids.length + " Knoten und " + kanten.length + " Verbindungen, drehbar. Knoten auswählen über die Liste darunter." });
+  const pfad = (S.gd.pfad || []).filter((id) => N.knoten[id]), pfadKante = new Set(); for (let i = 1; i < pfad.length; i++) { pfadKante.add(pfad[i - 1] + ">" + pfad[i]); pfadKante.add(pfad[i] + ">" + pfad[i - 1]); }
+  const nachbarn = new Set(); if (sel) for (const e of kanten) { if (e.von === sel) nachbarn.add(e.zu); if (e.zu === sel) nachbarn.add(e.von); }
+  const css = getComputedStyle(document.documentElement), wert = (v) => (String(v).startsWith("var(") ? css.getPropertyValue(String(v).slice(4, -1)).trim() : v) || "#888";
+  const F = { linie: wert("var(--linie-2)"), blau: wert("var(--blau)"), tinte: wert("var(--tinte)"), papier: wert("var(--papier)"), blatt: wert("var(--blatt)") }, fc = new Map(ids.map((id) => [id, wert(farbe(id))]));
+  const schrift = "600 11px " + (css.getPropertyValue("--font-body").trim() || "sans-serif");
+  let proj = new Map();
+  const zeichne = () => {
+    const ctx = c.getContext("2d"); if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, B, H);
+    const cy = Math.cos(blick.yaw), sy = Math.sin(blick.yaw), cp = Math.cos(blick.pitch), sp = Math.sin(blick.pitch), R = Math.min(B, H) * 0.4, D = 3.4;
+    proj = new Map();
+    for (const id of ids) {
+      const p = pos.get(id), x1 = p.x * cy + p.z * sy, z1 = -p.x * sy + p.z * cy, y2 = p.y * cp - z1 * sp, z2 = p.y * sp + z1 * cp, f = D / (D - z2);
+      proj.set(id, { x: B / 2 + x1 * R * f, y: H / 2 + y2 * R * f, f, z: z2, r: 0 });
+    }
+    const tiefe = (z) => Math.min(1, Math.max(0, (z + 1) / 2));
+    for (const e of kanten) {
+      const a = proj.get(e.von), b = proj.get(e.zu), aufPfad = pfadKante.has(e.von + ">" + e.zu), an = aufPfad || (sel && (e.von === sel || e.zu === sel));
+      ctx.globalAlpha = an ? 1 : 0.25 + 0.45 * tiefe((a.z + b.z) / 2); ctx.strokeStyle = an ? F.blau : F.linie; ctx.lineWidth = aufPfad ? 3.2 : an ? 2.2 : 1.2;
+      ctx.setLineDash(e.k !== "EXTRACTED" ? [4, 4] : []); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    const reihe = [...ids].sort((a, b) => proj.get(a).z - proj.get(b).z);
+    for (const id of reihe) {
+      const q = proj.get(id); q.r = (5 + Math.min(9, (grad[id] || 0) * 1.3)) * q.f;
+      ctx.globalAlpha = id === sel || nachbarn.has(id) ? 1 : 0.4 + 0.6 * tiefe(q.z);
+      ctx.fillStyle = fc.get(id); ctx.beginPath(); ctx.arc(q.x, q.y, q.r, 0, 2 * Math.PI); ctx.fill();
+      ctx.lineWidth = id === sel ? 3 : 1.5; ctx.strokeStyle = id === sel ? F.tinte : F.blatt; ctx.stroke();
+    }
+    ctx.globalAlpha = 1; ctx.font = schrift; ctx.textAlign = "center"; ctx.textBaseline = "alphabetic"; ctx.lineJoin = "round";
+    const rang = (id) => (id === sel ? 0 : pfad.includes(id) ? 1 : nachbarn.has(id) ? 2 : 3), belegt = [];
+    const kandidaten = ids.filter((id) => id === sel || pfad.includes(id) || nachbarn.has(id) || beschriftet.has(id)).sort((a, b) => rang(a) - rang(b) || proj.get(b).z - proj.get(a).z);
+    for (const id of kandidaten) {
+      const q = proj.get(id), name = N.knoten[id].n, t = name.length > 20 ? name.slice(0, 19) + "…" : name, w = ctx.measureText(t).width;
+      const x = Math.min(B - w / 2 - 4, Math.max(w / 2 + 4, q.x)), y = Math.max(14, q.y - q.r - 5), box = { l: x - w / 2 - 2, r: x + w / 2 + 2, o: y - 11, u: y + 3 };
+      if (id !== sel && belegt.some((b) => box.l < b.r && box.r > b.l && box.o < b.u && box.u > b.o)) continue; // keine Schrift über Schrift
+      belegt.push(box);
+      ctx.lineWidth = 3; ctx.strokeStyle = F.papier; ctx.strokeText(t, x, y); ctx.fillStyle = F.tinte; ctx.fillText(t, x, y);
+    }
+  };
+  let zug = null;
+  const ruhe = () => { S.gd.ruhe = Date.now() + 5000; };
+  c.addEventListener("pointerdown", (ev) => { zug = { x: ev.clientX, y: ev.clientY, yaw: blick.yaw, pitch: blick.pitch, weit: false }; ruhe(); });
+  c.addEventListener("pointermove", (ev) => {
+    if (!zug) return;
+    const dx = ev.clientX - zug.x, dy = ev.clientY - zug.y;
+    if (Math.abs(dx) + Math.abs(dy) > 5) zug.weit = true;
+    blick.yaw = zug.yaw + dx * 0.01; if (ev.pointerType === "mouse") blick.pitch = Math.max(-1.3, Math.min(1.3, zug.pitch + dy * 0.01));
+    ruhe(); zeichne();
+  });
+  c.addEventListener("pointercancel", () => { zug = null; });
+  c.addEventListener("pointerup", (ev) => {
+    const war = zug; zug = null; if (!war || war.weit) return;
+    const box = c.getBoundingClientRect(), x = ((ev.clientX - box.left) * B) / box.width, y = ((ev.clientY - box.top) * H) / box.height;
+    let best = null, bd = 1e9; for (const [id, q] of proj) { const dd = Math.hypot(q.x - x, q.y - y); if (dd < Math.max(16, q.r + 6) && dd < bd) { bd = dd; best = id; } }
+    gdWaehle(best === S.gd.offen ? null : best, false);
+  });
+  zeichne();
+  const still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const schritt = () => {
+    if (!c.isConnected) return;
+    if (!still && !zug && Date.now() > (S.gd.ruhe || 0) && document.visibilityState === "visible") { blick.yaw += 0.0025; zeichne(); }
+    requestAnimationFrame(schritt);
+  };
+  requestAnimationFrame(schritt);
+  return c;
+}
+// Auswählen: über eine Beziehung geht der Pfad weiter (zurück, wenn der Knoten schon darin ist), sonst beginnt er neu.
+function gdWaehle(id, weiter) {
+  if (!id) { S.gd.offen = null; S.gd.pfad = []; render(); return; }
+  const pfad = S.gd.pfad || [], i = pfad.indexOf(id);
+  S.gd.pfad = !weiter ? [id] : i >= 0 ? pfad.slice(0, i + 1) : [...pfad, id].slice(-8);
+  S.gd.offen = id; render();
 }
 const GD_FARBEN = ["var(--blau)", "var(--gruen)", "var(--orange)", "var(--rot)", "var(--radierer)", "var(--gelb-tief)", "var(--tinte-3)"];
 const GD_TYP = { person: "Person", ort: "Ort", organisation: "Organisation", projekt: "Projekt", fach: "Fach", konzept: "Begriff", vorliebe: "Vorliebe", ziel: "Ziel", termin: "Termin", aufgabe: "Aufgabe", ding: "Sonstiges" };
@@ -162,16 +248,9 @@ function gdAnsicht() {
   const farbe = (id) => GD_FARBEN[gliste.indexOf(gruppen.get(id)) % GD_FARBEN.length];
   // Breite wie der Platz auf dem Bildschirm, damit die Schrift im Bild lesbar bleibt (Handy: schmal und höher)
   const platz = Math.max(300, Math.min(640, (($app && $app.clientWidth) || 640) - 40)), B = Math.round(platz), H = B < 500 ? 440 : 400;
-  const pos = gdAnordnen(ids, kanten, B, H), sel = S.gd.offen && N.knoten[S.gd.offen] ? S.gd.offen : null;
-  const beschriftet = new Set(ids.slice(0, B < 500 ? 10 : 30)); if (sel) beschriftet.add(sel);
-  const netz = s("svg", { class: "gd-netz", viewBox: "0 0 " + B + " " + H, role: "img", "aria-label": "Netz mit " + ids.length + " Knoten und " + kanten.length + " Verbindungen" },
-    kanten.map((e) => { const a = pos.get(e.von), b = pos.get(e.zu);
-      return s("line", { class: "gd-kante" + (e.k !== "EXTRACTED" ? " unsicher" : "") + (sel && (e.von === sel || e.zu === sel) ? " an" : ""), x1: a.x.toFixed(1), y1: a.y.toFixed(1), x2: b.x.toFixed(1), y2: b.y.toFixed(1) }); }),
-    ids.map((id) => { const p = pos.get(id), r = 6 + Math.min(10, (grad[id] || 0) * 1.5), name = N.knoten[id].n;
-      return s("g", { class: "gd-knoten" + (id === sel ? " an" : ""), "data-id": id, transform: "translate(" + p.x.toFixed(1) + " " + p.y.toFixed(1) + ")" },
-        s("title", null, name), s("circle", { r, fill: farbe(id) }),
-        beschriftet.has(id) ? s("text", { y: -r - 5, "text-anchor": p.x < B * 0.22 ? "start" : p.x > B * 0.78 ? "end" : "middle", x: p.x < B * 0.22 ? -r : p.x > B * 0.78 ? r : 0 }, name.length > 20 ? name.slice(0, 19) + "…" : name) : null); }));
-  netz.addEventListener("click", (ev) => { const g = ev.target.closest && ev.target.closest("[data-id]"); S.gd.offen = g ? g.getAttribute("data-id") : null; render(); });
+  const sel = S.gd.offen && N.knoten[S.gd.offen] ? S.gd.offen : null;
+  const beschriftet = new Set(ids.slice(0, B < 500 ? 8 : 20)); if (sel) beschriftet.add(sel);
+  const netz = gdNetz3(ids, kanten, farbe, grad, sel, beschriftet, B, H);
   const wichtig = ids.slice(0, 8);
   let detail = null;
   if (sel) {
@@ -181,13 +260,17 @@ function gdAnsicht() {
       (k.a || []).length ? h("p", { class: "mini leise" }, "Auch: " + k.a.join(", ")) : null,
       (k.f || []).length ? h("ul", { class: "klein" }, k.f.map((f) => h("li", null, f))) : null,
       beziehungen.length ? h("ul", { class: "klein gd-bez" }, beziehungen.map((e) => h("li", null,
-        e.von === sel ? [k.n, " ", h("em", null, e.rel), " ", h("button", { class: "ki-quelle", type: "button", onclick: () => { S.gd.offen = e.zu; render(); } }, N.knoten[e.zu].n)]
-          : [h("button", { class: "ki-quelle", type: "button", onclick: () => { S.gd.offen = e.von; render(); } }, N.knoten[e.von].n), " ", h("em", null, e.rel), " ", k.n],
+        e.von === sel ? [k.n, " ", h("em", null, e.rel), " ", h("button", { class: "ki-quelle", type: "button", onclick: () => gdWaehle(e.zu, true) }, N.knoten[e.zu].n)]
+          : [h("button", { class: "ki-quelle", type: "button", onclick: () => gdWaehle(e.von, true) }, N.knoten[e.von].n), " ", h("em", null, e.rel), " ", k.n],
         e.k !== "EXTRACTED" ? h("span", { class: "mini leiser" }, e.k === "INFERRED" ? " (geschlossen)" : " (unsicher)") : null))) : null,
       sel !== "fabian" ? knopf("Vergessen", () => gdLoeschen(sel), "gd-loeschen", "klein zweit") : null);
   }
   return h("section", { class: "blatt stapel gd-box", "data-k": "gd-box" }, kopf,
     h("div", { class: "gd-rahmen" }, netz),
-    h("div", { class: "chips" }, wichtig.map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-chip-" + id, onclick: () => { S.gd.offen = id === sel ? null : id; render(); } }, N.knoten[id].n))),
+    h("p", { class: "mini leise gd-hinweis" }, "Ziehen dreht das Netz · Antippen wählt einen Knoten · über die Beziehungen gehst du einen Pfad entlang"),
+    (S.gd.pfad || []).filter((id) => N.knoten[id]).length > 1 ? h("div", { class: "gd-pfad", "data-k": "gd-pfad" }, h("span", { class: "mini leise" }, "Pfad:"),
+      S.gd.pfad.filter((id) => N.knoten[id]).map((id, i, liste) => [h("button", { class: "ki-quelle" + (id === sel ? " an" : ""), type: "button", onclick: () => gdWaehle(id, true) }, N.knoten[id].n),
+        i < liste.length - 1 ? h("span", { class: "mini leiser", "aria-hidden": "true" }, "›") : null])) : null,
+    h("div", { class: "chips" }, wichtig.map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-chip-" + id, onclick: () => gdWaehle(id === sel ? null : id, false) }, N.knoten[id].n))),
     detail, schalter);
 }

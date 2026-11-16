@@ -635,6 +635,9 @@ a.ki-quelle { display: inline; }
 .gd-box { gap: 10px; }
 .gd-rahmen { border: 2px solid var(--linie); border-radius: 12px; background: var(--papier); overflow: hidden; }
 .gd-netz { display: block; width: 100%; height: auto; max-height: 420px; }
+.gd-3d { max-height: none; touch-action: pan-y; cursor: grab; } .gd-3d:active { cursor: grabbing; }
+.gd-hinweis { margin: -4px 0 0; }
+.gd-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .gd-kante { stroke: var(--linie-2); stroke-width: 1.4; }
 .gd-kante.unsicher { stroke-dasharray: 4 4; }
 .gd-kante.an { stroke: var(--blau); stroke-width: 2.4; }
