@@ -102,5 +102,10 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const r = V.anwenden(E, [{ id: "fw1-v6-k01", urteil: "falsch" }, { id: "[A2]", urteil: "unbelegt" }, { id: "U2", urteil: "falsch" }, { id: "f1", urteil: "ok" }], { kz: "fw1", nr: 6 });
   ok(r.karten.length === 1 && r.karten[0].id === "fw1-v6-k01" && r.aussagen.length === 1 && r.fragen.length === 1 && r.recap === "### A\nx" && r.entfernt === 3, "Prüfergebnis mit Kennungen wie fw1-v6-k01, [A2], U2 wird angewendet");
 }
+{ // Tabellen im Überblick werden zur Matrix (lange Wörter ragten bei 360 px aus der Tabellenzelle)
+  const md = "### Formen (F3)\n| Differenzierungsform | Beispiel |\n|---|---|\n| innere | Niveaus |\n\n:::matrix Alt (F2)\n | Laut | Schrift\nPhon | a | b\n:::";
+  const r = V.recapSaeubern(md, 10);
+  ok(r.includes(":::matrix\nDifferenzierungsform | Beispiel\ninnere | Niveaus\n:::") && !/\|\s*-{2,}/.test(r) && r.includes(" | Laut | Schrift"), "Markdown-Tabelle wird Matrix, vorhandene Matrix bleibt unverändert");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

@@ -74,8 +74,25 @@ export function folie(f, folien) {
 }
 
 // Recap säubern: nur bekannte Grafik-Typen und geschlossene Blöcke, Folienangaben im gültigen Bereich.
+// Markdown-Tabellen werden zur Grafik „matrix“: Deren Spalten sind nie schmaler als das längste Wort und scrollen auf dem
+// Handy seitlich. In einer normalen Tabelle ragen lange Wörter wie „Differenzierungsform“ bei 360 px aus der Zelle.
+export function tabellenAlsMatrix(zeilen) {
+  const aus = []; let imBlock = false;
+  for (let i = 0; i < zeilen.length; i++) {
+    const t = zeilen[i].trim();
+    if (t.startsWith(":::")) imBlock = t !== ":::"; // ":::typ" öffnet, ":::" schließt
+    if (imBlock || t === ":::" || !t.startsWith("|")) { aus.push(zeilen[i]); continue; }
+    let ende = i; while (ende < zeilen.length && zeilen[ende].trim().startsWith("|")) ende++;
+    const reihen = zeilen.slice(i, ende).map((z) => z.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim()))
+      .filter((r) => !r.every((c) => /^:?-{2,}:?$/.test(c) || !c));
+    if (reihen.length >= 2 && reihen[0].length >= 2) aus.push(":::matrix", ...reihen.map((r) => r.join(" | ")), ":::");
+    else for (const r of reihen) aus.push("- " + r.filter(Boolean).join(" · "));
+    i = ende - 1;
+  }
+  return aus;
+}
 export function recapSaeubern(md, folien) {
-  const zeilen = String(md || "").replace(/```[a-z]*\n?/gi, "").split("\n"), aus = [];
+  const zeilen = tabellenAlsMatrix(String(md || "").replace(/```[a-z]*\n?/gi, "").split("\n")), aus = [];
   for (let i = 0; i < zeilen.length; i++) {
     const z = zeilen[i], kopf = /^:::\s*(\S+)\s*(.*)$/.exec(z.trim());
     if (!kopf || z.trim() === ":::") { if (z.trim() !== ":::") aus.push(z); continue; }
