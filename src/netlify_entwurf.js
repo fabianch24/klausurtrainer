@@ -1,3 +1,4 @@
+// ⚠️ NOTLÖSUNG (nur historisch, wird künftig nicht mehr im Produktions-Workflow verwendet).
 // Legt bei Netlify einen ENTWURF an (Website + Funktion), ohne Netlify-Zugangsdaten außerhalb des Browsers.
 // Wird NICHT von der Website geladen. Läuft in Fabians Browser auf app.netlify.com (dort ist er angemeldet), eingefügt von Claude:
 //   1. Auf https://app.netlify.com/projects/prufungstrainer/deploys ein Datei-Feld <input type=file multiple id="claude-zip"> einsetzen

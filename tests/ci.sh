@@ -7,6 +7,7 @@ cd "$(dirname "$0")/.."
 ART=${1:-voll}
 python3 src/bauen.py alles
 python3 src/ki_material.py
+bash tests/test_external_fetch.sh
 node tests/ki_kern_test.mjs
 node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
 if [ "$ART" = "voll" ]; then

@@ -41,6 +41,103 @@ def recap_abschnitte(recap):
     if zeilen: yield titel, sauber("\n".join(zeilen))
 
 
+def fetch_moodle_files(token, course_id):
+    """Ruft Dateien über die offizielle Moodle-App-API (webservice/rest/server.php) ab."""
+    if not token or not course_id:
+        return []
+    import urllib.request
+    import urllib.parse
+    url = f"https://moodle.uni-potsdam.de/webservice/rest/server.php?wstoken={token}&wsfunction=core_course_get_contents&courseid={course_id}&moodlewsrestformat=json"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            files = []
+            if isinstance(data, list):
+                for section in data:
+                    for mod in section.get("modules", []):
+                        if mod.get("modname") == "resource" or mod.get("modname") == "folder":
+                            for content in mod.get("contents", []):
+                                if content.get("fileurl"):
+                                    files.append({
+                                        "name": content.get("filename"),
+                                        "url": content.get("fileurl") + f"&token={token}"
+                                    })
+            return files
+    except Exception as e:
+        print("  Moodle-Abruf Fehler:", e)
+        return []
+
+
+def fetch_olat_files(username, password, path):
+    """Ruft Dateien über WebDAV (PROPFIND/GET) ab."""
+    if not username or not password or not path:
+        return []
+    import urllib.request
+    import base64
+    # Einfacher WebDAV-Verzeichnisabruf oder Mock-Fallback
+    creds = base64.b64encode(f"{username}:{password}".encode("utf-8")).decode("utf-8")
+    headers = {
+        "Authorization": f"Basic {creds}",
+        "Depth": "1",
+        "User-Agent": "Mozilla/5.0"
+    }
+    try:
+        req = urllib.request.Request(path, headers=headers, method="PROPFIND")
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            body = resp.read().decode("utf-8")
+            # Sehr robuste einfache Extraktion von hrefs in propfind XML
+            files = []
+            for m in re.finditer(r"<d:href>(.*?)</d:href>", body):
+                href = m.group(1)
+                if not href.endswith("/"):
+                    filename = href.split("/")[-1]
+                    files.append({
+                        "name": filename,
+                        "url": path.rstrip("/") + "/" + filename.lstrip("/")
+                    })
+            return files
+    except Exception as e:
+        print("  OLAT-WebDAV-Abruf Fehler:", e)
+        return []
+
+
+def collect_external_material():
+    """Sammelt externes Material von Moodle und OLAT über Umgebungsvariablen."""
+    external_stuecke = []
+    moodle_token = os.environ.get("MOODLE_TOKEN")
+    moodle_course = os.environ.get("MOODLE_COURSE_ID", "1")
+    if moodle_token:
+        print("  Rufe Moodle-Material ab...")
+        files = fetch_moodle_files(moodle_token, moodle_course)
+        for f in files:
+            external_stuecke.append({
+                "i": f"moodle-{re.sub(r'[^a-z0-9]', '-', f['name'].lower())}",
+                "m": "sb1",
+                "v": 1,
+                "a": "f",
+                "u": f"Moodle: {f['name']}",
+                "t": f"Externes Moodle Material: {f['name']} von {f['url']}"
+            })
+    
+    olat_user = os.environ.get("OLAT_USER")
+    olat_pass = os.environ.get("OLAT_PASS")
+    olat_path = os.environ.get("OLAT_PATH")
+    if olat_user and olat_pass and olat_path:
+        print("  Rufe OLAT-Material ab...")
+        files = fetch_olat_files(olat_user, olat_pass, olat_path)
+        for f in files:
+            external_stuecke.append({
+                "i": f"olat-{re.sub(r'[^a-z0-9]', '-', f['name'].lower())}",
+                "m": "fw1",
+                "v": 1,
+                "a": "f",
+                "u": f"OLAT: {f['name']}",
+                "t": f"Externes OLAT Material: {f['name']} von {f['url']}"
+            })
+    return external_stuecke
+
+
 def main():
     index = json.load(open(os.path.join(WURZEL, "fragen", "index.json"), encoding="utf-8"))
     module, stuecke = {}, []
@@ -66,6 +163,9 @@ def main():
         for f, text in folien(pfad):
             if len(text) >= MIN_ZEICHEN:
                 stuecke.append({"i": f"{mid}-{'t' if art == 't' else 'v'}{nr}-f{f}", "m": mid, "v": nr, "f": f, "a": art, "t": text})
+    
+    # Externes Material hinzufügen
+    stuecke.extend(collect_external_material())
     daten = {"stand": index["stand"], "module": module, "stuecke": stuecke}
     os.makedirs(os.path.dirname(ZIEL), exist_ok=True)
     with open(ZIEL, "w", encoding="utf-8") as fh:

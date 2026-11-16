@@ -1,3 +1,4 @@
+// ⚠️ NOTLÖSUNG (nur historisch, wird künftig nicht mehr im Produktions-Workflow verwendet).
 // Lädt die Quellen einmalig ins GitHub-Repository, über die KI-Zentrale (Schritt „repo“, Schlüssel GITHUB_TOKEN liegt bei Netlify).
 // Wird NICHT von der Website geladen. Claude führt es in Fabians Browser auf https://prufungstrainer.netlify.app aus (angemeldet):
 //   1. Datei-Feld <input type=file id="claude-repo"> einsetzen und repo.zip hineinlegen (file_upload).
