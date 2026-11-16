@@ -97,5 +97,10 @@ const m = JSON.parse(fs.readFileSync(path.join(kopie, "fragen", "fw1-spr.json"),
 ok(py.status === 0 && v6 && v6.auto === true && /Folie/.test(v6.recap) && m.fragen.some((q) => q.id === "fw1-v6-f01") && m.stand === "2099-01-01", "daten.py übernimmt die Einheit (automatisch erstellt, F12 wird „Folie 12“, Stand aktualisiert)");
 ok(m.vorlesungen.map((v) => v.nr).join() === "1,2,3,4,5,6", "Vorlesungen nach Nummer sortiert");
 fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: true, force: true });
+{ // Prüfer nennt Kennungen in anderer Schreibweise: trotzdem anwenden
+  const E = { recap: "### A\nx\n### B\ny", karten: [{ id: "fw1-v6-k01" }, { id: "fw1-v6-k02" }], fragen: [{ id: "fw1-v6-f01" }], aussagen: [{ id: "fw1-v6-a01" }, { id: "fw1-v6-a02" }], reihen: [] };
+  const r = V.anwenden(E, [{ id: "fw1-v6-k01", urteil: "falsch" }, { id: "[A2]", urteil: "unbelegt" }, { id: "U2", urteil: "falsch" }, { id: "f1", urteil: "ok" }], { kz: "fw1", nr: 6 });
+  ok(r.karten.length === 1 && r.karten[0].id === "fw1-v6-k01" && r.aussagen.length === 1 && r.fragen.length === 1 && r.recap === "### A\nx" && r.entfernt === 3, "Prüfergebnis mit Kennungen wie fw1-v6-k01, [A2], U2 wird angewendet");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

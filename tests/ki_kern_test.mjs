@@ -1,6 +1,10 @@
 // Prüft den Kern der KI-Zentrale (netlify/functions/ki/kern.mjs) mit nachgestellten Anbietern. Es geht keine Anfrage ins Internet.
 // Aufruf: node tests/ki_kern_test.mjs
-import material from "../netlify/functions/ki/material.mjs";
+import materialLive from "../netlify/functions/ki/material.mjs";
+// Einige Prüfungen hängen an bestimmten Folien. Neue Einheiten der Lernpfad-Automatik verschieben die Suche, deshalb prüft dieser
+// Test mit dem Stand vom 16.11.2026: Vorlesungen bis Sb1 4, Sb2 4, FD1 4, FW1 5 und Tutorium FW1 bis 3 (Prüfungsangaben immer).
+const STAND = { "bwa-sb1": 4, "bwa-sb2": 4, "fd1-lit": 4, "fw1-spr": 5 };
+const material = { ...materialLive, stuecke: materialLive.stuecke.filter((s) => s.a === "p" || (s.a === "t" ? s.v <= 3 : s.v <= (STAND[s.m] ?? 99))) };
 import projekt from "../netlify/functions/ki/projekt.mjs";
 import plugins from "../netlify/functions/ki/plugins/index.mjs";
 import { rechne } from "../netlify/functions/ki/plugins/rechner.mjs";

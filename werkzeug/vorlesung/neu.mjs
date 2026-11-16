@@ -142,7 +142,9 @@ export function abschnitte(recap) {
 
 // Ergebnis des Prüfdurchgangs anwenden: beanstandete Aufgaben und Abschnitte fallen weg, IDs werden neu durchgezählt.
 export function anwenden(einheit, probleme, { kz, nr }) {
-  const raus = new Set(probleme.filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => String(p.id).replace(/[^a-z0-9]/gi, "").toLowerCase()));
+  // Kennungen tolerant lesen: „k01“, „[k01]“, „K1“, „fw1-v6-k01“ und „u2“ meinen dasselbe wie in der Liste für den Prüfer.
+  const norm = (x) => { const m = /([kfaru])0*(\d{1,3})\]?\s*$/i.exec(String(x || "").trim()); if (!m) return ""; const b = m[1].toLowerCase(); return b + (b === "u" ? String(+m[2]) : String(+m[2]).padStart(2, "0")); };
+  const raus = new Set(probleme.filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => norm(p.id)).filter(Boolean));
   const kurz = (d) => d.id.split("-").pop();
   const neu = (arr, b) => arr.filter((d) => !raus.has(kurz(d))).map((d, i) => ({ ...d, id: `${kz}-v${nr}-${b}${zwei(i + 1)}` }));
   const recap = abschnitte(einheit.recap).filter((a) => !raus.has(a.id)).map((a) => a.text).join("\n").trim();
@@ -338,7 +340,8 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
     ...E.reihen.map((r) => `[${kurz(r)}] Reihenfolge: ${r.frage}: ${r.schritte.join(" → ")} (Folie ${r.folie})`),
     ...abschnitte(E.recap).map((a) => `[${a.id}] Überblick-Abschnitt: ${a.text.replace(/\n/g, " ").slice(0, 900)}`)].join("\n");
   const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
-  const probleme = Array.isArray(p.daten.probleme) ? p.daten.probleme : [];
+  const probleme = [p.daten && p.daten.probleme, p.daten && p.daten.problems, p.daten].find(Array.isArray);
+  if (!probleme) throw new Error("Prüfdurchgang ohne gültiges Ergebnis (keine Liste „probleme“)");
   const fertig = anwenden(E, probleme, { kz, nr });
   if (!genug(fertig)) throw new Error(`nach der Prüfung zu wenig übrig (${probleme.length} beanstandet)`);
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,

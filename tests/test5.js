@@ -176,7 +176,9 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await breit(page, 'Freunde (Claude)');
   await page.click(k('nav-start'));
   await page.click(k('p-fw1')); await page.waitForSelector('.einheit');
-  ok(await page.locator('.einheit').count() === 5, 'FW1: fünf Einheiten im Lernpfad');
+  // Zahl der Einheiten aus den gebauten Lerndaten: Die Lernpfad-Automatik fügt neue Vorlesungen hinzu.
+  const fw1Einheiten = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'fragen', 'fw1-spr.json'), 'utf8')).vorlesungen.length;
+  ok(fw1Einheiten >= 5 && await page.locator('.einheit').count() === fw1Einheiten, 'FW1: alle ' + fw1Einheiten + ' Einheiten im Lernpfad');
   ok(await page.locator('.station.aktuell').count() === 1 && await page.locator('.start-fahne').count() === 1, 'Genau eine Station ist als nächste markiert');
   await breit(page, 'Prüfungsseite');
   // Recap mit Grafiken
