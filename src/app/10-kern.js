@@ -1,0 +1,179 @@
+/* ---------- Kern: Hilfsfunktionen, Symbole, Figur, Töne, Konfetti ---------- */
+const $app = document.getElementById("app"), $kopf = document.getElementById("kopf"), $tabs = document.getElementById("tabs"), $lage = document.getElementById("lage");
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : String(v));
+  }
+  for (const c of kids.flat(Infinity)) {
+    if (c == null || c === false) continue;
+    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return el;
+}
+const SVGNS = "http://www.w3.org/2000/svg";
+function s(tag, attrs, ...kids) {
+  const el = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) if (v != null && v !== false) el.setAttribute(k, String(v));
+  for (const c of kids.flat(Infinity)) if (c != null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return el;
+}
+const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const ls = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+};
+const BUCHST = "ABCDEF", TAG = 86400000;
+const pad = (n) => String(n).padStart(2, "0");
+const jetzt = () => Date.now() + (window.__zeit || 0); // __zeit: nur für Tests (Tage vorspulen)
+const fmtZeit = (ms) => { const x = Math.max(0, Math.round(ms / 1000)); return pad(Math.floor(x / 60)) + ":" + pad(x % 60); };
+const datumLang = (ms) => new Date(ms).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
+const tagNr = (ms) => Math.floor((ms - new Date(ms).getTimezoneOffset() * 60000) / TAG);
+const datumKey = (ms) => { const d = new Date(ms); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); };
+const keyZuMs = (k) => new Date(k + "T12:00:00").getTime();
+const tagDanach = (k, n = 1) => datumKey(keyZuMs(k) + n * TAG);
+const heuteKey = () => datumKey(jetzt());
+const mehrzahl = (n, eins, viele) => n + " " + (n === 1 ? eins : viele);
+const proz = (a, b) => (b ? Math.round((100 * a) / b) : 0);
+const zufall = (arr) => arr[Math.floor(Math.random() * arr.length)];
+const stabil = (o) => JSON.stringify(o, (k, v) => (v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.keys(v).sort().map((x) => [x, v[x]])) : v));
+
+/* Symbole: 24er-Raster. [Pfad, gefüllt?] */
+const ICONS = {
+  flamme: ["M12 2C12 2 6 8.6 6 14a6 6 0 0 0 12 0c0-2.2-1-4.3-2.2-6-.3 1.5-1.1 2.7-2.3 3.2C13.9 8 13.5 4.5 12 2z", 1],
+  blitz: ["M13 2 4.5 13.5H11L10 22l8.5-11.5h-6L13 2z", 1],
+  stern: ["M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9L12 2.6z", 1],
+  krone: ["M4 18h16l1.5-10-5 3.5L12 5l-4.5 6.5-5-3.5L4 18z", 1],
+  check: ["M5 12.5l4.5 4.5L19 7.5"],
+  x: ["M6 6l12 12M18 6L6 18"],
+  "pfeil-r": ["M5 12h14M13 6l6 6-6 6"],
+  "chevron-l": ["M15 5l-7 7 7 7"],
+  buch: ["M12 6.5C10.5 5 8 4.5 4 4.5v13c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-13c-4 0-6.5.5-8 2zM12 6.5v13"],
+  karten: ["M7 8h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM8 4.5h9"],
+  ziel: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01"],
+  pokal: ["M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20.5h7M10 17h4v3.5h-4z"],
+  wf: ["M3.5 12.5l3 3 5-6.5M14.5 9.5l5.5 5.5M20 9.5l-5.5 5.5"],
+  wdh: ["M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"],
+  uhr: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"],
+  person: ["M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5a7.5 7.5 0 0 1 15 0"],
+  plus: ["M12 5v14M5 12h14"],
+  netz: ["M8 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM20 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM14 12.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM8 18.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM20 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7.4 7.5l3.3 3.6M16.6 7.5l-3.3 3.6M10.5 14l-3.8 3.1M13.5 13.9l3.8 2.7"],
+  welt: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3.5 12h17M12 3c2.4 2.6 3.6 5.6 3.6 9s-1.2 6.4-3.6 9M12 3c-2.4 2.6-3.6 5.6-3.6 9s1.2 6.4 3.6 9"],
+  chat: ["M5 4.5h14A1.5 1.5 0 0 1 20.5 6v9a1.5 1.5 0 0 1-1.5 1.5h-7.5L7 20v-3.5H5A1.5 1.5 0 0 1 3.5 15V6A1.5 1.5 0 0 1 5 4.5zM8.5 10.75h.01M12 10.75h.01M15.5 10.75h.01"],
+  freunde: ["M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 11a3 3 0 1 0 0-6M17.5 14.2A5.5 5.5 0 0 1 21.5 20"],
+  ton: ["M4 9.5v5h3.5l4.5 4v-13l-4.5 4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"],
+  info: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7.5h.01"],
+  stift: ["M4 20l1-4.5L16.5 4 20 7.5 8.5 19 4 20zM14 6.5l3.5 3.5"],
+  kalender: ["M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM4 10h16M8 3.5v4M16 3.5v4"],
+  schnee: ["M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"],
+  lampe: ["M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"],
+  sonne: ["M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"],
+  mond: ["M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"],
+  medaille: ["M8 3h8l-2.5 6h-3L8 3zM12 21a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM12 13.5v3"],
+  paare: ["M4 7h4M4 17h4M16 7h4M16 17h4M8 7c4 0 4 10 8 10M8 17c4 0 4-10 8-10"],
+  liste: ["M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"],
+  aus: ["M10 4H5v16h5M15 8l4 4-4 4M19 12H9"],
+  auge: ["M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"],
+  wolke: ["M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.5 9.2 4.7 4.7 0 0 0 7 18.5z"],
+  heft: ["M4 6.5A2.5 2.5 0 0 1 6.5 4H20v13H6.5A2.5 2.5 0 0 0 4 19.5v-13zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M9 8.5h7"],
+};
+function ic(name, cls) {
+  const [d, voll] = ICONS[name] || ICONS.info;
+  return s("svg", { class: "ic" + (cls ? " " + cls : ""), viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" },
+    s("path", voll ? { d, fill: "currentColor" } : { d, fill: "none", stroke: "currentColor", "stroke-width": 2.2, "stroke-linecap": "round", "stroke-linejoin": "round" }));
+}
+
+/* Die Figur: ein Bleistift. stimmung: "froh" | "jubel" | "denkt" | "mut" */
+function figur(stimmung) {
+  const T = "stroke:var(--tinte);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;";
+  const jubel = stimmung === "jubel";
+  const arme = jubel
+    ? [s("path", { d: "M38 74q-16-6-18-26", style: T + "fill:none;stroke-width:5" }), s("path", { d: "M82 74q16-6 18-26", style: T + "fill:none;stroke-width:5" })]
+    : stimmung === "denkt"
+      ? [s("path", { d: "M38 78q-12 6-13 18", style: T + "fill:none;stroke-width:5" }), s("path", { d: "M82 80q14 2 8-12", style: T + "fill:none;stroke-width:5" })]
+      : [s("path", { d: "M38 78q-12 6-13 18", style: T + "fill:none;stroke-width:5" }), s("path", { d: "M82 78q12 6 13 18", style: T + "fill:none;stroke-width:5" })];
+  const augen = jubel
+    ? [s("path", { d: "M46 62q5-6 10 0", style: T + "fill:none" }), s("path", { d: "M64 62q5-6 10 0", style: T + "fill:none" })]
+    : stimmung === "denkt"
+      ? [s("circle", { cx: 53, cy: 59, r: 4, style: "fill:var(--tinte)" }), s("circle", { cx: 71, cy: 59, r: 4, style: "fill:var(--tinte)" }), s("path", { d: "M64 51l11-3", style: T + "fill:none" })]
+      : [s("circle", { cx: 51, cy: 61, r: 4.2, style: "fill:var(--tinte)" }), s("circle", { cx: 69, cy: 61, r: 4.2, style: "fill:var(--tinte)" })];
+  const mund = jubel ? s("path", { d: "M50 71q10 13 20 0z", style: T + "fill:var(--blatt)" })
+    : stimmung === "denkt" ? s("path", { d: "M55 75h10", style: T + "fill:none" })
+    : stimmung === "mut" ? s("path", { d: "M53 74q7 5 14 0", style: T + "fill:none" })
+    : s("path", { d: "M51 72q9 9 18 0", style: T + "fill:none" });
+  return s("svg", { class: "figur", viewBox: "0 0 120 136", "aria-hidden": "true" },
+    arme,
+    s("path", { d: "M38 31v-7a22 13 0 0 1 44 0v7z", style: T + "fill:var(--radierer)" }),
+    s("rect", { x: 36, y: 30, width: 48, height: 11, rx: 3, style: T + "fill:var(--metall)" }),
+    s("rect", { x: 38, y: 41, width: 44, height: 52, style: T + "fill:var(--gelb)" }),
+    s("path", { d: "M38 93h44L60 127z", style: T + "fill:var(--holz)" }),
+    s("path", { d: "M53.5 117h13L60 127z", style: T + "fill:var(--tinte)" }),
+    s("circle", { cx: 44.5, cy: 71, r: 3.6, style: "fill:var(--radierer);opacity:.75" }),
+    s("circle", { cx: 75.5, cy: 71, r: 3.6, style: "fill:var(--radierer);opacity:.75" }),
+    augen, mund,
+    jubel ? [s("path", { d: "M100 22v10M95 27h10", style: "stroke:var(--orange);stroke-width:3;stroke-linecap:round" }), s("path", { d: "M18 14v8M14 18h8", style: "stroke:var(--blau);stroke-width:3;stroke-linecap:round" })] : null);
+}
+function logo() {
+  return s("svg", { viewBox: "0 0 64 64", "aria-hidden": "true" },
+    s("rect", { width: 64, height: 64, rx: 15, style: "fill:var(--blau)" }),
+    s("path", { d: "M17 34l10 10 20-23", style: "fill:none;stroke:var(--auf-blau);stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round" }));
+}
+
+/* Töne (nur nach einer Eingabe, abschaltbar) */
+let audio = null;
+const NOTEN = {
+  ok: [[660, 0, .09], [880, .08, .16]],
+  falsch: [[233, 0, .14], [196, .11, .2]],
+  klick: [[520, 0, .04]],
+  fertig: [[523, 0, .1], [659, .1, .1], [784, .2, .1], [1047, .3, .28]],
+  level: [[523, 0, .09], [784, .09, .09], [1047, .18, .09], [1319, .27, .3]],
+};
+function ton(art) {
+  if (!S.opt.toene) return;
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === "suspended") audio.resume();
+    const t0 = audio.currentTime;
+    for (const [f, ab, dauer] of NOTEN[art] || []) {
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.type = art === "falsch" ? "triangle" : "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t0 + ab);
+      g.gain.exponentialRampToValueAtTime(0.11, t0 + ab + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + ab + dauer);
+      o.connect(g).connect(audio.destination); o.start(t0 + ab); o.stop(t0 + ab + dauer + 0.03);
+    }
+  } catch (e) {}
+}
+const brumm = (ms) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) {} };
+const ruhig = () => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } };
+
+function konfetti() {
+  if (ruhig()) return;
+  const c = h("canvas"), ctx = c.getContext("2d");
+  if (!ctx) return;
+  $lage.append(c);
+  const dpr = Math.min(2, window.devicePixelRatio || 1), W = (c.width = innerWidth * dpr), H = (c.height = innerHeight * dpr);
+  const st = getComputedStyle(document.documentElement), farben = ["--blau", "--gelb", "--rot", "--gruen", "--orange"].map((v) => st.getPropertyValue(v).trim() || "#2F55D4");
+  const teile = Array.from({ length: 90 }, () => ({ x: W / 2 + (Math.random() - .5) * W * .3, y: H * .32, vx: (Math.random() - .5) * 16 * dpr, vy: (-6 - Math.random() * 11) * dpr, g: (6 + Math.random() * 6) * dpr, r: Math.random() * 6.28, vr: (Math.random() - .5) * .4, f: zufall(farben) }));
+  const start = performance.now();
+  (function bild(t) {
+    const dt = (t - start) / 1000;
+    ctx.clearRect(0, 0, W, H);
+    for (const p of teile) {
+      p.x += p.vx; p.y += p.vy; p.vy += .42 * dpr; p.vx *= .985; p.r += p.vr;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.globalAlpha = Math.max(0, 1 - dt / 1.7);
+      ctx.fillStyle = p.f; ctx.fillRect(-p.g / 2, -p.g / 3, p.g, p.g * .66); ctx.restore();
+    }
+    if (dt < 1.7) requestAnimationFrame(bild); else c.remove();
+  })(start);
+}
+let toastZeit = null;
+function toast(text) {
+  $lage.querySelectorAll(".toast").forEach((x) => x.remove());
+  const el = h("div", { class: "toast", role: "status" }, text);
+  $lage.append(el); clearTimeout(toastZeit); toastZeit = setTimeout(() => el.remove(), 2600);
+}

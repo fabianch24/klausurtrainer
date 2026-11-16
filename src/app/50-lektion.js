@@ -1,0 +1,249 @@
+/* ---------- Lektionen: Schritte zusammenstellen und abarbeiten ----------
+   Schritt-Typen: k Karteikarte (erst erinnern, dann aufdecken und selbst bewerten), f Auswahlfrage,
+   a Aussage (wahr/falsch), r Reihenfolge, p Paare zuordnen. Falsch gelöste Aufgaben kommen am Ende einmal wieder. */
+// „Erst überlegen“ lohnt nur, wenn man die Antwort selbst erinnern kann, nicht bei „Welche Aussage trifft zu?“.
+const OHNE_DENKEN = /\b(Aussagen?|Antwort(en|möglichkeit(en)?)?|Beschreibung(en)?|Option(en)?|Beispiele?|Satz|Sätze)\b[^?]*\b(trifft|treffen|stimm(t|en)|pass(t|en)|zutreffen|gelten|gilt)\b|kreuze/i;
+const mischeAnders = (n) => { let o; do { o = shuffle([...Array(n).keys()]); } while (n > 1 && o.every((v, i) => v === i)); return o; };
+function schritt(id, wdh) {
+  const { typ, d } = S.items[id];
+  if (typ === "k") { const neu = !gelernt(S.prog.karten[id]); return { typ, id, neu, ziel: neu ? ZIEL_NEU : ZIEL_WDH, ok: 0, n: 0, fehl: false, offen: false }; }
+  if (typ === "f") return { typ, id, wdh, order: shuffle(d.antworten.map((_, i) => i)), sel: [], zeigen: !!wdh || !S.opt.denken || OHNE_DENKEN.test(d.frage) };
+  if (typ === "r") return { typ, id, wdh, order: mischeAnders(d.schritte.length), wahl: [] };
+  return { typ, id, wdh };
+}
+const paarSchritt = (ids) => ({ typ: "p", ids, rechts: shuffle(ids), l: null, r: null, weg: [], daneben: null });
+// zuerst zuletzt falsche oder geratene, dann fällige, dann neue, zuletzt noch nicht fällige
+function priorisiere(ids) {
+  const rang = (id) => { const e = S.prog.fragen[id]; if (!e || !e.n) return 2; if (e.l !== 1) return 0; return frageFaellig(e) ? 1 : 3; };
+  return shuffle(ids).sort((a, b) => rang(a) - rang(b));
+}
+function lektionSchritte(l) {
+  if (l.typ === "karten") {
+    const st = l.ids.map((id) => schritt(id));
+    const paare = l.ids.filter((id) => S.items[id].d.paar);
+    if (paare.length >= 3) st.push(paarSchritt(shuffle(paare).slice(0, 5)));
+    return st;
+  }
+  if (l.typ === "abschluss") return priorisiere(l.ids).slice(0, 10).map((id) => schritt(id));
+  return l.ids.map((id) => schritt(id));
+}
+function wiederholSchritte(p) {
+  const st = standPruefung(p);
+  return [...shuffle(st.kFaellig).slice(0, 14), ...shuffle(st.fOffen).slice(0, 8), ...shuffle(st.fFaellig).slice(0, 6)].map((id) => schritt(id));
+}
+function starteLektion(cfg) { // cfg: { pid, titel, art, schritte, key?, danach? }
+  if (!cfg.schritte.length) return;
+  S.lektion = { ...cfg, queue: cfg.schritte, gesamt: cfg.schritte.reduce((a, x) => a + (x.typ === "k" ? x.ziel : 1), 0), fort: 0,
+    xp: 0, richtig: 0, versuche: 0, fehler: 0, lauf: 0, k: 0, start: jetzt(), fb: null, mods: new Set(), fragtZu: false, vorher: lage() };
+  S.ergebnis = null; ls.set("kt-pid", cfg.pid);
+  render(); window.scrollTo(0, 0);
+}
+function startePfadLektion(p, E, l) {
+  if (l.typ === "recap") return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr });
+  starteLektion({ pid: p.id, titel: l.titel, art: l.typ, schritte: lektionSchritte(l), key: lektKey(E.mid, E.nr, l.lid), unter: "Vorlesung " + E.nr + " · " + E.titel });
+}
+const akt = () => (S.lektion ? S.lektion.queue[0] : null);
+function punkte(xp, mehr) { S.lektion.xp += xp; buche(xp, mehr); }
+function treffer(ok, zaehltAlsFehler = true) {
+  const L = S.lektion; L.versuche++;
+  if (ok) { L.richtig++; L.lauf++; if (L.lauf % 5 === 0) punkte(XP.lauf); }
+  else { L.lauf = 0; if (zaehltAlsFehler) L.fehler++; }
+}
+function naechster() {
+  const L = S.lektion;
+  if (!L.queue.length) return beendeLektion(false);
+  zeichneLektion(); window.scrollTo(0, 0);
+}
+
+/* Karteikarten */
+function aufdecken() { const c = akt(); if (c && c.typ === "k" && !c.offen) { c.offen = true; zeichneLektion(); } }
+function bewerte(stufe) { // 0 nicht gewusst, 1 unsicher, 2 gewusst
+  const L = S.lektion, c = akt();
+  if (!c || c.typ !== "k" || !c.offen) return;
+  L.queue.shift(); c.n++; c.offen = false;
+  if (stufe === 0) c.fehl = true;
+  // Bei neuen Karten ist „nicht gewusst“ normal und kein Fehler der Lektion.
+  if (stufe === 2) { c.ok++; L.fort++; punkte(XP.karte, { k: 1 }); treffer(true); ton("ok"); }
+  else { treffer(false, stufe === 0 && !c.neu); ton("klick"); }
+  if (c.ok >= c.ziel) {
+    const e = S.prog.karten[c.id] || { s: 0, n: 0, f: 0, t: 0 };
+    S.prog.karten[c.id] = { s: !e.s || c.fehl ? 1 : Math.min(e.s + 1, ABSTAND_KARTEN.length - 1), n: (e.n || 0) + c.n, f: (e.f || 0) + (c.fehl ? 1 : 0), t: jetzt() };
+    L.mods.add(modulVon(c.id)); L.k++; lokalSichern();
+  } else L.queue.splice(Math.min(L.queue.length, 3), 0, c); // später in derselben Lektion nochmal
+  naechster();
+}
+
+/* Auswahlfragen, Aussagen, Reihenfolgen */
+function zeigeAntworten() { const st = akt(); if (st && st.typ === "f" && !st.zeigen) { st.zeigen = true; zeichneLektion(); } }
+function waehle(i) {
+  const L = S.lektion, st = akt();
+  if (!st || st.typ !== "f" || L.fb || !st.zeigen) return;
+  if (S.items[st.id].d.mehrfach) st.sel = st.sel.includes(i) ? st.sel.filter((x) => x !== i) : [...st.sel, i]; else st.sel = [i];
+  zeichneLektion();
+}
+function reiheWahl(i) { const st = akt(); if (st && st.typ === "r" && !S.lektion.fb && !st.wahl.includes(i)) { st.wahl.push(i); zeichneLektion(); } }
+function reiheWeg(i) { const st = akt(); if (st && st.typ === "r" && !S.lektion.fb) { st.wahl = st.wahl.filter((x) => x !== i); zeichneLektion(); } }
+const kannPruefen = (st) => !!st && ((st.typ === "f" && st.sel.length > 0) || (st.typ === "r" && st.wahl.length === S.items[st.id].d.schritte.length));
+function pruefen() {
+  const L = S.lektion, st = akt();
+  if (!st || L.fb || !kannPruefen(st)) return;
+  const d = S.items[st.id].d;
+  antwort(st, st.typ === "f" ? st.sel.length === d.richtig.length && d.richtig.every((i) => st.sel.includes(i)) : st.wahl.every((v, i) => v === i));
+}
+function antwortA(wahr) { const st = akt(); if (st && st.typ === "a" && !S.lektion.fb) { st.wahl = wahr; antwort(st, S.items[st.id].d.wahr === wahr); } }
+function antwort(st, ok) {
+  const L = S.lektion;
+  treffer(ok);
+  if (!st.wdh) { // nur der erste Versuch zählt für den Lernstand
+    const e = S.prog.fragen[st.id] || { n: 0, r: 0, l: 0, t: 0, s: 0 };
+    S.prog.fragen[st.id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: ok ? folgeF(e) + 1 : 0 };
+    L.mods.add(modulVon(st.id)); lokalSichern();
+  }
+  const xp = !ok ? 0 : st.wdh ? XP.wdh : st.typ === "a" ? XP.aussage : XP.frage;
+  if (ok) punkte(xp, { f: 1 });
+  L.fb = { ok, xp, st };
+  ton(ok ? "ok" : "falsch"); brumm(ok ? 12 : [30, 40, 30]);
+  zeichneLektion();
+}
+// Richtig, aber geraten: zählt nicht als sicher und kommt bald wieder (Butler, Karpicke & Roediger, 2008).
+function geratenMarkieren() {
+  const L = S.lektion, fb = L && L.fb;
+  if (!fb || !fb.ok || fb.st.wdh || fb.geraten) return;
+  fb.geraten = true;
+  const e = S.prog.fragen[fb.st.id]; if (e) { e.l = 0; e.s = 0; }
+  const ab = fb.xp - XP.geraten; if (ab > 0) { L.xp -= ab; buche(-ab); fb.xp = XP.geraten; }
+  lokalSichern(); zeichneLektion();
+}
+function weiter() {
+  const L = S.lektion, fb = L && L.fb;
+  if (!fb) return;
+  const st = L.queue.shift(); L.fb = null;
+  if (fb.ok || st.wdh) L.fort++; else L.queue.push(schritt(st.id, true));
+  naechster();
+}
+
+/* Paare zuordnen */
+function paarWahl(seite, id) {
+  const L = S.lektion, st = akt();
+  if (!st || st.typ !== "p" || st.daneben || st.weg.includes(id)) return;
+  st[seite] = st[seite] === id ? null : id;
+  if (st.l && st.r) {
+    if (st.l === st.r) {
+      st.weg.push(st.l); st.l = st.r = null; punkte(XP.paar); ton("ok");
+      if (st.weg.length === st.ids.length) { zeichneLektion(); setTimeout(() => { if (akt() === st) { L.queue.shift(); L.fort++; naechster(); } }, 550); return; }
+    } else {
+      st.daneben = [st.l, st.r]; ton("falsch");
+      zeichneLektion(); setTimeout(() => { if (akt() === st) { st.daneben = null; st.l = st.r = null; zeichneLektion(); } }, 520); return;
+    }
+  }
+  zeichneLektion();
+}
+
+/* Ende einer Lektion */
+function beendeLektion(abbruch) {
+  const L = S.lektion; if (!L) return;
+  let bonus = 0, perfekt = false;
+  if (!abbruch) {
+    perfekt = L.fehler === 0;
+    bonus = XP.lektion + (perfekt ? XP.perfekt : 0);
+    L.xp += bonus; buche(bonus, perfekt ? { l: 1, p: 1 } : { l: 1 });
+    if (L.key) { const alt = S.prog.lekt[L.key]; S.prog.lekt[L.key] = { t: jetzt(), p: Math.max(proz(L.richtig, L.versuche), (alt && alt.p) || 0) }; L.mods.add(lektMid(L.key)); }
+    const std = new Date(jetzt()).getHours();
+    if (std < 8 && !S.profil.abz.frueh) S.profil.abz.frueh = 0; // 0 = verdient, noch nicht gefeiert (siehe unten)
+    if (std >= 22 && !S.profil.abz.nacht) S.profil.abz.nacht = 0;
+  }
+  const quest = questPruefen(); if (quest) L.xp += XP.quest;
+  if (L.versuche) {
+    S.prog.verlauf.unshift({ ts: jetzt(), datum: datumLang(jetzt()), p: L.pid, titel: L.titel, modus: L.art, r: L.richtig, n: L.versuche, xp: L.xp });
+    S.prog.verlauf = S.prog.verlauf.slice(0, 60);
+  }
+  const stempel = sammleStempel();
+  speichern([...L.mods], L.versuche > 0, true);
+  S.lektion = null;
+  if (abbruch) return geh("pruefung", { pid: L.pid });
+  const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
+  S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key };
+  ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
+  render(); window.scrollTo(0, 0);
+}
+// Neue Stempel einsammeln. Uhrzeit-Stempel sind mit 0 vorgemerkt und bekommen hier ihr Datum.
+function sammleStempel() {
+  const neu = [];
+  for (const id of ["frueh", "nacht"]) if (S.profil.abz[id] === 0) { S.profil.abz[id] = jetzt(); neu.push(STEMPEL.find((x) => x.id === id)); }
+  return [...neu, ...pruefeStempel(false)];
+}
+function recapGelesen(p, E) {
+  const key = lektKey(E.mid, E.nr, "ue");
+  if (!S.prog.lekt[key]) {
+    S.prog.lekt[key] = { t: jetzt(), p: 100 };
+    buche(XP.recap); questPruefen(); pruefeStempel(false);
+    speichern([E.mid], false, true); toast("+" + XP.recap + " XP · Überblick gelesen");
+  }
+  geh("pruefung", { pid: p.id });
+}
+
+/* ---------- Test unter Klausurbedingungen ---------- */
+function alsFrage(id) { // Aussagen werden im Test zu Fragen mit „Wahr“ und „Falsch“ (so stehen sie auch im FW1-Klausurbogen)
+  const { typ, d } = S.items[id];
+  return typ === "a" ? { frage: d.text, antworten: ["Wahr", "Falsch"], richtig: [d.wahr ? 0 : 1], mehrfach: false, erklaerung: d.erklaerung, folie: d.folie, vl: d.vl, fest: true } : d;
+}
+const klausurSoll = (p) => (p.klausur ? p.klausur.teile.reduce((a, t) => a + t.anzahl, 0) : 20);
+function klausurIds(p) {
+  if (!p.klausur) return shuffle(einheitenVon(p).flatMap((E) => [...E.fragen, ...E.aussagen.filter((id) => S.items[id].typ === "a")])).slice(0, 20);
+  let ids = [];
+  for (const t of p.klausur.teile) {
+    const m = S.module[t.modul]; if (!m) continue;
+    ids = ids.concat(shuffle(m.fragen.filter((q) => !p.klausur.nurEinfach || !q.mehrfach).map((q) => q.id)).slice(0, t.anzahl));
+  }
+  return ids;
+}
+// Fehlen noch Fragen, wird die Zeit anteilig gekürzt, damit das Tempo pro Frage dem Original entspricht.
+const klausurMinuten = (p, n) => { if (!p.klausur) return null; const soll = klausurSoll(p); return n < soll ? Math.max(1, Math.round((p.klausur.minuten * n) / soll)) : p.klausur.minuten; };
+function starteKlausur(p) {
+  const ids = klausurIds(p); if (!ids.length) return;
+  const min = klausurMinuten(p, ids.length);
+  S.klausur = { pid: p.id, titel: p.klausur ? "Probeklausur" : "Gemischter Test", echt: !!p.klausur, idx: 0, start: jetzt(), ende: min ? jetzt() + min * 60000 : null, fragt: false,
+    items: ids.map((id) => { const q = alsFrage(id); return { id, order: q.fest ? [0, 1] : shuffle(q.antworten.map((_, i) => i)), sel: [], geraten: false, markiert: false }; }) };
+  S.ergebnis = null; ls.set("kt-pid", p.id); sichereAktiv(); render(); window.scrollTo(0, 0);
+}
+function sichereAktiv() { if (!S.klausur) return ls.del("kt-aktiv"); ls.set("kt-aktiv", { ...S.klausur, fragt: false }); }
+function aktiveKlausur() {
+  const a = ls.get("kt-aktiv", null);
+  return a && Array.isArray(a.items) && a.items.length && a.items.every((it) => S.items[it.id]) && pruefung(a.pid) ? a : null;
+}
+const itemRichtig = (it) => { const q = alsFrage(it.id); return it.sel.length === q.richtig.length && q.richtig.every((i) => it.sel.includes(i)); };
+let tick = null;
+function klausurAbgeben() {
+  const K = S.klausur; if (!K) return;
+  clearInterval(tick);
+  const t = jetzt(), vorher = lage(), mods = new Set();
+  let r = 0, g = 0;
+  for (const it of K.items) {
+    const ok = itemRichtig(it), sicher = ok && !it.geraten;
+    if (ok) r++; if (ok && it.geraten) g++;
+    const e = S.prog.fragen[it.id] || { n: 0, r: 0, l: 0, t: 0, s: 0 };
+    S.prog.fragen[it.id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: sicher ? 1 : 0, t, s: sicher ? folgeF(e) + 1 : 0 };
+    mods.add(modulVon(it.id));
+  }
+  const n = K.items.length, xp = r * XP.klausurJe + XP.klausur;
+  buche(xp, { e: 1, f: r });
+  if (K.echt) S.profil.rek.klausur = Math.max(S.profil.rek.klausur || 0, proz(r, n));
+  const quest = questPruefen();
+  S.prog.verlauf.unshift({ ts: t, datum: datumLang(t), p: K.pid, titel: K.titel, modus: "klausur", r, n, g, xp });
+  S.prog.verlauf = S.prog.verlauf.slice(0, 60);
+  const stempel = sammleStempel();
+  speichern([...mods], true, true);
+  S.ergebnis = { art: "klausur", pid: K.pid, titel: K.titel, items: K.items, r, g, n, xp: xp + (quest ? XP.quest : 0), dauer: t - K.start, vorher, nachher: lage(), stempel, quest, offen: {}, nurFehler: false };
+  S.klausur = null; sichereAktiv(); ton("fertig"); if (proz(r, n) >= 80) konfetti();
+  render(); window.scrollTo(0, 0);
+}
+function startTimer() {
+  clearInterval(tick);
+  if (!S.klausur || !S.klausur.ende) return;
+  tick = setInterval(() => {
+    if (!S.klausur) return clearInterval(tick);
+    const el = document.getElementById("timer"), rest = S.klausur.ende - jetzt();
+    if (el) { el.textContent = fmtZeit(rest); el.classList.toggle("knapp", rest < 5 * 60000); }
+    if (rest <= 0) klausurAbgeben();
+  }, 1000);
+}

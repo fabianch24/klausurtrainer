@@ -1,0 +1,40 @@
+# Prüfen und veröffentlichen: Bei jedem Stand auf main baut GitHub die App, führt alle Prüfungen aus
+# (Kern der KI-Zentrale, Funktionstest, Layout auf Handy und Desktop) und veröffentlicht nur bei Grün auf Netlify.
+# Geheimnis NETLIFY_AUTH_TOKEN (Netlify › User settings › Applications › Personal access tokens) legt Fabian in GitHub an.
+name: Prüfen und veröffentlichen
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: veroeffentlichen
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: eac656a9-cb38-4ca3-a80b-2b7acb5c74a2
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Werkzeuge
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Bauen und prüfen
+        run: bash tests/ci.sh voll
+      - name: Veröffentlichen
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: npx --yes netlify-cli@27.16.1 deploy --prod --dir website --functions netlify/functions --site "$NETLIFY_SITE_ID" --message "GitHub ${GITHUB_SHA::7}"
+      - name: Live prüfen
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: node tests/live_check5.js

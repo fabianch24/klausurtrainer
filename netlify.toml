@@ -1,0 +1,8 @@
+# Netlify baut nicht selbst: GitHub Actions baut, prüft und veröffentlicht (.github/workflows/veroeffentlichen.yml).
+# Diese Angaben nutzt netlify-cli beim Veröffentlichen.
+[build]
+  publish = "website"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

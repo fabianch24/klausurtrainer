@@ -1,0 +1,66 @@
+rules_version = '2';
+// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 12.11.2026).
+// Einfügen: Firebase-Konsole › prufungstrainer › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function angemeldet() { return request.auth != null; }
+    function ich(uid) { return angemeldet() && request.auth.uid == uid; }
+
+    // Privater Lernstand: Jede angemeldete Person liest und schreibt nur ihre eigenen Dokumente.
+    match /nutzer/{uid}/daten/{dokument} {
+      allow read, write: if ich(uid);
+    }
+
+    // Öffentliches Profil für Freunde und Rangliste. Lesen (auch die Rangliste als Abfrage) dürfen alle Angemeldeten.
+    // Schreiben nur die Person selbst und nur diese Felder. Privat stellen löscht das Dokument.
+    match /profile/{uid} {
+      allow read: if angemeldet();
+      allow create, update: if ich(uid) && profilOk(request.resource.data);
+      allow delete: if ich(uid);
+    }
+    function profilOk(d) {
+      return d.keys().hasOnly(['name', 'level', 'titel', 'xp', 'tage', 'serie', 'pr', 'stempel', 'ziel', 't', 'datum'])
+        && d.keys().hasAll(['name', 'level', 'xp', 't'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 24
+        && d.level is int && d.level >= 1 && d.level <= 1000
+        && (!('titel' in d) || (d.titel is string && d.titel.size() <= 40))
+        && d.xp is int && d.xp >= 0 && d.xp <= 100000000
+        && (!('tage' in d) || (d.tage is map && d.tage.size() <= 8))
+        && (!('serie' in d) || (d.serie is int && d.serie >= 0 && d.serie <= 10000))
+        && (!('pr' in d) || (d.pr is map && d.pr.size() <= 10))
+        && (!('stempel' in d) || (d.stempel is int && d.stempel >= 0 && d.stempel <= 1000))
+        && (!('ziel' in d) || (d.ziel is int && d.ziel >= 0 && d.ziel <= 10000))
+        && d.t is int
+        && (!('datum' in d) || (d.datum is string && d.datum.size() == 10));
+    }
+
+    // Freundschaft: Dokument-ID „<von>_<an>“. Wer jemanden hinzufügt, legt sie an. Sie gilt sofort für beide Seiten.
+    // Lesen und löschen dürfen nur die beiden Beteiligten. Zwei getrennte Lese-Regeln, damit beide Abfragen der App
+    // (where von == ich, where an == ich) eindeutig erlaubt sind.
+    match /freundschaften/{id} {
+      allow read: if angemeldet() && resource.data.von == request.auth.uid;
+      allow read: if angemeldet() && resource.data.an == request.auth.uid;
+      allow delete: if angemeldet() && (resource.data.von == request.auth.uid || resource.data.an == request.auth.uid);
+      allow create, update: if angemeldet()
+        && request.resource.data.keys().hasOnly(['von', 'an', 't'])
+        && request.resource.data.von == request.auth.uid
+        && request.resource.data.an is string && request.resource.data.an.size() > 0 && request.resource.data.an.size() <= 128
+        && request.resource.data.an != request.auth.uid
+        && id == request.auth.uid + '_' + request.resource.data.an
+        && request.resource.data.t is int;
+    }
+
+    // Alte Freundeskarten (bis 11.11.2026): nur noch zum Übernehmen alter Codes.
+    // Lesen mit bekanntem Code, Auflisten verboten. Die eigene Karte darf auf Name und Konto gekürzt und gelöscht werden.
+    match /karten/{code} {
+      allow get: if angemeldet();
+      allow update: if angemeldet()
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid', 'name', 't'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 24;
+      allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
+    }
+    // Alles andere ist gesperrt.
+  }
+}

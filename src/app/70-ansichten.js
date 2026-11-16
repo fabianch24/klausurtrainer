@@ -1,0 +1,350 @@
+/* ---------- Navigation und Rahmen ---------- */
+const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
+function geh(name, extra) {
+  S.ansicht = { name, ...(extra || {}) }; ls.set("kt-ansicht5", S.ansicht);
+  S.ergebnis = null; S.offen = {};
+  render(); window.scrollTo(0, 0);
+}
+const zurueck = (text, onclick) => h("button", { class: "zurueck", "data-k": "zurueck", onclick }, ic("chevron-l"), text);
+const knopf = (text, onclick, k, cls, mehr) => h("button", { class: "knopf " + (cls || ""), "data-k": k, onclick, ...(mehr || {}) }, text);
+function setzeOpt(patch) { Object.assign(S.opt, patch); ls.set("kt-opt", S.opt); setzeThema(); render(); }
+function setzeThema() {
+  if (IN_CLAUDE) return; // in Claude bestimmt die Umgebung hell oder dunkel
+  const t = S.opt.thema, r = document.documentElement;
+  if (t === "hell") r.setAttribute("data-theme", "light"); else if (t === "dunkel") r.setAttribute("data-theme", "dark"); else r.removeAttribute("data-theme");
+}
+function render() {
+  if (!S.index) return;
+  const fokus = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.k : null;
+  const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion"));
+  document.body.classList.toggle("im-spiel", vollbild);
+  clearInterval(tick);
+  if (S.lektion) return zeichneLektion();
+  const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
+  if (S.klausur) { zeige(viewKlausur()); startTimer(); }
+  else if (S.ergebnis) zeige(S.ergebnis.art === "klausur" ? viewKlausurErgebnis() : viewErgebnis());
+  else {
+    const a = S.ansicht || {}, p = a.pid && pruefung(a.pid);
+    if (a.name === "pruefung" && p) zeige(viewPruefung(p));
+    else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr));
+    else if (a.name === "ueben" && p) zeige(viewUeben(p));
+    else if (a.name === "test" && p) zeige(viewTestStart(p));
+    else if (a.name === "erfolge") zeige(viewErfolge());
+    else if (a.name === "profil") zeige(viewProfil());
+    else if (a.name === "freunde") zeige(viewFreunde());
+    else if (a.name === "ki" && S.cloud) zeige(viewKi());
+    else zeige(viewStart());
+  }
+  zeichneRahmen();
+  if (S.levelUp && !S.klausur) zeigeLevelUp(); // nie mitten in Lektion (oben schon zurück) oder Test
+  if (fokus) { const el = $app.querySelector('[data-k="' + fokus + '"]'); if (el) el.focus({ preventScroll: true }); }
+}
+function zeichneRahmen() {
+  const se = serieStand(), lg = lage(), a = (S.ansicht || {}).name;
+  $kopf.replaceChildren(h("div", { class: "innen" },
+    h("button", { class: "marke", "data-k": "marke", onclick: () => geh("start"), "aria-label": "Zur Startseite" }, logo(), h("span", null, "Klausurtrainer")),
+    h("div", { class: "status" },
+      h("button", { class: "pille serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
+      h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test"]], kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
+    h("button", { class: "tab", "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) }, ic(icon), text))));
+}
+const fachKlasse = (p) => "fach-" + p.id;
+// Verständliche Namen: Abkürzungen wie FD1 oder FW1 erscheinen nie allein, nur neben dem ausgeschriebenen Namen.
+const pruefName = (p) => p.kurz;
+function ring(wert, ziel, gross) {
+  const r = 26, u = 2 * Math.PI * r, anteil = Math.min(1, ziel ? wert / ziel : 0);
+  return h("div", { class: "ring" + (anteil >= 1 ? " voll" : ""), "data-k": "ziel-ring", role: "img", "aria-label": wert + " von " + ziel + " XP" },
+    s("svg", { viewBox: "0 0 64 64" }, s("circle", { class: "spur", cx: 32, cy: 32, r }), s("circle", { class: "wert", cx: 32, cy: 32, r, "stroke-dasharray": u.toFixed(1), "stroke-dashoffset": (u * (1 - anteil)).toFixed(1) })),
+    h("div", { class: "mitte" }, anteil >= 1 ? ic("check") : wert));
+}
+const leiste = (anteil, cls) => { const el = h("div", { class: "leiste " + (cls || "") }, h("i")); el.firstChild.style.width = Math.round(Math.min(1, anteil) * 100) + "%"; return el; };
+
+/* ---------- Start ---------- */
+function ziel() { // Was als Nächstes dran ist: [Prüfung, Art, Lektion]
+  const p = aktivePruefung(); if (!p) return null;
+  const st = standPruefung(p), next = naechsteLektion(p, ls.get("kt-mid", null));
+  return { p, st, next };
+}
+function starteWiederholen(p) { starteLektion({ pid: p.id, titel: "Wiederholen", art: "wdh", schritte: wiederholSchritte(p), unter: p.kurz }); }
+function viewStart() {
+  const out = [], z = ziel(), lg = lage(), se = serieStand(), a = aktiveKlausur();
+  if (a) out.push(h("div", { class: "blatt banner" },
+    h("div", { class: "dehn stapel", style: "flex:1 1 200px;gap:2px" }, h("strong", null, "Angefangener Test"), h("span", { class: "klein leise" }, pruefung(a.pid).kurz + " · Aufgabe " + (a.idx + 1) + " von " + a.items.length)),
+    knopf("Fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "klein"),
+    knopf("Verwerfen", () => { ls.del("kt-aktiv"); render(); }, "test-weg", "klein zweit")));
+  const neu = lg.xp === 0, geschafft = lg.heute >= lg.ziel;
+  const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
+  const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
+  const cta = [];
+  out.push(nameKarte(), sichtHinweis());
+  if (z) {
+    const { p, st, next } = z;
+    if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));
+    if (next) cta.push(h("div", { class: "stapel", style: "gap:5px" },
+      knopf(st.faellig > 0 ? "Weiter im Lernpfad" : neu ? "Erste Lektion starten" : "Weiterlernen", () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", "gross breit " + (st.faellig > 0 ? "zweit" : "")),
+      h("span", { class: "mini leise", style: "text-align:center" }, p.kurz + " · Vorlesung " + next.E.nr + ": " + next.E.titel + " · " + next.l.titel)));
+    if (!st.faellig && !next) cta.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gross breit"));
+  }
+  out.push(h("section", { class: "blatt heute" },
+    figur(geschafft ? "jubel" : !se.heuteOk && se.serie > 0 ? "mut" : "froh"),
+    h("div", { class: "stapel", style: "gap:4px" }, h("h1", null, kopfzeile), h("p", { class: "leise" }, unterzeile)),
+    h("div", { class: "unten" },
+      h("div", { class: "zielzeile" }, ring(lg.heute, lg.ziel),
+        h("div", { class: "stapel dehn", style: "gap:2px" },
+          h("span", { class: "fett" }, lg.heute + " von " + lg.ziel + " XP heute"),
+          h("span", { class: "klein leise" }, [ic("flamme"), " ", mehrzahl(se.serie, "Tag", "Tage") + " Serie", se.joker ? [" · ", ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")] : null]))),
+      cta)));
+  // Woche
+  const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
+  out.push(h("section", { class: "blatt flach" }, h("div", { class: "woche", "data-k": "woche" }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => {
+    const d = tagDanach(montag, i), ok = se.ok.has(d), eis = !!se.eis[d];
+    return h("div", { class: "wtag" + (ok ? " ok" : eis ? " eis" : "") + (d === heute ? " heute" : ""), title: ok ? tagSumme(d) + " XP" : eis ? "Joker eingesetzt" : "" }, h("div", { class: "punkt" }, ok ? ic("flamme") : eis ? ic("schnee") : null), name);
+  }))));
+  // Tagesaufgabe
+  const q = questHeute();
+  out.push(h("section", { class: "blatt flach quest" + (q.fertig ? " fertig" : ""), "data-k": "quest" },
+    h("div", { class: "ic-box" }, ic(q.fertig ? "check" : q.icon)),
+    h("div", { class: "stapel dehn", style: "gap:5px;flex:1" },
+      h("div", { class: "zeile", style: "justify-content:space-between;gap:6px" }, h("span", { class: "fett" }, "Tagesaufgabe: " + q.text), h("span", { class: "marker" + (q.fertig ? " gruen" : "") }, q.fertig ? "erledigt" : "+" + XP.quest + " XP")),
+      leiste(q.wert / q.ziel, q.fertig ? "gruen" : ""))));
+  // Prüfungen
+  const ps = (S.index.pruefungen || []).slice().sort((x, y) => x.datum.localeCompare(y.datum));
+  out.push(h("section", { class: "abschnitt" }, h("span", { class: "label" }, "Deine Prüfungen"), h("div", { class: "hefte" }, ps.map((p) => {
+    const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0;
+    const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
+    return h("button", { class: "heft " + fachKlasse(p), "data-k": "p-" + p.id, onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } },
+      h("div", { class: "etikett" }, h("span", { class: "name" }, p.titel + (p.code ? " (" + p.code + ")" : "")), h("div", { class: "zeile2" }, h("span", null, d), h("span", { class: "fett" }, bisText(p.datum)))),
+      h("div", { class: "fuss" }, hat ? [leiste(st.anteil), proz(st.ok, st.n) + " %", st.faellig ? h("span", { class: "marker" }, st.faellig + " fällig") : null] : "Noch kein Stoff"));
+  }))));
+  if (S.cloud && !S.nutzer) out.push(kontoBox());
+  out.push(fuss());
+  return out;
+}
+function fuss() {
+  const text = { konto: "Gespeichert in deinem Claude-Konto.", google: "Online gespeichert, auf allen Geräten mit deiner Anmeldung gleich.", laedt: "Lernstand wird geladen …", browser: IN_CLAUDE || !S.cloud ? "Gespeichert in diesem Browser." : "Ohne Anmeldung nur in diesem Browser gespeichert." }[S.speicher] || "";
+  return h("div", { class: "fuss-info" }, h("span", null, text),
+    S.speicherFehler ? h("span", { class: "fehler" }, "Speichern online hat nicht geklappt (" + S.speicherFehler + "). Dein Stand bleibt in diesem Browser.") : null,
+    h("span", null, "Stand " + S.index.stand.split("-").reverse().join(".")));
+}
+function kontoBox() {
+  if (!S.cloud) return null;
+  const vorladen = () => { firebase().catch(() => {}); };
+  const fehler = S.anmeldeFehler ? h("span", { class: "klein fehler", style: "flex-basis:100%" }, ({
+    "auth/unauthorized-domain": "Diese Adresse ist in Firebase noch nicht freigegeben.",
+    "auth/network-request-failed": "Keine Verbindung. Versuch es gleich nochmal.",
+    "auth/internal-error": "Google hat die Anmeldung abgebrochen. Versuch es bitte nochmal.",
+  })[S.anmeldeFehler] || "Das hat nicht geklappt (" + S.anmeldeFehler + ").") : null;
+  if (S.nutzer) return h("div", { class: "blatt flach konto" },
+    h("span", { class: "dehn" }, "Angemeldet als ", h("strong", null, S.nutzer.name)),
+    knopf([ic("aus"), "Abmelden"], abmelden, "abmelden", "klein zweit"), fehler);
+  // In App-Browsern (Instagram, Facebook …) blockiert Google die Anmeldung grundsätzlich.
+  const inApp = IN_APP_BROWSER ? h("div", { class: "hinweis-box klein", "data-k": "in-app" }, h("strong", null, "Bitte im Browser öffnen. "),
+    "Du bist im Browser einer App. Google lässt die Anmeldung dort nicht zu. Öffne die Seite über „…“ › „Im Browser öffnen“ in Safari oder Chrome.") : null;
+  if (S.anmeldung === "nochmal") return h("div", { class: "blatt flach konto" },
+    h("span", { class: "dehn klein" }, "Fast geschafft: Tippe noch einmal, dann öffnet sich die Google-Anmeldung."),
+    h("button", { class: "knopf klein", "data-k": "anmelden", onclick: anmelden }, "Google-Anmeldung öffnen"), inApp);
+  return h("div", { class: "blatt flach konto" },
+    h("span", { class: "dehn klein" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, dann ist dein Stand auf allen Geräten gleich und du kannst mit Freund:innen lernen."),
+    S.anmeldung === "fenster" ? knopf("Abbrechen", anmeldungAbbrechen, "anmelden-abbrechen", "klein zweit")
+      : S.anmeldung ? null
+      : h("button", { class: "knopf klein", "data-k": "anmelden", onclick: anmelden, onpointerenter: vorladen, ontouchstart: vorladen, onfocus: vorladen }, "Mit Google anmelden"),
+    inApp, fehler);
+}
+
+/* ---------- Prüfungsseite mit Lernpfad ---------- */
+const LEKT_ICON = { recap: "buch", karten: "karten", fragen: "ziel", wf: "wf", abschluss: "pokal" };
+const lektText = (l) => ({
+  recap: "Das Wichtigste der Vorlesung auf einen Blick.",
+  karten: mehrzahl(l.ids.length, "Karte", "Karten") + ". Erst erinnern, dann aufdecken.",
+  fragen: mehrzahl(l.ids.length, "Aufgabe", "Aufgaben") + " mit Fallbeispielen und Abgrenzungen.",
+  wf: mehrzahl(l.ids.length, "Aussage", "Aussagen") + ". Stimmt das oder nicht?",
+  abschluss: "Bis zu 10 gemischte Aufgaben aus dieser Vorlesung.",
+})[l.typ];
+const VERSATZ = [0, 46, 72, 46, 0, -46, -72, -46];
+function viewPruefung(p) {
+  const out = [], ms = modsVon(p), st = standPruefung(p);
+  out.push(zurueck("Start", () => geh("start")));
+  const kopf = h("section", { class: "pkopf " + fachKlasse(p) },
+    h("div", { class: "titelzeile" }, h("div", { class: "stapel", style: "gap:2px;flex:1 1 auto" }, h("span", { class: "label" }, (p.code || p.kurz) + " · " + p.art), h("h1", null, p.titel)),
+      h("span", { class: "marker leer" }, ic("kalender"), bisText(p.datum))),
+    st.n ? h("div", { class: "zeile", style: "gap:10px;flex-wrap:nowrap" }, h("div", { class: "dehn" }, leiste(st.anteil, "fach")), h("span", { class: "klein leise", style: "white-space:nowrap" }, st.ok + " von " + st.n + " sicher")) : null);
+  out.push(kopf);
+  if (!ms.length || !st.lekt) { out.push(h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff."))); out.push(infoBox(p)); return out; }
+  const aktion = (icon, titel, sub, onclick, k, mehr) => h("button", { class: "aktion " + ((mehr && mehr.cls) || ""), "data-k": k, onclick, disabled: mehr && mehr.aus }, ic(icon), h("strong", null, titel), h("span", { class: "mini leise" }, sub));
+  out.push(h("section", { class: "aktionen " + fachKlasse(p) },
+    aktion("wdh", "Wiederholen", st.faellig ? st.faellig + " fällig" : "nichts fällig", () => starteWiederholen(p), "wdh", { cls: st.faellig ? "dringend" : "", aus: !st.faellig }),
+    aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben", () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
+    aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
+  // Lernpfad
+  let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
+  if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>
+    h("button", { "data-k": "tab-" + m.id, "aria-pressed": m.id === mid ? "true" : "false", onclick: () => { ls.set("kt-mid", m.id); S.offen = {}; render(); } },
+      h("span", null, teilName(m, true)), m.code ? h("small", null, m.code) : null))));
+  const next = naechsteLektion(p, mid), nextKey = next && next.E.mid === mid ? lektKey(next.E.mid, next.E.nr, next.l.lid) : null;
+  for (const E of S.einheiten[mid]) {
+    const se = standEinheit(E);
+    const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
+      h("div", { class: "dehn" }, h("h2", null, E.titel), h("span", { class: "sub" }, E.lektionen.length ? se.fertig + " von " + se.lektionen + " Lektionen" + (se.n ? " · " + proz(se.ok, se.n) + " % sicher" : "") : "Noch kein Stoff")),
+      E.v.recap ? h("button", { class: "recap-knopf", "data-k": "recap-" + E.mid + "-" + E.nr, onclick: () => geh("recap", { pid: p.id, mid: E.mid, nr: E.nr }) }, ic("buch"), "Recap") : null);
+    const pfad = h("div", { class: "pfad" }, E.lektionen.map((l, i) => {
+      const key = lektKey(E.mid, E.nr, l.lid), fertig = lektFertig(E, l), aktuell = key === nextKey, offen = S.offen.station === key;
+      const el = h("div", { class: "station-wrap", style: "--dx:" + (offen ? 0 : VERSATZ[(i + (E.nr % 2 ? 4 : 0)) % VERSATZ.length]) + "px" },
+        h("button", { class: "station " + (fertig ? "fertig" : aktuell ? "offen aktuell" : "offen"), "data-k": "st-" + E.mid + "-" + E.nr + "-" + l.lid, "aria-expanded": offen ? "true" : "false", "aria-label": l.titel + (fertig ? ", geschafft" : ""),
+          onclick: () => { S.offen.station = offen ? null : key; render(); } },
+          aktuell && !offen ? h("span", { class: "start-fahne" }, "START") : null, ic(fertig ? "check" : LEKT_ICON[l.typ])),
+        h("span", { class: "station-name" }, l.titel));
+      if (offen) el.append(h("div", { class: "station-karte" }, h("h3", null, l.titel), h("p", { class: "klein" }, lektText(l)),
+        knopf(l.typ === "recap" ? "Lesen" : fertig ? "Nochmal üben" : "Los geht's", () => { S.offen = {}; startePfadLektion(p, E, l); }, "los", "breit")));
+      return el;
+    }));
+    out.push(h("section", { class: "einheit " + fachKlasse(p) }, kopfE, E.lektionen.length ? pfad : null));
+  }
+  out.push(infoBox(p));
+  return out;
+}
+function infoBox(p) {
+  const fragt = S.offen.reset === p.id;
+  return h("details", { class: "blatt", open: S.offen.infos || fragt, ontoggle: (ev) => { S.offen.infos = ev.target.open; } },
+    h("summary", { "data-k": "infos" }, ic("info"), "Infos zur Prüfung"),
+    h("div", { class: "stapel klein" },
+      h("p", null, h("strong", null, "Termin: "), p.termin), h("p", null, h("strong", null, "Format: "), p.format),
+      h("ul", null, (p.details || []).map((t) => h("li", null, t))),
+      modsVon(p).length ? (fragt
+        ? h("div", { class: "nachfrage" }, h("strong", null, "Lernstand für " + p.kurz + " wirklich löschen?"), h("span", { class: "leise" }, "Karten, Aufgaben und Lernpfad dieser Prüfung fangen von vorn an. XP, Serie und Stempel bleiben."),
+            h("div", { class: "zeile" }, knopf("Ja, zurücksetzen", () => { S.offen.reset = null; zuruecksetzen(p); }, "reset-ja", "klein rot"), knopf("Abbrechen", () => { S.offen.reset = null; render(); }, "reset-nein", "klein zweit")))
+        : h("div", null, h("button", { class: "text-knopf fehler", "data-k": "reset", onclick: () => { S.offen.reset = p.id; S.offen.infos = true; render(); } }, "Lernstand dieser Prüfung zurücksetzen"))) : null));
+}
+
+/* ---------- Recap ---------- */
+function viewRecap(p, m, nr) {
+  const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
+  if (!v || !v.recap) return viewPruefung(p);
+  const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")];
+  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Überblick"), h("h1", null, v.titel)),
+    h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))),
+    v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
+    knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit")];
+}
+
+/* ---------- Frei üben ---------- */
+function wahl(pid) { const d = { teil: "alle", vls: null, art: "mix", anzahl: 10 }; return (S.wahl[pid] = { ...d, ...(S.wahl[pid] || {}) }); }
+function setzeWahl(pid, patch) { Object.assign(wahl(pid), patch); ls.set("kt-wahl5", S.wahl); render(); }
+function viewUeben(p) {
+  const w = wahl(p.id), ms = modsVon(p);
+  const aktiv = ms.length > 1 && w.teil !== "alle" ? ms.filter((m) => m.id === w.teil) : ms;
+  const einzeln = aktiv.length === 1 ? aktiv[0] : null;
+  let Es = aktiv.flatMap((m) => S.einheiten[m.id]).filter((E) => E.karten.length + E.fragen.length + E.aussagen.length);
+  const nrs = einzeln ? Es.map((E) => E.nr) : [], gew = einzeln && w.vls ? w.vls.filter((n) => nrs.includes(n)) : nrs;
+  if (einzeln) Es = Es.filter((E) => gew.includes(E.nr));
+  const karten = Es.flatMap((E) => E.karten), aufgaben = Es.flatMap((E) => [...E.fragen, ...E.aussagen]);
+  const kSort = shuffle(karten).sort((x, y) => (karteFaellig(S.prog.karten[y]) ? 1 : 0) - (karteFaellig(S.prog.karten[x]) ? 1 : 0) || (gelernt(S.prog.karten[y]) ? 1 : 0) - (gelernt(S.prog.karten[x]) ? 1 : 0));
+  const pool = w.art === "karten" ? kSort : w.art === "aufgaben" ? priorisiere(aufgaben) : [...kSort.slice(0, Math.ceil(w.anzahl * 0.4)), ...priorisiere(aufgaben).slice(0, Math.ceil(w.anzahl * 0.6))];
+  const ids = pool.slice(0, w.anzahl);
+  const seg = (optionen, wert, feld, name) => h("div", { class: "segment" + (feld === "teil" ? " teile3" : ""), role: "group", "aria-label": name }, optionen.map(([v, text]) =>
+    h("button", { "data-k": "w-" + feld + "-" + v, "aria-pressed": String(wert) === String(v) ? "true" : "false", onclick: () => setzeWahl(p.id, { [feld]: v, ...(feld === "teil" ? { vls: null } : {}) }) }, text)));
+  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+    h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Frei üben")),
+    h("section", { class: "blatt auswahl " + fachKlasse(p) },
+      ms.length > 1 ? seg([["alle", "Beide"], ...ms.map((m) => [m.id, teilName(m, true)])], w.teil, "teil", "Teil") : null,
+      einzeln ? h("div", { class: "checks" }, S.einheiten[einzeln.id].filter((E) => nrs.includes(E.nr)).map((E) => {
+        const id = "vl-" + einzeln.id + "-" + E.nr;
+        return h("label", { class: "check", for: id }, h("input", { type: "checkbox", id, "data-k": id, checked: gew.includes(E.nr), onchange: (ev) => {
+          const set = new Set(gew); ev.target.checked ? set.add(E.nr) : set.delete(E.nr); setzeWahl(p.id, { vls: [...set].sort((x, y) => x - y) });
+        } }), h("span", null, h("span", { class: "mono" }, pad(E.nr)), " ", E.titel));
+      })) : null,
+      seg([["mix", "Gemischt"], ["karten", "Karten"], ["aufgaben", "Aufgaben"]], w.art, "art", "Art"),
+      seg([[10, "10"], [20, "20"], [30, "30"]], w.anzahl, "anzahl", "Anzahl")),
+    knopf(ids.length ? "Starten · " + ids.length + (w.art === "karten" ? " Karten" : " Schritte") : "Nichts ausgewählt", () => starteLektion({ pid: p.id, titel: "Frei üben", art: "ueben", schritte: ids.map((id) => schritt(id)), unter: p.kurz }), "ueben-start", "gross breit", { disabled: !ids.length })];
+}
+
+/* ---------- Test starten ---------- */
+function viewTestStart(p) {
+  const n = Math.min(klausurSoll(p), klausurIds(p).length), min = klausurMinuten(p, n), a = aktiveKlausur();
+  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+    h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, p.klausur ? "Probeklausur" : "Gemischter Test")),
+    h("section", { class: "blatt stapel" },
+      h("p", null, p.klausur ? p.format : "Das Format der echten Klausur ist nicht bekannt. Der Test mischt Aufgaben aus allen Vorlesungen, ohne Zeitvorgabe."),
+      h("ul", { class: "klein leise", style: "margin:0;padding-left:1.1rem" },
+        h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
+        h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
+        h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."))),
+    a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
+    knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n })];
+}
+
+/* ---------- Erfolge ---------- */
+function stempelBild(st, klein) { return h("div", { class: "stempel " + (st.farbe || "") + (klein ? " klein" : ""), style: "--dreh:" + (((st.id.length * 7 + st.ziel) % 15) - 7) + "deg" }, ic(st.icon)); }
+function viewErfolge() {
+  const lg = lage(), lv = levelVon(lg.xp), se = serieStand();
+  const kGelernt = Object.values(S.prog.karten).filter(gelernt).length, fSicher = Object.values(S.prog.fragen).filter(frageSicher).length;
+  const kachel = (icon, wert, text, farbe) => h("div", { class: "zahl-kachel" }, h("span", { class: "wert" }, h("span", { style: "color:var(--" + farbe + ");display:inline-flex" }, ic(icon)), wert), h("span", { class: "klein leise" }, text));
+  // Verlauf der letzten 14 Tage
+  const N = 14, heute = heuteKey(), tage = Array.from({ length: N }, (_, i) => tagDanach(heute, i - N + 1)), werte = tage.map((d) => tagSumme(d)), max = Math.max(lg.ziel, ...werte, 1) * 1.12;
+  const chart = h("div", { class: "wochenchart", style: "--n:" + N, role: "img", "aria-label": "XP der letzten 14 Tage. Heute " + lg.heute + " XP, Tagesziel " + lg.ziel + " XP." },
+    h("div", { class: "ziellinie", style: "bottom:" + ((lg.ziel / max) * 100).toFixed(1) + "%" }, h("span", null, "Ziel " + lg.ziel)),
+    tage.map((d, i) => { const hProz = ((werte[i] / max) * 100).toFixed(1), b = h("i"); b.style.height = hProz + "%";
+      return h("button", { class: "saeule" + (d === heute ? " heute" : ""), style: "--h:" + hProz + "%", "aria-label": d.split("-").reverse().slice(0, 2).join(".") + ": " + werte[i] + " XP" }, b, h("span", { class: "tip" }, werte[i] + " XP")); }));
+  const achse = h("div", { class: "chart-achse", style: "--n:" + N, "aria-hidden": "true" }, tage.map((d, i) => h("span", null, i % 2 === (N - 1) % 2 ? d.slice(8) + "." : "")));
+  const verdient = STEMPEL.filter((x) => S.profil.abz[x.id]).length;
+  return [
+    h("section", { class: "blatt level-karte" }, h("div", { class: "level-nr", "data-k": "level" }, lv.level),
+      h("div", { class: "stapel dehn", style: "gap:5px;flex:1" }, h("span", { class: "label" }, "Level " + lv.level), h("h1", null, lv.titel), leiste(lv.rest / lv.need), h("span", { class: "mini leise" }, lv.rest + " von " + lv.need + " XP bis Level " + (lv.level + 1)))),
+    h("section", { class: "zahlen" },
+      kachel("flamme", se.serie, mehrzahl(se.serie, "Tag", "Tage").split(" ")[1] + " Serie", "orange"), kachel("krone", se.laengste, "längste Serie", "gelb-tief"),
+      kachel("schnee", se.joker, "Joker", "blau"), kachel("blitz", lg.xp, "XP gesamt", "gelb-tief"),
+      kachel("karten", kGelernt, "Karten gelernt", "blau"), kachel("ziel", fSicher, "Aufgaben sicher", "gruen")),
+    h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Letzte 14 Tage"), h("span", { class: "klein leise" }, "XP pro Tag")), chart, achse,
+      h("p", { class: "mini leise" }, "Ab " + SERIE_MIN + " XP zählt ein Tag für die Serie. Alle 7 Serientage gibt es einen Joker, der einen verpassten Tag überbrückt (höchstens 2).")),
+    h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Stempelheft"), h("span", { class: "klein leise" }, verdient + " von " + STEMPEL.length)),
+      h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map((st) => {
+        const hat = !!S.profil.abz[st.id], wert = Math.min(st.ziel, st.wert());
+        return h("div", { class: "stempel-feld" + (hat ? "" : " zu"), title: st.text }, stempelBild(st), h("span", null, st.name), h("span", { class: "mini", style: "font-weight:400" }, hat ? st.text : st.ziel > 1 ? wert + " / " + st.ziel : st.text));
+      }))),
+    S.prog.verlauf.length ? h("section", { class: "blatt stapel" }, h("h2", null, "Zuletzt gelernt"), h("div", { class: "stapel klein", style: "gap:6px" }, S.prog.verlauf.slice(0, 8).map((v) => {
+      const p = pruefung(v.p);
+      return h("div", { class: "zeile", style: "gap:8px;flex-wrap:nowrap" }, h("span", { class: "mono leiser" }, v.datum.slice(0, 6)), h("span", { class: "dehn" }, (p ? p.kurz + " · " : "") + v.titel), h("span", { class: "leise", style: "white-space:nowrap" }, v.r + "/" + v.n), v.xp ? h("span", { class: "marker" }, "+" + v.xp) : null);
+    }))) : null,
+    fuss()];
+}
+
+/* ---------- Profil ---------- */
+function schalter(an, onclick, k, name) { return h("button", { class: "schalter", role: "switch", "aria-checked": an ? "true" : "false", "aria-label": name, "data-k": k, onclick }); }
+function viewProfil() {
+  const zeile = (titel, text, ctrl) => h("div", { class: "einstellung" }, h("div", { class: "dehn stapel", style: "gap:1px" }, h("span", { class: "fett" }, titel), text ? h("span", { class: "klein leise" }, text) : null), ctrl);
+  const aktuell = ZIELE.find((z) => z[0] === S.profil.ziel) || ZIELE[1];
+  return [
+    h("section", { class: "stapel" }, h("h1", null, "Profil")),
+    h("section", { class: "blatt stapel" }, h("h2", null, "Dein Name"),
+      h("div", { class: "eingabe-zeile" }, nameEingabe("profil-name"), knopf("Speichern", () => setzeName(($app.querySelector('[data-k="profil-name"]') || {}).value), "profil-name-los", "klein")),
+      h("p", { class: "klein leise" }, "So spricht dich die Figur an. Freund:innen sehen ihn, wenn du teilst.")),
+    S.cloud ? kontoBox() : h("div", { class: "blatt flach klein leise" }, IN_CLAUDE ? "Dein Lernstand liegt in deinem Claude-Konto." : "Dein Lernstand liegt in diesem Browser."),
+    h("section", { class: "blatt stapel" }, h("h2", null, "Tagesziel"),
+      h("div", { class: "segment raster", role: "group", "aria-label": "Tagesziel" }, ZIELE.map(([n, name]) => h("button", { "data-k": "ziel-" + n, "aria-pressed": S.profil.ziel === n ? "true" : "false", onclick: () => setzeZiel(n) }, name + " · " + n))),
+      h("p", { class: "klein leise" }, aktuell[0] + " XP am Tag, das sind etwa " + aktuell[2] + ". Für die Serie reichen schon " + SERIE_MIN + " XP.")),
+    h("section", { class: "blatt" },
+      zeile("Töne", "Kurze Klänge bei richtig, falsch und am Ende.", schalter(S.opt.toene, () => setzeOpt({ toene: !S.opt.toene }), "opt-toene", "Töne")),
+      zeile("Erst überlegen", "Antworten bleiben verdeckt, bis du selbst nachgedacht hast.", schalter(S.opt.denken, () => setzeOpt({ denken: !S.opt.denken }), "opt-denken", "Erst überlegen")),
+      IN_CLAUDE ? null : zeile("Aussehen", null, h("div", { class: "segment", role: "group", "aria-label": "Aussehen" }, [["system", "Auto"], ["hell", "Heft"], ["dunkel", "Tafel"]].map(([v, t]) => h("button", { "data-k": "thema-" + v, "aria-pressed": S.opt.thema === v ? "true" : "false", onclick: () => setzeOpt({ thema: v }) }, t))))),
+    h("details", { class: "blatt" }, h("summary", { "data-k": "warum" }, ic("lampe"), "Warum die App so lernt"),
+      h("ul", { class: "klein" },
+        h("li", null, h("strong", null, "Abrufen statt lesen. "), "Selbsttesten und verteiltes Wiederholen bringen am meisten, Markieren und Wiederlesen wenig (Dunlosky et al., 2013)."),
+        h("li", null, h("strong", null, "Dreimal, dann mit Abstand. "), "Eine neue Karte gilt erst nach dreimal „Gewusst“ als gelernt und kommt nach 1, 3, 7, 14, 30 und 60 Tagen wieder (Rawson, Dunlosky & Sciartelli, 2013)."),
+        h("li", null, h("strong", null, "Erst überlegen. "), "Wer sich zuerst ohne Auswahl erinnert, übt den Abruf statt das Ausschlussverfahren (Learning Scientists, 2018)."),
+        h("li", null, h("strong", null, "Geraten zählt nicht. "), "Rückmeldung hilft gerade bei richtigen, aber unsicheren Antworten (Butler, Karpicke & Roediger, 2008). Geratene Treffer kommen deshalb wieder."),
+        h("li", null, h("strong", null, "Spielerisch, aber ehrlich. "), "Punkte, Serie und Stempel verbessern Lernen und Motivation leicht (Sailer & Homner, 2020). XP gibt es nur für echten Abruf."),
+        h("li", null, h("strong", null, "Kleine Hürde. "), "Für die Serie reicht eine kurze Lektion am Tag. Bei Duolingo blieben so mehr Menschen dran als mit einem hohen Pflichtziel (Yu, 2020)."))),
+    S.cloud ? h("details", { class: "blatt" }, h("summary", { "data-k": "datenschutz" }, ic("info"), "Datenschutz"),
+      h("ul", { class: "klein" },
+        h("li", null, "Ohne Anmeldung bleibt dein Lernstand nur in diesem Browser."),
+        h("li", null, "Mit Anmeldung landen Lernstand, Verlauf, XP und Serie in Fabians Firebase-Projekt bei Google. Firebase führt dazu Name und E-Mail deines Google-Kontos in seiner Nutzerliste."),
+        h("li", null, "Lesen und ändern kann deinen Stand nur dein eigenes Konto. Beim Abmelden wird er aus diesem Browser entfernt."),
+        h("li", null, "Angemeldete sehen in der Rangliste dein öffentliches Profil: Name, Level, Titel, XP (gesamt und je Tag der letzten 7 Tage), Serie, Stempelzahl und Fortschritt in Prozent. Antworten und Fehler sieht niemand. Stellst du unter „Freunde“ auf privat, wird das Profil gelöscht."),
+        h("li", null, "Freundschaften speichern nur, wer mit wem befreundet ist. Entfernen kann sie jede der beiden Seiten."),
+        h("li", null, "Schriften, Grafiken und das Anmeldeprogramm liegen auf dieser Seite. Damit sich die Google-Anmeldung beim ersten Tippen öffnet, bereitet die Seite sie vor. Auf Handys und in Safari lädt sie dazu schon vorher ein unsichtbares Fenster von Firebase (Google). Lernstände gehen dabei nicht hinaus."),
+        h("li", null, "KI-Chat (nur mit Anmeldung): Deine Fragen und der bisherige Chat gehen an die KI-Zentrale dieser Seite und von dort an KI-Anbieter (Groq in den USA, für Fabian auch Google). Gespeichert wird der Chat nur in diesem Browser. Bitte gib dort nichts Persönliches ein."),
+        h("li", null, "Wenn du deinen Stand löschen lassen willst, sag Fabian Bescheid."))) : null,
+    fuss()];
+}

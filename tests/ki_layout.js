@@ -1,0 +1,82 @@
+// Layout-Prüfung des KI-Chats (Dauerregel): 360 px, 390 px, 1280 px, hell und dunkel.
+// Zeigt den Chat mit nachgestelltem Zustand (leer, mit langen Antworten, Tabelle, Quellen, Prüferhinweis, Fehler, „läuft“, Infobox).
+// Aufruf: bash tests/start.sh <tmp>, dann node tests/ki_layout.js [bilderordner]
+const { chromium } = require('playwright');
+const { einbauen } = require('./layout');
+const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
+const BREITEN = [
+  ['360', { viewport: { width: 360, height: 740 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true }],
+  ['390', { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true }],
+  ['1280', { viewport: { width: 1280, height: 900 } }],
+];
+const LANG = 'Ein **Phonem** ist die kleinste bedeutungsunterscheidende Einheit der Lautsprache [1]. Phone sind die konkret gesprochenen Laute [2][3].\n\n### Vergleich\n| Begriff | Bedeutung | Beispiel |\n|---|---|---|\n| Phon | konkreter Laut | [k] in Sack |\n| Phonem | abstrakte Klasse | /k/ |\n| Allophon | Variante eines Phonems | [ç] und [x] |\n\n- Minimalpaartest: Dichter – Richter zeigt zwei Phoneme [1].\n- Bedeutungsunterscheidungsfunktion, Kommunikationsfähigkeitsentwicklung und Leseflüssigkeitsförderung sind lange Wörter.\n\nEigene Ergänzung: Das Lautinventar des Deutschen umfasst je nach Zählung etwa 40 Phoneme.';
+function zustand({ stufe, art, LANG }) {
+  const kt = window.__kt, S = kt.S;
+  S.cloud = S.cloud || { test: true }; S.uid = 'qa-konto'; S.nutzer = { name: 'Maximilian-Alexander Mustermann', vorname: 'Maximilian-Alexander' };
+  S.ki.status = { erlaubt: true, stufe, modi: stufe === 'voll' ? ['schnell', 'gruendlich', 'rat'] : ['schnell', 'gruendlich'],
+    stimmen: [], modelle: [{ id: 'gemini-lite', name: 'Gemini Flash-Lite', familie: 'Google', anbieter: 'Google' }, { id: 'groq-gpt', name: 'GPT-OSS 120B', familie: 'OpenAI (offen)', anbieter: 'Groq' }, { id: 'groq-qwen', name: 'Qwen', familie: 'Alibaba', anbieter: 'Groq' }], t: Date.now(), uid: 'qa-konto', werkstatt: stufe === 'voll', allgemein: stufe === 'voll', github: stufe === 'voll', erweiterungen: [{ id: 'rechner', name: 'Rechner' }, { id: 'uhrzeit', name: 'Uhr und Kalender' }, { id: 'unterlagen', name: 'Unterlagen' }, { id: 'webseite', name: 'Webseite lesen' }, { id: 'code', name: 'Code lesen' }] };
+  const stellen = [1, 2, 3].map((nr) => ({ nr, i: 'fw1-spr-v3-f' + (19 + nr), m: 'fw1-spr', v: 3, a: 'f', f: 19 + nr, name: 'Sprachwissenschaft · Vorlesung 3 · Folie ' + (19 + nr), auszug: stufe === 'voll' ? 'Phonem: kleinste bedeutungsunterscheidende Einheit; Klasse von Phonen mit derselben Funktion. Minimalpaare: Dichter – Richter, Wald – Wand.' : undefined }));
+  const spur = [{ rolle: 'Zentrale', name: 'GPT-OSS 20B', anbieter: 'Groq', ms: 412 }, { rolle: 'Antwort', name: 'Gemini Flash-Lite', anbieter: 'Google', ms: 1834 }, { rolle: 'Prüfung', name: 'GPT-OSS 120B', anbieter: 'Groq', ms: 905 }];
+  S.ki.chat = art === 'leer' ? [] : [
+    { r: 'n', t: 'Was ist der Unterschied zwischen Phon, Phonem und Allophon? Bitte mit Beispiel und einer Tabelle, damit ich es mir für die Klausur in Sprachwissenschaft gut merken kann.' },
+    { r: 'k', modus: 'gruendlich', t: LANG, stellen, spur, urteil: 'ok', hinweise: [] },
+    { r: 'n', t: 'Was bedeutet Leseflüssigkeitsförderung und Kommunikationsfähigkeit? Mehr: https://prufungstrainer.netlify.app/' },
+    { r: 'k', modus: 'gruendlich', t: 'Kurz: Das stimmt so nicht ganz [2].', stellen: stellen.slice(0, 2), spur, urteil: 'fehler', hinweise: ['Aussage zu [2] steht so nicht im Auszug.', 'Das Beispiel „China“ fehlt.'] },
+    { r: 'k', modus: 'rat', t: 'Gemeinsame Antwort aus dem Rat [1].', stellen, spur, rat: 3 },
+    { r: 'n', t: 'Und noch eine Frage?' },
+    { r: 'f', t: 'Das Tageslimit der kostenlosen Modelle ist gerade erreicht. Versuch es später noch einmal.', frage: 'Und noch eine Frage?' },
+    { r: 'k', modus: 'gruendlich', t: '**Lösung:** 4 Grapheme [1].', stellen, spur, urteil: 'ok', hinweise: [], pruefstand: false },
+    { r: 's', t: 'Prüfstand: 5 von 6 Aufgaben richtig gelöst.' },
+  ];
+  S.ki.bereich = art === 'werk' ? 'website' : art === 'allg' ? 'allgemein' : 'lernen';
+  S.ki.gh = { liste: art === 'werk' ? { auftraege: [{ nr: 9, titel: 'Vorlesefunktion für Antworten im KI-Chat mit langem Titel', url: 'https://github.com/x/issues/9' }],
+    aenderungen: [{ nr: 21, titel: 'Reiter KI mit Funken-Symbol und neuer Erweiterung „Würfel“', url: 'https://github.com/x/pull/21', auftrag: 7, pruefung: 'gruen', vorschau: 'https://ki-7--prufungstrainer.netlify.app' },
+      { nr: 22, titel: 'Rot', url: 'https://github.com/x/pull/22', auftrag: 8, pruefung: 'rot' }] } : null, laedt: false, fehler: null, nach: art === 'werk' ? 21 : null, text: 'Bitte kleiner', t: Date.now() };
+  S.ki.websuche = art === 'allg';
+  S.ki.allg = art === 'allg' ? [
+    { r: 'n', t: 'Was gibt es Neues zur Lehrkräfte-Ausbildung in Hessen?' },
+    { r: 'k', modus: 'allgemein', t: 'Laut aktuellen Berichten [1] gibt es Änderungen beim **Vorbereitungsdienst** [2].\n\n```\nnpm run bauen -- --sehr-lange-option-damit-die-zeile-quer-scrollt\n```', stellen: [{ nr: 1, a: 'w', name: 'Hessisches Kultusministerium: Neuigkeiten zur Lehrkräftebildung mit sehr langem Titel', url: 'https://kultusministerium.hessen.de/presse/lehrkraeftebildung-2026' }, { nr: 2, a: 'w', name: 'Frankfurter Rundschau', url: 'https://www.fr.de/rhein-main/x' }], spur, suche: 'ok' },
+    { r: 'k', modus: 'allgemein', t: 'Ohne Suche beantwortet.', stellen: [], spur, suche: 'nicht möglich', ged: true },
+  ] : [];
+  const netz = { v: 1, knoten: {}, kanten: [], t: Date.now(), uid: 'qa-konto' };
+  if (art === 'netz') {
+    const namen = ['Fabian', 'Goethe-Universität Frankfurt', 'Grundschullehramt', 'Sprachwissenschaft', 'Literaturdidaktik', 'Bildungswissenschaften', 'Klausurtrainer', 'KI-Zentrale', 'Netlify', 'Firebase', 'Groq', 'Gemini', 'Phonem', 'Leseflüssigkeit', 'Februar 2027', 'kurze Antworten', 'Moodle', 'OLAT', 'Tutorium', 'Bildungsmonitoring', 'Werkstatt', 'GitHub', 'Lernplan', 'Karteikarten', 'Freunde-Tab', 'Rangliste', 'Vokaltrapez', 'Minimalpaar', 'Allophon', 'Lautleseverfahren'];
+    const slug = (x) => x.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    namen.forEach((n, i) => { netz.knoten[slug(n)] = { n, typ: ['person', 'organisation', 'fach', 'projekt', 'konzept'][i % 5], a: i === 1 ? ['Goethe-Uni'] : [], f: i === 0 ? ['studiert Grundschullehramt', 'mag kurze Antworten'] : ['Fakt ' + i], z: 1, t: Date.now() - i * 1000 }; });
+    namen.slice(1).forEach((n, i) => netz.kanten.push({ von: i % 3 ? slug(namen[(i * 7) % namen.length]) : 'fabian', zu: slug(n), rel: ['studiert an', 'baut', 'lernt', 'nutzt'][i % 4], k: ['EXTRACTED', 'INFERRED', 'AMBIGUOUS'][i % 3], t: Date.now(), z: 1 }));
+    netz.kanten = netz.kanten.filter((e) => e.von !== e.zu);
+  }
+  S.gd.netz = netz; S.gd.zeig = art === 'netz' || art === 'netzleer'; S.gd.offen = art === 'netz' ? 'fabian' : null;
+  S.ki.werk = art === 'werk' ? [
+    { r: 'n', t: 'Der Reiter KI soll ein Symbol mit Funken bekommen.' },
+    { r: 'k', modus: 'gruendlich', werk: true, t: '### Ziel\nDer Reiter KI zeigt ein Funken-Symbol [1].\n\n### Betroffene Dateien\n- src/app/10-kern.js (ICONS) [2]\n- src/app/70-ansichten.js (zeichneRahmen)\n\n### Schritte\n1. Neues Symbol funke in ICONS anlegen.\n2. In zeichneRahmen chat durch funke ersetzen.\n\n```\nPOST /access-control/bb-api/api/v1/sites/<site-id>/deploys { files, functions, draft: true, title: \"Version 5.8.1 mit sehr langer Zeile zum Querscrollen\" }\n```\n\n### Prüfen\n- Tests und Layout-Prüfung auf Handy und Desktop, hell und dunkel.',
+      stellen: [{ nr: 1, i: 'b1', a: 'b', name: 'Bauplan · Aufbau der App (Version 5)', auszug: 'Plain-JS-App aus src/app/NN-*.js …' }, { nr: 2, i: 'd1', a: 'd', name: 'Datei src/app/10-kern.js', auszug: 'Kern: Hilfsfunktionen, Symbole …' }], spur, urteil: 'ok', hinweise: [] },
+  ] : [];
+  S.ki.laeuft = art === 'laeuft' ? { text: 'Ein zweites Modell prüft' } : null;
+  S.ki.info = art === 'info'; S.ki.test = art === 'info' ? { 'gemini-lite': { ok: true, ms: 720 }, 'groq-gpt': { ok: false, fehler: 'limit' } } : null;
+  S.ki.entwurf = art === 'leer' ? '' : 'Eine angefangene Frage, die etwas länger ist und in der Eingabe umbrechen muss, damit man sieht, ob alles passt.';
+  kt.geh('ki');
+  document.querySelectorAll('.ki-fuss').forEach((d) => { d.open = true; });
+  return { funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth, reiter: document.querySelectorAll('#tabs .tab').length, aktiv: (document.querySelector('#tabs [aria-current="page"]') || {}).textContent || '' };
+}
+(async () => {
+  const b = await chromium.launch(), alle = [];
+  for (const [name, opts] of BREITEN) for (const thema of ['light', 'dark']) {
+    const ctx = await b.newContext({ ...opts, colorScheme: thema }), p = await ctx.newPage(), fehler = [];
+    p.on('pageerror', (e) => fehler.push(e.message));
+    await ctx.addInitScript(() => { window.__kt_test = true; });
+    await p.goto(SEITE + '?v=' + Date.now()); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
+    for (const [stufe, art] of [['voll', 'leer'], ['voll', 'chat'], ['voll', 'info'], ['voll', 'laeuft'], ['voll', 'werk'], ['voll', 'allg'], ['voll', 'netz'], ['voll', 'netzleer'], ['offen', 'chat']]) {
+      const r = await p.evaluate(zustand, { stufe, art, LANG }), wo = name + ' ' + thema + ' ' + stufe + '/' + art;
+      for (const f of r.funde) alle.push(wo + ' → ' + f);
+      if (r.quer > 0) alle.push(wo + ' → Seite scrollt quer (' + r.quer + ' px)');
+      if (r.reiter !== 5 || r.aktiv.trim() !== 'KI') alle.push(wo + ' → Reiter: ' + r.reiter + ', aktiv „' + r.aktiv + '“');
+      if (OUT && (art !== 'laeuft')) await p.screenshot({ path: OUT + '/ki-' + name + '-' + thema + '-' + stufe + '-' + art + '.png', fullPage: true });
+    }
+    for (const f of fehler) alle.push(name + ' ' + thema + ' → Seitenfehler: ' + f);
+    await ctx.close();
+  }
+  await b.close();
+  console.log(alle.length ? 'KI-Layout: ' + alle.length + ' Funde\n' + [...new Set(alle)].join('\n') : 'KI-Layout: keine Funde.');
+  process.exit(alle.length ? 1 : 0);
+})().catch((e) => { console.error('ABBRUCH', e.message); process.exit(2); });

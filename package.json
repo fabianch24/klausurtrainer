@@ -1,0 +1,10 @@
+{
+  "name": "klausurtrainer",
+  "private": true,
+  "description": "Fabians Klausurtrainer: Lern-App, KI-Zentrale und Programmier-Agent",
+  "scripts": {
+    "bauen": "python3 src/bauen.py alles && python3 src/ki_material.py",
+    "schnell": "bash tests/ci.sh schnell",
+    "pruefen": "bash tests/ci.sh voll"
+  }
+}

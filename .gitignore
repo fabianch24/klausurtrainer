@@ -1,0 +1,13 @@
+# Entsteht beim Bauen (python3 src/bauen.py alles, python3 src/ki_material.py, node src/funktion.mjs)
+/index.html
+/website/
+/website.zip
+/fragen/
+/funktionen/
+/netlify/functions/ki/material.mjs
+/netlify/functions/ki/projekt.mjs
+/alt/
+node_modules/
+__pycache__/
+*.pyc
+.netlify/

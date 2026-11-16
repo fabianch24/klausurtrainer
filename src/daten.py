@@ -1,0 +1,142 @@
+# Baut die Lerndaten der App aus den Inhaltsdateien und prüft sie.
+# Aufruf: python3 daten.py   -> schreibt ../fragen/index.json und ../fragen/<modul>.json
+# Inhalte: inhalt/<kürzel>/modul.py (Stammdaten) und inhalt/<kürzel>/vNN.py (eine Datei pro Vorlesung).
+import glob, importlib.util, json, os, re, sys
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HIER, "..", "fragen")
+STAND = "2026-11-13"
+REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1"]  # Ordner unter inhalt/
+sys.path.insert(0, os.path.join(HIER, "inhalt"))
+
+
+def lade(pfad, name):
+    spec = importlib.util.spec_from_file_location(name, pfad)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# In den Quellen steht „F12“ für Folie 12. In der App steht das immer ausgeschrieben (Fabians Regel: keine Abkürzungen).
+FOLIE = re.compile(r"\bF(\d+(?:[–-]\d+)?)\b")
+TEXTFELDER = ("frage", "antworten", "erklaerung", "vorne", "hinten", "aussage", "schritte", "recap")
+
+
+def ausschreiben(x):
+    if isinstance(x, str): return FOLIE.sub(r"Folie \1", x)
+    if isinstance(x, list): return [ausschreiben(y) for y in x]
+    return x
+
+
+def modul(kz):
+    ordner = os.path.join(HIER, "inhalt", kz)
+    if not os.path.exists(os.path.join(ordner, "modul.py")):
+        return None
+    m = dict(lade(os.path.join(ordner, "modul.py"), kz + "_modul").META)
+    m["stand"] = STAND
+    m["fragen"], m["karten"], m["aussagen"], m["reihen"] = [], [], [], []
+    vls = {v["nr"]: v for v in m["vorlesungen"]}
+    for pfad in sorted(glob.glob(os.path.join(ordner, "v[0-9][0-9].py"))):
+        e = lade(pfad, kz + "_" + os.path.basename(pfad)[:-3]).E
+        if e.vl not in vls:
+            raise SystemExit(f"{pfad}: Vorlesung {e.vl} fehlt in modul.py")
+        if e.recap_text:
+            vls[e.vl]["recap"] = ausschreiben(e.recap_text)
+        for art in ("fragen", "karten", "aussagen", "reihen"):
+            m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in getattr(e, art)]
+    return m
+
+
+# ---------------------------------------------------------------- Prüfungen
+# Jede Prüfung bündelt ihre Module. BW-A ist EINE Klausur über Sb1 und Sb2.
+# Angezeigte Texte ohne Abkürzungen: Kürzel wie FD1, BW-A, Sb1 nur zusammen mit dem ausgeschriebenen Namen.
+PRUEFUNGEN = [
+    {"id": "fd1", "kurz": "Literaturdidaktik", "code": "FD1", "titel": "Lese- und Literaturdidaktik", "art": "Studienleistung",
+     "datum": "2027-02-11", "termin": "Do 11.02.2027 · eventuell verlegt auf Fr 12.02.",
+     "format": "Klausur · 90 Minuten · Aufgabenformat noch offen",
+     "module": ["fd1-lit"],
+     "details": [
+         "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Ob Multiple Choice oder offene Fragen, steht in den Folien bisher nicht. Die Fragen hier sind deshalb Übungsfragen, kein Abbild der Klausur.",
+         "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
+         "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
+    {"id": "bwa", "kurz": "Bildungswissenschaften", "code": "BW-A", "titel": "Bildungswissenschaften", "art": "Zwei Teile, eine Klausur",
+     "datum": "2027-02-16", "termin": "Di 16.02.2027 · Zeitslots 8–18 Uhr · Westend",
+     "format": "eKlausur · 90 Minuten · 50 Fragen, 25 je Teil · je eine richtige Antwort",
+     "module": ["bwa-sb1", "bwa-sb2"],
+     "klausur": {"minuten": 90, "nurEinfach": True,
+                 "teile": [{"modul": "bwa-sb1", "anzahl": 25}, {"modul": "bwa-sb2", "anzahl": 25}]},
+     "details": [
+         "Die beiden Studienbereiche Unterricht, Diagnostik und Beratung (Sb1) sowie Erziehung und Innovation (Sb2) werden zusammen in einer Klausur geprüft (Moodle-FAQ „Worin besteht die Klausur?“ beider Teile).",
+         "Die FAQ zu Unterricht, Diagnostik und Beratung nennt 5 Antwortmöglichkeiten pro Frage, die zu Erziehung und Innovation 4. Die Fragen hier folgen dem.",
+         "Zulassung: aktive Teilnahme am Online-Tutorium, in beiden Teilen je mindestens 4 von 5 Aufgaben (Moodle-FAQ, fsA_Bildungswissenschaften-L1-2023.pdf S. 6).",
+         "Ab wie vielen richtigen Antworten die Klausur bestanden ist, steht in den Unterlagen nicht."]},
+    {"id": "fw1", "kurz": "Sprachwissenschaft", "code": "FW1", "titel": "Sprachwissenschaft", "art": "Modulprüfung, benotet",
+     "datum": "2027-02-17", "termin": "Mi 17.02.2027 · 14–16 Uhr · Bockenheim H V + H VI",
+     "format": "Schriftliche Klausur · größtenteils Multiple Choice",
+     "module": ["fw1-spr"],
+     "details": [
+         "Format und Termin stehen in Vorlesung 1, Folien 13–14. Wiederholungstermin ist Mi 24.03.2027.",
+         "Fotos eines alten Klausurbogens (inoffiziell, Claude/Lernzettel) zeigen zwei Aufgabenarten: „Kreuzen Sie alle zutreffenden Aussagen an“ zu einem konkreten Beispiel und Aussagen mit wahr/falsch. Die Fragen hier sind danach gebaut.",
+         "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht."]},
+]
+
+
+def folie_ok(f, n):
+    """Folienangabe: Zahl oder Bereich wie '12–14'."""
+    zahlen = [int(x) for x in re.findall(r"\d+", str(f))]
+    return bool(zahlen) and all(1 <= z <= n for z in zahlen)
+
+
+def pruefen(m, alle_ids):
+    fehler, hinweise = [], []
+    folien = {v["nr"]: v.get("folien", 999) for v in m["vorlesungen"]}
+    fmt = m.get("format", {})
+    for art in ("fragen", "karten", "aussagen", "reihen"):
+        for x in m[art]:
+            i = x["id"]
+            if i in alle_ids:
+                fehler.append("doppelte ID " + i)
+            alle_ids.add(i)
+            if not folie_ok(x["folie"], folien[x["vl"]]):
+                fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
+    for f in m["fragen"]:
+        i, a = f["id"], f["antworten"]
+        if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
+        if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")
+        if not f["richtig"] or len(f["richtig"]) > len(a): fehler.append(i + ": Zahl der richtigen Antworten")
+        if len(f["richtig"]) == len(a): hinweise.append(i + ": alle Antworten richtig")
+        if f["stufe"] not in (1, 2, 3): fehler.append(i + ": stufe")
+        if any(not s.strip() for s in a + [f["frage"], f["erklaerung"]]): fehler.append(i + ": leerer Text")
+        if fmt.get("optionen") and len(a) not in fmt["optionen"]: hinweise.append(f"{i}: {len(a)} Antworten statt {fmt['optionen']}")
+        if fmt.get("einfach") and f["mehrfach"]: hinweise.append(i + ": mehrere richtige Antworten")
+        if not f["mehrfach"]:
+            L = [len(x) for x in a]
+            if L[0] == max(L) and sorted(L)[-2] * 1.25 < L[0]: hinweise.append(i + ": richtige Antwort ist deutlich die längste")
+    for k in m["karten"]:
+        if not k["vorne"].strip() or not str(k["hinten"]).strip(): fehler.append(k["id"] + ": leere Karte")
+    for r in m["reihen"]:
+        if len(r["schritte"]) < 3: fehler.append(r["id"] + ": zu wenige Schritte")
+    return fehler, hinweise
+
+
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    module = [m for m in (modul(kz) for kz in REIHENFOLGE) if m]
+    ids, alle_fehler, summe = set(), [], {"fragen": 0, "karten": 0, "aussagen": 0, "reihen": 0}
+    vorhanden = {m["id"] for m in module}
+    for m in module:
+        fehler, hinweise = pruefen(m, ids)
+        alle_fehler += fehler
+        with open(os.path.join(OUT, m["id"] + ".json"), "w", encoding="utf-8") as fh:
+            json.dump(m, fh, ensure_ascii=False, separators=(",", ":"))
+        for art in summe: summe[art] += len(m[art])
+        pro_vl = {v["nr"]: "/".join(str(sum(x["vl"] == v["nr"] for x in m[a])) for a in ("fragen", "karten", "aussagen", "reihen")) for v in m["vorlesungen"]}
+        print(f'{m["id"]}: {len(m["fragen"])} Fragen, {len(m["karten"])} Karten, {len(m["aussagen"])} Aussagen, {len(m["reihen"])} Reihen · pro Vorlesung (F/K/A/R): {pro_vl}')
+        if hinweise and "-v" in sys.argv: print("  Hinweise:", "; ".join(hinweise))
+        elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
+    pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
+    index = {"stand": STAND, "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
+    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
+        json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
+    print("Summe:", summe, "· Fehler:", alle_fehler or "keine")
+    sys.exit(1 if alle_fehler else 0)

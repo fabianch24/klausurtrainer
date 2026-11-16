@@ -1,0 +1,19 @@
+#!/bin/bash
+# Baut alles und führt die Prüfungen aus. Für GitHub Actions und den Programmier-Agenten.
+#   bash tests/ci.sh schnell   Bauen + Kern-Tests der KI + Syntaxprüfung der App
+#   bash tests/ci.sh voll      dazu Funktionstest, Layout-Prüfung der App und des KI-Chats (Handy und Desktop, hell und dunkel)
+set -e
+cd "$(dirname "$0")/.."
+ART=${1:-voll}
+python3 src/bauen.py alles
+python3 src/ki_material.py
+node tests/ki_kern_test.mjs
+node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
+if [ "$ART" = "voll" ]; then
+  T=$(mktemp -d); B=$(mktemp -d)
+  bash tests/start.sh "$T"
+  node tests/test5.js "$B"
+  node tests/layout_qa.js "$B"
+  node tests/ki_layout.js "$B"
+fi
+echo "Alle Prüfungen bestanden ($ART)."

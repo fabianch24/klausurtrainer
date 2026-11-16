@@ -1,0 +1,115 @@
+/* ---------- Lernlogik ----------
+   Aufgaben (Fragen, Aussagen, Reihenfolgen): nach 1, 2, 3, 4, 5+ sicheren Treffern in Folge wieder fällig nach 1, 3, 7, 16, 35 Tagen.
+   Karteikarten (Successive Relearning, Rawson, Dunlosky & Sciartelli 2013): Eine neue Karte gilt erst nach dreimal „Gewusst“
+   in einer Lektion als gelernt, bei jeder Wiederholung reicht einmal. Danach Abstände 1, 3, 7, 14, 30, 60 Tage. */
+const ABSTAND_FRAGEN = [0, 1, 3, 7, 16, 35];
+const ABSTAND_KARTEN = [0, 1, 3, 7, 14, 30, 60];
+const ZIEL_NEU = 3, ZIEL_WDH = 1;
+const folgeF = (e) => (e.s != null ? e.s : e.l ? 1 : 0);
+const frageSicher = (e) => !!e && e.n > 0 && e.l === 1;
+const frageOffen = (e) => !!e && e.n > 0 && e.l !== 1; // zuletzt falsch oder geraten
+const frageFaellig = (e) => frageSicher(e) && tagNr(jetzt()) >= tagNr(e.t) + ABSTAND_FRAGEN[Math.min(folgeF(e), 5)];
+const gelernt = (e) => !!e && e.s > 0;
+const karteFaellig = (e) => gelernt(e) && tagNr(jetzt()) >= tagNr(e.t + ABSTAND_KARTEN[Math.min(e.s, 6)] * TAG);
+
+/* ---------- Zustand ---------- */
+function leer() { return { fragen: {}, karten: {}, lekt: {}, verlauf: [], reset: {}, vreset: {} }; }
+function leerProfil() { return { tage: {}, ziel: 60, zielT: 0, abz: {}, rek: {} }; }
+const GID = (() => { let g = ls.get("kt-gid", null); if (!g) { g = Math.random().toString(36).slice(2, 8); ls.set("kt-gid", g); } return g; })();
+const S = {
+  index: null, module: {}, items: {}, einheiten: {},
+  prog: leer(), profil: leerProfil(), herkunft: {},
+  speicher: "laedt", speicherFehler: null, store: null, cloud: null, nutzer: null, anmeldung: null, anmeldeFehler: null,
+  ansicht: ls.get("kt-ansicht5", { name: "start" }), lektion: null, klausur: null, ergebnis: null,
+  opt: { toene: true, denken: true, thema: "system", ...ls.get("kt-opt", {}) },
+  wahl: ls.get("kt-wahl5", {}), offen: {},
+};
+
+/* ---------- Daten laden ---------- */
+const TYPEN = [["fragen", "f"], ["karten", "k"], ["aussagen", "a"], ["reihen", "r"]];
+async function laden() {
+  const r = await fetch("fragen/index.json", { cache: "no-store" });
+  if (!r.ok) throw new Error("index");
+  S.index = await r.json();
+  const mods = await Promise.all(S.index.module.map(async (m) => {
+    const x = await fetch(m.datei, { cache: "no-store" });
+    if (!x.ok) throw new Error(m.id);
+    return x.json();
+  }));
+  for (const m of mods) {
+    S.module[m.id] = m;
+    for (const [feld, typ] of TYPEN) { m[feld] = m[feld] || []; for (const d of m[feld]) S.items[d.id] = { mid: m.id, typ, d }; }
+    S.einheiten[m.id] = m.vorlesungen.map((v) => baueEinheit(m, v));
+  }
+}
+
+/* ---------- Lernpfad: Einheit = Vorlesung, darin kurze Lektionen ---------- */
+const stuecke = (arr, gr, minRest) => {
+  const out = [];
+  for (let i = 0; i < arr.length; i += gr) out.push(arr.slice(i, i + gr));
+  if (out.length > 1 && out[out.length - 1].length < minRest) out[out.length - 2].push(...out.pop());
+  return out;
+};
+function baueEinheit(m, v) {
+  const von = (feld) => m[feld].filter((x) => x.vl === v.nr).map((x) => x.id);
+  const ks = von("karten"), fs = von("fragen"), as = [...von("aussagen"), ...von("reihen")];
+  const reihe = (teile, kz, typ, name) => teile.map((ids, i) => ({ lid: kz + (i + 1), typ, titel: name + (teile.length > 1 ? " " + (i + 1) : ""), ids }));
+  const K = reihe(stuecke(ks, 6, 3), "k", "karten", "Karten");
+  const F = reihe(stuecke(fs, 6, 3), "f", "fragen", "Anwenden");
+  const A = reihe(stuecke(as, 8, 4), "a", "wf", "Wahr oder falsch");
+  const L = [];
+  if (v.recap) L.push({ lid: "ue", typ: "recap", titel: "Überblick", ids: [] });
+  for (let i = 0; i < Math.max(K.length, F.length, A.length); i++) { if (K[i]) L.push(K[i]); if (F[i]) L.push(F[i]); if (A[i]) L.push(A[i]); }
+  if (fs.length + as.length >= 6) L.push({ lid: "x", typ: "abschluss", titel: "Abschluss", ids: [...fs, ...as] });
+  return { mid: m.id, nr: v.nr, titel: v.titel, v, lektionen: L, karten: ks, fragen: fs, aussagen: as };
+}
+const lektKey = (mid, nr, lid) => mid + "|" + nr + "|" + lid;
+const lektFertig = (E, l) => !!S.prog.lekt[lektKey(E.mid, E.nr, l.lid)];
+
+/* ---------- Prüfungen ---------- */
+const pruefung = (pid) => (S.index.pruefungen || []).find((p) => p.id === pid);
+const modsVon = (p) => (p.module || []).map((id) => S.module[id]).filter(Boolean);
+const einheitenVon = (p) => modsVon(p).flatMap((m) => S.einheiten[m.id]);
+// Teil einer Prüfung (BW-A: Sb1, Sb2) immer ausgeschrieben, das Kürzel nur dahinter
+const teilName = (m, ohneCode) => (m.teil ? m.teil + (m.code && !ohneCode ? " (" + m.code + ")" : "") : m.kurz);
+function bisText(datum) {
+  const n = tagNr(Date.parse(datum + "T12:00:00")) - tagNr(jetzt());
+  return n > 1 ? "in " + n + " Tagen" : n === 1 ? "morgen" : n === 0 ? "heute" : "vorbei";
+}
+function standEinheit(E) {
+  let ok = 0;
+  const n = E.karten.length + E.fragen.length + E.aussagen.length;
+  for (const id of E.karten) if (gelernt(S.prog.karten[id])) ok++;
+  for (const id of E.fragen) if (frageSicher(S.prog.fragen[id])) ok++;
+  for (const id of E.aussagen) if (frageSicher(S.prog.fragen[id])) ok++;
+  const fertig = E.lektionen.filter((l) => lektFertig(E, l)).length;
+  return { ok, n, fertig, lektionen: E.lektionen.length, anteil: n ? ok / n : E.lektionen.length ? fertig / E.lektionen.length : 0 };
+}
+function standPruefung(p) {
+  const st = { kFaellig: [], fOffen: [], fFaellig: [], kGelernt: 0, kGesamt: 0, fSicher: 0, fGesamt: 0, lekt: 0, lektFertig: 0 };
+  for (const E of einheitenVon(p)) {
+    for (const id of E.karten) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e)) st.kFaellig.push(id); } }
+    for (const id of [...E.fragen, ...E.aussagen]) {
+      const e = S.prog.fragen[id]; st.fGesamt++;
+      if (frageSicher(e)) { st.fSicher++; if (frageFaellig(e)) st.fFaellig.push(id); } else if (frageOffen(e)) st.fOffen.push(id);
+    }
+    st.lekt += E.lektionen.length; st.lektFertig += E.lektionen.filter((l) => lektFertig(E, l)).length;
+  }
+  st.n = st.kGesamt + st.fGesamt; st.ok = st.kGelernt + st.fSicher;
+  st.faellig = st.kFaellig.length + st.fOffen.length + st.fFaellig.length;
+  st.anteil = st.n ? st.ok / st.n : 0;
+  return st;
+}
+function naechsteLektion(p, zuerst) {
+  const ms = modsVon(p).slice().sort((a, b) => (b.id === zuerst) - (a.id === zuerst));
+  for (const m of ms) for (const E of S.einheiten[m.id]) for (const l of E.lektionen) if (!lektFertig(E, l)) return { E, l };
+  return null;
+}
+function aktivePruefung() {
+  const ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length);
+  const gemerkt = ps.find((p) => p.id === ls.get("kt-pid", null));
+  if (gemerkt) return gemerkt;
+  const kommend = ps.filter((p) => bisText(p.datum) !== "vorbei").sort((a, b) => a.datum.localeCompare(b.datum));
+  // Die Prüfung mit dem meisten Stoff zuerst anbieten, bei Gleichstand die frühere.
+  return kommend.sort((a, b) => standPruefung(b).n - standPruefung(a).n)[0] || ps[0] || null;
+}

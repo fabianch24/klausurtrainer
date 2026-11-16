@@ -1,0 +1,176 @@
+## F1
+Phonologie II
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026/27
+## F2
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• …phonotaktische Beschränkungen erkennen,
+• …das Sonoritätsprinzip und seine Bedeutung erklären,
+• …die Struktur der Silbe (Onset, Nukleus, Koda, Reim)
+beschreiben,
+• …komplexe Silbenstrukturen im Deutschen analysieren.
+## F3
+Fragen?
+## F4
+WIEDERHOLUNG
+## F5
+Aufgabe
+Was ist ein Phon?
+Was ist ein Phonem?
+Was ist Allophonie?
+## F6
+PHONOLOGISCHE
+PROZESSE
+## F7
+Aufgabe
+Was für ein phonologischer Prozess liegt hier vor?
+• 1. Weg – Wege
+• 2. Bad – Bäder
+• 3. Hund – Hunde
+• 4. lieb – Liebe
+## F8
+Auslautverhärtung
+• Stimmhafte Obstruenten werden an Silbenrändern, genauso
+wie an Worträndern, stimmlos.
+• Beispiele:
+• Rad → [ʁa:t] (nicht [ʁa:d])
+• Tag → [ta:k]
+• Abend → [a:bənt], aber Abende → [a:bəndə]
+• Funktion: erleichtert Artikulation am Silbenausgang und
+erhöht die Wahrnehmungsdeutlichkeit.
+## F9
+Aufgabe
+Was für ein phonologischer Prozess liegt hier vor?
+1. fünf → [fʏmpf]
+2. gehen → [ge:n]
+3. Hans → [hants]
+4. Wald → [valt]
+5. Ufer
+6. Schickimicki
+7. Has’ma’n Euro?
+## F10
+Aufgabe
+Was ist das zugrundeliegende Phonem für Maus-Mäuse?
+o/s/
+o/z/
+## F11
+SILBE
+## F12
+Phonotaktik
+• Die Phonotaktik gibt uns Regeln, die definieren welche
+Möglichkeiten eine Sprache zur Laut- bzw.
+Phonemkombination hat.
+• Sie klärt also, welche Laute wo in einer Silbe stehen können.
+• Um zu wissen, welche Kombinationen möglich sind, brauchen
+wir Informationen über den Kontext.
+## F13
+Silbe
+## F15
+Silbe
+• Definition: Die Silbe ist die kleinste suprasegmentale Einheit
+der Sprache.
+• Sie enthält mindestens einen Silbengipfel (Nukleus), i.d.R
+einen Vokal.
+• In den meisten Fällen gibt es zusätzlich einen Onset
+(Ansatz).
+• Oftmals gibt es auch eine Koda.
+• Onset und Koda sind mit Konsonanten besetzt.
+• Struktur: Onset – Nukleus – Koda → Nukleus + Koda = Reim
+## F16
+Die Silbe – Regeln
+Was gilt für den Ansatz?
+• Silben mit komplexer Koda verlangen
+einen einfachen Nukleus (ungespannter
+Kurzvokal)!
+• Silben mit komplexem Nukleus
+verlangen keine oder maximal eine
+einfache Koda!
+• Ausnahme: koronale Obstruenten
+## F17
+Silbe - Aufgabe
+Welche dieser Silben stellt die Silbe: Schmerz dar?
+## F18
+Regeln der Silbe
+## F19
+Aufgabe
+Gibt es die folgende Silbe im Deutschen?
+[rmu:t]
+## F20
+Aufgabe
+Was ist Sonorarität?
+Was sagt das Sonoraritätsprinzip über die
+Silbenstruktur aus?
+## F21
+Sonorarität
+Sonorarität: Schallfülle/Klangfülle
+Sonoritätshierarchie:
+• Vokale → Liquide → Nasale → Frikative → Plosive
+Silbenstruktur:
+• Prinzip: In der Silbe steigt die Sonorität zum Nukleus hin und fällt danach
+wieder ab.
+→ Dies erlaubt Vorhersagen über mögliche und unmögliche Silben.
+• Beispiel:
+• krank → korrekt
+• ntap → nicht möglich (abfallende Sonorität vor Nukleus)
+## F22
+Sonoraritätshierachie
+## F23
+Sonoraritätshierachie und
+Silbenstruktur
+## F24
+Lösung
+Welche Silben sind zulässig und welche nicht?
+→Zeichne die Sonorität ein und begründe.
+[.amt.], [.halm.], [.atm.] und [.haml.]
+Was ist mit dem Wort ‚Spiel‘?
+## F25
+Komplexität der Silbe
+• Silben mit komplexem Nukleus (Diphthong) → verlangen keine oder
+maximal eine einfache Koda
+• Silben mit komplexer Koda → verlangen einen einfachen Nukleus
+(ungespannter Kurzvokal)!
+• Ausnahme: Koronale Obstruenten ([s], [t]) dürfen überkomplexe
+Reime bilden (gilt oft für Flexion).
+• z. B. gehst, steigst
+## F26
+Komplexe Onset und Koda-Kombinationen
+• Erlaubte komplexe Onsets:
+• Obstruent + Sonorant: Blau, Klatsch, Flasche
+• Plosiv + Nasal selten: knapp
+• Plosiv + Frikativ (Affrikate): Pfau, Zunder
+• Frikativ + Plosiv (nur mit [s/∫]): Skat, Spiel, Steuer
+## F27
+Komplexe Onset und Koda-Kombinationen
+• Erlaubte komplexe Kodas:
+• Sonorant + Obstruent: Berg, Bank, Hanf
+• Liquid + Nasal: Halm, Film, Wurm
+• Frikativ + Plosiv: Haft, Ast, Mist
+• Affrikaten (pf…)
+## F28
+Aufgabe
+• Bestimmt die Silbenstruktur der folgenden Wörter (transkribiere
+vorher): Schiff, Traum, Kippe, Blume
+## F29
+Zusammenfassung
+• In dieser Sitzung habt ihr gelernt:
+• verschiedene phonologische Prozesse zu benennen und zu
+analysieren
+→ Tilgung, Epenthese, Assimilation, Auslautverhärtung
+• …die Silbenstruktur zu analysieren (Onset, Nukleus, Koda,
+Reim),
+• …das Sonoritätsprinzip zu verstehen,
+• …komplexe Silben im Deutschen zu erkennen,
+• …phonotaktische Unterschiede zwischen Sprachen zu
+erklären.
+## F30
+Zusammenfassung
+Merke:
+Phonologische Prozesse sind systematisch und sprechökonomisch motiviert –
+sie zeigen, wie Sprache strukturiert ist und dennoch Variation erlaubt.
+Silben strukturieren Lautfolgen, steuern Betonung und erlauben
+Generalisierungen über mögliche Lautkombinationen.
+## F31
+Danke, dass ihr gekommen seid!
+Schönes Wochenende!
+Nächste Woche: Graphematik

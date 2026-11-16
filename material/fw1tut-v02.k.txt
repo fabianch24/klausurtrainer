@@ -1,0 +1,212 @@
+## F1
+Phonologie I
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026/27
+## F2
+Allgemeine Infos
+• Tutorin: Julia Weiß (sie/ihre)
+• Mail: julweiss@lingua.uni-frankfurt.de
+• Termin: donnerstags 10-12 c.t., Seminarhaus 2.106 (Westend)
+• Tutorium ist für alle Personen (auch Lehramt) offen, für
+Germanistikstudierende aber verpflichtend (egal ob HF oder NF)
+• Max. ca. drei Mal fehlen (müsst euch nicht vorher abmelden), bei
+weiterem Fehlen Attest nötig, Zusatzleistung möglich
+## F3
+Allgemeine Infos
+• Tutoriumsablauf:
+• Beantwortung von euren Fragen
+• Wiederholung der Inhalte
+• Übung mit teils sehr klausurnahen Aufgaben
+• Bitte aktive Teilnahme!
+• Material wird auf Olat hochgeladen (Tutorium-Ordner)
+• Vor der Sitzung werden Rohfolien (keine Lösungen, für euch zur
+Bearbeitung) reingestellt, nach der Sitzung noch die Lösungen
+## F4
+Allgemeine Infos
+• Es ist vollkommen okay, Fehler zu machen oder
+auch nochmal nachzufragen, wenn ihr etwas
+nicht versteht!
+• Jede inhaltsbezogene Frage hat hier einen Platz!
+Keine ist zu banal!
+• Wir sind hier, um zu lernen! Niemand weiß alles
+und das erwarte ich von euch auch nicht! 4
+## F5
+Allgemeine Infos
+Vorlesung Seminar
+Klausur Klausur
+Tutorium
+WiSe SoSe
+## F6
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• …den Unterschied zwischen Phon und Phonem erklären.
+• …anhand von Beispielen Minimalpaare identifizieren.
+• …den Begriff Allophonie verstehen und Beispiele
+erkennen.
+• …phonologische Prozesse benennen und einordnen.
+## F7
+Fragen?
+## F8
+- untersucht die Rolle der Laute im
+Sprachsystem im Hinblick auf ihre
+bedeutungsunterscheidende Funktion.
+- Geisteswissenschaftlich orientiert
+- untersucht die messbaren
+physiologischen
+und physikalischen
+Eigenschaften der Laute.
+- Damit ist die Phonetik eher
+naturwissenschaftlich
+orientiert
+## F9
+Laute des Deutschen
+## F10
+Wiederholung
+Welche dieser Laute sind labial?
+om biLABIAL
+ot
+of LABIOdental
+ol
+oa
+on
+## F11
+Wiederholung
+Welche dieser Laute sind stimmhaft?
+ot
+ov
+og
+op
+ok
+on
+Sonoranten immer stimmhaft an sich, aber wir klassifizieren sie nicht nach
+stimmhaft/stimmlos, weswegen dieses Merkmal überflüssig für sie ist
+## F12
+Wiederholung
+Welche dieser Vokale sind gerundet?
+oi
+oa
+ou
+oY
+ooe
+## F13
+Wiederholung
+Welche dieser Vokale sind vorne?
+oi
+oa
+ou
+oY
+ooe Eher Mitte, aber weiter vorne als o
+## F14
+Wiederholung
+Welche dieser Aussagen stimmt/stimmen?
+oBei Konsonanten fließt der Luftstrom einfach durch, bei Vokalen
+kommt es hingegen zu Konstriktionen.
+o[ʔ] ist ein glottaler Laut.
+o[ʔ] ist ein Frikativ.
+oZu den Obstruenten zählen Affrikaten, Frikative und Plosive.
+o[j] ist ein Frikativ.
+## F15
+Aufgabe
+Welche dieser Wörter wurden in Lautschrift übersetzt?
+## F16
+Aufgabe
+Welche dieser Wörter wurden in Lautschrift übersetzt?
+Sprachwissenschaft
+Dirndl
+Keuchen
+Auto
+## F17
+PHONOLOGIE
+## F18
+Aufgabe
+Was unterscheidet Phone und Phoneme?
+## F19
+Aufgabe
+Was unterscheidet Phone und Phoneme?
+Phon Phonem
+kleinste im Sprachschall Kleinste bedeutungsunterscheidende
+(Lautkontinuum) unterscheidbare Einheit
+Einheit/ Laut Abstrakte Einheit
+Realisierungen von Phonemen Klasse von Phonen mit derselben Funktion
+Notation: […] Notation: /…/
+Wie kann getestet werden, ob ein Laut ein Phonem ist?
+→ Minimalpaare!
+## F20
+Minimalpaare
+• Wörter derselben Sprache, die sich in nur einem Laut unterscheiden.
+Aufgabe
+1. Finde Beispiele!
+2. Handelt es sich bei den folgenden Paaren um Minimalpaare?
+bat (Fledermaus) vs. Bett
+Molch vs. mich
+Chemie [k] vs. Chemie [ʃ]
+## F21
+Minimalpaare
+• Wörter derselben Sprache, die sich in nur einem Laut unterscheiden.
+Aufgabe
+1. Finde Beispiele!
+• Hand – Band; Haus – Maus …
+2. Handelt es sich bei den folgenden Paaren um Minimalpaare?
+bat vs. Bett > unterschiedliche Sprachen
+Molch vs. mich > mehr als ein Laut anders
+Chemie [k] vs. Chemie [ʃ] > keine Bedeutungsveränderung > Allophonie
+## F22
+Allophonie
+• Was ist Allophonie?
+• Nennt ein Beispiel für Allophonie!
+## F23
+Allophonie
+• Ein Phonem kann verschiedene lautliche Realisierungen (=Allophone)
+haben.
+• Beispiel: Ich-/Ach-Alternation im Deutschen [ç, x]
+• Diese Varianten sind komplementär distribuiert → nie im selben Kontext
+(im Standarddeutschen).
+• Unterscheidung in freie Allophonie (dialektal bedingt bspw. Chemie) und
+kombinatorische Allophonie (stellungsbedingt)
+## F24
+PHONOLOGISCHE
+PROZESSE
+## F25
+Phonologische Prozesse
+Veränderungen in der lautlichen Realisierung:
+• Tilgung (Elision)
+• Prokope,Synkope, Apokope
+→ z. B. [nɪç]→ [nɪçt]
+• Hinzufügung (Epenthese) → [hans] → [hants]
+• Assimilation (Angleichung von Segmenten an andere)
+• Dissimilation (Differenzierung von Segmenten zu anderen)
+• Metathese → selten, z. B. Kinderrede: *Pasketti* für Spaghetti
+• Auslautverhärtung
+## F26
+Assimilation
+• Assimilation bezeichnet die Angleichung eines Lautes an einen
+benachbarten Laut.
+→ Ziel: Vereinfachung der Artikulation durch ähnliche
+Artikulationsbewegungen
+Frage: welche Arten von Assimilation gibt es?
+## F27
+Assimilation
+Progressive Assimilation Regressive Assimilation
+Auslöser steht vor dem assimilierten Auslöser steht nach dem assimilierten
+Laut Laut
+Assimilation ist progressiv/vorwärts Assimilation ist rückwirken/regressiv
+Leben > [le:bm] Bank
+## F28
+Aufgabe
+Wo liegt eine Assimilation vor? Welcher Typ der Assimilation liegt
+vor?
+1. Bank
+2. Senf
+3. leben
+4. lächerlich
+## F29
+Lösung
+Wo liegt eine Assimilation vor? Welcher Typ der Assimilation liegt vor?
+1. Bank > regressiv
+2. senf > regressiv
+3. leben > progressiv
+4. Lächerlich > Umlaut an sich: regressiv; ich-Laut: progressiv
+## F30
+Danke, dass ihr gekommen seid!
+Schönes Wochenende!
+Nächste Woche: mehr zur Phonologie
