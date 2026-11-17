@@ -9,7 +9,7 @@
 var MOODLE = 'https://moodle.studiumdigitale.uni-frankfurt.de/moodle';
 var EINGANG = '1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX'; // Drive › Computer › Studium › Eingang
 var STUDIUM = '18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV'; // Drive › Computer › Studium
-var LERNPFAD_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik', 'FW1 Sprachwissenschaft']; // Fachordner mit Einheiten in der App
+var LERNPFAD_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik', 'FW1 Sprachwissenschaft', 'G1 Arithmetik']; // Fachordner für die Lernpfad-Automatik (G1 nur fürs KI-Material)
 var GRENZE = 45 * 1024 * 1024, NEU_TAGE = 10, LAUFZEIT = 5 * 60 * 1000;
 var FAECHER = [[/Sb ?1\b|Studienbaustein ?1\b/i, 'BW-A Sb1'], [/Sb ?2\b|Studienbaustein ?2\b/i, 'BW-A Sb2'], [/Literaturdidaktik|Lese- und Literatur/i, 'FD1 Literaturdidaktik'],
   [/Sprachwissenschaft/i, 'FW1 Sprachwissenschaft'], [/\bG1\b|Arithmetik/i, 'G1 Arithmetik'], [/Ästhetische Bildung/i, 'Ästhetische Bildung'], [/Tutorien|LOV/i, 'Tutorien']];
@@ -296,7 +296,7 @@ function rsaOk_(daten, sig, jwk) {
   if (k < t.length / 2 + 11) return false;
   return m === '0001' + new Array(k - t.length / 2 - 3 + 1).join('ff') + '00' + t;
 }
-// PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien und Eingang/<Fach> (mit Unterordnern), nur für Fächer mit Lernpfad.
+// PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien, <Fach>/Übungen und Eingang/<Fach> (mit Unterordnern), nur für die Fächer in LERNPFAD_FAECHER.
 function folienListe_() {
   var wurzel = DriveApp.getFolderById(STUDIUM), eingang = DriveApp.getFolderById(EINGANG), aus = [];
   var unter = function (o, name) { if (!o) return null; var it = o.getFoldersByName(name); return it.hasNext() ? it.next() : null; };
@@ -313,6 +313,7 @@ function folienListe_() {
     var o = unter(wurzel, fach);
     sammle(unter(o, 'Vorlesungen'), fach, fach + '/Vorlesungen', 1);
     sammle(unter(o, 'Tutorien'), fach, fach + '/Tutorien', 1);
+    sammle(unter(o, 'Übungen'), fach, fach + '/Übungen', 1); // Aufgabenblätter und Lösungsskizzen (Arithmetik) fürs KI-Material
     sammle(unter(eingang, fach), fach, 'Eingang/' + fach, 2);
   });
   return aus;

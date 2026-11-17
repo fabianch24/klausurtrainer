@@ -14,7 +14,10 @@ import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 
-export const FAECHER = { "BW-A Sb1": "sb1", "BW-A Sb2": "sb2", "FD1 Literaturdidaktik": "fd1", "FW1 Sprachwissenschaft": "fw1" };
+export const FAECHER = { "BW-A Sb1": "sb1", "BW-A Sb2": "sb2", "FD1 Literaturdidaktik": "fd1", "FW1 Sprachwissenschaft": "fw1", "G1 Arithmetik": "g1" };
+// Fächer nur fürs KI-Material (ab 5.20): keine Einheit im Lernpfad, kein Modell. Die KI kann damit während der Übung antworten.
+// Arithmetik (G1): Vorlesungen werden <kz>-vNN, Aufgabenblätter <kz>ueb-vNN, Lösungsskizzen <kz>loe-vNN.
+export const NUR_KI = new Set(["g1"]);
 const GEMINI = "https://generativelanguage.googleapis.com/v1beta";
 const STARK = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
 const LEICHT = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"];
@@ -71,6 +74,27 @@ export function aehnlichkeit(neu, alt) {
 export function entsprichtWirklich(neu, materialAlt) {
   if (materialAlt == null) return true; // nichts zum Vergleichen: dem Modell glauben
   return aehnlichkeit(neu, materialAlt) >= 0.15;
+}
+
+// Art einer Datei in einem Fach nur fürs KI-Material: "v" Vorlesung, "ueb" Aufgabenblatt, "loe" Lösungsskizze, null = nicht aufnehmen
+export function nurKiArt(name) {
+  const n = String(name);
+  if (/vorlage|feedback|video|\.(pptx?|docx?|mp4|mov)$/i.test(n)) return null;
+  if (/l(ö|oe|o)sung|selbstkontroll/i.test(n)) return "loe";
+  if (/(ü|ue)bung|aufgabenblatt|(^|[^a-z])(ü|ue)b\s?\d/i.test(n)) return "ueb";
+  return "v";
+}
+export function uebungsNr(name) {
+  const m = /(?:(?:ü|ue)bung|(?:ü|ue)b)[\s._-]*0?(\d{1,2})(?!\d)/i.exec(name) || /^(\d{1,2})(?=[.\s_-])/.exec(name);
+  return m && +m[1] >= 1 && +m[1] <= 40 ? +m[1] : null;
+}
+// Kurzer Titel für die Quellenangaben der KI: Teil nach dem Gedankenstrich im Dateinamen, sonst die erste Zeile der ersten Folie
+export function titelAus(name, seiten) {
+  const n = String(name).replace(/\.[a-z0-9]+$/i, "");
+  const nachStrich = n.split(/\s[–-]\s/).slice(1).join(" – ").trim();
+  if (nachStrich) return nachStrich.slice(0, 60);
+  const erste = String((seiten || [])[0] || "").split("\n").map((z) => z.replace(/\s+/g, " ").trim()).find((z) => z.length >= 4 && !/^\d+(\s*\/\s*\d+)?$/.test(z));
+  return (erste || n.replace(/_/g, " ")).slice(0, 60);
 }
 
 export function waehleNr(vorschlaege, vorhanden) {
@@ -358,6 +382,28 @@ function ladeModule(wurzel) {
   return JSON.parse(r.stdout);
 }
 
+// Datei eines Fachs nur fürs KI-Material ablegen (kein Modell). Titel landen in material/<kz>-titel.json für die Quellenangaben.
+async function nurMaterial(K, d, kz) {
+  const art = nurKiArt(d.name);
+  if (!art) return { ergebnis: "kein-lernpfad", grund: "Vorlage oder Mediendatei" };
+  const nr = art === "v" ? nummerAusName(d.name) : uebungsNr(d.name);
+  if (!nr) return { ergebnis: "kein-lernpfad", grund: "keine Nummer im Dateinamen" };
+  const { daten } = await webApp(K, { was: "datei", id: d.id });
+  const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "ki-")), "datei.pdf");
+  fs.writeFileSync(tmp, Buffer.from(daten, "base64"));
+  const seiten = K.seitenAus(tmp), alles = seiten.join("\n");
+  if (alles.replace(/\s/g, "").length < 400) return { ergebnis: "keine-vorlesung", grund: "kaum Text" };
+  const ziel = path.join(K.wurzel, "material", `${kz}${art === "v" ? "" : art}-v${zwei(nr)}.k.txt`);
+  if (fs.existsSync(ziel) && aehnlichkeit(alles, fs.readFileSync(ziel, "utf8")) >= 0.5) return { ergebnis: "schon-da", nr, grund: "schon im KI-Material" };
+  fs.writeFileSync(ziel, kTxt(seiten));
+  const titelPfad = path.join(K.wurzel, "material", `${kz}-titel.json`), titel = fs.existsSync(titelPfad) ? JSON.parse(fs.readFileSync(titelPfad, "utf8")) : {};
+  titel[art + nr] = titelAus(d.name, seiten);
+  fs.writeFileSync(titelPfad, JSON.stringify(titel, null, 1) + "\n");
+  const was = art === "v" ? "Vorlesung " : art === "ueb" ? "Aufgabenblatt " : "Lösungsskizze ";
+  // Nur die Materialdatei zählt zu den neuen Dateien: Bei roten Prüfungen verwirft rot() sie, die gemeinsame Titelliste bleibt.
+  return { ergebnis: "material", nr, neu: true, dateien: [path.relative(K.wurzel, ziel)], grund: was + nr + " ins KI-Material" };
+}
+
 async function verarbeite(K, d, kz, modul) {
   const { daten } = await webApp(K, { was: "datei", id: d.id });
   const pdf = Buffer.from(daten, "base64"), tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "vl-")), "folien.pdf");
@@ -432,6 +478,7 @@ export async function lauf(K) {
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id];
     if (!kz || !darfVersuchen(alt)) continue;
+    if (NUR_KI.has(kz)) { kandidaten.push({ d, kz, nurKi: true }); continue; }
     const modul = module[kz]; if (!modul) continue;
     if (modul.vorlesungen.some((v) => v.datei === d.ort + "/" + d.name)) { merke(d, { ergebnis: "schon-da", grund: "Datei ist im Lernpfad" }); continue; }
     const regel = regelUrteil(d.name, kz);
@@ -439,11 +486,13 @@ export async function lauf(K) {
     kandidaten.push({ d, kz });
   }
   kandidaten.sort((a, b) => a.d.erstellt - b.d.erstellt);
-  const max = Number(K.env.VORLESUNG_MAX) || 4;
-  for (const { d, kz } of kandidaten.slice(0, max)) {
+  // Nur-KI-Material braucht kein Modell und zählt nicht zur Höchstzahl pro Lauf
+  const max = Number(K.env.VORLESUNG_MAX) || 4, mitModell = kandidaten.filter((x) => !x.nurKi);
+  const dran = [...kandidaten.filter((x) => x.nurKi), ...mitModell.slice(0, max)];
+  for (const { d, kz, nurKi } of dran) {
     K.log("Verarbeite", d.ort + "/" + d.name);
     try {
-      const x = await verarbeite(K, d, kz, module[kz]);
+      const x = nurKi ? await nurMaterial(K, d, kz) : await verarbeite(K, d, kz, module[kz]);
       merke(d, x); bericht.push(`${d.name}: ${x.grund}`);
       if (x.neu) { neu.push({ id: d.id, kz, nr: x.nr, ergebnis: x.ergebnis, titel: x.titel, dateien: x.dateien }); if (x.ergebnis === "einheit") module[kz].vorlesungen.push({ nr: x.nr, titel: x.titel, datei: d.ort + "/" + d.name }); }
     } catch (e) {
@@ -453,11 +502,11 @@ export async function lauf(K) {
       if (!zaehlt) { bericht.push("Die Modelle sind gerade ausgelastet. Der Rest kommt beim nächsten Lauf."); break; }
     }
   }
-  if (kandidaten.length > max) bericht.push(`${kandidaten.length - max} weitere Dateien kommen beim nächsten Lauf.`);
+  if (mitModell.length > max) bericht.push(`${mitModell.length - max} weitere Dateien kommen beim nächsten Lauf.`);
   if (geaendert) { fs.mkdirSync(path.dirname(zustandPfad), { recursive: true }); fs.writeFileSync(zustandPfad, JSON.stringify(zustand, null, 1) + "\n"); }
   fs.writeFileSync(path.join(K.wurzel, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu, bericht }, null, 1) + "\n");
   const einheiten = neu.filter((x) => x.ergebnis === "einheit");
-  const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt" : neu.length ? "Lernpfad: Tutorium ins KI-Material" : "Lernpfad: Stand der Folien";
+  const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt" : neu.length ? "Lernpfad: neues KI-Material (" + [...new Set(neu.map((x) => x.kz))].join(", ") + ")" : "Lernpfad: Stand der Folien";
   K.ausgabe({ neu: neu.length ? "1" : "0", zustand: geaendert ? "1" : "0", nachricht });
   K.log(bericht.length ? bericht.join("\n") : "Nichts Neues.");
   return { neu, bericht };

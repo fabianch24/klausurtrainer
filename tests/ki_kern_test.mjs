@@ -4,12 +4,14 @@ import materialLive from "../netlify/functions/ki/material.mjs";
 // Einige Prüfungen hängen an bestimmten Folien. Neue Einheiten der Lernpfad-Automatik verschieben die Suche, deshalb prüft dieser
 // Test mit dem Stand vom 16.11.2026: Vorlesungen bis Sb1 4, Sb2 4, FD1 4, FW1 5 und Tutorium FW1 bis 3 (Prüfungsangaben immer).
 const STAND = { "bwa-sb1": 4, "bwa-sb2": 4, "fd1-lit": 4, "fw1-spr": 5 };
-const material = { ...materialLive, stuecke: materialLive.stuecke.filter((s) => s.a === "p" || (s.a === "t" ? s.v <= 3 : s.v <= (STAND[s.m] ?? 99))) };
+// Fächer, die später dazukommen (Arithmetik nur fürs KI-Material ab 5.20), bleiben draußen: Sie würden die Suche verschieben.
+const material = { ...materialLive, module: Object.fromEntries(Object.entries(materialLive.module).filter(([m]) => m in STAND)),
+  stuecke: materialLive.stuecke.filter((s) => s.m in STAND && (s.a === "p" || (s.a === "t" ? s.v <= 3 : s.v <= STAND[s.m]))) };
 import projekt from "../netlify/functions/ki/projekt.mjs";
 import plugins from "../netlify/functions/ki/plugins/index.mjs";
 import { rechne } from "../netlify/functions/ki/plugins/rechner.mjs";
 import { seiteErlaubt, textAusHtml } from "../netlify/functions/ki/plugins/webseite.mjs";
-import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter } from "../netlify/functions/ki/kern.mjs";
+import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter, stellenName } from "../netlify/functions/ki/kern.mjs";
 
 const fehler = []; let anzahl = 0;
 const ok = (bed, txt) => { anzahl++; if (!bed) { fehler.push(txt); console.log("FEHLER " + txt); } };
@@ -142,6 +144,22 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(such("und das zweite?", { davor: "Was ist ein Minimalpaar?" }).some((s) => s.m === "fw1-spr"), "Kurze Rückfrage nutzt die Frage davor");
   ok(such("Leseflüssigkeit Phonem Bildungssystem Unterricht Lerntheorien Graphematik").reduce((a, s) => a + Math.min(s.t.length, 1100), 0) < 8000, "Auszüge bleiben insgesamt kurz");
   ok(JSON.stringify(jsonAus('Klar! ```json\n{"a": 1, "b": {"c": "}"}}\n``` Gern.')) === '{"a":1,"b":{"c":"}"}}' && jsonAus("kein json") === null, "JSON wird aus umgebendem Text gelesen");
+}
+
+// Arithmetik (G1): nur KI-Material, Übungen mit Aufgabenblatt und Lösungsskizze (ab 5.20)
+{
+  const mat = { module: { ...material.module, "g1-ari": { name: "Arithmetik", pruefung: "g1", alias: ["Arithmetik", "G1", "Mathe", "Mathematik"], vorlesungen: { 5: "Stellenwertsysteme" }, nurKi: true } },
+    stuecke: [...material.stuecke,
+      { i: "g1-ari-v5-f3", m: "g1-ari", v: 5, f: 3, a: "f", t: "Bündeln und Entbündeln: Zehn Einer werden zu einem Zehner gebündelt. Stellenwerttafel mit Hundertern, Zehnern und Einern." },
+      { i: "g1-ari-u4-f2", m: "g1-ari", v: 4, f: 2, a: "u", u: "Aufgabenblatt", t: "Aufgabe 2: Bündeln Sie 47 Plättchen im Dreiersystem und notieren Sie die Zahl in der Stellenwerttafel." },
+      { i: "g1-ari-l4-f2", m: "g1-ari", v: 4, f: 2, a: "u", u: "Lösungsskizze", t: "Lösungsskizze zu Aufgabe 2: 47 = 1·27 + 2·9 + 0·3 + 2, also 1202 im Dreiersystem. Bündeln in der Stellenwerttafel." }] };
+  const frage = "Wie geht Aufgabe 2 auf dem Übungsblatt 4 in Mathe?", b = erkenneBezug(frage, mat);
+  ok(b.fach.join() === "g1-ari" && b.vorlesung === 4 && b.tutorium, "Mathe: Fach und Übung 4 erkannt (" + JSON.stringify(b) + ")");
+  const r = suche(baueIndex(mat), { frage, fach: b.fach, vorlesung: b.vorlesung, tutorium: b.tutorium });
+  ok(r.length >= 2 && r.slice(0, 2).every((s) => s.a === "u" && s.v === 4), "Mathe: Aufgabenblatt und Lösungsskizze der Übung kommen zuerst");
+  ok(stellenName(r.find((s) => s.u === "Lösungsskizze"), mat) === "Arithmetik · Übung 4 · Lösungsskizze · Seite 2", "Mathe: Quelle nennt Übung, Teil und Seite");
+  const v = suche(baueIndex(mat), { frage: "Was bedeutet Bündeln im Zehnersystem?", fach: erkenneBezug("Mathe: Was bedeutet Bündeln?", mat).fach });
+  ok(v.length && v[0].a === "f" && v[0].v === 5, "Mathe: Inhaltsfrage führt zur Vorlesung, nicht zur Übung");
 }
 
 /* ---------- 3. Anbieter: Aufbau der Anfragen, Ausweichen ---------- */

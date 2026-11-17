@@ -46,6 +46,12 @@ ok(!V.entsprichtWirklich("Bildung Hummrich Fallbeispiele Bildungsgerechtigkeit S
 ok(V.darfVersuchen({ ergebnis: "schon-da", grund: "Einordnung: entspricht Vorlesung 1" }) && !V.darfVersuchen({ ergebnis: "schon-da", grund: "Einordnung: entspricht Vorlesung 1", stufe: 2 })
   && !V.darfVersuchen({ ergebnis: "schon-da", grund: "gleiche Folien wie Vorlesung 5" }), "Alte Einordnung „entspricht“ wird genau einmal nachgeprüft");
 
+// Arithmetik nur fürs KI-Material: Art und Nummer aus dem Dateinamen, Titel
+const art = (n) => V.nurKiArt(n) + ":" + (V.nurKiArt(n) === "v" ? V.nummerAusName(n) : V.uebungsNr(n));
+ok(art("05. Vorlesung – Stellenwertsysteme.pdf") === "v:5" && art("G1-A_WiSe26-27_V06_Grundr_Add_Sub_online.pdf") === "v:6" && art("04. Übung – Aufgabenblatt.pdf") === "ueb:4"
+  && art("WiSe_26-27_G1_ÜB04_Selbstkontrollaufgabe_Lösungsskizze.pdf") === "loe:4" && V.nurKiArt("V05_Vorlage_Punkte_buendeln.pdf") === null && V.nurKiArt("03. Übung – Feedbackaufgabe.docx") === null, "Arithmetik: Vorlesung, Aufgabenblatt, Lösungsskizze, Vorlagen bleiben weg");
+ok(V.titelAus("05. Vorlesung – Stellenwertsysteme.pdf", []) === "Stellenwertsysteme" && V.titelAus("G1-A_V06_online.pdf", ["  12  \nGrundrechenarten: Addition\n"]) === "Grundrechenarten: Addition", "Arithmetik: Titel aus Dateiname oder erster Folie");
+
 // Ganzer Lauf mit Web-App, Modellen und Folien zum Nachstellen
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lernpfad-"));
 fs.mkdirSync(path.join(tmp, "material")); fs.mkdirSync(path.join(tmp, "src", "inhalt", "fw1"), { recursive: true }); fs.mkdirSync(path.join(tmp, "vorlesungen"));
@@ -59,7 +65,8 @@ const DATEIEN = [
   { id: "d5", name: "4. Tut_Graphematik.pdf", fach: "FW1 Sprachwissenschaft", ort: "Eingang/FW1 Sprachwissenschaft", erstellt: 4 },
   { id: "d6", name: "V05_Stellenwert.pdf", fach: "G1 Arithmetik", ort: "Eingang/G1 Arithmetik", erstellt: 5 }];
 const SEITEN = { d1: alt.split(/^## F\d+$/m).slice(1), d2: Array.from({ length: 12 }, (_, i) => "Morphologie Folie " + i + ": Morpheme, Wortbildung, Komposition und Derivation im Deutschen. ".repeat(4)),
-  d5: Array.from({ length: 8 }, (_, i) => "Tutorium Graphematik Seite " + i) };
+  d5: Array.from({ length: 8 }, (_, i) => "Tutorium Graphematik Seite " + i),
+  d6: Array.from({ length: 8 }, (_, i) => "Stellenwertsysteme Folie " + i + ": Bündeln und Entbündeln im Zehnersystem, Stellenwerttafel mit Einern, Zehnern, Hundertern. ".repeat(2)) };
 const aufrufe = [];
 const holen = async (url, opt = {}) => {
   const body = opt.body ? JSON.parse(opt.body) : {};
@@ -82,7 +89,9 @@ const K = { env: { STUDIUM_URL: "https://webapp.test/exec", GEMINI_API_KEY: "tes
   seitenAus: (datei) => SEITEN[fs.readFileSync(datei, "utf8").slice(4)] || [], ladeModule: () => JSON.parse(JSON.stringify(MODULE)), ausgabe: (o) => { ausgabe = o; } };
 const erg = await V.lauf(K);
 const z = JSON.parse(fs.readFileSync(path.join(tmp, "vorlesungen", "verarbeitet.json"), "utf8")).dateien;
-ok(z.d1.ergebnis === "schon-da" && /Vorlesung 5/.test(z.d1.grund) && z.d4.ergebnis === "schon-da" && z.d3.ergebnis === "keine-vorlesung" && !z.d6, "Bekanntes, Aufgaben und Fächer ohne Lernpfad werden ohne Modell erledigt");
+ok(z.d1.ergebnis === "schon-da" && /Vorlesung 5/.test(z.d1.grund) && z.d4.ergebnis === "schon-da" && z.d3.ergebnis === "keine-vorlesung" && z.d6.ergebnis === "material", "Bekanntes, Aufgaben und Fächer ohne Lernpfad werden ohne Modell erledigt");
+const titelG1 = JSON.parse(fs.readFileSync(path.join(tmp, "material", "g1-titel.json"), "utf8"));
+ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "g1-v05.k.txt"), "utf8")) && titelG1.v5, "Arithmetik: Vorlesung 5 kommt ohne Modell ins KI-Material, mit Titel");
 ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" && fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")), "Neue Vorlesung wird Einheit 6, Tutorium 4 kommt ins KI-Material");
 const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
 ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 1, "Einheit gespeichert, beanstandete Karte entfernt");
@@ -93,7 +102,7 @@ await V.lauf(K);
 ok(ausgabe.neu === "0" && aufrufe.length === vorher + 1, "Zweiter Lauf: nur die Liste, nichts doppelt");
 fs.writeFileSync(path.join(tmp, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu: erg.neu }));
 const verworfen = V.rot(tmp), z2 = JSON.parse(fs.readFileSync(path.join(tmp, "vorlesungen", "verarbeitet.json"), "utf8")).dateien;
-ok(verworfen === 2 && !fs.existsSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json")) && !fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")) && z2.d2.ergebnis === "fehler" && z2.d2.versuche === 1, "Rote Prüfungen: neue Dateien verworfen, als Fehler gemerkt");
+ok(verworfen === 3 && !fs.existsSync(path.join(tmp, "material", "g1-v05.k.txt")) && fs.existsSync(path.join(tmp, "material", "g1-titel.json")) && !fs.existsSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json")) && !fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")) && z2.d2.ergebnis === "fehler" && z2.d2.versuche === 1, "Rote Prüfungen: neue Dateien verworfen, als Fehler gemerkt");
 
 // daten.py übernimmt eine erzeugte Einheit (in einer Kopie, das Repository bleibt unberührt)
 const kopie = fs.mkdtempSync(path.join(os.tmpdir(), "daten-"));

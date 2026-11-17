@@ -7,8 +7,12 @@ import glob, json, os, re
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(HIER)
 ZIEL = os.path.join(WURZEL, "netlify", "functions", "ki", "material.mjs")
-# Dateikürzel in material/ -> (Modul, Art). Art: f = Folie, t = Tutorium
-DATEIEN = {"sb1": ("bwa-sb1", "f"), "sb2": ("bwa-sb2", "f"), "fd1": ("fd1-lit", "f"), "fw1": ("fw1-spr", "f"), "fw1tut": ("fw1-spr", "t")}
+# Dateikürzel in material/ -> (Modul, Art[, Kennung]). Art: f = Folie, t = Tutorium, u = Übung (Kennung u Aufgabenblatt, l Lösungsskizze)
+DATEIEN = {"sb1": ("bwa-sb1", "f"), "sb2": ("bwa-sb2", "f"), "fd1": ("fd1-lit", "f"), "fw1": ("fw1-spr", "f"), "fw1tut": ("fw1-spr", "t"),
+           # Arithmetik (G1), nur fürs KI-Material (ab 5.20): Vorlesungen, Aufgabenblätter (u), Lösungsskizzen (u, Kennung l)
+           "g1": ("g1-ari", "f"), "g1ueb": ("g1-ari", "u", "u"), "g1loe": ("g1-ari", "u", "l")}
+# Fächer ohne Lernpfad in der App: Die KI kennt sie trotzdem (Name, Rufnamen, Titel aus material/<kz>-titel.json).
+NUR_KI = {"g1-ari": {"kz": "g1", "name": "Arithmetik", "pruefung": "g1", "alias": ["Arithmetik", "G1", "Mathe", "Mathematik", "Grundschulmathematik"]}}
 MIN_ZEICHEN = 40  # Folien mit weniger Text (Titelbilder, reine Fotos) bringen der Suche nichts
 
 
@@ -57,23 +61,35 @@ def main():
                         stuecke.append({"i": f"{mid}-v{v['nr']}-z{n}", "m": mid, "v": v["nr"], "a": "z", "u": titel, "t": text})
         infos = [p["titel"] + (" (" + p["code"] + ")" if p.get("code") else ""), p["art"], "Termin: " + p["termin"], "Format: " + p["format"]] + p.get("details", [])
         stuecke.append({"i": "pruefung-" + p["id"], "m": p["module"][0], "ms": p["module"], "v": 0, "a": "p", "u": "Prüfung " + p["kurz"], "t": sauber("\n".join(infos))})
+    titel = {}
+    for mid, x in NUR_KI.items():
+        if mid in module: continue
+        tp = os.path.join(WURZEL, "material", x["kz"] + "-titel.json")
+        titel[mid] = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else {}
+        vls = {k[1:]: v for k, v in titel[mid].items() if re.fullmatch(r"v\d+", k)}
+        if glob.glob(os.path.join(WURZEL, "material", x["kz"] + "*-v*.k.txt")):
+            module[mid] = {"name": x["name"], "pruefung": x["pruefung"], "alias": sorted(set(x["alias"])), "vorlesungen": dict(sorted(vls.items(), key=lambda kv: int(kv[0]))), "nurKi": True}
     for pfad in sorted(glob.glob(os.path.join(WURZEL, "material", "*.k.txt"))):
         m = re.match(r"([a-z0-9]+?)-v(\d+)\.k\.txt$", os.path.basename(pfad))
         if not m or m.group(1) not in DATEIEN:
             print("  übersprungen:", os.path.basename(pfad)); continue
-        mid, art = DATEIEN[m.group(1)]
+        mid, art, *kennung = DATEIEN[m.group(1)]
+        if mid not in module:
+            print("  übersprungen (Fach fehlt):", os.path.basename(pfad)); continue
         nr = int(m.group(2))
+        vor = kennung[0] if kennung else ("t" if art == "t" else "v")
+        unter = titel.get(mid, {}).get(("ueb" if vor == "u" else "loe") + str(nr), "") if art == "u" else ""
         for f, text in folien(pfad):
             if len(text) >= MIN_ZEICHEN:
-                stuecke.append({"i": f"{mid}-{'t' if art == 't' else 'v'}{nr}-f{f}", "m": mid, "v": nr, "f": f, "a": art, "t": text})
+                stuecke.append({"i": f"{mid}-{vor}{nr}-f{f}", "m": mid, "v": nr, "f": f, "a": art, "t": text, **({"u": unter} if unter else {})})
     daten = {"stand": index["stand"], "module": module, "stuecke": stuecke}
     os.makedirs(os.path.dirname(ZIEL), exist_ok=True)
     with open(ZIEL, "w", encoding="utf-8") as fh:
         fh.write("// Erzeugt von src/ki_material.py. Nicht von Hand ändern. Enthält Folientexte: nur für die Funktion, nie öffentlich.\nexport default ")
         json.dump(daten, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\n")
-    arten = {a: sum(1 for s in stuecke if s["a"] == a) for a in "fztp"}
-    print(f"KI-Wissensspeicher: {len(stuecke)} Stücke (Folien {arten['f']}, Zusammenfassungen {arten['z']}, Tutorium {arten['t']}, Prüfungen {arten['p']}) · {os.path.getsize(ZIEL) // 1024} KB")
+    arten = {a: sum(1 for s in stuecke if s["a"] == a) for a in "fztpu"}
+    print(f"KI-Wissensspeicher: {len(stuecke)} Stücke (Folien {arten['f']}, Zusammenfassungen {arten['z']}, Tutorium {arten['t']}, Übungen {arten['u']}, Prüfungen {arten['p']}) · {os.path.getsize(ZIEL) // 1024} KB")
 
 
 PROJEKT_ZIEL = os.path.join(WURZEL, "netlify", "functions", "ki", "projekt.mjs")
