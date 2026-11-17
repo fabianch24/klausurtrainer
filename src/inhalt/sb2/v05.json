@@ -1,0 +1,531 @@
+{
+ "meta": {
+  "nr": 5,
+  "titel": "Bildung und Innovation",
+  "datum": "18.11.2026",
+  "datei": "Eingang/BW-A Sb2/Neu_BWA_Bildung.pdf",
+  "folien": 26,
+  "erstellt": "2026-11-17",
+  "modelle": {
+   "erstellt": "groq/gpt-oss-120b",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Überblick\n- Die Vorlesung behandelt **Bildung**, **Innovation** und deren theoretische Grundlagen.\n- Zentral sind die Konzepte von **Wilhelm von Humboldt**, der **kritischen Theorie** (Adorno, Horkheimer) und der **dekolonialen Perspektive**.\n\n### Humboldt\n- Bildung = Wechselwirkung zwischen dem Menschen und der Welt (F10‑11).\n- Sie ist kein Mittel zum Zweck, sondern ein **Selbstzweck** (F11).\n\n### Kritische Theorie\n- **Adorno**: Bildung muss zur Reflexion befähigen und das **Nicht‑Mitmachen** ermöglichen (F17).\n- **Horkheimer**: Bildung ist ein transformativer Prozess, nicht Selbstoptimierung (F18).\n\n### Dekoloniale Perspektive\n- **Epistemische Gewalt**: Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar macht (F21).\n- Frage nach **Wessen Wissen** gilt als Bildung (F20‑21).\n\n### Praxisbezug\n- Methoden: **MURMELGRUPPE**, **Handzeichen**, Fallbeispiele (F7‑9, F14‑15).\n- Fallvignette aus den USA illustriert die Diskrepanz zwischen schulischer und außerschulischer Bildung (F22).\n\n:::vergleich Bildungsverständnis (F9‑11)\n# Humboldt\n- Bildung = Wechselwirkung, Selbstzweck\n# Kritische Theorie\n- Bildung = Reflexion, Widerstand\n:::\n\n:::baum Dekoloniale Theorie (F21)\nDekoloniale Theorie\n  Epistemische Gewalt :: Westliche Wissensdominanz\n  Wessen Wissen? :: Frage nach universeller Gültigkeit\n:::\n\n:::kette Methodisches Vorgehen (F4)\nFallbeispiel :: Ausgangspunkt\n-> Theoretische Auseinandersetzung :: Analyse\n-> Erkenntnisse :: Ergebnisse\n-> Entwicklungen :: Ausblick\n:::",
+ "karten": [
+  {
+   "id": "sb2-v5-k01",
+   "vl": 5,
+   "vorne": "Bildung",
+   "hinten": "Veränderung des Selbst‑ und Wissens‑ und Kompetenzaufbaus, Ergebnis: Ich bin anders geworden",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-k02",
+   "vl": 5,
+   "vorne": "Lernen",
+   "hinten": "Ergebnis: Ich weiß etwas Neues, messbar und überprüfbar",
+   "folie": 9,
+   "paar": [
+    "Lernen",
+    "Ergebnis: Ich weiß etwas Neues, messbar und überprüfbar"
+   ]
+  },
+  {
+   "id": "sb2-v5-k03",
+   "vl": 5,
+   "vorne": "Wechselwirkung (Humboldt)",
+   "hinten": "Bildung als wechselseitige Beziehung zwischen dem Menschen und der Welt",
+   "folie": "10–11",
+   "paar": [
+    "Wechselwirkung (Humboldt)",
+    "Bildung als wechselseitige Beziehung zwischen dem Menschen und der Welt"
+   ]
+  },
+  {
+   "id": "sb2-v5-k04",
+   "vl": 5,
+   "vorne": "Dekoloniale Theorie",
+   "hinten": "Betont die epistemische Gewalt des Westens und fragt, wessen Wissen als Bildung gilt",
+   "folie": 21,
+   "paar": [
+    "Dekoloniale Theorie",
+    "Betont die epistemische Gewalt des Westens und fragt, wessen Wissen als Bildung gilt"
+   ]
+  },
+  {
+   "id": "sb2-v5-k05",
+   "vl": 5,
+   "vorne": "Epistemische Gewalt",
+   "hinten": "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar machen",
+   "folie": 21,
+   "paar": [
+    "Epistemische Gewalt",
+    "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar machen"
+   ]
+  },
+  {
+   "id": "sb2-v5-k06",
+   "vl": 5,
+   "vorne": "Adorno (1971)",
+   "hinten": "Bildung muss zur Reflexion befähigen und das Nicht‑Mitmachen ermöglichen",
+   "folie": 17,
+   "paar": [
+    "Adorno (1971)",
+    "Bildung muss zur Reflexion befähigen und das Nicht‑Mitmachen ermöglichen"
+   ]
+  },
+  {
+   "id": "sb2-v5-k07",
+   "vl": 5,
+   "vorne": "Horkheimer",
+   "hinten": "Bildung ist ein transformativer Prozess, der durch Auseinandersetzung mit der Sache entsteht",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-k08",
+   "vl": 5,
+   "vorne": "MURMELGRUPPE",
+   "hinten": "Kurzzeitige Diskussionsphase in Kleingruppen zu einer Leitfrage",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v5-k09",
+   "vl": 5,
+   "vorne": "Handzeichen (F14)",
+   "hinten": "Methode, um Zustimmung zu einer Position zu zeigen",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v5-k10",
+   "vl": 5,
+   "vorne": "Sozialisation (F24)",
+   "hinten": "Prozess, durch den Kinder zu Schüler*innen und zu bestimmten Bildungssubjekten werden",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v5-k11",
+   "vl": 5,
+   "vorne": "Bildungsideal (F15)",
+   "hinten": "Universelles Subjekt, das historisch europäisch, männlich, bürgerlich konzipiert ist",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v5-k12",
+   "vl": 5,
+   "vorne": "Selbstoptimierung (F18)",
+   "hinten": "Bildung, die nur auf persönliche Leistungssteigerung abzielt, wird von Horkheimer kritisiert",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-k13",
+   "vl": 5,
+   "vorne": "Reflexion (F17)",
+   "hinten": "Kritische Selbst‑ und Welterkenntnis, die Handeln ohne Anpassung ermöglicht",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v5-k14",
+   "vl": 5,
+   "vorne": "Koloniale Wissensordnungen (F15)",
+   "hinten": "Hierarchisierung von Sprachen und Kulturen, die indigene Wissensformen unsichtbar macht",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v5-k15",
+   "vl": 5,
+   "vorne": "Bildungsgegenstand (F9)",
+   "hinten": "Ein Ergebnis von Bildung ist die Veränderung des Selbst, nicht nur Wissenserwerb",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-k16",
+   "vl": 5,
+   "vorne": "Humboldts Selbstzweck (F11)",
+   "hinten": "Bildung ist kein Mittel zum Zweck, sondern ein Selbstzweck",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-k17",
+   "vl": 5,
+   "vorne": "Migrationsgesellschaft (F24)",
+   "hinten": "Gesellschaft, in der unterschiedliche Biographien und Sprachen aufeinandertreffen",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v5-k18",
+   "vl": 5,
+   "vorne": "Bildungs‑Kritik (F16)",
+   "hinten": "Kritische Theorie verbindet Bildung mit gesellschaftlicher Verantwortung",
+   "folie": 16
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb2-v5-f01",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Wie definiert die Vorlesung \"Bildung\"?",
+   "antworten": [
+    "Veränderung des Selbst‑ und Wissens‑ und Kompetenzaufbaus, Ergebnis: Ich bin anders geworden",
+    "Messbarer Erwerb von Fakten, Ergebnis: Ich weiß etwas Neues",
+    "Ein Prozess, der ausschließlich im Klassenzimmer stattfindet",
+    "Ein rein utilitaristisches Ziel, das nur der Berufsvorbereitung dient"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Definition entspricht exakt Folie 9; die falschen Optionen verwechseln Bildung mit Lernen oder mit reinem Nutzen.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-f02",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Wer prägte den Begriff der \"Wechselwirkung\" im Bildungskontext?",
+   "antworten": [
+    "Wilhelm von Humboldt",
+    "Theodor W. Adorno",
+    "Max Horkheimer",
+    "Alexander von Humboldt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Wilhelm von Humboldt wird auf Folie 10‑11 genannt; die anderen Namen stehen für andere Theorien.",
+   "folie": "10–11"
+  },
+  {
+   "id": "sb2-v5-f03",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was unterscheidet laut Hummrich & Kramer \"Lernen\" von \"Bildung\"?",
+   "antworten": [
+    "Lernen ist messbar und führt zu neuem Wissen; Bildung verändert das Selbst und ist ungewiss",
+    "Lernen verändert das Selbst, Bildung führt zu Faktenwissen",
+    "Beide Begriffe bedeuten dasselbe, nur unterschiedliche Terminologie",
+    "Lernen ist nur im schulischen Kontext möglich, Bildung nur außerhalb"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 9 stellen die Gegenüberstellung klar; die falschen Antworten vertauschen die Merkmale oder leugnen den Unterschied.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-f04",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Kritik übt Horkheimer an der Selbstoptimierung?",
+   "antworten": [
+    "Er sieht Bildung nicht als Selbstoptimierung, sondern als Auseinandersetzung mit der Sache",
+    "Er fordert mehr individuelle Leistungssteigerung",
+    "Er definiert Selbstoptimierung als Kern von Bildung",
+    "Er verbindet Selbstoptimierung mit politischer Partizipation"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 18 betont Horkheimer den transformativen Prozess; die falschen Optionen projizieren andere Bedeutungen.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-f05",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Ein Kind baut ein Vogelhaus selbst und reflektiert dabei über seine Umwelt. Welcher Begriff passt?",
+   "antworten": [
+    "Bildung, weil das Kind sein Selbst und seine Beziehung zur Welt verändert",
+    "Lernen, weil es neue handwerkliche Techniken erwirbt",
+    "Erziehung, weil die Lehrkraft das Projekt vorgibt",
+    "Sozialisation, weil das Kind in die Klassengemeinschaft integriert wird"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bildung erfasst die Selbst‑ und Welterkenntnis (F9, F10); die anderen Optionen beschränken sich auf reine Wissensaufnahme oder externe Steuerung.",
+   "folie": "9–10"
+  },
+  {
+   "id": "sb2-v5-f06",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Warum wird Rap in türkischer und kurdischer Sprache oft nicht als schulische Bildung anerkannt?",
+   "antworten": [
+    "Dekoloniale Theorie kritisiert die epistemische Gewalt, die westliche Wissensformen privilegiert",
+    "Weil Rap keine wissenschaftliche Methode ist (Humboldt)",
+    "Weil Adorno fordert, dass Bildung nur über klassische Literatur geht",
+    "Weil Selbstoptimierung im Rap fehlt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 15 & 21 zeigen, dass die Nicht‑Anerkennung auf kolonialen Wissenshierarchien beruht; die anderen Antworten verwechseln andere Theorien.",
+   "folie": "15–21"
+  },
+  {
+   "id": "sb2-v5-f07",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Ein Schüler meint, Bildung sei nur nützlich für den Beruf. Welcher Ansatz lehnt das ab?",
+   "antworten": [
+    "Adorno, weil Bildung zur Reflexion und zum Nicht‑Mitmachen befähigen soll",
+    "Humboldt, weil er Bildung als Selbstzweck sieht",
+    "Dekoloniale Theorie, weil sie nur auf kulturelle Herkunft fokussiert",
+    "Horkheimer, weil er Bildung als rein technische Fähigkeit definiert"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Adorno betont kritische Reflexion (F17); die anderen Optionen passen nicht zur jeweiligen Theorie.",
+   "folie": "14–17"
+  },
+  {
+   "id": "sb2-v5-f08",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Was bedeutet \"epistemische Gewalt\"?",
+   "antworten": [
+    "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar macht",
+    "Physische Gewalt gegen Lernende",
+    "Gewalt im Klassenzimmer durch strenge Disziplin",
+    "Gewalt, die durch digitale Medien entsteht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Definition exakt aus Folie 21; die falschen Optionen beziehen sich auf andere Gewaltformen.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v5-f09",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welcher Unterschied besteht zwischen Humboldts und Adornos Bildungszweck?",
+   "antworten": [
+    "Humboldt sieht Bildung als Selbstzweck und Wechselwirkung; Adorno betont Bildung zur kritischen Reflexion und zum Widerstand",
+    "Humboldt fordert rein berufliche Ausbildung, Adorno will künstlerische Bildung",
+    "Beide sehen Bildung identisch, nur unterschiedliche Begriffe",
+    "Adorno fokussiert auf Naturwissenschaften, Humboldt auf Geisteswissenschaften"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 11 & 17 beschreiben die jeweiligen Schwerpunkte; die falschen Antworten vermischen oder verneinen die Unterschiede.",
+   "folie": "11–17"
+  },
+  {
+   "id": "sb2-v5-f10",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "In der MURMELGRUPPE diskutieren Schüler, ob Chemie‑Formeln Bildung sind. Welcher Aspekt sollte sie berücksichtigen?",
+   "antworten": [
+    "Ob das Lernen zu einer Veränderung des Selbst führt (Bildung) oder nur zu Faktenwissen (Lernen)",
+    "Ob die Formeln korrekt sind (Lernen)",
+    "Ob die Lehrerin die Formeln erklärt hat (Erziehung)",
+    "Ob die Gruppe die Formeln auswendig kann (Prüfungsvorbereitung)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 7 & 9 unterscheiden zwischen Lernen (Wissen) und Bildung (Selbstveränderung); die falschen Optionen fokussieren nur auf Inhalt oder Didaktik.",
+   "folie": "7–9"
+  },
+  {
+   "id": "sb2-v5-f11",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "In welchem Jahr wurde Wilhelm von Humboldt geboren?",
+   "antworten": [
+    "1767",
+    "1809",
+    "1793",
+    "1835"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Geburtsjahr steht auf Folie 11; die anderen Zahlen beziehen sich auf andere Daten im Text.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-f12",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was signalisiert das Handzeichen \"Hand hoch\" in der Vorlesung?",
+   "antworten": [
+    "Zustimmung zu einer Position, z. B. Bildung hat Eigenwert",
+    "Ablehnung einer Aussage",
+    "Bitte um eine Pause",
+    "Frage nach dem Namen des Dozenten"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 14 wird das Handzeichen als Zustimmungsabfrage erklärt; die falschen Optionen beschreiben andere mögliche, aber nicht genannte Bedeutungen.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v5-f13",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Die Fallvignette aus den USA zeigt, dass Englisch‑Learner*innen außerhalb der Schule lernen. Welche Kritik wird hier sichtbar?",
+   "antworten": [
+    "Dekoloniale Kritik an der Definition von Bildung, die schulisches Lernen privilegiert",
+    "Kritik von Humboldt, weil Lernen außerhalb der Universität unwichtig ist",
+    "Adorno‑Kritik, weil es keine Reflexion über Auschwitz gibt",
+    "Horkheimer‑Kritik, weil es keine Arbeit an der Sache gibt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 22 & 21 thematisieren die koloniale Wissenshierarchie; die anderen Optionen passen nicht zur dargestellten Problematik.",
+   "folie": 22
+  },
+  {
+   "id": "sb2-v5-f14",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welcher Begriff wird als \"blinder Fleck\" von Humboldt bezeichnet?",
+   "antworten": [
+    "Wessen Bildung – das europäische, männliche, bürgerliche Subjekt",
+    "Selbstoptimierung",
+    "Epistemische Gewalt",
+    "Reflexion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 15 beschreibt Humboldts blinden Fleck; die falschen Antworten sind andere Begriffe aus der Vorlesung.",
+   "folie": 15
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v5-a01",
+   "vl": 5,
+   "text": "Bildung führt immer zu messbarem Wissen.",
+   "wahr": false,
+   "erklaerung": "Bildung ist laut Folie 9 ungewiss und nicht vollständig steuerbar, nicht immer messbar.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-a02",
+   "vl": 5,
+   "text": "Lernen ist das Ergebnis, dass man etwas Neues weiß.",
+   "wahr": true,
+   "erklaerung": "Entspricht der Definition auf Folie 9 (Lernen = Ergebnis: Ich weiß etwas Neues).",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-a03",
+   "vl": 5,
+   "text": "Humboldt definiert Bildung als reinen Selbstzweck ohne Bezug zur Welt.",
+   "wahr": false,
+   "erklaerung": "Folie 10‑11 betont die Wechselwirkung mit der Welt, nicht einen isolierten Selbstzweck.",
+   "folie": "10–11"
+  },
+  {
+   "id": "sb2-v5-a04",
+   "vl": 5,
+   "text": "Für Humboldt ist Bildung kein Mittel zum Zweck, sondern ein Selbstzweck.",
+   "wahr": true,
+   "erklaerung": "Genau so formuliert auf Folie 11.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-a05",
+   "vl": 5,
+   "text": "Die Handzeichen‑Übung prüft das Fachwissen der Teilnehmenden.",
+   "wahr": false,
+   "erklaerung": "Auf Folie 14 dient das Handzeichen der Meinungsabfrage, nicht der Wissensüberprüfung.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v5-a06",
+   "vl": 5,
+   "text": "Humboldts Bildungsbegriff schließt alle Kulturen gleichermaßen ein.",
+   "wahr": false,
+   "erklaerung": "Folie 15 kritisiert den eurozentrischen, männlichen Subjektbezug.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v5-a07",
+   "vl": 5,
+   "text": "Adorno fordert, dass Bildung zur Reflexion befähigt und das Nicht‑Mitmachen ermöglicht.",
+   "wahr": true,
+   "erklaerung": "Entspricht Folie 17.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v5-a08",
+   "vl": 5,
+   "text": "Horkheimer sieht Bildung als reine Selbstoptimierung.",
+   "wahr": false,
+   "erklaerung": "Folie 18 betont den transformativen Prozess, nicht Selbstoptimierung.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-a09",
+   "vl": 5,
+   "text": "Dekoloniale Theorien sehen epistemische Gewalt als Durchsetzung einheitlicher Wissensformen.",
+   "wahr": true,
+   "erklaerung": "Definition aus Folie 21.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v5-a10",
+   "vl": 5,
+   "text": "Sozialisation beschreibt, wie Kinder zu Schüler*innen und zu bestimmten Bildungssubjekten werden.",
+   "wahr": true,
+   "erklaerung": "Genau die Aussage auf Folie 24.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v5-a11",
+   "vl": 5,
+   "text": "Bildung produziert immer gleiche Chancen für alle Lernenden.",
+   "wahr": false,
+   "erklaerung": "Folie 24 erklärt, dass Bildung Differenz produziert.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v5-a12",
+   "vl": 5,
+   "text": "Die Fallvignette zeigt, dass schulisches Lernen immer als Bildungskapital anerkannt wird.",
+   "wahr": false,
+   "erklaerung": "Folie 22 verdeutlicht das Gegenteil – außerschulisches Lernen wird nicht als Bildungskapital gewertet.",
+   "folie": 22
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb2-v5-r01",
+   "vl": 5,
+   "frage": "In welcher Reihenfolge folgt das methodische Vorgehen der Vorlesung?",
+   "schritte": [
+    "Fallbeispiele",
+    "Theoretische Auseinandersetzung",
+    "Erkenntnisse",
+    "Entwicklungen"
+   ],
+   "erklaerung": "Auf Folie 4 werden die vier Schritte in dieser Reihenfolge genannt.",
+   "folie": 4
+  }
+ ]
+}

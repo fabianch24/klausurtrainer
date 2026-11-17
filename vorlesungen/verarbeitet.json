@@ -155,11 +155,18 @@
   "1-8CAbkKBZ177ym6ipyF8DU5IhqQhpM0f": {
    "name": "Neu_BWA_Bildung.pdf",
    "ort": "Eingang/BW-A Sb2",
-   "ergebnis": "schon-da",
-   "nr": 1,
-   "grund": "Einordnung: entspricht Vorlesung 1",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Bildung und Innovation",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v05.json",
+    "material/sb2-v05.k.txt"
+   ],
+   "grund": "18 Karten, 14 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-16T22:31"
+   "zeit": "2026-11-17T11:14"
   },
   "1vaXvF186FLUUvVyMVHYzYIrI9K7Ok--p": {
    "name": "05 Differenzielles Lernpotenzial WiSe 26_27.pdf",
