@@ -242,6 +242,22 @@
    "grund": "Tutorium 4 ins KI-Material",
    "versuche": 0,
    "zeit": "2026-11-17T00:19"
+  },
+  "109fUuIoCqdokYL_MvgATeA8KoDHKGJ2s": {
+   "name": "Politische_Bildung.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Politische Bildung",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v06.json",
+    "material/sb2-v06.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 12 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T12:33"
   }
  }
 }
