@@ -39,6 +39,10 @@ const geprueft = V.anwenden(fw1.einheit, [{ id: "[k02]", urteil: "falsch" }, { i
 ok(geprueft.karten.length === 9 && geprueft.karten[1].id === "fw1-v6-k02" && geprueft.karten[1].vorne === "Begriff 2" && geprueft.fragen.length === 7 && geprueft.aussagen.length === 6, "Prüfung: Beanstandetes fällt weg, IDs lückenlos");
 ok(!geprueft.recap.includes("### Wortbildung") && geprueft.recap.includes("### Morphem"), "Prüfung: beanstandeter Überblick-Abschnitt fällt weg");
 
+// „entspricht Vorlesung N“ gilt nur, wenn die Folien auch zu N passen (Fehler vom 16.11.: neue Sb2-Vorlesung „Bildung“ galt als Vorlesung 1)
+ok(!V.entsprichtWirklich("Bildung Hummrich Fallbeispiele Bildungsgerechtigkeit Schule und Jugend in der Migrationsgesellschaft ".repeat(3), "Das perfekte Bildungssystem Vergleich der Länder Ausgaben pro Kopf ".repeat(3))
+  && V.entsprichtWirklich(alt, alt) && V.entsprichtWirklich("irgendwas", null), "Einordnung „entspricht“ nur mit passenden Folien");
+
 // Ganzer Lauf mit Web-App, Modellen und Folien zum Nachstellen
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lernpfad-"));
 fs.mkdirSync(path.join(tmp, "material")); fs.mkdirSync(path.join(tmp, "src", "inhalt", "fw1"), { recursive: true }); fs.mkdirSync(path.join(tmp, "vorlesungen"));

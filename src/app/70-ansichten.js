@@ -283,7 +283,7 @@ function viewErfolge() {
   const kachel = (icon, wert, text, farbe) => h("div", { class: "zahl-kachel" }, h("span", { class: "wert" }, h("span", { style: "color:var(--" + farbe + ");display:inline-flex" }, ic(icon)), wert), h("span", { class: "klein leise" }, text));
   // Verlauf der letzten 14 Tage
   const N = 14, heute = heuteKey(), tage = Array.from({ length: N }, (_, i) => tagDanach(heute, i - N + 1)), werte = tage.map((d) => tagSumme(d)), max = Math.max(lg.ziel, ...werte, 1) * 1.12;
-  const chart = h("div", { class: "wochenchart", style: "--n:" + N, role: "img", "aria-label": "XP der letzten 14 Tage. Heute " + lg.heute + " XP, Tagesziel " + lg.ziel + " XP." },
+  const chart = h("div", { class: "wochenchart", style: "--n:" + N, role: "group", "aria-label": "XP der letzten 14 Tage. Heute " + lg.heute + " XP, Tagesziel " + lg.ziel + " XP." },
     h("div", { class: "ziellinie", style: "bottom:" + ((lg.ziel / max) * 100).toFixed(1) + "%" }, h("span", null, "Ziel " + lg.ziel)),
     tage.map((d, i) => { const hProz = ((werte[i] / max) * 100).toFixed(1), b = h("i"); b.style.height = hProz + "%";
       return h("button", { class: "saeule" + (d === heute ? " heute" : ""), style: "--h:" + hProz + "%", "aria-label": d.split("-").reverse().slice(0, 2).join(".") + ": " + werte[i] + " XP" }, b, h("span", { class: "tip" }, werte[i] + " XP")); }));

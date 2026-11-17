@@ -1,9 +1,9 @@
 # Baut den öffentlichen Website-Ordner für Netlify aus index.html (Artifact-Format) und fragen/*.json.
 # Aufruf: python3 website.py   -> ../website/ und ../website.zip
-# Öffentlich sind NUR: index.html, fragen/*.json, cloud.json, _headers, manifest.webmanifest, die App-Symbole
+# Öffentlich sind NUR: index.html, fragen/*.json, cloud.json, _headers, manifest.webmanifest, sw.js (Offline-Hilfe), die App-Symbole
 # und das Firebase-SDK unter firebase/<version>/ (eigene Kopie, damit die Anmeldung ohne Ladezeit von Google startet).
 # Bauplan, Prompts, Tests und Quellcode gehören nie in diesen Ordner.
-import json, os, re, shutil, zipfile
+import hashlib, json, os, re, shutil, zipfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(HIER)
@@ -25,6 +25,27 @@ HEADERS = """/*
   Cache-Control: no-cache
 /firebase/*
   Cache-Control: public, max-age=31536000, immutable
+/sw.js
+  Cache-Control: no-cache
+"""
+# Offline-Hilfe (Service Worker). Online gilt immer der neueste Stand: Seite und Lerndaten kommen zuerst aus dem Netz,
+# der Speicher springt nur ein, wenn das Netz fehlt oder länger als 6 Sekunden braucht. KI, Anmeldung und Datenbank laufen
+# nie über diesen Speicher (andere Adressen oder /.netlify/). Jede neue Version (anderer Inhalt) ersetzt den alten Speicher.
+SW = """// Offline-Hilfe des Klausurtrainers, erzeugt von src/website.py. Version __V__
+const SPEICHER = "kt-__V__", VORAB = __LISTE__;
+self.addEventListener("install", (e) => { e.waitUntil(caches.open(SPEICHER).then((c) => c.addAll(VORAB)).then(() => self.skipWaiting())); });
+self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith("kt-") && k !== SPEICHER).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+const merke = (r, antwort) => { if (antwort.ok && antwort.type === "basic") { const kopie = antwort.clone(); caches.open(SPEICHER).then((c) => c.put(r, kopie)); } return antwort; };
+const ausSpeicher = (r) => caches.match(r, { ignoreSearch: true }).then((x) => x || (r.mode === "navigate" ? caches.match("./") : undefined));
+self.addEventListener("fetch", (e) => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== "GET" || u.origin !== location.origin || u.pathname.startsWith("/.netlify/") || u.pathname.startsWith("/__/")) return;
+  if (u.pathname.startsWith("/firebase/") || /[.](png|woff2)$/.test(u.pathname)) { e.respondWith(caches.match(r).then((x) => x || fetch(r).then((a) => merke(r, a)))); return; }
+  const netz = fetch(r).then((a) => merke(r, a));
+  e.waitUntil(netz.catch(() => null));
+  const frist = new Promise((ok) => setTimeout(ok, 6000)).then(() => ausSpeicher(r));
+  e.respondWith(Promise.race([netz.catch(() => null), frist]).then((x) => x || netz.catch(() => ausSpeicher(r)).then((y) => y || Response.error())));
+});
 """
 MANIFEST = {
     "name": "Fabians Klausurtrainer", "short_name": "Klausurtrainer", "lang": "de", "start_url": "./", "scope": "./",
@@ -94,6 +115,14 @@ def main():
             fh.write("{}\n")
     with open(os.path.join(ZIEL, "_headers"), "w", encoding="utf-8") as fh:
         fh.write(HEADERS)
+    # Offline-Hilfe: vorab gespeichert werden Seite, Lerndaten, Symbole und die Anmeldung (die Datenbank-Bibliothek erst bei Bedarf)
+    vorab = ["./", "manifest.webmanifest", "cloud.json", "fragen/index.json"] + [f"fragen/{f}" for f in sorted(os.listdir(os.path.join(ZIEL, "fragen"))) if f != "index.json"] \
+        + SYMBOLE + [f"firebase/{FIREBASE_VERSION}/firebase-app.js", f"firebase/{FIREBASE_VERSION}/firebase-auth.js"]
+    inhalt = hashlib.sha256()
+    for f in ["index.html", "cloud.json"] + [x for x in vorab if x.startswith("fragen/")]:
+        inhalt.update(open(os.path.join(ZIEL, f), "rb").read())
+    with open(os.path.join(ZIEL, "sw.js"), "w", encoding="utf-8") as fh:
+        fh.write(SW.replace("__V__", inhalt.hexdigest()[:12]).replace("__LISTE__", json.dumps(vorab)))
     if os.path.exists(ZIP):
         os.remove(ZIP)
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:

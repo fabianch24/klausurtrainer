@@ -3,7 +3,7 @@
 # Inhalte: inhalt/<kürzel>/modul.py (Stammdaten) und inhalt/<kürzel>/vNN.py (eine Datei pro Vorlesung, von Hand).
 # Dazu inhalt/<kürzel>/vNN.json: automatisch erstellte Einheiten (werkzeug/vorlesung/neu.mjs). Gibt es vNN.py, gilt die.
 # Aufruf mit --liste: gibt nur die Vorlesungen je Modul als JSON aus (für den Lernpfad-Ablauf), schreibt nichts.
-import glob, importlib.util, json, os, re, sys
+import glob, hashlib, importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
@@ -157,7 +157,12 @@ if __name__ == "__main__":
         if hinweise and "-v" in sys.argv: print("  Hinweise:", "; ".join(hinweise))
         elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
     pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
-    index = {"stand": max([STAND] + [m["stand"] for m in module]), "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
+    # Kennungen für die offene App (20-daten.js): Ändern sich die Lerndaten, lädt sie sie still nach; ändert sich die App, lädt sie neu.
+    daten_hash = hashlib.sha256("".join(open(os.path.join(OUT, m["id"] + ".json"), encoding="utf-8").read() for m in module).encode("utf-8")).hexdigest()[:12]
+    app_datei = os.path.join(os.path.dirname(HIER), "index.html")
+    app_hash = hashlib.sha256(open(app_datei, "rb").read()).hexdigest()[:12] if os.path.exists(app_datei) else ""
+    index = {"stand": max([STAND] + [m["stand"] for m in module]), "app": app_hash, "daten": daten_hash,
+             "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
     print("Summe:", summe, "· Fehler:", alle_fehler or "keine")

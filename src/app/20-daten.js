@@ -30,18 +30,37 @@ const TYPEN = [["fragen", "f"], ["karten", "k"], ["aussagen", "a"], ["reihen", "
 async function laden() {
   const r = await fetch("fragen/index.json", { cache: "no-store" });
   if (!r.ok) throw new Error("index");
-  S.index = await r.json();
-  const mods = await Promise.all(S.index.module.map(async (m) => {
+  const index = await r.json();
+  const mods = await Promise.all(index.module.map(async (m) => {
     const x = await fetch(m.datei, { cache: "no-store" });
     if (!x.ok) throw new Error(m.id);
     return x.json();
   }));
+  S.index = index; // erst übernehmen, wenn alles da ist (auch beim Nachladen im laufenden Betrieb)
   for (const m of mods) {
     S.module[m.id] = m;
     for (const [feld, typ] of TYPEN) { m[feld] = m[feld] || []; for (const d of m[feld]) S.items[d.id] = { mid: m.id, typ, d }; }
     S.einheiten[m.id] = m.vorlesungen.map((v) => baueEinheit(m, v));
   }
 }
+
+// Neue Inhalte, während die App offen ist: Die Lernpfad-Automatik ergänzt Vorlesungen jederzeit, und am Handy bleibt die App oft
+// tagelang offen. Kommt man nach mindestens 20 Minuten zurück, holt die App die Übersicht neu (fragen/index.json, Kennungen „app“
+// und „daten“ aus src/daten.py). Neue Lerndaten lädt sie still nach. Eine neue App-Version lädt die Seite neu, aber nur, wenn
+// gerade keine Lektion, Klausur, Auswertung, KI-Antwort oder Eingabe läuft. Ansicht und Chat bleiben dabei erhalten (localStorage).
+let inhaltGeprueft = Date.now();
+async function aufNeuesPruefen(sofort) {
+  if (!S.index || (!sofort && Date.now() - inhaltGeprueft < 20 * 60000)) return;
+  inhaltGeprueft = Date.now();
+  try {
+    const r = await fetch("fragen/index.json", { cache: "no-store" }); if (!r.ok) return;
+    const neu = await r.json(), ruhig = !imSpiel() && !S.ergebnis && !(S.ki && (S.ki.laeuft || S.ki.entwurf));
+    if (!ruhig) { inhaltGeprueft = 0; return; } // beim nächsten Zurückkommen erneut
+    if (neu.app && S.index.app && neu.app !== S.index.app) return location.reload();
+    if (neu.daten !== S.index.daten || neu.stand !== S.index.stand) { await laden(); renderWennRuhig(); }
+  } catch (e) {}
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") aufNeuesPruefen(); });
 
 /* ---------- Lernpfad: Einheit = Vorlesung, darin kurze Lektionen ---------- */
 const stuecke = (arr, gr, minRest) => {

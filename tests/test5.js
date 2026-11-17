@@ -437,6 +437,18 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(await A.page.locator(k('thema-dunkel')).count() === 1, 'Auf der Website gibt es den Hell/Dunkel-Schalter');
   await A.page.click(k('thema-dunkel')); ok((await A.page.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'Schalter „Tafel“ stellt auf dunkel');
   await A.page.click(k('nav-start')); await A.page.screenshot({ path: OUT + '/t-6-dunkel-pc.png', fullPage: true });
+  // Neue Inhalte, während die App offen ist: neue Lerndaten still nachladen, neue App-Version lädt die Seite neu
+  const index = async (aendern) => A.page.route('**/fragen/index.json*', async (route) => { try { const r = await route.fetch(); const j = await r.json(); aendern(j); await route.fulfill({ response: r, json: j }); } catch (e) {} });
+  await index((j) => { j.stand = '2099-01-01'; j.daten = 'neu'; });
+  await A.page.evaluate(() => { window.__vorher = 1; return window.__kt.aufNeues(); });
+  ok(await A.page.waitForFunction(() => document.body.textContent.includes('Stand 01.01.2099'), null, { timeout: 5000 }).then(() => true).catch(() => false)
+    && await A.page.evaluate(() => window.__vorher === 1), 'Neue Lerndaten werden ohne Neuladen übernommen');
+  await A.page.unroute('**/fragen/index.json*');
+  await index((j) => { j.app = 'andere-version'; });
+  await Promise.all([A.page.waitForEvent('load', { timeout: 8000 }).catch(() => null), A.page.evaluate(() => window.__kt.aufNeues())]);
+  await A.page.waitForSelector(k('nav-start'), { timeout: 10000 }).catch(() => {});
+  ok(await A.page.evaluate(() => window.__vorher === undefined), 'Neue App-Version: Seite lädt neu');
+  await A.page.unrouteAll({ behavior: 'ignoreErrors' });
 
   await browser.close();
   console.log(fehler.length ? '\nFEHLER (' + fehler.length + '):\n' + fehler.join('\n') : '\nAlle Prüfungen bestanden.');

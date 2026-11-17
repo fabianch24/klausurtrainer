@@ -393,7 +393,7 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 
 /* ---------- Recap und Grafiken ---------- */
 .md { display: flex; flex-direction: column; gap: 10px; font-size: 1rem; line-height: 1.55; }
-.md h3 { margin-top: 8px; color: var(--fach); }
+.md h2 { margin-top: 8px; color: var(--fach); font-size: 1.05rem; }
 .md ul, .md ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .md li { min-width: 0; }
 .md li > ul, .md li > ol { margin-top: 6px; }
@@ -586,7 +586,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-liste { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .ki-frage { align-self: flex-end; max-width: 85%; min-width: 0; padding: 10px 14px; border-radius: 18px 18px 4px 18px; background: var(--blau); color: var(--auf-blau); white-space: pre-wrap; overflow-wrap: break-word; }
 .ki-antwort { padding: 14px 16px; }
-.ki-antwort .md h3:first-child { margin-top: 0; }
+.ki-antwort .md h2:first-child { margin-top: 0; }
 .ki-hinweis { margin-top: 10px; padding: 8px 12px; border-radius: 12px; background: var(--gelb-hell); border: 2px solid var(--gelb-tief); font-size: .88rem; }
 .ki-fuss { margin-top: 12px; padding-top: 10px; border-top: 2px dashed var(--linie); }
 .ki-fuss > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: .82rem; color: var(--tinte-2); }
@@ -638,13 +638,6 @@ a.ki-quelle { display: inline; }
 .gd-3d { max-height: none; touch-action: pan-y; cursor: grab; } .gd-3d:active { cursor: grabbing; }
 .gd-hinweis { margin: -4px 0 0; }
 .gd-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
-.gd-kante { stroke: var(--linie-2); stroke-width: 1.4; }
-.gd-kante.unsicher { stroke-dasharray: 4 4; }
-.gd-kante.an { stroke: var(--blau); stroke-width: 2.4; }
-.gd-knoten { cursor: pointer; }
-.gd-knoten circle { stroke: var(--blatt); stroke-width: 2; }
-.gd-knoten.an circle { stroke: var(--tinte); stroke-width: 3; }
-.gd-knoten text { font: 600 11px/1 var(--font-body); fill: var(--tinte); paint-order: stroke; stroke: var(--papier); stroke-width: 3px; stroke-linejoin: round; }
 .gd-chip { padding: 6px 12px; font-size: .85rem; }
 .gd-chip.an { border-color: var(--blau); background: var(--blau-hell); }
 .gd-detail { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); border: 2px solid var(--linie); }

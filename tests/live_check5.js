@@ -31,12 +31,12 @@ async function seite(b, opts) {
   const h = antwort.headers();
   ok(h['x-frame-options'] === 'DENY' && h['x-content-type-options'] === 'nosniff', 'Sicherheits-Header aktiv');
   const dateien = await p.evaluate(async () => {
-    const pfade = ['index.html', 'fragen/index.json', 'fragen/fw1-spr.json', 'cloud.json', 'manifest.webmanifest', 'icon-192.png', 'firebase/12.19.0/firebase-app.js', 'firebase/12.19.0/firebase-auth.js', 'firebase/12.19.0/firebase-firestore.js',
+    const pfade = ['index.html', 'fragen/index.json', 'fragen/fw1-spr.json', 'cloud.json', 'manifest.webmanifest', 'sw.js', 'icon-192.png', 'firebase/12.19.0/firebase-app.js', 'firebase/12.19.0/firebase-auth.js', 'firebase/12.19.0/firebase-firestore.js',
       'Bauplan.md', 'ARBEITSSTAND.md', 'src/daten.py', 'src/app/70-ansichten.js', 'src/inhalt/fw1/v01.py', 'src/cloud.json', 'src/firestore.rules', 'firestore.rules', 'src/firebase/firebase-app.js', 'firebase/firebase-app.js',
       'tests/test5.js', 'tests/layout_qa.js', 'website.zip', 'quellen.zip', 'selbsttests/Selbsttests-Sb1.md', 'alt/index_v4.html', '_headers'];
     const z = {}; for (const pf of pfade) { const r = await fetch('/' + pf + '?v=' + Date.now(), { cache: 'no-store' }); z[pf] = r.status; } return z;
   });
-  const oeff = ['index.html', 'fragen/index.json', 'fragen/fw1-spr.json', 'cloud.json', 'manifest.webmanifest', 'icon-192.png', 'firebase/12.19.0/firebase-app.js', 'firebase/12.19.0/firebase-auth.js', 'firebase/12.19.0/firebase-firestore.js'];
+  const oeff = ['index.html', 'fragen/index.json', 'fragen/fw1-spr.json', 'cloud.json', 'manifest.webmanifest', 'sw.js', 'icon-192.png', 'firebase/12.19.0/firebase-app.js', 'firebase/12.19.0/firebase-auth.js', 'firebase/12.19.0/firebase-firestore.js'];
   ok(oeff.every((x) => dateien[x] === 200), 'Öffentliche Dateien erreichbar (' + oeff.filter((x) => dateien[x] !== 200).join(', ') + ')');
   const intern = Object.keys(dateien).filter((x) => !oeff.includes(x));
   ok(intern.every((x) => dateien[x] === 404), 'Interne Dateien nicht erreichbar (' + intern.filter((x) => dateien[x] !== 404).join(', ') + ')');
@@ -51,6 +51,15 @@ async function seite(b, opts) {
   ok(!fremd.length, 'iPhone: vor der Anmeldung nur der Anmeldedienst von Firebase (' + [...new Set(i.extern.map((x) => x.split('/')[0]))].join(', ') + ')');
   ok(!i.extern.some((x) => /firestore\.googleapis|firebasejs/.test(x)), 'iPhone: keine Datenbank und kein SDK von Google vor der Anmeldung');
   await i.ctx.close();
+  // 3) Offline-Hilfe (sw.js): Nach dem ersten Besuch startet die App auch ohne Netz
+  const o = await seite(b, { viewport: { width: 390, height: 844 } });
+  const reg = await o.p.evaluate(() => new Promise((fertig) => { const t = setTimeout(() => fertig(false), 15000); navigator.serviceWorker.ready.then(() => { clearTimeout(t); fertig(true); }); }));
+  await o.p.waitForTimeout(1500);
+  await o.ctx.setOffline(true);
+  let offline = false;
+  try { await o.p.reload(); await o.p.waitForSelector('[data-k="p-fw1"]', { timeout: 15000 }); offline = true; } catch (e) {}
+  ok(reg && offline, 'Offline-Hilfe: App startet nach dem ersten Besuch auch ohne Netz (angemeldet: ' + reg + ')');
+  await o.ctx.close();
   await b.close();
   console.log(fehler.length ? '\nFEHLER:\n' + fehler.join('\n') : '\nAlle Live-Prüfungen bestanden.');
   process.exit(fehler.length ? 1 : 0);

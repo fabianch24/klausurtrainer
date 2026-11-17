@@ -20,8 +20,10 @@ const MODELLE = E.KI_TEST_MODELL_URL ? [{ name: "Testmodell", url: E.KI_TEST_MOD
   E.CEREBRAS_API_KEY && { name: "Cerebras GPT-OSS 120B", url: "https://api.cerebras.ai/v1/chat/completions", key: E.CEREBRAS_API_KEY, modell: "gpt-oss-120b", extra: { reasoning_effort: "medium" } },
   E.GEMINI_API_KEY && { name: "Gemini 3.6 Flash", url: GEMINI, key: E.GEMINI_API_KEY, modell: "gemini-3.6-flash" },
   E.GROQ_API_KEY && { name: "Groq GPT-OSS 120B", url: "https://api.groq.com/openai/v1/chat/completions", key: E.GROQ_API_KEY, modell: "openai/gpt-oss-120b", extra: { reasoning_effort: "medium" }, kleinerKontext: true },
+  // OpenRouter: nur kostenlose Modelle (:free), großer Kontext. Ersatz, wenn Gemini und Groq ausgelastet sind.
+  E.OPENROUTER_API_KEY && { name: "OpenRouter GPT-OSS 120B (frei)", url: "https://openrouter.ai/api/v1/chat/completions", key: E.OPENROUTER_API_KEY, modell: "openai/gpt-oss-120b:free" },
 ].filter(Boolean);
-if (!MODELLE.length) { console.error("Kein Modell-Schlüssel (GEMINI_API_KEY, CEREBRAS_API_KEY oder GROQ_API_KEY) in den Actions-Geheimnissen"); process.exit(2); }
+if (!MODELLE.length) { console.error("Kein Modell-Schlüssel (GEMINI_API_KEY, CEREBRAS_API_KEY, GROQ_API_KEY oder OPENROUTER_API_KEY) in den Actions-Geheimnissen"); process.exit(2); }
 
 /* --- Hilfen: Shell, GitHub --- */
 function sh(befehl, args, opt = {}) {

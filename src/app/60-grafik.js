@@ -241,7 +241,7 @@ function md(text) {
       const g = m && grafik(m[1], m[2], inhalt); if (g) box.append(g);
       stack = []; tabelle = null; continue;
     }
-    if (t.startsWith("### ")) { box.append(inline(t.slice(4), "h3")); stack = []; tabelle = null; continue; }
+    if (t.startsWith("### ")) { box.append(inline(t.slice(4), "h2")); stack = []; tabelle = null; continue; } // h2: folgt auf die h1 der Seite
     if (t.startsWith("|")) {
       if (/^\|[\s:|-]+\|$/.test(t)) continue;
       if (!tabelle) { tabelle = h("table"); kopf = true; (stack.length && stack[stack.length - 1].li ? stack[stack.length - 1].li : box).append(h("div", { class: "tabwrap" }, tabelle)); }

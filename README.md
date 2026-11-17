@@ -1,21 +1,25 @@
 # Fabians Klausurtrainer
 
-Lern-App für drei Klausuren im Grundschullehramt (Goethe-Universität Frankfurt) mit eigener KI-Zentrale.
+Lern-App für die Klausuren im Grundschullehramt (Goethe-Universität Frankfurt) mit eigener KI-Zentrale.
 Live: https://prufungstrainer.netlify.app · Alles Weitere steht in **Bauplan.md**.
 
 ## Aufbau in Kürze
 - `src/` Quellen der App (`src/app/*.js`, Inhalte in `src/inhalt/`), gebaut mit `python3 src/bauen.py alles`.
-- `netlify/functions/ki/` KI-Zentrale (Netlify-Funktion): Anmeldung, Modelle (Gemini, Groq …), Suche in den Unterlagen,
-  Gedächtnis-Netz, Erweiterungen in `plugins/`.
-- `werkzeug/agent/agent.mjs` Programmier-Agent: setzt Aufträge aus der Werkstatt um und legt Pull Requests an.
+  Die Website startet auch ohne Netz (`sw.js`, erzeugt von `src/website.py`) und holt neue Inhalte, während sie offen ist.
+- `netlify/functions/ki/` KI-Zentrale (Netlify-Funktion): Anmeldung, kostenlose Modelle (Gemini, Groq, OpenRouter …),
+  Suche in den Unterlagen, Gedächtnis-Netz, Erweiterungen in `plugins/`.
+- `netlify/functions/mcp/` Claude-Anschluss (MCP-Server mit OAuth): Claude nutzt die Modelle, die Suche, das Gedächtnis,
+  sieht die GitHub-Abläufe und ändert das Repository ohne PC (`repo_stand`, `repo_lesen`, `repo_aendern`).
+- `werkzeug/vorlesung/neu.mjs` Lernpfad-Automatik: neue Vorlesungsfolien aus Google Drive werden Einheiten
+  (`.github/workflows/vorlesungen.yml`, alle 6 Stunden).
+- `werkzeug/abruf/Code.gs` Google-Skript „Studium-Abruf“ (Moodle → Google Drive, Web-App für die Automatik).
+- `werkzeug/agent/agent.mjs` Programmier-Agent für Aufträge aus der Werkstatt (Issues mit Label `ki-auftrag`).
 - `tests/` Prüfungen. `bash tests/ci.sh voll` muss grün sein, bevor etwas online geht.
 
-## So entwickelt sich die KI selbst weiter
-1. In der App: KI › Website › Wunsch beschreiben › „An GitHub senden“ (Issue mit Label `ki-auftrag`).
-2. GitHub Actions startet den Agenten (`.github/workflows/ki-agent.yml`). Er ändert den Code, auch die KI-Zentrale und ihre
-   Erweiterungen, prüft alles und legt einen Pull Request mit Vorschau an.
-3. In der App: „Übernehmen“ (nur bei grünen Tests) oder „Nachbessern“. Nach dem Übernehmen baut, prüft und veröffentlicht
-   `.github/workflows/veroeffentlichen.yml` die Website.
+## Wie eine Änderung online geht
+Jeder Stand auf `main` wird von `.github/workflows/veroeffentlichen.yml` gebaut, geprüft und nur bei Grün auf Netlify
+veröffentlicht, danach live geprüft. Niemand lädt von Hand hoch.
 
-Geheimnisse (nie im Code): Netlify-Umgebungsvariablen `GEMINI_API_KEY`, `GROQ_API_KEY`, `KI_NUTZER`, `GITHUB_TOKEN`;
-GitHub-Actions-Geheimnisse `GEMINI_API_KEY`, `GROQ_API_KEY`, `NETLIFY_AUTH_TOKEN` (optional `CEREBRAS_API_KEY`).
+Geheimnisse (nie im Code): Netlify-Umgebungsvariablen `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `KI_NUTZER`,
+`GITHUB_TOKEN`; GitHub-Actions-Geheimnisse `GEMINI_API_KEY`, `GROQ_API_KEY`, `NETLIFY_AUTH_TOKEN`
+(optional `OPENROUTER_API_KEY` als Ersatz für Lernpfad und Agent).

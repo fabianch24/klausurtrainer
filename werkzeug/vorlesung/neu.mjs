@@ -63,6 +63,14 @@ export function aehnlichkeit(neu, alt) {
   return gemeinsam / a.size;
 }
 
+// Sagt das Modell „entspricht Vorlesung N“, muss der Folientext auch zu N passen. Sonst ist es eine neue Sitzung: Moodle zählt
+// pro Themenbereich neu ab 1 („1. Bildung“), und eine neue Dozentin beginnt wie eine Einführung („Wer erwartet Sie hier?“).
+// Fehler vom 16.11.: Die Sb2-Vorlesung „Bildung“ (Hummrich) galt als Vorlesung 1, obwohl kaum ein Satz gleich war (Ähnlichkeit 0,01).
+export function entsprichtWirklich(neu, materialAlt) {
+  if (materialAlt == null) return true; // nichts zum Vergleichen: dem Modell glauben
+  return aehnlichkeit(neu, materialAlt) >= 0.15;
+}
+
 export function waehleNr(vorschlaege, vorhanden) {
   for (const n of vorschlaege) if (Number.isInteger(n) && n >= 1 && n <= 40 && !vorhanden.includes(n)) return n;
   return Math.max(0, ...vorhanden) + 1;
@@ -195,7 +203,7 @@ Regeln:
 4. Falsche Antworten sind plausible Fehlvorstellungen: Begriffe derselben Folie oder Begriffsfamilie, der verwechselte Nachbarbegriff, die umgedrehte Richtung. Keine Unsinn-Optionen. Alle Antworten etwa gleich lang und gleich gebaut; die richtige ist nicht die längste. Absolute Wörter („immer“, „nie“) sparsam.
 5. Fragestamm so, dass man die Antwort selbst erinnern kann („Welches Prinzip zeigt sich hier?“). Erklärung: ein bis zwei Sätze, warum die Lösung stimmt und warum die verlockendste falsche Antwort nicht stimmt.
 6. Fachbegriffe genau wie auf den Folien. Mehrdeutige Begriffe auseinanderhalten (Wort: Wortform, syntaktisches Wort, Lexem; Laut: Phon, Phonem; Buchstabe: Graph, Graphem).
-7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
+7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Jede andere Abkürzung beim ersten Auftreten in jeder Karte, Frage, Aussage und im Überblick ausschreiben, z. B. „IGLU (Internationale Grundschul-Lese-Untersuchung)“; steht die Langform nicht auf den Folien, die Abkürzung nur benutzen, wenn sie allgemein bekannt ist. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
 Gib NUR ein JSON-Objekt zurück.`;
 
 function erzeugenAuftrag(modul, nr, titel, folien) {
@@ -289,11 +297,38 @@ async function groq(K, { system, text: inhalt, maxTokens = 16000 }) {
   }
   throw new Error("Groq: keine Antwort");
 }
-// Erst Gemini (mit PDF, wenn vorhanden), dann Groq (nur Text). Liefert {daten, modell}.
+// OpenRouter (nur kostenlose Modelle, Kennung endet auf :free), nur wenn der Schlüssel OPENROUTER_API_KEY gesetzt ist.
+// Große Kontexte, dadurch der Ersatz, wenn Gemini ausgelastet ist und Groq den langen Folientext ablehnt (HTTP 413).
+const OPENROUTER_FREI = ["openai/gpt-oss-120b:free", "deepseek/deepseek-chat-v3.1:free", "meta-llama/llama-3.3-70b-instruct:free"];
+async function openrouter(K, { system, text: inhalt, maxTokens = 16000 }) {
+  const key = K.env.OPENROUTER_API_KEY; if (!key) throw new Error("OPENROUTER_API_KEY fehlt");
+  let letzter = "";
+  for (const modell of (K.env.OPENROUTER_MODELLE ? K.env.OPENROUTER_MODELLE.split(",") : OPENROUTER_FREI).filter((m) => /:free$/.test(m.trim()))) {
+    const r = await K.holen((K.env.OPENROUTER_BASIS || "https://openrouter.ai/api/v1") + "/chat/completions", { method: "POST",
+      headers: { "content-type": "application/json", authorization: "Bearer " + key, "x-title": "Klausurtrainer Lernpfad" },
+      body: JSON.stringify({ model: modell.trim(), messages: [{ role: "system", content: system }, { role: "user", content: inhalt }], response_format: { type: "json_object" }, max_tokens: maxTokens, temperature: 0.3 }),
+      signal: AbortSignal.timeout(300000) }).catch((e) => ({ ok: false, status: 0, text: async () => e.name }));
+    const t = await r.text();
+    if (!r.ok) { letzter = modell + ": HTTP " + r.status; continue; }
+    let daten = null; try { daten = jsonAus(((JSON.parse(t).choices || [])[0] || {}).message?.content); } catch (e) {}
+    if (daten) return { daten, modell: "openrouter/" + modell.trim() };
+    letzter = modell + ": kein JSON";
+  }
+  throw new Error("OpenRouter: " + (letzter || "kein Modell"));
+}
+// Erst Gemini (mit PDF, wenn vorhanden), dann Groq (nur Text), dann OpenRouter (nur Text, falls eingerichtet). Liefert {daten, modell}.
 async function frage(K, { modelle, system, text: inhalt, pdf, maxTokens }) {
   const teile = [...(pdf && pdf.length <= 14 * 1024 * 1024 ? [{ inline_data: { mime_type: "application/pdf", data: pdf.toString("base64") } }] : []), { text: inhalt }];
   try { return await gemini(K, modelle, { system, teile, maxTokens }); }
-  catch (e) { K.log("Gemini fiel aus (" + e.message + "), versuche Groq"); return await groq(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) }); }
+  catch (e) {
+    K.log("Gemini fiel aus (" + e.message + "), versuche Groq");
+    try { return await groq(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) }); }
+    catch (e2) {
+      if (!K.env.OPENROUTER_API_KEY) throw e2;
+      K.log("Groq fiel aus (" + e2.message + "), versuche OpenRouter");
+      return await openrouter(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) });
+    }
+  }
 }
 
 /* ---------- Ablauf ---------- */
@@ -348,7 +383,11 @@ ${anfang}
 Antworte mit {"art": "vorlesung" | "tutorium" | "aufgabe" | "literatur" | "sonstiges", "nr": Zahl oder null, "titel": "Thema, 1 bis 4 Wörter", "datum": "TT.MM.JJJJ" oder "", "entspricht": Zahl oder null}.
 vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Sitzung, wenn sie auf den Folien oder im Dateinamen steht. entspricht = Nummer einer schon vorhandenen Vorlesung, wenn diese Datei dieselbe Sitzung (dasselbe Thema) ist.` })).daten;
   if (e.art !== "vorlesung") return { ergebnis: e.art === "tutorium" ? "kein-lernpfad" : "keine-vorlesung", grund: "Einordnung: " + e.art };
-  if (Number.isInteger(e.entspricht) && modul.vorlesungen.some((v) => v.nr === e.entspricht)) return { ergebnis: "schon-da", nr: e.entspricht, grund: "Einordnung: entspricht Vorlesung " + e.entspricht };
+  if (Number.isInteger(e.entspricht) && modul.vorlesungen.some((v) => v.nr === e.entspricht)) {
+    const m = path.join(K.wurzel, "material", `${kz}-v${zwei(e.entspricht)}.k.txt`);
+    if (entsprichtWirklich(alles, fs.existsSync(m) ? fs.readFileSync(m, "utf8") : null)) return { ergebnis: "schon-da", nr: e.entspricht, grund: "Einordnung: entspricht Vorlesung " + e.entspricht };
+    K.log(`${d.name}: Modell meint Vorlesung ${e.entspricht}, die Folien sind aber andere. Wird eine neue Einheit.`);
+  }
   const nr = waehleNr([nummerAusName(d.name), e.nr], modul.vorlesungen.map((v) => v.nr));
   // Einheit bauen (ein Versuch mit Korrektur, falls zu wenig brauchbar ist)
   let { daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length) + folientext(seiten) });

@@ -7,16 +7,24 @@ if (window.__kt_test) Object.assign(window.__kt, {
   zeigeAufgabe: (id) => { S.lektion = null; S.ergebnis = null; starteLektion({ pid: (S.index.pruefungen || [])[0].id, titel: "Layout", art: "test", schritte: [schritt(id)] }); },
   zeigePaare: (ids) => { S.lektion = null; S.ergebnis = null; starteLektion({ pid: (S.index.pruefungen || [])[0].id, titel: "Layout", art: "test", schritte: [paarSchritt(ids)] }); },
   levelUp: (n) => { S.levelUp = n; render(); },
+  aufNeues: () => aufNeuesPruefen(true),
 });
 (async () => {
   setzeThema();
   try { await laden(); }
-  catch (e) { $app.replaceChildren(h("div", { class: "blatt" }, h("p", { class: "fehler" }, "Die Lerndaten konnten nicht geladen werden. Bitte lade die Seite neu."))); return; }
+  catch (e) { $app.replaceChildren(h("div", { class: "blatt stapel" }, h("p", { class: "fehler" }, "Die Lerndaten konnten nicht geladen werden. Bist du online?"), knopf("Neu laden", () => location.reload(), "neu-laden"))); return; }
   const lokal = ls.get("kt-prog", null), profil = ls.get("kt-profil", null);
   if (lokal) S.prog = mergeProg(leer(), lokal);
   if (profil) S.profil = mergeProfil(leerProfil(), profil);
   if (S.ansicht && S.ansicht.pid && !pruefung(S.ansicht.pid)) S.ansicht = { name: "start" };
   einladungAusAdresse();
   render();
+  offlineHilfe();
   await initSpeicher();
 })();
+// Offline-Hilfe (sw.js, nur auf der Website über https): Die App startet dann auch ohne Netz mit dem zuletzt geladenen Stand.
+// Online kommen Seite und Lerndaten trotzdem immer zuerst aus dem Netz (siehe src/website.py).
+function offlineHilfe() {
+  if (!("serviceWorker" in navigator) || location.protocol !== "https:" || window.claude) return;
+  setTimeout(() => navigator.serviceWorker.register("sw.js").catch(() => {}), 1500);
+}
