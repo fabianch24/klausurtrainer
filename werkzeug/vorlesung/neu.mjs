@@ -80,6 +80,7 @@ export function entsprichtWirklich(neu, materialAlt) {
 export function nurKiArt(name) {
   const n = String(name);
   if (/vorlage|feedback|video|\.(pptx?|docx?|mp4|mov)$/i.test(n)) return null;
+  if (/\b(19|20)\d\d\b/.test(n) && !/vorlesung|sitzung|folien|(ü|ue)bung|\bv\s?\d|(ü|ue)b\s?\d/i.test(n)) return null; // Literatur (Jahreszahl im Namen)
   if (/l(ö|oe|o)sung|selbstkontroll/i.test(n)) return "loe";
   if (/(ü|ue)bung|aufgabenblatt|(^|[^a-z])(ü|ue)b\s?\d/i.test(n)) return "ueb";
   return "v";

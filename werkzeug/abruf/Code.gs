@@ -179,7 +179,8 @@ function aussteller_(jwt) { try { return String(JSON.parse(text_(String(jwt).spl
    hat wie das Konto, unter dem dieses Skript läuft (Fabian). Termine und Erinnerungen über Google Kalender (auf dem iPhone in der
    Kalender-App, wenn das Google-Konto dort eingerichtet ist; für iCloud-Erinnerungen gibt es keine offizielle Schnittstelle).
    Mails nur lesend über den Gmail-Dienst (gmail.readonly) und nur Absender, Betreff, Zeit; nichts wird als gelesen markiert.
-   Dateien: neu im Studium-Eingang und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json. */
+   Dateien: neu im Studium-Eingang und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json.
+   Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar (siehe abgaben_). */
 var FIREBASE_PROJEKT = 'prufungstrainer', FIREBASE_ISS = 'https://securetoken.google.com/prufungstrainer';
 var FIREBASE_JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
 // true oder ein kurzer Grund. besitzer: E-Mail des Kontos, unter dem das Skript läuft.
@@ -200,7 +201,10 @@ function tag_(d, tok) {
   var ok = firebaseToken_(tok, Session.getEffectiveUser().getEmail());
   if (ok !== true) return { ok: false, fehler: 'anmeldung', grund: ok };
   var teil = function (f) { try { return f(); } catch (e) { return { fehler: String((e && e.message) || e).slice(0, 160) }; } };
-  if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), termine: teil(function () { return termine_(8); }), mails: teil(function () { return mails_(8); }), eingang: teil(function () { return eingang_(14); }) };
+  if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), abgaben: teil(function () { return abgaben_(); }), termine: teil(function () { return termine_(8); }), mails: teil(function () { return mails_(8); }), eingang: teil(function () { return eingang_(14); }) };
+  if (d.was === 'abhaken') return abhaken_(d);
+  if (d.was === 'frist') return fristNeu_(d);
+  if (d.was === 'frist-weg') return fristWeg_(d);
   if (d.was === 'erinnerung') return erinnerung_(d);
   if (d.was === 'suche') { var tr = teil(function () { return suche_(String(d.q || '')); }); return tr.fehler ? { ok: false, fehler: 'intern', grund: tr.fehler } : { ok: true, treffer: tr }; }
   return { ok: false, fehler: 'was' };
@@ -274,6 +278,126 @@ function erinnerung_(d) {
   ev.removeAllReminders();
   ev.addPopupReminder(Math.max(0, Math.min(40320, Math.round(Number(d.vorher) || 0))));
   return { ok: true, id: ev.getId() };
+}
+/* ---------- Abgaben (ab 5.21) ----------
+   Moodle: Aufgaben mit Fälligkeit aus den belegten Kursen, „abgegeben“ aus dem Abgabestatus (15 Minuten zwischengespeichert).
+   Eigene Fristen: Skript-Eigenschaft ABGABEN_EIGENE, beim ersten Mal aus FRISTEN_START (Vorlesungspläne, Folien, Moodle; Stand 30.10.2026).
+   Abgehakt: ABGABEN_ERLEDIGT (Kennung → Datum), gilt auf allen Geräten. Kennt Moodle eine eigene Frist inzwischen selbst
+   (gleiches Fach, gleiche Nummer, sonst höchstens 1,5 Tage auseinander), zeigt die Liste nur die Moodle-Aufgabe.
+   Eigenschaften fassen höchstens 9 KB: darum begrenzte Listen. */
+var FRISTEN_START = [
+  ['f-sb2-a3', 'BW-A Sb2', 'Aufgabe 3', '2026-11-25', 'Einführung Sb2, Folie 21'],
+  ['f-sb1-a3', 'BW-A Sb1', 'Aufgabe 3', '2026-12-02', 'Moodle, Stand 30.10.'],
+  ['f-fd1-a3', 'FD1 Literaturdidaktik', 'Abgabeaufgabe 3: Literarisches Lernziel', '2026-12-09', 'Vorlesungsplan'],
+  ['f-sb2-a4', 'BW-A Sb2', 'Aufgabe 4', '2026-12-09', 'Einführung Sb2, Folie 21'],
+  ['f-sb1-a4', 'BW-A Sb1', 'Aufgabe 4', '2026-12-16', 'Moodle, Stand 30.10.'],
+  ['f-fd1-s2', 'FD1 Literaturdidaktik', 'Selbsteinschätzungsbogen 2', '2026-12-31', 'Vorlesungsplan'],
+  ['f-sb2-a5', 'BW-A Sb2', 'Aufgabe 5', '2027-01-13', 'Einführung Sb2, Folie 21'],
+  ['f-sb1-a5', 'BW-A Sb1', 'Aufgabe 5', '2027-01-20', 'Moodle, Stand 30.10.'],
+  ['f-fd1-a4', 'FD1 Literaturdidaktik', 'Abgabeaufgabe 4: Stundenverlaufsplan', '2027-01-27', 'Vorlesungsplan'],
+  ['f-bwa-anm', 'BW-A', 'In Goethe Campus anmelden: Teilnahme und Modulprüfung (1. bis 31.01.)', '2027-01-31', 'Moodle Sb1'],
+  ['f-fd1-s3', 'FD1 Literaturdidaktik', 'Selbsteinschätzungsbogen 3', '2027-02-07', 'Vorlesungsplan']];
+function json_(t, sonst) { try { return t ? JSON.parse(t) : sonst; } catch (e) { return sonst; } }
+function eigeneFristen_(p) {
+  var t = p.getProperty('ABGABEN_EIGENE');
+  if (t != null) return json_(t, []);
+  var start = FRISTEN_START.map(function (f) { return { id: f[0], fach: f[1], titel: f[2], faellig: f[3], quelle: f[4] }; });
+  p.setProperty('ABGABEN_EIGENE', JSON.stringify(start));
+  return start;
+}
+// „a3“ für Aufgabe oder Abgabeaufgabe 3, „s2“ für Selbsteinschätzungsbogen 2, sonst leer
+function abgabeNr_(t) {
+  var m = /(selbsteinsch|aufgabe|abgabe|übung|uebung|blatt)\D{0,25}?(\d{1,2})(?!\d)/i.exec(String(t || ''));
+  return m ? (/selbst/i.test(m[1]) ? 's' : 'a') + Number(m[2]) : '';
+}
+function gleicheAbgabe_(m, f) {
+  if (m.fach !== f.fach) return false;
+  var a = abgabeNr_(m.titel), b = abgabeNr_(f.titel);
+  if (a && b) return a === b;
+  return Math.abs(Date.parse(m.faellig) - Date.parse(f.faellig)) < 1.5 * 864e5;
+}
+function entitaeten_(t) { return String(t || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim(); }
+function abgabenMoodle_() {
+  var token = PropertiesService.getScriptProperties().getProperty('MOODLE_TOKEN');
+  if (!token) return [];
+  var cache = CacheService.getScriptCache(), alt = cache.get('abgaben-moodle');
+  if (alt) return JSON.parse(alt);
+  var info = moodle_(token, 'core_webservice_get_site_info'), jetzt = Date.now() / 1000, liste = [], status = 0;
+  var kurse = moodle_(token, 'core_enrol_get_users_courses', { userid: info.userid }).filter(function (k) { return k.visible !== 0 && (!k.enddate || k.enddate > jetzt - 60 * 86400) && !auslassen_(k.fullname + ' ' + k.shortname); });
+  if (kurse.length) {
+    var a = moodle_(token, 'mod_assign_get_assignments', { courseids: kurse.map(function (k) { return k.id; }) });
+    (a.courses || []).forEach(function (k) {
+      var fach = fach_(k.fullname + ' ' + k.shortname, k.shortname || k.fullname);
+      (k.assignments || []).forEach(function (as) {
+        if (!as.duedate || as.duedate < jetzt - 30 * 86400 || as.duedate > jetzt + 200 * 86400) return;
+        var x = { id: 'm' + as.id, titel: entitaeten_(as.name).slice(0, 120) || 'Aufgabe', fach: fach, faellig: new Date(as.duedate * 1000).toISOString(), url: MOODLE + '/mod/assign/view.php?id=' + as.cmid, quelle: 'Moodle' };
+        if (as.allowsubmissionsfromdate > jetzt) x.ab = new Date(as.allowsubmissionsfromdate * 1000).toISOString();
+        if (status++ < 25) try { // Abgabestatus: „submitted“ heißt abgegeben
+          var l = moodle_(token, 'mod_assign_get_submission_status', { assignid: as.id }).lastattempt || {}, sub = l.submission || l.teamsubmission || {};
+          if (sub.status === 'submitted') x.abgegeben = true;
+        } catch (e) { /* Status unbekannt: bleibt offen */ }
+        liste.push(x);
+      });
+    });
+  }
+  cache.put('abgaben-moodle', JSON.stringify(liste), 900);
+  return liste;
+}
+function abgaben_() {
+  var p = PropertiesService.getScriptProperties(), erledigt = json_(p.getProperty('ABGABEN_ERLEDIGT'), {}), eigene = eigeneFristen_(p), moodle = [], hinweis = '';
+  try { moodle = abgabenMoodle_(); } catch (e) { hinweis = 'Moodle: ' + String((e && e.message) || e).slice(0, 140); }
+  var liste = moodle.slice();
+  eigene.forEach(function (f) {
+    var dop = moodle.filter(function (m) { return gleicheAbgabe_(m, f); })[0];
+    if (dop) { if (erledigt[f.id] && !erledigt[dop.id]) erledigt[dop.id] = erledigt[f.id]; return; }
+    liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true });
+  });
+  var von = Date.now() - 30 * 864e5;
+  liste = liste.filter(function (x) { return Date.parse(x.faellig) >= von; });
+  liste.forEach(function (x) { x.erledigt = !!(x.abgegeben || erledigt[x.id]); });
+  liste.sort(function (a, b) { return Date.parse(a.faellig) - Date.parse(b.faellig); });
+  return { liste: liste, hinweis: hinweis };
+}
+function abgabeId_(id) { id = String(id || ''); return /^[a-z0-9-]{2,40}$/i.test(id) ? id : ''; }
+function sperre_(f) { var l = LockService.getScriptLock(); l.waitLock(10000); try { return f(); } finally { l.releaseLock(); } }
+// Eigene Fristen nach Fälligkeit speichern; passt die Liste nicht in eine Eigenschaft (höchstens 9 KB), fallen die frühesten weg
+function speichereFristen_(p, liste) {
+  liste.sort(function (a, b) { return Date.parse(a.faellig) - Date.parse(b.faellig); });
+  while (liste.length && JSON.stringify(liste).length > 8500) liste.shift();
+  p.setProperty('ABGABEN_EIGENE', JSON.stringify(liste));
+}
+function abhaken_(d) {
+  var id = abgabeId_(d.id);
+  if (!id) return { ok: false, fehler: 'eingabe' };
+  sperre_(function () {
+    var p = PropertiesService.getScriptProperties(), e = json_(p.getProperty('ABGABEN_ERLEDIGT'), {});
+    if (d.erledigt === false) delete e[id]; else e[id] = new Date().toISOString().slice(0, 10);
+    var k = Object.keys(e).sort(function (a, b) { return e[a] < e[b] ? -1 : e[a] > e[b] ? 1 : 0; });
+    while (k.length && JSON.stringify(e).length > 8500) delete e[k.shift()];
+    p.setProperty('ABGABEN_ERLEDIGT', JSON.stringify(e));
+  });
+  return { ok: true, abgaben: abgaben_() };
+}
+function fristNeu_(d) {
+  var titel = entitaeten_(d.titel).slice(0, 120), fach = entitaeten_(d.fach).slice(0, 60), datum = String(d.datum || '');
+  if (!titel || !/^\d{4}-\d\d-\d\d$/.test(datum) || isNaN(Date.parse(datum))) return { ok: false, fehler: 'eingabe' };
+  sperre_(function () {
+    var p = PropertiesService.getScriptProperties(), alt = Date.now() - 90 * 864e5;
+    var eigene = eigeneFristen_(p).filter(function (f) { return Date.parse(f.faellig) >= alt; });
+    eigene.push({ id: 'e' + Date.now().toString(36), fach: fach || 'Sonstiges', titel: titel, faellig: datum, quelle: 'eigene' });
+    speichereFristen_(p, eigene);
+  });
+  return { ok: true, abgaben: abgaben_() };
+}
+function fristWeg_(d) {
+  var id = abgabeId_(d.id);
+  if (!id) return { ok: false, fehler: 'eingabe' };
+  sperre_(function () {
+    var p = PropertiesService.getScriptProperties(), e = json_(p.getProperty('ABGABEN_ERLEDIGT'), {});
+    speichereFristen_(p, eigeneFristen_(p).filter(function (f) { return f.id !== id; }));
+    delete e[id]; p.setProperty('ABGABEN_ERLEDIGT', JSON.stringify(e));
+  });
+  return { ok: true, abgaben: abgaben_() };
 }
 // Einmal im Editor ausführen: Google fragt dann nach den neuen Rechten (Kalender, Gmail lesen). Ändert nichts.
 function meinTagFreigeben() {

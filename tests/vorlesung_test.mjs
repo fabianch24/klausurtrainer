@@ -49,7 +49,7 @@ ok(V.darfVersuchen({ ergebnis: "schon-da", grund: "Einordnung: entspricht Vorles
 // Arithmetik nur fürs KI-Material: Art und Nummer aus dem Dateinamen, Titel
 const art = (n) => V.nurKiArt(n) + ":" + (V.nurKiArt(n) === "v" ? V.nummerAusName(n) : V.uebungsNr(n));
 ok(art("05. Vorlesung – Stellenwertsysteme.pdf") === "v:5" && art("G1-A_WiSe26-27_V06_Grundr_Add_Sub_online.pdf") === "v:6" && art("04. Übung – Aufgabenblatt.pdf") === "ueb:4"
-  && art("WiSe_26-27_G1_ÜB04_Selbstkontrollaufgabe_Lösungsskizze.pdf") === "loe:4" && V.nurKiArt("V05_Vorlage_Punkte_buendeln.pdf") === null && V.nurKiArt("03. Übung – Feedbackaufgabe.docx") === null, "Arithmetik: Vorlesung, Aufgabenblatt, Lösungsskizze, Vorlagen bleiben weg");
+  && art("WiSe_26-27_G1_ÜB04_Selbstkontrollaufgabe_Lösungsskizze.pdf") === "loe:4" && V.nurKiArt("V05_Vorlage_Punkte_buendeln.pdf") === null && V.nurKiArt("03. Übung – Feedbackaufgabe.docx") === null && V.nurKiArt("Padberg Benz 2021 Didaktik der Arithmetik.pdf") === null, "Arithmetik: Vorlesung, Aufgabenblatt, Lösungsskizze; Vorlagen und Literatur bleiben weg");
 ok(V.titelAus("05. Vorlesung – Stellenwertsysteme.pdf", []) === "Stellenwertsysteme" && V.titelAus("G1-A_V06_online.pdf", ["  12  \nGrundrechenarten: Addition\n"]) === "Grundrechenarten: Addition", "Arithmetik: Titel aus Dateiname oder erster Folie");
 
 // Ganzer Lauf mit Web-App, Modellen und Folien zum Nachstellen
