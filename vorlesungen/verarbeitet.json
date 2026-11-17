@@ -194,10 +194,17 @@
   "1BJy-Jg8rqsK4bJZLrXU0NINM06G8_iQ1": {
    "name": "EV6_morpho1.pdf",
    "ort": "Eingang/FW1 Sprachwissenschaft",
-   "ergebnis": "fehler",
-   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Morphologie I",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fw1/v06.json",
+    "material/fw1-v06.k.txt"
+   ],
+   "grund": "21 Karten, 9 Fragen, 12 Aussagen, 0 Reihenfolgen · 0 beim Prüfen entfernt",
    "versuche": 3,
-   "zeit": "2026-11-16T22:55"
+   "zeit": "2026-11-17T09:45"
   },
   "1SgxkCWvqSlhmJ97tK-VKSf9SkdN0wnk1": {
    "name": "EV5_graphematik.pdf",
