@@ -1,0 +1,258 @@
+## F1
+Graphematik
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026/27
+
+ 1
+
+## F2
+Fragen?
+ 2
+
+## F3
+Wiederholung
+• Bestimmt die Silbenstruktur der folgenden Wörter (transkribiere
+ vorher): Schiff, Traum, Kippe, Blume
+
+ 3
+
+## F4
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• …den Unterschied zwischen Graphematik und Orthographie
+ erklären,
+• …verschiedene Schriftsysteme unterscheiden,
+• …die Begriffe Graph, Graphem, Allograph sicher anwenden,
+• …die zentralen Schreibprinzipien des Deutschen benennen und mit
+ Beispielen illustrieren.
+
+ 4
+
+## F5
+Grundlegendes
+
+## F6
+Graphematik vs. Orthografie
+
+Graphematik Orthografie
+beschreibt die Struktur und • ist das normierte
+Regularitäten des Regelsystem für das „richtige
+Schriftsystems einer Sprache, Schreiben“.
+nicht unbedingt durch
+Institutionen festgelegt.
+
+ 6
+
+## F7
+Logografische vs. phonografische Systeme
+
+Logografisch Phonografisch
+• Logogramme: Konzepte • Phonogramme: Bezug zur
+ werden durch Bilder Lautung:
+ repräsentiert (z. B. • Silbenschriften und
+ Chinesisch) Alphabetschriften
+• Kein Bezug zur Lautebene
+• Ergänzend auch in unserer
+ Schrift genutzt: & + @ ×
+
+ 7
+
+## F8
+Flache vs. tiefe Systeme
+Flache Tiefe
+• Sehr enger Bezug zwischen • unregelmäßige Beziehung
+ Laut und Buchstabe zwischen Laut und Buchstabe
+• Wort wird so ausgesprochen, • Aussprache nicht allein
+ wie es geschrieben wird anhand des Schriftbilds
+• Beispiele: Türkisch, Finnisch, erkennbar.
+ Georgisch ... • Beispiele: Französisch,
+ Englisch
+
+ 8
+
+## F9
+Aufgabe
+1. Was ist der Unterschied zwischen einem Graph und einem
+ Graphem? Nenne Beispiele.
+
+2. Wie nennt man folgende Realisierungsvarianten: <schön>,
+ <schoen>? Nenne weitere.
+
+3. Finde weitere Beispiele für Allographen im Deutschen.
+ 9
+
+## F10
+Graph vs. Graphem
+• Graph: konkrete schriftliche Realisierung (im Prinzip ein Buchstabe)
+• Graphem: kleinste bedeutungsunterscheidende Einheit der Schrift
+ (Nachweis erfolgt durch Minimalpaare)
+ • Notation: <>
+ • ABER: Graphem ≠ Laut, denn nicht alle Laute entsprechen einem
+ (einfachen) Graphem; z.B. komplexe Grapheme (<ch> in lachen oder
+ <sch> in Schule)
+• Allograph: verschiedene Realisierungen eines Graphems
+ ◦ z. B. <ü>/<ue>, Groß- und Kleinbuchstaben
+ ◦ ≠ Bedeutungsunterschied
+ 10
+
+## F11
+Komplexe Beziehungen zwischen Phonemen und Graphemen
+ /a:/ <a> Wal, <aa> Saal, <ah> kahl
+ /a/ <a> matt
+ /e:/ <e> Met, <ee> Beet, <eh> Wehr
+ /ə/ <e> Matte
+ /E/ <e> Bett, <ä> Wässerchen
+ /I/ <i> Mitte, <ie> Viertel
+ /i:/ <i> Kino, <ie> vier, <ieh> sieh, <ih> ihr
+ /O/ <o> Post
+ /o:/ <o> rot, <oo> Boot, <oh> Sohle
+ /ø/ <ö> böse, <öh> Möhre
+ /oe/ <ö> Böschung
+ 11
+
+## F12
+Grapheme des Deutschen
+
+<a> <b> <c> <d> <e> <f> <g> <h> <i> <j> <k>
+<l> <m> <n> <o> <p> <r> <s> <t> <u> <v> <w>
+<x> <y> <z> <ä> <ö> <ü> <ß> <qu> <ch> <sch>
+
+ 12
+
+## F13
+Aufgabe
+1. Wie wird in der Schriftsprache zwischen Vokallängen
+ unterschieden?
+
+ 13
+
+## F14
+Vokalschreibung im Deutschen
+
+Die Unterscheidung zwischen Kurz- und Langvokal wird in der
+deutschen Schrift nicht (nur) über den Vokal selbst, sondern
+über den Kontext erzielt. Ggf. werden Langvokale durch
+Dehnungzeichen markiert und Kurzvokale durch
+Doppelkonsonanz.
+• Dehnung: Saat, Boot
+• Doppelkonsonanz (für fast alle): Mitte, Sonne
+• H, ie, ah, uh: als Kontextzeichen
+ 14
+
+## F15
+Aufgabe
+Kreuze die Wörter an mit Dehnungs-H.
+o Hohl
+o Mich
+o Bahnbrechend
+o Bahn
+o Brechen
+o Haus
+
+ 15
+
+## F16
+Aufgabe
+ Wie viele Buchstaben, Phoneme und wie viele Grapheme
+enthalten die Wörter
+ Summe, Strophe und Bahnverkehr?
+
+ 16
+
+## F17
+Lösung
+ Wie viele Buchstaben, Phoneme und wie viele Grapheme
+enthalten die Wörter
+ Summe, Strophe und Bahnverkehr?
+
+ Summe → 5B, 4P, 4G
+ Strophe → 7B, 6P, 5G
+ Bahnverkehr →11B, 9P, 9G
+
+ 17
+
+## F18
+Schreibprinzipien
+
+## F19
+Schreibprinzipien
+1. Phonographisches Prinzip: Schrift soll Lautung anzeigen
+2. Morphologisches Prinzip: hat das Ziel die verschiedenen
+ Vorkommen eines Wortes gleich zu schreiben (“Schemakonstanz”).
+3. Etymologisches Prinzip: Herkunftsschreibung bei entlehnten
+ Wörtern.
+4. Ästhetisches Prinzip: Vermeidung unklarer Formen
+5. Syntaktisches Prinzip: die Schrift soll Bezug auf Wortarten und
+ Funktionen von Wörtern im Satz nehmen.
+6. Pragmatisches
+ 19
+
+## F20
+Aufgabe
+Ordnet Prinzipien zu. Welches Prinzip dominiert?
+1. Bild - Bilder
+2. Fotografie vs. Photographie
+3. Ihr in „Ich danke Ihnen“
+4. Bahn vs. Bann
+5. Wringen (Nomen) vs. wringen (Verb)
+
+ 20
+
+## F21
+Lösung
+Ordnet Prinzipien zu. Welches Prinzip dominiert?
+1. Bild – Bilder > morphologisches
+2. Fotografie vs. Photographie > ästhetisches
+ (etymologisches)
+3. Ihr in „Ich danke Ihnen“ > pragmatisches
+4. Bahn vs. Bann > phonographisch
+5. Wringen (Nomen) vs. wringen (Verb) > syntaktisch
+
+ 21
+
+## F22
+Aufgabe
+Analysiert die folgenden Wörter nach ihren Graphemen und dem
+zugrunde liegenden Prinzip:
+ • Woche
+ • Hemd
+ • Partys
+ • Phänotyp
+Fragen zur Analyse:
+ 1. Wie viele Grapheme sind enthalten?
+ 2. Welches Prinzip bestimmt die Schreibung?
+ 3. Gibt es Abweichungen von der Lautstruktur?
+ 22
+
+## F23
+Lösung
+Analysiert die folgenden Wörter nach ihren Graphemen und dem
+zugrunde liegenden Prinzip:
+ • Woche → <ch> ist ein Graphem
+ • Hemd → mit <d> wegen dem morphologischen Prinzip
+ • Partys → Großschreibung wegen syntaktischem Prinzip, <y>
+ wegen morphologischem Prinzip
+ • Phänotyp → etymologisches Prinzip, <ph> als ein Graphem
+
+ 23
+
+## F24
+Zusammenfassung
+Heute habt ihr gelernt:
+• Schrift als System mit eigenen Regeln zu verstehen,
+• Grapheme, Allographe und Buchstaben zu unterscheiden,
+• verschiedene Schreibprinzipien des Deutschen anzuwenden,
+• den Zusammenhang von Phonologie und Graphematik zu reflektieren.
+
+Merke:
+Die Schrift ist kein bloßes Abbild der Lautsprache – sie ist ein eigenes,
+strukturiertes Zeichensystem.
+
+ 24
+
+## F25
+Danke, dass ihr gekommen seid!
+Schönes Wochenende!
+Nächste Woche: Morphologie
+
+ 25

@@ -198,6 +198,36 @@
    "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "versuche": 3,
    "zeit": "2026-11-16T22:55"
+  },
+  "1SgxkCWvqSlhmJ97tK-VKSf9SkdN0wnk1": {
+   "name": "EV5_graphematik.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "schon-da",
+   "nr": 5,
+   "grund": "gleiche Folien wie Vorlesung 5",
+   "versuche": 0,
+   "zeit": "2026-11-17T00:18"
+  },
+  "1rzdZzGBw3F5XruAbgzQh1-7TtzLpSkxE": {
+   "name": "3. Tut_Phonologie Prozesse Silbe Sonorarität.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 3 ist schon im KI-Material",
+   "versuche": 0,
+   "zeit": "2026-11-17T00:18"
+  },
+  "19rDGBaApmGEN_3L1UnvrrBExXAdL8DVB": {
+   "name": "4. Tut_Graphematik.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "tutorium",
+   "nr": 4,
+   "dateien": [
+    "material/fw1tut-v04.k.txt"
+   ],
+   "neu": true,
+   "grund": "Tutorium 4 ins KI-Material",
+   "versuche": 0,
+   "zeit": "2026-11-17T00:19"
   }
  }
 }
