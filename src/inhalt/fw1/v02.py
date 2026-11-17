@@ -30,7 +30,7 @@ Artikulation :: Mund- und Nasenraum formen den Laut
 
 - Die **Glottis** (Stimmritze) ist die Öffnung zwischen den Stimmlippen (F21). Das **Ansatzrohr** sind die Luftwege oberhalb des Kehlkopfs (F18).
 - **Vokal**: Ansatzrohr offen, die Luft strömt ungehindert. **Konsonant**: Verengung oder Verschluss (F23–24).
-- Das **IPA** schreibt Laute eindeutig in eckigen Klammern. Buchstaben können das nicht: Man**ie** – Fol**ie**, Ra**d** – Ra**t** (F30–31).
+- Das **IPA** (Internationales Phonetisches Alphabet) schreibt Laute eindeutig in eckigen Klammern. Buchstaben können das nicht: Man**ie** – Fol**ie**, Ra**d** – Ra**t** (F30–31).
 
 ### Konsonanten
 - Drei Parameter: **Artikulationsart**, **Artikulationsort**, **Stimmhaftigkeit** (F33).
@@ -64,28 +64,12 @@ glottal :: `h ʔ`
 ### Vokale
 - Das Deutsche hat **17 Vokale**, nicht nur die acht Buchstaben, dazu Diphthonge wie `[aɪ]`, `[aʊ]`, `[ɔʏ]` (F43).
 
-:::feld Die 17 Vokale des Deutschen im Vokaltrapez (Symbole aus F43, Lage wie in der IPA-Tabelle auf F45)
-form: trapez
-x: vorne | zentral | hinten
-y: hoch | halbhoch | obermittelhoch | mittel | untermittelhoch | halbtief | tief
-9 0 iː
-21 0 yː
-15 17 ɪ
-27 17 ʏ
-10 33 eː
-23 33 øː
-17 67 ɛ ɛː
-35 67 œ
-50 50 ə
-55 83 ɐ
-19 100 a aː
-92 0 uː
-80 17 ʊ
-92 33 oː
-92 67 ɔ
+:::vokaltrapez Vokaltrapez wie auf F45: farbig die 17 Vokale des Deutschen (F43), grau weitere IPA-Vokale
+farbig: iː yː ɪ ʏ eː øː ɛ ɛː œ ə ɐ a aː uː ʊ oː ɔ
 :::
 
-- Bei Paaren steht rechts der **gerundete** Vokal, zum Beispiel `[iː]` und `[yː]` (F45). `[ɛ]` und `[ɛː]` sowie `[a]` und `[aː]` stehen an derselben Stelle, das Zeichen `ː` markiert die Länge.
+- Lesen wie auf der Folie: Bei Paaren steht links vom Punkt der ungerundete, rechts der **gerundete** Vokal, zum Beispiel `[iː]` und `[yː]` (F45). Das Zeichen `ː` markiert die Länge: `[ɛ]` und `[ɛː]` sowie `[a]` und `[aː]` stehen an derselben Stelle.
+- Achtung, die Quellen unterscheiden sich beim a: In der IPA-Tabelle (F45) steht `[a]` vorne unten, das Tutorium 1 (F23) nennt `[aː]` einen **tiefen Zentralvokal**.
 
 | Parameter | Gegensatz | Beispiel |
 |---|---|---|

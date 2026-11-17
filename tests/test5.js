@@ -188,6 +188,18 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await page.screenshot({ path: OUT + '/t-1-recap.png', fullPage: true });
   await page.click(k('gelesen')); await page.waitForSelector('.einheit');
   ok((await page.textContent(k('xp-heute'))).startsWith('5/'), 'Recap gelesen: +5 XP');
+  // Vokaltrapez wie Folie 45: 11 Punkte auf den Linien, 15 farbige Stellen für die 17 deutschen Vokale, 13 graue IPA-Vokale
+  const vt = await page.evaluate(() => {
+    const w = document.createElement('div'); w.className = 'md'; document.body.append(w);
+    const f = window.__kt.grafikAusText(':::vokaltrapez Test\nfarbig: iː yː ɪ ʏ eː øː ɛ ɛː œ ə ɐ a aː uː ʊ oː ɔ\n:::'); w.append(f);
+    const alt = window.__kt.grafikAusText(':::feld Alt\nform: trapez\n9 0 iː\n19 100 a aː\n:::'); w.append(alt);
+    const t = [...f.querySelectorAll('text')];
+    const r = { punkte: f.querySelectorAll('circle').length, farbig: t.filter((x) => x.getAttribute('fill') === 'var(--fach)').length,
+      grau: t.filter((x) => x.getAttribute('fill') === 'var(--tinte-3)' && x.getAttribute('font-family')).length,
+      eps: t.some((x) => x.textContent === 'ɛ ɛː'), altWirdTrapez: !!alt.querySelector('svg.vokaltrapez') };
+    w.remove(); return r;
+  });
+  ok(vt.punkte === 11 && vt.farbig === 15 && vt.grau === 13 && vt.eps && vt.altWirdTrapez, 'Vokaltrapez wie Folie 45 (' + JSON.stringify(vt) + ')');
   ok(await page.locator(k('st-fw1-spr-1-ue') + '.fertig').count() === 1, 'Recap-Station ist erledigt');
   // Karten-Lektion (6 neue Karten, je dreimal gewusst, dazu Paare)
   await oeffne(page, 'st-fw1-spr-1-k1'); await page.waitForSelector('.kkarte');

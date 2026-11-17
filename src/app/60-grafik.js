@@ -4,7 +4,7 @@
      :::typ Bildunterschrift
      …Zeilen…
      :::
-   Grafik-Typen: kette, reihe, baum, matrix, stufen, zeit, vergleich, dreieck, kreis, silbe, feld. */
+   Grafik-Typen: kette, reihe, baum, matrix, stufen, zeit, vergleich, dreieck, kreis, silbe, feld, vokaltrapez. */
 const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const inlineHtml = (x) => esc(x)
   .replace(/`([^`]+)`/g, '<span class="ipa">$1</span>')
@@ -145,6 +145,9 @@ const GRAFIK = {
       else if (/^form:\s*trapez/i.test(t)) trapez = true;
       else { const m = t.match(/^(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)\s+(.*)$/); if (m) punkte.push([+m[1], +m[2], m[3]]); }
     }
+    // Ein Trapez nur aus IPA-Vokalen zeichnet die Folie nach (vokaltrapez); die Koordinaten braucht es dann nicht.
+    const zeichen = punkte.flatMap((p) => p[2].split(/\s+/)).filter(Boolean);
+    if (trapez && zeichen.length && zeichen.every((z) => IPA_ORT[vokalBasis(z)])) return GRAFIK.vokaltrapez(["farbig: " + zeichen.join(" ")]);
     const py = (y) => Y0 + (y / 100) * (Y1 - Y0), links = (y) => (trapez ? X0 + (y / 100) * SCHRAEG * (X1 - X0) : X0);
     const px = (x, y) => links(y) + (x / 100) * (X1 - links(y));
     // Der Umriss hat oben und unten etwas Rand, damit Zeichen der obersten und untersten Reihe nicht auf dem Strich sitzen.
@@ -157,7 +160,63 @@ const GRAFIK = {
     for (const [x, y, t] of punkte) g.append(svgText(px(x, y), py(y) + 6, t, { "font-size": 17, "font-family": "var(--font-ipa)", fill: "var(--fach)", "font-weight": 700 }));
     return h("div", { class: "scroll" }, g);
   },
+  // Vokaltrapez genau wie die IPA-Tabelle der Vorlesung (FW1, Vorlesung 2, Folie 45; ebenso Tutorium 1, Folie 23):
+  // Punkte auf den Linien, links vom Punkt der ungerundete, rechts der gerundete Vokal, Zungenhöhe rechts, Zungenlage oben.
+  // "farbig: iː yː ɪ …" hebt diese Vokale in der Fachfarbe hervor (Längenzeichen stehen am Platz des Grundzeichens),
+  // alle anderen Zeichen der Folie bleiben grau. Ohne "farbig:" sind alle Zeichen farbig.
+  vokaltrapez(zeilen) {
+    const XF = 28, W = 206, Y0 = 60, STUFE = 29, LX = 264;
+    const X = (t) => XF + t * W, Y = (r) => Y0 + r * STUFE;
+    const g = s("svg", { viewBox: "0 0 360 256", width: 360, role: "img", class: "vokaltrapez" });
+    const farbig = new Map(); let alle = true;
+    for (const z of zeilen) {
+      const m = z.trim().match(/^farbig:\s*(.*)$/i); if (!m) continue;
+      alle = false;
+      for (const v of m[1].split(/\s+/).filter(Boolean)) { const b = vokalBasis(v); if (!IPA_ORT[b]) continue; if (!farbig.has(b)) farbig.set(b, []); if (!farbig.get(b).includes(v)) farbig.get(b).push(v); }
+    }
+    const linie = (x1, y1, x2, y2) => g.append(s("line", { x1, y1, x2, y2, stroke: "currentColor", "stroke-width": 1.3, "stroke-linecap": "round" }));
+    // Umriss und Hilfslinien wie auf der Folie: vordere Kante schräg, zentrale Linie schräg, hintere Kante senkrecht.
+    linie(X(0), Y(0), X(IPA_VORNE(6)), Y(6)); linie(X(1), Y(0), X(1), Y(6)); linie(X(IPA_MITTE(0)), Y(0), X(IPA_MITTE(6)), Y(6));
+    for (const r of [0, 2, 4, 6]) linie(X(IPA_VORNE(r)), Y(r), X(1), Y(r));
+    const schrift = (b) => {
+      const an = alle || farbig.has(b);
+      return { text: alle ? b : (farbig.get(b) || [b]).join(" "), stil: { "font-family": "var(--font-ipa)", "font-size": an ? 17 : 15, "font-weight": an ? 700 : 400,
+        fill: an ? "var(--fach)" : "var(--tinte-3)", stroke: "var(--blatt-2)", "stroke-width": 6, "stroke-linejoin": "round", "paint-order": "stroke" } };
+    };
+    for (const [b, [r, t, seite]] of Object.entries(IPA_ORT)) {
+      const x = X(t), y = Y(r) + 6, { text, stil } = schrift(b);
+      if (seite === "l") g.append(svgText(x - 6, y, text, { ...stil, "text-anchor": "end" }));
+      else if (seite === "r") g.append(svgText(x + 6, y, text, { ...stil, "text-anchor": "start" }));
+      else g.append(svgText(x, y, text, stil));
+    }
+    for (const [r, t] of IPA_PUNKTE) g.append(s("circle", { cx: X(t), cy: Y(r), r: 2.7, fill: "currentColor" }));
+    const klein = { "font-size": 9.5, fill: "var(--tinte-3)" }, kopf = { "font-size": 9.5, "font-weight": 700, "letter-spacing": "0.08em", fill: "var(--tinte-2)" };
+    g.append(svgText(X(IPA_MITTE(0)), 12, "ZUNGENLAGE", kopf), svgText(LX, 12, "ZUNGENHÖHE", { ...kopf, "text-anchor": "start" }));
+    [["vorne", "(front)", X(0) - 14, "start"], ["zentral", "(central)", X(IPA_MITTE(0)), "middle"], ["hinten", "(back)", X(1), "middle"]].forEach(([de, en, x, a]) =>
+      g.append(svgText(x, 27, de, { "font-size": 12, "font-weight": 700, "text-anchor": a }), svgText(x, 39, en, { ...klein, "text-anchor": a })));
+    IPA_HOEHE.forEach(([de, en], r) => {
+      g.append(svgText(LX, Y(r) + 4, de, { "font-size": 11.5, "text-anchor": "start", fill: "var(--tinte-2)" }));
+      if (en) g.append(svgText(LX, Y(r) + 15, en, { ...klein, "text-anchor": "start" }));
+    });
+    return h("div", { class: "scroll" }, g);
+  },
 };
+// Lage der Vokale im Trapez, am Bild von Folie 45 abgemessen. Zeile r: 0 hoch … 6 tief. t: Anteil der oberen Kante,
+// von der vorderen oberen Ecke (0) bis zur hinteren Kante (1). Seite: l = links vom Punkt, r = rechts vom Punkt, m = frei.
+const IPA_VORNE = (r) => (0.464 * r) / 6, IPA_MITTE = (r) => 0.469 + 0.0525 * r;
+const IPA_PUNKTE = [[0, IPA_VORNE(0)], [0, IPA_MITTE(0)], [0, 1], [2, IPA_VORNE(2)], [2, IPA_MITTE(2)], [2, 1], [4, IPA_VORNE(4)], [4, IPA_MITTE(4)], [4, 1], [6, IPA_VORNE(6)], [6, 1]];
+const IPA_ORT = (() => {
+  const o = {}, paar = (r, t, a, b) => { o[a] = [r, t, "l"]; o[b] = [r, t, "r"]; };
+  paar(0, IPA_VORNE(0), "i", "y"); paar(0, IPA_MITTE(0), "ɨ", "ʉ"); paar(0, 1, "ɯ", "u");
+  paar(2, IPA_VORNE(2), "e", "ø"); paar(2, IPA_MITTE(2), "ɘ", "ɵ"); paar(2, 1, "ɤ", "o");
+  paar(4, IPA_VORNE(4), "ɛ", "œ"); paar(4, IPA_MITTE(4), "ɜ", "ɞ"); paar(4, 1, "ʌ", "ɔ");
+  paar(6, IPA_VORNE(6), "a", "ɶ"); paar(6, 1, "ɑ", "ɒ");
+  for (const [r, t, z] of [[1, 0.196, "ɪ"], [1, 0.275, "ʏ"], [1, 0.826, "ʊ"], [3, 0.621, "ə"], [5, 0.29, "æ"], [5, 0.71, "ɐ"]]) o[z] = [r, t, "m"];
+  return o;
+})();
+const IPA_HOEHE = [["hoch", "(close)"], ["halbhoch"], ["obermittelhoch", "(close-mid)"], ["mittel"], ["untermittelhoch", "(open-mid)"], ["halbtief"], ["tief", "(open)"]];
+// Grundzeichen eines Vokals: ohne Längen- und Halblängenzeichen, auch wenn statt ː ein Doppelpunkt getippt wurde.
+const vokalBasis = (v) => String(v).replace(/[ːˑ:]/g, "").replace(/^\[|\]$/g, "");
 function grafik(typ, titel, zeilen) {
   const bau = GRAFIK[typ]; if (!bau) return null;
   let inhalt; try { inhalt = bau(zeilen.filter((z) => z.trim())); } catch (e) { return null; }
