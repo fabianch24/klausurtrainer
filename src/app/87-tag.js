@@ -4,7 +4,8 @@
    Termine der nächsten Tage aus Google Kalender, ungelesene Mails (nur Absender und Betreff, nichts wird als gelesen markiert),
    neue Dateien im Studium-Eingang und Suche in Drive › Studium. „Erinnerung eintragen“ legt einen Termin mit Benachrichtigung
    im Google-Kalender an. Auf dem iPhone erinnert die Kalender-App, wenn das Google-Konto dort eingerichtet ist; für
-   iCloud-Erinnerungen gibt es keine offizielle Schnittstelle. Der letzte Stand liegt in localStorage „kt-tag“ (schneller Start, offline). */
+   iCloud-Erinnerungen gibt es keine offizielle Schnittstelle. Der letzte Stand liegt in localStorage „kt-tag“ (schneller Start, offline).
+   Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar; gespeichert im Google-Skript, gleich auf allen Geräten. */
 const BRUECKE = "https://script.google.com/macros/s/AKfycbw8qGL_2ooRcPt2hhEBnpM047w_ORZHtj9-3R-qmagGQlj9CbOYD6IGIU1biz3Vfeib/exec";
 S.tag = { daten: ls.get("kt-tag", null), laedt: false, fehler: null, sendet: false, meldung: null, q: "", treffer: null, sucht: false };
 const tagSichtbar = () => !!(S.cloud && S.uid && kiVoll());
@@ -35,7 +36,7 @@ async function tagLaden(still) {
   if (!still) renderWennRuhig();
   try {
     const j = await brueckeRuf({ was: "tag" });
-    S.tag.daten = { termine: j.termine, mails: j.mails, eingang: j.eingang, stand: j.stand || new Date(jetzt()).toISOString() };
+    S.tag.daten = { abgaben: j.abgaben, termine: j.termine, mails: j.mails, eingang: j.eingang, stand: j.stand || new Date(jetzt()).toISOString() };
     ls.set("kt-tag", S.tag.daten);
   } catch (e) { S.tag.fehler = e.meldung || "Fehler beim Laden."; }
   S.tag.laedt = false; renderWennRuhig();
@@ -67,6 +68,85 @@ function terminListe(termine) {
       h("span", { class: "tag-punkt", style: "background:" + (/^#[0-9a-f]{3,8}$/i.test(t.farbe || "") ? t.farbe : "var(--fach)") }),
       h("span", { class: "mono tag-zeit" }, t.ganz ? "ganztags" : tagUhr(t.von)),
       h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(t.t)), t.ort || t.kal ? h("span", { class: "mini leise" }, umbrechbar([t.ort, t.kal].filter(Boolean).join(" · "))) : null))))));
+}
+// Abgaben (ab 5.21): Fristen aus Moodle und eigene, abhakbar. Gespeichert im Google-Skript, damit es auf allen Geräten gleich ist.
+const FACH_ANZEIGE = { "BW-A Sb1": "Bildungswissenschaften · Sb1", "BW-A Sb2": "Bildungswissenschaften · Sb2", "BW-A": "Bildungswissenschaften",
+  "FD1 Literaturdidaktik": "Literaturdidaktik", "FW1 Sprachwissenschaft": "Sprachwissenschaft", "G1 Arithmetik": "Arithmetik" };
+const FRIST_FAECHER = ["BW-A Sb1", "BW-A Sb2", "FD1 Literaturdidaktik", "FW1 Sprachwissenschaft", "G1 Arithmetik", "Sonstiges"];
+const fachAnzeige = (f) => FACH_ANZEIGE[f] || f || "Sonstiges";
+const fachFarbe = (f) => (/^BW-A/.test(f || "") ? " fach-bwa" : /^FD1/.test(f || "") ? " fach-fd1" : /^FW1/.test(f || "") ? " fach-fw1" : /^G1/.test(f || "") ? " fach-g1" : "");
+const fristKey = (f) => (/^\d{4}-\d\d-\d\d$/.test(f) ? f : lokalerTag(Date.parse(f)));
+const fristTage = (f) => Math.round((Date.parse(fristKey(f) + "T12:00:00") - Date.parse(lokalerTag(jetzt()) + "T12:00:00")) / 864e5);
+function fristWann(x) {
+  const n = fristTage(x.faellig);
+  return n === 0 ? "heute fällig" : n === 1 ? "morgen fällig" : n > 1 ? "in " + n + " Tagen" : n === -1 ? "seit gestern überfällig" : "seit " + -n + " Tagen überfällig";
+}
+const fristDatum = (x) => new Date(fristKey(x.faellig) + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }) + (/T/.test(x.faellig) ? ", " + tagUhr(x.faellig) + " Uhr" : "");
+const abgabenListe = () => { const a = S.tag.daten && S.tag.daten.abgaben; return a && Array.isArray(a.liste) ? a.liste : null; };
+function abgabenSetzen(j) { if (j && j.abgaben && Array.isArray(j.abgaben.liste)) { S.tag.daten = { ...(S.tag.daten || {}), abgaben: j.abgaben }; ls.set("kt-tag", S.tag.daten); } }
+async function abhaken(x, an) {
+  if (S.tag.hakt) return;
+  S.tag.hakt = x.id; S.tag.abMeldung = null; x.erledigt = an; render();
+  try { abgabenSetzen(await brueckeRuf({ was: "abhaken", id: x.id, erledigt: an })); }
+  catch (e) { x.erledigt = !an; S.tag.abMeldung = { fehler: true, text: e.meldung }; }
+  S.tag.hakt = null; render();
+}
+async function fristEintragen(form) {
+  const d = Object.fromEntries(new FormData(form));
+  if (!String(d.titel || "").trim() || !d.datum) { S.tag.abMeldung = { fehler: true, text: TAG_FEHLER.eingabe }; return render(); }
+  S.tag.fristSendet = true; S.tag.abMeldung = null; render();
+  try {
+    abgabenSetzen(await brueckeRuf({ was: "frist", titel: d.titel, fach: d.fach, datum: d.datum }));
+    S.tag.abMeldung = { fehler: false, text: "Eingetragen: „" + String(d.titel).trim() + "“, fällig " + tagName(d.datum) + "." };
+    S.tag.fristEntwurf = null; S.tag.fristAuf = false;
+  } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; S.tag.fristEntwurf = d; }
+  S.tag.fristSendet = false; render();
+}
+async function fristWeg(x) {
+  if (S.tag.hakt) return;
+  S.tag.hakt = x.id; S.tag.abMeldung = null; render();
+  try { abgabenSetzen(await brueckeRuf({ was: "frist-weg", id: x.id })); } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; }
+  S.tag.hakt = null; render();
+}
+function abgabeZeile(x) {
+  const n = fristTage(x.faellig), offen = !x.erledigt, k = "abg-" + x.id;
+  return h("div", { class: "abgabe" + fachFarbe(x.fach) + (offen ? (n < 0 ? " ueber" : "") : " erledigt"), "data-k": k },
+    h("input", { type: "checkbox", id: k + "-c", class: "abgabe-haken", "data-k": k + "-haken", checked: !!x.erledigt, disabled: !!x.abgegeben || !!S.tag.hakt, onchange: (ev) => abhaken(x, ev.target.checked) }),
+    h("label", { class: "dehn stapel", for: k + "-c", style: "gap:1px" },
+      h("span", { class: "fett" }, umbrechbar(x.titel)),
+      h("span", { class: "mini leise" }, fachAnzeige(x.fach) + " · " + fristDatum(x)),
+      offen ? h("span", { class: "klein" + (n < 0 ? " fehler" : n <= 3 ? " fett" : " leise") }, fristWann(x) + (x.ab && Date.parse(x.ab) > jetzt() ? " · abgeben ab " + tagName(lokalerTag(Date.parse(x.ab))) : ""))
+        : h("span", { class: "mini ok-text" }, x.abgegeben ? "In Moodle abgegeben" : "Erledigt")),
+    x.url ? h("a", { class: "knopf klein zweit abgabe-knopf", href: x.url, target: "_blank", rel: "noopener", "aria-label": "In Moodle öffnen: " + x.titel }, "Moodle") : null,
+    x.eigen && x.erledigt ? h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": k + "-weg", disabled: !!S.tag.hakt, "aria-label": "Aus der Liste nehmen: " + x.titel, title: "Aus der Liste nehmen", onclick: () => fristWeg(x) }, ic("x")) : null);
+}
+function abgabenTeil() {
+  const a = S.tag.daten && S.tag.daten.abgaben, liste = abgabenListe(), e = S.tag.fristEntwurf || {};
+  const offen = (liste || []).filter((x) => !x.erledigt), fertig = (liste || []).filter((x) => x.erledigt).reverse();
+  const inhalt = teilFehler(a) ? h("p", { class: "fehler klein" }, "Abgaben nicht lesbar.")
+    : !a ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
+    : !liste ? h("p", { class: "klein leise" }, "Abgaben kommen mit der neuen Version des Google-Skripts.")
+    : h("div", { class: "stapel", style: "gap:8px" },
+      offen.length ? offen.map(abgabeZeile) : h("p", { class: "klein leise" }, "Alles erledigt, nichts offen."),
+      fertig.length ? h("details", { class: "abgabe-mehr", open: S.tag.erledigtAuf || null, ontoggle: (ev) => { S.tag.erledigtAuf = ev.currentTarget.open; } },
+        h("summary", { class: "klein fett", "data-k": "abg-erledigt" }, "Erledigt (" + fertig.length + ")"),
+        h("div", { class: "stapel", style: "gap:8px;margin-top:8px" }, fertig.map(abgabeZeile))) : null);
+  const form = h("details", { class: "abgabe-mehr", open: S.tag.fristAuf || null, ontoggle: (ev) => { S.tag.fristAuf = ev.currentTarget.open; } },
+    h("summary", { class: "klein fett", "data-k": "abg-neu" }, "Eigene Frist eintragen"),
+    h("form", { class: "stapel tag-form", style: "margin-top:8px", "data-k": "abg-form", oninput: (ev) => { S.tag.fristEntwurf = Object.fromEntries(new FormData(ev.currentTarget)); }, onsubmit: (ev) => { ev.preventDefault(); fristEintragen(ev.currentTarget); } },
+      h("label", { class: "stapel", style: "gap:4px" }, h("span", { class: "klein fett" }, "Was?"), h("input", { class: "eingabe", name: "titel", "data-k": "abg-was", maxlength: "120", placeholder: "z. B. Feedbackaufgabe 4", value: e.titel || "", required: true })),
+      h("div", { class: "eingabe-zeile" },
+        h("label", { class: "stapel", style: "gap:4px;flex:1 1 160px" }, h("span", { class: "klein fett" }, "Fach"),
+          h("select", { class: "eingabe", name: "fach", "data-k": "abg-fach" }, FRIST_FAECHER.map((f) => h("option", { value: f, selected: (e.fach || "G1 Arithmetik") === f ? true : null }, fachAnzeige(f))))),
+        h("label", { class: "stapel", style: "gap:4px;flex:1 1 140px" }, h("span", { class: "klein fett" }, "Fällig am"), h("input", { class: "eingabe", type: "date", name: "datum", "data-k": "abg-datum", value: e.datum || lokalerTag(jetzt() + 7 * 864e5), required: true }))),
+      h("div", null, h("button", { class: "knopf", type: "submit", "data-k": "abg-eintragen", disabled: S.tag.fristSendet }, S.tag.fristSendet ? "Trage ein …" : "Frist eintragen"))));
+  return h("section", { class: "blatt stapel", "data-k": "tag-abgaben" },
+    h("h2", { class: "tag-titel" }, ic("check"), "Abgaben", offen.length ? h("span", { class: "marker" }, offen.length + " offen") : null),
+    a && a.hinweis ? h("p", { class: "mini leise" }, "Moodle ist gerade nicht erreichbar. Du siehst deine eigenen Fristen.") : null,
+    inhalt,
+    S.tag.abMeldung ? h("p", { class: "klein " + (S.tag.abMeldung.fehler ? "fehler" : "ok-text"), "data-k": "abg-meldung", role: "status" }, S.tag.abMeldung.text) : null,
+    liste ? form : null,
+    h("p", { class: "mini leise" }, "Aus Moodle mit Fälligkeit und deine eigenen Fristen. Abgehakt gilt auf allen Geräten, in Moodle Abgegebenes hakt sich selbst ab."));
 }
 async function erinnerungEintragen(form) {
   const d = Object.fromEntries(new FormData(form));
@@ -126,7 +206,7 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  return [kopf, termine, erinnerung, post, eingang, suche];
+  return [kopf, abgabenTeil(), termine, erinnerung, post, eingang, suche];
 }
 // Kurzer Blick auf der Startseite (nur für Fabian): nächster Termin und ungelesene Mails
 function tagKarte() {
@@ -134,11 +214,12 @@ function tagKarte() {
   tagFrisch(15);
   const d = S.tag.daten || {}, termine = Array.isArray(d.termine) ? d.termine : [], jetztMs = jetzt();
   const naechster = termine.find((t) => (t.ganz ? (t.tag || "") >= lokalerTag(jetztMs) : Date.parse(t.bis) > jetztMs));
-  const ungelesen = d.mails && !d.mails.fehler ? d.mails.ungelesen || 0 : null;
+  const ungelesen = d.mails && !d.mails.fehler ? d.mails.ungelesen || 0 : null, ab = (abgabenListe() || []).find((x) => !x.erledigt);
   return h("button", { class: "blatt flach tag-karte", type: "button", "data-k": "tag-karte", onclick: () => geh("tag") },
     h("div", { class: "ic-box" }, ic("kalender")),
     h("div", { class: "stapel dehn", style: "gap:2px;text-align:left" },
       h("span", { class: "fett" }, "Mein Tag"),
+      ab ? h("span", { class: "klein" + (fristTage(ab.faellig) < 0 ? " fehler" : ""), "data-k": "tag-karte-abgabe" }, h("span", { class: "fett" }, "Abgabe " + fristWann(ab) + ": "), umbrechbar(ab.titel) + " (" + fachAnzeige(ab.fach) + ")") : null,
       h("span", { class: "klein leise" }, naechster ? tagName(naechster.tag || lokalerTag(Date.parse(naechster.von))) + (naechster.ganz ? "" : " " + tagUhr(naechster.von)) + ": " + umbrechbar(naechster.t)
         : S.tag.laedt && !d.stand ? "Lädt …" : S.tag.fehler && !d.stand ? S.tag.fehler : "Keine Termine in den nächsten Tagen")),
     ungelesen ? h("span", { class: "marker" }, ic("brief"), String(ungelesen)) : null);

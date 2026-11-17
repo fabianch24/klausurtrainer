@@ -52,14 +52,17 @@
 .fach-bwa { --fach: #2F55D4; --fach-tief: #2040A8; --fach-hell: #E3EAFF; }
 .fach-fd1 { --fach: #CF3668; --fach-tief: #A32450; --fach-hell: #FCE4EC; }
 .fach-fw1 { --fach: #0B8573; --fach-tief: #076757; --fach-hell: #DBF3EE; }
+.fach-g1 { --fach: #B86A00; --fach-tief: #8F5200; --fach-hell: #FFF0D9; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .fach-bwa { --fach: #8FB0FF; --fach-tief: #5F82E0; --fach-hell: #1E2C4A; }
   :root:not([data-theme="light"]) .fach-fd1 { --fach: #FF8DB4; --fach-tief: #D9608A; --fach-hell: #3F1D2B; }
   :root:not([data-theme="light"]) .fach-fw1 { --fach: #5EDCC4; --fach-tief: #33AD97; --fach-hell: #143630; }
+  :root:not([data-theme="light"]) .fach-g1 { --fach: #FFB55C; --fach-tief: #E0912F; --fach-hell: #3D2A12; }
 }
 :root[data-theme="dark"] .fach-bwa { --fach: #8FB0FF; --fach-tief: #5F82E0; --fach-hell: #1E2C4A; }
 :root[data-theme="dark"] .fach-fd1 { --fach: #FF8DB4; --fach-tief: #D9608A; --fach-hell: #3F1D2B; }
 :root[data-theme="dark"] .fach-fw1 { --fach: #5EDCC4; --fach-tief: #33AD97; --fach-hell: #143630; }
+:root[data-theme="dark"] .fach-g1 { --fach: #FFB55C; --fach-tief: #E0912F; --fach-hell: #3D2A12; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -670,4 +673,12 @@ a.ki-quelle { display: inline; }
 select.eingabe { appearance: auto; }
 .tag-karte .ic-box { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--fach-hell, var(--blau-hell)); color: var(--fach, var(--blau)); }
 .tag-form .eingabe { flex: 0 0 auto; width: 100%; }
+.abgabe { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border: 2px solid var(--linie); border-left: 6px solid var(--fach); border-radius: 12px; min-width: 0; }
+.abgabe > label { min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
+.abgabe-haken { width: 24px; height: 24px; margin: 1px 0 0; flex: none; accent-color: var(--gruen); cursor: pointer; }
+.abgabe.ueber { border-color: var(--rot); }
+.abgabe.erledigt { border-left-color: var(--linie-2); }
+.abgabe.erledigt .fett { text-decoration: line-through; color: var(--tinte-2); }
+.abgabe-knopf { flex: none; align-self: center; }
+.abgabe-mehr > summary { cursor: pointer; padding: 6px 0; }
 .tag-form .eingabe-zeile > label { min-width: 0; }
