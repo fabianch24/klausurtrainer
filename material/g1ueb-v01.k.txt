@@ -1,0 +1,252 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 01
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 20.10. – 26.10. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 27.10. – 02.11. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+1) Schulbuchaufgaben analysieren
+ Bearbeiten Sie zuerst die Aufgaben aus der Perspektive von Schülerinnen und Schülern.
+ Analysieren Sie dann die Aufgaben und ihre Bearbeitung in Bezug auf die inhaltlichen sowie
+ prozessbezogenen Kompetenzen aus den Bildungsstandards.
+ Link zu den Bildungsstandards (neue Fassung von 2022):
+ https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-
+ Primarbereich-Mathe.pdf
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 1. Zahlwortreihe „3er vorwärts“
+1.1 Setze die gegebene Reihe immer um 3 fort!
+
+ 3 6
+ 13 16
+
+1.2 Was fällt dir auf, wenn du beide Reihen vergleichst? Vergleiche deine Entdeckungen mit einem
+Partner/einer Partnerin.
+
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 2. Zeichne zu der folgenden Tabelle ein Säulendiagramm:
+
+ Klasse 4a Klasse 4b
+ Kinder mit Brille 6 5
+ Kinder ohne
+ 15 21
+ Brille
+
+2.1 Wie viele Kinder gehen in Klasse 4a und wie viele in Klasse 4b?
+
+2.2 Wie viele Kinder insgesamt tragen eine Brille? Wie viele insgesamt tragen keine Brille?
+
+2.3 Zeichne zu der Tabelle ein Säulendiagramm.
+
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 3. Würfelbauten
+3.1 Baue folgenden Bauplan mit deinen Würfeln nach.
+3.2 Schreibe einen eigenen Bauplan für acht Würfel und lasse diesen deinen Nachbarn bauen. Finde
+verschiedene Baupläne mit acht Würfeln.
+
+ (Wenn Sie dies ausprobieren möchten, können Sie gerne folgenden Link ausprobieren: https://grundschule-
+ kapiert.de/wuerfelgebaeude-rechner.php)
+
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 4. Größenexperten
+4.1 Herr Müller fährt um 4.06 Uhr los und kommt nach 7 Minuten an. Wo kommt Herr Müller an?
+
+4.2 Pia hat wohnt in der Leipziger Straße. Sie hat sich für 10.00 Uhr am Zoo verabredet. Wann muss sie
+spätestens losfahren?
+
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 5. Wahrscheinlichkeit berechnen
+5.1 Zwei Würfel werden geworfen und die Summe wird notiert.
+Basti gewinnt bei den Augensummen 1, 2, 3, 10, 11 und 12.
+Derya gewinnt bei 4, 5, 6, 7, 8 und 9.
+Basti beschwert sich: Da habe ich ja kaum eine Chance zu gewinnen!
+Stimmt das?
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 6
+
+## F7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 6. Rechenverfahren
+6.1. Schaue dir die Aufgabe unten an und rechne diese auf fünf verschiedene Wege!
+864 – 243 =
+
+6.2. Stelle einen Weg deinem Nachbarn/deiner Nachbarin vor!
+
+Inhaltliche Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 7
+
+## F8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Schulbuchaufgaben analysieren
+ a) Bearbeiten Sie, sofern möglich, zuerst die Aufgaben (Beispiel A-C) aus der Perspektive von
+ Schüler*innen. Sollten Sie die Aufgaben nicht bearbeiten können, bearbeiten Sie diese theoretisch.
+ b) Analysieren Sie dann die Aufgaben und ihre Bearbeitung in Bezug auf die inhaltlichen sowie
+ prozessbezogenen Kompetenzen aus den Bildungsstandards.
+ Hinweis:
+ Bei der Einordnung in die Bildungsstandards sollen Sie nicht nur die Überbegriffe zuordnen, sondern
+ auch auf der Kompetenzebene beschreiben (d.h. nicht nur z. B. „Zahl und Operation“ nennen).
+
+ Link zu den Bildungsstandards (neue Fassung von 2022):
+ https://www.kmk.org/2022/Primarstufe/Mathematik.pdf
+
+ 8
+
+## F9
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Beispiel A
+
+Inhaltsbezogene Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 9
+
+## F10
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Beispiel B
+
+ Einstern 3, Themenheft 3, S. 29, Cornelsen
+Inhaltsbezogene Kompetenzen:
+
+Prozessbezogene Kompetenzen:
+
+ 10
+
+## F11
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Beispiel C
+
+ Einstern 3, Themenheft 4 S. 63, Cornelsen
+Inhaltsbezogene Kompetenzen:
+
+Prozessbezogene Kompetenz:
+
+ 11
+
+## F12
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+2) Grunderfahrungen nach Winter
+ Unten sehen Sie drei ausgewählte Aufgaben (A, B und C). Ordnen Sie diese den Grunderfahrungen nach
+ Winter zu:
+ GE1 – Anwendungsorientierung, GE2 – Strukturorientierung, GE3 – Problemorientierung
+ a) Benennen Sie jeweils auch den Aufgabentypus, welchen Sie in der Vorlesung kennengelernt haben.
+ Begründen Sie Ihre Zuordnung kurz, indem Sie die Grunderfahrungen jeweils kurz erläutern und auf
+ die Aufgabe beziehen.
+ b) Wie tragen die winterschen Grunderfahrungen zum Auftrag des Mathematikunterrichts bei, die
+ Allgemeinbildung zu vermitteln, beziehungsweise was impliziert das für den Mathematikunterricht in
+ der Grundschule?
+
+ Aufgabe A
+
+ (Aus Steinweg. S. (2013). Algebra in der Grundschule. Springer. Seite 133)
+
+ Zuordnung Grunderfahrung:
+
+ Aufgabenart:
+ Begründung:
+
+ Aufgabe B
+ Herr Stein wohnt in Trier, 25 km von der Grenze zu Luxemburg entfernt. Er fährt mit / seinem kleinen
+ Auto zum Tanken nach Luxemburg, wo sich direkt hinter der Grenze eine Tankstelle befindet. Dort kostet
+ der Liter Benzin nur 1,00 €, in Trier kostet er 1,20 €. Das Auto von Herrn Stein verbraucht 6 Liter auf
+ 100 km und hat einen Tank von 50 Litern. Lohnt sich die Fahrt für Herrn Stein? Begründe deine Antwort.
+ Zuordnung Grunderfahrung:
+
+ Aufgabenart:
+ Begründung:
+
+ 12
+
+## F13
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Aufgabe C
+
+Zuordnung Grunderfahrung:
+
+Aufgabenart:
+Begründung:
+
+b)
+
+ 13

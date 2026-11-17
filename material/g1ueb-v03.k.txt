@@ -1,0 +1,188 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 03
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 03.11. – 09.11. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 10.11. – 16.11. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+
+1) Zählprinzipien
+
+ Die Zählprinzipien können Sie unter folgendem Link noch einmal nachlesen:
+ https://link.springer.com/content/pdf/10.1007/978-3-642-40774-1.pdf
+
+Das Wissen über Zählprinzipien versetzt Sie als Grundschullehrer*in in die Lage, sinnvoll auf den entsprechenden
+Förderbedarf der Schüler*innen einzugehen.
+ a) Skizzieren Sie einen Zählprozess, der das Kardinalzahlprinzip verletzt.
+ b) Gehen Sie die anderen Zählprinzipien durch und finden Sie je ein Beispiel, indem sie missachtet werden.
+ Nutzen Sie dafür Objekte, die Sie abzählen können.
+ c) Ordnen Sie zu, welche Maßnahme zur Förderung welches Zählprinzips passen könnte.
+ Begründen Sie ihre Entscheidung.
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c) Ordnen Sie zu, welche Maßnahme zur Förderung welches Zählprinzips passen könnte.
+ Begründen Sie ihre Zuordnung.
+
+ Zählprinzipien Maßnahmen zur Förderung
+
+ a) Eine Menge Gummibärchen liegt auf dem Tisch.
+ Beim Zählen wird das gezählte Objekt
+ (Gummibärchen) beim Nennen einer Zahl
+ (1) Kardinalzahlprinzip gleichzeitig zur Seite geschoben.
+ Begründung:
+ .
+ b) Spielerisches Erkunden:
+ Mehrere Objekte werden auf den Tisch gelegt (z.B.
+ Gummibärchen), die die Kinder zählen sollen.
+ Anschließend werden die Gummibärchen wild
+ (2) Eindeutigkeitsprinzip durchmischt und nun erneut gezählt. Bleibt die
+ Anzahl gleich?
+ Begründung:
+
+ c) Gemeinsam Anzahlen bestimmen:
+ • Wie viele Murmeln liegen auf dem Tisch?
+ • Kannst du 8 Murmeln hinlegen?
+(3) Prinzip der stabilen Ordnung
+ Begründung:
+
+ d) Den Kindern liegt ein Wimmelbild vor, zum
+ Beispiel „im Zoo“.
+ Die Kinder sollen verschiedene Mengen, mit sehr
+ unterschiedlichen Elementen zählen + Teilmengen
+ bilden:
+ (4) Abstraktionsprinzip
+ „Wie viele Tiere siehst du? Wie viele davon sind
+ Zebras?“
+ Begründung:
+ .
+ e) Zahlgedichte zusammen sprechen und einüben.
+ „Ein bunter Tag in der Zahlenwelt. Jetzt eilt hier
+ schon die eins herbei, die zwei ist auch gleich mit
+ dabei. Die drei jedoch liegt hinterher. Die vier meint
+ schon, ich kann nicht mehr! Keuchend kommt
+ die fünf daher, denn sie teilt sich ja so schwer. Doch
+ (5) Prinzip der Irrelevanz der schau die sechs im Sauseschritt, bringt gleich noch
+ Anordnung die sieben mit. Schwächelnd kommt die acht daher,
+ die neun fragt was ist los mit dir? Zu guter Letzt
+ kommt Nummer zehn, sie fragt wie wird's wohl
+ weitergehen? Nun Liebe Leut ist es vorbei, mit dem
+ bunten Zahlen - Allerlei!“
+ Begründung:
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Zahlenforschung
+Jede Sprache besitzt eigene Wortbildungsgesetze beim Zählen. Speziell im Deutschen gibt es jedoch zahlreiche
+Klippen und Hürden, Unregelmäßigkeiten und Ausnahmen erschweren das Zählen. Im Folgenden geht es darum,
+dass Sie sich diese Besonderheiten bewusstmachen.
+
+ a) In der Tabelle sehen Sie, wie in Kenia auf Kisuaheli gezählt wird. Schauen Sie sich die Tabelle an. Wie
+ werden auf Kisuaheli die Zahlen von 0 bis 19 gebildet? Betrachten Sie die Regelmäßigkeiten der
+ Zahlwortbildung. Wie heißen die Zahlen 15, 16, 17 und 18 auf Kisuaheli? Was fällt Ihnen im Vergleich
+ mit der Bildung der deutschen Zahlwörter auf?
+ b) Betrachten Sie nun die Zehnerzahlen in Kisuaheli. Vergleichen Sie die dortige Begriffsbildung mit den
+ deutschen Zahlwörtern. Versuchen Sie, eine Regel für die Bildung der deutschen Zehnerzahlen zu
+ formulieren.
+ c) Nun nehmen Sie die fünf- und sechsstelligen Zahlen in den Blick:
+ Was ist bei Kisuaheli anders als im Deutschen?
+ d) Reflektieren Sie: Wofür kann diese Aufgabe Sie als angehende Grundschullehrkräfte sensibilisieren?
+
+ Zahl Kisuaheli Zahl Kisuaheli
+ 0 sifuri 30 thelathini
+ 1 moja 40 arobaini
+ 2 mbili 50 hamsini
+ 3 tatu 60 sitini
+ 4 nne 70 sabini
+ 5 tano 80 themanini
+ 6 sita 90 tisini
+ 7 saba 100 mia moja
+ 8 nane 101 mia moja na moja
+ 9 tisa 155 mia moja hamsini na tano
+ 10 kumi 200 mia mbili
+ 11 kumi na moja 201 mia mbili na moja
+ 12 kumi na mbili mia mbili hamsini na
+ 255
+ tano
+ 13 kumi na tatu 1.000 elfu moja
+ 14 kumi na nne elfu mbili mia mbili
+ 2.224
+ ishirini na nne
+ 15 kumi na tano elfu tatu mia sita na
+ 3.680
+ themanini
+ 16 kumi na sita 10.000 elfu kumi
+ 17 kumi na saba 15.000 elfu kumi na tano
+ 18 kumi na nane elfu ishirini mia nne na
+ 20.404
+ nne
+ 19 kumi na tisa 100.000 laki moja
+ 20 ishirini
+ 21 ishirini na moja
+ 22 ishirini na mbili
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) - Hausaufgaben
+Klausuraufgabe
+1) Zählprozesse
+Unten sehen Sie den Zählprozess der fiktiven Schülerin Ayla.
+Ordnen Sie der Äußerung die höchste zutreffende Niveaustufe nach Fuson zu und begründen Sie Ihre
+Zuordnung.
+ (4 P)
+Niveaustufe nach Fuson: __________________________________________
+
+ Lehrerin: Ayla, zähl bitte von 6 bis zur 2 rückwärts.
+ Ayla: (kurze Pause, beginnt dann zu sprechen) sechs, fünf, (kurze Pause, mehrmaliges Kopfnicken)
+ vier (kurze Pause) drei, zwei.
+
+ Begründung:
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+2) Analyse einer Videovignette
+Schauen Sie sich die auf OLAT unter Übung 03 hochgeladene Videovignette an und beantworten Sie anschließend
+folgende Fragestellungen.
+
+Welche Zählprinzipien und/oder welche Arten der Anzahlerfassung können Sie beobachten? Erläutern Sie
+unter Verwendung von Zeitangaben aus dem Video ihre Zuordnung. Finden Sie mindestens fünf Zählprinzipien
+oder Arten der Anzahlerfassung!
+
+ Zählprinzip oder
+ Zeit Erläuterung
+ Art der Anzahlerfassung
+
+ 6

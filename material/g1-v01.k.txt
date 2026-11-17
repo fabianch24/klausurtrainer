@@ -1,0 +1,584 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ Herzlich Willkommen zu G1,
+ Teil A, wie Arithmetik!
+ V01: Vorstellung und organisatorische Hinweise
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+12. Oktober 2026
+
+## F2
+Ansprechpartner*innen im Modul G1
+
+ Prof.in Dr. Anna-Marietha Vogler Lena Leoci Lukas Knorr
+ • Vorlesungsleitung • Übungsleitung • Übungsleitung
+ • Bei inhaltlichen Fragen • Bei organisatorischen Fragen • Bei organisatorischen Fragen
+ zur Vorlesung: zur Vorlesung und zu OLAT: zur Vorlesung und zu OLAT:
+ mailto:vogler@math.uni-frankfurt.de leoci@math.uni-frankfurt.de knorr@math.uni-frankfurt.de
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Studienaufbau Mathematik L1
+
+ Mathematik als Kurzfach Mathematik als Langfach
+ Semester
+ 1
+
+ L1M-G1 L1M-G1
+ 2
+
+ 3
+
+ L1M-G2
+ 4 (Praxissemester)
+ L1M-V1 L1M-V1
+ L1M-G3
+ 5
+
+ L1M-V2
+ 6
+ L1M-G2-S
+
+ Der erfolgreiche Abschluss des Moduls L1M-G1 ist Teilnahmevoraussetzung für alle anderen Module
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Aufbau Modul G1
+
+ Modul L1M-G1
+
+ G1-A: G1-G:
+ Arithmetik & Diagnose Geometrie
+ (wird angeboten im Wintersemester) (wird angeboten im Sommersemester)
+ Teilnahmenachweis (TN) in den Übungen Teilnahmenachweis (TN) in den Übungen
+
+ Modulabschlussklausur L1M-G1
+
+ Um das Modul L1M-G1 abzuschließen, benötigen Sie:
+ (1) Teilnahmenachweise (TN) in den Übungen zu G1-Geometrie (SoSe) und den Übungen zu G1-Arithmetik (WiSe)
+ (2) Bestehen der Modulabschlussklausur, nächste Chance: Montag den 24.02.2027 zur Vorlesungszeit
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Credit Points
+
+ Credit Points geben den Arbeitsaufwand an,
+ den eine Studieneinheit inklusive Vor-und Nachbereitung erfordert. (Workload)
+ 1 CP = 25–30 Stunden Arbeitsaufwand
+
+ Beispielrechnung:
+ 10 CP für Modul 1: G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+
+ L1M-G1-A L1M-G1-G
+ 5 CP = 125h – 150h 4 CP = 100h – 120h
+ Vorlesung: 2 SWS = 30h Vorlesung: 2 SWS = 30h
+ Übung: 2 SWS = 30h Übung: 1 SWS = 15h
+ Vor- und Nachbereitung: 65h - 90h Vor- und Nachbereitung: 55h – 75h
+
+ Anders formuliert:
+ Es bleiben etwa 6h pro Woche für Hausaufgaben, Vor- und Nachbereitung.
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Studien- und Prüfungsordnung (SPoL)
+
+ SPoL: Hier steht alles Wichtige drin!
+ Den Link finden Sie auf den Seiten der ABL
+ (Akademie für Bildungsforschung und Lehrerbildung)
+
+ Infos speziell zum Studiengang L1 im Fach Mathematik
+ finden Sie im fachspezifischen Anhang Mathematik.
+ Kurzfach
+ Grundlage ist das Hessische Lehrerbildungsgesetz (HlbG)
+ Google: „SPoL Uni Frankfurt“
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Studien- und Prüfungsordnung (SPoL)
+
+ SPoL: Hier steht alles Wichtige drin!
+ Den Link finden Sie auf den Seiten der ABL
+ (Akademie für Bildungsforschung und Lehrerbildung)
+
+ Infos speziell zum Studiengang L1 im Fach Mathematik
+ finden Sie im fachspezifischen Anhang Mathematik.
+ Langfach
+ Grundlage ist das Hessische Lehrerbildungsgesetz (HlbG)
+ Google: „SPoL Uni Frankfurt“
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Alles klar?
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Zur Orientierung: Adressen und Kontakte
+
+ FB 12: Informatik und Mathematik
+ Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Arbeitsgruppe Primarstufe
+ Robert-Mayer-Straße 6-8
+
+ Bibliothek des IDMI bzw. der Mathematik:
+ 4. Stock Öffnungszeiten: Mo - Fr: 9 – 11 Uhr
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 9
+
+## F10
+Zur Orientierung : Personen in der Lehre
+ Professorinnen L1
+ Prof.in Dr. Susanne Schnell
+ Prof.in Dr. Rose Vogel
+ Prof.in Dr. Anna-Marietha Vogler
+
+ Wissenschaftliche Mitarbeiterinnen und Pädagogischer Mitarbeiter
+ Dr. Victoria Möller
+ Julia Hölzer Lukas Knorr Malin Slotty
+ Lena Leoci Lena Seifert Ricarda Holland
+ Carolin Fellenz Katharina Leidolf Pascal Neumann
+ Jana Hofmann Isabelle Stephan Catharina Reitz
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Rückblick und Vorschau der voraussichtlichen Veranstaltungsinhalte SoSe 2026
+ G1-G Grundlagen der Geometrie, Größen und Messen sowie des Sachrechnens
+
+ Woche Vorlesungsthemen
+ 01 00 Vorstellung und organisatorische Hinweise
+ 02 01 Geometriedidaktische Grundlagen
+ 03 02 Raumgeometrie
+ Geometrie
+ 04 03 Ebene Geometrie
+ 05 04 Kongruenzabbildungen
+ 06 05 Darstellen: Zeichnen, Konstruieren, Arbeitsmaterial
+ Prozessbez.
+ 07 06 Raumvorstellung
+ Kompetenzen
+ 08 07 Argumentieren & Beweisen (in geometrischen Kontexten)
+ 09 08 Sachrechnen
+ 10 09 Modellieren Sachrechnen,
+ Größen und
+ 11 10 Größen und Messen
+ Messen
+ 12 11 Mathematiklernen und Sprache
+ 13 12 Vernetzung und Highlights
+ 14 13 Rückschau & Fragen zur Klausur bzw. Klausur
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und Leoci)
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Inhaltlicher Überblick: Was erwartet Sie im Wintersemester?
+ • Stellenwertsysteme
+ Prinzip der fortgesetzten
+ • Lerntheoretische Grundlagen
+ Bündelung
+ • Grunderfahrungen nach Winter:
+ • historische Zahlsysteme
+ Anwendungsorientierung, Strukturorientierung,
+ • Dezimalsystem
+ Problemlöseorientierung
+ nicht-dekadische
+ • Bildungspolitische Vorgaben: prozessbezogene
+ Zahlsystem;
+ Rechnen V05 V02 Kompetenzen und mathematische Inhaltsbereiche
+
+ Schwerpunkt Arithmetik
+
+ V04 V03
+
+ • Anzahlbestimmung, simultan, quasi-simultan
+ • Zahlbezeichnungen; Wortbildungsgesetze, Zählen und • Zahlbereich ℕ und weitere Zahlbereiche
+ Zählkompetenzentwicklung • Peano-Axiome
+ • Zahlbegriffserwerb im Anfangsunterricht: Zahlen einführen, • Zahlaspekte, Zahlbegriffserwerb,
+ darstellen, beziehungsreich verstehen mentale Repräsentation von Zahlen
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+Inhaltlicher Überblick: Was erwartet Sie im Wintersemester?
+
+ • EIS-Prinzip, Darstellungsvernetzung
+ • Grundvorstellungen Addition und
+ • Algorithmus als fundamentale Idee Subtraktion
+ • schriftliche Verfahren: Addition, • Zählstrategien bei Addition und Situationsdynamik
+
+ dynamisch statisch
+
+ Subtraktion, Multiplikation, Division Subtraktion
+
+ vereinigung
+ V09
+
+ Mengenbeziehungen
+
+ Mengen-
+ Hinzufügen / Verändern Vereinigen
+
+ V06
+- 241 Schwerpunkt Arithmetik
+
+ vergleich
+ Mengen-
+ Ausgleichen Vergleichen
+
+- 126
+
+ V08 V07
+
+ · 30 7
+
+ 20 600 140 740
+
+ 3 90 21 111 • Grundrechenarten und ihre Zusammenhänge
+• Kopfrechnen 690 161 851 • Grundvorstellungen Multiplikation und Division
+• Halbschriftliches Rechnen: Notationsformen, • Rechengesetze
+ Strategien und ihre Vor- und Nachteile • geschicktes Multiplizieren und Dividieren
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 14
+
+## F15
+Inhaltlicher Überblick: Was erwartet Sie im Wintersemester? Beispielaufgabe Zahlenmauer
+ 9
+ Zielstein
+
+ 6 3
+
+ 4 2 1
+
+ Vertausche die Zahlen in der untersten Reihe
+ und beobachte, was mit dem Zielstein passiert.
+ Wann ist er am größten? Woran liegt das?
+
+ V10 • Argumentieren, Begründen, Beweisen
+ • Allgemeine Zahlen darstellen
+ Argumentieren, Begründen, Beweisen • Verschiedene Beweistypen: experimentell,
+ inhaltlich-anschaulich, formal-deduktiv
+
+ V11
+ Prinzip: Aussage / Behauptung:
+ Domino Marco Ferch, Flickr, https://tinyurl.com/vf2osa8
+ Welche gegebene Aussage soll bewiesen werden?
+ Beispiel:
+ Setze für 𝑛 eine beliebige Zahl ein, für die die Aussage angeblich gilt.
+ Prüfe ob es stimmt. Was will uns die Aussage eigentlich sagen?
+ Induktionsanfang
+ Wir zeigen:
+ • Direktes Beweisen als Verfahren des Die Aussage gilt für die erste, in der Aussage angegebene Zahl.
+ Induktionsvoraussetzung:
+ formal-deduktiven Beweisens Wir nehmen an, dass die Aussage für n gilt.
+ Zu zeigen:
+ • Vollständige Induktion als deduktiv- Die Aussage gilt auch für n+1.
+ Induktionsschluss:
+ formales Beweisverfahren Hier zeigen wir (durch Rechnen und Umformen von Termen und Gleichungen),
+ dass unter Verwendung der Induktionsvoraussetzung die Aussage für n+1 gilt.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+Inhaltlicher Überblick: Was erwartet Sie im Wintersemester?
+ • Zum Begriff Diagnose und ihren Funktionen
+ Lernausgangslange, -prozess, -ergebnis
+ • Diagnoseverfahren: standardisiert, halbstandardisiert, informell
+ • Möglichkeit, Ihre Fragen zur Klausur zu stellen • Diagnostische Aufgabe, Standortbestimmung, Fehleranalyse
+ • Wiederholungen nach Ihren Wünschen möglich
+ • Angebot nutzen:
+ Bitte rechtzeitig Fragen mitteilen
+ V15 V12
+ Schwerpunkt: Diagnose & Heterogenität
+
+ V14
+
+ V13
+ • Heterogenität und natürliche Differenzierung
+ • substanzielle Aufgabenformate
+ • Darstellen mit Arbeitsmitteln
+ • Entdeckendes Lernen
+ • Definition des Übens
+ • Übungsformen und ihre Ziele
+ • produktives Üben: Darstellungsform, Zugang zur Struktur,
+ Grad der Strukturierung, Art der Strukturierung
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 16
+
+## F17
+L1M-G1-A-Vorlesung: Was gehört alles dazu? Termine und Fristen
+ Besuchen der Vorlesung:
+ • Wöchentlich stattfindende Vorlesung jeweils montags 10-12 Uhr
+
+ • Einschreiben über OLAT: Sie können sich vom 01.09.2026 bis 01.11.2026 selbstständig in
+ den OLAT-Kurs eintragen.
+ https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/25396445186/CourseNode/95457896714250
+
+ Aktive Teilnahme an der Übung:
+ • Wöchentlich stattfindende Übung
+ Vertiefung der Inhalte aus den Vorlesungen durch gemeinsame
+ Bearbeitung von Präsenzaufgaben in einer Übungsgruppe sowie
+ selbstständige Bearbeitung und Abgabe von Hausaufgaben
+ • Anmeldung für eine Übungsgruppe über das Vorlesungsverzeichnis
+ (LSF/ QIS) bis spätestens Donnerstag, 15.10.2026, 08:00 Uhr unter:
+ https://qis.server.uni-
+ frankfurt.de/qisserver/rds?state=verpublish&status=init&vmfile=no&publishid=416841&moduleCall=webInfo&publishCo
+ nfFile=webInfo&publishSubDir=veranstaltung
+ Schreiben der Modulabschlussklausur
+ • Nach dem 2. Semester über beide Modulteile G1-G und G1-A
+ • Voraussichtlich am 22.02.2027, 10:15 – 11:45 Uhr, Anmeldung in LSF/ QIS (Infos folgen)
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 17
+
+## F18
+L1M-G1-A-Vorlesung: Informationen
+
+ • Die Vorlesung findet wöchentlich, montags in der Zeit von 10:15 – 11:45 Uhr in Präsenz
+ im HV (römisch), Campus Bockenheim statt
+
+ • Den Foliensatz für die Vorlesung erhalten Sie für jede Vorlesung über OLAT als PDF
+ spätestens zur Vorlesungszeit!
+
+ • Auf vielen Folien finden Sie Links und Hinweise für weiterführende Literatur, die Ihnen
+ Hintergründe erklären und Zusatzinfos liefern können
+
+ • Empfehlung: Machen Sie sich mit den Grundlagen auch über das Selbststudium von
+ Literatur vertraut! Insbesondere bei der Vorbereitung auf die Klausur ist das Studium von
+ Literatur unbedingt empfehlenswert!
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 18
+
+## F19
+Übungen: Wie sind diese aufgebaut?
+
+ Die aktive Teilnahme an den Übungen ist verpflichtend. Sie vertiefen und ergänzen die Inhalte der Vorlesung.
+ Außerdem dienen sie als zentrale Vorbereitung auf die Klausur.
+
+ Zur Übung gehört die gemeinsame Bearbeitung von Präsenzaufgaben (in einer Übungsgruppe mit Tutor:in) und die
+ selbstständige Bearbeitung und Abgabe der Hausaufgaben.
+
+ • Präsenzaufgaben werden gemeinsam in einer feststehenden Übungsgruppe mit Tutor:in während des
+ Tutoriums bearbeitet, die jede Woche stattfinden.
+ • Hausaufgaben werden selbstständig zuhause (alleine oder mit Partner:in aus dem gleichen Tutorium)
+ bearbeitet. Sie geben die Hausaufgaben in der nächsten Übung bei Ihrem:r Tutor:in ab.
+
+ Präsenzaufgaben und Hausaufgaben befinden sich auf den Übungsblättern, die Ihnen jede Woche immer montags auf
+ OLAT zur Verfügung gestellt werden, ca. ab 12 Uhr!
+
+ Bekanntgaben der zugewiesenen Lerngruppe/ Zeit und Tutor:in nach Ende des Anmeldungszeitraums
+ in OLAT sichtbar.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+Übungen: Hausaufgaben
+ Abgabe
+ • In der nächsten Woche zu Beginn der Übung bei Ihrer/Ihrem Tutor:in
+ • Pünktliche Abgaben, sorgfältige und ordentliche Bearbeitung, leserliche Schrift.
+ Beschriften Sie die Abgabe mit Ihrem/Ihren Namen.
+
+ Korrektur:
+ Zwei verschiedene Modi der Hausaufgaben für die Korrektur:
+ Selbstkorrekturaufgabe/Klausuraufgabe und Feedbackaufgabe.
+
+ • Selbstkorrekturaufgabe oder Klausuraufgabe:
+ Ø selbstständig mit Hilfe der auf OLAT zur Verfügung gestellten Lösungsskizzen
+ kontrollieren
+
+ • Feedbackaufgaben:
+ Ø werden bis zum nächsten Übungstermin von Ihrer/ Ihrem Tutor:in kommentiert
+ Ø Kommentierte Aufgabe und individuelle Rückmeldung erhalten Sie direkt im Tutorium.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 20
+
+## F21
+Übungen: Präsenzaufgaben
+
+ Damit Sie auch von einem persönlichen und effektiven Lernsetting im Tutorium profitieren können,
+ bitten wir Sie um Folgendes:
+
+ Ø Gute Vorbereitung: Vorlesungsinhalt kennen, Material (Übungsblätter) parat haben.
+ (Eine Bearbeitung der Präsenzaufgaben vor der Übung ist NICHT notwendig bzw.
+ manchmal auch nicht sinnvoll).
+ Ø Aktive Mitarbeit in (Klein)gruppen: Fragen stellen, Sachverhalte erklären und erklären
+ lassen, Bereitschaft zur Präsentation von Ergebnissen, Teilnahme an Diskussionen.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 21
+
+## F22
+Modulabschluss: Aktive Teilnahme
+
+ Um das Modul L1M-G1 erfolgreich abschließen zu können, benötigen Sie die aktive Teilnahme
+ in den Übungen zu den Veranstaltungen G1-G und G1-A sowie die bestandene
+ Modulabschlussklausur.
+
+ Die aktive Teilnahme (TN) für die Übungen in G1-A erhalten Sie unter folgenden
+ Voraussetzungen:
+ (1) Nachweisliche und umfassende Bearbeitung der Präsenzaufgaben
+ (max. 2 Fehltermine) und
+ (2) umfassende Bearbeitung und pünktliche Abgabe der Hausaufgaben
+ (max. 2 nicht abgegeben).
+
+ Falls Probleme auftreten sollten:
+ Melden Sie sich zuerst bei dem zuständigen Tutor, der zuständigen Tutorin. Er/Sie wird sich ggf.
+ an uns wenden.
+ Ansprechpartner*innen zum Übungsbetrieb: Lena Leoci und Lukas Knorr
+ leoci@math.uni-frankfurt.de knorr@math.uni-frankfurt.de
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Modulabschlussklausur, 22.02.2027, 10-12 Uhr
+ Die Klausur umfasst die Inhalte beider Vorlesungen aus dem G1- Modul:
+ • L1M-G1-A Arithmetik & Diagnose (Wintersemester)
+ • L1M-G1-G Geometrie, Größen & Messen und Sachrechnen (Sommersemester)
+
+ Wenn Sie jetzt im ersten Semester sind, dann schreiben Sie die Klausur frühestens am Ende des Sommersemester 2027.
+
+ Wenn Sie die Vorlesung G1-Geometrie bereits besucht haben, können Sie die Klausur am Ende des Wintersemesters 2026/27
+ schreiben.
+
+ • Dauer: 90 Minuten
+ • Die Klausur findet am 22.02.2027 von 10:15 – 11:45 Uhr statt (Präsenzklausur)
+ • wichtig: vorherige Prüfungsanmeldung über den Goethe Campus ist unbedingt erforderlich!!!
+
+ Weitere Infos zur Klausur folgen im Laufe des Semesters. Die Zuordnung zu Ihrem Schreib-Raum bekommen Sie wenige Tage
+ vor der Klausur mitgeteilt.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Zugang zu den Kursmaterialien (OLAT)
+ OLAT ist die Selbstlernplattform der Goethe-Uni Frankfurt.
+ Dort finden Sie alle Hinweise und Materialien zur G1-Vorlesung und zur Übung.
+
+ Sie tragen sich selbstständig in den OLAT-Kurs ein:
+ Einschreiben über OLAT bis spätestens 01.11.26 unter:
+ https://olat-ce.server.uni-
+ frankfurt.de/olat/auth/RepositoryEntry/25396445186/CourseNode/95457896714250
+
+ Hilfreiche Hinweise zum Einstieg in OLAT erhalten Sie unter:
+ https://www.rz.uni-frankfurt.de/89098770/Zentrale_Lernplattform_OLAT_für_Studierende
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Zugang zu den Kursmaterialien (OLAT)
+
+ Aktuelle Infos & Hinweise
+
+ u.a. weiterführende Literatur, …
+
+ Inhalte des aktuellen
+ Semesters (G1-A)
+
+ Inhalte des letzten
+ Semesters (G1-G):
+ Materialpakete
+ (zu Vorlesungen und Übungen)
+ aus dem SoSe 2026
+
+ Selbstlernumgebungen,
+ zum selbstständigen
+ Erarbeiten (freiwilliges Angebot)
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Zugang zu den Kursmaterialen (OLAT)
+
+ .
+
+ Hier können Sie die wöchentlichen erscheinenden Vorlesungsfolien
+ herunterladen.
+
+ Hier können Sie die Übungsblätter und Lösungsskizzen
+ einsehen und herunterladen
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Zugang zu den Kursmaterialen (OLAT)
+
+ Privater Kursbereich, Sie sehen nur Ihre
+ eigene Übungsgruppe.
+
+ Kontaktaufnahme mit Ihrem/Ihrer Tutor:in.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Selbstorganisation
+ • Aufgaben und Termine im Blick behalten!
+ • Möglichkeiten nutzen, sich mit Ihren Kommiliton:innen zu vernetzen à
+ Mathematik(didaktik) lernt man am besten gemeinsam!
+ • Arbeiten Sie aktiv in den Übungen mit!
+ • Geben Sie Ihre Übungsaufgaben rechtzeitig ab! Es wird keine Ausnahmen geben!
+ • Wenn etwas schief läuft, melden Sie sich unbedingt frühzeitig bei uns oder Ihren
+ Tutor:innen.
+ • Wenn Sie grundsätzliche/allgemeine Fragen zur Vorlesung haben: Überlegen Sie zuerst,
+ wo Sie ggf. die Informationen selbst finden könnten, z.B. in einem Foliensatz; schreiben
+ Sie erst dann die E-Mail, wenn das nicht möglich ist à gern auch an uns drei.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Hilfreiche Literatur für dieses Semester
+
+ • Benölken, R., Gorski, H.-J., Müller-Philipp, S. (2018). Leitfaden Arithmetik. Für Studierende der Lehrämter. Srpinger.
+ • Götze, D., Selter, C. & Zannetin, E. (2019). Das Kira-Buch. Kinder rechnen anders. Verstehen und Fördern im
+ Mathematikunterricht. Klett Kallmeyer.
+ • Hasemann, K. & Gasteiger, H. (2020). Anfangsunterricht Mathematik. Springer Spektrum.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik. Springer Spektrum.
+ • Padberg, F & Benz, C. (2011). Didaktik der Arithmetik. Springer Spektrum.
+ • Padberg, F. & Büchter, A. (2015). Einführung in die Mathematik Primarstufe – Arithmetik. Springer.
+ • Padberg, F., Danckwerts, R. & Stein, M. (2010). Zahlenbereiche. Spektrum.
+ • Projekte des Deutschen Zentrums für Lehrkräftebildung Mathematik: https://pikas.dzlm.de, https://adi.dzlm.de
+ • Radatz, H., Schipper, W., Dröge, R. & Ebeling, A. (2008). Handbuch für den Mathematikunterricht. 4. Schuljahr. Schroedel.
+ • Scherer, P. & Moser-Opitz, E. (2010). Fördern im Mathematikunterricht der Primarstufe. Springer.
+ • Schipper, W. (2009). Handbuch für den Mathematikunterricht an Grundschulen. Schroedel Westermann.
+ • Wittmann, E. C. & Müller, N. (1988). Wann ist ein Beweis ein Beweis? In P. Bender (Hrsg.), Mathematikdidaktik – Theorie und
+ Praxis. Festschrift für Heinrich Winter (S. 237–258). Cornelsen.
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 29
+
+## F30
+Haben Sie noch Fragen
+ zum organisatorischen oder inhaltlichen Überblick?
+
+ Wir freuen uns auf ein spannendes Semester mit Ihnen und
+ wünschen Ihnen viel Spaß und Erfolg im Modul G1 J
+
+ ... eine schöne Woche und bis nächsten Montag!
+
+12. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 30

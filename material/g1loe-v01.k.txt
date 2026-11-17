@@ -1,0 +1,130 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Vertretungsprofessorin Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 01
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Schulbuchaufgaben analysieren
+ a) Bearbeiten Sie, sofern möglich, zuerst die Aufgaben (Beispiel A-C) aus der Perspektive von
+ Schüler*innen. Sollten Sie die Aufgaben nicht bearbeiten können, bearbeiten Sie diese theoretisch.
+ b) Analysieren Sie dann die Aufgaben und ihre Bearbeitung in Bezug auf die inhaltlichen sowie
+ prozessbezogenen Kompetenzen aus den Bildungsstandards.
+ Hinweis:
+ Bei der Einordnung in die Bildungsstandards sollen Sie nicht nur die Überbegriffe zuordnen, sondern
+ auch auf der Kompetenzebene beschreiben (d.h. nicht nur z. B. „Zahl und Operation“ nennen).
+
+ Link zu den Bildungsstandards (neue Fassung von 2022):
+ https://www.kmk.org/2022/Primarstufe/Mathematik.pdf
+
+ Wichtig: Es gibt nicht nur eine Lösung für die Zuordnungen, es können meist mehrere Kompetenzen
+ begründet zugeordnet werden (je nach Blick auf die Aufgabe, Schwerpunktsetzung sowie Einsatz im
+ Unterricht).
+
+ Beispiel A
+
+ inhaltsbezogene Kompetenzen:
+
+ Leitidee Zahl & Operation
+ Rechenoperationen verstehen und beherrschen
+ In der Aufgabe wird ausschließlich eine wiederholte Addition gefordert. (+2/+5/+20). Die Lernenden müssen
+ über das Operationsverständnis der Addition verfügen.
+
+ Leitidee Muster, Strukturen und funktionaler Zusammenhang
+ Gesetzmäßigkeiten erkennen, beschreiben und darstellen
+ Die Lernenden nutzen Strukturen in arithmetischen Mustern zum Lösen der Zahlenfolge.
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Vertretungsprofessorin Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Prozessbezogene Kompetenzen:
+
+Mathematisch kommunizieren
+In Teilaufgabe b) werden die Lernenden aufgefordert ihre Ergebnisse zu vergleichen. Gleichzeitig sind sie
+aufgefordert die Gedankengänge Anderer nachzuvollziehen und gemeinsam darüber zu reflektieren. Sie
+vollziehen Lösungen und Lösungswege anderer nach, hinterfragen und entwickeln diese gemeinsam weiter.
+
+Mathematisch argumentieren
+Wenn die Lernenden unterschiedliche Ergebnisse haben, müssen sie hinterfragen und Begründungen
+formulieren bzw. Begründungen anderer nachvollziehen.
+
+Mit mathematischen Objekten und Werkzeugen arbeiten
+Die Lernenden müssen fachlich sicher mit den Zahlen und mathematischen Symbolen umgehen. Sie müssen
+die Regeln der Addition anwenden, um die Aufgaben zielgerichtet und effizient zu bearbeiten. Zahlenfolgen
+als innermathematische Struktur.
+
+ Beispiel B
+
+ Einstern 3, Themenheft 3, S. 29, Cornelsen
+Inhaltsbezogene Kompetenzen:
+
+Leitidee Raum und Form
+Über räumliches Vorstellungsvermögen verfügen
+Die Lernenden müssen die Darstellung der dreidimensionalen Würfelbauten mit den zweidimensionalen
+Bauplänen in Beziehung setzen.
+Sie müssen gedanklich mit den Würfelbauten operieren, da nicht alle Würfel auf dem Bild zu erkennen sind.
+
+Prozessbezogene Kompetenzen:
+
+Mathematisch darstellen
+Darstellungswechsel, die zweidimensionale Bauplandarstellung wird in eine dreidimensionales
+Würfelgebäude übersetzt. (Kompetenzebene: für das Bearbeiten mathematischer Probleme geeignete
+Darstellungen entwickeln, auswählen und nutzen, eine Darstellung in eine andere übertragen), Erweiterung:
+mit Bauklötzen bauen, tatsächlich dreidimensional arbeiten und eigene Baupläne finden/nachbauen
+
+Mit mathematischen Objekten und Werkzeugen arbeiten
+Die Kinder müssen fachlich sicher mit den Bauplänen umgehen, um den richten Bauplan zu dem
+Würfelgebäude zu finden (relevante mathematische Objekte; hier Baupläne)
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Vertretungsprofessorin Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Beispiel C
+
+ Einstern 3, Themenheft 4 S. 63, Cornelsen
+Inhaltsbezogene Kompetenzen:
+
+Leitidee Daten und Zufall
+Die Lernenden stellen ihre Daten (Ergebnisse des Würfelwurfs) in einer Tabelle und einem Säulendiagramm
+dar. Anschließend müssen sie ihre Daten aus den Tabellen entnehmen, um sie in ein Diagramm zu
+transferieren.
+
+Ergebnisse bei Zufallsexperiment untersuchen
+Die Lernenden müssen in Aufgabe c) das Phänomen würfeln untersuchen und das Eintreten der Ergebnisse
+besprechen und Ausfälligkeiten begründen. Zum Beschreiben müssen sie Grundbegriffe verwenden.
+Annäherung an das Gesetz der Großen Zahlen möglich. Warum ist die 7 so häufig? Kombinatorische
+Untersuchungen möglich, wie die 7 gewürfelt werden kann
+
+Prozessbezogene Kompetenz:
+
+Mathematisch argumentieren
+Die Lernenden werden in Aufgabe c) aufgefordert, Begründungen für ihre Ergebnisse zu finden.
+
+Mathematisch kommunizieren
+Die Lernenden werden in Aufgabe c) aufgefordert die Ergebnisse der Aufgabe zu besprechen. Sie müssen
+Überlegungen zu dem mathematischen Sachverhalt beschreiben.
+
+Mathematisch darstellen
+Umgang mit verschiedenen Darstellungen. Sie entnehmen Daten aus der Tabelle und Übertragen diese in ein
+Säulendiagramm.
+
+Mit mathematischen Objekten und Werkezeugen arbeiten
+Die Lernenden müssen bei dieser Aufgabe mit Tabellen und einem Säulendiagrammen arbeiten und diese
+sachgerecht und sicher verwenden (eintragen in Tabelle, Ablesen aus der Tabelle, Transfer von Tabelle in
+Säulendiagramm, lesen und interpretieren des Säulendiagramms)
+
+(Mathematisch modellieren)
+Die Lernenden übertragen ihre Ergebnisse des Würfelns in eine Tabelle und wandeln somit eine Situation aus
+der alltäglichen Lebenswelt in einen mathematischen Sachverhalt. Durch das mathematische Modell wird den
+Kindern das Gesetz der Großen Zahlen spielerisch vermittelt.
+
+ 3

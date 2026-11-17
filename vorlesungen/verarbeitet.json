@@ -258,6 +258,240 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-17T12:33"
+  },
+  "1-KeOvf5zqwX796CaBIRLndE_oJn_qnVZ": {
+   "name": "02. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 2,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v02.k.txt"
+   ],
+   "grund": "Aufgabenblatt 2 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:27"
+  },
+  "10Xof2JotWS4xggUu59ulBuN1yzoH7TUh": {
+   "name": "02. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 2,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v02.k.txt"
+   ],
+   "grund": "Lösungsskizze 2 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:27"
+  },
+  "11BdxpwYJpiFFtG1HNHovZdysZKBPS9mX": {
+   "name": "03. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 3,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v03.k.txt"
+   ],
+   "grund": "Aufgabenblatt 3 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:27"
+  },
+  "1W8mvVUs5Jg1QbHdeMGJd2dm6PjVc89bc": {
+   "name": "01. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 1,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v01.k.txt"
+   ],
+   "grund": "Lösungsskizze 1 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:27"
+  },
+  "1oBoG4IUNAOK_0ZfUx-KacRnf1ldZ4hg-": {
+   "name": "01. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 1,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v01.k.txt"
+   ],
+   "grund": "Aufgabenblatt 1 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:28"
+  },
+  "1Oe80YiP03G5JkYDRRhnw4f5DwK31MmQj": {
+   "name": "01. Vorlesung – Begrüßung und Organisation.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "material",
+   "nr": 1,
+   "neu": true,
+   "dateien": [
+    "material/g1-v01.k.txt"
+   ],
+   "grund": "Vorlesung 1 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:28"
+  },
+  "1QbTgJfSF4eJilY_HS1A6vNlwX__uBFX7": {
+   "name": "04. Vorlesung – Zählen und Vorerfahrungen von Kindern.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "material",
+   "nr": 4,
+   "neu": true,
+   "dateien": [
+    "material/g1-v04.k.txt"
+   ],
+   "grund": "Vorlesung 4 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:28"
+  },
+  "1C5bUc2wlFcx-e3KhfvS5KBhdqmTnU0NU": {
+   "name": "02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "material",
+   "nr": 2,
+   "neu": true,
+   "dateien": [
+    "material/g1-v02.k.txt"
+   ],
+   "grund": "Vorlesung 2 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
+   "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "material",
+   "nr": 3,
+   "neu": true,
+   "dateien": [
+    "material/g1-v03.k.txt"
+   ],
+   "grund": "Vorlesung 3 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1COAUfxzWwD4p4pjUy7WCndOMH1M6T5EZ": {
+   "name": "05. Vorlesung – Stellenwertsysteme.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "material",
+   "nr": 5,
+   "neu": true,
+   "dateien": [
+    "material/g1-v05.k.txt"
+   ],
+   "grund": "Vorlesung 5 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1BT1lDYTRVRUoXR7kLzQcTMj24FpwMIbj": {
+   "name": "V05_Vorlage_Punkte_buendeln.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "kein-lernpfad",
+   "grund": "Vorlage oder Mediendatei",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1cLHJeqdqpzCvwXGPum__4nMCqw-EMaQe": {
+   "name": "V05_Vorlage_Zaehlen_im_Stellenwertsystem.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "kein-lernpfad",
+   "grund": "Vorlage oder Mediendatei",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1zIbGjv0AJSdV78d-TAqfwjk96VL2gDGe": {
+   "name": "G1-A_WiSe26-27_V05_Stellenwertsysteme-online.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "schon-da",
+   "nr": 5,
+   "grund": "schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:29"
+  },
+  "1VkGea8fdAtNxK4FoCp-ia0be1xZlWGwV": {
+   "name": "G1-A_WiSe26-27_V06_Grundr_Add_Sub_online.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "material",
+   "nr": 6,
+   "neu": true,
+   "dateien": [
+    "material/g1-v06.k.txt"
+   ],
+   "grund": "Vorlesung 6 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:30"
+  },
+  "1LW4BZcwmT4TvU03Maao0OLUUdgPgBhEs": {
+   "name": "G1-A_WiSe26-27_V06_Grundr_Add_Sub_online (1).pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "schon-da",
+   "nr": 6,
+   "grund": "schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:30"
+  },
+  "1Gs2QeTBHrg3t6Xnfe-53T4h8IkD3XikW": {
+   "name": "04. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 4,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v04.k.txt"
+   ],
+   "grund": "Aufgabenblatt 4 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:30"
+  },
+  "159hevBr7rpLASUBVR8Gh_NEa-RTu07U6": {
+   "name": "04. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 4,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v04.k.txt"
+   ],
+   "grund": "Lösungsskizze 4 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:30"
+  },
+  "1Y4g_uOqk-0nDTHSptMEoZf3gAKSWJP0S": {
+   "name": "5. Tut_Morphologie proto.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "tutorium",
+   "nr": 5,
+   "dateien": [
+    "material/fw1tut-v05.k.txt"
+   ],
+   "neu": true,
+   "grund": "Tutorium 5 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-17T17:31"
   }
  }
 }

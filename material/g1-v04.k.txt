@@ -1,0 +1,869 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V04: Zählen und Vorerfahrungen von Kindern
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+2. November 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und Leoci)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Überblick
+
+ • Anzahlbestimmung ohne Zählen
+
+ • Zahlworte und Zählen
+
+ • Zahlbegriffserwerb im Anfangsunterricht
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Überblick
+
+ • Anzahlbestimmung ohne Zählen
+
+ • Zahlworte und Zählen
+
+ • Zahlbegriffserwerb im Anfangsunterricht
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Einstieg
+
+ Think • Finden Sie zum Punktefeld möglichst viele Terme. Schreiben Sie diese auf und markieren Sie
+ jeweils passend im Punktefeld! Erlaubt sind alle Grundrechenarten.
+ → In OLAT finden Sie eine Punktefeldvorlage.
+
+ Pair • Tauschen Sie sich mit Ihrer/m Nachbar:in aus: Zeigen Sie sich gegenseitig, welche Strukturen
+ Sie im Punktefeld gesehen haben und vergleichen Sie Ihre Terme!
+
+ Share • Drehen Sie sich zu einem in Ihrer Nähe sitzenden Tandem um und vergleichen Sie in der
+ Kleingruppe erneut!
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Terme finden
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Simultane Anzahlerfassung
+
+ • wenige, ungeordnete Objekte, können auf einen Blick erfasst werden
+ • Anzahl kann durch „Hinsehen“
+ • Zahlwortreihe wird nicht verwendet (es findet also kein Zählprozess statt)
+ → simultane Anzahlerfassung (bzw. Englisch „subitizing“) – erfasst werden
+
+ • Zweijährige: 2-3 Elemente
+ • Drei- bis Achtjährige: 3-5 Elemente
+ • Erwachsene: maximal 6 Objekte (dann vermutlich bereits mit Strukturnutzung)
+
+ Beispiel: Bei einer Menge von 3 Objekten
+ können bereits dreijährige die Anzahl simultan
+ (ohne Zählen) erfassen. Dafür muss natürlich
+ das Zahlwort „drei“ bekannt sein.
+
+ (Benz et al., 2015; Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Quasi-simultane Anzahlerfassung
+
+ • bei Mengen ≥ 6 Objekte kann die Anzahl ohne Zählen erfasst werden,
+ wenn die Objekte auf eine bestimmte Art angeordnet sind
+ • Strukturen können erkannt und genutzt werden
+ • gedanklich werden Teilmengen gebildet und zur Gesamtmenge zusammengefasst
+ • Objekte sollten strukturiert vorliegen, z.B. Würfelbilder (Kenntnis einer/s Figur/Bildes)
+ → quasi-simultane Anzahlerfassung
+
+ • zwei Schritte notwendig:
+ Wahrnehmung und Bestimmung der Anzahl
+ (Benz et al., 2015; Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Quasi-simultane Anzahlerfassung
+
+ Beispiel 1: Die Anzahl der Objekte kann quasi-
+ simultan erfasst werden, wenn sie mit dem
+ Würfelbild der 5 und der 4 dargestellt wird und
+ diese bekannt sind.
+
+ Beispiel 2: Unstrukturiert vorliegende Mengen
+ können mental auf unterschiedliche Arten
+ strukturiert werden
+
+ Beispiel 3: Ist die Struktur der didaktischen Arbeitsmaterialien,
+ hier des Zwanzigerfelds, bekannt, kann auch diese Anzahl von
+ Objekten quasi-simultan erfasst werden. In einer vollen Reihe
+ sind 10 Plättchen, hinzu kommen noch 2 Plättchen; oder in der
+ Blockdarstellung: 10 blaue Plättchen füllen zwei Reihen bis zur
+ 5er Strukturierung, der um zwei rote erweitert wird)
+ (Benz et al., 2015; Hasemann & Gasteiger, 2014)
+ 9
+2. November 2026
+
+## F10
+Quasi-simultane Anzahlerfassung
+
+ "Je besser ein Kind die gruppenweise Anzahlbestimmung beherrscht, desto leichter, schneller und
+ sicherer kann es später rechnen“ (Wittmann & Müller, 2009, S. 15)
+
+ • eines der elementarsten Ziele des arithmetischen Anfangsunterrichts
+ • Grundlage für das spätere Umgehen mit Zahlen
+ • gewährleistet Aufbau geeigneter mentaler Vorstellungen von verschiedenen Anzahlen, Zahlvorstellungen und
+ Entwicklung von nicht-zählenden Rechenstrategien
+ • visuelles Unterteilen und strukturiertes Erfassen größerer Mengen wird durch strukturierte Darstellungen und
+ vorstrukturierte Materialien unterstützt, z.B. 10er-, 20er- oder 100er-Punktefeld oder den Rechenrahmen
+ (Bezug zu Teilmengen 5 und 10)
+
+ (Schipper, 2009; Scherer & Moser Opitz, 2010)
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+ (Abb. von : https://mahiko.dzlm.de/basics/material-einsetzen) 10
+
+## F11
+Simultane und quasi-simultane Anzahlerfassung digital
+
+ iPad App „Fingermengen“ von Christian Urff https://urff.app/fingerzahlen/
+ Achtung: kostenpflichtig
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Überblick
+
+ • Anzahlbestimmung ohne Zählen
+
+ • Zahlworte und Zählen
+
+ • Zahlbegriffserwerb im Anfangsunterricht
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Zahlwortbildung im Deutschen
+
+ Zahlen (visuell-arabisch) Verbale Zahlform Kommentar/
+ Erklärung
+
+ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, eins, zwei, drei, vier, fünf, sechs, sieben, Jeweils ein neues Zahlwort
+ 11,12 acht, neun, zehn, elf, zwölf
+
+ 13, 14, 15, 16, 17, 18, 19 dreizehn, vierzehn, fünfzehn… Komposita aus erst dem Zahlwort der Einerzahl und der Zehn; Die
+ Sprechweise ist von der Reihenfolge umgedreht zur Schreibweise
+ (Inversion)
+ Zwei Unregelmäßigkeiten: Verkürzung des Zahlwortes der Einerzahl:
+ sechszehn und siebenzehn
+ 20, 30, 40, 50, 60, 70, 80, 90 zwanzig, Dreißig, vierzig, fünfzig, … Komposita aus Zahlwort für Einerzahl und „-zig“;
+ Unregelmäßigkeiten: Zusammensetzung aus „zwan“ (Abwandlung zu
+ „zwei“) und -zig (für „zehn“); bei dreißig wurde das z in „-zig“ zu einem
+ weicheren „ß“
+ Verkürzung bei Siebenzig
+ 21, 22, … einundzwanzig, zweiundzwanzig, … Analog zu Zahlen zw. 13 und 19; hier jetzt keine Verkürzungen bei
+ 31, 32… ... einunddreißig, zweiunddreißig, …. sechsundzwanzig, siebenundzwanzig etc.
+
+ 100, 101, 102… hundert, hundert(und)eins, hundert(und)zwei, Hundert als neues Zahlwort, keine Inversion bzgl. der hundert (wird
+ … vorangestellt), anschließend mit Inversion kombiniert bei Zehnerzahlen
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+Zahlwortbildung in anderen Sprachen
+
+ Duch Hintereinanderhängen von Zahlworten lassen sich neue Zahlen schnell benennen:
+ 1.652.300 einemillionsechshundertzweiundfünfzigtausenddreihundert
+
+ Herausfordernd: Inversion; auch für Menschen aus dem angelsächsischen Sprachraum (ab 21)
+
+ 21 Zählen auf Französisch:
+ • Recherchieren Sie die Zahlen 21, 41 und 81.
+ einundzwanzig twenty-one
+ →Wie hängen Sie zusammen?
+ • Sehen Sie die Zahl 71 nach. Aus welchen Zahlwörtern
+ wird sie gebildet?
+
+ Anmerkung: Neben den „echten“ Zahlworten gibt es weitere deutsche Worte, die (unbestimmte) Anzahlen bezeichnen:
+ wenige, viele, einzelne, manche, ein Paar, ein Dutzend usw.
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 14
+
+## F15
+Typische Sprachkonstruktionen
+
+ einszehn Welche Zahlen sind das?
+ zweiundzehn Überlegen Sie, die Regeln welcher
+ dreiundzehn Zahlen hier übertragen werden.
+ zweizig
+
+ …achtundzwanzig, neunundzwanzig,
+ zehnundzwanzig, elfundzwanzig, zwölfundzwanzig…
+
+ … achtundneunzig, neunundneunzig,
+ hundert, einhundert, zweihundert, dreihundert, …
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+Erwerb der Zahlwortreihe
+
+ • bereits im 2. Lebensjahr, können erste Zahlwörter aufgesagt werden: eins, zwei, viele
+ • grundlegende Einsicht: Zahlwörter bezeichnen Anzahlen
+ ggf. wird Unterschied zwischen Eigenschaftswort und Zahlwort noch nicht erkannt,
+ z.B. rote Blumen, drei Blumen; sprachlicher Kontext ist wichtig
+ • ab 3 Jahren: Zahlwortfolge bis 10 wird aufgesagt
+ • 4,5 bis 6 Jahre: Erkennen der Bildungsgesetze für die Zahlwortfolge 20 bis 100
+ • in bestimmten Kulturen gibt es Zählklassen
+ → verschiedene Dinge werden mit unterschiedlichen Zählreihen gezählt
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 16
+
+## F17
+Erwerb der Zahlwortreihe – Entwicklungsniveaus nach Fuson
+
+ https://www.karenfusonmath.com/about
+ Nach den Forschungsergebnissen von Karen Fuson werden verschiedene Entwicklungsniveaus
+ durchlaufen, bis die Zahlwortreihe (v.a. von 1 bis 12 bzw. 20) korrekt und vollständig beherrscht
+ wird:
+ 1. Zahlwortreihe als Ganzheit („string level“)
+ Aufsagen ähnlich einem Gedicht, einzelne Zahlwörter werden nicht erkennt in der Zahlmelodie „einszweidreivierfünf“. Kann daher
+ nicht zur Anzahlbestimmung verwendet werden
+
+ 2. Unflexible Zahlwortreihe („unbreakable chain level“)
+ Einzelne Zahlwörter können getrennt werden, die Kinder müssen aber immer beim Zahlwort „eins“ beginnen mit dem Aufsagen.
+ Kann zur Anzahlbestimmung und Aussagen über Kleiner-/Größer-Relation genutzt werden
+
+ 3. Teilweise flexible Zahlwortreihe („breakable chain level“)
+ Kinder können bei jedem beliebigen Zahlwort mit dem Aufsagen der Zahlwortreihe beginnen; können die Zahl vor und nach einem
+ bestimmten Zahlwort nennen; Rückwärtszählen wird möglich; einfach Additions- und Subtraktionsaufgaben sind zählend lösbar
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 17
+
+## F18
+Erwerb der Zahlwortreihe – Entwicklungsniveaus nach Fuson
+
+ 4. Flexible Zahlwortreihe („numerable chain level“)
+ Jedes Zahlwort wird als Einheit aufgefasst; Kinder können von einem bestimmen Zahlwort ausgehend um eine vorgegebene Anzahl
+ von Schritten weiterzählen sowie die Anzahl von Schritten zwischen zwei vorgegeben Zahlworten bestimmen; Lösung von
+ Additions- und Subtraktionsaufgaben wird sicherer und schneller; Weiterzählen vom ersten Summanden möglich
+
+ 5. Vollständig reversible Zahlwortreihe („bidirectional chain level“)
+ Kinder können von jedem beliebigen Zahlwort aus die Zahlwortreihe vorwärts und rückwärts schnell aufsagen. Sie können fehlerfrei
+ und flexibel die Zählrichtung ändern; wichtige Einsichten für Addition und Subtraktion
+
+ Anmerkungen:
+ • Fusons Niveaustufen beziehen sich v.a. auf die Zahlwortreihe von 1 bis 12 bzw. 20;
+ hier ist die Zahlwortreihe weitgehend unregelmäßig
+ • Die weitere Zahlwortreihe kann durch die Anwendung dekadischer Analogien erschlossen werden,
+ wenn die Zehnerzahlworte bekannt sind
+ • Der Erwerb der Zahlwortreihe erfolgt nicht isoliert von Erfahrungen des Abzählens und der Erkenntnis,
+ dass Zahlwörter Anzahlen benennen
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 18
+
+## F19
+Entwicklung der Zählkompetenz – Zählprinzipien
+
+ Durch Zählen wird die Anzahl von Objekten in einer Menge bestimmt.
+ Um durch das Zählen die Anzahlen korrekt zu bestimmen, müssen folgende fünf Zählprinzipien beachtet werden:
+
+ • Eindeutigkeitsprinzip
+ Jedem zu zählendem Objekt wird ein Zahlwort zugeordnet
+
+ • Prinzip der stabilen Ordnung
+ Die Reihe der Zahlwörter hat eine stabile Ordnung
+
+ • Kardinalzahlprinzip
+ Das zuletzt genannte Zahlwort gibt die Anzahl der Objekte in der Menge an
+
+ • Abstraktionsprinzip
+ Es kann jede beliebige Menge ausgezählt werden, egal welche Objekte es sind
+
+ • Prinzip der Irrelevanz der Anordnung
+ Anordnung und Reihenfolge der zu zählenden Objekte
+ sind für das Zählergebnis nicht relevant
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+Eindeutigkeitsprinzip
+
+ Jedem zu zählendem Objekt wird ein Zahlwort zugeordnet.
+ Mental werden gezählte von noch nicht gezählten Objekten unterschieden.
+
+ eins drei
+ fünf
+
+ vier
+ zwei
+ sieben
+
+ sechs
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 20
+
+## F21
+Prinzip der stabilen Ordnung
+
+ Die Reihe der Zahlwörter hat eine stabile Ordnung bzw. Reihenfolge und ist jederzeit
+ wiederholbar. Die Zahlwortreihe muss für die Anzahlbestimmung sicher beherrscht
+ werden.
+ eins vier
+ sechs
+
+ fünf
+ zwei
+ sieben
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 21
+
+## F22
+Kardinalzahlprinzip
+
+ Das zuletzt genannte Zahlwort gibt die Anzahl der Objekte in der Menge an.
+
+ drei
+ eins
+ sechs
+
+ vier
+
+ zwei fünf
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Abstraktionsprinzip
+
+ Es kann jede beliebige Menge ausgezählt werden unabhängig von der Art der Objekte.
+
+ sechs acht
+ eins vier
+
+ fünf
+
+ drei
+ zwei
+
+ sieben
+ neun
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Prinzip der Irrelevanz der Anordnung
+
+ Anordnung und Reihenfolge der zu zählenden Objekte sind für das Zählergebnis irrelevant.
+ Das Zahlwort ist keine spezifische Eigenschaft des Objektes.
+ eins
+ acht sechs acht
+ eins vier vier
+ neun
+
+ fünf
+ sieben fünf
+ neun drei drei
+ zwei sieben
+
+ zwei
+ sechs
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Entwicklung der Zählkompetenz – Zählprinzipien
+
+ Durch Zählen wird die Anzahl von Objekten in einer Menge bestimmt.
+ Um durch das Zählen die Anzahlen korrekt zu bestimmen, müssen folgende fünf Zählprinzipien beachtet werden:
+
+ • Eindeutigkeitsprinzip
+ Jedem zu zählendem Objekt wird ein Zahlwort zugeordnet
+ How-to-count
+ • Prinzip der stabilen Ordnung Prinzipien: Wie wird gezählt?
+ Die Reihe der Zahlwörter hat eine stabile Ordnung
+
+ • Kardinalzahlprinzip
+ Das zuletzt genannte Zahlwort gibt die Anzahl der Objekte in der Menge an
+
+ • Abstraktionsprinzip
+ Es kann jede beliebige Menge ausgezählt werden, egal welche Objekte es sind
+ What-to-count
+ • Prinzip der Irrelevanz der Anordnung Prinzipien: Was wird gezählt
+ Anordnung und Reihenfolge der zu zählenden Objekte
+ sind für das Zählergebnis nicht relevant
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Zählen – Mathematisches Fundament
+
+ • als Durchlauf der Nachfolger → Ordinalzahlaspekt mit Peano-Axiomen
+ • als Abbildung von Mengen → Kardinalzahlaspekt mit dem Zählen als Messvorgang, über den
+ die Anzahl der Elemente einer (endlichen) Menge bestimmt wird.
+
+ → Exkurs: Funktionsbegriff
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Zählen – Mathematisches Fundament → Funktionsbegriff
+
+ Zwei nicht-leere Mengen von Elementen, z.B. die Menge A mit Gabeln und die Menge B mit
+ Messern, sollen so verbunden werden, dass jedem Element aus A ein Element aus B zugeordnet
+ wird. → Funktion (Abbildung)
+
+ Definition: f ist eine Funktion von 𝐴 ≠ nach 𝐵 ≠ , wenn jedem Element a aus A genau
+ ein Element b aus B durch eine (eindeutige) Vorschrift zugeordnet ist.
+ Man schreibt: 𝑓: 𝐴 ՜ 𝐵 oder auch 𝑓(𝑎) = 𝑏
+ Nur wenn Folgendes gilt, handelt es sich
+ mathematisch gesehen um eine Funktion:
+ • Totalität: JEDEM Element von A wird ein
+ Element von B zugeordnet und
+ • Eindeutigkeit: jedem Element von A wird
+ HÖCHSTENS EIN Element von B
+ zugeordnet
+ A B
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Zählen – Mathematisches Fundament
+ Nur wenn beide folgenden Forderungen erfüllt sind, handelt es sich mathematisch gesehen um eine Funktion:
+ • Totalität: JEDEM Element von A wird ein Element von B zugeordnet
+ • Eindeutigkeit: jedem Element von A wird HÖCHSTENS EIN Element von B zugeordnet
+
+ widerspricht der
+ Totalität; grauer Gabel widerspricht der Eindeutigkeit;
+ wird nichts zugeordnet roter Gabel werden zwei
+ Messer zugeordnet
+
+ erfüllt beide Kriterien
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Zählen – Mathematisches Fundament
+
+ Bei dieser Funktion werden einige Elemente
+ aus B nicht getroffen.
+ Zwei Elementen aus A wird außerdem das
+ gleiche Element aus B zugeordnet.
+
+ Eigenschaften von Funktionen:
+ Wenn (je zwei) verschiedenen Elementen aus A stets verschiedene Elemente aus B zugeordnet
+ werden, so nennt man die Funktion injektiv; nicht alle Elemente in B müssen getroffen werden.
+
+ Wenn jedes Element aus B mindestens einem Element aus A zugeordnet ist, so nennt man die
+ Funktion surjektiv; jedes Element in B wird mindestens einmal getroffen.
+
+ Wenn jedes Element aus B von genau einem Element aus A getroffen wird, dann ist die Funktion
+ sowohl injektiv als auch surjektiv. Man nennt sie dann bijektiv („eineindeutig“)
+ (Reiss & Schmieder, 2014, S. 148)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 29
+
+## F30
+Zählen – mathematisches Fundament
+ Welche Funktion ist surjektiv, injektiv,
+ bijektiv?
+ Welche ist gar keine Funktion? 3
+
+ 1
+
+ 4
+
+ 2 5
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 30
+
+## F31
+Zählen – mathematisches Fundament
+
+ Testen Sie sich: welche Funktion ist
+ surjektiv, injektiv, bijektiv?
+ Welche ist keine Funktion? injektive Funktion
+ 3
+ bijektive Funktion
+
+ 1
+ 4
+
+ surjektive Funktion
+
+ 5
+ 2
+
+ keine Funktion keine Funktion
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 31
+
+## F32
+Was hat das mit dem Zählen zu tun?
+
+ Zählen ist mathematisch gesehen eine bijektive Abbildung zwischen einer Menge M von
+ Objekten und einem geordneten Anfangsabschnitt der natürlichen Zahlen (ohne Null).
+
+ Jedem Objekt wird genau eine natürliche Zahl zugewiesen. Die Reihenfolge der Objekte in der
+ Menge ist dabei irrelevant, beim Zählprozess werden die natürlichen Zahlen jedoch in ihrer
+ Reihenfolge lückenlos zugeteilt. Beim Abzählen wird so jedem Element aus M eineindeutig eine
+ natürliche Zahl zugewiesen. Die letzte Zahl des Anfangsabschnittes der natürlichen Zahlen
+ entspricht der Anzahl an Objekten (Kardinalzahlprinzip).
+
+ 1
+ 2
+ 3
+ 4
+
+ (Hasemann & Gasteiger, 2020, S. 7)
+ M
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 32
+
+## F33
+Überblick
+
+ • Anzahlbestimmung ohne Zählen
+
+ • Zahlworte und Zählen
+
+ • Zahlbegriffserwerb im Anfangsunterricht
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Zahlenräume
+
+ Wir kennen bereits den Begriff der Zahlbereiche
+ (natürliche Zahlen, ganze Zahlen, rationale Zahlen etc.)
+
+ Ein Zahlenraum ist ein fest definierter Abschnitt auf einem bestimmten Zahlbereich, wobei man
+ hier meist von den natürlichen Zahlen ℕ ausgeht.
+ Häufig betrachtete Zahlenräume sind
+ • bis 10 / bis 20
+ • bis 100 (nach Hessischen Kerncurriculum zu erarbeiten bis Ende Klasse 2)
+ • bis 1000
+ • bis 1.000.000 (nach Hessischem Kerncurriculum zu erarbeiten bin Ende Klasse 4)
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
+Zahlbegriffserwerb im arithmetischen Anfangsunterricht
+
+ • Ende des 1. Schuljahres: fundierter Zahlbegriff im Zahlenraum bis 20 (orientieren und sicher
+ rechnen können)
+ • flexible Zuordnung von Mengen zu Ziffern (schriftlich) und Zahlwörtern (verbal) sowie Verfügen
+ über verschiedene Zahlaspekte
+ • Beziehungen zwischen Zahlen können hergestellt werden
+
+ Grundvorstellungen
+ Darstellungen vernetzen Zahlbeziehungen nutzen
+ (Zahlaspekte) entwickeln
+
+ •
+ •
+ Kardinalzahlaspekt
+ Ordinalzahlaspekt 3 3=5–2
+ • Maßzahlaspekt 0 3+3=6
+ • Operatoraspekt
+ • Rechenzahlaspekt
+ …
+ • Kodierungsaspekt drei
+ • Relationaler Zahlaspekt
+
+ Mini-Module zum Selbststudium: https://pikas.dzlm.de/schumas/differenzierung/modul-1/mini-module
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 35
+
+## F36
+Arithmetische Vorkenntnisse – Zählen und Zahlaspekte, empirische Studien
+
+ Studie: Hasemann (2007) Erfolgreich
+ etwa 1000 Teilnehmende, kurz vor Schuleintritt
+
+ Zählen bis 20 77%
+ Studie zur Zahlwortreihe: Schmidt (1982)
+ Weiterzählen von 9 bis 15 72% 1138 Teilnehmende, Schulanfänger:innen:
+
+ In Zweierschritten von 2 bis 14 zählen 50% • mind. zur Zahl 5: 99% der Kinder
+ • min. zur Zahl 10: 97% der Kinder
+ • mind. zur Zahl 20: 70% der Kinder
+ 20 geordnete Klötze abzählen 58%
+ • mind. zur Zahl 30: 45% der Kinder
+ • min. zur Zahl 100: 15% der Kinder
+ 20 ungeordnete Klötze abzählen 49%
+
+ 17 Klötze rückwärts zählen 32%
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 36
+
+## F37
+Fingerzählen gezielt fördern – eine Trainingsstudie
+
+ Studie: Poletti, Krenger, Létang, Hennequin & Thevenot (2025) Richtig gelöste Additionsaufgaben (in %)
+ 100
+ Teilnehmende: 328 Vorschulkinder (5–6 Jahre), Frankreich
+ 90
+ Design: Vortest – zweiwöchiges Training – Nachtest; Vergleich mit
+ Kontrollgruppe 80 77%
+ Training: Kinder, die bisher nicht mit den Fingern rechneten, lernten 70
+ explizit, einfache Additionen mit den Fingern zu lösen.
+ 60
+ Ergebnis: Trainierte Kinder verbesserten sich deutlich stärker als Kinder
+ der Kontrollgruppe (siehe Grafik). 50 48%
+
+ Fazit: Fingerzählen ist eine wirksame Strategie, die explizit vermittelt 40%
+ 40 37%
+ werden kann – keine „Krücke“, die man unterbinden sollte.
+ 30
+
+ 20
+
+ 10
+
+ 0
+ Vortest Nachtest
+ Trainingsgruppe Kontrollgruppe
+
+ (Poletti et al., 2025)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 37
+
+## F38
+Zahlbegriffserwerb im arithmetischen Anfangsunterricht
+
+ Drei konzeptionell verschiedene Vorgehensweisen:
+
+ 1. Schrittweise Einführung einer Zahl nach der anderen: Erst die Eins, dann die Zwei usw.
+ (→ in modernen Schulbüchern kaum noch zu finden)
+ 2. Einführung einiger Zahlen (z.B. 1 bis 4 oder 1 bis 6), anschließend meist schrittweise
+ Einführung der weiteren Zahlen (5 und 6, 7 und 8, 9 und 10)
+ 3. Betrachtung eines größeren Zahlenraums (1 bis 10 oder 1 bis 20) als Ganzes
+ (→ hat sich im modernen Mathematikunterricht bewährt)
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 38
+
+## F39
+Was spricht gegen Vorgehensweise 2?
+
+ 2. Kleinschrittige Einführung der Zahlen 1 bis 4, dann paarweise bis 10
+ Entspricht dem „Prinzip der kleinen Schritte“ von 1955:
+ „Rechenunterricht kann nur zum Erfolg führen, wenn er in kleinen und kleinsten Schritten vom
+ Einfachen zum Schwierigen fortschreitet. Dieses Prinzip der kleinen Schritte gilt (. . .) für alle
+ Altersstufen und ist somit grundlegendes Prinzip des Rechenunterrichts“ (Kultusministerium NRW, 1955)
+
+ • Auffassung ist heute umstritten
+ • widerspricht aktuellen Erkenntnissen zum (konstruktivistischen) Lernen
+ • Zahlbeziehungen können kaum untersucht werden
+ • fraglich, ob die 1 wirklich die „einfachste“ Zahl ist – und was ist mit der 0?
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
+Was spricht für Vorgehensweise 3?
+
+ 3. Ganzheitliche Einführung des Zahlenraums bis 10 bzw. bis 20
+ • Lernen vollzieht sich ganzheitlich
+ Konstruktivistisches Lernen bedeutet das Anknüpfen an das vorhandene Wissen, wobei neue Wissensstrukturen ähnlich wie bei
+ einem Netz in der Auseinandersetzung mit Lerngelegenheiten aktiv konstruiert werden. Das Lernen erfolgt also individuell und
+ Kinder lernen mit unterschiedlichem Tempo.
+ • Anknüpfen an Erwartungshaltung der Kinder
+ Schulanfänger:innen verfügen bereits über vielfältige Vorerfahrungen. Eine kleinschrittige Einführung „längst bekannter“ Zahlen kann
+ leicht zu einem Motivationsabfall führen.
+ • Aufgreifen der Vorkenntnisse der Kinder
+ Vorkenntnisse sind häufig zahlreich und vielfältig, vor allem in einer ganzen Klasse. Bei einer ganzheitlichen Einführung lassen sie
+ sich gut verknüpfen und weiterentwickeln.
+ • Differenzierungsmöglichkeiten im Anfangsunterricht
+ Mit der ganzheitlichen Betrachtung lassen sich sowohl die Unterforderung mancher Lernender als
+ auch die Förderung leistungsschwächerer Kinder besser umsetzen
+ • Mehr Möglichkeiten für das aktiv-entdeckende Lernen
+ Zahlbeziehungen können nur dann untersucht werden, wenn ausreichend Zahlen zur Verfügung stehen. In einem umfassenderen
+ Zahlenraum gibt es mehr Möglichkeiten für das Entdecken und Begründen.
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 40
+
+## F41
+Beispielseite für die ganzheitliche Einführung
+
+ (Hasemann & Gasteiger, 2020, S. 106)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 41
+
+## F42
+Darstellungen vernetzen
+ Zahlen darstellen
+
+ Anknüpfend an die Vorerfahrungen der Kinder lassen sich Zahlen auf unterschiedlichste Art
+ handelnd oder bildlich darstellen, z.B.:
+ • Darstellungen von Mengen konkreter Objekte
+ • Darstellungen von Punktmengen, Strichlisten, usw.
+ • Zahlbilder der verschiedensten Art (Zahlbilder auf Spielwürfeln
+ oder sonstige Muster)
+ • Maßzahlen (z. B. Geldwerte: 2 €, Zeitspannen)
+ • wiederholte Handlungen oder Ereignisse
+ (z. B. Tonfolgen, Schritte)
+ • Beispiele für die Verwendung von Zahlen
+ und Ziffern zur Codierung, z.B.
+ Telefonnummern oder Autokennzeichen,
+ • Zahlzerlegungen (2+3 = 5)
+
+ (Lengnink & Helmerich, 2012, Karte 1)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 42
+
+## F43
+Zahlbeziehungen nutzen
+ Zahlbeziehungen erkennen und nutzen
+
+ Wichtige Erkenntnisse am Ende des Anfangsunterrichts:
+ • Eine Zahl lässt sich auf ganz unterschiedliche Weisen darstellen
+ (siehe Zahlaspekte, aber auch verschiedene Bilder zur gleichen Zahl)
+ • Es können Beziehungen zwischen Zahlen hergestellt und genutzt werden
+ • Nicht jede Aufgabe muss neu gerechnet oder neu durch abzählen gelöst werden.
+ → wichtige Voraussetzungen zur Ablösung vom zählenden Rechnen
+
+ 6 ist das Doppelte von 3
+ 6 hat den Vorgänger 5 und
+ 6 ist das Dreifache von 2 den Nachfolger 7
+
+ 6 lässt sich zerlegen in 1 und 5
+ 6 ist die Hälfte von 12
+ oder 2 und 4 oder 3 und 3
+ 6 liegt zwischen 0 und 10, aber näher
+ 6 ist ein Zehntel von 60 an der 10 als an der 0
+
+ (Hasemann & Gasteiger, 2014)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 43
+
+## F44
+Zahlbeziehungen erkennen und nutzen – zentrale Komponenten
+
+ Drei wichtige Einsichten als Voraussetzung um Zahlbeziehungen nutzen zu können
+
+ Teil-Ganzes-Konzept:
+ Zerlegung von Mengen in Teilmengen und Zusammensetzung von Mengen aus Teilmengen
+ Voraussetzung zum Erwerb der Grundoperationen (Addition, Subtraktion, Multiplikation, Division)
+
+ (An-)Zahlen vergleichen: „Mia hat 4 Kekse, Paul hat 5 Kekse. Wie
+ viele Kekse hat Paul mehr als Mia?“
+ Bestimmen von Differenzmengen über 1-zu-1-Zuordnung oder Abzählen;
+ quantitative Bestimmung, die über mehr oder weniger hinausgeht; es geht „Mia hat 5 Kekse, sie hat einen Keks
+ um die Relation zwischen Mengen mehr als Paul. Wie viele Kekse hat Paul?“
+ (Bsp. angepasst aus: Padberg & Benz, 2021, S. 25)
+
+ Welche Zahlenkarte gehört an diese Position?
+ Zahlen positionieren:
+ Ordinale Beziehungen zwischen Zahlen in Bezug auf Rangordnung, z.B.
+ Vorgänger, Nachfolger, relative Abstände von Zahlen zueinander etc.
+ Kardinale und ordinale Vorstellung verbinden; leeren Zahlenstrahl nutzen Wohin gehören die Zahlenkarten?
+ Abbildung und Aufgabe übernommen von: https://pikas-mi.dzlm.de/inhalte/zahlvorstellungen-tragf%C3%A4hige-vorstellungen-aufbauen-zr-bis-
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 100/hintergrund/beziehungen nach Höhtker & Selter, 1995)
+ 44
+
+## F45
+Zählen und Zählerfahrungen, Anzahlerfassung, Strukturierung
+
+ (Lengnink & Helmerich, 2012)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 45
+
+## F46
+Zählen und Zählerfahrungen, Anzahlerfassung, Strukturierung
+
+ (Lengnink & Helmerich, 2012)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 46
+
+## F47
+Bilderbücher im Anfangsunterricht
+
+ Warum Bilderbücher? Sie bieten Zahlen in einem sinnstiftenden Kontext, knüpfen an Vorerfahrungen aus Familie und Kita an, regen zum Zählen, Vergleichen und Strukturieren an
+ und schaffen Anlässe für mathematische Gespräche.
+
+ Es fährt ein Boot nach Schangrila Eins, fünf, viele Fünfter sein
+
+ März & Scholz (2006), Thienemann Pacovská (2010; Orig. 1990), Minedition Jandl & Junge (1997), Beltz & Gelberg
+ Tier-Zählreim von 1 bis 10 vorwärts und rückwärts – Zahlen bis 10 mit Mengen, Würfelbildern und tastbaren Fünf Figuren warten auf den Arzt: Ordnungszahlen,
+ Zahlwortreihe und Anzahlen verbinden Ziffern – Darstellungen vernetzen Anzahlen und Teil-Ganzes an der Fünf
+
+ Alle zählen Der Igel, der wissen wollte, wie viele Stacheln er hat 365 Pinguine
+
+ Roskifte (2022), Gerstenberg Herzog & Fritz (2021), Ernst Reinhardt Fromental & Jolivet (2008), Carlsen
+ Anzahlen bestimmen, Mengen vergleichen Zählen bis 20, Kardinalzahlaspekt und Teil-Ganzes- Täglich kommt ein Pinguin dazu: Zählstrategien,
+ (mehr/weniger) und Unterschiede finden Beziehungen Bündeln, Schätzen, größere Anzahlen
+
+ (vgl. PIKAS-Team, o. J.; Grundschulverband, 2012)
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 47
+
+## F48
+Take home messages
+
+ • Kleine Anzahlen können auch ohne Zählen erfasst werden.
+ Hilfreich sind hierbei strukturierte Darstellungen.
+ • Der Erwerb der Zahlwortreihe ist ein Prozess über mehrere Stufen. Die Regeln zur Bildung
+ müssen gelernt werden.
+ • Dem Zählen liegen verschiedene Prinzipien zugrunde; nur wenn sie eingehalten werden,
+ verläuft der Zählprozess korrekt. Mathematisch ist das Zählen eine bijektive Abbildung.
+ • Kinder bringen eine Vielzahl von Erfahrungen zu Zahlen und zum Zählen in den Unterricht mit.
+ Ein guter Unterricht muss daran anknüpfen und im Anfangsunterricht nicht zu kleinschrittig
+ vorgehen. Stattdessen sollte der Zahlenraum bis 20 erfahrbar gemacht werden, so dass Kinder
+ sich hierin sicher orientieren können.
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 48
+
+## F49
+Literatur
+
+ • Benz, C.; Peter-Koop, A., & Grüßing. M. (2015). Frühe mathematische Bildung. Mathematiklernen der Drei- bis Achtjährigen. Springer Spektrum.
+ • Fromental, J.-L. & Jolivet, J. (2008). 365 Pinguine. Carlsen.
+ • Grundschulverband (2012). Empfehlungsliste: Kinderbücher zu Zahlen, Mengen usw. Grundschulverband.
+ • Hasemann, K. (2007). Anfangsunterricht Mathematik. Spektrum Akademischer Verlag
+ • Hasemann, K. & Gasteiger, H. (2014, 2020). Anfangsunterricht Mathematik, versch. Auflagen. Springer Spektrum.
+ • Herzog, M. & Fritz, A. (2021). Der Igel, der wissen wollte, wie viele Stacheln er hat. Ernst Reinhardt.
+ • Jandl, E. & Junge, N. (1997). Fünfter sein. Beltz & Gelberg.
+ • Lengnink, K. & Helmerich, M. (2012). Spürnasen Mathematik. Mathekartei 1 und 2. Duden Schulbuchverlag.
+ • März, L. & Scholz, B. (2006). Es fährt ein Boot nach Schangrila. Thienemann.
+ • Pacovská, K. (2010). Eins, fünf, viele (Orig. 1990). Minedition.
+ • Padberg, F., & Benz, C. (2021). Didaktik der Arithmetik. Spektrum.
+ • PIKAS-Team (o. J.). Bilderbücher-Liste für den Schulanfang. https://pikas.dzlm.de
+ • Poletti, C., Krenger, M., Létang, M., Hennequin, A. & Thevenot, C. (2025). Finger counting training enhances addition performance in
+ kindergarteners. Child Development. https://doi.org/10.1111/cdev.14146
+ • Reiss, K. & Schmieder, G. (2014). Basiswissen Zahlentheorie. Eine Einführung in Zahlen und Zahlbereiche. Springer Spektrum.
+ • Roskifte, K. (2022). Alle zählen. Gerstenberg.
+ • Scherer, P. & Moser-Opitz, E. (2010). Fördern im Mathematikunterricht der Primarstufe. Springer.
+ • Schipper, W. (2009). Handbuch für den Mathematikunterricht an Grundschulen. Schroedel.
+ • Urff, C. (2024). Fingerzahlen (App).
+
+2. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 49

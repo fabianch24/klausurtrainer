@@ -1,0 +1,208 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 04
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 10.11. – 16.11. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 17.11. – 23.11. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+
+1) Das Siebenersystem
+ Gehen Sie zu dritt zusammen. Jeder von Ihnen stellt eine Siebenerpotenz dar:
+ Einer (70), Siebener (71), Neunundvierziger (72).
+ Beginnen Sie zunächst bei 0 zu zählen.
+
+ • Der Einer (70) beginnt zu zählen: 0, 1, 2, 3, 4, 5, 6
+ • Die nächste Zahl muss von Einer (70) und Siebener (71) gemeinsam gebildet werden. Jetzt sagt der
+ Siebener (71) „1” und der Einer (70): „0”
+ • Der Einer (70) fährt fort: 1, …, 6, der Siebener (71) sagt „1” vor dem Einer (70)
+ • Jetzt sagt der Siebener (71) „2” und der Einer (70) „0”
+ Wo können Sie mit dem Zählen beginnen, damit auch Ihre dritte Person (7 2) zum Zuge kommt?
+ Hinweis: Nur für iOS und iPadOS kostenlos!
+ App Stellenwerttafel - https://apps.apple.com/de/app/stellenwerttafel
+ Erklärvideo - https://www.youtube.com/watch?v=YZwKEbaQq9Y
+
+ 72 71 70
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Vorgänger und Nachfolger in Stellenwertsystemen – Bündeln und Entbündeln
+ Nachdem Sie in der ersten Aufgabe bereits das Zählen in einem anderen Stellenwertsystem geübt haben,
+ werden Sie Ihre Erkundungen nun mit der Arbeit an Stellenwerttafeln vertiefen. Skizzieren Sie je eine
+ Stellenwerttafel zur Basis 5 und eine zur Basis 7 (es reichen drei Stellen, siehe Bild). In Ihre Stellenwerttafel
+ sollen Sie gleich konkrete Materialien legen (z.B. Stiftkappen o. ä.).
+ Ziel ist es, sich mit dem Prinzip des Bündelns und Entbündelns auseinanderzusetzen.
+ a) Legen Sie die Zahlen 167 und 205 jeweils in die entsprechende Stellenwerttafel.
+ b) Legen Sie jeweils den Vorgänger und den Nachfolger dieser beiden Zahlen in den jeweiligen
+ Systemen. Wie müssen Sie dabei vorgehen? Was hat das mit Bündeln bzw. Entbündeln zu tun?
+ Finden Sie anschließend eine visuelle Darstellung, um diesen Prozess festzuhalten.
+
+ Beispiel zur Basis 6:
+ Darstellung der Zahl 1046 mit Büroklammern im entsprechenden Stellenwertsystem.
+
+ 62 61 60
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Stellenwertsysteme – verschiedene Basen
+
+a) Übersetzen Sie die links angegeben Zahlen aus dem Zehnersystem in das Stellenwertsystem mit der
+ Ihnen zugeteilten Basis. Setzen Sie dazu zunächst in der ersten Zeile die Ihnen zugeteilte Basis ein und
+ machen Sie sich mit den Potenzen Ihrer Basis vertraut.
+ Übersetzen Sie die Zahlen des Zehnersystems in das Ihnen zugeteilte Stellenwertsystem – wie gehen Sie
+ dabei vor?
+b) Überlegen Sie nun allgemein: Wie hängt die Anzahl der zur Verfügung stehenden Ziffern mit der Basis
+ Ihres Stellenwertsystems zusammen?
+ Wie lässt sich die Basis-Zahl jeweils im entsprechenden Zahlsystem darstellen?
+ Überprüfen Sie Ihre Antworten auch für die Stellenwertsysteme zur Basis 5 und Basis 7.
+
+ Basis: __________
+
+ Zahl (im Zehnersystem) (__4) (__3) (__²) (__¹) (__0)
+
+a) 110
+
+b) 210
+
+c) 310
+
+d) 410
+
+e) 510
+
+f) 610
+
+g) 710
+
+h) 810
+
+i) 910
+
+j) 1010
+
+k) 2510
+
+l) 5010
+
+m) 5110
+
+n) 10010
+
+o) 12410
+
+p) 1 0 0
+
+q) 1 1 2
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Zahlen in verschiedenen Stellenwertsystemen
+ a) Vervollständigen Sie die Tabelle bzgl. unterschiedlicher Basen.
+ b) Schauen Sie sich Ihre ausgefüllte Tabelle genau an. Markieren Sie die Zellen mit der ersten
+ zweistelligen Zahl. Was fällt Ihnen auf? Wie kommt das? Bitte schreiben Sie in zwei bis drei Sätzen was
+ Ihnen dabei auffällt.
+
+ Basis 10 110 210 310 410 510 610 710 810 910 1010 1110
+
+ Basis 2
+
+ Basis 3 13 23 103 113 123 203 213 223 1003 1013 1023
+
+ Basis 4 14 24 34 104 114 124 134 204 214 224 234
+
+ Basis 5
+
+ Basis 6 16 26 36 46 56 106 116 126 136 146 156
+
+ Basis 7
+
+ Basis 8
+
+ Basis 9
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+2) Zahlen in verschiedenen Stellenwertsystemen
+In der Präsenzaufgabe haben Sie bereits die Vorgänger und Nachfolger in anderen Stellenwertsystemen bestimmt.
+Das Rechnen in nicht-dekadischen Stellenwertsystemen stellt eine weitere Hürde dar.
+ a) Lösen Sie die folgenden Aufgaben. Schreiben Sie die Zahlen untereinander und rechnen Sie schriftlich.
+ Notieren Sie die Überträge.
+ b) Reflektieren Sie kurz: Wofür kann Sie diese Aufgabe als angehende Grundschullehrkräfte
+ sensibilisieren? Schreiben Sie zwei bis drei Sätze dazu auf.
+
+ Aufgabe Rechnung
+
+ a) 324 + 324 =
+
+ b) 356 + 136 =
+
+ c) 549 + 469 =
+
+ d) 1112 + 1012 =
+
+ e) 6248 - 468 =
+
+ f) 2113 - 123 =
+
+ g) 3425 - 445 =
+
+ h) 11102 - 112 =
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b)
+
+ 6
+
+## F7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+3) Materialerkundung: Dienes-Material
+Das Dienes-Material (Erfinder: Zoltan Paul Dienes) wird in der Grundschule eingesetzt, um mathematische
+Vorstellungsprozesse von Schüler*innen im Zahlenraum bis 1000 und höher und die damit verbundenen
+Rechenoperationen handelnd zu unterstützen.
+
+ http://www.lernspielkiste.de
+Machen Sie sich mit dem Dienes-Material vertraut: https://mathsbot.com (Hinweis: normalerweise ist das Material
+aus Holz, hier finden Sie eine digitale Version).
+a) Wie wird unser Stellenwertsystem im Dienes-Material verdeutlicht? Gehen Sie in Ihrer Beschreibung auch
+ auf das Stellenwertprinzip und das Prinzip der fortgesetzten Bündelung ein (ca. eine halbe Seite).
+b) Das Dienes-Material gibt es auch für andere Stellenwertsysteme. Beschreiben Sie wie das Dienes-Material im
+ 4er-System aussehen würde. Fertigen Sie eine Skizze an.
+
+ 7

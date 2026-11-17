@@ -1,0 +1,738 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V05: Stellenwertsysteme
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+9. November 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 Leoci) 2
+
+## F3
+Überblick
+
+ Zählen und Zahlenschreiben
+
+ … wie die Ägypter
+ … wie die Babylonier
+ … wie die Römer
+ ... im Dezimalsystem
+ … in anderen Stellenwertsystemen
+
+ (Abb. aus: Lengnink, 2012, Spürnasen Mathematik. Zahlen und Rechnen 1, S. 75)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Einstieg 1: Wie viele Punkte? Bündeln, was das Zeug hält
+ (Vorlage in OLAT)
+
+ Vorgehen:
+
+ Immer 10! Kreisen Sie ein!
+ Tragen Sie Ihre Zählergebnisse in die Stellenwerttabelle ein!
+ Wie heißt die Zahl?
+ Hunderter Zehner Einer
+
+ Immer 5! Kreisen Sie ein!
+ Tragen Sie Ihre Zählergebnisse in die Stellenwerttabelle ein!
+
+ Wie heißt die Zahl? … … Fünfer Einer
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Einstieg 2
+
+ Was könnte hier passiert sein?
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Zahlen lesen und schreiben
+
+ Was könnte hier passiert sein?
+
+ Herausforderung: Inversion im deutschen Zahlsystem
+
+ Rechts-Links-Schwäche
+
+ Unsicherheit wegen Sprechweise der dt. Zahlen
+
+ Mangelndes Stellenwertverständnis
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Historische Entwicklung des Stellenwertsystems und der Ziffernschreibweise
+ Entwicklung der Ziffernschreibweise (Benölken et al., 2018, S. 210)
+
+ Indien: Erster Arabische Ziffern
+ Nachweis des im dekadischen
+ Stellenwert- System auf
+ systems, Papier, 13./14.
+ Basis 10 mit der Jhdt.
+ Null,
+ 6. Jhdt.
+
+ 2000 1000 1000 2000
+ 0
+ Verdrängung der
+ Sexagesimalsystem der römischen
+ Babylonier, Dekadisches System in Zahlschrift im
+ Stellenwertsystem, den arabischen Raum 15./16. Jhdt. etwa
+ Basis 60 übernommen, 8. Jhdt. zeitgleich mit dem
+ Buchdruck
+ (Benölken et al., 2018)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Ägyptisches Zahlsystem
+
+ Bestandteil der Hieroglyphen
+ Prinzipien: Reihung und Bündelung zu je 10 Einheiten
+
+ Für welche Zahl stehen diese Zeichen?
+
+ • 100 stellt ein Seil dar
+ • 1000 ist die Lotusblüte
+ • 10 000 steht für einen Schilfhalm
+ • 100 000 ist eine Kaulquappe
+ • 1 000 000 ist das Zeichen für Gottheit
+ (Benölken et al., 2018, S. 206)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Zählen mit den Händen
+
+ • Jeder Finger ein Zählobjekt
+ • Mit einer Hand Zählen bis 5 3
+ • Mit zwei Händen Zählen bis 10 2 4
+ 5
+ 1
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 9
+
+## F10
+Historisches Zählen mit Händen
+
+ • Jedes Fingerglied ein Zählobjekt
+ • Daumen als „Zähler“ / Positionsanzeiger
+ • Mit einer Hand zählen bis 12 mit 4 ⋅ 3 Fingergliedern
+ • Mit zwei Händen zählen bis 60
+ 4
+ 1 7
+ 5 10
+ 8
+ 2 11
+ 6 9
+ 3
+ 12
+ 5 10
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Historisches Zahlsysteme: Sexagesimalsystem der Babylonier
+
+ Eine Hand zählt bis 12, die andere Hand ist ‚Buchhaltung‘ der vollen Zwölfer
+
+ 3·12+8=44
+
+ 3 ⋅ 𝟏𝟐 8
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Historisches Zahlsysteme: Sexagesimalsystem der Babylonier
+
+ Sexagesimalsystem (sexagesimus, lat.: der Sechzigste)
+ • Babylonier, vor etwa 4000 Jahren
+ • Keilschrift
+ • Nur 2 Zeichen für Einer und Zehner,
+ um die ersten 59 Zahlen darzustellen
+ • Bündelung (10, 60, 600)
+ • Positionssystem ab 60: Wert eines Zeichens ist abhängig von seiner Position;
+ ein Keil kann dann sowohl 1, 60, 3600 oder 216000 bedeuten
+ → Stellenwertsystem mit der Basis 60
+ • Problem der Eindeutigkeit der dargestellten Zahlen; Schwierigkeiten beim Rechnen
+ Zahl 423 375 in der Stellenwerttafel =313
+
+ =66
+
+ (Benölken et al., 2018; Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Historische Zahlsysteme: Zahlen schreiben wie die Römer
+
+ I V X L C D M
+ 1 5 10 50 100 500 1000
+ = = = = = =
+ 5⋅1 2⋅5 5⋅10 2⋅50 5⋅100 2 ⋅500
+
+ Alternierende (abwechselnde) 5er und 2er Bündelung
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+Merkhilfe für M und C:
+ Die römische Zahlschrift M von lateinisch „mille“ für 1.000;
+ C von „centum“ für 100
+ https://de.wikipedia.org/wiki/Römische_Zahlschrift
+
+ I V X L C D M
+ 1 5 10 50 100 500 1000
+
+ Regeln:
+ 1) Zuerst werden die Tausender notiert, falls sie vorkommen, dann ggf. die Hunderter, dann ggf.
+ die Zehner und zuletzt ggf. die Einer.
+ 2) Falls zu D noch Hunderter bzw. zu L noch Zehner bzw. zu V noch Einer hinzugezählt werden
+ sollen, stehen diese rechts von D bzw. L bzw. V (VIII, CXXX).
+ 3) Ein Zeichen I, X oder C darf nur von dem jeweils Fünf- oder Zehnfachen abgezogen werden;
+ man notiert das abzuziehende Zeichen dann unmittelbar links vor dem zu vermindernden
+ Zeichen (IV, IX, XC).
+ 4) Unter Beachtung der ersten drei Regeln müssen möglichst wenige Zeichen verwendet werden.
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27
+
+## F15
+Die römische Zahlschrift
+
+ → Übersetzen Sie diese Zahlen in die römische Zahlschrift!
+ 534 =
+ MCCVII =
+ 998=
+
+ 777=
+ 1998=
+ 6498=
+
+ LXIV= Regeln:
+ 1) Zuerst werden die Tausender notiert, falls sie vorkommen, dann ggf. die Hunderter, dann ggf. die Zehner und zuletzt
+ XCI= ggf. die Einer.
+ MMMCMX= 2) Falls zu D noch Hunderter bzw. zu L noch Zehner bzw. zu V noch Einer hinzugezählt werden sollen, stehen diese
+ rechts von D bzw. L bzw. V.
+ 3) Ein Zeichen I, X oder C darf nur von dem jeweils Fünf- oder Zehnfachen abgezogen werden; man notiert das
+ abzuziehende Zeichen dann unmittelbar links vor dem zu vermindernden Zeichen.
+ 4) Unter Beachtung der ersten drei Regeln müssen möglichst wenige Zeichen verwendet werden.
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+Die römische Zahlschrift
+
+ I V X L C D M
+ 1 5 10 50 100 500 1000
+
+ Versuchen Sie die beiden römischen Zahlen MCDXIX und MCCVII zu addieren, ohne diese in Dezimalzahlen
+ umzuwandeln. Addieren Sie anschließend im 10er-System:
+ 647 518
+ 1419 Stellenweises Addieren Für Rechnungen
+ 𝑀𝐶𝐷𝑋𝐼𝑋
+ + 1207 funktioniert in der römischen verwendete man
+ + 𝑀𝐶𝐶𝑉𝐼 𝐼 ________
+ _____________ Zahlschrift nicht! einen Abakus
+
+ (Padberg & Büchter, 2015, S. 28)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 17
+
+## F17
+Die römische Zahlschrift – Zusammenfassung
+
+ I V X L C D M
+ 1 5 10 50 100 500 1000
+
+ • Die einzelnen Zeichen transportieren den Wert, weitgehend unabhängig von der Position
+ (Ausnahme I, X, C auf der Position links)
+ • Alternierende Bündelung (Fünfer und Zweier)
+ • Additiv (und subtraktiv)
+ • Ein Zeichen für die Null existiert nicht
+ • Für größere Zahlen muss ein neuer Buchstabe definiert werden → z.B. für 10.000
+ • Schriftliche Rechenverfahren (v.a. Multiplikation & Division) sind langwierig und kompliziert;
+ Rechnungen werden gegenständlich am Rechenbrett bzw. Abakus durchgeführt
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 18
+
+## F18
+Römische Zahlen im Mathematikunterricht
+
+ (Wallis, Mathefreunde 4,
+ 2017, S. 18)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 19
+
+## F19
+Römische Zahlenschreibweise
+
+ Warum beschäftigen wir uns mit anderen Zahlsystemen?
+ • Blick „fremde“ Zahlsysteme zeigt, wie schwierig das Erlernen eines Zahlensystems sein kann.
+ • Man gewinnt auch neue Einsichten bezüglich des eigenen Zahlsystems.
+
+ Es fallen Vorteile und Bildungsgesetze des eigenen Zahlsystems auf:
+ • Darstellung von Zahlen in unserem Dezimalsystem ist kurz und einfach
+ • Rechnen gelingt mit wenigen Regeln
+ • Im Gegensatz zu den römischen Zahlen etwa mit Fünfer-Zweier-Bündel sind im Dezimalsystem die
+ Bündelungszahlen regelmäßig die Potenzen von 10
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 20
+
+## F20
+Dezimalsystem (decem – zehn)
+
+ Was bedeutet die Zahldarstellung 3517?
+
+ Was bedeutet diese
+ Zahldarstellung?
+ Notieren Sie die
+ rechnerische Struktur!
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 21
+
+## F21
+Dezimalsystem (decem – zehn)
+
+ 3517 = 3 Tausender + 5 Hunderter + 1 Zehner + 7 Einer
+
+ T H Z E
+ 3 5 1 7
+
+ 3 ⋅1000 + 5 ⋅100 + 1 ⋅10 + 7 ⋅ 1 = 3 ⋅10³ + 5 ⋅10² + 1 ⋅10 +
+ 1 7 ⋅10 0
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 22
+
+## F22
+Dezimalsystem (decem – zehn)
+
+ 3517 = 3·10 + 5 ·10 + 1 ·10 + 7 ·10
+ 3 2 1 0
+
+ • Positionssystem: Die Position einer Ziffer innerhalb einer Zahl gibt Auskunft über den Wert der Ziffer
+ • Bündelung: Immer 10, Gliederung in Zehnerpotenzen
+ • Darstellung additiv und multiplikativ
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 23
+
+## F23
+Dezimalsystem – Struktur
+
+ Komma
+ Veranschaulicht in der Stellenwerttafel
+
+ 103 102 101 100 10-1 10-2 10-3
+
+ 1000 100 10 1 1 1 1
+ =0,1 =0,01 =0,001
+ 10 100 1000
+ T H Z E z h t
+
+ (Gaidoschik, 2025, S. 193f)
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 24
+
+## F24
+Dezimalsystem
+
+ 3517 = 3·103 + 5 ·102 + 1 ·101 + 7 ·100
+ Wie erhält man diese Darstellung?
+ T H Z E
+ Möglichkeit 1): ‘Von links nach rechts’ 3 5 1 7
+
+ Die größte Zahl, die in die 3517 passt, sind Tausender, hier genau 3.
+ Es bleiben 517 übrig:
+ 3517 = 3·103 + 517
+
+ In 517 passen 5 Hunderter, 17 bleiben übrig:
+ 517 = 5·10 + 17
+ 2
+
+ und insgesamt: 3517 = 3·103 + 5·102 + 17
+
+ In 17 passt 1 Zehner, 7 Einer bleiben übrig, die man als 7·100 schreiben kann:
+ 17 = 1·101 + 7
+ also insgesamt: 3517 = 3·103 + 5·102 + 1·101 + 7·100
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 25
+
+## F25
+Dezimalsystem
+
+ Möglichkeit 2): ‘Von rechts nach links’
+ 351 Zehner, 7 Einer bleiben übrig:
+ 3517 = 351·10 + 7·1 T H Z E
+ 3 5 1 7
+ 351 Zehner in Hunderter, das gibt: 35 Hunderter, 1 Zehner bleibt übrig:
+ 351·10 = 35·100 + 1·10
+ 35 Hunderter in Tausender, das gibt 3 Tausender und 5 Hunderter:
+ 35·100 = 3·1000 + 5·100
+ In 3 Tausender passen 0 Zehntausender und 3 Tausender:
+ 3·1000 = 0·10 000 + 3·1000 Zentrale Frage: Wie oft passen die
+ Zehnerpotenzen in die Zahl?
+ und insgesamt: 3517 = 3·103 + 5·102 + 1·101 + 7·100
+
+ Dieses sukzessive Bündeln entspricht rechnerisch sukzessiver Division mit Rest durch 10.
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 26
+
+## F26
+Nicht-dekadische Stellenwertsysteme
+
+ Andere Basis: Wie sieht die Darstellung von 3517 in Siebener-Potenzen aus?
+
+ 103 102 101 100
+ 3 5 1 7
+
+ ?
+
+ 74 73 72 71 70
+ = 2401 = 343 = 49 =7 =1
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 27
+
+## F27
+Nicht-dekadische Stellenwertsysteme
+
+ Basis b = 7
+ Wie sieht die Darstellung von 351710 (Zehnersystem)
+ in Siebener-Potenzen aus?
+ Möglichkeit 1: “von links nach rechts” (Ausmessen) Möglichkeit 1 = Greedy-Algorithmus („gieriger“ Algorithmus)
+ Maximal passt 74 = 2401 hinein, und zwar genau 1mal:
+ 3517 = 1·74 + 1116 3517-2401=1116
+
+ Weiter entsprechend: 75 74 73 72 71 70
+ 1116 = 3 ·73 + 87 1116-1029=87 = 16807 = 2401 = 343 = 49 =7 =1
+ 87 = 1·72 + 38 1 3 1 5 3
+ 38 = 5·71 + 3
+ 3 = 3·70
+
+ 351710= = 1·74 + 3 ·73 + 1·72 + 5·71 + 3·70 = 131537
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 28
+
+## F28
+Nicht-dekadische Stellenwertsysteme
+
+ Möglichkeit 2): “von rechts nach links”
+ 351710 = 502 · 71 + 3 · 70 3517:7=502 Rest 3
+ 502 · 71 = 71 · 7² + 5 · 71 75 74 73 72 71 70
+ 71 · 7² = 10 · 7³ + 1 · 7² = 16807 = 2401 = 343 = 49 =7 =1
+ 10 · 7³ = 1 · 74 + 3 · 7³
+ 1 3 1 5 3
+ 1 · 74 = 0 · 75 + 1 · 74
+
+ Das alles ineinander geschachtelt:
+ 351710 = 1 · 74 + 3 · 73 + 1 · 72 + 5 · 71 + 3 · 70 = 131537 Möglichkeit 2 = Divisionsrestverfahren
+ fortgesetzte Division durch 7; rückwärts gelesen ist das das Horner-
+ Schema
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 29
+
+## F29
+Nicht-dekadische Stellenwertsysteme
+
+ Übersetzung zurück ins Dezimalsystem:
+ 1627 ins 10er System?
+
+ 2 · 70
+ 6·7 1
+
+ 1 ·7²
+
+ Also 2·70 + 6·71 + 1·7² = 2 + 42 + 49 = 9310
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 30
+
+## F30
+Vom Dezimalsystem in ein Stellenwertsystem zur Basis g
+
+ Greedy-Algorithmus (von links nach rechts) Divisionsrestverfahren / Horner-Schema
+ 1 Welche Stufenzahl gk passt maximal in die gegebene Die Zahl fortgesetzt durch g mit Rest teilen.
+ Zahl? Die Reste sind die Ziffern – von unten nach oben gelesen.
+ 2 Wie oft passt diese Stufenzahl hinein? → Ziffer
+ 3 Verbleibt ein Rest? Rückrichtung mit dem Horner-Schema:
+ 4 Mit dem Rest die Schritte 1 bis 3 wiederholen, bis kein (13153)7 = (((1·7 + 3)·7 + 1)·7 + 5)·7 + 3
+ Rest übrig bleibt. = ((10·7 + 1)·7 + 5)·7 + 3 = (502)·7 + 3 = 3517
+ „Gierig“: In jedem Schritt wird das größtmögliche Bündel genommen.
+
+ Beide Verfahren bilden das fortgesetzte Bündeln ab: der Greedy-Algorithmus von den größten Bündeln her, das
+ Divisionsrestverfahren von den Einern her.
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 31
+
+## F31
+Übung: Umrechnen ins 4er- und 7er-System
+
+ Rechnen Sie die Zahl 174 in das 4er-System und in das 7er-System um.
+
+ Hinweise
+ • Nutzen Sie einmal den Greedy-Algorithmus und einmal das Divisionsrestverfahren.
+ • Machen Sie die Probe mit dem Horner-Schema.
+ • Überlegen Sie: Welche Bündel stecken hinter jeder Ziffer?
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 32
+
+## F32
+Lösung: (174)₁₀ = (2232)₄ = (336)₇
+
+ 4er-System mit dem Greedy-Algorithmus 7er-System mit dem Divisionsrestverfahren
+ Stufenzahlen: 1, 4, 16, 64, 256 174 : 7 = 24 Rest 6
+ 256 ist zu groß, also beginnen wir mit 64: 24 : 7 = 3 Rest 3
+ 174 = 2·64 + 46 3 : 7 = 0 Rest 3
+ 46 = 2·16 + 14 Reste von unten nach oben lesen:
+ 14 = 3·4 + 2 (174)10 = (336)7
+ 2 = 2·1
+ (174)10 = (2232)4
+
+ Probe mit dem Horner-Schema: ((2·4 + 2)·4 + 3)·4 + 2 = 174 und (3·7 + 3)·7 + 6 = 174
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 33
+
+## F33
+Stellenwertsysteme: Verallgemeinerung
+
+ Das Prinzip der fortgesetzten Bündelung
+
+ • Bündeln: Zusammenfassen der Elemente einer vorgegebenen Menge zu gleichmächtigen Teilmengen.
+ Anschaulich: Eierschachteln packen
+
+ • Basis der Bündelungsvorschrift: Größe der Teilmengen
+ Allgemein: Basis b
+ Dekadisches System: Basis 10
+ Anschaulich für das 10er System: je 10 Dinge pro Packung.
+
+ (Padberg & Benz, 2011)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 34
+
+## F34
+Stellenwertsystem im Mathematikunterricht
+
+ (Gaidoschik, 2025, S. 34)
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 35
+
+## F35
+Stellenwertsystem im Mathematikunterricht
+ Das Prinzip der fortgesetzten Bündelung verstehen
+
+ (Abb. links: Lengnink, 2012, Spürnasen Mathematik. Zahlen u. Rechnen 1, S. 75;
+ Abb. rechts: Lengnink, 2012, Spürnasen Mathematik. Zahlen u. Rechnen 2, S. 9)
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 36
+
+## F36
+Stellenwertsystem im Mathematikunterricht
+
+ Das Prinzip der fortgesetzten Bündelung
+
+ Das Zahlenbuch, Arbeitsheft 2, S. 11
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 37
+
+## F37
+Stellenwertsysteme: Verallgemeinerung
+
+ Das Stellenwertprinzip
+
+ • Notation der Bündelungsergebnisse → Ziffernfolge (z.B. 2509)
+ • Jede Ziffer hat einen Anzahlaspekt und einen Stellenwert
+
+ Anzahlaspekt
+ Wie viele dieser Bündel gibt es?
+ (z.B. 5 Hunderterbündel)
+ Stellenwert
+ Die Position/Stelle einer Ziffer n innerhalb einer Zahl gibt Auskunft über den Wert der Ziffer
+ (z.B. 1er, 10er, 100er etc.; die Ziffer 5 im obigen Beispiel ist 5 Hunderter ‚wert‘)
+
+ (Krauthausen, 2018)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 38
+
+## F38
+Beispiel Lars, die Stellenwerte und das Halb-Verstehen
+ (Video aus Mathe sicher können, A. Schink 2011, 3:55 min)
+
+ Lars (5. Klasse Gesamtschule)
+ beim „Aufräumen“ in der Stellentafel
+
+9. November 2026 39
+
+## F39
+Beispiel Lars, die Stellenwerte und das Halb-Verstehen
+
+ Mit welchem kognitiven
+
+ 113 Konflikt kämpft Lars?
+ Wie löst er ihn?
+
+ Wie können wir ihm helfen?
+
+ 59
+
+9. November 2026 40
+
+## F40
+Zählen im Stellenwertsystem: Übung
+
+ Zeichnen Sie sich eine Stellenwerttafel (Zehnersystem, also Hunderter Zehner Einer)
+ Beginnen Sie zu zählen (durch Dazulegen oder Zeichnen). Arbeiten Sie nun an der Stellenwerttafel
+ für das Dreiersystem mit den Stellenwerten Neuner, Dreier, Einer. Zählen Sie durch Handlung
+ begleitet.
+
+ 𝟏𝟎𝟑 𝟏𝟎𝟐 𝟏𝟎𝟏 𝟏𝟎𝟎
+
+ 𝟑𝟐 𝟑𝟏 𝟑𝟎
+
+ (Padberg & Büchter, 2015)
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 41
+
+## F41
+Rechnen im Stellenwertsystem
+
+ Rechnen Sie schriftlich (so wie Sie es in der Schule gelernt haben) folgende Aufgaben:
+
+ 1) Im Dezimalsystem
+ 102 342
+ a) 10210 + 5710
+ + 57 + 69
+ b) 34210 + 6910 _______ _______
+ 1 1
+
+ 159 411
+ 2) Im Dreiersystem:
+
+ a) 1003 + 123 100 211
+ b) 2113 + 223 + 12
+ _______
+ + 1 22
+ _________
+ 1 1
+ 112 1010
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 42
+
+## F42
+Stellenwertsysteme zur Basis g > 10
+
+ Ein Stellenwertsystem zur Basis g braucht g verschiedene Ziffern: 0, 1, …, g – 1.
+ Ab g > 10 reichen die Ziffern 0 bis 9 nicht mehr aus – es werden neue Ziffern benötigt.
+
+ Hexadezimalsystem A B C D E F
+ (Basis 16): 10 11 12 13 14 15
+
+ Beispiel Hexadezimalzahlen im Alltag
+ (A3F)16 = 10·16² + 3·16 + 15·1 Farbcodes im Web: Goethe-Blau ist #00618F
+ = 2560 + 48 + 15 = (2623)10 Rot 00, Grün (61)16 = 97, Blau (8F)16 = 8·16+15 = 43
+ Stufenzahlen: 1, 16, 256, 4096, … weitere Basen > 10: Duodezimalsystem (Dutzend, Gros),
+ Sexagesimalsystem der Babylonier
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 43
+
+## F43
+Take Home Messages
+
+ Das Dezimalsystem ist effizient und elegant, aber muss in seiner Systematik duchdrungen werden.
+ Jede Ziffer in unserer Zahlschrift vermittelt zwei Informationen:
+ • Zahlenwert der Ziffer:
+ Die Ziffer gibt Auskunft über die Anzahl der Bündel der betreffenden Mächtigkeit: Wie viele
+ Zehnerbündel gibt es?
+ • Stellenwert der Ziffer:
+ Sie Stellung der Ziffer innerhalb des Zahlwortes gibt die Mächtigkeit des zugehörigen Bündels
+ an: Sind es 5 Einer oder 5 Hunderter?
+ Nicht besetzte Stellen werden durch Nullen kenntlich gemacht.
+ Aufgrund des Stellenwertprinzips ist die Angabe der Bündelungseinheiten nicht erforderlich.
+ Statt 4H 0Z 3E können wir kurz und eindeutig 403 schreiben.
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 47
+
+## F44
+Take-home-messages:
+ Dezimalsystem
+
+ • Gesprochen benutzen wir kein Stellenwertsystem,
+ sondern nur das Bündelungsprinzip, denn außer den
+ Einern werden alle Bündelungseinheiten genannt:
+ 3425 – dreitausend vierhundert fünfundzwanzig
+ • Unser System beruht auf einer reinen Zehner-
+ Bündelung, daher die Charakterisierung als
+ dezimales Stellenwertsystem.
+ Bündelungseinheiten sind die Potenzen von 10:
+ 10°, 101, 10², 10³, 104, …
+ • Die ersten drei Bündelungseinheiten (HZE) dienen in
+ einem festen Dreierrhythmus zur Benennung höherer
+ Einheiten:
+ (ein)Tausender, Zehntausender, Hunderttausender,
+ (eine)Millionen, Zehnmillionen, Hundertmillionen, …
+ • Veranschaulichungen:
+ Eierkartons, die zu 10 Eiern gepackt werden
+ https://www.betzold.de/prod/E_761734/?varid=761734&utm_source=google&utm_medium=cpc&utm_
+ Dienesmaterial, das die 10er Struktur widerspiegelt
+ campaign=PMax_google_shopping_betzold_DE_Drittmarken_Betzold&utm_term=&utm_content=&utm_id=20824412119&gad_source=1&gad_
+ campaignid=20820538490&gbraid=0AAAAAD_kXTcrolXP6T6a7oPTZT9RgDn9o&gclid=CjwKCAiAt8bIBhBpEiwAzH1w6ZjuWZvw1mLG2kh4 -Fu5HkUelipdCmOZWEIS3XqZb3aIkKEDyfsioxoCP9QQAvD_BwE
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 48
+
+## F45
+Take-home-messages:
+ Dezimalsystem
+
+ Das dezimale Stellenwertsystem verwendet insgesamt 10 Ziffern:
+ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+ Den Zahlenwert eines mehrstelligen Zahlwortes erhält man durch Multiplikation und
+ Addition.
+ Beispiel: Die Zahl 67342 entspricht
+ 6·104 + 7·103 + 3·102 + 4·101 + 2·100
+ =60000 + 7000 + 300 + 40 + 2 = 67342
+ Die Zahlwörter sind kurz und schnell lesbar.
+ Alle vier Rechenoperationen sind ‚leicht‘ durchführbar. Die Kenntnis des Kleinen
+ Einspluseins und des Kleinen Einmaleins reichen aus.
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 49
+
+## F46
+Literatur
+
+ • Gaidoschik, M. (2025). Das dezimale Stellenwertsystem: Verstehen, verinnerlichen, flexibel
+ anwenden. Klett Kallmeyer.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik. Springer.
+ • Lengnink, K. (2012). Spürnasen Mathematik. Zahlen u. Rechnen 1, Zahlen u. Rechnen 2.
+ Duden.
+ • Padberg, F. & Benz, C. (2011). Didaktik der Arithmetik. Spektrum.
+ • Padberg, F. & Büchter, A. (2015). Einführung Mathematik Primarstufe. Springer.
+ • Schuppar, B. & Steinweg, A.-S. (2004). Stellenwertsysteme. In G. Müller, H. Steinbring & E. Ch.
+ Wittmann, Arithmetik als Prozess. Kallmeyer.
+ • Wallis, E. (2017). Mathefreunde Ausgabe Nord 2015. 4. Schuljahr. Volk und Wissen.
+
+9. November 2026 Modul L1M-G1-A, WiSe 2026-27 50

@@ -1,0 +1,358 @@
+## F1
+Morphologie
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2025
+
+## F2
+Wiederholung
+ 2
+
+## F3
+Vokale
+
+ 3
+
+## F4
+Definitionen
+Begriff Definition
+Phon
+Phonem
+
+Allophon
+Graph
+Graphem
+
+Allograph
+Minimalpaar
+
+## F5
+Schreibprinzipien
+1. Phonographisches Prinzip: Schrift soll Lautung anzeigen
+2. Morphologisches Prinzip: hat das Ziel die verschiedenen
+ Vorkommen eines Wortes gleich zu schreiben (“Schemakonstanz”).
+3. Etymologisches Prinzip: Herkunftsschreibung bei entlehnten
+ Wörtern.
+4. Ästhetisches Prinzip: Vermeidung unklarer Formen
+5. Syntaktisches Prinzip: die Schrift soll Bezug auf Wortarten und
+ Funktionen von Wörtern im Satz nehmen.
+6. Pragmatisches
+ 5
+
+## F6
+Aufgaben
+Aufgabe
+• Welches Schreibprinzip dominiert?
+
+• Freund vs. freundlich
+• Blatt
+• Tag
+• Xylophon
+• Morphologie
+
+ 6
+
+## F7
+Welche dieser Aussagen ist korrekt?
+oBoot enthält ein Dehnungs-H
+oSchiff enthält fünf Grapheme
+oSchiff enthält vier Grapheme
+oWald wird mit <d> aufgrund des morphologischen Prinzips
+ geschrieben
+oEin Graph ist die kleinste bedeutungsunterscheidende Einheit der
+ Schrift
+
+ 7
+
+## F8
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• Den Begriff ‚Morphem‘ definieren.
+• Morpheme in unterschiedliche Gruppen klassifizieren und auch
+ Beispiele nennen.
+• Affixe bestimmen und erkennen.
+• Allomorphie erklären.
+• Flexion von Derivation unterscheiden.
+• Aufzählen, welche grammatischen Merkmale in der deutschen
+ Sprache durch Flexion ausgedrückt werden.
+ 8
+
+## F9
+Phone Morphe Phras
+Laute me me
+ Wörter
+ en Sätze …
+
+ 9
+
+## F10
+Aufgaben – Definitionen
+Was ist ein Wort?
+• Komplexes sprachliches Zeichen
+• Besteht aus kleineren Einheiten (bspw. Morphemen)
+• Bildet größere Einheiten
+
+Was ist dagegen ein Morphem?
+Bzw. Welche Kriterien muss eine Einheit haben, um als Morphem
+zu gelten?
+ 10
+
+## F11
+Was ist ein Morphem?
+• Wolfgang Ullrich Wurzel in Flexionsmorphologie und
+ Natürlichkeit (1984):
+
+→ Morphem als das kleinste Element einer Sprache, dass
+eine lexikalische oder grammatische Bedeutung trägt
+
+ 11
+
+## F12
+Aufgaben
+Aufgabe
+• Was ist das Verhältnis von Silben und Morphemen?
+
+• Was ist der Unterschied zwischen <gut>, [gu:t] und {gut}?
+
+• Aus wie vielen Morphemen bestehen die folgenden Wörter:
+Autos, für, wichtig, verstehen, ob
+
+ 12
+
+## F13
+Klassifikationen von Morphemen
+
+• Morpheme lassen sich in 3 Klassifikationsschemata einteilen:
+ • nach semantischem Gehalt (Inhalts- vs.
+ Funktionsmorpheme)
+ • nach Selbständigkeit (freie vs. gebundene Morpheme)
+ • nach Rolle/funktionale Klassifikation (Stamm-, Derivations-,
+ Flexionsmorpheme, Fugenelemente)
+
+ 13
+
+## F14
+Einteilung nach semantischem Gehalt
+ Inhaltsmorpheme Funktionsmorpheme
+
+Aufgabe
+Ordne folgende Begriffe den Inhalts- bzw. Funktionsmorphemen zu:
+es, Haus, und, ob, unter, -ung, un-, hab-
+ 14
+
+## F15
+Einteilung nach Selbstständigkeit
+ freie gebundene
+
+Aufgabe
+Ordne folgende Morpheme gebundenen und freien Morphemen zu:
+es, Haus, -ung, un-, hab-, Him-
+ 15
+
+## F16
+Einteilung nach Funktion
+Stamm Fugenelemente
+- Mit eigentlicher Bedeutung - Keine grammatische Funktion
+- Basis, an die sich andere - Unter Komposition zum Wort
+ Morpheme hängen hinzukommen und zwischen
+ den Teilen des Kompositums
+ stehen.
+Derivationsmorpheme Flexionsmorpheme
+- Gebundene Morpheme, die - Gebundene Morpheme, die die
+ die Bedeutung/Wortart Bedeutung/Wortart nicht
+ ändern ändern
+- Meist Affixe, die auf - werden von syntaktischen
+ Wortarten spezialisiert Gegebenheiten verlangt (z.B.
+ Kongruenz) 16
+
+## F17
+Unterscheidung Stamm und Wurzel
+Stamm Wurzel
+- Mit eigentlicher Bedeutung - Atomare Basis
+- Basis, an die sich andere - Nicht weiterzerlegbar
+ Morpheme hängen - Grundmorphem eines Worts
+- Kann auch aus mehreren - Vgl. einsichtig
+ Morphemen bestehen, bzw.
+ sind mehrere Stämme
+ möglich
+- Vgl. Einsicht und einsichtig
+
+Alle Wurzeln sind Stämme, aber nicht alle Stämme sind Wurzeln.
+ 17
+
+## F18
+Einteilung nach Funktion
+ Derivationsmorpheme Flexionsmorpheme
+
+Aufgabe
+ Nennt je drei Beispiele für Derivations- und Flexionsmorpheme.
+ 18
+
+## F19
+Affixe
+
+Was ist ein Affix? Wie lassen sie sich klassifizieren? Wie,
+wo, als was tauchen sie auf?
+
+ 19
+
+## F20
+Affixe
+• Viele Affixe sind Derivationsmorpheme > sind häufig auf bestimmte Wortarten spezialisiert (-ung
+ bspw. hängt sich an Verben, um Nomen zu machen)
+• Auch Flexionsmorpheme kommen als Affixe vor
+• Affixe sind gebundene Morpheme > hängen sich an Stämme
+• Können an mehreren Stellen im Wort stehen:
+ • Präfixe (vor Stamm), Suffixe (nach Stamm), Zirkumfixe (Stamm umschließend), Infixe (Stamm
+ aufbrechend)
+ • Präfixe (vor Stamm): be-, ent-, ver-, ge-, ...
+ • Suffixe (nach Stamm): -bar, -ung, -heit, -keit, -lich, -ig, -ei, -chen, -en...
+ • Zirkumfixe (Stamm umschließend): ge-spiel-t
+ • Infixe (Stamm aufbrechend): Tagalog: sulat „schreib-“ vs. sumulat „schreiben / jemand schreibt“
+
+ 20
+
+## F21
+Aufgaben
+ Aufgabe
+Geben Sie für die Wörter in (1) die Wurzelstämme, Flexionsmorpheme,
+Derivationsmorpheme und Fugenelemente an.
+ a. (der) Kinderwagen
+ b. (die) Unglücksorte
+ c. unbehaglicher
+ d. (der) Wasserkocher
+
+ 21
+
+## F22
+Aufgaben
+ Aufgabe
+Bestimmt die Morpheme von finde - fand – gefunden.
+Was fällt auf?
+
+ 22
+
+## F23
+Allomorphie
+
+• Unterschiedliche Realisierungsvarianten desselben zugrundeliegenden
+ Morphems
+➢Allomorph: kleinste realisierbare Einheiten mit derselben semantischen
+ und/oder grammatischen Funktion
+➢Morph: elementare, lautliche oder graphische Einheit einer Sprache mit
+ Bedeutung/Funktion
+➢Morphem dementsprechend eine Klasse von Allomorphen
+
+ 23
+
+## F24
+Allomorphie – Pluralbindung
+
+ 24
+
+## F25
+25
+
+## F26
+Exponenten und Fusion (nur nochmal zur
+Erklärung)
+
+Die (phonologische) Realisierung eines morphosyntaktischen
+Merkmals nennt man den Exponenten des Merkmals
+ • Mehrere Exponenten können das gleiche Merkmal realisieren
+ • Ein Exponent kann mehrere Bedeutungen tragen > v.a. in fusionalen
+ Sprachen wie Deutsch
+
+Fusionaler Sprachbau: grammatische Funktion wird über
+Affixe/Affingierung kommuniziert
+
+ 26
+
+## F27
+27
+
+## F28
+28
+
+## F29
+Flexion
+• Kategoriehaltend (=verändert nicht die Kategorie/Klasse eines
+ Wortes)
+ Im Vergleich dazu ändert sich bei Derivation und
+ Komposition die Bedeutung oder Wortart
+
+• Bildung von Wortformen (=syntaktischem Wort) auf Basis eines
+ Stamms
+
+ 29
+
+## F30
+Flexion – Nominalflexion
+• Hinsichtlich welcher Kategorien flektieren Nomen?
+
+➢Welche Wortarten sind ebenfalls von Deklination betroffen?
+
+ 30
+
+## F31
+Flexion – Verbalflexion
+• Hinsichtlich welcher Merkmale flektieren Verben?
+
+• In welche Kategorien können Verben aufgeteilt werden?
+
+ 31
+
+## F32
+Grammatische/morphosyntaktische Merkmale, die
+durch Flexion im Dt. ausgedrückt werden – insgesamt
+ Genus (mask.,
+ Kasus (Nom, Gen, Numerus (Singular, fem., neutr.; 6 =
+ Dat, Akk) Plural) Sexus - natürliches
+ Geschlecht)
+
+ Person (1., 2., 3.) Tempus Modus
+
+ Komparation
+ (Positiv, im dt. nur
+ Genus Verbi
+ Komparativ, lexikalisch: Aspekt
+ Superlativ) 32
+
+## F33
+Klassifikationen von Wortarten anhand von Flexion
+
+ • Flektierbar vs. Nicht flektierbar? Welche Wortarten flektieren
+ nicht?
+ • Konjugierbar vs. Deklinierbar?
+ • Mit festem Genus vs. Nach Genus flektierbar?
+ • Komparierbar vs. Nicht komparierbar
+
+ 33
+
+## F34
+Weitere Darstellung
+
+ 34
+
+## F35
+Zusammenfassung
+• Ein Morphem ist das kleinste Element einer Sprache, dass eine außerphonologische
+ Bedeutung (also eine grammatische oder lexikalische) trägt.
+• Morpheme beschreiben eine Klasse von Allomorphen, also verschiedenen
+ Realisierungsvarianten des gleichen Morphems.
+• Morpheme lassen sich in unterschiedliche Kategorien (frei vs. Gebunden, lexikalisch
+ vs. Grammatisch, Stamm- vs. Derivations- vs. Flexionsmorpheme, Fugenelemente)
+ einteilen.
+• Durch Flexion werden neue Wortformen gebildet, wobei sich die Kategorie oder
+ Bedeutung des Wortes nicht ändert.
+• Wörter/Wortarten lassen sich anhand ähnlichem Flexionsverhalten in Gruppen
+ zusammenziehen und von anderen unterscheiden (bspw. Verben heben sich von
+ anderen Klassen ab, da sie konjugiert statt dekliniert werden
+
+ 35
+
+## F36
+Danke fürs Kommen und
+schönes Wochenende!
+Übernächste Woche: Syntax
+
+ 36

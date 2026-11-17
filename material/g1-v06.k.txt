@@ -1,0 +1,897 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V06: Grundrechenarten der Addition und Subtraktion
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+16. November 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 Leoci) 2
+
+## F3
+Rückblick V05: Zahl- und Stellenwertsysteme
+
+ • Bündelungsprinzip: Objekte werden fortgesetzt zu Bündeln gleicher Größe zusammengefasst –
+ im Zehnersystem 10 Einer zu 1 Zehner, 10 Zehner zu 1 Hunderter
+
+ • Stellenwertprinzip: Die Position einer Ziffer gibt die Bündelgröße an
+ • Anzahlaspekt: Wie viele Bündel gibt es? (z. B. 5 Hunderter)
+ • Stellenwert: Welche Bündelgröße? (die 5 steht an der Hunderterstelle)
+
+ • Die Null markiert eine nicht besetzte Stelle: 4H 0Z 3E = 403
+
+ • Andere Basen machen das Prinzip sichtbar: Übertrag = Bündeln, Entbündeln = Umtauschen in
+ die nächstniedrigere Stufe
+
+ • Heute: Was bedeutet das für die Addition?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Beispiel Lars, die Stellenwerte und das Halb-Verstehen
+ (Video aus Mathe sicher können, A. Schink 2011, 3:55 min)
+
+ Lars (5. Klasse Gesamtschule)
+ beim „Aufräumen“ in der Stellentafel
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Beispiel Lars, die Stellenwerte und das Halb-Verstehen
+
+ Mit welchem kognitiven
+
+ 113 Konflikt kämpft Lars?
+ Wie löst er ihn?
+
+ Wie können wir ihm helfen?
+
+ 59
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
+
+## F7
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+
+## F8
+Darstellung eines mathematischen Begriffs
+
+ • verschiedene
+ Darstellungsebenen
+ • verschiedene Zugänge
+ • Vernetzung ist zentral
+
+ https://pikas.dzlm.de/schumas/arithmetik-12/modul-3/mini-module/33-darstellungsvernetzung
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 9
+
+## F9
+Mathematische Begriffe darstellen
+
+ Mathematische Begriffe
+
+ • aus der Vernetzung verschiedener Darstellungen ergibt sich der mathematische Begriff
+ • Darstellungen sind immer mehrdeutig!
+ • Sie sind ein eigener Lernstoff
+ • Die intendierte Bedeutung muss mit den Lernenden zusammen ausgehandelt werden.
+
+ (Kuntze, 2013)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 10
+
+## F10
+E-I-S-Prinzip: Darstellungsebenen für mathematische Begriffe
+
+ Nach Jerome Bruner (1974):
+
+ Teil der haptisch erfahrbaren Wirklichkeit,
+ Darstellung durch das eigene Handeln
+
+ Teil des visuell Erfassbaren,
+ Darstellung durch Bilder
+
+ Teil des konventionellen Zeichen- und Regelsystem,
+ Darstellung durch a) sprachliche Mitteilung „sieben und fünf“
+ oder in b) formalen Zeichen +
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 11
+
+## F11
+„Die Denkentwicklung vollzieht sich nicht auf zeitlich abgestuften Denkniveaus,
+ E-I-S-Prinzip sondern gleichzeitig auf verschiedenen Darstellungsebenen, die in starker
+ Wechselbeziehung zueinander stehen.“ (Bruner, 1974; zitiert nach Zech, 2002, S. 106)
+
+ Theorie der Darstellungsebenen
+
+ àÜbersetzung in verschiedenen
+ Darstellungsebenen als Lernziel
+ àzumeist von Handlungen ausgehend
+ enaktiv: Plättchen àRückübersetzung und flexibler Wechsel
+ legen, aktiv-handelnd für strukturelle Einsichten Ikonisch: zeichnerisch, bildlich,
+ ähnlich abbildend
+
+ symbolisch:
+ strukturbeschreibende Terme finden
+ (Jörissen & Schmidt-Thieme, 2015; Hasemann & Gasteiger,
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 12
+
+## F12
+E-I-S-Prinzip: Übung
+
+ Gehen Sie das E-I-S-Prinzip anhand folgender, symbolisch-formal formulierter Aufgabe durch:
+ 3+5=8
+
+ Ø Wie könnte eine Handlung dazu aussehen?
+ Ø Wie könnte ein Bild dazu aussehen?
+ Ø Wie eine symbolisch-sprachliche Formulierung, also eine Textaufgabe oder Rechengeschichte?
+ Notieren Sie diese möglichst konkret!
+
+ Was sehen Sie vor Ihrem „inneren Auge“?
+
+ Fallen Ihnen weitere Handlungen / Bilder / Rechengeschichten ein, die nicht nur einen anderen
+ Kontext haben, sondern vielleicht auch strukturell anders die Addition aufgreifen?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 13
+
+## F13
+Darstellungswechsel
+
+ • keine Hierarchie der Ebenen
+ • Tieferes Verständnis nur durch
+
+ Enaktiv Ikonisch •
+ Verbindung aller Ebenen
+ Wechsel nicht nur zwischen den
+ (handelnd) (bildlich) Ebenen, sondern auch innerhalb
+ notwendig zum vollständigen
+ Verständnis
+ mathematischer
+ Begriff Den Wechsel innerhalb der
+ Ebene nennt man
+ intramodaler Transfer
+
+ Symbolisch- Symbolisch- Den Wechsel zwischen
+ verschiedenen Ebenen
+ formal sprachlich nennt man intermodaler
+ Transfer
+
+ https://pikas.dzlm.de/schumas/arithmetik-12/modul-3/mini-module/33-darstellungsvernetzung
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 15
+
+## F14
+Enaktive Ebene: Einsatz von Arbeitsmitteln
+
+ Beispiel: Rechenschiffchen
+ • 5er und 10er Gliederung vorhanden
+ (à unterstützt strukturierte Anzahlerfassung)
+ • „Schiffchen“ mit je 5 Plätzen können einzeln entnommen werden
+ • Plättchen können in rot oder blau eingelegt werden, z.B. so verschiedene Summanden
+ visualisieren
+ • Enaktiv ist das Hinzulegen von Plättchen möglich, es können aber auch Zahlzerlegungen und
+ verschiedene Darstellungen von Zahlen thematisiert werden
+
+ 7 als 5+2 oder 10-3
+ Zerlegungen zur 5 oder 5+(5-3)
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 16
+
+## F15
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 17
+
+## F16
+Grundvorstellungen
+
+ Am Anfang hatte Ernie einige Kekse. Dann gab
+ Bert ihm 3 Kekse dazu. Jetzt hat Ernie 7 Kekse.
+ Wie viele Kekse hatte er zu Anfang?
+
+ Der Floh Fips kann mit einem Sprung 2 Meter weit springen.
+ Er macht 12 Sprünge und ist danach so müde, dass er sich von
+ einem Hund ein Stück tragen lässt. Am Ende ist Fips 65 Meter weit
+ gekommen. Wie viele Meter hat ihn der Hund getragen?
+
+ Lösen Sie die Aufgaben und notieren Sie Ihre Rechnungen symbolisch-formal als Gleichung.
+ Welche Rechenoperation(en) verwenden Sie?
+ Woher wissen Sie, dass sie genau diese Operation(en) verwenden müssen?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 18
+
+## F17
+Grundvorstellungen und individuelle Vorstellungen
+
+ Auch wenn in der Literatur manchmal auch die individuellen Vorstellungen Grundvorstellungen
+ genannt werden (z.B. bei vom Hofe), unterscheiden wir Grundvorstellungen und individuelle
+ Vorstellungen:
+ Grundvorstellungen sind die
+ präskriptiven Kategorien für
+ Standardinterpretationen
+ mathematischer Inhalte, d.h. das,
+ was Lernenden lernen sollen.
+ Individuelle Vorstellungen sind die
+ deskriptiven Kategorien für das,
+ was Lernende sich tatsächlich
+ vorstellen. Das können auch
+ abweichende, nicht tragfähige
+ Vorstellungen sein.
+
+16. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
+
+## F18
+Grundvorstellung – Definition
+
+ Grundvorstellungen sind
+ • Standardinterpretationen für mathematische Inhalte
+ (Operationen und Objekte)
+ • die Brücke zwischen Mathematik und Welt
+ • notwendig zum Lösen außermathematischer
+ Probleme
+ • notwendig, um mathematische Zusammenhänge
+ intuitiv zu verstehen
+ • Voraussetzung, um Kalkül und inhaltliches Denken
+ zu verbinden
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 20
+
+## F19
+Grundvorstellung – was ist das?
+
+ „Die Grundvorstellungsidee beschreibt Beziehungen zwischen mathematischen Inhalten und dem
+ Phänomen der individuellen Begriffsbildung. In ihren unterschiedlichen Ausprägungen
+ charakterisiert sie mit jeweils unterschiedlichen Schwerpunkten insbesondere drei Aspekte dieses
+ Phänomens:
+
+ • Sinnkonstituierung eines Begriffs durch Anknüpfung an bekannte Sach- oder
+ Handlungszusammenhänge bzw. Handlungsvorstellungen;
+ • Aufbau entsprechender (visueller) Repräsentationen bzw. „Verinnerlichungen“, welche
+ operatives Handeln auf der Vorstellungsebene ermöglichen; [mit dem E-I-S-Prinzip]
+ • Fähigkeit zur Anwendung eines Begriffs auf die Wirklichkeit durch Erkennen der
+ entsprechenden Struktur in Sachzusammenhängen oder durch Modellierung des Sachproblems
+ mit Hilfe der mathematischen Struktur.“ (Vom Hofe, 1995, S. 97f.)
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 21
+
+## F20
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 22
+
+## F21
+Grundvorstellungen im Bereich natürlicher Zahlen
+
+ GVs für natürliche Zahlen nennen wir Zahlaspekte – die kennen wir schon:
+
+ • Kardinalzahlaspekt (Anzahlen): Eine Menge von 8 Objekten
+
+ • Ordinalzahlaspekt (Ordnungszahlen): Auf dem 8. Platz
+
+ • Maßzahlaspekt (in Verbindung mit Größen): 10 min, 8 m, 12 kg
+ 713
+ • Rechenzahlaspekt (als Bausteine zum Rechnen): + 124
+ 837
+
+ • Kodierungsaspekt (zur Bezeichnung von Objekten): 0511 – Vorwahl Hannover
+
+ • Relationaler Zahlaspekt :
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 23
+
+## F22
+Grundvorstellungen der Grundrechenarten
+
+ Addition:
+ • Grundvorstellung 1: Hinzufügen, Verändern
+ • Grundvorstellung 2: Ausgleichen
+ • Grundvorstellung 3: Vereinigen
+ • Grundvorstellung 4: Vergleichen
+
+ Subtraktion:
+ • Grundvorstellung 1: Abziehen
+ • Grundvorstellung 2: Ergänzen
+ • Grundvorstellung 3: Vergleichen / Unterschied
+ • Grundvorstellung 4: Teil-Ganzes
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 24
+
+## F23
+Erste Dimension: Dynamische Situation
+
+ Dr. Marei Fetzer
+ Es gibt einen Handlungsablauf
+
+ Addition:
+ • dazulegen, zusammenschieben, hinzufügen, verändern, …
+ Subtraktion:
+ • wegnehmen, abreißen, herunterfallen, abziehen, ergänzen, …
+
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 25
+
+## F24
+Erste Dimension: Statische Situation
+
+ Dr. Marei Fetzer
+ Es ist schon passiert, liegt schon da ….
+ vereinigen, vergleichen
+
+ Addition:
+ Die Kinder legen Figuren mit Steckwürfeln. Die Giraffe wurde aus zehn blauen und drei roten
+ Würfeln gelegt. Aus wie vielen Steckwürfeln besteht die Giraffe?
+
+ Subtraktion:
+ Von den zehn Blumen sind drei umgeknickt. Wie viele stehen noch?
+
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 26
+
+## F25
+Zweite Dimension: Mengenbeziehungen
+ Teilmengen einer Gesamtmenge
+ Dr. Marei Fetzer Zusammen
+ haben wir 7
+ Teilmengen vereinigen
+ Kekse.
+ (Teil-Teil-Ganzes):
+
+ Bert hat sieben
+ Kekse. Drei mit
+ Differenzmenge
+ Schokolade
+
+ Ich habe drei
+ Kekse mehr
+ Mengenvergleich
+
+ als du.
+ Ich habe
+ vier Kekse. Ich habe vier
+ Kekse. Mengen vergleichen
+
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 27
+
+## F26
+Zweite Dimension: Mengenbeziehungen
+
+ Dr. Marei Fetzer
+ Beziehung der Mengen zueinander
+
+ Mengen vereinigen / Differenzmenge
+ Beide gegebenen Mengen sind disjunkte Teilmenge einer Gesamtmenge
+ (Teil–Teil–Ganzes–Beziehung)
+ Cem hat 4 Kekse und Maya hat 3 Kekse. Wie viele Kekse haben sie insgesamt?
+
+ Mengen vergleichen
+ Beide gegebenen Mengen sind disjunkt zueinander, es findet keine Mengenvereinigung statt,
+ sondern z.B. ein Mengenvergleich
+
+ Lilly hat 4 Kekse. Serkan hat 3 Kekse mehr als Lilly. Wie viele Kekse hat Serkan?
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 28
+
+## F27
+Erste und zweite Dimension: Grundvorstellungen bei Addition und Subtraktion
+
+ Situationsdynamik
+ dynamisch statisch
+ Differenzmenge
+ Mengenbeziehungen
+
+ vereinigung /
+ Mengen-
+
+ vergleich
+ Mengen-
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 29
+
+## F28
+„Dritte Dimension“: Syntaktische Struktur
+
+ Was ist gesucht?
+
+ a + b = c a - b = c
+
+ a + b = c a - b = c
+
+ a + b = c a - b = c
+
+ Addition: 1. Summand plus 2. Summand ergibt Summe
+ Subtraktion: Minuend minus Subtrahend ergibt Differenz
+
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 30
+
+## F29
+Addition Analysiere Sie diese Rechengeschichten jeweils bzgl.
+ • dynamisch oder statisch?
+ • Mengenvereinigung oder Mengenvergleich?
+ Dr. Marei Fetzer • Summe oder Summand?
+ 3+4=7
+ • Ernie hat 3 Kekse. Bert hat 4 Kekse. Wie viele Kekse haben sie zusammen?
+ • Ernie hat 4 Kekse. Bert gibt ihm noch 3 Kekse dazu. Wie viele Kekse hat Ernie jetzt?
+ • Ernie hat 4 Kekse. Dann gibt Bert ihm weitere Kekse. Jetzt hat Ernie 7 Kekse. Wie viele Kekse
+ hat Bert ihm gegeben?
+ • Am Anfang hatte Ernie einige Kekse. Dann gab Bert ihm 3 Kekse dazu. Jetzt hat Ernie 7
+ Kekse. Wie viele Kekse hatte er zu Anfang?
+ • Bert hat 3 Kekse. Ernie hat 7 Kekse. Wie viele Kekse muss Bert noch bekommen, damit er
+ genau so viele Kekse hat wie Ernie?
+ • Ernie hat 7 Kekse. Bert hat 3 Kekse. Wie viele Kekse hat Ernie mehr als Bert?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 31
+
+## F30
+Grundvorstellungen der Addition
+ Dr. Marei Fetzer
+ Vereinigen
+ Statischer Handlungskontext, Mengen vereinigen
+ Bert hat 3 Kekse. Ernie hat 4 Kekse. Wie viele Kekse haben sie zusammen?
+
+ Hinzufügen, Verändern
+ Dynamischer Handlungskontext, Mengen vereinigen
+ Ernie hat 4 Kekse. Bert gibt ihm noch 3 Kekse dazu. Wie viele Kekse hat Ernie jetzt?
+
+ Vergleichen
+ Statischer Handlungskontext, Mengen vergleichen
+ Ernie hat 7 Kekse. Bert hat 3 Kekse. Wie viele Kekse hat Ernie mehr als Bert?
+
+ Ausgleichen
+ Dynamischer Handlungskontext, Mengen vergleichen
+ Bert hat 3 Kekse. Ernie hat 7 Kekse. Wie viele Kekse muss Bert noch bekommen, damit er genau so viele Kekse hat wie Ernie?
+ (Padberg & Benz, 2011, S. 92ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 35
+
+## F31
+Grundvorstellungen der Addition
+
+ Situationsdynamik
+ vereinigung dynamisch statisch
+ Mengenbeziehungen
+
+ Mengen-
+
+ Hinzufügen / Verändern Vereinigen
+
+ Ausgleichen Vergleichen
+ vergleich
+ Mengen-
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 36
+
+## F32
+Addition und Subtraktion
+
+ Grundvorstellungen von Addition und Subtraktion sind eng verwoben
+ Konsequenz: nicht getrennt voneinander aufbauen, sondern in gegenseitigem Verständnis.
+ Addition und Subtraktion werden zusammen Addition
+ oder mit nur geringem zeitlichem Versatz eingeführt. a+b=c
+
+ Umkehrung
+ Subtraktion
+ c -a = b
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 37
+
+## F33
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 38
+
+## F34
+Grundvorstellungen der Subtraktion – in Sachsituationen
+
+ Abziehen
+ Dr. Marei Fetzer
+ Lena hat 7 Äpfel. Sie verschenkt 5 davon an ihre Freundinnen. Wie viele Äpfel hat sie noch? – dynamisch
+
+ Ergänzen
+ Tim hat 5 Sammelkarten, Mia hat 7. Wie viele Karten muss Tim noch bekommen, damit er genauso viele
+ hat wie Mia? – dynamisch
+ Vergleichen /Unterschied
+ Auf dem einen Teller liegen 7 Kekse, auf dem anderen 5. Wie viele Kekse liegen auf dem ersten Teller mehr?
+ – statisch
+ Teil-Ganzes
+ In der Lesegruppe sind 7 Kinder, 5 davon sind Mädchen. Wie viele Jungen sind in der Gruppe? – statisch
+
+ Abziehen Ergänzen Vergleichen /Unterschied Teil-Ganzes
+ 7 – 5 = 2: Lena hat noch 2 Äpfel. 5 + ▢ = 7: Tim fehlen noch 2 7 – 5 = 2: Auf dem ersten Teller 7 – 5 = 2: In der Gruppe
+ Karten. liegen 2 Kekse mehr. sind 2 Jungen.
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 40
+
+## F35
+Operationsverständnis
+
+ „Operationsverständnis“ bedeutet, dass man die Operation mit einer (gedachten) Handlung verknüpfen kann –
+ das heißt Grundvorstellungen dazu besitzt und aktivieren kann.
+
+ • Aufbau eines tragfähigen Operationsverständnisses:
+
+ • Durchführen konkreter Handlungen in Spielsituationen
+
+ • Handlungen an strukturiertem Material (z.B. Zwanzigerfeld, Rechenrahmen, Zahlenstrahl)
+
+ „Für die Ausbildung von geeigneten arithmetischen Vorstellungsbildern (ist) nicht die Handlung mit dem
+ Veranschaulichungsmittel selbst so wesentlich, sondern (...) das Nachdenken darüber.“ (Lorenz 2013, S. 190)
+
+ (Fetzer & Söbbeke, 2017)
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 42
+
+## F36
+Vom Zahlaspekt zur Operationsvorstellung
+
+ Bei den bisherigen Beispielen waren die Zahlen fast ausschließlich im Kardinalzahlaspekt zu
+ deuten, also als Mächtigkeiten von Mengen von Objekten.
+ Die genauen mentalen Operationsvorstellungen sind aber abhängig von den Zahlaspekten und
+ unterschieden sich leicht je nach Zahlaspekt.
+
+ Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
+
+ Kardinalzahlaspekt Anzahl von Objekten in 10 Bonbons z. B. Vereinigen /
+ einer Menge Abziehen
+ Maßzahlaspekt Maßzahl für Größen 10 min, 2 m, 15 €
+
+ Überlegen Sie: wie könnte eine Situation zur Addition 4 + 3 = 7 und
+ eine zur Subtraktion und 7 – 4 = 3 im Maßzahlaspekt aussehen?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 43
+
+## F37
+Addition / Subtraktion im Maßzahlaspekt
+
+ 4+3=7 7-4=3
+
+ Wie lang ist das Maßband, wenn man Wie lang ist das restliche Maßband, wenn man von einem
+ 4cm und 3cm lange Stücke hintereinanderlegt? 7cm langen Band ein 4cm langes Stück abschneidet?
+
+ Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
+
+ Maßzahlaspekt Maßzahl für Größen 10 min, 2 m, 15 € Repräsentanten
+ aneinanderlegen /
+ abtrennen
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 44
+
+## F38
+Grundvorstellungen von Operationen
+
+ Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
+ Ordinalzahlaspekt Zählzahl: „eins, zwei, drei…“ Weiterzählen /
+ Folge der natürlichen „elf, zwölf, dreizehn…“ Rückwärtszählen
+ Zahlen
+ Ordnungszahl: Erster, zweiter, dritter… Plätze auf-/absteigen
+ Rangplatz in geordneter
+ Reihe
+ Maßzahlaspekt Maßzahl für Größen 10 min, 2 m, 15 € Repräsentanten
+ aneinander legen /
+ abtrennend
+ Operatoraspekt Bezeichnung der Viermal schlafen Hintereinander
+ Vielfachheit einer ausführen /
+ Handlung oder eines Zweimal so groß wie… chronologisch
+ Vorgangs umgedreht für
+ Subtraktion
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 45
+
+## F39
+Grundvorstellungen von Operationen
+
+ Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
+ Rechenzahlaspekt Zahlen als Bausteine zum Rechnen 3E + 4E = 7 E
+ 12+28 =
+ - Algebraischer Aspekt: Auf 36+(17+4)= 1Z + 2Z + 2E + 8E
+ Grundlage algebraischer Gesetze (36+17)+4
+ - Algorithmischer Aspekt: Durch Assoziativgesetz
+ Manipulation von Ziffern nach 2Z – 2E = 1Z + 8E
+ 713
+ festen Regeln + 124
+ 837
+
+ Kodierungsaspekt Bezeichnung von Objekten 44227 Dortmund, ––
+ ISBN
+ Relationaler Zahlaspekt Räumliche Anordnung auf voranschreiten, vorwärts
+ Zahlenstrahl hüpfen / zurückschreiten,
+ rückwärts hüpfen
+
+ (Krauthausen & Scherer, 2007; Padberg & Benz, 2007; S. 13ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 46
+
+## F40
+Rechengesetze bei Addition und Subtraktion auf ℕ
+
+ Wie darf man Zahlen addieren bzw. subtrahieren?
+ Kommutativgesetz
+ 𝑎, 𝑏 ∈ ℕ
+ 𝑎+𝑏 =𝑏+𝑎
+ 5+4 ist dasselbe wie 4+5
+ Gilt nicht für die Subtraktion
+ 5-4 ist nicht dasselbe wie 4-5
+ Assoziativgesetz
+ 5+(4+2) ist dasselbe wie (5+4)+2 𝑎, 𝑏, 𝑐 ∈ ℕ
+ 𝑎 + 𝑏 + 𝑐 = 𝑎 + (𝑏 + 𝑐)
+ 5-(4-2) ist nicht dasselbe wie (5-4)-2
+ Gilt nicht für die Subtraktion, Mischformen
+ oder die Division
+
+ (5 + 4) ⋅ 2 ist dasselbe wie 5 ⋅ 2 + 4 ⋅ 2 Distributivgesetz
+ 5 − 4 ⋅ 2 ist dasselbe wie 5 ⋅ 2 − 4 ⋅ 2 𝑎, 𝑏, 𝑐 ∈ ℕ
+ 𝑎+𝑏 ⋅𝑐 =𝑎⋅𝑐+𝑏 ⋅𝑐
+ 𝑎−𝑏 ⋅𝑐 =𝑎⋅𝑐−𝑏 ⋅𝑐
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 47
+
+## F41
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 48
+
+## F42
+Zählstrategien: Addition
+
+ Dr. Marei Fetzer
+ 3+6
+
+ Vollständiges Auszählen
+ Weiterentwicklung
+
+ •
+
+ • Weiterzählen vom ersten Summanden aus
+ • Weiterzählen vom größeren Summanden aus
+ • Weiterzählen vom größeren Summanden aus in größeren Schritten
+
+ Oft sind auch in Klasse 2 Zählstrategien noch die dominante Lösungsmethode.
+
+ (Padberg & Benz. 2011, S. 88ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 49
+
+## F43
+Zählstrategien: Subtraktion
+
+ Dr. Marei Fetzer
+ Subtraktion als Abziehen/Wegnehmen
+ Anna hat 8 Bonbons. Sie gibt ihrer Freundin Lisa 5 Bonbons. Wie viele Bonbons bleiben ihr noch?
+ Minussprechweise
+ 8-5= ____
+ Rückwärtszählen
+
+ Subtraktion als Ergänzen
+ Lisa hat 5 Bonbons. Wie viele Bonbons muss Lisa bekommen, um insgesamt 8 Bonbons zu
+ haben?
+ Plussprechweise
+ 5+____=8
+ Vorwärtszählen
+
+ (Padberg & Benz, 2011, S. 111ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 50
+
+## F44
+Zählstrategien: Chancen – Grenzen
+
+ Dr. Marei Fetzer
+ Chancen
+ • Aufgreifen der Vorkenntnisse der Kinder
+ • grundlegende mathematische Tätigkeit
+ • anschaulich und erfolgreich
+
+ Grenzen
+ • fehleranfällig
+ • aufwändig und zeitraubend
+ • Verbindung zwischen Aufgabe und Ergebnis gerät beim Zählprozess in
+ Vergessenheit
+ • Zusammenhänge bleiben unerkannt: 2+3 und
+ 12+3, oder 1+4 und 2+3
+
+ (Padberg & Benz, 2011, S. 91ff.)
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 51
+
+## F45
+Vom Zählen zum Rechnen: Ableitungsstrategien der Addition
+
+ Ziel: Aufgaben des kleinen Einspluseins nicht zählend lösen, sondern aus bekannten Aufgaben
+ ableiten
+ • Tauschaufgabe: 2 + 7 → 7 + 2 (Kommutativgesetz)
+ • Verdoppeln: 6 + 6 = 12
+ • Fast-Verdoppeln: 6 + 7 = 6 + 6 + 1 = 13
+ • Kraft der Fünf: 6 + 7 = (5 + 1) + (5 + 2) = 10 + 3
+ • Nachbaraufgabe: 5 + 4 = 5 + 5 – 1
+ • Analogieaufgabe: 2 + 3 = 5 → 12 + 3 = 15
+ Voraussetzung: Zahlbeziehungen kennen und Anzahlen strukturiert erfassen, z. B. am
+ Zwanzigerfeld
+ (Padberg & Benz, 2011; Gaidoschik, 2010)
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 52
+
+## F46
+Der Zehnerübergang
+
+ Kern des Einspluseins: Aufgaben wie 8 + 5, bei denen der Zehner überschritten wird
+
+ • Schrittweise: 8 + 5 = 8 + 2 + 3 = 13 (bis zur 10 auffüllen, dann weiter)
+ • Gegensinniges Verändern: 9 + 6 = 10 + 5 = 15 (Konstanz der Summe)
+ • Hilfsaufgabe: 9 + 6 = 10 + 6 – 1
+ • Kraft der Fünf: 7 + 8 = (5 + 2) + (5 + 3) = 10 + 5
+
+ Voraussetzungen: Zerlegungen der Zahlen bis 10 sicher beherrschen, zur 10 ergänzen können
+ Verbindung zu V05: Am Zehner wird gebündelt – 10 Einer werden zu 1 Zehner
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 53
+
+## F47
+Übung: Rechenwege zur Addition
+
+ Rechnen Sie die Aufgaben auf mindestens zwei verschiedenen Wegen. Stellen Sie einen Weg am
+ Zwanzigerfeld oder in der Stellentafel dar.
+
+ • a) 7 + 8 b) 9 + 5 c) 6 + 6
+ • d) 13 + 4 e) 38 + 5 f) 47 + 26
+
+ Leitfragen:
+ • Welche Beziehungen zwischen Zahlen nutzen Sie?
+ • Wo wird gebündelt?
+ • Welchen Weg würden Sie einem Kind zeigen, das noch zählend rechnet – und warum?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 54
+
+## F48
+Addition im Stellenwertsystem: Übertrag ist Bündeln
+
+ • 47 + 26 in der Stellentafel: 4Z 7E + 2Z 6E = 6Z 13E
+
+ • 13 Einer umtauschen in 1 Zehner und 3 Einer: 7Z 3E = 73
+
+ • Genau hier liegt Lars’ Schwierigkeit: 6Z 13E darf nicht als „613“ notiert werden
+
+ • Halbschriftlich (V08): stellenweise rechnen – 40 + 20 = 60, 7 + 6 = 13, 60 + 13 = 73
+
+ • Schriftlich (V09): „3 hin, 1 im Sinn“ – der Übertrag ist ein Bündelungsvorgang, kein Ziffern-Trick
+
+ • Darstellungen vernetzen: Dienesmaterial → Stellentafel → Ziffern (E-I-S)
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 55
+
+## F49
+Take home messages
+
+ • Mathematische Begriffe werden durch Darstellungen auf verschiedenen Ebenen (enaktiv, ikonisch,
+ symbolisch) verständlich.
+ • Für ein umfassendes Verständnis ist dabei das Übersetzen innerhalb und zwischen den
+ Darstellungsebenen zentral.
+ • Grundvorstellungen sind ein mathematikdidaktisches Konstrukt, mit dem mentale Bilder zu
+ mathematischen Begriffen bezeichnet werden. Sie geben Antwort auf fragen wie „Was soll man
+ sich unter der Addition vorstellen?“ Nur wer angemessene Grundvorstellungen aktivieren kann,
+ kann zum Beispiel Textaufgaben in Mathematik und umgekehrte Terme und Gleichungen in
+ Rechengeschichten übersetzen.
+ • Grundvorstellungen zur Addition und Subtraktion lassen sich strukturieren entlang der
+ Situationsdynamik (statisch oder dynamisch) sowie Mengenvergleich vs. Mengenvereinigung.
+ • Um ein umfassendes Operationsverständnis aufzubauen, ist das Handeln am Material sowie vor
+ allem das Nachdenken über dieses Handeln von zentraler Bedeutung.
+ • Ableitungsstrategien (z. B. Verdoppeln, Kraft der Fünf) lösen Kinder vom zählenden Rechnen. Der
+ Übertrag beim Addieren ist ein Bündelungsvorgang.
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 56
+
+## F50
+Literatur
+
+ • Gaidoschik, M. (2010). Wie Kinder rechnen lernen – oder auch nicht. Peter Lang.
+ • Hasemann, K. & Gasteiger, H. (2014). Anfangsunterricht Mathematik. Springer Spektrum.
+ • Hofe, R. (1995). Grundvorstellungen mathematischer Inhalte. Springer Spektrum.
+ • Jörissen, S. & Schmidt-Thieme, B. (2015). Darstellen und Kommunizieren. In R. Bruder et al.
+ (Hrsg.), Handbuch der Mathematikdidaktik (S.385–408). Springer Spektrum. Kapitel 14.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik. Springer.
+ • Kuntze, S. (2013). Vielfältige Darstellungen nutzen im Mathematikunterricht. In J. Sprenger et al.
+ (Hrsg.) Mathematik lernen, darstellen, deuten, verstehen. Springer Spektrum.
+ • Padberg, F. & Benz, C. (2011). Didaktik der Arithmetik. Springer Spektrum.
+ • Padberg, F. & Büchter, A. (2015). Einführung Mathematik Primarstufe. Springer Spektrum.
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 57

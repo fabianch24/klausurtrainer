@@ -1,0 +1,53 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 02
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Zahlaspekte identifizieren
+ a) Benennen Sie Sie jeweils die vorkommenden Zahlaspekte und markieren Sie die entsprechenden
+ Stellen in den Textaufgaben.
+
+ Beispiel A
+
+ Der Eintritt im Zoo für die Klasse von Sina kostet zusammen 63 €. In der Klasse sind 21 Kinder. Wie viel
+ muss jedes Kind bezahlen?
+
+ Der Eintritt im Zoo für die Klasse von Sina kostet zusammen 63 € (Maßzahlaspekt).
+ In der Klasse sind 21 Kinder (Kardinalzahlaspekt). Wie viel muss jedes Kind bezahlen?
+
+ Beispiel B
+
+ Bei Geburt wiegt eine Giraffe ca. 60 kg. Bis sie ausgewachsen ist, kann sie noch zehn Mal so schwer werden.
+ Wie schwer kann eine ausgewachsene Giraffe werden?
+
+ Bei Geburt wiegt eine (Kardinalzahlaspekt) Giraffe ca. 60 kg (Maßzahlaspekt). Bis sie ausgewachsen ist,
+ kann sie noch zehn Mal so schwer werden (Operatoraspekt). Wie schwer kann eine (Kardinalzahlaspekt)
+ ausgewachsene Giraffe werden?
+
+ Beispiel C
+
+ Die Strohballen für die sechs Elefanten des Zoos sind ordentlich vorbereitet. Wie viele Ballen siehst du auf
+ dem Bild?
+
+ Die Strohballen für die sechs (Kardinalzahlaspekt) Elefanten des Zoos sind ordentlich vorbereitet. Wie viele
+ Ballen siehst du auf dem Bild?
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Beispiel D
+
+Ferhat stellt sich als erster in die Schlange bei der Elefantenfütterung, hinter ihm ist Simon und auf Platz 3
+ist Anya.
+
+Ferhat stellt sich als erster (Ordinalzahl-Ordnungszahl) in die Schlange bei der Elefantenfütterung, hinter ihm
+ist Simon und auf Platz 3 (Ordinalzahl -Zählzahl) ist Anya.
+
+ 2

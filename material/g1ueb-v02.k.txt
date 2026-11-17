@@ -1,0 +1,197 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 02
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 27.10. – 02.11. bearbeitet.
+Die Hausaufgaben werden in der Woche vom 03.11. –09.11. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+
+1) Zahlaspekte zur Deutung und zum Vergleich von Zahlen
+
+ 1. Kardinalzahlaspekt
+ 2. Ordinalzahlaspekt
+ - Ordnungszahlaspekt
+ - Zählzahlaspekt
+ 3. Maßzahlaspekt
+ 4. Operatoraspekt
+ 5. Rechenzahlaspekt
+ - algebraisch
+ - algorithmisch
+ 6. Kodierungsaspekt
+ 7. Relationaler Zahlaspekt
+
+Aufgabe aus: Hasemann, K. & Gasteiger, H. (2020). Anfangsunterricht Mathematik (4. Aufl.).
+ Mathematik Primarstufe und Sekundarstufe I + II. Springer Spektrum. (Link zum Buch:
+ https://ubffm.hds.hebis.de/Record/HEB467461082)
+
+a) Entwickeln Sie anhand des abgebildeten Bildes zu jedem Zahlaspekt eine Textaufgabe mit Fragestellung
+ und Antwort (zur Orientierung finden Sie die Zahlaspekte rechts noch einmal aufgeführt). Sie dürfen sich
+ - wenn nötig - auch etwas vom Bild entfernen, aber versuchen Sie im gleichen Kontext zu bleiben.
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Zahlaspekt Textaufgabe
+
+ .
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b) Reflektieren Sie: Zu welchen Zahlaspekten fiel es Ihnen leichter, Aufgaben zu finden? Woran könnte
+ das liegen?
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ c) Über welche Tätigkeiten oder Vorstellungen Zahlen geordnet und verglichen werden können, hängt von
+ den jeweiligen Zahlaspekten ab. Überlegen Sie sich, wie Sie die Relation 3 < 4 in den angegebenen
+ Zahlaspekten beschreiben können und füllen Sie die Tabelle aus. Unterstreichen Sie jeweils die
+ Relationsbegriffe, über die die Beziehung zwischen 3 und 4 hergestellt wird. Ein Beispiel ist in der
+ Tabelle angegeben.
+
+ Zahlaspekt Relation
+
+ In einer Menge mit 3 Elementen sind weniger als in einer Menge
+ Kardinalzahlaspekt
+ mit 4 Elementen.
+
+Ordinalzahlaspekt - Ordnungszahl
+
+ Ordinalzahlaspekt– Zählzahl
+
+ Maßzahlaspekt
+
+ Operatoraspekt
+
+ Relationaler Zahlaspekt
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Rechenrahmen und Zahlaspekte
+ Der Rechenrahmen ist ein altbewährtes und immer noch gängiges Arbeitsmittel, welches in der
+ Grundschule eingesetzt wird. Inwiefern können damit Kardinalzahlaspekt, Ordinalzahlaspekt und
+ Operatoraspekt gefördert werden? Greifen Sie bei der Beantwortung der Frage auch auf Ihre
+ Erkenntnisse über die Zahlaspekte und das Vergleichen von Zahlen aus Aufgabe 1 der Präsenzübung
+ zurück.
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Zahlaspekte identifizieren
+ a) Benennen Sie Sie jeweils die vorkommenden Zahlaspekte und markieren Sie die entsprechenden
+ Stellen in den Textaufgaben.
+
+ Beispiel A
+
+ Der Eintritt im Zoo für die Klasse von Sina kostet zusammen 63 €. In der Klasse sind 21 Kinder. Wie
+ viel muss jedes Kind bezahlen?
+
+ Beispiel B
+
+ Bei Geburt wiegt eine Giraffe ca. 60 kg. Bis sie ausgewachsen ist, kann sie noch zehn Mal so schwer
+ werden. Wie schwer kann eine ausgewachsene Giraffe werden?
+
+ Beispiel C
+
+ Die Strohballen für die sechs Elefanten des Zoos sind ordentlich vorbereitet. Wie viele Ballen siehst du
+ auf dem Bild?
+
+ Beispiel D
+
+ Ferhat stellt sich als erster in die Schlange bei der Elefantenfütterung, hinter ihm ist Simon und auf
+ Platz 3 ist Anya.
+
+ 6
+
+## F7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+Das Arbeitsmittel Zahlenstrahl wird schuljahresübergreifend in der Grundschule verwendet, um sich in
+verschiedenen Zahlenräumen zu orientieren. Dabei gibt es drei Varianten: (A) den vollständigen Zahlenstrahl, bei
+dem die Markierungen für jede natürliche Zahl vorgegeben sind, (B) den Zahlenstrahl, bei dem die Markierungen
+ohne Zahlen vorgegeben sind (außer den Rändern) und (C) den leeren Zahlenstrahl (auch als
+‚Rechenstrich‘ bezeichnet).
+ a) Bearbeiten Sie die Aufgabe selbst: Finden (und markieren) Sie folgende Zahlen auf dem jeweiligen
+ Zahlenstrahl ohne Verwendung eines Lineals oder eines anderen Messgeräts.
+
+ b) Beschreiben Sie kurz, wie Sie jeweils vorgehen, um die Zahl strategisch festzustellen.
+
+ c) Zeichnen Sie die gegebenen drei Zahlenstrahle im vorgesehenen Feld direkt untereinander, jeweils mit
+ einer Länge von 10 cm. Bearbeiten Sie Aufgabe a) erneut. Beschreiben Sie welche weiteren Beziehungen
+ und Zusammenhänge Sie nun zusätzlich zu Ihren Strategien aus b) beim Finden der gesuchten Zahlen
+ nutzen können, wenn alle Zahlenstrahle gleich lang sind.
+
+ d) Reflektieren Sie Ihre Bearbeitung der Aufgabe. Inwiefern kam der relationale Zahlaspekt zum Tragen?
+
+ Variante A
+
+ 3
+ 6
+ 4
+ b)
+
+ Variante B
+
+ Die mit X markierte Zahl!
+
+ b)
+
+ 7
+
+## F8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Variante C
+
+ Die Zahl 90 Zahl!
+
+b)
+
+c)
+
+Zeichnen Sie hier die drei Zahlenstrahlen:
+
+ 8
+
+## F9
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+d)
+
+ 9
