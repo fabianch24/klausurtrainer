@@ -20,5 +20,6 @@ if [ "$ART" = "voll" ]; then
   node tests/test5.js "$B"
   node tests/layout_qa.js "$B"
   node tests/ki_layout.js "$B"
+  node tests/tag_test.js "$B"
 fi
 echo "Alle Prüfungen bestanden ($ART)."

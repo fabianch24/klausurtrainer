@@ -33,6 +33,7 @@ function render() {
     else if (a.name === "profil") zeige(viewProfil());
     else if (a.name === "freunde") zeige(viewFreunde());
     else if (a.name === "ki" && S.cloud) zeige(viewKi());
+    else if (a.name === "tag" && tagSichtbar()) zeige(viewTag());
     else zeige(viewStart());
   }
   zeichneRahmen();
@@ -46,7 +47,7 @@ function zeichneRahmen() {
     h("div", { class: "status" },
       h("button", { class: "pille serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test"]], kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "tag"]], kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
     h("button", { class: "tab", "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) }, ic(icon), text))));
 }
@@ -78,7 +79,7 @@ function viewStart() {
   const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
   const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
   const cta = [];
-  out.push(nameKarte(), sichtHinweis());
+  out.push(nameKarte(), sichtHinweis(), tagKarte());
   if (z) {
     const { p, st, next } = z;
     if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));
