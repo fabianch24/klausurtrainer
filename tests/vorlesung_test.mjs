@@ -43,6 +43,9 @@ ok(!geprueft.recap.includes("### Wortbildung") && geprueft.recap.includes("### M
 ok(!V.entsprichtWirklich("Bildung Hummrich Fallbeispiele Bildungsgerechtigkeit Schule und Jugend in der Migrationsgesellschaft ".repeat(3), "Das perfekte Bildungssystem Vergleich der Länder Ausgaben pro Kopf ".repeat(3))
   && V.entsprichtWirklich(alt, alt) && V.entsprichtWirklich("irgendwas", null), "Einordnung „entspricht“ nur mit passenden Folien");
 
+ok(V.darfVersuchen({ ergebnis: "schon-da", grund: "Einordnung: entspricht Vorlesung 1" }) && !V.darfVersuchen({ ergebnis: "schon-da", grund: "Einordnung: entspricht Vorlesung 1", stufe: 2 })
+  && !V.darfVersuchen({ ergebnis: "schon-da", grund: "gleiche Folien wie Vorlesung 5" }), "Alte Einordnung „entspricht“ wird genau einmal nachgeprüft");
+
 // Ganzer Lauf mit Web-App, Modellen und Folien zum Nachstellen
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lernpfad-"));
 fs.mkdirSync(path.join(tmp, "material")); fs.mkdirSync(path.join(tmp, "src", "inhalt", "fw1"), { recursive: true }); fs.mkdirSync(path.join(tmp, "vorlesungen"));

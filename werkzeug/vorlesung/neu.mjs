@@ -28,6 +28,8 @@ const zwei = (n) => String(n).padStart(2, "0");
 // Nach drei Fehlversuchen nicht aufgeben: höchstens alle 6 Stunden ein neuer Versuch (z. B. wenn ein Kontingent wieder frei ist).
 export function darfVersuchen(alt, jetzt = Date.now()) {
   if (!alt) return true;
+  // Einmal nachprüfen: Vor 5.18 genügte das Wort des Modells für „entspricht Vorlesung N“ (Fehler Sb2 „Bildung“). Neue Einträge haben stufe 2.
+  if (alt.ergebnis === "schon-da" && /^Einordnung: entspricht/.test(alt.grund || "") && !alt.stufe) return true;
   if (alt.ergebnis !== "fehler") return false;
   if ((alt.versuche || 0) < 3) return true;
   const t = Date.parse(String(alt.zeit || "") + (/Z$/.test(alt.zeit || "") ? "" : "Z"));
@@ -425,7 +427,7 @@ export async function lauf(K) {
   const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
   const module = K.ladeModule(K.wurzel), { dateien } = await webApp(K, { was: "liste" });
-  const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
+  const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, stufe: 2, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
   let geaendert = false; const kandidaten = [], bericht = [], neu = [];
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id];
