@@ -134,8 +134,9 @@ var GITHUB_WORKFLOW = GITHUB_REPO + '/.github/workflows/vorlesungen.yml@refs/hea
 function doPost(e) {
   var aus;
   try {
-    var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), ok = githubToken_(String(d.token || ''));
-    if (ok !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
+    var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), tok = String(d.token || ''), ok;
+    if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
+    else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
     else if (d.was === 'datei') {
       var f = folienListe_().filter(function (x) { return x.id === d.id; })[0];
@@ -162,12 +163,123 @@ function githubToken_(jwt) {
   if (!k) return 'kid';
   return rsaOk_(t[0] + '.' + t[1], bytes_(t[2]), k) ? true : 'signatur';
 }
-function githubSchluessel_(kid, neu) {
-  var c = CacheService.getScriptCache(), roh = neu ? null : c.get('gh-jwks');
-  if (!roh) { roh = UrlFetchApp.fetch('https://token.actions.githubusercontent.com/.well-known/jwks').getContentText(); c.put('gh-jwks', roh, 3600); }
+function githubSchluessel_(kid, neu) { return schluessel_('https://token.actions.githubusercontent.com/.well-known/jwks', 'gh-jwks', kid, neu); }
+// Öffentliche Schlüssel (JWKS) eines Ausstellers, eine Stunde zwischengespeichert. neu = Zwischenspeicher übergehen (Schlüsselwechsel).
+function schluessel_(url, name, kid, neu) {
+  var c = CacheService.getScriptCache(), roh = neu ? null : c.get(name);
+  if (!roh) { roh = UrlFetchApp.fetch(url).getContentText(); c.put(name, roh, 3600); }
   var keys = JSON.parse(roh).keys || [];
   for (var i = 0; i < keys.length; i++) if (keys[i].kid === kid && keys[i].kty === 'RSA') return keys[i];
   return null;
+}
+function aussteller_(jwt) { try { return String(JSON.parse(text_(String(jwt).split('.')[1] || '')).iss || ''); } catch (e) { return ''; } }
+
+/* ---------- Mein Tag: persönliches Dashboard in der App (ab 5.19) ----------
+   Die App schickt den Firebase-Ausweis (ID-Token) ihrer Google-Anmeldung. Antwort bekommt nur, wer dieselbe bestätigte E-Mail
+   hat wie das Konto, unter dem dieses Skript läuft (Fabian). Termine und Erinnerungen über Google Kalender (auf dem iPhone in der
+   Kalender-App, wenn das Google-Konto dort eingerichtet ist; für iCloud-Erinnerungen gibt es keine offizielle Schnittstelle).
+   Mails nur lesend über den Gmail-Dienst (gmail.readonly) und nur Absender, Betreff, Zeit; nichts wird als gelesen markiert.
+   Dateien: neu im Studium-Eingang und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json. */
+var FIREBASE_PROJEKT = 'prufungstrainer', FIREBASE_ISS = 'https://securetoken.google.com/prufungstrainer';
+var FIREBASE_JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
+// true oder ein kurzer Grund. besitzer: E-Mail des Kontos, unter dem das Skript läuft.
+function firebaseToken_(jwt, besitzer) {
+  var t = String(jwt).split('.');
+  if (t.length !== 3) return 'form';
+  var kopf = JSON.parse(text_(t[0])), inhalt = JSON.parse(text_(t[1])), jetzt = Date.now() / 1000;
+  if (kopf.alg !== 'RS256') return 'alg';
+  if (inhalt.iss !== FIREBASE_ISS || inhalt.aud !== FIREBASE_PROJEKT) return 'iss';
+  if (!(inhalt.exp > jetzt) || !(inhalt.iat < jetzt + 300) || !inhalt.sub) return 'zeit';
+  if (inhalt.email_verified !== true || !besitzer || String(inhalt.email || '').toLowerCase() !== String(besitzer).toLowerCase()) return 'person';
+  if (typeof BigInt === 'undefined') return 'bigint';
+  var k = schluessel_(FIREBASE_JWKS, 'fb-jwks', kopf.kid, false) || schluessel_(FIREBASE_JWKS, 'fb-jwks', kopf.kid, true);
+  if (!k) return 'kid';
+  return rsaOk_(t[0] + '.' + t[1], bytes_(t[2]), k) ? true : 'signatur';
+}
+function tag_(d, tok) {
+  var ok = firebaseToken_(tok, Session.getEffectiveUser().getEmail());
+  if (ok !== true) return { ok: false, fehler: 'anmeldung', grund: ok };
+  var teil = function (f) { try { return f(); } catch (e) { return { fehler: String((e && e.message) || e).slice(0, 160) }; } };
+  if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), termine: teil(function () { return termine_(8); }), mails: teil(function () { return mails_(8); }), eingang: teil(function () { return eingang_(14); }) };
+  if (d.was === 'erinnerung') return erinnerung_(d);
+  if (d.was === 'suche') { var tr = teil(function () { return suche_(String(d.q || '')); }); return tr.fehler ? { ok: false, fehler: 'intern', grund: tr.fehler } : { ok: true, treffer: tr }; }
+  return { ok: false, fehler: 'was' };
+}
+// Termine der nächsten Tage aus allen sichtbaren Kalendern, nach Beginn sortiert
+function termine_(tage) {
+  var von = new Date(); von.setHours(0, 0, 0, 0);
+  var bis = new Date(von.getTime() + tage * 864e5), tz = Session.getScriptTimeZone(), aus = [];
+  CalendarApp.getAllCalendars().forEach(function (k) {
+    if (k.isHidden() || !k.isSelected()) return;
+    k.getEvents(von, bis).forEach(function (ev) {
+      var ganz = ev.isAllDayEvent();
+      aus.push({ t: String(ev.getTitle() || '(ohne Titel)').slice(0, 140), von: ev.getStartTime().toISOString(), bis: ev.getEndTime().toISOString(), ganz: ganz,
+        tag: Utilities.formatDate(ganz ? ev.getAllDayStartDate() : ev.getStartTime(), tz, 'yyyy-MM-dd'), ort: String(ev.getLocation() || '').slice(0, 80), kal: k.getName(), farbe: k.getColor() });
+    });
+  });
+  aus.sort(function (a, b) { return a.von < b.von ? -1 : a.von > b.von ? 1 : 0; });
+  return aus.slice(0, 40);
+}
+// Ungelesene Mails im Posteingang: Anzahl und die neuesten mit Absender, Betreff, Zeit (Gmail-Dienst, nur lesend)
+function mails_(n) {
+  var liste = Gmail.Users.Threads.list('me', { q: 'is:unread in:inbox', maxResults: n }) || {}, eingang = Gmail.Users.Labels.get('me', 'INBOX') || {};
+  var aus = (liste.threads || []).map(function (th) {
+    var t = Gmail.Users.Threads.get('me', th.id, { format: 'metadata', metadataHeaders: ['From', 'Subject'] }) || {}, ms = t.messages || [], m = ms[ms.length - 1] || {}, kopf = {};
+    ((m.payload && m.payload.headers) || []).forEach(function (x) { kopf[String(x.name).toLowerCase()] = x.value; });
+    return { id: th.id, von: absender_(kopf.from), betreff: String(kopf.subject || '(ohne Betreff)').slice(0, 140), zeit: m.internalDate ? new Date(Number(m.internalDate)).toISOString() : '' };
+  });
+  return { ungelesen: eingang.threadsUnread || 0, liste: aus };
+}
+function absender_(von) { var m = String(von || '').match(/^\s*"?([^"<]+?)"?\s*</); return (m ? m[1] : String(von || '')).trim().slice(0, 60); }
+// Neue Dateien im Studium-Eingang (mit Fachordnern), neueste zuerst
+function eingang_(tage) {
+  var grenze = Date.now() - tage * 864e5, aus = [];
+  var sammle = function (ordner, fach, tiefe) {
+    var it = ordner.getFiles();
+    while (it.hasNext()) { var f = it.next(), t = f.getDateCreated().getTime(); if (t >= grenze) aus.push({ name: f.getName(), fach: fach, zeit: new Date(t).toISOString(), url: f.getUrl() }); }
+    if (tiefe < 2) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); sammle(o, fach || o.getName(), tiefe + 1); } }
+  };
+  sammle(DriveApp.getFolderById(EINGANG), '', 0);
+  aus.sort(function (a, b) { return a.zeit < b.zeit ? 1 : a.zeit > b.zeit ? -1 : 0; });
+  return aus.slice(0, 15);
+}
+// Suche in Drive › Studium nach Name und Inhalt (Drive liest auch PDFs)
+function suche_(q) {
+  q = String(q).replace(/['"\\]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
+  if (q.length < 2) return [];
+  var ordner = studiumOrdner_(), aus = [], it = DriveApp.searchFiles("(title contains '" + q + "' or fullText contains '" + q + "') and trashed = false"), n = 0;
+  while (it.hasNext() && aus.length < 20 && n++ < 200) {
+    var f = it.next(), p = f.getParents();
+    while (p.hasNext()) { var o = p.next(); if (ordner[o.getId()] != null) { aus.push({ name: f.getName(), pfad: ordner[o.getId()], url: f.getUrl(), zeit: f.getLastUpdated().toISOString() }); break; } }
+  }
+  return aus;
+}
+// Ordner unter Studium mit ihrem Pfad, sechs Stunden zwischengespeichert
+function studiumOrdner_() {
+  var c = CacheService.getScriptCache(), roh = c.get('studium-ordner');
+  if (roh) return JSON.parse(roh);
+  var aus = {};
+  var lauf = function (o, pfad, tiefe) { aus[o.getId()] = pfad; if (tiefe >= 4) return; var it = o.getFolders(); while (it.hasNext()) { var u = it.next(); lauf(u, pfad + ' › ' + u.getName(), tiefe + 1); } };
+  lauf(DriveApp.getFolderById(STUDIUM), 'Studium', 0);
+  var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner', s, 21600);
+  return aus;
+}
+// Erinnerung als Termin im Hauptkalender mit Benachrichtigung („vorher“ Minuten vor Beginn, 0 = zur Uhrzeit). Ohne Uhrzeit ganztägig.
+function erinnerung_(d) {
+  var titel = String(d.titel || '').replace(/\s+/g, ' ').trim().slice(0, 120), datum = String(d.datum || ''), zeit = String(d.zeit || '');
+  if (!titel || !/^\d{4}-\d\d-\d\d$/.test(datum) || (zeit && !/^\d\d:\d\d$/.test(zeit))) return { ok: false, fehler: 'eingabe' };
+  var t = datum.split('-').map(Number), kal = CalendarApp.getDefaultCalendar(), info = { description: 'Eingetragen über „Mein Tag“ im Klausurtrainer.' }, ev;
+  if (zeit) { var z = zeit.split(':').map(Number), start = new Date(t[0], t[1] - 1, t[2], z[0], z[1]); ev = kal.createEvent(titel, start, new Date(start.getTime() + 15 * 60000), info); }
+  else ev = kal.createAllDayEvent(titel, new Date(t[0], t[1] - 1, t[2]), info);
+  ev.removeAllReminders();
+  ev.addPopupReminder(Math.max(0, Math.min(40320, Math.round(Number(d.vorher) || 0))));
+  return { ok: true, id: ev.getId() };
+}
+// Einmal im Editor ausführen: Google fragt dann nach den neuen Rechten (Kalender, Gmail lesen). Ändert nichts.
+function meinTagFreigeben() {
+  var s = 'Kalender: ' + CalendarApp.getDefaultCalendar().getName() + ' · ungelesene Mails: ' + (Gmail.Users.Labels.get('me', 'INBOX').threadsUnread || 0) + ' · Eingang: ' + DriveApp.getFolderById(EINGANG).getName();
+  Logger.log(s);
+  return s;
 }
 function bytes_(b64url) { return Utilities.base64DecodeWebSafe(b64url + '==='.slice((b64url.length + 3) % 4)); }
 function text_(b64url) { return Utilities.newBlob(bytes_(b64url)).getDataAsString('UTF-8'); }
