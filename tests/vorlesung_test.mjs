@@ -107,5 +107,11 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const r = V.recapSaeubern(md, 10);
   ok(r.includes(":::matrix\nDifferenzierungsform | Beispiel\ninnere | Niveaus\n:::") && !/\|\s*-{2,}/.test(r) && r.includes(" | Laut | Schrift"), "Markdown-Tabelle wird Matrix, vorhandene Matrix bleibt unverändert");
 }
+{ // Wiederholen: Fehlversuche nur zählen, wenn die Datei schuld ist; nach drei Versuchen alle 6 Stunden erneut
+  const jetzt = Date.parse("2026-11-17T09:20Z");
+  ok(V.darfVersuchen(null, jetzt) && !V.darfVersuchen({ ergebnis: "einheit" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 2, zeit: "2026-11-17T09:00" }, jetzt), "Neu und Fehler unter drei Versuchen werden verarbeitet, Fertiges nicht");
+  ok(!V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-17T05:00" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-16T22:58" }, jetzt), "Nach drei Fehlversuchen erst nach 6 Stunden wieder");
+  ok(!V.zaehltAlsVersuch("Groq: HTTP 413 {\"error\":{\"message\":\"Request too large\"}}") && !V.zaehltAlsVersuch("Kein Gemini-Modell hat geantwortet (gemini-2.5-flash: nicht verfügbar)") && !V.zaehltAlsVersuch("HTTP 429 RESOURCE_EXHAUSTED") && V.zaehltAlsVersuch("Zu wenig geprüfte Aufgaben (Karten 3)"), "Ausgelastete Modelle zählen nicht als Fehlversuch der Datei");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

@@ -25,6 +25,18 @@ const zwei = (n) => String(n).padStart(2, "0");
 /* ---------- Reine Hilfen (getestet in tests/vorlesung_test.mjs) ---------- */
 
 // Urteil allein aus dem Dateinamen. null = genauer ansehen.
+// Nach drei Fehlversuchen nicht aufgeben: höchstens alle 6 Stunden ein neuer Versuch (z. B. wenn ein Kontingent wieder frei ist).
+export function darfVersuchen(alt, jetzt = Date.now()) {
+  if (!alt) return true;
+  if (alt.ergebnis !== "fehler") return false;
+  if ((alt.versuche || 0) < 3) return true;
+  const t = Date.parse(String(alt.zeit || "") + (/Z$/.test(alt.zeit || "") ? "" : "Z"));
+  return !isFinite(t) || jetzt - t > 6 * 3600 * 1000;
+}
+// Ausgelastete oder ausgefallene Modelle sind nicht die Schuld der Datei: zählt nicht als Versuch, der Lauf hört auf.
+export function zaehltAlsVersuch(fehler) {
+  return !/\b(429|413|5\d\d)\b|RESOURCE_EXHAUSTED|quota|Kontingent|rate.?limit|too large|nicht verfügbar|Kein Gemini|Kein Modell|timeout|Zeit abgelaufen|ECONNRESET|fetch failed/i.test(String(fehler || ""));
+}
 export function regelUrteil(name, kz) {
   const n = name.normalize("NFC");
   if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return { ergebnis: kz === "fw1" ? "tutorium" : "kein-lernpfad", grund: "Tutorium" };
@@ -374,11 +386,11 @@ export async function lauf(K) {
   const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
   const module = K.ladeModule(K.wurzel), { dateien } = await webApp(K, { was: "liste" });
-  const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...x, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
+  const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
   let geaendert = false; const kandidaten = [], bericht = [], neu = [];
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id];
-    if (!kz || (alt && (alt.ergebnis !== "fehler" || alt.versuche >= 3))) continue;
+    if (!kz || !darfVersuchen(alt)) continue;
     const modul = module[kz]; if (!modul) continue;
     if (modul.vorlesungen.some((v) => v.datei === d.ort + "/" + d.name)) { merke(d, { ergebnis: "schon-da", grund: "Datei ist im Lernpfad" }); continue; }
     const regel = regelUrteil(d.name, kz);
@@ -393,7 +405,12 @@ export async function lauf(K) {
       const x = await verarbeite(K, d, kz, module[kz]);
       merke(d, x); bericht.push(`${d.name}: ${x.grund}`);
       if (x.neu) { neu.push({ id: d.id, kz, nr: x.nr, ergebnis: x.ergebnis, titel: x.titel, dateien: x.dateien }); if (x.ergebnis === "einheit") module[kz].vorlesungen.push({ nr: x.nr, titel: x.titel, datei: d.ort + "/" + d.name }); }
-    } catch (e) { merke(d, { ergebnis: "fehler", grund: String(e.message).slice(0, 300) }); bericht.push(`${d.name}: FEHLER ${e.message}`); K.log("Fehler:", e.message); }
+    } catch (e) {
+      const zaehlt = zaehltAlsVersuch(e.message);
+      merke(d, { ergebnis: "fehler", grund: String(e.message).slice(0, 300), ...(zaehlt ? {} : { zaehltNicht: true }) });
+      bericht.push(`${d.name}: FEHLER ${e.message}`); K.log("Fehler:", e.message);
+      if (!zaehlt) { bericht.push("Die Modelle sind gerade ausgelastet. Der Rest kommt beim nächsten Lauf."); break; }
+    }
   }
   if (kandidaten.length > max) bericht.push(`${kandidaten.length - max} weitere Dateien kommen beim nächsten Lauf.`);
   if (geaendert) { fs.mkdirSync(path.dirname(zustandPfad), { recursive: true }); fs.writeFileSync(zustandPfad, JSON.stringify(zustand, null, 1) + "\n"); }
