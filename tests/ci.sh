@@ -12,7 +12,7 @@ node tests/olat_helfer_test.mjs
 node tests/abruf_test.mjs
 node tests/vorlesung_test.mjs
 node tests/anschluss_test.mjs
-node tests/agent_test.mjs
+env -i PATH="$PATH" HOME="$HOME" node tests/agent_test.mjs # ohne Geheimnisse der Abläufe: sonst versucht der Agent eine echte Vorschau
 node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
 if [ "$ART" = "voll" ]; then
   T=$(mktemp -d); B=$(mktemp -d)
