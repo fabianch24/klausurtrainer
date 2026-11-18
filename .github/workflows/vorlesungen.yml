@@ -3,6 +3,7 @@
 # Aus jeder neuen Vorlesung baut werkzeug/vorlesung/neu.mjs mit kostenlosen Modellen eine Einheit für den Lernpfad,
 # prüft sie gegen die Folien, dann laufen alle Prüfungen der App. Nur bei Grün wird gespeichert und veröffentlicht.
 # Anmeldung bei der Web-App mit dem OIDC-Ausweis dieses Workflows (id-token), ohne gemeinsames Geheimnis.
+# Ab 5.22 holt werkzeug/wissen/drive.mjs außerdem alle Dateien aus Drive › Studium als Text für die KI (wissen/, nur für Fabian).
 name: Neue Vorlesungen
 on:
   schedule:
@@ -40,14 +41,21 @@ jobs:
       - name: Neue Vorlesungen suchen und Einheiten bauen
         id: neu
         run: node werkzeug/vorlesung/neu.mjs
+      - name: Drive-Wissen für die KI
+        id: wissen
+        continue-on-error: true
+        run: node werkzeug/wissen/drive.mjs
+      - name: Etwas Neues?
+        id: alles
+        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
       - name: Werkzeuge für die Prüfungen
-        if: steps.neu.outputs.neu == '1'
+        if: steps.alles.outputs.neu == '1'
         run: |
           npm install --no-save --no-audit --no-fund playwright@1.63.0
           npx playwright install --with-deps chromium
       - name: Bauen und prüfen
         id: pruefen
-        if: steps.neu.outputs.neu == '1'
+        if: steps.alles.outputs.neu == '1'
         continue-on-error: true
         run: bash tests/ci.sh voll
       - name: Bei Rot verwerfen
@@ -55,21 +63,26 @@ jobs:
         run: |
           node werkzeug/vorlesung/neu.mjs --rot
           gh issue create --title "Lernpfad: neue Einheit nicht übernommen" --body "Die automatisch erstellte Einheit hat die Prüfungen der App nicht bestanden und wurde verworfen. Nächster Versuch beim nächsten Lauf (höchstens 3). Protokoll: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+      - name: Drive-Wissen bei Rot zurücknehmen
+        if: steps.wissen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
+        run: git checkout -- wissen && git clean -fdq wissen
       - name: Speichern
-        if: steps.neu.outputs.zustand == '1' || steps.neu.outputs.neu == '1'
+        if: steps.neu.outputs.zustand == '1' || steps.alles.outputs.neu == '1'
         run: |
           git config user.name "Lernpfad-Automatik"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add vorlesungen/verarbeitet.json src/inhalt material
+          git add vorlesungen/verarbeitet.json src/inhalt material wissen
           if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
-          git commit -q -m "${{ steps.neu.outputs.nachricht }}"
+          MSG="${{ steps.neu.outputs.nachricht }}"
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
+          git commit -q -m "$MSG"
           git pull -q --rebase origin main
           git push -q origin HEAD:main
           # Kamen inzwischen andere Stände dazu (z. B. neue Funktionen), mit ihnen neu bauen, damit das Veröffentlichen nichts zurückdreht.
           python3 src/bauen.py alles > /dev/null && python3 src/ki_material.py > /dev/null
       - name: Veröffentlichen
-        if: steps.neu.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
+        if: steps.alles.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
         run: npx --yes netlify-cli@27.16.1 deploy --prod --dir website --functions netlify/functions --site "$NETLIFY_SITE_ID" --message "Lernpfad ${GITHUB_SHA::7}"
       - name: Live prüfen
-        if: steps.neu.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
+        if: steps.alles.outputs.neu == '1' && steps.pruefen.outcome == 'success' && env.NETLIFY_AUTH_TOKEN != ''
         run: node tests/live_check5.js
