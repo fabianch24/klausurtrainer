@@ -1,6 +1,6 @@
 # Quiz-App – Bauplan („Fabians Klausurtrainer“)
 
-**Stand:** 18.11.2026 · Version 5.23 (kommt über GitHub Actions online: jeder Stand auf `main` wird gebaut, geprüft und nur bei Grün veröffentlicht, Geheimnis `NETLIFY_AUTH_TOKEN` ist angelegt) · Quellen im privaten GitHub-Repository `fabianch24/klausurtrainer` · Studium-Abruf: Moodle über Google Apps Script, OLAT über den Studium-Helfer in Chrome · Neue Vorlesungen werden automatisch zu Einheiten im Lernpfad (Workflow „Neue Vorlesungen“) · Claude-Anschluss: MCP-Server `/mcp` der KI-Zentrale · Dieser Bauplan ist zugleich die Anleitung für die nächste Sitzung (auch mit einem anderen Modell).
+**Stand:** 18.11.2026 · Version 5.24 (kommt über GitHub Actions online: jeder Stand auf `main` wird gebaut, geprüft und nur bei Grün veröffentlicht, Geheimnis `NETLIFY_AUTH_TOKEN` ist angelegt) · Quellen im privaten GitHub-Repository `fabianch24/klausurtrainer` · Studium-Abruf: Moodle über Google Apps Script, OLAT über den Studium-Helfer in Chrome · Neue Vorlesungen werden automatisch zu Einheiten im Lernpfad (Workflow „Neue Vorlesungen“) · Claude-Anschluss: MCP-Server `/mcp` der KI-Zentrale · Dieser Bauplan ist zugleich die Anleitung für die nächste Sitzung (auch mit einem anderen Modell).
 
 ## In drei Sätzen
 - Die App ist eine einzelne HTML-Datei plus Lerndaten (`fragen/*.json`). Beides wird aus Quellen gebaut, nie von Hand geändert.
@@ -35,7 +35,7 @@ Quiz-App/
     app/                stil.css, rumpf.html, 10-kern.js … 90-start.js (App in Teilen)
     inhalt/hilfe.py     Bausteine für Inhalte
     inhalt/<kz>/        modul.py (Stammdaten) + v01.py … (Inhalte); kz = sb1, sb2, fd1, fw1
-    fonts/, icons/      eingebettete Schriften (Fredoka, Figtree, OFL) und App-Symbole
+    fonts/, icons/      alte Schriften (seit 5.24 ungenutzt, Systemschrift) und App-Symbole
     cloud.json, firestore.rules
   tests/                start.sh, test5.js (Funktionstest), layout_qa.js + layout.js (Layout-Prüfung), live_check5.js (echte Seite), schau*.js (Bildertour),
                         ki_kern_test.mjs (KI-Zentrale mit nachgestellten Anbietern), ki_layout.js (Layout des KI-Chats)
@@ -48,7 +48,7 @@ Quiz-App/
 ```
 
 ## Aufbau der App (Version 5)
-- **Aussehen:** „Schulheft bei Tag, Tafel bei Nacht“. Karopapier, Füllerblau, Korrekturrot, Textmarker-Gelb. Prüfungen sind Hefte mit Etikett, Abzeichen sind Stempel, ein Bleistift ist die Figur. Schriften Fredoka (Überschriften) und Figtree (Text) sind eingebettet. Deutsche Silbentrennung ist an (nur lange Wörter, mindestens 4 Buchstaben je Seite).
+- **Aussehen (ab 5.24, Fabians Wunsch: wie Apple oder SpaceX):** hell wie Apple (Seite #F5F5F7, weiße Flächen, Akzent #0071E3), dunkel wie SpaceX (echtes Schwarz, weiße Schrift, helles Blau #4DA3FF mit dunkler Schrift auf Knöpfen). Systemschrift (auf Apple-Geräten SF Pro, sonst Segoe UI oder Arial), nichts mehr eingebettet. Flach: keine Karos und keine 3D-Kanten, feine Linien, Knöpfe als Pillen, Kopf- und Reiterleiste aus Glas, Beschriftungen in normaler Schreibung. Kräftig sind nur die farbigen Prüfungskacheln. Die Bleistift-Figur, Stempel und Fachfarben bleiben. Die Designschicht steht am Ende von `src/app/stil.css`, die Farben in den Variablen oben. Deutsche Silbentrennung ist an (nur lange Wörter, mindestens 4 Buchstaben je Seite).
 - **Namen statt Kürzel (Fabians Regel):** Prüfungen heißen Literaturdidaktik, Bildungswissenschaften, Sprachwissenschaft; Kürzel (FD1, BW-A, FW1, Sb1, Sb2) nur dahinter. „F12“ in Quellen wird beim Bauen zu „Folie 12“ (`daten.py`), Fundstellen wie „V4, F7“ schreibt die App aus.
 - **Start:** Serie, Tagesziel als Ring, Wochenleiste, Tagesaufgabe, großer Knopf „Weiter lernen“, fällige Wiederholungen, die Prüfungshefte mit Countdown.
 - **Lernpfad pro Prüfung:** Eine Einheit ist eine Vorlesung. Ihre Lektionen entstehen automatisch aus den Inhalten:
@@ -320,3 +320,4 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 - **17.11.2026 · Version 5.21:** „Mein Tag“ zeigt ganz oben die Abgaben mit Haken (Moodle-Aufgaben mit Fälligkeit und Abgabestatus, eigene Fristen, Abhaken auf allen Geräten, siehe Abschnitt „Mein Tag“), die Startkarte die nächste offene Abgabe. Farbe für Arithmetik (`fach-g1`). Mathe-Material: Dateien mit Jahreszahl im Namen gelten als Literatur und bleiben weg (wie bei den anderen Fächern). Tests: `abruf_test.mjs` (39), `tag_test.js` (Abgaben-Ablauf, Layout 360/390/1280 hell und dunkel).
 - **18.11.2026 · Version 5.22:** Drive-Wissen für die KI (eigener Abschnitt): alle Dateien aus Drive › Studium, auch Literatur, nur für Fabian. Abgaben zusätzlich als ganztägige Termine im Google-Kalender und damit auf dem iPhone (Erinnerung am Vortag 9 Uhr). Moodle-Abgaben kommen wieder an (Zugang aus den Nutzer-Eigenschaften), dazu Fristen aus der Moodle-Zeitleiste. Web-App Version 4. Tests: `abruf_test.mjs` (48), `ki_kern_test.mjs` (173), `wissen_test.mjs` (10).
 - **18.11.2026 · Version 5.23:** KI klüger nach Fabians Mathe-Chat: Prüfer sieht beim Lernen das Gespräch, Regeln für saubere Rechenwege und Beispiele mit Übertrag, Hinweise am Satzende und eingeklappt, Korrektur mit Ausweichen. Gedächtnis mit Stärke wie im Gehirn (Kanten werden durch Benutzen stärker, Auszug folgt starken Wegen, neue Typen Ordner, Datei, Regel), Claude-Werkzeug `gedaechtnis_weg`. Ordnerstruktur von Studium und die Abgabe-Wege stehen im Gedächtnis. Tests: `ki_kern_test.mjs` (176), `anschluss_test.mjs` (49).
+- **18.11.2026 · Version 5.24:** Neues Design (hell wie Apple, dunkel wie SpaceX, siehe „Aussehen“): Systemschrift statt Fredoka und Figtree, flache Bausteine ohne 3D-Kanten, Glasleisten, Pillen-Knöpfe, echtes Schwarz im Dunkelmodus. Live-Prüfung prüft die neue Schrift. Layout, KI-Layout und Mein Tag ohne Funde. Plugins „frontend-design“ und „Design“ (Anthropic) installiert.

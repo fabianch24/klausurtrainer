@@ -484,9 +484,9 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 @keyframes pop { 0% { transform: scale(.97); } 60% { transform: scale(1.02); } 100% { transform: scale(1); } }
 @keyframes wackeln { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(4px); } }
 @keyframes huepf { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-5px); } }
-@keyframes huepf2 { 0% { transform: translateY(18px) scale(.9); opacity: 0; } 60% { transform: translateY(-6px) scale(1.03); opacity: 1; } 100% { transform: translateY(0) scale(1); } }
+@keyframes huepf2 { 0% { transform: scale(.98) scale(.9); opacity: 0; } 60% { transform: translateY(-6px) scale(1.03); opacity: 1; } 100% { transform: translateY(0) scale(1); } }
 @keyframes puls { 0%, 100% { transform: scale(1); opacity: .35; } 50% { transform: scale(1.08); opacity: .12; } }
-@keyframes rein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes rein { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; } }
 @media (max-width: 420px) {
   h1 { font-size: 1.42rem; } .frage { font-size: 1.12rem; }
@@ -501,7 +501,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 /* ---------- Name ---------- */
 .textknopf { align-self: flex-start; background: none; border: 0; padding: 4px 2px; color: var(--blau); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .eingabe-zeile { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-.eingabe { flex: 1 1 150px; min-width: 0; min-height: 42px; padding: 8px 12px; border: 2px solid var(--linie-2); border-radius: 12px; background: var(--papier); color: var(--tinte); font: inherit; font-size: 1rem; }
+.eingabe { flex: 1 1 150px; min-width: 0; min-height: 42px; padding: 8px 12px; border: 1px solid var(--linie-2); border-radius: 12px; background: var(--papier); color: var(--tinte); font: inherit; font-size: 1rem; }
 .eingabe:focus { outline: 3px solid var(--blau-hell); outline-offset: 0; border-color: var(--blau); }
 .name-karte { display: grid; grid-template-columns: auto 1fr; gap: 12px 14px; align-items: center; border-color: var(--blau); }
 .name-karte .figur { width: 76px; height: 86px; }
@@ -523,7 +523,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .pb-legende { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .74rem; color: var(--tinte-2); }
 .pb-legende span { display: inline-flex; align-items: center; gap: 5px; }
 .pb-legende i { width: 10px; height: 10px; border-radius: 3px; background: var(--fach); }
-.rz { position: relative; border: 2px solid var(--linie); border-radius: 16px; background: var(--blatt); padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.rz { position: relative; border: 1px solid var(--linie); border-radius: 16px; background: var(--blatt); padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .rz.ich { border-color: var(--blau); background: var(--blau-hell); }
 .rz-kopf { display: grid; grid-template-columns: 2.1rem 38px minmax(0, 1fr) auto; align-items: center; gap: 10px; width: 100%; background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .rz-kopf .rang { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; text-align: center; color: var(--tinte-2); }
@@ -563,7 +563,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 
 /* ---------- Level-Aufstieg ---------- */
 .levelup { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: rgb(8 12 24 / .55); animation: einblenden .25s ease-out; } /* dunkler Schleier in beiden Themen */
-.levelup-karte { width: min(360px, 100%); display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 22px 20px 18px; border-radius: 22px; background: var(--blatt); border: 2px solid var(--gelb-tief); box-shadow: 0 8px 0 var(--gelb-tief); animation: hochspringen .5s cubic-bezier(.2, 1.4, .4, 1); }
+.levelup-karte { width: min(360px, 100%); display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 22px 20px 18px; border-radius: 22px; background: var(--blatt); border: 2px solid var(--gelb-tief); box-shadow: none; animation: hochspringen .5s cubic-bezier(.2, 1.4, .4, 1); }
 .levelup-karte .figur { width: 96px; height: 108px; }
 .levelup-karte h2 { margin: 4px 0 0; font-size: 1.45rem; text-wrap: balance; }
 .levelup-karte p { margin: 0; }
@@ -572,7 +572,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .levelup-abzeichen b { font-family: var(--font-display); font-size: 2.3rem; line-height: 1; }
 .levelup .knopf { margin-top: 8px; }
 @keyframes einblenden { from { opacity: 0; } }
-@keyframes hochspringen { from { transform: translateY(30px) scale(.9); opacity: 0; } }
+@keyframes hochspringen { from { transform: scale(.98) scale(.9); opacity: 0; } }
 @keyframes stempeln { from { transform: scale(1.8) rotate(-12deg); opacity: 0; } }
 
 .kkarte .hinten .zusatz { margin: 8px 0 0; }
@@ -580,7 +580,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 /* ---------- KI-Chat (85-ki.js) ---------- */
 .ki-kopf { gap: 8px; }
 .ki-kopf h1 { margin: 0; }
-.ki-rund { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--linie); background: var(--blatt); color: var(--tinte-2); cursor: pointer; }
+.ki-rund { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--linie); background: var(--blatt); color: var(--tinte-2); cursor: pointer; }
 .ki-rund[aria-expanded="true"] { border-color: var(--blau); color: var(--blau); background: var(--blau-hell); }
 .ki-rund .ic { width: 20px; height: 20px; }
 .segment.ki-modi { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
@@ -616,9 +616,9 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-leer .figur { width: 80px; height: 90px; }
 .ki-leer > p { margin: 0; max-width: 440px; }
 .ki-vorschlaege { display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 440px; }
-.ki-vorschlag { border: 2px solid var(--linie-2); background: var(--blatt); color: var(--tinte); border-radius: 14px; padding: 10px 14px; font: inherit; font-weight: 600; text-align: left; cursor: pointer; overflow-wrap: break-word; }
+.ki-vorschlag { border: 1px solid var(--linie-2); background: var(--blatt); color: var(--tinte); border-radius: 14px; padding: 10px 14px; font: inherit; font-weight: 600; text-align: left; cursor: pointer; overflow-wrap: break-word; }
 .ki-vorschlag:hover { border-color: var(--blau); }
-.ki-eingabe { position: sticky; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; gap: 8px; align-items: flex-end; padding: 8px; border-radius: 18px; background: var(--blatt); border: 2px solid var(--linie); box-shadow: var(--schatten); }
+.ki-eingabe { position: sticky; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; gap: 8px; align-items: flex-end; padding: 8px; border-radius: 18px; background: var(--blatt); border: 1px solid var(--linie); box-shadow: var(--schatten); }
 .ki-eingabe .eingabe { flex: 1 1 auto; resize: none; min-height: 44px; max-height: 150px; line-height: 1.4; background: var(--blatt); }
 .ki-los { flex: none; width: 48px; min-height: 44px; padding: 0; }
 .ki-los .ic { width: 22px; height: 22px; }
@@ -627,23 +627,23 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-modelle li > .dehn { flex: 1 1 200px; min-width: 0; }
 .aktionen-zeile { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .ki-antwort textarea.eingabe { width: 100%; min-height: 140px; margin-top: 10px; }
-.ki-code { margin: 0; padding: 10px 12px; overflow-x: auto; border-radius: 10px; border: 2px solid var(--linie); background: var(--blatt-2); font: .8rem/1.45 var(--font-mono); white-space: pre; max-width: 100%; }
+.ki-code { margin: 0; padding: 10px 12px; overflow-x: auto; border-radius: 10px; border: 1px solid var(--linie); background: var(--blatt-2); font: .8rem/1.45 var(--font-mono); white-space: pre; max-width: 100%; }
 /* Allgemein, Websuche, Gedächtnis-Netz */
 .ki-zeile { flex-wrap: nowrap; gap: 8px; }
 .ki-zeile > p { margin: 0; }
-.ki-schalter { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--linie-2); background: var(--blatt); color: var(--tinte-2); font: 600 .85rem/1.2 var(--font-body); cursor: pointer; }
+.ki-schalter { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--linie-2); background: var(--blatt); color: var(--tinte-2); font: 600 .85rem/1.2 var(--font-body); cursor: pointer; }
 .ki-schalter .ic { width: 16px; height: 16px; }
 .ki-schalter[aria-pressed="true"] { border-color: var(--blau); background: var(--blau-hell); color: var(--blau); }
 a.ki-quelle { display: inline; }
 .gd-box { gap: 10px; }
-.gd-rahmen { border: 2px solid var(--linie); border-radius: 12px; background: var(--papier); overflow: hidden; }
+.gd-rahmen { border: 1px solid var(--linie); border-radius: 12px; background: var(--papier); overflow: hidden; }
 .gd-netz { display: block; width: 100%; height: auto; max-height: 420px; }
 .gd-3d { max-height: none; touch-action: pan-y; cursor: grab; } .gd-3d:active { cursor: grabbing; }
 .gd-hinweis { margin: -4px 0 0; }
 .gd-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .gd-chip { padding: 6px 12px; font-size: .85rem; }
 .gd-chip.an { border-color: var(--blau); background: var(--blau-hell); }
-.gd-detail { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); border: 2px solid var(--linie); }
+.gd-detail { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); border: 1px solid var(--linie); }
 .gd-detail ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; }
 .gd-detail p { margin: 0; }
 .gd-bez em { color: var(--tinte-2); }
@@ -653,7 +653,7 @@ a.ki-quelle { display: inline; }
 .gh-box { gap: 10px; }
 .gh-zeile { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .92rem; }
 .gh-zeile .dehn { flex: 1 1 160px; min-width: 0; overflow-wrap: break-word; }
-.gh-karte { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--linie); background: var(--blatt-2); }
+.gh-karte { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--linie); background: var(--blatt-2); }
 .gh-karte strong { min-width: 0; overflow-wrap: break-word; }
 .gh-karte .marker .ic { width: 12px; height: 12px; }
 .ki-notiz { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 14px; background: var(--gelb-hell); border: 2px solid var(--gelb-tief); color: var(--tinte); }
@@ -665,7 +665,7 @@ a.ki-quelle { display: inline; }
 .tag-zeile .dehn { min-width: 0; overflow-wrap: anywhere; }
 .tag-punkt { flex: 0 0 auto; width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; }
 .tag-zeit { flex: 0 0 auto; min-width: 4.6em; font-size: .85rem; color: var(--tinte-2); padding-top: 1px; }
-.tag-link { display: flex; flex-direction: column; gap: 1px; padding: 8px 10px; border: 2px solid var(--linie); border-radius: 12px; color: inherit; text-decoration: none; min-width: 0; overflow-wrap: anywhere; }
+.tag-link { display: flex; flex-direction: column; gap: 1px; padding: 8px 10px; border: 1px solid var(--linie); border-radius: 12px; color: inherit; text-decoration: none; min-width: 0; overflow-wrap: anywhere; }
 .tag-link:hover, .tag-link:focus-visible { border-color: var(--fach); }
 .tag-karte { display: flex; align-items: center; gap: 12px; width: 100%; font: inherit; color: inherit; cursor: pointer; text-align: left; }
 .tag-karte .ic-box { flex: 0 0 auto; }
@@ -673,7 +673,7 @@ a.ki-quelle { display: inline; }
 select.eingabe { appearance: auto; }
 .tag-karte .ic-box { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--fach-hell, var(--blau-hell)); color: var(--fach, var(--blau)); }
 .tag-form .eingabe { flex: 0 0 auto; width: 100%; }
-.abgabe { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border: 2px solid var(--linie); border-left: 6px solid var(--fach); border-radius: 12px; min-width: 0; }
+.abgabe { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border: 1px solid var(--linie); border-left: 6px solid var(--fach); border-radius: 12px; min-width: 0; }
 .abgabe > label { min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
 .abgabe-haken { width: 24px; height: 24px; margin: 1px 0 0; flex: none; accent-color: var(--gruen); cursor: pointer; }
 .abgabe.ueber { border-color: var(--rot); }
@@ -682,3 +682,26 @@ select.eingabe { appearance: auto; }
 .abgabe-knopf { flex: none; align-self: center; }
 .abgabe-mehr > summary { cursor: pointer; padding: 6px 0; }
 .tag-form .eingabe-zeile > label { min-width: 0; }
+
+/* ---------- Design ab 5.24: hell wie Apple, dunkel wie SpaceX ----------
+   Ruhig und flach: Systemschrift (auf Apple-Geräten SF Pro), keine Karos und keine 3D-Kanten, feine Linien,
+   Knöpfe als Pillen, Kopf- und Reiterleiste aus Glas. Kräftig sind nur die farbigen Prüfungskacheln. */
+#kopf { background: color-mix(in srgb, var(--papier) 72%, transparent); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+#tabs { background: color-mix(in srgb, var(--blatt) 80%, transparent); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+.tab { border: 0; font-family: var(--font-body); }
+.tab[aria-current="page"] { background: none; color: var(--blau); font-weight: 600; }
+.knopf { border-radius: 980px; font-family: var(--font-body); letter-spacing: 0; }
+.knopf.klein { border-radius: 980px; }
+.knopf:hover:not(:disabled) { filter: brightness(1.08); }
+.blatt { border-color: transparent; box-shadow: var(--schatten); }
+.heft { border-radius: 22px; padding: 16px; box-shadow: var(--schatten); transition: transform .15s ease-out; }
+.heft::before { display: none; }
+.heft:hover { transform: translateY(-2px); box-shadow: var(--schatten); }
+.etikett { border-radius: 14px; box-shadow: none; }
+.etikett .name, .aktion strong, .marke, .pille { letter-spacing: -.01em; }
+.station.aktuell::after { border-width: 2px; }
+/* Beschriftungen in normaler Schreibung statt gesperrter Großbuchstaben, Fundstellen in der Textschrift */
+.art, .kachel .oben, .levelup-abzeichen span, .start-fahne { text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+.art { font-size: .85rem; font-weight: 600; }
+.kachel .oben { font-size: .78rem; font-weight: 600; }
+.folie { font-family: var(--font-body); border-radius: 980px; }

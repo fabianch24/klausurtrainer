@@ -7,7 +7,7 @@ import base64, glob, os, subprocess, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.join(HIER, "app")
 TITEL = "Fabians Klausurtrainer"
-SCHRIFTEN = [("Fredoka", "fredoka.woff2", "300 700"), ("Figtree", "figtree.woff2", "300 900")]
+SCHRIFTEN = []  # ab 5.24 Systemschrift (auf Apple-Geräten SF Pro), nichts mehr einbetten
 
 
 def lies(pfad):
