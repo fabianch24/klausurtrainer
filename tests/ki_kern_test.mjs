@@ -11,7 +11,7 @@ import projekt from "../netlify/functions/ki/projekt.mjs";
 import plugins from "../netlify/functions/ki/plugins/index.mjs";
 import { rechne } from "../netlify/functions/ki/plugins/rechner.mjs";
 import { seiteErlaubt, textAusHtml } from "../netlify/functions/ki/plugins/webseite.mjs";
-import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter, stellenName } from "../netlify/functions/ki/kern.mjs";
+import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter, stellenName, satzKurz } from "../netlify/functions/ki/kern.mjs";
 
 const fehler = []; let anzahl = 0;
 const ok = (bed, txt) => { anzahl++; if (!bed) { fehler.push(txt); console.log("FEHLER " + txt); } };
@@ -172,6 +172,21 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   const r = suche(idx, { frage, mitDrive: true });
   ok(r.length && r[0].a === "l" && r[0].i === "w-abc-S3", "Drive-Wissen: mit vollem Zugang gefunden (" + r.map((s) => s.i).slice(0, 3) + ")");
   ok(stellenName(r[0], mat) === "Datei Standke 2022 – Literarisches Lernen.pdf (Eingang/FD1 Literaturdidaktik) · Seite 3" && stellenName(mat.stuecke.at(-1), mat).endsWith("· Folie 2"), "Drive-Wissen: Quelle nennt Datei, Ordner und Seite oder Folie");
+}
+
+// Prüfer sieht beim Lernen das Gespräch davor, Hinweise enden am Satzende, Regeln für Rechenwege (ab 5.23, Fabians Mathe-Chat vom 18.11.)
+{
+  const lang = "Die Begründung zeigt einen verworfenen Versuch mit 2·9. " + "Man prüft zuerst, ob 2·9 ≤ 17 gilt, und nimmt dann nur ein Neunerbündel. ".repeat(6);
+  const w = welt({}, { text: (modell, frage) => (/ANTWORT des anderen Modells/.test(frage) ? JSON.stringify({ urteil: "fehler", hinweise: [lang] }) : "**Lösung:** 122 im Dreiersystem.") });
+  const r = await ruf(w, { was: "pruefung", frage: "wie würde ich es dann dort machen", antwort: "17 = 122 im Dreiersystem", von: "groq-gpt",
+    verlauf: [{ r: "n", t: "es gibt auch eine andere möglichkeit es umzurechnen oder nicht" }, { r: "k", t: "Ja, die Division mit Rest." }] });
+  const q = JSON.stringify(w.anfragen[w.anfragen.length - 1].body);
+  ok(r.body.ok && /GESPRÄCH davor/.test(q) && /andere möglichkeit es umzurechnen/.test(q) && /in diesem Zusammenhang/.test(q) && /Selbstkorrekturen/.test(q), "Prüfer sieht beim Lernen das Gespräch davor und achtet auf Rechenwege");
+  const h0 = r.body.hinweise[0] || "";
+  ok(h0.length <= 300 && /[.!?…]$/.test(h0) && satzKurz("kurz.") === "kurz." && satzKurz("Wort ".repeat(100), 50).endsWith(" …"), "Prüfer-Hinweise enden am Satzende (" + h0.length + " Zeichen)");
+  await ruf(w, { was: "antwort", frage: "Wie addiere ich schriftlich im Dreiersystem?" });
+  const sys = JSON.stringify(w.anfragen[w.anfragen.length - 1].body);
+  ok(/keine verworfenen Versuche/.test(sys) && /mit Übertrag/.test(sys) && /Stellenwerttafel/.test(sys) && /Rückrechnen/.test(sys), "Antwortregeln: gültiger Rechenweg, Beispiel mit Übertrag, Stellenwerttafel, Rückrechnen");
 }
 
 /* ---------- 3. Anbieter: Aufbau der Anfragen, Ausweichen ---------- */

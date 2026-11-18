@@ -81,24 +81,44 @@ function gdBekannt() {
   return Object.keys(N.knoten).sort((a, b) => (grad[b] || 0) - (grad[a] || 0) || (N.knoten[b].t || 0) - (N.knoten[a].t || 0)).slice(0, 150).map((id) => N.knoten[id].n);
 }
 // Ausschnitt für eine Frage: genannte Knoten, ihre Nachbarn, die wichtigsten und die neuesten (wie „graphify query“).
+// Knoten, deren Name oder Alias im Text vorkommt
+function gdGenannt(text) {
+  const N = S.gd.netz, t = "-" + gdSlug(text) + "-", an = new Set();
+  for (const id of Object.keys(N.knoten)) {
+    const namen = [id, ...(N.knoten[id].a || []).map(gdSlug)].filter((x) => x.length >= 3);
+    if (namen.some((x) => t.includes("-" + x + "-") || (x.length >= 5 && t.includes(x)))) an.add(id);
+  }
+  return an;
+}
+// Wie im Gehirn (ab 5.23): Verbindungen zwischen Knoten, die in Frage und Antwort zusammen vorkommen, werden stärker (Feld z).
+function gdAktivieren(text) {
+  const N = S.gd.netz, an = gdGenannt(text); if (an.size < 2) return 0;
+  let n = 0; const t = jetzt();
+  for (const e of N.kanten) if (an.has(e.von) && an.has(e.zu)) { e.z = (e.z || 1) + 1; e.t = t; n++; }
+  if (n) { N.t = t; gdSichern(); }
+  return n;
+}
 function gdAuszug(text, max = 2400) {
   const N = S.gd.netz, ids = Object.keys(N.knoten); if (!ids.length) return "";
-  const t = "-" + gdSlug(text) + "-", grad = gdGrad(), punkte = new Map();
-  for (const id of ids) {
-    const namen = [id, ...(N.knoten[id].a || []).map(gdSlug)].filter((x) => x.length >= 3);
-    if (namen.some((x) => t.includes("-" + x + "-") || (x.length >= 5 && t.includes(x)))) punkte.set(id, 10);
-  }
+  const grad = gdGrad(), punkte = new Map();
+  for (const id of gdGenannt(text)) punkte.set(id, 10);
   if (N.knoten.fabian) punkte.set("fabian", Math.max(punkte.get("fabian") || 0, 3));
-  for (const e of N.kanten) {
-    if ((punkte.get(e.von) || 0) >= 10 && !punkte.has(e.zu)) punkte.set(e.zu, 4);
-    if ((punkte.get(e.zu) || 0) >= 10 && !punkte.has(e.von)) punkte.set(e.von, 4);
+  for (const e of N.kanten) { // Nachbarn: je stärker die Verbindung, desto eher im Auszug
+    const p = 4 + Math.min(4, Math.log2(e.z || 1));
+    if ((punkte.get(e.von) || 0) >= 10 && (punkte.get(e.zu) || 0) < p) punkte.set(e.zu, p);
+    if ((punkte.get(e.zu) || 0) >= 10 && (punkte.get(e.von) || 0) < p) punkte.set(e.von, p);
+  }
+  for (const e of N.kanten) if ((e.z || 1) >= 2) { // gut eingeübte Wege einen Schritt weiter
+    const a = punkte.get(e.von) || 0, b = punkte.get(e.zu) || 0;
+    if (a >= 4 && a < 10 && !punkte.has(e.zu)) punkte.set(e.zu, 3);
+    if (b >= 4 && b < 10 && !punkte.has(e.von)) punkte.set(e.von, 3);
   }
   [...ids].sort((a, b) => (grad[b] || 0) - (grad[a] || 0)).slice(0, 4).forEach((id) => { if (!punkte.has(id)) punkte.set(id, 2); });
   [...ids].sort((a, b) => (N.knoten[b].t || 0) - (N.knoten[a].t || 0)).slice(0, 3).forEach((id) => { if (!punkte.has(id)) punkte.set(id, 1); });
   const wahl = [...punkte.entries()].sort((a, b) => b[1] - a[1]).map(([id]) => id).slice(0, 18), drin = new Set(wahl);
   const zeilen = wahl.map((id) => { const k = N.knoten[id]; return "- " + k.n + " (" + k.typ + ")" + ((k.f || []).length ? ": " + k.f.slice(-3).join("; ") : ""); });
-  const kanten = N.kanten.filter((e) => drin.has(e.von) && drin.has(e.zu)).slice(-30)
-    .map((e) => "- " + N.knoten[e.von].n + " —" + e.rel + "→ " + N.knoten[e.zu].n + (e.k !== "EXTRACTED" ? " [" + e.k + "]" : ""));
+  const kanten = N.kanten.filter((e) => drin.has(e.von) && drin.has(e.zu)).sort((a, b) => (b.z || 1) - (a.z || 1) || (b.t || 0) - (a.t || 0)).slice(0, 30)
+    .map((e) => "- " + N.knoten[e.von].n + " —" + e.rel + "→ " + N.knoten[e.zu].n + ((e.z || 1) >= 2 ? " (Stärke " + e.z + ")" : "") + (e.k !== "EXTRACTED" ? " [" + e.k + "]" : ""));
   const aus = zeilen.join("\n") + (kanten.length ? "\nBeziehungen:\n" + kanten.join("\n") : "");
   return aus.length > max ? aus.slice(0, max) : aus;
 }
@@ -175,7 +195,7 @@ function gdNetz3(ids, kanten, farbe, grad, sel, beschriftet, B, H) {
     const tiefe = (z) => Math.min(1, Math.max(0, (z + 1) / 2));
     for (const e of kanten) {
       const a = proj.get(e.von), b = proj.get(e.zu), aufPfad = pfadKante.has(e.von + ">" + e.zu), an = aufPfad || (sel && (e.von === sel || e.zu === sel));
-      ctx.globalAlpha = an ? 1 : 0.25 + 0.45 * tiefe((a.z + b.z) / 2); ctx.strokeStyle = an ? F.blau : F.linie; ctx.lineWidth = aufPfad ? 3.2 : an ? 2.2 : 1.2;
+      ctx.globalAlpha = an ? 1 : 0.25 + 0.45 * tiefe((a.z + b.z) / 2); ctx.strokeStyle = an ? F.blau : F.linie; ctx.lineWidth = (aufPfad ? 3.2 : an ? 2.2 : 1.2) + Math.min(2, Math.log2(e.z || 1) * 0.5); // starke Verbindungen dicker
       ctx.setLineDash(e.k !== "EXTRACTED" ? [4, 4] : []); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
     }
     ctx.setLineDash([]);

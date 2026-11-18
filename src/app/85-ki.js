@@ -153,14 +153,14 @@ async function kiSenden(text) {
           merke("Antwort", a); Object.assign(aus, { t: a.text, gekuerzt: !!a.gekuerzt, ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) });
           if (p.plan.aufgabe !== "allgemein" && modus !== "schnell") { // „Gründlich“ heißt immer mit Prüfer (die Zentrale setzt pruefen zu oft auf false)
             zeige("Ein zweites Modell prüft");
-            const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: a.text, von: a.von.id, plan: p.plan, ...(bereich === "website" ? { bereich, verlauf: mit.verlauf } : {}) };
+            const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: a.text, von: a.von.id, plan: p.plan, verlauf: mit.verlauf, ...(bereich === "website" ? { bereich } : {}) }; // Verlauf auch beim Lernen (ab 5.23)
             let pr = await kiMitAusweichen(pd).catch(() => null);
             if (pr && pr.urteil === "unklar") pr = await kiRuf({ ...pd, ohne: [pr.von.id] }).catch(() => pr);
             if (pr && pr.urteil !== "unklar") {
               merke("Prüfung", pr); Object.assign(aus, { urteil: pr.urteil, hinweise: pr.hinweise || [] });
               if (pr.urteil === "fehler") {
                 zeige("Antwort wird verbessert");
-                const k = await kiRuf({ was: "korrektur", ...mit, antwort: a.text, hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
+                const k = await kiMitAusweichen({ was: "korrektur", ...mit, antwort: a.text, hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
                 if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text, verbessert: true, gekuerzt: !!k.gekuerzt }); }
               }
             }
@@ -169,6 +169,7 @@ async function kiSenden(text) {
       }
     }
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
+    if (kiVoll() && S.gd.aktiv && aus.t) gdAktivieren(frage + "\n" + aus.t); // genutzte Verbindungen werden stärker
     if (kiVoll() && bereich !== "website" && S.gd.aktiv) kiMerken(frage, aus.t);
   } catch (e) {
     liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
@@ -316,7 +317,7 @@ function kiAntwort(n) {
   const offeneHinweise = !n.verbessert && (n.urteil === "kleinigkeit" || n.urteil === "fehler") ? n.hinweise || [] : [];
   return h("article", { class: "ki-antwort blatt" },
     kiMd(n.t, n),
-    offeneHinweise.length ? h("div", { class: "ki-hinweis" }, h("strong", null, "Der Prüfer merkt an: "), offeneHinweise.join(" ")) : null,
+    offeneHinweise.length ? h("details", { class: "ki-hinweis" }, h("summary", null, "Hinweis des Prüfers"), h("p", null, offeneHinweise.join(" "))) : null,
     n.werk && /###\s*Ziel/.test(n.t) ? h("div", { class: "aktionen-zeile" }, h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-kopieren", onclick: (ev) => kiKopieren(ev.currentTarget, n.t) }, "Auftrag kopieren"),
       n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen")
         : S.ki.status && S.ki.status.github ? h("button", { class: "knopf klein", type: "button", "data-k": "ki-github", onclick: (ev) => kiAnGitHub(ev.currentTarget, n) }, "An GitHub senden") : null) : null,
