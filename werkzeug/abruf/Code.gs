@@ -32,6 +32,7 @@ function abrufen() {
   var sperre = LockService.getUserLock();
   if (!sperre.tryLock(5000)) return;
   try { Logger.log(lauf_()); } finally { sperre.releaseLock(); }
+  try { abgabenKalender_(); } catch (e) { Logger.log('Abgaben im Kalender: ' + e.message); }
 }
 
 function lauf_() {
@@ -138,8 +139,9 @@ function doPost(e) {
     if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
+    else if (d.was === 'alle') aus = { ok: true, dateien: wissenListe_() };
     else if (d.was === 'datei') {
-      var f = folienListe_().filter(function (x) { return x.id === d.id; })[0];
+      var f = d.wissen ? wissenDatei_(String(d.id || '')) : folienListe_().filter(function (x) { return x.id === d.id; })[0];
       if (!f) aus = { ok: false, fehler: 'unbekannt' };
       else if (f.groesse > 30 * 1024 * 1024) aus = { ok: false, fehler: 'zu-gross' };
       else aus = { ok: true, name: f.name, daten: Utilities.base64Encode(DriveApp.getFileById(f.id).getBlob().getBytes()) };
@@ -216,6 +218,7 @@ function termine_(tage) {
   CalendarApp.getAllCalendars().forEach(function (k) {
     if (k.isHidden() || !k.isSelected()) return;
     k.getEvents(von, bis).forEach(function (ev) {
+      if (ev.getTag && ev.getTag('abgabe')) return; // stehen in „Mein Tag“ schon bei den Abgaben
       var ganz = ev.isAllDayEvent();
       aus.push({ t: String(ev.getTitle() || '(ohne Titel)').slice(0, 140), von: ev.getStartTime().toISOString(), bis: ev.getEndTime().toISOString(), ganz: ganz,
         tag: Utilities.formatDate(ganz ? ev.getAllDayStartDate() : ev.getStartTime(), tz, 'yyyy-MM-dd'), ort: String(ev.getLocation() || '').slice(0, 80), kal: k.getName(), farbe: k.getColor() });
@@ -318,7 +321,7 @@ function gleicheAbgabe_(m, f) {
 }
 function entitaeten_(t) { return String(t || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim(); }
 function abgabenMoodle_() {
-  var token = PropertiesService.getScriptProperties().getProperty('MOODLE_TOKEN');
+  var token = PropertiesService.getUserProperties().getProperty('MOODLE_TOKEN');
   if (!token) return [];
   var cache = CacheService.getScriptCache(), alt = cache.get('abgaben-moodle');
   if (alt) return JSON.parse(alt);
@@ -340,6 +343,14 @@ function abgabenMoodle_() {
       });
     });
   }
+  try { // Zeitleiste von Moodle: Fristen anderer Aktivitäten (z. B. freiwillige Abgaben, Tests); Aufgaben stehen schon oben
+    (moodle_(token, 'core_calendar_get_action_events_by_timesort', { timesortfrom: Math.floor(jetzt - 30 * 86400), limitnum: 50 }).events || []).forEach(function (e) {
+      if (e.modulename === 'assign' || !e.timesort) return;
+      var k = e.course || {};
+      liste.push({ id: 't' + e.id, titel: entitaeten_(e.activityname || e.name).replace(/ ist fällig\.?$/, '').slice(0, 120) || 'Frist', fach: fach_((k.fullname || '') + ' ' + (k.shortname || ''), k.shortname || k.fullname || 'Moodle'),
+        faellig: new Date(e.timesort * 1000).toISOString(), url: String(e.url || (e.action && e.action.url) || '').indexOf(MOODLE) === 0 ? String(e.url || e.action.url) : '', quelle: 'Moodle' });
+    });
+  } catch (e) { /* ohne Zeitleiste weiter */ }
   cache.put('abgaben-moodle', JSON.stringify(liste), 900);
   return liste;
 }
@@ -376,7 +387,7 @@ function abhaken_(d) {
     while (k.length && JSON.stringify(e).length > 8500) delete e[k.shift()];
     p.setProperty('ABGABEN_ERLEDIGT', JSON.stringify(e));
   });
-  return { ok: true, abgaben: abgaben_() };
+  return mitKalender_({ ok: true, abgaben: abgaben_() });
 }
 function fristNeu_(d) {
   var titel = entitaeten_(d.titel).slice(0, 120), fach = entitaeten_(d.fach).slice(0, 60), datum = String(d.datum || '');
@@ -387,7 +398,7 @@ function fristNeu_(d) {
     eigene.push({ id: 'e' + Date.now().toString(36), fach: fach || 'Sonstiges', titel: titel, faellig: datum, quelle: 'eigene' });
     speichereFristen_(p, eigene);
   });
-  return { ok: true, abgaben: abgaben_() };
+  return mitKalender_({ ok: true, abgaben: abgaben_() });
 }
 function fristWeg_(d) {
   var id = abgabeId_(d.id);
@@ -397,7 +408,47 @@ function fristWeg_(d) {
     speichereFristen_(p, eigeneFristen_(p).filter(function (f) { return f.id !== id; }));
     delete e[id]; p.setProperty('ABGABEN_ERLEDIGT', JSON.stringify(e));
   });
-  return { ok: true, abgaben: abgaben_() };
+  return mitKalender_({ ok: true, abgaben: abgaben_() });
+}
+// Abgaben im iPhone-Kalender (ab 5.22): offene Abgaben als ganztägige Termine im Google-Hauptkalender, Erinnerung am Vortag um 9 Uhr.
+// Auf dem iPhone erscheinen sie, wenn das Google-Konto in der Kalender-App eingerichtet ist. Erkennung über das Merkmal „abgabe“ (Kennung).
+// Erledigtes und Entferntes verschwindet wieder. Läuft nach jeder Änderung und mit dem Abruf alle 3 Stunden.
+var FACH_LANG = { 'BW-A Sb1': 'Bildungswissenschaften Sb1', 'BW-A Sb2': 'Bildungswissenschaften Sb2', 'BW-A': 'Bildungswissenschaften', 'FD1 Literaturdidaktik': 'Literaturdidaktik', 'FW1 Sprachwissenschaft': 'Sprachwissenschaft', 'G1 Arithmetik': 'Arithmetik' };
+function abgabenKalender_() {
+  var kal = CalendarApp.getDefaultCalendar(), jetzt = Date.now(), da = {}, offen = {}, tz = Session.getScriptTimeZone();
+  kal.getEvents(new Date(jetzt - 40 * 864e5), new Date(jetzt + 220 * 864e5)).forEach(function (ev) { var id = ev.getTag('abgabe'); if (id) { if (da[id]) ev.deleteEvent(); else da[id] = ev; } });
+  abgaben_().liste.forEach(function (x) {
+    if (x.erledigt || Date.parse(x.faellig) < jetzt - 864e5) return;
+    var tag = /^\d{4}-\d\d-\d\d$/.test(x.faellig) ? x.faellig : Utilities.formatDate(new Date(x.faellig), tz, 'yyyy-MM-dd'), t = tag.split('-').map(Number);
+    var datum = new Date(t[0], t[1] - 1, t[2]), titel = 'Abgabe: ' + x.titel + ' (' + (FACH_LANG[x.fach] || x.fach || 'Studium') + ')', ev = da[x.id];
+    offen[x.id] = true;
+    if (ev && ev.getTitle() === titel && ev.isAllDayEvent() && ev.getAllDayStartDate().getTime() === datum.getTime()) return;
+    if (ev) ev.deleteEvent();
+    ev = kal.createAllDayEvent(titel, datum, { description: 'Aus „Mein Tag“ im Klausurtrainer (' + (x.quelle || 'eigene Frist') + '). Abhaken in der App nimmt den Termin wieder heraus.' + (x.url ? '\n' + x.url : '') });
+    ev.setTag('abgabe', x.id); ev.removeAllReminders(); ev.addPopupReminder(900);
+  });
+  Object.keys(da).forEach(function (id) { if (!offen[id]) da[id].deleteEvent(); });
+}
+function mitKalender_(aus) { try { abgabenKalender_(); } catch (e) { aus.kalender = String((e && e.message) || e).slice(0, 120); } return aus; }
+// Im Editor ausführbar: Abgaben jetzt in den Kalender bringen
+function abgabenInKalender() { abgabenKalender_(); Logger.log('Abgaben im Kalender aktualisiert.'); }
+// Im Editor ausführbar: warum kommen (keine) Abgaben aus Moodle? Zeigt Kurse und Aufgaben mit Fälligkeit, keine Zugangsdaten.
+function abgabenProbe() {
+  CacheService.getScriptCache().remove('abgaben-moodle');
+  var token = PropertiesService.getUserProperties().getProperty('MOODLE_TOKEN');
+  if (!token) { Logger.log('Kein Moodle-Zugang eingetragen.'); return; }
+  var info = moodle_(token, 'core_webservice_get_site_info'), jetzt = Date.now() / 1000;
+  var kurse = moodle_(token, 'core_enrol_get_users_courses', { userid: info.userid });
+  Logger.log('Kurse: ' + kurse.map(function (k) { return k.shortname + (k.visible === 0 ? ' (versteckt)' : '') + (k.enddate && k.enddate < jetzt - 60 * 86400 ? ' (beendet)' : '') + (auslassen_(k.fullname + ' ' + k.shortname) ? ' (ausgelassen)' : ''); }).join(' | '));
+  var a = moodle_(token, 'mod_assign_get_assignments', { courseids: kurse.map(function (k) { return k.id; }) });
+  (a.courses || []).forEach(function (k) {
+    Logger.log(k.shortname + ': ' + (k.assignments || []).map(function (x) { return x.name + ' · fällig ' + (x.duedate ? new Date(x.duedate * 1000).toISOString().slice(0, 10) : '–') + (x.cutoffdate ? ' · Schluss ' + new Date(x.cutoffdate * 1000).toISOString().slice(0, 10) : ''); }).join(' | '));
+  });
+  try {
+    var t = moodle_(token, 'core_calendar_get_action_events_by_timesort', { timesortfrom: Math.floor(jetzt - 30 * 86400), limitnum: 50 });
+    Logger.log('Zeitleiste: ' + (t.events || []).map(function (e) { return e.name + ' (' + (e.course && e.course.shortname) + ', ' + new Date(e.timesort * 1000).toISOString().slice(0, 10) + ')'; }).join(' | '));
+  } catch (e) { Logger.log('Zeitleiste: ' + e.message); }
+  Logger.log('In Mein Tag: ' + abgabenMoodle_().length + ' Moodle-Abgaben');
 }
 // Einmal im Editor ausführen: Google fragt dann nach den neuen Rechten (Kalender, Gmail lesen). Ändert nichts.
 function meinTagFreigeben() {
@@ -420,6 +471,41 @@ function rsaOk_(daten, sig, jwk) {
   if (k < t.length / 2 + 11) return false;
   return m === '0001' + new Array(k - t.length / 2 - 3 + 1).join('ff') + '00' + t;
 }
+/* ---------- Drive-Wissen für die KI (ab 5.22) ----------
+   GitHub (Lernpfad-Workflow, OIDC-Ausweis) holt alle Dateien aus Drive › Studium als Text für die KI, auch Literatur.
+   Nur lesend. Ausgenommen: Claude/Quiz-App (Quellen der App), andere Dateitypen als PDF, Word, PowerPoint, Text. */
+var WISSEN_TYPEN = /\.(pdf|docx|pptx|txt|md)$/i, WISSEN_OHNE = [/^Claude\/Quiz-App(\/|$)/];
+function wissenListe_() {
+  var aus = [];
+  var gehe = function (ordner, pfad, tiefe) {
+    if (WISSEN_OHNE.some(function (r) { return r.test(pfad); })) return;
+    var it = ordner.getFiles();
+    while (it.hasNext()) {
+      var f = it.next(), n = f.getName();
+      if (WISSEN_TYPEN.test(n) && f.getSize() <= 30 * 1024 * 1024) aus.push({ id: f.getId(), name: n, pfad: pfad, groesse: f.getSize(), geaendert: f.getLastUpdated().getTime() });
+    }
+    if (tiefe < 8) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); gehe(o, (pfad ? pfad + '/' : '') + o.getName(), tiefe + 1); } }
+  };
+  gehe(DriveApp.getFolderById(STUDIUM), '', 0);
+  return aus;
+}
+// Eine Datei für das Drive-Wissen: nur wenn sie in Drive › Studium liegt (Weg über die Elternordner) und nicht ausgenommen ist
+function wissenDatei_(id) {
+  if (!/^[\w-]{10,80}$/.test(id)) return null;
+  var f; try { f = DriveApp.getFileById(id); } catch (e) { return null; }
+  if (!WISSEN_TYPEN.test(f.getName())) return null;
+  var teile = [], o = f.getParents();
+  for (var t = 0; t < 12 && o.hasNext(); t++) {
+    var p = o.next();
+    if (p.getId() === STUDIUM) {
+      var pfad = teile.reverse().join('/');
+      return WISSEN_OHNE.some(function (r) { return r.test(pfad); }) ? null : { id: f.getId(), name: f.getName(), groesse: f.getSize(), pfad: pfad };
+    }
+    teile.push(p.getName()); o = p.getParents();
+  }
+  return null;
+}
+
 // PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien, <Fach>/Übungen und Eingang/<Fach> (mit Unterordnern), nur für die Fächer in LERNPFAD_FAECHER.
 function folienListe_() {
   var wurzel = DriveApp.getFolderById(STUDIUM), eingang = DriveApp.getFolderById(EINGANG), aus = [];

@@ -14,6 +14,9 @@ DATEIEN = {"sb1": ("bwa-sb1", "f"), "sb2": ("bwa-sb2", "f"), "fd1": ("fd1-lit", 
 # Fächer ohne Lernpfad in der App: Die KI kennt sie trotzdem (Name, Rufnamen, Titel aus material/<kz>-titel.json).
 NUR_KI = {"g1-ari": {"kz": "g1", "name": "Arithmetik", "pruefung": "g1", "alias": ["Arithmetik", "G1", "Mathe", "Mathematik", "Grundschulmathematik"]}}
 MIN_ZEICHEN = 40  # Folien mit weniger Text (Titelbilder, reine Fotos) bringen der Suche nichts
+# Drive-Wissen (ab 5.22, wissen/*.txt von werkzeug/wissen/drive.mjs): Ordnerpfad → Modul. Stücke der Art „l“ bekommt nur Fabian.
+WISSEN_ORDNER = [("BW-A Sb1", "bwa-sb1"), ("BW-A Sb2", "bwa-sb2"), ("FD1", "fd1-lit"), ("FW1", "fw1-spr"), ("G1", "g1-ari")]
+WISSEN_ART = {"S": "Seite", "F": "Folie", "A": "Abschnitt"}
 
 
 def sauber(text):
@@ -43,6 +46,27 @@ def recap_abschnitte(recap):
         else:
             zeilen.append(re.sub(r"[*`]", "", t))
     if zeilen: yield titel, sauber("\n".join(zeilen))
+
+
+def wissen_stuecke(ordner, module):
+    """Stücke aus wissen/*.txt (Kopf: # Name, Pfad:, Id:; dann ## S1 / ## F1 / ## A1). Modul nach dem Ordnerpfad, sonst „drive“."""
+    aus = []
+    for pfad in sorted(glob.glob(os.path.join(ordner, "*.txt"))):
+        text = open(pfad, encoding="utf-8").read()
+        kopf = re.match(r"# (.*)\nPfad: (.*)\nId: ([\w-]+)\n", text)
+        if not kopf:
+            continue
+        name, ort, fid = kopf.groups()
+        mid = next((m for teil, m in WISSEN_ORDNER if ("/" + ort + "/").find("/" + teil) >= 0), "drive")
+        if mid not in module:
+            mid = "drive"
+        teile = re.split(r"^## ([SFA])(\d+)[ \t]*$", text[kopf.end():], flags=re.M)
+        for i in range(1, len(teile) - 2, 3):
+            art, nr, inhalt = teile[i], int(teile[i + 1]), sauber(teile[i + 2])
+            for k, stueck in enumerate(stuecke_teilen(inhalt, 1400), 1):
+                if len(stueck) >= MIN_ZEICHEN:
+                    aus.append({"i": f"w-{fid[:16]}-{art}{nr}" + (f"-{k}" if k > 1 else ""), "m": mid, "v": 0, "f": nr, "k": art, "a": "l", "u": f"{name} ({ort})", "t": stueck})
+    return aus
 
 
 def main():
@@ -82,14 +106,18 @@ def main():
         for f, text in folien(pfad):
             if len(text) >= MIN_ZEICHEN:
                 stuecke.append({"i": f"{mid}-{vor}{nr}-f{f}", "m": mid, "v": nr, "f": f, "a": art, "t": text, **({"u": unter} if unter else {})})
+    wissen = wissen_stuecke(os.path.join(WURZEL, "wissen"), module)
+    if any(w["m"] == "drive" for w in wissen):
+        module["drive"] = {"name": "Drive › Studium", "pruefung": "", "alias": ["Drive", "Literatur", "Studium-Ordner"], "vorlesungen": {}, "nurKi": True}
+    stuecke += wissen
     daten = {"stand": index["stand"], "module": module, "stuecke": stuecke}
     os.makedirs(os.path.dirname(ZIEL), exist_ok=True)
     with open(ZIEL, "w", encoding="utf-8") as fh:
         fh.write("// Erzeugt von src/ki_material.py. Nicht von Hand ändern. Enthält Folientexte: nur für die Funktion, nie öffentlich.\nexport default ")
         json.dump(daten, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\n")
-    arten = {a: sum(1 for s in stuecke if s["a"] == a) for a in "fztpu"}
-    print(f"KI-Wissensspeicher: {len(stuecke)} Stücke (Folien {arten['f']}, Zusammenfassungen {arten['z']}, Tutorium {arten['t']}, Übungen {arten['u']}, Prüfungen {arten['p']}) · {os.path.getsize(ZIEL) // 1024} KB")
+    arten = {a: sum(1 for s in stuecke if s["a"] == a) for a in "fztpul"}
+    print(f"KI-Wissensspeicher: {len(stuecke)} Stücke (Folien {arten['f']}, Zusammenfassungen {arten['z']}, Tutorium {arten['t']}, Übungen {arten['u']}, Drive {arten['l']}, Prüfungen {arten['p']}) · {os.path.getsize(ZIEL) // 1024} KB")
 
 
 PROJEKT_ZIEL = os.path.join(WURZEL, "netlify", "functions", "ki", "projekt.mjs")

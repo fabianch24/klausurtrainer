@@ -6,7 +6,7 @@ import materialLive from "../netlify/functions/ki/material.mjs";
 const STAND = { "bwa-sb1": 4, "bwa-sb2": 4, "fd1-lit": 4, "fw1-spr": 5 };
 // Fächer, die später dazukommen (Arithmetik nur fürs KI-Material ab 5.20), bleiben draußen: Sie würden die Suche verschieben.
 const material = { ...materialLive, module: Object.fromEntries(Object.entries(materialLive.module).filter(([m]) => m in STAND)),
-  stuecke: materialLive.stuecke.filter((s) => s.m in STAND && (s.a === "p" || (s.a === "t" ? s.v <= 3 : s.v <= STAND[s.m]))) };
+  stuecke: materialLive.stuecke.filter((s) => s.m in STAND && s.a !== "l" && (s.a === "p" || (s.a === "t" ? s.v <= 3 : s.v <= STAND[s.m]))) }; // ohne Drive-Wissen (ab 5.22)
 import projekt from "../netlify/functions/ki/projekt.mjs";
 import plugins from "../netlify/functions/ki/plugins/index.mjs";
 import { rechne } from "../netlify/functions/ki/plugins/rechner.mjs";
@@ -160,6 +160,18 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(stellenName(r.find((s) => s.u === "Lösungsskizze"), mat) === "Arithmetik · Übung 4 · Lösungsskizze · Seite 2", "Mathe: Quelle nennt Übung, Teil und Seite");
   const v = suche(baueIndex(mat), { frage: "Was bedeutet Bündeln im Zehnersystem?", fach: erkenneBezug("Mathe: Was bedeutet Bündeln?", mat).fach });
   ok(v.length && v[0].a === "f" && v[0].v === 5, "Mathe: Inhaltsfrage führt zur Vorlesung, nicht zur Übung");
+}
+
+// Drive-Wissen (ab 5.22): Fabians Dateien aus Drive (Art „l“) nur mit mitDrive, Quelle mit Datei und Seite
+{
+  const mat = { ...material, stuecke: [...material.stuecke,
+    { i: "w-abc-S3", m: "fd1-lit", v: 0, f: 3, k: "S", a: "l", u: "Standke 2022 – Literarisches Lernen.pdf (Eingang/FD1 Literaturdidaktik)", t: "Spinner beschreibt elf Aspekte literarischen Lernens, etwa Perspektiven literarischer Figuren nachvollziehen und mit Fiktionalität bewusst umgehen. Kaspar-Hauser-Rezeption im Grundschulunterricht." },
+    { i: "w-def-F2", m: "drive", v: 0, f: 2, k: "F", a: "l", u: "Kunst im Alltag.pptx (Ästhetische Bildung)", t: "Ästhetische Erfahrung im Kunstunterricht: Wahrnehmung, Gestaltung und Reflexion, Beispiel Kaspar-Hauser-Collage." }] };
+  const idx = baueIndex(mat), frage = "Was sagt Spinner zu den Aspekten literarischen Lernens bei Kaspar Hauser?";
+  ok(!suche(idx, { frage }).some((s) => s.a === "l"), "Drive-Wissen: ohne vollen Zugang nie in der Suche");
+  const r = suche(idx, { frage, mitDrive: true });
+  ok(r.length && r[0].a === "l" && r[0].i === "w-abc-S3", "Drive-Wissen: mit vollem Zugang gefunden (" + r.map((s) => s.i).slice(0, 3) + ")");
+  ok(stellenName(r[0], mat) === "Datei Standke 2022 – Literarisches Lernen.pdf (Eingang/FD1 Literaturdidaktik) · Seite 3" && stellenName(mat.stuecke.at(-1), mat).endsWith("· Folie 2"), "Drive-Wissen: Quelle nennt Datei, Ordner und Seite oder Folie");
 }
 
 /* ---------- 3. Anbieter: Aufbau der Anfragen, Ausweichen ---------- */

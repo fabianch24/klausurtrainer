@@ -94,7 +94,9 @@ ok(su.ok && su.treffer[0].pfad === "Studium › FD1 Literaturdidaktik" && !/'[^'
 // Abgaben (ab 5.21): Moodle-Aufgaben mit Fälligkeit und Abgabestatus, eigene Fristen, Abhaken auf allen Geräten
 const props = new Map(), moodleAufrufe = [];
 let moodleKaputt = false;
-ctx.PropertiesService = { getScriptProperties: () => ({ getProperty: (k) => (props.has(k) ? props.get(k) : null), setProperty: (k, v) => { if (String(v).length > 9216) throw new Error("Eigenschaft zu groß"); props.set(k, String(v)); } }) };
+const speicher = () => ({ getProperty: (k) => (props.has(k) ? props.get(k) : null), setProperty: (k, v) => { if (String(v).length > 9216) throw new Error("Eigenschaft zu groß"); props.set(k, String(v)); } });
+const nutzerProps = new Map([["MOODLE_TOKEN", "moodle-test"]]); // Zugang wie beim Abruf in den Nutzer-Eigenschaften
+ctx.PropertiesService = { getScriptProperties: speicher, getUserProperties: () => ({ getProperty: (k) => (nutzerProps.has(k) ? nutzerProps.get(k) : null), setProperty: (k, v) => nutzerProps.set(k, v) }) };
 ctx.LockService = { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) };
 const tagIn = (n) => new Date(Date.now() + n * 864e5), keyIn = (n) => tagIn(n).toISOString().slice(0, 10), sek = (d) => Math.floor(d.getTime() / 1000);
 const fetchAlt = ctx.UrlFetchApp.fetch;
@@ -110,10 +112,11 @@ ctx.UrlFetchApp = { fetch: (url, opt) => {
         { id: 102, cmid: 502, name: "Aufgabe 2", duedate: sek(tagIn(-6)) }, { id: 103, cmid: 503, name: "Ohne Frist", duedate: 0 }, { id: 104, cmid: 504, name: "Uralt", duedate: sek(tagIn(-90)) }] },
       { ...sb2, assignments: [{ id: 201, cmid: 601, name: "Aufgabe 3 abgeben", duedate: sek(tagIn(8)) }] }] }
     : fn === "mod_assign_get_submission_status" ? { lastattempt: { submission: { status: pl.assignid === "102" ? "submitted" : "new" } } }
+    : fn === "core_calendar_get_action_events_by_timesort" ? { events: [{ id: 77, name: "Aufgabe 3 abgeben ist fällig.", modulename: "assign", timesort: sek(tagIn(8)), course: sb2 },
+        { id: 78, name: "Freiwillige Abgabe: Lesebiografie ist fällig.", activityname: "Freiwillige Abgabe: Lesebiografie", modulename: "feedback", timesort: sek(tagIn(29)), url: "https://moodle.studiumdigitale.uni-frankfurt.de/moodle/mod/feedback/view.php?id=9", course: { fullname: "Einführung in die Lese- und Literaturdidaktik L1kurz", shortname: "Einführung L1kurz" } }] }
     : { exception: "x", errorcode: "unbekannt" };
   return { getContentText: () => JSON.stringify(j) };
 } };
-props.set("MOODLE_TOKEN", "moodle-test");
 post({ was: "tag", token: token(FB) });
 ok(JSON.parse(props.get("ABGABEN_EIGENE")).length === vm.runInContext("FRISTEN_START.length", ctx), "Abgaben: eigene Fristen beim ersten Mal aus der Liste der Vorlesungspläne");
 props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-sb1-a3", fach: "BW-A Sb1", titel: "Aufgabe 3", faellig: keyIn(14) }, { id: "f-fd1-a3", fach: "FD1 Literaturdidaktik", titel: "Abgabeaufgabe 3: Literarisches Lernziel", faellig: keyIn(22) },
@@ -121,7 +124,9 @@ props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-sb1-a3", fach: "BW-A Sb1", 
 ctx.__cache.delete("abgaben-moodle"); moodleAufrufe.length = 0;
 let ab = post({ was: "tag", token: token(FB) }).abgaben;
 const idsVon = (a) => a.liste.map((x) => x.id).join();
-ok(idsVon(ab) === "m102,m201,m101,f-fd1-a3", "Abgaben: Moodle und eigene Fristen nach Datum, ohne Frist, zu alt und doppelt bleiben weg (" + idsVon(ab) + ")");
+ok(idsVon(ab) === "m102,m201,m101,f-fd1-a3,t78", "Abgaben: Moodle und eigene Fristen nach Datum, ohne Frist, zu alt und doppelt bleiben weg (" + idsVon(ab) + ")");
+const t78 = ab.liste.find((x) => x.id === "t78");
+ok(t78.titel === "Freiwillige Abgabe: Lesebiografie" && t78.fach === "FD1 Literaturdidaktik" && /feedback\/view\.php/.test(t78.url), "Abgaben: Fristen aus der Moodle-Zeitleiste (ohne doppelte Aufgaben)");
 const m101 = ab.liste.find((x) => x.id === "m101");
 ok(m101.titel === "Aufgabe 3: Diagnostik & Beratung" && m101.fach === "BW-A Sb1" && /view\.php\?id=501$/.test(m101.url) && m101.ab && !m101.erledigt, "Abgaben: Moodle-Aufgabe mit Fach, Link, Freischaltung");
 ok(ab.liste[0].abgegeben && ab.liste[0].erledigt && !ab.liste.find((x) => x.id === "f-fd1-a3").erledigt, "Abgaben: in Moodle abgegeben zählt als erledigt");
@@ -145,6 +150,49 @@ ok(props.get("ABGABEN_EIGENE").length <= 8500 && gespeichert.some((f) => f.titel
 moodleKaputt = true; ctx.__cache.delete("abgaben-moodle");
 ab = post({ was: "tag", token: token(FB) }).abgaben;
 ok(/^Moodle/.test(ab.hinweis) && ab.liste.some((x) => x.id === "f-fd1-a3"), "Moodle nicht erreichbar: eigene Fristen bleiben, mit Hinweis");
+
+// Abgaben im Kalender (ab 5.22): ganztägig am Fälligkeitstag, Erinnerung am Vortag 9 Uhr, Erledigtes verschwindet, keine Doppelten
+const kalEv = [];
+const kal = { getName: () => "Fabian", getEvents: () => kalEv.filter((e) => !e.weg),
+  createAllDayEvent: (t, d, opt) => { const e = { t, d, opt, tags: {}, r: [], weg: false, getTitle() { return this.t; }, isAllDayEvent: () => true, getAllDayStartDate() { return this.d; },
+    setTag(k, v) { this.tags[k] = v; }, getTag(k) { return this.tags[k] || null; }, deleteEvent() { this.weg = true; }, removeAllReminders() { this.r = []; }, addPopupReminder(m) { this.r.push(m); } }; kalEv.push(e); return e; } };
+ctx.CalendarApp = { ...ctx.CalendarApp, getDefaultCalendar: () => kal };
+props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-fd1-a3", fach: "FD1 Literaturdidaktik", titel: "Abgabeaufgabe 3", faellig: keyIn(10) }, { id: "f-alt", fach: "BW-A", titel: "Vorbei", faellig: keyIn(-5) }]));
+props.set("ABGABEN_ERLEDIGT", "{}");
+vm.runInContext("abgabenKalender_()", ctx);
+const offenEv = () => kalEv.filter((e) => !e.weg), ev = offenEv()[0];
+ok(offenEv().length === 1 && ev.t === "Abgabe: Abgabeaufgabe 3 (Literaturdidaktik)" && ev.tags.abgabe === "f-fd1-a3" && ev.r.join() === "900" && ev.d.getHours() === 0 && ev.d.getDate() === new Date(keyIn(10) + "T12:00:00").getDate(), "Kalender: offene Abgabe ganztägig mit Erinnerung am Vortag, Vergangenes nicht");
+vm.runInContext("abgabenKalender_()", ctx);
+ok(offenEv().length === 1 && offenEv()[0] === ev, "Kalender: zweiter Abgleich legt nichts doppelt an");
+const nachHaken = post({ was: "abhaken", token: token(FB), id: "f-fd1-a3", erledigt: true });
+ok(nachHaken.ok && !nachHaken.kalender && offenEv().length === 0, "Kalender: Abhaken nimmt den Termin heraus");
+const tz = ctx.CalendarApp;
+ctx.CalendarApp = { ...tz, getAllCalendars: () => [{ isHidden: () => false, isSelected: () => true, getName: () => "Fabian", getColor: () => "#2F55D4",
+  getEvents: () => [termin("Vorlesung", new Date(Date.now() + 36e5)), { ...termin("Abgabe: X", new Date(Date.now() + 72e5)), getTag: (k) => (k === "abgabe" ? "m1" : null) }] }] };
+ok(post({ was: "tag", token: token(FB) }).termine.map((t) => t.t).join() === "Vorlesung", "Termine: Abgabe-Termine stehen nur bei den Abgaben");
+ctx.CalendarApp = tz;
+
+// Drive-Wissen (ab 5.22): alle Dateien aus Drive › Studium für GitHub, ohne Claude/Quiz-App und fremde Dateitypen; nichts außerhalb
+const iterW = (xs) => { let i = 0; return { hasNext: () => i < xs.length, next: () => xs[i++] }; };
+const wOrdner = (id, name) => { const o = { id, name, dateien: [], unter: [], eltern: null, getId: () => id, getName: () => name, getParents: () => iterW(o.eltern ? [o.eltern] : []),
+  getFiles: () => iterW(o.dateien), getFolders: () => iterW(o.unter), getFoldersByName: (n) => iterW(o.unter.filter((u) => u.name === n)), getFilesByType: () => iterW(o.dateien.filter((d) => /\.pdf$/i.test(d.getName()))) }; return o; };
+const wDatei = (id, name, ordner) => { const d = { getId: () => id, getName: () => name, getSize: () => 2000, getLastUpdated: () => new Date(2026, 10, 1), getDateCreated: () => new Date(2026, 10, 1),
+  getParents: () => iterW([ordner]), getBlob: () => ({ getBytes: () => Array.from(Buffer.from("inhalt " + id)) }) }; ordner.dateien.push(d); return d; };
+const haengen = (eltern, kind) => { kind.eltern = eltern; eltern.unter.push(kind); return kind; };
+const studium = wOrdner("18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV", "Studium"), ablage = wOrdner("root", "Meine Ablage");
+const eingang = haengen(studium, wOrdner("e1", "Eingang")), fd1 = haengen(eingang, wOrdner("e2", "FD1 Literaturdidaktik"));
+const claude = haengen(studium, wOrdner("c1", "Claude")), quiz = haengen(claude, wOrdner("c2", "Quiz-App")), hinweise = haengen(claude, wOrdner("c3", "Abgabe-Hinweise"));
+const dateienW = { lit: wDatei("lit-standke-2022", "Standke 2022.pdf", fd1), plan: wDatei("quiz-bauplan-0001", "Bauplan.md", quiz), hin: wDatei("hinweis-abgabe-2", "Abgabe 2 – Hinweise.docx", hinweise),
+  bild: wDatei("foto-0000000001", "Foto.jpg", fd1), privat: wDatei("privat-0000000001", "Steuer.pdf", ablage) };
+ctx.DriveApp = { getFolderById: (id) => (id === studium.id ? studium : id === "1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX" ? eingang : wOrdner(id, "?")),
+  getFileById: (id) => { const d = Object.values(dateienW).find((x) => x.getId() === id); if (!d) throw new Error("nicht gefunden"); return d; } };
+const gh = (body) => post({ ...body, token: token(GUT) });
+const alleW = gh({ was: "alle" });
+ok(alleW.ok && alleW.dateien.map((d) => d.pfad + "/" + d.name).sort().join() === "Claude/Abgabe-Hinweise/Abgabe 2 – Hinweise.docx,Eingang/FD1 Literaturdidaktik/Standke 2022.pdf", "Drive-Wissen: alle Dateien mit Pfad, ohne Quiz-App und Bilder (" + (alleW.dateien || []).map((d) => d.name) + ")");
+const lw = gh({ was: "datei", id: "lit-standke-2022", wissen: true });
+ok(lw.ok && lw.name === "Standke 2022.pdf" && Buffer.from(lw.daten, "base64").toString() === "inhalt lit-standke-2022", "Drive-Wissen: Literatur wird herausgegeben");
+ok(gh({ was: "datei", id: "quiz-bauplan-0001", wissen: true }).fehler === "unbekannt" && gh({ was: "datei", id: "privat-0000000001", wissen: true }).fehler === "unbekannt" && gh({ was: "datei", id: "foto-0000000001", wissen: true }).fehler === "unbekannt", "Drive-Wissen: Quiz-App, Dateien außerhalb von Studium und Bilder gibt es nicht");
+ok(post({ was: "alle", token: token(FB) }).fehler === "was", "Drive-Wissen: nur für GitHub, nicht über Mein Tag");
 
 console.log(fehler ? `Google-Skript: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Google-Skript: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

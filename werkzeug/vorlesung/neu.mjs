@@ -359,7 +359,7 @@ async function frage(K, { modelle, system, text: inhalt, pdf, maxTokens }) {
 }
 
 /* ---------- Ablauf ---------- */
-async function webApp(K, body) {
+export async function webApp(K, body) {
   let token = "";
   if (K.env.ACTIONS_ID_TOKEN_REQUEST_URL) {
     const r = await K.holen(K.env.ACTIONS_ID_TOKEN_REQUEST_URL + "&audience=studium-abruf", { headers: { authorization: "bearer " + K.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN } });

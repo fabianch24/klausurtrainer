@@ -1,0 +1,108 @@
+// Drive-Wissen (ab 5.22): alle Dateien aus Google Drive › Studium als Text für die KI, auch Literatur.
+// Läuft im Workflow „Neue Vorlesungen“ (nur dessen OIDC-Ausweis darf die Web-App des Google-Skripts fragen).
+// Neue oder geänderte Dateien (PDF, Word, PowerPoint, Text) werden geholt und als wissen/<name>-<id>.txt abgelegt:
+// Kopf mit Name, Pfad und Kennung, dann Seiten „## S1“, Folien „## F1“ oder Abschnitte „## A1“. src/ki_material.py macht daraus
+// Stücke der Art „l“, die nur Fabian (voller Zugang) in der KI bekommt. Folien, die schon im KI-Material sind (Lernpfad), bleiben weg.
+// Aufruf: node werkzeug/wissen/drive.mjs (braucht STUDIUM_URL und den OIDC-Ausweis von GitHub Actions)
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { FAECHER, webApp, pdfSeiten } from "../vorlesung/neu.mjs";
+
+export const MAX_DATEIEN = 60, MAX_BYTES = 150 * 1024 * 1024, MAX_ZEICHEN = 200000, MIN_ZEICHEN = 80;
+const IM_MATERIAL = new Set(["einheit", "schon-da", "material", "tutorium"]);
+
+// Dateiname in wissen/: lesbarer Teil aus dem Namen plus Anfang der Drive-Kennung (eindeutig)
+export function dateiName(d) {
+  const lesbar = String(d.name).replace(/\.[a-z0-9]+$/i, "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 50) || "datei";
+  return lesbar + "-" + String(d.id).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 16) + ".txt";
+}
+// null oder der Grund, warum eine Datei nicht ins Drive-Wissen kommt
+export function ueberspringen(d, verarbeitet = {}) {
+  const v = verarbeitet[d.id];
+  if (v && IM_MATERIAL.has(v.ergebnis)) return "schon im KI-Material";
+  if (/\.pdf$/i.test(d.name) && Object.keys(FAECHER).some((f) => new RegExp("^" + f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "/(Vorlesungen|Tutorien|Übungen)(/|$)").test(d.pfad || "")))
+    return "Folien im KI-Material";
+  return null;
+}
+// Text in Stücke von höchstens max Zeichen, an Absatz- und Zeilengrenzen
+export function abschnitte(text, max = 1500) {
+  const teile = []; let jetzt = "";
+  for (const zeile of String(text).split("\n")) {
+    const z = zeile.trim(); if (!z) continue;
+    if (jetzt && jetzt.length + z.length + 1 > max) { teile.push(jetzt); jetzt = ""; }
+    jetzt += (jetzt ? "\n" : "") + z;
+  }
+  if (jetzt) teile.push(jetzt);
+  return teile;
+}
+const zipTeil = (datei, innen) => { const r = spawnSync("unzip", ["-p", datei, innen], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }); return r.status === 0 ? r.stdout : ""; };
+const zipListe = (datei) => { const r = spawnSync("unzip", ["-Z1", datei], { encoding: "utf8", maxBuffer: 8 * 1024 * 1024 }); return r.status === 0 ? r.stdout.split("\n").filter(Boolean) : []; };
+export const xmlText = (x) => String(x).replace(/<w:tab\/>/g, "\t").replace(/<w:br\/>|<a:br\/>/g, "\n").replace(/<\/w:p>|<\/a:p>/g, "\n").replace(/<[^>]+>/g, "")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&amp;/g, "&");
+// [[Art, Nummer, Text], …]: PDF Seiten (S), PowerPoint Folien (F), Word und Text Abschnitte (A)
+export function textAus(datei, name, seitenAus = pdfSeiten) {
+  if (/\.pdf$/i.test(name)) return seitenAus(datei).map((t, i) => ["S", i + 1, t]);
+  if (/\.docx$/i.test(name)) return abschnitte(xmlText(zipTeil(datei, "word/document.xml"))).map((t, i) => ["A", i + 1, t]);
+  if (/\.pptx$/i.test(name)) return zipListe(datei).filter((n) => /^ppt\/slides\/slide\d+\.xml$/.test(n)).map((n) => +n.match(/slide(\d+)/)[1]).sort((a, b) => a - b)
+    .map((nr) => ["F", nr, xmlText(zipTeil(datei, "ppt/slides/slide" + nr + ".xml"))]);
+  return abschnitte(fs.readFileSync(datei, "utf8")).map((t, i) => ["A", i + 1, t]);
+}
+const zeile = (x) => String(x || "").replace(/[\r\n]+/g, " ").trim();
+export function txtDatei(d, teile) {
+  const aus = ["# " + zeile(d.name), "Pfad: " + (zeile(d.pfad) || "Studium"), "Id: " + zeile(d.id)];
+  let n = 0;
+  for (const [art, nr, t] of teile) {
+    const x = String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").replace(/^## /gm, "").trim();
+    if (!x) continue;
+    if (n + x.length > MAX_ZEICHEN) break;
+    n += x.length; aus.push("## " + art + nr, x);
+  }
+  return { text: aus.join("\n") + "\n", zeichen: n };
+}
+
+export async function lauf(K) {
+  const ordner = path.join(K.wurzel, "wissen"), stPfad = path.join(ordner, "stand.json");
+  const stand = fs.existsSync(stPfad) ? JSON.parse(fs.readFileSync(stPfad, "utf8")) : { dateien: {} };
+  const vp = path.join(K.wurzel, "vorlesungen", "verarbeitet.json"), verarbeitet = fs.existsSync(vp) ? JSON.parse(fs.readFileSync(vp, "utf8")).dateien || {} : {};
+  const { dateien } = await webApp(K, { was: "alle" });
+  fs.mkdirSync(ordner, { recursive: true });
+  const nachId = new Map(dateien.map((d) => [d.id, d])), bericht = [];
+  let neu = 0, geaendert = 0, entfernt = 0, bytes = 0, geholt = 0;
+  for (const [id, e] of Object.entries(stand.dateien)) { // nicht mehr in Drive oder inzwischen im KI-Material
+    const d = nachId.get(id);
+    if (!d || ueberspringen(d, verarbeitet)) { if (e.datei) fs.rmSync(path.join(ordner, e.datei), { force: true }); delete stand.dateien[id]; entfernt++; }
+  }
+  const offen = dateien.filter((d) => !ueberspringen(d, verarbeitet) && (!stand.dateien[d.id] || stand.dateien[d.id].geaendert < d.geaendert)).sort((a, b) => a.groesse - b.groesse);
+  for (const d of offen) {
+    if (geholt >= MAX_DATEIEN || bytes + d.groesse > MAX_BYTES) { bericht.push((offen.length - geholt) + " Dateien kommen beim nächsten Lauf."); break; }
+    geholt++; bytes += d.groesse;
+    try {
+      const { daten } = await webApp(K, { was: "datei", id: d.id, wissen: true });
+      const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "wissen-")), "datei" + path.extname(d.name).toLowerCase());
+      fs.writeFileSync(tmp, Buffer.from(daten, "base64"));
+      const { text, zeichen } = txtDatei(d, K.textAus(tmp, d.name)), alt = stand.dateien[d.id], name = zeichen >= MIN_ZEICHEN ? dateiName(d) : "";
+      if (alt && alt.datei) fs.rmSync(path.join(ordner, alt.datei), { force: true });
+      if (name) fs.writeFileSync(path.join(ordner, name), text);
+      stand.dateien[d.id] = { name: d.name, pfad: d.pfad, geaendert: d.geaendert, datei: name, zeichen }; // ohne Text (Bild-PDF): gemerkt, kein neuer Versuch
+      if (alt) geaendert++; else neu++;
+    } catch (e) { bericht.push(d.name + ": " + String(e.message).slice(0, 160)); K.log("Fehler:", d.name, e.message); }
+  }
+  const anders = neu + geaendert + entfernt > 0;
+  if (anders) fs.writeFileSync(stPfad, JSON.stringify(stand, null, 1) + "\n");
+  const nachricht = "Drive-Wissen: " + neu + " neu, " + geaendert + " geändert, " + entfernt + " entfernt";
+  K.ausgabe({ neu: anders ? "1" : "0", nachricht });
+  K.log(nachricht + (bericht.length ? "\n" + bericht.join("\n") : ""));
+  return { neu, geaendert, entfernt, bericht };
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+  const env = process.env, wurzel = process.cwd();
+  const ausgabe = (o) => { if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${String(v).replace(/\n/g, " ")}`).join("\n") + "\n"); };
+  if (!env.STUDIUM_URL) { console.log("[wissen] STUDIUM_URL fehlt"); process.exit(2); }
+  lauf({ env, wurzel, holen: fetch, log: (...x) => console.log("[wissen]", ...x), textAus, ausgabe })
+    .then((r) => { if (env.GITHUB_STEP_SUMMARY) fs.appendFileSync(env.GITHUB_STEP_SUMMARY, "### Drive-Wissen\n" + r.neu + " neu, " + r.geaendert + " geändert, " + r.entfernt + " entfernt\n" + r.bericht.map((b) => "- " + b).join("\n") + "\n"); })
+    .catch((e) => { console.error("[wissen] Abbruch:", e.message); process.exit(1); });
+}
