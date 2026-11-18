@@ -1,0 +1,507 @@
+# Lenhard (2019) – für Sitzung 2.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 12b5gp1ppQuJ0JMS0G4hop7isjcUoj6IB
+## S1
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 11:26
+## S2
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 11:26
+## S3
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 11:26
+
+ Der Autor
+
+ Prof. Dr. Wolfgang Lenhard arbeitet am Institut für Psychologie der Universi-
+ tät Würzburg. Sein Werdegang führte über ein Studium der Sonderpädagogik
+ und den dort sehr prominenten Fragestellungen »Diagnose von Lernvorausset-
+ zungen«, »Ursachen von Lernstörungen« und »Auswahl geeigneter Förder-
+ maßnahmen« zur Pädagogischen Psychologie. Seit seinem Abschluss des Dip-
+ lom-Studiengangs Psychologie 2003 engagiert er sich auf den Themengebieten
+ der Entwicklung psychometrischer Verfahren zur Diagnose schriftsprachlicher
+ und mathematischer Fähigkeiten, der Früherkennung und Prävention von
+ Lernstörungen, der Erfassung zentral-exekutiver Fähigkeiten bei Aufmerksam-
+ keitsproblemen, der computerbasierten Förderung und Sprachförderung im
+ Vorschulalter und der sprachlichen Entwicklung bilingualer Kinder und Stu-
+ dierender. Einen Arbeitsschwerpunkt bildet das Konzept Leseverständnis, zu
+ dem er als Mitautor eine Reihe an Testverfahren, Buchkapiteln und Zeitschrif-
+ tenaufsätzen publizierte. 2012 habilitierte er sich im Forschungsfeld intelligen-
+ ter tutorieller Systeme. Für sein Engagement in der Lehre wurde er 2012 mit
+ dem Preis für gute Lehre des Bayerischen Wissenschaftsministeriums ausge-
+ zeichnet.
+
+Powered by TCPDF (www.tcpdf.org)
+## S4
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2 Leseverständnis und Lesekompetenz –
+ Was ist das?
+
+ Der Prozess des Lesens und der Rekonstruktion von Bedeutungen aus Texten
+ ist sehr komplex und erfordert zahlreiche Teilfähigkeiten. Dieses Kapitel skiz-
+ ziert, wie sich Lesen und Leseverständnis quantitativ entwickeln und welche
+ verschiedenen Voraussetzungen und Teilfähigkeiten relevant sind, um zu einem
+ geübten Leser zu werden. Hierdurch werden Ansatzpunkte für Diagnostik und
+ Förderung auf individueller Ebene deutlich. Nach einem Blick in die großen
+ Schulleistungsstudien und dem Versuch einer Abgrenzung der vielfältig verwen-
+ deten Begriffe fokussiert das Kapitel auf Gruppen von Kindern und Jugendli-
+ chen, die ein erhöhtes Risiko für schwache Leseverständnisleistungen haben.
+
+ 2.1 Teilprozesse beim Leseverstehen
+
+ Beim Lesen greifen zahlreiche Teilprozesse ineinander, bis schließlich ausge-
+ hend von der Wortoberfläche eines Textes ein geistiges Abbild des Inhalts
+ entstanden ist. Das vorliegende Teilkapitel beschreibt diese Prozesse näher.
+ Weitere individuelle Voraussetzungen werden im darauf folgenden Teilkapitel
+ (u Kap. 2.2) behandelt.
+ Es existieren viele Modelle, die zu beschreiben versuchen, wie der Leseprozess
+ abläuft. Dabei fokussieren die einzelnen Modelle jeweils meist auf bestimmte
+ Aspekte (vgl. Lenhard & Artelt, 2009). Die Theorie der verbalen Effizienz (Per-
+ fetti, 1989) geht beispielsweise davon aus, dass das Leseverstehen vor allem von
+ Prozessen auf Ebene der Worterkennung abhängt. Je sicherer und schneller ein
+ Mensch Wörter erkennt, desto besser ist gemäß dieser Theorie das Leseverständ-
+ nis. Eine Gegenposition nimmt der Simple-View-of-Reading (Gough & Tunmer,
+ 1986) ein, nach dem das Leseverstehen vor allem vom Hörverstehen, bzw. den
+ allgemeinen Fähigkeiten zur Sprachrezeption abhängt. Die Leseflüssigkeit stellt
+ in diesem Modell lediglich einen limitierenden Faktor dar. Interaktionistische
+ Ansätze wiederum betonen, dass basale und hierarchiehohe Prozesse stark inein-
+ andergreifen und sich gegenseitig beeinflussen (vgl. Christmann & Groeben,
+ 1999; Richter & Christmann, 2002).
+ Unabhängig von der konkreten Modellvorstellung besteht jedoch Konsens
+ über die wesentlichen Prozesse, die beim Lesen ablaufen (u Abb. 2.1). Auf nied-
+ riger Hierarchieebene lassen sich all jene Aspekte subsumieren, die damit zu
+
+ 14
+## S5
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2.1 Teilprozesse beim Leseverstehen
+
+ tun haben, die Wörter oder die Syntax zu entschlüsseln (Rekonstruktion der
+ Tiefenstruktur eines Satzes), Sätze und Satzteile über sogenannte Kohäsions-
+ mittel miteinander in Bezug zu setzen und Wortbeziehungen zu entnehmen.
+ Auf hoher Hierarchieebene werden diese Bedeutungen unter Verwendung des
+ eigenen bereichsspezifischen Vorwissens in eine übergeordnete Makrostruktur
+ oder eine Rahmenhandlung eingefügt (Aufbau eines Situationsmodells oder
+ mentalen Modells), ein Prozess, der als globale Kohärenzbildung bezeichnet
+ wird. Dabei spielen die Fähigkeiten, den eigenen Verständnisprozess zu über-
+ wachen (Selbstregulation) und über den Text hinausgehende Schlussfolgerun-
+ gen zu ziehen (Inferenzbildung) eine große Rolle. Aufbauend auf diesen Pro-
+ zessen entsteht eine mentale Repräsentation, das sogenannte Situationsmodell,
+ das eine stark verdichtete, durch eigenes Vorwissen und Schlussfolgerungen
+ angereicherte und in eigenen Worten reproduzierbare Zusammenfassung des
+ Textinhaltes darstellt.
+
+ Situationsmodell
+ Aktivierung Selbst- Globale Ziehen von
+ von Vor- & regulation Kohärenz- Inferenzen
+ Textformat- bildung
+ wissen
+ Hierarchiehohe Hinzuziehung von Anwendung von Bildung von Makro- „Lesen zwischen
+ Prozesse Vorwissen; Einbet- Lesestrategien und strukturen: Verdich- den Zeilen“: Ziehen
+ tung des Textin- Kontrolle des eige- tung von Proposi-
+ - von Schlussfolge-
+ haltes und Inter- nen Verständnis- tionsfolgen und rungen, die über
+ pretierung auf der prozesses (= „Moni- Herstellung eines den Text hinaus
+ Basis des Vorwis- toring“, „Selbstkon- globalen Zusammen- gehen
+ sens trollstrategien“) hangs
+
+ Rekodieren Dekodieren Propositions- Erkennen von
+ Kohäsions-
+ bildung mitteln
+ Stückweises „Er- Erkennen ganzer Extraktion elemen- Nutzung von sprach-
+ lesen“ Buchstabe Wörter oder größe- tarer Bedeutungs- lichen Bindegliedern
+ Hierarchieniedere für Buchstabe rer Wortbestandteile einheiten/Beziehun-
+ gen zwischen Wör-
+ zwischen Sätzen
+ oder Satzteilen
+ Prozesse tern
+
+ fehlerfreie und schnelle Lokale Kohärenzbildung:
+ Worterkennung syntaktische Analyse und
+ satzübergreifendes Lesen
+
+ Allgemeine Arbeitsgedächtniskapazität, bereichsspezifisches Vorwissen,
+ Sprachverständnis (Wortschatz, syntaktische Fähigkeiten ...),
+ kognitive
+ Geschwindigkeit des Zugriffs auf das semantische Lexikon,
+ Voraussetzungen phonologische Bewusstheit, schlussfolgerndes Denken
+
+ Abb. 2.1: Teilprozesse im Leseverständnis. Im Sinne der Übersichtlichkeit wurden die Pro-
+ zesse in hierarchiehohe und hierarchieniedere Prozesse unterteilt. Vermutlich
+ besteht während des Lesens aber keine strenge Abfolge. Stattdessen ist anzu-
+ nehmen, dass viele Prozesse parallel ablaufen. Auch variieren das Zusammen-
+ spiel der verschiedenen Komponenten und deren Wechselwirkung mit der Le-
+ seanforderung und der Komplexität des Textmaterials (vgl. Christmann & Groe-
+ ben, 1999).
+
+ 15
+## S6
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2 Leseverständnis und Lesekompetenz – Was ist das?
+
+ 2.1.1 Hierarchieniedere Prozesse
+
+ An unterster Stelle besteht Schrift zunächst schlicht aus Buchstaben oder – wie
+ im Fall des »sch« – aus mehrgliedrigen Schriftzeichen bzw. Graphemen. Der
+ Leseanfänger begegnet einer Reihe von Schwierigkeiten: Er oder sie muss a) un-
+ abhängig vom verwendeten Schriftsatz, der Farbe und der Größe die Schriftzei-
+ chen (bzw. zumindest die meisten davon) identifizieren, b) wissen, welche Laute
+ den Schriftzeichen meist zugeordnet werden sowie die Ausnahmen von diesen
+ Regeln beherrschen, c) den einzelnen Graphemen eines Wortes Laute zuordnen,
+ d) diese gleichzeitig und in richtiger Reihenfolge in der phonologischen Schleife
+ des Arbeitsgedächtnisses ablegen, e) die Silbengrenzen innerhalb des Wortes er-
+ kennen, f) im Gedächtnis nach einem Wort suchen, das möglichst gut auf die
+ Lautfolge im Arbeitsgedächtnis passt und g) die bereits gelesenen Wörter des
+ Satzes nicht vergessen.
+ Wenn man sich all diese Anforderungen bewusst macht (und es sind vermut-
+ lich längst nicht alle), dann erscheint bereits die unterste Ebene des Leseprozes-
+ ses eine schier unüberwindliche Hürde darzustellen. Schließlich unterscheiden
+ sich Laute im Wortkontext darüber hinaus deutlich von Einzellauten, die
+ Zuordnungsregeln zwischen Schriftzeichen (Graphemen) und bedeutungsunter-
+ scheidenden Lauten (Phonemen) sind alles andere als eindeutig, und all diese
+ Anforderungen müssen auch noch gleichzeitig beachtet werden, um am Ende
+ das geschriebene Wort entschlüsselt zu haben. Es ist nicht verwunderlich, dass
+ Kinder auf zusätzliche Hilfen wie beispielsweise das leise Mitsprechen zurück-
+ greifen – ein Effekt, den man auch bei Erwachsenen in der Regel beobachten
+ kann, wenn diese einen gespiegelten Text entschlüsseln sollen.
+ Die einzige Möglichkeit, diese hohen kognitiven Anforderungen parallel und
+ flüssig zu bewältigen, besteht in der Automatisierung der einzelnen Prozesse.
+ Tatsächlich fängt diese bei deutschsprachigen Kindern in der Regel innerhalb
+ des ersten Schuljahrs an. Sofern sie gelingt und Wörter (oder zumindest Wort-
+ teile) nicht mehr mühsam entschlüsselt werden müssen, sondern die Wortbilder
+ den Lautfolgen und Bedeutungsinhalten unmittelbar zugeordnet werden kön-
+ nen, wird der Leseprozess sehr stark erleichtert. Der geübte Leser kann schließ-
+ lich flexibel auf beide Strategien zurückgreifen: a) die direkte Zuordnung von
+ Lautfolgen zu geschriebenen Wörtern oder b) die indirekte Erkennung mittels
+ der Zuordnung von Schriftzeichen zu Lauten (Zwei-Wege-Theorie; Coltheart
+ & Rastle, 1994; u Abb. 2.2).
+ Die Zwei-Wege-Theorie ist vermutlich die bekannteste Theorie in der For-
+ schung zur visuellen Worterkennung. Sie hat in den letzten Jahren zusätzliche
+ Unterstützung mittels bildgebender Verfahren erhalten (vgl. Dehaene, 2010,
+ S. 116f.). Beide Wege manifestieren sich in voneinander unabhängigen neuro-
+ nalen Netzwerken unseres Gehirns und werden beim geübten Leser parallel ak-
+ tiviert. Da die Erkennung ganzer Wörter bei ausreichender Automatisierung
+ wesentlich schneller erfolgt als die Rekodierung der Einzellaute, kommt in der
+ Regel die direkte Route zum Zug. Darüber hinaus wird bei der Aktivierung
+ derjenigen Hirnstrukturen des linken Schläfenlappens, die mit der Lautfolge ei-
+ nes Wortes assoziiert sind, unmittelbar die Bedeutung des Wortes zugänglich,
+
+ 16
+## S7
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2.1 Teilprozesse beim Leseverstehen
+
+ wohingegen im Falle der indirekten Route erst in einem weiteren Schritt nach
+ der Bedeutung der Lautfolge gesucht werden muss. Beobachtet man Leseanfän-
+ ger in ihren Mühen bei der Entschlüsselung der Schrift, so fallen die immer wie-
+ der auftretenden »Aha-Erlebnisse« ins Auge, wenn ein Kind eine Buchstaben-
+ folge erfolgreich entschlüsselt hat.
+
+ Direkte Route
+
+ Semantisches
+ System
+
+ Orthographisches Phonologisches
+ Lexikon Lexikon
+
+ Buchstaben- (Aus-)
+ Schrift
+ erkennung Sprache
+
+ Graphem-Phonem-
+ Zuordnung
+
+ Indirekte Route
+
+ Abb. 2.2: Dem geübten Leser stehen mindestens zwei verschiedene Routen beim Lesen
+ von Wörtern zur Verfügung: 1. Bei der direkten Route wird die Aussprache
+ schriftlich fixierter Wörter direkt aus dem Gedächtnis abgerufen. Dabei ist
+ auch der Sinn des Wortes schnell verfügbar. 2. Bei der indirekten Route muss
+ der Leser die Schriftzeichen in Laute übertragen und sich aus der Lautfolge die
+ Aussprache erschließen. Die Erfassung der Wortbedeutung gelingt diesem Mo-
+ dell entsprechend bei der indirekten Route nicht oder nur über Umwege (Gra-
+ fik entspricht dem Dual Route Cascaded Model nach Coltheart, Rastle, Perry,
+ Langdon & Ziegler, 2001).
+
+ Ohne Zweifel stellt die visuelle Worterkennung eine Grundlage für das verste-
+ hende Lesen dar. Doch bereits auf dieser basalen Ebene lässt sich zeigen, dass
+ das Lesen keine strenge Abfolge verschiedener hierarchischer Prozesse sein
+ kann, sondern dass sich verschiedene Teilkomponenten wechselseitig beein-
+ flussen. Bietet man einer Versuchsperson beispielsweise verschiedene willkür-
+ lich erstellte Zeichenketten (Pseudowörter) dar und weist einem Teil dieser Zei-
+ chenketten zufällig eine Bedeutung zu, dann kann diese Versuchsperson diese
+ Zeichenketten schneller lesen als sinnlose Zeichenketten. Gleichermaßen kön-
+ nen Schriftzeichen schneller gelesen werden, wenn sie in ein sinnvolles Wort
+ eingebettet sind im Vergleich zu einer isolierten Darbietung oder einer Einbet-
+ tung in sinnlose Zeichenketten. Dieser Effekt wird Wortüberlegenheitseffekt ge-
+ nannt und wurde erstmals von Cattell (1886; siehe auch Balota, 1990 und Bei-
+ spiel 2.1) beschrieben.
+
+ Beispiel 2.1: Aus der Forschung – Der Wortüberlegenheitseffekt
+
+ An einem Bildschirm werden Zeichenketten dargeboten. Zunächst erscheint
+ für kurze Zeit ein Hinweisreiz in der Mitte des Bildschirms, der nach einigen
+
+ 17
+## S8
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2 Leseverständnis und Lesekompetenz – Was ist das?
+
+ 100 ms wieder verschwindet. Anschließend wird extrem kurz die Zeichen-
+ kette eingeblendet und nach 60 ms wieder überschrieben. Die Darbietungs-
+ zeit ist so kurz, dass auch geübte Leser nicht in der Lage sind, diese bewusst
+ zu lesen. Man nennt diese Darbietungsform tachistoskopische oder sublimi-
+ nale Darbietung, da die Darbietungszeit unterhalb der Wahrnehmungs-
+ schwelle liegt. Die Aufgabe für die Versuchsperson besteht nun darin zu ent-
+ scheiden, ob ein bestimmter Buchstabe in der Zeichenkette vorhanden war
+ oder nicht. Beispielsweise könnten unsinnige Wörter wie »fankt« versus
+ »fonkt« dargeboten werden. Wenn einem der beiden Wörter vorab in voran-
+ gegangenen Untersuchungsdurchläufen ohne zeitbegrenzte Darbietung eine
+ willkürliche Bedeutung zugewiesen wurde, dem anderen aber nicht, so kann
+ im Untersuchungsdurchlauf mit zeitbegrenzter Darbietung erheblich zuver-
+ lässiger entschieden werden, ob im Wort beispielsweise ein »n« vorgekom-
+ men ist, auch wenn die Versuchsperson das Wort nicht bewusst wahrgenom-
+ men hat.
+
+ Auch die Einbettung von Wörtern in einen passenden Kontext erleichtert das
+ Lesen, weil dadurch Bedeutungen voraktiviert werden (Oakhill & Garnham,
+ 1988, S. 84): Erfahrene Leser nutzen diesen kongruenten Kontext automatisch
+ und erhöhen dadurch ihre Worterkennungsgeschwindigkeit und reduzieren Le-
+ sefehler. Es spielt folglich eine Rolle, in welches Textmaterial die einzelnen
+ Wörter eingebettet sind. Üblicherweise handelt es sich dabei um Sätze. Sätze
+ sind aber mehr als nur die Summe der einzelnen Wortbedeutungen. Sie verfü-
+ gen zusätzlich zur Oberflächenstruktur, also zur Reihenfolge der konkret ver-
+ wendeten Wörter, über eine syntaktische Struktur (Tiefenstruktur), die die ver-
+ schiedenen Wörter und Satzteile miteinander in Beziehung setzt. Der Sinn eines
+ Wortes kann sich dabei verändern, je nachdem mit welchen anderen Wörtern
+ es in Beziehung steht. Während des Lesens wird vermutlich zeitgleich sowohl
+ die syntaktische Struktur des Satzes entschlüsselt als auch der Bedeutungsgehalt
+ von Wörtern miteinander in Beziehung gesetzt (Christmann & Groeben, 1999;
+ Richter & Christmann, 2002). Es entsteht eine propositionale Struktur des Sat-
+ zes, d. h. nicht mehr die einzelnen Wörter stellen die grundlegenden Informa-
+ tionseinheiten dar, sondern Gruppen von Wörtern. Letztere sind über ihren se-
+ mantischen Gehalt, aufgrund von syntaktischen Strukturen oder über eine
+ Kombination beider Aspekte miteinander verbunden. Dieser Prozess wird loka-
+ le Kohärenzbildung genannt (siehe Beispiel 2.2). Die Frage, wie sich Syntax
+ und Semantik bei der Verarbeitung eines Satzes gegenseitig beeinflussen, ist
+ nach wie vor Gegenstand kontroverser Debatten und hängt vermutlich von der
+ Fähigkeit des Lesers und der Komplexität des Textes ab (siehe Lenhard & Ar-
+ telt, 2009).
+
+ Beispiel 2.2: Stichwort »Lokale Kohärenzbildung«
+
+ Stellen Sie sich einen Erzähltext über den Besuch eines 10-jährigen Mädchens
+ Paula in einem Ferienzeltlager vor. Die Geschichte dreht sich um die Erleb-
+
+ 18
+## S9
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2.1 Teilprozesse beim Leseverstehen
+
+ nisse im Laufe des 10-tägigen Zeltlagers. An einem späten Abend wird eine
+ Nachtwanderung gemacht. Inmitten dieses Erlebnisberichts taucht der Satz
+ auf: »Der dunkle Nachtwald war voller Geräusche und Paula fürchtete sich
+ ein wenig im Dunkeln.«
+ Bei diesem Satz, der in eine größere Rahmenhandlung eingebettet ist, wird
+ zunächst der erste Halbsatz, danach der zweite gelesen. Beide stellen relativ
+ unabhängige Strukturen dar, die durch die Konjunktion »und« lose mitein-
+ ander verknüpft sind. Die syntaktische Struktur des Satzes (Tiefenstruktur)
+ lässt sich stark vereinfacht folgendermaßen darstellen:
+
+ Satz
+
+ 1. Halbsatz 2. Halbsatz
+
+ Nominalphrase Verbalphrase Nominalphrase Verbalphrase
+
+ Verb Nominalphrase Verb Nominalphrase
+
+ Der dunkle Nachtwald war voller Geräusche und Paula fürchtete sich ein wenig im Dunkeln.
+
+ Abb. 2.3: Beispiel für die syntaktische Struktur (Tiefenstruktur) eines Satzes.
+
+ Jeder Teilsatz besteht aus einer Nominalphrase und einer Verbalphrase.
+ Letztere setzt sich wiederum selbst aus einem Verb und einer Nominalphrase
+ zusammen. Den Vorgang der Entschlüsselung der Syntax eines Satzes nennt
+ man parsing.
+ Aus den semantischen und syntaktischen Beziehungen der Wörter des Sat-
+ zes ergeben sich – stark vereinfacht – die folgenden, grundlegenden Wortbe-
+ ziehungen (Propositionen). Innerhalb des ersten Halbsatzes gibt es im We-
+ sentlichen zwei verschiedene Propositionen, nämlich [Nachtwald, dunkel]
+ und [Nachtwald, voller Geräusche]. Der zweite Halbsatz enthält die Proposi-
+ tionen [Paula fürchtet sich], [fürchtet sich ein wenig] und [fürchtet sich im
+ Dunkeln]. Diese Propositionen geben jeweils einen kleinen, lokalen Teil der
+ Information des ganzen Satzes wieder, weswegen man diese Ebene als lokale
+ Kohärenzbildung bezeichnet.
+
+ Diese Fähigkeit zur Entschlüsselung der Struktur eines Satzes und der Bildung
+ lokaler Kohärenzen leistet einen wichtigen Beitrag zum Sprachverstehen: Einer-
+ seits sind Kinder mit gutem Sprachverständnis leichter in der Lage, syntaktische
+ Fehler in grammatikalisch komplexen Sätzen zu erkennen (Waltzman &
+ Cairns, 2000). Andererseits haben die syntaktischen Fähigkeiten darüber hin-
+ aus einen deutlichen Einfluss auf das Leseverständnis, wie insbesondere bei
+ Kindern mit Migrationshintergrund gezeigt werden kann (Martohardjono et
+ al., 2005; Gabriele, Troseth, Martohardjono & Otheguy, 2009). Aufgrund die-
+
+ 19
+## S10
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2 Leseverständnis und Lesekompetenz – Was ist das?
+
+ ser gegenseitigen Beeinflussung können Sprachverständnis und syntaktische Fä-
+ higkeiten nicht voneinander getrennt betrachtet werden. In Bezug auf die Schu-
+ le − und hierbei vor allem mit Blick auf den Elementarbereich, − darf nicht ver-
+ gessen werden, dass der Schriftspracherwerb in einem Alter stattfindet, in dem
+ auch die Sprachentwicklung noch nicht abgeschlossen ist. Insbesondere Kon-
+ junktionen sind für Grundschulkinder noch schwer verständlich. So können 8-
+ jährige Kinder andere Konjunktionen als »dann« und »danach« häufig noch
+ nicht produktiv einsetzen (Oakhill & Garnham, 1988, S. 52).
+ Im vorangegangen Abschnitt wurde beschrieben, wie aus Wörtern mithilfe
+ eines Satzgefüges Bedeutung entsteht. Doch auch die Sätze stehen nicht isoliert
+ voneinander, sondern werden durch sogenannte Kohäsionsmittel verknüpft
+ (Christmann & Groeben, 1999), die man quasi als sprachliche Klebstoffe
+ umschreiben könnte. Diese gewährleisten, dass Sätze nicht lose nebeneinander
+ stehen, sondern inhaltlich aufeinander bezogen werden können. Es gibt sehr
+ viele verschiedene Kohäsionsmittel. Zu diesen gehören die bereits angesproche-
+ nen Konjunktionen, aber auch
+
+ • das Wiederaufgreifen von spezifischen Wörtern (= Rekurrenz; z. B. »Mutter
+ ist in Pommerland. Pommerland ist abgebrannt.« ® »Mutter befindet sich
+ in einem abgebrannten Land.«),
+ • Vor- und Rückverweise (z. B. »In ihrer Rede betonte die Bundeskanzlerin
+ …«)
+ • Pro-Formen wie z. B. Pronomen (z. B. »Mike hat sein Studium geschmissen.
+ Er ist sehr niedergeschlagen.«),
+ • Ellipsen (= Auslassungen; z. B. »Ich habe so Hunger!«, »Ich (habe) auch
+ (Hunger)!«)
+
+ und viele andere Stilmittel. Auch in dieser Hinsicht ist die Sprachentwicklung
+ zum Schuleintritt noch lange nicht abgeschlossen. Vielmehr werden die sichere
+ Verwendung und das Verständnis für Kohäsionsmittel erst mit der Zeit gefestigt.
+ Und nicht zuletzt muss auch beachtet werden, dass es Unterschiede in den Kon-
+ ventionen zur Verwendung dieser Stilmittel zwischen gesprochener und geschrie-
+ bener Sprache gibt, die erst gemeistert werden müssen. Während geschriebene
+ Sprache eine höhere sprachliche Komplexität aufweist und stärker formalisiert
+ ist, zeichnet sich gesprochene Sprache durch syntaktische Brüche und häufige
+ Wiederholungen aus, kodiert aber mittels Prosodie Inhalte oft eindeutiger. In
+ den folgenden Beispielen gäbe es bei mündlichem Sprachgebrauch durch Pausen
+ und Betonungen kaum Mehrdeutigkeiten, wohingegen in der Schrift auf die
+ Markierung syntaktischer Strukturen durch Satzzeichen und die Markierung
+ von Wortarten mittels Groß- und Kleinschreibung zurückgegriffen werden
+ muss, ohne die Mehrdeutigkeiten vollständig kompensieren zu können:
+ »Das Kind sieht Dir ungeheuer ähnlich.« versus »Das Kind sieht Dir Unge-
+ heuer ähnlich.«
+ »Komm, wir essen Opa.« versus »Komm, wir essen, Opa.«
+ »Du musst das Hindernis umfahren.« (Die wechselnde Betonung des Verbs
+ verwandelt es in sein eigenes Antonym.)
+
+ 20
+## S11
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2.1 Teilprozesse beim Leseverstehen
+
+ Letztlich klären sich viele dieser Verständnisprobleme erst durch die Einbettung
+ in den Kontext, sodass hierarchiehohe Verständnisprozesse (u Kap. 2.1.2) nicht
+ alleine auf basaleren Prozessen aufbauen, sondern auch auf diese zurückwir-
+ ken.
+
+ 2.1.2 Hierarchiehohe Prozesse
+
+ In Abgrenzung zu visueller Worterkennung, syntaktischem Parsing von Sätzen,
+ der Erarbeitung der kleinsten Propositionen und der Verknüpfung von Sätzen
+ werden alle jene Prozesse, die bei der Erarbeitung größerer Texteinheiten zum
+ Zuge kommen, als hierarchiehohe Prozesse bezeichnet (vgl. Richter & Christ-
+ mann, 2002). Die Wahl der Begriffe legt fälschlicherweise nahe, dass diese Pro-
+ zesse anspruchsvoller, verarbeitungsintensiver oder in irgendeiner Weise höher-
+ wertig sind als hierarchieniedere Verarbeitungsprozesse. Hierüber kann aber im
+ eigentlichen Sinn keine Aussage getroffen werden, da die unterschiedlichen Me-
+ chanismen in wechselseitiger Abhängigkeit stehen und vermutlich in den meis-
+ ten Fällen zeitgleich ablaufen. Tatsächlich handelt es sich lediglich um Prozesse,
+ die komplexeres – weil längeres – Material verarbeiten und ein höheres Ab-
+ straktionsniveau erreichen: Basierend auf den Propositionsfolgen wird der In-
+ halt größerer Textstellen verknüpft, verdichtet und in ein mentales Abbild, ein
+ sogenanntes mentales Modell oder Situationsmodell, überführt, das von der
+ konkreten Wortfolge des Textes unabhängig ist (vgl. van Dijk & Kintsch,
+ 1983). Kennzeichnend für hierarchiehöhere Prozesse ist zudem ihr potenziell
+ strategisch-zielorientierter Charakter. Im Gegensatz zu den überwiegend auto-
+ matisch ablaufenden Prozessen auf hierarchieniederer Ebene sind sie leichter
+ bewusst zugänglich und können u. U. vom Leser selbst beschrieben oder sogar
+ gezielt gesteuert werden.
+ Die dominante Theorie auf diesem Gebiet ist das sogenannte Model of Dis-
+ course Comprehension (Kintsch & van Dijk, 1978; van Dijk & Kintsch, 1983)
+ bzw. das später weiterentwickelte Construction-Integration Model (Kintsch,
+ 1998; für eine Übersicht siehe Solso, 2001, S. 334f.). Stark verkürzt geht diese
+ Theorie von zwei Prozessen beim Textverstehen aus:
+
+ 1. Der Konstruktionsprozess hat das Ziel, die Bedeutungsinhalte eines Textes
+ in propositionaler Form zu extrahieren (siehe Beispiel 2.3). Zeitgleich wird
+ das entstandene Netzwerk durch die Aktivierung benachbarter Wissenskno-
+ ten des Langzeitgedächtnisses angereichert und durch lokale Schlussfolgerun-
+ gen (Inferenzen) miteinander verknüpft (vgl. Nieding, 2006, S. 31f.). Die In-
+ ferenzen bewirken einerseits, dass die Inhalte verdichtet werden, z. B. indem
+ Zusammenhänge zwischen Textaussagen erkannt werden. Andererseits er-
+ weitern (elaborieren) sie die Inhalte, indem Schlussfolgerungen auf der Basis
+ des bereichsspezifischen Vorwissens gezogen werden. Letzteres findet auf
+ diese Weise Eingang in den Prozess des Textverstehens: Je mehr Vorwissen
+ wir auf einem Gebiet haben, desto dichter ist unser semantisches Netz im
+ Langzeitgedächtnis und desto mehr Knoten werden beim Lesen aktiviert.
+
+ 21
+## S12
+© Dies ist urheberrechtlich geschütztes Material. Bereitgestellt von: UB Köln Mo, Apr 3rd 2023, 10:56
+
+ 2 Leseverständnis und Lesekompetenz – Was ist das?
+
+ Das propositionale Netzwerk im Arbeitsgedächtnis wird durch mehr Vor-
+ wissen zusätzlich angereichert und es lassen sich wiederum leichter Inferen-
+ zen bilden (zur Bedeutung des Vorwissens im Verständnisprozess siehe Solso,
+ 2001, S. 339f.; siehe auch Beispiel 2.3).
+
+ Beispiel 2.3: Stichwort »Semantische Netze«
+
+ Wissen ist in Form sogenannter semantischer Netze organisiert. Begriffe
+ bilden die Knoten des Netzwerks und die Verbindungslinien stellen Ver-
+ knüpfungen dar. Wird ein Begriff aktiviert, so kommt es zur Ausbreitung
+ der Aktivierung auch auf die mit dem Begriff verknüpften Nachbarkno-
+ ten. Wenn Sie beispielsweise das Wort »Sommer« lesen, dann werden
+ auch andere Begriffe aktiviert, z. B. »Sonne«, »Ferien«, »heiß«, »baden«,
+ »Sonnenbrand«, je nachdem wie bei Ihnen das Netzwerk strukturiert ist.
+ Je mehr Knoten und Verbindungen existieren, desto stabiler ist die Akti-
+ vierung und desto leichter können Anknüpfungspunkte für neues Wissen
+ gefunden werden.
+
+ 2. Die Integrationsphase: Das im Arbeitsgedächtnis entstehende propositionale
+ Netzwerk enthält erst noch unwichtige Details und logische Widersprüche.
+ Es ist zunächst relativ chaotisch strukturiert und die einzelnen Knoten sind
+ zum Teil nur schwach miteinander verbunden. Diese Schwächen werden in
+ der Integrationsphase eliminiert und das Netz wird in eine stabile, kohärente
+ Form übergeführt. Es entsteht eine einheitliche Bedeutungsrepräsentation des
+ Textes: das Situationsmodell (u Abb. 2.4). Im Gegensatz zur Textoberfläche,
+ d. h. der konkreten Abfolge der Wörter des gelesenen Textes und der textba-
+ sierten Propositionen (sog. Textbasis), enthält das Situationsmodell Assozia-
+ tionen und Schlussfolgerungen, die über den Text hinausgehen. Gleichzeitig
+ geht in der Regel die Erinnerung an die konkret gelesenen Wörter und ihre
+ strenge Abfolge verloren. Wenn wir den Sinn eines Textes entnehmen, dann
+ bleibt uns – anders als beim Auswendiglernen eines Gedichtes – der Sinn
+ präsent und nicht die Textoberfläche.
+
+ Zum Schließen von Verständnislücken und zum Ziehen von Schlussfolgerungen
+ wird nicht allein inhaltliches (bereichsspezifisches) Vorwissen herangezogen.
+ Auch Kenntnisse über Struktur und Aufbau eines Textes (sog. Geschichten-
+ grammatiken) oder über prototypische Abläufe des Alltagslebens (sog. Schema-
+ ta) erleichtern die Rezeption (vgl. Lenhard & Artelt, 2009; siehe auch Beispiel
+ 2.4):
+
+ • Textinhalte werden vorstrukturiert.
+ • Typische Abläufe oder Argumentationsfolgen sind bereits bekannt.
+ • Die Unterscheidung wichtiger und unwichtiger Informationen gelingt leich-
+ ter.
+ • Der Leser kann sich insgesamt leichter orientieren.
+
+ 22

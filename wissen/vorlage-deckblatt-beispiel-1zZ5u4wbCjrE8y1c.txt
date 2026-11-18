@@ -1,0 +1,35 @@
+# Vorlage – Deckblatt-Beispiel.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb2
+Id: 1zZ5u4wbCjrE8y1c03J83g7evDh_3aSLF
+## S1
+Das Deckblatt
+
+Folgende Fragen sollten darauf beantwortet werden:
+
+In welchem Rahmen?
+  Institution, Fachbereich, Veranstaltung (vollständiger Titel)
+  Dozent*in, Semester
+Worum geht es in der Arbeit?
+  Titel der Arbeit
+  Datum der Fertigstellung
+Von wem?
+  Ihr Name als Verfasser*in
+  Matrikelnummer & universitäre E-Mail-Adresse
+
+Bitte beachten Sie, dass Sie alle Angaben auf Ihrem Deckblatt natürlich anpassen,
+aktualisieren. Dieses Deckblatt ist lediglich ein Beispiel.
+
+ Goethe-Universität Frankfurt
+ Fachbereich 05 – Psychologie & Sportwissenschaften
+ Arbeitsbereich: Pädagogische Psychologie
+ Vorlesung: BW-A-Sb1 – Einführung in Unterricht sowie Diagnostik und Beratung
+ Leitung: Prof´in. Dr. Mareike Kunter
+ Sommersemester 2018 oder Wintersemester 2018/19
+
+ Mustertitel
+ tt.mm.jjjj
+
+ Margarete Musterfrau
+ Lehramt (L1, L2, L3 oder L5 + Fächer)
+ Matrikelnummer: 1234567
+ E-Mail: musterstudentIn@stud.uni-frankfurt.de

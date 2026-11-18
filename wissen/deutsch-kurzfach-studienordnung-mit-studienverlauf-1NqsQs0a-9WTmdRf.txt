@@ -1,0 +1,527 @@
+# Deutsch (Kurzfach) – Studienordnung mit Studienverlaufsplan (Lesefassung 2025).pdf
+Pfad: Organisation/Studienordnungen
+Id: 1NqsQs0a-9WTmdRfPeWdom6spNhhBrftZ
+## S1
+Nichtamtliche Lesefassung
+
+Anhang I für den Studienanteil Deutsch (Langfach) im Studiengang Lehramt an
+Grundschulen vom 14. Juni 2023 zur Studien- und Prüfungsordnung Lehramt
+der Johann Wolfgang Goethe-Universität Frankfurt am Main vom 16. Januar 2023
+(SPoL)
+
+Mit den Änderungen vom 11. Dezember 2024.
+Lesefassungen dienen der besseren Lesbarkeit von Ordnungen, die durch eine oder mehrere Änderungssatzungen
+geändert wurden. In der Lesefassung sind die Regelungen der Ausgangs- und Änderungssatzungen
+zusammengestellt. Rechtlich verbindlich sind nur die originären Ordnungen und Änderungssatzungen, nicht
+jedoch die Lesefassung. Die rechtlich verbindlichen Ordnungen finden Sie hier:
+
+  Fachspezifischer Anhang Deutsch L1 (Kurzfach) vom 14. Juni 2023
+
+  Änderungssatzung Deutsch L1 (Kurzfach) vom 11. Dezember 2024
+## S2
+Inhalt
+1 Spezifische Zielsetzungen des Studienanteils (§ 3 SPoL) ...................................................... 3
+
+ 1.1 Allgemeine Ziele ..................................................................................................................... 3
+
+ 1.2 Fachwissenschaftliche Ziele und Kompetenzen (gemäß HLbGDV § 15 Absatz 2) ......... 3
+
+ 1.3 Fachdidaktische Ziele und Kompetenzen (gemäß HLbGDV § 15 Absatz 3) .................... 3
+
+2 Studienbeginn, Zugangsvoraussetzungen, studienanteilsspezifische Kenntnisse und
+Fähigkeiten ............................................................................................................................................. 4
+
+ 2.1 Studienbeginn (§ 6 SPoL) ...................................................................................................... 4
+
+ 2.2 Studienanteilsspezifische Kenntnisse und Fähigkeiten .................................................... 4
+
+ 2.3 Zugangsvoraussetzungen zum Studienanteil (§ 7 SPoL) .................................................. 4
+
+3 Umfang und Struktur des Studiums (§§ 4, 12 SPoL) ............................................................... 4
+
+ 3.1 Festlegungen zum Studienverlauf ....................................................................................... 4
+
+ 3.2 Modulübersicht und Studienverlaufsplan ........................................................................... 4
+
+4 Besondere Lehr- und Lernformen, weitere Prüfungsformen ................................................. 5
+
+ 4.1 Besondere Lehr- und Lernformen (§ 12 Absatz 2 SPoL) ................................................... 5
+
+ 4.2 Besondere Prüfungsformen (§ 28 Absatz 4 i. V. m. § 35 SPoL) ........................................ 5
+
+5 Festlegungen zur Ersten Staatsprüfung (§ 43 SPoL) .............................................................. 5
+
+6 Promotion .................................................................................................................................... 6
+
+7 Inkrafttreten und Übergangsregelung (§ 45 SPoL) .................................................................. 6
+
+Anlage a): Modulbeschreibungen gemäß Anlage 6 RO .................................................................... 7
+## S3
+1 Spezifische Zielsetzungen des Studienanteils (§ 3 SPoL)
+
+1.1 Allgemeine Ziele
+Durch das Studium des Faches Deutsch mit dem Abschluss Erste Staatsprüfung für das Lehramt an Grundschulen
+sollen die Studierenden befähigt werden, an exemplarischen Beispielen Fragen des Deutschunterrichts in der
+Primarstufe sowie in den Klassen 5 und 6 wissenschaftlich zu behandeln. Sie erwerben eine wissenschaftlich
+geleitete Kompetenz für das Unterrichten des Faches Deutsch an Grundschulen.
+
+Das Fach Deutsch umfasst die folgenden vier Bereiche:
+
+a. Deutsche Sprachwissenschaft
+ o Phonologie;
+ o Syntax/Morphologie;
+ o Semantik/Pragmatik.
+
+b. Literaturwissenschaft (einschließlich Kinder- und Jugendliteraturwissenschaft)
+ o Text- und Werkanalyse;
+ o Gattungen, Textsorten, Medien;
+ o Gattungsspezifische literaturwissenschaftliche Analysemethoden.
+ o Komparatistik.
+
+c. Didaktik der deutschen Sprache/Sprachdidaktik:
+ o Mündlichkeit (Sprechen und Zuhören);
+ o Schriftlichkeit (Schriftspracherwerb, Orthographie, Textproduktion und -rezeption);
+ o Reflexion über Sprache und Schrift (Struktur und Funktion);
+ o Deutsch als Zweitsprache (Spracherwerb, Sprachdiagnostik und Sprachförderung).
+
+d. Didaktik der deutschen Literatur/Literaturdidaktik:
+ o Lesesozialisation und Literaturpsychologie (Erwerb und Verlauf von literar(ästhet)ischer
+ Rezeptionskompetenz; Lesesozialisation im Medienkontext, Lesehaltungen);
+ o Didaktik literarischer und pragmatischer Texte (literarische Stoffe, Gattungen, Genres im Unterricht,
+ Theorien literarischer Bildung, Formen ästhetischer Praxis im Unterrichtskontext);
+ o Theorie und Geschichte des Literaturunterrichts.
+
+1.2 Fachwissenschaftliche Ziele und Kompetenzen (gemäß HLbGDV § 15 Absatz 2)
+Gegenstandsbereiche des Faches Deutsch sind die deutsche Sprache und Literatur in ihrer Struktur, Entwicklung
+und Funktion. Der Studienanteil Deutsch soll es den Studierenden ermöglichen, kritische Einsichten in die
+theoretischen und historischen Grundlagen und Methoden des Faches zu gewinnen und fundierte Kenntnisse der
+Theorie und Geschichte seiner Gegenstände zu erwerben. Die Studierenden sollen lernen, eigenständig und
+verantwortlich wissenschaftlich zu arbeiten sowie wissenschaftliche Erkenntnisse sachlich und sprachlich
+angemessen darzustellen.
+
+1.3 Fachdidaktische Ziele und Kompetenzen (gemäß HLbGDV § 15 Absatz 3)
+Gegenstandsbereiche des fachdidaktischen Studiums sind die deutsche Sprache und Literatur in Prozessen des
+Lehrens und Lernens. Der fachdidaktische Anteil des Studiums im Unterrichtsfach Deutsch soll die Studierenden
+befähigen, Entscheidungen für die Auswahl von Lerngegenständen im Rahmen sprachlicher und literarischer
+Bildung zu treffen. Dies schließt eine Auseinandersetzung mit den Sachgegenständen sowie den Aneignungs- und
+Unterrichtsprozessen und ihren gegenseitigen Bezügen ein.
+## S4
+2 Studienbeginn, Zugangsvoraussetzungen, studienanteilsspezifische Kenntnisse und
+ Fähigkeiten
+
+2.1 Studienbeginn (§ 6 SPoL)
+Das Lehramtsstudium im Studienfach Deutsch kann zum Winter- und Sommersemester aufgenommen werden.
+Der Besuch der Orientierungsveranstaltung der Lehreinheit Germanistik wird erwartet.
+
+2.2 Studienanteilsspezifische Kenntnisse und Fähigkeiten
+Für den Studienanteil Deutsch werden gute Ausdrucksfähigkeit im Deutschen und ausgeprägtes Interesse an
+deutscher Sprache und Literatur vom Mittelalter bis zur Gegenwart erwartet.
+
+2.3 Zugangsvoraussetzungen zum Studienanteil (§ 7 SPoL)
+Für den Studienanteil gelten die allgemeinen Zugangsvoraussetzungen gemäß § 7 SPoL.
+
+3 Umfang und Struktur des Studiums (§§ 4, 12 SPoL)
+
+3.1 Festlegungen zum Studienverlauf
+In der Basisphase sind die Pflichtmodule FD 1 und FW 1 und in der Aufbau- und Qualifizierungsphase das
+Pflichtmodul FD/FW 2 zu studieren. Es gelten folgende obligatorische Zugangs- bzw. Teilnahmevoraussetzungen
+(vgl. Modulbeschreibungen in Anlage a)):
+
+Voraussetzung für die Anmeldung zu den Studienleistungen und zur Modulprüfung im Modul FD/FW 2 ist der
+ erfolgreiche Abschluss der Basismodule FD 1 und FW 1.
+
+3.2 Modulübersicht und Studienverlaufsplan
+Der Studienanteil beinhaltet die drei Pflichtmodule FD 1, FW 1 und FD/FW 2, die alle mit einer Modulprüfung
+abzuschließen sind. Zusätzlich kann das Modul „Praxissemester“ in diesem Studienanteil absolviert werden.
+Näheres regelt die „Ordnung für die Durchführung der Praxismodule (Grundpraktikum und Praxissemester) in
+den Lehramtsstudiengängen“.
+
+Die nachfolgende Tabelle gibt einen Überblick über die Module und macht einen Vorschlag für die Organisation
+des Studiums in der Regelstudienzeit unter Berücksichtigung der Gesamtbelastung und der Praxisphase. Auch eine
+individuelle Studienplanung ist möglich und kann gegenüber dem exemplarischen Studienverlaufsplan Vorteile
+bieten; bei Fragen wenden Sie sich bitte rechtzeitig an die Studienfachberatung (s. Hinweise auf der Homepage
+des Instituts für deutsche Literatur und ihre Didaktik, Rubrik Studium).
+## S5
+Exemplarischer Studienverlaufsplan – Beginn Wintersemester/Sommersemester
+
+ Modulbezeichnu Lv-
+ Nr. PF/WPF Lehrveranstaltung SWS CP in Semester (FD: davon FD-Anteil)
+ ng Art
+ 1 2 3 4 5 6 ∑ FD
+ 1.1 Einführung in die
+ 2 S 3
+ Basismodul Literaturdidaktik
+ L1k-D- Einführung in die 1.2 Einführung in die
+ 2 S 3 7 7
+ FD 1/PF Fachdidaktik Sprachdidaktik
+ Deutsch
+ Modulprüfung zu 1.1 oder 1.2 MP (1)* (1)*
+
+ Basismodul 1.1 Einführung in die
+ Fachwissenschaft 2 V 3
+ Sprachwissenschaft
+ Deutsch: 1.2 Einführungsveranstaltung
+ L1k-D 2 V 3
+ Sprachwissenschaft 7 0
+ FW 1/PF Literaturwissenschaft
+ und
+ Literaturwissensch Modulprüfung zu 1.1 oder 1.2 MP 1*
+ aft
+
+ 2.1 Deutsch als
+ 2 S 3
+ Zweitsprache
+ Aufbau- und
+ Qualifizierungsmod 2.2 Reflexion über Sprache 2 S 3
+ L1k-D und Schrift
+ ul Fachdidaktik 10 9
+ FD/FW 2/PF 2.3 Kinder- und Jugendliteratur
+ und 2 S 3
+ Fachwissenschaft und Literaturdidaktik
+ Modulprüfung MP 1*
+
+ Begleitveranstaltung FD 1 (5) S (5)
+ Begleitveranstaltung FD 2 (2) S (3)
+ Begleitveranstaltung BW (2) S (2)
+ PS/PF Praxissemester Semesterbegleitendes (21) (16)
+ PR (9)
+ Praktikum
+ ePortfolio (FD 1) MP (1)
+ ePortfolio (FD 2) MP (1)
+
+ SWS CP
+
+ ∑ 14 24 7 3 4 0 6 4 24 16
+* Die Modulprüfung wird nach Wahl der Studierenden im zeitlichem Zusammenhang mit einer der Veranstaltungen erbracht.
+
+4 Besondere Lehr- und Lernformen, weitere Prüfungsformen
+
+4.1 Besondere Lehr- und Lernformen (§ 12 Absatz 2 SPoL)
+Es werden keine besonderen Lehr- und Lernformen im Studienanteil Deutsch angeboten.
+
+4.2 Besondere Prüfungsformen (§ 28 Absatz 4 i. V. m. § 35 SPoL)
+Es werden keine besonderen Prüfungsformen im Studienanteil Deutsch angeboten.
+
+5 Festlegungen zur Ersten Staatsprüfung (§ 43 SPoL)
+
+Studierende bringen gemäß § 29 Absatz 2 HLbG die Ergebnisse aus zwei Modulprüfungen in die Gesamtnote der
+Ersten Staatsprüfung ein:
+
+ FW 1 Basismodul Sprachwissenschaft und Literaturwissenschaft
+ FD/FW 2 Aufbau- und Qualifizierungsmodul Fachdidaktik und Fachwissenschaft
+## S6
+6 Promotion
+
+Das wissenschaftliche Studium des Faches Deutsch kann nach bestandener Erster Staatsprüfung im Fachbereich
+10: Neuere Philologien mit dem Ziel der Promotion zum Doktor der Philosophie (Dr. phil.) fortgesetzt werden;
+Promotionsfach ist Germanistik. Für Studiengänge, die wie das Studium des Lehramts L1 Deutsch eine
+Regelstudienzeit von weniger als acht Semestern haben, sehen die allgemeinen Bestimmungen für die
+Promotionen an der Goethe-Universität und die Promotionsordnung des Fachbereichs ein Zusatzstudium und eine
+Eignungsfeststellungsprüfung als Bedingungen für eine Zulassung zum Promotionsstudium vor. Bitte informieren
+Sie sich bei Interesse über die konkreten Bestimmungen in der Promotionsordnung oder im Dekanat. Es gilt die
+Promotionsordnung der Fachbereiche 3-11 in der jeweils gültigen Fassung.
+
+7 Inkrafttreten und Übergangsregelung (§ 45 SPoL)
+
+(1) Diese Ordnung für den Studienanteil Deutsch (Kurzfach) im Studiengang Lehramt an Grundschulen (L1) tritt
+am Tage nach ihrer Veröffentlichung im UniReport/Satzungen und Ordnungen der Johann Wolfgang Goethe-
+Universität Frankfurt am Main in Kraft und gilt ab Wintersemester 2023/2024 für alle Studierende, die ihr Studium
+ab diesem Semester im Studienanteil Deutsch im Studiengang Lehramt an Grundschulen (L1) aufgenommen
+haben oder aufnehmen werden.
+
+(2) Mit Inkrafttreten der Ordnung vom 14. Juni 2023 ist die Ordnung für den Studienanteil Deutsch im
+Studiengang Lehramt an Grundschulen (L1) vom 13. Juni 2018 (UniReport/Satzungen und Ordnungen am 19.
+September 2018) außer Kraft getreten. Studierende, die das Studium im Studienanteil Deutsch im Studiengang
+für das Lehramt an Grundschulen (L1) vor Inkrafttreten der Ordnung vom 14. Juni 2023 aufgenommen haben,
+können die Examensprüfung nach der Ordnung vom 13. Juni 2018 bis spätestens Sommersemester 2032 ablegen.
+## S7
+Anlage a): Modulbeschreibungen gemäß Anlage 6 RO
+
+ insg. 210 Zeitstunden (h) 7 CP
+ Basismodul Einführung davon 7 CP
+ L1k-D-FD 1 in die Fachdidaktik Pflichtmodu Präsenz- FD
+ Deutsch l studium Selbststudium
+ 4 SWS / 60 150 h
+ h
+ Zuordnung des Moduls (Studiengang / Fachbereich) Lehramt an Grundschulen (L1) – Studienanteil Deutsch
+ (Kurzfach)/ FB 10
+ Verwendbarkeit des Moduls für andere ./.
+ Studiengänge
+ Inhalte
+ Das Modul führt in die Arbeitsbereiche des Schulfaches Deutsch und in die grundlegenden Fragestellungen der
+ Fachdidaktik Deutsch, d.h. der Sprach- und Literaturdidaktik, ein. Die inhaltlichen Schwerpunkte des Moduls liegen
+ in den Themenbereichen Lesen und Literatur, Schreiben und Reflexion über Sprache sowie Sprechen und Zuhören
+ bei Schülerinnen und Schülern mit Deutsch als Erst- und Zweitsprache.
+
+ Hinweis: Es wird empfohlen, FD 1.2 (Einführung in die Sprachdidaktik) im Anschluss an FW 1.1 (Einführung in
+ die Sprachwissenschaft) zu besuchen.
+ Lernergebnisse / Kompetenzziele
+ Nach Abschluss des Moduls können die Studierenden im Bereich der Literaturdidaktik Theorien und Modelle zur
+ (Entwicklung von) Rezeptions- und literar(ästhet)ischer Kompetenz darstellen und mit Blick auf die Gestaltung von
+ Lehr- und Lernprozessen reflektieren. Im Bereich der Sprachdidaktik können die Studierenden nach Abschluss des
+ Moduls sprachwissenschaftliche Inhalte sowie Erwerbsaufgaben und -prozesse in der Erst- und Zweitsprache
+ Deutsch unterrichtsbezogen reflektieren.
+ Voraussetzungen
+
+ Teilnahmevoraussetzungen für Modul / keine
+ einzelne LV
+ Empfohlene Vorkenntnisse keine
+
+ Lehrangebot
+ Lehr- / Lernformen Seminar
+
+ Unterrichts- / Prüfungssprache Deutsch
+
+ Dauer des Moduls Drei Semester
+
+ Häufigkeit des Angebots (Angebotsturnus) jedes Semester
+
+ Modulbeauftragte/r Wird im Vorlesungsverzeichnis bekannt gegeben.
+
+ semesterbegleitende Nachweise
+ Teilnahmenachweise Regelmäßige und aktive Teilnahme in beiden Seminaren.
+
+ Studienleistungen 90minütige Klausur in der Einführungsveranstaltung, in
+ der nicht die Modulprüfung abgelegt wird.
+
+ Modulprüfung Prüfungsform (Umfang/Dauer)
+ Modulabschlussprüfung 90minütige Klausur im zeitlichen Zusammenhang mit
+ einer der beiden Einführungsveranstaltungen.
+ Veranstaltungsübersicht
+
+ Lehr/Lernfor SWS CP Fachsemester
+ m
+ 1 2 3 4 5 6
+ 1.1 Einführung in die S 2 3 X
+ Literaturdidaktik
+ 1.2 Einführung in die S 2 3 X
+ Sprachdidaktik
+ Klausur zu 1.1 oder 1.2 MP 1 X
+ Summe 4 7
+## S8
+Basismodul insg. 210 Zeitstunden (h)
+ Sprachwissenschaft und 7 CP
+L1k-D-FW 1 Pflicht-
+ Literaturwissenschaft Präsenz-
+ modul Selbststudium
+ Deutsch studium
+ 150 h
+ 4 SWS / 60 h
+
+Zuordnung des Moduls (Studiengang / Fachbereich) Lehramt an Grundschulen (L1) – Studienanteil Deutsch
+ (Kurzfach)/ FB 10
+Verwendbarkeit des Moduls für andere ./.
+Studiengänge
+Inhalte
+ Die Einführungsveranstaltung Sprachwissenschaft macht die Studierenden mit den Grundbegriffen der
+ systematischen Sprachwissenschaft vertraut und vermittelt Grundlagen in den linguistischen Kerngebieten
+ (Phonetik /Phonologie, Morphologie, Syntax, Semantik und Pragmatik). Außerdem führt das Modul in Methoden
+ der Sprachanalyse ein.
+ Die Einführungsveranstaltung Literaturwissenschaft vermittelt Grundlagenkenntnisse der Neueren deutschen
+ Literatur (Gattungen/Textsorten; Medien; Methodik und Geschichte der Literaturwissenschaft; Literatur als
+ kulturelle Institution) und führt in literaturwissenschaftliches Arbeiten ein. Gattungsspezifische Fachterminologie
+ wird an konkreten Textbeispielen eingeübt.
+Lernergebnisse / Kompetenzziele
+ Nach Abschluss des Moduls können die Studierenden die Methoden der Sprachanalyse einsetzen, um
+ organisierende Prinzipien der Sprache zu entdecken, und verfügen über Grundkenntnisse in der Analyse
+ literarischer Texte (historische und systematische Aspekte).
+Voraussetzungen
+
+ Teilnahmevoraussetzungen für Modul / Keine
+ einzelne LV
+ Empfohlene Vorkenntnisse Keine
+
+Lehrangebot
+ Lehr- / Lernformen Vorlesung
+
+ Unterrichts- / Prüfungssprache Deutsch
+
+ Dauer des Moduls Zwei Semester
+
+ Häufigkeit des Angebots (Angebotsturnus) Jedes Semester
+
+ Modulbeauftragte/r Wird im Vorlesungsverzeichnis bekannt gegeben.
+
+semesterbegleitende Nachweise
+ Teilnahmenachweise keine
+
+ Studienleistungen 90minütige Klausur in der Veranstaltung, in der nicht die
+ Modulprüfung erbracht wird.
+
+Modulprüfung Prüfungsform (Umfang//Dauer)
+ Modulabschlussprüfung 90minütige Klausur in Sprachwissenschaft oder
+ Literaturwissenschaft.
+Veranstaltungsübersicht
+
+ Lehr/Lernfor SWS CP Fachsemester
+ m 1 2 3 4 5 6
+ 1.1 Einführung in die V 2 3 X
+ Sprachwissenschaft
+ 1.2 Einführungsveranstaltung V 2 3 X
+ Literaturwissenschaft
+ Klausur zu 1.1 oder 1.2 MP 1 X
+ Summe 4 7
+## S9
+Aufbau- und insg. 300 Zeitstunden (h) 10 CP
+ Qualifizierungsmodul davon 9 CP
+L1k-D-FD/FW 2 Pflicht FD
+ Fachdidaktik/ Präsenzstudiu
+ -modul Selbststudium
+ Fachwissenschaft m
+ 210 h
+ 6 SWS / 90 h
+
+Zuordnung des Moduls (Studiengang / Fachbereich) Lehramt an Grundschulen (L1) – Studienanteil Deutsch
+ (Kurzfach) / FB 10
+Verwendbarkeit des Moduls für andere ./.
+Studiengänge
+Inhalte
+ Das Modul vermittelt differenziertere Einblicke in den Erwerb von Kompetenzen im Umgang mit Sprache in Wort
+ und Schrift. In der Sprachdidaktik liegen die inhaltlichen Schwerpunkte in den Bereichen Zweitspracherwerb,
+ Sprachproduktion und Sprachreflexion. Die Studierenden erwerben Kompetenzen zum Erst- und Zweitspracherwerb
+ sowie zur Sprachstandsdiagnose und Sprachförderung. Sie gewinnen differenzierte Kenntnisse über den Aufbau von
+ Schriftsprache. Im Bereich der Literaturdidaktik erwerben die Studierenden anhand von kinderliterarischen Texten
+ und Medien vertiefende Kenntnisse zur Förderung des weiterführenden Lesens und lernen Ziele, Modelle und
+ Methoden des literarischen Lernens kennen. Darüber hinaus vertiefen sie die Fähigkeit, Texte und Medien der
+ Kinderliteratur zu analysieren und zu interpretieren.
+Lernergebnisse / Kompetenzziele
+ Nach Abschluss des Moduls können die Studierenden aus psycholinguistischer Perspektive die Herausforderungen
+ und Prozesse beim Erwerb von Deutsch als Erst- und Zweitsprache beschreiben und Diagnoseverfahren und
+ Förderkonzepte diskutieren. Sie verfügen über Fähigkeiten, Lernentwicklungen in den unterschiedlichen Bereichen
+ der Sprache zu diagnostizieren und sich mit Förderkonzepten kritisch auseinander zu setzen. Im Bereich Lese- und
+ Literaturdidaktik sowie Kinder- und Jugendliteratur können sie didaktische sowie literaturwissenschaftliche
+ Analysen von Texten und Medien vornehmen. Sie können Modelle zum Erwerb und zur Förderung von Literalität
+ und literarästhetischer Rezeptionskompetenz im Blick auf Vermittlungssituationen kritisch reflektieren.
+Voraussetzungen
+
+ Teilnahmevoraussetzungen für Modul / Voraussetzung für die Anmeldung zu den
+ einzelne LV Studienleistungen und zur Modulprüfung im Modul
+ FD/FW 2 ist der erfolgreiche Abschluss der Basismodule
+ FD 1 und FW 1.
+
+ Empfohlene Vorkenntnisse Keine
+
+Lehrangebot
+ Lehr- / Lernformen Vorlesung, Seminar
+
+ Unterrichts- / Prüfungssprache Deutsch
+
+ Dauer des Moduls Zwei Semester
+
+ Häufigkeit des Angebots (Angebotsturnus) Jedes Semester
+
+ Modulbeauftragte/r Wird im Vorlesungsverzeichnis bekannt gegeben.
+
+semesterbegleitende Nachweise
+ Teilnahmenachweise Regelmäßige und aktive Teilnahme in allen
+ Lehrveranstaltungen.
+
+ Studienleistungen Klausur oder kleine Hausarbeit in den
+ Lehrveranstaltungen, in denen keine Modulprüfung
+ erbracht wird.
+
+Modulprüfung Prüfungsform (Umfang//Dauer)
+ Modulabschlussprüfung 90minütige Klausur oder kleine Hausarbeit im Umfang
+ von 8-10 Standardseiten (1.800 Zeichen/Seite) im
+ Zusammenhang mit einer der Lehrveranstaltungen.
+Veranstaltungsübersicht
+
+ Lehr/Lernfor SWS CP Fachsemester
+ m 1 2 3 4 5 6
+ 2.1 Deutsch als Zweitsprache S 2 3 X
+ 2.2 Reflexion über Sprache und S 2 3 X
+ Schrift
+ 2.3 Kinder- und Jugendliteratur S 2 3 X
+ und Literaturdidaktik
+ Klausur oder kleine Hausarbeit MP 1 X
+ Summe 6 10
+## S10
+insg. 630 Zeitstunden (h) 21 CP
+ Präsenz- Davon
+PS Praxissemester Pflichtmod studium 9 CP FD 1
+ Intership semester ul Selbststudium
+ 9 SWS + 150
+ 345 h 7 CP FD 2
+ h Schulzeit/
+ 285 h 5 CP BW
+Zuordnung des Moduls (Studiengang / Fachbereich) Lehramt an Grundschulen (L1) – Studienanteil Deutsch
+ (Kurzfach)/ FB 10
+Verwendbarkeit des Moduls für andere Lehramt an Haupt- und Realschule (L2) und Lehramt für
+Studiengänge Förderpädagogik (L5) – Studienanteil Deutsch
+Inhalte
+ Im Rahmen des Moduls Praxissemester werden pädagogische, fachwissenschaftliche und fachdidaktische
+ Studieninhalte mit schulischer Praxis verknüpft. Studierende sollen zu wissenschaftlich begründetem
+ unterrichtlichem Handeln sowie zur Reflexion von entsprechenden Handlungszusammenhängen im Kontext Schule
+ und Unterricht befähigt werden. Im Praxissemester findet die wissenschaftlich angeleitete Planung, Umsetzung und
+ Reflexion von fachlichen Lehr-/ Lernarrangements und individuellen Fördermaßnahmen statt.
+ In den bildungswissenschaftlichen und fachdidaktischen Begleitveranstaltungen werden differenzierte Konzepte zur
+ Unterrichtsplanung und -gestaltung erarbeitet und Leitfragen zur Analyse von Lehr- und Lernprozessen und
+ Reflexion von professionellem Handeln berücksichtigt. Dabei soll u.a. das Konzept des forschenden Lernens umgesetzt
+ werden. Zudem findet eine Verknüpfung von bildungswissenschaftlichen und fachdidaktischen Inhalten beim
+ Umgang mit Heterogenität von Lerngruppen, Individualisierung und Förderplanung, dem inklusiven und
+ sprachsensiblen Unterricht sowie dem Einsatz digitaler Medien besondere Berücksichtigung. Die universitären
+ Praktikumsbeauftragten und schulischen Betreuer*innen unterstützen die Studierenden dabei, auf der Grundlage von
+ Hospitationen, eigenen Unterrichtsversuchen und Reflexionsgesprächen eine professionelle Perspektive auf die
+ Lehrer*innenrolle, ihr Unterrichtshandeln und das zukünftige Berufsfeld zu entwickeln. Die Dokumentation und
+ Analyse der Erfahrungen im Praxissemester erfolgt in Form eines ePortfolios, das spätestens vier Wochen nach Ende
+ der Durchführungsphase eingereicht wird. Darin werden fachliche und persönliche Entwicklungsziele definiert,
+ Entwicklungsverläufe dokumentiert, Unterrichtsplanungen und -beobachtungen systematisiert und unter Impulsen
+ und Rückmeldungen der Praktikumsbeauftragten reflektiert.
+Lernergebnisse / Kompetenzziele
+ Die Absolvent*innen dieses Moduls
+ - können Lehr- und Lernprozesse mit unterschiedlichen fachlichen, fachdidaktischen und
+ bildungswissenschaftlichen Schwerpunkten beschreiben und anhand geeigneter Verfahren, wie
+ beispielsweise der Videoanalyse, auswerten;
+ - können individuelle Lernentwicklungen von Schüler*innen unter anderem auf Basis diagnostischer
+ Verfahren beschreiben und deuten;
+ - können ausgehend von der Heterogenität von Lerngruppen schulische Bildungsprozesse, Lernarrangements
+ und individuelle Fördermaßnahmen planen, fachlich und medial angemessen umsetzen und auswerten;
+ - können ihm Rahmen eines forschenden Zugangs zum Unterricht relevante Fragen und Hypothesen
+ entwickeln, zielgerichtete Beobachtungen durchführen und die Ergebnisse entsprechend aufbereiten;
+ - können die eigenen fachlichen und professionsbezogenen Kenntnisse und Kompetenzentwicklungen
+ reflektieren und dieses mit geeigneten Instrumenten wie dem ePortfolio dokumentieren.
+Voraussetzungen
+
+ Teilnahmevoraussetzungen für Modul / Abgeschlossene Durchführungsphase des
+ einzelne LV Grundpraktikums
+
+ Empfohlene Vorkenntnisse ./.
+
+Lehrangebot
+ Lehr- / Lernformen Seminar, semesterbegleitendes Praktikum
+
+ Unterrichts- / Prüfungssprache Deutsch
+
+ Dauer des Moduls 1 Semester
+
+ Häufigkeit des Angebots (Angebotsturnus) Jedes Semester
+
+ Modulbeauftragte/r Wird im Vorlesungsverzeichnis bekanntgegeben
+
+semesterbegleitende Nachweise
+ Teilnahmenachweise Regelmäßige und aktive Teilnahme in den
+ Begleitveranstaltungen sowie im semesterbegleitenden
+ Praktikum
+
+ Studienleistungen ./.
+## S11
+Modulprüfung Prüfungsform (Umfang//Dauer)
+ Modulabschlussprüfung ./.
+
+ alternativ: Bestandteile kumulative Kumulative Modulprüfung (ePortfolio) in den
+ Modulprüfung (einschließlich Begleitseminaren in FD 1 und FD 2 (im Umfang von je 30
+ Notengewichtung) 000 Zeichen), die Note errechnet sich aus dem
+ arithmetischen Mittel
+[Optionale Angabe] Empfohlene oder ./.
+verpflichtende Fachliteratur
+Veranstaltungsübersicht
+
+ Lehr/Lernfor SWS CP Fachsemester
+ m 1 2 3 4 5 6
+ Begleitveranstaltung FD 1 S 5 5 X
+ Begleitveranstaltung FD 2 S 2 3 X
+ Begleitveranstaltung BW S 2 2 X
+ Semesterbegleitendes Praktikum PR 9 X
+ ePortfolio (FD 1) MP 1 X
+ ePortfolio (FD 2) MP 1 X
+ Summe 9 21

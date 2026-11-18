@@ -1,0 +1,286 @@
+# 03. Tutorium – Phonologische Prozesse, Silbe, Sonorität.pdf
+Pfad: Claude/Material/FW1 Sprachwissenschaft/Tutorium
+Id: 1WXVwrG8oDIZmsS8bmIwP9H1UsCEV2oLA
+## S1
+Phonologie II
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026/27
+ 1
+## S2
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• …phonotaktische Beschränkungen erkennen,
+• …das Sonoritätsprinzip und seine Bedeutung erklären,
+• …die Struktur der Silbe (Onset, Nukleus, Koda, Reim)
+ beschreiben,
+• …komplexe Silbenstrukturen im Deutschen analysieren.
+
+ 2
+## S3
+Fragen?
+ 3
+## S4
+WIEDERHOLUNG
+## S5
+Aufgabe
+Was ist ein Phon?
+
+Was ist ein Phonem?
+
+Was ist Allophonie?
+
+ 5
+## S6
+Lösung
+
+ ALLOPHONEN
+
+ Unterscheiden durch Minimalpaare
+
+Allophonie:
+
+ 6
+## S7
+PHONOLOGISCHE
+ PROZESSE
+## S8
+Aufgabe
+Was für ein phonologischer Prozess liegt hier vor?
+
+• 1. Weg – Wege
+• 2. Bad – Bäder
+• 3. Hund – Hunde
+• 4. lieb – Liebe
+
+ 8
+## S9
+Auslautverhärtung
+• Stimmhafte Obstruenten werden an Silbenrändern, genauso
+ wie an Worträndern, stimmlos.
+• Beispiele:
+ • Rad → [ʁa:t] (nicht [ʁa:d])
+ • Tag → [ta:k]
+ • Abend → [a:bənt], aber Abende → [a:bəndə]
+• Funktion: erleichtert Artikulation am Silbenausgang und
+ erhöht die Wahrnehmungsdeutlichkeit.
+ 9
+## S10
+Aufgabe
+Was für ein phonologischer Prozess liegt hier vor?
+
+1. fünf → [fʏmpf]
+2. gehen → [ge:n]
+3. Hans → [hants]
+4. Wald → [valt]
+5. Ufer
+6. Schickimicki
+7. Has’ma’n Euro?
+
+ 10
+## S11
+Aufgabe
+Was für ein phonologischer Prozess liegt hier vor?
+
+1. fünf → [fʏmpf]: Assimilation und Epenthese
+2. gehen → [ge:n]: Elision (Synkope)
+3. Hans → [hants]: Epenthese
+4. Wald → [valt]: Auslautverhärtung
+5. Ufer; Epenthese (Glottisschlag wird am Anfang des Worts
+hinzugefügt)
+6. Schickimicki: Dissimilation (Reduplikation)
+7. Has’ma’n Euro? Elision/Apokope
+
+ 11
+## S12
+Aufgabe
+Was ist das zugrundeliegende Phonem für Maus-Mäuse?
+
+o/s/
+o/z/
+
+ 12
+## S13
+SILBE
+## S14
+Phonotaktik
+
+• Die Phonotaktik gibt uns Regeln, die definieren welche
+ Möglichkeiten eine Sprache zur Laut- bzw.
+ Phonemkombination hat.
+• Sie klärt also, welche Laute wo in einer Silbe stehen können.
+• Um zu wissen, welche Kombinationen möglich sind, brauchen
+ wir Informationen über den Kontext.
+
+ 14
+## S15
+Silbe
+
+ 15
+## S16
+Silbe
+
+ 16
+## S17
+Silbe
+• Definition: Die Silbe ist die kleinste prosodische Einheit der
+ Sprache.
+• Sie enthält mindestens einen Silbengipfel (Nukleus), i.d.R
+ einen Vokal.
+• In den meisten Fällen gibt es zusätzlich einen Onset
+ (Ansatz).
+• Oftmals gibt es auch eine Koda.
+• Onset und Koda sind mit Konsonanten besetzt.
+• Struktur: Onset – Nukleus – Koda → Nukleus + Koda = Reim
+ 17
+## S18
+Die Silbe – Regeln
+
+Was gilt für den Ansatz?
+
+ • Silben mit komplexer Koda verlangen
+ einen einfachen Nukleus (ungespannter
+ Kurzvokal)!
+ • Silben mit komplexem Nukleus
+ verlangen keine oder maximal eine
+ einfache Koda!
+ • Ausnahme: koronale Obstruenten
+## S19
+Regeln der Silbe
+
+Prinzip der Ansatzmaximierung:
+→ So viel wie möglich gehört in den Onset, solange die
+Sonoritätsabfolge gewahrt bleibt.
+• Glottalverschluss:
+→ obligatorisch vor vokalischem Wortanfang im Deutschen
+Assimilation/Resyllabifizierung
+
+ 19
+## S20
+Silbe - Aufgabe
+Welche dieser Silben stellt die Silbe: Schmerz dar?
+## S21
+Silbe - Aufgabe
+ Welche dieser Silben stellt die Silbe: Schmerz dar?
+## S22
+Aufgabe
+Gibt es die folgende Silbe im Deutschen?
+[rmu:t]
+>> nein, weil es mit der Sonoraritätshierarchie bricht
+
+ 22
+## S23
+Aufgabe
+Was ist Sonorarität?
+
+Was sagt das Sonoraritätsprinzip über die
+Silbenstruktur aus?
+
+ 23
+## S24
+Sonorarität
+Sonorarität: Schallfülle/Klangfülle
+Sonoritätshierarchie:
+ • Vokale → Liquide → Nasale → Frikative → Plosive
+Silbenstruktur:
+• Prinzip: In der Silbe steigt die Sonorität zum Nukleus hin und fällt danach
+ wieder ab.
+→ Dies erlaubt Vorhersagen über mögliche und unmögliche Silben.
+ • Beispiel:
+ • krank → korrekt
+ • ntap → nicht möglich (abfallende Sonorität vor Nukleus)
+ 24
+## S25
+Sonoraritätshierachie
+
+ 25
+## S26
+Sonoraritätshierachie und
+ Silbenstruktur
+
+ 26
+## S27
+Aufgabe
+Welche Silben sind zulässig und welche nicht?
+ →Zeichne die Sonorität ein und begründe.
+[.amt.], [.halm.], [.atm.] und [.haml.]
+
+Was ist mit dem Wort ‚Spiel‘?
+
+ 27
+## S28
+Lösung
+Welche Silben sind zulässig und welche nicht?
+ →Zeichne die Sonorität ein und begründe.
+[.amt.] > eigentlich nur wenn vor Vokal glottaler Plosiv, [.halm.],
+[.atm.] und [.haml.]
+
+Was ist mit dem Wort ‚Spiel‘?
+
+ 28
+## S29
+Komplexität der Silbe
+
+• Silben mit komplexem Nukleus (Diphthong) → verlangen keine oder
+ maximal eine einfache Koda
+• Silben mit komplexer Koda → verlangen einen einfachen Nukleus
+ (ungespannter Kurzvokal)!
+• Ausnahme: Koronale Obstruenten ([s], [t]) dürfen überkomplexe
+ Reime bilden (gilt oft für Flexion).
+ • z. B. gehst, steigst
+
+ 29
+## S30
+Komplexe Onset und Koda-Kombinationen
+
+• Erlaubte komplexe Onsets:
+ • Obstruent + Sonorant: Blau, Klatsch, Flasche
+ • Plosiv + Nasal selten: knapp
+ • Plosiv + Frikativ (Affrikate): Pfau, Zunder
+ • Frikativ + Plosiv (nur mit [s/∫]): Skat, Spiel, Steuer
+
+ 30
+## S31
+Komplexe Onset und Koda-Kombinationen
+
+• Erlaubte komplexe Kodas:
+ • Sonorant + Obstruent: Berg, Bank, Hanf
+ • Liquid + Nasal: Halm, Film, Wurm
+ • Frikativ + Plosiv: Haft, Ast, Mist
+ • Affrikaten (pf…)
+
+ 31
+## S32
+Aufgabe
+• Bestimmt die Silbenstruktur der folgenden Wörter (transkribiere
+ vorher): Schiff, Traum, Kippe, Blume
+
+ 32
+## S33
+Zusammenfassung
+• In dieser Sitzung habt ihr gelernt:
+ • verschiedene phonologische Prozesse zu benennen und zu
+ analysieren
+ → Tilgung, Epenthese, Assimilation, Auslautverhärtung
+ • …die Silbenstruktur zu analysieren (Onset, Nukleus, Koda,
+ Reim),
+ • …das Sonoritätsprinzip zu verstehen,
+ • …komplexe Silben im Deutschen zu erkennen,
+ • …phonotaktische Unterschiede zwischen Sprachen zu
+ erklären.
+
+ 33
+## S34
+Zusammenfassung
+Merke:
+Phonologische Prozesse sind systematisch und sprechökonomisch motiviert –
+sie zeigen, wie Sprache strukturiert ist und dennoch Variation erlaubt.
+Silben strukturieren Lautfolgen, steuern Betonung und erlauben
+Generalisierungen über mögliche Lautkombinationen.
+
+ 34
+## S35
+Danke, dass ihr gekommen seid!
+Schönes Wochenende!
+Nächste Woche: Graphematik
+
+ 35

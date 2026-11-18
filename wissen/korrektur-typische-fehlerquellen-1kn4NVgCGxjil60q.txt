@@ -1,0 +1,101 @@
+# Korrektur – Typische Fehlerquellen.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb2
+Id: 1kn4NVgCGxjil60q2xX1ZZV0055ovA_nE
+## S1
+TYPISCHE FEHLERQUELLEN
+Rechtschreibung & Grammatik
+
+  Bitte achten Sie auf die Vorgabe von max. 5 Grammatik- bzw. Rechtschreibfehlern.
+ o Nicht 5 Grammatik und 5 Rechtschreibefehler erlaubt, sondern insgesamt 5.
+  Bitte lesen Sie sich am Ende Ihre Arbeit nochmals hinsichtlich Grammatik und
+ Rechtschreibung durch.
+  Hübsch wäre auch eine gelungene Aufteilung Ihres Textes mit Absätzen inkl.
+ Zwischenüberschriften, wobei dies keine Fehlerquelle wäre.
+
+Leerzeichenfehler
+
+  Fehlendes Leerzeichen nach S.
+ o S.123  S. 123
+  Fehlende Leerzeichen bei Trennung von Autoren
+ o (Kunter&Trautwein, 2013)  (Kunter & Trautwein, 2013)
+  Leerzeichen zu viel bei den Zitationsklammern
+ o ( Kunter & Trautwein, 2013 )  (Kunter & Trautwein, 2013)
+  Leerzeichen zu viel bei der Trennung von Doppelnamen mit Bindestrich
+ o Jan- Lukas oder Jan – Lukas  Jan-Lukas
+  Generell auf Leerzeichen achten, denn nach einem Komma folgt ein LZ, nach dem Punkt
+ eines Satzendes folgt ein LZ, nach einer „schließenden Klammer folgt ein LZ, […].
+  Leerzeichenfehler ist ein Grammatikfehler und kann zum Durchfallen führen.
+
+Deckblatt
+
+  Komplettes Fehlen des Deckblattes  gehört beim wissenschaftlichen Arbeiten immer dazu!
+  Kein Zeilenabstand auf dem Deckblatt
+  Fehlender, falscher oder unvollständiger Veranstaltungstitel.
+  Fehlen des Fachbereiches/falscher Fachbereich
+  Fehlen des Arbeitsbereiches/falscher Arbeitsbereich
+  Kopfzeile gehört nicht auf dem Deckblatt, sondern erst ab Seite 2.
+  Fächer fehlen (Ihre eigenen Fächer)
+  Falschschreibung der dozierenden Person
+  Private E-Mailadresse ist ein No-Go  weisen Sie Ihre Uni-Mailadresse aus.
+## S2
+ Halten Sie sich bitte an die Beispiel-Vorlage.
+
+Vollständige Angaben
+
+  Fehlen der Kopfzeile mit Name, Matrikelnummer und Datum (mehr übrigens nicht).
+  Fehlen einer Überschrift des Textes/der Arbeit ≠ Titel der Arbeit auf dem Deckblatt.
+
+Formalia
+
+  Fehlen des Blocksatzes
+  Fehlen des Zeilenabstandes
+  Zu große oder zu kleine Schriftgröße, typisch wäre 12er Schrift
+  Sie brauchen bei einem Essay kein Inhaltsverzeichnis! Lassen Sie es bitte weg.
+  Bitte auch nicht die Aufgabenstellung wiederholen.
+  Mehr als 2 Seiten geschrieben  1-2 Seiten heißt 1-2 Seiten und mehr.
+
+APA & Literaturverzeichnis
+
+Bitte arbeiten Sie absolut penibel bei der Formatierung von Zitationen und Literaturverzeichnissen.
+Es ist eine eigene Sprache und wird auch so gelesen. Achten Sie auf jede Kursivschreibung, auf jedes
+Komma und auf jeden Punkt…am besten legen Sie sich bei der Bearbeitung immer die APA Folien
+neben dran und gleichen die Einträge immer ab. Diese müssen dem Format nach immer so
+aussehen, wie in den Beispielen.
+
+  Achten Sie auf die Richtigschreibung der Autoren!
+  Vornamen der Autoren werden im Literaturverzeichnis immer abgekürzt gezeigt!
+  Bei jeglicher Art von Aufzählung, werden die Aufzählungseinheiten durch Kommata
+ getrennt, lediglich die letzte Einheit mit einem „und“ oder einem „&“.
+ o „und“ im Fließtext.
+ o „&“ in den Klammern im Fließtext und im LV.
+  In den Klammern im Fließtext gehören keine Vornamen  sondern nur Nachnamen!
+  Keine Orte der Verlage im Literaturverzeichnis nennen, sondern nur den Verlag.
+  Falsche Nutzung von Sekundärzitaten; am besten vermeiden .
+  Fehlende Angabe von Seitenzahlen bei direkten Zitaten.
+  Fehlerhafte Verwendung von „und“ sowie „&“.
+ o Im Fließtext immer „und“.
+ o In den Klammern und im LV immer „&“
+## S3
+ Korrekte Nutzung von „et al.“
+ o Erst ab 3 Autoren
+ o Korrekte Zeichensetzung davor, dazwischen und danach beachten.
+ o Im Literaturverzeichnis ein No-Go, da müssen alle Autoren gelistet werden.
+ Literaturverzeichnis beginnt nicht auf einer eigenen, sondern immer auf einer neuen Seite.
+ Literaturverzeichnis fehlt  wissenschaftliches Arbeiten bedingt immer L-Verzeichnis.
+ Literaturverzeichnis muss immer alphabetisch sortiert werden.
+ Nutzen von nur einem Autorennamen in den Zitationsklammern, obwohl es zwei Autoren
+ sind.
+ Quellen stehen im Literaturverzeichnis, aber nicht im Fließtext.
+ Quellen stehen im Fließtext, aber nicht im Literaturverzeichnis.
+ „S.“ fehlt beim Zitieren mit Seitenzahlen bei direkten Zitaten im Text.
+ Trennung der verschiedenen Quellenarten im L-Verzeichnis (Trennung nach Monographien,
+ Onlinequellen, etc.).
+ o Deshalb lernen Sie die korrekte Formatierung der einzelnen Einträge.
+ o Also bitte nicht in separate Quellenarten unterteilen.
+ o Also keine Subtitel verwenden.
+ Zitationsklammern gehören zu dem jeweiligen Satz und gehören somit vor das Satzende,
+ also vor den Punkt. Der Punkt des Satzendes folgt also nach der Z-Klammer.
+ o text text text text text text (Kunter & Trautwein, 2013).
+ o Eine Ausnahme gibt es, siehe APA Folien 12-14.
+ Zu wenig zitiert oder überhaupt nicht zitiert  wissenschaftliches Arbeiten = Zitieren!
+ o Jedes fremde, geistige Eigentum muss penibel zitiert werden.

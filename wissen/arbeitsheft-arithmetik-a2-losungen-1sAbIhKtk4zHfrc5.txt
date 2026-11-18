@@ -1,0 +1,1411 @@
+# Arbeitsheft Arithmetik (a2) – Lösungen.pdf
+Pfad: Claude/Material/G1 Arithmetik
+Id: 1sAbIhKtk4zHfrc57dnV4COVCnfgNqG6j
+## S1
+Arbeitsheft Arithmetik
+ Lösungen
+Ricarda Holland und Jessica Hoth
+
+ Version 1 - WiSe 25/26
+## S2
+Inhalte
+1 Einführung 3
+ 1.1 Grundlage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+ 1.2 Zur Arbeit mit dem vorliegenden Arbeitsheft zur Schularithmetik . . . . . . . . . . . . . 4
+
+2 Lösungen 6
+
+3 Lösungen - A1 6
+ 3.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+ 3.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+4 Lösungen – A2 7
+ 4.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+ 4.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+ 4.3 rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+
+5 Lösungen – B1 9
+ 5.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+ 5.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+ 5.3 rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+
+6 Lösungen – B2 12
+ 6.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+ 6.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+ 6.3 rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+a2
+7 Lösungen – C1
+ 7.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 7.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 7.3 rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8 Lösungen – C2
+ 8.1 natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 8.2 ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 8.3 rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+9 Impressum
+ 17
+ 17
+ 17
+ 18
+
+ 20
+ 20
+ 20
+ 20
+
+ 22
+
+ 2
+## S3
+1 Einführung
+
+ Intro
+1.1 Grundlage
+Die Arbeitshefte Arithmetik und Algebra entstammen dem Projekt a2 von Ricarda Holland, Carolin Wosch,
+Tobias Rolfes und Jessica Hoth.
+
+Hintergrund des Projekts:
+Vielen Studierenden fällt der Start in einen mathematikhaltigen Studiengang schwer. Das für die Uni-
+versität vorausgesetzte Schulwissen ist oftmals nicht mehr ausreichend präsent. Insbesondere in der
+Arithmetik und der Algebra treten vermehrt Schwierigkeiten auf. Dabei sind die arithmetischen und al-
+gebraischen Basiskompetenzen für alle weiteren mathematischen Teilgebiete und somit für ein erfol-
+greiches Studium von elementarer Bedeutung.
+Aus diesem Grund haben wir das Projekt a2 ins Leben gerufen, in welchem entsprechende Diagnosetests
+für die Schularithmetik und Schulalgebra und darauf abgestimmte Fördermaterialien entwickelt wur-
+den. Durch die enge Verzahnung zwischen Diagnostik und Förderung möchten wir Ihnen den Start in Ihr
+Studium erleichtern.
+Sie als Studierende sollen durch den Diagnosetest die Möglichkeit erhalten, ein individuelles Feedback in
+Bezug auf Ihre arithmetischen oder algebraischen Basiskompetenzen zu erhalten. Die Rückmeldung er-
+folgt dabei durch die Einordnung in eine Kompetenzstufe von A1 bis C2 (ähnlich wie beim Europäischen
+Referenzrahmen für Sprachen). Anhand dieses Feedbacks können Sie Ihr vorhandenes Wissen weiter
+festigen und mögliche Wissenslücken gezielter aufarbeiten.
+a2
+Für weitere Informationen und bei Fragen besuchen Sie unsere Webseite mathtest.de oder kontaktieren
+Sie uns über: kontakt@mathtest.de. Das vollständige Kompetenzstufenmodell können Sie ebenfalls auf
+unserer Homepage oder über den nachfolgenden QR-Code abrufen.
+
+ 3
+## S4
+1.2 Zur Arbeit mit dem vorliegenden Arbeitsheft zur Schularithmetik
+Intro
+
+ Das Arbeitsheft a2 Arithmetik bietet die Möglichkeit zur adaptiven Aufarbeitung schularithmetischer In-
+ halte. Sie finden Übungsmaterial, das empirisch validierten Kompetenzstufen zugeordnet wurde.
+
+ 1. Absolvieren des Diagnosetests für Zuordnung
+ zu einer der Kompetenzstufen A1–C2 (z. B. B2)
+
+ 2. Bearbeitung aller Inhaltsbereiche auf dieser Kompetenzstufe
+ (z. B. B2) (natürliche, ganze und rationale Zahlen)
+
+ 3. Bearbeitung aller Inhaltsbereiche auf der nächsthöheren Stufe
+ (z. B. C1)
+
+ 4. Erneute Absolvierung des Diagnosetests
+
+ Innerhalb einer Kompetenzstufe und pro Inhaltsbereich (Natürliche, Ganze, Rationale Zahlen) enthält
+ das Arbeitsheft folgende Elemente:
+
+ • Kompetenzbeschreibung am Anfang des Kapitels, sodass Ihnen die Inhalte der jeweiligen Kom-
+ petenzstufe bekannt sind
+ Kompetenzen
+a2 1
+ ...
+
+ • Merkkästen (mit einem Worked-Example)
+
+ Merkkasten
+ ...
+
+ • Übungsaufgaben
+ Lösen Sie die folgenden Übungsaufgaben.
+
+ a) ...
+ b) ...
+ c) ...
+ d) ...
+
+ – Smileys neben jeder Aufgabe zum Reflektieren der Bearbeitung
+
+ • Reflexionskästen mit Kompetenzbeschreibungen zur Selbsteinschätzung, sodass Sie Ihre Bear-
+ beitungen im Kapitel reflektieren können
+
+ Reflexionskasten
+ ...
+
+ 4
+## S5
+• Lösungen zum Kontrollieren Ihrer Bearbeitungen
+
+ Intro
+ • Merkseite mit einer Zusammenfassung der wichtigsten Begriffe, Regeln und Verfahren zum Nach-
+ sehen
+
+ Sollten Sie zusätzlich/nachträglich Diagnose- und Trainingsbedarf in der Algebra haben, erhalten
+Sie unter kontakt@mathtest.de weitere Informationen zum strukturgleichen Vorgehen wie in der Arith-
+metik.
+
+a2
+ 5
+## S6
+2 Lösungen
+Lösungen
+
+ Nachfolgend finden Sie die Lösungen zu den entsprechenden Aufgaben des Arbeitsheftes. Nutzen Sie
+ diese zur Kontrolle Ihrer Bearbeitung. Wenn Sie Schwierigkeiten haben, diese nachzuvollziehen, kon-
+ taktieren Sie uns oder nehmen Sie gerne einen der Präsenztermine wahr.
+
+ 3 Lösungen - A1
+ 3.1 natürliche Zahlen
+ 1 Hier wurde in Schritten die zweite Zahl in ihren Stellenwerten zur ersten addiert.
+
+ Es kann auch andere korrekte Vorgehensweisen geben.
+
+ a) 3 2 8 + 5 4 = 3 8 2 b) 5 6 4 + 1 7 = 5 8 1
+ 3 2 8 + 5 0 = 3 7 8 5 6 4 + 1 0 = 5 7 4
+ 3 7 8 + 4 = 3 8 2 5 7 4 + 7 = 5 8 1
+
+ d) 4 1 0 + 9 2 5 = 1 3 3 5
+ c) 7 4 8 + 3 6 = 7 8 4 4 1 0 + 9 0 0 = 1 3 1 0
+ 7 4 8 + 3 0 = 7 7 8 1 3 1 0 + 2 0 = 1 3 3 0
+ 7 7 8 + 6 = 7 8 4 1 3 1 0 + 5 = 1 3 3 5
+
+ a) 4 · 10, b) 4 + 4 + 4 + 4, c) 6 · 2,
+a2 3.2
+ 2
+
+ 3
+ d) 12 + 12 + 12 + 12 + 12 + 12 + 12 oder 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7
+
+ ganze Zahlen
+
+ a) -57, -55, b) -300, -298, c) -2, 0, d) -436, -434
+
+ 6
+## S7
+4 Lösungen – A2
+
+ Lösungen
+4.1 natürliche Zahlen
+ 1 a) 8 · 4 = 40, b) 4 · 4 = 16, c) 7 ·12 = 84, d) 16 · 10 = 160
+
+ 2 a) 65, b) 550, c) 3, d) 94
+
+ 3 a) 9, da 9 · 9 = 81, b) 6, da 6 · 7 = 42, c) 8, da 8 · 4 = 36, d) 7, da 7 · 8 = 56
+
+ 4
+
+a) 5 4 4 : 4 = 1 3 6 b) 1 8 9 : 9 = 2 1 c) 2 7 6 : 3 = 9 2 d) 2 7 6 : 3 = 9 2
+ 5 0 0 : 4 = 1 2 5 1 8 0 : 9 = 2 0 2 7 0 : 3 = 9 0 2 7 0 : 3 = 9 0
+ 4 4 : 4 = 1 1 9 : 9 = 1 6 : 3 = 2 6 : 3 = 2
+
+ 5
+
+ a) b) 1 7 c) d) 1 4 7
+ 5 2 0 + 3 4 9 2 9 2 2 + 5 3 7
+ + 3 9 1 + 1 4 + 9 9 9 + 3 6 8
+ 1 2 1 1 1 1 1 2
+ 9 1 1 3 8 0 1 9 2 1 1 0 5 2
+a2
+4.2
+ 6
+
+ 7
+ a) 35 : 7 + 9 · 10 = 5 + 90 = 450, b) (14 + 9) : 5 – 12 = 23 : 5 – 12 = 4,6 – 12 = -7,4,
+
+ c) 49 · 5 + (8 : 4 – 2) = 245 + (2 – 2) = 245 + 0 = 245,
+
+ d) 525 : (17 + 8) + 9 · 4 - (34 : 17) = 525 : 25 + 9 · 4 - 2 = 21 + 36 - 2 = 55
+
+ ganze Zahlen
+
+ a) 11.500.001, b) 2.345, c) 1.923.000, d) 24.937
+
+ 8 a) -22, b) 120
+
+ c)
+
+ -25 0 25 50 75
+
+ d)
+
+ -735 -720 -705 -690 -675 -660 -645 -630
+
+ 7
+## S8
+a) 2 > -5, b) -32 < 31, c) 700 > -800, d) -435 < 435
+Lösungen
+
+ 9
+
+ 10 a) -233, 518, 660, b) -3156, -1298, 5283, c) -3142, -1243, 1243, d) -11, -5, 14, 714
+
+ 4.3 rationale Zahlen
+ 11 a) 12 , b) 28 , c) 65 , d) 37
+
+ 12 a) 0,01 · 320 = 32, b) 0,5 · 94 = 47, c) 0,2 · 2300 = 460, d) 0,1 · 753,7 = 75,37
+
+a2
+ 8
+## S9
+5 Lösungen – B1
+
+ Lösungen
+5.1 natürliche Zahlen
+ 1 a) 17.312, b) 9.997.000.300, c) 24.381.603, d) 75.300.080
+
+ 2 a) 803.872.000.000, b) 83.090.004.200.030, c) 1.003.090.040.000, d) 72.030.703.040
+
+ 3 a) 253 + 37 = 290, b) 94 + 14 = 108, c) 26728 + 2743 = 29471, d) 997 + 415 = 1412
+
+ 4 a) 9300 + 20350 + 2340 = 31.990, b) 520 + 120 + 50 = 690, c) 2900 + 28300 + 3800 = 35.000,
+
+ d) 200 + 8300 + 200 = 8700
+ 5 a) 2049600 - 293700 - 2300 = 1753600, b) 4029500 - 3800 - 100 = 4025600,
+
+ c) 9832000 - 9000 - 9000 = 9814000 , d) 2400 - 1250 - 110 = 1040
+ 6
+
+ a) b)
+ 9 3 6 4 - 2 3 4 5 = 7 0 1 9 2 3 4 9 - 1 2 3 7 = 1 1 2 2
+ 9 0 0 0 - 2 0 0 0 = 7 0 0 0 2 0 0 0 - 1 0 0 0 = 1 0 0 0
+ 3 0 0 - 3 0 0 = 0 3 0 0 - 2 0 0 = 1 0 0
+ 6 0 - 4 0 = 2 0 4 0 - 3 0 = 1 0
+ 4 - 5 = - 1 9 - 7 = 2
+a2 7
+ c)
+ 5 8 2 5
+ 5 0 0 0
+ 8 0 0
+ 2 0
+ 5
+ -
+ -
+ -
+ -
+ -
+ 9 1 4 = 4 9 1 1
+ 0 = 5 0 0 0
+ 9 0 0 = - 1 0 0
+ 1 0 =
+ 4 =
+ 1 0
+ 1
+ d)
+ 7 6 3 9
+ 7 0 0 0
+ 6 0 0
+ 3 0
+ 9
+ - 1 4 0 8 = 6 2 3 1
+ - 1 0 0 0 = 6 0 0 0
+ -
+ -
+ -
+ 4 0 0 =
+ 0 =
+ 8 =
+ 2 0 0
+ 3 0
+ 1
+
+ a) 9 0 5 · 3 8 = 3 4 3 9 0 b)
+ 9 0 0 · 3 0 = 2 7 0 0 0 1 5 · 9 7 = 1 4 5 5
+ 9 0 0 · 8 = 7 2 0 0 1 0 · 9 7 = 9 7 0
+ 5 · 3 8 = 1 9 0 5 · 9 7 = 4 8 5
+
+ c) d)
+ 3 4 · 5 2 3 = 1 7 7 8 2 1 4 · 6 1 7 = 8 6 3 8
+ 3 0 · 5 2 0 = 1 5 6 0 0 1 0 · 6 1 7 = 6 1 7 0
+ 4 · 5 2 0 = 2 0 8 0 4 · 6 1 0 = 2 4 4 0
+ 3 4 · 3 = 1 0 2 4 · 7 = 2 8
+
+ 9
+## S10
+Lösungen
+
+ 8
+
+ a) 5 7 8 b) c) d)
+ - 2 8 2 3 1 4 5 6 9 4 8 7 3 2 8 4 7
+ 1 - 3 0 5 6 1 - 2 9 4 8 - 9 1 7
+ 2 9 6 1 1 1 1 1
+ 8 9 5 9 1 9 2 5 1 9 3 0
+
+ 5.2 ganze Zahlen
+
+ 9 a) -19723 < -17923, b) -12498 < -12489, c) -27542 > -56127, d) -25672 = -25672
+
+ 10 a) -2163, b) -169, c) -397, d) -10.411
+
+ 11 a) 32, b) 36, c) -90, d)-2166
+
+ 12 a) 1526, b) -8501, c) 72189, d)1142
+
+ 13 a) 437, b) 3360, c) 126, d) 900
+
+ 14 a) 5 R 2, b) 50 R 6, c) 12 R 2, d) -17 R 6
+a2 15
+
+ 16
+
+ 17
+ a) Quadratzahlen , b) - 10, c) -20, + 14, d) Fibonaccifolge (Addition der vorherigen zwei Folgeglieder)
+
+ a) ...100, 144, 196, 256, b) ...-14, -16, -9, -11, c) ...45, 25, 55, 35, d) ...-231, -202, -302, -273
+
+ a) 25 - 3 - (-3) = 25 - 3 + 3 = 25,
+
+ b) 310 + 230 · -24 + 8693 = 310 + (-5520) + 8693 = 3483,
+
+ c) - 168 - (-117) - 72 = -168 + 117 - 72 = -51 - 72 = -123,
+
+ d) 974 - 4 + (-63) = 907
+
+ 5.3 rationale Zahlen
+
+ 18 a) 15
+ 21
+ , b) 21
+ 72
+ , c) 15
+ 21
+ , d) 15
+ 21
+
+ 19 a) -16,6, b) -2,05, c) -249,5, d) 16,8
+
+ 20 a) 11,11, b) 9,76, c) 3,99, d) 184,01
+
+ 21 a) 12
+ 4
+ , b) 30
+ 17
+ , c) 707
+ 11
+ , d) 12
+ 17
+
+ 22 a) 114
+ 29
+ = 228
+ 58
+ , b) 15 = 60 , c) 57 = 155
+ 39 156 217
+ , d) 12 = 60
+ 40 200
+
+ 10
+## S11
+a) 10
+ 3
+ > 20
+ 2
+ , b) 100
+ 38
+ < 10
+ 4
+ , c) 6000 < 6000 , d) 100
+ 43
+ = 1000
+ 430
+
+ Lösungen
+23 1000 100
+
+24 a) 49 < 23 , b) 21 > 17
+ 8
+ , c) 26
+ 45
+ > 43
+ 80
+ , d) 12
+ 33
+ < 14
+ 6
+
+25 a) 35 > 36 , b) −20
+ 13
+ < −13
+ −20
+ , c) 14
+ 37
+ < 14
+ 36
+ , d) 232
+ 55
+ > 323
+ 55
+
+26 a) 8,65 > 8,56, b) 24,97346 > -3,2678, c) -67,4236 < 67,4236, d) -9,08 < -8,09
+
+27 a) -5,97; 0; 5,97, b) 9,34; 9,81; 10,28, c) 9; 9,4375; 9,875, d) 984,77; 985,12; 985,67;
+
+28 a) ≈ 1,2 + 2,8 + 5 = 9, b) ≈ 70 + 130 + 290 + 50 = 540, c) ≈ 4 + 1 + 1,5 = 6,5,
+
+ d) ≈ 90 + 120 + 180 + 90 + 220 = 700
+29 a) ≈ 3,8 - 1,2 - 1,5 = 1,1, b) ≈ 290 - 130 - 70 = 90, c) ≈ 2 - 1 - 500 = -497,
+
+ d) ≈ 520 - 90 - 120 - 180 = 130
+30 a) 7,14 + 4,86 = 12; b) 8,23 + 0,34 = 8,57; c) 57,2912 + 0,0023 = 57,2935; 890,96 + 42,89 = 933,85
+
+31
+
+ a) b) c) d)
+ ,
+ 4 3 7 1 5,6 8 2 3 8 6 5,5 7 3 6,4 2 8 9
+ + 3 4,3 1 6 4 + 0,8 6 3 4 + 8 7 9,3 2 + 3,6 4 2 8 9
+a2
+32
+
+33
+
+34
+
+35
+ 3 8,6 8 7 4
+
+ a) 0,25 = 100
+ 25
+
+ a) 4,2 % = 100
+ 4,2
+ = 14 , b) 83 = 1000
+ 375
+ 1 1
+ 6,5 4 5 7
+
+ a) 4 R 2, b) 4 R 3, c) 4 R 1, d) 4 R 2
+
+ = 0,375, c) 0,6 = 10
+
+ a) 13 = 0,3, b) 27 = 0,285714, c) 56 = 0,83, d) 11
+
+ = 0,042, b) 125 % = 125
+ 100
+ 4
+ 6
+
+ = 0,36
+ 1
+
+ = 1,25, c) 88,8 % = 88,8
+ 100
+ 1
+
+ 7
+ 1
+ 1 7 4 4,8 9
+
+ = 35 , d) 20 = 0,35
+ 1 1
+
+ = 0,888, d) 2,75 % = 2,75
+ 100
+ 1 1
+ 4 0,0 7 1 7 9
+
+ = 0,0275
+
+35 a) 0,5 % = 100
+ 0,5
+ = 0,005, b) 150 % = 150
+ 100
+ = 1,5, c) 100
+ 70
+ = 70 % , d) 80 %
+
+37 a) W = 100
+ 18
+ · 750 = 135, b) W = 100
+ 42
+ · 1,200 = 504, c) W = 100
+ 7,5
+ · 980 = 73,5, d) W = 62,5
+ 100
+ · 1,280 = 800
+
+ 11
+## S12
+6 Lösungen – B2
+Lösungen
+
+ 6.1 natürliche Zahlen
+ 1 a) 17, b) 122, c) 50, d) 21
+
+ 2
+
+ b)
+
+ a)
+
+ d)
+a2 3
+
+ 4
+ c)
+
+ a) 64400, b) 957600, c) 2396600, d) 13400
+
+ a) Fünfzehn Milliarden > Eine Millionen, b) fünfunddreißig > fünfundzwanzig,
+
+ c) dreizehntausend < dreißigtausend, d) eine Billiarden > eine Billionen
+ 5 a) 94316 > 4396, b) 36113 < 63113, c) 1346 < 7316, d) 9376 > 9375
+
+ 6 a) siebentausendunddrei > 703,
+
+ b) 1630721 = eine Million sechshunderdreißigtausendsiebenhunderteinundzwanzig,
+
+ c) achtzig Billionen > 800000000, d) 24000500000 > vierundzwanzig Millionen fünfhunderttausend
+ 7 a) 1215, b) 1188, c) 119, d) 819
+
+ 8 bspw. a) 5 · 21, b) 52 · 60, c) 25 · 27, d) 27 · 70
+
+ 12
+## S13
+Lösungen
+9
+
+ a) 2 5 5 : 1 5 = 1 7 b) 3 6 8 : 8 = 4 6
+ - 1 5 - 3 2
+ 1 0 5 4 8
+ - 1 0 5 - 4 8
+ 0 0
+
+ c) 5 1 2 : 1 6 = 3 2 d) 7 3 5 : 2 1 = 3 2
+ - 4 8 - 6 3
+ 3 2 1 0 5
+ - 3 2 - 1 0 5
+ 0 0
+
+10 a) 120 + 290 + 400 = 810, b) 80 + 150 + 290 = 520, c) 300 + 500 + 200 = 1000, d) 100 + 100 + 300 = 400
+
+11 a) 800 - 250 - 400 = 150, b) 600 - 100 - 300 = 200, c) 700 - 300 - 200 = 500, d) 500 - 200 - 100 = 200
+
+12 a) 250, b) 250, c) 2000, d) 125
+
+13 a) . .. 450, 400, 350, 300, 250; b) ...1, -24, -49, -74, -99; c) ...-27, -85, -143, -201, -259;
+
+ d) .. .43, 33, 23, 13, 3
+a2
+14
+
+15
+ a) . .. 231, 322, 272, 363, 313; b) ...235, 305, 270, 340, 305; c) ...3644, 3323, 4401, 4080, 5158;
+
+ d) .. .112, 149, 86, 123, 60
+
+ 1000, 500, 250, 125
+
+ 101, 103, 105, 107
+ Verdopplung
+
+ + 7 und - 12
+
+ 2, 4, 8, 16 Halbierung
+
+ 700, 707, 695, 702 ungerade Zahlen ab 100
+
+16 a) (12 + 8) · (12-7), b) 9 · 7 + 30 -5, c) 113 - 7 · 6, d) (9 + 4 + 2) · 60 : 12
+
+17 a) 618, b) 201, c) 239, d) 71
+
+ 13
+## S14
+a) 12 + 60 = 72 , b) 20 - 6 + 16 = 30 , c) 140 + 9 = 149, d) 5 - 12 = -7
+Lösungen
+
+ 18
+
+ 19 a) 50 - 4 = 46, b) 75 - 20 = 55, c) 75 - (37 - 10) - 3 = 75 - 27 - 3 = 45, d) 77 - 20 - 48 = 9
+
+ 20 a) 25 · (-40 - 60) = 25 · -100 = -2500, b) (-12) · 70 + (-12) · (-30) = -840 + 360 = -480,
+
+ c) (20 + (-10)) · 18 = 10 · 18 = 180, d) (-8) · 50 - (-8) · 10 = -400 - (-80) = -400 + 80 = -320
+
+ 6.2 ganze Zahlen
+
+ 21 a) a) 5 R 2, b) 50 R 6, c) 12 R 2, d) -18 R 6
+
+ 22 a) 96 : 8 = 12, b) 408: 12 = 34, c) 988 : 19 = 52, d) 450 : 25 = 18
+
+ 23 a) -1, -4, -7, -10, - 13, -16, b) -54, -43, -32, -21, -10, 1,
+
+ c) -391, -415, -439, -463, -487, -511; d) -637, -578, -519, -460, -401, -342
+ 24 a) ggT(12, 38) = 2, b) ggT(75, 65) = 5, c) ggT(336, 252) = 84, d) ggT(462, 847) = 77
+
+ 25 a) -96 · 5 = -480, b) -100 · (-3) = 300, c) -200 · 6 = -1200, d) 63 · 11 = 693
+a2 26
+
+ 27
+ a) 500 - 300 + (-20) = 500 - 300 - 20 = 180, b) (-20) + 320 - 9 = 291,
+
+ c) 1000 - 50 + 3 = 953, d) -150 + 4 = -146
+ a) (100 - 50) + 300 = 50 + 300 = 350,
+
+ b) (-50) + (-100) = -150,
+
+ c) (75 + 25) + (400 + (-300)) = 100 + 100 = 200,
+
+ d) (-400) + 100 = -300
+ 28 a) 1000 : (-2) = -500, b) (-100) : (-2) = 50, c) (-200) : 10 = -20, d) (-100) : (-5) = 20
+
+ 29 a) 300 · (-2) = -600, b) (-200) : 5 + (-20) = -40 - 20 = -60, c) 200 - 50 = 150,
+
+ d) (-400) · (-1) + 50 = 400 + 50 = 450
+ 30 a) (-39) · 2 + 9 · 2 = ((-39) + 9) · 2,
+
+ b) (-19) + (-38) + (-41) = (-41) + (-19) + (-38),
+
+ c) (14 - (-39)) · 10 = 14 · 10 - (-39) · 10,
+
+ d) 125 · 420 · (-8) = (-8) · 125 · 420
+
+ 14
+## S15
+6.3 rationale Zahlen
+
+ Lösungen
+ 31
+
+ a) 78 b) 24 c) 95 d) 14
+ 1
+
+ 32 a) 14·9
+ 7·9
+ = 126
+ 63
+ , b) 100·34
+ 16·24
+ = 3400
+ 544
+ , c) 8·13
+ 9·13
+ = 117
+ 104
+ , d) 12·102
+ 4·102
+ = 1246
+ 408
+
+ 33 a) mit 2310: 23 , b) mit 644: 32 , c) mit 312: 34 , d) mit 210: 57
+
+ 34 a) − 27
+ 30
+ < − 38
+ 31
+ , b) 652
+ 482
+ > 752
+ 346
+ , c) 46
+ 9
+ > 64
+ 9
+ , d) 1246
+ 408
+ = 32
+ 92
+
+ 35 a) -14,345; -14,234; 14;
+
+ b) -54,1; 54,1; 3648,234;
+
+ c) 215,124; 451,235; 643,36;
+
+ d) -125,2; 215,2; 512,2
+ 36 a) − 48 = − 21 , b) 21
+ 6
+ = 27 , c) 25
+ 70
+ = 14
+ 5
+ , d) 21
+ 45
+ = 15
+ 7
+
+ 37 a) 3·5
+ 4·6
+ = 15
+ 24
+ = 58 , b) 9·5
+ 7·2
+ = 14
+ 45
+ , c) 12·11
+ 11·6
+ = 132
+ 66
+ = 12 , d) 15·10
+ 8·3
+ = 150
+ 24
+ = 25
+ 4
+a2
+ 38
+
+ 39
+
+ 40
+
+ 41
+ a) 25,2; b) 52,65; c) 11; d) 50,904
+
+ a) 25 · 19 = 7,6, b) 18 · 23 = 12
+ 1
+ , c) 113
+ 81
+ 18
+ · 226 = 19 , d) 20
+ 14 9
+ · 16 = 160
+ 63
+
+ a) 4,5 : 3 = 1,5 (Hilfe: 45 : 3 = 15); b) 6,4 : 4 = 1,6 (Hilfe: 64 : 4 = 16);
+
+ c) 7,2 : 2 = 3,6 (Hilfe: 72 : 2 = 36); d) 9,6 : 6 = 1,6 (Hilfe: 96 : 6 = 16)
+ a) 7,2 : 1,2 = 6 (Hilfe: 72 : 12 = 6); b) 5,6 : 0,7 = 8 (Hilfe: 56 : 7 = 8);
+
+ c) 1,17 : 1,3 = 0,9 (Hilfe: 117 : 13 = 9); d) 16,8 : 1,4 = 12 (Hilfe: 168 : 14 = 12)
+ 42 a) 56 · 32 = 45 , b) 78 · 41 = 72 , c) 10
+ 9
+ · 35 = 32 , d) 23 · 95 = 56
+
+ 43
+
+ 7,8 · 1,9 9 6 3 · 4 7 5
+ a) b) 5,2 2 · 2,4 4 c) 7 8 d) 2 5 2
+ 4,5 · 3,6 1 0 4 4 7 0 2 4 4 1
+ 1 3 5 2 0 8 8 7 0 2 3 1 5
+ 2 7 0 2 0 8 8 1 5 ,5 2 2 2 9,9 2 5
+ 1 6,2 0 1 2,7 4 8 8
+
+ 15
+## S16
+Lösungen
+
+ 44
+ a) Der Quotient ergibt die periodische Dezimalzahl 8, 016, dieser Fehler wird in Version 2 korrigiert.
+
+ b)
+
+ 1 2,6 : 0,2 1 = 6 0
+ - 1 2,6
+ 0
+
+ c) 7,5 3 1 : 2,5 = 3,0 1 2 4 d)
+ - 7,5
+ 0,0 3 0,6 3 : 0,9 = 0,7
+ - 0,0 3 - 0,6 3
+ 0 0
+
+ 45 a) 8 · 4 = 32; b) 5,5 · 4 = 22; c) 6,5 · 2,5 = 16,25; d) 8 · 5 = 40
+
+ 46 a) 49 , b) − 35
+ 6
+ , c) − 216
+ 35
+ , d)− 55
+ 9
+
+ 47 a) 12 · 34 = 83 ,
+
+ b) − 49 + 13 = − 19 ,
+
+ c) 10
+ 7
+ : 10
+ 1
+ = 7,
+a2 48
+
+ 49
+ d) 21
+ 8
+ + 56 = 14
+ 17
+
+ a) kein Assoziativgesetz,
+
+ b) ( 13 + 23 ) + 43 = 31 + ( 23 + 43 ),
+
+ c) kein Assoziativgesetz,
+
+ d) ( 58 · 52 ) · 24
+ a) 34 · ( 52 + 10
+ 1
+ 4
+ = 85 · ( 25 · 34 )
+ ) = 34 · 52 + 34 · 10
+ 1
+ ,
+
+ b) kein Distributivgesetz,
+
+ c) − 56 · 37 + 56 · 37 = (− 56 + 56 ) · 73 ,
+
+ d) ( 43 + 56 ) · 12 = 12 · 34 + 12 · 56
+ 50 a) 0,6 = 100
+ 60
+ = 60 %, b) 0,025 = 1000
+ 25
+ = 25 %, c) 1,2 = 120
+ 100
+ = 120 % , d)0,8965 = 8965
+ 1000
+ = 89,65 %
+
+ 51 a) 2,75 = 275
+ 10
+ = 55
+ 2
+ , b) 1,2 = 12
+ 10
+ = 65 , c) 0,63 = 100
+ 63
+ , d) 4,02 = 100
+ 402
+ = 201
+ 50
+
+ 52 a) 58 = 1000
+ 6
+ = 0,625, b) 1000
+ 7
+ = 0,007, c) 59 = 18
+ 10
+ = 1,8, d) 11
+ 20
+ = 100
+ 55
+ = 0,55
+
+ 16
+## S17
+7 Lösungen – C1
+
+ Lösungen
+7.1 natürliche Zahlen
+
+ 1 a) 720 und 730, b) 990 und 1000, c) 110 und 130, d) 490 und 510
+
+ 2 a) 259, b) 86.410, c) 233.789, d) 9.811.100
+
+ 3 a) 700.050.000 < sechs Milliarden fünfzigtausend, b) dreiundsiebzig Billionen > 6.300.000.000.000,
+
+ c) 102.000.000.000.000.000 = einhundertzwei Billiarden,
+
+ d) drei Trillionen zweitausendeinundachtzig < 3.000.000.000.000.002.181
+ 4 a) 9255000, b) 45208000, c) 1056000, d) 7651000
+
+ 5 a) 5 + 52 = 57, b) 1750 + 89 - 12 = 1827, c) 14 + 64 +320 = 398, d) 135 - 27 + 20 = 128
+
+ 6 a) (5 + 13) · 4 = 18 · 4 = 72, b) 250 · (96 - 12) = 250 · 84 = 21000, c) 22 : 2 · 336 = 11 · 336 = 3696,
+
+ d) 355 - (96 + 12) : 18 = 355 - 108 : 18 = 355 - 6 = 349
+ 7 a) Assoziativgesetz, b) Distributivgesetz, c) Assoziativgesetz, d) Kommutativgesetz
+
+ 8 a) 125 · 8 - 40 · 8 = 1000 - 320 = 680, b) (47 + 3) · 5 = 50 · 5 = 250, c) 20 · 22 = 440,
+a2
+7.2
+
+ 10
+ 9
+ d) 3 · (44 - 23) = 3 · 21 = 63
+
+ ganze Zahlen
+
+ a) a) -161, b) 13, c) -2417 , d) -1
+
+ a) siebzehn Billionen siebenhundertausend < sieben Billiarden,
+
+ b) siebenundvierzigtausend < sieben Millionen vierhundertausend,
+
+ c) Fünfhundertfünfundfünfzigtausend > Fünfhundertfünfzigtausend,
+
+ d) Vierzig Millionen dreihunderttausend > Vierzehn Millionen dreihunderttausendfünfhundert
+ 11 a) -17, -34, b) -1, -13, c) -106, -93, d) -1, -4, 16
+
+ 12 a) ggT (17, 9, 21) = 1, b) ggT(70, 12, 4) = 2, c) ggT(480, 18, 24) = 6, d) ggT(48, 72, 120) = 24
+
+ 13 a) kgV(175, 20) = 700, b) kgV(55, 50) = 550, c) kgV(300, 15) = 300, d) kgV(28,63) = 252
+
+ 14 a) Assoziativgesetz, b) Kommutativgesetz, c) Assoziativgesetz, d) Kommutativgesetz
+
+ 17
+## S18
+7.3 rationale Zahlen
+Lösungen
+
+ 15 a) -0,75; b) -17,5; c) -0,22; d) -9,885
+
+ 16 a) 56:8
+ 72:8
+ = 89 , b) 126:42
+ 84:42
+ = 23 , c) 132:44
+ 88:44
+ = 32 , d) 1380:115
+ 4255:115
+ = 12
+ 37
+
+ 17 a) 21
+ 28
+ , b) 14
+ 7
+ , c) 12
+ 20
+ , d) 84
+ 96
+
+ 18 a) 17
+ 4
+ > 19
+ 5
+ , b) 22
+ 2
+ = 22
+ 2
+ , c) 56 > 79 , d) 34 > 58
+
+ 19 a) Ja, b) Nein, c) Nein, d) Ja
+
+ 20 a) 45 - 20 + 8 = 25 + 8 = 33, b) 7 · 4 - 11 = 28 - 11 = 17,
+
+ c) 4 + 3 · 5 = 4 + 15 = 19, d) 100 - 50 · 2 = 100 - 100 = 0
+ 21 a) 78 · 21 = 14
+ 8
+ = 78 , b) 56 · 34 = 20
+ 18
+ = 10
+ 9
+ , c) 10
+ 9
+ · 35 = 45
+ 30
+ = 32 , d) 23 · 94 = 12
+ 18
+ = 23
+
+ 22 a) 38 - 78 = − 48 , b) 135
+ 92
+ - 107
+ 135
+ = − 135
+ 15
+ , c) 11 - 23 = − 12
+ 12 12 12
+ = -1, d) 34
+ 4
+ - 34
+ 21
+ = − 21
+
+ 23
+
+ a) b) c) d) 1 2,7 5
+ 1 0,0 3 9,2 5 1 1,6 0 - 4,3 8
+ - 7,6 8 - 4,9 7 - 8,7 5 - 2,9 6
+a2 24
+
+ a)
+ 1
+
+ 3,6 · 2,4
+ 7 2
+ 1 4 4
+ 1
+ 2,3 5
+ 1
+
+ b)
+ 1
+ 4,2 8
+
+ 5,2 5 · 1,3
+ 5 2 5
+ 1 5 7 5
+ 1
+
+ 1
+ c)
+ 7,8 · 0,6 5
+ 0
+ 4 6 8
+ 3 9 0
+ 1
+ 1
+ 2,8 5
+
+ 1
+ 1
+
+ d)
+ 1 1
+
+ 4,0 2 · 3,6
+ 1 2 0 6
+ 2 4 1 2
+ 1
+ 5,4 1
+
+ 8,6 4 6,8 2 5 5,0 7 0 1 4,4 7 2
+
+ 25 a) 16
+ 5
+ + 10
+ 5
+ - 17
+ 10
+ = 32 - 12 = 10
+ 10 10
+ 20
+ = 2 , b) 78 · 25 + 34 = 16
+ 35
+ + 12
+ 16
+ = 47
+ 16
+ ,
+
+ c) 21
+ 5
+ - 34 · 85 = 84 - 24 = 60
+ 20 20 20
+ = 3, d) 12
+ 5
+ + 35 - 56 · 23 = 12
+ 5
+ + 35 - 45 = · 11
+ 5
+
+ 26 a) ( 10
+ 4
+ + 34 ) · 56 - 52 = 13
+ 4
+ · 65 - 52 = 39 - 4 = 35
+ 10 10 10
+ = 27 ,
+
+ b) ( 24
+ 5
+ - 25 ) + ( 85 · 34 = 22
+ 5
+ + 65 = 28
+ 5
+ ,
+
+ c) ( 16
+ 5
+ + 32 ) · ( 32 - 15 ) = ( 32
+ 10
+ + 10
+ 15
+ ) · ( 10 - 3 ) = 47
+ 15 15
+ · 7 = 150
+ 10 15
+ 329
+ ,
+
+ d) (( 51 - 5 ) · 10
+ 10 10
+ 9
+ ) + 10
+ 4
+ = 46
+ 10
+ ) · 10
+ 9
+ + 10
+ 4
+ = 207
+ 50
+ + 50
+ 20
+ = 227
+ 50
+
+ 18
+## S19
+a) 13 = 3, 3 %, b) 37,5 % = 1000
+ 375
+ , c) , 17 = 14, 2857 %, d) 41,04 % = 10000
+ 4101
+
+ Lösungen
+27
+
+28 a) 1300 · 0,125 = 162,5, b) 875 · 0,148 = 129,5, c) 3800 · 0,0725 = 275,5, d) 250 · 1,123 = 280,75
+
+29 a) 59 · 22
+ 2
+ · 97 = 95 · 97 · 22
+ 2
+ = 57 · 11 = 55
+ 7
+ ,
+
+ b) 25
+ 4
+ + 16
+ 37
+ + 20
+ 50
+ 4
+ = 25 + 20
+ 50
+ + 16
+ 37
+ 14
+ = 25 + 16
+ 37
+ = 918
+ 925
+ ,
+
+ c) 17 · 55 · 8 = 12
+ 12 34 13
+ 17
+ · 13
+ 8
+ · 34
+ 55
+ = 34 · 55 = 39
+ 39 34
+ 55
+ ,
+
+ d) 18 + 15 + (− 75 ) = (− 57 ) + 15 + 18 = − 56 + 18 = − 48
+ 40
+ + 40
+ 5
+ = − 40
+ 43
+
+a2
+ 19
+## S20
+8 Lösungen – C2
+Lösungen
+
+ 8.1 natürliche Zahlen
+ 1 a) 74.500, b) 7.494.999, c) 938.450, d) 27.500.000
+
+ 2 a) 21 · 3 · 3 · 5 · 19 = 63 · 15 · 19,
+
+ b) 21 · 3 · 3 · 9 · 6 = 21 · 9 · 54,
+
+ c) 25 · 70 · 4 = 5 · 5 · 5 · 7 · 2 · 2 · 2,
+
+ d) 23 · 42 = 23 · 3 · 7 · 2
+ 3 a) 8 · 73 = (8 · 70) + (8 · 3) = 560 + 24 = 584, b) 94 · 20 = (90 · 20) + (4 · 20) = 1800 + 80 = 1.880,
+
+ c) 17 · 9 + 3 · 9 = (17 + 3) · 9 = 20 · 9 = 180,
+
+ d) 38 · 44 + 2 · 44 = (38 + 2) · 44 = 40 · 44 = 1760
+ 4 a) 76 + 267 + 24 = 76 + 24 + 267 = 100 + 267 = 367,
+
+ b) 4 · 39 · 25 = 4 · 25 · 39 = 100 · 39 = 3.900,
+
+ c) 47 + 88 + 12 = 88 + 12 + 47 = 100 + 47 = 147,
+a2 8.2
+
+ 5
+ d) 250 · 37 · 8 = 250 · 8 · 37 = 2000 · 37 = 74000
+
+ ganze Zahlen
+
+ a) 144 = 2 · 2 · 2 · 2 · 3 · 3 = 24 · 32 , 72 = 2· 2 · 2 · 3 · 3 = 23 · 32 , kgV (144, 72) = 24 · 32 = 144,
+
+ b) 3 und 2 sind Primzahlen, 120 = 2 · 2 · 2 · 3 · 5 = 23 · 31 · 51 , 60 = 2· 2 · 3 · 5 = 22 · 31 · 51 ,
+ kgV(3, 120, 60, 2) = 23 · 3 · 5 = 120,
+
+ c) 5 ist eine Primzahl, 12 = 2 · 2 · 3, 21 = 3 · 7, 8 = 2 · 2 · 2, kgV(12, 21, 8, 5) = 2 · 2 · 2 · 3 · 5 · 7 = 840
+
+ d) 35 = 5 · 7, 7 und 11 sind Primzahlen, 45 = 5 · 3 · 3 = 5 · 32 , kgV (35, 7, 11, 45) = 5· 7 · 11 · 32 = 3465
+
+ 8.3 rationale Zahlen
+ 6 a) − 96
+ 2
+ , b) 16
+ 3
+ , c) − 11
+ 50
+ , d)− 24
+ 7
+
+ 7 a) 14
+ 6
+ = 37 , b) 11
+ 16
+ , c) 18
+ 36
+ = 21 , d) 22
+ 54
+ = 11
+ 27
+
+ 8 a) 7.408,372, b) 10, c) 179,541, d) - 0,042
+
+ 9 a) 13,5 : 4,5 = 3, da 135 : 45 = 3,
+
+ 20
+## S21
+b) -0,9 : 0,6 = -1,5, da -9 : 6 = -1,5,
+
+ Lösungen
+ c) 4,8 : 3,2 = 1,5, da 48 : 32 = 1,5,
+
+ d) 31,0625 : 1,75 = 17,5, da 3106,25 : 175 = 17,5
+10 a) 39
+ 5
+ · 45 = 39
+ 4
+ = 19 , b) 10
+ 7
+ + 12 = 10
+ 7
+ + 10
+ 5
+ = 10 = 5 , c) 12
+ 12 6 9
+ + 12
+ 10
+ - 12
+ 8
+ = 11
+ 12
+ ,
+
+ d) 18 + 7,32 : 4 = 0,125 + 7,32 : 4 = 0,125 + 1,83 = 1,955
+11 a) ( 15
+ 20
+ + 20
+ 8
+ ) – ( 36 + 56 ) = 20 - 6 = 138
+ 23 8
+ - 160 = − 120
+ 120 120
+ 22
+ = − 11
+ 60
+ ,
+
+ b) 10
+ 7
+ – ( 35 + 23 ) = 10
+ 7
+ – ( 15
+ 9
+ + 15
+ 10
+ ) = 10
+ 7
+ - 15
+ 19
+ = 21 - 38 = − 30
+ 30 30
+ 17
+ ,
+
+ c) ( 65 (− 25 + 35 )) · 23 = 65 · 51 · 23 = 12
+ 75
+ = 25
+ 4
+ ,
+
+ d) 15
+ 39
+ · ( 15
+ 10
+ - 15
+ 3
+ ) + 23 = 39
+ 15 7
+ · 15 + 23 = 39
+ 7
+ + 23 = 39
+ 15
+ + 26
+ 39
+ = 41
+ 39
+
+12 a) (-0,2 + 51 ) + 12
+ 5
+ = 0 + 12
+ 5
+ = 12
+ 5
+ ,
+
+ b) 91 · (8 · (-0,125)) = 91 · (-1) = − 19 ,
+
+ c) (14, 78 + (-5,28)) + 6,5 = 9,5 + 6,5 = 16,
+
+ d) 35 · 25 · 4 = 35 · (25 · 4) = 35 · 100 = 3500
+13 a) 0, 27 = 27 = 11
+ 3
+ , da 100x = 27, 27 und 100x – x = 27, 27 - 0, 27, sodass 99x = 27,
+a2
+14
+
+15
+ 99
+
+ b) 0, 6 = 69 = 23 , da 10x = 6, 6 und 10x – x = 6, 6 - 0, 6, sodass 9x = 6,
+
+ c) 0, 54 = 54
+ 99
+
+ d) 0, 07 = 99
+ 7
+
+ a) 0,37 = 100
+ 37
+ = 11
+ 6
+ , da 100x = 54, 54 und 100x – x = 54, 54 - 0, 54, sodass 99x = 54,
+
+ , da 100x = 7, 07 und 100x - x = 7, 07 - 0, 07, sodass 99x = 7
+ , b) 0,06 = 100
+ 6
+ = 50
+ 3
+ , c) 0,0022 = 10000
+
+ a) 980 : 560 = 1,75 und damit 175 %,
+
+ b) 444 : 37 = 12 und damit 1200 %,
+ 22
+ = 5000
+ 11
+ , d) 1,19 = 100
+ 119
+
+ c) 106,6 : 82 = 1,3 und damit 130 %,
+
+ d) 0,1468 : 1468 = 0,0001 und damit 0,01 %
+
+ 21
+## S22
+9 Impressum
+Impressum
+
+a2 2025 Holland, Wosch, Rolfes, Hoth
+
+ Illustration: Ricarda Holland und Carolin Wosch
+ Herausgebende: Ricarda Holland, Carolin Wosch, Tobias Rolfes und Jessica Hoth
+ Das Arbeitsheft und alle seine Teile, einschließlich Texte und Grafiken, unterliegen dem
+ Urheberrecht.
+ Jegliche Nutzung bedarf der ausdrücklichen Zustimmung des/der Rechteinhabers/Rechteinhaberin.
+ Nehmen Sie hierfür Kontakt auf über: kontakt@mathtest.de.
+ Druck Version 1/Jahr 2025
+
+ 22

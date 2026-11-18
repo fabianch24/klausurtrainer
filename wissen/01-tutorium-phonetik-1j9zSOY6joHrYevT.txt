@@ -1,0 +1,340 @@
+# 01. Tutorium – Phonetik.pdf
+Pfad: Claude/Material/FW1 Sprachwissenschaft/Tutorium
+Id: 1j9zSOY6joHrYevTXxd5UTtkV0JrJ8cjo
+## S1
+Phonetik
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026/27
+ 1
+## S2
+Allgemeine Infos
+• Tutorin: Julia Weiß (sie/ihre)
+• Mail: julweiss@lingua.uni-frankfurt.de
+• Termin: donnerstags 10-12 c.t., Seminarhaus 2.106 (Westend)
+• Tutorium ist für alle Personen (auch Lehramt) offen, für
+ Germanistikstudierende aber verpflichtend (egal ob HF oder NF)
+• Max. ca. drei Mal fehlen (müsst euch nicht vorher abmelden), bei
+ weiterem Fehlen Attest nötig, Zusatzleistung möglich
+
+ 2
+## S3
+Allgemeine Infos
+• Tutoriumsablauf:
+ • Beantwortung von euren Fragen
+ • Wiederholung der Inhalte
+ • Übung mit teils sehr klausurnahen Aufgaben
+ • Bitte aktive Teilnahme!
+• Material wird auf Olat hochgeladen (Tutorium-Ordner)
+• Vor der Sitzung werden Rohfolien (keine Lösungen, für euch zur
+ Bearbeitung) reingestellt, nach der Sitzung noch die Lösungen
+
+ 3
+## S4
+Allgemeine Infos
+• Es ist vollkommen okay, Fehler zu machen oder
+ auch nochmal nachzufragen, wenn ihr etwas
+ nicht versteht!
+• Jede inhaltsbezogene Frage hat hier einen Platz!
+ Keine ist zu banal!
+• Wir sind hier, um zu lernen! Niemand weiß alles
+ und das erwarte ich von euch auch nicht! 4
+## S5
+Allgemeine Infos
+
+ Vorlesung Seminar
+
+ Klausur Klausur
+
+ Tutorium
+
+ 5
+ WiSe SoSe
+## S6
+Fragen?
+ 6
+## S7
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• die drei Teilbereiche der Phonetik (artikulatorisch, akustisch, auditiv)
+ benennen und beschreiben.
+• die Phasen der Lautbildung (Initiation, Phonation, Artikulation)
+ nachvollziehen.
+• die wichtigsten Artikulationsorte und -arten im Deutschen identifizieren und
+ Beispiele nennen.
+• die Unterschiede zwischen Konsonanten und Vokalen erklären.
+• mit IPA-Zeichen vertraut umgehen (z. B. [p], [ʃ], [aː]).
+
+ 7
+## S8
+- untersucht die Rolle der Laute im
+ Sprachsystem im Hinblick auf ihre
+ bedeutungsunterscheidende Funktion.
+ - Geisteswissenschaftlich orientiert
+
+- untersucht die messbaren
+physiologischen
+und physikalischen
+Eigenschaften der Laute.
+- Damit ist die Phonetik eher
+naturwissenschaftlich
+orientiert
+
+ 8
+## S9
+Bausteine
+
+ 9
+## S10
+Phonetik
+Wie wird ein Laut gebildet?
+Wie lassen sich Laute klassifizieren?
+
+ 10
+## S11
+Teilbereiche der Phonetik
+
+• Artikulatorische Phonetik
+ • Bildung der Laute durch Sprechorgane
+• Akustische Phonetik
+ • Physikalische Eigenschaften des Sprachschalls
+• Auditive Phonetik
+ • Wahrnehmung der Laute durch das Ohr und das Gehirn
+
+ 11
+## S12
+Aufgabe
+Welche Subprozesse der Lautbildung gibt es?
+
+Was ist die Glottis und welche Rolle spielt sie in der Lautbildung?
+
+ 12
+## S13
+Welche Subprozesse der Lautbildung gibt es?
+
+• Initiation (Ausatmung): Erzeugung eines
+ Luftstroms
+• Phonation (Stimmgebung):
+ Stimmbänder erzeugen Schwingungen
+ im Kehlkopf (Larynx)
+• Artikulation: Modifikation des
+ Luftstroms im Ansatzrohr (Mund-,
+ Nasenraum)
+
+ 13
+## S14
+Was ist die Glottis und welche Rolle spielt sie
+ in der Lautbildung?
+• Die Glottis (Stimmritze) ist die Öffnung zwischen den Stimmlippen, die
+ durch die Stimmbänder verändert wird. Sie ist unter anderem für die
+ Stimmbildung zuständig.
+• Insbesondere der Unterschied zwischen Vokalen und Konsonanten
+ findet sich hier begründet
+
+ 14
+## S15
+Artikulatoren
+
+• Nennt je einen aktiven und einen passiven Artikulator!
+
+ 15
+## S16
+Artikulatoren
+Aktive Artikulatoren = bewegliche • Passive Artikulatoren,
+Organe unbewegliche Organe, gegen die
+ die aktiven Artikulatoren bewegt
+ werden
+• Unterlippe (labium - labial), • Oberlippe (labium - labial),
+• Zunge (lingua - lingual), • Zähne (dentes - dental),
+• Zungenspitze (apex - apikal), • Alveolen/Zahntaschen (alveolar),
+• Zungenkranz (korona - koronal), • harter Gaumen (palatum - palatal),
+• Zungenblatt (lamina - laminal), • weicher Gaumen (velum - velar),
+• Zungenrücken (dorsum - dorsal), • Uvula/Gaumenzäpfchen (uvular)
+• Zungenseite (latus - lateral),
+• Stimmritze (glottis - glottal)
+ 16
+## S17
+Artikulatoren
+
+ 17
+## S18
+Was ist das IPA?
+Warum nutzen wir das IPA?
+
+ 18
+## S19
+Das Internationale Phonetische Alphabet (IPA)
+
+• Einheitliche Lautschrift für alle Sprachen
+• Laute werden in eckigen Klammern […] notiert
+• Schriftzeichen ≠ Laut!
+• Rad [ʁaːt] vs. Rat [ʁaːt] → Laute sind nicht eindeutig bestimmten
+ Buchstaben(-folgen) zuzuordnen
+• Chemie: [çeˈmiː] oder [keˈmiː] → Realisierungsvarianten können mithilfe
+ des IPA aufgezeichnet werden
+• Link (findet ihr aber auch als PDF im Kurs):
+ https://upload.wikimedia.org/wikipedia/commons/7/73/IPA-
+ Tabelle_2020_de.pdf
+ 19
+## S20
+Aufgabe
+Welche unterschiedlichen zwei große Lautgruppen gibt es?
+
+Wie lassen sie sich klassifizieren?
+
+ 20
+## S21
+Lösung
+Vokale Konsonanten
+Luftstrom fließt ungehindert durch Konstriktion (Verengung oder Verschluss)
+ im Ansatzrohr
+vier Parameter: Drei Parameter
+- Vertikale Zungenlage/ Öffnungsgrad - Artikulationsort
+- horizontale Zungenlage/Klangfarbe - Artikulationsort
+- Lippenrundung - Stimmhaftigkeit
+- gespannt/ungespannt
+
+ 21
+## S22
+IPA Konsonanten
+
+ 22
+## S23
+Vokaltrapez
+Darstellung von Zungenhöhe und -lage im
+Vokaltrapez
+ Beispiel:
+ [iː] → hoher Vorderzungenvokal
+ [uː] → hoher Hinterzungenvokal
+[aː] → tiefer Zentralvokal
+Verdeutlicht systematische Beziehungen
+zwischen Vokalen
+ Diphthonge: [aɪ ̯ ], [aʊ̯], [ɔɪ ̯ ] 23
+## S24
+Aufgabe
+Sprecht drei der folgenden Laute aus und fühlt nach, wo was
+passiert – tauscht euch aus.
+[u] vs. [i]
+[y] vs. [Y]
+[m] vs. [p]
+[f] vs. [v]
+[Ç] vs. [x]
+
+ 24
+## S25
+Lösung
+Vokale Konsonanten
+Luftstrom fließt ungehindert durch Konstriktion (Verengung oder Verschluss)
+ im Ansatzrohr
+vier Parameter: Drei Parameter
+- Vertikale Zungenlage/ Öffnungsgrad - Artikulationsort
+- horizontale Zungenlage/Klangfarbe - Artikulationsart
+- Lippenrundung - Stimmhaftigkeit
+- gespannt/ungespannt
+
+ 25
+## S26
+Artikulationsorte
+
+• Die Bezeichnung der Artikulationsorte wird durch die Stellen im
+ Sprechtrakt bedingt, an denen durch einen aktiven Artikulator
+ ein Verschluss oder eine Verengung gebildet wird
+• =>Wo findet eine Behinderung des Luftstroms statt
+
+ 26
+## S27
+Artikulationsorte
+
+• Bilabial (mit beiden Lippen): [p, b, m]
+• Labiodental (Unterlippe berührt die oberen Zähne): [f, v]
+• Alveolar (Zungenkranz/-spitze gegen den Zahndamm): [t, d, s, z, n, l, (r)]
+• Postalveolar (Zungenkranz/-spitze hebt sich gegen den vorderen Teil des
+ harten Gaumens): [ʃ, ʒ]
+• Palatal (Zungenrücken hebt sich gegen den harten Gaumen): [ç, j]
+• Velar (Zungenrücken bewegt sich gegen den weichen Gaumen): [k, g, x]
+• Glottal (Verschluss, bzw. Engstelle an der Glottis): [h, ʔ]
+
+ 27
+## S28
+Stimmhaftigkeit
+
+• [stimmhaft] – [stimmlos]?
+• Übung: Fasst Euch an an den Kehlkopf – spürt die Vibration bei
+ stimmhaften Lauten!
+• Stimmlippen schwingen periodisch → stimmhaft (z. B. [b], [d], [g])
+• Keine Schwingung → stimmlos (z. B. [p], [t], [k])
+• Gilt nur für Obstruenten! Sonoranten (und Vokale) sind immer stimmhaft,
+ deswegen wird nicht nach diesem Parameter unterschieden.
+
+ 28
+## S29
+Aufgabe
+Nenne drei verschiedene Artikulationsarten!
+
+ 29
+## S30
+Artikulationsarten
+
+ • Wie wird der Laut produziert?
+ • Grobe Unterscheidung: Obstruenten (haben keinen Klang) vs. Sonoranten
+ (haben Klang)
+ • Im Deutschen gibt es sieben verschiedene Arten:
+Obstruenten Sonoranten
+Plosive (Verschlusslaute, bspw: p, d, k…) Nasal bspw [n]
+Frikative (Rauschlaute, bspw. s, f, v, x…) Vibranten bspw. [r]
+Affrikaten (Kombination aus Plosiv und Laterale bspw. [l]
+Affrikate, bspw. pf) Gleitlaute/Approximanten, bspw. [j]
+ 30
+## S31
+Artikulationsarten - Zusatzinfos
+
+• Plosive: Im Ansatzrohr kommt es zu einem Verschluss zwischen aktivem Artikulator und Artikulationsstelle.)
+• Frikative (Reibelaute): Entstehen, wenn das Ansatzrohr so stark verengt wird, dass die durchströmende Luft an der
+ betreffenden Stelle verwirbelt wird
+• Affrikaten (Kombi aus Plosiv + Frikativ): Verschluss wird in den Frikativ aufgelöst. Es gilt das Homorganizitätsprinzip,
+ d.h. die Laute werden mithilfe desselben Organs gebildet.
+• Nasale: Es kommt zu einem Verschluss des Luftstroms im Mundraum, das Velum wird gesenkt und die Luft entweicht
+ durch den Nasenraum.
+• Gleitlaute: Bei Gleitlauten (Halbvokale) gibt es fast keine Behinderung des Luftstroms; die Zunge ‚gleitet‘ von einem
+ Vokal zum nächsten hin.
+• Lateral: Der Mundraum wird nur in der Mitte verschlossen und die Luft kann an einer, oder beiden, Seiten entweichen.
+• Vibranten: (Zitterlaute, r-Laute) werden durch Vibrationen eines flexiblen Artikulationsorgans erzeugt
+
+ 31
+## S32
+32
+## S33
+Memory
+
+Findet eure*n Partner*in
+
+ 33
+## S34
+Aufgabe
+In Partner*innenarbeit: suche dir einen Laut aus und beschreibe
+diesen deinem/deiner Partner*in systematisch. Der/die* soll ihn
+erraten!
+Anschließend tauscht ihr die Rollen.
+
+ 34
+## S35
+Laute des Deutschen
+
+ 35
+## S36
+Zusammenfassung
+
+• Phonetik beschreibt, wie Laute produziert, übertragen und
+ wahrgenommen werden
+• Drei Teilbereiche: artikulatorisch, akustisch, auditiv
+• Hauptparameter der Artikulation bei Konsonanten: Art, Ort,
+ Stimmhaftigkeit
+• Konsonanten = Luftstrom behindert; Vokale = freier Luftstrom
+• Grundlage für die Phonologie: Funktion und Bedeutung von Lauten
+
+ 36
+## S37
+Danke, dass ihr gekommen seid!
+Schönes Wochenende!
+Nächste Woche: mehr zur Phonologie
+
+ 37
