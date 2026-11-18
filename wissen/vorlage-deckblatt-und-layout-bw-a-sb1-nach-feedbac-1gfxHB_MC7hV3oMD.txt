@@ -1,0 +1,20 @@
+# Vorlage – Deckblatt und Layout (BW-A Sb1, nach Feedback).docx
+Pfad: Claude/Vorlagen
+Id: 1gfxHB_MC7hV3oMD_hnZyBOCHUncLHgTt
+## A1
+Johann Wolfgang Goethe-Universität Frankfurt am Main
+Fachbereich 04 – Erziehungswissenschaften
+Arbeitsbereich: Pädagogik der Elementar- und Primarstufe
+Vorlesung: BW-A-Sb1 – Einführung in Unterricht sowie Diagnostik und Beratung
+Leitung: Prof‘in Dr. Ilonca Hardy
+Wintersemester 2026/27
+[Titel der Arbeit]
+[tt.mm.jjjj]
+Fabian Chudzik
+Lehramt an Grundschulen (L1) – Sachunterricht, Deutsch, Mathematik
+Matrikelnummer: 9044371
+E-Mail: s8550880@stud.uni-frankfurt.de
+[Überschrift]
+[Text – Blocksatz, Calibri 12, Zeilenabstand 1,5]
+Literaturverzeichnis
+[Einträge nach APA, alphabetisch, hängender Einzug]

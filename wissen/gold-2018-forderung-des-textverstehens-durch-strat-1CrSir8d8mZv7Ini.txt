@@ -1,0 +1,1340 @@
+# Gold (2018) – Förderung des Textverstehens durch Strategien.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1CrSir8d8mZv7IniR_HzYN_2dgEGtebQB
+## S1
+6 Förderung des Textverstehens
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Wie bereits mehrfach erwähnt und im Rahmenmodell von Wolf-
+ gang Lenhard (2013) anschaulich illustriert, sind eine schnelle
+ und möglichst fehlerfreie Worterkennung sowie das Erkennen der
+ Beziehungen zwischen den Wörtern und das Herstellen von Bezü-
+ gen auf der Satzebene (lokale Kohärenzen) wichtige Voraussetzungen
+ des verstehenden Lesens (vgl. Abb. 4). Damit aber nicht nur Wörter
+ und Sätze, sondern auch ganze Texte inhaltlich und in ihrer Inten-
+ tion verstanden werden, müssen die Leserinnen und Leser während
+ des Lesens zudem
+ 1. ihr inhaltliches Vorwissen und ihr Textformatwissen aktivieren
+ For personal use only.
+
+ und einbringen,
+ 2. Schlussfolgerungen ziehen, die über einen Textinhalt hinaus-
+ gehen,
+ 3. globale Zusammenhänge erkennen, die sich im Zuge einer Ver-
+ dichtung und Reduktion der Textinhalte herausschälen sowie
+ 4. kognitive und metakognitive Strategien einsetzen, um all diese
+ Leseprozesse zu optimieren und selbst zu steuern.
+
+ Mit diesen vier hierarchiehohen Teilprozessen des Lesens sind
+ zugleich die Ansatzpunkte einer Förderung des Textverstehens
+ benannt. Anders als die hierarchieniedrigen Prozesse, die im Ideal-
+ fall möglichst automatisiert vonstattengehen sollten – und die sich
+ während des Lesens einer bewussten Zugänglichkeit deshalb weit-
+ gehend entziehen –, können die hierarchiehohen Prozesse nicht nur
+ (leichter) bewusst gemacht, sondern auch (leichter) gesteuert und
+ durch eigenes Zutun beeinflusst werden. Genau darum geht es im
+ Folgenden. Wie lassen sich die hierarchiehohen Prozesse bewusst
+ machen, unter Kontrolle bringen und in ihren Abläufen optimie-
+ ren? Wie lässt sich eine aktive Auseinandersetzung mit den Text-
+ inhalten fördern?
+
+ Förderung des Textverstehens 89
+## S2
+Ausgeblendet wird dabei, dass neben den kognitiven Prozessen
+ natürlich auch die Lesemotivation und die Lesefreude sowie das
+ lesebezogene Selbstkonzept beim Lesen eine Rolle spielen. Und
+ dass es eine Reihe von Förderansätzen gibt, die nicht auf der Pro-
+ zess-, sondern genau auf dieser Subjektebene des Lesens ansetzen
+ (zusammenfassend: Rosebrock & Nix, 2017). Systematische Unter-
+ suchungen zur Wirksamkeit solcher Förderansätze gibt es allerdings
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ nur wenige. Deshalb wird hier einstweilen die These vertreten, dass
+ sich nach erfolgreichen Interventionen auf der Prozessebene des
+ Lesens eine größere Lesefreude, eine höhere Lesemotivation und
+ ein günstigeres Selbstkonzept infolge eines gesteigerten Kompetenz-
+ erlebens sozusagen von selbst einstellen. Wie zu zeigen sein wird,
+ gibt es allerdings eine Reihe von Förderprogrammen, die mehr oder
+ weniger explizit neben den Lesestrategien auch die Lese- bzw. Lern-
+ motivation adressieren.
+
+ Lesestrategien
+ For personal use only.
+
+ Das Textverstehen umschreibt die Fähigkeit zu einer angemessenen
+ mentalen Repräsentation des Gelesenen. Wer einen Text verstanden
+ hat, weiß, worum es in diesem Text geht, und kann das Gelesene für
+ sich nutzbar machen. Textverstehen ist deshalb das finale Ziel des
+ Lesens – die vorgängig behandelten Fertigkeiten der Worterkennung
+ und der Leseflüssigkeit sind demnach als notwendige, nicht aber
+ hinreichende Zwischenziele auf dem Weg zum Textverstehen zu
+ betrachten. Worterkennung ist kein Selbstzweck. Auch flüssig lesen
+ allein reicht nicht aus, denn man kann einen Text flüssig lesen, ohne
+ seinen Inhalt zu verstehen!
+ Wie Texte verstanden und Textinhalte behalten werden und
+ wie Konstruktions- und Integrationsprozesse dabei fortlaufend
+ zusammenwirken, hat Walter Kintsch in seinem Mehrebenenmodell
+ ( Kap. 1) höchst anschaulich beschrieben. Dass es beim Textver-
+ stehen zu Schwierigkeiten kommen kann, wenn hierarchieniedrige
+ Lesefertigkeiten (noch) nicht hinreichend effizient beherrscht wer-
+ den, ist im vorausgegangenen Kapitel behandelt worden und wird
+ uns im nachfolgenden Kapitel ( Kap. 7) erneut beschäftigen. Hier
+ geht es nun um die Rolle der hierarchiehöheren Prozesse beim Text-
+
+ 90 Förderung des Textverstehens
+## S3
+verstehen – vorausgesetzt, die hierarchieniedrigen Lesefertigkeiten
+ sind bereits vorhanden.
+ Von zentraler Bedeutung ist dabei der Begriff der Lesestrategien.
+ Strategien sind zunächst einmal Handlungspläne oder Herangehens-
+ weisen – manche sprechen auch von »mentalen Aktivitäten« oder
+ von »mentalen Werkzeugen« –, die verfolgt bzw. eingesetzt werden,
+ um einen Textinhalt besser zu verstehen. Seit den 1980er-Jahren hat
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ man sich in der Kognitiven Psychologie intensiv mit solchen Lese-
+ strategien beschäftigt. Unter den Lesestrategien gibt es
+ 1. kognitive Strategien, um Textinformationen zu verarbeiten,
+ 2. metakognitive Strategien, um diese Verarbeitungsprozesse zu
+ planen, zu kontrollieren und zu regulieren sowie
+ 3. verhaltensbezogene Stützstrategien, die den Lesevorgang indirekt
+ unterstützen.
+
+ Genügend Zeit zum Lesen einplanen wäre beispielsweise eine gute
+ Stützstrategie, oder auch, dass man sich seinen Leseort optimal
+ For personal use only.
+
+ gestaltet und die notwendigen Hilfsmittel (z. B. Lexika) bereithält.
+ Wichtiges zu unterstreichen oder das Anfertigen von Zusammen-
+ fassungen wären beispielsweise gute kognitive Strategien. Wer beim
+ Textlesen merkt, dass er etwas nicht versteht oder nicht mehr ganz
+ bei der Sache ist, überwacht seinen Leseprozess und wendet damit
+ eine gute metakognitive Strategie an.
+ Wie Abbildung 8 zu entnehmen ist, wird unter den kognitiven
+ Lesestrategien zwischen organisierenden und elaborierenden Strate-
+ gien unterschieden. Als Organisationsstrategien (auch ordnende oder
+ reduktive Strategien genannt) bezeichnet man Herangehensweisen,
+ die durch Informationsreduktion eine Verdichtung der Textvorlage
+ bewirken sollen. Beispielsweise geschieht dies durch das Hervor-
+ heben oder Unterstreichen von Hauptgedanken, durch das Erstellen
+ von Schaubildern, durch das prägnante Zusammenfassen von Argu-
+ menten oder Sachverhalten oder durch das Aufzählen der wichtigs-
+ ten Punkte eines Textes. Das Ordnen und Organisieren kann sich
+ auch graphischer Darstellungstechniken bedienen – Abbildung 8 ist
+ selbst ein Beispiel für eine solche Informationsverdichtung.
+ Als elaborierende (erweiternde) Strategien bezeichnet man dem-
+ gegenüber Herangehensweisen, die nicht eine Verdichtung, sondern
+
+ Lesestrategien 91
+## S4
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+ For personal use only.
+
+92
+ Lesestrategien
+
+ Kognitive Metakognitive Stütz­
+ Lesestrategien Lesestrategien strategien
+
+Förderung des Textverstehens
+ Organisieren Elaborieren Planen Überwachen Regulieren Unterstützen
+
+ Abb. 8: Lesestrategien (nach Philipp, 2017, S. 69)
+ Zusammen­ Fragen einen Lese­ Verstehen Strategien Leseumgebung
+ fassen stellen plan aufstellen überprüfen wechseln günstig
+ Unter­ Textfortgang Strategien Behalten Lesetempo gestalten
+ streichen vorhersagen auswählen überprüfen anpassen Hilfsmittel
+ Aufzählen Vorwissen Unbekannte bereithalten
+
+ Schaubilder aktivieren Wörter
+ anfertigen Kommentare erkennen und
+ schreiben klären
+## S5
+eine Anreicherung der Textvorlage zum Ziel haben. Elaborations-
+ strategien gehen über den Inhalt der Textvorlage hinaus, beispiels-
+ weise indem (eigene) Fragen an den Text gerichtet werden, der Fort-
+ gang einer Geschichte oder einer Erläuterung prognostiziert wird,
+ die Textvorlage mit dem eigenen Vorwissen verknüpft wird, nach
+ Anwendungsbeispielen gesucht oder Für- und Gegenargumente
+ zu einer Textaussage generiert werden. Im Anschluss an die elabo-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ rative Verarbeitung steht in aller Regel mehr auf der Textseite als
+ zuvor. Zum Beispiel Querverweise, Randbemerkungen oder Kom-
+ mentare oder einfach nur ein Fragezeichen. Aber dieses »Mehr« ist
+ keine zusätzliche Belastung für das Gedächtnis, sondern erleichtert
+ eher das Behalten der Textinhalte, weil es eine Integration der Text-
+ informationen in das bereits vorhandene Wissen befördert. Unnötig
+ zu betonen, dass organisierende und elaborierende Strategien beim
+ kompetenten Leser Hand in Hand zum Einsatz kommen.
+ Nicht in der Abbildung enthalten ist übrigens eine weitere
+ Gruppe kognitiver Strategien, die als Wiederholungsstrategien oder
+ For personal use only.
+
+ memorierende Strategien bezeichnet werden. Sie sind weniger
+ zum Textverstehen, sondern vielmehr zum Behalten (Einprägen)
+ von Textinhalten hilfreich und notwendig. Beispiele für Wieder-
+ holungsstrategien sind das mehrmalige Lesen, das Abschreiben
+ eines Textes oder das Auswendiglernen. Wichtig allerdings: Wieder-
+ holungsstrategien sollten erst dann zum Einsatz kommen, wenn der
+ Textinhalt bereits verstanden ist, wenn also die Phasen der redukti-
+ ven und elaborativen Informationsverarbeitung bereits durchlaufen
+ sind. Sonst wird etwas eingeprägt, das gar nicht verstanden wurde!
+ Metakognitive Lesestrategien werden eingesetzt, um die eigenen
+ Leseprozesse zu planen, zu überwachen und zu regulieren. Gute
+ Leserinnen und Leser überfliegen einen Text nach Maßgabe ihrer
+ Leseziele und -erwartungen und entscheiden dann, ob sie den Text
+ überhaupt richtig lesen wollen. Erst danach planen sie ihr weiteres
+ Vorgehen. Sie kennen die notwendigen ordnenden und elabora­
+ tiven Strategien und setzen sie zielführend ein. Sie wissen aber auch
+ um deren Begrenztheiten und über die Begrenztheit ihres eigenen
+ Wissens. Vor allem überwachen und bewerten sie fortlaufend ihren
+ eigenen Leseprozess. Sie stellen sich selbst Verständnisfragen und
+ überprüfen ihr Wissen. So merken sie auch, ob sie eine schwierige
+
+ Lesestrategien 93
+## S6
+Textstelle mehrmals lesen müssen und welcher Hilfen sie bedürfen,
+ um ein unbekanntes Wort zu erschließen. Dass sie ihren Leseprozess
+ selbst regulieren, kann man auch daran ersehen, dass Strategien
+ gewechselt werden, wenn sie sich als nicht erfolgreich erwiesen haben.
+ Sind die zuvor beschriebenen kognitiven Strategien quasi die kon-
+ kreten Handlungsanweisungen zum Umgang mit Texten, so kommt
+ den metakognitiven Strategien sowohl für das Ordnen als auch für
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ das Elaborieren eine wichtige Auswahl-, Kontroll- und Regulations-
+ funktion zu. Denn der Einsatz kognitiver Strategien muss geplant
+ und überwacht werden und gegebenenfalls muss – wie bereits
+ erwähnt – ein Strategiewechsel erfolgen. Beispiele für metakognitive
+ Lesestrategien sind: selbst prüfen, ob ein Sachverhalt verstanden
+ wurde; selbst prüfen, ob die Hauptgedanken eines Textes richtig
+ erinnert werden können; selbst Fragen zum Text formulieren und
+ beantworten. Auch die Anpassung der Lesegeschwindigkeit an die
+ Textschwierigkeit ist eine metakognitive Strategie.
+ Strategien muss man nicht nur kennen, sondern auch richtig
+ For personal use only.
+
+ anwenden können. In erfolgreichen Strategietrainings wird deshalb
+ nicht nur (deklaratives) Wissen über Lesestrategien vermittelt, son-
+ dern auch der situationsangemessene (prozedurale) Einsatz von Lese-
+ strategien eingeübt. Eine Reihe bewährter Strategietrainings, für die
+ Trainingsmaterialien in deutscher Sprache verfügbar sind, wird im
+ Folgenden vorgestellt. Weil für eine Förderung des Textverstehens eine
+ vorangehende Lernstandsdiagnose sinnvoll sein kann und weil auch
+ zur Überprüfung der Wirksamkeit von Fördermaßnahmen Diagnose-
+ instrumente benötigt werden, wird zunächst darauf eingegangen.
+
+ Diagnose des Textverstehens
+
+ Zur Diagnose des Textverstehens gibt es neben den formellen
+ und informellen Verfahren auch eine Reihe von Verfahren, die im
+ Rahmen der Kompetenzmessungen in den nationalen und inter-
+ nationalen Schulleistungsstudien entwickelt wurden, z. B. in den
+ PISA- oder in den IGLU-Studien sowie im Rahmen der IQB-Bil-
+ dungstrends. Obgleich es sich bei diesen Verfahren um sorgfältig
+ konstruierte Messinstrumente handelt, werden sie im Folgenden
+ nicht thematisiert. Denn weder sind sie zur Individualdiagnostik
+
+ 94 Förderung des Textverstehens
+## S7
+geeignet, noch stehen sie zur leicht handhabbaren Anwendung im
+ Schulalltag überhaupt zur Verfügung. Zunächst zu den formellen
+ Verfahren zur Erfassung der Lesekompetenz.
+ Auf das Testverfahren ELFE II, das neben einem Subtest zum
+ Wortverständnis auch Satzbewertungsaufgaben (das sind Fragen,
+ die sich auf die inhaltliche Korrektheit eines Satzes beziehen) sowie
+ einen Subtest zum Textverstehen (Fragen zum Textinhalt) enthält,
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ wurde im Zusammenhang mit der Diagnose der Leseflüssigkeit
+ bereits verwiesen ( Kap. 5). Während die beiden Subtests zum
+ Wortverständnis und zur Satzverifikation zur Diagnose der Lese-
+ flüssigkeit taugen, wird der Subtest zum Textverstehen zur Diagnose
+ des Leseverständnisses genutzt.
+ Im eigentlichen Sinne auf das Textverstehen zielen nämlich nur
+ Testverfahren, die entweder geschlossene (Multiple Choice) oder
+ offene Fragen zu einem Textinhalt enthalten. Je nach Schwierig-
+ keitsniveau zielen diese Fragen auf die Güte der lokalen bzw. glo-
+ balen Kohärenzbildung. Fragen, die sich auf konkrete Informa-
+ For personal use only.
+
+ tionen beziehen, die in einem Text enthalten sind, oder für deren
+ Beantwortung man nur die Aussagen zweier benachbarter Sätze mit-
+ einander verknüpfen muss, zielen auf das lokale Verstehen. Wenn
+ zur Fragenbeantwortung aber Schlussfolgerungen notwendig sind,
+ die über den Text hinausreichen oder wenn über die Intention eines
+ Textautors gemutmaßt werden soll, geht es um globale Kohärenz-
+ leistungen.
+ Alexandra und Wolfgang Lenhard (2017) haben formelle (stan-
+ dardisierte) Lesetests, die vom ersten bis zum zwölften Schuljahr ein-
+ gesetzt werden können, gesichtet und bewertet. Neben den bereits
+ erwähnten Verfahren ELFE und SLS sind vor allem der Frankfurter
+ Leseverständnistest für 5. und 6. Klassen – FLVT 5–6 (Souvignier et al.,
+ 2008), sowie die Lesetestbatterie für die Klassenstufen 6–7 – LESEN
+ 6–7 bzw. die Lesetestbatterie für die Klassenstufen 8–9 – LESEN 8–9
+ (Bäuerlein, Lenhard & Schneider, 2012a; 2012b) zu nennen. Bei die-
+ sen Verfahren wird mit Erzähl- und Sachtexten gearbeitet, zu denen
+ Fragen zu beantworten sind.
+ Ebenfalls für den Einsatz in der Sekundarstufe eignet sich der
+ Lesegeschwindigkeits- und Verständnistest für die Klassen 6 bis 12 –
+ LGVT 6–12 (Schneider, Schlagmüller & Ennemoser, 2017), der beide
+
+ Diagnose des Textverstehens 95
+## S8
+Aspekte der Lesekompetenz, die Leseflüssigkeit und das Textver-
+ stehen, miteinander verknüpft. Nicht auf die Lesekompetenz im
+ eigentlichen Sinne, sondern auf das lesestrategische Wissen zielt
+ der Würzburger Lesestrategie-Wissenstest 7–12 – WLST 7–12 (Schlag-
+ müller & Schneider, 2007). Die Besonderheit des Verfahrens liegt
+ darin, dass gar nicht das Textverstehen, sondern mögliche Heran-
+ gehensweisen (Strategien) für die Bearbeitung von Textlernaufgaben
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ erfragt werden. Das ist deshalb interessant, weil die meisten Förder-
+ programme, von denen im Folgenden die Rede sein wird, genau eine
+ Vermittlung solcher Strategien zum Ziel haben.
+ Eine Sonderstellung unter den formellen Verfahren nehmen die
+ Lernverlaufs- bzw. Lernfortschrittsmessungen ein, die in der sonder-
+ pädagogischen Tradition entwickelt wurden. Ziel solcher Verfahren
+ ist vor allem die begleitende Dokumentation der Kompetenzent-
+ wicklung. Während die Verlaufsdiagnostik sinnerfassenden Lesens –
+ VSL (Walter, 2013) als Lückentext nach der Maze-Technik zur
+ Erfassung des Leseverständnisses konzipiert ist, erfasst die Lern-
+ For personal use only.
+
+ fortschrittsdiagnostik Lesen – LDL (Walter, 2009) die basale Wort-
+ lesefähigkeit, also die Leseflüssigkeit ( Kap. 5). Bei Tests nach der
+ Maze-Technik werden Auswahlwörter angeboten, die in eine Text-
+ lücke passen. Der Clou bei den Lernverlaufsmessungen: Aufgrund der
+ vielen vorhandenen Parallelformen kann die VSL bis zu 20 Mal, die
+ LDL bis zu 28 Mal bei denselben Kindern eingesetzt werden, so dass
+ eine Verlaufskurve der Leistungsentwicklung erstellt werden kann.
+ Wenn es weniger um den Vergleich einer individuellen Lese-
+ leistung mit den Leistungen einer Bezugsgruppe geht, sondern
+ um einen intraindividuellen Vergleich oder um das Erfüllen
+ einer kriterialen Norm, können auch informelle Verfahren eine
+ Alternative sein. Ob ein Kind in Bezug auf seine eigenen, bislang
+ gezeigten Leseleistungen besser oder schlechter geworden ist, wäre
+ eine Frage für einen solchen intraindividuellen Vergleich. Ob ein
+ Kind 100 Wörter in der Minute lesen kann oder nicht, wäre ein
+ Beispiel für das Anlegen eines absoluten Kriteriums. Die meis-
+ ten informellen Verfahren werden allerdings zur Überprüfung der
+ basalen Lesefertigkeiten und der Leseflüssigkeit eingesetzt – und
+ nicht, wenn es um die Diagnose des Textverstehens geht. Aller-
+ dings gibt es eine Reihe von Schulbuchverlagen, die auf ihren
+
+ 96 Förderung des Textverstehens
+## S9
+Online-Plattformen Fragen im Multiple-Choice-Format anbieten,
+ die sich auf die Inhalte von Kinder- und Jugendbüchern ihres Ver-
+ lagsprogramms beziehen.
+ Ein für Oberstufenschüler konzipiertes informelles Inventar
+ zur raschen Selbstdiagnose des lernstrategischen Wissens in Bezug
+ auf das Lernen aus Texten haben Souvignier und Gold (2004) ent-
+ wickelt. Im Lehrbuch Pädagogische Psychologie (Hasselhorn & Gold,
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ 2017, S. 331) ist dieses Inventar zusammen mit einer Auswertungs-
+ anleitung in Papierform abgedruckt, als Online-Version mit auto-
+ matischer Auswertung und Interpretationsanleitung finden Sie
+ es unter http://www.faz.net/aktuell/beruf-chance/test-wie-lernen-
+ sie-­12044788.html.
+
+ Förderung des Textverstehens
+ durch Strategietrainings
+
+ Maik Philipp (2015) hat in verdienstvoller Fleißarbeit eine lange
+ For personal use only.
+
+ Liste von 156 Aktivitäten benannt, die vor, während und nach dem
+ Lesen zum Einsatz kommen können, und diese zu einigen wenigen
+ Hauptaktivitäten strategischen Lesens verdichtet. Weil sie in nahezu
+ allen Trainingsverfahren entweder konkret oder zumindest als Prä-
+ missen eine Rolle spielen, werden die Wichtigsten im Folgenden auf-
+ gezählt (nach Philipp, 2015, S. 56; leicht modifiziert und gekürzt).
+ Gute Leserinnen und Leser:
+ 1. verschaffen sich vor dem Lesen einen Überblick über den Text,
+ 2. suchen nach wichtigen Informationen im Text und widmen die-
+ sen Informationen mehr Aufmerksamkeit als anderen,
+ 3. verknüpfen wichtige Informationen miteinander, um einen Text
+ als Ganzes zu verstehen,
+ 4. aktivieren und nutzen ihr (inhaltliches) Vorwissen, um Hypo-
+ thesen über den Textinhalt zu generieren,
+ 5. berücksichtigen und/oder verwerfen ihre Hypothesen angesichts
+ des Textinhalts,
+ 6. erweitern, überdenken oder revidieren ihr Vorwissen angesichts
+ des Textinhalts,
+ 7. ziehen Schlussfolgerungen, die über die im Text enthaltenen
+ Informationen hinausgehen,
+
+ Förderung des Textverstehens durch Strategietrainings 97
+## S10
+8. klären die Bedeutung unbekannter Wörter, soweit dies für das
+ Textverstehen notwendig erscheint,
+ 9. nutzen Lesestrategien zum Verstehen und Behalten von Text-
+ inhalten, indem sie z. B. Wichtiges unterstreichen, Textinhalte
+ visualisieren oder zusammenfassen oder sich selbst Fragen stellen.
+
+ Hinzu kommt: Gute Leserinnen und Leser planen, überwachen und
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ steuern ihren Leseprozess und ihr Leseverhalten. Sie setzen andere
+ Lesestrategien ein, wenn sie merken, dass die bisherigen nicht ziel-
+ führend waren.
+ Wie bringt man die Kinder und Jugendlichen dazu, so vorzu-
+ gehen? Nahezu alle Strategietrainings arbeiten mit einer Kombina-
+ tion aus Erklären, Modellieren, angeleitetem und selbstständigem
+ Üben. Erklären meint, dass Hintergrundwissen über eine Lese-
+ strategie vermittelt und dass die Strategieanwendung explizit
+ beschrieben wird. Zum Erklären gehört auch, dass Vorteile der
+ Strategieanwendung deutlich gemacht werden. Modellieren meint,
+ For personal use only.
+
+ dass die Lehrperson – oft als »Lese-Meister« bezeichnet – demons-
+ triert, wie man eine Strategie anwendet. Damit die Überlegungen
+ deutlich werden, die den kompetenten Strategieeinsatz des
+ Lese-Meisters begründen, wird dies oftmals anhand der Methode
+ des Lauten Denkens geschehen. Angeleitetes Üben meint, dass die
+ Schülerinnen und Schüler selbst – mit Hilfestellungen – eine neu
+ erlernte Strategie anwenden sollen, um einen Text zu verstehen.
+ Beim Selbstständigen Üben werden keine weiteren Hilfestellungen
+ mehr gegeben. Nun kommt es darauf an, eine neu erlernte Strategie
+ selbstständig und problemangemessen einzusetzen.
+ Als beispielhaft und deshalb in vielen Förderprogrammen
+ mehr oder weniger systematisch verwendet, gilt das auf Anne-
+ marie ­Palincsar und Ann Brown (1984) zurückgehende Konzept
+ des reziproken Lernens und Lehrens. Beim reziproken Lesen wer-
+ den vier Lesestrategien vermittelt: (1) Fragen zum Text formulie-
+ ren, (2) einen Textabschnitt zusammenfassen, (3) Vorhersagen über
+ den Fortgang des Textes aufstellen und (4) Verständnisschwierig-
+ keiten klären. Nach dem Prinzip des Modellierens macht ein
+ Lese-Meister zunächst vor, wie das geht. Dann lesen Kinder in
+ Kleingruppen mit verteilten Rollen kürzere Textteile selbstständig
+
+ 98 Förderung des Textverstehens
+## S11
+und jeweils eines der Kinder übernimmt die Lehrerrolle und for-
+ dert die Strategieanwendung ein – und die anderen Kinder über-
+ nehmen die Schülerrolle. Beim nächsten Textabschnitt werden die
+ Rollen gewechselt.
+ Inspiriert durch die US-amerikanischen Studien aus den
+ 1980er-Jahren sind auch in deutscher Sprache seit Ende der
+ 1990er-Jahre einige Trainingsprogramme entwickelt und erprobt
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ worden. Im Folgenden werden einige Programme ausführlicher
+ beschrieben, die a) theoretisch fundiert und b) positiv evaluiert
+ worden sind. Zunächst werden unter diesen jene Programme vor-
+ gestellt, die zudem c) publiziert und im Buchhandel erhältlich
+ und damit für die Lehrerinnen und Lehrer leicht zugänglich sind.
+ Anschließend wird auf interessante Ansätze verwiesen, die sich
+ noch im Forschungsstadium befinden oder für die eine praktische
+ Handreichung für den Unterricht gar nicht vorgesehen ist. Ganz
+ am Schluss werden Förderprogramme erwähnt, die zwar theore-
+ tisch fundiert scheinen, für die aber der empirische Nachweis ihrer
+ For personal use only.
+
+ Wirksamkeit noch aussteht oder gar nicht geplant ist.
+ Zu bedenken ist, dass es sich bei den Evaluationsstudien – wie
+ schon bei den Trainings zur Förderung der Leseflüssigkeit – in aller
+ Regel um wissenschaftliche Untersuchungen unter kontrollierten
+ Bedingungen handelt. Das ist zwar von Vorteil, weil es zunächst
+ einmal um einen verlässlichen Nachweis der grundsätzlichen Wirk-
+ samkeit eines Förderverfahrens geht. Denn ohne diesen Nachweis
+ empirischer Evidenz geht gar nichts! Über Gelingensbedingungen
+ einer erfolgreichen Implementation solcher Förderverfahren in den
+ »normalen« schulischen Unterricht ist damit aber noch nicht viel
+ gesagt. Es ist ein weiter Schritt von »die Wissenschaft hat festgestellt«
+ bis zur Verankerung und zum Funktionieren einer Fördermethode
+ in der unterrichtlichen Praxis.
+
+ Beispiel: Text- und Lesedetektive
+
+ Lange Jahre waren die Text- und Lesedetektive, die in meiner Frank-
+ furter Arbeitsgruppe entwickelt wurden (Gold et al., 2004; Rühl &
+ Souvignier, 2006), das einzige publizierte und nachweislich wirk-
+ same Förderprogramm im Bereich der Lesestrategien. In der ersten
+
+ Beispiel: Text- und Lesedetektive 99
+## S12
+und zweiten Auflage von Lesen kann man lernen, machten die Text-
+ detektive denn auch ein gutes Viertel des Buchumfangs aus.6
+ Das Trainingsprogramm Wir werden Textdetektive macht die Lese-
+ rinnen und Leser zu Detektiven. Wie ein (richtiger) Detektiv sucht ein
+ Textdetektiv in einem Text nach Informationen über dessen Inhalt,
+ über die Beweggründe und Absichten des Textautors und nach der
+ globalen Botschaft, die der Text enthält. Die Lehrperson erklärt und
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ modelliert explizit eine Reihe von Lesestrategien (Detektivmethoden),
+ welche die Aufklärungsarbeit beim Textverstehen erleichtern. In Pha-
+ sen angeleiteten und selbstständigen Übens werden diese Detektiv-
+ methoden eingeübt und es wird im Sinne einer Leseroutine ein Lese-
+ plan erarbeitet, der eine sinnvolle Abfolge des Strategieeinsatzes und
+ der strategischen Überlegungen vorgibt. Als Erster hatte der Ameri-
+ kaner Scott Paris (Paris, Cross & Lipson, 1984) die Metaphorik des
+ Textdetektivs gewählt, um ein strategisches Lesetraining durch eine
+ spannende Rahmenhandlung kindgerecht zu gestalten.
+ Insgesamt werden sieben Lesestrategien bzw. Detektivmethoden
+ For personal use only.
+
+ (DM) vermittelt, vier kognitive und drei metakognitive Strategien:
+ Überschrift beachten, sich etwas bildlich vorstellen, Wichtiges
+ unterstreichen, Wichtiges zusammenfassen, Umgang mit Text-
+ schwierigkeiten, Verstehen überprüfen, Behalten überprüfen. Ein
+ großformatiges Lehrermanual (112 Seiten) enthält 14 ausgearbeitete
+ Lehreinheiten zur Durchführung des Programms. Das Manual ent-
+ hält Folien- und Kopiervorlagen und weitere Arbeitsmaterialien.
+ Das Arbeitsheft für die Schülerinnen und Schüler (48 Seiten) ent-
+ hält sämtliche Texte und Merkblätter sowie die Detektivkarten,
+ die während der Programmarbeit benötigt werden. In Gymnasial-
+ klassen werden etwa 20, in Haupt-, Real- und Gesamtschulklassen
+ 25 bis 30 Unterrichtsstunden benötigt, um das Programm durch-
+ zuführen – idealerweise nicht en bloc, sondern verteilt auf ein
+ Schulhalbjahr.
+
+ 6 Detailliert informiert die Website www.textdetektive.de über die Entwicklung
+ und Weiterentwicklungen der Text- und Lesedetektive, über die wissenschaft-
+ lichen Studien zu ihrer Wirksamkeit und über die unterrichtspraktischen
+ Erfahrungen. Dort finden sich auch Auszüge aus der 2. Auflage von Lesen
+ kann man lernen mit einer ausführlichen Programmbeschreibung.
+
+ 100 Förderung des Textverstehens
+## S13
+Elaborationsstrategien Organisationsstrategien
+ Lese-
+ strategien (über den Text hinausgehen) (den Text verdichten)
+
+ Æ Verstehen Æ Behalten
+
+ • Überschrift beachten • Wichtiges unterstreichen
+ • sich etwas bildlich • Wichtiges zusammen-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Kognitive Strategien vorstellen fassen
+
+ • Umgang mit • Behalten überprüfen
+ Textschwierigkeiten
+ Metakognitive
+ • Verstehen überprüfen
+ Strategien
+
+ Abb. 9: Die sieben Lesestrategien
+ Abbildung der Textdetektive
+ 9: Die sieben Lesestrategien der Textdetektive (nach Gold
+ (nach Gold et al.,S. 2004,
+ et al., 2004, 24) S. 24)
+
+ Unter den sieben Lesestrategien wird nach ihrer Funktionalität
+ For personal use only.
+
+ zwischen Verstehens- und Behaltensstrategien unterschieden. Das
+ ist eine zusätzliche, nicht immer trennscharfe Unterscheidungs-
+ dimension, die zur bereits skizzierten Unterscheidung zwischen
+ den kognitiven und den metakognitiven Strategien hinzukommt.
+ Die sieben Lesestrategien werden im Folgenden ausführlicher
+ beschrieben, weil die meisten von ihnen auch in den anderen
+ Strategietrainings eine Rolle spielen. Zunächst zu den vier Ver-
+ stehensstrategien, unter denen die ersten beiden als kognitive und
+ die beiden anderen als metakognitive Lesestrategien gelten (vgl.
+ Abbildung 9):
+
+ Überschrift beachten (DM 1) ist die erste Detektivmethode, die
+ vermittelt und eingeübt wird. Warum? Schon die Textüberschrift
+ enthält in aller Regel Informationen darüber, worum es in einem
+ Text gehen wird. Wer anhand der Text- oder Textabschnittsüber-
+ schrift den Inhalt des nachfolgenden Textes antizipiert, bereitet
+ sich damit auf das Textlesen vor. Diese Vorbereitung besteht
+ darin, dass inhaltliches Vorwissen (und ggf. Textformatwissen)
+ aktiviert wird und so die Textinformationen leichter Kohärenz
+ erreichen und auch leichter Anknüpfungen an das Vorwissen
+
+ Beispiel: Text- und Lesedetektive 101
+## S14
+herzustellen sind. Überschrift beachten ist eine kognitive, elabo-
+ rative Verstehensstrategie.
+ Bildlich vorstellen (DM 2) ist die zweite Detektivmethode. Sie hilft
+ beim Verstehen von Erzähltexten, kann aber auch bei Sach-
+ texten zu einem tieferen Verständnis führen. Das bildliche Vor-
+ stellen reichert das Gelesene an und erleichtert den Aufbau eines
+ Situationsmodells. Viele Kinder wenden beim Lesen literarischer
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Texte diese Methode ohnehin automatisch an – wie im Kopfkino.
+ Es gibt aber auch Kinder, denen man beibringen muss, wie man
+ sich etwas bildlich vorstellt. Sich etwas bildlich vorzustellen ist
+ eine kognitive, elaborative Verstehensstrategie.
+ Umgang mit Textschwierigkeiten (DM 3) ist die dritte Detektiv-
+ methode und die erste metakognitive Strategie, die vermittelt
+ und eingeübt wird – jedenfalls hat sie metakognitive Anteile,
+ denn um mit Textschwierigkeiten umgehen zu können, muss ich
+ sie zunächst einmal überhaupt (Überwachung!) erkannt haben.
+ Wichtig ist, dass über unbekannte Wörter nicht einfach hinweg-
+ For personal use only.
+
+ gegangen wird. Das heißt nicht unbedingt, dass jedes unbekannte
+ Wort sofort nachgeschlagen und erklärt werden muss. Sinnvoll
+ ist aber, wenn eine Problemstelle markiert und zur Klärung vor-
+ gemerkt wird. Der angemessene Umgang mit Textschwierigkeiten
+ ist eine metakognitive Verstehensstrategie.
+ Verstehen überprüfen (DM 4) ist die vierte Detektivmethode, die
+ vermittelt und eingeübt wird. Dabei werden zur Selbstprüfung
+ Fragen an einen Text formuliert. Wie-, Weshalb- und Warum-­
+ Fragen lassen sich nur dann beantworten, wenn das Gelesene
+ auch verstanden wurde. Wie schon beim Umgang mit Text-
+ schwierigkeiten handelt es sich beim Überprüfen des Verstehens
+ um eine metakognitive Verstehensstrategie. Metakognitiv des-
+ halb, weil durch die selbst gestellten Fragen bewusst eine Über-
+ wachungsperspektive des eigenen Leseprozesses eingenommen
+ wird. Die Verstehensprüfung kann dazu führen, dass ein Text-
+ abschnitt nochmals gelesen werden muss oder dass zusätzliche
+ Hilfen und/oder andere Strategien in Anspruch genommen wer-
+ den (Selbstregulation).
+
+ 102 Förderung des Textverstehens
+## S15
+Nun zu den drei Behaltensstrategien, von denen sich die ersten bei-
+ den wiederum als kognitive Lesestrategien charakterisieren lassen
+ und die letzte als metakognitive:
+
+ Wichtiges unterstreichen (DM 5) ist die fünfte Detektivmethode.
+ Sie zielt darauf ab, einen Text auf seine wesentlichen Aussagen
+ zu reduzieren. Ein Wort oder ein Argument, das wichtig ist, um
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ einen Text zu verstehen, wird unterstrichen oder mit einem Text-
+ marker markiert. An Beispieltexten wird gemeinsam erarbeitet,
+ welches solche zentralen Informationen sind und wie man sie
+ erkennt. Ohne inhaltliches Vorwissen ist es nicht einfach, Wich-
+ tiges von weniger Wichtigem zu unterscheiden. Unterschied-
+ liche Vorkenntnisse und unterschiedliche Leseabsichten bringen
+ es auch mit sich, dass unterschiedliche Textstellen für wichtig
+ gehalten werden. Wichtiges unterstreichen ist eine kognitive,
+ organisierende Behaltensstrategie.
+ Wichtiges zusammenfassen (DM 6) zielt ähnlich wie die DM 5
+ For personal use only.
+
+ auf eine Reduktion der Textkomplexität. Das Zusammenfassen
+ in eigenen Worten dient dazu, die wesentlichen Textaussagen
+ festzuhalten. Das Unterstreichen und das Zusammenfassen
+ ergänzen einander – wobei das Zusammenfassen die vergleichs-
+ weise schwierigere Übung darstellt, weil etwas »produziert« wer-
+ den muss. Beide Detektivmethoden bringen den Text in eine auf
+ das Wesentliche reduzierte Form, die sich leichter einprägen und
+ wiedergeben lässt. Wichtiges zusammenfassen ist eine kognitive,
+ organisierende Behaltensstrategie.
+ Behalten überprüfen (DM 7) ist die letzte Detektivmethode des
+ Textdetektive-Programms. Weil wiederum – wie schon bei
+ DM 4 – die Überwachungsperspektive eingenommen wird, ist
+ das Überprüfen des Behaltens eine metakognitive Lesestrategie.
+ Um das Behalten des Gelesenen zu überprüfen, kann man die
+ wichtigsten Textinhalte laut aufsagen oder einer anderen Person
+ vortragen. Auch die Behaltensprüfung kann dazu führen, dass ein
+ Textabschnitt nochmals gelesen werden muss oder dass zusätz-
+ liche Hilfen und/oder andere Strategien in Anspruch genommen
+ werden (Selbstregulation).
+
+ Beispiel: Text- und Lesedetektive 103
+## S16
+Weitere Programmbausteine, auf die hier im Detail nicht ein-
+ gegangen werden kann, beinhalten – wie andere Förderprogramme
+ auch – zusätzliche Übungen zur kognitiven und motivationalen
+ Selbstregulation. Nach dem Erarbeiten und Einüben der Lese-
+ strategien werden gemeinsam Mittel-Ziel-Überlegungen angestellt,
+ die in einen Leseplan münden. Diesen Leseplan können die Kin-
+ der nach Abschluss der Programmarbeit als Lesezeichen nutzen
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ (Abbildung 10).
+
+ Im Unterschied zu den Textdetektiven lernen die Lesedetektive
+ nur vier Lesestrategien kennen. Wir werden Lesedetektive ist eine
+ im Anspruchsniveau reduzierte Version des Strategietrainings für
+ besonders lern- und leseschwache Kinder und Jugendliche (Rühl &
+ Souvignier, 2006). Die vier Detektivmethoden der Lesedetektive sind:
+ Überschrift beachten, Zusammenfassen von Geschichten, Zusammen-
+ fassen von Sachtexten und Umgang mit Textschwierigkeiten. Am Ende
+ wird eine Checkliste erarbeitet, aus der eine Routine werden soll.
+ For personal use only.
+
+ Etwa 30 Unterrichtsstunden sind für die Durchführung des Lese-
+ detektive-Programms zu veranschlagen. Die Text- und die Lese-
+ detektive eignen sich zur Durchführung mit der gesamten Klasse –
+ vorausgesetzt, die Kinder und Jugendlichen können bereits flüssig
+ lesen. Die Text- und Lesedetektive haben sich in einer Reihe von
+ Evaluationsstudien als nachhaltig wirksames Förderprogramm
+ erwiesen.
+
+ Beispiel: Käpt’n Carlo
+
+ Das Förderprogramm Käpt’n Carlo zielt in 14 Unterrichtsstunden auf
+ die Fähigkeit zur Selbstregulation des strategischen Lesens von Sach-
+ texten (Spörer et al., 2016). Wie bei den Text- und Lesedetektiven
+ wird für die Trainingsarbeit eine Metaphorik benutzt, um das Lese-
+ training in eine altersgerechte Rahmenhandlung einzubetten: Käpt’n
+ Carlo und sein Papagei Einstein suchen einen Leseschatz! Der Ein-
+ satzbereich ist die vierte und fünfte Klassenstufe. Vornehmlich wird
+ nach der oben bereits beschriebenen Methode des reziproken Lesens
+ gearbeitet. Die vier in Käpt’n Carlo vermittelten Lesestrategien sind:
+ Klären, Fragen, Zusammenfassen und Vorhersagen – ganz in der Logik
+
+ 104 Förderung des Textverstehens
+## S17
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+ For personal use only.
+
+ DM 1 DM 2 DM 3 DM 4 DM 5 DM 6 DM 7 100
+ Was ist mein Ich beachte Ich stelle Stopp! Habe ich alles Ich Ich kürze den Habe ich mir
+ Ziel / meine die mir ein Bild Ich löse verstanden? unterstreiche Text auf die wichtige Dinge Ziel erreicht?
+ Aufgabe? Überschrift! zum Text zuerst das Wer ist wichtige Wörter Hälfte, indem gemerkt? Aufgabe gelöst?
+ Was weiß oder einen schwierige beteiligt? und fasse Auf- ich den Inhalt Oder muss ich Was habe ich
+ Welche DM ich schon Film zu dem Wort, bevor Wo, wann, zählungen unter in meinen wichtige gut gemacht?
+ wähle ich aus? über das Geschehen ich weiterlese! wie, warum Oberbegriffe Worten Textstellen Was kann ich
+ Thema? im Text vor! passiert es? zusammen! aufschreibe. nachlesen? beim nächsten
+ Mal verbessern?
+
+ Textdetektiv- Lesezeichen für:
+
+ _____________________________
+
+ DM 1 DM 2 DM 3 DM 4 DM 5 DM 6 DM 7
+ Was ist mein Ich beachte Ich stelle Stopp! Habe ich alles Ich Ich kürze den Habe ich mir
+ Ziel / meine die mir ein Bild Ich löse verstanden? unterstreiche Text auf die wichtige Dinge Ziel erreicht?
+ Aufgabe? Überschrift! zum Text zuerst das Wer ist wichtige Wörter Hälfte, indem gemerkt? Aufgabe gelöst?
+ Was weiß oder einen schwierige beteiligt? und fasse Auf- ich den Inhalt Oder muss ich Was habe ich
+ Welche DM ich schon Film zu dem Wort, bevor Wo, wann, zählungen unter in meinen wichtige gut gemacht?
+ wähle ich aus? über das Geschehen ich weiterlese! wie, warum Oberbegriffe Worten Textstellen Was kann ich
+ Thema? im Text vor! passiert es? zusammen! aufschreibe. nachlesen? beim nächsten
+ Mal verbessern?
+
+ Abb. 10: Lesezeichen der Textdetektive (Gold et al., 2004, S. 100)
+ Textdetektiv- Lesezeichen für:
+
+ _____________________________
+
+Beispiel: Käpt’n Carlo
+ Kopiervorlage: Lesezeichen
+
+105
+## S18
+des von Palincsar und Brown (1984) skizzierten Vorgehens. Zu Beginn
+ der Trainingsarbeit erklärt und modelliert die Lehrperson die vier
+ Lesestrategien und verwendet dabei die Methode des Lauten Denkens.
+ Besonderer Wert wird bei Käpt’n Carlo neben der Strategie-
+ arbeit auf die Ausgestaltung und Bewusstmachung metakognitiver
+ Zielsetzungs- und Reflexionsprozeduren gelegt. Insofern geht das
+ Käpt’n Carlo-­Training über eine reine Strategievermittlung nach der
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Methode des reziproken Lesens hinaus. Es wird mit Lerntagebüchern
+ (Logbüchern) gearbeitet, um individuelle Lern- und Leistungs-
+ ziele mit dem eigenen Lernverhalten, mit der Wirksamkeit eigener
+ Anstrengungen und mit dem Einsatz strategischer Aktivitäten ver-
+ knüpfen zu können.
+ Eine Reihe von Evaluationsstudien aus der Potsdamer Arbeits-
+ gruppe um Nadine Spörer belegen die Programmwirksamkeit und
+ auch die gute Implementierbarkeit von Käpt’n Carlo in die Unter-
+ richtspraxis. Bemerkenswert sind im Übrigen die Initiativen der
+ Potsdamer Arbeitsgruppe in Bezug auf eine systematische Lehrer(in-
+ For personal use only.
+
+ nen)fortbildung und im Hinblick auf eine verlässliche Implementier-
+ barkeit des Programms in den Regelunterricht. Nicht selten ist es
+ nämlich gerade bei den forschungsbasiert entstandenen Program-
+ men wie Käpt’n Carlo so, dass sie zwar theoretisch fundiert und
+ unter kontrollierten Bedingungen nachweislich wirksam sind – dass
+ sich aber bei der Übertragung auf die Unterrichtspraxis eine Soll-
+ bruchstelle auftut.
+ Denn ein von »externen Experten« entwickeltes Programm kann
+ so fundiert und so wirksam sein, wie es will: Wenn man die Lehre-
+ rinnen und Lehrer mit ihrer besonderen pädagogischen Expertise
+ und mit ihrem diagnostischen Wissen über die Leistungsfähigkeit
+ und über die Lernvoraussetzungen ihrer Schülerinnen und Schüler
+ bei der Gestaltung und Umsetzung nicht auf Augenhöhe einbezieht,
+ wird das Erreichte hinter dem Möglichen zurückbleiben. Philipp und
+ Souvignier (2016) weisen auf diese Implementationsproblematik hin
+ und plädieren für eine Implementationsstrategie der Mutual Adapta-
+ tion, mit frühzeitiger Information der Lehrenden über eine geplante
+ Innovation und mit einer flexiblen Anpassung an die Erfordernisse
+ der unterrichtlichen Praxis bei der Programmdurchführung.
+
+ 106 Förderung des Textverstehens
+## S19
+Beispiel: Lesen im Leseteam trainieren
+
+ Auch das Förderprogramm Lesen im Leseteam trainieren (Munser-­
+ Kiefer & Kirschhock, 2012) arbeitet nach der Methode des rezip-
+ roken Lesens – diesmal mit Kindern dritter und vierter Klassen.
+ Wieder werden die vier bewährten Lesestrategien Klären, Fragen,
+ Zusammenfassen und Vorhersagen vermittelt und eingeübt. Wieder
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ wird nach einer einführenden Phase und nach den gemeinsamen
+ Übungen im Klassenverband die eigentliche Trainingsarbeit in
+ Kleingruppen (Leseteams) erbracht. Zu rechnen ist mit 30 bis
+ 40 Programmeinheiten im Umfang von jeweils einer Unterrichts-
+ stunde.
+ Auch die Autorinnen von Lesen im Leseteam trainieren heben
+ hervor, dass es zusätzlicher Reflexionsphasen im Klassenunterricht
+ bedarf, damit nicht nur (deklaratives) Wissen über Lesestrategien
+ erworben, sondern auch ein selbstständiger, flexibler und situations-
+ angemessener Einsatz solcher Strategien gebahnt wird. Als Gelin-
+ For personal use only.
+
+ gensbedingungen des Strategietrainings benennen sie auch, dass
+ ein Mindestniveau basaler Lesefertigkeiten bereits vorhanden sein
+ muss. Was aber, wenn eine größere Anzahl der Dritt- und Viert-
+ klässler noch Schwierigkeiten mit dem Wortlesen und mit der Lese-
+ flüssigkeit hat?
+ Dem wird Rechnung getragen. Das Strategietraining im Lese-
+ team ist nur einer von zwei Programmbausteinen. Vorangestellt ist
+ ein Programmbaustein zur Förderung basaler Lesefertigkeiten (Blitz-
+ lesen) durch gemeinsames Lautlesen. Wo noch nicht hinreichend flüs-
+ sig gelesen werden kann, müssen ausreichende Lernzeiten für diesen
+ ersten Programmbaustein eingeplant werden. Auch das Lautlesen
+ findet in Partnerarbeit statt, indem abschnittsweise abwechselnd laut
+ gelesen wird. Das jeweils nicht lesende Kind coacht seinen Partner,
+ indem es ihn auf Fehler aufmerksam macht. Die Fehlerwörter wer-
+ den dann gemeinsam korrigiert und geübt.
+ Vorliegende Evaluationsstudien belegen die Wirksamkeit des
+ Förderprogramms, und zwar sowohl im Hinblick auf eine Leistungs-
+ steigerung bei der Worterkennung (basale Lesefertigkeiten) als auch
+ für den Erwerb von Lesestrategiewissen. Nicht ganz so groß fallen
+ die Effekte auf das Leseverständnis aus. Besonders überraschend
+
+ Beispiel: Lesen im Leseteam trainieren 107
+## S20
+ist diese vergleichsweise geringere Wirksamkeit nicht, weil für die
+ meisten Dritt- und Viertklässler ein Strategietraining noch zu früh
+ kommen wird. Vor allem für die besonders leseschwachen Kinder
+ sind die Zugewinne folglich nur gering.
+
+ Beispiel: Lesetraining Burg Adlerstein
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Das Lesetraining Burg Adlerstein (Pronold-Günthner et al., 2014)
+ vermittelt kognitive und metakognitive Lesestrategien und ist für
+ Schülerinnen und Schüler der Jahrgangsstufen 4 bis 6 geeignet.
+ Insbesondere sind leseschwache Sekundarschüler der fünften und
+ sechsten Jahrgangsstufe die Zielgruppe des Programms.
+ Im Rahmen eines siebenstufigen Selbstregulationszyklus sollen
+ die Schülerinnen und Schüler drei metakognitive und kognitive
+ Lesestrategien erlernen. Die drei Lesestrategien sind: (1) Fragen zu
+ einem Text formulieren, um eine zielorientierte Lesehaltung aufzu-
+ bauen, (2) einen Text selektiv überfliegen sowie (3) Überschriften zu
+ For personal use only.
+
+ einzelnen Textabschnitten generieren. Gearbeitet wird mit einem
+ Erzähltext – dies ist schon deshalb bemerkenswert, weil sich die
+ meisten Strategietrainings auf das Lesen von Sachtexten beziehen.
+ Die in 30 kurze Kapitel eingeteilte Textgrundlage erzählt eine fort-
+ laufende Geschichte um das Sportinternat Burg Adlerstein. Zu
+ jedem gelesenen Kapitel werden zehn Fragen zum Textverstehen
+ gestellt, die unterschiedliche Niveaus der Verstehensleistung adres-
+ sieren: Informationen wiedergeben, Informationen verknüpfen und
+ Schlüsse ziehen, Inhalte reflektieren und bewerten.
+ Der Selbstregulationszyklus, der während der Programmarbeit
+ mehrfach durchlaufen wird, umfasst insgesamt sieben Kompo-
+ nenten, und zwar zur (1) Selbsteinschätzung, (2) Zielsetzung und
+ (3) Strategieplanung vor dem Lesen, zur (4) Strategieanwendung,
+ (5) Strategieüberwachung und (6) Strategieanpassung während des
+ Lesens sowie (7) zur Ergebnisbewertung nach dem Lesen. Das Trai-
+ ning kann im Regelunterricht eingesetzt werden, aber auch zur indi-
+ viduellen Förderung leseschwacher Schülerinnen und Schüler. Für
+ das gesamte Trainingsprogramm sind etwa 35 Unterrichtsstunden
+ einzuplanen. Das Training sollte über einen längeren Zeitraum,
+ aber in einem Stück absolviert werden. Ein Lehrermanual sowie
+
+ 108 Förderung des Textverstehens
+## S21
+die von den Kindern benötigten Arbeitshefte sind publiziert. Erste
+ Evaluationsstudien belegen moderate Effekte – vor allem im Hin-
+ blick auf die basalen Lesefertigkeiten.
+
+ Beispiel: Kooperatives Lesen mit TRAIL
+
+ TRAIL (Training Reading and Improving Literacy) ist ein ko­operatives
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Lernarrangement auf der Grundlage des Tandemlesens mit einem
+ besser lesenden und einem leseschwächeren Partner. Das Trainings-
+ programm ist von Maik Philipp, Martin Brändli und Katharina Kirch-
+ hofer (2014) in der »bergigen« Schweiz entwickelt worden, weshalb im
+ Sinne einer landesstereotypen Klettermetapher von Streckenprofilen
+ und von Aufstiegen die Rede ist und von Vor- und Nachkletterern
+ bzw. von Kletterern und von Sicherern. Gemeinsam lesen die Vor-
+ und Nachkletterer einen Sachtext halblaut und schulen so ihre Lese-
+ flüssigkeit. In wechselnden Rollen erlernen sie nach den Prinzipien
+ des reziproken Lesens verschiedene Lesestrategien, um Textinhalte
+ For personal use only.
+
+ besser zu verstehen.
+ TRAIL sieht drei Trainingslektionen pro Woche vor. Dem
+ Trainingsmanual ist eine CD mit mehr als 130 Übungstexten in
+ unterschiedlichen Schwierigkeitsstufen beigefügt. Auch gibt es
+ Materialvorlagen, anhand derer die Jugendlichen ihren Fortschritt
+ bei der Leseflüssigkeit regelmäßig überprüfen können. TRAIL ist
+ ein kombiniertes Programm, weil sowohl basale Lesefertigkeiten,
+ als auch hierarchiehöhere Verstehensprozesse trainiert werden. In
+ insgesamt zwölf Lektionen geht es z. B. (1) um die Förderung des
+ flüssigen Lautlesens, (2) um das Nacherzählen von Texten, (3) um
+ das Erkennen von Kernaussagen, (4) um das Zusammenfassen
+ von Textinhalten und (5) um das Vorhersagen nachfolgender Text-
+ inhalte.
+ Als Vermittlungsform spielt das Prinzip des kooperativen Ler-
+ nens und Lehrens eine große Rolle – wie wir es bereits in den
+ Lautlesetandems zur Förderung der Leseflüssigkeit und bei den
+ Lesesportlern durch die Methode des reziproken Lesens zur För-
+ derung von Lesestrategien kennengelernt haben. Hinzu kommen
+ die Prinzipien des Modelllernens sowie das Verwenden von Lern-
+ gerüsten (Scaffolding). Damit hat die Schweizer Autorengruppe
+
+ Beispiel: Kooperatives Lesen mit TRAIL 109
+## S22
+sowohl was die Programminhalte angeht, als auch was die Ver-
+ mittlungsformen angeht, alle theoretisch begründeten und nach-
+ weislich wirksamen Elemente erfolgreicher Leseförderung berück-
+ sichtigt. Es verwundert nicht, dass positive Evaluationsergebnisse
+ vorliegen.
+ Die Empfehlungen zur Programmdurchführung zeichnen
+ sich – wie auch bei den Textdetektiven und anderen strategie-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ orientierten Programmen – durch eine vergleichsweise Engführung
+ und durch detaillierte Anweisungen aus. Zu jeder Lektion wer-
+ den nicht nur die Lernziele, die benötigten Unterlagen sowie ein
+ Zeitplan vorgegeben bzw. bereitgestellt, sondern es wird auch die
+ exakte Vorgehensweise skizziert, bis hin zu den Instruktionen der
+ Lehrpersonen im Wortlaut. Mancher mag dies als unerwünschte
+ Gängelung wahrnehmen, andere betrachten diese Engführung als
+ erwünschte Hilfestellung.
+
+ Beispiel: conText
+ For personal use only.
+
+ Das Leseförderprogramm conText (mit Texten arbeiten) unter-
+ scheidet sich von den bislang vorgestellten Programmen. Anders
+ als etwa bei den Textdetektiven oder bei den Leseteams werden
+ Lesestrategien nämlich nicht explizit vermittelt, sondern sollen
+ implizit erlernt (entdeckt) werden. Hinter conText (Lenhard et al.,
+ 2013) verbirgt sich ein intelligentes tutorielles System, mit dessen
+ Hilfe die Fähigkeit zum Zusammenfassen von Texten – einer der
+ wichtigsten Lesestrategien überhaupt – sukzessive verbessert wer-
+ den soll.
+ conText besteht aus vier Programmschritten und erfordert
+ die Bereitstellung von Computern für die Programmteilnehmer.
+ Zunächst wird die Bedienung des Programms erläutert und es
+ wird erklärt, was man unter einer Zusammenfassung versteht.
+ Schülerinnen und Schüler der Sekundarstufe lesen anschließend
+ zunächst (1) einen Sachtext. Etwa 20 naturwissenschaftliche Sach-
+ texte bietet das Programm conText für die Trainingsarbeit an, wei-
+ tere Texte können bei Bedarf über einen Editor hinzugefügt wer-
+ den. Danach muss (2) eine Zusammenfassung in eigenen Worten
+ geschrieben werden. Während sie das tun, erhalten die Schülerin-
+
+ 110 Förderung des Textverstehens
+## S23
+nen und Schüler online automatische Rückmeldungen über die
+ Anzahl der bereits geschriebenen Wörter, über falsch geschriebene
+ Wörter, über stilistische Inkonsistenzen sowie über »plagiierte«
+ Wörter und Satzteile. Plagiierte Wörter sind die Originalwörter
+ des gelesenen Textes. Im nächsten Programmschritt wird (3) eine
+ automatische Satzanalyse der angefertigten Zusammenfassung vor-
+ genommen. Die Programmsoftware bedient sich dazu eines Ver-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ fahrens aus dem Bereich der automatischen Sprachverarbeitung –
+ der Latenten Semantischen Analyse –, das auf die Erkennung von
+ Bedeutungsinhalten auf der Wortebene spezialisiert ist. Zu jedem
+ der 20 Programmtexte gibt es quasi eine interne Masterfolie – eine
+ Idealzusammenfassung des Textinhalts –, die als Referenz betrachtet
+ wird. Im Rahmen der Satzanalyse werden Dopplungen (Redundan-
+ zen) genauso markiert wie Sätze, die mit dem Originaltext inhalt-
+ lich gar nichts zu tun haben (irrelevante Sätze). Die Lerner werden
+ nun zum »Nachbessern« aufgefordert. Im letzten Programmschritt
+ erfolgt (4) eine inhaltliche Rückmeldung zu den finalen Zusammen-
+ For personal use only.
+
+ fassungen. Damit ist gemeint, dass conText für den gesamten Text
+ wie für jeden einzelnen Textabschnitt eine Bewertung darüber »aus-
+ gibt«, wie gut der Textinhalt durch die geschriebene Zusammen-
+ fassung wiedergegeben ist. Weil die Schülerinnen und Schüler das
+ Trainingsprogramm selbstständig durchlaufen, gibt es im Anschluss
+ an diese Inhaltsrückmeldung zwei Optionen: Entweder sie über-
+ arbeiten ihren Entwurf und durchlaufen die vier Programmschritte
+ erneut oder sie sind mit dem Ergebnis – mit ihrer Zusammen-
+ fassung – zufrieden und wählen ggf. einen weiteren Sachtext zur
+ Bearbeitung aus.
+ Die Grundidee ist, dass es durch angeleitetes Üben und durch
+ korrigierende Rückmeldungen gelingt, die wichtige Lesestrategie des
+ Zusammenfassens prozedural zu erwerben, ohne dass das deklarative
+ Strategiewissen explizit vermittelt wird. Und ohne dass die Lehr-
+ person (der Lese-Meister) die kompetente Strategieanwendung
+ modelliert. Über die automatisierten Rückmeldungsschleifen – so
+ die lerntheoretische Überlegung – werden die Textinhalte inten-
+ siver verarbeitet und die Zusammenfassungen sukzessive bes-
+ ser und vollständiger. Evaluationsstudien zeigen, dass dies gelingt.
+ Bemerkenswert ist, dass nicht nur die Leseflüssigkeit und das Text-
+
+ Beispiel: conText 111
+## S24
+verstehen durch conText verbessert werden, sondern dass zugleich
+ Lesestrategiewissen erworben wird – obgleich doch deklaratives
+ Strategiewissen gar nicht explizit vermittelt wurde.
+ Wolfgang Schneider (2017), einer der Programmentwickler, weist
+ auf zwei Schwachpunkte hin, die es bei einer Weiterentwicklung
+ von conText zu beheben gilt. Zum einen erfassen die Programm-
+ algorithmen nur die Wortbedeutungen und lassen syntaktische
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Aspekte fast völlig außer Acht. Das ist eine extreme Vereinfachung
+ der Bedeutungsanalyse, weil es bei der Herstellung lokaler Kohären-
+ zen sehr wohl auf die Beziehungen zwischen Wörtern ankommt und
+ auf die Wortreihenfolge in Sätzen. Und die zweite Einschränkung
+ besteht darin, dass (orthographisch) falsch geschriebene Wörter bei
+ der Satzanalyse vom Programm gar nicht erkannt und auch nicht
+ verarbeitet werden. Für rechtschreibschwache Kinder und Jugend-
+ liche, deren Zusammenfassungen nicht selten viele Schreibfehler
+ enthalten, ist conText demnach nicht geeignet.
+ For personal use only.
+
+ Beispiel: Lesen macht stark
+
+ Anders als bei den bislang vorgestellten Verfahren handelt es sich
+ bei dem in Schleswig-Holstein entwickelten Förderkonzept Lesen
+ macht stark um eine vom Bildungsministerium initiierte (und auch
+ finanzierte) großflächige Maßnahme im Sinne eines durchgängigen
+ Förderkonzepts von der ersten bis zur achten Jahrgangsstufe. Lesen
+ macht stark wird an vielen Hauptschulen, Gemeinschaftsschulen und
+ Grundschulen in Schleswig-Holstein eingesetzt. Für die Lehrpersonen
+ stehen professionell entwickelte und gestaltete Diagnose- und
+ Fördermaterialien zur Verfügung und sie werden mit intensiven Maß-
+ nahmen der Lehrerfortbildung auf die Programmarbeit vorbereitet.
+ Eine umfängliche wissenschaftliche Begleitung und Evaluation wird
+ vom Institut für Qualitätsentwicklung an Schulen Schleswig-Holstein
+ (IQSH), dem Leibniz-Institut für die Pädagogik der Naturwissen-
+ schaften und Mathematik (IPN), der Christian-Albrechts-Universität
+ zu Kiel (CAU) und dem Kölner Mercator-Institut für Sprachförderung
+ und Deutsch als Zweitsprache (MI) verantwortet.
+ Inhaltlich wird das gemacht, was in den meisten anderen Förder-
+ programmen auch gemacht wird: Kognitive und metakognitive
+
+ 112 Förderung des Textverstehens
+## S25
+Lesestrategien werden vermittelt und eingeübt und durch das
+ Bereitstellen interessanter Texte sollen die Lesezeiten und die Lese-
+ motivation erhöht bzw. gefördert werden. Für Schülerinnen und
+ Schüler der Primarstufe bzw. für die besonders leseschwachen älte-
+ ren Kinder wird zudem das Lesen auf Wortebene geübt.
+ Eine individuelle Lesemappe (Riecke-Baulecke, 2009) enthält
+ Registerblätter zur Dokumentation und Ritualisierung von Lesezeiten
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ (Lesewoche), zur Steigerung der Lesemotivation (Lesetexte), zur För-
+ derung der Selbststeuerung der eigenen Leseprozesse (Nachdenken),
+ zur Entwicklung von Lesestrategien (Lesetipps) und zur Dokumenta-
+ tion der eigenen Lernfortschritte (Lernplan). Im Abschnitt Lesetipps
+ heißt es beispielsweise unter Texte lesen – Schritt für Schritt:
+ Vor dem Lesen
+ ȤȤ Was weißt du schon über das Thema?
+ ȤȤ Welche Fragen hast du an den Text?
+ ȤȤ Warum/mit welchem Ziel liest du diesen Text?
+ For personal use only.
+
+ Während des Lesens
+ ȤȤ Lies den Text einmal ganz. Lies über schwierige Stellen hinweg.
+ ȤȤ Nutze Abbildungen.
+ ȤȤ Teile den Text in Abschnitte ein.
+ ȤȤ Markiere Schlüsselbegriffe. Mache Randnotizen.
+
+ Nach dem Lesen
+ ȤȤ Fasse einzelne Abschnitte zusammen.
+ ȤȤ Schreibe offene Fragen auf.
+ ȤȤ Vergleiche dein Vorwissen mit den neuen Informationen.
+ ȤȤ Sprich mit jemandem über das Gelesene.
+
+ Und ebenfalls unter Lesetipps heißt es im Abschnitt Texte knacken
+ in sechs Schritten.
+ 1. Sieh dir die Bilder an, wenn es welche gibt.
+ 2. Lies die Überschrift.
+ 3. Lies die Einleitung, wenn es eine gibt.
+ 4. Achte auf die Absätze und ihre Überschriften.
+ 5. Achte auf Schlüsselwörter.
+ 6. Schlage schwierige Wörter erst zum Schluss im Lexikon nach.
+
+ Beispiel: Lesen macht stark 113
+## S26
+Eine Besonderheit von Lesen macht stark – wie im Übrigen auch
+ des analog konzipierten Förderkonzepts Mathe macht stark – ist
+ das Prinzip der individuellen Förderung durch das Bereitstellen
+ von Lernmaterialien, die auf die unterschiedlichen Lernausgangs-
+ lagen der Kinder genau abgestimmt sind. Deshalb ist eine Eingangs-
+ diagnostik vorangestellt, um die Schülerinnen und Schüler während
+ des Trainings mit solchen Übungsheften arbeiten zu lassen, die ihren
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Lernfähigkeiten entsprechen.
+ Weil die Konzeption von Lesen macht stark in einer Reihe von
+ Publikationen des IQSH dargelegt wurde und weil die Förder-
+ materialien mittlerweile im Cornelsen-Verlag leicht zugänglich
+ sind, kann das Förderprogramm natürlich auch an Schulen außer-
+ halb Schleswig-Holsteins zum Einsatz kommen. Über Lesen macht
+ stark und seine Einbettung in die Initiative Niemanden Zurücklassen
+ informiert: http://nzl.lernnetz.de/index.php/lesen-macht-stark.html.
+
+ Weitere Förderprogramme
+ For personal use only.
+
+ Wie in Schleswig-Holstein (Lesen macht stark), sind auch in ande-
+ ren Bundesländern – initiiert von den zuständigen Ministerien –
+ Handreichungen bzw. Förderkonzepte für die Leseförderung in der
+ Fläche entwickelt und veröffentlicht worden, so etwa in Hessen ein
+ Praxisleitfaden für alle Schulformen (Krug & Nix, 2017). Der modular
+ aufgebaute hessische Praxisleitfaden eines schulischen Leseförder-
+ konzepts skizziert drei Fortbildungsmodule und beschreibt im Sinne
+ einer Schulentwicklungsmaßnahme notwendige Schritte zur Ver-
+ ankerung eines schulischen Leseförderkonzepts im Schulcurriculum.
+ Die Inhalte der Fortbildungsmodule entsprechen im Wesentlichen
+ dem, was unter Förderung der Leseflüssigkeit und Förderung von
+ Lesestrategien bereits beschrieben wurde. Hinzu kommt, dass die
+ bislang nur am Rande angesprochene Problematik der Förderung
+ der Lesemotivation Beachtung findet. Mit dem hessischen Praxis-
+ leitfaden wird der Versuch unternommen, die Lücke zwischen For-
+ schung und Praxis zu schließen.
+ Die theoretisch fundierten und in Bezug auf ihre Wirksamkeit
+ in methodisch aufwendigen Studien positiv evaluierten Förder-
+ ansätze, die in den Forschungsarbeiten von Tobias Richter und
+
+ 114 Förderung des Textverstehens
+## S27
+Marco Ennemoser bzw. von Elmar Souvignier zum Einsatz kamen,
+ wurden bereits im Zusammenhang mit der Leseflüssigkeit ( Kap. 5)
+ erwähnt. Für sie gilt, dass sie noch im Forschungskontext stehen und
+ dass eine abschließende Beurteilung ihres Potenzials in der Unter-
+ richtspraxis derzeit nicht möglich ist. Für beide Förderansätze gilt
+ allerdings auch, dass an eine Verbreitung der Trainingsmaterialien
+ für die Unterrichtspraxis derzeit gar nicht gedacht ist. Schade! Gra-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ vierender ist allerdings das gegenteilige Problem: Dass es nämlich
+ hervorragend aufbereitete und professionell gestaltete Trainings-
+ materialien im Buchhandel gibt, über deren Wirksamkeit kaum
+ etwas bekannt ist.
+ Für das LekoLemo-Training von Streblow, Schiefele und Riedel
+ (2012) belegen die vorliegenden Evaluationsstudien eine moderate
+ Programmwirksamkeit – dennoch ist eine Veröffentlichung der
+ Trainingsmaterialien offenbar nicht vorgesehen. Das Training orien-
+ tiert sich an einem bewährten amerikanischen Programm und zielt
+ zugleich auf die Verbesserung der Lesekompetenz (Leko) und der
+ For personal use only.
+
+ Lesemotivation (Lemo). Neben einem Programmbaustein zur Auf-
+ rechterhaltung der Lesemotivation gibt es ein klassisches Strategie-
+ training (Vorwissen aktivieren, Wichtiges unterstreichen, Umgang
+ mit Textschwierigkeiten, Wichtiges zusammenfassen) sowie gezielte
+ textbezogene Übungen zum Ermitteln von Informationen, zum text-
+ bezogenen Interpretieren und zum Reflektieren und Bewerten von
+ Textaufgaben. Für die aufwendige Programmdurchführung werden
+ etwa zwölf Zeitstunden veranschlagt – das Training soll in Klein-
+ gruppen durchgeführt werden, die jeweils von einer Lehrperson zu
+ betreuen sind.
+ Lesen. Das Training ist vor etwa zehn Jahren von einer Schweizer
+ Autorengruppe um Andrea Bertschi-Kaufmann entwickelt worden
+ und mittlerweile im Klett-Verlag in einer Reihe von Bänden für den
+ Einsatz in den Jahrgangsstufen 2 bis 9 verfügbar (Bertschi-Kaufmann
+ et al., 2015; Kruse et al., 2011). Das modular aufgebaute Trainings-
+ programm eignet sich für den Einsatz im Schulunterricht und für das
+ Üben zuhause. Es zielt auf unterschiedliche Teilprozesse des Lesens,
+ die als (1) Lesefertigkeiten (schnelles und genaues Dekodieren von
+ Wörtern und Sätzen und das Herstellen lokaler Kohärenzen), (2) als
+ Lesegeläufigkeit (das flüssige und das genaue Lesen) und als (3) stra-
+
+ Weitere Förderprogramme 115
+## S28
+tegisches Lesen (bewusste Steuerung des Leseprozesses) bezeichnet
+ werden. Das sehr breit angelegte Förderkonzept enthält auch Bau-
+ steine, die als umstritten gelten – so etwa ein »Fitness-Training für
+ die Augen«. Wirksamkeitsnachweise für das Förderprogramm gibt
+ es nicht.
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ Wirksamkeit von Strategietrainings
+
+ Strategietrainings bzw. jene Trainingsbausteine der kombinierten
+ Verfahren, die sich auf die Förderung kognitiver und metakognitiver
+ Lesestrategien beziehen, haben sich im Allgemeinen als wirksam
+ erwiesen. Das zeigen sowohl zusammenfassende (Meta-)Analysen
+ als auch eine Reihe von Einzelstudien zu den Förderprogrammen.
+ Für nahezu alle der oben vorgestellten Förderprogramme sind unter
+ kontrollierten Bedingungen – in Vergleichsgruppen-Designs mit Vor-
+ und Nachtestung der untersuchten Fertigkeiten – wissenschaftliche
+ Untersuchungen durchgeführt worden. Meist sind dabei bedeutsame
+ For personal use only.
+
+ Effekte der Programmdurchführung zutage getreten. In aller Regel
+ sind die Studien von den Programmautoren selbst verantwortet wor-
+ den. Besonders viele Wirksamkeitsstudien gibt es für das Programm
+ der Text- bzw. Lesedetektive. Besonders umfangreich sind die Stich-
+ proben, auf die sich Begleituntersuchungen des Programms Lesen
+ macht stark beziehen.
+ Die meisten Wirksamkeitsstudien sind dem Bereich der anwen­
+ dungsorientierten Grundlagenforschung zuzuordnen, zielen also
+ per se gar nicht auf die Entwicklung einer praxistauglichen Förder-
+ maßnahme, sondern auf den Nachweis eines Effekts infolge einer
+ theoretisch begründbaren Intervention. Deshalb gibt es auch eine
+ Reihe von Studien, in denen nicht die allgemeinen, sondern die dif-
+ ferenziellen Effekte im Mittelpunkt des Forschungsinteresses stehen.
+ Etwa wenn es um das Erkennen von Moderatoren oder Mediatoren
+ der Wirksamkeit geht, also um die Suche nach Rahmenbedingungen,
+ die auf das Ausmaß eines Effekts Einfluss nehmen. Oder es geht um
+ die Frage, ob Teilgruppen von Kindern und Jugendlichen – beispiels-
+ weise solche mit besonders guten oder besonders ungünstigen Lern-
+ voraussetzungen – mehr oder weniger stark von einem Strategie-
+ training profitieren.
+
+ 116 Förderung des Textverstehens
+## S29
+Die Befundlage zur Wirksamkeit der strategieorientierten Förder-
+ programme lässt sich wie folgt zusammenfassen: Wirksam sind vor
+ allem solche Ansätze, bei denen kooperative Lehr-Lernformen
+ genutzt werden, wo Lesestrategiewissen explizit vermittelt und die
+ Strategieanwendung modellhaft vorgeführt wird, wo genügend Zeit
+ für das angeleitete und selbstständige Einüben der Lesestrategien
+ eingeplant wird, wo sowohl kognitive als auch metakognitive Strate-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ gien vermittelt werden – und wo darauf geachtet wird, dass für eine
+ Förderung der hierarchiehöheren Leseprozesse ein Funktionieren
+ der basalen Lesefertigkeiten eine notwendige Voraussetzung darstellt.
+ Dass sich auch nachweislich wirksame Förderprogramme nicht
+ ohne Weiteres in den Regelunterricht implementieren lassen, ist
+ bereits erwähnt worden. Maik Philipp und Elmar Souvignier (2016)
+ haben eine Reihe von Implementationsbarrieren, aber auch von
+ -erleichterungen benannt. Hinderlich für eine gelingende Imple-
+ mentation ist es beispielsweise, wenn eine Fördermaßnahme von
+ den Lehrpersonen – die sie ja durchführen müssen – als nicht
+ For personal use only.
+
+ angemessen und als nicht machbar empfunden wird. Wo die
+ Angemessenheit und die Machbarkeit einer Maßnahme von vorn-
+ herein angezweifelt werden – beispielsweise weil den Lehrpersonen
+ ein Förderprogramm als zu voraussetzungsreich für ihre Kinder
+ erscheint –, sind die Rahmenbedingungen denkbar ungünstig. Als
+ Erleichterungen einer gelingenden Implementation gelten hingegen
+ die folgenden Rahmenbedingungen: (1) Dass sich die Lehrpersonen
+ aus freien Stücken für die Durchführung eines Förderprogramms
+ entscheiden, (2) dass zur Programmdurchführung genügend Infor-
+ mationen und unterstützende Materialien zur Verfügung gestellt
+ werden, (3) dass es vorbereitende Fortbildungsmaßnahmen und
+ begleitende Austauschtreffen gibt, und (4) dass die zeitliche Aus-
+ dehnung einer Fördermaßnahme nicht allzu umfangreich ist.
+ Die zentralen Probleme schwacher Leser liegen allerdings nicht
+ nur und nicht in erster Linie im mangelnden Textverstehen, son-
+ dern bereits bei der Worterfassung. Fördermaßnahmen für Kinder
+ und Jugendliche mit ausgeprägten Leseschwierigkeiten müssen des-
+ halb zunächst bei der Vermittlung des alphabetischen Prinzips, beim
+ Aufbau eines möglichst großen Sichtwortschatzes und bei der Ver-
+ besserung der Leseflüssigkeit ansetzen ( Kap. 7). Denn schwache
+
+ Wirksamkeit von Strategietrainings 117
+## S30
+Leser haben nicht selten Ausweichstrategien beim Lesen entwickelt
+ und verstehen oft auf der Textebene – weil sie den Satzkontext nut-
+ zen – sehr viel besser, als man es aufgrund ihrer bescheidenen basa-
+ len Lesefertigkeiten eigentlich erwarten würde. Beim lauten Vor-
+ lesen raten sie, wenn ihnen das Rekodieren auf der Wortebene zu
+ mühsam erscheint.
+ Mit Blick auf die Notwendigkeit von Fördermaßnahmen kann
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ es in Bezug auf die hierarchiehöheren (Lesestrategien) und die
+ hierarchieniedrigeren Teilprozesse des Lesens (Worterkennung
+ und Leseflüssigkeit) allerdings kein Entweder-Oder geben. Beim
+ Textverstehen überlappen die Repräsentationsebenen, werden Text-
+ basis- und Situationsmodell in wechselseitiger Abhängigkeit aus-
+ gebildet. Das textstruktur- und das textinhaltsbezogene Vorwissen
+ eines Lesers beeinflussen die Schnelligkeit der Worterkennung und
+ die lokale Kohärenzbildung – also die hierarchieniedrigen Pro-
+ zesse. Genauso sind aber ein umfangreicher Sichtwortschatz und
+ eine hohe Leseflüssigkeit ihrerseits günstige Voraussetzungen für
+ For personal use only.
+
+ den Aufbau eines adäquaten Situationsmodells auf der hierarchie-
+ höheren Ebene.
+
+ Textsorten- und Textstrukturwissen
+
+ Verschiedentlich wird hervorgehoben, dass neben dem lese-
+ strategischen Wissen und der Fähigkeit zur Anwendung der kogni-
+ tiven und metakognitiven Lesestrategien auch das Wissen über Text-
+ sorten und -strukturen das Textverstehen erleichtert. Wer typische
+ Argumentationsstrukturen von Sachtexten kennt, kann seinen Lese-
+ prozess leichter (ökonomischer) organisieren und den Verarbeitungs-
+ aufwand verringern. Das kommt der Verstehens- und Behaltensleis-
+ tung zugute. Auch wer weiß, wie eine Fabel oder eine Erzählung oder
+ ein Gedicht üblicherweise aufgebaut sind und welche Darstellungs-
+ mittel dabei zum Einsatz kommen können, wird sich leichter mit
+ dem Lesen literarischer Texte tun. Gut auch, wenn man Sachtexte
+ von literarischen Texten überhaupt unterscheiden kann.
+ Welche Textsorten gibt es? Cornelia Rosebrock (2016) unter-
+ scheidet unter den Sach- und Informationstexten zwischen (1) dar-
+ stellenden, wissensvermittelnden Lehrtexten, (2) argumentieren-
+
+ 118 Förderung des Textverstehens
+## S31
+den Persuasionstexten und (3) Instruktionstexten, die konkrete
+ Handlungsanweisungen beinhalten. Leicht einsichtig, dass es den
+ Leseprozess erleichtert, wenn die Kinder und Jugendlichen auf
+ Anhieb erkennen, welche Textgattung sie gerade vor sich haben. Je
+ nach Textgattung folgen solche Texte meist einem prototypischen
+ Aufbau und bedienen sich spezieller Argumentationsmuster. Bei lite-
+ rarischen Texten, insbesondere bei den Erzähltexten, sind es andere
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+
+ allgemeine Merkmale, die ihre Erschließung erleichtern – sofern
+ man sie kennt! Die Fiktionalität solcher Texte ist wohl ihre wichtigste
+ Eigenheit, aber auch die Subjektivität ihrer Auslegung. Wer sich auf
+ einen literarischen Text einlässt, muss gewahr sein, dass die »üblichen
+ Nützlichkeits- und Wahrheitskriterien der Alltagskommunikation«
+ hier nicht gelten. Literarische Texte sind uneindeutig. Ob ein Sachtext
+ oder ein literarischer Text gelesen wird, sollte vor dem Lesen erkannt
+ werden, weil es unterschiedlicher Lesehaltungen bedarf, um ihnen
+ gerecht zu werden. Im Deutschunterricht, aber auch im Unterricht
+ der Sachfächer wird auf eine Ausbildung und Ausdifferenzierung
+ For personal use only.
+
+ solcher Lesehaltungen zu achten sein (Rosebrock & Nix, 2017).
+ Regelrechte Förderprogramme zur Vermittlung von Textsorten-
+ und Textstrukturwissen gibt es nicht, jedenfalls nicht in einer
+ Systematik, wie sie für die Strategie- oder Flüssigkeitsförderung
+ beschrieben war. Hilfreich ist es, vor dem Lesen eine Erwartungs-
+ haltung zum Text aufzubauen, welche das bereits vorhandene Text-
+ genrewissen aktiviert. Wer beim raschen Überfliegen oder schon an
+ der Überschrift erkennt, dass es sich um eine Fabel, um ein Gedicht
+ oder um einen erklärenden Sachtext handelt, wird je andere Erkennt-
+ nisstrukturen bemühen und je andere kognitive Schemata nutzen,
+ um Kohärenzen herzustellen. Wo im Rahmen von Förderansätzen
+ Wissen über Textstrukturen vermittelt wurde, ist dies vor allem im
+ Zusammenhang mit Sachtexten geschehen. Die Befunde zeigen, dass
+ sich solche Interventionen positiv auf das Textverstehen auswirken.
+
+ Fazit
+
+ Im sechsten Kapitel sind Möglichkeiten zur Förderung des Text-
+ verstehens behandelt worden. Auf die Prozessebene des Lesens
+ bezogen, sind es die hierarchiehöheren Prozesse, um die es bei sol-
+
+ Fazit 119
+## S32
+chen Fördermaßnahmen geht. Besonders umfängliche und positive
+ Erfahrungen hat man mit Förderverfahren gemacht, in denen kogni-
+ tive und metakognitive Lesestrategien trainiert werden. Methodisch
+ haben sich dabei Vorgehensweisen bewährt, die auf eine explizite
+ Vermittlung und Modellierung von Lesestrategien setzen, verbunden
+ mit kooperativen Phasen des angeleiteten und später selbstständigen
+ Übens.
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 11 2025
+ For personal use only.
+
+ 120 Förderung des Textverstehens

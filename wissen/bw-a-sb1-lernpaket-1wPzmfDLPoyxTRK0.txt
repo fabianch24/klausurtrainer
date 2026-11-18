@@ -1,0 +1,156 @@
+# BW-A Sb1 – Lernpaket.md
+Pfad: Lernpakete
+Id: 1wPzmfDLPoyxTRK0GLM_3TDmZGysvqWUq
+## A1
+# Lernpaket BW-A Sb1 – Einführung in Unterricht, Diagnostik und Beratung (Vorlesung 1–4)
+> **Für ChatGPT:** Das ist das Lernmaterial für die Klausur. Nutze nur diese Datei (und ggf. hochgeladene Folien). Stell immer nur eine Frage, warte auf die Antwort und verrate Lösungen aus der Fragenbank erst danach.
+**Stand:** 06.11.2026, Vorlesungen 1–4. Wird ergänzt, sobald neue Vorlesungen dazukommen.
+**Klausur:** Die BW-A-Klausur prüft Sb1 und Sb2 gemeinsam als eKlausur: **90 Minuten, 50 Multiple-Choice-Fragen aus einem Fragenpool (25 zu Sb1, 25 zu Sb2), genau eine Antwort richtig** (Moodle-FAQ „Worin besteht die Klausur?“). Die Sb1-FAQ nennt 5 Antwortmöglichkeiten pro Frage, die Sb2-FAQ 4. Folie V1 F30 sprach noch von ca. 20 Fragen je Teil.
+**Quellen:** Folien „BW-A Sb1/Vorlesungen“ (V = Vorlesung, F = Folie), Prof. Dr. Ilonca Hardy. Leitliteratur: Kunter & Trautwein (2026), *Psychologie des Unterrichts*.
+*Kursiv = Vermutung oder Schlussfolgerung von Claude, nicht offiziell.*
+Organisation (V1 F29–30)
+- **Aktive Teilnahme (TN):** mindestens 4 von 5 Aufgaben bestanden. Das ist Voraussetzung für die Klausurzulassung.
+- Die Aufgaben gibt es am 22.10., 05.11., 26.11., 10.12. und 14.01.; Abgabe jeweils 1 Woche später um 23:59.
+## A2
+- Weitere Themen: 12.11. differenzielle Lernvoraussetzungen, 19.11. Inklusion, 26.11. Klassenführung, 03.12. kognitive Aktivierung und konstruktive Unterstützung, 10.12. Schüler:innenorientierung, 17.12. lehrkraftorientierte Methoden, 14.01. digitale Medien, 21.01. Ganztag, 28.01.–11.02. Diagnostik.
+V1 – Einführung (15.10.)
+- Lehrkräfte sind „Fachleute für das Lernen“: Planung, Organisation, Reflexion, Bewertung und Evaluation von Lehr-Lernprozessen (KMK/Gewerkschaften, 2001; F12).
+- **Bildungswissenschaften** sind die Disziplinen zu Bildungs- und Erziehungsprozessen, Bildungssystemen und Rahmenbedingungen (KMK, 2004).
+- Vier Kompetenzbereiche: **Unterricht, Erziehung, Diagnostik & Beratung, Innovation** (F13).
+- L1 braucht 60 CP in sechs BW-Modulen (A–F). BW-A = Sb1 (Unterricht, Diagnostik/Beratung) + Sb2 (Erziehung, Innovation) + Online-Tutorium (F14–16).
+V2 – Grundlagen von Unterricht (22.10.)
+- **Bildung** ist Prozess und Ergebnis.
+- **Humboldt**: Anregung aller Kräfte zur selbstbestimmten Persönlichkeit. Bildungskategorien: **Individualität, Totalität, Universalität**. Bildung ist Selbstbildung und nie abgeschlossen (F8–9).
+- **Kant**: Erziehung zur Persönlichkeit, zu einem frei handelnden Wesen.
+- **Perspektiven auf Unterricht** (Terhart, 2002; F12): Allgemeine Didaktik (Modelle), Lehr-Lernforschung (Pädagogische Psychologie, Effekte), Fachdidaktik (fachspezifisch).
+- **Guter, wirksamer und qualitätvoller Unterricht** (Berliner, 2005; F13–14):
+## A3
+- gut = entspricht Werten,
+- wirksam = erreicht die Ziele,
+- qualitätvoll = beides.
+- **Pädagogische Traditionen** (F17–24):
+1. **Traditionelle Schulpädagogik** (Herbart: Selbsttätigkeit anregen, „pädagogischer Takt“; Pestalozzi: Kopf, Herz, Hand).
+2. **Reformpädagogik** (ab 1900):
+- Montessori: „Hilf mir, es selbst zu tun“; vorbereitete Umgebung.
+- Petersen: Jenaplan mit den Bildungsgrundformen Gespräch, Spiel, Arbeit, Feier.
+- Dewey.
+- Prinzipien: **Kindgemäßheit, Lebensnähe, Selbsttätigkeit**.
+3. **Lernziel- und Kompetenzorientierung** (seit den 1960ern): Zielorientierung, Strukturiertheit, Wissenschaftsorientierung.
+- **Zielkriterien** (Helmke, 2009; F26): individuell vs. kollektiv, fachlich vs. fachübergreifend, kognitiv vs. emotional-motivational, kurz- vs. langfristig.
+- **Bildungsziele** nach Weinert (2000): intelligentes und anschlussfähiges Wissen, Schlüsselqualifikationen, Lernen lernen, soziale Kompetenzen, Werteorientierungen (F27).
+- **Kompetenz** (Weinert, 2001): kognitive Fähigkeiten und Fertigkeiten zum Problemlösen plus motivationale, volitionale und soziale Bereitschaften, um sie in variablen Situationen verantwortlich zu nutzen (F28).
+- **Steuerung von Unterricht** (F31–44):
+| Instrument | Inhalt | Steuerung |
+|---|---|---|
+| **Lehrplan** | staatlich verbindliche Inhalte und Ziele (Wiater, 2009) | Input |
+| **Curriculum** | erwarteter Qualifikationserwerb + Lernbedingungen, Vermittlungsformen | |
+## A4
+| **Bildungsstandards** | zu erreichende **Kompetenzen** bei Abschlüssen | Output |
+- KMK 2003: Bildungsstandards Primarstufe, Klasse 4, Deutsch und Mathe. Es sind Kompetenz-, **keine Unterrichtsstandards**.
+- Funktionen: Orientierung, Evaluation, **Bildungsmonitoring** (IQB-Bildungstrend).
+- Hessen: **Kerncurricula** seit 2011/12, mischen Standards und Inhalte, inklusive überfachlicher Kompetenzen.
+- **Klafki (1985)**, fünf didaktische Grundfragen: exemplarische Bedeutung, Gegenwarts- und Zukunftsbedeutung, Struktur, Zugänglichkeit. Grundlage ist die kategoriale Bildung (F34).
+- **Hattie** (Visible Learning, 2009; Erweiterungen 2012 und 2015 mit bis ca. 1200 Metaanalysen und 195 Faktoren): „almost everything works“. Relevant ist alles über dem **Durchschnittseffekt d = .40** (F47–54).
+- **Unterricht ist komplex** (Doyle, 2006): mehrdimensional, simultan, unmittelbar, unvorhersagbar, öffentlich, geschichtlich (F57).
+- **Didaktisches Dreieck** (Reusser, 2005): Lehrperson, Lernende, Gegenstand (F58).
+- **Angebots-Nutzungs-Modell** (Helmke, 2009; Kunter & Trautwein, 2026) (F59–62):
+- Unterricht ist ein **Angebot**. Der Ertrag hängt von der **Nutzung** durch die Lernenden ab (Lernaktivitäten, Motivation, Anstrengung).
+- Weitere Einflüsse: Lehrperson, Familie, individuelles Lernpotenzial, Schul- und Klassenmerkmale, Kontext.
+- Tiefenmerkmale: Klassenführung, kognitive Aktivierung, konstruktive Unterstützung.
+V3 – Lernen und Gedächtnis (29.10.)
+## A5
+- **Lernen** ist ein Prozess mit „überdauernden Änderungen im Verhaltenspotenzial als Folge von Erfahrungen“ (Hasselhorn & Gold, 2022, S. 35).
+- Abzugrenzen von Fluktuation, Reifung und Degeneration. Das Gelernte muss nicht sichtbar sein (F11).
+- **Gedächtnis** (F15–17):
+- **deklarativ** („Wissen, dass“): episodisch (Erlebnisse, z. B. letzter Urlaub) und semantisch (Fakten, z. B. Hauptstadt Frankreichs),
+- **nicht-deklarativ**: prozedural (Fertigkeiten, z. B. Fahrradfahren, Lesen) und perzeptuell (Wiedererkennen).
+- **Mehr-Speicher-Modell** (Atkinson & Shiffrin, 1968; F20–34):
+| Speicher | Kapazität | Dauer |
+|---|---|---|
+| Sensorisches Register (Ikon = optisch, Echo = akustisch) | groß | < 5 s |
+| Arbeitsgedächtnis („Kurzzeitgedächtnis“) | ca. **7 ± 2** Einheiten (Miller, 1956) | ca. **30–60 s** |
+| Langzeitgedächtnis | praktisch unbegrenzt | Jahre |
+- Das Arbeitsgedächtnis ist begrenzt in Zeit, Kapazität und Fokus.
+- Im Langzeitgedächtnis liegt Wissen als **semantisches Netzwerk** aus Knoten und Verbindungen. Erinnert wird besser durch **Einbettung** (Verknüpfen, Re-Organisieren) und **häufigen Abruf**.
+- **Cognitive Load Theory** (Sweller et al., 2011; F26–28):
+| Belastung | Ursache | Unterricht sollte … |
+|---|---|---|
+| intrinsisch | Komplexität des Stoffs | sie steuern (Vorwissen, Teilschritte) |
+| extrinsisch (extraneous) | schlechte Darstellung, Ablenkung | sie **reduzieren** |
+| lernrelevant (germane) | Verstehensarbeit | sie **fördern** |
+## A6
+- **Informationsverarbeitung** in drei Phasen (F36–40):
+1. **Selektion** durch Aufmerksamkeit, abhängig von Vorwissen, Interesse und Bedeutsamkeit („Cocktailparty-Phänomen“),
+2. **Konstruktion & Integration**,
+3. **Abruf**.
+- **Lernstrategien** (F42–46):
+| Strategie | Was man tut | Wirkung |
+|---|---|---|
+| **Wiederholen** | Stoff mehrmals durchgehen | erste Strategie von Kindern, eher ineffektiv |
+| **Organisieren** | unterstreichen, zusammenfassen, Mindmap | effektiv bei echter Struktur |
+| **Elaborieren** | tiefe Verarbeitung: Vorwissen, Beispiele, Selbstfragen, Visualisieren | am wirksamsten, aber am anstrengendsten |
+- **Metakognition** („Kognition über Kognition“; F47–48):
+- Umfasst **Planung, Überwachung, Bewertung, Regulation** des eigenen Lernens.
+- Man unterscheidet deklaratives Strategiewissen (kennen) und prozedurales (anwenden).
+- Metakognition ist **vermittelbar** und hängt mit selbstreguliertem Lernen zusammen.
+- **Abruf fördern** (F51): Vorwissen verknüpfen, Mastery Learning und „Überlernen“, häufig anwenden, Abrufhinweise (Cues).
+V4 – Lerntheorien (05.11.)
+- **Wartezeit:** Lehrkräfte warten meist **unter 3 Sekunden**. Längere Wartezeit bringt mehr Beteiligung, bessere Antworten, komplexere Fragen und mehr Flexibilität (Cazden, 2001; F17–20).
+- **Behaviorismus** (F24): Das Innere ist eine „Black Box“.
+- **Klassische Konditionierung** (Pawlow): Ein neutraler Reiz löst durch Koppelung eine bedingte Reaktion aus, z. B. Schulgebäude → Angst.
+## A7
+- **Operante Konditionierung** (Skinner): Verstärkung erwünschten und Bestrafung unerwünschten Verhaltens, z. B. Lob oder ein strenger Blick.
+- **Konstruktivismus** (F25–26): Lernen ist **individueller Aufbau von Wissen**. Es gibt keinen direkten Zugriff auf eine objektive Wirklichkeit.
+- Kognitiver Konstruktivismus: **Piaget**.
+- Soziokonstruktivismus: **Wygotski**.
+- **Piaget** (F28–36):
+- Schemata entstehen durch Interaktion mit der Umwelt, Lernen ist **Adaptation**.
+- **Assimilation**: Neues wird an vorhandene Konzepte angepasst bzw. eingeordnet.
+- **Akkommodation**: Vorhandene Wissensstrukturen werden an neue Erfahrungen angepasst.
+- **Äquilibration**: Beides wird ausbalanciert (Siegler et al., 2021).
+- **Kognitive Umstrukturierung**, Beispiele: Reiskorn hat „kein Gewicht“ (Carey, 1991), mentale Modelle der Erde (Vosniadou & Brewer, 1992).
+- **Wygotski** (F38–44):
+- Lernen ist ein sozialer Prozess, die Aneignung der „Werkzeuge des Denkens“ (Sprache, Mathematik, Zeichen).
+- Höhere Funktionen entstehen zuerst interpersonal und werden durch **Internalisation** intrapersonal.
+- Lernen findet auf drei Ebenen statt: individuell, interpersonell, gemeinschaftlich (Rogoff, 1991).
+- **Zone der proximalen Entwicklung (ZPD)**: der Bereich zwischen dem, was ein Kind **ohne Hilfe** kann, und dem, was es **mit optimaler Unterstützung** bewältigt.
+- **Scaffolding** (F45–48):
+## A8
+- Elemente: gemeinsames Aufgabenverständnis, ständige Diagnose, abgestimmte Strukturierung und Impulse, **langsames Ausblenden (Fading)**.
+- Ebenen nach Krammer (2010): emotional (Motivation, Frustration), prozedural (Lösungsprozess strukturieren), inhaltlich (Hinweise, Vorzeigen).
+- Funktionen nach Kempert, Schalk & Saalbach (2019): kognitiv (Vorwissen, Fragen, Vergleichen, Transfer) und sprachlich (Modellierung, implizite Korrektur, Elaboration, Feedback, offene Fragen).
+- **Vier soziokonstruktivistische Prinzipien** (F49–54):
+1. Wissen wird aktiv aufgebaut. Präkonzepte sind entscheidend, z. B. „Warum schwimmt ein Eisenschiff?“ (Hardy et al., 2006).
+2. Soziale Interaktion ist Hilfsmittel: Wissen ist „geteiltes Wissen“ (Resnick, 1991; Sfard, 1998).
+3. Lernen ist **selbstgesteuert** und hängt mit (meta)kognitiven Strategien zusammen (Loyens & Gijbels, 2008).
+4. **Authentische, herausfordernde Probleme** motivieren und aktivieren Vorwissen.
+Fragenbank (Multiple Choice, eine Antwort richtig – Lösungen am Ende)
+1. Wie lange behält das Arbeitsgedächtnis Informationen ohne Wiederholung ungefähr? a) < 1 s b) ca. 30–60 s c) ca. 10 min d) mehrere Tage
+2. Fahrradfahren ist ein Beispiel für … a) episodisches Gedächtnis b) semantisches Gedächtnis c) prozedurales Gedächtnis d) sensorisches Register
+3. Welche kognitive Belastung soll guter Unterricht vor allem **reduzieren**? a) intrinsische b) extrinsische c) lernrelevante d) alle gleich stark
+## A9
+4. Ein Kind hält einen Wal für einen Fisch, weil er im Wasser schwimmt. Das ist … a) Akkommodation b) Assimilation c) Äquilibration d) Internalisation
+5. Das Kind erfährt, dass Wale Säugetiere sind, und ändert sein Konzept „Fisch“. Das ist … a) Assimilation b) Akkommodation c) operante Konditionierung d) Fading
+6. Die Zone der proximalen Entwicklung beschreibt … a) den Unterschied zwischen zwei Kindern b) den Bereich zwischen dem, was ein Kind allein kann, und dem, was es mit Unterstützung schafft c) die Kapazität des Arbeitsgedächtnisses d) die Phase vor dem Schuleintritt
+7. „Fading“ bedeutet beim Scaffolding … a) Hilfen langsam ausblenden b) Fehler ignorieren c) Aufgaben vereinfachen d) Inhalte wiederholen
+8. Welche Lernstrategie ist nach der Vorlesung für langfristiges Lernen am wirksamsten? a) Wiederholen b) Organisieren c) Elaborieren d) Abschreiben
+9. Bildungsstandards sind … a) Unterrichtsstandards b) Kompetenzstandards (Output) c) Lehrpläne (Input) d) Notenschlüssel
+10. Welcher Begriff gehört **nicht** zu Humboldts Bildungskategorien? a) Individualität b) Totalität c) Universalität d) Effektivität
+11. „Hilf mir, es selbst zu tun“ stammt von … a) Petersen b) Herbart c) Montessori d) Pestalozzi
+12. Der durchschnittliche Effekt in Hatties Rangliste, ab dem ein Faktor als überdurchschnittlich gilt, ist … a) d = .10 b) d = .40 c) d = 1.0 d) d = 2.0
+## A10
+13. Das Angebots-Nutzungs-Modell betont, dass … a) Unterricht automatisch wirkt b) Lernerfolg von der Nutzung des Angebots durch die Lernenden abhängt c) nur die Lehrkraft zählt d) Familie keine Rolle spielt
+14. Klassische Konditionierung ist verbunden mit … a) Skinner b) Pawlow c) Piaget d) Wygotski
+15. Lob für eine richtige Antwort ist ein Beispiel für … a) klassische Konditionierung b) operante Konditionierung (Verstärkung) c) Akkommodation d) Elaboration
+16. Wie lange warten Lehrkräfte nach einer Frage typischerweise? a) unter 3 Sekunden b) ca. 10 Sekunden c) ca. 30 Sekunden d) 1 Minute
+17. Metakognition umfasst … a) nur Auswendiglernen b) Planung, Überwachung, Bewertung und Regulation des eigenen Lernens c) die Kapazität des Langzeitgedächtnisses d) Konditionierung
+18. Nach Wygotski werden höhere geistige Funktionen … a) angeboren b) zuerst interpersonal erworben und dann internalisiert c) nur durch Konditionierung gelernt d) ausschließlich allein erworben
+19. Welche Aussage zu Hattie passt laut Vorlesung? a) Fast nichts wirkt. b) Fast alles wirkt, entscheidend ist der Vergleich mit d = .40. c) Nur Hausaufgaben wirken. d) Hattie untersuchte nur deutsche Schulen.
+20. Lehrplan, Curriculum, Bildungsstandards: Welche Steuerung ist **outputorientiert**? a) Lehrplan b) Curriculum c) Bildungsstandards d) keine
+21. Ein Kind erinnert sich an seinen ersten Schultag. Das ist … a) episodisches Gedächtnis b) prozedurales Gedächtnis c) perzeptuelles Gedächtnis d) sensorisches Register
+## A11
+22. Welche Prinzipien gehören zur Reformpädagogik? a) Kindgemäßheit, Lebensnähe, Selbsttätigkeit b) Strafe, Drill, Kontrolle c) nur Wissenschaftsorientierung d) Outputsteuerung
+23. Klafkis didaktische Grundfragen beruhen auf … a) Behaviorismus b) kategorialer Bildung c) Cognitive Load Theory d) Hattie
+24. Welches Element gehört **nicht** zu den Elementen des Scaffolding laut Vorlesung? a) ständige Diagnose b) gemeinsames Aufgabenverständnis c) Fading d) Bestrafung bei Fehlern
+### Lösungen
+1 b · 2 c · 3 b · 4 b · 5 b · 6 b · 7 a · 8 c · 9 b · 10 d · 11 c · 12 b · 13 b · 14 b · 15 b · 16 a · 17 b · 18 b · 19 b · 20 c · 21 a · 22 a · 23 b · 24 d

@@ -1,0 +1,95 @@
+# BW-A Sb2 – Lernpaket.md
+Pfad: Lernpakete
+Id: 1CdZ1hjJcqX5PlSPmHPLm97HaYHGuY47Y
+## A1
+# Lernpaket BW-A Sb2 – Einführung in Erziehung sowie Innovation (Vorlesung 1–4, grobe Fassung)
+> **Für ChatGPT:** Das ist das Lernmaterial für die Klausur. Nutze nur diese Datei (und ggf. hochgeladene Folien). Stell immer nur eine Frage, warte auf die Antwort und verrate Lösungen aus der Fragenbank erst danach.
+**Stand:** 07.11.2026. **Grobe Fassung:** Die Folien wurden nur teilweise ausgewertet, besonders bei V2–V4 fehlen die hinteren Folien noch.
+**Klausur:** Die BW-A-Klausur prüft Sb1 und Sb2 gemeinsam als eKlausur: **90 Minuten, 50 Multiple-Choice-Fragen aus einem Fragenpool (25 zu Sb1, 25 zu Sb2), genau eine Antwort richtig** (Moodle-FAQ „Worin besteht die Klausur?“). Die Sb2-FAQ nennt 4 Antwortmöglichkeiten pro Frage, die Sb1-FAQ 5. Folie V1 F30 der Sb1-Vorlesung sprach noch von ca. 20 Fragen je Teil.
+**Lehrende:** Asbrand, Hummrich (FB 04), Becker, Garritzmann (FB 03). V2–V4: Prof. Dr. Julian Garritzmann (Politikwissenschaft).
+**Quellen:** Folien „BW-A Sb2/Vorlesungen“ (V = Vorlesung, F = Folie). *Kursiv = Vermutung von Claude.*
+V1 – Einführung
+- Bildungswissenschaften laut KMK (2004, S. 4). Beteiligt sind FB 04 (Erziehungswissenschaft), FB 05 (Pädagogische Psychologie) und FB 03 (Soziologie, Politikwissenschaft) (F7).
+- Die **KMK-Standards** umfassen **4 Kompetenzbereiche** mit insgesamt **11 Kompetenzen**: Unterrichten, Erziehen, Beurteilen, Innovieren (F8).
+## A2
+- **Erziehen** (Kompetenzen 4–6): soziale und kulturelle Lebensbedingungen kennen und Entwicklung beeinflussen, Werte und Normen vermitteln, Konflikte lösen (F9).
+- **Innovieren** (Kompetenzen 9–11): den Beruf als öffentliches Amt mit besonderer Verantwortung sehen, den Beruf als ständige Lernaufgabe verstehen, an Schulprojekten mitwirken (F10).
+- Die BW-Module an der Goethe-Uni heißen A–F (F12).
+- Sb2 bereitet BW-C (Erziehung) und BW-E (Innovation) vor.
+- BW-E besteht aus Bildungssystem, Schule als Organisation, Lehrerberuf und Professionalisierung.
+V2 – Bildungssysteme: Deutschland im internationalen Vergleich
+- **Bildungssystem** = das Gefüge aller Bildungsinstitutionen in einem Staat: frühkindlich, Primar-, Sekundar- und tertiäre Bildung, Berufsbildung, Weiterbildung (F7).
+- Komplizierter wird es in Mehrebenensystemen: *Hat Deutschland ein Bildungssystem oder 16?*
+- **Beispiele** (F5):
+- Deutschland: mehrgliedriges Schulsystem, staatliche und weitgehend gebührenfreie Hochschulen.
+- USA: Gesamtschulsystem (High School), staatliche und private Hochschulen mit hohen Gebühren.
+- **Drei Dimensionen**, nach denen man Bildungssysteme vergleicht (F8):
+1. **Enrollment**: Bildungsbeteiligung bzw. Bildungsexpansion,
+2. **Bildungsausgaben**,
+3. **Governance**: Organisation des Bildungssystems.
+- **Bildungsexpansion** (F18):
+## A3
+- Weltweit gibt es eine kontinuierliche Expansion: Primarschulen vor allem im 19. Jh., Sekundarschulen im 20. Jh., Hochschulen in der 2. Hälfte des 20. Jh. Heute spricht man von „Tertiarisierung“.
+- Parallel entstehen auf dem Arbeitsmarkt die Wissens- und Dienstleistungsgesellschaft.
+- Die USA waren Vorreiter bei der Hochschulexpansion (G.I. Bill). Kontinentaleuropa bzw. Deutschland folgte spät.
+- Die **duale Ausbildung** gibt es vor allem in Deutschland, Dänemark, Österreich, der Schweiz und den Niederlanden.
+- **Bildungsausgaben** (F20–25):
+- Vorteil: ein einfacher, vergleichbarer Indikator mit verfügbaren Daten (OECD).
+- Nachteil: Höhere Ausgaben bedeuten nicht automatisch bessere Bildung (Jackson, 2020).
+- Man muss öffentliche (Bund, Land, Kommune) und private (Haushalte, Firmen) Ausgaben unterscheiden, ebenso Sektoren und Zwecke wie Personal, Gebäude und Stipendien.
+- Kennzahl: öffentliche Bildungsausgaben als Anteil am BIP (OECD, 2024).
+V3 – Bildungspolitik: Warum unterscheiden sich Bildungssysteme?
+- **Vergleich Deutschland – Schweden** (F4):
+| Merkmal | Deutschland | Schweden |
+|---|---|---|
+| Kinder in Kitas | traditionell wenige (ca. 10 %, heute ca. 35 %) | viele (ca. 50 %) |
+| Tracking (Aufteilung auf Schulformen) | sehr früh, mit 10 Jahren | spät, mit 16 Jahren |
+| Berufsbildung | starkes duales System | schulische Berufsbildung |
+| Akademisierung | spät | früh und stark |
+| Bildungsausgaben | eher gering | hoch |
+## A4
+- **Drei Gruppen von Erklärungen** (F5): 1. sozio-ökonomische Faktoren, 2. politische Akteure, 3. Institutionen.
+- **Sozio-ökonomische Faktoren** (F7–27):
+- **Demographie**: direkte Effekte über die Zahl der Schüler:innen und Erwerbstätigen, indirekte über politische Einstellungen.
+- **Wohlstand**: „Wagner’s law“ (Wagner, 1876; Wilensky, 1975). Mehr Wohlstand bringt mehr Staatskapazität und damit mehr Bildungsausgaben.
+- Umgekehrt bringt Bildung Wachstum: Einkommensgleichung nach Mincer (1981), endogene Wachstumstheorie nach Barro (2001).
+- Kausalitätsproblem (Holland, 1986): Man kann nicht beide Zustände an derselben Einheit beobachten.
+- **Technologischer Wandel**: Industrialisierung, dann Deindustrialisierung hin zur Dienstleistungs- und Wissensgesellschaft.
+- „Skill-biased technological change“: Neuere Studien sehen den Effekt abhängig von der Routinisierbarkeit der Arbeit, mit einem „decline of the middle“ (Goos & Manning, 2007).
+- **Globalisierung**: ökonomische, sozial-kulturelle und politische Dimension.
+- „Effizienztheorie“ (Kurzer, 1991; Scharpf, 1991): Mobile Firmen führen zu Steuerwettbewerb, Staaten senken deshalb ihre Ausgaben.
+- **Frauenerwerbstätigkeit**.
+- *Politische Akteure (Parteien) und Institutionen kommen auf den hinteren Folien, die noch nicht ausgewertet sind.*
+V4 – Das perfekte Bildungssystem? Bildung in komplexen Gesellschaften
+- Den Unterschied zwischen Deutschland und Schweden erklärt die These **Parteipolitik + Pfadabhängigkeiten** (F3).
+## A5
+- **Positive Effekte von Bildung** (F7):
+- für Einzelne: höhere Löhne (Mincer, 1958), geringere Arbeitslosigkeit (duale Ausbildung → geringe Jugendarbeitslosigkeit; Breen, 2005), mehr politische Partizipation (Mettler, 2002), sozialer Aufstieg (Breen & Jonsson, 2005), höhere Lebenserwartung,
+- für Länder: Wachstum (Barro, 2001), Zusammenhalt (Green et al., 2006), stabile Demokratien.
+- **Zielkonflikte** (F9–10):
+- Eine **starke duale Ausbildung** bringt niedrige Jugendarbeitslosigkeit und geringere Lohnungleichheit, aber höhere Bildungs- und Geschlechterungleichheit und ist anfälliger bei Deindustrialisierung.
+- **Niedrige Studiengebühren** bedeuten weniger Verschuldung und geringere Hürden für ärmere Schichten, aber weniger Geld für Hochschulen, höhere Steuern und eventuell „negative Umverteilung“.
+- Grundsätzlich stehen sich niedrige öffentliche und niedrige private Kosten gegenüber, ebenso hohes Enrollment und hohe Qualität.
+- **Fallbeispiel Südafrika** (F12): Gebühren um ca. 2500 €, Proteste unter dem Motto #FeesMustFall.
+- **Fazit** (F13): Bildung allein löst nicht alle sozialen Probleme. Es gibt **kein perfektes Bildungssystem**. Was „maximiert“ werden soll, ist eine **normative, also politische Frage**.
+- **Bildung und Sozialpolitik** (F16–21):
+- Beide können **komplementär** wirken (Skandinavien) oder sich **ersetzen**: angelsächsisch Bildungs- vor Sozialpolitik, kontinentaleuropäisch Sozial- vor Bildungspolitik (Heidenheimer).
+## A6
+- „Alte“ soziale Risiken der Industriezeit führten zu kompensierender Sozialpolitik.
+- „Neue“ soziale Risiken der postindustriellen Zeit führen zu **Sozialinvestitionen** (Esping-Andersen, 2002; Morel et al., 2012). Ziel ist „creating, preserving, and mobilizing human skills“. Damit wird Bildungspolitik zum Kern des modernen Wohlfahrtsstaats.
+Fragenbank (Multiple Choice, eine Antwort richtig – Lösungen am Ende)
+1. Wie viele Kompetenzbereiche nennen die KMK-Standards für die Lehrerbildung? a) 2 b) 4 c) 6 d) 11
+2. Welcher gehört **nicht** dazu? a) Unterrichten b) Erziehen c) Innovieren d) Verwalten
+3. Ein Bildungssystem ist … a) nur die Schulen eines Landes b) das Gefüge aller Bildungsinstitutionen in einem Staat c) nur die Hochschulen d) der Lehrplan
+4. Welche drei Dimensionen nutzt die Vorlesung zum Vergleich? a) Enrollment, Ausgaben, Governance b) Noten, Lehrkräfte, Gebäude c) PISA, IGLU, TIMSS d) Kita, Schule, Uni
+5. In welchem Jahrhundert fand die Expansion der Primarschulen vor allem statt? a) 17. b) 19. c) 20. d) 21.
+6. Wann trennt Deutschland Kinder typischerweise auf Schulformen auf („Tracking“)? a) mit 6 b) mit 10 c) mit 16 d) mit 18
+7. „Wagner’s law“ besagt … a) Mehr Bildung senkt Steuern. b) Mehr Wohlstand führt zu mehr Staatskapazität und mehr Ausgaben. c) Globalisierung erhöht Bildungsausgaben. d) Demographie ist irrelevant.
+## A7
+8. Die „Effizienztheorie“ zur Globalisierung erwartet … a) steigende Bildungsausgaben b) sinkende Ausgaben durch Steuerwettbewerb c) keine Effekte d) mehr Kitas
+9. Ein Vorteil der starken dualen Ausbildung ist … a) geringe Jugendarbeitslosigkeit b) geringe Bildungsungleichheit c) frühe Akademisierung d) hohe Studiengebühren
+10. Was ist laut Vorlesung das Fazit zum „perfekten Bildungssystem“? a) Schweden hat es. b) Es gibt keins, die Ziele sind eine normative, politische Frage. c) Mehr Ausgaben lösen alles. d) Die USA haben es.
+11. Sozialinvestitionen reagieren vor allem auf … a) „alte“ soziale Risiken b) „neue“ soziale Risiken der postindustriellen Gesellschaft c) Kriege d) Demographie allein
+12. Wie wirken Bildungs- und Sozialpolitik in Skandinavien zusammen? a) substituierend b) komplementär c) gar nicht d) gegeneinander
+### Lösungen
+1 b · 2 d · 3 b · 4 a · 5 b · 6 b · 7 b · 8 b · 9 a · 10 b · 11 b · 12 b

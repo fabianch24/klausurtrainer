@@ -1,0 +1,108 @@
+# FD1 Literaturdidaktik – Lernpaket.md
+Pfad: Lernpakete
+Id: 1u-AHUNU4LxioIWFvg2_smrcS7kRZc5qt
+## A1
+# Lernpaket FD1 – Einführung in die Lese- und Literaturdidaktik für die Grundschule (Vorlesung 1–4)
+> **Für ChatGPT:** Das ist das Lernmaterial für die Klausur. Nutze nur diese Datei (und ggf. hochgeladene Folien). Stell immer nur eine Frage, warte auf die Antwort und verrate Musterantworten erst danach.
+**Stand:** 06.11.2026, Vorlesungen 1–4. Wird ergänzt.
+**Klausur:** 90 Minuten am Do 11.02.2027. Eventuell wird sie nach Bockenheim (12–14 Uhr) verlegt oder auf Fr 12.02. verschoben (V3 F2). Das Aufgabenformat ist nicht bekannt, *vermutlich offene Fragen*.
+**Quellen:** Folien „FD1 Literaturdidaktik/Vorlesungen“ (V = Vorlesung, F = Folie), Prof. Dr. Mark-Oliver Carl. *Kursiv = Vermutung oder Schlussfolgerung von Claude.*
+Organisation
+- Die aktive Teilnahme bekommt nur, wer **alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht** abgibt (V1 F11).
+- Tutorien am 17.11., 12.01. und 09.02., jeweils 16–18 Uhr.
+V1 – Grundkonzeptionen (15.10.)
+- **Vier Konfliktlinien der Gegenwart** (F6):
+1. gegenstandsorientierte Literatur- und Mediendidaktik,
+2. kompetenzorientierte Lese-, Literatur- und Mediendidaktik,
+3. machtkritische Deutschdidaktik,
+4. methoden- und vermittlungsorientierte Pragmatiker.
+- **Historische Wurzeln** (F7):
+- Germanistik und muttersprachlicher Unterricht entstehen im Kontext der preußischen Reformen.
+- Kontroverse Hiecke/Wackernagel (1840er).
+- Die Volksschullehrerausbildung stand lange in einer „seminaristischen“ Tradition.
+## A2
+- Lesen und Leseerwerb wurden lange nur von Psycholog:innen erforscht.
+- Einflüsse: Reformpädagogik, kritische Erziehungswissenschaft, Politik und Verwaltung.
+V2 – Modelle des Lesens (22.10.)
+- **Kompetenz** nach Weinert (2001, S. 26): kognitive Fähigkeiten und Fertigkeiten, variable Probleme zu lösen, plus motivationale, volitionale und soziale Bereitschaften. → **Lesekompetenz** heißt: Probleme lösen, deren Gestalt schriftsprachliche Texte sind (F3).
+- **Vier Modelltypen** (F5–14):
+| Typ | Was er leistet | Wofür nützlich | Beispiel |
+|---|---|---|---|
+| **Erwerbs-/Entwicklungsmodell** | idealtypischer Verlauf von Erwerbsphasen | grobe Orientierung für Planung und Förderung | **Klicpera et al. (2010)** |
+| **Prozessmodell** | alle kognitiven Teilleistungen und ihr Zusammenwirken | Grundlage für valide Diagnostik | **Lenhard (2019)** |
+| **Erziehungsmodell** | warum und unter welchen Bedingungen jemand die Kompetenz (nicht) erwirbt; bezieht Person, Umgebung, System ein | systematische Leseförderung statt punktueller Reparatur | **Mehrebenenmodell nach Rosebrock & Nix (2025)** |
+| **Messmodell** | statistisch unterscheidbare Teilleistungen und Niveaus, Vergleichbarkeit | Diagnose (individuell) und Bildungsmonitoring (Politik) | **IGLU** |
+- Zu Klicpera et al. (2010): Vorläufer ist Frith (1985), Basis die Wiener Längsschnittstudie. Phasen: alphabetisch/lautierendes Lesen → orthographisch/automatisiert (Flüssigkeitserwerb) → integriert/vollautomatisiert.
+## A3
+- Zu Lenhard (2019): kognitive Prozesse und Dispositionen beim Leseverstehen.
+- **Warum Diagnostik** (F15): Leistungsstarke werden oft übersehen, Risikokinder oft nicht erkannt. Diagnostik ist die Voraussetzung für Förderung.
+- **IGLU 2021** (F17):
+- **25,4 %** der Viertklässler lesen nicht ausreichend (2016: ca. 1/5); Stufe 2: 19 %, Stufe 1: 6 %.
+- Sehr gute Leser:innen auf Stufe 5: nur noch 8,9 % (2016: 11 %).
+V3 – Basales Lesen: Diagnose und Förderung (28.10.)
+- **Dual Cascaded Route Model** (Coltheart et al., 2001): Wörter werden entweder direkt über den Sichtwortschatz erkannt (lexikalischer Weg) oder über die Graphem-Phonem-Umsetzung erlesen (phonologischer Weg) (F4).
+- **Simple View of Reading** (Gough & Tunmer, 1986): **Leseverstehen = Hörverstehen + Decodierfähigkeit**. *So steht es auf der Folie. Im Original ist es ein Produkt (×): Wenn einer der beiden Teile fehlt, gibt es kein Leseverstehen.* (F5)
+- **Probleme auf basaler Ebene** (F7): mangelnde phonologische Bewusstheit, langsamer Wortabruf, Probleme bei der Buchstabenerkennung, mangelnde **GPK** (Graphem-Phonem-Korrespondenz), verzögertes silbisches Lesen, Probleme beim Aufbau eines Sichtwortschatzes.
+- **Blicksteuerung** (F11–13): Leseanfänger:innen und schwache Leser:innen haben **kleine Sakkaden, viele Fixationen, viele Regressionen** und orientieren sich am einzelnen Buchstaben. Flüssige Leser:innen (oft ab Klasse 2) lesen unbewusst.
+## A4
+- **Diagnose** (F15–18), z. B. AiDe-L in KOMPASS (kostenfreie Online-Alternative):
+| Untertest | prüft |
+|---|---|
+| Schnelles Benennen (SB) | Wortabrufgeschwindigkeit |
+| Pseudowörter nachsprechen (PWN) | phonologische Verarbeitung |
+| Silbentrennung mündlich (STM) | Silbenerkennung |
+| Wortlesetest (WLT) | Worterkennung |
+| Pseudowörter lesen (PWL) | phonologisches Rekodieren |
+| Textabschnitt + Fragen (TA) | Textverstehen (lokale und globale Kohärenz) |
+- Dazu gibt es ein teures Komplettpaket und einen spezialisierten Test für Vorläuferfähigkeiten (Elementarbereich).
+- **Förderung** (F19–26):
+- phonologische Bewusstheit → Würzburger Sprachtraining,
+- Buchstabenerkennung und GPK → Lautarium,
+- Silbenlesen → PotsBlitz,
+- Wortschatz und Sprachkenntnisse → Verfahren der DaF/DaZ-Didaktik,
+- Material: Anlaut-Puzzle, Silben-Wickelkarten.
+V4 – Leseflüssigkeit und Lesbarkeit (04.11.)
+- **Drei Dimensionen der Leseflüssigkeit** (F3–5):
+1. **Geschwindigkeit**: flüssig ab > 100 Wörtern pro Minute. *Auf der Folie steht „pro Sekunde“, das ist sicher ein Tippfehler.*
+2. **Genauigkeit**: weniger als 5 Verlesungen auf 100 Wörter.
+3. **Prosodie**: sinngebende Betonung (Skala nach Rasinski, 2004).
+- **Warum wichtig** (F6–8): **Wortüberlegenheitseffekt**. Wörter werden als Ganzes erkannt, was den Sichtwortschatz voraussetzt. Automatisiertes Erkennen macht Kapazität frei für das Verstehen.
+- **Diagnose** (F10–16):
+## A5
+- standardisiert: **Salzburger Lese-Screening** (SLS 1–4 / 2–9). Es ergibt einen Lesequotienten um 100, Beispiel „Lauri“ mit LQ 103 = durchschnittlich.
+- informell: **Lautleseprotokoll** (Abgabeaufgabe „Jan und Lisa“).
+- **Förderung** (F17–20):
+- **Vielleseverfahren** (z. B. sustained silent reading) zeigen beim **schwächeren Drittel kaum Effekte** (Metastudie USA, 2000).
+- **Lautleseverfahren** sind deutlich wirksamer (Kuhn & Stahl, 2003; Frankfurter Hauptschulstudie, Rosebrock et al., 2010; Walter et al., 2012; Rosebrock & Gold, 2017). Ihre Merkmale: **Wiederholung, Modell, Kontrolle, Korrektur**.
+- Formen: wiederholtes Lesen, chorisches Lesen, Lesetheater, **Lautlesetandems** (paired reading).
+- **Lesbarkeit** (F21–27): ein Maß für sprachliche Oberflächenmerkmale, die flüssiges Lesen erleichtern oder erschweren, z. B. Typografie und lexikalische Frequenz.
+- Werkzeuge: **LIX** (Lesbarkeitsindex), Frequenzlexikon der Uni Leipzig, Ratte-Tool.
+- **Heterogene Klassen** (F28–31): Texte gezielt auswählen oder generieren, vereinfachen (Diederichs, 2025), lexikalisch vorentlasten. KI-Variante: TRILL-Projekt (Bay & Jünger, 2025).
+Fragenbank (offene Fragen – Musterantworten am Ende)
+1. Nennen Sie die vier Typen von Lesekompetenzmodellen mit je einem Beispiel und ihrer Funktion.
+2. Erklären Sie den Simple View of Reading. Was folgt daraus für die Diagnose?
+3. Was versteht Weinert unter Kompetenz und was bedeutet das für „Lesekompetenz“?
+## A6
+4. Nennen Sie drei typische Probleme auf der basalen Leseebene und je ein passendes Förderverfahren.
+5. Woran erkennt man Leseanfänger:innen beim Blickverhalten?
+6. Nennen Sie die drei Dimensionen der Leseflüssigkeit mit Richtwerten.
+7. Warum sind Lautleseverfahren Vielleseverfahren bei schwachen Leser:innen überlegen?
+8. Was ist ein Lautleseprotokoll und welche Werte kann man damit bestimmen?
+9. Was bedeutet „Lesbarkeit“ und wie kann man sie messen?
+10. Was zeigen die IGLU-2021-Ergebnisse für Deutschland?
+11. Was unterscheidet den lexikalischen vom phonologischen Weg im Dual Cascaded Route Model?
+12. Wie kann man Texte für heterogene Klassen anpassen?
+### Musterantworten (kurz)
+1. **Erwerbsmodell** (Klicpera et al., 2010): Phasen, Orientierung für die Planung. **Prozessmodell** (Lenhard, 2019): Teilprozesse, Grundlage für Diagnostik. **Erziehungsmodell** (Rosebrock & Nix, 2025): Bedingungen auf mehreren Ebenen, systematische Förderung. **Messmodell** (IGLU): Niveaus und Vergleichbarkeit, Diagnose und Monitoring.
+2. Leseverstehen ergibt sich aus Hörverstehen und Decodierfähigkeit. Bei Problemen prüft man beides getrennt, um die Ursache zu finden.
+3. Kompetenz sind kognitive Fähigkeiten zum Lösen variabler Probleme plus motivationale, volitionale und soziale Bereitschaften. Lesekompetenz heißt dann: Probleme lösen, deren Gestalt schriftsprachliche Texte sind.
+## A7
+4. Zum Beispiel phonologische Bewusstheit → Würzburger Sprachtraining, GPK/Buchstaben → Lautarium, Silbenlesen → PotsBlitz.
+5. Kleine Sakkaden, viele Fixationen und viele Regressionen; sie orientieren sich am einzelnen Buchstaben.
+6. Tempo über 100 Wörter pro Minute, Genauigkeit unter 5 Fehlern auf 100 Wörter, sinngebende Prosodie (Rasinski, 2004).
+7. Vielleseverfahren zeigen beim schwächeren Drittel kaum Effekte. Lautleseverfahren kombinieren Wiederholung, Modell, Kontrolle und Korrektur (Kuhn & Stahl, 2003; Rosebrock et al., 2010).
+8. Ein informelles Diagnoseverfahren: Ein Kind liest laut, die Lehrkraft notiert Fehler und Zeit. Daraus ergeben sich richtig gelesene Wörter pro Minute, Dekodiergenauigkeit in Prozent und eine Einschätzung der Prosodie.
+9. Lesbarkeit ist ein Maß für Oberflächenmerkmale wie Wort- und Satzlänge, Typografie und Wortfrequenz. Messbar z. B. mit dem LIX oder dem Frequenzlexikon der Uni Leipzig.
+10. 25,4 % lesen nicht ausreichend (mehr als 2016), nur 8,9 % lesen auf dem höchsten Niveau.
+11. Lexikalisch: direkte Worterkennung über den Sichtwortschatz. Phonologisch: Erlesen über die Graphem-Phonem-Umsetzung.
+12. Passende Texte auswählen oder generieren, vereinfachen, lexikalisch vorentlasten, Lesbarkeit prüfen (LIX).

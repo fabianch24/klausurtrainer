@@ -1,0 +1,116 @@
+# Korrektur – Typische Fehlerquellen.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 1Y-9H-uxqMcofTJnyLg7Y_CUgANErzpEl
+## S1
+Typische Fehlerquellen – Formalia und APA
+
+Formalia
+
+ • Die Schriftgröße oder Schriftart war falsch.
+ • Der Blocksatz hat ganz oder abschnittsweise gefehlt.
+ • Der Zeilenabstand wurde falsch eingestellt.
+ • Der Seitenrand wurde falsch eingestellt.
+ • Es wurde nicht gegendert bzw. nur das generische Maskulinum verwendet, wenn mehr
+ als nur das männliche Geschlecht vertreten war (s. FAQ).
+ • Die Abgabe war deutlich zu lang (10% Spielraum zur genannten Grenze).
+ • Es wurden große Lücken in den Text eingebaut (z. B. Textbeginn in Zeile 6 oder mehrere
+ Zeilen Abstand zwischen zwei Absätzen).
+ • Es wurde keine oder eine „unechte“ Kopfzeile verwendet.
+ • Die Kopfzeile beinhaltete unvollständige oder irrelevante Angaben.
+
+Formalia
+
+ - Umfang von ein bis zwei DIN A4-Seiten (exkl. Deckblatt & Literaturverzeichnis).
+ - Schriftgröße 12, Zeilenabstand 1,5-zeilig, Blocksatz.
+ - Normale Seitenränder.
+ - Standardschriften wie Arial, Calibri oder New Times Roman.
+ - Text enthält: Kopfzeile, Überschrift und Text.
+ - Kopfzeile enthält: Name, Matrikelnummer, Datum.
+
+Deckblatt → Beispiel beachten
+
+ • Das Deckblatt oder dazugehörige Angaben haben gefehlt.
+ • Der Arbeitsbereich war falsch oder unvollständig.
+ • Der Fachbereich war falsch oder unvollständig.
+ • Es wurde ein falscher oder abgekürzter Vorlesungstitel verwendet.
+ • Die dozierende Person wurde falsch geschrieben.
+ • Die Fächer haben gefehlt.
+ • Es wurden Hyperlinks verwendet (z. B. bei der E-Mail-Adresse).
+ • Die Kopfzeile wurde nicht entfernt.
+ • Die üblichen Formalia wurden auf dem Deckblatt nicht beachtet.
+## S2
+Text
+
+ • Die Überschrift hat gefehlt.
+ • Es wurden keine oder nur sehr wenige Literaturangaben verwendet.
+ • Autor*innen wurden falsch geschrieben.
+ • Es wurde „vgl.“ verwendet.
+ • Es wurden Jahresangaben mit „ca.“ angegeben.
+ • Bei direkten Zitaten wurden keine Seitenzahlen angegeben.
+ • Die Punktsetzung wurde nicht nach den APA-Regeln durchgeführt.
+ o korrekt: „Ich beherrsche die APA-Regeln“ (Müller, 2010, S. 5).
+ o falsch: „Ich beherrsche die APA-Regeln.“ (Müller, 2010, S. 5).
+ o falsch: „Ich beherrsche die APA-Regeln.“ (Müller, 2010, S. 5)
+ o Ausnahme beachten (s. APA-Folien)
+
+ • In Literaturangaben wurden Vornamen oder Vornamenskürzel verwendet.
+ • Sekundärliteratur wurde falsch oder gar nicht angegeben.
+ • Ein Sammelband wurde als Quelle angegeben anstelle des genutzten Kapitels.
+ • Drei Autor*innen wurden ausgeschrieben, anstatt „et al.“ zu verwenden.
+ • Die Aufzählungseinheiten wurden falsch voneinander getrennt. Alle Einheiten werden
+ durch ein Komma getrennt, lediglich die vorletzte und letzte werden durch „und“ (im
+ Fließtext) oder durch das &-Zeichen (in Klammern im Fließtext oder im
+ Literaturverzeichnis) voneinander getrennt.
+ • Die maximale Anzahl von 5 Rechtschreib- und Grammatikfehlern (auch
+ Leerzeichenfehler) wurde überschritten.
+ • Bei der Nennung von zwei Autor*innen wurde kein oder zu viele Leerzeichen gesetzt.
+ o korrekt: (Kunter & Trautwein, 2013)
+ o falsch: (Kunter&Trautwein, 2013)
+ o falsch: ( Kunter & Trautwein, 2013)
+ o falsch: ( Kunter & Trautwein, 2013 )
+
+ • Bei Doppelnamen mit Bindestrich wurde ein Leerzeichen gesetzt.
+ o korrekt: Jan-Lukas
+ o falsch: Jan- Lukas
+ o falsch: Jan – Lukas
+## S3
+Literaturverzeichnis
+
+ • Das Literaturverzeichnis fehlt.
+ • Das Literaturverzeichnis wurde nicht auf einer neuen Seite begonnen.
+ • Das Literaturverzeichnis ist nicht alphabetisch sortiert.
+ • Die Literaturvorgaben der Aufgabenstellung wurden missachtet.
+ • Es wurde direkt von den Folien zitiert.
+ • Es wurden nicht-wissenschaftliche Quellen verwendet (z. B. Wikipedia).
+ • Die Literaturangaben des LV haben nicht mit denen des Textes übereingestimmt oder
+ umgekehrt.
+ • Im LV wurde jeweils die Art der Literaturangaben genannt (z. B. Monographie,
+ Onlinequelle, etc.) – die Art, wie Quellen nach APA formatiert sind, zeigt bereits, was
+ für eine Art an Quelle es ist
+ • Die Kursivität im LV hat gefehlt oder war grob falsch, besonders häufig bei Kapiteln aus
+ Sammelbänden oder Zeitschriftenartikeln.
+ • Vornamen von Autor*innen wurden nicht abgekürzt.
+ • Die Stellung des Vornamenskürzels und des Nachnamens wurde nicht beachtet.
+ • Es wurde kein &-Zeichen zwischen den letzten beiden Autor*innen oder aber ein &-
+ Zeichen zwischen allen Autor*innen verwendet.
+ • Vor das &-Zeichen wurde ein Komma gesetzt (das ist in der englischen APA-
+ Zitationsweise üblich, jedoch nicht in der deutschen).
+ • Es wurden englische Angaben verwendet anstelle der deutschen (z. B. Angaben der
+ Herausgebenden und der Seiten auf Englisch, Komma vor dem &-Zeichen, Reihenfolge
+ des Datums).
+ • Es wurde die Auflage genannt.
+ • Es wurde der Ort der Veröffentlichung genannt.
+ • Es wurden Doppelpunkte (außerhalb des Titels) verwendet.
+ • Das Leerzeichen zwischen „S.“ und der Zahl wurde nicht gesetzt.
+ o korrekt: S. 123
+ o falsch: S.123
+
+ • Das Leerzeichen zwischen „o. D.“ wurde nicht gesetzt.
+ • Bei Seitenangaben von Zeitschriftenartikeln wurde „S.“ gesetzt.
+ • Bei Seitenangaben von Kapiteln aus Sammelbänden wurde kein „S.“ gesetzt.
+## S4
+• Bei Zeitschriftenartikeln oder Kapiteln aus Sammelbänden wurde nur eine Seite
+ angegeben, nicht die gesamte Spanne.
+• Es wurde die Abkürzung „et al.“ verwendet, anstatt alle Autor*innen auszuschreiben.
+• Es wurden Links für Angaben verwendet, wenn die Quelle weder eine Internetquelle
+ noch der Link eine DOI ist.

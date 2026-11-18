@@ -1,0 +1,21 @@
+# Abgabe 2 – Beispiel Running Record Kant (Arbeitsblatt).docx
+Pfad: Claude/Abgabe-Hinweise/FD1 Literaturdidaktik
+Id: 1YV4jYx6K6RRF4NR7bishSH3PKIwbPIH_
+## A1
+Übung – Lautleseprotokoll
+Procedere:
+15
+25
+38
+51
+62
+## A2
+Man kann das Vermögen der Erkenntnis aus Prinzipien a priori die reine Vernunft, und die Untersuchung der Möglichkeit und Grenzen derselben überhaupt die Kritik der reinen Vernunft nennen: ob man gleich unter diesem Vermögen nur die Vernunft in ihrem theoretischen Gebrauche versteht, wie es auch in dem ersten Werke unter jener Benennung geschehen ist, ohne noch ihr Vermögen, als praktische Vernunft, nach ihren besonderen Prinzipien in Untersuchung ziehen zu wollen. Jene geht alsdann bloß auf unser Vermögen, Dinge a priori zu erkennen; und beschäftigt sich also nur mit dem Erkenntnisvermögen, mit Ausschließung des Gefühls der Lust und Unlust und des Begehrungsvermögens; und unter den Erkenntnisvermögen mit dem Verstande nach seinen Prinzipien a priori, mit Ausschließung der Urteilskraft und der Vernunft (als zum theoretischen Erkenntnis gleichfalls gehöriger Vermögen), weil es sich in dem Fortgange findet, daß kein anderes Erkenntnisvermögen, als der Verstand, konstitutive Erkenntnisprinzipien a priori an die Hand geben kann. Die Kritik also, welche sie insgesamt, nach dem Anteile den jedes der anderen an dem baren Besitz der Erkenntnis aus eigener Wurzel zu haben vorgeben möchte, sichtet, läßt nichts übrig, als was der Verstand a priori als Gesetz für die Natur, als den Inbegriff von Erscheinungen (deren Form eben sowohl a priori gegeben ist), vorschreibt; verweiset aber alle andere reine Begriffe unter die Ideen, die für unser theoretisches Erkenntnisvermögen überschwenglich, dabei aber doch nicht etwa unnütz oder entbehrlich sind, sondern als regulative Prinzipien dienen: teils die besorglichen Anmaßungen des Verstandes, als ob er (indem er a priori die Bedingungen der Möglichkeit aller Dinge, die er erkennen kann, anzugeben vermag) dadurch auch die Möglichkeit aller Dinge überhaupt in diesen Grenzen beschlossen habe, zurückzuhalten, teils um ihn selbst in der Betrachtung der Natur nach einem Prinzip der Vollständigkeit, wiewohl er sie nie erreichen kann, zu leiten, und dadurch die Endabsicht alles Erkenntnisses zu befördern.
+## A3
+Gelesene Wörter (gw):
+Zeit:
+Lesefehler (lf):
+Richtig gelesene Wörter pro Minute (rwm):
+Dekodiergenauigkeit (gw - lf / gw * 100):
+Prosodie (0 - 1 - 2 - 3):
+Verstehen (0 - 1 - 2 - 3):

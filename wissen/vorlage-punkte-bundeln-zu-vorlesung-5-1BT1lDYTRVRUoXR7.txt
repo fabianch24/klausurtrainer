@@ -1,0 +1,51 @@
+# Vorlage Punkte bündeln (zu Vorlesung 5).pdf
+Pfad: Claude/Material/G1 Arithmetik
+Id: 1BT1lDYTRVRUoXR7kLzQcTMj24FpwMIbj
+## S1
+Goethe-Universität Frankfurt · Modul L1M-G1-A, WiSe 2026-27 V05 Stellenwertsysteme
+
+Einstieg: Wie viele Punkte? Bündeln, was das Zeug hält
+Arbeiten Sie zu zweit. Bestimmen Sie die Anzahl der Punkte nicht durch Abzählen in
+Einerschritten, sondern durch Bündeln.
+
+A Immer 10!
+ Kreisen Sie immer 10 Punkte ein.
+ Fassen Sie, wenn möglich, 10 Zehnerbündel
+ zu einem Hunderterbündel zusammen.
+ Tragen Sie Ihre Zählergebnisse in die
+ Stellenwerttabelle ein.
+
+ Hunderter Zehner Einer
+
+ Die Zahl heißt:
+ ______________________________
+
+Name: ______________________________
+## S2
+Goethe-Universität Frankfurt · Modul L1M-G1-A, WiSe 2026-27 V05 Stellenwertsysteme
+
+B Immer 5!
+ Kreisen Sie immer 5 Punkte ein.
+ Fassen Sie 5 Fünferbündel wieder zu einem
+ größeren Bündel zusammen – und dieses,
+ wenn möglich, wieder zu fünft.
+ Ergänzen Sie die Überschriften der leeren
+ Spalten und tragen Sie Ihre Zählergebnisse
+ ein.
+
+ ……er ……er Fünfer Einer
+
+ Die Zahl heißt:
+ ______________________________
+
+Zum Nachdenken
+1. Die Anzahl der Punkte ist in A und B dieselbe. Warum sieht die Zahl in der Tabelle trotzdem
+anders aus?
+______________________________________________________________________________
+______________________________________________________________________________
+
+2. Welche Ziffern können in der Fünfer-Tabelle überhaupt vorkommen? Begründen Sie.
+______________________________________________________________________________
+______________________________________________________________________________
+
+Name: ______________________________

@@ -1,0 +1,23 @@
+# Info – Umgang mit der Zwischenstandsliste.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 1isGyyayueL_pvBtmyrBRaHP3vlObLOpX
+## S1
+Umgang mit der Zwischenstandsliste
+
+In der Zwischenstandsliste sehen Sie Ihre Matrikelnummer und Ihren Status bezüglich der
+Abgaben. Speichern Sie das PDF ab und geben Sie in einem Programm Ihrer Wahl (z. B. Adobe
+Reader) Ihre Matrikelnummer in die Suchleiste ein.
+
+ok = bestanden
+
+nb = nicht bestanden
+
+Falls Unstimmigkeiten zwischen dem Kommentar, der Bewertung und der Liste auftauchen
+sollten oder Sie sich nach mehrmaligem Suchen nach dem Vier-Augen-Prinzip nicht in der Liste
+finden, dann melden Sie sich bitte bei Ihrem Tutor bzw. Ihrer Tutorin. Im Falle des ersteren,
+verlinken Sie bitte Ihre E-Mail, in der Sie Ihre Nachbesserung geschickt haben (z. B. weiterleiten
+oder auf die eigene Mail antworten).
+
+Bei grauen farblichen Markierungen beantworten Sie bitte die Rückfrage zu Ihrem bereits
+erbrachten TN. Bei gelben Markierungen kontrollieren Sie bitte Ihre Matrikelnummer und
+senden die korrekte Angabe zu.

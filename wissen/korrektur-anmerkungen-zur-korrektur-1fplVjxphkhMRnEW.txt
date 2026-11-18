@@ -1,0 +1,51 @@
+# Korrektur – Anmerkungen zur Korrektur.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 1fplVjxphkhMRnEWbIo8bjTfo4MFW9R5V
+## S1
+Anmerkungen zur Korrektur
+
+100,00 bedeutet "bestanden" (auch, wenn ein Kommentar beigefügt ist) und 0,00 heißt "nicht
+bestanden". Bepunktungen dazwischen gibt es nicht.
+
+Nutzen Sie im Hinblick auf Ihr Feedback unbedingt das Dokument mit den Allgemeinen
+Fehlercodes.
+
+Falls Sie nicht bestanden haben, sollten Sie den Kommentar Ihres Tutors bzw. Ihrer Tutorin
+umsetzen und ihm oder ihr Ihre Nachbesserung per E-Mail zusenden. Ihre persönliche Frist
+dafür findet sich im Kommentar. Falls Sie eine Bewertung von 0,00 und dennoch keine
+benannte Frist haben, melden Sie sich bitte umgehend bei Ihrem Tutor bzw. Ihrer Tutorin. Ein
+paar wichtige Hinweise für die Abgabe Ihrer Nachbesserung:
+
+ • Senden Sie die Nachbesserung über Ihre universitäre E-Mail-Adresse. E-Mails von Ihrer
+ privaten E-Mail-Adresse werden ungelesen gelöscht.
+ • Geben Sie der Mail einen Betreff, aus dem ersichtlich wird, dass es sich um eine
+ Nachbesserung handelt.
+ • Schreiben Sie in die Mail bitte ebenfalls eine normale Begrüßung, Text,
+ Abschlussformel, etc. Mindestens aber Ihr vollständiger Name muss vorhanden sein.
+ • Sie haben eine Abgabemöglichkeit pro Nachbesserung. Es wird das Dokument als
+ Nachbesserung gewertet, das bei Ihrem Tutor bzw. Ihrer Tutorin zuerst per E-Mail
+ eingeht. Jedes weitere Dokument, das darauffolgt, wird nicht mehr
+ entgegengenommen. Außerdem lautet die Vorgabe, dieses als PDF einzureichen.
+ • Wenn Sie eine Mail verschicken und anschließend noch einmal überprüfen, dann
+ erschrecken Sie nicht über die Nachricht „Anhang entfernt“. Dies bedeutet, dass das
+ angehängt Dokument zwar in Ihrem Postfach nicht mehr angezeigt wird, in dem
+ des*der Empfänger*in jedoch weiterhin sichtbar bleibt. Schicken Sie Ihre Mail nicht
+ ein weiteres Mal.
+ • Falls Ihr Tutor bzw. Ihre Tutorin in der Nachbesserung Fehler bemerkt, die in der
+ ursprünglichen Abgabe nicht aufgefallen sind, dann merkt er oder sie diese an, damit
+ Sie diese in Zukunft vermeiden können. Diese werden jedoch nicht in Hinblick auf das
+ Bestehen / Nicht-Bestehen der Nachbesserung gewertet. Falls jedoch in der
+## S2
+Nachbesserung Fehler hinzukommen, die im vorherigen Dokument nicht gemacht
+ wurden, dann werden diese auch in der Bewertung berücksichtigt.
+
+Wenn Sie Rückfragen zu Ihrer nicht bestandenen Abgabe per E-Mail an Ihren Tutor bzw. Ihre
+Tutorin zusenden, schreiben Sie in den Betreff unbedingt Ihr Anliegen (z. B. „Rückfrage“), damit
+er oder sie die Bearbeitung priorisieren kann. Dennoch denken Sie daran, Fragen zu Ihren
+Kommentaren zunächst eigenständig zu klären. Nutzen Sie die allgemeinen Fehlercodes,
+Schwarmintelligenz und recherchieren Sie. Es kann nicht garantiert werden, dass Ihr Tutor
+bzw. Ihre Tutorin innerhalb Ihrer Nachbesserungsfrist antworten kann.
+
+Sie haben pro Abgabe einen Nachbesserungsversuch. Insgesamt müssen in BW-A-Sb1 4 von 5
+Abgaben bestehen. Wenn Sie also bei Aufgabe 1 auch die Nachbesserung nicht bestanden
+haben, haben Sie immer noch die Möglichkeit, den TN zu erwerben.

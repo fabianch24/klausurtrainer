@@ -1,0 +1,56 @@
+# Fabian_Chudzik_Aufgabe2.docx
+Pfad: FD1 Literaturdidaktik/Abgaben
+Id: 1Qnk4K6kGRbXlyYpePhyoTTg8FgkS9Yi5
+## A1
+Johann Wolfgang Goethe-Universität Frankfurt am Main
+Fachbereich 10 – Neuere Philologien
+Institut für Deutsche Sprache und Literatur und ihre Didaktik
+Veranstaltung: FD 1.1 – Einführung in die Lese- und Literaturdidaktik für die Grundschule
+Leitung: Prof. Dr. Mark-Oliver Carl
+Wintersemester 2026/27
+Abgabeaufgabe 2
+Lautleseprotokolle „Jan“ und „Lisa“
+Abgabe am 11.11.2026
+Fabian Chudzik
+Lehramt an Grundschulen (L1) – Sachunterricht, Deutsch, Mathematik
+Matrikelnummer: 9044371
+E-Mail: s8550880@stud.uni-frankfurt.de
+1 Vorgehen und Ergebnisse
+Grundlage ist die Tonaufnahme „Jan und Lisa“ aus dem Moodle-Kurs. Die beiden Drittklässler lesen abwechselnd einen Ausschnitt aus Antje Damms Bilderbuch „Der Besuch“, der auf den Folien der 4. Sitzung abgedruckt ist. Jan liest die Abschnitte „J“, Lisa die Abschnitte „L“. Gezählt wurden nur die Wörter, die das jeweilige Kind selbst liest. Als Fehler gelten Ersetzungen, Auslassungen und Einfügungen. Wiederholungen und Selbstkorrekturen sind notiert, fließen aber nicht in die Fehlerzahl ein, weil das Kind den Text dabei am Ende richtig liest. Die Lesezeit umfasst beide Abschnitte eines Kindes einschließlich aller Pausen.
+Jan
+Lisa
+Gelesene Wörter (gw)
+57
+54
+Lesezeit
+49 s (0:00–0:08 und 0:27–1:08)
+53 s (0:09–0:27 und 1:08–1:43)
+Lesefehler (lf)
+7
+2
+Richtig gelesene Wörter pro Minute
+(57 – 7) : 49 s × 60 ≈ 61
+(54 – 2) : 53 s × 60 ≈ 59
+Dekodiergenauigkeit
+(57 – 7) / 57 × 100 ≈ 88 %
+(54 – 2) / 54 × 100 ≈ 96 %
+Prosodie (Niveau 1–4 nach Rasinski, 2004)
+## A2
+Niveau 2
+Niveau 2
+Leseflüssigkeit insgesamt
+zügig, aber ungenau, viele Ersetzungen bei Funktionswörtern und Endungen, eine sehr lange Pause mitten im Satz → nicht gegeben
+genau, aber langsam, silbenweises Erlesen einzelner Wörter, Neuansätze → noch nicht gegeben
+2 Notierte Lesefehler und Auffälligkeiten
+Jan: (1) „bis das bin ich“ statt „Das bin ich“ (Einfügung), (2) „also“ statt „als“, (3) „einem“ statt „einen“, (4) „eigen-landen“ statt „eingeladen“, danach rund acht Sekunden Pause, (5) „ein“ statt „mein“, (6) „schönes“ statt „schönstes“, (7) „sagte er klein“ statt „sagte der Kleine“. Nicht als Fehler gezählt ist die Wiederholung „das Klo ist die Treppe hoch“ zu Beginn.
+Lisa: (1) Auslassung von „verschwand“, (2) „hat“ statt „hatte“. Nicht als Fehler gezählt sind der Neuansatz bei „Der Kleine kletterte“, das silbenweise Erlesen von „kletterte“ und die Selbstkorrektur „eine – eins“.
+3 Deutung und Förderung
+## A3
+Beim Tempo liegen beide Kinder mit rund 60 richtig gelesenen Wörtern pro Minute fast gleichauf, ihre Probleme könnten aber kaum unterschiedlicher sein. Jan liest nur etwa 88 % der Wörter richtig. Unter 90 % Genauigkeit liegt ein Text nach Rasinski (2004) auf Frustrationsniveau, für Jan ist er also zu schwer. Auffällig ist, wo er sich verliest. Fast alle Fehler betreffen kurze Funktionswörter und Wortendungen wie „einem“, „ein“ oder „schönes“, während der Wortanfang meist stimmt. Daraus schließe ich, dass er den Anfang eines Wortes erliest und den Rest aus dem Zusammenhang errät, statt das Wort bis zum Ende genau zu lesen. Lisa liest mit etwa 96 % sehr genau, was dem Instruktionsniveau entspricht. Sie braucht aber lange und zerlegt Wörter wie „kletterte“ in Silben. Das zeigt, dass sie viele Wörter noch nicht auf einen Blick erkennt, ihre Worterkennung ist also noch nicht automatisiert.
+## A4
+Prosodisch lesen beide meist in kurzen Einheiten und setzen Pausen dort, wo der Satz eigentlich weiterläuft. Das entspricht Niveau 2 nach Rasinski (2004). Fördern lassen sich beide mit Lautleseverfahren wie wiederholtem Lesen, Lautlesetandems oder Lesetheater, die Wiederholung, Modell, Kontrolle und Korrektur verbinden (Folien zur 4. Sitzung; Gold, 2018). Weil die Ursachen verschieden sind, sollte auch der Schwerpunkt verschieden sein. Bei Jan geht es um Genauigkeit. Sein Tandempartner sollte darauf achten, dass er jedes Wort zu Ende liest, und Fehler sofort korrigieren lassen. Außerdem sollte er zunächst mit leichteren Texten üben, weil der vorliegende Text für ihn auf Frustrationsniveau liegt. Bei Lisa geht es um Tempo. Ihr hilft es, denselben Text mehrmals zu lesen, denn so werden häufige Wörter mit jeder Wiederholung vertrauter und gehen in ihren Sichtwortschatz über.
+Literaturverzeichnis
+Damm, A. (2015). Der Besuch. Moritz.
+Gold, A. (2018). Lesen kann man lernen: Wie man die Lesekompetenz fördern kann. Vandenhoeck & Ruprecht.
+Rasinski, T. V. (2004). Assessing reading fluency. Pacific Resources for Education and Learning.
+Hinweis: Dieser Text ist eine mit KI (Claude, Anthropic) erstellte Musterlösung zum Vergleichen. Die Zählung beruht auf einer maschinellen Abschrift der Tonaufnahme. Bitte hör die Aufnahme selbst an und prüf vor allem die Stellen bei 0:37–0:40, 0:48–1:02 und 1:31 (Jan: „bis“, „einem“, „schönes“; Lisa: „hat“), bevor du Werte übernimmst.
