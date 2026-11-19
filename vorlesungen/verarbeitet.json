@@ -521,18 +521,12 @@
   "1cluOVaR4mdEvT4yIPkXsiU243LUNUMwi": {
    "name": "06 Inklusion WiSe 2026_27.pdf",
    "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "fehler",
-   "nr": 7,
-   "titel": "Inklusion",
-   "neu": true,
-   "dateien": [
-    "src/inhalt/sb1/v07.json",
-    "material/sb1-v07.k.txt"
-   ],
-   "grund": "Prüfungen der App waren rot",
+   "ergebnis": "schon-da",
+   "nr": 6,
+   "grund": "Einordnung: entspricht Vorlesung 6",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-19T12:38"
+   "zeit": "2026-11-19T18:28"
   },
   "1NjTw5l7elXkU8GtYDrHOHdcGIYbvBCot": {
    "name": "Folien zur Sitzung 06.pdf",
@@ -547,8 +541,17 @@
    ],
    "grund": "Prüfungen der App waren rot",
    "stufe": 2,
-   "versuche": 1,
-   "zeit": "2026-11-19T12:51"
+   "versuche": 2,
+   "zeit": "2026-11-19T18:39"
+  },
+  "1kQjHyB2U9xf-TqrGUBAVqWYbegVn0fHn": {
+   "name": "Folien Tutorium 1.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "kein-lernpfad",
+   "grund": "Tutorium",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-19T18:28"
   }
  }
 }
