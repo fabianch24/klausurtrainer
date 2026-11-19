@@ -505,7 +505,7 @@
   "184Gq-U7qwBrB71-iBcHHL2ZckbUVk1VD": {
    "name": "06_Inklusion_Frey_251121.pdf",
    "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 6,
    "titel": "Inklusion",
    "neu": true,
@@ -513,10 +513,10 @@
     "src/inhalt/sb1/v06.json",
     "material/sb1-v06.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "16 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-19T00:27"
+   "zeit": "2026-11-19T06:47"
   }
  }
 }
