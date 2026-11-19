@@ -501,6 +501,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-18T18:24"
+  },
+  "184Gq-U7qwBrB71-iBcHHL2ZckbUVk1VD": {
+   "name": "06_Inklusion_Frey_251121.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "fehler",
+   "nr": 6,
+   "titel": "Inklusion",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v06.json",
+    "material/sb1-v06.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-11-19T00:27"
   }
  }
 }
