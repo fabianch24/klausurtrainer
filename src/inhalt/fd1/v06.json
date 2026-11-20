@@ -1,0 +1,439 @@
+{
+ "meta": {
+  "nr": 6,
+  "titel": "Lesesozialisation und Lesemotivation",
+  "datum": "18. November 2026",
+  "datei": "FD1 Literaturdidaktik/Vorlesungen/06. Vorlesung – Lesesozialisation, Lesemotivation, Leseanimation und Vielleseverfahren (18.11.2026).pdf",
+  "folien": 35,
+  "erstellt": "2026-11-20",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Begriffsklärungen und Sozialisation\nSozialisationsprozesse beim Lesen lassen sich in **Mediensozialisation**, **literarische Sozialisation** und **Lesesozialisation** unterteilen (F4). Instanzen der Sozialisation wirken auf drei Ebenen:\n- **Makro-Ebene**: Gesellschaftliche Normen (F13)\n- **Meso-Ebene**: Familie, Peer group, Schule, Klasse, Geschlecht (F13)\n- **Mikro-Ebene**: Individuum (F13)\n\n### Klassenspezifische und geschlechtsspezifische Aspekte\nNach Pierre Bourdieu (1979) existieren vier Kapitalien: ökonomisches, soziales, kulturelles und symbolisches Kapital (F14). Die Weitergabe inkorporierten kulturellen Kapitals als **Habitus** gilt als verschleierte Form erblicher Übertragung (F14). Geschlechterdifferenzen zeigen sich in Lesequantität, Stoffauswahl und Modus (F16).\n\n:::vergleich Lesesozialisation und Bourdieu (F13–14)\n# Kapazitäten / Instanzen\n- Makro-, Meso-, Mikro-Ebene\n- Kapitalformen nach Bourdieu\n# Auswirkung auf das Lesen\n- Ungleiche Chancen auf beiläufigen Erwerb\n- Verschleierung durch Habitus-Übertragung\n:::\n\n### Lesebiografie nach Graf (2004)\nDer idealtypische Verlauf zeigt Entwicklungsphasen und Krisen (F12):\n\n:::kette Lesebiografie nach Graf (2004) (F12)\nab ca. 1 Jahr :: Primäre literarische Initiation\n-> Gratifikationserwartungen\nca. 6 Jahre :: Krise des Schriftspracherwerbs\n-> Motivation zum Lesenlernen\nca. 9 Jahre :: Kindliche Viellesephase\n-> Motivationseinbruch / Literarische Pubertät (ca. 10–12 J.)\nab ca. 16/17 Jahre :: Wiedereinstieg ins Lesen\n:::\n\n### Lesemotivation und Erwartungs-Wert-Modell\nDas Erwartungs-Wert-Modell von Möller/Schiefele (2004) unterscheidet kognitive, motivationale und Umweltfaktoren (F24). Der **Engelskreis** verbindet Selbstkonzept, Lesenwollen, Viellesen und Lesenkönnen (F25).\n\n:::baum Erwartungs-Wert-Modell (F24)\nLesemotivation\n  Intrinsisch :: gegenstands- und tätigkeitsbezogen\n  Extrinsisch :: sozialer Vergleich, Anerkennung, äußerer Druck, Noten\n:::\n\n### Leseanimation und Vielleseverfahren\n**Leseanimationsverfahren** werben für das Lesen, beinhalten aber kein faktisches Lesen (F21). Sie bergen das Risiko eines naiven Motivationsverständnisses (F22). **Vielleseverfahren** wie SSR (Sustained Silent Reading) beinhalten freie Lektüre bei minimaler Kontrolle (F32), zeigen bei 12–13-jährigen schwachen Lesenden jedoch keine messbaren Effekte auf Leseflüssigkeit im Vergleich zu Lautleseverfahren (F33).",
+ "karten": [
+  {
+   "id": "fd1-v6-k01",
+   "vl": 6,
+   "vorne": "Welche vier Kapitalformen unterscheidet Bourdieu (1979)?",
+   "hinten": "Ökonomisches, soziales, kulturelles und symbolisches Kapital.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-k02",
+   "vl": 6,
+   "vorne": "Was ist das Grundproblem von Leseanimationsverfahren?",
+   "hinten": "Es wird für das Lesen geworben, aber nicht faktisch gelesen.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-k03",
+   "vl": 6,
+   "vorne": "Welche Komponenten bilden den „Engelskreis“ des Lesens?",
+   "hinten": "Selbstkonzept Leser/-in -> Lesenwollen -> Viellesen -> Lesenkönnen.",
+   "folie": 25
+  },
+  {
+   "id": "fd1-v6-k04",
+   "vl": 6,
+   "vorne": "Was bedeutet SSR im Kontext der Vielleseverfahren?",
+   "hinten": "Sustained Silent Reading (stille Lesezeiten).",
+   "folie": 29
+  },
+  {
+   "id": "fd1-v6-k05",
+   "vl": 6,
+   "vorne": "Welche Wirkung zeigt SSR bei 12-13-jährigen schwachen Lesern?",
+   "hinten": "Keine messbaren Effekte auf Leseflüssigkeit, Motivation und Textverstehen.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-k06",
+   "vl": 6,
+   "vorne": "Was bezeichnet die primäre literarische Initiation?",
+   "hinten": "Erste Erfahrungen ab ca. 1 Jahr mit Vorlesen, Sprachspielen und Hörkassetten.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v6-k07",
+   "vl": 6,
+   "vorne": "Auf welcher Ebene liegen Familie und Schule nach dem Instanzenmodell?",
+   "hinten": "Auf der Meso-Ebene.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-k08",
+   "vl": 6,
+   "vorne": "Welche Formen der Lesemotivation unterscheidet das Modell von Möller/Schiefele?",
+   "hinten": "Intrinsische (gegenstands-/tätigkeitsbezogen) und extrinsische Lesemotivation (sozialer Vergleich, Anerkennung, Noten).",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-k09",
+   "vl": 6,
+   "vorne": "Welchen Effekt hat ANTOLIN laut der Studie von Meier (2019) bei 60 % der Befragten?",
+   "hinten": "Keine Veränderung der intrinsischen Lesemotivation.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-k10",
+   "vl": 6,
+   "vorne": "Welches Grundprinzip kennzeichnet Vielleseverfahren?",
+   "hinten": "Große Textmengen, Unterstützung durch Begleitung und wide reading.",
+   "folie": 29
+  },
+  {
+   "id": "fd1-v6-k11",
+   "vl": 6,
+   "vorne": "In welchem Alter verortet Graf (2004) die kindliche Viellesephase?",
+   "hinten": "Bei ca. 9 Jahren.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v6-k12",
+   "vl": 6,
+   "vorne": "Was passiert laut Meier (2019) bei lehrerseitiger Kontrolle bei ANTOLIN?",
+   "hinten": "Die Genussorientierung wird durch Leistungsorientierung überlagert.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-k13",
+   "vl": 6,
+   "vorne": "Welche Typen nennt die Typologie des Leseverhaltens im SSR nach Kelley/Claussen-Grace?",
+   "hinten": "Bücherwürmer, Genre-Leser, Unmotivierte, Sachtext-Leser, Folgsame, Möchtegern-, Überforderte und Als-ob-Leser.",
+   "folie": 34
+  },
+  {
+   "id": "fd1-v6-k14",
+   "vl": 6,
+   "vorne": "Auf welcher Ebene finden gesellschaftliche Normen im Instanzenmodell Anwendung?",
+   "hinten": "Auf der Makro-Ebene.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-k15",
+   "vl": 6,
+   "vorne": "Wie lauten die beiden Hauptfaktoren im Wert-Bereich des Modells von Möller/Schiefele?",
+   "hinten": "Vergnügen, Wichtigkeit, Nützlichkeit und Kosten.",
+   "folie": 24
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v6-f01",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Auf welcher Ebene des Lesesozialisationsmodells lässt sich das Individuum verorten?",
+   "antworten": [
+    "Mikro-Ebene",
+    "Meso-Ebene",
+    "Makro-Ebene",
+    "Exo-Ebene"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut Folie 13 gehört das Individuum zur Mikro-Ebene, während Familie und Schule zur Meso-Ebene und gesellschaftliche Normen zur Makro-Ebene zählen.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-f02",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Warum stehen reine Leseanimationsverfahren in der Kritik, wenn es um leistungsschwächere Grundschulkinder geht?",
+   "antworten": [
+    "Weil für das Lesen geworben wird, ohne dass faktisch gelesen wird.",
+    "Weil sie die Lesegeschwindigkeit durch lautes Vorlesen zu stark steigern.",
+    "Weil sie ausschließlich extrinsische Notenanreize im Unterricht bieten.",
+    "Weil dadurch die Wichtigkeit von Hörbüchern vollständig ignoriert wird."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Leseanimationsverfahren werben zwar für das Lesen, führen aber oft nicht zu tatsächlicher Leseaktivität (Folie 21).",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-f03",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Lehrerin Frau Beck führt in ihrer 4. Klasse das Programm ANTOLIN ein und überprüft wöchentlich streng die erreichten Punktzahlen aller Kinder. Welche Auswirkung ist laut der Studie von Meier (2019) zu erwarten?",
+   "antworten": [
+    "Die Genussorientierung wird durch die lehrerseitige Kontrolle von Leistungsorientierung überlagert.",
+    "Die intrinsische Lesemotivation steigt bei ausnahmslos allen Kindern signifikant an.",
+    "Die Leseflüssigkeit verbessert sich nachweislich stärker als durch Lautleseverfahren.",
+    "Das lesebezogene Selbstkonzept wandelt sich umgehend in eine reine Kausalattribution."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Meier (2019) stellt fest, dass lehrerseitige Kontrolle die Genussorientierung durch Leistungsorientierung überlagert (Folie 31).",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-f04",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "In einer Grundschulklasse liest Jonas während der SSR-Zeit (Sustained Silent Reading) ein Buch, tut jedoch nur so, als würde er lesen, und blättert ohne Textverständnis um. Welchem Typus nach Kelley/Claussen-Grace (2010) entspricht Jonas?",
+   "antworten": [
+    "Als-ob-Leser",
+    "Möchtegern-Leser",
+    "Folgsamer Leser",
+    "Überforderter Leser"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Typus des 'Als-ob-Lesers' täuscht die Leseaktivität während der stillen Lesezeit lediglich vor (Folie 34).",
+   "folie": 34
+  },
+  {
+   "id": "fd1-v6-f05",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Ein Schüler sagt nach einer misslungenen Leseaufgabe: „Auch wenn ich mich anstrenge, schaffe ich den Text nicht.“ Welchem Konstrukt aus dem Modell von Möller/Schiefele lässt sich diese Aussage zuordnen?",
+   "antworten": [
+    "Niedrige lesebezogene Selbstwirksamkeit",
+    "Hohe intrinsische Lesemotivation",
+    "Extrinsische Zielorientierung",
+    "Kulturelles Kapital auf Makro-Ebene"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Aussage drückt das Gefühl aus, trotz Anstrengung keinen Erfolg haben zu können, was eine niedrige Lese-Selbstwirksamkeit spiegelt (Folie 26).",
+   "folie": 26
+  },
+  {
+   "id": "fd1-v6-f06",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft möchte bei 12-jährigen schwachen Lesern gezielt die Leseflüssigkeit und das Textverstehen steigern. Welche Methode ist nach empirischen Befunden dafür am besten geeignet?",
+   "antworten": [
+    "Lautleseverfahren",
+    "Stille Lesezeiten (SSR)",
+    "Leseanimationsverfahren ohne Lesezeit",
+    "Erstellung virtueller Büchertürme"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 33 zeigt, dass Lautleseverfahren bei schwachen Lesern sehr deutliche Effekte auf Leseflüssigkeit und Textverstehen haben, während stille Lesezeiten keine messbaren Effekte aufweisen.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-f07",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "In welchem Entwicklungsalter tritt nach Graf (2004) idealtypisch der Motivationseinbruch bzw. die literarische Pubertät auf?",
+   "antworten": [
+    "ab ca. 10/12 Jahre",
+    "ab ca. 6 Jahre",
+    "ca. 9 Jahre",
+    "ab ca. 16/17 Jahre"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Graf (2004) erfolgt der Motivationseinbruch im Alter von ca. 10–12 Jahren (Folie 12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v6-f08",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie unterscheidet das Erwartungs-Wert-Modell nach Möller/Schiefele (2004) die beiden Formen der intrinsischen Lesemotivation?",
+   "antworten": [
+    "Gegenstandsbezogen und tätigkeitsbezogen",
+    "Sozialbezogen und notenbezogen",
+    "Kulturbezogen und habitusbezogen",
+    "Prozessbezogen und subjektbezogen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Intrinsische Lesemotivation gliedert sich im Modell in gegenstands- und tätigkeitsbezogene Motivation (Folie 24).",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-f09",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Aussage beschreibt das Konzept des inkorporierten kulturellen Kapitals nach Bourdieu?",
+   "antworten": [
+    "Es wird in Gestalt eines Habitus weitergegeben und ist eine verdeckte Form der Kapitalübertragung.",
+    "Es bezeichnet das finanzielle Vermögen des Elternhauses zur Anschaffung von Büchern.",
+    "Es beschreibt ausschließlich die Anforderung gesellschaftlicher Normen auf Makro-Ebene.",
+    "Es entsteht spontan durch Leseanimationsverfahren wie Autorenlesungen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14 zitiert Bourdieu: Die Weitergabe inkorporierten kulturellen Kapitals im Habitus ist die am besten verschleierte Form erblicher Übertragung.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-f10",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Komponente gehört laut Möller/Schiefele (2004) zur extrinsischen Lesemotivation?",
+   "antworten": [
+    "Sozialer Vergleich",
+    "Tätigkeitsbezogenheit",
+    "Gegenstandsbezogenheit",
+    "Subjektive Erwartung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Extrinsische Lesemotivation umfasst sozialen Vergleich, Anerkennung, äußeren Druck und Noten (Folie 24).",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-f11",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was unterscheidet Leseanimationsverfahren von Vielleseverfahren?",
+   "antworten": [
+    "Leseanimation wirbt für das Lesen, während bei Vielleseverfahren tatsächlich große Textmengen gelesen werden.",
+    "Leseanimation nutzt nur digitale Medien, Vielleseverfahren nur gedruckte Bücher.",
+    "Leseanimation richtet sich nur an Sekundarstufen, Vielleseverfahren nur an Vorschulkinder.",
+    "Leseanimation erhöht immer die Leseflüssigkeit, Vielleseverfahren senken sie."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Leseanimation beinhaltet Werbung für das Lesen ohne faktisches Lesen (F21), Vielleseverfahren basieren auf dem Lesen großer Textmengen (F29).",
+   "folie": "21–29"
+  },
+  {
+   "id": "fd1-v6-f12",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was besagt der Begriff 'wide reading' im Rahmen von Vielleseverfahren?",
+   "antworten": [
+    "Das freie Lesen unterschiedlichster Texte und Genres in großem Umfang.",
+    "Das synchrone Chorallesen eines identischen Sachtextes in der Klasse.",
+    "Das ständige Wiederholen desselben kurzen Lesetextes zur Lautleseförderung.",
+    "Das Auswendiglernen literarischer Klassiker im Literaturunterricht."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Wide reading ist ein Grundprinzip von Vielleseverfahren, das auf breiter Lektürevielfalt aufbaut (Folie 29).",
+   "folie": 29
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v6-a01",
+   "vl": 6,
+   "text": "Stille Lesezeiten (SSR) zeigen bei 12-13-jährigen schwachen Lesern sehr deutliche Effekte auf die Leseflüssigkeit.",
+   "wahr": false,
+   "erklaerung": "Für stille Lesezeiten gibt es bei 12-13-jährigen schwachen Lesern keine messbaren Effekte auf die Leseflüssigkeit; deutliche Effekte zeigen sich bei Lautleseverfahren.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-a02",
+   "vl": 6,
+   "text": "Die Weitergabe inkorporierten kulturellen Kapitals erfolgt laut Bourdieu in Gestalt eines Habitus.",
+   "wahr": true,
+   "erklaerung": "Dies entspricht den Ausführungen zu Bourdieu auf Folie 14.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-a03",
+   "vl": 6,
+   "text": "In der KIM-Studie zeigt sich, dass Leseanimation die Textverstehenskompetenz direkt diagnostiziert.",
+   "wahr": false,
+   "erklaerung": "KIM-Studien liefern einen quantitativen Überblick über die kindliche Mediensozialisation und Mediennutzung.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v6-a04",
+   "vl": 6,
+   "text": "Der idealtypische Verlauf einer Lesebiografie nach Graf (2004) nennt die Phase der 'kindlichen Viellesephase' bei ca. 9 Jahren.",
+   "wahr": true,
+   "erklaerung": "Diese Phase ist im Schema von Graf bei ca. 9 Jahren eingeordnet.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v6-a05",
+   "vl": 6,
+   "text": "In der Studie von Meier (2019) führte der Einsatz von ANTOLIN bei der Mehrheit der Schüler zu einer Steigerung der intrinsischen Lesemotivation.",
+   "wahr": false,
+   "erklaerung": "Bei 60 % der Befragten gab es keine Veränderung, nur bei 20 % eine Zunahme und bei 20 % einen Rückgang.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-a06",
+   "vl": 6,
+   "text": "Geschlecht und soziale Klasse gehören im Modell der Lesesozialisationsinstanzen zur Meso-Ebene.",
+   "wahr": true,
+   "erklaerung": "Klasse und Geschlecht sind auf Folie 13 und 15 der Meso-Ebene zugeordnet.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-a07",
+   "vl": 6,
+   "text": "Das Erwartungs-Wert-Modell stammt von Graf (2004).",
+   "wahr": false,
+   "erklaerung": "Das Erwartungs-Wert-Modell der Lesemotivation stammt von Möller/Schiefele (2004). Graf (2004) beschreibt den idealtypischen Verlauf der Lesebiografie.",
+   "folie": "12–24"
+  },
+  {
+   "id": "fd1-v6-a08",
+   "vl": 6,
+   "text": "Leseanimationsverfahren bergen das Risiko, schwachen Lesenden Leseenthusiasmus lediglich vorzuführen.",
+   "wahr": true,
+   "erklaerung": "Ein schwärmerischer 'Lesezauber' führt Enthusiasmus oft nur als Habitus einer fremden Schicht vor (Folie 22).",
+   "folie": 22
+  },
+  {
+   "id": "fd1-v6-a09",
+   "vl": 6,
+   "text": "Lesebezogene Selbstwirksamkeit bezeichnet die subjektive Wahrscheinlichkeit, einen Text verstehen zu können.",
+   "wahr": true,
+   "erklaerung": "Dies entspricht der Definition im Modell von Möller/Schiefele (Folie 24, 26).",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-a10",
+   "vl": 6,
+   "text": "Lautleseverfahren weisen laut Empirie klare Belege für ihren Erfolg bei der Förderung von Leseflüssigkeit und Textverstehen auf.",
+   "wahr": true,
+   "erklaerung": "Folie 33 belegt die empirischen Erfolge von Lautleseverfahren eindeutig.",
+   "folie": 33
+  }
+ ],
+ "reihen": [
+  {
+   "id": "fd1-v6-r01",
+   "vl": 6,
+   "frage": "In welcher chronologischen Abfolge verläuft die Lesebiografie nach Graf (2004)?",
+   "schritte": [
+    "Primäre literarische Initiation (ab ca. 1 Jahr)",
+    "„Krise“ des Schriftspracherwerbs (ca. 6 Jahre)",
+    "Kindliche Viellesephase (ca. 9 Jahre)",
+    "Literarische Pubertät / Motivationseinbruch (ab ca. 10/12 Jahre)",
+    "Wiedereinstieg ins Lesen (ab ca. 16/17 Jahre)"
+   ],
+   "erklaerung": "Dies entspricht dem zeitlichen Verlauf der Lesebiografie nach Graf (2004).",
+   "folie": 12
+  }
+ ]
+}

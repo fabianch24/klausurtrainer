@@ -519,9 +519,9 @@
    "zeit": "2026-11-19T06:47"
   },
   "1NjTw5l7elXkU8GtYDrHOHdcGIYbvBCot": {
-   "name": "Folien zur Sitzung 06.pdf",
-   "ort": "Eingang/FD1 Literaturdidaktik",
-   "ergebnis": "fehler",
+   "name": "06. Vorlesung – Lesesozialisation, Lesemotivation, Leseanimation und Vielleseverfahren (18.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "einheit",
    "nr": 6,
    "titel": "Lesesozialisation und Lesemotivation",
    "neu": true,
@@ -529,10 +529,10 @@
     "src/inhalt/fd1/v06.json",
     "material/fd1-v06.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 4,
-   "zeit": "2026-11-20T06:36"
+   "zeit": "2026-11-20T18:35"
   },
   "1kQjHyB2U9xf-TqrGUBAVqWYbegVn0fHn": {
    "name": "Folien Tutorium 1.pdf",
@@ -542,6 +542,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-19T18:28"
+  },
+  "1cluOVaR4mdEvT4yIPkXsiU243LUNUMwi": {
+   "name": "06. Vorlesung – Inklusion (19.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Inklusion",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v06.json",
+    "material/sb1-v06.k.txt"
+   ],
+   "grund": "18 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-20T18:34"
   }
  }
 }

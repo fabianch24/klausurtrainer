@@ -1,0 +1,484 @@
+{
+ "meta": {
+  "nr": 6,
+  "titel": "Inklusion",
+  "datum": "19.11.2026",
+  "datei": "BW-A Sb1/Vorlesungen/06. Vorlesung – Inklusion (19.11.2026).pdf",
+  "folien": 51,
+  "erstellt": "2026-11-20",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Grundlagen der Inklusion\nInklusion beschreibt als **soziologischer Begriff** eine Gesellschaft, in der jeder Mensch unabhängig von Merkmalen wie Geschlecht, Herkunft oder Behinderung gleichberechtigt teilhaben kann (F10). Die **UN-Behindertenrechtskonvention** (UN-BRK), 2009 in Deutschland ratifiziert, verankert das Recht auf inklusive Bildung gesetzlich (F13). Die Argumentation stützt sich auf menschenrechtliche, demokratische, bildungsökonomische und pädagogisch-psychologische Grundlagen (F14).\n\n:::vergleich Integration vs. Inklusion (F25)\n# Integration nach Hinz (2002)\n- Individuumsorientiert (Eingliederung einzelner Kinder)\n- Zwei-Gruppen-Theorie\n- Spezielle Förderpläne und Ressourcen für Kinder mit SPF\n# Inklusion nach Hinz (2002)\n- Systemorientiert (Leben und Lernen aller Kinder)\n- Theorie einer heterogenen Gruppe\n- Umfassende Ressourcen für die gesamte Schule\n:::\n\n### Behinderungsbegriff und Diagnostik\nNach der WHO (Weltgesundheitsorganisation) unterscheidet man **Impairment** (Schädigung), **Activity** (Aufgabenbewältigung) und **Participation** (gesellschaftliche Teilhabe) im Rahmen eines bio-psycho-sozialen Behinderungsbegriffs (F16). Das **Etikettierungs-Ressourcen-Dilemma** beschreibt den Konflikt, dass Ressourcen an administrative Klassifikationen gebunden sind, was den Druck zur Stigmatisierung erhöht (F20).\n\n:::baum WHO-Behinderungsbegriff (F16)\nBio-psycho-sozialer Behinderungsbegriff\n  Impairment :: Mängel/Abnormitäten von Körperstrukturen oder -funktionen\n  Activity :: Einschränkung der Aufgabenbewältigung\n  Participation :: Einschränkung der Teilhabe durch gesellschaftliche Barrieren\n:::\n\n### Adaptivität und Umsetzung im Unterricht\nAdaptiver Unterricht verknüpft **Makroebene** (Unterrichtsplanung, Gruppierung) und **Mikroebene** (spontane Interaktionen, Scaffolding) (F6). Das Kontinuum reicht von hoher Strukturierung bei geringen Voraussetzungen bis zu selbstregulativem Lernen bei hohen Voraussetzungen (F5).\n\n:::matrix Adaptivität von Unterricht (F5-6)\n | Hohe Strukturierung | Geringe Strukturierung\nLernumgebung | Direkte Instruktion, Kognitives Strategietraining | Entdeckendes Lernen, Selbstregulative Fähigkeiten\nVoraussetzung | Geringere individuelle Ausprägung | Höhere individuelle Ausprägung\n:::\n\n### Effekte inklusiver Beschulung\nEmpirische Befunde zeigen, dass Schülerinnen und Schüler mit **sonderpädagogischem Förderbedarf** (SPF) an allgemeinen Schulen höhere Leistungen erzielen (Lernvorsprung ca. 0,5 bis 1 Schuljahr) (F42). Eine Meta-Analyse von Szumski et al. (2017) belegt zudem, dass sich inklusiver Unterricht nicht negativ, sondern schwach positiv auf die Leistung von Kindern ohne SPF auswirkt (F43).",
+ "karten": [
+  {
+   "id": "sb1-v6-k01",
+   "vl": 6,
+   "vorne": "Aptitudes (ATI-Forschung)",
+   "hinten": "Individuelle Voraussetzungen wie kognitive Grundfähigkeit, Ängstlichkeit, Motivation und Vorwissen.",
+   "folie": 4
+  },
+  {
+   "id": "sb1-v6-k02",
+   "vl": 6,
+   "vorne": "Treatments (ATI-Forschung)",
+   "hinten": "Lernumgebungen mit unterschiedlichen Ausprägungen (z. B. offen/strukturiert, hohe/niedrige Schwierigkeit).",
+   "folie": 4
+  },
+  {
+   "id": "sb1-v6-k03",
+   "vl": 6,
+   "vorne": "Makroebene der Adaptivität",
+   "hinten": "Maßnahmen auf Klassenebene, Curriculumanpassung, Gruppierungen und Unterrichtsplanung.",
+   "folie": 6,
+   "paar": [
+    "Makroebene der Adaptivität",
+    "Maßnahmen auf Klassenebene, Curriculumanpassung, Gruppierungen und Unterrichtsplanung."
+   ]
+  },
+  {
+   "id": "sb1-v6-k04",
+   "vl": 6,
+   "vorne": "Mikroebene der Adaptivität",
+   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und Impulse.",
+   "folie": 6
+  },
+  {
+   "id": "sb1-v6-k05",
+   "vl": 6,
+   "vorne": "Inklusion (soziologischer Begriff)",
+   "hinten": "Konzept einer Gesellschaft, in der jeder Mensch akzeptiert wird und selbstbestimmt teilhaben kann.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v6-k06",
+   "vl": 6,
+   "vorne": "Egalitäre Differenz (Prengel, 2019)",
+   "hinten": "Gleichheit und Differenz bedingen sich wechselseitig, um Gleichschaltung oder Hierarchie zu vermeiden.",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v6-k07",
+   "vl": 6,
+   "vorne": "Impairment (WHO)",
+   "hinten": "Mängel oder Abnormitäten der anatomischen, psychischen oder physiologischen Funktionen/Strukturen.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-k08",
+   "vl": 6,
+   "vorne": "Activity (WHO)",
+   "hinten": "Aufgabenbewältigung bzw. deren Einschränkung.",
+   "folie": 16,
+   "paar": [
+    "Activity (WHO)",
+    "Aufgabenbewältigung bzw. deren Einschränkung."
+   ]
+  },
+  {
+   "id": "sb1-v6-k09",
+   "vl": 6,
+   "vorne": "Participation (WHO)",
+   "hinten": "Teilhabe am gesellschaftlichen Leben bzw. soziale Nachteile durch gesellschaftliche Barrieren.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-k10",
+   "vl": 6,
+   "vorne": "Bio-psycho-sozialer Behinderungsbegriff",
+   "hinten": "Mehrdimensionales Phänomen aus der Interaktion zwischen Mensch und Umwelt.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-k11",
+   "vl": 6,
+   "vorne": "Sonderpädagogischer Förderbedarf (KMK 1994)",
+   "hinten": "Vorliegend, wenn Kinder in allgemeinen Schulen ohne sonderpädagogische Hilfe nicht hinreichend gefördert werden können.",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v6-k12",
+   "vl": 6,
+   "vorne": "Häufigster Förderschwerpunkt in Deutschland",
+   "hinten": "Förderschwerpunkt Lernen mit ca. 40 % aller Förderbedarfe.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v6-k13",
+   "vl": 6,
+   "vorne": "Etikettierungs-Ressourcen-Dilemma",
+   "hinten": "Zuweisung von Schulressourcen erfordert Klassifikation/Etikettierung, was Druck auf Schulen erhöht.",
+   "folie": 20
+  },
+  {
+   "id": "sb1-v6-k14",
+   "vl": 6,
+   "vorne": "Förderquote",
+   "hinten": "7,6 % aller Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf.",
+   "folie": 33,
+   "paar": [
+    "Förderquote",
+    "7,6 % aller Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf."
+   ]
+  },
+  {
+   "id": "sb1-v6-k15",
+   "vl": 6,
+   "vorne": "Exklusionsquote",
+   "hinten": "Anteil der Kinder mit Förderbedarf an Förderschulen gemessen an allen Schülerinnen und Schülern (4,2 %).",
+   "folie": 33
+  },
+  {
+   "id": "sb1-v6-k16",
+   "vl": 6,
+   "vorne": "Inklusionsquote",
+   "hinten": "Anteil der Kinder mit Förderbedarf an allgemeinen Schulen gemessen an allen Schülerinnen und Schülern (3,4 %).",
+   "folie": 33
+  },
+  {
+   "id": "sb1-v6-k17",
+   "vl": 6,
+   "vorne": "Anteil inklusiv beschulter Kinder mit SPF",
+   "hinten": "44 % der Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf (KMK 2026).",
+   "folie": 33
+  },
+  {
+   "id": "sb1-v6-k18",
+   "vl": 6,
+   "vorne": "Leistungsvorsprung durch Inklusion bei SPF",
+   "hinten": "Kinder mit SPF an allgemeinen Schulen haben ca. 0,5 bis 1 Schuljahr Vorsprung gegenüber Förderschulen.",
+   "folie": 42
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb1-v6-f01",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welches Jahr markiert die Ratifizierung der UN-BRK (UN-Behindertenrechtskonvention) durch den Deutschen Bundestag?",
+   "antworten": [
+    "2009",
+    "1994",
+    "2006",
+    "2015",
+    "2026"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die UN-Behindertenrechtskonvention stammt aus dem Jahr 2006 und wurde 2009 vom Deutschen Bundestag ratifiziert (F13). 1994 erschien die Salamanca-Erklärung.",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v6-f02",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welches Merkmal kennzeichnet die didaktische Ebeene von Inklusion im Bildungssystem nach Häcker & Walm (2015)?",
+   "antworten": [
+    "Unterteilung in eine obligatorische Säule für Kerncurricula und eine fakultative Säule zur Interessensbildung.",
+    "Fokus auf die Zuweisung von Förderressourcen durch schuladministrative Diagnostik.",
+    "Ausschließliche Reduzierung von Benachteiligungen im Sinne der Bildungsökonomie.",
+    "Eingliederung einzelner Schülerinnen und Schüler nach der Zwei-Gruppen-Theorie.",
+    "Landesweite Verpflichtung zu zieldifferentem Lernen bis hin zur Sekundarstufe II."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Häcker & Walm (2015) gliedern die didaktische Ebene in eine obligatorische Säule (Kerncurricula adaptiv gestalten) und eine fakultative Säule (Interessensbildung durch didaktisch-diagnostische Lernangebote) (F26).",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v6-f03",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie unterscheidet A. Hinz (2002) das Konzept der Inklusion von der Integration?",
+   "antworten": [
+    "Inklusion nimmt eine systemorientierte Perspektive ein und geht von der Theorie einer heterogenen Gruppe aus.",
+    "Inklusion stützt sich auf eine Zwei-Gruppen-Theorie und stellt differenzierte Ressourcen für Kinder mit SPF bereit.",
+    "Integration strebt die Transformation der allgemeinen Schule für alle Lernenden ohne Kategorisierung an.",
+    "Inklusion fokussiert auf die Eingliederung einzelner Kinder durch spezielle Förderpläne.",
+    "Integration schließt kompensatorische Maßnahmen wie 'Deutsch als Zweitsprache' vollständig aus."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Hinz (2002) ist Inklusion systemorientiert (Theorie einer heterogenen Gruppe), während Integration individuumsorientiert eingliedert und auf einer Zwei-Gruppen-Theorie beruht (F25).",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v6-f04",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Lehrkraft Fabian plant eine Unterrichtseinheit zur Geometrie. Für Schülerinnen und Schüler mit geringen kognitiven Leistungsvoraussetzungen bereitet er klare Schritt-für-Schritt-Anleitungen vor, während fortgeschrittene Kinder selbstständig Figuren erforschen. Welches Konzept setzt Fabian hier um?",
+   "antworten": [
+    "Adaptivität auf Makroebene im Rahmen der Aptitude-Treatment-Interaction.",
+    "Kompensatorische Separation nach dem bio-psycho-sozialen Behinderungsmodell.",
+    "Spontanes Scaffolding auf Mikroebene nach dem Etikettierungs-Ressourcen-Dilemma.",
+    "Integration im Sinne einer reinen Zwei-Gruppen-Theorie nach Hinz.",
+    "Fakultatives Methodentraining zur Vermeidung des Ressourcenvorbehalts."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die vorgeplante Anpassung von Unterrichtsmethoden und Strukturierungsgraden an Lernvoraussetzungen entspricht der Adaptivität auf Makroebene (F4–F6).",
+   "folie": "4–6"
+  },
+  {
+   "id": "sb1-v6-f05",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "In einer Grundschulklasse reagiert die Lehrkraft während einer Arbeitsphase spontan auf Verständnisschwierigkeiten eines Schülers, indem sie ihm eine visuelle Gedächtnisstütze (Scaffolding) anbietet. Um welche Dimension des adaptiven Unterrichts handelt es sich?",
+   "antworten": [
+    "Mikroebene der Adaptivität.",
+    "Makroebene der Adaptivität.",
+    "Bildungsökonomische Zuweisung.",
+    "Systemorientierte Integration.",
+    "Organisationsvorbehalt der Grundschule."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die laufende Anpassung im Unterrichtsgeschehen durch Interaktion, Impulse oder Scaffolding gehört exakt zur Mikroebene der Adaptivität (F6).",
+   "folie": 6
+  },
+  {
+   "id": "sb1-v6-f06",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Eine Schule richtet eine Fördermaßnahme ein, die sich ausschließlich an Kinder mit Migrationshintergrund richtet, um deren Sprachdefizite gemäß dem allgemeinen Leistungsprinzip auszugleichen. Welchem Ansatz nach Heinzel (2008) entspricht dies?",
+   "antworten": [
+    "Kompensatorischer Ansatz.",
+    "Inklusiver Ansatz.",
+    "Integrativer Ansatz.",
+    "Adaptiver Ansatz.",
+    "Egalitärer Ansatz."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kompensatorische Ansätze heben Gleichheit hervor, orientieren sich am Leistungsprinzip und nutzen Angebote wie 'Deutsch als Zweitsprache', werden aber wegen Separation kritisiert (F22).",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v6-f07",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Ein Förderausschuss muss entscheiden, ob für die Schülerin Mia ein offizieller Sonderpädagogischer Förderbedarf (SPF) festgestellt wird, um der Schule zusätzliche Förderstunden zu sichern. Die Schulleitung sorgt sich jedoch vor Stigmatisierung. Welches Phänomen zeigt sich hier?",
+   "antworten": [
+    "Etikettierungs-Ressourcen-Dilemma.",
+    "Organisations- und Ressourcenvorbehalt.",
+    "Bio-psycho-sozialer Behinderungsbegriff der WHO.",
+    "Egalitäre Differenz nach Prengel.",
+    "Divergenzminderung auf der Mikroebene."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Etikettierungs-Ressourcen-Dilemma entsteht, weil administrative Ressourcen an eine offizielle Klassifikation (Etikettierung) gebunden sind (F20).",
+   "folie": 20
+  },
+  {
+   "id": "sb1-v6-f08",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was besagt der bio-psycho-soziale Behinderungsbegriff der WHO (2001)?",
+   "antworten": [
+    "Behinderung ist ein mehrdimensionales Phänomen aus der Interaktion zwischen Individuum und Umwelt.",
+    "Behinderung ist ausschließlich ein anatomischer Mangel (Impairment) des Körpers.",
+    "Behinderung definiert sich primär über die schuladministrative Zuweisung von Förderbedarf.",
+    "Inklusion setzt beim Impairment an, um körperliche Fehlfunktionen zu korrigieren.",
+    "Activity bezeichnet die soziale Diskriminierung einer Person in der Gesellschaft."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der bio-psycho-soziale Behinderungsbegriff der WHO beschreibt Behinderung als Resultat der Interaktion von Person (Impairment/Activity) und Umwelt/Gesellschaft (Participation) (F16).",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-f09",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Aussage trifft auf die Effekte inklusiven Unterrichts auf Schülerinnen und Schüler OHNE Förderbedarf zu (Szumski et al., 2017)?",
+   "antworten": [
+    "Die Anwesenheit von Kindern mit SPF hat keinen negativen, sondern einen schwach positiven Effekt.",
+    "Die schulischen Leistungen sinken signifikant aufgrund des langsameren Unterrichtstempos.",
+    "Es zeigt sich ein stark negativer Effekt auf das akademische Selbstkonzept der Regelschüler.",
+    "Inklusiver Unterricht zeigt keinerlei Messbarkeit hinsichtlich kognitiver Lernerfolge.",
+    "Nur Schülerinnen und Schüler mit Förderschwerpunkt Lernen profitieren davon."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Meta-Analyse von Szumski et al. (2017) zeigte keinen negativen, sondern einen schwach positiven Effekt auf Kinder ohne SPF (F43).",
+   "folie": 43
+  },
+  {
+   "id": "sb1-v6-f10",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welches Ergebnis erab die Befundlage zu Kindern mit SPF an allgemeinen Schulen im Vergleich zu Förderschulen?",
+   "antworten": [
+    "Sie weisen einen Leistungsvorsprung von etwa 0,5 bis 1 Schuljahr auf.",
+    "Sie zeigen deutlich verschlechterte Werte im akademischen Selbstkonzept.",
+    "Sie erleiden Nachteile beim späteren Zugang zu Ausbildungsplätzen.",
+    "Ihre soziale Partizipation bricht im Vergleich zur Förderschule zusammen.",
+    "Sie profitieren nur dann, wenn zieldifferentes Lernen in der Sekundarstufe II erfolgt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Studien (z. B. Kocaj et al., 2014) belegen bei Kindern mit SPF an allgemeinen Schulen einen Leistungsvorsprung von etwa 0,5 bis 1 Schuljahr sowie einen besseren Zugang zu Ausbildungsplätzen (F42).",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v6-f11",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welches Konzept beschreibt nach Prengel (2019) das Verhältnis von Gleichheit und Differenz im Rahmen der inklusiven Pädagogik?",
+   "antworten": [
+    "Egalitäre Differenz.",
+    "Bio-psycho-soziale Interaktion.",
+    "Integrative Kompensation.",
+    "Kompensatorische Equalität.",
+    "Aptitude-Treatment-Korrelation."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Prengel (2019) prägte das Konzept der 'egalitären Differenz', bei dem Gleichheit und Differenz sich wechselseitig bedingen (F14, F15).",
+   "folie": "14–15"
+  },
+  {
+   "id": "sb1-v6-f12",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Wie hoch ist der Anteil des Förderschwerpunkts 'Lernen' an allen Förderschwerpunkten in Deutschland etwa?",
+   "antworten": [
+    "Ca. 40 %.",
+    "Ca. 10 %.",
+    "Ca. 25 %.",
+    "Ca. 55 %.",
+    "Ca. 75 %."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Förderschwerpunkt Lernen stellt mit ca. 40 % den höchsten Anteil aller sonderpädagogischen Förderschwerpunkte dar (F18).",
+   "folie": 18
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v6-a01",
+   "vl": 6,
+   "text": "Die ATI-Forschung (Cronbach & Snow, 1977) fordert, dass offener Unterricht für alle Lernenden gleichermaßen angewendet wird.",
+   "wahr": false,
+   "erklaerung": "Die ATI-Forschung zeigt, dass Unterricht je nach individuellen Voraussetzungen (Aptitudes) unterschiedlich wirkt; lernschwächere Schüler profitieren z. B. von mehr Strukturierung (F4).",
+   "folie": 4
+  },
+  {
+   "id": "sb1-v6-a02",
+   "vl": 6,
+   "text": "Unterricht auf der Makroebene der Adaptivität umfasst spontane Impulse und Korrekturen im laufenden Unterrichtsgespräch.",
+   "wahr": false,
+   "erklaerung": "Spontane Impulse und laufende Anpassungen gehören zur Mikroebene. Die Makroebene betrifft die vorausgehende Planung, Gruppierung und Methodenwahl auf Klassenebene (F6).",
+   "folie": 6
+  },
+  {
+   "id": "sb1-v6-a03",
+   "vl": 6,
+   "text": "Das Konzept der inklusiven Pädagogik beruht im Wesentlichen auf der Wertschätzung von Vielfalt.",
+   "wahr": true,
+   "erklaerung": "Inklusive Pädagogik versteht Vielfalt als Wert und Wertschätzungsgrundlage (F10).",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v6-a04",
+   "vl": 6,
+   "text": "Die Salamanca-Erklärung stammt aus dem Jahr 1994.",
+   "wahr": true,
+   "erklaerung": "Die Salamanca-Erklärung wurde 1994 verabschiedet (F13).",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v6-a05",
+   "vl": 6,
+   "text": "Gleichheit ohne Differenz führt nach Prengel (2019) zu einer undemokratischen Hierarchie.",
+   "wahr": false,
+   "erklaerung": "Gleichheit ohne Differenz führt zu undemokratischer Gleichschaltung; Differenz ohne Gleichheit führt zu undemokratischer Hierarchie (F15).",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v6-a06",
+   "vl": 6,
+   "text": "Inklusion setzt nach dem bio-psycho-sozialen Modell der WHO beim Impairment an, um anatomische Abnormitäten zu beheben.",
+   "wahr": false,
+   "erklaerung": "Inklusion setzt beim sozialen Aspekt (Participation) an und zielt auf die Minimierung sozialer Barrieren und Diskriminierung (F16).",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-a07",
+   "vl": 6,
+   "text": "Der Förderschwerpunkt Lernen weist einen statistischen Zusammenhang mit dem sozioökonomischen Status auf.",
+   "wahr": true,
+   "erklaerung": "Sturm (2016) belegt den Zusammenhang zwischen sozioökonomischem Status und der Attestierung einer Behinderung, besonders beim Schwerpunkt Lernen (F18).",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v6-a08",
+   "vl": 6,
+   "text": "Integrative Ansätze nach Heinzel (2008) beziehen sich stets auf mehrere Heterogenitätsdimensionen gleichzeitig.",
+   "wahr": false,
+   "erklaerung": "Integrative Ansätze beziehen sich auf einzelne Heterogenitätsdimensionen (z. B. Interkulturelle Pädagogik). Erst inklusive Ansätze beziehen sich auf mehrere Dimensionen (F23, F24).",
+   "folie": "23–24"
+  },
+  {
+   "id": "sb1-v6-a09",
+   "vl": 6,
+   "text": "In Hessen ist zieldifferentes Lernen laut Kultusministerium in allen Schulstufen außer der Sekundarstufe II möglich.",
+   "wahr": true,
+   "erklaerung": "Laut Hessischem Kultusministerium ist zieldifferentes Lernen überall außer in der Sekundarstufe II möglich (F39).",
+   "folie": 39
+  },
+  {
+   "id": "sb1-v6-a10",
+   "vl": 6,
+   "text": "Kinder mit sonderpädagogischem Förderbedarf weisen in inklusiven Klassen ein signifikant geringeres soziales Selbstkonzept auf als an Förderschulen.",
+   "wahr": false,
+   "erklaerung": "Studien von Spörer (2015, 2017) zeigen, dass sich Kinder mit und ohne SPF bezüglich ihres sozialen und akademischen Selbstkonzepts an allgemeinen Schulen nicht unterscheiden (F42).",
+   "folie": 42
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb1-v6-r01",
+   "vl": 6,
+   "frage": "In welcher Reihenfolge laufen die Phasen des Planspiels Förderausschuss zur Reflexion inklusiver Beschulung ab (Meßner et al., 2021)?",
+   "schritte": [
+    "Briefing I (Methode vermitteln, Rollen zuteilen)",
+    "Vorbereitung (Erarbeitung der Rollen)",
+    "Briefing II (Spielregeln erläutern, Zeitplan vorstellen)",
+    "Spielphase (Statements, Diskussion, Abstimmung)",
+    "Debriefing (Reflexionsbögen, Plenum)"
+   ],
+   "erklaerung": "Das Ablaufmodell zeigt die korrekte Abfolge von Briefing I über Vorbereitung, Briefing II und Spielphase bis zum Debriefing (F44).",
+   "folie": 44
+  }
+ ]
+}

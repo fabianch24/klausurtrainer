@@ -1,0 +1,625 @@
+## F1
+Vorlesung „BW-A-Sb1: Einführung in Unterricht,
+ Diagnostik und Beratung“ (Sitzung 6)
+
+ Inklusion
+ Prof. Dr. Ilonca Hardy
+
+Ilonca Hardy | BW-A-Sb1
+
+## F2
+Übersicht heutige Sitzung
+
+ Wiederholung: Umgang mit Heterogenität in der
+ Klasse
+3. Inklusion
+3.1 Grundlagen
+3.2 Umsetzung
+3.3 Effekte
+
+Ilonca Hardy | BW-A-Sb1 2
+
+## F3
+Literatur zum Nachlesen und Vertiefen
+
+Kapitel 12.2 in:
+Gudjons, H. (2012). Pädagogisches Grundwissen. Klinkhardt UTB. (Link)
+
+Prengel, A. (2019) Pädagogik der Vielfalt. Verschiedenheit und Gleichberechtigung
+ in Feministischer, Interkultureller und Integrativer Pädagogik. Springer. (Link)
+
+Sturm, T. (2016). Lehrbuch Heterogenität in der Schule. Reinhardt UTB. (Link)
+
+Ilonca Hardy | BW-A-Sb1 3
+
+## F4
+Forschungsansatz Aptitude-Treatment-Interaction
+
+ • Aptitude-Treatment-Interaction (ATI) –Forschung (Cronbach & Snow, 1977):
+ Unterricht ist als komplexes Geschehen nicht gleichermaßen wirksam für alle
+ Lernenden. Die Wirkung hängt von den individuellen Voraussetzungen ab.
+ • Aptitudes: individuelle Voraussetzungen wie kognitive Grundfähigkeit,
+ Ängstlichkeit, Motivation, Vorwissen
+ • Treatments: Lernumgebungen mit unterschiedlichen Ausprägungen, z.B.
+ offen/strukturiert, mit/ohne Rückmeldung, hohe/niedrige Schwierigkeit
+ • Ergebnisse: Schüler:innen mit geringeren kognitiven Voraussetzungen
+ profitieren von höherem Grad an Strukturierung (Tetzlaff et al., 2025)
+ • Kritik: fehlende ökologische Validität, Konzentration auf Gruppenmerkmale
+
+ Ilonca Hardy | BW-A-Sb1 4
+
+## F5
+Von der ATI-Forschung zur Adaptivität von Unterricht
+
+ • Aptitudes und Treatments als Kontinuum von niedriger bis hoher Ausprägung
+ • adaptives Lehrkräftehandeln findet in Abstimmung von individueller
+ Voraussetzung und Lernangebot statt und umfasst individuelle Entwicklung zur
+ Selbstregulation in offenen Lernumgebungen (Abb. nach Corno, 2008)
+ höhere Struktur LERNUMGEBUNG geringere Struktur
+
+ direkte Instruktion Entdeckendes Lernen
+ Modellierung
+ Motivationale Orientierung und Offenes Lernangebot
+ Begleitung und Strukturierung
+ Belohnungspläne
+
+ Modellierung von kognitiven und
+ Kognitives Strategietraining Selbstregulative Fähigkeiten
+ volitionalen Strategien
+
+ geringere Ausprägung INDIVIDUELLE FÄHIGKEIT höhere Ausprägung
+
+ Ilonca Hardy | BW-A-Sb1 5
+
+## F6
+Adaptivität von Unterricht
+• Makroebene
+ − Maßnahmen auf Klassenebene, Gruppierungen nach Leistungsniveaus,
+ Anpassung des Curriculums, Sozialformen/Methoden, Planung des
+ Unterrichts hinsichlich methodischer Maßnahmen
+• Mikroebene
+ − Laufende Anpassung innerhalb des Unterrichts durch Steuerung der
+ Lehrkraft-Schüler:innen-Interaktionen, Scaffolding, Auswahl bestimmter
+ Aufgaben, zusätzliche Erklärungen und Impulse etc.
+• Zielsetzungen: Entwicklung selbstregulativer Fähigkeiten, Sicherung von
+ Basisniveaus und individueller Fähigkeitsentwicklung, Divergenzminderung,
+ Chancengerechtigkeit
+ (Corno, 2008; Hardy, Decristan & Klieme, 2019; Lemmrich et al., 2024)
+ Ilonca Hardy | BW-A-Sb1 6
+
+## F7
+Adaptivität als Lehrkräftekompetenz
+• Adaptiver Unterricht erfordert den flexiblen Umgang mit Schüler:innenbedarfen und die
+ Reflexion von Unterricht (Parson et al., 2018)
+• Entsprechende Lehrkräftekompetenz umfasst die Aspekte der Planung, Diagnostik,
+ didaktischen Gestaltung, das Fachwissen sowie Einstellungen und Selbstwirksamkeit
+ zum Umgang mit Diversität im Unterricht (Brühwiler & Vogt, 2020; Meschede & Hardy,
+ 2020)
+• Lehrkräfte mit hoher adaptiver Lehrkompetenz bewirken einen höheren Lernerfolg bei
+ ihren Schüler:innen. Dieser Zusammenhang wird erklärt über eine hohe
+ Unterrichtsqualität (Brühwiler & Vogt, 2020)
+
+ Ilonca Hardy | BW-A-Sb1 7
+
+## F8
+3.1 Grundlagen
+
+Ilonca Hardy | BW-A-Sb1
+
+## F9
+Ilonca Hardy | BW-A-Sb1 9
+
+## F10
+Definition Inklusion
+
+• Inklusion
+ (lat. inclusio = Einschließung und Einbeziehung)
+• Als soziologischer Begriff beschreibt das Konzept der
+ Inklusion eine Gesellschaft, in der jeder Mensch akzeptiert
+ wird und gleichberechtigt und selbstbestimmt an dieser
+ teilhaben kann – unabhängig von Geschlecht, Alter oder
+ Herkunft, von Religionszugehörigkeit oder Bildung, von
+ eventuellen Behinderungen oder sonstigen individuellen Merkmalen.
+• Die inklusive Pädagogik beschreibt einen Ansatz, der im Wesentlichen auf der
+ Wertschätzung der Vielfalt beruht.
+
+Ilonca Hardy | BW-A-Sb1 10
+
+## F11
+Lehrkräftebildung für eine Schule der Vielfalt
+
+„Die Entwicklung eines inklusiven Bildungsangebotes in der allgemeinen Schule
+verfolgt die Ziele, den bestmöglichen Bildungserfolg für alle Schülerinnen und
+Schüler zu ermöglichen, die soziale Zugehörigkeit und Teilhabe zu fördern und
+jedwede Diskriminierung zu vermeiden.
+Diversität in einem umfassenden Sinne ist Realität und Aufgabe jeder Schule. Dabei
+gilt es, die verschiedenen Dimensionen von Diversität zu berücksichtigen.
+Das schließt sowohl Behinderungen im Sinne der Behindertenrechtskonvention ein,
+als auch besondere Ausgangsbedingungen z. B. Sprache, soziale
+Lebensbedingungen, kulturelle und religiöse Orientierungen, Geschlecht sowie
+besondere Begabungen und Talente.“ (KMK, 18.3.2015)
+
+Ilonca Hardy | BW-A-Sb1 11
+
+## F12
+Was ist Inklusion?
+
+Video der Aktion Mensch
+
+https://www.aktion-mensch.de/ueber-uns/das-treibt-uns-an/was-ist-inklusion
+
+Ilonca Hardy | BW-A-Sb1 12
+
+## F13
+UN-Behindertenrechtskonvention als Auslöser
+
+• Salamanca-Erklärung aus dem Jahr 1994
+• UN-Behindertenrechtskonvention (2006)
+• Ratifizierung durch Deutschen Bundestag (2009)
+• Recht auf soziale Teilhabe und Inklusion aller Menschen;
+• Recht von Kindern mit Behinderungen auf inklusive Bildung
+• Folgen:
+ − Zunehmender politischer Handlungswille: Aktionspläne und Maßnahmenpakete
+ − Änderungen von Schulgesetzen (Recht auf inklusive Beschulung)
+ − Organisations- und Ressourcenvorbehalt von Schulen: personelle, räumliche und
+ sächliche Möglichkeiten der Schule werden berücksichtigt
+
+Ilonca Hardy | BW-A-Sb1 13
+
+## F14
+Argumentationslinien
+
+• Menschenrechtsorientiert • Pädagogisch-psychologisch
+ − Benachteiligung reduzieren − Unterschiedlichkeit aller
+ Schülerinnen und Schüler
+• Demokratieorientiert
+ wertschätzen und
+ − Chancengleichheit berücksichtigen
+ − Egalitäre Differenz (Prengel, 2019)
+• Bildungsökonomisch
+ − Kosten für Sonderschulen höher
+ − effizientere Nutzung der
+ Ressourcen im Bildungssystem
+ durch höheren Bildungserfolg
+
+Ilonca Hardy | BW-A-Sb1 14
+
+## F15
+Egalitäre Differenz
+
+• Egalität und Differenz werden nicht als gegensätzlich, sondern als einander
+ wechselseitig bedingend verstanden.
+• Gleichheit ohne Differenz würde undemokratische Gleichschaltung, und
+ Differenz ohne Gleichheit undemokratische Hierarchie hervorbringen.
+• Egalitäre Differenz kann zu einem grundlegenden Erkenntnis- und
+ Handlungsmotiv in schulischer und außerschulischer Bildungsforschung, -
+ politik und -praxis werden.
+ (Prengel, 2019)
+
+Ilonca Hardy | BW-A-Sb1 15
+
+## F16
+Der Behinderungsbegriff
+Drei Grundbegriffe nach WHO (Weltgesundheitsorganisation):
+ 1. Impairment (Schädigung) = Mängel oder Abnormitäten der anatomischen,
+ psychischen oder physiologischen Funktionen und Strukturen des Körpers
+ 2. Activity (Aufgabenbewältigung bzw. deren Einschränkung)
+ 3. Participation (Teilhabe am gesellschaftlichen Leben bzw. soziale Nachteile einer
+ Person durch Barrieren in der Gesellschaft)
+bio-psycho-sozialer Behinderungsbegriff: mehrdimensionales Phänomen, das aus der
+Interaktion zwischen Menschen und Umwelt resultiert (WHO, 2001)
+Unterscheidung zwischen individuellen und sozialen Beeinträchtigungen
+Inklusion setzt bei dem sozialen Aspekt an und zielt auf Minimierung sozialer
+Diskriminierung und Maximierung von gesellschaftlicher Teilhabe
+Ilonca Hardy | BW-A-Sb1 16
+
+## F17
+Definition
+
+Sonderpädagogischer Förderbedarf:
+„Sonderpädagogischer Förderbedarf ist bei Kindern und Jugendlichen
+anzunehmen, die in ihren Bildungs-, Entwicklungs- und Lernmöglichkeiten so
+beeinträchtigt sind, daß sie im Unterricht der allgemeinen Schule ohne
+sonderpädagogische Unterstützung nicht hinreichend gefördert werden können.“
+(KMK 1994, S. 5)
+
+Ilonca Hardy | BW-A-Sb1 17
+
+## F18
+Sonderpädagogischer Förderbedarf
+
+ • Zentrale Förderschwerpunkte: Lernen, Sehen, Hören, körperlich-motorische
+ Entwicklung, geistige Entwicklung, Sprache und Kommunikation, emotionale
+ und soziale Entwicklung
+ • Häufigkeit der Förderschwerpunkte in Deutschland regional unterschiedlich,
+ abhängig von Definitionen, Kriterien und Feststellungsverfahren
+ • Höchster Anteil liegt beim Förderschwerpunkt Lernen (ca. 40 %)
+ • Zusammenhang zwischen sozioökonomischem Status und Attestierung einer
+ Behinderung, insbesondere beim Förderbedarf Lernen (Sturm, 2016)
+
+IloncaIlonca
+ Hardy | /BW-A-Sb1
+ Hardy BW-A (Sb1) 18
+
+## F19
+Sonderpädagogischer Förderbedarf im Zeitverlauf
+
+ (Autor:innengruppe Bildungsberichterstattung, 2026)
+ Ilonca Hardy | BW-A-Sb1
+
+## F20
+Etikettierungs-Ressourcen Dilemma
+
+• Sonderpädagogischer Förderbedarf als schuladministrative Kategorie
+• Zuweisung von Ressourcen aufgrund von Klassifikation
+• Dilemma: kann Druck auf Schulen erhöhen, entsprechende Klassifikationen
+ vorzunehmen, entspricht nicht dem Konzept der egalitären Differenz
+ (Etikettierung)
+• Feststellung von sonderpädagogischem Förderbedarf beinhaltet keine
+ pädagogisch-inhaltliche Klärung der Schulzuweisung oder
+ Unterrichtsgestaltung (vgl. Sturm, 2016)
+
+Ilonca Hardy | BW-A-Sb1 20
+
+## F21
+Pädagogische Ansätze zum Umgang mit
+ Heterogenität und Behinderung
+ Heinzel (2008) unterscheidet:
+ 1) Kompensatorische Ansätze
+ 2) Integrative Ansätze
+ 3) Inklusive Ansätze
+
+IloncaIlonca
+ Hardy | /BW-A-Sb1
+ Hardy BW-A (Sb1) 21
+
+## F22
+1) Kompensatorische Ansätze
+
+• Gleichheit wird betont
+• Am gesellschaftlichen Leistungsprinzip
+ orientiert
+• Ziel: Chancengleichheit
+• Beispiel: Bildungsangebot „Deutsch als
+ Zweitsprache“
+• Kritik: Diskriminierung durch Separation,
+ mangelnde Anerkennung von Heterogenität
+
+Ilonca Hardy | BW-A-Sb1 22
+
+## F23
+2) Integrative Ansätze
+
+• Beziehen sich auf einzelne
+ Heterogenitätsdimensionen
+• Ziel: Abwenden von Defizitsichtweise,
+ Potentiale benachteiligter Kinder erkennen
+• Beispiele: Integrationspädagogik,
+ Interkulturelle Pädagogik,
+ Feministische Pädagogik
+
+Ilonca Hardy | BW-A-Sb1 23
+
+## F24
+3) Inklusive Ansätze
+
+• Beziehen sich auf mehrere
+ Heterogenitätsdimensionen
+• Heterogenität als Ausgangspunkt des Lernens über
+ und durch Unterschiede
+• Ziel: Flexibilisierung von Kategoriendenken,
+ individuelle Förderung
+• Beispiele: Pädagogik der Vielfalt (Prengel, 2019), Adaptiver Unterricht
+
+Ilonca Hardy | BW-A-Sb1 24
+
+## F25
+Unterscheidung Integration / Inklusion nach Hinz (2002)
+
+Integration Inklusion
+• Individuumsorientierte Perspektive: • Systemorientierte Perspektive:
+ Eingliederung einzelner Kinder in die Leben und Lernen aller Kinder in der
+ allgemeine Schule allgemeinen Schule
+• Zwei-Gruppen Theorie: • Theorie einer heterogenen Gruppe:
+ − differenzierte Ressourcen für Kinder − umfassende Ressourcen für alle / Schulen
+ mit SFB − Sonderpädagogen als Unterstützung für
+ − spezielle Förderung und Förderpläne Klassenlehrkräfte
+ für einzelne Kinder − Individualisierung von Unterricht und
+ − sonderpädagogische Unterstützung gemeinsames Lernen für alle Schülerinnen
+ für einzelne Kinder und Schüler
+
+Ilonca Hardy | BW-A-Sb1 25
+
+## F26
+Inklusion im Bildungssystem
+• institutionelle Ebene: Einrichtungsstrukturen und Relationen
+• professionelle Ebene: Kooperation in multiprofessionellen Teams
+• relationale Ebene: anerkennende Lehrer*innen-Schüler*innen-Beziehungen
+• didaktische Ebene:
+ obligatorische Säule: Kerncurricula individualisierungsfähig und
+ adaptiv gestalten
+ fakultative Säule: Interessensbildung durch didaktisch-diagnostisch
+ begründete Lernangebote
+• bildungspolitische Ebene: Ressourcen, Aus- und Fortbildung beteiligter
+ Professionen
+ Häcker & Walm (2015)
+
+Ilonca Hardy | BW-A-Sb1 26
+
+## F27
+Lehrkräftekooperation an inklusiven Schulen
+
+ Richter & Pant (2016)
+Ilonca Hardy | BW-A-Sb1
+
+## F28
+3.2 Umsetzung
+
+Ilonca Hardy | BW-A-Sb1
+
+## F29
+Beispiel Umsetzung Inklusiver Unterricht
+
+Ilonca Hardy | BW-A-Sb1 https://www.youtube.com/watch?v=xb1jr-wkbmA 29
+
+## F30
+Schulen auf dem Weg zur Inklusion: Die Haltung der
+Lehrkräfte zum Umgang mit Heterogenität im Unterricht
+
+Preisträgerschulen Jakob Muth
+https://www.youtube.com/watch?v=8AqV91j0Ok0
+
+Sammeln Sie Begriffe der Unterrichtsgestaltung, die im Video genannt werden und
+die Ihnen aus den bisherigen Vorlesungen bereits vertraut sind. Welche Haltung zu
+individuellen Voraussetzungen der Schüler:innen stellen Sie fest?
+
+Ilonca Hardy | BW-A-Sb1 30
+
+## F31
+Preisträgerschulen Jakob Muth: Prinzipien
+
+• Die Schüler*innen mit ihren individuellen Lernvoraussetzungen, Bildungswegen und
+ Bildungserfolg stehen im Mittelpunkt
+• Inklusiver Unterricht fokussiert auf individuelles und kooperatives / gemeinschaftliches
+ Lernen
+• Verbindliche Absprachen schaffen verlässliche Strukturen
+• Lehrkräfte, pädagogische Fachkräfte und Schulleitung arbeiten eng zusammen
+• Die Schule arbeitet mit externen Partner*innen und Eltern eng zusammen
+• Die inklusive Schulpraxis steht immer wieder auf dem Prüfstand
+• Haltung, Kompetenz und geeignete Rahmenbedingungen bilden das Fundament
+
+Ilonca Hardy | BW-A-Sb1
+
+## F32
+Prinzipien im inklusiven Unterricht
+
+• Makro- und Mikroadaptivität; Tiefenstrukturen des Regelunterrichts gelten
+ auch für den inklusiven Unterricht
+• „Methodenvielfalt“: Wechsel von direkter Instruktion, kooperativem Lernen,
+ Individualisierung und Öffnung von Unterricht, handlungsorientierter
+ Ausrichtung
+• Studien zeigen, dass die Einstellung der Lehrenden zu Heterogenität und
+ ihre wahrgenommene Selbstwirksamkeit im Hinblick auf die
+ Unterrichtsgestaltung bedeutsam sind
+
+Ilonca Hardy | BW-A-Sb1 32
+
+## F33
+Umsetzung inklusiver Bildung in Deutschland
+• Förderquote: 7,6 % der SuS mit festgestelltem sonderpädagogischen Förderbedarf
+• Exklusionsquote (Anteil der Kinder mit Förderbedarfen an Förderschulen an allen Schüler*innen
+ der Primar- und Sekundarstufe I): 4,2% (2008/9 bei 4,8%, sehr langsame Veränderung)
+• Inklusionsquote (Anteil der Kinder mit Förderbedarfen an allgemeinen Schulen an allen
+ Schüler*innen der Primar- und Sekundarstufe I): 3,4 %
+• 44 % der SuS mit sonderpädagogischem Förderbedarf in inklusiver Beschulung (KMK, 2026)
+• Zunahme der Anzahl an Kinder mit Sonderpädagogischem Förderbedarf Lernen und sozial-emotionale
+ Entwicklung → Erklärung kann in diagnostischen Instrumenten, Selbsterhalt von Förderschulen oder
+ Etikettierungs-Ressourcen Dilemma liegen
+• Inklusion bislang vorzugsweise an Grundschulen
+• weiterhin große Anzahl an Förderschulen (ca. 20% alle Schulen)
+• deutliche Unterschiede zwischen den Bundesländern
+ (Autor:innengruppe Bildungsberichterstattung, 2026; Klemm, 2015)
+ Ilonca Hardy | BW-A-Sb1 33
+
+## F34
+Ilonca Hardy | BW-A-Sb1 34
+
+## F35
+Ilonca Hardy | BW-A-Sb1
+
+## F36
+Bundesweite Befragung - Ergebnisse
+
+ Schabram & Kroworsch (2026)
+
+ Ilonca Hardy | BW-A-Sb1
+
+## F37
+Umsetzung inklusiver Bildung an Schulen
+
+• Konzepte der Realisierung inklusiver Bildung unterscheiden sich zwischen den
+ Schulen z. B.:
+ − Separate Lerngruppen und Förderstunden für die Kinder mit SPF durch eine
+ Förderschullehrkraft in der allgemeinen Schule
+ − Förderung einzelner Kinder in bestimmten Stunden im Klassenverband
+ − Gemeinsames Unterrichten von Allgemein- und Förderschullehrkräften als
+ Lehrkraftteam einer Klasse, z. B. in Pilotschulen mit
+ jahrgangsübergreifenden Klassen
+ (Autorengruppe Bildungsberichtserstattung, 2014)
+
+Ilonca Hardy | BW-A-Sb1 37
+
+## F38
+Wie wird Inklusion aktuell an hessischen
+Schulen umgesetzt?
+• Kein einheitliches Gesamtkonzept
+• Fokus auf ausgewiesenem sonderpädagogischem Förderbedarf
+• eher Aufbau von Schwerpunktschulen als flächendeckende Umsetzung inklusiver
+ Bildung
+
+Ilonca Hardy | BW-A-Sb1 38
+
+## F39
+Wie wird Inklusion aktuell an hessischen
+Schulen umgesetzt? (Forts.)
+• Ressourcenvorbehalt im Gesetz verankert
+• weniger als ein Viertel der SuS des Förderschwerpunkts Lernen werden
+ inklusiv unterrichtet, während andere Bundesländer (z. B. Niedersachsen)
+ diesen Förderschwerpunkt komplett abgeschafft haben
+• Förderausschüsse beraten über die Inklusion/Exklusion von Kindern mit
+ sonderpädagogischen Förderbedarfen
+• laut Hessischem Kultusministerium ist zieldifferentes Lernen überall außer in
+ der Sekundarstufe II möglich
+• keine landesweite Initiative für die Etablierung inklusiver Strukturen in der
+ beruflichen Bildung
+Ilonca Hardy | BW-A-Sb1 39
+
+## F40
+Schulen auf dem Weg zur Inklusion
+
+Ilonca Hardy | BW-A-Sb1
+
+## F41
+3.3 Effekte
+
+Ilonca Hardy | BW-A-Sb1
+
+## F42
+Profitieren Kinder mit sonderpädagogischem Förderbedarf
+(SPF) vom Unterricht an allgemeinen Schulen?
+
+ − Kinder mit SPF, die an allgemeinen Schulen unterrichtet wurden, wiesen höhere
+ Leistungen in unterschiedlichen Domänen auf als vergleichbare Kinder an
+ Förderschulen (Kocaj et al., 2014; Wocken, 2000)
+ − Leistungsvorsprung der Kinder mit SPF an allgemeinen Schulen: etwa 0,5 bis 1
+ Schuljahr, je nach Kompetenzbereich
+ − Kinder mit und ohne SPF unterscheiden sich nicht in Bezug auf soziales und
+ akademisches Selbstkonzept, kein Zusammenhang zwischen Status und sozialer
+ Partizipation und Freundschaften (Spörer, 2015; 2017)
+ − besserer Zugang zu Ausbildungsplätzen (Eckhart el al., 2007)
+ → Insgesamt sprechen Befunde für eine positive Wirkung inklusiver Beschulung
+
+Ilonca Hardy | BW-A-Sb1 42
+
+## F43
+Wirkt sich inklusiver Unterricht negativ auf die Leistung
+von Kindern ohne Förderbedarf aus?
+
+• Meta-Analyse zum Einfluss der Anwesenheit von Kindern mit SPF auf akademische
+ Leistung von Kindern ohne SPF (Szumski, Smogorzewska & Karwowski, 2017)
+• 47 Studien
+ − 1987-2012
+ − englisch- und deutschsprachig (USA, Kanada, Westeuropa)
+ − N = 4.733.985
+• Kein negativer Einfluss inklusiven Unterrichts auf die Leistung von Schüler*innen
+ ohne SPF
+• Im Gegenteil: schwach positiver Effekt gefunden
+→ Inklusiver Unterricht als Reform des Bildungssystems, von der alle profitieren
+
+Ilonca Hardy | BW-A-Sb1 43
+
+## F44
+Umgang mit Dilemmata in der Lehrkräftebildung
+– Planspiel Förderausschuss
+
+ Meßner et al. (2021)
+ Ilonca Hardy | BW-A-Sb1 44
+
+## F45
+Planspiel mit 6 Rollen und unterschiedlichen Blickwinkeln auf die
+Inklusion/Exklusion eines Schülers → hochschuldidaktisches Konzept zur
+Reflexion von inklusiver Beschulung
+
+ Ilonca Hardy | BW-A-Sb1 45
+
+## F46
+Literatur
+Autorengruppe Bildungsberichterstattung. (2014). Bildung in Deutschland 2014: Ein
+ indikatorengestützter Bericht mit einer Analyse zur Bildung von Menschen mit Behinderungen.
+ https://www.bildungsbericht.de/de/bildungsberichte-seit-2006/bildungsbericht-2014/pdf-
+ bildungsbericht-2014/bb-2014.pdf
+Autorengruppe Bildungsberichterstattung. (2018). Bildung in Deutschland 2018: Ein
+ indikatorengestützter Bericht mit einer Analyse zu Wirkungen und Erträgen von Bildung.
+ https://www.bildungsbericht.de/de/bildungsberichte-seit-2006/bildungsbericht-2018/pdf-
+ bildungsbericht-2018/bildungsbericht-2018.pdf
+Autor:innengruppe Bildungsberichterstattung (2026). Bildung in Deutschland 2026. Ein
+ indikatorengestützter Bericht mit einer Analyse zu Bildungsungleichheiten nach sozialer Herkunft.
+ wbv Publikation. https://www.bildungsbericht.de/de/bildungsberichte-seit-2006/bildungsbericht-2026
+Booth, T., Ainscow, M., Boban, I., & Hinz, A. (2003). Index für Inklusion: Lernen und Teilhabe in der
+ Schule der Vielfalt entwickeln. Halle: Martin-Luther-Universität Halle-Wittenberg.
+
+ Ilonca Hardy | BW-A-Sb1 46
+
+## F47
+Literatur (Forts.)
+Deutsches Institut für Menschenrechte. Factsheet Inklusive Schulbildung in Deutschland.
+ https://www.institut-fuer-menschenrechte.de/publikationen/detail/inklusive-schulbildung-aktueller-
+ umsetzungsstand [Abruf am 18.11.2026]
+Eckhart, M., Haeberlin, U., Sahli Lozano, C. & Blanc, P. (2011). Langzeitwirkungen der schulischen
+ Integration: Eine empirische Studie zur Bedeutung von Integrationserfahrungen in der Schulzeit für
+ die soziale und berufliche Situation im jungen Erwachsenenalter (1. Aufl.). Beiträge zur Heil- und
+ Sonderpädagogik. Haupt. http://www.socialnet.de/rezensionen/isbn.php?isbn=978-3-258-07704-8
+Häcker, T., & Walm, M. (2015). Inklusion als Entwicklung. Konsequenzen für Schule und Lehrerbildung.
+ Bad Heilbrunn: Klinkhardt.
+Heinzel, F. (2008). Umgang mit Heterogenität in der Grundschule. In J. Ramseger & M. Wagener
+ (Hrsg.), Chancenungleichheit in der Grundschule: Ursachen und Wege aus der Krise (S. 133–138).
+ VS Verlag für Sozialwissenschaften. https://doi.org/10.1007/978-3-531-91108-3_20
+
+ Ilonca Hardy | BW-A-Sb1 47
+
+## F48
+Literatur (Forts.)
+Henke, T., Bosse, S., Lambrecht, J., Jäntsch, C., Jaeuthe, J. & Spörer, N. (2017). Mittendrin oder nur
+ dabei? Zum Zusammenhang zwischen sonderpädagogischem Förderbedarf und sozialer
+ Partizipation von Grundschülerinnen und Grundschülern. Zeitschrift für Pädagogische Psychologie,
+ 31(2), 111–123. https://doi.org/10.1024/1010-0652/a000196
+Hinz, A. (2002). Von der Integration zur Inklusion - terminologisches Spiel oder konzeptionelle
+ Weiterentwicklung?. Zeitschrift für Heilpädagogik, 53, 354-361
+Klemm, K. (2015). Inklusion in Deutschland: Daten und Fakten. Bertelsmann Stiftung.
+ https://www.bertelsmann-
+ stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/Studie_IB_Klemm-
+ Studie_Inklusion_2015.pdf
+Kocaj, A., Kuhl, P., Kroth, A., Pant, H., & Stanat, P. (2014). Wo lernen Kinder mit sonderpädagogischem
+ Förderbedarf besser? Ein Vergleich schulischer Kompetenzen zwischen Regel- und Förderschulen
+ in der Primarstufe. KZfSS Kölner Zeitschrift für Soziologie und Sozialpsychologie, 66, 165–191.
+ https://doi.org/10.1007/s11577-014-0253-x
+
+ Ilonca Hardy | BW-A-Sb1 48
+
+## F49
+Literatur (Forts.)
+Kultusministerkonferenz (KMK). (1994). Empfehlung zur sonderpädagogischen Förderung in den
+ Schulen in der Bundesrepublik Deutschland.
+ https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/1994/1994_05_06-
+ Empfehl-Sonderpaedagogische-Foerderung.pdf
+Kultusministerkonferenz (KMK). (2026). Sonderpädagogische Förderung in Förderschulen.
+ https://www.kmk.org/fileadmin/Dateien/pdf/Statistik/Dokumentationen/Aus_Sopae_2024.pdf
+Kultusministerkonferenz (KMK). (2015). Lehrerbildung für eine Schule der Vielfalt: Gemeinsame
+ Empfehlung von Hochschulrektorenkonferenz und Kultusministerkonferenz.
+ https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2015/2015_03_12-
+ Schule-der-Vielfalt.pdf
+Meßner, M. T., Adl-Amini, K., Hardy, I., & Engartner, T. (2021). Planspiel Förderausschuss: Konzeption
+ und Material zur analogen wie digitalen Umsetzung in der inklusionsorientierten
+ Lehrkräftebildung. Herausforderung Lehrer* innenbildung-Zeitschrift zur Konzeption,
+ Gestaltung und Diskussion (HLZ), 4(1). https://www.herausforderung-
+ lehrerinnenbildung.de/index.php/hlz/article/view/4281
+ Ilonca Hardy | BW-A-Sb1 49
+
+## F50
+Literatur (Forts.)
+Schabram, G., & Kroworsch, S. (2026). Inklusive Bildung zwischen Wunsch und Wirklichkeit: Ergebnisse
+ einer bundesweiten Befragung von Eltern von Kindern mit Behinderungen. (Analyse / Deutsches
+ Institut für Menschenrechte). Berlin: Deutsches Institut für Menschenrechte, Monitoring-Stelle UN-
+ Behindertenrechtskonvention.https://nbn-resolving.org/urn:nbn:de:0168-ssoar-111023-4
+Prengel, A. (2019). Pädagogische Beziehungen zwischen Anerkennung, Verletzung und Ambivalenz.
+ Verlag Barbara Budrich.
+Richter, D., & Pant, H. A. (2016). Lehrerkooperation in Deutschland. Eine Studie zu kooperativen
+ Arbeitsbeziehungen bei Lehrkräften der Sekundarstufe I, 2018-04.
+Schorch, G. (2007). Studienbuch Grundschulpädagogik (3. Aufl.). Klinkhardt UTB.
+
+ Ilonca Hardy | BW-A-Sb1 50
+
+## F51
+Vielen Dank für Ihre Aufmerksamkeit!
+
+Ilonca Hardy | BW-A-Sb1 51

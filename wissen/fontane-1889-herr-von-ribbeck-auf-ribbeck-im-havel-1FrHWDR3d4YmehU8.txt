@@ -1,5 +1,5 @@
-# Ribbeck.pdf
-Pfad: Eingang/FD1 Literaturdidaktik
+# Fontane (1889) – Herr von Ribbeck auf Ribbeck im Havelland.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
 Id: 1FrHWDR3d4YmehU8m30Edq2d7bSTLKJ-U
 ## S1
 Theodor Fontane – Herr von Ribbeck auf Ribbeck im Havelland (1889)
