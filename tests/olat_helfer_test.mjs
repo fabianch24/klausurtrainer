@@ -2,10 +2,12 @@
 import { readFileSync } from "node:fs";
 let fehler = 0, n = 0;
 const ok = (b, t) => { n++; if (!b) { fehler++; console.log("FEHLER " + t); } };
+// Datumsangaben relativ zu heute, damit der Test nicht mit der Zeit veraltet (ab 5.25)
+const tt = (n) => { const d = new Date(Date.now() - n * 864e5); return String(d.getDate()).padStart(2, "0") + "." + String(d.getMonth() + 1).padStart(2, "0") + "." + d.getFullYear(); };
 const SEITEN = {
   "/olat/home": '<a href="/olat/logout">Abmelden</a> <a href="https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/28928081926">Kurs</a>',
   "/olat/auth/RepositoryEntry/28928081926": String.raw`var t=[{"id":"id1","text":"<span class=\"jstree-title\">Einf&uuml;hrung Sprachwissenschaft<\/span>","parent":"#","icon":"x","li_attr":{"class":"node-st"},"a_attr":{"href":"y"}},{"id":"id555","text":"<span class=\"jstree-title\">Sitzung 5: Graphematik<\/span>","parent":"id1","icon":"fonticon icon-bc","li_attr":{"class":"node-bc"},"a_attr":{"href":"y","class":"node-bc"}},{"id":"id777","text":"<span class=\"jstree-title\">Forum<\/span>","parent":"id1","icon":"fonticon icon-fo","li_attr":{"class":"node-fo"},"a_attr":{"href":"y"}}]`,
-  "/olat/auth/RepositoryEntry/28928081926/CourseNode/555": '<table><tr><th>Name</th></tr><tr><td>PDF-Dokument</td><td><a href="/olat/auth/RepositoryEntry/28928081926/CourseNode/555/EV5_graphematik.pdf">EV5_graphematik.pdf</a></td><td>am 09.11.2026 um 09:26 Uhr</td></tr><tr><td>PDF</td><td><a href="/olat/auth/RepositoryEntry/28928081926/CourseNode/555/4.+Tut_Graphematik.pdf">x</a></td><td>am 01.10.2026 um 10:00 Uhr</td></tr></table>',
+  "/olat/auth/RepositoryEntry/28928081926/CourseNode/555": '<table><tr><th>Name</th></tr><tr><td>PDF-Dokument</td><td><a href="/olat/auth/RepositoryEntry/28928081926/CourseNode/555/EV5_graphematik.pdf">EV5_graphematik.pdf</a></td><td>am ' + tt(1) + ' um 09:26 Uhr</td></tr><tr><td>PDF</td><td><a href="/olat/auth/RepositoryEntry/28928081926/CourseNode/555/4.+Tut_Graphematik.pdf">x</a></td><td>am ' + tt(40) + ' um 10:00 Uhr</td></tr></table>',
 };
 const aufrufe = [];
 globalThis.fetch = async (url, opt) => {
