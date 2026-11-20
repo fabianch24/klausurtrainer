@@ -505,7 +505,7 @@
   "184Gq-U7qwBrB71-iBcHHL2ZckbUVk1VD": {
    "name": "06_Inklusion_Frey_251121.pdf",
    "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "einheit",
+   "ergebnis": "schon-da",
    "nr": 6,
    "titel": "Inklusion",
    "neu": true,
@@ -513,20 +513,10 @@
     "src/inhalt/sb1/v06.json",
     "material/sb1-v06.k.txt"
    ],
-   "grund": "16 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "andere Fassung (Prof. Frey), Vorlesung 6 kommt aus der Fassung WiSe 2026/27 von Prof. Hardy",
    "stufe": 2,
    "versuche": 1,
    "zeit": "2026-11-19T06:47"
-  },
-  "1cluOVaR4mdEvT4yIPkXsiU243LUNUMwi": {
-   "name": "06 Inklusion WiSe 2026_27.pdf",
-   "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "schon-da",
-   "nr": 6,
-   "grund": "Einordnung: entspricht Vorlesung 6",
-   "stufe": 2,
-   "versuche": 1,
-   "zeit": "2026-11-19T18:28"
   },
   "1NjTw5l7elXkU8GtYDrHOHdcGIYbvBCot": {
    "name": "Folien zur Sitzung 06.pdf",
