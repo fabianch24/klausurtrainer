@@ -310,7 +310,7 @@ function eigeneFristen_(p) {
 }
 // „a3“ für Aufgabe oder Abgabeaufgabe 3, „s2“ für Selbsteinschätzungsbogen 2, sonst leer
 function abgabeNr_(t) {
-  var m = /(selbsteinsch|aufgabe|abgabe|übung|uebung|blatt)\D{0,25}?(\d{1,2})(?!\d)/i.exec(String(t || ''));
+  var m = /(selbsteinsch|aufgabe|abgabe|übung|uebung|blatt)\D{0,30}?(\d{1,2})(?!\d)/i.exec(String(t || ''));
   return m ? (/selbst/i.test(m[1]) ? 's' : 'a') + Number(m[2]) : '';
 }
 function gleicheAbgabe_(m, f) {
@@ -354,17 +354,57 @@ function abgabenMoodle_() {
   cache.put('abgaben-moodle', JSON.stringify(liste), 900);
   return liste;
 }
+// Aufgabenblätter in Drive › Studium (ab 5.25): Fach und Nummer, z. B. „BW-A Sb2|a3“. Zählt nur in Fach- und Eingangsordnern,
+// nicht in Abgaben- oder Claude-Ordnern und nicht für eigene Abgaben (Fabian_Chudzik_…). Eine Stunde zwischengespeichert.
+function aufgabenblaetter_() {
+  var c = CacheService.getScriptCache(), roh = c.get('aufgabenblaetter');
+  if (roh) return JSON.parse(roh);
+  var ordner = studiumOrdner_(), aus = {}, n = 0;
+  var it = DriveApp.searchFiles("(title contains 'Aufgabe' or title contains 'Abgabeaufgabe' or title contains 'Selbsteinsch') and trashed = false");
+  while (it.hasNext() && n++ < 300) {
+    var f = it.next(), name = f.getName(), nr = abgabeNr_(name);
+    if (!nr || /^Fabian_Chudzik/i.test(name)) continue;
+    var p = f.getParents();
+    while (p.hasNext()) {
+      var pfad = ordner[p.next().getId()];
+      if (pfad == null || / › (Abgaben|Meine PDFs|Claude)( |$)/.test(pfad)) continue;
+      pfad.split(' › ').forEach(function (s) { if (FACH_LANG[s]) aus[s + '|' + nr] = true; });
+    }
+  }
+  c.put('aufgabenblaetter', JSON.stringify(aus), 3600);
+  return aus;
+}
+// Mathe-Übung (Arithmetik), ab 5.25 nach Fabians Angabe: jede Woche ein neues Blatt, eine Woche Zeit, am Dienstag in der Übung
+// in Präsenz zeigen, nichts hochladen. Zeigt immer den nächsten Dienstag der Vorlesungszeit (bis 12.02.2027), ohne die Woche zwischen den Feiertagen.
+var MATHE_BIS = '2027-02-09', MATHE_FREI = ['2026-12-29'];
+function matheUebung_(heute) {
+  var s = Utilities.formatDate(heute, Session.getScriptTimeZone(), 'yyyy-MM-dd'), t = s.split('-').map(Number), d = new Date(Date.UTC(t[0], t[1] - 1, t[2]));
+  d.setUTCDate(d.getUTCDate() + (9 - d.getUTCDay()) % 7);
+  var tag = d.toISOString().slice(0, 10);
+  while (MATHE_FREI.indexOf(tag) >= 0) { d.setUTCDate(d.getUTCDate() + 7); tag = d.toISOString().slice(0, 10); }
+  if (tag > MATHE_BIS) return null;
+  return { id: 'g1-' + tag, titel: 'Mathe-Übung fertig machen und in der Übung zeigen', kurz: 'Mathe-Übung zeigen', fach: 'G1 Arithmetik', faellig: tag, quelle: 'jede Woche, Dienstag in Präsenz', eigen: true, praesenz: true, bereit: true };
+}
 function abgaben_() {
-  var p = PropertiesService.getScriptProperties(), erledigt = json_(p.getProperty('ABGABEN_ERLEDIGT'), {}), eigene = eigeneFristen_(p), moodle = [], hinweis = '';
+  var p = PropertiesService.getScriptProperties(), erledigt = json_(p.getProperty('ABGABEN_ERLEDIGT'), {}), moodle = [], hinweis = '', blaetter = null;
+  // Die einzelne Frist „Mathe-Übung“ ersetzt ab 5.25 die wöchentliche Mathe-Übung (matheUebung_)
+  var eigene = eigeneFristen_(p).filter(function (f) { return !(/^mathe-übung/i.test(f.titel) && /arithmetik/i.test(f.fach)); });
   try { moodle = abgabenMoodle_(); } catch (e) { hinweis = 'Moodle: ' + String((e && e.message) || e).slice(0, 140); }
-  var liste = moodle.slice();
+  try { blaetter = aufgabenblaetter_(); } catch (e) { /* Drive nicht lesbar: alle eigenen Fristen zeigen */ }
+  // Nur, was Fabian schon bearbeiten kann (ab 5.25): Moodle-Aufgaben ab der Freischaltung; eigene Fristen, sobald das Aufgabenblatt
+  // in Drive liegt, sonst 5 Tage vorher (ohne Nummer 31 Tage vorher); selbst eingetragene immer.
+  var jetzt = Date.now(), liste = moodle.map(function (m) { m.bereit = !m.ab; return m; });
   eigene.forEach(function (f) {
     var dop = moodle.filter(function (m) { return gleicheAbgabe_(m, f); })[0];
     if (dop) { if (erledigt[f.id] && !erledigt[dop.id]) erledigt[dop.id] = erledigt[f.id]; return; }
-    liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true });
+    var nr = abgabeNr_(f.titel), rest = Date.parse(f.faellig) - jetzt;
+    var bereit = f.quelle === 'eigene' || !blaetter || (nr ? !!blaetter[f.fach + '|' + nr] || rest < 5 * 864e5 : rest < 31 * 864e5);
+    liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true, bereit: bereit });
   });
-  var von = Date.now() - 30 * 864e5;
-  liste = liste.filter(function (x) { return Date.parse(x.faellig) >= von; });
+  var mathe = matheUebung_(new Date());
+  if (mathe) liste.push(mathe);
+  var von = jetzt - 30 * 864e5;
+  liste = liste.filter(function (x) { return x.bereit && Date.parse(x.faellig) >= von; });
   liste.forEach(function (x) { x.erledigt = !!(x.abgegeben || erledigt[x.id]); });
   liste.sort(function (a, b) { return Date.parse(a.faellig) - Date.parse(b.faellig); });
   return { liste: liste, hinweis: hinweis };
@@ -420,7 +460,7 @@ function abgabenKalender_() {
   abgaben_().liste.forEach(function (x) {
     if (x.erledigt || Date.parse(x.faellig) < jetzt - 864e5) return;
     var tag = /^\d{4}-\d\d-\d\d$/.test(x.faellig) ? x.faellig : Utilities.formatDate(new Date(x.faellig), tz, 'yyyy-MM-dd'), t = tag.split('-').map(Number);
-    var datum = new Date(t[0], t[1] - 1, t[2]), titel = 'Abgabe: ' + x.titel + ' (' + (FACH_LANG[x.fach] || x.fach || 'Studium') + ')', ev = da[x.id];
+    var datum = new Date(t[0], t[1] - 1, t[2]), titel = (x.kurz || 'Abgabe: ' + x.titel) + ' (' + (FACH_LANG[x.fach] || x.fach || 'Studium') + ')', ev = da[x.id];
     offen[x.id] = true;
     if (ev && ev.getTitle() === titel && ev.isAllDayEvent() && ev.getAllDayStartDate().getTime() === datum.getTime()) return;
     if (ev) ev.deleteEvent();

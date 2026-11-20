@@ -74,7 +74,7 @@ Object.assign(ctx, {
 });
 ctx.DriveApp = { getFolderById: (id) => id === "1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX" ? ordner(id, "Eingang", [datei("alt.pdf", 30)], [ordner("o2", "FD1 Literaturdidaktik", [datei("Folien zur Sitzung 06.pdf", 1)])])
     : ordner(id, "Studium", [], [ordner("ordner-fd1", "FD1 Literaturdidaktik", [])]),
-  searchFiles: (q) => { ctx.__suche = q; return iter([datei("Folien zur Sitzung 05.pdf", 3)]); } };
+  searchFiles: (q) => { ctx.__suche = q; return /Abgabeaufgabe/.test(q) ? iter([datei("Abgabeaufgabe 3 – Literarisches Lernziel.pdf", 2), datei("Fabian_Chudzik_Aufgabe4.docx", 1)]) : iter([datei("Folien zur Sitzung 05.pdf", 3)]); } };
 const post = (body) => JSON.parse(vm.runInContext("doPost(" + JSON.stringify({ postData: { contents: JSON.stringify(body) } }) + ")", ctx));
 const tag = post({ was: "tag", token: token(FB) });
 ok(tag.ok && tag.termine.length === 2 && tag.termine[0].t === "Vorlesung" && !tag.termine.some((x) => x.t === "Geheim"), "Mein Tag: Termine sortiert, versteckte Kalender bleiben weg");
@@ -108,7 +108,8 @@ ctx.UrlFetchApp = { fetch: (url, opt) => {
   const j = fn === "core_webservice_get_site_info" ? { userid: 7 }
     : fn === "core_enrol_get_users_courses" ? [sb1, sb2, { id: 13, fullname: "Einführung in die Neuere deutsche Literaturwissenschaft", shortname: "NdL", visible: 1 }]
     : fn === "mod_assign_get_assignments" ? { courses: [{ ...sb1, assignments: [
-        { id: 101, cmid: 501, name: "Aufgabe 3: Diagnostik &amp; Beratung", duedate: sek(tagIn(15)), allowsubmissionsfromdate: sek(tagIn(2)) },
+        { id: 101, cmid: 501, name: "Aufgabe 3: Diagnostik &amp; Beratung", duedate: sek(tagIn(15)), allowsubmissionsfromdate: sek(tagIn(-2)) },
+        { id: 105, cmid: 505, name: "Aufgabe 4", duedate: sek(tagIn(30)), allowsubmissionsfromdate: sek(tagIn(10)) },
         { id: 102, cmid: 502, name: "Aufgabe 2", duedate: sek(tagIn(-6)) }, { id: 103, cmid: 503, name: "Ohne Frist", duedate: 0 }, { id: 104, cmid: 504, name: "Uralt", duedate: sek(tagIn(-90)) }] },
       { ...sb2, assignments: [{ id: 201, cmid: 601, name: "Aufgabe 3 abgeben", duedate: sek(tagIn(8)) }] }] }
     : fn === "mod_assign_get_submission_status" ? { lastattempt: { submission: { status: pl.assignid === "102" ? "submitted" : "new" } } }
@@ -120,15 +121,21 @@ ctx.UrlFetchApp = { fetch: (url, opt) => {
 post({ was: "tag", token: token(FB) });
 ok(JSON.parse(props.get("ABGABEN_EIGENE")).length === vm.runInContext("FRISTEN_START.length", ctx), "Abgaben: eigene Fristen beim ersten Mal aus der Liste der Vorlesungspläne");
 props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-sb1-a3", fach: "BW-A Sb1", titel: "Aufgabe 3", faellig: keyIn(14) }, { id: "f-fd1-a3", fach: "FD1 Literaturdidaktik", titel: "Abgabeaufgabe 3: Literarisches Lernziel", faellig: keyIn(22) },
-  { id: "f-alt", fach: "BW-A", titel: "Längst vorbei", faellig: keyIn(-45) }]));
+  { id: "f-alt", fach: "BW-A", titel: "Längst vorbei", faellig: keyIn(-45) }, { id: "f-sb2-a4", fach: "BW-A Sb2", titel: "Aufgabe 4", faellig: keyIn(20) },
+  { id: "f-sb2-a5", fach: "BW-A Sb2", titel: "Aufgabe 5", faellig: keyIn(3) }, { id: "f-anm", fach: "BW-A", titel: "In Goethe Campus anmelden", faellig: keyIn(40) }, { id: "e-mathe", fach: "G1 Arithmetik", titel: "Mathe-Übung", faellig: keyIn(4), quelle: "eigene" }]));
 ctx.__cache.delete("abgaben-moodle"); moodleAufrufe.length = 0;
 let ab = post({ was: "tag", token: token(FB) }).abgaben;
-const idsVon = (a) => a.liste.map((x) => x.id).join();
-ok(idsVon(ab) === "m102,m201,m101,f-fd1-a3,t78", "Abgaben: Moodle und eigene Fristen nach Datum, ohne Frist, zu alt und doppelt bleiben weg (" + idsVon(ab) + ")");
+const idsVon = (a) => a.liste.filter((x) => !/^g1-/.test(x.id)).map((x) => x.id).join();
+ok(idsVon(ab) === "m102,f-sb2-a5,m201,m101,f-fd1-a3,t78", "Abgaben: Moodle und eigene Fristen nach Datum, ohne Frist, zu alt und doppelt bleiben weg (" + idsVon(ab) + ")");
+ok(!ab.liste.some((x) => x.id === "m105"), "Abgaben: noch nicht freigeschaltete Moodle-Aufgabe bleibt weg (ab 5.25)");
+ok(!ab.liste.some((x) => ["f-sb2-a4", "f-anm", "e-mathe"].includes(x.id)) && ab.liste.some((x) => x.id === "f-sb2-a5"), "Abgaben: eigene Frist erst mit Aufgabenblatt in Drive, sonst 5 Tage vorher, ohne Nummer 31 Tage vorher; alte Mathe-Frist ersetzt");
+const g1 = ab.liste.find((x) => /^g1-/.test(x.id)), mFaellig = (d) => { const x = vm.runInContext("matheUebung_(new Date('" + d + "T10:00:00Z'))", ctx); return x ? x.faellig : null; };
+ok(vm.runInContext("matheUebung_(new Date())", ctx) ? g1 && g1.praesenz && g1.fach === "G1 Arithmetik" && g1.id === "g1-" + g1.faellig && new Date(g1.faellig + "T12:00:00Z").getUTCDay() === 2 : !g1, "Mathe-Übung: jede Woche der nächste Dienstag in der Liste");
+ok(mFaellig("2026-11-24") === "2026-11-24" && mFaellig("2026-11-25") === "2026-12-01" && mFaellig("2026-12-23") === "2027-01-05" && mFaellig("2027-02-10") === null, "Mathe-Übung: Dienstag eingeschlossen, ohne Feiertagswoche, bis Vorlesungsende");
 const t78 = ab.liste.find((x) => x.id === "t78");
 ok(t78.titel === "Freiwillige Abgabe: Lesebiografie" && t78.fach === "FD1 Literaturdidaktik" && /feedback\/view\.php/.test(t78.url), "Abgaben: Fristen aus der Moodle-Zeitleiste (ohne doppelte Aufgaben)");
 const m101 = ab.liste.find((x) => x.id === "m101");
-ok(m101.titel === "Aufgabe 3: Diagnostik & Beratung" && m101.fach === "BW-A Sb1" && /view\.php\?id=501$/.test(m101.url) && m101.ab && !m101.erledigt, "Abgaben: Moodle-Aufgabe mit Fach, Link, Freischaltung");
+ok(m101.titel === "Aufgabe 3: Diagnostik & Beratung" && m101.fach === "BW-A Sb1" && /view\.php\?id=501$/.test(m101.url) && !m101.ab && !m101.erledigt, "Abgaben: freigeschaltete Moodle-Aufgabe mit Fach und Link");
 ok(ab.liste[0].abgegeben && ab.liste[0].erledigt && !ab.liste.find((x) => x.id === "f-fd1-a3").erledigt, "Abgaben: in Moodle abgegeben zählt als erledigt");
 const zahl = moodleAufrufe.length; post({ was: "tag", token: token(FB) });
 ok(zahl > 0 && moodleAufrufe.length === zahl, "Abgaben: Moodle wird zwischengespeichert");
@@ -160,12 +167,14 @@ ctx.CalendarApp = { ...ctx.CalendarApp, getDefaultCalendar: () => kal };
 props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-fd1-a3", fach: "FD1 Literaturdidaktik", titel: "Abgabeaufgabe 3", faellig: keyIn(10) }, { id: "f-alt", fach: "BW-A", titel: "Vorbei", faellig: keyIn(-5) }]));
 props.set("ABGABEN_ERLEDIGT", "{}");
 vm.runInContext("abgabenKalender_()", ctx);
-const offenEv = () => kalEv.filter((e) => !e.weg), ev = offenEv()[0];
-ok(offenEv().length === 1 && ev.t === "Abgabe: Abgabeaufgabe 3 (Literaturdidaktik)" && ev.tags.abgabe === "f-fd1-a3" && ev.r.join() === "900" && ev.d.getHours() === 0 && ev.d.getDate() === new Date(keyIn(10) + "T12:00:00").getDate(), "Kalender: offene Abgabe ganztägig mit Erinnerung am Vortag, Vergangenes nicht");
+const offenEv = () => kalEv.filter((e) => !e.weg), abgabeEv = () => offenEv().filter((e) => !/^g1-/.test(e.tags.abgabe)), ev = abgabeEv()[0];
+ok(abgabeEv().length === 1 && ev.t === "Abgabe: Abgabeaufgabe 3 (Literaturdidaktik)" && ev.tags.abgabe === "f-fd1-a3" && ev.r.join() === "900" && ev.d.getHours() === 0 && ev.d.getDate() === new Date(keyIn(10) + "T12:00:00").getDate(), "Kalender: offene Abgabe ganztägig mit Erinnerung am Vortag, Vergangenes nicht");
 vm.runInContext("abgabenKalender_()", ctx);
-ok(offenEv().length === 1 && offenEv()[0] === ev, "Kalender: zweiter Abgleich legt nichts doppelt an");
+ok(abgabeEv().length === 1 && abgabeEv()[0] === ev, "Kalender: zweiter Abgleich legt nichts doppelt an");
+const mEv = offenEv().find((e) => /^g1-/.test(e.tags.abgabe));
+ok(vm.runInContext("matheUebung_(new Date())", ctx) ? mEv && mEv.t === "Mathe-Übung zeigen (Arithmetik)" && offenEv().filter((e) => /^g1-/.test(e.tags.abgabe)).length === 1 : !mEv, "Kalender: wöchentliche Mathe-Übung als „Mathe-Übung zeigen“");
 const nachHaken = post({ was: "abhaken", token: token(FB), id: "f-fd1-a3", erledigt: true });
-ok(nachHaken.ok && !nachHaken.kalender && offenEv().length === 0, "Kalender: Abhaken nimmt den Termin heraus");
+ok(nachHaken.ok && !nachHaken.kalender && abgabeEv().length === 0, "Kalender: Abhaken nimmt den Termin heraus");
 const tz = ctx.CalendarApp;
 ctx.CalendarApp = { ...tz, getAllCalendars: () => [{ isHidden: () => false, isSelected: () => true, getName: () => "Fabian", getColor: () => "#2F55D4",
   getEvents: () => [termin("Vorlesung", new Date(Date.now() + 36e5)), { ...termin("Abgabe: X", new Date(Date.now() + 72e5)), getTag: (k) => (k === "abgabe" ? "m1" : null) }] }] };
