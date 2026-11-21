@@ -255,8 +255,9 @@ function gdAuszug(text, max = 2400) {
 }
 
 /* --- Ansicht: Netz, wichtigste Knoten, Details --- */
-// Farben nach Fach (ab 5.26): Jeder Knoten hat die Farbe des nächsten Fachs (höchstens vier Schritte, nicht über Fabian oder ein
-// anderes Fach). Gleich nah an zwei Fächern oder ohne Fach: grau.
+// Farben nach Fach (ab 5.26): Jeder Knoten hat die Farbe des nächsten Fachs (höchstens drei Schritte, nicht über Fabian oder ein
+// anderes Fach; Projekte, Organisationen, Orte, Personen und Aufgaben geben die Farbe nicht weiter). Gleich nah an zwei Fächern
+// oder ohne Fach: grau.
 function gdFachFarben(ids, kanten) {
   const N = S.gd.netz, nach = new Map(ids.map((id) => [id, []])), abstand = new Map(), zu = new Map();
   for (const e of kanten) if (nach.has(e.von) && nach.has(e.zu)) { nach.get(e.von).push(e.zu); nach.get(e.zu).push(e.von); }
@@ -264,7 +265,7 @@ function gdFachFarben(ids, kanten) {
   const frei = ["var(--gd-x1)", "var(--gd-x2)"], farben = new Map(faecher.map((f) => [f, gdFachFarbe(f, frei)]));
   for (const f of faecher) {
     const d = new Map([[f, 0]]), offen = [f];
-    while (offen.length) { const a = offen.shift(); if (d.get(a) >= 4) continue; for (const b of nach.get(a)) if (!d.has(b) && b !== "fabian" && N.knoten[b].typ !== "fach") { d.set(b, d.get(a) + 1); offen.push(b); } }
+    while (offen.length) { const a = offen.shift(); if (d.get(a) >= 3 || (a !== f && GD_NABE.has(N.knoten[a].typ))) continue; for (const b of nach.get(a)) if (!d.has(b) && b !== "fabian" && N.knoten[b].typ !== "fach") { d.set(b, d.get(a) + 1); offen.push(b); } }
     for (const [id, x] of d) abstand.set(id, [...(abstand.get(id) || []), [f, x]]);
   }
   for (const id of ids) { const l = (abstand.get(id) || []).sort((a, b) => a[1] - b[1]); if (l.length && (l.length === 1 || l[0][1] < l[1][1])) zu.set(id, l[0][0]); }
@@ -389,7 +390,7 @@ function gdWaehle(id, weiter) {
   S.gd.pfad = !weiter ? [id] : i >= 0 ? pfad.slice(0, i + 1) : [...pfad, id].slice(-8);
   S.gd.offen = id; render();
 }
-const GD_ARBEIT = new Set(["ordner", "datei"]); // Arbeitswissen für Abgaben, im Bild nur auf Wunsch
+const GD_ARBEIT = new Set(["ordner", "datei"]), GD_NABE = new Set(["projekt", "organisation", "ort", "person", "aufgabe"]); // Arbeitswissen nur auf Wunsch; Naben färben nicht weiter
 const GD_TYP = { person: "Person", ort: "Ort", organisation: "Organisation", projekt: "Projekt", fach: "Fach", vorlesung: "Vorlesung", literatur: "Literatur", konzept: "Begriff", vorliebe: "Vorliebe", ziel: "Ziel", termin: "Termin", aufgabe: "Aufgabe", ordner: "Ordner", datei: "Datei", regel: "Regel", ding: "Sonstiges" };
 function gdAnsicht() {
   const N = S.gd.netz, alle = Object.keys(N.knoten), grad = gdGrad();
@@ -436,7 +437,7 @@ function gdAnsicht() {
     faecher.length ? h("div", { class: "gd-legende mini leise", "data-k": "gd-legende" }, faecher.map((f) => h("span", null, h("i", { style: "background:" + farbe(f), "aria-hidden": "true" }), N.knoten[f].n)),
       h("span", null, h("i", { style: "background:var(--tinte-3)", "aria-hidden": "true" }), "ohne Fach")) : null,
     h("div", { class: "chips" }, wichtig.map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-chip-" + id, onclick: () => gdWaehle(id === sel ? null : id, false) }, N.knoten[id].n))),
-    lose.length ? h("div", { class: "gd-lose", "data-k": "gd-lose" }, h("p", { class: "mini leise" }, mehrzahl(lose.length, "Knoten hat", "Knoten haben") + " noch keine Verbindung zum Netz. Antippen zeigt sie, dort kannst du sie vergessen."),
+    lose.length ? h("div", { class: "gd-lose", "data-k": "gd-lose" }, h("p", { class: "mini leise" }, mehrzahl(lose.length, "Knoten hat", "Knoten haben") + " noch keine Verbindung zum Netz. " + (lose.length === 1 ? "Antippen zeigt ihn, dort kannst du ihn vergessen." : "Antippen zeigt sie, dort kannst du sie vergessen.")),
       h("div", { class: "chips" }, lose.slice(0, 24).map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-lose-" + id, onclick: () => gdWaehle(id === sel ? null : id, false) }, N.knoten[id].n)))) : null,
     detail, h("div", { class: "zeile gd-schalter" }, schalter, arbeit ? h("button", { class: "ki-schalter", type: "button", "data-k": "gd-ordner", "aria-pressed": S.gd.ordner ? "true" : "false",
       onclick: () => { S.gd.ordner = !S.gd.ordner; ls.set("kt-ki-ordner", S.gd.ordner); render(); } }, ic(S.gd.ordner ? "check" : "x"), "Ordner und Dateien (" + arbeit + ")") : null));
