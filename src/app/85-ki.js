@@ -169,8 +169,12 @@ async function kiSenden(text) {
       }
     }
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
-    if (kiVoll() && S.gd.aktiv && aus.t) gdAktivieren(frage + "\n" + aus.t); // genutzte Verbindungen werden stärker
-    if (kiVoll() && bereich !== "website" && S.gd.aktiv) kiMerken(frage, aus.t, aus.stellen);
+    // Gedächtnis nebenher (ab 5.26 erst mit dem neuesten Stand aus Firestore, sonst überschreibt eine alte Kopie im Browser, was Claude aufgeräumt hat)
+    if (kiVoll() && S.gd.aktiv) (async () => {
+      await gdLaden();
+      if (aus.t) gdAktivieren(frage + "\n" + aus.t); // genutzte Verbindungen werden stärker
+      if (bereich !== "website") kiMerken(frage, aus.t, aus.stellen);
+    })();
   } catch (e) {
     liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
   }
@@ -375,7 +379,7 @@ function viewKi() {
   const kopf = h("section", { class: "stapel ki-kopf" },
     h("div", { class: "zeile", style: "flex-wrap:nowrap" }, h("h1", { class: "dehn" }, "KI-Chat"), h("span", { class: "marker" }, "Beta"),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
-      kiVoll() ? h("button", { class: "ki-rund", type: "button", "data-k": "ki-gedaechtnis", "aria-label": "Gedächtnis", title: "Gedächtnis", "aria-expanded": S.gd.zeig ? "true" : "false", onclick: () => { S.gd.zeig = !S.gd.zeig; render(); } }, ic("netz")) : null,
+      kiVoll() ? h("button", { class: "ki-rund", type: "button", "data-k": "ki-gedaechtnis", "aria-label": "Gedächtnis", title: "Gedächtnis", "aria-expanded": S.gd.zeig ? "true" : "false", onclick: () => { S.gd.zeig = !S.gd.zeig; if (S.gd.zeig) gdLaden(); render(); } }, ic("netz")) : null,
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-extras", "aria-label": "Einstellungen", title: "Einstellungen", "aria-expanded": S.ki.extras ? "true" : "false", onclick: () => { S.ki.extras = !S.ki.extras; render(); } }, ic("liste")),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-info", "aria-label": "Modelle und Verbindung", title: "Modelle und Verbindung", "aria-expanded": S.ki.info ? "true" : "false", onclick: () => { S.ki.info = !S.ki.info; render(); } }, ic("info"))),
     S.ki.extras ? h("section", { class: "blatt stapel klein", "data-k": "ki-extras-box" },
