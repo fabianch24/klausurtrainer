@@ -12,6 +12,7 @@
   --gelb: #FFCC00; --gelb-tief: #A05A00; --gelb-hell: #FFF7D6; --auf-gelb: #3A2E00;
   --orange: #C25400; --orange-hell: #FFF0E0;
   --holz: #F2D3A0; --radierer: #F29BB2; --metall: #B9C2D3;
+  --gd-sb1: #0071E3; --gd-sb2: #5856D6; --gd-bw: #4A6FA5; --gd-fd1: #D11A5B; --gd-fw1: #00838F; --gd-g1: #C25400; --gd-mathe: #8A5A2B; --gd-ae: #1D8A3A; --gd-x1: #AF52DE; --gd-x2: #D70015;
   --fach: var(--blau); --fach-tief: var(--blau-tief); --fach-hell: var(--blau-hell);
   --schatten: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .06);
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
@@ -31,6 +32,7 @@
   --gelb: #FFD60A; --gelb-tief: #E0B400; --gelb-hell: #2E2700; --auf-gelb: #1E1800;
   --orange: #FF9F0A; --orange-hell: #33210A;
   --holz: #D9B982; --radierer: #E58AA2; --metall: #7E8A9C;
+  --gd-sb1: #4DA3FF; --gd-sb2: #7D7AFF; --gd-bw: #8FA9D6; --gd-fd1: #FF6B9A; --gd-fw1: #40C8C8; --gd-g1: #FFA14A; --gd-mathe: #C89B6D; --gd-ae: #30D158; --gd-x1: #BF5AF2; --gd-x2: #FF6961;
   --schatten: 0 0 0 1px rgba(255, 255, 255, .06);
   color-scheme: dark;
 } }
@@ -45,6 +47,7 @@
   --gelb: #FFD60A; --gelb-tief: #E0B400; --gelb-hell: #2E2700; --auf-gelb: #1E1800;
   --orange: #FF9F0A; --orange-hell: #33210A;
   --holz: #D9B982; --radierer: #E58AA2; --metall: #7E8A9C;
+  --gd-sb1: #4DA3FF; --gd-sb2: #7D7AFF; --gd-bw: #8FA9D6; --gd-fd1: #FF6B9A; --gd-fw1: #40C8C8; --gd-g1: #FFA14A; --gd-mathe: #C89B6D; --gd-ae: #30D158; --gd-x1: #BF5AF2; --gd-x2: #FF6961;
   --schatten: 0 0 0 1px rgba(255, 255, 255, .06);
   color-scheme: dark;
 }
@@ -643,6 +646,11 @@ a.ki-quelle { display: inline; }
 .gd-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .gd-chip { padding: 6px 12px; font-size: .85rem; }
 .gd-chip.an { border-color: var(--blau); background: var(--blau-hell); }
+.gd-legende { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: -2px 0 0; }
+.gd-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.gd-legende i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.gd-lose { display: flex; flex-direction: column; gap: 6px; } .gd-lose p { margin: 0; }
+.gd-schalter { flex-wrap: wrap; gap: 6px; }
 .gd-detail { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); border: 1px solid var(--linie); }
 .gd-detail ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; }
 .gd-detail p { margin: 0; }

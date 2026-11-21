@@ -170,7 +170,7 @@ async function kiSenden(text) {
     }
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
     if (kiVoll() && S.gd.aktiv && aus.t) gdAktivieren(frage + "\n" + aus.t); // genutzte Verbindungen werden stärker
-    if (kiVoll() && bereich !== "website" && S.gd.aktiv) kiMerken(frage, aus.t);
+    if (kiVoll() && bereich !== "website" && S.gd.aktiv) kiMerken(frage, aus.t, aus.stellen);
   } catch (e) {
     liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
   }
@@ -204,10 +204,10 @@ async function kiPruefstand() {
 }
 function kiNeu() { if (S.ki.laeuft) return; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; kiSichern(); render(); }
 // Gedächtnis: Die Zentrale schlägt Knoten und Kanten vor, die App führt sie zusammen. Läuft nebenher, Fehler bleiben still.
-async function kiMerken(frage, antwort) {
+async function kiMerken(frage, antwort, stellen) { // stellen: Quellen der Antwort, damit neue Begriffe an ihrer Vorlesung hängen (ab 5.26)
   try {
     const j = await kiRuf({ was: "merken", frage, antwort: String(antwort || "").slice(0, 2500), bekannt: gdBekannt() });
-    if ((j.knoten || []).length || (j.kanten || []).length) { gdMerge(j); if (S.gd.zeig && (S.ansicht || {}).name === "ki") renderWennRuhig(); }
+    if ((j.knoten || []).length || (j.kanten || []).length) { gdMerge(j, { stellen: (stellen || []).map((x) => ({ m: x.m, v: x.v, name: x.name })) }); if (S.gd.zeig && (S.ansicht || {}).name === "ki") renderWennRuhig(); }
   } catch (e) { /* nächstes Mal */ }
 }
 /* --- Selbstentwicklung: Änderungen des Programmier-Agenten (GitHub) ansehen, übernehmen, verwerfen, nachbessern --- */

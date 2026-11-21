@@ -3,13 +3,18 @@
    INFERRED = geschlossen, AMBIGUOUS = unsicher). Nach jeder Antwort schlägt die KI-Zentrale neue Knoten und Kanten vor (Schritt
    „merken“), die App führt sie hier zusammen. Vor einer Frage im Bereich „Allgemein“ geht der passende Ausschnitt mit (gdAuszug).
    Nur für den vollen Zugang (Fabian). Gespeichert in Firestore unter nutzer/<uid>/daten/ki-gedaechtnis, Kopie im Browser.
-   Gruppen: Label Propagation (graphify nimmt Leiden), Bild: Kräfte-Anordnung in 3D, drehbar, mit Pfad, beides ohne fremde Bibliothek. */
+   Ordnung (ab 5.26): Nichts hängt lose in der Luft. Knoten ohne Weg zu Fabian bekommen eine geschlossene Kante zur Vorlesung, in der
+   sie vorkommen, sonst zu ihrem Fach (gdOrdnen). Farben nach Fach. Bild: Kräfte-Anordnung in 3D, drehbar, mit Pfad, ohne fremde Bibliothek. */
 const GD_MAX = { knoten: 600, kanten: 1500 };
 const gdLeer = () => ({ v: 1, knoten: {}, kanten: [], t: 0, uid: null });
-S.gd = { netz: ls.get("kt-ki-netz", null) || gdLeer(), aktiv: ls.get("kt-ki-merken", true), zeig: false, offen: null };
+S.gd = { netz: ls.get("kt-ki-netz", null) || gdLeer(), aktiv: ls.get("kt-ki-merken", true), ordner: ls.get("kt-ki-ordner", false), zeig: false, offen: null };
 const gdSlug = (x) => String(x || "").toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
   .normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60);
+const gdNorm = (x) => "-" + String(x || "").toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
+  .normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") + "-"; // wie gdSlug, aber ungekürzt, für Wortsuche
 const GD_RANG = { AMBIGUOUS: 0, INFERRED: 1, EXTRACTED: 2 };
+// Kein Knoten (ab 5.26): Folien- und Seitennummern. „Vorlesung 6“ allein ist mehrdeutig und wird zur Vorlesung aus den Quellen der Antwort.
+const GD_UNSINN = /^(folie|seite|slide|abschnitt|kapitel)\s*\d+$/i, GD_NUMMER = /^(vorlesung|sitzung)\s*(\d{1,2})$/i;
 function gdGrad() { const g = {}; for (const e of S.gd.netz.kanten) { g[e.von] = (g[e.von] || 0) + 1; g[e.zu] = (g[e.zu] || 0) + 1; } return g; }
 function gdFinde(name) {
   const id = gdSlug(name), N = S.gd.netz; if (!id) return null;
@@ -18,13 +23,17 @@ function gdFinde(name) {
   return null;
 }
 // Führt einen Vorschlag der Zentrale ein: gleiche Namen und Aliase werden ein Knoten, Fakten und Kanten werden ergänzt.
-function gdMerge(vorschlag) {
-  const N = S.gd.netz, t = jetzt();
+// kontext.stellen: Quellen der Antwort ({m, v}); sie sagen, zu welcher Vorlesung ein neuer Begriff gehört.
+function gdMerge(vorschlag, kontext) {
+  const N = S.gd.netz, t = jetzt(), roh = ((kontext && kontext.stellen) || []).filter(Boolean), stellen = roh.filter((x) => x.m && x.v && S.module[x.m]);
   if (N.uid && S.uid && N.uid !== S.uid) Object.assign(N, gdLeer());
+  const fq = [...new Set(roh.map((x) => gdFinde(String(x.name || "").split(" · ")[0])).filter((id) => id && N.knoten[id].typ === "fach"))]; // „Arithmetik · Vorlesung 6 · Folie 3“
   N.uid = S.uid || N.uid;
   const sicher = (name, typ) => {
-    let id = gdFinde(name);
-    if (!id) { id = gdSlug(name); if (!id) return null; N.knoten[id] = { n: String(name).slice(0, 60), typ: typ || "ding", a: [], f: [], z: 0, t }; }
+    const roh = String(name || "").trim(), nr = roh.match(GD_NUMMER); if (GD_UNSINN.test(roh)) return null;
+    if (nr) { const q = stellen.find((x) => x.v === Number(nr[2])); return q ? gdVorlesung(q.m, q.v) : null; }
+    let id = gdFinde(roh);
+    if (!id) { id = gdSlug(roh); if (!id) return null; N.knoten[id] = { n: roh.slice(0, 60), typ: typ || "ding", a: [], f: [], z: 0, t }; }
     return id;
   };
   for (const k of (vorschlag && vorschlag.knoten) || []) {
@@ -41,7 +50,7 @@ function gdMerge(vorschlag) {
     if (alt) { alt.t = t; alt.z = (alt.z || 1) + 1; if ((GD_RANG[e.k] || 0) > (GD_RANG[alt.k] || 0)) alt.k = e.k; }
     else N.kanten.push({ von, zu, rel, k: GD_RANG[e.k] != null ? e.k : "INFERRED", t, z: 1 });
   }
-  gdKuerzen(); N.t = t; gdSichern();
+  gdOrdnen({ stellen, fach: fq.length === 1 ? fq[0] : null }, t); gdKuerzen(); N.t = t; gdSichern();
 }
 // Bleibt unter der Größe eines Firestore-Dokuments: zuerst alte, kaum verbundene Knoten weg.
 function gdKuerzen() {
@@ -72,7 +81,129 @@ async function gdLaden() {
     const r = await S.fb.kiNetzLesen();
     if (r && r.knoten && (r.t || 0) > (S.gd.netz.t || 0)) { S.gd.netz = { ...gdLeer(), ...r, uid: S.uid }; ls.set("kt-ki-netz", S.gd.netz); if ((S.ansicht || {}).name === "ki") renderWennRuhig(); }
     else if ((S.gd.netz.t || 0) > ((r && r.t) || 0)) gdSichern();
+    if (gdOrdnen()) { S.gd.netz.t = jetzt(); gdSichern(); if ((S.ansicht || {}).name === "ki") renderWennRuhig(); } // auch, was Claude über den Anschluss eingetragen hat
   } catch (e) { /* offline: Kopie im Browser bleibt */ }
+}
+/* --- Ordnung (ab 5.26, Fabians Wunsch: keine Vorlesungen und Begriffe, die ohne Sinn in der Luft hängen) ---
+   Teile des Netzes ohne Weg zu Fabian (lose Knoten und Inseln) bekommen genau eine geschlossene Kante (INFERRED): zuerst zur Vorlesung,
+   in deren Überblick, Karten und Fragen der Begriff am häufigsten vorkommt (Quellen der Antwort zählen mit), sonst zum Fach aus Name,
+   Alias oder Fakt (Ordner wie „BW-A Sb1/Aufgaben“ hängen am Fach), ein Fach an Fabian, Personen, Vorlieben, Ziele, Termine und Aufgaben
+   an Fabian. Vorlesungsknoten heißen wie die Vorlesung, tragen „<Fach> Vorlesung N“ als Alias und hängen an ihrem Fach. */
+function gdTeile(nur, ohne) { // nur: nur diese Knoten; ohne: Knoten, über die kein Weg führt (zum Beispiel Fabian)
+  const N = S.gd.netz, nach = new Map(Object.keys(N.knoten).filter((id) => (!nur || nur.has(id)) && id !== ohne).map((id) => [id, []])), teile = [], drin = new Set();
+  for (const e of N.kanten) if (nach.has(e.von) && nach.has(e.zu)) { nach.get(e.von).push(e.zu); nach.get(e.zu).push(e.von); }
+  for (const id of nach.keys()) {
+    if (drin.has(id)) continue; const teil = [id], offen = [id]; drin.add(id);
+    while (offen.length) for (const x of nach.get(offen.pop())) if (!drin.has(x)) { drin.add(x); teil.push(x); offen.push(x); }
+    teile.push(teil);
+  }
+  teile.sort((a, b) => b.includes("fabian") - a.includes("fabian") || b.length - a.length);
+  return { haupt: new Set(teile[0] || []), inseln: teile.slice(1), grad: new Map([...nach].map(([id, x]) => [id, x.length])) };
+}
+// Fächer: aus den Modulen der App (Knoten mit passendem Namen oder Alias, sonst noch keiner) und Knoten vom Typ Fach
+function gdFaecher() {
+  const N = S.gd.netz, aus = [], belegt = new Set();
+  for (const m of Object.values(S.module || {})) {
+    const p = ((S.index && S.index.pruefungen) || []).find((x) => (x.module || []).includes(m.id));
+    const name = p && (p.module || []).length === 1 ? p.kurz : m.kurz, namen = [name, m.kurz, m.code, m.teil, m.titel].filter(Boolean);
+    let id = null; for (const n of namen) { id = gdFinde(n); if (id) break; }
+    const k = id && N.knoten[id];
+    aus.push({ id, mid: m.id, name, namen: [...new Set([...namen, ...(k ? [k.n, ...(k.a || [])] : [])].map(gdSlug))].filter((x) => x.length >= 3), roh: [m.code, m.teil].filter(Boolean) });
+    if (id) belegt.add(id);
+  }
+  for (const [id, x] of Object.entries(N.knoten)) if (x.typ === "fach" && !belegt.has(id)) aus.push({ id, mid: null, name: x.n, namen: [id, ...(x.a || []).map(gdSlug)].filter((y) => y.length >= 3), roh: [] });
+  return aus;
+}
+function gdKante(von, zu, rel, k) { // nur, wenn die beiden noch nicht verbunden sind
+  const N = S.gd.netz; if (!von || !zu || von === zu || !N.knoten[von] || !N.knoten[zu]) return false;
+  if (N.kanten.some((e) => (e.von === von && e.zu === zu) || (e.von === zu && e.zu === von))) return false;
+  N.kanten.push({ von, zu, rel, k: k || "INFERRED", t: jetzt(), z: 1 }); return true;
+}
+function gdFachKnoten(f) {
+  const N = S.gd.netz; if (!f) return null; if (f.id && N.knoten[f.id]) return f.id;
+  const id = gdSlug(f.name); if (!id) return null;
+  if (!N.knoten[id]) N.knoten[id] = { n: f.name.slice(0, 60), typ: "fach", a: f.roh.filter((a) => gdSlug(a) !== id).slice(0, 8), f: [], z: 0, t: jetzt() };
+  f.id = id; if (N.knoten.fabian) gdKante("fabian", id, "belegt"); return id;
+}
+// Text jeder Vorlesung (Titel, Überblick, Karten, Fragen, Aussagen, Reihen) für die Wortsuche, neu nach jedem Datenstand
+let gdTexteSpeicher = null;
+function gdTexte() {
+  const sig = (S.index && (S.index.daten || S.index.stand)) || "-"; if (gdTexteSpeicher && gdTexteSpeicher.sig === sig) return gdTexteSpeicher.liste;
+  const liste = [];
+  for (const m of Object.values(S.module || {})) for (const v of m.vorlesungen || []) {
+    const teile = [v.titel, v.recap];
+    for (const feld of ["karten", "fragen", "aussagen", "reihen"]) for (const d of m[feld] || []) if (d.vl === v.nr) teile.push(d.vorne, d.hinten, d.frage, d.text, d.erklaerung, ...(d.antworten || []), ...(d.schritte || []));
+    liste.push({ mid: m.id, nr: v.nr, t: gdNorm(teile.filter((x) => typeof x === "string").join(" ")) });
+  }
+  gdTexteSpeicher = { sig, liste }; return liste;
+}
+const GD_STOPP = new Set(["vorlesung", "vorlesungen", "verschiedene", "unterschiedliche", "beschreibt", "bezeichnet", "darstellung", "zusammenhang", "beispielsweise"]);
+function gdBesteVorlesung(x, stellen, frisch) { // Vorlesung der App, in deren Inhalt der Begriff am deutlichsten vorkommt
+  const T = gdTexte(), name = gdSlug(x.n), begriffe = [...new Set([name, ...(x.a || []).map(gdSlug)])].filter((b) => b.length >= 4);
+  const woerter = [...new Set(gdNorm((x.f || []).join(" ")).split("-"))].filter((w) => w.length >= 9 && !GD_STOPP.has(w)).slice(0, 30);
+  const quelle = new Set((stellen || []).map((q) => q.m + "|" + q.v));
+  const liste = T.map((L) => {
+    let p = 0;
+    for (const b of begriffe) { const c = L.t.split("-" + b + "-").length - 1; if (c) p += Math.min(c, 5) * (b === name ? 3 : 2); }
+    p += Math.min(4, woerter.filter((w) => L.t.includes("-" + w + "-")).length);
+    if (quelle.has(L.mid + "|" + L.nr) && (p || frisch)) p += 3;
+    return { mid: L.mid, nr: L.nr, p };
+  }).sort((a, b) => b.p - a.p);
+  return liste[0] && liste[0].p >= 3 && (!liste[1] || liste[0].p > liste[1].p) ? liste[0] : null;
+}
+function gdVorlesung(mid, nr) {
+  const N = S.gd.netz, m = S.module[mid], v = m && (m.vorlesungen || []).find((x) => x.nr === nr); if (!v) return null;
+  const f = gdFaecher().find((x) => x.mid === mid), fname = f ? f.name : m.kurz, marke = fname + " Vorlesung " + nr, fakt = "Vorlesung " + nr + " in " + fname + (v.datum ? " am " + v.datum : "");
+  let id = gdFinde(marke);
+  if (!id) {
+    const da = gdFinde(v.titel), x = da && N.knoten[da], gleich = x && (x.typ !== "vorlesung" || (x.f || []).some((s) => s.startsWith("Vorlesung " + nr + " in " + fname)));
+    id = gleich ? da : gdSlug(da ? v.titel + " (" + fname + ")" : v.titel); if (!id) return null;
+    if (!N.knoten[id]) N.knoten[id] = { n: (da && !gleich ? v.titel + " (" + fname + ")" : v.titel).slice(0, 60), typ: "vorlesung", a: [], f: [], z: 0, t: jetzt() };
+    const y = N.knoten[id]; if (["ding", "konzept"].includes(y.typ)) y.typ = "vorlesung";
+    y.a = [...new Set([...(y.a || []), marke])].filter((a) => gdSlug(a) !== id).slice(0, 8);
+    if (!(y.f || []).includes(fakt)) y.f = [...(y.f || []), fakt].slice(-12);
+  }
+  gdKante(id, gdFachKnoten(f), "Vorlesung in", "EXTRACTED");
+  return id;
+}
+const GD_AN_FABIAN = { person: "kennt", vorliebe: "mag", ziel: "will", termin: "hat den Termin", aufgabe: "muss" };
+function gdAnker(id, q, frisch, ohneFabian) { // q: { stellen, fach } aus den Quellen der Antwort
+  const N = S.gd.netz, x = N.knoten[id], F = gdFaecher(), selbst = [id, ...(x.a || []).map(gdSlug)];
+  if (id === "fabian") return null;
+  if (x.typ === "fach" || F.some((f) => f.id === id || selbst.some((s) => f.namen.includes(s)))) return N.knoten.fabian && !ohneFabian ? { von: "fabian", zu: id, rel: "belegt" } : null;
+  if (["konzept", "ding", "vorlesung", "person"].includes(x.typ)) {
+    const v = gdBesteVorlesung(x, q.stellen, frisch), vid = v && gdVorlesung(v.mid, v.nr);
+    if (vid && vid !== id) return { von: id, zu: vid, rel: "kommt vor in" };
+    if (frisch && q.fach && q.fach !== id && N.knoten[q.fach]) return { von: id, zu: q.fach, rel: "gehört zu" }; // Kurs ohne Lektionen (Arithmetik)
+  }
+  const text = gdNorm([x.n, ...(x.a || []), ...(x.f || [])].join(" ")), treffer = F.filter((f) => f.namen.some((s) => text.includes("-" + s + "-")));
+  if (treffer.length === 1) {
+    const fid = gdFachKnoten(treffer[0]); if (!fid || fid === id) return null;
+    return x.typ === "ordner" && x.n.includes("/") ? { von: fid, zu: id, rel: x.n.split("/").pop().trim().slice(0, 30) + " in" } : { von: id, zu: fid, rel: "gehört zu" };
+  }
+  return N.knoten.fabian && !ohneFabian && GD_AN_FABIAN[x.typ] ? { von: "fabian", zu: id, rel: GD_AN_FABIAN[x.typ] } : null;
+}
+// Gibt die Zahl der neuen Kanten zurück. frisch: Zeit des eben eingeführten Vorschlags (dessen Quellen gelten auch ohne Wortfund).
+// Zwei Durchgänge: Inseln ohne Weg zu Fabian, dann Fachinhalte, die nur über Fabian am Netz hängen (Vokaltrapez an Fabian, aber an keiner
+// Vorlesung): Ohne Fabian betrachtet hat ihr Teil kein Fach. Sie kommen an ihre Vorlesung oder ihr Fach, nie nur an Fabian.
+function gdOrdnen(q, frisch) {
+  const N = S.gd.netz; if (!S.index || !N.knoten || !Object.keys(N.knoten).length) return 0;
+  q = { stellen: [], fach: null, ...(q || {}) }; let neu = 0;
+  const anbinden = (teil, grad, ohneFabian) => {
+    const reihe = [...teil].sort((a, b) => (grad.get(b) || 0) - (grad.get(a) || 0)).slice(0, 12);
+    for (const id of reihe) { if (!N.knoten[id]) continue; const a = gdAnker(id, q, frisch && N.knoten[id].t === frisch, ohneFabian); if (a && gdKante(a.von, a.zu, a.rel)) return 1; }
+    return 0;
+  };
+  for (let runde = 0; runde < 3; runde++) {
+    let jetztNeu = 0;
+    const { inseln, grad } = gdTeile(); for (const insel of inseln) jetztNeu += anbinden(insel, grad, false);
+    if (N.knoten.fabian) {
+      const faecher = new Set(gdFaecher().map((f) => f.id).filter(Boolean)), t = gdTeile(null, "fabian");
+      for (const teil of [t.haupt, ...t.inseln].map((x) => [...x])) if (!teil.some((id) => faecher.has(id) || N.knoten[id].typ === "fach")) jetztNeu += anbinden(teil, t.grad, true);
+    }
+    neu += jetztNeu; if (!jetztNeu) break;
+  }
+  return neu;
 }
 function gdVergessen() { S.gd.netz = gdLeer(); S.gd.offen = null; S.gd.zeig = false; ls.del("kt-ki-netz"); }
 // Namen bekannter Knoten für die Zentrale (damit sie gleiche Dinge gleich benennt): die wichtigsten zuerst.
@@ -124,21 +255,28 @@ function gdAuszug(text, max = 2400) {
 }
 
 /* --- Ansicht: Netz, wichtigste Knoten, Details --- */
-function gdGruppen(ids, kanten) { // Label Propagation: jeder Knoten übernimmt die häufigste Gruppe seiner Nachbarn
-  const nach = new Map(ids.map((id) => [id, []]));
+// Farben nach Fach (ab 5.26): Jeder Knoten hat die Farbe des nächsten Fachs (höchstens vier Schritte, nicht über Fabian oder ein
+// anderes Fach). Gleich nah an zwei Fächern oder ohne Fach: grau.
+function gdFachFarben(ids, kanten) {
+  const N = S.gd.netz, nach = new Map(ids.map((id) => [id, []])), abstand = new Map(), zu = new Map();
   for (const e of kanten) if (nach.has(e.von) && nach.has(e.zu)) { nach.get(e.von).push(e.zu); nach.get(e.zu).push(e.von); }
-  const lab = new Map(ids.map((id) => [id, id]));
-  for (let runde = 0; runde < 12; runde++) {
-    let wechsel = false;
-    for (const id of ids) {
-      const z = new Map(); for (const n of nach.get(id)) z.set(lab.get(n), (z.get(lab.get(n)) || 0) + 1);
-      if (!z.size) continue;
-      const best = [...z.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))[0][0];
-      if (best !== lab.get(id)) { lab.set(id, best); wechsel = true; }
-    }
-    if (!wechsel) break;
+  const faecher = ids.filter((id) => N.knoten[id].typ === "fach").sort((a, b) => N.knoten[a].n.localeCompare(N.knoten[b].n, "de"));
+  const frei = ["var(--gd-x1)", "var(--gd-x2)"], farben = new Map(faecher.map((f) => [f, gdFachFarbe(f, frei)]));
+  for (const f of faecher) {
+    const d = new Map([[f, 0]]), offen = [f];
+    while (offen.length) { const a = offen.shift(); if (d.get(a) >= 4) continue; for (const b of nach.get(a)) if (!d.has(b) && b !== "fabian" && N.knoten[b].typ !== "fach") { d.set(b, d.get(a) + 1); offen.push(b); } }
+    for (const [id, x] of d) abstand.set(id, [...(abstand.get(id) || []), [f, x]]);
   }
-  return lab;
+  for (const id of ids) { const l = (abstand.get(id) || []).sort((a, b) => a[1] - b[1]); if (l.length && (l.length === 1 || l[0][1] < l[1][1])) zu.set(id, l[0][0]); }
+  return { zu, faecher, farben };
+}
+// Feste Fachfarben wie die Hefte der App (Bildungswissenschaften blau, Literaturdidaktik pink, Sprachwissenschaft türkis, Arithmetik orange)
+const GD_FACHFARBE = [[/-sb1-|unterricht-diagnostik/, "--gd-sb1"], [/-sb2-|erziehung-und-innovation/, "--gd-sb2"], [/bildungswissenschaft|-bw-a-/, "--gd-bw"], [/literaturdidaktik|-fd1-/, "--gd-fd1"],
+  [/sprachwissenschaft|-fw1-/, "--gd-fw1"], [/arithmetik|-g1-/, "--gd-g1"], [/mathe/, "--gd-mathe"], [/aesthetisch/, "--gd-ae"]];
+function gdFachFarbe(id, frei) {
+  const x = S.gd.netz.knoten[id], t = gdNorm([x.n, ...(x.a || [])].join(" "));
+  for (const [re, v] of GD_FACHFARBE) if (re.test(t)) return "var(" + v + ")";
+  return frei.shift() || "var(--tinte-3)";
 }
 function gdAnordnen3(ids, kanten) { // Fruchterman-Reingold in drei Dimensionen, Würfel von -1 bis 1, reicht für bis zu 120 Knoten
   const n = ids.length, pos = new Map(), k = 2.4 / Math.cbrt(Math.max(1, n)), gold = Math.PI * (3 - Math.sqrt(5));
@@ -251,8 +389,8 @@ function gdWaehle(id, weiter) {
   S.gd.pfad = !weiter ? [id] : i >= 0 ? pfad.slice(0, i + 1) : [...pfad, id].slice(-8);
   S.gd.offen = id; render();
 }
-const GD_FARBEN = ["var(--blau)", "var(--gruen)", "var(--orange)", "var(--rot)", "var(--radierer)", "var(--gelb-tief)", "var(--tinte-3)"];
-const GD_TYP = { person: "Person", ort: "Ort", organisation: "Organisation", projekt: "Projekt", fach: "Fach", konzept: "Begriff", vorliebe: "Vorliebe", ziel: "Ziel", termin: "Termin", aufgabe: "Aufgabe", ding: "Sonstiges" };
+const GD_ARBEIT = new Set(["ordner", "datei"]); // Arbeitswissen für Abgaben, im Bild nur auf Wunsch
+const GD_TYP = { person: "Person", ort: "Ort", organisation: "Organisation", projekt: "Projekt", fach: "Fach", vorlesung: "Vorlesung", literatur: "Literatur", konzept: "Begriff", vorliebe: "Vorliebe", ziel: "Ziel", termin: "Termin", aufgabe: "Aufgabe", ordner: "Ordner", datei: "Datei", regel: "Regel", ding: "Sonstiges" };
 function gdAnsicht() {
   const N = S.gd.netz, alle = Object.keys(N.knoten), grad = gdGrad();
   const kopf = h("div", { class: "zeile", style: "justify-content:space-between" },
@@ -262,10 +400,14 @@ function gdAnsicht() {
     onclick: () => { S.gd.aktiv = !S.gd.aktiv; ls.set("kt-ki-merken", S.gd.aktiv); render(); } }, ic(S.gd.aktiv ? "check" : "x"), "Neues merken");
   if (!alle.length) return h("section", { class: "blatt stapel gd-box", "data-k": "gd-box" }, kopf,
     h("p", { class: "klein leise" }, "Noch leer. Beim Chatten merkt sich die KI, was über dich wichtig ist, und verknüpft es. Nur du siehst es."), schalter);
-  const ids = [...alle].sort((a, b) => (grad[b] || 0) - (grad[a] || 0) || (N.knoten[b].t || 0) - (N.knoten[a].t || 0)).slice(0, 120), drin = new Set(ids);
+  // Im Bild nur der Teil mit Fabian (ab 5.26), Ordner und Dateien nur auf Wunsch. Was noch ohne Verbindung ist, steht darunter.
+  const { haupt } = gdTeile(), lose = alle.filter((id) => !haupt.has(id)).sort((a, b) => (N.knoten[b].t || 0) - (N.knoten[a].t || 0));
+  const arbeit = alle.filter((id) => GD_ARBEIT.has(N.knoten[id].typ)).length;
+  const { haupt: bild } = gdTeile(new Set(alle.filter((id) => haupt.has(id) && (S.gd.ordner || !GD_ARBEIT.has(N.knoten[id].typ)))));
+  const ids = [...bild].sort((a, b) => (grad[b] || 0) - (grad[a] || 0) || (N.knoten[b].t || 0) - (N.knoten[a].t || 0)).slice(0, 120), drin = new Set(ids);
   const kanten = N.kanten.filter((e) => drin.has(e.von) && drin.has(e.zu));
-  const gruppen = gdGruppen(ids, kanten), gliste = [...new Set(ids.map((id) => gruppen.get(id)))];
-  const farbe = (id) => GD_FARBEN[gliste.indexOf(gruppen.get(id)) % GD_FARBEN.length];
+  const { zu, faecher, farben } = gdFachFarben(ids, kanten);
+  const farbe = (id) => (zu.has(id) ? farben.get(zu.get(id)) : id === "fabian" ? "var(--tinte)" : "var(--tinte-3)");
   // Breite wie der Platz auf dem Bildschirm, damit die Schrift im Bild lesbar bleibt (Handy: schmal und höher)
   const platz = Math.max(300, Math.min(640, (($app && $app.clientWidth) || 640) - 40)), B = Math.round(platz), H = B < 500 ? 440 : 400;
   const sel = S.gd.offen && N.knoten[S.gd.offen] ? S.gd.offen : null;
@@ -291,6 +433,11 @@ function gdAnsicht() {
     (S.gd.pfad || []).filter((id) => N.knoten[id]).length > 1 ? h("div", { class: "gd-pfad", "data-k": "gd-pfad" }, h("span", { class: "mini leise" }, "Pfad:"),
       S.gd.pfad.filter((id) => N.knoten[id]).map((id, i, liste) => [h("button", { class: "ki-quelle" + (id === sel ? " an" : ""), type: "button", onclick: () => gdWaehle(id, true) }, N.knoten[id].n),
         i < liste.length - 1 ? h("span", { class: "mini leiser", "aria-hidden": "true" }, "›") : null])) : null,
+    faecher.length ? h("div", { class: "gd-legende mini leise", "data-k": "gd-legende" }, faecher.map((f) => h("span", null, h("i", { style: "background:" + farbe(f), "aria-hidden": "true" }), N.knoten[f].n)),
+      h("span", null, h("i", { style: "background:var(--tinte-3)", "aria-hidden": "true" }), "ohne Fach")) : null,
     h("div", { class: "chips" }, wichtig.map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-chip-" + id, onclick: () => gdWaehle(id === sel ? null : id, false) }, N.knoten[id].n))),
-    detail, schalter);
+    lose.length ? h("div", { class: "gd-lose", "data-k": "gd-lose" }, h("p", { class: "mini leise" }, mehrzahl(lose.length, "Knoten hat", "Knoten haben") + " noch keine Verbindung zum Netz. Antippen zeigt sie, dort kannst du sie vergessen."),
+      h("div", { class: "chips" }, lose.slice(0, 24).map((id) => h("button", { class: "ki-vorschlag gd-chip" + (id === sel ? " an" : ""), type: "button", "data-k": "gd-lose-" + id, onclick: () => gdWaehle(id === sel ? null : id, false) }, N.knoten[id].n)))) : null,
+    detail, h("div", { class: "zeile gd-schalter" }, schalter, arbeit ? h("button", { class: "ki-schalter", type: "button", "data-k": "gd-ordner", "aria-pressed": S.gd.ordner ? "true" : "false",
+      onclick: () => { S.gd.ordner = !S.gd.ordner; ls.set("kt-ki-ordner", S.gd.ordner); render(); } }, ic(S.gd.ordner ? "check" : "x"), "Ordner und Dateien (" + arbeit + ")") : null));
 }
