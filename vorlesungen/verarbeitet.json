@@ -558,6 +558,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-20T18:34"
+  },
+  "1hTi1TaROEgmrVE9rvpDZLFayc7_DHEZc": {
+   "name": "Sozialisation.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "einheit",
+   "nr": 7,
+   "titel": "Grundbegriffe: Sozialisation",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v07.json",
+    "material/sb2-v07.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-22T12:22"
   }
  }
 }

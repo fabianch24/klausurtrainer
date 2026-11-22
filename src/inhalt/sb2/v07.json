@@ -1,0 +1,454 @@
+{
+ "meta": {
+  "nr": 7,
+  "titel": "Grundbegriffe: Sozialisation",
+  "datum": "",
+  "datei": "Eingang/BW-A Sb2/Sozialisation.pdf",
+  "folien": 43,
+  "erstellt": "2026-11-22",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### 1. Grundidee und klassische Definition\n\nUnter **Persönlichkeit** wird die individuelle und einmalige Struktur von körperlichen sowie psychischen Merkmalen, Eigenschaften und Dispositionen verstanden (Wissen, Motive, Gefühle, Bedürfnisse, Handlungskompetenzen) (F5). **Persönlichkeitsentwicklung** bezeichnet die Veränderung wesentlicher Elemente dieser Struktur im Lebenslauf (F5).\n\n**Émile Durkheim** gilt als Begründer des Sozialisationskonzepts. Er verstand Sozialisation als „Vergesellschaftung der menschlichen Natur“ durch **Internalisierung** (Verinnerlichung) gesellschaftlicher Normen, damit das Individuum gesellschaftsfähig wird (F9–10).\n\n:::vergleich Grundbegriffe der Persönlichkeitsentwicklung (F40–41)\n# Erziehung\n- Gezielte und bewusste Einflüsse von „außen“ durch Erzieher:innen.\n# Bildung\n- Erlangung von Eigenständigkeit und Selbstbestimmung; wirkt v.a. von „innen“.\n# Sozialisation\n- Alle Einflüsse im Wechselspiel von „innen“ (Anlage) und „außen“ (Umwelt).\n:::\n\n### 2. Soziologische und psychologische Theorien\n\nSoziologische Theorien wählen als Ausgangspunkt die Gesellschaft, während psychologische Theorien vom Individuum ausgehen (F13–14).\n\n- **Homo sociologicus (Dahrendorf):** Der Mensch als Träger sozial vorgeformter Rollen. Eine **soziale Position** ist der Ort im Feld sozialer Beziehungen, eine **soziale Rolle** umfasst die gesellschaftlichen Ansprüche an Träger von Positionen (Rollenverhalten und Rollenattribute) (F15–16).\n- **Das Coleman-Boot:** Erklärung des Zusammenhangs von Makro-Ebene (gesellschaftliche Phänomene) und Mikro-Ebene (Individuum) über Logik der Situation, Logik der Selektion und Logik der Aggregation (F18).\n- **Soziales Lernen (Bandura):** Im Rocky-Experiment (1965) zeigte sich das Lernen am sozialen Modell. Kinder ahmen beobachtetes Verhalten vor allem dann spontan nach, wenn das Modell belohnt oder nicht bestraft wurde; bei Ankündigung einer eigenen Belohnung zeigen alle Gruppen eine hohe Nachahmung (F21–23).\n\n### 3. Modell der produktiven Realitätsverarbeitung (Hurrelmann & Bauer)\n\nSozialisation wird heute als lebenslanger Prozess verstanden, in dem sich die Persönlichkeit im Wechselspiel von **innerer Realität** (Körper, Psyche, Anlage) und **äußerer Realität** (soziale und physische Umwelt) entwickelt (F27–29).\n\n:::matrix Realitätsverarbeitung nach Hurrelmann & Bauer (F27–30)\n | Komponenten | Ziel / Prozess\nInnere Realität | Körperliche & psychische Dispositionen | Einklang von **Individuation**\nÄußere Realität | Soziale & physische Umwelt | und **gesellschaftlicher Integration** zur Sicherung der Ich-Identität\n:::\n\n### 4. Schule als Sozialisationskontext\n\n:::baum Sozialisationsinstanzen (F32–34)\nSozialisationsinstanzen\n  Primäre Instanzen :: Familie\n  Sekundäre Instanzen :: Bildungs- und Erziehungsinstitutionen (z. B. Kita, Grundschule, Hochschule)\n  Tertiäre Instanzen :: Freizeitorganisationen, Medien\n:::\n\nNeben dem offiziellen Bildungs- und Erziehungsauftrag wirkt in der Schule der **heimliche Lehrplan** (*hidden curriculum*): unintendierte Sozialisationseinflüsse wie das Einhalten sozialer Regeln und Routinen (Jackson, 1975) sowie Schülerstrategien wie das Unterdrücken von Spontanität oder das Vortäuschen von Aufmerksamkeit (F37–38).",
+ "karten": [
+  {
+   "id": "sb2-v7-k01",
+   "vl": 7,
+   "vorne": "Émile Durkheim",
+   "hinten": "Begründer des Sozialisationskonzepts; definiert Sozialisation als Vergesellschaftung der menschlichen Natur.",
+   "folie": "9–10"
+  },
+  {
+   "id": "sb2-v7-k02",
+   "vl": 7,
+   "vorne": "Internalisierung",
+   "hinten": "Verinnerlichung von gesellschaftlichen Normen durch das Individuum.",
+   "folie": 10,
+   "paar": [
+    "Internalisierung",
+    "Verinnerlichung von gesellschaftlichen Normen durch das Individuum."
+   ]
+  },
+  {
+   "id": "sb2-v7-k03",
+   "vl": 7,
+   "vorne": "Persönlichkeit",
+   "hinten": "Individuelle und einmalige Struktur körperlicher und psychischer Merkmale, Eigenschaften und Dispositionen.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v7-k04",
+   "vl": 7,
+   "vorne": "Persönlichkeitsentwicklung",
+   "hinten": "Veränderung wesentlicher Elemente der Persönlichkeitsstruktur im Verlauf des Lebens.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v7-k05",
+   "vl": 7,
+   "vorne": "Soziale Position (Dahrendorf)",
+   "hinten": "Ort in einem Feld sozialer Beziehungen.",
+   "folie": 15,
+   "paar": [
+    "Soziale Position (Dahrendorf)",
+    "Ort in einem Feld sozialer Beziehungen."
+   ]
+  },
+  {
+   "id": "sb2-v7-k06",
+   "vl": 7,
+   "vorne": "Soziale Rolle (Dahrendorf)",
+   "hinten": "Ansprüche der Gesellschaft an die Träger von Positionen.",
+   "folie": 15,
+   "paar": [
+    "Soziale Rolle (Dahrendorf)",
+    "Ansprüche der Gesellschaft an die Träger von Positionen."
+   ]
+  },
+  {
+   "id": "sb2-v7-k07",
+   "vl": 7,
+   "vorne": "Homo sociologicus",
+   "hinten": "Der Mensch als Träger sozial vorgeformter Rollen am Schnittpunkt von Einzelnem und Gesellschaft.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v7-k08",
+   "vl": 7,
+   "vorne": "Soziales Lernen (Bandura)",
+   "hinten": "Aneignung und Verarbeitung von Normen, Erwartungen und Regeln der Umwelt (Lernen am Modell).",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v7-k09",
+   "vl": 7,
+   "vorne": "Innere Realität (Hurrelmann & Bauer)",
+   "hinten": "Körperliche und psychische Dispositionen und Eigenschaften eines Menschen.",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v7-k10",
+   "vl": 7,
+   "vorne": "Äußere Realität (Hurrelmann & Bauer)",
+   "hinten": "Gegebenheiten der sozialen und physischen Umwelt.",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v7-k11",
+   "vl": 7,
+   "vorne": "Produktive Realitätsverarbeitung",
+   "hinten": "Aktive, dauerhafte und individuelle Auseinandersetzung mit der inneren und äußeren Realität.",
+   "folie": "27–29"
+  },
+  {
+   "id": "sb2-v7-k12",
+   "vl": 7,
+   "vorne": "Primäre Sozialisationsinstanz",
+   "hinten": "Familie.",
+   "folie": 32,
+   "paar": [
+    "Primäre Sozialisationsinstanz",
+    "Familie."
+   ]
+  },
+  {
+   "id": "sb2-v7-k13",
+   "vl": 7,
+   "vorne": "Sekundäre Sozialisationsinstanzen",
+   "hinten": "Speziell eingerichtete Bildungs- und Erziehungsinstitutionen mit explizitem Auftrag.",
+   "folie": "32–33"
+  },
+  {
+   "id": "sb2-v7-k14",
+   "vl": 7,
+   "vorne": "Tertiäre Sozialisationsinstanzen",
+   "hinten": "Freizeitorganisationen, Medien etc.",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v7-k15",
+   "vl": 7,
+   "vorne": "Heimlicher Lehrplan (hidden curriculum)",
+   "hinten": "Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen (z. B. Regeln, Routinen).",
+   "folie": 37
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb2-v7-f01",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Wer gilt gemäß den Vorlesungsfolien als Begründer des Sozialisationskonzepts?",
+   "antworten": [
+    "Émile Durkheim",
+    "Ralf Dahrendorf",
+    "Albert Bandura",
+    "Klaus Hurrelmann"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Émile Durkheim (1858–1917) wird auf Folie 9 explizit als Begründer des Sozialisationskonzepts bezeichnet.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v7-f02",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welche Instanz gehört laut Folie 32 zu den primären Sozialisationsinstanzen?",
+   "antworten": [
+    "Familie",
+    "Grundschule",
+    "Medien",
+    "Freizeitorganisationen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut der Übersicht auf Folie 32 stellt die Familie die primäre Sozialisationsinstanz dar.",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v7-f03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was unterscheidet den Begriff Erziehung vom Begriff Sozialisation nach Hurrelmann & Bauer?",
+   "antworten": [
+    "Erziehung umfasst gezielte, bewusste Einflüsse von außen, während Sozialisation alle wechselseitigen Einflüsse auf die Persönlichkeitsentwicklung umfasst.",
+    "Erziehung wirkt vor allem von innen, während Sozialisation ausschließlich von außen gesteuert wird.",
+    "Sozialisation meint nur den heimlichen Lehrplan, während Erziehung dem offiziellen Lehrplan entspricht.",
+    "Erziehung bezeichnet die Vergesellschaftung, während Sozialisation nur die individuelle Aneignung beschreibt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Erziehung fokussiert auf zielgerichtete Handlungen von Erzieher:innen (von außen), während Sozialisation das gesamte Wechselspiel von innerer Anlage und äußerer Umwelt beinhaltet (F40–41).",
+   "folie": "40–41"
+  },
+  {
+   "id": "sb2-v7-f04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie definiert Dahrendorf eine 'soziale Rolle' im Unterschied zu einer 'sozialen Position'?",
+   "antworten": [
+    "Eine soziale Rolle bezeichnet die gesellschaftlichen Ansprüche an die Träger von Positionen.",
+    "Eine soziale Rolle ist der geografische Ort einer Person in der Schulklasse.",
+    "Eine soziale Rolle beschreibt die einmalige individuelle Persönlichkeitsstruktur.",
+    "Eine soziale Rolle bezeichnet den Ort in einem Feld sozialer Beziehungen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Dahrendorf ist die Position der Ort im sozialen Beziehungsfeld, während die Rolle die Ansprüche der Gesellschaft an den Positionsträger definiert (F15).",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v7-f05",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist laut Hurrelmann & Bauer unter der 'produktiven Realitätsverarbeitung' zu verstehen?",
+   "antworten": [
+    "Die aktive und dauerhafte Auseinandersetzung des Individuums mit der inneren und äußeren Realität.",
+    "Das garantierte und fehlerfreie Gelingen aller schulischen Entwicklungsaufgaben.",
+    "Die passive Verinnerlichung gesellschaftlicher Normen ohne eigene Handlungsspielräume.",
+    "Die rein biologische Reifung der körperlichen Dispositionen im Lebenslauf."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Produktive Realitätsverarbeitung bedeutet aktive Aneignung und Gestaltung. Es heißt nicht automatisch 'erfolgreiche Verarbeitung' (F27–29).",
+   "folie": "27–29"
+  },
+  {
+   "id": "sb2-v7-f06",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welches Ergebnis zeigte sich beim Rocky-Experiment von Bandura in den Gruppen ohne angekündigte eigene Belohnung (spontanes Verhalten)?",
+   "antworten": [
+    "Kinder, die das bestrafte Modell sahen, zeigten spontan deutlich weniger Nachahmungshandlungen als die Gruppen mit belohntem oder unbestraftem Modell.",
+    "Alle Kinder imitierten das Modell vollkommen unabhängig von den beobachteten Konsequenzen in gleicher Häufigkeit.",
+    "Kinder imitierten das Modell nur dann, wenn das Modell im Film ausdrücklich bestraft wurde.",
+    "Mädchen zeigten in allen Versuchsbedingungen spontan mehr Aggressionen als Jungen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Spontan ohne eigene Belohnung ahmten Kinder das Verhalten seltener nach, wenn Rocky bestraft worden war (F23).",
+   "folie": "21–23"
+  },
+  {
+   "id": "sb2-v7-f07",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Lehrerin Frau Weber bemerkt, dass Schüler Jonas im Unterricht meldet und aufmerksam wirkt, obwohl er bei Nachfragen gesteht, gedanklich gar nicht beim Thema gewesen zu sein. Welches Konzept erklärt dieses Verhalten am besten?",
+   "antworten": [
+    "Heimlicher Lehrplan (*hidden curriculum*)",
+    "Allokationsfunktion der Schule",
+    "Primäre Sozialisation",
+    "Ökosystemischer Ansatz von Bronfenbrenner"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Vortäuschen von Aufmerksamkeit bzw. 'interessiert/aufmerksam wirken' gehört zu den Schülerstrategien des heimlichen Lehrplans (F37–38).",
+   "folie": "37–38"
+  },
+  {
+   "id": "sb2-v7-f08",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Grundschullehrer Herr Meier bereitet eine Unterweisung vor, bei der die Schülerinnen und Schüler lernen sollen, leise zu sein, wenn jemand anderes spricht. Émile Durkheim würde diesen Prozess primär wie deuten?",
+   "antworten": [
+    "Als Internalisierung gesellschaftlicher Normen zur Vergesellschaftung der menschlichen Natur.",
+    "Als Bildungsprozess zur reinen Entfaltung der inneren Selbstbestimmung.",
+    "Als Selektionslogik auf der Mikro-Ebene des Coleman-Boots.",
+    "Als tertiäre Sozialisationsinstanz innerhalb des Freizeitkontextes."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Durkheim versteht Erziehung/Sozialisation als Vergesellschaftung, bei der gesellschaftliche Normen verinnerlicht werden, um das Individuum gesellschaftsfähig zu machen (F10).",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v7-f09",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Grundschulkind bemüht sich aktiv darum, den Übergang vom Kindergarten in die Schule zu bewältigen, indem es eigene Lernstrategien entwickelt und sich an die Klassenregeln anpasst. Welcher Aspekt von Hurrelmanns Modell zeigt sich hier?",
+   "antworten": [
+    "Der Einklang von persönlicher Individuation und gesellschaftlicher Integration durch Entwicklungsaufgaben.",
+    "Die passive Übernahme fremder Rollenattribute ohne eigene Anpassungsleistung.",
+    "Die ausschließliche Ausrichtung an primären Sozialisationsinstanzen.",
+    "Der rein mechanische Vollzug des offiziellen Lehrplans ohne innere Realität."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Bewältigung von Entwicklungsaufgaben verlangt nach Hurrelmann & Bauer, persönliche Individuation und gesellschaftliche Integration in Einklang zu bringen (F27).",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v7-f10",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Frau Schmidt beobachtet, dass ihre Schülerinnen nach einer Sportstunde, in der die Gewinner besonders belohnt wurden, in der Pause Verhaltensweisen der Sieger nachahmen. Welcher theoretische Ansatz erklärt dies?",
+   "antworten": [
+    "Lernen am sozialen Modell (Bandura)",
+    "Homo sociologicus (Dahrendorf)",
+    "Sozialisation als reine Vergesellschaftung (Durkheim)",
+    "Tertiäre Sozialisation nach Zimmermann"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Banduras Experiment belegt das Aneignen von Verhalten durch Beobachtung eines belohnten Modells (F21–24).",
+   "folie": "21–24"
+  },
+  {
+   "id": "sb2-v7-f11",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Schüler entwickelt aufgrund anhaltend schlechter Noten Leistungsängstlichkeit und ein negatives Selbstkonzept. Auf welchen Zusammenhang weist dieser Befund hin?",
+   "antworten": [
+    "Unintendierte Einflüsse des Leistungsprinzips auf die Schülerpersönlichkeit.",
+    "Den offiziellen Bildungs- und Erziehungsauftrag der Grundschule.",
+    "Die gelungene Trennung von Qualifikationsfunktion und Wohlbefinden.",
+    "Die primäre Sozialisationsfunktion der Familie."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Leistungsprinzip kann unintendierte Nebenwirkungen auf Selbstkonzept, Selbstwirksamkeit und physisches/psychisches Wohlbefinden haben (F36).",
+   "folie": 36
+  },
+  {
+   "id": "sb2-v7-f12",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Student analysiert, wie gesellschaftliche Vorgaben zur Inklusion (Makro-Ebene) über die Handlungen von Lehrkräften (Mikro-Ebene) zu veränderten Teilhabechancen führen. Welches Modell dient hier als Grundstruktur?",
+   "antworten": [
+    "Das Coleman-Boot",
+    "Das Modell der primären Sozialisationsinstanz",
+    "Der Begriff des Homo sociologicus nach Dahrendorf",
+    "Das Bandura-Modell der stellvertretenden Bestrafung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Coleman-Boot erklärt den Zusammenhang von Makro-Phänomenen und Mikro-Handlungen von Individuen (F18).",
+   "folie": 18
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v7-a01",
+   "vl": 7,
+   "text": "Émile Durkheim verstand Sozialisation primär als Prozess der Vergesellschaftung der menschlichen Natur.",
+   "wahr": true,
+   "erklaerung": "Auf Folie 10 wird Durkheims Konzept explizit als „Vergesellschaftung der menschlichen Natur“ definiert.",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v7-a02",
+   "vl": 7,
+   "text": "Soziale Positionen und Rollen im Konzept des Homo sociologicus sind starr an konkrete Individuen gebunden.",
+   "wahr": false,
+   "erklaerung": "Soziale Positionen und Rollen sind eben nicht an konkrete Individuen gebunden (F16).",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v7-a03",
+   "vl": 7,
+   "text": "Nach Hurrelmann & Bauer bedeutet 'produktive Realitätsverarbeitung' stets, dass der Sozialisationsprozess erfolgreich verläuft.",
+   "wahr": false,
+   "erklaerung": "Produktive Verarbeitung bezeichnet die aktive Auseinandersetzung; sie heißt nicht automatisch 'erfolgreiche Verarbeitung' (F29).",
+   "folie": 29
+  },
+  {
+   "id": "sb2-v7-a04",
+   "vl": 7,
+   "text": "Im Rocky-Experiment von Bandura zeigte sich bei Ankündigung einer Belohnung in allen Filmende-Gruppen eine hohe Nachahmungsquote.",
+   "wahr": true,
+   "erklaerung": "Bei Ankündigung einer eigenen Belohnung (Positive Incentive) zeigten die Kinder in allen Bedingungen gleichmäßig hohe Verhaltensnachahmungen (F23).",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v7-a05",
+   "vl": 7,
+   "text": "Schulen und Hochschulen zählen im Sozialisationsmodell zu den primären Sozialisationsinstanzen.",
+   "wahr": false,
+   "erklaerung": "Bildungseinrichtungen wie Schulen und Hochschulen sind sekundäre Sozialisationsinstanzen; primäre Instanz ist die Familie (F32–34).",
+   "folie": "32–34"
+  },
+  {
+   "id": "sb2-v7-a06",
+   "vl": 7,
+   "text": "Der heimliche Lehrplan (*hidden curriculum*) beinhaltet schulische Einflüsse, die nicht im offiziellen Lehrplan verankert sind.",
+   "wahr": true,
+   "erklaerung": "Der heimliche Lehrplan bezeichnet unintendierte Einflüsse, soziale Regeln und Routinen außerhalb des offiziellen Lehrplans (F37).",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v7-a07",
+   "vl": 7,
+   "text": "Soziologische Theorien der Sozialisation nehmen das Individuum als primären Ausgangspunkt ihrer Analysen.",
+   "wahr": false,
+   "erklaerung": "Soziologische Theorien haben die Gesellschaft als Ausgangspunkt; psychologische Theorien starten beim Individuum (F13–14).",
+   "folie": "13–14"
+  },
+  {
+   "id": "sb2-v7-a08",
+   "vl": 7,
+   "text": "In der Sozialisationsforschung gab es ab den 1980er/1990er Jahren einen Paradigmenwechsel von der Strukturzentrierung zur Subjektzentrierung.",
+   "wahr": true,
+   "erklaerung": "Die Graphik auf Folie 25 veranschaulicht den Wandel von der Vergesellschaftung/Strukturzentrierung hin zur Individuation/Subjektzentrierung.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v7-a09",
+   "vl": 7,
+   "text": "Erziehung zeichnet sich im Gegensatz zu Sozialisation vor allem durch gezielte und bewusste Einflüsse von außen aus.",
+   "wahr": true,
+   "erklaerung": "Erziehung meint zielgerichtete Handlungen von Erzieher:innen (von außen), während Sozialisation das Gesamtsystem aller Einflüsse umfasst (F40–41).",
+   "folie": "40–41"
+  },
+  {
+   "id": "sb2-v7-a10",
+   "vl": 7,
+   "text": "Die Allokations- und Qualifikationsfunktion der Schule hat keinerlei Einfluss auf das Selbstkonzept von Schülerinnen und Schülern.",
+   "wahr": false,
+   "erklaerung": "Das Leistungsprinzip kann unintendierte Einflüsse auf das Selbstkonzept, die Selbstwirksamkeit und das Wohlbefinden haben (F36).",
+   "folie": 36
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb2-v7-r01",
+   "vl": 7,
+   "frage": "In welcher Reihenfolge verläuft die Erklärung eines Makro-Phänomens im Coleman-Boot?",
+   "schritte": [
+    "Gesellschaftliches Phänomen A (Makro-Ebene)",
+    "Bedingungen für das Individuum / Logik der Situation (Mikro-Ebene)",
+    "Handlung des Individuums / Logik der Selektion (Mikro-Ebene)",
+    "Gesellschaftliches Phänomen B / Logik der Aggregation (Makro-Ebene)"
+   ],
+   "erklaerung": "Das Coleman-Boot führt von Makro-Phänomen A über die Situation des Individuums zu dessen Handlung und von dort über Aggregation zum Makro-Phänomen B (F18).",
+   "folie": 18
+  }
+ ]
+}
