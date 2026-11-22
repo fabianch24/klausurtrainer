@@ -315,6 +315,11 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await page.click(k('rev-0')).catch(() => {}); await breit(page, 'Auswertung');
   await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.einheit');
   ok(true, '„Fehler jetzt üben“ startet und lässt sich abbrechen');
+  // Lernpaket für ChatGPT (ab 5.28): eine Datei mit Anleitung, unsicheren Fragen und allen Lektionen
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.click(k('lernpaket'))]);
+  const lp = require('fs').readFileSync(await dl.path(), 'utf8');
+  ok(dl.suggestedFilename() === 'Lernpaket Sprachwissenschaft.md' && /^# Lernpaket /.test(lp) && /Frag mich immer nur eine Sache/.test(lp) && /## Noch unsicher/.test(lp) && /### Übungsfragen/.test(lp) && /Lösung: [a-f]/.test(lp) && !/:::/.test(lp),
+    'Lernpaket für ChatGPT: Datei mit Anleitung, unsicheren Fragen und allen Lektionen (' + lp.length + ' Zeichen)');
   // Zurücksetzen: Lernstand weg, XP bleiben
   const xpVor = (await stand(page)).profil.tage;
   await page.click(k('infos')); await page.click(k('reset')); await page.click(k('reset-ja')); await page.waitForTimeout(400);

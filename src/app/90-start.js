@@ -9,6 +9,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   levelUp: (n) => { S.levelUp = n; render(); },
   aufNeues: () => aufNeuesPruefen(true),
   gd: { gdMerge, gdOrdnen, gdTeile, gdFachFarben, gdVorlesung }, // Gedächtnis-Ordnung (tests/test5.js)
+  lernpaket: lernpaketText,
 });
 (async () => {
   setzeThema();

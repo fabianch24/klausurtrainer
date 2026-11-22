@@ -84,6 +84,7 @@ const ICONS = {
   ordner: ["M3.5 6.5h6l2 2h9v10h-17z"],
   glocke: ["M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"],
   lupe: ["M15.5 10.5a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM14.2 14.2l5.3 5.3"],
+  teilen: ["M12 15V3.5M7.5 8 12 3.5 16.5 8M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6.5"],
 };
 function ic(name, cls) {
   const [d, voll] = ICONS[name] || ICONS.info;

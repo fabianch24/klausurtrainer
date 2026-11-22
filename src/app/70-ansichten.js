@@ -202,8 +202,52 @@ function viewPruefung(p) {
     }));
     out.push(h("section", { class: "einheit " + fachKlasse(p) }, kopfE, E.lektionen.length ? pfad : null));
   }
+  out.push(h("div", { class: "stapel lernpaket" }, knopf([ic("teilen"), "Lernpaket für ChatGPT"], () => lernpaketTeilen(p), "lernpaket", "zweit breit"),
+    h("p", { class: "mini leise" }, "Alle Lektionen als Datei, deine unsicheren Fragen zuerst.")));
   out.push(infoBox(p));
   return out;
+}
+// Lernpaket für ChatGPT (ab 5.28, Fabian lernt am liebsten mit ChatGPT): alles aus den Lektionen dieser Prüfung als eine Markdown-Datei,
+// immer auf dem neuesten Stand, mit Anleitung für den Lernpartner und den zuletzt falsch oder geraten beantworteten Fragen zuerst.
+const lernpaketHash = (t) => { // FNV-1a mit Durchmischung: jede Frage bekommt ihre eigene, feste Reihenfolge
+  let x = [...String(t)].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+  x ^= x >>> 16; x = Math.imul(x, 0x85ebca6b); x ^= x >>> 13; x = Math.imul(x, 0xc2b2ae35); x ^= x >>> 16; return x >>> 0;
+};
+const lernpaketLoesung = (d) => (d.antworten ? d.richtig.map((j) => d.antworten[j]).join(" / ") : d.wahr ? "wahr" : "falsch");
+function lernpaketText(p) {
+  const ms = modsVon(p), z = [], abc = "abcdefghij", heute = new Date(jetzt()).toLocaleDateString("de-DE");
+  const md = (t) => String(t || "").replace(/^:::[ \t]*[\w-]*[ \t]*(.*)$/gm, (_, x) => (x.trim() ? "**" + x.trim() + "**" : "")).replace(/\s::\s/g, ": ").replace(/\n{3,}/g, "\n\n").trim();
+  z.push("# Lernpaket " + p.titel + " (Stand " + heute + ")");
+  z.push("Du bist mein Lernpartner für die Klausur " + p.titel + (p.termin ? " (" + p.termin + ")" : "") + "." + (p.format ? " Format: " + p.format + "." : "")
+    + " Nutze nur dieses Material und kennzeichne eigene Ergänzungen. Frag mich immer nur eine Sache auf einmal und warte auf meine Antwort. Gib danach konkretes Feedback: was richtig war, was fehlt und wie eine bessere Antwort lautet."
+    + " Verrate die Lösung nicht, bevor ich es versucht habe. Fang mit meinen unsicheren Fragen an, passe die Schwierigkeit an und greif Themen, bei denen ich unsicher war, später wieder auf. Erkläre Schwieriges zuerst einfach und dann mit den Fachbegriffen.");
+  const unsicher = ms.flatMap((m) => [...(m.fragen || []), ...(m.aussagen || [])]).filter((d) => frageOffen(S.prog.fragen[d.id]));
+  if (unsicher.length) z.push("## Noch unsicher (zuletzt falsch oder geraten)\n" + unsicher.slice(0, 40).map((d) => "- " + (d.frage || d.text) + " Lösung: " + lernpaketLoesung(d)).join("\n"));
+  for (const m of ms) for (const v of m.vorlesungen || []) {
+    const zu = (feld) => (m[feld] || []).filter((d) => d.vl === v.nr), k = zu("karten"), f = zu("fragen"), a = zu("aussagen"), r = zu("reihen");
+    z.push("## " + teilName(m) + " · Vorlesung " + v.nr + ": " + v.titel);
+    if (v.recap) z.push("### Überblick\n" + md(v.recap));
+    if (k.length) z.push("### Karten\n" + k.map((d) => "- **" + d.vorne + "**: " + d.hinten).join("\n"));
+    if (f.length) z.push("### Übungsfragen\n" + f.map((d, i) => { // Antworten fest gemischt (gespeichert steht die richtige zuerst)
+      const o = d.antworten.map((_, j) => j).sort((x, y) => lernpaketHash(x + "|" + d.id) - lernpaketHash(y + "|" + d.id));
+      return (i + 1) + ". " + d.frage + "\n" + o.map((j, n) => "   " + abc[n] + ") " + d.antworten[j]).join("\n")
+        + "\n   Lösung: " + o.map((j, n) => (d.richtig.includes(j) ? abc[n] : "")).filter(Boolean).join(", ") + ". " + (d.erklaerung || "");
+    }).join("\n"));
+    if (a.length) z.push("### Wahr oder falsch\n" + a.map((d) => "- " + d.text + " Lösung: " + (d.wahr ? "wahr" : "falsch") + ". " + (d.erklaerung || "")).join("\n"));
+    if (r.length) z.push("### Reihenfolgen\n" + r.map((d) => "- " + d.frage + " " + d.schritte.join(" → ")).join("\n"));
+  }
+  return z.join("\n\n") + "\n";
+}
+// Am Handy über „Teilen“ direkt an die ChatGPT-App, sonst als Download
+async function lernpaketTeilen(p) {
+  const text = lernpaketText(p), name = "Lernpaket " + p.kurz + ".md";
+  try {
+    const datei = new File([text], name, { type: "text/plain" });
+    if (navigator.canShare && navigator.canShare({ files: [datei] })) { await navigator.share({ files: [datei], title: name }); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  const a = h("a", { href: URL.createObjectURL(new Blob([text], { type: "text/markdown" })), download: name, hidden: true });
+  document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  toast("Lernpaket gespeichert");
 }
 function infoBox(p) {
   const fragt = S.offen.reset === p.id;
