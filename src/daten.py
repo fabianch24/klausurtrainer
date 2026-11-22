@@ -22,6 +22,24 @@ def lade(pfad, name):
 # In den Quellen steht „F12“ für Folie 12. In der App steht das immer ausgeschrieben (Fabians Regel: keine Abkürzungen).
 FOLIE = re.compile(r"\bF(\d+(?:[–-]\d+)?)\b")
 TEXTFELDER = ("frage", "antworten", "erklaerung", "vorne", "hinten", "aussage", "schritte", "recap")
+# Nur Stoff, nicht die Veranstaltung (ab 5.27, Fabians Wunsch): In automatisch erstellten Einheiten fallen Fragen nach Aufbau, Ablauf oder
+# Organisation der Vorlesung weg, und Foliennummern verschwinden aus Fragen und Kartenvorderseiten (ohne die Folie nicht zu beantworten).
+# Gleiche Regeln beim Bauen neuer Einheiten in werkzeug/vorlesung/neu.mjs (ueberVorlesung, ohneFolie). OHNE: einzeln entschieden.
+_VL = r"(?:vorlesung|sitzung(?!\s+(?:des|der|eines|einer)\b)|veranstaltung|foliensatz|präsentation)"
+UEBER_VL = re.compile(r"\b" + _VL + r"\b[^.?!]{0,50}\b(?:aufbau|aufgebaut|gliederung|gliedert|ablauf|abläuft|vorgehen|beginnt|endet|zuerst|zuletzt|handzeichen)\b"
+                      r"|\b(?:aufbau|gliederung|ablauf|methodische vorgehen|handzeichen)\b[^.?!]{0,50}\b(?:der|dieser|in der) " + _VL, re.I)
+FOLIE_IM_TEXT = re.compile(r"\s*\((?:Folien?|F\.?)\s*\d+(?:\s*[–-]\s*\d+)?\)|\s+(?:laut|auf|siehe)\s+(?:der\s+)?Folie\s*\d+\b", re.I)
+FRAGEFELDER = ("frage", "vorne", "text", "antworten", "schritte", "paar")
+OHNE = {"sb2-v5-k09", "sb1-v6-r01"}  # Karte zu den Handzeichen der Vorlesung, Phasen des Planspiels in der Sitzung
+
+
+def stoff(d):
+    """Element ohne Foliennummern in den Fragefeldern, None, wenn es nach der Veranstaltung statt nach dem Stoff fragt."""
+    if d.get("id") in OHNE:
+        return None
+    rein = lambda v: FOLIE_IM_TEXT.sub("", v).strip() if isinstance(v, str) else [rein(y) for y in v] if isinstance(v, list) else v
+    d = {k: (rein(v) if k in FRAGEFELDER else v) for k, v in d.items()}
+    return None if UEBER_VL.search(d.get("frage") or d.get("vorne") or d.get("text") or "") else d
 
 
 def ausschreiben(x):
@@ -59,7 +77,7 @@ def modul(kz):
         if j["meta"].get("erstellt", "") > m["stand"]:
             m["stand"] = j["meta"]["erstellt"]
         for art in ("fragen", "karten", "aussagen", "reihen"):
-            m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in j.get(art, [])]
+            m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in filter(None, map(stoff, j.get(art, [])))]
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 

@@ -111,6 +111,14 @@ export function jsonAus(text) {
 }
 
 const text = (s, max) => (typeof s === "string" ? s.replace(/\s+/g, " ").trim().slice(0, max) : "");
+// Nur Stoff, nicht die Veranstaltung (ab 5.27, Fabians Wunsch): Fragen nach Aufbau, Ablauf oder Organisation der Vorlesung fallen weg,
+// Foliennummern verschwinden aus Fragen und Kartenvorderseiten (die Folie steht im Feld folie). Gleiche Regeln in src/daten.py.
+const VL = "(?:vorlesung|sitzung(?!\\s+(?:des|der|eines|einer)\\b)|veranstaltung|foliensatz|präsentation)";
+const UEBER_VL = new RegExp("\\b" + VL + "\\b[^.?!]{0,50}\\b(?:aufbau|aufgebaut|gliederung|gliedert|ablauf|abläuft|vorgehen|beginnt|endet|zuerst|zuletzt|handzeichen)\\b"
+  + "|\\b(?:aufbau|gliederung|ablauf|methodische vorgehen|handzeichen)\\b[^.?!]{0,50}\\b(?:der|dieser|in der) " + VL, "i");
+const FOLIE_IM_TEXT = /\s*\((?:Folien?|F\.?)\s*\d+(?:\s*[–-]\s*\d+)?\)|\s+(?:laut|auf|siehe)\s+(?:der\s+)?Folie\s*\d+\b/gi;
+export const ueberVorlesung = (t) => UEBER_VL.test(String(t || ""));
+export const ohneFolie = (t) => String(t || "").replace(FOLIE_IM_TEXT, "").trim();
 const ohneMarkdown = (s) => s.replace(/\*\*|\*|`/g, "").trim();
 
 // Folienangabe prüfen: "12", 12, "12-14", "12–14", "F12". Ergebnis: Zahl, "12–14" oder null.
@@ -161,16 +169,18 @@ export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
   const liste = (x) => (Array.isArray(x) ? x : []);
   const karten = [], fragen = [], aussagen = [], reihen = [];
   for (const k of liste(r.karten)) {
-    const vorne = text(k && k.vorne, 200), hinten = text(k && k.hinten, 500), f = folie(k && k.folie, folien);
+    const vorne = ohneFolie(text(k && k.vorne, 200)), hinten = text(k && k.hinten, 500), f = folie(k && k.folie, folien);
     if (!vorne || !hinten || f == null) { weg.push("Karte: " + (vorne || "leer")); continue; }
+    if (ueberVorlesung(vorne)) { weg.push("Über die Vorlesung: " + vorne.slice(0, 60)); continue; }
     const d = { id: id("k" + zwei(karten.length + 1)), vl: nr, vorne, hinten, folie: f };
     if (k.paar && ohneMarkdown(vorne).length <= 40 && ohneMarkdown(hinten).length <= 90) d.paar = [ohneMarkdown(vorne), ohneMarkdown(hinten)];
     karten.push(d);
   }
   const erlaubt = Array.isArray(format.optionen) && format.optionen.length ? format.optionen : [4, 5, 6];
   for (const q of liste(r.fragen)) {
-    const frage = text(q && q.frage, 700), erkl = text(q && q.erklaerung, 700), f = folie(q && q.folie, folien);
-    let richtig = liste(q && q.richtig).map((x) => text(x, 300)).filter(Boolean), falsch = liste(q && q.falsch).map((x) => text(x, 300)).filter(Boolean);
+    const frage = ohneFolie(text(q && q.frage, 700)), erkl = text(q && q.erklaerung, 700), f = folie(q && q.folie, folien);
+    if (ueberVorlesung(frage)) { weg.push("Über die Vorlesung: " + frage.slice(0, 60)); continue; }
+    let richtig = liste(q && q.richtig).map((x) => ohneFolie(text(x, 300))).filter(Boolean), falsch = liste(q && q.falsch).map((x) => ohneFolie(text(x, 300))).filter(Boolean);
     falsch = falsch.filter((x) => !richtig.includes(x));
     if (format.einfach) richtig = richtig.slice(0, richtig.length === 1 ? 1 : 0);
     const max = Math.max(...erlaubt);
@@ -181,13 +191,15 @@ export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
     fragen.push({ id: id("f" + zwei(fragen.length + 1)), vl: nr, stufe, frage, antworten, richtig: richtig.map((_, i) => i), mehrfach: richtig.length > 1, erklaerung: erkl, folie: f });
   }
   for (const a of liste(r.aussagen)) {
-    const t = text(a && a.text, 400), erkl = text(a && a.erklaerung, 600), f = folie(a && a.folie, folien);
+    const t = ohneFolie(text(a && a.text, 400)), erkl = text(a && a.erklaerung, 600), f = folie(a && a.folie, folien);
+    if (ueberVorlesung(t)) { weg.push("Über die Vorlesung: " + t.slice(0, 60)); continue; }
     const wahr = a && (a.wahr === true || a.wahr === "true" || a.wahr === "wahr") ? true : a && (a.wahr === false || a.wahr === "false" || a.wahr === "falsch") ? false : null;
     if (!t || !erkl || f == null || wahr === null) { weg.push("Aussage: " + (t || "leer").slice(0, 60)); continue; }
     aussagen.push({ id: id("a" + zwei(aussagen.length + 1)), vl: nr, text: t, wahr, erklaerung: erkl, folie: f });
   }
   for (const s of liste(r.reihen)) {
-    const frage = text(s && s.frage, 300), schritte = liste(s && s.schritte).map((x) => text(x, 200)).filter(Boolean), erkl = text(s && s.erklaerung, 600), f = folie(s && s.folie, folien);
+    const frage = ohneFolie(text(s && s.frage, 300)), schritte = liste(s && s.schritte).map((x) => ohneFolie(text(x, 200))).filter(Boolean), erkl = text(s && s.erklaerung, 600), f = folie(s && s.folie, folien);
+    if (ueberVorlesung(frage)) { weg.push("Über die Vorlesung: " + frage.slice(0, 60)); continue; }
     if (!frage || !erkl || f == null || schritte.length < 3 || schritte.length > 8 || new Set(schritte).size !== schritte.length) { weg.push("Reihenfolge: " + (frage || "leer").slice(0, 60)); continue; }
     reihen.push({ id: id("r" + zwei(reihen.length + 1)), vl: nr, frage, schritte, erklaerung: erkl, folie: f });
   }
@@ -231,6 +243,7 @@ Regeln:
 5. Fragestamm so, dass man die Antwort selbst erinnern kann („Welches Prinzip zeigt sich hier?“). Erklärung: ein bis zwei Sätze, warum die Lösung stimmt und warum die verlockendste falsche Antwort nicht stimmt.
 6. Fachbegriffe genau wie auf den Folien. Mehrdeutige Begriffe auseinanderhalten (Wort: Wortform, syntaktisches Wort, Lexem; Laut: Phon, Phonem; Buchstabe: Graph, Graphem).
 7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Jede andere Abkürzung beim ersten Auftreten in jeder Karte, Frage, Aussage und im Überblick ausschreiben, z. B. „IGLU (Internationale Grundschul-Lese-Untersuchung)“; steht die Langform nicht auf den Folien, die Abkürzung nur benutzen, wenn sie allgemein bekannt ist. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
+8. Nur Stoff, nicht die Veranstaltung: keine Karten, Fragen oder Reihenfolgen zu Aufbau, Gliederung oder Ablauf der Vorlesung, zu Handzeichen, Übungen, Spielen oder Aufgaben in der Sitzung, zu Terminen oder Organisation. Das kann man ohne die Folie nicht wissen, und es hat nichts mit dem Beruf zu tun. Keine Foliennummern in Fragen, Karten und Aussagen (die Folie steht nur im Feld "folie").
 Gib NUR ein JSON-Objekt zurück.`;
 
 function erzeugenAuftrag(modul, nr, titel, folien) {
@@ -282,7 +295,7 @@ Folien:
 `;
 }
 const EINORDNEN = `Du ordnest eine PDF-Datei aus einem Uni-Kurs ein. Gib NUR ein JSON-Objekt zurück.`;
-const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas?
+const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas? Fragt ein Element nach Aufbau, Ablauf oder Organisation der Vorlesung statt nach dem Stoff, ist das auch ein Problem (urteil "unbelegt", grund "Veranstaltung").
 Gib NUR JSON zurück: {"probleme": [{"id": "f03", "urteil": "falsch" | "unbelegt" | "mehrdeutig", "grund": "kurz"}]}. Nenne nur Elemente mit echtem Problem. Ist alles in Ordnung: {"probleme": []}.`;
 
 /* ---------- Modelle ---------- */

@@ -32,6 +32,14 @@ const fw1 = V.baueEinheit(roh(), { kz: "fw1", nr: 6, folien: 12, format: { optio
 ok(fw1.genug && fw1.einheit.karten.length === 10 && fw1.einheit.karten[0].id === "fw1-v6-k01" && fw1.einheit.karten[0].paar && !fw1.einheit.karten[7].paar, "Karten mit IDs und Zuordnungspaaren");
 ok(fw1.einheit.fragen[0].antworten.length === 5 && fw1.einheit.fragen[0].mehrfach && fw1.einheit.fragen[1].richtig.join() === "0" && fw1.einheit.fragen[0].folie === "5–6", "Fragen: richtige Antworten zuerst, mehrere erlaubt (Sprachwissenschaft)");
 ok(fw1.einheit.reihen.length === 1 && fw1.weg.some((w) => /Reihenfolge: Zu kurz/.test(w)), "Kaputte Reihenfolge wird verworfen");
+// Nur Stoff, nicht die Veranstaltung (ab 5.27)
+ok(V.ueberVorlesung("In welcher Reihenfolge folgt das methodische Vorgehen der Vorlesung?") && V.ueberVorlesung("Was signalisiert das Handzeichen „Hand hoch“ in der Vorlesung?") && V.ueberVorlesung("Welches Thema behandelt die Vorlesung zuerst?")
+  && !V.ueberVorlesung("Bringe die Speicher in die Reihenfolge, in der eine Information sie durchläuft.") && !V.ueberVorlesung("Welche Aussage zur Metakognition trifft laut Vorlesung zu?") && !V.ueberVorlesung("In der Sitzung des Förderausschusses beginnt die Lehrerin mit dem Gutachten. Was folgt?"),
+  "Fragen über die Vorlesung selbst werden erkannt, Stofffragen und Fallbeispiele nicht");
+ok(V.ohneFolie("Welche Instanz gehört laut Folie 32 zu den primären Sozialisationsinstanzen?") === "Welche Instanz gehört zu den primären Sozialisationsinstanzen?" && V.ohneFolie("Sozialisation (Folie 24)") === "Sozialisation" && V.ohneFolie("Bildungsideal (F. 15)") === "Bildungsideal", "Foliennummern verschwinden aus Fragen und Karten");
+const meta = roh(); meta.reihen.push({ frage: "In welcher Reihenfolge folgt das methodische Vorgehen der Vorlesung?", schritte: ["a", "b", "c"], erklaerung: "x", folie: 3 }); meta.karten[0].vorne = "Begriff 0 (Folie 3)";
+const mm = V.baueEinheit(meta, { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
+ok(mm.einheit.reihen.length === 1 && mm.weg.some((w) => /Über die Vorlesung/.test(w)) && mm.einheit.karten[0].vorne === "Begriff 0", "Einheit: Fragen über die Vorlesung fallen weg, Foliennummern verschwinden");
 const fd1 = V.baueEinheit(roh(), { kz: "fd1", nr: 5, folien: 12, format: { optionen: [4], einfach: true } });
 ok(fd1.einheit.fragen.length === 7 && fd1.einheit.fragen.every((q) => q.antworten.length === 4 && q.richtig.length === 1 && !q.mehrfach), "Literaturdidaktik: genau 4 Antworten, eine richtig");
 ok(!V.baueEinheit(roh(3, 2, 1), { kz: "fw1", nr: 6, folien: 12 }).genug, "Zu wenig Aufgaben wird erkannt");
