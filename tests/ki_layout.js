@@ -56,6 +56,9 @@ function zustand({ stufe, art, LANG }) {
   if (art === 'werk') S.ki.chat = S.ki.werk.map((n) => ({ ...n, bereich: 'website' })); // ein Verlauf für alles (ab 5.13)
   if (art === 'allg') S.ki.chat = S.ki.allg.map((n) => ({ ...n, bereich: 'allgemein' }));
   if (art === 'chat') S.ki.chat.push({ r: 'k', bereich: 'lernen', modus: 'gruendlich', t: 'Antwort mit kaputter Quelle.', stellen: [{ nr: 1, name: '' }], spur: [{ rolle: 'Antwort' }] });
+  // Laufende Abfrage mit Bewertung (ab 5.29): Leiste über der Eingabe, Marke an der Antwort, Markierungen unsichtbar
+  S.ki.abfrage = art === 'chat' && stufe === 'voll' ? { pid: 'fw1', mid: null, nr: 3, wo: 'Sprachwissenschaft, Vorlesung 3 (Phonologie I)', t: Date.now(), gefragt: [], gebucht: [], stand: { richtig: 2, teilweise: 1, falsch: 1 } } : null;
+  if (S.ki.abfrage) S.ki.chat.push({ r: 'k', bereich: 'lernen', modus: 'gruendlich', bewertung: 'teilweise', t: 'Fast: Phoneme unterscheiden Bedeutungen, es fehlt aber das **Minimalpaar** als Nachweis.\n[[bewertung: teilweise; id: fw1-v3-01]]\nNächste Frage: Was ist ein Allophon?\n[[frage: fw1-v3-02]]', stellen: [], spur: [{ rolle: 'Antwort' }] });
   S.ki.info = art === 'info'; S.ki.test = art === 'info' ? { 'gemini-lite': { ok: true, ms: 720 }, 'groq-gpt': { ok: false, fehler: 'limit' } } : null;
   S.ki.entwurf = art === 'leer' ? '' : 'Eine angefangene Frage, die etwas länger ist und in der Eingabe umbrechen muss, damit man sieht, ob alles passt.';
   window.__routing = [];
@@ -69,6 +72,7 @@ function zustand({ stufe, art, LANG }) {
   }
   kt.geh('ki');
   document.querySelectorAll('.ki-fuss').forEach((d) => { d.open = true; });
+  if (S.ki.abfrage && (!document.querySelector('[data-k="ki-abfrage"]') || !document.querySelector('[data-k="ki-bewertung"]') || document.body.innerText.includes('[['))) window.__routing.push('Abfrage: Leiste, Marke oder versteckte Markierungen fehlen');
   return { routing: window.__routing || [], funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth, reiter: document.querySelectorAll('#tabs .tab').length, aktiv: (document.querySelector('#tabs [aria-current="page"]') || {}).textContent || '' };
 }
 (async () => {

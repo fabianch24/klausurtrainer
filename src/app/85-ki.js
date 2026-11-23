@@ -88,6 +88,52 @@ async function kiStatusLaden(erzwingen) {
     if (vorher !== kiSichtbar() || (S.ansicht || {}).name === "ki") renderWennRuhig();
   } catch (e) { /* Zentrale nicht erreichbar (zum Beispiel in einer lokalen Kopie): Es bleibt beim letzten Stand. */ }
 }
+// Üben mit der KI (ab 5.29, Fabian lernt jetzt mit der KI der Website statt mit ChatGPT): Abfrage zu einer Prüfung oder Vorlesung. Die App
+// gibt die schwachen Stellen mit (zuletzt falsch oder geraten, dann fällig, dann neu). Die KI fragt sie offen ab und markiert Frage und
+// Bewertung mit [[frage: id]] und [[bewertung: richtig|teilweise|falsch; id: …]]. Die App blendet das aus, zeigt eine Marke und bucht
+// die Bewertung in den Lernstand wie eine Antwort in der Lektion (Richtig gibt Punkte).
+const KI_MARKE = /\s*\[\[(frage|bewertung):\s*([^\]]*)\]\]/g;
+const kiOhneMarken = (t) => String(t || "").replace(KI_MARKE, "").trim();
+const kiMarken = (t) => (String(t || "").match(KI_MARKE) || []).map((x) => x.trim());
+const KI_BEWERTUNG = { richtig: ["gruen", "Richtig"], teilweise: ["gelb", "Teilweise richtig"], falsch: ["rot", "Falsch"] };
+function kiSchwaechen() {
+  const a = S.ki.abfrage, p = a && (S.index.pruefungen || []).find((x) => x.id === a.pid); if (!p) return [];
+  const rang = (d) => { const e = S.prog.fragen[d.id]; return frageOffen(e) ? 0 : !e ? 2 : frageFaellig(e) ? 1 : 3; };
+  return modsVon(p).filter((m) => !a.mid || m.id === a.mid).flatMap((m) => [...(m.fragen || []), ...(m.aussagen || [])])
+    .filter((d) => (a.nr == null || d.vl === a.nr) && !a.gefragt.includes(d.id) && rang(d) < 3)
+    .map((d) => [rang(d), lernpaketHash(d.id + a.t), d]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).slice(0, 10)
+    .map(([, , d]) => "- [" + d.id + "] " + (d.frage || d.text) + " | Lösung: " + lernpaketLoesung(d) + (d.erklaerung ? " | " + d.erklaerung.slice(0, 160) : ""));
+}
+function kiUeben(p, mid, nr) {
+  const m = mid && S.module[mid], wo = p.kurz + (m && modsVon(p).length > 1 ? ", " + teilName(m, true) : "") + (nr ? ", Vorlesung " + nr : "");
+  S.ki.abfrage = { pid: p.id, mid: mid || null, nr: nr || null, wo, t: jetzt(), gefragt: [], gebucht: [], stand: { richtig: 0, teilweise: 0, falsch: 0 } };
+  if (!["auto", "lernen"].includes(S.ki.bwahl)) S.ki.bwahl = "auto";
+  geh("ki"); kiSenden("Frag mich ab: " + wo + ". Fang mit meinen schwachen Stellen an.");
+}
+function kiBuchen(text) {
+  const a = S.ki.abfrage; let bewertung = null;
+  for (const [, art, wert] of String(text || "").matchAll(/\[\[(frage|bewertung):\s*([^\]]*)\]\]/g)) {
+    const id = (/id:\s*([\w-]+)/.exec(wert) || /^\s*([\w]+-[\w-]+)\s*$/.exec(wert) || [])[1], it = id && S.items[id];
+    if (art === "bewertung") {
+      const b = /teilweise/i.test(wert) ? "teilweise" : /falsch/i.test(wert) ? "falsch" : /richtig/i.test(wert) ? "richtig" : null;
+      if (!b) continue;
+      bewertung = b; a.stand[b]++;
+      if (it && (it.typ === "f" || it.typ === "a") && !a.gebucht.includes(id)) { // wie eine Antwort in der Lektion, nur einmal je Abfrage
+        const e = S.prog.fragen[id] || { n: 0, r: 0, l: 0, t: 0, s: 0 }, ok = b === "richtig";
+        S.prog.fragen[id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: ok ? folgeF(e) + 1 : 0 };
+        a.gebucht.push(id); if (ok) buche(XP.frage, { f: 1 });
+        speichern(new Set([modulVon(id)]), false, ok);
+      }
+    }
+    if (it && !a.gefragt.includes(id)) a.gefragt.push(id);
+  }
+  return bewertung ? { bewertung } : {};
+}
+function kiAbfrageLeiste() {
+  const a = S.ki.abfrage, n = a.stand.richtig + a.stand.teilweise + a.stand.falsch;
+  return h("div", { class: "ki-abfrage", "data-k": "ki-abfrage", title: a.wo }, h("span", { class: "klein dehn" }, h("strong", null, "Abfrage"), " · " + (n ? a.stand.richtig + " von " + n + " richtig" : a.wo)),
+    h("button", { class: "text-knopf", type: "button", "data-k": "ki-abfrage-ende", onclick: () => { S.ki.abfrage = null; render(); } }, "Beenden"));
+}
 // Kurzer Lernstand für Fragen wie „Was soll ich heute lernen?“. Nur bei solchen Fragen: sonst erzählt das Modell Datum und Tage bis zur Klausur.
 const KI_PLANFRAGE = /lern(en|plan|stand)|heute|morgen|woche|wiederhol|klausur|prüfung|termin|wie viel|wann|fortschritt|schaffe/i;
 function kiLernstand() {
@@ -110,7 +156,8 @@ async function kiSenden(text) {
   const merke = (rolle, r) => spur.push({ rolle, name: r.von.name, anbieter: r.von.anbieter, ms: r.ms });
   // Verlauf nur aus demselben Bereich, sonst verwechselt das Modell Website-Wünsche mit Fachfragen
   const verlauf = () => liste.slice(0, -1).filter((n) => (n.r === "n" || n.r === "k") && kiNBereich(n) === bereich).slice(-8).map((n) => ({ r: n.r, t: n.t.slice(0, 1500) }));
-  const basis = () => ({ frage, verlauf: verlauf(), ...(vorname ? { name: vorname } : {}), ...(bereich !== "lernen" ? { bereich } : {}) });
+  const ab = S.ki.abfrage && jetzt() - S.ki.abfrage.t < 3 * 3600000 ? S.ki.abfrage : null; // laufende Abfrage (ab 5.29)
+  const basis = () => ({ frage, verlauf: verlauf(), ...(vorname ? { name: vorname } : {}), ...(bereich !== "lernen" ? { bereich } : ab ? { schwaechen: kiSchwaechen().join("\n") } : {}) });
   const allgemein = async () => {
     const suche = S.ki.websuche || KI_AKTUELL.test(frage);
     zeige(suche ? "Suche im Web" : "Antwort wird geschrieben");
@@ -153,27 +200,28 @@ async function kiSenden(text) {
           merke("Antwort", a); Object.assign(aus, { t: a.text, gekuerzt: !!a.gekuerzt, ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) });
           if (p.plan.aufgabe !== "allgemein" && modus !== "schnell") { // „Gründlich“ heißt immer mit Prüfer (die Zentrale setzt pruefen zu oft auf false)
             zeige("Ein zweites Modell prüft");
-            const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: a.text, von: a.von.id, plan: p.plan, verlauf: mit.verlauf, ...(bereich === "website" ? { bereich } : {}) }; // Verlauf auch beim Lernen (ab 5.23)
+            const pd = { was: "pruefung", frage, stellen: mit.stellen, antwort: kiOhneMarken(a.text), von: a.von.id, plan: p.plan, verlauf: mit.verlauf, ...(bereich === "website" ? { bereich } : {}) }; // Verlauf auch beim Lernen (ab 5.23)
             let pr = await kiMitAusweichen(pd).catch(() => null);
             if (pr && pr.urteil === "unklar") pr = await kiRuf({ ...pd, ohne: [pr.von.id] }).catch(() => pr);
             if (pr && pr.urteil !== "unklar") {
               merke("Prüfung", pr); Object.assign(aus, { urteil: pr.urteil, hinweise: pr.hinweise || [] });
               if (pr.urteil === "fehler") {
                 zeige("Antwort wird verbessert");
-                const k = await kiMitAusweichen({ was: "korrektur", ...mit, antwort: a.text, hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
-                if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text, verbessert: true, gekuerzt: !!k.gekuerzt }); }
+                const k = await kiMitAusweichen({ was: "korrektur", ...mit, antwort: kiOhneMarken(a.text), hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
+                if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text + (kiMarken(k.text).length ? "" : kiMarken(a.text).map((x) => "\n" + x).join("")), verbessert: true, gekuerzt: !!k.gekuerzt }); }
               }
             }
           }
         }
       }
     }
+    if (ab && bereich === "lernen" && aus.t) Object.assign(aus, kiBuchen(aus.t));
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
     // Gedächtnis nebenher (ab 5.26 erst mit dem neuesten Stand aus Firestore, sonst überschreibt eine alte Kopie im Browser, was Claude aufgeräumt hat)
     if (kiVoll() && S.gd.aktiv) (async () => {
       await gdLaden();
-      if (aus.t) gdAktivieren(frage + "\n" + aus.t); // genutzte Verbindungen werden stärker
-      if (bereich !== "website") kiMerken(frage, aus.t, aus.stellen);
+      if (aus.t) gdAktivieren(frage + "\n" + kiOhneMarken(aus.t)); // genutzte Verbindungen werden stärker
+      if (bereich !== "website") kiMerken(frage, kiOhneMarken(aus.t), aus.stellen);
     })();
   } catch (e) {
     liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
@@ -206,7 +254,7 @@ async function kiPruefstand() {
   [S.ki.bwahl, S.ki.mwahl] = vorher;
   S.ki.chat.push({ r: "s", t: "Prüfstand: " + gut + " von " + KI_PRUEFSTAND.length + " Aufgaben richtig gelöst." }); kiSichern(); kiZeichne(true);
 }
-function kiNeu() { if (S.ki.laeuft) return; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; kiSichern(); render(); }
+function kiNeu() { if (S.ki.laeuft) return; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.abfrage = null; kiSichern(); render(); }
 // Gedächtnis: Die Zentrale schlägt Knoten und Kanten vor, die App führt sie zusammen. Läuft nebenher, Fehler bleiben still.
 async function kiMerken(frage, antwort, stellen) { // stellen: Quellen der Antwort, damit neue Begriffe an ihrer Vorlesung hängen (ab 5.26)
   try {
@@ -320,7 +368,8 @@ function kiAntwort(n) {
     : n.urteil === "kleinigkeit" ? ["", "Geprüft, mit Hinweis"] : n.urteil === "fehler" ? ["rot", "Prüfer hat Zweifel"] : ["leer", "Ungeprüft"];
   const offeneHinweise = !n.verbessert && (n.urteil === "kleinigkeit" || n.urteil === "fehler") ? n.hinweise || [] : [];
   return h("article", { class: "ki-antwort blatt" },
-    kiMd(n.t, n),
+    n.bewertung && KI_BEWERTUNG[n.bewertung] ? h("span", { class: "marker " + KI_BEWERTUNG[n.bewertung][0], "data-k": "ki-bewertung" }, KI_BEWERTUNG[n.bewertung][1]) : null,
+    kiMd(kiOhneMarken(n.t), n),
     offeneHinweise.length ? h("details", { class: "ki-hinweis" }, h("summary", null, "Hinweis des Prüfers"), h("p", null, offeneHinweise.join(" "))) : null,
     n.werk && /###\s*Ziel/.test(n.t) ? h("div", { class: "aktionen-zeile" }, h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-kopieren", onclick: (ev) => kiKopieren(ev.currentTarget, n.t) }, "Auftrag kopieren"),
       n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen")
@@ -413,6 +462,6 @@ function viewKi() {
   if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
   return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
-    h("form", { class: "ki-eingabe", "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, feld,
+    h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
       h("button", { class: "knopf ki-los", type: "submit", "data-k": "ki-senden", "aria-label": "Senden", disabled: !!S.ki.laeuft }, ic("pfeil-r")))];
 }

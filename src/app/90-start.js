@@ -10,6 +10,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   aufNeues: () => aufNeuesPruefen(true),
   gd: { gdMerge, gdOrdnen, gdTeile, gdFachFarben, gdVorlesung }, // Gedächtnis-Ordnung (tests/test5.js)
   lernpaket: lernpaketText,
+  ki: { kiSchwaechen, kiBuchen, kiOhneMarken }, // Üben mit der KI (tests/test5.js)
 });
 (async () => {
   setzeThema();

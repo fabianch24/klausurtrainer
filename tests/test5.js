@@ -316,13 +316,25 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.einheit');
   ok(true, '„Fehler jetzt üben“ startet und lässt sich abbrechen');
   // Lernpaket für ChatGPT (ab 5.28): eine Datei mit Anleitung, unsicheren Fragen und allen Lektionen
+  await page.click(k('infos')); // das Lernpaket steht ab 5.29 unter „Infos zur Prüfung“
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click(k('lernpaket'))]);
   const lp = require('fs').readFileSync(await dl.path(), 'utf8');
   ok(dl.suggestedFilename() === 'Lernpaket Sprachwissenschaft.md' && /^# Lernpaket /.test(lp) && /Frag mich immer nur eine Sache/.test(lp) && /## Noch unsicher/.test(lp) && /### Übungsfragen/.test(lp) && /Lösung: [a-f]/.test(lp) && !/:::/.test(lp),
     'Lernpaket für ChatGPT: Datei mit Anleitung, unsicheren Fragen und allen Lektionen (' + lp.length + ' Zeichen)');
+  // Üben mit der KI (ab 5.29): schwache Stellen zuerst, die Bewertung der KI wird gebucht, Markierungen sieht man nicht
+  const kb = await page.evaluate(() => {
+    const { S, ki } = window.__kt, alt = JSON.stringify(S.prog.fragen);
+    S.ki.abfrage = { pid: 'fw1', mid: null, nr: 1, wo: 'Sprachwissenschaft, Vorlesung 1', t: 1, gefragt: [], gebucht: [], stand: { richtig: 0, teilweise: 0, falsch: 0 } };
+    const liste = ki.kiSchwaechen(), id = liste[0].match(/\[([\w-]+)\]/)[1], zwei = liste[1].match(/\[([\w-]+)\]/)[1], vorher = (S.prog.fragen[id] || { n: 0 }).n;
+    const b = ki.kiBuchen('Fast. Es fehlt der Fachbegriff.\n[[bewertung: falsch; id: ' + id + ']]\nNächste Frage …\n[[frage: ' + zwei + ']]');
+    const e = S.prog.fragen[id], r = { n: liste.length, erste: /^- \[fw1-v1-/.test(liste[0]) && / \| Lösung: /.test(liste[0]), bew: b.bewertung, gebucht: !!e && e.l === 0 && e.n === vorher + 1,
+      gefragt: S.ki.abfrage.gefragt.length, falsch: S.ki.abfrage.stand.falsch, sauber: ki.kiOhneMarken('A\n[[frage: fw1-v1-02]]') === 'A' };
+    S.prog.fragen = JSON.parse(alt); S.ki.abfrage = null; return r;
+  });
+  ok(kb.n > 1 && kb.erste && kb.bew === 'falsch' && kb.gebucht && kb.gefragt === 2 && kb.falsch === 1 && kb.sauber, 'Üben mit der KI: schwache Stellen zuerst, Bewertung wird gebucht, Markierungen unsichtbar (' + JSON.stringify(kb) + ')');
   // Zurücksetzen: Lernstand weg, XP bleiben
   const xpVor = (await stand(page)).profil.tage;
-  await page.click(k('infos')); await page.click(k('reset')); await page.click(k('reset-ja')); await page.waitForTimeout(400);
+  await page.click(k('reset')); await page.click(k('reset-ja')); await page.waitForTimeout(400);
   st = await stand(page);
   ok(!Object.keys(st.prog.karten).length && !Object.keys(st.prog.lekt).length && Object.keys(st.profil.tage).length === Object.keys(xpVor).length, 'Zurücksetzen löscht Karten und Lernpfad, XP und Tage bleiben');
   ok(levelUps.every((x, i) => !i || x > levelUps[i - 1]), 'Jedes Level wurde höchstens einmal gefeiert (' + levelUps.join(', ') + ')');

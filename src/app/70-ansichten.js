@@ -202,8 +202,9 @@ function viewPruefung(p) {
     }));
     out.push(h("section", { class: "einheit " + fachKlasse(p) }, kopfE, E.lektionen.length ? pfad : null));
   }
-  out.push(h("div", { class: "stapel lernpaket" }, knopf([ic("teilen"), "Lernpaket für ChatGPT"], () => lernpaketTeilen(p), "lernpaket", "zweit breit"),
-    h("p", { class: "mini leise" }, "Alle Lektionen als Datei, deine unsicheren Fragen zuerst.")));
+  // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
+  if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
+    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand.")));
   out.push(infoBox(p));
   return out;
 }
@@ -256,6 +257,7 @@ function infoBox(p) {
     h("div", { class: "stapel klein" },
       h("p", null, h("strong", null, "Termin: "), p.termin), h("p", null, h("strong", null, "Format: "), p.format),
       h("ul", null, (p.details || []).map((t) => h("li", null, t))),
+      modsVon(p).length ? h("button", { class: "text-knopf", type: "button", "data-k": "lernpaket", onclick: () => lernpaketTeilen(p) }, "Lernpaket für ChatGPT herunterladen") : null,
       modsVon(p).length ? (fragt
         ? h("div", { class: "nachfrage" }, h("strong", null, "Lernstand für " + p.kurz + " wirklich löschen?"), h("span", { class: "leise" }, "Karten, Aufgaben und Lernpfad dieser Prüfung fangen von vorn an. XP, Serie und Stempel bleiben."),
             h("div", { class: "zeile" }, knopf("Ja, zurücksetzen", () => { S.offen.reset = null; zuruecksetzen(p); }, "reset-ja", "klein rot"), knopf("Abbrechen", () => { S.offen.reset = null; render(); }, "reset-nein", "klein zweit")))
@@ -271,7 +273,8 @@ function viewRecap(p, m, nr) {
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Überblick"), h("h1", null, v.titel)),
     h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
-    knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit")];
+    knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
+    kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
 }
 
 /* ---------- Frei üben ---------- */

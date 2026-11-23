@@ -622,6 +622,11 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-vorschlag { border: 1px solid var(--linie-2); background: var(--blatt); color: var(--tinte); border-radius: 14px; padding: 10px 14px; font: inherit; font-weight: 600; text-align: left; cursor: pointer; overflow-wrap: break-word; }
 .ki-vorschlag:hover { border-color: var(--blau); }
 .ki-eingabe { position: sticky; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; gap: 8px; align-items: flex-end; padding: 8px; border-radius: 18px; background: var(--blatt); border: 1px solid var(--linie); box-shadow: var(--schatten); }
+.ki-eingabe.mit-abfrage { flex-wrap: wrap; }
+.ki-abfrage { flex: 1 1 100%; display: flex; align-items: center; gap: 8px; padding: 2px 4px 6px; border-bottom: 1px solid var(--linie); }
+.ki-abfrage .dehn { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ki-antwort > .marker:first-child { align-self: flex-start; }
+.marker.gelb { background: var(--gelb-hell); color: var(--gelb-tief); }
 .ki-eingabe .eingabe { flex: 1 1 auto; resize: none; min-height: 44px; max-height: 150px; line-height: 1.4; background: var(--blatt); }
 .ki-los { flex: none; width: 48px; min-height: 44px; padding: 0; }
 .ki-los .ic { width: 22px; height: 22px; }
