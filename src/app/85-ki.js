@@ -24,8 +24,9 @@ const kiListe = () => S.ki.chat;
 // Bereich einer Nachricht (ältere Nachrichten ohne Angabe: aus den alten Merkmalen)
 const kiNBereich = (n) => n.bereich || (n.werk ? "website" : n.modus === "allgemein" ? "allgemein" : "lernen");
 const kiLetzterBereich = () => { for (let i = S.ki.chat.length - 1; i >= 0; i--) if (S.ki.chat[i].r === "k") return kiNBereich(S.ki.chat[i]); return null; };
-const KI_WEB_NOMEN = /\b(website|webseite|web-?app|klausurtrainer|interface|oberfläche|layout|design|darkmode|dunkelmodus|button|buttons|knopf|knöpfe|menü|reiter|startseite|ki-chat|ki-zentrale|werkstatt|programmier-agent|github|netlify|quellcode|bug)\b|\b(die|der|meine[rn]?|in der|deine[rn]?) (app|ki)\b/i;
-const KI_WEB_WUNSCH = /änder|einbau|\bbau|hinzufüg|ergänz|verbesser|entfern|umbau|vereinfach|benutzerfreundlich|kompliziert|unübersichtlich|\bsoll|möchte|\bwill\b|wünsch|fehlt|kaputt|funktioniert nicht|geht nicht|aufgebaut|doof|blöd|schlecht|auftrag/i;
+// ab 5.30 auch Tippfehler wie „gitbub“ und Wünsche zu Ton und Mikrofon („als MP3“, „meine Stimme aufnehmen“)
+const KI_WEB_NOMEN = /\b(website|webseite|web-?app|klausurtrainer|interface|oberfläche|layout|design|darkmode|dunkelmodus|button|buttons|knopf|knöpfe|menü|reiter|startseite|ki-chat|ki-zentrale|werkstatt|programmier-agent|agent|git\w*|issue|netlify|quellcode|bug|mp3|audiodatei|sprachausgabe|spracheingabe|mikrofon)\b|\b(die|der|meine[rn]?|in der|deine[rn]?) (app|ki)\b|\bstimme (auf|aufnehm|aufzunehm)/i;
+const KI_WEB_WUNSCH = /änder|einbau|\bbau|hinzufüg|ergänz|verbesser|entfern|umbau|vereinfach|benutzerfreundlich|kompliziert|unübersichtlich|\bsoll|möchte|\bwill\b|wünsch|fehlt|kaputt|funktioniert nicht|geht nicht|aufgebaut|doof|blöd|schlecht|auftrag|würde gern|hätte gern|wäre (cool|schön|toll)|kannst du|könntest du/i;
 const KI_FACH = /vorlesung|folie|klausur|definition|erkläre|was ist|was sind|was bedeutet|unterschied|beispiel|phon|graph|morph|silbe|lesen|literatur|bildung|lern|didaktik|frag mich/i;
 const KI_AKTUELL = /\b(aktuell\w*|neueste\w*|neuigkeit\w*|news|nachrichten|preis\w*|kostet|wetter|wer ist|wer hat|wann (ist|kommt|findet))\b/i;
 function kiBereichFuer(frage) {
@@ -94,6 +95,7 @@ async function kiStatusLaden(erzwingen) {
 // die Bewertung in den Lernstand wie eine Antwort in der Lektion (Richtig gibt Punkte).
 const KI_MARKE = /\s*\[\[(frage|bewertung):\s*([^\]]*)\]\]/g;
 const kiOhneMarken = (t) => String(t || "").replace(KI_MARKE, "").trim();
+const KI_KRITIK = /^\s*(?:die|deine|meine|diese|seine) (?:ursprüngliche |vorherige |obige |erste |bisherige |gegebene )?antwort (?:(?:war|ist) (?:nicht|falsch|fehlerhaft|unvollständig|ungenau|teilweise falsch)|enthält|enthielt|hätte)\b|^\s*(?:der prüfer|laut prüfer)/i;
 const kiMarken = (t) => (String(t || "").match(KI_MARKE) || []).map((x) => x.trim());
 const KI_BEWERTUNG = { richtig: ["gruen", "Richtig"], teilweise: ["gelb", "Teilweise richtig"], falsch: ["rot", "Falsch"] };
 function kiSchwaechen() {
@@ -154,8 +156,9 @@ async function kiSenden(text) {
   const feld = $app.querySelector('[data-k="ki-frage"]'); if (feld) { feld.value = ""; feld.style.height = ""; }
   const zeige = (t) => { lauf.text = t; kiZeichne(true); };
   const merke = (rolle, r) => spur.push({ rolle, name: r.von.name, anbieter: r.von.anbieter, ms: r.ms });
-  // Verlauf nur aus demselben Bereich, sonst verwechselt das Modell Website-Wünsche mit Fachfragen
-  const verlauf = () => liste.slice(0, -1).filter((n) => (n.r === "n" || n.r === "k") && kiNBereich(n) === bereich).slice(-8).map((n) => ({ r: n.r, t: n.t.slice(0, 1500) }));
+  // Verlauf aus allen Bereichen (ab 5.30): Folgenachrichten wie „schreib beides als Auftrag“ brauchen das ganze Gespräch,
+  // auch wenn eine Nachricht davor in einem anderen Bereich beantwortet wurde
+  const verlauf = () => liste.slice(0, -1).filter((n) => n.r === "n" || n.r === "k").slice(-8).map((n) => ({ r: n.r, t: n.t.slice(0, 1500) }));
   const ab = S.ki.abfrage && jetzt() - S.ki.abfrage.t < 3 * 3600000 ? S.ki.abfrage : null; // laufende Abfrage (ab 5.29)
   const basis = () => ({ frage, verlauf: verlauf(), ...(vorname ? { name: vorname } : {}), ...(bereich !== "lernen" ? { bereich } : ab ? { schwaechen: kiSchwaechen().join("\n") } : {}) });
   const allgemein = async () => {
@@ -175,8 +178,12 @@ async function kiSenden(text) {
       merke("Antwort", a); aus = { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt };
     } else {
       zeige(bereich === "website" ? "Suche im Bauplan" : "Zentrale ordnet die Frage ein");
-      const p = await kiRuf({ was: "plan", ...basis() });
+      let p = await kiRuf({ was: "plan", ...basis() });
       if (p.spur && p.spur.name) spur.push({ rolle: "Zentrale", name: p.spur.name, anbieter: p.spur.anbieter, ms: p.spur.ms });
+      // Die Zentrale erkennt Website-Wünsche auch ohne Schlüsselwörter (ab 5.30)
+      if (bereich === "lernen" && p.plan.aufgabe === "website" && S.ki.status.werkstatt && S.ki.bwahl === "auto") {
+        bereich = frageN.bereich = "website"; zeige("Suche im Bauplan"); p = await kiRuf({ was: "plan", ...basis() });
+      }
       if (bereich === "lernen" && p.plan.aufgabe === "allgemein" && S.ki.status.allgemein && S.ki.bwahl === "auto") {
         bereich = frageN.bereich = "allgemein"; modus = "schnell"; aus = await allgemein();
       } else {
@@ -208,7 +215,8 @@ async function kiSenden(text) {
               if (pr.urteil === "fehler") {
                 zeige("Antwort wird verbessert");
                 const k = await kiMitAusweichen({ was: "korrektur", ...mit, antwort: kiOhneMarken(a.text), hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
-                if (k) { merke("Korrektur", k); Object.assign(aus, { t: k.text + (kiMarken(k.text).length ? "" : kiMarken(a.text).map((x) => "\n" + x).join("")), verbessert: true, gekuerzt: !!k.gekuerzt }); }
+                // Schreibt die Korrektur nur eine Bewertung („Die Antwort war nicht korrekt …“), bleibt die Antwort mit Hinweis stehen (ab 5.30)
+                if (k && !KI_KRITIK.test(k.text)) { merke("Korrektur", k); Object.assign(aus, { t: k.text + (kiMarken(k.text).length ? "" : kiMarken(a.text).map((x) => "\n" + x).join("")), verbessert: true, gekuerzt: !!k.gekuerzt }); }
               }
             }
           }
@@ -254,7 +262,7 @@ async function kiPruefstand() {
   [S.ki.bwahl, S.ki.mwahl] = vorher;
   S.ki.chat.push({ r: "s", t: "Prüfstand: " + gut + " von " + KI_PRUEFSTAND.length + " Aufgaben richtig gelöst." }); kiSichern(); kiZeichne(true);
 }
-function kiNeu() { if (S.ki.laeuft) return; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.abfrage = null; kiSichern(); render(); }
+function kiNeu() { if (S.ki.laeuft) return; stimmeStopp(); S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.abfrage = null; kiSichern(); render(); }
 // Gedächtnis: Die Zentrale schlägt Knoten und Kanten vor, die App führt sie zusammen. Läuft nebenher, Fehler bleiben still.
 async function kiMerken(frage, antwort, stellen) { // stellen: Quellen der Antwort, damit neue Begriffe an ihrer Vorlesung hängen (ab 5.26)
   try {
@@ -375,6 +383,7 @@ function kiAntwort(n) {
       n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen")
         : S.ki.status && S.ki.status.github ? h("button", { class: "knopf klein", type: "button", "data-k": "ki-github", onclick: (ev) => kiAnGitHub(ev.currentTarget, n) }, "An GitHub senden") : null) : null,
     n.suche === "nicht möglich" ? h("p", { class: "mini leise" }, "Die Websuche war gerade nicht möglich. Antwort ohne Suche.") : null,
+    stimmeKnoepfe(n), // Vorlesen und Audio (88-stimme.js)
     h("details", { class: "ki-fuss" },
       h("summary", null, n.werk ? h("span", { class: "marker leer" }, "Website") : null, h("span", { class: "marker " + marke[0] }, marke[0] === "gruen" ? ic("check") : null, marke[1]),
         n.pruefstand != null ? h("span", { class: "marker " + (n.pruefstand ? "gruen" : "rot") }, n.pruefstand ? "Prüfstand: richtig" : "Prüfstand: falsch") : null,
@@ -420,6 +429,7 @@ function kiZeichne(unten) {
   liste.replaceChildren(...kiNachrichten());
   const los = $app.querySelector('[data-k="ki-senden"]'); if (los) los.disabled = !!S.ki.laeuft;
   const neu = $app.querySelector('[data-k="ki-neu"]'); if (neu) neu.hidden = !kiListe().length || !!S.ki.laeuft;
+  stimmeMikroZeichnen();
   if (unten) requestAnimationFrame(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }));
 }
 function viewKi() {
@@ -463,5 +473,6 @@ function viewKi() {
   return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
+      stimmeKannHoeren() ? stimmeMikroKnopf() : null,
       h("button", { class: "knopf ki-los", type: "submit", "data-k": "ki-senden", "aria-label": "Senden", disabled: !!S.ki.laeuft }, ic("pfeil-r")))];
 }

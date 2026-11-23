@@ -332,6 +332,15 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
     S.prog.fragen = JSON.parse(alt); S.ki.abfrage = null; return r;
   });
   ok(kb.n > 1 && kb.erste && kb.bew === 'falsch' && kb.gebucht && kb.gefragt === 2 && kb.falsch === 1 && kb.sauber, 'Üben mit der KI: schwache Stellen zuerst, Bewertung wird gebucht, Markierungen unsichtbar (' + JSON.stringify(kb) + ')');
+  // Vorlesen (ab 5.30): gesprochen wird ohne Markdown, Quellennummern und Markierungen, in kurzen Stücken. Korrektur-Schutz.
+  const sv = await page.evaluate(() => {
+    const { stimmeText, stimmeTeile, KI_KRITIK } = window.__kt.stimme;
+    const t = stimmeText('### Lösung\n**9 + 4 = 13** [1][2], z. B. am Zwanzigerfeld → schrittweise\n| Begriff | Bedeutung |\n|---|---|\n| Phon | konkreter Laut |\n- Punkt eins\n[[bewertung: richtig]]');
+    const teile = stimmeTeile('Satz eins ist kurz. ' + 'Ein sehr langer Satz ohne Ende '.repeat(20) + 'Schluss.');
+    return { t, teile: teile.length, max: Math.max(...teile.map((x) => x.length)), kritik: KI_KRITIK.test('Die Antwort war nicht korrekt. Sie enthält erfundene Angaben.'), ok13: !KI_KRITIK.test('Die Antwort ist 13, weil 9 + 1 + 3 = 13.') };
+  });
+  ok(!/[#*|→]|\[\d|\[\[/.test(sv.t) && /zum Beispiel/.test(sv.t) && /Phon, konkreter Laut\./.test(sv.t) && /^Lösung\./.test(sv.t) && sv.teile >= 3 && sv.max <= 180 && sv.kritik && sv.ok13,
+    'Vorlesen: Text ohne Markdown und Quellen, kurze Stücke, Korrektur-Schutz (' + JSON.stringify(sv) + ')');
   // Zurücksetzen: Lernstand weg, XP bleiben
   const xpVor = (await stand(page)).profil.tage;
   await page.click(k('reset')); await page.click(k('reset-ja')); await page.waitForTimeout(400);

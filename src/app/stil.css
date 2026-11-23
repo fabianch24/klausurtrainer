@@ -627,9 +627,20 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-abfrage .dehn { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ki-antwort > .marker:first-child { align-self: flex-start; }
 .marker.gelb { background: var(--gelb-hell); color: var(--gelb-tief); }
-.ki-eingabe .eingabe { flex: 1 1 auto; resize: none; min-height: 44px; max-height: 150px; line-height: 1.4; background: var(--blatt); }
+.ki-eingabe .eingabe { flex: 1 1 0; min-width: 0; resize: none; min-height: 44px; max-height: 150px; line-height: 1.4; background: var(--blatt); }
 .ki-los { flex: none; width: 48px; min-height: 44px; padding: 0; }
 .ki-los .ic { width: 22px; height: 22px; }
+/* Stimme (ab 5.30): Vorlesen und Audio unter der Antwort, Mikrofon neben dem Senden */
+.ki-stimme { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.ki-stimme-knopf { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--linie); background: var(--blatt); color: var(--tinte-2); font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
+.ki-stimme-knopf .ic { width: 16px; height: 16px; }
+.ki-stimme-knopf[aria-pressed="true"] { border-color: var(--blau); color: var(--blau); background: var(--blau-hell); }
+.ki-tipp { margin-top: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.ki-mikro { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 12px; border: 1px solid var(--linie); background: var(--blatt); color: var(--tinte-2); font: inherit; font-size: .8rem; font-weight: 700; cursor: pointer; }
+.ki-mikro .ic { width: 20px; height: 20px; }
+.ki-mikro.an { border-color: var(--rot); color: var(--rot); background: var(--rot-hell); }
+.ki-mikro:disabled { opacity: .6; cursor: default; }
+.ki-mikro-zeit { font-variant-numeric: tabular-nums; }
 .ki-modelle { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .ki-modelle li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ki-modelle li > .dehn { flex: 1 1 200px; min-width: 0; }

@@ -12,8 +12,9 @@ const antwort = (status, body) => new Response(JSON.stringify(body), { status, h
 export default async (req) => {
   if (req.method !== "POST") return antwort(405, { ok: false, fehler: "eingabe", meldung: "Nur POST." });
   let daten = null;
-  // Größere Anfragen nur für den Schritt „repo“ (Dateien für GitHub, Besitzer); der Kern kürzt alle Felder ohnehin.
-  try { const roh = await req.text(); if (roh.length <= 60000 || (roh.length <= 4500000 && /^\s*\{\s*"was"\s*:\s*"repo"/.test(roh))) daten = JSON.parse(roh); } catch (e) { daten = null; }
+  // Größere Anfragen nur für die Schritte „repo“ (Dateien für GitHub) und „hoeren“ (Sprachaufnahme), beide nur für den Besitzer;
+  // der Kern kürzt alle Felder ohnehin.
+  try { const roh = await req.text(); if (roh.length <= 60000 || (roh.length <= 4500000 && /^\s*\{\s*"was"\s*:\s*"(repo|hoeren)"/.test(roh))) daten = JSON.parse(roh); } catch (e) { daten = null; }
   if (!daten || typeof daten !== "object") return antwort(400, { ok: false, fehler: "eingabe", meldung: "Die Anfrage war unvollständig." });
   const token = (/^Bearer\s+(.+)$/i.exec(req.headers.get("authorization") || "") || [])[1] || "";
   const r = await zentrale.bearbeite({ token, daten });

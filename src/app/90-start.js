@@ -11,6 +11,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   gd: { gdMerge, gdOrdnen, gdTeile, gdFachFarben, gdVorlesung }, // Gedächtnis-Ordnung (tests/test5.js)
   lernpaket: lernpaketText,
   ki: { kiSchwaechen, kiBuchen, kiOhneMarken }, // Üben mit der KI (tests/test5.js)
+  stimme: { stimmeText, stimmeTeile, KI_KRITIK }, // Vorlesen und Korrektur-Schutz (tests/test5.js, ab 5.30)
 });
 (async () => {
   setzeThema();

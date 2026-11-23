@@ -38,7 +38,7 @@ function welt(envZusatz = {}, verhalten = {}) {
   const holen = async (url, opts = {}) => {
     url = String(url);
     if (url.includes("securetoken@system")) { jwkAbrufe.push(url); return json(200, { keys: [jwkOeffentlich] }, { "cache-control": "public, max-age=20000" }); }
-    const body = opts.body ? JSON.parse(opts.body) : null, kopf = opts.headers || {};
+    const body = typeof opts.body === "string" ? JSON.parse(opts.body) : opts.body || null, kopf = opts.headers || {}; // FormData bei der Spracheingabe
     const host = new URL(url).hostname, a = { url, host, body, kopf };
     anfragen.push(a);
     if (verhalten.vorher) { const r = await verhalten.vorher(a, json); if (r) return r; }
@@ -512,6 +512,38 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   await ruf(w, { was: "korrektur", frage: AUFGABEN, stellen: ids, antwort: "5 Grapheme", hinweise: ["<ch> ist ein Graphem: 4"], von: "groq-gpt", plan: p.body.plan });
   const kq = w.anfragen[w.anfragen.length - 1].body;
   ok(/War deine Antwort richtig, bleib dabei/.test(kq.messages[kq.messages.length - 1].content) && kq.reasoning_effort === "high", "Korrektur prüft die Hinweise selbst und denkt mit");
+}
+
+/* ---------- Stimme, Werkstatt und Zentrale (ab 5.30) ---------- */
+{
+  let gehoert = null;
+  const w = welt({}, { vorher: (a, json) => (a.url.endsWith("/audio/transcriptions") ? ((gehoert = a), json(200, { text: " Wie viele Grapheme hat Schiff? " })) : null) });
+  const audio = Buffer.alloc(3000, 7).toString("base64"), GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
+  let r = await ruf(w, { was: "hoeren", audio, typ: "audio/mp4" });
+  const fd = gehoert && gehoert.body;
+  ok(r.status === 200 && r.body.text === "Wie viele Grapheme hat Schiff?" && fd instanceof FormData && fd.get("model") === "whisper-large-v3-turbo" && fd.get("language") === "de" && fd.get("file").name === "sprache.m4a"
+    && gehoert.kopf.authorization === "Bearer " + GEHEIM.GROQ_API_KEY && gehoert.url === "https://api.groq.com/openai/v1/audio/transcriptions", "Spracheingabe: Whisper bei Groq schreibt ab (Deutsch, Turbo-Modell, m4a vom iPhone)");
+  r = await ruf(w, { was: "hoeren", audio: "kurz", typ: "audio/mp4" });
+  ok(r.status === 400, "Spracheingabe: zu kurze oder kaputte Aufnahme wird abgelehnt");
+  r = await ruf(w, { was: "hoeren", audio, typ: "audio/webm" }, GAST);
+  ok(r.status === 403, "Spracheingabe nur für den Besitzer");
+  ok((await ruf(w, { was: "status" })).body.hoeren === true && (await ruf(welt({ GROQ_API_KEY: "" }), { was: "status" })).body.hoeren === false, "Status meldet die Spracheingabe nur mit Groq-Schlüssel");
+  // Werkstatt: echte Dateipfade, „beides“ aus dem Gespräch, nur kostenlose Wege
+  const v = [{ r: "k", t: "### Ziel\nVorlesen im KI-Chat." }, { r: "n", t: "Und als MP3 zum Herunterladen, außerdem Spracheingabe." }, { r: "k", t: "Dafür gibt es kostenlose Wege." }];
+  await ruf(w, { was: "antwort", frage: "schreib jetzt beides als Auftrag für github", bereich: "website", verlauf: v, plan: { aufgabe: "erklaeren", afb: 1 } });
+  const q = JSON.stringify(w.anfragen[w.anfragen.length - 1].body);
+  ok(/DATEIEN des Projekts/.test(q) && /src\/app\/85-ki\.js/.test(q) && /alle Wünsche aus dem GESPRÄCH/.test(q) && /kein Geld/.test(q) && /als MP3/.test(q), "Werkstatt: echte Dateipfade, Regel zu „beides“ und Kosten, Verlauf aus dem Gespräch");
+  await ruf(w, { was: "pruefung", frage: "schreib beides als Auftrag", antwort: "### Ziel\nVorlesen", bereich: "website", plan: { aufgabe: "erklaeren" }, stellen: [], verlauf: v });
+  ok(/DATEIEN des Projekts/.test(JSON.stringify(w.anfragen[w.anfragen.length - 1].body)), "Website-Prüfer kennt die echten Dateien");
+  await ruf(w, { was: "korrektur", frage: "Was ist ein Graphem?", antwort: "Ein Laut.", hinweise: ["Ein Graphem ist ein Schriftzeichen."], plan: { aufgabe: "erklaeren" }, stellen: [] });
+  ok(/nie als Bewertung/.test(JSON.stringify(w.anfragen[w.anfragen.length - 1].body)), "Korrektur schreibt die Antwort neu statt einer Bewertung");
+  // Zentrale erkennt Website-Wünsche, aber nur Fabian bekommt die Werkstatt
+  const wz = welt({}, { text: (m, f) => (/Neue Frage der Person/.test(f) ? '{"aufgabe": "website", "fach": null, "vorlesung": null, "afb": 1, "suche": [], "teilfragen": [], "schwer": false}' : "ok") });
+  let p = await ruf(wz, { was: "plan", frage: "kannst du das noch einbauen?", verlauf: v });
+  const zq = JSON.stringify(wz.anfragen[wz.anfragen.length - 1].body);
+  ok(p.body.plan.aufgabe === "website" && /"website": Es geht um die Lern-Website/.test(zq.replace(/\\"/g, '"')) && /als MP3/.test(zq), "Zentrale erkennt Website-Wünsche mit dem Gespräch davor (Besitzer)");
+  p = await ruf(wz, { was: "plan", frage: "kannst du das noch einbauen?" }, GAST);
+  ok(p.status === 200 && p.body.plan.aufgabe === "erklaeren", "Ohne Werkstatt wird aus „website“ eine normale Frage");
 }
 
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");

@@ -6,7 +6,8 @@ const { einbauen } = require('./layout');
 const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
 const BREITEN = [
   ['360', { viewport: { width: 360, height: 740 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true }],
-  ['390', { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true }],
+  // 390 px als iPhone (ab 5.30): dort gibt es zusätzlich „Als Audio“ (Kurzbefehle-App)
+  ['390', { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' }],
   ['1280', { viewport: { width: 1280, height: 900 } }],
 ];
 const LANG = 'Ein **Phonem** ist die kleinste bedeutungsunterscheidende Einheit der Lautsprache [1]. Phone sind die konkret gesprochenen Laute [2][3].\n\n### Vergleich\n| Begriff | Bedeutung | Beispiel |\n|---|---|---|\n| Phon | konkreter Laut | [k] in Sack |\n| Phonem | abstrakte Klasse | /k/ |\n| Allophon | Variante eines Phonems | [ç] und [x] |\n\n- Minimalpaartest: Dichter – Richter zeigt zwei Phoneme [1].\n- Bedeutungsunterscheidungsfunktion, Kommunikationsfähigkeitsentwicklung und Leseflüssigkeitsförderung sind lange Wörter.\n\nEigene Ergänzung: Das Lautinventar des Deutschen umfasst je nach Zählung etwa 40 Phoneme.';
@@ -14,7 +15,7 @@ function zustand({ stufe, art, LANG }) {
   const kt = window.__kt, S = kt.S;
   S.cloud = S.cloud || { test: true }; S.uid = 'qa-konto'; S.nutzer = { name: 'Maximilian-Alexander Mustermann', vorname: 'Maximilian-Alexander' };
   S.ki.status = { erlaubt: true, stufe, modi: stufe === 'voll' ? ['schnell', 'gruendlich', 'rat'] : ['schnell', 'gruendlich'],
-    stimmen: [], modelle: [{ id: 'gemini-lite', name: 'Gemini Flash-Lite', familie: 'Google', anbieter: 'Google' }, { id: 'groq-gpt', name: 'GPT-OSS 120B', familie: 'OpenAI (offen)', anbieter: 'Groq' }, { id: 'groq-qwen', name: 'Qwen', familie: 'Alibaba', anbieter: 'Groq' }], t: Date.now(), uid: 'qa-konto', werkstatt: stufe === 'voll', allgemein: stufe === 'voll', github: stufe === 'voll', erweiterungen: [{ id: 'rechner', name: 'Rechner' }, { id: 'uhrzeit', name: 'Uhr und Kalender' }, { id: 'unterlagen', name: 'Unterlagen' }, { id: 'webseite', name: 'Webseite lesen' }, { id: 'code', name: 'Code lesen' }] };
+    stimmen: [], modelle: [{ id: 'gemini-lite', name: 'Gemini Flash-Lite', familie: 'Google', anbieter: 'Google' }, { id: 'groq-gpt', name: 'GPT-OSS 120B', familie: 'OpenAI (offen)', anbieter: 'Groq' }, { id: 'groq-qwen', name: 'Qwen', familie: 'Alibaba', anbieter: 'Groq' }], t: Date.now(), uid: 'qa-konto', werkstatt: stufe === 'voll', hoeren: stufe === 'voll', allgemein: stufe === 'voll', github: stufe === 'voll', erweiterungen: [{ id: 'rechner', name: 'Rechner' }, { id: 'uhrzeit', name: 'Uhr und Kalender' }, { id: 'unterlagen', name: 'Unterlagen' }, { id: 'webseite', name: 'Webseite lesen' }, { id: 'code', name: 'Code lesen' }] };
   const stellen = [1, 2, 3].map((nr) => ({ nr, i: 'fw1-spr-v3-f' + (19 + nr), m: 'fw1-spr', v: 3, a: 'f', f: 19 + nr, name: 'Sprachwissenschaft · Vorlesung 3 · Folie ' + (19 + nr), auszug: stufe === 'voll' ? 'Phonem: kleinste bedeutungsunterscheidende Einheit; Klasse von Phonen mit derselben Funktion. Minimalpaare: Dichter – Richter, Wald – Wand.' : undefined }));
   const spur = [{ rolle: 'Zentrale', name: 'GPT-OSS 20B', anbieter: 'Groq', ms: 412 }, { rolle: 'Antwort', name: 'Gemini Flash-Lite', anbieter: 'Google', ms: 1834 }, { rolle: 'Prüfung', name: 'GPT-OSS 120B', anbieter: 'Groq', ms: 905 }];
   S.ki.chat = art === 'leer' ? [] : [
@@ -70,8 +71,23 @@ function zustand({ stufe, art, LANG }) {
     if (B('Was ist der Unterschied zwischen Phon und Phonem?') !== 'lernen') f.push('Fachfrage nach Website-Gespräch');
     window.__routing = f;
   }
+  // Stimme (ab 5.30): Folgenachrichten mit Tippfehler und Ton-Wünsche gehen an die Website, Fachfragen zum Vorlesen nicht
+  if (art === 'chat' && stufe === 'voll') {
+    const B = kt.kiBereichFuer;
+    if (B('schreib jetzt beides als Auftrag für gitbub') !== 'website') window.__routing.push('Auftrag mit Tippfehler');
+    if (B('ich würde gerne den Text als MP3 herunterladen und am liebsten meine Stimme aufnehmen') !== 'website') window.__routing.push('Ton-Wunsch');
+    if (B('Was bewirkt Vorlesen bei Kindern in der Grundschule?') !== 'lernen') window.__routing.push('Fachfrage zum Vorlesen');
+  }
+  const antworten = S.ki.chat.filter((n) => n.r === 'k');
+  S.stimme.n = art === 'chat' ? antworten[0] || null : null; // ein Knopf zeigt „Stopp“
+  S.stimme.tipp = art === 'chat' ? antworten[antworten.length - 1] || null : null; // Einrichtungshinweis für den Kurzbefehl
+  S.stimme.auf = art === 'info' ? { rec: { state: 'recording', stop() {} }, start: Date.now() - 7000, uhr: 0 } : null; // Mikrofon nimmt auf
   kt.geh('ki');
   document.querySelectorAll('.ki-fuss').forEach((d) => { d.open = true; });
+  const mikro = !!document.querySelector('[data-k="ki-mikro"]'), vor = document.querySelectorAll('[data-k="ki-vorlesen"]').length, audio = document.querySelectorAll('[data-k="ki-audio"]').length;
+  if (mikro !== (stufe === 'voll')) window.__routing.push('Mikrofon ' + (mikro ? 'sichtbar ohne Zugang' : 'fehlt'));
+  if (antworten.length && vor !== antworten.length) window.__routing.push('Vorlesen fehlt (' + vor + ' von ' + antworten.length + ')');
+  if (antworten.length && audio !== (/iPhone/.test(navigator.userAgent) ? antworten.length : 0)) window.__routing.push('Als Audio: ' + audio);
   if (S.ki.abfrage && (!document.querySelector('[data-k="ki-abfrage"]') || !document.querySelector('[data-k="ki-bewertung"]') || document.body.innerText.includes('[['))) window.__routing.push('Abfrage: Leiste, Marke oder versteckte Markierungen fehlen');
   return { routing: window.__routing || [], funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth, reiter: document.querySelectorAll('#tabs .tab').length, aktiv: (document.querySelector('#tabs [aria-current="page"]') || {}).textContent || '' };
 }
