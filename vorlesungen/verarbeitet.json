@@ -574,6 +574,20 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-22T12:22"
+  },
+  "1KCjIuRvM8bRv7Cg9-_2kPrAtkcLKhTDQ": {
+   "name": "05. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 5,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v05.k.txt"
+   ],
+   "grund": "Aufgabenblatt 5 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-23T18:28"
   }
  }
 }

@@ -1,0 +1,160 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 05
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 17.11. – 23.11. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 24.11. – 30.11. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+
+1) Operationsverständnis aufbauen – Subtraktion
+
+ Wichtig beim Aufbau eines tragfähigen Operationsverständnisses ist die Verknüpfung der Operation
+ mit mentalen Vorstellungsbildern. Diese können durch Handlungen am Material und durch
+ Darstellungen auf der ikonischen Ebene aufgebaut werden. Das Rechenschiffchen eignet sich gut für
+ eine Verknüpfung von enaktiven und ikonischen Darstellungen.
+
+ Nutzen Sie das digitale Rechenschiffchen unter folgendem Link:
+
+ https://multiapp.mathlearningcenter.org
+
+ a) Arbeiten Sie zunächst alleine am (digitalen) Rechenschiffchen. Wie könnte die Aufgabe
+ 9 minus 6 aussehen?
+
+ b) Arbeiten Sie nun zu dritt am digitalen Rechenschiffchen und vergleichen Sie Ihre
+ Darstellungen. Welche sind gleich? Was ist neu, inwiefern? Versuchen Sie, die
+ Gemeinsamkeiten und Unterschiede sprachlich zu erfassen.
+
+ c) In der Vorlesung haben wir vier Grundvorstellungen der Subtraktion thematisiert.
+ Versuchen Sie Ihre Lösungen aus a) & b) den vier Grundvorstellungen der Subtraktion
+ zuzuordnen. Falls zu einer Grundvorstellung noch keine Darstellung vorhanden ist,
+ entwickeln Sie diese gezielt. Arbeiten Sie enaktiv am Rechenschiffchen und halten Sie ihr
+ Vorgehen in einer passenden ikonischen Darstellung fest.
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Darstellung Grundvorstellungen
+
+ “
+
+ “
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 2) EIS-Prinzip: Operationsverständnis aufbauen – Addition
+
+ In der Vorlesung haben Sie das EIS-Prinzip kennen gelernt. Dieses Prinzip spielt u.a. beim Aufbau des
+ Operationsverständnisses eine zentrale Rolle. Die Vernetzung der verschiedenen Darstellungsweisen
+ trägt zu einer tragfähigen Grundvorstellung der Operationen bei.
+
+ Vervollständigen Sie die nachstehende Tabelle. Innerhalb einer Spalte wird eine Situation auf
+ verschiedenen Ebenen des EIS-Prinzip dargestellt. Ihre Angaben müssen daher zu den bereits
+ vorgegebenen Darstellungen passen (im Kontext der Aufgabe bleiben).
+
+Darstellungsweise Aufgabe 01 Aufgabe 02
+
+ Enaktiv
+
+ Ikonisch
+
+ Symbolisch- Ich starte bei der vier und gehe zwei
+ sprachlich Schritte weiter. Dann bin ich bei der
+ sechs.
+
+ Symbolisch-
+ formal
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Grundvorstellungen Addition
+ In der Vorlesung haben Sie festgestellt, dass ein und dieselbe Rechnung für ganz unterschiedliche Geschichten
+ stehen kann. Kategorien, um die Grundvorstellungen zu strukturieren, sind die Situationsdynamik (dynamisch
+ oder statisch), die Mengenbeziehungen (Vereinigen zweier Teilmengen zu einer Gesamtmenge oder
+ Mengenvergleich) und die syntaktische Struktur (Was ist jeweils gesucht?).
+
+ Variieren Sie die vorgegebene Rechengeschichte so, dass Sie zu der vorgegebenen Grundvorstellung passt.
+ Achten Sie auf die vorgegebene syntaktische Struktur. Bleiben Sie dabei im Kontext der Aufgabe!
+
+ a) Mengenvereinigung, dynamisch
+
+ a+b=?
+
+ a+?=c
+
+ Jakob hatte schon Playmobilmännchen. Er bekam zu Weihnachten 2
+ ?+b=c geschenkt. Jetzt hat er 7 Playmobilmännchen. Wie viele hatte er schon
+ vorher?
+
+ a) Mengenvergleich, dynamisch
+
+ a+b=?
+
+ Clara hat 2 €. Anna hat 5 Euro. Wie viel € muss Clara noch bekommen,
+ a+?=c
+ damit sie genauso viele € hat wie Anna?
+
+ ?+b=c
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+2) EIS-Prinzip: Operationsverständnis aufbauen – Addition
+ In der Präsenzübung haben Sie bereits eine Tabelle mit verschiedenen Darstellungsweisen (EIS-Prinzip) einer
+ Situation bearbeitet. Dieses Aufgabenformat wird hier erneut aufgegriffen.
+ Vervollständigen Sie die nachstehende Tabelle und bleiben Sie im Kontext der Aufgabe.Innerhalb einer Spalte
+ wird eine Situation auf verschiedenen Ebenen des EIS-Prinzip dargestellt. Ihre Angaben müssen daher zu den
+ bereits vorgegebenen Darstellungen passen.
+
+ Darstellungsweise Aufgabe 01 Aufgabe 02
+
+ Die Kinder spielen folgende Situation
+ handelnd auf mehreren Stühlen nach: 4
+ Kinder sitzen im Bus, der Bus hält an,
+ zwei Kinder steigen ein, der Bus fährt,
+ Enaktiv weitere 3 Kinder steigen ein, der Bus
+ kommt an der Schule an.
+
+ (WICHTIG: wird handelnd
+ durchgeführt)
+
+ Ikonisch
+
+ „Ich lege erst 9 blaue Plättchen in die
+ obere Reihe. Dann lege ich noch 4 rote
+ Plättchen dazu. Mit den roten Plättchen
+ Symbolisch- mache ich erst die obere Reihe voll und
+ sprachlich lege dann in der zweiten Reihe weiter.
+ Jetzt habe ich eine volle Reihe, also
+ zehn, und drei Plättchen. Also sind es
+ zusammen 13 Plättchen.“
+
+ Symbolisch-
+ formal
+
+ 5

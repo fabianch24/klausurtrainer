@@ -1,0 +1,30 @@
+# 05. Übung – Feedbackaufgabe (Fabian Chudzik).docx
+Pfad: G1 Arithmetik/Übungen
+Id: 1C5Vl3ol-t_sGoM-PWDWBjM89jrV5FFKu
+## A1
+L1M-G1-A · Übung 05 · Feedbackaufgabe 2
+Aufgabe 2 – EIS-Prinzip und Operationsverständnis der Addition
+Darstellungsweise
+Aufgabe 01
+Aufgabe 02
+Enaktiv
+Die Kinder spielen folgende Situation handelnd auf mehreren Stühlen nach: 4 Kinder sitzen im Bus, der Bus hält an, zwei Kinder steigen ein, der Bus fährt, weitere 3 Kinder steigen ein, der Bus kommt an der Schule an.
+(WICHTIG: wird handelnd durchgeführt)
+Das Kind legt Wendeplättchen in das Zwanzigerfeld. Zuerst legt es 9 blaue Plättchen in die obere Reihe. Dann legt es 4 rote Plättchen dazu. Mit dem ersten roten Plättchen füllt es die obere Reihe auf, die übrigen 3 legt es in die untere Reihe.
+(wird handelnd mit echten Plättchen durchgeführt)
+Ikonisch
+Bildfolge zur Busfahrt (1 bis 4). Wer an einer Haltestelle einsteigt, behält seine Farbe. So sieht man auch im letzten Bild, dass die 9 Kinder aus 4, 2 und 3 Kindern bestehen.
+Zwanzigerfeld vor (1) und nach dem Dazulegen (2). Die obere Reihe ist mit 9 blauen und 1 roten Plättchen voll, in der unteren Reihe liegen 3 rote.
+Symbolisch-sprachlich
+„Im Bus sitzen vier Kinder. An der Haltestelle steigen zwei Kinder ein, jetzt sind es sechs. An der nächsten Haltestelle steigen noch drei Kinder ein. Jetzt sitzen neun Kinder im Bus, und der Bus kommt an der Schule an.“
+## A2
+„Ich lege erst 9 blaue Plättchen in die obere Reihe. Dann lege ich noch 4 rote Plättchen dazu. Mit den roten Plättchen mache ich erst die obere Reihe voll und lege dann in der zweiten Reihe weiter. Jetzt habe ich eine volle Reihe, also zehn, und drei Plättchen. Also sind es zusammen 13 Plättchen.“
+Symbolisch-formal
+4 + 2 + 3 = 9
+schrittweise 4 + 2 = 6 und 6 + 3 = 9
+9 + 4 = 13
+9 + 4 = 9 + 1 + 3 = 10 + 3 = 13
+Grau gesetzte Felder sind auf dem Aufgabenblatt vorgegeben.
+Aufgabe 01. Alle vier Darstellungen zeigen dieselbe Busfahrt. Zu vier Kindern kommen erst zwei und dann drei Kinder hinzu. Das passt zur Grundvorstellung Hinzufügen, Verändern, also zu einem dynamischen Handlungskontext, in dem Mengen vereinigt werden. Weil an zwei Haltestellen Kinder einsteigen, kommen im Term zwei Zahlen zur Vier hinzu. Man kann ihn deshalb in derselben Reihenfolge wie die Fahrt in zwei Schritten rechnen.
+Aufgabe 02. Auch hier wird hinzugefügt, nämlich 4 rote zu 9 blauen Plättchen. Das Kind rechnet den Zehnerübergang schrittweise. Es füllt zuerst bis zur 10 auf und rechnet dann weiter. Die Zerlegung der 4 in 1 und 3 steckt deshalb in der Handlung, im Bild und im Term 9 + 1 + 3. Die volle obere Reihe des Zwanzigerfelds ist der Zehner, der im Term als 10 + 3 wieder auftaucht.
+Begriffe nach Vorlesung 06 „Grundrechenarten der Addition und Subtraktion“ (16.11.2026), Folie 12 (E-I-S-Prinzip), Folie 35 (Grundvorstellungen der Addition), Folie 52 (Zwanzigerfeld) und Folie 53 (Der Zehnerübergang).
