@@ -12,3 +12,14 @@ Einrichten (einmalig):
 
 Symbol in der Leiste: Zahl = so viele neue Dateien beim letzten Lauf, ! = bitte bei OLAT anmelden.
 Beim ersten Lauf gilt alles, was älter als 10 Tage ist, als schon vorhanden.
+
+iPhone, wenn der PC aus ist (ab 5.31): Datei „Studium-Helfer (OLAT).user.js“ (in Drive unter Studium › Claude › Werkzeuge)
+1. App „Userscripts“ aus dem App Store laden (kostenlos, Open Source).
+2. Einstellungen › Apps › Safari › Erweiterungen › Userscripts: einschalten und für olat-ce.server.uni-frankfurt.de erlauben.
+3. Userscripts-App öffnen und einen Ordner für Skripte wählen (z. B. iCloud Drive › Userscripts).
+4. Die Datei mit der Dateien-App aus Drive in diesen Ordner kopieren.
+5. In der App Klausurtrainer: Mein Tag › Neu im Studium-Eingang › OLAT-Helfer fürs iPhone › Code zeigen › Kopieren.
+6. OLAT in Safari öffnen und anmelden. Beim ersten Mal fragt der Helfer nach dem Code: einfügen.
+Danach schaut er beim Öffnen von OLAT höchstens alle 3 Stunden nach (sofort mit ?helfer in der Adresse) und schickt neue
+Dateien an das Google-Skript, das sie in Drive › Studium › Eingang › <Fach> ablegt. Beim ersten Lauf merkt er sich nur, was da ist.
+Bauen: node werkzeug/olat-helfer/iphone.mjs "<Ziel>/Studium-Helfer (OLAT).user.js" (Kopf aus iphone.js, dann kern.js)

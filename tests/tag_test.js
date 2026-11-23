@@ -38,7 +38,7 @@ const DATEN = {
       if (d.token === 'test-ausweis' && d.was === 'frist') liste.push({ id: 'e9', titel: d.titel.trim(), fach: d.fach, faellig: d.datum, eigen: true, erledigt: false });
       if (d.token === 'test-ausweis' && d.was === 'frist-weg') liste.splice(liste.findIndex((y) => y.id === d.id), 1);
       const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben() : d.was === 'erinnerung' ? { ok: true, id: 'ev1' }
-        : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
+        : d.was === 'olat-code' ? { ok: true, code: 'ab'.repeat(32) } : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
       route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) });
     });
     await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]');
@@ -76,6 +76,9 @@ const DATEN = {
     ok((await p.inputValue('[data-k="tag-was"]')) === '', 'Nach dem Eintragen ist das Feld leer');
     await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
     ok(/Folien zur Sitzung 05/.test(await p.textContent('[data-k="tag-suche"]')), 'Suche in Drive zeigt Treffer mit Pfad');
+    // OLAT-Helfer fürs iPhone (ab 5.31): Code nur über den eigenen Ausweis
+    await p.click('[data-k="tag-olat"] summary'); await p.click('[data-k="tag-olat-zeigen"]'); await p.waitForSelector('[data-k="tag-olat-code"]');
+    ok((await p.inputValue('[data-k="tag-olat-code"]')) === 'ab'.repeat(32) && anfragen.some((a) => a.was === 'olat-code' && !a.neu), 'OLAT-Helfer fürs iPhone: Code kommt über den eigenen Ausweis');
     await p.evaluate(() => { window.__kt_ausweis = 'falsch'; });
     await p.click('[data-k="abg-e1-haken"]'); await p.waitForSelector('[data-k="abg-meldung"].fehler');
     ok(!(await p.isChecked('[data-k="abg-e1-haken"]')) && /eigenes Konto/.test(await p.textContent('[data-k="abg-meldung"]')), 'Abhaken abgewiesen: Haken geht zurück, mit Hinweis');

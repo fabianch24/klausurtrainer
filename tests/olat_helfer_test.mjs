@@ -28,5 +28,38 @@ ok(b2.neu.length === 0 && geladen.length === 1, "Zweiter Lauf: nichts doppelt");
 ok(aufrufe.every((a) => a.opt && a.opt.credentials === "include") && aufrufe.every((a) => !a.opt.method || a.opt.method === "GET"), "Nur lesende Abrufe mit der Browser-Anmeldung");
 globalThis.fetch = async () => new Response("<html>Bitte anmelden</html>");
 ok((await K.abgleich({ bekannt: {}, start: null }, async () => {})).abgemeldet === true, "Abgemeldet wird erkannt");
+// iPhone (ab 5.31): derselbe Kern als Benutzerskript in Safari, neue Dateien gehen mit Code an das Google-Skript
+const { userskript } = await import("../werkzeug/olat-helfer/iphone.mjs");
+const quelle = userskript();
+ok(/^\/\/ ==UserScript==[\s\S]*?@match +https:\/\/olat-ce\.server\.uni-frankfurt\.de\/\*[\s\S]*?\/\/ ==\/UserScript==\n\/\/ Studium-Helfer \(OLAT\) · findet/.test(quelle), "iPhone: Kopf mit @match, danach der Kern der Chrome-Erweiterung");
+globalThis.fetch = async (url, opt) => { const pfad = new URL(url).pathname; aufrufe.push({ pfad, opt }); if (/\.pdf$/.test(pfad)) return new Response("PDFDATA"); return new Response(SEITEN[pfad] || "<html>Login</html>", { status: SEITEN[pfad] ? 200 : 404 }); };
+const werte = {};
+async function iphone({ suche = "", eingabe = "", antwort = { ok: true, id: "d1" } } = {}) {
+  const gesendet = [], meldungen = [];
+  const GM = { getValue: async (k, s) => (k in werte ? werte[k] : s), setValue: async (k, v) => { werte[k] = v; },
+    xmlHttpRequest: (o) => { gesendet.push(JSON.parse(o.data)); setTimeout(() => o.onload({ status: 200, responseText: JSON.stringify(antwort) }), 0); } };
+  const el = { style: {}, setAttribute() {}, remove() {}, set textContent(x) { meldungen.push(x); } };
+  const document = { body: { appendChild() {} }, createElement: () => el };
+  class FileReader { readAsDataURL(b) { b.arrayBuffer().then((a) => { this.result = "data:application/pdf;base64," + Buffer.from(a).toString("base64"); this.onload(); }); } }
+  new Function("GM", "document", "location", "prompt", "FileReader", "self", quelle)(GM, document, { search: suche, hash: "" }, () => eingabe, FileReader, globalThis);
+  for (let i = 0; i < 100 && !meldungen.some((m) => /bereit|in Drive ›|nichts Neues|passt nicht|kein gültiger|Fehler \(/.test(m)); i++) await new Promise((r) => setTimeout(r, 20));
+  return { gesendet, letzte: meldungen[meldungen.length - 1] || "" };
+}
+let ri = await iphone({ eingabe: "falsch" });
+ok(/kein gültiger Code/.test(ri.letzte) && !werte.code && !werte.stand, "iPhone: ungültiger Code wird nicht gespeichert");
+const CODE = "ab".repeat(32);
+ri = await iphone({ eingabe: CODE });
+const st1 = JSON.parse(werte.stand || "{}");
+ok(/bereit/.test(ri.letzte) && werte.code === CODE && !ri.gesendet.length && st1.start && Object.keys(st1.bekannt).length === 2, "iPhone: erster Lauf merkt sich nur, was schon da ist");
+const zahl = aufrufe.length; ri = await iphone();
+ok(aufrufe.length === zahl && ri.letzte === "", "iPhone: innerhalb von 3 Stunden kein neuer Lauf");
+const ohneEV5 = () => { const s = JSON.parse(werte.stand); delete s.bekannt[Object.keys(s.bekannt).find((k) => k.includes("EV5"))]; werte.stand = JSON.stringify(s); };
+ohneEV5(); ri = await iphone({ suche: "?helfer" });
+const gi = ri.gesendet[0] || {};
+ok(ri.gesendet.length === 1 && gi.was === "olat-datei" && gi.code === CODE && gi.fach === "FW1 Sprachwissenschaft" && gi.name === "EV5_graphematik.pdf" && Buffer.from(gi.daten || "", "base64").toString() === "PDFDATA" && /1 neue Datei/.test(ri.letzte),
+  "iPhone: neue Datei geht mit Code und Fach an das Google-Skript");
+ohneEV5(); ri = await iphone({ suche: "?helfer", antwort: { ok: false, fehler: "anmeldung" } });
+ok(werte.code === "" && /passt nicht/.test(ri.letzte) && Object.keys(JSON.parse(werte.stand).bekannt).length === 1, "iPhone: abgelehnter Code wird vergessen, die Datei kommt beim nächsten Mal");
+
 console.log(fehler ? `OLAT-Helfer: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `OLAT-Helfer: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

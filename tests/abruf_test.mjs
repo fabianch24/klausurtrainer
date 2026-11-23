@@ -203,5 +203,26 @@ ok(lw.ok && lw.name === "Standke 2022.pdf" && Buffer.from(lw.daten, "base64").to
 ok(gh({ was: "datei", id: "quiz-bauplan-0001", wissen: true }).fehler === "unbekannt" && gh({ was: "datei", id: "privat-0000000001", wissen: true }).fehler === "unbekannt" && gh({ was: "datei", id: "foto-0000000001", wissen: true }).fehler === "unbekannt", "Drive-Wissen: Quiz-App, Dateien außerhalb von Studium und Bilder gibt es nicht");
 ok(post({ was: "alle", token: token(FB) }).fehler === "was", "Drive-Wissen: nur für GitHub, nicht über Mein Tag");
 
+// OLAT vom iPhone (ab 5.31): Code nur über die App, Dateien landen in Eingang › Fach, nichts doppelt
+const mitAblage = (o) => Object.assign(o, { createFolder: (n) => mitAblage(haengen(o, wOrdner("neu-" + n, n))), getFilesByName: (n) => iterW(o.dateien.filter((d) => d.getName() === n)),
+  createFile: (blob) => { const d = wDatei("olat-" + o.dateien.length, blob.name, o); d.typ = blob.typ; d.bytes = blob.bytes; return d; } });
+mitAblage(eingang); mitAblage(fd1);
+ctx.Utilities = { ...ctx.Utilities, getUuid: () => crypto.randomUUID(), base64Decode: (s) => signed(Buffer.from(s, "base64")),
+  newBlob: (b, typ, name) => ({ bytes: b, typ, name, getDataAsString: () => Buffer.from(b.map((x) => x & 255)).toString("utf8"), setName(n) { this.name = n; return this; } }) };
+ok(post({ was: "olat-datei", code: "x".repeat(64), fach: "FD1 Literaturdidaktik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung", "OLAT vom iPhone: ohne eingerichteten Code nichts");
+const oc = post({ was: "olat-code", token: token(FB) });
+ok(oc.ok && /^[0-9a-f]{64}$/.test(oc.code) && post({ was: "olat-code", token: token(FB) }).code === oc.code, "OLAT-Code: nur über die App, bleibt gleich");
+ok(post({ was: "olat-code", token: token({ ...FB, email: "freund@test.de" }) }).grund === "person" && post({ was: "olat-code", token: token(GUT) }).fehler === "was", "OLAT-Code: anderes Konto und GitHub bekommen ihn nicht");
+const pdfB64 = Buffer.from("%PDF-1.4 Folien 7").toString("base64");
+const o1 = post({ was: "olat-datei", code: oc.code, fach: "FD1 Literaturdidaktik", name: "Folien zur Sitzung 07.pdf", daten: pdfB64 });
+const neuD = fd1.dateien.find((d) => d.getName() === "Folien zur Sitzung 07.pdf");
+ok(o1.ok && o1.id && neuD && neuD.typ === "application/pdf" && Buffer.from(neuD.bytes.map((x) => x & 255)).toString() === "%PDF-1.4 Folien 7", "OLAT vom iPhone: Datei landet als PDF in Eingang › Fach");
+ok(post({ was: "olat-datei", code: oc.code, fach: "FD1 Literaturdidaktik", name: "Folien zur Sitzung 07.pdf", daten: pdfB64 }).schon === true && fd1.dateien.filter((d) => d.getName() === "Folien zur Sitzung 07.pdf").length === 1, "OLAT vom iPhone: gleiche Datei nicht doppelt");
+const o2 = post({ was: "olat-datei", code: oc.code, fach: "G1 Arithmetik", name: "../Übung 06.pdf", daten: pdfB64 });
+const g1o = eingang.unter.find((u) => u.name === "G1 Arithmetik");
+ok(o2.ok && g1o && g1o.dateien.length === 1 && !/\//.test(g1o.dateien[0].getName()), "OLAT vom iPhone: neuer Fachordner, Schrägstriche im Namen unschädlich");
+const neuCode = post({ was: "olat-code", token: token(FB), neu: true }).code;
+ok(neuCode !== oc.code && post({ was: "olat-datei", code: oc.code, fach: "x", name: "b.pdf", daten: pdfB64 }).fehler === "anmeldung", "OLAT-Code neu erzeugt: der alte gilt nicht mehr");
+
 console.log(fehler ? `Google-Skript: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Google-Skript: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
