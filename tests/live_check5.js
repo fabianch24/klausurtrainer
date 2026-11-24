@@ -23,7 +23,7 @@ async function seite(b, opts) {
   ok(info.w === 390 && info.sw <= 390, 'Handy 390 px ohne Querscrollen (' + info.sw + ')');
   ok(/apple-system|SF Pro/.test(info.font) && info.fig, 'Design 5.24 ist online (Schrift ' + info.font.split(',')[0] + ', Figur da)');
   ok(info.himmel === 3 && !info.bewegt, 'Design 5.33 ist online (Himmel mit drei Lichtern, im Test ohne Bewegung)');
-  ok(info.hy === 'auto' && info.kurz.join() === 'Literaturdidaktik,Bildungswissenschaften,Sprachwissenschaft', 'Version 5.6 ist online (Silbentrennung an, Prüfungen ausgeschrieben)');
+  ok(info.hy === 'auto' && info.kurz.join() === 'Literaturdidaktik,Bildungswissenschaften,Sprachwissenschaft,Arithmetik', 'Version 5.6 ist online (Silbentrennung an, Prüfungen ausgeschrieben)');
   ok(info.mods.includes('fw1-spr'), 'Lerndaten online: ' + info.mods.join(', ') + ' · Stand ' + info.stand);
   await p.waitForSelector('[data-k="anmelden"]', { timeout: 10000 }).catch(() => {});
   ok(await p.locator('[data-k="anmelden"]').count() === 1, 'Anmeldeknopf sichtbar (Firebase-Konfiguration aktiv)');
