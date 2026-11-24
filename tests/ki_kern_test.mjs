@@ -237,6 +237,38 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" }); ok(r.status === 503 && r.body.fehler === "keinmodell", "Kein Schlüssel eingerichtet: klare Meldung");
   ok((await ruf(w, { was: "plan", frage: "Was ist ein Phonem?" })).body.stellen.length >= 3, "Ohne Zentrale liefert der Plan trotzdem Fundstellen");
 
+  // Cloudflare (ab 5.34): Adresse mit Konto-ID, gemeinsames Tageskontingent ruht bis Mitternacht (UTC)
+  const CF = { CLOUDFLARE_API_TOKEN: "geheim-cf-222", CLOUDFLARE_ACCOUNT_ID: "0123456789abcdef0123456789abcdef" };
+  const andereAmLimit = (a, json) => (a.host.startsWith("generativelanguage") || a.host === "api.groq.com" ? json(429, { error: { message: "quota" } }, { "retry-after": "40" }) : null);
+  w = welt(CF, { vorher: andereAmLimit });
+  r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" });
+  const cfq = w.anfragen.find((x) => x.host === "api.cloudflare.com");
+  ok(r.body.ok && r.body.von.id === "cf-gpt" && r.body.von.anbieter === "Cloudflare", "Gemini und Groq am Limit: Cloudflare übernimmt (" + JSON.stringify(r.body.von) + ")");
+  ok(cfq && cfq.url === "https://api.cloudflare.com/client/v4/accounts/" + CF.CLOUDFLARE_ACCOUNT_ID + "/ai/v1/chat/completions" && cfq.kopf.authorization === "Bearer " + CF.CLOUDFLARE_API_TOKEN && cfq.body.model === "@cf/openai/gpt-oss-120b" && cfq.body.max_tokens > 900,
+    "Cloudflare: Adresse mit Konto-ID, Schlüssel im Kopf, max_tokens gesetzt");
+  for (const kid of ["", "../../zones", "kurz"]) {
+    const s = await ruf(welt({ ...CF, CLOUDFLARE_ACCOUNT_ID: kid }), { was: "status" });
+    ok(!s.body.modelle.some((m) => m.anbieter === "Cloudflare") && s.body.anbieter.find((x) => x.id === "cloudflare").bereit === false, "Konto-ID „" + kid + "“: Cloudflare gilt als nicht eingerichtet");
+  }
+  w = welt(CF, { vorher: (a, json) => (a.host === "api.cloudflare.com" ? json(429, { errors: [{ code: 4006, message: "you have used up your daily free allocation of 10,000 neurons, please upgrade" }] }) : andereAmLimit(a, json)) });
+  r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" });
+  ok(r.status === 429 && r.body.fehler === "limit", "Tageskontingent bei Cloudflare, die anderen am Limit: Meldung „ausgelastet“");
+  const cfVorher = w.anfragen.filter((x) => x.host === "api.cloudflare.com").length;
+  w.vor(20 * 60000); r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" }); await ruf(w, { was: "plan", frage: "Was ist ein Phonem?" });
+  ok(cfVorher === 1 && r.body.fehler === "limit" && r.body.versucht.some((v) => v.id === "cf-gpt" && v.grund === "limit") && w.anfragen.filter((x) => x.host === "api.cloudflare.com").length === 1,
+    "Nach dem Tageskontingent ruhen alle Cloudflare-Modelle bis Mitternacht (UTC)");
+  w.vor(14 * 3600000); r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" }, await token({ iat: JETZT / 1000 + 51000, auth_time: JETZT / 1000 + 51000, exp: JETZT / 1000 + 54000 }));
+  ok(w.anfragen.filter((x) => x.host === "api.cloudflare.com").length > 1, "Nach Mitternacht (UTC) wird Cloudflare wieder gefragt");
+
+  // Claude oder ChatGPT über Puter (ab 5.34): nurAuftrag gibt die fertige Anfrage zurück, kein Modell wird gefragt
+  w = welt();
+  r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?", nurAuftrag: true });
+  const keinModell = () => !w.anfragen.some((x) => x.body && (x.body.messages || x.body.contents));
+  ok(r.body.ok && r.body.auftrag && /Phonem/.test(r.body.auftrag.nachrichten.slice(-1)[0].text) && r.body.auftrag.system.length > 100 && r.body.auftrag.max > 0 && r.body.stellen.length >= 1 && keinModell(),
+    "nurAuftrag: System, Verlauf und Folienauszüge zurück, kein Modell gefragt");
+  r = await ruf(w, { was: "antwort", frage: "Wie spät ist es in Tokio?", bereich: "allgemein", nurAuftrag: true });
+  ok(r.body.ok && r.body.auftrag && /Tokio/.test(r.body.auftrag.nachrichten.slice(-1)[0].text) && keinModell(), "nurAuftrag auch bei allgemeinen Fragen");
+
   // Bezahlte Anbieter nur mit ausdrücklicher Freigabe
   w = welt({ OPENAI_API_KEY: GEHEIM.OPENAI_API_KEY });
   r = await ruf(w, { was: "status" });

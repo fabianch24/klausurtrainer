@@ -597,6 +597,8 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-rund[aria-expanded="true"] { border-color: var(--blau); color: var(--blau); background: var(--blau-hell); }
 .ki-rund .ic { width: 20px; height: 20px; }
 .segment.ki-modi { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
+.segment.ki-modi button { padding-inline: 4px; min-width: 0; }
+@media (max-width: 380px) { .segment.ki-modi button { font-size: .8rem; } } /* 360 px: „Gründlich“ passt auch ausgewählt (fett) */
 .ki-liste { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .ki-frage { align-self: flex-end; max-width: 85%; min-width: 0; padding: 10px 14px; border-radius: 18px 18px 4px 18px; background: var(--blau); color: var(--auf-blau); white-space: pre-wrap; overflow-wrap: break-word; }
 .ki-antwort { padding: 14px 16px; }

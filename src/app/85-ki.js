@@ -16,7 +16,7 @@
 const KI_PFAD = "/.netlify/functions/ki", KI_MAX = 40;
 const KI_MODI = { auto: ["Auto", "Die KI wählt selbst."], schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
 S.ki = { status: ls.get("kt-ki-status", null), chat: ls.get("kt-ki-chat", []), werk: ls.get("kt-ki-werk", []), allg: ls.get("kt-ki-allg", []), bwahl: ls.get("kt-ki-bwahl", "auto"),
-  mwahl: ls.get("kt-ki-mwahl", "auto"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
+  mwahl: ls.get("kt-ki-mwahl", "auto"), engine: ls.get("kt-ki-engine", "gratis"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
   gh: { liste: null, laedt: false, fehler: null, nach: null, text: "", t: 0 } }; // gh: Änderungen des Programmier-Agenten
 const kiBereiche = () => { const st = S.ki.status || {}; return [["auto", "Auto"], ["lernen", "Lernen"], ...(st.allgemein ? [["allgemein", "Allgemein"]] : []), ...(st.werkstatt ? [["website", "Website"]] : [])]; };
 const kiVoll = () => !!(S.ki.status && S.ki.status.stufe === "voll");
@@ -57,6 +57,7 @@ function kiVergessen() {
 }
 
 async function kiRuf(daten) {
+  if (window.__kt_test && typeof window.__kt_ruf === "function") return window.__kt_ruf(daten); // nachgestellte KI-Zentrale (tests/puter_test.js)
   let r;
   try {
     const fb = fbBereit || await firebase(), u = fb.auth.currentUser;
@@ -156,6 +157,9 @@ function kiLernstand() {
 async function kiSenden(text) {
   const frage = String(text == null ? S.ki.entwurf : text).trim();
   if (!frage || S.ki.laeuft || !S.ki.status) return;
+  // Claude oder ChatGPT über Puter (ab 5.34). Die Anmeldung bei Puter startet hier, noch im Tippen, sonst blockiert der Browser ihr Fenster.
+  const art = PUTER[S.ki.engine] ? S.ki.engine : null;
+  const anmeldung = art && window.puter && window.puter.auth && !puterAngemeldet() ? window.puter.auth.signIn().catch(() => null) : null;
   const liste = S.ki.chat, lauf = (S.ki.laeuft = { text: "" }), spur = [], vorname = meinName().split(/\s+/)[0] || (S.nutzer && S.nutzer.vorname) || "";
   let bereich = kiBereichFuer(frage), modus = kiModusFuer(bereich);
   const frageN = { r: "n", t: frage, bereich }; liste.push(frageN); S.ki.entwurf = "";
@@ -177,7 +181,9 @@ async function kiSenden(text) {
   };
   let aus;
   try {
-    if (bereich === "allgemein") aus = await allgemein();
+    if (art) aus = await kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernstand: KI_PLANFRAGE.test(frage) ? kiLernstand() : "" });
+    if (aus) { /* Claude oder ChatGPT hat geantwortet, ohne Prüfer der Gratis-Modelle */ }
+    else if (bereich === "allgemein") aus = await allgemein();
     else if (modus === "schnell" && bereich === "lernen") {
       zeige("Antwort wird geschrieben");
       const a = await kiMitAusweichen({ was: "antwort", ...basis(), ...(KI_PLANFRAGE.test(frage) ? { lernstand: kiLernstand() } : {}) });
@@ -229,6 +235,7 @@ async function kiSenden(text) {
         }
       }
     }
+    if (art && !aus.puter && PUTER_HINWEIS[S.puter.hinweis]) aus.puterHinweis = PUTER_HINWEIS[S.puter.hinweis];
     if (ab && bereich === "lernen" && aus.t) Object.assign(aus, kiBuchen(aus.t));
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
     // Gedächtnis nebenher (ab 5.26 erst mit dem neuesten Stand aus Firestore, sonst überschreibt eine alte Kopie im Browser, was Claude aufgeräumt hat)
@@ -378,12 +385,13 @@ function kiZurStelle(s) {
 }
 function kiAntwort(n) {
   const stellen = (n.stellen || []).filter((s) => s && s.name), spurL = (n.spur || []).filter((x) => x && x.name), letzter = spurL.filter((x) => ["Antwort", "Korrektur", "Vorsitz", "Stimme"].includes(x.rolle)).pop();
-  const marke = n.modus === "allgemein" ? (stellen.length ? ["", "Mit Websuche"] : ["leer", n.ged ? "Mit Gedächtnis" : "Allgemein"]) : n.rat ? ["", "Rat aus " + n.rat + " Modellen"] : n.verbessert ? ["gruen", "Geprüft und verbessert"] : n.urteil === "ok" ? ["gruen", "Geprüft"]
+  const marke = n.puter ? ["", "Von " + n.puter] : n.modus === "allgemein" ? (stellen.length ? ["", "Mit Websuche"] : ["leer", n.ged ? "Mit Gedächtnis" : "Allgemein"]) : n.rat ? ["", "Rat aus " + n.rat + " Modellen"] : n.verbessert ? ["gruen", "Geprüft und verbessert"] : n.urteil === "ok" ? ["gruen", "Geprüft"]
     : n.urteil === "kleinigkeit" ? ["", "Geprüft, mit Hinweis"] : n.urteil === "fehler" ? ["rot", "Prüfer hat Zweifel"] : ["leer", "Ungeprüft"];
   const offeneHinweise = !n.verbessert && (n.urteil === "kleinigkeit" || n.urteil === "fehler") ? n.hinweise || [] : [];
   return h("article", { class: "ki-antwort blatt" },
     n.bewertung && KI_BEWERTUNG[n.bewertung] ? h("span", { class: "marker " + KI_BEWERTUNG[n.bewertung][0], "data-k": "ki-bewertung" }, KI_BEWERTUNG[n.bewertung][1]) : null,
     kiMd(kiOhneMarken(n.t), n),
+    n.puterHinweis ? h("p", { class: "mini leise", "data-k": "puter-hinweis" }, n.puterHinweis) : null,
     offeneHinweise.length ? h("details", { class: "ki-hinweis" }, h("summary", null, "Hinweis des Prüfers"), h("p", null, offeneHinweise.join(" "))) : null,
     n.werk && /###\s*Ziel/.test(n.t) ? h("div", { class: "aktionen-zeile" }, h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-kopieren", onclick: (ev) => kiKopieren(ev.currentTarget, n.t) }, "Auftrag kopieren"),
       n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen")
@@ -417,7 +425,7 @@ function kiNachrichten() {
     return [h("div", { class: "ki-leer" }, figur("froh"),
       h("p", null, mitName(st.werkstatt ? "Frag mich etwas: zu deinen Vorlesungen, zur App oder einfach so." : "Frag mich etwas zu deinen Vorlesungen.")),
       h("div", { class: "ki-vorschlaege" }, kiVorschlaege().map((v, i) => h("button", { class: "ki-vorschlag", type: "button", "data-k": "ki-vorschlag-" + i, onclick: () => kiSenden(v) }, v))),
-      h("p", { class: "mini leiser" }, "Antworten mit Quellen aus den Folien. Fragen gehen an KI-Anbieter (" + (anbieter || "Groq") + "), bitte nichts Persönliches eingeben."))];
+      h("p", { class: "mini leiser" }, "Antworten mit Quellen aus den Folien. Fragen gehen an KI-Anbieter (" + (anbieter || "Groq") + (PUTER[S.ki.engine] ? ", " + PUTER[S.ki.engine].name + " über Puter" : "") + "), bitte nichts Persönliches eingeben."))];
   }
   for (const n of liste) {
     if (n.r === "n") aus.push(h("div", { class: "ki-frage" }, n.t));
@@ -453,6 +461,7 @@ function viewKi() {
         h("button", { type: "button", "data-k": "ki-bereich-" + b, "aria-pressed": S.ki.bwahl === b ? "true" : "false", disabled: !!S.ki.laeuft, onclick: () => { S.ki.bwahl = b; ls.set("kt-ki-bwahl", b); render(); } }, t)))] : null,
       modi.length > 2 ? [h("p", { class: "mini leise" }, "Wie gründlich?"), h("div", { class: "segment ki-modi", role: "group", "aria-label": "Gründlichkeit" }, modi.map((m) =>
         h("button", { type: "button", "data-k": "ki-modus-" + m, "aria-pressed": S.ki.mwahl === m ? "true" : "false", title: KI_MODI[m][1], onclick: () => { S.ki.mwahl = m; ls.set("kt-ki-mwahl", m); render(); } }, KI_MODI[m][0])))] : null,
+      puterWahl(),
       st.allgemein ? h("div", { class: "zeile ki-zeile" }, h("p", { class: "mini leise dehn" }, "Websuche immer an (sonst nur bei aktuellen Themen)"),
         h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche")) : null) : null);
   if (!S.nutzer) return [kopf, h("section", { class: "blatt leise" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, um den KI-Chat zu nutzen.")];
@@ -477,6 +486,7 @@ function viewKi() {
   feld.value = S.ki.entwurf;
   if (S.ki.entwurf) requestAnimationFrame(() => { feld.style.height = "auto"; feld.style.height = Math.min(feld.scrollHeight + 4, 150) + "px"; });
   if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
+  if (PUTER[S.ki.engine] && !window.puter && !S.puter.laden) puterHolen().then(() => renderWennRuhig(), () => {}); // vorladen: die Anmeldung muss später sofort gehen
   return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : "") + (S.ki.laeuft ? " denkt" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
