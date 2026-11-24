@@ -68,12 +68,18 @@ async function kiRuf(daten) {
   if (!j || !j.ok) throw { fehler: (j && j.fehler) || "intern", meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar.", versucht: (j && j.versucht) || [] };
   return j;
 }
-// Antwortet das erste Modell nicht rechtzeitig, fragt ein zweiter Aufruf die übrigen.
+// Antwortet das erste Modell nicht rechtzeitig, fragt ein zweiter Aufruf die übrigen. Sind Modelle nur für diese Minute ausgelastet
+// (Kontingent der kostenlosen Stufen, z. B. beim Prüfstand), wartet die App kurz und fragt sie noch einmal (ab 5.32).
 async function kiMitAusweichen(daten) {
   try { return await kiRuf(daten); }
   catch (e) {
-    if (!["zeit", "ausfall"].includes(e.fehler) || !e.versucht.length) throw e;
-    return kiRuf({ ...daten, ohne: e.versucht.map((v) => v.id) });
+    const versucht = e.versucht || [], hart = versucht.filter((v) => !["limit", "gross"].includes(v.grund)).map((v) => v.id);
+    if (e.fehler === "limit" || (["zeit", "ausfall"].includes(e.fehler) && hart.length < versucht.length)) {
+      await new Promise((r) => setTimeout(r, 12000));
+      return kiRuf({ ...daten, ...(hart.length ? { ohne: hart } : {}) });
+    }
+    if (!["zeit", "ausfall"].includes(e.fehler) || !versucht.length) throw e;
+    return kiRuf({ ...daten, ohne: versucht.map((v) => v.id) });
   }
 }
 async function kiStatusLaden(erzwingen) {
@@ -246,7 +252,7 @@ const KI_PRUEFSTAND = [
   { frage: "Welches Prinzip ist dafür verantwortlich, dass Hemd nicht *Hemt geschrieben wird?", muss: [/morpholog/i] },
   { frage: "Im Englischen ist der Plural von party parties und nicht *partys. Im Deutschen ist der Plural Partys. Überlegen Sie, welche Prinzipien bei der Übertragung ins Deutsche heranzuziehen sind.", muss: [/etymolog/i, /morpholog/i] },
   { frage: "Wie heißen die verschiedenen Realisierungsvarianten eines Morphems?", muss: [/allomorph/i] },
-  { frage: "Die Türme, auf den Türmen, der Turm, des Turms: Wie viele verschiedene Wörter sind das?", muss: [/lexem/i, /wortform/i] },
+  { frage: "Die Türme, auf den Türmen, der Turm, des Turms: Wie viele verschiedene Wörter sind das?", muss: [/lexem|lexikalische[sn]? wort/i, /wortform/i] }, // „lexikalisches Wort“ ist dasselbe wie Lexem (ab 5.32)
   { frage: "Sind [x] in „Bach“ und [ç] in „ich“ zwei Phoneme oder Allophone? Begründe.", muss: [/allophon/i] },
 ];
 async function kiPruefstand() {

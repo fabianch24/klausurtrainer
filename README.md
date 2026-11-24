@@ -6,7 +6,7 @@ Live: https://prufungstrainer.netlify.app · Alles Weitere steht in **Bauplan.md
 ## Aufbau in Kürze
 - `src/` Quellen der App (`src/app/*.js`, Inhalte in `src/inhalt/`), gebaut mit `python3 src/bauen.py alles`.
   Die Website startet auch ohne Netz (`sw.js`, erzeugt von `src/website.py`) und holt neue Inhalte, während sie offen ist.
-- `netlify/functions/ki/` KI-Zentrale (Netlify-Funktion): Anmeldung, kostenlose Modelle (Gemini, Groq, OpenRouter …),
+- `netlify/functions/ki/` KI-Zentrale (Netlify-Funktion): Anmeldung, kostenlose Modelle (Gemini, Groq, optional Cerebras und Mistral),
   Suche in den Unterlagen, Gedächtnis-Netz, Erweiterungen in `plugins/`.
 - `netlify/functions/mcp/` Claude-Anschluss (MCP-Server mit OAuth): Claude nutzt die Modelle, die Suche, das Gedächtnis,
   sieht die GitHub-Abläufe und ändert das Repository ohne PC (`repo_stand`, `repo_lesen`, `repo_aendern`).
@@ -20,6 +20,6 @@ Live: https://prufungstrainer.netlify.app · Alles Weitere steht in **Bauplan.md
 Jeder Stand auf `main` wird von `.github/workflows/veroeffentlichen.yml` gebaut, geprüft und nur bei Grün auf Netlify
 veröffentlicht, danach live geprüft. Niemand lädt von Hand hoch.
 
-Geheimnisse (nie im Code): Netlify-Umgebungsvariablen `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `KI_NUTZER`,
+Geheimnisse (nie im Code): Netlify-Umgebungsvariablen `GEMINI_API_KEY`, `GROQ_API_KEY`, `KI_NUTZER`,
 `GITHUB_TOKEN`; GitHub-Actions-Geheimnisse `GEMINI_API_KEY`, `GROQ_API_KEY`, `NETLIFY_AUTH_TOKEN`
 (optional `OPENROUTER_API_KEY` als Ersatz für Lernpfad und Agent).

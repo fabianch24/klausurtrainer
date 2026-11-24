@@ -226,7 +226,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(w.anfragen[w.anfragen.length - 2].host.startsWith("generativelanguage"), "Nach der Sperre wird es wieder versucht");
   w = welt({}, { vorher: (a, json) => json(429, { error: {} }) });
   r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" });
-  ok(r.status === 429 && r.body.fehler === "limit" && /Tageslimit/.test(r.body.meldung), "Alle Modelle am Limit: verständliche Meldung");
+  ok(r.status === 429 && r.body.fehler === "limit" && /ausgelastet/.test(r.body.meldung), "Alle Modelle am Limit: verständliche Meldung");
   w = welt({}, { vorher: (a, json) => (a.host.startsWith("generativelanguage") ? json(500, {}) : null) });
   r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" }); ok(r.body.ok && r.body.von.id === "groq-gpt", "Ausfall bei Gemini: Groq übernimmt");
   w = welt({}, { vorher: async (a) => { const e = new Error("The operation was aborted due to timeout"); e.name = "TimeoutError"; throw e; } });
@@ -246,9 +246,9 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   w = welt({ OPENAI_API_KEY: GEHEIM.OPENAI_API_KEY, KI_BEZAHLT: "ja" });
   r = await ruf(w, { was: "antwort", frage: "Vergleiche Phonem und Graphem", plan: { schwer: true } });
   ok(r.body.von.id === "openai" && w.anfragen[0].body.temperature === undefined && w.anfragen[0].body.max_completion_tokens > 900, "Mit Freigabe: schweres geht an das bezahlte Modell");
-  w = welt({ GEMINI_API_KEY: "", GROQ_API_KEY: "", OPENROUTER_API_KEY: GEHEIM.OPENROUTER_API_KEY, KI_MODELLE: '{"openrouter": ["teuer/modell"]}' });
-  r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" });
-  ok(r.body.ok && /:free$/.test(r.body.von.modell) && w.anfragen.every((a) => !a.body || /:free$/.test(a.body.model)), "OpenRouter: nur kostenlose Modelle (:free), auch wenn ein anderes eingetragen ist");
+  w = welt({ OPENROUTER_API_KEY: GEHEIM.OPENROUTER_API_KEY });
+  r = await ruf(w, { was: "status" });
+  ok(!r.body.modelle.some((m) => /openrouter/i.test(m.id + m.anbieter)) && !r.body.anbieter.some((a) => /openrouter/i.test(a.id + a.name)), "OpenRouter ist gestrichen (ab 5.32), auch wenn noch ein Schlüssel da ist");
 }
 
 /* ---------- 4. Ablauf: Zentrale, Fachmodell, Prüfer, Korrektur, Rat ---------- */
@@ -505,7 +505,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   const ohneGroq = welt({ GROQ_API_KEY: "" });
   await ruf(ohneGroq, { was: "antwort", frage: "Überlegen Sie, warum Partys.", plan: { aufgabe: "erklaeren", afb: 3 } });
   const g = ohneGroq.anfragen[ohneGroq.anfragen.length - 1];
-  ok(g.body.generationConfig.thinkingConfig.thinkingLevel === "high" && g.body.generationConfig.maxOutputTokens >= 900 + 3000 + 5000, "Ohne Groq: Gemini Flash denkt bei Transfer mit hoher Stufe");
+  ok(/flash-lite/.test(g.url) && g.body.generationConfig.thinkingConfig.thinkingLevel === "high" && g.body.generationConfig.maxOutputTokens >= 900 + 1200 + 5000, "Ohne Groq: Gemini Flash-Lite (schneller als Flash, ab 5.32) denkt bei Transfer mit hoher Stufe");
   const pr = await ruf(w, { was: "pruefung", frage: AUFGABEN, stellen: ids, antwort: a.body.text, von: "groq-gpt", plan: p.body.plan });
   const pq = w.anfragen[w.anfragen.length - 1];
   ok(pr.body.ok && pr.body.von.id !== "groq-gpt" && /Löse die Aufgabe zuerst selbst/.test(pq.body.messages[0].content) && /Bemängle keine Formulierungen/.test(pq.body.messages[0].content), "Prüfer löst selbst und prüft fachlich, nicht nur gegen die Auszüge (" + pr.body.von.name + ")");
@@ -544,6 +544,36 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(p.body.plan.aufgabe === "website" && /"website": Es geht um die Lern-Website/.test(zq.replace(/\\"/g, '"')) && /als MP3/.test(zq), "Zentrale erkennt Website-Wünsche mit dem Gespräch davor (Besitzer)");
   p = await ruf(wz, { was: "plan", frage: "kannst du das noch einbauen?" }, GAST);
   ok(p.status === 200 && p.body.plan.aufgabe === "erklaeren", "Ohne Werkstatt wird aus „website“ eine normale Frage");
+}
+
+/* ---------- Kontingent pro Minute und kürzerer Verlauf (ab 5.32) ---------- */
+{
+  const istGroqChat = (a) => a.host === "api.groq.com" && a.body && Array.isArray(a.body.messages);
+  const PRUEF = { was: "pruefung", frage: "Wie viele Grapheme hat Schiff?", antwort: "Vier Grapheme: <sch>, <i>, <ff>. ".repeat(40), stellen: [], plan: { aufgabe: "erklaeren" } };
+  let w = welt({}, { vorher: (a, json) => (istGroqChat(a) ? json(413, { error: { message: "Request too large for model `openai/gpt-oss-120b` on tokens per minute (TPM): Limit 1000, Requested 2400, please reduce your message size and try again." } }) : null) });
+  let r = await ruf(w, PRUEF);
+  const n1 = w.anfragen.filter(istGroqChat).length;
+  ok(r.body.ok && r.body.von.anbieter === "Google" && r.body.versucht.some((v) => v.id === "groq-gpt" && v.grund === "gross"), "Zu groß für Groqs Kontingent pro Minute: gleich das nächste Modell (" + JSON.stringify(r.body.versucht) + ")");
+  r = await ruf(w, PRUEF);
+  ok(r.body.ok && w.anfragen.filter(istGroqChat).length === n1 && r.body.versucht.some((v) => v.id === "groq-gpt" && v.grund === "gross"), "Danach wird Groq für so große Anfragen gar nicht erst gefragt");
+  const urteil = { choices: [{ message: { role: "assistant", content: '{"urteil": "ok", "hinweise": []}' }, finish_reason: "stop" }] };
+  w = welt({}, { vorher: (a, json) => (istGroqChat(a) ? json(200, urteil, { "x-ratelimit-limit-tokens": "8000", "x-ratelimit-remaining-tokens": "300", "x-ratelimit-reset-tokens": "45.5s" }) : null) });
+  r = await ruf(w, PRUEF);
+  ok(r.body.von.id === "groq-gpt", "Groq prüft und meldet nur noch 300 Tokens Rest für diese Minute");
+  r = await ruf(w, PRUEF);
+  ok(r.body.ok && r.body.von.id !== "groq-gpt" && r.body.versucht[0].id === "groq-gpt" && r.body.versucht[0].grund === "limit", "Rest reicht nicht: anderes Modell, ohne Groq-GPT zu fragen (" + r.body.von.id + ")");
+  w.vor(46000);
+  r = await ruf(w, PRUEF);
+  ok(r.body.von.id === "groq-gpt", "Nach der neuen Minute ist Groq-GPT wieder dran");
+  // Verlauf: neueste Nachrichten zuerst, zusammen höchstens 4000 Zeichen
+  w = welt();
+  const lang = Array.from({ length: 8 }, (_, i) => ({ r: i % 2 ? "k" : "n", t: (i === 7 ? "NEUESTE " : "alt " + i + " ") + "x".repeat(3000) }));
+  await ruf(w, { was: "antwort", frage: "Und was heißt das für Schiff?", verlauf: lang, plan: { aufgabe: "erklaeren", afb: 1 } });
+  const b = w.anfragen[w.anfragen.length - 1].body, texte = b.contents ? b.contents.map((c) => c.parts[0].text) : b.messages.filter((m) => m.role !== "system").map((m) => m.content);
+  const davor = texte.slice(0, -1).join("");
+  ok(davor.length <= 4100 && /NEUESTE/.test(davor) && !/alt 0 /.test(davor), "Verlauf gekürzt: neueste Nachrichten, höchstens 4000 Zeichen (" + davor.length + ")");
+  await ruf(w, { was: "antwort", frage: "Bau mir einen Knopf", bereich: "website", plan: { aufgabe: "erklaeren", afb: 1 } });
+  ok(/- tests\/: [^\n]*ki_kern_test\.mjs/.test(JSON.stringify(w.anfragen[w.anfragen.length - 1].body).replace(/\\n/g, "\n")), "Werkstatt: Dateiliste kompakt, Tests nur mit Namen");
 }
 
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");
