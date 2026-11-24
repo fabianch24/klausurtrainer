@@ -253,7 +253,7 @@ function lernpaketText(p) {
   const ms = modsVon(p), z = [], abc = "abcdefghij", heute = new Date(jetzt()).toLocaleDateString("de-DE");
   const md = (t) => String(t || "").replace(/^:::[ \t]*[\w-]*[ \t]*(.*)$/gm, (_, x) => (x.trim() ? "**" + x.trim() + "**" : "")).replace(/\s::\s/g, ": ").replace(/\n{3,}/g, "\n\n").trim();
   z.push("# Lernpaket " + p.titel + " (Stand " + heute + ")");
-  z.push("Du bist mein Lernpartner für die Klausur " + p.titel + (p.termin ? " (" + p.termin + ")" : "") + "." + (p.format ? " Format: " + p.format + "." : "")
+  z.push("Du bist mein Lernpartner für " + (p.ohneKlausur ? p.titel + " (keine Klausur in diesem Semester)" : "die Klausur " + p.titel + (p.termin ? " (" + p.termin + ")" : "")) + "." + (p.format ? " Format: " + p.format + "." : "")
     + " Nutze nur dieses Material und kennzeichne eigene Ergänzungen. Frag mich immer nur eine Sache auf einmal und warte auf meine Antwort. Gib danach konkretes Feedback: was richtig war, was fehlt und wie eine bessere Antwort lautet."
     + " Verrate die Lösung nicht, bevor ich es versucht habe. Fang mit meinen unsicheren Fragen an, passe die Schwierigkeit an und greif Themen, bei denen ich unsicher war, später wieder auf. Erkläre Schwieriges zuerst einfach und dann mit den Fachbegriffen.");
   const unsicher = ms.flatMap((m) => [...(m.fragen || []), ...(m.aussagen || [])]).filter((d) => frageOffen(S.prog.fragen[d.id]));
