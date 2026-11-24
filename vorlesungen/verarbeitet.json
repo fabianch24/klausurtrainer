@@ -365,10 +365,10 @@
    "name": "02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
    "ergebnis": "fehler",
-   "grund": "nach der Zweitprüfung zu wenig Überblick übrig (1 Abschnitte beanstandet)",
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-24T17:20"
+   "zeit": "2026-11-24T18:28"
   },
   "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
    "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",
