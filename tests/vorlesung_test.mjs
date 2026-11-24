@@ -137,6 +137,7 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const jetzt = Date.parse("2026-11-17T09:20Z");
   ok(V.darfVersuchen(null, jetzt) && !V.darfVersuchen({ ergebnis: "einheit" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 2, zeit: "2026-11-17T09:00" }, jetzt), "Neu und Fehler unter drei Versuchen werden verarbeitet, Fertiges nicht");
   ok(!V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-17T05:00" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-16T22:58" }, jetzt), "Nach drei Fehlversuchen erst nach 6 Stunden wieder");
+  ok(!V.darfVersuchen({ ergebnis: "fehler", versuche: 5, zeit: "2026-11-16T22:58" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 5, zeit: "2026-11-15T08:00" }, jetzt), "Jeder weitere Fehlversuch verdoppelt die Pause (5 Versuche: 24 Stunden)");
   ok(!V.zaehltAlsVersuch("Groq: HTTP 413 {\"error\":{\"message\":\"Request too large\"}}") && !V.zaehltAlsVersuch("Kein Gemini-Modell hat geantwortet (gemini-2.5-flash: nicht verfügbar)") && !V.zaehltAlsVersuch("HTTP 429 RESOURCE_EXHAUSTED") && V.zaehltAlsVersuch("Zu wenig geprüfte Aufgaben (Karten 3)"), "Ausgelastete Modelle zählen nicht als Fehlversuch der Datei");
 }
 // Mathe (ab 5.35): Vorlesungen werden mit Modul auch Einheiten, Übungen und Lösungen bleiben KI-Material

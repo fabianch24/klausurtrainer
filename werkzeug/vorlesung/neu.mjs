@@ -40,8 +40,9 @@ export function darfVersuchen(alt, jetzt = Date.now()) {
   if (alt.ergebnis === "schon-da" && /^Einordnung: entspricht/.test(alt.grund || "") && !alt.stufe) return true;
   if (alt.ergebnis !== "fehler") return false;
   if ((alt.versuche || 0) < 3) return true;
-  const t = Date.parse(String(alt.zeit || "") + (/Z$/.test(alt.zeit || "") ? "" : "Z"));
-  return !isFinite(t) || jetzt - t > 6 * 3600 * 1000;
+  // ab 5.37.1: jeder weitere Fehlversuch verdoppelt die Pause (6, 12, 24 Stunden … höchstens 8 Tage), damit eine Datei, die nie klappt, kein Kontingent frisst
+  const t = Date.parse(String(alt.zeit || "") + (/Z$/.test(alt.zeit || "") ? "" : "Z")), pause = 6 * 3600 * 1000 * 2 ** Math.min(5, (alt.versuche || 0) - 3);
+  return !isFinite(t) || jetzt - t > pause;
 }
 // Ausgelastete oder ausgefallene Modelle sind nicht die Schuld der Datei: zählt nicht als Versuch, der Lauf hört auf.
 export function zaehltAlsVersuch(fehler) {
@@ -587,7 +588,9 @@ export async function lauf(K) {
     if (regel && regel.ergebnis !== "tutorium") { merke(d, regel); bericht.push(`${d.name}: ${regel.grund}`); continue; }
     kandidaten.push({ d, kz });
   }
-  kandidaten.sort((a, b) => a.d.erstellt - b.d.erstellt);
+  // Dateien mit Fehlversuchen zuletzt, damit sie den anderen kein Kontingent wegnehmen (ab 5.37.1, Arithmetik Vorlesung 1 kam immer zuerst)
+  const fehl = (x) => { const a = zustand.dateien[x.d.id]; return a && a.ergebnis === "fehler" ? a.versuche || 0 : 0; };
+  kandidaten.sort((a, b) => fehl(a) - fehl(b) || a.d.erstellt - b.d.erstellt);
   // Nur-KI-Material braucht kein Modell und zählt nicht zur Höchstzahl pro Lauf
   const max = Number(K.env.VORLESUNG_MAX) || 4, mitModell = kandidaten.filter((x) => !x.nurKi);
   const dran = [...kandidaten.filter((x) => x.nurKi), ...mitModell.slice(0, max)];
