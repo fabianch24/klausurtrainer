@@ -562,13 +562,13 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
 
 // Nachprüfung (ab 5.37): Einheiten aus der Zeit vor der Zweitprüfung bekommen sie nachträglich, höchstens max pro Lauf.
 // Nur der Überblick ändert sich, Aufgaben und Kennungen bleiben (Lernstand). Einheiten mit Handfassung (vNN.py) zählen nicht.
-export async function nachpruefen(K, max = 2) {
+export async function nachpruefen(K, max = 2, ende = Infinity) {
   const aus = [], wurzel = path.join(K.wurzel, "src", "inhalt");
   if (!fs.existsSync(wurzel)) return aus;
   for (const kz of fs.readdirSync(wurzel).sort()) {
     const ordner = path.join(wurzel, kz); if (!fs.statSync(ordner).isDirectory()) continue;
     for (const f of fs.readdirSync(ordner).filter((x) => /^v\d\d\.json$/.test(x)).sort()) {
-      if (aus.length >= max) return aus;
+      if (aus.length >= max || Date.now() > ende) return aus;
       const pfad = path.join(ordner, f), j = JSON.parse(fs.readFileSync(pfad, "utf8")), nr = j.meta && j.meta.nr;
       if (!j.recap || !nr || (j.meta.modelle && j.meta.modelle.zweit) || fs.existsSync(path.join(ordner, f.replace(/json$/, "py")))) continue;
       const mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`); if (!fs.existsSync(mat)) continue;
@@ -587,6 +587,8 @@ export async function lauf(K) {
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
   const module = K.ladeModule(K.wurzel), { dateien } = await webApp(K, { was: "liste" });
   const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, stufe: 2, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
+  // Zeitgrenze (ab 5.37.4): Der Job darf 50 Minuten laufen, Bauen, Prüfen und Veröffentlichen brauchen danach etwa 10
+  const start = Date.now(), frist = (Number(K.env.VORLESUNG_MINUTEN) || 25) * 60000;
   let geaendert = false, ausgelastet = false; const kandidaten = [], bericht = [], neu = [];
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id], auchEinheit = !!kz && einheitTrotzNurKi(kz, d.name, module, alt);
@@ -605,6 +607,7 @@ export async function lauf(K) {
   const max = Number(K.env.VORLESUNG_MAX) || 4, mitModell = kandidaten.filter((x) => !x.nurKi);
   const dran = [...kandidaten.filter((x) => x.nurKi), ...mitModell.slice(0, max)];
   for (const { d, kz, nurKi } of dran) {
+    if (!nurKi && Date.now() - start > frist) { bericht.push("Zeit für diesen Lauf aufgebraucht. Der Rest kommt beim nächsten Lauf."); ausgelastet = true; break; }
     K.log("Verarbeite", d.ort + "/" + d.name);
     try {
       const x = nurKi ? await nurMaterial(K, d, kz) : await verarbeite(K, d, kz, module[kz]);
@@ -618,7 +621,7 @@ export async function lauf(K) {
     }
   }
   if (!ausgelastet) {
-    try { for (const x of await nachpruefen(K, 2)) { neu.push(x); bericht.push(`${x.kz} Vorlesung ${x.nr}: Überblick nachgeprüft, ${x.entfernt} Abschnitte entfernt`); } }
+    try { for (const x of await nachpruefen(K, 2, start + frist + 5 * 60000)) { neu.push(x); bericht.push(`${x.kz} Vorlesung ${x.nr}: Überblick nachgeprüft, ${x.entfernt} Abschnitte entfernt`); } }
     catch (e) { bericht.push("Nachprüfung: " + String(e.message).slice(0, 200)); }
   }
   if (mitModell.length > max) bericht.push(`${mitModell.length - max} weitere Dateien kommen beim nächsten Lauf.`);

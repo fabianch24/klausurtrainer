@@ -162,6 +162,7 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const alt = { meta: { nr: 5, titel: "Textverstehen", modelle: { erstellt: "x", geprueft: "y" } }, recap: "### Eins\n- stimmt (F2)\n### Zwei\n- FALSCHER ABSCHNITT (F3)\n### Drei\n- stimmt auch (F4)", karten: [{ id: "fd1-v5-k01", vorne: "a", hinten: "b", folie: "2", vl: 5 }], fragen: [], aussagen: [], reihen: [] };
   fs.writeFileSync(path.join(w, "src", "inhalt", "fd1", "v05.json"), JSON.stringify(alt));
   fs.writeFileSync(path.join(w, "material", "fd1-v05.k.txt"), V.kTxt(["Folie eins", "Folie zwei", "Folie drei", "Folie vier"]));
+  ok((await V.nachpruefen({ ...K, wurzel: w }, 2, 0)).length === 0 && !JSON.parse(fs.readFileSync(path.join(w, "src", "inhalt", "fd1", "v05.json"), "utf8")).meta.nachgeprueft, "Nachprüfung hält die Zeitgrenze des Laufs ein");
   const nach = await V.nachpruefen({ ...K, wurzel: w }, 2), j = JSON.parse(fs.readFileSync(path.join(w, "src", "inhalt", "fd1", "v05.json"), "utf8"));
   ok(nach.length === 1 && nach[0].entfernt === 1 && !/FALSCHER/.test(j.recap) && /Eins/.test(j.recap) && /Drei/.test(j.recap) && j.karten[0].id === "fd1-v5-k01" && j.meta.modelle.zweit, "Nachprüfung: falscher Abschnitt raus, Aufgaben und Kennungen bleiben");
   ok((await V.nachpruefen({ ...K, wurzel: w }, 2)).length === 0, "Nachprüfung nur einmal je Einheit");
