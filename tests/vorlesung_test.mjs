@@ -88,6 +88,7 @@ const holen = async (url, opt = {}) => {
   if (/ordnest/.test(system)) return antwort({ art: "vorlesung", nr: 6, titel: "Morphologie I", datum: "16.11.2026", entspricht: null });
   if (/erstellst Lernmaterial/.test(system)) { ok(body.contents[0].parts[0].inline_data?.mime_type === "application/pdf", "Das PDF geht an das Modell"); return antwort(roh(12, 10, 8)); }
   if (/prüfst Lernmaterial/.test(system)) return antwort({ probleme: [{ id: "k02", urteil: "falsch", grund: "steht so nicht da" }] });
+  if (/prüfst einen Überblick/.test(system)) return antwort({ probleme: /FALSCHER ABSCHNITT/.test(body.contents[0].parts[0].text) ? [{ id: "u2", urteil: "falsch", grund: "verdreht" }] : [] }); // Zweitprüfung (ab 5.37)
   return new Response("?", { status: 500 });
 };
 const MODULE = { fw1: { id: "fw1-spr", titel: "Einführung in die Sprachwissenschaft", format: { optionen: [4, 5, 6], einfach: false },
@@ -104,7 +105,8 @@ ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" 
 const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
 ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 1, "Einheit gespeichert, beanstandete Karte entfernt");
 ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "fw1-v06.k.txt"), "utf8")), "Folientext fürs KI-Material im Format ## F<n>");
-ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 3, "Genau drei Modellaufrufe (Einordnen, Bauen, Prüfen), Ausgabe für den Workflow");
+ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 4, "Genau vier Modellaufrufe (Einordnen, Bauen, Prüfen, Zweitprüfung), Ausgabe für den Workflow");
+ok(e6.meta.modelle && e6.meta.modelle.geprueft && /flash-lite/.test(e6.meta.modelle.zweit || ""), "Überblick zweimal geprüft, zweites Mal mit einem anderen Modell (" + JSON.stringify(e6.meta.modelle) + ")");
 const vorher = aufrufe.length;
 await V.lauf(K);
 ok(ausgabe.neu === "0" && aufrufe.length === vorher + 1, "Zweiter Lauf: nur die Liste, nichts doppelt");
@@ -145,6 +147,24 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   ok(!V.einheitTrotzNurKi("g1", "03. Vorlesung.pdf", M, { ergebnis: "einheit" }), "Mathe: fertige Einheit nicht noch einmal");
   ok(!V.einheitTrotzNurKi("g1", "WiSe_26-27_G1_ÜB04_stud.pdf", M, undefined) && !V.einheitTrotzNurKi("g1", "Lösungsskizze 4.pdf", M, undefined), "Mathe: Übungen und Lösungen bleiben KI-Material");
   ok(!V.einheitTrotzNurKi("g1", "03. Vorlesung.pdf", {}, { ergebnis: "material" }), "Mathe: ohne Modul nur KI-Material");
+}
+// Zweitprüfung, Nachprüfung und Übungsstil (ab 5.37)
+{
+  const seiten = Array.from({ length: 15 }, (_, i) => "Text der Folie " + (i + 1));
+  const f = V.folienFuer("### A\n- x (F3)\n### B\n- y (F10–12)", seiten);
+  ok(/Folie 2 ===/.test(f) && /Folie 4 ===/.test(f) && /Folie 13 ===/.test(f) && !/Folie 6 ===/.test(f), "Zweitprüfung bekommt nur die Folien, auf die sich der Überblick beruft (mit Nachbarn)");
+  const w = fs.mkdtempSync(path.join(os.tmpdir(), "nachpruefung-"));
+  fs.mkdirSync(path.join(w, "src", "inhalt", "fd1"), { recursive: true }); fs.mkdirSync(path.join(w, "material"), { recursive: true });
+  const alt = { meta: { nr: 5, titel: "Textverstehen", modelle: { erstellt: "x", geprueft: "y" } }, recap: "### Eins\n- stimmt (F2)\n### Zwei\n- FALSCHER ABSCHNITT (F3)\n### Drei\n- stimmt auch (F4)", karten: [{ id: "fd1-v5-k01", vorne: "a", hinten: "b", folie: "2", vl: 5 }], fragen: [], aussagen: [], reihen: [] };
+  fs.writeFileSync(path.join(w, "src", "inhalt", "fd1", "v05.json"), JSON.stringify(alt));
+  fs.writeFileSync(path.join(w, "material", "fd1-v05.k.txt"), V.kTxt(["Folie eins", "Folie zwei", "Folie drei", "Folie vier"]));
+  const nach = await V.nachpruefen({ ...K, wurzel: w }, 2), j = JSON.parse(fs.readFileSync(path.join(w, "src", "inhalt", "fd1", "v05.json"), "utf8"));
+  ok(nach.length === 1 && nach[0].entfernt === 1 && !/FALSCHER/.test(j.recap) && /Eins/.test(j.recap) && /Drei/.test(j.recap) && j.karten[0].id === "fd1-v5-k01" && j.meta.modelle.zweit, "Nachprüfung: falscher Abschnitt raus, Aufgaben und Kennungen bleiben");
+  ok((await V.nachpruefen({ ...K, wurzel: w }, 2)).length === 0, "Nachprüfung nur einmal je Einheit");
+  fs.writeFileSync(path.join(w, "material", "g1ueb-v03.k.txt"), "## F1\nAufgabe 1: Stelle 47 in der Stellenwerttafel dar.");
+  fs.writeFileSync(path.join(w, "material", "g1loe-v03.k.txt"), "## F1\nLösung: 4 Zehner, 7 Einer.");
+  const vb = V.uebungsVorbild(w, "g1", 4);
+  ok(/ÜBUNGSSTIL/.test(vb) && /Stellenwerttafel/.test(vb) && /4 Zehner/.test(vb) && V.uebungsVorbild(w, "fd1", 4) === "" && V.uebungsVorbild(w, "g1", 2) === "", "Übungsstil: Arithmetik bekommt das Übungsblatt (gleiche Nummer oder davor) als Vorbild, andere Fächer nicht");
 }
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

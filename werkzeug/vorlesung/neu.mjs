@@ -303,6 +303,51 @@ const EINORDNEN = `Du ordnest eine PDF-Datei aus einem Uni-Kurs ein. Gib NUR ein
 const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas? Fragt ein Element nach Aufbau, Ablauf oder Organisation der Vorlesung statt nach dem Stoff, ist das auch ein Problem (urteil "unbelegt", grund "Veranstaltung").
 Gib NUR JSON zurück: {"probleme": [{"id": "f03", "urteil": "falsch" | "unbelegt" | "mehrdeutig", "grund": "kurz"}]}. Nenne nur Elemente mit echtem Problem. Ist alles in Ordnung: {"probleme": []}.`;
 
+// Zweitprüfung (ab 5.37, Fabians Wunsch 24.11.: jeder Überblick wird noch einmal geprüft). Ein zweites Modell prüft nur den Überblick
+// gegen die Folien, auf die er sich beruft. Beanstandete Abschnitte fallen weg. Reihenfolge: GPT-OSS 120B über Cloudflare (wenn
+// CLOUDFLARE_API_TOKEN und CLOUDFLARE_ACCOUNT_ID gesetzt sind), sonst Groq (nur kleine Anfragen), sonst Gemini Flash-Lite.
+const ZWEIT = `Du prüfst einen Überblick (Lernzusammenfassung) streng gegen die Vorlesungsfolien. Für jeden Abschnitt [u1], [u2] …: Stimmt jede Aussage mit den Folien überein? Ist etwas falsch, verdreht, vertauscht oder erfunden? Nenne nur Abschnitte mit echtem Fehler, nicht Kürzungen oder andere Wortwahl.
+Gib NUR JSON zurück: {"probleme": [{"id": "u2", "urteil": "falsch" | "unbelegt", "grund": "kurz"}]}. Ist alles richtig: {"probleme": []}.`;
+export function folienFuer(recap, seiten, max = 30000) {
+  const nr = new Set();
+  for (const [, a, b] of String(recap).matchAll(/\bF(?:olien?)?\s?(\d+)(?:\s?[–-]\s?(\d+))?/g)) {
+    const x = +a, y = Math.min(b ? +b : x, x + 12);
+    for (let i = Math.max(1, x - 1); i <= Math.min(seiten.length, y + 1); i++) nr.add(i);
+  }
+  const liste = nr.size ? [...nr].sort((p, q) => p - q) : seiten.map((_, j) => j + 1);
+  let aus = "";
+  for (const i of liste) { if (aus.length >= max) break; aus += `=== Folie ${i} ===\n${String(seiten[i - 1] || "").replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, 1200)}\n`; }
+  return aus;
+}
+const uId = (x) => { const m = /u0*(\d{1,3})\]?\s*$/i.exec(String(x || "").trim()); return m ? "u" + Number(m[1]) : ""; };
+// Überblick ohne die beanstandeten Abschnitte (Aufgaben und ihre Kennungen bleiben, wichtig für den Lernstand)
+export function ueberblickOhne(recap, probleme) {
+  const raus = new Set((probleme || []).filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => uId(p.id)).filter(Boolean));
+  return { recap: abschnitte(recap).filter((a) => !raus.has(a.id)).map((a) => a.text).join("\n").trim(), entfernt: raus.size };
+}
+export async function zweitPruefung(K, recap, seiten) {
+  const text = "Überblick:\n" + abschnitte(recap).map((a) => `[${a.id}] ${a.text.replace(/\n/g, " ").slice(0, 1500)}`).join("\n") + "\n\nFolien:\n" + folienFuer(recap, seiten), fehler = [];
+  const wege = [() => cloudflare(K, { system: ZWEIT, text }),
+    () => (text.length <= 18000 ? groq(K, { system: ZWEIT, text, maxTokens: 4000 }) : Promise.reject(new Error("Groq: zu groß für das Kontingent pro Minute"))),
+    () => gemini(K, LEICHT, { system: ZWEIT, teile: [{ text }], maxTokens: 6000 })];
+  for (const weg of wege) {
+    try { const p = await weg(), probleme = [p.daten && p.daten.probleme, p.daten].find(Array.isArray); if (probleme) return { probleme, modell: p.modell }; fehler.push(p.modell + ": keine Liste"); }
+    catch (e) { fehler.push(String(e.message).slice(0, 120)); }
+  }
+  throw new Error("Zweitprüfung gerade nicht möglich, Kontingent der Modelle (" + fehler.join("; ") + ")");
+}
+// Übungsstil (ab 5.37): Hat ein Fach Übungsblätter im KI-Material (Arithmetik), sollen die Fragen wie in der Übung sein.
+export function uebungsVorbild(wurzel, kz, nr) {
+  const lies = (art, n) => { const p = path.join(wurzel, "material", `${kz}${art}-v${zwei(n)}.k.txt`); return fs.existsSync(p) ? fs.readFileSync(p, "utf8") : ""; };
+  let n = nr; while (n >= 1 && !lies("ueb", n)) n--; // Blatt mit derselben Nummer oder das letzte davor
+  if (n < 1) return "";
+  const loesung = lies("loe", n);
+  return `\nÜBUNGSSTIL: Zu diesem Kurs gibt es jede Woche ein Übungsblatt. Mindestens die Hälfte der Fragen sollen Aufgaben wie dort sein: rechnen, darstellen, begründen, Vorgehen oder Lösungen von Kindern deuten. Nimm neue Zahlen und Beispiele, schreib den Lösungsweg in die Erklärung, nimm als falsche Antworten typische Fehler. Inhaltlich nur Stoff dieser Vorlesung, mit Folienangabe (Regel 8 meint Fragen über die Veranstaltung, nicht solche Aufgaben).
+Übungsblatt als Vorbild:
+${lies("ueb", n).slice(0, 6000)}${loesung ? "\nLösungsskizze dazu:\n" + loesung.slice(0, 3000) : ""}
+`;
+}
+
 /* ---------- Modelle ---------- */
 async function gemini(K, modelle, { system, teile, maxTokens = 32000, denken = "low" }) {
   const key = K.env.GEMINI_API_KEY; if (!key) throw new Error("GEMINI_API_KEY fehlt");
@@ -341,6 +386,18 @@ async function groq(K, { system, text: inhalt, maxTokens = 16000 }) {
     if (daten) return { daten, modell: "groq/gpt-oss-120b" };
   }
   throw new Error("Groq: keine Antwort");
+}
+// Cloudflare Workers AI (ab 5.37, für die Zweitprüfung): GPT-OSS 120B, kostenlos 10.000 Neuronen am Tag
+async function cloudflare(K, { system, text: inhalt, maxTokens = 6000 }) {
+  const key = K.env.CLOUDFLARE_API_TOKEN, konto = String(K.env.CLOUDFLARE_ACCOUNT_ID || "").trim();
+  if (!key || !/^[A-Za-z0-9_-]{6,64}$/.test(konto)) throw new Error("Cloudflare nicht eingerichtet");
+  const r = await K.holen((K.env.CLOUDFLARE_BASIS || "https://api.cloudflare.com/client/v4/accounts/" + konto + "/ai/v1") + "/chat/completions", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + key },
+    body: JSON.stringify({ model: "@cf/openai/gpt-oss-120b", messages: [{ role: "system", content: system }, { role: "user", content: inhalt }], max_tokens: maxTokens }), signal: AbortSignal.timeout(240000) });
+  const t = await r.text();
+  if (!r.ok) throw new Error("Cloudflare: HTTP " + r.status + " " + t.slice(0, 160));
+  const daten = jsonAus(((JSON.parse(t).choices || [])[0] || {}).message?.content);
+  if (!daten) throw new Error("Cloudflare: kein JSON");
+  return { daten, modell: "cloudflare/gpt-oss-120b" };
 }
 // OpenRouter (nur kostenlose Modelle, Kennung endet auf :free), nur wenn der Schlüssel OPENROUTER_API_KEY gesetzt ist.
 // Große Kontexte, dadurch der Ersatz, wenn Gemini ausgelastet ist und Groq den langen Folientext ablehnt (HTTP 413).
@@ -457,11 +514,12 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
   }
   const nr = waehleNr([nummerAusName(d.name), e.nr], modul.vorlesungen.map((v) => v.nr));
   // Einheit bauen (ein Versuch mit Korrektur, falls zu wenig brauchbar ist)
-  let { daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length) + folientext(seiten) });
+  const vorbild = uebungsVorbild(K.wurzel, kz, nr), auftrag = () => erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length).replace(/Folien:\n$/, vorbild + "\nFolien:\n");
+  let { daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: auftrag() + folientext(seiten) });
   let bau = baueEinheit(roh, { kz, nr, folien: seiten.length, format: modul.format });
   if (!bau.genug || bau.weg.length > 6) {
     K.log(`Erster Entwurf unbrauchbar (${bau.weg.length} verworfen), Korrektur`);
-    ({ daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: erzeugenAuftrag(modul, nr, text(e.titel, 60), seiten.length) +
+    ({ daten: roh, modell } = await frage(K, { modelle: STARK, system: ERZEUGEN, pdf, maxTokens: 32000, text: auftrag() +
       `\nDein letzter Entwurf hatte Fehler bei: ${bau.weg.slice(0, 12).join("; ")}. Halte Format, Antwortzahl und Folienangaben genau ein.\n\n` + folientext(seiten) }));
     bau = baueEinheit(roh, { kz, nr, folien: seiten.length, format: modul.format });
   }
@@ -474,13 +532,16 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
     ...E.aussagen.map((a) => `[${kurz(a)}] Aussage (${a.wahr ? "wahr" : "falsch"}): ${a.text} | Erklärung: ${a.erklaerung} (Folie ${a.folie})`),
     ...E.reihen.map((r) => `[${kurz(r)}] Reihenfolge: ${r.frage}: ${r.schritte.join(" → ")} (Folie ${r.folie})`),
     ...abschnitte(E.recap).map((a) => `[${a.id}] Überblick-Abschnitt: ${a.text.replace(/\n/g, " ").slice(0, 900)}`)].join("\n");
-  const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
+  const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + (vorbild ? "\n\nHinweis: Aufgaben im Übungsstil mit neuen Zahlen sind belegt, wenn das Verfahren auf den Folien steht. Rechne sie nach." : "") + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
   const probleme = [p.daten && p.daten.probleme, p.daten && p.daten.problems, p.daten].find(Array.isArray);
   if (!probleme) throw new Error("Prüfdurchgang ohne gültiges Ergebnis (keine Liste „probleme“)");
   const fertig = anwenden(E, probleme, { kz, nr });
   if (!genug(fertig)) throw new Error(`nach der Prüfung zu wenig übrig (${probleme.length} beanstandet)`);
+  const z2 = await zweitPruefung(K, fertig.recap, seiten), ohne = ueberblickOhne(fertig.recap, z2.probleme);
+  fertig.recap = ohne.recap; fertig.entfernt += ohne.entfernt;
+  if (!genug(fertig)) throw new Error(`nach der Zweitprüfung zu wenig Überblick übrig (${ohne.entfernt} Abschnitte beanstandet)`);
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
-    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell }, entfernt: fertig.entfernt };
+    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}) };
   const ziel = path.join(K.wurzel, "src", "inhalt", kz, `v${zwei(nr)}.json`), mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
   fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen }, null, 1) + "\n");
   fs.writeFileSync(mat, kTxt(seiten));
@@ -488,12 +549,34 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
     grund: `${fertig.karten.length} Karten, ${fertig.fragen.length} Fragen, ${fertig.aussagen.length} Aussagen, ${fertig.reihen.length} Reihenfolgen · ${fertig.entfernt} beim Prüfen entfernt` };
 }
 
+// Nachprüfung (ab 5.37): Einheiten aus der Zeit vor der Zweitprüfung bekommen sie nachträglich, höchstens max pro Lauf.
+// Nur der Überblick ändert sich, Aufgaben und Kennungen bleiben (Lernstand). Einheiten mit Handfassung (vNN.py) zählen nicht.
+export async function nachpruefen(K, max = 2) {
+  const aus = [], wurzel = path.join(K.wurzel, "src", "inhalt");
+  if (!fs.existsSync(wurzel)) return aus;
+  for (const kz of fs.readdirSync(wurzel).sort()) {
+    const ordner = path.join(wurzel, kz); if (!fs.statSync(ordner).isDirectory()) continue;
+    for (const f of fs.readdirSync(ordner).filter((x) => /^v\d\d\.json$/.test(x)).sort()) {
+      if (aus.length >= max) return aus;
+      const pfad = path.join(ordner, f), j = JSON.parse(fs.readFileSync(pfad, "utf8")), nr = j.meta && j.meta.nr;
+      if (!j.recap || !nr || (j.meta.modelle && j.meta.modelle.zweit) || fs.existsSync(path.join(ordner, f.replace(/json$/, "py")))) continue;
+      const mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`); if (!fs.existsSync(mat)) continue;
+      const seiten = fs.readFileSync(mat, "utf8").split(/^## F\d+\n/m).slice(1);
+      const z = await zweitPruefung(K, j.recap, seiten), ohne = ueberblickOhne(j.recap, z.probleme);
+      j.recap = ohne.recap; j.meta.modelle = { ...(j.meta.modelle || {}), zweit: z.modell }; j.meta.nachgeprueft = new Date().toISOString().slice(0, 10); j.meta.entfernt = (j.meta.entfernt || 0) + ohne.entfernt;
+      fs.writeFileSync(pfad, JSON.stringify(j, null, 1) + "\n");
+      aus.push({ id: "nach-" + kz + "-" + nr, kz, nr, ergebnis: "nachgeprueft", titel: j.meta.titel, entfernt: ohne.entfernt, dateien: [] });
+    }
+  }
+  return aus;
+}
+
 export async function lauf(K) {
   const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
   const module = K.ladeModule(K.wurzel), { dateien } = await webApp(K, { was: "liste" });
   const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, stufe: 2, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
-  let geaendert = false; const kandidaten = [], bericht = [], neu = [];
+  let geaendert = false, ausgelastet = false; const kandidaten = [], bericht = [], neu = [];
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id], auchEinheit = !!kz && einheitTrotzNurKi(kz, d.name, module, alt);
     if (!kz || (!darfVersuchen(alt) && !auchEinheit)) continue;
@@ -518,14 +601,21 @@ export async function lauf(K) {
       const zaehlt = zaehltAlsVersuch(e.message);
       merke(d, { ergebnis: "fehler", grund: String(e.message).slice(0, 300), ...(zaehlt ? {} : { zaehltNicht: true }) });
       bericht.push(`${d.name}: FEHLER ${e.message}`); K.log("Fehler:", e.message);
-      if (!zaehlt) { bericht.push("Die Modelle sind gerade ausgelastet. Der Rest kommt beim nächsten Lauf."); break; }
+      if (!zaehlt) { bericht.push("Die Modelle sind gerade ausgelastet. Der Rest kommt beim nächsten Lauf."); ausgelastet = true; break; }
     }
+  }
+  if (!ausgelastet) {
+    try { for (const x of await nachpruefen(K, 2)) { neu.push(x); bericht.push(`${x.kz} Vorlesung ${x.nr}: Überblick nachgeprüft, ${x.entfernt} Abschnitte entfernt`); } }
+    catch (e) { bericht.push("Nachprüfung: " + String(e.message).slice(0, 200)); }
   }
   if (mitModell.length > max) bericht.push(`${mitModell.length - max} weitere Dateien kommen beim nächsten Lauf.`);
   if (geaendert) { fs.mkdirSync(path.dirname(zustandPfad), { recursive: true }); fs.writeFileSync(zustandPfad, JSON.stringify(zustand, null, 1) + "\n"); }
   fs.writeFileSync(path.join(K.wurzel, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu, bericht }, null, 1) + "\n");
   const einheiten = neu.filter((x) => x.ergebnis === "einheit");
-  const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt" : neu.length ? "Lernpfad: neues KI-Material (" + [...new Set(neu.map((x) => x.kz))].join(", ") + ")" : "Lernpfad: Stand der Folien";
+  const nach = neu.filter((x) => x.ergebnis === "nachgeprueft"), material = neu.filter((x) => x.ergebnis !== "nachgeprueft");
+  const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt"
+    : material.length ? "Lernpfad: neues KI-Material (" + [...new Set(material.map((x) => x.kz))].join(", ") + ")"
+    : nach.length ? "Lernpfad: Überblick nachgeprüft (" + nach.map((x) => `${x.kz} Vorlesung ${x.nr}`).join(", ") + ")" : "Lernpfad: Stand der Folien";
   K.ausgabe({ neu: neu.length ? "1" : "0", zustand: geaendert ? "1" : "0", nachricht });
   K.log(bericht.length ? bericht.join("\n") : "Nichts Neues.");
   return { neu, bericht };
@@ -536,6 +626,7 @@ export function rot(wurzel) {
   const lauf = JSON.parse(fs.readFileSync(path.join(wurzel, "vorlesungen", "letzter-lauf.json"), "utf8"));
   const zp = path.join(wurzel, "vorlesungen", "verarbeitet.json"), z = JSON.parse(fs.readFileSync(zp, "utf8"));
   for (const x of lauf.neu) {
+    if (x.ergebnis === "nachgeprueft") continue; // nur Abschnitte weggelassen, nichts zu verwerfen
     for (const f of x.dateien || []) fs.rmSync(path.join(wurzel, f), { force: true });
     const alt = z.dateien[x.id] || {}; z.dateien[x.id] = { ...alt, ergebnis: "fehler", grund: "Prüfungen der App waren rot", versuche: (alt.versuche || 0) + 1 };
   }
