@@ -370,7 +370,7 @@
    "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-24T13:28"
+   "zeit": "2026-11-24T14:45"
   },
   "1COAUfxzWwD4p4pjUy7WCndOMH1M6T5EZ": {
    "name": "05. Vorlesung – Stellenwertsysteme.pdf",
