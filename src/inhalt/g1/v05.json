@@ -1,0 +1,440 @@
+{
+ "meta": {
+  "nr": 5,
+  "titel": "Stellenwertsysteme",
+  "datum": "09.11.2026",
+  "datei": "G1 Arithmetik/Vorlesungen/05. Vorlesung – Stellenwertsysteme.pdf",
+  "folien": 46,
+  "erstellt": "2026-11-24",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Historische Zahl- und Stellenwertsysteme\n- **Ägyptisches Zahlsystem**: Hieroglyphen basierend auf Reihung und Bündelung zu je 10 Einheiten ohne Stellenwertprinzip (F8).\n- **Sexagesimalsystem der Babylonier**: Stellenwertsystem zur **Basis 60** mit Keilschrift (nur 2 Zeichen für Einer und Zehner) (F12). Es beruht historisch auf dem Zählen von 12 Fingergliedern mit einer Hand und der Buchhaltung voller Zwölfer mit der anderen Hand (F10–11).\n- **Römische Zahlschrift**: Weitgehend positionsunabhängige Wertübertragung mit **alternierender Fünfer- und Zweierbündelung** (F13, F17). Besitzt keine Null und erschwert schriftliche Rechenverfahren (F17).\n\n:::vergleich Vergleich Römische Zahlschrift vs. Dezimalsystem (F17, F22)\n# Römische Zahlschrift\n- Alternierende 5er- und 2er-Bündelung\n- Keine Null vorhanden\n- Rechnen erfordert Hilfsmittel (Abakus)\n# Dezimalsystem\n- Reine 10er-Bündelung (Potenzen von 10)\n- Kenntlichmachung leerer Stellen durch Null\n- Schriftliches Rechnen leicht durchführbar\n:::\n\n### Das Dezimalsystem\n- **Stellenwertprinzip**: Notiert Bündelungsergebnisse als Ziffernfolge. Jede Ziffer kombiniert **Anzahlaspekt** (Anzahl der Bündel) und **Stellenwert** (Mächtigkeit/Stellung der Bündel) (F37, F43).\n- **Gesprochenes vs. geschriebenes System**: Gesprochen nutzen wir kein Stellenwertsystem, sondern nennen die Bündelungseinheiten explizit (z. B. *dreitausend vierhundert fünfundzwanzig*) (F44).\n- Inversion im Deutschen (z. B. *fünfundzwanzig*) führt häufig zu Schreib- und Lesefehlern bei Kindern (F6).\n\n### Nicht-dekadische Stellenwertsysteme & Umrechnung\n- Ein Stellenwertsystem zur Basis $g$ benötigt genau $g$ Ziffern ($0, 1, \\dots, g-1$) (F42).\n- Für $g > 10$ werden Ziffernsymbole wie A=10, B=11, C=12, D=13, E=14, F=15 verwendet (Hexadezimalsystem) (F42).\n\n:::kette Umrechnung vom Dezimalsystem in Basis g (F30)\nGreedy-Algorithmus (von links nach rechts)\n-> Größtmögliche Stufenzahl g^k bestimmen und ermitteln, wie oft sie hineinpasst\nDivisionsrestverfahren (von rechts nach links)\n-> Fortgesetzte Division durch g; die Reste bilden von unten nach oben die Ziffern\nHorner-Schema\n-> Dient zur effizienten Rückrichtung ins Dezimalsystem\n:::",
+ "karten": [
+  {
+   "id": "g1-v5-k01",
+   "vl": 5,
+   "vorne": "Welche Basis hat das Sexagesimalsystem der Babylonier?",
+   "hinten": "Basis 60",
+   "folie": 12
+  },
+  {
+   "id": "g1-v5-k02",
+   "vl": 5,
+   "vorne": "Welche zwei Bündelungen alternieren in der römischen Zahlschrift?",
+   "hinten": "Fünfer- und Zweierbündelung",
+   "folie": 13
+  },
+  {
+   "id": "g1-v5-k03",
+   "vl": 5,
+   "vorne": "Was bedeutet das lateinische Wort 'centum' als Merkhilfe für C?",
+   "hinten": "100",
+   "folie": 14
+  },
+  {
+   "id": "g1-v5-k04",
+   "vl": 5,
+   "vorne": "Was bedeutet das lateinische Wort 'mille' als Merkhilfe für M?",
+   "hinten": "1.000",
+   "folie": 14
+  },
+  {
+   "id": "g1-v5-k05",
+   "vl": 5,
+   "vorne": "Was gibt der Anzahlaspekt einer Ziffer an?",
+   "hinten": "Wie viele Bündel einer betreffenden Mächtigkeit vorhanden sind.",
+   "folie": 37
+  },
+  {
+   "id": "g1-v5-k06",
+   "vl": 5,
+   "vorne": "Was gibt der Stellenwert einer Ziffer an?",
+   "hinten": "Die Mächtigkeit/Position des zugehörigen Bündels (z. B. Einer, Hunderter).",
+   "folie": 37
+  },
+  {
+   "id": "g1-v5-k07",
+   "vl": 5,
+   "vorne": "Wie viele Ziffern benötigt ein Stellenwertsystem zur Basis g?",
+   "hinten": "Genau g Ziffern (von 0 bis g-1).",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-k08",
+   "vl": 5,
+   "vorne": "Für welchen Wert steht die Ziffer 'E' im Hexadezimalsystem?",
+   "hinten": "14",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-k09",
+   "vl": 5,
+   "vorne": "Für welchen Wert steht die Ziffer 'B' im Hexadezimalsystem?",
+   "hinten": "11",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-k10",
+   "vl": 5,
+   "vorne": "Welches ägyptische Zahlzeichen steht für die Zahl 1.000?",
+   "hinten": "Lotusblüte",
+   "folie": 8
+  },
+  {
+   "id": "g1-v5-k11",
+   "vl": 5,
+   "vorne": "Welches ägyptische Zahlzeichen steht für die Zahl 100.000?",
+   "hinten": "Kaulquappe",
+   "folie": 8
+  },
+  {
+   "id": "g1-v5-k12",
+   "vl": 5,
+   "vorne": "Welches Prinzip nutzen wir beim Sprechen deutscher Zahlen im Gegensatz zum Schreiben?",
+   "hinten": "Nur das Bündelungsprinzip (Nennung der Einheiten), kein Stellenwertsystem.",
+   "folie": 44
+  },
+  {
+   "id": "g1-v5-k13",
+   "vl": 5,
+   "vorne": "Wie nennt man den Algorithmus zur Umrechnung von links nach rechts, der stets das größtmögliche Bündel wählt?",
+   "hinten": "Greedy-Algorithmus (gieriger Algorithmus)",
+   "folie": 27
+  },
+  {
+   "id": "g1-v5-k14",
+   "vl": 5,
+   "vorne": "Wie lautet die mathematische Zifferndarstellung des Web-Farbcodes Rot 00 im Hexadezimalsystem als Dezimalzahl?",
+   "hinten": "0",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-k15",
+   "vl": 5,
+   "vorne": "Warum ist die Null im dezimalen Stellenwertsystem notwendig?",
+   "hinten": "Um nicht besetzte Stellen kenntlich zu machen.",
+   "folie": 43
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v5-f01",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Fabian möchte die Dezimalzahl 174 mit dem Divisionsrestverfahren in das 7er-System umrechnen. Welches Ergebnis und welche Restfolge erhält er?",
+   "antworten": [
+    "(336)₇ mit den Reste-Schritten Rest 6, Rest 3, Rest 3 (von unten nach oben gelesen: 336).",
+    "(633)₇, da die Reste von oben nach unten aufgeschrieben werden.",
+    "(2232)₇, da dies die Umrechnung ins 4er-System ist.",
+    "(346)₇, da 174 : 7 = 24 Rest 6 und 24 : 7 = 4 Rest 0 ergibt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "174 : 7 = 24 Rest 6; 24 : 7 = 3 Rest 3; 3 : 7 = 0 Rest 3. Die Reste von unten nach oben gelesen ergeben 336 in Basis 7.",
+   "folie": 32
+  },
+  {
+   "id": "g1-v5-f02",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Eine Schülergruppe soll die Dezimalzahl 174 im 4er-System mit dem Greedy-Algorithmus darstellen. Welchen Zerlegungsschritt führen sie korrekterweise zuerst aus?",
+   "antworten": [
+    "174 = 2 · 64 + 46 (da 64 die größte Stufenzahl 4^k ist, die in 174 passt).",
+    "174 = 1 · 256 + 0, da man stets mit der nächsthöheren Potenz beginnt.",
+    "174 = 43 · 4 + 2, da man von rechts nach links mit der kleinsten Stufe beginnt.",
+    "174 = 10 · 16 + 14, da 16 die am einfachsten zu rechnende Basis ist."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Stufenzahlen der Basis 4 sind 1, 4, 16, 64, 256. 256 ist zu groß, also startet der Greedy-Algorithmus von links nach rechts mit 64: 174 = 2 · 64 + 46.",
+   "folie": 32
+  },
+  {
+   "id": "g1-v5-f03",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Im Mathematikunterricht wandelt Fabian die Zahl (162)₇ in das Dezimalsystem (10er-System) um. Welcher Dezimalwert ist korrekt?",
+   "antworten": [
+    "93",
+    "162",
+    "49",
+    "114"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Berechnung: 2 · 7⁰ + 6 · 7¹ + 1 · 7² = 2 + 42 + 49 = 93.",
+   "folie": 29
+  },
+  {
+   "id": "g1-v5-f04",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Fabian prüft die Hexadezimalzahl (A3F)₁₆. Welcher Wert ergibt sich bei der Umrechnung ins 10er-System?",
+   "antworten": [
+    "2623",
+    "10315",
+    "2560",
+    "3045"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "A=10, 3=3, F=15. Rechnung: 10 · 16² + 3 · 16¹ + 15 · 16⁰ = 2560 + 48 + 15 = 2623.",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-f05",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "In einer Grundschulklasse schreibt ein Kind die Zahl 6498 in römischen Zahlzeichen als VIMCDXCVIII auf. Warum verstößt diese Darstellung gegen die Regeln der römischen Zahlschrift?",
+   "antworten": [
+    "Für 5.000 existiert kein Buchstabe V mit Überstrich im Standard-Repertoire; größere Einheiten erfordern eigene Regeln/Zeichen bzw. Tausender werden mit M notiert (MMM...).",
+    "Es dürfen niemals mehr als zwei gleiche Zeichen nebeneinander stehen.",
+    "Subtraktionsstellungen wie XC sind in der römischen Zahlschrift generell unzulässig.",
+    "Die Einer müssen vor den Tausendern notiert werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Für größere Zahlen müssen bei Bedarf neue Buchstaben definiert werden (z. B. für 10.000); Grundregeln verlangen die Verwendung der definierten Zeichen I, V, X, L, C, D, M unter Beachtung möglichst weniger Zeichen.",
+   "folie": "14–17"
+  },
+  {
+   "id": "g1-v5-f06",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Ein Schüler addiert im Dreiersystem schriftlich: 211₃ + 22₃. Welches Ergebnis muss herauskommen?",
+   "antworten": [
+    "1010₃",
+    "233₃",
+    "1100₃",
+    "300₃"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Einerstelle: 1+2 = 3 = 10₃ (0 schreiben, 1 Übertrag). Dreierstelle: 1+2+1(Übertrag) = 4 = 11₃ (1 schreiben, 1 Übertrag). Neunerstelle: 2+1(Übertrag) = 3 = 10₃. Ergebnis: 1010₃.",
+   "folie": 41
+  },
+  {
+   "id": "g1-v5-f07",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Ein Zweitklässler rechnet auf der Aufgabenkarte '67 + 5' und schreibt als Ergebnis '81' auf. Welcher Erklärungsansatz wird auf den Folien für typische Hürden beim Zahlenlesen/-schreiben genannt?",
+   "antworten": [
+    "Unsicherheit wegen der Sprechweise deutscher Zahlen (Inversion), Rechts-Links-Schwäche oder mangelndes Stellenwertverständnis.",
+    "Das Kind hat das Zehnersystem mit dem Sexagesimalsystem verwechselt.",
+    "Das Kind hat den Greedy-Algorithmus fehlerhaft angewendet.",
+    "Das Kind hat den Zahlenwert mit dem Anzahlaspekt vertauscht."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Folien nennen als Herausforderungen beim Lesen/Schreiben von Zahlen: Inversion im deutschen Zahlsystem, Rechts-Links-Schwäche, Unsicherheit wegen Sprechweise und mangelndes Stellenwertverständnis.",
+   "folie": 6
+  },
+  {
+   "id": "g1-v5-f08",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Warum ist die gesprochene Zahl 'dreitausendvierhundertfünfundzwanzig' (3425) nach der Vorlesung kein reines Stellenwertsystem?",
+   "antworten": [
+    "Weil außer den Einern alle Bündelungseinheiten (Tausend, Hundert) explizit genannt werden.",
+    "Weil sie im Fünfer-Zweier-System gesprochen wird.",
+    "Weil Zahlenwörter im Deutschen multiplikativ von rechts nach links gelesen werden müssen.",
+    "Weil gesprochene Zahlen keine Bündelung aufweisen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gesprochen benutzen wir nur das Bündelungsprinzip, denn außer den Einern werden alle Bündelungseinheiten genannt (z. B. dreitausend vierhundert...).",
+   "folie": 44
+  },
+  {
+   "id": "g1-v5-f09",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Worin unterscheidet sich der Greedy-Algorithmus vom Divisionsrestverfahren bei der Umrechnung einer Dezimalzahl in ein anderes Stellenwertsystem?",
+   "antworten": [
+    "Der Greedy-Algorithmus arbeitet von links nach rechts (von den größten Bündeln her), während das Divisionsrestverfahren von den Einern her (von rechts nach links) arbeitet.",
+    "Der Greedy-Algorithmus nutzt Division mit Rest, während das Divisionsrestverfahren Potenzen subtrahiert.",
+    "Der Greedy-Algorithmus funktioniert nur für Systeme mit Basis g > 10.",
+    "Das Divisionsrestverfahren ist nur für das Dreiersystem anwendbar."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beide Verfahren bilden das fortgesetzte Bündeln ab: Greedy-Algorithmus von den größten Bündeln her (von links nach rechts), Divisionsrestverfahren von den Einern her.",
+   "folie": 30
+  },
+  {
+   "id": "g1-v5-f10",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welche beiden mathematischen Operationen verknüpfen die Ziffern und Stellenwerte zur Ermittlung des Gesamtwerts einer mehrstelligen Dezimalzahl?",
+   "antworten": [
+    "Multiplikation und Addition",
+    "Subtraktion und Division",
+    "Potenzierung und Subtraktion",
+    "Modulo und Bündelung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Den Zahlenwert erhält man durch Multiplikation der Ziffer mit dem Stellenwert (Zehnerpotenz) und anschließende Addition aller Teilwerte (z. B. 6·10⁴ + 7·10³ + ...).",
+   "folie": 45
+  },
+  {
+   "id": "g1-v5-f11",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Wann und wo wurde das dekadische Stellenwertsystem mit der Null zum ersten Mal nachgewiesen?",
+   "antworten": [
+    "Im 6. Jahrhundert in Indien",
+    "Vor 4000 Jahren in Babylon",
+    "Im 8. Jahrhundert im arabischen Raum",
+    "Im 13. Jahrhundert in Europa"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der erste Nachweis des Stellenwertsystems zur Basis 10 mit der Null stammt aus Indien (6. Jhdt.).",
+   "folie": 7
+  },
+  {
+   "id": "g1-v5-f12",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Warum lassen sich zwei römische Zahlen wie MCDXIX und MCCVII nicht direkt stellenweise schriftlich addieren?",
+   "antworten": [
+    "Weil die einzelnen Zeichen weitgehend positionsunabhängig ihren Wert transportieren und keine feste Stellenwertstruktur mit Null vorliegt.",
+    "Weil römische Zahlen nur ungerade Basen verwenden.",
+    "Weil bei römischen Zahlen das Horner-Schema verpflichtend ist.",
+    "Weil römische Zahlen nur additiv und niemals subtraktiv genutzt werden dürfen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Stellenweises Addieren funktioniert in der römischen Zahlschrift nicht; deshalb wurden Rechnungen gegenständlich am Rechenbrett oder Abakus durchgeführt.",
+   "folie": "16–17"
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v5-a01",
+   "vl": 5,
+   "text": "In der römischen Zahlschrift existiert ein eigenes Zeichen für die Zahl Null.",
+   "wahr": false,
+   "erklaerung": "Ein Zeichen für die Null existiert in der römischen Zahlschrift nicht.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v5-a02",
+   "vl": 5,
+   "text": "Das altägyptische Zahlsystem basiert auf den Prinzipien der Reihung und Bündelung zu je 10 Einheiten.",
+   "wahr": true,
+   "erklaerung": "Im ägyptischen System werden Hieroglyphen durch Reihung und Zehnerbündelung zusammengesetzt.",
+   "folie": 8
+  },
+  {
+   "id": "g1-v5-a03",
+   "vl": 5,
+   "text": "Beim historischen Zählen mit den Händen im Sexagesimalsystem dient der Daumen einer Hand als Zähler/Positionsanzeiger für 12 Fingerglieder.",
+   "wahr": true,
+   "erklaerung": "Mit 4 Finger · 3 Gliedern zählt eine Hand bis 12, während die andere Hand die vollen Zwölfer festhält.",
+   "folie": "10–11"
+  },
+  {
+   "id": "g1-v5-a04",
+   "vl": 5,
+   "text": "Im Hexadezimalsystem (Basis 16) steht der Buchstabe 'A' für den Wert 12.",
+   "wahr": false,
+   "erklaerung": "Der Buchstabe 'A' steht im Hexadezimalsystem für den Wert 10 (C steht für 12).",
+   "folie": 42
+  },
+  {
+   "id": "g1-v5-a05",
+   "vl": 5,
+   "text": "Beim Divisionsrestverfahren zur Umrechnung in eine andere Basis g werden die Reste von oben nach unten gelesen, um die Ziffernfolge zu erhalten.",
+   "wahr": false,
+   "erklaerung": "Die Reste der fortgesetzten Division werden von unten nach oben gelesen.",
+   "folie": 30
+  },
+  {
+   "id": "g1-v5-a06",
+   "vl": 5,
+   "text": "Das Veranlassen von Bündelungen in Zehnergruppen hilft Kindern im Mathematikunterricht dabei, das Prinzip des Stellenwertsystems zu verstehen.",
+   "wahr": true,
+   "erklaerung": "Bündeln (Zusammenfassen zu gleichmächtigen Teilmengen) ist die grundlegende Handlung zum Verständnis des Stellenwertprinzips.",
+   "folie": "33–34"
+  },
+  {
+   "id": "g1-v5-a07",
+   "vl": 5,
+   "text": "Das römische Zahlsystem verwendet eine reine Zehnerbündelung ohne Zwischenbündeln.",
+   "wahr": false,
+   "erklaerung": "Das römische System nutzt eine alternierende (abwechselnde) 5er- und 2er-Bündelung.",
+   "folie": 13
+  },
+  {
+   "id": "g1-v5-a08",
+   "vl": 5,
+   "text": "In der römischen Zahlschrift darf ein Zeichen wie I, X oder C von jedem beliebigen größeren Zeichen abgezogen werden.",
+   "wahr": false,
+   "erklaerung": "Ein Zeichen I, X oder C darf nur von dem jeweils Fünf- oder Zehnfachen abgezogen werden (z. B. IV, IX, XC).",
+   "folie": 14
+  },
+  {
+   "id": "g1-v5-a09",
+   "vl": 5,
+   "text": "Die Höhereinheiten im Dezimalsystem (Tausender, Millionen etc.) folgen einem festen Dreierrhythmus der Bündelungseinheiten (HZE).",
+   "wahr": true,
+   "erklaerung": "Die Benennung höherer Einheiten erfolgt im Dreierrhythmus: Tausender, Zehntausender, Hunderttausender, Millionen...",
+   "folie": 44
+  },
+  {
+   "id": "g1-v5-a10",
+   "vl": 5,
+   "text": "Ein Stellenwertsystem zur Basis g benötigt stets genau g + 1 verschiedene Ziffernsymbole.",
+   "wahr": false,
+   "erklaerung": "Ein Stellenwertsystem zur Basis g benötigt genau g verschiedene Ziffern (von 0 bis g-1).",
+   "folie": 42
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v5-r01",
+   "vl": 5,
+   "frage": "In welcher Reihenfolge verläuft der Greedy-Algorithmus zur Umrechnung einer Dezimalzahl in ein Stellenwertsystem zur Basis g?",
+   "schritte": [
+    "Größtmögliche Stufenzahl g^k bestimmen, die maximal in die gegebene Zahl passt.",
+    "Ermitteln, wie oft diese Stufenzahl hineinpasst, um die Ziffer zu bestimmen.",
+    "Den verbleibenden Rest berechnen.",
+    "Die Schritte mit dem Rest für nächstkleinere Stufenzahlen wiederholen, bis kein Rest mehr bleibt."
+   ],
+   "erklaerung": "Der Greedy-Algorithmus arbeitet 'gierig' von links nach rechts, indem in jedem Schritt die größtmögliche Stufenzahl gewählt wird.",
+   "folie": 30
+  }
+ ]
+}

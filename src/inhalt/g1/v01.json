@@ -1,0 +1,386 @@
+{
+ "meta": {
+  "nr": 1,
+  "titel": "Begrüßung und Organisation",
+  "datum": "12. Oktober 2026",
+  "datei": "G1 Arithmetik/Vorlesungen/01. Vorlesung – Begrüßung und Organisation.pdf",
+  "folien": 30,
+  "erstellt": "2026-11-24",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "cloudflare/gpt-oss-120b",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 5,
+  "uebungsstil": true
+ },
+ "recap": "### Überblick und Studienaufbau\nDas Modul **L1M-G1** setzt sich aus den beiden Teildisziplinen **Arithmetik & Diagnose** (G1-A, Wintersemester) und **Geometrie** (G1-G, Sommersemester) zusammen (F4). Der erfolgreiche Abschluss des Moduls L1M-G1 bildet die zwingende Teilnahmevoraussetzung für alle weiteren Module im Fach Mathematik für das Lehramt an Grundschulen (L1) (F3).\n\n### Rahmung und Organisation der Übungen\nFür die aktive Teilnahme (TN) an der Übung G1-A gelten strikte Kriterien bezüglich Anwesenheit und Hausaufgabenabgabe (F22). Hausaufgaben werden in zwei Korrekturmodi unterschieden: **Selbstkorrektur-/Klausuraufgaben** sowie **Feedbackaufgaben** (F20).\n\n:::matrix Übungsstruktur und Korrekturformen (F19–20)\n | Präsenzaufgaben | Hausaufgaben\nBearbeitungsort | Tutorium (Kleingruppe) | Zuhause (alleine / Partner:in)\nVerfügbarkeit | Montags ab 12 Uhr (OLAT) | Montags ab 12 Uhr (OLAT)\nKorrekturart | Gemeinsame Bearbeitung | Feedback oder Selbstkorrektur\n:::\n\n### Übersicht der inhaltlichen Schwerpunkte\nDie Vorlesung G1-A untergliedert sich in zwei wesentliche Themenblöcke: den Schwerpunkt **Arithmetik** sowie den Schwerpunkt **Diagnose & Heterogenität** (F12–16).\n\n:::kette Beweisverfahren im Themenbereich Argumentieren (F15)\nAussage / Behauptung :: Vorgabe der zu beweisenden Aussage\n-> Prüfung an konkreten Zahlen\nInduktionsanfang :: Nachweis der Gültigkeit für die erste Zahl n\n-> Annahme für n\nInduktionsvoraussetzung :: Annahme, dass die Aussage für n gilt\n-> Rechnen & Umformen\nInduktionsschluss :: Nachweis der Gültigkeit für n+1 unter Nutzung der Induktionsvoraussetzung\n:::",
+ "karten": [
+  {
+   "id": "g1-v1-k01",
+   "vl": 1,
+   "vorne": "Was bedeutet die Abkürzung SPoL?",
+   "hinten": "Studien- und Prüfungsordnung",
+   "folie": 6,
+   "paar": [
+    "Was bedeutet die Abkürzung SPoL?",
+    "Studien- und Prüfungsordnung"
+   ]
+  },
+  {
+   "id": "g1-v1-k02",
+   "vl": 1,
+   "vorne": "Was bedeutet die Abkürzung ABL?",
+   "hinten": "Akademie für Bildungsforschung und Lehrerbildung",
+   "folie": 6,
+   "paar": [
+    "Was bedeutet die Abkürzung ABL?",
+    "Akademie für Bildungsforschung und Lehrerbildung"
+   ]
+  },
+  {
+   "id": "g1-v1-k03",
+   "vl": 1,
+   "vorne": "Welche Rechtsgrundlage bildet die Basis der SPoL in Hessen?",
+   "hinten": "Hessisches Lehrerbildungsgesetz (HlbG)",
+   "folie": 6
+  },
+  {
+   "id": "g1-v1-k04",
+   "vl": 1,
+   "vorne": "Wie viel Arbeitszeit entspricht einem Credit Point (CP)?",
+   "hinten": "25–30 Stunden Arbeitsaufwand (Workload)",
+   "folie": 5
+  },
+  {
+   "id": "g1-v1-k05",
+   "vl": 1,
+   "vorne": "Wie viele CP sind für den Modulteil L1M-G1-A vorgesehen?",
+   "hinten": "5 CP (125h – 150h Arbeitsaufwand)",
+   "folie": 5
+  },
+  {
+   "id": "g1-v1-k06",
+   "vl": 1,
+   "vorne": "Wo befindet sich das Institut für Didaktik der Mathematik und der Informatik (IDMI)?",
+   "hinten": "Robert-Mayer-Straße 6-8",
+   "folie": 9
+  },
+  {
+   "id": "g1-v1-k07",
+   "vl": 1,
+   "vorne": "Wie lauten die Öffnungszeiten der Bibliothek des IDMI?",
+   "hinten": "Montag bis Freitag: 9 – 11 Uhr",
+   "folie": 9
+  },
+  {
+   "id": "g1-v1-k08",
+   "vl": 1,
+   "vorne": "In welchem Stockwerk liegt die Bibliothek des IDMI?",
+   "hinten": "4. Stock",
+   "folie": 9
+  },
+  {
+   "id": "g1-v1-k09",
+   "vl": 1,
+   "vorne": "Welchem Fachbereich ist das IDMI zugeordnet?",
+   "hinten": "Fachbereich 12: Informatik und Mathematik",
+   "folie": 9
+  },
+  {
+   "id": "g1-v1-k10",
+   "vl": 1,
+   "vorne": "Wie viele Fehltermine sind beim Bearbeiten der Präsenzaufgaben in G1-A maximal erlaubt?",
+   "hinten": "Maximal 2 Fehltermine",
+   "folie": 22
+  },
+  {
+   "id": "g1-v1-k11",
+   "vl": 1,
+   "vorne": "Wie viele Hausaufgaben dürfen für den Teilnahmenachweis in G1-A maximal unangegeben bleiben?",
+   "hinten": "Maximal 2 nicht abgegebene Hausaufgaben",
+   "folie": 22
+  },
+  {
+   "id": "g1-v1-k12",
+   "vl": 1,
+   "vorne": "Wie lang ist die Bearbeitungszeit der Modulabschlussklausur L1M-G1?",
+   "hinten": "90 Minuten",
+   "folie": 23
+  },
+  {
+   "id": "g1-v1-k13",
+   "vl": 1,
+   "vorne": "Welche Vorlesungen umfasst die Modulabschlussklausur L1M-G1?",
+   "hinten": "L1M-G1-A (Arithmetik & Diagnose) und L1M-G1-G (Geometrie, Größen & Messen und Sachrechnen)",
+   "folie": 23
+  },
+  {
+   "id": "g1-v1-k14",
+   "vl": 1,
+   "vorne": "Welche Vorlesungsstundenumfänge (SWS) haben G1-A und G1-G jeweils?",
+   "hinten": "Vorlesung G1-A: 2 SWS; Vorlesung G1-G: 2 SWS",
+   "folie": 5
+  },
+  {
+   "id": "g1-v1-k15",
+   "vl": 1,
+   "vorne": "Welche Übungsstundenumfänge (SWS) haben G1-A und G1-G jeweils?",
+   "hinten": "Übung G1-A: 2 SWS; Übung G1-G: 1 SWS",
+   "folie": 5
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v1-f01",
+   "vl": 1,
+   "stufe": 1,
+   "frage": "Welche formale Voraussetzung muss erfüllt sein, um fortgeschrittene Module im Fach Mathematik (Kurz- oder Langfach) für L1 zu belegen?",
+   "antworten": [
+    "Der erfolgreiche Abschluss des Moduls L1M-G1",
+    "Die bestandene Orientierungsprüfung im 1. Semester",
+    "Der Nachweis von 15 CP in didaktischen Grundlagen",
+    "Die Abgabe aller Feedbackaufgaben in L1M-V1"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gemäß dem Studienaufbau ist der erfolgreiche Abschluss des Moduls L1M-G1 die explizite Teilnahmevoraussetzung für alle anderen Module.",
+   "folie": 3
+  },
+  {
+   "id": "g1-v1-f02",
+   "vl": 1,
+   "stufe": 1,
+   "frage": "Welche beiden Voraussetzungen sind laut Folien für das erfolgreiche Abschließen des Moduls L1M-G1 notwendig?",
+   "antworten": [
+    "Teilnahmenachweise in den Übungen zu G1-G und G1-A sowie das Bestehen der Modulabschlussklausur",
+    "Das Bestehen zweier Teilklausuren in G1-A und G1-G",
+    "Eine bestandene Klausur in G1-A und ein Portfolio in G1-G",
+    "Die Anwesenheit in allen Vorlesungen sowie eine mündliche Modulprüfung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Für den Modulabschluss werden die aktiven Teilnahmenachweise (TN) in den Übungen beider Modulteile sowie das Bestehen der gemeinsamen Modulabschlussklausur benötigt.",
+   "folie": 4
+  },
+  {
+   "id": "g1-v1-f03",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Ein Student rechnet seinen geschätzten wöchentlichen Zeitaufwand für das Selbststudium im Modulteil L1M-G1-A aus. Welcher Richtwert wird auf den Folien angegeben?",
+   "antworten": [
+    "Etwa 6 Stunden pro Woche für Hausaufgaben, Vor- und Nachbereitung",
+    "Etwa 2 Stunden pro Woche für das Erstellen von Lösungsskizzen",
+    "Etwa 10 Stunden pro Woche rein für das Selbststudium der Literatur",
+    "Etwa 15 Stunden pro Woche inklusive aller Präsenzzeiten"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei 5 CP entfallen 65h bis 90h auf die Vor- und Nachbereitung, was übersetzt etwa 6 Stunden pro Woche entspricht.",
+   "folie": 5
+  },
+  {
+   "id": "g1-v1-f04",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Worin unterscheiden sich Selbstkorrekturaufgaben von Feedbackaufgaben bei den Hausaufgaben in L1M-G1-A?",
+   "antworten": [
+    "Selbstkorrekturaufgaben werden mithilfe auf OLAT bereitgestellter Lösungsskizzen kontrolliert, Feedbackaufgaben werden vom Tutoriumsteam kommentiert.",
+    "Selbstkorrekturaufgaben werden im Tutorium vorgeführt, Feedbackaufgaben werden online eingereicht.",
+    "Selbstkorrekturaufgaben fließen in die Klausurnote ein, Feedbackaufgaben dienen nur dem Teilnahmenachweis.",
+    "Selbstkorrekturaufgaben werden von Partnern korrigiert, Feedbackaufgaben von den Professorinnen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Selbstkorrekturaufgaben bzw. Klausuraufgaben werden eigenständig mit Lösungsskizzen aus OLAT kontrolliert, während Feedbackaufgaben bis zur nächsten Übung vom Tutor/von der Tutorin kommentiert zurückgegeben werden.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v1-f05",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "Fabian hat im Wintersemester in den Übungen zu G1-A alle Hausaufgaben abgegeben, hat aber 3 Präsenztermine versäumt. Erhält er die aktive Teilnahme (TN)?",
+   "antworten": [
+    "Nein, da maximal 2 Fehltermine bei der Bearbeitung der Präsenzaufgaben erlaubt sind.",
+    "Ja, weil die pünktliche Abgabe aller Hausaufgaben die Fehltermine kompensiert.",
+    "Ja, sofern er für die 3 Fehltermine ein ärztliches Attest einreicht.",
+    "Nein, weil Hausaufgaben und Präsenzaufgaben im Verhältnis 1:1 verrechnet werden müssen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Voraussetzung für den Teilnahmenachweis (TN) ist unter anderem die nachweisliche Bearbeitung der Präsenzaufgaben mit maximal 2 Fehlterminen. Bei 3 Fehlterminen ist die Bedingung nicht erfüllt.",
+   "folie": 22
+  },
+  {
+   "id": "g1-v1-f06",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "Eine Studentin reicht in G1-A im Laufe des Semesters 3 Hausaufgaben gar nicht ein, war jedoch in allen Präsenzübungen anwesend. Welcher Status ergibt sich für ihren Teilnahmenachweis (TN)?",
+   "antworten": [
+    "Der Teilnahmenachweis wird nicht erteilt, da maximal 2 nicht abgegebene Hausaufgaben zulässig sind.",
+    "Der Teilnahmenachweis wird erteilt, da die lückenlose Präsenz die Hausaufgaben ausgleicht.",
+    "Der Teilnahmenachweis wird vorläufig erteilt, muss aber durch eine Zusatzaufgabe nachgewiesen werden.",
+    "Der Teilnahmenachweis verfällt nur, wenn sie gleichzeitig mehr als 2 Präsenztermine verpasst."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Für den Teilnahmenachweis gilt die Regelung: umfassende Bearbeitung und pünktliche Abgabe der Hausaufgaben bei maximal 2 nicht abgegebenen Aufgaben. Bei 3 fehlenden Abgaben wird der TN nicht gewährt.",
+   "folie": 22
+  },
+  {
+   "id": "g1-v1-f07",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "Beim formal-deduktiven Beweisverfahren der vollständigen Induktion wird im zweiten Schritt angenommen, dass eine Aussage für eine Zahl n gilt. Wie heißt dieser Teilschritt?",
+   "antworten": [
+    "Induktionsvoraussetzung",
+    "Induktionsanfang",
+    "Induktionsschluss",
+    "Induktionsbehauptung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Beweis mittels vollständiger Induktion folgt auf den Induktionsanfang die Induktionsvoraussetzung (Annahme, dass die Aussage für n gilt), bevor im Induktionsschluss der Schritt auf n+1 bewiesen wird.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v1-f08",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "In einer Sachaufgabe zur Multiplikation bearbeiten Kinder die Aufgabe $6 \\cdot 30 = 180$. Wie ordnet sich dieser Inhalt nach der Vorlesungsübersicht in den Themenbereich der Arithmetik ein?",
+   "antworten": [
+    "V07: Grundrechenarten: Multiplikation und Division",
+    "V05: Nicht-dekadische Zahl- und Stellenwertsysteme",
+    "V10: Formal-deduktive Beweisverfahren",
+    "V12: Standorte und Fehleranalysen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Grundvorstellungen und Rechengesetze zur Multiplikation und Division sowie geschicktes Rechnen sind Bestandteil der Vorlesung V07.",
+   "folie": "12–14"
+  },
+  {
+   "id": "g1-v1-f09",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft analysiert Schülerfehler bei der Aufgabe $667 - 49$ und stellt fest, dass ein Kind $667 - 50 + 1$ gerechnet hat. Welchem Vorlesungsthema lässt sich diese Aktivität zuordnen?",
+   "antworten": [
+    "V12: Diagnose (Fehleranalyse und Standortbestimmung)",
+    "V03: Peano-Axiome und Zahlbereiche",
+    "V05: Historische Zahlsysteme",
+    "V11: Vollständige Induktion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Erfassen von Rechenwegen, Diagnostizieren von Lernständen und Durchführen von Fehleranalysen gehört in den Schwerpunkt Diagnose (V12).",
+   "folie": "12–16"
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v1-a01",
+   "vl": 1,
+   "text": "Die aktive Teilnahme an den Übungen des Moduls G1-A ist freiwillig.",
+   "wahr": false,
+   "erklaerung": "Die aktive Teilnahme an den Übungen ist verpflichtend.",
+   "folie": 19
+  },
+  {
+   "id": "g1-v1-a02",
+   "vl": 1,
+   "text": "Präsenzaufgaben werden von den Studierenden während des Tutoriums in festen Übungsgruppen bearbeitet.",
+   "wahr": true,
+   "erklaerung": "Präsenzaufgaben werden gemeinsam in einer feststehenden Übungsgruppe mit Tutor:in während des Tutoriums bearbeitet.",
+   "folie": 19
+  },
+  {
+   "id": "g1-v1-a03",
+   "vl": 1,
+   "text": "Ein Bearbeiten der Präsenzaufgaben vor dem eigentlichen Übungstermin ist zwingend erforderlich.",
+   "wahr": false,
+   "erklaerung": "Eine Bearbeitung der Präsenzaufgaben vor der Übung ist nicht notwendig bzw. manchmal auch nicht sinnvoll.",
+   "folie": 21
+  },
+  {
+   "id": "g1-v1-a04",
+   "vl": 1,
+   "text": "Hausaufgaben können alleine oder gemeinsam mit Partner:innen aus demselben Tutorium bearbeitet werden.",
+   "wahr": true,
+   "erklaerung": "Hausaufgaben werden selbstständig zuhause (alleine oder mit Partner:in aus dem gleichen Tutorium) bearbeitet.",
+   "folie": 19
+  },
+  {
+   "id": "g1-v1-a05",
+   "vl": 1,
+   "text": "Feedbackaufgaben werden bis zum nächsten Übungstermin von der zuständigen Person im Tutorium kommentiert.",
+   "wahr": true,
+   "erklaerung": "Feedbackaufgaben werden kommentiert und individuelle Rückmeldungen werden direkt im Tutorium gegeben.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v1-a06",
+   "vl": 1,
+   "text": "Im Modulteil G1-G (Geometrie) beträgt der Umfang der Übung 2 SWS.",
+   "wahr": false,
+   "erklaerung": "Im Modulteil G1-G umfasst die Vorlesung 2 SWS und die Übung 1 SWS.",
+   "folie": 5
+  },
+  {
+   "id": "g1-v1-a07",
+   "vl": 1,
+   "text": "Die Klausur zum Modul L1M-G1 dauert 120 Minuten.",
+   "wahr": false,
+   "erklaerung": "Die Bearbeitungszeit der Modulabschlussklausur beträgt 90 Minuten.",
+   "folie": 23
+  },
+  {
+   "id": "g1-v1-a08",
+   "vl": 1,
+   "text": "Im Induktionsschluss einer vollständigen Induktion wird gezeigt, dass die Aussage unter Verwendung der Induktionsvoraussetzung für n+1 gilt.",
+   "wahr": true,
+   "erklaerung": "Im Induktionsschluss wird durch Umformen gezeigt, dass die Aussage unter Verwendung der Induktionsvoraussetzung für n+1 gilt.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v1-a09",
+   "vl": 1,
+   "text": "Die Präsenz- und Hausaufgabenblätter stehen den Studierenden wöchentlich ab mittwochs zur Verfügung.",
+   "wahr": false,
+   "erklaerung": "Die Übungsblätter werden jede Woche immer montags ab ca. 12 Uhr auf OLAT bereitgestellt.",
+   "folie": 19
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v1-r01",
+   "vl": 1,
+   "frage": "In welcher Reihenfolge vollziehen sich die Strukturelemente des mathematischen Beweisverfahrens der Vollständigen Induktion?",
+   "schritte": [
+    "Aussage / Behauptung formulieren",
+    "Induktionsanfang zeigen (Gültigkeit für die erste Zahl)",
+    "Induktionsvoraussetzung formulieren (Annahme der Gültigkeit für n)",
+    "Induktionsschluss erbringen (Nachweis der Gültigkeit für n+1)"
+   ],
+   "erklaerung": "Der formal-deduktive Aufbau der vollständigen Induktion beginnt mit der Aussage, gefolgt vom Induktionsanfang, der Induktionsvoraussetzung und schließt mit dem Induktionsschluss ab.",
+   "folie": 15
+  }
+ ]
+}

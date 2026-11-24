@@ -332,11 +332,18 @@
   "1Oe80YiP03G5JkYDRRhnw4f5DwK31MmQj": {
    "name": "01. Vorlesung – Begrüßung und Organisation.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
-   "grund": "nach der Prüfung zu wenig übrig (34 beanstandet)",
+   "ergebnis": "einheit",
+   "nr": 1,
+   "titel": "Begrüßung und Organisation",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v01.json",
+    "material/g1-v01.k.txt"
+   ],
+   "grund": "15 Karten, 9 Fragen, 9 Aussagen, 1 Reihenfolgen · 5 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-24T13:38"
+   "zeit": "2026-11-24T18:00"
   },
   "1QbTgJfSF4eJilY_HS1A6vNlwX__uBFX7": {
    "name": "04. Vorlesung – Zählen und Vorerfahrungen von Kindern.pdf",
@@ -366,7 +373,7 @@
   "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
    "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 3,
    "titel": "Natürliche Zahlen und Zahlaspekte",
    "neu": true,
@@ -374,19 +381,26 @@
     "src/inhalt/g1/v03.json",
     "material/g1-v03.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "20 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T17:11"
+   "zeit": "2026-11-24T17:49"
   },
   "1COAUfxzWwD4p4pjUy7WCndOMH1M6T5EZ": {
    "name": "05. Vorlesung – Stellenwertsysteme.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
-   "grund": "nach der Prüfung zu wenig übrig (11 beanstandet)",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Stellenwertsysteme",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v05.json",
+    "material/g1-v05.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T17:17"
+   "zeit": "2026-11-24T17:51"
   },
   "1BT1lDYTRVRUoXR7kLzQcTMj24FpwMIbj": {
    "name": "V05_Vorlage_Punkte_buendeln.pdf",
@@ -581,16 +595,18 @@
   "10ceeAvwmAFHQX3vgBfr5GDQIR9zjTqe4": {
    "name": "G1-A_WiSe26-27_V07_Grundr_Multi_u_Divi__online.pdf",
    "ort": "Eingang/G1 Arithmetik",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 7,
+   "titel": "Multiplikation und Division",
    "neu": true,
    "dateien": [
+    "src/inhalt/g1/v07.json",
     "material/g1-v07.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "16 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T12:36"
+   "zeit": "2026-11-24T17:57"
   },
   "1xJFp0JxhM17aqOWTitWh-c9vmg_BxZqh": {
    "name": "Neu_BWA_Erziehung.pdf",
@@ -617,6 +633,15 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-24T12:52"
+  },
+  "1Sj36qy3ryJcYGEiI2rkgow4atgfBjLz3": {
+   "name": "Zwischenstandliste_Korrektur_Aufgabe 2_ohne Nachbesserungen.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Aufgabe oder Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-24T17:45"
   }
  }
 }

@@ -1,0 +1,518 @@
+{
+ "meta": {
+  "nr": 7,
+  "titel": "Multiplikation und Division",
+  "datum": "23. November 2026",
+  "datei": "Eingang/G1 Arithmetik/G1-A_WiSe26-27_V07_Grundr_Multi_u_Divi__online.pdf",
+  "folien": 71,
+  "erstellt": "2026-11-24",
+  "modelle": {
+   "erstellt": "cloudflare/gpt-oss-120b",
+   "geprueft": "gemini-3.5-flash",
+   "zweit": "gemini-3.5-flash-lite"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Überblick der Grundvorstellungen\n- **Zeitlich-sukzessive** Vorstellung: Wiederholung in einer zeitlichen Abfolge (F15).\n- **Räumlich-simultane** Vorstellung: Gleichzeitige Anordnung gleicher Mengen (F17).\n- **Kombinatorische** Vorstellung: Alle möglichen Kombinationen zweier Mengen (F24).\n- **Multiplikation** als wiederholte Addition (F16).\n- **Division**: Aufteilen und Verteilen (F40-F42).\n\n### Rechengesetze\n:::matrix\nGesetz | Formel | Beispiel\nAssoziativgesetz | a·b·c = (a·b)·c | 4·(3·2) = (4·3)·2 (F48)\nKommutativgesetz | a·b = b·a | 3·2 = 2·3 (F48)\nDistributivgesetz | a·(b+c) = a·b + a·c | 7·6 = 7·5 + 7·1 (F53)\n:::\n\n### Didaktische Vor- und Nachteile\n- Vorteile: Alltagsbezug, Wiederholung, anschauliche Anordnungen (F22).\n- Nachteile: Fehlende Sicht auf Kommutativität, Multiplikation als reine Abkürzung (F20).\n\n:::vergleich Zeitlich-sukzessiv vs. Räumlich-simultan (F15–18)\n# Zeitlich-sukzessiv\n- Wiederholte Addition\n- Dynamische Handlung (z. B. mehrmals etwas tun)\n# Räumlich-simultan\n- Gleichzeitige Anordnung\n- Statische Bilddarstellung (z. B. Punkte-Raster)\n:::\n\n:::baum Kombinatorische Grundvorstellung (F24)\nKombinatorik\n  Kartesisches Produkt :: Menge aller geordneten Paare (a,b)\n  Beispiel A×B :: { (x,1), (x,2), … }\n::\n\n:::kette Anwendung des Distributivgesetzes (F53)\nZerlegung :: Faktor in Summanden zerlegen (7 = 5+2)\n-> Multiplikation jedes Summanden :: 7·6 = 5·6 + 2·6\n-> Ergebnis addieren :: 30 + 12 = 42\n::\n\n:::matrix Rechengesetze (F48)\n | Gesetz | Formel |\nAssoziativ| a·b·c = (a·b)·c\nKommutativ| a·b = b·a\nDistributiv| a·(b+c) = a·b + a·c\n:::",
+ "karten": [
+  {
+   "id": "g1-v7-k01",
+   "vl": 7,
+   "vorne": "Faktor",
+   "hinten": "Ein Operand der Multiplikation (a·b=c)",
+   "folie": 11,
+   "paar": [
+    "Faktor",
+    "Ein Operand der Multiplikation (a·b=c)"
+   ]
+  },
+  {
+   "id": "g1-v7-k02",
+   "vl": 7,
+   "vorne": "Produkt",
+   "hinten": "Ergebnis der Multiplikation (a·b=c)",
+   "folie": 11,
+   "paar": [
+    "Produkt",
+    "Ergebnis der Multiplikation (a·b=c)"
+   ]
+  },
+  {
+   "id": "g1-v7-k03",
+   "vl": 7,
+   "vorne": "Multiplikation als wiederholte Addition",
+   "hinten": "a·b = a + a + … + a (b-mal)",
+   "folie": 16,
+   "paar": [
+    "Multiplikation als wiederholte Addition",
+    "a·b = a + a + … + a (b-mal)"
+   ]
+  },
+  {
+   "id": "g1-v7-k04",
+   "vl": 7,
+   "vorne": "Zeitlich-sukzessive Grundvorstellung",
+   "hinten": "Multiplikation als Wiederholung in zeitlicher Abfolge",
+   "folie": 15,
+   "paar": [
+    "Zeitlich-sukzessive Grundvorstellung",
+    "Multiplikation als Wiederholung in zeitlicher Abfolge"
+   ]
+  },
+  {
+   "id": "g1-v7-k05",
+   "vl": 7,
+   "vorne": "Räumlich-simultane Grundvorstellung",
+   "hinten": "Multiplikation als gleichzeitige Anordnung gleicher Mengen",
+   "folie": 17,
+   "paar": [
+    "Räumlich-simultane Grundvorstellung",
+    "Multiplikation als gleichzeitige Anordnung gleicher Mengen"
+   ]
+  },
+  {
+   "id": "g1-v7-k06",
+   "vl": 7,
+   "vorne": "Kombinatorische Grundvorstellung",
+   "hinten": "Alle möglichen Kombinationen zweier Mengen bilden das Produkt",
+   "folie": 24,
+   "paar": [
+    "Kombinatorische Grundvorstellung",
+    "Alle möglichen Kombinationen zweier Mengen bilden das Produkt"
+   ]
+  },
+  {
+   "id": "g1-v7-k07",
+   "vl": 7,
+   "vorne": "Kommutativität der Multiplikation",
+   "hinten": "a·b = b·a",
+   "folie": 48,
+   "paar": [
+    "Kommutativität der Multiplikation",
+    "a·b = b·a"
+   ]
+  },
+  {
+   "id": "g1-v7-k08",
+   "vl": 7,
+   "vorne": "Distributivgesetz der Multiplikation",
+   "hinten": "a·(b + c) = a·b + a·c",
+   "folie": 48,
+   "paar": [
+    "Distributivgesetz der Multiplikation",
+    "a·(b + c) = a·b + a·c"
+   ]
+  },
+  {
+   "id": "g1-v7-k09",
+   "vl": 7,
+   "vorne": "Division – Fachbegriffe",
+   "hinten": "a : b = c heißt Dividend durch Divisor ergibt Quotienten",
+   "folie": 39,
+   "paar": [
+    "Division – Fachbegriffe",
+    "a : b = c heißt Dividend durch Divisor ergibt Quotienten"
+   ]
+  },
+  {
+   "id": "g1-v7-k10",
+   "vl": 7,
+   "vorne": "Aufteilen (Teilmenge)",
+   "hinten": "Gegeben Größe pro Teilmenge, gesucht Anzahl Teilmengen",
+   "folie": 40,
+   "paar": [
+    "Aufteilen (Teilmenge)",
+    "Gegeben Größe pro Teilmenge, gesucht Anzahl Teilmengen"
+   ]
+  },
+  {
+   "id": "g1-v7-k11",
+   "vl": 7,
+   "vorne": "Verteilen (Größe der Teilmenge)",
+   "hinten": "Gegeben Anzahl Teilmengen, gesucht Größe jeder Teilmenge",
+   "folie": 41,
+   "paar": [
+    "Verteilen (Größe der Teilmenge)",
+    "Gegeben Anzahl Teilmengen, gesucht Größe jeder Teilmenge"
+   ]
+  },
+  {
+   "id": "g1-v7-k12",
+   "vl": 7,
+   "vorne": "Kommutativität gilt nicht für Division",
+   "hinten": "a : b ≠ b : a",
+   "folie": 49,
+   "paar": [
+    "Kommutativität gilt nicht für Division",
+    "a : b ≠ b : a"
+   ]
+  },
+  {
+   "id": "g1-v7-k13",
+   "vl": 7,
+   "vorne": "Multiplikation vergrößert immer (natürliche Zahlen)",
+   "hinten": "Für a,b>0 ist a·b ≥ a und a·b ≥ b",
+   "folie": 36
+  },
+  {
+   "id": "g1-v7-k14",
+   "vl": 7,
+   "vorne": "Division verkleinert immer (natürliche Zahlen)",
+   "hinten": "Für a,b>0 ist a : b ≤ a",
+   "folie": 44
+  },
+  {
+   "id": "g1-v7-k15",
+   "vl": 7,
+   "vorne": "Malkreuz – Zweck",
+   "hinten": "Visualisiert das Distributivgesetz für größere Faktoren",
+   "folie": 56,
+   "paar": [
+    "Malkreuz – Zweck",
+    "Visualisiert das Distributivgesetz für größere Faktoren"
+   ]
+  },
+  {
+   "id": "g1-v7-k16",
+   "vl": 7,
+   "vorne": "Kleines Einmaleins – Zweck",
+   "hinten": "Grundlage für Rechengesetze und Überschlagsrechnen",
+   "folie": 61,
+   "paar": [
+    "Kleines Einmaleins – Zweck",
+    "Grundlage für Rechengesetze und Überschlagsrechnen"
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v7-f01",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Wie lautet die fachsprachliche Bezeichnung für das Ergebnis einer Multiplikation?",
+   "antworten": [
+    "Produkt",
+    "Summe",
+    "Differenz",
+    "Quotient"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 11 wird das Ergebnis einer Multiplikation als Produkt bezeichnet. Die anderen Begriffe gehören zu anderen Grundrechenarten.",
+   "folie": 11
+  },
+  {
+   "id": "g1-v7-f02",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welches Rechengesetz besagt a·b = b·a?",
+   "antworten": [
+    "Kommutativgesetz",
+    "Assoziativgesetz",
+    "Distributivgesetz",
+    "Nullgesetz"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 48 führt das Kommutativgesetz für die Multiplikation an. Die übrigen Gesetze beschreiben andere Zusammenhänge.",
+   "folie": 48
+  },
+  {
+   "id": "g1-v7-f03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Unterschied besteht zwischen der zeitlich-sukzessiven und der räumlich-simultanen Grundvorstellung der Multiplikation?",
+   "antworten": [
+    "Zeitlich-sukzessiv betont Wiederholung in der Zeit, räumlich-simultan betont gleichzeitige Anordnung.",
+    "Zeitlich-sukzessiv nutzt das Kartesische Produkt, räumlich-simultan nutzt wiederholte Addition.",
+    "Beide Vorstellungen sind identisch, nur unterschiedliche Begriffe.",
+    "Räumlich-simultan beschreibt das Aufteilen, zeitlich-sukzessiv das Verteilen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15-18 unterscheiden die beiden Vorstellungen: die eine ist dynamisch (Wiederholung), die andere statisch (Gleichzeitigkeit).",
+   "folie": "15–18"
+  },
+  {
+   "id": "g1-v7-f04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Grundvorstellung entspricht das Beispiel: 4 · 3 wird als 4 Reihen mit je 3 Punkten dargestellt?",
+   "antworten": [
+    "Räumlich-simultane Grundvorstellung",
+    "Zeitlich-sukzessive Grundvorstellung",
+    "Kombinatorische Grundvorstellung",
+    "Skalierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 17 wird die räumlich-simultane Darstellung als Anordnung von gleichgroßen Teilmengen gezeigt.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v7-f05",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Lena hat 5 Pakete, jedes enthält 4 Buntstifte. Wie viele Buntstifte hat sie? Welche Grundvorstellung ist am besten geeignet?",
+   "antworten": [
+    "20 Buntstifte; räumlich-simultane Grundvorstellung",
+    "9 Buntstifte; kombinatorische Grundvorstellung",
+    "5 Buntstifte; zeitlich-sukzessive Grundvorstellung",
+    "20 Buntstifte; skalierende Grundvorstellung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Produkt 5·4 = 20 (Folie 11). Die räumlich-simultane Vorstellung (4 Punkte in 5 Reihen) visualisiert das Ergebnis am besten (Folie 17).",
+   "folie": "11–17"
+  },
+  {
+   "id": "g1-v7-f06",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Bus hat 6 Reihen Sitzplätze, jede Reihe hat 3 Plätze. Wie viele Sitzplätze hat der Bus? Welche Grundvorstellung passt?",
+   "antworten": [
+    "18 Sitzplätze; räumlich-simultane Grundvorstellung",
+    "9 Sitzplätze; zeitlich-sukzessive Grundvorstellung",
+    "18 Sitzplätze; kombinatorische Grundvorstellung",
+    "6 Sitzplätze; skalierende Grundvorstellung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "6·3 = 18 (Folie 11). Die räumlich-simultane Anordnung (3 Punkte in 6 Reihen) ist die passendste (Folie 17).",
+   "folie": "11–17"
+  },
+  {
+   "id": "g1-v7-f07",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Kind hat 8 Bonbons, teilt sie in 4 Tüten gleichmäßig. Wie viele Bonbons pro Tüte? Welche Grundvorstellung der Division wird verwendet?",
+   "antworten": [
+    "2 Bonbons pro Tüte; Verteilen (Größe der Teilmenge)",
+    "4 Bonbons pro Tüte; Aufteilen (Anzahl Teilmengen)",
+    "2 Bonbons pro Tüte; Aufteilen (Anzahl Teilmengen)",
+    "8 Bonbons pro Tüte; Verteilen (Größe der Teilmenge)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aufteilen (Folie 40) fragt nach Anzahl Teilmengen, während Verteilen (Folie 41) nach Größe jeder Teilmenge fragt – hier ist die zweite Situation relevant.",
+   "folie": "40–41"
+  },
+  {
+   "id": "g1-v7-f08",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Berechne 7·6 mithilfe des Distributivgesetzes, indem du 7·6 = 7·(5+1). Was ist das Ergebnis?",
+   "antworten": [
+    "42",
+    "35",
+    "48",
+    "30"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Folie 53: 7·6 = 7·5 + 7·1 = 35 + 7 = 42. Die anderen Zahlen ergeben sich aus falschen Zerlegungen.",
+   "folie": 53
+  },
+  {
+   "id": "g1-v7-f09",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Tom hat 24 Äpfel und möchte sie in 3 gleiche Gruppen verteilen. Wie viele Äpfel bekommt jede Gruppe? Welche Grundvorstellung der Division liegt zugrunde?",
+   "antworten": [
+    "8 Äpfel pro Gruppe; Verteilen (Größe der Teilmenge)",
+    "3 Äpfel pro Gruppe; Aufteilen (Anzahl Teilmengen)",
+    "24 Äpfel pro Gruppe; Aufteilen (Anzahl Teilmengen)",
+    "8 Äpfel pro Gruppe; Aufteilen (Anzahl Teilmengen)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gesucht ist die Größe jeder Teilmenge (Folie 41). 24 : 3 = 8. Aufteilen (Folie 40) würde nach Anzahl Teilmengen fragen, nicht nach Größe.",
+   "folie": 41
+  },
+  {
+   "id": "g1-v7-f10",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Nachteil entsteht, wenn Multiplikation ausschließlich als verkürzte Schreibweise der wiederholten Addition dargestellt wird?",
+   "antworten": [
+    "Die Kommutativität wird nicht ersichtlich.",
+    "Die Assoziativität wird falsch interpretiert.",
+    "Das Distributivgesetz lässt sich nicht anwenden.",
+    "Die Division kann nicht umgekehrt werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20 erklärt, dass die unterschiedliche Rollen der Faktoren (Multiplikator vs. Multiplikand) die Kommutativität verdeckt.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v7-f11",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welches Symbol steht für die Division im deutschen Schulunterricht?",
+   "antworten": [
+    "Doppelpunkt (:)",
+    "Stern (*)",
+    "Schrägstrich (/)",
+    "Punkt (·)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 39 verwendet den Doppelpunkt für die Division (a : b = c). Die anderen Symbole gehören zu anderen Operationen.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v7-f12",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist das Malkreuz besonders bei Faktoren > 10 hilfreich?",
+   "antworten": [
+    "Es zerlegt große Faktoren in überschaubare Teilprodukte gemäß dem Distributivgesetz.",
+    "Es nutzt das Kommutativgesetz, um die Faktoren zu tauschen.",
+    "Es wandelt Multiplikation in Subtraktion um.",
+    "Es zeigt die Assoziativität der Division."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 57 erklärt, dass das Malkreuz große Faktoren in Summen zerlegt und das Distributivgesetz anwendet.",
+   "folie": 57
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v7-a01",
+   "vl": 7,
+   "text": "In der zeitlich-sukzessiven Grundvorstellung wird die Reihenfolge der Wiederholungen nicht berücksichtigt.",
+   "wahr": false,
+   "erklaerung": "Folie 15 betont die dynamische, also geordnete, Wiederholung; die Reihenfolge ist relevant.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v7-a02",
+   "vl": 7,
+   "text": "Die Kommutativität der Multiplikation bedeutet, dass die beiden Faktoren vertauscht werden können, ohne das Produkt zu ändern.",
+   "wahr": true,
+   "erklaerung": "Auf Folie 48 wird das Kommutativgesetz exakt so formuliert.",
+   "folie": 48
+  },
+  {
+   "id": "g1-v7-a03",
+   "vl": 7,
+   "text": "Das Distributivgesetz gilt auch für die Division.",
+   "wahr": false,
+   "erklaerung": "Folie 49 listet die Division als Rechenart, für die das Distributivgesetz nicht gilt.",
+   "folie": 49
+  },
+  {
+   "id": "g1-v7-a04",
+   "vl": 7,
+   "text": "Das Malkreuz ist ein Hilfsmittel, um das Distributivgesetz bei großen Faktoren zu visualisieren.",
+   "wahr": true,
+   "erklaerung": "Folie 56-57 beschreibt das Malkreuz genau zu diesem Zweck.",
+   "folie": 56
+  },
+  {
+   "id": "g1-v7-a05",
+   "vl": 7,
+   "text": "Bei der kombinatorischen Grundvorstellung werden nur die Anzahlen, nicht die konkreten Paare, betrachtet.",
+   "wahr": false,
+   "erklaerung": "Folie 24 erklärt, dass das kartesische Produkt geordnete Paare (a,b) erzeugt.",
+   "folie": 24
+  },
+  {
+   "id": "g1-v7-a06",
+   "vl": 7,
+   "text": "Multiplikation mit einer natürlichen Zahl größer 0 führt immer zu einem größeren Produkt als der kleinere Faktor.",
+   "wahr": true,
+   "erklaerung": "Folie 36 formuliert diese Regel explizit für natürliche Zahlen.",
+   "folie": 36
+  },
+  {
+   "id": "g1-v7-a07",
+   "vl": 7,
+   "text": "Division durch eine natürliche Zahl größer 0 führt immer zu einem kleineren Quotienten als der Dividend.",
+   "wahr": true,
+   "erklaerung": "Folie 44 stellt diese Beziehung dar, wobei Ausnahmen bei rationalen Zahlen erwähnt werden.",
+   "folie": 44
+  },
+  {
+   "id": "g1-v7-a08",
+   "vl": 7,
+   "text": "Der Begriff 'Produkt' bezeichnet das Ergebnis der Division.",
+   "wahr": false,
+   "erklaerung": "Produkt ist das Ergebnis der Multiplikation (Folie 11); das Ergebnis der Division heißt Quotient (Folie 39).",
+   "folie": "11–39"
+  },
+  {
+   "id": "g1-v7-a09",
+   "vl": 7,
+   "text": "Die Assoziativität der Subtraktion gilt für alle natürlichen Zahlen.",
+   "wahr": false,
+   "erklaerung": "Folie 47 zeigt, dass das Assoziativgesetz für Subtraktion nicht gilt.",
+   "folie": 47
+  },
+  {
+   "id": "g1-v7-a10",
+   "vl": 7,
+   "text": "Die räumlich-simultane Grundvorstellung kann als Anordnung von Punkten in einem Rechteck visualisiert werden.",
+   "wahr": true,
+   "erklaerung": "Folie 17 beschreibt die statische, gleichzeitige Anordnung, die typischerweise als Rechteck dargestellt wird.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v7-a11",
+   "vl": 7,
+   "text": "Beim Aufteilen (Anzahl Teilmengen) wird die Größe jeder Teilmenge vorgegeben.",
+   "wahr": false,
+   "erklaerung": "Folie 40 definiert Aufteilen als Vorgabe der Größe pro Teilmenge, nicht der Gesamtzahl.",
+   "folie": 40
+  },
+  {
+   "id": "g1-v7-a12",
+   "vl": 7,
+   "text": "Die Skalierung ist eine Grundvorstellung der Multiplikation, bei der ein Wert um einen Faktor vergrößert wird.",
+   "wahr": true,
+   "erklaerung": "Folie 31 führt Skalierung als eine der Grundvorstellungen der Multiplikation an.",
+   "folie": 31
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v7-r01",
+   "vl": 7,
+   "frage": "Wie löst man eine Multiplikationsaufgabe mit dem Distributivgesetz?",
+   "schritte": [
+    "Zerlege einen Faktor in einfachere Summanden.",
+    "Multipliziere jeden Summanden mit dem anderen Faktor.",
+    "Addiere die Zwischenergebnisse."
+   ],
+   "erklaerung": "Beispiel 7·6 = 7·(5+1) → 7·5 + 7·1 → 35 + 7 = 42 (Folie 53).",
+   "folie": 53
+  }
+ ]
+}
