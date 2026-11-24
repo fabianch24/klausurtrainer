@@ -9,7 +9,8 @@ const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const inlineHtml = (x) => esc(x)
   .replace(/`([^`]+)`/g, '<span class="ipa">$1</span>')
   .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-  .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>");
+  .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>")
+  .replace(/(\p{L})\/(?=\p{L})/gu, "$1/<wbr>"); // „Handlungen/Operationen“ darf nach dem Schrägstrich umbrechen (ab 5.35)
 function inline(text, tag = "span", cls) { const el = h(tag, { class: cls }); el.innerHTML = inlineHtml(text == null ? "" : text); return el; }
 
 function kasten(z) {
