@@ -588,6 +588,46 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-23T18:28"
+  },
+  "10ceeAvwmAFHQX3vgBfr5GDQIR9zjTqe4": {
+   "name": "G1-A_WiSe26-27_V07_Grundr_Multi_u_Divi__online.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "fehler",
+   "nr": 7,
+   "neu": true,
+   "dateien": [
+    "material/g1-v07.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-11-24T12:36"
+  },
+  "1xJFp0JxhM17aqOWTitWh-c9vmg_BxZqh": {
+   "name": "Neu_BWA_Erziehung.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "fehler",
+   "nr": 8,
+   "titel": "Erziehung und Macht",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v08.json",
+    "material/sb2-v08.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-11-24T12:52"
+  },
+  "1RL6H_BCb-id7JZVapn5jtCgmN4QfwRnw": {
+   "name": "Neu_BWA_Erziehung (2).pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "schon-da",
+   "nr": 8,
+   "grund": "gleiche Folien wie Vorlesung 8",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-24T12:52"
   }
  }
 }
