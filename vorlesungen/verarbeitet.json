@@ -335,13 +335,13 @@
    "ergebnis": "fehler",
    "grund": "nach der Prüfung zu wenig übrig (34 beanstandet)",
    "stufe": 2,
-   "versuche": 1,
-   "zeit": "2026-11-24T13:16"
+   "versuche": 2,
+   "zeit": "2026-11-24T13:38"
   },
   "1QbTgJfSF4eJilY_HS1A6vNlwX__uBFX7": {
    "name": "04. Vorlesung – Zählen und Vorerfahrungen von Kindern.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 4,
    "titel": "Zählen und Vorerfahrungen",
    "neu": true,
@@ -349,26 +349,19 @@
     "src/inhalt/g1/v04.json",
     "material/g1-v04.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "20 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T13:19"
+   "zeit": "2026-11-24T13:44"
   },
   "1C5bUc2wlFcx-e3KhfvS5KBhdqmTnU0NU": {
    "name": "02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
    "ergebnis": "fehler",
-   "nr": 2,
-   "titel": "Ziele und Funktionen",
-   "neu": true,
-   "dateien": [
-    "src/inhalt/g1/v02.json",
-    "material/g1-v02.k.txt"
-   ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T13:21"
+   "zeit": "2026-11-24T13:52"
   },
   "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
    "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",

@@ -1,0 +1,534 @@
+{
+ "meta": {
+  "nr": 4,
+  "titel": "Zählen und Vorerfahrungen",
+  "datum": "02.11.2026",
+  "datei": "G1 Arithmetik/Vorlesungen/04. Vorlesung – Zählen und Vorerfahrungen von Kindern.pdf",
+  "folien": 49,
+  "erstellt": "2026-11-24",
+  "modelle": {
+   "erstellt": "gemini-3.5-flash",
+   "geprueft": "gemini-3.6-flash"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Anzahlbestimmung ohne Zählen\n- **Simultane Anzahlerfassung** („subitizing“): Ungeordnete Objekte werden auf einen Blick ohne Zählprozess erfasst. Bei 3- bis 8-Jährigen liegt das Limit bei 3–5 Elementen (F7).\n- **Quasi-simultane Anzahlerfassung**: Bei Mengen ab 6 Objekten erfolgt die Erfassung ohne Zählen durch Erkennen von Strukturen und Bilden von Teilmengen (F8–9).\n- Die gruppenweise Anzahlbestimmung ist eine wichtige Grundlage für nicht-zählende Rechenstrategien (F10).\n\n:::vergleich Anzahlerfassung ohne Zählen (F7–F8)\n# Simultane Anzahlerfassung\n- Ungeordnete Objekte\n- Auf einen Blick (ohne Zählprozess)\n- Bis ca. 3–5 Objekte (Drei- bis Achtjährige)\n# Quasi-simultane Anzahlerfassung\n- Anordnung/Struktur erforderlich (z. B. Würfelbilder)\n- Gedankliches Bilden von Teilmengen\n- Auch bei Mengen ≥ 6 Objekten möglich\n:::\n\n### Erwerb der Zahlwortreihe nach Fuson\n- Der Erwerb durchläuft fünf Stufen: **Ganzheit** („string level“), **unflexible Zahlwortreihe** („unbreakable chain level“), **teilweise flexible Zahlwortreihe** („breakable chain level“), **flexible Zahlwortreihe** („numerable chain level“) und **vollständig reversible Zahlwortreihe** („bidirectional chain level“) (F17–18).\n\n:::kette Stufen nach Fuson (F17–F18)\nZahlwortreihe als Ganzheit :: Aufsagen wie ein Gedicht („einszweidreivierfünf“)\n-> Wörter trennen lernen\nUnflexible Zahlwortreihe :: Muss immer bei „eins“ beginnen\n-> Beliebiger Einstieg möglich\nTeilweise flexible Zahlwortreihe :: Start bei jeder Zahl, Vorgänger/Nachfolger nennen\n-> Weiterzählen um N Schritte\nFlexible Zahlwortreihe :: Von Zahl um Schritte weiterzählen\n-> Vorwärts und rückwärts flexibel\nVollständig reversible Zahlwortreihe :: Fehlerfreies, schnelles Ändern der Zählrichtung\n:::\n\n### Zählprinzipien und mathematisches Fundament\n- **How-to-count-Prinzipien**: Eindeutigkeitsprinzip, Prinzip der stabilen Ordnung, Kardinalzahlprinzip (F25).\n- **What-to-count-Prinzipien**: Abstraktionsprinzip, Prinzip der Irrelevanz der Anordnung (F25).\n- Mathematisch ist Zählen eine **bijektive Abbildung** zwischen einer Menge und einem geordneten Anfangsabschnitt von $\\mathbb{N}$ ohne Null (F32).\n\n### Zahlbegriffserwerb im Anfangsunterricht\n- **Ganzheitliche Einführung** (Zahlenraum bis 10 bzw. 20 als Ganzes) hat sich im modernen Unterricht bewährt und ermöglicht differenziertes sowie aktiv-entdeckendes Lernen (F38, F40).\n- Dreizeentrale Komponenten für Zahlbeziehungen: **Teil-Ganzes-Konzept**, **(An-)Zahlen vergleichen** und **Zahlen positionieren** (F44).",
+ "karten": [
+  {
+   "id": "g1-v4-k01",
+   "vl": 4,
+   "vorne": "Simultane Anzahlerfassung",
+   "hinten": "Erfassen weniger ungeordneter Objekte auf einen Blick ohne Zählen.",
+   "folie": 7,
+   "paar": [
+    "Simultane Anzahlerfassung",
+    "Erfassen weniger ungeordneter Objekte auf einen Blick ohne Zählen."
+   ]
+  },
+  {
+   "id": "g1-v4-k02",
+   "vl": 4,
+   "vorne": "Quasi-simultane Anzahlerfassung",
+   "hinten": "Erfassen von Mengen (≥ 6) durch Erkennen und Nutzen von Strukturen.",
+   "folie": 8,
+   "paar": [
+    "Quasi-simultane Anzahlerfassung",
+    "Erfassen von Mengen (≥ 6) durch Erkennen und Nutzen von Strukturen."
+   ]
+  },
+  {
+   "id": "g1-v4-k03",
+   "vl": 4,
+   "vorne": "Inversion (Zahlwortbildung)",
+   "hinten": "Umgedrehte Reihenfolge von Sprechweise und Schreibweise (z. B. dreizehn).",
+   "folie": 13,
+   "paar": [
+    "Inversion (Zahlwortbildung)",
+    "Umgedrehte Reihenfolge von Sprechweise und Schreibweise (z. B. dreizehn)."
+   ]
+  },
+  {
+   "id": "g1-v4-k04",
+   "vl": 4,
+   "vorne": "Zahlwortreihe als Ganzheit („string level“)",
+   "hinten": "Aufsagen wie ein Gedicht, Wörter in der Melodie nicht einzeln erkannt.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v4-k05",
+   "vl": 4,
+   "vorne": "Unflexible Zahlwortreihe („unbreakable chain level“)",
+   "hinten": "Wörter getrennt, aber Aufsagen muss immer bei „eins“ beginnen.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v4-k06",
+   "vl": 4,
+   "vorne": "Teilweise flexible Zahlwortreihe („breakable chain level“)",
+   "hinten": "Start bei beliebiger Zahl möglich, Rückwärtszählen wird möglich.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v4-k07",
+   "vl": 4,
+   "vorne": "Flexible Zahlwortreihe („numerable chain level“)",
+   "hinten": "Weiterzählen um eine bestimmte Anzahl von Schritten ab beliebiger Zahl.",
+   "folie": 18
+  },
+  {
+   "id": "g1-v4-k08",
+   "vl": 4,
+   "vorne": "Vollständig reversible Zahlwortreihe („bidirectional chain level“)",
+   "hinten": "Zählrichtung schnell, fehlerfrei und flexibel ändern.",
+   "folie": 18
+  },
+  {
+   "id": "g1-v4-k09",
+   "vl": 4,
+   "vorne": "Eindeutigkeitsprinzip",
+   "hinten": "Jedem zu zählenden Objekt wird genau ein Zahlwort zugeordnet.",
+   "folie": 19,
+   "paar": [
+    "Eindeutigkeitsprinzip",
+    "Jedem zu zählenden Objekt wird genau ein Zahlwort zugeordnet."
+   ]
+  },
+  {
+   "id": "g1-v4-k10",
+   "vl": 4,
+   "vorne": "Prinzip der stabilen Ordnung",
+   "hinten": "Die Reihe der Zahlwörter weist eine feste, stets gleiche Reihenfolge auf.",
+   "folie": 19,
+   "paar": [
+    "Prinzip der stabilen Ordnung",
+    "Die Reihe der Zahlwörter weist eine feste, stets gleiche Reihenfolge auf."
+   ]
+  },
+  {
+   "id": "g1-v4-k11",
+   "vl": 4,
+   "vorne": "Kardinalzahlprinzip",
+   "hinten": "Das zuletzt genannte Zahlwort gibt die Gesamtanzahl der Menge an.",
+   "folie": 19,
+   "paar": [
+    "Kardinalzahlprinzip",
+    "Das zuletzt genannte Zahlwort gibt die Gesamtanzahl der Menge an."
+   ]
+  },
+  {
+   "id": "g1-v4-k12",
+   "vl": 4,
+   "vorne": "Abstraktionsprinzip",
+   "hinten": "Jede beliebige Menge kann ausgezählt werden, ungeachtet der Objektart.",
+   "folie": 19,
+   "paar": [
+    "Abstraktionsprinzip",
+    "Jede beliebige Menge kann ausgezählt werden, ungeachtet der Objektart."
+   ]
+  },
+  {
+   "id": "g1-v4-k13",
+   "vl": 4,
+   "vorne": "Prinzip der Irrelevanz der Anordnung",
+   "hinten": "Anordnung und Zählreihenfolge der Objekte sind für das Zählergebnis egal.",
+   "folie": 19,
+   "paar": [
+    "Prinzip der Irrelevanz der Anordnung",
+    "Anordnung und Zählreihenfolge der Objekte sind für das Zählergebnis egal."
+   ]
+  },
+  {
+   "id": "g1-v4-k14",
+   "vl": 4,
+   "vorne": "How-to-count-Prinzipien",
+   "hinten": "Eindeutigkeitsprinzip, stabile Ordnung und Kardinalzahlprinzip.",
+   "folie": 25,
+   "paar": [
+    "How-to-count-Prinzipien",
+    "Eindeutigkeitsprinzip, stabile Ordnung und Kardinalzahlprinzip."
+   ]
+  },
+  {
+   "id": "g1-v4-k15",
+   "vl": 4,
+   "vorne": "What-to-count-Prinzipien",
+   "hinten": "Abstraktionsprinzip und Prinzip der Irrelevanz der Anordnung.",
+   "folie": 25,
+   "paar": [
+    "What-to-count-Prinzipien",
+    "Abstraktionsprinzip und Prinzip der Irrelevanz der Anordnung."
+   ]
+  },
+  {
+   "id": "g1-v4-k16",
+   "vl": 4,
+   "vorne": "Injektive Funktion",
+   "hinten": "Verschiedenen Elementen der Urbildmenge werden stets verschiedene Elemente zugeordnet.",
+   "folie": 29,
+   "paar": [
+    "Injektive Funktion",
+    "Verschiedenen Elementen der Urbildmenge werden stets verschiedene Elemente zugeordnet."
+   ]
+  },
+  {
+   "id": "g1-v4-k17",
+   "vl": 4,
+   "vorne": "Surjektive Funktion",
+   "hinten": "Jedes Element der Zielmenge wird mindestens einmal getroffen.",
+   "folie": 29,
+   "paar": [
+    "Surjektive Funktion",
+    "Jedes Element der Zielmenge wird mindestens einmal getroffen."
+   ]
+  },
+  {
+   "id": "g1-v4-k18",
+   "vl": 4,
+   "vorne": "Bijektive Funktion",
+   "hinten": "Sowohl injektiv als auch surjektiv (eineindeutige Zuordnung).",
+   "folie": 29,
+   "paar": [
+    "Bijektive Funktion",
+    "Sowohl injektiv als auch surjektiv (eineindeutige Zuordnung)."
+   ]
+  },
+  {
+   "id": "g1-v4-k19",
+   "vl": 4,
+   "vorne": "Mathematische Definition des Zählens",
+   "hinten": "Bijektive Abbildung zwischen Menge M und geordnetem Anfangsabschnitt von N (ohne 0).",
+   "folie": 32,
+   "paar": [
+    "Mathematische Definition des Zählens",
+    "Bijektive Abbildung zwischen Menge M und geordnetem Anfangsabschnitt von N (ohne 0)."
+   ]
+  },
+  {
+   "id": "g1-v4-k20",
+   "vl": 4,
+   "vorne": "Teil-Ganzes-Konzept",
+   "hinten": "Zerlegung von Mengen in Teilmengen und deren Zusammensetzung.",
+   "folie": 44,
+   "paar": [
+    "Teil-Ganzes-Konzept",
+    "Zerlegung von Mengen in Teilmengen und deren Zusammensetzung."
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v4-f01",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Wie viele ungeordnete Objekte können Drei- bis Achtjährige im Rahmen der simultanen Anzahlerfassung auf einen Blick erfassen?",
+   "antworten": [
+    "3–5 Elemente",
+    "1–2 Elemente",
+    "6–8 Elemente",
+    "Maximal 10 Elemente"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut Folie 7 liegt das Limit der simultanen Anzahlerfassung bei 3- bis 8-Jährigen bei 3–5 Elementen. Zweijährige schaffen 2–3 Elemente.",
+   "folie": 7
+  },
+  {
+   "id": "g1-v4-f02",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche Voraussetzung ist zwingend erforderlich, damit eine Anzahl von 8 Objekten ohne Zählen quasi-simultan erfasst werden kann?",
+   "antworten": [
+    "Die Objekte müssen strukturiert angeordnet vorliegen.",
+    "Das Kind muss die Zahlwortreihe rückwärts aufsagen können.",
+    "Die Objekte müssen alle dieselbe Farbe und Form besitzen.",
+    "Es muss ein zählendes Abbilden über die 1-zu-1-Zuordnung erfolgen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Quasi-simultane Anzahlerfassung bei Mengen ab 6 Objekten setzt eine strukturierte Anordnung (z. B. Würfelbilder oder Punktefelder) voraus, um Teilmengen zu erkennen (F8).",
+   "folie": 8
+  },
+  {
+   "id": "g1-v4-f03",
+   "vl": 4,
+   "stufe": 3,
+   "frage": "Der Erstklässler Jonas zählt Bauklötze: Er tippt jeden Klotz genau einmal an und sagt dazu der Reihe nach die Wörter „eins, zwei, drei, vier“. Welches Zählprinzip wendet er an, wenn er weiß, dass ihm das Wort „vier“ die Gesamtanzahl verrät?",
+   "antworten": [
+    "Kardinalzahlprinzip",
+    "Abstraktionsprinzip",
+    "Prinzip der Irrelevanz der Anordnung",
+    "Ordinalzahlaspekt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Kardinalzahlprinzip besagt, dass das zuletzt genannte Zahlwort beim Zählen die Anzahl der Objekte in der Menge angibt (F19, F22).",
+   "folie": "19–22"
+  },
+  {
+   "id": "g1-v4-f04",
+   "vl": 4,
+   "stufe": 3,
+   "frage": "Ein Kind zählt fünf Spielfiguren. Es beginnt bei der roten Figur, zählt dann die blaue und stellt am Ende fest, dass es 5 Figuren sind. Als die Lehrkraft die Figuren umstellt, sagt das Kind sofort: „Es sind immer noch 5.“ Welches Prinzip wurde hier verstanden?",
+   "antworten": [
+    "Prinzip der Irrelevanz der Anordnung",
+    "Abstraktionsprinzip",
+    "Eindeutigkeitsprinzip",
+    "Prinzip der stabilen Ordnung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Prinzip der Irrelevanz der Anordnung besagt, dass die Anordnung und Reihenfolge der zu zählenden Objekte für das Zählergebnis irrelevant sind (F19, F24).",
+   "folie": "19–24"
+  },
+  {
+   "id": "g1-v4-f05",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche der folgenden Optionen fasst die „How-to-count“-Prinzipien nach Hasemann & Gasteiger korrekt zusammen?",
+   "antworten": [
+    "Eindeutigkeitsprinzip, Prinzip der stabilen Ordnung und Kardinalzahlprinzip",
+    "Abstraktionsprinzip und Prinzip der Irrelevanz der Anordnung",
+    "Eindeutigkeitsprinzip und Abstraktionsprinzip",
+    "Kardinalzahlprinzip, Ordinalzahlprinzip und Relationaler Zahlaspekt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zu den How-to-count-Prinzipien (Wie wird gezählt?) gehören das Eindeutigkeitsprinzip, die stabile Ordnung und das Kardinalzahlprinzip (F25).",
+   "folie": 25
+  },
+  {
+   "id": "g1-v4-f06",
+   "vl": 4,
+   "stufe": 3,
+   "frage": "Auf welcher Stufe des Zahlwortreihenerwerbs nach Fuson befindet sich die Schülerin Sofie, wenn sie Aufgaben wie $7 + 3$ dadurch löst, dass sie ab der Zahl 7 genau drei Schritte weiterzählt („8, 9, 10“)?",
+   "antworten": [
+    "Flexible Zahlwortreihe („numerable chain level“)",
+    "Unflexible Zahlwortreihe („unbreakable chain level“)",
+    "Teilweise flexible Zahlwortreihe („breakable chain level“)",
+    "Zahlwortreihe als Ganzheit („string level“)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf dem „numerable chain level“ wird jedes Zahlwort als Einheit aufgefasst und das Weiterzählen von einem bestimmten Summanden aus um eine vorgegebene Anzahl an Schritten ist möglich (F18).",
+   "folie": 18
+  },
+  {
+   "id": "g1-v4-f07",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Welcher mathematische Begriff beschreibt das Zählen als Zuordnung zwischen einer Objektmenge M und einem geordneten Anfangsabschnitt der natürlichen Zahlen?",
+   "antworten": [
+    "Bijektive Abbildung",
+    "Injektive, aber nicht surjektive Abbildung",
+    "Rein surjektive Abbildung",
+    "Stochastische Relation"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zählen ist mathematisch gesehen eine bijektive Abbildung, da jedem Objekt genau eine natürliche Zahl zugewiesen wird und jedes Element des Anfangsabschnitts getroffen wird (F32).",
+   "folie": 32
+  },
+  {
+   "id": "g1-v4-f08",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welcher Grund spricht im arithmetischen Anfangsunterricht für die ganzheitliche Einführung des Zahlenraums bis 10 oder 20 (Vorgehensweise 3)?",
+   "antworten": [
+    "Sie bietet mehr Möglichkeiten für aktiv-entdeckendes Lernen und Zahlbeziehungen.",
+    "Sie entspricht dem historischen „Prinzip der kleinen Schritte“ von 1955.",
+    "Sie verhindert, dass Kinder Vorerfahrungen aus der Kita im Unterricht einbringen.",
+    "Sie stellt sicher, dass alle Kinder exakt im selben Tempo vorgehen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Eine ganzheitliche Betrachtung erlaubt es, Zahlbeziehungen zu untersuchen, knüpft an vielfältige Vorerfahrungen an und unterstützt aktiv-entdeckendes Lernen sowie Differenzierung (F40).",
+   "folie": 40
+  },
+  {
+   "id": "g1-v4-f09",
+   "vl": 4,
+   "stufe": 3,
+   "frage": "Mia hat 5 Kekse, Paul hat 4 Kekse. Die Lehrkraft fragt: „Wie viele Kekse hat Mia mehr als Paul?“ Welche zentrale Komponente zur Nutzung von Zahlbeziehungen wird hier gefordert?",
+   "antworten": [
+    "(An-)Zahlen vergleichen",
+    "Teil-Ganzes-Konzept",
+    "Zahlen positionieren",
+    "Syntaktische Inversion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Vergleichen von (An-)Zahlen geht es um die Bestimmung von Differenzmengen und das Erfassen der Relation zwischen Mengen (F44).",
+   "folie": 44
+  },
+  {
+   "id": "g1-v4-f10",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Was war das Ergebnis der Trainingsstudie zum Fingerzählen von Poletti et al. (2025)?",
+   "antworten": [
+    "Kinder mit explizitem Fingerzähltraining verbesserten sich im Nachtest deutlich stärker als die Kontrollgruppe.",
+    "Fingerzählen führte zu einer Verschlechterung der Rechenleistung.",
+    "Die Kontrollgruppe schnitt im Nachtest deutlich besser ab als die Trainingsgruppe.",
+    "Es konnte kein Unterschied zwischen den beiden Gruppen festgestellt werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Trainingsgruppe steigerte sich von 37 % auf 77 % richtig gelöste Additionsaufgaben, weshalb Fingerzählen als wirksame Strategie empfohlen wird (F37).",
+   "folie": 37
+  },
+  {
+   "id": "g1-v4-f11",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Warum ist das „Prinzip der kleinen Schritte“ von 1955 bei der Zahlbegriffseinführung heute umstritten?",
+   "antworten": [
+    "Es widerspricht aktuellen Erkenntnissen zum konstruktivistischen Lernen und erschwert das Erkennen von Zahlbeziehungen.",
+    "Es führt zu einer Überforderung leistungsschwacher Kinder im ersten Schulmonat.",
+    "Es verlangt die simultane Erfassung von Mengen über 100.",
+    "Es setzt zwingend den Gebrauch digitaler Medien voraus."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kleinschrittige Einführungen (z. B. erst 1 bis 4) widersprechen dem konstruktivistischen Lernen, da Zahlbeziehungen kaum entdeckt werden können (F39).",
+   "folie": 39
+  },
+  {
+   "id": "g1-v4-f12",
+   "vl": 4,
+   "stufe": 3,
+   "frage": "Lukas sagt die Zahlwörter wie ein einziges langes Wort auf: „einszweidreivierfünf“. Wenn man ihn fragt, was nach der Drei kommt, kann er die Frage nicht beantworten. Welches Niveau nach Fuson liegt vor?",
+   "antworten": [
+    "Zahlwortreihe als Ganzheit („string level“)",
+    "Unflexible Zahlwortreihe („unbreakable chain level“)",
+    "Teilweise flexible Zahlwortreihe („breakable chain level“)",
+    "Vollständig reversible Zahlwortreihe („bidirectional chain level“)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf dem „string level“ wird die Zahlwortreihe als Ganzes wie ein Gedicht aufgesagt. Einzelne Zahlwörter werden noch nicht in der Zahlmelodie erkannt (F17).",
+   "folie": 17
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v4-a01",
+   "vl": 4,
+   "text": "Drei- bis Achtjährige können ungeordnete Mengen von bis zu 10 Objekten rein simultan erfassen.",
+   "wahr": false,
+   "erklaerung": "Drei- bis Achtjährige erfassen simultan 3–5 Elemente; erst bei strukturierter Anordnung ist eine Erfassung größerer Mengen (quasi-simultan) möglich.",
+   "folie": "7–8"
+  },
+  {
+   "id": "g1-v4-a02",
+   "vl": 4,
+   "text": "Die quasi-simultane Anzahlerfassung erfordert die Wahrnehmung von Strukturen sowie die Bestimmung der Anzahl.",
+   "wahr": true,
+   "erklaerung": "Quasi-simultane Anzahlerfassung beinhaltet zwei Schritte: Wahrnehmung der Struktur und Bestimmung der Anzahl über Teilmengen.",
+   "folie": 8
+  },
+  {
+   "id": "g1-v4-a03",
+   "vl": 4,
+   "text": "Bei der Sprachkonstruktion deutscher Zahlwörter zwischen 13 und 19 wird zuerst die Einerzahl und dann die Zehn genannt (Inversion).",
+   "wahr": true,
+   "erklaerung": "Im Deutschen wird bei Teennummern und zweistelligen Zahlen die Einerstelle vor der Zehnerstelle gesprochen.",
+   "folie": 13
+  },
+  {
+   "id": "g1-v4-a04",
+   "vl": 4,
+   "text": "Auf dem Niveau der unflexiblen Zahlwortreihe („unbreakable chain level“) können Kinder bei jeder beliebigen Zahl mit dem Zählen beginnen.",
+   "wahr": false,
+   "erklaerung": "Auf dem unflexiblen Niveau müssen Kinder immer beim Zahlwort „eins“ beginnen. Erst auf dem teilweise flexiblen Niveau ist ein beliebiger Einstieg möglich.",
+   "folie": 17
+  },
+  {
+   "id": "g1-v4-a05",
+   "vl": 4,
+   "text": "Das Kardinalzahlprinzip gehört zu den sogenannten „What-to-count“-Prinzipien.",
+   "wahr": false,
+   "erklaerung": "Das Kardinalzahlprinzip gehört zu den „How-to-count“-Prinzipien (Wie wird gezählt?). Zu „What-to-count“ gehören Abstraktion und Irrelevanz der Anordnung.",
+   "folie": 25
+  },
+  {
+   "id": "g1-v4-a06",
+   "vl": 4,
+   "text": "Eine mathematische Funktion erfordert Totalität (jedem Element der Urbildmenge wird ein Element zugeordnet) und Eindeutigkeit.",
+   "wahr": true,
+   "erklaerung": "Diese zwei Kriterien definieren mathematisch eine Funktion bzw. Abbildung.",
+   "folie": 27
+  },
+  {
+   "id": "g1-v4-a07",
+   "vl": 4,
+   "text": "In der empirischen Studie von Hasemann (2007) konnten 77 % der Kinder kurz vor Schuleintritt bis 20 zählen.",
+   "wahr": true,
+   "erklaerung": "Laut Studie beherrschten 77 % der Vorschulkinder das Zählen bis 20.",
+   "folie": 36
+  },
+  {
+   "id": "g1-v4-a08",
+   "vl": 4,
+   "text": "Fingerzählen gilt in der modernen Mathematikdidaktik als schädliche „Krücke“, die im Vorschulalter konsequent unterbunden werden sollte.",
+   "wahr": false,
+   "erklaerung": "Ergebnisse wie von Poletti et al. (2025) zeigen, dass Fingerzählen eine wirksame Strategie ist, die gezielt gefördert werden sollte.",
+   "folie": 37
+  },
+  {
+   "id": "g1-v4-a09",
+   "vl": 4,
+   "text": "Die kleinschrittige Einführung von Zahlen (z. B. erst 1 bis 4) entspricht den aktuellen Erkenntnissen zum konstruktivistischen Lernen.",
+   "wahr": false,
+   "erklaerung": "Die kleinschrittige Einführung ist heute umstritten und widerspricht dem konstruktivistischen Lernen, da Beziehungen kaum entdeckt werden können.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v4-a10",
+   "vl": 4,
+   "text": "Das Teil-Ganzes-Konzept beschreibt die Zerlegung von Mengen in Teilmengen und ist eine zentrale Voraussetzung für die Grundrechenarten.",
+   "wahr": true,
+   "erklaerung": "Das Erfassen von Teil-Ganzes-Beziehungen bildet das Fundament für das Verständnis von Addition, Subtraktion, Multiplikation und Division.",
+   "folie": 44
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v4-r01",
+   "vl": 4,
+   "frage": "In welcher Reihenfolge durchlaufen Kinder die Entwicklungsniveaus des Zahlwortreihenerwerbs nach Karen Fuson?",
+   "schritte": [
+    "Zahlwortreihe als Ganzheit („string level“)",
+    "Unflexible Zahlwortreihe („unbreakable chain level“)",
+    "Teilweise flexible Zahlwortreihe („breakable chain level“)",
+    "Flexible Zahlwortreihe („numerable chain level“)",
+    "Vollständig reversible Zahlwortreihe („bidirectional chain level“)"
+   ],
+   "erklaerung": "Nach Fuson verläuft die Entwicklung vom unstrukturierten Aufsagen („string level“) über das starre Zählen ab Eins bis hin zur vollständigen Reversibilität beim Zählen in beide Richtungen.",
+   "folie": "17–18"
+  }
+ ]
+}

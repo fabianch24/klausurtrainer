@@ -1,0 +1,1111 @@
+# G1-A_WiSe26-27_V07_Grundr_Multi_u_Divi__online.pdf
+Pfad: Eingang/G1 Arithmetik
+Id: 10ceeAvwmAFHQX3vgBfr5GDQIR9zjTqe4
+## S1
+Prof’in Dr. Anna-Marietha Vogler
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V07: Grundrechenarten der Multiplikation und Division
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+23. November 2026
+## S2
+Überblick über Veranstaltungsinhalte im WiSe 2026/27
+ G1-G Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 2
+## S3
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 3
+## S4
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 4
+## S5
+Grundvorstellungen
+
+ Individuum
+ Was sind Grundvorstellungen (GVs)? subjektive Erfahrungsbereiche
+ Handlungsvorstellungen
+ • „Grundvorstellungen beschreiben Beziehungen zwischen Erklärungsmodelle
+ mathematischen Inhalten und dem Phänomen der individuellen
+ Begriffsbildung.“ (Vom Hofe, 1996, S. 6)
+
+ • Mittler zwischen Mathematik, Individuum und Welt
+ • Idealtypische Beschreibungen von Deutungen mathematischer Sachzusammenhang
+ Sachverhalte (vgl. vom Hofe, 1995; 1996; 2003; vom Hofe & Blum, 2016)
+
+ Die Rolle der Grundvorstellungen für
+ das mathematische “Arbeiten“
+ Grundvorstellung
+
+ Bedeutungs- Aufbau von Anwendung
+ konstitution “Verinnerlichungen“, math. Begriffe, Verfahren und
+ durch Anknüpfung von die operatives Handeln auf der Resultate in der (außermath.)
+ Begriffen an „Wirklichkeit“ Vorstellungsebene ermöglichen Realität
+ Mathematik
+ Begriffe, Verfahren, Resultate
+
+ (vom Hofe, 1996)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 5
+## S6
+Grundvorstellungen
+
+ Individuum
+ subjektive Erfahrungsbereiche
+ Ansatzpunkt für mathematisches Lehren Handlungsvorstellungen
+ Erklärungsmodelle
+ • Beispielsweise zur Multiplikation können
+ verschiedene (Grund-)Vorstellungen korrespondieren
+ Erfassen Aktivieren
+ (vgl. Gray & Tall, 1994)
+
+ • Ziel:
+ Sachzusammenhang
+ beziehungsreiches und vernetztes Verständnis mathematischer Begriffe,
+ Verfahren und Resultate bei Lernenden Didaktisch
+ → Lernende können flexibel (mental) operieren und Probleme losen Aufbauen
+ Umsetzen
+ (vgl. Rathgeb-Schnierer & Rechsteiner, 2018; Anghileri 2001, 79)
+
+ Ø Es ist nötig möglichst verschiedene GVs aufzubauen Grundvorstellung
+ • Dazu muss die Lehrkraft in der Lage sein diese auch zu bestimmen
+ Ø verschiedenen GVs können durch geeignete Kontexte „gezielt“ Verstehen Inhaltlich
+ aktiviert werden Bestimmen
+
+ • Dazu müssen Sachzusammenhänge je nach GV auch realisiert Mathematik
+ werden
+ Begriffe, Verfahren, Resultate
+
+ (vom Hofe, 1996)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 6
+## S7
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
+## S8
+Zusammenhänge zwischen den Grundrechenarten
+
+ 3+3= 2⋅3=6
+ 2+5=7 2+2+2=3⋅2=6 2 ⋅ 2 ⋅ 2 = 2³ = 8
+ 5+2=7
+ Addition Multiplikation Potenzieren
+ Wiederholung / Wiederholung /
+ 𝑎+𝑏 =𝑐 Fortsetzung 𝑎⋅𝑥 =𝑑 Fortsetzung 𝑎𝑦 = 𝑒
+ 𝑏+𝑎 =𝑐 𝑥⋅𝑎 =𝑑
+
+ Umkehrung
+ Umkehrung
+
+ Umkehrung
+ Logarithmus
+ Subtraktion Division log ! 𝑒 = 𝑦
+ Wiederholung / Wiederholung /
+ 𝑐−𝑎 =𝑏 Fortsetzung 𝑑∶𝑎=𝑥 Fortsetzung
+ 𝑐−𝑏 =𝑎 𝑑∶ 𝑥=𝑎 Wurzel
+ !
+ 𝑒=𝑎
+ 7−2=5 6−2−2−2
+ 7−5=2 3-mal log ! 8 = 3
+ GANZE ZAHLEN B6RUCHZAHLEN
+ −3−3 !
+ 8=2
+ ℤ (RATIONALE ZAHLEN) REELLE ZAHLEN
+ 2-mal
+ ℚ ℝ
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+## S9
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 9
+## S10
+Eine kleine Aufgabe
+
+ Überlegen Sie sich einen Sachzusammenhang bzw. Kontext zur
+ folgenden symbolischen Darstellung der Multiplikation.
+
+ 4·3
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 10
+## S11
+Multiplikation – fachsprachliche Bezeichnungen
+
+ a ⋅ b = c
+
+ Faktor mal Faktor ergibt das Produkt
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 11
+## S12
+Multiplikation (Vorerfahrungen)
+ Individuum
+ Vor Schuleintritt subjektive Erfahrungsbereiche
+ Handlungsvorstellungen
+ • verfügen Kinder über lebensweltliche Handlungserfahrungen Erklärungsmodelle
+ bzw. subjektive Erfahrungsräume im Themenfeld der Multiplikation
+ Erfassen Aktivieren
+ • Bedeutungszuschreibung zum Begriff „mal“ als Wiederholung
+ • „mehrmals etwas tun“: „dreimal würfeln“, „viermal schlafen“
+ Sachzusammenhang
+ (Padberg & Benz, 2020, S.144f. )
+
+ 1. und 2. Klasse
+ • Verdoppeln
+ • (Punkt-)Muster fortsetzen
+ Studien zeigen, dass vor der Einführung der Multiplikation und
+ bereits zum Schuleintritt viele Kinder multiplikative Situationen erfassen
+ und richtig lösen können.
+ (Rasch, 2009; Böning, 1995; Padberg & Ventker, 1997; Selter, 1994; Lorenz et al., 1995)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 12
+## S13
+Strategien zur Lösung multiplikativer Kontextaufgaben
+ (Padberg & Benz, 2020, S. 144–147)
+
+ schwächer
+ Direktes Modellieren mit Material/Vollständiges Auszählen
+
+ Rhythmisches Zählen in gleich großen Teilabschnitten (mit oder ohne Material)
+ durchschnittlich 1 2 3 4 5 6 7 8 9 10 11 12
+
+ Benutzung von Zahlenfolgen (mit oder ohne Material)
+ durchschnittlich 3 6 9 12
+
+ Wiederholtes Addieren gleicher Summanden
+ stärker 3 + 3 = 6 6 + 3 = 9 9 + 3 = 12
+
+ Multiplikative Rechnung
+ stärker 3 ・4 = 12
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 13
+## S14
+Grundvorstellungen zur Multiplikation
+ (Padberg & Benz, 2020, S. 149–152)
+
+ Zeitlich-sukzessiv Räumlich-simultan Kombinatorisch
+
+ Multiplikativer Vergleich Skalierung Proportionalität
+
+ Verkettung Formelhafte Multiplikation
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 14
+## S15
+Zeitlich-sukzessive Vorstellung
+
+ Zeitlich-sukzessiv
+
+ • dynamische Komponente
+ (Padberg & Benz, 2020, S. 149; Padberg & Büchter, 2015, S. 204 ff. )
+ der Multiplikation
+ • Wiederholung „kardinaler“ Vorgänge
+ • Nähe zum Operator(-zahl-)aspekt
+
+ • Multiplikation als 𝑎 + 𝑎 + ⋯+ 𝑎 + 𝑎 = 𝑏 & 𝑎
+ wiederholte Addition
+ gleicher Summanden 𝑏-mal
+
+ • Bilden der Vereinigungsmenge 𝑋 = # 𝑋! ,
+ paarweise disjunkter !∈#
+ gleichmächtiger Mengen 𝑤𝑒𝑛𝑛 𝑋! ∩ 𝑋" = ∅
+ 𝑓ü𝑟 𝑎𝑙𝑙𝑒 𝑗, 𝑘 ∈ 𝐼 𝑚𝑖𝑡 𝑗 ≠ 𝑘 (Bildquelle: https://kira.dzlm.de/arithmetik-bis-zum-2-schuljahr/
+ 𝑢𝑛𝑑 𝑋! = 𝑋" operationsverständnis-der-multiplikation)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 16
+## S16
+Multiplikation als wiederholte Addition
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 17
+## S17
+Räumlich-simultane Vorstellung
+
+ Räumlich-simultan
+
+ • statische Komponente (Padberg & Benz, 2020, S. 150 f.; Padberg & Büchter, 2015, S. 204 ff.)
+ der Multiplikation
+ • Kardinaler Aspekt
+
+ • Multiplikation als 𝑎 + 𝑎 + ⋯+ 𝑎 + 𝑎 = 𝑏 & 𝑎
+ wiederholte Addition
+ gleicher Summanden 𝑏-mal
+
+ • Bilden der Vereinigungsmenge 𝑋 = # 𝑋! ,
+ paarweise disjunkter !∈#
+ gleichmächtiger Mengen 𝑤𝑒𝑛𝑛 𝑋! ∩ 𝑋" = ∅
+ 𝑓ü𝑟 𝑎𝑙𝑙𝑒 𝑗, 𝑘 ∈ 𝐼 𝑚𝑖𝑡 𝑗 ≠ 𝑘
+ 𝑢𝑛𝑑 𝑋! = 𝑋"
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 18
+## S18
+Zugang über Mengenvereinigung
+
+ Mengenvereinigung
+ Obwohl die Kommutativität bei der Multiplikation in ℕ gilt, hat
+ 3𝑚𝑎𝑙
+ 3⋅5=5+5+5
+
+ eine andere Bedeutung als
+ 5⋅3=3+3+3+3+3
+ 5𝑚𝑎𝑙
+
+ Kommutativität an Punktefeldern
+ entdecken
+
+ (Padberg, 2007, S. 201; Abbildung aus: Welt der Zahl 2, 2021, S. 61; Denken und Rechnen 2, 2022, S. 57)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 19
+## S19
+Dynamische und statische Vorstellung
+
+ Zeitlich-sukzessiv Räumlich-simultan
+
+ (Padberg & Benz, 2020, S. 149–151; Padberg & Büchter, 2015, S. 209)
+
+ GVs hängen eng zusammen
+ • Sukzessive durchgeführte Handlungen führen
+ zu einer räumlich-simultan darzustellenden
+ Anordnung.
+ • Statische Darstellungen lassen sich
+ dynamisch entstanden denken.
+ Darstellung in Schulbüchern:
+ Multiplikation als verkürzte Schreibweise
+ der wiederholten Addition
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 20
+## S20
+(Didaktische) Nachteile
+ Darstellung: Multiplikation als verkürzte Schreibweise der wiederholten Addition
+
+ 1. die Kommutativiät der Multiplikation erschließt sich nicht von selbst
+ (bei der Auffassung von 4 · 3 als 3 + 3 + 3 + 3 haben die beiden Faktoren 4 und 3
+ unterschiedliche Bedeutung: 4 ist der Multiplikator, 3 der Multiplikand)
+ 2. Multiplikation erscheint nur als verkürzte Schreibweise und nicht als eigenständige
+ Rechenoperation
+ (Padberg & Benz, 2020, S. 151; Padberg & Büchter, 2015, S. 207)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 21
+## S21
+Didaktischer „Kunstgriff“
+ Der 1. Nachteil (nicht erkennbare Kommutativität) wird durch einen schnellen Übergang zu
+ den Punktmustern abgemildert.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 22
+## S22
+(Didaktische) Vorteile
+ • (intuitive) Vorstellungen werden in vertrauten Situationen aufgegriffen
+
+ • Anknüpfung an Umgangssprache (zweimal, dreimal) erleichtert es, den Zusammenhang
+ zwischen Multiplikation und wiederholter Addition herzustellen.
+
+ • Anknüpfung an die Schuleingangsphase, in der sich die Anzahl mehrerer gleichgroßer Mengen
+ durch eine wiederholte Addition ermitteln lässt (3 + 3 + 3 + 3)
+
+ • Erarbeitung über räumlich-simultane Anordnungen ist gut geeignet zur Begründung von
+ Rechengesetzen und -strategien sowie zur Erarbeitung des kleinen Einmaleins.
+ Geeignete Anordnung: Rechteckform/Punktemuster
+ (Padberg & Benz, 2020, S. 151)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 23
+## S23
+Grundvorstellungen zur Multiplikation
+ (Padberg & Benz, 2020, S. 151f.; Padberg & Büchter, 2015, S. 210 ff. )
+
+ Zeitlich-sukzessiv Räumlich-simultan Kombinatorisch
+
+ Multiplikativer Vergleich Skalierung Proportionalität
+
+ Verkettung Formelhafte Multiplikation
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 24
+## S24
+Kombinatorische Vorstellung
+ Auffinden sämtlicher Kombinationsmöglichkeiten
+ Schleife Schleife rot Schleife
+ blau (Sb) (Sr) gelb (Sg)
+ Ei blau (E (Eb, Sb) (Eb, Sr) (Eb, Sg)
+
+ Ei rot (Er, Sb) (Er, Sr) (Er, Sg)
+ (Er)
+ Ei gelb (Eg, Sb) (Eg, Sr) (Eg, Sg)
+ (Eg)
+
+ • Kartesisches Produkt 𝐴×𝐵 zweier Mengen 𝐴 und 𝐵
+ Menge aller geordneten Paare 𝑎, 𝑏 mit 𝑎 ∈ 𝐴 und 𝑏 ∈ 𝐵
+ • Bei 𝐴 = 𝑥, 𝑦, 𝑧 und 𝐵 = 1,2,3
+ folgt 𝐴×𝐵 = 𝑥, 1 , 𝑥, 2 , 𝑥, 3 , 𝑦, 1 , 𝑦, 2 , 𝑦, 3 , 𝑧, 1 , 𝑧, 2 , 𝑧, 3
+ • Bei 𝐴 = 𝑛 und 𝐵 = 𝑚 ist die Anzahl der geordneten Paare 𝑎, 𝑏
+ mit 𝑎 ∈ 𝐴 und 𝑏 ∈ 𝐵 gleich 𝑛 2 𝑚. Formale Schreibweise: 𝐴×𝐵 = 𝐴 2 𝐵
+ • Lösung durch Tabelle oder Baumdiagramm
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 25
+## S25
+Kombinatorischer Aspekt
+
+ Menü
+
+ Suppe Salat
+
+ Pizza Spaghetti Fischstäbchen
+
+ Modelliert im Baumdiagramm und als Eis Pudding Muffin Obst
+ Malaufgabe: 2 · 3 · 4
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 26
+## S26
+Kombinatorische Vorstellung
+
+ Auffinden sämtlicher Kombinationsmöglichkeiten
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 27
+## S27
+Kombinatorische Vorstellung
+
+ Auffinden sämtlicher Kombinationsmöglichkeiten
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 28
+## S28
+Kombinatorische Vorstellung
+
+ Auffinden sämtlicher Kombinationsmöglichkeiten
+ • neun Eiswaffeln
+ • Anordnung der Eiskugeln übereinander
+
+ Schulz, Charles M. (1990): Snoopy & Die Peanuts. Das Woodstock-Festival. Frankfurt a.M.: Wolfgang Krüger Verlag.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 29
+## S29
+Grundvorstellungen der Multiplikation
+
+ Räumlich-simultaner Aspekt
+ z. B. zweimal drei Flaschen Wasser stehen in Körben; dreimal vier Flaschen Wasser in einer
+ Wasserkiste
+
+ Zeitlich-sukzessiver Aspekt
+ z. B. eine Folge von dreimal vier Tönen auf der Flöte; ich gehe dreimal in den Keller und hole zwei
+ Flaschen Wasser
+
+ Kombinatorischer Aspekt
+ Es werden alle möglichen Kombinationen zwischen den Elementen zweier Mengen gefunden.
+
+ (Schipper, 2009, S. 147ff.; Hasemann & Gasteiger, 2014, S. 134 ff.; Radatz, Schipper, Dröge & Ebeling, 2008, S. 82 f.; Padberg & Benz, 2011, S. 124 ff.)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 30
+## S30
+Vor- und Nachteile des kombinatorischen Ansatzes
+ Vorteil
+ • Anknüpfungsmöglichkeiten in Umweltsituationen
+ • Anknüpfungsmöglichkeiten im Bereich
+ 1. Kombinatorik („Kluges Abzählen“, Kartesisches Produkt)
+ 2. Graphentheorie ((Entscheidungs-)Bäume)
+ Die Nachteile zeigen auf,
+ 3. Stochastik (Zufallsexperimente) dass „eine Einführung der
+ 4. Geometrie (Euklidischer Raum ℝ$ = 𝑥, 𝑦, 𝑧 | 𝑥, 𝑦, 𝑧 ∈ ℝ) Multiplikation über das
+ Kreuzprodukt nicht
+ Nachteil
+ sinnvoll
+ • Einsatz von Arbeitsmitteln ist sehr aufwendig bzw. materialintensiv ist“
+ (Padberg & Benz, 2020,
+ • Vorerfahrungen der Kinder sind gering S.153).
+
+ • Umgangssprache ist hier nicht unmittelbar als Anknüpfungspunkt zur Verfügung
+ • Zusammenhang zwischen Multiplikation und Division nur schwer herzustellen
+ (Padberg & Benz, 2020, S. 151f.)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 31
+## S31
+Weitere Grundvorstellungen der Multiplikation
+
+ Skalierung: Vergrößerung um einen bestimmten Faktor
+ Lotterie: Im Fall eines Gewinns verdreifacht sich der
+ Einsatz. Wie hoch ist die Auszahlung bei einem
+ ⋅3
+
+ 3 cm
+ 1 cm
+ Einsatz von 10€? 1,5 cm
+
+ 4,5 cm
+
+ Multiplikativer Vergleich: Vergleich zweier Zustände
+ Eine Giraffe ist ungefähr dreimal so hoch wie ein
+ Pferd.
+
+ Katja hat 6€ gespart, ihre Schwester dreimal so viel.
+ Wie viel Geld hat ihre Schwester?
+
+ Proportionalität: Veränderung von zwei Größen um das gleiche Verhältnis
+ In einer Minute laufen 7 Liter aus einem Wasserhahn. Wie viel Liter Wasser
+ laufen in 9 Minuten aus dem Wasserhahn? (Padberg & Benz, 2011, S. 153)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 32
+## S32
+Weitere Grundvorstellungen der Multiplikation
+
+ Verkettung von Vervielfältigungsoperatoren: nacheinander Vergrößerung um bestimmte Faktoren
+ Ein Elefant verdreifacht im ersten Jahr sein Geburtsgewichts. Im zweiten Lebensjahr
+ verdoppelt er dann sein Gewicht. Das Wievielfache seines Geburtsgewichts hat er am
+ Ende des zweiten Lebensjahres?
+
+ Formelhafte Multiplikation von Größen: Multiplikation zur Bestimmung von Größen
+ Ein rechteckiges Gartengrundstück ist 6m lang und
+ 11 m breit. Wie groß ist das Gartengrundstück?
+
+ (Padberg & Benz, 2011, S. 153)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 33
+## S33
+Grundvorstellungen der Multiplikation
+
+ • Räumlich-simultaner Aspekt (statisch): auf 4 Teller stehen je 2 Törtchen
+ • Zeitlich-sukzessiver Aspekt (dynamisch): 4mal in den Keller gehen und je 2 Flaschen holen
+ • Kombinatorischer Aspekt: 4 Shirts und 2 Hosen miteinander kombinieren
+ • Skalierung / multiplikative Änderung: 4€ Einsatz, bei Gewinn doppelte Auszahlung
+ • Multiplikativer Vergleich: 4€ gespart, die Schwester hat zweimal so viel Geld
+ • Proportionalität: 4 Liter pro Stunde, 2 Stunden lang
+ • Verkettung von Vervielfältigungsoperatoren: im ersten Jahr vervierfacht, im zweiten verdoppelt
+ • Formelhafte Multiplikation von Größen: das Kellerabteil ist 4m lang und 2m breit
+
+ (Schipper, 2009, S. 147ff.; Hasemann & Gasteiger, 2014, S. 134 ff.; Radatz, Schipper, Dröge & Ebeling, 2008, S. 82 f.; Padberg & Benz, 2011, S. 124 ff.)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 34
+## S34
+Ambiguität
+
+ Sachzusammenhang
+
+ Aufbauen Didaktisch
+ Umsetzen
+
+ Grundvorstellung
+ „Im Sport-
+ unterricht gehe
+ ich 4 mal und hole Inhaltlich
+ Verstehen
+ 3 Bälle für die Bestimmen
+ Mannschaften.“
+ Mathematik
+ Begriffe, Verfahren, Resultate
+
+ 0 5 10 15
+
+ 4·3
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 35
+## S35
+Ambiguität und Vorerfahrungen nutzen – Rechengeschichten schreiben
+
+ Sachzusammenhang
+
+ Grundvorstellung
+
+ Mathematik
+ Begriffe, Verfahren, Resultate
+
+ Lena (7 Jahre, 1. Klasse) schreibt und malt eine „Rechengeschichte“ zur Aufgabe 3 · 5 = 15
+ in einer Sitzung von MathendO der PH Ludwigsburg (https://www.ph-ludwigsburg.de/21193+M5aa62d648a5.html)
+ (Rathgeb-Schnierer & Rechsteiner, 2018, S.249; Fetzer & Söbbeke, 2017)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 36
+## S36
+Multiplikation vergrößert – immer?
+
+ • Multiplikation mit einer natürlichen Zahl größer 0 ergibt immer ein Produkt, das größer oder
+ gleich des ersten Faktors ist
+
+ • Überbetonung dieser Vorstellung kann zu Problemen führen:
+ Bei rationalen Zahlen gilt dies nicht mehr, dass die Multiplikation immer vergrößert.
+
+ Beispiel: 4 ⋅ 0,5 = 2
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 37
+## S37
+Marvin zeichnet beide Faktoren auf dem Zahlenstrahl
+ ab: den 1. Faktor als Sprung (6), den 2. Faktor als
+ Multiplikation am Zahlenstrahl ~,I• Bündelungseinheit der Striche (3), sodass das Ende
+ 0 10 20 des letzten Bogens das Ergebnis korrekt darstellt.
+
+ Theresa kann in ihrer Zeichnung beide Faktoren
+ einzeichnen, wobei sie für den 2. Faktor scheinbar
+ die Striche doppelt zählt, bei denen ein Bogen
+ aufhört und ein neuer beginnt.
+
+ Aufgabe 6 · 3 Tim stellt in seiner Zeichnung ausschließlich den
+ 1. Faktor dar. Der 2. Faktor lässt sich aus der
+ tl:t6 rau 1 1 I 11 1 J 1 1• 1 1 1 1 Zeichnung nicht ablesen, wodurch das Produkt auch
+ 0 10 20 nicht auf dem Zahlenstrahl zu erkennen ist.
+
+ Lioba zählt wie Theresa die Striche doppelt. Bei ihr
+ liegt der Fokus jedoch auf dem Ergebnis, sodass sie
+ 1 1 so viele Bögen (9) einzeichnet, bis sie dieses
+ 0 10 20 erreicht.
+
+ Dana nimmt den 2. Faktor in den Fokus und trägt ihn
+ konsequent bis zum Ende des Zahlenstrahls ab.
+ D~bei bündelt sie 3 Striche, lässt aber den 1. Faktor
+ 0 10 20
+ und das Ergebnis außen vor.
+
+ James übersetzt die beiden Faktoren einzeln und
+ stellt sie bildlich dar. Dabei unterläuft ihm bei der
+ 0
+ ~ .1 ... .1 ... . 1
+ 10 20
+ Darstellung der „6" ein Zählfehler.
+
+ (Götze, Selter, Zannetin, 2020, S. 54; s. a. https://kira.dzlm.de/arithmetik/operationsverständnis/operationsverständnis-multiplikation)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 38
+## S38
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 39
+## S39
+Division – fachsprachliche Bezeichnungen
+
+ a ∶ 𝑏 = 𝑐
+
+ Dividend durch Divisor ergibt den Quotienten
+ Unklar ist, wie
+ viele Teilmengen
+ entstehen
+
+ Zentrale Grundvorstellungen der Division: klar ist, wie groß
+ die Teilmenge ist
+ Unklar ist, wie
+ groß die
+ Aufteilen/Passen in: 12 Kinder werden in 4er Teams aufgeteilt – wie viele Teams? Teilmengen sind
+
+ Verteilen: 12 Kinder werden gleichmäßig in 3 Teams verteilt – wie viele Kinder pro Team?
+ klar ist, wie viele Teilmengen
+ gebildet werden sollen
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 40
+## S40
+Division – Aufteilen/Passen in
+ Wie oft passt die Zahl 2 in die 6?
+
+ Zerlegung einer Menge in gleichmächtige, paarweise 6∶2=3
+ disjunkte Teilmengen 6−2−2−2
+ Gegeben: Anzahl der Elemente pro Teilmenge 3
+ Gesucht: Anzahl der Teilmengen
+
+ ? …
+
+ Eine Menge mit 6 Objekten soll auf gleichgroße Teilmengen verteilt werden, wobei jede
+ Teilmenge 2 Objekte enthält. Antwort: 3 Teilmengen
+ Wie viele Teilmengen lassen sich bilden?
+ 6 Bonbons sollen in Tüten mit je 2 Bonbons gepackt werden.
+ Beispiel: Wie viele Tüten lassen sich so füllen? Antwort: 3 Tüten
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 41
+## S41
+Division – Verteilen
+
+ Zerlegung einer Menge in gleichmächtige, paarweise disjunkte Teilmengen;
+ Gegeben: Anzahl der Teilmengen
+ Gesucht: Anzahl der Elemente pro Teilmenge
+
+ ?
+
+ Eine Menge mit 6 Objekten soll auf 2 gleichgroße Teilmengen verteilt werden.
+ Wie viele Objekte sind in jeder Teilmenge?
+ Antwort: 3 Objekte
+ 6 Bonbons sollen an 2 Kinder verteilt werden.
+ Beispiel Wie viele Bonbons bekommt jedes Kind?
+ Antwort: 3 Bonbons
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 42
+## S42
+Gegenüberstellung
+ Aufteilen/Passen in Verteilen
+ In der Klasse sind 24 Kinder. Es Es werden 24 Kinder auf 3 Bänke verteilt.
+ sollen 4er Gruppen gebildet werden.
+
+ Grundmenge gegeben 24 Grundmenge gegeben 24
+ Anzahl der gesucht ? Anzahl der gegeben 3
+ Teilmengen Teilmengen
+ Elemente in jeder gegeben 4 Elemente in jeder gesucht ?
+ Teilmenge Teilmenge
+ (Padberg & Benz, 2011; Welt der Zahl 2, 2021, S. 68f)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 43
+## S43
+Aufteilen (Anzahl d. Teilmengen) oder Verteilen (Größe der Teilmengen)?
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 44
+## S44
+Division verkleinert – immer?
+
+ • Division durch eine natürliche Zahl größer 0 ergibt immer einen Quotienten, der kleiner oder
+ gleich dem Dividenden ist
+ • Überbetonung dieser Vorstellung kann zu Problemen führen: Bei rationalen Zahlen gilt nicht
+ mehr, dass die Division immer verkleinert.
+
+ Beispiel: 4 ∶ 0,5 = 8
+
+ Die Grundvorstellung ist allerdings gleich: Wie oft passt die 0,5 in die 4? à 8mal.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 45
+## S45
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 46
+## S46
+Mathematische Eigenschaften der Grundrechenarten
+
+ Für die Addition gelten folgende Rechengesetze:
+ für alle natürlichen Zahlen a,b,c gilt:
+
+ Assoziativgesetz: 𝑎 + 𝑏 + 𝑐 = (𝑎 + 𝑏) + 𝑐
+ 3 + (2 + 1) = (3 + 2) + 1
+
+ Kommutativgesetz: 𝑎 + 𝑏 = 𝑏 + 𝑎
+ 3+2 = 2+3
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 47
+## S47
+Mathematische Eigenschaften der Grundrechenarten
+
+ Für die Subtraktion gelten diese Gesetze nicht:
+
+ Assoziativgesetz: 𝑎 − 𝑏 − 𝑐 ≠ 𝑎 − 𝑏 − 𝑐
+ (6 − 3) − 2 ≠ 6 − (3 − 2)
+
+ Kommutativgesetz: 𝑎 − 𝑏 ≠ 𝑏 − 𝑎
+ 3−2≠2−3
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 48
+## S48
+Mathematische Eigenschaften der Grundrechenarten
+
+ Für die Multiplikation gelten folgende Rechengesetze:
+ für alle natürlichen Zahlen a, b, c gilt:
+
+ Assoziativgesetz: 𝑎 ⋅ 𝑏 ⋅ 𝑐 = (𝑎 ⋅ 𝑏) ⋅ 𝑐
+ 4 ⋅ (3 ⋅ 2) = (4 ⋅ 3) ⋅ 2
+
+ Kommutativgesetz: 𝑎 ⋅ 𝑏 = 𝑏 ⋅ 𝑎
+ 3⋅2 = 2⋅3
+
+ Distributivgesetz: 𝑎 ⋅ 𝑏 + 𝑐 = 𝑎 ⋅ 𝑏 + 𝑎 ⋅ 𝑐
+ 3⋅ 2+1 =3⋅2+3⋅1
+
+ 𝑎⋅ 𝑏−𝑐 =𝑎⋅𝑏−𝑎⋅𝑐
+ 3⋅ 2−1 =3⋅2 −3⋅1
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 49
+## S49
+Mathematische Eigenschaften der Grundrechenarten
+
+ Für die Division gelten folgende Rechengesetze nicht:
+
+ Assoziativgesetz: 𝑎: 𝑏: 𝑐 ≠ (𝑎: 𝑏): 𝑐
+ 9: (6: 2) ≠ (9: 6): 2
+
+ Kommutativgesetz: 𝑎: 𝑏 ≠ 𝑏: 𝑎
+ 3: 2 ≠ 2: 3
+
+ Distributivgesetz: 𝑎: 𝑏 + 𝑐 ≠ 𝑎: 𝑏 + 𝑎: 𝑐
+ 3: 2 + 1 ≠ 3: 2 + 3: 1
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 50
+## S50
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 51
+## S51
+Rechengesetze als Rechenstrategien
+
+ Rechengesetze: werden in der Grundschule als Rechenstrategien gelernt
+
+ Automatisieren steht am Ende des Lernprozesses
+ zunächst:
+ material- und anschauungsgestütztes Verstehen &
+ sinnstiftendes Üben in Zusammenhängen,
+ um tragfähige Grundvorstellungen aufzubauen
+
+ Abbildung aus: https://primakom.dzlm.de/node/396 à eine Möglichkeit für beziehungsreiches Üben: Multi-Packs
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 52
+## S52
+Rechengesetze als Rechenstrategien Welche
+ Grundvorstellung/welcher
+ Aspekt wird mit der
+ Darstellung
+ angesprochen?
+ Benötigtes Material:
+ Hunderterpunktefeld mit 10x10 Punkten und erkennbarer 5er Struktur & ein „Malwinkel“
+
+ Weiterführende Aufgaben und Informationen: https://primakom.dzlm.de/%C3%BCbergreifendes/prinzipien/gest%C3%BCtztes-
+ %C3%BCben/unterricht
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 53
+## S53
+Rechengesetze als Rechenstrategien
+
+ Mit einem so genannten „Malwinkel“ (z.B. aus 2 Blättern zum Abdecken) können verschiedene
+ Multiplikationsaufgaben dargestellt werden.
+
+ Hier dargestellt ist 7 ⋅ 6
+ Durch die Struktur des Hunderterpunktefeld
+ lassen sich verschiedene andere Aufgaben
+ anschaulich ableiten:
+ 7⋅6=7⋅5+7⋅1
+
+ Welches Rechengesetz ist die Grundlage?
+
+ Distributivgesetz:
+ 7 ⋅ 6 = 7 ⋅ (5 + 1) = 7 ⋅ 5 + 7 ⋅ 1
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 54
+## S54
+Rechengesetze als Rechenstrategien
+
+ Alternative Aufgaben:
+ 7⋅6=5⋅6+2⋅6
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 55
+## S55
+Rechengesetze als Rechenstrategien
+
+ Alternative Aufgaben:
+
+ 7⋅6=5⋅5+5⋅1+2⋅5+2⋅1
+
+ 7⋅6= 5+2 ⋅ 5+1
+ =5⋅5+5⋅1+2⋅5+2⋅1
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 56
+## S56
+Malkreuz
+
+ Was in der Hundertertafel mit dem Malwinkel ikonisch dargestellt wird, lässt sich in die symbolisch-
+ formale Darstellung übertragen (àEIS-Prinzip) mit dem Malkreuz
+
+ Zweiter Faktor
+ 5 1 Summen
+ 5 ⋅5 5 ⋅1
+ 5 30
+
+ Erster Faktor
+ = 25 =5
+ 2 ⋅5 2 ⋅1
+ 2 12
+ =10 =2
+ Summen 25 + 10 5+2
+ 42
+ = 35 =7
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 57
+## S57
+Malkreuz
+
+ Das Malkreuz findet auch seine Anwendung bei Faktoren >10
+
+ Beispiel: 24 ⋅ 13
+ Zweiter Faktor
+ 20 4 Summen
+ Erster Faktor
+
+ 10 200 40 240
+
+ 3 60 12 72
+
+ Summen 260 52 312
+
+ Häufiger Fehler der Kinder:
+ 20 ⋅ 10 + 4 ⋅ 3 = 212 ≠ 312 = 20 ⋅ 10 + 20 ⋅ 3 + 10 ⋅ 4 + 4 ⋅ 3 = 24 ⋅ 13
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 58
+## S58
+Distributivgesetz zum geschickten Rechnen
+
+ Wer das Distributivgesetz verinnerlicht hat, kann für die Aufgabe 7 ⋅ 6 auf
+ einfachere bzw. bekannte Aufgaben zurückgreifen:
+
+ 7 ⋅ 6 = 42, denn 5 ⋅ 6 = 30 und 2 ⋅ 6 = 12
+
+ oder 7 ⋅ 6 = 42, denn 7 ⋅ 5 = 35 und 7 ⋅ 1 = 7
+
+ Das Distributivgesetz ist daher grundlegend bei der Erarbeitung des Kleinen Einmaleins.
+ Eine wichtige Rolle spielen dabei besondere Reihen wie die 5er Reihe, die 2er Reihe (verdoppeln)
+ und die Reihe der Quadratzahlen (siehe 1x1-Tafel)
+
+ auch möglich: Zerlegungen, wie z.B. 7 ⋅ 6 = 42, denn 7 ⋅ 3 = 21 und 2 ⋅ (7 ⋅ 3) = 42
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 59
+## S59
+Rechengesetze zum geschickten Rechnen
+
+ Kommutativgesetz gilt: Ich rechne lieber die Tausch-
+ 7·3 =3· 7 aufgabe, die kenne ich schon.
+
+ Assoziativgesetz gilt: Wenn ich erst 2 •5 rechne, dann hab ich 10.
+ (9 • 2) • 5 = 9 • (2 • 5) = 9 • 10 Damit kann ich leichter weiterrechnen.
+
+ Distributivgesetz gilt Die Aufgabe kann ich mir aufteilen
+ 8·7 = 5·7 +3· 7 in zwei leichtere Aufgaben.
+
+ Konstanz des Produktes gilt Ich rechne lieber 1O• 2.
+ 5·4 =10 ·2 Das ist ja das Gleiche.
+
+ (Götze, Selter, Zannetin, 2020, S. 55)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 60
+## S60
+Weitere Rechenstrategien bei der Multiplikation
+
+ Beispiel 3 ⋅ 8
+ • Nachbaraufgabe:
+ Vergrößern oder Verkleinern des ersten oder zweiten Faktors um 1:
+ 4 ⋅ 8 = 32 also ist 3 ⋅ 8 um 8 kleiner, nämlich 24
+ 3 ⋅ 7 = 21 also ist 3 ⋅ 8 um 3 größer, nämlich 24
+ • Tauschaufgabe: 3 ⋅ 8 = 8 ⋅ 3
+ • Verdoppeln /Halbieren eines Faktors:
+ Ich kenne schon 3 ⋅ 4 = 12, also ist 3 ⋅ 8 doppelt so groß, nämlich 24
+ • Gegensinniges Verändern beider Faktoren:
+ Ich kann leichter rechnen 6 ⋅ 4 = 24. Das Ergebnis von 3 ⋅ 8 ist genauso groß.
+ : :
+ Formal: 3 ⋅ 8 = 3 ⋅ 8 ⋅ 2 ⋅ = 3 ⋅ 2 ⋅ 8 ⋅ = 6 ⋅ 4
+ ! !
+ Man multipliziert also einen Faktor mit und dividiert den anderen Faktor durch die gleiche Zahl (hier: 2)
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 61
+## S61
+Das kleine Einmaleins
+
+ Warum sollte man das kleine Einmaleins lernen?
+
+ • Das kleine 1mal1 ist eine wichtige Grundlage zum Nutzen mathematischer Strukturen und
+ Gesetze, für das Überschlagsrechnen und ist für das schriftliche Multiplizieren und Dividieren
+ notwendig.
+
+ • Das kleine Einmaleins sollte sicher und schnell beherrscht werden.
+
+ • Durch Rückgriff auf die Rechengesetze ist es jedoch nicht notwendig, alle Produkte auswendig
+ zu kennen.
+
+ (Padberg & Benz, 2021)
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 62
+## S62
+Die 1x1-Tafel
+
+ Die 1x1-Tafel stellt alle Aufgaben des kleinen Einmaleins geordnet dar. Dabei symbolisieren die
+ Farben wichtige Aufgaben, die unbedingt auswendig gewusst
+ werden sollten. Von diesen ausgehend lassen sich dann
+ alle anderen Aufgaben (hellgelb) ableiten.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 63
+## S63
+Die 1x1-Tafel
+
+ So lässt sich jedes hellgelbe Produkt aus einem nebenstehenden farbigen Produkt durch Rückgriff
+ auf das Distributivgesetz ableiten.
+
+ Beispiele: 9 ⋅ 3 = 9 ⋅ 2 + 9
+ (Rückgriff auf Verdopplung)
+
+ 4⋅7=5⋅7−7
+ (Rückgriff auf 5er Reihe)
+
+ 4⋅3=3⋅3+3
+ (Rückgriff auf Quadratzahl)
+ Probieren Sie es aus: Suchen Sie sich ein Feld aus und
+ überlegen Sie, aus welcher nebenstehenden Aufgabe Sie
+ die Lösung geschickt ableiten können.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 64
+## S64
+Einführung des kleinen Einmaleins
+
+ Früher wurden die Reihen des kleinen Einmaleins einzeln und hintereinander eingeführt
+
+ Heute wird eher eine ganzheitliche Sicht von Anfang an favorisiert, so dass Strukturen entdeckt
+ und Zusammenhänge auch zwischen den verschiedenen Reihen genutzt werden können.
+
+ Innerhalb der einzelnen Reihen bilden Kernaufgaben einen wichtigen Bezugspunkt. Es handelt
+ sich um die 1er, 2er, 5er und 10er Reihe sowie die Quadratzahlen. Diese werden meist zuerst
+ auswendig gelernt.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 65
+## S65
+Überblick
+
+ • Grundvorstellungen
+ • Zusammenhänge zwischen den Grundrechenarten
+ • Multiplikation und ihre Grundvorstellungen
+ • Division und ihrer Grundvorstellungen
+ • Rechengesetze
+ • Geschicktes Rechnen bei der Multiplikation
+ • Geschicktes Rechnen bei der Division
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 66
+## S66
+Rechenstrategien bei der Division
+
+ Auch bei der Division bieten sich verschiedene Rechenstrategien zum geschickten Rechnen an
+ Beispiel 48: 8
+ • Umkehraufgabe: 6 ⋅ 8 = 48, also ist 48: 8 = 6
+
+ • Nachbaraufgabe:
+ Vergrößern oder Verkleinern des Dividenden um den Divisor:
+ 40: 8 = 5 also ist 48: 8 = 6
+ • Verdoppeln /Halbieren des Dividenden oder des Divisors:
+ Ich kenne schon 24: 8 = 3, weil 24 die Hälfte von 48 ist, ist 48: 8 das Doppelte von 3, also 6
+
+ Distributivgesetz gilt:
+ 48 : 8 = (40 + 8) : 8 = 40 : 8 + 8 : 8 = 5 + 1 = 6
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 67
+## S67
+Rechenstrategien bei der Division
+
+ Beispiel 48: 8
+ Gleichsinniges Verändern von Dividenden und Divisor:
+ nur bei speziellen Zahlenkonstellationen sinnvoll anwendbar, z.B.
+ 24:4=6. 48 ist das Doppelte von 24, 8 ist das Doppelte von 4, also ist das Ergebnis
+ das gleiche, nämlich 48:8=6.
+
+ … erhält jede Person
+ genauso viele,
+
+ Wenn ich 6 Bonbons auf 3 … wie wenn ich 12 Bonbons auf 6
+ Personen verteilte, … Konstanz des Quotienten: Personen verteile.
+ 48 : 8 = 24 : 4 = 6;
+ 6 : 3 = 12 : 6 = 2
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 68
+## S68
+Rechenstrategien bei der Division
+
+ Beispiel 48: 8
+
+ Schrittweise rechnen:
+ Additive oder subtraktive Zerlegung des Dividenden in Vielfache des Divisors:
+ 48 = 40 + 8. ich kenne schon 40: 8 = 5 und 8: 8 = 1, also 48: 8 = 6
+ Anderes Beispiel:
+ Bei 42: 6 kenne ich schon 30: 6 = 5 und 12: 6 = 2, also ist 42: 6 = 7
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 69
+## S69
+Take home messages
+
+ • Grundvorstellungen zur Multiplikation und Division sind vielfältig. Für ein umfassendes
+ Operationsverständnis ist es wichtig, verschiedene Grundvorstellungen aufzubauen und zu
+ üben sowie die verschiedenen Grundrechenarten miteinander in Verbindung zu setzen.
+
+ • Das Hunderterfeld und die 1x1-Tafel sind Arbeitsmittel, die das geschickte Rechnen unter
+ Rückgriff auf die Rechengesetze visualisieren und fördern.
+
+ • Das Einmaleins ist dabei eine wichtige Grundlage, die auch für das Überschlagsrechnen und die
+ schriftlichen Rechenalgorithmen notwendig ist.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 70
+## S70
+Literatur
+ • Bönig, D. (1995). Multiplikation und Division. Empirische Untersuchungen zum Operationsverständnis bei Grundschülern. Waxmann.
+ • Buschmeier, G. et al. (2022). Denken und Rechnen 2. Westermann.
+ • Götze, D., Selter, C. & Zannetin, E. (2020). Das KIRA-Buch. Kinder rechnen anders. Verstehen und Fördern im
+ Mathematikunterricht. Kallmeyer Klett.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik. Springer Spektrum.
+ • Lorenz, J. H., Spiegel, H., Selter, C., Krauthausen, G., Nolte, M., Rach, W. & Preiß, G. (1995). Arithmetik (Themenreferat).
+ Grundschule, 27(5), 8–34, 39.
+ • Padberg, F. & Benz, C. (2011). Didaktik der Arithmetik. Springer Spektrum.
+ • Padberg, F. & Benz, C. (2020). Didaktik der Arithmetik. Springer Spektrum.
+ • Padberg, F. & Büchter, A. (2015). Einführung Mathematik Primarstufe. Springer Spektrum.
+ • Padberg, F. & Ventker, G. (1997). Multiplikationsstrategien von Zweitklässlern – eine empirische Untersuchung. MUP. Mathematische
+ Unterrichtspraxis, 3, 31–36.
+ • Rasch, R. (2009). Textaufgaben in der Grundschule. Lernvoraussetzungen und Konsequenzen für den Unterricht. Mathematica
+ didactica, 32, 67–92.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 71
+## S71
+Literatur (Fortsetzung)
+ • Rathgeb-Schnierer, E. & Rechtsteiner, C. (2018). Rechnen lernen und Flexibilität entwickeln. Grundlagen – Förderung – Beispiele.
+ Springer Spektrum.
+ • Rottmann, T. & Träger, G. (Hrsg.) (2021). Welt der Zahl 2. Mathematisches Unterrichtswerk für die Grundschule. Westermann.
+ • Rottmann, T. & Träger, G. (Hrsg.) (2022). Welt der Zahl 4. Mathematisches Unterrichtswerk für die Grundschule. Westermann.
+ • Selter, C. (1994). Eigenproduktionen im Arithmetikunterricht der Primarstufe. Grundsätzliche Überlegungen und Realisierungen in
+ einem Unterrichtsversuch zum multiplikativen Rechnen im zweiten Schuljahr. Deutscher Universitäts-Verlag.
+ • vom Hofe, R. (1995). Grundvorstellungen mathematischer Inhalte. Spektrum.
+ • vom Hofe, R. (1996). Grundvorstellungen – Basis für inhaltliches Denken. Mathematik lehren, 78, 4–8.
+ • vom Hofe, R. (2003). Grundbildung durch Grundvorstellungen. Mathematik lehren, 118, 4–8.
+ • vom Hofe, R. & Blum, W. (2016). „Grundvorstellungen“ as a category of subject-matter didactics. Journal für Mathematik-Didaktik,
+ 37(Suppl. 1), 225–254.
+ • Wartha, S. (2011). Handeln und verstehen. Förderbaustein: Grundvorstellungen aufbauen. Mathematik lehren, 166, 12–17.
+ • Wartha, S. & Schulz, A. (2011). Aufbau von Grundvorstellungen (nicht nur) bei besonderen Schwierigkeiten im Rechnen. IPN –
+ Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik.
+
+23. November 2026 Modul L1M-G1-A, WiSe 2026-27 72
