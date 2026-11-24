@@ -29,6 +29,11 @@ const zwei = (n) => String(n).padStart(2, "0");
 
 // Urteil allein aus dem Dateinamen. null = genauer ansehen.
 // Nach drei Fehlversuchen nicht aufgeben: höchstens alle 6 Stunden ein neuer Versuch (z. B. wenn ein Kontingent wieder frei ist).
+// Mathe (ab 5.35): Vorlesungen eines Nur-KI-Fachs werden zusätzlich Einheiten, sobald es das Modul gibt (src/inhalt/g1/modul.py).
+// Schon als KI-Material abgelegte Vorlesungen kommen dafür einmal neu dran. Übungen und Lösungen bleiben nur KI-Material.
+export function einheitTrotzNurKi(kz, name, module, alt, jetzt = Date.now()) {
+  return NUR_KI.has(kz) && !!(module && module[kz]) && nurKiArt(name) === "v" && (!alt || alt.ergebnis === "material" || darfVersuchen(alt, jetzt));
+}
 export function darfVersuchen(alt, jetzt = Date.now()) {
   if (!alt) return true;
   // Einmal nachprüfen: Vor 5.18 genügte das Wort des Modells für „entspricht Vorlesung N“ (Fehler Sb2 „Bildung“). Neue Einträge haben stufe 2.
@@ -490,9 +495,9 @@ export async function lauf(K) {
   const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, stufe: 2, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
   let geaendert = false; const kandidaten = [], bericht = [], neu = [];
   for (const d of dateien) {
-    const kz = FAECHER[d.fach], alt = zustand.dateien[d.id];
-    if (!kz || !darfVersuchen(alt)) continue;
-    if (NUR_KI.has(kz)) { kandidaten.push({ d, kz, nurKi: true }); continue; }
+    const kz = FAECHER[d.fach], alt = zustand.dateien[d.id], auchEinheit = !!kz && einheitTrotzNurKi(kz, d.name, module, alt);
+    if (!kz || (!darfVersuchen(alt) && !auchEinheit)) continue;
+    if (NUR_KI.has(kz) && !auchEinheit) { kandidaten.push({ d, kz, nurKi: true }); continue; }
     const modul = module[kz]; if (!modul) continue;
     if (modul.vorlesungen.some((v) => v.datei === d.ort + "/" + d.name)) { merke(d, { ergebnis: "schon-da", grund: "Datei ist im Lernpfad" }); continue; }
     const regel = regelUrteil(d.name, kz);

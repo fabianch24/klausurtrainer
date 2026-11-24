@@ -8,7 +8,7 @@ import glob, hashlib, importlib.util, json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
 STAND = "2026-11-13"
-REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1"]  # Ordner unter inhalt/
+REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 sys.path.insert(0, os.path.join(HIER, "inhalt"))
 
 
@@ -113,6 +113,12 @@ PRUEFUNGEN = [
          "Format und Termin stehen in Vorlesung 1, Folien 13–14. Wiederholungstermin ist Mi 24.03.2027.",
          "Fotos eines alten Klausurbogens (inoffiziell, Claude/Lernzettel) zeigen zwei Aufgabenarten: „Kreuzen Sie alle zutreffenden Aussagen an“ zu einem konkreten Beispiel und Aussagen mit wahr/falsch. Die Fragen hier sind danach gebaut.",
          "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht."]},
+    # Arithmetik (ab 5.35): keine Klausur in diesem Semester. datum nur zum Sortieren (ganz hinten), die App zeigt „ohne Klausur“.
+    {"id": "g1", "kurz": "Arithmetik", "code": "G1", "titel": "Arithmetik", "art": "Vorlesung und Übung", "ohneKlausur": True,
+     "datum": "2027-09-30", "termin": "Keine Klausur in diesem Semester",
+     "format": "Übungsblatt jede Woche, dienstags in der Übung vorzeigen",
+     "module": ["g1-ari"],
+     "details": ["Die Modulklausur Arithmetik schreibst du in diesem Semester nicht. Hier stehen die Vorlesungen zum Nachlesen und Üben."]},
 ]
 
 

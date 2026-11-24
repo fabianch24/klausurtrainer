@@ -16,7 +16,7 @@
 const KI_PFAD = "/.netlify/functions/ki", KI_MAX = 40;
 const KI_MODI = { auto: ["Auto", "Die KI wählt selbst."], schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
 S.ki = { status: ls.get("kt-ki-status", null), chat: ls.get("kt-ki-chat", []), werk: ls.get("kt-ki-werk", []), allg: ls.get("kt-ki-allg", []), bwahl: ls.get("kt-ki-bwahl", "auto"),
-  mwahl: ls.get("kt-ki-mwahl", "auto"), engine: ls.get("kt-ki-engine", "gratis"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
+  mwahl: ls.get("kt-ki-mwahl", "auto"), engine: ls.get("kt-ki-engine", "auto"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
   gh: { liste: null, laedt: false, fehler: null, nach: null, text: "", t: 0 } }; // gh: Änderungen des Programmier-Agenten
 const kiBereiche = () => { const st = S.ki.status || {}; return [["auto", "Auto"], ["lernen", "Lernen"], ...(st.allgemein ? [["allgemein", "Allgemein"]] : []), ...(st.werkstatt ? [["website", "Website"]] : [])]; };
 const kiVoll = () => !!(S.ki.status && S.ki.status.stufe === "voll");
@@ -148,7 +148,7 @@ const KI_PLANFRAGE = /lern(en|plan|stand)|heute|morgen|woche|wiederhol|klausur|p
 function kiLernstand() {
   const zeilen = (S.index.pruefungen || []).map((p) => {
     const st = standPruefung(p), tage = p.datum ? Math.ceil((keyZuMs(p.datum) - jetzt()) / TAG) : null;
-    return p.kurz + ": " + (p.datum ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + proz(st.ok, st.n) + " % gelernt, " + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
+    return p.kurz + ": " + (p.ohneKlausur ? "keine Klausur in diesem Semester, " : "") + (p.datum && !p.ohneKlausur ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + proz(st.ok, st.n) + " % gelernt, " + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
   });
   const lg = lage();
   return zeilen.join("\n") + "\nSerie: " + mehrzahl(serieStand().serie, "Tag", "Tage") + ". Heute " + lg.heute + " von " + lg.ziel + " XP.";
@@ -158,8 +158,10 @@ async function kiSenden(text) {
   const frage = String(text == null ? S.ki.entwurf : text).trim();
   if (!frage || S.ki.laeuft || !S.ki.status) return;
   // Claude oder ChatGPT über Puter (ab 5.34). Die Anmeldung bei Puter startet hier, noch im Tippen, sonst blockiert der Browser ihr Fenster.
-  const art = PUTER[S.ki.engine] ? S.ki.engine : null;
+  // „Immer Claude“ fragt Claude (außer bei Kleinkram), „Automatisch“ nur bei schweren Fragen oder wenn die Gratis-Modelle ausfallen (ab 5.35).
+  const wahl = kiWahl(), klein = kiKleinkram(frage), art = wahl === "claude" && !klein ? "claude" : null;
   const anmeldung = art && window.puter && window.puter.auth && !puterAngemeldet() ? window.puter.auth.signIn().catch(() => null) : null;
+  const auto = wahl === "auto" && !klein && puterAngemeldet();
   const liste = S.ki.chat, lauf = (S.ki.laeuft = { text: "" }), spur = [], vorname = meinName().split(/\s+/)[0] || (S.nutzer && S.nutzer.vorname) || "";
   let bereich = kiBereichFuer(frage), modus = kiModusFuer(bereich);
   const frageN = { r: "n", t: frage, bereich }; liste.push(frageN); S.ki.entwurf = "";
@@ -201,7 +203,12 @@ async function kiSenden(text) {
       } else {
         const mit = { ...basis(), plan: p.plan, stellen: p.stellen.map((s) => s.i) }, lernstand = p.plan.aufgabe === "lernplan" ? kiLernstand() : "";
         aus = { stellen: p.stellen };
-        if (modus === "rat" && bereich === "lernen") {
+        if (auto && bereich === "lernen" && (p.plan.schwer || p.plan.afb === 3) && kiPuterReicht()) { // schwere Frage: Claude (knapp)
+          const x = await kiMitPuter("claude", { bereich, basis, zeige, spur, lernstand, p });
+          if (x) aus = x;
+        }
+        if (aus.puter) { /* Claude hat geantwortet */ }
+        else if (modus === "rat" && bereich === "lernen") {
           const stimmen = (S.ki.status.stimmen || []).slice(0, 3);
           zeige(mehrzahl(stimmen.length, "Modell antwortet", "Modelle antworten"));
           const gut = (await Promise.all(stimmen.map((s) => kiRuf({ was: "antwort", ...mit, lernstand, stimme: s.id }).catch(() => null)))).filter(Boolean);
@@ -245,7 +252,10 @@ async function kiSenden(text) {
       if (bereich !== "website") kiMerken(frage, kiOhneMarken(aus.t), aus.stellen);
     })();
   } catch (e) {
-    liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
+    // Gratis-Modelle ausgelastet oder ausgefallen: bei „Automatisch“ springt ChatGPT mini ein (ab 5.35)
+    const ersatz = auto && e && ["limit", "ausfall", "zeit", "keinmodell"].includes(e.fehler) ? await kiMitPuter("chatgpt", { bereich, basis, zeige, spur, lernstand: "" }).catch(() => null) : null;
+    if (ersatz) liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...ersatz });
+    else liste.push({ r: "f", t: (e && e.meldung) || "Die KI ist gerade nicht erreichbar.", frage });
   }
   S.ki.laeuft = null; kiSichern(); kiZeichne(true);
 }
@@ -425,7 +435,7 @@ function kiNachrichten() {
     return [h("div", { class: "ki-leer" }, figur("froh"),
       h("p", null, mitName(st.werkstatt ? "Frag mich etwas: zu deinen Vorlesungen, zur App oder einfach so." : "Frag mich etwas zu deinen Vorlesungen.")),
       h("div", { class: "ki-vorschlaege" }, kiVorschlaege().map((v, i) => h("button", { class: "ki-vorschlag", type: "button", "data-k": "ki-vorschlag-" + i, onclick: () => kiSenden(v) }, v))),
-      h("p", { class: "mini leiser" }, "Antworten mit Quellen aus den Folien. Fragen gehen an KI-Anbieter (" + (anbieter || "Groq") + (PUTER[S.ki.engine] ? ", " + PUTER[S.ki.engine].name + " über Puter" : "") + "), bitte nichts Persönliches eingeben."))];
+      h("p", { class: "mini leiser" }, "Antworten mit Quellen aus den Folien. Fragen gehen an KI-Anbieter (" + (anbieter || "Groq") + (kiWahl() !== "gratis" && puterAngemeldet() ? ", Claude und ChatGPT über Puter" : "") + "), bitte nichts Persönliches eingeben."))];
   }
   for (const n of liste) {
     if (n.r === "n") aus.push(h("div", { class: "ki-frage" }, n.t));
@@ -486,7 +496,7 @@ function viewKi() {
   feld.value = S.ki.entwurf;
   if (S.ki.entwurf) requestAnimationFrame(() => { feld.style.height = "auto"; feld.style.height = Math.min(feld.scrollHeight + 4, 150) + "px"; });
   if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
-  if (PUTER[S.ki.engine] && !window.puter && !S.puter.laden) puterHolen().then(() => renderWennRuhig(), () => {}); // vorladen: die Anmeldung muss später sofort gehen
+  if (kiWahl() !== "gratis" && !window.puter && !S.puter.laden) puterHolen().then(() => renderWennRuhig(), () => {}); // vorladen: die Anmeldung muss später sofort gehen
   return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : "") + (S.ki.laeuft ? " denkt" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,

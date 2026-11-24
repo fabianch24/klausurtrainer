@@ -3,18 +3,39 @@
    hat ein kostenloses Kontingent pro Monat. Für Fabian und die App entstehen keine Kosten, solange niemand bei Puter etwas kauft.
    puter.js lädt erst, wenn jemand in den Einstellungen des KI-Chats Claude oder ChatGPT wählt. Die Anfrage (System, Verlauf,
    Folienauszüge) baut die KI-Zentrale wie sonst (Schritt antwort mit nurAuftrag), nur das Modell fragt der Browser.
-   Ist das Kontingent aufgebraucht oder Puter nicht erreichbar, antworten wieder die Gratis-Modelle (kiSenden in 85-ki.js). */
+   Ist das Kontingent aufgebraucht oder Puter nicht erreichbar, antworten wieder die Gratis-Modelle (kiSenden in 85-ki.js).
+   Sparsam (ab 5.35, Fabian: „test“ kostete 8 % des Kontingents): „Automatisch“ fragt Claude nur bei schweren Fragen (Anwenden,
+   Vergleichen, Transfer) und ChatGPT mini nur, wenn die Gratis-Modelle ausfallen. Kleinkram wie „test“ geht nie an Puter.
+   Die Anfrage ist knapp (kurze Regeln, 3 Auszüge, kurzer Verlauf, kürzere Antwort). Bleiben weniger als 20 % des Kontingents, fragt „Automatisch“ Claude nicht mehr. */
 const PUTER_SKRIPT = "https://js.puter.com/v2/";
 const PUTER = {
   claude: { name: "Claude", muster: /claude-sonnet-(\d+)(?:[-.](\d+))?$/, notfall: "anthropic/claude-sonnet-5-5" },
-  chatgpt: { name: "ChatGPT", muster: /(?:^|\/)gpt-(\d+)(?:\.(\d+))?$/, notfall: "openai/gpt-5.4" },
+  chatgpt: { name: "ChatGPT", muster: /(?:^|\/)gpt-(\d+)(?:\.(\d+))?-mini$/, notfall: "openai/gpt-5.4-mini" }, // mini: ein Bruchteil der Kosten
 };
 const PUTER_HINWEIS = {
   kontingent: "Dein kostenloses Puter-Kontingent für diesen Monat ist aufgebraucht. Geantwortet haben die Gratis-KIs.",
   anmelden: "Bei Puter bist du noch nicht angemeldet (Einstellungen › Bei Puter anmelden). Geantwortet haben die Gratis-KIs.",
   fehler: "Puter war gerade nicht erreichbar. Geantwortet haben die Gratis-KIs.",
 };
-S.puter = { laden: null, modelle: {}, hinweis: null, fehler: null };
+S.puter = { laden: null, modelle: {}, hinweis: null, fehler: null, rest: null, restAb: 0 };
+// Wahl in den Einstellungen: nur Gratis, automatisch (Standard) oder immer Claude. „chatgpt“ aus 5.34 gilt als automatisch.
+const kiWahl = () => (["gratis", "claude"].includes(S.ki.engine) ? S.ki.engine : "auto");
+// Kleinkram (Grüße, „test“, ein, zwei Wörter ohne Frage) beantworten immer die Gratis-Modelle
+const kiKleinkram = (f) => /^\s*(test\w*|hallo|hi|hey|moin|servus|danke\w*|ok(ay)?|ja|nein|super|cool)\W*$/i.test(f) || (String(f).trim().split(/\s+/).length <= 2 && !/\?/.test(f));
+const kiPuterReicht = () => S.puter.rest == null || S.puter.rest > 0.2;
+// Rest des Monatskontingents (0 bis 1), wenn Puter ihn verrät, sonst null
+async function puterRest() {
+  try {
+    if (!window.puter || !window.puter.auth || typeof window.puter.auth.getMonthlyUsage !== "function") return null;
+    const u = await window.puter.auth.getMonthlyUsage(), a = (u && (u.allowanceInfo || u.allowance_info)) || u || {};
+    const gesamt = Number(a.monthUsageAllowance ?? a.month_usage_allowance ?? a.allowance ?? a.total), rest = Number(a.remaining ?? (gesamt - Number(a.used ?? a.usage)));
+    return gesamt > 0 && isFinite(rest) ? Math.max(0, Math.min(1, rest / gesamt)) : null;
+  } catch (e) { return null; }
+}
+function puterRestHolen(neu) {
+  if (!puterAngemeldet() || (!neu && jetzt() - S.puter.restAb < 10 * 60000)) return;
+  S.puter.restAb = jetzt(); puterRest().then((r) => { const alt = S.puter.rest; S.puter.rest = r; if (r !== alt && S.ki.extras) renderWennRuhig(); });
+}
 function puterHolen() {
   if (window.puter && window.puter.ai) return Promise.resolve(window.puter);
   if (!S.puter.laden) S.puter.laden = new Promise((ok, nein) => {
@@ -65,7 +86,7 @@ async function puterAntwort(art, auftrag, zeige) {
   return { text: text.replace(/<think>[\s\S]*?<\/think>/g, "").trim(), modell };
 }
 // Der Weg über Puter für eine Frage im KI-Chat. Gibt null zurück, wenn die Gratis-Modelle übernehmen sollen (Grund in S.puter.hinweis).
-async function kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernstand }) {
+async function kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernstand, p: plan }) {
   const w = PUTER[art];
   S.puter.hinweis = null;
   try {
@@ -73,17 +94,18 @@ async function kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernsta
     await puterHolen();
     if (anmeldung) await anmeldung;
     if (!puterAngemeldet()) { S.puter.hinweis = "anmelden"; return null; }
-    let stellen = [], d = { was: "antwort", ...basis(), nurAuftrag: true, ...(lernstand ? { lernstand } : {}) };
+    let stellen = [], d = { was: "antwort", ...basis(), nurAuftrag: true, knapp: true, ...(lernstand ? { lernstand } : {}) };
     if (bereich !== "allgemein") {
-      const p = await kiRuf({ was: "plan", ...basis() });
-      if (p.spur && p.spur.name) spur.push({ rolle: "Zentrale", name: p.spur.name, anbieter: p.spur.anbieter, ms: p.spur.ms });
-      stellen = p.stellen || []; d = { ...d, plan: p.plan, stellen: stellen.map((s) => s.i) };
+      const p = plan || await kiRuf({ was: "plan", ...basis() }); // den Plan der Zentrale nur einmal holen
+      if (!plan && p.spur && p.spur.name) spur.push({ rolle: "Zentrale", name: p.spur.name, anbieter: p.spur.anbieter, ms: p.spur.ms });
+      stellen = (p.stellen || []).slice(0, 3); d = { ...d, plan: p.plan, stellen: stellen.map((s) => s.i) }; // knapp: 3 Auszüge
     }
     const a = await kiRuf(d), start = jetzt();
     if (!stellen.length && a.stellen) stellen = a.stellen;
     const r = await puterAntwort(art, a.auftrag, (text) => zeige(w.name + " schreibt … " + mehrzahl(text.split(/\s+/).filter(Boolean).length, "Wort", "Wörter")));
     if (!r.text) { S.puter.hinweis = "fehler"; return null; }
     spur.push({ rolle: "Antwort", name: w.name + " (" + r.modell.replace(/^.*\//, "") + ")", anbieter: "Puter", ms: jetzt() - start });
+    puterRestHolen(true);
     return { t: r.text, stellen, puter: w.name };
   } catch (e) {
     if (e && e.puter) { S.puter.hinweis = e.puter; return null; }
@@ -93,13 +115,15 @@ async function kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernsta
 }
 // Auswahl in den Einstellungen des KI-Chats: wer antwortet, und die Anmeldung bei Puter
 function puterWahl() {
-  const art = PUTER[S.ki.engine] ? S.ki.engine : "gratis", an = puterAngemeldet();
-  return [h("p", { class: "mini leise" }, "Wer antwortet?"),
-    h("div", { class: "segment ki-modi", role: "group", "aria-label": "Wer antwortet" }, [["gratis", "Gratis-KIs"], ["claude", "Claude"], ["chatgpt", "ChatGPT"]].map(([k, t]) =>
+  const art = kiWahl(), an = puterAngemeldet();
+  if (an) puterRestHolen();
+  const text = art === "auto" ? "Claude hilft bei schweren Fragen, ChatGPT, wenn die Gratis-KIs nicht können. Das spart dein Puter-Kontingent." : "Claude beantwortet jede Frage. Das kostet am meisten Kontingent.";
+  return [h("p", { class: "mini leise" }, "Claude und ChatGPT"),
+    h("div", { class: "segment ki-modi", role: "group", "aria-label": "Claude und ChatGPT" }, [["gratis", "Nie"], ["auto", "Automatisch"], ["claude", "Immer Claude"]].map(([k, t]) =>
       h("button", { type: "button", "data-k": "ki-engine-" + k, "aria-pressed": art === k ? "true" : "false", disabled: !!S.ki.laeuft,
-        onclick: () => { S.ki.engine = k; ls.set("kt-ki-engine", k); if (PUTER[k]) puterHolen().then(() => render(), () => {}); render(); } }, t))),
+        onclick: () => { S.ki.engine = k; ls.set("kt-ki-engine", k); if (k !== "gratis") puterHolen().then(() => render(), () => {}); render(); } }, t))),
     art !== "gratis" ? h("div", { class: "zeile ki-zeile", "data-k": "puter-zeile" },
-      h("p", { class: "mini leise dehn" }, an ? PUTER[art].name + " antwortet über dein Puter-Konto (kostenlos bis zum Monatskontingent)." : "Einmal kostenlos bei Puter anmelden, dann antwortet " + PUTER[art].name + "."),
+      h("p", { class: "mini leise dehn" }, (an ? text : "Einmal kostenlos bei Puter anmelden. " + text) + (an && S.puter.rest != null ? " Kontingent diesen Monat: noch " + Math.round(S.puter.rest * 100) + " %." : "")),
       an ? null : knopf("Bei Puter anmelden", puterAnmelden, "puter-anmelden", "klein zweit")) : null,
     S.puter.fehler ? h("p", { class: "mini fehler" }, S.puter.fehler) : null];
 }

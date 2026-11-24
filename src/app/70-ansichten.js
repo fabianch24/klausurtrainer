@@ -150,7 +150,7 @@ function viewStart() {
     const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0;
     const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
     return h("button", { class: "heft " + fachKlasse(p), "data-k": "p-" + p.id, onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } },
-      h("div", { class: "etikett" }, h("span", { class: "name" }, p.titel + (p.code ? " (" + p.code + ")" : "")), h("div", { class: "zeile2" }, h("span", null, d), h("span", { class: "fett" }, bisText(p.datum)))),
+      h("div", { class: "etikett" }, h("span", { class: "name" }, p.titel + (p.code ? " (" + p.code + ")" : "")), h("div", { class: "zeile2" }, p.ohneKlausur ? h("span", null, "ohne Klausur") : [h("span", null, d), h("span", { class: "fett" }, bisText(p.datum))])),
       h("div", { class: "fuss" }, hat ? [leiste(st.anteil), proz(st.ok, st.n) + " %", st.faellig ? h("span", { class: "marker" }, st.faellig + " fällig") : null] : "Noch kein Stoff"));
   }))));
   if (S.cloud && !S.nutzer) out.push(kontoBox());
@@ -203,7 +203,7 @@ function viewPruefung(p) {
   out.push(zurueck("Start", () => geh("start")));
   const kopf = h("section", { class: "pkopf " + fachKlasse(p) },
     h("div", { class: "titelzeile" }, h("div", { class: "stapel", style: "gap:2px;flex:1 1 auto" }, h("span", { class: "label" }, (p.code || p.kurz) + " · " + p.art), h("h1", null, p.titel)),
-      h("span", { class: "marker leer" }, ic("kalender"), bisText(p.datum))),
+      h("span", { class: "marker leer" }, ic("kalender"), p.ohneKlausur ? "ohne Klausur" : bisText(p.datum))),
     st.n ? h("div", { class: "zeile", style: "gap:10px;flex-wrap:nowrap" }, h("div", { class: "dehn" }, leiste(st.anteil, "fach")), h("span", { class: "klein leise", style: "white-space:nowrap" }, st.ok + " von " + st.n + " sicher")) : null);
   out.push(kopf);
   if (!ms.length || !st.lekt) { out.push(h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff."))); out.push(infoBox(p)); return out; }

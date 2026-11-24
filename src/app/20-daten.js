@@ -128,7 +128,7 @@ function aktivePruefung() {
   const ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length);
   const gemerkt = ps.find((p) => p.id === ls.get("kt-pid", null));
   if (gemerkt) return gemerkt;
-  const kommend = ps.filter((p) => bisText(p.datum) !== "vorbei").sort((a, b) => a.datum.localeCompare(b.datum));
+  const kommend = ps.filter((p) => !p.ohneKlausur && bisText(p.datum) !== "vorbei").sort((a, b) => a.datum.localeCompare(b.datum));
   // Die Prüfung mit dem meisten Stoff zuerst anbieten, bei Gleichstand die frühere.
   return kommend.sort((a, b) => standPruefung(b).n - standPruefung(a).n)[0] || ps[0] || null;
 }

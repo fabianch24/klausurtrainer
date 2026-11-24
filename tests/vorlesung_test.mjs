@@ -137,5 +137,14 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   ok(!V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-17T05:00" }, jetzt) && V.darfVersuchen({ ergebnis: "fehler", versuche: 3, zeit: "2026-11-16T22:58" }, jetzt), "Nach drei Fehlversuchen erst nach 6 Stunden wieder");
   ok(!V.zaehltAlsVersuch("Groq: HTTP 413 {\"error\":{\"message\":\"Request too large\"}}") && !V.zaehltAlsVersuch("Kein Gemini-Modell hat geantwortet (gemini-2.5-flash: nicht verfügbar)") && !V.zaehltAlsVersuch("HTTP 429 RESOURCE_EXHAUSTED") && V.zaehltAlsVersuch("Zu wenig geprüfte Aufgaben (Karten 3)"), "Ausgelastete Modelle zählen nicht als Fehlversuch der Datei");
 }
+// Mathe (ab 5.35): Vorlesungen werden mit Modul auch Einheiten, Übungen und Lösungen bleiben KI-Material
+{
+  const M = { g1: { vorlesungen: [] } };
+  ok(V.einheitTrotzNurKi("g1", "03. Vorlesung – Stellenwertsysteme.pdf", M, { ergebnis: "material" }), "Mathe: Vorlesung aus dem KI-Material wird einmal neu zur Einheit");
+  ok(V.einheitTrotzNurKi("g1", "04. Vorlesung.pdf", M, undefined), "Mathe: neue Vorlesung wird Einheit");
+  ok(!V.einheitTrotzNurKi("g1", "03. Vorlesung.pdf", M, { ergebnis: "einheit" }), "Mathe: fertige Einheit nicht noch einmal");
+  ok(!V.einheitTrotzNurKi("g1", "WiSe_26-27_G1_ÜB04_stud.pdf", M, undefined) && !V.einheitTrotzNurKi("g1", "Lösungsskizze 4.pdf", M, undefined), "Mathe: Übungen und Lösungen bleiben KI-Material");
+  ok(!V.einheitTrotzNurKi("g1", "03. Vorlesung.pdf", {}, { ergebnis: "material" }), "Mathe: ohne Modul nur KI-Material");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
