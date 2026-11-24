@@ -326,11 +326,12 @@ export function ueberblickOhne(recap, probleme) {
   const raus = new Set((probleme || []).filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => uId(p.id)).filter(Boolean));
   return { recap: abschnitte(recap).filter((a) => !raus.has(a.id)).map((a) => a.text).join("\n").trim(), entfernt: raus.size };
 }
-export async function zweitPruefung(K, recap, seiten) {
+// ersteller: Modell, das den Überblick geschrieben hat. War es GPT-OSS (Cloudflare, Groq), prüft zuerst Gemini, damit ein anderes Modell prüft.
+export async function zweitPruefung(K, recap, seiten, ersteller = "") {
   const text = "Überblick:\n" + abschnitte(recap).map((a) => `[${a.id}] ${a.text.replace(/\n/g, " ").slice(0, 1500)}`).join("\n") + "\n\nFolien:\n" + folienFuer(recap, seiten), fehler = [];
-  const wege = [() => cloudflare(K, { system: ZWEIT, text }),
-    () => (text.length <= 18000 ? groq(K, { system: ZWEIT, text, maxTokens: 4000 }) : Promise.reject(new Error("Groq: zu groß für das Kontingent pro Minute"))),
-    () => gemini(K, LEICHT, { system: ZWEIT, teile: [{ text }], maxTokens: 6000 })];
+  const cf = () => cloudflare(K, { system: ZWEIT, text }), ge = () => gemini(K, LEICHT, { system: ZWEIT, teile: [{ text }], maxTokens: 6000 }),
+    gq = () => (text.length <= 18000 ? groq(K, { system: ZWEIT, text, maxTokens: 4000 }) : Promise.reject(new Error("Groq: zu groß für das Kontingent pro Minute")));
+  const wege = /gpt-oss/.test(String(ersteller)) ? [ge, cf, gq] : [cf, gq, ge];
   for (const weg of wege) {
     try { const p = await weg(), probleme = [p.daten && p.daten.probleme, p.daten].find(Array.isArray); if (probleme) return { probleme, modell: p.modell }; fehler.push(p.modell + ": keine Liste"); }
     catch (e) { fehler.push(String(e.message).slice(0, 120)); }
@@ -352,9 +353,9 @@ ${lies("ueb", n).slice(0, 6000)}${loesung ? "\nLösungsskizze dazu:\n" + loesung
 /* ---------- Modelle ---------- */
 async function gemini(K, modelle, { system, teile, maxTokens = 32000, denken = "low" }) {
   const key = K.env.GEMINI_API_KEY; if (!key) throw new Error("GEMINI_API_KEY fehlt");
-  let letzter = "";
+  const alle = []; // ab 5.37.2: Grund für jedes Modell, nicht nur das letzte
   for (const modell of modelle) {
-    let mitDenken = !!denken;
+    let mitDenken = !!denken, letzter = "";
     for (let versuch = 0; versuch < 3; versuch++) {
       const body = { systemInstruction: { parts: [{ text: system }] }, contents: [{ role: "user", parts: teile }],
         generationConfig: { responseMimeType: "application/json", temperature: 0.3, maxOutputTokens: maxTokens, ...(mitDenken ? { thinkingConfig: { thinkingLevel: denken } } : {}) } };
@@ -363,6 +364,8 @@ async function gemini(K, modelle, { system, teile, maxTokens = 32000, denken = "
       catch (e) { letzter = modell + ": " + e.name; await K.warte(10000); continue; }
       if (r.status === 400 && mitDenken && /thinking/i.test(t)) { mitDenken = false; versuch--; continue; }
       if (r.status === 404 || (r.status === 400 && /model|not found|not supported/i.test(t))) { letzter = modell + ": nicht verfügbar"; break; }
+      // Tageskontingent leer: Warten hilft nicht (sparte bis zu 9 Minuten pro Lauf)
+      if (r.status === 429 && /PerDay|per.?day|daily/i.test(t)) { letzter = modell + ": HTTP 429 Tageskontingent aufgebraucht"; break; }
       if (r.status === 429 || r.status >= 500) { letzter = modell + ": HTTP " + r.status; await K.warte(versuch ? 60000 : 20000); continue; }
       if (!r.ok) { letzter = modell + ": HTTP " + r.status + " " + t.slice(0, 160); break; }
       const k = (JSON.parse(t).candidates || [])[0];
@@ -371,8 +374,9 @@ async function gemini(K, modelle, { system, teile, maxTokens = 32000, denken = "
       if (daten) return { daten, modell };
       letzter = modell + ": kein JSON";
     }
+    alle.push(letzter);
   }
-  throw new Error("Gemini: " + letzter);
+  throw new Error("Gemini: " + alle.filter(Boolean).join("; "));
 }
 async function groq(K, { system, text: inhalt, maxTokens = 16000 }) {
   const key = K.env.GROQ_API_KEY; if (!key) throw new Error("GROQ_API_KEY fehlt");
@@ -393,7 +397,7 @@ async function cloudflare(K, { system, text: inhalt, maxTokens = 6000 }) {
   const key = K.env.CLOUDFLARE_API_TOKEN, konto = String(K.env.CLOUDFLARE_ACCOUNT_ID || "").trim();
   if (!key || !/^[A-Za-z0-9_-]{6,64}$/.test(konto)) throw new Error("Cloudflare nicht eingerichtet");
   const r = await K.holen((K.env.CLOUDFLARE_BASIS || "https://api.cloudflare.com/client/v4/accounts/" + konto + "/ai/v1") + "/chat/completions", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + key },
-    body: JSON.stringify({ model: "@cf/openai/gpt-oss-120b", messages: [{ role: "system", content: system }, { role: "user", content: inhalt }], max_tokens: maxTokens }), signal: AbortSignal.timeout(240000) });
+    body: JSON.stringify({ model: "@cf/openai/gpt-oss-120b", messages: [{ role: "system", content: system }, { role: "user", content: inhalt }], max_tokens: maxTokens }), signal: AbortSignal.timeout(420000) });
   const t = await r.text();
   if (!r.ok) throw new Error("Cloudflare: HTTP " + r.status + " " + t.slice(0, 160));
   const daten = jsonAus(((JSON.parse(t).choices || [])[0] || {}).message?.content);
@@ -419,18 +423,22 @@ async function openrouter(K, { system, text: inhalt, maxTokens = 16000 }) {
   }
   throw new Error("OpenRouter: " + (letzter || "kein Modell"));
 }
-// Erst Gemini (mit PDF, wenn vorhanden), dann Groq (nur Text), dann OpenRouter (nur Text, falls eingerichtet). Liefert {daten, modell}.
-async function frage(K, { modelle, system, text: inhalt, pdf, maxTokens }) {
+// Erst Gemini (mit PDF, wenn vorhanden), dann Cloudflare (ab 5.37.2, nur Text, große Vorlesungen passen, falls eingerichtet),
+// dann Groq (nur Text, nur kleine Anfragen), dann OpenRouter (nur Text, falls eingerichtet). Liefert {daten, modell}.
+export async function frage(K, { modelle, system, text: inhalt, pdf, maxTokens }) {
   const teile = [...(pdf && pdf.length <= 14 * 1024 * 1024 ? [{ inline_data: { mime_type: "application/pdf", data: pdf.toString("base64") } }] : []), { text: inhalt }];
   try { return await gemini(K, modelle, { system, teile, maxTokens }); }
   catch (e) {
-    K.log("Gemini fiel aus (" + e.message + "), versuche Groq");
-    try { return await groq(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) }); }
-    catch (e2) {
-      if (!K.env.OPENROUTER_API_KEY) throw e2;
-      K.log("Groq fiel aus (" + e2.message + "), versuche OpenRouter");
-      return await openrouter(K, { system, text: inhalt, maxTokens: Math.min(maxTokens || 16000, 30000) });
+    const m = Math.min(maxTokens || 16000, 30000), wege = [
+      ...(K.env.CLOUDFLARE_API_TOKEN ? [["Cloudflare", () => cloudflare(K, { system, text: inhalt, maxTokens: m })]] : []),
+      ["Groq", () => groq(K, { system, text: inhalt, maxTokens: m })],
+      ...(K.env.OPENROUTER_API_KEY ? [["OpenRouter", () => openrouter(K, { system, text: inhalt, maxTokens: m })]] : [])];
+    let grund = "Gemini fiel aus (" + e.message + ")", letzter = e;
+    for (const [name, weg] of wege) {
+      K.log(grund + ", versuche " + name);
+      try { return await weg(); } catch (e2) { letzter = e2; grund = name + " fiel aus (" + e2.message + ")"; }
     }
+    throw letzter;
   }
 }
 
@@ -538,7 +546,7 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
   if (!probleme) throw new Error("Prüfdurchgang ohne gültiges Ergebnis (keine Liste „probleme“)");
   const fertig = anwenden(E, probleme, { kz, nr });
   if (!genug(fertig)) throw new Error(`nach der Prüfung zu wenig übrig (${probleme.length} beanstandet)`);
-  const z2 = await zweitPruefung(K, fertig.recap, seiten), ohne = ueberblickOhne(fertig.recap, z2.probleme);
+  const z2 = await zweitPruefung(K, fertig.recap, seiten, modell), ohne = ueberblickOhne(fertig.recap, z2.probleme);
   fertig.recap = ohne.recap; fertig.entfernt += ohne.entfernt;
   if (!genug(fertig)) throw new Error(`nach der Zweitprüfung zu wenig Überblick übrig (${ohne.entfernt} Abschnitte beanstandet)`);
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
@@ -563,7 +571,7 @@ export async function nachpruefen(K, max = 2) {
       if (!j.recap || !nr || (j.meta.modelle && j.meta.modelle.zweit) || fs.existsSync(path.join(ordner, f.replace(/json$/, "py")))) continue;
       const mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`); if (!fs.existsSync(mat)) continue;
       const seiten = fs.readFileSync(mat, "utf8").split(/^## F\d+\n/m).slice(1);
-      const z = await zweitPruefung(K, j.recap, seiten), ohne = ueberblickOhne(j.recap, z.probleme);
+      const z = await zweitPruefung(K, j.recap, seiten, j.meta.modelle && j.meta.modelle.erstellt), ohne = ueberblickOhne(j.recap, z.probleme);
       j.recap = ohne.recap; j.meta.modelle = { ...(j.meta.modelle || {}), zweit: z.modell }; j.meta.nachgeprueft = new Date().toISOString().slice(0, 10); j.meta.entfernt = (j.meta.entfernt || 0) + ohne.entfernt;
       fs.writeFileSync(pfad, JSON.stringify(j, null, 1) + "\n");
       aus.push({ id: "nach-" + kz + "-" + nr, kz, nr, ergebnis: "nachgeprueft", titel: j.meta.titel, entfernt: ohne.entfernt, dateien: [] });

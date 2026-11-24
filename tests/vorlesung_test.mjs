@@ -167,5 +167,23 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const vb = V.uebungsVorbild(w, "g1", 4);
   ok(/ÜBUNGSSTIL/.test(vb) && /Stellenwerttafel/.test(vb) && /4 Zehner/.test(vb) && V.uebungsVorbild(w, "fd1", 4) === "" && V.uebungsVorbild(w, "g1", 2) === "", "Übungsstil: Arithmetik bekommt das Übungsblatt (gleiche Nummer oder davor) als Vorbild, andere Fächer nicht");
 }
+// Ausweichwege (ab 5.37.2): leeres Gemini-Tageskontingent ohne Warten, dann Cloudflare; Zweitprüfung durch ein anderes Modell
+{
+  const urls = []; let gewartet = 0;
+  const K2 = { env: { GEMINI_API_KEY: "t", GEMINI_BASIS: "https://gemini.test", CLOUDFLARE_API_TOKEN: "t", CLOUDFLARE_ACCOUNT_ID: "konto123", CLOUDFLARE_BASIS: "https://cf.test" }, warte: async () => { gewartet++; }, log: () => {},
+    holen: async (url, opt = {}) => { urls.push(url.replace(/^https:\/\/([^/]+).*$/, "$1")); const b = JSON.parse(opt.body || "{}");
+      if (url.includes("gemini.test")) return /prüfst einen Überblick/.test(b.systemInstruction.parts[0].text) ? new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: '{"probleme": []}' }] } }] }))
+        : new Response(JSON.stringify({ error: { status: "RESOURCE_EXHAUSTED", message: "Quota exceeded, quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier" } }), { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: '{"probleme": [], "ok": 1}' } }] })); } };
+  let r = null, fehler = "";
+  try { r = await V.frage(K2, { modelle: ["gemini-a", "gemini-b"], system: "Du erstellst Lernmaterial", text: "Folien" }); } catch (e) { fehler = e.message; }
+  ok(r && r.modell === "cloudflare/gpt-oss-120b" && r.daten.ok === 1 && urls.join(",") === "gemini.test,gemini.test,cf.test" && gewartet === 0, "Gemini-Tageskontingent leer: kein Warten, gleich weiter zu Cloudflare (" + (fehler || urls.join(",")) + ")");
+  urls.length = 0;
+  const z = await V.zweitPruefung(K2, "### A\n- x (F1)", ["Folie eins"], "cloudflare/gpt-oss-120b");
+  ok(/flash-lite/.test(z.modell) && urls[0] === "gemini.test", "Hat GPT-OSS den Überblick geschrieben, prüft ihn Gemini (" + z.modell + ")");
+  urls.length = 0;
+  const z2 = await V.zweitPruefung(K2, "### A\n- x (F1)", ["Folie eins"], "gemini-3.5-flash");
+  ok(z2.modell === "cloudflare/gpt-oss-120b" && urls[0] === "cf.test", "Hat Gemini ihn geschrieben, prüft GPT-OSS über Cloudflare");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
