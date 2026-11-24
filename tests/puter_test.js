@@ -90,6 +90,13 @@ async function frage(p, text) {
     r = await frage(p, 'Was ist ein Allophon?');
     const m = r.puter.find((x) => x.opt);
     ok(r.n.r === 'k' && r.n.puter === 'ChatGPT' && m && m.opt.model === 'gpt-5.4-mini', breite + ' px: Gratis-KIs fallen aus: ChatGPT mini springt ein (' + (m && m.opt.model) + ')');
+    // 6) Laufende Abfrage (ab 5.36): ohne Zentrale, Prüfer und Puter, mit dem Thema der Abfrage
+    await p.evaluate(vorbereiten, { puter: { angemeldet: true } });
+    await p.evaluate(() => { window.__kt.S.ki.abfrage = { pid: 'bwa', mid: null, nr: null, wo: 'Bildungswissenschaften, Erziehung und Innovation', t: Date.now(), gefragt: [], gebucht: [], stand: { richtig: 0, teilweise: 0, falsch: 0 } }; });
+    r = await frage(p, 'das muss ich nicht wissen. nächste frage');
+    const q = r.rufe.filter((d) => d.was === 'antwort');
+    ok(q.length === 1 && q[0].abfrage === true && /^\(Abfrage: Bildungswissenschaften, Erziehung und Innovation\) das muss/.test(q[0].frage) && !r.rufe.some((d) => d.was === 'plan' || d.was === 'pruefung') && !r.puter.some((x) => x.opt),
+      breite + ' px: Abfrage: „nächste Frage“ bleibt in der Abfrage, ohne Prüfer und ohne Puter');
     await ctx.close();
   }
   ok(!seitenfehler.length, 'keine Seitenfehler' + (seitenfehler.length ? ': ' + seitenfehler.join(' | ') : ''));

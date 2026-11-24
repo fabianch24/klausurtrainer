@@ -260,6 +260,11 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   w.vor(14 * 3600000); r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?" }, await token({ iat: JETZT / 1000 + 51000, auth_time: JETZT / 1000 + 51000, exp: JETZT / 1000 + 54000 }));
   ok(w.anfragen.filter((x) => x.host === "api.cloudflare.com").length > 1, "Nach Mitternacht (UTC) wird Cloudflare wieder gefragt");
 
+  // Laufende Abfrage der App (ab 5.36): abfrage true heißt Aufgabe „abfragen“, auch ohne „Frag mich ab“ im Verlauf
+  w = welt();
+  r = await ruf(w, { was: "antwort", frage: "(Abfrage: Sprachwissenschaft) nächste Frage", abfrage: true, nurAuftrag: true });
+  ok(r.body.ok && /Es wird abgefragt/.test(r.body.auftrag.system) && /nächste Frage/.test(r.body.auftrag.system), "abfrage: Aufgabe „abfragen“ mit Regel für „nächste Frage“");
+
   // Claude oder ChatGPT über Puter (ab 5.34): nurAuftrag gibt die fertige Anfrage zurück, kein Modell wird gefragt
   w = welt();
   r = await ruf(w, { was: "antwort", frage: "Was ist ein Phonem?", nurAuftrag: true });

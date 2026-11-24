@@ -159,7 +159,9 @@ async function kiSenden(text) {
   if (!frage || S.ki.laeuft || !S.ki.status) return;
   // Claude oder ChatGPT über Puter (ab 5.34). Die Anmeldung bei Puter startet hier, noch im Tippen, sonst blockiert der Browser ihr Fenster.
   // „Immer Claude“ fragt Claude (außer bei Kleinkram), „Automatisch“ nur bei schweren Fragen oder wenn die Gratis-Modelle ausfallen (ab 5.35).
-  const wahl = kiWahl(), klein = kiKleinkram(frage), art = wahl === "claude" && !klein ? "claude" : null;
+  // Während einer Abfrage nie Puter: jede Runde wäre teuer, und abfragen können die Gratis-Modelle gut (ab 5.36)
+  const imQuiz = !!S.ki.abfrage && jetzt() - S.ki.abfrage.t < 3 * 3600000;
+  const wahl = kiWahl(), klein = kiKleinkram(frage), art = wahl === "claude" && !klein && !imQuiz ? "claude" : null;
   const anmeldung = art && window.puter && window.puter.auth && !puterAngemeldet() ? window.puter.auth.signIn().catch(() => null) : null;
   const auto = wahl === "auto" && !klein && puterAngemeldet();
   const liste = S.ki.chat, lauf = (S.ki.laeuft = { text: "" }), spur = [], vorname = meinName().split(/\s+/)[0] || (S.nutzer && S.nutzer.vorname) || "";
@@ -185,6 +187,14 @@ async function kiSenden(text) {
   try {
     if (art) aus = await kiMitPuter(art, { bereich, basis, zeige, spur, anmeldung, lernstand: KI_PLANFRAGE.test(frage) ? kiLernstand() : "" });
     if (aus) { /* Claude oder ChatGPT hat geantwortet, ohne Prüfer der Gratis-Modelle */ }
+    else if (ab && bereich !== "website") {
+      // Laufende Abfrage (ab 5.36): Folgenachrichten wie „weiß ich nicht“ oder „nächste Frage“ bleiben in der Abfrage. Ohne Zentrale
+      // und ohne Prüfer (der bewertete Fragen wie Antworten und ersetzte sie), das Thema der Abfrage steht vor der Nachricht für die Auszüge.
+      bereich = frageN.bereich = "lernen"; modus = "schnell";
+      zeige("Antwort wird geschrieben");
+      const a = await kiMitAusweichen({ was: "antwort", ...basis(), frage: "(Abfrage: " + ab.wo + ") " + frage, abfrage: true });
+      merke("Antwort", a); aus = { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt };
+    }
     else if (bereich === "allgemein") aus = await allgemein();
     else if (modus === "schnell" && bereich === "lernen") {
       zeige("Antwort wird geschrieben");
