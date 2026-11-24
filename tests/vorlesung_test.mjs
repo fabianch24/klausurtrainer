@@ -40,7 +40,10 @@ ok(V.ohneFolie("Welche Instanz gehört laut Folie 32 zu den primären Sozialisat
 const meta = roh(); meta.reihen.push({ frage: "In welcher Reihenfolge folgt das methodische Vorgehen der Vorlesung?", schritte: ["a", "b", "c"], erklaerung: "x", folie: 3 }); meta.karten[0].vorne = "Begriff 0 (Folie 3)";
 const mm = V.baueEinheit(meta, { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
 ok(mm.einheit.reihen.length === 1 && mm.weg.some((w) => /Über die Vorlesung/.test(w)) && mm.einheit.karten[0].vorne === "Begriff 0", "Einheit: Fragen über die Vorlesung fallen weg, Foliennummern verschwinden");
-const fd1 = V.baueEinheit(roh(), { kz: "fd1", nr: 5, folien: 12, format: { optionen: [4], einfach: true } });
+{ const r = roh(); r.karten[0].vorne = "Verbal‑phonologische Zahlenform"; r.recap = "### A‐B\n" + r.recap;
+  const b = V.baueEinheit(r, { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
+  ok(!/[‐‑]/.test(JSON.stringify(b.einheit)) && JSON.stringify(b.einheit).includes("Verbal-phonologische"), "Geschützte Bindestriche werden normale, damit lange Wörter umbrechen können"); }
+const fd1 = V.baueEinheit(roh(),{ kz: "fd1", nr: 5, folien: 12, format: { optionen: [4], einfach: true } });
 ok(fd1.einheit.fragen.length === 7 && fd1.einheit.fragen.every((q) => q.antworten.length === 4 && q.richtig.length === 1 && !q.mehrfach), "Literaturdidaktik: genau 4 Antworten, eine richtig");
 ok(!V.baueEinheit(roh(3, 2, 1), { kz: "fw1", nr: 6, folien: 12 }).genug, "Zu wenig Aufgaben wird erkannt");
 const geprueft = V.anwenden(fw1.einheit, [{ id: "[k02]", urteil: "falsch" }, { id: "F03", urteil: "Unbelegt" }, { id: "u2", urteil: "mehrdeutig" }, { id: "a01", urteil: "ok" }], { kz: "fw1", nr: 6 });

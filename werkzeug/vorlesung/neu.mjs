@@ -171,7 +171,9 @@ export function recapSaeubern(md, folien) {
 // format: { optionen: [Anzahlen], einfach: nur eine richtige Antwort }.
 export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
   const id = (e) => `${kz}-v${nr}-${e}`, weg = [];
-  const r = roh && typeof roh === "object" ? roh : {};
+  // ab 5.37.3: GPT-OSS schreibt gern geschützte Bindestriche (U+2011). Daran darf der Browser nicht umbrechen, lange Wörter ragten
+  // aus schmalen Knöpfen („Verbal‑phonologische“ bei 360 px). Deshalb normale Bindestriche.
+  const r = roh && typeof roh === "object" ? JSON.parse(JSON.stringify(roh).replace(/[‐‑]/g, "-")) : {};
   const liste = (x) => (Array.isArray(x) ? x : []);
   const karten = [], fragen = [], aussagen = [], reihen = [];
   for (const k of liste(r.karten)) {
