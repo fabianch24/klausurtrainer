@@ -18,10 +18,11 @@ async function seite(b, opts) {
   const b = await chromium.launch();
   // 1) Handy mit Desktop-Browserkennung: Darstellung, Dateien, Header
   const { ctx, p, extern, antwort } = await seite(b, { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
-  const info = await p.evaluate(() => ({ w: innerWidth, sw: document.documentElement.scrollWidth, mode: document.compatMode, lang: document.documentElement.lang, font: getComputedStyle(document.querySelector('h1')).fontFamily, stand: window.__kt.S.index.stand, mods: Object.keys(window.__kt.S.module), fig: !!document.querySelector('svg.figur'), hy: getComputedStyle(document.body).hyphens, kurz: window.__kt.S.index.pruefungen.map((x) => x.kurz) }));
+  const info = await p.evaluate(() => ({ w: innerWidth, sw: document.documentElement.scrollWidth, mode: document.compatMode, lang: document.documentElement.lang, font: getComputedStyle(document.querySelector('h1')).fontFamily, himmel: document.querySelectorAll('#himmel i').length, bewegt: document.documentElement.classList.contains('bewegt'), stand: window.__kt.S.index.stand, mods: Object.keys(window.__kt.S.module), fig: !!document.querySelector('svg.figur'), hy: getComputedStyle(document.body).hyphens, kurz: window.__kt.S.index.pruefungen.map((x) => x.kurz) }));
   ok(antwort.status() === 200 && info.mode === 'CSS1Compat' && info.lang === 'de', 'Seite lädt im Standardmodus (HTTP ' + antwort.status() + ')');
   ok(info.w === 390 && info.sw <= 390, 'Handy 390 px ohne Querscrollen (' + info.sw + ')');
   ok(/apple-system|SF Pro/.test(info.font) && info.fig, 'Design 5.24 ist online (Schrift ' + info.font.split(',')[0] + ', Figur da)');
+  ok(info.himmel === 3 && !info.bewegt, 'Design 5.33 ist online (Himmel mit drei Lichtern, im Test ohne Bewegung)');
   ok(info.hy === 'auto' && info.kurz.join() === 'Literaturdidaktik,Bildungswissenschaften,Sprachwissenschaft', 'Version 5.6 ist online (Silbentrennung an, Prüfungen ausgeschrieben)');
   ok(info.mods.includes('fw1-spr'), 'Lerndaten online: ' + info.mods.join(', ') + ' · Stand ' + info.stand);
   await p.waitForSelector('[data-k="anmelden"]', { timeout: 10000 }).catch(() => {});

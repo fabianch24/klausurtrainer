@@ -22,6 +22,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   if (profil) S.profil = mergeProfil(leerProfil(), profil);
   if (S.ansicht && S.ansicht.pid && !pruefung(S.ansicht.pid)) S.ansicht = { name: "start" };
   einladungAusAdresse();
+  if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); // Eröffnung: die Bausteine tauchen nacheinander auf
   render();
   offlineHilfe();
   await initSpeicher();

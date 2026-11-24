@@ -36,7 +36,7 @@ function starteLektion(cfg) { // cfg: { pid, titel, art, schritte, key?, danach?
   S.lektion = { ...cfg, queue: cfg.schritte, gesamt: cfg.schritte.reduce((a, x) => a + (x.typ === "k" ? x.ziel : 1), 0), fort: 0,
     xp: 0, richtig: 0, versuche: 0, fehler: 0, lauf: 0, k: 0, start: jetzt(), fb: null, mods: new Set(), fragtZu: false, vorher: lage() };
   S.ergebnis = null; ls.set("kt-pid", cfg.pid);
-  render(); window.scrollTo(0, 0);
+  wechsel(() => { render(); window.scrollTo(0, 0); });
 }
 function startePfadLektion(p, E, l) {
   if (l.typ === "recap") return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr });
@@ -164,7 +164,7 @@ function beendeLektion(abbruch) {
   const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
   S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key };
   ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
-  render(); window.scrollTo(0, 0);
+  wechsel(() => { render(); window.scrollTo(0, 0); });
 }
 // Neue Stempel einsammeln. Uhrzeit-Stempel sind mit 0 vorgemerkt und bekommen hier ihr Datum.
 function sammleStempel() {

@@ -434,6 +434,7 @@ function kiZeichne(unten) {
   const liste = document.getElementById("ki-liste"); if (!liste) return render();
   liste.replaceChildren(...kiNachrichten());
   const los = $app.querySelector('[data-k="ki-senden"]'); if (los) los.disabled = !!S.ki.laeuft;
+  const form = $app.querySelector('[data-k="ki-form"]'); if (form) form.classList.toggle("denkt", !!S.ki.laeuft); // Leuchtrand, solange die KI denkt
   const neu = $app.querySelector('[data-k="ki-neu"]'); if (neu) neu.hidden = !kiListe().length || !!S.ki.laeuft;
   stimmeMikroZeichnen();
   if (unten) requestAnimationFrame(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }));
@@ -478,7 +479,7 @@ function viewKi() {
   if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
   return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
-    h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
+    h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : "") + (S.ki.laeuft ? " denkt" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
       stimmeKannHoeren() ? stimmeMikroKnopf() : null,
       h("button", { class: "knopf ki-los", type: "submit", "data-k": "ki-senden", "aria-label": "Senden", disabled: !!S.ki.laeuft }, ic("pfeil-r")))];
 }

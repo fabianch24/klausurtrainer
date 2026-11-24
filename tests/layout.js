@@ -61,7 +61,7 @@ function ueberlauf(wurzelSel) {
     }
     // 2) Kästen in Kästen (Knöpfe, Marker, Karten): nicht über den äußeren Kasten hinaus
     for (const el of w.querySelectorAll('*')) {
-      if (el.closest('svg, .toast, .konfetti')) continue;
+      if (el.closest('svg, .toast, .konfetti, #himmel')) continue; // #himmel: Hintergrund mit Lichtern, die absichtlich über den Rand gehen (abgeschnitten)
       const s = stil(el);
       if (s.display === 'none' || s.visibility === 'hidden' || s.position === 'fixed' || !istKasten(s) || !sichtbar(el)) continue;
       const b = el.getBoundingClientRect();

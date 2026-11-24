@@ -1,9 +1,36 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
 function geh(name, extra) {
+  const vorher = S.ansicht || {};
   S.ansicht = { name, ...(extra || {}) }; ls.set("kt-ansicht5", S.ansicht);
   S.ergebnis = null; S.offen = {};
-  render(); window.scrollTo(0, 0);
+  // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.
+  const kachel = (pid) => () => pid && $app.querySelector('[data-k="p-' + pid + '"]'), kopf = () => $app.querySelector(".pkopf");
+  const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
+    : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
+  wechsel(() => { render(); window.scrollTo(0, 0); }, held);
+}
+// Bildschirmwechsel (ab 5.33): Mit View Transitions gleitet der neue Bildschirm herein und held (alt, neu) verwandelt
+// ein Element ins andere. Ohne View Transitions tauchen die Bausteine nacheinander auf (.auftritt in stil.css).
+// Bei „Bewegung reduzieren“ und in automatischen Tests (BEWEGT, 10-kern.js) sofort.
+const BEWEGUNG_AUS = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+let auftrittAb = -1e9, auftrittUhr = 0;
+function wechsel(aendern, held) {
+  const vt = BEWEGT && !!document.startViewTransition && !BEWEGUNG_AUS.matches && !document.hidden;
+  if (!vt) { if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); return aendern(); }
+  const alt = held && held.alt(); let neu = null;
+  if (alt) alt.style.viewTransitionName = "held";
+  try {
+    const t = document.startViewTransition(() => {
+      if (alt) alt.style.viewTransitionName = "";
+      aendern();
+      neu = held && held.neu();
+      if (alt && neu && neu.getBoundingClientRect().top < innerHeight) neu.style.viewTransitionName = "held"; else neu = null;
+    });
+    t.ready.catch(() => {});
+    t.updateCallbackDone.catch((e) => console.error(e));
+    t.finished.then(() => { if (neu) neu.style.viewTransitionName = ""; }, () => {});
+  } catch (e) { if (alt) alt.style.viewTransitionName = ""; aendern(); }
 }
 const zurueck = (text, onclick) => h("button", { class: "zurueck", "data-k": "zurueck", onclick }, ic("chevron-l"), text);
 const knopf = (text, onclick, k, cls, mehr) => h("button", { class: "knopf " + (cls || ""), "data-k": k, onclick, ...(mehr || {}) }, text);
@@ -19,6 +46,12 @@ function render() {
   const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion"));
   document.body.classList.toggle("im-spiel", vollbild);
   clearInterval(tick);
+  // Auftritt der Bausteine (siehe wechsel); wird währenddessen neu gezeichnet, laufen die Animationen an der gleichen Stelle weiter.
+  const seit = performance.now() - auftrittAb; clearTimeout(auftrittUhr);
+  $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
+  if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
+  // Der Himmel nimmt die Farbe der offenen Prüfung an.
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -49,7 +82,8 @@ function zeichneRahmen() {
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
   const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "tag"]], kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
-    h("button", { class: "tab", "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) }, ic(icon), text))));
+    h("button", { class: "tab", "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) },
+      namen.includes(a || "start") && !S.ergebnis ? h("span", { class: "tab-pille", "aria-hidden": "true" }) : null, ic(icon), text))));
 }
 const fachKlasse = (p) => "fach-" + p.id;
 // Verständliche Namen: Abkürzungen wie FD1 oder FW1 erscheinen nie allein, nur neben dem ausgeschriebenen Namen.

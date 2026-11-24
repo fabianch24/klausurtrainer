@@ -1,5 +1,8 @@
 /* ---------- Kern: Hilfsfunktionen, Symbole, Figur, Töne, Konfetti ---------- */
-const $app = document.getElementById("app"), $kopf = document.getElementById("kopf"), $tabs = document.getElementById("tabs"), $lage = document.getElementById("lage");
+const $app = document.getElementById("app"), $kopf = document.getElementById("kopf"), $tabs = document.getElementById("tabs"), $lage = document.getElementById("lage"), $himmel = document.getElementById("himmel");
+// Bewegung (ab 5.33): Animationen und Bildschirmwechsel. In automatischen Tests aus (Endzustand messen), außer der Test setzt window.__kt_vt.
+const BEWEGT = !(navigator.webdriver && !window.__kt_vt);
+if (BEWEGT) document.documentElement.classList.add("bewegt");
 function h(tag, attrs, ...kids) {
   const el = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs || {})) {

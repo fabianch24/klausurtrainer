@@ -22,5 +22,6 @@ if [ "$ART" = "voll" ]; then
   node tests/layout_qa.js "$B"
   node tests/ki_layout.js "$B"
   node tests/tag_test.js "$B"
+  node tests/bewegung_test.js "$B" # Bildschirmwechsel, Himmel und Auftritt (ab 5.33)
 fi
 echo "Alle Prüfungen bestanden ($ART)."
