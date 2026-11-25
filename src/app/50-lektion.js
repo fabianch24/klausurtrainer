@@ -18,14 +18,15 @@ function priorisiere(ids) {
   return shuffle(ids).sort((a, b) => rang(a) - rang(b));
 }
 function lektionSchritte(l) {
+  const ids = ungemeldet(l.ids);
   if (l.typ === "karten") {
-    const st = l.ids.map((id) => schritt(id));
-    const paare = l.ids.filter((id) => S.items[id].d.paar);
+    const st = ids.map((id) => schritt(id));
+    const paare = ids.filter((id) => S.items[id].d.paar);
     if (paare.length >= 3) st.push(paarSchritt(shuffle(paare).slice(0, 5)));
     return st;
   }
-  if (l.typ === "abschluss") return priorisiere(l.ids).slice(0, 10).map((id) => schritt(id));
-  return l.ids.map((id) => schritt(id));
+  if (l.typ === "abschluss") return priorisiere(ids).slice(0, 10).map((id) => schritt(id));
+  return ids.map((id) => schritt(id));
 }
 function wiederholSchritte(p) {
   const st = standPruefung(p);
@@ -92,7 +93,7 @@ function pruefen() {
 }
 function antwortA(wahr) { const st = akt(); if (st && st.typ === "a" && !S.lektion.fb) { st.wahl = wahr; antwort(st, S.items[st.id].d.wahr === wahr); } }
 function antwort(st, ok) {
-  const L = S.lektion;
+  const L = S.lektion, vorherL = { richtig: L.richtig, versuche: L.versuche, fehler: L.fehler, lauf: L.lauf }, vorher = S.prog.fragen[st.id] ? { ...S.prog.fragen[st.id] } : null;
   treffer(ok);
   if (!st.wdh) { // nur der erste Versuch zählt für den Lernstand
     const e = S.prog.fragen[st.id] || { n: 0, r: 0, l: 0, t: 0, s: 0 };
@@ -101,7 +102,7 @@ function antwort(st, ok) {
   }
   const xp = !ok ? 0 : st.wdh ? XP.wdh : st.typ === "a" ? XP.aussage : XP.frage;
   if (ok) punkte(xp, { f: 1 });
-  L.fb = { ok, xp, st };
+  L.fb = { ok, xp, st, vorher, vorherL };
   ton(ok ? "ok" : "falsch"); brumm(ok ? 12 : [30, 40, 30]);
   zeichneLektion();
 }
@@ -113,6 +114,33 @@ function geratenMarkieren() {
   const e = S.prog.fragen[fb.st.id]; if (e) { e.l = 0; e.s = 0; }
   const ab = fb.xp - XP.geraten; if (ab > 0) { L.xp -= ab; buche(-ab); fb.xp = XP.geraten; }
   lokalSichern(); zeichneLektion();
+}
+// Verklickt (ab 5.38): eine falsche Antwort beim ersten Versuch einmal zurücknehmen und neu antworten
+function verklickt() {
+  const L = S.lektion, fb = L && L.fb, st = fb && fb.st;
+  if (!fb || fb.ok || st.wdh || st.verklickt) return;
+  if (fb.vorher) S.prog.fragen[st.id] = fb.vorher; else delete S.prog.fragen[st.id];
+  Object.assign(L, fb.vorherL); st.verklickt = true; L.fb = null;
+  if (st.typ === "f") st.sel = []; else if (st.typ === "r") st.wahl = []; else delete st.wahl;
+  lokalSichern(); zeichneLektion();
+}
+// Melden (ab 5.38): falsche oder unklare Aufgaben kommen nicht mehr dran und landen in der Liste für Claude (Werkzeug meldungen_lesen)
+const MELDE_GRUND = { falsch: "Lösung falsch", unklar: "Frage unklar", stoff: "Nicht aus der Vorlesung" };
+function melden(grund) {
+  const L = S.lektion, st = akt();
+  if (!L || !st || st.typ === "p" || !MELDE_GRUND[grund]) return;
+  const fb = L.fb, d = S.items[st.id].d;
+  if (fb) { Object.assign(L, fb.vorherL || {}); if (fb.ok && fb.xp) { L.xp -= fb.xp; buche(-fb.xp); } } // zählt weder richtig noch falsch
+  S.prog.meldungen = S.prog.meldungen || {};
+  S.prog.meldungen[st.id] = { g: grund, t: jetzt(), x: String(d.frage || d.text || d.vorne || "").slice(0, 160) };
+  L.queue = L.queue.filter((x) => x.id !== st.id); L.fort += st.typ === "k" ? Math.max(0, st.ziel - st.ok) : 1;
+  L.fb = null; L.meldet = false;
+  meldungenSichern(); toast("Gemeldet. Die Aufgabe kommt nicht mehr dran.");
+  naechster();
+}
+function meldungZuruecknehmen(id) {
+  const m = S.prog.meldungen && S.prog.meldungen[id]; if (!m) return;
+  S.prog.meldungen[id] = { ...m, weg: true, t: jetzt() }; meldungenSichern(); render();
 }
 function weiter() {
   const L = S.lektion, fb = L && L.fb;
@@ -189,11 +217,11 @@ function alsFrage(id) { // Aussagen werden im Test zu Fragen mit „Wahr“ und 
 }
 const klausurSoll = (p) => (p.klausur ? p.klausur.teile.reduce((a, t) => a + t.anzahl, 0) : 20);
 function klausurIds(p) {
-  if (!p.klausur) return shuffle(einheitenVon(p).flatMap((E) => [...E.fragen, ...E.aussagen.filter((id) => S.items[id].typ === "a")])).slice(0, 20);
+  if (!p.klausur) return shuffle(ungemeldet(einheitenVon(p).flatMap((E) => [...E.fragen, ...E.aussagen.filter((id) => S.items[id].typ === "a")]))).slice(0, 20);
   let ids = [];
   for (const t of p.klausur.teile) {
     const m = S.module[t.modul]; if (!m) continue;
-    ids = ids.concat(shuffle(m.fragen.filter((q) => !p.klausur.nurEinfach || !q.mehrfach).map((q) => q.id)).slice(0, t.anzahl));
+    ids = ids.concat(shuffle(m.fragen.filter((q) => (!p.klausur.nurEinfach || !q.mehrfach) && !gemeldet(q.id)).map((q) => q.id)).slice(0, t.anzahl));
   }
   return ids;
 }

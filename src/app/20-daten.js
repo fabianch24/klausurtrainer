@@ -13,7 +13,10 @@ const gelernt = (e) => !!e && e.s > 0;
 const karteFaellig = (e) => gelernt(e) && tagNr(jetzt()) >= tagNr(e.t + ABSTAND_KARTEN[Math.min(e.s, 6)] * TAG);
 
 /* ---------- Zustand ---------- */
-function leer() { return { fragen: {}, karten: {}, lekt: {}, verlauf: [], reset: {}, vreset: {} }; }
+function leer() { return { fragen: {}, karten: {}, lekt: {}, verlauf: [], reset: {}, vreset: {}, meldungen: {} }; }
+// Gemeldete Aufgaben (ab 5.38): kommen nicht mehr dran und zählen nicht mit, bis die Meldung zurückgenommen ist
+const gemeldet = (id) => { const m = S.prog.meldungen && S.prog.meldungen[id]; return !!(m && !m.weg); };
+const ungemeldet = (ids) => ids.filter((id) => !gemeldet(id));
 function leerProfil() { return { tage: {}, ziel: 60, zielT: 0, abz: {}, rek: {} }; }
 const GID = (() => { let g = ls.get("kt-gid", null); if (!g) { g = Math.random().toString(36).slice(2, 8); ls.set("kt-gid", g); } return g; })();
 const S = {
@@ -97,18 +100,17 @@ function bisText(datum) {
 }
 function standEinheit(E) {
   let ok = 0;
-  const n = E.karten.length + E.fragen.length + E.aussagen.length;
-  for (const id of E.karten) if (gelernt(S.prog.karten[id])) ok++;
-  for (const id of E.fragen) if (frageSicher(S.prog.fragen[id])) ok++;
-  for (const id of E.aussagen) if (frageSicher(S.prog.fragen[id])) ok++;
+  const ka = ungemeldet(E.karten), fr = ungemeldet([...E.fragen, ...E.aussagen]), n = ka.length + fr.length;
+  for (const id of ka) if (gelernt(S.prog.karten[id])) ok++;
+  for (const id of fr) if (frageSicher(S.prog.fragen[id])) ok++;
   const fertig = E.lektionen.filter((l) => lektFertig(E, l)).length;
   return { ok, n, fertig, lektionen: E.lektionen.length, anteil: n ? ok / n : E.lektionen.length ? fertig / E.lektionen.length : 0 };
 }
 function standPruefung(p) {
   const st = { kFaellig: [], fOffen: [], fFaellig: [], kGelernt: 0, kGesamt: 0, fSicher: 0, fGesamt: 0, lekt: 0, lektFertig: 0 };
   for (const E of einheitenVon(p)) {
-    for (const id of E.karten) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e)) st.kFaellig.push(id); } }
-    for (const id of [...E.fragen, ...E.aussagen]) {
+    for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e)) st.kFaellig.push(id); } }
+    for (const id of ungemeldet([...E.fragen, ...E.aussagen])) {
       const e = S.prog.fragen[id]; st.fGesamt++;
       if (frageSicher(e)) { st.fSicher++; if (frageFaellig(e)) st.fFaellig.push(id); } else if (frageOffen(e)) st.fOffen.push(id);
     }

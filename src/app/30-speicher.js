@@ -37,6 +37,7 @@ function mergeProg(a, b) {
     seen.add(k); out.verlauf.push(v);
   }
   out.verlauf = out.verlauf.slice(0, 60);
+  for (const src of [a, b]) for (const [id, m] of Object.entries(src.meldungen || {})) { const x = out.meldungen[id]; if (m && (!x || (m.t || 0) > (x.t || 0))) out.meldungen[id] = m; }
   return out;
 }
 function mergeProfil(a, b) {
@@ -74,6 +75,7 @@ async function holen(store) {
     const body = d.data || {};
     if (d.id === "verlauf") { remote.verlauf = Array.isArray(body.eintraege) ? body.eintraege : []; remote.vreset = body.vreset || {}; }
     else if (d.id === "profil") rProfil = mergeProfil(leerProfil(), body);
+    else if (d.id === "meldungen") remote.meldungen = body.eintraege || {};
     else if (d.id.startsWith("fortschritt-")) {
       const mid = d.id.slice("fortschritt-".length);
       remote.reset[mid] = body.reset || 0;
@@ -96,24 +98,26 @@ function hochladen(store, { remote, rProfil }) {
   for (const [mid, t] of Object.entries(S.prog.reset)) if (t > (remote.reset[mid] || 0)) mods.add(mid);
   const bekannt = new Set(remote.verlauf.map((v) => v.ts + "|" + v.titel));
   const verlaufNeu = S.prog.verlauf.some((v) => !bekannt.has(v.ts + "|" + v.titel)) || Object.entries(S.prog.vreset).some(([k, t]) => t > (remote.vreset[k] || 0));
+  const meldNeu = Object.entries(S.prog.meldungen || {}).some(([id, m]) => !remote.meldungen[id] || (m.t || 0) > (remote.meldungen[id].t || 0));
   lokalSichern();
-  return schreibeDocs(store, [...mods], verlaufNeu, stabil(S.profil) !== stabil(rProfil));
+  return schreibeDocs(store, [...mods], verlaufNeu, stabil(S.profil) !== stabil(rProfil), meldNeu);
 }
 async function verbinde(store) {
   const stand = await holen(store);
   S.store = store; S.speicher = store.art;
   schreibKette = schreibKette.then(() => hochladen(store, stand));
 }
-function speichern(mods, mitVerlauf, mitProfil) {
+function speichern(mods, mitVerlauf, mitProfil, mitMeldungen) {
   lokalSichern();
   const store = S.store; if (!store) return;
   schreibKette = schreibKette.then(async () => {
     // Liegt der letzte Abgleich länger zurück, erst den Online-Stand holen. So überschreibt ein lange offenes Gerät nichts Neueres.
     if (Date.now() - letzterAbgleich > 90000) { try { await holen(store); lokalSichern(); } catch (e) {} }
-    await schreibeDocs(store, mods, mitVerlauf, mitProfil);
+    await schreibeDocs(store, mods, mitVerlauf, mitProfil, mitMeldungen);
   });
 }
-async function schreibeDocs(store, mods, mitVerlauf, mitProfil) {
+const meldungenSichern = () => speichern([], false, false, true);
+async function schreibeDocs(store, mods, mitVerlauf, mitProfil, mitMeldungen) {
   const auftraege = [];
   for (const mid of new Set(mods)) {
     if (!mid) continue;
@@ -124,6 +128,7 @@ async function schreibeDocs(store, mods, mitVerlauf, mitProfil) {
   }
   if (mitVerlauf) auftraege.push(["verlauf", { eintraege: S.prog.verlauf, vreset: S.prog.vreset }]);
   if (mitProfil) auftraege.push(["profil", S.profil]);
+  if (mitMeldungen) auftraege.push(["meldungen", { eintraege: S.prog.meldungen || {} }]);
   for (const [id, body] of auftraege) await schreibe(store, id, body);
   if (mitProfil && store.art === "google") profilVeroeffentlichen(); // öffentliches Profil mitziehen (oder löschen, wenn privat)
 }

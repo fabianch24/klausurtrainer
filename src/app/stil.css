@@ -293,6 +293,13 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .fb-titel .ic { width: 26px; height: 26px; }
 .fb-text { font-size: .95rem; }
 .fb-zeile { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+/* Melden und Verklickt (ab 5.38): leise Textknöpfe, Melden rechts */
+.fb-zeile [data-k="melden"] { margin-left: auto; color: var(--tinte-3); font-weight: 600; }
+.karte-melden { justify-content: flex-end; margin: -6px 0 0; }
+.melde-wahl { gap: 8px; }
+.melde-nein { align-self: center; }
+.melde-liste { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.melde-eintrag { display: flex; gap: 10px; align-items: center; }
 .folie { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-mono); font-size: .75rem; padding: 2px 8px; border-radius: 6px; background: var(--blatt-2); color: var(--tinte-2); border: 1.5px solid var(--linie); white-space: nowrap; }
 .art { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--fach); }
 .frage { font-family: var(--font-display); font-weight: 500; font-size: 1.22rem; line-height: 1.35; text-wrap: pretty; }

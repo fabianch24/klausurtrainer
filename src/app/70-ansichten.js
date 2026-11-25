@@ -394,6 +394,17 @@ function viewErfolge() {
 
 /* ---------- Profil ---------- */
 function schalter(an, onclick, k, name) { return h("button", { class: "schalter", role: "switch", "aria-checked": an ? "true" : "false", "aria-label": name, "data-k": k, onclick }); }
+// Gemeldete Aufgaben (ab 5.38): was gemeldet ist, mit Grund, Zurücknehmen bringt die Aufgabe zurück
+function meldungenListe() {
+  const offen = Object.entries(S.prog.meldungen || {}).filter(([, m]) => m && !m.weg).sort((a, b) => (b[1].t || 0) - (a[1].t || 0));
+  if (!offen.length) return null;
+  return h("details", { class: "blatt" }, h("summary", { "data-k": "meldungen" }, ic("info"), "Gemeldete Aufgaben · " + offen.length),
+    h("p", { class: "klein leise" }, "Diese Aufgaben kommen nicht mehr dran, bis Claude sie korrigiert hat."),
+    h("ul", { class: "melde-liste" }, offen.map(([id, m]) => { const it = S.items[id], d = it && it.d;
+      return h("li", { class: "melde-eintrag" }, h("div", { class: "dehn stapel", style: "gap:2px" }, h("span", { class: "klein" }, d ? inline(d.frage || d.text || d.vorne) : (m.x || id)),
+        h("span", { class: "mini leise" }, (MELDE_GRUND[m.g] || m.g) + " · " + new Date(m.t).toLocaleDateString("de-DE"))),
+        knopf("Zurücknehmen", () => meldungZuruecknehmen(id), "meldung-weg-" + id, "klein zweit")); })));
+}
 function viewProfil() {
   const zeile = (titel, text, ctrl) => h("div", { class: "einstellung" }, h("div", { class: "dehn stapel", style: "gap:1px" }, h("span", { class: "fett" }, titel), text ? h("span", { class: "klein leise" }, text) : null), ctrl);
   const aktuell = ZIELE.find((z) => z[0] === S.profil.ziel) || ZIELE[1];
@@ -410,6 +421,7 @@ function viewProfil() {
       zeile("Töne", "Kurze Klänge bei richtig, falsch und am Ende.", schalter(S.opt.toene, () => setzeOpt({ toene: !S.opt.toene }), "opt-toene", "Töne")),
       zeile("Erst überlegen", "Antworten bleiben verdeckt, bis du selbst nachgedacht hast.", schalter(S.opt.denken, () => setzeOpt({ denken: !S.opt.denken }), "opt-denken", "Erst überlegen")),
       IN_CLAUDE ? null : zeile("Aussehen", null, h("div", { class: "segment", role: "group", "aria-label": "Aussehen" }, [["system", "Auto"], ["hell", "Heft"], ["dunkel", "Tafel"]].map(([v, t]) => h("button", { "data-k": "thema-" + v, "aria-pressed": S.opt.thema === v ? "true" : "false", onclick: () => setzeOpt({ thema: v }) }, t))))),
+    meldungenListe(),
     h("details", { class: "blatt" }, h("summary", { "data-k": "warum" }, ic("lampe"), "Warum die App so lernt"),
       h("ul", { class: "klein" },
         h("li", null, h("strong", null, "Abrufen statt lesen. "), "Selbsttesten und verteiltes Wiederholen bringen am meisten, Markieren und Wiederlesen wenig (Dunlosky et al., 2013)."),

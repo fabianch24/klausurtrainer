@@ -7,6 +7,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   zeigeAufgabe: (id) => { S.lektion = null; S.ergebnis = null; starteLektion({ pid: (S.index.pruefungen || [])[0].id, titel: "Layout", art: "test", schritte: [schritt(id)] }); },
   zeigePaare: (ids) => { S.lektion = null; S.ergebnis = null; starteLektion({ pid: (S.index.pruefungen || [])[0].id, titel: "Layout", art: "test", schritte: [paarSchritt(ids)] }); },
   levelUp: (n) => { S.levelUp = n; render(); },
+  lektionSchritte, standPruefung, // Melden (tests/praktisch_test.js)
   aufNeues: () => aufNeuesPruefen(true),
   gd: { gdMerge, gdOrdnen, gdTeile, gdFachFarben, gdVorlesung }, // Gedächtnis-Ordnung (tests/test5.js)
   lernpaket: lernpaketText,

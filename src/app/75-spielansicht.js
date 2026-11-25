@@ -33,7 +33,15 @@ function zeichneLektion() {
     fussIn.replaceChildren(knopf("Weiterlernen", () => { L.fragtZu = false; zeichneLektion(); }, "l-bleiben", "breit"), knopf("Beenden", () => beendeLektion(true), "l-zu-ja", "breit zweit"));
     return;
   }
+  if (L.meldet) {
+    fussBox.className = "spiel-fuss";
+    mitte.replaceChildren(h("div", { class: "nachfrage" }, h("h2", null, "Was stimmt nicht?"), h("p", { class: "leise" }, "Die Aufgabe kommt dann nicht mehr dran. Claude sieht die Meldung und korrigiert sie.")));
+    fussIn.replaceChildren(h("div", { class: "stapel melde-wahl" }, ...Object.entries(MELDE_GRUND).map(([g, t]) => knopf(t, () => melden(g), "melden-" + g, "breit zweit")),
+      h("button", { class: "text-knopf melde-nein", "data-k": "melden-nein", onclick: () => { L.meldet = false; zeichneLektion(); } }, "Abbrechen")));
+    return;
+  }
   const { typ, d } = st.typ === "p" ? { typ: "p", d: null } : S.items[st.id];
+  const meldeKnopf = () => h("button", { class: "text-knopf klein", "data-k": "melden", onclick: () => { L.meldet = true; zeichneLektion(); } }, "Melden");
   const kopf = (icon, text) => h("div", { class: "art" }, ic(icon), text);
   const teile = [], fussTeile = [];
   if (typ === "k") {
@@ -43,7 +51,7 @@ function zeichneLektion() {
         h("div", { class: "ecke" }, h("span", { class: "mini leiser" }, st.offen ? folieChip(d, true) : "Erst erinnern"), st.ziel > 1 ? h("span", { class: "punkte3", title: st.ok + " von " + st.ziel + " mal gewusst" }, Array.from({ length: st.ziel }, (_, i) => h("i", { class: i < st.ok ? "an" : "" }))) : null),
         inline(d.vorne, "div", "vorne"), st.offen ? h("div", { class: "hinten" }, hinten, fundstelle(d).zusatz ? h("p", { class: "mini leise zusatz" }, fundstelle(d).zusatz + ".") : null) : null));
     if (!st.offen) fussTeile.push(knopf("Aufdecken", aufdecken, "aufdecken", "gross breit"));
-    else fussTeile.push(h("div", { class: "bewertung" },
+    else fussTeile.push(h("div", { class: "fb-zeile karte-melden" }, meldeKnopf()), h("div", { class: "bewertung" },
       knopf(["Nicht gewusst", h("small", null, "1")], () => bewerte(0), "r0", "rot"), knopf(["Unsicher", h("small", null, "2")], () => bewerte(1), "r1", "gelb"), knopf(["Gewusst", h("small", null, "3")], () => bewerte(2), "r2", "gruen")));
   } else if (typ === "f") {
     teile.push(kopf("ziel", d.mehrfach ? "Kreuze alle zutreffenden an" : st.wdh ? "Nochmal" : "Was trifft zu?"));
@@ -83,7 +91,8 @@ function zeichneLektion() {
     fussTeile.push(h("div", { class: "fb", "data-k": "fb", "data-ok": fb.ok ? "1" : "0" },
       h("div", { class: "fb-titel" }, ic(fb.ok ? "check" : "x"), fb.geraten ? "Als geraten gemerkt" : fb.text, fb.ok && fb.xp ? h("span", { class: "marker" }, "+" + fb.xp + " XP") : null),
       loesung, d.erklaerung ? inline(d.erklaerung, "div", "fb-text") : null,
-      h("div", { class: "fb-zeile" }, folieChip(d), fb.ok && !st.wdh && !fb.geraten ? h("button", { class: "text-knopf klein", "data-k": "geraten", onclick: geratenMarkieren }, "War geraten") : null)),
+      h("div", { class: "fb-zeile" }, folieChip(d), fb.ok && !st.wdh && !fb.geraten ? h("button", { class: "text-knopf klein", "data-k": "geraten", onclick: geratenMarkieren }, "War geraten") : null,
+        !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null, meldeKnopf())),
       knopf("Weiter", weiter, "weiter", "gross breit " + (fb.ok ? "gruen" : "rot")));
   }
   mitte.replaceChildren(...teile.filter(Boolean)); fussIn.replaceChildren(...fussTeile.filter(Boolean));
@@ -179,7 +188,7 @@ document.addEventListener("keydown", (e) => {
   const t = e.target;
   if (e.ctrlKey || e.metaKey || e.altKey || (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
   const L = S.lektion, K = S.klausur, aufKnopf = t && t.tagName === "BUTTON", zahl = /^[1-6]$/.test(e.key) ? Number(e.key) - 1 : -1;
-  if (L && !L.fragtZu) {
+  if (L && !L.fragtZu && !L.meldet) {
     const st = akt(); if (!st) return;
     if (L.fb) { if (e.key === "Enter" && !aufKnopf) { e.preventDefault(); weiter(); } return; }
     if (st.typ === "k") {

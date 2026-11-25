@@ -24,5 +24,6 @@ if [ "$ART" = "voll" ]; then
   node tests/tag_test.js "$B"
   node tests/bewegung_test.js "$B" # Bildschirmwechsel, Himmel und Auftritt (ab 5.33)
   node tests/puter_test.js # Claude und ChatGPT über Puter (ab 5.34)
+  node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
 fi
 echo "Alle Prüfungen bestanden ($ART)."
