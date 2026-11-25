@@ -1,0 +1,457 @@
+{
+ "meta": {
+  "nr": 2,
+  "titel": "Ziele und Funktionen des Mathematikunterrichts",
+  "datum": "19.10.2026",
+  "datei": "G1 Arithmetik/Vorlesungen/02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
+  "folien": 83,
+  "erstellt": "2026-11-25",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "gemini-3.5-flash-lite"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Aufgabenfeld der Mathematikdidaktik\nDie **Mathematikdidaktik** erforscht und entwickelt das Lernen und Lehren von Mathematik in allen Altersstufen inklusive Voraussetzungen, Zielsetzungen und Rahmenbedingungen (F3). Erkenntnisgegenstand sind Erkenntnisprozesse, die zu mathematischer Erkenntnis führen (F4).\n\n### Lerntheoretische Perspektiven\n- **Abbildende (behavioristische) Sicht**: Wissen wird durch Lehrende auf passiv Lernende übertragen (Empirismus). Kleinschrittigkeit, Vermeidung von Fehlern (F21–22).\n- **Konstruktivistische Sicht**: Wissen wird in Eigentätigkeit aktiv konstruiert (F21, F24). Lernen basiert auf Assimilation (Anpassung von Objekten an bestehende Schemata) und Akkommodation (Veränderung des Schemas bei Widerständen) nach Piaget (F26). Fehler gelten als normale Entwicklungs-Etappen (F29).\n- **Interaktionsbasierte Sicht**: Mathematische Bedeutungen werden in der Interaktion mit anderen kollektiv ausgehandelt (F30).\n\n:::vergleich Vorstellungen nach vom Hofe (F27)\n# Grundvorstellungen\n- Präskriptive Kategorien\n- Standardinterpretationen\n- Was gelernt werden soll\n# Individuelle Vorstellungen\n- Deskriptive Kategorien\n- Tatsächliche Vorstellungen der Kinder\n- Können fehlerhaft/nicht tragfähig sein\n:::\n\n### Grunderfahrungen nach Winter (1996)\n- **Anwendungsorientierung**: Mathematik als Werkzeug zur Alltagsbewältigung (F32, F33).\n- **Strukturorientierung**: Mathematik als Wissenschaft der Muster und Strukturen (F32, F34).\n- **Problemorientierung**: Erwerb überfachlicher Problemlösefähigkeiten durch heuristische Strategien (F32, F35).\n\n### Bildungsstandards und Kompetenzen (KMK 2022)\n- **Prozessbezogene Kompetenzen**: Problemlösen, Mathematisch Kommunizieren, Mathematisch Argumentieren, Mathematisch Darstellen, Mathematisch Modellieren, Mit mathematischen Objekten und Werkzeugen arbeiten (F41–45).\n- **Inhaltsbezogene Leitideen**: Zahl und Operation, Größen und Messen, Raum und Form, Daten und Zufall, Muster, Strukturen, funktionaler Zusammenhang (F46–51).\n\n### Didaktische Prinzipien\n- **Operatives Prinzip**: Handlung an konkreten Objekten; Operationen müssen *reversibel*, *kompositionsfähig* und *assoziativ* sein (F69, F71).\n- **E-I-S-Prinzip (Bruner)**: Drei Repräsentationsmodi – **E**naktiv (handelnd), **I**konisch (bildlich), **S**ymbolisch (Formal-/Sprachzeichen) (F74–75).\n- **Spiralprinzip & Fundamentale Ideen**: Inhalte werden auf verschiedenen Niveaustufen wiederholt aufgegriffen und erweitert (F79–80).",
+ "karten": [
+  {
+   "id": "g1-v2-k01",
+   "vl": 2,
+   "vorne": "Was ist der Erkenntnisgegenstand der Mathematikdidaktik?",
+   "hinten": "Erkenntnisprozesse, die zu mathematischer Erkenntnis führen.",
+   "folie": 4
+  },
+  {
+   "id": "g1-v2-k02",
+   "vl": 2,
+   "vorne": "Welche zwei erkenntnistheoretischen Prinzipien nennt von Glasersfeld (1989)?",
+   "hinten": "1. Wissen wird aktiv aufgebaut, nicht passiv empfangen. 2. Kognition ist adaptiv und dient der Organisation der Erfahrungswelt.",
+   "folie": 25
+  },
+  {
+   "id": "g1-v2-k03",
+   "vl": 2,
+   "vorne": "Wie unterscheidet die Didaktik Grundvorstellungen von individuellen Vorstellungen?",
+   "hinten": "Grundvorstellungen sind präskriptive Standardinterpretationen; individuelle Vorstellungen sind deskriptive Realkonstruktionen der Kinder.",
+   "folie": 27
+  },
+  {
+   "id": "g1-v2-k04",
+   "vl": 2,
+   "vorne": "Was bedeutet Assimilation nach Piaget?",
+   "hinten": "Die Anpassung von Objekten oder Wahrnehmungen an bereits vorhandene kognitive Schemata.",
+   "folie": 26,
+   "paar": [
+    "Was bedeutet Assimilation nach Piaget?",
+    "Die Anpassung von Objekten oder Wahrnehmungen an bereits vorhandene kognitive Schemata."
+   ]
+  },
+  {
+   "id": "g1-v2-k05",
+   "vl": 2,
+   "vorne": "Was bedeutet Akkommodation nach Piaget?",
+   "hinten": "Die Veränderung eines kognitiven Schemas als Anpassung an spezielle Widerstände der Umwelt.",
+   "folie": 26
+  },
+  {
+   "id": "g1-v2-k06",
+   "vl": 2,
+   "vorne": "Auf welcher Ebene kann eine Lehrkraft im lernpsychologischen Modell direkt Einfluss nehmen?",
+   "hinten": "Nur auf die Erfahrungen mit der Umwelt (z. B. Lernangebote gestalten).",
+   "folie": 28
+  },
+  {
+   "id": "g1-v2-k07",
+   "vl": 2,
+   "vorne": "Welche drei Grunderfahrungen formuliert Winter (1996)?",
+   "hinten": "Anwendungsorientierung, Strukturorientierung und Problemorientierung.",
+   "folie": 32
+  },
+  {
+   "id": "g1-v2-k08",
+   "vl": 2,
+   "vorne": "Welche vier Schritte bilden den vereinfachten Modellierungskreislauf?",
+   "hinten": "Erfassen -> Mathematisieren -> Lösen -> Interpretieren und Validieren.",
+   "folie": 44
+  },
+  {
+   "id": "g1-v2-k09",
+   "vl": 2,
+   "vorne": "Nenne die 5 inhaltsbezogenen Leitideen der KMK Bildungsstandards.",
+   "hinten": "Zahl und Operation, Größen und Messen, Raum und Form, Daten und Zufall, Muster, Strukturen, funktionaler Zusammenhang.",
+   "folie": 46
+  },
+  {
+   "id": "g1-v2-k10",
+   "vl": 2,
+   "vorne": "Nenne die 6 prozessbezogenen Kompetenzbereiche nach KMK (2022).",
+   "hinten": "Problemlösen, Kommunizieren, Argumentieren, Darstellen, Modellieren, Mit Objekten/Werkzeugen arbeiten.",
+   "folie": "41–45"
+  },
+  {
+   "id": "g1-v2-k11",
+   "vl": 2,
+   "vorne": "Wofür steht die Abkürzung E-I-S nach Jerome Bruner?",
+   "hinten": "Enaktive, Ikonische und Symbolische Repräsentation.",
+   "folie": 74
+  },
+  {
+   "id": "g1-v2-k12",
+   "vl": 2,
+   "vorne": "Was fordert das Operative Prinzip nach Schipper (2009)?",
+   "hinten": "Herausbildung geistiger Operationen, die reversibel, kompositionsfähig und assoziativ sind.",
+   "folie": 71
+  },
+  {
+   "id": "g1-v2-k13",
+   "vl": 2,
+   "vorne": "Was versteht man unter Reversibilität im Operativen Prinzip?",
+   "hinten": "Eine Handlung/Operation kann wieder rückgängig gemacht bzw. umgekehrt werden (z. B. 4+3=7, Umkehrung: 7-4=3).",
+   "folie": 71
+  },
+  {
+   "id": "g1-v2-k14",
+   "vl": 2,
+   "vorne": "Was versteht man unter Kompositionsfähigkeit im Operativen Prinzip?",
+   "hinten": "Teilhandlungen bzw. Operationen lassen sich zu ganzen Operationssystemen zusammensetzen.",
+   "folie": 71
+  },
+  {
+   "id": "g1-v2-k15",
+   "vl": 2,
+   "vorne": "Was zeichnet eine „Fundamentale Idee“ nach Winter aus?",
+   "hinten": "Starker Wirklichkeitsbezug, hoher Beziehungsreichtum und kontinuierliche Ausbaubarkeit im Spiralcurriculum.",
+   "folie": 79
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v2-f01",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Eine Lehrkraft erklärt einen Rechenschritt dreimal sehr ausführlich an der Tafel. Wenn die Kinder danach Fehler machen, lässt sie den Schritt exakt genauso nachahmen. Welcher Sichtweise auf das Lernen entspricht dieses Handeln?",
+   "antworten": [
+    "Abbildende (behavioristische) Sicht auf Lernen",
+    "Konstruktivistische Sicht auf Lernen",
+    "Interaktionistische Sicht auf Lernen",
+    "Kognitiv-systemische Sicht auf Lernen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Verteilung von Wissen als Abbildungsprozess durch wiederholtes Erklären und Nachahmen entspricht der behavioristischen Sichtweise (F21–22). Konstruktivistisch wäre das Ermöglichen eigener Konstruktionen.",
+   "folie": "21–22"
+  },
+  {
+   "id": "g1-v2-f02",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Ein Kind rechnet die Aufgabe $543 - 490$ aus, indem es die Differenz zu $553 - 500$ verändert und $53$ erhält. Auf welche Grunderfahrung nach Winter (1996) stützt sich die zugrundeliegende Unterrichtsaufgabe?",
+   "antworten": [
+    "Strukturorientierung",
+    "Anwendungsorientierung",
+    "Problemorientierung",
+    "Umweltorientierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aufgabe und Muster zur Konstanz der Differenz betreffen die Mathematik als Wissenschaft der Muster und Strukturen und entsprechen damit der Strukturorientierung (F34).",
+   "folie": 34
+  },
+  {
+   "id": "g1-v2-f03",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Fabian fordert seine Grundschulklasse auf: „Löst die Aufgabe $8 + 7$. Nutzt Plättchen im Zwanzigerfeld, zeichnet euer Vorgehen auf und schreibt am Ende die passende Plus-Aufgabe auf.“ Welches Prinzip setzt Fabian hier direkt um?",
+   "antworten": [
+    "Das E-I-S-Prinzip (Auswahl grundlegender Darstellungsweisen)",
+    "Das Prinzip der durchgängigen Sprachbildung",
+    "Die reine Akkommodation nach Piaget",
+    "Das Prinzip des formal-operativen Denkens"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Wechsel zwischen Legen (enaktiv), Zeichnen (ikonisch) und Aufschreiben (symbolisch) entspricht dem E-I-S-Prinzip nach Bruner (F74–75).",
+   "folie": "74–75"
+  },
+  {
+   "id": "g1-v2-f04",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Auf einer Sachaufgabe steht: „Eine Schulklasse plant einen Ausflug. Der Bus kostet 180 €, der Eintritt pro Kind 3 €. Berechne die Gesamtkosten für 20 Kinder und prüfe, ob das Budget von 250 € reicht.“ Welche prozessbezogene Kompetenz steht hier im Zentrum?",
+   "antworten": [
+    "Mathematisch Modellieren",
+    "Mathematisch Argumentieren",
+    "Mit mathematischen Werkzeugen arbeiten",
+    "Raum und Form"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Entnehmen von Daten aus einer Sachsituation, Übersetzung in ein Modell und Prüfen am Kontext ist der Modellierungskreislauf (F44).",
+   "folie": 44
+  },
+  {
+   "id": "g1-v2-f05",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Ein Schüler hält die Aussage „$4 + 3 = 7$“ für richtig, weiß aber nicht, dass daraus auch $7 - 4 = 3$ folgt. Welche Eigenschaft einer Operation nach dem Operativen Prinzip fehlt der Vorstellung des Schülers noch?",
+   "antworten": [
+    "Reversibilität",
+    "Kompositionsfähigkeit",
+    "Assoziativität",
+    "Assimilation"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Reversibilität bezeichnet die Fähigkeit, Operationen umzudrehen bzw. als Umkehroperation zu begreifen (F71).",
+   "folie": 71
+  },
+  {
+   "id": "g1-v2-f06",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "In einer Aufgabe legen Grundschulkinder mit Plättchen Musterfolgen (z. B. $n^2 + (2n-1)$) und beschreiben, wie die Figur schrittweise wächst. Welche inhaltsbezogene Leitidee wird hier vorrangig bedient?",
+   "antworten": [
+    "Muster, Strukturen, funktionaler Zusammenhang",
+    "Größen und Messen",
+    "Daten und Zufall",
+    "Raum und Form"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Untersuchen von Zahlen- und Formenmustern sowie deren Gesetzmäßigkeiten gehört zur Leitidee „Muster, Strukturen, funktionaler Zusammenhang“ (F51).",
+   "folie": 51
+  },
+  {
+   "id": "g1-v2-f07",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Aussage trifft auf Grundvorstellungen im Vergleich zu individuellen Vorstellungen nach der Vorlesung zu?",
+   "antworten": [
+    "Grundvorstellungen sind normative/präskriptive Kategorien für das, was gelernt werden soll.",
+    "Grundvorstellungen sind die tatsächlich im Kopf des Kindes vorhandenen Fehlvorstellungen.",
+    "Individuelle Vorstellungen bezeichnen ausschließlich die verbindlichen Standards der KMK.",
+    "Grundvorstellungen lassen sich durch die Lehrkraft direkt im Gehirn des Kindes abbilden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Grundvorstellungen sind präskriptive Standardinterpretationen, während individuelle Vorstellungen deskriptiv erfassen, was sich Lernende tatsächlich vorstellen (F27).",
+   "folie": 27
+  },
+  {
+   "id": "g1-v2-f08",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Ein Kind löst ein Rätsel, indem es vom vorgegebenen Zielzustand rückwärts rechnet („Rückwärtsarbeiten“). Welcher Kategorie von Strategien lässt sich dieses Vorgehen zuordnen?",
+   "antworten": [
+    "Heuristische Strategien der Problemorientierung",
+    "Reine Abbildungsschemata",
+    "Algorithmen der Leitidee Daten und Zufall",
+    "Formale Beweisverfahren der Leitidee Raum und Form"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Rückwärtsarbeiten ist eine typische heuristische Strategie beim Problemlösen (F35).",
+   "folie": 35
+  },
+  {
+   "id": "g1-v2-f09",
+   "vl": 2,
+   "stufe": 1,
+   "frage": "Wer legt auf nationaler Ebene die Bildungsstandards für das Fach Mathematik im Primarbereich fest?",
+   "antworten": [
+    "Die Kultusministerkonferenz (KMK)",
+    "Das Bundesministerium für Bildung und Forschung (BMBF)",
+    "Die Grundschulkonferenz der Universitäten",
+    "Die einzelnen Grundschulen im Schulcurriculum"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Bildungsstandards werden bundesweit von der Kultusministerkonferenz (KMK) beschlossen (F38, F39).",
+   "folie": "38–39"
+  },
+  {
+   "id": "g1-v2-f10",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Konsequenz ergibt sich aus einer konstruktivistischen Sichtweise für den Umgang mit Schülerfehlern?",
+   "antworten": [
+    "Fehler sind als normale Etappen und Konstruktionen auf dem Weg zur richtigen Vorstellung zu verstehen.",
+    "Fehler müssen durch sofortige Kleinschrittigkeit umgehend vermieden werden.",
+    "Fehler beweisen, dass die Schülerin/der Schüler nicht aufmerksam zugehört hat.",
+    "Fehler entstehen nur, wenn die Lehrkraft falsche Abbildungen vermittelt hat."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Konstruktivismus entstehen Fehler bei der aktiven Auseinandersetzung mit Vorwissen und sind normale Entwicklungsstadien (F24, F29).",
+   "folie": "24–29"
+  },
+  {
+   "id": "g1-v2-f11",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Lukas lässt Kinder im Mathematikunterricht in Zweiergruppen prüfen, wo genau Figursteine aneinandergelegt werden können. Die Kinder diskutieren und einigen sich: „Anlegen ist überall möglich!“ Welcher lerntheoretischen Sicht entspricht dieser Prozess?",
+   "antworten": [
+    "Interaktionistische Sicht",
+    "Behavioristische Sicht",
+    "Formal-operative Sicht",
+    "Rein empiristische Sicht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "In der interaktionistischen Sicht werden Bedeutungen von mathematischen Inhalten kollektiv in der Interaktion ausgehandelt (F30).",
+   "folie": 30
+  },
+  {
+   "id": "g1-v2-f12",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Nach Piaget befindet sich ein Grundschulkind im Alter von 8 Jahren typischerweise in welchem Entwicklungsstadium?",
+   "antworten": [
+    "Konkret-operatives Stadium",
+    "Sensomotorisches Stadium",
+    "Prä-operatives Stadium",
+    "Formal-operatives Stadium"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das konkret-operative Stadium erstreckt sich etwa von 6 bis 11 Jahren (F68).",
+   "folie": 68
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v2-a01",
+   "vl": 2,
+   "text": "Didaktische Prinzipien bieten handlungsleitende Orientierungen, entlasten die Lehrkraft jedoch nicht von fachdidaktisch fundierten Entscheidungen.",
+   "wahr": true,
+   "erklaerung": "Didaktische Prinzipien geben Orientierung, sind aber keine dogmatischen Handlungsanweisungen und entlasten nicht von der eigenen Verantwortung (F56).",
+   "folie": 56
+  },
+  {
+   "id": "g1-v2-a02",
+   "vl": 2,
+   "text": "Im behavioristischen Lernverständnis gilt das Wissen als ein vom Lernenden aktiv konstruiertes Gebilde.",
+   "wahr": false,
+   "erklaerung": "Im Behaviorismus wird Wissen passiv durch Abbildung vom Lehrenden auf den Lernenden übertragen; die aktive Konstruktion gehört zum Konstruktivismus (F21–22).",
+   "folie": "21–22"
+  },
+  {
+   "id": "g1-v2-a03",
+   "vl": 2,
+   "text": "Das Erzeugen kognitiver Konflikte gilt in der konstruktivistischen Didaktik als zentrale Strategie zur Anregung von Akkommodationsprozessen.",
+   "wahr": true,
+   "erklaerung": "Kognitive Konflikte decken die Unzulänglichkeit bisheriger Schemata auf und regen zur Akkommodation an (F28–29).",
+   "folie": "28–29"
+  },
+  {
+   "id": "g1-v2-a04",
+   "vl": 2,
+   "text": "Das Spiralprinzip besagt, dass mathematische Inhalte im Unterricht nur ein einziges Mal abschließend behandelt werden sollen.",
+   "wahr": false,
+   "erklaerung": "Das Spiralprinzip sieht vor, dass fundamentale Ideen auf zunehmend höherem Niveau und strukturierter wiederholt und vertieft werden (F79).",
+   "folie": 79
+  },
+  {
+   "id": "g1-v2-a05",
+   "vl": 2,
+   "text": "Die KMK-Bildungsstandards gliedern den Mathematikunterricht in prozessbezogene und inhaltsbezogene Kompetenzbereiche.",
+   "wahr": true,
+   "erklaerung": "Die Bildungsstandards unterscheiden und verknüpfen prozessbezogene Kompetenzen und inhaltsbezogene Leitideen (F39, F41, F46).",
+   "folie": 39
+  },
+  {
+   "id": "g1-v2-a06",
+   "vl": 2,
+   "text": "Nach Ernst von Glasersfeld dient Kognition der Entdeckung einer objektiven, ontologischen Realität.",
+   "wahr": false,
+   "erklaerung": "Von Glasersfeld betont, dass Kognition der Organisation der Erfahrungswelt dient und *nicht* der Entdeckung einer ontologischen Realität (F25).",
+   "folie": 25
+  },
+  {
+   "id": "g1-v2-a07",
+   "vl": 2,
+   "text": "Die ikonische Repräsentationsepene nach Bruner beinhaltet das Handeln mit konkretem Material wie Holzplättchen.",
+   "wahr": false,
+   "erklaerung": "Das Handeln mit Material ist die *enaktive* Ebene. Die *ikonische* Ebene ist bildlich/zeichnerisch (F74–75).",
+   "folie": "74–75"
+  },
+  {
+   "id": "g1-v2-a08",
+   "vl": 2,
+   "text": "Das Operative Prinzip betont die Beobachtung der Wirkungen von Operationen auf Objekte („Was passiert mit ..., wenn ...?“).",
+   "wahr": true,
+   "erklaerung": "Das Operative Prinzip untersucht genau die Operationen, deren Eigenschaften und die Wirkungen der Operationen (F69).",
+   "folie": 69
+  },
+  {
+   "id": "g1-v2-a09",
+   "vl": 2,
+   "text": "Prozessbezogene Kompetenzen sind weniger wichtig als inhaltsbezogene Kompetenzen und dienen nur als Ergänzung.",
+   "wahr": false,
+   "erklaerung": "Prozessbezogene Kompetenzen sind eng mit den Inhalten verzahnt und (mindestens) genauso wichtig (F41).",
+   "folie": 41
+  },
+  {
+   "id": "g1-v2-a10",
+   "vl": 2,
+   "text": "Nach Winter (1996) gehört der Erwerb heuristischer Fähigkeiten zur Grunderfahrung der Problemorientierung.",
+   "wahr": true,
+   "erklaerung": "Heuristische Strategien (wie Skizzen anfertigen oder Rückwärtsarbeiten) bilden das Kernelement der Problemorientierung (F32, F35).",
+   "folie": "32–35"
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v2-r01",
+   "vl": 2,
+   "frage": "In welcher Reihenfolge verlaufen die Stadien der kognitiven Entwicklung nach Jean Piaget?",
+   "schritte": [
+    "Sensomotorisches Stadium",
+    "Prä-operatives Stadium",
+    "Konkret-operatives Stadium",
+    "Formal-operatives Stadium"
+   ],
+   "erklaerung": "Die Stadien bauen altersbedingt aufeinander auf: Sensomotorisch (0–1,5 J.), Prä-operativ (1,5–6 J.), Konkret-operativ (6–11 J.), Formal-operativ (ab ca. 12 J.) (F68).",
+   "folie": 68
+  },
+  {
+   "id": "g1-v2-r02",
+   "vl": 2,
+   "frage": "In welcher Abfolge verläuft der vereinfachte Modellierungskreislauf?",
+   "schritte": [
+    "Erfassen",
+    "Mathematisieren",
+    "Lösen",
+    "Interpretieren und Validieren"
+   ],
+   "erklaerung": "Ausgehend vom Erfassen des Sachproblems wird dieses mathematisiert, im Modell gelöst und die Lösung anschließend am Realkontext interpretiert und validiert (F44).",
+   "folie": 44
+  }
+ ]
+}

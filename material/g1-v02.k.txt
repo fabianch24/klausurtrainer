@@ -1,0 +1,1677 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V02: Ziele und Funktionen des Mathematikunterrichts
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+19. Oktober 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und Leoci)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Herzlich willkommen in der ersten inhaltlichen Sitzung G1-A
+
+ Wofür ist die Mathematikdidaktik zuständig?
+
+ „Das Aufgabenfeld der Mathematikdidaktik ist
+ die Erforschung und Entwicklung des Lernens und Lehrens von
+ Mathematik
+ in allen Altersstufen einschließlich ihrer Voraussetzungen, Zielsetzungen
+ und Rahmenbedingungen.“ (Wittmann 1992, S. 56)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Lerntheoretischer Hintergrund: Was ist Mathematikdidaktik?
+
+ „Im Gegensatz zur MATHEMATIK denkt, handelt und kommuniziert die Mathematikdidaktik nicht mathematisch, sondern sie ist die
+ Wissenschaft, die darauf reflektiert, was eigentlich genau vor sich geht, wenn mathematisch gedacht, gehandelt oder kommuniziert wird.“
+ (Lensing, 2021, S. 12)
+ Erkenntnisgegenstand der Mathematikdidaktik: Erkenntnisprozesse, die zu mathematischer Erkenntnis führen
+ Erkenntnismittel der Mathematikdidaktik: Lerntheorien, Forschungsmethoden, Beobachtungen, Modelle, Messungen, usw.
+
+ Mathematik
+
+ Mathematikdidaktik Lern- & Entwicklungs-
+ und ihre Bezugsdisziplinen Mathematikdidaktik Pädagogik,
+ psychologie, Soziologie,
+ Allgemeine Didaktik
+ Epistemologie, Semiotik
+ Unterrichtspraxis,
+ Schulwirklichkeit
+ Typische Fragen der Mathematikdidaktik sind:
+ • Wie lernen Kinder Mathematik? Welche Herausforderungen gibt es? Welche Vorerfahrungen bringen sie mit? (analytischer Blick)
+ • Was sind zentrale mathematische Inhalte und wie bauen sie sinnstiftend über die verschiedenen Schuljahre hinweg aufeinander auf?
+ analytisch-konstruktiver Blick)
+ • Wie müssen Lehr-Lern-Arrangements gestaltet und durch die Lehrkraft begleitet werden? (konstruktiver Blick)
+ …
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Überblick über diesen Foliensatz
+
+ • Lerntheoretischer Hintergrund
+ Verschiedene Perspektiven auf Mathematiklernen
+
+ • Ziele des Mathematikunterrichts
+ Was ist guter Mathematikunterricht?
+
+ • Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ • Didaktische Prinzipien für den Mathematikunterricht der Grundschule
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Überblick über diesen Foliensatz
+
+ • Lerntheoretischer Hintergrund
+ Verschiedene Perspektiven auf Mathematiklernen
+
+ • Ziele des Mathematikunterrichts
+ Was ist guter Mathematikunterricht?
+
+ • Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ • Didaktische Prinzipien für den Mathematikunterricht der Grundschule
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Lerntheoretischer Hintergrund
+
+ Ausgewählte Theorien zum
+ mathematischen Lernen:
+
+ Wie funktioniert
+ Mathematiklernen?
+
+ Figurierte Zahlen mit selbstkonstruierter Regel:
+ • gerade (An-)Zahlen zwei Reihen
+ • ungerade (An-)Zahlen nur eine Reihe
+
+ (Huth & Billion, 2024)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Lerntheoretischer Hintergrund
+
+ Es gibt verschiedene Theorien zum mathematischen Lernen
+ Auswahl:
+
+ • Lernen als Abbilden
+
+ • Lernen als Konzeptentwicklung
+
+ • Lernen als aktives Konstruieren
+
+ • Lernen in Interaktion mit anderen
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Wie lernt man eigentlich?
+ „Wissensdurst“
+ „Nürnberger Trichter“
+
+ Reklamemarke aus dem Jahr 1910
+ (Leuven, aufgestellt 1975)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 9
+
+## F10
+Lerntheoretische Grundlagen
+
+ Lernen als Abbilden?
+
+ (Darstellung aus vom Hofe 2001, S. 4)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Wie lernt man eigentlich?
+ Sprachliche Spuren all dieser Bilder von Lernen
+
+ Welche fallen Ihnen ein?
+
+ Wissensdurst eintrichtern
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Einschub: Etwas Lerntheorie
+
+ https://uol.de/biodidaktik/forschung/didaktische-rekonstruktion
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Einschub: Etwas Lerntheorie
+
+ Zwei Freunde, eine Kaulquappe und eine Plötze, wachsen zusammen in einem Teich auf.
+ Eines Tages ist es soweit, dass der Frosch den Teich verlässt und in die weite Welt aufbricht.
+ Nach längerer Zeit kehrt er zu seinem Freund in den Teich zurück:
+ „Wo bist Du gewesen?“ fragte der Fisch aufgeregt.
+ „Ich bin an Land gewesen“, sagte der Frosch. „Ich bin überall herumgehüpft, und ich habe ganz seltsame
+ Sachen gesehen.“
+
+ „Was denn?“ fragte der Fisch.
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F14
+Einschub: Etwas Lerntheorie
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F15
+Einschub: Etwas Lerntheorie
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+ „Kühe! Sie haben vier Beine, ...
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F16
+Einschub: Etwas Lerntheorie
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+ „Kühe! Sie haben vier Beine, Hörner, ...
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F17
+Einschub: Etwas Lerntheorie
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+ „Kühe! Sie haben vier Beine, Hörner, fressen Gras ...
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F18
+Einschub: Etwas Lerntheorie
+ Lionni, Leo (1970):
+ Fisch ist Fisch.
+ Middelhauve:
+ Köln/München
+
+ „Kühe! Sie haben vier Beine, Hörner, fressen Gras,
+ haben schwarze Flecken und tragen rosa Säcke voller Milch.“
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F19
+Einschub: Etwas Lerntheorie
+
+ Optimale Lernende-Lehrkraftrelation
+ ausführliche Erklärung der Lehrkraft (Frosch)
+ hohe Aufmerksamkeit des Lernenden (Plötze)
+ und dennoch ist Ergebnis des Lernprozesses noch unbefriedigend
+
+ Episode wirft Fragen auf:
+ • Wie kommt das Wissen eigentlich in den Kopf?
+ • Welche Rolle spielen Vorerfahrungen?
+ • Was wissen wir über Mechanismen des Lernens?
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+Wie lernt man eigentlich? In Realität oft so…
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 20
+
+## F21
+Wie lernt man eigentlich?
+ Abbildende Sicht auf Lernen:
+ Wissen wird durch eine Art Abbildungsvorgang von der Lehrkraft
+ auf die Lernenden übertragen
+ Hintergrund:
+ • Erkenntnistheoretisch: Empirismus
+ • behavioristische Lerntheorien
+ ( Lernen als simple Reiz-Reaktionsschemata)
+
+ Konstruktivistische Sicht auf Lernen:
+ • Wissen kann nicht von Lehrkraft zu
+ Lernenden überfließen, sondern wird von
+ Lernenden in Eigentätigkeit konstruiert
+ • Hintergrund:
+ - Erkenntnistheorie des Konstruktivismus
+ - kognitionstheoretische Lerntheorien
+ (Piaget und Nachfolger)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 21
+
+## F22
+Lerntheoretische Grundlagen: Lernen als Abbilden (behavioristische Sicht)
+
+ • Wissen wird durch Abbildungsprozess von Lehrenden auf Lernende übertragen
+ • Lernende sind passiv & aufmerksam, Lehrkraft ist Hauptakteur:in
+
+ Information Lernen Informationsaufnahme & -verarbeitung
+ eindeutig
+ unmittelbar
+ gleichförmig
+
+ Konsequenzen:
+ • Stoff muss in kleine leicht verdauliche Häppchen zerteilt werden,
+ Kleinschrittigkeit des Lernens
+ • Fehler möglichst vermeiden
+ • dauerhaftes Lernen geschieht durch wiederholte
+ Erklärungen & Nachahmen
+
+ → Wie passt das zur Mathematik als Wissenschaft der Muster und Strukturen?
+ (Krauthausen, 2018)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Lerntheoretischer Hintergrund: Lernen als Konzeptentwicklung (psychologische Sicht)
+
+ „Mathematische Konzepte sind Vorstellungen und Deutungsmuster von Lernenden zu einem
+ mathematischen Sachverhalt, die durch eine Aufgabe oder mathematische Situation aktiviert
+ werden [..].“ (Billion, Huth, Möller, 2020, S. 14)
+
+ Bsp: Konzept der Addition
+
+ Aufgabe: Konfrontation
+ Vier Kinder sind auf dem Spielplatz, zwei kommen
+ Vier Kinder sind auf dem Spielplatz.
+ hinzu. Wie viele Kinder sind auf dem Spielplatz? Umstrukturierung/
+ Gestern waren es zwei Kinder mehr.
+ Wie viele Kinder waren Konzepterweiterung
+ Addition
+ gestern auf dem Spielplatz? erweitertes Konzept der Addition:
+ Aktiviertes Konzept:
+ statischer Vergleich
+ Hinzufügen als
+ dynamische Irritation von Mengen
+ jetzt
+ Vorstellung Eigene individuelle/
+ gestern
+ mathematische Konzepte
+ reichen nicht aus
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Lerntheoretischer Hintergrund: Lernen als aktives Konstruieren (konstruktivistische Sicht)
+
+ • Wissen wird in einem aktiven Prozess von Lernenden konstruiert
+ • Lernende sind aktive Konstrukteur*innen, Lehrende stellen Möglichkeiten zur aktiven Konstruktion
+ bereit & begleiten die Konstruktionsprozesse, z.B. durch Arbeitsmittel, Feedback, Hilfen
+
+ Lernangebot Lernende Lehrende
+
+ Konsequenzen:
+ • Lernen als aktiver, selbstgesteuerter und kreativer Prozess, ausgehend von eigenen Erfahrungen
+ • Lernende brauchen Raum für eigene Ideen, den Austausch mit anderen
+ • Fehler sind Konstruktionen in der Auseinandersetzung mit bestehendem Vorwissen
+ • Lehren bedeutet Lernangebote schaffen, die zu (mathematischer) Konstruktion anregen können (!)
+ (Krauthausen, 2018)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Konstruktivistische Erkenntnistheorie
+
+ Watzlawick (1981) und von Glasersfeld (1981, 1995):
+
+ Ausgangs-Einsicht:
+ • man kommt an eine „objektive Realität“ durch Erkenntnis kaum heran
+ • jede Wirklichkeit ist im unmittelbarsten Sinne die Konstruktion derer, die diese
+ Wirklichkeit zu entdecken und erforschen glauben von Glasersfeld
+
+ zwei erkenntnistheoretische Prinzipien:
+ 1. „knowledge is not passively received but actively built up by the cognizing subject.“
+ 2. „the function of cognition is adaptive and serves the organisation of the experiential
+ world, not the discovery of ontological reality“
+ (von Glasersfeld 1989)
+
+ Diese grundlegenden Gesetzmäßigkeiten lassen sich auch in einem nach der rezeptiven
+ Auffassung organisierten Unterricht nicht außer Kraft setzen!
+ Watzlawick
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Lernpsychologische Grundlagen
+
+ Erfahrungen
+ mit der Umwelt
+
+ Jean Piaget und seine
+ „Genfer Schule“
+ Wahrnehmung führt zu
+ Kognitive
+ Struktur
+ Adaption ist Voraus- wird gebildet aus
+ setzung von
+ Schemata
+ Assimilation: Akkommodation:
+ Veränderung eines Schemas in
+ Anpassung von
+ Anpassung an spezielle
+ Objekten an Schemata Widerstände von Objekten /
+ Situationen
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Grundvorstellungen und individuelle Vorstellungen
+
+ Auch wenn in der Literatur manchmal auch die individuellen Vorstellungen Grundvorstellungen
+ genannt werden (z.B. bei vom Hofe), unterscheiden wir Grundvorstellungen und individuelle
+ Vorstellungen:
+ Grundvorstellungen sind die
+ präskriptiven Kategorien für
+ Standardinterpretationen
+ mathematischer Inhalte, d.h. das,
+ was Lernenden lernen sollen.
+ Individuelle Vorstellungen sind die
+ deskriptiven Kategorien für das,
+ was Lernende sich tatsächlich
+ vorstellen. Das können auch
+ abweichende, nicht tragfähige
+ Vorstellungen sein.
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Lernpsychologische Grundlagen
+
+ Erfahrungen nur hier kann eine Lehrkraft
+ Einfluss nehmen
+ mit der Umwelt
+ Kognitive
+ Jean Piaget und seine Konflikte
+ „Genfer Schule“ hier können wir immer nur
+ Wahrnehmung führt zu
+ Kognitive begrenzt reingucken
+ (Diagnose!)
+ Struktur
+ Adaption ist Voraus- wird gebildet aus
+ setzung von
+ diese Prozesse können
+ wir immer nur indirekt anstoßen Schemata
+ Assimilation: Akkommodation:
+ Veränderung eines Schemas in
+ Anpassung von
+ Anpassung an spezielle
+ Objekten an Schemata Widerstände von Objekten /
+ Situationen
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Unterrichtliche Konsequenz 1 der konstruktivistischen Lerntheorie
+
+ diagnostische Kompetenz entscheidend:
+ Lehrkraft muss sensibel sein, um zu erfassen, wie Lernende denken
+ gewandeltes Verständnis von Fehlern und Fehlvorstellungen
+ Lernen verstehen als Prozess von Assimilation und Akkommodation
+  auf dem Weg zur offiziell richtigen Erkenntnis tauchen
+ immer wieder fehlerhafte individuelle Vorstellungen auf
+  Fehlerhafte individuelle Vorstellungen sind normale Etappen
+ auf dem Weg zur richtigen Vorstellung
+
+ Wie reagiert man richtig? Beispiel:
+ T-Shirt-Kauf bei 20% Rabatt,
+ Verkäuferin gibt bei 2 T-Shirts 40%
+ Erzeugung kognitiver Konflikte als zentrale Strategie
+ Wann bzw. Wo? in Interaktionen
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F30
+Lerntheoretischer Hintergrund: Lernen in Interaktion (interaktionistische Sicht)
+
+ • Mathematisches Lernen findet in Interaktion mit anderen statt, sie ist konstitutives Element des Lernens
+ • Bedeutungen von mathematischen Inhalten sind nicht objektiv gegeben, sie werden ausgehandelt
+
+  (verschiedene) individuelle Deutungen werden durch die Beteiligten eingebracht, miteinander
+ kontrastiert, angenähert, verglichen, verworfen, verändert, …
+  Deutungen/Bedeutungen werden auf diese Weise gemeinsam, d.h. kollektiv, erzeugt
+  sie übersteigen die individuelle Deutung und dienen als Vorlage für zukünftige Deutungen
+ B: „Kann ich auch da anlegen?
+ Kind 1: „Nei e jaa“
+ B: „Und warum?“
+ Kind 1: „Weil die haben ja so
+ gleichmäßige Ecken“ B: „Jetzt müssen wir aber
+ Kind 2: „Und man kann das auch mal sowas machen!“
+ immer da unten weiterlegen.“ Kind 2 und Kind 2:
+ B: „Wo kann ich überall „Ah! Das, zusammenlegen!
+ anlegen?“
+ Kind 2: „Da oben“
+ → Entwicklung der gemeinsamen Deutung: Anlegen ist überall möglich!
+ (Krummheuer, 1992; Krummheuer & Brandt, 2001)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 30
+
+## F31
+Überblick über diesen Foliensatz
+
+ • Lerntheoretischer Hintergrund
+ Verschiedene Perspektiven auf Mathematiklernen
+
+ • Ziele des Mathematikunterrichts
+ Was ist guter Mathematikunterricht?
+
+ • Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ • Didaktische Prinzipien für den Mathematikunterricht der Grundschule
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 31
+
+## F32
+Ziele des Mathematikunterrichts – Grunderfahrungen nach Winter (1996)
+
+ Den Beitrag des Fachs Mathematik zur Allgemeinbildung werden über drei sogenannte Grunderfahrungen
+ nach Winter (1996) konkretisiert:
+
+ 1. ANWENDUNGSORIENTIERUNG
+ Erscheinungen der Welt um uns aus Natur, Gesellschaft und Kultur in spezifischer Art wahrzunehmen und zu
+ verstehen
+
+ 2. STRUKTURORIENTIERUNG
+ Mathematische Gegenstände und Sachverhalte repräsentiert in Sprache, Symbolen, Bildern und Formeln, als geistige
+ Schöpfungen, als deduktiv geordnete Welt eigener Art kennen zu lernen und zu begreifen
+
+ 3. PROBLEMORIENTIERUNG
+ In der Auseinandersetzung mit Aufgaben Problemlösefähigkeiten, die über die Mathematik hinaus gehen
+ (heuristische Fähigkeiten) zu erwerben
+
+ (Winter, 1996)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 12
+
+## F33
+Ziele des Mathematikunterrichts
+ 1. Grunderfahrung nach Winter: Anwendungsorientierung
+
+ • Mathematik dient zur Alltagsbewältigung
+ • Typisch für diese Grunderfahrung: Anwendungs- und
+ Modellierungsaufgaben zu Situationen aus der
+ Lebenswelt werden in ein mathematisches Modell
+ übersetzt
+ • Mathematische Modell dienen zur Beschreibung und
+ Gestaltung von lebensweltlichen Situationen, s. Beispiel
+ der Müllergebührenverteilung
+ (Winter, 1996)
+
+ Wie verteilen wir die 750 € Müllgebühren auf die fünf
+ Haushalte mit elf Erwachsenen und vier Kindern?
+ (Marxer, Prediger, Schnell, 2010, S. 19)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Ziele des Mathematikunterrichts
+ 2. Grunderfahrung nach Winter: Strukturorientierung
+
+ ‘Schöne Päckchen‘
+ Rechne aus. Was fällt dir auf?
+ • Mathematik als Wissenschaft der Muster und Strukturen
+ 23 – 7 = 16
+ • stringenter Aufbau der Mathematik soll erfahren werden: Aussagen
+ 20 – 4 =
+ können durch Rückgriff auf Definitionen und Axiome bewiesen werden
+ 30 – 14 =
+ • Typische Aufgaben: Untersuchung, Begründung
+ (Argumentation/Beweis), Beschreibung mathematischer Muster und
+ 547 – 494 = 53 Zusammenhänge;
+ 543 – 490 = s. Beispiel: Das Gesetz der Konstanz der Differenz gilt:
+ 553 – 500 = Wenn bei einer Differenz zum Minuenden und Subtrahend jeweils die
+ Finde weitere Rechnungen mit gleiche Zahl addiert bzw. subtrahiert wird, dann ändert sich der Betrag der
+ dem gleichen Ergebnis. Differenz nicht.
+ (a+x) – (b+x) = a + x – b – x = a – b
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
+Ziele des Mathematikunterrichts
+ 3. Grunderfahrung nach Winter: Problemorientierung
+ Der Teufel sagt zu einem armen Mann:
+ • Mathematik als Möglichkeit, Probleme zu lösen „Wenn du über diese Brücke gehst, will ich
+ → Problemlösefähigkeiten aufbauen dein Geld verdoppeln, doch musst du jedes
+ • Üben und Reflektieren, um Techniken des Problemlösens Mal, wenn du zurückkommst, 8 Taler für mich
+ (genannt „heuristische Strategien“) zu verinnerlichen und ins Wasser werfen.“
+ auf andere Situationen zu übertragen
+ Als der Mann das dritte Mal zurückkehrte,
+ Heuristische Strategien: hatte er keinen Taler mehr.
+ Wie viel hatte er anfangs?
+ • Analogien suchen
+ • Sonderfälle / Extremfälle betrachten Endzustand:
+ 0 Taler
+ • In Teilprobleme zerlegen
+ • Systematisches Probieren -8
+ • Rückwärtsarbeiten ·𝟐 Anfangs-
+ zustand:
+ • Verallgemeinern ? Taler
+
+ • Skizzen anfertigen
+ • ...
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 35
+
+## F36
+Überblick über diesen Foliensatz
+
+ • Lerntheoretischer Hintergrund
+ Verschiedene Perspektiven auf Mathematiklernen
+
+ • Ziele des Mathematikunterrichts
+ Was ist guter Mathematikunterricht?
+
+ • Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ • Didaktische Prinzipien für den Mathematikunterricht der Grundschule
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 36
+
+## F37
+Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ Wer legt fest, welche Inhalte im
+ Unterricht behandelt werden?
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 37
+
+## F38
+Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf
+ Bildungsstandards
+
+ Kultusministerien Kerncurricula
+ Ministerium für Kultus, Bildung der Länder
+ https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kc_mathematik_prst_2011.pdf
+ und Chancen
+
+ Schulcurricular
+
+ MATHEMATIKUNTERRICHT Bildquellen: https://www.westermann.de/reihe/DEREGSAA17/Denken-und-Rechnen-Allgemeine-Ausgabe-2017
+ https://www.klett.de/produkt/isbn/978-3-12-201760-6
+ https://www.klett.de/produkt/isbn/978-3-12-011620-2
+ Helmerich, M. & Lengnink, K. (2013). Spürnasen Mathematik, Mathekartei.
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 38
+
+## F39
+Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ „Der Mathematikunterricht des Primarbereichs greift die frühen mathematischen Erfahrungen der
+ Kinder auf, vertieft, systematisiert und erweitert sie und entwickelt aus ihnen grundlegende
+ mathematische Kompetenzen. Auf diese Weise wird die Grundlage für das Mathematiklernen in
+ den weiterführenden Schulen und für die lebenslange Auseinandersetzung mit mathematischen
+ Anforderungen des täglichen Lebens geschaffen. Anschlussfähiges, vernetztes und nachhaltiges
+ Lernen von Mathematik wird unterstützt, wenn sich die Auseinandersetzung mit Inhalten an
+ zentralen Leitideen orientiert. In den Vordergrund gestellt werden prozessbezogene (bzw.
+ allgemeine) und inhaltsbezogene mathematische Kompetenzen, die für das Mathematiklernen
+ und die Mathematik insgesamt charakteristisch sind. Diese sind untrennbar miteinander verknüpft.“
+ (KMK, 2022, S. 6)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
+Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ Mathematikunterricht trägt zur Bildung der Schülerinnen und Schüler bei, indem er ihnen
+ insbesondere folgende Grunderfahrungen ermöglicht, die miteinander in engem Zusammenhang
+ stehen:
+
+ • Mathematik als Werkzeug, um Erscheinungen der Welt aus Natur, Gesellschaft, Kultur, Beruf und
+ Arbeit in einer spezifischen Weise wahrzunehmen und zu verstehen,
+
+ • Mathematik als geistige Schöpfung und auch deduktiv geordnete Welt eigener Art,
+
+ • Mathematik als Mittel zum Erwerb heuristischer Fähigkeiten, die über die Mathematik hinausgehen
+ (KMK, 2022, S. 6)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 40
+
+## F41
+Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+ prozessbezogene Kompetenzen
+
+ • … zielen auf Tätigkeiten im Umgang mit der Mathematik ab
+ • … charakteristisch für die Mathematik und das Mathematiklernen
+ • … entscheidend für den Aufbau positiver Einstellungen und Grundhaltungen zur Mathematik
+ • … eng verzahnt mit den inhaltlichen Kompetenzbereichen und (mindestens) genauso wichtig
+
+ (HKM, 2011)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 42
+
+## F42
+Rahmenvorgaben: Prozessbezogene Kompetenzen
+
+ Problemlösen
+ Die Schülerinnen und Schüler
+ • entwickeln Lösungsideen zu Aufgaben, zu denen bislang
+ keine Lösungsroutinen bekannt sind
+ • entwickeln Lösungsstrategien (z. B. systematisches
+ Probieren, Analogien nutzen), wählen heuristische
+ Hilfsmittel und nutzen diese (z. B. Tabellen)
+ • überdenken Vorgehensweisen und passen diese
+ gegebenenfalls an
+
+ https://www.mathematik-olympiaden.de/aufgaben/59/2/A59062.pdf
+ Mathematisch Kommunizieren Regionalrunde, 2. Runde 2019 Mathematik-Olympiade, 6. Klasse
+
+ Die Schülerinnen und Schüler
+ • beschreiben und erklären (auch unter Nutzung geeigneter Bearbeiten Sie die Aufgabe.
+ Inwiefern passt Ihr Vorgehen zum Kompetenzbereich
+ Medien) Überlegungen zu mathematischen Sachverhalten, Problemlösen?
+ Lösungswege und Ergebnisse adressatengerecht Wie könnten Sie mit der Aufgabe auch den Kompetenzbereich
+ • erläutern mathematische Zusammenhänge des Kommunizierens fördern?
+ • vollziehen Lösungen und Lösungswege anderer nach,
+ hinterfragen und entwickeln diese gemeinsam weiter.
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 43
+
+## F43
+Rahmenvorgaben: Prozessbezogene Kompetenzen
+
+ Mathematisch Argumentieren Beispielaufgabe Zahlenmauer
+ 9
+ Die Schülerinnen und Schüler Zielstein
+
+ • hinterfragen mathematische Aussagen und prüfen diese 6 3
+ auf Korrektheit
+ 4 2 1
+ • stellen Vermutungen zu mathematischen
+ Zusammenhängen auf
+ • formulieren Begründungen und vollziehen Begründungen Vertausche die Zahlen in der untersten Reihe
+ anderer nach und beobachte, was mit dem Zielstein passiert.
+ Wann ist er am größten? Woran liegt das?
+ Mathematisch Darstellen
+ Die Schülerinnen und Schüler
+ • wählen geeignete Darstellungsformen für das
+ Bearbeiten mathematischer Fragestellungen aus
+ und nutzen und entwickeln diese
+ • übertragen eine Darstellungsform in eine andere
+ • vergleichen Darstellungsformen miteinander und
+ bewerten diese
+
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 44
+
+## F44
+Rahmenvorgaben: Prozessbezogene Kompetenzen
+
+ Mathematisch Modellieren
+ Die Schülerinnen und Schüler
+ • entnehmen die für die mathematische Bearbeitung einer Fragestellung relevanten
+ Informationen u. a. aus Texten, Darstellungen, der Lebenswirklichkeit
+ • übersetzen Sachprobleme in die Sprache der Mathematik und prüfen und interpretieren
+ die mathematische Lösung in Bezug auf die Ausgangssituation
+ • formulieren zu Termen, Gleichungen und bildlichen Darstellungen Sachaufgaben vereinfachter Modellierungskreislauf:
+ (KMK, 2022)
+ Erfassen Mathematisieren
+
+ Interpretieren
+ Lösen
+ und Validieren
+
+ (Lengnink & Helmerich, 2013, Karte 93)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 45
+
+## F45
+Rahmenvorgaben: Prozessbezogene Kompetenzen
+
+ Mit mathematischen Objekten und Werkzeugen arbeiten
+ Die Schülerinnen und Schüler
+ • übersetzen symbolische und formale Sprache in Alltagssprache und umgekehrt
+ • verwenden mathematische Fachbegriffe und Zeichen sachgerecht
+ • verwenden mathematische Objekte (z. B. Zahldarstellungen, Terme, Ecken, Kanten,
+ Tabellen, Diagramme) bei der Bearbeitung mathematischer Aufgaben- und
+ Problemstellungen sicher und flexibel
+ • setzen mathematische Werkzeuge (z. B. Zeichenwerkzeuge, digitale Werkzeuge)
+ sachgerecht ein
+
+ (KMK, 2022) (Lengnik & Helmerich, 2014, S. 26)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 46
+
+## F46
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Die Bildungsstandards orientieren sich inhaltlich an mathematischen Leitideen, die für den gesamten
+ Mathematikunterricht (über alle Schulformen hinweg) von fundamentaler Bedeutung sind. Diese sind
+ ebenfalls eng miteinander (und mit den prozessbezogenen Kompetenzen) verbunden.
+
+ (HKM, 2011)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 47
+
+## F47
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Leitidee Zahl und Operation
+
+ Kompetenzen zu den drei übergeordneten Bereichen:
+ • Zahldarstellungen und -beziehungen verstehen
+ • Rechenoperationen verstehen und beherrschen
+ • Rechenoperationen in Kontexten anwenden (Walther & van den Heuvel-Panhuizen, 2012, S. 85)
+
+ Aufgabenformat Zahlengitter
+
+ • Finden Sie eine (alle) mögliche(n) Lösung(en)?
+ • Welche Entdeckungen machen Sie?
+ • Wie viele Lösungen gibt es mit der Zielzahl 20?
+ • Können Sie die Entdeckungen begründen?
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 48
+
+## F48
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Leitidee Größen und Messen
+
+ Inhaltsbezogene Kompetenzen in den Bereichen
+ • Größenvorstellungen besitzen
+ • Größen messen und Maßangaben bestimmen
+ • Mit Größen in Kontexten umgehen
+
+ (Franke & Ruwisch, 2010, S. 10)
+ https://hds.hebis.de/ubffm/Record/HEB227763742
+
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 49
+
+## F49
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Leitidee Raum und Form
+ Kompetenzen in den Bereichen
+ • Über räumliches Vorstellungsvermögen verfügen
+ • Geometrische Figuren erkennen, benennen und darstellen
+ • Geometrische Abbildungen erkennen, benennen und darstellen
+
+ (Walther & van den Heuvel-Panhuizen, 2012, S. 137)
+
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 50
+
+## F50
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Leitidee Daten und Zufall
+ Kompetenzen in den Bereichen Analoge Diagramme zu bivariate Daten erstellen:
+ • Mit Daten umgehen Haben große Kinder eine große Ellenlänge?
+ • Ereignisse bei Zufallsexperimenten untersuchen
+ (KMK, 2022)
+
+ StaLApp zu Daten und Zufall: Arbeit mit Datenkarten
+ Billion, 2025
+
+ (Billion & Huth, 2023; Billion, Huth & Schreiber, im Druck)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 51
+
+## F51
+Rahmenvorgaben: Inhaltsbezogene Kompetenzen
+
+ Leitidee Muster, Strukturen, funktionaler Zusammenhang
+
+ Mathematik gilt als die Wissenschaft der Muster und Strukturen.
+ Mathematiker:innen untersuchen:
+ • Zahlenmuster
+ • Formenmuster
+ • Muster in Symmetrien
+ • Muster in Lagebeziehungen
+ • Bewegungsmuster
+ • Muster beim logischen Schließen und in der Kommunikation
+ • …
+ Kompetenzen in den Bereichen
+ • Gesetzmäßigkeiten erkennen, beschreiben und darstellen
+ • Funktionale Beziehungen erkennen, beschreiben und darstellen
+
+ (Prediger, Barzel, Hußmann & Leuders, 2013, S. 206)
+ (KMK, 2022)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 52
+
+## F52
+Zusammenhang prozessbezogene und inhaltsbezogene Kompetenzen
+
+ (KMK, 2022, S. 6)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 53
+
+## F53
+Schwerpunkte, die in dieser Vorlesung G1-A angesprochen werden (WiSe 26-27)
+
+ Darstellen
+
+ Kommunizieren
+
+ Argumentieren
+
+ Muster und Strukturen
+
+ Größen und Messen
+ Zahl und Operation
+ Umgehen mit symbol., techn. & formalen Elementen
+
+ Daten und Zufall
+ Raum und Form
+ Problemlösen (G2)
+
+ Modellieren (G1-G)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 54
+
+## F54
+Überblick über diesen Foliensatz
+
+ • Lerntheoretischer Hintergrund
+ Verschiedene Perspektiven auf Mathematiklernen
+
+ • Ziele des Mathematikunterrichts
+ Was ist guter Mathematikunterricht?
+
+ • Rahmenvorgaben: Bildungsstandards und Kerncurriculum
+
+ • Didaktische Prinzipien für den Mathematikunterricht der Grundschule
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 55
+
+## F55
+Didaktische Prinzipien und Grundideen des Lehrens und Lernens von Mathematik
+
+ An welchen Prinzipien orientiert sich die
+ Gestaltung mathematischer Lehr-
+ und Lernprozesse?
+
+ (Helmerich & Lengnink, 2013, Karte 37f)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 56
+
+## F56
+Grundlagen der Gestaltung der Veranstaltung
+
+ Didaktische Prinzipien
+ Didaktische Prinzipien sind handlungsleitende Orientierungen, die z.B. Aussagen, wie man Unterrichtseinheiten /
+ Aufgaben / Lernenden-Lehrende-Gespräche planen bzw. gestallten soll.
+ Begründungen für diese Prinzipien kommen aus normativen Grundorientierungen, empirischen Studien aber auch aus
+ Erfahrungswissen.
+ Beispiele: Prinzip „Entdeckendes Lernen“, Prinzip „Inhaltliches Denken vor Kalkül“
+
+ „Leitvorstellungen des Lernens und Lehrens.“ (Krauthausen & Scherer, 2007, S. 122)
+
+ Bieten Orientierung für...
+ • die Auswahl der mathematischen Inhalte
+ • die Planung und Durchführung von kognitiv anregendem Mathematikunterricht
+ • die Wahl und Gestaltung von Übungen, Aufgaben und den Einsatz von Materialien
+
+ Sie sind..
+ • nicht zwingend widerspruchsfrei
+ • sollten keine dogmatische Bedeutung haben; keine unmissverständliche Handlungsanweisung
+ • sind in ihrer Wirkung empirisch schwer zu untersuchen
+ • entlasten die Lehrkraft nicht von kindgerechten Entscheidungen oder
+ der Verantwortung für fachdidaktisch fundiertes unterrichtliches Handeln (Krauthausen, 2018 in Anlehnung an Käpnick, 2014)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 57
+
+## F57
+Didaktische Prinzipien und Grundideen
+ Lehrkraft
+ Entwicklung des Wissens
+ Entwicklungslevels Organisation
+ (inter-)
+ Repräsentationsformen
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ 113
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Funda- Prinzipien schreitende gische Orientierung
+ Sache/ mentale Ideen
+ Spiralprinzip
+ Schema- Prinzipien am Vorwissen
+ Stoff tisierung Lernende
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 58
+
+## F58
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens Lehrkraft
+ Entwicklungslevels
+ Repräsentationsformen Organisation
+ (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ Inhalt/ weisen
+
+ Sache/ Epistemo
+ psycholo-
+ Stoff Funda-
+ -logische
+ Prinzipien
+ Fort-
+ schreitende gische Orientierung
+ Spiralprinzip
+ mentale Ideen Schema- Prinzipien am Vorwissen
+ tisierung Lernende
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 59
+
+## F59
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens Lehrkraft
+ Entwicklungslevels
+ Repräsentationsformen Organisation
+ (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ gische
+ Sache/ Funda-
+ mentale Ideen
+ Prinzipien Spiralprinzip
+ schreitende
+ Schema- Prinzipien
+ Orientierung
+ am Vorwissen
+ Stoff tisierung Lernende
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 60
+
+## F60
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens
+ Lehrkraft
+ Entwicklungslevels Organisation
+ Repräsentationsformen (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Funda- schreitende gische Orientierung
+ Sache/ mentale Ideen
+ Prinzipien Spiralprinzip
+ Schema- Prinzipien am Vorwissen
+ Lernende
+ Stoff tisierung
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 61
+
+## F61
+Didaktische Prinzipien und Grundideen
+ Lehrkraft
+ Entwicklung des Wissens
+ Entwicklungslevels Organisation
+ Repräsentationsformen (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ 113
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Funda- schreitende gische Orientierung
+ Sache/ mentale Ideen
+ Prinzipien Spiralprinzip
+ Schema- Prinzipien am Vorwissen
+ Lernende
+ Stoff tisierung
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 62
+
+## F62
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens Lehrkraft
+ Entwicklungslevels
+ Organisation
+ Repräsentationsformen
+ (inter-)
+ aktiven, → aktiv-entdeckendes Lernen
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Sache/ Funda-
+ mentale Ideen
+ Prinzipien Spiralprinzip
+ schreitende
+ Schema-
+ gische Orientierung
+ am Vorwissen
+ Prinzipien
+ Stoff tisierung Lernende
+
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 63
+
+## F63
+Didaktische Prinzipien und Grundideen: Beispiel des aktiv-entdeckenden Lernens
+
+ • Basiert auf der Grundidee des Konstruktivismus
+ → aktiv-entdeckendes Lernen
+ Organisation • Mathematik wird ganzheitlich in großen Sinnabschnitten
+ (inter-) aktiven, gelernt, nicht nur in kleinen isolierten Schritten
+ ganzheitlichen
+ Lernens • Mathematik wird durch Eigenaktivität
+ der Lernenden gelernt
+
+ • Hauptaufgabe der Lehrkraft ist nicht die
+ Vermittlung des Stoffes, sondern Initiierung,
+ Organisation und Begleitung von Lernaktivitäten
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 64
+
+## F64
+Didaktische Prinzipien und Grundideen: Beispiel des aktiv-entdeckenden Lernens
+
+ → aktiv-entdeckendes Lernen
+ Organisation
+ (inter-) aktiven, Finden Sie möglichst viele Terme zu folgendem Punktefeld.
+ ganzheitlichen Erlaubt sind alle Grundrechenarten.
+ Lernens
+
+ Ein Term ist ein sinnvoller mathematischer Ausdruck aus
+ Zahlen, Variablen und Rechenzeichen, gegebenenfalls mit
+ Klammern. Er enthält kein Relationszeichen wie =, < oder >.
+ Rekursive Definition:
+ Jede Zahl und jede Variable ist ein Term (z. B. 7, x, a).
+ Sind T₁ und T₂ Terme, dann sind auch (T₁ + T₂), (T₁ − T₂),
+ (T₁ · T₂) und (T₁ : T₂) Terme.
+ (Aufgabenidee nach Wartha, 2025)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 65
+
+## F65
+Didaktische Prinzipien und Grundideen: Beispiel des aktiv-entdeckenden Lernens
+
+ Organisation Operieren Sie weiter mit dem Punktefeld auf der
+ (inter-) aktiven,
+ → aktiv-entdeckendes Lernen
+ Grundlage Ihrer Entdeckungen:
+ ganzheitlichen
+ Lernens
+
+ Quadratzahl
+
+ (Aufgabenidee nach Wartha, 2025)
+ Impulse:
+ • Wie sähe ein nächstes/vorhergehendes
+ Punktefeld aus?
+ ?… ungerade Zahl • Können Sie eine algebraische Beschreibung
+ ? … finden (Formel), wie die Punkte wachsen?
+ 𝑛 + (2𝑛 − 1) , 𝑛 ∈ ℕ 𝑢𝑛𝑑 𝑛 ≥ 1 • Was entdecken Sie nun?
+ 2
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 66
+
+## F66
+→ gibt Impulse, stellt
+ Didaktische Prinzipien und Grundideen Fragen, regt an zu…,
+ begleitet, …
+ Entwicklung des Wissens Lehrkraft
+ Entwicklungslevels Organisation
+ Repräsentationsformen (inter-)
+ aktiven, → aktiv-entdeckendes Lernen
+ Mathematikdidaktisches Wissen
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver → Think, Pair, Share
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ 4+3=7
+ → eigene Entdeckungen, gleicher Inhalt,
+ … Auswahl
+ grundlegen-
+ Zusammenhänge, Strukturen
+ Natürliche verschiedene Anspruchsniveaus,
+ Operatives
+ der
+ Prinzip
+ Differen- hinreichend komplex und ganzheitlich
+ Darstellungs- zierung
+ weisen
+ Zahlzerlegungen Vorwissen zu:
+ Muster und Epistemo Zahlzerlegungen
+ Strukturen Inhalt/ -logische Fort- psycholo-
+ Muster und Strukturen
+ figurierte Zahlen Funda- Prinzipien schreitende gische Orientierung
+
+ Darstellungen
+ Sache/ mentale Ideen
+ Spiralprinzip
+ Schema- Prinzipien am Vorwissen …
+ Lernende
+ tisierung
+ Kommunizieren Stoff
+ Argumentieren … Zahlbeziehungen, … als allgemeine Formel
+ … Musterfolgen
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 67
+
+## F67
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens
+ Entwicklungslevels
+ Repräsentationsformen
+ Lehrkraft
+ Organisation
+ (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Sache/ Funda-
+ mentale Ideen
+ Prinzipien Spiralprinzip
+ schreitende
+ Schema-
+ gische Orientierung
+ am Vorwissen
+ Prinzipien
+ Stoff tisierung Lernende
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 68
+
+## F68
+Didaktische Prinzipien und Grundideen
+
+ Zurückgehend auf die Lerntheorien von Jean Piaget und Hans Aebli
+
+ Operatives (1)Sensomotorisches Stadium (ca. 0 - 1 ½ Jahre): Kinder erwerben zahlreiche
+ Prinzip Handlungsschemata in enger Verbindung zu ihren Wahrnehmungen und
+ Gewohnheiten
+ (2)Prä-operatives Stadium (ca. 1 ½ - 6 Jahre)
+ Egozentrismus – Zentrierung – Fixierung auf Zustände
+ (3)Konkret-operatives Stadium (ca. 6-11 Jahre)
+ Aus der Anschauung oder dem praktischen Tun gewonnene Vorstellungen
+ können Kinder als „verinnerlichte Handlungen des anschaulichen Denkens zu
+ Systemen ordnen.“
+ (4)Formal-operatives Stadium (ab ca. 12 Jahre)
+ Das Denken der Kinder ist nicht mehr an konkrete Vorstellungen gebunden.
+ Sie können formal-abstrakt mit Begriffen operieren, deduktiv schlussfolgern
+ und hypothetisch denken.
+ (Käpnick, 2014, S. 48f.)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 69
+
+## F69
+Didaktische Prinzipien und Grundideen
+
+ • Zentrale Rolle: Handlung an konkreten Objekten
+ Operatives • Lernprozesse zielen darauf ab, in systematischer Weise
+ Prinzip • … zu untersuchen welche Operationen ausführbar und wie sie verknüpft sind
+ • … herauszufinden, welche Eigenschaften und Beziehungen die Objekte besitzen
+ • … zu beobachten, welche Wirkungen die Operationen auf Eigenschaften
+ und Beziehungen der Objekte haben („was passiert mit …, wenn …?“)
+ • Ziel: Entwicklung einer forschenden Grundhaltung der Kinder
+
+ Lernende wirken auf Lernende beobachten Schlüsse für weiteres Handeln:
+ Umwelt durch Wirkung dieser Erweiterung des Operationsrepertoires
+ Operationen Operationen und Anpassung von Operationen
+ (Krauthausen, 2018; Wittmann & Müller, 2020)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 70
+
+## F70
+Didaktische Prinzipien und Grundideen: Beispiel
+
+ Punktefeld: Impuls 1 Objekte Operationen Beob. d. Wirkungen
+ Operatives Plättchen in Terme finden, Welche
+ Prinzip strukturierter Strukturen nutzen, Zahlbeziehungen/
+ (geometrischer) z.B. 4 + 3 geometrischen
+ Anordnung 3+2+2 Strukturen werden
+ 2*2+3… deutlich?
+ (Aufgabenidee nach Wartha, 2025)
+
+ Impuls 2: Entdeckungen nutzen: Wie sähe ein nächstes/vorhergehendes Punktefeld aus?
+ Objekte Operationen Beob. d. Wirkungen
+ Plättchen in Erkannte geometrische (Wie) Lassen sich die
+ strukturierter Struktur fortführen; geometrisch
+ geometrischer Vorgänger- und dargestellten
+ Anordnung Nachfolgefigur erstellen Zahlbeziehungen
+ (z.B. zeichnen, legen) algebraisch
+ beschreiben?
+ (Krauthausen, 2018)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 71
+
+## F71
+Didaktische Prinzipien und Grundideen
+
+ „Das ‚operative „Das ‚operative Prinzip‘ fordert einen Unterricht, der geeignet ist, anknüpfend an
+ Operatives konkrete Handlungen, geistige Operationen herauszubilden, die
+ Prinzip reversibel, kompositionsfähig und assoziativ sind.“
+ (Schipper, 2009, S. 312)
+
+ Reversibilität, d.h. eine Handlung kann immer wieder rückgängig gemacht werden bzw. eine
+ Operation lässt sich immer umkehren (Umkehroperation) → 4+3 = 7, reversibel: 7-4=3
+
+ Kompositionsfähigkeit, d.h. eine Handlung kann sich aus mehreren Teilhandlungen
+ zusammensetzen bzw. Operationen lassen sich zu ganzen Operationssystemen zusammensetzen
+  Finden Sie möglichst viele Terme zu folgendem Punktefeld! Wie sähe ein vorheriges/nächstes aus?
+
+ Assoziativität, d.h. Teilhandlungen können auf verschiedene Weisen zusammengeführt werden und
+ kommen zum gleichen Ergebnis bzw. es kommt bei der Zusammensetzung nicht auf die Reihenfolge
+ an → 2+2+3, 4+3, 7+0, 2*2+3, …
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 72
+
+## F72
+Didaktische Prinzipien und Grundideen
+
+ Operatives
+ Prinzip
+
+ Abschließende Betrachtung
+ • Es handelt sich nicht um einzelne Operationen, sondern um ein System von Operationen
+ • Der Unterricht muss auf die Konstruktion von Operationen und ihren ‚Gruppierungen‘ abzielen
+ • Verinnerlichung von Handlungen – Operationen müssen in der Vorstellung verfügbar sein
+ • Gruppierung der Operationen ermöglicht Beweglichkeit im Denken
+
+ (Krauthausen & Scherer 2007, S. 135)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 73
+
+## F73
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens
+ Entwicklungslevels
+ Repräsentationsformen
+ Lehrkraft
+ Organisation
+ (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Sache/ Funda-
+ mentale Ideen
+ Prinzipien Spiralprinzip
+ schreitende
+ Schema-
+ gische Orientierung
+ am Vorwissen
+ Prinzipien
+ Stoff tisierung Lernende
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 74
+
+## F74
+Didaktische Prinzipien und Grundideen
+
+ Auswahl
+ grundlegender
+ Darstellungs-
+ weisen
+
+ Theorie der Darstellungsebenen: Das E-I-S Prinzip
+
+ 3 Repräsentationsmodi / Darstellungsebenen:
+ • E naktive Repräsentation – aktiv-handelnd
+ • I konische Repräsentation – ähnlich abbildend, bildlich
+ • S ymbolische Repräsentation – in Symbolsprache (mündlich, schriftlich)
+ Jerome S. Bruner (1915-2016),
+ Bildquelle: Käpnick 2014, S. 54
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 75
+
+## F75
+Didaktische Prinzipien und Grundideen
+
+ Theorie der Darstellungsebenen: Das E-I-S Prinzip
+
+  Übersetzung in verschiedenen
+ Darstellungsebenen als Lernziel
+  zumeist von Handlungen ausgehend
+ enaktiv: Plättchen  Rückübersetzung und flexibler Wechsel
+ legen, aktiv-handelnd für strukturelle Einsichten Ikonisch: zeichnerisch, bildlich,
+ ähnlich abbildend
+
+ symbolisch:
+ strukturbeschreibende Terme finden
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 76
+
+## F76
+Überblick
+
+ 1. Lerntheoretischer Hintergrund und Sichtweisen auf mathematisches Lernen
+
+ 2. Rahmenvorgaben: Bildungsstandards und Kerncurriculum „Raum und Form“
+
+ 3. Didaktische Prinzipien und Grundideen des Lehrens und Lernens von Mathematik
+
+ 4. Fundamentale Ideen der Elementargeometrie
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 77
+
+## F77
+Didaktische Prinzipien und Grundideen
+ Entwicklung des Wissens
+ Entwicklungslevels
+ Repräsentationsformen
+ Lehrkraft
+ Organisation
+ (inter-)
+ aktiven,
+ ganzheit-
+ lichen Lernens
+
+ Zone der Interaktiver
+ nächsten Soziale Zugang zu
+ Entwicklung Prinzipien Darstellungen
+
+ Auswahl
+ grundlegen- Natürliche
+ Operatives
+ der Differen-
+ Prinzip
+ Darstellungs- zierung
+ weisen
+
+ Epistemo
+ Inhalt/ -logische Fort- psycholo-
+ Sache/ Funda-
+ mentale Ideen
+ Prinzipien Spiralprinzip
+ schreitende
+ Schema-
+ gische Orientierung
+ am Vorwissen
+ Prinzipien
+ Stoff tisierung Lernende
+ (Krauthausen, 2018, S. 220)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 78
+
+## F78
+Fundamentale Ideen
+
+ An welchen fundamentalen Ideen
+ kann man sich zur inhaltlichen
+ Gestaltung des
+ Arithmetikunterrichts orientieren?
+
+ Fundamentale
+ Ideen
+
+ Bildquelle: Denken und Rechnen 1
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 79
+
+## F79
+Fundamentale Ideen
+
+ Fundamentale Ideen
+ Fundamentale Ideen sind „Ideen, die starke Bezüge der Wirklichkeit haben, verschiedene Aspekte und
+ Zugänge aufweisen, sich durch hohen inneren Beziehungsreichtum auszeichnen und in den folgenden
+ Schuljahren immer weiter ausbauen lassen.“ (Winter, o.J., S. 1)
+
+ Durch die Orientierung an fundamentalen Ideen lassen sich Inhalte
+ auswählen, anordnen, akzentuieren.
+  enge Verknüpfung mit dem Spiralprinzip:
+
+ • Anfangsunterricht: kindgerecht, aber intellektuell redliche Grundlagen,
+ anknüpfend an eher intuitiven Vorstellungen der Kinder
+ • folgende Jahrgänge: strukturelle Anreicherung dieser Grundlagen auf höherem Niveau
+ • Fortschreiten auf Spirale: zunehmend mehr Konzepte, Ideen, Fertigkeiten, Fähigkeiten,
+ Erkenntnisse, formalere, strukturiertere mathematische Kenntnisse
+ • Orientiert an den fundamentalen Ideen (Krauthausen, 2018)
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 80
+
+## F80
+Fundamentale Ideen
+
+ Grundidee (Wittmann & Typische Illustration im
+ Worum es geht
+ Müller) Schulbuch
+ Fundamentale Ordnung der natürlichen Zahlen, Zählen,
+ Ideen 1. Zahlreihe Zahlenstrahl, Hundertertafel
+ Vorgänger und Nachfolger, Vergleichen
+ 2. Rechnen,
+ Grundrechenarten, Umkehroperationen,
+ Rechengesetze, Tauschaufgaben am Punktefeld
+ Kommutativ-, Assoziativ- und Distributivgesetz
+ Rechenvorteile
+ Stellenwerttafel, Zehnerstangen
+ 3. Zehnersystem Bündeln und Entbündeln, Stellenwertprinzip
+ und Einerwürfel
+ Kopfrechnen, halbschriftliches und schriftliches
+ 4. Rechenverfahren Rechenstrich, Malkreuz
+ Rechnen, Überschlag
+ 5. Arithmetische
+ Gesetzmäßigkeiten und Muster entdecken, beschreiben und begründen Zahlenmauer, schöne Päckchen
+ Muster
+ Zahlaspekte im Alltag: Anzahl, Ordnungszahl, Wimmelbild mit Hausnummern,
+ 6. Zahlen in der Umwelt
+ Maßzahl, Code Preisen, Uhr
+ 7. Übersetzung in die Darstellen an Arbeitsmitteln, Wechsel der
+ Zwanzigerfeld, Wendeplättchen
+ Bildsprache Darstellungsformen (EIS)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 81
+
+## F81
+10 Didaktische Prinzipien nach PIKAS
+
+ • Operatives Prinzip
+ • Spiralprinzip
+ • Prinzip der Vernetzung von Darstellungsformen
+ Achtung!
+ • Prinzip der durchgängigen Sprachbildung Didaktische Prinzipien werden
+ • Prinzip der zunehmenden Mathematisierung in unterschiedlichen
+ Kontexten manchmal
+ • Prinzip der natürlichen Differenzierung unterschiedlich, teilweise
+ • Prinzip des Lernens und Übens in Sinnzusammenhängen überlappend beschrieben.
+
+ • Prinzip des aktiven Lernens
+ • Prinzip der prozessorientierten Lernstandfeststellung
+ • Prinzip der ermutigenden Leistungsbeurteilung
+
+ (Selter, 2017, S. 178f)
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 82
+
+## F82
+Take home Messages
+
+ • Mathematiklernen ist ein aktiver Prozess, bei dem ausgehend von bestehenden Vorkenntnissen neues
+ Wissen im Austausch mit anderen konstruiert wird.
+ • Es gibt verschiedene Lerntheorien. In der Mathematikdidaktik dominiert ein konstruktivistisches
+ Lernverständnis.
+ • Der Mathematikunterricht soll einen Beitrag zur Allgemeinbildung leisten, indem Erfahrungen zur
+ Anwendungsorientierung, Strukturorientierung und Problemorientierung im Mathematikunterricht
+ thematisiert und ermöglicht werden.
+ • Die Inhalte des Mathematikunterrichts werden auf nationaler Ebene von den Bildungsstandards durch die
+ KMK vorgegeben. Diese sind nach fünf prozessbezogenen Kompetenzen und fünf inhaltsbezogenen
+ Kompetenzbereichen gegliedert. Es gibt zudem bundesländerspezifische Vorgaben, aus denen
+ Schulcurricular erstellt werden.
+ • Die Bildungsstandards machen inhaltliche Vorgaben zu prozessbezogenen und inhaltsbezogenen
+ Kompetenzen bzw. Inhaltsbereichen.
+ • Prozesse des Lehrens und Lernens werden nach verschiedenen didaktischen Prinzipien bzw. Grundideen
+ gestaltet. Diese beantworten Fragen danach, wie mathematisches Lernen initiiert wird, wie Inhalte
+ repräsentiert werden können und wie sie auch über längere Prozesse hinweg strukturiert werden können.
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 83
+
+## F83
+Literatur
+
+ • Billion, L. (2025). StaLApp. https://idea-frankfurt.eu/projekte/stalapp/
+ • Billion, L. & Huth, M. (2023). Handlungen und Gesten von Lernenden an Diagrammen – eine semiotische Perspektive auf Darstellungen. In IDMI-Primar Goethe-Universität Frankfurt (Hg.), Beiträge zum Mathematikunterricht 2022. 56.
+ Jahrestagung der Gesellschaft für Didaktik der Mathematik in Frankfurt (S. 89–92). WTM-Verlag. https://doi.org/10.37626/GA9783959872089.0
+ • Billion, L., Huth, M. & Möller, V. (2020). Die Schweine sind zu klein. Die Rekonstruktion mathematischer Konzepte und Gesten in einer Spiel- und Erkundungssituation im Kindergarten. In M. Beck, L. Billion, M. Fetzer, M. Huth, V. Möller & A. Vogler
+ (Hg.), Multiperspektivische Analysen von Lehr-Lernprozessen. Multimodale, mathematikdidaktische, digitale und konzeptionelle Ansätze in verschiedenen Bildungskontexten. Festschrift für Prof. in Dr. Rose Vogel (S. 11–36). Waxmann.
+ • Billion, L., Huth, M. & Schreiber, C. (im Druck). Semiotische Analysen von schriftlichen, handlungsbasierten und gestischen Darstellungen – Handlungen und Gesten im mathematischen Zeichenprozess. In Schröer, M., Sinn, C., Rozsselet, V. &
+ Sähn, T. (Hg.), La Sémiotique, Organon pour une Recherche inter- et transdisciplinaire? Die Semiotik, Organon für eine Inter- und Transdisziplinäre Wissenschaft? Bestandsaufnahme semiotischer Ansätze im deutsch-französischen
+ Nachwuchsforschungsbereich der Geistes- und Naturwissenschaften.
+ • Franke, M. & Ruwisch, S. (2010). Didaktik des Sachrechnens in der Grundschule. Spektrum akademischer Verlag.
+ • Helmerich, M. & Lengnink, K. (2013). Spürnasen Mathematik, Mathekartei.
+ • Helmerich, M. & Lengnink, K. (2013). Spürnasen Mathematik, Mathekartei. Duden Schulbuchverlag.
+ • Hessisches Kultusministerium (1992). Rahmenplan Grundschule.
+ • Hessisches Ministerium für Kultus, Bildung und Chancen (o.J.). Bildungsstandards und Inhaltsfelder – Das neue Kerncurriculum für Hessen. Primarstufe Mathematik.
+ • https://www.mathematik-olympiaden.de/aufgaben/59/2/A59062.pdf; Regionalrunde, 2. Runde 2019 Mathematik-Olympiade, 6. Klasse
+ • Huth, M. & Billion, L. (2024). Diagrammatik im frühen mathematischen Lernprozess. In Beiträge zum Mathematikunterricht. 57. Jahrestagung der Gesellschaft für Didaktik der Mathematik in Essen. WTM-Verlag.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik – Grundschule. 4. Auflage. Springer Spektrum.
+ • Krauthausen, G. &Scherer, P. (2007). Einführung in die Mathematikdidaktik. Spektrum Akademischer Verlag.
+ • Krummheuer, G. (1992). Lernen mit "Format". Elemente einer interaktionistischen Lerntheorie. Diskutiert an Beispielen mathematischen Unterrichts. Deutscher Studien Verlag.
+ • Krummheuer, G. & Brandt, B. (2001). Paraphrase und Traduktion. Partizipationstheoretische Elemente einer Interaktionstheorie des Mathematiklernens in der Grundschule. Beltz Wissenschaft, Deutscher Studien Verlag.
+ • Kultusministerkonferenz (KMK, 2022). Bildungsstandards für das Fach Mathematik Primarbereich. Beschluss der Kultusministerkonferenz vom 15.10.2004, i.d.F. vom 23.06.2022.
+ • Lengnik, K. & Helmerich, M. (2014). Spürnasen Mathematik. Themenheft Raum und Form 4. Duden Schulbuchverlag.)
+ • Lensing, F. (2021). Das Begreifen begreifen. Auf dem Weg zu einer funktionalistischen Mathematikdidaktik. Springer VS: Wiesbaden (https://link.springer.com/book/10.1007/978-3-658-32807-8)
+ • Marxer, M.; Prediger, S.; Schnell, S. (2010). Wie verteilen wir di eMüllgebühren? Bildungswirksame Erfahrungen beim Entwickeln und Diskutieren normativer Modellierungen. Praxis der Mathematik in der Schule, 52(36), 19–25.
+ • Prediger, S., Barzel, B., Hußmann, S. & Leuders, T. (2013). Mathewerkstatt 6. Cornelsen.
+ • Selter, C. (2017). Guter Mathematikunterricht. Konzeptionelles und Beispiele aus dem Projekt PIKAS. Cornelsen.
+ • Walther, G., Heuvel-Panhuizen, M., Granzer, D., Köller, O. (2012). Bildungsstandards für die Grundschule: Mathematik konkret. Cornelsen.
+ • Winter, H. (1996). Mathematikunterricht und Allgemeinbildung. Mitteilungen der Gesellschaft für Didaktik der Mathematik, 61, 37–46.
+ Abbildungen:
+ https://www.westermann.de/reihe/DEREGSAA17/Denken-und-Rechnen-Allgemeine-Ausgabe-2017
+ https://www.klett.de/produkt/isbn/978-3-12-201760-6
+ https://www.klett.de/produkt/isbn/978-3-12-011620-2
+ https://pikas-mi.dzlm.de/leitideen/aufgaben-adaptieren/tipps-und-herausforderungen-bereithalten/unterricht
+ https://kira.dzlm.de/node/137
+ https://pikas.dzlm.de/schumas/arithmetik-34/modul-1/mini-module/13-produktives-üben
+ https://kira.dzlm.de/diagnose-co/leistungsstarke-kinder
+ https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_9_-_Leistungen_wahrnehmen/UM/
+ Leistungen_wahrnehmen_Beispiele_fuer_Standortbestimmungen/Klasse1/Standort_FormenFolgen_Schuelermaterial.pdf
+ https://pikas.dzlm.de/unterricht/leistung/leistungen-beurteilen-und-rückmelden/das-zählt-mathe
+
+19. Oktober 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 84

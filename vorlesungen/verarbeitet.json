@@ -364,11 +364,18 @@
   "1C5bUc2wlFcx-e3KhfvS5KBhdqmTnU0NU": {
    "name": "02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
-   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "ergebnis": "einheit",
+   "nr": 2,
+   "titel": "Ziele und Funktionen des Mathematikunterrichts",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v02.json",
+    "material/g1-v02.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-25T06:30"
+   "zeit": "2026-11-25T12:41"
   },
   "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
    "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",
@@ -642,6 +649,15 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-24T17:45"
+  },
+  "1Gi_fiyheEWKj_lwC207herPQfGhCD-me": {
+   "name": "Aufgabe4.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Aufgabe oder Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-25T12:39"
   }
  }
 }
