@@ -368,7 +368,7 @@
    "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-24T18:28"
+   "zeit": "2026-11-25T00:25"
   },
   "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy": {
    "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",

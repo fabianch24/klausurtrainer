@@ -1,0 +1,269 @@
+# Krämer & Peez – Spuren, Muster und Markierungen.pdf
+Pfad: Claude/Literatur/Ästhetische Bildung/Kunst – Texte aus OLAT (23.11.2026)
+Id: 1EomWxIApxF59ZVR3nnPGxRIybH_iUjiK
+## S1
+28 BDK-Mitteilungen 4.2015
+
+Andreas Krämer & Georg Peez
+Spuren, Muster und Markierungen
+Fallforschung zu grafischen Äußerungen eines Sechsjährigen
+mit dem Smartphone
+
+Die „freie“, d.h. nicht aufgabengebundene Kinder- und Jugendzeich- mini Smartphone; Bildschirmdiagonale: 10,85 cm bzw. 4.27 Zoll)
+nung wird seit mehr als einem Jahrhundert im europäischen Raum seines Vaters anfertigte. Sie wurden jeweils ohne Aufforderung oder
+und darüber hinaus als eigenständige ästhetische Praxis von Kindern Bildauftrag gezeichnet. Laut seinem Vater zeichnet Arne gerne und
+angesehen. Aufgrund dessen hat sich ein Forschungsbereich etab- oft auf diese Weise. Arne wurde die Funktionsweise des Programms
+liert, in dem die bildnerischen Praxen von (Klein-) Kindern, Heran- nicht erklärt, sondern er hat sich diese selbst erschlossen. Arne kann
+wachsenden und Jugendlichen untersucht werden – von den ersten hierfür das Programm „S Memo“ selbstständig öffnen und bedie-
+Schmierspuren des Säuglings bis zum Graffiti junger Erwachsener. nen, also Einstellungen wie Farbe, Form und Größe der ‚Stifte‘ oder
+In den letzten Jahren haben, vor allem durch Smartphones und Tab- ‚Pinsel‘ vornehmen, Schritte rückgängig machen etc. (Anm. 1) Diese
+let-Computer, mobile Endgeräte mit Multi-Touchscreen, Einzug in Kompetenzen wurden zudem in einer Befragung im Nachhinein
+den Alltag von Kindern gehalten. Meist benutzen die Kinder zunächst deutlich. Besonders das Zeichnen auf dem Bildschirm des Smart-
+die Geräte ihrer Eltern mit, bevor sie etwa ab Ende der Grundschul- phones übt auf Arne eine große Faszination aus; einen ihm ebenfalls
+zeit vermehrt eigene Smartphones erhalten (Eggersmann u.a. 2015, zur Verfügung stehenden Tablet-Computer nutzt er hingegen nicht
+S. 30ff.). Der Anteil von Kindern und Jugendlichen, die einen solchen zum Zeichnen. Da es sich bei „S-Memo“ nicht um eine reine Grafik-
+Mini-Computer nutzen oder besitzen, steigt stetig. Im Jahr 2014 lag App handelt, sondern – wie der Name bereits deutlich macht – um
+die Quote bei den Sechs- bis Siebenjährigen bei 20 % und bei den ein Programm zum Erstellen von Notizen, setzt Arne Buchstaben,
+Zwölf- bis Dreizehnjährigen bei 85 % (http://de.statista.com). Neben Zahlen und Emoticons teilweise zusätzlich zu den graphisch-male-
+den vielen Spielen können auf jedem mobilen Endgerät sogenannte rischen Gestaltungsmitteln ein.
+„Mal- und Zeichen-Apps“ verwendet werden. Der Multi-Touchscreen des benutzten Smartphones ist kapazita-
+Nicht nur im Alltag, sondern auch beispielsweise im Fotografie-, tiv, d.h. dass der Druck einer Eingabe nicht gemessen wird. Er wird
+Kunst- und Design-Bereich werden die mobilen Endgeräte immer von Arne nur direkt mit den Fingern bedient, obwohl auch die Ein-
+wichtiger. Nicht zuletzt präsentiert z.B. David Hockney in seinen gabe mit einem speziellen Stift möglich wäre. (Anm. 2) Die Software
+Ausstellungen iPad- und iPhone-Zeichnungen und -Malereien (Bar- „S Memo“ simuliert weitgehend Funktionen, die in einer analogen
+ringer/Devaney u.a. 2012), die auch in einem aktuellen Schulbuch Zeichnung durch unterschiedliche Stifte und Pinsel in ähnlicher
+behandelt werden (Goritz u.a. 2014, S. 38f.). In der Kinderzeichnungs- Weise erreicht werden könnten. Ausnahmen und Besonderheiten
+forschung ergeben sich Korrespondenzen der Gesten beim ersten werden weiter unten aufgezeigt.
+Spur-Schmieren und Kritzeln im Alter von 9 bis 24 Monaten zu den
+Fingergesten zur Bedienung von Multi-Touchscreens (Peez 2014a; Bisherige Untersuchungen
+Peez 2014b). Streicht man bei aufgerufener Mal- und Zeichensoft-
+ware mit der Kuppe eines Fingers über den berührungssensitiven In der deutschsprachigen kunstpädagogischen Fachliteratur gibt es
+Bildschirm, dann zeigen sich keine materiellen, sondern virtuelle, nur wenige Forschungsansätze, die sich mit der digital erstellten
+digital erzeugte und nachverfolgbare Veränderungen durch die Kinderzeichnung beschäftigen. Die frühesten Studien hierzu erfolg-
+Bewegung. Die Softwareanwendung simuliert unmittelbar visuell ten ab 1996 am Institut für Kunstpädagogik der Universität Gießen
+wahrnehmbare Ereignisse auf dem Bildschirm, die den Erfahrungen (Steinmüller/Mohr 1998; von Criegern/Mohr 1999; Mohr 2005). Die
+des Setzens von Spuren zunächst zu entsprechen scheinen – auch Kinder im Vorschulalter zeichneten mit drucksensitiven Stiften auf
+wenn das analoge multisensuelle Erlebnis mit „echten“ Materialien Grafiktabletts am Computer. Das damalige Zeichnen war geprägt
+wie Fingerfarbe freilich keinesfalls mit dem Spuren-Hinterlassen auf von der Distanz zwischen der horizontalen Handlungsebene des
+einem Touchscreen verglichen werden kann. Dennoch oder gerade Eingabeinstruments und der hiervon getrennten vertikalen Dar-
+deswegen scheint nicht nur für Kinder eine Faszination im Umgang stellungsebene der Bildschirmanzeige. Mit anderen Worten: Die
+mit solcher Software zu bestehen. Bewegung des Stifts mit der Hand hinterließ auf dem Grafiktablett
+ überhaupt keine Spuren, sondern musste am Monitor koordiniert
+Kontext des Falls und wichtige Daten und gesteuert werden, ähnlich dem Umgang mit einer Computer-
+ Mouse. Die Begriffe „Medium“ und „Prozess“ fassen zwei zentrale
+In den nachfolgend vorgestellten Ausschnitten einer umfassenderen Ergebnisse zusammen: „Interesse am Medium“ (Steinmüller/Mohr
+ethnographischen Fallstudie wird das bildnerische Verhalten eines 1998, S. 122) zeigte sich beispielsweise dadurch, dass von den Kin-
+sechsjährigen Jungen am Smartphone seines Vaters aufgrund der dern in Vorschul- und Grundschulalter die digitalen Werkzeuge wie
+mittels Screenshots festgehaltenen bildnerischen Ergebnisse analy- „Farbtopf“, „Staubsauger“ oder „Bombe“ „schließlich nur noch um
+siert. ihrer selbst willen“ eingesetzt wurden, „sicherlich auch aufgrund des
+Arne ist im Oktober 2008 geboren, die hier zu untersuchenden Bilder visuellen-dynamischen, ja kinetischen Effekts, den diese computer-
+sind im Spätsommer bis Herbst 2014 rund um seinen 6. Geburts- typischen, konventionell nicht verfügbaren Werkzeuge hervorrufen“
+tag entstanden: Demnach war Arne zum Zeitpunkt der Zeichnungen (Steinmüller/Mohr 1998, S. 122); ein Phänomen, das auch bei Sechst-
+ca. 5 Jahre, 10 Monate bis 6 Jahre, 2 Monate alt. Untersucht werden klässlern beobachtet werden konnte (Kirchner 2007, S. 100). Hiermit
+digitale Zeichnungen, die er auf dem „S4mini“ (Samsung Galaxy S4 hängt das zweite Ergebnis zusammen, dass die Kinder ihr bildneri-
+## S2
+BDK-Mitteilungen 4.2015 29
+
+ Auswertung der Bilder in Bezug auf das Ausdrucksvermögen ergab
+ eine stärkere Expressivität der digitalen Bilder; u.a. deshalb, weil far-
+ bige Hintergründe für die Tierzeichnungen digital leicht zu gestalten
+ sind, während die Hintergründe der konventionell auf Papier erstell-
+ ten Zeichnungen meist einfach unbearbeitet weiß und somit „aus-
+ druckslos“ blieben (Kiebler/Morger 2014, S. 10f.). (Anm. 3)
+
+ Interpretative Annäherung an
+ eine Zeichnung von Arne
+ Die Zeichnung des ca. sechsjährigen Jungen (Abb. 1) (Anm. 4) wird
+ bei näherer Betrachtung vor allem von zwei ornamentalen Elemen-
+ ten dominiert: (1) eine elfenbeinweiße bzw. hellbeige kritzelartige
+ geschlossene Form im Vordergrund, die mit immer gleichgroßen
+ schwarzen Rechtecken in oft ähnlichen Abständen überzogen ist, die
+ kaum über den Rand dieser kreisähnlichen Form hinausgehen. (2)
+ Darunter liegt eine stern-ähnliche Figur in hellem Grün: ein doppel-
+ ter Kreuzkritzel mit einem blaugrünen rechteckigen Punkt im unge-
+ fähren Schnittpunkt der acht leuchtend grünen Linien.
+ Mit diesen Markierungen lotet der Zeichner gestisch wesentliche
+ Aspekte der zweidimensionalen Fläche des Displays aus: die Horizon-
+ tale, die Vertikale, die zwei Diagonalen und das Zentrum, wie auch
+ eine zentrale mittige Fläche in der oberen Hälfte des Bildschirms.
+ Zugleich entsteht durch diese Einteilung und Klärung der hochfor-
+ matigen rechteckigen Fläche eine ornamentale Ordnung.
+ Hierunter liegt eine rote Fläche, die einem flächigen Kreuz ähnelt,
+ welche teilweise mit Hell- bzw. Pastellorange umzeichnet wurde.
+ Darunter befindet sich eine zentrale preußischblaue Ausmalung,
+ die mit Lila umfahren ist. Oben rechts und unten links ist jeweils die
+ karierte hellgelbe unbehandelte Hintergrundfläche des Programms
+ „S Memo“ sichtbar, die einem Heftblatt ähnelt.
+ Die gesamte Displayfläche ist durchaus dynamisch gefüllt und wirkt
+ sehr voll. Die Komposition ist in der oberen Hälfte zentriert. Das ‚Zei-
+ chenwerkzeug‘ wurde während des Zeichenprozesses gewechselt:
+ So sind die schwarzen Tupfer und Teile der gelbgrünen Striche mit
+ einem rechteckigen ‚Pinsel‘ gesetzt, während die roten, orangenen
+ und violetten Striche mit einem runden ‚Pinsel‘ gezogen wurden.
+ Die koordinierten Handgesten des Sechsjährigen hinterlassen
+ Spuren auf dem berührungssensitiven Bildschirm und führen zu
+ bestimmten Mustern, wie sie beispielsweise der Malpädagoge Arno
+ Stern erforscht und unter dem Begriff der „Formulation“ systemati-
+ siert hat (Stern 2012, S. 30ff.). Auf diese beruft sich u.a. die Kunst-
+ therapeutin Bettina Egger (Egger 2001). Auch in formal-grafisch
+Abb. 1 Zeichnung von Arne im Alter von ca. 6 Jahren auf den „S4mini“ (Samsung Galaxy S4 mini Smart-
+phone) mit dem Programm „S Memo“ orientierten Studien wurden diese Muster ermittelt (Maurer/Riboni
+ 2010).
+sches Verhalten viel stärker auf den Zeichenprozess hin ausrichte- Die digitale Fingerzeichnung von Arne weist die ontogenetisch frü-
+ten als auf ein fertiges Produkt. Sie legen Wert auf „Experimentieren“ hesten, aus Gebärden heraus entstehenden Spuren auf (von der
+und auf „Überraschungen durch neue Effekte“ (ebd.). obersten Ebene der Zeichnung ausgehend): (1) rhythmisch gesetzte
+In einer vorwiegend statistischen Studie zum „Digitalen Fingerma- Punkte: sogenannte „Pulspunkte“ (Egger 2001, S. 24) oder „Punktili“
+len“ von 2013 wurde die Nutzung von Multi-Touchscreens beim (Stern 2012, S. 44) in Form der immer gleichgroßen schwarzen Recht-
+grafischen bzw. malerischen Gestalten durch Kinder in der Schule im ecke in oft ähnlichen Abständen. Wenn beim analogen Zeichnen ein
+Kunstunterricht der 5. und 6. Klassenstufe anhand festgelegter Auf- Stift hierfür genutzt wird, spricht man im Rahmen der traditionellen
+gaben rund um das Thema „Tiere“ untersucht (Kiebler/Morger 2013; Kinderzeichnungsforschung von „Hiebkritzeln“ (Richter 1997 S. 26;
+2014). Eine der Fragestellungen lautete, ob der Einsatz von Smart- Seidel 2007, S. 133).
+phones – die mit den hier benutzten „iPods“ von Apple gleichgesetzt (2) Die darunterliegende hellbeige bzw. elfenbeinfarbene, freilich
+werden (ebd. 2013, S. 5) – „im Unterricht die Zeichen- und Maltech- im oberen Bereich eingedellte, aber doch geschlossene kreisähnli-
+nik (…) fördert“ und ob sich ein gesteigertes Ausdrucksvermögen che Form entsteht aus der „Drehgebärde“ (Stern 2012, S. 32). „Dank
+feststellen lässt, ebenfalls ob sich das Interesse am Kunstunterricht einer weiterhin zunehmenden Bestimmtheit der Gebärde wird das
+durch den Einsatz von digitalem Fingermalen steigern lässt (ebd., S. Kind fähig, das Ende der Schleife mit ihrem Anfang zu verbinden,
+6). Konventioneller Kunstunterricht und dessen Wirkung wurde also wodurch die erste Figur entsteht. Es kann die runde Figur sein oder
+mit Kunstunterricht verglichen, in dem „digitales Fingermalen“ zum die so genannte Tropfenfigur. Beide treten gleichzeitig oder nachei-
+Einsatz kam. Im Ergebnis führte die Nutzung der „iPods“ zu einer nander in einer unbestimmten Reihenfolge auf.“ (Stern 2012, S. 34)
+leichten Steigerung der Freude am Zeichnen und Malen. Die Selbst- (3) Eine solche geschlossene Figur wird häufig, oft zwangsläufig mit
+bewertung der entstandenen Ergebnisse durch die Kinder war „im einem so genannten „Kern“ (Stern 2012, S. 61) versehen: In den Kreis
+Vergleich zum konventionellen Malen extrem unterschiedlich“ (ebd., wird von Arne ein blaugrünes Rechteck (in der Größe der schwarzen
+S. 15). Es entstanden signifikant mehr digitale als analoge Bilder. Die Pulspunkte zuvor) als Mittelpunkt gesetzt.
+## S3
+30 BDK-Mitteilungen 4.2015
+
+(4) Darunter befindet sich in leuchtend hellem Grün die stern-ähnli-
+che Figur, ein doppeltes „Kreuz“ (Stern 2012, S. 66).
+Hiermit hat Arne – sicher unbewusst – drei wichtige grafische
+Formen ausgeführt: den Punkt, den geschlossenen Kreis sowie das
+rechtwinklige Kreuz, dies freilich doppelt, bestehend aus geraden
+Linien. Bettina Egger sieht diese als „Urformen“ an, sie sind „Ausdruck
+des Körperempfindens“ (Egger 2001, S. 38). Egger führt hierzu weiter
+aus: „So wie die Körperempfindung die Grundlage für das Lernen ist,
+sind die Urformen die Grundlage der visuellen Wahrnehmung. Daher
+verschwinden die Urformen auch nicht, wenn das Kind die figurative
+Phase erreicht.“ Im Alter von sechs Jahren ist dies bei Arne der Fall,
+zugleich beschäftigt er sich in seiner digitalen Fingerzeichnung mit
+dem grafischen Grund-Repertoire. Die Kunsttherapeutin stellt dies in
+einen größeren Zusammenhang: „Immer wieder, zum Teil als reine
+Urform, zum Teil in ein Thema integriert, kommen sie zum Ausdruck.
+(…) Sogar wenn wir Ausdrucksbilder von Erwachsenen betrachten,
+können wir diese grundlegenden Strukturen entdecken. (…) Gerade
+in der zeitgenössischen Kunst kommen sie besonders häufig vor. Ich
+sehe darin eine Parallele oder schon fast eher das Vorwegnehmen
+einer Bewegung, die sich durch die ganze Neuzeit hindurch zieht:
+Rückkehr und Besinnung auf den eigenen Körper.“ (Egger 2001, S. 38)
+(5) Betrachten wir die Kombination zwischen der hellgrünen sternar-
+tigen Form und dem geschlossenen beigen tropfenförmigen Kreis, so
+ähnelt dies stark der sogenannten „unorientierten Tastfigur“ (Egger
+2001, S. 26) ein Kreis, aus dem sich strahlenförmig gerade Linien –
+sogenannte „Richtungsstriche“ (Philipps 2004, S. 100) – die Kreisbe-
+grenzung schneidend und im größtmöglichen Richtungsunterschied
+zur Kreislinie nach außen verlaufen. Stern nennt dies „Strahlenfigur“
+(Stern 2012, S. 54ff.). Im Rahmen der Zeichenentwicklung entstehen
+hieraus in der Schemaphase Symbole für verschiedene Bildgegen-
+stände, beispielsweise neben der Sonne: Blume, Baumkrone, Haarfri-
+sur, Hand mit Fingern, Fuß mit Zehen, laufender Mensch, Käfer, Berg
+von oben, Seestern, Qualle, Lampe oder Feuerwerkskörper – um nur
+wenige zu nennen. Die erste Menschdarstellung, der sogenannte
+„Kopffüßler“ (Richter, 1997, S. 37ff.) gehört auch dazu, wenn – wie
+beim Kreuz – vier „Tastlinien“ ‚übrigbleiben‘ (Reiß, 1996, S. 63ff.).
+Im Zitat von Bettina Egger wird deutlich: Die Beschäftigung mit den
+grafischen und ornamentalen ungegenständlichen Grundformen
+ist keinesfalls mit Beginn der symbolischen Darstellung, also in der
+Schemaphase (Richter 1997, S. 37ff.), abgeschlossen. Arnes Handy-
+zeichnungen sind demnach zeitlich nicht im Übergang zwischen
+sensomotorischer Phase (ca. 0 bis 4 Jahre) und Schemaphase (ab ca.
+ Abb. 2 Zeichnung von Arne im Alter von ca. 6 Jahren auf den „S4mini“ (Samsung Galaxy S4 mini Smart-
+4 Jahre) zu verorten, sondern das Ornamentale kann in jeder Alters- phone) mit dem Programm „S Memo“
+stufe für einen Zeichner interessant sein.
+Die Zeichnung des Sechsjährigen ist sehr komplex aufgebaut – u.a. spitze‘ in der Grundform zu platzieren. In diesen ‚Löchern‘ wird der
+erkennbar durch die häufigen und kontrastiven Farbwechsel – und karierte Grund der ‚Zeichenfläche‘ rückstandsfrei wieder sichtbar, der
+sie zeigt z.B. durch die klare Ausrichtung der Diagonalen eine geübte zuvor teils in mehreren ‚Farbschichten‘ überdeckt wurde. Die Kom-
+Hand-Augen-Koordination. Es handelt sich um eine Zeichnung, die paktheit der großen geschlossenen Figur, die Arne nicht mit einer
+nicht abbildet, sondern mit der motorische sowie grafische Grund- Bezeichnung gegenständlich benennt, wird auf diese Weise ‚punk-
+lagen auf dem berührungssensitiven Bildschirm untersucht werden. tuell aufgelockert‘.
+ Dass es sich hierbei nicht um zufällige Versuche handelt, sondern um
+Erkundung der spezifischen Möglichkeiten bewusste Gestaltung, ist daran nachzuvollziehen, dass an den Rand
+von Mal- und Zeichen-Software fast jedes ‚Lochs‘ halbtransparente blaue Punkte gesetzt wurden.
+ Mit einer etwas kleineren ‚Pinselspitze‘ tupft Arne diese so auf, dass
+Anhand einer zweiten Zeichnung (Abb. 2) lassen sich spezielle Eigen- sie an das ‚Loch‘ reichen oder dieses überschneiden. Auch hier zeigt
+schaften von Grafiksoftware und dem Umgang damit durch Arne sich das Prozessuale des Zeichenvorgangs: Auf frühere Handlun-
+erörtern. Neben dem üblichen unterschiedlich farbigen, gestischen gen – das ‚Radieren‘ oder ‚Löcher-Setzen‘ – wird mit Folgehandlun-
+Auftrag von Linien mit dem Finger benutzt Arne hier das ‚Radier- gen wiederholend und zugleich variierend reagiert, ohne dabei einen
+Werkzeug‘ und die Transparenz-Einstellungen der ‚Pinselspitzen‘ als gegenständlichen Bezug zu haben. Es handelt sich um ein Auskund-
+gestalterische Mittel. Aus Gründen des Umfangs soll an dieser Stelle schaften der Möglichkeiten sowie um ein „Spiel mit den bildneri-
+auf eine detaillierte Beschreibung des Bildes verzichtet werden. schen Mitteln“ (Röttger 1960) an sich.
+In Abbildung 2 befindet sich eine zentral platzierte, ungefähr drei- In einer analogen Zeichnung ist das ‚Radieren‘ in dieser völlig rück-
+eckige, vertikalsymmetrische kompakte Figur, die mit verschiedenen standfreien Weise nicht möglich. Auf einem Zeichenblatt mit analo-
+Farben gefüllt ist, etwa Hellgrün, Schwarz, Rot, Violett und Blau. gen Spuren bleiben letztlich immer Reste. Höchstens ein sogenannter
+Die Besonderheit besteht in dieser Zeichnung darin, dass das ‚Radier- Tintenkiller könnte eine ähnliche Wirkung erzielen. Der Vorgang hat
+Werkzeug‘ benutzt wurde, um runde ‚Löcher‘ mit großer ‚Pinsel- hierdurch etwas Magisches. Auch der gleichmäßige Übergang von
+## S4
+BDK-Mitteilungen 4.2015 31
+
+einem deckenden zu einem transparenten Farbauftrag ist im analo- Anmerkungen
+gen Bereich meist nicht leicht zu erreichen. (1) Das Programm „S Memo“ der Firma „Samsung Telecommunication America“ hält unterschiedliche
+ Möglichkeiten, Erinnerungsnotizen – sogenannte Memos – zu erstellen bereit: beispielsweise
+ handschriftliche Notizen, Skizzen, Sprachaufnahmen oder eingetippte Texte mit Emoticons,
+Fazit und Ausblick welche nachbearbeitet, kommentiert oder versandt werden können. Es ist nicht speziell für
+ Kinder gemacht.
+ (2) Statt nur von einem Finger, erkennt der Multi-Touchscreen die Berührung von mehreren Fingern
+Vielfältige Veränderungen können auf der Zeichenfläche des Touch- gleichzeitig.
+screens verursacht, aber mindestens ebenso schnell auch wieder (3) Anna Maria Loffredo berichtete über den Einsatz von „iPads“ im Kunstunterricht an einer US-ame-
+ rikanischen Highschool (Loffredo 2014).
+rückstandsfrei verworfen werden. Dies ist ein Grund, warum Kinder- (4) Für die Abbildungen der digitalen Zeichnungen werden die Menüleisten des Betriebssystems und
+ des Programms hier mit reproduziert. Denn diese gehören zwar nicht zum Bild, sind aber wäh-
+zeichnungen auf diesen Geräten in größerer Anzahl entstehen als rend der Bearbeitung ständig präsent und bilden damit den Kontext der Erzeugnisse.
+analoge Zeichnungen auf Papier (Kiebler/Morger 2013; 2014, S. 9f.).
+Die Spuren auf dem Touchscreen sind deutlicher sichtbar und satter Literatur
+als z.B. Buntstifte oder Filzstifte auf einem Papier. Die Farben ‚leuch- Barringer, Tim/Devaney, Edith u.a.: David Hockney: A Bigger Picture. Katalog. London, Royal Academy
+ten‘ stärker, haben eine andere Präsenz – schon allein deshalb, weil of Arts. Köln, Museum Ludwig. München (Hirmer) 2012.
+ Criegern, Axel von/Mohr Anja: Kinderzeichnung am Computer: vom Ergebnis zum Prozeß. In: Neuß,
+der Bildschirm an sich leuchtet. Diese Charakteristika sprechen Norbert (Hg.): Ästhetik der Kinder. Frankfurt a. M. 1999, S. 251–271.
+Kinder besonders an und erhöhen meist die Expressivität. Hiermit Egger, Bettina: Bilder verstehen. Bern (Zytglogge) (6. Aufl.) 2001.
+ Eggersmann, Matthias/Malberg, Simon/Specht, Simon/Zumbansen, Lars: mobil – aktiv – entrückt?
+gäbe es für „grafische Äußerungen“ ‚an sich‘ im Sinne von Dieter Schüler erforschen Nutzungsmuster sozialer Medien im Schulalltag. München (kopaed) 2015.
+Maurer (Maurer/Riboni 2010, Bd. 3, S. 17ff.) so etwas wie eine höhere Goritz, Christoph/Michaelis, Margot/Peez, Georg (Hg.): Werkstatt Kunst. Band 2. Module für den
+ Kunstunterricht, Klassen 7–10. Braunschweig (Schroedel Verlag) 2014.
+Prägnanz beim digitalen Zeichnen. Kiebler, Susanne/Morger, Vinzenz: Digitales Fingermalen – Nutzung von iPods im Gestaltungsunter-
+ richt der 5. und 6. Primarstufe. Materialien zur Bildungsforschung, Nr. 9 / 2013. Kreuzlingen (CH)
+Zugleich ist das Zeichnen auf dem Smartphone für Kinder attraktiv, (Pädagogische Hochschule Thurgau, Fachbereich Gestaltung und Kunst) 2013. http://www.phtg.
+da es ein Erkunden der ‚Welt der Erwachsenen‘ ist, weil das Gerät vor- ch/fileadmin/user_upload/Dokumente/PFW/Materialien_zur_Bildungsforschung_Nr._9.pdf
+ Kiebler, Susanne/Morger, Vinzenz: Digitales Fingermalen. Nutzung von iPods im Gestaltungsunter-
+wiegend von den Eltern verwendet wird. richt der 5. und 6. Primarstufe. In: BDK-Mitteilungen, 1, 2015, S. 7–11.
+‚Zeichnen‘ mit dem Finger auf dem Touchscreen ist ein Hinterlas- Kirchner, Constanze: Digitale Kinderzeichnung im Übergang zum Jugendalter. In: Peez, Georg (Hg.):
+ Handbuch Fallforschung in der Ästhetischen Bildung / Kunstpädagogik. Baltmannsweiler
+sen von digital erzeugten, immateriellen und zugleich sichtbaren (Schneider Verlag) 2007, S. 90–101.
+Spuren. Die Eingabe erfolgt motorisch mit den Fingerkuppen (oder Loffredo, Anna Maria: Kunstunterricht mit analogen und digitalen Mitteln. In: BDK-Mitteilungen, 4,
+ 2014, S. 4–7.
+wahlweise mit speziellen Stiften), also im Analogen. Die Bewegun- Maurer, Dieter/Riboni, Claudia: Wie Bilder „entstehen“. Zeichnungen und Malereien von Kindern aus
+gen – wie das Auftupfen oder das Ziehen einer Linie – sind der Moto- Europa. Zürich (Verlag Pestalozzianum) 2010.
+ Mohr, Anja: Digitale Kinderzeichnung. München (kopead) 2005.
+rik des Zeichnens oder Schmierens gleich. Somit entsprechen auch Peez, Georg: Mit Fingerspitzengefühl zu Erfahrung und Wissen. In: merz | medien + erziehung. Zeit-
+die Formen, Muster oder Ornamente weitgehend denen, die aus der schrift für Medienpädagogik, 2, 2014, S. 67–73.
+ Peez, Georg: Mit den Fingern die Welt erkunden. Ein Forschungsprogramm zur motorischen und
+Erforschung der Kinderzeichnung oder der Grafik bekannt sind. Die haptischen Nutzung des Touchscreens aus Sicht der Kleinkind- und Kinderzeichnungsforschung.
+Resultate ‚hinter der Schnittstelle‘ des Touchscreens im Digitalen In: Zeitschrift DISKURS Kindheits- und Jugendforschung, 3, 2014, S. 317–336.
+ Philipps, Knut: Warum das Huhn vier Beine hat. Das Geheimnis der kindlichen Bildsprache. Darmstadt
+sind mit anderen Charakteristika ausgestattet, die mit dem Analo- (Philipps) 2004.
+gen – also beispielsweise dem Auftrag von Farbmaterial – überhaupt Reiß, Wolfgang: Kinderzeichnungen. Wege zum Kind durch seine Zeichnung. Neuwied (Luchterhand)
+ 1996.
+nicht entsprechen. Sie gehorchen den digitalen Gesetzmäßigkeiten. Richter, Hans-Günther: Die Kinderzeichnung. Entwicklung – Interpretation – Ästhetik (5. Aufl.). Berlin
+Bei der kunstdidaktischen Konzeption für Anregungen und Unter- (Cornelsen) 1997.
+ Röttger, Ernst: Das Spiel mit den bildnerischen Mitteln [mehrere Bände]. Ravensburg (Otto Maier) ab
+richt mit digitalen Medien – hier insbesondere den grafischen und 1960.
+‚malerischen‘ Äußerungen auf dem Touchscreen (Kiebler/Morger Seidel, Christa: Leitlinien zur Interpretation der Kinderzeichnung. Lienz (A) (Journal Verlag) 2007.
+ Steinmüller, Gerd/Mohr, Anja: Medium und Prozeß. Zum ästhetischen Verhalten von Kindern am
+2013; 2014; Loffredo 2014) – ist diese Differenz zwischen Analog und Computer. In: Kirschenmann, Johannes/Peez, Georg (Hg.): Chancen und Grenzen der Neuen
+ Medien im Kunstunterricht, Hannover (BDK-Verlag) 1998, S. 116–124.
+Digital konzeptionell verstärkt zu berücksichtigen. Stern, Arno: Wie man Kinderbilder nicht betrachten soll. München (Zabert Sandmann) 2012.
+
+ Andreas Krämer ist Absolvent der Städelschule (Staatliche Hoch-
+ schule für Bildende Künste, Frankfurt a.M.) sowie Student für das
+ Lehramt an Gymnasien an der Goethe-Universität Frankfurt a.M.;
+ E-Mail: cramir@stud.uni-frankfurt.de
+ Dr. Georg Peez ist Professor für Kunstpädagogik an der Goethe-Uni-
+Abb. 3 Weitere von Arne im Alter von ca. 6 Jahren erstellte Bilder auf dem Smartphone (in diesem Beitrag
+nicht analysiert) versität Frankfurt a.M.; E-Mail: peez@kunst.uni-frankfurt.de

@@ -1,5 +1,5 @@
-# Lernpaket Arithmetik.md
-Pfad: Eingang
+# G1 Arithmetik – Lernpaket.md
+Pfad: Lernpakete
 Id: 1VLxKjMwmcjxGPlF0RZGNQFvCV_IhWZ5V
 ## A1
 # Lernpaket Arithmetik (Stand 24.11.2026)
