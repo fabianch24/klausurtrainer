@@ -8,9 +8,11 @@
   "erstellt": "2026-11-17",
   "modelle": {
    "erstellt": "groq/gpt-oss-120b",
-   "geprueft": "gemini-3.6-flash"
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "gemini-3.5-flash-lite"
   },
-  "entfernt": 0
+  "entfernt": 0,
+  "nachgeprueft": "2026-11-25"
  },
  "recap": "### Überblick\n- Die Vorlesung behandelt **Bildung**, **Innovation** und deren theoretische Grundlagen.\n- Zentral sind die Konzepte von **Wilhelm von Humboldt**, der **kritischen Theorie** (Adorno, Horkheimer) und der **dekolonialen Perspektive**.\n\n### Humboldt\n- Bildung = Wechselwirkung zwischen dem Menschen und der Welt (F10‑11).\n- Sie ist kein Mittel zum Zweck, sondern ein **Selbstzweck** (F11).\n\n### Kritische Theorie\n- **Adorno**: Bildung muss zur Reflexion befähigen und das **Nicht‑Mitmachen** ermöglichen (F17).\n- **Horkheimer**: Bildung ist ein transformativer Prozess, nicht Selbstoptimierung (F18).\n\n### Dekoloniale Perspektive\n- **Epistemische Gewalt**: Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar macht (F21).\n- Frage nach **Wessen Wissen** gilt als Bildung (F20‑21).\n\n### Praxisbezug\n- Methoden: **MURMELGRUPPE**, **Handzeichen**, Fallbeispiele (F7‑9, F14‑15).\n- Fallvignette aus den USA illustriert die Diskrepanz zwischen schulischer und außerschulischer Bildung (F22).\n\n:::vergleich Bildungsverständnis (F9‑11)\n# Humboldt\n- Bildung = Wechselwirkung, Selbstzweck\n# Kritische Theorie\n- Bildung = Reflexion, Widerstand\n:::\n\n:::baum Dekoloniale Theorie (F21)\nDekoloniale Theorie\n  Epistemische Gewalt :: Westliche Wissensdominanz\n  Wessen Wissen? :: Frage nach universeller Gültigkeit\n:::\n\n:::kette Methodisches Vorgehen (F4)\nFallbeispiel :: Ausgangspunkt\n-> Theoretische Auseinandersetzung :: Analyse\n-> Erkenntnisse :: Ergebnisse\n-> Entwicklungen :: Ausblick\n:::",
  "karten": [
