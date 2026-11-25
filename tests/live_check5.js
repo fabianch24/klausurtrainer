@@ -5,7 +5,8 @@ const { chromium, devices } = require('playwright');
 const BASIS = process.env.BASIS || 'https://prufungstrainer.netlify.app/', EIGEN = new URL(BASIS).hostname; // BASIS=<Vorschau-URL> prüft einen Entwurf
 const fehler = []; const ok = (bed, txt) => { console.log((bed ? 'OK   ' : 'FEHLER ') + txt); if (!bed) fehler.push(txt); };
 // Vor der Anmeldung erlaubt: das Anmelde-Fenster von Firebase, das Handys und Safari vorladen (siehe 30-speicher.js)
-const ANMELDEDIENST = /(^|\.)(prufungstrainer\.firebaseapp\.com|apis\.google\.com|gstatic\.com|googleapis\.com)$/;
+// www.google.com: das Anmeldefenster von Firebase (Google) lädt es manchmal selbst nach, nicht die App (Lauf #47 am 25.11.)
+const ANMELDEDIENST = /(^|\.)(prufungstrainer\.firebaseapp\.com|apis\.google\.com|gstatic\.com|googleapis\.com|www\.google\.com)$/;
 async function seite(b, opts) {
   const ctx = await b.newContext(opts), p = await ctx.newPage(), extern = [];
   p.on('request', (r) => { const u = new URL(r.url()); if (u.hostname !== EIGEN && u.protocol !== 'data:') extern.push(u.hostname + u.pathname.slice(0, 40)); });
