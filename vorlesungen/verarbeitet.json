@@ -658,6 +658,33 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-25T12:39"
+  },
+  "1owQvvRduRXCMRW-iAbNQnmJrX0hoZmo_": {
+   "name": "Aufgabe 4.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Aufgabe oder Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-26T15:56"
+  },
+  "1qQzOmT0WxCbhO2MkyLi4EReDR5mPeKvL": {
+   "name": "Becker ERzählkompetenz 2017.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Literatur",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-26T15:56"
+  },
+  "1Eps0HtLf5HC-ruPmLQt4EnWq3nOJ9KGG": {
+   "name": "EV7_Morpho2.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "fehler",
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-26T15:56"
   }
  }
 }
