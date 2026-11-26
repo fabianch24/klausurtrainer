@@ -1,0 +1,55 @@
+# Kraftbuch (Gym-Tagebuch, eigene Website): Bei Änderungen unter gym/ bauen, prüfen und nur bei Grün veröffentlichen.
+# Die Netlify-Seite legt der Ablauf beim ersten Mal selbst an (Geheimnis NETLIFY_AUTH_TOKEN wie beim Klausurtrainer).
+name: Kraftbuch
+on:
+  push:
+    branches: [main]
+    paths: ["gym/**", ".github/workflows/gym.yml"]
+  workflow_dispatch:
+concurrency:
+  group: kraftbuch
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  kraftbuch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Werkzeuge
+        run: |
+          pip install --quiet pillow
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Bauen und prüfen
+        run: |
+          python3 gym/bauen.py
+          node gym/tests/gym_test.js
+      - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        working-directory: gym
+        run: |
+          set -e
+          API=https://api.netlify.com/api/v1; AUTH="Authorization: Bearer $NETLIFY_AUTH_TOKEN"; NAMEN="fabians-kraftbuch kraftbuch-fabian kraftbuch-fc"; ID=""; SEITE=""
+          for N in $NAMEN; do ID=$(curl -sf -H "$AUTH" "$API/sites?filter=all&per_page=100&name=$N" | jq -r --arg n "$N" '[.[] | select(.name==$n)][0].id // empty'); if [ -n "$ID" ]; then SEITE=$N; break; fi; done
+          if [ -z "$ID" ]; then for N in $NAMEN; do ID=$(curl -s -X POST -H "$AUTH" -H "content-type: application/json" -d "{\"name\":\"$N\"}" "$API/sites" | jq -r '.id // empty'); if [ -n "$ID" ]; then SEITE=$N; echo "Neue Seite angelegt: https://$N.netlify.app"; break; fi; done; fi
+          test -n "$ID"
+          echo "SEITE=$SEITE" >> "$GITHUB_ENV"
+          npx --yes netlify-cli@27.16.1 deploy --prod --dir website --site "$ID" --message "GitHub ${GITHUB_SHA::7}"
+      - name: Live prüfen
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: |
+          sleep 5
+          curl -sf "https://$SEITE.netlify.app/" | grep -q "<title>Kraftbuch</title>"
+          curl -sf -o /dev/null "https://$SEITE.netlify.app/firebase/12.19.0/firebase-app.js"
+          curl -sf -o /dev/null "https://$SEITE.netlify.app/manifest.webmanifest"
+          echo "Kraftbuch ist live: https://$SEITE.netlify.app/"

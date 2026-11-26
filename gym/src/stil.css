@@ -1,0 +1,163 @@
+/* Kraftbuch: Kreide und Eisen. Hell wie Kreide auf Papier, dunkel wie Eisen. Farben der Hantelscheiben für Muskelgruppen. */
+:root {
+  --grund: #F2F0EA; --karte: #FFFFFF; --karte-2: #F7F6F2; --text: #17191D; --leise: #5C616B; --linie: #E2DED5;
+  --blau: #2F6BEA; --auf-blau: #FFFFFF; --gruen: #23874A; --gruen-grund: #E3F3E8; --auf-gruen: #FFFFFF; --rot: #C7392D; --gold: #946C00; --gold-grund: #FFF3C7;
+  --g-rot: #C7392D; --g-blau: #2F6BEA; --g-gelb: #9A7300; --g-gruen: #23874A; --g-lila: #7A4CC2; --g-grau: #5C616B;
+  --schatten: 0 1px 2px rgba(23, 25, 29, .06), 0 4px 14px rgba(23, 25, 29, .05);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --grund: #121418; --karte: #1B1E24; --karte-2: #22262D; --text: #F1EFEA; --leise: #A3A8B3; --linie: #2E323B;
+    --blau: #6E9BFF; --auf-blau: #0B1530; --gruen: #4CC27A; --gruen-grund: #17301F; --auf-gruen: #06200F; --rot: #FF7A6E; --gold: #F2C230; --gold-grund: #3A3010;
+    --g-rot: #FF7A6E; --g-blau: #6E9BFF; --g-gelb: #F2C230; --g-gruen: #4CC27A; --g-lila: #B79BFF; --g-grau: #A3A8B3;
+    --schatten: none;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--grund); color: var(--text); font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid var(--blau); outline-offset: 2px; }
+h1 { font-size: 30px; line-height: 1.1; margin: 0; letter-spacing: -.02em; }
+h2 { font-size: 19px; margin: 0; letter-spacing: -.01em; }
+h3 { font-size: 17px; margin: 0; }
+p { margin: 0; }
+.seite { max-width: 600px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(150px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); display: flex; flex-direction: column; gap: 14px; }
+.kopf { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
+.training-kopf { position: sticky; top: 0; z-index: 5; background: var(--grund); margin: 0 -16px; padding: 10px 16px 10px; border-bottom: 1px solid var(--linie); }
+.zeile { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.stapel { display: flex; flex-direction: column; gap: 10px; }
+.zeile.umbruch { flex-wrap: wrap; }
+.zeile.umbruch .segment { flex: 1 1 220px; }
+.zeile.umbruch > h2 { flex: 1 0 auto; }
+.stapel.eng { gap: 1px; }
+.dehn { flex: 1; min-width: 0; }
+.mitte { text-align: center; }
+.abstand { margin-top: 8px; }
+.leise { color: var(--leise); }
+.klein { font-size: 14px; }
+.fett { font-weight: 600; }
+.gold { color: var(--gold); font-weight: 600; }
+.fehler { color: var(--rot); }
+.zahl { font-variant-numeric: tabular-nums; }
+.gross { font-size: 26px; font-weight: 700; letter-spacing: -.02em; }
+.ic { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.2em; flex: none; }
+.leer { color: var(--leise); text-align: center; padding: 18px 8px; }
+
+/* Knöpfe */
+.knopf { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 18px; border-radius: 14px; border: 0; font-weight: 600; background: var(--karte); color: var(--text); text-decoration: none; transition: transform .12s ease; }
+.knopf:active { transform: scale(.97); }
+.knopf.breit { width: 100%; }
+.knopf.klein { min-height: 38px; padding: 6px 14px; font-size: 15px; border-radius: 11px; }
+.knopf.haupt { background: var(--blau); color: var(--auf-blau); }
+.knopf.gruen { background: var(--gruen); color: var(--auf-gruen); }
+.knopf.rot { background: var(--rot); color: #fff; }
+@media (prefers-color-scheme: dark) { .knopf.rot { color: #2A0905; } }
+.knopf.zweit { background: var(--karte); border: 1px solid var(--linie); box-shadow: var(--schatten); }
+.text-knopf { background: none; border: 0; color: var(--blau); font-weight: 600; padding: 8px 6px; border-radius: 10px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.text-knopf.rot, .knopf.text-knopf.rot { color: var(--rot); background: none; box-shadow: none; border: 0; }
+.text-knopf:disabled { opacity: .35; }
+.link { background: none; border: 0; padding: 0; font-weight: 700; text-align: left; }
+.zurueck { align-self: flex-start; background: none; border: 0; color: var(--blau); font-weight: 600; padding: 6px 0; display: inline-flex; align-items: center; gap: 2px; }
+
+/* Karten */
+.karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 18px; padding: 14px; box-shadow: var(--schatten); display: flex; flex-direction: column; gap: 10px; text-align: left; width: 100%; }
+.raster { display: grid; gap: 12px; }
+@media (min-width: 560px) { .raster { grid-template-columns: 1fr 1fr; } }
+.uebungsliste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: 15px; }
+.uebungsliste .zahl { display: inline-block; min-width: 3.4em; }
+.werte { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.monat { margin-top: 10px; color: var(--leise); font-size: 15px; text-transform: none; }
+.verlauf-karte { color: inherit; font: inherit; }
+.satzliste { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 3px; }
+.verlauf-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-variant-numeric: tabular-nums; }
+
+/* Training */
+.titel-eingabe { border: 0; background: none; font-size: 24px; font-weight: 700; letter-spacing: -.02em; padding: 4px 0; min-width: 0; width: 100%; border-bottom: 1px dashed transparent; }
+.titel-eingabe:focus { outline: none; border-bottom-color: var(--linie); }
+.empfehlung { color: var(--gruen); background: var(--gruen-grund); border-radius: 10px; padding: 8px 10px; }
+.saetze { display: flex; flex-direction: column; gap: 4px; }
+.satz { display: grid; grid-template-columns: 38px minmax(0, 1fr) 74px 58px 44px; gap: 6px; align-items: center; border-radius: 10px; padding: 3px 2px; }
+.satz.kopfzeile { font-size: 12px; font-weight: 600; color: var(--leise); padding-bottom: 0; }
+.satz.kopfzeile span:nth-child(n+3) { text-align: center; }
+.satz.ok { background: var(--gruen-grund); }
+.satz-nr { height: 36px; border-radius: 9px; border: 0; background: var(--karte-2); font-weight: 700; font-variant-numeric: tabular-nums; }
+.satz-nr.art-w { color: var(--g-gelb); } .satz-nr.art-d { color: var(--g-lila); } .satz-nr.art-f { color: var(--rot); }
+.vorher { background: none; border: 0; color: var(--leise); font-size: 14px; font-variant-numeric: tabular-nums; text-align: left; padding: 6px 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vorher:not(:disabled):active { color: var(--blau); }
+.zahl-eingabe { width: 100%; height: 38px; border-radius: 9px; border: 1px solid var(--linie); background: var(--karte-2); text-align: center; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; padding: 0 4px; }
+.zahl-eingabe::placeholder { color: var(--leise); opacity: .7; font-weight: 500; }
+.zahl-eingabe:disabled { background: transparent; border-color: transparent; opacity: 1; -webkit-text-fill-color: var(--text); }
+.haken { width: 44px; height: 38px; border-radius: 10px; border: 0; background: var(--karte-2); color: var(--leise); display: grid; place-items: center; }
+.haken[aria-pressed="true"] { background: var(--gruen); color: var(--auf-gruen); }
+.rekord-marke { grid-column: 1 / -1; color: var(--gold); background: var(--gold-grund); font-size: 13px; font-weight: 600; border-radius: 8px; padding: 3px 8px; justify-self: start; }
+
+/* Übungen */
+.suche { width: 100%; height: 46px; border-radius: 13px; border: 1px solid var(--linie); background: var(--karte); padding: 0 14px; font-size: 17px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; border: 1px solid var(--linie); background: var(--karte); border-radius: 999px; padding: 7px 14px; font-size: 15px; font-weight: 600; }
+.chips button[aria-pressed="true"] { background: var(--text); color: var(--grund); border-color: var(--text); }
+.chip { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 700; border: 1px solid currentColor; }
+.g-rot { color: var(--g-rot); } .g-blau { color: var(--g-blau); } .g-gelb { color: var(--g-gelb); } .g-gruen { color: var(--g-gruen); } .g-lila { color: var(--g-lila); } .g-grau { color: var(--g-grau); }
+.uebungen-liste, .wahl-liste { display: flex; flex-direction: column; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; overflow: hidden; }
+.ue-zeile { width: 100%; border: 0; border-bottom: 1px solid var(--linie); background: none; padding: 11px 14px; text-align: left; min-height: 56px; }
+.ue-zeile:last-child { border-bottom: 0; }
+.ue-zeile .ic { color: var(--leise); }
+.ue-zeile.an { background: var(--gruen-grund); }
+.auswahl { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--linie); display: grid; place-items: center; flex: none; }
+.ue-zeile.an .auswahl { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
+.rekorde { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.rekord-karte { padding: 10px; gap: 4px; }
+.rekord-karte .gross { font-size: 22px; }
+.rekord-karte small { font-size: 13px; font-weight: 600; color: var(--leise); }
+.segment { display: flex; background: var(--karte-2); border-radius: 11px; padding: 3px; gap: 2px; }
+.segment button { flex: 1; border: 0; background: none; border-radius: 9px; padding: 7px 6px; font-size: 14px; font-weight: 600; color: var(--leise); }
+.segment button[aria-pressed="true"] { background: var(--karte); color: var(--text); box-shadow: var(--schatten); }
+.kurve { width: 100%; height: auto; display: block; }
+.kurve .gitter { stroke: var(--linie); stroke-width: 1; }
+.kurve .achse { fill: var(--leise); font-size: 11px; font-variant-numeric: tabular-nums; }
+.kurve .linie { fill: none; stroke: var(--blau); stroke-width: 2.5; stroke-linejoin: round; }
+.kurve .punkt-k { fill: var(--karte); stroke: var(--blau); stroke-width: 2; }
+.kurve .wert { fill: var(--text); font-size: 13px; font-weight: 700; }
+.felder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.feld { display: flex; flex-direction: column; gap: 4px; }
+
+/* Unten: laufendes Training, Pausentimer, Reiter */
+.unten { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.unten > * { pointer-events: auto; }
+.laeuft { width: min(600px, calc(100% - 24px)); margin-bottom: 8px; display: flex; align-items: center; gap: 10px; border: 0; border-radius: 14px; padding: 12px 14px; background: var(--blau); color: var(--auf-blau); font-weight: 600; box-shadow: 0 6px 20px rgba(0, 0, 0, .18); }
+.punkt { width: 9px; height: 9px; border-radius: 50%; background: currentColor; animation: puls 1.6s ease-in-out infinite; flex: none; }
+@keyframes puls { 50% { opacity: .3; } }
+.timer { position: relative; overflow: hidden; width: min(600px, calc(100% - 24px)); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; border-radius: 16px; padding: 10px; background: var(--text); color: var(--grund); box-shadow: 0 6px 24px rgba(0, 0, 0, .22); }
+.timer .dehn { display: flex; flex-direction: column; line-height: 1.1; }
+.timer .leise { color: inherit; opacity: .7; }
+.timer.fertig { background: var(--gruen); color: var(--auf-gruen); }
+.timer-balken { position: absolute; left: 0; right: 0; top: 0; height: 3px; }
+.timer-balken i { display: block; height: 100%; background: var(--blau); transition: width .25s linear; }
+.rund { border: 0; border-radius: 12px; min-width: 52px; height: 44px; background: rgba(127, 127, 127, .22); color: inherit; font-weight: 700; font-variant-numeric: tabular-nums; }
+.rund.text { padding: 0 12px; }
+.tabs { width: 100%; display: flex; justify-content: center; gap: 4px; padding: 6px max(8px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); background: color-mix(in srgb, var(--karte) 88%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-top: 1px solid var(--linie); }
+.tabs button { flex: 1; max-width: 140px; border: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px; font-size: 12px; font-weight: 600; color: var(--leise); border-radius: 10px; }
+.tabs button .ic { width: 24px; height: 24px; }
+.tabs button[aria-current="page"] { color: var(--blau); }
+.hinweis { position: fixed; left: 50%; top: max(14px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 40; width: min(560px, calc(100% - 32px)); background: var(--text); color: var(--grund); border-radius: 14px; padding: 12px 16px; font-weight: 600; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+
+/* Dialoge: unten als Blatt, auf großen Bildschirmen mittig */
+.dialog-hg { position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .42); display: flex; align-items: flex-end; justify-content: center; }
+.dialog { width: min(600px, 100%); max-height: 88vh; overflow: auto; background: var(--grund); border-radius: 22px 22px 0 0; padding: 18px max(16px, env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); display: flex; flex-direction: column; gap: 12px; animation: hoch .22s ease-out; }
+.dialog.hoch { height: 88vh; }
+.dialog .wahl-liste { flex: 1; overflow: auto; min-height: 120px; }
+@keyframes hoch { from { transform: translateY(30px); opacity: .6; } }
+@media (min-width: 700px) { .dialog-hg { align-items: center; } .dialog { border-radius: 22px; } }
+@media (prefers-reduced-motion: reduce) { .dialog, .punkt { animation: none; } .knopf { transition: none; } }
+.fertig-kopf { display: flex; flex-direction: column; align-items: center; gap: 6px; color: var(--gold); text-align: center; }
+.fertig-kopf .ic { width: 44px; height: 44px; }
+.fertig-kopf h2 { color: var(--text); font-size: 24px; }
+.gross-werte { justify-content: space-around; text-align: center; }
+.gross-werte span { display: flex; flex-direction: column; color: var(--leise); font-size: 14px; }
+.gross-werte strong { font-size: 22px; color: var(--text); }

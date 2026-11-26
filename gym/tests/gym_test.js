@@ -1,0 +1,116 @@
+// Kraftbuch: Training aus Vorlage, Sätze mit Vorschlag, Pause, Rekord, Steigerungsempfehlung, Verlauf, Übung mit Kurve,
+// eigene Übung, Abgleich-Logik. Layout auf 360, 390 und 1280 px in hell und dunkel. Aufruf: node gym/tests/gym_test.js (nach python3 gym/bauen.py)
+const { chromium } = require('playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+const WURZEL = path.join(__dirname, '..', 'website'), PORT = 8790;
+const TYP = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png' };
+const server = http.createServer((q, r) => {
+  let f = decodeURIComponent(q.url.split('?')[0]); if (f.endsWith('/')) f += 'index.html';
+  const p = path.join(WURZEL, f);
+  if (!p.startsWith(WURZEL) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(r);
+});
+let fehlerZahl = 0;
+const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
+const k = (x) => `[data-k="${x}"]`;
+const layout = (p) => p.evaluate(() => {
+  const B = innerWidth, f = [];
+  if (document.documentElement.scrollWidth > B + 1) f.push('Seite breiter als der Bildschirm (' + document.documentElement.scrollWidth + ')');
+  for (const el of document.querySelectorAll('button, input, h1, h2, h3, .karte, .satz, .timer, .hinweis')) {
+    if (el.closest('.chips')) continue; // Muskelgruppen scrollen absichtlich seitlich
+    const r = el.getBoundingClientRect();
+    if (r.width && (r.left < -1 || r.right > B + 1)) f.push((el.dataset.k || el.className || el.tagName) + ' ragt seitlich heraus');
+    if (r.width && el.scrollWidth > el.clientWidth + 2 && /^(H1|H2|H3)$/.test(el.tagName)) f.push(el.tagName + ' abgeschnitten: ' + el.textContent.slice(0, 30));
+  }
+  return f.slice(0, 6);
+});
+async function neueSeite(b, breite, schema) {
+  const ctx = await b.newContext({ viewport: { width: breite, height: breite > 800 ? 900 : 844 }, deviceScaleFactor: 1, colorScheme: schema, isMobile: breite < 800, hasTouch: breite < 800 });
+  await ctx.addInitScript(() => { window.__kb_test = true; });
+  const p = await ctx.newPage(), fehler = [];
+  p.on('pageerror', (e) => fehler.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
+  await p.goto('http://localhost:' + PORT + '/'); await p.waitForSelector(k('start-leer'));
+  return { ctx, p, fehler };
+}
+async function satz(p, xi, si, kg, wdh) { if (kg != null) await p.fill(k('kg-' + xi + '-' + si), kg); if (wdh != null) await p.fill(k('wdh-' + xi + '-' + si), wdh); await p.click(k('ok-' + xi + '-' + si)); }
+async function beenden(p) { await p.click(k('beenden')); await p.click(k('beenden-ja')); await p.waitForSelector(k('fertig-zu')); }
+(async () => {
+  await new Promise((r) => server.listen(PORT, r));
+  const b = await chromium.launch();
+  // Ablauf auf dem Handy (390 px, hell)
+  {
+    const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
+    ok(await p.locator('article.vorlage').count() === 3, 'Drei Vorlagen zum Start (Push, Pull, Beine)');
+    await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    ok(await p.locator('.uebung').count() === 5 && await p.locator('[data-k^="satz-0-"]').count() === 3, 'Push startet mit 5 Übungen zu je 3 Sätzen');
+    await satz(p, 0, 0, '60', '8');
+    ok(!!(await p.$(k('timer'))) && /2:(2\d|30)/.test(await p.textContent(k('timer-zeit'))), 'Nach dem Haken läuft die Pause der Vorlage (2:30)');
+    ok(await p.getAttribute(k('kg-0-1'), 'placeholder') === '60' && await p.getAttribute(k('wdh-0-1'), 'placeholder') === '8', 'Nächster Satz schlägt 60 × 8 vor');
+    await satz(p, 0, 1); await satz(p, 0, 2);
+    ok(await p.locator('.satz.ok').count() === 3, 'Leerer Haken übernimmt den Vorschlag');
+    await p.click(k('timer-plus')); await p.click(k('timer-weg'));
+    ok(!(await p.$(k('timer'))), 'Pause lässt sich verlängern und überspringen');
+    ok((await layout(p)).length === 0, '390 px hell: Training passt in die Breite ' + JSON.stringify(await layout(p)));
+    await beenden(p);
+    ok(/1\.440/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung: 1.440 kg bewegt');
+    await p.click(k('fertig-zu'));
+    // zweites Training: Empfehlung und Rekord
+    await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('empfehlung-0'));
+    ok(/62,5 kg probieren/.test(await p.textContent(k('empfehlung-0'))), 'Empfehlung nach allen Zielwiederholungen: 62,5 kg');
+    ok(await p.getAttribute(k('kg-0-0'), 'placeholder') === '62,5' && /60 × 8/.test(await p.textContent(k('vorher-0-0'))), 'Vorschlag 62,5 kg, daneben „Vorher 60 × 8“');
+    await satz(p, 0, 0, null, '8');
+    ok(!!(await p.$(k('rekord-0-0'))) && /Gewicht/.test(await p.textContent(k('rekord-0-0'))), 'Rekord wird sofort gefeiert');
+    await p.click(k('vorher-0-1'));
+    ok(await p.inputValue(k('kg-0-1')) === '60', '„Vorher“ übernimmt die Werte vom letzten Mal');
+    await p.click(k('art-0-2'));
+    ok((await p.textContent(k('art-0-2'))).trim() === 'A', 'Satz lässt sich als Aufwärmsatz markieren');
+    // Übung hinzufügen, eigene Übung
+    await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'hammer'); await p.click(k('wahl-hammercurls')); await p.click(k('wahl-los'));
+    ok(await p.locator('.uebung').count() === 6, 'Übung über die Suche hinzugefügt');
+    await beenden(p); await p.click(k('fertig-zu'));
+    await p.click(k('tab-verlauf'));
+    ok(await p.locator('.verlauf-karte').count() === 2, 'Verlauf zeigt beide Trainings');
+    await p.click('.verlauf-karte'); await p.waitForSelector(k('nochmal'));
+    ok(/62,5 kg × 8/.test(await p.textContent('main')) && !/Hammercurls/.test(await p.textContent('main')), 'Training im Verlauf: nur abgehakte Sätze');
+    await p.click(k('tab-uebungen')); await p.click(k('uebung-bankdruecken'));
+    ok(!!(await p.$('svg.kurve')) && /62,5/.test(await p.textContent('.rekorde')), 'Übung zeigt Rekorde und Kurve');
+    await p.click(k('mass-vol'));
+    ok(/Volumen/.test(await p.getAttribute('svg.kurve', 'aria-label')), 'Kurve wechselt auf Volumen');
+    await p.click(k('zurueck')); await p.click(k('eigene-uebung')); await p.fill(k('neu-name'), 'Landmine Press'); await p.click(k('neu-los'));
+    await p.fill(k('suche'), 'landmine');
+    ok(await p.locator('[data-k^="uebung-eigen-"]').count() === 1, 'Eigene Übung angelegt und auffindbar');
+    // Vorlage bearbeiten
+    await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.click(k('v-fertig'));
+    ok(await p.evaluate(() => window.__kb.S.db.vorlagen['start-pull'].uebungen[0].ziel === 6), 'Vorlage gespeichert (Ziel 6 Wiederholungen)');
+    // Speicherung im Browser und Laden nach Neustart, laufendes Training bleibt
+    await p.click(k('vorlage-start-start-beine')); await satz(p, 0, 0, '100', '5');
+    await p.reload(); await p.waitForSelector(k('ok-0-0'));
+    ok(await p.locator('.satz.ok').count() === 1 && await p.evaluate(() => Object.keys(window.__kb.S.db.trainings).length === 2), 'Nach dem Neuladen: laufendes Training und Verlauf sind noch da');
+    await p.click(k('verwerfen')); await p.click(k('verwerfen-ja'));
+    ok(!(await p.$(k('ok-0-0'))), 'Training verworfen');
+    // Abgleich: neuere Angabe gewinnt, Gelöschtes bleibt gelöscht
+    const m = await p.evaluate(() => window.__kb.mische({ a: { id: 'a', t: 1, x: 1 }, b: { id: 'b', t: 5, weg: true } }, { a: { id: 'a', t: 3, x: 2 }, b: { id: 'b', t: 2, x: 9 }, c: { id: 'c', t: 1 } }));
+    ok(m.a.x === 2 && m.b.weg && m.c, 'Abgleich: neuere Angabe gewinnt, Gelöschtes bleibt gelöscht');
+    ok(!fehler.length, 'keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  // Layout aller Bildschirme: 360 dunkel, 1280 hell und dunkel
+  for (const [breite, schema] of [[360, 'dark'], [1280, 'light'], [1280, 'dark']]) {
+    const { ctx, p, fehler } = await neueSeite(b, breite, schema), funde = [];
+    const pruef = async (wo) => { for (const f of await layout(p)) funde.push(wo + ': ' + f); };
+    await pruef('Start');
+    await p.click(k('vorlage-start-start-pull')); await satz(p, 0, 0, '120', '5'); await pruef('Training mit Pause');
+    await p.click(k('ue-menue-0')); await pruef('Übungsmenü'); await p.click(k('ue-zu'));
+    await p.click(k('uebung-dazu')); await pruef('Übungen wählen'); await p.click(k('dialog-zu'));
+    await beenden(p); await pruef('Zusammenfassung'); await p.click(k('fertig-zu'));
+    await p.click(k('tab-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
+    await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
+    await p.click(k('tab-mehr')); await pruef('Mehr');
+    ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
+    ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  await b.close(); server.close();
+  console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Kraftbuch: alles ok');
+  process.exit(fehlerZahl ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(1); });
