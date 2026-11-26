@@ -36,7 +36,7 @@ async function tagLaden(still) {
   if (!still) renderWennRuhig();
   try {
     const j = await brueckeRuf({ was: "tag" });
-    S.tag.daten = { abgaben: j.abgaben, termine: j.termine, mails: j.mails, eingang: j.eingang, stand: j.stand || new Date(jetzt()).toISOString() };
+    S.tag.daten = { abgaben: j.abgaben, eingang: j.eingang, stundenplan: j.stundenplan, stand: j.stand || new Date(jetzt()).toISOString() };
     ls.set("kt-tag", S.tag.daten);
   } catch (e) { S.tag.fehler = e.meldung || "Fehler beim Laden."; }
   S.tag.laedt = false; renderWennRuhig();
@@ -116,7 +116,7 @@ function planEditor() {
         feld("Bis", "1 1 100px", h("input", { class: "eingabe", type: "time", value: e.bis || "", "data-k": "plan-bis-" + i, oninput: (ev) => { e.bis = ev.target.value; } }))),
       feld("Ort", "1 1 auto", h("input", { class: "eingabe", value: e.ort || "", maxlength: "60", placeholder: "z. B. Hörsaalzentrum Westend, HZ 5", "data-k": "plan-ort-" + i, oninput: (ev) => { e.ort = ev.target.value; } })),
       h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
-        h("span", { class: "mini leise dehn" }, (e.termine || []).length + " Termine" + ((e.termine || []).length ? ", " + tagName(e.termine[0]) + " bis " + tagName(e.termine[e.termine.length - 1]) : "")),
+        h("span", { class: "mini leise dehn" }, (e.termine || []).length + ((e.termine || []).length === 1 ? " Termin" : " Termine") + ((e.termine || []).length ? ", " + tagName(e.termine[0]) + " bis " + tagName(e.termine[e.termine.length - 1]) : "")),
         knopf("Entfernen", () => { liste.splice(i, 1); render(); }, "plan-weg-" + i, "klein zweit")))),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
       knopf("Veranstaltung hinzufügen", () => { liste.push({ kurz: "", art: "Vorlesung", tag: 1, von: "10:00", bis: "12:00", ort: "", fach: "", termine: planNeueTermine(1) }); render(); }, "plan-neu", "klein zweit"),

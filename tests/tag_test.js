@@ -52,7 +52,7 @@ const DATEN = {
     ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Freund:innen (offener KI-Zugang) sehen „Mein Tag“ nicht');
     await p.evaluate(() => { const S = window.__kt.S; S.ki.status.stufe = 'voll'; window.__kt.geh('start'); });
     await p.waitForFunction(() => /Morgen 10:00/.test((document.querySelector('[data-k="tag-karte-plan"]') || {}).textContent || ''));
-    ok(/Morgen 10:00: Bildungswissenschaften Sb1 \(Raum SKW A\)/.test(await p.textContent('[data-k="tag-karte-plan"]')), 'Startseite: nächste Veranstaltung mit Zeit und Raum');
+    ok(/Morgen 10:00: Bildungswissenschaften Sb1 \(Raum SKW A\)/.test((await p.textContent('[data-k="tag-karte-plan"]')).replace(/​/g, '')), 'Startseite: nächste Veranstaltung mit Zeit und Raum');
     ok(/seit gestern überfällig: Abgabeaufgabe 3/.test(await p.textContent('[data-k="tag-karte-abgabe"]')) && /fehler/.test(await p.getAttribute('[data-k="tag-karte-abgabe"]', 'class')), 'Startseite: nächste offene Abgabe, überfällig in Rot');
     await p.click('[data-k="tag-karte"]'); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
     ok(await p.locator('[data-k="tag-termine"], [data-k="tag-mails"], [data-k="tag-form"]').count() === 0, 'Mein Tag ohne Termine, Mails und Erinnerungen (ab 5.40)');

@@ -718,6 +718,8 @@ a.ki-quelle { display: inline; }
 .plan-vorbei { opacity: .55; }
 .plan-parallel { color: var(--rot); }
 .plan-feld { border: 1px solid var(--linie); border-radius: 12px; padding: 10px 12px; margin: 0; min-width: 0; gap: 8px; }
+.plan-feld .eingabe { flex: none; } /* sonst wächst .eingabe in der Spalte (flex-basis 150px) */
+.plan-feld .eingabe-zeile > label { min-width: 0; }
 .tag-karte { display: flex; align-items: center; gap: 12px; width: 100%; font: inherit; color: inherit; cursor: pointer; text-align: left; }
 .tag-karte .ic-box { flex: 0 0 auto; }
 .ok-text { color: var(--gruen-tief, var(--gruen)); font-weight: 700; }
