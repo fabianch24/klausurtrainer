@@ -1,22 +1,30 @@
-# Kraftbuch (Gym-Tagebuch, eigene Website): Bei Änderungen unter gym/ bauen, prüfen und nur bei Grün veröffentlichen.
-# Die Netlify-Seite legt der Ablauf beim ersten Mal selbst an (Geheimnis NETLIFY_AUTH_TOKEN wie beim Klausurtrainer).
+# Kraftbuch (Gym-Tagebuch, eigene Website): Bei Änderungen unter gym/ und montags Studien ergänzen (kostenlose KI),
+# bauen, prüfen und nur bei Grün veröffentlichen. Die Netlify-Seite legt der Ablauf beim ersten Mal selbst an (Geheimnis NETLIFY_AUTH_TOKEN wie beim Klausurtrainer).
 name: Kraftbuch
 on:
   push:
     branches: [main]
     paths: ["gym/**", ".github/workflows/gym.yml"]
+  schedule:
+    - cron: "23 4 * * 1" # montags: neue Metaanalysen aus PubMed
   workflow_dispatch:
 concurrency:
   group: kraftbuch
   cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write
 jobs:
   kraftbuch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 40
     env:
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      STUDIEN_MINUTEN: "18"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -30,8 +38,22 @@ jobs:
           pip install --quiet pillow
           npm install --no-save --no-audit --no-fund playwright@1.63.0
           npx playwright install --with-deps chromium
+      - name: Studien ergänzen (kostenlose KI)
+        if: env.GEMINI_API_KEY != ''
+        continue-on-error: true
+        run: node gym/werkzeug/studien.mjs
+      - name: Studien speichern
+        run: |
+          if git diff --quiet -- gym/studien && [ -z "$(git ls-files --others --exclude-standard gym/studien)" ]; then echo "Keine neuen Studien"; exit 0; fi
+          git config user.name "Kraftbuch-Automatik"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gym/studien/studien.json
+          git commit -q -m "Kraftbuch-Studien: Zusammenfassungen ergänzt"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
       - name: Bauen und prüfen
         run: |
+          node gym/tests/studien_test.mjs
           python3 gym/bauen.py
           node gym/tests/gym_test.js
       - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
@@ -51,5 +73,4 @@ jobs:
           sleep 5
           curl -sf "https://$SEITE.netlify.app/" | grep -q "<title>Kraftbuch</title>"
           curl -sf -o /dev/null "https://$SEITE.netlify.app/firebase/12.19.0/firebase-app.js"
-          curl -sf -o /dev/null "https://$SEITE.netlify.app/manifest.webmanifest"
-          echo "Kraftbuch ist live: https://$SEITE.netlify.app/"
+          node gym/tests/live_check.js "https://$SEITE.netlify.app/"

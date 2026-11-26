@@ -1,6 +1,6 @@
 # Baut das Kraftbuch (eigene Website, Gym-Tagebuch) nach gym/website.
 # Aufruf: python3 gym/bauen.py    (braucht Pillow für die App-Symbole)
-# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, _headers, Symbole und die Firebase-Bausteine.
+# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, studien.json, _headers, Symbole und die Firebase-Bausteine.
 import glob, hashlib, json, os, shutil
 from PIL import Image, ImageDraw
 
@@ -41,6 +41,13 @@ def main():
     for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js"):
         shutil.copy(os.path.join(WURZEL, "src", "firebase", f), os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f))
     shutil.copy(os.path.join(WURZEL, "src", "cloud.json"), os.path.join(ZIEL, "cloud.json"))
+    # Studien: nur die Felder, die die App zeigt (ohne Arbeitslisten der Automatik)
+    quellen = json.load(open(os.path.join(HIER, "studien", "quellen.json"), encoding="utf-8"))
+    datei = os.path.join(HIER, "studien", "studien.json")
+    daten = json.load(open(datei, encoding="utf-8")) if os.path.exists(datei) else {"eintraege": []}
+    felder = ("pmid", "doi", "titel", "autoren", "jahr", "journal", "art", "thema", "kern", "kurz", "ergebnis", "praxis", "grenzen", "studien", "teilnehmer", "aufgenommen")
+    json.dump({"stand": daten.get("stand"), "themen": quellen["themen"], "eintraege": [{k: e.get(k) for k in felder} for e in daten.get("eintraege", [])]},
+              open(os.path.join(ZIEL, "studien.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for name, groesse in (("icon-192.png", 192), ("icon-512.png", 512), ("apple-touch-icon.png", 180), ("favicon-64.png", 64)):
         symbol(groesse).save(os.path.join(ZIEL, name), optimize=True)
     manifest = {"name": "Kraftbuch", "short_name": "Kraftbuch", "description": "Dein Trainingstagebuch fürs Gym", "lang": "de",
@@ -74,6 +81,8 @@ self.addEventListener("fetch", (e) => {{
 /sw.js
   Cache-Control: no-cache
 /cloud.json
+  Cache-Control: no-cache
+/studien.json
   Cache-Control: no-cache
 /firebase/*
   Cache-Control: public, max-age=31536000, immutable

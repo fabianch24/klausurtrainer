@@ -8,8 +8,8 @@ function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dial
 
 function render() {
   const inhalt = S.ansicht === "verlauf" ? viewVerlauf() : S.ansicht === "tr" ? viewTraining() : S.ansicht === "uebungen" ? viewUebungen() : S.ansicht === "uebung" ? viewUebung()
-    : S.ansicht === "vorlage" ? viewVorlage() : S.ansicht === "mehr" ? viewMehr() : S.aktiv ? viewAktiv() : viewStart();
-  const tabs = [["training", "Training", "hantel"], ["verlauf", "Verlauf", "uhr"], ["uebungen", "Übungen", "liste"], ["mehr", "Mehr", "punkte"]];
+    : S.ansicht === "vorlage" ? viewVorlage() : S.ansicht === "mehr" ? viewMehr() : S.ansicht === "studien" ? viewStudien() : S.aktiv ? viewAktiv() : viewStart();
+  const tabs = [["training", "Training", "hantel"], ["verlauf", "Verlauf", "uhr"], ["uebungen", "Übungen", "liste"], ["studien", "Studien", "buch"], ["mehr", "Mehr", "punkte"]];
   const aktivTab = { tr: "verlauf", uebung: "uebungen", vorlage: "training" }[S.ansicht] || S.ansicht;
   $app.replaceChildren(...[
     h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") }, inhalt),
@@ -190,11 +190,15 @@ function viewMehr() {
     h("section", { class: "karte stapel" }, h("h2", null, "Einstellungen"),
       h("p", { class: "klein leise" }, "Pause nach jedem Satz (wenn die Vorlage nichts anderes sagt)"),
       h("div", { class: "segment", role: "group", "aria-label": "Pause" }, [60, 90, 120, 180].map((s) => h("button", { type: "button", "data-k": "pause-" + s, "aria-pressed": E.pause === s ? "true" : "false", onclick: () => setz("pause", s) }, uhr(s)))),
+      h("button", { type: "button", class: "text-knopf", "data-k": "zu-pausen", onclick: () => zeige("studien", { thema: "pausen" }) }, ic("buch"), "Was Studien zu Satzpausen sagen"),
       h("p", { class: "klein leise" }, "Gewichtssprung für die Empfehlung (Kurzhanteln immer 2 kg)"),
       h("div", { class: "segment", role: "group", "aria-label": "Gewichtssprung" }, [1.25, 2.5, 5].map((s) => h("button", { type: "button", "data-k": "schritt-" + s, "aria-pressed": E.schritt === s ? "true" : "false", onclick: () => setz("schritt", s) }, kgText(s) + " kg")))),
     h("section", { class: "karte stapel" }, h("h2", null, "Deine Zahlen"),
       h("div", { class: "werte" }, h("span", null, h("strong", { class: "zahl" }, alle.length), " Trainings"), h("span", null, h("strong", { class: "zahl" }, kgText(Math.round(vol / 1000 * 10) / 10)), " Tonnen bewegt"),
-        h("span", null, h("strong", { class: "zahl" }, alle.reduce((a, tr) => a + tr.uebungen.reduce((b, x) => b + x.saetze.filter((s) => s.rekord).length, 0), 0)), " Rekorde"))),
+        h("span", null, h("strong", { class: "zahl" }, alle.reduce((a, tr) => a + tr.uebungen.reduce((b, x) => b + x.saetze.filter((s) => s.rekord).length, 0), 0)), " Rekorde")),
+      h("p", { class: "klein leise" }, "Arbeitssätze pro Muskelgruppe in den letzten 7 Tagen"),
+      h("div", { class: "werte", "data-k": "wochensaetze" }, wochenSaetze().map(([g, n]) => h("span", null, h("strong", { class: "zahl" }, n), " " + g))),
+      h("button", { type: "button", class: "text-knopf", "data-k": "zu-volumen", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
     h("section", { class: "karte stapel" }, h("h2", null, "Sicherung als Datei"),
       h("p", { class: "klein leise" }, "Speichert alle Trainings, Vorlagen und eigenen Übungen in einer Datei. Laden führt sie mit dem Stand hier zusammen."),
       h("div", { class: "zeile" }, knopf("Sicherung speichern", sicherungSpeichern, "export", "klein zweit"),
@@ -211,6 +215,64 @@ function sicherungLaden(datei) {
     S.db.trainings = mische(S.db.trainings, d.trainings); S.db.vorlagen = mische(S.db.vorlagen, d.vorlagen || {}); S.db.uebungen = mische(S.db.uebungen, d.uebungen || {});
     for (const tr of Object.values(d.trainings)) if (tr && tr.start) S.offen.add("t-" + monatVon(tr.start));
     sichern(); S.hinweis = "Sicherung geladen."; render(); }).catch(() => { S.hinweis = "Diese Datei ist keine Kraftbuch-Sicherung."; render(); });
+}
+
+/* Studien: Metaanalysen zu Kraft und Muskelaufbau (gym/studien/studien.json, wöchentlich ergänzt) */
+function studienLaden() {
+  if (S.studien) return;
+  S.studien = "laedt";
+  fetch("studien.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => { S.studien = d && Array.isArray(d.eintraege) ? d : "fehler"; }, () => { S.studien = "fehler"; })
+    .then(() => { if (S.ansicht === "studien") render(); });
+}
+const istNeu = (e) => !e.kern && e.aufgenommen && jetzt() - Date.parse(e.aufgenommen) < 45 * 86400000;
+function viewStudien() {
+  studienLaden();
+  const D = S.studien, P = S.para;
+  const kopf = h("header", { class: "kopf" }, h("h1", null, "Studien"), h("p", { class: "leise" }, "Was Metaanalysen über Kraft und Muskelaufbau herausgefunden haben, verständlich zusammengefasst. Jede Karte führt zur Originalarbeit."));
+  if (D === "laedt") return [kopf, leer("Studien werden geladen …")];
+  if (D === "fehler") return [kopf, leer("Die Studien lassen sich gerade nicht laden. Ohne Internet gibt es sie erst, nachdem du sie einmal online geöffnet hast."), knopf("Nochmal versuchen", () => { S.studien = null; render(); }, "studien-nochmal", "zweit breit")];
+  const namen = Object.fromEntries(D.themen || []), alle = D.eintraege;
+  if (!alle.length) return [kopf, leer("Die Zusammenfassungen entstehen gerade. Schau später wieder vorbei.")];
+  const liste = h("div", { class: "stapel", "data-k": "studien-liste" });
+  const fuellen = () => {
+    const s = (P.suche || "").trim().toLowerCase(), t = P.thema || null;
+    const treffer = alle.filter((e) => (!t || e.thema === t) && (!s || [e.kurz, e.ergebnis, e.praxis, e.titel, e.autoren, namen[e.thema]].join(" ").toLowerCase().includes(s)));
+    if (!treffer.length) return liste.replaceChildren(leer("Keine Studie passt zu deiner Suche."));
+    const neu = !t && !s ? treffer.filter(istNeu) : [];
+    const gruppen = t || s ? [[null, treffer]] : (D.themen || []).map(([id]) => [id, treffer.filter((e) => e.thema === id && !neu.includes(e))]).filter(([, l]) => l.length);
+    liste.replaceChildren(...[neu.length ? [h("h2", { class: "monat" }, "Neu dazugekommen"), neu.map((e) => studieKarte(e, namen))] : null,
+      gruppen.map(([id, l]) => [id ? h("h2", { class: "monat" }, namen[id] || id) : null, l.map((e) => studieKarte(e, namen))])].flat(Infinity).filter(Boolean));
+  };
+  fuellen();
+  const themen = (D.themen || []).filter(([id]) => alle.some((e) => e.thema === id));
+  return [kopf,
+    h("input", { class: "suche", type: "search", "data-k": "studien-suche", placeholder: "Studien durchsuchen, zum Beispiel Kreatin", value: P.suche || "", oninput: (e) => { P.suche = e.target.value; fuellen(); } }),
+    h("div", { class: "chips", role: "group", "aria-label": "Thema" }, [["", "Alle"], ...themen].map(([id, name]) => h("button", { type: "button", "data-k": "thema-" + (id || "alle"), "aria-pressed": (P.thema || "") === id ? "true" : "false",
+      onclick: (e) => { P.thema = id || null; for (const b of e.currentTarget.parentNode.children) b.setAttribute("aria-pressed", b === e.currentTarget ? "true" : "false"); fuellen(); } }, name))),
+    liste,
+    h("p", { class: "klein leise mitte" }, alle.length + " Übersichtsarbeiten. Zusammengefasst von einer kostenlosen KI, jede Zahl von einer zweiten KI gegen den Abstract geprüft. Im Zweifel gilt die Originalarbeit.")];
+}
+function studieKarte(e, namen) {
+  const mehr = h("div", { class: "stapel", hidden: true, "data-k": "studie-text-" + e.pmid },
+    h("p", null, e.ergebnis),
+    h("p", { class: "praxis" }, h("strong", null, "Für dein Training: "), e.praxis),
+    e.grenzen ? h("p", { class: "klein leise" }, h("strong", null, "Grenzen: "), e.grenzen) : null,
+    h("p", { class: "klein leise" }, "Originaltitel: " + e.titel),
+    h("div", { class: "zeile umbruch" }, h("a", { class: "knopf klein zweit", href: "https://pubmed.ncbi.nlm.nih.gov/" + e.pmid + "/", target: "_blank", rel: "noopener" }, "In PubMed ansehen"),
+      e.doi ? h("a", { class: "knopf klein zweit", href: "https://doi.org/" + e.doi, target: "_blank", rel: "noopener" }, "Beim Verlag lesen") : null));
+  const auf = h("button", { type: "button", class: "text-knopf links", "data-k": "studie-mehr-" + e.pmid, "aria-expanded": "false", onclick: () => { const zu = mehr.hidden; mehr.hidden = !zu; auf.setAttribute("aria-expanded", zu ? "true" : "false"); auf.textContent = zu ? "Weniger anzeigen" : "Ergebnis und Tipp lesen"; } }, "Ergebnis und Tipp lesen");
+  return h("article", { class: "karte studie", "data-k": "studie-" + e.pmid },
+    h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, [e.art, e.jahr, e.studien ? e.studien + " Studien" : null, e.teilnehmer ? e.teilnehmer.toLocaleString("de-DE") + " Teilnehmende" : null].filter(Boolean).join(" · ")), istNeu(e) ? h("span", { class: "marke-neu" }, "Neu") : null),
+    h("h3", null, e.kurz),
+    h("p", { class: "klein leise" }, e.autoren + " · " + e.journal),
+    mehr, auf);
+}
+function wochenSaetze() {
+  const ab = jetzt() - 7 * 86400000, n = {};
+  for (const tr of trainingsNeu()) if (tr.start >= ab) for (const x of tr.uebungen) { const g = uebung(x.u).gruppe || "Eigene"; n[g] = (n[g] || 0) + x.saetze.filter(zaehlt).length; }
+  const l = GRUPPEN.filter((g) => n[g]).map((g) => [g, n[g]]);
+  return l.length ? l : [["Noch keine", 0]];
 }
 
 /* Dialoge */
@@ -267,7 +329,7 @@ function dialog() {
 const ICONS = {
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
   punkte: "M5 12h.01M12 12h.01M19 12h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
-  pfeil: "M5 19L19 5M10 5h9v9", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
+  pfeil: "M5 19L19 5M10 5h9v9", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
 };
 function ic(name) {
   const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");

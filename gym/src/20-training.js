@@ -18,7 +18,7 @@ function vorschlag(x, i) {
   if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt && alt.art !== "w" ? alt.wdh : oben.wdh; }
   else if (!warm && emp && emp.kg != null && (!alt || alt.art !== "w")) { kg = emp.kg; wdh = x.ziel || (alt ? alt.wdh : null); }
   else if (alt) { kg = alt.kg; wdh = alt.wdh; }
-  else if (oben) { kg = zahl(oben.kg); wdh = zahl(oben.wdh); if (!(kg >= 0)) kg = null; if (!(wdh > 0)) wdh = null; }
+  else if (oben) { const vo = vorschlag(x, i - 1); kg = zahl(oben.kg); wdh = zahl(oben.wdh); if (!(kg >= 0)) kg = vo.kg; if (!(wdh > 0)) wdh = vo.wdh; }
   if (wdh == null && x.ziel) wdh = x.ziel;
   return { kg, wdh, alt };
 }

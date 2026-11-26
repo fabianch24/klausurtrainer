@@ -10,6 +10,13 @@ const server = http.createServer((q, r) => {
   if (!p.startsWith(WURZEL) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(r);
 });
+// Studien als feste Testdaten (die echten entstehen erst im Ablauf)
+const heute = new Date().toISOString().slice(0, 10);
+const studie = (pmid, thema, kern, kurz) => ({ pmid, doi: '10.1/' + pmid, titel: 'Original title ' + pmid, autoren: 'Schoenfeld BJ, Ogborn D, Krieger JW', jahr: 2017, journal: 'J Sports Sci', art: 'Metaanalyse', thema, kern, kurz,
+  ergebnis: 'Untersucht wurden 15 Studien. Mehr Sätze brachten im Schnitt mehr Zuwachs, mit einer sehr langen Erklärung, die auch auf schmalen Bildschirmen umbrechen muss.', praxis: 'Steigere deine Sätze pro Woche langsam.', grenzen: 'Vor allem junge Männer.', studien: 15, teilnehmer: 1200, aufgenommen: kern ? '2026-11-26' : heute });
+const STUDIEN = { stand: heute, themen: [['volumen', 'Trainingsvolumen'], ['pausen', 'Satzpausen'], ['supplemente', 'Nahrungsergänzung']], eintraege: [
+  studie('27433992', 'volumen', true, 'Mehr Sätze pro Woche bringen im Schnitt mehr Muskelwachstum.'), studie('39205815', 'pausen', true, 'Längere Satzpausen bringen etwas mehr Muskelwachstum.'),
+  studie('99999999', 'supplemente', false, 'Kreatin steigert die Kraft im Oberkörper etwas.')] };
 let fehlerZahl = 0;
 const ok = (b, text) => { console.log((b ? 'ok    ' : 'FEHLER') + ' ' + text); if (!b) fehlerZahl++; };
 const k = (x) => `[data-k="${x}"]`;
@@ -27,6 +34,7 @@ const layout = (p) => p.evaluate(() => {
 async function neueSeite(b, breite, schema) {
   const ctx = await b.newContext({ viewport: { width: breite, height: breite > 800 ? 900 : 844 }, deviceScaleFactor: 1, colorScheme: schema, isMobile: breite < 800, hasTouch: breite < 800 });
   await ctx.addInitScript(() => { window.__kb_test = true; });
+  await ctx.route('**/studien.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STUDIEN) }));
   const p = await ctx.newPage(), fehler = [];
   p.on('pageerror', (e) => fehler.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
   await p.goto('http://localhost:' + PORT + '/'); await p.waitForSelector(k('start-leer'));
@@ -46,6 +54,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await satz(p, 0, 0, '60', '8');
     ok(!!(await p.$(k('timer'))) && /2:(2\d|30)/.test(await p.textContent(k('timer-zeit'))), 'Nach dem Haken läuft die Pause der Vorlage (2:30)');
     ok(await p.getAttribute(k('kg-0-1'), 'placeholder') === '60' && await p.getAttribute(k('wdh-0-1'), 'placeholder') === '8', 'Nächster Satz schlägt 60 × 8 vor');
+    ok(await p.getAttribute(k('kg-0-2'), 'placeholder') === '60', 'Auch der übernächste Satz schlägt 60 kg vor');
     await satz(p, 0, 1); await satz(p, 0, 2);
     ok(await p.locator('.satz.ok').count() === 3, 'Leerer Haken übernimmt den Vorschlag');
     await p.click(k('timer-plus')); await p.click(k('timer-weg'));
@@ -82,6 +91,20 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Vorlage bearbeiten
     await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.click(k('v-fertig'));
     ok(await p.evaluate(() => window.__kb.S.db.vorlagen['start-pull'].uebungen[0].ziel === 6), 'Vorlage gespeichert (Ziel 6 Wiederholungen)');
+    // Studien: Themen, Suche, Aufklappen mit Link zur Originalarbeit, Wege aus „Mehr“
+    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
+    ok(await p.locator('article.studie').count() === 3 && /Neu dazugekommen/.test(await p.textContent(k('studien-liste'))), 'Studien: alle drei Karten, die neue oben');
+    await p.click(k('thema-pausen'));
+    ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-39205815'))), 'Studien: Thema filtert');
+    await p.click(k('thema-alle')); await p.fill(k('studien-suche'), 'kreatin');
+    ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-99999999'))), 'Studien: Suche findet Kreatin');
+    await p.fill(k('studien-suche'), ''); await p.click(k('studie-mehr-27433992'));
+    ok(await p.isVisible(k('studie-text-27433992')) && /Für dein Training/.test(await p.textContent(k('studie-text-27433992'))) && /pubmed\.ncbi\.nlm\.nih\.gov\/27433992/.test(await p.innerHTML(k('studie-text-27433992'))), 'Studien: Karte klappt auf, Link zu PubMed');
+    await p.click(k('tab-mehr'));
+    ok(/Brust/.test(await p.textContent(k('wochensaetze'))), 'Mehr: Arbeitssätze pro Muskelgruppe der letzten 7 Tage');
+    await p.click(k('zu-pausen'));
+    ok(await p.locator('article.studie').count() === 1 && await p.getAttribute(k('thema-pausen'), 'aria-pressed') === 'true', 'Aus den Einstellungen direkt zu den Studien über Satzpausen');
+    await p.click(k('tab-training'));
     // Speicherung im Browser und Laden nach Neustart, laufendes Training bleibt
     await p.click(k('vorlage-start-start-beine')); await satz(p, 0, 0, '100', '5');
     await p.reload(); await p.waitForSelector(k('ok-0-0'));
@@ -106,6 +129,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('tab-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
     await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
     await p.click(k('tab-mehr')); await pruef('Mehr');
+    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
     ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
     ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();

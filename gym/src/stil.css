@@ -127,6 +127,13 @@ p { margin: 0; }
 .felder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .feld { display: flex; flex-direction: column; gap: 4px; }
 
+/* Studien */
+.studie h3 { line-height: 1.3; }
+.praxis { background: var(--gruen-grund); border-radius: 12px; padding: 10px 12px; }
+.marke-neu { background: var(--blau); color: var(--auf-blau); border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 700; }
+.text-knopf.links { align-self: flex-start; padding-left: 0; }
+a.knopf { color: var(--text); }
+
 /* Unten: laufendes Training, Pausentimer, Reiter */
 .unten { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; pointer-events: none; }
 .unten > * { pointer-events: auto; }
