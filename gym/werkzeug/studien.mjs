@@ -11,7 +11,7 @@ const HIER = path.dirname(new URL(import.meta.url).pathname), GYM = path.join(HI
 const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 const SCHREIBER = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
 const PRUEFER = ["gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"]; // nur wenn Cloudflare fehlt
-const NEU_PRO_LAUF = 6, MAX_VERSUCHE = 3;
+const NEU_PRO_LAUF = 6, MAX_VERSUCHE = 3, FASSUNG = 2, UPDATES_PRO_LAUF = 10; // FASSUNG: Stand der Schreibregeln, ältere Einträge werden nach und nach neu geschrieben
 
 /* ---------- PubMed ---------- */
 const entity = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
@@ -45,6 +45,8 @@ const SCHREIB_SYSTEM = `Du schreibst für Fabian. Er studiert, trainiert im Fitn
 Regeln:
 - Verwende nur, was in Titel und Abstract steht. Erfinde keine Zahlen, Studien oder Ergebnisse. Steht etwas nicht im Abstract, lass es weg.
 - Einfache, kurze Sätze. Erkläre Fachbegriffe beim ersten Vorkommen in Klammern, zum Beispiel Hypertrophie (Muskelwachstum). Keine Abkürzung ohne ausgeschriebene Form, also zum Beispiel „Maximalkraft (das höchste Gewicht für genau eine Wiederholung)“ statt „1RM“.
+- Schreib „Muskelwachstum“ statt „Hypertrophie“, „Satz“ statt „Set“ und keine anderen englischen Wörter.
+- Keine Statistikbegriffe wie p-Wert, Effektstärke (d, g, SMD), Konfidenzintervall, posterior oder signifikant. Übersetze sie in Alltagssprache, zum Beispiel „deutlich mehr“, „etwas mehr“, „kein klarer Unterschied“. Anzahl der Studien und Teilnehmenden, Prozentangaben und Mengen (Sätze, Gramm, Wiederholungen) sind erwünscht.
 - Vorsichtig formulieren, wenn der Abstract vorsichtig ist: „deutet darauf hin“, „im Schnitt“. Nie „beweist“.
 - Dezimalzahlen mit Komma.
 Relevant ist die Arbeit, wenn sie gesunde Erwachsene (auch Ältere oder Trainierte) untersucht und es um Krafttraining, Muskelaufbau, Muskelkraft oder Einflüsse darauf geht (Ernährung, Nahrungsergänzung, Schlaf, Ausdauertraining). Nicht relevant sind Arbeiten zu Krankheiten oder Patienten, Kindern und Jugendlichen, Tierversuchen oder reiner Reha.
@@ -52,7 +54,7 @@ Themen (nimm genau eine Kennung): ${THEMEN_TEXT}.
 Antworte nur mit JSON:
 {"relevant": true, "grund": "nur wenn nicht relevant, ein kurzer Satz", "thema": "kennung", "art": "Metaanalyse oder Netzwerk-Metaanalyse oder Meta-Regression oder Systematisches Review", "kurz": "die Hauptaussage in einem Satz, höchstens 150 Zeichen", "ergebnis": "2 bis 4 Sätze: was untersucht und verglichen wurde, wie viele Studien und Teilnehmende (falls genannt), das Hauptergebnis mit den wichtigsten Zahlen", "praxis": "1 bis 2 Sätze in Du-Form: was das für dein Training heißt, nur was aus dem Abstract folgt", "grenzen": "1 Satz zu Einschränkungen, wenn der Abstract welche nennt, sonst leer", "studien": 0, "teilnehmer": 0}
 Bei studien und teilnehmer null, wenn der Abstract keine Zahl nennt.`;
-const PRUEF_SYSTEM = `Du prüfst eine deutsche Zusammenfassung einer Studie gegen den englischen Abstract. Fehler sind: eine Zahl, die nicht im Abstract steht oder falsch übertragen ist; eine Aussage, die dem Abstract widerspricht oder über ihn hinausgeht; eine umgekehrte Richtung eines Ergebnisses; eine Übertreibung (sicher statt vorläufig); ein Tipp, der nicht aus dem Abstract folgt; eine Abkürzung ohne Erklärung. Stil und Wortwahl sind keine Fehler, ebenso wenig sinnvolle Vereinfachungen.
+const PRUEF_SYSTEM = `Du prüfst eine deutsche Zusammenfassung einer Studie gegen den englischen Abstract. Fehler sind: eine Zahl, die nicht im Abstract steht oder falsch übertragen ist; eine Aussage, die dem Abstract widerspricht oder über ihn hinausgeht; eine umgekehrte Richtung eines Ergebnisses; eine Übertreibung (sicher statt vorläufig); ein Tipp, der nicht aus dem Abstract folgt; eine Abkürzung ohne Erklärung; Statistikbegriffe (p-Wert, Effektstärke, Konfidenzintervall, posterior, signifikant) oder englische Fachwörter wie „Set“ oder „Hypertrophie“. Stil und Wortwahl sind keine Fehler, ebenso wenig sinnvolle Vereinfachungen.
 Antworte nur mit JSON: {"ok": true, "fehler": ["kurze Beschreibung je Fehler"]}`;
 const quelleText = (a) => `Titel: ${a.titel}\nZeitschrift: ${a.journal}, ${a.jahr}\nPublikationstyp: ${a.typen.join(", ")}\nAbstract:\n${a.abstract}`;
 
@@ -71,14 +73,14 @@ async function pruefen(K, a, z, schreiber) {
   if (!/^cloudflare/.test(schreiber)) { try { return await cloudflare(K, PRUEF_SYSTEM, text); } catch (e) { K.log("Prüfung über Gemini, weil " + e.message); } }
   return frage(K, { modelle: PRUEFER, system: PRUEF_SYSTEM, text, maxTokens: 4000 });
 }
-const kurzText = (s, n) => { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + " …" : s; };
+const kurzText = (s, n) => { s = String(s || "").replace(/[‐‑]/g, "-").replace(/[  ]/g, " ").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + " …" : s; };
 const zahlOderNull = (x) => (Number.isFinite(+x) && +x > 0 ? Math.round(+x) : null);
 export function eintragAus(a, z, { thema, kern, heute, ki, pruefer, themen }) {
   return { pmid: a.pmid, doi: a.doi || null, titel: a.titel, autoren: a.autoren, jahr: a.jahr, journal: a.journal,
     art: ["Metaanalyse", "Netzwerk-Metaanalyse", "Meta-Regression", "Systematisches Review"].includes(z.art) ? z.art : "Metaanalyse",
     thema: thema || (themen.includes(z.thema) ? z.thema : "sonstiges"), kern: !!kern,
     kurz: kurzText(z.kurz, 170), ergebnis: kurzText(z.ergebnis, 900), praxis: kurzText(z.praxis, 400), grenzen: kurzText(z.grenzen, 300),
-    studien: zahlOderNull(z.studien), teilnehmer: zahlOderNull(z.teilnehmer), aufgenommen: heute, ki, pruefer };
+    studien: zahlOderNull(z.studien), teilnehmer: zahlOderNull(z.teilnehmer), aufgenommen: heute, ki, pruefer, fassung: FASSUNG };
 }
 // Eine Arbeit: zusammenfassen, prüfen, bei Fehlern einmal mit den Fehlern nachbessern und erneut prüfen
 async function bearbeite(K, a, { thema, kern, heute, themen }) {
@@ -106,6 +108,8 @@ export async function lauf(K) {
   const erlaubt = (pmid) => !da.has(pmid) && !D.abgelehnt[pmid] && (!D.offen[pmid] || D.offen[pmid].versuche < MAX_VERSUCHE);
   // Aufgaben: zuerst fehlende Kernarbeiten, dann (höchstens alle 6 Tage) neue Treffer der PubMed-Suche
   const aufgaben = quellen.kern.filter(([p]) => erlaubt(p)).map(([pmid, thema]) => ({ pmid, thema, kern: true }));
+  // ältere Fassungen nach den fehlenden Kernarbeiten neu schreiben (Datum der Aufnahme bleibt)
+  aufgaben.push(...D.eintraege.filter((e) => (e.fassung || 1) < FASSUNG && (e.neuVersuche || 0) < MAX_VERSUCHE).slice(0, UPDATES_PRO_LAUF).map((e) => ({ pmid: e.pmid, thema: e.thema, kern: e.kern, alt: e })));
   let gesucht = false;
   if (!D.gesucht || K.jetzt() - Date.parse(D.gesucht) > 6 * 86400000) {
     try {
@@ -128,14 +132,16 @@ export async function lauf(K) {
   let neueGeprueft = 0, neu = 0;
   const arbeite = async (x) => {
     const a = artikel.get(x.pmid); if (!a) return;
-    if (!x.kern) { const v = vorfilter(a); if (v) { D.abgelehnt[a.pmid] = v; return; } if (neueGeprueft >= NEU_PRO_LAUF) return; neueGeprueft++; }
+    if (!x.kern && !x.alt) { const v = vorfilter(a); if (v) { D.abgelehnt[a.pmid] = v; return; } if (neueGeprueft >= NEU_PRO_LAUF) return; neueGeprueft++; }
     if (K.jetzt() > frist) return;
     try {
       const e = await bearbeite(K, a, { thema: x.thema, kern: x.kern, heute, themen });
-      if (e.eintrag) { D.eintraege.push(e.eintrag); da.add(a.pmid); delete D.offen[a.pmid]; neu++; bericht.push((x.kern ? "Kern" : "Neu") + ": " + a.autoren.split(",")[0] + " " + a.jahr + " – " + e.eintrag.kurz); }
+      if (e.eintrag && x.alt) { D.eintraege[D.eintraege.indexOf(x.alt)] = { ...e.eintrag, aufgenommen: x.alt.aufgenommen || heute }; neu++; bericht.push("Neu geschrieben: " + a.autoren.split(",")[0] + " " + a.jahr); }
+      else if (e.eintrag) { D.eintraege.push(e.eintrag); da.add(a.pmid); delete D.offen[a.pmid]; neu++; bericht.push((x.kern ? "Kern" : "Neu") + ": " + a.autoren.split(",")[0] + " " + a.jahr + " – " + e.eintrag.kurz); }
+      else if (x.alt) { x.alt.neuVersuche = (x.alt.neuVersuche || 0) + 1; K.log(a.pmid + ": Neufassung nicht bestanden, die alte bleibt"); }
       else if (e.abgelehnt) { D.abgelehnt[a.pmid] = e.abgelehnt; }
       else { D.offen[a.pmid] = { versuche: ((D.offen[a.pmid] || {}).versuche || 0) + 1, grund: e.fehler }; K.log(a.pmid + ": " + e.fehler); }
-    } catch (err) { D.offen[a.pmid] = { versuche: ((D.offen[a.pmid] || {}).versuche || 0) + (/HTTP 4\d\d|kein JSON/.test(err.message) ? 1 : 0), grund: kurzText(err.message, 200) }; K.log(a.pmid + ": " + err.message); }
+    } catch (err) { if (x.alt) { x.alt.neuVersuche = (x.alt.neuVersuche || 0) + (/HTTP 4\d\d|kein JSON/.test(err.message) ? 1 : 0); K.log(a.pmid + ": " + err.message); return; } D.offen[a.pmid] = { versuche: ((D.offen[a.pmid] || {}).versuche || 0) + (/HTTP 4\d\d|kein JSON/.test(err.message) ? 1 : 0), grund: kurzText(err.message, 200) }; K.log(a.pmid + ": " + err.message); }
   };
   // drei gleichzeitig, damit das Kontingent pro Minute reicht und der Lauf kurz bleibt
   const warteschlange = [...aufgaben];

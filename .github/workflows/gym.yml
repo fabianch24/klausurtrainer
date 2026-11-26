@@ -24,7 +24,7 @@ jobs:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      STUDIEN_MINUTEN: "18"
+      STUDIEN_MINUTEN: "25"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5

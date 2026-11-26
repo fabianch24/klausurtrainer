@@ -38,4 +38,9 @@ ok(e.every((x) => x.ki && x.pruefer === "cloudflare/gpt-oss-120b" && x.aufgenomm
 // zweiter Lauf am selben Tag: keine neue Suche, nichts zu tun
 const vorher = gemini; fs.writeFileSync(path.join(dir, "studien", "studien.json"), JSON.stringify(geschrieben)); geschrieben = null;
 await lauf(K); ok(gemini === vorher && geschrieben === null, "Zweiter Lauf ohne neue Suche fragt keine KI");
+// alte Fassung (ohne fassung) wird neu geschrieben, das Aufnahmedatum bleibt, Sonderzeichen werden geglättet
+const alt = JSON.parse(fs.readFileSync(path.join(dir, "studien", "studien.json"), "utf8")); delete alt.eintraege[0].fassung; alt.eintraege[0].aufgenommen = "2025-01-01"; alt.eintraege[0].kurz = "Alt";
+fs.writeFileSync(path.join(dir, "studien", "studien.json"), JSON.stringify(alt)); geschrieben = null; await lauf(K);
+const neu = geschrieben && geschrieben.eintraege.find((x) => x.pmid === alt.eintraege[0].pmid);
+ok(neu && neu.kurz !== "Alt" && neu.fassung === 2 && neu.aufgenommen === "2025-01-01" && geschrieben.eintraege.length === 2, "Alte Fassung neu geschrieben, Datum der Aufnahme bleibt");
 console.log(fehler ? fehler + " Fehler" : "Studien: alles ok"); process.exit(fehler ? 1 : 0);
