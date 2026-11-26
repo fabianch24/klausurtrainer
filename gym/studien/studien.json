@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26T11:35:15.016Z",
+ "stand": "2026-11-26T11:42:09.076Z",
  "gesucht": "2026-11-26T11:07:59.811Z",
  "eintraege": [
   {
@@ -20,6 +20,27 @@
    "teilnehmer": 2058,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "30558493",
+   "doi": "10.1080/02640414.2018.1555906",
+   "titel": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency.",
+   "autoren": "Schoenfeld BJ, Grgic J, Krieger J",
+   "jahr": 2019,
+   "journal": "J Sports Sci",
+   "art": "Metaanalyse",
+   "thema": "frequenz",
+   "kern": true,
+   "kurz": "Trainingsfrequenz beeinflusst Muskelwachstum kaum, wenn das Trainingsvolumen gleich bleibt.",
+   "ergebnis": "Die Analyse untersuchte den Einfluss der wöchentlichen Trainingshäufigkeit auf das Muskelwachstum in 25 Studien. Bei gleichem Trainingsvolumen zeigte sich kein klarer Unterschied zwischen häufigem und seltenerem Training. In Studien ohne Volumengleichheit gab es einen leichten Vorteil für 3+ Trainingstage pro Woche gegenüber 1 Tag. Der Unterschied war jedoch insgesamt gering.",
+   "praxis": "Du kannst die Häufigkeit, mit der du einen Muskel pro Woche trainierst, nach deinem Zeitplan wählen, solange du das gleiche Gesamtvolumen erreichst.",
+   "grenzen": "",
+   "studien": 25,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
    "fassung": 2
   },
@@ -381,6 +402,69 @@
    "fassung": 2
   },
   {
+   "pmid": "25946994",
+   "doi": "10.1007/s40279-015-0337-4",
+   "titel": "Creatine Supplementation and Lower Limb Strength Performance: A Systematic Review and Meta-Analyses.",
+   "autoren": "Lanhers C, Pereira B, Naughton G u. a.",
+   "jahr": 2015,
+   "journal": "Sports Med",
+   "art": "Systematisches Review",
+   "thema": "supplemente",
+   "kern": true,
+   "kurz": "Kreatin erhöht die Kraft der Unterkörpermuskulatur bei kurzen Übungen.",
+   "ergebnis": "In 60 randomisierten Studien wurden 646 Personen, die Kreatin nahmen, mit 651 Kontrollpersonen verglichen. Die Kraft beim Kniebeugen und Beinpresse war im Schnitt etwas höher, ebenso die Kraft im Quadrizeps und insgesamt in den Beinen. Die Verbesserungen traten unabhängig vom Alter, Geschlecht, Trainingsstand und von Dosis oder Dauer der Einnahme auf.",
+   "praxis": "Du kannst Kreatin ergänzen, um bei kurzen, intensiven Beinübungen etwas mehr Kraft zu erzielen, egal wie alt du bist oder wie du trainierst.",
+   "grenzen": "",
+   "studien": 60,
+   "teilnehmer": 1297,
+   "aufgenommen": "2026-11-26",
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "34757594",
+   "doi": "10.1007/s40279-021-01587-7",
+   "titel": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
+   "autoren": "Schumann M, Feuerbacher JF, Sünkeler M u. a.",
+   "jahr": 2022,
+   "journal": "Sports Med",
+   "art": "Systematisches Review",
+   "thema": "ausdauer",
+   "kern": true,
+   "kurz": "Gleichzeitiges Ausdauer- und Krafttraining beeinträchtigt Muskelgröße und Maximalkraft nicht, kann aber die Explosivkraft mindern.",
+   "ergebnis": "Untersucht wurde, ob gleichzeitiges Ausdauer- und Krafttraining im Vergleich zu reinem Krafttraining die maximale Kraft, die Explosivkraft und das Muskelwachstum beeinflusst. Es wurden 43 Studien mit gesunden Erwachsenen ausgewertet. Das Muskelwachstum und die maximale Kraft zeigten keinen klaren Unterschied, während die Explosivkraft etwas geringer ausfiel. Der Nachteil bei der Explosivkraft war stärker, wenn das Ausdauer- und das Krafttraining in derselben Trainingseinheit stattfanden.",
+   "praxis": "Du kannst Ausdauer- und Krafttraining kombinieren, ohne dass deine Muskelgröße oder Maximalkraft leidet. Achte jedoch darauf, die Einheiten zu trennen, wenn dir die Explosivkraft wichtig ist.",
+   "grenzen": "",
+   "studien": 43,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "35708888",
+   "doi": "10.1007/s40279-022-01706-y",
+   "titel": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review.",
+   "autoren": "Craven J, McCartney D, Desbrow B u. a.",
+   "jahr": 2022,
+   "journal": "Sports Med",
+   "art": "Metaanalyse",
+   "thema": "erholung",
+   "kern": true,
+   "kurz": "Schlafmangel reduziert die körperliche Leistungsfähigkeit um etwa 7 % im Schnitt.",
+   "ergebnis": "Die Analyse verglich Leistungen unter normalem Schlaf (> 6 h) und bei Schlafmangel (≤ 6 h) in verschiedenen Sportarten. Sie umfasste 69 Studien mit insgesamt ca. 959 Teilnehmenden, überwiegend Männer. Schlafmangel führte im Durchschnitt zu einem Leistungsabfall von etwa 7,6 %, wobei jede wache Stunde vor dem Training die Leistung um rund 0,4 % weiter minderte. Besonders stark wirkte sich kompletter Schlafentzug und späte Schlafrestriktion aus, während morgendliche Trainingseinheiten weniger betroffen waren.",
+   "praxis": "Wenn du weniger als sechs Stunden schläfst, kannst du mit einem merklichen Leistungsabfall rechnen – plane deshalb intensive Einheiten lieber für den Morgen und vermeide späte Schlafrestriktionen.",
+   "grenzen": "",
+   "studien": 69,
+   "teilnehmer": 959,
+   "aufgenommen": "2026-11-26",
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
    "pmid": "23347054",
    "doi": "10.1111/sms.12047",
    "titel": "Effect of training cessation on muscular performance: a meta-analysis.",
@@ -403,53 +487,37 @@
   }
  ],
  "offen": {
-  "25946994": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts 'Quadrizeps' bzw. 'Effektstärke' ist nicht im Fehlerkatalog, aber 'Effektstärke' kommt im Text vor. Warte, im Abstract steht 'effect size (ES)'. In der Zusammenfassung steht 'etwas stärkerer Leistung', kein Statistikbegriff. Aber 'Quadrizeps' ist enthalten.; …"
-  },
   "27102172": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Statistikbegriff oder englisches Fachwort bzw. nicht erlaubter Begriff in der Zusammenfassung (deutlich größere Zunahme enthält den verbotenen Begriff 'deutlich', welcher auf 'signifikant' verweist, oder prüfe auf andere verbotene Wörter)"
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Statistikbegriff verwendet: Effektgröße; Statistikbegriff verwendet: Effektgröße 0,49 vs. 0,30"
   },
   "27433992": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Das englische Fachwort Hypertrophie wird in der Zusammenfassung verwendet.; Das Wort signifikant oder Statistikbegriffe wie p-Wert fehlen zwar, aber 'Hypertrophie' ist als englisches Fachwort bzw. nicht eingedeutschter Begriff genannt (bzw. laut Anweisung: englische Fachwörter wie 'Set' oder …"
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (im Abstract kommen diese vor, aber in der deutschen Zusammenfassung wurde 'Sätze' verwendet, jedoch enthält die Zusammenfassung den englischen Fachbegriff nicht, prüfe auf verbotene Begriffe wie p-Wert etc.: 'Effektstärke' …"
   },
   "28486337": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Das Wort 'Hypertrophie' (im Praxisteil 'Hypertrophie-Training') ist ein englisches Fachwort bzw. nicht erlaubt.; Das Wort 'Effektstärke' oder 'signifikant' ist zwar nicht direkt im Text, aber 'deutlich' im Kontext von 'Beide Trainingsformen steigerten das Muskelwachstum deutlich' ist eine …"
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Hypertrophie' bzw. 'Hypertrophie-orientiert' bzw. 'Hypertrophy' kommt im Abstract vor, aber in der Zusammenfassung wird der englische Begriff 'Hypertrophic' im Titel genutzt (hier: 'Hypertrophie' ist ein englisches/griechisches Fachwort, das im Deutschen oft vermieden …"
   },
   "28755103": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe (Effektstärke) oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (hier: Sätze/Set)"
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts \"Set\" bzw. \"Sätze\"; Verwendung von Statistikbegriffen (p-Wert, Effektstärke, Konfidenzintervall etc. sind zwar nicht wörtlich als Formel drin, aber \"Sätze\" und \"Effekte\" grenzen daran - hier aber primär: \"Set\" / \"Sätze\" als englischer …"
   },
   "28834797": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Der Praxis-Tipp geht über den Abstract hinaus („Reicht ein leichteres Gewicht“ im Sinne von „nur leicht“ wird im Abstract so nicht eingeschränkt, dort heißt es hypertrophy can be equally achieved across a spectrum)."
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Statistikbegriff 'signifikant' bzw. sinngemäße Verwendung im Abstract (wird in den Regeln explizit genannt)"
   },
   "29527137": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: 'Effekt' im Text; Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: 'Blindung'"
-  },
-  "30558493": {
    "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts 'Hypertrophie' im Systemprompt-Kontext bzw. 'Hypertrophie' wurde zwar hier nicht direkt in der Zusammenfassung genannt, aber 'Muskelwachstum' ist okay. Prüfe auf verbotene Begriffe: 'Hypertrophie' fehlt im Text, aber 'signifikant' oder englische Fachwörter? …"
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe (p-Wert, Effektstärke, Konfidenzintervall, posterior, signifikant) oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (hier: SMD / standardisierte Mittelwertdifferenz oder p-Werte nicht genannt, aber „signifikant“ in der Zusammenfassung? Nein, aber „gesunde Erwachsene“ steht …"
   },
   "34623696": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter genutzt (Effektstärke, p-Wert im Abstract, hier aber eher im Kontext der Regeln: 'Effektstärke' etc. sind verboten, wobei im Text keine stehen. Prüfe auf unerlaubte Begriffe: 'Effektstärke', 'p-Wert', etc. tauchen im JSON nicht auf).; Übertreibung: …"
-  },
-  "34757594": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Das Wort 'Sprungkraft' geht über den Abstract hinaus (dort wird 'explosive strength' bzw. explosive Kraft genannt)."
-  },
-  "35708888": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / Prozentzeichen bzw. Werte im Text; Aussage über 'Sportarten' geht über den Abstract hinaus ('exercise categories' bzw. Leistungstests); Statistikbegriffe (p-Wert, Konfidenzintervall etc. bzw. implizite Signifikanz); Abweichung bei der Prozentangabe …"
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Das Wort 'deutlich' ist eine unerlaubte Bewertung im Zusammenhang mit Statistikbegriffen (signifikant/p-Wert), auch wenn 'signifikant' hier durch 'deutlich' umschrieben wurde, oder es geht über den Abstract hinaus."
   },
   "37523092": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachwortes 'Sets' bzw. 'Set' in zusammengesetzten Begriffen wie 'Absenk-Sätze' (wobei 'Set' im Abstract vorkommt, aber laut Regel englische Fachwörter wie 'Set' vermieden werden sollen, oder Statistikbegriffe/Fachbegriffe wie 'Hypertrophie'); Verwendung des englischen …"
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Set' wird in der Zusammenfassung verwendet ('Drop-Sätze', 'herkömmliche Sätze')."
   },
   "40028215": {
    "versuche": 1,
