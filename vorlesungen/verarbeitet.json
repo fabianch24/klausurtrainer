@@ -684,7 +684,16 @@
    "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-26T15:56"
+   "zeit": "2026-11-26T18:23"
+  },
+  "13f6bZzO0mUKWXIHQ4TvEWDeG7eGTfBnQ": {
+   "name": "Aufgabe 3 Hardy.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Aufgabe oder Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-26T18:23"
   }
  }
 }
