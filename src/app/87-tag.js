@@ -69,6 +69,13 @@ function terminListe(termine) {
       h("span", { class: "mono tag-zeit" }, t.ganz ? "ganztags" : tagUhr(t.von)),
       h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(t.t)), t.ort || t.kal ? h("span", { class: "mini leise" }, umbrechbar([t.ort, t.kal].filter(Boolean).join(" · "))) : null))))));
 }
+// Warum Moodle fehlt, in Klartext und mit dem Weg zur Lösung (ab 5.38.1, Fabian: „Moodle ist nicht mehr verbunden“)
+function moodleHinweis(grund) {
+  const abgelaufen = /abgelaufen|neu verbinden|invalidtoken|token/i.test(grund);
+  return h("div", { class: "mini leise stapel", "data-k": "moodle-hinweis", style: "gap:4px" },
+    h("p", null, abgelaufen ? "Der Moodle-Zugang ist abgelaufen. Deshalb kommen gerade keine neuen Vorlesungen und keine Moodle-Abgaben." : "Moodle antwortet gerade nicht, du siehst deine eigenen Fristen. Grund: " + String(grund).replace(/^Moodle:\s*/, "").slice(0, 160)),
+    abgelaufen ? h("p", null, "Neu verbinden am PC: In Chrome bei Moodle anmelden, mit F12 die Konsole öffnen und diese Adresse aufrufen: moodle.studiumdigitale.uni-frankfurt.de/moodle/admin/tool/mobile/launch.php?service=moodle_mobile_app&passport=1&urlscheme=moodlemobile. In der Konsole erscheint eine rote Zeile mit „moodlemobile://token=…“. Diesen Wert kopieren, die Tabelle „Studium-Abruf (Moodle und OLAT)“ öffnen, Menü Studium-Abruf › Zugänge eintragen, einfügen und „Speichern und testen“ tippen.") : null);
+}
 // Abgaben (ab 5.21): Fristen aus Moodle und eigene, abhakbar. Gespeichert im Google-Skript, damit es auf allen Geräten gleich ist.
 const FACH_ANZEIGE = { "BW-A Sb1": "Bildungswissenschaften · Sb1", "BW-A Sb2": "Bildungswissenschaften · Sb2", "BW-A": "Bildungswissenschaften",
   "FD1 Literaturdidaktik": "Literaturdidaktik", "FW1 Sprachwissenschaft": "Sprachwissenschaft", "G1 Arithmetik": "Arithmetik" };
@@ -142,7 +149,7 @@ function abgabenTeil() {
       h("div", null, h("button", { class: "knopf", type: "submit", "data-k": "abg-eintragen", disabled: S.tag.fristSendet }, S.tag.fristSendet ? "Trage ein …" : "Frist eintragen"))));
   return h("section", { class: "blatt stapel", "data-k": "tag-abgaben" },
     h("h2", { class: "tag-titel" }, ic("check"), "Abgaben", offen.length ? h("span", { class: "marker" }, offen.length + " offen") : null),
-    a && a.hinweis ? h("p", { class: "mini leise" }, "Moodle ist gerade nicht erreichbar. Du siehst deine eigenen Fristen.") : null,
+    a && a.hinweis ? moodleHinweis(a.hinweis) : null,
     inhalt,
     S.tag.abMeldung ? h("p", { class: "klein " + (S.tag.abMeldung.fehler ? "fehler" : "ok-text"), "data-k": "abg-meldung", role: "status" }, S.tag.abMeldung.text) : null,
     liste ? form : null,
