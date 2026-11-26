@@ -66,8 +66,15 @@ def main():
     assert "/*APP*/" not in html and "/*STIL*/" not in html and html.count("const BILDER = {};") == 1
     html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(bilder()) + ";")
     open(os.path.join(ZIEL, "index.html"), "w", encoding="utf-8").write(html)
+    # Wie im Klausurtrainer (src/website.py): Auth und Firestore importieren firebase-app.js sonst von gstatic.com, dann gibt es
+    # zwei App-Instanzen und getAuth scheitert („Component auth has not been registered yet“). Der Import zeigt auf die Kopie daneben.
+    cdn = f'from"https://www.gstatic.com/firebasejs/{FIREBASE_VERSION}/firebase-app.js"'
     for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js"):
-        shutil.copy(os.path.join(WURZEL, "src", "firebase", f), os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f))
+        s = open(os.path.join(WURZEL, "src", "firebase", f), encoding="utf-8").read()
+        if f != "firebase-app.js":
+            assert s.count(cdn) == 1, f + ": Import von firebase-app.js nicht gefunden"
+            s = s.replace(cdn, 'from"./firebase-app.js"')
+        open(os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f), "w", encoding="utf-8").write(s)
     shutil.copy(os.path.join(WURZEL, "src", "cloud.json"), os.path.join(ZIEL, "cloud.json"))
     # Studien: nur die Felder, die die App zeigt (ohne Arbeitslisten der Automatik)
     quellen = json.load(open(os.path.join(HIER, "studien", "quellen.json"), encoding="utf-8"))

@@ -155,7 +155,7 @@ function fbLaden() {
     const cfg = await (await fetch("cloud.json", { cache: "no-store" })).json();
     if (!cfg || !cfg.apiKey) throw new Error("ohne Firebase");
     const v = "./firebase/12.19.0/";
-    const [a, au, fs] = await Promise.all([import(v + "firebase-app.js"), import(v + "firebase-auth.js"), import(v + "firebase-firestore.js")]);
+    const [a, au, fs] = await Promise.all([import(v + "firebase-app.js"), import(v + "firebase-auth.js?v=2"), import(v + "firebase-firestore.js?v=2")]);
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
