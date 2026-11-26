@@ -4,7 +4,16 @@ const knopf = (text, onclick, k, cls) => h("button", { type: "button", class: "k
 const leer = (text) => h("p", { class: "leer" }, text);
 const GRUPPE_KLASSE = { Brust: "g-rot", "Rücken": "g-blau", Beine: "g-gelb", Schultern: "g-gruen", Arme: "g-lila", Bauch: "g-grau" };
 const chip = (gruppe) => h("span", { class: "chip " + (GRUPPE_KLASSE[gruppe] || "g-grau") }, gruppe || "Eigene");
-function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; render(); window.scrollTo(0, 0); }
+// Nach dem Neuladen auf derselben Seite bleiben (ab 2.2, Fabian): Ansicht in der Adresse (#…), Angaben dazu in sessionStorage
+const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan"];
+function merkeAnsicht() { try { sessionStorage.setItem("kb-ansicht", JSON.stringify({ a: S.ansicht, p: S.para || {} })); history.replaceState(null, "", "#" + S.ansicht); } catch (e) {} }
+function ansichtWiederherstellen() {
+  try {
+    const a = location.hash.slice(1), m = JSON.parse(sessionStorage.getItem("kb-ansicht") || "null"), p = m && m.a === a && m.p && typeof m.p === "object" ? m.p : {};
+    if (ANSICHTEN.includes(a) && (!["tr", "uebung", "vorlage"].includes(a) || Object.keys(p).length)) { S.ansicht = a; S.para = p; }
+  } catch (e) {}
+}
+function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; merkeAnsicht(); render(); window.scrollTo(0, 0); }
 
 function render() {
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()

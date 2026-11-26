@@ -1,12 +1,12 @@
 /* ---------- Start ---------- */
-const VERSION = "2.1";
+const VERSION = "2.2";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
 S.db.einst = { ...EINST_START, ...(S.db.einst || {}) };
 S.aktiv = ls.get("kb-aktiv", null);
 if (!window.__kb_test && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) document.documentElement.classList.add("bewegt");
-render(); tick();
+ansichtWiederherstellen(); render(); tick();
 // Firebase vorladen, damit sich das Google-Fenster noch im Tippen öffnet. War die Person angemeldet, gleich abgleichen.
 if (!window.__kb_test) {
   const laden = () => fbLaden().catch(() => {});

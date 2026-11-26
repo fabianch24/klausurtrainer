@@ -158,6 +158,7 @@ function fbLaden() {
     const [a, au, fs] = await Promise.all([import(v + "firebase-app.js"), import(v + "firebase-auth.js"), import(v + "firebase-firestore.js")]);
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
+    au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
     au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) abgleich(); else S.sync = "aus"; render(); });
     return FB;
   })();
@@ -168,7 +169,10 @@ function anmelden() {
   S.fehler = null;
   if (!FB.auth) { fbLaden().then(() => { S.fehler = "Bitte noch einmal tippen."; render(); }, () => { S.fehler = "Die Anmeldung lädt gerade nicht. Bist du online?"; render(); }); return; }
   FB.au.signInWithPopup(FB.auth, new FB.au.GoogleAuthProvider()).catch((e) => {
-    S.fehler = e && e.code === "auth/unauthorized-domain" ? "Diese Adresse ist in Firebase noch nicht freigegeben (siehe Anleitung im Bauplan)." : e && /popup-closed|cancelled/.test(e.code || "") ? null : "Anmeldung hat nicht geklappt. Versuch es noch einmal.";
+    const code = (e && e.code) || "";
+    // Fenster blockiert oder hier nicht möglich (manche Web-Apps auf dem Home-Bildschirm): ganze Seite zu Google und zurück
+    if (/popup-blocked|operation-not-supported|web-storage-unsupported/.test(code)) return FB.au.signInWithRedirect(FB.auth, new FB.au.GoogleAuthProvider()).catch((f) => { S.fehler = "Anmeldung hat nicht geklappt (" + ((f && f.code) || "Fehler") + ")."; render(); });
+    S.fehler = code === "auth/unauthorized-domain" ? "Diese Adresse ist in Firebase noch nicht für die Anmeldung freigegeben." : /popup-closed|cancelled/.test(code) ? null : "Anmeldung hat nicht geklappt (" + (code || "Fehler") + "). Versuch es noch einmal.";
     render();
   });
 }
