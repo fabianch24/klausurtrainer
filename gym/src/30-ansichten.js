@@ -11,14 +11,14 @@ function render() {
     : S.ansicht === "vorlage" ? viewVorlage() : S.ansicht === "mehr" ? viewMehr() : S.aktiv ? viewAktiv() : viewStart();
   const tabs = [["training", "Training", "hantel"], ["verlauf", "Verlauf", "uhr"], ["uebungen", "Übungen", "liste"], ["mehr", "Mehr", "punkte"]];
   const aktivTab = { tr: "verlauf", uebung: "uebungen", vorlage: "training" }[S.ansicht] || S.ansicht;
-  $app.replaceChildren(
+  $app.replaceChildren(...[
     h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") }, inhalt),
     S.hinweis ? h("div", { class: "hinweis", role: "status", "data-k": "hinweis" }, S.hinweis) : null,
     h("div", { class: "unten" },
       S.aktiv && S.ansicht !== "training" ? h("button", { type: "button", class: "laeuft", "data-k": "zum-training", onclick: () => zeige("training") }, h("span", { class: "punkt" }), h("span", { class: "dehn" }, S.aktiv.name), h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - S.aktiv.start) / 1000))) : null,
       S.timer ? timerLeiste() : null,
       h("nav", { class: "tabs", "aria-label": "Bereiche" }, tabs.map(([id, name, icon]) => h("button", { type: "button", "data-k": "tab-" + id, "aria-current": aktivTab === id ? "page" : null, onclick: () => zeige(id) }, ic(icon), h("span", null, name))))),
-    S.dialog ? dialog() : null);
+    S.dialog ? dialog() : null].filter(Boolean));
   if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, 3500); }
   zeichneUhren();
 }
@@ -132,9 +132,9 @@ function viewUebung() {
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("uebungen") }, ic("links"), "Übungen"),
       h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), h("span", { class: "leise klein" }, GERAETE[u.geraet] || ""))),
-    h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satzVol, "kg"]].map(([t, w, e]) =>
-      h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, w ? kgText(Math.round(w * 2) / 2) : "–", w ? h("small", null, " " + e) : null)))),
-    h("section", { class: "karte" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Verlauf"),
+    h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
+      h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),
+    h("section", { class: "karte" }, h("div", { class: "zeile umbruch" }, h("h2", { class: "dehn" }, "Verlauf"),
       h("div", { class: "segment", role: "group", "aria-label": "Kurve" }, [["e1rm", "Maximum"], ["kg", "Gewicht"], ["vol", "Volumen"]].map(([k, t]) => h("button", { type: "button", "data-k": "mass-" + k, "aria-pressed": mass === k ? "true" : "false", onclick: () => { S.para.mass = k; render(); } }, t)))),
       v.length >= 2 ? kurve(v, mass) : leer(v.length ? "Nach dem nächsten Training mit dieser Übung siehst du hier die Kurve." : "Noch keine Sätze mit dieser Übung."),
       h("p", { class: "klein leise" }, "Maximum: geschätztes Höchstgewicht für eine Wiederholung nach der Epley-Formel (Gewicht × (1 + Wiederholungen / 30)).")),
