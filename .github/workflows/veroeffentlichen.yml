@@ -5,6 +5,7 @@ name: Prüfen und veröffentlichen
 on:
   push:
     branches: [main]
+    paths-ignore: ["gym/**", ".github/workflows/gym.yml"] # Kraftbuch hat einen eigenen Ablauf
   workflow_dispatch:
 concurrency:
   group: veroeffentlichen
