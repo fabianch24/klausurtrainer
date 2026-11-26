@@ -351,6 +351,12 @@ function dialog() {
       h("div", { class: "werte gross-werte" }, h("span", null, h("strong", { class: "zahl" }, dauerText(tr.ende - tr.start)), "Dauer"), h("span", null, h("strong", { class: "zahl" }, kgText(volumen(tr))), "kg bewegt"),
         h("span", null, h("strong", { class: "zahl" }, tr.uebungen.reduce((a, x) => a + x.saetze.length, 0)), "Sätze")),
       rek.length ? h("p", { class: "gold" }, ic("pokal"), " Rekorde: " + [...new Set(rek)].join(", ")) : null,
+      h("div", { class: "stapel eng", "data-k": "rueckmeldung" }, h("p", { class: "klein leise" }, "Im Vergleich zum letzten Mal (bester Satz, geschätztes Maximum)"),
+        trainingRueckmeldung(tr).map((r, i) => h("div", { class: "rueck-zeile stapel eng", "data-k": "rueck-" + i },
+          h("div", { class: "zeile" }, h("span", { class: "fett dehn" }, r.name), r.diff == null ? h("span", { class: "klein leise" }, "Erstes Mal")
+            : h("span", { class: "klein fett " + (r.diff > 0 ? "plus" : r.diff < 0 ? "minus" : "leise") }, (r.diff > 0 ? "+" : r.diff < 0 ? "−" : "±") + kgText(Math.abs(r.diff)) + (r.wdh ? " Wiederholungen" : " kg"))),
+          r.naechstes ? h("span", { class: "klein" }, r.naechstes) : null,
+          r.stillstand ? h("span", { class: "klein tipp", "data-k": "stillstand-" + i }, "Seit 3 Trainings kein Fortschritt. Tipp: eine leichtere Woche mit etwa 10 % weniger Gewicht, danach wieder steigern, oder ein paar Wochen einen anderen Wiederholungsbereich.") : null))),
       tr.vorlage ? null : knopf("Als Vorlage speichern", () => { alsVorlage(tr); S.dialog = null; render(); }, "fertig-vorlage", "zweit breit"),
       knopf("Fertig", zu, "fertig-zu", "haupt breit")];
   } else if (D.art === "uemenue") {

@@ -49,6 +49,20 @@ function artWechseln(xi, si) { const s = S.aktiv.uebungen[xi].saetze[si], f = ["
 function uebungenDazu(ids) { for (const u of ids) S.aktiv.uebungen.push({ u, ziel: null, pause: null, saetze: [neuerSatz(), neuerSatz(), neuerSatz()] }); sichern(); render(); }
 function uebungWeg(xi) { S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
 function uebungSchieben(xi, d) { const a = S.aktiv.uebungen, j = xi + d; if (j < 0 || j >= a.length) return; [a[xi], a[j]] = [a[j], a[xi]]; sichern(); render(); }
+// Rückmeldung nach dem Training (ab 2.4, Fabian: „Feedback nach jedem Training und Tipps, zum Beispiel wenn ich stagniere“).
+// Vergleich: bester Satz als geschätztes Maximum (Epley), ohne Zusatzgewicht die meisten Wiederholungen. Stillstand: die letzten 3 Trainings nicht besser als die 3 davor.
+function besterWert(saetze) { const z = saetze.filter(zaehlt), mitKg = z.some((s) => s.kg > 0); return { wert: Math.max(0, ...z.map((s) => mitKg ? e1rm(s.kg, s.wdh) : s.wdh)), wdh: !mitKg }; }
+function trainingRueckmeldung(tr) {
+  return tr.uebungen.map((x) => {
+    const jetzt1 = besterWert(x.saetze), vor = letzteMit(x.u, tr.id), alt = vor ? besterWert(vor.x.saetze) : null;
+    const reihe = Object.values(S.db.trainings).filter((t) => t.ende && t.start <= tr.start).sort((a, b) => a.start - b.start)
+      .map((t) => besterWert(t.uebungen.filter((y) => y.u === x.u).flatMap((y) => y.saetze)).wert).filter((v) => v > 0).slice(-6);
+    const e = empfehlung({ u: x.u, ziel: x.ziel, bis: x.bis });
+    return { name: uebung(x.u).name, wdh: jetzt1.wdh, diff: alt && alt.wdh === jetzt1.wdh && alt.wert > 0 ? Math.round((jetzt1.wert - alt.wert) * 2) / 2 : null,
+      stillstand: reihe.length >= 6 && Math.max(...reihe.slice(3)) <= Math.max(...reihe.slice(0, 3)) * 1.005,
+      naechstes: e ? e.text.replace(/^Letztes Mal/, "Heute").replace(/\. Heute /, ". Nächstes Mal ") : null };
+  });
+}
 function trainingVerwerfen() { S.aktiv = null; stoppeTimer(); S.dialog = null; sichern(); render(); }
 function trainingBeenden() {
   const tr = S.aktiv; if (!tr) return;

@@ -79,7 +79,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Übung hinzufügen, eigene Übung
     await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'hammer'); await p.click(k('wahl-hammercurls')); await p.click(k('wahl-los'));
     ok(await p.locator('.uebung').count() === 6, 'Übung über die Suche hinzugefügt');
-    await beenden(p); await p.click(k('fertig-zu'));
+    await beenden(p); ok(await p.locator('[data-k^="rueck-"]').count() > 0 && /kg|Wiederholungen/.test(await p.textContent(k('rueckmeldung'))), 'Rückmeldung nach dem Training mit Vergleich'); await p.click(k('fertig-zu'));
     await p.click(k('tab-fortschritt'));
     ok(/2/.test(await p.textContent('.kennzahl')) && !!(await p.$('svg.saeulen')), 'Fortschritt: zwei Trainings diese Woche, Säulen der Arbeitssätze');
     const wert = (name) => p.evaluate((n) => { const z = [...document.querySelectorAll('.muskel-zeile')].find((e) => e.firstChild.textContent === n); return z ? parseFloat(z.lastChild.textContent.replace(',', '.')) : -1; }, name);
