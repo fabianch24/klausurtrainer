@@ -11,7 +11,7 @@ const server = http.createServer((q, r) => {
   r.writeHead(200, { 'content-type': TYP[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(r);
 });
 let fehlerZahl = 0;
-const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
+const ok = (b, text) => { console.log((b ? 'ok    ' : 'FEHLER') + ' ' + text); if (!b) fehlerZahl++; };
 const k = (x) => `[data-k="${x}"]`;
 const layout = (p) => p.evaluate(() => {
   const B = innerWidth, f = [];
