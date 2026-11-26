@@ -5,6 +5,7 @@
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
 // Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App. Es wird nichts eingereicht oder geändert.
 // Den Moodle-Zugang hält der Studium-Helfer in Chrome frisch (moodle-stand und moodle-zugang, ab 5.39).
+// Ab 5.40: Stundenplan für „Mein Tag“ (aus Fabians Uni-Kalender) und neue Fassungen von Moodle-Dateien ersetzen die alte Datei.
 // Zugänge stehen nur in den Eigenschaften dieses Skripts (nicht in der Tabelle, nicht im Code).
 // Lernpfad: Die Web-App dieses Skripts (doPost) nennt GitHub die Vorlesungsfolien in den Fachordnern und gibt sie heraus.
 // Zugang ohne gemeinsames Geheimnis: nur mit dem signierten Ausweis (OIDC-Token) des Lernpfad-Workflows aus Fabians Repository.
@@ -47,11 +48,14 @@ function lauf_() {
   ['OLAT_USER', 'OLAT_PASS', 'START_OLAT'].forEach(function (k) { if (p.getProperty(k)) p.deleteProperty(k); });
   // 1. Durchgang: Bekanntes überspringen. Beim ersten Lauf je Quelle gilt alles Ältere als schon vorhanden
   // (liegt meist längst einsortiert im Studium-Ordner). Erst danach wird geladen, damit der Start vollständig ist.
-  var offen = [];
+  var offen = [], neuer = [], stabil = stabil_(blatt);
   for (var i = 0; i < dateien.length; i++) {
     var d = dateien[i];
     if (bekannt[d.schluessel]) continue;
     bekannt[d.schluessel] = true;
+    // Neue Fassung einer schon geladenen Moodle-Datei (ab 5.40): ersetzt den Inhalt der vorhandenen Datei, auch wenn sie längst einsortiert ist
+    var vorher = stabil[d.schluessel.replace(/\|\d+$/, '')];
+    if (vorher && d.geaendert > vorher.zeit) { d.ersetzt = vorher.id; offen.push(d); continue; }
     if (!(d.quelle in start)) start[d.quelle] = !p.getProperty('START_' + d.quelle);
     if (start[d.quelle] && d.geaendert && d.geaendert < alt) zeilen.push(zeile_(d, 'war schon vorher da', ''));
     else offen.push(d);
@@ -64,22 +68,50 @@ function lauf_() {
     if (Date.now() - t0 > LAUFZEIT) { meldungen.push('Zeit um, ' + (offen.length - j) + ' Dateien kommen beim nächsten Lauf'); break; }
     if (d2.groesse > GRENZE) { zeilen.push(zeile_(d2, 'zu groß, bitte selbst laden', d2.web || '')); continue; }
     try {
-      var datei = ablegen_(d2.fach, d2.ordner, d2.name, d2.laden());
-      zeilen.push(zeile_(d2, 'neu im Eingang', datei.getUrl()));
-      neu.push(d2);
+      var blob = d2.laden(), datei = d2.ersetzt ? ersetzen_(d2.ersetzt, blob) : null;
+      if (datei) { zeilen.push(zeile_(d2, 'neue Fassung', datei.getUrl())); neuer.push({ name: datei.getName(), fach: d2.fach, zeit: new Date().toISOString(), url: datei.getUrl() }); }
+      else { datei = ablegen_(d2.fach, d2.ordner, d2.name, blob); zeilen.push(zeile_(d2, 'neu im Eingang', datei.getUrl())); neu.push(d2); }
       if (zeilen.length >= 10) schreiben();
     } catch (e) { meldungen.push(d2.name + ': ' + e.message); }
   }
   schreiben();
-  var stand = Utilities.formatDate(new Date(), 'Europe/Berlin', 'dd.MM.yyyy HH:mm') + ' · ' + neu.length + ' neu · ' + dateien.length + ' Dateien gesehen' + (meldungen.length ? ' · ' + meldungen.join(' | ') : '');
+  var stand = Utilities.formatDate(new Date(), 'Europe/Berlin', 'dd.MM.yyyy HH:mm') + ' · ' + neu.length + ' neu · ' + dateien.length + ' Dateien gesehen' + (neuer.length ? ' · ' + neuer.length + (neuer.length === 1 ? ' neue Fassung' : ' neue Fassungen') : '') + (meldungen.length ? ' · ' + meldungen.join(' | ') : '');
   p.setProperty('STAND', stand);
   try { SpreadsheetApp.getActive().toast(stand, 'Studium-Abruf', 8); } catch (e) {}
   if (neu.length) mail_('Studium: ' + neu.length + (neu.length === 1 ? ' neue Datei' : ' neue Dateien') + ' im Eingang',
     neu.map(function (x) { return '• ' + x.fach + ': ' + x.name + ' (' + x.quelle + ')'; }).join('\n') + '\n\nLiegt in Google Drive › Studium › Eingang und kommt beim nächsten Start von Google Drive für Desktop auf den PC.');
+  if (neuer.length) {
+    var sp = PropertiesService.getScriptProperties();
+    sp.setProperty('AKTUALISIERT', JSON.stringify(neuer.concat(json_(sp.getProperty('AKTUALISIERT'), [])).slice(0, 10)));
+    mail_('Studium: ' + (neuer.length === 1 ? 'eine Datei hat eine neue Fassung' : neuer.length + ' Dateien haben eine neue Fassung'), neuer.map(function (x) { return '• ' + x.fach + ': ' + x.name; }).join('\n') +
+      '\n\nDie alte Datei wurde ersetzt, auch wenn sie schon einsortiert war. Google Drive hebt die alte Fassung 30 Tage lang unter „Versionen verwalten“ auf.');
+  }
   var ernst = meldungen.filter(function (m) { return /abgelaufen|abgelehnt|Fehler|HTTP/.test(m); });
   var heute = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd');
   if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nSteht oben „Zugang abgelaufen“: am PC in Chrome bei Moodle anmelden, der Studium-Helfer verbindet den Abruf dann von selbst neu. Sonst Tabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
   return stand;
+}
+
+// Schon geladene Moodle-Dateien (ab 5.40): Schlüssel ohne Stand → Drive-Datei und Stand der zuletzt geladenen Fassung
+function stabil_(blatt) {
+  var n = blatt.getLastRow() - 1, aus = {};
+  if (n < 1) return aus;
+  blatt.getRange(2, 7, n, 2).getValues().forEach(function (z) {
+    var m = /^(M\|.+)\|(\d+)$/.exec(String(z[1] || '')), id = (/\/d\/([\w-]{20,})/.exec(String(z[0] || '')) || [])[1];
+    if (!m || !id) return;
+    var zeit = Number(m[2]) * 1000;
+    if (!aus[m[1]] || aus[m[1]].zeit < zeit) aus[m[1]] = { id: id, zeit: zeit };
+  });
+  return aus;
+}
+// Inhalt einer vorhandenen Drive-Datei ersetzen (Drive hebt die alte Fassung auf). null, wenn sie fehlt oder im Papierkorb liegt.
+function ersetzen_(id, blob) {
+  var f;
+  try { f = DriveApp.getFileById(id); if (f.isTrashed()) return null; } catch (e) { return null; }
+  var r = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files/' + encodeURIComponent(id) + '?uploadType=media', { method: 'patch',
+    contentType: blob.getContentType() || 'application/octet-stream', payload: blob.getBytes(), headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) throw new Error('Drive ' + r.getResponseCode());
+  return f;
 }
 
 /* ---------- Moodle (offizielle App-Schnittstelle, nur lesende Funktionen) ---------- */
@@ -207,42 +239,16 @@ function tag_(d, tok) {
   var ok = firebaseToken_(tok, Session.getEffectiveUser().getEmail());
   if (ok !== true) return { ok: false, fehler: 'anmeldung', grund: ok };
   var teil = function (f) { try { return f(); } catch (e) { return { fehler: String((e && e.message) || e).slice(0, 160) }; } };
-  if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), abgaben: teil(function () { return abgaben_(); }), termine: teil(function () { return termine_(8); }), mails: teil(function () { return mails_(8); }), eingang: teil(function () { return eingang_(14); }) };
+  if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), abgaben: teil(function () { return abgaben_(); }), eingang: teil(function () { return eingang_(14); }), stundenplan: teil(function () { return stundenplan_(); }) };
   if (d.was === 'abhaken') return abhaken_(d);
   if (d.was === 'frist') return fristNeu_(d);
   if (d.was === 'frist-weg') return fristWeg_(d);
-  if (d.was === 'erinnerung') return erinnerung_(d);
+  if (d.was === 'stundenplan') return stundenplanSetzen_(d);
   if (d.was === 'olat-code') return { ok: true, code: olatCode_(d.neu === true) }; // nur Fabian über die App
   if (d.was === 'suche') { var tr = teil(function () { return suche_(String(d.q || '')); }); return tr.fehler ? { ok: false, fehler: 'intern', grund: tr.fehler } : { ok: true, treffer: tr }; }
   return { ok: false, fehler: 'was' };
 }
-// Termine der nächsten Tage aus allen sichtbaren Kalendern, nach Beginn sortiert
-function termine_(tage) {
-  var von = new Date(); von.setHours(0, 0, 0, 0);
-  var bis = new Date(von.getTime() + tage * 864e5), tz = Session.getScriptTimeZone(), aus = [];
-  CalendarApp.getAllCalendars().forEach(function (k) {
-    if (k.isHidden() || !k.isSelected()) return;
-    k.getEvents(von, bis).forEach(function (ev) {
-      if (ev.getTag && ev.getTag('abgabe')) return; // stehen in „Mein Tag“ schon bei den Abgaben
-      var ganz = ev.isAllDayEvent();
-      aus.push({ t: String(ev.getTitle() || '(ohne Titel)').slice(0, 140), von: ev.getStartTime().toISOString(), bis: ev.getEndTime().toISOString(), ganz: ganz,
-        tag: Utilities.formatDate(ganz ? ev.getAllDayStartDate() : ev.getStartTime(), tz, 'yyyy-MM-dd'), ort: String(ev.getLocation() || '').slice(0, 80), kal: k.getName(), farbe: k.getColor() });
-    });
-  });
-  aus.sort(function (a, b) { return a.von < b.von ? -1 : a.von > b.von ? 1 : 0; });
-  return aus.slice(0, 40);
-}
-// Ungelesene Mails im Posteingang: Anzahl und die neuesten mit Absender, Betreff, Zeit (Gmail-Dienst, nur lesend)
-function mails_(n) {
-  var liste = Gmail.Users.Threads.list('me', { q: 'is:unread in:inbox', maxResults: n }) || {}, eingang = Gmail.Users.Labels.get('me', 'INBOX') || {};
-  var aus = (liste.threads || []).map(function (th) {
-    var t = Gmail.Users.Threads.get('me', th.id, { format: 'metadata', metadataHeaders: ['From', 'Subject'] }) || {}, ms = t.messages || [], m = ms[ms.length - 1] || {}, kopf = {};
-    ((m.payload && m.payload.headers) || []).forEach(function (x) { kopf[String(x.name).toLowerCase()] = x.value; });
-    return { id: th.id, von: absender_(kopf.from), betreff: String(kopf.subject || '(ohne Betreff)').slice(0, 140), zeit: m.internalDate ? new Date(Number(m.internalDate)).toISOString() : '' };
-  });
-  return { ungelesen: eingang.threadsUnread || 0, liste: aus };
-}
-function absender_(von) { var m = String(von || '').match(/^\s*"?([^"<]+?)"?\s*</); return (m ? m[1] : String(von || '')).trim().slice(0, 60); }
+// Termine und Mails zeigt „Mein Tag“ ab 5.40 nicht mehr (Fabian: dort steht ohnehin nichts), dafür den Stundenplan (unten).
 // Neue Dateien im Studium-Eingang (mit Fachordnern), neueste zuerst
 function eingang_(tage) {
   var grenze = Date.now() - tage * 864e5, aus = [];
@@ -252,6 +258,8 @@ function eingang_(tage) {
     if (tiefe < 2) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); sammle(o, fach || o.getName(), tiefe + 1); } }
   };
   sammle(DriveApp.getFolderById(EINGANG), '', 0);
+  // Neue Fassungen schon einsortierter Moodle-Dateien (ab 5.40, vom Abruf gemerkt)
+  try { json_(PropertiesService.getScriptProperties().getProperty('AKTUALISIERT'), []).forEach(function (x) { if (Date.parse(x.zeit) >= grenze) aus.push({ name: x.name, fach: x.fach, zeit: x.zeit, url: x.url, aktualisiert: true }); }); } catch (e) { /* ohne neue Fassungen weiter */ }
   aus.sort(function (a, b) { return a.zeit < b.zeit ? 1 : a.zeit > b.zeit ? -1 : 0; });
   return aus.slice(0, 15);
 }
@@ -276,16 +284,50 @@ function studiumOrdner_() {
   var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner', s, 21600);
   return aus;
 }
-// Erinnerung als Termin im Hauptkalender mit Benachrichtigung („vorher“ Minuten vor Beginn, 0 = zur Uhrzeit). Ohne Uhrzeit ganztägig.
-function erinnerung_(d) {
-  var titel = String(d.titel || '').replace(/\s+/g, ' ').trim().slice(0, 120), datum = String(d.datum || ''), zeit = String(d.zeit || '');
-  if (!titel || !/^\d{4}-\d\d-\d\d$/.test(datum) || (zeit && !/^\d\d:\d\d$/.test(zeit))) return { ok: false, fehler: 'eingabe' };
-  var t = datum.split('-').map(Number), kal = CalendarApp.getDefaultCalendar(), info = { description: 'Eingetragen über „Mein Tag“ im Klausurtrainer.' }, ev;
-  if (zeit) { var z = zeit.split(':').map(Number), start = new Date(t[0], t[1] - 1, t[2], z[0], z[1]); ev = kal.createEvent(titel, start, new Date(start.getTime() + 15 * 60000), info); }
-  else ev = kal.createAllDayEvent(titel, new Date(t[0], t[1] - 1, t[2]), info);
-  ev.removeAllReminders();
-  ev.addPopupReminder(Math.max(0, Math.min(40320, Math.round(Number(d.vorher) || 0))));
-  return { ok: true, id: ev.getId() };
+/* ---------- Stundenplan (ab 5.40) ----------
+   Feste Veranstaltungen mit ihren Terminen. Beim ersten Mal aus Fabians Uni-Kalender (Horde, abgelesen am 26.11.2026), danach in der
+   Skript-Eigenschaft STUNDENPLAN, änderbar nur über die App (Firebase-Ausweis, was: "stundenplan"). In der Weihnachtspause fallen die
+   Termine aus wie im Uni-Kalender. Eintrag: {id, titel, kurz, fach, art, tag (1 = Montag … 7), von, bis, ort, termine: ["JJJJ-MM-TT", …]} */
+var STUNDENPLAN_FREI = [['2026-12-21', '2027-01-08', 'Weihnachtspause']];
+var STUNDENPLAN_START = [ // Kennung, Titel im Uni-Kalender, kurz, Fach, Art, Wochentag, von, bis, Ort, erster Termin, Zahl der Termine
+  ['g1-v', 'Arithmetik und Diagnose (L1M-G1-A)', 'Arithmetik', 'G1 Arithmetik', 'Vorlesung', 1, '10:00', '12:00', 'Hörsaaltrakt Bockenheim, H VI', '2026-10-12', 15],
+  ['fw1-v', 'Einführung in die Sprachwissenschaft (einsemestrig, EV SW I, Köhlich)', 'Sprachwissenschaft', 'FW1 Sprachwissenschaft', 'Vorlesung', 1, '12:00', '14:00', 'Hörsaaltrakt Bockenheim, H 12', '2026-10-12', 15],
+  ['sb2-v', 'BW-A/Sb2: Einführung in Erziehung sowie Innovation', 'Bildungswissenschaften Sb2', 'BW-A Sb2', 'Vorlesung', 2, '08:00', '10:00', 'SKW, Raum SKW A', '2026-10-13', 15],
+  ['g1-ue', 'Arithmetik und Diagnose (L1M-G1-A)', 'Arithmetik', 'G1 Arithmetik', 'Übung', 2, '08:00', '10:00', 'Seminarpavillon Westend, SP 0.03', '2026-10-20', 13],
+  ['aeb-v', 'L1-ÄB:I: Ringvorlesung Ästhetische Bildung', 'Ästhetische Bildung', 'Ästhetische Bildung', 'Ringvorlesung', 2, '10:00', '12:00', 'SKW, Raum SKW B', '2026-10-13', 15],
+  ['sb2-v2', 'BW-A/Sb2: Einführung in Erziehung sowie Innovation', 'Bildungswissenschaften Sb2', 'BW-A Sb2', 'Vorlesung', 3, '10:00', '12:00', 'Hörsaalzentrum Westend, HZ 5', '2026-10-14', 5],
+  ['sb1-v', 'BW-A/Sb1: Einführung in Unterricht sowie Diagnostik und Beratung', 'Bildungswissenschaften Sb1', 'BW-A Sb1', 'Vorlesung', 4, '10:00', '12:00', 'SKW, Raum SKW A', '2026-10-15', 15],
+  ['fd1-v', 'Einführung in die Lese- und Literaturdidaktik für die Grundschule', 'Literaturdidaktik', 'FD1 Literaturdidaktik', 'Vorlesung', 4, '12:00', '14:00', 'SKW, Raum SKW B', '2026-10-15', 15]];
+function stundenplanTermine_(ab, n) {
+  var aus = [], t = Date.parse(ab + 'T12:00:00Z');
+  for (var i = 0; aus.length < n && i < 60; i++, t += 7 * 864e5) {
+    var k = new Date(t).toISOString().slice(0, 10);
+    if (!STUNDENPLAN_FREI.some(function (f) { return k >= f[0] && k <= f[1]; })) aus.push(k);
+  }
+  return aus;
+}
+function stundenplan_() {
+  var p = PropertiesService.getScriptProperties(), t = p.getProperty('STUNDENPLAN');
+  if (t) return json_(t, { eintraege: [] });
+  var plan = { stand: '2026-11-26', quelle: 'Uni-Kalender (Horde)', frei: STUNDENPLAN_FREI.map(function (f) { return { von: f[0], bis: f[1], text: f[2] }; }),
+    eintraege: STUNDENPLAN_START.map(function (s) { return { id: s[0], titel: s[1], kurz: s[2], fach: s[3], art: s[4], tag: s[5], von: s[6], bis: s[7], ort: s[8], termine: stundenplanTermine_(s[9], s[10]) }; }) };
+  p.setProperty('STUNDENPLAN', JSON.stringify(plan));
+  return plan;
+}
+function stundenplanSetzen_(d) {
+  var e = Array.isArray(d.eintraege) ? d.eintraege : null, zeit = /^([01]\d|2[0-3]):[0-5]\d$/, tagIso = /^\d{4}-\d\d-\d\d$/, aus = [];
+  if (!e || e.length > 30) return { ok: false, fehler: 'eingabe' };
+  for (var i = 0; i < e.length; i++) {
+    var x = e[i] || {}, kurz = String(x.kurz || x.titel || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+    var termine = (Array.isArray(x.termine) ? x.termine : []).filter(function (t) { return tagIso.test(t); }).slice(0, 40).sort();
+    if (!kurz || !zeit.test(x.von) || !zeit.test(x.bis) || x.von >= x.bis || !(Number(x.tag) >= 1 && Number(x.tag) <= 7) || !termine.length) return { ok: false, fehler: 'eingabe' };
+    aus.push({ id: abgabeId_(x.id) || 's' + Utilities.getUuid().replace(/-/g, '').slice(0, 8), titel: String(x.titel || kurz).replace(/\s+/g, ' ').trim().slice(0, 120), kurz: kurz,
+      fach: String(x.fach || '').slice(0, 40), art: String(x.art || '').slice(0, 20), tag: Number(x.tag), von: x.von, bis: x.bis, ort: String(x.ort || '').replace(/\s+/g, ' ').trim().slice(0, 60), termine: termine });
+  }
+  var plan = { stand: new Date().toISOString().slice(0, 10), quelle: 'App', frei: stundenplan_().frei || [], eintraege: aus };
+  if (JSON.stringify(plan).length > 8500) return { ok: false, fehler: 'eingabe' };
+  sperre_(function () { PropertiesService.getScriptProperties().setProperty('STUNDENPLAN', JSON.stringify(plan)); });
+  return { ok: true, stundenplan: plan };
 }
 /* ---------- Abgaben (ab 5.21) ----------
    Moodle: Aufgaben mit Fälligkeit aus den belegten Kursen, „abgegeben“ aus dem Abgabestatus (15 Minuten zwischengespeichert).
@@ -357,6 +399,9 @@ function abgabenMoodle_() {
     });
   } catch (e) { /* ohne Zeitleiste weiter */ }
   cache.put('abgaben-moodle', JSON.stringify(liste), 900);
+  // Letzter guter Stand (ab 5.40): fällt Moodle aus, bleibt Abgegebenes trotzdem abgehakt
+  var letzt = JSON.stringify({ stand: new Date().toISOString(), liste: liste });
+  if (letzt.length < 9000) PropertiesService.getScriptProperties().setProperty('MOODLE_LETZTER', letzt);
   return liste;
 }
 // Aufgabenblätter in Drive › Studium (ab 5.25): Fach und Nummer, z. B. „BW-A Sb2|a3“. Zählt nur in Fach- und Eingangsordnern,
@@ -391,10 +436,14 @@ function matheUebung_(heute) {
   return { id: 'g1-' + tag, titel: 'Mathe-Übung fertig machen und in der Übung zeigen', kurz: 'Mathe-Übung zeigen', fach: 'G1 Arithmetik', faellig: tag, quelle: 'jede Woche, Dienstag in Präsenz', eigen: true, praesenz: true, bereit: true };
 }
 function abgaben_() {
-  var p = PropertiesService.getScriptProperties(), erledigt = json_(p.getProperty('ABGABEN_ERLEDIGT'), {}), moodle = [], hinweis = '', blaetter = null;
+  var p = PropertiesService.getScriptProperties(), erledigt = json_(p.getProperty('ABGABEN_ERLEDIGT'), {}), moodle = [], hinweis = '', blaetter = null, moodleStand = '';
   // Die einzelne Frist „Mathe-Übung“ ersetzt ab 5.25 die wöchentliche Mathe-Übung (matheUebung_)
   var eigene = eigeneFristen_(p).filter(function (f) { return !(/^mathe-übung/i.test(f.titel) && /arithmetik/i.test(f.fach)); });
-  try { moodle = abgabenMoodle_(); } catch (e) { hinweis = 'Moodle: ' + String((e && e.message) || e).slice(0, 140); }
+  try { moodle = abgabenMoodle_(); } catch (e) {
+    hinweis = 'Moodle: ' + String((e && e.message) || e).slice(0, 140);
+    var letzt = json_(p.getProperty('MOODLE_LETZTER'), null); // letzter guter Stand (ab 5.40)
+    if (letzt && Array.isArray(letzt.liste)) { moodle = letzt.liste; moodleStand = String(letzt.stand || ''); }
+  }
   try { blaetter = aufgabenblaetter_(); } catch (e) { /* Drive nicht lesbar: alle eigenen Fristen zeigen */ }
   // Nur, was Fabian schon bearbeiten kann (ab 5.25): Moodle-Aufgaben ab der Freischaltung; eigene Fristen, sobald das Aufgabenblatt
   // in Drive liegt, sonst 5 Tage vorher (ohne Nummer 31 Tage vorher); selbst eingetragene immer.
@@ -404,7 +453,8 @@ function abgaben_() {
     if (dop) { if (erledigt[f.id] && !erledigt[dop.id]) erledigt[dop.id] = erledigt[f.id]; return; }
     var nr = abgabeNr_(f.titel), rest = Date.parse(f.faellig) - jetzt;
     var bereit = f.quelle === 'eigene' || !blaetter || (nr ? !!blaetter[f.fach + '|' + nr] || rest < 5 * 864e5 : rest < 31 * 864e5);
-    liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true, bereit: bereit });
+    // Ohne Moodle (und ohne letzten Stand) weiß niemand, ob es schon abgegeben ist: dann „unklar“ statt überfällig (ab 5.40)
+    liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true, bereit: bereit, unsicher: !!hinweis && !moodleStand && MOODLE_FAECHER.indexOf(f.fach) >= 0 });
   });
   var mathe = matheUebung_(new Date());
   if (mathe) liste.push(mathe);
@@ -412,8 +462,9 @@ function abgaben_() {
   liste = liste.filter(function (x) { return x.bereit && Date.parse(x.faellig) >= von; });
   liste.forEach(function (x) { x.erledigt = !!(x.abgegeben || erledigt[x.id]); });
   liste.sort(function (a, b) { return Date.parse(a.faellig) - Date.parse(b.faellig); });
-  return { liste: liste, hinweis: hinweis };
+  return { liste: liste, hinweis: hinweis, moodleStand: moodleStand };
 }
+var MOODLE_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik']; // Fächer, deren Abgaben in Moodle liegen
 function abgabeId_(id) { id = String(id || ''); return /^[a-z0-9-]{2,40}$/i.test(id) ? id : ''; }
 function sperre_(f) { var l = LockService.getScriptLock(); l.waitLock(10000); try { return f(); } finally { l.releaseLock(); } }
 // Eigene Fristen nach Fälligkeit speichern; passt die Liste nicht in eine Eigenschaft (höchstens 9 KB), fallen die frühesten weg

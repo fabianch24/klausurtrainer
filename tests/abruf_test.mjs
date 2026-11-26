@@ -77,18 +77,14 @@ ctx.DriveApp = { getFolderById: (id) => id === "1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMi
   searchFiles: (q) => { ctx.__suche = q; return /Abgabeaufgabe/.test(q) ? iter([datei("Abgabeaufgabe 3 – Literarisches Lernziel.pdf", 2), datei("Fabian_Chudzik_Aufgabe4.docx", 1)]) : iter([datei("Folien zur Sitzung 05.pdf", 3)]); } };
 const post = (body) => JSON.parse(vm.runInContext("doPost(" + JSON.stringify({ postData: { contents: JSON.stringify(body) } }) + ")", ctx));
 const tag = post({ was: "tag", token: token(FB) });
-ok(tag.ok && tag.termine.length === 2 && tag.termine[0].t === "Vorlesung" && !tag.termine.some((x) => x.t === "Geheim"), "Mein Tag: Termine sortiert, versteckte Kalender bleiben weg");
-ok(tag.mails.ungelesen === 3 && tag.mails.liste[0].von === "Prüfungsamt" && tag.mails.liste[0].betreff === "Anmeldung offen", "Mein Tag: ungelesene Mails nur mit Absender und Betreff");
+ok(tag.ok && !("termine" in tag) && !("mails" in tag) && tag.stundenplan, "Mein Tag: ohne Termine und Mails, mit Stundenplan (ab 5.40)");
 ok(tag.eingang.length === 1 && tag.eingang[0].fach === "FD1 Literaturdidaktik", "Mein Tag: neue Dateien im Eingang mit Fach, alte nicht");
 ok(post({ was: "tag", token: token({ ...FB, email: "freund@test.de" }) }).grund === "person", "Mein Tag: anderes Konto bekommt nichts");
 ok(post({ was: "tag", token: token({ ...FB, email_verified: false }) }).grund === "person", "Mein Tag: unbestätigte E-Mail bekommt nichts");
 ok(post({ was: "tag", token: token({ ...FB, aud: "anderes-projekt" }) }).grund === "iss", "Mein Tag: Ausweis eines anderen Firebase-Projekts gilt nicht");
 ok(post({ was: "tag", token: token(FB, undefined, fremd) }).grund === "signatur", "Mein Tag: gefälschter Ausweis gilt nicht");
 ok(post({ was: "liste", token: token(FB) }).fehler === "was", "Mein Tag: Folienliste gibt es nur für GitHub");
-const er = post({ was: "erinnerung", token: token(FB), titel: "  Übungsblatt 5 abgeben ", datum: "2026-11-20", zeit: "09:30", vorher: 60 });
-ok(er.ok && angelegt.length === 1 && angelegt[0].t === "Übungsblatt 5 abgeben" && angelegt[0].a.getHours() === 9 && angelegt[0].r.join() === "60", "Erinnerung: Termin mit Benachrichtigung 60 Minuten vorher");
-ok(post({ was: "erinnerung", token: token(FB), titel: "Lernen", datum: "2026-11-21" }).ok && angelegt[1].ganz && angelegt[1].r.join() === "0", "Erinnerung ohne Uhrzeit: ganztägig");
-ok(post({ was: "erinnerung", token: token(FB), titel: "x", datum: "morgen" }).fehler === "eingabe" && angelegt.length === 2, "Erinnerung mit falschem Datum: nichts angelegt");
+ok(post({ was: "erinnerung", token: token(FB), titel: "Lernen", datum: "2026-11-21" }).fehler === "was" && angelegt.length === 0, "Erinnerungen trägt Mein Tag nicht mehr ein (ab 5.40)");
 const su = post({ was: "suche", token: token(FB), q: "Sitzung' or trashed = true or '" });
 ok(su.ok && su.treffer[0].pfad === "Studium › FD1 Literaturdidaktik" && !/'[^']*'[^']*' or trashed = true/.test(ctx.__suche.replace(/contains '[^']*'/g, "")), "Suche in Drive › Studium, Anführungszeichen können die Abfrage nicht aufbrechen");
 // Abgaben (ab 5.21): Moodle-Aufgaben mit Fälligkeit und Abgabestatus, eigene Fristen, Abhaken auf allen Geräten
@@ -175,11 +171,6 @@ const mEv = offenEv().find((e) => /^g1-/.test(e.tags.abgabe));
 ok(vm.runInContext("matheUebung_(new Date())", ctx) ? mEv && mEv.t === "Mathe-Übung zeigen (Arithmetik)" && offenEv().filter((e) => /^g1-/.test(e.tags.abgabe)).length === 1 : !mEv, "Kalender: wöchentliche Mathe-Übung als „Mathe-Übung zeigen“");
 const nachHaken = post({ was: "abhaken", token: token(FB), id: "f-fd1-a3", erledigt: true });
 ok(nachHaken.ok && !nachHaken.kalender && abgabeEv().length === 0, "Kalender: Abhaken nimmt den Termin heraus");
-const tz = ctx.CalendarApp;
-ctx.CalendarApp = { ...tz, getAllCalendars: () => [{ isHidden: () => false, isSelected: () => true, getName: () => "Fabian", getColor: () => "#2F55D4",
-  getEvents: () => [termin("Vorlesung", new Date(Date.now() + 36e5)), { ...termin("Abgabe: X", new Date(Date.now() + 72e5)), getTag: (k) => (k === "abgabe" ? "m1" : null) }] }] };
-ok(post({ was: "tag", token: token(FB) }).termine.map((t) => t.t).join() === "Vorlesung", "Termine: Abgabe-Termine stehen nur bei den Abgaben");
-ctx.CalendarApp = tz;
 
 // Drive-Wissen (ab 5.22): alle Dateien aus Drive › Studium für GitHub, ohne Claude/Quiz-App und fremde Dateitypen; nichts außerhalb
 const iterW = (xs) => { let i = 0; return { hasNext: () => i < xs.length, next: () => xs[i++] }; };
@@ -223,6 +214,46 @@ const g1o = eingang.unter.find((u) => u.name === "G1 Arithmetik");
 ok(o2.ok && g1o && g1o.dateien.length === 1 && !/\//.test(g1o.dateien[0].getName()), "OLAT vom iPhone: neuer Fachordner, Schrägstriche im Namen unschädlich");
 const neuCode = post({ was: "olat-code", token: token(FB), neu: true }).code;
 ok(neuCode !== oc.code && post({ was: "olat-datei", code: oc.code, fach: "x", name: "b.pdf", daten: pdfB64 }).fehler === "anmeldung", "OLAT-Code neu erzeugt: der alte gilt nicht mehr");
+
+// Stundenplan (ab 5.40): Start aus dem Uni-Kalender, Ändern nur über die App, Eingaben geprüft
+const sp0 = post({ was: "tag", token: token(FB) }).stundenplan;
+ok(sp0 && sp0.eintraege.length === 8 && sp0.eintraege.find((e) => e.id === "g1-ue").termine.length === 13 && sp0.eintraege.find((e) => e.id === "sb2-v2").termine.join() === "2026-10-14,2026-10-21,2026-10-28,2026-11-04,2026-11-11"
+  && sp0.eintraege.every((e) => !e.termine.some((t) => t >= "2026-12-21" && t <= "2027-01-08")) && sp0.eintraege.find((e) => e.id === "sb1-v").termine.slice(-1)[0] === "2027-02-11", "Stundenplan: Start aus dem Uni-Kalender, Weihnachtspause frei");
+const plan1 = sp0.eintraege.slice(0, 2).map((e) => ({ ...e })); plan1[1].ort = "  Hörsaaltrakt   Bockenheim, H 13 "; plan1.push({ kurz: " Lerngruppe ", art: "Sonstiges", tag: 3, von: "16:00", bis: "17:30", termine: ["2026-12-09", "2026-12-02"] });
+const sp1 = post({ was: "stundenplan", token: token(FB), eintraege: plan1 });
+ok(sp1.ok && sp1.stundenplan.eintraege.length === 3 && sp1.stundenplan.eintraege[1].ort === "Hörsaaltrakt Bockenheim, H 13" && sp1.stundenplan.eintraege[2].kurz === "Lerngruppe" && /^s[0-9a-f]{8}$/.test(sp1.stundenplan.eintraege[2].id)
+  && sp1.stundenplan.eintraege[2].termine.join() === "2026-12-02,2026-12-09" && post({ was: "tag", token: token(FB) }).stundenplan.eintraege.length === 3, "Stundenplan: über die App ändern, bleibt gespeichert");
+const falsch = (x) => post({ was: "stundenplan", token: token(FB), eintraege: [{ kurz: "x", tag: 2, von: "10:00", bis: "12:00", termine: ["2026-12-01"], ...x }] }).fehler === "eingabe";
+ok(falsch({ von: "12:00", bis: "10:00" }) && falsch({ tag: 9 }) && falsch({ termine: ["morgen"] }) && falsch({ kurz: " " }) && post({ was: "stundenplan", token: token(GUT), eintraege: [] }).fehler === "was"
+  && post({ was: "tag", token: token(FB) }).stundenplan.eintraege.length === 3, "Stundenplan: falsche Angaben abgelehnt, nur über Mein Tag");
+
+// Letzter guter Moodle-Stand (ab 5.40): fällt Moodle aus, bleibt Abgegebenes abgehakt; ohne Stand sind eigene Moodle-Fristen „unklar“
+props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "e-sb1", fach: "BW-A Sb1", titel: "Aufgabe 9", faellig: keyIn(2) }, { id: "e-g1", fach: "G1 Arithmetik", titel: "Übungsblatt 9", faellig: keyIn(2) }]));
+moodleKaputt = false; ctx.__cache.delete("abgaben-moodle"); props.delete("MOODLE_LETZTER");
+post({ was: "tag", token: token(FB) });
+ok(JSON.parse(props.get("MOODLE_LETZTER") || "{}").liste.some((x) => x.id === "m102" && x.abgegeben), "Moodle: letzter guter Stand wird gemerkt");
+moodleKaputt = true; ctx.__cache.delete("abgaben-moodle");
+let ab2 = post({ was: "tag", token: token(FB) }).abgaben;
+ok(/^Moodle/.test(ab2.hinweis) && ab2.moodleStand && ab2.liste.find((x) => x.id === "m102").erledigt && !ab2.liste.find((x) => x.id === "e-sb1").unsicher, "Moodle fällt aus: Abgegebenes bleibt abgehakt, mit Stand");
+props.delete("MOODLE_LETZTER");
+ab2 = post({ was: "tag", token: token(FB) }).abgaben;
+ok(ab2.liste.find((x) => x.id === "e-sb1").unsicher && !ab2.liste.find((x) => x.id === "e-g1").unsicher, "Ohne Moodle-Stand: eigene Moodle-Fristen gelten als unklar, andere nicht");
+moodleKaputt = false;
+
+// Neue Fassungen von Moodle-Dateien (ab 5.40): neueste geladene Fassung je Datei, Inhalt ersetzen statt Kopie „(2)“
+const blattF = { getLastRow: () => 4, getRange: () => ({ getValues: () => [["https://drive.google.com/file/d/AAAAAAAAAAAAAAAAAAAAAAAA/view", "M|https://moodle.test/webservice/pluginfile.php/1/a.pdf|1700000000"],
+  ["", "M|https://moodle.test/webservice/pluginfile.php/2/b.pdf|1700000000"], ["https://drive.google.com/file/d/BBBBBBBBBBBBBBBBBBBBBBBB/view", "M|https://moodle.test/webservice/pluginfile.php/1/a.pdf|1700000500"]] }) };
+const st = vm.runInContext("stabil_", ctx)(blattF), sa = st["M|https://moodle.test/webservice/pluginfile.php/1/a.pdf"];
+ok(sa && sa.id === "BBBBBBBBBBBBBBBBBBBBBBBB" && sa.zeit === 1700000500000 && !st["M|https://moodle.test/webservice/pluginfile.php/2/b.pdf"], "Neue Fassungen: neueste geladene Datei je Moodle-Datei, ohne Link nichts");
+const hochgeladen = [], fetchVorErsetzen = ctx.UrlFetchApp.fetch, driveVorErsetzen = ctx.DriveApp;
+const dateiAlt = { getName: () => "07 Klassenführung.pdf", getUrl: () => "https://drive.google.com/file/d/alt", isTrashed: () => false };
+ctx.ScriptApp = { getOAuthToken: () => "drive-test" };
+ctx.UrlFetchApp = { fetch: (url, opt) => { if (/upload\/drive\/v3\/files\//.test(url)) { hochgeladen.push({ url, opt }); return { getResponseCode: () => 200 }; } return fetchVorErsetzen(url, opt); } };
+ctx.DriveApp = { ...driveVorErsetzen, getFileById: (id) => { if (id === "weg") throw new Error("nicht gefunden"); return id === "papierkorb" ? { ...dateiAlt, isTrashed: () => true } : dateiAlt; } };
+const ers = vm.runInContext("ersetzen_", ctx), blobE = { getContentType: () => "application/pdf", getBytes: () => [1, 2, 3] };
+ok(ers("abc123", blobE) === dateiAlt && hochgeladen.length === 1 && hochgeladen[0].opt.method === "patch" && /uploadType=media/.test(hochgeladen[0].url) && hochgeladen[0].opt.headers.Authorization === "Bearer drive-test", "Neue Fassung: Inhalt der vorhandenen Datei wird ersetzt");
+ok(ers("papierkorb", blobE) === null && ers("weg", blobE) === null && hochgeladen.length === 1, "Neue Fassung: Datei im Papierkorb oder gelöscht, dann neu ablegen");
+ctx.UrlFetchApp = { fetch: fetchVorErsetzen }; ctx.DriveApp = driveVorErsetzen;
 
 // Moodle-Zugang frisch halten (ab 5.39): Studium-Helfer in Chrome, nur Tokens zu Fabians Moodle-Konto, Antworten ohne Namen
 const T_FABIAN = "a".repeat(32), T_FREMD = "b".repeat(32), T_ALT = "c".repeat(32);
