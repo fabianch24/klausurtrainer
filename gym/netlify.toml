@@ -1,0 +1,3 @@
+# Kraftbuch: eigene Netlify-Seite. GitHub Actions baut, prüft und veröffentlicht (.github/workflows/gym.yml), Netlify baut nicht selbst.
+[build]
+  publish = "website"
