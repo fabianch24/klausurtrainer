@@ -1,16 +1,20 @@
-Studium-Helfer (OLAT) – Chrome-Erweiterung
+Studium-Helfer (OLAT und Moodle) – Chrome-Erweiterung
 
-Was sie tut: Alle 3 Stunden (und beim Start von Chrome, nach der Anmeldung bei OLAT oder per Klick auf das Symbol)
+Was sie tut: Alle 3 Stunden (und beim Start von Chrome, nach der Anmeldung bei OLAT oder Moodle oder per Klick auf das Symbol)
 schaut sie in deinen OLAT-Kursen nach neuen Dateien und lädt sie in den Download-Ordner von Chrome
 (bei dir: Studium/Eingang/<Fach>/). Google Drive für Desktop bringt sie von dort in die Cloud.
+Außerdem hält sie den Moodle-Zugang des Google-Skripts „Studium-Abruf“ frisch (ab 1.1): Ist er abgelaufen, holt sie mit deiner
+Moodle-Anmeldung in Chrome einen neuen (genau wie die Moodle-App) und gibt ihn direkt an das Skript. Er wird nirgends angezeigt.
 Sie nutzt nur deine Anmeldung in Chrome, liest nur und reicht nichts ein.
 
 Einrichten (einmalig):
 1. In Chrome die Adresse chrome://extensions öffnen.
 2. Oben rechts „Entwicklermodus“ einschalten.
 3. „Entpackte Erweiterung laden“ und diesen Ordner wählen (olat-helfer).
+Nach einer neuen Version: chrome://extensions › beim Studium-Helfer auf den runden Pfeil (Neu laden) klicken.
 
-Symbol in der Leiste: Zahl = so viele neue Dateien beim letzten Lauf, ! = bitte bei OLAT anmelden.
+Symbol in der Leiste: Zahl = so viele neue Dateien beim letzten Lauf, ! = bitte bei OLAT anmelden,
+M = bitte bei Moodle anmelden (der Moodle-Zugang ist abgelaufen, danach verbindet der Helfer von selbst neu).
 Beim ersten Lauf gilt alles, was älter als 10 Tage ist, als schon vorhanden.
 
 iPhone, wenn der PC aus ist (ab 5.31): Datei „Studium-Helfer (OLAT).user.js“ (in Drive unter Studium › Claude › Werkzeuge)

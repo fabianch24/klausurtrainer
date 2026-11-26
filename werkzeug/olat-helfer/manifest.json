@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Studium-Helfer (OLAT)",
-  "version": "1.0",
-  "description": "Lädt neue Dateien aus Fabians OLAT-Kursen in den Download-Ordner (Studium/Eingang). Nur lesend, nutzt die eigene OLAT-Anmeldung.",
-  "permissions": ["alarms", "downloads", "storage"],
-  "host_permissions": ["https://olat-ce.server.uni-frankfurt.de/*"],
+  "name": "Studium-Helfer (OLAT und Moodle)",
+  "version": "1.1",
+  "description": "Lädt neue Dateien aus Fabians OLAT-Kursen in den Download-Ordner (Studium/Eingang) und hält den Moodle-Zugang des Google-Skripts frisch. Nur lesend, nutzt die eigene Anmeldung.",
+  "permissions": ["alarms", "downloads", "storage", "webRequest"],
+  "host_permissions": ["https://olat-ce.server.uni-frankfurt.de/*", "https://moodle.studiumdigitale.uni-frankfurt.de/*"],
   "background": { "service_worker": "hintergrund.js" },
-  "action": { "default_title": "Studium-Helfer (OLAT) · Klicken = jetzt abrufen" }
+  "action": { "default_title": "Studium-Helfer · Klicken = jetzt abrufen" }
 }

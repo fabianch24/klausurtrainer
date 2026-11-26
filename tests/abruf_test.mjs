@@ -224,5 +224,32 @@ ok(o2.ok && g1o && g1o.dateien.length === 1 && !/\//.test(g1o.dateien[0].getName
 const neuCode = post({ was: "olat-code", token: token(FB), neu: true }).code;
 ok(neuCode !== oc.code && post({ was: "olat-datei", code: oc.code, fach: "x", name: "b.pdf", daten: pdfB64 }).fehler === "anmeldung", "OLAT-Code neu erzeugt: der alte gilt nicht mehr");
 
+// Moodle-Zugang frisch halten (ab 5.39): Studium-Helfer in Chrome, nur Tokens zu Fabians Moodle-Konto, Antworten ohne Namen
+const T_FABIAN = "a".repeat(32), T_FREMD = "b".repeat(32), T_ALT = "c".repeat(32);
+const appAdresse = (t) => "moodlemobile://token=" + Buffer.from("0123456789abcdef0123456789abcdef:::" + t + ":::privat").toString("base64");
+const kasse = ctx.__cache;
+ctx.CacheService = { getScriptCache: () => ({ get: (k) => (kasse.has(k) ? kasse.get(k) : null), put: (k, v) => kasse.set(k, v), remove: (k) => kasse.delete(k) }) };
+const fetchVorher = ctx.UrlFetchApp.fetch;
+let moodleWeg = false;
+ctx.UrlFetchApp = { fetch: (url, opt) => {
+  if (!/webservice\/rest/.test(url)) return fetchVorher(url, opt);
+  if (moodleWeg) throw new Error("Zeitüberschreitung");
+  const t = opt.payload.wstoken;
+  const j = t === T_FABIAN ? { userid: 88583, fullname: "Fabian Chudzik" } : t === T_FREMD ? { userid: 4711, fullname: "Jemand" } : { exception: "moodle_exception", errorcode: "invalidtoken", message: "Ungültiges Token" };
+  return { getContentText: () => JSON.stringify(j) };
+} };
+nutzerProps.set("MOODLE_TOKEN", T_ALT); kasse.set("abgaben-moodle", "[]");
+ok(post({ was: "moodle-stand" }).gueltig === false, "Moodle-Stand: abgelaufenes Token wird erkannt");
+ok(post({ was: "moodle-zugang", wert: appAdresse(T_FREMD) }).fehler === "abgelehnt" && nutzerProps.get("MOODLE_TOKEN") === T_ALT, "Moodle-Zugang: Token eines anderen Kontos wird abgelehnt");
+ok(post({ was: "moodle-zugang", wert: "moodlemobile://token=kaputt" }).fehler === "eingabe" && post({ was: "moodle-zugang", wert: { x: 1 } }).fehler === "eingabe", "Moodle-Zugang: unbrauchbarer Wert wird abgelehnt");
+moodleWeg = true;
+ok(post({ was: "moodle-stand" }).gueltig === null && post({ was: "moodle-zugang", wert: appAdresse(T_FABIAN) }).fehler === "moodle" && nutzerProps.get("MOODLE_TOKEN") === T_ALT, "Moodle nicht erreichbar: nichts wird geändert");
+moodleWeg = false;
+const mz = post({ was: "moodle-zugang", wert: appAdresse(T_FABIAN) });
+ok(JSON.stringify(mz) === '{"ok":true}' && nutzerProps.get("MOODLE_TOKEN") === T_FABIAN && !kasse.has("abgaben-moodle"), "Moodle-Zugang: Fabians neues Token wird gespeichert, Antwort ohne Namen");
+ok(post({ was: "moodle-stand" }).gueltig === true && post({ was: "moodle-zugang", wert: T_FABIAN }).ok === true, "Moodle-Stand danach gültig, dasselbe Token noch einmal schadet nicht");
+for (let i = 0; i < 45; i++) post({ was: "moodle-stand" });
+ok(post({ was: "moodle-stand" }).fehler === "zu-oft", "Moodle-Zugang: höchstens 40 Anfragen pro Stunde");
+
 console.log(fehler ? `Google-Skript: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Google-Skript: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

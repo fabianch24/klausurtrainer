@@ -4,6 +4,7 @@
 // Ohne PC macht das derselbe Helfer in Safari auf dem iPhone (App „Userscripts“) und schickt neue Dateien hierher (olat-datei, ab 5.31).
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
 // Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App. Es wird nichts eingereicht oder geändert.
+// Den Moodle-Zugang hält der Studium-Helfer in Chrome frisch (moodle-stand und moodle-zugang, ab 5.39).
 // Zugänge stehen nur in den Eigenschaften dieses Skripts (nicht in der Tabelle, nicht im Code).
 // Lernpfad: Die Web-App dieses Skripts (doPost) nennt GitHub die Vorlesungsfolien in den Fachordnern und gibt sie heraus.
 // Zugang ohne gemeinsames Geheimnis: nur mit dem signierten Ausweis (OIDC-Token) des Lernpfad-Workflows aus Fabians Repository.
@@ -77,7 +78,7 @@ function lauf_() {
     neu.map(function (x) { return '• ' + x.fach + ': ' + x.name + ' (' + x.quelle + ')'; }).join('\n') + '\n\nLiegt in Google Drive › Studium › Eingang und kommt beim nächsten Start von Google Drive für Desktop auf den PC.');
   var ernst = meldungen.filter(function (m) { return /abgelaufen|abgelehnt|Fehler|HTTP/.test(m); });
   var heute = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd');
-  if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nTabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
+  if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nSteht oben „Zugang abgelaufen“: am PC in Chrome bei Moodle anmelden, der Studium-Helfer verbindet den Abruf dann von selbst neu. Sonst Tabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
   return stand;
 }
 
@@ -138,6 +139,7 @@ function doPost(e) {
   try {
     var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), tok = String(d.token || ''), ok;
     if (d.was === 'olat-datei') aus = olatDatei_(d); // OLAT-Helfer vom iPhone, Anmeldung mit Code (ab 5.31)
+    else if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Studium-Helfer in Chrome hält den Moodle-Zugang frisch (ab 5.39)
     else if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
@@ -611,6 +613,36 @@ function olatDatei_(d) {
   var endung = (/\.([a-z0-9]{1,5})$/i.exec(name) || [])[1] || '';
   var f = ablegen_(fach, [], name, Utilities.newBlob(bytes, OLAT_TYPEN[endung.toLowerCase()] || 'application/octet-stream', name));
   return { ok: true, id: f.getId() };
+}
+
+/* ---------- Moodle-Zugang frisch halten (ab 5.39) ----------
+   Der Studium-Helfer in Chrome (werkzeug/olat-helfer/moodle.js) fragt bei jedem Lauf „moodle-stand“. Ist das Token abgelaufen
+   und Fabian in Chrome bei Moodle angemeldet, holt der Helfer über die offizielle App-Anmeldung (launch.php, wie die Moodle-App)
+   ein neues und schickt die App-Adresse (moodlemobile://token=…) als „moodle-zugang“. Ohne gemeinsames Geheimnis: Angenommen
+   wird nur ein Token, das Moodle bestätigt und das zu Fabians Moodle-Konto gehört. Antworten nennen weder Konto noch Namen.
+   POST {was: "moodle-stand"}              -> {ok, gueltig: true | false | null (Moodle gerade nicht erreichbar)}
+   POST {was: "moodle-zugang", wert: "…"}  -> {ok} oder {ok: false, fehler: "eingabe" | "abgelehnt" | "moodle" | "zu-oft"} */
+var MOODLE_KONTO = 88583; // Fabians Nutzernummer in Moodle-GU (nicht geheim, steht in jeder Moodle-Seite)
+function moodleKonto_(t) {
+  try { return Number(moodle_(t, 'core_webservice_get_site_info').userid) === MOODLE_KONTO; }
+  catch (e) { return /^(Zugang abgelaufen|core_webservice_get_site_info:)/.test(String(e && e.message)) ? false : null; }
+}
+function moodleZugang_(d) {
+  var c = CacheService.getScriptCache(), n = Number(c.get('moodle-zugang-n') || 0);
+  if (n >= 40) return { ok: false, fehler: 'zu-oft' };
+  c.put('moodle-zugang-n', String(n + 1), 3600);
+  var p = PropertiesService.getUserProperties(), alt = p.getProperty('MOODLE_TOKEN');
+  if (d.was === 'moodle-stand') return { ok: true, gueltig: alt ? moodleKonto_(alt) : false };
+  var t = tokenAus_(d.wert);
+  if (!t) return { ok: false, fehler: 'eingabe' };
+  if (t !== alt) {
+    var k = moodleKonto_(t);
+    if (k !== true) return { ok: false, fehler: k === null ? 'moodle' : 'abgelehnt' };
+    p.setProperty('MOODLE_TOKEN', t);
+    p.setProperty('MOODLE_NEU', new Date().toISOString());
+    c.remove('abgaben-moodle');
+  }
+  return { ok: true };
 }
 
 /* ---------- Tabelle ---------- */

@@ -61,5 +61,40 @@ ok(ri.gesendet.length === 1 && gi.was === "olat-datei" && gi.code === CODE && gi
 ohneEV5(); ri = await iphone({ suche: "?helfer", antwort: { ok: false, fehler: "anmeldung" } });
 ok(werte.code === "" && /passt nicht/.test(ri.letzte) && Object.keys(JSON.parse(werte.stand).bekannt).length === 1, "iPhone: abgelehnter Code wird vergessen, die Datei kommt beim nächsten Mal");
 
+// Moodle-Zugang (ab 5.39, werkzeug/olat-helfer/moodle.js): Token nur weiterreichen, nie anzeigen oder speichern
+const hoerer = [], anBruecke = [], moodleSeiten = [];
+let lage = "abgelaufen";
+const T_NEU = "d".repeat(32), appOrt = "moodlemobile://token=" + Buffer.from("x:::" + T_NEU).toString("base64");
+const fetchM = async (url, opt = {}) => {
+  if (url.startsWith("https://script.google.com/macros/s/")) {
+    const d = JSON.parse(opt.body); anBruecke.push(d);
+    const a = d.was === "moodle-stand" ? { ok: true, gueltig: lage === "gueltig" ? true : lage === "moodle-weg" ? null : false } : { ok: d.wert === appOrt };
+    return new Response(JSON.stringify(a));
+  }
+  moodleSeiten.push(url.replace(/passport=[0-9a-f]+/, "passport=…"));
+  if (url === "https://moodle.studiumdigitale.uni-frankfurt.de/moodle/my/") return lage === "abgemeldet" ? { type: "opaqueredirect", status: 0 } : new Response("Dashboard");
+  if (url.startsWith("https://moodle.studiumdigitale.uni-frankfurt.de/moodle/admin/tool/mobile/launch.php?")) {
+    setTimeout(() => hoerer[0].f({ url, statusCode: 302, responseHeaders: [{ name: "Location", value: appOrt }] }), 5);
+    throw new TypeError("Failed to fetch");
+  }
+  throw new Error("unerwartete Adresse " + url);
+};
+const gm = {}; (new Function("self", "chrome", "fetch", readFileSync(new URL("../werkzeug/olat-helfer/moodle.js", import.meta.url), "utf8")))(gm, { webRequest: { onHeadersReceived: { addListener: (f, filter, extra) => hoerer.push({ f, filter, extra }) } } }, fetchM);
+const MH = gm.MoodleHelfer;
+ok(hoerer.length === 1 && hoerer[0].extra.join() === "responseHeaders,extraHeaders" && hoerer[0].filter.urls.join() === "https://moodle.studiumdigitale.uni-frankfurt.de/moodle/admin/tool/mobile/launch.php*", "Moodle: Antwortkopf nur von launch.php, mit extraHeaders (sonst meldet Chrome ihn nie)");
+let mh = await MH.pruefen();
+ok(mh.zustand === "neu" && anBruecke.map((d) => d.was).join() === "moodle-stand,moodle-zugang" && anBruecke[1].wert === appOrt, "Moodle abgelaufen, in Chrome angemeldet: neuer Zugang geht direkt an das Google-Skript");
+ok(moodleSeiten.join() === "https://moodle.studiumdigitale.uni-frankfurt.de/moodle/my/,https://moodle.studiumdigitale.uni-frankfurt.de/moodle/admin/tool/mobile/launch.php?service=moodle_mobile_app&passport=…&urlscheme=moodlemobile", "Moodle: erst die Anmeldung prüfen, dann die App-Anmeldung wie die Moodle-App");
+ok(!JSON.stringify(mh).includes(T_NEU) && !/token/i.test(mh.text), "Moodle: Token steht in keiner Meldung");
+lage = "gueltig"; anBruecke.length = moodleSeiten.length = 0;
+mh = await MH.pruefen();
+ok(mh.zustand === "ok" && anBruecke.length === 1 && moodleSeiten.length === 0, "Moodle-Zugang gültig: Moodle wird gar nicht gefragt");
+lage = "abgemeldet"; anBruecke.length = moodleSeiten.length = 0;
+mh = await MH.pruefen();
+ok(mh.zustand === "anmelden" && anBruecke.length === 1 && moodleSeiten.length === 1 && /anmelden/.test(mh.text), "Nicht bei Moodle angemeldet: Bitte um Anmeldung, keine App-Anmeldung (Moodle merkte sich sonst launch.php als Ziel)");
+lage = "moodle-weg"; anBruecke.length = moodleSeiten.length = 0;
+mh = await MH.pruefen();
+ok(mh.zustand === "offen" && moodleSeiten.length === 0, "Moodle nicht erreichbar: später noch einmal, nichts geholt");
+
 console.log(fehler ? `OLAT-Helfer: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `OLAT-Helfer: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
