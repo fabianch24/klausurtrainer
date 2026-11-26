@@ -160,6 +160,7 @@ const kal = { getName: () => "Fabian", getEvents: () => kalEv.filter((e) => !e.w
   createAllDayEvent: (t, d, opt) => { const e = { t, d, opt, tags: {}, r: [], weg: false, getTitle() { return this.t; }, isAllDayEvent: () => true, getAllDayStartDate() { return this.d; },
     setTag(k, v) { this.tags[k] = v; }, getTag(k) { return this.tags[k] || null; }, deleteEvent() { this.weg = true; }, removeAllReminders() { this.r = []; }, addPopupReminder(m) { this.r.push(m); } }; kalEv.push(e); return e; } };
 ctx.CalendarApp = { ...ctx.CalendarApp, getDefaultCalendar: () => kal };
+props.delete("MOODLE_LETZTER"); // ohne letzten Moodle-Stand (ab 5.40): nur eigene Fristen
 props.set("ABGABEN_EIGENE", JSON.stringify([{ id: "f-fd1-a3", fach: "FD1 Literaturdidaktik", titel: "Abgabeaufgabe 3", faellig: keyIn(10) }, { id: "f-alt", fach: "BW-A", titel: "Vorbei", faellig: keyIn(-5) }]));
 props.set("ABGABEN_ERLEDIGT", "{}");
 vm.runInContext("abgabenKalender_()", ctx);

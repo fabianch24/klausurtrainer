@@ -56,25 +56,101 @@ const teilFehler = (x) => x && !Array.isArray(x) && x.fehler;
 // Dateinamen und Betreffzeilen ohne Leerzeichen (G1-A_WiSe26-27_V06_…) sollen auf schmalen Handys umbrechen können:
 // Unterstriche werden Leerzeichen, in sehr langen Zeichenketten steht alle 20 Zeichen eine unsichtbare Umbruchstelle.
 const umbrechbar = (x) => String(x == null ? "" : x).replace(/_+/g, " ").replace(/(\S{20})(?=\S)/g, "$1​");
-function terminListe(termine) {
-  if (teilFehler(termine)) return h("p", { class: "fehler klein" }, "Kalender nicht lesbar. Ist die Freigabe für den Kalender erteilt?");
-  const liste = (termine || []).filter((t) => (t.tag || lokalerTag(Date.parse(t.von))) >= lokalerTag(jetzt()));
-  if (!liste.length) return h("p", { class: "klein leise" }, "Keine Termine in den nächsten Tagen.");
-  const gruppen = new Map();
-  for (const t of liste) { const k = t.tag || lokalerTag(Date.parse(t.von)); if (!gruppen.has(k)) gruppen.set(k, []); gruppen.get(k).push(t); }
-  return h("div", { class: "stapel tag-termine", style: "gap:10px" }, [...gruppen].map(([k, ts]) => h("div", { class: "stapel", style: "gap:4px" },
-    h("span", { class: "label" }, tagName(k)),
-    ts.map((t) => h("div", { class: "tag-zeile" },
-      h("span", { class: "tag-punkt", style: "background:" + (/^#[0-9a-f]{3,8}$/i.test(t.farbe || "") ? t.farbe : "var(--fach)") }),
-      h("span", { class: "mono tag-zeit" }, t.ganz ? "ganztags" : tagUhr(t.von)),
-      h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(t.t)), t.ort || t.kal ? h("span", { class: "mini leise" }, umbrechbar([t.ort, t.kal].filter(Boolean).join(" · "))) : null))))));
+// Stundenplan (ab 5.40, Fabian: „Einen Stundenplan hinzufügen“): feste Veranstaltungen mit ihren Terminen, beim ersten Mal aus seinem
+// Uni-Kalender (Horde), gespeichert im Google-Skript und unter „Bearbeiten“ änderbar. Überschneidungen werden genannt.
+const PLAN_TAGE = ["", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
+const PLAN_ARTEN = ["Vorlesung", "Übung", "Seminar", "Tutorium", "Ringvorlesung", "Sonstiges"];
+const planDaten = () => { const p = S.tag.daten && S.tag.daten.stundenplan; return p && Array.isArray(p.eintraege) ? p : null; };
+const planMin = (z) => { const [a, b] = String(z || "0:0").split(":").map(Number); return a * 60 + b; };
+const planMs = (key, z) => Date.parse(key + "T" + z + ":00");
+const planAm = (key) => (planDaten() ? planDaten().eintraege : []).filter((e) => (e.termine || []).includes(key)).sort((a, b) => planMin(a.von) - planMin(b.von));
+function planNaechste(n) { // die nächsten Veranstaltungen ab jetzt, laufende zählen mit
+  const aus = [], t = jetzt();
+  for (let i = 0; i < 45 && aus.length < n; i++) { const key = lokalerTag(t + i * 864e5); for (const e of planAm(key)) if (planMs(key, e.bis) > t) aus.push({ ...e, key }); }
+  return aus.slice(0, n);
+}
+function planZeile(e, key, amTag) {
+  const t = jetzt(), laeuft = planMs(key, e.von) <= t && t < planMs(key, e.bis), vorbei = planMs(key, e.bis) <= t;
+  const parallel = amTag.find((x) => x.id !== e.id && planMin(x.von) < planMin(e.bis) && planMin(e.von) < planMin(x.bis));
+  return h("div", { class: "tag-zeile" + fachFarbe(e.fach) + (vorbei ? " plan-vorbei" : ""), "data-k": "plan-" + e.id + "-" + key },
+    h("span", { class: "tag-punkt", style: "background:var(--fach)" }),
+    h("span", { class: "mono tag-zeit" }, e.von + "–" + e.bis),
+    h("span", { class: "dehn stapel", style: "gap:0" },
+      h("span", null, h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel)), e.art ? h("span", { class: "leise" }, " · " + e.art) : null),
+      e.ort ? h("span", { class: "mini leise" }, umbrechbar(e.ort)) : null,
+      parallel ? h("span", { class: "mini plan-parallel" }, "Gleichzeitig: " + (parallel.kurz || parallel.titel) + (parallel.art ? " (" + parallel.art + ")" : "")) : null),
+    laeuft ? h("span", { class: "marker" }, "jetzt") : null);
+}
+function planTag(key) { const amTag = planAm(key); return h("div", { class: "stapel", style: "gap:6px" }, h("span", { class: "label" }, tagName(key)), amTag.map((e) => planZeile(e, key, amTag))); }
+function planNeueTermine(wtag) { // jede Woche ab dieser Woche bis zum Ende des Semesters, ohne vorlesungsfreie Zeit
+  const p = planDaten() || {}, alle = (p.eintraege || []).flatMap((e) => e.termine || []).sort(), ende = alle[alle.length - 1] || lokalerTag(jetzt() + 84 * 864e5), aus = [];
+  const d = new Date(lokalerTag(jetzt()) + "T12:00:00"); d.setDate(d.getDate() + ((wtag - (d.getDay() || 7) + 7) % 7));
+  for (let i = 0; i < 40 && lokalerTag(d.getTime()) <= ende; i++, d.setDate(d.getDate() + 7)) { const k = lokalerTag(d.getTime()); if (!(p.frei || []).some((f) => k >= f.von && k <= f.bis)) aus.push(k); }
+  return aus.length ? aus : [lokalerTag(d.getTime())];
+}
+function planTagSetzen(e, neu) { // Wochentag ändern: alle Termine um dieselbe Zahl von Tagen verschieben
+  const diff = neu - e.tag; e.tag = neu;
+  e.termine = (e.termine || []).map((k) => { const d = new Date(k + "T12:00:00"); d.setDate(d.getDate() + diff); return lokalerTag(d.getTime()); });
+}
+async function planSpeichern() {
+  const liste = S.tag.planEdit || [];
+  if (liste.some((e) => !String(e.kurz || "").trim() || !/^\d\d:\d\d$/.test(e.von || "") || !/^\d\d:\d\d$/.test(e.bis || "") || e.von >= e.bis)) { S.tag.planMeldung = { fehler: true, text: "Bitte bei jeder Veranstaltung einen Namen angeben, Beginn vor Ende." }; return render(); }
+  S.tag.planSendet = true; S.tag.planMeldung = null; render();
+  try {
+    const j = await brueckeRuf({ was: "stundenplan", eintraege: liste });
+    S.tag.daten = { ...(S.tag.daten || {}), stundenplan: j.stundenplan }; ls.set("kt-tag", S.tag.daten);
+    S.tag.planEdit = null; S.tag.planMeldung = { fehler: false, text: "Stundenplan gespeichert." };
+  } catch (e) { S.tag.planMeldung = { fehler: true, text: e.meldung || "Speichern hat nicht geklappt." }; }
+  S.tag.planSendet = false; render();
+}
+function planEditor() {
+  const liste = S.tag.planEdit, feld = (titel, flex, kind) => h("label", { class: "stapel", style: "gap:4px;flex:" + flex }, h("span", { class: "klein fett" }, titel), kind);
+  return h("div", { class: "stapel", style: "gap:10px", "data-k": "plan-editor" },
+    liste.map((e, i) => h("fieldset", { class: "plan-feld stapel", "data-k": "plan-feld-" + i },
+      h("div", { class: "eingabe-zeile" },
+        feld("Name", "2 1 180px", h("input", { class: "eingabe", value: e.kurz || "", maxlength: "60", placeholder: "z. B. Arithmetik", "data-k": "plan-kurz-" + i, oninput: (ev) => { e.kurz = ev.target.value; } })),
+        feld("Art", "1 1 130px", h("select", { class: "eingabe", "data-k": "plan-art-" + i, onchange: (ev) => { e.art = ev.target.value; } }, PLAN_ARTEN.map((a) => h("option", { value: a, selected: (e.art || "Vorlesung") === a || null }, a))))),
+      h("div", { class: "eingabe-zeile" },
+        feld("Tag", "1 1 120px", h("select", { class: "eingabe", "data-k": "plan-tag-" + i, onchange: (ev) => { planTagSetzen(e, Number(ev.target.value)); render(); } }, [1, 2, 3, 4, 5, 6].map((t) => h("option", { value: t, selected: e.tag === t || null }, PLAN_TAGE[t])))),
+        feld("Von", "1 1 100px", h("input", { class: "eingabe", type: "time", value: e.von || "", "data-k": "plan-von-" + i, oninput: (ev) => { e.von = ev.target.value; } })),
+        feld("Bis", "1 1 100px", h("input", { class: "eingabe", type: "time", value: e.bis || "", "data-k": "plan-bis-" + i, oninput: (ev) => { e.bis = ev.target.value; } }))),
+      feld("Ort", "1 1 auto", h("input", { class: "eingabe", value: e.ort || "", maxlength: "60", placeholder: "z. B. Hörsaalzentrum Westend, HZ 5", "data-k": "plan-ort-" + i, oninput: (ev) => { e.ort = ev.target.value; } })),
+      h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
+        h("span", { class: "mini leise dehn" }, (e.termine || []).length + " Termine" + ((e.termine || []).length ? ", " + tagName(e.termine[0]) + " bis " + tagName(e.termine[e.termine.length - 1]) : "")),
+        knopf("Entfernen", () => { liste.splice(i, 1); render(); }, "plan-weg-" + i, "klein zweit")))),
+    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
+      knopf("Veranstaltung hinzufügen", () => { liste.push({ kurz: "", art: "Vorlesung", tag: 1, von: "10:00", bis: "12:00", ort: "", fach: "", termine: planNeueTermine(1) }); render(); }, "plan-neu", "klein zweit"),
+      knopf(S.tag.planSendet ? "Speichert …" : "Speichern", () => planSpeichern(), "plan-speichern", "klein", { disabled: !!S.tag.planSendet }),
+      knopf("Abbrechen", () => { S.tag.planEdit = null; S.tag.planMeldung = null; render(); }, "plan-abbrechen", "klein zweit")));
+}
+function stundenplanTeil() {
+  const roh = S.tag.daten && S.tag.daten.stundenplan, p = planDaten(), heute = lokalerTag(jetzt());
+  const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis), woche = [];
+  for (let i = 0; i < 7; i++) { const k = lokalerTag(jetzt() + i * 864e5); if (planAm(k).length && (!naechste || k !== naechste.key)) woche.push(k); }
+  const inhalt = S.tag.planEdit ? planEditor()
+    : teilFehler(roh) ? h("p", { class: "fehler klein" }, "Stundenplan nicht lesbar.")
+    : !p ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
+    : !p.eintraege.length ? h("p", { class: "klein leise" }, "Noch keine Veranstaltungen. Tippe auf Bearbeiten und trag deine festen Termine ein.")
+    : h("div", { class: "stapel", style: "gap:10px" },
+      frei ? h("p", { class: "klein", "data-k": "plan-frei" }, (frei.text || "Vorlesungsfrei") + " bis " + tagName(frei.bis) + ".") : null,
+      naechste ? planTag(naechste.key) : h("p", { class: "klein leise" }, "Keine Veranstaltungen mehr in diesem Semester."),
+      woche.length ? h("details", { class: "abgabe-mehr", open: S.tag.wocheAuf || null, ontoggle: (ev) => { S.tag.wocheAuf = ev.currentTarget.open; } },
+        h("summary", { class: "klein fett", "data-k": "plan-woche" }, "Die nächsten 7 Tage"),
+        h("div", { class: "stapel", style: "gap:12px;margin-top:8px" }, woche.map(planTag))) : null);
+  return h("section", { class: "blatt stapel", "data-k": "tag-stundenplan" },
+    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("h2", { class: "tag-titel dehn" }, ic("kalender"), "Stundenplan"),
+      p && !S.tag.planEdit ? knopf("Bearbeiten", () => { S.tag.planEdit = JSON.parse(JSON.stringify(p.eintraege)); S.tag.planMeldung = null; render(); }, "plan-bearbeiten", "klein zweit") : null),
+    inhalt,
+    S.tag.planMeldung ? h("p", { class: "klein " + (S.tag.planMeldung.fehler ? "fehler" : "ok-text"), "data-k": "plan-meldung", role: "status" }, S.tag.planMeldung.text) : null,
+    p && p.quelle && !S.tag.planEdit ? h("p", { class: "mini leise" }, (p.quelle === "App" ? "Von dir geändert" : "Aus deinem " + p.quelle) + ", Stand " + new Date(String(p.stand).slice(0, 10) + "T12:00:00").toLocaleDateString("de-DE") + ".") : null);
 }
 // Warum Moodle fehlt, in Klartext und mit dem Weg zur Lösung (ab 5.38.1, Fabian: „Moodle ist nicht mehr verbunden“; ab 5.39 verbindet der Studium-Helfer selbst neu)
-function moodleHinweis(grund) {
+function moodleHinweis(grund, stand) {
   const abgelaufen = /abgelaufen|neu verbinden|invalidtoken|token/i.test(grund);
   return h("div", { class: "mini leise stapel", "data-k": "moodle-hinweis", style: "gap:4px" },
     h("p", null, abgelaufen ? "Der Moodle-Zugang ist abgelaufen. Deshalb kommen gerade keine neuen Vorlesungen und keine Moodle-Abgaben." : "Moodle antwortet gerade nicht, du siehst deine eigenen Fristen. Grund: " + String(grund).replace(/^Moodle:\s*/, "").slice(0, 160)),
-    abgelaufen ? h("p", null, "So geht es weiter: Am PC Chrome öffnen und bei Moodle anmelden. Der Studium-Helfer in Chrome holt dann von selbst einen neuen Zugang (solange er auf die Anmeldung wartet, steht M an seinem Symbol). Neue Vorlesungen kommen danach spätestens nach drei Stunden.") : null);
+    abgelaufen ? h("p", null, "So geht es weiter: Am PC Chrome öffnen und bei Moodle anmelden. Der Studium-Helfer in Chrome holt dann von selbst einen neuen Zugang (solange er auf die Anmeldung wartet, steht M an seinem Symbol). Neue Vorlesungen kommen danach spätestens nach drei Stunden.") : null,
+    stand ? h("p", null, "Was schon abgegeben ist, zeigt der letzte Stand aus Moodle (" + tagName(lokalerTag(Date.parse(stand))) + ").") : null);
 }
 // Abgaben (ab 5.21): Fristen aus Moodle und eigene, abhakbar. Gespeichert im Google-Skript, damit es auf allen Geräten gleich ist.
 const FACH_ANZEIGE = { "BW-A Sb1": "Bildungswissenschaften · Sb1", "BW-A Sb2": "Bildungswissenschaften · Sb2", "BW-A": "Bildungswissenschaften",
@@ -117,12 +193,13 @@ async function fristWeg(x) {
 }
 function abgabeZeile(x) {
   const n = fristTage(x.faellig), offen = !x.erledigt, k = "abg-" + x.id;
-  return h("div", { class: "abgabe" + fachFarbe(x.fach) + (offen ? (n < 0 ? " ueber" : "") : " erledigt"), "data-k": k },
+  return h("div", { class: "abgabe" + fachFarbe(x.fach) + (offen ? (n < 0 && !x.unsicher ? " ueber" : "") : " erledigt"), "data-k": k },
     h("input", { type: "checkbox", id: k + "-c", class: "abgabe-haken", "data-k": k + "-haken", checked: !!x.erledigt, disabled: !!x.abgegeben || !!S.tag.hakt, onchange: (ev) => abhaken(x, ev.target.checked) }),
     h("label", { class: "dehn stapel", for: k + "-c", style: "gap:1px" },
       h("span", { class: "fett" }, umbrechbar(x.titel)),
       h("span", { class: "mini leise" }, fachAnzeige(x.fach) + " · " + fristDatum(x)),
-      offen ? h("span", { class: "klein" + (n < 0 ? " fehler" : n <= 3 ? " fett" : " leise") }, fristWann(x) + (x.ab && Date.parse(x.ab) > jetzt() ? " · abgeben ab " + tagName(lokalerTag(Date.parse(x.ab))) : ""))
+      offen && x.unsicher ? h("span", { class: "klein leise" }, "Stand unklar, Moodle ist gerade nicht verbunden")
+        : offen ? h("span", { class: "klein" + (n < 0 ? " fehler" : n <= 3 ? " fett" : " leise") }, fristWann(x) + (x.ab && Date.parse(x.ab) > jetzt() ? " · abgeben ab " + tagName(lokalerTag(Date.parse(x.ab))) : ""))
         : h("span", { class: "mini ok-text" }, x.abgegeben ? "In Moodle abgegeben" : "Erledigt")),
     x.url ? h("a", { class: "knopf klein zweit abgabe-knopf", href: x.url, target: "_blank", rel: "noopener", "aria-label": "In Moodle öffnen: " + x.titel }, "Moodle") : null,
     x.eigen && x.erledigt ? h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": k + "-weg", disabled: !!S.tag.hakt, "aria-label": "Aus der Liste nehmen: " + x.titel, title: "Aus der Liste nehmen", onclick: () => fristWeg(x) }, ic("x")) : null);
@@ -149,22 +226,11 @@ function abgabenTeil() {
       h("div", null, h("button", { class: "knopf", type: "submit", "data-k": "abg-eintragen", disabled: S.tag.fristSendet }, S.tag.fristSendet ? "Trage ein …" : "Frist eintragen"))));
   return h("section", { class: "blatt stapel", "data-k": "tag-abgaben" },
     h("h2", { class: "tag-titel" }, ic("check"), "Abgaben", offen.length ? h("span", { class: "marker" }, offen.length + " offen") : null),
-    a && a.hinweis ? moodleHinweis(a.hinweis) : null,
+    a && a.hinweis ? moodleHinweis(a.hinweis, a.moodleStand) : null,
     inhalt,
     S.tag.abMeldung ? h("p", { class: "klein " + (S.tag.abMeldung.fehler ? "fehler" : "ok-text"), "data-k": "abg-meldung", role: "status" }, S.tag.abMeldung.text) : null,
     liste ? form : null,
     h("p", { class: "mini leise" }, "Aus Moodle mit Fälligkeit und deine eigenen Fristen. Abgehakt gilt auf allen Geräten, in Moodle Abgegebenes hakt sich selbst ab."));
-}
-async function erinnerungEintragen(form) {
-  const d = Object.fromEntries(new FormData(form));
-  if (!String(d.titel || "").trim() || !d.datum) { S.tag.meldung = { fehler: true, text: TAG_FEHLER.eingabe }; return render(); }
-  S.tag.sendet = true; S.tag.meldung = null; render();
-  try {
-    await brueckeRuf({ was: "erinnerung", titel: d.titel, datum: d.datum, zeit: d.zeit || "", vorher: Number(d.vorher) || 0 });
-    S.tag.meldung = { fehler: false, text: "Eingetragen: „" + String(d.titel).trim() + "“, " + tagName(d.datum) + (d.zeit ? " um " + d.zeit : "") + "." };
-    S.tag.entwurf = null; tagLaden(true);
-  } catch (e) { S.tag.meldung = { fehler: true, text: e.meldung }; S.tag.entwurf = d; }
-  S.tag.sendet = false; render();
 }
 async function tagSuchen(q) {
   S.tag.q = String(q || "").trim(); if (S.tag.q.length < 2) return;
@@ -175,37 +241,16 @@ async function tagSuchen(q) {
 }
 function viewTag() {
   tagFrisch(5);
-  const d = S.tag.daten || {}, mails = d.mails || {}, morgen = lokalerTag(jetzt() + 864e5), e = S.tag.entwurf || {};
+  const d = S.tag.daten || {};
   const kopf = h("section", { class: "stapel" }, h("span", { class: "label" }, "Persönlich"), h("h1", null, "Mein Tag"),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("span", { class: "leise dehn" }, tagDatum(jetzt())),
       knopf(S.tag.laedt ? "Lädt …" : "Aktualisieren", () => tagLaden(), "tag-neu", "klein zweit", { disabled: S.tag.laedt })),
     S.tag.fehler ? h("p", { class: "fehler klein", "data-k": "tag-fehler" }, S.tag.fehler) : null,
     d.stand ? h("span", { class: "mini leiser" }, "Stand " + tagUhr(d.stand) + " Uhr") : null);
-  const termine = h("section", { class: "blatt stapel", "data-k": "tag-termine" }, h("h2", { class: "tag-titel" }, ic("kalender"), "Termine"), d.termine ? terminListe(d.termine) : h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen."));
-  // Entwurf merken: Kommt während des Tippens ein neuer Stand (render), bleibt das Geschriebene stehen.
-  const form = h("form", { class: "stapel tag-form", "data-k": "tag-form", oninput: (ev) => { S.tag.entwurf = Object.fromEntries(new FormData(ev.currentTarget)); }, onsubmit: (ev) => { ev.preventDefault(); erinnerungEintragen(ev.currentTarget); } },
-    h("label", { class: "stapel", style: "gap:4px" }, h("span", { class: "klein fett" }, "Was?"), h("input", { class: "eingabe", name: "titel", "data-k": "tag-was", maxlength: "120", placeholder: "z. B. Übungsblatt abgeben", value: e.titel || "", required: true })),
-    h("div", { class: "eingabe-zeile" },
-      h("label", { class: "stapel", style: "gap:4px;flex:1 1 140px" }, h("span", { class: "klein fett" }, "Tag"), h("input", { class: "eingabe", type: "date", name: "datum", "data-k": "tag-datum", value: e.datum || morgen, required: true })),
-      h("label", { class: "stapel", style: "gap:4px;flex:1 1 100px" }, h("span", { class: "klein fett" }, "Uhrzeit"), h("input", { class: "eingabe", type: "time", name: "zeit", "data-k": "tag-zeit", value: e.zeit != null ? e.zeit : "09:00" }))),
-    h("label", { class: "stapel", style: "gap:4px" }, h("span", { class: "klein fett" }, "Erinnern"),
-      h("select", { class: "eingabe", name: "vorher", "data-k": "tag-vorher" }, [["0", "zur Uhrzeit"], ["10", "10 Minuten vorher"], ["60", "1 Stunde vorher"], ["1440", "1 Tag vorher"]].map(([v, t]) =>
-        h("option", { value: v, selected: String(e.vorher || "0") === v ? true : null }, t)))),
-    h("div", { class: "zeile", style: "gap:10px;flex-wrap:wrap" }, h("button", { class: "knopf", type: "submit", "data-k": "tag-eintragen", disabled: S.tag.sendet }, S.tag.sendet ? "Trage ein …" : "Eintragen"),
-      S.tag.meldung ? h("span", { class: "klein " + (S.tag.meldung.fehler ? "fehler" : "ok-text"), "data-k": "tag-meldung", role: "status" }, S.tag.meldung.text) : null),
-    h("p", { class: "mini leise" }, "Landet in deinem Google-Kalender. Auf dem iPhone erinnert dich die Kalender-App, wenn dein Google-Konto dort eingerichtet ist (Einstellungen › Kalender › Accounts). Ohne Uhrzeit wird es ein ganztägiger Termin."));
-  const erinnerung = h("section", { class: "blatt stapel" }, h("h2", { class: "tag-titel" }, ic("glocke"), "Erinnerung eintragen"), form);
-  const mailListe = teilFehler(mails) ? h("p", { class: "fehler klein" }, "Mails nicht lesbar. Ist die Freigabe für Gmail erteilt?")
-    : !d.mails ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
-    : !mails.ungelesen ? h("p", { class: "klein leise" }, "Keine ungelesenen Mails.")
-    : h("div", { class: "stapel", style: "gap:6px" }, (mails.liste || []).map((m) => h("a", { class: "tag-link", href: "https://mail.google.com/mail/u/0/#inbox/" + encodeURIComponent(m.id), target: "_blank", rel: "noopener" },
-      h("span", { class: "fett" }, umbrechbar(m.von || "Unbekannt")), h("span", { class: "klein" }, umbrechbar(m.betreff)), m.zeit ? h("span", { class: "mini leise" }, tagName(lokalerTag(Date.parse(m.zeit))) + ", " + tagUhr(m.zeit)) : null)));
-  const post = h("section", { class: "blatt stapel", "data-k": "tag-mails" }, h("h2", { class: "tag-titel" }, ic("brief"), "Mails", mails.ungelesen ? h("span", { class: "marker" }, mails.ungelesen + " ungelesen") : null), mailListe,
-    h("p", { class: "mini leise" }, "Nur Absender und Betreff. Die Mails bleiben ungelesen."));
   const neu = Array.isArray(d.eingang) ? d.eingang : [];
   const eingang = h("section", { class: "blatt stapel", "data-k": "tag-eingang" }, h("h2", { class: "tag-titel" }, ic("ordner"), "Neu im Studium-Eingang"),
     teilFehler(d.eingang) ? h("p", { class: "fehler klein" }, "Google Drive nicht lesbar.") : !neu.length ? h("p", { class: "klein leise" }, d.eingang ? "Nichts Neues in den letzten 14 Tagen." : "Noch nichts geladen.")
-      : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit)))].join(" · "))))), olatTeil());
+      : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit))), f.aktualisiert ? "neue Fassung" : ""].filter(Boolean).join(" · "))))), olatTeil());
   const tr = S.tag.treffer;
   const suche = h("section", { class: "blatt stapel", "data-k": "tag-suche" }, h("h2", { class: "tag-titel" }, ic("lupe"), "Unterlagen suchen"),
     h("form", { class: "eingabe-zeile", onsubmit: (ev) => { ev.preventDefault(); tagSuchen(ev.currentTarget.q.value); } },
@@ -213,7 +258,7 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  return [kopf, abgabenTeil(), termine, erinnerung, post, eingang, suche];
+  return [kopf, abgabenTeil(), stundenplanTeil(), eingang, suche];
 }
 // OLAT-Helfer fürs iPhone (ab 5.31): Code für das Benutzerskript (werkzeug/olat-helfer/iphone.js), nur mit Fabians Firebase-Ausweis
 async function olatCode(neu) {
@@ -232,19 +277,16 @@ function olatTeil() {
     o.fehler ? h("p", { class: "fehler klein", "data-k": "tag-olat-fehler" }, o.fehler) : null,
     o.code ? knopf("Neuen Code erzeugen", () => olatCode(true), "tag-olat-neu", "klein zweit") : null));
 }
-// Kurzer Blick auf der Startseite (nur für Fabian): nächster Termin und ungelesene Mails
+// Kurzer Blick auf der Startseite (nur für Fabian): nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {
   if (!tagSichtbar()) return null;
   tagFrisch(15);
-  const d = S.tag.daten || {}, termine = Array.isArray(d.termine) ? d.termine : [], jetztMs = jetzt();
-  const naechster = termine.find((t) => (t.ganz ? (t.tag || "") >= lokalerTag(jetztMs) : Date.parse(t.bis) > jetztMs));
-  const ungelesen = d.mails && !d.mails.fehler ? d.mails.ungelesen || 0 : null, ab = (abgabenListe() || []).find((x) => !x.erledigt);
+  const d = S.tag.daten || {}, naechste = planNaechste(1)[0], ab = (abgabenListe() || []).find((x) => !x.erledigt && !x.unsicher);
   return h("button", { class: "blatt flach tag-karte", type: "button", "data-k": "tag-karte", onclick: () => geh("tag") },
     h("div", { class: "ic-box" }, ic("kalender")),
     h("div", { class: "stapel dehn", style: "gap:2px;text-align:left" },
       h("span", { class: "fett" }, "Mein Tag"),
       ab ? h("span", { class: "klein" + (fristTage(ab.faellig) < 0 ? " fehler" : ""), "data-k": "tag-karte-abgabe" }, h("span", { class: "fett" }, "Abgabe " + fristWann(ab) + ": "), umbrechbar(ab.titel) + " (" + fachAnzeige(ab.fach) + ")") : null,
-      h("span", { class: "klein leise" }, naechster ? tagName(naechster.tag || lokalerTag(Date.parse(naechster.von))) + (naechster.ganz ? "" : " " + tagUhr(naechster.von)) + ": " + umbrechbar(naechster.t)
-        : S.tag.laedt && !d.stand ? "Lädt …" : S.tag.fehler && !d.stand ? S.tag.fehler : "Keine Termine in den nächsten Tagen")),
-    ungelesen ? h("span", { class: "marker" }, ic("brief"), String(ungelesen)) : null);
+      h("span", { class: "klein leise", "data-k": "tag-karte-plan" }, naechste ? tagName(naechste.key) + " " + naechste.von + ": " + umbrechbar(naechste.kurz || naechste.titel) + (naechste.ort ? " (" + umbrechbar(naechste.ort.split(",").pop().trim()) + ")" : "")
+        : S.tag.laedt && !d.stand ? "Lädt …" : S.tag.fehler && !d.stand ? S.tag.fehler : "Keine Veranstaltungen in den nächsten Tagen")));
 }

@@ -7,14 +7,16 @@ const BRUECKE = 'https://script.google.com/macros/s/**';
 let fehler = 0; const ok = (b, t) => { console.log((b ? 'OK   ' : 'FEHLER ') + t); if (!b) fehler++; };
 const tag = (n, h, m) => { const d = new Date(); d.setDate(d.getDate() + n); d.setHours(h, m, 0, 0); return d; };
 const iso = (d) => d.toISOString(), key = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const wtag = (d) => ((d.getDay() + 6) % 7) + 1;
+// Stundenplan (ab 5.40): morgen zwei Veranstaltungen, die sich überschneiden, übermorgen eine mit langem Namen
+const PLAN = { stand: '2026-11-26', quelle: 'Uni-Kalender (Horde)', frei: [], eintraege: [
+  { id: 'sb1-v', titel: 'BW-A/Sb1: Einführung in Unterricht sowie Diagnostik und Beratung', kurz: 'Bildungswissenschaften Sb1', fach: 'BW-A Sb1', art: 'Vorlesung', tag: wtag(tag(1, 12, 0)), von: '10:00', bis: '12:00', ort: 'SKW, Raum SKW A', termine: [key(tag(1, 12, 0)), key(tag(8, 12, 0))] },
+  { id: 'g1-ue', titel: 'Arithmetik und Diagnose (L1M-G1-A)', kurz: 'Arithmetik', fach: 'G1 Arithmetik', art: 'Übung', tag: wtag(tag(1, 12, 0)), von: '11:00', bis: '12:30', ort: 'Seminarpavillon Westend, SP 0.03', termine: [key(tag(1, 12, 0))] },
+  { id: 'fw1-v', titel: 'Einführung in die Sprachwissenschaft', kurz: 'Sprachwissenschaft mit einem sehr langen Namen, der auf dem Handy umbrechen muss', fach: 'FW1 Sprachwissenschaft', art: 'Vorlesung', tag: wtag(tag(2, 12, 0)), von: '12:00', bis: '14:00', ort: 'Hörsaaltrakt Bockenheim, H 12', termine: [key(tag(2, 12, 0))] }] };
 const DATEN = {
-  ok: true, stand: new Date().toISOString(),
-  termine: [
-    { t: 'Vorlesung Einführung in die Sprachwissenschaft mit einem sehr langen Titel, der umbrechen muss', von: iso(tag(0, 23, 0)), bis: iso(tag(0, 23, 45)), ganz: false, tag: key(tag(0, 12, 0)), ort: 'Hörsaalzentrum HZ 2', kal: 'Uni', farbe: '#2F55D4' },
-    { t: 'Übungsblatt Arithmetik abgeben', von: iso(tag(1, 9, 30)), bis: iso(tag(1, 9, 45)), ganz: false, tag: key(tag(1, 12, 0)), ort: '', kal: 'Fabian', farbe: '#1E9E5A' },
-    { t: 'Geburtstag', von: iso(tag(3, 0, 0)), bis: iso(tag(4, 0, 0)), ganz: true, tag: key(tag(3, 12, 0)), ort: '', kal: 'Familie', farbe: 'rot; background:url(x)' }],
-  mails: { ungelesen: 3, liste: [{ id: 'th1', von: 'Prüfungsamt der Goethe-Universität Frankfurt am Main', betreff: 'Anmeldung zu den Modulprüfungen im Wintersemester 2026/27 ist jetzt freigeschaltet', zeit: new Date().toISOString() }] },
-  eingang: [{ name: 'G1-A_WiSe26-27_V06_Grundr_Add_Sub_online.pdf', fach: 'G1 Arithmetik', zeit: new Date().toISOString(), url: 'https://drive.google.com/file/d/x' }],
+  ok: true, stand: new Date().toISOString(), stundenplan: PLAN,
+  eingang: [{ name: 'G1-A_WiSe26-27_V06_Grundr_Add_Sub_online.pdf', fach: 'G1 Arithmetik', zeit: new Date().toISOString(), url: 'https://drive.google.com/file/d/x' },
+    { name: '07 Klassenführung WiSe 2026_27.pdf', fach: 'BW-A Sb1', zeit: new Date().toISOString(), url: 'https://drive.google.com/file/d/z', aktualisiert: true }],
   // Abgaben (ab 5.21), nach Fälligkeit wie vom Skript
   abgaben: { hinweis: '', liste: [
     { id: 'm102', titel: 'Aufgabe 2', fach: 'BW-A Sb2', faellig: iso(tag(-5, 23, 59)), url: 'https://moodle.test/mod/assign/view.php?id=502', quelle: 'Moodle', abgegeben: true, erledigt: true },
@@ -29,6 +31,7 @@ const DATEN = {
   {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }), p = await ctx.newPage(), anfragen = [];
     const liste = JSON.parse(JSON.stringify(DATEN.abgaben.liste)), abgaben = () => ({ ok: true, abgaben: { hinweis: '', liste } });
+    let plan = JSON.parse(JSON.stringify(PLAN));
     const seitenfehler = []; p.on('pageerror', (e) => seitenfehler.push(e.message));
     await ctx.addInitScript(() => { window.__kt_test = true; window.__kt_ausweis = 'test-ausweis'; });
     await ctx.route(BRUECKE, async (route) => {
@@ -37,8 +40,10 @@ const DATEN = {
       if (d.token === 'test-ausweis' && d.was === 'abhaken') { const x = liste.find((y) => y.id === d.id); if (x) x.erledigt = !!d.erledigt; }
       if (d.token === 'test-ausweis' && d.was === 'frist') liste.push({ id: 'e9', titel: d.titel.trim(), fach: d.fach, faellig: d.datum, eigen: true, erledigt: false });
       if (d.token === 'test-ausweis' && d.was === 'frist-weg') liste.splice(liste.findIndex((y) => y.id === d.id), 1);
-      const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben() : d.was === 'erinnerung' ? { ok: true, id: 'ev1' }
-        : d.was === 'olat-code' ? { ok: true, code: 'ab'.repeat(32) } : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
+      if (d.token === 'test-ausweis' && d.was === 'stundenplan') plan = { ...plan, quelle: 'App', stand: '2026-11-27', eintraege: d.eintraege.map((e, i) => ({ ...e, id: e.id || 'neu' + i, kurz: String(e.kurz).trim() })) };
+      const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben, stundenplan: plan } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben()
+        : d.was === 'stundenplan' ? { ok: true, stundenplan: plan } : d.was === 'olat-code' ? { ok: true, code: 'ab'.repeat(32) }
+        : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
       route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) });
     });
     await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]');
@@ -46,13 +51,18 @@ const DATEN = {
     await p.evaluate(() => { const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'offen', modi: [], modelle: [] }; window.__kt.geh('start'); });
     ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Freund:innen (offener KI-Zugang) sehen „Mein Tag“ nicht');
     await p.evaluate(() => { const S = window.__kt.S; S.ki.status.stufe = 'voll'; window.__kt.geh('start'); });
-    await p.waitForFunction(() => /Mein Tag/.test((document.querySelector('[data-k="tag-karte"]') || {}).textContent || '') && /Heute|Morgen/.test(document.querySelector('[data-k="tag-karte"]').textContent));
-    ok(/3/.test(await p.textContent('[data-k="tag-karte"]')), 'Startseite: Karte mit nächstem Termin und ungelesenen Mails');
+    await p.waitForFunction(() => /Morgen 10:00/.test((document.querySelector('[data-k="tag-karte-plan"]') || {}).textContent || ''));
+    ok(/Morgen 10:00: Bildungswissenschaften Sb1 \(Raum SKW A\)/.test(await p.textContent('[data-k="tag-karte-plan"]')), 'Startseite: nächste Veranstaltung mit Zeit und Raum');
     ok(/seit gestern überfällig: Abgabeaufgabe 3/.test(await p.textContent('[data-k="tag-karte-abgabe"]')) && /fehler/.test(await p.getAttribute('[data-k="tag-karte-abgabe"]', 'class')), 'Startseite: nächste offene Abgabe, überfällig in Rot');
-    await p.click('[data-k="tag-karte"]'); await p.waitForSelector('[data-k="tag-termine"] .tag-zeile');
-    ok(await p.locator('[data-k="tag-termine"] .tag-zeile').count() === 3 && /Morgen/.test(await p.textContent('[data-k="tag-termine"]')), 'Termine nach Tagen gruppiert');
+    await p.click('[data-k="tag-karte"]'); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
+    ok(await p.locator('[data-k="tag-termine"], [data-k="tag-mails"], [data-k="tag-form"]').count() === 0, 'Mein Tag ohne Termine, Mails und Erinnerungen (ab 5.40)');
+    const morgen = key(tag(1, 12, 0));
+    ok(/Morgen/.test(await p.textContent('[data-k="tag-stundenplan"]')) && await p.locator('[data-k^="plan-"][data-k$="-' + morgen + '"]').count() === 2, 'Stundenplan: nächster Tag mit Veranstaltungen');
+    ok(/Gleichzeitig: Arithmetik \(Übung\)/.test(await p.textContent('[data-k="plan-sb1-v-' + morgen + '"]')), 'Stundenplan: Überschneidung wird genannt');
+    await p.click('[data-k="plan-woche"]');
+    ok(/Sprachwissenschaft mit einem sehr langen/.test(await p.textContent('[data-k="tag-stundenplan"] details')), 'Stundenplan: die nächsten 7 Tage');
     // Abgaben
-    ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-termine"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');
+    ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-stundenplan"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');
     ok(await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 3 && /3 offen/.test(await p.textContent('[data-k="tag-abgaben"] h2')) && /Erledigt \(2\)/.test(await p.textContent('[data-k="abg-erledigt"]')), 'Abgaben: 3 offen, 2 erledigt eingeklappt');
     ok(/ueber/.test(await p.getAttribute('[data-k="abg-f-fd1-a3"]', 'class')) && /seit gestern überfällig/.test(await p.textContent('[data-k="abg-f-fd1-a3"]')), 'Abgaben: überfällig markiert');
     ok(/in 2 Tagen · abgeben ab Morgen/.test(await p.textContent('[data-k="abg-m101"]')) && /23:59 Uhr/.test(await p.textContent('[data-k="abg-m101"]')) && (await p.getAttribute('[data-k="abg-m101"] a', 'href')).startsWith('https://moodle.test/'), 'Abgaben: Fälligkeit mit Uhrzeit, Freischaltung und Link zu Moodle');
@@ -66,14 +76,20 @@ const DATEN = {
     ok(fr && fr.fach === 'G1 Arithmetik' && /^\d{4}-\d\d-\d\d$/.test(fr.datum) && /Eingetragen/.test(await p.textContent('[data-k="abg-meldung"]')) && /Arithmetik/.test(await p.textContent('[data-k="abg-e9"]')), 'Eigene Frist eintragen');
     await p.click('[data-k="abg-erledigt"]'); await p.click('[data-k="abg-e0-weg"]'); await p.waitForFunction(() => !document.querySelector('[data-k="abg-e0"]'));
     ok(anfragen.some((a) => a.was === 'frist-weg' && a.id === 'e0') && await p.locator('[data-k="abg-m102-weg"]').count() === 0, 'Erledigte eigene Frist lässt sich aus der Liste nehmen, Moodle-Aufgaben nicht');
-    ok(await p.evaluate(() => [...document.querySelectorAll('.tag-punkt')].every((x) => !/url\(/.test(x.getAttribute('style')))), 'Kalenderfarbe nur als Farbwert übernommen');
-    ok(/Prüfungsamt/.test(await p.textContent('[data-k="tag-mails"]')) && (await p.getAttribute('[data-k="tag-mails"] a', 'href')).startsWith('https://mail.google.com/'), 'Mails mit Absender, Betreff und Link zu Gmail');
     ok(anfragen.every((a) => a.token === 'test-ausweis'), 'Jede Anfrage trägt den Ausweis');
-    await p.fill('[data-k="tag-was"]', 'Übungsblatt 5 abgeben'); await p.fill('[data-k="tag-zeit"]', '10:15'); await p.selectOption('[data-k="tag-vorher"]', '60');
-    await p.click('[data-k="tag-eintragen"]'); await p.waitForSelector('[data-k="tag-meldung"]');
-    const e = anfragen.find((a) => a.was === 'erinnerung');
-    ok(e && e.titel === 'Übungsblatt 5 abgeben' && e.zeit === '10:15' && e.vorher === 60 && /^\d{4}-\d\d-\d\d$/.test(e.datum) && /Eingetragen/.test(await p.textContent('[data-k="tag-meldung"]')), 'Erinnerung wird eingetragen und bestätigt');
-    ok((await p.inputValue('[data-k="tag-was"]')) === '', 'Nach dem Eintragen ist das Feld leer');
+    // Stundenplan bearbeiten (ab 5.40)
+    await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-ort-0"]', 'SKW, Raum SKW B');
+    await p.click('[data-k="plan-neu"]'); await p.fill('[data-k="plan-kurz-3"]', ' Lerngruppe '); await p.selectOption('[data-k="plan-tag-3"]', '3');
+    await p.fill('[data-k="plan-von-3"]', '16:00'); await p.fill('[data-k="plan-bis-3"]', '17:30');
+    await p.click('[data-k="plan-speichern"]'); await p.waitForSelector('[data-k="plan-meldung"]');
+    const sp = anfragen.find((a) => a.was === 'stundenplan');
+    ok(sp && sp.eintraege.length === 4 && sp.eintraege[0].ort === 'SKW, Raum SKW B' && sp.eintraege[3].kurz.trim() === 'Lerngruppe' && sp.eintraege[3].tag === 3 && sp.eintraege[3].von === '16:00'
+      && sp.eintraege[3].termine.length >= 1 && sp.eintraege[3].termine.every((k) => new Date(k + 'T12:00:00').getDay() === 3) && /gespeichert/.test(await p.textContent('[data-k="plan-meldung"]')) && await p.locator('[data-k="plan-editor"]').count() === 0, 'Stundenplan: ändern, Veranstaltung hinzufügen, speichern');
+    await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-bis-0"]', '09:00'); await p.click('[data-k="plan-speichern"]');
+    ok(/Beginn vor Ende/.test(await p.textContent('[data-k="plan-meldung"]')) && anfragen.filter((a) => a.was === 'stundenplan').length === 1, 'Stundenplan: Ende vor Beginn wird nicht gespeichert');
+    await p.click('[data-k="plan-abbrechen"]');
+    ok(await p.locator('[data-k="plan-editor"]').count() === 0 && /SKW B/.test(await p.textContent('[data-k="tag-stundenplan"]')), 'Stundenplan: Abbrechen verwirft, Gespeichertes bleibt');
+    ok(/neue Fassung/.test(await p.textContent('[data-k="tag-eingang"]')), 'Eingang: neue Fassung einer Datei ist markiert');
     await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
     ok(/Folien zur Sitzung 05/.test(await p.textContent('[data-k="tag-suche"]')), 'Suche in Drive zeigt Treffer mit Pfad');
     // OLAT-Helfer fürs iPhone (ab 5.31): Code nur über den eigenen Ausweis
@@ -83,7 +99,10 @@ const DATEN = {
     await p.click('[data-k="abg-e1-haken"]'); await p.waitForSelector('[data-k="abg-meldung"].fehler');
     ok(!(await p.isChecked('[data-k="abg-e1-haken"]')) && /eigenes Konto/.test(await p.textContent('[data-k="abg-meldung"]')), 'Abhaken abgewiesen: Haken geht zurück, mit Hinweis');
     await p.click('[data-k="tag-neu"]'); await p.waitForSelector('[data-k="tag-fehler"]');
-    ok(/eigenes Konto/.test(await p.textContent('[data-k="tag-fehler"]')) && await p.locator('[data-k="tag-termine"] .tag-zeile').count() === 3, 'Abgewiesen: Hinweis, letzter Stand bleibt sichtbar');
+    ok(/eigenes Konto/.test(await p.textContent('[data-k="tag-fehler"]')) && await p.locator('[data-k="tag-stundenplan"] .tag-zeile').count() >= 2, 'Abgewiesen: Hinweis, letzter Stand bleibt sichtbar');
+    // Moodle nicht verbunden (ab 5.40): eigene Moodle-Fristen ohne Stand gelten als unklar, nicht als überfällig
+    await p.evaluate(() => { const S = window.__kt.S; S.tag.daten = { ...S.tag.daten, abgaben: { hinweis: 'Moodle: Zugang abgelaufen, bitte Moodle neu verbinden', liste: [{ id: 'f-sb2-a3', titel: 'Aufgabe 3', fach: 'BW-A Sb2', faellig: new Date(Date.now() - 864e5).toISOString().slice(0, 10), eigen: true, erledigt: false, unsicher: true }] } }; window.__kt.geh('tag'); });
+    ok(/Stand unklar/.test(await p.textContent('[data-k="abg-f-sb2-a3"]')) && !/ueber/.test(await p.getAttribute('[data-k="abg-f-sb2-a3"]', 'class')) && /abgelaufen/.test(await p.textContent('[data-k="moodle-hinweis"]')), 'Ohne Moodle: „Stand unklar“ statt überfällig');
     ok(!seitenfehler.length, 'Keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }
@@ -94,13 +113,13 @@ const DATEN = {
     await ctx.addInitScript(() => { window.__kt_test = true; window.__kt_ausweis = 'test-ausweis'; });
     await ctx.route(BRUECKE, (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(DATEN) }));
     await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
-    for (const ansicht of ['start', 'tag']) {
+    for (const ansicht of ['start', 'tag', 'tag-bearbeiten']) {
       const r = await p.evaluate(([ansicht, daten]) => {
         const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'voll', modi: [], modelle: [] };
         S.tag.daten = { ...daten, stand: new Date().toISOString() }; S.tag.treffer = [{ name: 'Sehr_langer_Dateiname_ohne_Leerzeichen_Vorlesung_Stellenwertsysteme_WiSe2627.pdf', pfad: 'Studium › G1 Arithmetik › Vorlesungen', url: 'https://drive.google.com/x' }];
-        S.tag.meldung = { fehler: false, text: 'Eingetragen: „Übungsblatt abgeben“, Morgen um 09:00.' };
-        S.tag.erledigtAuf = true; S.tag.fristAuf = true; S.tag.abMeldung = { fehler: false, text: 'Eingetragen: „Feedbackaufgabe 5“, fällig Montag, 23.11.' };
-        window.__kt.geh(ansicht);
+        S.tag.erledigtAuf = true; S.tag.fristAuf = true; S.tag.wocheAuf = true; S.tag.abMeldung = { fehler: false, text: 'Eingetragen: „Feedbackaufgabe 5“, fällig Montag, 23.11.' };
+        S.tag.planEdit = ansicht === 'tag-bearbeiten' ? JSON.parse(JSON.stringify(daten.stundenplan.eintraege)) : null;
+        window.__kt.geh(ansicht === 'start' ? 'start' : 'tag');
         return { funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth };
       }, [ansicht, DATEN]);
       ok(!r.funde.length && r.quer <= 0, 'Layout ' + ansicht + ' ' + name + ' ' + thema + (r.funde.length ? ': ' + r.funde.slice(0, 3).join(' | ') : '') + (r.quer > 0 ? ' Querscrollen ' + r.quer : ''));
