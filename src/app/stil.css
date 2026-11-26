@@ -716,6 +716,21 @@ a.ki-quelle { display: inline; }
 .tag-link:hover, .tag-link:focus-visible { border-color: var(--fach); }
 /* Stundenplan in Mein Tag (ab 5.40) */
 .plan-vorbei { opacity: .55; }
+/* Wochenraster (5.41) */
+.raster { display: grid; gap: 0 4px; overflow-x: auto; scrollbar-width: none; }
+.raster-block .raster-k { display: none; }
+.raster-block.geteilt .raster-l, .raster-block.geteilt .raster-o { display: none; }
+.raster-block.geteilt .raster-k { display: inline; }
+@media (max-width: 560px) { .raster-block .raster-l { display: none; } .raster-block .raster-k { display: inline; } }
+.raster::-webkit-scrollbar, .raster-block::-webkit-scrollbar { display: none; }
+.raster-kopf { text-align: center; padding-bottom: 6px; color: var(--tinte-2); }
+.raster-kopf.heute { color: var(--tinte); font-weight: 700; }
+.raster-zeiten { position: relative; }
+.raster-zeiten > span { position: absolute; right: 2px; transform: translateY(-50%); }
+.raster-tag { position: relative; min-width: 0; border-radius: 8px; background: repeating-linear-gradient(to bottom, var(--linie) 0 1px, transparent 1px var(--px)); }
+.raster-tag.heute { background-color: color-mix(in srgb, var(--tinte) 6%, transparent); }
+.raster-block { position: absolute; box-sizing: border-box; display: flex; flex-direction: column; gap: 1px; padding: 3px 4px 3px 6px; border-radius: 6px; overflow: auto; scrollbar-width: none;
+  font-size: .68rem; line-height: 1.2; overflow-wrap: anywhere; background: color-mix(in srgb, var(--fach) 24%, transparent); box-shadow: inset 3px 0 0 var(--fach); }
 .plan-parallel { color: var(--rot); }
 .plan-feld { border: 1px solid var(--linie); border-radius: 12px; padding: 10px 12px; margin: 0; min-width: 0; gap: 8px; }
 .plan-feld .eingabe { flex: none; } /* sonst wächst .eingabe in der Spalte (flex-basis 150px) */

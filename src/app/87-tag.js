@@ -123,10 +123,39 @@ function planEditor() {
       knopf(S.tag.planSendet ? "Speichert …" : "Speichern", () => planSpeichern(), "plan-speichern", "klein", { disabled: !!S.tag.planSendet }),
       knopf("Abbrechen", () => { S.tag.planEdit = null; S.tag.planMeldung = null; render(); }, "plan-abbrechen", "klein zweit")));
 }
+// Kürzel für schmale Kästchen im Wochenraster: „Sb1“, „G1 Ü“, „FW1“, „ÄB“
+const planKuerzel = (e) => { const w = String(e.fach || e.kurz || e.titel || "?").trim().split(/\s+/), k = /^BW/.test(w[0]) && w[1] ? w[1] : w[0].length <= 4 ? w[0] : w.map((x) => x[0]).join("").slice(0, 3).toUpperCase(); return k + (e.art === "Übung" ? " Ü" : e.art === "Tutorium" ? " T" : ""); };
+// Wochenraster (ab 5.41, Fabian: „Tage als Spalten, Zeit als Zeilen“): Woche mit der nächsten Veranstaltung, mit Pfeilen blättern
+function planRaster() {
+  const t = jetzt(), naechste = planNaechste(1)[0], basis = new Date((naechste ? naechste.key : lokalerTag(t)) + "T12:00:00");
+  basis.setDate(basis.getDate() - ((basis.getDay() + 6) % 7) + 7 * (S.tag.wocheV || 0)); // Montag der Woche
+  const tage = [];
+  for (let i = 0; i < 7; i++) { const d = new Date(basis); d.setDate(basis.getDate() + i); const k = lokalerTag(d.getTime()); if (i < 5 || planAm(k).length) tage.push(k); }
+  const alle = tage.flatMap((k) => planAm(k)), PX = 40, heute = lokalerTag(t);
+  const ab = Math.min(8, ...alle.map((e) => Math.floor(planMin(e.von) / 60))), bis = Math.max(16, ...alle.map((e) => Math.ceil(planMin(e.bis) / 60))), hoehe = (bis - ab) * PX;
+  const datum = (k) => new Date(k + "T12:00:00");
+  const spalte = (k) => {
+    const am = planAm(k), spur = [], ende = [];
+    for (const e of am) { let s = ende.findIndex((x) => x <= planMin(e.von)); if (s < 0) s = ende.length; ende[s] = planMin(e.bis); spur.push(s); }
+    const n = Math.max(1, ende.length);
+    return h("div", { class: "raster-tag" + (k === heute ? " heute" : ""), style: "height:" + hoehe + "px;--px:" + PX + "px" },
+      am.map((e, i) => h("div", { class: "raster-block" + fachFarbe(e.fach) + (n > 1 ? " geteilt" : "") + (planMs(k, e.bis) <= t ? " plan-vorbei" : ""), "data-k": "plan-raster-" + e.id + "-" + k,
+        title: e.von + "–" + e.bis + " " + (e.kurz || e.titel) + (e.art ? " (" + e.art + ")" : "") + (e.ort ? ", " + e.ort : ""),
+        style: "top:" + (planMin(e.von) - ab * 60) * PX / 60 + "px;height:" + (planMin(e.bis) - planMin(e.von)) * PX / 60 + "px;left:" + spur[i] * 100 / n + "%;width:" + 100 / n + "%" },
+        h("span", { class: "fett raster-l" }, e.kurz || e.titel), h("span", { class: "fett raster-k" }, planKuerzel(e)), e.ort ? h("span", { class: "leise raster-o" }, e.ort.split(",").pop().trim()) : null)));
+  };
+  return h("div", { class: "stapel", style: "gap:8px", "data-k": "plan-raster" },
+    h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "klein fett dehn" }, "Woche ab " + datum(tage[0]).toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" })),
+      knopf("‹", () => { S.tag.wocheV = (S.tag.wocheV || 0) - 1; render(); }, "plan-zurueck", "klein zweit", { "aria-label": "Vorige Woche" }),
+      knopf("›", () => { S.tag.wocheV = (S.tag.wocheV || 0) + 1; render(); }, "plan-vor", "klein zweit", { "aria-label": "Nächste Woche" })),
+    h("div", { class: "raster", style: "grid-template-columns:2.4rem repeat(" + tage.length + ",minmax(0,1fr))" },
+      h("span", null), tage.map((k) => h("span", { class: "raster-kopf mini" + (k === heute ? " heute" : "") }, PLAN_TAGE[(datum(k).getDay() + 6) % 7 + 1].slice(0, 2) + " " + datum(k).getDate() + ".")),
+      h("div", { class: "raster-zeiten", style: "height:" + hoehe + "px" }, Array.from({ length: bis - ab }, (_, i) => h("span", { class: "mini leise", style: "top:" + i * PX + "px" }, ab + i + ":00"))),
+      tage.map(spalte)));
+}
 function stundenplanTeil() {
   const roh = S.tag.daten && S.tag.daten.stundenplan, p = planDaten(), heute = lokalerTag(jetzt());
-  const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis), woche = [];
-  for (let i = 0; i < 7; i++) { const k = lokalerTag(jetzt() + i * 864e5); if (planAm(k).some((e) => planMs(k, e.bis) > jetzt()) && (!naechste || k !== naechste.key)) woche.push(k); }
+  const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis);
   const inhalt = S.tag.planEdit ? planEditor()
     : teilFehler(roh) ? h("p", { class: "fehler klein" }, "Stundenplan nicht lesbar.")
     : !p ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
@@ -134,9 +163,7 @@ function stundenplanTeil() {
     : h("div", { class: "stapel", style: "gap:10px" },
       frei ? h("p", { class: "klein", "data-k": "plan-frei" }, (frei.text || "Vorlesungsfrei") + " bis " + tagName(frei.bis) + ".") : null,
       naechste ? planTag(naechste.key) : h("p", { class: "klein leise" }, "Keine Veranstaltungen mehr in diesem Semester."),
-      woche.length ? h("details", { class: "abgabe-mehr", open: S.tag.wocheAuf || null, ontoggle: (ev) => { S.tag.wocheAuf = ev.currentTarget.open; } },
-        h("summary", { class: "klein fett", "data-k": "plan-woche" }, "Die nächsten 7 Tage"),
-        h("div", { class: "stapel", style: "gap:12px;margin-top:8px" }, woche.map(planTag))) : null);
+      planRaster());
   return h("section", { class: "blatt stapel", "data-k": "tag-stundenplan" },
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("h2", { class: "tag-titel dehn" }, ic("kalender"), "Stundenplan"),
       p && !S.tag.planEdit ? knopf("Bearbeiten", () => { S.tag.planEdit = JSON.parse(JSON.stringify(p.eintraege)); S.tag.planMeldung = null; render(); }, "plan-bearbeiten", "klein zweit") : null),

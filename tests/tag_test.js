@@ -57,10 +57,11 @@ const DATEN = {
     await p.click('[data-k="tag-karte"]'); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
     ok(await p.locator('[data-k="tag-termine"], [data-k="tag-mails"], [data-k="tag-form"]').count() === 0, 'Mein Tag ohne Termine, Mails und Erinnerungen (ab 5.40)');
     const morgen = key(tag(1, 12, 0));
-    ok(/Morgen/.test(await p.textContent('[data-k="tag-stundenplan"]')) && await p.locator('[data-k^="plan-"][data-k$="-' + morgen + '"]').count() === 2, 'Stundenplan: nächster Tag mit Veranstaltungen');
+    ok(/Morgen/.test(await p.textContent('[data-k="tag-stundenplan"]')) && await p.locator('.tag-zeile[data-k^="plan-"][data-k$="-' + morgen + '"]').count() === 2, 'Stundenplan: nächster Tag mit Veranstaltungen');
     ok(/Gleichzeitig: Arithmetik \(Übung\)/.test(await p.textContent('[data-k="plan-sb1-v-' + morgen + '"]')), 'Stundenplan: Überschneidung wird genannt');
-    await p.click('[data-k="plan-woche"]');
-    ok(/Sprachwissenschaft mit einem sehr langen/.test(await p.textContent('[data-k="tag-stundenplan"] details')), 'Stundenplan: die nächsten 7 Tage');
+    ok(await p.locator('[data-k="plan-raster-sb1-v-' + morgen + '"]').count() === 1 && await p.locator('[data-k="plan-raster"] .raster-kopf').count() >= 5, 'Stundenplan: Wochenraster mit Tagen als Spalten');
+    await p.click('[data-k="plan-vor"]'); ok(await p.locator('[data-k="plan-raster-sb1-v-' + key(tag(8, 12, 0)) + '"]').count() === 1, 'Wochenraster: nächste Woche blättern');
+    await p.click('[data-k="plan-zurueck"]');
     // Abgaben
     ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-stundenplan"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');
     ok(await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 3 && /3 offen/.test(await p.textContent('[data-k="tag-abgaben"] h2')) && /Erledigt \(2\)/.test(await p.textContent('[data-k="abg-erledigt"]')), 'Abgaben: 3 offen, 2 erledigt eingeklappt');
