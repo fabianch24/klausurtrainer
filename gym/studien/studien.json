@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26T11:07:59.811Z",
+ "stand": "2026-11-26T11:35:15.016Z",
  "gesucht": "2026-11-26T11:07:59.811Z",
  "eintraege": [
   {
@@ -9,18 +9,19 @@
    "autoren": "Pelland JC, Remmert JF, Robinson ZP u. a.",
    "jahr": 2026,
    "journal": "Sports Med",
-   "art": "Meta-Regression",
+   "art": "Metaanalyse",
    "thema": "volumen",
    "kern": true,
-   "kurz": "Mehr wöchentliche Sätze steigern Muskelgröße und Kraft, jedoch mit abnehmendem Nutzen; Frequenz wirkt stärker auf Kraft als auf Hypertrophie.",
-   "ergebnis": "Die Studie untersuchte den Zusammenhang von wöchentlichem Set‑Volumen und Trainingsfrequenz mit Muskelhypertrophie und Maximalkraft. Eingeschlossen wurden 67 Studien mit insgesamt 2058 Teilnehmenden (≈79 % männlich, Durchschnittsalter 25,2 Jahre). Das Volumen erhöhte sowohl Hypertrophie als auch Kraft, zeigte jedoch abnehmende Erträge, besonders bei der Kraft. Die Frequenz hatte kaum Einfluss auf die Hypertrophie, steigerte aber die Kraft, ebenfalls mit abnehmenden Erträgen. Die posterioren Wahrscheinlichkeiten für positive Effekte waren für Volumen 100 % und für Frequenz bei Kraft ebenfalls 100 %, bei Hypertrophie jedoch < 100 %.",
-   "praxis": "Erhöhe dein wöchentliches Trainingsvolumen, um mehr Muskelmasse und Kraft zu gewinnen, aber beachte, dass ab einem gewissen Punkt der Nutzen nachlässt. Wenn du primär Kraft steigern willst, kann eine höhere Trainingsfrequenz zusätzliche Vorteile bringen.",
-   "grenzen": "",
+   "kurz": "Mehr wöchentliche Sätze steigern Muskelwachstum und Kraft, jedoch mit abnehmendem Nutzen.",
+   "ergebnis": "Die Analyse untersuchte, wie das wöchentliche Set-Volumen und die Trainingsfrequenz Muskelwachstum und Kraft beeinflussen. Dafür wurden 67 Studien mit insgesamt 2058 Teilnehmenden ausgewertet. Mehr wöchentliche Sätze führten zu größeren Zuwächsen bei Muskelgröße und Kraft, wobei der Nutzen bei weiterem Volumen abnimmt, besonders stark bei Kraft. Die Trainingsfrequenz zeigte kaum Einfluss auf das Muskelwachstum, erhöhte jedoch die Kraft leicht, ebenfalls mit abnehmender Wirkung.",
+   "praxis": "Du solltest die wöchentliche Satzzahl erhöhen, um mehr Muskelwachstum und Kraft zu erreichen, aber ab einem gewissen Punkt bringt jede zusätzliche Einheit weniger Nutzen; für Kraft kann eine etwas höhere Trainingshäufigkeit leicht helfen.",
+   "grenzen": "Die Ergebnisse beruhen auf einer Klassifizierung von direkten und indirekten Sätzen, was die Übertragbarkeit einschränken kann.",
    "studien": 67,
    "teilnehmer": 2058,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "29470825",
@@ -29,18 +30,19 @@
    "autoren": "Grgic J, Schoenfeld BJ, Davies TB u. a.",
    "jahr": 2018,
    "journal": "Sports Med",
-   "art": "Systematisches Review",
+   "art": "Metaanalyse",
    "thema": "frequenz",
    "kern": true,
-   "kurz": "Höhere Trainingsfrequenzen führen zu größeren Kraftzuwächsen, wobei der Effekt hauptsächlich durch ein höheres Trainingsvolumen erklärt wird.",
-   "ergebnis": "Untersucht wurden 22 Studien, die unterschiedliche Trainingsfrequenzen (1‑4+ mal pro Woche) verglichen haben. Der Gesamteffekt war signifikant (p = 0,003) und stieg von d = 0,74 bei 1‑mal/Woche bis d = 1,08 bei 4‑plus‑mal/Woche. Bei gleichgehaltenem Trainingsvolumen zeigte die Subgruppenanalyse keinen Unterschied (p = 0,421).",
-   "praxis": "Trainiere öfter pro Woche, wenn du das Gesamtvolumen steigern kannst – das erhöht wahrscheinlich deine Kraft, besonders bei Oberkörper‑Mehrgelenksübungen.",
-   "grenzen": "Der Effekt von reiner Frequenz ist unklar, da die meisten Studien an Untrainierten durchgeführt wurden.",
+   "kurz": "Höhere Trainingshäufigkeit führt im Schnitt zu größeren Kraftzuwächsen.",
+   "ergebnis": "Untersucht wurden 22 Studien, die unterschiedliche Trainingshäufigkeiten (1-, 2-, 3- oder ≥4-mal pro Woche) verglichen. Die Kraftzunahme war bei 1-mal-pro-Woche am geringsten und nahm bei 2-, 3- und ≥4-mal-pro-Woche stetig zu. Wenn das Trainingsvolumen gleich gehalten wurde, zeigte sich kein klarer Unterschied zwischen den Häufigkeiten. Der Nutzen war besonders bei Mehrgelenks-Übungen für den Oberkörper und bei Frauen ausgeprägt, sowie bei jüngeren Erwachsenen.",
+   "praxis": "Wenn du mehr Kraft gewinnen willst, kannst du die Trainingshäufigkeit erhöhen, solange du insgesamt mehr Trainingsvolumen erreichst. Achte dabei besonders auf Oberkörper-Mehrgelenks-Übungen, wenn du häufig trainierst.",
+   "grenzen": "Die meisten Studien wurden mit unerfahrenen Trainierenden durchgeführt, sodass die Übertragbarkeit auf bereits trainierte Personen unklar ist.",
    "studien": 22,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "33433148",
@@ -52,15 +54,16 @@
    "art": "Netzwerk-Metaanalyse",
    "thema": "last",
    "kern": true,
-   "kurz": "Muskelaufbau ist vom gewählten Gewicht unabhängig, aber schwere Gewichte steigern die Maximalkraft deutlich stärker.",
-   "ergebnis": "Die Studie untersuchte das Krafttraining bis zum Muskelversagen mit leichten, mittleren und schweren Gewichten bei 747 gesunden Erwachsenen aus 28 Studien. Beim Muskelwachstum gab es keine Unterschiede zwischen den verschiedenen Gewichtsbereichen. Der Kraftzuwachs war mit schweren und mittleren Gewichten jedoch deutlich höher als mit leichten Gewichten.",
-   "praxis": "Für deinen Muskelaufbau kannst du flexible Gewichtsbereiche wählen, solange du bis zum Muskelversagen trainierst. Möchtest du gezielt stärker werden, solltest du mit schweren Gewichten trainieren.",
-   "grenzen": "",
+   "kurz": "Muskelwachstum ist unabhängig von der Belastung, Kraftzuwächse sind bei höherer Belastung größer.",
+   "ergebnis": "Untersucht wurden 28 Studien mit insgesamt 747 gesunden Erwachsenen, die bis zum Muskelversagen mit niedriger (>15 Wiederholungen), mittlerer (9-15 Wiederholungen) oder hoher (≤8 Wiederholungen) Belastung trainierten. Für das Muskelwachstum zeigte der Vergleich der Belastungen keinen klaren Unterschied. Untrainierte Teilnehmende erzielten etwas größere Zuwächse, und bei Personen mit Trainingserfahrung führte eine höhere Zahl an Trainingseinheiten zu mehr Muskelwachstum. Für die Kraftsteigerung war die Verbesserung bei mittlerer und hoher Belastung deutlich größer als bei niedriger Belastung, während zwischen hoher und mittlerer Belastung kein klarer Unterschied bestand.",
+   "praxis": "Du kannst das Muskelwachstum mit jeder Belastung erreichen, solange du bis zum Muskelversagen trainierst. Für mehr Kraft solltest du eher schwere Gewichte (≤8 Wiederholungen) oder zumindest mittlere Gewichte (9-15 Wiederholungen) verwenden.",
+   "grenzen": "Der Unterschied zwischen hoher und mittlerer Belastung für die Kraft war nicht eindeutig nachweisbar.",
    "studien": 28,
    "teilnehmer": 747,
    "aufgenommen": "2026-11-26",
-   "ki": "gemini-3.6-flash",
-   "pruefer": "cloudflare/gpt-oss-120b"
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "29043659",
@@ -72,15 +75,16 @@
    "art": "Metaanalyse",
    "thema": "last",
    "kern": true,
-   "kurz": "HL‑RT führt zu größeren Kraftzuwächsen, während BFR‑RT dieselbe Muskelmasse wie HL‑RT erzeugt.",
-   "ergebnis": "Die Analyse verglich konventionelles Hochlast‑Training (> 65 % 1RM) mit Low‑Load‑Training unter Blutflussrestriktion (< 50 % 1RM). Eingeschlossen wurden Studien, die vor und nach dem Training sowohl Kraft als auch Muskelmasse gemessen haben. Die Ergebnisse zeigten, dass HL‑RT zu signifikant höheren Kraftzuwächsen führte, während die Zunahme der Muskelmasse zwischen beiden Methoden vergleichbar war.",
-   "praxis": "Willst du maximale Kraft steigern, trainiere mit schweren Gewichten; für reines Muskelwachstum kannst du auch leichte Gewichte mit Blutflussrestriktion nutzen, besonders wenn hohe Lasten nicht möglich sind.",
+   "kurz": "Training mit hohen Gewichten steigert die Kraft stärker, das Muskelwachstum ist bei beiden Methoden ähnlich.",
+   "ergebnis": "Die Analyse verglich Training mit hohen Gewichten (> 65 % des Maximalgewichts) mit leichtem Training unter Blutflussrestriktion (< 50 % des Maximalgewichts). Dabei wurden Kraft und Muskelmasse vor und nach dem Training gemessen. Es zeigte sich, dass die Kraftzunahme beim Training mit hohen Gewichten deutlich größer war, während die Zunahme der Muskelmasse bei beiden Trainingsformen ähnlich ausfiel. Diese Ergebnisse galten unabhängig von Druck, Manschettengröße und Art der Druckeinstellung.",
+   "praxis": "Willst du deine maximale Kraft steigern, solltest du eher schwere Gewichte benutzen; zum Muskelaufbau reicht auch leichtes Training mit Blutflussrestriktion, das besonders bei körperlichen Einschränkungen sinnvoll ist.",
    "grenzen": "",
    "studien": null,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "38970765",
@@ -92,15 +96,16 @@
    "art": "Meta-Regression",
    "thema": "versagen",
    "kern": true,
-   "kurz": "Muskelwachstum steigt, wenn Sätze näher am Muskelversagen beendet werden; Kraftzuwächse bleiben unverändert.",
-   "ergebnis": "Untersucht wurden Zusammenhänge zwischen der geschätzten Wiederholungen in Reserve (RIR) und Kraft‑ sowie Hypertrophie‑Ergebnissen. Es wurden multilevel Meta‑Regressionen durchgeführt, wobei Last, Volumen, Interventionsdauer und Trainingsstatus berücksichtigt wurden. Die Modelle zeigten keinen klaren Zusammenhang zwischen RIR und Kraftzuwachs, dafür aber einen negativen Zusammenhang zwischen RIR und Muskelhypertrophie, also mehr Muskelgröße bei näherem Training bis zum Versagen.",
-   "praxis": "Wenn du mehr Muskelmasse aufbauen willst, trainiere Sätze fast bis zum Muskelversagen; für reine Kraftzuwächse ist das nicht nötig.",
-   "grenzen": "Die Analyse ist explorativ und die RIR‑Schätzungen beruhen auf Studienbeschreibungen, wodurch die genaue Beziehung unsicher bleibt.",
+   "kurz": "Muskelwachstum steigt, je näher die Sätze dem Muskelversagen beendet werden, während Kraftzuwächse kaum davon abhängen.",
+   "ergebnis": "Die Studie hat in einer Reihe von Meta-Regressionen die Nähe zum Muskelversagen (gemessen als Wiederholungen im Reserve, RIR) und deren Einfluss auf Kraft und Muskelgröße untersucht. Es wurden zahlreiche Studien ausgewertet, wobei das Trainingsvolumen, die Belastung, die Interventionsdauer und der Trainingsstatus berücksichtigt wurden. Für Kraftgewinne zeigte sich kein klarer Zusammenhang mit dem RIR, während für das Muskelwachstum ein negativer Zusammenhang bestand – je weniger Wiederholungen im Reserve, desto mehr Muskelzuwachs.",
+   "praxis": "Willst du mehr Muskelmasse, solltest du Sätze fast bis zum Muskelversagen trainieren; für reine Kraftsteigerung ist das nicht nötig.",
+   "grenzen": "Die Analyse ist explorativ und beruht auf Schätzungen des RIR, sodass die genaue Beziehung unklar bleibt.",
    "studien": null,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "36334240",
@@ -120,7 +125,8 @@
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
-   "pruefer": "cloudflare/gpt-oss-120b"
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "neuVersuche": 1
   },
   {
    "pmid": "33497853",
@@ -132,15 +138,16 @@
    "art": "Systematisches Review",
    "thema": "versagen",
    "kern": true,
-   "kurz": "Training bis zum Muskelversagen führt nicht zu deutlich besseren Kraft‑ oder Hypertrophiegewinnen als Training ohne Versagen.",
-   "ergebnis": "Untersucht wurden 15 Studien mit jungen erwachsenen Teilnehmenden, die Widerstandstraining bis zum Muskelversagen mit Training ohne Versagen verglichen haben. Der Meta‑Analyse‑Effekt für die Maximalkraft war nicht signifikant (ES = -0,09, 95 %‑KI: -0,22 bis 0,05) und ebenso für die Hypertrophie (ES = 0,22, 95 %‑KI: -0,11 bis 0,55). In Studien, die das Trainingsvolumen nicht gleich hielten, zeigte sich ein signifikanter Vorteil für das Nicht‑Versagen‑Training bei der Kraft (ES = -0,32, 95 %‑KI: -0,57 bis -0,07). Bei bereits trainierten Personen war das Training bis zum Versagen leicht vorteilhaft für das Muskelwachstum (ES = 0,15, 95 %‑KI: 0,03‑0,26).",
-   "praxis": "Du musst nicht zwingend bis zum Muskelversagen trainieren, um Kraft oder Muskelgröße zu steigern; beide Methoden führen im Schnitt zu ähnlichen Ergebnissen.",
-   "grenzen": "Die Ergebnisse beruhen ausschließlich auf jungen Erwachsenen; weitere Studien bei älteren und stark trainierten Personen sind nötig.",
+   "kurz": "Training bis zum Muskelversagen ist für Kraft- und Muskelwachstum nicht zwingend nötig.",
+   "ergebnis": "Fünfzehn Studien mit jungen Erwachsenen verglichen Training bis zum Versagen mit Training ohne Versagen. Insgesamt zeigte sich kein klarer Unterschied bei Kraftzuwächsen oder Muskelwachstum. Bei Studien, die das Trainingsvolumen nicht gleich machten, war das Training ohne Versagen etwas besser für die Kraft. Bei bereits trainierten Personen gab es einen kleinen Vorteil beim Muskelwachstum durch Training bis zum Versagen.",
+   "praxis": "Du musst also nicht immer bis zum Muskelversagen trainieren, um stärker zu werden oder Muskeln aufzubauen. Wenn du das Trainingsvolumen gleich hältst, kannst du das Training ohne Versagen genauso gut machen.",
+   "grenzen": "Die Ergebnisse beruhen nur auf jungen Erwachsenen; ältere oder sehr gut trainierte Personen wurden kaum untersucht.",
    "studien": 15,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
-   "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "39205815",
@@ -160,7 +167,8 @@
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
-   "pruefer": "cloudflare/gpt-oss-120b"
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "neuVersuche": 1
   },
   {
    "pmid": "34170576",
@@ -180,7 +188,8 @@
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "neuVersuche": 1
   },
   {
    "pmid": "25601394",
@@ -200,29 +209,251 @@
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
-   "pruefer": "gemini-3.5-flash-lite"
+   "pruefer": "gemini-3.5-flash-lite",
+   "neuVersuche": 1
+  },
+  {
+   "pmid": "37582807",
+   "doi": "10.1186/s13102-023-00713-4",
+   "titel": "Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis.",
+   "autoren": "Haugen ME, Vårvik FT, Larsen S u. a.",
+   "jahr": 2023,
+   "journal": "BMC Sports Sci Med Rehabil",
+   "art": "Metaanalyse",
+   "thema": "uebungen",
+   "kern": true,
+   "kurz": "Freie Gewichte und Maschinen führen zu ähnlichen Kraft-, Sprung- und Muskelwachstumsergebnissen.",
+   "ergebnis": "Untersucht wurden 13 Studien mit insgesamt 1016 Teilnehmenden, die mindestens 6 Wochen lang freie Gewichte oder Maschinen trainierten. Die Kraft in freien-Gewicht-Tests nahm etwas stärker zu als in Maschinen-Tests, während die Kraft in Maschinen-Tests leicht besser wurde, jedoch war der Unterschied gering. In direkten Vergleichen zeigten sich keine klaren Unterschiede bei dynamischer Kraft, isometrischer Kraft, Sprungleistung oder Muskelwachstum.",
+   "praxis": "Du kannst sowohl freie Gewichte als auch Maschinen benutzen – beide führen zu ähnlichen Kraft- und Muskelzuwächsen. Wähle das Gerät, das dir besser gefällt oder besser zu deinem Trainingsziel passt.",
+   "grenzen": "",
+   "studien": 13,
+   "teilnehmer": 1016,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "37414459",
+   "doi": "10.1136/bjsports-2023-106807",
+   "titel": "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis.",
+   "autoren": "Currier BS, Mcleod JC, Banfield L u. a.",
+   "jahr": 2023,
+   "journal": "Br J Sports Med",
+   "art": "Netzwerk-Metaanalyse",
+   "thema": "programm",
+   "kern": true,
+   "kurz": "Alle Trainingsformen steigerten Kraft und Muskelwachstum; schwere Gewichte und mehrere Sätze waren am effektivsten.",
+   "ergebnis": "Die Analyse umfasste 178 randomisierte Studien mit 5.097 gesunden Erwachsenen für Kraft (davon 45 % Frauen) und 119 Studien mit 3.364 Teilnehmenden für Muskelwachstum (47 % Frauen). Jede Form von Krafttraining war besser als kein Training. Schweres Training mit mehr als 80 % des maximalen Gewichts führte zu den größten Kraftzuwächsen, während mehrere Sätze pro Einheit das größte Muskelwachstum bewirkten. Das am besten bewertete Kraftprogramm war schweres, mehrsätziges Training drei-mal pro Woche, das beste Muskelwachstumsprogramm schweres, mehrsätziges Training zweimal pro Woche.",
+   "praxis": "Für mehr Kraft solltest du schwere Gewichte (>80 % deines Maximalgewichts) verwenden, für mehr Muskelwachstum mehrere Sätze pro Übung einplanen und das Training zwei- bis dreimal pro Woche durchführen.",
+   "grenzen": "",
+   "studien": 178,
+   "teilnehmer": 5097,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "35044672",
+   "doi": "10.1007/s40279-021-01636-1",
+   "titel": "Effects of Periodization on Strength and Muscle Hypertrophy in Volume-Equated Resistance Training Programs: A Systematic Review and Meta-analysis.",
+   "autoren": "Moesgaard L, Beck MM, Christiansen L u. a.",
+   "jahr": 2022,
+   "journal": "Sports Med",
+   "art": "Metaanalyse",
+   "thema": "programm",
+   "kern": true,
+   "kurz": "Periodisiertes Training erhöht die Maximalkraft stärker als nicht-periodisiertes, das Muskelwachstum bleibt gleich.",
+   "ergebnis": "Untersucht wurden 35 Studien, die Kraft- und Muskelwachstumseffekte von periodisiertem versus nicht-periodisiertem Training verglichen haben. Bei gleichem Trainingsvolumen zeigte periodisiertes Training einen leichten Vorteil bei der Maximalkraft, während das Muskelwachstum nicht anders war. Beim Vergleich von linearer und wellenförmiger (undulierender) Periodisierung war die undulierende Variante für die Kraft etwas besser, vor allem bei bereits trainierten Personen; beim Muskelwachstum zeigte sich kein Unterschied.",
+   "praxis": "Wenn du deine Kraft steigern willst, kann ein periodisiertes Programm mit wechselnden Belastungen pro Woche effektiver sein, besonders wenn du bereits trainiert bist. Für reines Muskelwachstum macht die Art der Periodisierung keinen großen Unterschied.",
+   "grenzen": "Für andere Periodisierungsmodelle liegen nur wenige Studien vor, sodass Aussagen dazu unsicher bleiben.",
+   "studien": 35,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "35187864",
+   "doi": "10.1002/jcsm.12922",
+   "titel": "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults.",
+   "autoren": "Nunes EA, Colenso-Semple L, McKellar SR u. a.",
+   "jahr": 2022,
+   "journal": "J Cachexia Sarcopenia Muscle",
+   "art": "Systematisches Review",
+   "thema": "protein",
+   "kern": true,
+   "kurz": "Mehr tägliches Eiweiß führt zu kleinen zusätzlichen Zuwächsen an Muskelmasse und Kraft bei gesunden Erwachsenen im Krafttraining.",
+   "ergebnis": "In der Analyse wurden 74 randomisierte kontrollierte Studien untersucht, davon 62 Studien zum Muskelmasse-Zuwachs. Mehr tägliches Eiweiß erhöhte die Muskelmasse leicht, besonders bei Personen, die Krafttraining machten. Bei älteren Erwachsenen (≥ 65 Jahre) war das günstige Ergebnis bei 1,2–1,59 g Protein pro Kilogramm Körpergewicht pro Tag zu sehen, bei jüngeren (< 65 Jahre) bei mindestens 1,6 g/kg/Tag. Die Kraft im Unterkörper stieg etwas stärker, wenn mindestens 1,6 g/kg/Tag konsumiert wurden (19 Studien). Auch die Bankdrück-Kraft verbesserte sich leicht (32 Studien). Handgriffkraft und funktionelle Tests zeigten kaum klare Effekte.",
+   "praxis": "Wenn du Krafttraining machst, kann eine tägliche Eiweißmenge von etwa 1,2–1,6 g pro Kilogramm Körpergewicht deine Muskelmasse und Unterkörperkraft etwas mehr steigern. Für jüngere Trainierende empfiehlt sich mindestens 1,6 g/kg/Tag, ältere profitieren bereits bei 1,2–1,59 g/kg/Tag.",
+   "grenzen": "",
+   "studien": 74,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "28698222",
+   "doi": "10.1136/bjsports-2017-097608",
+   "titel": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+   "autoren": "Morton RW, Murphy KT, McKellar SR u. a.",
+   "jahr": 2018,
+   "journal": "Br J Sports Med",
+   "art": "Systematisches Review",
+   "thema": "protein",
+   "kern": true,
+   "kurz": "Protein-Supplemente steigern Kraft- und Muskelzuwachs beim Krafttraining gesunder Erwachsener.",
+   "ergebnis": "In der Analyse wurden 49 randomisierte Studien mit insgesamt 1 863 Teilnehmenden ausgewertet, die mindestens sechs Wochen Krafttraining mit oder ohne zusätzliche Eiweißgabe verglichen. Die Ergänzung mit Protein führte im Schnitt zu einem zusätzlichen Kraftzuwachs von etwa 2,5 kg beim Höchstgewicht, zu einem Muskelmassezuwachs von 0,3 kg fettfreier Masse und zu vergrößerten Muskelfasern (ca. 310 µm²) sowie einem größeren Oberschenkelquerschnitt (7,2 mm²). Der Nutzen war bei älteren Personen etwas geringer, dafür bei bereits trainierten Sportlern stärker, und ein Gesamteiweiß von mehr als 1,62 g pro Kilogramm Körpergewicht brachte keinen weiteren Muskelzuwachs.",
+   "praxis": "Nimm täglich etwa 1,6 g Protein pro Kilogramm Körpergewicht zu, besonders wenn du regelmäßig Krafttraining machst. Ältere Trainierende profitieren zwar etwas weniger, erfahrene Sportler können den Effekt stärker spüren.",
+   "grenzen": "",
+   "studien": 49,
+   "teilnehmer": 1863,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "24299050",
+   "doi": "10.1186/1550-2783-10-53",
+   "titel": "The effect of protein timing on muscle strength and hypertrophy: a meta-analysis.",
+   "autoren": "Schoenfeld BJ, Aragon AA, Krieger JW",
+   "jahr": 2013,
+   "journal": "J Int Soc Sports Nutr",
+   "art": "Metaanalyse",
+   "thema": "protein",
+   "kern": true,
+   "kurz": "Protein-Timing hat keinen klaren Einfluss auf Kraft oder Muskelwachstum, wenn die Gesamteiweißmenge berücksichtigt wird.",
+   "ergebnis": "Untersucht wurden randomisierte Kontrollstudien, die die Wirkung von Protein-Timing auf Kraft und Muskelwachstum verglichen haben (20 Studien, 478 Teilnehmende für Kraft; 23 Studien, 525 Teilnehmende für Muskelwachstum). Eine einfache Gesamtauswertung zeigte einen kleinen bis mittleren Effekt auf das Muskelwachstum, aber keinen Effekt auf die Kraft. In einer umfassenden Analyse, die alle Einflussfaktoren berücksichtigte, gab es jedoch keinen Unterschied zwischen Timing- und Kontrollgruppen für Kraft oder Muskelwachstum; die Gesamteiweißmenge war der wichtigste Prädiktor für Muskelwachstum.",
+   "praxis": "Für dein Training bedeutet das, dass das genaue Timing von Protein um das Training herum nicht entscheidend ist – achte lieber darauf, über den Tag genug Protein zu dir zu nehmen.",
+   "grenzen": "",
+   "studien": 23,
+   "teilnehmer": 525,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "37432300",
+   "doi": "10.3390/nu15092116",
+   "titel": "The Effects of Creatine Supplementation Combined with Resistance Training on Regional Measures of Muscle Hypertrophy: A Systematic Review with Meta-Analysis.",
+   "autoren": "Burke R, Piñero A, Coleman M u. a.",
+   "jahr": 2023,
+   "journal": "Nutrients",
+   "art": "Systematisches Review",
+   "thema": "supplemente",
+   "kern": true,
+   "kurz": "Kreatin zusammen mit Krafttraining führt zu einem kleinen zusätzlichen Muskelwachstum.",
+   "ergebnis": "Untersucht wurden 10 randomisierte kontrollierte Studien mit insgesamt 44 gemessenen Ergebnissen bei gesunden Erwachsenen. Die Kombination aus Kreatin-Supplementierung und Krafttraining zeigte einen sehr kleinen zusätzlichen Effekt auf das Muskelwachstum (etwa 0,11 standardisierte Einheit) und erhöhte die Muskel­dicke um 0,10–0,16 cm im Ober- und Unterkörper. Jüngere Teilnehmende profitierten etwas stärker als ältere.",
+   "praxis": "Nimmst du Kreatin zusammen mit deinem Krafttraining, kannst du im Schnitt ein wenig mehr Muskelmasse aufbauen.",
+   "grenzen": "Der Effekt ist sehr klein und die Unsicherheit ist groß.",
+   "studien": 10,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "27328852",
+   "doi": "10.1007/s40279-016-0571-4",
+   "titel": "Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis.",
+   "autoren": "Lanhers C, Pereira B, Naughton G u. a.",
+   "jahr": 2017,
+   "journal": "Sports Med",
+   "art": "Systematisches Review",
+   "thema": "supplemente",
+   "kern": true,
+   "kurz": "Kreatin steigert die Kraft der oberen Extremitäten bei kurzen Übungen, unabhängig von Alter, Geschlecht und Trainingsbedingungen.",
+   "ergebnis": "In der Analyse wurden 53 randomisierte Studien mit insgesamt 1.138 Teilnehmenden verglichen, die Kreatin oder ein Placebo erhielten. Die Kraftleistung bei Übungen wie Bankdrücken und Brustpresse war nach der Kreatin-Supplementierung im Schnitt höher als im Placebo. Der Nutzen zeigte sich bei allen untersuchten Oberkörpermuskelgruppen, ohne dass das Ergebnis von Alter, Geschlecht oder Trainingsart abhängt.",
+   "praxis": "Nimmst du Kreatin, kannst du bei kurzen Oberkörperübungen wie dem Bankdrücken etwas stärker werden, egal wie alt du bist oder wie du trainierst.",
+   "grenzen": "",
+   "studien": 53,
+   "teilnehmer": 1138,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "23347054",
+   "doi": "10.1111/sms.12047",
+   "titel": "Effect of training cessation on muscular performance: a meta-analysis.",
+   "autoren": "Bosquet L, Berryman N, Dupuy O u. a.",
+   "jahr": 2013,
+   "journal": "Scand J Med Sci Sports",
+   "art": "Metaanalyse",
+   "thema": "erholung",
+   "kern": true,
+   "kurz": "Kraftverlust tritt nach Trainingspause auf, besonders bei älteren und inaktiven Personen.",
+   "ergebnis": "Die Metaanalyse untersuchte den Einfluss von Trainingspause auf die Muskelkraft und umfasste 103 von 284 gefundenen Studien. Das Beenden von Krafttraining verringerte die submaximale Kraft (SMD -0,62), die maximale Kraft (SMD -0,46) und die maximale Leistung (SMD -0,20). Der Verlust war stärker, je länger die Pause dauerte, bei Menschen über 65 Jahren und bei inaktiven Personen.",
+   "praxis": "Wenn du eine Trainingspause machst, wird deine Kraft nachlassen; bei älteren oder wenig trainierten Menschen ist der Verlust größer.",
+   "grenzen": "",
+   "studien": 103,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   }
  ],
  "offen": {
-  "27102172": {
+  "25946994": {
    "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben – im Abstract wird keine Gesamtzahl der Teilnehmenden genannt, die Angabe ist falsch bzw. erfunden."
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts 'Quadrizeps' bzw. 'Effektstärke' ist nicht im Fehlerkatalog, aber 'Effektstärke' kommt im Text vor. Warte, im Abstract steht 'effect size (ES)'. In der Zusammenfassung steht 'etwas stärkerer Leistung', kein Statistikbegriff. Aber 'Quadrizeps' ist enthalten.; …"
+  },
+  "27102172": {
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Statistikbegriff oder englisches Fachwort bzw. nicht erlaubter Begriff in der Zusammenfassung (deutlich größere Zunahme enthält den verbotenen Begriff 'deutlich', welcher auf 'signifikant' verweist, oder prüfe auf andere verbotene Wörter)"
   },
   "27433992": {
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Das englische Fachwort Hypertrophie wird in der Zusammenfassung verwendet.; Das Wort signifikant oder Statistikbegriffe wie p-Wert fehlen zwar, aber 'Hypertrophie' ist als englisches Fachwort bzw. nicht eingedeutschter Begriff genannt (bzw. laut Anweisung: englische Fachwörter wie 'Set' oder …"
+  },
+  "28486337": {
    "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben, obwohl im Abstract keine Teilnehmerzahl genannt ist (falsche/fehlende Angabe)."
+   "grund": "Prüfung nicht bestanden: Das Wort 'Hypertrophie' (im Praxisteil 'Hypertrophie-Training') ist ein englisches Fachwort bzw. nicht erlaubt.; Das Wort 'Effektstärke' oder 'signifikant' ist zwar nicht direkt im Text, aber 'deutlich' im Kontext von 'Beide Trainingsformen steigerten das Muskelwachstum deutlich' ist eine …"
   },
   "28755103": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Die angegebene Teilnehmerzahl (0) stimmt nicht mit dem Abstract überein – im Abstract wird keine Teilnehmerzahl genannt, daher ist die Angabe falsch bzw. nicht aus dem Abstract ableitbar."
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe (Effektstärke) oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (hier: Sätze/Set)"
   },
   "28834797": {
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Der Praxis-Tipp geht über den Abstract hinaus („Reicht ein leichteres Gewicht“ im Sinne von „nur leicht“ wird im Abstract so nicht eingeschränkt, dort heißt es hypertrophy can be equally achieved across a spectrum)."
+  },
+  "29527137": {
    "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Der Eintrag \"teilnehmer\": 0 ist nicht im Abstract angegeben und gibt eine falsche Zahl an (im Abstract wird die Teilnehmerzahl nicht genannt)."
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: 'Effekt' im Text; Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: 'Blindung'"
   },
   "30558493": {
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts 'Hypertrophie' im Systemprompt-Kontext bzw. 'Hypertrophie' wurde zwar hier nicht direkt in der Zusammenfassung genannt, aber 'Muskelwachstum' ist okay. Prüfe auf verbotene Begriffe: 'Hypertrophie' fehlt im Text, aber 'signifikant' oder englische Fachwörter? …"
+  },
+  "34623696": {
    "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Die Angabe \"teilnehmer\": 0 ist nicht im Abstract enthalten und ist höchstwahrscheinlich falsch, da im Abstract keine Teilnehmerzahl genannt wird."
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter genutzt (Effektstärke, p-Wert im Abstract, hier aber eher im Kontext der Regeln: 'Effektstärke' etc. sind verboten, wobei im Text keine stehen. Prüfe auf unerlaubte Begriffe: 'Effektstärke', 'p-Wert', etc. tauchen im JSON nicht auf).; Übertreibung: …"
+  },
+  "34757594": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Das Wort 'Sprungkraft' geht über den Abstract hinaus (dort wird 'explosive strength' bzw. explosive Kraft genannt)."
+  },
+  "35708888": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / Prozentzeichen bzw. Werte im Text; Aussage über 'Sportarten' geht über den Abstract hinaus ('exercise categories' bzw. Leistungstests); Statistikbegriffe (p-Wert, Konfidenzintervall etc. bzw. implizite Signifikanz); Abweichung bei der Prozentangabe …"
+  },
+  "37523092": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachwortes 'Sets' bzw. 'Set' in zusammengesetzten Begriffen wie 'Absenk-Sätze' (wobei 'Set' im Abstract vorkommt, aber laut Regel englische Fachwörter wie 'Set' vermieden werden sollen, oder Statistikbegriffe/Fachbegriffe wie 'Hypertrophie'); Verwendung des englischen …"
+  },
+  "40028215": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / Prozent-Veränderung Missinterpretation; Überschreitung des Abstracts bei 'Das Intervall schloss sowohl leichte Vorteile als auch leichte Nachteile ein' und 'kein entscheidender Unterschied'"
   }
  },
  "abgelehnt": {}
