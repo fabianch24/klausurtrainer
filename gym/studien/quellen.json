@@ -1,0 +1,39 @@
+{
+ "hinweis": "Kernliste des Kraftbuchs: wichtige Metaanalysen zu Kraft und Muskelaufbau (PubMed-Nummern, geprüft am 26.11.2026). Die Automatik gym/werkzeug/studien.mjs fasst sie zusammen und sucht wöchentlich nach neuen.",
+ "themen": [
+  ["volumen", "Trainingsvolumen"],
+  ["frequenz", "Trainingshäufigkeit"],
+  ["last", "Gewicht und Wiederholungen"],
+  ["versagen", "Nähe zum Muskelversagen"],
+  ["pausen", "Satzpausen"],
+  ["bewegung", "Bewegungsumfang"],
+  ["tempo", "Tempo und Ausführung"],
+  ["uebungen", "Übungsauswahl"],
+  ["programm", "Trainingsplanung"],
+  ["protein", "Eiweiß"],
+  ["supplemente", "Nahrungsergänzung"],
+  ["ernaehrung", "Kalorien und Diät"],
+  ["ausdauer", "Ausdauer und Kraft"],
+  ["erholung", "Schlaf und Trainingspausen"],
+  ["personen", "Frauen, Männer, Alter"],
+  ["sonstiges", "Sonstiges"]
+ ],
+ "kern": [
+  ["27433992", "volumen"], ["28755103", "volumen"], ["41343037", "volumen"],
+  ["27102172", "frequenz"], ["30558493", "frequenz"], ["29470825", "frequenz"],
+  ["28834797", "last"], ["33433148", "last"], ["29043659", "last"],
+  ["36334240", "versagen"], ["38970765", "versagen"], ["33497853", "versagen"],
+  ["39205815", "pausen"],
+  ["34170576", "bewegung"],
+  ["25601394", "tempo"], ["28486337", "tempo"],
+  ["37582807", "uebungen"],
+  ["37414459", "programm"], ["35044672", "programm"], ["37523092", "programm"],
+  ["28698222", "protein"], ["35187864", "protein"], ["24299050", "protein"],
+  ["27328852", "supplemente"], ["25946994", "supplemente"], ["37432300", "supplemente"], ["29527137", "supplemente"],
+  ["34623696", "ernaehrung"],
+  ["34757594", "ausdauer"],
+  ["35708888", "erholung"], ["23347054", "erholung"],
+  ["40028215", "personen"]
+ ],
+ "suche": "(\"resistance training\"[tiab] OR \"strength training\"[tiab] OR \"resistance exercise\"[tiab] OR \"weight training\"[tiab] OR \"weightlifting\"[tiab]) AND (hypertrophy[tiab] OR \"muscle mass\"[tiab] OR \"muscle size\"[tiab] OR \"lean mass\"[tiab] OR \"muscle strength\"[tiab] OR \"muscular strength\"[tiab]) AND (\"meta-analysis\"[pt] OR meta-analy*[ti] OR meta-regression*[ti])"
+}
