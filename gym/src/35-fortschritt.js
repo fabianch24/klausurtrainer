@@ -22,11 +22,14 @@ function saetzeProMuskel(ab) {
   return { n, quellen };
 }
 function muskelBalken(n, quellen) {
-  const max = Math.max(12, ...Object.values(n));
-  return h("div", { class: "muskel-liste", "data-k": "muskel-balken" }, MUSKELN.map(([k, name]) => h("div", { class: "muskel-zeile", title: quellen[k] ? [...quellen[k]].join(", ") : null },
-    h("span", { class: "klein" }, name),
-    h("span", { class: "balken" }, h("i", { style: "width:" + Math.min(100, (n[k] / max) * 100).toFixed(1) + "%" }), h("b", { class: "marke", style: "left:" + ((10 / max) * 100).toFixed(1) + "%" })),
-    h("span", { class: "klein zahl fett" }, kgText(Math.round(n[k] * 2) / 2)))));
+  // Richtwert je Muskel als Band (ab 2.3, Fabian: „für verschiedene Muskelgruppen ist eine andere Zahl an Sätzen sinnvoll“)
+  const max = Math.max(22, ...Object.values(n));
+  return h("div", { class: "muskel-liste", "data-k": "muskel-balken" }, MUSKELN.map(([k, name]) => { const [a, b] = RICHTWERT[k] || [10, 20];
+    return h("div", { class: "muskel-zeile", "data-k": "muskel-" + k, title: (quellen[k] ? [...quellen[k]].join(", ") + ". " : "") + "Richtwert " + a + " bis " + b + " Sätze pro Woche" },
+      h("span", { class: "klein" }, name),
+      h("span", { class: "balken" }, h("i", { style: "width:" + Math.min(100, (n[k] / max) * 100).toFixed(1) + "%" }), h("b", { class: "band", style: "left:" + (a / max * 100).toFixed(1) + "%;width:" + ((b - a) / max * 100).toFixed(1) + "%" })),
+      h("span", { class: "klein zahl" }, h("span", { class: "fett" }, kgText(Math.round(n[k] * 2) / 2)), h("span", { class: "leise" }, " / " + a + "–" + b))); }),
+    h("p", { class: "mini leise" }, "Striche: Richtwert pro Woche aus Studien (meist 10 bis 20 Sätze, Schoenfeld 2017, Baz-Valle 2022). Hilfsmuskeln zählen halb."));
 }
 function wochenVerlauf(anzahl) {
   const d = montag(jetzt()), wochen = [];

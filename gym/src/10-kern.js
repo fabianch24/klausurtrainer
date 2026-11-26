@@ -75,7 +75,16 @@ const VORLAGEN_START = [
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
   ["start-beine", "Beine", [["kniebeugen", 3, 6, 180], ["rdl", 3, 8, 120], ["beinpresse", 3, 10, 90], ["beinbeuger", 3, 12, 60], ["waden", 3, 15, 60]]],
 ];
-const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true };
+const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true };
+// Pause je Übung (ab 2.3, Fabian): große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15. Grundlage: Bei Grundübungen
+// bringen längere Pausen (etwa 2 bis 3 Minuten) mehr Kraft und Muskelaufbau als 1 Minute (Schoenfeld et al. 2016; Grgic et al. 2017).
+const GRUND_GROSS = new Set(["kreuzheben", "kniebeugen", "frontkniebeugen", "beinpresse", "rdl", "kh-rdl", "bankdruecken", "schraegbank", "lh-rudern", "hipthrust", "bulgarisch", "tbar"]);
+const GRUND = new Set([...GRUND_GROSS, "kh-bank", "kh-schraeg", "brustpresse", "dips", "liegestuetze", "klimmzuege", "latziehen", "kabelrudern", "kh-rudern", "ausfall", "goblet", "schulterdruecken", "kh-schulter", "arnold", "enges-bank"]);
+const pauseFuer = (u) => S.db.einst.pauseAuto === false || !UEBUNGEN[u] ? S.db.einst.pause || 90 : GRUND_GROSS.has(u) ? 150 : GRUND.has(u) ? 120 : 75;
+const pauseVon = (x) => x.pause || pauseFuer(x.u);
+// Richtwerte Arbeitssätze pro Muskel und Woche (ab 2.3): Studien sehen meist 10 bis 20 Sätze als guten Bereich (Schoenfeld, Ogborn & Krieger 2017;
+// Baz-Valle et al. 2022). Muskeln, die bei Grundübungen stark mitarbeiten (vordere Schulter, unterer Rücken), brauchen weniger eigene Sätze. Hilfsmuskeln zählen halb.
+const RICHTWERT = { brust: [10, 20], lat: [10, 20], oben: [8, 16], unten: [4, 10], sv: [4, 12], ss: [8, 20], sh: [6, 16], bizeps: [8, 16], trizeps: [8, 16], quad: [10, 20], ham: [8, 16], po: [8, 16], waden: [8, 16], bauch: [6, 16] };
 
 const S = { db: null, aktiv: null, ansicht: "training", para: {}, timer: null, nutzer: null, sync: "aus", fehler: null, wahl: null };
 function leereDb() {

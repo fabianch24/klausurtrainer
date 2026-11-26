@@ -37,12 +37,14 @@ function satzAbhaken(xi, si) {
     const neu = []; if (s.kg > r.kg) neu.push("Gewicht"); if (e1rm(s.kg, s.wdh) > r.e1rm + 0.01) neu.push("Maximum"); if (s.kg * s.wdh > r.satzVol) neu.push("Volumen");
     if (neu.length && hatteDaten && s.kg > 0) { s.rekord = neu; ton("rekord"); } else delete s.rekord;
   }
-  starteTimer(x.pause || S.db.einst.pause || 90);
+  starteTimer(pauseVon(x));
   S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false ? { xi, si } : null;
   sichern(); render();
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
 function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
+// Satzart in Worten wählen (ab 2.3, Fabian: „A, D, V“ war verwirrend)
+function satzArtSetzen(xi, si, art) { S.aktiv.uebungen[xi].saetze[si].art = art; S.dialog = null; sichern(); render(); }
 function artWechseln(xi, si) { const s = S.aktiv.uebungen[xi].saetze[si], f = ["n", "w", "d", "f"]; s.art = f[(f.indexOf(s.art || "n") + 1) % f.length]; sichern(); render(); }
 function uebungenDazu(ids) { for (const u of ids) S.aktiv.uebungen.push({ u, ziel: null, pause: null, saetze: [neuerSatz(), neuerSatz(), neuerSatz()] }); sichern(); render(); }
 function uebungWeg(xi) { S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }

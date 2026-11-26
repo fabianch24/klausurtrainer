@@ -74,8 +74,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!!(await p.$(k('rekord-0-0'))) && /Gewicht/.test(await p.textContent(k('rekord-0-0'))), 'Rekord wird sofort gefeiert');
     await p.click(k('vorher-0-1'));
     ok(await p.inputValue(k('kg-0-1')) === '60', '„Vorher“ übernimmt die Werte vom letzten Mal');
-    await p.click(k('art-0-2'));
-    ok((await p.textContent(k('art-0-2'))).trim() === 'A', 'Satz lässt sich als Aufwärmsatz markieren');
+    await p.click(k('art-0-2')); await p.click(k('satzart-w'));
+    ok((await p.textContent(k('artmarke-0-2'))).trim() === 'Aufwärmsatz' && (await p.textContent(k('art-0-2'))).trim() === '3', 'Satzart in Worten wählen (Aufwärmsatz), Nummer bleibt');
     // Übung hinzufügen, eigene Übung
     await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'hammer'); await p.click(k('wahl-hammercurls')); await p.click(k('wahl-los'));
     ok(await p.locator('.uebung').count() === 6, 'Übung über die Suche hinzugefügt');
