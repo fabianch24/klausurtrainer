@@ -126,7 +126,7 @@ function planEditor() {
 function stundenplanTeil() {
   const roh = S.tag.daten && S.tag.daten.stundenplan, p = planDaten(), heute = lokalerTag(jetzt());
   const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis), woche = [];
-  for (let i = 0; i < 7; i++) { const k = lokalerTag(jetzt() + i * 864e5); if (planAm(k).length && (!naechste || k !== naechste.key)) woche.push(k); }
+  for (let i = 0; i < 7; i++) { const k = lokalerTag(jetzt() + i * 864e5); if (planAm(k).some((e) => planMs(k, e.bis) > jetzt()) && (!naechste || k !== naechste.key)) woche.push(k); }
   const inhalt = S.tag.planEdit ? planEditor()
     : teilFehler(roh) ? h("p", { class: "fehler klein" }, "Stundenplan nicht lesbar.")
     : !p ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
@@ -288,5 +288,5 @@ function tagKarte() {
       h("span", { class: "fett" }, "Mein Tag"),
       ab ? h("span", { class: "klein" + (fristTage(ab.faellig) < 0 ? " fehler" : ""), "data-k": "tag-karte-abgabe" }, h("span", { class: "fett" }, "Abgabe " + fristWann(ab) + ": "), umbrechbar(ab.titel) + " (" + fachAnzeige(ab.fach) + ")") : null,
       h("span", { class: "klein leise", "data-k": "tag-karte-plan" }, naechste ? tagName(naechste.key) + " " + naechste.von + ": " + umbrechbar(naechste.kurz || naechste.titel) + (naechste.ort ? " (" + umbrechbar(naechste.ort.split(",").pop().trim()) + ")" : "")
-        : S.tag.laedt && !d.stand ? "Lädt …" : S.tag.fehler && !d.stand ? S.tag.fehler : "Keine Veranstaltungen in den nächsten Tagen")));
+        : planDaten() ? "Keine Veranstaltungen in den nächsten Wochen" : S.tag.fehler && !S.tag.laedt ? S.tag.fehler : "Stundenplan lädt …")));
 }
