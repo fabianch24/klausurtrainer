@@ -57,7 +57,7 @@ jobs:
           python3 gym/bauen.py
           node gym/tests/gym_test.js
       - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
-        if: env.NETLIFY_AUTH_TOKEN != ''
+        if: env.NETLIFY_AUTH_TOKEN != '' && !contains(github.event.head_commit.message, '[entwurf]')
         working-directory: gym
         run: |
           set -e
@@ -68,7 +68,7 @@ jobs:
           echo "SEITE=$SEITE" >> "$GITHUB_ENV"
           npx --yes netlify-cli@27.16.1 deploy --prod --dir website --site "$ID" --message "GitHub ${GITHUB_SHA::7}"
       - name: Live prüfen
-        if: env.NETLIFY_AUTH_TOKEN != ''
+        if: env.NETLIFY_AUTH_TOKEN != '' && !contains(github.event.head_commit.message, '[entwurf]')
         run: |
           sleep 5
           curl -sf "https://$SEITE.netlify.app/" | grep -q "<title>Kraftbuch</title>"

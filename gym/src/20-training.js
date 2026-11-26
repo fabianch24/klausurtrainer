@@ -6,17 +6,19 @@ function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null,
-    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || null, pause: x.pause || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
+    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || null, bis: x.bis || null, pause: x.pause || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");
 }
 const nameNachZeit = (t) => { const h = new Date(t).getHours(); return h < 11 ? "Training am Morgen" : h < 17 ? "Training am Mittag" : "Training am Abend"; };
 // Vorschlag für einen Satz: nach einem fertigen Arbeitssatz dessen Gewicht, sonst die Empfehlung, sonst der gleiche Satz vom letzten Mal
 function vorschlag(x, i) {
-  const ohne = S.aktiv && S.aktiv.id, l = letzteMit(x.u, ohne), alt = l ? l.x.saetze.filter((s) => s.ok)[i] || null : null;
-  const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne), warm = x.saetze[i] && x.saetze[i].art === "w";
+  const ohne = S.aktiv && S.aktiv.id, l = letzteMit(x.u, ohne), warm = !!(x.saetze[i] && x.saetze[i].art === "w");
+  const nr = x.saetze.slice(0, i).filter((s) => (s.art === "w") === warm).length; // Aufwärm- und Arbeitssätze getrennt mit dem letzten Mal vergleichen
+  const alt = l ? l.x.saetze.filter((s) => s.ok && (s.art === "w") === warm)[nr] || null : null;
+  const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne);
   let kg = null, wdh = null;
-  if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt && alt.art !== "w" ? alt.wdh : oben.wdh; }
-  else if (!warm && emp && emp.kg != null && (!alt || alt.art !== "w")) { kg = emp.kg; wdh = x.ziel || (alt ? alt.wdh : null); }
+  if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh; }
+  else if (!warm && emp && emp.kg != null) { kg = emp.kg; wdh = emp.mehr && alt ? Math.min(alt.wdh + 1, x.bis || alt.wdh + 1) : emp.wdh || x.ziel || (alt ? alt.wdh : null); }
   else if (alt) { kg = alt.kg; wdh = alt.wdh; }
   else if (oben) { const vo = vorschlag(x, i - 1); kg = zahl(oben.kg); wdh = zahl(oben.wdh); if (!(kg >= 0)) kg = vo.kg; if (!(wdh > 0)) wdh = vo.wdh; }
   if (wdh == null && x.ziel) wdh = x.ziel;
@@ -24,7 +26,7 @@ function vorschlag(x, i) {
 }
 function satzAbhaken(xi, si) {
   const x = S.aktiv.uebungen[xi], s = x.saetze[si];
-  if (s.ok) { s.ok = false; delete s.rekord; sichern(); return render(); }
+  if (s.ok) { s.ok = false; delete s.rekord; S.rirFrage = null; sichern(); return render(); }
   const v = vorschlag(x, si), kg = s.kg != null && s.kg !== "" ? zahl(s.kg) : v.kg, wdh = s.wdh != null && s.wdh !== "" ? zahl(s.wdh) : v.wdh;
   if (!(kg >= 0) || !(wdh > 0)) { S.hinweis = "Trag erst Gewicht und Wiederholungen ein."; return render(); }
   s.kg = kg; s.wdh = wdh; s.ok = true;
@@ -36,6 +38,7 @@ function satzAbhaken(xi, si) {
     if (neu.length && hatteDaten && s.kg > 0) { s.rekord = neu; ton("rekord"); } else delete s.rekord;
   }
   starteTimer(x.pause || S.db.einst.pause || 90);
+  S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false ? { xi, si } : null;
   sichern(); render();
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
@@ -47,10 +50,11 @@ function uebungSchieben(xi, d) { const a = S.aktiv.uebungen, j = xi + d; if (j <
 function trainingVerwerfen() { S.aktiv = null; stoppeTimer(); S.dialog = null; sichern(); render(); }
 function trainingBeenden() {
   const tr = S.aktiv; if (!tr) return;
-  tr.uebungen = tr.uebungen.map((x) => ({ ...x, saetze: x.saetze.filter((s) => s.ok).map(({ kg, wdh, art, rekord }) => ({ kg, wdh, art: art || "n", ok: true, ...(rekord ? { rekord } : {}) })) })).filter((x) => x.saetze.length);
+  tr.uebungen = tr.uebungen.map((x) => ({ ...x, saetze: x.saetze.filter((s) => s.ok).map(({ kg, wdh, art, rekord, rir }) => ({ kg, wdh, art: art || "n", ok: true, ...(rekord ? { rekord } : {}), ...(rir != null ? { rir } : {}) })) })).filter((x) => x.saetze.length);
   if (!tr.uebungen.length) { S.dialog = null; S.hinweis = "Noch kein Satz abgehakt. Hake erst Sätze ab oder verwirf das Training."; return render(); }
   tr.ende = jetzt(); tr.t = jetzt();
-  S.db.trainings[tr.id] = tr; S.aktiv = null; stoppeTimer();
+  S.db.trainings[tr.id] = tr; S.aktiv = null; stoppeTimer(); S.rirFrage = null;
+  const P = S.db.plan; if (P && !P.weg && tr.vorlage && (P.tage || []).includes(tr.vorlage)) { P.naechster = (P.tage.indexOf(tr.vorlage) + 1) % P.tage.length; P.t = jetzt(); }
   S.dialog = { art: "fertig", id: tr.id };
   sichern("t-" + monatVon(tr.start)); render();
 }
@@ -59,6 +63,32 @@ function alsVorlage(tr) {
   S.db.vorlagen[id] = { id, name: tr.name, t: jetzt(), uebungen: tr.uebungen.map((x) => ({ u: x.u, saetze: x.saetze.filter((s) => s.art !== "w").length || x.saetze.length, ziel: x.ziel || Math.max(...x.saetze.map((s) => s.wdh || 0)) || 8, pause: x.pause || null })) };
   sichern(); S.hinweis = "Als Vorlage „" + tr.name + "“ gespeichert."; render();
 }
+// Arbeitsgewicht einer Übung: erster offener Arbeitssatz (eingetragen oder Vorschlag), sonst der letzte fertige
+function arbeitsGewicht(x) {
+  const i = x.saetze.findIndex((s) => s.art !== "w" && !s.ok);
+  if (i >= 0) { const k = zahl(x.saetze[i].kg); return k >= 0 ? k : vorschlag(x, i).kg; }
+  const fertig = x.saetze.filter((s) => s.ok && s.art !== "w"); return fertig.length ? fertig[fertig.length - 1].kg : null;
+}
+// Aufwärmsätze vor den Arbeitssätzen: etwa 40, 60 und 80 Prozent (bei leichten Gewichten 50 und 75 Prozent), gerundet
+function aufwaermen(xi) {
+  const x = S.aktiv.uebungen[xi], w = arbeitsGewicht(x), g = uebung(x.u).geraet;
+  if (!(w > 0)) { S.hinweis = "Trag zuerst das Arbeitsgewicht ein, dann rechnet das Kraftbuch die Aufwärmsätze aus."; return; }
+  const schritt = g === "kh" ? 2 : 2.5, min = g === "lh" ? S.db.einst.stange || 20 : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
+  const stufen = (w >= 60 ? [[0.4, 8], [0.6, 5], [0.8, 3]] : [[0.5, 8], [0.75, 4]]).map(([p, wdh]) => ({ kg: rund(w * p), wdh, art: "w", ok: false }))
+    .filter((s, i, a) => s.kg < w && (!i || s.kg > a[i - 1].kg));
+  x.saetze = [...x.saetze.filter((s) => s.art === "w" && s.ok), ...stufen, ...x.saetze.filter((s) => s.art !== "w")];
+  S.hinweis = stufen.length + " Aufwärmsätze eingefügt."; sichern();
+}
+// Scheibenrechner: welche Scheiben auf jede Seite der Stange
+const SCHEIBEN = [25, 20, 15, 10, 5, 2.5, 1.25];
+function scheibenFuer(kg) {
+  const stange = S.db.einst.stange || 20; let rest = Math.round(((kg - stange) / 2) * 100) / 100;
+  if (!(rest >= 0)) return null;
+  const seite = []; for (const p of SCHEIBEN) while (rest >= p - 0.001) { seite.push(p); rest = Math.round((rest - p) * 100) / 100; }
+  return { stange, seite, rest: Math.round(rest * 200) / 100 };
+}
+function tauschen(xi, u) { const x = S.aktiv.uebungen[xi]; x.u = u; for (const s of x.saetze) if (!s.ok) { s.kg = null; s.wdh = null; } S.hinweis = "Getauscht gegen " + uebung(u).name + "."; sichern(); }
+function reserveSetzen(xi, si, r) { const s = S.aktiv.uebungen[xi].saetze[si]; if (s) s.rir = r; S.rirFrage = null; sichern(); render(); }
 function trainingLoeschen(id) { S.db.trainings[id] = { id, weg: true, t: jetzt(), start: S.db.trainings[id].start }; sichern("t-" + monatVon(S.db.trainings[id].start)); zeige("verlauf"); }
 
 /* Pausentimer: rechnet mit der Endzeit, stimmt also auch nach dem Sperren des Handys */

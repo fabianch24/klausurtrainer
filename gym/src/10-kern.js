@@ -49,19 +49,39 @@ const UEBUNGEN = Object.fromEntries([
   ["kabelcurls", "Bizepscurls am Kabel", "Arme", "ka"], ["trizeps-kabel", "Trizepsdrücken am Kabel", "Arme", "ka"], ["stirndruecken", "Stirndrücken", "Arme", "lh"],
   ["trizeps-ueberkopf", "Trizepsstrecken über Kopf", "Arme", "kh"], ["enges-bank", "Enges Bankdrücken", "Arme", "lh"],
   ["crunches", "Crunches", "Bauch", "kg"], ["beinheben", "Hängendes Beinheben", "Bauch", "kg"], ["kabelcrunch", "Kabel-Crunch", "Bauch", "ka"], ["abroller", "Ab-Roller", "Bauch", "kg"],
+  ["kh-rdl", "Rumänisches Kreuzheben mit Kurzhanteln", "Beine", "kh"], ["vorgebeugt-seitheben", "Vorgebeugtes Seitheben", "Schultern", "kh"], ["kh-waden", "Wadenheben mit Kurzhanteln", "Beine", "kh"],
 ].map(([id, name, gruppe, geraet]) => [id, { id, name, gruppe, geraet }]));
+/* Muskeln für „Sätze pro Muskel“: Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben */
+const MUSKELN = [["brust", "Brust"], ["lat", "Breiter Rücken"], ["oben", "Oberer Rücken"], ["unten", "Unterer Rücken"], ["sv", "Vordere Schulter"], ["ss", "Seitliche Schulter"], ["sh", "Hintere Schulter"],
+  ["bizeps", "Bizeps"], ["trizeps", "Trizeps"], ["quad", "Vorderer Oberschenkel"], ["ham", "Hinterer Oberschenkel"], ["po", "Gesäß"], ["waden", "Waden"], ["bauch", "Bauch"]];
+const MUSKEL_NAME = Object.fromEntries(MUSKELN);
+const MUSKEL_VON = {
+  bankdruecken: "brust|trizeps sv", schraegbank: "brust sv|trizeps", "kh-bank": "brust|trizeps sv", "kh-schraeg": "brust sv|trizeps", butterfly: "brust|sv", crossover: "brust|sv",
+  brustpresse: "brust|trizeps sv", dips: "brust trizeps|sv", liegestuetze: "brust|trizeps sv", kreuzheben: "po ham unten|quad oben", "lh-rudern": "lat oben|sh bizeps unten",
+  klimmzuege: "lat|bizeps oben", latziehen: "lat|bizeps oben", kabelrudern: "oben lat|bizeps sh", "kh-rudern": "lat oben|bizeps sh", tbar: "oben lat|bizeps sh", hyperext: "unten po|ham",
+  facepull: "sh oben|", kniebeugen: "quad po|unten", frontkniebeugen: "quad|po oben", beinpresse: "quad po|", rdl: "ham po|unten", "kh-rdl": "ham po|unten", ausfall: "quad po|ham",
+  bulgarisch: "quad po|ham", beinstrecker: "quad|", beinbeuger: "ham|", hipthrust: "po|ham", waden: "waden|", "kh-waden": "waden|", goblet: "quad po|",
+  schulterdruecken: "sv|trizeps ss", "kh-schulter": "sv|trizeps ss", seitheben: "ss|", "seitheben-kabel": "ss|", "reverse-fly": "sh|oben", "vorgebeugt-seitheben": "sh|oben", arnold: "sv ss|trizeps",
+  "lh-curls": "bizeps|", "kh-curls": "bizeps|", hammercurls: "bizeps|", kabelcurls: "bizeps|", "trizeps-kabel": "trizeps|", stirndruecken: "trizeps|", "trizeps-ueberkopf": "trizeps|",
+  "enges-bank": "trizeps brust|sv", crunches: "bauch|", beinheben: "bauch|", kabelcrunch: "bauch|", abroller: "bauch|lat",
+};
+const GRUPPE_MUSKELN = { Brust: "brust|trizeps sv", "Rücken": "lat oben|bizeps", Beine: "quad po|ham", Schultern: "sv ss|trizeps", Arme: "bizeps trizeps|", Bauch: "bauch|" };
+function muskelnVon(uid) { const m = (MUSKEL_VON[uid] || GRUPPE_MUSKELN[uebung(uid).gruppe] || "|").split("|"); return { haupt: m[0].split(" ").filter(Boolean), hilf: (m[1] || "").split(" ").filter(Boolean) }; }
+// Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
+const BILDER = {};
+const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + "-1.webp"] : null);
 const VORLAGEN_START = [
   ["start-push", "Push", [["bankdruecken", 3, 8, 150], ["schulterdruecken", 3, 8, 120], ["kh-schraeg", 3, 10, 90], ["seitheben", 3, 12, 60], ["trizeps-kabel", 3, 12, 60]]],
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
   ["start-beine", "Beine", [["kniebeugen", 3, 6, 180], ["rdl", 3, 8, 120], ["beinpresse", 3, 10, 90], ["beinbeuger", 3, 12, 60], ["waden", 3, 15, 60]]],
 ];
-const EINST_START = { pause: 90, schritt: 2.5 };
+const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true };
 
 const S = { db: null, aktiv: null, ansicht: "training", para: {}, timer: null, nutzer: null, sync: "aus", fehler: null, wahl: null };
 function leereDb() {
   const vorlagen = {};
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
-  return { v: 1, uebungen: {}, vorlagen, trainings: {}, einst: { ...EINST_START, t: 0 } };
+  return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
 const uebung = (id) => UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" };
 const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg)].sort((a, b) => a.name.localeCompare(b.name, "de"));
@@ -101,15 +121,17 @@ function verlaufUebung(uid) {
 // Steigerung (doppelte Progression): Beim letzten Mal alle Arbeitssätze mit mindestens der Zielzahl geschafft → Gewicht erhöhen.
 function empfehlung(x, ohne) {
   const l = letzteMit(x.u, ohne); if (!l) return null;
-  const ziel = x.ziel || l.x.ziel, arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
+  const ziel = x.ziel || l.x.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || 0), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
   if (!ziel || !arbeit.length) return null;
-  const top = Math.max(...arbeit.map((s) => s.kg)), geraet = uebung(x.u).geraet;
-  if (arbeit.every((s) => s.wdh >= ziel)) {
-    if (geraet === "kg" && top === 0) return { text: "Letztes Mal alle Sätze geschafft. Heute 1 bis 2 Wiederholungen mehr.", kg: null };
-    const schritt = geraet === "kh" ? 2 : S.db.einst.schritt || 2.5;
-    return { text: "Letztes Mal alle Sätze mit " + ziel + " geschafft. Heute " + kgText(top + schritt) + " kg probieren.", kg: top + schritt };
+  const top = Math.max(...arbeit.map((s) => s.kg)), geraet = uebung(x.u).geraet, bereich = bis > ziel ? ziel + " bis " + bis : String(ziel);
+  if (arbeit.every((s) => s.wdh >= bis)) {
+    if (geraet === "kg" && top === 0) return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft. Heute 1 bis 2 Wiederholungen mehr.", kg: null };
+    const rir = arbeit.map((s) => s.rir).filter((r) => r != null), leicht = rir.length > 0 && rir.reduce((a, b) => a + b, 0) / rir.length >= 3;
+    const schritt = (geraet === "kh" ? 2 : S.db.einst.schritt || 2.5) * (leicht ? 2 : 1);
+    return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft" + (leicht ? " und noch Luft gehabt" : "") + ". Heute " + kgText(top + schritt) + " kg probieren" + (bis > ziel ? ", Ziel " + bereich + " Wiederholungen." : "."), kg: top + schritt, wdh: ziel };
   }
-  return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg, bis alle Sätze " + ziel + " Wiederholungen haben.", kg: top };
+  if (bis > ziel && arbeit.every((s) => s.wdh >= ziel)) return { text: "Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr. Wenn alle Sätze " + bis + " haben, geht es hoch.", kg: top, mehr: true };
+  return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg, bis alle Sätze " + bereich + " Wiederholungen haben.", kg: top };
 }
 
 /* Speichern: im Browser sofort, online (wenn angemeldet) kurz danach */
@@ -158,7 +180,8 @@ async function abgleich() {
   S.sync = "laeuft"; render();
   try {
     const stamm = await FB.fs.getDoc(dok("stamm")), r = stamm.exists() ? stamm.data() : {};
-    S.db.uebungen = mische(S.db.uebungen, r.uebungen); S.db.vorlagen = mische(S.db.vorlagen, r.vorlagen);
+    S.db.uebungen = mische(S.db.uebungen, r.uebungen); S.db.vorlagen = mische(S.db.vorlagen, r.vorlagen); S.db.koerper = mische(S.db.koerper || {}, r.koerper);
+    if (r.plan && (r.plan.t || 0) > ((S.db.plan || {}).t || 0)) S.db.plan = r.plan;
     if (r.einst && (r.einst.t || 0) > (S.db.einst.t || 0)) S.db.einst = r.einst;
     const monate = new Set([...(r.monate || []), ...Object.values(S.db.trainings).map((x) => monatVon(x.start))]);
     for (const m of monate) {
@@ -177,7 +200,7 @@ async function hochladen(imAbgleich) {
   const offen = [...S.offen]; S.offen.clear();
   try {
     for (const name of offen) {
-      if (name === "stamm") await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], t: jetzt() }));
+      if (name === "stamm") await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], t: jetzt() }));
       else { const m = name.slice(2); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t: jetzt() })); }
     }
     if (!imAbgleich) { S.sync = "ok"; render(); }
