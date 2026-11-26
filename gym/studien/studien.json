@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26T11:42:09.076Z",
+ "stand": "2026-11-26T11:57:21.240Z",
  "gesucht": "2026-11-26T11:07:59.811Z",
  "eintraege": [
   {
@@ -147,7 +147,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "neuVersuche": 1
+   "neuVersuche": 2
   },
   {
    "pmid": "33497853",
@@ -189,7 +189,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "neuVersuche": 1
+   "neuVersuche": 2
   },
   {
    "pmid": "34170576",
@@ -210,7 +210,28 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 1
+   "neuVersuche": 2
+  },
+  {
+   "pmid": "28486337",
+   "doi": "10.1519/JSC.0000000000001983",
+   "titel": "Hypertrophic Effects of Concentric vs. Eccentric Muscle Actions: A Systematic Review and Meta-analysis.",
+   "autoren": "Schoenfeld BJ, Ogborn DI, Vigotsky AD u. a.",
+   "jahr": 2017,
+   "journal": "J Strength Cond Res",
+   "art": "Systematisches Review",
+   "thema": "tempo",
+   "kern": true,
+   "kurz": "Exzentrische Bewegungen führen zu etwas mehr Muskelwachstum als konzentrische, jedoch kein klarer Unterschied.",
+   "ergebnis": "Untersucht wurden randomisierte kontrollierte Studien, die konventionelles Krafttraining mit rein konzentrischen bzw. rein exzentrischen Muskelaktionen verglichen haben. 15 Studien erfüllten die Einschlusskriterien. Der durchschnittliche Zuwachs an Muskelmasse lag bei exzentrischen Aktionen bei etwa 10,0 % und bei konzentrischen bei etwa 6,8 %. Der Unterschied war nicht eindeutig größer.",
+   "praxis": "Baue in deinem Training sowohl die exzentrische als auch die konzentrische Phase ein, weil beide das Muskelwachstum unterstützen.",
+   "grenzen": "",
+   "studien": 15,
+   "teilnehmer": null,
+   "aufgenommen": "2026-11-26",
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "25601394",
@@ -231,7 +252,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 1
+   "neuVersuche": 2
   },
   {
    "pmid": "37582807",
@@ -495,10 +516,6 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (im Abstract kommen diese vor, aber in der deutschen Zusammenfassung wurde 'Sätze' verwendet, jedoch enthält die Zusammenfassung den englischen Fachbegriff nicht, prüfe auf verbotene Begriffe wie p-Wert etc.: 'Effektstärke' …"
   },
-  "28486337": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Hypertrophie' bzw. 'Hypertrophie-orientiert' bzw. 'Hypertrophy' kommt im Abstract vor, aber in der Zusammenfassung wird der englische Begriff 'Hypertrophic' im Titel genutzt (hier: 'Hypertrophie' ist ein englisches/griechisches Fachwort, das im Deutschen oft vermieden …"
-  },
   "28755103": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts \"Set\" bzw. \"Sätze\"; Verwendung von Statistikbegriffen (p-Wert, Effektstärke, Konfidenzintervall etc. sind zwar nicht wörtlich als Formel drin, aber \"Sätze\" und \"Effekte\" grenzen daran - hier aber primär: \"Set\" / \"Sätze\" als englischer …"
@@ -508,20 +525,20 @@
    "grund": "Prüfung nicht bestanden: Statistikbegriff 'signifikant' bzw. sinngemäße Verwendung im Abstract (wird in den Regeln explizit genannt)"
   },
   "29527137": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe (p-Wert, Effektstärke, Konfidenzintervall, posterior, signifikant) oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (hier: SMD / standardisierte Mittelwertdifferenz oder p-Werte nicht genannt, aber „signifikant“ in der Zusammenfassung? Nein, aber „gesunde Erwachsene“ steht …"
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe im Abstract wurden vermieden, aber die Zusammenfassung enthält keine verbotenen Begriffe. Allerdings enthält sie unerlaubte Angaben, die nicht im Abstract stehen: „kleinen, aber klaren Anstieg“ (im Abstract steht SMD = 0.20/0.17); Enthält Tipp, der so direkt nicht aus dem …"
   },
   "34623696": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Das Wort 'deutlich' ist eine unerlaubte Bewertung im Zusammenhang mit Statistikbegriffen (signifikant/p-Wert), auch wenn 'signifikant' hier durch 'deutlich' umschrieben wurde, oder es geht über den Abstract hinaus."
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Verwendung des Statistikbegriffs „effektstärke“ bzw. des Symbols „-0,5“ (Abkürzung/Statistikbegriff im Text); Verwendung des englischen Fachworts „Gruppen“ bzw. des Kontextes"
   },
   "37523092": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Set' wird in der Zusammenfassung verwendet ('Drop-Sätze', 'herkömmliche Sätze')."
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Set“ in der Zusammenfassung; Statistikbegriffe oder verbotene Wörter (wobei „Set“ explizit genannt wurde)"
   },
   "40028215": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / Prozent-Veränderung Missinterpretation; Überschreitung des Abstracts bei 'Das Intervall schloss sowohl leichte Vorteile als auch leichte Nachteile ein' und 'kein entscheidender Unterschied'"
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Hypertrophie' wird verwendet.; Statistikbegriffe (oder deren Abkürzungen) sind im Abstract vorhanden, aber in der Zusammenfassung nicht direkt beanstandet – jedoch enthält die Zusammenfassung den englischen Begriff 'Intervention' (Krafttrainings-Intervention), was aber …"
   }
  },
  "abgelehnt": {}
