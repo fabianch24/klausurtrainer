@@ -69,7 +69,7 @@ const GRUPPE_MUSKELN = { Brust: "brust|trizeps sv", "Rücken": "lat oben|bizeps"
 function muskelnVon(uid) { const m = (MUSKEL_VON[uid] || GRUPPE_MUSKELN[uebung(uid).gruppe] || "|").split("|"); return { haupt: m[0].split(" ").filter(Boolean), hilf: (m[1] || "").split(" ").filter(Boolean) }; }
 // Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
 const BILDER = {};
-const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + "-1.webp"] : null);
+const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + "-1.webp", "bilder/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
 const VORLAGEN_START = [
   ["start-push", "Push", [["bankdruecken", 3, 8, 150], ["schulterdruecken", 3, 8, 120], ["kh-schraeg", 3, 10, 90], ["seitheben", 3, 12, 60], ["trizeps-kabel", 3, 12, 60]]],
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],

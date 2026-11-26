@@ -1,8 +1,8 @@
 # Baut das Kraftbuch (eigene Website, Gym-Tagebuch) nach gym/website.
 # Aufruf: python3 gym/bauen.py    (braucht Pillow für die App-Symbole)
-# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, studien.json, _headers, Symbole und die Firebase-Bausteine.
-import glob, hashlib, json, os, shutil
-from PIL import Image, ImageDraw
+# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, studien.json, _headers, Symbole, Übungsfotos und die Firebase-Bausteine.
+import glob, hashlib, json, os, shutil, urllib.parse, urllib.request
+from PIL import Image, ImageDraw, ImageOps
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(HIER)
@@ -27,6 +27,33 @@ def symbol(groesse):
     return bild.resize((groesse, groesse), Image.LANCZOS)
 
 
+def bilder():
+    # Übungsfotos (gym/bilder.json): laden (mit Zwischenspeicher), prüfen, als WebP speichern. Was fehlt, zeigt die App als Symbol.
+    cfg = json.load(open(os.path.join(HIER, "bilder.json"), encoding="utf-8"))
+    cache, aus, da = os.path.join(HIER, ".cache", "bilder"), os.path.join(ZIEL, "bilder"), {}
+    os.makedirs(cache, exist_ok=True); os.makedirs(aus, exist_ok=True)
+    for uid, ordner in cfg["zuordnung"].items():
+        ok = True
+        for n in (0, 1):
+            roh = os.path.join(cache, f"{uid}-{n}.jpg")
+            if not os.path.exists(roh):
+                try:
+                    with urllib.request.urlopen(cfg["quelle"] + urllib.parse.quote(ordner) + f"/{n}.jpg", timeout=30) as r: daten = r.read(5_000_000)
+                    open(roh, "wb").write(daten)
+                except Exception as e:
+                    print("Foto fehlt:", uid, n, e); ok = False; continue
+            try:
+                with Image.open(roh) as b: b.verify()
+                b = Image.open(roh).convert("RGB")
+                if not (100 <= b.width <= 4000 and 100 <= b.height <= 4000): raise ValueError("unpassende Größe")
+                if n == 0: ImageOps.fit(b, (112, 112), Image.LANCZOS).save(os.path.join(aus, f"{uid}-k.webp"), "WEBP", quality=70, method=5)
+                b.thumbnail((720, 720), Image.LANCZOS); b.save(os.path.join(aus, f"{uid}-{n}.webp"), "WEBP", quality=70, method=5)
+            except Exception as e:
+                print("Foto unbrauchbar:", uid, n, e); ok = False
+        if ok: da[uid] = 1
+    return da
+
+
 def main():
     if os.path.isdir(ZIEL):
         shutil.rmtree(ZIEL)
@@ -36,7 +63,8 @@ def main():
     app = "\n".join(open(f, encoding="utf-8").read() for f in sorted(glob.glob(os.path.join(src, "[0-9][0-9]-*.js"))))
     rumpf = open(os.path.join(src, "rumpf.html"), encoding="utf-8").read()
     html = rumpf.replace("/*STIL*/", stil).replace("/*APP*/", app)
-    assert "/*APP*/" not in html and "/*STIL*/" not in html
+    assert "/*APP*/" not in html and "/*STIL*/" not in html and html.count("const BILDER = {};") == 1
+    html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(bilder()) + ";")
     open(os.path.join(ZIEL, "index.html"), "w", encoding="utf-8").write(html)
     for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js"):
         shutil.copy(os.path.join(WURZEL, "src", "firebase", f), os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f))
@@ -64,7 +92,7 @@ self.addEventListener("activate", (e) => {{ e.waitUntil(caches.keys().then((ks) 
 self.addEventListener("fetch", (e) => {{
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  if (u.pathname.includes("/firebase/") || u.pathname.endsWith(".png")) {{ e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request))); return; }}
+  if (u.pathname.includes("/firebase/") || /\\.(png|webp)$/.test(u.pathname)) {{ e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request))); return; }}
   e.respondWith(fetch(e.request).then((r) => {{ if (r.ok) {{ const k = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, k)); }} return r; }}).catch(() => caches.match(e.request).then((r) => r || caches.match("./"))));
 }});
 """
@@ -86,6 +114,8 @@ self.addEventListener("fetch", (e) => {{
   Cache-Control: no-cache
 /firebase/*
   Cache-Control: public, max-age=31536000, immutable
+/bilder/*
+  Cache-Control: public, max-age=2592000
 """)
     print("Kraftbuch gebaut:", ", ".join(sorted(os.path.relpath(p, ZIEL) for p in glob.glob(os.path.join(ZIEL, "**", "*"), recursive=True) if os.path.isfile(p))), "· App", round(len(html) / 1024), "KB")
 

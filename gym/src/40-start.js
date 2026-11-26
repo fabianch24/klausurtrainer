@@ -1,5 +1,5 @@
 /* ---------- Start ---------- */
-const VERSION = "2.0";
+const VERSION = "2.1";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
@@ -14,4 +14,4 @@ if (!window.__kb_test) {
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { tick(); if (S.nutzer && S.sync !== "laeuft") abgleich(); } });
-window.__kb = { S, render, zeige, rekorde, empfehlung, vorschlag, mische, planErstellen, planMuskeln, muskelnVon, scheibenFuer, gewichtTrend, arbeitsGewicht }; // für die Tests
+window.__kb = { S, render, zeige, rekorde, empfehlung, vorschlag, mische, planErstellen, planMuskeln, muskelnVon, scheibenFuer, gewichtTrend, arbeitsGewicht, bilder: BILDER }; // für die Tests

@@ -60,7 +60,7 @@ const farbeVon = (v) => v.farbe || (Array.from(String(v.id)).reduce((a, c) => a 
 // Dauer grob: je Satz etwa 45 Sekunden Arbeit plus die Pause
 const dauerSchaetzung = (v) => { const sek = v.uebungen.reduce((a, x) => a + (x.saetze || 3) * (45 + (x.pause || S.db.einst.pause || 90)), 0); return "etwa " + Math.max(10, Math.round(sek / 300) * 5) + " Minuten"; };
 const aktiverPlan = () => (S.db.plan && !S.db.plan.weg && S.db.plan.tage && S.db.plan.tage.length ? S.db.plan : null);
-const daumen = (uid) => { const b = bildVon(uid); return b ? h("img", { class: "daumen", src: b[0], alt: "", loading: "lazy" }) : h("span", { class: "daumen ohne", "aria-hidden": "true" }, ic("hantel")); };
+const daumen = (uid) => { const b = bildVon(uid); return b ? h("img", { class: "daumen", src: b[2], alt: "", loading: "lazy" }) : h("span", { class: "daumen ohne", "aria-hidden": "true" }, ic("hantel")); };
 const zielText = (x) => [x.ziel ? (x.bis > x.ziel ? x.ziel + " bis " + x.bis : x.ziel) + " Wiederholungen" : null, "Pause " + uhr(x.pause || S.db.einst.pause || 90)].filter(Boolean).join(" · ");
 function wochenText() {
   const ab = jetzt() - ((new Date().getDay() + 6) % 7) * 86400000 - (jetzt() % 86400000), n = trainingsNeu().filter((x) => x.start >= ab).length;
@@ -230,7 +230,7 @@ function viewMehr() {
       h("p", { class: "klein leise" }, "Speichert alle Trainings, Vorlagen und eigenen Übungen in einer Datei. Laden führt sie mit dem Stand hier zusammen."),
       h("div", { class: "zeile" }, knopf("Sicherung speichern", sicherungSpeichern, "export", "klein zweit"),
         h("label", { class: "knopf klein zweit", "data-k": "import" }, "Sicherung laden", h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: (e) => sicherungLaden(e.target.files[0]) })))),
-    h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION)];
+    h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Übungsfotos aus free-exercise-db (gemeinfrei)")];
 }
 function sicherungSpeichern() {
   const blob = new Blob([JSON.stringify(S.db, null, 1)], { type: "application/json" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Sicherung " + new Date().toISOString().slice(0, 10) + ".json" });
