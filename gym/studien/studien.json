@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26T11:57:21.240Z",
+ "stand": "2026-11-26T20:56:06.607Z",
  "gesucht": "2026-11-26T11:07:59.811Z",
  "eintraege": [
   {
@@ -147,7 +147,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "neuVersuche": 2
+   "neuVersuche": 3
   },
   {
    "pmid": "33497853",
@@ -177,19 +177,19 @@
    "autoren": "Singer A, Wolf M, Generoso L u. a.",
    "jahr": 2024,
    "journal": "Front Sports Act Living",
-   "art": "Metaanalyse",
+   "art": "Systematisches Review",
    "thema": "pausen",
    "kern": true,
-   "kurz": "Pausen von über 60 Sekunden zwischen den Sätzen bringen leichte Vorteile beim Muskelaufbau, ab 90 Sekunden gibt es kaum weitere Unterschiede.",
-   "ergebnis": "Untersucht wurde der Einfluss verschiedener Satzpausen auf das Muskelwachstum bei gesunden Erwachsenen anhand von 9 Studien mit 19 Messungen. Längere Pausen zeigten an Armen und Oberschenkeln leichte Tendenzen zu mehr Muskelaufbau im Vergleich zu kurzen Pausen. Insgesamt deuten die Daten auf einen kleinen Vorteil bei Pausen von mehr als 60 Sekunden hin, während Pausen über 90 Sekunden keinen nennenswerten Unterschied mehr zeigten.",
-   "praxis": "Mache zwischen deinen Trainingssätzen am besten mehr als 60 Sekunden Pause, um das Muskelwachstum optimal zu unterstützen. Mehr als 90 Sekunden Pause sind für den Muskelaufbau laut dieser Auswertung jedoch nicht zwingend nötig.",
-   "grenzen": "Die Ergebnisse wiesen eine erhebliche Heterogenität (Uneinheitlichkeit zwischen den Studienergebnissen) auf.",
+   "kurz": "Längere Pausen zwischen den Sätzen (>60 s) können das Muskelwachstum leicht verbessern, Unterschiede >90 s sind kaum spürbar.",
+   "ergebnis": "Die Übersicht untersuchte randomisierte Studien, die verschiedene Pausenlängen zwischen den Sätzen verglichen haben. Es wurden 9 Studien mit insgesamt 19 Messungen (Beine, Arme, ganzer Körper) einbezogen. Im Schnitt zeigte sich ein leichter Vorteil für Pausen von mehr als einer Minute, während Pausen über 90 s keinen klaren zusätzlichen Nutzen brachten. Das Training bis zum Muskelversagen beeinflusste den Zusammenhang zwischen Pausenlänge und Muskelwachstum nicht wesentlich.",
+   "praxis": "Lege zwischen den Sätzen mindestens eine Minute Pause ein, wenn du Muskelmasse aufbauen willst; längere Pausen bringen kaum mehr.\"",
+   "grenzen": "Die Studienergebnisse variierten stark, was die Aussagekraft einschränkt.",
    "studien": 9,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
-   "ki": "gemini-flash-latest",
-   "pruefer": "cloudflare/gpt-oss-120b",
-   "neuVersuche": 2
+   "ki": "groq/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "34170576",
@@ -210,7 +210,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 2
+   "neuVersuche": 3
   },
   {
    "pmid": "28486337",
@@ -252,7 +252,7 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 2
+   "neuVersuche": 3
   },
   {
    "pmid": "37582807",
@@ -537,8 +537,8 @@
    "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Set“ in der Zusammenfassung; Statistikbegriffe oder verbotene Wörter (wobei „Set“ explizit genannt wurde)"
   },
   "40028215": {
-   "versuche": 2,
-   "grund": "Prüfung nicht bestanden: Das englische Fachwort 'Hypertrophie' wird verwendet.; Statistikbegriffe (oder deren Abkürzungen) sind im Abstract vorhanden, aber in der Zusammenfassung nicht direkt beanstandet – jedoch enthält die Zusammenfassung den englischen Begriff 'Intervention' (Krafttrainings-Intervention), was aber …"
+   "versuche": 3,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: Verwendung des englischen Fachworts „Hypertrophie“ in der Praxis-Sektion.; Ein Tipp, der nicht aus dem Abstract folgt: Der Satz „Du kannst davon ausgehen, dass du als Frau...“ spricht den Leser direkt an (Du-Form) und formuliert …"
   }
  },
  "abgelehnt": {}
