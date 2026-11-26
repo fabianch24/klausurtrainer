@@ -1,6 +1,6 @@
 # Kraftbuch – Gym-Tagebuch (eigene Website)
 
-**Stand:** 26.11.2026 · Version 1.1 · Adresse: https://fabians-kraftbuch.netlify.app (legt der Ablauf `.github/workflows/gym.yml` beim ersten Mal selbst an) · Fabians Wunsch: „Gewichte im Gym eintragen, ähnlich wie die App Strong“, als ganz eigene Website.
+**Stand:** 26.11.2026 · Version 2.0 · Adresse: https://fabians-kraftbuch.netlify.app (legt der Ablauf `.github/workflows/gym.yml` beim ersten Mal selbst an) · Fabians Wunsch: „Gewichte im Gym eintragen, ähnlich wie die App Strong“, als ganz eigene Website.
 
 ## Was die App kann
 - **Training:** leer oder aus einer Vorlage starten (Push, Pull, Beine sind vorbereitet). Je Übung eine Satztabelle: Satz, Vorher (letztes Mal, Tippen übernimmt), kg, Wdh, Haken. Leere Felder zeigen einen Vorschlag (nach einem fertigen Satz dessen Gewicht, sonst die Empfehlung, sonst der gleiche Satz vom letzten Mal); ein Haken ohne Eingabe übernimmt ihn. Satzart durch Tippen auf die Nummer: normal, Aufwärmen (A, zählt nicht), Drop (D), bis zum Versagen (V).
@@ -10,6 +10,7 @@
 - **Verlauf** mit Dauer, Volumen und Rekorden, Training ansehen, nochmal so trainieren, als Vorlage speichern, löschen.
 - **Übungen:** 49 eingebaute (Gruppe, Gerät) und eigene; je Übung Rekorde, Kurve (Maximum, Gewicht, Volumen) und letzte Trainings.
 - **Mehr:** Google-Anmeldung, Standardpause, Gewichtssprung, Zahlen, Sicherung als Datei (speichern und laden, wird zusammengeführt).
+- **Ab 2.0 (nach dem Vorbild von MacroFactor, ohne Ernährung):** Gestaltung wie der Prüfungstrainer (Himmel mit wandernden Lichtern, Glaskarten, schwebende Reiterleiste, farbige Kacheln). **Plan erstellen** aus Ziel (Muskelaufbau, Kraft, beides), 2 bis 6 Tagen, 45 bis 90 Minuten, Erfahrung und Ausstattung (Fitnessstudio oder Kurzhanteln zu Hause): Ganzkörper, Ober- und Unterkörper oder Push, Pull, Beine mit Wiederholungsbereichen, Pausen und Sätzen pro Muskel und Woche; das nächste Training steht oben und rückt nach jedem Training weiter. **Wiederholungsbereiche** (zum Beispiel 8 bis 12): erst mehr Wiederholungen, wenn alle Sätze oben angekommen sind, mehr Gewicht. **Reserve** nach jedem Satz (wie viele Wiederholungen noch gegangen wären, abschaltbar), bei viel Reserve doppelter Gewichtssprung. **Übungsmenü** mit Wiederholungsbereich, Scheibenrechner (Farben der Hantelscheiben, Stange 20, 15 oder 10 kg), Aufwärmsätzen (etwa 40, 60, 80 Prozent) und Übung tauschen. **Fortschritt** statt Verlauf: Trainings dieser Woche, Wochen in Folge, Rekorde, Arbeitssätze pro Woche, Sätze pro Muskel (14 Muskeln, Hilfsmuskel halb), Kraftkurven, Körpergewicht mit geglättetem Trend, darunter der Verlauf.
 - **Studien (ab 1.1):** Metaanalysen zu Kraft und Muskelaufbau, verständlich auf Deutsch (Kernaussage, Ergebnis, „Für dein Training“, Grenzen, Link zu PubMed und Verlag), nach Thema und mit Suche. Wege aus „Mehr“ (Satzpausen, Trainingsvolumen mit Arbeitssätzen pro Muskelgruppe der letzten 7 Tage).
 
 ## Technik

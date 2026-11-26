@@ -23,7 +23,7 @@ const k = (x) => `[data-k="${x}"]`;
 const layout = (p) => p.evaluate(() => {
   const B = innerWidth, f = [];
   if (document.documentElement.scrollWidth > B + 1) f.push('Seite breiter als der Bildschirm (' + document.documentElement.scrollWidth + ')');
-  for (const el of document.querySelectorAll('button, input, h1, h2, h3, .karte, .satz, .timer, .hinweis')) {
+  for (const el of document.querySelectorAll('button, input, h1, h2, h3, .karte, .kachel, .satz, .timer, .hinweis, .tabs')) {
     if (el.closest('.chips')) continue; // Muskelgruppen scrollen absichtlich seitlich
     const r = el.getBoundingClientRect();
     if (r.width && (r.left < -1 || r.right > B + 1)) f.push((el.dataset.k || el.className || el.tagName) + ' ragt seitlich heraus');
@@ -52,6 +52,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     ok(await p.locator('.uebung').count() === 5 && await p.locator('[data-k^="satz-0-"]').count() === 3, 'Push startet mit 5 Übungen zu je 3 Sätzen');
     await satz(p, 0, 0, '60', '8');
+    ok(await p.isVisible(k('reserve-0-0')), 'Nach dem Haken fragt das Kraftbuch nach der Reserve');
+    await p.click(k('rir-0-0-2'));
+    ok(!(await p.$(k('reserve-0-0'))) && await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze[0].rir === 2), 'Reserve 2 gespeichert, Frage verschwindet');
     ok(!!(await p.$(k('timer'))) && /2:(2\d|30)/.test(await p.textContent(k('timer-zeit'))), 'Nach dem Haken läuft die Pause der Vorlage (2:30)');
     ok(await p.getAttribute(k('kg-0-1'), 'placeholder') === '60' && await p.getAttribute(k('wdh-0-1'), 'placeholder') === '8', 'Nächster Satz schlägt 60 × 8 vor');
     ok(await p.getAttribute(k('kg-0-2'), 'placeholder') === '60', 'Auch der übernächste Satz schlägt 60 kg vor');
@@ -77,20 +80,28 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'hammer'); await p.click(k('wahl-hammercurls')); await p.click(k('wahl-los'));
     ok(await p.locator('.uebung').count() === 6, 'Übung über die Suche hinzugefügt');
     await beenden(p); await p.click(k('fertig-zu'));
-    await p.click(k('tab-verlauf'));
+    await p.click(k('tab-fortschritt'));
+    ok(/2/.test(await p.textContent('.kennzahl')) && !!(await p.$('svg.saeulen')), 'Fortschritt: zwei Trainings diese Woche, Säulen der Arbeitssätze');
+    const wert = (name) => p.evaluate((n) => { const z = [...document.querySelectorAll('.muskel-zeile')].find((e) => e.firstChild.textContent === n); return z ? parseFloat(z.lastChild.textContent.replace(',', '.')) : -1; }, name);
+    ok(await wert('Brust') === 4 && await wert('Trizeps') === 2, 'Fortschritt: Sätze pro Muskel (Brust 4, Trizeps als Hilfsmuskel 2)');
+    ok(!!(await p.$(k('kraft-bankdruecken'))), 'Fortschritt: Kraftkurve für Bankdrücken');
+    await p.fill(k('gewicht'), '80,5'); await p.click(k('gewicht-eintragen'));
+    ok(/80,5/.test(await p.textContent(k('gewicht-trend'))), 'Körpergewicht eingetragen, geglätteter Wert erscheint');
+    await p.click(k('fs-verlauf'));
     ok(await p.locator('.verlauf-karte').count() === 2, 'Verlauf zeigt beide Trainings');
     await p.click('.verlauf-karte'); await p.waitForSelector(k('nochmal'));
     ok(/62,5 kg × 8/.test(await p.textContent('main')) && !/Hammercurls/.test(await p.textContent('main')), 'Training im Verlauf: nur abgehakte Sätze');
     await p.click(k('tab-uebungen')); await p.click(k('uebung-bankdruecken'));
     ok(!!(await p.$('svg.kurve')) && /62,5/.test(await p.textContent('.rekorde')), 'Übung zeigt Rekorde und Kurve');
+    ok(/Brust/.test(await p.textContent(k('muskeln'))) && /Trizeps hilft mit/.test(await p.textContent(k('muskeln'))), 'Übung zeigt Haupt- und Hilfsmuskeln');
     await p.click(k('mass-vol'));
     ok(/Volumen/.test(await p.getAttribute('svg.kurve', 'aria-label')), 'Kurve wechselt auf Volumen');
     await p.click(k('zurueck')); await p.click(k('eigene-uebung')); await p.fill(k('neu-name'), 'Landmine Press'); await p.click(k('neu-los'));
     await p.fill(k('suche'), 'landmine');
     ok(await p.locator('[data-k^="uebung-eigen-"]').count() === 1, 'Eigene Übung angelegt und auffindbar');
     // Vorlage bearbeiten
-    await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.click(k('v-fertig'));
-    ok(await p.evaluate(() => window.__kb.S.db.vorlagen['start-pull'].uebungen[0].ziel === 6), 'Vorlage gespeichert (Ziel 6 Wiederholungen)');
+    await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.fill(k('v-bis-0'), '8'); await p.click(k('v-fertig'));
+    ok(await p.evaluate(() => { const x = window.__kb.S.db.vorlagen['start-pull'].uebungen[0]; return x.ziel === 6 && x.bis === 8; }), 'Vorlage gespeichert (6 bis 8 Wiederholungen)');
     // Studien: Themen, Suche, Aufklappen mit Link zur Originalarbeit, Wege aus „Mehr“
     await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(await p.locator('article.studie').count() === 3 && /Neu dazugekommen/.test(await p.textContent(k('studien-liste'))), 'Studien: alle drei Karten, die neue oben');
@@ -107,10 +118,30 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('tab-training'));
     // Speicherung im Browser und Laden nach Neustart, laufendes Training bleibt
     await p.click(k('vorlage-start-start-beine')); await satz(p, 0, 0, '100', '5');
+    await p.click(k('ue-menue-0'));
+    ok(/100 kg/.test(await p.textContent(k('scheiben'))) && /25, 15/.test(await p.textContent(k('scheiben'))), 'Scheibenrechner: 100 kg sind 25 und 15 pro Seite');
+    await p.click(k('ue-aufwaermen'));
+    ok(await p.locator('[data-k^="ue-0"] .satz-nr.art-w').count() === 3 && await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.slice(0, 3).map((s) => s.kg).join() === '40,60,80'), 'Aufwärmsätze mit 40, 60 und 80 kg eingefügt');
+    await p.click(k('ue-menue-1')); await p.click(k('ue-tauschen')); await p.click(k('wahl-hipthrust'));
+    ok(/Hip Thrust/.test(await p.textContent(k('ue-1'))), 'Übung getauscht (Rumänisches Kreuzheben gegen Hip Thrust)');
     await p.reload(); await p.waitForSelector(k('ok-0-0'));
     ok(await p.locator('.satz.ok').count() === 1 && await p.evaluate(() => Object.keys(window.__kb.S.db.trainings).length === 2), 'Nach dem Neuladen: laufendes Training und Verlauf sind noch da');
     await p.click(k('verwerfen')); await p.click(k('verwerfen-ja'));
     ok(!(await p.$(k('ok-0-0'))), 'Training verworfen');
+    // Plan erstellen: vier Tage, Kraft, übernehmen, das nächste Training rückt nach dem Beenden weiter
+    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-4')); await p.click(k('pw-ziel-kraft'));
+    ok(/Oberkörper und Unterkörper/.test(await p.textContent(k('plan-name'))) && await p.locator('[data-k^="plan-tag-"]').count() === 4 && /3–5/.test(await p.textContent(k('plan-tag-0'))), 'Plan: vier Tage Ober- und Unterkörper, Kraft mit 3 bis 5 Wiederholungen');
+    await p.click(k('plan-uebernehmen'));
+    ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
+    await p.click(k('naechstes-start')); await satz(p, 0, 0, '50', '5'); await beenden(p); await p.click(k('fertig-zu'));
+    ok(/Unterkörper A/.test(await p.textContent(k('naechstes'))), 'Nach dem Training rückt der Plan zum nächsten Tag');
+    const plaene = await p.evaluate(() => { const f = []; for (const tage of [2, 3, 4, 5, 6]) for (const geraete of ['studio', 'kurzhantel']) for (const dauer of [45, 90]) {
+      const pl = window.__kb.planErstellen({ ziel: 'muskel', tage, dauer, erfahrung: 'neu', geraete });
+      if (pl.tage.length !== tage) f.push(tage + ' Tage: ' + pl.tage.length);
+      for (const t of pl.tage) { const ids = t.uebungen.map((x) => x.u); if (ids.length < 3 || ids.length > 7 || new Set(ids).size !== ids.length || t.uebungen.some((x) => !(x.ziel < x.bis))) f.push(tage + '/' + geraete + '/' + dauer + ' ' + t.name + ': ' + ids.join()); } }
+      return f; });
+    ok(!plaene.length, 'Plan für 2 bis 6 Tage, Studio und Kurzhanteln: 3 bis 7 verschiedene Übungen je Tag' + (plaene.length ? ' – ' + plaene.slice(0, 3).join(' | ') : ''));
+    ok(await p.evaluate(() => JSON.stringify(window.__kb.scheibenFuer(62.5).seite) === '[20,1.25]' && window.__kb.scheibenFuer(15) === null), 'Scheibenrechner: 62,5 kg sind 20 und 1,25 pro Seite');
     // Abgleich: neuere Angabe gewinnt, Gelöschtes bleibt gelöscht
     const m = await p.evaluate(() => window.__kb.mische({ a: { id: 'a', t: 1, x: 1 }, b: { id: 'b', t: 5, weg: true } }, { a: { id: 'a', t: 3, x: 2 }, b: { id: 'b', t: 2, x: 9 }, c: { id: 'c', t: 1 } }));
     ok(m.a.x === 2 && m.b.weg && m.c, 'Abgleich: neuere Angabe gewinnt, Gelöschtes bleibt gelöscht');
@@ -126,9 +157,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('ue-menue-0')); await pruef('Übungsmenü'); await p.click(k('ue-zu'));
     await p.click(k('uebung-dazu')); await pruef('Übungen wählen'); await p.click(k('dialog-zu'));
     await beenden(p); await pruef('Zusammenfassung'); await p.click(k('fertig-zu'));
-    await p.click(k('tab-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
+    await p.click(k('tab-fortschritt')); await pruef('Fortschritt'); await p.click(k('fs-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
     await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
     await p.click(k('tab-mehr')); await pruef('Mehr');
+    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-5')); await pruef('Plan erstellen');
     await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
     ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
     ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
