@@ -59,7 +59,8 @@ jobs:
           git push -q origin HEAD:main
           echo "neu=1" >> "$GITHUB_OUTPUT"
       - name: Oberfläche übersetzen (kostenlose KI, nur neue Texte)
-        if: env.GEMINI_API_KEY != '' && github.event_name != 'schedule'
+        id: uebersetzen
+        if: env.GEMINI_API_KEY != ''
         continue-on-error: true
         run: |
           node gym/werkzeug/uebersetzen.mjs
@@ -70,20 +71,21 @@ jobs:
           git commit -q -m "Kraftbuch: Übersetzungen ergänzt"
           git pull -q --rebase origin main
           git push -q origin HEAD:main
+          echo "neu=1" >> "$GITHUB_OUTPUT"
       - name: Werkzeuge
-        if: github.event_name != 'schedule' || steps.speichern.outputs.neu == '1'
+        if: github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1'
         run: |
           pip install --quiet pillow
           npm install --no-save --no-audit --no-fund playwright@1.63.0
           npx playwright install --with-deps chromium
       - name: Bauen und prüfen
-        if: github.event_name != 'schedule' || steps.speichern.outputs.neu == '1'
+        if: github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1'
         run: |
           node gym/tests/studien_test.mjs
           python3 gym/bauen.py
           node gym/tests/gym_test.js
       - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
-        if: env.NETLIFY_AUTH_TOKEN != '' && env.ENTWURF != 'true' && (github.event_name != 'schedule' || steps.speichern.outputs.neu == '1')
+        if: env.NETLIFY_AUTH_TOKEN != '' && env.ENTWURF != 'true' && (github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1')
         working-directory: gym
         run: |
           set -e
@@ -94,7 +96,7 @@ jobs:
           echo "SEITE=$SEITE" >> "$GITHUB_ENV"
           npx --yes netlify-cli@27.16.1 deploy --prod --dir website --site "$ID" --message "GitHub ${GITHUB_SHA::7}"
       - name: Live prüfen
-        if: env.NETLIFY_AUTH_TOKEN != '' && env.ENTWURF != 'true' && (github.event_name != 'schedule' || steps.speichern.outputs.neu == '1')
+        if: env.NETLIFY_AUTH_TOKEN != '' && env.ENTWURF != 'true' && (github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1')
         run: |
           sleep 5
           curl -sf "https://$SEITE.netlify.app/" | grep -q "<title>Kraftbuch</title>"

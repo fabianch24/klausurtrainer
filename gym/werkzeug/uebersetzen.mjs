@@ -6,7 +6,7 @@ import path from "node:path";
 import { frage } from "../../werkzeug/vorlesung/neu.mjs";
 
 const HIER = path.dirname(new URL(import.meta.url).pathname), SRC = path.join(HIER, "..", "src"), ZIEL = path.join(SRC, "i18n_en.json");
-const MODELLE = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-3.5-flash"];
+const MODELLE = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash"]; // schnell genug für kurze Texte
 const SYSTEM = "Du übersetzt die Oberfläche einer deutschen Gym-App (Trainingstagebuch) ins Englische. Du bekommst eine JSON-Liste deutscher Texte. " +
   "Antworte nur mit einem JSON-Objekt: Schlüssel genau der deutsche Text wie gegeben, Wert die englische Übersetzung. Leerzeichen am Anfang und Ende, " +
   "Satzzeichen und Zahlen bleiben erhalten. Viele Texte sind Bausteine zusammengesetzter Sätze, übersetze sie so, dass sie zusammengesetzt sinnvoll bleiben. " +
