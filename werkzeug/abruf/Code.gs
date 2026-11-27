@@ -37,6 +37,48 @@ function abrufen() {
   try { Logger.log(lauf_()); } finally { sperre.releaseLock(); }
   try { abgabenKalender_(); } catch (e) { Logger.log('Abgaben im Kalender: ' + e.message); }
   try { terminAusloeser_(); } catch (e) { Logger.log('Termin-Auslöser: ' + e.message); }
+  try { olatFassungen_(); } catch (e) { Logger.log('OLAT-Fassungen: ' + e.message); }
+}
+// Neue Fassungen von OLAT-Dateien (ab 5.43): Der Studium-Helfer (1.2) lädt sie als „Name (neue Fassung).pdf“ in den Eingang. Das Skript ersetzt damit den
+// Inhalt der schon vorhandenen Datei im Studium-Ordner (gleiche Datei-ID, auch wenn sie einsortiert oder umbenannt ist, über originalFilename) und legt
+// die Kopie in den Papierkorb. Gibt es die alte Datei nicht, bekommt die neue einfach den ursprünglichen Namen.
+function olatFassungen_() {
+  var it = DriveApp.searchFiles("title contains 'neue Fassung' and trashed = false"), neuer = [];
+  while (it.hasNext()) {
+    var f = it.next(), name = f.getName(), basis = name.replace(/ \(neue Fassung\)( \(\d+\))?(\.[A-Za-z0-9]{1,5})?$/, '$2');
+    if (basis === name || !imOrdner_(f, EINGANG)) continue;
+    var eltern = f.getParents(), fach = eltern.hasNext() ? eltern.next().getName() : '', altId = olatOriginal_(basis, f.getId()), alt = altId ? ersetzen_(altId, f.getBlob()) : null;
+    if (alt) { f.setTrashed(true); neuer.push({ name: alt.getName(), fach: fach, zeit: new Date().toISOString(), url: alt.getUrl() }); } else f.setName(basis);
+  }
+  if (neuer.length) { var sp = PropertiesService.getScriptProperties(); sp.setProperty('AKTUALISIERT', JSON.stringify(neuer.concat(json_(sp.getProperty('AKTUALISIERT'), [])).slice(0, 10))); }
+  return neuer.length;
+}
+function imOrdner_(datei, ziel) { // liegt die Datei (bis zu 6 Ebenen tief) im Ordner ziel?
+  var stufe = [datei];
+  for (var i = 0; i < 6 && stufe.length; i++) {
+    var weiter = [];
+    for (var j = 0; j < stufe.length; j++) { var p = stufe[j].getParents(); while (p.hasNext()) { var o = p.next(); if (o.getId() === ziel) return true; weiter.push(o); } }
+    stufe = weiter;
+  }
+  return false;
+}
+function olatOriginal_(basis, ausser) { // Datei im Studium-Ordner mit diesem Namen oder ursprünglichen Namen (originalFilename bleibt beim Umbenennen)
+  var ordner = [STUDIUM], treffer = null, kopf = { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() };
+  for (var n = 0; n < 80 && ordner.length; n++) {
+    var o = ordner.shift(), seite = '';
+    do {
+      var r = UrlFetchApp.fetch('https://www.googleapis.com/drive/v3/files?pageSize=1000&fields=nextPageToken,files(id,name,mimeType,originalFilename,modifiedTime)&q=' +
+        encodeURIComponent("'" + o + "' in parents and trashed = false") + (seite ? '&pageToken=' + seite : ''), { headers: kopf, muteHttpExceptions: true });
+      if (r.getResponseCode() !== 200) return treffer ? treffer.id : null;
+      var j = JSON.parse(r.getContentText());
+      (j.files || []).forEach(function (x) {
+        if (x.mimeType === 'application/vnd.google-apps.folder') ordner.push(x.id);
+        else if (x.id !== ausser && (x.name === basis || x.originalFilename === basis) && (!treffer || x.modifiedTime > treffer.modifiedTime)) treffer = x;
+      });
+      seite = j.nextPageToken || '';
+    } while (seite);
+  }
+  return treffer ? treffer.id : null;
 }
 // Folien zu Beginn der Veranstaltung (ab 5.42, Fabian: „passende Folien zu Beginn jedes Termins automatisch laden“). Zusätzlich zum Abruf alle
 // 3 Stunden plant das Skript einen einmaligen Abruf 10 Minuten nach Beginn und 30 Minuten nach Ende der nächsten Moodle-Veranstaltung im Stundenplan.

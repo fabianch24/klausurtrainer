@@ -65,6 +65,7 @@
     if (!ids) return { abgemeldet: true };
     const erster = !stand.start, grenze = Date.now() - NEU_TAGE * 864e5, neu = [], fehler = [];
     let gesehen = 0;
+    const basen = new Set(Object.keys(stand.bekannt).map((k) => k.slice(0, k.lastIndexOf("|")))); // Kurs|Knoten|Name, ohne Datum (ab 1.2)
     for (const id of ids) {
       let k;
       try { k = await ordnerKnoten(id); } catch (e) { fehler.push("Kurs " + id + ": " + e); continue; }
@@ -75,11 +76,13 @@
         try { liste = await dateien(id, kn.id); } catch (e) { fehler.push(kn.name + ": " + e); }
         for (const d of liste) {
           gesehen++;
-          const schluessel = id + "|" + kn.id + "|" + d.name + "|" + d.datum;
+          const basis = id + "|" + kn.id + "|" + d.name, schluessel = basis + "|" + d.datum;
           if (stand.bekannt[schluessel]) continue;
-          stand.bekannt[schluessel] = 1;
+          const fassung = basen.has(basis); stand.bekannt[schluessel] = 1; basen.add(basis);
           if (erster && d.datum && d.datum < grenze) continue; // beim ersten Mal gilt Älteres als schon vorhanden
-          try { await laden(d, f + "/" + sauber(d.name)); neu.push(f + ": " + d.name); }
+          // Neue Fassung einer schon geladenen Datei (ab 1.2): Name mit „(neue Fassung)“, das Google-Skript ersetzt damit die alte Datei in Drive
+          const name = fassung ? sauber(d.name).replace(/(\.[a-z0-9]{1,5})?$/i, " (neue Fassung)$1") : sauber(d.name);
+          try { await laden(d, f + "/" + name); neu.push(f + ": " + d.name + (fassung ? " (neue Fassung)" : "")); }
           catch (e) { delete stand.bekannt[schluessel]; fehler.push(d.name + ": " + e); }
         }
         if (melde) melde(gesehen);
