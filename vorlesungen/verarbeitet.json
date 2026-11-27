@@ -680,7 +680,7 @@
   "1Eps0HtLf5HC-ruPmLQt4EnWq3nOJ9KGG": {
    "name": "EV7_Morpho2.pdf",
    "ort": "Eingang/FW1 Sprachwissenschaft",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 7,
    "titel": "Morphologie II",
    "neu": true,
@@ -688,10 +688,10 @@
     "src/inhalt/fw1/v07.json",
     "material/fw1-v07.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "20 Karten, 9 Fragen, 12 Aussagen, 1 Reihenfolgen · 1 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-27T18:36"
+   "zeit": "2026-11-27T23:20"
   },
   "13f6bZzO0mUKWXIHQ4TvEWDeG7eGTfBnQ": {
    "name": "Aufgabe 3 Hardy.pdf",
@@ -705,7 +705,7 @@
   "1uMFNugwzm1TZ0GdkutrW0MLj2JgzMU7k": {
    "name": "07 Klassenführung WiSe 2026_27.pdf",
    "ort": "Eingang/BW-A Sb1",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 7,
    "titel": "Klassenführung",
    "neu": true,
@@ -713,15 +713,15 @@
     "src/inhalt/sb1/v07.json",
     "material/sb1-v07.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "19 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-27T18:28"
+   "zeit": "2026-11-27T23:30"
   },
   "1uWX6B6TSSJM4wyeZbbBGYxqz2kpM8rO4": {
    "name": "Folien zur SItzung 07.pdf",
    "ort": "Eingang/FD1 Literaturdidaktik",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 7,
    "titel": "Literarisches Lernen",
    "neu": true,
@@ -729,10 +729,10 @@
     "src/inhalt/fd1/v07.json",
     "material/fd1-v07.k.txt"
    ],
-   "grund": "Prüfungen der App waren rot",
+   "grund": "18 Karten, 13 Fragen, 12 Aussagen, 0 Reihenfolgen · 3 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-27T18:32"
+   "zeit": "2026-11-27T23:32"
   },
   "1HZnr5rAZ3fFjm1XL_o5xL-_XBi-pDGKo": {
    "name": "Folien zur SItzung 07 (2).pdf",
@@ -743,6 +743,16 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-27T12:38"
+  },
+  "1aIVu1JJwo8cZ_nSdwrpeehvnUMVU5yw7": {
+   "name": "EV7_morpho2 (1).pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "grund": "gleiche Folien wie Vorlesung 7",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-27T23:32"
   }
  }
 }

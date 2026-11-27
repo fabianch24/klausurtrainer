@@ -1,0 +1,492 @@
+{
+ "meta": {
+  "nr": 7,
+  "titel": "Literarisches Lernen",
+  "datum": "26. November 2026",
+  "datei": "Eingang/FD1 Literaturdidaktik/Folien zur SItzung 07.pdf",
+  "folien": 14,
+  "erstellt": "2026-11-27",
+  "modelle": {
+   "erstellt": "cloudflare/gpt-oss-120b",
+   "geprueft": "cloudflare/gpt-oss-120b",
+   "zweit": "gemini-3.5-flash-lite"
+  },
+  "entfernt": 3
+ },
+ "recap": "### Einführung\n- **Literarisches Lernen** umfasst Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, besondere Gesprächskultur, Nachdenken über Fiktion / Wirklichkeit, Erschließung symbolischer Bedeutungen und Schreiben nach literarischen Mustern (F6).\n\n### Freudenberg und Stolperkompetenz (F12)\n- **Kompetenzdiskurs** will Können vermitteln; **Stolperkompetenz** betont Irritationsbereitschaft (Ostranenie, Resonanzverlangen) (F12).\n\n:::vergleich Kompetenz vs. Stolperkompetenz (F12)\n# Kompetenzdiskurs\n- Fokus auf Fähigkeiten und Orientierung\n# Stolperkompetenz\n- Ziel: Irritation erzeugen, kritisches Denken fördern\n:::\n\n### Diagnostisches Verfahren: Fiktionsverstehen (F10)\n- Intradiagetisch, extradiagetisch, paratextuell und Prototyp-Fragen prüfen das Erkennen von Fiktion.\n\n### Anwendung im Unterricht (F11)\n- Beispiel: Fontanes Ballade „Herr von Ribbeck…“ dient zur Analyse der zehn Aspekte.",
+ "karten": [
+  {
+   "id": "fd1-v7-k01",
+   "vl": 7,
+   "vorne": "Literarisches Lernen",
+   "hinten": "Lernen, das Hören, Vorstellung, Sprache, Beteiligung, Erkunden, Gesprächskultur, Fiktion/Wirklichkeit, Symbolik, Schreiben umfasst",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k02",
+   "vl": 7,
+   "vorne": "Literarische Sozialisation",
+   "hinten": "Erwerb sozial geprägter ästhetischer Praktiken, meist implizit, explizit in Schule gefördert",
+   "folie": 3
+  },
+  {
+   "id": "fd1-v7-k03",
+   "vl": 7,
+   "vorne": "Stolperkompetenz",
+   "hinten": "Kompetenz, die Irritationsbereitschaft und das Erleben von Verwirrung fördert",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k04",
+   "vl": 7,
+   "vorne": "Kompetenzdiskurs",
+   "hinten": "Ansatz, der Schüler:innen Können und Orientierung vermitteln will",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k05",
+   "vl": 7,
+   "vorne": "Ostranenie",
+   "hinten": "„Verfremdungseffekt“ nach Šklovsky (1916), soll Gewohntes neu erscheinen lassen",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k06",
+   "vl": 7,
+   "vorne": "Resonanzverlangen",
+   "hinten": "Verlangen nach emotionaler Resonanz, Konzept von Rosa (2018)",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k07",
+   "vl": 7,
+   "vorne": "Psychologisches Erkunden",
+   "hinten": "Untersuchung von Figuren- und Leserpsychologie im literarischen Kontext",
+   "folie": 6,
+   "paar": [
+    "Psychologisches Erkunden",
+    "Untersuchung von Figuren- und Leserpsychologie im literarischen Kontext"
+   ]
+  },
+  {
+   "id": "fd1-v7-k08",
+   "vl": 7,
+   "vorne": "Intradiagetische Fiktionswahrnehmung",
+   "hinten": "Fragen, ob Figuren im Text die Geschichte für echt halten",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k09",
+   "vl": 7,
+   "vorne": "Extradiegetische Fiktionswahrnehmung",
+   "hinten": "Fragen, ob die Lesenden die Geschichte für echt halten",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k10",
+   "vl": 7,
+   "vorne": "Paratextuelle Fiktionswahrnehmung",
+   "hinten": "Fragen zum Buch als Objekt (z. B. Titel, Cover) und dessen Einfluss auf Fiktionserkennung",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k11",
+   "vl": 7,
+   "vorne": "Vorstellungsbildung",
+   "hinten": "Bildhafte Vorstellung von Textinhalten, notwendig für Verstehen",
+   "folie": 6,
+   "paar": [
+    "Vorstellungsbildung",
+    "Bildhafte Vorstellung von Textinhalten, notwendig für Verstehen"
+   ]
+  },
+  {
+   "id": "fd1-v7-k12",
+   "vl": 7,
+   "vorne": "Symbolische Bedeutungen",
+   "hinten": "Deutung von Metaphern, Symbolen und indirekten Aussagen im Text",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k13",
+   "vl": 7,
+   "vorne": "Besondere Gesprächskultur",
+   "hinten": "Dialogische, reflektierende Diskussion über literarische Inhalte",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k14",
+   "vl": 7,
+   "vorne": "Ungewohnte Sprache",
+   "hinten": "Auseinandersetzung mit fremdartiger oder anspruchsvoller Sprache",
+   "folie": 6,
+   "paar": [
+    "Ungewohnte Sprache",
+    "Auseinandersetzung mit fremdartiger oder anspruchsvoller Sprache"
+   ]
+  },
+  {
+   "id": "fd1-v7-k15",
+   "vl": 7,
+   "vorne": "Subjektive Beteiligung",
+   "hinten": "Persönliche emotionale Einbindung in das literarische Erleben",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k16",
+   "vl": 7,
+   "vorne": "Schreiben nach literarischen Mustern",
+   "hinten": "Produktion von Texten, die sich an Vorlagen aus Literatur orientieren",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k17",
+   "vl": 7,
+   "vorne": "Fiktionsverstehen",
+   "hinten": "Fähigkeit, zwischen fiktiven und realen Elementen zu unterscheiden",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k18",
+   "vl": 7,
+   "vorne": "Sinneswahrnehmung im literarischen Verstehen",
+   "hinten": "Einbeziehung physischer Sinne (Hören, Sehen) beim Textverständnis",
+   "folie": 6
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v7-f01",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welcher Aspekt ist KEIN Teil von Spinners Modell des literarischen Lernens?",
+   "antworten": [
+    "Analytisches Schreiben",
+    "Hören",
+    "Vorstellungsbildung",
+    "Symbolische Bedeutungen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Analytisches Schreiben wird nicht in der Aufzählung der zehn Aspekte (F6) genannt; die anderen drei sind dort gelistet.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f02",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Was betont die „Stolperkompetenz“ nach Freudenberg?",
+   "antworten": [
+    "Irritationsbereitschaft",
+    "Reine Faktenkompetenz",
+    "Schnelle Lesegeschwindigkeit",
+    "Grammatikbeherrschung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Freudenberg fordert, dass Literatur irritieren soll, damit Schüler:innen Irritationsbereitschaft entwickeln (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-f03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie unterscheidet sich die intradiagetische von der extradiagetischen Fiktionswahrnehmung?",
+   "antworten": [
+    "Intradiagetisch fragt, was Figuren glauben; extradiagetisch fragt, was Leser glauben.",
+    "Intradiagetisch fragt nach dem Buchcover; extradiagetisch nach dem Autor.",
+    "Beide fragen nur nach der Handlung.",
+    "Beide beziehen sich ausschließlich auf Paratext."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Intradiagetisch bezieht sich auf die Sicht der Figuren im Text, extradiagetisch auf die Sicht der Lesenden (F10).",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-f04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Aspekt des literarischen Lernens beinhaltet das Hören?",
+   "antworten": [
+    "Literarisches Lernen schließt das Hören ein",
+    "Literarisches Lernen schließt das Hören aus",
+    "Hören ist nur für mündliche Sprache relevant",
+    "Hören wird im Modell nicht erwähnt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Aspekt „Hören“ ist explizit Teil von Spinners zehn Aspekten (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f05",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "In einer Unterrichtsstunde zu „Rotkäppchen“ sollen die Schüler*innen überlegen, wie sich der Wolf fühlt. Welcher Aspekt von Spinners Modell wird hier primär angesprochen?",
+   "antworten": [
+    "Psychologisches Erkunden",
+    "Symbolische Bedeutungen",
+    "Vorstellungsbildung",
+    "Ungewohnte Sprache"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Nachvollziehen von Gefühlen einer Figur ist ein psychologisches Erkunden (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f06",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Schüler*innen sollen eine Szene aus einem Roman in modernem Jugendslang nacherzählen. Welcher Aspekt wird damit gefördert?",
+   "antworten": [
+    "Ungewohnte Sprache",
+    "Subjektive Beteiligung",
+    "Psychologisches Erkunden",
+    "Sinneswahrnehmung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Umsetzen in ungewohnte (moderne) Sprache spricht den Aspekt „ungewohnte Sprache“ an (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f07",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Während einer Lese-Runde diskutieren die Kinder, wie Metaphern im Gedicht Gefühle ausdrücken. Welcher Aspekt wird hier trainiert?",
+   "antworten": [
+    "Symbolische Bedeutungen",
+    "Vorstellungsbildung",
+    "Hören",
+    "Schreiben nach Mustern"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Deutung von Metaphern gehört zu symbolischen Bedeutungen (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f08",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welches Kernkritik-Argument richtet Freudenberg gegen den Kompetenzdiskurs?",
+   "antworten": [
+    "Er vernachlässigt die Entwicklung von Irritationsbereitschaft",
+    "Er legt zu viel Wert auf Lesegeschwindigkeit",
+    "Er fokussiert ausschließlich auf digitale Medien",
+    "Er ignoriert grammatikalische Grundlagen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Freudenberg kritisiert, dass der Kompetenzdiskurs die Fähigkeit zur Irritation nicht fördert (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-f09",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "In welchem Jahr erschien Spinners „Ein Verkaufsschlager“ ursprünglich?",
+   "antworten": [
+    "2006",
+    "2007",
+    "2008",
+    "2005"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Originalverlag war 2006; 2007 ist das Auflage-Jahr für die Grundschule (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f10",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Frage-Typ gehört zur paratextuellen Fiktionswahrnehmung nach König (2020)?",
+   "antworten": [
+    "„Kann man das auch schon merken, wenn man das Buch in die Hand nimmt?“",
+    "„Hat Mias Papa die Geschichte erfunden?“, „Woran hast du das gemerkt?“, \"Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?\"",
+    "„Welche Geschichten sind wahr?“, \"Warum glaubst du, dass diese Geschichten wahr sind?\"",
+    "„Wie kann man eine erfundene Geschichte von einer echten unterscheiden?\""
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die paratextuelle Frage bezieht sich auf das physische Buch (F10).",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-f11",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Die Klasse malt Bilder zu den Szenen eines Gedichts. Welcher Aspekt des literarischen Lernens wird damit besonders unterstützt?",
+   "antworten": [
+    "Vorstellungsbildung",
+    "Psychologisches Erkunden",
+    "Ungewohnte Sprache",
+    "Schreiben nach Mustern"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das bildliche Darstellen von Szenen stärkt die bildhafte Vorstellung (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f12",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welcher Aspekt ist Teil von Spinners zehn Aspekten des literarischen Lernens?",
+   "antworten": [
+    "Schreiben nach literarischen Mustern",
+    "Mathematisches Logiktraining",
+    "Physikalische Experimente",
+    "Sprachliche Grammatikübungen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Schreiben nach Mustern ist explizit genannt (F6); die anderen gehören nicht zum Modell.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-f13",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussage trifft auf die „besondere Gesprächskultur“ zu?",
+   "antworten": [
+    "Sie fördert dialogische Auseinandersetzung mit literarischen Texten",
+    "Sie ist ausschließlich schriftlich",
+    "Sie betont Monologe",
+    "Sie vermeidet Diskussionen über Fiktion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Aspekt beschreibt dialogische, reflektierende Gespräche (F6).",
+   "folie": 6
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v7-a01",
+   "vl": 7,
+   "text": "Literarisches Lernen schließt das Hören ein.",
+   "wahr": true,
+   "erklaerung": "Der Aspekt „Hören“ ist Teil von Spinners zehn Aspekten (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a02",
+   "vl": 7,
+   "text": "Literarisches Verstehen erfordert keine Sinneswahrnehmung.",
+   "wahr": false,
+   "erklaerung": "Im Modell wird Sinneswahrnehmung ausdrücklich als Voraussetzung genannt (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a03",
+   "vl": 7,
+   "text": "Freudenberg unterstützt das Kompetenzparadigma.",
+   "wahr": false,
+   "erklaerung": "Freudenberg kritisiert das Kompetenzparadigma und setzt auf Irritationsbereitschaft (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-a04",
+   "vl": 7,
+   "text": "Spinners Modell umfasst zehn Aspekte des literarischen Lernens.",
+   "wahr": true,
+   "erklaerung": "Auf Folie 6 werden zehn Aspekte aufgelistet.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a05",
+   "vl": 7,
+   "text": "Die intradiagetische Fiktionswahrnehmung fragt, ob die Geschichte real ist.",
+   "wahr": false,
+   "erklaerung": "Sie fragt, ob die Figuren im Text die Geschichte für echt halten (F10).",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-a06",
+   "vl": 7,
+   "text": "Ostranenie ist ein Konzept von Šklovsky aus 1916.",
+   "wahr": true,
+   "erklaerung": "Der Begriff wird im Kontext von Freudenbergs Stolperkompetenz genannt (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-a07",
+   "vl": 7,
+   "text": "Resonanzverlangen stammt von Rosa aus 2018.",
+   "wahr": true,
+   "erklaerung": "Auch dieses Konzept wird im Zusammenhang mit Stolperkompetenz erwähnt (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-a08",
+   "vl": 7,
+   "text": "Subjektive Beteiligung bedeutet, dass Lernende passiv zuhören.",
+   "wahr": false,
+   "erklaerung": "Subjektive Beteiligung meint aktive emotionale Einbindung, nicht Passivität (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a09",
+   "vl": 7,
+   "text": "Schreiben nach literarischen Mustern fördert kreatives Schreiben.",
+   "wahr": true,
+   "erklaerung": "Der Aspekt betont das Schreiben nach Vorlagen, was kreative Produktion unterstützt (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a10",
+   "vl": 7,
+   "text": "Freudenberg bezeichnet „Stolperkompetenz“ als rein kognitive Fähigkeit.",
+   "wahr": false,
+   "erklaerung": "Stolperkompetenz bezieht sich auf Irritations- und emotionale Bereitschaft, nicht nur Kognition (F12).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-a11",
+   "vl": 7,
+   "text": "Ein Aspekt von literarischem Lernen ist das Erschließen symbolischer Bedeutungen.",
+   "wahr": true,
+   "erklaerung": "Symbolische Bedeutungen gehören zu den zehn Aspekten (F6).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-a12",
+   "vl": 7,
+   "text": "Die besondere Gesprächskultur bezieht sich auf schriftliche Diskussionen.",
+   "wahr": false,
+   "erklaerung": "Sie meint dialogische, mündliche Auseinandersetzung (F6).",
+   "folie": 6
+  }
+ ],
+ "reihen": []
+}

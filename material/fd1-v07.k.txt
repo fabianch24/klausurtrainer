@@ -1,7 +1,4 @@
-# Folien zur SItzung 07.pdf
-Pfad: Eingang/FD1 Literaturdidaktik
-Id: 1uWX6B6TSSJM4wyeZbbBGYxqz2kpM8rO4
-## S1
+## F1
 Prof. Dr. Mark-Oliver Carl
 
  Sitzung 7:
@@ -13,7 +10,8 @@ Prof. Dr. Mark-Oliver Carl
  Modul FD 1.1, WiSem 2026/27
 
 26. November 2026
-## S2
+
+## F2
 Gliederung
 
  • Verortung der beiden Modelle im Rahmen dieser Einführung sowie im disziplinären Diskurs
@@ -22,7 +20,8 @@ Gliederung
  • Freudenbergs (2014) ironisches Plädoyer für „Stolperkompetenz“
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 2
-## S3
+
+## F3
 Zwei Modelle literarischen Lernens, kontextualisiert
 
  Kontextualisierung im Rahmen dieser Einführung:
@@ -35,7 +34,8 @@ Zwei Modelle literarischen Lernens, kontextualisiert
  suchen
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 3
-## S4
+
+## F4
 Zwei Modelle literarischen Lernens, kontextualisiert
 
  Kontextualisierung im disziplinären Diskurs:
@@ -50,7 +50,8 @@ Zwei Modelle literarischen Lernens, kontextualisiert
  Urteilsfähigkeit erhabener Kunst
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 4
-## S5
+
+## F5
 Zwei Modelle literarischen Lernens, kontextualisiert
 
  Kontextualisierung im disziplinären Diskurs:
@@ -66,7 +67,8 @@ Zwei Modelle literarischen Lernens, kontextualisiert
 
  Freudenberg (2014) stellt sich eindeutig gegen das Kompetenzparadigma.
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 5
-## S6
+
+## F6
 Spinner (2007): Ein Verkaufsschlager (2006), für die Grundschule neu aufgelegt
 
  • Literarisches Lernen schließt das Hören ein
@@ -81,22 +83,26 @@ Spinner (2007): Ein Verkaufsschlager (2006), für die Grundschule neu aufgelegt
  • Literarisches Lernen erfolgt auch durch Schreiben nach literarischen Mustern
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 6
-## S7
+
+## F7
 Ein Aspekt, exemplarisch vertieft:
  Literarisches Lernen hat mit psychologischem Erkunden zu tun
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 7
-## S8
+
+## F8
 Ein Aspekt, exemplarisch vertieft:
  Literarisches Lernen hat mit psychologischem Erkunden zu tun
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 8
-## S9
+
+## F9
 Ein Aspekt, exemplarisch vertieft:
  Literarisches Lernen hat mit psychologischem Erkunden zu tun
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 9
-## S10
+
+## F10
 Für einen Aspekt ein informelles diagnostisches Verfahren:
  Fiktionsverstehen bei König (2020)
 
@@ -116,7 +122,8 @@ Für einen Aspekt ein informelles diagnostisches Verfahren:
  „Wie kann man eine erfundene Geschichte von einer echten unterscheiden?“
 
 26. November 2026
-## S11
+
+## F11
 Prüfen Sie für Ihren Aspekt literarischen Lernens, welches Lernpotenzial Sie in
  Theodor Fontanes Ballade „Herr von Ribbeck…“ (1889) sehen!
 
@@ -132,7 +139,8 @@ Prüfen Sie für Ihren Aspekt literarischen Lernens, welches Lernpotenzial Sie i
  • Literarisches Lernen erfolgt auch durch Schreiben nach literarischen Mustern
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 11
-## S12
+
+## F12
 Freudenberg (2014): Stolperkompetenz?
 
  • Kompetenzdiskurs wolle Schüler:innen Können vermitteln, Orientierung geben
@@ -144,7 +152,8 @@ Freudenberg (2014): Stolperkompetenz?
  Irritationsbereitschaft? Diskutieren Sie!
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 12
-## S13
+
+## F13
 Abgabeaufgaben zum 01.12., 12:00 Uhr
 
  1.) Formulieren Sie handschriftlich ein literarisches Lernziel zu einem anderen Text, also nicht zu Fontanes
@@ -156,7 +165,8 @@ Abgabeaufgaben zum 01.12., 12:00 Uhr
  eines/einer Kommilitonen/in!
 
 26. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule 13
-## S14
+
+## F14
 Lektüre zur nächsten Sitzung
 
  Standke, Jan (2022): Kinder- und Jugendliteratur. In: Von Brand, Tilman/Sosna, Anette/Riecke-Baulecke,

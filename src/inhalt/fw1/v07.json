@@ -1,0 +1,467 @@
+{
+ "meta": {
+  "nr": 7,
+  "titel": "Morphologie II",
+  "datum": "23.11.2026/25.11.2026",
+  "datei": "Eingang/FW1 Sprachwissenschaft/EV7_Morpho2.pdf",
+  "folien": 84,
+  "erstellt": "2026-11-27",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 1
+ },
+ "recap": "### Wortbildung und Derivation\n\nDie Morphologie gliedert sich in Wortbildung und **Flexion** (Wortformbildung). Die Wortbildung unterteilt sich wiederum in **Komposition** und **Derivation** (F14–16).\n\n- **Derivation**: Bildung neuer Lexikoneinträge (**Lemmata**) durch Affixe (F16).\n- **Konversion**: Änderung der Wortart ohne Derivationsaffix, z. B. *(das) Treffen* oder *(das) Grün* (F29).\n- **Derivationsbeschränkungen**: Affixe sind nicht frei kombinierbar (F18–26):\n  - *Morphologisch*: *-bar* tritt meist an Verben (**Deverbativa**), *-heit/-keit* an Adjektive (**Deadjektiva**) (F19).\n  - *Phonologisch*: Nach betonter Silbe steht *-heit*, nach unbetonter Silbe *-keit* (F23).\n  - *Lexikalisch/Blockierung*: Existiert bereits ein Lemma mit derselben Bedeutung (z. B. *Koch*), ist die Derivation (*#Kocher*) blockiert (F26).\n\n:::baum Wortbildung im Überblick (F14)\nMorphologie\n  Wortbildung :: Bildung neuer Lemmata\n    Komposition :: Kombination lexikalischer Morpheme\n    Derivation :: Bildung durch Affixe / Konversion\n  Flexion :: Bildung von Wortformen\n:::\n\n### Köpfe und Hierarchie der Wortstruktur\n\nDer **Kopf** eines Wortbildungsprodukts bestimmt dessen grammatische Eigenschaften (Wortart, Genus) (F48, F59).\n\n- **Right-Hand-Head-Rule** (Kopfparameter): Im Deutschen steht der Kopf bei Wortbildungen immer rechts (F48).\n- **Kopfvererbungsprinzip**: Eigenschaften des Kopfes werden auf das Gesamtwort (**Projektion**) projiziert (F48).\n- Derivationssuffixe sind Köpfe und bestimmen Wortart und Genus (z. B. *-chen* vererbt Neutrum an *Frauchen*) (F34, F47).\n\n### Kompositionstypen und Semantik\n\nKomposition entsteht durch Kombination von lexikalischen (meist freien) Morphemen (F55). Ist das Kompositum **endozentrisch**, gilt Kopf = Kern (F61).\n\n:::matrix\nKompositionstyp | Merkmal | Beispiele\n**Determinativkomposition** | Zweites Element ist Kern und Kopf (*Determinatum*); erstes Element (*Determinans*) bestimmt näher (F63). | *Schulheft*, *Computerprogramm*\n**Rektionskomposition** | Unterklasse der Determinativkomposita; 1. Glied verhält sich wie ein syntaktisches Objekt des 2. Glieds (F64). | *Autofahrer*, *Wetterbeobachter*\n**Kopulativkomposition** | Beide Bestandteile sind gleichberechtigt/nebengeordnet (**parataktisch**) (F65). | *blau-grün*, *süß-sauer*\n**Possessivkomposition** | Immer **exozentrisch** („kernlos“): 2. Element ist Kopf, aber nicht Kern (F61, F66). | *Rotkehlchen*, *Dummkopf*\n:::\n\n:::vergleich Endozentrisch vs. Exozentrisch (F61)\n# Endozentrisch (Kopf = Kern)\n- Gesamtwort ist eine Unterart des Kopfes\n- Beispiel: *Wildschwein* (ist ein Schwein)\n# Exozentrisch (kernlos)\n- Gesamtwort verweist auf etwas Außerhalb liegendes\n- Beispiel: *Grünschnabel* (ist kein Schnabel)\n:::",
+ "karten": [
+  {
+   "id": "fw1-v7-k01",
+   "vl": 7,
+   "vorne": "Was ist Derivation?",
+   "hinten": "Bildung neuer Lexikoneinträge (Lemmata) durch Affixe.",
+   "folie": 16
+  },
+  {
+   "id": "fw1-v7-k02",
+   "vl": 7,
+   "vorne": "Was unterscheidet Derivation von Flexion?",
+   "hinten": "Derivation bildet ein neues Wort (Lemma), Flexion eine neue Wortform.",
+   "folie": 16
+  },
+  {
+   "id": "fw1-v7-k03",
+   "vl": 7,
+   "vorne": "Was ist Konversion?",
+   "hinten": "Änderung der Wortart ohne Verwendung eines Derivationsaffixes.",
+   "folie": 29
+  },
+  {
+   "id": "fw1-v7-k04",
+   "vl": 7,
+   "vorne": "Deverbativum",
+   "hinten": "Ein Wort, das von einem Verb abgeleitet ist.",
+   "folie": 19,
+   "paar": [
+    "Deverbativum",
+    "Ein Wort, das von einem Verb abgeleitet ist."
+   ]
+  },
+  {
+   "id": "fw1-v7-k05",
+   "vl": 7,
+   "vorne": "Deadjektivum",
+   "hinten": "Ein Wort, das von einem Adjektiv abgeleitet ist.",
+   "folie": 19,
+   "paar": [
+    "Deadjektivum",
+    "Ein Wort, das von einem Adjektiv abgeleitet ist."
+   ]
+  },
+  {
+   "id": "fw1-v7-k06",
+   "vl": 7,
+   "vorne": "Phonologische Regel für -heit / -keit",
+   "hinten": "betonte Silbe + -heit; unbetonte Silbe + -keit.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v7-k07",
+   "vl": 7,
+   "vorne": "Lexikalische Blockierung",
+   "hinten": "Ein bereits vorhandenes Lemma verhindert eine neue morphologische Ableitung desselben Inhalts.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v7-k08",
+   "vl": 7,
+   "vorne": "Kopf (Morphologie)",
+   "hinten": "Teil eines Wortbildungsprodukts, der dessen grammatische Eigenschaften bestimmt.",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v7-k09",
+   "vl": 7,
+   "vorne": "Right-Hand-Head-Rule",
+   "hinten": "Im Deutschen steht der Kopf bei Wortbildungen immer rechts.",
+   "folie": 48,
+   "paar": [
+    "Right-Hand-Head-Rule",
+    "Im Deutschen steht der Kopf bei Wortbildungen immer rechts."
+   ]
+  },
+  {
+   "id": "fw1-v7-k10",
+   "vl": 7,
+   "vorne": "Projektion (Morphologie)",
+   "hinten": "Das gesamte Wortbildungsprodukt, auf das die Merkmale des Kopfes übertragen werden.",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v7-k11",
+   "vl": 7,
+   "vorne": "Kern (Morphologie)",
+   "hinten": "Träger der Grundbedeutung eines Kompositums.",
+   "folie": 59,
+   "paar": [
+    "Kern (Morphologie)",
+    "Träger der Grundbedeutung eines Kompositums."
+   ]
+  },
+  {
+   "id": "fw1-v7-k12",
+   "vl": 7,
+   "vorne": "Endozentrisches Kompositum",
+   "hinten": "Kopf = Kern (z. B. Wildschwein).",
+   "folie": 61,
+   "paar": [
+    "Endozentrisches Kompositum",
+    "Kopf = Kern (z. B. Wildschwein)."
+   ]
+  },
+  {
+   "id": "fw1-v7-k13",
+   "vl": 7,
+   "vorne": "Exozentrisches Kompositum",
+   "hinten": "Kernloses Kompositum (z. B. Grünschnabel).",
+   "folie": 61,
+   "paar": [
+    "Exozentrisches Kompositum",
+    "Kernloses Kompositum (z. B. Grünschnabel)."
+   ]
+  },
+  {
+   "id": "fw1-v7-k14",
+   "vl": 7,
+   "vorne": "Determinativkompositum",
+   "hinten": "Zweites Element ist Kopf/Kern (Determinatum), erstes bestimmt näher (Determinans).",
+   "folie": 63
+  },
+  {
+   "id": "fw1-v7-k15",
+   "vl": 7,
+   "vorne": "Rektionskompositum",
+   "hinten": "Erstes Glied verhält sich wie ein Objekt des zweiten Glieds.",
+   "folie": 64
+  },
+  {
+   "id": "fw1-v7-k16",
+   "vl": 7,
+   "vorne": "Kopulativkompositum",
+   "hinten": "Beide Bestandteile sind gleichberechtigt/nebengeordnet.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v7-k17",
+   "vl": 7,
+   "vorne": "Possessivkompositum",
+   "hinten": "Immer exozentrisches Kompositum (z. B. Dummkopf).",
+   "folie": 66
+  },
+  {
+   "id": "fw1-v7-k18",
+   "vl": 7,
+   "vorne": "Univerbierung",
+   "hinten": "Zusammenwachsen von Präposition und Nomen (z. B. aufgrund).",
+   "folie": 67
+  },
+  {
+   "id": "fw1-v7-k19",
+   "vl": 7,
+   "vorne": "Amalgamierung / Kofferwort",
+   "hinten": "Verschmelzung zweier Wörter (z. B. Brunch, Teuro).",
+   "folie": 78
+  },
+  {
+   "id": "fw1-v7-k20",
+   "vl": 7,
+   "vorne": "Reduplikation",
+   "hinten": "Komposition von Allomorphen mit phonologischer Variation (z. B. Hickhack).",
+   "folie": 79
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fw1-v7-f01",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Eigenschaften unterscheiden die Derivation von der Komposition und der Flexion?",
+   "antworten": [
+    "Im Gegensatz zur Flexion entsteht bei der Derivation ein neues Lemma.",
+    "Im Gegensatz zur Komposition beteiligen sich an der Derivation gebundene, nicht-lexikalische Morpheme.",
+    "Bei der Derivation entsteht lediglich eine neue Wortform.",
+    "An einer Derivation sind ausschließlich freie lexikalische Morpheme beteiligt."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Derivation bildet neue Lemmata (Unterschied zur Flexion, die Wortformen bildet) unter Einsatz gebundener Morpheme (Unterschied zur Komposition).",
+   "folie": 16
+  },
+  {
+   "id": "fw1-v7-f02",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welches Beispiel illustriert eine morphologische Beschränkung bei der Derivation mit dem Suffix '-bar'?",
+   "antworten": [
+    "*-bar verbindet sich typischerweise mit Verben, weshalb Adjektivbildungen wie '*grün-bar' nicht wohlgeformt sind.",
+    "*-bar darf nur nach unbetonten Silben stehen.",
+    "*-bar verbindet sich ausschließlich mit Nomen.",
+    "*-bar ist im Deutschen völlig unproduktiv."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Morphologisch verbindet sich '-bar' in der Regel mit Verben (zur Bildung von Deverbativa). Bildungen an Adjektivstämme wie '*grün-bar' verstoßen dagegen.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v7-f03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist das Wort '#Stehler' (für eine Person, die stiehlt) im deutschen Lexikon blockiert?",
+   "antworten": [
+    "Weil es bereits ein etabliertes Lemma ('Dieb') mit derselben Bedeutung gibt.",
+    "Weil das Suffix '-er' keine Agensnominalisierung erlaubt.",
+    "Weil phonologische Beschränkungen die Verknüpfung verhindern.",
+    "Weil es sich um ein exozentrisches Kompositum handelt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Existiert bereits ein Lemma (hier 'Dieb'), das die durch '-er'-Suffigierung erzeugte Bedeutung trägt, ist die Neubildung blockiert.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v7-f04",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Was versteht man unter Konversion in der Morphologie?",
+   "antworten": [
+    "Eine Wortartänderung ohne Verwendung eines Derivationsaffixes.",
+    "Die Zusammenfügung zweier freier Morpheme zu einem Wort.",
+    "Die Veränderung eines Stamms nach grammatischen Kategorien wie Kasus.",
+    "Das Verschmelzen zweier Wörter zu einem Kofferwort."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Konversion ist die Änderung der Wortart ohne Derivationsaffix und gilt als Unterart der Derivation.",
+   "folie": 29
+  },
+  {
+   "id": "fw1-v7-f05",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Schüler bezeichnet eine Person, die sehr viel liest, fälschlicherweise als 'Lesebuch'. Um welchen Kompositionstyp handelt es sich bei dem Wort 'Rotkehlchen' im Vergleich dazu?",
+   "antworten": [
+    "Possessivkompositum",
+    "Exozentrisches Kompositum",
+    "Kopulativkompositum",
+    "Rektionskompositum",
+    "Endozentrisches Kompositum"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "'Rotkehlchen' ist ein Possessivkompositum und immer exozentrisch ('kernlos'), da ein Rotkehlchen keine Art 'Kehlchen' ist.",
+   "folie": "61–66"
+  },
+  {
+   "id": "fw1-v7-f06",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche der folgenden Beispiele stellen Rektionskomposita dar?",
+   "antworten": [
+    "Autofahrer",
+    "Wetterbeobachter",
+    "süß-sauer",
+    "Rotkehlchen",
+    "Grundschule"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Bei Rektionskomposita verhält sich das erste Glied wie ein Objekt des zweiten (z. B. Auto fahren, Wetter beobachten).",
+   "folie": 64
+  },
+  {
+   "id": "fw1-v7-f07",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was charakterisiert ein Kopulativkompositum?",
+   "antworten": [
+    "Beide Bestandteile sind gleichberechtigt und nebeneinandergeordnet (parataktisch).",
+    "Das erste Element ordnet sich dem zweiten semantisch unter.",
+    "Es ist grundsätzlich kernlos und verweist auf eine dritte Entität.",
+    "Es entsteht durch ein Zirkumfix."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kopulativkomposita (wie 'blau-grün' oder 'süß-sauer') bestehen aus gleichberechtigten, parataktischen Bestandteilen.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v7-f08",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Fabian zeigt den Begriff 'Rotweinglaskiste'. Warum entstehen bei diesem Kompositum strukturelle Ambiguitäten?",
+   "antworten": [
+    "Weil es als [[Rotweinglas] Kiste] (Kiste für Rotweingläser) strukturiert werden kann.",
+    "Weil es als [[Rotwein] [Glaskiste]] (Glaskiste für Rotwein) strukturiert werden kann.",
+    "Weil der Kopf unklar ist und sowohl links als auch rechts stehen kann.",
+    "Weil es sich um ein exozentrisches Kopulativkompositum handelt."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Komplexe Komposita können unterschiedliche hierarchische Strukturbäume aufweisen, woraus unterschiedliche Bedeutungen resultieren.",
+   "folie": "70–72"
+  },
+  {
+   "id": "fw1-v7-f09",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie unterscheidet sich ein endozentrisches von einem exozentrischen Kompositum?",
+   "antworten": [
+    "Beim endozentrischen Kompositum ist der Kopf gleichzeitig der Kern (Grundbedeutung).",
+    "Beim exozentrischen Kompositum ist das zweite Element zwar Kopf, aber nicht Kern.",
+    "Exozentrische Komposita haben im Deutschen ihren Kopf immer links.",
+    "Endozentrische Komposita enthalten keine freien Morpheme."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Endozentrisch bedeutet Kopf = Kern (*Wildschwein* ist ein Schwein). Exozentrisch bedeutet 'kernlos' (*Grünschnabel* ist kein Schnabel).",
+   "folie": 61
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-v7-a01",
+   "vl": 7,
+   "text": "Die Derivation unterscheidet sich von der Flexion dadurch, dass sie ein neues Lemma und nicht nur eine neue Wortform bildet.",
+   "wahr": true,
+   "erklaerung": "Derivation ist Wortbildung (neues Lemma), Flexion ist Wortformbildung.",
+   "folie": 16
+  },
+  {
+   "id": "fw1-v7-a02",
+   "vl": 7,
+   "text": "Derivationspräfixe entscheiden im Deutschen immer über die Wortart des entstehenden Wortes.",
+   "wahr": false,
+   "erklaerung": "Im Deutschen entscheiden Derivationssuffixe (die rechts stehen) über die Wortart, Präfixe (wie 'ver-') nicht unbedingt.",
+   "folie": "34–35"
+  },
+  {
+   "id": "fw1-v7-a03",
+   "vl": 7,
+   "text": "Das Suffix '-heit' steht nach betonter Silbe, während '-keit' nach unbetonter Silbe steht.",
+   "wahr": true,
+   "erklaerung": "Dies ist die phonologische Beschränkung für die Verteilung von '-heit' und '-keit'.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v7-a04",
+   "vl": 7,
+   "text": "Das Wort '#Jasager' ist im Deutschen pragmatisch nicht wohlgeformt und blockiert.",
+   "wahr": false,
+   "erklaerung": "Das Wort '#Sager' ist pragmatisch auffällig, aber Bezeichnungen wie 'Jasager' oder 'Frühaufsteher' sind wohlgeformt, da die Eigenschaft habituell ist.",
+   "folie": 25
+  },
+  {
+   "id": "fw1-v7-a05",
+   "vl": 7,
+   "text": "Die Konversion ist eine Unterart der Komposition, da zwei Stammmorpheme kombiniert werden.",
+   "wahr": false,
+   "erklaerung": "Konversion ist eine Unterart der Derivation (Wortartänderung ohne Derivationsaffix).",
+   "folie": 29
+  },
+  {
+   "id": "fw1-v7-a06",
+   "vl": 7,
+   "text": "Die 'Right-Hand-Head-Rule' besagt, dass der Kopf bei Wortbildungen im Deutschen rechts steht.",
+   "wahr": true,
+   "erklaerung": "Der Kopfparameter im Deutschen besagt, dass der Kopf immer das am weitesten rechts stehende Morphem ist.",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v7-a07",
+   "vl": 7,
+   "text": "Derivationssuffixe können neben Wortartmerkmalen auch Genusmerkmale vererben.",
+   "wahr": true,
+   "erklaerung": "Das Diminutivsuffix '-chen' vererbt beispielsweise das Genus Neutrum auf das Derivat 'Frauchen'.",
+   "folie": 47
+  },
+  {
+   "id": "fw1-v7-a08",
+   "vl": 7,
+   "text": "Bei einem exozentrischen Kompositum ist der Kopf gleichzeitig der Kern.",
+   "wahr": false,
+   "erklaerung": "Bei exozentrischen Komposita fällt der Kopf nicht mit dem Kern zusammen ('kernlose' Komposita).",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v7-a09",
+   "vl": 7,
+   "text": "Rektionskomposita sind eine Unterklasse der Determinativkomposita.",
+   "wahr": true,
+   "erklaerung": "Rektionskomposita bilden eine spezielle Untergruppe der Determinativkomposita, bei der das 1. Glied Objekt des 2. Glieds ist.",
+   "folie": 64
+  },
+  {
+   "id": "fw1-v7-a10",
+   "vl": 7,
+   "text": "Das Kompositum 'süß-sauer' ist ein Beispiel für ein Possessivkompositum.",
+   "wahr": false,
+   "erklaerung": "'süß-sauer' ist ein Kopulativkompositum mit zwei parataktischen (gleichberechtigten) Gliedern.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v7-a11",
+   "vl": 7,
+   "text": "Bei der Univerbierung wachsen Präposition und Nomen im Laufe eines Grammatikalisierungsprozesses zusammen.",
+   "wahr": true,
+   "erklaerung": "Beispiele wie 'aufgrund' oder 'mithilfe' zeigen diesen Prozess der Univerbierung.",
+   "folie": 67
+  },
+  {
+   "id": "fw1-v7-a12",
+   "vl": 7,
+   "text": "Die Semantik von Komposita drückt eine allgemeine Verbindung aus und wird häufig kontextuell festgelegt.",
+   "wahr": true,
+   "erklaerung": "Ein Begriff wie 'Fischfrau' kann je nach Kontext 'Frau eines Fisches', 'Fischverkäuferin' oder 'Sternzeichen Fische' bedeuten.",
+   "folie": 76
+  }
+ ],
+ "reihen": [
+  {
+   "id": "fw1-v7-r01",
+   "vl": 7,
+   "frage": "In welcher Reihenfolge verläuft der Analyse-Schritt bei der hierarchischen Derivationsanalyse des Adjektivs 'untragbar' (vom Ausgangspunkt zur Baumstruktur)?",
+   "schritte": [
+    "Zerlegung in die einzelnen Morpheme: un + trag + bar",
+    "Bestimmung des verbalen Stamms 'trag'",
+    "Verknüpfung von Stamm 'trag' + Suffix 'bar' zu Adjektiv 'tragbar'",
+    "Verknüpfung von Präfix 'un' + Adjektiv 'tragbar' zu Gesamtwort 'untragbar'"
+   ],
+   "erklaerung": "Zunächst werden die Morpheme zerlegt. Da '*un-trag' nicht existiert, verbindet sich zuerst der verbale Stamm 'trag' mit '-bar' zu 'tragbar' {A}, woran anschließend das Präfix 'un-' antritt.",
+   "folie": "36–39"
+  }
+ ]
+}

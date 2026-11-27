@@ -1,7 +1,4 @@
-# EV7_Morpho2.pdf
-Pfad: Eingang/FW1 Sprachwissenschaft
-Id: 1Eps0HtLf5HC-ruPmLQt4EnWq3nOJ9KGG
-## S1
+## F1
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Einführung in die Sprachwissenschaft
@@ -13,7 +10,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  23.11.2026/25.11.2026
 
  1 / 84
-## S2
+
+## F2
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -30,7 +28,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  2 / 84
-## S3
+
+## F3
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Klausur
@@ -41,7 +40,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  411 (IG Farben, Westend)
 
  3 / 84
-## S4
+
+## F4
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -58,7 +58,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  4 / 84
-## S5
+
+## F5
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Was bisher geschah
@@ -75,7 +76,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Morpheme, Morphemklassifikation, Flexion
 
  5 / 84
-## S6
+
+## F6
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Wiederholung
@@ -88,7 +90,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Adjektive im Deutschen?
 
  6 / 84
-## S7
+
+## F7
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Flexion und Wortarten
@@ -108,7 +111,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  komparierbar vs. nicht komparierbar
  Adjektive sind komparierbar, Pronomen nicht
  7 / 84
-## S8
+
+## F8
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Flexion und Wortarten
@@ -122,7 +126,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  find ✖ ✖ ✔ ✔ ✖
 
  8 / 84
-## S9
+
+## F9
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Aufgaben
@@ -133,7 +138,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Rührei; Eimer; Mogelei; essbar; gegessene; Rechner
 
  9 / 84
-## S10
+
+## F10
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Aufgaben
@@ -153,7 +159,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Wortbildung: gebundenes nominales Inhaltsmorphem
  (handelnde Person/Tätigkeit ausführenden Gegenstand))
  10 / 84
-## S11
+
+## F11
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Heute:
@@ -169,7 +176,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Linguistik. Stuttgart: Metzler (Kap. 2)
 
  11 / 84
-## S12
+
+## F12
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -186,7 +194,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  12 / 84
-## S13
+
+## F13
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -203,7 +212,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  13 / 84
-## S14
+
+## F14
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Teilgebiete der Morphologie
@@ -222,7 +232,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  grau+blau Plan+ung
 
  14 / 84
-## S15
+
+## F15
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Teilgebiete der Morphologie
@@ -239,7 +250,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Plan+ung
  Was unterscheidet Derivation von Komposition und Flexion?
  15 / 84
-## S16
+
+## F16
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivation
@@ -255,7 +267,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  gebundenen, nicht-lexikalischen Morphemen
 
  16 / 84
-## S17
+
+## F17
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivation
@@ -270,7 +283,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  3 Frau - Frauchen
 
  17 / 84
-## S18
+
+## F18
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -285,7 +299,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Warum sind diese Wörter nicht wohlgeformt?
 
  18 / 84
-## S19
+
+## F19
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -303,7 +318,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Sauberkeit, Verwertbarkeit, Zählbarkeit, Väterlichkeit, ...
 
  19 / 84
-## S20
+
+## F20
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -316,7 +332,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Wörter mit -abel?
 
  20 / 84
-## S21
+
+## F21
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -330,7 +347,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Herumgerenne, Angehupe, *Vergekaufe, *Vergegesse
 
  21 / 84
-## S22
+
+## F22
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -344,7 +362,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Welche Bedeutung hat Ge- -e überhaupt?
 
  22 / 84
-## S23
+
+## F23
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -362,7 +381,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Das Wort, Stuttgart: Metzler).
 
  23 / 84
-## S24
+
+## F24
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -375,7 +395,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  aber: brennbar, ?träumbar
 
  24 / 84
-## S25
+
+## F25
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -395,7 +416,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  bezeichnet wird, entweder habituell oder im
  Sprechmoment ausführen (Lüdeling 2000).
  25 / 84
-## S26
+
+## F26
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Derivationsaffixe
@@ -411,7 +433,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  deswegen nicht im Lexikon.
 
  26 / 84
-## S27
+
+## F27
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Produktivität
@@ -429,7 +452,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Vergleiche die produktive Bildung: chatgpt-bar
 
  27 / 84
-## S28
+
+## F28
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -446,7 +470,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  28 / 84
-## S29
+
+## F29
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Konversion
@@ -462,13 +487,15 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Im Englischen sehr produktiv bei der Verbbildung
 
  29 / 84
-## S30
+
+## F30
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Konversion
 
  30 / 84
-## S31
+
+## F31
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Denkübung
@@ -478,7 +505,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Suffix, Präfix sowie durch Konversion.
 
  31 / 84
-## S32
+
+## F32
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -495,7 +523,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  32 / 84
-## S33
+
+## F33
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -510,7 +539,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  -lich: täglich, gelblich, freundlich, wohnlich
 
  33 / 84
-## S34
+
+## F34
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -527,7 +557,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  wohnlich, fraglich
 
  34 / 84
-## S35
+
+## F35
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Beispiel
@@ -538,7 +569,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  verwundbar - Adjektiv
 
  35 / 84
-## S36
+
+## F36
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -563,7 +595,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  4 ; untrag+bar
 
  36 / 84
-## S37
+
+## F37
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -578,7 +611,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  37 / 84
-## S38
+
+## F38
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -597,7 +631,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  38 / 84
-## S39
+
+## F39
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -617,7 +652,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  39 / 84
-## S40
+
+## F40
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -630,7 +666,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  40 / 84
-## S41
+
+## F41
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -645,7 +682,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Adjektiv.
 
  41 / 84
-## S42
+
+## F42
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -662,7 +700,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  42 / 84
-## S43
+
+## F43
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -681,7 +720,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Nomen.
 
  43 / 84
-## S44
+
+## F44
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -694,7 +734,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {V} {A}
 
  44 / 84
-## S45
+
+## F45
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -709,7 +750,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Zumindest tun dies Suffixe.
 
  45 / 84
-## S46
+
+## F46
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -722,7 +764,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Welches Morphem ist der Kopf?
 
  46 / 84
-## S47
+
+## F47
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Hierarchie der Wortstruktur
@@ -740,7 +783,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  {Fem} {Neutrum}
 
  47 / 84
-## S48
+
+## F48
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Take-home-message
@@ -759,7 +803,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Right-Hand-Head-Rule).
 
  48 / 84
-## S49
+
+## F49
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Interim Zusammenfassung
@@ -776,7 +821,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Flexionsklassen, Kopf, Derivation
 
  49 / 84
-## S50
+
+## F50
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -793,7 +839,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  50 / 84
-## S51
+
+## F51
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -810,7 +857,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  51 / 84
-## S52
+
+## F52
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Komposition
@@ -828,7 +876,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  grau+blau
 
  52 / 84
-## S53
+
+## F53
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Komposition
@@ -840,7 +889,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  immer+fort; nötig+en+falls
 
  53 / 84
-## S54
+
+## F54
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Wortmonster - Monsterworte
@@ -855,7 +905,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Überwachung der Etikettierung des Fleischs vom Rind
 
  54 / 84
-## S55
+
+## F55
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Komposition
@@ -870,7 +921,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Komposition ein neues, komplexes Lemma.
 
  55 / 84
-## S56
+
+## F56
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Komposition
@@ -885,7 +937,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Es entsteht ein neues Lemma!
 
  56 / 84
-## S57
+
+## F57
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Komposition
@@ -898,7 +951,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Rotwein - weinrot
 
  57 / 84
-## S58
+
+## F58
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Kopf
@@ -912,7 +966,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Hausmusik: Femininum
 
  58 / 84
-## S59
+
+## F59
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Kopf und Kern
@@ -925,7 +980,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Der Kern trägt die Grundbedeutung des Kompositums.
 
  59 / 84
-## S60
+
+## F60
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Kopf und Kern
@@ -940,7 +996,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Wildschwein ≈ ‘wildes Schwein’, eine Art Schwein
 
  60 / 84
-## S61
+
+## F61
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Kopf und Kern
@@ -957,7 +1014,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Komposita endozentrisch.
 
  61 / 84
-## S62
+
+## F62
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -974,7 +1032,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  62 / 84
-## S63
+
+## F63
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Determinativkomposita
@@ -990,7 +1049,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Falsch+geld
 
  63 / 84
-## S64
+
+## F64
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Rektionskomposita
@@ -1006,7 +1066,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Mathematiklehrer (lehren(Mathematik)(x))
 
  64 / 84
-## S65
+
+## F65
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Kopulativkomposita
@@ -1021,7 +1082,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Österreich-Ungarn, Meyer-Landrut, nass-kalt
 
  65 / 84
-## S66
+
+## F66
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Possessivkomposita
@@ -1033,7 +1095,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Beispiele: Rot+kehlchen, Milch+gesicht, Dumm+kopf
 
  66 / 84
-## S67
+
+## F67
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Univerbierung
@@ -1051,7 +1114,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Unklar: Wo ist der Kopf???
 
  67 / 84
-## S68
+
+## F68
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Übungen
@@ -1063,7 +1127,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Hauskatze
 
  68 / 84
-## S69
+
+## F69
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -1080,7 +1145,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  69 / 84
-## S70
+
+## F70
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Strukturbäume
@@ -1091,7 +1157,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Rotweinglaskiste = Glaskiste für Rotwein
 
  70 / 84
-## S71
+
+## F71
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Strukturbäume
@@ -1107,7 +1174,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  rot Wein
 
  71 / 84
-## S72
+
+## F72
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Strukturbäume
@@ -1121,7 +1189,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  rot Wein Glas Kiste
 
  72 / 84
-## S73
+
+## F73
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -1138,7 +1207,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  73 / 84
-## S74
+
+## F74
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Semantik der Komposition
@@ -1155,7 +1225,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Goldstandard
  Goldpreis
  74 / 84
-## S75
+
+## F75
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Semantik der Komposition
@@ -1173,7 +1244,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  martküblich ist
 
  75 / 84
-## S76
+
+## F76
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Semantik der Komposition
@@ -1191,7 +1263,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Bedeutung wird häufig kontextuell festgelegt!
 
  76 / 84
-## S77
+
+## F77
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -1208,7 +1281,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  77 / 84
-## S78
+
+## F78
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Sonderfälle
@@ -1224,7 +1298,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Multisegmentale Kurzwörter: Schiri, Vokuhila, Kirmess
 
  78 / 84
-## S79
+
+## F79
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Reduplikation
@@ -1236,7 +1311,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Schickimicki > schick
 
  79 / 84
-## S80
+
+## F80
 Rückblick Derivation Köpfe Komposition Ausblick
 
  1 Rückblick
@@ -1253,7 +1329,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  5 Ausblick
 
  80 / 84
-## S81
+
+## F81
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Was Sie von heute mitnehmen sollten
@@ -1264,7 +1341,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Strukturbäume + Kopf
 
  81 / 84
-## S82
+
+## F82
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Rückblick: Aufgabe
@@ -1275,7 +1353,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  (1) Fliegt die Fliege oder flog die Fliege zu den Fliegen?
 
  82 / 84
-## S83
+
+## F83
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Ausblick
@@ -1287,7 +1366,8 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Bearbeiten Sie die folgenden Aufgaben.
 
  83 / 84
-## S84
+
+## F84
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Aufgaben

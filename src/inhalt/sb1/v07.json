@@ -1,0 +1,527 @@
+{
+ "meta": {
+  "nr": 7,
+  "titel": "Klassenführung",
+  "datum": "",
+  "datei": "Eingang/BW-A Sb1/07 Klassenführung WiSe 2026_27.pdf",
+  "folien": 60,
+  "erstellt": "2026-11-27",
+  "modelle": {
+   "erstellt": "cloudflare/gpt-oss-120b",
+   "geprueft": "gemini-flash-latest",
+   "zweit": "gemini-3.5-flash-lite"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Einführung\n- Klassenführung = **Classroom Management** (F17)\n- Ziel: Lernzeit maximieren, Störungen reduzieren (F17)\n\n### Klassenführung als Tiefenmerkmal\n:::matrix\nDimension | Erklärung\nKlassenführung | Steuerung des Unterrichtsflusses, Minimierung von Störungen (F10)\nKognitive Aktivierung | Lernende beschäftigen sich vertieft mit dem Lernstoff (F10)\nKonstruktive Unterstützung | Lehrkraft unterstützt bei Verständnisproblemen (F10)\n:::\n\n### Kounins Merkmale\n:::vergleich Kounins Merkmale (F21-26)\n# Merkmal\n- Disziplinierung (weniger relevant)\n# Allgegenwart & Überlappung\n- Withitness, Blick überall (F22)\n- Mehrere Bereiche gleichzeitig im Blick (F22)\n# Reibungslosigkeit & Schwung\n- Fließender Unterricht, Schwung behalten (F23-24)\n# Gruppenmobilisierung\n- Alle Schüler aktiv, Fokus auf die Gruppe (F25)\n# Abwechslung & Herausforderung\n- Varietät, kognitive Herausforderung (F26)\n:::\n\n### Interaktionsordnungen & Regeln\n- Interaktionsordnungen = regelbasierte Interaktionen zwischen Lernenden, Lerngegenstand und Lehrperson (F30)\n- **Regeln**: konkrete Verhaltensanforderungen (F31)\n- **Routinen**: wiederkehrende Verhaltensweisen (F31)\n\n:::baum Komponenten der Klassenführung (F18)\nKlassenführung\n  Steuerung des Unterrichtsflusses :: Planung, Strukturierung, Monitoring\n  Etablierung von Interaktionsordnungen :: Regeln, Routinen, Rituale\n  Umgang mit Störungen :: Interventionen, Arbeitsbündnis\n:::\n\n### Prävention & Intervention von Störungen\n- Primärer Handlungsvektor = geplante Unterrichtsaktivität (F41)\n- Sekundärer Handlungsvektor = konkurrierende Schüleraktivitäten (F41)\n- Interventionstypen (F42): beiläufig, direkte knappe, ausdrückliche\n\n:::kette Ablauf einer Intervention (F42)\nBeobachtung :: Lehrkraft nimmt Störung wahr\n-> Auswahl des Interventionstyps :: beiläufig, direkt, ausdrücklich\n-> Durchführung :: kurze Ermahnung, klare Grenzziehung\n:::\n\n### Professionalisierung\n- COMP-Programm (Classroom Organization Management Program) (F53-55)\n- Sieben Kernthemen: Organisation, Regeln, Bewertung, Konsequenzen, Planung, Engagement-Strategien, Jahresbeginn (F54)\n- Positive Effekte: mehr Sicherheit, mehr CM-Strategien, höhere Motivation (F55)\n\n:::matrix Primärer vs. Sekundärer Vektor (F41)\n | Vektor | Fokus |\n|---|---|\n| Primär | Lehrplan, Lernziel |\n| Sekundär | Schüler-Eigenaktivitäten |\n:::\n\n:::zeit Forschungsbefunde zur Klassenführung (F49)\n2023 :: Hattie (Meta-Analyse) bestätigt positiven Effekt\n2026 :: Korpershoek et al. aktualisieren Meta-Analyse\n:::",
+ "karten": [
+  {
+   "id": "sb1-v7-k01",
+   "vl": 7,
+   "vorne": "Klassenführung (Definition)",
+   "hinten": "Alle Handlungen und Strategien, die Ordnungsstrukturen im Klassenzimmer herstellen und erhalten, um Lernzeit zu maximieren (Helmke 2012)",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v7-k02",
+   "vl": 7,
+   "vorne": "Allgegenwart (Withitness)",
+   "hinten": "Lehrkraft hat „Augen im Hinterkopf“ und nimmt das gesamte Klassenverhalten wahr (F22)",
+   "folie": 22,
+   "paar": [
+    "Allgegenwart (Withitness)",
+    "Lehrkraft hat „Augen im Hinterkopf“ und nimmt das gesamte Klassenverhalten wahr (F22)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k03",
+   "vl": 7,
+   "vorne": "Überlappung",
+   "hinten": "Fähigkeit, gleichzeitig mehrere Bereiche im Klassenzimmer zu beobachten und zu steuern (F22)",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-k04",
+   "vl": 7,
+   "vorne": "Reibungslosigkeit",
+   "hinten": "Unterricht verläuft ohne Unterbrechungen; flüssiger Ablauf (F23)",
+   "folie": 23,
+   "paar": [
+    "Reibungslosigkeit",
+    "Unterricht verläuft ohne Unterbrechungen; flüssiger Ablauf (F23)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k05",
+   "vl": 7,
+   "vorne": "Schwung",
+   "hinten": "Dynamik, die den Unterricht am Laufen hält und Motivation erzeugt (F23-24)",
+   "folie": 24,
+   "paar": [
+    "Schwung",
+    "Dynamik, die den Unterricht am Laufen hält und Motivation erzeugt (F23-24)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k06",
+   "vl": 7,
+   "vorne": "Gruppenmobilisierung",
+   "hinten": "Aktivierung der gesamten Lerngruppe, alle erhalten Aufmerksamkeit (F25)",
+   "folie": 25,
+   "paar": [
+    "Gruppenmobilisierung",
+    "Aktivierung der gesamten Lerngruppe, alle erhalten Aufmerksamkeit (F25)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k07",
+   "vl": 7,
+   "vorne": "Abwechslung und Herausforderung",
+   "hinten": "Variierte, anspruchsvolle Lernaktivitäten zur Vermeidung von Überdruss (F26)",
+   "folie": 26,
+   "paar": [
+    "Abwechslung und Herausforderung",
+    "Variierte, anspruchsvolle Lernaktivitäten zur Vermeidung von Überdruss (F26)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k08",
+   "vl": 7,
+   "vorne": "Interaktionsordnung",
+   "hinten": "Regelbasierte Interaktion zwischen Lernenden, Lerngegenstand und Lehrperson (F30)",
+   "folie": 30,
+   "paar": [
+    "Interaktionsordnung",
+    "Regelbasierte Interaktion zwischen Lernenden, Lerngegenstand und Lehrperson (F30)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k09",
+   "vl": 7,
+   "vorne": "Regel (im Unterricht)",
+   "hinten": "Konkrete Verhaltensanforderung, die einen reibungslosen Ablauf ermöglicht (F31)",
+   "folie": 31,
+   "paar": [
+    "Regel (im Unterricht)",
+    "Konkrete Verhaltensanforderung, die einen reibungslosen Ablauf ermöglicht (F31)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k10",
+   "vl": 7,
+   "vorne": "Routine (im Unterricht)",
+   "hinten": "Wiederkehrendes Verhaltensmuster in spezifischen Situationen (F31)",
+   "folie": 31,
+   "paar": [
+    "Routine (im Unterricht)",
+    "Wiederkehrendes Verhaltensmuster in spezifischen Situationen (F31)"
+   ]
+  },
+  {
+   "id": "sb1-v7-k11",
+   "vl": 7,
+   "vorne": "Primärer Handlungsvektor",
+   "hinten": "Von der Lehrkraft geplante Unterrichtsaktivität, auf die alle Lernenden ausgerichtet werden (F41)",
+   "folie": 41
+  },
+  {
+   "id": "sb1-v7-k12",
+   "vl": 7,
+   "vorne": "Sekundärer Handlungsvektor",
+   "hinten": "Von Lernenden initiierte, konkurrierende Aktivitäten, die vom primären Vektor ablenken (F41)",
+   "folie": 41
+  },
+  {
+   "id": "sb1-v7-k13",
+   "vl": 7,
+   "vorne": "Beiläufige Intervention",
+   "hinten": "Nonverbale, kurze Reaktion wie Körperpräsenz, um Störung zu unterbinden (F42)",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-k14",
+   "vl": 7,
+   "vorne": "Direkte knappe Intervention",
+   "hinten": "Kurze verbale Ermahnung, wenig Zeitverlust (F42)",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-k15",
+   "vl": 7,
+   "vorne": "Ausdrückliche Intervention",
+   "hinten": "Klare Grenzziehung nach erfolglosen niederschwelligen Maßnahmen (F42)",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-k16",
+   "vl": 7,
+   "vorne": "Time on Task",
+   "hinten": "Zeit, in der Lernende aktiv mit dem Lernstoff arbeiten; starker Prädiktor für Lernerfolg (F16)",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v7-k17",
+   "vl": 7,
+   "vorne": "Komponente: Monitoring",
+   "hinten": "Lehrkraft beobachtet kontinuierlich das Lernverhalten und passt den Unterricht an (F18)",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v7-k18",
+   "vl": 7,
+   "vorne": "Komponente: Arbeitsbündnis",
+   "hinten": "Kooperative Beziehung zwischen Lehrkraft und Schüler*innen, Grundlage für Klassenführung (F18)",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v7-k19",
+   "vl": 7,
+   "vorne": "COMP-Programm",
+   "hinten": "Mehrtägige Workshops für Lehrkräfte zur Professionalisierung von Klassenmanagement (F53-55)",
+   "folie": "53–55"
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb1-v7-f01",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Wie definiert Helmke (2012) Klassenführung?",
+   "antworten": [
+    "Alle Handlungen und Strategien, die Ordnungsstrukturen im Klassenzimmer herstellen und erhalten, um Lernzeit zu maximieren.",
+    "Die Planung von Lerninhalten und deren didaktische Aufbereitung.",
+    "Die Auswahl von Lehrbüchern und Materialien für den Unterricht.",
+    "Die Bewertung von Schülerleistungen am Ende einer Einheit.",
+    "Die Erstellung von Stundenplänen für das gesamte Schuljahr."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Definition stammt aus Folie 17. Die falschen Optionen beschreiben andere Unterrichtsaufgaben, nicht Klassenführung.",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v7-f02",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welches Merkmal gehört zu Kounins fünf Merkmalen effektiver Klassenführung?",
+   "antworten": [
+    "Allgegenwart (Withitness)",
+    "Differenzierung nach Lernstilen",
+    "Einsatz digitaler Medien",
+    "Individuelle Lernzielvereinbarung",
+    "Projektbasierter Unterricht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Allgegenwart ist das erste Merkmal (F21-22). Die anderen Optionen sind keine Kounin-Merkmale.",
+   "folie": "21–22"
+  },
+  {
+   "id": "sb1-v7-f03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was unterscheidet Allgegenwart von Überlappung?",
+   "antworten": [
+    "Allgegenwart bedeutet, alles im Blick zu haben; Überlappung bezeichnet die gleichzeitige Aufmerksamkeit für mehrere Bereiche.",
+    "Allgegenwart bezieht sich auf die körperliche Präsenz, Überlappung auf die räumliche Anordnung des Klassenraums.",
+    "Allgegenwart ist das Setzen von Regeln, Überlappung das Einführen von Routinen.",
+    "Allgegenwart betrifft die Lerninhalte, Überlappung die Lernziele.",
+    "Allgegenwart ist ein Synonym für Disziplinierung, Überlappung für Gruppenmobilisierung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 22 beschreiben beide Begriffe klar. Die falschen Antworten vermischen andere Konzepte.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-f04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welcher Unterschied besteht zwischen einer Regel und einer Routine?",
+   "antworten": [
+    "Regeln sind konkrete Verhaltensanforderungen, Routinen wiederkehrende Verhaltensmuster.",
+    "Regeln gelten nur für die Lehrkraft, Routinen nur für Schüler*innen.",
+    "Regeln sind schriftlich, Routinen mündlich.",
+    "Regeln können nicht geändert werden, Routinen sind flexibel.",
+    "Regeln beziehen sich auf Inhalte, Routinen auf Lernziele."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Definitionen aus Folie 31. Die falschen Optionen verwechseln Zuständigkeiten und Formate.",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v7-f05",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Frau Müller bemerkt, dass in ihrer 3. Klasse häufig Gespräche neben dem Unterricht stattfinden. Welcher Interventionsstil nach Wettstein & Scherzinger (2018) ist am geeignetsten, wenn sie die Störung schnell beenden möchte?",
+   "antworten": [
+    "Direkte knappe Intervention",
+    "Beiläufige Intervention",
+    "Ausdrückliche Intervention",
+    "Keine Intervention, erst nach der Stunde reflektieren",
+    "Einzelgespräch nach dem Unterricht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Direkte knappe Interventionen sind laut Folie 42 für schnelle, kurze Ermahnungen gedacht. Beiläufige sind zu subtil, ausdrückliche zu stark, und die anderen Optionen verzögern die Reaktion.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-f06",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "In einer Stunde plant Herr Braun zu Beginn klare Regeln und ein Belohnungssystem. Welche Komponente der Klassenführung deckt das am besten ab?",
+   "antworten": [
+    "Regeln und Routinen",
+    "Monitoring",
+    "Arbeitsbündnis",
+    "Gruppenmobilisierung",
+    "Reibungslosigkeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Regeln und Routinen (F31) umfassen das Aufstellen von Verhaltensregeln und Belohnungen. Monitoring ist Beobachtung, Arbeitsbündnis die Beziehung, Gruppenmobilisierung die Aktivierung der Gruppe, Reibungslosigkeit den Fluss.",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v7-f07",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft nutzt eine 'Meldekette', bei der Schüler*innen nach einer Frage die Namen ihrer Mitschüler*innen nennen. Welches Kounin-Merkmal wird damit besonders gefördert?",
+   "antworten": [
+    "Gruppenmobilisierung",
+    "Allgegenwart",
+    "Reibungslosigkeit",
+    "Abwechslung und Herausforderung",
+    "Disziplinierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Meldeketten aktivieren die ganze Klasse und geben allen Aufmerksamkeit (F25). Die anderen Merkmale beziehen sich auf andere Aspekte.",
+   "folie": 38
+  },
+  {
+   "id": "sb1-v7-f08",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Was versteht man unter 'Time on Task'?",
+   "antworten": [
+    "Zeit, in der Lernende aktiv am Lernstoff arbeiten.",
+    "Gesamtdauer des Unterrichts pro Woche.",
+    "Zeit, die Lehrkraft für Vorbereitung benötigt.",
+    "Pausenzeit zwischen den Unterrichtsstunden.",
+    "Zeit, die für Hausaufgaben aufgewendet wird."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Definition aus Folie 16. Andere Optionen beschreiben andere Zeitbegriffe.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v7-f09",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welches der folgenden Elemente ist KEIN Bestandteil der Komponenten der Klassenführung nach Ophardt & Thiel (2022)?",
+   "antworten": [
+    "Technologieeinsatz",
+    "Planung des Unterrichts",
+    "Umgang mit Störungen",
+    "Regeln und Routinen",
+    "Arbeitsbündnis"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Auflistungen (F18, 29, 36) enthalten Planung, Störungen, Regeln, Arbeitsbündnis, aber keinen expliziten Punkt zu Technologie.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v7-f10",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussage trifft auf den primären Handlungsvektor zu?",
+   "antworten": [
+    "Er ist die von der Lehrkraft geplante Unterrichtsaktivität.",
+    "Er entsteht durch private Gespräche der Schüler*innen.",
+    "Er beschreibt die Bewertung von Schülerleistungen.",
+    "Er ist ausschließlich nonverbale Kommunikation.",
+    "Er beinhaltet nur die Materialauswahl."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Primärer Vektor definiert in Folie 41 als geplante Aktivität. Die falschen Antworten beschreiben sekundäre oder andere Prozesse.",
+   "folie": 41
+  },
+  {
+   "id": "sb1-v7-f11",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Lena beobachtet, dass nach einer kurzen Erklärung mehrere Schüler gleichzeitig anfangen zu schreiben, obwohl sie nicht gefragt wurden. Welche Kounin-Komponente fehlt hier vermutlich?",
+   "antworten": [
+    "Überlappung",
+    "Allgegenwart",
+    "Reibungslosigkeit",
+    "Abwechslung und Herausforderung",
+    "Gruppenmobilisierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Überlappung (F22) bedeutet, mehrere Bereiche gleichzeitig im Blick zu haben. Ohne sie erkennt die Lehrkraft das gleichzeitige Schreiben nicht. Allgegenwart ist das generelle Bewusstsein, die anderen Merkmale passen nicht.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-f12",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welches Programm richtet sich an Lehrkräfte zur Professionalisierung von Klassenführung?",
+   "antworten": [
+    "Classroom Organization Management Program (COMP)",
+    "Projektbasierte Lerninitiative (PBL)",
+    "Digital Learning Lab (DLL)",
+    "Inklusionsnetzwerk (INK)",
+    "Sprachförderungsprogramm (SFP)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "COMP wird auf den Folien 53-55 beschrieben. Die anderen Programme gehören nicht zum Thema Klassenführung.",
+   "folie": "53–55"
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v7-a01",
+   "vl": 7,
+   "text": "Allgegenwart bedeutet, dass die Lehrkraft jederzeit die gesamte Klasse im Blick hat.",
+   "wahr": true,
+   "erklaerung": "Folien 22 definieren Allgegenwart als „Withitness“, also das ständige Beobachten aller Schüler*innen.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-a02",
+   "vl": 7,
+   "text": "Überlappung ist ein Synonym für Allgegenwart.",
+   "wahr": false,
+   "erklaerung": "Überlappung bezeichnet die Fähigkeit, mehrere Bereiche gleichzeitig zu beobachten, nicht dasselbe wie Allgegenwart (F22).",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-a03",
+   "vl": 7,
+   "text": "Reibungslosigkeit bedeutet, dass der Unterricht ohne jegliche Pausen abläuft.",
+   "wahr": false,
+   "erklaerung": "Reibungslosigkeit meint einen fließenden Unterricht, nicht das Fehlen von Pausen (F23-24).",
+   "folie": 23
+  },
+  {
+   "id": "sb1-v7-a04",
+   "vl": 7,
+   "text": "Gruppenmobilisierung fokussiert darauf, die gesamte Lerngruppe zu aktivieren.",
+   "wahr": true,
+   "erklaerung": "Definition aus Folie 25: Fokus auf die Gesamtheit der Lernenden.",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v7-a05",
+   "vl": 7,
+   "text": "Abwechslung und Herausforderung sollen Überdruss im Unterricht verhindern.",
+   "wahr": true,
+   "erklaerung": "Folien 26 beschreiben, dass abwechslungsreiche, herausfordernde Aufgaben Überdruss vermeiden.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v7-a06",
+   "vl": 7,
+   "text": "Interaktionsordnungen sind nur für die Interaktion zwischen Lehrkraft und Lernenden relevant.",
+   "wahr": false,
+   "erklaerung": "Sie umfassen Interaktionen zwischen Lernenden, Lerngegenstand und Lehrperson (F30).",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v7-a07",
+   "vl": 7,
+   "text": "Regeln beschreiben konkrete Verhaltensanforderungen, Routinen wiederkehrende Verhaltensweisen.",
+   "wahr": true,
+   "erklaerung": "Klare Unterscheidung laut Folie 31.",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v7-a08",
+   "vl": 7,
+   "text": "Time on Task ist kein signifikanter Prädiktor für Lernerfolge.",
+   "wahr": false,
+   "erklaerung": "Folien 16 betonen, dass Time on Task ein wichtiger Prädiktor ist.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v7-a09",
+   "vl": 7,
+   "text": "Primärer Handlungsvektor entsteht, wenn Schüler*innen eigene Gespräche führen.",
+   "wahr": false,
+   "erklaerung": "Das beschreibt den sekundären Handlungsvektor (F41).",
+   "folie": 41
+  },
+  {
+   "id": "sb1-v7-a10",
+   "vl": 7,
+   "text": "Beiläufige Interventionen sind verbale Ermahnungen, die viel Zeit beanspruchen.",
+   "wahr": false,
+   "erklaerung": "Beiläufige Interventionen sind nonverbale und kurz (F42).",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-a11",
+   "vl": 7,
+   "text": "Das COMP-Programm besteht aus sieben Kernthemen, darunter Organisation des Klassenraums und Bewertungssysteme.",
+   "wahr": true,
+   "erklaerung": "Aufzählung in Folie 54.",
+   "folie": 54
+  },
+  {
+   "id": "sb1-v7-a12",
+   "vl": 7,
+   "text": "Kounins Merkmal 'Disziplinierung' wurde in späteren Studien als unwichtig befunden.",
+   "wahr": true,
+   "erklaerung": "Hinweis auf Folie 21, dass Disziplinierung in Folgestudien weniger relevant war.",
+   "folie": 21
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb1-v7-r01",
+   "vl": 7,
+   "frage": "In welcher Reihenfolge sollten die grundlegenden Schritte zur Etablierung von Klassenführung durchgeführt werden?",
+   "schritte": [
+    "Regeln und Routinen gemeinsam mit den Schüler*innen erarbeiten",
+    "Monitoring etablieren, um das Verhalten zu beobachten",
+    "Umgang mit Störungen planen (Interventionen festlegen)",
+    "Arbeitsbündnis zwischen Lehrkraft und Schüler*innen stärken"
+   ],
+   "erklaerung": "Die Reihenfolge orientiert sich an den Komponenten der Klassenführung (F18, 31, 42) – zuerst klare Regeln, dann Beobachtung, dann Reaktionsstrategien, zuletzt die Beziehung festigen.",
+   "folie": "31–42"
+  }
+ ]
+}

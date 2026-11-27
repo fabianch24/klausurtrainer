@@ -1,7 +1,4 @@
-# 07 Klassenführung WiSe 2026_27.pdf
-Pfad: Eingang/BW-A Sb1
-Id: 1uMFNugwzm1TZ0GdkutrW0MLj2JgzMU7k
-## S1
+## F1
 Vorlesung „BW-A-Sb1: Einführung in Unterricht,
  Diagnostik und Beratung“ (Sitzung 7)
 
@@ -9,7 +6,8 @@ Vorlesung „BW-A-Sb1: Einführung in Unterricht,
  Prof. Dr. Ilonca Hardy
 
 Ilonca Hardy | BW-A-Sb1
-## S2
+
+## F2
 Gliederung der Vorlesung
 
  1. Grundlagen von Unterricht
@@ -22,7 +20,8 @@ Gliederung der Vorlesung
 IloncaIlonca
  Hardy | /BW-A-Sb1
  Hardy BW-A (Sb1) 2
-## S3
+
+## F3
 Übersicht heutige Sitzung
 
  4. Unterrichtsqualität
@@ -36,11 +35,13 @@ IloncaIlonca
 IloncaIlonca
  Hardy | /BW-A-Sb1
  Hardy BW-A (Sb1) 3
-## S4
+
+## F4
 Was ist guter Unterricht?
 
 Ilonca Hardy | BW-A-Sb1 4
-## S5
+
+## F5
 Das Angebots-Nutzungs-Modell
 
  Familie
@@ -62,7 +63,8 @@ Das Angebots-Nutzungs-Modell
  Kontext
 
 Ilonca Hardy | BW-A-Sb1 aus Kunter &Trautwein (2018), nach Helmke (2009) 5
-## S6
+
+## F6
 Was alles so im Unterricht passieren kann…
 
 Wie ist die Klasse
@@ -76,7 +78,8 @@ die Schüler*innen?
  Was passiert denn
  überhaupt?
 Ilonca Hardy | BW-A-Sb1
-## S7
+
+## F7
 Literatur zum Nachlesen und Vertiefen
 
 Kapitel 4.2 in:
@@ -91,12 +94,14 @@ Ophardt, D. & Thiel, F. (2013). Klassenmanagement: Ein Handbuch für Studium und
  Kohlhammer.
 
 Ilonca Hardy | BW-A-Sb1 7
-## S8
+
+## F8
 4.1.1 Oberflächen- und
 Tiefenmerkmale
 
 Ilonca Hardy | BW-A-Sb1
-## S9
+
+## F9
 Unterrichtsangebot: Begriffsklärung
 
 Organisationsformen
@@ -114,7 +119,8 @@ Lehr-Lernprozesse
  Tiefenmerkmale
 
  Ilonca Hardy | BW-A-Sb1 (Kunter und Trautwein, 2026) 9
-## S10
+
+## F10
 Tiefenmerkmale des Unterrichts
 
  Dimension Erklärung
@@ -131,12 +137,14 @@ Tiefenmerkmale des Unterrichts
  Unterstützung zwischen Lehrkraft und Lernenden durch Wertschätzung und
  Respekt geprägt?
 Ilonca Hardy | BW-A-Sb1 10
-## S11
+
+## F11
 4.1.2 Klassenführung als
 Tiefenmerkmal
 
 Ilonca Hardy | BW-A-Sb1
-## S12
+
+## F12
 Was ist „guter“ Unterricht?
 
 • Frau Zanders
@@ -155,7 +163,8 @@ Was ist „guter“ Unterricht?
  http://www.raphaelherrmann.de/Neue%20Homepage%20Klasse%2010/Bilder/schueler.jpg
 
 Ilonca Hardy | BW-A-Sb1 12
-## S13
+
+## F13
 Ordnungen im Unterricht herstellen
 – zwei Beispiele
 
@@ -166,7 +175,8 @@ Ordnungen im Unterricht herstellen
 → Wie kann qualitätsvolles Klassenmanagement aussehen?
 
 Ilonca Hardy | BW-A-Sb1 13
-## S14
+
+## F14
 Anteil effektiver Lernzeit
 
 Wieviel Prozent der Gesamtschulzeit entfallen in der Grundschule
@@ -174,11 +184,13 @@ auf effektive Lernzeit (aktive Lernzeit für sinnvolle, das Lernen
 fördernde Aufgaben)?
 
 Ilonca Hardy | BW-A-Sb1 14
-## S15
+
+## F15
 Aus: Woolfolk, 2014, S. 436
 
 Ilonca Hardy | BW-A-Sb1 15
-## S16
+
+## F16
 Was zählt: Time on Task
 
 • Die Zeit, in der sich die Lernenden mit dem Lernstoff beschäftigen, ist der
@@ -189,7 +201,8 @@ Was zählt: Time on Task
  (Marzano & Marzano, 2003; Seidel & Shavelson, 2007; Wang et al., 1993)
 
 Ilonca Hardy | BW-A-Sb1 16
-## S17
+
+## F17
 Klassenführung als Tiefendimension des Unterrichts
 
  Klassenführung (Classroom Management)
@@ -200,7 +213,8 @@ Klassenführung als Tiefendimension des Unterrichts
  (Kunter & Trautwein, 2026, S. 90)
 
  Ilonca Hardy | BW-A-Sb1 17
-## S18
+
+## F18
 Komponenten der Klassenführung
 
  Klassenführung
@@ -223,11 +237,13 @@ Interaktionsordnung
  Ophardt & Thiel, 2022; Kunter & Trautwein, 2026
 
 Ilonca Hardy | BW-A-Sb1 18
-## S19
+
+## F19
 4.1.3 Die Studien von Kounin
 
 Ilonca Hardy | BW-A-Sb1
-## S20
+
+## F20
 Worum geht es?
 Die berühmten Studien von J. Kounin
 • Kounin (1976) prägte den Begriff des Classroom Managements
@@ -242,7 +258,8 @@ Die berühmten Studien von J. Kounin
  „gute Classroom-Manager“? Bild: Bayerische Staatszeitung
 
 Ilonca Hardy | BW-A-Sb1 20
-## S21
+
+## F21
 Merkmale effektiver Klassenführung nach Kounin
 
 1. Disziplinierung*
@@ -253,7 +270,8 @@ Merkmale effektiver Klassenführung nach Kounin
  * In Folgestudien als weniger relevant erwiesen
 
 Ilonca Hardy | BW-A-Sb1 21
-## S22
+
+## F22
 Allgegenwärtigkeit und Überlappung
 
  • Allgegenwärtigkeit
@@ -264,7 +282,8 @@ Allgegenwärtigkeit und Überlappung
  − Fähigkeit, sich um mehrere Bereiche gleichzeitig kümmern zu können
 
 Ilonca Hardy | BW-A-Sb1 22
-## S23
+
+## F23
 Reibungslosigkeit und Schwung
 • Wenige Unterbre- Negativbeispiel:
  chungen (Lehrer): „Wir haben die Bücher alle verteilt, wer jetzt keins
@@ -281,7 +300,8 @@ Reibungslosigkeit und Schwung
 
 Ilonca Hardy | BW-A-Sb1 (Ophardt & Thiel, 2013, S.23
  49)
-## S24
+
+## F24
 Reibungslosigkeit und Schwung (Forts.)
 • Wenige Unterbre- Positivbeispiel:
  chungen „Fräulein Smith arbeitet mit der Gruppe der „Rockets“ im
@@ -297,7 +317,8 @@ Reibungslosigkeit und Schwung (Forts.)
 
 Ilonca Hardy | BW-A-Sb1 (Kounin, 2006, S. 102)
  24
-## S25
+
+## F25
 Gruppenmobilisierung
 
 • Die Lerngruppe als Ganzes bleibt im Fokus
@@ -312,7 +333,8 @@ Gruppenmobilisierung
  wer als nächstes aufgerufen wird;
  − Einbeziehung neuer, ungewöhnlicher Materialien (nach Seidel, 2009)
 Ilonca Hardy | BW-A-Sb1 25
-## S26
+
+## F26
 Abwechslung und Herausforderung
 
 • Anregende Lernaktivitäten
@@ -321,7 +343,8 @@ Abwechslung und Herausforderung
 • Kognitive Herausforderungen wählen
 
 Ilonca Hardy | BW-A-Sb1 26
-## S27
+
+## F27
 Bedeutung der Arbeiten Kounins
 
 • Kounin veränderte das pädagogische Verständnis vom Umgang mit Störungen
@@ -334,12 +357,14 @@ Bedeutung der Arbeiten Kounins
  (un-)erwünscht sind!
 
 Ilonca Hardy | BW-A-Sb1 27
-## S28
+
+## F28
 4.1.4 Etablierung von
 Interaktionsordnungen in der Klasse
 
 Ilonca Hardy | BW-A-Sb1
-## S29
+
+## F29
 Komponenten der Klassenführung
 
  Klassenführung
@@ -362,7 +387,8 @@ Interaktionsordnung
  Ophardt & Thiel, 2022; Kunter & Trautwein, 2026
 
 Ilonca Hardy | BW-A-Sb1 29
-## S30
+
+## F30
 Was sind Interaktionsordnungen?
 Interaktionsordnungen sind solche Interaktionen zwischen Lernenden,
 Lerngegenstand und Lehrperson, die nach bestimmten Regeln ablaufen.
@@ -376,7 +402,8 @@ und Teilnehmer gewisse Grundregeln einhalten" (Brünken, Münzer & Spinath,
 2019, S. 306)
 
 Ilonca Hardy | BW-A-Sb1 30
-## S31
+
+## F31
 Etablieren von Regeln und Routinen
  • Regeln beschreiben konkrete Verhaltensanforderungen, die Voraussetzung für einen
  reibungslosen Unterricht darstellen (Ophardt & Thiel, 2013, S. 59)
@@ -390,7 +417,8 @@ Etablieren von Regeln und Routinen
 
 → mit Schüler*innen erarbeiten, besprechen und präsent halten (z.B. Poster, Erinnerung)
  Ilonca Hardy | BW-A-Sb1 31
-## S32
+
+## F32
 Beispiele Regeln
 Regelbereich Konkretes Problem
 Antworten • Müssen sich die Schüler/innen melden?
@@ -402,7 +430,8 @@ aufstehen • Wann kann ein/e Schüler/in zum Lehrerpult kommen?
  Borich, 2007; aus Helmke, 2009; S. 181
 
 Ilonca Hardy | BW-A-Sb1 32
-## S33
+
+## F33
 Videoanalyse: Unterrichtsbeispiele
 
 Beobachtungsauftrag:
@@ -414,7 +443,8 @@ https://www.youtube.com/watch?v=GIHYmRl5IR8
  dies?
 
 Ilonca Hardy | BW-A-Sb1 33
-## S34
+
+## F34
 Planung von Unterricht und der richtige Anfang
 
 Gute Classroom-Manager sind gut vorbereitet - schon bevor sie auf die Schüler*innen
@@ -429,12 +459,14 @@ treffen!
 • speziell am Anfang mit großer Konsequenz vorgehen
  (Marzano et al., 2005)
 Ilonca Hardy | BW-A-Sb1 34
-## S35
+
+## F35
 4.1.4 Steuerung des
 Unterrichtsflusses
 
 Ilonca Hardy | BW-A-Sb1
-## S36
+
+## F36
 Komponenten der Klassenführung
 
  Klassenführung
@@ -457,7 +489,8 @@ Interaktionsordnung
  Ophardt & Thiel, 2022; Kunter & Trautwein, 2026
 
 Ilonca Hardy | BW-A-Sb1 36
-## S37
+
+## F37
 Strukturierung und Aufmerksamkeitslenkung
 • Vorausschau auf den Ablauf des Unterrichts, Advance Organizers (verbal,
  bildlich) → Handlungsprogramm
@@ -470,7 +503,8 @@ Strukturierung und Aufmerksamkeitslenkung
  (Kunter & Trautwein, 2026; Gold & Holodynski, 2011; Ophardt & Thiel, 2013)
 
 Ilonca Hardy | BW-A-Sb1 37
-## S38
+
+## F38
 Beispiele für Aufmerksamkeitslenkung
 • Fragen an die ganze Klasse stellen
 • Beim Aufrufen Namen der Schüler:innen erst nach der Frage nennen
@@ -479,7 +513,8 @@ Beispiele für Aufmerksamkeitslenkung
 • Abstimmungen und gemeinsam gegebene Handzeichen der Klasse
 
  Ilonca Hardy | BW-A-Sb1 38
-## S39
+
+## F39
 Störungen im Unterricht
 
 Lohmann (2007, S. 12): „Unterrichtsstörungen sind Ereignisse, die den Lehr-Lern-Prozess
@@ -493,14 +528,16 @@ setzen.“
  Schüler:innen im Unterrichtsgeschehen (Marusic, 2023).
 
 Ilonca Hardy | BW-A-Sb1 39
-## S40
+
+## F40
 Modell der Produktion und Rezeption von
 Störungen im Unterricht
 
  Theoriemodell nach Eckstein,
  Grob & Reusser, 2022, S. 5
 Ilonca Hardy | BW-A-Sb1 40
-## S41
+
+## F41
 Primärer und sekundärer Handlungsvektor
 
 • Primärer Handlungsvektor: Von der Lehrkraft geplante Unterrichtsaktivität
@@ -515,7 +552,8 @@ Primärer und sekundärer Handlungsvektor
  (Ophardt & Thiel, 2013/2022)
 
 Ilonca Hardy | BW-A-Sb1 41
-## S42
+
+## F42
 Auf dem Weg zur Prävention von Störungen
 „Als Grundsatz gilt: Eine Reaktion der Lehrperson auf eine Störung sollte nie
 mehr stören als diese selbst.“ (Wettstein & Scherzinger, 2018, S. 28)
@@ -531,7 +569,8 @@ mehr stören als diese selbst.“ (Wettstein & Scherzinger, 2018, S. 28)
 • Reflexion von Unterricht und professionelle Entwicklung
  (Wettstein & Scherzinger, 2018; Ophardt & Thiel, 2022)
  Ilonca Hardy | BW-A-Sb1 42
-## S43
+
+## F43
 Videobeispiel
 
 • Unterrichtsstörungen und Reflexion von Unterricht
@@ -539,7 +578,8 @@ Videobeispiel
 https://www.youtube.com/watch?v=GIHYmRl5IR8
 
 Ilonca Hardy | BW-A-Sb1 43
-## S44
+
+## F44
 Weitere regulierende (disziplinäre) Maßnahmen
 
 • unmittelbare verbale Reaktionen der Lehrkraft (z. B. Lob oder Tadel)
@@ -554,7 +594,8 @@ Weitere regulierende (disziplinäre) Maßnahmen
  Verbesserung des Verhaltens abstimmen)
  (Kunter & Trautwein, 2013)
 Ilonca Hardy | BW-A-Sb1 44
-## S45
+
+## F45
 Konflikte erkennen
 
 • Konflikte sind Situationen, in denen unterschiedliche Werte und Interessen der
@@ -568,7 +609,8 @@ Konflikte erkennen
  (Ophardt & Thiel, 2022)
 
 Ilonca Hardy | BW-A-Sb1 45
-## S46
+
+## F46
 Die Bedeutung der konstruktiven Schüler*innen-
 Lehrkraftbeziehung
 
@@ -581,7 +623,8 @@ Lehrkraftbeziehung
  Dominanz Kooperation
 
 Ilonca Hardy | BW-A-Sb1 46
-## S47
+
+## F47
 Autorität in der Interaktion
  • Verkörperung der Erwartungen an die Schüler*innen klar
  formulieren und einfordern
@@ -596,7 +639,8 @@ Autorität in der Interaktion
  • gemeinsam am Klassenklima arbeiten
  (Kunter & Trautwein, 2026)
 Ilonca Hardy | BW-A-Sb1 47
-## S48
+
+## F48
 Klassenführung im „PAUER-Haus“
 
 → gemeinsame Werte und Haltung der Lehrkraft als Grundlage
@@ -604,7 +648,8 @@ Klassenführung im „PAUER-Haus“
  Regeln auch Empathie Kiel et al. (2013)
 
 Ilonca Hardy | BW-A-Sb1 48
-## S49
+
+## F49
 Forschungsbefunde zur Klassenführung
 • Bedeutung der Klassenführung für den Lernerfolg von Schüler*innen ist in
  Metaanalysen eindeutig bestätigt (Hattie, 2023; Koerpershoek et al., 2026; Seidel &
@@ -617,20 +662,24 @@ Forschungsbefunde zur Klassenführung
  Konsequenz und Modellierung von Umsetzungen (Emmer, Evertson & Anderson, 1980)
 
  Ilonca Hardy | BW-A-Sb1 49
-## S50
+
+## F50
 4.1.5 Kann Klassenführung erlernt
 werden?
 
 Ilonca Hardy | BW-A-Sb1
-## S51
+
+## F51
 Klassenführung kann man lernen
 
 Ilonca Hardy | BW-A-Sb1 51
-## S52
+
+## F52
 Beispiel für ein Programm für Lehrkräfte
 
 Ilonca Hardy | BW-A-Sb1 52
-## S53
+
+## F53
 Classroom Organization Management Program
 (COMP) - Grundidee
 • Entwickelt von Psychologin C. Evertson und ihrem Team an der Vanderbilt University
@@ -641,7 +690,8 @@ Classroom Organization Management Program
  http://www.comp.org/FocusChecklist.html
 
 Ilonca Hardy | BW-A-Sb1 53
-## S54
+
+## F54
 Classroom Organization Management Program
 (COMP) - Inhalte
 
@@ -657,7 +707,8 @@ Classroom Organization Management Program
  (7) Den Anfang des Schuljahrs planen und bewältigen
 
 Ilonca Hardy | BW-A-Sb1 54
-## S55
+
+## F55
 Programme zur Professionalisierung - Effekte
 
 • z.B. Programm KODEK (Piwowar, Ophardt & Thiel, 2013); COMP
@@ -669,7 +720,8 @@ Programme zur Professionalisierung - Effekte
  und stärkere Leistungszuwächse
 
 Ilonca Hardy | BW-A-Sb1 55
-## S56
+
+## F56
 Literatur
 Borich, G. D. (2007). Effective Teaching Methods: Research-Based Practice (6. Aufl.). Pearson.
 Brünken, R., Münzer, S., & Spinath, B. (2019). Pädagogische Psychologie-Lernen und Lehren. Hogrefe Verlag
@@ -686,7 +738,8 @@ Keller, G. (2008). Disziplinmanagement in der Schulklasse. Unterrichtsstörungen
 Kiel, E., Frey, A. & Weiß, S. (2013). Trainingsbuch Klassenführung. Bad Heilbrunn: Klinkhardt.
 
  Ilonca Hardy | BW-A-Sb1 56
-## S57
+
+## F57
 Literatur (Forts.)
 Klieme, E. (2006). Empirische Unterrichtsforschung: Aktuelle Entwicklungen, theoretische Grundlagen und
  fachspezifische Befunde. Einführung in den Thementeil. Zeitschrift für Pädagogik, 52(6), 765-773.
@@ -704,7 +757,8 @@ Lohmann, G. (2007). Mit Schülern klarkommen: professioneller Umgang mit Unterri
  Disziplinkonflikten. Cornelsen Scriptor.
 
  Ilonca Hardy | BW-A-Sb1 57
-## S58
+
+## F58
 Literatur (Forts.)
 Martens, M. (2015). Unterrichtsstörungen reflektieren? Zum Verhältnis von Verantwortungszuschreibung und
  Verantwortungsübernahme. Friedrich Jahresheft, 33, 21-23.
@@ -721,7 +775,8 @@ Seidel, T. (2009). Klassenführung. In E. Wild & J. Möller (Hrsg.), Pädagogisc
  Berlin Heidelberg. https://doi.org/10.1007/978-3-540-88573-3_6
 
  Ilonca Hardy | BW-A-Sb1 58
-## S59
+
+## F59
 Literatur (Forts.)
 Seidel, T., & Shavelson, R. J. (2007). Teaching Effectiveness Research in the Past Decade: The Role of Theory and
  Research Design in Disentangling Meta-Analysis Results. Review of Educational Research, 77(4), 454–499.
@@ -733,7 +788,8 @@ Wettstein, A., & Scherzinger, M. (2018). Störungen im Unterricht wirksam begegn
 Woolfolk, A. (2014). Pädagogische Psychologie (12. Aufl.). Pearson.
 
  Ilonca Hardy | BW-A-Sb1 59
-## S60
+
+## F60
 Vielen Dank für Ihre Aufmerksamkeit!
 
 Ilonca Hardy | BW-A-Sb1 60
