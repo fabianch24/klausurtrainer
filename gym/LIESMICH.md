@@ -1,6 +1,6 @@
 # Kraftbuch – Gym-Tagebuch (eigene Website)
 
-**Stand:** 27.11.2026 · Version 3.0 · Adresse: https://fabians-kraftbuch.netlify.app (legt der Ablauf `.github/workflows/gym.yml` beim ersten Mal selbst an) · Fabians Wunsch: „Gewichte im Gym eintragen, ähnlich wie die App Strong“, als ganz eigene Website.
+**Stand:** 27.11.2026 · Version 3.1 (machbare Gewichte ohne 25-kg-Scheiben und mit 2,5-kg-Kurzhanteln, Wiederholungs- und Zeitbereich je Übung, Progression mit Rückschritt-Erkennung, Versagen als 0 in Reserve, Bildschirm anlassen, iPhone-Bedienung, Bilder unter abb/, Skullcrusher mit SZ-Stange auf der Schrägbank. Lokaler Projektstand mit Übergabe: C:\Users\fabix\Documents\Claude\Kraftbuch) · Adresse: https://fabians-kraftbuch.netlify.app (legt der Ablauf `.github/workflows/gym.yml` beim ersten Mal selbst an) · Fabians Wunsch: „Gewichte im Gym eintragen, ähnlich wie die App Strong“, als ganz eigene Website.
 
 ## Was die App kann
 - **Training:** leer oder aus einer Vorlage starten (Push, Pull, Beine sind vorbereitet). Je Übung eine Satztabelle: Satz, Vorher (letztes Mal, Tippen übernimmt), kg, Wdh, Haken. Leere Felder zeigen einen Vorschlag (nach einem fertigen Satz dessen Gewicht, sonst die Empfehlung, sonst der gleiche Satz vom letzten Mal); ein Haken ohne Eingabe übernimmt ihn. Satzart durch Tippen auf die Nummer: normal, Aufwärmen (A, zählt nicht), Drop (D), bis zum Versagen (V).
