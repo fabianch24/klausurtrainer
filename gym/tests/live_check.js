@@ -14,7 +14,7 @@ const BASIS = process.argv[2] || 'https://fabians-kraftbuch.netlify.app/', EIGEN
   const hole = (pfad) => p.evaluate(async (u) => { const r = await fetch(u, { cache: 'no-store' }); return { status: r.status, text: r.ok ? await r.text() : '' }; }, new URL(pfad, BASIS).href);
   const st = await hole('studien.json'); let d = null; try { d = JSON.parse(st.text); } catch (e) {}
   if (!d || !Array.isArray(d.eintraege)) fehler.push('studien.json fehlt oder ist kaputt'); else console.log('Studien live: ' + d.eintraege.length);
-  const foto = await hole('bilder/bankdruecken-k.webp'); if (foto.status !== 200) fehler.push('Übungsfotos fehlen (' + foto.status + ')');
+  const foto = await hole('abb/bankdruecken-k.webp'); if (foto.status !== 200) fehler.push('Übungsfotos fehlen (' + foto.status + ')');
   horchen = false;
   for (const pfad of ['LIESMICH.md', 'src/10-kern.js', 'bauen.py', 'tests/gym_test.js', 'netlify.toml', 'studien/quellen.json', 'werkzeug/studien.mjs']) {
     const r = await hole(pfad); if (r.status !== 404) fehler.push('öffentlich erreichbar: ' + pfad + ' (' + r.status + ')');

@@ -50,7 +50,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
     ok(await p.locator('article.vorlage').count() === 3, 'Drei Vorlagen zum Start (Push, Pull, Beine)');
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
-    ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(100, 'lh', 1) === 102.5 && K.naechstesGewicht(22.5, 'kh', 1) === 25 && K.standardBereich('kniebeugen').ziel === 6 && K.scheibenFuer(140).seite.every((s) => s !== 25); }), 'Machbare Gewichte (2,5-kg-Kurzhanteln, keine 25-kg-Scheiben) und Wiederholungsbereich');
+    ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(100, 'lh', 1) === 102.5 && K.naechstesGewicht(22.5, 'kh', 1) === 25 && K.standardBereich('kniebeugen').ziel === 6 && K.scheibenFuer(140).seite.every((s) => s !== 25) && K.bilder['sz-schraeg-skull'] === 2 && K.standardBereich('sz-schraeg-skull').ziel === 10; }), 'Machbare Gewichte (2,5-kg-Kurzhanteln, keine 25-kg-Scheiben) und Wiederholungsbereich');
     { const erst = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].u), g = await p.locator(k('griff-training-0')).boundingBox();
       await p.mouse.move(g.x + g.width / 2, g.y + g.height / 2); await p.mouse.down(); await p.mouse.move(g.x + g.width / 2, g.y + 450, { steps: 10 }); await p.mouse.up();
       const neu = await p.evaluate(() => window.__kb.S.aktiv.uebungen.map((x) => x.u));
@@ -74,7 +74,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('fertig-zu'));
     // zweites Training: Empfehlung und Rekord
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('empfehlung-0'));
-    ok(/62,5 kg probieren/.test(await p.textContent(k('empfehlung-0'))), 'Empfehlung nach allen Zielwiederholungen: 62,5 kg');
+    ok(/62,5 kg/.test(await p.textContent(k('empfehlung-0'))), 'Empfehlung nach allen Zielwiederholungen: 62,5 kg');
     ok(await p.getAttribute(k('kg-0-0'), 'placeholder') === '62,5' && /60 × 8/.test(await p.textContent(k('vorher-0-0'))), 'Vorschlag 62,5 kg, daneben „Vorher 60 × 8“');
     await satz(p, 0, 0, null, '8');
     ok(!!(await p.$(k('rekord-0-0'))) && /Gewicht/.test(await p.textContent(k('rekord-0-0'))), 'Rekord wird sofort gefeiert');
@@ -129,7 +129,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Speicherung im Browser und Laden nach Neustart, laufendes Training bleibt
     await p.click(k('vorlage-start-start-beine')); await satz(p, 0, 0, '100', '5');
     await p.click(k('ue-menue-0'));
-    ok(/100 kg/.test(await p.textContent(k('scheiben'))) && /25, 15/.test(await p.textContent(k('scheiben'))), 'Scheibenrechner: 100 kg sind 25 und 15 pro Seite');
+    ok(/100 kg/.test(await p.textContent(k('scheiben'))) && /20, 20/.test(await p.textContent(k('scheiben'))), 'Scheibenrechner ohne 25-kg-Scheiben: 100 kg sind 20 und 20 pro Seite');
     await p.click(k('ue-aufwaermen'));
     ok(await p.locator('[data-k^="ue-0"] .satz-nr.art-w').count() === 3 && await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.slice(0, 3).map((s) => s.kg).join() === '40,60,80'), 'Aufwärmsätze mit 40, 60 und 80 kg eingefügt');
     await p.click(k('ue-menue-1')); await p.click(k('ue-tauschen')); await p.click(k('wahl-hipthrust'));

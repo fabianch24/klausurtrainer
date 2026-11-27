@@ -31,6 +31,13 @@ def symbol(groesse):
 REPDB = "https://raw.githubusercontent.com/RepDB/exercise-dataset/f12da458a90f353a86c953f204304d5a8bd98275/"  # fester Stand, Lizenz in werkzeug/katalog.py
 
 
+EXTRA = {  # Fabians Wunsch 27.11.: Skullcrusher mit SZ-Stange auf der Schrägbank (Bild: liegendes Trizepsdrücken mit SZ-Stange)
+    "sz-schraeg-skull": ("ez-bar-lying-tricep-extension", ["Stelle die Schrägbank auf etwa 30 Grad und leg dich mit den Füßen fest am Boden darauf.",
+        "Halte die SZ-Stange mit schulterbreitem Griff über der Brust, die Oberarme zeigen leicht nach hinten.", "Beuge nur die Ellbogen und senke die Stange kontrolliert Richtung Stirn oder knapp dahinter.",
+        "Strecke die Arme wieder, ohne die Ellbogen nach außen fallen zu lassen."], ["Die Oberarme bleiben während der Bewegung möglichst ruhig.", "Wähle ein Gewicht, das du ohne Schwung bewegen kannst."]),
+}
+
+
 def laden(url, ziel):
     if not os.path.exists(ziel):
         with urllib.request.urlopen(url, timeout=60) as r: daten = r.read(30_000_000)
@@ -54,7 +61,7 @@ def repdb():
         try: return a, laden(REPDB + "images/flat/" + a[1] + "-" + a[2] + ".webp", os.path.join(cache, "bilder", a[1] + "-" + a[2] + ".webp"))
         except Exception as e: print("Bild fehlt:", a[1], a[2], e); return a, None
     with ThreadPoolExecutor(16) as ex: ergebnisse = list(ex.map(hole, auftraege))
-    aus, da = os.path.join(ZIEL, "bilder"), {}
+    aus, da = os.path.join(ZIEL, "abb"), {}
     os.makedirs(aus, exist_ok=True)
     for (uid, rid, teil), pfad in ergebnisse:
         if not pfad: continue
@@ -68,6 +75,14 @@ def repdb():
             da[uid] = max(da.get(uid, 0), 2 if n else 1)
         except Exception as e:
             print("Bild unbrauchbar:", rid, teil, e)
+    # Eigene Übungen ohne RepDB-Eintrag: Bild der ähnlichsten RepDB-Übung (gleicher Zeichenstil) und eine kurze Anleitung
+    for uid, (rid, schritte, tipps) in EXTRA.items():
+        for n, teil in ((0, "start"), (1, "peak")):
+            pfad = laden(REPDB + "images/flat/" + rid + "-" + teil + ".webp", os.path.join(cache, "bilder", rid + "-" + teil + ".webp"))
+            if n == 0: ImageOps.fit(Image.open(pfad).convert("RGB"), (112, 112), Image.LANCZOS).save(os.path.join(aus, uid + "-k.webp"), "WEBP", quality=72, method=5)
+            shutil.copy(pfad, os.path.join(aus, f"{uid}-{n}.webp"))
+        da[uid] = 2
+        json.dump([schritte, tipps], open(os.path.join(ZIEL, "anleitung", uid + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("RepDB:", len(zeilen), "Übungen,", len(da), "mit Bild")
     return da
 
@@ -139,7 +154,7 @@ self.addEventListener("fetch", (e) => {{
   Cache-Control: no-cache
 /firebase/*
   Cache-Control: public, max-age=31536000, immutable
-/bilder/*
+/abb/*
   Cache-Control: public, max-age=2592000
 """)
     print("Kraftbuch gebaut:", ", ".join(sorted(os.path.relpath(p, ZIEL) for p in glob.glob(os.path.join(ZIEL, "**", "*"), recursive=True) if os.path.isfile(p))), "· App", round(len(html) / 1024), "KB")

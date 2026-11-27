@@ -31,7 +31,7 @@ const datumText = (t, lang) => new Date(t).toLocaleDateString("de-DE", lang ? { 
 
 /* Übungen: Gruppe und Gerät. Das Gerät bestimmt den Gewichtssprung der Steigerungsempfehlung. */
 const GRUPPEN = ["Brust", "Rücken", "Beine", "Schultern", "Arme", "Bauch", "Ganzkörper", "Dehnen", "Ausdauer"];
-const GERAETE = { lh: "Langhantel", kh: "Kurzhantel", ma: "Maschine", ka: "Kabel", kg: "Körpergewicht", sm: "Multipresse", kb: "Kettlebell", band: "Band", so: "Sonstiges", ca: "Ausdauergerät" };
+const GERAETE = { lh: "Langhantel", kh: "Kurzhantel", ma: "Maschine", ka: "Kabel", kg: "Körpergewicht", sm: "Multipresse", kb: "Kettlebell", band: "Band", so: "Sonstiges", ca: "Ausdauergerät", sz: "SZ-Stange" };
 const UEBUNGEN = Object.fromEntries([
   ["bankdruecken", "Bankdrücken", "Brust", "lh"], ["schraegbank", "Schrägbankdrücken", "Brust", "lh"], ["kh-bank", "Kurzhantel-Bankdrücken", "Brust", "kh"],
   ["kh-schraeg", "Schrägbankdrücken mit Kurzhanteln", "Brust", "kh"], ["butterfly", "Butterfly an der Maschine", "Brust", "ma"], ["crossover", "Kabelzug-Crossover", "Brust", "ka"],
@@ -46,7 +46,7 @@ const UEBUNGEN = Object.fromEntries([
   ["schulterdruecken", "Schulterdrücken", "Schultern", "lh"], ["kh-schulter", "Kurzhantel-Schulterdrücken", "Schultern", "kh"], ["seitheben", "Seitheben", "Schultern", "kh"],
   ["seitheben-kabel", "Seitheben am Kabel", "Schultern", "ka"], ["reverse-fly", "Reverse Butterfly", "Schultern", "ma"], ["arnold", "Arnold Press", "Schultern", "kh"],
   ["lh-curls", "Langhantelcurls", "Arme", "lh"], ["kh-curls", "Kurzhantelcurls", "Arme", "kh"], ["hammercurls", "Hammercurls", "Arme", "kh"],
-  ["kabelcurls", "Bizepscurls am Kabel", "Arme", "ka"], ["trizeps-kabel", "Trizepsdrücken am Kabel", "Arme", "ka"], ["stirndruecken", "Stirndrücken", "Arme", "lh"],
+  ["kabelcurls", "Bizepscurls am Kabel", "Arme", "ka"], ["trizeps-kabel", "Trizepsdrücken am Kabel", "Arme", "ka"], ["stirndruecken", "Stirndrücken", "Arme", "lh"], ["sz-schraeg-skull", "Skullcrusher mit SZ-Stange auf der Schrägbank", "Arme", "sz"],
   ["trizeps-ueberkopf", "Trizepsstrecken über Kopf", "Arme", "kh"], ["enges-bank", "Enges Bankdrücken", "Arme", "lh"],
   ["crunches", "Crunches", "Bauch", "kg"], ["beinheben", "Hängendes Beinheben", "Bauch", "kg"], ["kabelcrunch", "Kabel-Crunch", "Bauch", "ka"], ["abroller", "Ab-Roller", "Bauch", "kg"],
   ["kh-rdl", "Rumänisches Kreuzheben mit Kurzhanteln", "Beine", "kh"], ["vorgebeugt-seitheben", "Vorgebeugtes Seitheben", "Schultern", "kh"], ["kh-waden", "Wadenheben mit Kurzhanteln", "Beine", "kh"],
@@ -56,6 +56,7 @@ const MUSKELN = [["brust", "Brust"], ["lat", "Breiter Rücken"], ["oben", "Obere
   ["bizeps", "Bizeps"], ["trizeps", "Trizeps"], ["quad", "Vorderer Oberschenkel"], ["ham", "Hinterer Oberschenkel"], ["po", "Gesäß"], ["waden", "Waden"], ["bauch", "Bauch"]];
 const MUSKEL_NAME = Object.fromEntries(MUSKELN);
 const MUSKEL_VON = {
+  "sz-schraeg-skull": "trizeps|",
   bankdruecken: "brust|trizeps sv", schraegbank: "brust sv|trizeps", "kh-bank": "brust|trizeps sv", "kh-schraeg": "brust sv|trizeps", butterfly: "brust|sv", crossover: "brust|sv",
   brustpresse: "brust|trizeps sv", dips: "brust trizeps|sv", liegestuetze: "brust|trizeps sv", kreuzheben: "po ham unten|quad oben", "lh-rudern": "lat oben|sh bizeps unten",
   klimmzuege: "lat|bizeps oben", latziehen: "lat|bizeps oben", kabelrudern: "oben lat|bizeps sh", "kh-rudern": "lat oben|bizeps sh", tbar: "oben lat|bizeps sh", hyperext: "unten po|ham",
@@ -73,7 +74,8 @@ function muskelnVon(uid) {
 // Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
 const BILDER = {};
 const KATALOG = {}; // ab 3.0: über 700 Übungen von RepDB (katalog.json), lädt beim Start. BILDER: 2 Start und Ende, 1 ein Bild
-const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + (BILDER[uid] === 2 ? "-1" : "-0") + ".webp", "bilder/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
+// Ordner „abb“ (ab 3.1): neue Adresse, damit iPhones keine alten Fotos aus dem Zwischenspeicher zeigen. Alle Bilder im selben Zeichenstil von RepDB.
+const bildVon = (uid) => (BILDER[uid] ? ["abb/" + uid + "-0.webp", "abb/" + uid + (BILDER[uid] === 2 ? "-1" : "-0") + ".webp", "abb/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
 const VORLAGEN_START = [
   ["start-push", "Push", [["bankdruecken", 3, 8, 150], ["schulterdruecken", 3, 8, 120], ["kh-schraeg", 3, 10, 90], ["seitheben", 3, 12, 60], ["trizeps-kabel", 3, 12, 60]]],
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
@@ -162,7 +164,7 @@ function verlaufUebung(uid) {
 function letzteZwei(uid, ohne) { const aus = []; for (const tr of trainingsNeu()) { if (aus.length > 1) break; if (tr.id === ohne) continue; const x = tr.uebungen.find((y) => y.u === uid && y.saetze.some((s) => s.ok)); if (x) aus.push({ tr, x }); } return aus; }
 function empfehlung(x, ohne) {
   const [l, v] = letzteZwei(x.u, ohne); if (!l) return null;
-  const std = standardBereich(x.u), ziel = x.ziel || l.x.ziel || std.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || std.bis || 0), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
+  const std = standardBereich(x.u), z0 = x.ziel || l.x.ziel, ziel = z0 || std.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || (z0 ? 0 : std.bis)), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
   if (!ziel || !arbeit.length) return null;
   const top = Math.max(...arbeit.map((s) => s.kg || 0)), geraet = uebung(x.u).geraet, e = EINHEIT_NAME[std.einheit], bereich = (bis > ziel ? ziel + " bis " + bis : String(ziel)) + " " + e;
   const rir = arbeit.map((s) => s.rir).filter((r) => r != null), schnitt = rir.length ? rir.reduce((a, b) => a + b, 0) / rir.length : null;
