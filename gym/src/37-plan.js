@@ -70,11 +70,35 @@ function planUebernehmen(plan) {
   S.db.plan = { id: pid, name: plan.name, t: jetzt(), tage: ids, naechster: 0, optionen: plan.optionen };
   S.planWahl = null; sichern(); zeige("training"); S.hinweis = "Dein Plan steht. Das erste Training ist oben."; render();
 }
+// Plan vor dem Übernehmen anpassen (ab 2.5, Fabian: „eigene Übungen ergänzen statt nur vorgegebene“): tauschen, entfernen, hinzufügen
+function planAktuell(o) { const key = JSON.stringify(o); if (!S.planEntwurf || S.planEntwurf.key !== key) S.planEntwurf = { key, plan: planErstellen(o) }; return S.planEntwurf.plan; }
+function planTauschen(ti, xi, u) { S.planEntwurf.plan.tage[ti].uebungen[xi].u = u; S.planEntwurf.geaendert = true; }
+function planWeg(ti, xi) { S.planEntwurf.plan.tage[ti].uebungen.splice(xi, 1); S.planEntwurf.geaendert = true; render(); }
+function planDazu(ti, ids) { const t = S.planEntwurf.plan.tage[ti]; for (const u of ids) t.uebungen.push({ u, saetze: 3, ziel: 8, bis: 12, pause: null }); S.planEntwurf.geaendert = true; }
+// Rückmeldung zum Plan (ab 2.5, Fabian: „zu jedem Trainingsplan ein wissenschaftlich fundiertes Feedback“)
+function planRueckmeldung(plan, o) {
+  const aus = [], mus = planMuskeln(plan), tageJe = Object.fromEntries(MUSKELN.map(([k]) => [k, 0])), name = (k) => MUSKEL_NAME[k];
+  for (const t of plan.tage) for (const k of new Set(t.uebungen.flatMap((x) => muskelnVon(x.u).haupt))) tageJe[k]++;
+  const wenig = MUSKELN.filter(([k]) => mus[k] < RICHTWERT[k][0]).map(([k]) => name(k) + " (" + kgText(mus[k]) + ")"), viel = MUSKELN.filter(([k]) => mus[k] > RICHTWERT[k][1]).map(([k]) => name(k));
+  aus.push(wenig.length ? { ok: false, text: "Unter dem Richtwert pro Woche: " + wenig.join(", ") + ". Ein bis zwei Sätze mehr für diese Muskeln helfen, zum Beispiel über eine zusätzliche Übung.", quelle: "Schoenfeld, Ogborn & Krieger 2017" }
+    : { ok: true, text: "Alle Muskeln erreichen den Richtwert an Sätzen pro Woche.", quelle: "Schoenfeld, Ogborn & Krieger 2017" });
+  if (viel.length) aus.push({ ok: false, text: "Mehr als der Richtwert: " + viel.join(", ") + ". Zusätzliche Sätze bringen dort wenig und kosten Erholung.", quelle: "Baz-Valle et al. 2022" });
+  const einmal = ["brust", "lat", "quad", "ham", "po"].filter((k) => mus[k] > 0 && tageJe[k] < 2);
+  if (plan.tage.length >= 2) aus.push(einmal.length ? { ok: false, text: "Nur einmal pro Woche dran: " + einmal.map(name).join(", ") + ". Zweimal pro Woche bringt bei gleichem Wochenvolumen eher mehr Muskelaufbau.", quelle: "Schoenfeld, Ogborn & Krieger 2016" }
+    : { ok: true, text: "Die großen Muskeln sind mindestens zweimal pro Woche dran.", quelle: "Schoenfeld, Ogborn & Krieger 2016" });
+  const druck = mus.brust + mus.sv + mus.trizeps, zug = mus.lat + mus.oben + mus.sh + mus.bizeps;
+  if (druck && zug < druck * 0.8) aus.push({ ok: false, text: "Mehr Drücken als Ziehen (" + kgText(druck) + " zu " + kgText(zug) + " Sätzen). Eine Rudern- oder Zugübung mehr gleicht das aus." });
+  const lang = plan.tage.map((t, i) => [i, Math.round(t.uebungen.reduce((a, x) => a + (x.saetze || 3) * (45 + pauseVon(x)), 0) / 60)]).filter(([, m]) => m > o.dauer + 5);
+  aus.push(lang.length ? { ok: false, text: lang.map(([i, m]) => "Tag " + (i + 1) + " dauert etwa " + m + " Minuten").join(", ") + ", länger als deine " + o.dauer + ". Eine Übung weniger oder kürzere Pausen bei Isolationsübungen helfen." }
+    : { ok: true, text: "Jeder Tag passt in etwa " + o.dauer + " Minuten, geschätzt mit längeren Pausen bei Grundübungen.", quelle: "Schoenfeld et al. 2016" });
+  aus.push({ ok: true, text: "Für Muskelaufbau eignen sich leichte und schwere Gewichte ähnlich gut, solange die Sätze nah ans Muskelversagen gehen. Für Maximalkraft helfen schwere Sätze mit wenigen Wiederholungen.", quelle: "Schoenfeld et al. 2017" });
+  return aus;
+}
 function viewPlan() {
   const o = S.planWahl = S.planWahl || { ...PLAN_STANDARD, ...((aktiverPlan() || {}).optionen || {}) };
   const planFrage = (titel, k, werte) => h("div", { class: "stapel eng" }, h("p", { class: "fett" }, titel), h("div", { class: "segment umbruch-segment", role: "group", "aria-label": titel },
     werte.map(([w, t]) => h("button", { type: "button", "data-k": "pw-" + k + "-" + w, "aria-pressed": o[k] === w ? "true" : "false", onclick: () => { o[k] = w; render(); } }, t))));
-  const plan = planErstellen(o), mus = planMuskeln(plan);
+  const plan = planAktuell(o), mus = planMuskeln(plan);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"), h("h1", null, "Plan erstellen"),
       h("p", { class: "leise" }, "Wähle aus, was zu dir passt. Darunter siehst du sofort deinen Plan.")),
     h("div", { class: "karte stapel" },
@@ -85,11 +109,18 @@ function viewPlan() {
       planFrage("Wo trainierst du?", "geraete", [["studio", "Fitnessstudio"], ["kurzhantel", "Kurzhanteln zu Hause"]])),
     h("h2", { "data-k": "plan-name" }, plan.name),
     h("div", { class: "raster" }, plan.tage.map((t, i) => h("article", { class: "kachel farbe-" + t.farbe, "data-k": "plan-tag-" + i }, h("h3", null, "Tag " + (i + 1) + ": " + t.name),
-      h("ul", { class: "plan-liste" }, t.uebungen.map((x) => h("li", null, h("span", { class: "zahl" }, x.saetze + " × " + x.ziel + "–" + x.bis), " " + uebung(x.u).name)))))),
+      h("ul", { class: "plan-liste" }, t.uebungen.map((x, xi) => h("li", { class: "plan-ue" }, h("span", { class: "zahl" }, x.saetze + " × " + x.ziel + "–" + x.bis),
+        h("button", { type: "button", class: "text-knopf dehn links plan-ue-name", "data-k": "plan-tausch-" + i + "-" + xi, title: "Tippen zum Tauschen", onclick: () => { S.dialog = { art: "wahl", fuer: "plan", plan: true, tag: i, xi, gew: [], gruppe: uebung(x.u).gruppe, einzeln: true }; render(); } }, uebung(x.u).name),
+        h("button", { type: "button", class: "text-knopf", "data-k": "plan-weg-" + i + "-" + xi, "aria-label": uebung(x.u).name + " entfernen", onclick: () => planWeg(i, xi) }, "×")))),
+      knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: "plan", tag: i, gew: [] }; render(); }, "plan-dazu-" + i, "klein zweit")))),
+    h("p", { class: "klein leise" }, "Tippe auf eine Übung, um sie zu tauschen. Über „Übung hinzufügen“ kommen auch deine eigenen Übungen in den Plan."),
+    S.planEntwurf && S.planEntwurf.geaendert ? knopf("Änderungen verwerfen", () => { S.planEntwurf = null; render(); }, "plan-zuruecksetzen", "klein text-knopf") : null,
+    h("section", { class: "karte stapel", "data-k": "plan-rueckmeldung" }, h("h2", null, "Rückmeldung zum Plan"),
+      planRueckmeldung(plan, o).map((r, ri) => h("div", { class: "zeile plan-rm", "data-k": "plan-rm-" + ri }, h("span", { class: "rm-zeichen " + (r.ok ? "gut" : "achtung"), "aria-label": r.ok ? "passt" : "Hinweis" }, r.ok ? "✓" : "!"),
+        h("span", { class: "dehn klein" }, r.text, r.quelle ? h("span", { class: "leise" }, " (" + r.quelle + ")") : null)))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel und Woche"), muskelBalken(mus, {}),
-      h("p", { class: "klein leise" }, "Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben. Die Linie markiert 10 Sätze pro Woche."),
       h("button", { type: "button", class: "text-knopf links", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
     h("p", { class: "klein leise" }, "Die Gewichte trägst du beim ersten Training selbst ein. Danach schlägt das Kraftbuch vor, wann du steigerst: erst mehr Wiederholungen, und wenn alle Sätze das obere Ende des Bereichs erreichen, mehr Gewicht."),
     aktiverPlan() ? h("p", { class: "klein fehler" }, "Dein bisheriger Plan „" + aktiverPlan().name + "“ wird dabei ersetzt.") : null,
-    knopf("Plan übernehmen", () => planUebernehmen(plan), "plan-uebernehmen", "haupt breit")];
+    knopf("Plan übernehmen", () => { planUebernehmen(plan); S.planEntwurf = null; }, "plan-uebernehmen", "haupt breit")];
 }

@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ["gym/**", ".github/workflows/gym.yml"]
   schedule:
-    - cron: "23 4 * * *"
+    - cron: "23 22 * * *" # abends, damit die kostenlosen KI-Kontingente morgens für den Lernpfad des Klausurtrainers frei sind
   workflow_dispatch:
 concurrency:
   group: kraftbuch

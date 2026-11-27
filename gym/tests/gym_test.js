@@ -134,6 +134,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Plan erstellen: vier Tage, Kraft, übernehmen, das nächste Training rückt nach dem Beenden weiter
     await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-4')); await p.click(k('pw-ziel-kraft'));
     ok(/Oberkörper und Unterkörper/.test(await p.textContent(k('plan-name'))) && await p.locator('[data-k^="plan-tag-"]').count() === 4 && /3–5/.test(await p.textContent(k('plan-tag-0'))), 'Plan: vier Tage Ober- und Unterkörper, Kraft mit 3 bis 5 Wiederholungen');
+    const vorher = await p.locator('[data-k^="plan-weg-0-"]').count(); await p.click(k('plan-weg-0-0'));
+    await p.click(k('plan-dazu-0')); await p.click(k('wahl-dips')); await p.click(k('wahl-los'));
+    ok(await p.locator('[data-k^="plan-weg-0-"]').count() === vorher && /Dips/.test(await p.textContent(k('plan-tag-0'))) && await p.locator('[data-k^="plan-rm-"]').count() >= 3, 'Plan anpassen (entfernen, hinzufügen) und Rückmeldung zum Plan');
     await p.click(k('plan-uebernehmen'));
     ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
     await p.click(k('naechstes-start')); await satz(p, 0, 0, '50', '5'); await beenden(p); await p.click(k('fertig-zu'));
