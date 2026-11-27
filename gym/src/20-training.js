@@ -74,13 +74,6 @@ function trainingRueckmeldung(tr) {
       naechstes: e ? e.text.replace(/^Letztes Mal/, "Heute").replace(/\. Heute /, ". Nächstes Mal ") : null };
   });
 }
-// Apple Health über die App „Kurzbefehle“ (ab 2.7, Fabian: „Verbindung mit Apple Health“): Das Kraftbuch übergibt Beginn, Dauer und geschätzte
-// Kalorien (MET 5 für Krafttraining, Körpergewicht aus dem Kraftbuch oder 75 kg) an den Kurzbefehl „Kraftbuch Health“, der das Workout in Health einträgt.
-function healthLink(tr) {
-  const min = Math.max(1, Math.round((tr.ende - tr.start) / 60000)), kg = (gewichte().slice(-1)[0] || {}).kg || 75;
-  const daten = { start: new Date(tr.start).toISOString(), minuten: min, kcal: Math.round(5 * kg * min / 60) };
-  return "shortcuts://run-shortcut?name=" + encodeURIComponent("Kraftbuch Health") + "&input=text&text=" + encodeURIComponent(JSON.stringify(daten));
-}
 function supersatz(xi, an) { // mit der nächsten Übung verbinden oder lösen (ab 3.2)
   const a = S.aktiv.uebungen, x = a[xi];
   if (an) { const y = a[xi + 1]; if (!y) return; const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; }

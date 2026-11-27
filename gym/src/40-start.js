@@ -1,14 +1,11 @@
 /* ---------- Start ---------- */
-const VERSION = "3.4.1";
+const VERSION = "3.5";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
 S.db.einst = { ...EINST_START, ...(S.db.einst || {}) };
 S.aktiv = ls.get("kb-aktiv", null);
 if (!window.__kb_test && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) document.documentElement.classList.add("bewegt");
-// Körpergewicht aus Apple Health: Ein Kurzbefehl öffnet …/#gewicht=81,4 (ab 2.7)
-const gewichtAusAdresse = /^#gewicht=([\d.,]+)/.exec(location.hash);
-if (gewichtAusAdresse) { try { history.replaceState(null, "", "#fortschritt"); } catch (e) {} setTimeout(() => gewichtEintragen(decodeURIComponent(gewichtAusAdresse[1])), 0); }
 document.documentElement.lang = S.db.einst.sprache || "de"; UEBUNGEN["sz-schraeg-skull"].name_en = "Incline EZ-Bar Skull Crusher";
 ansichtWiederherstellen(); render(); tick();
 // Übungskatalog (ab 3.0): über 700 Übungen, Exercise data by RepDB (repdb.co). Die 50 eigenen Kennungen bleiben, ihre Namen und Muskeln auch.

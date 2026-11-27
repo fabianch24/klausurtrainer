@@ -8,6 +8,8 @@
 import json, sys, pathlib
 
 ZIEL = pathlib.Path(__file__).resolve().parent.parent / "katalog"
+# Deutsche Namen für Übungen, die bei RepDB nur englisch heißen (ab 3.5, erzeugt von gym/werkzeug/namen.mjs, Korrekturen von Hand direkt dort)
+NAMEN = pathlib.Path(__file__).resolve().parent / "namen_de.json"
 # Die 50 Übungen von Kraftbuch 1 und 2 behalten ihre Kennung (gespeicherte Trainings), Bild, Muskeln und Anleitung kommen von RepDB.
 ALIAS = {
     "bankdruecken": "bench-press", "schraegbank": "incline-bench-press", "kh-bank": "db-bench-press", "kh-schraeg": "incline-db-press", "butterfly": "pec-deck",
@@ -66,13 +68,14 @@ def main(quelle):
     fehlt = [r for r in ALIAS.values() if r not in alle]
     assert not fehlt, "RepDB kennt diese Übungen nicht: " + ", ".join(fehlt)
     rueck = {r: k for k, r in ALIAS.items()}
+    deutsch = json.load(open(NAMEN, encoding="utf-8")) if NAMEN.exists() else {}
     zeilen, anleitung = [], {}
     for e in sorted(alle.values(), key=lambda x: x["id"]):
         uid = rueck.get(e["id"], e["id"])
         gruppe = "Dehnen" if e["category"] == "stretching" else "Ausdauer" if e["category"] == "cardio" else GRUPPE.get(e.get("body_part"), "Ganzkörper")
         haupt, hilf = muskeln(e)
         bilder = e.get("images", {}).get("flat", {})
-        zeilen.append([uid, e["id"], (e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
+        zeilen.append([uid, e["id"], (deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
                        1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip()])
         anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or [], e.get("instructions_en") or [], e.get("tips_en") or []]
     ZIEL.mkdir(exist_ok=True)
