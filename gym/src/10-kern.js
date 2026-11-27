@@ -79,7 +79,7 @@ const VORLAGEN_START = [
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
   ["start-beine", "Beine", [["kniebeugen", 3, 6, 180], ["rdl", 3, 8, 120], ["beinpresse", 3, 10, 90], ["beinbeuger", 3, 12, 60], ["waden", 3, 15, 60]]],
 ];
-const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true };
+const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true, scheiben: [20, 15, 10, 5, 2.5, 1.25], khSchritt: 2.5, wach: true };
 // Pause je Übung (ab 2.3, Fabian): große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15. Grundlage: Bei Grundübungen
 // bringen längere Pausen (etwa 2 bis 3 Minuten) mehr Kraft und Muskelaufbau als 1 Minute (Schoenfeld et al. 2016; Grgic et al. 2017).
 const GRUND_GROSS = new Set(["kreuzheben", "kniebeugen", "frontkniebeugen", "beinpresse", "rdl", "kh-rdl", "bankdruecken", "schraegbank", "lh-rudern", "hipthrust", "bulgarisch", "tbar"]);
@@ -89,6 +89,26 @@ const pauseFuer = (u) => { const k = KATALOG[u];
   if (k) return k.art !== "v" ? 75 : (k.geraet === "lh" || k.geraet === "sm") && /quad|ham|po|brust|lat/.test(k.haupt) ? 150 : 120;
   return GRUND_GROSS.has(u) ? 150 : GRUND.has(u) ? 120 : 75; };
 const pauseVon = (x) => x.pause || pauseFuer(x.u);
+// Wiederholungs- oder Zeitbereich je Übung (ab 3.1): große Grundübungen 6 bis 10, andere Grundübungen 8 bis 12, Isolation 10 bis 15, Bauch 12 bis 20,
+// Halteübungen 20 bis 45 Sekunden, Dehnen 30 bis 60 Sekunden, Ausdauer 10 bis 20 Minuten
+const EINHEIT_NAME = { wdh: "Wiederholungen", s: "Sekunden", min: "Minuten" };
+function standardBereich(u) {
+  const e = uebung(u), k = KATALOG[u], name = (e.name || "") + " " + ((k && k.name_en) || "");
+  if (e.gruppe === "Ausdauer") return { ziel: 10, bis: 20, einheit: "min" };
+  if (e.gruppe === "Dehnen") return { ziel: 30, bis: 60, einheit: "s" };
+  if (/halten|hold|plank|stütz|wall sit/i.test(name)) return { ziel: 20, bis: 45, einheit: "s" };
+  if (e.gruppe === "Bauch") return { ziel: 12, bis: 20, einheit: "wdh" };
+  if (GRUND_GROSS.has(u)) return { ziel: 6, bis: 10, einheit: "wdh" };
+  if (GRUND.has(u) || (k && k.art === "v")) return { ziel: 8, bis: 12, einheit: "wdh" };
+  return { ziel: 10, bis: 15, einheit: "wdh" };
+}
+// Machbare Gewichte (ab 3.1, Fabian: „Keine 25-kg-Scheiben, die nächste Kurzhantel ist 2,5 kg schwerer“). Einstellungen in „Mehr“.
+const gewichtsSchritt = (g) => { const E = S.db.einst, kleinste = Math.min(...((E.scheiben && E.scheiben.length) ? E.scheiben : [1.25]));
+  return g === "kh" || g === "kb" ? E.khSchritt || 2.5 : g === "lh" || g === "sm" ? Math.max(E.schritt || 2.5, 2 * kleinste) : E.schritt || 2.5; };
+function naechstesGewicht(kg, g, stufen) { // auf das nächste machbare Gewicht runden und um stufen Schritte verschieben
+  const s = gewichtsSchritt(g), basis = g === "lh" || g === "sm" ? S.db.einst.stange || 20 : 0;
+  return Math.max(basis, Math.round((Math.round((kg - basis) / s) + stufen) * s * 100) / 100 + basis);
+}
 // Richtwerte Arbeitssätze pro Muskel und Woche (ab 2.3): Studien sehen meist 10 bis 20 Sätze als guten Bereich (Schoenfeld, Ogborn & Krieger 2017;
 // Baz-Valle et al. 2022). Muskeln, die bei Grundübungen stark mitarbeiten (vordere Schulter, unterer Rücken), brauchen weniger eigene Sätze. Hilfsmuskeln zählen halb.
 const RICHTWERT = { brust: [10, 20], lat: [10, 20], oben: [8, 16], unten: [4, 10], sv: [4, 12], ss: [8, 20], sh: [6, 16], bizeps: [8, 16], trizeps: [8, 16], quad: [10, 20], ham: [8, 16], po: [8, 16], waden: [8, 16], bauch: [6, 16] };
@@ -135,19 +155,34 @@ function verlaufUebung(uid) {
   return aus;
 }
 // Steigerung (doppelte Progression): Beim letzten Mal alle Arbeitssätze mit mindestens der Zielzahl geschafft → Gewicht erhöhen.
+// Nächstes Ziel je Übung (doppelte Progression, ab 3.1 mit Rückschritt-Erkennung und machbaren Gewichten). Erst Wiederholungen bis zum oberen Ende
+// des Bereichs, dann das nächste machbare Gewicht und zurück zum unteren Ende. Mehr Wiederholungen wirken für Muskelaufbau ähnlich wie mehr Gewicht
+// (Plotkin et al. 2022). Viel Luft (im Schnitt 3 oder mehr Wiederholungen in Reserve) erlaubt einen größeren Schritt, weniger als beim Training davor
+// bei gleichem Gewicht spricht gegen eine Steigerung (Helms et al. 2016).
+function letzteZwei(uid, ohne) { const aus = []; for (const tr of trainingsNeu()) { if (aus.length > 1) break; if (tr.id === ohne) continue; const x = tr.uebungen.find((y) => y.u === uid && y.saetze.some((s) => s.ok)); if (x) aus.push({ tr, x }); } return aus; }
 function empfehlung(x, ohne) {
-  const l = letzteMit(x.u, ohne); if (!l) return null;
-  const ziel = x.ziel || l.x.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || 0), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
+  const [l, v] = letzteZwei(x.u, ohne); if (!l) return null;
+  const std = standardBereich(x.u), ziel = x.ziel || l.x.ziel || std.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || std.bis || 0), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
   if (!ziel || !arbeit.length) return null;
-  const top = Math.max(...arbeit.map((s) => s.kg)), geraet = uebung(x.u).geraet, bereich = bis > ziel ? ziel + " bis " + bis : String(ziel);
+  const top = Math.max(...arbeit.map((s) => s.kg || 0)), geraet = uebung(x.u).geraet, e = EINHEIT_NAME[std.einheit], bereich = (bis > ziel ? ziel + " bis " + bis : String(ziel)) + " " + e;
+  const rir = arbeit.map((s) => s.rir).filter((r) => r != null), schnitt = rir.length ? rir.reduce((a, b) => a + b, 0) / rir.length : null;
+  if (std.einheit !== "wdh") return arbeit.every((s) => s.wdh >= bis) ? { text: "Letztes Mal alle Sätze mit " + bis + " " + e + ". Heute eine schwerere Variante oder etwas länger.", kg: top || null, wdh: bis }
+    : { text: "Heute je Satz etwas länger als letztes Mal, bis alle Sätze " + bereich + " haben.", kg: top || null, mehr: true };
   if (arbeit.every((s) => s.wdh >= bis)) {
-    if (geraet === "kg" && top === 0) return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft. Heute 1 bis 2 Wiederholungen mehr.", kg: null };
-    const rir = arbeit.map((s) => s.rir).filter((r) => r != null), leicht = rir.length > 0 && rir.reduce((a, b) => a + b, 0) / rir.length >= 3;
-    const schritt = (geraet === "kh" ? 2 : S.db.einst.schritt || 2.5) * (leicht ? 2 : 1);
-    return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft" + (leicht ? " und noch Luft gehabt" : "") + ". Heute " + kgText(top + schritt) + " kg probieren" + (bis > ziel ? ", Ziel " + bereich + " Wiederholungen." : "."), kg: top + schritt, wdh: ziel };
+    if (top === 0) return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft. Heute 1 bis 2 Wiederholungen mehr oder eine schwerere Variante.", kg: null, wdh: bis + 1 };
+    const leicht = schnitt != null && schnitt >= 3, neu = naechstesGewicht(top, geraet, leicht ? 2 : 1);
+    return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft" + (leicht ? " und noch viel Luft gehabt" : "") + ". Heute " + kgText(neu) + " kg mit " + ziel + " Wiederholungen, danach wieder steigern.", kg: neu, wdh: ziel };
   }
+  if (top === 0) return { text: "Schaff je Satz eine Wiederholung mehr als letztes Mal, bis alle Sätze " + bereich + " haben.", kg: null, mehr: true };
+  const summe = (y) => y.saetze.filter((s) => s.ok && s.art !== "w" && s.kg === top).reduce((a, s) => a + s.wdh, 0), alt = v ? summe(v.x) : 0, zuletzt = summe(l.x);
+  const zurueck = alt > 0 && zuletzt < alt && (arbeit.some((s) => s.rir === 0 || s.art === "f") || zuletzt < alt * 0.85);
+  if (zurueck && arbeit.every((s) => s.wdh < ziel)) { const leichter = naechstesGewicht(top * 0.9, geraet, 0);
+    return { text: "Weniger geschafft als beim Training davor und unter dem Bereich. Heute " + kgText(leichter) + " kg (etwa 10 Prozent weniger), danach wieder steigern.", kg: leichter, wdh: ziel }; }
+  if (zurueck) return { text: "Letztes Mal weniger als beim Training davor. Bleib bei " + kgText(top) + " kg und versuch die Wiederholungen von davor zu schaffen.", kg: top };
+  if (arbeit.every((s) => s.wdh < ziel) && schnitt === 0) { const leichter = naechstesGewicht(top, geraet, -1);
+    return { text: "Alle Sätze unter " + ziel + " und am Limit. Heute " + kgText(leichter) + " kg, damit du in den Bereich " + bereich + " kommst.", kg: leichter, wdh: ziel }; }
   if (bis > ziel && arbeit.every((s) => s.wdh >= ziel)) return { text: "Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr. Wenn alle Sätze " + bis + " haben, geht es hoch.", kg: top, mehr: true };
-  return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg, bis alle Sätze " + bereich + " Wiederholungen haben.", kg: top };
+  return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr, bis alle Sätze " + bereich + " haben.", kg: top, mehr: true };
 }
 
 /* Speichern: im Browser sofort, online (wenn angemeldet) kurz danach */

@@ -74,7 +74,7 @@ function planUebernehmen(plan) {
 function planAktuell(o) { const key = JSON.stringify(o); if (!S.planEntwurf || S.planEntwurf.key !== key) S.planEntwurf = { key, plan: planErstellen(o) }; return S.planEntwurf.plan; }
 function planTauschen(ti, xi, u) { S.planEntwurf.plan.tage[ti].uebungen[xi].u = u; S.planEntwurf.geaendert = true; }
 function planWeg(ti, xi) { S.planEntwurf.plan.tage[ti].uebungen.splice(xi, 1); S.planEntwurf.geaendert = true; render(); }
-function planDazu(ti, ids) { const t = S.planEntwurf.plan.tage[ti]; for (const u of ids) t.uebungen.push({ u, saetze: 3, ziel: 8, bis: 12, pause: null }); S.planEntwurf.geaendert = true; }
+function planDazu(ti, ids) { const t = S.planEntwurf.plan.tage[ti]; for (const u of ids) t.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); S.planEntwurf.geaendert = true; }
 // Rückmeldung zum Plan (ab 2.5, Fabian: „zu jedem Trainingsplan ein wissenschaftlich fundiertes Feedback“)
 function planRueckmeldung(plan, o) {
   const aus = [], mus = planMuskeln(plan), tageJe = Object.fromEntries(MUSKELN.map(([k]) => [k, 0])), name = (k) => MUSKEL_NAME[k];

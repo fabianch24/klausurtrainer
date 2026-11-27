@@ -2,11 +2,20 @@
 const ART = { n: "", w: "A", d: "D", f: "V" }; // normal, Aufwärmen, Drop, bis zum Versagen
 const ART_NAME = { n: "Normaler Satz", w: "Aufwärmsatz", d: "Dropsatz", f: "Bis zum Versagen" };
 function neuerSatz() { return { kg: null, wdh: null, art: "n", ok: false }; }
+// Bildschirm während des Trainings anlassen (ab 3.1): Ist das iPhone gesperrt, pausiert iOS die Web-App, dann kommt der Pausenton erst beim Entsperren
+let wachSperre = null;
+async function wachHalten() {
+  try {
+    const soll = !!S.aktiv && S.db.einst.wach !== false && document.visibilityState === "visible";
+    if (soll && !wachSperre && navigator.wakeLock) { wachSperre = await navigator.wakeLock.request("screen"); wachSperre.addEventListener("release", () => { wachSperre = null; }); }
+    else if (!soll && wachSperre) { const w = wachSperre; wachSperre = null; await w.release(); }
+  } catch (e) { wachSperre = null; }
+}
 function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null,
-    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || null, bis: x.bis || null, pause: x.pause || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
+    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.bis || standardBereich(x.u).bis, pause: x.pause || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");
 }
 const nameNachZeit = (t) => { const h = new Date(t).getHours(); return h < 11 ? "Training am Morgen" : h < 17 ? "Training am Mittag" : "Training am Abend"; };
@@ -46,7 +55,7 @@ function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; x.saetze.splice(si, 1
 // Satzart in Worten wählen (ab 2.3, Fabian: „A, D, V“ war verwirrend)
 function satzArtSetzen(xi, si, art) { S.aktiv.uebungen[xi].saetze[si].art = art; S.dialog = null; sichern(); render(); }
 function artWechseln(xi, si) { const s = S.aktiv.uebungen[xi].saetze[si], f = ["n", "w", "d", "f"]; s.art = f[(f.indexOf(s.art || "n") + 1) % f.length]; sichern(); render(); }
-function uebungenDazu(ids) { for (const u of ids) S.aktiv.uebungen.push({ u, ziel: null, pause: null, saetze: [neuerSatz(), neuerSatz(), neuerSatz()] }); sichern(); render(); }
+function uebungenDazu(ids) { for (const u of ids) S.aktiv.uebungen.push({ u, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null, saetze: [neuerSatz(), neuerSatz(), neuerSatz()] }); sichern(); render(); }
 function uebungWeg(xi) { S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
 function uebungSchieben(xi, d) { const a = S.aktiv.uebungen, j = xi + d; if (j < 0 || j >= a.length) return; [a[xi], a[j]] = [a[j], a[xi]]; sichern(); render(); }
 // Rückmeldung nach dem Training (ab 2.4, Fabian: „Feedback nach jedem Training und Tipps, zum Beispiel wenn ich stagniere“).
@@ -96,7 +105,7 @@ function arbeitsGewicht(x) {
 function aufwaermen(xi) {
   const x = S.aktiv.uebungen[xi], w = arbeitsGewicht(x), g = uebung(x.u).geraet;
   if (!(w > 0)) { S.hinweis = "Trag zuerst das Arbeitsgewicht ein, dann rechnet das Kraftbuch die Aufwärmsätze aus."; return; }
-  const schritt = g === "kh" ? 2 : 2.5, min = g === "lh" ? S.db.einst.stange || 20 : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
+  const schritt = gewichtsSchritt(g), min = g === "lh" ? S.db.einst.stange || 20 : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
   const stufen = (w >= 60 ? [[0.4, 8], [0.6, 5], [0.8, 3]] : [[0.5, 8], [0.75, 4]]).map(([p, wdh]) => ({ kg: rund(w * p), wdh, art: "w", ok: false }))
     .filter((s, i, a) => s.kg < w && (!i || s.kg > a[i - 1].kg));
   x.saetze = [...x.saetze.filter((s) => s.art === "w" && s.ok), ...stufen, ...x.saetze.filter((s) => s.art !== "w")];
@@ -107,7 +116,7 @@ const SCHEIBEN = [25, 20, 15, 10, 5, 2.5, 1.25];
 function scheibenFuer(kg) {
   const stange = S.db.einst.stange || 20; let rest = Math.round(((kg - stange) / 2) * 100) / 100;
   if (!(rest >= 0)) return null;
-  const seite = []; for (const p of SCHEIBEN) while (rest >= p - 0.001) { seite.push(p); rest = Math.round((rest - p) * 100) / 100; }
+  const seite = []; for (const p of [...((S.db.einst.scheiben && S.db.einst.scheiben.length) ? S.db.einst.scheiben : SCHEIBEN)].sort((a, b) => b - a)) while (rest >= p - 0.001) { seite.push(p); rest = Math.round((rest - p) * 100) / 100; }
   return { stange, seite, rest: Math.round(rest * 200) / 100 };
 }
 function tauschen(xi, u) { const x = S.aktiv.uebungen[xi]; x.u = u; for (const s of x.saetze) if (!s.ok) { s.kg = null; s.wdh = null; } S.hinweis = "Getauscht gegen " + uebung(u).name + "."; sichern(); }

@@ -118,7 +118,14 @@ a.knopf { color: var(--tinte); }
 .farbe-1 { --f: var(--k1); } .farbe-2 { --f: var(--k2); } .farbe-3 { --f: var(--k3); } .farbe-4 { --f: var(--k4); } .farbe-5 { --f: var(--k5); } .farbe-6 { --f: var(--k6); }
 .plan-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: 14px; }
 .anleitung { margin: 8px 0 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; }
-.griff { flex: none; width: 28px; height: 40px; margin-left: -6px; border: 0; border-radius: 8px; background: none; color: var(--leise); cursor: grab; touch-action: none; display: grid; place-items: center; }
+/* iPhone (ab 3.1): Doppeltippen zoomt nicht mehr, Zwei-Finger-Zoom bleibt. Eingaben mindestens 16 px (sonst zoomt iOS beim Antippen), Touchflächen etwa 44 px */
+html, button, a, input, select, label, summary { touch-action: manipulation; }
+input, select, textarea { font-size: max(16px, 1em); }
+.satz-nr, .haken, .vorher { min-height: 44px; } .zahl-eingabe { height: 44px; } .reserve-knoepfe button { height: 44px; } .chips button, .segment button { min-height: 40px; }
+.knopf:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .knopf:active { transform: none; } }
+.ziel-text { color: var(--blau); font-weight: 650; }
+.griff { flex: none; width: 40px; height: 44px; margin-left: -10px; border: 0; border-radius: 8px; background: none; color: var(--leise); cursor: grab; touch-action: none; display: grid; place-items: center; }
 .griff .ic { stroke-width: 3.2; } .griff:active { cursor: grabbing; }
 .zieht { position: relative; z-index: 5; box-shadow: 0 14px 34px rgba(0, 0, 0, .28); transition: none; }
 .plan-ue { display: flex; align-items: center; gap: 6px; } .plan-ue-name { text-align: left; padding: 2px 0; font-size: 14px; }

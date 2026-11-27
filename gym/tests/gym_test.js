@@ -50,6 +50,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
     ok(await p.locator('article.vorlage').count() === 3, 'Drei Vorlagen zum Start (Push, Pull, Beine)');
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(100, 'lh', 1) === 102.5 && K.naechstesGewicht(22.5, 'kh', 1) === 25 && K.standardBereich('kniebeugen').ziel === 6 && K.scheibenFuer(140).seite.every((s) => s !== 25); }), 'Machbare Gewichte (2,5-kg-Kurzhanteln, keine 25-kg-Scheiben) und Wiederholungsbereich');
     { const erst = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].u), g = await p.locator(k('griff-training-0')).boundingBox();
       await p.mouse.move(g.x + g.width / 2, g.y + g.height / 2); await p.mouse.down(); await p.mouse.move(g.x + g.width / 2, g.y + 450, { steps: 10 }); await p.mouse.up();
       const neu = await p.evaluate(() => window.__kb.S.aktiv.uebungen.map((x) => x.u));
