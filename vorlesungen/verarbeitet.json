@@ -681,10 +681,17 @@
    "name": "EV7_Morpho2.pdf",
    "ort": "Eingang/FW1 Sprachwissenschaft",
    "ergebnis": "fehler",
-   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "nr": 7,
+   "titel": "Morphologie II",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fw1/v07.json",
+    "material/fw1-v07.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
    "stufe": 2,
-   "versuche": 0,
-   "zeit": "2026-11-26T18:23"
+   "versuche": 1,
+   "zeit": "2026-11-27T00:39"
   },
   "13f6bZzO0mUKWXIHQ4TvEWDeG7eGTfBnQ": {
    "name": "Aufgabe 3 Hardy.pdf",
@@ -694,6 +701,15 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-26T18:23"
+  },
+  "1uMFNugwzm1TZ0GdkutrW0MLj2JgzMU7k": {
+   "name": "07 Klassenführung WiSe 2026_27.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "fehler",
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-11-27T00:39"
   }
  }
 }
