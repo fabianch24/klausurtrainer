@@ -161,9 +161,19 @@ function viewTraining() {
 }
 
 /* Übungen: Liste, Suche, eigene Übungen */
+// Lange Listen (über 700 Übungen): die ersten 80 zeigen, dazu ein Hinweis zum Eingrenzen
+const mitMehr = (t, fn) => [...t.slice(0, 80).map(fn), ...(t.length > 80 ? [h("p", { class: "klein leise mitte", "data-k": "ue-mehr" }, (t.length - 80) + " weitere Übungen. Such nach einem Namen oder wähle eine Gruppe.")] : [])];
+// Anleitung und Tipps von RepDB (ab 3.0), je Übung eine kleine Datei
+function anleitungTeil(id) {
+  S.anleitung = S.anleitung || {};
+  if (!(id in S.anleitung) && (KATALOG[id] || UEBUNGEN[id])) { S.anleitung[id] = null; fetch("anleitung/" + encodeURIComponent(id) + ".json").then((r) => (r.ok ? r.json() : [[], []])).then((a) => { S.anleitung[id] = a; if (S.ansicht === "uebung" && S.para.id === id) render(); }).catch(() => {}); }
+  const a = S.anleitung[id];
+  return a && (a[0].length || a[1].length) ? h("section", { class: "karte stapel", "data-k": "anleitung" }, h("h2", null, "So geht's"), a[0].length ? h("ol", { class: "anleitung" }, a[0].map((t) => h("li", null, t))) : null,
+    a[1].length ? h("p", { class: "fett klein" }, "Tipps") : null, a[1].length ? h("ul", { class: "anleitung klein" }, a[1].map((t) => h("li", null, t))) : null) : null;
+}
 function viewUebungen() {
   const liste = h("div", { class: "uebungen-liste", "data-k": "ue-liste" });
-  const fuellen = () => liste.replaceChildren(...uebungenTreffer(S.para.suche || "", S.para.gruppe).map((u) => { const r = rekorde(u.id);
+  const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(S.para.suche || "", S.para.gruppe), (u) => { const r = rekorde(u.id);
     return h("button", { type: "button", class: "zeile ue-zeile", "data-k": "uebung-" + u.id, onclick: () => zeige("uebung", { id: u.id }) }, daumen(u.id),
       h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, u.name), h("span", { class: "klein leise" }, u.gruppe + " · " + (GERAETE[u.geraet] || ""))),
       r.kg ? h("span", { class: "klein zahl" }, kgText(r.kg) + " kg") : null, ic("rechts")); }));
@@ -179,7 +189,8 @@ function viewUebung() {
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("uebungen") }, ic("links"), "Übungen"),
       h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), h("span", { class: "leise klein" }, GERAETE[u.geraet] || ""))),
-    bildVon(u.id) ? h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }), h("figcaption", { class: "klein" }, "Start und Ende der Bewegung")) : null,
+    bildVon(u.id) ? h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }), h("figcaption", { class: "klein" }, BILDER[u.id] === 1 ? "So sieht die Übung aus" : "Start und Ende der Bewegung")) : null,
+    anleitungTeil(u.id),
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
       h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),
@@ -271,7 +282,7 @@ function viewMehr() {
       h("p", { class: "klein leise" }, "Speichert alle Trainings, Vorlagen und eigenen Übungen in einer Datei. Laden führt sie mit dem Stand hier zusammen."),
       h("div", { class: "zeile" }, knopf("Sicherung speichern", sicherungSpeichern, "export", "klein zweit"),
         h("label", { class: "knopf klein zweit", "data-k": "import" }, "Sicherung laden", h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: (e) => sicherungLaden(e.target.files[0]) })))),
-    h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Übungsfotos aus free-exercise-db (gemeinfrei)")];
+    h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Exercise data by ", h("a", { href: "https://repdb.co", target: "_blank", rel: "noopener", "data-k": "repdb" }, "RepDB (repdb.co)"))];
 }
 function sicherungSpeichern() {
   const blob = new Blob([JSON.stringify(S.db, null, 1)], { type: "application/json" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Sicherung " + new Date().toISOString().slice(0, 10) + ".json" });
@@ -349,7 +360,7 @@ function dialog() {
   let inhalt;
   if (D.art === "wahl") {
     const liste = h("div", { class: "wahl-liste", "data-k": "wahl-liste" });
-    const fuellen = () => liste.replaceChildren(...uebungenTreffer(D.suche || "", D.gruppe).map((u) => { const an = D.gew.includes(u.id);
+    const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(D.suche || "", D.gruppe), (u) => { const an = D.gew.includes(u.id);
       return h("button", { type: "button", class: "zeile ue-zeile" + (an ? " an" : ""), "data-k": "wahl-" + u.id, "aria-pressed": an ? "true" : "false", onclick: () => { if (D.einzeln) { if (D.plan) planTauschen(D.tag, D.xi, u.id); else tauschen(D.xi, u.id); S.dialog = null; return render(); } D.gew = an ? D.gew.filter((x) => x !== u.id) : [...D.gew, u.id]; fuellen(); los.textContent = D.gew.length ? "Hinzufügen (" + D.gew.length + ")" : "Hinzufügen"; } }, daumen(u.id),
         h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, u.name), h("span", { class: "klein leise" }, u.gruppe + " · " + (GERAETE[u.geraet] || ""))), h("span", { class: "auswahl" }, an ? ic("haken") : null)); }));
     const los = knopf("Hinzufügen", () => { const ids = D.gew; if (!ids.length) return zu(); if (D.fuer === "training") uebungenDazu(ids); else if (D.fuer === "plan") planDazu(D.tag, ids); else { const v = S.db.vorlagen[D.fuer]; for (const u of ids) v.uebungen.push({ u, saetze: 3, ziel: 10, pause: null }); v.t = jetzt(); sichern(); } S.dialog = null; render(); }, "wahl-los", "haupt breit");

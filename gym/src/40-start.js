@@ -1,5 +1,5 @@
 /* ---------- Start ---------- */
-const VERSION = "2.7";
+const VERSION = "3.0";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
@@ -10,6 +10,8 @@ if (!window.__kb_test && !(window.matchMedia && matchMedia("(prefers-reduced-mot
 const gewichtAusAdresse = /^#gewicht=([\d.,]+)/.exec(location.hash);
 if (gewichtAusAdresse) { try { history.replaceState(null, "", "#fortschritt"); } catch (e) {} setTimeout(() => gewichtEintragen(decodeURIComponent(gewichtAusAdresse[1])), 0); }
 ansichtWiederherstellen(); render(); tick();
+// Übungskatalog (ab 3.0): über 700 Übungen, Exercise data by RepDB (repdb.co). Die 50 eigenen Kennungen bleiben, ihre Namen und Muskeln auch.
+fetch("katalog.json").then((r) => r.json()).then((j) => { for (const z of j.uebungen) { const e = Object.fromEntries(j.felder.map((n, i) => [n, z[i]])); if (!UEBUNGEN[e.id]) KATALOG[e.id] = { ...e, katalog: true }; } render(); }).catch(() => {});
 // Firebase vorladen, damit sich das Google-Fenster noch im Tippen öffnet. War die Person angemeldet, gleich abgleichen.
 if (!window.__kb_test) {
   const laden = () => fbLaden().catch(() => {});

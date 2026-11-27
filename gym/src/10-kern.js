@@ -30,8 +30,8 @@ const uhr = (s) => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + 
 const datumText = (t, lang) => new Date(t).toLocaleDateString("de-DE", lang ? { weekday: "long", day: "numeric", month: "long" } : { day: "numeric", month: "short" });
 
 /* Übungen: Gruppe und Gerät. Das Gerät bestimmt den Gewichtssprung der Steigerungsempfehlung. */
-const GRUPPEN = ["Brust", "Rücken", "Beine", "Schultern", "Arme", "Bauch"];
-const GERAETE = { lh: "Langhantel", kh: "Kurzhantel", ma: "Maschine", ka: "Kabel", kg: "Körpergewicht" };
+const GRUPPEN = ["Brust", "Rücken", "Beine", "Schultern", "Arme", "Bauch", "Ganzkörper", "Dehnen", "Ausdauer"];
+const GERAETE = { lh: "Langhantel", kh: "Kurzhantel", ma: "Maschine", ka: "Kabel", kg: "Körpergewicht", sm: "Multipresse", kb: "Kettlebell", band: "Band", so: "Sonstiges", ca: "Ausdauergerät" };
 const UEBUNGEN = Object.fromEntries([
   ["bankdruecken", "Bankdrücken", "Brust", "lh"], ["schraegbank", "Schrägbankdrücken", "Brust", "lh"], ["kh-bank", "Kurzhantel-Bankdrücken", "Brust", "kh"],
   ["kh-schraeg", "Schrägbankdrücken mit Kurzhanteln", "Brust", "kh"], ["butterfly", "Butterfly an der Maschine", "Brust", "ma"], ["crossover", "Kabelzug-Crossover", "Brust", "ka"],
@@ -66,10 +66,14 @@ const MUSKEL_VON = {
   "enges-bank": "trizeps brust|sv", crunches: "bauch|", beinheben: "bauch|", kabelcrunch: "bauch|", abroller: "bauch|lat",
 };
 const GRUPPE_MUSKELN = { Brust: "brust|trizeps sv", "Rücken": "lat oben|bizeps", Beine: "quad po|ham", Schultern: "sv ss|trizeps", Arme: "bizeps trizeps|", Bauch: "bauch|" };
-function muskelnVon(uid) { const m = (MUSKEL_VON[uid] || GRUPPE_MUSKELN[uebung(uid).gruppe] || "|").split("|"); return { haupt: m[0].split(" ").filter(Boolean), hilf: (m[1] || "").split(" ").filter(Boolean) }; }
+function muskelnVon(uid) {
+  const k = !MUSKEL_VON[uid] && KATALOG[uid], m = (MUSKEL_VON[uid] || (k ? k.haupt + "|" + k.hilf : GRUPPE_MUSKELN[uebung(uid).gruppe]) || "|").split("|"), gilt = (x) => !!MUSKEL_NAME[x];
+  return { haupt: m[0].split(" ").filter(gilt), hilf: (m[1] || "").split(" ").filter(gilt) };
+}
 // Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
 const BILDER = {};
-const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + "-1.webp", "bilder/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
+const KATALOG = {}; // ab 3.0: über 700 Übungen von RepDB (katalog.json), lädt beim Start. BILDER: 2 Start und Ende, 1 ein Bild
+const bildVon = (uid) => (BILDER[uid] ? ["bilder/" + uid + "-0.webp", "bilder/" + uid + (BILDER[uid] === 2 ? "-1" : "-0") + ".webp", "bilder/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
 const VORLAGEN_START = [
   ["start-push", "Push", [["bankdruecken", 3, 8, 150], ["schulterdruecken", 3, 8, 120], ["kh-schraeg", 3, 10, 90], ["seitheben", 3, 12, 60], ["trizeps-kabel", 3, 12, 60]]],
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
@@ -80,7 +84,10 @@ const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseA
 // bringen längere Pausen (etwa 2 bis 3 Minuten) mehr Kraft und Muskelaufbau als 1 Minute (Schoenfeld et al. 2016; Grgic et al. 2017).
 const GRUND_GROSS = new Set(["kreuzheben", "kniebeugen", "frontkniebeugen", "beinpresse", "rdl", "kh-rdl", "bankdruecken", "schraegbank", "lh-rudern", "hipthrust", "bulgarisch", "tbar"]);
 const GRUND = new Set([...GRUND_GROSS, "kh-bank", "kh-schraeg", "brustpresse", "dips", "liegestuetze", "klimmzuege", "latziehen", "kabelrudern", "kh-rudern", "ausfall", "goblet", "schulterdruecken", "kh-schulter", "arnold", "enges-bank"]);
-const pauseFuer = (u) => S.db.einst.pauseAuto === false || !UEBUNGEN[u] ? S.db.einst.pause || 90 : GRUND_GROSS.has(u) ? 150 : GRUND.has(u) ? 120 : 75;
+const pauseFuer = (u) => { const k = KATALOG[u];
+  if (S.db.einst.pauseAuto === false || (!UEBUNGEN[u] && !k)) return S.db.einst.pause || 90;
+  if (k) return k.art !== "v" ? 75 : (k.geraet === "lh" || k.geraet === "sm") && /quad|ham|po|brust|lat/.test(k.haupt) ? 150 : 120;
+  return GRUND_GROSS.has(u) ? 150 : GRUND.has(u) ? 120 : 75; };
 const pauseVon = (x) => x.pause || pauseFuer(x.u);
 // Richtwerte Arbeitssätze pro Muskel und Woche (ab 2.3): Studien sehen meist 10 bis 20 Sätze als guten Bereich (Schoenfeld, Ogborn & Krieger 2017;
 // Baz-Valle et al. 2022). Muskeln, die bei Grundübungen stark mitarbeiten (vordere Schulter, unterer Rücken), brauchen weniger eigene Sätze. Hilfsmuskeln zählen halb.
@@ -92,8 +99,8 @@ function leereDb() {
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
   return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
-const uebung = (id) => UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" };
-const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg)].sort((a, b) => a.name.localeCompare(b.name, "de"));
+const uebung = (id) => UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" };
+const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG)].sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 

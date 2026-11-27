@@ -1,7 +1,8 @@
 # Baut das Kraftbuch (eigene Website, Gym-Tagebuch) nach gym/website.
 # Aufruf: python3 gym/bauen.py    (braucht Pillow für die App-Symbole)
-# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, studien.json, _headers, Symbole, Übungsfotos und die Firebase-Bausteine.
-import glob, hashlib, json, os, shutil, urllib.parse, urllib.request
+# Öffentlich sind nur: index.html, manifest.webmanifest, sw.js, cloud.json, studien.json, katalog.json, anleitung/, _headers, Symbole, Übungsbilder und die Firebase-Bausteine.
+import glob, hashlib, json, os, pathlib, shutil, sys, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageOps
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -27,30 +28,47 @@ def symbol(groesse):
     return bild.resize((groesse, groesse), Image.LANCZOS)
 
 
-def bilder():
-    # Übungsfotos (gym/bilder.json): laden (mit Zwischenspeicher), prüfen, als WebP speichern. Was fehlt, zeigt die App als Symbol.
-    cfg = json.load(open(os.path.join(HIER, "bilder.json"), encoding="utf-8"))
-    cache, aus, da = os.path.join(HIER, ".cache", "bilder"), os.path.join(ZIEL, "bilder"), {}
-    os.makedirs(cache, exist_ok=True); os.makedirs(aus, exist_ok=True)
-    for uid, ordner in cfg["zuordnung"].items():
-        ok = True
-        for n in (0, 1):
-            roh = os.path.join(cache, f"{uid}-{n}.jpg")
-            if not os.path.exists(roh):
-                try:
-                    with urllib.request.urlopen(cfg["quelle"] + urllib.parse.quote(ordner) + f"/{n}.jpg", timeout=30) as r: daten = r.read(5_000_000)
-                    open(roh, "wb").write(daten)
-                except Exception as e:
-                    print("Foto fehlt:", uid, n, e); ok = False; continue
-            try:
-                with Image.open(roh) as b: b.verify()
-                b = Image.open(roh).convert("RGB")
-                if not (100 <= b.width <= 4000 and 100 <= b.height <= 4000): raise ValueError("unpassende Größe")
-                if n == 0: ImageOps.fit(b, (112, 112), Image.LANCZOS).save(os.path.join(aus, f"{uid}-k.webp"), "WEBP", quality=70, method=5)
-                b.thumbnail((720, 720), Image.LANCZOS); b.save(os.path.join(aus, f"{uid}-{n}.webp"), "WEBP", quality=70, method=5)
-            except Exception as e:
-                print("Foto unbrauchbar:", uid, n, e); ok = False
-        if ok: da[uid] = 1
+REPDB = "https://raw.githubusercontent.com/RepDB/exercise-dataset/f12da458a90f353a86c953f204304d5a8bd98275/"  # fester Stand, Lizenz in werkzeug/katalog.py
+
+
+def laden(url, ziel):
+    if not os.path.exists(ziel):
+        with urllib.request.urlopen(url, timeout=60) as r: daten = r.read(30_000_000)
+        open(ziel + ".tmp", "wb").write(daten); os.replace(ziel + ".tmp", ziel)
+    return ziel
+
+
+def repdb():
+    # Kraftbuch 3.0: Übungskatalog, Anleitungen und Illustrationen von RepDB (Exercise data by RepDB, repdb.co). Zwischenspeicher gym/.cache/repdb
+    # (in GitHub Actions über actions/cache). Bilder nur verkleinert (erlaubt), nie als Datensatz weitergegeben. Rückgabe: {Kennung: 2 Start und Ende, 1 ein Bild}
+    cache = os.path.join(HIER, ".cache", "repdb"); os.makedirs(os.path.join(cache, "bilder"), exist_ok=True)
+    quelle = laden(REPDB + "exercises.json", os.path.join(cache, "exercises.json"))
+    sys.path.insert(0, os.path.join(HIER, "werkzeug")); import katalog
+    katalog.ZIEL = pathlib.Path(ZIEL); katalog.main(quelle)
+    anl = json.load(open(os.path.join(ZIEL, "anleitung.json"), encoding="utf-8")); os.remove(os.path.join(ZIEL, "anleitung.json"))
+    os.makedirs(os.path.join(ZIEL, "anleitung"))
+    for uid, a in anl.items(): json.dump(a, open(os.path.join(ZIEL, "anleitung", uid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    zeilen = json.load(open(os.path.join(ZIEL, "katalog.json"), encoding="utf-8"))["uebungen"]
+    auftraege = [(z[0], z[1], teil) for z in zeilen for teil in (("start", "peak") if z[9] == "sp" else ("main",))]
+    def hole(a):
+        try: return a, laden(REPDB + "images/flat/" + a[1] + "-" + a[2] + ".webp", os.path.join(cache, "bilder", a[1] + "-" + a[2] + ".webp"))
+        except Exception as e: print("Bild fehlt:", a[1], a[2], e); return a, None
+    with ThreadPoolExecutor(16) as ex: ergebnisse = list(ex.map(hole, auftraege))
+    aus, da = os.path.join(ZIEL, "bilder"), {}
+    os.makedirs(aus, exist_ok=True)
+    for (uid, rid, teil), pfad in ergebnisse:
+        if not pfad: continue
+        try:
+            with Image.open(pfad) as b: b.verify()
+            b = Image.open(pfad)
+            if not (100 <= b.width <= 4000 and 100 <= b.height <= 4000): raise ValueError("unpassende Größe")
+            n = 1 if teil == "peak" else 0
+            if n == 0: ImageOps.fit(b.convert("RGB"), (112, 112), Image.LANCZOS).save(os.path.join(aus, uid + "-k.webp"), "WEBP", quality=72, method=5)
+            shutil.copy(pfad, os.path.join(aus, f"{uid}-{n}.webp"))
+            da[uid] = max(da.get(uid, 0), 2 if n else 1)
+        except Exception as e:
+            print("Bild unbrauchbar:", rid, teil, e)
+    print("RepDB:", len(zeilen), "Übungen,", len(da), "mit Bild")
     return da
 
 
@@ -64,7 +82,7 @@ def main():
     rumpf = open(os.path.join(src, "rumpf.html"), encoding="utf-8").read()
     html = rumpf.replace("/*STIL*/", stil).replace("/*APP*/", app)
     assert "/*APP*/" not in html and "/*STIL*/" not in html and html.count("const BILDER = {};") == 1
-    html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(bilder()) + ";")
+    html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(repdb(), separators=(",", ":")) + ";")
     open(os.path.join(ZIEL, "index.html"), "w", encoding="utf-8").write(html)
     # Wie im Klausurtrainer (src/website.py): Auth und Firestore importieren firebase-app.js sonst von gstatic.com, dann gibt es
     # zwei App-Instanzen und getAuth scheitert („Component auth has not been registered yet“). Der Import zeigt auf die Kopie daneben.
