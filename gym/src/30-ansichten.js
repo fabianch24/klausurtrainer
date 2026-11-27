@@ -21,7 +21,7 @@ function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dial
 let I18N_TEILE = null;
 function uebersetzen(wurzel) {
   if (!wurzel || !S.db || S.db.einst.sprache !== "en") return;
-  if (!I18N_TEILE) I18N_TEILE = Object.keys(I18N_EN).filter((k) => k.trim().length > 3).sort((a, b) => b.length - a.length);
+  if (!I18N_TEILE) I18N_TEILE = Object.keys(I18N_EN).filter((k) => k.trim().length > 3 || /^\s\S+\s$/.test(k)).sort((a, b) => b.length - a.length);
   const tr = (t) => {
     if (!t || !/[A-Za-zÄÖÜäöüß]/.test(t)) return t;
     const s = t.trim(); if (I18N_EN[s]) return t.replace(s, I18N_EN[s]);
