@@ -239,6 +239,17 @@ function viewMehr() {
     h("section", { class: "karte stapel" }, h("h2", null, "Trainingsplan"), aktiverPlan() ? [h("p", null, h("strong", null, aktiverPlan().name), h("span", { class: "leise" }, ", " + aktiverPlan().tage.length + " Trainingstage im Wechsel")),
       h("div", { class: "zeile umbruch" }, knopf("Neuen Plan erstellen", () => zeige("plan"), "plan-neu", "klein zweit"), knopf("Plan beenden", () => { S.db.plan = { id: aktiverPlan().id, weg: true, t: jetzt() }; sichern(); render(); }, "plan-beenden", "klein text-knopf rot"))]
       : [h("p", { class: "leise klein" }, "Noch kein Plan. Das Kraftbuch stellt dir einen zusammen, passend zu Ziel, Zeit und Ausstattung."), h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-mehr", "klein haupt"))]),
+    h("section", { class: "karte stapel", "data-k": "health" }, h("h2", null, "Apple Health"),
+      h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Nach jedem Training „In Apple Health speichern“ anbieten"), h("input", { type: "checkbox", "data-k": "health-schalter", checked: !!E.health, onchange: (e) => setz("health", e.target.checked) })),
+      h("details", null, h("summary", { class: "klein fett" }, "So richtest du es am iPhone ein (einmalig)"),
+        h("ol", { class: "klein anleitung" },
+          h("li", null, "Öffne die App „Kurzbefehle“, tippe auf „+“ und nenne den neuen Kurzbefehl genau „Kraftbuch Health“."),
+          h("li", null, "Füge „Wörterbuch abrufen“ (englisch „Get Dictionary from Input“) mit der Kurzbefehl-Eingabe hinzu."),
+          h("li", null, "Füge dreimal „Wörterbuchwert abrufen“ (englisch „Get Dictionary Value“) hinzu, für die Schlüssel „start“, „minuten“ und „kcal“."),
+          h("li", null, "Füge „Workout protokollieren“ (englisch „Log Workout“) hinzu, Typ Krafttraining. Setze Start, Dauer in Minuten und aktive Energie auf die drei Werte."),
+          h("li", null, "Beim ersten Mal fragt das iPhone, ob der Kurzbefehl in Health schreiben darf. Erlaube das."),
+          h("li", null, "Optional für dein Körpergewicht: ein zweiter Kurzbefehl mit „Gesundheitsproben suchen“ (Gewicht, neueste zuerst, Limit 1) und „URL öffnen“ mit https://fabians-kraftbuch.netlify.app/#gewicht= und dahinter dem Wert.")),
+        h("p", { class: "mini leise" }, "Die Kalorien sind eine Schätzung, etwa 5 MET für Krafttraining mal Körpergewicht mal Dauer."))),
     h("section", { class: "karte stapel" }, h("h2", null, "Einstellungen"),
       h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Pause je Übung automatisch: große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15"),
         h("input", { type: "checkbox", "data-k": "pause-auto", checked: E.pauseAuto !== false, onchange: (e) => setz("pauseAuto", e.target.checked) })),
@@ -376,6 +387,7 @@ function dialog() {
           r.naechstes ? h("span", { class: "klein" }, r.naechstes) : null,
           r.stillstand ? h("span", { class: "klein tipp", "data-k": "stillstand-" + i }, "Seit 3 Trainings kein Fortschritt. Tipp: eine leichtere Woche mit etwa 10 % weniger Gewicht, danach wieder steigern, oder ein paar Wochen einen anderen Wiederholungsbereich.") : null))),
       tr.vorlage ? null : knopf("Als Vorlage speichern", () => { alsVorlage(tr); S.dialog = null; render(); }, "fertig-vorlage", "zweit breit"),
+      S.db.einst.health ? h("a", { class: "knopf zweit breit", href: healthLink(tr), "data-k": "fertig-health" }, "In Apple Health speichern") : null,
       knopf("Fertig", zu, "fertig-zu", "haupt breit")];
   } else if (D.art === "uemenue") {
     const x = S.aktiv.uebungen[D.xi], u = uebung(x.u), w = arbeitsGewicht(x), sch = u.geraet === "lh" && w > 0 ? scheibenFuer(w) : null;
