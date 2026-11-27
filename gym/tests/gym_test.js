@@ -56,6 +56,13 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       const neu = await p.evaluate(() => window.__kb.S.aktiv.uebungen.map((x) => x.u));
       ok(neu[0] !== erst && neu.includes(erst), 'Übung per Ziehen an eine andere Stelle verschoben');
       await p.evaluate((e) => { const a = window.__kb.S.aktiv.uebungen, i = a.findIndex((x) => x.u === e); a.unshift(a.splice(i, 1)[0]); window.__kb.render(); }, erst); }
+    await p.click(k('ue-menue-0')); await p.click(k('ue-supersatz'));
+    ok(await p.evaluate(() => { const a = window.__kb.S.aktiv.uebungen; return !!a[0].ss && a[0].ss === a[1].ss; }) && !!(await p.$(k('ss-0'))), 'Zwei Übungen als Supersatz verbunden');
+    await p.fill(k('kg-0-0'), '60'); await p.fill(k('wdh-0-0'), '8'); await p.click(k('ok-0-0'));
+    ok(!(await p.$(k('timer'))), 'Im Supersatz keine Pause nach der ersten Übung');
+    await p.click(k('ok-0-0')); await p.fill(k('kg-0-0'), ''); await p.fill(k('wdh-0-0'), '');
+    await p.click(k('ue-menue-0')); await p.click(k('ue-supersatz-weg'));
+    ok(await p.evaluate(() => !window.__kb.S.aktiv.uebungen[0].ss && !window.__kb.S.aktiv.uebungen[1].ss), 'Supersatz gelöst');
     ok(await p.locator('.uebung').count() === 5 && await p.locator('[data-k^="satz-0-"]').count() === 3, 'Push startet mit 5 Übungen zu je 3 Sätzen');
     await satz(p, 0, 0, '60', '8');
     ok(await p.isVisible(k('reserve-0-0')), 'Nach dem Haken fragt das Kraftbuch nach der Reserve');

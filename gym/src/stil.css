@@ -125,6 +125,8 @@ input, select, textarea { font-size: max(16px, 1em); }
 .knopf:active { transform: scale(.98); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .knopf:active { transform: none; } }
 .ziel-text { color: var(--blau); font-weight: 650; }
+.uebung.im-supersatz { box-shadow: inset 4px 0 0 var(--violett); } .ss-marke { color: var(--violett); font-weight: 700; margin: 0 0 4px; }
+[data-k^="v-ss-"][aria-pressed="true"] { color: var(--violett); font-weight: 700; }
 .griff { flex: none; width: 40px; height: 44px; margin-left: -10px; border: 0; border-radius: 8px; background: none; color: var(--leise); cursor: grab; touch-action: none; display: grid; place-items: center; }
 .griff .ic { stroke-width: 3.2; } .griff:active { cursor: grabbing; }
 .zieht { position: relative; z-index: 5; box-shadow: 0 14px 34px rgba(0, 0, 0, .28); transition: none; }

@@ -15,7 +15,7 @@ function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null,
-    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
+    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, ss: x.ss || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");
 }
 const nameNachZeit = (t) => { const h = new Date(t).getHours(); return h < 11 ? "Training am Morgen" : h < 17 ? "Training am Mittag" : "Training am Abend"; };
@@ -46,7 +46,9 @@ function satzAbhaken(xi, si) {
     const neu = []; if (s.kg > r.kg) neu.push("Gewicht"); if (e1rm(s.kg, s.wdh) > r.e1rm + 0.01) neu.push("Maximum"); if (s.kg * s.wdh > r.satzVol) neu.push("Volumen");
     if (neu.length && hatteDaten && s.kg > 0) { s.rekord = neu; ton("rekord"); } else delete s.rekord;
   }
-  starteTimer(pauseVon(x));
+  // Supersatz (ab 3.2): nach jeder Übung außer der letzten der Gruppe direkt weiter, danach die längste Pause der Gruppe
+  const alle = S.aktiv.uebungen, gruppe = x.ss ? alle.filter((y) => y.ss === x.ss) : [x], naechste = x.ss ? alle.slice(xi + 1).find((y) => y.ss === x.ss) : null;
+  if (naechste) { stoppeTimer(); S.hinweis = "Weiter mit " + uebung(naechste.u).name + " (Supersatz)"; } else starteTimer(Math.max(...gruppe.map(pauseVon)));
   S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false ? { xi, si } : null;
   sichern(); render();
 }
@@ -79,6 +81,12 @@ function healthLink(tr) {
   const daten = { start: new Date(tr.start).toISOString(), minuten: min, kcal: Math.round(5 * kg * min / 60) };
   return "shortcuts://run-shortcut?name=" + encodeURIComponent("Kraftbuch Health") + "&input=text&text=" + encodeURIComponent(JSON.stringify(daten));
 }
+function supersatz(xi, an) { // mit der nächsten Übung verbinden oder lösen (ab 3.2)
+  const a = S.aktiv.uebungen, x = a[xi];
+  if (an) { const y = a[xi + 1]; if (!y) return; const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; }
+  else { const id = x.ss; delete x.ss; const rest = a.filter((y) => y.ss === id); if (rest.length < 2) for (const y of rest) delete y.ss; }
+  sichern(); render();
+}
 function trainingVerwerfen() { S.aktiv = null; stoppeTimer(); S.dialog = null; sichern(); render(); }
 function trainingBeenden() {
   const tr = S.aktiv; if (!tr) return;
@@ -92,7 +100,7 @@ function trainingBeenden() {
 }
 function alsVorlage(tr) {
   const id = neueId();
-  S.db.vorlagen[id] = { id, name: tr.name, t: jetzt(), uebungen: tr.uebungen.map((x) => ({ u: x.u, saetze: x.saetze.filter((s) => s.art !== "w").length || x.saetze.length, ziel: x.ziel || Math.max(...x.saetze.map((s) => s.wdh || 0)) || 8, pause: x.pause || null })) };
+  S.db.vorlagen[id] = { id, name: tr.name, t: jetzt(), uebungen: tr.uebungen.map((x) => ({ u: x.u, ss: x.ss || null, saetze: x.saetze.filter((s) => s.art !== "w").length || x.saetze.length, ziel: x.ziel || Math.max(...x.saetze.map((s) => s.wdh || 0)) || 8, pause: x.pause || null })) };
   sichern(); S.hinweis = "Als Vorlage „" + tr.name + "“ gespeichert."; render();
 }
 // Arbeitsgewicht einer Übung: erster offener Arbeitssatz (eingetragen oder Vorschlag), sonst der letzte fertige
