@@ -14,7 +14,7 @@ function serieWochen() { // Wochen am Stück mit mindestens einem Training, die 
 function saetzeProMuskel(ab) {
   const n = Object.fromEntries(MUSKELN.map(([k]) => [k, 0])), quellen = {};
   for (const tr of trainingsNeu()) if (tr.start >= ab) for (const x of tr.uebungen) {
-    const z = x.saetze.filter(zaehlt).length; if (!z) continue;
+    const z = tr.mobility ? 0 : x.saetze.filter(zaehlt).length; if (!z) continue; // Mobility zählt nicht zu den Sätzen pro Muskel (ab 3.3)
     const m = muskelnVon(x.u), name = uebung(x.u).name;
     for (const k of m.haupt) { n[k] += z; (quellen[k] = quellen[k] || new Set()).add(name); }
     for (const k of m.hilf) { n[k] += z / 2; (quellen[k] = quellen[k] || new Set()).add(name); }
@@ -34,7 +34,7 @@ function muskelBalken(n, quellen) {
 function wochenVerlauf(anzahl) {
   const d = montag(jetzt()), wochen = [];
   for (let i = 0; i < anzahl; i++) { const s = new Date(d); s.setHours(0, 0, 0, 0); wochen.unshift({ start: s.getTime(), saetze: 0 }); d.setDate(d.getDate() - 7); }
-  for (const tr of trainingsNeu()) { const w = [...wochen].reverse().find((x) => tr.start >= x.start); if (w) for (const x of tr.uebungen) w.saetze += x.saetze.filter(zaehlt).length; }
+  for (const tr of trainingsNeu()) { const w = [...wochen].reverse().find((x) => tr.start >= x.start); if (w && !tr.mobility) for (const x of tr.uebungen) w.saetze += x.saetze.filter(zaehlt).length; }
   return wochen;
 }
 function saeulen(daten) {

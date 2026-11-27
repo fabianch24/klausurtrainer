@@ -38,6 +38,11 @@ async function neueSeite(b, breite, schema) {
   const p = await ctx.newPage(), fehler = [];
   p.on('pageerror', (e) => fehler.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
   await p.goto('http://localhost:' + PORT + '/'); await p.waitForSelector(k('start-leer'));
+  await p.waitForFunction(() => !/Unbekannte/.test((document.querySelector('[data-k="mob-ham"]') || {}).textContent || 'x'));
+  ok(!!(await p.$(k('mobility'))), 'Mobility-Bereich auf der Trainingsseite');
+  await p.click(k('mob-ham-start')); await p.waitForSelector(k('ok-0-0'));
+  ok(await p.locator('.uebung').count() === 5 && /Sek/.test(await p.textContent('.satz.kopfzeile')) && /30 bis 60 Sekunden/.test(await p.textContent(k('ziel-0'))), 'Mobility startet mit Zeitbereich in Sekunden');
+  await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('training'); });
   return { ctx, p, fehler };
 }
 async function satz(p, xi, si, kg, wdh) { if (kg != null) await p.fill(k('kg-' + xi + '-' + si), kg); if (wdh != null) await p.fill(k('wdh-' + xi + '-' + si), wdh); await p.click(k('ok-' + xi + '-' + si)); }

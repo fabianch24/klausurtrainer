@@ -56,7 +56,25 @@ function viewStart() {
     knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit"),
     h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), knopf("Neue Vorlage", () => neueVorlage(), "vorlage-neu", "klein zweit")),
     vorlagen.length ? h("div", { class: "raster" }, vorlagen.map(vorlageKachel)) : leer("Noch keine Vorlagen. Erstell einen Plan, leg eine Vorlage an oder speichere ein Training als Vorlage."),
+    mobilityTeil(),
   ];
+}
+// Mobility (ab 3.3, Fabian: eingeschränkte Schultermobilität, verkürzte Oberschenkelrückseiten). Optional und getrennt vom Krafttraining: Diese Trainings
+// zählen nicht zu den Sätzen pro Muskel. Regelmäßiges Dehnen kann die Beweglichkeit verbessern (Thomas et al. 2018), Krafttraining über den vollen
+// Bewegungsweg ähnlich gut (Afonso et al. 2021). Bewusst vorsichtig formuliert, ohne Heilversprechen.
+const MOBILITY = [
+  { id: "mob-schulter", name: "Mobility Schulter", farbe: 5, text: "Für mehr Bewegungsfreiheit über Kopf und in der Brustwirbelsäule.",
+    uebungen: [["doorway-chest-stretch", 2, 30, 45], ["bench-lat-stretch", 2, 30, 45], ["thread-the-needle", 2, 30, 45], ["cross-body-shoulder-stretch", 2, 30, 45], ["puppy-pose", 2, 30, 45], ["band-shoulder-external-rotation", 2, 12, 15]] },
+  { id: "mob-ham", name: "Mobility Oberschenkelrückseite", farbe: 3, text: "Für die Oberschenkelrückseite und das Beugen aus der Hüfte.",
+    uebungen: [["banded-hamstring-stretch", 3, 30, 60], ["wall-hamstring-stretch", 2, 30, 60], ["worlds-greatest-stretch", 2, 30, 45], ["bodyweight-good-morning", 2, 10, 12], ["standing-forward-fold", 2, 30, 45]] },
+];
+function mobilityTeil() {
+  return h("section", { class: "stapel", "data-k": "mobility" }, h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Mobility (optional)")),
+    h("p", { class: "klein leise" }, "Ruhig und nur im schmerzfreien Bereich bewegen, ohne Wippen. Bei Schmerzen, Kribbeln oder Taubheit abbrechen. Das ersetzt keine ärztliche oder physiotherapeutische Abklärung."),
+    h("div", { class: "raster" }, MOBILITY.map((m) => h("article", { class: "kachel vorlage farbe-" + m.farbe, "data-k": m.id }, h("h3", null, m.name), h("p", { class: "klein leise" }, m.text),
+      h("p", { class: "klein leise" }, m.uebungen.map(([u]) => uebung(u).name).join(" · ")),
+      h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, "etwa " + Math.round(m.uebungen.reduce((a, [, n, , bis]) => a + n * (bis + 20), 0) / 60) + " Minuten"),
+        knopf("Starten", () => starteTraining({ id: m.id, name: m.name, mobility: true, uebungen: m.uebungen.map(([u, saetze, ziel, bis]) => ({ u, saetze, ziel, bis, pause: 20 })) }), m.id + "-start", "weiss"))))));
 }
 function vorlageKachel(v) {
   const tr = trainingsNeu().find((x) => x.vorlage === v.id), namen = v.uebungen.map((x) => uebung(x.u).name);
