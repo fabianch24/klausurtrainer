@@ -53,7 +53,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
   // Ablauf auf dem Handy (390 px, hell)
   {
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
-    ok(await p.locator('article.vorlage').count() === 3, 'Drei Vorlagen zum Start (Push, Pull, Beine)');
+    ok(await p.locator('article.vorlage:not([data-k^="mob-"])').count() === 3, 'Drei Vorlagen zum Start (Push, Pull, Beine)');
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(100, 'lh', 1) === 102.5 && K.naechstesGewicht(22.5, 'kh', 1) === 25 && K.standardBereich('kniebeugen').ziel === 6 && K.scheibenFuer(140).seite.every((s) => s !== 25) && K.bilder['sz-schraeg-skull'] === 2 && K.standardBereich('sz-schraeg-skull').ziel === 10; }), 'Machbare Gewichte (2,5-kg-Kurzhanteln, keine 25-kg-Scheiben) und Wiederholungsbereich');
     { const erst = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].u), g = await p.locator(k('griff-training-0')).boundingBox();
@@ -157,7 +157,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('plan-dazu-0')); await p.click(k('wahl-dips')); await p.click(k('wahl-los'));
     ok(await p.locator('[data-k^="plan-weg-0-"]').count() === vorher && /Dips/.test(await p.textContent(k('plan-tag-0'))) && await p.locator('[data-k^="plan-rm-"]').count() >= 3, 'Plan anpassen (entfernen, hinzufügen) und Rückmeldung zum Plan');
     await p.click(k('plan-uebernehmen'));
-    ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
+    ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage:not([data-k^="mob-"])').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
     await p.click(k('naechstes-start')); await satz(p, 0, 0, '50', '5'); await beenden(p); await p.click(k('fertig-zu'));
     ok(/Unterkörper A/.test(await p.textContent(k('naechstes'))), 'Nach dem Training rückt der Plan zum nächsten Tag');
     const plaene = await p.evaluate(() => { const f = []; for (const tage of [2, 3, 4, 5, 6]) for (const geraete of ['studio', 'kurzhantel']) for (const dauer of [45, 90]) {
