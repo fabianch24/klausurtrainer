@@ -690,8 +690,8 @@
    ],
    "grund": "Prüfungen der App waren rot",
    "stufe": 2,
-   "versuche": 1,
-   "zeit": "2026-11-27T00:39"
+   "versuche": 2,
+   "zeit": "2026-11-27T12:44"
   },
   "13f6bZzO0mUKWXIHQ4TvEWDeG7eGTfBnQ": {
    "name": "Aufgabe 3 Hardy.pdf",
@@ -706,10 +706,43 @@
    "name": "07 Klassenführung WiSe 2026_27.pdf",
    "ort": "Eingang/BW-A Sb1",
    "ergebnis": "fehler",
-   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "nr": 7,
+   "titel": "Klassenführung",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v07.json",
+    "material/sb1-v07.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-11-27T12:36"
+  },
+  "1uWX6B6TSSJM4wyeZbbBGYxqz2kpM8rO4": {
+   "name": "Folien zur SItzung 07.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "fehler",
+   "nr": 7,
+   "titel": "Literarisches Lernen",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fd1/v07.json",
+    "material/fd1-v07.k.txt"
+   ],
+   "grund": "Prüfungen der App waren rot",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-11-27T12:38"
+  },
+  "1HZnr5rAZ3fFjm1XL_o5xL-_XBi-pDGKo": {
+   "name": "Folien zur SItzung 07 (2).pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "grund": "gleiche Folien wie Vorlesung 7",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-27T06:33"
+   "zeit": "2026-11-27T12:38"
   }
  }
 }
