@@ -73,11 +73,11 @@ def main(quelle):
         haupt, hilf = muskeln(e)
         bilder = e.get("images", {}).get("flat", {})
         zeilen.append([uid, e["id"], (e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
-                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0])
-        anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or []]
+                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip()])
+        anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or [], e.get("instructions_en") or [], e.get("tips_en") or []]
     ZIEL.mkdir(exist_ok=True)
     kopf = {"hinweis": "Erzeugt von gym/werkzeug/katalog.py aus RepDB (free tier, " + str(daten.get("count")) + " Übungen). Exercise data by RepDB (repdb.co).",
-            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met"]}
+            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met", "name_en"]}
     (ZIEL / "katalog.json").write_text(json.dumps({**kopf, "uebungen": zeilen}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (ZIEL / "anleitung.json").write_text(json.dumps(anleitung, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(len(zeilen), "Übungen,", round((ZIEL / "katalog.json").stat().st_size / 1024), "KB Katalog,", round((ZIEL / "anleitung.json").stat().st_size / 1024), "KB Anleitungen")

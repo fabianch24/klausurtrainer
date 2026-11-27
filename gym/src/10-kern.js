@@ -73,6 +73,7 @@ function muskelnVon(uid) {
 }
 // Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
 const BILDER = {};
+const I18N_EN = {}; // beim Bauen eingesetzt (ab 3.4): Wörterbuch deutsch → englisch
 const KATALOG = {}; // ab 3.0: über 700 Übungen von RepDB (katalog.json), lädt beim Start. BILDER: 2 Start und Ende, 1 ein Bild
 // Ordner „abb“ (ab 3.1): neue Adresse, damit iPhones keine alten Fotos aus dem Zwischenspeicher zeigen. Alle Bilder im selben Zeichenstil von RepDB.
 const bildVon = (uid) => (BILDER[uid] ? ["abb/" + uid + "-0.webp", "abb/" + uid + (BILDER[uid] === 2 ? "-1" : "-0") + ".webp", "abb/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
@@ -81,7 +82,7 @@ const VORLAGEN_START = [
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
   ["start-beine", "Beine", [["kniebeugen", 3, 6, 180], ["rdl", 3, 8, 120], ["beinpresse", 3, 10, 90], ["beinbeuger", 3, 12, 60], ["waden", 3, 15, 60]]],
 ];
-const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true, scheiben: [20, 15, 10, 5, 2.5, 1.25], khSchritt: 2.5, wach: true };
+const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true, scheiben: [20, 15, 10, 5, 2.5, 1.25], khSchritt: 2.5, wach: true, sprache: "de" };
 // Pause je Übung (ab 2.3, Fabian): große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15. Grundlage: Bei Grundübungen
 // bringen längere Pausen (etwa 2 bis 3 Minuten) mehr Kraft und Muskelaufbau als 1 Minute (Schoenfeld et al. 2016; Grgic et al. 2017).
 const GRUND_GROSS = new Set(["kreuzheben", "kniebeugen", "frontkniebeugen", "beinpresse", "rdl", "kh-rdl", "bankdruecken", "schraegbank", "lh-rudern", "hipthrust", "bulgarisch", "tbar"]);
@@ -121,8 +122,9 @@ function leereDb() {
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
   return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
-const uebung = (id) => UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" };
-const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG)].sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
+const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name } : e); // Übungsname in der gewählten Sprache (ab 3.4)
+const uebung = (id) => lokal(UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" });
+const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG)].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 

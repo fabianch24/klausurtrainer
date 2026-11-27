@@ -43,6 +43,11 @@ async function neueSeite(b, breite, schema) {
   await p.click(k('mob-ham-start')); await p.waitForSelector(k('ok-0-0'));
   ok(await p.locator('.uebung').count() === 5 && /Sek/.test(await p.textContent('.satz.kopfzeile')) && /30 bis 60 Sekunden/.test(await p.textContent(k('ziel-0'))), 'Mobility startet mit Zeitbereich in Sekunden');
   await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('training'); });
+  await p.click(k('tab-uebungen')); await p.fill(k('suche'), 'bench press');
+  ok(await p.locator('[data-k="uebung-bankdruecken"]').count() === 1, 'Suche findet mit englischem Begriff (bench press) Bankdrücken');
+  await p.evaluate(() => { window.__kb.S.db.einst.sprache = 'en'; window.__kb.render(); });
+  ok(/Bench Press/i.test(await p.textContent('[data-k="uebung-bankdruecken"]')), 'Englische Oberfläche: Übungsnamen auf Englisch');
+  await p.evaluate(() => { window.__kb.S.db.einst.sprache = 'de'; window.__kb.S.para = {}; window.__kb.zeige('training'); });
   return { ctx, p, fehler };
 }
 async function satz(p, xi, si, kg, wdh) { if (kg != null) await p.fill(k('kg-' + xi + '-' + si), kg); if (wdh != null) await p.fill(k('wdh-' + xi + '-' + si), wdh); await p.click(k('ok-' + xi + '-' + si)); }

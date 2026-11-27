@@ -98,6 +98,13 @@ def main():
     html = rumpf.replace("/*STIL*/", stil).replace("/*APP*/", app)
     assert "/*APP*/" not in html and "/*STIL*/" not in html and html.count("const BILDER = {};") == 1
     html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(repdb(), separators=(",", ":")) + ";")
+    # Englische Oberfläche (ab 3.4): Wörterbuch aus gym/src/i18n_en.json (KI, werkzeug/uebersetzen.mjs) und gym/src/i18n_fix.json (Korrekturen von Hand)
+    woerter = {}
+    for name in ("i18n_en.json", "i18n_fix.json"):
+        pfad = os.path.join(src, name)
+        if os.path.exists(pfad): woerter.update(json.load(open(pfad, encoding="utf-8")))
+    assert html.count("const I18N_EN = {};") == 1
+    html = html.replace("const I18N_EN = {};", "const I18N_EN = " + json.dumps(woerter, ensure_ascii=False, separators=(",", ":")) + ";")
     open(os.path.join(ZIEL, "index.html"), "w", encoding="utf-8").write(html)
     # Wie im Klausurtrainer (src/website.py): Auth und Firestore importieren firebase-app.js sonst von gstatic.com, dann gibt es
     # zwei App-Instanzen und getAuth scheitert („Component auth has not been registered yet“). Der Import zeigt auf die Kopie daneben.

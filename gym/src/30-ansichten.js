@@ -15,6 +15,24 @@ function ansichtWiederherstellen() {
 }
 function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; merkeAnsicht(); render(); window.scrollTo(0, 0); }
 
+// Englische Oberfläche (ab 3.4, Fabian: „vollständige deutsche und englische Oberfläche mit Sprachwahl“). Die App ist auf Deutsch geschrieben. Bei „English“
+// übersetzt das Wörterbuch I18N_EN nach jedem Zeichnen Texte, Platzhalter und Beschriftungen: ganze Texte direkt, sonst Bausteine (die längsten zuerst).
+// Übungsnamen und Anleitungen kommen auf Englisch von RepDB. Bereiche mit translate="no" bleiben unverändert.
+let I18N_TEILE = null;
+function uebersetzen(wurzel) {
+  if (!wurzel || !S.db || S.db.einst.sprache !== "en") return;
+  if (!I18N_TEILE) I18N_TEILE = Object.keys(I18N_EN).filter((k) => k.trim().length > 3).sort((a, b) => b.length - a.length);
+  const tr = (t) => {
+    if (!t || !/[A-Za-zÄÖÜäöüß]/.test(t)) return t;
+    const s = t.trim(); if (I18N_EN[s]) return t.replace(s, I18N_EN[s]);
+    let r = t; for (const k of I18N_TEILE) if (r.indexOf(k) >= 0) r = r.split(k).join(I18N_EN[k]);
+    return r.replace(/(\d),(\d)/g, "$1.$2");
+  };
+  const gang = document.createTreeWalker(wurzel, NodeFilter.SHOW_TEXT);
+  for (let n = gang.nextNode(); n; n = gang.nextNode()) { if (n.parentElement && n.parentElement.closest("[translate=no]")) continue; const v = tr(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; }
+  for (const el of [wurzel, ...wurzel.querySelectorAll("[placeholder],[aria-label],[title]")]) for (const a of ["placeholder", "aria-label", "title"]) {
+    const v = el.getAttribute && el.getAttribute(a); if (v) { const w = tr(v); if (w !== v) el.setAttribute(a, w); } }
+}
 function render() {
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
     : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : S.aktiv ? viewAktiv() : viewStart();
@@ -29,7 +47,7 @@ function render() {
       h("nav", { class: "tabs", "aria-label": "Bereiche" }, tabs.map(([id, name, icon]) => h("button", { type: "button", "data-k": "tab-" + id, "aria-current": aktivTab === id ? "page" : null, onclick: () => zeige(id) }, ic(icon), h("span", null, name))))),
     S.dialog ? dialog() : null].filter(Boolean));
   if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, 3500); }
-  zeichneUhren(); wachHalten();
+  zeichneUhren(); wachHalten(); uebersetzen($app);
 }
 function timerLeiste() {
   return h("div", { class: "timer" + (S.timer.fertig ? " fertig" : ""), "data-k": "timer", role: "timer" },
@@ -181,12 +199,13 @@ function viewTraining() {
 
 /* Übungen: Liste, Suche, eigene Übungen */
 // Lange Listen (über 700 Übungen): die ersten 80 zeigen, dazu ein Hinweis zum Eingrenzen
-const mitMehr = (t, fn) => [...t.slice(0, 80).map(fn), ...(t.length > 80 ? [h("p", { class: "klein leise mitte", "data-k": "ue-mehr" }, (t.length - 80) + " weitere Übungen. Such nach einem Namen oder wähle eine Gruppe.")] : [])];
+const uebersetzt = (liste) => { for (const el of liste) uebersetzen(el); return liste; };
+const mitMehr = (t, fn) => uebersetzt([...t.slice(0, 80).map(fn), ...(t.length > 80 ? [h("p", { class: "klein leise mitte", "data-k": "ue-mehr" }, (t.length - 80) + " weitere Übungen. Such nach einem Namen oder wähle eine Gruppe.")] : [])]);
 // Anleitung und Tipps von RepDB (ab 3.0), je Übung eine kleine Datei
 function anleitungTeil(id) {
   S.anleitung = S.anleitung || {};
   if (!(id in S.anleitung) && (KATALOG[id] || UEBUNGEN[id])) { S.anleitung[id] = null; fetch("anleitung/" + encodeURIComponent(id) + ".json").then((r) => (r.ok ? r.json() : [[], []])).then((a) => { S.anleitung[id] = a; if (S.ansicht === "uebung" && S.para.id === id) render(); }).catch(() => {}); }
-  const a = S.anleitung[id];
+  const roh = S.anleitung[id], a = roh && S.db.einst.sprache === "en" && roh[2] && roh[2].length ? [roh[2], roh[3] || []] : roh;
   return a && (a[0].length || a[1].length) ? h("section", { class: "karte stapel", "data-k": "anleitung" }, h("h2", null, "So geht's"), a[0].length ? h("ol", { class: "anleitung" }, a[0].map((t) => h("li", null, t))) : null,
     a[1].length ? h("p", { class: "fett klein" }, "Tipps") : null, a[1].length ? h("ul", { class: "anleitung klein" }, a[1].map((t) => h("li", null, t))) : null) : null;
 }
@@ -202,7 +221,7 @@ function viewUebungen() {
     h("div", { class: "chips", role: "group", "aria-label": "Muskelgruppe" }, ["Alle", ...GRUPPEN].map((g) => h("button", { type: "button", "data-k": "gruppe-" + g, "aria-pressed": (S.para.gruppe || "Alle") === g ? "true" : "false", onclick: () => { S.para.gruppe = g === "Alle" ? null : g; render(); } }, g))),
     liste, knopf([ic("plus"), "Eigene Übung anlegen"], () => { S.dialog = { art: "neu-uebung", gruppe: S.para.gruppe || "Brust", geraet: "lh" }; render(); }, "eigene-uebung", "zweit breit")];
 }
-const uebungenTreffer = (suche, gruppe) => { const s = suche.trim().toLowerCase(); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || u.name.toLowerCase().includes(s))); };
+const uebungenTreffer = (suche, gruppe) => { const s = suche.trim().toLowerCase(); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || (u.name + " " + (u.name_en || "") + " " + (u.name_de || "")).toLowerCase().includes(s))); };
 function viewUebung() {
   const u = uebung(S.para.id), r = rekorde(u.id), v = verlaufUebung(u.id), mass = S.para.mass || "e1rm";
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
@@ -283,6 +302,7 @@ function viewMehr() {
           h("li", null, "Optional für dein Körpergewicht: ein zweiter Kurzbefehl mit „Gesundheitsproben suchen“ (Gewicht, neueste zuerst, Limit 1) und „URL öffnen“ mit https://fabians-kraftbuch.netlify.app/#gewicht= und dahinter dem Wert.")),
         h("p", { class: "mini leise" }, "Die Kalorien sind eine Schätzung, etwa 5 MET für Krafttraining mal Körpergewicht mal Dauer."))),
     h("section", { class: "karte stapel" }, h("h2", null, "Einstellungen"),
+      h("div", { class: "segment", role: "group", "aria-label": "Sprache", translate: "no" }, [["de", "Deutsch"], ["en", "English"]].map(([w, t]) => h("button", { type: "button", "data-k": "sprache-" + w, "aria-pressed": (E.sprache || "de") === w ? "true" : "false", onclick: () => { document.documentElement.lang = w; setz("sprache", w); } }, t))),
       h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Pause je Übung automatisch: große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15"),
         h("input", { type: "checkbox", "data-k": "pause-auto", checked: E.pauseAuto !== false, onchange: (e) => setz("pauseAuto", e.target.checked) })),
       h("p", { class: "klein leise" }, E.pauseAuto !== false ? "Pause für eigene Übungen" : "Pause nach jedem Satz (wenn die Vorlage nichts anderes sagt)"),
