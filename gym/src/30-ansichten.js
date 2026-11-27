@@ -89,10 +89,28 @@ function viewAktiv() {
     knopf("Training verwerfen", () => { S.dialog = { art: "verwerfen" }; render(); }, "verwerfen", "text-knopf rot breit"),
   ];
 }
+// Ziehen zum Sortieren (ab 2.6, Fabian: „mehr verschieben statt eintippen“): Griff festhalten und ziehen, beim Loslassen landet die Karte an der neuen Stelle.
+// Mit der Tastatur verschieben Pfeil hoch und runter um eine Stelle.
+function griff(liste, i, verschieben, name) {
+  return h("button", { type: "button", class: "griff", "data-k": "griff-" + liste + "-" + i, "aria-label": name + " verschieben", title: "Ziehen zum Verschieben",
+    onpointerdown: (e) => ziehenStart(e, liste, i, verschieben), onkeydown: (e) => { if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); verschieben(i, i + (e.key === "ArrowUp" ? -1 : 1)); } } }, ic("griff"));
+}
+function ziehenStart(e, liste, von, verschieben) {
+  const knopfEl = e.currentTarget, karte = knopfEl.closest("[data-sort]"), alle = [...document.querySelectorAll('[data-sort="' + liste + '"]')];
+  if (!karte || alle.length < 2) return;
+  e.preventDefault(); try { knopfEl.setPointerCapture(e.pointerId); } catch (f) {}
+  const y0 = e.clientY, mitten = alle.map((k) => { const r = k.getBoundingClientRect(); return r.top + r.height / 2; });
+  let ziel = von; karte.classList.add("zieht");
+  const bewegen = (ev) => { const dy = ev.clientY - y0; karte.style.transform = "translateY(" + dy + "px)"; ziel = mitten.filter((m, j) => j !== von && m < mitten[von] + dy).length; };
+  const ende = () => { knopfEl.removeEventListener("pointermove", bewegen); knopfEl.removeEventListener("pointerup", ende); knopfEl.removeEventListener("pointercancel", ende);
+    karte.classList.remove("zieht"); karte.style.transform = ""; if (ziel !== von) verschieben(von, ziel); };
+  knopfEl.addEventListener("pointermove", bewegen); knopfEl.addEventListener("pointerup", ende); knopfEl.addEventListener("pointercancel", ende);
+}
+const umstellen = (a, von, zu) => { if (zu < 0 || zu >= a.length || zu === von) return false; a.splice(zu, 0, a.splice(von, 1)[0]); return true; };
 function uebungKarte(x, xi) {
   const u = uebung(x.u), emp = empfehlung(x, S.aktiv.id);
-  return h("article", { class: "karte uebung", "data-k": "ue-" + xi },
-    h("div", { class: "zeile" }, daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein leise" }, zielText(x))),
+  return h("article", { class: "karte uebung", "data-k": "ue-" + xi, "data-sort": "training" },
+    h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein leise" }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
@@ -198,8 +216,8 @@ function viewVorlage() {
     h("input", { class: "zahl-eingabe", inputmode: "numeric", "data-k": "v-" + feld + "-" + v.uebungen.indexOf(x), value: x[feld] == null ? "" : x[feld], oninput: (e) => { const n = Math.round(zahl(e.target.value)); x[feld] = n >= min && n <= max ? n : null; aend(); } }));
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"),
       h("input", { class: "titel-eingabe", "data-k": "vorlage-name", value: v.name, "aria-label": "Name der Vorlage", oninput: (e) => { v.name = e.target.value || "Vorlage"; aend(); } })),
-    v.uebungen.length ? v.uebungen.map((x, i) => h("article", { class: "karte" },
-      h("div", { class: "zeile" }, h("h3", { class: "dehn" }, uebung(x.u).name),
+    v.uebungen.length ? v.uebungen.map((x, i) => h("article", { class: "karte", "data-sort": "vorlage" },
+      h("div", { class: "zeile" }, griff("vorlage", i, (von, zu) => { if (umstellen(v.uebungen, von, zu)) { aend(); render(); } }, uebung(x.u).name), h("h3", { class: "dehn" }, uebung(x.u).name),
         h("button", { type: "button", class: "text-knopf klein", "aria-label": "Nach oben", disabled: i === 0, onclick: () => { [v.uebungen[i - 1], v.uebungen[i]] = [v.uebungen[i], v.uebungen[i - 1]]; aend(); render(); } }, ic("hoch")),
         h("button", { type: "button", class: "text-knopf klein rot", "data-k": "v-weg-" + i, "aria-label": "Entfernen", onclick: () => { v.uebungen.splice(i, 1); aend(); render(); } }, ic("x"))),
       h("div", { class: "felder" }, zahlFeld(x, "saetze", "Sätze", 1, 12), zahlFeld(x, "ziel", "Wiederholungen ab", 1, 50), zahlFeld(x, "bis", "bis", 1, 50), zahlFeld(x, "pause", "Pause in Sekunden", 15, 600)))) : leer("Noch keine Übungen in dieser Vorlage."),
@@ -392,7 +410,7 @@ function scheibenBild(sch) {
 /* Symbole (eigene Pfade, 24er Raster, Strich in currentColor) */
 const ICONS = {
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
-  punkte: "M5 12h.01M12 12h.01M19 12h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
+  punkte: "M5 12h.01M12 12h.01M19 12h.01", griff: "M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
   pfeil: "M5 19L19 5M10 5h9v9", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
 };
 function ic(name) {
