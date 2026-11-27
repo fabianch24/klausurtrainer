@@ -36,6 +36,25 @@ function abrufen() {
   if (!sperre.tryLock(5000)) return;
   try { Logger.log(lauf_()); } finally { sperre.releaseLock(); }
   try { abgabenKalender_(); } catch (e) { Logger.log('Abgaben im Kalender: ' + e.message); }
+  try { terminAusloeser_(); } catch (e) { Logger.log('Termin-Auslöser: ' + e.message); }
+}
+// Folien zu Beginn der Veranstaltung (ab 5.42, Fabian: „passende Folien zu Beginn jedes Termins automatisch laden“). Zusätzlich zum Abruf alle
+// 3 Stunden plant das Skript einen einmaligen Abruf 10 Minuten nach Beginn und 30 Minuten nach Ende der nächsten Moodle-Veranstaltung im Stundenplan.
+// Es gibt höchstens einen solchen Auslöser, der alte wird jedes Mal gelöscht (Grenze 20 Auslöser je Skript). Zeitauslöser nutzen den gespeicherten Code.
+function abrufenTermin() { abrufen(); }
+function terminAusloeser_() {
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'abrufenTermin') ScriptApp.deleteTrigger(t); });
+  var plan = stundenplan_(), jetzt = Date.now(), naechste = 0;
+  (plan.eintraege || []).forEach(function (e) {
+    if (MOODLE_FAECHER.indexOf(e.fach) < 0) return;
+    (e.termine || []).forEach(function (k) {
+      [new Date(k + 'T' + e.von + ':00').getTime() + 10 * 60000, new Date(k + 'T' + e.bis + ':00').getTime() + 30 * 60000].forEach(function (z) {
+        if (z > jetzt + 60000 && z < jetzt + 2 * 864e5 && (!naechste || z < naechste)) naechste = z;
+      });
+    });
+  });
+  if (naechste) ScriptApp.newTrigger('abrufenTermin').timeBased().at(new Date(naechste)).create();
+  return naechste ? new Date(naechste).toISOString() : null;
 }
 
 function lauf_() {
