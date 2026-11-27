@@ -277,7 +277,7 @@ function viewTag() {
   const neu = Array.isArray(d.eingang) ? d.eingang : [];
   const eingang = h("section", { class: "blatt stapel", "data-k": "tag-eingang" }, h("h2", { class: "tag-titel" }, ic("ordner"), "Neu im Studium-Eingang"),
     teilFehler(d.eingang) ? h("p", { class: "fehler klein" }, "Google Drive nicht lesbar.") : !neu.length ? h("p", { class: "klein leise" }, d.eingang ? "Nichts Neues in den letzten 14 Tagen." : "Noch nichts geladen.")
-      : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit))), f.aktualisiert ? "neue Fassung" : ""].filter(Boolean).join(" · "))))), olatTeil());
+      : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit))), f.aktualisiert ? "neue Fassung" : ""].filter(Boolean).join(" · "))))));
   const tr = S.tag.treffer;
   const suche = h("section", { class: "blatt stapel", "data-k": "tag-suche" }, h("h2", { class: "tag-titel" }, ic("lupe"), "Unterlagen suchen"),
     h("form", { class: "eingabe-zeile", onsubmit: (ev) => { ev.preventDefault(); tagSuchen(ev.currentTarget.q.value); } },
@@ -286,23 +286,6 @@ function viewTag() {
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
   return [kopf, abgabenTeil(), stundenplanTeil(), eingang, suche];
-}
-// OLAT-Helfer fürs iPhone (ab 5.31): Code für das Benutzerskript (werkzeug/olat-helfer/iphone.js), nur mit Fabians Firebase-Ausweis
-async function olatCode(neu) {
-  S.tag.olat = { laedt: true }; renderWennRuhig();
-  try { const j = await brueckeRuf({ was: "olat-code", ...(neu ? { neu: true } : {}) }); S.tag.olat = { code: String(j.code || "") }; }
-  catch (e) { S.tag.olat = { fehler: e.meldung || "Fehler beim Laden." }; }
-  renderWennRuhig();
-}
-function olatTeil() {
-  const o = S.tag.olat || {};
-  return h("details", { class: "tag-olat", "data-k": "tag-olat", open: S.tag.olat ? true : null }, h("summary", { class: "klein" }, "OLAT-Helfer fürs iPhone"), h("div", { class: "stapel", style: "gap:8px;margin-top:8px" },
-    h("p", { class: "mini leise" }, "Holt neue OLAT-Dateien hierher, wenn du OLAT in Safari öffnest. Den Code fügst du einmal im Helfer ein."),
-    o.code ? h("div", { class: "eingabe-zeile" }, h("input", { class: "eingabe", readonly: true, value: o.code, "aria-label": "Code für den OLAT-Helfer", "data-k": "tag-olat-code", onfocus: (ev) => ev.target.select() }),
-      knopf("Kopieren", () => navigator.clipboard.writeText(o.code).then(() => toast("Code kopiert"), () => toast("Bitte den Code markieren und kopieren.")), "tag-olat-kopieren", "klein"))
-      : knopf(o.laedt ? "Lädt …" : "Code zeigen", () => olatCode(false), "tag-olat-zeigen", "klein zweit", { disabled: !!o.laedt }),
-    o.fehler ? h("p", { class: "fehler klein", "data-k": "tag-olat-fehler" }, o.fehler) : null,
-    o.code ? knopf("Neuen Code erzeugen", () => olatCode(true), "tag-olat-neu", "klein zweit") : null));
 }
 // Kurzer Blick auf der Startseite (nur für Fabian): nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {

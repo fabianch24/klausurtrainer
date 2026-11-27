@@ -50,6 +50,14 @@ ok(r.neu + r.geaendert + r.entfernt === 0 && !geholt.length && ausgaben.at(-1).n
 liste = liste.filter((d) => d.id !== "p1").map((d) => (d.id === "d1" ? { ...d, geaendert: 2 } : d));
 const pDatei = stand().dateien.p1.datei; r = await W.lauf(K);
 ok(r.geaendert === 1 && r.entfernt === 1 && geholt.join() === "d1" && !fs.existsSync(path.join(wurzel, "wissen", pDatei)), "Geänderte Datei neu geholt, entfernte gelöscht");
+// Scans (ab 5.44): Bild-PDFs ohne Text bekommen einmal die Texterkennung, danach kein neuer Versuch
+K.ocr = () => ["Erkannter Text aus dem Scan: Spinner beschreibt elf Aspekte literarischen Lernens im Unterricht der Grundschule."];
+geholt.length = 0; r = await W.lauf(K);
+const scan = stand().dateien.s1;
+ok(geholt.join() === "s1" && scan.ocr === true && !!scan.datei && /\n## S1\nErkannter Text/.test(datei(scan.datei)), "Scan ohne Text: einmal Texterkennung, Text gespeichert");
+geholt.length = 0; r = await W.lauf(K);
+ok(!geholt.length && r.neu + r.geaendert === 0, "Scan nach der Texterkennung: kein neuer Versuch");
+delete K.ocr;
 // Einlesen in src/ki_material.py (Modul nach Ordner, Art „l“, Seite/Folie/Abschnitt)
 const py = spawnSync("python3", ["-c", "import sys,json; sys.path.insert(0,'src'); import ki_material as k; print(json.dumps(k.wissen_stuecke(sys.argv[1], {'fd1-lit': {}})))", path.join(wurzel, "wissen")], { encoding: "utf8" });
 const st = JSON.parse(py.stdout || "[]");

@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Folien lesen können
-        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+        run: (command -v pdftotext && command -v tesseract && tesseract --list-langs 2>/dev/null | grep -qx deu) || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-deu)
       - name: Neue Vorlesungen suchen und Einheiten bauen
         id: neu
         run: node werkzeug/vorlesung/neu.mjs

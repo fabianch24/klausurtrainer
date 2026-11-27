@@ -93,9 +93,6 @@ const DATEN = {
     ok(/neue Fassung/.test(await p.textContent('[data-k="tag-eingang"]')), 'Eingang: neue Fassung einer Datei ist markiert');
     await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
     ok(/Folien zur Sitzung 05/.test(await p.textContent('[data-k="tag-suche"]')), 'Suche in Drive zeigt Treffer mit Pfad');
-    // OLAT-Helfer fürs iPhone (ab 5.31): Code nur über den eigenen Ausweis
-    await p.click('[data-k="tag-olat"] summary'); await p.click('[data-k="tag-olat-zeigen"]'); await p.waitForSelector('[data-k="tag-olat-code"]');
-    ok((await p.inputValue('[data-k="tag-olat-code"]')) === 'ab'.repeat(32) && anfragen.some((a) => a.was === 'olat-code' && !a.neu), 'OLAT-Helfer fürs iPhone: Code kommt über den eigenen Ausweis');
     await p.evaluate(() => { window.__kt_ausweis = 'falsch'; });
     await p.click('[data-k="abg-e1-haken"]'); await p.waitForSelector('[data-k="abg-meldung"].fehler');
     ok(!(await p.isChecked('[data-k="abg-e1-haken"]')) && /eigenes Konto/.test(await p.textContent('[data-k="abg-meldung"]')), 'Abhaken abgewiesen: Haken geht zurück, mit Hinweis');

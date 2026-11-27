@@ -661,9 +661,6 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-mikro:disabled { opacity: .6; cursor: default; }
 .ki-mikro-zeit { font-variant-numeric: tabular-nums; }
 /* OLAT-Helfer fürs iPhone in „Mein Tag“ (ab 5.31) */
-.tag-olat { margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--linie); }
-.tag-olat > summary { cursor: pointer; color: var(--tinte-2); font-weight: 600; }
-.tag-olat .eingabe { min-width: 0; font-variant-numeric: tabular-nums; }
 .ki-modelle { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .ki-modelle li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ki-modelle li > .dehn { flex: 1 1 200px; min-width: 0; }
