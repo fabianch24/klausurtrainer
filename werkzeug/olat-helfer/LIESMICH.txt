@@ -1,29 +1,24 @@
-Studium-Helfer (OLAT und Moodle) – Chrome-Erweiterung
+Studium-Helfer (OLAT und Moodle) – Chrome-Erweiterung, Version 1.3
 
 Was sie tut: Alle 3 Stunden (und beim Start von Chrome, nach der Anmeldung bei OLAT oder Moodle oder per Klick auf das Symbol)
 schaut sie in deinen OLAT-Kursen nach neuen Dateien und lädt sie in den Download-Ordner von Chrome
-(bei dir: Studium/Eingang/<Fach>/). Google Drive für Desktop bringt sie von dort in die Cloud.
-Außerdem hält sie den Moodle-Zugang des Google-Skripts „Studium-Abruf“ frisch (ab 1.1): Ist er abgelaufen, holt sie mit deiner
+(bei dir: Dokumente\Claude\Studium\Claude\Eingang\<Fach>). Google Drive für Desktop bringt sie von dort in die Cloud.
+Außerdem hält sie den Moodle-Zugang des Google-Skripts „Studium-Abruf“ frisch: Ist er abgelaufen, holt sie mit deiner
 Moodle-Anmeldung in Chrome einen neuen (genau wie die Moodle-App) und gibt ihn direkt an das Skript. Er wird nirgends angezeigt.
 Sie nutzt nur deine Anmeldung in Chrome, liest nur und reicht nichts ein.
+
+Ab 1.3 hält sie deine OLAT-Anmeldung wach (alle 15 Minuten ein Aufruf der OLAT-Startseite, solange Chrome läuft).
+OLAT meldet sonst nach einiger Zeit ab, und der Helfer fand meist nur „bitte anmelden“ vor. So fehlte Mathe-Übung 6.
+Ist OLAT länger als 12 Stunden abgemeldet (zum Beispiel nach einem Neustart des PCs), zeigt Chrome einmal am Tag eine Mitteilung.
+Ein Klick darauf öffnet OLAT. Nach dem Anmelden holt der Helfer sofort nach, was liegen geblieben ist.
 
 Einrichten (einmalig):
 1. In Chrome die Adresse chrome://extensions öffnen.
 2. Oben rechts „Entwicklermodus“ einschalten.
-3. „Entpackte Erweiterung laden“ und diesen Ordner wählen (olat-helfer).
+3. „Entpackte Erweiterung laden“ und diesen Ordner wählen (Dokumente\Claude\Klausurtrainer\Claude\Studium-Helfer).
+4. Download-Ordner: chrome://settings/downloads › Speicherort › Ändern › Dokumente\Claude\Studium\Claude\Eingang.
 Nach einer neuen Version: chrome://extensions › beim Studium-Helfer auf den runden Pfeil (Neu laden) klicken.
 
 Symbol in der Leiste: Zahl = so viele neue Dateien beim letzten Lauf, ! = bitte bei OLAT anmelden,
 M = bitte bei Moodle anmelden (der Moodle-Zugang ist abgelaufen, danach verbindet der Helfer von selbst neu).
 Beim ersten Lauf gilt alles, was älter als 10 Tage ist, als schon vorhanden.
-
-iPhone, wenn der PC aus ist (ab 5.31): Datei „Studium-Helfer (OLAT).user.js“ (in Drive unter Studium › Claude › Werkzeuge)
-1. App „Userscripts“ aus dem App Store laden (kostenlos, Open Source).
-2. Einstellungen › Apps › Safari › Erweiterungen › Userscripts: einschalten und für olat-ce.server.uni-frankfurt.de erlauben.
-3. Userscripts-App öffnen und einen Ordner für Skripte wählen (z. B. iCloud Drive › Userscripts).
-4. Die Datei mit der Dateien-App aus Drive in diesen Ordner kopieren.
-5. In der App Klausurtrainer: Mein Tag › Neu im Studium-Eingang › OLAT-Helfer fürs iPhone › Code zeigen › Kopieren.
-6. OLAT in Safari öffnen und anmelden. Beim ersten Mal fragt der Helfer nach dem Code: einfügen.
-Danach schaut er beim Öffnen von OLAT höchstens alle 3 Stunden nach (sofort mit ?helfer in der Adresse) und schickt neue
-Dateien an das Google-Skript, das sie in Drive › Studium › Eingang › <Fach> ablegt. Beim ersten Lauf merkt er sich nur, was da ist.
-Bauen: node werkzeug/olat-helfer/iphone.mjs "<Ziel>/Studium-Helfer (OLAT).user.js" (Kopf aus iphone.js, dann kern.js)

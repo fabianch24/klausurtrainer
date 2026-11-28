@@ -3,9 +3,13 @@
 // 1. neue Dateien aus den OLAT-Kursen in den Download-Ordner von Chrome laden (Studium/Eingang/<Fach>/).
 //    Google Drive für Desktop bringt sie von dort in die Cloud. Moodle-Dateien holt das Google-Skript „Studium-Abruf“.
 // 2. den Moodle-Zugang dieses Skripts frisch halten (moodle.js, ab 1.1).
+// 3. ab 1.3 die OLAT-Sitzung wach halten (alle 15 Minuten ein Abruf der Startseite, solange Chrome läuft). Grund: OLAT meldet nach
+//    einiger Zeit ohne Aktivität ab, der Abgleich alle 3 Stunden fand deshalb meist nur „bitte anmelden“ vor (so fehlte Mathe-Übung 6).
+//    Ist OLAT länger als 12 Stunden abgemeldet, kommt einmal am Tag eine Mitteilung von Chrome.
 importScripts("kern.js", "moodle.js");
 const ALARM = "olat-abgleich", OLAT = "https://olat-ce.server.uni-frankfurt.de/olat/";
-const planen = () => chrome.alarms.create(ALARM, { delayInMinutes: 2, periodInMinutes: 180 });
+const WACH = "olat-wach", ABGEMELDET_MELDEN_H = 12;
+const planen = () => { chrome.alarms.create(ALARM, { delayInMinutes: 2, periodInMinutes: 180 }); chrome.alarms.create(WACH, { delayInMinutes: 15, periodInMinutes: 15 }); };
 const zeit = () => new Date().toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" });
 let laeuft = false;
 
@@ -21,12 +25,31 @@ async function olat() {
   const stand = { bekannt: s.bekannt || {}, start: s.start || null };
   const b = await OlatKern.abgleich(stand, laden);
   if (b.abgemeldet) {
-    await chrome.storage.local.set({ abgemeldet: true, letzter: zeit() + " · nicht bei OLAT angemeldet" });
+    await abgemeldet();
     return { badge: "!", rot: true, text: "Bitte bei OLAT anmelden. Danach holt der Helfer neue Dateien von selbst." };
   }
+  await chrome.storage.local.remove("abgemeldetSeit");
   const zeile = zeit() + " · " + b.neu.length + " neu · " + b.gesehen + " Dateien geprüft" + (b.fehler.length ? " · " + b.fehler.length + " Fehler" : "");
   await chrome.storage.local.set({ bekannt: stand.bekannt, start: stand.start, abgemeldet: false, letzter: zeile, fehler: b.fehler.slice(0, 20) });
   return { badge: b.neu.length ? String(b.neu.length) : "", rot: false, text: zeile + (b.neu.length ? "\nNeu: " + b.neu.slice(0, 8).join(", ") : "") };
+}
+
+// Abgemeldet merken (seit wann) und nach ABGEMELDET_MELDEN_H Stunden höchstens einmal am Tag eine Mitteilung zeigen (ab 1.3)
+async function abgemeldet() {
+  const s = await chrome.storage.local.get(["abgemeldetSeit", "gemeldet"]), jetzt = Date.now(), seit = s.abgemeldetSeit || jetzt;
+  await chrome.storage.local.set({ abgemeldet: true, abgemeldetSeit: seit, letzter: zeit() + " · nicht bei OLAT angemeldet" });
+  if (jetzt - seit >= ABGEMELDET_MELDEN_H * 36e5 && (!s.gemeldet || jetzt - s.gemeldet >= 24 * 36e5) && chrome.notifications) {
+    await chrome.storage.local.set({ gemeldet: jetzt });
+    chrome.notifications.create("olat-anmelden", { type: "basic", iconUrl: "symbol.png", title: "Studium-Helfer: bitte bei OLAT anmelden",
+      message: "Seit " + new Date(seit).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" }) + " kommen keine neuen OLAT-Dateien (Sprachwissenschaft, Arithmetik, Ästhetische Bildung). Klicken öffnet OLAT.", priority: 1 });
+  }
+}
+// Sitzung wach halten: nur wenn die letzte Prüfung angemeldet war, sonst gibt es nichts zu halten
+async function wachHalten() {
+  const s = await chrome.storage.local.get("abgemeldet");
+  if (s.abgemeldet || laeuft) return;
+  try { if (!(await OlatKern.anmeldung())) { await abgemeldet(); await zeigen({ badge: "!", rot: true, text: "Bitte bei OLAT anmelden. Danach holt der Helfer neue Dateien von selbst." }); } }
+  catch (e) { /* offline oder OLAT gerade nicht erreichbar: beim nächsten Mal wieder */ }
 }
 
 // Symbol: Zahl = neue OLAT-Dateien, ! = bitte bei OLAT anmelden, M = bitte bei Moodle anmelden, ? = Fehler
@@ -62,7 +85,8 @@ async function lauf(nurMoodle) {
 
 chrome.runtime.onInstalled.addListener(() => { planen(); lauf(); });
 chrome.runtime.onStartup.addListener(() => { planen(); lauf(); });
-chrome.alarms.onAlarm.addListener((a) => { if (a.name === ALARM) lauf(); });
+chrome.alarms.onAlarm.addListener((a) => { if (a.name === ALARM) lauf(); else if (a.name === WACH) wachHalten(); });
+if (chrome.notifications) chrome.notifications.onClicked.addListener((id) => { if (id === "olat-anmelden") { chrome.tabs.create({ url: OLAT }); chrome.notifications.clear(id); } });
 chrome.action.onClicked.addListener(() => lauf());
 // Nach der Anmeldung bei OLAT oder Moodle sofort nachholen, was liegen geblieben ist (Moodle: nicht auf den Anmeldeseiten selbst).
 chrome.tabs.onUpdated.addListener(async (tabId, info, tab) => {

@@ -92,5 +92,7 @@
     if (erster) stand.start = Date.now();
     return { neu, gesehen, fehler };
   }
-  global.OlatKern = { abgleich, kurse, ordnerKnoten, dateien, fach };
+  // Ab 1.3: nur prüfen, ob die Anmeldung noch gilt. Der Abruf hält die OLAT-Sitzung zugleich am Leben.
+  async function anmeldung() { return angemeldet(await holen("/olat/home")); }
+  global.OlatKern = { abgleich, kurse, ordnerKnoten, dateien, fach, anmeldung };
 })(typeof self !== "undefined" ? self : globalThis);

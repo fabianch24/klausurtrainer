@@ -16,6 +16,7 @@ globalThis.fetch = async (url, opt) => {
 };
 const g = {}; (new Function("self", readFileSync(new URL("../werkzeug/olat-helfer/kern.js", import.meta.url), "utf8")))(g);
 const K = g.OlatKern;
+ok(await K.anmeldung() === true, "Anmeldung prüfen: angemeldet (ab 1.3, hält die Sitzung wach)");
 const o = await K.ordnerKnoten("28928081926");
 ok(o.titel === "Einführung Sprachwissenschaft" && o.knoten.length === 1 && o.knoten[0].id === "555" && o.knoten[0].name === "Sitzung 5: Graphematik", "Kursmenü (jstree-JSON): Titel mit Umlaut, nur Ordner-Knoten");
 const d = await K.dateien("28928081926", "555");
