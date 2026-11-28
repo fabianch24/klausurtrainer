@@ -1,7 +1,6 @@
 // Studium-Abruf · holt neue Dateien aus Moodle nach Google Drive › Studium › Eingang.
 // Google Drive für Desktop bringt sie von dort automatisch in den Ordner „Studium“ auf dem PC.
 // OLAT holt der Studium-Helfer in Chrome (werkzeug/olat-helfer): Der WebDAV-Zugang der Uni liefert von außen nur leere Antworten.
-// Ohne PC macht das derselbe Helfer in Safari auf dem iPhone (App „Userscripts“) und schickt neue Dateien hierher (olat-datei, ab 5.31).
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
 // Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App. Es wird nichts eingereicht oder geändert.
 // Den Moodle-Zugang hält der Studium-Helfer in Chrome frisch (moodle-stand und moodle-zugang, ab 5.39).
@@ -106,7 +105,7 @@ function lauf_() {
   if (p.getProperty('MOODLE_TOKEN')) { try { dateien = dateien.concat(moodleDateien_(p.getProperty('MOODLE_TOKEN'))); } catch (e) { meldungen.push('Moodle: ' + e.message); } }
   else meldungen.push('Moodle: noch nicht verbunden');
   // OLAT läuft über den Studium-Helfer in Chrome. Ein früher hier gespeichertes WebDAV-Passwort wird nicht mehr gebraucht.
-  ['OLAT_USER', 'OLAT_PASS', 'START_OLAT'].forEach(function (k) { if (p.getProperty(k)) p.deleteProperty(k); });
+  ['OLAT_USER', 'OLAT_PASS', 'START_OLAT', 'OLAT_CODE'].forEach(function (k) { if (p.getProperty(k)) p.deleteProperty(k); });
   // 1. Durchgang: Bekanntes überspringen. Beim ersten Lauf je Quelle gilt alles Ältere als schon vorhanden
   // (liegt meist längst einsortiert im Studium-Ordner). Erst danach wird geladen, damit der Start vollständig ist.
   var offen = [], neuer = [], stabil = stabil_(blatt);
@@ -231,8 +230,7 @@ function doPost(e) {
   var aus;
   try {
     var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), tok = String(d.token || ''), ok;
-    if (d.was === 'olat-datei') aus = olatDatei_(d); // OLAT-Helfer vom iPhone, Anmeldung mit Code (ab 5.31)
-    else if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Studium-Helfer in Chrome hält den Moodle-Zugang frisch (ab 5.39)
+    if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Studium-Helfer in Chrome hält den Moodle-Zugang frisch (ab 5.39)
     else if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
@@ -305,7 +303,6 @@ function tag_(d, tok) {
   if (d.was === 'frist') return fristNeu_(d);
   if (d.was === 'frist-weg') return fristWeg_(d);
   if (d.was === 'stundenplan') return stundenplanSetzen_(d);
-  if (d.was === 'olat-code') return { ok: true, code: olatCode_(d.neu === true) }; // nur Fabian über die App
   if (d.was === 'suche') { var tr = teil(function () { return suche_(String(d.q || '')); }); return tr.fehler ? { ok: false, fehler: 'intern', grund: tr.fehler } : { ok: true, treffer: tr }; }
   return { ok: false, fehler: 'was' };
 }
@@ -698,33 +695,6 @@ function ablegen_(fach, ordner, name, blob) {
   var n = sauber_(name) || 'Datei', punkt = n.lastIndexOf('.'), basis = punkt > 0 ? n.slice(0, punkt) : n, endung = punkt > 0 ? n.slice(punkt) : '', i = 2;
   while (f.getFilesByName(n).hasNext()) n = basis + ' (' + (i++) + ')' + endung;
   return f.createFile(blob.setName(n));
-}
-
-/* ---------- OLAT vom iPhone (ab 5.31) ----------
-   Der Studium-Helfer läuft als Benutzerskript in Safari (App „Userscripts“, werkzeug/olat-helfer/iphone.js), sobald Fabian OLAT
-   öffnet und angemeldet ist. Er schickt neue Dateien hierher, sie landen wie beim PC in Eingang › <Fach>. Eine Datei mit gleichem
-   Namen im selben Fachordner wird nicht noch einmal angelegt. Anmeldung mit einem langen Zufallscode aus den Skript-Eigenschaften.
-   Anzeigen (und neu erzeugen) kann ihn nur die App mit Fabians Firebase-Ausweis (Mein Tag › OLAT-Helfer fürs iPhone). */
-function olatCode_(neu) {
-  var p = PropertiesService.getScriptProperties(), c = p.getProperty('OLAT_CODE');
-  if (!c || neu) { c = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, '').toLowerCase(); p.setProperty('OLAT_CODE', c); }
-  return c;
-}
-var OLAT_TYPEN = { pdf: 'application/pdf', doc: 'application/msword', docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-  ppt: 'application/vnd.ms-powerpoint', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
-  txt: 'text/plain', zip: 'application/zip', mp3: 'audio/mpeg', mp4: 'video/mp4', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png' };
-function olatDatei_(d) {
-  var c = PropertiesService.getScriptProperties().getProperty('OLAT_CODE');
-  if (!c || typeof d.code !== 'string' || d.code !== c) return { ok: false, fehler: 'anmeldung' };
-  var name = sauber_(d.name), fach = sauber_(d.fach).slice(0, 60) || 'Sonstiges';
-  if (!name || typeof d.daten !== 'string' || !d.daten) return { ok: false, fehler: 'eingabe' };
-  var it = DriveApp.getFolderById(EINGANG).getFoldersByName(fach), ziel = it.hasNext() ? it.next() : null;
-  if (ziel && ziel.getFilesByName(name).hasNext()) return { ok: true, schon: true };
-  var bytes = Utilities.base64Decode(d.daten);
-  if (bytes.length > 30 * 1024 * 1024) return { ok: false, fehler: 'zu-gross' };
-  var endung = (/\.([a-z0-9]{1,5})$/i.exec(name) || [])[1] || '';
-  var f = ablegen_(fach, [], name, Utilities.newBlob(bytes, OLAT_TYPEN[endung.toLowerCase()] || 'application/octet-stream', name));
-  return { ok: true, id: f.getId() };
 }
 
 /* ---------- Moodle-Zugang frisch halten (ab 5.39) ----------
