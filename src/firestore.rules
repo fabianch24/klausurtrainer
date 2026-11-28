@@ -1,5 +1,5 @@
 rules_version = '2';
-// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 12.11.2026).
+// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 28.11.2026, neu: gym für die Freunde im Kraftbuch).
 // Einfügen: Firebase-Konsole › prufungstrainer › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -48,6 +48,27 @@ service cloud.firestore {
         && request.resource.data.an != request.auth.uid
         && id == request.auth.uid + '_' + request.resource.data.an
         && request.resource.data.t is int;
+    }
+
+    // Kraftbuch (ab 3.7): Wochenstand für Freunde. Lesen nur die Person selbst und ihre Freund:innen (Freundschaft in einer der
+    // beiden Richtungen), schreiben und löschen nur die Person selbst, nur diese Felder.
+    match /gym/{uid} {
+      allow read: if ich(uid)
+        || (angemeldet() && (exists(/databases/$(database)/documents/freundschaften/$(request.auth.uid + '_' + uid))
+                          || exists(/databases/$(database)/documents/freundschaften/$(uid + '_' + request.auth.uid))));
+      allow create, update: if ich(uid) && gymOk(request.resource.data);
+      allow delete: if ich(uid);
+    }
+    function gymOk(d) {
+      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 't'])
+        && d.keys().hasAll(['name', 't'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 24
+        && (!('woche' in d) || (d.woche is int && d.woche >= 0 && d.woche <= 50))
+        && (!('saetze' in d) || (d.saetze is int && d.saetze >= 0 && d.saetze <= 2000))
+        && (!('serie' in d) || (d.serie is int && d.serie >= 0 && d.serie <= 1000))
+        && (!('letztes' in d) || (d.letztes is map && d.letztes.keys().hasOnly(['d', 'n'])))
+        && (!('rek' in d) || (d.rek is list && d.rek.size() <= 5))
+        && d.t is int;
     }
 
     // Alte Freundeskarten (bis 11.11.2026): nur noch zum Übernehmen alter Codes.

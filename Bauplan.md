@@ -247,6 +247,7 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 - **Prüfungsordnung:** Anhang II Bildungswissenschaften L1 (UniReport 26.09.2023): BW-A ist eine Klausur (i. d. R. 90 Minuten), Voraussetzung ist das Online-Tutorium. [PDF](https://www.fb03.uni-frankfurt.de/143005157/Bildungswissenschaften_L1_2023_26_09.pdf)
 
 ## Offen
+- **Firestore-Regel „gym“ (Kraftbuch 3.7, Freunde) wartet auf Fabian:** `src/firestore.rules` in der Firebase-Konsole einfügen und veröffentlichen. Vorher zeigt das Kraftbuch unter Freunde „wird gerade eingerichtet“.
 - **Regel für Fragen (Fabian, 11.11.):** Keine Fragen zum Aufbau von Folie oder Vorlesung und kein Organisatorisches (Module, Fachbereiche, CP, Termine). Maßstab: aus Verständnis beantwortbar und für Klausur oder Beruf nützlich.
 - **Mathe (G1 Arithmetik):** ab 5.35 eigene Kachel „Arithmetik“ (ohne Klausur) mit Einheiten aus den Vorlesungen, gebaut von der Lernpfad-Automatik (höchstens 4 pro Lauf, also „Neue Vorlesungen“ zweimal starten). Fabians Wunsch 24.11.: den Überblick (Recap) der Mathe-Vorlesung im Tutorium auf der Website ansehen.
 - **n8n (Frage 17.11.):** nicht nötig. Abläufe laufen kostenlos über GitHub Actions, das Google-Skript und Netlify. n8n in der Cloud kostet ab etwa 20 € im Monat, selbst betrieben braucht es einen eigenen Server.

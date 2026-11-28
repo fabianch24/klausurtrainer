@@ -214,7 +214,7 @@ function fbLaden() {
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) abgleich(); else S.sync = "aus"; render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else S.sync = "aus"; render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });
@@ -250,7 +250,7 @@ async function abgleich() {
       if (JSON.stringify(Object.values(rt)) !== vorher || Object.values(S.db.trainings).some((x) => monatVon(x.start) === m && !rt[x.id])) S.offen.add("t-" + m);
     }
     S.offen.add("stamm"); ls.set("kb-db", S.db);
-    await hochladen(true); S.sync = "ok";
+    await hochladen(true); S.sync = "ok"; gymVeroeffentlichen(); // Wochenstand für Freunde (ab 3.7)
   } catch (e) { S.sync = "fehler"; }
   render();
 }
@@ -262,6 +262,6 @@ async function hochladen(imAbgleich) {
       if (name === "stamm") await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], t: jetzt() }));
       else { const m = name.slice(2); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t: jetzt() })); }
     }
-    if (!imAbgleich) { S.sync = "ok"; render(); }
+    if (!imAbgleich) { S.sync = "ok"; render(); gymVeroeffentlichen(); }
   } catch (e) { for (const n of offen) S.offen.add(n); S.sync = "fehler"; if (!imAbgleich) render(); }
 }

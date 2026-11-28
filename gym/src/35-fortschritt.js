@@ -83,8 +83,9 @@ function gewichtKurve(daten) {
 function viewFortschritt() {
   const teil = S.ansicht === "verlauf" ? "verlauf" : S.para.teil || "ueberblick";
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Fortschritt"),
-    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["ueberblick", "Überblick"], ["verlauf", "Verlauf"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige(k === "verlauf" ? "verlauf" : "fortschritt", { teil: k }) }, t))));
+    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["ueberblick", "Überblick"], ["verlauf", "Verlauf"], ["freunde", "Freunde"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige(k === "verlauf" ? "verlauf" : "fortschritt", { teil: k }) }, t))));
   if (teil === "verlauf") return [kopf, viewVerlauf()];
+  if (teil === "freunde") return [kopf, ...viewFreunde()];
   const alle = trainingsNeu(), wochenBeginn = montag(jetzt()).setHours(0, 0, 0, 0), dieseWoche = alle.filter((tr) => tr.start >= wochenBeginn).length;
   const rekorde30 = alle.filter((tr) => tr.start >= jetzt() - 30 * TAG).flatMap((tr) => tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord).map((s) => ({ tr, x, s }))));
   const { n, quellen } = saetzeProMuskel(jetzt() - 7 * TAG), kurven = kraftKurven(), kg = gewichtTrend(gewichte());

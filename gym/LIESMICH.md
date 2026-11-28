@@ -1,6 +1,6 @@
 # Kraftbuch – Gym-Tagebuch (eigene Website)
 
-**Stand:** 28.11.2026 · Version 3.6 (Bewegung und Tippen wie in einer App, alle Übungen in der Liste, Muskelgruppen am PC anklickbar, Reserve-Knöpfe am Handy repariert, Supersatz mit frei gewählter Übung, Plan fragt nur noch Tage und Dauer, „Dips mit Zusatzgewicht“ ausgeblendet; davor 3.5: deutsche Namen für die Übungen über `gym/werkzeug/namen.mjs` und `namen_de.json`)
+**Stand:** 28.11.2026 · Version 3.7 (Freunde: Wochenstand von Freund:innen unter Fortschritt › Freunde, Einladungslink, braucht die Regel „gym“ in `src/firestore.rules`, die Fabian veröffentlicht; 3.6: Bewegung und Tippen wie in einer App, alle Übungen in der Liste, Muskelgruppen am PC anklickbar, Reserve-Knöpfe am Handy repariert, Supersatz mit frei gewählter Übung, Plan fragt nur noch Tage und Dauer, „Dips mit Zusatzgewicht“ ausgeblendet; davor 3.5: deutsche Namen für die Übungen über `gym/werkzeug/namen.mjs` und `namen_de.json`)
 
 ## Was die App kann
 - **Training:** leer oder aus einer Vorlage starten (Push, Pull, Beine sind vorbereitet). Je Übung eine Satztabelle: Satz, Vorher (letztes Mal, Tippen übernimmt), kg, Wdh, Haken. Leere Felder zeigen einen Vorschlag (nach einem fertigen Satz dessen Gewicht, sonst die Empfehlung, sonst der gleiche Satz vom letzten Mal); ein Haken ohne Eingabe übernimmt ihn. Satzart durch Tippen auf die Nummer: normal, Aufwärmen (A, zählt nicht), Drop (D), bis zum Versagen (V).
@@ -29,5 +29,11 @@
 - Tippen: alle Knöpfe geben nach (`:active`, auf dem iPhone dank leerem `touchstart`-Hörer), keine Textauswahl und kein Kontextmenü auf Bedienelementen, Fokusring nur mit Tastatur, kein Gummiband-Scrollen. Zahlenfelder markieren beim Antippen ihren Inhalt.
 - Liste „Übungen“ und Auswahl: erst 80, beim Scrollen je 80 dazu (`mitMehr`, IntersectionObserver), bis alle da sind. Am PC (feiner Zeiger) brechen die Muskelgruppen um.
 
+## Ab 3.7: Freunde (`gym/src/38-freunde.js`)
+- Freundschaften wie im Klausurtrainer (`freundschaften/<von>_<an>`), Einladung über `…/#freund-<uid>` (nach der Anmeldung wird verbunden).
+- Eigener Wochenstand in `gym/<uid>`: name, woche, saetze, serie, letztes {d, n}, rek (höchstens 5 Rekorde der letzten 14 Tage), t. Geschrieben nach jedem Abgleich, nur bei Änderung. Schalter in Mehr › Einstellungen („Freunde sehen meinen Wochenstand“, aus = Dokument gelöscht).
+- Lesen dürfen nur die Person selbst und ihre Freund:innen (Regel `gym` mit `exists()` auf beide Richtungen der Freundschaft). Ohne veröffentlichte Regel zeigt die App „wird gerade eingerichtet“.
+- Test: `gym_test.js` mit nachgebautem Firestore samt Regeln.
+
 ## Ideen für später
-Körpergewicht und Maße, Teilen mit Freunden. Übungsbewegung als echte Animation geht nicht: RepDB hat je Übung nur Start- und Endbild (keine Videos), errechnete Zwischenbilder (optischer Fluss, 28.11. getestet) zeigen die Stange doppelt. Es bleibt beim Wechsel zwischen Start und Ende. Gestrichen (28.11.2026): Apple Health über Kurzbefehle, Ton zum Pausenende bei gesperrtem Bildschirm über Push (bräuchte ein Konto bei einem Zeitplan-Dienst), Garmin.
+Körpergewicht und Maße. Übungsbewegung als echte Animation geht nicht: RepDB hat je Übung nur Start- und Endbild (keine Videos), errechnete Zwischenbilder (optischer Fluss, 28.11. getestet) zeigen die Stange doppelt. Es bleibt beim Wechsel zwischen Start und Ende. Gestrichen (28.11.2026): Apple Health über Kurzbefehle, Ton zum Pausenende bei gesperrtem Bildschirm über Push (bräuchte ein Konto bei einem Zeitplan-Dienst), Garmin.

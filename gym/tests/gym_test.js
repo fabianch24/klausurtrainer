@@ -215,6 +215,46 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.evaluate((n) => { const a = window.__kb.S.aktiv.uebungen; return a[1].u === n[3] && !!a[0].ss && a[0].ss === a[1].ss; }, namen), 'Supersatz mit frei gewählter Übung, sie rückt direkt dahinter');
     await ctx.close();
   }
+  // Freunde (ab 3.7) mit nachgebautem Firestore samt Regeln: gym/<uid> nur für die Person selbst und ihre Freund:innen
+  {
+    const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
+    await p.evaluate(() => {
+      const K = window.__kb, heute = new Date(), d = heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0');
+      const DB = window.__fsDB = { 'freundschaften/ichUid12345_leaUid123456': { von: 'ichUid12345', an: 'leaUid123456', t: 1 }, 'freundschaften/tomUid1234567_ichUid12345': { von: 'tomUid1234567', an: 'ichUid12345', t: 1 },
+        'gym/leaUid123456': { name: 'Lea', woche: 3, saetze: 54, serie: 4, letztes: { d, n: 'Push' }, rek: [{ u: 'Bankdrücken', w: '60 kg × 8' }], t: 1 }, 'profile/tomUid1234567': { name: 'Tom', level: 1, xp: 0, t: 1 },
+        'gym/fremdUid1234': { name: 'Fremd', woche: 9, t: 1 } };
+      window.__regeln = true;
+      const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
+      const freund = (a, b) => !!(DB['freundschaften/' + a + '_' + b] || DB['freundschaften/' + b + '_' + a]);
+      const darf = (pfad, schreiben) => { const [c, id] = pfad.split('/'); const ich = K.S.nutzer && K.S.nutzer.uid;
+        if (c === 'gym') { if (!window.__regeln) nein(); if (id === ich) return; if (schreiben || !freund(ich, id)) nein(); } };
+      K.FB.db = {};
+      K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, n) => ({ n }), where: (f, op, v) => ({ f, v }), query: (c, w) => ({ c, w }),
+        getDocs: async (q) => ({ docs: Object.entries(DB).filter(([k, v]) => k.startsWith(q.c.n + '/') && v[q.w.f] === q.w.v).map(([, v]) => ({ data: () => v })) }),
+        getDoc: async (r) => { darf(r.pfad, false); return { exists: () => !!DB[r.pfad], data: () => DB[r.pfad] }; },
+        setDoc: async (r, v) => { darf(r.pfad, true); DB[r.pfad] = JSON.parse(JSON.stringify(v)); }, deleteDoc: async (r) => { darf(r.pfad, true); delete DB[r.pfad]; } };
+      K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian Chudzik' }; K.S.freunde = null;
+      K.zeige('fortschritt', { teil: 'freunde' });
+    });
+    await p.waitForSelector(k('freund-leaUid123456'));
+    const lea = await p.textContent(k('freund-leaUid123456')), tom = await p.textContent(k('freund-tomUid1234567'));
+    ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea), 'Freunde: Wochenstand von Lea (Trainings, Sätze, Serie, zuletzt, Rekord)');
+    ok(/Tom/.test(tom) && /Noch kein Wochenstand/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
+    await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
+    ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
+    await p.evaluate(() => { location.hash = '#freund-neuUid1234567'; window.__kb.einladungAusAdresse(); });
+    await p.waitForFunction(() => !!window.__fsDB['freundschaften/ichUid12345_neuUid1234567']);
+    ok(!/#freund-/.test(await p.evaluate(() => location.hash)), 'Einladungslink verbindet und verschwindet aus der Adresse');
+    await p.click(k('entfernen-leaUid123456')); ok(/Wirklich/.test(await p.textContent(k('entfernen-leaUid123456'))) && !!(await p.evaluate(() => window.__fsDB['freundschaften/ichUid12345_leaUid123456'])), 'Entfernen fragt erst nach'); await p.click(k('entfernen-leaUid123456')); await p.waitForFunction(() => !window.__fsDB['freundschaften/ichUid12345_leaUid123456']);
+    ok(!(await p.$(k('freund-leaUid123456'))), 'Freund entfernen löscht die Freundschaft');
+    await p.evaluate(() => { window.__regeln = false; window.__kb.S.freunde = null; window.__kb.S.gymLetzter = null; window.__kb.render(); });
+    await p.waitForSelector(k('freunde-regeln'));
+    ok(true, 'Ohne die neuen Regeln: Hinweis statt Fehler');
+    ok((await layout(p)).length === 0, '390 px: Freunde passen in die Breite ' + JSON.stringify(await layout(p)));
+    await p.evaluate(() => { window.__kb.S.nutzer = null; window.__kb.render(); });
+    ok(!!(await p.$(k('freunde-anmelden'))) && !fehler.length, 'Ohne Anmeldung: Hinweis auf Mehr, keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   {
     const { ctx, p } = await neueSeite(b, 1280, 'light');
     await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste'));
