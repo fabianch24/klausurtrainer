@@ -88,10 +88,10 @@ def modul(kz):
 PRUEFUNGEN = [
     {"id": "fd1", "kurz": "Literaturdidaktik", "code": "FD1", "titel": "Lese- und Literaturdidaktik", "art": "Studienleistung",
      "datum": "2027-02-11", "termin": "Do 11.02.2027 · eventuell verlegt auf Fr 12.02.",
-     "format": "Klausur · 90 Minuten · Aufgabenformat noch offen",
+     "format": "Klausur · 90 Minuten · vermutlich Ankreuzen und offene Fragen gemischt",
      "module": ["fd1-lit"],
      "details": [
-         "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Ob Multiple Choice oder offene Fragen, steht in den Folien bisher nicht. Die Fragen hier sind deshalb Übungsfragen, kein Abbild der Klausur.",
+         "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Das Aufgabenformat steht in den Folien bisher nicht, du rechnest mit Ankreuzen und offenen Fragen gemischt. Offene Antworten übst du am besten mit den Karteikarten. Die Fragen hier sind Übungsfragen, kein Abbild der Klausur.",
          "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
          "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
     {"id": "bwa", "kurz": "Bildungswissenschaften", "code": "BW-A", "titel": "Bildungswissenschaften", "art": "Zwei Teile, eine Klausur",
@@ -110,7 +110,7 @@ PRUEFUNGEN = [
      "format": "Schriftliche Klausur · größtenteils Multiple Choice",
      "module": ["fw1-spr"],
      "details": [
-         "Format und Termin stehen in Vorlesung 1, Folien 13–14. Wiederholungstermin ist Mi 24.03.2027.",
+         "Format und Termin stehen in Vorlesung 1, Folien 13–14. Die Nachholklausur ist laut Vorlesung 7, Folie 3 am Di 23.03.2027, 10–12 Uhr in IG 411 (Vorlesung 1 nannte noch Mi 24.03.).",
          "Fotos eines alten Klausurbogens (inoffiziell, Claude/Lernzettel) zeigen zwei Aufgabenarten: „Kreuzen Sie alle zutreffenden Aussagen an“ zu einem konkreten Beispiel und Aussagen mit wahr/falsch. Die Fragen hier sind danach gebaut.",
          "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht."]},
     # Arithmetik (ab 5.35): keine Klausur in diesem Semester. datum nur zum Sortieren (ganz hinten), die App zeigt „ohne Klausur“.
