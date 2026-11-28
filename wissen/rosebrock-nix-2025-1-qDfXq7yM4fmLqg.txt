@@ -1,0 +1,568 @@
+# Rosebrock & Nix (2025).pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1-qDfXq7yM4fmLqgwvHpbWepH_Vxe114N
+## S1
+2 Ein Modell von Lesekompetenz aus
+didaktischer Perspektive
+
+2.1 Wozu ein theoretischer Hintergrund?
+
+Eine systematische Leseförderung, wie sie hier angestrebt wird, braucht die
+Einbettung in einen theoretischen Begriff von Lesekompetenz. Nur Lehrende,
+die Leseleistungen ihrer Schüler:innen vor dem Horizont eines Lesekompe-
+tenzbegriffs einschätzen, können das Lesen erfolgreich unterstützen. Denn sie
+müssen aus der Vielfalt der Leseförderverfahren angemessene Methoden aus-
+wählen, sie in die Unterrichtsplanung integrieren, sie adäquat durchführen und
+schließlich kritisch auswerten. Dafür ist es unabdingbar, den Lesevorgang in
+seinen verschiedenen Dimensionen zu verstehen.
+
+Die Schulleistungsstudien modellieren Lesekompetenz als Prozess der Infor-
+mationsentnahme und -verarbeitung. Allerdings zeigt schon ein flüchtiger
+Blick auf das Lesen die Komplexität und Vielschichtigkeit dieses Handelns,
+das weit über eine bloße Informationsaufnahme hinausgeht. Ein kompetenter
+Leseakt ist — insbesondere bei literarischer Lektüre — eine eigene, abgegrenzte
+Form des In-der-Welt-Seins, und die persönliche Lesegeschichte wird in einer
+bildungsnahen Sozialisation zu einem substanziellen Teil der Biografie. Über
+diese Bedeutung für die Persönlichkeit hinaus sind Leseakte auch situativ und
+sozial in Handlungszusammenhänge eingebettet, werden in ihnen gefördert
+oder verhindert: Literalität wird in sozialen Zusammenhängen erworben, die
+Schule ist der zentrale Schauplatz dafür.
+
+Freilich hat sich der PISA-Kompetenzbegriff für das Messen von Lesever-
+ständnis in einem gegebenen Moment durchaus als leistungsfähig und sinnvoll
+erwiesen. Er greift aber — trotz seiner Erweiterung seit 2018 (Reiss et al. 2019)
+— für didaktische Belange zu kurz (wie die Autor:innen von PISA übrigens
+selbst betonen), denn das PISA-Kompetenzmodell geht weder auf die Er-
+werbswege noch auf die Vielfalt der Funktionen des Lesens ein.
+
+Natürlich ist das Messen von Leseleistung auch für Lehrkräfte wichtig. Es er-
+öffnet Chancen zur Weiterentwicklung des Unterrichts. Beispielsweise bieten
+## S2
+14 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+die Vergleichsarbeiten »Vera« im Fach Deutsch zum Leseverstehen digital ab-
+rufbare Aufgaben, Materialien, Kompetenzstufenbeschreibungen und diffe-
+renzierte didaktische Kommentare — sie werden viel zu wenig genutzt. Aber
+das Hauptgeschäft von Unterricht liegt eben doch in der Vermittlung derjeni-
+gen Kompetenzen, die dann ggf. gemessen werden können. Dafür brauchen
+wir einen Lesekompetenzbegriff, der die Aneignungsprozesse benennt, sodass
+sie gezielt unterstützt werden können.
+
+Deshalb entwerfen wir mit dem folgenden Modell von Lesekompetenz (auf
+der Basis von Groeben & Hurrelmann 2002; 2004) einen umfassenderen Be-
+griff, mit dem wir die einzelnen Lesefördermaßnahmen, die in den Kapiteln
+dieses Buches nacheinander vorgestellt werden, immer wieder abgleichen.
+Das Modell benennt die verschiedenen Dimensionen des Lesens: die messba-
+ren auf der Ebene des konkreten Leseprozesses, aber auch diejenigen auf der
+subjektiven und auf der sozialen Ebene, weitere Aspekte des Lesens also, die
+kaum operationalisierbar scheinen und deren Verständnis doch notwendig ist,
+um einen für didaktische Entscheidungen tragfähigen Begriff zu begründen.
+
+Weil die verschiedenen Ebenen heterogen zueinanderstehen, handelt es sich
+um ein Mehrebenenmodell (vgl. zur Systematik: Rosebrock 2009), dessen
+Ebenen nicht einfach aufeinander abgebildet werden können, sondern mitei-
+nander interagieren. Der in der Grafik dargestellte Ausschnitt aus einem ge-
+dachten Kreis fokussiert insgesamt Lesekompetenz. Viele weitere solcher
+»Tortenstücke«, also kultureller Kompetenzen, wären in einem großen Kreis
+denkbar, z. B. eines zur musikalischen Kompetenz, zur sportlichen, zur mathe-
+matischen, oder, nah am Thema, zu den Schreibkompetenzen. In der Spitze ist
+die kleinste Einheit des Leseprozesses benannt, die Wortidentifikation, die
+eingebettet ist in weitere mentale Tätigkeiten der kognitiven Verarbeitung.
+Dieser mentale Prozess ist insgesamt eingebunden in eine weitere Dimension,
+nämlich in die der Annahme und Reaktionen der Person, die liest, und schließ-
+lich in die sozialen Zusammenhänge, die die tatsächliche Lektürepraxis mit-
+bestimmen.
+
+2.1 Wozu ein theoretischer Hintergrund? 15
+
+» Wort“
+‚ und Satz“
+/dentifikatio"
+
+» lokale Kohärent
+. rk
+
+u. _9obale Konärent
+
+“ Dora 5 ukturen en
+Ungsstrategien igentt
+
+(I — . on
+Po " Beteiligung ° man .
+
+e ; \0 x
+ser exion Seibstregulat" „or“
+
+5
+Onzept als (Nicht-)V®
+
+Abb. 1: Mehrebenenmodell des Lesens
+
+»Lesen« lässt sich für didaktische Belange also grundsätzlich in drei verschie-
+denen »Körnungen« abbilden, je nachdem, wie nah man an den Prozess selbst
+heranrückt: Das Zentrum der konzentrisch gedachten Kreise beschreibt die
+kognitiven Tätigkeiten während des einzelnen Leseprozesses: die Wahrneh-
+mung der Schriftzeichen in einem gegebenen Moment, die verschiedenen
+Schritte ihrer Verarbeitung. Diese kognitiven Leistungen existieren nicht »an
+sich«, sondern werden von einer Person vollzogen. Menschen können be-
+kanntlich nicht auf ihre aktuellen kognitiven Tätigkeiten reduziert werden,
+sondern sie beteiligen sich als Subjekte vielfältig an den Vorstellungen und
+Schlussfolgerungen, die sie im Lesen erschaffen; Lesekompetenz lässt sich
+## S3
+16 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+ohne eine subjektive Ebene nicht angemessen beschreiben. Die soziale Ebene
+bildet schließlich das äußere Segment unseres Lesemodells. Mit ihr wird be-
+tont, dass aktuelle Lesesituationen formatiert sind, beispielsweise durch die
+Schulstunde, in der die Lektüre eines bestimmten Textes mit bestimmten Le-
+sezielen eingefordert wird, oder durch die soziale Beziehung, die die Wahr-
+nehmung einer WhatsApp-Nachricht mitbestimmt.
+
+In der gedachten Mitte der konzentrischen Kreise wird also allein die Schrift-
+wahrnehmung fokussiert, je größer die Ringe werden, desto mehr erweitert sich
+die Perspektive auf die Verarbeitungs- und Erfahrungsdimensionen des Lesens,
+um im äußeren Bereich die sozialen Situationen und Interaktionen, in die Le-
+sefähigkeit und Leseneigung eingebunden sind, in den Blick zu bekommen.
+Dieses Lesekompetenzmodell wird in den folgenden Abschnitten detaillierter
+dargestellt.
+
+2.2 Die Prozessebene: Kognitive Anforderungen des
+Leseakts
+
+Gegenwärtige kognitionstheoretische Modelle gehen davon aus, dass Lesen
+ein kognitiv konstruktiver Vorgang ist, der die aktive Bildung von Bedeutun-
+gen verlangt. Die Leistung des kognitionstheoretischen Lesemodells, wie es
+die Leserpsychologie entworfen hat (Christmann 2019; Kintsch 1998; Len-
+hard 2024), besteht darin, diese aktive Tätigkeit des Lesenden aufzufächern in
+verschiedene Anforderungsdimensionen, die während des Leseprozesses kog-
+nitiv vollzogen werden. Fünf solche Dimensionen können isoliert werden.
+
+Die (1) Buchstaben-, Silben-, Wort- und die Satzerkennung sind in unserem
+Modell schon in einem Posten zusammengefasst, wie es für flüssig Lesende
+selbstverständlich ist. Wer aber Kontakt mit Grundschulkindern hat, weiß, wie
+langwierig die Aneignung einer automatisierten Worterkennung auf diesem
+hierarchieniedrigsten Level von Leseleistung ist. Denn der Verarbeitungspro-
+zess im Lesen verläuft generell in zwei Richtungen: In sogenannten Bottom-
+Up-Prozessen wird die Schrift wahrgenommen, in Top-Down-Vorgängen wird
+Wissen hinzugezogen - von der Kenntnis der Schriftgestalt eines Wortes über
+seine Bedeutung bis hin zu seinen Kontexten. Der sogenannte »Wortüberle-
+genheitseffekt« spielt auf der Ebene der Wort- und Satzerkennung die zentrale
+Rolle: Wenn neben der Bedeutung und der Lautgestalt eines Wortes auch die
+
+2.2 Die Prozessebene: Kognitive Anforderungen des Leseakts 17
+
+Schriftgestalt im mentalen Lexikon der Lesenden verankert ist, wird es ganz-
+heitlich erkannt, nicht buchstabenweise entziffert. Diese mentale Verfügbar-
+keit von Wortteilen bzw. Wörtern in ihrer Schriftgestalt ist wichtig für die Ge-
+schwindigkeit und für die kognitive Mühelosigkeit, mit der sie identifiziert
+werden Können.
+
+Die automatisierte Verarbeitung der Schriftzeichen bestimmt auch noch den
+nächsten Level der Prozessleistungen: (2) Lokale Kohärenzen (kleinräumige
+Zusammenhänge) werden durch syntaktisch und semantisch geleitete Ver-
+knüpfungen von Wortgruppen und Sätzen gebildet. Auch dabei spielt Sprach-
+und Weltwissen eine Rolle. Denn Kohärenz, also Stimmigkeit und Zusam-
+menhang, konstruieren gute Leser:innen durch die Bildung von Inferenzen
+(Schlussfolgerungen), ohne sich auf der Ebene der lokalen Kohärenz bewusst
+auf diesen Verarbeitungsschritt konzentrieren zu müssen. Ein Beispiel: In dem
+Satz »Er schippte Schnee und brachte die Schaufel anschließend in die Ga-
+rage« können gute Leser:innen problemlos eine semantische Inferenz bilden
+(»Er hat nämlich mit der Schaufel geschippt«) und den Zusammenhang der
+Aussagen erkennen. Für Leseanfänger oder gänzlich Leseungewohnte, die
+noch lautierend vorlesen müssen, ist das Entziffern der Wörter mental so auf-
+wendig und insgesamt so langsam, dass ihnen meist die Ressourcen fehlen,
+um aus den verschiedenen Komponenten einen Zusammenhang bilden zu
+können.
+
+Aber komplexeres Leseverstehen über die Satzebene hinaus fängt erst an,
+wenn die lokalen Kohärenzen nicht nur hergestellt, sondern auch in reduzie-
+renden Organisationsvorgängen verdichtet und miteinander verknüpft wer-
+den, und zwar mitlaufend zu den schon genannten Leistungen der Wort- und
+Satzidentifikation und der lokalen Kohärenzbildung. Das geschieht im Fluss der
+Lektüre, gewissermaßen »online«. Es müssen vom Wortlaut abstrahierende
+Vorstellungen vom Textinhalt als Ganzem entworfen werden. Damit ist ein
+hierarchiehöherer Schritt in der Textverarbeitung vollzogen, es wird (3) glo-
+bale Kohärenz entworfen, die umfasst, wovon dig Rede, was das übergrei-
+fende Thema ist usw. — eine zunächst noch vageiinhaltliche Gesamtvorstellung
+der Textbedeutung, die aus dem Zusammenschließen von erfahrungsbasierten
+Vermutungen zum Thema (»top down«) und Verarbeitungsschritten der Sem-
+antik des Textes (»bottom up«) entsteht. Gelingt dies, dann wurden Makro-
+strukturen gebildet. Im Gegensatz zu den hierarchieniedrigen Verarbeitungs-
+prozessen (Wort- und Satzidentifikation, lokale Kohärenzen) sind für die hie-
+rarchiehohen (in der Grafik des Modells unter den Sternchen) oft bewusste
+Denkprozesse erforderlich.
+## S4
+18 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+Wer über Erfahrungen mit konventionellen Textformen (z.B. Brief, Erörte-
+rung, Kurzgeschichte usw.) und mit typischen :schriftsprachlichen Gestal-
+tungsmitteln (z.B. Metaphern, Ironie, Anrede usw.) verfügt, hat kognitive
+Schemata dafür ausgebildet, sogenannte (4) Superstrukturen (van Dijk &
+Kintsch 1983, S. 52). Beispielsweise erkennt er oder sie beim Erscheinen von
+Versen und Strophen die Textsorte Gedicht, oder angesichts eines textseitigen
+Ironie Signals die literale Aussage und zugleich das gemeinte Gegenteil. Wäh-
+rend die leserseitig gebildeten Makrostrukturen den globalen Inhalt textsor-
+tenübergreifend beschreiben, also globale Kohärenz herstellen, erfassen Su-
+perstrukturen gewissermaßen die Grammatik des Textes, also die Ordnung
+von Textelementen unabhängig von ihrer inhaltlichen Auffüllung (Christmann
+& Groeben 1996). Wer konventionelle Kommunikationsmuster durch Leseer-
+fahrungen mit verschiedenen Textsorten und Darstellungsweisen entwickelt
+hat, kann während des Lesens leichter treffende Hypothesen bilden und in An-
+wendung bringen. Beispielsweise ist einer Fünftklässlerin angesichts eines
+Textes im Biologiebuch mit der Überschrift »Die Schnecke« klar, dass im Fol-
+genden verschiedene Aspekte des Daseins von Schnecken nacheinander und
+gleichrangig erläutert werden, dass der Text den Anspruch erhebt, Tatsachen
+zu beschreiben, und dass er die Darstellungsintention verfolgt, sie zu vermit-
+teln.
+
+Lesende bilden durch all diese Verarbeitungsleistungen eine innere, gleichsam
+holistische Repräsentation des Gelesenen, die in der Leseforschung als »men-
+tales Modell« (manchmal auch: »Situationsmodell«) bezeichnet wird. Das ist
+ein mentales Abbild des textseitig Dargestellten, in das neue Textmomente im
+weiteren Leseprozess ständig eingefügt werden, gewissermaßen »Kino im
+Kopf«. Diese Umschreibung des Begriffs ist allerdings nicht ganz treffend,
+denn in das mentale Modell gehen auch Komponenten ein, die nicht bildlich
+dargestellt werden können — z.B. Kausalität, Vorzeitigkeit, emotionale Fär-
+bungen usw. Die Einspeisung von neuen Momenten aus der Textvorgabe (»bot-
+tom up«) und von Sprach-, Text- und Weltwissen (»top down«) gehen dabei
+Hand in Hand - jedenfalls dann, wenn die hierarchieniedrigeren Prozesse so-
+weit automatisiert sind, dass sie nicht die kognitiven Leistungen des Lesenden
+für sich allein beanspruchen, und wenn sie oder er den Text engagiert verar-
+beitet.
+
+In Texte sind Wirkungsabsichten eingeschrieben — sie möchten belehren, über-
+zeugen, Handlungsanweisungen vermitteln, Spannung aufbauen, rühren und
+vieles mehr. Solche (5) Darstellungsstrategien können ggf. seitens der Lesen-
+den identifiziert werden — beispielsweise bei der politischen Rede, die die
+
+2.2 Die Prozessebene: Kognitive Anforderungen des Leseakts 19
+
+Leistungen der eigenen Partei hervorhebt und die gegnerische disqualifiziert,
+eben mit der Absicht, zu überzeugen und Wählerstimmen zu gewinnen. Für
+literarisch komplexere Texte ist diese Ebene durchaus notwendig. Beispiels-
+weise spielen Märchenparodien mit dem Textsortenwissen der Leser:innen,
+indem sie die Superstruktur »Märchen« aufrufen, diese aber dann durchkreu-
+zen. Das darf die Lesenden nicht in heillose Verwirrung stürzen, sondern sie
+müssen es als ein Spiel mit einer Erzählkonvention genießen können, indem
+sie die Darstellungsstrategie, die zur Anwendung kommt, erkennen und sich
+daran erfreuen.
+
+Die fünf genannten kognitiven Verarbeitungsprozesse laufen natürlich nicht
+nacheinander ab, sondern interagieren im fortlaufenden Leseprozess perma-
+nent miteinander, kurz gesagt: Diese Verarbeitungsprozesse geschehen alle
+miteinander während des Lesens, nicht hinterher oder getrennt davon. Lebens-
+geschichtlich werden diese fünf Verarbeitungsschritte natürlich nicht nachei-
+nander erworben: Beispielsweise kennen schon Vorschulkinder (meist) die
+Textsorte »Märchen« und bilden beim Zuhören mentale Modelle, lange bevor
+sie erste Wörter erlesen können.
+
+Das mentale Modell im Kopf der Lesenden ist, wenn man so will, der eigent-
+liche Ertrag des Lesens. Wenn wir von der Qualität des Textverstehens spre-
+chen, meinen wir, wie vollständig die im Text ausgedrückten Inhalte im men-
+talen Modell abgebildet und geordnet sind.
+
+Soweit also eine knappe Darstellung der kognitionstheoretischen Perspek-
+tive auf das Lesen, die den inneren Bereich unseres Kompetenzmodells aus-
+füllt und übrigens auch dem Kompetenzbegriff der PISA-Studien zugrunde
+liegt: Im Zusammenspiel von fünf (analytisch unterscheidbaren) mentalen
+Akten werden die Textvorgaben vom Lesenden aktiv als sinnhafte Figura-
+tionen innerlich repräsentiert und prozessiert. Dabei lassen sich hierarchie-
+niedrige Ebenen, die bei guten Leser:innen automatisiert ablaufen, unter-
+scheiden von hierarchiehöheren, die ggf. bewusäte gedankliche Anstren-
+gung während des Lesens erfordern. “
+## S5
+20 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+2.3 Die Subjektebene: Lektüre und Persönlichkeit
+
+Für das Messen von Leseleistungen ist die fünfstufige Gliederung der Pro-
+zessleistungen beim Lesen sicher angemessen. Freilich: Wäre der Akt des Le-
+sens damit erschöpfend beschrieben, würde vermutlich niemand diese mental
+ungeheuer komplexe Akrobatik lernen, geschweige denn beherrschen. Es
+braucht Motivation, die komplizierten und vielschichtigen Denkakte beim Le-
+sen langwierig einzuüben, und während des Lesens selbst strategisches Enga-
+gement, um das mentale Modell anzureichern und auszudifferenzieren; es
+braucht sozusagen Antriebe, die jeden einzelnen der kognitiven Schritte auf
+den Weg bringen. Für didaktisches Denken, insbesondere für das Verständnis
+der Genese von Lesefähigkeiten, sind personale Faktoren natürlich zentral. Le-
+ser:innen sind in ihre eigenen textgeleiteten Konstruktionen nämlich nicht nur
+verstrickt, sie sind ihnen auch konfrontiert.
+
+Das Lesen fordert (wohl noch mehr als die Rezeption anderer Medien) ein um-
+fassendes Engagement des lesenden Subjekts. Es ist nicht nur kognitiv im
+oben ausgeführten Sinn aktiv, sondern es ist zudem als Ganzes in die lesend
+gebildeten Vorstellungen eingebunden, also auch mit seinen affektiven Kom-
+ponenten, mit seinem Weltwissen und mit seiner Fähigkeit, die Aussagen,
+Weltsichten und Erfahrungen anderer auf sich zu reflektieren. Schaut man auf
+kindliches Lesen, so ist ganz deutlich, dass es diese innere Beteiligung und
+der Bezug des Gelesenen auf die eigene Lebenswelt ist, die den Reiz des Le-
+sens ausmachen: Das Lesen ist in seinen Anfängen ein wunschorientierter Vor-
+
+gang, und das bleibt es im Kern bis hinein in die Verästelungen erwachsener,
+
+ausdifferenzierter Lesehaltungen (dazu: Graf 2004a; Rosebrock 2024b). Sogar
+da, wo Lektüre ganz äußeren Zwecken folgt, wird sie immer noch am Laufen
+gehalten von den Verlockungen zu subjektiver Beteiligung, vom Begehren nach
+Sinn, die das mentale Engagement aufrechterhalten. Wie stark Texte Sinnver-
+heißung und Beteiligungsmöglichkeiten zunächst signalisieren und dann tat-
+sächlich auch gewähren, ist natürlich einerseits textseitig bestimmt, also von
+vielerlei Momenten ihrer Beschaffenheit abhängig. Beispielsweise sind Texte,
+die in ihrem Handlungsverlauf typische kindliche Wünsche erfüllen, nahelie-
+gender Weise besonders attraktiv für kindliche Leser:innen — das konnte die
+empirische Leseforschung schon in den 1930er Jahren zeigen (Bühler et al.
+1958).
+
+Ebenso wichtig wie das Textangebot ist für didaktische Belange andererseits
+die Leserseite: Ob Lesen überhaupt als Modus positiver Erfahrung zur Verfol-
+gung von Interessen lebensgeschichtlich erschlossen wurde, und mit welchen
+
+2.3 Die Subjektebene: Lektüre und Persönlichkeit 21
+
+Themen und Textsorten welche persönlichen oder sozialen Gratifikationen er-
+reicht werden können, das ist lebensgeschichtlich bestimmt und insofern ver-
+gleichsweise individuell, und es ist geschlechtsspezifisch ausgeprägt. Das
+Entwicklungsschicksal der Lesebereitschaft seit der frühen Kindheit bestimmt
+das Leseengagement bei einem konkreten Text mit. Man kann sagen, die Hal-
+tung zum Lesen ist Teil der Identität geworden; in der Fachdiskussion spricht
+man vom »lesebezogenen Selbstkonzept« (Rieckmann 2011).
+
+Die situative Lesemotivation, die der Unterricht in der sogenannten »Motiva-
+tionsphase« aufbauen soll, trifft nicht nur auf verschiedene Interessen und Le-
+seleistungsniveaus, sondern auch konkret auf solche motivationalen Struktu-
+ren bei den Einzelnen, also auf mehr oder weniger Bereitschaft, vorhandenes
+Wissen, emotionales Engagement und Reflexion in den konkret anstehenden
+Leseprozess zu investieren. Denn Schüler:innen haben bereits motivationale
+Überzeugungen, die ihr Selbstkonzept in Bezug auf das Lesen betreffen: Bin
+ich »begabt« für die Leseaufgabe, beispielsweise für die, mich in ein Kinder-
+buch zu vertiefen, oder für die, diesen Sachtext zu erarbeiten? Kann ich dieses
+Vorhaben durch Anstrengung meistern oder stellt es eine zu schwierige Auf-
+gabe dar, so dass ich scheitern werde? Motivational ungünstig ist es natürlich,
+wenn das Selbstkonzept in Richtung auf internale Faktoren — »Ein ganzes
+Buch zu lesen, das schaffe ich nie!« — gepolt ist (vgl. Kap. 8.3).
+
+Solche motivationalen Selbstüberzeugungen kommen nicht aus dem Nichts:
+Sie sind milieugeprägt, beziehen sich auf Vorbilder, Erfahrungen und Rück-
+meldungen, die über das ganze Leben hinweg von den verschiedenen Leseso-
+zialisationsinstanzen, also der Familie, der Schule, der Peer-Group usw. ver-
+mittelt bzw. verstärkt wurden. Das heißt, eine motivationale Überzeugung —
+beispielsweise: »Lesen ist (nicht) mein Fall« — ist in einer langen Lernge-
+schichte begründet und hat sich zu einem lesebezogenen Selbstkonzept ver-
+festigt, das Teil der Identität ist.
+
+Manches gut geplante Lesevorhaben mit schwachen kindlichen oder jugend-
+lichen Leser:innen ist schon an diesen Selbstkonzepten der Schüler:innen als
+Nicht-Leser gescheitert: Die Lehrperson hat einen passenden, einfach struk-
+turierten, interessanten Text gefunden, sie hat die Gruppe für das Thema her-
+vorragend motiviert, die Lernenden sind im Moment begeistert von dem Vor-
+haben, aber die Lektüre zu Hause klappt trotzdem nicht. Und umgekehrt: En-
+gagierte Jungen wie Mädchen lassen sich manchmal von Texten bewegen, die
+ihnen geschätzt »zwei Nummern zu groß« sind — auf der Basis von Erfolgs-
+zuversicht und Interesse, also von einem stabilen Selbstkonzept als gute Le-
+ser:innen solcher Texte.
+## S6
+22 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+Bis hierher bezieht sich unsere Beschreibung des Kompetenzmodells auf die
+Verarbeitungsprozesse bei der Lektüre linearer Texte. Aber bekanntlich wan-
+delt sich mit der Digitalität die Art und Weise der Kommunikation im gesell-
+schaftlichen Maßstab, es wandeln sich die Schriftkultur und damit natürlich
+auch die Lesepraktiken (vgl. ausführlich: Kap. 7) - lesekulturell sind wir in
+die »posttypografische Kultur« (Böhm & Gätje 2023) eingetreten. Das hat
+nicht nur Einfluss auf die Beschaffenheit der Texte und auf die Handlungssi-
+tuationen, in denen gelesen wird, sondern es stellt auch weitere Anforderun-
+gen auf der Subjektebene des Lesens. Imaginieren wir dafür als Beispiel eine
+Jugendliche, die ein Referat vorbereiten muss, etwa zum Koreakrieg, Ihr Leh-
+rer hat ihr einige lineare Texte empfohlen, z.B. aus dem Schulbuch, und sie
+aufgefordert, sich darüber hinaus kundig zu machen. Sie wird davon beim Le-
+sen Exzerpte machen, also begleitend schreiben oder zumindest Wichtiges
+markieren, sie wird sich ein zusammenfassendes Wiki anschauen und dabei
+auf Fotos, auch auf Grafiken stoßen, die z.B. die Veränderungen des Grenz-
+verlaufs schildern — das könnte sie für ihre Folien gebrauchen. Sie findet wei-
+ter vielleicht ein Original-Audio des damaligen US-Präsidenten, Tabellen über
+Kriegsschäden oder Wirtschaftskraft zu diesem und jenem Zeitpunkt, mannig-
+faltige Einschätzungen zur Legitimität dieser oder jener Komponente und al-
+lerhand mehr an Textbausteinen literaler, grafischer und audiovisueller Art.
+All diese Quellen sind allerdings von unterschiedlicher Zuverlässigkeit, Pass-
+genauigkeit und Relevanz für ihre Aufgabe, was sie reflektieren muss, und sie
+sind untereinander nicht durch einen »roten Faden« verbunden. Eine struktu-
+rierende Linie für ihren Vortrag muss sie eigenständig herstellen, sie muss aus
+diesen verschiedensten Quellen einen multimedial zusammenhängenden Text
+machen. Das wird sie vermutlich durch begleitendes Schreiben angehen.
+
+Netz-Recherche ist in der Gegenwart eine wesentliche Komponente literaler
+Kompetenz geworden; wir lesen am Bildschirm alltäglich in verschiedenen
+Formaten ganz Verschiedenes (vgl. Kap. 7). PISA hat auf diese Erweiterung
+der Anforderungen an Lesekompetenz reagiert: Während das früheren Studien
+zugrunde liegende Kompetenzmodell zunächst nur die drei Dimensionen »In-
+formationen entnehmen«, »textbezogen Interpretieren« und »Reflektieren und
+Bewerten« enthielt, wurde es mit der Studie 2018 wesentlich erweitert, wie
+die Grafik zeigt (vgl. Abb. 2). Die drei genannten Prozessdimensionen frühe-
+rer Studien wurden beibehalten, wenn auch unter »Informationsentnahme« die
+Suche nach relevanten Texten einbezogen wurde und in der Dimension »Re-
+flektieren« eine Bewertung der Glaubwürdigkeit und der Umgang mit Wider-
+sprüchen nun explizit benannt ist. Zudem wurde Leseflüssigkeit als hierarchi-
+eniedrige Leistung vorgeschaltet.
+
+2.3 Die Subjektebene: Lektüre und Persönlichkeit 23
+
+Aber vor allem sind außerhalb der Prozessebene Aufgaben hinzugekommen,
+die in der Terminologie der PISA-Studie das Management der eigenen Lektüre
+betreffen. In der Logik unseres Modells liegen sie auf der Subjektebene und
+sind dort unter dem Stichwort »Selbstregulation« gefasst. Denn Online-Lese-
+prozesse müssen ihrerseits metakognitiv gesteuert und überwacht werden
+(vgl. Kap. 7). Die Schülerin aus dem Beispiel oben muss sich zunächst zu
+dieser konzentrierten Lesearbeit motivieren, sodass die naheliegenden Sozia-
+len Medien oder Spiele sie nicht hindern können. Lineare Texte und Textbau-
+steine müssen von ihr natürlich lesend verarbeitet werden, wie auf der Pro-
+zessebene beschrieben, und die Einspeisung von Wissen sowie das Erbringen
+von reflexiven Leistungen sind dabei ebenfalls gefordert, wie auf der Subjekt-
+ebene dargelegt.
+
+Leseprozess
+Lokalisieren von Informationen Aufgaben-
+- Relevante Texte suchen und auswählen
+- _ Informationen innerhalb eines Toxtes suchen und extrahieren management
+=
+a .
+| [ Textverstehen Zielsetzung und
+= - Rekonstruktion der wörtlichen Bedeutung “ Planung
+= - Kombinieren und Schlussfolgerungen ziehen
+>
+©
+|| Bewerten und Reflektieren Monitoring,
+- Qualität und Glaubwürdigkeit einschätzen Selbstregulation
+- Bewerten von Form und Inhalt
+- Widersprüche entdecken und bewältigen
+
+LI
+
+Abb. 2: Modell des Leseprozesses in PISA 2018 (Reiss et al. 2019, S. 29)
+
+Aber zusätzlich muss sie das Ziel ihrer Lektüren klar vor Augen halten, sie
+muss ihr Vorgehen planen und die Rezeptionen koordinieren. Dafür muss sie
+beständig überwachen (»monitoring«), ob ihr Handeln noch ihren Zielen ent-
+spricht, also ob sie diese oder jene Quelle annehmen möchte und wenn ja, für
+welchen Zusammenhang. Zudem muss sie kritisch prüfen, ob Dokumente ver-
+lässliche Aussagen liefern. Begleitend muss die Schülerin ständig Irrelevan-
+tes, also z.B. Werbung, Aufforderungen zur Reaktion, Links, weiteres Netz-
+gewimmel usw., erkennen und abweisen. Das sind metakognitive Leistungen,
+die gleichsam oberhalb der eigentlichen Leseprozessleistungen liegen und die
+in kompetenten Online-Lektüreakten von hoher Wichtigkeit sind.
+## S7
+24 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+Was für ein Unterschied zu einem Kind, das in die Lektüre eines Abenteuer-
+buches vertieft ist! Es braucht keine Metakognition, denn der Text unterstützt
+die Herstellung globaler Kohärenz, indem der Sinnzusammenhang zwischen
+seinen Teilen einfach vorgezeichnet ist. Die schematreue Textgestalt trifft auf
+die entsprechende Superstruktur und macht die Rezeption leicht. Die Figuren
+lehnen sich an die Lebenswelt an und laden so zur Selbsterfahrung ein. Die
+textseitigen Potentiale zur Wunscherfüllung triggern die Lesemotivation, so-
+dass kleine Schwierigkeiten bewältigt werden können. Auch bewusste Refle-
+xion ist keine Bedingung für solche erfolgreichen kindlichen Leseprozesse -
+ein immersiver, versunkener Aufenthalt in der Textwelt ist ein weit weniger
+anspruchsvoller Leseakt. Und doch ist diese gewissermaßen elementare Form
+des Lesens die lerngeschichtliche Basis für komplexere Lektüreleistungen.
+
+Allerdings beschreiben beide Beispiele — die kompetente jugendliche Online-
+recherche und die versunkene kindliche Lektüre eines Erzähltextes - nicht den
+lesekulturellen Alltag Heranwachsender, sondern, wenn man so will, Extreme.
+In den Kapiteln zur literarischen Sozialisation (Kap. 4.5) und zum digitalen
+Lesen (Kap. 7) kommen wir darauf zurück.
+
+2.4 Die soziale Ebene: Lesen in
+Handlungszusammenhängen
+
+Freiwillige individuelle Lektüregewohnheiten sind stärker von dem Bedürfnis
+nach sozialer Teilhabe getragen, als es das verbreitete Bild vom einsamen, in
+die Buchwelt entrückten Leser zeigen will, der in der Stille seines Kämmer-
+leins mit seinem Buch ganz bei sich bleibt (Brendel-Kepser 2024). Das gilt
+nicht nur für die sozusagen »offizielle«, von der Schule geforderte Lektüre,
+die ja im Unterricht meist mündlich und schriftlich weiterverhandelt wird,
+sondern auch für das Freizeitlesen. Die kommunikative Dimension des Lesens
+aus freien Stücken besteht beispielsweise für Zeitungs- oder Zeitschriftenlek-
+türe im »Bescheidwissen«, oder für Belletristik in der Teilnahme am literari-
+schen Leben. Über das Lesen entsprechender Texte wird z.B. der Zugang zu
+sozialen Gruppen gesucht und realisiert. Die Harry-Potter-Welle war ein gutes
+Beispiel dafür, an dem auch sichtbar wird, dass die Bedeutung der sozialen
+Einbindung von Rezeption nicht nur für Bücher und Texte hoch ist, sondern
+für Medienrezeption überhaupt gilt. Kaum zu bestreiten ist allerdings, dass
+sich in der zunehmend diversifizierten Gesellschaft die gemeinsamen Medi-
+
+[nn Ln
+
+2.4 Die soziale Ebene: Lesen in Handlungszusammenhängen 25
+
+Die soziale Bindung von Freizeit-Lesepraktiken bleibt auch im Blick auf die
+lebensgeschichtliche Entwicklung von Lesegewohnheiten evident: Die An-
+fänge der Lesesozialisation liegen im Erzählt- und Vorgelesenbekommen
+durch kompetente Andere in interaktiven Situationen, in denen gemeinsam
+mental konstruiert wird, wie der konkrete Text in die Lebenswelt gehört. Des-
+halb werden diese Vorlesesituationen kleiner Kinder mit ihren Müttern (selte-
+ner: Vätern; Elias 2009) auch Vorlesegespräche oder -dialoge genannt (Isler
+2015). Für die Vorschulkinder stellt der Vorlesedialog gleichsam eine
+»Urszene« der gemeinsamen Konstruktion eines Sinnzusammenhangs von
+Text und Welt und eine außerordentlich intensive Lernsituation dar.
+
+Im Zuge des biographischen Übergangs zum Selberlesen wird die Anschluss-
+kommunikation an Lektüre, sei sie vor- oder nachbereitend, zunehmend zu
+dem Ort, an dem die textbezogenen Konstruktionsprozesse ausgetauscht und
+geschärft werden. Hier wird die lebensweltliche Bedeutung der Leseerfahrung
+sozial ausgehandelt und gleichsam weiter verteilt. Das gilt auch für den größ-
+ten Teil des Lesens bei Jugendlichen und Erwachsenen: Es steht in konkreten
+Handlungszusammenhängen. Das sind interaktive Situationen, die das Lesen
+jeweils ermöglichen, erfordern, nahelegen, steuern, inhaltlich ausrichten, mo-
+dal bestimmen usw. Beispielsweise macht es einen enormen Unterschied
+schon für den Leseakt selbst, ob in der Freizeit oder im Unterricht gelesen
+wird. Es werden nicht nur meist andere Texte gewählt, sondern das Gelesene
+wird jeweils auch in anderer Weise verarbeitet.
+
+Beim literarischen Freizeitlesen scheinen die Lesesituationen weniger deut-
+lich sozial strukturiert zu sein. Freizeitlektüre vollzieht sich zumindest für Er-
+wachsene überwiegend allein und folgt dominant individuellen Textvorlieben.
+Aber selbst die scheinbar isolierten Lesegewohnheiten solcher Leser:innen fu-
+ßen eben nicht nur in lebensgeschichtlicher Perspektive auf dem Austausch
+über das Gelesene mit anderen, sie sind darüber hinaus auch synchron gesehen
+in der Regel in lebensweltliche Zusammenhänge einbezogen: Leser:innen ha-
+ben beispielsweise häufig ebenfalls lesende Eltgrnteile, Geschwister und
+Freunde oder Partner:innen, die sie explizit oder indirekt zu bestimmten Lek-
+türen motivieren.
+
+Man könnte die gesamte Schule mit ihrem Fächerkanon als eine Institution
+beschreiben, die gesellschaftlich eingerichtet wurde, um kompetente An-
+schlusskommunikationen an Texte sicherzustellen. Denn in allen Fächern —
+vielleicht mit Einschränkungen bei den musischen und beim Sport - ist das
+Wissen, das zu vermitteln bzw. zu übernehmen ist, dominant in Form von Tex-
+ten konserviert.
+## S8
+26 2 Ein Modell von Lesekompetenz aus didaktischer Perspektive
+
+Allerdings sind die Gespräche im Unterricht insbesondere ab der Sekundar-
+stufe hochgradig institutionell geprägt, sie sind in der Regel unidirektiv und
+sie sind zielorientiert ausgerichtet; die Texte sind fast immer institutionell vor-
+gegeben. Insofern unterscheiden sie sich scharf von den informellen Hand-
+lungszusammenhängen in der Familie oder den Gleichaltrigengruppen, von
+denen wir wissen, dass sie eine außerordentlich starke Wirkung auf die Le-
+seneigung haben (Kirschenmann et al. 2011). Wenn aber der informelle Aus-
+tausch über Texte eine so lernintensive und motivationssteigernde Situation
+ist, warum ist es nicht möglich, dass auch Unterrichtskommunikation wenigs-
+tens ein Stück weit von diesen Möglichkeiten profitiert? Wir wollen in den
+Kapiteln 3 bis 8 zu den einzelnen Förderdimensionen des Lesens darauf zu-
+rückkommen.
+
+In unserem didaktischen Modell der Lesekompetenz wird die Ebene der
+Prozessleistungen unterschieden von der Subjekt- und der sozialen Ebene.
+Diese drei Ebenen stehen nicht hierarchisch zueinander, also keine ist
+»wichtiger« oder »grundlegender« als eine andere, und es ist auch kein zeit-
+licher Ablauf suggeriert: Lebensgeschichtlich lernen wir natürlich nicht zu-
+erst Wörter lesen, bevor wir Texte verstehen oder mit ihnen kommunikativ
+handeln. Das sind bekanntlich Prozesse, die tief ineinandergreifen.
+
+Mit dem Mehrebenenmodell werden unterschiedliche Perspektiven auf
+»Lesen« zueinander in ein systematisches Verhältnis gerückt: Von dem en-
+gen Blick allein auf die kognitiven Leistungen über den Blick auf die Per-
+son hin zum geweiteten Blick auf die literalen Verhältnisse, in denen sie
+lebt. Von diesen drei unterschiedlichen Ebenen wissen wir, dass sie in je
+verschiedener Weise den Erwerb von Lesekompetenz bestimmen.
+
+Ar
