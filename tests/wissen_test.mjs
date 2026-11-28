@@ -1,5 +1,5 @@
 // Drive-Wissen (werkzeug/wissen/drive.mjs, ab 5.22): ganzer Lauf mit nachgestellter Web-App, Word- und PowerPoint-Dateien,
-// Überspringen von Folien im KI-Material, zweiter Lauf ohne Neues, Änderung, Entfernen. Dazu das Einlesen in src/ki_material.py.
+// Überspringen von Folien im KI-Material, zweiter Lauf ohne Neues, Änderung, Entfernen, Texterkennung (5.44, 5.45). Dazu das Einlesen in src/ki_material.py.
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -57,6 +57,24 @@ const scan = stand().dateien.s1;
 ok(geholt.join() === "s1" && scan.ocr === true && !!scan.datei && /\n## S1\nErkannter Text/.test(datei(scan.datei)), "Scan ohne Text: einmal Texterkennung, Text gespeichert");
 geholt.length = 0; r = await W.lauf(K);
 ok(!geholt.length && r.neu + r.geaendert === 0, "Scan nach der Texterkennung: kein neuer Versuch");
+// Ab 5.45: Folien, deren Textebene nur Aufzählungszeichen hat, und Word-Dateien nur aus Bildern bekommen ebenfalls die Texterkennung
+ok(W.txtDatei({ name: "x.pdf", pfad: "", id: "x" }, [["S", 1, "o\no\n©\no o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o 12 34"]]).buchstaben === 0
+  && W.txtDatei({ name: "x.pdf", pfad: "", id: "x" }, [["S", 1, "Ein Satz mit Wörtern."]]).buchstaben === 17, "Buchstaben zählen nur in Wörtern (Aufzählungszeichen und Zahlen nicht)");
+ok(/^F1 72 71$/.test("F1 " + W.xmlText('<a:tbl><a:tableStyleId>{5C22544A-7EE6-4342-B048-85BDC9FD1C3A}</a:tableStyleId><a:p><a:t>72 71</a:t></a:p></a:tbl>').trim()), "PowerPoint: Kennung der Tabellenvorlage kommt nicht in den Text");
+const leerDocx = path.join(tmp, "bilder.docx");
+zip(leerDocx, { "word/document.xml": '<w:document><w:body><w:p><w:r><w:drawing>Bild</w:drawing></w:r></w:p></w:body></w:document>', "word/media/image1.png": "png" });
+inhalt.m1 = Buffer.from("pdf"); inhalt.w1 = fs.readFileSync(leerDocx);
+liste.push({ id: "m1", name: "03. Vorlesung – Musik.pdf", pfad: "Ästhetische Bildung/Vorlesungen", groesse: 4, geaendert: 1 }, { id: "w1", name: "Abgabe 1.docx", pfad: "BW-A Sb2/Abgaben", groesse: 5, geaendert: 1 });
+const kAus = K.textAus, gefragt = [];
+K.textAus = (datei, name) => (/Musik/.test(name) ? [["S", 1, "o\no\no o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o"], ["S", 2, "©"]] : kAus(datei, name));
+K.ocr = (datei, name) => { gefragt.push(name); return /\.docx$/.test(name) ? ["Seite 1 der Abgabe: Bildungssysteme im internationalen Vergleich, Deutschland und Schweden, mit Belegen aus der Literatur."] : ["Musikalische Gestaltungsprozesse in der Grundschule: Klänge erfinden, ordnen und gemeinsam aufführen."]; };
+geholt.length = 0; r = await W.lauf(K);
+const mu = stand().dateien.m1, wo = stand().dateien.w1;
+ok(gefragt.sort().join() === "03. Vorlesung – Musik.pdf,Abgabe 1.docx" && mu.ocr && /\n## S1\nMusikalische Gestaltungsprozesse/.test(datei(mu.datei)) && wo.ocr && /\n## A1\nSeite 1 der Abgabe/.test(datei(wo.datei)), "Nur Aufzählungszeichen und Word nur aus Bildern: Texterkennung, Text gespeichert (" + gefragt + ")");
+gefragt.length = 0; K.ocr = () => []; K.textAus = (datei, name) => (/Musik/.test(name) ? [["S", 1, "Titelfolie Musik und Bewegung im Unterricht der Grundschule mit vielen Beispielen aus der Praxis"]] : kAus(datei, name));
+liste = liste.map((d) => (d.id === "m1" ? { ...d, geaendert: 2 } : d)); r = await W.lauf(K);
+ok(/Titelfolie Musik/.test(datei(stand().dateien.m1.datei)), "Textebene mit genug Wörtern: keine Texterkennung, Text bleibt");
+K.textAus = kAus;
 delete K.ocr;
 // Einlesen in src/ki_material.py (Modul nach Ordner, Art „l“, Seite/Folie/Abschnitt)
 const py = spawnSync("python3", ["-c", "import sys,json; sys.path.insert(0,'src'); import ki_material as k; print(json.dumps(k.wissen_stuecke(sys.argv[1], {'fd1-lit': {}})))", path.join(wurzel, "wissen")], { encoding: "utf8" });

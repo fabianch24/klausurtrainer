@@ -40,7 +40,7 @@ export function abschnitte(text, max = 1500) {
 }
 const zipTeil = (datei, innen) => { const r = spawnSync("unzip", ["-p", datei, innen], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }); return r.status === 0 ? r.stdout : ""; };
 const zipListe = (datei) => { const r = spawnSync("unzip", ["-Z1", datei], { encoding: "utf8", maxBuffer: 8 * 1024 * 1024 }); return r.status === 0 ? r.stdout.split("\n").filter(Boolean) : []; };
-export const xmlText = (x) => String(x).replace(/<w:tab\/>/g, "\t").replace(/<w:br\/>|<a:br\/>/g, "\n").replace(/<\/w:p>|<\/a:p>/g, "\n").replace(/<[^>]+>/g, "")
+export const xmlText = (x) => String(x).replace(/<a:tableStyleId>[^<]*<\/a:tableStyleId>/g, "").replace(/<w:tab\/>/g, "\t").replace(/<w:br\/>|<a:br\/>/g, "\n").replace(/<\/w:p>|<\/a:p>/g, "\n").replace(/<[^>]+>/g, "")
   .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n)).replace(/&amp;/g, "&");
 // [[Art, Nummer, Text], …]: PDF Seiten (S), PowerPoint Folien (F), Word und Text Abschnitte (A)
 export function textAus(datei, name, seitenAus = pdfSeiten) {
@@ -64,17 +64,34 @@ export function ocrSeiten(datei, maxSeiten = OCR_SEITEN) {
     });
   } finally { fs.rmSync(ordner, { recursive: true, force: true }); }
 }
+// Word-Dateien, die nur aus Bildern bestehen (zum Beispiel eingefügte Seitenfotos, ab 5.45): Texterkennung Bild für Bild
+export function ocrBilder(datei, maxBilder = OCR_SEITEN) {
+  if (spawnSync("tesseract", ["--version"]).status !== 0) return [];
+  const ordner = fs.mkdtempSync(path.join(os.tmpdir(), "ocrb-"));
+  try {
+    spawnSync("unzip", ["-o", "-j", "-qq", datei, "word/media/*", "-d", ordner], { timeout: 5 * 60 * 1000 });
+    const nr = (n) => +((n.match(/(\d+)\.[a-z]+$/i) || [0, 0])[1]);
+    return fs.readdirSync(ordner).filter((n) => /\.(png|jpe?g|tiff?|bmp)$/i.test(n)).sort((a, b) => nr(a) - nr(b)).slice(0, maxBilder).map((b) => {
+      const t = spawnSync("tesseract", [path.join(ordner, b), "-", "-l", "deu"], { encoding: "utf8", timeout: 2 * 60 * 1000, maxBuffer: 16 * 1024 * 1024 });
+      return t.status === 0 ? t.stdout : "";
+    });
+  } finally { fs.rmSync(ordner, { recursive: true, force: true }); }
+}
+// Texterkennung je nach Art: PDF Seite für Seite, Word Bild für Bild
+export const ocr = (datei, name) => (/\.docx$/i.test(name) ? ocrBilder(datei) : ocrSeiten(datei));
 const zeile = (x) => String(x || "").replace(/[\r\n]+/g, " ").trim();
 export function txtDatei(d, teile) {
   const aus = ["# " + zeile(d.name), "Pfad: " + (zeile(d.pfad) || "Studium"), "Id: " + zeile(d.id)];
-  let n = 0;
+  let n = 0, b = 0;
   for (const [art, nr, t] of teile) {
     const x = String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").replace(/^## /gm, "").trim();
     if (!x) continue;
     if (n + x.length > MAX_ZEICHEN) break;
-    n += x.length; aus.push("## " + art + nr, x);
+    n += x.length; b += (x.match(/\p{L}{2,}/gu) || []).join("").length; aus.push("## " + art + nr, x);
   }
-  return { text: aus.join("\n") + "\n", zeichen: n };
+  // buchstaben (ab 5.45): nur Buchstaben in Wörtern ab zwei Buchstaben. Folien, deren Textebene nur Aufzählungszeichen hat
+  // („o o o“, ©, Zahlen), zählen so wie Scans ohne Text und bekommen die Texterkennung
+  return { text: aus.join("\n") + "\n", zeichen: n, buchstaben: b };
 }
 
 export async function lauf(K) {
@@ -89,9 +106,9 @@ export async function lauf(K) {
     const d = nachId.get(id);
     if (!d || ueberspringen(d, verarbeitet)) { if (e.datei) fs.rmSync(path.join(ordner, e.datei), { force: true }); delete stand.dateien[id]; entfernt++; }
   }
-  // Bild-PDFs, die schon ohne Text gemerkt sind, bekommen einmal die Texterkennung (ab 5.44): höchstens OCR_DATEIEN pro Lauf
+  // Bild-PDFs (ab 5.44) und Word-Dateien nur aus Bildern (ab 5.45), die schon ohne Text gemerkt sind, bekommen einmal die Texterkennung: höchstens OCR_DATEIEN pro Lauf
   // und nur in den ersten OCR_MINUTEN Minuten, damit der Ablauf seine Zeitgrenze sicher einhält
-  const ohneOcr = (d) => { const e = stand.dateien[d.id]; return !!(K.ocr && e && !e.datei && !e.ocr && !(e.geaendert < d.geaendert) && /\.pdf$/i.test(d.name)); };
+  const ohneOcr = (d) => { const e = stand.dateien[d.id]; return !!(K.ocr && e && !e.datei && !e.ocr && !(e.geaendert < d.geaendert) && /\.(pdf|docx)$/i.test(d.name)); };
   const ocrBis = Date.now() + OCR_MINUTEN * 60 * 1000, nachOcr = dateien.filter((d) => !ueberspringen(d, verarbeitet) && ohneOcr(d)).sort((a, b) => a.groesse - b.groesse).slice(0, OCR_DATEIEN);
   const offen = dateien.filter((d) => !ueberspringen(d, verarbeitet) && (!stand.dateien[d.id] || stand.dateien[d.id].geaendert < d.geaendert)).concat(nachOcr).sort((a, b) => a.groesse - b.groesse);
   for (const d of offen) {
@@ -103,8 +120,12 @@ export async function lauf(K) {
       const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "wissen-")), "datei" + path.extname(d.name).toLowerCase());
       fs.writeFileSync(tmp, Buffer.from(daten, "base64"));
       let erg = txtDatei(d, K.textAus(tmp, d.name)), ocr = false;
-      if (erg.zeichen < MIN_ZEICHEN && K.ocr && /\.pdf$/i.test(d.name) && erkannt < OCR_DATEIEN && Date.now() <= ocrBis) { erkannt++; ocr = true; erg = txtDatei(d, K.ocr(tmp).map((t, i) => ["S", i + 1, t])); }
-      const { text, zeichen } = erg, alt = stand.dateien[d.id], name = zeichen >= MIN_ZEICHEN ? dateiName(d) : "";
+      if (erg.buchstaben < MIN_ZEICHEN && K.ocr && /\.(pdf|docx)$/i.test(d.name) && erkannt < OCR_DATEIEN && Date.now() <= ocrBis) {
+        erkannt++; ocr = true;
+        const o = txtDatei(d, K.ocr(tmp, d.name).map((t, i) => [/\.pdf$/i.test(d.name) ? "S" : "A", i + 1, t]));
+        if (o.buchstaben > erg.buchstaben) erg = o; // Erkennung schlechter als die Textebene: Textebene behalten
+      }
+      const { text, zeichen } = erg, alt = stand.dateien[d.id], name = erg.buchstaben >= MIN_ZEICHEN ? dateiName(d) : "";
       if (alt && alt.datei) fs.rmSync(path.join(ordner, alt.datei), { force: true });
       if (name) fs.writeFileSync(path.join(ordner, name), text);
       stand.dateien[d.id] = { name: d.name, pfad: d.pfad, geaendert: d.geaendert, datei: name, zeichen, ...(ocr ? { ocr: true } : {}) }; // ohne Text auch nach der Texterkennung: gemerkt, kein neuer Versuch
@@ -123,7 +144,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(im
   const env = process.env, wurzel = process.cwd();
   const ausgabe = (o) => { if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, Object.entries(o).map(([k, v]) => `${k}=${String(v).replace(/\n/g, " ")}`).join("\n") + "\n"); };
   if (!env.STUDIUM_URL) { console.log("[wissen] STUDIUM_URL fehlt"); process.exit(2); }
-  lauf({ env, wurzel, holen: fetch, log: (...x) => console.log("[wissen]", ...x), textAus, ocr: ocrSeiten, ausgabe })
+  lauf({ env, wurzel, holen: fetch, log: (...x) => console.log("[wissen]", ...x), textAus, ocr, ausgabe })
     .then((r) => { if (env.GITHUB_STEP_SUMMARY) fs.appendFileSync(env.GITHUB_STEP_SUMMARY, "### Drive-Wissen\n" + r.neu + " neu, " + r.geaendert + " geändert, " + r.entfernt + " entfernt\n" + r.bericht.map((b) => "- " + b).join("\n") + "\n"); })
     .catch((e) => { console.error("[wissen] Abbruch:", e.message); process.exit(1); });
 }
