@@ -19,76 +19,143 @@
   {
    "id": "sb2-v5-k01",
    "vl": 5,
-   "vorne": "Bildung",
-   "hinten": "Veränderung des Selbst‑ und Wissens‑ und Kompetenzaufbaus, Ergebnis: Ich bin anders geworden",
-   "folie": 9
+   "vorne": "Was meint **Bildung** im Unterschied zu Lernen (Hummrich & Kramer, 2017)?",
+   "hinten": "Eine Veränderung des Selbst- und Weltverhältnisses, ungewiss und nicht vollständig steuerbar. Ergebnis: Ich bin anders geworden.",
+   "folie": 9,
+   "paar": [
+    "Bildung",
+    "Ich bin anders geworden"
+   ]
   },
   {
    "id": "sb2-v5-k02",
    "vl": 5,
-   "vorne": "Lernen",
-   "hinten": "Ergebnis: Ich weiß etwas Neues, messbar und überprüfbar",
+   "vorne": "Was meint **Lernen** im Unterschied zu Bildung (Hummrich & Kramer, 2017)?",
+   "hinten": "Wissensaneignung und Kompetenzaufbau, messbar und überprüfbar. Ergebnis: Ich weiß etwas Neues.",
    "folie": 9,
    "paar": [
     "Lernen",
-    "Ergebnis: Ich weiß etwas Neues, messbar und überprüfbar"
+    "Ich weiß etwas Neues"
    ]
+  },
+  {
+   "id": "sb2-v5-k15",
+   "vl": 5,
+   "vorne": "Woran ist Bildung nach Hummrich und Kramer (2017) gebunden, und wie ist ihr Ausgang?",
+   "hinten": "An eine Sache. Sie ist in Kontrollprozesse eingebettet und in ihrem Ausgang ungewiss.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-k10",
+   "vl": 5,
+   "vorne": "Was meint **Sozialisation** in der Schule?",
+   "hinten": "Den Prozess, durch den Kinder zu Schülerinnen und Schülern und zu bestimmten Bildungssubjekten werden.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v5-k17",
+   "vl": 5,
+   "vorne": "Was ist eine **Migrationsgesellschaft**?",
+   "hinten": "Gesellschaft, in der unterschiedliche Biographien und Sprachen aufeinandertreffen",
+   "folie": 24
   },
   {
    "id": "sb2-v5-k03",
    "vl": 5,
-   "vorne": "Wechselwirkung (Humboldt)",
+   "vorne": "Was meint Humboldt mit **Wechselwirkung**?",
    "hinten": "Bildung als wechselseitige Beziehung zwischen dem Menschen und der Welt",
    "folie": "10–11",
    "paar": [
     "Wechselwirkung (Humboldt)",
-    "Bildung als wechselseitige Beziehung zwischen dem Menschen und der Welt"
+    "Mensch und Welt wirken aufeinander"
    ]
+  },
+  {
+   "id": "sb2-v5-k16",
+   "vl": 5,
+   "vorne": "Ist Bildung für Humboldt ein Mittel zum Zweck?",
+   "hinten": "Nein, Bildung ist für ihn ein Selbstzweck.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-k06",
+   "vl": 5,
+   "vorne": "Wozu muss Bildung nach Adorno (1971) befähigen?",
+   "hinten": "Zur Reflexion. Sie soll auch das Nicht-Mitmachen ermöglichen.",
+   "folie": 17,
+   "paar": [
+    "Adorno (1971)",
+    "Reflexion, Nicht-Mitmachen"
+   ]
+  },
+  {
+   "id": "sb2-v5-k13",
+   "vl": 5,
+   "vorne": "Was meint **Reflexion** bei Adorno?",
+   "hinten": "Kritische Selbst- und Welterkenntnis, die Handeln ohne bloße Anpassung ermöglicht.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v5-k07",
+   "vl": 5,
+   "vorne": "Was ist Bildung nach Horkheimer?",
+   "hinten": "Ein transformativer Prozess, der durch die Auseinandersetzung mit der Sache entsteht.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-k12",
+   "vl": 5,
+   "vorne": "Was kritisiert Horkheimer mit dem Begriff **Selbstoptimierung**?",
+   "hinten": "Eine Bildung, die nur auf persönliche Leistungssteigerung zielt.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-k18",
+   "vl": 5,
+   "vorne": "Womit verbindet die Kritische Theorie Bildung?",
+   "hinten": "Mit gesellschaftlicher Verantwortung.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v5-k11",
+   "vl": 5,
+   "vorne": "Wie war das klassische **Bildungsideal** historisch gedacht?",
+   "hinten": "Als universelles Subjekt, das aber europäisch, männlich und bürgerlich konzipiert war.",
+   "folie": 15
   },
   {
    "id": "sb2-v5-k04",
    "vl": 5,
-   "vorne": "Dekoloniale Theorie",
-   "hinten": "Betont die epistemische Gewalt des Westens und fragt, wessen Wissen als Bildung gilt",
+   "vorne": "Was betont die **dekoloniale Theorie** in Bezug auf Bildung?",
+   "hinten": "Die epistemische Gewalt des Westens. Sie fragt, wessen Wissen als Bildung gilt.",
    "folie": 21,
    "paar": [
-    "Dekoloniale Theorie",
-    "Betont die epistemische Gewalt des Westens und fragt, wessen Wissen als Bildung gilt"
+    "dekoloniale Theorie",
+    "wessen Wissen gilt als Bildung?"
    ]
   },
   {
    "id": "sb2-v5-k05",
    "vl": 5,
-   "vorne": "Epistemische Gewalt",
+   "vorne": "Was ist **epistemische Gewalt**?",
    "hinten": "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar machen",
    "folie": 21,
    "paar": [
-    "Epistemische Gewalt",
-    "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar machen"
+    "epistemische Gewalt",
+    "westliches Wissen verdrängt anderes"
    ]
   },
   {
-   "id": "sb2-v5-k06",
+   "id": "sb2-v5-k14",
    "vl": 5,
-   "vorne": "Adorno (1971)",
-   "hinten": "Bildung muss zur Reflexion befähigen und das Nicht‑Mitmachen ermöglichen",
-   "folie": 17,
-   "paar": [
-    "Adorno (1971)",
-    "Bildung muss zur Reflexion befähigen und das Nicht‑Mitmachen ermöglichen"
-   ]
-  },
-  {
-   "id": "sb2-v5-k07",
-   "vl": 5,
-   "vorne": "Horkheimer",
-   "hinten": "Bildung ist ein transformativer Prozess, der durch Auseinandersetzung mit der Sache entsteht",
-   "folie": 18
+   "vorne": "Was bewirken **koloniale Wissensordnungen**?",
+   "hinten": "Sie ordnen Sprachen und Kulturen hierarchisch und machen indigene Wissensformen unsichtbar.",
+   "folie": 15
   },
   {
    "id": "sb2-v5-k08",
    "vl": 5,
-   "vorne": "MURMELGRUPPE",
+   "vorne": "Was ist eine **Murmelgruppe**?",
    "hinten": "Kurzzeitige Diskussionsphase in Kleingruppen zu einer Leitfrage",
    "folie": 7
   },
@@ -98,69 +165,6 @@
    "vorne": "Handzeichen (F14)",
    "hinten": "Methode, um Zustimmung zu einer Position zu zeigen",
    "folie": 14
-  },
-  {
-   "id": "sb2-v5-k10",
-   "vl": 5,
-   "vorne": "Sozialisation (F24)",
-   "hinten": "Prozess, durch den Kinder zu Schüler*innen und zu bestimmten Bildungssubjekten werden",
-   "folie": 24
-  },
-  {
-   "id": "sb2-v5-k11",
-   "vl": 5,
-   "vorne": "Bildungsideal (F15)",
-   "hinten": "Universelles Subjekt, das historisch europäisch, männlich, bürgerlich konzipiert ist",
-   "folie": 15
-  },
-  {
-   "id": "sb2-v5-k12",
-   "vl": 5,
-   "vorne": "Selbstoptimierung (F18)",
-   "hinten": "Bildung, die nur auf persönliche Leistungssteigerung abzielt, wird von Horkheimer kritisiert",
-   "folie": 18
-  },
-  {
-   "id": "sb2-v5-k13",
-   "vl": 5,
-   "vorne": "Reflexion (F17)",
-   "hinten": "Kritische Selbst‑ und Welterkenntnis, die Handeln ohne Anpassung ermöglicht",
-   "folie": 17
-  },
-  {
-   "id": "sb2-v5-k14",
-   "vl": 5,
-   "vorne": "Koloniale Wissensordnungen (F15)",
-   "hinten": "Hierarchisierung von Sprachen und Kulturen, die indigene Wissensformen unsichtbar macht",
-   "folie": 15
-  },
-  {
-   "id": "sb2-v5-k15",
-   "vl": 5,
-   "vorne": "Bildungsgegenstand (F9)",
-   "hinten": "Ein Ergebnis von Bildung ist die Veränderung des Selbst, nicht nur Wissenserwerb",
-   "folie": 9
-  },
-  {
-   "id": "sb2-v5-k16",
-   "vl": 5,
-   "vorne": "Humboldts Selbstzweck (F11)",
-   "hinten": "Bildung ist kein Mittel zum Zweck, sondern ein Selbstzweck",
-   "folie": 11
-  },
-  {
-   "id": "sb2-v5-k17",
-   "vl": 5,
-   "vorne": "Migrationsgesellschaft (F24)",
-   "hinten": "Gesellschaft, in der unterschiedliche Biographien und Sprachen aufeinandertreffen",
-   "folie": 24
-  },
-  {
-   "id": "sb2-v5-k18",
-   "vl": 5,
-   "vorne": "Bildungs‑Kritik (F16)",
-   "hinten": "Kritische Theorie verbindet Bildung mit gesellschaftlicher Verantwortung",
-   "folie": 16
   }
  ],
  "fragen": [

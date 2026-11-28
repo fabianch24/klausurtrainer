@@ -30,6 +30,8 @@ const roh = (k = 10, f = 8, a = 6) => ({ titel: "Morphologie I", recap: "### Mor
   reihen: [{ frage: "Reihenfolge?", schritte: ["eins", "zwei", "drei"], erklaerung: "So.", folie: "9" }, { frage: "Zu kurz", schritte: ["a", "b"], erklaerung: "x", folie: 2 }] });
 const fw1 = V.baueEinheit(roh(), { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
 ok(fw1.genug && fw1.einheit.karten.length === 10 && fw1.einheit.karten[0].id === "fw1-v6-k01" && fw1.einheit.karten[0].paar && !fw1.einheit.karten[7].paar, "Karten mit IDs und Zuordnungspaaren");
+const mitPaar = V.baueEinheit({ ...roh(), karten: [{ vorne: "Was bedeutet **Schwung** in der Klassenführung nach Kounin?", hinten: "Eine Dynamik, die den Unterricht am Laufen hält.", folie: "3", paar: ["**Schwung**", "Dynamik, die den Unterricht trägt"] }, ...roh().karten] }, { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
+ok(mitPaar.einheit.karten[0].paar.join("|") === "Schwung|Dynamik, die den Unterricht trägt", "Zuordnungspaar als eigener Begriff, wenn die Vorderseite eine Frage ist (5.46)");
 ok(fw1.einheit.fragen[0].antworten.length === 5 && fw1.einheit.fragen[0].mehrfach && fw1.einheit.fragen[1].richtig.join() === "0" && fw1.einheit.fragen[0].folie === "5–6", "Fragen: richtige Antworten zuerst, mehrere erlaubt (Sprachwissenschaft)");
 ok(fw1.einheit.reihen.length === 1 && fw1.weg.some((w) => /Reihenfolge: Zu kurz/.test(w)), "Kaputte Reihenfolge wird verworfen");
 // Nur Stoff, nicht die Veranstaltung (ab 5.27)

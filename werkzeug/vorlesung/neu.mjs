@@ -181,7 +181,10 @@ export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
     if (!vorne || !hinten || f == null) { weg.push("Karte: " + (vorne || "leer")); continue; }
     if (ueberVorlesung(vorne)) { weg.push("Über die Vorlesung: " + vorne.slice(0, 60)); continue; }
     const d = { id: id("k" + zwei(karten.length + 1)), vl: nr, vorne, hinten, folie: f };
-    if (k.paar && ohneMarkdown(vorne).length <= 40 && ohneMarkdown(hinten).length <= 90) d.paar = [ohneMarkdown(vorne), ohneMarkdown(hinten)];
+    // Zuordnungspaar (ab 5.46): ["Begriff", "kurze Bedeutung"], weil die Vorderseite jetzt eine Frage ist. Alt: true, wenn beide Seiten kurz sind
+    const pa = Array.isArray(k.paar) && k.paar.length === 2 ? [ohneMarkdown(text(k.paar[0], 40)), ohneMarkdown(text(k.paar[1], 90))] : null;
+    if (pa && pa[0] && pa[1]) d.paar = pa;
+    else if (k.paar === true && ohneMarkdown(vorne).length <= 40 && ohneMarkdown(hinten).length <= 90) d.paar = [ohneMarkdown(vorne), ohneMarkdown(hinten)];
     karten.push(d);
   }
   const erlaubt = Array.isArray(format.optionen) && format.optionen.length ? format.optionen : [4, 5, 6];
@@ -252,6 +255,7 @@ Regeln:
 6. Fachbegriffe genau wie auf den Folien. Mehrdeutige Begriffe auseinanderhalten (Wort: Wortform, syntaktisches Wort, Lexem; Laut: Phon, Phonem; Buchstabe: Graph, Graphem).
 7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Jede andere Abkürzung beim ersten Auftreten in jeder Karte, Frage, Aussage und im Überblick ausschreiben, z. B. „IGLU (Internationale Grundschul-Lese-Untersuchung)“; steht die Langform nicht auf den Folien, die Abkürzung nur benutzen, wenn sie allgemein bekannt ist. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
 8. Nur Stoff, nicht die Veranstaltung: keine Karten, Fragen oder Reihenfolgen zu Aufbau, Gliederung oder Ablauf der Vorlesung, zu Handzeichen, Übungen, Spielen oder Aufgaben in der Sitzung, zu Terminen oder Organisation. Das kann man ohne die Folie nicht wissen, und es hat nichts mit dem Beruf zu tun. Keine Foliennummern in Fragen, Karten und Aussagen (die Folie steht nur im Feld "folie").
+9. Karten (Fabians Regeln vom 28.11.2026): Reihenfolge erst Grundbegriffe („Was ist X?“), dann Unterscheidungen, dann Modelle sowie Autorinnen und Autoren, zuletzt Zahlen, Studien und Beispiele. Die Vorderseite ist eine kurze Frage, die man ohne die Vorlesung versteht: kein nackter Begriff, keine nackte Nummer, kein Kürzel ohne Zusammenhang (gut: „Was bedeutet **Schwung** in der Klassenführung nach Kounin?“). Die Rückseite beginnt mit der einfachen Antwort, danach folgt der Fachbegriff.
 Gib NUR ein JSON-Objekt zurück.`;
 
 function erzeugenAuftrag(modul, nr, titel, folien) {
@@ -266,11 +270,11 @@ Antworte mit genau diesem JSON:
 {"titel": "Thema der Vorlesung, 1 bis 4 Wörter",
  "datum": "Datum der Sitzung, falls auf den Folien, sonst leer",
  "recap": "Überblick in Markdown (siehe unten)",
- "karten": [{"vorne": "Begriff oder kurze Frage", "hinten": "Definition oder Antwort, knapp", "folie": "12", "paar": true}],
+ "karten": [{"vorne": "kurze Frage, ohne die Vorlesung verständlich", "hinten": "einfache Antwort, dann der Fachbegriff, knapp", "folie": "12", "paar": ["Begriff", "kurze Bedeutung"]}],
  "fragen": [{"stufe": 3, "frage": "…", "richtig": ["…"], "falsch": ["…", "…", "…"], "erklaerung": "…", "folie": "12-14"}],
  "aussagen": [{"text": "…", "wahr": false, "erklaerung": "…", "folie": "7"}],
  "reihen": [{"frage": "In welcher Reihenfolge …?", "schritte": ["…", "…", "…"], "erklaerung": "…", "folie": "20"}]}
-Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": true, nur wenn Vorder- und Rückseite kurz sind), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3), 10 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
+Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": Begriff höchstens 40 Zeichen, Bedeutung höchstens 90 Zeichen, sonst "paar" weglassen), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3), 10 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
 
 Überblick ("recap"): 4 bis 7 Abschnitte, jeder beginnt mit "### Überschrift". Listen mit "- ", **fett** für Fachbegriffe, Tabellen mit | Spalte | Spalte |. Folienangaben im Text als (F12) oder (F12–14).
 Dazu 2 bis 4 Grafiken, genau in dieser Form (Zeilen ohne Einrückung, außer beim Baum):

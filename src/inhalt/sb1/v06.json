@@ -17,141 +17,141 @@
  "recap": "### Grundlagen der Inklusion\nInklusion beschreibt als **soziologischer Begriff** eine Gesellschaft, in der jeder Mensch unabhängig von Merkmalen wie Geschlecht, Herkunft oder Behinderung gleichberechtigt teilhaben kann (F10). Die **UN-Behindertenrechtskonvention** (UN-BRK), 2009 in Deutschland ratifiziert, verankert das Recht auf inklusive Bildung gesetzlich (F13). Die Argumentation stützt sich auf menschenrechtliche, demokratische, bildungsökonomische und pädagogisch-psychologische Grundlagen (F14).\n\n:::vergleich Integration vs. Inklusion (F25)\n# Integration nach Hinz (2002)\n- Individuumsorientiert (Eingliederung einzelner Kinder)\n- Zwei-Gruppen-Theorie\n- Spezielle Förderpläne und Ressourcen für Kinder mit SPF\n# Inklusion nach Hinz (2002)\n- Systemorientiert (Leben und Lernen aller Kinder)\n- Theorie einer heterogenen Gruppe\n- Umfassende Ressourcen für die gesamte Schule\n:::\n\n### Adaptivität und Umsetzung im Unterricht\nAdaptiver Unterricht verknüpft **Makroebene** (Unterrichtsplanung, Gruppierung) und **Mikroebene** (spontane Interaktionen, Scaffolding) (F6). Das Kontinuum reicht von hoher Strukturierung bei geringen Voraussetzungen bis zu selbstregulativem Lernen bei hohen Voraussetzungen (F5).\n\n:::matrix Adaptivität von Unterricht (F5-6)\n | Hohe Strukturierung | Geringe Strukturierung\nLernumgebung | Direkte Instruktion, Kognitives Strategietraining | Entdeckendes Lernen, Selbstregulative Fähigkeiten\nVoraussetzung | Geringere individuelle Ausprägung | Höhere individuelle Ausprägung\n:::\n\n### Effekte inklusiver Beschulung\nEmpirische Befunde zeigen, dass Schülerinnen und Schüler mit **sonderpädagogischem Förderbedarf** (SPF) an allgemeinen Schulen höhere Leistungen erzielen (Lernvorsprung ca. 0,5 bis 1 Schuljahr) (F42). Eine Meta-Analyse von Szumski et al. (2017) belegt zudem, dass sich inklusiver Unterricht nicht negativ, sondern schwach positiv auf die Leistung von Kindern ohne SPF auswirkt (F43).",
  "karten": [
   {
-   "id": "sb1-v6-k01",
-   "vl": 6,
-   "vorne": "Aptitudes (ATI-Forschung)",
-   "hinten": "Individuelle Voraussetzungen wie kognitive Grundfähigkeit, Ängstlichkeit, Motivation und Vorwissen.",
-   "folie": 4
-  },
-  {
-   "id": "sb1-v6-k02",
-   "vl": 6,
-   "vorne": "Treatments (ATI-Forschung)",
-   "hinten": "Lernumgebungen mit unterschiedlichen Ausprägungen (z. B. offen/strukturiert, hohe/niedrige Schwierigkeit).",
-   "folie": 4
-  },
-  {
-   "id": "sb1-v6-k03",
-   "vl": 6,
-   "vorne": "Makroebene der Adaptivität",
-   "hinten": "Maßnahmen auf Klassenebene, Curriculumanpassung, Gruppierungen und Unterrichtsplanung.",
-   "folie": 6,
-   "paar": [
-    "Makroebene der Adaptivität",
-    "Maßnahmen auf Klassenebene, Curriculumanpassung, Gruppierungen und Unterrichtsplanung."
-   ]
-  },
-  {
-   "id": "sb1-v6-k04",
-   "vl": 6,
-   "vorne": "Mikroebene der Adaptivität",
-   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und Impulse.",
-   "folie": 6
-  },
-  {
    "id": "sb1-v6-k05",
    "vl": 6,
-   "vorne": "Inklusion (soziologischer Begriff)",
+   "vorne": "Was meint **Inklusion** als soziologischer Begriff?",
    "hinten": "Konzept einer Gesellschaft, in der jeder Mensch akzeptiert wird und selbstbestimmt teilhaben kann.",
    "folie": 10
   },
   {
-   "id": "sb1-v6-k06",
-   "vl": 6,
-   "vorne": "Egalitäre Differenz (Prengel, 2019)",
-   "hinten": "Gleichheit und Differenz bedingen sich wechselseitig, um Gleichschaltung oder Hierarchie zu vermeiden.",
-   "folie": 15
-  },
-  {
-   "id": "sb1-v6-k07",
-   "vl": 6,
-   "vorne": "Impairment (WHO)",
-   "hinten": "Mängel oder Abnormitäten der anatomischen, psychischen oder physiologischen Funktionen/Strukturen.",
-   "folie": 16
-  },
-  {
-   "id": "sb1-v6-k08",
-   "vl": 6,
-   "vorne": "Activity (WHO)",
-   "hinten": "Aufgabenbewältigung bzw. deren Einschränkung.",
-   "folie": 16,
-   "paar": [
-    "Activity (WHO)",
-    "Aufgabenbewältigung bzw. deren Einschränkung."
-   ]
-  },
-  {
-   "id": "sb1-v6-k09",
-   "vl": 6,
-   "vorne": "Participation (WHO)",
-   "hinten": "Teilhabe am gesellschaftlichen Leben bzw. soziale Nachteile durch gesellschaftliche Barrieren.",
-   "folie": 16
-  },
-  {
    "id": "sb1-v6-k10",
    "vl": 6,
-   "vorne": "Bio-psycho-sozialer Behinderungsbegriff",
+   "vorne": "Was meint der **bio-psycho-soziale** Behinderungsbegriff?",
    "hinten": "Mehrdimensionales Phänomen aus der Interaktion zwischen Mensch und Umwelt.",
    "folie": 16
   },
   {
    "id": "sb1-v6-k11",
    "vl": 6,
-   "vorne": "Sonderpädagogischer Förderbedarf (KMK 1994)",
-   "hinten": "Vorliegend, wenn Kinder in allgemeinen Schulen ohne sonderpädagogische Hilfe nicht hinreichend gefördert werden können.",
+   "vorne": "Wann liegt laut Kultusministerkonferenz (KMK, 1994) ein **sonderpädagogischer Förderbedarf** vor?",
+   "hinten": "Wenn Kinder in allgemeinen Schulen ohne sonderpädagogische Hilfe nicht hinreichend gefördert werden können.",
    "folie": 17
-  },
-  {
-   "id": "sb1-v6-k12",
-   "vl": 6,
-   "vorne": "Häufigster Förderschwerpunkt in Deutschland",
-   "hinten": "Förderschwerpunkt Lernen mit ca. 40 % aller Förderbedarfe.",
-   "folie": 18
   },
   {
    "id": "sb1-v6-k13",
    "vl": 6,
-   "vorne": "Etikettierungs-Ressourcen-Dilemma",
+   "vorne": "Was ist das **Etikettierungs-Ressourcen-Dilemma**?",
    "hinten": "Zuweisung von Schulressourcen erfordert Klassifikation/Etikettierung, was Druck auf Schulen erhöht.",
    "folie": 20
   },
   {
+   "id": "sb1-v6-k07",
+   "vl": 6,
+   "vorne": "Was bezeichnet die Weltgesundheitsorganisation (WHO) als **Impairment**?",
+   "hinten": "Mängel oder Abnormitäten der anatomischen, psychischen oder physiologischen Funktionen/Strukturen.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-k08",
+   "vl": 6,
+   "vorne": "Was bezeichnet die WHO als **Activity**?",
+   "hinten": "Aufgabenbewältigung bzw. deren Einschränkung.",
+   "folie": 16,
+   "paar": [
+    "Activity (WHO)",
+    "Aufgaben bewältigen"
+   ]
+  },
+  {
+   "id": "sb1-v6-k09",
+   "vl": 6,
+   "vorne": "Was bezeichnet die WHO als **Participation**?",
+   "hinten": "Teilhabe am gesellschaftlichen Leben bzw. soziale Nachteile durch gesellschaftliche Barrieren.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-k01",
+   "vl": 6,
+   "vorne": "Was sind **Aptitudes** in der ATI-Forschung (Aptitude-Treatment-Interaction)?",
+   "hinten": "Individuelle Voraussetzungen wie kognitive Grundfähigkeit, Ängstlichkeit, Motivation und Vorwissen.",
+   "folie": 4
+  },
+  {
+   "id": "sb1-v6-k02",
+   "vl": 6,
+   "vorne": "Was sind **Treatments** in der ATI-Forschung?",
+   "hinten": "Lernumgebungen mit unterschiedlichen Ausprägungen (z. B. offen/strukturiert, hohe/niedrige Schwierigkeit).",
+   "folie": 4
+  },
+  {
+   "id": "sb1-v6-k03",
+   "vl": 6,
+   "vorne": "Was ist die **Makroebene** der Adaptivität?",
+   "hinten": "Maßnahmen auf Klassenebene, Curriculumanpassung, Gruppierungen und Unterrichtsplanung.",
+   "folie": 6,
+   "paar": [
+    "Makroebene",
+    "Anpassung auf Klassenebene"
+   ]
+  },
+  {
+   "id": "sb1-v6-k04",
+   "vl": 6,
+   "vorne": "Was ist die **Mikroebene** der Adaptivität?",
+   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und Impulse.",
+   "folie": 6
+  },
+  {
+   "id": "sb1-v6-k06",
+   "vl": 6,
+   "vorne": "Was meint Prengel (2019) mit **egalitärer Differenz**?",
+   "hinten": "Gleichheit und Differenz bedingen sich wechselseitig, um Gleichschaltung oder Hierarchie zu vermeiden.",
+   "folie": 15
+  },
+  {
    "id": "sb1-v6-k14",
    "vl": 6,
-   "vorne": "Förderquote",
-   "hinten": "7,6 % aller Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf.",
+   "vorne": "Was gibt die **Förderquote** an?",
+   "hinten": "Den Anteil aller Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf (7,6 %).",
    "folie": 33,
    "paar": [
     "Förderquote",
-    "7,6 % aller Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf."
+    "alle mit Förderbedarf (7,6 %)"
    ]
   },
   {
    "id": "sb1-v6-k15",
    "vl": 6,
-   "vorne": "Exklusionsquote",
-   "hinten": "Anteil der Kinder mit Förderbedarf an Förderschulen gemessen an allen Schülerinnen und Schülern (4,2 %).",
+   "vorne": "Was gibt die **Exklusionsquote** an?",
+   "hinten": "Den Anteil der Kinder mit Förderbedarf an Förderschulen, gemessen an allen Schülerinnen und Schülern (4,2 %).",
    "folie": 33
   },
   {
    "id": "sb1-v6-k16",
    "vl": 6,
-   "vorne": "Inklusionsquote",
-   "hinten": "Anteil der Kinder mit Förderbedarf an allgemeinen Schulen gemessen an allen Schülerinnen und Schülern (3,4 %).",
+   "vorne": "Was gibt die **Inklusionsquote** an?",
+   "hinten": "Den Anteil der Kinder mit Förderbedarf an allgemeinen Schulen, gemessen an allen Schülerinnen und Schülern (3,4 %).",
    "folie": 33
   },
   {
    "id": "sb1-v6-k17",
    "vl": 6,
-   "vorne": "Anteil inklusiv beschulter Kinder mit SPF",
-   "hinten": "44 % der Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf (KMK 2026).",
+   "vorne": "Wie viele Kinder mit sonderpädagogischem Förderbedarf (SPF) lernen inklusiv an allgemeinen Schulen?",
+   "hinten": "44 % der Schülerinnen und Schüler mit Förderbedarf (KMK, 2026).",
    "folie": 33
+  },
+  {
+   "id": "sb1-v6-k12",
+   "vl": 6,
+   "vorne": "Welcher Förderschwerpunkt ist in Deutschland am häufigsten?",
+   "hinten": "Förderschwerpunkt Lernen mit ca. 40 % aller Förderbedarfe.",
+   "folie": 18
   },
   {
    "id": "sb1-v6-k18",
    "vl": 6,
-   "vorne": "Leistungsvorsprung durch Inklusion bei SPF",
-   "hinten": "Kinder mit SPF an allgemeinen Schulen haben ca. 0,5 bis 1 Schuljahr Vorsprung gegenüber Förderschulen.",
+   "vorne": "Welchen Leistungsvorsprung haben Kinder mit SPF an allgemeinen Schulen gegenüber Kindern an Förderschulen?",
+   "hinten": "Etwa 0,5 bis 1 Schuljahr.",
    "folie": 42
   }
  ],

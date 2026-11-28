@@ -17,67 +17,11 @@
  "recap": "### Begriffsklärungen und Sozialisation\nSozialisationsprozesse beim Lesen lassen sich in **Mediensozialisation**, **literarische Sozialisation** und **Lesesozialisation** unterteilen (F4). Instanzen der Sozialisation wirken auf drei Ebenen:\n- **Makro-Ebene**: Gesellschaftliche Normen (F13)\n- **Meso-Ebene**: Familie, Peer group, Schule, Klasse, Geschlecht (F13)\n- **Mikro-Ebene**: Individuum (F13)\n\n### Klassenspezifische und geschlechtsspezifische Aspekte\nNach Pierre Bourdieu (1979) existieren vier Kapitalien: ökonomisches, soziales, kulturelles und symbolisches Kapital (F14). Die Weitergabe inkorporierten kulturellen Kapitals als **Habitus** gilt als verschleierte Form erblicher Übertragung (F14). Geschlechterdifferenzen zeigen sich in Lesequantität, Stoffauswahl und Modus (F16).\n\n:::vergleich Lesesozialisation und Bourdieu (F13–14)\n# Kapazitäten / Instanzen\n- Makro-, Meso-, Mikro-Ebene\n- Kapitalformen nach Bourdieu\n# Auswirkung auf das Lesen\n- Ungleiche Chancen auf beiläufigen Erwerb\n- Verschleierung durch Habitus-Übertragung\n:::\n\n### Lesemotivation und Erwartungs-Wert-Modell\nDas Erwartungs-Wert-Modell von Möller/Schiefele (2004) unterscheidet kognitive, motivationale und Umweltfaktoren (F24). Der **Engelskreis** verbindet Selbstkonzept, Lesenwollen, Viellesen und Lesenkönnen (F25).\n\n:::baum Erwartungs-Wert-Modell (F24)\nLesemotivation\n  Intrinsisch :: gegenstands- und tätigkeitsbezogen\n  Extrinsisch :: sozialer Vergleich, Anerkennung, äußerer Druck, Noten\n:::\n\n### Leseanimation und Vielleseverfahren\n**Leseanimationsverfahren** werben für das Lesen, beinhalten aber kein faktisches Lesen (F21). Sie bergen das Risiko eines naiven Motivationsverständnisses (F22). **Vielleseverfahren** wie SSR (Sustained Silent Reading) beinhalten freie Lektüre bei minimaler Kontrolle (F32), zeigen bei 12–13-jährigen schwachen Lesenden jedoch keine messbaren Effekte auf Leseflüssigkeit im Vergleich zu Lautleseverfahren (F33).",
  "karten": [
   {
-   "id": "fd1-v6-k01",
-   "vl": 6,
-   "vorne": "Welche vier Kapitalformen unterscheidet Bourdieu (1979)?",
-   "hinten": "Ökonomisches, soziales, kulturelles und symbolisches Kapital.",
-   "folie": 14
-  },
-  {
-   "id": "fd1-v6-k02",
-   "vl": 6,
-   "vorne": "Was ist das Grundproblem von Leseanimationsverfahren?",
-   "hinten": "Es wird für das Lesen geworben, aber nicht faktisch gelesen.",
-   "folie": 21
-  },
-  {
-   "id": "fd1-v6-k03",
-   "vl": 6,
-   "vorne": "Welche Komponenten bilden den „Engelskreis“ des Lesens?",
-   "hinten": "Selbstkonzept Leser/-in -> Lesenwollen -> Viellesen -> Lesenkönnen.",
-   "folie": 25
-  },
-  {
-   "id": "fd1-v6-k04",
-   "vl": 6,
-   "vorne": "Was bedeutet SSR im Kontext der Vielleseverfahren?",
-   "hinten": "Sustained Silent Reading (stille Lesezeiten).",
-   "folie": 29
-  },
-  {
-   "id": "fd1-v6-k05",
-   "vl": 6,
-   "vorne": "Welche Wirkung zeigt SSR bei 12-13-jährigen schwachen Lesern?",
-   "hinten": "Keine messbaren Effekte auf Leseflüssigkeit, Motivation und Textverstehen.",
-   "folie": 33
-  },
-  {
    "id": "fd1-v6-k06",
    "vl": 6,
-   "vorne": "Was bezeichnet die primäre literarische Initiation?",
-   "hinten": "Erste Erfahrungen ab ca. 1 Jahr mit Vorlesen, Sprachspielen und Hörkassetten.",
+   "vorne": "Was ist die **primäre literarische Initiation**?",
+   "hinten": "Erste Erfahrungen mit Literatur ab etwa einem Jahr, mit Vorlesen, Sprachspielen und Hörkassetten.",
    "folie": 12
-  },
-  {
-   "id": "fd1-v6-k07",
-   "vl": 6,
-   "vorne": "Auf welcher Ebene liegen Familie und Schule nach dem Instanzenmodell?",
-   "hinten": "Auf der Meso-Ebene.",
-   "folie": 13
-  },
-  {
-   "id": "fd1-v6-k08",
-   "vl": 6,
-   "vorne": "Welche Formen der Lesemotivation unterscheidet das Modell von Möller/Schiefele?",
-   "hinten": "Intrinsische (gegenstands-/tätigkeitsbezogen) und extrinsische Lesemotivation (sozialer Vergleich, Anerkennung, Noten).",
-   "folie": 24
-  },
-  {
-   "id": "fd1-v6-k09",
-   "vl": 6,
-   "vorne": "Welchen Effekt hat ANTOLIN laut der Studie von Meier (2019) bei 60 % der Befragten?",
-   "hinten": "Keine Veränderung der intrinsischen Lesemotivation.",
-   "folie": 31
   },
   {
    "id": "fd1-v6-k10",
@@ -87,6 +31,62 @@
    "folie": 29
   },
   {
+   "id": "fd1-v6-k04",
+   "vl": 6,
+   "vorne": "Was ist **Sustained Silent Reading** (SSR)?",
+   "hinten": "Ein Vielleseverfahren mit stillen Lesezeiten.",
+   "folie": 29
+  },
+  {
+   "id": "fd1-v6-k02",
+   "vl": 6,
+   "vorne": "Was ist das Grundproblem von Leseanimationsverfahren?",
+   "hinten": "Es wird für das Lesen geworben, aber nicht faktisch gelesen.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-k01",
+   "vl": 6,
+   "vorne": "Welche vier Kapitalformen unterscheidet Bourdieu (1979)?",
+   "hinten": "Ökonomisches, soziales, kulturelles und symbolisches Kapital.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-k07",
+   "vl": 6,
+   "vorne": "Auf welcher Ebene der Lesesozialisationsinstanzen liegen Familie und Schule?",
+   "hinten": "Auf der Meso-Ebene.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-k14",
+   "vl": 6,
+   "vorne": "Auf welcher Ebene der Lesesozialisationsinstanzen liegen die gesellschaftlichen Normen?",
+   "hinten": "Auf der Makro-Ebene.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-k03",
+   "vl": 6,
+   "vorne": "Welche Komponenten bilden den „Engelskreis“ des Lesens?",
+   "hinten": "Selbstkonzept als Leserin oder Leser → Lesenwollen → Viellesen → Lesenkönnen.",
+   "folie": 25
+  },
+  {
+   "id": "fd1-v6-k08",
+   "vl": 6,
+   "vorne": "Welche Formen der Lesemotivation unterscheidet das Erwartungs-Wert-Modell von Möller und Schiefele (2004)?",
+   "hinten": "Intrinsische (gegenstands-/tätigkeitsbezogen) und extrinsische Lesemotivation (sozialer Vergleich, Anerkennung, Noten).",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-k15",
+   "vl": 6,
+   "vorne": "Welche Wert-Komponenten nennt das Erwartungs-Wert-Modell der Lesemotivation von Möller und Schiefele (2004)?",
+   "hinten": "Vergnügen, Wichtigkeit, Nützlichkeit und Kosten.",
+   "folie": 24
+  },
+  {
    "id": "fd1-v6-k11",
    "vl": 6,
    "vorne": "In welchem Alter verortet Graf (2004) die kindliche Viellesephase?",
@@ -94,32 +94,32 @@
    "folie": 12
   },
   {
-   "id": "fd1-v6-k12",
-   "vl": 6,
-   "vorne": "Was passiert laut Meier (2019) bei lehrerseitiger Kontrolle bei ANTOLIN?",
-   "hinten": "Die Genussorientierung wird durch Leistungsorientierung überlagert.",
-   "folie": 31
-  },
-  {
    "id": "fd1-v6-k13",
    "vl": 6,
-   "vorne": "Welche Typen nennt die Typologie des Leseverhaltens im SSR nach Kelley/Claussen-Grace?",
+   "vorne": "Welche Lesertypen beim Sustained Silent Reading unterscheiden Kelley und Clausen-Grace (2010)?",
    "hinten": "Bücherwürmer, Genre-Leser, Unmotivierte, Sachtext-Leser, Folgsame, Möchtegern-, Überforderte und Als-ob-Leser.",
    "folie": 34
   },
   {
-   "id": "fd1-v6-k14",
+   "id": "fd1-v6-k05",
    "vl": 6,
-   "vorne": "Auf welcher Ebene finden gesellschaftliche Normen im Instanzenmodell Anwendung?",
-   "hinten": "Auf der Makro-Ebene.",
-   "folie": 13
+   "vorne": "Welche Wirkung zeigt Sustained Silent Reading (SSR) bei schwachen Lesern im Alter von 12 bis 13 Jahren?",
+   "hinten": "Keine messbaren Effekte auf Leseflüssigkeit, Motivation und Textverstehen.",
+   "folie": 33
   },
   {
-   "id": "fd1-v6-k15",
+   "id": "fd1-v6-k09",
    "vl": 6,
-   "vorne": "Wie lauten die beiden Hauptfaktoren im Wert-Bereich des Modells von Möller/Schiefele?",
-   "hinten": "Vergnügen, Wichtigkeit, Nützlichkeit und Kosten.",
-   "folie": 24
+   "vorne": "Wie wirkt das Leseportal **Antolin** laut Meier (2019) bei 60 % der Befragten auf die intrinsische Lesemotivation?",
+   "hinten": "Sie verändert sich nicht.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-k12",
+   "vl": 6,
+   "vorne": "Was passiert laut Meier (2019), wenn Lehrkräfte die Arbeit mit Antolin kontrollieren?",
+   "hinten": "Die Genussorientierung wird von Leistungsorientierung überlagert.",
+   "folie": 31
   }
  ],
  "fragen": [

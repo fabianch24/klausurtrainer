@@ -18,9 +18,16 @@
   {
    "id": "fw1-v7-k01",
    "vl": 7,
-   "vorne": "Was ist Derivation?",
-   "hinten": "Bildung neuer Lexikoneinträge (Lemmata) durch Affixe.",
+   "vorne": "Was ist **Derivation**?",
+   "hinten": "Die Bildung neuer Lexikoneinträge (Lemmata) mit Affixen.",
    "folie": 16
+  },
+  {
+   "id": "fw1-v7-k03",
+   "vl": 7,
+   "vorne": "Was ist **Konversion**?",
+   "hinten": "Änderung der Wortart ohne Verwendung eines Derivationsaffixes.",
+   "folie": 29
   },
   {
    "id": "fw1-v7-k02",
@@ -30,154 +37,147 @@
    "folie": 16
   },
   {
-   "id": "fw1-v7-k03",
-   "vl": 7,
-   "vorne": "Was ist Konversion?",
-   "hinten": "Änderung der Wortart ohne Verwendung eines Derivationsaffixes.",
-   "folie": 29
-  },
-  {
    "id": "fw1-v7-k04",
    "vl": 7,
-   "vorne": "Deverbativum",
+   "vorne": "Was ist ein **Deverbativum**?",
    "hinten": "Ein Wort, das von einem Verb abgeleitet ist.",
    "folie": 19,
    "paar": [
     "Deverbativum",
-    "Ein Wort, das von einem Verb abgeleitet ist."
+    "vom Verb abgeleitet"
    ]
   },
   {
    "id": "fw1-v7-k05",
    "vl": 7,
-   "vorne": "Deadjektivum",
+   "vorne": "Was ist ein **Deadjektivum**?",
    "hinten": "Ein Wort, das von einem Adjektiv abgeleitet ist.",
    "folie": 19,
    "paar": [
     "Deadjektivum",
-    "Ein Wort, das von einem Adjektiv abgeleitet ist."
+    "vom Adjektiv abgeleitet"
    ]
-  },
-  {
-   "id": "fw1-v7-k06",
-   "vl": 7,
-   "vorne": "Phonologische Regel für -heit / -keit",
-   "hinten": "betonte Silbe + -heit; unbetonte Silbe + -keit.",
-   "folie": 23
-  },
-  {
-   "id": "fw1-v7-k07",
-   "vl": 7,
-   "vorne": "Lexikalische Blockierung",
-   "hinten": "Ein bereits vorhandenes Lemma verhindert eine neue morphologische Ableitung desselben Inhalts.",
-   "folie": 26
   },
   {
    "id": "fw1-v7-k08",
    "vl": 7,
-   "vorne": "Kopf (Morphologie)",
-   "hinten": "Teil eines Wortbildungsprodukts, der dessen grammatische Eigenschaften bestimmt.",
-   "folie": 48
-  },
-  {
-   "id": "fw1-v7-k09",
-   "vl": 7,
-   "vorne": "Right-Hand-Head-Rule",
-   "hinten": "Im Deutschen steht der Kopf bei Wortbildungen immer rechts.",
-   "folie": 48,
-   "paar": [
-    "Right-Hand-Head-Rule",
-    "Im Deutschen steht der Kopf bei Wortbildungen immer rechts."
-   ]
-  },
-  {
-   "id": "fw1-v7-k10",
-   "vl": 7,
-   "vorne": "Projektion (Morphologie)",
-   "hinten": "Das gesamte Wortbildungsprodukt, auf das die Merkmale des Kopfes übertragen werden.",
+   "vorne": "Was ist der **Kopf** eines Wortbildungsprodukts?",
+   "hinten": "Der Teil, der die grammatischen Eigenschaften des ganzen Wortes bestimmt.",
    "folie": 48
   },
   {
    "id": "fw1-v7-k11",
    "vl": 7,
-   "vorne": "Kern (Morphologie)",
-   "hinten": "Träger der Grundbedeutung eines Kompositums.",
+   "vorne": "Was ist der **Kern** eines Kompositums?",
+   "hinten": "Der Träger der Grundbedeutung.",
    "folie": 59,
    "paar": [
-    "Kern (Morphologie)",
-    "Träger der Grundbedeutung eines Kompositums."
+    "Kern",
+    "Träger der Grundbedeutung"
    ]
+  },
+  {
+   "id": "fw1-v7-k10",
+   "vl": 7,
+   "vorne": "Was ist die **Projektion** eines Wortbildungsprodukts?",
+   "hinten": "Das gesamte Wortbildungsprodukt, auf das die Merkmale des Kopfes übertragen werden.",
+   "folie": 48
   },
   {
    "id": "fw1-v7-k12",
    "vl": 7,
-   "vorne": "Endozentrisches Kompositum",
-   "hinten": "Kopf = Kern (z. B. Wildschwein).",
+   "vorne": "Was ist ein **endozentrisches** Kompositum?",
+   "hinten": "Kopf und Kern fallen zusammen (zum Beispiel Wildschwein).",
    "folie": 61,
    "paar": [
-    "Endozentrisches Kompositum",
-    "Kopf = Kern (z. B. Wildschwein)."
+    "endozentrisch",
+    "Kopf = Kern (Wildschwein)"
    ]
   },
   {
    "id": "fw1-v7-k13",
    "vl": 7,
-   "vorne": "Exozentrisches Kompositum",
-   "hinten": "Kernloses Kompositum (z. B. Grünschnabel).",
+   "vorne": "Was ist ein **exozentrisches** Kompositum?",
+   "hinten": "Ein Kompositum ohne Kern (zum Beispiel Grünschnabel).",
    "folie": 61,
    "paar": [
-    "Exozentrisches Kompositum",
-    "Kernloses Kompositum (z. B. Grünschnabel)."
+    "exozentrisch",
+    "ohne Kern (Grünschnabel)"
    ]
   },
   {
    "id": "fw1-v7-k14",
    "vl": 7,
-   "vorne": "Determinativkompositum",
+   "vorne": "Was ist ein **Determinativkompositum**?",
    "hinten": "Zweites Element ist Kopf/Kern (Determinatum), erstes bestimmt näher (Determinans).",
    "folie": 63
   },
   {
    "id": "fw1-v7-k15",
    "vl": 7,
-   "vorne": "Rektionskompositum",
+   "vorne": "Was ist ein **Rektionskompositum**?",
    "hinten": "Erstes Glied verhält sich wie ein Objekt des zweiten Glieds.",
    "folie": 64
   },
   {
    "id": "fw1-v7-k16",
    "vl": 7,
-   "vorne": "Kopulativkompositum",
+   "vorne": "Was ist ein **Kopulativkompositum**?",
    "hinten": "Beide Bestandteile sind gleichberechtigt/nebengeordnet.",
    "folie": 65
   },
   {
    "id": "fw1-v7-k17",
    "vl": 7,
-   "vorne": "Possessivkompositum",
-   "hinten": "Immer exozentrisches Kompositum (z. B. Dummkopf).",
+   "vorne": "Was ist ein **Possessivkompositum**?",
+   "hinten": "Ein Kompositum, das immer exozentrisch ist (zum Beispiel Dummkopf).",
    "folie": 66
   },
   {
    "id": "fw1-v7-k18",
    "vl": 7,
-   "vorne": "Univerbierung",
+   "vorne": "Was ist **Univerbierung**?",
    "hinten": "Zusammenwachsen von Präposition und Nomen (z. B. aufgrund).",
    "folie": 67
   },
   {
    "id": "fw1-v7-k19",
    "vl": 7,
-   "vorne": "Amalgamierung / Kofferwort",
+   "vorne": "Was ist eine **Amalgamierung** (Kofferwort)?",
    "hinten": "Verschmelzung zweier Wörter (z. B. Brunch, Teuro).",
    "folie": 78
   },
   {
    "id": "fw1-v7-k20",
    "vl": 7,
-   "vorne": "Reduplikation",
+   "vorne": "Was ist **Reduplikation**?",
    "hinten": "Komposition von Allomorphen mit phonologischer Variation (z. B. Hickhack).",
    "folie": 79
+  },
+  {
+   "id": "fw1-v7-k09",
+   "vl": 7,
+   "vorne": "Was besagt die **Right-Hand-Head-Rule**?",
+   "hinten": "Im Deutschen steht der Kopf einer Wortbildung immer rechts.",
+   "folie": 48,
+   "paar": [
+    "Right-Hand-Head-Rule",
+    "Kopf steht rechts"
+   ]
+  },
+  {
+   "id": "fw1-v7-k07",
+   "vl": 7,
+   "vorne": "Was ist **lexikalische Blockierung**?",
+   "hinten": "Ein bereits vorhandenes Lemma verhindert eine neue morphologische Ableitung desselben Inhalts.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v7-k06",
+   "vl": 7,
+   "vorne": "Wann steht in der Wortbildung **-heit**, wann **-keit**?",
+   "hinten": "Nach einer betonten Silbe steht -heit, nach einer unbetonten -keit.",
+   "folie": 23
   }
  ],
  "fragen": [

@@ -17,89 +17,89 @@
  "recap": "### Übersicht der Sitzung\nIn Sitzung 5 wird der Themenblock **Lesekompetenz** mit den Schwerpunkten **Textverstehen von Sachtexten** und **Textverständlichkeit** abgeschlossen (F1–F3).\n\n### Textverstehen als aktive Konstruktion\nTextverstehen ist ein aktiver **Konstruktionsprozess** (F8). Das Experiment von Bransford & Johnson (1972) zeigt die Rolle des Vorwissens bzw. des Titels/Themas vor dem Lesen:\n\n:::matrix Bransford & Johnson (1972) Verstehensscores (F9)\n | Treatment | Ø-Score (von 7)\nI. | no topic (kein Thema) | 2,29\nII. | topic after (Thema danach) | 2,12\nIII. | topic before (Thema davor) | 4,50\n:::\n\nEin Thema *vor* dem Lesen verdoppelt nahezu den Verstehenswert, wogegen ein Thema *nach* dem Lesen keinen nennenswerten Vorteil bringt (F9).\n\n### Erklärungsansätze für Verstehensschwierigkeiten\nObwohl Lesestrategien nachweislich trainierbar sind, zeigten deutsche Schüler:innen bei PISA 2018 hohes Strategiewissen, aber nur durchschnittliches Textverstehen (F13). Zur Erklärung gibt es zwei Richtungen:\n- **Strategietheoretisch 1 (Miller/Seyer 1994):** Bei der ersten Nutzung neuer Strategien fällt die Leseleistung zunächst in ein **Motivationstal** (F14).\n- **Strategietheoretisch 2 (Konditionalisierung):** Strategieunterricht erzeugt oft nur **deklaratives Wissen**. Die situationsangemessene Anwendung erfordert Vorbilder (z. B. **reziprokes Lehren**) (F15).\n- **Wissenstheoretisch (Willingham & Lovette 2014):** Verstehen hängt primär vom Vorwissen ab. Strategien erzeugen ein Bewusstsein für aktive Konstruktion, ersetzen aber kein fehlendes Wissen. Gefordert wird ein **Core Curriculum** zur gezielten Wissensvermittlung (F16).\n\n:::vergleich Strategie- vs. Wissensansatz (F15–F16)\n# Strategieorientierung\n- Fokus auf kognitive/metakognitive Techniken\n- Benötigt Vorbilder (reziprokes Lehren)\n- Gefahr: Nur deklaratives Wissen ohne Anwendung\n# Wissensorientierung (Core Curriculum)\n- Fokus auf kumulativen Wissensaufbau\n- Bewusstsein für Konstruktionsarbeit schaffen\n- Strategien bringen nichts ohne Vorwissen\n:::\n\n### Befunde und Kritik am Core-Curriculum-Ansatz\nEine Längsschnittstudie von Grissmer et al. (2023) an *Core Knowledge charter schools* zeigte signifikant bessere Leseverstehensleistungen (+16 Prozentpunkte) (F17). Limitationen und Kritikpunkte betreffen den Wissenskanon, die Rolle von *lottery schools* (Elternhaus), Mobilitätshürden und die notwendige Lehrkraft-Fidelity (F18).\n\n### Dimensionen der Textverständlichkeit\nNach Sander & Rosebrock (2016) bestimmen sechs Faktoren die Verständlichkeit bzw. Schwierigkeit von Texten (F20):\n- Lesbarkeit der sprachlichen Oberfläche\n- Anforderungen an die Etablierung lokaler Kohärenz\n- Anforderungen an die Etablierung globaler Kohärenz\n- Anforderungen an die Erkennung von Superstrukturen\n- Anforderungen an die Interpretation von Darstellungsintentionen\n- Subjektive Zugänglichkeit",
  "karten": [
   {
-   "id": "fd1-v5-k01",
+   "id": "fd1-v5-k09",
    "vl": 5,
-   "vorne": "Welche Rolle spielt ein Thema vor dem Lesen laut Bransford & Johnson (1972)?",
-   "hinten": "Es steigert den Verstehensscore signifikant (4,50 vs 2,29 ohne Thema).",
-   "folie": 9
+   "vorne": "Was ist **lokale Kohärenz** beim Textverstehen?",
+   "hinten": "Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen herstellen.",
+   "folie": "4–20",
+   "paar": [
+    "lokale Kohärenz",
+    "Sätze miteinander verbinden"
+   ]
   },
   {
-   "id": "fd1-v5-k02",
+   "id": "fd1-v5-k10",
    "vl": 5,
-   "vorne": "Was beschreibt das 'Motivationstal' nach Miller & Seyer (1994)?",
-   "hinten": "Vorübergehender Abfall der Leseleistung bei erster Nutzung einer neuen Lesestrategie.",
-   "folie": 14
+   "vorne": "Was ist **globale Kohärenz** beim Textverstehen?",
+   "hinten": "Den durchgehenden Textzusammenhang herstellen und einen Gesamtsinn aufbauen.",
+   "folie": "4–20",
+   "paar": [
+    "globale Kohärenz",
+    "Gesamtsinn des Textes"
+   ]
   },
   {
-   "id": "fd1-v5-k03",
+   "id": "fd1-v5-k11",
    "vl": 5,
-   "vorne": "Was fordert die Konditionalisierungserklärung nach Strategietheorie 2?",
-   "hinten": "Vermittlung an Vorbildern (z.B. reziprokes Lehren) statt rein deklarativem Wissen.",
-   "folie": 15
+   "vorne": "Welche sechs Dimensionen der Textverständlichkeit nennen Sander und Rosebrock (2016)?",
+   "hinten": "Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen, subjektive Zugänglichkeit.",
+   "folie": 20
   },
   {
    "id": "fd1-v5-k04",
    "vl": 5,
-   "vorne": "Hauptaussage Willingham & Lovette (2014)",
+   "vorne": "Was ist die Hauptaussage von Willingham und Lovette (2014) zum Textverstehen?",
    "hinten": "Textverstehen hängt am stärksten vom vorhandenen Wissen ab, nicht von Strategien.",
    "folie": 16
   },
   {
    "id": "fd1-v5-k05",
    "vl": 5,
-   "vorne": "Kernforderung des 'Core Curriculum'-Ansatzes",
+   "vorne": "Was fordert der **Core-Curriculum-Ansatz**?",
    "hinten": "Gezielt, kumulativ und vernetzt viel Wissen vermitteln.",
    "folie": 16
   },
   {
+   "id": "fd1-v5-k08",
+   "vl": 5,
+   "vorne": "Was wird am Core-Curriculum-Ansatz kritisiert?",
+   "hinten": "Der Wissenskanon, die hohe nötige Programmtreue der Lehrkräfte (Fidelity) und mögliche Hürden bei Schulwechseln (Mobilität).",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v5-k02",
+   "vl": 5,
+   "vorne": "Was beschreibt das **Motivationstal** nach Miller und Seyer (1994)?",
+   "hinten": "Einen vorübergehenden Abfall der Leseleistung, wenn man eine neue Lesestrategie zum ersten Mal nutzt.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v5-k03",
+   "vl": 5,
+   "vorne": "Warum wenden Kinder vermittelte Lesestrategien oft nicht an, und was hilft dann?",
+   "hinten": "Die passende Auswahl und das Zusammenspiel der Strategien gelingen nicht spontan. Sie müssen an Vorbildern gelernt werden, zum Beispiel im reziproken Lehren (Konditionalisierung).",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-k01",
+   "vl": 5,
+   "vorne": "Was bewirkt es laut Bransford und Johnson (1972), wenn man vor dem Lesen das Thema eines Textes kennt?",
+   "hinten": "Das Verstehen steigt deutlich (Verstehenswert 4,50 statt 2,29 ohne Thema).",
+   "folie": 9
+  },
+  {
    "id": "fd1-v5-k06",
    "vl": 5,
-   "vorne": "Studie Grissmer et al. (2023): Stichprobengröße",
-   "hinten": "N = 2310 Schülerinnen und Schüler an 9 Core Knowledge charter schools.",
+   "vorne": "Wie viele Kinder untersuchten Grissmer et al. (2023) in ihrer Studie zum Core-Knowledge-Ansatz?",
+   "hinten": "2310 Schülerinnen und Schüler an 9 Core-Knowledge-Charter-Schools.",
    "folie": 17
   },
   {
    "id": "fd1-v5-k07",
    "vl": 5,
-   "vorne": "Ergebnis Grissmer et al. (2023)",
-   "hinten": "16 Prozentpunkte höhere Leseverstehensleistungen in der Interventionsgruppe.",
+   "vorne": "Was fanden Grissmer et al. (2023) zum Leseverstehen?",
+   "hinten": "Die Interventionsgruppe erreichte 16 Prozentpunkte höhere Leseverstehensleistungen.",
    "folie": 17
-  },
-  {
-   "id": "fd1-v5-k08",
-   "vl": 5,
-   "vorne": "Kritikpunkt am 'Core Curriculum'-Ansatz",
-   "hinten": "Kritik am Wissenskanon, hohe Lehrkraft-Fidelity, Mobilitätshürden.",
-   "folie": 18
-  },
-  {
-   "id": "fd1-v5-k09",
-   "vl": 5,
-   "vorne": "Ebene der Kohärenz: Lokale Kohärenz",
-   "hinten": "Herstellung von Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen.",
-   "folie": "4–20",
-   "paar": [
-    "Ebene der Kohärenz: Lokale Kohärenz",
-    "Herstellung von Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen."
-   ]
-  },
-  {
-   "id": "fd1-v5-k10",
-   "vl": 5,
-   "vorne": "Ebene der Kohärenz: Globale Kohärenz",
-   "hinten": "Herstellung des durchgehenden Textzusammenhangs und Aufbauseines Gesamtsinns.",
-   "folie": "4–20",
-   "paar": [
-    "Ebene der Kohärenz: Globale Kohärenz",
-    "Herstellung des durchgehenden Textzusammenhangs und Aufbauseines Gesamtsinns."
-   ]
-  },
-  {
-   "id": "fd1-v5-k11",
-   "vl": 5,
-   "vorne": "Welche 6 Dimensionen der Textverständlichkeit nennen Sander & Rosebrock (2016)?",
-   "hinten": "Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen, subjektive Zugänglichkeit.",
-   "folie": 20
   }
  ],
  "fragen": [

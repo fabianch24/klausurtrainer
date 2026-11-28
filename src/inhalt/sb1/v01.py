@@ -13,10 +13,10 @@ E.recap("""
 """)
 
 # ---------------------------------------------------------------- Karten
-E.K("k01", "Welche Aufgaben haben Lehrkräfte als „Fachleute für das Lernen“?", "Planung, Organisation und Reflexion von Lehr- und Lernprozessen sowie ihre individuelle Bewertung und systematische Evaluation (KMK und Gewerkschaften, 2001).", 12)
-E.K("k02", "Welche Kompetenzen nennt die gemeinsame Erklärung (2001) für den Lehrberuf?", "Fachwissenschaftliche, pädagogisch-didaktische und soziologisch-psychologische Kompetenzen sowie kommunikative und soziale Fähigkeiten.", 12)
-E.K("k03", "Wie definiert die KMK (2004) die **Bildungswissenschaften**?", "Als die wissenschaftlichen Disziplinen, die sich mit Bildungs- und Erziehungsprozessen, mit Bildungssystemen und deren Rahmenbedingungen auseinandersetzen.", 13)
+E.K("k03", "Wie definiert die Kultusministerkonferenz (KMK, 2004) die **Bildungswissenschaften**?", "Als die wissenschaftlichen Disziplinen, die sich mit Bildungs- und Erziehungsprozessen, mit Bildungssystemen und deren Rahmenbedingungen auseinandersetzen.", 13)
 E.K("k04", "Welche vier Bereiche umfassen die Bildungswissenschaften?", "Unterricht, Erziehung, Diagnostik und Beratung, Innovation.", 13)
+E.K("k01", "Welche Aufgaben haben Lehrkräfte als „Fachleute für das Lernen“?", "Planung, Organisation und Reflexion von Lehr- und Lernprozessen sowie ihre individuelle Bewertung und systematische Evaluation (KMK und Gewerkschaften, 2001).", 12)
+E.K("k02", "Welche Kompetenzen nennt die gemeinsame Erklärung von KMK und Lehrergewerkschaften (2001) für den Lehrberuf?", "Fachwissenschaftliche, pädagogisch-didaktische und soziologisch-psychologische Kompetenzen sowie kommunikative und soziale Fähigkeiten.", 12)
 
 # ---------------------------------------------------------------- Aussagen
 E.A("a04", "Zur Arbeit von Lehrkräften gehört laut der Erklärung von 2001 auch die systematische Evaluation von Lehr- und Lernprozessen.", True,

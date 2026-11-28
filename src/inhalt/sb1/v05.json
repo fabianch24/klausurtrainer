@@ -24,6 +24,137 @@
    "folie": 10
   },
   {
+   "id": "sb1-v5-k07",
+   "vl": 5,
+   "vorne": "Wie definiert Schiefele (2009) **Motivation**?",
+   "hinten": "Verhaltensbereitschaft, die die Zielrichtung, die Ausdauer und die Intensität des Verhaltens beeinflusst.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v5-k12",
+   "vl": 5,
+   "vorne": "Was ist das **Fähigkeitsselbstkonzept**?",
+   "hinten": "Kognitive Repräsentationen über die eigenen Fähigkeiten.",
+   "folie": 37,
+   "paar": [
+    "Fähigkeitsselbstkonzept",
+    "Bild der eigenen Fähigkeiten"
+   ]
+  },
+  {
+   "id": "sb1-v5-k06",
+   "vl": 5,
+   "vorne": "Woran erkennt man **Bildungssprache**?",
+   "hinten": "Fachwortschatz, fächerübergreifender Wortschatz mit Komposita, komplexe Verben, spezifische grammatikalische Strukturen.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v5-k05",
+   "vl": 5,
+   "vorne": "Welche drei Rollen spielt Sprache im Unterricht?",
+   "hinten": "Individuelle Lernvoraussetzung, Lernziel und Lernmedium.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v5-k08",
+   "vl": 5,
+   "vorne": "Was ist **intrinsische** Motivation?",
+   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, weil die Handlung selbst als interessant, spannend oder herausfordernd erscheint.",
+   "folie": 29
+  },
+  {
+   "id": "sb1-v5-k09",
+   "vl": 5,
+   "vorne": "Was ist **extrinsische** Motivation?",
+   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, um positive Folgen herbeizuführen oder negative Folgen zu vermeiden.",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v5-k10",
+   "vl": 5,
+   "vorne": "Was ist **individuelles** Interesse?",
+   "hinten": "Relativ dauerhaftes, dispositionales Merkmal einer Person; drückt sich in Wertschätzung eines Gegenstandsbereichs aus.",
+   "folie": 35
+  },
+  {
+   "id": "sb1-v5-k11",
+   "vl": 5,
+   "vorne": "Was ist **situationales** Interesse?",
+   "hinten": "Durch äußere Umstände hervorgerufener Zustand des Interessiertseins mit erhöhter Aufmerksamkeit, Neugier und Faszination.",
+   "folie": 35
+  },
+  {
+   "id": "sb1-v5-k13",
+   "vl": 5,
+   "vorne": "Welche drei Bezugsnormen nutzen Selbstkonzept-Skalen?",
+   "hinten": "Individuelle, kriteriale und soziale Bezugsnorm.",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v5-k14",
+   "vl": 5,
+   "vorne": "Was ist **äußere Differenzierung**?",
+   "hinten": "Differenzierung durch administrative Vorgaben oder strukturelle Bedingungen (z. B. Schulformen, Fördermaßnahmen).",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v5-k16",
+   "vl": 5,
+   "vorne": "Was ist **quantitative Differenzierung**?",
+   "hinten": "Differenzierung nach Aufgabenumfang (z. B. „mache so viele Aufgaben wie dir einfallen“).",
+   "folie": 47,
+   "paar": [
+    "quantitative Differenzierung",
+    "nach Aufgabenumfang"
+   ]
+  },
+  {
+   "id": "sb1-v5-k17",
+   "vl": 5,
+   "vorne": "Was ist **qualitative Differenzierung**?",
+   "hinten": "Differenzierung nach Schwierigkeit oder Komplexitätsgrad.",
+   "folie": 47,
+   "paar": [
+    "qualitative Differenzierung",
+    "nach Schwierigkeit"
+   ]
+  },
+  {
+   "id": "sb1-v5-k20",
+   "vl": 5,
+   "vorne": "Was ist die **Makroebene** der Adaptivität?",
+   "hinten": "Maßnahmen auf Klassenebene, wie Gruppierungen nach Leistungsniveau, Anpassung des Curriculums und Unterrichtsplanung.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v5-k21",
+   "vl": 5,
+   "vorne": "Was ist die **Mikroebene** der Adaptivität?",
+   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und zusätzliche Impulse.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v5-k18",
+   "vl": 5,
+   "vorne": "Was untersucht die **ATI-Forschung** (Cronbach & Snow, 1977)?",
+   "hinten": "Wie individuelle Voraussetzungen (Aptitudes) und Lernumgebungen (Treatments) zusammenwirken. ATI steht für Aptitude-Treatment-Interaction.",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-k04",
+   "vl": 5,
+   "vorne": "Welches kognitive Merkmal kann Unterschiede in der Intelligenz ausgleichen (kompensieren)?",
+   "hinten": "Bereichsspezifisches Vorwissen.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-k15",
+   "vl": 5,
+   "vorne": "Was macht Fördermaßnahmen nach Klieme und Warwas (2011) erfolgreich?",
+   "hinten": "Strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont.",
+   "folie": 46
+  },
+  {
    "id": "sb1-v5-k02",
    "vl": 5,
    "vorne": "Wann und durch wen wurde der erste moderne Intelligenztest entwickelt?",
@@ -38,142 +169,11 @@
    "folie": 11
   },
   {
-   "id": "sb1-v5-k04",
-   "vl": 5,
-   "vorne": "Kognitives Merkmal mit kompensatorischer Wirkung für Intelligenz",
-   "hinten": "Bereichsspezifisches Vorwissen.",
-   "folie": 11
-  },
-  {
-   "id": "sb1-v5-k05",
-   "vl": 5,
-   "vorne": "Drei Rollen der Sprache im Unterricht",
-   "hinten": "Individuelle Lernvoraussetzung, Lernziel und Lernmedium.",
-   "folie": 21
-  },
-  {
-   "id": "sb1-v5-k06",
-   "vl": 5,
-   "vorne": "Merkmale der Bildungssprache",
-   "hinten": "Fachwortschatz, fächerübergreifender Wortschatz mit Komposita, komplexe Verben, spezifische grammatikalische Strukturen.",
-   "folie": 22
-  },
-  {
-   "id": "sb1-v5-k07",
-   "vl": 5,
-   "vorne": "Definition Motivation (Schiefele, 2009)",
-   "hinten": "Verhaltensbereitschaft, die die Zielrichtung, die Ausdauer und die Intensität des Verhaltens beeinflusst.",
-   "folie": 26
-  },
-  {
-   "id": "sb1-v5-k08",
-   "vl": 5,
-   "vorne": "Intrinsische Motivation",
-   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, weil die Handlung selbst als interessant, spannend oder herausfordernd erscheint.",
-   "folie": 29
-  },
-  {
-   "id": "sb1-v5-k09",
-   "vl": 5,
-   "vorne": "Extrinsische Motivation",
-   "hinten": "Wunsch oder Absicht, eine Handlung durchzuführen, um positive Folgen herbeizuführen oder negative Folgen zu vermeiden.",
-   "folie": 30
-  },
-  {
-   "id": "sb1-v5-k10",
-   "vl": 5,
-   "vorne": "Individuelles Interesse",
-   "hinten": "Relativ dauerhaftes, dispositionales Merkmal einer Person; drückt sich in Wertschätzung eines Gegenstandsbereichs aus.",
-   "folie": 35
-  },
-  {
-   "id": "sb1-v5-k11",
-   "vl": 5,
-   "vorne": "Situationales Interesse",
-   "hinten": "Durch äußere Umstände hervorgerufener Zustand des Interessiertseins mit erhöhter Aufmerksamkeit, Neugier und Faszination.",
-   "folie": 35
-  },
-  {
-   "id": "sb1-v5-k12",
-   "vl": 5,
-   "vorne": "Fähigkeitsselbstkonzept",
-   "hinten": "Kognitive Repräsentationen über die eigenen Fähigkeiten.",
-   "folie": 37,
-   "paar": [
-    "Fähigkeitsselbstkonzept",
-    "Kognitive Repräsentationen über die eigenen Fähigkeiten."
-   ]
-  },
-  {
-   "id": "sb1-v5-k13",
-   "vl": 5,
-   "vorne": "Bezugsnormen in Selbstkonzept-Skalen",
-   "hinten": "Individuelle, kriteriale und soziale Bezugsnorm.",
-   "folie": 37
-  },
-  {
-   "id": "sb1-v5-k14",
-   "vl": 5,
-   "vorne": "Äußere Differenzierung",
-   "hinten": "Differenzierung durch administrative Vorgaben oder strukturelle Bedingungen (z. B. Schulformen, Fördermaßnahmen).",
-   "folie": 46
-  },
-  {
-   "id": "sb1-v5-k15",
-   "vl": 5,
-   "vorne": "Erfolgsfaktoren von Fördermaßnahmen (Klieme & Warwas, 2011)",
-   "hinten": "Strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont.",
-   "folie": 46
-  },
-  {
-   "id": "sb1-v5-k16",
-   "vl": 5,
-   "vorne": "Quantitative Differenzierung",
-   "hinten": "Differenzierung nach Aufgabenumfang (z. B. „mache so viele Aufgaben wie dir einfallen“).",
-   "folie": 47,
-   "paar": [
-    "Quantitative Differenzierung",
-    "Differenzierung nach Aufgabenumfang (z. B. „mache so viele Aufgaben wie dir einfallen“)."
-   ]
-  },
-  {
-   "id": "sb1-v5-k17",
-   "vl": 5,
-   "vorne": "Qualitative Differenzierung",
-   "hinten": "Differenzierung nach Schwierigkeit oder Komplexitätsgrad.",
-   "folie": 47,
-   "paar": [
-    "Qualitative Differenzierung",
-    "Differenzierung nach Schwierigkeit oder Komplexitätsgrad."
-   ]
-  },
-  {
-   "id": "sb1-v5-k18",
-   "vl": 5,
-   "vorne": "ATI-Forschung (Cronbach & Snow, 1977)",
-   "hinten": "Aptitude-Treatment-Interaction: Untersuchung der Wechselwirkung zwischen individuellen Voraussetzungen (Aptitudes) und Lernumgebungen (Treatments).",
-   "folie": 48
-  },
-  {
    "id": "sb1-v5-k19",
    "vl": 5,
-   "vorne": "Befund von Tetzlaff et al. (2025) zu kognitiven Voraussetzungen",
-   "hinten": "Schüler:innen mit geringeren kognitiven Voraussetzungen profitieren von einem höheren Grad an Strukturierung.",
+   "vorne": "Was fanden Tetzlaff et al. (2025) über Lernende mit geringeren kognitiven Voraussetzungen?",
+   "hinten": "Sie profitieren von einem höheren Grad an Strukturierung.",
    "folie": 48
-  },
-  {
-   "id": "sb1-v5-k20",
-   "vl": 5,
-   "vorne": "Makroebene der Adaptivität",
-   "hinten": "Maßnahmen auf Klassenebene, wie Gruppierungen nach Leistungsniveau, Anpassung des Curriculums und Unterrichtsplanung.",
-   "folie": 50
-  },
-  {
-   "id": "sb1-v5-k21",
-   "vl": 5,
-   "vorne": "Mikroebene der Adaptivität",
-   "hinten": "Laufende Anpassung im Unterricht durch Lehrkraft-Schüler-Interaktionen, Scaffolding und zusätzliche Impulse.",
-   "folie": 50
   }
  ],
  "fragen": [

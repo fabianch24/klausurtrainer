@@ -26,172 +26,172 @@
   {
    "id": "fw1-v6-k02",
    "vl": 6,
-   "vorne": "Morphem-Definition nach Wurzel (1984)",
+   "vorne": "Wie definiert Wurzel (1984) ein **Morphem**?",
    "hinten": "Kleinste formal einheitlich identifizierbare Lautfolge mit mindestens einer außerphonologischen Eigenschaft.",
    "folie": 20
   },
   {
    "id": "fw1-v6-k03",
    "vl": 6,
-   "vorne": "Allomorph",
+   "vorne": "Was ist ein **Allomorph**?",
    "hinten": "Realisierungsvariante desselben zugrundeliegenden Morphems.",
    "folie": 21,
    "paar": [
     "Allomorph",
-    "Realisierungsvariante desselben zugrundeliegenden Morphems."
+    "Variante eines Morphems"
    ]
   },
   {
    "id": "fw1-v6-k04",
    "vl": 6,
-   "vorne": "Nullallomorph",
+   "vorne": "Was ist ein **Nullallomorph**?",
    "hinten": "Nicht lautlich realisierte Variante eines Morphems (Symbol: {∅}).",
    "folie": 24,
    "paar": [
     "Nullallomorph",
-    "Nicht lautlich realisierte Variante eines Morphems (Symbol: {∅})."
+    "Variante ohne Laut, {∅}"
    ]
   },
   {
    "id": "fw1-v6-k05",
    "vl": 6,
-   "vorne": "Inhaltsmorphem (Lexem)",
+   "vorne": "Was ist ein **Inhaltsmorphem** (Lexem)?",
    "hinten": "Morphem mit eigener Bedeutung oder bedeutungsverändernder Funktion.",
    "folie": 28,
    "paar": [
     "Inhaltsmorphem (Lexem)",
-    "Morphem mit eigener Bedeutung oder bedeutungsverändernder Funktion."
+    "trägt Bedeutung"
    ]
   },
   {
    "id": "fw1-v6-k06",
    "vl": 6,
-   "vorne": "Funktionsmorphem (Grammem)",
+   "vorne": "Was ist ein **Funktionsmorphem** (Grammem)?",
    "hinten": "Morphem ohne eigene Bedeutung mit ausschließlich grammatischer Funktion.",
    "folie": 29,
    "paar": [
     "Funktionsmorphem (Grammem)",
-    "Morphem ohne eigene Bedeutung mit ausschließlich grammatischer Funktion."
+    "nur grammatische Funktion"
    ]
   },
   {
    "id": "fw1-v6-k07",
    "vl": 6,
-   "vorne": "Freies Morphem",
+   "vorne": "Was ist ein **freies** Morphem?",
    "hinten": "Morphem, das allein als eigenständige Wortform vorkommen kann.",
    "folie": 31,
    "paar": [
-    "Freies Morphem",
-    "Morphem, das allein als eigenständige Wortform vorkommen kann."
+    "freies Morphem",
+    "kann allein stehen"
    ]
   },
   {
    "id": "fw1-v6-k08",
    "vl": 6,
-   "vorne": "Gebundenes Morphem",
+   "vorne": "Was ist ein **gebundenes** Morphem?",
    "hinten": "Morphem, das nicht selbständig als Wort vorkommen kann.",
    "folie": 32,
    "paar": [
-    "Gebundenes Morphem",
-    "Morphem, das nicht selbständig als Wort vorkommen kann."
+    "gebundenes Morphem",
+    "kann nicht allein stehen"
    ]
   },
   {
    "id": "fw1-v6-k09",
    "vl": 6,
-   "vorne": "Unikales Morphem",
+   "vorne": "Was ist ein **unikales** Morphem?",
    "hinten": "Nicht-produktives gebundenes Morphem (z. B. Schorn-, Him-, Brom-, -lier).",
    "folie": 32
   },
   {
-   "id": "fw1-v6-k10",
-   "vl": 6,
-   "vorne": "Suppletion",
-   "hinten": "Formenbildung durch völlig verschiedene Wortstämme im Paradigma (z. B. gut – besser; bin – war).",
-   "folie": 37
-  },
-  {
    "id": "fw1-v6-k11",
    "vl": 6,
-   "vorne": "Derivationsmorphem",
+   "vorne": "Was ist ein **Derivationsmorphem**?",
    "hinten": "Gebundenes Morphem (Affix), das Bedeutung oder Wortart des Stammes ändert.",
    "folie": 38
   },
   {
    "id": "fw1-v6-k12",
    "vl": 6,
-   "vorne": "Flexionsmorphem",
+   "vorne": "Was ist ein **Flexionsmorphem**?",
    "hinten": "Affix an der Wortperipherie, das durch syntaktische Regeln gefordert wird.",
    "folie": 41
   },
   {
    "id": "fw1-v6-k13",
    "vl": 6,
-   "vorne": "Fugenelement",
+   "vorne": "Was ist ein **Fugenelement**?",
    "hinten": "Aus phonologischen Gründen (Lauterleichterung) in Komposita eingefügtes Element ohne grammatische Funktion.",
    "folie": 42
   },
   {
+   "id": "fw1-v6-k10",
+   "vl": 6,
+   "vorne": "Was ist **Suppletion**?",
+   "hinten": "Formenbildung durch völlig verschiedene Wortstämme im Paradigma (z. B. gut – besser; bin – war).",
+   "folie": 37
+  },
+  {
    "id": "fw1-v6-k14",
    "vl": 6,
-   "vorne": "Flexionsparadigma",
+   "vorne": "Was ist ein **Flexionsparadigma**?",
    "hinten": "Die Gesamtheit aller flektierten Wortformen eines lexikalischen Wortes.",
    "folie": 49
   },
   {
    "id": "fw1-v6-k15",
    "vl": 6,
-   "vorne": "Flexionsklasse",
+   "vorne": "Was ist eine **Flexionsklasse**?",
    "hinten": "Gruppe von Wörtern mit identischem Flexionsparadigma.",
    "folie": 49
   },
   {
    "id": "fw1-v6-k16",
    "vl": 6,
-   "vorne": "Fusion",
+   "vorne": "Was bedeutet **Fusion** in der Flexion?",
    "hinten": "Gleichzeitiges Ausdrücken mehrerer grammatischer Funktionen durch einen einzigen Exponenten.",
    "folie": 50
   },
   {
+   "id": "fw1-v6-k19",
+   "vl": 6,
+   "vorne": "Was ist **Synkretismus**?",
+   "hinten": "Formenzusammenfall verschiedener grammatischer Funktionen innerhalb eines Paradigmas.",
+   "folie": 55
+  },
+  {
    "id": "fw1-v6-k17",
    "vl": 6,
-   "vorne": "Deklination",
+   "vorne": "Was ist **Deklination**?",
    "hinten": "Nominalflexion (Flexion nach Kasus und Numerus bzw. Genus).",
    "folie": 53,
    "paar": [
     "Deklination",
-    "Nominalflexion (Flexion nach Kasus und Numerus bzw. Genus)."
+    "Nominalflexion"
    ]
   },
   {
    "id": "fw1-v6-k18",
    "vl": 6,
-   "vorne": "Konjugation",
+   "vorne": "Was ist **Konjugation**?",
    "hinten": "Verbalflexion (Flexion nach Person, Numerus, Tempus, Modus, Genus verbi).",
    "folie": 60,
    "paar": [
     "Konjugation",
-    "Verbalflexion (Flexion nach Person, Numerus, Tempus, Modus, Genus verbi)."
+    "Verbalflexion"
    ]
-  },
-  {
-   "id": "fw1-v6-k19",
-   "vl": 6,
-   "vorne": "Synkretismus",
-   "hinten": "Formenzusammenfall verschiedener grammatischer Funktionen innerhalb eines Paradigmas.",
-   "folie": 55
   },
   {
    "id": "fw1-v6-k20",
    "vl": 6,
-   "vorne": "Singularetantum",
+   "vorne": "Was ist ein **Singularetantum**?",
    "hinten": "Nomen, das ausschließlich im Singular existiert (z. B. Mehl, Sand, Milch).",
    "folie": 57
   },
   {
    "id": "fw1-v6-k21",
    "vl": 6,
-   "vorne": "Pluraletantum",
+   "vorne": "Was ist ein **Pluraletantum**?",
    "hinten": "Nomen, das ausschließlich im Plural existiert (z. B. Eltern, Kosten, Ferien).",
    "folie": 57
   }

@@ -16,142 +16,142 @@
  "recap": "### Einführung\n- **Literarisches Lernen** umfasst Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, besondere Gesprächskultur, Nachdenken über Fiktion / Wirklichkeit, Erschließung symbolischer Bedeutungen und Schreiben nach literarischen Mustern (F6).\n\n### Freudenberg und Stolperkompetenz (F12)\n- **Kompetenzdiskurs** will Können vermitteln; **Stolperkompetenz** betont Irritationsbereitschaft (Ostranenie, Resonanzverlangen) (F12).\n\n:::vergleich Kompetenz vs. Stolperkompetenz (F12)\n# Kompetenzdiskurs\n- Fokus auf Fähigkeiten und Orientierung\n# Stolperkompetenz\n- Ziel: Irritation erzeugen, kritisches Denken fördern\n:::\n\n### Diagnostisches Verfahren: Fiktionsverstehen (F10)\n- Intradiagetisch, extradiagetisch, paratextuell und Prototyp-Fragen prüfen das Erkennen von Fiktion.\n\n### Anwendung im Unterricht (F11)\n- Beispiel: Fontanes Ballade „Herr von Ribbeck…“ dient zur Analyse der zehn Aspekte.",
  "karten": [
   {
-   "id": "fd1-v7-k01",
-   "vl": 7,
-   "vorne": "Literarisches Lernen",
-   "hinten": "Lernen, das Hören, Vorstellung, Sprache, Beteiligung, Erkunden, Gesprächskultur, Fiktion/Wirklichkeit, Symbolik, Schreiben umfasst",
-   "folie": 6
-  },
-  {
    "id": "fd1-v7-k02",
    "vl": 7,
-   "vorne": "Literarische Sozialisation",
-   "hinten": "Erwerb sozial geprägter ästhetischer Praktiken, meist implizit, explizit in Schule gefördert",
+   "vorne": "Was ist **literarische Sozialisation**?",
+   "hinten": "Der Erwerb sozial geprägter ästhetischer Praktiken. Er gelingt vielen nicht von selbst, deshalb ist explizites Lernen in der Schule nötig.",
    "folie": 3
   },
   {
-   "id": "fd1-v7-k03",
+   "id": "fd1-v7-k01",
    "vl": 7,
-   "vorne": "Stolperkompetenz",
-   "hinten": "Kompetenz, die Irritationsbereitschaft und das Erleben von Verwirrung fördert",
-   "folie": 12
-  },
-  {
-   "id": "fd1-v7-k04",
-   "vl": 7,
-   "vorne": "Kompetenzdiskurs",
-   "hinten": "Ansatz, der Schüler:innen Können und Orientierung vermitteln will",
-   "folie": 12
-  },
-  {
-   "id": "fd1-v7-k05",
-   "vl": 7,
-   "vorne": "Ostranenie",
-   "hinten": "„Verfremdungseffekt“ nach Šklovsky (1916), soll Gewohntes neu erscheinen lassen",
-   "folie": 12
-  },
-  {
-   "id": "fd1-v7-k06",
-   "vl": 7,
-   "vorne": "Resonanzverlangen",
-   "hinten": "Verlangen nach emotionaler Resonanz, Konzept von Rosa (2018)",
-   "folie": 12
-  },
-  {
-   "id": "fd1-v7-k07",
-   "vl": 7,
-   "vorne": "Psychologisches Erkunden",
-   "hinten": "Untersuchung von Figuren- und Leserpsychologie im literarischen Kontext",
-   "folie": 6,
-   "paar": [
-    "Psychologisches Erkunden",
-    "Untersuchung von Figuren- und Leserpsychologie im literarischen Kontext"
-   ]
-  },
-  {
-   "id": "fd1-v7-k08",
-   "vl": 7,
-   "vorne": "Intradiagetische Fiktionswahrnehmung",
-   "hinten": "Fragen, ob Figuren im Text die Geschichte für echt halten",
-   "folie": 10
-  },
-  {
-   "id": "fd1-v7-k09",
-   "vl": 7,
-   "vorne": "Extradiegetische Fiktionswahrnehmung",
-   "hinten": "Fragen, ob die Lesenden die Geschichte für echt halten",
-   "folie": 10
-  },
-  {
-   "id": "fd1-v7-k10",
-   "vl": 7,
-   "vorne": "Paratextuelle Fiktionswahrnehmung",
-   "hinten": "Fragen zum Buch als Objekt (z. B. Titel, Cover) und dessen Einfluss auf Fiktionserkennung",
-   "folie": 10
-  },
-  {
-   "id": "fd1-v7-k11",
-   "vl": 7,
-   "vorne": "Vorstellungsbildung",
-   "hinten": "Bildhafte Vorstellung von Textinhalten, notwendig für Verstehen",
-   "folie": 6,
-   "paar": [
-    "Vorstellungsbildung",
-    "Bildhafte Vorstellung von Textinhalten, notwendig für Verstehen"
-   ]
-  },
-  {
-   "id": "fd1-v7-k12",
-   "vl": 7,
-   "vorne": "Symbolische Bedeutungen",
-   "hinten": "Deutung von Metaphern, Symbolen und indirekten Aussagen im Text",
-   "folie": 6
-  },
-  {
-   "id": "fd1-v7-k13",
-   "vl": 7,
-   "vorne": "Besondere Gesprächskultur",
-   "hinten": "Dialogische, reflektierende Diskussion über literarische Inhalte",
-   "folie": 6
-  },
-  {
-   "id": "fd1-v7-k14",
-   "vl": 7,
-   "vorne": "Ungewohnte Sprache",
-   "hinten": "Auseinandersetzung mit fremdartiger oder anspruchsvoller Sprache",
-   "folie": 6,
-   "paar": [
-    "Ungewohnte Sprache",
-    "Auseinandersetzung mit fremdartiger oder anspruchsvoller Sprache"
-   ]
-  },
-  {
-   "id": "fd1-v7-k15",
-   "vl": 7,
-   "vorne": "Subjektive Beteiligung",
-   "hinten": "Persönliche emotionale Einbindung in das literarische Erleben",
-   "folie": 6
-  },
-  {
-   "id": "fd1-v7-k16",
-   "vl": 7,
-   "vorne": "Schreiben nach literarischen Mustern",
-   "hinten": "Produktion von Texten, die sich an Vorlagen aus Literatur orientieren",
+   "vorne": "Was schließt **literarisches Lernen** nach Spinner (2007) ein?",
+   "hinten": "Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, eine besondere Gesprächskultur, Nachdenken über Fiktion und Wirklichkeit, symbolische Bedeutungen und Schreiben nach literarischen Mustern.",
    "folie": 6
   },
   {
    "id": "fd1-v7-k17",
    "vl": 7,
-   "vorne": "Fiktionsverstehen",
-   "hinten": "Fähigkeit, zwischen fiktiven und realen Elementen zu unterscheiden",
+   "vorne": "Was ist **Fiktionsverstehen**?",
+   "hinten": "Die Fähigkeit, zwischen Erfundenem und Wirklichem zu unterscheiden.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k08",
+   "vl": 7,
+   "vorne": "Was fragt man bei der **intradiegetischen** Fiktionswahrnehmung (König, 2020)?",
+   "hinten": "Ob innerhalb der Geschichte etwas erfunden ist, zum Beispiel: Hat Mias Papa die Geschichte von Prima erfunden?",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k09",
+   "vl": 7,
+   "vorne": "Was fragt man bei der **extradiegetischen** Fiktionswahrnehmung (König, 2020)?",
+   "hinten": "Ob die Geschichte selbst erfunden ist, zum Beispiel: Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-k10",
+   "vl": 7,
+   "vorne": "Was fragt man bei der **paratextuellen** Fiktionswahrnehmung (König, 2020)?",
+   "hinten": "Ob man schon am Buch als Gegenstand merkt, dass die Geschichte erfunden ist, zum Beispiel: Von wem stammt die Geschichte?",
    "folie": 10
   },
   {
    "id": "fd1-v7-k18",
    "vl": 7,
-   "vorne": "Sinneswahrnehmung im literarischen Verstehen",
-   "hinten": "Einbeziehung physischer Sinne (Hören, Sehen) beim Textverständnis",
+   "vorne": "Was hat literarisches Verstehen mit **Sinneswahrnehmung** zu tun (Spinner, 2007)?",
+   "hinten": "Beim Verstehen sind die Sinne beteiligt, zum Beispiel Hören und Sehen.",
    "folie": 6
+  },
+  {
+   "id": "fd1-v7-k11",
+   "vl": 7,
+   "vorne": "Warum ist **Vorstellungsbildung** für literarisches Verstehen wichtig (Spinner, 2007)?",
+   "hinten": "Literarisches Verstehen setzt voraus, dass man sich Textinhalte bildhaft vorstellt.",
+   "folie": 6,
+   "paar": [
+    "Vorstellungsbildung",
+    "Inhalte bildhaft vorstellen"
+   ]
+  },
+  {
+   "id": "fd1-v7-k14",
+   "vl": 7,
+   "vorne": "Was heißt es, sich beim literarischen Lernen auf **ungewohnte Sprache** einzulassen (Spinner, 2007)?",
+   "hinten": "Sich mit fremdartiger oder anspruchsvoller Sprache auseinandersetzen.",
+   "folie": 6,
+   "paar": [
+    "ungewohnte Sprache",
+    "sich auf fremde Sprache einlassen"
+   ]
+  },
+  {
+   "id": "fd1-v7-k15",
+   "vl": 7,
+   "vorne": "Was meint **subjektive Beteiligung** beim literarischen Lernen (Spinner, 2007)?",
+   "hinten": "Die persönliche, emotionale Einbindung in das literarische Erleben.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k07",
+   "vl": 7,
+   "vorne": "Was meint **psychologisches Erkunden** beim literarischen Lernen (Spinner, 2007)?",
+   "hinten": "Die Psychologie der Figuren und der Lesenden im literarischen Kontext erkunden.",
+   "folie": 6,
+   "paar": [
+    "psychologisches Erkunden",
+    "Figuren psychologisch verstehen"
+   ]
+  },
+  {
+   "id": "fd1-v7-k13",
+   "vl": 7,
+   "vorne": "Was meint die **besondere Gesprächskultur** beim literarischen Lernen (Spinner, 2007)?",
+   "hinten": "Ein dialogisches, nachdenkliches Gespräch über literarische Texte.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k12",
+   "vl": 7,
+   "vorne": "Was gehört zum Erschließen **symbolischer Bedeutungen** (Spinner, 2007)?",
+   "hinten": "Metaphern, Symbole und indirekte Aussagen im Text deuten.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k16",
+   "vl": 7,
+   "vorne": "Was meint **Schreiben nach literarischen Mustern** (Spinner, 2007)?",
+   "hinten": "Eigene Texte schreiben, die sich an literarischen Vorlagen orientieren.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-k04",
+   "vl": 7,
+   "vorne": "Was will der **Kompetenzdiskurs** laut Freudenberg (2014) vermitteln?",
+   "hinten": "Können und Orientierung für Schülerinnen und Schüler.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k03",
+   "vl": 7,
+   "vorne": "Was meint Freudenberg (2014) mit **Stolperkompetenz**?",
+   "hinten": "Literatur muss irritieren können. Schülerinnen und Schüler sollen Irritationsbereitschaft ausprägen.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k05",
+   "vl": 7,
+   "vorne": "Was meint **Ostranenie** bei Šklovsky (1916)?",
+   "hinten": "Verfremdung: Gewohntes soll neu erscheinen. Freudenberg (2014) knüpft daran an.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-k06",
+   "vl": 7,
+   "vorne": "Was meint **Resonanzverlangen** bei Rosa (2018)?",
+   "hinten": "Das Verlangen nach emotionaler Resonanz. Freudenberg (2014) knüpft daran an.",
+   "folie": 12
   }
  ],
  "fragen": [

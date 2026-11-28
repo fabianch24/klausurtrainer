@@ -45,10 +45,9 @@ Phonem `/ç/`
 # ---------------------------------------------------------------- Karten
 E.K("k01", "Was ist in der Phonologie ein **Segment**?", "Ein Einzellaut als Kettenglied des Sprachstroms.", 18, paar=("Segment", "Einzellaut im Sprachstrom"))
 E.K("k02", "Was bedeutet **distinktiv**?", "Bedeutungsunterscheidend.", 18, paar=("distinktiv", "bedeutungsunterscheidend"))
-E.K("k03", "Wie testet man, ob ein Laut ein Phonem ist?", "Mit Minimalpaaren. Ändert der Austausch eines Lauts die Bedeutung (Wald – Wand), sind es zwei Phoneme.", 21)
 E.K("k04", "Warum sind Phoneme „keine Laute“?", "Sie sind abstrakte Beschreibungseinheiten. Ein Phonem ist eine Klasse von Phonen mit derselben Funktion.", 20)
+E.K("k03", "Wie testet man, ob ein Laut ein Phonem ist?", "Mit Minimalpaaren. Ändert der Austausch eines Lauts die Bedeutung (Wald – Wand), sind es zwei Phoneme.", 21)
 E.K("k05", "Was sind **Allophone**?", "Die verschiedenen Realisierungsvarianten eines Phonems.", 25, paar=("Allophone", "Varianten eines Phonems"))
-E.K("k06", "Wann steht der Ach-Laut `[x]`, wann der Ich-Laut `[ç]`?", "`[x]` nach hinteren Vokalen (Loch, Bach, Buch, auch). `[ç]` in allen anderen Kontexten (Löcher, Milch, China, echt).", 25)
 E.K("k07", "Was heißt **komplementäre Distribution**?", "Wo das eine Allophon steht, kann das andere nicht vorkommen, und umgekehrt.", 25, paar=("komplementäre Distribution", "nie in derselben Umgebung"))
 E.K("k08", "Was unterscheidet freie und kontextuelle Allophone?", "Kontextuelle (kombinatorische) Allophone hängen von der lautlichen Umgebung ab. Freie nicht, sie gehen zum Beispiel auf Dialekte zurück.", 26)
 E.K("k09", "Was ist eine **Elision**?", "Die Tilgung von Segmenten: Laute fallen in der Aussprache weg.", "32–34", paar=("Elision", "ein Laut fällt weg"))
@@ -61,8 +60,9 @@ E.K("k15", "Was ist eine **Dissimilation**? Nenne ein Beispiel.", "Das Gegenstü
 E.K("k16", "Was ist eine **Metathese**?", "Eine Lautumstellung innerhalb eines Wortes, zum Beispiel Roland – Orlando oder brennen – burn.", 42, paar=("Metathese", "Laute tauschen den Platz"))
 E.K("k17", "Was ist die **Auslautverhärtung**?", "Am Silbenende werden stimmhafte Obstruenten stimmlos gesprochen: Hund `[hʊnt]`, Weg `[veːk]`.", 44, paar=("Auslautverhärtung", "stimmhaft wird am Silbenende stimmlos"))
 E.K("k18", "Zu welcher Art von Prozess gehört die Auslautverhärtung?", "Zur Neutralisierung: Ein Kontrast (stimmhaft – stimmlos) wird aufgehoben.", "32–44", paar=("Neutralisierung", "ein Kontrast wird aufgehoben"))
-E.K("k19", "Welches Phonem liegt dem letzten Laut von „Hund“ zugrunde, und warum?", "`/d/`. Die Auslautverhärtung macht stimmhafte Obstruenten stimmlos. Den umgekehrten Prozess gibt es im Deutschen nicht.", 46)
 E.K("k20", "Wo können stimmhafte Obstruenten im Deutschen stehen?", "Nur im Silbenansatz, wie in Hun.de. Am Silbenende nicht.", 45)
+E.K("k06", "Wann steht der Ach-Laut `[x]`, wann der Ich-Laut `[ç]`?", "`[x]` nach hinteren Vokalen (Loch, Bach, Buch, auch). `[ç]` in allen anderen Kontexten (Löcher, Milch, China, echt).", 25)
+E.K("k19", "Welches Phonem liegt dem letzten Laut von „Hund“ zugrunde, und warum?", "`/d/`. Die Auslautverhärtung macht stimmhafte Obstruenten stimmlos. Den umgekehrten Prozess gibt es im Deutschen nicht.", 46)
 E.K("k21", "Hase – Häschen: Welche Allophone zeigen sich, und welches Phonem liegt zugrunde?", "`[z]` in Hase, `[s]` in Häschen. Zugrunde liegt `/z/`. Das `[s]` entsteht durch Auslautverhärtung am Silbenrand.", "50 (Lösung in V4, F7)")
 E.K("k22", "Warum gibt es zu `[e]` und `[i]` keinen Umlaut?", "Umlaute sind vordere Vokale. `[e]` und `[i]` werden schon vorn artikuliert.", 10)
 

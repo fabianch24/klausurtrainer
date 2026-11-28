@@ -17,125 +17,125 @@
  "recap": "### 1. Grundidee und klassische Definition\n\nUnter **Persönlichkeit** wird die individuelle und einmalige Struktur von körperlichen sowie psychischen Merkmalen, Eigenschaften und Dispositionen verstanden (Wissen, Motive, Gefühle, Bedürfnisse, Handlungskompetenzen) (F5). **Persönlichkeitsentwicklung** bezeichnet die Veränderung wesentlicher Elemente dieser Struktur im Lebenslauf (F5).\n\n**Émile Durkheim** gilt als Begründer des Sozialisationskonzepts. Er verstand Sozialisation als „Vergesellschaftung der menschlichen Natur“ durch **Internalisierung** (Verinnerlichung) gesellschaftlicher Normen, damit das Individuum gesellschaftsfähig wird (F9–10).\n\n:::vergleich Grundbegriffe der Persönlichkeitsentwicklung (F40–41)\n# Erziehung\n- Gezielte und bewusste Einflüsse von „außen“ durch Erzieher:innen.\n# Bildung\n- Erlangung von Eigenständigkeit und Selbstbestimmung; wirkt v.a. von „innen“.\n# Sozialisation\n- Alle Einflüsse im Wechselspiel von „innen“ (Anlage) und „außen“ (Umwelt).\n:::\n\n### 2. Soziologische und psychologische Theorien\n\nSoziologische Theorien wählen als Ausgangspunkt die Gesellschaft, während psychologische Theorien vom Individuum ausgehen (F13–14).\n\n- **Homo sociologicus (Dahrendorf):** Der Mensch als Träger sozial vorgeformter Rollen. Eine **soziale Position** ist der Ort im Feld sozialer Beziehungen, eine **soziale Rolle** umfasst die gesellschaftlichen Ansprüche an Träger von Positionen (Rollenverhalten und Rollenattribute) (F15–16).\n- **Das Coleman-Boot:** Erklärung des Zusammenhangs von Makro-Ebene (gesellschaftliche Phänomene) und Mikro-Ebene (Individuum) über Logik der Situation, Logik der Selektion und Logik der Aggregation (F18).\n- **Soziales Lernen (Bandura):** Im Rocky-Experiment (1965) zeigte sich das Lernen am sozialen Modell. Kinder ahmen beobachtetes Verhalten vor allem dann spontan nach, wenn das Modell belohnt oder nicht bestraft wurde; bei Ankündigung einer eigenen Belohnung zeigen alle Gruppen eine hohe Nachahmung (F21–23).\n\n### 3. Modell der produktiven Realitätsverarbeitung (Hurrelmann & Bauer)\n\nSozialisation wird heute als lebenslanger Prozess verstanden, in dem sich die Persönlichkeit im Wechselspiel von **innerer Realität** (Körper, Psyche, Anlage) und **äußerer Realität** (soziale und physische Umwelt) entwickelt (F27–29).\n\n:::matrix Realitätsverarbeitung nach Hurrelmann & Bauer (F27–30)\n | Komponenten | Ziel / Prozess\nInnere Realität | Körperliche & psychische Dispositionen | Einklang von **Individuation**\nÄußere Realität | Soziale & physische Umwelt | und **gesellschaftlicher Integration** zur Sicherung der Ich-Identität\n:::\n\n### 4. Schule als Sozialisationskontext\n\n:::baum Sozialisationsinstanzen (F32–34)\nSozialisationsinstanzen\n  Primäre Instanzen :: Familie\n  Sekundäre Instanzen :: Bildungs- und Erziehungsinstitutionen (z. B. Kita, Grundschule, Hochschule)\n  Tertiäre Instanzen :: Freizeitorganisationen, Medien\n:::\n\nNeben dem offiziellen Bildungs- und Erziehungsauftrag wirkt in der Schule der **heimliche Lehrplan** (*hidden curriculum*): unintendierte Sozialisationseinflüsse wie das Einhalten sozialer Regeln und Routinen (Jackson, 1975) sowie Schülerstrategien wie das Unterdrücken von Spontanität oder das Vortäuschen von Aufmerksamkeit (F37–38).",
  "karten": [
   {
-   "id": "sb2-v7-k01",
-   "vl": 7,
-   "vorne": "Émile Durkheim",
-   "hinten": "Begründer des Sozialisationskonzepts; definiert Sozialisation als Vergesellschaftung der menschlichen Natur.",
-   "folie": "9–10"
-  },
-  {
-   "id": "sb2-v7-k02",
-   "vl": 7,
-   "vorne": "Internalisierung",
-   "hinten": "Verinnerlichung von gesellschaftlichen Normen durch das Individuum.",
-   "folie": 10,
-   "paar": [
-    "Internalisierung",
-    "Verinnerlichung von gesellschaftlichen Normen durch das Individuum."
-   ]
-  },
-  {
    "id": "sb2-v7-k03",
    "vl": 7,
-   "vorne": "Persönlichkeit",
+   "vorne": "Was ist **Persönlichkeit**?",
    "hinten": "Individuelle und einmalige Struktur körperlicher und psychischer Merkmale, Eigenschaften und Dispositionen.",
    "folie": 5
   },
   {
    "id": "sb2-v7-k04",
    "vl": 7,
-   "vorne": "Persönlichkeitsentwicklung",
+   "vorne": "Was ist **Persönlichkeitsentwicklung**?",
    "hinten": "Veränderung wesentlicher Elemente der Persönlichkeitsstruktur im Verlauf des Lebens.",
    "folie": 5
   },
   {
-   "id": "sb2-v7-k05",
+   "id": "sb2-v7-k02",
    "vl": 7,
-   "vorne": "Soziale Position (Dahrendorf)",
-   "hinten": "Ort in einem Feld sozialer Beziehungen.",
-   "folie": 15,
+   "vorne": "Was bedeutet **Internalisierung**?",
+   "hinten": "Verinnerlichung von gesellschaftlichen Normen durch das Individuum.",
+   "folie": 10,
    "paar": [
-    "Soziale Position (Dahrendorf)",
-    "Ort in einem Feld sozialer Beziehungen."
+    "Internalisierung",
+    "Normen verinnerlichen"
    ]
   },
   {
-   "id": "sb2-v7-k06",
+   "id": "sb2-v7-k15",
    "vl": 7,
-   "vorne": "Soziale Rolle (Dahrendorf)",
-   "hinten": "Ansprüche der Gesellschaft an die Träger von Positionen.",
-   "folie": 15,
-   "paar": [
-    "Soziale Rolle (Dahrendorf)",
-    "Ansprüche der Gesellschaft an die Träger von Positionen."
-   ]
-  },
-  {
-   "id": "sb2-v7-k07",
-   "vl": 7,
-   "vorne": "Homo sociologicus",
-   "hinten": "Der Mensch als Träger sozial vorgeformter Rollen am Schnittpunkt von Einzelnem und Gesellschaft.",
-   "folie": 15
-  },
-  {
-   "id": "sb2-v7-k08",
-   "vl": 7,
-   "vorne": "Soziales Lernen (Bandura)",
-   "hinten": "Aneignung und Verarbeitung von Normen, Erwartungen und Regeln der Umwelt (Lernen am Modell).",
-   "folie": 24
-  },
-  {
-   "id": "sb2-v7-k09",
-   "vl": 7,
-   "vorne": "Innere Realität (Hurrelmann & Bauer)",
-   "hinten": "Körperliche und psychische Dispositionen und Eigenschaften eines Menschen.",
-   "folie": 27
-  },
-  {
-   "id": "sb2-v7-k10",
-   "vl": 7,
-   "vorne": "Äußere Realität (Hurrelmann & Bauer)",
-   "hinten": "Gegebenheiten der sozialen und physischen Umwelt.",
-   "folie": 27
-  },
-  {
-   "id": "sb2-v7-k11",
-   "vl": 7,
-   "vorne": "Produktive Realitätsverarbeitung",
-   "hinten": "Aktive, dauerhafte und individuelle Auseinandersetzung mit der inneren und äußeren Realität.",
-   "folie": "27–29"
+   "vorne": "Was ist der **heimliche Lehrplan** (hidden curriculum)?",
+   "hinten": "Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen (z. B. Regeln, Routinen).",
+   "folie": 37
   },
   {
    "id": "sb2-v7-k12",
    "vl": 7,
-   "vorne": "Primäre Sozialisationsinstanz",
-   "hinten": "Familie.",
+   "vorne": "Was ist die **primäre** Sozialisationsinstanz?",
+   "hinten": "Die Familie.",
    "folie": 32,
    "paar": [
-    "Primäre Sozialisationsinstanz",
-    "Familie."
+    "primäre Sozialisationsinstanz",
+    "Familie"
    ]
   },
   {
    "id": "sb2-v7-k13",
    "vl": 7,
-   "vorne": "Sekundäre Sozialisationsinstanzen",
+   "vorne": "Was sind **sekundäre** Sozialisationsinstanzen?",
    "hinten": "Speziell eingerichtete Bildungs- und Erziehungsinstitutionen mit explizitem Auftrag.",
    "folie": "32–33"
   },
   {
    "id": "sb2-v7-k14",
    "vl": 7,
-   "vorne": "Tertiäre Sozialisationsinstanzen",
-   "hinten": "Freizeitorganisationen, Medien etc.",
+   "vorne": "Was sind **tertiäre** Sozialisationsinstanzen?",
+   "hinten": "Freizeitorganisationen, Medien und Ähnliches.",
    "folie": 32
   },
   {
-   "id": "sb2-v7-k15",
+   "id": "sb2-v7-k01",
    "vl": 7,
-   "vorne": "Heimlicher Lehrplan (hidden curriculum)",
-   "hinten": "Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen (z. B. Regeln, Routinen).",
-   "folie": 37
+   "vorne": "Wofür steht **Émile Durkheim** in der Sozialisationsforschung?",
+   "hinten": "Begründer des Sozialisationskonzepts; definiert Sozialisation als Vergesellschaftung der menschlichen Natur.",
+   "folie": "9–10"
+  },
+  {
+   "id": "sb2-v7-k05",
+   "vl": 7,
+   "vorne": "Was ist eine **soziale Position** nach Dahrendorf?",
+   "hinten": "Ort in einem Feld sozialer Beziehungen.",
+   "folie": 15,
+   "paar": [
+    "soziale Position (Dahrendorf)",
+    "Ort im Feld sozialer Beziehungen"
+   ]
+  },
+  {
+   "id": "sb2-v7-k06",
+   "vl": 7,
+   "vorne": "Was ist eine **soziale Rolle** nach Dahrendorf?",
+   "hinten": "Ansprüche der Gesellschaft an die Träger von Positionen.",
+   "folie": 15,
+   "paar": [
+    "soziale Rolle (Dahrendorf)",
+    "Ansprüche an Positionsträger"
+   ]
+  },
+  {
+   "id": "sb2-v7-k07",
+   "vl": 7,
+   "vorne": "Was meint Dahrendorf mit dem **Homo sociologicus**?",
+   "hinten": "Der Mensch als Träger sozial vorgeformter Rollen am Schnittpunkt von Einzelnem und Gesellschaft.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v7-k08",
+   "vl": 7,
+   "vorne": "Was bedeutet **soziales Lernen** nach Bandura?",
+   "hinten": "Aneignung und Verarbeitung von Normen, Erwartungen und Regeln der Umwelt (Lernen am Modell).",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v7-k09",
+   "vl": 7,
+   "vorne": "Was ist die **innere Realität** nach Hurrelmann und Bauer?",
+   "hinten": "Körperliche und psychische Dispositionen und Eigenschaften eines Menschen.",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v7-k10",
+   "vl": 7,
+   "vorne": "Was ist die **äußere Realität** nach Hurrelmann und Bauer?",
+   "hinten": "Gegebenheiten der sozialen und physischen Umwelt.",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v7-k11",
+   "vl": 7,
+   "vorne": "Was meint **produktive Realitätsverarbeitung**?",
+   "hinten": "Aktive, dauerhafte und individuelle Auseinandersetzung mit der inneren und äußeren Realität.",
+   "folie": "27–29"
   }
  ],
  "fragen": [
