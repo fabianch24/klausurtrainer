@@ -156,8 +156,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('verwerfen')); await p.click(k('verwerfen-ja'));
     ok(!(await p.$(k('ok-0-0'))), 'Training verworfen');
     // Plan erstellen: vier Tage, Kraft, übernehmen, das nächste Training rückt nach dem Beenden weiter
-    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-4')); await p.click(k('pw-ziel-kraft'));
-    ok(/Oberkörper und Unterkörper/.test(await p.textContent(k('plan-name'))) && await p.locator('[data-k^="plan-tag-"]').count() === 4 && /3–5/.test(await p.textContent(k('plan-tag-0'))), 'Plan: vier Tage Ober- und Unterkörper, Kraft mit 3 bis 5 Wiederholungen');
+    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-4'));
+    ok(!(await p.$('[data-k^="pw-ziel-"]')) && !(await p.$('[data-k^="pw-erfahrung-"]')) && !(await p.$('[data-k^="pw-geraete-"]')), 'Plan fragt nur noch Tage und Dauer (ab 3.6)');
+    ok(/Oberkörper und Unterkörper/.test(await p.textContent(k('plan-name'))) && await p.locator('[data-k^="plan-tag-"]').count() === 4 && /3 × \d+–\d+/.test(await p.textContent(k('plan-tag-0'))), 'Plan: vier Tage Ober- und Unterkörper, drei Sätze je Übung');
     const vorher = await p.locator('[data-k^="plan-weg-0-"]').count(); await p.click(k('plan-weg-0-0'));
     await p.click(k('plan-dazu-0')); await p.click(k('wahl-dips')); await p.click(k('wahl-los'));
     ok(await p.locator('[data-k^="plan-weg-0-"]').count() === vorher && /Dips/.test(await p.textContent(k('plan-tag-0'))) && await p.locator('[data-k^="plan-rm-"]').count() >= 3, 'Plan anpassen (entfernen, hinzufügen) und Rückmeldung zum Plan');
@@ -194,6 +195,30 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
     ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
     ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  // Ab 3.6: alle Übungen, Gruppen am PC, Reserve-Knöpfe am Handy, Supersatz mit frei gewählter Übung, Dips mit Zusatzgewicht ausgeblendet
+  {
+    const { ctx, p } = await neueSeite(b, 360, 'light');
+    await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste'));
+    const anfang = await p.locator('[data-k^="uebung-"]').count();
+    for (let i = 0; i < 15 && await p.$(k('ue-mehr')); i++) { await p.locator(k('ue-mehr')).scrollIntoViewIfNeeded(); await p.waitForTimeout(150); }
+    const alle = await p.locator('[data-k^="uebung-"]').count();
+    ok(anfang === 80 && alle > 700 && !(await p.$(k('ue-mehr'))), 'Übungen: alle ' + alle + ' sichtbar, beim Scrollen nachgeladen');
+    await p.fill(k('suche'), 'Zusatzgewicht'); ok(!(await p.$(k('uebung-weighted-dips'))), 'Dips mit Zusatzgewicht ausgeblendet');
+    await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    await satz(p, 0, 0, '60', '8');
+    ok(await p.evaluate(() => [...document.querySelectorAll('[data-k^="rir-0-0-"]')].every((e) => e.scrollWidth <= e.clientWidth + 1 && e.getBoundingClientRect().height >= 44)), 'Reserve-Knöpfe passen auf 360 px (Versagen klein darunter)');
+    await p.click(k('rir-0-0-0'));
+    const namen = await p.evaluate(() => window.__kb.S.aktiv.uebungen.map((x) => x.u));
+    await p.click(k('ue-menue-0')); await p.click(k('ue-supersatz-3'));
+    ok(await p.evaluate((n) => { const a = window.__kb.S.aktiv.uebungen; return a[1].u === n[3] && !!a[0].ss && a[0].ss === a[1].ss; }, namen), 'Supersatz mit frei gewählter Übung, sie rückt direkt dahinter');
+    await ctx.close();
+  }
+  {
+    const { ctx, p } = await neueSeite(b, 1280, 'light');
+    await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste'));
+    ok(await p.evaluate(() => [...document.querySelectorAll('.chips button')].every((e) => { const r = e.getBoundingClientRect(); return r.right <= innerWidth && r.left >= 0; })), '1280 px: alle Muskelgruppen ohne Wischen anklickbar');
     await ctx.close();
   }
   await b.close(); server.close();

@@ -50,6 +50,7 @@ function satzAbhaken(xi, si) {
   const alle = S.aktiv.uebungen, gruppe = x.ss ? alle.filter((y) => y.ss === x.ss) : [x], naechste = x.ss ? alle.slice(xi + 1).find((y) => y.ss === x.ss) : null;
   if (naechste) { stoppeTimer(); S.hinweis = "Weiter mit " + uebung(naechste.u).name + " (Supersatz)"; } else starteTimer(Math.max(...gruppe.map(pauseVon)));
   S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false ? { xi, si } : null;
+  S.frisch = xi + "-" + si; if (navigator.vibrate) navigator.vibrate(12);
   sichern(); render();
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
@@ -79,6 +80,12 @@ function supersatz(xi, an) { // mit der nächsten Übung verbinden oder lösen (
   if (an) { const y = a[xi + 1]; if (!y) return; const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; }
   else { const id = x.ss; delete x.ss; const rest = a.filter((y) => y.ss === id); if (rest.length < 2) for (const y of rest) delete y.ss; }
   sichern(); render();
+}
+// Supersatz mit frei gewählter Übung (ab 3.6, Fabians Wunsch): der Partner rückt direkt hinter die Übung
+function supersatzMit(xi, j) {
+  const a = S.aktiv.uebungen, x = a[xi], y = a[j]; if (!x || !y || x === y) return;
+  a.splice(j, 1); a.splice(a.indexOf(x) + 1, 0, y);
+  const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; sichern(); render();
 }
 function trainingVerwerfen() { S.aktiv = null; stoppeTimer(); S.dialog = null; sichern(); render(); }
 function trainingBeenden() {

@@ -62,6 +62,10 @@ def muskeln(e):
     return " ".join(haupt), " ".join(hilf)
 
 
+# Ausgeblendet (bleiben für alte Trainings lesbar, erscheinen aber nicht mehr in Listen). Fabian, 28.11.2026: „nur Dips drinlassen“
+AUS = {"weighted-dips"}
+
+
 def main(quelle):
     daten = json.load(open(quelle, encoding="utf-8"))
     alle = {e["id"]: e for e in daten["exercises"]}
@@ -76,11 +80,11 @@ def main(quelle):
         haupt, hilf = muskeln(e)
         bilder = e.get("images", {}).get("flat", {})
         zeilen.append([uid, e["id"], (deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
-                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip()])
+                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip(), 1 if e["id"] in AUS else 0])
         anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or [], e.get("instructions_en") or [], e.get("tips_en") or []]
     ZIEL.mkdir(exist_ok=True)
     kopf = {"hinweis": "Erzeugt von gym/werkzeug/katalog.py aus RepDB (free tier, " + str(daten.get("count")) + " Übungen). Exercise data by RepDB (repdb.co).",
-            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met", "name_en"]}
+            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met", "name_en", "aus"]}
     (ZIEL / "katalog.json").write_text(json.dumps({**kopf, "uebungen": zeilen}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (ZIEL / "anleitung.json").write_text(json.dumps(anleitung, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(len(zeilen), "Übungen,", round((ZIEL / "katalog.json").stat().st_size / 1024), "KB Katalog,", round((ZIEL / "anleitung.json").stat().st_size / 1024), "KB Anleitungen")

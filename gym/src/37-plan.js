@@ -1,5 +1,6 @@
 /* ---------- Trainingsplan erstellen (nach dem Vorbild von MacroFactor): Ziel, Tage, Zeit, Erfahrung, Ausstattung ---------- */
-const PLAN_STANDARD = { ziel: "muskel", tage: 3, dauer: 60, erfahrung: "neu", geraete: "studio" };
+// Ab 3.6 fragt der Plan nur noch Tage und Dauer (Fabian: Ziel, Erfahrung und Ort unnötig). Muskelaufbau im Studio, 3 Sätze je Übung, Sätze lassen sich danach ändern
+const PLAN_STANDARD = { ziel: "muskel", tage: 3, dauer: 60, erfahrung: "fortgeschritten", geraete: "studio" };
 // Bewegungsmuster mit passenden Übungen [Fitnessstudio, Kurzhanteln zu Hause]. Tag A nimmt die erste, Tag B die zweite.
 const MUSTER = {
   kniebeuge: [["kniebeugen", "beinpresse", "frontkniebeugen", "goblet"], ["goblet", "bulgarisch"]],
@@ -100,13 +101,11 @@ function viewPlan() {
     werte.map(([w, t]) => h("button", { type: "button", "data-k": "pw-" + k + "-" + w, "aria-pressed": o[k] === w ? "true" : "false", onclick: () => { o[k] = w; render(); } }, t))));
   const plan = planAktuell(o), mus = planMuskeln(plan);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"), h("h1", null, "Plan erstellen"),
-      h("p", { class: "leise" }, "Wähle aus, was zu dir passt. Darunter siehst du sofort deinen Plan.")),
+      h("p", { class: "leise" }, "Wähle Tage und Dauer. Darunter siehst du sofort deinen Plan.")),
     h("div", { class: "karte stapel" },
-      planFrage("Was ist dein Ziel?", "ziel", [["muskel", "Muskelaufbau"], ["kraft", "Kraft"], ["beides", "Beides"]]),
       planFrage("Wie viele Tage pro Woche?", "tage", [[2, "2"], [3, "3"], [4, "4"], [5, "5"], [6, "6"]]),
       planFrage("Wie viele Minuten pro Training?", "dauer", [[45, "45"], [60, "60"], [75, "75"], [90, "90"]]),
-      planFrage("Wie lange trainierst du schon?", "erfahrung", [["neu", "Unter einem Jahr"], ["fortgeschritten", "Länger"]]),
-      planFrage("Wo trainierst du?", "geraete", [["studio", "Fitnessstudio"], ["kurzhantel", "Kurzhanteln zu Hause"]])),
+),
     h("h2", { "data-k": "plan-name" }, plan.name),
     h("div", { class: "raster" }, plan.tage.map((t, i) => h("article", { class: "kachel farbe-" + t.farbe, "data-k": "plan-tag-" + i }, h("h3", null, "Tag " + (i + 1) + ": " + t.name),
       h("ul", { class: "plan-liste" }, t.uebungen.map((x, xi) => h("li", { class: "plan-ue" }, h("span", { class: "zahl" }, x.saetze + " × " + x.ziel + "–" + x.bis),

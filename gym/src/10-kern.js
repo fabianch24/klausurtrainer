@@ -124,7 +124,7 @@ function leereDb() {
 }
 const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name } : e); // Übungsname in der gewählten Sprache (ab 3.4)
 const uebung = (id) => lokal(UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" });
-const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG)].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
+const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus)].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 

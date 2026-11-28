@@ -13,7 +13,7 @@ function ansichtWiederherstellen() {
     if (ANSICHTEN.includes(a) && (!["tr", "uebung", "vorlage"].includes(a) || Object.keys(p).length)) { S.ansicht = a; S.para = p; }
   } catch (e) {}
 }
-function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; merkeAnsicht(); render(); window.scrollTo(0, 0); }
+function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); window.scrollTo(0, 0); }
 
 // Englische Oberfläche (ab 3.4, Fabian: „vollständige deutsche und englische Oberfläche mit Sprachwahl“). Die App ist auf Deutsch geschrieben. Bei „English“
 // übersetzt das Wörterbuch I18N_EN nach jedem Zeichnen Texte, Platzhalter und Beschriftungen: ganze Texte direkt, sonst Bausteine (die längsten zuerst).
@@ -34,18 +34,24 @@ function uebersetzen(wurzel) {
     const v = el.getAttribute && el.getAttribute(a); if (v) { const w = tr(v); if (w !== v) el.setAttribute(a, w); } }
 }
 function render() {
+  S.frischJetzt = S.frisch; S.frisch = null; // gerade abgehakter Satz leuchtet nur in diesem Durchgang auf (ab 3.6)
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
     : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : S.aktiv ? viewAktiv() : viewStart();
   const tabs = [["training", "Training", "hantel"], ["fortschritt", "Fortschritt", "kurve"], ["uebungen", "Übungen", "liste"], ["studien", "Studien", "buch"], ["mehr", "Mehr", "punkte"]];
   const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training" }[a] || a;
+  // Bewegung (ab 3.6): Auftritte nur beim Wechsel, nicht bei jedem Neuzeichnen (render baut alles neu)
+  const rein = S.neuAnsicht, dialogNeu = !!S.dialog && S.dialog !== S.dialogVorher, timerNeu = !!S.timer && S.timer !== S.timerVorher, hinweisNeu = !!S.hinweis && S.hinweis !== S.hinweisVorher;
+  S.neuAnsicht = false; S.dialogVorher = S.dialog; S.timerVorher = S.timer; S.hinweisVorher = S.hinweis;
+  const dlg = S.dialog ? dialog() : null, tl = S.timer ? timerLeiste() : null;
+  if (dlg && dialogNeu) dlg.classList.add("neu"); if (tl && timerNeu) tl.classList.add("neu");
   $app.replaceChildren(...[
-    h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") }, inhalt),
-    S.hinweis ? h("div", { class: "hinweis", role: "status", "data-k": "hinweis" }, S.hinweis) : null,
-    h("div", { class: "unten" },
+    h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") + (rein ? " rein" : "") }, inhalt),
+    S.hinweis ? h("div", { class: "hinweis" + (hinweisNeu ? " neu" : ""), role: "status", "data-k": "hinweis" }, S.hinweis) : null,
+    h("div", { class: "unten" + (rein ? " rein" : "") },
       S.aktiv && S.ansicht !== "training" ? h("button", { type: "button", class: "laeuft", "data-k": "zum-training", onclick: () => zeige("training") }, h("span", { class: "punkt" }), h("span", { class: "dehn" }, S.aktiv.name), h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - S.aktiv.start) / 1000))) : null,
-      S.timer ? timerLeiste() : null,
+      tl,
       h("nav", { class: "tabs", "aria-label": "Bereiche" }, tabs.map(([id, name, icon]) => h("button", { type: "button", "data-k": "tab-" + id, "aria-current": aktivTab === id ? "page" : null, onclick: () => zeige(id) }, ic(icon), h("span", null, name))))),
-    S.dialog ? dialog() : null].filter(Boolean));
+    dlg].filter(Boolean));
   if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, 3500); }
   zeichneUhren(); wachHalten(); uebersetzen($app);
 }
@@ -146,7 +152,10 @@ const umstellen = (a, von, zu) => { if (zu < 0 || zu >= a.length || zu === von) 
 function uebungKarte(x, xi) {
   const u = uebung(x.u), emp = empfehlung(x, S.aktiv.id);
   return h("article", { class: "karte uebung" + (x.ss ? " im-supersatz" : ""), "data-k": "ue-" + xi, "data-sort": "training" },
-    x.ss ? h("p", { class: "mini ss-marke", "data-k": "ss-" + xi }, "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
+    x.ss ? h("button", { type: "button", class: "mini ss-marke", "data-k": "ss-" + xi, title: "Zur anderen Übung springen", onclick: () => { // ab 3.6: antippen springt zum Partner
+      const a = S.aktiv.uebungen, j = a.findIndex((y, k) => k > xi && y.ss === x.ss), p = j >= 0 ? j : a.findIndex((y, k) => k !== xi && y.ss === x.ss), el = document.querySelector('[data-k="ue-' + p + '"]');
+      if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("zeigen"); void el.offsetWidth; el.classList.add("zeigen"); } } },
+      ic("rechts"), "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
@@ -160,8 +169,9 @@ function satzZeile(x, xi, s, si) {
   const v = vorschlag(x, si), nr = x.saetze.slice(0, si + 1).filter((y) => y.art !== "w").length;
   const feld = (art, wert, platz, label) => h("input", { class: "zahl-eingabe", inputmode: art === "kg" ? "decimal" : "numeric", "data-k": art + "-" + xi + "-" + si, "aria-label": label,
     value: wert == null ? "" : String(wert).replace(".", ","), placeholder: platz == null ? "" : kgText(platz), disabled: s.ok,
-    oninput: (e) => { s[art] = e.target.value; ls.set("kb-aktiv", S.aktiv); } });
-  return h("div", { class: "satz" + (s.ok ? " ok" : "") + (s.rekord ? " rekord" : ""), role: "row", "data-k": "satz-" + xi + "-" + si },
+    oninput: (e) => { s[art] = e.target.value; ls.set("kb-aktiv", S.aktiv); }, onfocus: (e) => { const el = e.target; setTimeout(() => { try { el.setSelectionRange(0, el.value.length); } catch (x) { /* ältere Browser */ } }, 0); } });
+  const frisch = s.ok && S.frischJetzt === xi + "-" + si; // gerade abgehakt: einmal kurz aufleuchten (ab 3.6)
+  return h("div", { class: "satz" + (s.ok ? " ok" : "") + (s.rekord ? " rekord" : "") + (frisch ? " frisch" : ""), role: "row", "data-k": "satz-" + xi + "-" + si },
     h("button", { type: "button", class: "satz-nr art-" + (s.art || "n"), "data-k": "art-" + xi + "-" + si, title: ART_NAME[s.art || "n"] + " (tippen zum Ändern)", "aria-label": "Satz " + (si + 1) + ", " + ART_NAME[s.art || "n"] + ", Art ändern", onclick: () => { S.dialog = { art: "satzart", xi, si }; render(); } }, String(si + 1)),
     h("button", { type: "button", class: "vorher", "data-k": "vorher-" + xi + "-" + si, disabled: !v.alt || s.ok, onclick: () => { s.kg = v.alt.kg; s.wdh = v.alt.wdh; sichern(); render(); } }, v.alt ? kgText(v.alt.kg) + " × " + v.alt.wdh : "–"),
     feld("kg", s.kg, v.kg, "Gewicht Satz " + (si + 1)), feld("wdh", s.wdh, v.wdh, "Wiederholungen Satz " + (si + 1)),
@@ -169,7 +179,7 @@ function satzZeile(x, xi, s, si) {
     s.art && s.art !== "n" ? h("span", { class: "art-marke art-" + s.art, "data-k": "artmarke-" + xi + "-" + si }, ART_NAME[s.art]) : null,
     s.rekord ? h("span", { class: "rekord-marke", "data-k": "rekord-" + xi + "-" + si }, ic("pokal"), " Rekord: " + s.rekord.join(", ")) : null,
     S.rirFrage && S.rirFrage.xi === xi && S.rirFrage.si === si && s.ok ? h("div", { class: "reserve", "data-k": "reserve-" + xi + "-" + si }, h("span", { class: "dehn" }, "Wie viele Wiederholungen wären noch gegangen?"),
-      h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, onclick: () => reserveSetzen(xi, si, r) }, r === 4 ? "4+" : r === 0 ? "0 · Versagen" : String(r))))) : null);
+      h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, "aria-label": r === 0 ? "0, Versagen" : r === 4 ? "4 oder mehr" : String(r), onclick: () => reserveSetzen(xi, si, r) }, r === 0 ? [h("span", null, "0"), h("small", null, "Versagen")] : r === 4 ? "4+" : String(r))))) : null);
 }
 
 /* Verlauf */
@@ -198,9 +208,20 @@ function viewTraining() {
 }
 
 /* Übungen: Liste, Suche, eigene Übungen */
-// Lange Listen (über 700 Übungen): die ersten 80 zeigen, dazu ein Hinweis zum Eingrenzen
+// Lange Listen (über 700 Übungen, ab 3.6 alle, Fabians Wunsch): erst 80, beim Scrollen kommen je 80 dazu, bis alle da sind
 const uebersetzt = (liste) => { for (const el of liste) uebersetzen(el); return liste; };
-const mitMehr = (t, fn) => uebersetzt([...t.slice(0, 80).map(fn), ...(t.length > 80 ? [h("p", { class: "klein leise mitte", "data-k": "ue-mehr" }, (t.length - 80) + " weitere Übungen. Such nach einem Namen oder wähle eine Gruppe.")] : [])]);
+function mitMehr(t, fn, stueck = 80) {
+  const erste = uebersetzt(t.slice(0, stueck).map(fn));
+  if (t.length <= stueck) return erste;
+  let n = stueck;
+  const marke = h("div", { class: "ue-mehr", "data-k": "ue-mehr", "aria-hidden": "true" });
+  const weiter = () => { if (!marke.isConnected) return beob && beob.disconnect(); marke.before(...uebersetzt(t.slice(n, n + stueck).map(fn))); n += stueck;
+    if (n >= t.length) { if (beob) beob.disconnect(); marke.remove(); } else if (beob) { beob.unobserve(marke); beob.observe(marke); } };
+  const beob = window.IntersectionObserver ? new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) weiter(); }, { rootMargin: "800px 0px" }) : null;
+  if (!beob) { while (n < t.length) { erste.push(...uebersetzt(t.slice(n, n + stueck).map(fn))); n += stueck; } return erste; }
+  beob.observe(marke);
+  return [...erste, marke];
+}
 // Anleitung und Tipps von RepDB (ab 3.0), je Übung eine kleine Datei
 function anleitungTeil(id) {
   S.anleitung = S.anleitung || {};
@@ -445,7 +466,9 @@ function dialog() {
       knopf("Aufwärmsätze einfügen", () => { aufwaermen(D.xi); S.dialog = null; render(); }, "ue-aufwaermen", "zweit breit"),
       knopf("Übung tauschen", () => { S.dialog = { art: "wahl", fuer: "tausch", xi: D.xi, gew: [], gruppe: u.gruppe, einzeln: true }; render(); }, "ue-tauschen", "zweit breit"),
       x.ss ? knopf("Supersatz lösen", () => { S.dialog = null; supersatz(D.xi, false); }, "ue-supersatz-weg", "zweit breit")
-        : D.xi < S.aktiv.uebungen.length - 1 ? knopf("Mit der nächsten Übung als Supersatz verbinden", () => { S.dialog = null; supersatz(D.xi, true); }, "ue-supersatz", "zweit breit") : null,
+        : S.aktiv.uebungen.length > 1 ? h("div", { class: "stapel eng", "data-k": "ss-wahl" }, h("p", { class: "klein leise" }, "Supersatz mit … (die gewählte Übung rückt direkt dahinter)"),
+          ...S.aktiv.uebungen.map((y, j) => [y, j]).filter(([, j]) => j !== D.xi).sort((p, q) => (p[1] === D.xi + 1 ? -1 : q[1] === D.xi + 1 ? 1 : p[1] - q[1]))
+            .map(([y, j]) => knopf(uebung(y.u).name, () => { S.dialog = null; supersatzMit(D.xi, j); }, j === D.xi + 1 ? "ue-supersatz" : "ue-supersatz-" + j, "zweit breit links"))) : null,
       h("p", { class: "klein leise" }, "Pause nach jedem Satz"),
       h("div", { class: "segment", role: "group", "aria-label": "Pause" }, [60, 90, 120, 180, 240].map((s) => h("button", { type: "button", "aria-pressed": pauseVon(x) === s ? "true" : "false", onclick: () => { x.pause = s; sichern(); render(); } }, uhr(s)))),
       knopf("Nach oben", () => { uebungSchieben(D.xi, -1); S.dialog = null; render(); }, "ue-hoch", "zweit breit"), knopf("Nach unten", () => { uebungSchieben(D.xi, 1); S.dialog = null; render(); }, "ue-runter", "zweit breit"),

@@ -165,7 +165,9 @@ input, select, textarea { font-size: max(16px, 1em); }
 .reserve { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: var(--blau-hell); border-radius: 12px; padding: 8px 10px; font-size: 14px; }
 .reserve > span { flex: 1 1 100%; }
 .reserve-knoepfe { flex: 1 1 100%; display: flex; gap: 6px; }
-.reserve-knoepfe button { flex: 1; min-width: 40px; height: 34px; border-radius: 10px; border: 0; background: var(--blatt); font-weight: 750; box-shadow: inset 0 0 0 1px var(--linie); }
+.reserve-knoepfe button { flex: 1 1 0; min-width: 0; height: 52px; border-radius: 12px; border: 0; background: var(--blatt); font-weight: 750; font-size: 17px; box-shadow: inset 0 0 0 1px var(--linie);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; line-height: 1.1; padding: 0 2px; }
+.reserve-knoepfe small { font-size: 11px; font-weight: 650; color: var(--leise); white-space: nowrap; }
 .daumen { width: 48px; height: 48px; border-radius: 13px; object-fit: cover; background: #fff; flex: none; box-shadow: inset 0 0 0 1px var(--linie); }
 .daumen.ohne { display: grid; place-items: center; background: var(--blau-hell); color: var(--blau); }
 .daumen.ohne .ic { width: 24px; height: 24px; }
@@ -287,7 +289,7 @@ input, select, textarea { font-size: max(16px, 1em); }
 /* Dialoge: unten als Blatt, auf großen Bildschirmen mittig */
 .dialog-hg { position: fixed; inset: 0; z-index: 30; background: rgba(4, 8, 24, .45); display: flex; align-items: flex-end; justify-content: center; }
 .dialog { width: min(600px, 100%); max-height: 88vh; overflow: auto; background: var(--papier); border-radius: 26px 26px 0 0; padding: 18px var(--rand-r) calc(18px + env(safe-area-inset-bottom)) var(--rand);
-  display: flex; flex-direction: column; gap: 12px; animation: hoch .22s ease-out; box-shadow: 0 -10px 40px rgba(0, 0, 0, .2); }
+  display: flex; flex-direction: column; gap: 12px; box-shadow: 0 -10px 40px rgba(0, 0, 0, .2); }
 .dialog.hoch { height: 88vh; }
 .dialog .wahl-liste { flex: 1; overflow: auto; min-height: 120px; }
 @keyframes hoch { from { transform: translateY(30px); opacity: .6; } }
@@ -299,3 +301,60 @@ input, select, textarea { font-size: max(16px, 1em); }
 .gross-werte span { display: flex; flex-direction: column; color: var(--leise); font-size: 14px; }
 .gross-werte strong { font-size: 22px; color: var(--tinte); }
 @media (prefers-reduced-motion: reduce) { .dialog, .punkt, .clip img:nth-of-type(2) { animation: none; } .clip img:nth-of-type(2) { opacity: 0; } .knopf { transition: none; } }
+
+/* ---------- Ab 3.6: Bewegung und Tippen wie in einer App (Fabians Wunsch) ---------- */
+/* Bedienelemente: keine Textauswahl, kein Kontextmenü beim langen Drücken, Fokusring nur mit Tastatur */
+button, .tabs, .chips, .segment, .kachel, .schalter, .ue-zeile { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; }
+:focus:not(:focus-visible) { outline: none; }
+html, body { overscroll-behavior-y: none; }
+/* Antippen: kurzes Eindrücken, wie bei iOS-Apps (iPhone braucht dafür den touchstart-Hörer in 40-start.js) */
+button { transition: transform .16s cubic-bezier(.3, .7, .4, 1), background-color .2s, color .2s, box-shadow .2s, opacity .2s; }
+button:not(:disabled):not(.griff):active { transform: scale(.96); }
+.ue-zeile:not(:disabled):active, .kachel:not(:disabled):active, .zeile.ue-zeile:active, .knopf.breit:not(:disabled):active { transform: scale(.985); }
+.ue-zeile:active { background: var(--blatt-2); }
+.tabs button:active .ic { transform: scale(.84); }
+.tabs button .ic { transition: transform .18s cubic-bezier(.3, 1.5, .5, 1); }
+.chips button:not(:disabled):active, .segment button:not(:disabled):active, .haken:not(:disabled):active, .reserve-knoepfe button:active { transform: scale(.92); }
+.reserve-knoepfe button:active { background: var(--blau); color: #fff; }
+.reserve-knoepfe button:active small { color: inherit; }
+@media (hover: hover) and (pointer: fine) {
+  .ue-zeile:hover, .chips button:hover, .segment button:hover { filter: brightness(1.03); background-color: var(--blatt-2); }
+  /* Am PC lässt sich die Gruppenleiste nicht wischen: Gruppen umbrechen, alle anklickbar */
+  .chips { flex-wrap: wrap; overflow: visible; }
+}
+/* Bildschirmwechsel: Inhalt gleitet von unten herein, nacheinander (nur beim Wechsel, nicht bei jedem Neuzeichnen) */
+.bewegt .seite.rein > * { animation: rein .38s cubic-bezier(.2, .8, .2, 1) both; }
+.bewegt .seite.rein > :nth-child(2) { animation-delay: .03s; } .bewegt .seite.rein > :nth-child(3) { animation-delay: .06s; }
+.bewegt .seite.rein > :nth-child(4) { animation-delay: .09s; } .bewegt .seite.rein > :nth-child(n+5) { animation-delay: .12s; }
+@keyframes rein { from { opacity: 0; transform: translateY(14px); } }
+.bewegt .unten.rein .tabs [aria-current="page"] .ic { animation: tipp .4s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes tipp { 40% { transform: scale(.78) translateY(1px); } }
+/* Blatt (Dialog) federt von unten herein, der Hintergrund dunkelt ab */
+.bewegt .dialog-hg.neu { animation: abdunkeln .24s ease-out; }
+.bewegt .dialog-hg.neu .dialog { animation: blatt .42s cubic-bezier(.2, .9, .25, 1); }
+@keyframes abdunkeln { from { background: transparent; } }
+@keyframes blatt { from { transform: translateY(45%); } }
+@media (min-width: 700px) { .bewegt .dialog-hg.neu .dialog { animation-name: auf; } }
+@keyframes auf { from { transform: scale(.94); opacity: 0; } }
+/* Pause und Hinweis kommen weich herein */
+.bewegt .timer.neu { animation: hochkommen .36s cubic-bezier(.2, .9, .25, 1); }
+@keyframes hochkommen { from { transform: translateY(28px); opacity: 0; } }
+.bewegt .hinweis.neu { animation: runter .34s cubic-bezier(.2, .9, .25, 1); }
+@keyframes runter { from { transform: translate(-50%, -18px); opacity: 0; } }
+/* Satz abgehakt: Zeile leuchtet kurz grün, der Haken springt, Rekord und Reserve-Frage erscheinen weich */
+.bewegt .satz.frisch { animation: gruen .7s ease-out; }
+@keyframes gruen { from { background: color-mix(in srgb, var(--gruen) 38%, transparent); } }
+.bewegt .satz.frisch .haken { animation: pop .42s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes pop { 40% { transform: scale(1.2); } }
+.bewegt .satz.frisch .rekord-marke { animation: glanz .8s cubic-bezier(.2, .9, .25, 1); }
+@keyframes glanz { from { transform: scale(.85); opacity: 0; } 55% { transform: scale(1.05); opacity: 1; } }
+.bewegt .satz.frisch .reserve { animation: aufklappen .32s cubic-bezier(.2, .9, .25, 1); }
+@keyframes aufklappen { from { opacity: 0; transform: translateY(-8px); } }
+/* Supersatz: antippen springt zur anderen Übung, die kurz aufleuchtet */
+.ss-marke { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 2px 0; font-size: 13px; text-align: left; }
+.ss-marke .ic { width: 15px; height: 15px; }
+.uebung.zeigen { animation: zeigen 1.2s ease-out; }
+@keyframes zeigen { 0%, 30% { box-shadow: inset 4px 0 0 var(--violett), 0 0 0 3px color-mix(in srgb, var(--violett) 55%, transparent); } }
+.ue-mehr { height: 1px; }
+@media (prefers-reduced-motion: reduce) { button:not(:disabled):active { transform: none; } }
