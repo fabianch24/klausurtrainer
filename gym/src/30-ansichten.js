@@ -158,6 +158,7 @@ function uebungKarte(x, xi) {
       ic("rechts"), "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
+    variantenWahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
@@ -230,11 +231,18 @@ function anleitungTeil(id) {
   return a && (a[0].length || a[1].length) ? h("section", { class: "karte stapel", "data-k": "anleitung" }, h("h2", null, "So geht's"), a[0].length ? h("ol", { class: "anleitung" }, a[0].map((t) => h("li", null, t))) : null,
     a[1].length ? h("p", { class: "fett klein" }, "Tipps") : null, a[1].length ? h("ul", { class: "anleitung klein" }, a[1].map((t) => h("li", null, t))) : null) : null;
 }
+// Variante wählen (ab 3.8): Geräte-Knöpfe, wenn die Übung Varianten hat
+function variantenWahl(u, wahl, k) {
+  const vs = variantenVon(u);
+  return vs.length ? h("div", { class: "chips varianten", role: "group", "aria-label": "Variante", "data-k": k || "varianten" },
+    vs.map((v) => h("button", { type: "button", "data-k": "variante-" + v.id, "aria-pressed": v.id === u.id ? "true" : "false", onclick: () => { if (v.id !== u.id) wahl(v.id); } }, v.vt || v.name))) : null;
+}
+const listenUnter = (u) => u.gruppe + " · " + (variantenVon(u).length ? variantenVon(u).length + " Varianten" : GERAETE[u.geraet] || "");
 function viewUebungen() {
   const liste = h("div", { class: "uebungen-liste", "data-k": "ue-liste" });
   const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(S.para.suche || "", S.para.gruppe), (u) => { const r = rekorde(u.id);
     return h("button", { type: "button", class: "zeile ue-zeile", "data-k": "uebung-" + u.id, onclick: () => zeige("uebung", { id: u.id }) }, daumen(u.id),
-      h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, u.name), h("span", { class: "klein leise" }, u.gruppe + " · " + (GERAETE[u.geraet] || ""))),
+      h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, listenName(u)), h("span", { class: "klein leise" }, listenUnter(u))),
       r.kg ? h("span", { class: "klein zahl" }, kgText(r.kg) + " kg") : null, ic("rechts")); }));
   fuellen();
   return [h("header", { class: "kopf" }, h("h1", null, "Übungen")),
@@ -242,12 +250,16 @@ function viewUebungen() {
     h("div", { class: "chips", role: "group", "aria-label": "Muskelgruppe" }, ["Alle", ...GRUPPEN].map((g) => h("button", { type: "button", "data-k": "gruppe-" + g, "aria-pressed": (S.para.gruppe || "Alle") === g ? "true" : "false", onclick: () => { S.para.gruppe = g === "Alle" ? null : g; render(); } }, g))),
     liste, knopf([ic("plus"), "Eigene Übung anlegen"], () => { S.dialog = { art: "neu-uebung", gruppe: S.para.gruppe || "Brust", geraet: "lh" }; render(); }, "eigene-uebung", "zweit breit")];
 }
-const uebungenTreffer = (suche, gruppe) => { const s = suche.trim().toLowerCase(); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || (u.name + " " + (u.name_en || "") + " " + (u.name_de || "")).toLowerCase().includes(s))); };
+// Suche auch in den Namen der Varianten, Bindestrich gleich Leerzeichen („Langhantel-Scott“ findet „Langhantel Scott-Curl“, ab 3.8)
+const suchForm = (t) => String(t).toLowerCase().replace(/[-\s]+/g, " ");
+const suchText = (u) => suchForm([u, ...variantenVon(u)].map((x) => x.name + " " + (x.name_en || "") + " " + (x.name_de || "") + " " + (x.vn || "")).join(" "));
+const uebungenTreffer = (suche, gruppe) => { const s = suchForm(suche.trim()); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || suchText(u).includes(s))); };
 function viewUebung() {
   const u = uebung(S.para.id), r = rekorde(u.id), v = verlaufUebung(u.id), mass = S.para.mass || "e1rm";
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("uebungen") }, ic("links"), "Übungen"),
-      h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), h("span", { class: "leise klein" }, GERAETE[u.geraet] || ""))),
+      h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), variantenVon(u).length ? null : h("span", { class: "leise klein" }, GERAETE[u.geraet] || "")),
+      variantenWahl(u, (id) => zeige("uebung", { id }))),
     bildVon(u.id) ? h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }), h("figcaption", { class: "klein" }, BILDER[u.id] === 1 ? "So sieht die Übung aus" : "Start und Ende der Bewegung")) : null,
     anleitungTeil(u.id),
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
@@ -292,6 +304,7 @@ function viewVorlage() {
           onclick: () => { const y = v.uebungen[i + 1]; if (x.ss && y.ss === x.ss) { delete y.ss; if (!v.uebungen.some((z) => z !== x && z.ss === x.ss)) delete x.ss; } else { const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; } aend(); render(); } }, "Supersatz") : null,
         h("button", { type: "button", class: "text-knopf klein", "aria-label": "Nach oben", disabled: i === 0, onclick: () => { [v.uebungen[i - 1], v.uebungen[i]] = [v.uebungen[i], v.uebungen[i - 1]]; aend(); render(); } }, ic("hoch")),
         h("button", { type: "button", class: "text-knopf klein rot", "data-k": "v-weg-" + i, "aria-label": "Entfernen", onclick: () => { v.uebungen.splice(i, 1); aend(); render(); } }, ic("x"))),
+      variantenWahl(uebung(x.u), (id) => { x.u = id; aend(); render(); }, "v-varianten-" + i),
       h("div", { class: "felder" }, zahlFeld(x, "saetze", "Sätze", 1, 12), zahlFeld(x, "ziel", "Wiederholungen ab", 1, 50), zahlFeld(x, "bis", "bis", 1, 50), zahlFeld(x, "pause", "Pause in Sekunden", 15, 600)))) : leer("Noch keine Übungen in dieser Vorlage."),
     knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: v.id, gew: [] }; render(); }, "v-uebung-dazu", "zweit breit"),
     knopf("Fertig", () => zeige("training"), "v-fertig", "haupt breit"),
@@ -419,9 +432,9 @@ function dialog() {
   if (D.art === "wahl") {
     const liste = h("div", { class: "wahl-liste", "data-k": "wahl-liste" });
     const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(D.suche || "", D.gruppe), (u) => { const an = D.gew.includes(u.id);
-      return h("button", { type: "button", class: "zeile ue-zeile" + (an ? " an" : ""), "data-k": "wahl-" + u.id, "aria-pressed": an ? "true" : "false", onclick: () => { if (D.einzeln) { if (D.plan) planTauschen(D.tag, D.xi, u.id); else tauschen(D.xi, u.id); S.dialog = null; return render(); } D.gew = an ? D.gew.filter((x) => x !== u.id) : [...D.gew, u.id]; fuellen(); los.textContent = D.gew.length ? "Hinzufügen (" + D.gew.length + ")" : "Hinzufügen"; } }, daumen(u.id),
-        h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, u.name), h("span", { class: "klein leise" }, u.gruppe + " · " + (GERAETE[u.geraet] || ""))), h("span", { class: "auswahl" }, an ? ic("haken") : null)); }));
-    const los = knopf("Hinzufügen", () => { const ids = D.gew; if (!ids.length) return zu(); if (D.fuer === "training") uebungenDazu(ids); else if (D.fuer === "plan") planDazu(D.tag, ids); else { const v = S.db.vorlagen[D.fuer]; for (const u of ids) v.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); v.t = jetzt(); sichern(); } S.dialog = null; render(); }, "wahl-los", "haupt breit");
+      return h("button", { type: "button", class: "zeile ue-zeile" + (an ? " an" : ""), "data-k": "wahl-" + u.id, "aria-pressed": an ? "true" : "false", onclick: () => { if (D.einzeln) { if (D.plan) planTauschen(D.tag, D.xi, bevorzugteVariante(u.id)); else tauschen(D.xi, bevorzugteVariante(u.id)); S.dialog = null; return render(); } D.gew = an ? D.gew.filter((x) => x !== u.id) : [...D.gew, u.id]; fuellen(); los.textContent = D.gew.length ? "Hinzufügen (" + D.gew.length + ")" : "Hinzufügen"; } }, daumen(u.id),
+        h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, listenName(u)), h("span", { class: "klein leise" }, listenUnter(u))), h("span", { class: "auswahl" }, an ? ic("haken") : null)); }));
+    const los = knopf("Hinzufügen", () => { const ids = D.gew.map(bevorzugteVariante); if (!ids.length) return zu(); if (D.fuer === "training") uebungenDazu(ids); else if (D.fuer === "plan") planDazu(D.tag, ids); else { const v = S.db.vorlagen[D.fuer]; for (const u of ids) v.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); v.t = jetzt(); sichern(); } S.dialog = null; render(); }, "wahl-los", "haupt breit");
     fuellen();
     inhalt = [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, D.einzeln ? "Übung tauschen" : "Übungen wählen"), h("button", { type: "button", class: "text-knopf", "data-k": "dialog-zu", onclick: zu }, "Abbrechen")),
       h("input", { class: "suche", type: "search", "data-k": "wahl-suche", placeholder: "Übung suchen", oninput: (e) => { D.suche = e.target.value; fuellen(); } }),

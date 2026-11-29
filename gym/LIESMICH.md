@@ -1,6 +1,6 @@
 # Kraftbuch – Gym-Tagebuch (eigene Website)
 
-**Stand:** 28.11.2026 · Version 3.7 (Freunde: Wochenstand von Freund:innen unter Fortschritt › Freunde, Einladungslink, braucht die Regel „gym“ in `src/firestore.rules`, die Fabian veröffentlicht; 3.6: Bewegung und Tippen wie in einer App, alle Übungen in der Liste, Muskelgruppen am PC anklickbar, Reserve-Knöpfe am Handy repariert, Supersatz mit frei gewählter Übung, Plan fragt nur noch Tage und Dauer, „Dips mit Zusatzgewicht“ ausgeblendet; davor 3.5: deutsche Namen für die Übungen über `gym/werkzeug/namen.mjs` und `namen_de.json`)
+**Stand:** 29.11.2026 · Version 3.8 (Varianten: Übungen, die sich nur im Gerät unterscheiden, stehen einmal in der Liste, die Variante wählt man in der Übung, im Training und in der Vorlage; 3.7 Freunde: Wochenstand von Freund:innen unter Fortschritt › Freunde, Einladungslink, braucht die Regel „gym“ in `src/firestore.rules`, die Fabian veröffentlicht; 3.6: Bewegung und Tippen wie in einer App, alle Übungen in der Liste, Muskelgruppen am PC anklickbar, Reserve-Knöpfe am Handy repariert, Supersatz mit frei gewählter Übung, Plan fragt nur noch Tage und Dauer, „Dips mit Zusatzgewicht“ ausgeblendet; davor 3.5: deutsche Namen für die Übungen über `gym/werkzeug/namen.mjs` und `namen_de.json`)
 
 ## Was die App kann
 - **Training:** leer oder aus einer Vorlage starten (Push, Pull, Beine sind vorbereitet). Je Übung eine Satztabelle: Satz, Vorher (letztes Mal, Tippen übernimmt), kg, Wdh, Haken. Leere Felder zeigen einen Vorschlag (nach einem fertigen Satz dessen Gewicht, sonst die Empfehlung, sonst der gleiche Satz vom letzten Mal); ein Haken ohne Eingabe übernimmt ihn. Satzart durch Tippen auf die Nummer: normal, Aufwärmen (A, zählt nicht), Drop (D), bis zum Versagen (V).
@@ -34,6 +34,11 @@
 - Eigener Wochenstand in `gym/<uid>`: name, woche, saetze, serie, letztes {d, n}, rek (höchstens 5 Rekorde der letzten 14 Tage), t. Geschrieben nach jedem Abgleich, nur bei Änderung. Schalter in Mehr › Einstellungen („Freunde sehen meinen Wochenstand“, aus = Dokument gelöscht).
 - Lesen dürfen nur die Person selbst und ihre Freund:innen (Regel `gym` mit `exists()` auf beide Richtungen der Freundschaft). Ohne veröffentlichte Regel zeigt die App „wird gerade eingerichtet“.
 - Test: `gym_test.js` mit nachgebautem Firestore samt Regeln.
+
+## Ab 3.8: Varianten (Fabian: „Scott-Curl und Langhantel-Scott-Curl doppeln sich, lieber in der Übung die Variante wählen“)
+- `gym/werkzeug/katalog.py` bildet Gruppen aus RepDB-Kennungen ohne Geräte-Wörter (barbell-preacher-curl, db-preacher-curl → preacher-curl): 73 Gruppen mit 217 Übungen. Neue Felder `v` (Gruppe), `vt`/`vte` (Gerät als Knopftext), `vh` (Hauptvariante: eigene Übung von Kraftbuch 1 und 2, dann Kennung ohne Gerät, dann Langhantel), `vn`/`vne` (Name ohne Gerät für Listen).
+- App: `VARIANTEN` (10-kern.js, gefüllt beim Laden des Katalogs), Listen zeigen je Gruppe nur die Hauptvariante mit „N Varianten“, die Suche findet auch Namen der Varianten (Bindestrich gleich Leerzeichen). Knöpfe zum Wählen (`variantenWahl`) in der Übung, auf der Übungskarte im Training (wie Tauschen) und in der Vorlage. Aus der Liste hinzugefügt wird die zuletzt trainierte Variante (`bevorzugteVariante`). Gespeicherte Trainings, Vorlagen und Rekorde behalten ihre Kennungen.
+- Test: `gym_test.js` (Scott-Curl einmal in der Liste, Suche nach Variante, Wahl in Übung und Training, nächste Wahl).
 
 ## Ideen für später
 Körpergewicht und Maße. Übungsbewegung als echte Animation geht nicht: RepDB hat je Übung nur Start- und Endbild (keine Videos), errechnete Zwischenbilder (optischer Fluss, 28.11. getestet) zeigen die Stange doppelt. Es bleibt beim Wechsel zwischen Start und Ende. Gestrichen (28.11.2026): Apple Health über Kurzbefehle, Ton zum Pausenende bei gesperrtem Bildschirm über Push (bräuchte ein Konto bei einem Zeitplan-Dienst), Garmin.

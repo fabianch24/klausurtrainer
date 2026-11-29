@@ -74,6 +74,7 @@ function muskelnVon(uid) {
 // Fotos je Übung (Start- und Endposition), trägt bauen.py ein. Ohne Foto zeigt die App ein Symbol.
 const BILDER = {};
 const I18N_EN = {}; // beim Bauen eingesetzt (ab 3.4): Wörterbuch deutsch → englisch
+const VARIANTEN = {}; // ab 3.8: Gruppe → Kennungen, Hauptvariante zuerst (gym/werkzeug/katalog.py, Felder v, vt, vh, vn)
 const KATALOG = {}; // ab 3.0: über 700 Übungen von RepDB (katalog.json), lädt beim Start. BILDER: 2 Start und Ende, 1 ein Bild
 // Ordner „abb“ (ab 3.1): neue Adresse, damit iPhones keine alten Fotos aus dem Zwischenspeicher zeigen. Alle Bilder im selben Zeichenstil von RepDB.
 const bildVon = (uid) => (BILDER[uid] ? ["abb/" + uid + "-0.webp", "abb/" + uid + (BILDER[uid] === 2 ? "-1" : "-0") + ".webp", "abb/" + uid + "-k.webp"] : null); // Start, Ende, Vorschau
@@ -122,9 +123,19 @@ function leereDb() {
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
   return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
-const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name } : e); // Übungsname in der gewählten Sprache (ab 3.4)
+const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name, vn: e.vne || e.vn, vt: e.vte || e.vt } : e); // Übungsname in der gewählten Sprache (ab 3.4)
 const uebung = (id) => lokal(UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" });
-const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus)].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
+// Varianten (ab 3.8): In Listen steht je Gruppe nur die erste (Hauptvariante); gewählt wird die Variante in der Übung.
+const verborgeneVariante = (u) => !!(u.v && VARIANTEN[u.v] && VARIANTEN[u.v].length > 1 && VARIANTEN[u.v][0] !== u.id);
+const variantenVon = (u) => (u && u.v && VARIANTEN[u.v] && VARIANTEN[u.v].length > 1 ? VARIANTEN[u.v].map(uebung) : []);
+const listenName = (u) => (variantenVon(u).length && u.vn) || u.name;
+function bevorzugteVariante(id) { // zuletzt trainierte Variante der Gruppe, sonst die gewählte
+  const ids = variantenVon(uebung(id)).map((u) => u.id);
+  if (!ids.length) return id;
+  for (const tr of trainingsNeu()) { const x = tr.uebungen.find((y) => ids.includes(y.u)); if (x) return x.u; }
+  return id;
+}
+const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 

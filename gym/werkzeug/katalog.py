@@ -5,7 +5,7 @@
 # Lizenz: Nutzung in Apps und Websites erlaubt, sichtbarer Vermerk „Exercise data by RepDB (repdb.co)“ (in „Mehr“), nicht als Datensatz
 # weitergeben, Bilder nur verkleinern, zuschneiden oder umfärben, nie als Eingabe für generative KI. Erzeugte Dateien nicht ins Repository legen
 # (zu groß für repo_aendern): bauen.py soll sie beim Bauen erzeugen (Zwischenspeicher gym/.cache, in GitHub Actions mit actions/cache).
-import json, sys, pathlib
+import json, re, sys, pathlib
 
 ZIEL = pathlib.Path(__file__).resolve().parent.parent / "katalog"
 # Deutsche Namen für Übungen, die bei RepDB nur englisch heißen (ab 3.5, erzeugt von gym/werkzeug/namen.mjs, Korrekturen von Hand direkt dort)
@@ -66,6 +66,58 @@ def muskeln(e):
 AUS = {"weighted-dips"}
 
 
+# Varianten (ab Kraftbuch 3.8, Fabians Wunsch 28.11.2026: „Scott-Curl und Langhantel-Scott-Curl doppeln sich, lieber in der Übung die
+# Variante wählen“): Übungen, die sich nur im Gerät oder in einem Arm unterscheiden, bilden eine Gruppe. Schlüssel ist die RepDB-Kennung
+# ohne Geräte-Wörter (barbell-preacher-curl, db-preacher-curl → preacher-curl). In Listen steht nur die Hauptvariante (eigene Übung von
+# Kraftbuch 1 und 2 vor der Kennung ohne Gerät vor Langhantel), in der Übung und im Training wählt man die Variante.
+GERAET_WOERTER = ["smith-machine", "smith", "ez-bar", "barbell", "dumbbell", "db", "machine", "cable", "kettlebell", "kb", "resistance-band", "band", "lever", "one-arm", "single-arm", "trap-bar", "plate"]
+VARIANTE = {"barbell": ("Langhantel", "Barbell"), "ez_bar": ("SZ-Stange", "EZ bar"), "trap_bar": ("Trap-Bar", "Trap bar"), "dumbbell": ("Kurzhantel", "Dumbbell"),
+            "kettlebell": ("Kettlebell", "Kettlebell"), "cable": ("Kabel", "Cable"), "smith_machine": ("Multipresse", "Smith machine"), "resistance_band": ("Band", "Band"),
+            "loop_band": ("Band", "Band"), "plates": ("Hantelscheibe", "Plate"), None: ("Körpergewicht", "Bodyweight")}
+OHNE_GERAET_DE = r"(?i)\b(langhantel|kurzhantel|sz-stangen?|kabelzug|kabel|multipresse|smith-maschine|maschinen?|kettlebell|widerstandsband|einarmige[rsn]?|einarmig)(-|\s+)|\s+(an der maschine|am kabelzug|mit (der )?sz-stange|mit (dem )?widerstandsband|mit kurzhanteln?|mit langhantel)\b"
+OHNE_GERAET_EN = r"(?i)\b(barbell|dumbbell|db|ez[- ]bar|cable|smith machine|machine|kettlebell|band|single[- ]arm|one[- ]arm)(-|\s+)|\s+(machine)\b"
+
+
+def gruppenschluessel(rid):
+    t, weiter = rid, True
+    while weiter:
+        weiter = False
+        for w in GERAET_WOERTER:
+            if t.startswith(w + "-"): t, weiter = t[len(w) + 1:], True
+            if t.endswith("-" + w): t, weiter = t[:-len(w) - 1], True
+            if "-" + w + "-" in t: t, weiter = t.replace("-" + w + "-", "-"), True
+    return t
+
+
+def ohne_geraet(name, muster):
+    rest = re.sub(r"\s{2,}", " ", re.sub(muster, " ", name)).strip(" -")
+    return rest[:1].upper() + rest[1:] if len(rest) >= 4 else name
+
+
+def varianten(alle, rueck, deutsch):
+    gruppen = {}
+    for e in alle.values():
+        if e["category"] in ("stretching", "cardio") or e["id"] in AUS: continue
+        gruppen.setdefault(gruppenschluessel(e["id"]), []).append(e)
+    aus = {}
+    for k, liste in gruppen.items():
+        if len(liste) < 2: continue
+        rang = lambda e: (e["id"] not in rueck, e["id"] != k, e.get("equipment") != "barbell", e.get("is_unilateral") or False, e["id"])
+        liste.sort(key=rang)
+        eq = lambda e: e.get("equipment") if e.get("equipment") in VARIANTE else ("machine" if str(e.get("equipment") or "").endswith("_machine") else e.get("equipment"))
+        etiketten = [VARIANTE.get(eq(e), ("Maschine", "Machine") if eq(e) == "machine" else (str(e.get("equipment")).replace("_", " ").capitalize(),) * 2) for e in liste]
+        beide = len({bool(e.get("is_unilateral")) for e in liste}) > 1
+        etiketten = [(de + " einarmig", en + ", single-arm") if beide and e.get("is_unilateral") else (de, en) for e, (de, en) in zip(liste, etiketten)]
+        for i, (e, (de, en)) in enumerate(zip(liste, etiketten)):
+            if [x[0] for x in etiketten].count(de) > 1:  # gleiches Gerät zweimal: dann der volle Name
+                de, en = (deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), (e.get("name_en") or "").strip()
+            haupt = liste[0]
+            aus[e["id"]] = {"v": k, "vt": de, "vte": en, "vh": 1 if i == 0 else 0,
+                            "vn": ohne_geraet((deutsch.get(haupt["id"]) or haupt.get("name_de") or haupt["name_en"]).strip(), OHNE_GERAET_DE) if i == 0 else "",
+                            "vne": ohne_geraet((haupt.get("name_en") or "").strip(), OHNE_GERAET_EN) if i == 0 else ""}
+    return aus
+
+
 def main(quelle):
     daten = json.load(open(quelle, encoding="utf-8"))
     alle = {e["id"]: e for e in daten["exercises"]}
@@ -73,18 +125,19 @@ def main(quelle):
     assert not fehlt, "RepDB kennt diese Übungen nicht: " + ", ".join(fehlt)
     rueck = {r: k for k, r in ALIAS.items()}
     deutsch = json.load(open(NAMEN, encoding="utf-8")) if NAMEN.exists() else {}
-    zeilen, anleitung = [], {}
+    zeilen, anleitung, var = [], {}, varianten(alle, rueck, deutsch)
     for e in sorted(alle.values(), key=lambda x: x["id"]):
         uid = rueck.get(e["id"], e["id"])
         gruppe = "Dehnen" if e["category"] == "stretching" else "Ausdauer" if e["category"] == "cardio" else GRUPPE.get(e.get("body_part"), "Ganzkörper")
         haupt, hilf = muskeln(e)
         bilder = e.get("images", {}).get("flat", {})
         zeilen.append([uid, e["id"], (deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
-                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip(), 1 if e["id"] in AUS else 0])
+                       1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip(), 1 if e["id"] in AUS else 0,
+                       *[var.get(e["id"], {}).get(f, "" if f != "vh" else 0) for f in ("v", "vt", "vte", "vh", "vn", "vne")]])
         anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or [], e.get("instructions_en") or [], e.get("tips_en") or []]
     ZIEL.mkdir(exist_ok=True)
     kopf = {"hinweis": "Erzeugt von gym/werkzeug/katalog.py aus RepDB (free tier, " + str(daten.get("count")) + " Übungen). Exercise data by RepDB (repdb.co).",
-            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met", "name_en", "aus"]}
+            "felder": ["id", "repdb", "name", "gruppe", "geraet", "haupt", "hilf", "art", "einseitig", "bilder", "met", "name_en", "aus", "v", "vt", "vte", "vh", "vn", "vne"]}
     (ZIEL / "katalog.json").write_text(json.dumps({**kopf, "uebungen": zeilen}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (ZIEL / "anleitung.json").write_text(json.dumps(anleitung, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(len(zeilen), "Übungen,", round((ZIEL / "katalog.json").stat().st_size / 1024), "KB Katalog,", round((ZIEL / "anleitung.json").stat().st_size / 1024), "KB Anleitungen")

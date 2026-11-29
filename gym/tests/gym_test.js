@@ -204,7 +204,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const anfang = await p.locator('[data-k^="uebung-"]').count();
     for (let i = 0; i < 15 && await p.$(k('ue-mehr')); i++) { await p.locator(k('ue-mehr')).scrollIntoViewIfNeeded(); await p.waitForTimeout(150); }
     const alle = await p.locator('[data-k^="uebung-"]').count();
-    ok(anfang === 80 && alle > 700 && !(await p.$(k('ue-mehr'))), 'Übungen: alle ' + alle + ' sichtbar, beim Scrollen nachgeladen');
+    ok(anfang === 80 && alle > 500 && !(await p.$(k('ue-mehr'))), 'Übungen: alle ' + alle + ' sichtbar (Varianten zusammengefasst), beim Scrollen nachgeladen');
     await p.fill(k('suche'), 'Zusatzgewicht'); ok(!(await p.$(k('uebung-weighted-dips'))), 'Dips mit Zusatzgewicht ausgeblendet');
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     await satz(p, 0, 0, '60', '8');
@@ -253,6 +253,30 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok((await layout(p)).length === 0, '390 px: Freunde passen in die Breite ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => { window.__kb.S.nutzer = null; window.__kb.render(); });
     ok(!!(await p.$(k('freunde-anmelden'))) && !fehler.length, 'Ohne Anmeldung: Hinweis auf Mehr, keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  // Ab 3.8: Varianten in der Übung wählen statt doppelter Einträge (Fabian: „Scott-Curl und Langhantel-Scott-Curl doppeln sich“)
+  {
+    const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
+    await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste')); await p.fill(k('suche'), 'Scott');
+    const treffer = await p.evaluate(() => [...document.querySelectorAll('[data-k^="uebung-"]')].map((e) => e.dataset.k));
+    ok(treffer.includes('uebung-preacher-curl') && !treffer.some((t) => /barbell-preacher|db-preacher|machine-preacher/.test(t)) && /5 Varianten/.test(await p.textContent(k('uebung-preacher-curl'))),
+      'Scott-Curl steht einmal in der Liste, mit 5 Varianten (' + treffer.join(', ') + ')');
+    await p.fill(k('suche'), 'Langhantel-Scott');
+    ok(await p.locator(k('uebung-preacher-curl')).count() === 1, 'Suche nach einer Variante findet die Übung');
+    await p.click(k('uebung-preacher-curl')); await p.click(k('variante-barbell-preacher-curl'));
+    ok(/Langhantel/.test(await p.textContent('h1')) && await p.getAttribute(k('variante-barbell-preacher-curl'), 'aria-pressed') === 'true', 'In der Übung die Variante wählen');
+    await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    const dazu = async () => { await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'Scott'); await p.click(k('wahl-preacher-curl')); await p.click(k('wahl-los'));
+      return p.evaluate(() => window.__kb.S.aktiv.uebungen.length - 1); };
+    const xi = await dazu();
+    await p.click(k('varianten-' + xi) + ' ' + k('variante-db-preacher-curl'));
+    ok(await p.evaluate((i) => window.__kb.S.aktiv.uebungen[i].u, xi) === 'db-preacher-curl' && /Kurzhantel/.test(await p.textContent(k('ue-' + xi))), 'Im Training die Variante wechseln');
+    await satz(p, xi, 0, '12', '10'); await beenden(p); await p.click(k('fertig-zu'));
+    await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    const xi2 = await dazu();
+    ok(await p.evaluate((i) => window.__kb.S.aktiv.uebungen[i].u, xi2) === 'db-preacher-curl', 'Beim nächsten Mal kommt die zuletzt trainierte Variante');
+    ok(!fehler.length, 'Varianten: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
   {
