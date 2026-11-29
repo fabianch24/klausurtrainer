@@ -613,5 +613,20 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(/- tests\/: [^\n]*ki_kern_test\.mjs/.test(JSON.stringify(w.anfragen[w.anfragen.length - 1].body).replace(/\\n/g, "\n")), "Werkstatt: Dateiliste kompakt, Tests nur mit Namen");
 }
 
+{ // Offene Fragen (ab 5.52): eigene Antwort mit Musterlösung und Folien vergleichen
+  const w = welt({}, { text: (m, t) => (/ANTWORT \(zu bewerten\)/.test(t) ? JSON.stringify({ urteil: "teilweise", richtig: ["Bedeutungsunterscheidung stimmt"], fehlt: ["Kleinste Einheit fehlt", " "], falsch: [], tipp: "Nenne ein Minimalpaar." }) : "x") });
+  const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
+  const r = await ruf(w, { was: "bewerten", frage: "Was ist ein Phonem?", muster: "Die kleinste bedeutungsunterscheidende Einheit der Lautsprache.", antwort: "Ein Laut, der Bedeutungen unterscheidet.", modul: "fw1-spr", vl: 3 });
+  const an = JSON.stringify(w.anfragen[w.anfragen.length - 1].body);
+  ok(r.body.ok && r.body.urteil === "teilweise" && r.body.fehlt.length === 1 && r.body.richtig[0] === "Bedeutungsunterscheidung stimmt" && r.body.tipp === "Nenne ein Minimalpaar."
+    && r.body.stellen.length >= 1 && r.body.stellen.every((s) => s.m === "fw1-spr") && /MUSTERLÖSUNG: Die kleinste/.test(an) && /AUSZ/.test(an),
+    "Offene Frage: Urteil, was fehlt und Fundstellen aus dem Modul; Musterlösung und Folien gehen an das Modell (5.52)");
+  const g = await ruf(w, { was: "bewerten", frage: "Was ist ein Phonem?", muster: "Kleinste Einheit.", antwort: "Ein Laut.", modul: "gibtsnicht" }, GAST);
+  ok(g.body.ok && typeof g.body.rest === "number" && g.body.stellen.every((s) => !("auszug" in s)), "Offene Fragen auch mit offenem Zugang (zählt zum Tageskontingent, ohne Wortlaut der Folien)");
+  ok((await ruf(w, { was: "bewerten", frage: "Was ist ein Phonem?", antwort: "  " })).status === 400, "Offene Frage ohne Antwort: Eingabefehler");
+  const u = welt({}, { text: () => "kein JSON" });
+  ok((await ruf(u, { was: "bewerten", frage: "Was ist ein Phonem?", antwort: "Ein Laut." })).body.urteil === "unklar", "Unbrauchbare Bewertung: Urteil „unklar“");
+}
+
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");
 process.exit(fehler.length ? 1 : 0);

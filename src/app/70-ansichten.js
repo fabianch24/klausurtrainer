@@ -62,6 +62,7 @@ function render() {
     else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
+    else if (a.name === "offen" && p && kiSichtbar()) zeige(viewOffen(p));
     else if (a.name === "erfolge") zeige(viewErfolge());
     else if (a.name === "profil") zeige(viewProfil());
     else if (a.name === "freunde") zeige(viewFreunde());
@@ -238,7 +239,9 @@ function viewPruefung(p) {
   }
   // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
   if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
-    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand.")));
+    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand."),
+    // Offene Fragen (ab 5.52): selbst formulieren, die KI vergleicht mit Karteikarte und Folien
+    offenPool(p).length ? knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit") : null));
   out.push(infoBox(p));
   return out;
 }

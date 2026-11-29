@@ -22,6 +22,7 @@ if [ "$ART" = "voll" ]; then
   node tests/layout_qa.js "$B"
   node tests/ki_layout.js "$B"
   node tests/tag_test.js "$B"
+  node tests/offen_test.js "$B" # Offene Fragen üben (ab 5.52)
   node tests/bewegung_test.js "$B" # Bildschirmwechsel, Himmel und Auftritt (ab 5.33)
   node tests/puter_test.js # Claude und ChatGPT über Puter (ab 5.34)
   node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
