@@ -40,6 +40,7 @@ async function tagLaden(still) {
     ls.set("kt-tag", S.tag.daten);
   } catch (e) { S.tag.fehler = e.meldung || "Fehler beim Laden."; }
   S.tag.laedt = false; renderWennRuhig();
+  if (!S.tag.fehler) folienFristen();
 }
 // Beim Öffnen auffrischen, wenn der Stand älter als ein paar Minuten ist
 function tagFrisch(minuten) { const d = S.tag.daten; if (!d || jetzt() - Date.parse(d.stand || 0) > minuten * 60000) tagLaden(true); }
@@ -212,6 +213,45 @@ async function fristEintragen(form) {
   } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; S.tag.fristEntwurf = d; }
   S.tag.fristSendet = false; render();
 }
+// Fristen von Folien (ab 5.51, Fabians Wunsch): Die Lernpfad-Automatik liest Fristen mit Datum aus neuen Folien
+// (werkzeug/vorlesung/neu.mjs, in index.json „fristen“). Mein Tag trägt jede künftige davon einmal als eigene Frist ein, mit Vorlesung
+// und Folie im Titel. Steht dieselbe Abgabe schon in der Liste (wie gleicheAbgabe_ im Google-Skript: gleiches Fach und gleiche Nummer,
+// ohne Nummern höchstens einen Tag auseinander), etwa aus Moodle oder von einem anderen Gerät, wird nichts eingetragen. Kommt sie später
+// in Moodle, zeigt das Skript nur noch die Moodle-Aufgabe. Gemerkt wird je Gerät in localStorage „kt-folienfristen“, höchstens 3 neue je Laden.
+const FOLIEN_FRISTEN = "kt-folienfristen";
+const abgabeNr = (t) => { const m = /(selbsteinsch|aufgabe|abgabe|übung|uebung|blatt)\D{0,30}?(\d{1,2})(?!\d)/i.exec(String(t || "")); return m ? (/selbst/i.test(m[1]) ? "s" : "a") + Number(m[2]) : ""; };
+const gleicheAbgabe = (x, fach, titel, datum) => {
+  if (x.fach !== fach) return false;
+  const a = abgabeNr(x.titel), b = abgabeNr(titel);
+  return a && b ? a === b : Math.abs(fristTage(x.faellig) - fristTage(datum)) <= 1;
+};
+// Hinten „(Vorlesung 7, Folie 13)“. Würde das Skript darin eine falsche Nummer finden („Blatt hochladen, bis 12 Uhr“ wäre Nummer 12),
+// stehen Folie und Uhrzeit vorn.
+function folienTitel(f) {
+  const bis = f.uhrzeit ? ", bis " + String(f.uhrzeit).replace(/^0/, "").replace(/:00$/, "") + " Uhr" : "";
+  const hinten = f.was + bis + " (Vorlesung " + f.vl + ", Folie " + f.folie + ")";
+  return abgabeNr(hinten) === abgabeNr(f.was) ? hinten : "Folie " + f.folie + " (Vorlesung " + f.vl + ")" + bis + ": " + f.was;
+}
+async function folienFristen() {
+  const alle = (S.index && Array.isArray(S.index.fristen) && S.index.fristen) || [];
+  if (S.tag.folienLaeuft || !tagSichtbar() || !abgabenListe()) return;
+  S.tag.folienLaeuft = true;
+  const gemerkt = ls.get(FOLIEN_FRISTEN, null) || {}, heute = lokalerTag(jetzt()), alt = lokalerTag(jetzt() - 60 * 864e5), neu = [];
+  try {
+    for (const f of alle) {
+      if (!f || !f.id || !f.was || gemerkt[f.id] || !(String(f.datum) >= heute)) continue;
+      const titel = folienTitel(f);
+      if (abgabenListe().some((x) => gleicheAbgabe(x, f.fach, titel, f.datum))) { gemerkt[f.id] = f.datum; continue; }
+      if (neu.length >= 3) break;
+      abgabenSetzen(await brueckeRuf({ was: "frist", titel, fach: f.fach, datum: f.datum }));
+      gemerkt[f.id] = f.datum; neu.push(f);
+    }
+  } catch (e) {} // still: beim nächsten Laden noch einmal
+  for (const k of Object.keys(gemerkt)) if (!(String(gemerkt[k]) >= alt)) delete gemerkt[k];
+  ls.set(FOLIEN_FRISTEN, gemerkt);
+  if (neu.length) S.tag.abMeldung = { fehler: false, text: "Von den Folien eingetragen: " + neu.map((f) => "„" + f.was + "“, fällig " + tagName(f.datum)).join("; ") + "." };
+  S.tag.folienLaeuft = false; renderWennRuhig();
+}
 async function fristWeg(x) {
   if (S.tag.hakt) return;
   S.tag.hakt = x.id; S.tag.abMeldung = null; render();
@@ -259,6 +299,26 @@ function abgabenTeil() {
     liste ? form : null,
     h("p", { class: "mini leise" }, "Aus Moodle mit Fälligkeit und deine eigenen Fristen. Abgehakt gilt auf allen Geräten, in Moodle Abgegebenes hakt sich selbst ab."));
 }
+// Klausuren (ab 5.51, Fabians Wunsch): zwei Wochen vorher steht jede Klausur in Mein Tag (ganz oben) und auf der Startkarte, mit dem
+// Termin aus den Unterlagen (index.json „pruefungen“, gepflegt in src/daten.py) und einem Knopf zum Lernen. Fächer ohne Klausur nie.
+const KLAUSUR_TAGE = 14;
+const klausurTage = (p) => tagNr(Date.parse(p.datum + "T12:00:00")) - tagNr(jetzt());
+const klausurenBald = () => ((S.index && S.index.pruefungen) || []).filter((p) => !p.ohneKlausur && /^\d{4}-\d\d-\d\d$/.test(p.datum || "") && klausurTage(p) >= 0 && klausurTage(p) <= KLAUSUR_TAGE)
+  .sort((a, b) => a.datum.localeCompare(b.datum));
+const klausurWann = (p) => { const n = klausurTage(p); return n === 0 ? "heute" : n === 1 ? "morgen" : "in " + n + " Tagen"; };
+function klausurenTeil() {
+  const ks = klausurenBald();
+  if (!ks.length) return null;
+  return h("section", { class: "blatt stapel", "data-k": "tag-klausuren" },
+    h("h2", { class: "tag-titel" }, ic("ziel"), ks.length === 1 ? "Klausur bald" : "Klausuren bald"),
+    h("div", { class: "stapel", style: "gap:8px" }, ks.map((p) => h("div", { class: "abgabe" + fachFarbe(p.code), "data-k": "klausur-" + p.id },
+      h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;overflow-wrap:anywhere" },
+        h("span", { class: "fett" }, umbrechbar(p.titel)),
+        h("span", { class: "mini leise" }, umbrechbar(p.termin || tagName(p.datum))),
+        p.format ? h("span", { class: "mini leise" }, umbrechbar(p.format)) : null,
+        h("span", { class: "klein" + (klausurTage(p) <= 3 ? " fett" : " leise") }, klausurWann(p))),
+      h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": "klausur-" + p.id + "-lernen", onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } }, "Lernen")))));
+}
 async function tagSuchen(q) {
   S.tag.q = String(q || "").trim(); if (S.tag.q.length < 2) return;
   S.tag.sucht = true; S.tag.treffer = null; render();
@@ -285,17 +345,18 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  return [kopf, abgabenTeil(), stundenplanTeil(), eingang, suche];
+  return [kopf, klausurenTeil(), abgabenTeil(), stundenplanTeil(), eingang, suche];
 }
-// Kurzer Blick auf der Startseite (nur für Fabian): nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
+// Kurzer Blick auf der Startseite (nur für Fabian): Klausur in den nächsten zwei Wochen (ab 5.51), nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {
   if (!tagSichtbar()) return null;
   tagFrisch(15);
-  const d = S.tag.daten || {}, naechste = planNaechste(1)[0], ab = (abgabenListe() || []).find((x) => !x.erledigt && !x.unsicher);
+  const d = S.tag.daten || {}, naechste = planNaechste(1)[0], ab = (abgabenListe() || []).find((x) => !x.erledigt && !x.unsicher), kl = klausurenBald()[0];
   return h("button", { class: "blatt flach tag-karte", type: "button", "data-k": "tag-karte", onclick: () => geh("tag") },
     h("div", { class: "ic-box" }, ic("kalender")),
     h("div", { class: "stapel dehn", style: "gap:2px;text-align:left" },
       h("span", { class: "fett" }, "Mein Tag"),
+      kl ? h("span", { class: "klein", "data-k": "tag-karte-klausur" }, h("span", { class: "fett" }, "Klausur " + klausurWann(kl) + ": "), umbrechbar(kl.kurz)) : null,
       ab ? h("span", { class: "klein" + (fristTage(ab.faellig) < 0 ? " fehler" : ""), "data-k": "tag-karte-abgabe" }, h("span", { class: "fett" }, "Abgabe " + fristWann(ab) + ": "), umbrechbar(ab.titel) + " (" + fachAnzeige(ab.fach) + ")") : null,
       h("span", { class: "klein leise", "data-k": "tag-karte-plan" }, naechste ? tagName(naechste.key) + " " + naechste.von + ": " + umbrechbar(naechste.kurz || naechste.titel) + (naechste.ort ? " (" + umbrechbar(naechste.ort.split(",").pop().trim()) + ")" : "")
         : planDaten() ? "Keine Veranstaltungen in den nächsten Wochen" : S.tag.fehler && !S.tag.laedt ? S.tag.fehler : "Stundenplan lädt …")));

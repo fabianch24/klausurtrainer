@@ -488,5 +488,15 @@
    "folie": 6
   }
  ],
- "reihen": []
+ "reihen": [],
+ "fristen": [
+  {
+   "id": "fd1-v7-t01",
+   "vl": 7,
+   "was": "Abgabeaufgaben: Lernziel als Foto hochladen, Frage im Forum",
+   "datum": "2026-12-01",
+   "uhrzeit": "12:00",
+   "folie": 13
+  }
+ ]
 }

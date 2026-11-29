@@ -9,6 +9,8 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
 STAND = "2026-11-13"
 REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
+# Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
+FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
 sys.path.insert(0, os.path.join(HIER, "inhalt"))
 
 
@@ -54,7 +56,7 @@ def modul(kz):
         return None
     m = dict(lade(os.path.join(ordner, "modul.py"), kz + "_modul").META)
     m["stand"] = STAND
-    m["fragen"], m["karten"], m["aussagen"], m["reihen"] = [], [], [], []
+    m["fragen"], m["karten"], m["aussagen"], m["reihen"], m["fristen"] = [], [], [], [], []
     vls = {v["nr"]: v for v in m["vorlesungen"]}
     hand = set()
     for pfad in sorted(glob.glob(os.path.join(ordner, "v[0-9][0-9].py"))):
@@ -78,6 +80,11 @@ def modul(kz):
             m["stand"] = j["meta"]["erstellt"]
         for art in ("fragen", "karten", "aussagen", "reihen"):
             m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in filter(None, map(stoff, j.get(art, [])))]
+        for t in j.get("fristen", []):
+            if not (isinstance(t, dict) and str(t.get("was", "")).strip() and re.fullmatch(r"\d{4}-\d\d-\d\d", str(t.get("datum", ""))) and t.get("folie")):
+                raise SystemExit(f"{pfad}: Frist ohne Text, Datum (JJJJ-MM-TT) oder Folie: {t}")
+            m["fristen"].append({"id": f'{kz}-v{nr}-{t["datum"]}-f{t["folie"]}', "fach": FRIST_FACH.get(kz, "Sonstiges"), "vl": nr, "folie": str(t["folie"]),
+                                 "was": t["was"].strip(), "datum": t["datum"], **({"uhrzeit": t["uhrzeit"]} if t.get("uhrzeit") else {})})
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 
@@ -170,6 +177,7 @@ if __name__ == "__main__":
     module = [m for m in (modul(kz) for kz in REIHENFOLGE) if m]
     ids, alle_fehler, summe = set(), [], {"fragen": 0, "karten": 0, "aussagen": 0, "reihen": 0}
     vorhanden = {m["id"] for m in module}
+    fristen = sorted((t for m in module for t in m.pop("fristen")), key=lambda t: (t["datum"], t["id"]))
     for m in module:
         fehler, hinweise = pruefen(m, ids)
         alle_fehler += fehler
@@ -182,11 +190,11 @@ if __name__ == "__main__":
         elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
     pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
     # Kennungen für die offene App (20-daten.js): Ändern sich die Lerndaten, lädt sie sie still nach; ändert sich die App, lädt sie neu.
-    daten_hash = hashlib.sha256("".join(open(os.path.join(OUT, m["id"] + ".json"), encoding="utf-8").read() for m in module).encode("utf-8")).hexdigest()[:12]
+    daten_hash = hashlib.sha256(("".join(open(os.path.join(OUT, m["id"] + ".json"), encoding="utf-8").read() for m in module) + json.dumps(fristen)).encode("utf-8")).hexdigest()[:12]
     app_datei = os.path.join(os.path.dirname(HIER), "index.html")
     app_hash = hashlib.sha256(open(app_datei, "rb").read()).hexdigest()[:12] if os.path.exists(app_datei) else ""
     index = {"stand": max([STAND] + [m["stand"] for m in module]), "app": app_hash, "daten": daten_hash,
-             "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen}
+             "module": [{"id": m["id"], "datei": "fragen/" + m["id"] + ".json"} for m in module], "pruefungen": pruefungen, "fristen": fristen}
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
     print("Summe:", summe, "· Fehler:", alle_fehler or "keine")

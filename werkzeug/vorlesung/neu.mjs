@@ -214,8 +214,19 @@ export function baueEinheit(roh, { kz, nr, folien, format = {} }) {
     if (!frage || !erkl || f == null || schritte.length < 3 || schritte.length > 8 || new Set(schritte).size !== schritte.length) { weg.push("Reihenfolge: " + (frage || "leer").slice(0, 60)); continue; }
     reihen.push({ id: id("r" + zwei(reihen.length + 1)), vl: nr, frage, schritte, erklaerung: erkl, folie: f });
   }
+  // Fristen (ab 5.51, Fabians Wunsch: Fristen von neuen Folien in „Mein Tag“): nur mit gültigem Datum (dieses bis übernächstes Jahr)
+  // und Folie, höchstens 6. Die App trägt künftige davon einmal als eigene Frist ein (87-tag.js, index.json „fristen“).
+  const fristen = [], jahr = new Date().getFullYear();
+  for (const t of liste(r.fristen)) {
+    const was = ohneMarkdown(text(t && t.was, 80)), datum = text(t && t.datum, 10), f = folie(t && t.folie, folien), u = text(t && t.uhrzeit, 5);
+    const d = /^\d{4}-\d\d-\d\d$/.test(datum) ? new Date(datum + "T12:00:00Z") : null;
+    const gut = was && d && !isNaN(d) && d.toISOString().slice(0, 10) === datum && d.getUTCFullYear() >= jahr - 1 && d.getUTCFullYear() <= jahr + 2 && f != null;
+    if (!gut || fristen.length >= 6 || fristen.some((x) => x.datum === datum && x.was === was)) { weg.push("Frist: " + (was || "leer")); continue; }
+    const uhr = /^([01]?\d|2[0-3]):[0-5]\d$/.test(u) ? u.padStart(5, "0") : "";
+    fristen.push({ id: id("t" + zwei(fristen.length + 1)), vl: nr, was, datum, ...(uhr ? { uhrzeit: uhr } : {}), folie: f });
+  }
   const recap = recapSaeubern(r.recap, folien);
-  const einheit = { titel: text(r.titel, 80), datum: text(r.datum, 30), recap, karten, fragen, aussagen, reihen };
+  const einheit = { titel: text(r.titel, 80), datum: text(r.datum, 30), recap, karten, fragen, aussagen, reihen, fristen };
   return { einheit, weg, genug: genug(einheit) };
 }
 export const genug = (e) => e.karten.length >= MIN.karten && e.fragen.length >= MIN.fragen && e.aussagen.length >= MIN.aussagen && e.recap.length >= 300;
@@ -230,12 +241,12 @@ export function abschnitte(recap) {
 // Ergebnis des Prüfdurchgangs anwenden: beanstandete Aufgaben und Abschnitte fallen weg, IDs werden neu durchgezählt.
 export function anwenden(einheit, probleme, { kz, nr }) {
   // Kennungen tolerant lesen: „k01“, „[k01]“, „K1“, „fw1-v6-k01“ und „u2“ meinen dasselbe wie in der Liste für den Prüfer.
-  const norm = (x) => { const m = /([kfaru])0*(\d{1,3})\]?\s*$/i.exec(String(x || "").trim()); if (!m) return ""; const b = m[1].toLowerCase(); return b + (b === "u" ? String(+m[2]) : String(+m[2]).padStart(2, "0")); };
+  const norm = (x) => { const m = /([kfarut])0*(\d{1,3})\]?\s*$/i.exec(String(x || "").trim()); if (!m) return ""; const b = m[1].toLowerCase(); return b + (b === "u" ? String(+m[2]) : String(+m[2]).padStart(2, "0")); };
   const raus = new Set(probleme.filter((p) => p && ["falsch", "unbelegt", "mehrdeutig"].includes(String(p.urteil).toLowerCase())).map((p) => norm(p.id)).filter(Boolean));
   const kurz = (d) => d.id.split("-").pop();
   const neu = (arr, b) => arr.filter((d) => !raus.has(kurz(d))).map((d, i) => ({ ...d, id: `${kz}-v${nr}-${b}${zwei(i + 1)}` }));
   const recap = abschnitte(einheit.recap).filter((a) => !raus.has(a.id)).map((a) => a.text).join("\n").trim();
-  return { ...einheit, recap, karten: neu(einheit.karten, "k"), fragen: neu(einheit.fragen, "f"), aussagen: neu(einheit.aussagen, "a"), reihen: neu(einheit.reihen, "r"), entfernt: raus.size };
+  return { ...einheit, recap, karten: neu(einheit.karten, "k"), fragen: neu(einheit.fragen, "f"), aussagen: neu(einheit.aussagen, "a"), reihen: neu(einheit.reihen, "r"), fristen: neu(einheit.fristen || [], "t"), entfernt: raus.size };
 }
 
 export const kTxt = (seiten) => seiten.map((t, i) => `## F${i + 1}\n${String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim()}`).join("\n\n") + "\n";
@@ -259,7 +270,7 @@ Regeln:
 Gib NUR ein JSON-Objekt zurück.`;
 
 function erzeugenAuftrag(modul, nr, titel, folien) {
-  const fmt = modul.format || {};
+  const fmt = modul.format || {}, heute = new Date().toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
   const antworten = fmt.einfach ? `Jede Frage hat genau ${(fmt.optionen || [4])[0]} Antworten, davon genau EINE richtig (Liste "richtig" mit einem Eintrag).`
     : `Jede Frage hat ${(fmt.optionen || [4, 5, 6]).join(", ").replace(/, (\d+)$/, " oder $1")} Antworten; eine oder mehrere können richtig sein (Klausurformat: alle zutreffenden ankreuzen).`;
   return `Kurs: ${modul.titel}. Vorlesung ${nr}${titel ? " („" + titel + "“)" : ""}, ${folien} Folien.
@@ -273,7 +284,9 @@ Antworte mit genau diesem JSON:
  "karten": [{"vorne": "kurze Frage, ohne die Vorlesung verständlich", "hinten": "einfache Antwort, dann der Fachbegriff, knapp", "folie": "12", "paar": ["Begriff", "kurze Bedeutung"]}],
  "fragen": [{"stufe": 3, "frage": "…", "richtig": ["…"], "falsch": ["…", "…", "…"], "erklaerung": "…", "folie": "12-14"}],
  "aussagen": [{"text": "…", "wahr": false, "erklaerung": "…", "folie": "7"}],
- "reihen": [{"frage": "In welcher Reihenfolge …?", "schritte": ["…", "…", "…"], "erklaerung": "…", "folie": "20"}]}
+ "reihen": [{"frage": "In welcher Reihenfolge …?", "schritte": ["…", "…", "…"], "erklaerung": "…", "folie": "20"}],
+ "fristen": [{"was": "Abgabeaufgabe 4: Lernziel hochladen", "datum": "JJJJ-MM-TT", "uhrzeit": "12:00", "folie": "13"}]}
+Fristen ("fristen"): nur was Studierende bis zu einem Kalenderdatum erledigen müssen und was so auf den Folien steht (Abgabe, Hochladen, Anmeldung, Einreichung). Keine Sitzungstermine, keinen Klausurtermin, keine Fristen ohne Datum. "was" höchstens 80 Zeichen, "uhrzeit" leer, wenn keine genannt ist. Fehlt das Jahr, ergänze es passend (heute ist der ${heute}). Keine Fristen auf den Folien: leere Liste.
 Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": Begriff höchstens 40 Zeichen, Bedeutung höchstens 90 Zeichen, sonst "paar" weglassen), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3), 10 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
 
 Überblick ("recap"): 4 bis 7 Abschnitte, jeder beginnt mit "### Überschrift". Listen mit "- ", **fett** für Fachbegriffe, Tabellen mit | Spalte | Spalte |. Folienangaben im Text als (F12) oder (F12–14).
@@ -307,7 +320,7 @@ Folien:
 `;
 }
 const EINORDNEN = `Du ordnest eine PDF-Datei aus einem Uni-Kurs ein. Gib NUR ein JSON-Objekt zurück.`;
-const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas? Fragt ein Element nach Aufbau, Ablauf oder Organisation der Vorlesung statt nach dem Stoff, ist das auch ein Problem (urteil "unbelegt", grund "Veranstaltung").
+const PRUEFEN = `Du prüfst Lernmaterial streng gegen die Vorlesungsfolien. Für jedes Element: Steht der Inhalt so auf der angegebenen Folie (oder den Folien direkt daneben)? Ist die als richtig markierte Lösung eindeutig richtig und ist jede falsche Antwort eindeutig falsch? Stimmt bei Aussagen das Urteil wahr/falsch? Erfindet ein Überblick-Abschnitt etwas? Fragt ein Element nach Aufbau, Ablauf oder Organisation der Vorlesung statt nach dem Stoff, ist das auch ein Problem (urteil "unbelegt", grund "Veranstaltung"). Ausnahme: Elemente „Frist“ sind absichtlich Organisation. Prüfe bei ihnen nur, ob genau diese Frist mit diesem Datum auf der Folie steht (ein ergänztes Jahr ist in Ordnung).
 Gib NUR JSON zurück: {"probleme": [{"id": "f03", "urteil": "falsch" | "unbelegt" | "mehrdeutig", "grund": "kurz"}]}. Nenne nur Elemente mit echtem Problem. Ist alles in Ordnung: {"probleme": []}.`;
 
 // Zweitprüfung (ab 5.37, Fabians Wunsch 24.11.: jeder Überblick wird noch einmal geprüft). Ein zweites Modell prüft nur den Überblick
@@ -546,6 +559,7 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
     ...E.fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage} | richtig: ${f.antworten.filter((_, i) => f.richtig.includes(i)).join(" / ")} | falsch: ${f.antworten.filter((_, i) => !f.richtig.includes(i)).join(" / ")} | Erklärung: ${f.erklaerung} (Folie ${f.folie})`),
     ...E.aussagen.map((a) => `[${kurz(a)}] Aussage (${a.wahr ? "wahr" : "falsch"}): ${a.text} | Erklärung: ${a.erklaerung} (Folie ${a.folie})`),
     ...E.reihen.map((r) => `[${kurz(r)}] Reihenfolge: ${r.frage}: ${r.schritte.join(" → ")} (Folie ${r.folie})`),
+    ...E.fristen.map((t) => `[${kurz(t)}] Frist: ${t.was} bis ${t.datum}${t.uhrzeit ? ", " + t.uhrzeit + " Uhr" : ""} (Folie ${t.folie})`),
     ...abschnitte(E.recap).map((a) => `[${a.id}] Überblick-Abschnitt: ${a.text.replace(/\n/g, " ").slice(0, 900)}`)].join("\n");
   const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + (vorbild ? "\n\nHinweis: Aufgaben im Übungsstil mit neuen Zahlen sind belegt, wenn das Verfahren auf den Folien steht. Rechne sie nach." : "") + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
   const probleme = [p.daten && p.daten.probleme, p.daten && p.daten.problems, p.daten].find(Array.isArray);
@@ -558,10 +572,11 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
     erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}) };
   const ziel = path.join(K.wurzel, "src", "inhalt", kz, `v${zwei(nr)}.json`), mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
-  fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen }, null, 1) + "\n");
+  fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen,
+    ...(fertig.fristen.length ? { fristen: fertig.fristen } : {}) }, null, 1) + "\n");
   fs.writeFileSync(mat, kTxt(seiten));
   return { ergebnis: "einheit", nr, titel: meta.titel, neu: true, dateien: [path.relative(K.wurzel, ziel), path.relative(K.wurzel, mat)],
-    grund: `${fertig.karten.length} Karten, ${fertig.fragen.length} Fragen, ${fertig.aussagen.length} Aussagen, ${fertig.reihen.length} Reihenfolgen · ${fertig.entfernt} beim Prüfen entfernt` };
+    grund: `${fertig.karten.length} Karten, ${fertig.fragen.length} Fragen, ${fertig.aussagen.length} Aussagen, ${fertig.reihen.length} Reihenfolgen${fertig.fristen.length ? ", " + fertig.fristen.length + " Fristen" : ""} · ${fertig.entfernt} beim Prüfen entfernt` };
 }
 
 // Nachprüfung (ab 5.37): Einheiten aus der Zeit vor der Zweitprüfung bekommen sie nachträglich, höchstens max pro Lauf.

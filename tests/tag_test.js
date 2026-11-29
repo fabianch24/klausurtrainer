@@ -38,7 +38,7 @@ const DATEN = {
       const d = JSON.parse(route.request().postData() || '{}'); anfragen.push(d);
       if (route.request().headers()['content-type'] && !/text\/plain/.test(route.request().headers()['content-type'])) return route.fulfill({ status: 400, body: 'Vorabprüfung' });
       if (d.token === 'test-ausweis' && d.was === 'abhaken') { const x = liste.find((y) => y.id === d.id); if (x) x.erledigt = !!d.erledigt; }
-      if (d.token === 'test-ausweis' && d.was === 'frist') liste.push({ id: 'e9', titel: d.titel.trim(), fach: d.fach, faellig: d.datum, eigen: true, erledigt: false });
+      if (d.token === 'test-ausweis' && d.was === 'frist') liste.push({ id: liste.some((y) => y.id === 'e9') ? 'e9-' + liste.length : 'e9', titel: d.titel.trim(), fach: d.fach, faellig: d.datum, eigen: true, erledigt: false });
       if (d.token === 'test-ausweis' && d.was === 'frist-weg') liste.splice(liste.findIndex((y) => y.id === d.id), 1);
       if (d.token === 'test-ausweis' && d.was === 'stundenplan') plan = { ...plan, quelle: 'App', stand: '2026-11-27', eintraege: d.eintraege.map((e, i) => ({ ...e, id: e.id || 'neu' + i, kurz: String(e.kurz).trim() })) };
       const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben, stundenplan: plan } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben()
@@ -48,7 +48,7 @@ const DATEN = {
     });
     await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]');
     ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Ohne Anmeldung keine Karte „Mein Tag“');
-    await p.evaluate(() => { const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'offen', modi: [], modelle: [] }; window.__kt.geh('start'); });
+    await p.evaluate(() => { const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'offen', modi: [], modelle: [] }; S.index.fristen = []; window.__kt.geh('start'); });
     ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Freund:innen (offener KI-Zugang) sehen „Mein Tag“ nicht');
     await p.evaluate(() => { const S = window.__kt.S; S.ki.status.stufe = 'voll'; window.__kt.geh('start'); });
     await p.waitForFunction(() => /Morgen 10:00/.test((document.querySelector('[data-k="tag-karte-plan"]') || {}).textContent || ''));
@@ -101,6 +101,33 @@ const DATEN = {
     // Moodle nicht verbunden (ab 5.40): eigene Moodle-Fristen ohne Stand gelten als unklar, nicht als überfällig
     await p.evaluate(() => { const S = window.__kt.S; S.tag.daten = { ...S.tag.daten, abgaben: { hinweis: 'Moodle: Zugang abgelaufen, bitte Moodle neu verbinden', liste: [{ id: 'f-sb2-a3', titel: 'Aufgabe 3', fach: 'BW-A Sb2', faellig: new Date(Date.now() - 864e5).toISOString().slice(0, 10), eigen: true, erledigt: false, unsicher: true }] } }; window.__kt.geh('tag'); });
     ok(/Stand unklar/.test(await p.textContent('[data-k="abg-f-sb2-a3"]')) && !/ueber/.test(await p.getAttribute('[data-k="abg-f-sb2-a3"]', 'class')) && /abgelaufen/.test(await p.textContent('[data-k="moodle-hinweis"]')), 'Ohne Moodle: „Stand unklar“ statt überfällig');
+    // Fristen von Folien (ab 5.51): künftige Fristen aus index.json einmal eintragen, mit Vorlesung und Folie; nichts doppelt
+    await p.evaluate(([d4, d10, d0]) => { window.__kt_ausweis = 'test-ausweis'; window.__kt.S.index.fristen = [
+      { id: 'fd1-v7-a', fach: 'FD1 Literaturdidaktik', vl: 7, folie: '13', was: 'Abgabeaufgaben: Lernziel hochladen', datum: d4, uhrzeit: '12:00' },
+      { id: 'fd1-v5-s', fach: 'FD1 Literaturdidaktik', vl: 5, folie: '20', was: 'Selbsteinschätzungsbogen 2 hochladen', datum: d0 },
+      { id: 'sb1-v1-b', fach: 'BW-A Sb1', vl: 1, folie: '29', was: 'Aufgabe 3', datum: d10 },
+      { id: 'g1-v1-c', fach: 'G1 Arithmetik', vl: 1, folie: '5', was: 'Altes Blatt', datum: '2020-01-02' }]; }, [key(tag(4, 12, 0)), key(tag(10, 12, 0)), key(tag(0, 12, 0))]);
+    const fertig = () => p.waitForFunction(() => !window.__kt.S.tag.laedt && !window.__kt.S.tag.folienLaeuft);
+    await p.click('[data-k="tag-neu"]'); await fertig();
+    const folienFr = () => anfragen.filter((a) => a.was === 'frist' && /Vorlesung/.test(a.titel)), ti = folienFr().map((a) => a.titel);
+    ok(folienFr().length === 2 && ti.includes('Folie 13 (Vorlesung 7), bis 12 Uhr: Abgabeaufgaben: Lernziel hochladen') && ti.includes('Selbsteinschätzungsbogen 2 hochladen (Vorlesung 5, Folie 20)')
+      && folienFr().every((a) => a.fach === 'FD1 Literaturdidaktik') && folienFr()[0].datum === key(tag(4, 12, 0))
+      && /Von den Folien eingetragen/.test(await p.textContent('[data-k="abg-meldung"]')) && /Vorlesung 5, Folie 20/.test(await p.textContent('[data-k="tag-abgaben"]')),
+      'Folien-Frist: einmal eingetragen, mit Vorlesung und Folie (vorn, wo sonst eine falsche Nummer entstünde); andere Nummer am Nachbartag zählt nicht als doppelt (' + ti.join(' | ') + ')');
+    ok(!anfragen.some((a) => a.was === 'frist' && /Aufgabe 3|Altes Blatt/.test(a.titel)), 'Folien-Frist: gleiche Nummer im Fach (auch an anderem Tag) und Vergangenes nicht');
+    await p.click('[data-k="tag-neu"]'); await fertig();
+    ok(folienFr().length === 2, 'Folien-Frist: beim nächsten Laden nicht noch einmal');
+    // Klausuren (ab 5.51): zwei Wochen vorher in Mein Tag ganz oben und auf der Startkarte, spätere und Fächer ohne Klausur nicht
+    await p.evaluate(([d9, d20, d3]) => { const S = window.__kt.S; S.index.pruefungen = S.index.pruefungen.map((x) => ({ ...x, datum: x.ohneKlausur ? d3 : x.id === 'fd1' ? d9 : d20 })); window.__kt.geh('tag'); },
+      [key(tag(9, 12, 0)), key(tag(20, 12, 0)), key(tag(3, 12, 0))]);
+    await p.waitForSelector('[data-k="tag-klausuren"]');
+    ok(await p.locator('[data-k="tag-klausuren"] .abgabe').count() === 1 && /Literaturdidaktik/.test(await p.textContent('[data-k="klausur-fd1"]')) && /in 9 Tagen/.test(await p.textContent('[data-k="klausur-fd1"]'))
+      && await p.evaluate(() => !!(document.querySelector('[data-k="tag-klausuren"]').compareDocumentPosition(document.querySelector('[data-k="tag-abgaben"]')) & 4)),
+      'Klausur zwei Wochen vorher in Mein Tag, ganz oben; spätere und Fächer ohne Klausur nicht');
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector('[data-k="tag-karte-klausur"]');
+    ok(/Klausur in 9 Tagen: Literaturdidaktik/.test((await p.textContent('[data-k="tag-karte-klausur"]')).replace(/\u200b/g, '')), 'Startkarte nennt die Klausur in den nächsten zwei Wochen');
+    await p.evaluate(() => window.__kt.geh('tag')); await p.click('[data-k="klausur-fd1-lernen"]');
+    ok(await p.evaluate(() => localStorage.getItem('kt-pid')) === '"fd1"' && await p.locator('[data-k="tag-klausuren"]').count() === 0, '„Lernen“ öffnet die Prüfung');
     ok(!seitenfehler.length, 'Keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }
@@ -112,14 +139,14 @@ const DATEN = {
     await ctx.route(BRUECKE, (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(DATEN) }));
     await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
     for (const ansicht of ['start', 'tag', 'tag-bearbeiten']) {
-      const r = await p.evaluate(([ansicht, daten]) => {
-        const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'voll', modi: [], modelle: [] };
+      const r = await p.evaluate(([ansicht, daten, bald]) => {
+        const S = window.__kt.S; S.index.pruefungen = S.index.pruefungen.map((x) => (x.id === 'fd1' ? { ...x, datum: bald } : x)); S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'voll', modi: [], modelle: [] };
         S.tag.daten = { ...daten, stand: new Date().toISOString() }; S.tag.treffer = [{ name: 'Sehr_langer_Dateiname_ohne_Leerzeichen_Vorlesung_Stellenwertsysteme_WiSe2627.pdf', pfad: 'Studium › G1 Arithmetik › Vorlesungen', url: 'https://drive.google.com/x' }];
         S.tag.erledigtAuf = true; S.tag.fristAuf = true; S.tag.wocheAuf = true; S.tag.abMeldung = { fehler: false, text: 'Eingetragen: „Feedbackaufgabe 5“, fällig Montag, 23.11.' };
         S.tag.planEdit = ansicht === 'tag-bearbeiten' ? JSON.parse(JSON.stringify(daten.stundenplan.eintraege)) : null;
         window.__kt.geh(ansicht === 'start' ? 'start' : 'tag');
         return { funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth };
-      }, [ansicht, DATEN]);
+      }, [ansicht, DATEN, key(tag(5, 12, 0))]);
       ok(!r.funde.length && r.quer <= 0, 'Layout ' + ansicht + ' ' + name + ' ' + thema + (r.funde.length ? ': ' + r.funde.slice(0, 3).join(' | ') : '') + (r.quer > 0 ? ' Querscrollen ' + r.quer : ''));
       if (OUT) await p.screenshot({ path: OUT + '/tag-' + ansicht + '-' + name + '-' + thema + '.png', fullPage: true });
     }

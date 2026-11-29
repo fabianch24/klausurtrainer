@@ -32,6 +32,17 @@ const fw1 = V.baueEinheit(roh(), { kz: "fw1", nr: 6, folien: 12, format: { optio
 ok(fw1.genug && fw1.einheit.karten.length === 10 && fw1.einheit.karten[0].id === "fw1-v6-k01" && fw1.einheit.karten[0].paar && !fw1.einheit.karten[7].paar, "Karten mit IDs und Zuordnungspaaren");
 const mitPaar = V.baueEinheit({ ...roh(), karten: [{ vorne: "Was bedeutet **Schwung** in der Klassenführung nach Kounin?", hinten: "Eine Dynamik, die den Unterricht am Laufen hält.", folie: "3", paar: ["**Schwung**", "Dynamik, die den Unterricht trägt"] }, ...roh().karten] }, { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
 ok(mitPaar.einheit.karten[0].paar.join("|") === "Schwung|Dynamik, die den Unterricht trägt", "Zuordnungspaar als eigener Begriff, wenn die Vorderseite eine Frage ist (5.46)");
+{ // Fristen von Folien (ab 5.51): gültiges Datum und Folie, Uhrzeit vereinheitlicht, höchstens 6, Doppeltes und Unsinn fallen weg
+  const j = new Date().getFullYear();
+  const e = V.baueEinheit({ ...roh(), fristen: [{ was: "Abgabe **4** hochladen", datum: j + "-12-01", uhrzeit: "9:30", folie: "11" }, { was: "Abgabe **4** hochladen", datum: j + "-12-01", folie: "11" },
+    { was: "Ohne Datum", datum: "", folie: "2" }, { was: "Falscher Tag", datum: j + "-02-30", folie: "2" }, { was: "Zu alt", datum: (j - 3) + "-01-10", folie: "2" }, { was: "Falsche Folie", datum: j + "-12-02", folie: "40" },
+    ...Array.from({ length: 7 }, (_, i) => ({ was: "Blatt " + i, datum: (j + 1) + "-01-1" + i, folie: 3 }))] }, { kz: "fw1", nr: 6, folien: 12 });
+  const t = e.einheit.fristen;
+  ok(t.length === 6 && t[0].id === "fw1-v6-t01" && t[0].was === "Abgabe 4 hochladen" && t[0].uhrzeit === "09:30" && t[0].folie === 11 && !("uhrzeit" in t[1]) && e.weg.filter((w) => /^Frist/.test(w)).length === 7,
+    "Fristen von Folien: nur gültige, höchstens 6 (5.51)");
+  const a = V.anwenden(e.einheit, [{ id: "t01", urteil: "unbelegt" }], { kz: "fw1", nr: 6 });
+  ok(a.fristen.length === 5 && a.fristen[0].id === "fw1-v6-t01" && a.fristen[0].was === "Blatt 0" && a.entfernt === 1, "Beanstandete Frist fällt beim Prüfen weg, Kennungen neu gezählt");
+}
 ok(fw1.einheit.fragen[0].antworten.length === 5 && fw1.einheit.fragen[0].mehrfach && fw1.einheit.fragen[1].richtig.join() === "0" && fw1.einheit.fragen[0].folie === "5–6", "Fragen: richtige Antworten zuerst, mehrere erlaubt (Sprachwissenschaft)");
 ok(fw1.einheit.reihen.length === 1 && fw1.weg.some((w) => /Reihenfolge: Zu kurz/.test(w)), "Kaputte Reihenfolge wird verworfen");
 // Nur Stoff, nicht die Veranstaltung (ab 5.27)
@@ -91,8 +102,16 @@ const holen = async (url, opt = {}) => {
   const system = body.systemInstruction.parts[0].text, antwort = (o) => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify(o) }] } }] }));
   ok(/^https:\/\/gemini\.test\/models\/gemini-[\w.-]+:generateContent$/.test(url) && opt.headers["x-goog-api-key"] === "test", "Gemini-Aufruf mit Schlüssel im Kopf");
   if (/ordnest/.test(system)) return antwort({ art: "vorlesung", nr: 6, titel: "Morphologie I", datum: "16.11.2026", entspricht: null });
-  if (/erstellst Lernmaterial/.test(system)) { ok(body.contents[0].parts[0].inline_data?.mime_type === "application/pdf", "Das PDF geht an das Modell"); return antwort(roh(12, 10, 8)); }
-  if (/prüfst Lernmaterial/.test(system)) return antwort({ probleme: [{ id: "k02", urteil: "falsch", grund: "steht so nicht da" }] });
+  if (/erstellst Lernmaterial/.test(system)) {
+    ok(body.contents[0].parts[0].inline_data?.mime_type === "application/pdf", "Das PDF geht an das Modell");
+    const auftrag = body.contents[0].parts.map((x) => x.text || "").join("\n");
+    ok(/"fristen": \[/.test(auftrag) && /heute ist der \d\d\.\d\d\.\d{4}/.test(auftrag), "Auftrag fragt nach Fristen und nennt das heutige Datum (5.51)");
+    return antwort({ ...roh(12, 10, 8), fristen: [{ was: "Übungsblatt 3 hochladen", datum: (new Date().getFullYear() + 1) + "-01-15", uhrzeit: "23:59", folie: "12" }] });
+  }
+  if (/prüfst Lernmaterial/.test(system)) {
+    ok(/\[t01\] Frist: Übungsblatt 3 hochladen bis \d{4}-01-15, 23:59 Uhr \(Folie 12\)/.test(JSON.stringify(body.contents)) && /Ausnahme: Elemente „Frist“/.test(system), "Fristen gehen mit in die Prüfung, als erlaubte Organisation");
+    return antwort({ probleme: [{ id: "k02", urteil: "falsch", grund: "steht so nicht da" }] });
+  }
   if (/prüfst einen Überblick/.test(system)) return antwort({ probleme: /FALSCHER ABSCHNITT/.test(body.contents[0].parts[0].text) ? [{ id: "u2", urteil: "falsch", grund: "verdreht" }] : [] }); // Zweitprüfung (ab 5.37)
   return new Response("?", { status: 500 });
 };
@@ -125,6 +144,9 @@ fs.cpSync(path.join(WURZEL, "src"), path.join(kopie, "src"), { recursive: true, 
 fs.writeFileSync(path.join(kopie, "src", "inhalt", "fw1", "v06.json"), JSON.stringify({ ...e6, meta: { ...e6.meta, erstellt: "2099-01-01" } }));
 const py = spawnSync("python3", ["src/daten.py"], { cwd: kopie, encoding: "utf8" });
 const m = JSON.parse(fs.readFileSync(path.join(kopie, "fragen", "fw1-spr.json"), "utf8")), v6 = m.vorlesungen.find((v) => v.nr === 6);
+const idx = JSON.parse(fs.readFileSync(path.join(kopie, "fragen", "index.json"), "utf8")), fr6 = (idx.fristen || []).find((t) => t.vl === 6 && t.fach === "FW1 Sprachwissenschaft");
+ok(e6.fristen && e6.fristen.length === 1 && fr6 && fr6.id === "fw1-v6-" + fr6.datum + "-f12" && fr6.uhrzeit === "23:59" && fr6.folie === "12" && !("fristen" in m),
+  "Fristen von Folien: in der Einheit gespeichert, daten.py sammelt sie mit Fach in index.json, nicht in der Moduldatei (5.51)");
 ok(py.status === 0 && v6 && v6.auto === true && /Folie/.test(v6.recap) && m.fragen.some((q) => q.id === "fw1-v6-f01") && m.stand === "2099-01-01", "daten.py übernimmt die Einheit (automatisch erstellt, F12 wird „Folie 12“, Stand aktualisiert)");
 const nrn = m.vorlesungen.map((v) => v.nr);
 ok(nrn.includes(6) && nrn.every((n, i) => i === 0 || nrn[i - 1] < n), "Vorlesungen nach Nummer sortiert (" + nrn.join() + ")");
