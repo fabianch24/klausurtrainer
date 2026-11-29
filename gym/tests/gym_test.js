@@ -162,7 +162,25 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const vorher = await p.locator('[data-k^="plan-weg-0-"]').count(); await p.click(k('plan-weg-0-0'));
     await p.click(k('plan-dazu-0')); await p.click(k('wahl-dips')); await p.click(k('wahl-los'));
     ok(await p.locator('[data-k^="plan-weg-0-"]').count() === vorher && /Dips/.test(await p.textContent(k('plan-tag-0'))) && await p.locator('[data-k^="plan-rm-"]').count() >= 3, 'Plan anpassen (entfernen, hinzufügen) und Rückmeldung zum Plan');
+    // Ab 3.9: im Plan verschieben, Sätze ändern, Supersatz
+    const tag0 = () => p.evaluate(() => window.__kb.S.planEntwurf.plan.tage[0].uebungen.map((x) => ({ u: x.u, s: x.saetze, ss: x.ss || null })));
+    const t0 = await tag0();
+    await p.click(k('plan-runter-0-0')); await p.click(k('plan-satz-mehr-0-0')); await p.click(k('plan-ss-0-0'));
+    const t1 = await tag0();
+    ok(t1[0].u === t0[1].u && t1[1].u === t0[0].u && t1[0].s === t0[1].s + 1 && t1[0].ss && t1[0].ss === t1[1].ss && /Supersatz ✓/.test(await p.textContent(k('plan-ss-0-0'))), 'Plan: verschieben, Satz dazu, Supersatz mit der nächsten Übung');
+    await p.click(k('plan-hoch-0-1')); await p.click(k('plan-satz-weniger-0-1'));
+    const t2 = await tag0();
+    ok(t2[0].u === t0[0].u && t2[1].s === t0[1].s && t2[0].ss === t2[1].ss, 'Plan: zurückschieben und Satz weg, Supersatz bleibt');
     await p.click(k('plan-uebernehmen'));
+    ok(await p.evaluate((u) => { const P = window.__kb.S.db.plan, v = window.__kb.S.db.vorlagen[P.tage[0]]; return v.uebungen[0].u === u && !!v.uebungen[0].ss && v.uebungen[0].ss === v.uebungen[1].ss; }, t0[0].u), 'Übernommener Plan behält Reihenfolge und Supersatz');
+    // Mein Plan: immer sehen und bearbeiten
+    await p.click(k('plan-ansehen')); await p.waitForSelector(k('mp-tag-0'));
+    ok(await p.locator('[data-k^="mp-tag-"]').count() === 4 && /Als Nächstes/.test(await p.textContent(k('mp-tag-0'))) && /Supersatz mit der nächsten/.test(await p.textContent(k('mp-tag-0'))), 'Mein Plan: alle Tage, nächster markiert, Supersatz sichtbar');
+    await p.click(k('mp-bearbeiten-1')); await p.waitForSelector(k('vorlage-name'));
+    ok(/Mein Plan/.test(await p.textContent(k('zurueck'))), 'Tag bearbeiten öffnet die Vorlage, zurück geht zu Mein Plan');
+    await p.click(k('zurueck')); await p.click(k('mp-naechster-2'));
+    ok(/Als Nächstes/.test(await p.textContent(k('mp-tag-2'))) && await p.evaluate(() => window.__kb.S.db.plan.naechster) === 2, 'Mein Plan: nächsten Tag festlegen');
+    await p.click(k('mp-naechster-0')); await p.click(k('zurueck'));
     ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage:not([data-k^="mob-"])').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
     await p.click(k('naechstes-start')); await satz(p, 0, 0, '50', '5'); await beenden(p); await p.click(k('fertig-zu'));
     ok(/Unterkörper A/.test(await p.textContent(k('naechstes'))), 'Nach dem Training rückt der Plan zum nächsten Tag');

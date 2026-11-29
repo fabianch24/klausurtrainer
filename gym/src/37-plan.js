@@ -75,6 +75,14 @@ function planUebernehmen(plan) {
 function planAktuell(o) { const key = JSON.stringify(o); if (!S.planEntwurf || S.planEntwurf.key !== key) S.planEntwurf = { key, plan: planErstellen(o) }; return S.planEntwurf.plan; }
 function planTauschen(ti, xi, u) { S.planEntwurf.plan.tage[ti].uebungen[xi].u = u; S.planEntwurf.geaendert = true; }
 function planWeg(ti, xi) { S.planEntwurf.plan.tage[ti].uebungen.splice(xi, 1); S.planEntwurf.geaendert = true; render(); }
+// Plan besser bearbeiten (ab 3.9, Fabians Wunsch): verschieben, Sätze ändern, Supersatz mit der nächsten Übung
+function planVerschieben(ti, xi, d) { if (umstellen(S.planEntwurf.plan.tage[ti].uebungen, xi, xi + d)) { S.planEntwurf.geaendert = true; render(); } }
+function planSaetze(ti, xi, d) { const x = S.planEntwurf.plan.tage[ti].uebungen[xi]; x.saetze = Math.min(12, Math.max(1, (x.saetze || 3) + d)); S.planEntwurf.geaendert = true; render(); }
+function supersatzUmschalten(a, xi) { // gleiche Regel wie in der Vorlage: mit der nächsten Übung verbinden oder lösen
+  const x = a[xi], y = a[xi + 1]; if (!x || !y) return;
+  if (x.ss && y.ss === x.ss) { delete y.ss; if (!a.some((z) => z !== x && z.ss === x.ss)) delete x.ss; } else { const id = x.ss || y.ss || neueId(); x.ss = id; y.ss = id; }
+}
+function planSupersatz(ti, xi) { supersatzUmschalten(S.planEntwurf.plan.tage[ti].uebungen, xi); S.planEntwurf.geaendert = true; render(); }
 function planDazu(ti, ids) { const t = S.planEntwurf.plan.tage[ti]; for (const u of ids) t.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); S.planEntwurf.geaendert = true; }
 // Rückmeldung zum Plan (ab 2.5, Fabian: „zu jedem Trainingsplan ein wissenschaftlich fundiertes Feedback“)
 function planRueckmeldung(plan, o) {
@@ -108,11 +116,20 @@ function viewPlan() {
 ),
     h("h2", { "data-k": "plan-name" }, plan.name),
     h("div", { class: "raster" }, plan.tage.map((t, i) => h("article", { class: "kachel farbe-" + t.farbe, "data-k": "plan-tag-" + i }, h("h3", null, "Tag " + (i + 1) + ": " + t.name),
-      h("ul", { class: "plan-liste" }, t.uebungen.map((x, xi) => h("li", { class: "plan-ue" }, h("span", { class: "zahl" }, x.saetze + " × " + x.ziel + "–" + x.bis),
-        h("button", { type: "button", class: "text-knopf dehn links plan-ue-name", "data-k": "plan-tausch-" + i + "-" + xi, title: "Tippen zum Tauschen", onclick: () => { S.dialog = { art: "wahl", fuer: "plan", plan: true, tag: i, xi, gew: [], gruppe: uebung(x.u).gruppe, einzeln: true }; render(); } }, uebung(x.u).name),
-        h("button", { type: "button", class: "text-knopf", "data-k": "plan-weg-" + i + "-" + xi, "aria-label": uebung(x.u).name + " entfernen", onclick: () => planWeg(i, xi) }, "×")))),
+      h("ul", { class: "plan-liste" }, t.uebungen.map((x, xi) => { const ss = !!(x.ss && t.uebungen[xi + 1] && t.uebungen[xi + 1].ss === x.ss), name = uebung(x.u).name;
+        return h("li", { class: "plan-ue stapel eng" + (x.ss ? " im-supersatz" : "") },
+          h("div", { class: "zeile" }, h("span", { class: "zahl" }, x.saetze + " × " + x.ziel + "–" + x.bis),
+            h("button", { type: "button", class: "text-knopf dehn links plan-ue-name", "data-k": "plan-tausch-" + i + "-" + xi, title: "Tippen zum Tauschen", onclick: () => { S.dialog = { art: "wahl", fuer: "plan", plan: true, tag: i, xi, gew: [], gruppe: uebung(x.u).gruppe, einzeln: true }; render(); } }, name),
+            h("button", { type: "button", class: "text-knopf", "data-k": "plan-weg-" + i + "-" + xi, "aria-label": name + " entfernen", onclick: () => planWeg(i, xi) }, "×")),
+          h("div", { class: "zeile plan-werkzeug" }, // ab 3.9: verschieben, Sätze, Supersatz
+            h("button", { type: "button", class: "text-knopf klein", "data-k": "plan-hoch-" + i + "-" + xi, "aria-label": name + " nach oben", disabled: xi === 0, onclick: () => planVerschieben(i, xi, -1) }, ic("hoch")),
+            h("button", { type: "button", class: "text-knopf klein runter", "data-k": "plan-runter-" + i + "-" + xi, "aria-label": name + " nach unten", disabled: xi === t.uebungen.length - 1, onclick: () => planVerschieben(i, xi, 1) }, ic("hoch")),
+            h("button", { type: "button", class: "text-knopf klein", "data-k": "plan-satz-weniger-" + i + "-" + xi, "aria-label": "Ein Satz weniger", disabled: x.saetze <= 1, onclick: () => planSaetze(i, xi, -1) }, "−"),
+            h("span", { class: "klein" }, x.saetze + (x.saetze === 1 ? " Satz" : " Sätze")),
+            h("button", { type: "button", class: "text-knopf klein", "data-k": "plan-satz-mehr-" + i + "-" + xi, "aria-label": "Ein Satz mehr", disabled: x.saetze >= 12, onclick: () => planSaetze(i, xi, 1) }, "+"),
+            xi < t.uebungen.length - 1 ? h("button", { type: "button", class: "text-knopf klein", "data-k": "plan-ss-" + i + "-" + xi, "aria-pressed": ss ? "true" : "false", title: "Mit der nächsten Übung als Supersatz", onclick: () => planSupersatz(i, xi) }, ss ? "Supersatz ✓" : "Supersatz") : null)); })),
       knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: "plan", tag: i, gew: [] }; render(); }, "plan-dazu-" + i, "klein zweit")))),
-    h("p", { class: "klein leise" }, "Tippe auf eine Übung, um sie zu tauschen. Über „Übung hinzufügen“ kommen auch deine eigenen Übungen in den Plan."),
+    h("p", { class: "klein leise" }, "Tippe auf eine Übung, um sie zu tauschen. Mit den Pfeilen verschiebst du sie, mit − und + änderst du die Sätze, „Supersatz“ verbindet sie mit der nächsten Übung. Über „Übung hinzufügen“ kommen auch deine eigenen Übungen in den Plan."),
     S.planEntwurf && S.planEntwurf.geaendert ? knopf("Änderungen verwerfen", () => { S.planEntwurf = null; render(); }, "plan-zuruecksetzen", "klein text-knopf") : null,
     h("section", { class: "karte stapel", "data-k": "plan-rueckmeldung" }, h("h2", null, "Rückmeldung zum Plan"),
       planRueckmeldung(plan, o).map((r, ri) => h("div", { class: "zeile plan-rm", "data-k": "plan-rm-" + ri }, h("span", { class: "rm-zeichen " + (r.ok ? "gut" : "achtung"), "aria-label": r.ok ? "passt" : "Hinweis" }, r.ok ? "✓" : "!"),
@@ -122,4 +139,26 @@ function viewPlan() {
     h("p", { class: "klein leise" }, "Die Gewichte trägst du beim ersten Training selbst ein. Danach schlägt das Kraftbuch vor, wann du steigerst: erst mehr Wiederholungen, und wenn alle Sätze das obere Ende des Bereichs erreichen, mehr Gewicht."),
     aktiverPlan() ? h("p", { class: "klein fehler" }, "Dein bisheriger Plan „" + aktiverPlan().name + "“ wird dabei ersetzt.") : null,
     knopf("Plan übernehmen", () => { planUebernehmen(plan); S.planEntwurf = null; }, "plan-uebernehmen", "haupt breit")];
+}
+
+// Mein Plan (ab 3.9, Fabians Wunsch „den Trainingsplan immer sehen und bearbeiten können“): alle Tage des Plans mit Übungen, Sätzen und
+// Supersätzen. „Bearbeiten“ öffnet den Tag in der Vorlage (verschieben, Sätze, Supersatz, Variante), „Als Nächstes“ legt fest, womit es weitergeht.
+function viewMeinPlan() {
+  const P = aktiverPlan();
+  const kopf = h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"), h("h1", null, "Mein Plan"),
+    P ? h("p", { class: "leise", "data-k": "mp-name" }, P.name) : null);
+  if (!P) return [kopf, leer("Du hast noch keinen Plan."), knopf("Plan erstellen", () => zeige("plan"), "mp-erstellen", "haupt breit")];
+  const tage = P.tage.map((id) => S.db.vorlagen[id]).filter((v) => v && !v.weg), naechsteId = P.tage[(P.naechster || 0) % P.tage.length];
+  return [kopf,
+    ...tage.map((v, i) => h("article", { class: "karte stapel", "data-k": "mp-tag-" + i },
+      h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Tag " + (i + 1) + ": " + v.name), v.id === naechsteId ? h("span", { class: "klein fett", "data-k": "mp-als-naechstes" }, "Als Nächstes") : null),
+      v.uebungen.length ? h("ul", { class: "plan-liste" }, v.uebungen.map((x, xi) => h("li", { class: "plan-ue" + (x.ss ? " im-supersatz" : "") },
+        h("span", { class: "zahl" }, (x.saetze || 3) + " × " + (x.ziel || standardBereich(x.u).ziel) + "–" + (x.bis || standardBereich(x.u).bis)),
+        h("span", { class: "dehn" }, uebung(x.u).name, x.ss && v.uebungen[xi + 1] && v.uebungen[xi + 1].ss === x.ss ? h("span", { class: "mini leise" }, " · Supersatz mit der nächsten") : null)))) : leer("Noch keine Übungen an diesem Tag."),
+      h("div", { class: "zeile umbruch" },
+        knopf("Bearbeiten", () => zeige("vorlage", { id: v.id, zurueck: "meinplan" }), "mp-bearbeiten-" + i, "klein zweit"),
+        v.id !== naechsteId ? knopf("Als Nächstes", () => { P.naechster = P.tage.indexOf(v.id); P.t = jetzt(); sichern(); render(); }, "mp-naechster-" + i, "klein zweit") : null,
+        knopf("Starten", () => starteTraining(v), "mp-start-" + i, "klein")))),
+    h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel und Woche"), muskelBalken(planMuskeln({ tage: tage.map((v) => ({ uebungen: v.uebungen })) }), {})),
+    knopf("Neuen Plan erstellen", () => zeige("plan"), "mp-neu", "zweit breit")];
 }
