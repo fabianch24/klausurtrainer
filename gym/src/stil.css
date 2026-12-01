@@ -379,3 +379,5 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .kachel .plan-werkzeug .text-knopf[aria-pressed="true"] { color: #fff; background: rgba(255, 255, 255, .24); border-radius: 999px; padding: 0 10px; }
 .kachel .plan-ue.im-supersatz { box-shadow: inset 3px 0 0 rgba(255, 255, 255, .85); }
 .plan-ue-name { justify-content: flex-start; }
+/* KI-Rückmeldung zum Plan (ab 3.10) */
+.ki-plan-liste { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; }

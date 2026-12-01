@@ -297,6 +297,28 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!fehler.length, 'Varianten: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
+  // Ab 3.10: KI-Rückmeldung zum Plan (KI-Zentrale nachgestellt)
+  {
+    const { ctx, p, fehler } = await neueSeite(b, 390, 'light'), anfragen = [];
+    await ctx.route('https://prufungstrainer.netlify.app/.netlify/functions/ki', async (route) => {
+      anfragen.push({ body: JSON.parse(route.request().postData() || '{}'), auth: route.request().headers()['authorization'] });
+      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, urteil: 'Solider Plan [S1].', gut: ['Jeder Muskel zweimal pro Woche [S2].'],
+        aendern: ['Mehr Sätze für den Rücken an Tag 2 [S1].'], studien: [{ nr: 1, titel: 'Dose Response', autoren: 'Pelland u. a.', jahr: 2026, art: 'Metaanalyse', thema: 'volumen', doi: '10.1/x' }], von: { name: 'GPT-OSS 120B' } }) });
+    });
+    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-3'));
+    ok(await p.locator(k('ki-plan-anmelden')).count() === 1, 'KI-Rückmeldung: ohne Anmeldung ein Hinweis');
+    await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'test-ausweis' }; K.render(); });
+    await p.click(k('ki-plan-fragen')); await p.waitForSelector(k('ki-plan-urteil'));
+    const a = anfragen[0];
+    ok(a && a.body.was === 'trainingsplan' && a.auth === 'Bearer test-ausweis' && a.body.plan.tage.length === 3 && a.body.plan.tage[0].uebungen.every((x) => x.name && x.saetze >= 1 && x.ziel >= 1)
+      && Object.keys(a.body.wochensaetze).includes('Brust') && a.body.optionen.tage === 3, 'KI-Rückmeldung: Plan mit Tagen, Übungen, Sätzen und Sätzen pro Muskel geht mit Ausweis an die KI-Zentrale');
+    ok(/Solider Plan/.test(await p.textContent(k('ki-plan-urteil'))) && /zweimal/.test(await p.textContent(k('ki-plan-gut'))) && /Rücken/.test(await p.textContent(k('ki-plan-aendern')))
+      && /\[S1\] Dose Response/.test(await p.textContent(k('ki-plan-studien'))), 'KI-Rückmeldung: Urteil, Gutes, Vorschläge und Studien');
+    await p.click(k('plan-satz-mehr-0-0'));
+    ok(await p.locator(k('ki-plan-urteil')).count() === 0 && await p.locator(k('ki-plan-fragen')).count() === 1, 'Plan geändert: die alte Rückmeldung verschwindet');
+    ok(!fehler.length, 'KI-Rückmeldung: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   {
     const { ctx, p } = await neueSeite(b, 1280, 'light');
     await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste'));

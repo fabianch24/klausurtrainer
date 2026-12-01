@@ -136,6 +136,7 @@ function viewPlan() {
         h("span", { class: "dehn klein" }, r.text, r.quelle ? h("span", { class: "leise" }, " (" + r.quelle + ")") : null)))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel und Woche"), muskelBalken(mus, {}),
       h("button", { type: "button", class: "text-knopf links", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
+    kiPlanTeil(planFuerKi(plan.name, plan.tage, { tage: o.tage, dauer: o.dauer })),
     h("p", { class: "klein leise" }, "Die Gewichte trägst du beim ersten Training selbst ein. Danach schlägt das Kraftbuch vor, wann du steigerst: erst mehr Wiederholungen, und wenn alle Sätze das obere Ende des Bereichs erreichen, mehr Gewicht."),
     aktiverPlan() ? h("p", { class: "klein fehler" }, "Dein bisheriger Plan „" + aktiverPlan().name + "“ wird dabei ersetzt.") : null,
     knopf("Plan übernehmen", () => { planUebernehmen(plan); S.planEntwurf = null; }, "plan-uebernehmen", "haupt breit")];
@@ -160,5 +161,47 @@ function viewMeinPlan() {
         v.id !== naechsteId ? knopf("Als Nächstes", () => { P.naechster = P.tage.indexOf(v.id); P.t = jetzt(); sichern(); render(); }, "mp-naechster-" + i, "klein zweit") : null,
         knopf("Starten", () => starteTraining(v), "mp-start-" + i, "klein")))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel und Woche"), muskelBalken(planMuskeln({ tage: tage.map((v) => ({ uebungen: v.uebungen })) }), {})),
+    kiPlanTeil(planFuerKi(P.name, tage, P.optionen)),
     knopf("Neuen Plan erstellen", () => zeige("plan"), "mp-neu", "zweit breit")];
+}
+
+// KI-Rückmeldung zum Plan (ab 3.10, Fabians Wunsch „KI-Feedback für den Plan, wissenschaftlich fundiert“): Die KI-Zentrale des Klausurtrainers
+// (Schritt „trainingsplan“, netlify/functions/ki/kern.mjs) bewertet den Plan nur mit den Studien des Kraftbuchs und nennt sie mit [S…].
+// Braucht die Anmeldung (gleiches Firebase-Projekt). Ändert sich der Plan, gilt die alte Rückmeldung nicht mehr (Schlüssel aus den Plandaten).
+const KI_URL = "https://prufungstrainer.netlify.app/.netlify/functions/ki";
+S.kiPlan = null; // { key, laeuft, erg, fehler }
+function planFuerKi(name, tage, optionen) {
+  const mus = planMuskeln({ tage: tage.map((t) => ({ uebungen: t.uebungen })) });
+  return { plan: { name, tage: tage.map((t) => ({ name: t.name, uebungen: t.uebungen.map((x, i) => ({ name: uebung(x.u).name, gruppe: uebung(x.u).gruppe, saetze: x.saetze || 3,
+      ziel: x.ziel || standardBereich(x.u).ziel, bis: x.bis || standardBereich(x.u).bis, pause: x.pause || pauseFuer(x.u), ss: !!(x.ss && t.uebungen[i + 1] && t.uebungen[i + 1].ss === x.ss) })) })) },
+    wochensaetze: Object.fromEntries(Object.entries(mus).filter(([, n]) => n > 0).map(([k, n]) => [MUSKEL_NAME[k] || k, Math.round(n * 10) / 10])),
+    optionen: { tage: (optionen && optionen.tage) || tage.length, dauer: (optionen && optionen.dauer) || null } };
+}
+async function kiPlanFragen(daten, key) {
+  if (!S.nutzer || (S.kiPlan && S.kiPlan.laeuft)) return;
+  S.kiPlan = { key, laeuft: true }; render();
+  try {
+    const token = await S.nutzer.getIdToken();
+    const r = await fetch(KI_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify({ was: "trainingsplan", ...daten }) });
+    const j = await r.json().catch(() => null);
+    if (!j || !j.ok) throw { meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar." };
+    S.kiPlan = { key, erg: j };
+  } catch (e) { S.kiPlan = { key, fehler: (e && e.meldung) || "Keine Verbindung zur KI. Bist du online?" }; }
+  render();
+}
+function kiPlanTeil(daten) {
+  const key = JSON.stringify(daten), k = S.kiPlan && S.kiPlan.key === key ? S.kiPlan : null, e = k && k.erg;
+  const liste = (titel, punkte, dk) => punkte && punkte.length ? h("div", { class: "stapel eng", "data-k": dk }, h("p", { class: "fett" }, titel), h("ul", { class: "ki-plan-liste" }, punkte.map((x) => h("li", null, x)))) : null;
+  return h("section", { class: "karte stapel", "data-k": "ki-plan" }, h("h2", null, "Rückmeldung der KI"),
+    h("p", { class: "klein leise" }, "Die KI bewertet deinen Plan nur mit den Studien, die im Kraftbuch stehen, und nennt sie als [S1], [S2] und so weiter."),
+    !S.nutzer ? h("p", { class: "klein", "data-k": "ki-plan-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
+      : e ? [h("p", { "data-k": "ki-plan-urteil" }, e.urteil), liste("Was gut ist", e.gut, "ki-plan-gut"), liste("Was du ändern könntest", e.aendern, "ki-plan-aendern"),
+        e.studien && e.studien.length ? h("div", { class: "stapel eng", "data-k": "ki-plan-studien" }, h("p", { class: "fett" }, "Studien"),
+          e.studien.map((s) => h("div", { class: "stapel eng" }, h("p", { class: "klein" }, h("span", { class: "fett" }, "[S" + s.nr + "] "), s.titel + " (" + [s.autoren, s.jahr, s.art].filter(Boolean).join(", ") + ")"),
+            h("div", { class: "zeile" }, s.thema ? h("button", { type: "button", class: "text-knopf klein", "data-k": "ki-plan-studie-" + s.nr, onclick: () => zeige("studien", { thema: s.thema }) }, "Im Kraftbuch") : null,
+              s.doi ? h("a", { class: "klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Zur Studie") : null)))) : null,
+        h("p", { class: "klein leise" }, (e.von && e.von.name ? "Von " + e.von.name + ". " : "") + "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen."),
+        knopf("Neu fragen", () => kiPlanFragen(daten, key), "ki-plan-neu", "klein zweit")]
+      : knopf(k && k.laeuft ? "Die KI liest die Studien …" : "Rückmeldung holen", () => kiPlanFragen(daten, key), "ki-plan-fragen", "zweit breit" + (k && k.laeuft ? " laedt" : "")),
+    k && k.fehler ? h("p", { class: "fehler klein", "data-k": "ki-plan-fehler", role: "status" }, k.fehler) : null);
 }
