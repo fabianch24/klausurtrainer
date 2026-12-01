@@ -319,6 +319,34 @@ function klausurenTeil() {
         h("span", { class: "klein" + (klausurTage(p) <= 3 ? " fett" : " leise") }, klausurWann(p))),
       h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": "klausur-" + p.id + "-lernen", onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } }, "Lernen")))));
 }
+// Aktuelle Vorlesungen (ab 5.57, Fabian: „die aktuellen Folien der Woche auf einen Blick, sodass ich sofort draufgehen kann“): je Fach
+// die neueste Vorlesung mit Stoff, Antippen öffnet die Zusammenfassung (Recap) oder die Vorlesung im Lernpfad. „Neu“ bis 7 Tage nach dem Erstellen.
+function neuesteVorlesungen() {
+  const out = [];
+  for (const p of (S.index && S.index.pruefungen) || []) for (const m of modsVon(p)) {
+    const E = [...(S.einheiten[m.id] || [])].reverse().find((x) => x.lektionen.length || (x.v && x.v.recap));
+    if (E && !out.some((o) => o.E === E)) out.push({ p, m, E, neu: !!(E.v && E.v.erstellt) && tagNr(jetzt()) - tagNr(Date.parse(E.v.erstellt + "T12:00:00")) <= 7 });
+  }
+  return out;
+}
+function vorlesungOeffnen(o) {
+  ls.set("kt-pid", o.p.id);
+  if (o.E.v && o.E.v.recap) return geh("recap", { pid: o.p.id, mid: o.m.id, nr: o.E.nr });
+  ls.set("kt-mid", o.m.id); geh("pruefung", { pid: o.p.id });
+  setTimeout(() => { const el = $app.querySelector('[data-k="einheit-' + o.m.id + '-' + o.E.nr + '"]'); if (el) el.scrollIntoView({ block: "start" }); }, 60);
+}
+function vorlesungenTeil() {
+  const vs = neuesteVorlesungen();
+  if (!vs.length) return null;
+  return h("section", { class: "blatt stapel", "data-k": "tag-vorlesungen" },
+    h("h2", { class: "tag-titel" }, ic("buch"), "Aktuelle Vorlesungen"),
+    h("div", { class: "stapel", style: "gap:8px" }, vs.map((o) => h("button", { type: "button", class: "abgabe tag-vl" + fachFarbe(o.p.code), "data-k": "vl-" + o.m.id + "-" + o.E.nr, onclick: () => vorlesungOeffnen(o), style: "text-align:left;width:100%" },
+      h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;overflow-wrap:anywhere" },
+        h("span", { class: "mini leise" }, umbrechbar(teilName(o.m)) + " · Vorlesung " + o.E.nr + (o.neu ? " · neu" : "")),
+        h("span", { class: "fett" }, umbrechbar(o.E.titel))),
+      h("span", { class: "knopf klein zweit abgabe-knopf" }, o.E.v && o.E.v.recap ? "Lesen" : "Lernpfad")))),
+    h("p", { class: "mini leise" }, "Je Fach die neueste Vorlesung. Antippen öffnet die Zusammenfassung."));
+}
 async function tagSuchen(q) {
   S.tag.q = String(q || "").trim(); if (S.tag.q.length < 2) return;
   S.tag.sucht = true; S.tag.treffer = null; render();
@@ -345,7 +373,7 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  return [kopf, klausurenTeil(), abgabenTeil(), stundenplanTeil(), eingang, suche];
+  return [kopf, klausurenTeil(), vorlesungenTeil(), abgabenTeil(), stundenplanTeil(), eingang, suche];
 }
 // Kurzer Blick auf der Startseite (nur für Fabian): Klausur in den nächsten zwei Wochen (ab 5.51), nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {
