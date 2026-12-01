@@ -452,11 +452,9 @@
   "1LW4BZcwmT4TvU03Maao0OLUUdgPgBhEs": {
    "name": "06. Vorlesung – Grundrechenarten der Addition und Subtraktion.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "schon-da",
+   "ergebnis": "fehler",
    "nr": 6,
-   "neu": true,
-   "aufgefrischt": true,
-   "grund": "neue Fassung von Vorlesung 6 ins KI-Material",
+   "grund": "Claude 01.12.: Einheit fehlt im Lernpfad, neuer Versuch",
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-01T19:25"
@@ -633,9 +631,9 @@
   "1RL6H_BCb-id7JZVapn5jtCgmN4QfwRnw": {
    "name": "08. Vorlesung – Erziehung.pdf",
    "ort": "BW-A Sb2/Vorlesungen",
-   "ergebnis": "schon-da",
+   "ergebnis": "fehler",
    "nr": 8,
-   "grund": "kein KI-Material zum Auffrischen",
+   "grund": "Claude 01.12.: Einheit fehlt im Lernpfad, neuer Versuch",
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-01T13:37"
