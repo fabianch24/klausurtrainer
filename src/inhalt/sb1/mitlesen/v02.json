@@ -1,73 +1,83 @@
 {
  "quelle": "c713fc8aa93c27d5",
+ "art": 2,
  "folien": 70,
  "erstellt": "2026-12-01",
- "modell": "gemini-flash-latest",
+ "modell": "gemini-3.6-flash",
  "teile": [
   {
    "von": 1,
    "bis": 1,
-   "titel": "Vorlesung BW-A‑Sb1: Einführung in Unterricht, Diagnostik und Beratung",
+   "titel": "Einführung in Unterricht, Diagnostik und Beratung",
    "punkte": [
-    "Grundlagen von Unterricht – Prof. Dr. Ilonca Hardy – Johannes Hartig | BW‑A‑Sb1"
+    "Vorlesung: Einführung in Unterricht, Diagnostik und Beratung (Sitzung 2)",
+    "Thema: Grundlagen von Unterricht (Prof. Dr. Ilonca Hardy, Johannes Hartig)"
    ]
   },
   {
    "von": 2,
    "bis": 2,
    "titel": "Gliederung der Vorlesung",
-   "punkte": [
-    "1. Grundlagen von Unterricht … 6. Diagnostik"
-   ]
+   "punkte": []
   },
   {
    "von": 3,
    "bis": 3,
    "titel": "Übersicht heutige Sitzung",
    "punkte": [
-    "1.1 Begriffsklärungen – Was ist Bildung? – Was ist „guter Unterricht“?",
-    "1.2 Normative Vorstellungen – Pädagogische Traditionen – Ziele des Unterrichts – Begriff der Kompetenz",
-    "1.3 Effektivität – Lehrplan, Curriculum, Bildungsstandards – Empirische Befunde",
-    "1.4 Angebots‑Nutzung‑Modell"
+    "Themen: Begriffsklärungen, normative Vorstellungen im Wandel, Effektivität und Angebots-Nutzung-Modell"
    ]
   },
   {
    "von": 4,
    "bis": 4,
-   "titel": "Literatur zum Nachlesen",
+   "titel": "Literatur zum Nachlesen und Vertiefen",
    "punkte": [
-    "Kunter & Trautwein (2026) Psychologie des Unterrichts. Schoeningh.",
-    "Wiater (2009) Lehrplan, Curriculum, Bildungsstandards. In: Arnold et al. (Hrsg.), Handbuch Unterricht, S. 127‑134.",
-    "Gold (2015) Guter Unterricht. Vandenhoeck & Ruprecht."
+    "Verweise auf Kunter & Trautwein (2026), Wiater (2009) sowie Gold (2015)"
    ]
   },
   {
    "von": 5,
-   "bis": 6,
+   "bis": 5,
    "titel": "1.1 Begriffsklärungen",
    "punkte": [
-    "Alltag: „Bildung“ = Aneignung von Wissen, Zugang zur „Hochkultur“",
-    "Erziehungswissenschaft: Bildung = Persönlichkeitsentfaltung, Teilhabe, Selbst‑ und Mitbestimmungsfähigkeit"
+    "Einleitung zum Unterkapitel 1.1 Begriffsklärungen"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Begriff der Bildung",
+   "punkte": [
+    "Alltag: **Bildung** als Wissen und Zugang zur Hochkultur",
+    "Erziehungswissenschaft: **Bildung** als Persönlichkeitsentfaltung, Teilhabe sowie Selbst- und Mitbestimmungsfähigkeit"
    ]
   },
   {
    "von": 7,
-   "bis": 8,
+   "bis": 7,
    "titel": "Bildung: Einführung",
    "punkte": [
-    "Prozess‑ und Ergebnisdarstellung von Bildung (Grafik)",
-    "Zitat Humboldt (1792): Anregung aller menschlichen Kräfte zur Selbstbestimmung",
-    "Zitat Kant (1803): Erziehung zur Persönlichkeit und zum frei handelnden Wesen"
+    "Bildung umfasst sowohl Prozess als auch Ergebnis"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Bildungsdefinitionen von Humboldt und Kant",
+   "punkte": [
+    "Wilhelm von Humboldt (1792): Anregung aller Kräfte zur Entfaltung einer sich selbst bestimmenden Persönlichkeit",
+    "Immanuel Kant (1803): Erziehung zur Persönlichkeit und einem frei handelnden Wesen mit innerem Wert"
    ]
   },
   {
    "von": 9,
    "bis": 9,
-   "titel": "Zentrale Grundlage: Humboldtsches Bildungsideal",
+   "titel": "Humboldtsches Bildungsideal",
    "punkte": [
-    "Bildung = persönliche + staatliche Aufgabe",
-    "Kategorien: Individualität, Totalität, Universalität",
-    "Selbstbildung ist nie abgeschlossen"
+    "Bildung ist persönliche Aufgabe und gesellschaftspolitische Staatsaufgabe",
+    "Bildungskategorien: **Individualität**, **Totalität** und **Universalität**",
+    "Bildung gilt als Selbstbildung und ist nie abgeschlossen"
    ]
   },
   {
@@ -75,15 +85,15 @@
    "bis": 10,
    "titel": "Was ist „guter“ Unterricht?",
    "punkte": [
-    "Beispiel Biologiestunde (Frau Zanders) – Schüler*innen: Mila, Noah, Shilal, Timo, Nicola, Ben – Film zum Thema „Zelle“"
+    "Beispiel einer Biologiestunde (Frau Zanders) mit Film zum Thema „Zelle“"
    ]
   },
   {
    "von": 11,
    "bis": 11,
-   "titel": "Was kennzeichnet guten Unterricht? (Mentimeter)",
+   "titel": "Mentimeter-Umfrage",
    "punkte": [
-    "QR‑Code für Mentimeter‑Umfrage – https://www.menti.com/altw93r9y4pc"
+    "Frage an Studierende: Was kennzeichnet für Sie guten Unterricht?"
    ]
   },
   {
@@ -91,9 +101,9 @@
    "bis": 12,
    "titel": "Perspektiven auf Unterricht: Disziplinen",
    "punkte": [
-    "Allgemeine Didaktik – Erziehungswissenschaft, Lehrkräftebildung, Modelle",
-    "Lehr‑Lernforschung – Pädagogische Psychologie, quantitative Studien, Lernsituationen",
-    "Fachdidaktik – Fachwissenschaften, domänenspezifische Lernprozesse (Terhart 2002)"
+    "**Allgemeine Didaktik**: Erziehungswissenschaftliche Theorie und Praxis der Unterrichtsgestaltung (Modelle)",
+    "**Lehr-Lernforschung**: Pädagogische Psychologie, quantitative Untersuchung von Lerneffekten",
+    "**Fachdidaktik**: Fachwissenschaftliche Betrachtung domänenspezifischer Lernprozesse"
    ]
   },
   {
@@ -101,74 +111,117 @@
    "bis": 14,
    "titel": "Guter, effektiver und qualitätvoller Unterricht",
    "punkte": [
-    "Diagramm: Guter Unterricht ↔ Wertvorstellungen",
-    "Wirksamer + guter Unterricht → Lernziele (Berliner 2005)"
+    "**Guter Unterricht** entspricht den Wertvorstellungen (Berliner, 2005)",
+    "**Wirksamer Unterricht** erreicht die Lernziele",
+    "**Qualitätvoller Unterricht** vereint guten und wirksamen Unterricht"
    ]
   },
   {
    "von": 15,
-   "bis": 16,
-   "titel": "1.2 Normative Vorstellungen von Unterricht im Wandel",
+   "bis": 15,
+   "titel": "1.2 Normative Vorstellungen von Unterricht",
    "punkte": [
-    "Historische Schulklassenzimmer (Bilder) – Entwicklung von Lehrmethoden"
+    "Einleitung zum Wandel normativer Vorstellungen von Unterricht im Zeitverlauf"
    ]
   },
   {
+   "von": 16,
+   "bis": 16,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
    "von": 17,
-   "bis": 20,
-   "titel": "Pädagogische Traditionen & Wertvorstellungen von gutem Unterricht",
+   "bis": 17,
+   "titel": "Traditionelle Schulpädagogik",
    "punkte": [
-    "Traditionelle Schulpädagogik (Herbart) – Lehrkraft unterstützt Interessen, Heranführen an Gegenstände",
-    "Reformpädagogik (Montessori, Petersen, Dewey) – natürliche Entfaltung, Ganzheitlichkeit, Selbsttätigkeit",
-    "Lernziel‑ und kompetenzorientierte Pädagogik (seit 1960) – systematischer Aufbau von Wissen, Können, Verstehen, Zielorientierung"
+    "Begründet u. a. von Herbart",
+    "Lehrkraft dient als Unterstützung für Interessen- und Entwicklungsentfaltung",
+    "Wichtig im Unterricht: Heranführen an Gegenstände und **pädagogischer Takt**"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "J. F. Herbart (1776–1841)",
+   "punkte": [
+    "Begründer einer wissenschaftlichen Didaktik und Pädagogik",
+    "Erziehung fordert zur **Selbsttätigkeit** auf",
+    "Erzieher wirkt als Initiator und Unterstützung"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Johann Heinrich Pestalozzi (1746–1827)",
+   "punkte": [
+    "Erziehung vermittelt zwischen Natur und Kultur",
+    "Naturgemäße Erziehung umfasst intellektuelle Bildung (**Kopf**), Gemütsbildung (**Herz**) und praktische Fertigkeiten (**Hand**)"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Pädagogische Traditionen im Überblick",
+   "punkte": [
+    "**Traditionelle Schulpädagogik**: Heranführen an Gegenstände",
+    "**Reformpädagogik** (ab 1900): Prinzipien der Kindgemäßheit, Lebensnähe und Selbsttätigkeit",
+    "**Lernziel- und Kompetenzorientierung** (seit 1960er): Zielorientierung, Strukturiertheit, Wissenschaftsorientierung"
    ]
   },
   {
    "von": 21,
    "bis": 21,
-   "titel": "Johannes Hartig",
+   "titel": "Pädagogische Traditionen",
    "punkte": [
-    "Autor: Johannes Hartig"
+    "Überblick zu pädagogischen Traditionen und Wertvorstellungen"
    ]
   },
   {
    "von": 22,
    "bis": 22,
-   "titel": "Montessori: Pädagogische Methoden",
+   "titel": "Maria Montessori (1870–1952)",
    "punkte": [
-    "Stimulierende Serie psychischer Reize, kindgerechte Umgebung – Motto: „Hilf mir, es selbst zu tun.“ (Maria Montessori 1870‑1952)"
+    "Methoden als Serie psychischer Stimuli, angepasst an Bedürfnisse des Kindes",
+    "Freiheit in Äußerungen und Entfaltung",
+    "Leitsatz: „Hilf mir, es selbst zu tun.“"
    ]
   },
   {
    "von": 23,
    "bis": 23,
-   "titel": "Jenaplanschule",
+   "titel": "Jenaplanschule (Peter Petersen)",
    "punkte": [
-    "Peter Petersen: radikale Schulreform – Grundprinzipien Gespräch, Spiel, Arbeit, Feier"
+    "Erziehungsidee: Leben und Erziehung in der Gemeinschaft",
+    "Vier Bildungsgrundformen: **Gespräch**, **Spiel**, **Arbeit**, **Feier**",
+    "Unterricht wird der Erziehung untergeworfen"
    ]
   },
   {
    "von": 24,
    "bis": 24,
-   "titel": "Pädagogische Traditionen (Zusammenfassung)",
+   "titel": "Pädagogische Traditionen im Vergleich",
    "punkte": [
-    "Traditionelle, Reform‑ und kompetenzorientierte Pädagogik – unterschiedliche Lehrkraft‑Rollen und Unterrichtszielvorstellungen"
+    "Zusammenfassung von Schulpädagogik, Reformpädagogik sowie Lernziel- und Kompetenzorientierung"
    ]
   },
   {
    "von": 25,
    "bis": 25,
-   "titel": "Guter, effektiver und qualitätvoller Unterricht (Diagramm)",
+   "titel": "Definition von Unterrichtsqualität",
    "punkte": [
-    "Diagramm nach Berliner 2005 – Wirksamkeit + Güte → Lernziele, Qualität"
+    "Zusammenspiel von gutem Unterricht (Wertvorstellungen) und wirksamem Unterricht (Lernzielerreichung)"
    ]
   },
   {
    "von": 26,
    "bis": 26,
-   "titel": "Zielkriterien von Unterricht",
+   "titel": "Zielkriterien von Unterricht: Typen",
    "punkte": [
-    "Individuelle vs. kollektive Ziele, Fachwissen vs. fächerübergreifende Kompetenzen, kognitive vs. emotional‑motivationale Ziele, kurz‑ vs. langfristige Effekte (Helmke 2009)"
+    "Individuelle vs. kollektive Ziele",
+    "Fachwissen vs. fachübergreifende Kompetenzen",
+    "Kognitive vs. emotional-motivationale Ziele",
+    "Kurz- vs. langfristige Effekte (Helmke, 2009)"
    ]
   },
   {
@@ -176,15 +229,17 @@
    "bis": 27,
    "titel": "Zeitgemäßes Ziel von Unterricht",
    "punkte": [
-    "Teilnahme an der Wissensgesellschaft – Weinert 2000: intelligentes, anschlussfähiges Wissen, Schlüsselqualifikationen, Lern‑Lernen, soziale Kompetenzen, Werteorientierungen"
+    "Vorbereitung auf Teilhabe an der Wissensgesellschaft",
+    "Bildungsziele nach Weinert (2000): Intelligentes/anschlussfähiges Wissen, Schlüsselqualifikationen, Lernen Lernen, soziale Kompetenzen, Werteorientierung"
    ]
   },
   {
    "von": 28,
    "bis": 28,
-   "titel": "Der Begriff der Kompetenz",
+   "titel": "Der Begriff der Kompetence",
    "punkte": [
-    "Kompetenzen = kognitive Fähigkeiten + motivationale, volitionale, soziale Bereitschaften zur problemlösenden Anwendung (Weinert 2001)"
+    "**Kompetenzen** nach Weinert (2001): Verfügbare/erlernbare kognitive Fähigkeiten zur Problemlösung",
+    "Bezieht motivationale, volitionale und soziale Bereitschaften ein, um Lösungen variabel und verantwortlich zu nutzen"
    ]
   },
   {
@@ -192,15 +247,15 @@
    "bis": 29,
    "titel": "1.3 Effektivität von Unterricht",
    "punkte": [
-    "Thema: Effektivität von Unterricht"
+    "Einleitung zum Unterkapitel Effektivität von Unterricht"
    ]
   },
   {
    "von": 30,
    "bis": 30,
-   "titel": "Guter, effektiver und qualitätvoller Unterricht – Zielerreichung",
+   "titel": "Erkennen von Unterrichtserfolg",
    "punkte": [
-    "Frage: Woran erkennen wir, dass Unterricht seine Ziele erreicht? – Diagramm (Berliner 2005)"
+    "Frage: Woran können wir erkennen, ob Unterricht seine Ziele erreicht?"
    ]
   },
   {
@@ -208,8 +263,8 @@
    "bis": 31,
    "titel": "Steuerung von Unterricht: Lehrplan vs. Curriculum",
    "punkte": [
-    "**Lehrplan**: Auflistung zu bearbeitender Inhalte, Angabe von Fächern, Lernbedingungen und Vermittlungsformen.",
-    "**Curriculum**: Darstellung des erwarteten Qualifikationserwerbs für einen bestimmten Zeitraum."
+    "**Lehrplan**: Auflistung zu bearbeitender Inhalte.",
+    "**Curriculum**: Darstellung des erwarteten Qualifikationserwerbs für einen bestimmten Zeitraum sowie Angabe von Fächern, Lernbedingungen und Vermittlungsformen."
    ]
   },
   {
@@ -223,25 +278,25 @@
    "bis": 33,
    "titel": "Was ist eigentlich ein Lehrplan?",
    "punkte": [
-    "Staatlich verbindlich gemachte, geordnete Zusammenfassung von Lehrinhalten und Lehrzielen (Wiater, 2009).",
-    "Gilt für einen bestimmten Zeitraum an bestimmten Schulformen in bestimmten Fächern/Lernbereichen."
+    "**Lehrplan** (Wiater, 2009): Staatlich verbindlich gemachte, geordnete Zusammenfassung von Lehrinhalten und Lehrzielen.",
+    "Festlegung für bestimmte Zeiträume, Schulformen und Fächer/Lernbereiche zur Vermittlung."
    ]
   },
   {
    "von": 34,
    "bis": 34,
-   "titel": "Fünf didaktische Grundfragen nach Wolfgang Klafki",
+   "titel": "Exkurs: Fünf didaktische Grundfragen nach Klafki",
    "punkte": [
-    "Fragen nach exemplarischer Bedeutung, Gegenwartsbedeutung, Zukunftsbedeutung, Struktur und Zugänglichkeit des Inhalts.",
-    "Beruht auf dem Konstrukt der **Kategorialen Bildung**; nicht jeder Inhalt weist einen Bildungsgehalt auf."
+    "Grundfragen: **Exemplarische Bedeutung**, **Gegenwartsbedeutung**, **Zukunftsbedeutung**, Struktur des Inhalts und Zugänglichkeit (Klafki, 1985).",
+    "Beruht auf dem Konstrukt der **Kategorialen Bildung**; nicht jeder Inhalt weist einen **Bildungsgehalt** auf."
    ]
   },
   {
    "von": 35,
    "bis": 35,
-   "titel": "Steuerung von Unterricht: Vom Lehrplan zu Bildungsstandards",
+   "titel": "Steuerung von Unterricht: Push-Prinzip",
    "punkte": [
-    "**Curriculum** stellt den erwarteten Qualifikationserwerb für einen Zeitraum dar."
+    "Lehrplan und Curriculum arbeiten nach dem **Push**-Prinzip zur Steuerung von Inhalten und Qualifikationserwerb."
    ]
   },
   {
@@ -253,10 +308,10 @@
   {
    "von": 37,
    "bis": 37,
-   "titel": "Vom Lehrplan zu Bildungsstandards: Merkmale",
+   "titel": "Vom Lehrplan zu Bildungsstandards",
    "punkte": [
-    "**Bildungsstandards**: Auflistung zu erreichender Kompetenzen zu bestimmten Schulabschlüssen.",
-    "Keine Spezifikation des Unterrichts, **Outputorientierung** und **Pull-Prinzip**."
+    "**Bildungsstandards**: Auflistung zu erreichender Kompetenzen zu bestimmten Schulabschlüssen ohne Spezifikation des Unterrichts.",
+    "Entwicklung vom **Push**- über das **Pull**-Prinzip hin zur **Outputorientierung**."
    ]
   },
   {
@@ -264,9 +319,7 @@
    "bis": 38,
    "titel": "Was sind Bildungsstandards?",
    "punkte": [
-    "Beschluss der **KMK (2003)** zur Einführung länderübergreifender verbindlicher Bildungsstandards.",
-    "Betrifft Primarbereich (Stufe 4), Hauptschulabschluss (Stufe 9), Mittleren Schulabschluss (Stufe 10) und Allgemeine Hochschulreife.",
-    "Sind **Kompetenzstandards**, keine Unterrichtsstandards."
+    "KMK-Beschluss (2003): Verbindliche länderübergreifende Bildungsstandards für Primarbereich, Hauptschulabschluss, Mittleren Schulabschluss und Allgemeine Hochschulreife."
    ]
   },
   {
@@ -274,8 +327,9 @@
    "bis": 39,
    "titel": "Umsetzung und Funktion von Bildungsstandards",
    "punkte": [
-    "Ausdifferenzierung in **Kompetenzmodellen** und Konkretisierung durch Aufgaben für empirische Überprüfbarkeit.",
-    "Funktionen: Orientierung für Lehrkräfte/Eltern sowie Leistungsüberprüfungen, Evaluation und **Bildungsmonitoring**."
+    "Umsetzung: Ausdifferenzierung in **Kompetenzmodelle**, konkretisiert durch Aufgaben mit empirischer Überprüfbarkeit.",
+    "Funktionen: Orientierung für Beteiligte sowie Leistungsüberprüfung und Evaluation.",
+    "Dienen als diagnostisches Instrument zur Unterrichtsqualität und zum **Bildungsmonitoring**."
    ]
   },
   {
@@ -289,24 +343,24 @@
    "bis": 41,
    "titel": "Überprüfung der Bildungsstandards",
    "punkte": [
-    "Turnusmäßige Überprüfung des Erreichens durch den **IQB-Bildungstrend**.",
-    "Mindeststandard für Mittleren Schulabschluss (MSA) ist **Kompetenzstufe 2**."
+    "Turnusmäßige Überprüfung durch den **IQB-Bildungstrend**.",
+    "Der Mindeststandard für den **Mittleren Schulabschluss (MSA)** entspricht der **Kompetenzstufe 2**."
    ]
   },
   {
    "von": 42,
    "bis": 42,
-   "titel": "IQB Bildungstrend 2024",
+   "titel": "Bildungsstandards im IQB-Bildungstrend 2024",
    "punkte": []
   },
   {
    "von": 43,
    "bis": 43,
-   "titel": "Umsetzung der Bildungsstandards in Hessen",
+   "titel": "Umsetzung in Hessen",
    "punkte": [
-    "In Hessen gelten **Kerncurricula**: Verbindung aus Bildungsstandards und ergänzenden inhaltlichen Festlegungen.",
-    "Enthalten auch **überfachliche Kompetenzen** (personale, soziale, Lern-, Sprachkompetenz).",
-    "Konkretisierung erfolgt durch schulinterne Curricula."
+    "Einführung von **Kerncurricula** (Mischung aus Curriculum und Bildungsstandards) seit Schuljahr 2011/2012.",
+    "Ausweisung von Bildungsstandards, inhaltlichen Festlegungen und **überfachlichen Kompetenzen** (personal, sozial, Lern- und Sprachkompetenz).",
+    "Weitere Konkretisierung erfolgt durch schulinterne Curricula."
    ]
   },
   {
@@ -314,62 +368,75 @@
    "bis": 44,
    "titel": "Bildungsstandards, Kerncurricula und Lehrpläne",
    "punkte": [
-    "Kerncurricula legen fest, was Lernende am Ende ihrer schulischen Laufbahn können und wissen sollen."
+    "Kerncurricula legen fest, was Lernende am Ende ihrer Schullaufbahn oder nach bestimmten Abschnitten können und wissen sollen."
    ]
   },
   {
    "von": 45,
    "bis": 45,
    "titel": "1.4 Angebots-Nutzungs-Modell",
-   "punkte": []
+   "punkte": [
+    "Einführung in das Kapitel zum **Angebots-Nutzungs-Modell**."
+   ]
   },
   {
    "von": 46,
    "bis": 46,
    "titel": "Effektivität einzelner Unterrichtsmerkmale",
    "punkte": [
-    "Bildungsstandards zeigen, wie gut Ziele erreicht werden, aber nicht wie effektiver Unterricht funktioniert.",
-    "Erkenntnisse zur Wirksamkeit von Unterrichtsformen liefert die **empirische Lehr-Lernforschung**."
+    "Bildungsstandards zeigen das Erreichen von Bildungszielen, aber nicht, wie Unterricht effektiv gestaltet wird.",
+    "Erkenntnisse liefert hierzu die **empirische Lehr-Lernforschung**."
    ]
   },
   {
    "von": 47,
    "bis": 47,
-   "titel": "John Hattie und Visible Learning",
+   "titel": "Welche Art von Unterricht ist effektiv?",
    "punkte": [
-    "**John Hattie** veröffentlichte 2009 die Metaanalyse **Visible Learning** zu Bedingungsfaktoren von Lernerfolg.",
-    "Statistische Analyse von über 50.000 Studien mit mehr als 83 Millionen Schülerinnen und Schülern."
+    "John Hattie veröffentlichte 2009 die einflussreiche Studie **Visible Learning**.",
+    "Metaanalyse über mehr als 50.000 Studien mit über 83 Millionen Lernenden zu Einflussfaktoren auf den Lernerfolg."
    ]
   },
   {
    "von": 48,
-   "bis": 49,
-   "titel": "Die Hattie-Studie: Hintergründe und Erweiterungen",
+   "bis": 48,
+   "titel": "Die Hattie-Studie",
    "punkte": [
-    "Synthese von Metaanalysen zur Frage „What works?“ im Schulbereich, geordnet nach Rangreihen.",
-    "Ergebnisse führen zum Leitbild des **Visible Teaching** für guten Unterricht.",
-    "Fortlaufende Erweiterungen (z. B. Hattie 2015 mit fast 1200 Metaanalysen zu 195 Einflussfaktoren)."
+    "Synthese von Metaanalysen (1998–2008) zur Frage „What works?“, geordnet nach Rangreihen der Effekte.",
+    "Konzept des **Visible Teaching** als Leitbild für guten Unterricht.",
+    "Erweiterungen 2012 und 2015 auf fast 1.200 Metaanalysen und 195 Einflussfaktoren."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Die Hattie-Studie (Forts.)",
+   "punkte": [
+    "Ergebnisse der Rangreihe ist Idee des „Visible Teaching“ als Leitbild für guten Unterricht",
+    "Erweiterungen durch **Hattie** (2012), **Hattie & Anderman** (2012) und **Hattie** (2015) mit erweiterter Datenbasis auf fast 1200 **Metaanalysen** und 195 **Einflussfaktoren**"
    ]
   },
   {
    "von": 50,
    "bis": 50,
-   "titel": "Ausgewählte Effektgrößen von Hattie (2015)",
+   "titel": "Ausgewählte Einflussfaktoren nach Hattie (2015)",
    "punkte": [
-    "Frage nach den größten positiven Effekten verschiedener Einflussfaktoren (z. B. Feedback, Hausaufgaben, Micro Teaching)."
+    "Vergleich von Faktoren wie **Feedback**, **Micro Teaching**, **Time on Task**, Hausaufgaben, Peertutorien oder Klassenwiederholung bezüglich ihrer Wirksamkeit."
    ]
   },
   {
    "von": 51,
-   "bis": 53,
-   "titel": "Effektgrößen nach Hattie (2015)",
+   "bis": 52,
+   "titel": "Effektgrößen nach Hattie",
    "punkte": []
   },
   {
    "von": 54,
    "bis": 54,
-   "titel": "Erkenntnisse zu den Effektgrößen",
-   "punkte": []
+   "titel": "Kernaussage zu den Effektgrößen nach Hattie (2015)",
+   "punkte": [
+    "Fast jede pädagogische Intervention hat einen positiven Effekt auf das Lernen („almost everything works!“)."
+   ]
   },
   {
    "von": 55,
@@ -382,34 +449,43 @@
    "bis": 56,
    "titel": "Was ist „guter“ Unterricht?",
    "punkte": [
-    "**Guter Unterricht** entspricht den Wertvorstellungen.",
-    "**Wirksamer Unterricht** erreicht die Lernziele."
+    "**Guter Unterricht** entspricht den gesellschaftlichen bzw. pädagogischen Wertvorstellungen.",
+    "**Wirksamer Unterricht** erreicht die intendierten Lernziele."
    ]
   },
   {
    "von": 57,
    "bis": 57,
-   "titel": "Komplexität von Unterricht nach Doyle (2006)",
+   "titel": "Merkmale der Komplexität von Unterricht",
    "punkte": [
-    "Unterricht ist geschichtlich, öffentlich, mehrdimensional, nicht vorhersagbar, simultan und unmittelbar."
+    "Merkmale nach Doyle (2006): mehrdimensional, simultan, unmittelbar, nicht vorhersagbar, öffentlich und geschichtlich."
    ]
   },
   {
    "von": 58,
    "bis": 58,
-   "titel": "Beschreibung von Unterricht im didaktischen Dreieck",
+   "titel": "Didaktisches Dreieck nach Reusser (2005)",
    "punkte": [
-    "Komponenten: Lehrperson, Lernende und Gegenstand.",
-    "Beziehungen: **Pädagogische Beziehung**, **Fachliche/fachdidaktische Ausrichtung** und **Aneignungsprozess** (Reusser, 2005)."
+    "Beziehungstrias aus Lehrperson, Lernenden und Gegenstand.",
+    "Verbindungen: **pädagogische Beziehung** (Lehrkraft–Lernende), **fachliche/fachdidaktische Ausrichtung** (Lehrkraft–Gegenstand) und **Aneignungsprozess** (Lernende–Gegenstand)."
    ]
   },
   {
    "von": 59,
+   "bis": 59,
+   "titel": "Unterricht im Angebots-Nutzungs-Modell",
+   "punkte": [
+    "Unterricht der Lehrperson fungiert als **Angebot**, das durch Lernaktivitäten (**Nutzung**) zu **Wirkungen (Erträgen)** führt.",
+    "Einflussfaktoren: Individuelle Voraussetzungen (kognitiv, motivational, Selbstregulation), Familie, Kultur sowie Schul- und Klassenmerkmale (Helmke, 2012; Kunter & Trautwein, 2026)."
+   ]
+  },
+  {
+   "von": 60,
    "bis": 60,
    "titel": "Unterricht im Angebots-Nutzungs-Modell",
    "punkte": [
-    "Unterricht wird als **Angebot** der Lehrperson verstanden, das von Lernenden über **Lernaktivitäten (Nutzung)** verarbeitet wird.",
-    "Wirkungen (Erträge) hängen ab von Rahmenbedingungen, Familie, individuellen Potentialen sowie Schul- und Klassenmerkmalen."
+    "Das Modell stellt das Zusammenspiel von **Lehrperson (Angebot)**, **Lernaktivitäten (Nutzung)** und **Wirkungen (Erträge)** dar",
+    "Einflussfaktoren umfassen Familie, kulturelle Rahmenbedingungen, Schul- und Klassenmerkmale sowie individuelle Lernpotenziale und Motivation"
    ]
   },
   {
@@ -417,10 +493,9 @@
    "bis": 61,
    "titel": "Unterricht im Angebots-Nutzungs-Modell",
    "punkte": [
-    "Modell nach Kunter & Trautwein (2026), orientiert an Helmke (2012).",
-    "**Angebot**: Lehrperson und Unterricht (Tiefenmerkmale, Gestaltungselemente).",
-    "**Nutzung**: Lernaktivitäten der Schülerinnen und Schüler sowie Motivation/Anstrengungsbereitschaft.",
-    "Bedingt durch **Familie**, **kulturelle Rahmenbedingungen**, **Schul- und Klassenmerkmale** sowie Schülerpotenziale; Ziel: **Wirkungen** (Erträge)."
+    "Visualisierung des **Angebots-Nutzungs-Modells** nach Kunter & Trautwein (2026) / Helmke (2012).",
+    "Einflussfaktoren: Lehrperson, Unterricht (Angebot), Familie, Lernaktivitäten (Nutzung) und Schul-/Klassenmerkmale.",
+    "Erträge teilen sich auf in fachliche, fachübergreifende Kompetenzen und motivational-affektive Entwicklung."
    ]
   },
   {
@@ -428,9 +503,9 @@
    "bis": 62,
    "titel": "Unterricht als Lern-Gelegenheit",
    "punkte": [
-    "Lernen ist ein aktiver Prozess mit kognitiven Mühen und eigenständigem Engagement (Helmke, 2009).",
-    "Unterricht ist ein **Angebot** variierender Qualität zur Auseinandersetzung mit Inhalten.",
-    "Aktive **Nutzung** wird nur durch Lernende selbst bestimmt und variiert individuell."
+    "Lernen ist ein aktiver Prozess mit kognitiven Mühen und Engagement.",
+    "Unterricht ist ein **Angebot** zur Auseinandersetzung mit Stoffen; Qualität variiert.",
+    "Die aktive **Nutzung** bestimmen Schülerinnen und Schüler individuell selbst (Helmke, 2009)."
    ]
   },
   {
@@ -438,30 +513,57 @@
    "bis": 64,
    "titel": "Viele Faktoren bedingen Unterrichtserfolg",
    "punkte": [
-    "Faktoren: **Lehrperson**, **Unterricht (Angebot)**, **Nutzung**, **Familie**, **Schul- und Klassenmerkmale** sowie **kulturelle Rahmenbedingungen**."
+    "Zusammenfassende Übersicht der Bedingungsfaktoren für Unterrichtserfolg.",
+    "Fokus auf Familie, Lehrperson, Unterricht, Schülermerkmale und Schul-/Klassenmerkmale."
    ]
   },
   {
    "von": 65,
-   "bis": 66,
+   "bis": 65,
    "titel": "Aufgabe 1: Grundlagen von Unterricht",
    "punkte": [
-    "Bearbeitung in Paaren; Fertigstellung bis zum 28.10.2026 (23:59 Uhr, keine Nachfrist).",
-    "Eintragung in eine Gruppe auf Moodle ist Voraussetzung für die Abgabe."
+    "Fertigstellung der ersten Aufgabe bis 28.10.2026 (23:59 Uhr, keine Nachfrist).",
+    "Bearbeitung erfolgt in Paararbeit; Moodle-Gruppeneintragung ist Abgabevoraussetzung."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Aufgabenstellung (s. Moodle)",
+   "punkte": [
+    "Bearbeitung in Paaren; Gruppeneintragung auf **Moodle** ist Abgabevoraussetzung."
    ]
   },
   {
    "von": 67,
    "bis": 67,
    "titel": "Vielen Dank für Ihre Aufmerksamkeit!",
-   "punkte": []
+   "punkte": [
+    "Abschlussfolie der Vorlesung von Johannes Hartig."
+   ]
   },
   {
    "von": 68,
-   "bis": 70,
+   "bis": 68,
    "titel": "Literatur",
    "punkte": [
-    "Literaturangaben der Vorlesung (u. a. Berliner, Doyle, Hattie, Helmke, Herbart, Kant, Kunter & Trautwein, Stanat et al., Weinert)."
+    "Literaturverzeichnis zur Vorlesung (u. a. Berliner, Doyle, Hattie, Helmke, Herbart, Kant, Kunter & Trautwein, Weinert)."
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Literatur (Forts.)",
+   "punkte": [
+    "Literaturangaben u. a. zu Helmke (2009, 2012), Herbart (1804), Kant (1806), Klattenhoff (2012), Kunter & Trautwein (2018) und Reusser (2005)."
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Literatur (Forts.)",
+   "punkte": [
+    "Literaturangaben u. a. zu Stanat et al. (2025), Terhart (2002), Weinert (2000, 2001) und Wiater (2009)."
    ]
   }
  ]

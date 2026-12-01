@@ -1,0 +1,498 @@
+{
+ "quelle": "9321da695154b97e",
+ "art": 2,
+ "folien": 57,
+ "erstellt": "2026-12-01",
+ "modell": "gemini-flash-latest",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Grundlagen des Lernens",
+   "punkte": [
+    "Vorlesung „BW-A-Sb1: Einführung in Unterricht, Diagnostik und Beratung“ (Sitzung 3) bei Prof. Dr. Ilonca Hardy."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung der Vorlesung",
+   "punkte": [
+    "Themen: 1. Unterricht, 2. Lernen, 3. Inklusion, 4. Unterrichtsqualität, 5. Unterrichtsgestaltung, 6. Diagnostik."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Kapitel 2.1 Lernen und Gedächtnis mit den Unterpunkten Lernen, Gedächtnis und Lernen als Informationsverarbeitung."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Literatur zum Nachlesen und Vertiefen",
+   "punkte": [
+    "Kapitel 2.1–2.2 in Kunter & Trautwein (2026): **Psychologie des Unterrichts**.",
+    "Kapitel 1, 2.1–2.3 in Hasselhorn & Gold (2022): **Pädagogische Psychologie**."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "2.1 Lernen und Gedächtnis",
+   "punkte": [
+    "Einstieg in den Themenbereich Lernen und Gedächtnis."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Fokus heute: Die Lernprozesse",
+   "punkte": [
+    "Einbettung in das **Angebot-Nutzungs-Modell** nach Kunter & Trautwein (2026), orientiert an Helmke (2012).",
+    "Heutiger Fokus liegt auf Lernaktivitäten (Nutzung), Motivation und Anstrengungsbereitschaft."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "2.1.1 Lernen",
+   "punkte": [
+    "Einführung in den Unterabschnitt Lernen."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 10,
+   "titel": "Überblick: Lernen",
+   "punkte": [
+    "Wie funktioniert es? Modelle: **Gedächtnis**, **Informationsverarbeitung**, **Soziokonstruktivismus**.",
+    "Wie kann es optimiert werden? **Lernstrategien**, **Motivation**.",
+    "Warum lernen manche besser als andere? **Lernpotential**, **Umgang mit Heterogenität**."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Was ist Lernen?",
+   "punkte": [
+    "Definition nach Hasselhorn & Gold (2022): Prozess überdauernder Änderungen im Verhaltenspotenzial als Erfahrungsfolge.",
+    "Abgrenzung von Lernen gegenüber **Fluktuation**, **Reifung** oder **Degeneration**.",
+    "Das Produkt des Lernens muss nicht immer unmittelbar im Verhalten sichtbar sein."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "2.1.2 Gedächtnis",
+   "punkte": []
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Grundlage für jegliches Lernen: Gedächtnis",
+   "punkte": []
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Aufgabe: Gedächtnis",
+   "punkte": [
+    "Aufgabe: Zeichnen eines Fünf-Euro-Scheins rein aus dem Gedächtnis zur Überprüfung der Detailerinnerung."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Gedächtnis",
+   "punkte": [
+    "Unterteilung in **explizites (deklaratives)** und **implizites (nicht-deklaratives)** Gedächtnis.",
+    "Explizit: **episodisches** (z. B. Reisen) und **semantisches** Gedächtnis (Fakten wie H2O).",
+    "Implizit: **prozedurales** und **perzeptuelles Gedächtnis**."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Deklaratives Gedächtnis",
+   "punkte": [
+    "Umfasst Fakten und Geschehnisse; sprachlich explizit mitteilbar („Wissen, dass X“).",
+    "**Episodisches Gedächtnis**: Ereignisse mit Kontext und Autobiographie (z. B. letzter Urlaub).",
+    "**Semantisches Gedächtnis**: Fakten, Regeln und Tatsachen, selten Kontextbezug (z. B. Hauptstadt Frankreichs)."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Nicht-deklaratives Gedächtnis",
+   "punkte": [
+    "**Prozedurales Gedächtnis**: motorische Fertigkeiten, Konditionierung, Routinen und Schemata (z. B. Radfahren, Lesen).",
+    "Beinhaltet kognitive Fertigkeiten wie das Anwenden von Regeln („Wissen, wie man x tut“).",
+    "**Perzeptuelles Gedächtnis**: Wiedererkennen und Einordnen von Strukturen."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Wie gelangen Inhalte ins Gedächtnis?",
+   "punkte": [
+    "Fragen: Wie gelangen Inhalte ins Gedächtnis und warum erinnern wir manches nicht?",
+    "Abbildung des Aquädukts Pont du Gard."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Eine Lernaufgabe",
+   "punkte": [
+    "Lernaufgabe mit Zahlenreihen."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Mehr-Speicher-Modell nach Atkinson und Shiffrin (1968)",
+   "punkte": [
+    "Informationsfluss: Reizaufnahme über **Sensorisches Gedächtnis**, **Arbeitsgedächtnis** bis ins **Langzeitgedächtnis**.",
+    "Mögliches Vergessen in den Speichern sowie Informationsausgabe aus dem Arbeitsgedächtnis."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Sensorisches Gedächtnis",
+   "punkte": [
+    "Synonyme: **Sensorisches Register**, **Ultrakurzzeit-Gedächtnis**.",
+    "Verweildauer von Reizen: optisch als **Ikon** (Nachbilder), akustisch als **Echo**."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Mehr-Speicher-Modell (Fokus Arbeitsgedächtnis)",
+   "punkte": [
+    "Modellübersicht nach Atkinson und Shiffrin (1968) mit Fokus auf das Arbeitsgedächtnis."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Arbeitsgedächtnis",
+   "punkte": [
+    "Bezeichnet als **Kurzzeitgedächtnis** und Zentrale der Informationsverarbeitung.",
+    "Aktive Datenverarbeitung und Bewertung von Reizbedeutung und Zusammenhängen.",
+    "Behaltensdauer: ca. 30–60 Sekunden; begrenzte Kapazität: ca. 7 +/- 2 Einheiten."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Grenzen des Arbeitsgedächtnisses",
+   "punkte": [
+    "Zeit: Informationen verbleiben nur wenige Sekunden.",
+    "Kapazität: Speichert meist nur ca. 7 Einheiten (**magical number seven**, Miller, 1956).",
+    "Fokus: Aufmerksamkeit richtet sich meist nur auf eine Sache; irrelevante Reize nehmen Kapazität weg."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Cognitive Load Theory",
+   "punkte": [
+    "Theorie der kognitiven Beanspruchung nach Sweller et al. (2011) bezogen auf Kapazitätsgrenzen.",
+    "Überlastung durch zu hohen **Cognitive Load** schränkt die Informationsverarbeitung ein.",
+    "Unterricht muss unnötige Belastungen vermeiden, um Lernkapazitäten freizuhalten."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Arten von Cognitive Load",
+   "punkte": [
+    "**Intrinsische Belastung (intrinsic load)**: resultiert aus der Komplexität des Lernstoffs.",
+    "**Extrinsische Belastung (extraneous load)**: entsteht durch Ablenkung oder ungünstige Darstellung.",
+    "**Lernrelevante Belastung (germane load)**: kognitive Aktivität zum Verstehen; fördert den Lernerfolg."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Umgang mit Cognitive Load",
+   "punkte": [
+    "Intrinsische Belastung steuern: Vorwissen aufbauen, Stoff strukturieren und in Teilschritte zerlegen.",
+    "Extrinsische Belastung reduzieren: Ablenkungen und irrelevante Informationen vermeiden.",
+    "Lernrelevante Belastung stärken: Anleiten zu lernförderlicher Anstrengung (z. B. eigene Wiedergabe)."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Mehr-Speicher-Modell (Fokus Langzeitgedächtnis)",
+   "punkte": [
+    "Modellübersicht nach Atkinson und Shiffrin (1968) mit Fokus auf das Langzeitgedächtnis."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Langzeitgedächtnis",
+   "punkte": [
+    "Dauer: bis zu vielen Jahren; Kapazität: unbegrenzt; speichert alle Gedächtnisinhalte.",
+    "Aktivierung bewusst über das Arbeitsgedächtnis (**explizit**) oder unbewusst über Wahrnehmung/Motorik (**implizit**).",
+    "Beteiligt verschiedene Gehirnregionen und zahlreiche neuronale Netzwerke."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Semantische Netzwerke",
+   "punkte": [
+    "Wissensrepräsentation im **Langzeitgedächtnis**",
+    "Verknüpfungen zwischen Wissenselementen bzw. Konzepten, dargestellt über Knoten und Verbindungen"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Langzeitgedächtnis: Wie sind Informationen gespeichert?",
+   "punkte": [
+    "Beispiel eines **semantischen Netzwerks** rund um Taylor Swift (Alben, Partner, Auszeichnungen, LGBTQ+-Aktivismus)",
+    "Darstellung nach Kunter & Trautwein (2026)"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Speicherung im Langzeitgedächtnis",
+   "punkte": [
+    "Entscheidend für Erinnerung: Einbettung und Häufigkeit des Abrufs",
+    "**Einbettung**: Verknüpfte und re-organisierte Informationen werden besser erinnert",
+    "**Häufigkeit des Abrufs**: Häufiger Abruf und Abrufhilfen erleichtern das Erinnern"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Merkmale der drei Speicherarten",
+   "punkte": [
+    "**Sensorisches Register**: Große Kapazität, dem Reiz ähnlich, sehr kurz (< 5 s)",
+    "**Arbeitsgedächtnis**: Kleine Kapazität, flexibel/phonologisch/visuell, kurz (< 60 s)",
+    "**Langzeitgedächtnis**: Praktisch unendliche Kapazität, semantisch/verbal/visuell, lange Speicherdauer"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "2.1.3 Lernen als aktive Informationsverarbeitung",
+   "punkte": [
+    "Einführung in das Unterkapitel **Lernen als aktive Informationsverarbeitung**"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Phasen der Informationsverarbeitung",
+   "punkte": [
+    "Modellübersicht: Reizaufnahme ins **Sensorische Gedächtnis**",
+    "Weiterleitung durch **Aufmerksamkeit** ins **Arbeitsgedächtnis**",
+    "**Konstruktion und Integration** mit dem **Langzeitgedächtnis** sowie **Abruf** und Informationsausgabe"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Aspekte erfolgreicher Informationsverarbeitung",
+   "punkte": [
+    "Zentrale Aspekte: **Aufmerksamkeit**, **Lernstrategien** und **Metakognition** (nach Hasselhorn & Gold, 2022)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Phasen der Informationsverarbeitung: Aufmerksamkeit",
+   "punkte": [
+    "Übergang vom Sensorischen Gedächtnis zum Arbeitsgedächtnis",
+    "Gekennzeichnet durch Mustererkennung und selektiven bzw. konstruierenden Ausleseprozess (**Selegieren**)"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Aufmerksamkeit",
+   "punkte": [
+    "Steuerung abhängig von Vorwissen, Interessen/Motivation und Bedeutsamkeit (**Cocktailparty-Phänomen**)",
+    "Leitfrage: Wie kann die Lehrkraft im Unterricht die Aufmerksamkeit günstig beeinflussen?"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Phasen: Konstruktion und Integration",
+   "punkte": [
+    "Fokus auf **Integrieren** und **Speichern** zwischen Arbeits- und Langzeitgedächtnis",
+    "Basis für komplexere Lernprozesse"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Think-Pair-Share zu Lernstrategien",
+   "punkte": [
+    "Arbeitsauftrag zu bekannten, erfolgreich angewendeten und effektiven **Lernstrategien**"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Komplexere Lernprozesse",
+   "punkte": [
+    "Prozesse bei Konstruktion und Integration: Selegieren, Organisieren, Interpretieren, Elaborieren, Generieren und Stärken",
+    "Zusätzlich: metakognitives Planen, Überwachen und Regulieren"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Lernstrategien",
+   "punkte": [
+    "Auch **Kognitive Strategien**: Maßnahmen zum Umgang mit kognitiven Anforderungen und zur Optimierung des Lernens",
+    "Ansatzpunkte: Auswählen, Verstehen und Einprägen von Informationen",
+    "Beispiele: Wiederholung, Organisation und Formen der Elaboration"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Lernstrategie: Wiederholen",
+   "punkte": [
+    "Mehrmaliges Wiederholen im Kopf oder laut; Wiederholungen verteilen und Pausen einplanen",
+    "Erste Strategie von Kindern",
+    "Relativ ineffektiv: Speichern erfolgt langsam und späterer Abruf ist schwer"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Lernstrategie: Organisieren",
+   "punkte": [
+    "Ordnen und Gruppieren nach Relevanz, Themen, Kategorien oder Oberbegriffen",
+    "Techniken: Unterstreichen, Zusammenfassen, Mind mapping",
+    "Effektiv, wenn eine Organisationsstruktur über reine Faktenlisten hinaus hergestellt wird"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Lernstrategie: Elaborieren",
+   "punkte": [
+    "Tiefe, semantische Verarbeitung und Anreichern durch Vorwissensbezüge",
+    "Beispiele, Querverbindungen, Selbstbefragung und Visualisieren",
+    "Besonders effektiv für langfristiges Lernen, erfordert jedoch die meiste Anstrengung"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Metakognition",
+   "punkte": [
+    "Auseinandersetzung mit eigenen kognitiven Prozessen („Kognition über Kognition“)",
+    "**Metakognitive Strategien**: Planung, Überwachung, Bewertung und Regulation des Lernprozesses",
+    "Differenzierung in **deklaratives Wissen** (Kennen) und **prozedurales Wissen** (Anwenden)"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Befunde zu Metakognition",
+   "punkte": [
+    "Metakognitives Wissen führt zu besseren Leistungen und kann vermittelt werden",
+    "Enger Zusammenhang mit **selbstreguliertem** bzw. **selbstorganisiertem Lernen**",
+    "Leitfrage zur unterrichtlichen Förderung metakognitiven Wissens"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Beispiel Comic „Lern-Ninja“",
+   "punkte": [
+    "Verweis auf die Publikation „Vom Lern-Muffel zum Lern-Ninja“ der Jungen Akademie"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Phasen der Informationsverarbeitung: Abruf",
+   "punkte": [
+    "Modellfokus auf den **Abruf** von Informationen aus dem Langzeitgedächtnis ins Arbeitsgedächtnis zur Ausgabe"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Abrufen von Informationen",
+   "punkte": [
+    "Förderung durch Vorwissensaktivierung und Verknüpfungen",
+    "Lernen bis zur Beherrschung (**Mastery learning**) und darüber hinaus (**Überlernen**)",
+    "Häufige Wissensanwendung und Bereitstellung von Abrufhinweisen (**cues**)"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Lernen als aktive Informationsverarbeitung (Schema)",
+   "punkte": [
+    "Gesamtübersicht über Reizaufnahme, Selegieren, Arbeits- und Langzeitgedächtnis sowie komplexere Lernprozesse"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Aktives Lernen nach Renkl (2020)",
+   "punkte": [
+    "Arbeitsgedächtnis: **Selegieren**, **Interpretieren** und **Organisieren**",
+    "Langzeitgedächtnis: **Elaborieren**, **Stärken** und **Generieren**",
+    "Ergänzend: Metakognitives Planen, Überwachen und Regulieren"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Wie lerne ich in der Vorlesung?",
+   "punkte": [
+    "Vorbereitung über Literatur und Folien; aktives Zuhören",
+    "Mitschreiben von Kernaussagen in eigenen Worten mit eigenem System",
+    "Zeitnahe Nachbereitung des Stoffs"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Vorschau auf nächste Woche",
+   "punkte": [
+    "Fortsetzung von Informationsverarbeitung und Lernstrategien sowie soziokonstruktivistische Lerntheorien"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Vielen Dank für Ihre Aufmerksamkeit!",
+   "punkte": []
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Literatur",
+   "punkte": [
+    "Quellen u. a. von Atkinson & Shiffrin (1968), Hasselhorn & Gold (2022), Kunter & Trautwein (2026), Renkl (2020) und Sweller et al. (2011)"
+   ]
+  }
+ ]
+}

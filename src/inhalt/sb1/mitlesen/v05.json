@@ -1,0 +1,434 @@
+{
+ "quelle": "40157d800b99cb47",
+ "art": 2,
+ "folien": 56,
+ "erstellt": "2026-12-01",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Vorlesung BW‑A‑Sb1: Einführung – Sitzung 5",
+   "punkte": [
+    "**Differenzielles Lernpotential**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. Grundlagen von Unterricht; 2. Grundlagen des Lernens; 3. Inklusion; 4. Unterrichtsqualität; 5. Unterrichtsgestaltung; 6. Diagnostik"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "2. Grundlagen des Lernens – 2.1 Lernen und Gedächtnis; 2.2 Lerntheorien; 2.3 Differenzielles Lernpotential (kognitive, sprachliche, motivationale Voraussetzungen; Umgang mit Heterogenität)"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Literatur",
+   "punkte": [
+    "**Kunter & Trautwein 2026**; **Hasselhorn & Gold 2022**; **Dresel & Lämmle 2017**; **Schiefele & Schaffner 2020**"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Fokus: Differenzielles Lernpotential",
+   "punkte": [
+    "Familie, Lernpotenzial, Unterricht, Motivation, Schul‑ und Klassenmerkmale"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Differenzielles Lernpotential",
+   "punkte": []
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Individuelle Voraussetzungen für Lernerfolg",
+   "punkte": []
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Kognitive Voraussetzungen",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Wichtige kognitive Lernvoraussetzungen",
+   "punkte": [
+    "Arbeitsgedächtniskapazität und Verarbeitungsgeschwindigkeit",
+    "Vorwissen",
+    "Metakognitives Wissen",
+    "Generelle Problemlösefähigkeit (= **Intelligenz**)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Definitionen der Intelligenz",
+   "punkte": [
+    "**Intelligenz** = Fähigkeit, intellektuelle Probleme zu lösen",
+    "Globale Fähigkeit zu zweckvollem Handeln, vernünftig zu denken, wirksam mit Umgebung zu interagieren (**Wechsler 1964**)",
+    "Stabile interindividuelle Unterschiede, Messung mit standardisierten Tests, IQ als quantitative Beschreibung"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Rolle kognitiver Unterschiede in der Schule",
+   "punkte": [
+    "**Intelligenz** stark korreliert mit Schulleistungen",
+    "**Binet‑Simon‑Test 1905** zur Identifikation förderbedürftiger Kinder",
+    "Einfluss von Motivation und Vorwissen nimmt im Schulverlauf zu",
+    "Bereichsspezifisches Vorwissen kann **Intelligenz**‑Unterschiede kompensieren (**Schneider, Körkel & Weinert 1989**)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Beispielstudie: Vorwissen & Intelligenz (2022)",
+   "punkte": []
+  },
+  {
+   "von": 13,
+   "bis": 16,
+   "titel": "Beispielstudie: Vorwissen & Intelligenz (2017)",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 18,
+   "titel": "Beispiel Vorwissen: Schwimmen und Sinken",
+   "punkte": []
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Sprachliche Voraussetzungen",
+   "punkte": []
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Sprachliche Voraussetzungen",
+   "punkte": [
+    "Sprachliche Kompetenzen (z. B. Lesekompetenz, Wortschatz) stehen in engem Zusammenhang mit schulbezogenen Leistungen (**Schotte et al. 2025**)"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Sprachverwendung im Unterricht",
+   "punkte": [
+    "Individuelle Lernvoraussetzung: Sprachentwicklungsstand, sprachlich repräsentiertes Konzeptwissen",
+    "Lernziel: Erwerb von Fachsprache, kommunikativer Fähigkeit und Redemitteln",
+    "Lernmedium: Wissen wird durch sprachliche Interaktion vermittelt"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Bildungssprache",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Beispiel Bildungssprache",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Motivationale Voraussetzungen",
+   "punkte": []
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Motivation für erfolgreiches Lernen",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Motivation als psychologisches Konstrukt",
+   "punkte": [
+    "Verhaltensbereitschaft, die Zielrichtung, Ausdauer und Intensität des Verhaltens beeinflusst (**Schiefele 2009**)",
+    "Mehrere Facetten; niemand ist ohne Motivation"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Was motiviert zum Lernen?",
+   "punkte": []
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Aktuelle & überdauernde Motivation",
+   "punkte": [
+    "Aktuelle Motivation: Anstrengungsbereitschaft, Neugier (momentane Motivation)",
+    "Überdauernde Motivation: Individuelles Interesse, Fähigkeitsselbstkonzept, Zielorientierungen",
+    "Ziel des Unterrichts: Förderung beider Motivationsformen"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Intrinsische Motivation",
+   "punkte": [
+    "Handlung wird um ihrer selbst wegen als interessant, spannend, herausfordernd empfunden (**Schiefele & Schaffner 2020**)",
+    "Intrinsische Gründe liegen in der Handlung selbst; Handlung ist Belohnung",
+    "Intrinsisch motiviertes Verhalten geht mit mehr Anstrengung, Konzentration, Energie einher"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Extrinsische Motivation",
+   "punkte": [
+    "Handlung wird wegen erwarteter positiver Folgen oder Vermeidung negativer Folgen durchgeführt (**Schiefele, Köller & Schaffner 2018**)",
+    "Extrinsische Gründe liegen außerhalb der Handlung; externe Belohnungen/Folgen"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Extrinsische Motivation",
+   "punkte": [
+    "Referenz auf das **Kontinuum der extrinsischen Motivation** nach Ryan & Deci (2000)"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Förderung aktueller Motivation",
+   "punkte": [
+    "Förderung durch **Autonomieerleben**, **Kompetenzerleben** und **Soziale Eingebundenheit/Partizipation**",
+    "Einfluss von Interessantheit, Bedeutsamkeit, Nützlichkeit und Belohnung (Kunter & Trautwein, 2026)"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Aktuelle und überdauernde Motivation",
+   "punkte": [
+    "**Aktuelle Motivation**: Anstrengungsbereitschaft, Neugier, intrinsisch/extrinsisch",
+    "**Überdauernde Motivation** (motivationale Orientierungen): Individuelles Interesse, Fähigkeitsselbstkonzept, Zielorientierungen",
+    "Unterrichtsziel ist die Förderung beider Motivationsformen"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Motivationale Orientierungen",
+   "punkte": [
+    "Stabile Unterschiede in der motivationalen Ausgangslage von Personen",
+    "Beispiele: **Individuelles Interesse**, **Fähigkeitsselbstkonzept**, **Zielorientierungen**"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Beispiel: Individuelles Interesse",
+   "punkte": [
+    "**Individuelles Interesse**: relativ dauerhaftes, dispositionales Merkmal und Wertschätzung eines Bereichs",
+    "**Situationales Interesse**: durch äußere Umstände erzeugter Zustand mit hoher Aufmerksamkeit und Neugier (Schiefele & Schaffner, 2020)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Schulische Relevanz von individuellem Interesse",
+   "punkte": [
+    "Führt zu besseren Noten und Testleistungen (Ertrag im Angebots-Nutzungs-Modell)",
+    "Fördert nachhaltigeres Textlernen, tiefere Verarbeitungsstrategien und die Wahl anspruchsvollerer Kurse (Nutzung)"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Andere motivationale Orientierungen",
+   "punkte": [
+    "**Fähigkeitsselbstkonzept**: kognitive Repräsentation eigener Fähigkeiten in verschiedenen Facetten, beeinflusst durch Bezugsnormen",
+    "**Zielorientierungen**: Bewertungsmaßstäbe wie **Lernzielorientierung** (Verstehen) oder **Leistungszielorientierung** (Bessersein/Auffallen vermeiden)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Beispiel: Skalen Akademisches Selbstkonzept",
+   "punkte": [
+    "Darstellung von Messskalen zum akademischen Selbstkonzept (Dickhäuser et al., 2002)"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Zusammenfassung differenzielles Lernpotenzial",
+   "punkte": [
+    "Unterschiedliche Voraussetzungen: kognitiv (Vorwissen, Intelligenz), sprachlich (Wortschatz) und motivational (Interessen, Selbstkonzept)",
+    "Voraussetzungen interagieren und bestimmen Nutzung sowie Ertrag des Lernangebots"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Umgang mit Heterogenität in der Klasse",
+   "punkte": [
+    "Einführung in Abschnitt 2.3.4: Umgang mit Heterogenität in der Klasse"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Umgang mit differenziellen Lernpotentialen",
+   "punkte": [
+    "Einordnung von motivationalen Dispositionen, kognitivem Lernpotenzial und Selbstregulationskompetenz ins **Angebots-Nutzungs-Modell**",
+    "Wechselwirkung zwischen Familie, Rahmenbedingungen, Unterricht, Nutzung und Erträgen"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Karikatur zum Umgang mit Lernpotentialen",
+   "punkte": [
+    "Karikatur von Traxler (1975) zum Thema Erziehung und gleiche Maßstäbe"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Ziele beim Umgang mit Lernpotenzialen",
+   "punkte": [
+    "Orientierung des Lernangebots an heterogenen Voraussetzungen",
+    "Schaffen optimaler Lerngelegenheiten und Chancengerechtigkeit durch Individualisierung"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "KMK-Gesamtstrategie zum Bildungsmonitoring",
+   "punkte": [
+    "Auszug zur Schlüsselaufgabe: Individuelle Förderung in heterogenen Lerngruppen, Inklusion und Begabtenförderung (KMK, 2016)"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Heterogenität im Unterricht",
+   "punkte": [
+    "Förderangebote für unterschiedliche Voraussetzungen sowie kontinuierliche Anpassung bei Verständnisproblemen",
+    "Diagnose individueller Schwierigkeiten und Förderpläne",
+    "Wertschätzende Haltung gegenüber individuellen Profilen"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Äußere Differenzierung",
+   "punkte": [
+    "Differenzierung durch administrative Vorgaben oder strukturelle Bedingungen",
+    "Beispiele: Schulformen, kompensatorische Fördermaßnahmen sowie Neigungsdifferenzierung (AGs, Oberstufenfächer)"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Innere Differenzierung",
+   "punkte": [
+    "Formen: **Quantitative**, **Qualitative**, **Methodische**, **Mediale** und **Zeitliche Differenzierung**",
+    "Anpassung an Aufgabenumfang, Schwierigkeit, Hilfe, Abstraktionsgrad und Bearbeitungszeit"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Forschungsansatz Aptitude-Treatment-Interaction",
+   "punkte": [
+    "**Aptitude-Treatment-Interaction (ATI)**: Unterrichtswirkung hängt von Wechselspiel aus Schülermerkmalen (**Aptitudes**) und Lernumgebung (**Treatments**) ab",
+    "Lernende mit geringeren kognitiven Voraussetzungen profitieren von höherer Strukturierung",
+    "Kritik: mangelnde ökologische Validität und Fokus auf Gruppenmerkmale"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Von ATI zur Adaptivität von Unterricht",
+   "punkte": [
+    "Adaptives Handeln stimmt individuelle Fähigkeiten mit der Struktur der Lernumgebung ab",
+    "Spannfeld reicht von direkter Instruktion/hoher Struktur bis zu entdeckendem, offenem Lernen bei hoher Selbstregulation (Corno, 2008)"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Ebenen der Adaptivität von Unterricht",
+   "punkte": [
+    "**Makroebene**: Planung auf Klassenebene, Leistungsgruppierungen, Curriculumanpassung",
+    "**Mikroebene**: spontane Anpassung in Interaktionen, **Scaffolding**, Erklärungen und Impulse",
+    "Ziele: Selbstregulation, Sicherung des Basisniveaus, Chancengerechtigkeit"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Adaptivität als Lehrkräftekompetenz",
+   "punkte": [
+    "Erfordert flexiblen Umgang mit Schülereigenschaften und Reflexion",
+    "Umfasst Planung, Diagnostik, Fachwissen und positive Selbstwirksamkeit zu Diversität",
+    "Hohe **adaptive Lehrkompetenz** führt zu höherer Unterrichtsqualität und besserem Lernerfolg"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Arbeitsauftrag zu Adaptivität im Fachunterricht",
+   "punkte": [
+    "Reflexionsaufgabe zur Umsetzung adaptiven Unterrichts im eigenen Fach mit Partner-Feedback"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Beispiel Individualisierung von Unterricht",
+   "punkte": [
+    "Verweis auf ein Videobeispiel zur Individualisierung von Unterricht"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Abschlussfolie",
+   "punkte": [
+    "Danksagung für die Aufmerksamkeit"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Literatur",
+   "punkte": []
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Literatur (Fortsetzung)",
+   "punkte": []
+  }
+ ]
+}

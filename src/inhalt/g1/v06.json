@@ -1,0 +1,501 @@
+{
+ "meta": {
+  "nr": 6,
+  "titel": "Addition und Subtraktion",
+  "datum": "16.11.2026",
+  "datei": "G1 Arithmetik/Vorlesungen/06. Vorlesung – Grundrechenarten der Addition und Subtraktion.pdf",
+  "folien": 57,
+  "erstellt": "2026-12-01",
+  "modelle": {
+   "erstellt": "gemini-flash-latest",
+   "geprueft": "gemini-flash-latest",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### E-I-S-Prinzip und Darstellungsvernetzung\nMathematische Begriffe erschließen sich aus der Vernetzung verschiedener Darstellungsebenen nach Jerome Bruner (F10, F11):\n- **Enaktiv**: Handlungen an realen Objekten oder didaktischem Material (z. B. Plättchen schieben) (F11, F12).\n- **Ikonisch**: Bildliche Darstellungen (z. B. Zeichnungen, Mengendarstellungen) (F11, F12).\n- **Symbolisch**: Unterteilt in **symbolisch-sprachlich** (Rechengeschichten, Textaufgaben) und **symbolisch-formal** (Gleichungen, Ziffern) (F11, F14).\n\nDen Wechsel innerhalb einer Ebene bezeichnet man als **intramodalen Transfer**, den Wechsel zwischen verschiedenen Ebenen als **intermodalen Transfer** (F15).\n\n:::baum Darstellungsebenen nach Bruner (F11–15)\nDarstellungsebenen\n  Enaktiv :: Haptisch erfahrbar durch eigenes Handeln\n  Ikonisch :: Visuell erfassbar durch bildliche Repräsentationen\n  Symbolisch-sprachlich :: Mitteilung über Sprache und Texte\n  Symbolisch-formal :: Formale Terme, Ziffern und Rechenzeichen\n:::\n\n### Grundvorstellungen und Operationsverständnis\n**Grundvorstellungen** sind präskriptive Kategorien für Standardinterpretationen mathematischer Inhalte (was gelernt werden soll) und bilden die Brücke zwischen Mathematik und Lebenswelt (F19, F20). Davon abgegrenzt sind **individuelle Vorstellungen** als deskriptive Kategorien tatsächlicher mentaler Bilder der Lernenden (F19). Ein tragfähiges **Operationsverständnis** verbindet die Rechenoperation mit mentalen Handlungen; wesentlich ist dabei nach Lorenz nicht die Materialhandlung an sich, sondern das Nachdenken darüber (F42).\n\n### Grundvorstellungen der Addition und Subtraktion\nGrundvorstellungen werden entlang zweier Hauptdimensionen klassifiziert (F25–29):\n1. **Situationsdynamik**: dynamisch (Handlungsablauf über die Zeit) vs. statisch (Zustand ist gegeben/schon passiert).\n2. **Mengenbeziehungen**: Mengenvereinigung / Differenzmenge (Teil-Teil-Ganzes) vs. Mengenvergleich.\n\n:::matrix Grundvorstellungen im Überblick (F36, F41)\n | Dynamisch | Statisch\nMengenvereinigung / Differenzmenge | Hinzufügen/Verändern (Add.) / Abziehen (Subtr.) | Vereinigen (Add.) / Teil-Ganzes (Subtr.)\nMengenvergleich | Ausgleichen (Add.) / Ergänzen (Subtr.) | Vergleichen (Add.) / Unterschied (Subtr.)\n:::\n\n### Rechengesetze und Ableitungsstrategien\nFür die Addition gelten in $\\mathbb{N}$ das **Kommutativgesetz** ($a + b = b + a$) und das **Assoziativgesetz** ($a + b + c = a + (b + c)$); für die Subtraktion gelten sie nicht (F47). Um vom zählenden Rechnen (Auszählen, Weiterzählen) wegzukommen, nutzen Kinder strukturierte **Ableitungsstrategien** (F49, F52):\n- **Tauschaufgabe** ($2 + 7 \\to 7 + 2$ via Kommutativgesetz)\n- **Verdoppeln** und **Fast-Verdoppeln** ($6 + 7 = 6 + 6 + 1$)\n- **Kraft der Fünf** ($6 + 7 = (5 + 1) + (5 + 2) = 10 + 3$)\n- **Nachbaraufgabe** ($5 + 4 = 5 + 5 - 1$)\n- **Analogieaufgabe** ($2 + 3 = 5 \\to 12 + 3 = 15$)\nBeim **Zehnerübergang** werden schrittweises Rechnen (Auffüllen zur 10), gegensinniges Verändern oder Hilfsaufgaben genutzt; der Übertrag im Stellenwertsystem ist mathematisch ein Bündelungsvorgang (F53, F55).",
+ "karten": [
+  {
+   "id": "g1-v6-k01",
+   "vl": 6,
+   "vorne": "Was bedeutet enaktive Darstellung im E-I-S-Prinzip nach Bruner?",
+   "hinten": "Darstellung durch eigenes, haptisches Handeln an Objekten oder Material.",
+   "folie": 11,
+   "paar": [
+    "enaktiv",
+    "Darstellung durch eigenes Handeln an Objekten"
+   ]
+  },
+  {
+   "id": "g1-v6-k02",
+   "vl": 6,
+   "vorne": "Was bedeutet ikonische Darstellung im E-I-S-Prinzip nach Bruner?",
+   "hinten": "Visuell erfassbare Darstellung durch Bilder oder Zeichnungen.",
+   "folie": 11,
+   "paar": [
+    "ikonisch",
+    "visuell erfassbare Darstellung durch Bilder"
+   ]
+  },
+  {
+   "id": "g1-v6-k03",
+   "vl": 6,
+   "vorne": "In welche zwei Formen wird die symbolische Ebene differenziert?",
+   "hinten": "Sprachliche Mitteilung und formale Zeichen (Terme, Gleichungen).",
+   "folie": 11
+  },
+  {
+   "id": "g1-v6-k04",
+   "vl": 6,
+   "vorne": "Was versteht man unter einem intramodalen Transfer?",
+   "hinten": "Wechsel der Darstellung innerhalb derselben Darstellungsebene.",
+   "folie": 15,
+   "paar": [
+    "intramodaler Transfer",
+    "Wechsel innerhalb einer Darstellungsebene"
+   ]
+  },
+  {
+   "id": "g1-v6-k05",
+   "vl": 6,
+   "vorne": "Was versteht man unter einem intermodalen Transfer?",
+   "hinten": "Wechsel der Darstellung zwischen verschiedenen Darstellungsebenen.",
+   "folie": 15,
+   "paar": [
+    "intermodaler Transfer",
+    "Wechsel zwischen verschiedenen Darstellungsebenen"
+   ]
+  },
+  {
+   "id": "g1-v6-k06",
+   "vl": 6,
+   "vorne": "Was sind Grundvorstellungen im Unterschied zu individuellen Vorstellungen?",
+   "hinten": "Präskriptive Kategorien für Standardinterpretationen, die gelernt werden sollen.",
+   "folie": 19,
+   "paar": [
+    "Grundvorstellungen",
+    "präskriptive Standardinterpretationen"
+   ]
+  },
+  {
+   "id": "g1-v6-k07",
+   "vl": 6,
+   "vorne": "Was sind individuelle Vorstellungen nach den Vorlesungsfolien?",
+   "hinten": "Deskriptive Kategorien für das, was Lernende sich tatsächlich vorstellen.",
+   "folie": 19,
+   "paar": [
+    "individuelle Vorstellungen",
+    "deskriptive Kategorien tatsächlicher mentaler Schülerbilder"
+   ]
+  },
+  {
+   "id": "g1-v6-k08",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Addition ist statisch und basiert auf Mengenvereinigung?",
+   "hinten": "Zusammenfassung von zwei disjunkten Teilmengen ohne zeitlichen Ablauf: das Vereinigen.",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-k09",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Addition ist dynamisch und basiert auf Mengenvereinigung?",
+   "hinten": "Dazulegen oder Hinzuschieben einer Menge: Hinzufügen / Verändern.",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-k10",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Addition ist statisch und basiert auf Mengenvergleich?",
+   "hinten": "Vergleich zweier Mengen ohne Handlungsvorgang: das Vergleichen.",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-k11",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Addition ist dynamisch und basiert auf Mengenvergleich?",
+   "hinten": "Angleichen einer Menge an eine andere durch Dazutun: das Ausgleichen.",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-k12",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Subtraktion ist statisch und beschreibt eine Differenzmenge?",
+   "hinten": "Zerlegung einer vorhandenen Gesamtmenge in Teilmengen: Teil-Ganzes.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v6-k13",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Subtraktion ist dynamisch und beschreibt eine Differenzmenge?",
+   "hinten": "Wegnehmen von Elementen aus einer Ausgangsmenge: das Abziehen.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v6-k14",
+   "vl": 6,
+   "vorne": "Welche Grundvorstellung der Subtraktion ist dynamisch und basiert auf Mengenvergleich?",
+   "hinten": "Auffüllen einer Menge, bis sie einer Zielmenge gleicht: das Ergänzen.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v6-k15",
+   "vl": 6,
+   "vorne": "Was besagt das Kommutativgesetz der Addition auf den Folien?",
+   "hinten": "$a + b = b + a$ für alle $a, b \\in \\mathbb{N}$ (Vertauschbarkeit der Summanden).",
+   "folie": 47
+  },
+  {
+   "id": "g1-v6-k16",
+   "vl": 6,
+   "vorne": "Was besagt das Assoziativgesetz der Addition auf den Folien?",
+   "hinten": "$(a + b) + c = a + (b + c)$ für alle $a, b, c \\in \\mathbb{N}$ (Klammerung beliebig).",
+   "folie": 47
+  },
+  {
+   "id": "g1-v6-k17",
+   "vl": 6,
+   "vorne": "Welche mathematische Bedeutung hat der schriftliche Übertrag beim Addieren?",
+   "hinten": "Bündelung von 10 Einheiten einer Stufe in eine Einheit der nächsthöheren Stufe.",
+   "folie": 6
+  },
+  {
+   "id": "g1-v6-k18",
+   "vl": 6,
+   "vorne": "Was bedeutet Operationsverständnis nach Fetzer und Söbbeke (2017)?",
+   "hinten": "Verknüpfung der Rechenoperation mit einer gedachten Handlung über aktivierbare Grundvorstellungen.",
+   "folie": 42
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v6-f01",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Frau Müller liest ihrer ersten Klasse folgende Sachaufgabe vor: „Auf einem Ast sitzen 4 Spatzen und 3 Meisen. Wie viele Vögel sitzen dort insgesamt?“ Welcher Grundvorstellung der Addition ist diese Aufgabe zuzuordnen?",
+   "antworten": [
+    "Vereinigen",
+    "Hinzufügen / Verändern",
+    "Ausgleichen",
+    "Vergleichen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Situation ist statisch (die Vögel sitzen bereits zusammen da, kein Vogel fliegt hinzu) und betrachtet die Teil-Teil-Ganzes-Mengenvereinigung. Bei 'Hinzufügen / Verändern' müsste ein dynamischer Vorgang (z. B. Hizufliegen) vorliegen.",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-f02",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Ein Schüler rechnet die Aufgabe $7 + 8$, indem er notiert: „$7 + 8 = (5 + 2) + (5 + 3) = 10 + 5 = 15$“. Welche Ableitungsstrategie der Addition wendet das Kind hier explizit an?",
+   "antworten": [
+    "Kraft der Fünf",
+    "Fast-Verdoppeln",
+    "Schrittweises Auffüllen zur Zehn",
+    "Gegensinniges Verändern"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beide Summanden werden strukturiert über die Teilkomponenten zur 5 zerlegt und zu $10 + 3$ bzw. $10 + 5$ zusammengeführt. Beim Fast-Verdoppeln würde das Kind $7 + 7 + 1$ rechnen.",
+   "folie": "52–53"
+  },
+  {
+   "id": "g1-v6-f03",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "In einer Lernstandserhebung soll folgende Textaufgabe kategorisiert werden: „Leo hat 5 Murmeln. Ben hat 9 Murmeln. Wie viele Murmeln muss Leo noch gewinnen, damit er genauso viele hat wie Ben?“ Um welche Grundvorstellung der Addition handelt es sich?",
+   "antworten": [
+    "Ausgleichen",
+    "Vergleichen",
+    "Hinzufügen / Verändern",
+    "Vereinigen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Es handelt sich um einen Mengenvergleich mit einem dynamischen Handlungskontext (Dazubekommen/Angleichen), also Ausgleichen. 'Vergleichen' wäre statisch („Wie viele Murmeln hat Ben mehr?“).",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v6-f04",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Lars hat in der Stellentafel bei einer Additionsaufgabe 6 Zehner und 13 Einer gelegt und notiert als Ergebnis die Ziffernfolge „613“. Welches Fehlkonzept liegt diesem Fehler laut Folien zugrunde?",
+   "antworten": [
+    "Lars schreibt Stellenwerte nebeneinander, statt 10 Einer zu 1 Zehner zu bündeln.",
+    "Lars addiert von links nach rechts und vergisst die Zehnerstelle völlig.",
+    "Lars hat ein fehlerhaftes Verständnis der Ziffer Null als Platzhalter.",
+    "Lars verwechselt das Kommutativgesetz mit dem Assoziativgesetz."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Lars zeigt ein „Halb-Verstehen“: Er erkennt die Anzahlen je Spalte, nutzt die Stellentafel aber noch nicht als Bündelungssystem, bei dem maximal 9 Plättchen pro Spalte stehen dürfen und 10 Einer umgetauscht werden müssen.",
+   "folie": 6
+  },
+  {
+   "id": "g1-v6-f05",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Betrachten Sie folgende Subtraktionsaufgabe: „Auf dem Teller liegen 8 Kekse, 3 davon sind mit Schokolade verziert. Wie viele Kekse sind ohne Schokolade?“ Welcher Grundvorstellung der Subtraktion entspricht dieser Fall?",
+   "antworten": [
+    "Teil-Ganzes",
+    "Abziehen",
+    "Ergänzen",
+    "Unterschied"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Es liegt eine statische Situation vor, in der eine Gesamtmenge in zwei disjunkte Teilmengen zerlegt ist (Differenzmenge). Es wird nichts weggenommen (Abziehen) und kein Vergleich zweier getrennter Mengen vollzogen.",
+   "folie": "39–40"
+  },
+  {
+   "id": "g1-v6-f06",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Ein Kind übersetzt die Gleichung $3 + 5 = 8$ von einer gelegten Plättchenmenge in eine passende Zeichnung im Heft. Welcher Transfertyp nach dem Modell der Darstellungswechsel liegt hier vor?",
+   "antworten": [
+    "Intermodaler Transfer",
+    "Intramodaler Transfer",
+    "Kalkülbasierter Transfer",
+    "Statischer Transfer"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Wechsel erfolgt zwischen zwei verschiedenen Darstellungsebenen (von der enaktiven zur ikonischen Ebene). Ein intramodaler Transfer fände innerhalb derselben Ebene statt.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v6-f07",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was besagt das Zitat von Lorenz (2013) bezüglich der Ausbildung tragfähiger arithmetischer Vorstellungsbilder beim Einsatz von Veranschaulichungsmitteln?",
+   "antworten": [
+    "Nicht die Handlung mit dem Material selbst ist wesentlich, sondern das Nachdenken darüber.",
+    "Nur das eigenständige haptische Handeln garantiert mathematisches Begriffsverständnis.",
+    "Veranschaulichungsmittel müssen zwingend zeitlich vor symbolischen Notationen stehen.",
+    "Handlungen an Arbeitsmitteln führen automatisch zum reflexiven Zahlenverständnis."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Lorenz betont ausdrücklich, dass die bloße Materialhandlung nicht ausreicht, sondern erst die Reflexion bzw. das 'Nachdenken darüber' die mentalen Bilder erzeugt.",
+   "folie": 42
+  },
+  {
+   "id": "g1-v6-f08",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Auf einem Arbeitsblatt steht: „Ein Band ist 7 cm lang. Es wird ein 4 cm langes Stück abgeschnitten. Wie lang ist das restliche Band?“ Welchem Zahlaspekt und welcher Operationsvorstellung entspricht dies?",
+   "antworten": [
+    "Maßzahlaspekt mit der Operation des Abtrennens von Repräsentanten.",
+    "Kardinalzahlaspekt mit der Operation des dynamischen Abziehens von Objekten.",
+    "Relationaler Zahlaspekt mit der Operation des Rückwärtshüpfens auf dem Zahlenstrahl.",
+    "Ordinalzahlaspekt mit der Operation des Absteigens von Listenplätzen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Größen mit Einheiten (cm) fallen unter den Maßzahlaspekt. Die Subtraktion wird hier als Abtrennen eines Längenrepräsentanten mental modelliert.",
+   "folie": "44–45"
+  },
+  {
+   "id": "g1-v6-f09",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Warum gelten reine Zählstrategien beim Lösen von Additionsaufgaben langfristig als didaktisch problematisch?",
+   "antworten": [
+    "Sie sind fehleranfällig, zeitraubend und verdecken strukturelle Zahlbeziehungen.",
+    "Sie verhindern grundsätzlich das Verständnis des Kommutativgesetzes.",
+    "Sie können ausschließlich im Zahlenraum bis 10 angewendet werden.",
+    "Sie stehen im Widerspruch zum enaktiven Handeln mit Anschauungsmaterial."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Folien nennen als Grenzen von Zählstrategien u. a.: fehleranfällig, aufwändig/zeitraubend, Vergessen des Zusammenhangs von Aufgabe und Ergebnis sowie das Nichterkennen von Analogien.",
+   "folie": 51
+  },
+  {
+   "id": "g1-v6-f10",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Ein Schüler rechnet die Aufgabe $9 + 6$, indem er im Kopf rechnet: $10 + 5 = 15$. Welcher Rechenstrategie zum Zehnerübergang entspricht dieses Vorgehen?",
+   "antworten": [
+    "Gegensinniges Verändern",
+    "Schrittweises Rechnen",
+    "Hilfsaufgabe",
+    "Kraft der Fünf"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim gegensinnigen Verändern wird zum ersten Summanden 1 addiert und vom zweiten 1 subtrahiert ($9+1=10$, $6-1=5$), wodurch die Summe konstant bleibt. Bei einer Hilfsaufgabe würde er $10 + 6 - 1$ rechnen.",
+   "folie": 53
+  },
+  {
+   "id": "g1-v6-f11",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Rechengesetze gelten nach Folie 47 uneingeschränkt für die Addition auf $\\mathbb{N}$, nicht jedoch für die Subtraktion?",
+   "antworten": [
+    "Kommutativgesetz und Assoziativgesetz",
+    "Kommutativgesetz und Distributivgesetz",
+    "Assoziativgesetz und Relationalitätsgesetz",
+    "Distributivgesetz und Bündelungsgesetz"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Sowohl das Kommutativgesetz ($a+b=b+a$) als auch das Assoziativgesetz ($(a+b)+c=a+(b+c)$) gelten für die Addition auf $\\mathbb{N}$, aber nicht für die Subtraktion.",
+   "folie": 47
+  },
+  {
+   "id": "g1-v6-f12",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft möchte den Operatoraspekt bei einer Rechenaufgabe verdeutlichen. Welche Sachsituation passt zu diesem Aspekt?",
+   "antworten": [
+    "„Paul muss viermal schlafen, bis sein Geburtstag kommt.“",
+    "„Paul belegt beim Schachturnier den vierten Platz.“",
+    "„Paul hat vier Spielzeugautos in seiner Kiste liegen.“",
+    "„Paul wohnt in einem Haus mit der Hausnummer vier.“"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Operatoraspekt bezeichnet die Vielfachheit einer Handlung oder eines Vorgangs (z. B. 'viermal schlafen', 'zweimal so groß wie'). 'Vierter Platz' ist ordinal, 'vier Autos' ist kardinal.",
+   "folie": 45
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v6-a01",
+   "vl": 6,
+   "text": "Nach Jerome Bruner vollzieht sich die Denkentwicklung stufenweise nacheinander auf zeitlich getrennten Niveaus.",
+   "wahr": false,
+   "erklaerung": "Bruner betont, dass sich die Denkentwicklung nicht auf zeitlich abgestuften Denkniveaus, sondern gleichzeitig auf verschiedenen Darstellungsebenen vollzieht.",
+   "folie": 12
+  },
+  {
+   "id": "g1-v6-a02",
+   "vl": 6,
+   "text": "Mathematische Darstellungen sind nach Kuntze (2013) immer mehrdeutig und stellen selbst einen eigenen Lernstoff dar.",
+   "wahr": true,
+   "erklaerung": "Kuntze stellt fest, dass Darstellungen mehrdeutig sind und die intendierte Bedeutung im Unterricht ausgehandelt werden muss.",
+   "folie": 10
+  },
+  {
+   "id": "g1-v6-a03",
+   "vl": 6,
+   "text": "Grundvorstellungen bezeichnen präskriptive Kategorien für das, was Lernende normativ lernen sollen.",
+   "wahr": true,
+   "erklaerung": "Grundvorstellungen sind präskriptiv für Standardinterpretationen; individuelle Vorstellungen dagegen deskriptiv für tatsächliche Schülervorstellungen.",
+   "folie": 19
+  },
+  {
+   "id": "g1-v6-a04",
+   "vl": 6,
+   "text": "Die Grundvorstellung des 'Abziehens' bei der Subtraktion beschreibt einen statischen Zustand einer Mengenbeziehung.",
+   "wahr": false,
+   "erklaerung": "Abziehen ist dynamisch, da ein zeitlicher Handlungsablauf des Wegnehmens stattfindet. Statisch ist bei Differenzmengen die Grundvorstellung 'Teil-Ganzes'.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v6-a05",
+   "vl": 6,
+   "text": "Das Assoziativgesetz besagt, dass Summanden bei einer Addition beliebig vertauscht werden dürfen ($a + b = b + a$).",
+   "wahr": false,
+   "erklaerung": "Das Vertauschen der Summanden ist das Kommutativgesetz; das Assoziativgesetz regelt die beliebige Klammerung dreier Summanden.",
+   "folie": 47
+  },
+  {
+   "id": "g1-v6-a06",
+   "vl": 6,
+   "text": "Das Rechenschiffchen unterstützt durch seine 5er- und 10er-Gliederung eine strukturierte Anzahlerfassung auf der enaktiven Ebene.",
+   "wahr": true,
+   "erklaerung": "Die Gliederung in Fünfer- und Zehnergruppen erleichtert die quasi-simultane Erfassung und enaktive Handlungen wie Zerlegungen.",
+   "folie": 16
+  },
+  {
+   "id": "g1-v6-a07",
+   "vl": 6,
+   "text": "Addition und Subtraktion sollten im mathematischen Anfangsunterricht streng getrennt nacheinander eingeführt werden.",
+   "wahr": false,
+   "erklaerung": "Laut Folie 37 sind beide Operationen eng verwoben und sollten zusammen oder mit nur geringem zeitlichem Versatz eingeführt werden.",
+   "folie": 37
+  },
+  {
+   "id": "g1-v6-a08",
+   "vl": 6,
+   "text": "Die Rechenstrategie 'Fast-Verdoppeln' leitet Aufgaben wie $6 + 7$ über Verdopplungsaufgaben her ($6 + 6 + 1$).",
+   "wahr": true,
+   "erklaerung": "Dies ist die explizite Definition des Fast-Verdoppelns auf Folie 52.",
+   "folie": 52
+  },
+  {
+   "id": "g1-v6-a09",
+   "vl": 6,
+   "text": "Beim Zehnerübergang bedeutet die Strategie des 'gegensinnigen Veränderns', dass ein Summand vergrößert und der andere um denselben Wert verkleinert wird.",
+   "wahr": true,
+   "erklaerung": "Durch das gegensinnige Verändern bleibt die Gesamtsumme konstant (z. B. $9 + 6 = 10 + 5$).",
+   "folie": 53
+  },
+  {
+   "id": "g1-v6-a10",
+   "vl": 6,
+   "text": "Der Zehnerübertrag beim schriftlichen Addieren („1 im Sinn“) ist primär ein formaler Zifferntrick ohne Entsprechung am Material.",
+   "wahr": false,
+   "erklaerung": "Der Übertrag ist mathematisch ein echter Bündelungsvorgang (10 Einer werden zu 1 Zehner), kein reiner Zifferntrick.",
+   "folie": 55
+  },
+  {
+   "id": "g1-v6-a11",
+   "vl": 6,
+   "text": "Unter dem relationalen Zahlaspekt versteht man die Zuordnung von Zahlen zu Ordnungs- und Rangplätzen.",
+   "wahr": false,
+   "erklaerung": "Rangplätze gehören zum Ordinalzahlaspekt; der relationale Zahlaspekt beschreibt die räumliche Anordnung auf dem Zahlenstrahl.",
+   "folie": "45–46"
+  },
+  {
+   "id": "g1-v6-a12",
+   "vl": 6,
+   "text": "Als intramodalen Transfer bezeichnet man den Übersetzungsschritt von einer handelnden Darstellung zu einer formalen Gleichung.",
+   "wahr": false,
+   "erklaerung": "Der Wechsel zwischen Handlung (enaktiv) und Gleichung (symbolisch) ist ein intermodaler Transfer. Intramodal findet innerhalb derselben Ebene statt.",
+   "folie": 15
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v6-r01",
+   "vl": 6,
+   "frage": "In welcher Entwicklungsabfolge vollzieht sich nach Padberg und Benz die Weiterentwicklung von Zählstrategien bei der Addition?",
+   "schritte": [
+    "Vollständiges Auszählen",
+    "Weiterzählen vom ersten Summanden aus",
+    "Weiterzählen vom größeren Summanden aus",
+    "Weiterzählen vom größeren Summanden aus in größeren Schritten"
+   ],
+   "erklaerung": "Auf Folie 49 wird die Weiterentwicklung der Zählstrategien von der elementarsten Form (Auszählen aller Elemente) bis hin zu strukturierten Zählschritten vom Maximum aus dargestellt.",
+   "folie": 49
+  }
+ ]
+}

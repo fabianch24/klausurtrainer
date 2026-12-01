@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "nr": 8,
+  "titel": "Erziehung",
+  "datum": "",
+  "datei": "BW-A Sb2/Vorlesungen/08. Vorlesung – Erziehung.pdf",
+  "folien": 24,
+  "erstellt": "2026-12-01",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Alltagsverständnis und Grundpositionen der Erziehung\n\nIm Alltag wird unter Erziehung das Aufziehen von Kindern, die Weitergabe von Werten, Normen und Fertigkeiten sowie die Gestaltung des Umgangs zwischen den Generationen verstanden (F5). Die Erziehungswissenschaft analysiert dies systematisch und unterscheidet zwei wesentliche Grundpositionen (F7):\n\n:::vergleich Grundpositionen der Erziehung (F7)\n# Wolfgang Brezinka\n- Erziehung als Technologie\n- Gezielte Verhaltensbeeinflussung\n- Planmäßige Einwirkung durch Erzieher:innen\n- Ziel: Wissensvermittlung, Normen, Kompetenzen\n- Lehr- und messbar\n# Mollenhauer / Kron\n- Erziehung als Interaktion\n- Wechselseitiger Beziehungsprozess\n- Begegnung statt bloßer Einwirkung\n- Kind als mitgestaltendes Subjekt\n- Nicht vollständig kontrollierbar\n:::\n\n### Kritische Perspektiven und vergessene Denkerinnen\n\nDer wissenschaftliche Kanon bevorzugt häufig männliche Denker wie Immanuel Kant gegenüber Pioniereinnen wie Mathilde Vaerting, Helene Lange, Alice Salomon, Jane Addams oder Mary Richmond (F10). Mathilde Vaerting (erste Pädagogikprofessorin Deutschlands, Jena 1923) betonte den Zusammenhang von Erziehung und Herrschaft (F11):\n- Männliche und weibliche Eigenschaften sind nicht naturgegeben, sondern Eigenschaften der Herrschenden und Beherrschten.\n- Erziehungssysteme reproduzieren Herrschaftsverhältnisse, wenn diese nicht aktiv reflektiert und unterbrochen werden.\n- Laut der INTAKT-Studie von Annedore Prengel sind 25 % der pädagogischen Interaktionen mit psychischen Verletzungen verbunden (F3).\n\n### Immanuel Kants Erziehungsdenken und das Grundparadox\n\nIn Kants Werk *Über Pädagogik* (1803) wird Erziehung als historische Antwort auf gesellschaftliche Umbrüche (Reformation, Buchdruck, Nationalstaat, Kolonialismus, Revolution) verstanden, welche den Schriftspracherwerb zur Notwendigkeit machten (F13). Kant unterteilt Erziehung in vier Aspekte (F14–15):\n\n:::baum Kants Aspekte der Erziehung (F14–15)\nErziehung nach Kant (1803)\n  Disziplinierung :: Bezähmung der Rohheit (Voraussetzung für alles andere)\n  Kultivierung :: Erwerb von Fertigkeiten, Wissen und Können (z. B. Lesen, Schreiben, Rechnen)\n  Zivilisierung :: Anpassung an gesellschaftliche Normen, Teilhabe an Kultur und Gemeinschaft\n  Moralisierung :: Entwicklung des vernünftig-sittlichen Menschen\n:::\n\nKants zentrales konstitutives Paradox lautet: **„Wie kultiviere ich die Freiheit bei dem Zwange?“** (F16). Erziehung benötigt Zwang, verfolgt jedoch das Ziel der Freiheit. Kants Erziehungsdenken ist jedoch nicht neutral; es spiegelt die Machtverhältnisse seiner Zeit wider, indem Frauen, Kinder sowie Menschen anderer Kulturen als „unmündig“ oder „unzivilisiert“ ausgeschlossen werden (F17).\n\n### Erziehung als Machtbeziehung und Differenzproduktion\n\nErziehung findet nie zwischen Gleichen statt (F21):\n- **Werner Helsper (2021)**: Antinomien der Erziehung (Nähe/Distanz, Autonomie/Zwang, Einheit/Differenz) lassen sich nicht auflösen, sondern nur gestalten.\n- **Pierre Bourdieu (1998)**: Kulturelles Kapital ist in der Schule nicht neutral. Schule belohnt die Voraussetzungen bestimmter Kinder und wertet andere ab.\n- **Christiane Thompson**: Erziehung ist **Adressierung** – Subjekte werden als lernend, schwierig oder zugehörig angerufen.\n- **Merle Hummrich**: Erziehung produziert Differenz, auch wenn sie es nicht beabsichtigt (F23).",
+ "karten": [
+  {
+   "id": "sb2-v8-k01",
+   "vl": 8,
+   "vorne": "Was versteht Wolfgang Brezinka unter Erziehung?",
+   "hinten": "Gezielte Verhaltensbeeinflussung und planmäßige Einwirkung, Erziehung als Technologie",
+   "folie": 7,
+   "paar": [
+    "Erziehung nach Brezinka",
+    "Gezielte Verhaltensbeeinflussung (Erziehung als Technologie)"
+   ]
+  },
+  {
+   "id": "sb2-v8-k02",
+   "vl": 8,
+   "vorne": "Was verstehen Mollenhauer und Kron unter Erziehung?",
+   "hinten": "Ein wechselseitiger Beziehungsprozess und Begegnung, Erziehung als Interaktion",
+   "folie": 7,
+   "paar": [
+    "Erziehung nach Mollenhauer/Kron",
+    "Wechselseitiger Beziehungsprozess (Erziehung als Interaktion)"
+   ]
+  },
+  {
+   "id": "sb2-v8-k03",
+   "vl": 8,
+   "vorne": "Was bezeichnet Disziplinierung in Kants Erziehungskonzept?",
+   "hinten": "Die Bezähmung der Rohheit als Voraussetzung für alle weiteren Erziehungsschritte, Disziplinierung",
+   "folie": 14,
+   "paar": [
+    "Disziplinierung (Kant)",
+    "Bezähmung der Rohheit als Voraussetzung"
+   ]
+  },
+  {
+   "id": "sb2-v8-k04",
+   "vl": 8,
+   "vorne": "Was beinhaltet die Kultivierung nach Immanuel Kant?",
+   "hinten": "Den Erwerb von Fertigkeiten, Wissen und Können wie Lesen, Schreiben und Rechnen, Kultivierung",
+   "folie": 14,
+   "paar": [
+    "Kultivierung (Kant)",
+    "Erwerb von Fertigkeiten, Wissen und Können"
+   ]
+  },
+  {
+   "id": "sb2-v8-k05",
+   "vl": 8,
+   "vorne": "Was bedeutet Zivilisierung im Erziehungsdenken von Kant?",
+   "hinten": "Die Anpassung an gesellschaftliche Normen zur Teilhabe an Kultur und Gemeinschaft, Zivilisierung",
+   "folie": 15,
+   "paar": [
+    "Zivilisierung (Kant)",
+    "Anpassung an gesellschaftliche Normen"
+   ]
+  },
+  {
+   "id": "sb2-v8-k06",
+   "vl": 8,
+   "vorne": "Was versteht Kant unter dem Aspekt der Moralisierung?",
+   "hinten": "Die Entwicklung des vernünftig-sittlichen Menschen, Moralisierung",
+   "folie": 15,
+   "paar": [
+    "Moralisierung (Kant)",
+    "Entwicklung des vernünftig-sittlichen Menschen"
+   ]
+  },
+  {
+   "id": "sb2-v8-k07",
+   "vl": 8,
+   "vorne": "Worin besteht das Grundparadox der Erziehung nach Immanuel Kant?",
+   "hinten": "In der Frage, wie Freiheit durch Zwang kultiviert werden kann, Kants Grundparadox",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v8-k08",
+   "vl": 8,
+   "vorne": "Welchen Kernsatz formulierte Mathilde Vaerting zu Geschlechter-Eigenschaften?",
+   "hinten": "Sie sind nicht naturgegeben, sondern Eigenschaften der Beherrschten und Herrschenden, Vaertings Herrschaftskritik",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-k09",
+   "vl": 8,
+   "vorne": "Was besagt das Konzept der Adressierung nach Christiane Thompson?",
+   "hinten": "Erziehung ruft Subjekte in bestimmten Rollen an (z. B. als lernend oder schwierig), Adressierung",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v8-k10",
+   "vl": 8,
+   "vorne": "Welche Wirkung schreibt Pierre Bourdieu dem kulturellen Kapital in der Schule zu?",
+   "hinten": "Schule belohnt das mitgebrachte Kapital bestimmter Kinder und wertet anderes ab, Kulturelles Kapital",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-k11",
+   "vl": 8,
+   "vorne": "Wer war Mathilde Vaerting historisch gesehen?",
+   "hinten": "Die erste Pädagogikprofessorin Deutschlands (Jena, 1923), Mathilde Vaerting",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-k12",
+   "vl": 8,
+   "vorne": "Welche Antinomien der Erziehung benennt Werner Helsper (2021)?",
+   "hinten": "Nähe/Distanz, Autonomie/Zwang sowie Einheit/Differenz, Antinomien der Erziehung",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-k13",
+   "vl": 8,
+   "vorne": "Welche Kennzahl liefert die INTAKT-Studie von Annedore Prengel zu Verletzungen in der Erziehung?",
+   "hinten": "25 % der pädagogischen Interaktionen sind mit psychischen Verletzungen verbunden, INTAKT-Studie",
+   "folie": 3
+  },
+  {
+   "id": "sb2-v8-k14",
+   "vl": 8,
+   "vorne": "In welchem Jahr erschien Immanuel Kants Schrift „Über Pädagogik“?",
+   "hinten": "1803, Über Pädagogik",
+   "folie": "13–14"
+  },
+  {
+   "id": "sb2-v8-k15",
+   "vl": 8,
+   "vorne": "Welches Grundproblem der Erziehung betont Merle Hummrich bezüglich sozialer Auslese?",
+   "hinten": "Erziehung produziert Differenz, selbst wenn sie dies nicht beabsichtigt, Differenzproduktion",
+   "folie": 23
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb2-v8-f01",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Grundposition vertritt Wolfgang Brezinka bezüglich des Begriffs Erziehung?",
+   "antworten": [
+    "Erziehung als gezielte Verhaltensbeeinflussung und Technologie.",
+    "Erziehung als wechselseitiger und nicht kontrollierbarer Beziehungsprozess.",
+    "Erziehung als reine Bezähmung von Herrschaftsverhältnissen.",
+    "Erziehung als Formierung von kulturellem Kapital im Dialog."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Brezinka definiert Erziehung als Technologie und gezielte Verhaltensbeeinflussung. Der wechselseitige Beziehungsprozess entspricht hingegen der Position von Mollenhauer und Kron.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v8-f02",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welcher Begriff bezeichnet bei Kant die Bezähmung der Rohheit als Voraussetzung für weitere Erziehung?",
+   "antworten": [
+    "Disziplinierung",
+    "Kultivierung",
+    "Zivilisierung",
+    "Moralisierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Kant ist die Disziplinierung die Bezähmung der Rohheit und bildet die Grundlage für Kultivierung, Zivilisierung und Moralisierung.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v8-f03",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Wer war die erste Pädagogikprofessorin Deutschlands, die 1923 in Jena lehrte?",
+   "antworten": [
+    "Mathilde Vaerting",
+    "Helene Lange",
+    "Alice Salomon",
+    "Jane Addams"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Mathilde Vaerting wurde 1923 in Jena zur ersten Pädagogikprofessorin Deutschlands berufen.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-f04",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Wie unterscheidet sich Kants Begriff der Kultivierung von dem der Zivilisierung?",
+   "antworten": [
+    "Kultivierung betrifft den Erwerb von Fertigkeiten wie Lesen, Zivilisierung die Anpassung an gesellschaftliche Normen.",
+    "Kultivierung bezeichnet die Bezähmung der Rohheit, Zivilisierung den Aufbau der Moral.",
+    "Kultivierung beinhaltet ethisches Handeln, Zivilisierung den reinen Wissenserwerb.",
+    "Kultivierung zielt auf gesellschaftliche Teilhabe, Zivilisierung auf individuelles Können."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kultivierung meint Kenntnisse und Fähigkeiten (Können), während Zivilisierung die soziale Anpassung an gesellschaftliche Normen beschreibt.",
+   "folie": "14–15"
+  },
+  {
+   "id": "sb2-v8-f05",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Wie kritisiert Mathilde Vaerting die Erziehungssysteme ihrer Zeit?",
+   "antworten": [
+    "Sie behauptet, Erziehungssysteme reproduzieren Herrschaftsverhältnisse, wenn sie diese nicht aktiv unterbrechen.",
+    "Sie meint, dass Erziehung als Interaktion stets frei von Machtbeziehungen abläuft.",
+    "Sie fordert, dass Disziplinierung durch technologiebasierte Beeinflussung ersetzt werden muss.",
+    "Sie zeigt auf, dass weibliche Eigenschaften biologisch festgelegt und naturgegeben sind."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Vaerting analysiert, dass Rolleneigenschaften Reflexe von Machtstrukturen sind und Erziehung Herrschaft reproduziert, sofern sie nicht kritisch unterbrochen wird.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-f06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was besagt das Konzept der Adressierung nach Christiane Thompson?",
+   "antworten": [
+    "Subjekte werden im Erziehungsprozess in bestimmten Rollen oder Eigenschaften angerufen.",
+    "Lehrkräfte teilen Schülerinnen und Schüler auf der Basis objektiver Testverfahren ein.",
+    "Erzieherinnen steuern das Verhalten von Kindern ausschließlich über Belohnung.",
+    "Kinder verhandeln ihre Lernziele auf völlig symmetrischer Ebene mit Lehrkräften."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Adressierung bedeutet, dass Personen durch pädagogische Anrufung (z. B. als „schwierig“ oder „lernend“) in eine bestimmte Position gerufen werden.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v8-f07",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Herr Weber legt im Unterricht große Werte auf feste Regeln und Pünktlichkeit, betont jedoch gleichzeitig, dass die Kinder dadurch zu selbstständigen und freien Menschen heranwachsen sollen. Welcher Sachverhalt wird hier sichtbar?",
+   "antworten": [
+    "Das Grundparadox von Kant: Freiheit soll durch Zwang kultiviert werden.",
+    "Die vollständige Abkehr von Disziplinierung zugunsten autonomer Moralisierung.",
+    "Die Interaktionsposition nach Mollenhauer, die jeden Zwang ausschließt.",
+    "Vaertings Nachweis, dass Regeln stets naturgegebene Geschlechterrollen erzeugen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das konstitutive Paradox nach Immanuel Kant lautet: „Wie kultiviere ich die Freiheit bei dem Zwange?“ Zwang wird eingesetzt, um das Ziel der Freiheit zu erreichen.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v8-f08",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "In einer US-High-School werden Lernende aufgrund von Testergebnissen dauerhaft in Leistungsgruppen (Tracks) eingeteilt. Schüler im untersten Track entwickeln die Haltung, nicht mehr leisten zu können. Welcher Befund der Vorlesung spiegelt sich hier wider?",
+   "antworten": [
+    "Die Einstufung formt das Selbstbild unabhängig von den tatsächlichen Fähigkeiten.",
+    "Die Zivilisierung scheitert an fehlender technischer Erziehbarkeit.",
+    "Die Schüler erleben Erziehung als reine Begegnung im Sinne Mollenhauers.",
+    "Das kulturelle Kapital wird von der Schule neutral und objektiv bewertet."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Fallvignette Davis zeigt: Leistungsbezogene Gruppeneinteilungen prägen das Selbstbild der Lernenden dauerhaft, selbst wenn Fähigkeiten vorhanden wären.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v8-f09",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Ein Grundschullehrer beklagt in einer Gruppendiskussion, dass gesellschaftliche Konflikte über die Schulkinder direkt in das Klassenzimmer getragen werden. Welches Phänomen beschreibt er damit?",
+   "antworten": [
+    "Die Einbettung von Erziehung in gesellschaftliche Macht- und Marktverhältnisse.",
+    "Die erfolgreiche Moralisierung im Kantsichen Sinne.",
+    "Die vollständige Messbarkeit des Unterrichtserfolgs nach Brezinka.",
+    "Die Neutralität pädagogischer Institutionen gegenüber der Außenwelt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Wie in der Fallvignette von André beschrieben, dringen gesellschaftliche Machtverhältnisse und Debatten über die Kinder direkt in die Schule ein.",
+   "folie": 22
+  },
+  {
+   "id": "sb2-v8-f10",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft möchte den Unterricht symmetrisch gestalten und jegliches Machtgefälle auflösen. Warum scheitert dieses Vorhaben theoretisch nach Werner Helsper (2021)?",
+   "antworten": [
+    "Erziehung ist konstitutiv eine Machtbeziehung mit unaufhebbaren Antinomien.",
+    "Disziplinierung lässt sich technisch nicht lehr- und messbar machen.",
+    "Kultivierung erfordert zwingend eine Ausgrenzung von Frauen und Kindern.",
+    "Aderssierung findet nur statt, wenn Lehrkräfte Macht bewusst missbrauchen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Helsper zeigt, dass Antinomien wie Autonomie/Zwang oder Nähe/Distanz Erziehung immanent sind; Machtbeziehungen lassen sich nicht auflösen, sondern nur gestalten.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-f11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welcher historische Faktor führte um 1803 dazu, dass Erziehung zu einer Notwendigkeit wurde?",
+   "antworten": [
+    "Der Schriftspracherwerb wurde für die gesellschaftliche Teilhabe notwendig.",
+    "Die Einführung der allgemeinen Schulpflicht durch Mathilde Vaerting.",
+    "Das Verbot von Erziehung als gezielte Verhaltensbeeinflussung.",
+    "Die Abschaffung des Leistungs-Trackings an US-amerikanischen High Schools."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Entwicklungen wie Buchdruck, Reformation, Revolution und Nationalstaat machten den Schriftspracherwerb zur Voraussetzung für gesellschaftliche Teilhabe.",
+   "folie": 13
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v8-a01",
+   "vl": 8,
+   "text": "Nach Wolfgang Brezinka ist Erziehung ein wechselseitiger, nicht vollständig kontrollierbarer Beziehungsprozess.",
+   "wahr": false,
+   "erklaerung": "Dies entspricht der Position von Mollenhauer und Kron. Brezinka versteht Erziehung als gezielte Verhaltensbeeinflussung und Technologie.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v8-a02",
+   "vl": 8,
+   "text": "Mathilde Vaerting vertrat die Ansicht, dass männliche und weibliche Eigenschaften naturgegeben sind.",
+   "wahr": false,
+   "erklaerung": "Vaerting betonte, dass diese Eigenschaften nicht naturgegeben sind, sondern die Eigenschaften von Beherrschten und Herrschenden widerspiegeln.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-a03",
+   "vl": 8,
+   "text": "Für Immanuel Kant ist die Disziplinierung die Voraussetzung für alle anderen Erziehungsaspekte.",
+   "wahr": true,
+   "erklaerung": "Kant sieht in der Disziplinierung die Bezähmung der Rohheit, welche die Grundlage für Kultivierung, Zivilisierung und Moralisierung bildet.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v8-a04",
+   "vl": 8,
+   "text": "Kants Erziehungsdenken war in Bezug auf Geschlecht und Kultur völlig neutral und universell.",
+   "wahr": false,
+   "erklaerung": "Kants Denken spiegelte die Machtverhältnisse seiner Zeit wider: Frauen, Kinder und Menschen anderer Kulturen galten ihm als unmündig oder unzivilisiert.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v8-a05",
+   "vl": 8,
+   "text": "Laut der INTAKT-Studie von Annedore Prengel sind 25 % der pädagogischen Interaktionen mit psychischen Verletzungen verbunden.",
+   "wahr": true,
+   "erklaerung": "Diese Prozentzahl wird auf Folie 3 als Ergebnis der INTAKT-Studie genannt.",
+   "folie": 3
+  },
+  {
+   "id": "sb2-v8-a06",
+   "vl": 8,
+   "text": "Pierre Bourdieu zeigt auf, dass Schule das mitgebrachte kulturelle Kapital aller Kinder gleichermaßen wertschätzt.",
+   "wahr": false,
+   "erklaerung": "Bourdieu betont, dass Bildung nicht neutral ist: Schule belohnt das Kapital bestimmter Kinder und wertet anderes ab.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-a07",
+   "vl": 8,
+   "text": "Das Grundparadox der Erziehung nach Kant fragt, wie Freiheit bei gleichzeitigem Zwang kultiviert werden kann.",
+   "wahr": true,
+   "erklaerung": "Kants berühmtes Zitat lautet: „Wie kultiviere ich die Freiheit bei dem Zwange?“",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v8-a08",
+   "vl": 8,
+   "text": "Werner Helsper argumentiert, dass sich die Antinomien der Erziehung durch professionelles Handeln vollständig auflösen lassen.",
+   "wahr": false,
+   "erklaerung": "Nach Helsper lassen sich die Antinomien (z. B. Autonomie vs. Zwang) nicht auflösen, sondern nur pädagogisch gestalten.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-a09",
+   "vl": 8,
+   "text": "Christiane Thompson versteht unter Erziehung eine Form der Adressierung, durch die Subjekte als bestimmte Personen angerufen werden.",
+   "wahr": true,
+   "erklaerung": "Erziehung als Adressierung bedeutet nach Thompson, dass Menschen z. B. als „lernend“ oder „schwierig“ adressiert werden.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v8-a10",
+   "vl": 8,
+   "text": "Kants Werk „Über Pädagogik“ erschien im Jahr 1923.",
+   "wahr": false,
+   "erklaerung": "Kants Schrift „Über Pädagogik“ stammt aus dem Jahr 1803. 1923 wurde Mathilde Vaerting Professorin in Jena.",
+   "folie": "11–13"
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb2-v8-r01",
+   "vl": 8,
+   "frage": "In welcher Reihenfolge bauen Kants vier Aspekte der Erziehung aufeinander auf?",
+   "schritte": [
+    "Disziplinierung (Bezähmung der Rohheit)",
+    "Kultivierung (Erwerb von Fertigkeiten, Wissen, Können)",
+    "Zivilisierung (Anpassung an gesellschaftliche Normen)",
+    "Moralisierung (Entwicklung des vernünftig-sittlichen Menschen)"
+   ],
+   "erklaerung": "Kant nennt diese vier Schritte in der angegebenen logischen Abfolge von der Bezähmung bis zur sittlichen Reife.",
+   "folie": "14–15"
+  }
+ ]
+}

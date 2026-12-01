@@ -452,12 +452,18 @@
   "1LW4BZcwmT4TvU03Maao0OLUUdgPgBhEs": {
    "name": "06. Vorlesung – Grundrechenarten der Addition und Subtraktion.pdf",
    "ort": "G1 Arithmetik/Vorlesungen",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 6,
-   "grund": "Claude 01.12.: Einheit fehlt im Lernpfad, neuer Versuch",
+   "titel": "Addition und Subtraktion",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v06.json",
+    "material/g1-v06.k.txt"
+   ],
+   "grund": "18 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-01T19:25"
+   "zeit": "2026-12-01T21:38"
   },
   "1Gs2QeTBHrg3t6Xnfe-53T4h8IkD3XikW": {
    "name": "04. Übung – Aufgabenblatt.pdf",
@@ -631,12 +637,18 @@
   "1RL6H_BCb-id7JZVapn5jtCgmN4QfwRnw": {
    "name": "08. Vorlesung – Erziehung.pdf",
    "ort": "BW-A Sb2/Vorlesungen",
-   "ergebnis": "fehler",
+   "ergebnis": "einheit",
    "nr": 8,
-   "grund": "Claude 01.12.: Einheit fehlt im Lernpfad, neuer Versuch",
+   "titel": "Erziehung",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v08.json",
+    "material/sb2-v08.k.txt"
+   ],
+   "grund": "15 Karten, 11 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-01T13:37"
+   "zeit": "2026-12-01T21:40"
   },
   "1Sj36qy3ryJcYGEiI2rkgow4atgfBjLz3": {
    "name": "Zwischenstandliste_Korrektur_Aufgabe 2_ohne Nachbesserungen.pdf",
