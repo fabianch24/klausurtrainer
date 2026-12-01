@@ -185,31 +185,35 @@ function satzZeile(x, xi, s, si) {
       h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, "aria-label": r === 0 ? "0, Versagen" : r === 4 ? "4 oder mehr" : String(r), onclick: () => reserveSetzen(xi, si, r) }, r === 0 ? [h("span", null, "0"), h("small", null, "Versagen")] : r === 4 ? "4+" : String(r))))) : null);
 }
 
-/* Mit wem trainiert (ab 3.11, Fabians Wunsch „eintragen, dass man mit einem Kollegen trainiert hat“): tr.mit = Liste von Namen */
-const mitText = (mit) => mit.length > 2 ? mit.slice(0, -1).join(", ") + " und " + mit[mit.length - 1] : mit.join(" und ");
+/* Mit wem trainiert (ab 3.11, Fabians Wunsch „eintragen, dass man mit einem Kollegen trainiert hat“, 3.11.1: vor allem Freunde aus der App auswählen).
+   tr.mit = Liste von { n: Name, uid: Kennung des Freundes (fehlt bei Personen ohne Kraftbuch) }, ältere Einträge waren nur Namen. */
+const mitListe = (tr) => (tr.mit || []).map((m) => (typeof m === "string" ? { n: m } : m));
+const vorname = (n) => String(n || "").trim().split(/\s+/)[0].slice(0, 30);
+const mitText = (mit) => { const n = mit.map((m) => m.n); return n.length > 2 ? n.slice(0, -1).join(", ") + " und " + n[n.length - 1] : n.join(" und "); };
 function mitKnopf(tr, id) {
-  const mit = tr.mit || [];
-  return h("button", { type: "button", class: "text-knopf mit-knopf", "data-k": "mit", onclick: () => { S.dialog = { art: "mit", id, fokus: !mit.length, zurueck: S.dialog || undefined }; render(); } },
+  const mit = mitListe(tr);
+  return h("button", { type: "button", class: "text-knopf mit-knopf", "data-k": "mit", onclick: () => { S.dialog = { art: "mit", id, zurueck: S.dialog || undefined }; if (S.nutzer && (!S.freunde || jetzt() - S.freunde.t > 60000)) freundeLaden().then(() => { if (S.dialog && S.dialog.art === "mit") render(); }); render(); } },
     ic("leute"), " ", mit.length ? "Mit " + mitText(mit) : "Mit wem trainiert?");
 }
-// Vorschläge: frühere Trainingspartner (häufigste zuerst), dann Freunde aus dem Kraftbuch
+// Frühere Partner ohne Kraftbuch-Konto als Vorschlag (häufigste zuerst)
 function mitVorschlaege() {
   const zahlen = {};
-  for (const tr of trainingsNeu()) for (const n of tr.mit || []) zahlen[n] = (zahlen[n] || 0) + 1;
-  const frueher = Object.keys(zahlen).sort((a, b) => zahlen[b] - zahlen[a]);
-  const freunde = ((S.freunde || {}).liste || []).map((x) => String(x.name || "").trim().split(/\s+/)[0]).filter(Boolean);
-  return [...new Set([...frueher, ...freunde])];
+  for (const tr of trainingsNeu()) for (const m of mitListe(tr)) if (!m.uid) zahlen[m.n] = (zahlen[m.n] || 0) + 1;
+  return Object.keys(zahlen).sort((a, b) => zahlen[b] - zahlen[a]);
 }
-function mitSpeichern(tr) {
+// Wie oft und wann zuletzt mit diesem Freund trainiert (für die Freunde-Karte)
+function zusammenMit(uid) { const t = trainingsNeu().filter((tr) => mitListe(tr).some((m) => m.uid === uid)); return t.length ? { zahl: t.length, zuletzt: t[0].start } : null; }
+function mitSpeichern(tr, liste) {
+  if (liste.length) tr.mit = liste; else delete tr.mit;
   if (tr === S.aktiv) sichern(); else { tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); }
   render();
 }
+function mitFreund(tr, f) { const l = mitListe(tr); mitSpeichern(tr, l.some((m) => m.uid === f.uid) ? l.filter((m) => m.uid !== f.uid) : [...l, { n: vorname(f.name) || "Freund", uid: f.uid }]); }
 function mitDazu(tr, name) {
   name = String(name || "").trim().replace(/\s+/g, " ").slice(0, 30); if (!name) return;
-  tr.mit = tr.mit || []; if (!tr.mit.some((m) => m.toLowerCase() === name.toLowerCase())) tr.mit.push(name);
-  mitSpeichern(tr);
+  const l = mitListe(tr); if (!l.some((m) => m.n.toLowerCase() === name.toLowerCase())) l.push({ n: name }); mitSpeichern(tr, l);
 }
-function mitWeg(tr, name) { tr.mit = (tr.mit || []).filter((m) => m !== name); if (!tr.mit.length) delete tr.mit; mitSpeichern(tr); }
+function mitWeg(tr, m) { mitSpeichern(tr, mitListe(tr).filter((x) => x !== m && !(x.n === m.n && x.uid === m.uid))); }
 
 /* Verlauf */
 function viewVerlauf() {
@@ -220,7 +224,7 @@ function viewVerlauf() {
       const rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
       return [kopf, h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
         h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), h("span", { class: "klein leise" }, datumText(tr.start, true))),
-        h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), (tr.mit || []).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(tr.mit)) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
+        h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), mitListe(tr).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(mitListe(tr))) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
         h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + kgText(b.kg) + " × " + b.wdh) : null); })))];
     }) : leer("Hier stehen deine Trainings, sobald du eins beendet hast.")];
 }
@@ -517,13 +521,24 @@ function dialog() {
       knopf("Nach oben", () => { uebungSchieben(D.xi, -1); S.dialog = null; render(); }, "ue-hoch", "zweit breit"), knopf("Nach unten", () => { uebungSchieben(D.xi, 1); S.dialog = null; render(); }, "ue-runter", "zweit breit"),
       knopf("Übung entfernen", () => { uebungWeg(D.xi); S.dialog = null; render(); }, "ue-weg", "rot breit"), knopf("Schließen", zu, "ue-zu", "text-knopf breit")];
   } else if (D.art === "mit") {
-    const tr = D.id === "aktiv" ? S.aktiv : S.db.trainings[D.id]; if (!tr) { S.dialog = null; return null; } // eslint-disable-line
-    const mit = tr.mit || [], vorschlaege = mitVorschlaege().filter((n) => !mit.some((m) => m.toLowerCase() === n.toLowerCase())).slice(0, 12);
-    const feld = h("input", { class: "suche dehn", "data-k": "mit-name", placeholder: "Name, zum Beispiel Tim", maxlength: "30", enterkeyhint: "done", onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); mitDazu(tr, feld.value); } } });
-    inhalt = [h("h2", null, "Mit wem hast du trainiert?"),
-      mit.length ? h("div", { class: "chips", "data-k": "mit-liste" }, mit.map((n) => h("button", { type: "button", "aria-pressed": "true", "aria-label": n + " entfernen", "data-k": "mit-weg-" + n, onclick: () => mitWeg(tr, n) }, n, " ", ic("x")))) : h("p", { class: "klein leise" }, "Noch niemand eingetragen, also allein."),
+    const tr = D.id === "aktiv" ? S.aktiv : S.db.trainings[D.id]; if (!tr) { S.dialog = null; return null; }
+    const mit = mitListe(tr), freunde = ((S.freunde || {}).liste || []), andere = mit.filter((m) => !m.uid);
+    const vorschlaege = mitVorschlaege().filter((n) => !andere.some((m) => m.n.toLowerCase() === n.toLowerCase())).slice(0, 8);
+    const feld = h("input", { class: "suche dehn", "data-k": "mit-name", placeholder: "Name", maxlength: "30", enterkeyhint: "done", onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); mitDazu(tr, feld.value); } } });
+    const freundZeile = (f) => { const an = mit.some((m) => m.uid === f.uid);
+      return h("button", { type: "button", class: "zeile ue-zeile" + (an ? " an" : ""), "data-k": "mit-freund-" + f.uid, "aria-pressed": an ? "true" : "false", onclick: () => mitFreund(tr, f) },
+        h("span", { class: "avatar", "aria-hidden": "true" }, String(f.name || "?").slice(0, 1).toUpperCase()), h("span", { class: "dehn fett" }, f.name || "Freund"), h("span", { class: "auswahl" }, an ? ic("haken") : null)); };
+    // Freunde, die nicht mehr verbunden sind, bleiben im Training stehen und lassen sich abwählen
+    const alteFreunde = mit.filter((m) => m.uid && !freunde.some((f) => f.uid === m.uid)).map((m) => ({ uid: m.uid, name: m.n }));
+    inhalt = [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Mit wem hast du trainiert?"), h("button", { type: "button", class: "text-knopf", "data-k": "mit-x", onclick: zu }, "Fertig")),
+      h("p", { class: "klein leise" }, "Deine Freunde"),
+      !S.nutzer ? h("p", { class: "klein leise", "data-k": "mit-anmelden" }, "Melde dich unter Mehr mit Google an, dann wählst du hier deine Freunde aus.")
+        : freunde.length || alteFreunde.length ? h("div", { class: "stapel eng", "data-k": "mit-freunde" }, [...freunde, ...alteFreunde].map(freundZeile))
+        : h("div", { class: "stapel eng", "data-k": "mit-freunde-leer" }, h("p", { class: "klein leise" }, S.freundeLaedt ? "Freunde werden geladen …" : "Noch keine Freunde verbunden."), S.freundeLaedt ? null : knopf([ic("plus"), "Freund einladen"], einladen, "mit-einladen", "zweit breit")),
+      h("p", { class: "klein leise" }, "Jemand ohne Kraftbuch"),
+      andere.length ? h("div", { class: "chips", "data-k": "mit-liste" }, andere.map((m) => h("button", { type: "button", "aria-pressed": "true", "aria-label": m.n + " entfernen", "data-k": "mit-weg-" + m.n, onclick: () => mitWeg(tr, m) }, m.n, " ", ic("x")))) : null,
       h("div", { class: "zeile" }, feld, knopf("Dazu", () => mitDazu(tr, feld.value), "mit-dazu", "zweit")),
-      vorschlaege.length ? [h("p", { class: "klein leise" }, "Freunde und Trainingspartner"), h("div", { class: "chips", "data-k": "mit-vorschlaege" }, vorschlaege.map((n) => h("button", { type: "button", "aria-pressed": "false", "data-k": "mit-vor-" + n, onclick: () => mitDazu(tr, n) }, ic("plus"), " ", n)))] : null,
+      vorschlaege.length ? h("div", { class: "chips", "data-k": "mit-vorschlaege" }, vorschlaege.map((n) => h("button", { type: "button", "aria-pressed": "false", "data-k": "mit-vor-" + n, onclick: () => mitDazu(tr, n) }, ic("plus"), " ", n))) : null,
       knopf("Fertig", zu, "mit-zu", "haupt breit")];
   } else if (D.art === "neu-uebung") {
     inhalt = [h("h2", null, "Eigene Übung"), h("input", { class: "suche", "data-k": "neu-name", placeholder: "Name, zum Beispiel Schrägbank-Butterfly", oninput: (e) => { D.name = e.target.value; } }),
@@ -533,7 +548,6 @@ function dialog() {
       knopf("Abbrechen", zu, "neu-zu", "zweit breit")];
   }
   const el = h("div", { class: "dialog-hg", onclick: (e) => { if (e.target === el && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
-  if (D.art === "mit" && D.fokus) { D.fokus = false; setTimeout(() => { const i = el.querySelector("[data-k=mit-name]"); if (i) i.focus(); }); }
   if (D.art === "neu-uebung" && D.name) setTimeout(() => { const i = el.querySelector("[data-k=neu-name]"); if (i) i.value = D.name; });
   return el;
 }

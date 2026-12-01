@@ -87,9 +87,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$(k('timer'))), 'Pause lässt sich verlängern und überspringen');
     ok((await layout(p)).length === 0, '390 px hell: Training passt in die Breite ' + JSON.stringify(await layout(p)));
     // Mit wem trainiert (3.11)
-    await p.click(k('mit')); await p.fill(k('mit-name'), 'Tim'); await p.press(k('mit-name'), 'Enter');
+    await p.click(k('mit')); ok(!!(await p.$(k('mit-anmelden'))), 'Ohne Anmeldung: Hinweis, dass man Freunde nach der Anmeldung auswählt');
+    await p.fill(k('mit-name'), 'Tim'); await p.press(k('mit-name'), 'Enter');
     await p.fill(k('mit-name'), ' tim '); await p.click(k('mit-dazu'));
-    ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '["Tim"]' && (await layout(p)).length === 0, 'Trainingspartner eingetragen, doppelt wird ignoriert');
+    ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '[{"n":"Tim"}]' && (await layout(p)).length === 0, 'Trainingspartner eingetragen, doppelt wird ignoriert');
     await p.click(k('mit-zu')); ok(/Mit Tim/.test(await p.textContent(k('mit'))), 'Kopf des Trainings zeigt „Mit Tim“');
     await beenden(p);
     ok(/Mit Tim/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung zeigt den Trainingspartner');
@@ -126,7 +127,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/62,5 kg × 8/.test(await p.textContent('main')) && !/Hammercurls/.test(await p.textContent('main')), 'Training im Verlauf: nur abgehakte Sätze');
     await p.click(k('mit')); ok(await p.locator('[data-k^="mit-weg-"]').count() === 0 && await p.locator('[data-k="mit-vor-Tim"]').count() === 1, 'Neues Training: früherer Partner Tim als Vorschlag');
     await p.click(k('mit-vor-Tim')); await p.click(k('mit-zu'));
-    ok(await p.evaluate(() => Object.values(window.__kb.S.db.trainings).filter((t) => (t.mit || []).includes('Tim')).length === 2), 'Partner nachträglich im Verlauf eingetragen');
+    ok(await p.evaluate(() => Object.values(window.__kb.S.db.trainings).filter((t) => (t.mit || []).some((m) => m.n === 'Tim')).length === 2), 'Partner nachträglich im Verlauf eingetragen');
     await p.click(k('tab-uebungen')); await p.click(k('uebung-bankdruecken'));
     ok(!!(await p.$('svg.kurve')) && /62,5/.test(await p.textContent('.rekorde')), 'Übung zeigt Rekorde und Kurve');
     ok(/Brust/.test(await p.textContent(k('muskeln'))) && /Trizeps hilft mit/.test(await p.textContent(k('muskeln'))), 'Übung zeigt Haupt- und Hilfsmuskeln');
@@ -273,6 +274,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Tom/.test(tom) && /Noch kein Wochenstand/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
     ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
+    // Freund als Trainingspartner auswählen (3.11.1)
+    await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8');
+    await p.click(k('mit')); await p.waitForSelector(k('mit-freund-leaUid123456'));
+    ok((await layout(p)).length === 0, 'Freunde-Auswahl passt in die Breite ' + JSON.stringify(await layout(p)));
+    await p.click(k('mit-freund-leaUid123456'));
+    ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '[{"n":"Lea","uid":"leaUid123456"}]' && await p.getAttribute(k('mit-freund-leaUid123456'), 'aria-pressed') === 'true', 'Freundin Lea als Trainingspartnerin ausgewählt (mit Kennung)');
+    await p.click(k('mit-zu')); await beenden(p); await p.click(k('fertig-zu'));
+    await p.evaluate(() => window.__kb.zeige('fortschritt', { teil: 'freunde' })); await p.waitForSelector(k('zusammen-leaUid123456'));
+    ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Freunde-Karte: „Zusammen trainiert: 1 Mal“');
     await p.evaluate(() => { location.hash = '#freund-neuUid1234567'; window.__kb.einladungAusAdresse(); });
     await p.waitForFunction(() => !!window.__fsDB['freundschaften/ichUid12345_neuUid1234567']);
     ok(!/#freund-/.test(await p.evaluate(() => location.hash)), 'Einladungslink verbindet und verschwindet aus der Adresse');

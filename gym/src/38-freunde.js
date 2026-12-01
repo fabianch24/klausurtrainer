@@ -90,10 +90,11 @@ function viewFreunde() {
       h("strong", { class: "dehn" }, x.name || "Freund"), mein ? h("span", { class: "klein leise" }, "Du")
         : h("button", { type: "button", class: "text-knopf klein" + (S.entfernenFrage === x.uid ? " fehler" : ""), "data-k": "entfernen-" + x.uid, // zweimal tippen, damit niemand aus Versehen verschwindet
           onclick: () => { if (S.entfernenFrage === x.uid) { S.entfernenFrage = null; gymEntfreunden(x.uid); } else { S.entfernenFrage = x.uid; render(); } } }, S.entfernenFrage === x.uid ? "Wirklich entfernen?" : "Entfernen")),
-    x.leer ? h("p", { class: "klein leise" }, "Noch kein Wochenstand im Kraftbuch.")
+    x.leer ? [h("p", { class: "klein leise" }, "Noch kein Wochenstand im Kraftbuch."), !mein && zusammenMit(x.uid) ? h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + zusammenMit(x.uid).zahl + " Mal, zuletzt " + datumText(zusammenMit(x.uid).zuletzt)) : null]
       : [h("div", { class: "freund-zahlen" }, [[x.woche || 0, x.woche === 1 ? "Training" : "Trainings"], [x.saetze || 0, "Sätze"], [x.serie || 0, x.serie === 1 ? "Woche in Folge" : "Wochen in Folge"]]
           .map(([z, t]) => h("span", null, h("strong", { class: "zahl" }, String(z)), h("small", null, t)))),
         tag(x) ? h("p", { class: "klein leise" }, "Zuletzt: " + tag(x)) : null,
+        !mein && zusammenMit(x.uid) ? h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + zusammenMit(x.uid).zahl + " Mal, zuletzt " + datumText(zusammenMit(x.uid).zuletzt)) : null,
         (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null]);
   return [S.gymRegeln === false ? h("p", { class: "karte klein", "data-k": "freunde-regeln" }, "Die Freunde-Funktion wird gerade eingerichtet. Sobald sie freigeschaltet ist, erscheinen hier eure Wochenstände.") : null,
     h("p", { class: "klein leise" }, "Diese Woche (ab Montag). Deine Freunde aus dem Klausurtrainer sind hier auch dabei."),
