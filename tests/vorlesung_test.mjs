@@ -214,5 +214,10 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const z2 = await V.zweitPruefung(K2, "### A\n- x (F1)", ["Folie eins"], "gemini-3.5-flash");
   ok(z2.modell === "cloudflare/gpt-oss-120b" && urls[0] === "cf.test", "Hat Gemini ihn geschrieben, prüft GPT-OSS über Cloudflare");
 }
+// ab 5.54: neue Fassung einer schon verarbeiteten Datei erkennen
+const altEintrag = { ergebnis: "einheit", nr: 7, zeit: "2026-11-27T23:32" };
+ok(V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, altEintrag) && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-27T23:40Z") }, altEintrag)
+  && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, { ergebnis: "fehler", nr: 7, zeit: "2026-11-27T23:32" }) && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, { ergebnis: "keine-vorlesung", zeit: "2026-11-27T23:32" }),
+  "Neue Fassung: nur bei später geändertem Inhalt einer verarbeiteten Vorlesung");
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

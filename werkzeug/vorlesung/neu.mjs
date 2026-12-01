@@ -498,7 +498,11 @@ async function nurMaterial(K, d, kz) {
   const seiten = K.seitenAus(tmp), alles = seiten.join("\n");
   if (alles.replace(/\s/g, "").length < 400) return { ergebnis: "keine-vorlesung", grund: "kaum Text" };
   const ziel = path.join(K.wurzel, "material", `${kz}${art === "v" ? "" : art}-v${zwei(nr)}.k.txt`);
-  if (fs.existsSync(ziel) && aehnlichkeit(alles, fs.readFileSync(ziel, "utf8")) >= 0.5) return { ergebnis: "schon-da", nr, grund: "schon im KI-Material" };
+  if (fs.existsSync(ziel) && aehnlichkeit(alles, fs.readFileSync(ziel, "utf8")) >= 0.5) {
+    const neuText = kTxt(seiten); // ab 5.54: ähnlich, aber geändert = neue Fassung, der neue Text gilt
+    if (neuText !== fs.readFileSync(ziel, "utf8")) { fs.writeFileSync(ziel, neuText); return { ergebnis: "schon-da", nr, neu: true, aufgefrischt: true, dateien: [path.relative(K.wurzel, ziel)], grund: "neue Fassung ins KI-Material" }; }
+    return { ergebnis: "schon-da", nr, grund: "schon im KI-Material" };
+  }
   fs.writeFileSync(ziel, kTxt(seiten));
   const titelPfad = path.join(K.wurzel, "material", `${kz}-titel.json`), titel = fs.existsSync(titelPfad) ? JSON.parse(fs.readFileSync(titelPfad, "utf8")) : {};
   titel[art + nr] = titelAus(d.name, seiten);
@@ -524,7 +528,12 @@ async function verarbeite(K, d, kz, modul) {
   if (seiten.length < 6 || alles.replace(/\s/g, "").length < 1500) return { ergebnis: "keine-vorlesung", grund: "zu kurz (" + seiten.length + " Seiten)" };
   for (const v of modul.vorlesungen) {
     const m = path.join(K.wurzel, "material", `${kz}-v${zwei(v.nr)}.k.txt`);
-    if (fs.existsSync(m) && aehnlichkeit(alles, fs.readFileSync(m, "utf8")) >= 0.5) return { ergebnis: "schon-da", nr: v.nr, grund: "gleiche Folien wie Vorlesung " + v.nr };
+    if (fs.existsSync(m) && aehnlichkeit(alles, fs.readFileSync(m, "utf8")) >= 0.5) {
+      // ab 5.54: Ähnliche, aber geänderte Folien sind eine neue Fassung (z. B. „(2)“ im Eingang). Das KI-Material bekommt den neuen Text, die Einheit bleibt.
+      const neuText = kTxt(seiten);
+      if (neuText !== fs.readFileSync(m, "utf8")) { fs.writeFileSync(m, neuText); return { ergebnis: "schon-da", nr: v.nr, neu: true, aufgefrischt: true, dateien: [path.relative(K.wurzel, m)], grund: "neue Fassung von Vorlesung " + v.nr + " ins KI-Material" }; }
+      return { ergebnis: "schon-da", nr: v.nr, grund: "gleiche Folien wie Vorlesung " + v.nr };
+    }
   }
   // Einordnen
   const anfang = folientext([...seiten.slice(0, 4), ...(seiten.length > 4 ? [seiten[seiten.length - 1]] : [])], 700, 4000);
@@ -601,6 +610,26 @@ export async function nachpruefen(K, max = 2, ende = Infinity) {
   return aus;
 }
 
+// ab 5.54: Eine schon verarbeitete Datei hat in Drive einen neueren Inhalt (Moodle und OLAT ersetzen ihn seit 5.40/5.43 in derselben Datei).
+// Nur das KI-Material bekommt den neuen Text, ohne Modell. Einheit und Kennungen bleiben, damit der Lernstand erhalten bleibt.
+export function neuerAlsVerarbeitet(d, alt) {
+  return !!(alt && Number.isInteger(alt.nr) && ["einheit", "schon-da", "material"].includes(alt.ergebnis) && d && d.geaendert && alt.zeit && d.geaendert > Date.parse(alt.zeit + "Z") + 15 * 60000);
+}
+async function auffrischen(K, d, kz, alt) {
+  const art = alt.ergebnis === "material" ? nurKiArt(d.name) : "v";
+  const m = path.join(K.wurzel, "material", `${kz}${art === "v" || !art ? "" : art}-v${zwei(alt.nr)}.k.txt`);
+  const basis = { ergebnis: alt.ergebnis, nr: alt.nr, ...(alt.titel ? { titel: alt.titel } : {}), ...(alt.dateien ? { dateien: alt.dateien } : {}) };
+  if (!fs.existsSync(m)) return { ...basis, grund: "kein KI-Material zum Auffrischen" };
+  const { daten } = await webApp(K, { was: "datei", id: d.id });
+  const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "neu-")), "datei.pdf");
+  fs.writeFileSync(tmp, Buffer.from(daten, "base64"));
+  const seiten = K.seitenAus(tmp), vorher = fs.readFileSync(m, "utf8"), neuText = kTxt(seiten);
+  if (neuText === vorher) return { ...basis, grund: "unverändert" };
+  if (aehnlichkeit(seiten.join("\n"), vorher) < 0.5) return { ...basis, grund: "neuer Inhalt passt nicht zu Vorlesung " + alt.nr + ", nichts geändert" };
+  fs.writeFileSync(m, neuText);
+  return { ...basis, neu: true, aufgefrischt: true, grund: "neue Fassung von Vorlesung " + alt.nr + " ins KI-Material" };
+}
+
 export async function lauf(K) {
   const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
@@ -609,8 +638,10 @@ export async function lauf(K) {
   // Zeitgrenze (ab 5.37.4): Der Job darf 50 Minuten laufen, Bauen, Prüfen und Veröffentlichen brauchen danach etwa 10
   const start = Date.now(), frist = (Number(K.env.VORLESUNG_MINUTEN) || 25) * 60000;
   let geaendert = false, ausgelastet = false; const kandidaten = [], bericht = [], neu = [];
+  let frischZahl = 0;
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id], auchEinheit = !!kz && einheitTrotzNurKi(kz, d.name, module, alt);
+    if (kz && frischZahl < 8 && neuerAlsVerarbeitet(d, alt)) { frischZahl++; kandidaten.push({ d, kz, nurKi: true, frisch: alt }); continue; } // höchstens 8 pro Lauf
     if (!kz || (!darfVersuchen(alt) && !auchEinheit)) continue;
     if (NUR_KI.has(kz) && !auchEinheit) { kandidaten.push({ d, kz, nurKi: true }); continue; }
     const modul = module[kz]; if (!modul) continue;
@@ -625,13 +656,13 @@ export async function lauf(K) {
   // Nur-KI-Material braucht kein Modell und zählt nicht zur Höchstzahl pro Lauf
   const max = Number(K.env.VORLESUNG_MAX) || 4, mitModell = kandidaten.filter((x) => !x.nurKi);
   const dran = [...kandidaten.filter((x) => x.nurKi), ...mitModell.slice(0, max)];
-  for (const { d, kz, nurKi } of dran) {
+  for (const { d, kz, nurKi, frisch } of dran) {
     if (!nurKi && Date.now() - start > frist) { bericht.push("Zeit für diesen Lauf aufgebraucht. Der Rest kommt beim nächsten Lauf."); ausgelastet = true; break; }
     K.log("Verarbeite", d.ort + "/" + d.name);
     try {
-      const x = nurKi ? await nurMaterial(K, d, kz) : await verarbeite(K, d, kz, module[kz]);
+      const x = frisch ? await auffrischen(K, d, kz, frisch) : nurKi ? await nurMaterial(K, d, kz) : await verarbeite(K, d, kz, module[kz]);
       merke(d, x); bericht.push(`${d.name}: ${x.grund}`);
-      if (x.neu) { neu.push({ id: d.id, kz, nr: x.nr, ergebnis: x.ergebnis, titel: x.titel, dateien: x.dateien }); if (x.ergebnis === "einheit") module[kz].vorlesungen.push({ nr: x.nr, titel: x.titel, datei: d.ort + "/" + d.name }); }
+      if (x.neu) { neu.push({ id: d.id, kz, nr: x.nr, ergebnis: x.aufgefrischt ? "aufgefrischt" : x.ergebnis, titel: x.titel, dateien: x.dateien }); if (x.ergebnis === "einheit" && !x.aufgefrischt) module[kz].vorlesungen.push({ nr: x.nr, titel: x.titel, datei: d.ort + "/" + d.name }); }
     } catch (e) {
       const zaehlt = zaehltAlsVersuch(e.message);
       merke(d, { ergebnis: "fehler", grund: String(e.message).slice(0, 300), ...(zaehlt ? {} : { zaehltNicht: true }) });
@@ -661,7 +692,7 @@ export function rot(wurzel) {
   const lauf = JSON.parse(fs.readFileSync(path.join(wurzel, "vorlesungen", "letzter-lauf.json"), "utf8"));
   const zp = path.join(wurzel, "vorlesungen", "verarbeitet.json"), z = JSON.parse(fs.readFileSync(zp, "utf8"));
   for (const x of lauf.neu) {
-    if (x.ergebnis === "nachgeprueft") continue; // nur Abschnitte weggelassen, nichts zu verwerfen
+    if (x.ergebnis === "nachgeprueft" || x.ergebnis === "aufgefrischt") continue; // nur Abschnitte weggelassen oder neuer Folientext, nichts zu verwerfen
     for (const f of x.dateien || []) fs.rmSync(path.join(wurzel, f), { force: true });
     const alt = z.dateien[x.id] || {}; z.dateien[x.id] = { ...alt, ergebnis: "fehler", grund: "Prüfungen der App waren rot", versuche: (alt.versuche || 0) + 1 };
   }
