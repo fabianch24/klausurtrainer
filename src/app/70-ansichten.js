@@ -1,14 +1,20 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
+// Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
+const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "tag", "recap"]);
+const ansichtKey = (a) => JSON.stringify(a || {});
+const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
   const vorher = S.ansicht || {};
+  if (!S.lektion) bildlaufMerken();
   S.ansicht = { name, ...(extra || {}) }; ls.set("kt-ansicht5", S.ansicht);
   S.ergebnis = null; S.offen = {};
   // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.
   const kachel = (pid) => () => pid && $app.querySelector('[data-k="p-' + pid + '"]'), kopf = () => $app.querySelector(".pkopf");
   const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
     : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
-  wechsel(() => { render(); window.scrollTo(0, 0); }, held);
+  const ziel = BILDLAUF_ZURUECK.has(name) ? BILDLAUF[ansichtKey(S.ansicht)] || 0 : 0;
+  wechsel(() => { render(); window.scrollTo(0, ziel); }, held);
 }
 // Bildschirmwechsel (ab 5.33): Mit View Transitions gleitet der neue Bildschirm herein und held (alt, neu) verwandelt
 // ein Element ins andere. Ohne View Transitions tauchen die Bausteine nacheinander auf (.auftritt in stil.css).
@@ -219,6 +225,9 @@ function viewPruefung(p) {
     h("button", { "data-k": "tab-" + m.id, "aria-pressed": m.id === mid ? "true" : "false", onclick: () => { ls.set("kt-mid", m.id); S.offen = {}; render(); } },
       h("span", null, teilName(m, true)), m.code ? h("small", null, m.code) : null))));
   const next = naechsteLektion(p, mid), nextKey = next && next.E.mid === mid ? lektKey(next.E.mid, next.E.nr, next.l.lid) : null;
+  // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
+  const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
+  if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
   for (const E of S.einheiten[mid]) {
     const se = standEinheit(E);
     const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
@@ -235,7 +244,7 @@ function viewPruefung(p) {
         knopf(l.typ === "recap" ? "Lesen" : fertig ? "Nochmal üben" : "Los geht's", () => { S.offen = {}; startePfadLektion(p, E, l); }, "los", "breit")));
       return el;
     }));
-    out.push(h("section", { class: "einheit " + fachKlasse(p) }, kopfE, E.lektionen.length ? pfad : null));
+    out.push(h("section", { class: "einheit " + fachKlasse(p), "data-k": "einheit-" + mid + "-" + E.nr }, kopfE, E.lektionen.length ? pfad : null));
   }
   // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
   if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
