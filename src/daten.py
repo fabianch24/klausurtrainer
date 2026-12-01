@@ -85,6 +85,12 @@ def modul(kz):
                 raise SystemExit(f"{pfad}: Frist ohne Text, Datum (JJJJ-MM-TT) oder Folie: {t}")
             m["fristen"].append({"id": f'{kz}-v{nr}-{t["datum"]}-f{t["folie"]}', "fach": FRIST_FACH.get(kz, "Sonstiges"), "vl": nr, "folie": str(t["folie"]),
                                  "was": t["was"].strip(), "datum": t["datum"], **({"uhrzeit": t["uhrzeit"]} if t.get("uhrzeit") else {})})
+    # Folie für Folie (ab 5.56, werkzeug/vorlesung/mitlesen.mjs): gilt für automatische und von Hand geschriebene Einheiten
+    for pfad in sorted(glob.glob(os.path.join(ordner, "mitlesen", "v[0-9][0-9].json"))):
+        nr = int(os.path.basename(pfad)[1:3])
+        if nr in vls:
+            jm = json.load(open(pfad, encoding="utf-8"))
+            vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 

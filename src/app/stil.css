@@ -931,3 +931,10 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
   .bewegt #himmel i, .bewegt .heute .figur, .bewegt .station-wrap, .bewegt .einheit-kopf, .bewegt .ki-eingabe.denkt { animation: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+/* Folie für Folie (ab 5.56) */
+.mitlesen { display: flex; flex-direction: column; gap: 14px; }
+.folie-eintrag + .folie-eintrag { border-top: 1px solid var(--linie); padding-top: 12px; }
+.folie-kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.folie-nr { font-size: 13px; font-weight: 700; opacity: .7; white-space: nowrap; }
+.folie-eintrag ul { margin: 6px 0 0; padding-left: 20px; }
+.folie-eintrag li { margin: 3px 0; overflow-wrap: anywhere; }

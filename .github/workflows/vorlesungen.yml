@@ -47,9 +47,16 @@ jobs:
         id: wissen
         continue-on-error: true
         run: node werkzeug/wissen/drive.mjs
+      - name: Folie für Folie (Mitlesen, ab 5.56)
+        id: mitlesen
+        continue-on-error: true
+        env:
+          MITLESEN_MAX: "6"
+          MITLESEN_MINUTEN: "15"
+        run: node werkzeug/vorlesung/mitlesen.mjs
       - name: Etwas Neues?
         id: alles
-        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
+        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
       - name: Werkzeuge für die Prüfungen
         if: steps.alles.outputs.neu == '1'
         run: |
@@ -65,6 +72,9 @@ jobs:
         run: |
           node werkzeug/vorlesung/neu.mjs --rot
           gh issue create --title "Lernpfad: neue Einheit nicht übernommen" --body "Die automatisch erstellte Einheit hat die Prüfungen der App nicht bestanden und wurde verworfen. Nächster Versuch beim nächsten Lauf (höchstens 3). Protokoll: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+      - name: Mitlesen bei Rot zurücknehmen
+        if: steps.mitlesen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
+        run: (git checkout -- 'src/inhalt/*/mitlesen' 2>/dev/null || true) && git clean -fdq src/inhalt/*/mitlesen
       - name: Drive-Wissen bei Rot zurücknehmen
         if: steps.wissen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: git checkout -- wissen && git clean -fdq wissen
@@ -77,6 +87,7 @@ jobs:
           if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.mitlesen.outputs.nachricht }}"; fi
           git commit -q -m "$MSG"
           git pull -q --rebase origin main
           git push -q origin HEAD:main

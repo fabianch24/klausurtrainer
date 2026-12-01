@@ -312,13 +312,23 @@ function infoBox(p) {
 }
 
 /* ---------- Recap ---------- */
+// Folie für Folie (ab 5.56, Fabians Wunsch „der Vorlesung in der App folgen“): jede Folie mit Text, Titel und Stichpunkte
+function mitlesenBlatt(p, v) {
+  return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t) => h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
+    h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
+    t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null)));
+}
 function viewRecap(p, m, nr) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
-  const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")];
+  const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(v.mitlesen && v.mitlesen.length && S.opt.mitlesen);
+  const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
-    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Überblick"), h("h1", null, v.titel)),
-    notizLeiste(m.id, nr), notizFlaeche(m.id, nr, h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel)),
+    v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
+      h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
+      h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
+    notizLeiste(m.id, nr), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
