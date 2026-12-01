@@ -40,6 +40,9 @@ Phonem `/ç/`
 - Im **Silbenansatz** bleibt der Laut stimmhaft: Hun.de `[hʊndə]`, Mäu.se `[mɔʏzə]`. Stimmhafte Obstruenten gibt es nur im Silbenansatz (F45).
 - Zugrunde liegt immer die **stimmhafte** Variante, denn kein Prozess im Deutschen macht stimmlose Obstruenten stimmhaft (F46).
 - Deshalb passen Laut und Schrift hier nicht zusammen: geschrieben Hun**d**, gesprochen `[t]` (F44).
+
+### Weitere Folieninhalte
+- **Notation:** Phoneme stehen in Schrägstrichen /b/, Phone (Allophone) in eckigen Klammern [b] (F19).
 """)
 
 # ---------------------------------------------------------------- Karten

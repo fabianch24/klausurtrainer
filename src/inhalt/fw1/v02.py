@@ -89,6 +89,9 @@ farbig: iː yː ɪ ʏ eː øː ɛ ɛː œ ə ɐ a aː uː ʊ oː ɔ
 - Schrägstriche
 - Klasse von Phonen mit derselben Funktion
 :::
+
+### Weitere Folieninhalte
+- **Aktive Artikulatoren** sind bewegliche Organe (Unterlippe, Zunge mit Spitze, Kranz, Blatt, Rücken und Seite, Stimmritze). **Passive Artikulatoren** sind unbewegliche Organe, gegen die die aktiven bewegt werden, zum Beispiel die Oberlippe (F26).
 """)
 
 # ---------------------------------------------------------------- Karten

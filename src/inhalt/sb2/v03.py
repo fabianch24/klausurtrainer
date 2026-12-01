@@ -50,6 +50,10 @@ Einflüsse auf Bildungssysteme
 - **Korporatismus**: Regierung, Gewerkschaften und Arbeitgeber steuern gemeinsam. **Duale Ausbildung gibt es nur dort**: Arbeitgeber bilden aus, Gewerkschaften verzichten auf hohe Lohnforderungen, der Staat standardisiert die Prüfungen (F48, F56).
 - **Pfadabhängigkeit**: Bestehende Institutionen begrenzen den Spielraum, eingeschlagene Pfade sind schwer zu wechseln (positive Feedback-Effekte), z. B. Studiengebühren oder das mehrgliedrige Schulsystem (F59).
 - **Wahlsysteme**: Verhältniswahl → Mehrparteiensystem und Koalitionen, Mehrheitswahl → Zweiparteiensystem und Einparteienregierung (Iversen & Soskice, 2006; F60).
+
+### Weitere Folieninhalte
+- **Demographie** (démos + graphé): Analyse der Bevölkerungsentwicklung, zum Beispiel Altersstruktur, Geburtenzahlen, Geschlecht, Verteilung, Migration. Direkte Effekte auf Bildung: Zahl der Schülerinnen und Schüler, Zahl der Erwerbstätigen (F8).
+- **Korporatismus:** Duale Ausbildung gibt es nur, wo Regierung, Gewerkschaften und Arbeitgeber kooperieren. Arbeitgeber verpflichten sich zur Ausbildung, Gewerkschaften verzichten auf hohe Lohnforderungen, der Staat auf das Bildungsmonopol (Busemeyer & Trampusch 2012) (F48).
 """)
 
 # ---------------------------------------------------------------- Karten

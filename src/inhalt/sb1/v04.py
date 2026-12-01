@@ -55,6 +55,10 @@ Noch außer Reichweite :: auch mit Hilfe nicht
 2. **Soziale Interaktion** ist ein Hilfsmittel: Wissen ist geteiltes Wissen (Resnick, 1991), Produkt gemeinsamer Interaktion (Sfard, 1998).
 3. Lernen ist **selbstgesteuert**: Lernende entscheiden über ihren Aufwand.
 4. **Authentische, herausfordernde Probleme** motivieren und aktivieren Vorwissen.
+
+### Weitere Folieninhalte
+- **Phasen der Informationsverarbeitung:** Selektion, Konstruktion und Integration, Abruf. Weg: Reizaufnahme, sensorisches Gedächtnis, Arbeitsgedächtnis (Aufmerksamkeit), Langzeitgedächtnis (F16).
+- **Langzeitgedächtnis:** deklarativ (semantisch und episodisch) und nicht-deklarativ (prozedural und perzeptuell). Lernen lässt sich mit Lern- und Gedächtnisstrategien steuern (Metakognition) (F21).
 """)
 
 # ---------------------------------------------------------------- Karten
