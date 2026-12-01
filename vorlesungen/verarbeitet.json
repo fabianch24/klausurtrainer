@@ -450,14 +450,16 @@
    "zeit": "2026-11-17T17:30"
   },
   "1LW4BZcwmT4TvU03Maao0OLUUdgPgBhEs": {
-   "name": "G1-A_WiSe26-27_V06_Grundr_Add_Sub_online (1).pdf",
-   "ort": "Eingang/G1 Arithmetik",
+   "name": "06. Vorlesung – Grundrechenarten der Addition und Subtraktion.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
    "ergebnis": "schon-da",
    "nr": 6,
-   "grund": "schon im KI-Material",
+   "neu": true,
+   "aufgefrischt": true,
+   "grund": "neue Fassung von Vorlesung 6 ins KI-Material",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-17T17:30"
+   "zeit": "2026-12-01T19:25"
   },
   "1Gs2QeTBHrg3t6Xnfe-53T4h8IkD3XikW": {
    "name": "04. Übung – Aufgabenblatt.pdf",
@@ -598,20 +600,19 @@
    "zeit": "2026-11-23T18:28"
   },
   "10ceeAvwmAFHQX3vgBfr5GDQIR9zjTqe4": {
-   "name": "G1-A_WiSe26-27_V07_Grundr_Multi_u_Divi__online.pdf",
-   "ort": "Eingang/G1 Arithmetik",
+   "name": "07. Vorlesung – Grundrechenarten der Multiplikation und Division.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 7,
    "titel": "Multiplikation und Division",
-   "neu": true,
    "dateien": [
     "src/inhalt/g1/v07.json",
     "material/g1-v07.k.txt"
    ],
-   "grund": "16 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-24T17:57"
+   "zeit": "2026-12-01T19:25"
   },
   "1xJFp0JxhM17aqOWTitWh-c9vmg_BxZqh": {
    "name": "Neu_BWA_Erziehung.pdf",

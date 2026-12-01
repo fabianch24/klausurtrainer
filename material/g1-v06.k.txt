@@ -80,21 +80,23 @@ Beispiel Lars, die Stellenwerte und das Halb-Verstehen
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 5
 
 ## F6
-Überblick
+Fallbeispiel Lars: Was lernen wir daraus?
 
- Rückblick V05: Fallbeispiel Lars
+ • Lars kennt die Stellentafel, nutzt sie aber noch nicht als Bündelungssystem: Er notiert die Anzahl
+ je Spalte nebeneinander („Halb-Verstehen“)
 
- Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+ • Mehr als neun Plättchen in einer Spalte passen nicht zur Ziffernschreibweise – jede Stelle darf
+ nur eine Ziffer enthalten
 
- Grundvorstellungen als mathematikdidaktisches Konstrukt
+ • „Aufräumen“ heißt: 10 Einer gegen 1 Zehner umtauschen. Das Bündeln muss als Handlung
+ erfahren und versprachlicht werden
 
- Grundvorstellungen der Addition
+ • Hilfen: Handlungen am Material begleiten, das Tauschen ausdrücklich benennen, zwischen
+ Material, Bild und Ziffern übersetzen
 
- Grundvorstellungen der Subtraktion
+ • Ausblick auf heute: Beim Addieren mit Übertrag passiert genau dieses Bündeln
 
- Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
-
-16. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 6
 
 ## F7
 Überblick
@@ -111,9 +113,26 @@ Beispiel Lars, die Stellenwerte und das Halb-Verstehen
 
  Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
 
-16. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
 
 ## F8
+Überblick
+
+ Rückblick V05: Fallbeispiel Lars
+
+ Das EIS-Prinzip zur Darstellung mathematischer Begriffe (Zahlen und Operationen)
+
+ Grundvorstellungen als mathematikdidaktisches Konstrukt
+
+ Grundvorstellungen der Addition
+
+ Grundvorstellungen der Subtraktion
+
+ Vom Zählen zum Rechnen: Ableitungsstrategien und Zehnerübergang
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
 Darstellung eines mathematischen Begriffs
 
  • verschiedene
@@ -124,7 +143,7 @@ Darstellung eines mathematischen Begriffs
  https://pikas.dzlm.de/schumas/arithmetik-12/modul-3/mini-module/33-darstellungsvernetzung
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 9
 
-## F9
+## F10
 Mathematische Begriffe darstellen
 
  Mathematische Begriffe
@@ -137,7 +156,7 @@ Mathematische Begriffe darstellen
  (Kuntze, 2013)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 10
 
-## F10
+## F11
 E-I-S-Prinzip: Darstellungsebenen für mathematische Begriffe
 
  Nach Jerome Bruner (1974):
@@ -154,7 +173,7 @@ E-I-S-Prinzip: Darstellungsebenen für mathematische Begriffe
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 11
 
-## F11
+## F12
 „Die Denkentwicklung vollzieht sich nicht auf zeitlich abgestuften Denkniveaus,
  E-I-S-Prinzip sondern gleichzeitig auf verschiedenen Darstellungsebenen, die in starker
  Wechselbeziehung zueinander stehen.“ (Bruner, 1974; zitiert nach Zech, 2002, S. 106)
@@ -173,7 +192,7 @@ E-I-S-Prinzip: Darstellungsebenen für mathematische Begriffe
  (Jörissen & Schmidt-Thieme, 2015; Hasemann & Gasteiger,
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 12
 
-## F12
+## F13
 E-I-S-Prinzip: Übung
 
  Gehen Sie das E-I-S-Prinzip anhand folgender, symbolisch-formal formulierter Aufgabe durch:
@@ -191,7 +210,30 @@ E-I-S-Prinzip: Übung
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 13
 
-## F13
+## F14
+E-I-S-Prinzip – Beispiele „Addition“
+
+ Zu einer Menge mit 3 Objekten wird
+ eine Menge mit 5 Objekten hinzu
+ geschoben.
+ Enaktiv
+ Alternative: Beide Mengen à handelnd
+ zusammenschieben
+
+ Zu einem Bild einer Menge mit 3 Ikonisch
+ Objekten eine Menge mit 5 Objekten à bildlich
+ hinzuzeichnen.
+
+ Aus dem ersten Summanden „drei“ und dem zweiten Symbolisch
+ Summanden „fünf“ wird die Summe „acht“ gebildet.
+ à sprachlich
+ Alternative: Ich habe 3 €, meine Schwester gibt mir 5 € dazu.
+ Jetzt habe ich 8 €.
+ Symbolisch
+ 3+5=8 à formal
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 14
+
+## F15
 Darstellungswechsel
 
  • keine Hierarchie der Ebenen
@@ -217,7 +259,7 @@ Darstellungswechsel
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 15
 
-## F14
+## F16
 Enaktive Ebene: Einsatz von Arbeitsmitteln
 
  Beispiel: Rechenschiffchen
@@ -234,7 +276,7 @@ Enaktive Ebene: Einsatz von Arbeitsmitteln
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 16
 
-## F15
+## F17
 Überblick
 
  Rückblick V05: Fallbeispiel Lars
@@ -251,7 +293,7 @@ Enaktive Ebene: Einsatz von Arbeitsmitteln
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 17
 
-## F16
+## F18
 Grundvorstellungen
 
  Am Anfang hatte Ernie einige Kekse. Dann gab
@@ -269,7 +311,7 @@ Grundvorstellungen
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 18
 
-## F17
+## F19
 Grundvorstellungen und individuelle Vorstellungen
 
  Auch wenn in der Literatur manchmal auch die individuellen Vorstellungen Grundvorstellungen
@@ -289,7 +331,7 @@ Grundvorstellungen und individuelle Vorstellungen
 
 16. November 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
 
-## F18
+## F20
 Grundvorstellung – Definition
 
  Grundvorstellungen sind
@@ -305,7 +347,7 @@ Grundvorstellung – Definition
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 20
 
-## F19
+## F21
 Grundvorstellung – was ist das?
 
  „Die Grundvorstellungsidee beschreibt Beziehungen zwischen mathematischen Inhalten und dem
@@ -323,7 +365,7 @@ Grundvorstellung – was ist das?
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 21
 
-## F20
+## F22
 Überblick
 
  Rückblick V05: Fallbeispiel Lars
@@ -340,7 +382,7 @@ Grundvorstellung – was ist das?
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 22
 
-## F21
+## F23
 Grundvorstellungen im Bereich natürlicher Zahlen
 
  GVs für natürliche Zahlen nennen wir Zahlaspekte – die kennen wir schon:
@@ -360,7 +402,7 @@ Grundvorstellungen im Bereich natürlicher Zahlen
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 23
 
-## F22
+## F24
 Grundvorstellungen der Grundrechenarten
 
  Addition:
@@ -377,7 +419,7 @@ Grundvorstellungen der Grundrechenarten
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 24
 
-## F23
+## F25
 Erste Dimension: Dynamische Situation
 
  Dr. Marei Fetzer
@@ -391,7 +433,7 @@ Erste Dimension: Dynamische Situation
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 25
 
-## F24
+## F26
 Erste Dimension: Statische Situation
 
  Dr. Marei Fetzer
@@ -408,7 +450,7 @@ Erste Dimension: Statische Situation
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 26
 
-## F25
+## F27
 Zweite Dimension: Mengenbeziehungen
  Teilmengen einer Gesamtmenge
  Dr. Marei Fetzer Zusammen
@@ -434,7 +476,7 @@ Zweite Dimension: Mengenbeziehungen
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 27
 
-## F26
+## F28
 Zweite Dimension: Mengenbeziehungen
 
  Dr. Marei Fetzer
@@ -453,7 +495,7 @@ Zweite Dimension: Mengenbeziehungen
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 28
 
-## F27
+## F29
 Erste und zweite Dimension: Grundvorstellungen bei Addition und Subtraktion
 
  Situationsdynamik
@@ -469,7 +511,7 @@ Erste und zweite Dimension: Grundvorstellungen bei Addition und Subtraktion
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 29
 
-## F28
+## F30
 „Dritte Dimension“: Syntaktische Struktur
 
  Was ist gesucht?
@@ -486,7 +528,7 @@ Erste und zweite Dimension: Grundvorstellungen bei Addition und Subtraktion
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 30
 
-## F29
+## F31
 Addition Analysiere Sie diese Rechengeschichten jeweils bzgl.
  • dynamisch oder statisch?
  • Mengenvereinigung oder Mengenvergleich?
@@ -504,7 +546,58 @@ Addition Analysiere Sie diese Rechengeschichten jeweils bzgl.
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 31
 
-## F30
+## F32
+Addition
+
+ Dr. Marei Fetzer
+ 3+4=7 dynamisch – statisch?
+ • Ernie hat 3 Kekse. Bert hat 4 Kekse. Wie viele Kekse haben sie zusammen?
+ • Ernie hat 4 Kekse. Bert gibt ihm noch 3 Kekse dazu. Wie viele Kekse hat Ernie jetzt?
+ • Ernie hat 4 Kekse. Dann gibt Bert ihm weitere Kekse. Jetzt hat Ernie 7 Kekse. Wie viele Kekse
+ hat Bert ihm gegeben?
+ • Am Anfang hatte Ernie einige Kekse. Dann gab Bert ihm 3 Kekse dazu. Jetzt hat Ernie 7
+ Kekse. Wie viele Kekse hatte er zu Anfang?
+ • Bert hat 3 Kekse. Ernie hat 7 Kekse. Wie viele Kekse muss Bert noch bekommen, damit er
+ genau so viele Kekse hat wie Ernie?
+ • Ernie hat 7 Kekse. Bert hat 3 Kekse. Wie viele Kekse hat Ernie mehr als Bert?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 32
+
+## F33
+Addition
+
+ Dr. Marei Fetzer
+ 3+4=7 Mengen vergleichen oder vereinigen?
+ • Ernie hat 3 Kekse. Bert hat 4 Kekse. Wie viele Kekse haben sie zusammen?
+ • Ernie hat 4 Kekse. Bert gibt ihm noch 3 Kekse dazu. Wie viele Kekse hat Ernie jetzt?
+ • Ernie hat 4 Kekse. Dann gibt Bert ihm weitere Kekse. Jetzt hat Ernie 7 Kekse. Wie viele Kekse
+ hat Bert ihm gegeben?
+ • Am Anfang hatte Ernie einige Kekse. Dann gab Bert ihm 3 Kekse dazu. Jetzt hat Ernie 7
+ Kekse. Wie viele Kekse hatte er zu Anfang?
+ • Bert hat 3 Kekse. Ernie hat 7 Kekse. Wie viele Kekse muss Bert noch bekommen, damit er
+ genau so viele Kekse hat wie Ernie?
+ • Ernie hat 7 Kekse. Bert hat 3 Kekse. Wie viele Kekse hat Ernie mehr als Bert?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Addition
+
+ Dr. Marei Fetzer
+ 3+4=7 Summe oder Summand gesucht?
+ • Ernie hat 3 Kekse. Bert hat 4 Kekse. Wie viele Kekse haben sie zusammen?
+ • Ernie hat 4 Kekse. Bert gibt ihm noch 3 Kekse dazu. Wie viele Kekse hat Ernie jetzt?
+ • Ernie hat 4 Kekse. Dann gibt Bert ihm weitere Kekse. Jetzt hat Ernie 7 Kekse. Wie viele Kekse
+ hat Bert ihm gegeben?
+ • Am Anfang hatte Ernie einige Kekse. Dann gab Bert ihm 3 Kekse dazu. Jetzt hat Ernie 7
+ Kekse. Wie viele Kekse hatte er zu Anfang?
+ • Bert hat 3 Kekse. Ernie hat 7 Kekse. Wie viele Kekse muss Bert noch bekommen, damit er
+ genau so viele Kekse hat wie Ernie?
+ • Ernie hat 7 Kekse. Bert hat 3 Kekse. Wie viele Kekse hat Ernie mehr als Bert?
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
 Grundvorstellungen der Addition
  Dr. Marei Fetzer
  Vereinigen
@@ -525,7 +618,7 @@ Grundvorstellungen der Addition
  (Padberg & Benz, 2011, S. 92ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 35
 
-## F31
+## F36
 Grundvorstellungen der Addition
 
  Situationsdynamik
@@ -542,7 +635,7 @@ Grundvorstellungen der Addition
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 36
 
-## F32
+## F37
 Addition und Subtraktion
 
  Grundvorstellungen von Addition und Subtraktion sind eng verwoben
@@ -556,7 +649,7 @@ Addition und Subtraktion
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 37
 
-## F33
+## F38
 Überblick
 
  Rückblick V05: Fallbeispiel Lars
@@ -573,7 +666,30 @@ Addition und Subtraktion
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 38
 
-## F34
+## F39
+Grundvorstellungen der Subtraktion – Übersicht
+
+ Abziehen
+ Dr. Marei Fetzer
+ Differenzmenge (eine Menge verändert sich): dynamisch
+
+ Ergänzen
+ Eine von zwei Mengen wird durch Hinzufügen von Objekten so verändert, dass beide Mengen
+ anschließend die gleiche Anzahl von Objekten haben (Mengenvergleich): dynamisch
+ Vergleichen /Unterschied
+ Zwei Mengen werden bezüglich der Anzahl der Objekte miteinander verglichen (Mengenvergleich):
+ statisch
+ Teil-Ganzes
+ Eine Menge wird in zwei Teil-Mengen zerlegt (Differenzmenge): statisch
+
+ Abziehen Ergänzen Vergleichen /Unterschied Teil-Ganzes
+ „Ich habe 7 Plättchen und nehme „Ich habe 5 Plättchen und lege Um die Mengen zu vergleichen, „Insgesamt habe ich 7
+ 5 weg, dann sind es noch 2.“ so viele dazu bis ich 7 habe. muss die Vorstellung des Abziehens Plättchen. 2 sind rot und 5
+ Das sind 2.“ oder Ergänzens genutzt werden. sind blau.“
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
 Grundvorstellungen der Subtraktion – in Sachsituationen
 
  Abziehen
@@ -595,7 +711,12 @@ Grundvorstellungen der Subtraktion – in Sachsituationen
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 40
 
-## F35
+## F41
+Grundvorstellungen der Subtraktion
+
+16. November 2026 Modul L1M-G1-A, WiSe 2026-27 41
+
+## F42
 Operationsverständnis
 
  „Operationsverständnis“ bedeutet, dass man die Operation mit einer (gedachten) Handlung verknüpfen kann –
@@ -614,7 +735,7 @@ Operationsverständnis
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 42
 
-## F36
+## F43
 Vom Zahlaspekt zur Operationsvorstellung
 
  Bei den bisherigen Beispielen waren die Zahlen fast ausschließlich im Kardinalzahlaspekt zu
@@ -633,7 +754,7 @@ Vom Zahlaspekt zur Operationsvorstellung
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 43
 
-## F37
+## F44
 Addition / Subtraktion im Maßzahlaspekt
 
  4+3=7 7-4=3
@@ -649,7 +770,7 @@ Addition / Subtraktion im Maßzahlaspekt
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 44
 
-## F38
+## F45
 Grundvorstellungen von Operationen
 
  Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
@@ -670,7 +791,7 @@ Grundvorstellungen von Operationen
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 45
 
-## F39
+## F46
 Grundvorstellungen von Operationen
 
  Zahlaspekt Beschreibung Beispiele Addition / Subtraktion
@@ -693,7 +814,7 @@ Grundvorstellungen von Operationen
  (Krauthausen & Scherer, 2007; Padberg & Benz, 2007; S. 13ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 46
 
-## F40
+## F47
 Rechengesetze bei Addition und Subtraktion auf ℕ
 
  Wie darf man Zahlen addieren bzw. subtrahieren?
@@ -717,7 +838,7 @@ Rechengesetze bei Addition und Subtraktion auf ℕ
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 47
 
-## F41
+## F48
 Überblick
 
  Rückblick V05: Fallbeispiel Lars
@@ -734,7 +855,7 @@ Rechengesetze bei Addition und Subtraktion auf ℕ
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 48
 
-## F42
+## F49
 Zählstrategien: Addition
 
  Dr. Marei Fetzer
@@ -754,7 +875,7 @@ Zählstrategien: Addition
  (Padberg & Benz. 2011, S. 88ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 49
 
-## F43
+## F50
 Zählstrategien: Subtraktion
 
  Dr. Marei Fetzer
@@ -774,7 +895,7 @@ Zählstrategien: Subtraktion
  (Padberg & Benz, 2011, S. 111ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 50
 
-## F44
+## F51
 Zählstrategien: Chancen – Grenzen
 
  Dr. Marei Fetzer
@@ -794,7 +915,7 @@ Zählstrategien: Chancen – Grenzen
  (Padberg & Benz, 2011, S. 91ff.)
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 51
 
-## F45
+## F52
 Vom Zählen zum Rechnen: Ableitungsstrategien der Addition
 
  Ziel: Aufgaben des kleinen Einspluseins nicht zählend lösen, sondern aus bekannten Aufgaben
@@ -811,7 +932,7 @@ Vom Zählen zum Rechnen: Ableitungsstrategien der Addition
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 52
 
-## F46
+## F53
 Der Zehnerübergang
 
  Kern des Einspluseins: Aufgaben wie 8 + 5, bei denen der Zehner überschritten wird
@@ -826,7 +947,7 @@ Der Zehnerübergang
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 53
 
-## F47
+## F54
 Übung: Rechenwege zur Addition
 
  Rechnen Sie die Aufgaben auf mindestens zwei verschiedenen Wegen. Stellen Sie einen Weg am
@@ -842,7 +963,7 @@ Der Zehnerübergang
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 54
 
-## F48
+## F55
 Addition im Stellenwertsystem: Übertrag ist Bündeln
 
  • 47 + 26 in der Stellentafel: 4Z 7E + 2Z 6E = 6Z 13E
@@ -859,7 +980,7 @@ Addition im Stellenwertsystem: Übertrag ist Bündeln
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 55
 
-## F49
+## F56
 Take home messages
 
  • Mathematische Begriffe werden durch Darstellungen auf verschiedenen Ebenen (enaktiv, ikonisch,
@@ -880,7 +1001,7 @@ Take home messages
 
 16. November 2026 Modul L1M-G1-A, WiSe 2026-27 56
 
-## F50
+## F57
 Literatur
 
  • Gaidoschik, M. (2010). Wie Kinder rechnen lernen – oder auch nicht. Peter Lang.
