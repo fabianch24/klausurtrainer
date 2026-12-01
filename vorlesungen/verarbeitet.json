@@ -153,65 +153,64 @@
    "zeit": "2026-11-16T21:45"
   },
   "1-8CAbkKBZ177ym6ipyF8DU5IhqQhpM0f": {
-   "name": "Neu_BWA_Bildung.pdf",
-   "ort": "Eingang/BW-A Sb2",
+   "name": "05. Vorlesung – Bildung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 5,
    "titel": "Bildung und Innovation",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb2/v05.json",
     "material/sb2-v05.k.txt"
    ],
-   "grund": "18 Karten, 14 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-17T11:14"
+   "zeit": "2026-12-01T13:36"
   },
   "1vaXvF186FLUUvVyMVHYzYIrI9K7Ok--p": {
-   "name": "05 Differenzielles Lernpotenzial WiSe 26_27.pdf",
-   "ort": "Eingang/BW-A Sb1",
+   "name": "05. Vorlesung – Differenzielles Lernpotential (12.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 5,
    "titel": "Differenzielles Lernpotenzial",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb1/v05.json",
     "material/sb1-v05.k.txt"
    ],
-   "grund": "21 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
+   "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-16T22:32"
+   "zeit": "2026-12-01T13:36"
   },
   "14gaDc9QWNE7ta3Y3T6WfjqKtL4YBv9Da": {
-   "name": "Folien zur Sitzung 05.pdf",
-   "ort": "Eingang/FD1 Literaturdidaktik",
+   "name": "05. Vorlesung – Textverstehen von Sachtexten und Textverständlichkeit (09.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 5,
    "titel": "Textverstehen und Textverständlichkeit",
-   "neu": true,
    "dateien": [
     "src/inhalt/fd1/v05.json",
     "material/fd1-v05.k.txt"
    ],
-   "grund": "11 Karten, 10 Fragen, 9 Aussagen, 1 Reihenfolgen · 10 beim Prüfen entfernt",
+   "grund": "unverändert",
+   "stufe": 2,
    "versuche": 2,
-   "zeit": "2026-11-16T22:46"
+   "zeit": "2026-12-01T13:36"
   },
   "1BJy-Jg8rqsK4bJZLrXU0NINM06G8_iQ1": {
-   "name": "EV6_morpho1.pdf",
-   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "name": "06. Vorlesung – Morphologie I.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 6,
    "titel": "Morphologie I",
-   "neu": true,
    "dateien": [
     "src/inhalt/fw1/v06.json",
     "material/fw1-v06.k.txt"
    ],
-   "grund": "21 Karten, 9 Fragen, 12 Aussagen, 0 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
+   "stufe": 2,
    "versuche": 3,
-   "zeit": "2026-11-17T09:45"
+   "zeit": "2026-12-01T13:37"
   },
   "1SgxkCWvqSlhmJ97tK-VKSf9SkdN0wnk1": {
    "name": "EV5_graphematik.pdf",
@@ -244,20 +243,19 @@
    "zeit": "2026-11-17T00:19"
   },
   "109fUuIoCqdokYL_MvgATeA8KoDHKGJ2s": {
-   "name": "Politische_Bildung.pdf",
-   "ort": "Eingang/BW-A Sb2",
+   "name": "06. Vorlesung – Politische Bildung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 6,
    "titel": "Politische Bildung",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb2/v06.json",
     "material/sb2-v06.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 12 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-17T12:33"
+   "zeit": "2026-12-01T13:37"
   },
   "1-KeOvf5zqwX796CaBIRLndE_oJn_qnVZ": {
    "name": "02. Übung – Aufgabenblatt.pdf",
@@ -513,20 +511,21 @@
    "zeit": "2026-11-18T18:24"
   },
   "184Gq-U7qwBrB71-iBcHHL2ZckbUVk1VD": {
-   "name": "06_Inklusion_Frey_251121.pdf",
-   "ort": "Eingang/BW-A Sb1",
+   "name": "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
    "ergebnis": "schon-da",
    "nr": 6,
    "titel": "Inklusion",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb1/v06.json",
     "material/sb1-v06.k.txt"
    ],
-   "grund": "andere Fassung (Prof. Frey), Vorlesung 6 kommt aus der Fassung WiSe 2026/27 von Prof. Hardy",
+   "neu": true,
+   "aufgefrischt": true,
+   "grund": "neue Fassung von Vorlesung 6 ins KI-Material",
    "stufe": 2,
    "versuche": 1,
-   "zeit": "2026-11-19T06:47"
+   "zeit": "2026-12-01T13:37"
   },
   "1NjTw5l7elXkU8GtYDrHOHdcGIYbvBCot": {
    "name": "06. Vorlesung – Lesesozialisation, Lesemotivation, Leseanimation und Vielleseverfahren (18.11.2026).pdf",
@@ -570,20 +569,19 @@
    "zeit": "2026-11-20T18:34"
   },
   "1hTi1TaROEgmrVE9rvpDZLFayc7_DHEZc": {
-   "name": "Sozialisation.pdf",
-   "ort": "Eingang/BW-A Sb2",
+   "name": "07. Vorlesung – Sozialisation.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 7,
    "titel": "Grundbegriffe: Sozialisation",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb2/v07.json",
     "material/sb2-v07.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-22T12:22"
+   "zeit": "2026-12-01T13:37"
   },
   "1KCjIuRvM8bRv7Cg9-_2kPrAtkcLKhTDQ": {
    "name": "05. Übung – Aufgabenblatt.pdf",
@@ -632,14 +630,14 @@
    "zeit": "2026-11-24T17:26"
   },
   "1RL6H_BCb-id7JZVapn5jtCgmN4QfwRnw": {
-   "name": "Neu_BWA_Erziehung (2).pdf",
-   "ort": "Eingang/BW-A Sb2",
+   "name": "08. Vorlesung – Erziehung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
    "ergebnis": "schon-da",
    "nr": 8,
-   "grund": "gleiche Folien wie Vorlesung 8",
+   "grund": "kein KI-Material zum Auffrischen",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-11-24T12:52"
+   "zeit": "2026-12-01T13:37"
   },
   "1Sj36qy3ryJcYGEiI2rkgow4atgfBjLz3": {
    "name": "Zwischenstandliste_Korrektur_Aufgabe 2_ohne Nachbesserungen.pdf",
