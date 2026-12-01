@@ -126,7 +126,8 @@ function viewAktiv() {
     h("header", { class: "kopf training-kopf" },
       h("div", { class: "zeile" }, h("input", { class: "titel-eingabe dehn", "data-k": "name", value: A.name, "aria-label": "Name des Trainings", oninput: (e) => { A.name = e.target.value; ls.set("kb-aktiv", A); } }),
         knopf("Fertig", () => { S.dialog = { art: "beenden" }; render(); }, "beenden", "klein gruen")),
-      h("p", { class: "leise klein" }, ic("uhr"), " ", h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - A.start) / 1000)), " · " + datumText(A.start, true))),
+      h("p", { class: "leise klein" }, ic("uhr"), " ", h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - A.start) / 1000)), " · " + datumText(A.start, true)),
+      mitKnopf(A, "aktiv")),
     A.uebungen.length ? A.uebungen.map((x, xi) => uebungKarte(x, xi)) : leer("Füge deine erste Übung hinzu."),
     knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: "training", gew: [] }; render(); }, "uebung-dazu", "zweit breit"),
     knopf("Training verwerfen", () => { S.dialog = { art: "verwerfen" }; render(); }, "verwerfen", "text-knopf rot breit"),
@@ -184,6 +185,32 @@ function satzZeile(x, xi, s, si) {
       h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, "aria-label": r === 0 ? "0, Versagen" : r === 4 ? "4 oder mehr" : String(r), onclick: () => reserveSetzen(xi, si, r) }, r === 0 ? [h("span", null, "0"), h("small", null, "Versagen")] : r === 4 ? "4+" : String(r))))) : null);
 }
 
+/* Mit wem trainiert (ab 3.11, Fabians Wunsch „eintragen, dass man mit einem Kollegen trainiert hat“): tr.mit = Liste von Namen */
+const mitText = (mit) => mit.length > 2 ? mit.slice(0, -1).join(", ") + " und " + mit[mit.length - 1] : mit.join(" und ");
+function mitKnopf(tr, id) {
+  const mit = tr.mit || [];
+  return h("button", { type: "button", class: "text-knopf mit-knopf", "data-k": "mit", onclick: () => { S.dialog = { art: "mit", id, fokus: !mit.length, zurueck: S.dialog || undefined }; render(); } },
+    ic("leute"), " ", mit.length ? "Mit " + mitText(mit) : "Mit wem trainiert?");
+}
+// Vorschläge: frühere Trainingspartner (häufigste zuerst), dann Freunde aus dem Kraftbuch
+function mitVorschlaege() {
+  const zahlen = {};
+  for (const tr of trainingsNeu()) for (const n of tr.mit || []) zahlen[n] = (zahlen[n] || 0) + 1;
+  const frueher = Object.keys(zahlen).sort((a, b) => zahlen[b] - zahlen[a]);
+  const freunde = ((S.freunde || {}).liste || []).map((x) => String(x.name || "").trim().split(/\s+/)[0]).filter(Boolean);
+  return [...new Set([...frueher, ...freunde])];
+}
+function mitSpeichern(tr) {
+  if (tr === S.aktiv) sichern(); else { tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); }
+  render();
+}
+function mitDazu(tr, name) {
+  name = String(name || "").trim().replace(/\s+/g, " ").slice(0, 30); if (!name) return;
+  tr.mit = tr.mit || []; if (!tr.mit.some((m) => m.toLowerCase() === name.toLowerCase())) tr.mit.push(name);
+  mitSpeichern(tr);
+}
+function mitWeg(tr, name) { tr.mit = (tr.mit || []).filter((m) => m !== name); if (!tr.mit.length) delete tr.mit; mitSpeichern(tr); }
+
 /* Verlauf */
 function viewVerlauf() {
   const alle = trainingsNeu(); let monat = "";
@@ -193,7 +220,7 @@ function viewVerlauf() {
       const rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
       return [kopf, h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
         h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), h("span", { class: "klein leise" }, datumText(tr.start, true))),
-        h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
+        h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), (tr.mit || []).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(tr.mit)) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
         h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + kgText(b.kg) + " × " + b.wdh) : null); })))];
     }) : leer("Hier stehen deine Trainings, sobald du eins beendet hast.")];
 }
@@ -201,7 +228,7 @@ const besterSatz = (x) => x.saetze.filter(zaehlt).sort((a, b) => e1rm(b.kg, b.wd
 function viewTraining() {
   const tr = S.db.trainings[S.para.id]; if (!tr || tr.weg) return viewVerlauf();
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("verlauf") }, ic("links"), "Verlauf"),
-      h("h1", null, tr.name), h("p", { class: "leise" }, datumText(tr.start, true) + " · " + dauerText(tr.ende - tr.start) + " · " + kgText(volumen(tr)) + " kg bewegt")),
+      h("h1", null, tr.name), h("p", { class: "leise" }, datumText(tr.start, true) + " · " + dauerText(tr.ende - tr.start) + " · " + kgText(volumen(tr)) + " kg bewegt"), mitKnopf(tr, tr.id)),
     tr.uebungen.map((x) => h("article", { class: "karte" }, h("h3", null, uebung(x.u).name),
       h("ol", { class: "satzliste" }, x.saetze.map((s) => h("li", { class: s.art === "w" ? "leise" : "" }, h("span", { class: "zahl" }, kgText(s.kg) + " kg × " + s.wdh), s.art !== "n" ? " · " + ART_NAME[s.art] : null, s.rekord ? h("span", { class: "gold" }, " · Rekord") : null))))),
     h("div", { class: "stapel" }, knopf("Nochmal so trainieren", () => starteTraining({ id: null, name: tr.name, uebungen: tr.uebungen.map((x) => ({ u: x.u, saetze: x.saetze.length, ziel: x.ziel, pause: x.pause })) }), "nochmal", "haupt breit"),
@@ -428,7 +455,7 @@ function wochenSaetze() {
 
 /* Dialoge */
 function dialog() {
-  const D = S.dialog, zu = () => { S.dialog = null; render(); };
+  const D = S.dialog, zu = () => { S.dialog = D.zurueck || null; render(); };
   let inhalt;
   if (D.art === "wahl") {
     const liste = h("div", { class: "wahl-liste", "data-k": "wahl-liste" });
@@ -463,6 +490,7 @@ function dialog() {
     inhalt = [h("div", { class: "fertig-kopf" }, ic("pokal"), h("h2", null, rek.length ? "Stark, neue Rekorde!" : "Stark gemacht!")),
       h("div", { class: "werte gross-werte" }, h("span", null, h("strong", { class: "zahl" }, dauerText(tr.ende - tr.start)), "Dauer"), h("span", null, h("strong", { class: "zahl" }, kgText(volumen(tr))), "kg bewegt"),
         h("span", null, h("strong", { class: "zahl" }, tr.uebungen.reduce((a, x) => a + x.saetze.length, 0)), "Sätze")),
+      h("div", { class: "mitte" }, mitKnopf(tr, tr.id)),
       rek.length ? h("p", { class: "gold" }, ic("pokal"), " Rekorde: " + [...new Set(rek)].join(", ")) : null,
       h("div", { class: "stapel eng", "data-k": "rueckmeldung" }, h("p", { class: "klein leise" }, "Im Vergleich zum letzten Mal (bester Satz, geschätztes Maximum)"),
         trainingRueckmeldung(tr).map((r, i) => h("div", { class: "rueck-zeile stapel eng", "data-k": "rueck-" + i },
@@ -488,6 +516,15 @@ function dialog() {
       h("div", { class: "segment", role: "group", "aria-label": "Pause" }, [60, 90, 120, 180, 240].map((s) => h("button", { type: "button", "aria-pressed": pauseVon(x) === s ? "true" : "false", onclick: () => { x.pause = s; sichern(); render(); } }, uhr(s)))),
       knopf("Nach oben", () => { uebungSchieben(D.xi, -1); S.dialog = null; render(); }, "ue-hoch", "zweit breit"), knopf("Nach unten", () => { uebungSchieben(D.xi, 1); S.dialog = null; render(); }, "ue-runter", "zweit breit"),
       knopf("Übung entfernen", () => { uebungWeg(D.xi); S.dialog = null; render(); }, "ue-weg", "rot breit"), knopf("Schließen", zu, "ue-zu", "text-knopf breit")];
+  } else if (D.art === "mit") {
+    const tr = D.id === "aktiv" ? S.aktiv : S.db.trainings[D.id]; if (!tr) { S.dialog = null; return null; } // eslint-disable-line
+    const mit = tr.mit || [], vorschlaege = mitVorschlaege().filter((n) => !mit.some((m) => m.toLowerCase() === n.toLowerCase())).slice(0, 12);
+    const feld = h("input", { class: "suche dehn", "data-k": "mit-name", placeholder: "Name, zum Beispiel Tim", maxlength: "30", enterkeyhint: "done", onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); mitDazu(tr, feld.value); } } });
+    inhalt = [h("h2", null, "Mit wem hast du trainiert?"),
+      mit.length ? h("div", { class: "chips", "data-k": "mit-liste" }, mit.map((n) => h("button", { type: "button", "aria-pressed": "true", "aria-label": n + " entfernen", "data-k": "mit-weg-" + n, onclick: () => mitWeg(tr, n) }, n, " ", ic("x")))) : h("p", { class: "klein leise" }, "Noch niemand eingetragen, also allein."),
+      h("div", { class: "zeile" }, feld, knopf("Dazu", () => mitDazu(tr, feld.value), "mit-dazu", "zweit")),
+      vorschlaege.length ? [h("p", { class: "klein leise" }, "Freunde und Trainingspartner"), h("div", { class: "chips", "data-k": "mit-vorschlaege" }, vorschlaege.map((n) => h("button", { type: "button", "aria-pressed": "false", "data-k": "mit-vor-" + n, onclick: () => mitDazu(tr, n) }, ic("plus"), " ", n)))] : null,
+      knopf("Fertig", zu, "mit-zu", "haupt breit")];
   } else if (D.art === "neu-uebung") {
     inhalt = [h("h2", null, "Eigene Übung"), h("input", { class: "suche", "data-k": "neu-name", placeholder: "Name, zum Beispiel Schrägbank-Butterfly", oninput: (e) => { D.name = e.target.value; } }),
       h("p", { class: "klein leise" }, "Muskelgruppe"), h("div", { class: "chips" }, GRUPPEN.map((g) => h("button", { type: "button", "aria-pressed": D.gruppe === g ? "true" : "false", onclick: () => { D.gruppe = g; render(); } }, g))),
@@ -496,6 +533,7 @@ function dialog() {
       knopf("Abbrechen", zu, "neu-zu", "zweit breit")];
   }
   const el = h("div", { class: "dialog-hg", onclick: (e) => { if (e.target === el && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
+  if (D.art === "mit" && D.fokus) { D.fokus = false; setTimeout(() => { const i = el.querySelector("[data-k=mit-name]"); if (i) i.focus(); }); }
   if (D.art === "neu-uebung" && D.name) setTimeout(() => { const i = el.querySelector("[data-k=neu-name]"); if (i) i.value = D.name; });
   return el;
 }
@@ -510,7 +548,7 @@ function scheibenBild(sch) {
 const ICONS = {
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
   punkte: "M5 12h.01M12 12h.01M19 12h.01", griff: "M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
-  pfeil: "M5 19L19 5M10 5h9v9", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
+  pfeil: "M5 19L19 5M10 5h9v9", leute: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
 };
 function ic(name) {
   const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");

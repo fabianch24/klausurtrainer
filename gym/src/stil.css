@@ -381,3 +381,7 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .plan-ue-name { justify-content: flex-start; }
 /* KI-Rückmeldung zum Plan (ab 3.10) */
 .ki-plan-liste { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; }
+/* Mit wem trainiert (ab 3.11) */
+.mit-knopf { padding-left: 0; min-height: 36px; font-size: 15px; align-self: flex-start; display: flex; margin-right: auto; }
+.mitte .mit-knopf { padding-left: 6px; margin: 0 auto; }
+[data-k=mit-liste] { flex-wrap: wrap; }

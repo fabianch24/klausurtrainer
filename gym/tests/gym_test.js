@@ -86,7 +86,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('timer-plus')); await p.click(k('timer-weg'));
     ok(!(await p.$(k('timer'))), 'Pause lässt sich verlängern und überspringen');
     ok((await layout(p)).length === 0, '390 px hell: Training passt in die Breite ' + JSON.stringify(await layout(p)));
+    // Mit wem trainiert (3.11)
+    await p.click(k('mit')); await p.fill(k('mit-name'), 'Tim'); await p.press(k('mit-name'), 'Enter');
+    await p.fill(k('mit-name'), ' tim '); await p.click(k('mit-dazu'));
+    ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '["Tim"]' && (await layout(p)).length === 0, 'Trainingspartner eingetragen, doppelt wird ignoriert');
+    await p.click(k('mit-zu')); ok(/Mit Tim/.test(await p.textContent(k('mit'))), 'Kopf des Trainings zeigt „Mit Tim“');
     await beenden(p);
+    ok(/Mit Tim/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung zeigt den Trainingspartner');
+    await p.click(k('dialog-fertig') + ' ' + k('mit')); await p.fill(k('mit-name'), 'Lena'); await p.click(k('mit-dazu')); await p.click(k('mit-zu'));
+    ok(!!(await p.$(k('dialog-fertig'))) && /Tim und Lena/.test(await p.textContent(k('dialog-fertig'))), 'Partner in der Zusammenfassung ergänzt, Zusammenfassung bleibt offen');
     ok(/1\.440/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung: 1.440 kg bewegt');
     await p.click(k('fertig-zu'));
     // zweites Training: Empfehlung und Rekord
@@ -113,8 +121,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/80,5/.test(await p.textContent(k('gewicht-trend'))), 'Körpergewicht eingetragen, geglätteter Wert erscheint');
     await p.click(k('fs-verlauf'));
     ok(await p.locator('.verlauf-karte').count() === 2, 'Verlauf zeigt beide Trainings');
+    ok(/mit Tim und Lena/.test(await p.textContent('main')), 'Verlauf zeigt „mit Tim und Lena“');
     await p.click('.verlauf-karte'); await p.waitForSelector(k('nochmal'));
     ok(/62,5 kg × 8/.test(await p.textContent('main')) && !/Hammercurls/.test(await p.textContent('main')), 'Training im Verlauf: nur abgehakte Sätze');
+    await p.click(k('mit')); ok(await p.locator('[data-k^="mit-weg-"]').count() === 0 && await p.locator('[data-k="mit-vor-Tim"]').count() === 1, 'Neues Training: früherer Partner Tim als Vorschlag');
+    await p.click(k('mit-vor-Tim')); await p.click(k('mit-zu'));
+    ok(await p.evaluate(() => Object.values(window.__kb.S.db.trainings).filter((t) => (t.mit || []).includes('Tim')).length === 2), 'Partner nachträglich im Verlauf eingetragen');
     await p.click(k('tab-uebungen')); await p.click(k('uebung-bankdruecken'));
     ok(!!(await p.$('svg.kurve')) && /62,5/.test(await p.textContent('.rekorde')), 'Übung zeigt Rekorde und Kurve');
     ok(/Brust/.test(await p.textContent(k('muskeln'))) && /Trizeps hilft mit/.test(await p.textContent(k('muskeln'))), 'Übung zeigt Haupt- und Hilfsmuskeln');
@@ -205,6 +217,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('vorlage-start-start-pull')); await satz(p, 0, 0, '120', '5'); await pruef('Training mit Pause');
     await p.click(k('ue-menue-0')); await pruef('Übungsmenü'); await p.click(k('ue-zu'));
     await p.click(k('uebung-dazu')); await pruef('Übungen wählen'); await p.click(k('dialog-zu'));
+    await p.click(k('mit')); await p.fill(k('mit-name'), 'Maximilian Mustermann'); await p.click(k('mit-dazu')); await p.click(k('mit-dazu')); await pruef('Mit wem trainiert'); await p.click(k('mit-zu'));
     await beenden(p); await pruef('Zusammenfassung'); await p.click(k('fertig-zu'));
     await p.click(k('tab-fortschritt')); await pruef('Fortschritt'); await p.click(k('fs-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
     await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
