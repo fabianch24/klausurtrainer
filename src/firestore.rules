@@ -1,5 +1,5 @@
 rules_version = '2';
-// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 28.11.2026, neu: gym für die Freunde im Kraftbuch).
+// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 01.12.2026, neu: zus im gym-Dokument für gemeinsame Trainings im Kraftbuch).
 // Einfügen: Firebase-Konsole › prufungstrainer › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -60,7 +60,7 @@ service cloud.firestore {
       allow delete: if ich(uid);
     }
     function gymOk(d) {
-      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 't'])
+      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'])
         && d.keys().hasAll(['name', 't'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 24
         && (!('woche' in d) || (d.woche is int && d.woche >= 0 && d.woche <= 50))
@@ -68,6 +68,7 @@ service cloud.firestore {
         && (!('serie' in d) || (d.serie is int && d.serie >= 0 && d.serie <= 1000))
         && (!('letztes' in d) || (d.letztes is map && d.letztes.keys().hasOnly(['d', 'n'])))
         && (!('rek' in d) || (d.rek is list && d.rek.size() <= 5))
+        && (!('zus' in d) || (d.zus is list && d.zus.size() <= 10))
         && d.t is int;
     }
 

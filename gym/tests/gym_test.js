@@ -253,7 +253,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => {
       const K = window.__kb, heute = new Date(), d = heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0');
       const DB = window.__fsDB = { 'freundschaften/ichUid12345_leaUid123456': { von: 'ichUid12345', an: 'leaUid123456', t: 1 }, 'freundschaften/tomUid1234567_ichUid12345': { von: 'tomUid1234567', an: 'ichUid12345', t: 1 },
-        'gym/leaUid123456': { name: 'Lea', woche: 3, saetze: 54, serie: 4, letztes: { d, n: 'Push' }, rek: [{ u: 'Bankdrücken', w: '60 kg × 8' }], t: 1 }, 'profile/tomUid1234567': { name: 'Tom', level: 1, xp: 0, t: 1 },
+        'gym/leaUid123456': { name: 'Lea', woche: 3, saetze: 54, serie: 4, letztes: { d, n: 'Push' }, rek: [{ u: 'Bankdrücken', w: '60 kg × 8' }], zus: [{ u: 'ichUid12345', d, n: 'Beine' }, { u: 'tomUid1234567', d, n: 'Beine' }], t: 1 }, 'profile/tomUid1234567': { name: 'Tom', level: 1, xp: 0, t: 1 },
         'gym/fremdUid1234': { name: 'Fremd', woche: 9, t: 1 } };
       window.__regeln = true;
       const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
@@ -271,9 +271,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForSelector(k('freund-leaUid123456'));
     const lea = await p.textContent(k('freund-leaUid123456')), tom = await p.textContent(k('freund-tomUid1234567'));
     ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea), 'Freunde: Wochenstand von Lea (Trainings, Sätze, Serie, zuletzt, Rekord)');
+    ok(/Lea hat mit dir trainiert: Beine am/.test(lea) && !/2 Mal/.test(lea), 'Freunde: Lea hat mich als Trainingspartner eingetragen');
     ok(/Tom/.test(tom) && /Noch kein Wochenstand/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
-    ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
+    ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
     // Freund als Trainingspartner auswählen (3.11.1)
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8');
     await p.click(k('mit')); await p.waitForSelector(k('mit-freund-leaUid123456'));
@@ -281,8 +282,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('mit-freund-leaUid123456'));
     ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '[{"n":"Lea","uid":"leaUid123456"}]' && await p.getAttribute(k('mit-freund-leaUid123456'), 'aria-pressed') === 'true', 'Freundin Lea als Trainingspartnerin ausgewählt (mit Kennung)');
     await p.click(k('mit-zu')); await beenden(p); await p.click(k('fertig-zu'));
-    await p.evaluate(() => window.__kb.zeige('fortschritt', { teil: 'freunde' })); await p.waitForSelector(k('zusammen-leaUid123456'));
+    await p.evaluate(() => { window.__kb.S.freunde = null; window.__kb.zeige('fortschritt', { teil: 'freunde' }); }); await p.waitForSelector(k('zusammen-leaUid123456'));
     ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Freunde-Karte: „Zusammen trainiert: 1 Mal“');
+    await p.waitForFunction(() => ((window.__fsDB['gym/ichUid12345'] || {}).zus || []).some((z) => z.u === 'leaUid123456'));
+    ok(true, 'Eigener Wochenstand enthält das gemeinsame Training mit Lea (zus)');
     await p.evaluate(() => { location.hash = '#freund-neuUid1234567'; window.__kb.einladungAusAdresse(); });
     await p.waitForFunction(() => !!window.__fsDB['freundschaften/ichUid12345_neuUid1234567']);
     ok(!/#freund-/.test(await p.evaluate(() => location.hash)), 'Einladungslink verbindet und verschwindet aus der Adresse');

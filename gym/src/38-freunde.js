@@ -15,7 +15,10 @@ function gymStand() {
   for (let w = woche.length ? 0 : 1; w < 520; w++) { const von = montag(ab - w * 7 * TAG).setHours(0, 0, 0, 0), bis = montag(ab - (w - 1) * 7 * TAG).setHours(0, 0, 0, 0); if (alle.some((tr) => tr.start >= von && tr.start < bis)) serie++; else break; }
   const l = alle[0], d = l ? new Date(l.start) : null;
   const rek = alle.filter((tr) => tr.start >= jetzt() - 14 * TAG).flatMap((tr) => tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord && zaehlt(s)).map((s) => ({ u: String(uebung(x.u).name).slice(0, 40), w: kgText(s.kg) + " kg × " + s.wdh })))).slice(0, 5);
-  return { name: meinName(), woche: woche.length, saetze: Math.min(saetze, 2000), serie, letztes: l ? { d: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"), n: String(l.name || "Training").slice(0, 40) } : { d: "", n: "" }, rek, t: jetzt() };
+  // Gemeinsame Trainings der letzten 30 Tage (ab 3.12): Freunde sehen, dass man sie eingetragen hat
+  const tagVon = (t) => { const x = new Date(t); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
+  const zus = alle.filter((tr) => tr.start >= jetzt() - 30 * TAG).flatMap((tr) => mitListe(tr).filter((m) => m.uid).map((m) => ({ u: String(m.uid).slice(0, 40), d: tagVon(tr.start), n: String(tr.name || "Training").slice(0, 40) }))).slice(0, 10);
+  return { name: meinName(), woche: woche.length, saetze: Math.min(saetze, 2000), serie, letztes: l ? { d: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"), n: String(l.name || "Training").slice(0, 40) } : { d: "", n: "" }, rek, ...(zus.length ? { zus } : {}), t: jetzt() };
 }
 // Eigenen Wochenstand ablegen (nach jedem Abgleich), nur wenn sich etwas geändert hat
 async function gymVeroeffentlichen() {
@@ -77,6 +80,12 @@ async function einladen() {
   try { await navigator.clipboard.writeText(text); S.hinweis = "Link kopiert. Schick ihn deinem Freund."; } catch (e) { S.hinweis = link; }
   render();
 }
+// Hat dieser Freund mich als Trainingspartner eingetragen? (aus seinem Wochenstand, ab 3.12)
+function mitMirText(x) {
+  const ich = S.nutzer && S.nutzer.uid, l = (x.zus || []).filter((z) => z.u === ich); if (!l.length) return null;
+  const z = l[0], d = new Date(z.d + "T12:00:00");
+  return h("p", { class: "klein", "data-k": "mitmir-" + x.uid }, ic("leute"), " " + (x.name || "Freund") + " hat mit dir trainiert: " + z.n + " am " + datumText(d.getTime()) + (l.length > 1 ? " (" + l.length + " Mal in 30 Tagen)" : ""));
+}
 function viewFreunde() {
   if (!S.nutzer) return [h("section", { class: "karte stapel", "data-k": "freunde-anmelden" }, h("h2", null, "Freunde"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du, wie oft deine Freunde trainieren, und sie sehen deinen Wochenstand."),
@@ -94,6 +103,7 @@ function viewFreunde() {
       : [h("div", { class: "freund-zahlen" }, [[x.woche || 0, x.woche === 1 ? "Training" : "Trainings"], [x.saetze || 0, "Sätze"], [x.serie || 0, x.serie === 1 ? "Woche in Folge" : "Wochen in Folge"]]
           .map(([z, t]) => h("span", null, h("strong", { class: "zahl" }, String(z)), h("small", null, t)))),
         tag(x) ? h("p", { class: "klein leise" }, "Zuletzt: " + tag(x)) : null,
+        !mein ? mitMirText(x) : null,
         !mein && zusammenMit(x.uid) ? h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + zusammenMit(x.uid).zahl + " Mal, zuletzt " + datumText(zusammenMit(x.uid).zuletzt)) : null,
         (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null]);
   return [S.gymRegeln === false ? h("p", { class: "karte klein", "data-k": "freunde-regeln" }, "Die Freunde-Funktion wird gerade eingerichtet. Sobald sie freigeschaltet ist, erscheinen hier eure Wochenstände.") : null,
