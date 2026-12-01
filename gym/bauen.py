@@ -31,6 +31,45 @@ def symbol(groesse):
 REPDB = "https://raw.githubusercontent.com/RepDB/exercise-dataset/f12da458a90f353a86c953f204304d5a8bd98275/"  # fester Stand, Lizenz in werkzeug/katalog.py
 
 
+GRUND = (219, 241, 253)  # einheitlicher Hintergrund aller Übungsbilder (Mittel der RepDB-Hintergründe)
+
+
+def vereinheitlichen(pfade, uid, aus):
+    # Fabians Wunsch (Guide): Übungsbilder sauberer und einheitlicher. Alle RepDB-Bilder bekommen denselben Hintergrund, die Figur
+    # steht mittig und füllt das Bild ähnlich stark, Start und Ende haben denselben Ausschnitt (kein Springen beim Wechsel). Ausgabe 4:3 wie in der App.
+    from PIL import ImageChops, ImageFilter
+    bilder, masken = [], []
+    for pfad in pfade:
+        b = Image.open(pfad).convert("RGB")
+        ecken = [b.getpixel(xy) for xy in ((2, 2), (b.width - 3, 2), (2, b.height - 3), (b.width - 3, b.height - 3), (b.width // 2, 2))]
+        grund = tuple(sorted(e[k] for e in ecken)[2] for k in range(3))  # Median der Ränder
+        abstand = ImageChops.difference(b, Image.new("RGB", b.size, grund)).split()
+        abstand = ImageChops.lighter(ImageChops.lighter(abstand[0], abstand[1]), abstand[2])
+        deckung = abstand.point(lambda d: 0 if d <= 8 else 255 if d >= 18 else (d - 8) * 25)  # weicher Übergang statt harter Kante
+        verschoben = Image.merge("RGB", [kanal.point(lambda v, o=GRUND[k] - grund[k]: max(0, min(255, v + o))) for k, kanal in enumerate(b.split())])
+        bilder.append(Image.composite(verschoben, Image.new("RGB", b.size, GRUND), deckung))
+        masken.append(deckung.point(lambda v: 255 if v > 200 else 0).filter(ImageFilter.MinFilter(5)))  # Rauschen entfernen
+    w, hh = bilder[0].size
+    kaesten = [m.getbbox() for m in masken if m.getbbox()]
+    if kaesten:
+        l, o, r, u = min(k[0] for k in kaesten), min(k[1] for k in kaesten), max(k[2] for k in kaesten), max(k[3] for k in kaesten)
+    else:
+        l, o, r, u = 0, 0, w, hh
+    bw = max((r - l) * 1.16, (u - o) * 1.16 * 4 / 3, 640 / 1.8)  # 8 % Rand je Seite, Format 4:3, höchstens 1,8-fach vergrößert
+    bh = bw * 3 / 4
+    mx, my = (l + r) / 2, (o + u) / 2
+    box = (round(mx - bw / 2), round(my - bh / 2), round(mx + bw / 2), round(my + bh / 2))
+    for n, b in enumerate(bilder):
+        flaeche = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), GRUND)
+        flaeche.paste(b, (-box[0], -box[1]))
+        flaeche.resize((640, 480), Image.LANCZOS).save(os.path.join(aus, f"{uid}-{n}.webp"), "WEBP", quality=82, method=5)
+        if n == 0:
+            s = max(r - l, u - o) * 1.12
+            k = (round(mx - s / 2), round(my - s / 2), round(mx + s / 2), round(my + s / 2))
+            vorschau = Image.new("RGB", (k[2] - k[0], k[3] - k[1]), GRUND); vorschau.paste(b, (-k[0], -k[1]))
+            vorschau.resize((112, 112), Image.LANCZOS).save(os.path.join(aus, uid + "-k.webp"), "WEBP", quality=72, method=5)
+
+
 EXTRA = {  # Fabians Wunsch 27.11.: Skullcrusher mit SZ-Stange auf der Schrägbank (Bild: liegendes Trizepsdrücken mit SZ-Stange)
     "sz-schraeg-skull": ("ez-bar-lying-tricep-extension", ["Stelle die Schrägbank auf etwa 30 Grad und leg dich mit den Füßen fest am Boden darauf.",
         "Halte die SZ-Stange mit schulterbreitem Griff über der Brust, die Oberarme zeigen leicht nach hinten.", "Beuge nur die Ellbogen und senke die Stange kontrolliert Richtung Stirn oder knapp dahinter.",
@@ -63,24 +102,24 @@ def repdb():
     with ThreadPoolExecutor(16) as ex: ergebnisse = list(ex.map(hole, auftraege))
     aus, da = os.path.join(ZIEL, "abb"), {}
     os.makedirs(aus, exist_ok=True)
+    gruppen = {}
     for (uid, rid, teil), pfad in ergebnisse:
         if not pfad: continue
         try:
             with Image.open(pfad) as b: b.verify()
-            b = Image.open(pfad)
-            if not (100 <= b.width <= 4000 and 100 <= b.height <= 4000): raise ValueError("unpassende Größe")
-            n = 1 if teil == "peak" else 0
-            if n == 0: ImageOps.fit(b.convert("RGB"), (112, 112), Image.LANCZOS).save(os.path.join(aus, uid + "-k.webp"), "WEBP", quality=72, method=5)
-            shutil.copy(pfad, os.path.join(aus, f"{uid}-{n}.webp"))
-            da[uid] = max(da.get(uid, 0), 2 if n else 1)
+            with Image.open(pfad) as b:
+                if not (100 <= b.width <= 4000 and 100 <= b.height <= 4000): raise ValueError("unpassende Größe")
+            gruppen.setdefault(uid, {})[1 if teil == "peak" else 0] = pfad
         except Exception as e:
             print("Bild unbrauchbar:", rid, teil, e)
+    for uid, teile in gruppen.items():
+        if 0 not in teile: continue
+        reihe = [teile[n] for n in sorted(teile)]
+        vereinheitlichen(reihe, uid, aus)
+        da[uid] = len(reihe)
     # Eigene Übungen ohne RepDB-Eintrag: Bild der ähnlichsten RepDB-Übung (gleicher Zeichenstil) und eine kurze Anleitung
     for uid, (rid, schritte, tipps) in EXTRA.items():
-        for n, teil in ((0, "start"), (1, "peak")):
-            pfad = laden(REPDB + "images/flat/" + rid + "-" + teil + ".webp", os.path.join(cache, "bilder", rid + "-" + teil + ".webp"))
-            if n == 0: ImageOps.fit(Image.open(pfad).convert("RGB"), (112, 112), Image.LANCZOS).save(os.path.join(aus, uid + "-k.webp"), "WEBP", quality=72, method=5)
-            shutil.copy(pfad, os.path.join(aus, f"{uid}-{n}.webp"))
+        vereinheitlichen([laden(REPDB + "images/flat/" + rid + "-" + teil + ".webp", os.path.join(cache, "bilder", rid + "-" + teil + ".webp")) for teil in ("start", "peak")], uid, aus)
         da[uid] = 2
         json.dump([schritte, tipps], open(os.path.join(ZIEL, "anleitung", uid + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("RepDB:", len(zeilen), "Übungen,", len(da), "mit Bild")
