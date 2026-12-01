@@ -18,7 +18,7 @@ export const MIN_TEXT = 120; // Folien mit weniger Zeichen (Bild, Titel, Leerfol
 const SYSTEM = `Du schreibst für eine Lehramtsstudentin oder einen Lehramtsstudenten eine Mitlese-Hilfe zu Vorlesungsfolien.
 Damit soll man der Vorlesung in einer App folgen können, ohne die Folien zu öffnen. Schreibe auf Deutsch.
 Regeln:
-- Für JEDE Folie ein Eintrag, in der Reihenfolge der Folien. Nur direkt aufeinanderfolgende Folien mit demselben Thema dürfen in einem Eintrag stehen (von bis).
+- Für JEDE Folie ein eigener Eintrag, in der Reihenfolge der Folien. Nur Folien, die fast denselben Text haben (schrittweise aufgebaute Folie), dürfen in einem Eintrag stehen (von bis).
 - titel: der Titel der Folie, kurz (höchstens 70 Zeichen).
 - punkte: 1 bis 4 knappe Stichpunkte mit dem Inhalt der Folie (je höchstens 200 Zeichen). Nur was auf der Folie steht, nichts ergänzen, nichts bewerten.
   Fachbegriffe, Namen und Jahreszahlen der Folie übernehmen, Fachbegriffe mit **fett** markieren. Keine Abkürzungen erfinden.
@@ -47,6 +47,8 @@ export function saeubern(roh, folien, von, bis) {
     let a = Math.round(Number(x.von)), b = Math.round(Number(x.bis || x.von));
     if (!(a >= von && a <= bis)) continue; if (!(b >= a)) b = a; b = Math.min(b, bis, a + 5);
     if (teile.length && a <= teile[teile.length - 1].bis) continue; // Überschneidung oder falsche Reihenfolge
+    // Zusammenfassen nur bei fast gleichem Folientext (schrittweise aufgebaut, ab 5.56.1): sonst bleibt nur die erste Folie, die anderen gelten als fehlend
+    while (b > a && belegt(folien[b], folien[a]) < 0.6) b--;
     const text = Array.from({ length: b - a + 3 }, (_, i) => folien[a - 1 + i] || "").join("\n"); // Nachbarfolien zählen mit
     const titel = flach(x.titel).replace(/\*\*/g, "").slice(0, 80) || flach(folien[a]).split(" ").slice(0, 8).join(" ");
     const punkte = (Array.isArray(x.punkte) ? x.punkte : []).map((p) => flach(p).replace(/^[-•*]\s+/, "")).filter((p) => p.length >= 3 && p.length <= 260 && belegt(p, text) >= 0.5).slice(0, 4);
@@ -83,6 +85,7 @@ export async function mitlesenBauen(K, folien) {
   return { teile: alle, modell };
 }
 
+export const ART = 2; // Stand des Verfahrens: ältere Listen werden neu gebaut
 export const hashVon = (text) => crypto.createHash("sha256").update(text).digest("hex").slice(0, 16);
 // Welche Vorlesungen brauchen eine (neue) Mitlese-Liste: neu oder Folientext geändert
 export function offen(wurzel) {
@@ -91,7 +94,7 @@ export function offen(wurzel) {
     const nr = Number(datei.match(/-v(\d+)\./)[1]), text = fs.readFileSync(path.join(wurzel, "material", datei), "utf8");
     const ziel = path.join(wurzel, "src", "inhalt", fach, "mitlesen", `v${String(nr).padStart(2, "0")}.json`);
     let alt = null; try { alt = JSON.parse(fs.readFileSync(ziel, "utf8")); } catch (e) {}
-    if (!alt || alt.quelle !== hashVon(text)) liste.push({ fach, nr, text, ziel });
+    if (!alt || alt.quelle !== hashVon(text) || alt.art !== ART) liste.push({ fach, nr, text, ziel });
   }
   return liste;
 }
@@ -103,7 +106,7 @@ export async function lauf(K, { max = 4, minuten = 20 } = {}) {
     try {
       const folien = folienAus(x.text), { teile, modell } = await mitlesenBauen(K, folien);
       fs.mkdirSync(path.dirname(x.ziel), { recursive: true });
-      fs.writeFileSync(x.ziel, JSON.stringify({ quelle: hashVon(x.text), folien: Object.keys(folien).length, erstellt: new Date().toISOString().slice(0, 10), modell, teile }, null, 1) + "\n");
+      fs.writeFileSync(x.ziel, JSON.stringify({ quelle: hashVon(x.text), art: ART, folien: Object.keys(folien).length, erstellt: new Date().toISOString().slice(0, 10), modell, teile }, null, 1) + "\n");
       fertig.push(x.fach + " Vorlesung " + x.nr); K.log("fertig:", x.fach, x.nr, teile.length, "Einträge,", modell);
     } catch (e) { K.log("übersprungen:", x.fach, x.nr, e.message); }
   }
