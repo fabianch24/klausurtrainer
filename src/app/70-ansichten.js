@@ -6,7 +6,8 @@ const ansichtKey = (a) => JSON.stringify(a || {});
 const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
   const vorher = S.ansicht || {};
-  if (!S.lektion) bildlaufMerken();
+  if (!S.lektion && !S.ergebnis && !S.bildlaufAus) bildlaufMerken(); // während und nach einer Lektion gilt der Stand vom Start der Lektion
+  S.bildlaufAus = false;
   S.ansicht = { name, ...(extra || {}) }; ls.set("kt-ansicht5", S.ansicht);
   S.ergebnis = null; S.offen = {};
   // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.

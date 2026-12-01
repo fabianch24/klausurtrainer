@@ -36,7 +36,7 @@ function starteLektion(cfg) { // cfg: { pid, titel, art, schritte, key?, danach?
   if (!cfg.schritte.length) return;
   S.lektion = { ...cfg, queue: cfg.schritte, gesamt: cfg.schritte.reduce((a, x) => a + (x.typ === "k" ? x.ziel : 1), 0), fort: 0,
     xp: 0, richtig: 0, versuche: 0, fehler: 0, lauf: 0, k: 0, start: jetzt(), fb: null, mods: new Set(), fragtZu: false, vorher: lage() };
-  S.ergebnis = null; ls.set("kt-pid", cfg.pid); bildlaufMerken(); // ab 5.56: nach der Lektion zurück an dieselbe Stelle im Pfad
+  S.ergebnis = null; ls.set("kt-pid", cfg.pid); bildlaufMerken(); S.bildlaufAus = true; // ab 5.56: nach der Lektion zurück an dieselbe Stelle im Pfad
   wechsel(() => { render(); window.scrollTo(0, 0); });
 }
 function startePfadLektion(p, E, l) {
