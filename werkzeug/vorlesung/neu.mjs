@@ -691,13 +691,15 @@ export async function lauf(K) {
 export function rot(wurzel) {
   const lauf = JSON.parse(fs.readFileSync(path.join(wurzel, "vorlesungen", "letzter-lauf.json"), "utf8"));
   const zp = path.join(wurzel, "vorlesungen", "verarbeitet.json"), z = JSON.parse(fs.readFileSync(zp, "utf8"));
+  let zahl = 0;
   for (const x of lauf.neu) {
     if (x.ergebnis === "nachgeprueft" || x.ergebnis === "aufgefrischt") continue; // nur Abschnitte weggelassen oder neuer Folientext, nichts zu verwerfen
+    zahl++;
     for (const f of x.dateien || []) fs.rmSync(path.join(wurzel, f), { force: true });
     const alt = z.dateien[x.id] || {}; z.dateien[x.id] = { ...alt, ergebnis: "fehler", grund: "Prüfungen der App waren rot", versuche: (alt.versuche || 0) + 1 };
   }
   fs.writeFileSync(zp, JSON.stringify(z, null, 1) + "\n");
-  return lauf.neu.length;
+  return zahl;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
