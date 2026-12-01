@@ -642,6 +642,8 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
     "Trainingsplan: Rückmeldung mit Studien als Grundlage, Belege aufgelöst, Plan als Text (5.55)");
   await ruf(w, { was: "trainingsplan", plan });
   ok(studienAbrufe === 1, "Studien werden zwischengespeichert");
+  const en = await ruf(w, { was: "trainingsplan", plan, sprache: "en" });
+  ok(en.body.ok && /Antworte auf Englisch/.test(JSON.stringify(w.anfragen[w.anfragen.length - 1].body)), "Trainingsplan auf Englisch, wenn das Kraftbuch englisch eingestellt ist");
   const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
   ok((await ruf(w, { was: "trainingsplan", plan }, GAST)).body.rest != null, "Trainingsplan auch mit offenem Zugang (zählt zum Tageskontingent)");
   ok((await ruf(w, { was: "trainingsplan", plan: { tage: [] } })).status === 400, "Plan ohne Tage: Eingabefehler");

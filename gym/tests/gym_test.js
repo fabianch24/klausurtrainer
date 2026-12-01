@@ -311,7 +311,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('ki-plan-fragen')); await p.waitForSelector(k('ki-plan-urteil'));
     const a = anfragen[0];
     ok(a && a.body.was === 'trainingsplan' && a.auth === 'Bearer test-ausweis' && a.body.plan.tage.length === 3 && a.body.plan.tage[0].uebungen.every((x) => x.name && x.saetze >= 1 && x.ziel >= 1)
-      && Object.keys(a.body.wochensaetze).includes('Brust') && a.body.optionen.tage === 3, 'KI-Rückmeldung: Plan mit Tagen, Übungen, Sätzen und Sätzen pro Muskel geht mit Ausweis an die KI-Zentrale');
+      && Object.keys(a.body.wochensaetze).includes('Brust') && a.body.optionen.tage === 3 && a.body.sprache === 'de' && await p.getAttribute(k('ki-plan-urteil'), 'translate') === 'no', 'KI-Rückmeldung: Plan mit Tagen, Übungen, Sätzen und Sätzen pro Muskel geht mit Ausweis an die KI-Zentrale');
     ok(/Solider Plan/.test(await p.textContent(k('ki-plan-urteil'))) && /zweimal/.test(await p.textContent(k('ki-plan-gut'))) && /Rücken/.test(await p.textContent(k('ki-plan-aendern')))
       && /\[S1\] Dose Response/.test(await p.textContent(k('ki-plan-studien'))), 'KI-Rückmeldung: Urteil, Gutes, Vorschläge und Studien');
     await p.click(k('plan-satz-mehr-0-0'));

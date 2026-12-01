@@ -47,7 +47,7 @@
 
 ## Ab 3.10: KI-Rückmeldung zum Plan (Fabian: „KI-Feedback für den Plan, wissenschaftlich fundiert“)
 - In „Plan erstellen“ und „Mein Plan“ der Abschnitt „Rückmeldung der KI“ (`kiPlanTeil` in `37-plan.js`, nur angemeldet). Die App schickt den Plan (Tage, Übungen mit Gruppe, Sätzen, Wiederholungen, Pausen, Supersätzen), die Sätze pro Muskel und Woche und Tage und Dauer mit dem Firebase-Ausweis an die KI-Zentrale des Klausurtrainers (`/.netlify/functions/ki`, Schritt `trainingsplan`).
-- Die KI-Zentrale lädt `studien.json` der Kraftbuch-Website (eine Stunde zwischengespeichert) und gibt sie dem Modell als einzige Grundlage, jede Empfehlung mit [S…]. Antwort: Gesamturteil, was gut ist, was man ändern könnte, die genannten Studien mit DOI. Ändert sich der Plan, verschwindet die alte Rückmeldung.
+- Die KI-Zentrale lädt `studien.json` der Kraftbuch-Website (eine Stunde zwischengespeichert) und gibt sie dem Modell als einzige Grundlage, jede Empfehlung mit [S…]. Antwort: Gesamturteil, was gut ist, was man ändern könnte, die genannten Studien mit DOI. Ändert sich der Plan, verschwindet die alte Rückmeldung. Die App schickt die eingestellte Sprache mit, die Antwort steht in `translate="no"`, damit die Übersetzung sie nicht Wort für Wort verändert (3.10.1).
 - Die KI-Zentrale erlaubt von der Kraftbuch-Adresse aus nur die Schritte `status` und `trainingsplan` (CORS in `netlify/functions/ki/ki.mjs`). Offener Zugang zählt zum Tageskontingent.
 - Tests: `gym_test.js` (Anfrage, Anzeige, Plan geändert), `tests/ki_kern_test.mjs` (Studien als Grundlage, Zwischenspeicher, CORS).
 

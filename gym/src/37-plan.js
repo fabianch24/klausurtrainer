@@ -175,7 +175,7 @@ function planFuerKi(name, tage, optionen) {
   return { plan: { name, tage: tage.map((t) => ({ name: t.name, uebungen: t.uebungen.map((x, i) => ({ name: uebung(x.u).name, gruppe: uebung(x.u).gruppe, saetze: x.saetze || 3,
       ziel: x.ziel || standardBereich(x.u).ziel, bis: x.bis || standardBereich(x.u).bis, pause: x.pause || pauseFuer(x.u), ss: !!(x.ss && t.uebungen[i + 1] && t.uebungen[i + 1].ss === x.ss) })) })) },
     wochensaetze: Object.fromEntries(Object.entries(mus).filter(([, n]) => n > 0).map(([k, n]) => [MUSKEL_NAME[k] || k, Math.round(n * 10) / 10])),
-    optionen: { tage: (optionen && optionen.tage) || tage.length, dauer: (optionen && optionen.dauer) || null } };
+    optionen: { tage: (optionen && optionen.tage) || tage.length, dauer: (optionen && optionen.dauer) || null }, sprache: S.db && S.db.einst.sprache === "en" ? "en" : "de" };
 }
 async function kiPlanFragen(daten, key) {
   if (!S.nutzer || (S.kiPlan && S.kiPlan.laeuft)) return;
@@ -191,13 +191,14 @@ async function kiPlanFragen(daten, key) {
 }
 function kiPlanTeil(daten) {
   const key = JSON.stringify(daten), k = S.kiPlan && S.kiPlan.key === key ? S.kiPlan : null, e = k && k.erg;
-  const liste = (titel, punkte, dk) => punkte && punkte.length ? h("div", { class: "stapel eng", "data-k": dk }, h("p", { class: "fett" }, titel), h("ul", { class: "ki-plan-liste" }, punkte.map((x) => h("li", null, x)))) : null;
+  const liste = (titel, punkte, dk) => punkte && punkte.length ? h("div", { class: "stapel eng", "data-k": dk }, h("p", { class: "fett" }, titel), h("ul", { class: "ki-plan-liste", translate: "no" }, punkte.map((x) => h("li", null, x)))) : null;
   return h("section", { class: "karte stapel", "data-k": "ki-plan" }, h("h2", null, "Rückmeldung der KI"),
     h("p", { class: "klein leise" }, "Die KI bewertet deinen Plan nur mit den Studien, die im Kraftbuch stehen, und nennt sie als [S1], [S2] und so weiter."),
     !S.nutzer ? h("p", { class: "klein", "data-k": "ki-plan-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
-      : e ? [h("p", { "data-k": "ki-plan-urteil" }, e.urteil), liste("Was gut ist", e.gut, "ki-plan-gut"), liste("Was du ändern könntest", e.aendern, "ki-plan-aendern"),
+      // translate="no": die Antwort der KI nicht Wort für Wort übersetzen, sie kommt schon in der eingestellten Sprache
+      : e ? [h("p", { "data-k": "ki-plan-urteil", translate: "no" }, e.urteil), liste("Was gut ist", e.gut, "ki-plan-gut"), liste("Was du ändern könntest", e.aendern, "ki-plan-aendern"),
         e.studien && e.studien.length ? h("div", { class: "stapel eng", "data-k": "ki-plan-studien" }, h("p", { class: "fett" }, "Studien"),
-          e.studien.map((s) => h("div", { class: "stapel eng" }, h("p", { class: "klein" }, h("span", { class: "fett" }, "[S" + s.nr + "] "), s.titel + " (" + [s.autoren, s.jahr, s.art].filter(Boolean).join(", ") + ")"),
+          e.studien.map((s) => h("div", { class: "stapel eng" }, h("p", { class: "klein", translate: "no" }, h("span", { class: "fett" }, "[S" + s.nr + "] "), s.titel + " (" + [s.autoren, s.jahr, s.art].filter(Boolean).join(", ") + ")"),
             h("div", { class: "zeile" }, s.thema ? h("button", { type: "button", class: "text-knopf klein", "data-k": "ki-plan-studie-" + s.nr, onclick: () => zeige("studien", { thema: s.thema }) }, "Im Kraftbuch") : null,
               s.doi ? h("a", { class: "klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Zur Studie") : null)))) : null,
         h("p", { class: "klein leise" }, (e.von && e.von.name ? "Von " + e.von.name + ". " : "") + "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen."),
