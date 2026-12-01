@@ -341,7 +341,7 @@ function vorlesungenTeil() {
   return h("section", { class: "blatt stapel", "data-k": "tag-vorlesungen" },
     h("h2", { class: "tag-titel" }, ic("buch"), "Aktuelle Vorlesungen"),
     h("div", { class: "stapel", style: "gap:8px" }, vs.map((o) => h("div", { class: "abgabe tag-vl" + fachFarbe(o.p.code), "data-k": "vl-" + o.m.id + "-" + o.E.nr, onclick: () => vorlesungOeffnen(o), style: "cursor:pointer" },
-      h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;overflow-wrap:anywhere" },
+      h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;flex:1 1 auto;overflow-wrap:anywhere" },
         h("span", { class: "mini leise" }, umbrechbar(teilName(o.m)) + " · Vorlesung " + o.E.nr + (o.neu ? " · neu" : "")),
         h("span", { class: "fett" }, umbrechbar(o.E.titel))),
       h("button", { type: "button", class: "knopf klein zweit abgabe-knopf", "aria-label": "Öffnen: " + o.E.titel }, o.E.v && o.E.v.recap ? "Lesen" : "Lernpfad")))),
