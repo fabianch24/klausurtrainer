@@ -628,5 +628,36 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok((await ruf(u, { was: "bewerten", frage: "Was ist ein Phonem?", antwort: "Ein Laut." })).body.urteil === "unklar", "Unbrauchbare Bewertung: Urteil „unklar“");
 }
 
+{ // Rückmeldung zum Trainingsplan für das Kraftbuch (ab 5.55): nur mit den Studien des Kraftbuchs, Belege mit [S…]
+  const STUDIEN = { eintraege: [{ titel: "Dose Response", autoren: "Pelland u. a.", jahr: 2026, art: "Metaanalyse", thema: "volumen", kurz: "Mehr Sätze, mehr Wachstum, abnehmend.", ergebnis: "67 Studien.", doi: "10.1/x" },
+    { titel: "Frequenz", autoren: "Schoenfeld u. a.", jahr: 2019, art: "Metaanalyse", thema: "frequenz", kurz: "Zweimal pro Woche je Muskel.", pmid: "123" }, { titel: "ohne Kurzfassung" }] };
+  let studienAbrufe = 0, studienStatus = 200;
+  const vorher = (a, json) => (a.host === "fabians-kraftbuch.netlify.app" ? (studienAbrufe++, json(studienStatus, studienStatus === 200 ? STUDIEN : { fehler: 1 })) : null);
+  const w = welt({}, { vorher, text: (m, t) => (/STUDIEN:/.test(t) ? JSON.stringify({ urteil: "Solider Plan [S1].", gut: ["Brust zweimal pro Woche [S2]."], aendern: ["Mehr Rücken an Tag 2 [S1].", " "], studien: ["S1", "S9"] }) : "x") });
+  const plan = { name: "Push Pull", tage: [{ name: "Push", uebungen: [{ name: "Bankdrücken", gruppe: "Brust", saetze: 4, ziel: 6, bis: 10, pause: 120, ss: true }, { name: "Dips", gruppe: "Brust", saetze: 3 }] }, { name: "Pull", uebungen: [{ name: "Rudern", gruppe: "Rücken", saetze: 3, ziel: 8, bis: 12 }] }] };
+  const r = await ruf(w, { was: "trainingsplan", plan, wochensaetze: { Brust: 7, "Rücken": 3 }, optionen: { tage: 2, dauer: 60 } });
+  const an = JSON.stringify(w.anfragen[w.anfragen.length - 1].body);
+  ok(r.body.ok && r.body.urteil === "Solider Plan [S1]." && r.body.gut.length === 1 && r.body.aendern.length === 1 && r.body.studien.map((x) => x.nr).join() === "1,2" && r.body.studien[0].doi === "10.1/x" && r.body.studien[1].pmid === "123"
+    && /\[S1\] Dose Response/.test(an) && !/ohne Kurzfassung/.test(an) && /Tag 1: Push/.test(an) && /Bankdrücken \(Brust\): 4 Sätze, 6 bis 10 Wiederholungen, Pause 120 Sekunden, Supersatz/.test(an) && /Brust 7, Rücken 3/.test(an) && /2 Tage pro Woche, etwa 60 Minuten/.test(an),
+    "Trainingsplan: Rückmeldung mit Studien als Grundlage, Belege aufgelöst, Plan als Text (5.55)");
+  await ruf(w, { was: "trainingsplan", plan });
+  ok(studienAbrufe === 1, "Studien werden zwischengespeichert");
+  const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
+  ok((await ruf(w, { was: "trainingsplan", plan }, GAST)).body.rest != null, "Trainingsplan auch mit offenem Zugang (zählt zum Tageskontingent)");
+  ok((await ruf(w, { was: "trainingsplan", plan: { tage: [] } })).status === 400, "Plan ohne Tage: Eingabefehler");
+  studienStatus = 500;
+  const w2 = welt({}, { vorher });
+  const f = await ruf(w2, { was: "trainingsplan", plan });
+  ok(f.status === 503 && f.body.fehler === "studien" && /Studien/.test(f.body.meldung), "Ohne erreichbare Studien keine Rückmeldung");
+}
+{ // Aufrufe von der Kraftbuch-Website (ab 5.55): nur Status und Trainingsplan, mit CORS-Kopf
+  const ki = (await import("../netlify/functions/ki/ki.mjs")).default, URL_KI = "https://prufungstrainer.netlify.app/.netlify/functions/ki", KB = "https://fabians-kraftbuch.netlify.app";
+  const vor = await ki(new Request(URL_KI, { method: "OPTIONS", headers: { origin: KB } })), fremd = await ki(new Request(URL_KI, { method: "OPTIONS", headers: { origin: "https://boese.example" } }));
+  ok(vor.status === 204 && vor.headers.get("access-control-allow-origin") === KB && /authorization/.test(vor.headers.get("access-control-allow-headers")) && fremd.status === 403 && !fremd.headers.get("access-control-allow-origin"), "Kraftbuch darf anfragen, fremde Seiten nicht");
+  const gesperrt = await ki(new Request(URL_KI, { method: "POST", headers: { origin: KB, "content-type": "application/json" }, body: JSON.stringify({ was: "antwort", frage: "x" }) }));
+  const status = await ki(new Request(URL_KI, { method: "POST", headers: { origin: KB, "content-type": "application/json" }, body: JSON.stringify({ was: "status" }) }));
+  ok(gesperrt.status === 403 && gesperrt.headers.get("access-control-allow-origin") === KB && status.status !== 403 && status.headers.get("access-control-allow-origin") === KB, "Vom Kraftbuch aus nur Status und Trainingsplan");
+}
+
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");
 process.exit(fehler.length ? 1 : 0);
