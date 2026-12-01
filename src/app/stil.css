@@ -246,6 +246,17 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .einheit-kopf h2 { font-size: 1.08rem; color: inherit; }
 .einheit-kopf .sub { font-size: .8rem; opacity: .9; font-weight: 600; }
 .einheit-kopf .recap-knopf { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 11px; border: 2px solid color-mix(in srgb, var(--auf-blau) 55%, transparent); background: color-mix(in srgb, var(--auf-blau) 14%, transparent); color: inherit; font-weight: 700; font-size: .85rem; }
+/* Handschriftliche Notizen auf dem Recap (ab 5.58) */
+.notiz-leiste { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.notiz-leiste.an { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 62px); z-index: 6; padding: 8px; border-radius: 16px; border: 1px solid var(--linie); background: color-mix(in srgb, var(--papier) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.notiz-leiste button[aria-pressed="true"] { outline: 2px solid var(--auf-blau, #3b82f6); outline-offset: 2px; }
+.notiz-leiste .warn { color: #dc2626; }
+.notiz-farben { display: inline-flex; gap: 8px; align-items: center; }
+.notiz-farbe { width: 30px; height: 30px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--tinte, #fff) 45%, transparent); cursor: pointer; padding: 0; }
+.notiz-hilfe { flex-basis: 100%; }
+.notiz-flaeche { position: relative; }
+.notiz-canvas { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 2; }
+.notiz-canvas.an { pointer-events: auto; touch-action: none; cursor: crosshair; }
 .einheit-kopf .recap-knopf:hover { background: color-mix(in srgb, var(--auf-blau) 26%, transparent); }
 .pfad { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 18px 0 14px; }
 .station-wrap { display: flex; flex-direction: column; align-items: center; gap: 5px; transform: translateX(var(--dx, 0)); }

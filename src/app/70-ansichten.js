@@ -318,7 +318,7 @@ function viewRecap(p, m, nr) {
   const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")];
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Überblick"), h("h1", null, v.titel)),
-    h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))),
+    notizLeiste(m.id, nr), notizFlaeche(m.id, nr, h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
