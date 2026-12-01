@@ -1,0 +1,348 @@
+{
+ "quelle": "da5e7da8ae551b25",
+ "folien": 43,
+ "erstellt": "2026-12-01",
+ "modell": "gemini-flash-latest",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Vorlesung BW-A-Sb1: Einführung",
+   "punkte": [
+    "Vorlesung „BW-A-Sb1: Einführung in Unterricht, Diagnostik und Beratung“",
+    "Einführung",
+    "**Prof. Dr. Ilonca Hardy**",
+    "Vertreten durch **Prof. Dr. Hanna Beißert**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "1. Gegenseitige Vorstellung",
+    "2. Einordnung der Vorlesung in den bildungswissenschaftlichen Studienanteil",
+    "3. Vorstellung der Vorlesungsinhalte",
+    "4. Formales zur Vorlesung (Rahmenbedingungen, Studienleistungen, Tutor*innen)"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Prof. Dr. Ilonca Hardy",
+   "punkte": [
+    "**Professur für Erziehungswissenschaft** – Schwerpunkt **Grundschulpädagogik** und **Empirische Bildungsforschung**",
+    "Institut für Pädagogik der Elementar- und Primarstufe, Fachbereich Erziehungswissenschaften, PEG 4.G 128",
+    "Lehrangebote: **Unterrichten**, **Beurteilen**, **Allgemeine Grundschulpädagogik**, **BA/MA Erziehungswissenschaft**",
+    "Weitere Infos: http://www.uni-frankfurt.de/fb/fb04/personen/hardy.html"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Prof. Dr. Hanna Beißert",
+   "punkte": [
+    "**Professur für Erziehungswissenschaft** – Schwerpunkt **Unterricht** und **Heterogenität**",
+    "Institut für Pädagogik der Elementar- und Primarstufe, Fachbereich Erziehungswissenschaften, PEG, Raum 04.G152",
+    "Arbeitsbereich **Heterogenität und Bildung**, Abteilung Lehr‑ und Lernqualität, **DIPF** | Leibniz‑Institut für Bildungsforschung",
+    "Lehrangebot: **Bildungswissenschaften** (Gruppenprozesse, Begabung, Hochbegabung, Erlebnispädagogik)"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 10,
+   "titel": "Ihre Hintergründe und Motivationen",
+   "punkte": [
+    "Welches Lehramtsstudium (**L1**, **L2**, **L3**, **L5**) studieren Sie?",
+    "Welche Fächer studieren Sie?",
+    "Was hat Sie zum Lehramtsstudium motiviert?",
+    "Persönliche Hintergründe und Motivation (Textfeld)"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "1. Gegenseitige Vorstellung",
+    "2. Einordnung der Vorlesung in den bildungswissenschaftlichen Studienanteil",
+    "3. Vorstellung der Vorlesungsinhalte",
+    "4. Formales zur Vorlesung (Rahmenbedingungen, Studienleistungen, Tutor*innen)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Berufsbild von Lehrer*innen",
+   "punkte": [
+    "Planung, Organisation und Reflexion von Lehr‑ und Lernprozessen sowie deren Bewertung und Evaluation",
+    "Erforderliche Kompetenzen: fachwissenschaftlich, pädagogisch‑didaktisch, soziologisch‑psychologisch, kommunikativ, sozial",
+    "Zitat: Präsident **KMK** & Lehrergewerkschaften, **2001**"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Worum geht es in der Vorlesung?",
+   "punkte": [
+    "Einführung in die **Bildungswissenschaften** als Grundlage für schulische Berufskompetenzen",
+    "Inhalte: **Unterricht**, **Erziehung**, **Diagnostik & Beratung**, **Innovation**",
+    "Beteiligte Disziplinen: **Erziehungswissenschaft** (FB04), **Psychologie** (FB05), **Soziologie** (FB03)"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 16,
+   "titel": "Einordnung der Vorlesung in das bildungswissenschaftliche Studium",
+   "punkte": [
+    "**KMK‑Standards** bilden Grundlage des Curriculums der Bildungswissenschaften an der Goethe‑Universität Frankfurt",
+    "Studienanteil BW umfasst sechs Pflichtmodule; **L1**, **L2**, **L3**, **L5** benötigen **60 CP**, **L3** **50 CP**",
+    "Modul besteht aus zwei Vorlesungen (Sb 1, Sb 2) + Online‑Tutorium; Prüfung: gemeinsame Klausur"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "1. Gegenseitige Vorstellung",
+    "2. Einordnung der Vorlesung in den bildungswissenschaftlichen Studienanteil",
+    "3. Vorstellung der Vorlesungsinhalte",
+    "4. Formales zur Vorlesung (Rahmenbedingungen, Studienleistungen, Tutor*innen)"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 19,
+   "titel": "Worum geht es in dieser Vorlesung? (Themen)",
+   "punkte": [
+    "Wie lernen wir?",
+    "Was ist guter Unterricht?",
+    "Warum lernen Schüler*innen unterschiedlich?",
+    "Wie können Unterschiede erkannt und beschrieben werden?"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 21,
+   "titel": "Vorlesungsplan",
+   "punkte": [
+    "**Teil 1**: Termine 1‑8 (15.10.2026‑03.12.2026) mit Themen und Aufgaben",
+    "**Teil 2**: Termine 9‑15 (10.12.2026‑11.02.2027) mit Themen, Aufgaben und Klausur",
+    "Themen umfassen Grundlagen, Unterrichtsgestaltung, Diagnostik, digitale Medien, Schulentwicklung"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Anliegen der Vorlesung",
+   "punkte": [
+    "Systematische Einführung in **Unterricht**, **Diagnostik** & **Beratung** aus bildungswissenschaftlicher Perspektive",
+    "Überblick zu zentralen Themen",
+    "Einführung in **Wissenschaftssprache** und wissenschaftliches Arbeiten",
+    "Gemeinsame Basis für weiterführende Seminare"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Begleitende Lektüre",
+   "punkte": [
+    "**Kunter, M. & Trautwein, U. (2026). Psychologie des Unterrichts.** Springer",
+    "**Hasselhorn, M. & Gold, A. (2022). Pädagogische Psychologie.** Kohlhammer",
+    "**Gold, A. (2015). Guter Unterricht.** Vandenhoeck & Ruprecht",
+    "Weitere Literatur wird zu den jeweiligen Terminen bekannt gegeben"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "1. Gegenseitige Vorstellung",
+    "2. Einordnung der Vorlesung in den bildungswissenschaftlichen Studienanteil",
+    "3. Vorstellung der Vorlesungsinhalte",
+    "4. Formales zur Vorlesung (Rahmenbedingungen, Studienleistungen, Tutor*innen)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Rahmenbedingungen",
+   "punkte": [
+    "**Präsenzvorlesung** Donnerstag 10.00‑12.00 c.t., gestreamt und anschließend auf **Moodle**",
+    "Wechselnde Arbeitsformen, aktive Elemente, Aufgaben im Selbststudium",
+    "**Moodle** als Lernplattform; Bearbeitung der Aufgaben und Austausch dort",
+    "Keine weitere Veranstaltung zu belegen"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Online‑Tutorium",
+   "punkte": [
+    "**Moodle‑Kurs** als Kommunikationsplattform",
+    "Enthält Folien, Vorlesungsaufzeichnungen, Selbsttests, Audio‑Files, Weiterdenkmaterial, Literaturangaben, FAQ",
+    "Inhalte ab jeweiligem Vorlesungsdatum verfügbar; Aufgaben werden freigeschaltet und eingereicht",
+    "Zugang über Universitäts‑Account, Registrierung obligatorisch"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Tutor*innen",
+   "punkte": [
+    "**Sebastian Eilers**, Lehramtsstudierender **L1** – Email: s.eilers@em.uni-frankfurt.de",
+    "**Ina Jennert**, Lehramtsstudierende **L2**",
+    "**Christian Braun**, Mitarbeiter der ABL",
+    "Fragen bitte erst nach Durchsicht der FAQs auf Moodle stellen"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Schriftliche Kommunikation",
+   "punkte": [
+    "Kontakt ausschließlich über **Moodle** oder Uni‑E‑Mail (Webmail)",
+    "Private E‑Mails werden gelöscht",
+    "Universitätsübliche Form (Anrede, Anlass, Inhalt, Gruß) verwenden",
+    "Aufgaben nur über **Moodle** einreichen"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Teilnahmenachweis (TN)",
+   "punkte": [
+    "Regelmäßige Vor‑ und Nachbereitung, eigenständige Lektüre, fristgerechte Abgabe (bis 23:59, 1 Woche)",
+    "Mindestens 4 von 5 Aufgaben bestanden; Termine: 22.10., 5.11., 26.11., 10.12., 14.01.",
+    "Ziel: tiefere Beschäftigung mit Inhalten, Voraussetzung für Klausur",
+    "Erfolgreiche Bearbeitung aller 5 Aufgaben erwünscht"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Klausur (Modulprüfung)",
+   "punkte": [
+    "Voraussetzung: erfüllter **Teilnahmenachweis**",
+    "Abschlussklausur für **BW‑A‑Modul** (Sb1 + Sb2)",
+    "**Multiple‑Choice** (ca. 20 Fragen) zu Unterricht, Diagnostik, Beratung und zu Erziehen & Innovieren",
+    "Weitere Infos im Semesterverlauf"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "In der Vorlesung: Abmachungen",
+   "punkte": [
+    "Aktive Mitarbeit, Fragen erwünscht und motivierende Körpersprache",
+    "Konzentration auf Inhalte: Mobiltelefone aus, Geräte nur fachbezogen, keine digitale Kommunikation, kein Picknick",
+    "Konstruktive Arbeitsatmosphäre mit gegenseitigem Respekt und angemessener E-Mail-Korrespondenz"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Überblick über den Ablauf der Sitzung von der Vorstellung bis zum Einstieg in Unterricht und Beurteilung"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Erste Arbeitsaufträge",
+   "punkte": [
+    "Anmeldung und Registrierung für das Online-Tutorium auf Moodle",
+    "Sitzung mit den Folien nachbereiten und FAQs sichten",
+    "Wissenschaftliches Arbeiten auf Moodle: PDF zu **APA-Zitierregeln** studieren und Einführungsvideo ansehen",
+    "Wissenschaftliches Arbeiten und Zitieren ist ab sofort Voraussetzung in BW-A"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Fokus auf Punkt 6: Information „Mein Lehramt“"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Noch Fragen zum Lehramtsstudium?",
+   "punkte": [
+    "Plattform www.main-lehramt.de zur Beantwortung von Fragen durch Tutor*innen",
+    "Enthält bereits gestellte Fragen, FAQs und Ansprechpartner*innen der ABL-Unterstützungsangebote",
+    "Bietet aktuelle Informationen, Termine sowie fachspezifische Infos und Links"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Fokus auf Punkt 7: Einstieg in das Thema Unterrichten und Beurteilen"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Ein Blick in den Unterricht",
+   "punkte": [
+    "Verweis auf ein Video unter www.guterunterricht.de/unterrichtsvideos"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Ein Blick in den Unterricht",
+   "punkte": [
+    "Fallbeispiel: Biologiestunde der Klasse 7b bei Frau Zander zum Themeneinstieg „Zelle“"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Bewertung der Unterrichtsszene",
+   "punkte": [
+    "Reflexionsfragen: Was ist in der Szene geschehen (Erinnerungsprotokoll)?",
+    "Was wird in dieser Szene für wichtig gehalten und warum?"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Ein Blick in den Unterricht",
+   "punkte": [
+    "Erneute Einblendung der Fallvignette aus der Biologiestunde der 7b von Frau Zander"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Bewertung der Unterrichtsszene",
+   "punkte": [
+    "Reflexion der Geschehnisse und deren Wichtigkeit",
+    "Diskussion und gemeinsame Bewertung der Unterrichtsqualität auf einer Skala von 0 (sehr schlecht) bis 10 (sehr gut) mit Begründung"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Was ist guter Unterricht?",
+   "punkte": [
+    "Ausblick: Weiterführung der Thematik „Guter Unterricht“ in der nächsten Woche"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Literaturverzeichnis",
+   "punkte": [
+    "Angabe der Beschlüsse von **KMK** und **HRK** (2004, 2015) zu Lehrerbildung und Schule der Vielfalt"
+   ]
+  }
+ ]
+}
