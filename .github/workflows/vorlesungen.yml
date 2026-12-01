@@ -54,9 +54,15 @@ jobs:
           MITLESEN_MAX: "6"
           MITLESEN_MINUTEN: "15"
         run: node werkzeug/vorlesung/mitlesen.mjs
+      - name: KI lernt aus Fehlern (ab 5.59)
+        id: lernen
+        continue-on-error: true
+        env:
+          LERNEN_MAX: "12"
+        run: python3 src/ki_material.py > /dev/null && node werkzeug/lernen/lernen.mjs
       - name: Etwas Neues?
         id: alles
-        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
+        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
       - name: Werkzeuge für die Prüfungen
         if: steps.alles.outputs.neu == '1'
         run: |
@@ -75,6 +81,9 @@ jobs:
       - name: Mitlesen bei Rot zurücknehmen
         if: steps.mitlesen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: (git checkout -- 'src/inhalt/*/mitlesen' 2>/dev/null || true) && git clean -fdq src/inhalt/*/mitlesen
+      - name: Erfahrungen bei Rot zurücknehmen
+        if: steps.lernen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
+        run: git checkout -- material/ki-lernen.json 2>/dev/null || git clean -fq material/ki-lernen.json
       - name: Drive-Wissen bei Rot zurücknehmen
         if: steps.wissen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: git checkout -- wissen && git clean -fdq wissen
@@ -88,6 +97,7 @@ jobs:
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.mitlesen.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
           git commit -q -m "$MSG"
           git pull -q --rebase origin main
           git push -q origin HEAD:main

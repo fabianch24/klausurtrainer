@@ -82,7 +82,22 @@ function zustand({ stufe, art, LANG }) {
   S.stimme.n = art === 'chat' ? antworten[0] || null : null; // ein Knopf zeigt „Stopp“
   S.stimme.tipp = art === 'chat' ? antworten[antworten.length - 1] || null : null; // Einrichtungshinweis für den Kurzbefehl
   S.stimme.auf = art === 'info' ? { rec: { state: 'recording', stop() {} }, start: Date.now() - 7000, uhr: 0 } : null; // Mikrofon nimmt auf
+  // Fehler melden (ab 5.59): ein Formular offen, eine Antwort schon gemeldet
+  const kAntw = S.ki.chat.filter((n) => n.r === 'k');
+  S.ki.meldet = art === 'chat' ? kAntw[1] : null; if (art === 'chat') kAntw[2].gemeldet = true;
+  window.__rufe = []; window.__kt_ruf = async (d) => { window.__rufe.push(d); return { ok: true, gemeldet: true }; };
   kt.geh('ki');
+  if (art === 'chat') {
+    if (!document.querySelector('[data-k="ki-fehler-form"]') || !document.querySelector('[data-k="ki-gemeldet"]') || !document.querySelector('[data-k="ki-fehler"]')) window.__routing.push('Fehler melden: Knopf, Formular oder „Gemeldet“ fehlt');
+    if (document.querySelectorAll('[data-k="ki-fehler"]').length !== kAntw.filter((n) => n.pruefstand == null && !n.gemeldet).length - 1) window.__routing.push('Fehler melden: falsche Zahl an Knöpfen');
+    if (stufe === 'offen') { // Senden: Meldung mit Frage, Antwort, Notiz und Fundstelle, danach „Gemeldet“
+      document.querySelector('[data-k="ki-fehler-text"]').value = 'Laut Folie 21 anders';
+      document.querySelector('[data-k="ki-fehler-senden"]').click();
+      const d = window.__rufe[0] || {};
+      if (d.was !== 'lernen' || d.art !== 'antwort' || d.notiz !== 'Laut Folie 21 anders' || !/Leseflüssigkeit/.test(d.frage) || d.modul !== 'fw1-spr' || d.folie !== 20 || document.querySelectorAll('[data-k="ki-gemeldet"]').length !== 2)
+        window.__routing.push('Fehler melden: Senden falsch ' + JSON.stringify(d).slice(0, 200));
+    }
+  }
   document.querySelectorAll('.ki-fuss').forEach((d) => { d.open = true; });
   const mikro = !!document.querySelector('[data-k="ki-mikro"]'), vor = document.querySelectorAll('[data-k="ki-vorlesen"]').length, audio = document.querySelectorAll('[data-k="ki-audio"]').length;
   if (mikro !== (stufe === 'voll')) window.__routing.push('Mikrofon ' + (mikro ? 'sichtbar ohne Zugang' : 'fehlt'));

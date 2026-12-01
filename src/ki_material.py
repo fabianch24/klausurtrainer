@@ -19,6 +19,16 @@ WISSEN_ORDNER = [("BW-A Sb1", "bwa-sb1"), ("BW-A Sb2", "bwa-sb2"), ("FD1", "fd1-
 WISSEN_ART = {"S": "Seite", "F": "Folie", "A": "Abschnitt"}
 
 
+def erfahrungen():
+    """Gemeinsam lernen (ab 5.59): an den Folien geprüfte Erfahrungen aus gemeldeten Fehlern (material/ki-lernen.json, werkzeug/lernen)."""
+    try:
+        roh = json.load(open(os.path.join(WURZEL, "material", "ki-lernen.json"), encoding="utf-8")).get("erfahrungen", [])
+    except (OSError, ValueError):
+        return []
+    felder = ("i", "m", "v", "f", "thema", "regel", "falsch", "n")
+    return [{k: e[k] for k in felder if e.get(k) not in (None, "")} for e in roh if isinstance(e, dict) and isinstance(e.get("regel"), str) and e["regel"].strip()]
+
+
 def sauber(text):
     text = re.sub(r"https?://\S+", "", text)
     text = re.sub(r"[ \t]+", " ", text)
@@ -110,7 +120,7 @@ def main():
     if any(w["m"] == "drive" for w in wissen):
         module["drive"] = {"name": "Drive › Studium", "pruefung": "", "alias": ["Drive", "Literatur", "Studium-Ordner"], "vorlesungen": {}, "nurKi": True}
     stuecke += wissen
-    daten = {"stand": index["stand"], "module": module, "stuecke": stuecke}
+    daten = {"stand": index["stand"], "module": module, "stuecke": stuecke, "erfahrungen": erfahrungen()}
     os.makedirs(os.path.dirname(ZIEL), exist_ok=True)
     with open(ZIEL, "w", encoding="utf-8") as fh:
         fh.write("// Erzeugt von src/ki_material.py. Nicht von Hand ändern. Enthält Folientexte: nur für die Funktion, nie öffentlich.\nexport default ")

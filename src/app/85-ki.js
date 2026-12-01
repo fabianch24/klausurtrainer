@@ -69,6 +69,26 @@ async function kiRuf(daten) {
   if (!j || !j.ok) throw { fehler: (j && j.fehler) || "intern", meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar.", versucht: (j && j.versucht) || [] };
   return j;
 }
+// Gemeinsam lernen (ab 5.59): Fehler gehen ohne Namen an die KI-Zentrale (Schritt lernen → GitHub-Issue). Der Ablauf „Neue Vorlesungen“
+// prüft sie an den Folien und macht daraus Erfahrungen, die bei passenden Fragen allen Nutzern helfen. Läuft nebenher, Fehler sind egal.
+const kiLernen = (daten) => kiRuf({ was: "lernen", ...daten }).catch(() => null);
+const kiBezug = (stellen) => { const s = (stellen || []).find((x) => x && x.m && x.m !== "drive" && (x.a === "f" || x.a === "z")); return s ? { modul: s.m, vl: s.v, ...(s.a === "f" && s.f ? { folie: s.f } : {}) } : {}; };
+const kiFrageVor = (n) => { const c = kiListe(), i = c.indexOf(n); for (let j = i - 1; j >= 0; j--) if (c[j].r === "n") return c[j].t; return ""; };
+function kiFehlerZeile(n) {
+  if (n.werk || n.modus === "allgemein" || n.bereich === "website" || n.bereich === "allgemein" || n.pruefstand != null) return null;
+  if (n.gemeldet) return h("p", { class: "mini leise ki-gemeldet", "data-k": "ki-gemeldet" }, ic("check"), " Gemeldet. Die KI prüft das an den Folien und lernt daraus.");
+  if (S.ki.meldet !== n) return h("div", { class: "ki-stimme" }, h("button", { class: "ki-stimme-knopf", type: "button", "data-k": "ki-fehler", onclick: () => { S.ki.meldet = n; kiZeichne(false); setTimeout(() => { const f = document.querySelector('[data-k="ki-fehler-text"]'); if (f) f.focus(); }, 0); } }, ic("info"), "Fehler melden"));
+  const senden = () => {
+    const feld = document.querySelector('[data-k="ki-fehler-text"]'), notiz = feld ? feld.value.trim().slice(0, 400) : "";
+    kiLernen({ art: "antwort", quelle: "nutzer", frage: kiFrageVor(n).slice(0, 800), antwort: kiOhneMarken(n.t).slice(0, 2500), ...(notiz ? { notiz } : {}), ...kiBezug(n.stellen) });
+    n.gemeldet = true; S.ki.meldet = null; kiSichern(); kiZeichne(false); toast("Danke. Die KI prüft das an den Folien und lernt daraus.");
+  };
+  return h("div", { class: "ki-meldung blatt klein", "data-k": "ki-fehler-form" },
+    h("label", { class: "mini", for: "ki-fehler-text" }, "Was stimmt nicht? (freiwillig, bitte nichts Persönliches)"),
+    h("textarea", { id: "ki-fehler-text", "data-k": "ki-fehler-text", rows: 2, maxlength: 400, placeholder: "z. B. Laut Folie heißt das anders …" }),
+    h("div", { class: "aktionen-zeile" }, h("button", { class: "knopf klein", type: "button", "data-k": "ki-fehler-senden", onclick: senden }, "Senden"),
+      h("button", { class: "knopf klein zweit", type: "button", onclick: () => { S.ki.meldet = null; kiZeichne(false); } }, "Abbrechen")));
+}
 // Antwortet das erste Modell nicht rechtzeitig, fragt ein zweiter Aufruf die übrigen. Sind Modelle nur für diese Minute ausgelastet
 // (Kontingent der kostenlosen Stufen, z. B. beim Prüfstand), wartet die App kurz und fragt sie noch einmal (ab 5.32).
 async function kiMitAusweichen(daten) {
@@ -246,6 +266,8 @@ async function kiSenden(text) {
                 const k = await kiMitAusweichen({ was: "korrektur", ...mit, antwort: kiOhneMarken(a.text), hinweise: pr.hinweise, von: a.von.id }).catch(() => null);
                 // Schreibt die Korrektur nur eine Bewertung („Die Antwort war nicht korrekt …“), bleibt die Antwort mit Hinweis stehen (ab 5.30)
                 if (k && !KI_KRITIK.test(k.text)) { merke("Korrektur", k); Object.assign(aus, { t: k.text + (kiMarken(k.text).length ? "" : kiMarken(a.text).map((x) => "\n" + x).join("")), verbessert: true, gekuerzt: !!k.gekuerzt }); }
+                // Aus dem Fehler lernen (ab 5.59): nur beim Lernstoff, ohne Namen
+                if (bereich === "lernen" && (pr.hinweise || []).length) kiLernen({ art: "antwort", quelle: "pruefer", frage: frage.slice(0, 800), antwort: kiOhneMarken(a.text).slice(0, 2500), hinweise: pr.hinweise, ...kiBezug(p.stellen) });
               }
             }
           }
@@ -418,6 +440,7 @@ function kiAntwort(n) {
         : S.ki.status && S.ki.status.github ? h("button", { class: "knopf klein", type: "button", "data-k": "ki-github", onclick: (ev) => kiAnGitHub(ev.currentTarget, n) }, "An GitHub senden") : null) : null,
     n.suche === "nicht möglich" ? h("p", { class: "mini leise" }, "Die Websuche war gerade nicht möglich. Antwort ohne Suche.") : null,
     stimmeKnoepfe(n), // Vorlesen und Audio (88-stimme.js)
+    kiFehlerZeile(n), // Fehler melden (ab 5.59)
     h("details", { class: "ki-fuss" },
       h("summary", null, n.werk ? h("span", { class: "marker leer" }, "Website") : null, h("span", { class: "marker " + marke[0] }, marke[0] === "gruen" ? ic("check") : null, marke[1]),
         n.pruefstand != null ? h("span", { class: "marker " + (n.pruefstand ? "gruen" : "rot") }, n.pruefstand ? "Prüfstand: richtig" : "Prüfstand: falsch") : null,

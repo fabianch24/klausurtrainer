@@ -136,6 +136,12 @@ function melden(grund) {
   L.queue = L.queue.filter((x) => x.id !== st.id); L.fort += st.typ === "k" ? Math.max(0, st.ziel - st.ok) : 1;
   L.fb = null; L.meldet = false;
   meldungenSichern(); toast("Gemeldet. Die Aufgabe kommt nicht mehr dran.");
+  // Gemeinsam lernen (ab 5.59): Mit Anmeldung geht die Meldung ohne Namen an die KI-Zentrale. Bestätigt die Prüfung an den Folien den Fehler,
+  // verschwindet die Aufgabe für alle und die KI merkt sich die richtige Aussage (werkzeug/lernen/lernen.mjs).
+  if (S.nutzer && typeof kiLernen === "function") {
+    const { id, stufe, ...inhalt } = d, it = S.items[st.id];
+    kiLernen({ art: "aufgabe", quelle: "nutzer", id: st.id, grund, frage: JSON.stringify(inhalt).slice(0, 800), modul: it.mid, ...(Number.isInteger(d.vl) ? { vl: d.vl } : {}), ...(Number.isInteger(d.folie) ? { folie: d.folie } : {}) });
+  }
   naechster();
 }
 function meldungZuruecknehmen(id) {

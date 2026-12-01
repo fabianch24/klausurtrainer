@@ -462,6 +462,7 @@ function viewProfil() {
         h("li", null, "Freundschaften speichern nur, wer mit wem befreundet ist. Entfernen kann sie jede der beiden Seiten."),
         h("li", null, "Schriften, Grafiken und das Anmeldeprogramm liegen auf dieser Seite. Damit sich die Google-Anmeldung beim ersten Tippen öffnet, bereitet die Seite sie vor. Auf Handys und in Safari lädt sie dazu schon vorher ein unsichtbares Fenster von Firebase (Google). Lernstände gehen dabei nicht hinaus."),
         h("li", null, "KI-Chat (nur mit Anmeldung): Deine Fragen und der bisherige Chat gehen an die KI-Zentrale dieser Seite und von dort an KI-Anbieter (Groq in den USA, für Fabian auch Google). Gespeichert wird der Chat nur in diesem Browser. Bitte gib dort nichts Persönliches ein."),
+        h("li", null, "Fehler melden (KI-Antwort oder Aufgabe): Frage, Antwort und deine Notiz gehen ohne Namen und Konto als Meldung in Fabians privates GitHub-Projekt. Eine KI prüft sie an den Folien. Bestätigte Fehler werden zu kurzen Regeln, die allen Nutzern bessere Antworten geben."),
         h("li", null, "Wenn du deinen Stand löschen lassen willst, sag Fabian Bescheid."))) : null,
     fuss()];
 }

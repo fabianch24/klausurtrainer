@@ -662,6 +662,11 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-los .ic { width: 22px; height: 22px; }
 /* Stimme (ab 5.30): Vorlesen und Audio unter der Antwort, Mikrofon neben dem Senden */
 .ki-stimme { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+/* Fehler melden (ab 5.59) */
+.ki-meldung { display: grid; gap: 8px; margin-top: 12px; }
+.ki-meldung textarea { width: 100%; box-sizing: border-box; min-height: 60px; padding: 8px 10px; border-radius: 12px; border: 1px solid var(--linie); background: var(--blatt); color: var(--tinte); font: inherit; font-size: .9rem; resize: vertical; }
+.ki-gemeldet { display: flex; align-items: center; gap: 4px; margin-top: 10px; }
+.ki-gemeldet .ic { width: 14px; height: 14px; }
 .ki-stimme-knopf { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--linie); background: var(--blatt); color: var(--tinte-2); font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
 .ki-stimme-knopf .ic { width: 16px; height: 16px; }
 .ki-stimme-knopf[aria-pressed="true"] { border-color: var(--blau); color: var(--blau); background: var(--blau-hell); }

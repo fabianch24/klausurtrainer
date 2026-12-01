@@ -11,7 +11,7 @@ import projekt from "../netlify/functions/ki/projekt.mjs";
 import plugins from "../netlify/functions/ki/plugins/index.mjs";
 import { rechne } from "../netlify/functions/ki/plugins/rechner.mjs";
 import { seiteErlaubt, textAusHtml } from "../netlify/functions/ki/plugins/webseite.mjs";
-import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter, stellenName, satzKurz } from "../netlify/functions/ki/kern.mjs";
+import { erstelle, baueIndex, suche, erkenneBezug, jsonAus, woerter, stellenName, satzKurz, erfahrungenFuer, erfahrungenText } from "../netlify/functions/ki/kern.mjs";
 
 const fehler = []; let anzahl = 0;
 const ok = (bed, txt) => { anzahl++; if (!bed) { fehler.push(txt); console.log("FEHLER " + txt); } };
@@ -57,7 +57,7 @@ function welt(envZusatz = {}, verhalten = {}) {
     return json(200, { choices: [{ message: { role: "assistant", content: "<think>überlege</think>" + antwortText(modell, frage) }, finish_reason: "stop" }] });
   };
   let uhr = JETZT;
-  const z = erstelle({ env: (k) => umgebung[k], fetch: holen, material, projekt: verhalten.ohneProjekt ? null : projekt, plugins: verhalten.ohnePlugins ? [] : plugins, jetzt: () => uhr, warte: async () => {} });
+  const z = erstelle({ env: (k) => umgebung[k], fetch: holen, material: verhalten.material || material, projekt: verhalten.ohneProjekt ? null : projekt, plugins: verhalten.ohnePlugins ? [] : plugins, jetzt: () => uhr, warte: async () => {} });
   return { z, anfragen, jwkAbrufe, umgebung, vor: (ms) => { uhr += ms; } };
 }
 const T = await token({});
@@ -659,6 +659,39 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   const gesperrt = await ki(new Request(URL_KI, { method: "POST", headers: { origin: KB, "content-type": "application/json" }, body: JSON.stringify({ was: "antwort", frage: "x" }) }));
   const status = await ki(new Request(URL_KI, { method: "POST", headers: { origin: KB, "content-type": "application/json" }, body: JSON.stringify({ was: "status" }) }));
   ok(gesperrt.status === 403 && gesperrt.headers.get("access-control-allow-origin") === KB && status.status !== 403 && status.headers.get("access-control-allow-origin") === KB, "Vom Kraftbuch aus nur Status und Trainingsplan");
+}
+
+{ // Gemeinsam lernen (ab 5.59): Erfahrungen aus gemeldeten Fehlern gehen bei passenden Fragen mit, Fehler melden wird ein Issue ohne Namen
+  const ERF = [{ i: "e1", m: "fw1-spr", v: 3, f: 12, thema: "Phonem Allophon", regel: "Ein Phonem ist die kleinste bedeutungsunterscheidende Einheit, Allophone sind seine Varianten.", falsch: "Allophone unterscheiden Bedeutungen", n: 3 },
+    { i: "e2", m: "bwa-sb1", v: 5, thema: "Intelligenz Wechsler", regel: "Wechsler definierte Intelligenz als globale Fähigkeit, zweckvoll zu handeln und vernünftig zu denken.", n: 1 }];
+  ok(erfahrungenFuer(ERF, "Was unterscheidet ein Phonem von einem Allophon?").map((e) => e.i).join() === "e1", "Erfahrungen: passende Erfahrung gefunden (Thema-Wörter)");
+  ok(!erfahrungenFuer(ERF, "Was ist ein Phonem?", { fach: ["bwa-sb1"] }).length && !erfahrungenFuer(ERF, "Wie wird das Wetter morgen?").length && !erfahrungenFuer([], "Phonem Allophon").length, "Erfahrungen: anderes Fach, unpassende Frage oder leere Liste bringt nichts");
+  ok(/ERFAHRUNGEN/.test(erfahrungenText(ERF.slice(0, 1))) && /Falsch wäre: Allophone/.test(erfahrungenText(ERF.slice(0, 1))) && erfahrungenText([]) === "", "Erfahrungen: Text für das Modell");
+  const w = welt({ GITHUB_TOKEN: "github_pat_geheim" }, { material: { ...material, erfahrungen: ERF }, vorher: (a, json) => {
+    if (a.host !== "api.github.com") return null;
+    if (a.url.endsWith("/labels")) { w.labels = (w.labels || 0) + 1; return json(201, {}); }
+    if (a.url.endsWith("/issues")) { (w.issues = w.issues || []).push(a.body); return json(201, { number: 40 + w.issues.length }); }
+    return json(404, {});
+  } });
+  let r = await ruf(w, { was: "antwort", frage: "Was unterscheidet ein Phonem von einem Allophon?" });
+  const text = (q) => (q.body.messages ? q.body.messages.slice(-1)[0].content : q.body.contents.slice(-1)[0].parts[0].text);
+  ok(r.body.ok && /ERFAHRUNGEN[\s\S]*kleinste bedeutungsunterscheidende/.test(text(w.anfragen.slice(-1)[0])), "Antwort: passende Erfahrung geht an das Modell");
+  r = await ruf(w, { was: "pruefung", frage: "Was ist ein Allophon?", antwort: "Ein Allophon ist eine Variante eines Phonems.", stellen: [] });
+  ok(r.body.ok && /ERFAHRUNGEN/.test(text(w.anfragen.slice(-1)[0])), "Prüfung: der Prüfer kennt die Erfahrung auch");
+  r = await ruf(w, { was: "antwort", frage: "Wie hängen Phonem und Allophon zusammen?", bereich: "website" });
+  ok(!/ERFAHRUNGEN/.test(text(w.anfragen.slice(-1)[0])), "Werkstatt: keine Erfahrungen aus dem Stoff");
+  const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid", name: "Erika Muster" });
+  r = await ruf(w, { was: "lernen", art: "antwort", quelle: "nutzer", frage: "Was ist ein Allophon?", antwort: "Ein Allophon unterscheidet Bedeutungen.", notiz: "Laut Folie 12 falsch", modul: "fw1-spr", vl: 3, folie: 12 }, GAST);
+  const is = (w.issues || [])[0] || {}, json = JSON.parse((/```json\n([\s\S]*)\n```/.exec(is.body || "") || [])[1] || "{}");
+  ok(r.body.ok && r.body.gemeldet && is.labels[0] === "ki-lernen" && json.art === "antwort" && json.modul === "fw1-spr" && json.folie === 12 && json.notiz === "Laut Folie 12 falsch", "Fehler melden (auch ohne vollen Zugang): Issue mit Label ki-lernen und Fundstelle");
+  ok(!/jemand@|fremdeUid|Erika/.test(JSON.stringify(is)) && w.labels === 1, "Fehler melden: kein Name, keine E-Mail, kein Konto im Issue; Label nur einmal angelegt");
+  r = await ruf(w, { was: "lernen", art: "aufgabe", quelle: "nutzer", id: "fw1-v3-f02", grund: "falsch", frage: "{\"frage\":\"x\"}", modul: "unbekannt" }, GAST);
+  ok(r.body.ok && w.issues[1].title.includes("fw1-v3-f02") && !JSON.parse(/```json\n([\s\S]*)\n```/.exec(w.issues[1].body)[1]).modul, "Aufgabe melden: Issue mit Kennung, unbekanntes Fach fällt weg");
+  ok((await ruf(w, { was: "lernen", art: "aufgabe", id: "../boese", grund: "falsch", frage: "x" }, GAST)).status === 400
+    && (await ruf(w, { was: "lernen", art: "antwort", quelle: "pruefer", frage: "x", antwort: "y" }, GAST)).status === 400
+    && (await ruf(w, { was: "lernen", art: "antwort", frage: "x", antwort: "y", bereich: "allgemein" })).status === 400, "Fehler melden: falsche Kennung, Prüfer ohne Hinweise und Bereich Allgemein abgelehnt");
+  let n = 0; for (let i = 0; i < 16; i++) if ((await ruf(w, { was: "lernen", art: "antwort", frage: "Frage " + i, antwort: "y" }, GAST)).status === 429) n++;
+  ok(n === 3, "Fehler melden: höchstens 15 pro Person und Tag");
 }
 
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");
