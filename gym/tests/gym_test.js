@@ -62,7 +62,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(100, 'lh', 1) === 102.5 && K.naechstesGewicht(22.5, 'kh', 1) === 25 && K.standardBereich('kniebeugen').ziel === 6 && K.scheibenFuer(140).seite.every((s) => s !== 25) && K.bilder['sz-schraeg-skull'] === 2 && K.standardBereich('sz-schraeg-skull').ziel === 10; }), 'Machbare Gewichte (2,5-kg-Kurzhanteln, keine 25-kg-Scheiben) und Wiederholungsbereich');
     { const erst = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].u), g = await p.locator(k('griff-training-0')).boundingBox();
-      await p.mouse.move(g.x + g.width / 2, g.y + g.height / 2); await p.mouse.down(); await p.mouse.move(g.x + g.width / 2, g.y + 450, { steps: 10 }); await p.mouse.up();
+      await p.mouse.move(g.x + g.width / 2, g.y + g.height / 2); await p.mouse.down(); const z = await p.locator(k('griff-training-2')).boundingBox(); await p.mouse.move(g.x + g.width / 2, z.y + z.height / 2 + 40, { steps: 10 }); await p.mouse.up();
       const neu = await p.evaluate(() => window.__kb.S.aktiv.uebungen.map((x) => x.u));
       ok(neu[0] !== erst && neu.includes(erst), 'Übung per Ziehen an eine andere Stelle verschoben');
       await p.evaluate((e) => { const a = window.__kb.S.aktiv.uebungen, i = a.findIndex((x) => x.u === e); a.unshift(a.splice(i, 1)[0]); window.__kb.render(); }, erst); }
@@ -236,7 +236,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const anfang = await p.locator('[data-k^="uebung-"]').count();
     for (let i = 0; i < 15 && await p.$(k('ue-mehr')); i++) { await p.locator(k('ue-mehr')).scrollIntoViewIfNeeded(); await p.waitForTimeout(150); }
     const alle = await p.locator('[data-k^="uebung-"]').count();
-    ok(anfang === 80 && alle > 500 && !(await p.$(k('ue-mehr'))), 'Übungen: alle ' + alle + ' sichtbar (Varianten zusammengefasst), beim Scrollen nachgeladen');
+    ok(anfang === 80 && alle > 150 && alle < 300 && !(await p.$(k('ue-mehr'))), 'Übungen: ' + alle + ' übliche Übungen sichtbar (Varianten zusammengefasst, seltene ausgeblendet), beim Scrollen nachgeladen');
+    ok(await p.locator('[data-k="uebung-lh-curls"]').count() === 1 && await p.locator('[data-k="uebung-kh-curls"]').count() === 0 && /Bizepscurl/.test(await p.textContent('[data-k="uebung-lh-curls"]')), 'Bizepscurl einmal in der Liste, Kurzhantel als Variante');
+    ok(await p.locator('[data-k^="uebung-warrior"]').count() === 0 && /Seltene Übungen zeigen \(\d+\)/.test(await p.textContent(k('selten-zeigen'))), 'Yoga-Übungen ausgeblendet, Knopf „Seltene Übungen zeigen“');
+    await p.fill(k('suche'), 'Krieger'); ok(await p.locator('[data-k^="uebung-warrior"]').count() >= 1, 'Suche findet auch seltene Übungen'); await p.fill(k('suche'), '');
+    await p.click(k('gruppe-Arme')); await p.click(k('selten-zeigen')); ok(await p.locator('[data-k="uebung-drag-curl"]').count() === 1 && /ausblenden/.test(await p.textContent(k('selten-zeigen'))), 'Seltene Übungen lassen sich einblenden');
+    await p.click(k('selten-zeigen')); await p.click(k('gruppe-Alle'));
     await p.fill(k('suche'), 'Zusatzgewicht'); ok(!(await p.$(k('uebung-weighted-dips'))), 'Dips mit Zusatzgewicht ausgeblendet');
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     await satz(p, 0, 0, '60', '8');

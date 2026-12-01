@@ -135,7 +135,7 @@ function bevorzugteVariante(id) { // zuletzt trainierte Variante der Gruppe, son
   for (const tr of trainingsNeu()) { const x = tr.uebungen.find((y) => ids.includes(y.u)); if (x) return x.u; }
   return id;
 }
-const alleUebungen = () => [...Object.values(UEBUNGEN), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
+const alleUebungen = () => [...Object.values(UEBUNGEN).filter((u) => !verborgeneVariante(u)), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 

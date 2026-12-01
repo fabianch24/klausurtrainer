@@ -275,7 +275,7 @@ function viewUebungen() {
   const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(S.para.suche || "", S.para.gruppe), (u) => { const r = rekorde(u.id);
     return h("button", { type: "button", class: "zeile ue-zeile", "data-k": "uebung-" + u.id, onclick: () => zeige("uebung", { id: u.id }) }, daumen(u.id),
       h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, listenName(u)), h("span", { class: "klein leise" }, listenUnter(u))),
-      r.kg ? h("span", { class: "klein zahl" }, kgText(r.kg) + " kg") : null, ic("rechts")); }));
+      r.kg ? h("span", { class: "klein zahl" }, kgText(r.kg) + " kg") : null, ic("rechts")); }), ...uebersetzt([seltenKnopf(S.para.suche || "", S.para.gruppe, () => fuellen())].filter(Boolean)));
   fuellen();
   return [h("header", { class: "kopf" }, h("h1", null, "Übungen")),
     h("input", { class: "suche", type: "search", "data-k": "suche", placeholder: "Übung suchen", value: S.para.suche || "", oninput: (e) => { S.para.suche = e.target.value; fuellen(); } }),
@@ -285,7 +285,13 @@ function viewUebungen() {
 // Suche auch in den Namen der Varianten, Bindestrich gleich Leerzeichen („Langhantel-Scott“ findet „Langhantel Scott-Curl“, ab 3.8)
 const suchForm = (t) => String(t).toLowerCase().replace(/[-\s]+/g, " ");
 const suchText = (u) => suchForm([u, ...variantenVon(u)].map((x) => x.name + " " + (x.name_en || "") + " " + (x.name_de || "") + " " + (x.vn || "")).join(" "));
-const uebungenTreffer = (suche, gruppe) => { const s = suchForm(suche.trim()); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || suchText(u).includes(s))); };
+// Seltene Übungen (ab 3.13: Yoga, Halteübungen, Bänder, Dehnen …) stehen nur in der Suche oder nach „Seltene Übungen zeigen“ in der Liste
+const uebungenTreffer = (suche, gruppe, mitSelten) => { const s = suchForm(suche.trim()); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || suchText(u).includes(s)) && (s || mitSelten || S.seltenZeigen || !u.selten)); };
+function seltenKnopf(suche, gruppe, neu) {
+  if (suchForm(suche.trim())) return null;
+  const n = uebungenTreffer("", gruppe, true).filter((u) => u.selten).length; if (!n) return null;
+  return h("button", { type: "button", class: "text-knopf breit", "data-k": "selten-zeigen", onclick: () => { S.seltenZeigen = !S.seltenZeigen; neu(); } }, S.seltenZeigen ? "Seltene Übungen ausblenden" : "Seltene Übungen zeigen (" + n + ")");
+}
 function viewUebung() {
   const u = uebung(S.para.id), r = rekorde(u.id), v = verlaufUebung(u.id), mass = S.para.mass || "e1rm";
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
@@ -465,7 +471,7 @@ function dialog() {
     const liste = h("div", { class: "wahl-liste", "data-k": "wahl-liste" });
     const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(D.suche || "", D.gruppe), (u) => { const an = D.gew.includes(u.id);
       return h("button", { type: "button", class: "zeile ue-zeile" + (an ? " an" : ""), "data-k": "wahl-" + u.id, "aria-pressed": an ? "true" : "false", onclick: () => { if (D.einzeln) { if (D.plan) planTauschen(D.tag, D.xi, bevorzugteVariante(u.id)); else tauschen(D.xi, bevorzugteVariante(u.id)); S.dialog = null; return render(); } D.gew = an ? D.gew.filter((x) => x !== u.id) : [...D.gew, u.id]; fuellen(); los.textContent = D.gew.length ? "Hinzufügen (" + D.gew.length + ")" : "Hinzufügen"; } }, daumen(u.id),
-        h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, listenName(u)), h("span", { class: "klein leise" }, listenUnter(u))), h("span", { class: "auswahl" }, an ? ic("haken") : null)); }));
+        h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, listenName(u)), h("span", { class: "klein leise" }, listenUnter(u))), h("span", { class: "auswahl" }, an ? ic("haken") : null)); }), ...uebersetzt([seltenKnopf(D.suche || "", D.gruppe, () => fuellen())].filter(Boolean)));
     const los = knopf("Hinzufügen", () => { const ids = D.gew.map(bevorzugteVariante); if (!ids.length) return zu(); if (D.fuer === "training") uebungenDazu(ids); else if (D.fuer === "plan") planDazu(D.tag, ids); else { const v = S.db.vorlagen[D.fuer]; for (const u of ids) v.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); v.t = jetzt(); sichern(); } S.dialog = null; render(); }, "wahl-los", "haupt breit");
     fuellen();
     inhalt = [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, D.einzeln ? "Übung tauschen" : "Übungen wählen"), h("button", { type: "button", class: "text-knopf", "data-k": "dialog-zu", onclick: zu }, "Abbrechen")),
