@@ -228,7 +228,7 @@ function viewPruefung(p) {
   const next = naechsteLektion(p, mid), nextKey = next && next.E.mid === mid ? lektKey(next.E.mid, next.E.nr, next.l.lid) : null;
   // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
   const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
-  if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
+  if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil-u"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
   for (const E of S.einheiten[mid]) {
     const se = standEinheit(E);
     const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
