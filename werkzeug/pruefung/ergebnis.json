@@ -1,0 +1,561 @@
+{
+ "fd1-v01": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 12,
+    "inhalt": "Entwicklungsmodell, Prozessmodell und Erziehungsmodell des Lesens mit Autoren (Klicpera et al., Lenhard/Lenhard, Rosebrock/Nix)",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fd1-v02": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 10,
+    "inhalt": "Modell der kognitiven Prozesse und Dispositionen beim Leseverstehen (Lenhard 2019)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 15,
+    "inhalt": "Autoren der Befunde zur Notwendigkeit pädagogischer Diagnostik (Hanses & Rast, Reiss et al., Westphal et al., Wollschläger, Artelt et al.)",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fd1-v03": {
+  "modell": "gemini-3.6-flash",
+  "fehlt": [
+   {
+    "folie": 15,
+    "inhalt": "TA (Textabschnitt + Fragen) testet Textverstehen (lokale + globale Kohärenz)",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fd1-v04": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "fd1-v05": {
+  "modell": "gemini-3.6-flash",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "fd1-v06": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 5,
+    "inhalt": "Lesealter-Modelle, Einfluss kritischer Soziologie, Quantitative und qualitative Verfahren moderner Lesesozialisationsforschung",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 12,
+    "inhalt": "Idealtypischer Verlauf der Lesebiografie nach Graf (2004)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 18,
+    "inhalt": "Konkrete Leseanimationsverfahren wie Bücherkisten, Klassenbibliotheken, Vorlesen, Autoren einladen, Hitlisten",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 31,
+    "inhalt": "Studie zu ANTOLIN von Meier (2019): Effekt auf intrinsische Lesemotivation (60% keine Veränderung, 20% Rückgang, 20% Zunahme)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 34,
+    "inhalt": "Typologie des Leseverhaltens im SSR nach Kelley/Claussen-Grace (2010)",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fd1-v07": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 10,
+    "inhalt": "Konkrete Fragen des informellen diagnostischen Verfahrens von König (2020) zum Fiktionsverstehen fehlen.",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 12,
+    "inhalt": "Autoren und Jahreszahlen: Šklovsky (1916) und Rosa (2018) im Zusammenhang mit Ostranenie und Resonanzverlangen.",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fw1-v01": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "fw1-v02": {
+  "modell": "gemini-3.6-flash",
+  "fehlt": [
+   {
+    "folie": 26,
+    "inhalt": "Unterscheidung zwischen aktiven (beweglichen) und passiven (unbeweglichen) Artikulatoren fehlt.",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fw1-v03": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 18,
+    "inhalt": "Definition von Segmenten als Kette von Lauten bzw. Kettengliedern im Sprachstrom.",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 19,
+    "inhalt": "Notationskonventionen: Phoneme in Schrägstrichen /b/, Phone (Allophone) in eckigen Klammern [b].",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fw1-v04": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "fw1-v05": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "fw1-v06": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 14,
+    "inhalt": "Drei Definitionen des Wortes: phonologische/grafische (4), syntaktische (6), lexikalische (1)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 37,
+    "inhalt": "Unterschied Stamm vs. Wurzel (Ablaut bei finde-fand-gefunden, Suppletion bei bin-ist, Konventionen)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 43,
+    "inhalt": "Fugenelemente: Falschannahme als Genitiv/Plural, semantische Diskrepanzen, Regelmäßigkeiten mit s",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 57,
+    "inhalt": "Singularetantum (Massennomen) und Pluraletantum (Kollektiva, geogr. Orte)",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 62,
+    "inhalt": "Finite und infinite Verben/Verbformen, Partizip I, Partizip II, Gerundivum",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 65,
+    "inhalt": "Klassifikation von Wortarten anhand von Flexion (flektierbar/unflektierbar, konjugierbar/deklinierbar, Genus)",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "fw1-v07": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 27,
+    "inhalt": "Produktivität beschreibt die Wahrscheinlichkeit für spontane Neubildungen und ist ein gradienter Begriff (unproduktiv, gelegentlich produktiv, produktiv)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 67,
+    "inhalt": "Univerbierung als Grenzfall der Komposition durch Grammatisierung von Präposition und Nomen (z. B. aufgrund, anstelle)",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 78,
+    "inhalt": "Sonderfälle der Wortbildung: Amalgamierung, Blending, Kontamination, Kurzwörter und multisegmentale Kurzwörter",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 79,
+    "inhalt": "Reduplikation als Komposition von Allomorphen mit phonologischer Variation (Hickhack, Mischmasch)",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "g1-v01": {
+  "modell": "gemini-3.6-flash",
+  "fehlt": [
+   {
+    "folie": 13,
+    "inhalt": "Grunderfahrungen nach Winter, Peano-Axiome, Zahlaspekte, Zählkompetenzentwicklung und simultane sowie quasi-simultane Anzahlbestimmung",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 14,
+    "inhalt": "EIS-Prinzip, Grundvorstellungen von Addition und Subtraktion mit Situationsdynamik sowie halbschriftliches und schriftliches Rechnen",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 15,
+    "inhalt": "Verschiedene Beweistypen (experimentell, inhaltlich-anschaulich, formal-deduktiv) sowie direktes Beweisen",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 16,
+    "inhalt": "Diagnoseverfahren (standardisiert, halbstandardisiert, informell), natürliche Differenzierung, substanzielle Aufgabenformate sowie produktives Üben",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "große Lücken"
+ },
+ "g1-v02": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "g1-v03": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 6,
+    "inhalt": "Wofür benötigen wir verschiedene Zahlbereiche? N, Z, Q, R Verwendungen",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "g1-v04": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 17,
+    "inhalt": "Entwicklungsniveaus der Zahlwortreihe nach Fuson: string level, unbreakable chain level, breakable chain level",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 18,
+    "inhalt": "Entwicklungsniveaus nach Fuson: numerable chain level und bidirectional chain level",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 27,
+    "inhalt": "Definition Funktion, Totalität und Eindeutigkeit",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 29,
+    "inhalt": "Eigenschaften von Funktionen: injektiv, surjektiv und bijektiv",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "g1-v05": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 6,
+    "inhalt": "Herausforderungen: Inversion im deutschen Zahlsystem, Rechts-Links-Schwäche, Unsicherheit wegen Sprechweise der dt. Zahlen, Mangelndes Stellenwertverständnis",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "g1-v07": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 13,
+    "inhalt": "Direktes Modellieren, rhythmisches Zählen, Benutzung von Zahlenfolgen, wiederholtes Addieren",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 20,
+    "inhalt": "Zwei Nachteile der Multiplikation als verkürzte Addition",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 31,
+    "inhalt": "Skalierung, multiplikativer Vergleich, Proportionalität",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 32,
+    "inhalt": "Verkettung von Vervielfältigungsoperatoren, formelhafte Multiplikation von Größen",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 36,
+    "inhalt": "Multiplikation mit natürlicher Zahl größer 0 vergrößert immer; Problem bei rationalen Zahlen",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 44,
+    "inhalt": "Division durch natürliche Zahl größer 0 verkleinert immer; Problem bei rationalen Zahlen",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 46,
+    "inhalt": "Assoziativgesetz und Kommutativgesetz für Addition",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 47,
+    "inhalt": "Keine Gültigkeit von Assoziativ- und Kommutativgesetz für Subtraktion",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 49,
+    "inhalt": "Keine Gültigkeit von Assoziativ-, Kommutativ- und Distributivgesetz für Division",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 60,
+    "inhalt": "Nachbaraufgabe, Tauschaufgabe, Verdoppeln/Halbieren eines Faktors, gegensinniges Verändern beider Faktoren",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 64,
+    "inhalt": "Kernaufgaben: 1er, 2er, 5er und 10er Reihe sowie Quadratzahlen",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 66,
+    "inhalt": "Umkehraufgabe, Nachbaraufgabe, Verdoppeln/Halbieren des Dividenden oder Divisors",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "große Lücken"
+ },
+ "sb1-v01": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 13,
+    "inhalt": "Beteiligte Disziplinen an der GU Frankfurt: Erziehungswissenschaft (FB 04), Psychologie (FB 05), Soziologie (FB 03)",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 14,
+    "inhalt": "Creditpoints für Lehramtsstudiengänge: L1, L2, L5 insgesamt 60 CP; L3 insgesamt 50 CP in den Bildungswissenschaften",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 15,
+    "inhalt": "Übersicht über die sechs Pflichtmodule (BW-A bis BW-F) und Studienbereiche im bildungswissenschaftlichen Studium",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 16,
+    "inhalt": "Modulstruktur: Besteht aus zwei Vorlesungen, Online-Tutorium und einer gemeinsamen Klausur als Modulprüfung",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 23,
+    "inhalt": "Begleitende Lektüre: Kunter & Trautwein (2026), Hasselhorn & Gold (2022), Gold (2015)",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 29,
+    "inhalt": "Teilnahmenachweis (TN): Fristgerechte Abgabe, Bearbeitungszeit 1 Woche, mindestens 4 von 5 Aufgaben bestanden",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "große Lücken"
+ },
+ "sb1-v02": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 19,
+    "inhalt": "Die naturgemäße Erziehung umfasst die intellektuelle Bildung (Kopf), die sittliche oder Gemütsbildung (Herz) über die Ausbildung der praktischen Fertigkeiten (Hand).",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 43,
+    "inhalt": "Verpflichtung der Länder Deutschlands die Bildungsstandards zu übernehmen, zu implementieren und anzuwenden",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb1-v03": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "sb1-v04": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 16,
+    "inhalt": "Phasen der Informationsverarbeitung: Selektion, Konstruktion und Integration, Abruf sowie das Modell mit Reizaufnahme, sensorischem, Arbeits- und Langzeitgedächtnis.",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 21,
+    "inhalt": "Langzeitgedächtnis-Speicherung: deklarativ (semantisch + episodisch) und nicht-deklarativ (prozedural + perzeptuell).",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 28,
+    "inhalt": "Kognitionen haben vor allem eine adaptive Funktion und sind keine Abbildungen einer objektiven Wirklichkeit.",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb1-v05": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "sb1-v06": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 20,
+    "inhalt": "Übersicht Äußere und Innere Differenzierung",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 21,
+    "inhalt": "Drei pädagogische Ansätze nach Heinzel (2008)",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb1-v07": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 16,
+    "inhalt": "Time on Task ist der wichtigste Prädiktor für Lernerfolge, aber es gibt große Unterschiede zwischen Klassen und Lehrkräften.",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 42,
+    "inhalt": "Grundsatz: Eine Reaktion der Lehrperson auf eine Störung sollte nie mehr stören als diese selbst.",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 47,
+    "inhalt": "Dominanz und Kooperation bei Autorität in der Interaktion: Verkörperung von Erwartungen vs. Interesse und Wertschätzung.",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb2-v01": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "sb2-v02": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [],
+  "urteil": "vollständig"
+ },
+ "sb2-v03": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 8,
+    "inhalt": "Def.: démos + graphé = Analyse von Bevölkerungsentwicklung, z.B. Altersstruktur, Geburtenzahlen, Geschlecht, geographische Verteilung, Migration",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 48,
+    "inhalt": "Duale Ausbildungssysteme nur in Ländern, wo Regierungen, Gewerkschaften & Arbeitgeber kooperieren",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 49,
+    "inhalt": "In vielen Ländern ursprünglich mehrere Gewerkschaften mit unterschiedlichen Interessen; Lehrergewerkschaften mächtiger bei mehr Veto-Punkten",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb2-v04": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 12,
+    "inhalt": "Konkrete Daten zu Südafrika: 6.03% BIP, 12% Tertiär, Immatrikulationsquote 19,38%, gebührenbedingte #FeesMustFall-Proteste, race inequality",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 53,
+    "inhalt": "Weitere Spielarten des Kapitalismus: Abhängige, Hierarchische, Netzwerk-basierte und Staatlich-geführte Marktwirtschaften",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb2-v05": {
+  "modell": "openai/gpt-oss-120b",
+  "fehlt": [
+   {
+    "folie": 5,
+    "inhalt": "Aykut Anhan alias Haftbefehl – biografische Details, Bildungsweg, Suizid des Vaters, kriminelle Kreise",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 13,
+    "inhalt": "Humboldt, Theorie der Bildung des Menschen (1793): höchste und proportionirlichste Bildung seiner Kräfte zu einem Ganzen",
+    "gewicht": "hoch"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb2-v06": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 8,
+    "inhalt": "Handlungskompetenz nach Roth (1971)",
+    "gewicht": "mittel"
+   },
+   {
+    "folie": 22,
+    "inhalt": "Zusammenhänge gesellschaftlicher Teilsysteme nach Fend (2008)",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ },
+ "sb2-v07": {
+  "modell": "gemini-3.5-flash-lite",
+  "fehlt": [
+   {
+    "folie": 20,
+    "inhalt": "Der ökosystemische Ansatz von Bronfenbrenner fehlt komplett im Überblick.",
+    "gewicht": "hoch"
+   },
+   {
+    "folie": 36,
+    "inhalt": "Leistungsprinzip in der Schule mit Qualifikations- und Allokationsfunktion sowie Auswirkungen auf das Selbstkonzept und Wohlbefinden fehlt.",
+    "gewicht": "mittel"
+   }
+  ],
+  "urteil": "kleine Lücken"
+ }
+}
