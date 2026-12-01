@@ -162,7 +162,7 @@ function uebungKarte(x, xi) {
     variantenWahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
-      h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
+      h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
       x.saetze.map((s, si) => satzZeile(x, xi, s, si))),
     h("div", { class: "zeile" }, knopf([ic("plus"), "Satz"], () => satzDazu(xi), "satz-dazu-" + xi, "klein zweit dehn"),
       x.saetze.length > 1 ? knopf("Letzten Satz entfernen", () => satzWeg(xi, x.saetze.length - 1), "satz-weg-" + xi, "klein text-knopf") : null));
@@ -176,7 +176,7 @@ function satzZeile(x, xi, s, si) {
   return h("div", { class: "satz" + (s.ok ? " ok" : "") + (s.rekord ? " rekord" : "") + (frisch ? " frisch" : ""), role: "row", "data-k": "satz-" + xi + "-" + si },
     h("button", { type: "button", class: "satz-nr art-" + (s.art || "n"), "data-k": "art-" + xi + "-" + si, title: ART_NAME[s.art || "n"] + " (tippen zum Ändern)", "aria-label": "Satz " + (si + 1) + ", " + ART_NAME[s.art || "n"] + ", Art ändern", onclick: () => { S.dialog = { art: "satzart", xi, si }; render(); } }, String(si + 1)),
     h("button", { type: "button", class: "vorher", "data-k": "vorher-" + xi + "-" + si, disabled: !v.alt || s.ok, onclick: () => { s.kg = v.alt.kg; s.wdh = v.alt.wdh; sichern(); render(); } }, v.alt ? kgText(v.alt.kg) + " × " + v.alt.wdh : "–"),
-    feld("kg", s.kg, v.kg, "Gewicht Satz " + (si + 1)), feld("wdh", s.wdh, v.wdh, "Wiederholungen Satz " + (si + 1)),
+    feld("kg", s.kg, v.kg != null ? v.kg : uebung(x.u).geraet === "kg" ? 0 : null, (uebung(x.u).geraet === "kg" ? "Zusatzgewicht Satz " : "Gewicht Satz ") + (si + 1)), feld("wdh", s.wdh, v.wdh, "Wiederholungen Satz " + (si + 1)),
     h("button", { type: "button", class: "haken", "data-k": "ok-" + xi + "-" + si, "aria-pressed": s.ok ? "true" : "false", "aria-label": "Satz " + (si + 1) + (s.ok ? " wieder öffnen" : " abhaken"), onclick: () => satzAbhaken(xi, si) }, ic("haken")),
     s.art && s.art !== "n" ? h("span", { class: "art-marke art-" + s.art, "data-k": "artmarke-" + xi + "-" + si }, ART_NAME[s.art]) : null,
     s.rekord ? h("span", { class: "rekord-marke", "data-k": "rekord-" + xi + "-" + si }, ic("pokal"), " Rekord: " + s.rekord.join(", ")) : null,
@@ -238,7 +238,7 @@ function variantenWahl(u, wahl, k) {
   return vs.length ? h("div", { class: "chips varianten", role: "group", "aria-label": "Variante", "data-k": k || "varianten" },
     vs.map((v) => h("button", { type: "button", "data-k": "variante-" + v.id, "aria-pressed": v.id === u.id ? "true" : "false", onclick: () => { if (v.id !== u.id) wahl(v.id); } }, v.vt || v.name))) : null;
 }
-const listenUnter = (u) => u.gruppe + " · " + (variantenVon(u).length ? variantenVon(u).length + " Varianten" : GERAETE[u.geraet] || "");
+const listenUnter = (u) => u.gruppe + " · " + (variantenVon(u).length ? variantenVon(u).length + " Varianten" : u.geraet === "kg" ? "Körpergewicht, Zusatzgewicht möglich" : GERAETE[u.geraet] || ""); // ab 3.10.2: Zusatzgewicht in der Spalte „+kg“ (0 = ohne)
 function viewUebungen() {
   const liste = h("div", { class: "uebungen-liste", "data-k": "ue-liste" });
   const fuellen = () => liste.replaceChildren(...mitMehr(uebungenTreffer(S.para.suche || "", S.para.gruppe), (u) => { const r = rekorde(u.id);
