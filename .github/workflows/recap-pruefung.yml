@@ -1,0 +1,25 @@
+# Einmalige Prüfung der Überblicke (Claude, 01.12.2026). Läuft nur bei Push auf den Zweig claude/recap-pruefung.
+name: Recap-Prüfung
+on:
+  push:
+    branches: [claude/recap-pruefung]
+    paths: [werkzeug/pruefung/recaps.mjs, .github/workflows/recap-pruefung.yml]
+permissions:
+  contents: write
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node werkzeug/pruefung/recaps.mjs
+      - run: |
+          git config user.name "recap-pruefung"; git config user.email "actions@github.com"
+          git add werkzeug/pruefung/ergebnis.json && git commit -m "Recap-Prüfung: Ergebnis [skip ci]" && git push || true
