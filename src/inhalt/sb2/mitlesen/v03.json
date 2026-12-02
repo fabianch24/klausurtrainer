@@ -1,0 +1,510 @@
+{
+ "quelle": "c0cad13214681b64",
+ "art": 2,
+ "folien": 60,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung sowie Innovation",
+   "punkte": [
+    "Bildung und Bildungspolitik: Warum unterscheiden sich Bildungssysteme?",
+    "Prof. Dr. Julian Garritzmann",
+    "Vorlesung 12. Oktober 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Zusammenfassung der letzten Sitzung",
+   "punkte": [
+    "Was sind Bildungssysteme? – „Gefüge aller Bildungsinstitutionen in einem Staat“",
+    "Relevante Dimensionen: Enrollment, Ausgaben, Governance",
+    "Unterschiede über Länder und historische Entwicklung",
+    "Fokus auf drei Dimensionen"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Warum unterscheiden sich Bildungssysteme? – Bildung und Bildungspolitik",
+   "punkte": [
+    "Spannungsverhältnis zwischen verschiedenen Interessen"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Bildungscharakteristika im internationalen Vergleich",
+   "punkte": [
+    "Traditionell wenige Kinder in Kitas (ca. 10 %), heute ca. 35 %",
+    "Tracking: sehr früh (10 Jahre) vs. sehr spät (16 Jahre)",
+    "Ausbildungssystem: stark dual vs. schulische Berufsbildung",
+    "Akademisierung: relativ späte vs. frühe & starke"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Faktoren und Akteure, die Bildungssysteme beeinflussen",
+   "punkte": [
+    "Sozio‑ökonomische Faktoren, politische Akteure, Institutionen",
+    "Relevanz: Wer beeinflusst Bildungspolitik? Reform & Innovation möglich?"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Theorie‑Gruppe 1: Sozio‑ökonomische Faktoren",
+   "punkte": [
+    "Einführung in sozio‑ökonomische Faktoren"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Sozio‑ökonomische Faktoren",
+   "punkte": [
+    "Demographie",
+    "Wirtschaftlicher Wohlstand",
+    "Technologischer Wandel (Industrialisierung, Deindustrialisierung, Automatisierung & Digitalisierung)",
+    "Globalisierung & Frauenerwerbstätigkeit"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Demographie",
+   "punkte": [
+    "Definition: Analyse von Bevölkerungsentwicklung (Altersstruktur, Geburtenzahlen, Geschlecht, geographische Verteilung, Migration)",
+    "Relevanz: direkte Effekte (Anzahl der Schüler*innen, Erwerbstätige) und indirekte Effekte (politische Einstellungen)"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Wirtschaftlicher Wohlstand",
+   "punkte": [
+    "Wagner’s law (Wagner, 1876) – höherer Wohlstand → höhere Regierungskapazität → höhere Bildungsausgaben",
+    "These: Mindestniveau an Staatskapazität für öffentliche Bildungsbereitstellung",
+    "Beispiele: frühe USA, Preußen, Entwicklungspfade in Entwicklungsländern"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Wechselwirkung zwischen Bildung und Wirtschaftswachstum",
+   "punkte": [
+    "Jacob Mincer (1981): Einkommensgleichung – Bildung → Einkommen",
+    "Robert Barro (2001): Endogene Wachstumstheorie – Länder mit mehr Bildung → mehr Wachstum"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Technologischer Wandel",
+   "punkte": [
+    "Industrialisierung – Übergang von Agrar‑ zu Industriegesellschaft",
+    "Deindustrialisierung – Übergang von Industrie‑ zu Dienstleistungs‑/Wissensgesellschaft",
+    "Relevanz: veränderte Bildungs‑ & Skills‑Anforderungen; indirekte Effekte auf Parteienlandschaft & Gewerkschaften"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Technologischer Wandel – Thesen",
+   "punkte": [
+    "These 1: Technologischer Wandel vernichtet Jobs, ersetzt Menschen",
+    "These 2: Effekte variieren über Bildung (skill‑biased technological change) – ältere Literatur: Niedrig‑ vs. Hochqualifizierte; neuere Literatur: Routinisierbarkeit → decline of the middle"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Globalisierung",
+   "punkte": [
+    "Drei Dimensionen: ökonomisch (Handel, Finanzen, Migration), sozial‑kulturell (Kulturgüter), politisch (Machtverschiebung, z.B. EU)",
+    "Effizienztheorie (Kurzer 1991; Scharpf 1991): Mobilität → Steuerwettbewerb → mögliche Senkung von Bildungs‑Ausgaben",
+    "Kompensationstheorie (Cameron 1978; Katzenstein 1985): Unsicherheit → Nachfrage nach Kompensation → Erhöhung von Bildungs‑Ausgaben"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Globalisierung – Handel",
+   "punkte": [
+    "Wert exportierter Güter als Anteil am BIP"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Frauenerwerbstätigkeit – traditionelle Aufteilung & Anstieg",
+   "punkte": [
+    "Traditionelle Gesellschaften: Geschlechter‑spezifische Aufteilung von Erwerbs‑ und Familienarbeit.",
+    "Frauenerwerbstätigkeit steigt seit den 1960er Jahren, jedoch mit großen Länderunterschieden."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Frauenerwerbstätigkeit 1960‑2022 (15+ Jährige)",
+   "punkte": [
+    "Quelle: Our World in Data, female‑labor‑supply (Zugriff 21.11.2024)."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Frauenerwerbstätigkeit – Zusammenhang mit Bildung",
+   "punkte": [
+    "Eng verbunden mit Bildungsexpansion; Frauen profitieren als Lernende, umgekehrte Bildungsungleichheit.",
+    "Mütter im „dual earner, dual care Model“ beeinflussen frühkindliche Bildung.",
+    "Arbeitnehmerinnen im öffentlichen Sektor/Service‑Economy, aber große länderspezifische Variation."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Datum & Quelle",
+   "punkte": [
+    "12. Oktober 2026 – BW‑A/Sb2, Prof. Garritzmann; Quelle: Busemeyer 2015, S. 43."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Zwischenfazit: Sozio‑ökonomische Faktoren",
+   "punkte": [
+    "Demographie, wirtschaftlicher Wohlstand, (De)‑Industrialisierung, technologischer Wandel, Globalisierung, Frauenerwerbstätigkeit prägen Bildung, Systeme & Politik.",
+    "Komplexe kausale Zusammenhänge („Henne‑und‑Ei“)."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Theorie‑Gruppe 2: Politische Akteure",
+   "punkte": [
+    "Politische Akteure als Analysefeld."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Politische Akteure – Übersicht",
+   "punkte": [
+    "Parteien & öffentliche Meinung",
+    "Organisierte Interessen",
+    "Kirchen",
+    "Internationale Organisationen"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Bild (Zitat Tony Blair)",
+   "punkte": []
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Parteiendifferenztheorie & Bildungspolitik",
+   "punkte": [
+    "Parteien besitzen unterschiedliche Ideologien & Wählerschaften → unterschiedliche Bildungs‑politiken (Hibbs 1977).",
+    "Linke Parteien: höhere Ausgaben für Chancengleichheit; Rechte Parteien: höhere Ausgaben für traditionelle Klientel; neuere Studien zeigen variierende Effekte über Bildungsbereiche & Zeit."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Effekte linker Parteien auf Bildungssysteme",
+   "punkte": [
+    "Frühkindliche Bildung: höhere Ausgaben (internat. Vergleich, Bonoli & Reber 2010) und höhere Kita‑Gebühren für wohlhabende Eltern (Goerres & Tepe 2013).",
+    "Schulen: späteres Tracking, mehr Gesamtschulen (Österman 2017); mehr schulische Berufsbildung (Busemeyer 2015).",
+    "Hochschulen: mehr finanzielle Unterstützung für einkommensschwache Studierende, geringere Studiengebühren, höhere regionale Bildungsausgaben (Garritzmann 2016, 2021)."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Quellen zu Parteieffekten",
+   "punkte": [
+    "Bonoli & Reber 2010; Busemeyer & Seitzl 2017; Goerres & Tepe 2014; Österman 2017; Busemeyer 2015; Garritzmann 2016, 2021."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Zunehmende Komplexität – Mehrdimensionaler Parteienwettbewerb",
+   "punkte": [
+    "Komplexität des Parteienwettbewerbs nimmt zu."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Öffentliche Meinung & Bildungspolitik",
+   "punkte": [
+    "Öffentliche Meinung beeinflusst Politik indirekt (via Parteien) und direkt (Responsivität).",
+    "Salienz des Themas bestimmt Einfluss auf Bildungspolitik (Culpepper 2011; Busemeyer et al. 2020)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Quelle: Umfrage zur öffentlichen Meinung",
+   "punkte": [
+    "Busemeyer et al. 2018, Journal of European Social Policy 28(1), 34‑54."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Quelle: Eigene Darstellung (unveröffentlicht)",
+   "punkte": [
+    "Eigene Darstellung, unveröffentlicht."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Organisierte Interessen – Arbeitgeber & Gewerkschaften",
+   "punkte": [
+    "Arbeitgeberverbände vertreten Arbeitgeberinteressen.",
+    "Gewerkschaften vertreten Arbeitnehmer*innen‑Interessen."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Relevanz organisierter Interessen für Bildung",
+   "punkte": [
+    "Beeinflussen Bildungssysteme, besonders Ausbildung.",
+    "Duale Ausbildungssysteme entstehen im korporatistischen Zusammenspiel von Staat, Gewerkschaften & Arbeitgebern.",
+    "Arbeitgeber verpflichten sich zur Ausbildung; Gewerkschaften verzichten auf hohe Lohnforderungen; Staat reguliert & standardisiert."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Lehrergewerkschaften – Struktur & Einfluss",
+   "punkte": [
+    "Mehrere Gewerkschaften mit unterschiedlichen Interessen (Sektor, Religion, Geschlecht, Ideologie) → heute teilweise einheitliche (FIN, MEX) oder mehrere.",
+    "Nähe zu linken bzw. Mitte‑rechts Parteien variiert; Einfluss auf Schulformen, Gehälter, Lehrergehälter."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Kirchen – historische Rolle im Bildungssystem",
+   "punkte": [
+    "Mittelalter: Kirchen als Hauptanbieter von Bildung (Dom‑ & Klosterschulen, frühe Hochschulen).",
+    "Protestanten förderten Bildungsexpansion für Bibelstudium.",
+    "19. Jhd.: Staat strebte mehr Einfluss an → Staat‑Kirche‑Konflikte; Bildung als Mittel zur Staatenbildung (Weber, Green).",
+    "Schulpflicht & Zentralisierung zuerst in Ländern mit Nationalkirchen (z.B. Preußen, Skandinavien) durch liberale/sozialdemokratische oder faschistische Regime."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Bild (Zitat OECD)",
+   "punkte": []
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Internationale Organisationen im Bildungsbereich",
+   "punkte": [
+    "OECD: Bildungsberichte, PISA‑Studien („PISA‑Schock“).",
+    "UNESCO, Weltbank, EU‑Kommission.",
+    "Wirkung über Soft Power, Best‑Practice‑Beispiele, Benchmarking, Policy‑Learning; Fokus oft auf Humankapital."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Theorie‑Gruppe 3: Institutionen",
+   "punkte": [
+    "Institutionen als Analysefeld."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Institutionen – Spielregeln der Politik",
+   "punkte": [
+    "Mehrebenensysteme (Governance), Korporatismus, Pfadabhängigkeiten, Wahlsysteme strukturieren Verhalten und politische Dynamiken."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Mehrebenensysteme (Governance)",
+   "punkte": [
+    "Zuständigkeiten über nationale, supranationale & subnationale Ebenen verteilt.",
+    "Dezentralisierung → mehr regionale Varianz, Bildungsungleichheit, Wettbewerb, weniger Standardisierung, Koordinationsprobleme."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Korporatismus",
+   "punkte": [
+    "System der Interessen‑Repräsentation (Regierung, Gewerkschaften, Arbeitgeberverbände) zur kooperativen Steuerung.",
+    "Relevanz für Bildung: duale Ausbildungssysteme, Verzicht der Gewerkschaften auf Lohnforderungen, Arbeitgeber verpflichten Ausbildung, Staat reguliert Prüfungen."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 58,
+   "titel": "Pfadabhängigkeiten",
+   "punkte": [
+    "Bestehende Institutionen begrenzen Handlungsspielraum; eingeschlagene Pfade sind schwer zu wechseln (positive Feedback‑Effekte).",
+    "Beispiele im Bildungsbereich: Studiengebühren, mehrgliedriges Schulsystem, Bildungsausgaben."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Pfadabhängigkeiten",
+   "punkte": [
+    "Grundidee: **Institutionen** begrenzen den Handlungsspielraum von Akteuren.",
+    "Eingeschlagene Pfade sind schwer zu wechseln → **positive Feedback‑Effekte** → **Pfadabhängigkeiten** (**Paul Pierson**; **Theda Skocpol**) → z. B. durch öffentliche Meinung oder Interessengruppen.",
+    "Beispiele im Bildungsbereich: **Studiengebühren**, **mehrgliedriges Schulsystem** (Lehrergewerkschaften, Eltern …).",
+    "**Bildungsausgaben** als weiteres Beispiel."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Wahlsysteme",
+   "punkte": [
+    "Verhältniswahl vs. Mehrheitswahl; Mehrparteiensystem vs. Zweiparteiensystem; Koalitions‑ vs. Einparteienregierung (Iversen & Soskice 2006)."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Zwischenfazit Institutionen",
+   "punkte": [
+    "Zahlreiche Institutionen prägen Bildungspolitik & Bildungssysteme",
+    "**Governance**: Mehrebenensysteme",
+    "Pfadabhängigkeiten, Korporatismus, Wahlsysteme",
+    "Interaktion von Institutionen & politischen Akteuren → komplexes Zusammenspiel"
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Zusammenfassung: Bildung im Spannungsverhältnis divergierender Interessen",
+   "punkte": [
+    "Bildungssysteme & -politik werden von sozio‑ökonomischen Faktoren, politischen Akteuren und Institutionen beeinflusst",
+    "Weitere Faktoren: Kriege, **PISA**‑Studien, Naturkatastrophen, Patronage, Klientelismus, race inequality, school boards …",
+    "Beispiel: Unterschiedliche Bildungssysteme in Deutschland & Schweden"
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Pflicht- und weiterführende Literatur",
+   "punkte": [
+    "Busemeyer (2015) §§ 40‑55; Busemeyer & Garritzmann (2019) §§ 783‑805",
+    "Schmidt (2002) „Warum Mittelmaß? Deutschlands Bildungsausgaben im internationalen Vergleich“",
+    "Ansell (2008); Ansell & Lindvall (2013); Garritzmann (2017); Green (2013) – Beispiele weiterführender Literatur",
+    "Iversen & Stephens (2008); Soysal & Strang (1989); Thelen (2004) – weitere Quellen"
+   ]
+  }
+ ]
+}

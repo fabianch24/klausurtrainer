@@ -1,0 +1,265 @@
+{
+ "quelle": "9a7f69af980d3ac4",
+ "art": 2,
+ "folien": 26,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Vortrag am 18.11. – Urteilskraft statt Neutralität",
+   "punkte": [
+    "**Dr. Pia Rojahn** (Universität Tübingen) hält am **18.11.** einen Vortrag im Rahmen der Aktionswoche „Wissenschaft gegen Faschismus“ (16.–20.11.).",
+    "Thema: „Urteilskraft statt Neutralität“ – über „neutrale Lehrer“ und Schüler*innenorientierung.",
+    "Zeit: 14:15–15:45 Uhr, SKW‑Gebäude, Hörsaal A; organisiert vom Fachbereich 04 Erziehungswissenschaften.",
+    "Ziel: Analyse der Instrumentalisierung des Neutralitätsgebots durch Rechtsaußen und Gegenargumente mit **Hannah Arendt**’s Begriffen von Urteilskraft und Öffentlichkeit."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Bildung – Einführung",
+   "punkte": [
+    "BW‑A/Sb2 | **Merle Hummrich** | **Goethe‑Universität Frankfurt** | **2026**"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Begrüßung und Profil von Prof. Dr. Merle Hummrich",
+   "punkte": [
+    "Guten Morgen! Wer erwartet Sie hier?",
+    "**Prof. Dr. Merle Hummrich**, Professorin für Erziehungswissenschaft, Schwerpunkt Schule und Jugend",
+    "Forschungsschwerpunkte: **Bildungsgerechtigkeit**, Schule und Jugend in der Migrationsgesellschaft, methodische Erziehungswissenschaft"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Methodisches Vorgehen",
+   "punkte": [
+    "Fallbeispiele",
+    "Warum widmen wir uns diesem Thema theoretisch?",
+    "Welche Erkenntnisse gibt es bereits dazu?",
+    "Welche Entwicklungen kennzeichnen den Begriff im Forschungsfeld?"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Fall: Aykut Anhan alias Haftbefehl",
+   "punkte": [
+    "Geboren **16. Dezember 1985** in Offenbach am Main; Eltern aus der Türkei, kurdischer Hintergrund.",
+    "Durch Netflix‑Dokumentation „Babo – Die Bildung gegen die Schule: Abbruch“ (**2025**) bekannt, 2022‑2024 gedreht.",
+    "Musikalische Karriere: Debütalbum „Azzlack Stereotyp“ (**2010**), rappt auf Deutsch, Türkisch, Kurdisch und Arabisch.",
+    "Schulische Situation: Verließ die Schule ohne Abschluss; **2025** Ablehnung durch Kultusministerium; 4 Millionen Abrufe in erster Woche."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Leitfragen zur Haftbefehl‑Story",
+   "punkte": [
+    "Mit 13 Jahren: kein Moratorium, keine Bildungsperspektive – welche Freiräume fehlten?",
+    "Schule als Ort: war sie für Aykut nicht passend oder hätte sie ihn als Person verändern können?",
+    "Möglichkeitsraum: Wo hat er sich außerhalb des Schulsystems gebildet?",
+    "Wessen Bildungsideal gilt hier? – Bezüge zu **Humboldt**, **Adorno**, **Horkheimer**, dekolonialen Bildungstheorien."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Unterrichtsbeispiel Chemie",
+   "punkte": [
+    "Lehrerin behauptet: Weder Kohlensäure noch schweflige Säure sind echte Säuren – warum?",
+    "Erik erklärt: Ohne Hydronium‑Ion fehlt ein wichtiger Säurebestandteil.",
+    "Frage nach Bildung: Zeigt Erik Wissen und hat er sich dabei verändert?"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Murmelgruppe – Lernen vs. Bildung",
+   "punkte": [
+    "Diskussion mit Sitznachbar: Unterschied zwischen **Lernen** und **Bildung**.",
+    "Ergebnis: 2–3 Meldungen im Plenum."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Bildung – Definition und Unterschiede",
+   "punkte": [
+    "**Lernen**: Wissensaneignung, messbar, Ergebnis – ich weiß etwas Neues.",
+    "**Bildung**: Selbst‑ und Wissensveränderung, ungewiss, Ergebnis – ich bin anders geworden.",
+    "Bildung ist an eine Sache gebunden, in Kontrollprozesse eingebettet.",
+    "Bildung ist im Ausgang ungewiss, nicht vollständig steuerbar."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Humboldt: Bildung als Wechselwirkung",
+   "punkte": [
+    "**Humboldt**: Bildung als Wechselwirkung mit der Welt."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Wilhelm von Humboldt – Historischer Kontext",
+   "punkte": [
+    "**1767–1835**, Bildungspolitiker und Sprachforscher, Preußen, Stein‑Hardenbergische Reformen.",
+    "**1809/10**: de‑facto Bildungsminister; Gründung der Berliner Universität – Einheit von Lehre und Forschung.",
+    "Bildung ist kein Mittel zum Zweck, sondern ein Selbstzweck: Die Welt begegnet mir, ich begegne ihr.",
+    "Einfluss von **Alexander von Humboldt**, Naturforscher und Weltreisender."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Veränderung der Welt‑ und Selbstverhältnisse",
+   "punkte": [
+    "Wie Kinder die Welt zeichnen – frühe Kindheit: Formen, Schrift, Malerei.",
+    "Beispiel: geometrisches Sonnensystem, Planetenbild."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Humboldts Theorie (1793) zur Bildung",
+   "punkte": [
+    "Der wahre Zweck des Menschen ist die von der **unveränderlichen Vernunft** vorgeschriebene höchste Bildung seiner Kräfte.",
+    "Bildung dient nicht der Nützlichkeit, sondern der Entfaltung des Menschen in seiner gesamten Möglichkeit."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Handzeichen – Eigenwert vs. Nützlichkeit",
+   "punkte": [
+    "Hand hoch: Bildung hat einen Eigenwert (**Humboldt**) – nicht nur zur Sicherung von Beschäftigungsfähigkeit (**Bologna‑Reform 1999**).",
+    "Dies ist keine akademische Debatte, sondern Grundlage jeder Hochschulpolitik."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Wessen Bildung? – Humboldts blinder Fleck",
+   "punkte": [
+    "Universalität bezieht sich auf ein europäisch, männlich, bürgerlich konzipiertes Subjekt.",
+    "Koloniale Wissensordnungen hierarchisieren Sprachen und Kulturen, unsichtbar werden indigene, orale und kollektive Wissensformen.",
+    "**Alexander von Humboldt** spiegelt diese Verortung als Weltreisender und Träger kolonialen Wissens."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Kritische Theorie – Bildung & Verantwortung",
+   "punkte": [
+    "**Kritische Theorie**: Bildung und gesellschaftliche Verantwortung."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Adorno (1971) – Erziehung nach Auschwitz",
+   "punkte": [
+    "**Adorno** (1971): Autonomie als Gegenkraft zum Prinzip von Auschwitz – Reflexion und Selbstbestimmung.",
+    "Bildung muss zur Reflexion befähigen, nicht zur Anpassung.",
+    "Wer gelernt hat zu denken, kann Nein sagen – Anknüpfung an **Kants** Moralisierung."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Horkheimer – Bildung als transformativer Prozess",
+   "punkte": [
+    "**Horkheimer** (1895–1973): Bildung entsteht nicht durch Selbstoptimierung, sondern durch Hingabe an die Sache.",
+    "Gebildet wird man durch echte Auseinandersetzung mit der Welt, nicht durch Selbstoptimierung.",
+    "Ähnlich **Humboldt**, jedoch mit gesellschaftlichem Horizont als Kontext.",
+    "Bildung ist nicht Selbstoptimierung, sondern Auseinandersetzung mit der Welt."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Murmelgruppe – Nicht‑Mitmachen nach Adorno",
+   "punkte": [
+    "Diskussion: Wo benötigen wir heute das von **Adorno** geforderte Nicht‑Mitmachen?",
+    "Ergebnis: 2–3 Stimmen im Plenum."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Dekoloniale Reflexion – Wessen Wissen?",
+   "punkte": [
+    "**Dekoloniale Reflexion**: Wessen Wissen gilt als Bildung?"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Dekoloniale Theorie – epistemische Gewalt",
+   "punkte": [
+    "**Akbaba & Heinemann** (2023), **Lugones** (2010): Dekoloniale Theorien zeigen die historische Verflechtung von Bildung mit kolonialen Unternehmungen.",
+    "Bildungstheorie ist in koloniale Wissensordnungen eingebettet.",
+    "Dekoloniales Lesen macht sichtbar, wessen Standpunkt als universell gilt.",
+    "Lehrkräfte benötigen Wissen über Ungleichheit und Differenz (vgl. **Hummrich/Kramer** 2017)."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Fallvignette – Hoover High School, USA",
+   "punkte": [
+    "English‑Learner‑Programm: Schüler*innen aus Zentralamerika, häufig arbeiten statt zur Schule zu gehen.",
+    "Lehrkräfte **Emilia Binetti** und **Arthur Harris** beobachten unsichtbare Bildungsbiografien.",
+    "Frage: Warum wird das erworbene Wissen nicht als Bildungskapital anerkannt?",
+    "Projekt: **DFG‑Projekt EDUSPACE** (2015‑2021), Leitung **Merle Hummrich**, Mitarbeit u.a. **Dorothee Schwendowius**, **Saskia Terstegen**."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Handzeichen – Persönliche Bildungserfahrungen",
+   "punkte": [
+    "Hand hoch: Wer zu Hause eine andere Sprache als Deutsch sprach?",
+    "Hand hoch: Wer hat etwas Wichtiges gelernt, das in der Schule nie vorkam?",
+    "Hand hoch: Wer hat Familiengeschichte, die im Unterricht eine Rolle spielte? – Bildung entscheidet, was als Wissen gilt."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Adressierung – Sozialisation – Differenz",
+   "punkte": [
+    "**Merle Hummrich** (Goethe‑Universität Frankfurt): Schulische Sozialisation – Wie Kinder zu Schüler*innen und zu wem gemacht werden.",
+    "Forschungsfelder: Sozialisation, Migrationsgesellschaft, erziehungswissenschaftliches Forschen.",
+    "Fragen: Welche Bildungsgelegenheiten werden wahrgenommen? Wessen Biographien gelten als normal?",
+    "Bildung produziert Differenz, auch wenn sie das nicht will."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Aufgabe – Analyse eines Schulobjekts",
+   "punkte": [
+    "Wählen Sie ein Objekt aus Ihrer Schulzeit (Zeugnis, Klassenarbeit, Heft, Foto, Elternbrief).",
+    "Analysieren Sie, welches Wissen als Bildung galt und welches nicht.",
+    "Beziehen Sie eine Position aus der Sitzung (Humboldt, Adorno/Horkheimer oder dekolonial) ein.",
+    "Abgabe: Foto des Objekts (Name geschwärzt) + eine Seite, Orientierung an Tutoriumsvorgaben."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Dank",
+   "punkte": [
+    "Vielen Dank!"
+   ]
+  }
+ ]
+}

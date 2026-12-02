@@ -1,0 +1,434 @@
+{
+ "quelle": "5fba4137b29bfc1e",
+ "art": 2,
+ "folien": 48,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung sowie Innovation",
+   "punkte": [
+    "**Prof. Dr. Birgit Becker**",
+    "Vorlesung im **WS 2026/27**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. **Demokratie** und Demokratiekompetenz … 5. Politische Sozialisation und Fazit"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was ist Demokratie?",
+   "punkte": [
+    "Herrschaftsform/Gesellschaftsform: **Menschenrechte**, **Pluralismus**, **Rechtsstaat**, …",
+    "Lebensform: **Fairness**, **Toleranz**, **Vielfalt**, **Chancengerechtigkeit**, **Solidarität**"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Der mündige Bürger",
+   "punkte": [
+    "Erwerb von Kenntnissen über Grundregeln des **Rechtsstaats**, Verstehen gesellschaftlicher Zusammenhänge, Werte der freiheitlich‑demokratischen Grundordnung",
+    "Achtung der Menschenwürde, Kooperations‑ und Kompromissfähigkeit, Gleichberechtigung, politische Handlungskompetenz, demokratisches Handeln"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Kompetenz",
+   "punkte": [
+    "Kompetenz nach **Weinert** (2002): Zusammenspiel von **Wissen/Kenntnissen**, **Dispositionen/Können/Orientierungen**",
+    "Ziel: Bewältigung variabler Situationen/Aufgaben"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Demokratische Kompetenzen",
+   "punkte": [
+    "Aufgabe: Aufrechterhaltung der **Demokratie** (Herrschaft‑, Gesellschafts‑ und Lebensform)",
+    "Demokratische Kompetenzen = notwendige Kompetenzen (**Wissen**, **Dispositionen**, **Können**)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Handlungskompetenz",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Milgram‑Experiment (1963)",
+   "punkte": [
+    "Versuchsaufbau: 40 männliche **Probanden**, Lehrer‑Rolle, **Schauspieler**‑Schüler, elektrische Schocks 15–450 V",
+    "Bei 300 V keine Reaktion, Versuchsleiter forderte Fortsetzung"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Milgram‑Experiment: Variable",
+   "punkte": [
+    "Abhängige Variable: maximale verabreichte elektrische Spannung (**Volt**)"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Milgram‑Ergebnisse",
+   "punkte": [
+    "Varianten mit Schreien/Abbruch zeigen ähnliche Ergebnisse"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Replikation des Milgram‑Experiments (2009)",
+   "punkte": [
+    "2006‑Replikation, Maschine 15–450 V, Abbruch bei 150 V, Probestromstoß 15 V"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Der mündige Bürger (Wiederholung)",
+   "punkte": [
+    "Erwerb von Kenntnissen über Grundregeln des **Rechtsstaats**, Verstehen gesellschaftlicher Zusammenhänge, Werte der freiheitlich‑demokratischen Grundordnung",
+    "Achtung der Menschenwürde, Kooperations‑ und Kompromissfähigkeit, Gleichberechtigung, politische Handlungskompetenz, demokratisches Handeln"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. Demokratie und Demokratiekompetenz … 4. Politische Sozialisation und Fazit"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "UN‑Kinderrechtskonvention",
+   "punkte": [
+    "Verabschiedet 1989, in Deutschland 1992 in Kraft",
+    "Enthält u.a. **Recht auf Bildung**"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Kinderrechtskonvention: Art. 28 & 29",
+   "punkte": [
+    "Art. 28 – Recht auf Bildung: Schulpflicht, Zugang, regelmäßiger Schulbesuch",
+    "Art. 29 – Bildungsziele: Entfaltung, Menschenrechte, **Toleranz**, Gleichberechtigung, Umweltschutz"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Schulgesetz: Bildungs‑ und Erziehungsauftrag",
+   "punkte": [
+    "Recht auf Bildung und Auftrag umfassen Vermittlung demokratischer Kompetenzen",
+    "Verankert in **§ 1** und **§ 2** des **Hessischen Schulgesetzes**"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Hessisches Schulgesetz § 2 (1‑2)",
+   "punkte": [
+    "Schulen befähigen, Grundrechte wirksam werden zu lassen, Rechte zu wahren",
+    "Staatsbürgerliche Verantwortung übernehmen, demokratische Staatsgestaltung"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Hessisches Schulgesetz § 2 (3‑7)",
+   "punkte": [
+    "Erfahrung christlicher/humanistischer Traditionen, ethisches Handeln, Toleranz, Gerechtigkeit",
+    "Gleichberechtigung, Kulturen kennen, vorurteilsfrei begegnen, friedliches Zusammenleben"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Hessisches Schulgesetz § 2 (8‑9)",
+   "punkte": [
+    "Erkennen von Auswirkungen des Handelns auf Lebensgrundlagen, Verantwortung für künftige Generationen",
+    "Berufsorientierung, lebenslanges Lernen, sinnvolle Freizeitgestaltung"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Erziehungs‑ und Bildungsauftrag (Brezinka)",
+   "punkte": [
+    "Erziehung = bewusste Beeinflussung der Persönlichkeit, Erwerb von Fähigkeiten, Haltungen, Werte",
+    "Maßstab: Wertordnung des Erziehers und Auftraggebers"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Gesellschaftliche Teilsysteme",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Funktionen der Schule (Fend)",
+   "punkte": [
+    "Enkulturation/kulturelle Reproduktion",
+    "Qualifikation",
+    "Allokation",
+    "Integration und Legitimation"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Schule‑Gesellschaft‑Zusammenhang (Fend)",
+   "punkte": []
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. Demokratie und Demokratiekompetenz … 4. Politische Sozialisation und Fazit"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Demokratie ist keine Selbstverständlichkeit",
+   "punkte": [
+    "„Niemand wird als **Demokrat** geboren!“",
+    "„**Demokraten** fallen nicht einfach vom Himmel!“"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Politische Bildung und Erziehung (KMK 2018)",
+   "punkte": [
+    "Ziel: Wissen vermitteln, Werthaltungen fördern, Teilhabe, Verantwortung, Engagement",
+    "Aufgabe: Lerngelegenheiten organisieren, gelebte Demokratie als Qualitätsmerkmal"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Politische Bildung und Erziehung (Grafik)",
+   "punkte": []
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Politische Bildung und Erziehung (Zitat)",
+   "punkte": [
+    "Schule als Ort gelebter Demokratie: Würde, Toleranz, Zivilcourage, gewaltfreie Konfliktlösung",
+    "Vermittlung von Wissen, kritische Reflexion, Perspektivwechsel, Minderheitenverständnis"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Förderung demokratischer Kompetenzen",
+   "punkte": [
+    "Lerngelegenheiten: Wissen (Politik‑/Gesellschaftsfächer)",
+    "Können: Schulkultur, Unterrichtsgestaltung, Kooperation",
+    "Dispositionen: Partizipation, Verantwortung, Selbst‑ und Sozialkompetenzen"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Erleben von Demokratie in der Schule",
+   "punkte": [
+    "Schulkultur",
+    "Erleben von Demokratie",
+    "Erwerb von demokratischen Kompetenzen",
+    "Quelle: Weinert 2000, S.12 (eigene modifizierte Darstellung)"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Quelle",
+   "punkte": [
+    "Gugel 2010, S.367"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Erwerb demokratischer Kompetenzen: Top‑down vs. bottom‑up?",
+   "punkte": [
+    "Welcher Weg ist optimal zur Vermittlung demokratischer Kompetenzen?",
+    "Kritik an klassischer „Werteerziehung“"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Traditionelle Werteerziehung: Top‑down‑Perspektive",
+   "punkte": [
+    "Ziel: gutes Leben und Zusammenleben",
+    "Werteerziehung mit internalisierten Werten",
+    "Moral, Normen",
+    "Quelle: Wahl 2015, S.7"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Exkurs: Werte und Verhalten",
+   "punkte": [
+    "Nur mäßiger Zusammenhang zwischen abstrakten Werten und konkretem Verhalten",
+    "Viele Bewertungen erfolgen unbewusst und steuern Verhalten",
+    "Emotionen, Intuitionen beeinflussen Verhalten stark",
+    "Rolle der Situation und nachträgliche Rationalisierung"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Experiment von Darley & Batson, 1973",
+   "punkte": [
+    "40 Theologie‑Studierende",
+    "Treatment: Vortrag zum barmherzigen Samariter vs. anderes Thema, variiert Zeitdruck",
+    "Abhängige Variable: Hilfsbereitschaft (Skala 0‑5)",
+    "Ergebnis: Kein klarer Effekt des Zeitdrucks"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Bottom‑up‑Perspektive",
+   "punkte": [
+    "Ziel: gutes Leben und Zusammenleben",
+    "Verinnerlichte Werte als Verhaltensmotivation",
+    "Grundbedürfnisse, Grundemotionen und Kompetenzen beeinflussen Verhalten",
+    "Quelle: Wahl 2015, S.136"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Was fördert moralisches Verhalten?",
+   "punkte": [
+    "Ziel: gutes Leben und Zusammenleben",
+    "Emotionale Grundstimmung, Tugenden, Werte, Verhaltensdispositionen, Kompetenzen",
+    "Mittel: Persönlichkeitsentwicklung, Werteerziehung, Ethikunterricht",
+    "Quelle: Wahl 2015, S.143"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Was fördert moralisches Verhalten?",
+   "punkte": [
+    "Individuelle Grundstimmung, Verhaltensdispositionen und Kompetenzen für Sicherheit, Gesundheit, Wohlergehen, Autonomie",
+    "Soziale Verhaltensdispositionen und Kompetenzen für den Umgang mit anderen",
+    "Quelle: Wahl 2015, S.149f."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Literaturempfehlung für Interessierte",
+   "punkte": [
+    "Wahl K. (2015). Wie kommt die Moral in den Kopf? Springer Spektrum. DOI:10.1007/978-3-642-55407-0",
+    "Elektronische Ressource in der Universitätsbibliothek verfügbar"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Beutelsbacher Konsens",
+   "punkte": [
+    "Überwältigungsverbot: keine „Überrumpelung“",
+    "Kontroversitätsgebot: Kontroverse Themen müssen im Unterricht kontrovers erscheinen",
+    "Schülerorientierung: Analyse politischer Situation und eigene Interessen, Handlungsoptionen entwickeln",
+    "Quelle: Wehling 1977, S.179f."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. Demokratie und Demokratiekompetenz",
+    "2. Erziehungs‑ und Bildungsauftrag der Schule",
+    "3. Erwerb demokratischer Kompetenzen in der Schule",
+    "4. Politische Sozialisation und Fazit (a. Politische Bildung, Erziehung und Sozialisation; b. Fazit)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Erziehung, Bildung, Sozialisation",
+   "punkte": [
+    "Sozialisation: Alle Einflüsse auf die politische Sozialisation, inkl. ungeplanter und unbewusster Einflüsse",
+    "Bildung: „Gebildet sein“ als gezielte, bewusste normative Zielsetzung des Sozialisationsprozesses",
+    "Erziehung: normative Zielsetzung für die Persönlichkeitsentwicklung",
+    "Quelle: Hurrelmann & Bauer 2018, S.15f."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Fazit",
+   "punkte": [
+    "Demokratie ist mehr als eine Herrschaftsform",
+    "Demokratie und mündige Bürger:innen sind keine Selbstverständlichkeit",
+    "Schulen haben den Erziehungs‑ und Bildungsauftrag, demokratische Kompetenzen zu vermitteln",
+    "Demokratie muss im Schulalltag (Schulkultur) erlebt werden; ganzheitliche Persönlichkeitsentwicklung inkl. Selbst‑ und Sozialkompetenzen"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Literatur",
+   "punkte": [
+    "Abendschön 2007; Burger 2009; Darley & Batson 1973; Edelstein 2007; Fend 2008; Gugel 2010; Himmelmann 2007; Hurrelmann & Bauer 2018 – umfassende Quellen zu Demokratie, Moral und Erziehung"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Literatur",
+   "punkte": [
+    "Koller 2009; KMK‑Beschluss 2018; Milgram 1963; Schmid & Watermann 2016; Seel & Hanke 2015; Wahl 2015; Wehling 1977; Weinert 2000, 2002 – weitere Fachliteratur"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Pflichtliteratur",
+   "punkte": [
+    "Engartner 2010, Kapitel 2.2 (Politische Bildung in Zeiten gesellschaftlicher Differenzierung)",
+    "Schmid & Watermann 2016, Abschnitt 1‑2 (Demokratische Bildung)",
+    "UN‑Kinderrechtskonvention Art. 28 & 29",
+    "Hessisches Schulgesetz §§ 1‑2 – alle Texte in Moodle verfügbar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "quelle": "1a69e55b06eafef6",
+ "art": 2,
+ "folien": 48,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung sowie Innovation",
+   "punkte": [
+    "Das perfekte Bildungssystem?",
+    "Bildung in komplexen Gesellschaften",
+    "Prof. Dr. Julian Garritzmann",
+    "Vorlesung 2. Oktober 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Zusammenfassung letzte Sitzung",
+   "punkte": [
+    "Warum unterscheiden sich Bildungssysteme?",
+    "Bildungssysteme & Bildungspolitik werden von zahlreichen Faktoren beeinflusst.",
+    "3 Theorie‑Schulen: 1. Sozio‑ökonomische 2. Politische Akteure 3. Institutionen",
+    "Weitere Faktoren z.B. Ereignisse, Patronage/Klientelismus, race inequality, school boards, … Beispiel: Warum haben Deutschland & Schweden unterschiedliche Bildungssystem?"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Vergleich von Bildungssystemen",
+   "punkte": [
+    "Traditionell wenige Kinder in Kitas (ca. 10 %), heute ca. 35 %",
+    "Sehr frühes Tracking (10 Jahre) vs. sehr spätes Tracking (16 Jahre)",
+    "Starkes duales Ausbildungssystem vs. relativ frühe & starke Akademisierung",
+    "Relativ geringe Bildungsausgaben vs. relativ hohe Bildungsausgaben; These: Parteipolitik + Pfadabhängigkeiten"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Übersicht",
+   "punkte": [
+    "Bildung als Allheilmittel? Gibt es das perfekte Bildungssystem?",
+    "Das komplexe Zusammenspiel von Bildungspolitik & Sozialpolitik",
+    "Das komplexe Zusammenspiel von Bildung & Kapitalismus"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Quelle",
+   "punkte": [
+    "2. Oktober 2026 BW‑A/Sb2 – Prof. Garritzmann Quelle: https://traeumen.org/traumsymbole/reisen-reise"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Bildung als Allheilmittel?",
+   "punkte": []
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Bildung hat zahlreiche positive gesellschaftliche Effekte",
+   "punkte": [
+    "Auf Individualebene: höhere Löhne (Mincer 1958) und bessere Arbeitsbedingungen, geringere Jugendarbeitslosigkeit (Breen 2005)",
+    "Auf Individualebene: mehr politische Partizipation & Engagement (Mettler 2002) und trägt zu sozialem Aufstieg bei (Breen/Jonsson 2005)",
+    "Auf Individualebene: höhere Lebenserwartung",
+    "Auf Länderebene: mehr Wachstum (Barro 2001), gesellschaftlicher Zusammenhalt (Green et al. 2006), stabilere Demokratien"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Quellen",
+   "punkte": [
+    "Mincer, J. (1958). Investment in Human Capital and Personal Income Distribution. Journal of Political Economy, 66(4), 281‑302.",
+    "Breen, R. (2005). Explaining Cross‑National Variation in Youth Unemployment. European Sociological Review, 21(2), 125‑134.",
+    "Mettler, S. (2002). Bringing the State Back in to Civic Engagement. American Political Science Review, 96(2), 351‑365.",
+    "Breen, R. & Jonsson, J.O. (2005). Inequality of Opportunity in Comparative Perspective. Annual Review of Sociology, 31, 223‑243."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Beispiele für Zielkonflikte",
+   "punkte": [
+    "Starke duale Ausbildung + niedrige Jugendarbeitslosigkeit + niedrigere Lohnungleichheit + „diversified quality production“ (Wolfgang Streeck) – jedoch höhere Bildungs‑ und Geschlechterungleichheit, anfälliger für Deindustrialisierung",
+    "Niedrige Studiengebühren + weniger Verschuldung + geringere Hürden für Kinder aus einkommensschwächeren Schichten – jedoch weniger Geld im Hochschulsystem, höhere Steuern, ggf. „negative Umverteilung“"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Zielkonflikte (III)",
+   "punkte": [
+    "Niedrige öffentliche Kosten vs. Niedrige private Kosten",
+    "Hohes Enrollment vs. Hohe Qualität"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Öffentliche Bildungsausgaben",
+   "punkte": [
+    "Öffentliche Bildungsausgaben: 6.03 % des BIP; davon 12 % für tertiäre Bildung",
+    "Immatrikulationsquote: 19,38 %; Unis: 26 staatlich, 102 private Anbieter",
+    "Studiengebühren ca. 2500 € (≈ Hälfte des Jahreseinkommens ärmerer Haushalte); 2015/16 erhöht → #FeesMustFall‑Proteste",
+    "Zugang historisch durch race inequality (Apartheid); Vorschlag Gebühren zu erhöhen, um negative Umverteilung zu vermeiden – Pfadabhängigkeiten → Persistenz von Ungleichheit"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Zwischenfazit",
+   "punkte": [
+    "Bildung adressiert nicht alle sozialen Probleme allein – Zielkonflikte bleiben",
+    "Kein „perfektes Bildungssystem“ oder „perfekte Bildungspolitik“",
+    "Entscheidung, was maximiert werden soll, ist normative, nicht rein wissenschaftlich",
+    "Frage bleibt immer politisch"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Das komplexe Zusammenspiel von Bildungspolitik & Sozialpolitik",
+   "punkte": []
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Bildung allein kann nicht alle sozialen Probleme lösen",
+   "punkte": [
+    "Bildungssysteme müssen im Zusammenspiel mit anderen sozialen Systemen verstanden werden",
+    "Sozialpolitik (Wohlfahrtsstaaten) ist ein zentraler Bezugsrahmen",
+    "Beziehungen können komplementär sein (Skandinavien) oder substituierend (angel‑sächsische Länder: Bildung > Sozialpolitik; Kontinentaleuropa: Sozialpolitik > Bildung)",
+    "Heidenheimer unterscheidet unterschiedliche Zusammenwirkungsformen"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Quelle",
+   "punkte": [
+    "2. Oktober 2026 BW‑A/Sb2 – Prof. Garritzmann Quelle: Eigene Darstellung, unveröffentlicht"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Welche sozialen Probleme (bzw. Risiken) gibt es?",
+   "punkte": []
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Welche sozialen Probleme (bzw. Risiken) gibt es?",
+   "punkte": [
+    "Industrielles Zeitalter → „Alte“ soziale Risiken, kompensierende Sozialpolitik",
+    "Postindustrielles Zeitalter → „Neue“ soziale Risiken, Sozialinvestitionen (Esping‑Andersen 2002; Morel et al. 2012)",
+    "Ziel: Schaffung, Erhalt und Mobilisierung von Humankapital (Garritzmann et al. 2017)",
+    "Bildungspolitik wird Kernbestandteil des modernen Wohlfahrtsstaats"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Quelle",
+   "punkte": [
+    "Busemeyer, M. R. & Garritzmann, J. L. (2019). Bildungspolitik und der Sozialinvestitionstaat. In: H. Obinger & M. G. Schmidt (Hrsg.) Handbuch der Sozialpolitik (S. 783‑805). VS Springer."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Sozialinvestitionen + Ungleichheit",
+   "punkte": [
+    "Sozialinvestitionen + Ungleichheit",
+    "Finanzierbarkeit",
+    "Kompensation –",
+    "Kompensation + Armut Beschäftigung in Wissensgesellschaft"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Wohlfahrtsstaatstypologien & Bildungsregime",
+   "punkte": [
+    "Fokus auf (Sozial‑ & Bildungs‑)Ausgaben, sagt wenig über konkrete Bildungs‑ & Sozialpolitik",
+    "Typologie nach Esping‑Andersen (1990): Sozialdemokratisch (Skandinavien), Liberal (Angelsächsische Länder), Konservativ (Kontinentaleuropa)",
+    "De‑Kommodifizierung: Leichtigkeit, einen sozial‑akzeptierten Lebensstandard unabhängig vom Markt zu erreichen",
+    "Stratifizierung: Art und Weise, wie der Staat Ungleichheiten erzeugt"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Bildungsmuster",
+   "punkte": [
+    "2. Oktober 2026 BW‑A/Sb2 – Prof. Garritzmann",
+    "Wir finden ähnliche Muster für Bildung",
+    "Quelle: Busemeyer, M. R. (2015). Bildungspolitik im internationalen Vergleich (S. 95). UTB."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Zwischenfazit",
+   "punkte": [
+    "Bildungs‑ und Sozialsysteme sind eng verzahnt, müssen parallel analysiert werden",
+    "Alte und neue soziale Risiken können mit kompensierender und/oder Bildungspolitik & Sozialinvestitionen adressiert werden",
+    "Bildung & Bildungspolitik sind Kernbestand moderner Wohlfahrtsstaaten in der Wissensgesellschaft",
+    "Es gibt große Länderunterschiede"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Das komplexe Zusammenspiel von Bildung & Kapitalismus",
+   "punkte": []
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Bildung & Kapitalismus",
+   "punkte": [
+    "Arbeitsbeziehungen",
+    "Bildungssystem",
+    "Sozialsystem",
+    "Finanzsystem („Corporate Governance“)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Abschluss",
+   "punkte": [
+    "2. Oktober 2026 BW‑A/Sb2 – Prof. Garritzmann",
+    "Aber langsam, eins nach dem anderen…",
+    "Quelle: https://static.wixstatic.com/media/70fb17_6667f2b28a5947f783d58e7802f8e201~mv2.jpg"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Kernargumente",
+   "punkte": [
+    "1) Es gibt nicht **DEN Kapitalismus**, sondern verschiedene Spielarten: **Koordinierte Marktwirtschaften** vs. **Liberale Marktwirtschaften** (z.B. Deutschland, USA) → Koordination & Kooperation → Märkte"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Was macht Deutschland? Was macht Europa?",
+   "punkte": []
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Literatur",
+   "punkte": [
+    "Hall, P. A. & Soskice, D. (2001). *An Introduction to Varieties of Capitalism*. In P. A. Hall & D. Soskice (Hrsg.), *Varieties of Capitalism* (S. 1‑68). Oxford University Press."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Kernargumente",
+   "punkte": [
+    "1) Es gibt nicht **DEN Kapitalismus**, sondern verschiedene Spielarten, die sich durch unterschiedliche Institutionen (z.B. Bildungssysteme) auszeichnen.",
+    "2) Institutionen verstärken sich gegenseitig → **institutionelle Komplementaritäten**.",
+    "3) Keine Spielart ist besser als die andere → **komparative Vorteile**."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Sphäre 1: (Aus‑)Bildungssystem",
+   "punkte": [
+    "Bildungssystem"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Sphäre 1: (Aus‑)Bildungssystem",
+   "punkte": [
+    "Liberale Marktwirtschaften: kaum berufliche Bildung, stattdessen akademische Bildung → generelle Skills, radikale Innovation; Marktmechanismen über Bildung & Löhne."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Warum diese Unterschiede?",
+   "punkte": [
+    "Koordinierte Marktwirtschaften: Industrialisierung unter autoritärem System (z.B. Deutschland, Japan), Handwerks‑Gilden eingebunden in Politik („Korporatismus“), Konflikt zwischen Gilden & Industrie, kein starker Klassenkonflikt.",
+    "Liberale Marktwirtschaften: Industrialisierung unter liberalen Systemen (z.B. USA, UK), Gilden nicht entwickelt bzw. zerstört, Klassenkonflikt zwischen Gewerkschaften & Arbeitgebern, Konflikt high‑ vs. low‑skilled."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Sphäre 2: Arbeitsbeziehungen",
+   "punkte": [
+    "Arbeitsbeziehungen"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Sphäre 2: Arbeitsbeziehungen",
+   "punkte": [
+    "Koordinierte Marktwirtschaften: starke Gewerkschaften & Arbeitgeberverbände → Kooperation; Lohnverhandlung über Sektor/Nation; betriebliche & Unternehmensmitbestimmung; Kündigungsschutz, langfristige Beschäftigung.",
+    "Liberale Marktwirtschaften: schwache Gewerkschaften, starke Arbeitgeber → Markt; Lohnverhandlung auf Unternehmensebene; keine Mitbestimmung; Top‑down‑Management; Hire‑and‑fire ermöglicht kurzfristige Anpassungen."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Sphäre 3: Finanzsystem",
+   "punkte": [
+    "Corporate Governance"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Sphäre 3: Finanzsystem",
+   "punkte": [
+    "Koordinierte Marktwirtschaften: „Geduldiges Kapital“ (Hausbanken), langfristige Beziehungen, **Stakeholder capitalism**.",
+    "Liberale Marktwirtschaften: Kapitalmärkte, Streubesitz, **Shareholder capitalism**."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Sphäre 4: Sozialsystem",
+   "punkte": []
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Sphäre 4: Sozialsystem",
+   "punkte": [
+    "Koordinierte Marktwirtschaften: hohe soziale Sicherung (Sozialpolitik & Kündigungsschutz) → Dekommodifizierung, Anreize für spezifische Skills.",
+    "Liberale Marktwirtschaften: niedrige soziale Sicherung → Kommodifizierung, Anreize für generelle Skills."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 50,
+   "titel": "Literatur",
+   "punkte": [
+    "Hall, P. A. & Soskice, D. (2001). *An Introduction to Varieties of Capitalism*. In P. A. Hall & D. Soskice (Hrsg.), *Varieties of Capitalism* (S. 1‑68). Oxford University Press."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Institutionelle Komplementaritäten & Komparative Vorteile",
+   "punkte": [
+    "**Institutionelle Komplementaritäten**: Das Funktionieren einer Institution beeinflusst das andere; Institutionen verstärken sich gegenseitig; Markt oder Kooperation.",
+    "**Komparative Vorteile**: Keine Spielart ist grundsätzlich besser; komplementäre Institutionen schaffen Vorteile/Nachteile."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Zwischenfazit",
+   "punkte": [
+    "Institutionen sind eng verzahnt.",
+    "Bildungssysteme müssen im Zusammenspiel mit Sozial‑ und Wirtschaftssystemen verstanden werden.",
+    "Kapitalismus lässt sich nicht ohne Bildungssysteme erklären.",
+    "VoC erklärt die Schwierigkeit von Bildungsreformen und warum Institutionen nicht einfach transplantierbar sind (z.B. Duale Ausbildung)."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Ausblick",
+   "punkte": [
+    "Bisheriger Fokus: koordinierte vs. liberale Marktwirtschaften.",
+    "Weitere Spielarten: abhängige Marktwirtschaften (Zentral‑ & Osteuropa).",
+    "Hierarchische Marktwirtschaften (Lateinamerika).",
+    "Netzwerk‑basierte Marktwirtschaften (Nordostasien) & staatlich‑geführte Marktwirtschaften (China, Südasien)."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Zusammenfassung & Ausblick",
+   "punkte": [
+    "Bildung hat zahlreiche positive Aspekte, ist aber kein Allheilmittel; Zielkonflikte bleiben.",
+    "Bildungssysteme sind eng verknüpft mit Sozialpolitik und dem jeweiligen Kapitalismus‑Typ.",
+    "Politikwissenschaftliche Fragen: Was sind Bildungssysteme? Wie und warum unterscheiden sie sich? Wie hängen sie mit anderen sozialen Systemen zusammen?"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Pflichtliteratur",
+   "punkte": [
+    "Allmendinger, J. (2009). *Der Sozialstaat des 21. Jahrhunderts braucht zwei Beine.* Aus Politik und Zeitgeschichte, 45, 3‑5.",
+    "Busemeyer, M. R. (2015). *Bildungspolitik im internationalen Vergleich.* UTB, Kapitel 4 (S. 93‑121).",
+    "Garritzmann, J. G. (2023). *Kapitalismus: Zur Einführung.* Junius, Kapitel 3 (S. 45‑69).",
+    "Hall, P. A. & Soskice, D. (2001). *An Introduction to Varieties of Capitalism.* Oxford University Press, S. 1‑68."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Abschluss",
+   "punkte": [
+    "I hope you disagree by now!"
+   ]
+  }
+ ]
+}

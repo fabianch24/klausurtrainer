@@ -1,0 +1,345 @@
+{
+ "quelle": "70e92b3bc5a73c00",
+ "art": 2,
+ "folien": 43,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung & Innovation – Titelblatt",
+   "punkte": [
+    "Grundbegriffe: **Sozialisation** – Prof. Dr. Birgit Becker – Vorlesung WS 2026/27"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Gliederung – Überblick",
+   "punkte": [
+    "1. **Sozialisation**: Grundidee (inkl. Grundbegriffe, Durkheim‑Definition) 2. Weiterentwicklungen durch soziologische & psychologische Theorien 3. **Sozialisation** als produktive Verarbeitung der Realität (Hurrelmann & Bauer)",
+    "4. Schule als **Sozialisation**‑Kontext 5. Gegenüberstellung von Erziehung, Bildung, **Sozialisation** und Fazit"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Erziehung, Bildung, Sozialisation – Begriffsverknüpfung",
+   "punkte": [
+    "Diagramm: **Bildung** und **Erziehung** → Erwerb/Entwicklung von Persönlichkeitsfähigkeiten; **Sozialisation** als Kontext"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Persönlichkeitsentwicklung – Definition",
+   "punkte": [
+    "Persönlichkeit (nach **Hurrelmann & Bauer**, 2018): individuelle Struktur aus körperlichen, psychischen Merkmalen, Eigenschaften, Dispositionen",
+    "Persönlichkeitsentwicklung: Veränderung wesentlicher Elemente dieser Struktur im Lebensverlauf"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Fragen zu Bildung, Erziehung, Sozialisation",
+   "punkte": [
+    "Was versteht man unter **Bildung**, **Erziehung**, **Sozialisation**? Was sind die Unterschiede?"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Erziehung & Bildung – Zielsetzung",
+   "punkte": [
+    "Gezielte, bewusste Einflüsse auf Eigenständigkeit, Selbstbestimmung und Persönlichkeitsentwicklung durch Wissenserwerb"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Einfluss der Umwelt auf Persönlichkeitsentwicklung",
+   "punkte": [
+    "Umweltfaktoren: Schule, Freunde, Familie, Medien, Vereine – soziale Prägung des Menschen"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Émile Durkheim (1858‑1917) – Begründer des Sozialisationkonzepts",
+   "punkte": [
+    "Zitat: Gesellschaft gestaltet den Menschen nach ihren Bedürfnissen (Durkheim, 1903)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Durkheim: Sozialisation als Vergesellschaftung",
+   "punkte": [
+    "Sozialisation = Verinnerlichung gesellschaftlicher Normen (Internalisierung)",
+    "Prozess formt Persönlichkeit gesellschaftsfähig"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Bedürfnisse der Gesellschaft an den Menschen",
+   "punkte": [
+    "Fragen: Wie braucht die Gesellschaft den Menschen? Was sind ihre „Bedürfnisse“?"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Gliederung – Theorieteil mit Details",
+   "punkte": [
+    "Erweiterte Unterpunkte: a) Dahrendorf: Homo sociologicus, b) Coleman‑„Boot“, c) Bronfenbrenners ökosystemischer Ansatz, d) Soziales Lernen (Bandura)"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Soziologische Theorien der Sozialisation",
+   "punkte": [
+    "System‑, Handlungs‑ und Gesellschaftstheorien (Hurrelmann & Bauer, 2018, S. 56) – Fokus auf Zusammenhang von Gesellschaft und individueller Entwicklung"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Psychologische & neurobiologische Theorien",
+   "punkte": [
+    "Persönlichkeitstheorien, Lern‑ und Bewältigungstheorien, Entwicklungstheorien, neurobiologische Theorien (Hurrelmann & Bauer, 2018, S. 89) – Ausgangspunkt: Individuum"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 17,
+   "titel": "Dahrendorf: Homo sociologicus",
+   "punkte": [
+    "Mensch als Träger sozial vorgeformter Rollen (Dahrendorf, 1958/2006)",
+    "Soziale Positionen = Ort im Feld sozialer Ansprüche; Rollenverhalten und Rollenattribute",
+    "Rollen sind gesellschaftliche Fakten, nicht an konkrete Individuen gebunden"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Coleman‑„Boot“ – Makro‑ und Mikroebene",
+   "punkte": [
+    "Makroebene: gesellschaftliche Phänomene A & B, Logik der Situation, Aggregation",
+    "Mikroebene: Bedingungen für Individuum, Logik der Selektion, Handlungstheorie",
+    "Erklär‑Video (2:39 min) verlinkt"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Das Coleman‑„Boot“",
+   "punkte": [
+    "Erklär‑Video (2:39 min): https://youtu.be/yj6oRzHlFmo",
+    "(Seminar an der Universität Göttingen)",
+    "BW‑A/Sb2: Einführung in Erziehung sowie Innovation – Dozentin: Becker"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Bronfenbrenners ökosystemischer Ansatz",
+   "punkte": [
+    "Grafik (Wikipedia) – Quelle: Bronfenbrenner, 1986"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 23,
+   "titel": "Bandura (1965) – Bobo‑Doll‑Experiment",
+   "punkte": [
+    "Versuchsaufbau: Kinder (42‑71 Mon.) sahen aggressives Verhalten von „Rocky“ gegenüber Puppe „Bobo“",
+    "Drei Filmenden: Belohnung, Bestrafung, keine Konsequenz – danach freie Spielphase",
+    "Ergebnis: Nachahmung abhängig vom Filmende; Belohnung steigert, Bestrafung senkt Nachahmung"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Soziales Lernen nach Bandura",
+   "punkte": [
+    "Aneignung von Normen, Erwartungen, Regeln der sozialen Umwelt (Hurrelmann & Bauer, 2018, S. 66); Lernen am sozialen Modell"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Paradigmenwechsel in der Sozialisation‑Forschung",
+   "punkte": [
+    "Integration des Menschen in autonome, handlungsfähige Gesellschaft – Entwicklung von Persönlichkeit und sozialer Ordnung"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Gliederung – Fokus auf Definition & Annahmen",
+   "punkte": [
+    "Punkte: 1‑3 mit Definition von Hurrelmann & Bauer, Annahmen; 4 Schule, 5 Gegenüberstellung"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Definition von Sozialisation (Hurrelmann & Bauer, 2018)",
+   "punkte": [
+    "Sozialisation = produktive Verarbeitung innerer (psychisch‑körperlicher) und äußerer (sozial‑physischer) Realität; lebenslanger Prozess"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Annahmen zur produktiven Realitätsverarbeitung",
+   "punkte": [
+    "Sozialisation = lebenslanger Prozess der Persönlichkeitsentwicklung",
+    "Menschen passen Verarbeitungsstrategien an Herausforderungen an, konstruieren ihre Biografie",
+    "Entwicklung im Wechselspiel von Anlage und Umwelt; aktive Aneignung und Gestaltung"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Produktive Verarbeitung – weitere Aspekte",
+   "punkte": [
+    "Wechselspiel zwischen inneren Anlagen und äußerer Umwelt",
+    "Aktive, dauerhafte, individuelle Auseinandersetzung mit Realität (Aneignung & Gestaltung)",
+    "„Produktive Verarbeitung“ ≠ automatisch erfolgreiche Verarbeitung"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Individuation & gesellschaftliche Integration",
+   "punkte": [
+    "Wechselseitige Beziehung zwischen Persönlichkeits‑ und Gesellschaftsentwicklung – interdependenter Zusammenhang"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Gliederung",
+   "punkte": [
+    "Übersicht der Vorlesungsinhalte von Sozialisation bis Fazit"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Primäre, sekundäre und tertiäre Sozialisationsinstanzen",
+   "punkte": [
+    "Primäre Instanz: **Familie**",
+    "Sekundäre Instanz: **Bildungseinrichtungen**",
+    "Tertiäre Instanz: **Freizeitorganisationen**, **Medien**"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Sekundäre Sozialisationsinstanzen",
+   "punkte": [
+    "Bildungs‑ und Erziehungsinstitutionen vermitteln gezielte Persönlichkeitseigenschaften",
+    "Expliziter Erziehungs‑ und Bildungsauftrag",
+    "Professionell ausgebildete Fachkräfte (Erzieher:innen, Lehrer:innen, Sozialarbeiter:innen)",
+    "Wachsende Bedeutung: immer mehr Erziehungs‑ und Bildungsaspekte werden hier übernommen"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Sekundäre Sozialisationsinstanzen – Institutionen",
+   "punkte": [
+    "Horte, Heime, Kinder‑ und Jugendfreizeiteinrichtungen",
+    "Kindergärten, Grundschulen, Sekundarstufe",
+    "Weiterbildung, Berufsbildung"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Sozialisation in der Schule",
+   "punkte": [
+    "**Bildungs‑ und Erziehungsauftrag** der Schule",
+    "Vermittlung von Wissen, Fähigkeiten, Orientierungen und Kompetenzen"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Leistung und Persönlichkeitsentwicklung",
+   "punkte": [
+    "**Leistungsprinzip**: Qualifikations‑ und Allokationsfunktion",
+    "Unintendierte Einflüsse: Leistungsorientierte Motivation, Desinteresse an Lerninhalten",
+    "Schulischer (Miss‑)Erfolg beeinflusst Selbstkonzept, Wohlbefinden"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Heimlicher Lehrplan",
+   "punkte": [
+    "Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen (**hidden curriculum**)",
+    "„Goldene Mitte“: Grundkurs in sozialen Regeln, Routinen für Schüler:innen und Lehrkräfte"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Heimlicher Lehrplan – Lerninhalte",
+   "punkte": [
+    "Unterdrückung von Spontanität",
+    "Entwicklung von Schülerstrategien für den Schulalltag",
+    "Umgang mit Unwissen, Interesse, Selbstverheimlichung und Engagement"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Gliederung",
+   "punkte": [
+    "Wiederholung der Vorlesungsstruktur von Sozialisation bis Fazit"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Erziehung, Bildung, Sozialisation – Gegenüberstellung",
+   "punkte": [
+    "**Erziehung**: gezielte, bewusste Einflussnahme auf Persönlichkeitsentwicklung",
+    "**Bildung**: Kultivierung von Wissen, Fähigkeiten und menschlicher Mündigkeit",
+    "**Sozialisation**: sämtliche Einflüsse auf die Persönlichkeitsentwicklung"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Erziehung, Bildung, Sozialisation – Definitionen",
+   "punkte": [
+    "**Sozialisation**: alle Einflüsse auf die Persönlichkeitsentwicklung",
+    "**Bildung**: gezielte, bewusste Normsetzung und Wissensaneignung",
+    "**Erziehung**: Einflussnahme auf die Selbstbestimmung und Persönlichkeitsentwicklung"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturverzeichnis: Bandura 1965; Bronfenbrenner 1986; Coleman 1990; Dahrendorf 2006; Durkheim 1984; Esser 1999; Haug 2014; Hurrelmann & Bauer 2018; Jackson 1975; Zimmermann 2006"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Pflichtliteratur",
+   "punkte": [
+    "Grundlagentext: Hurrelmann & Bauer 2018, Kapitel 1, Abschnitt 2.1, Abschnitt 3.3.1, Kapitel 4 (online in Moodle)"
+   ]
+  }
+ ]
+}
