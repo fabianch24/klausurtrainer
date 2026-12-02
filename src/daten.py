@@ -43,6 +43,13 @@ try:
     FOLIEN = json.load(open(os.path.join(os.path.dirname(HIER), "wissen", "folien.json"), encoding="utf-8"))
 except (OSError, ValueError):
     FOLIEN = {}
+# Ersatz (5.60.1): Liegt keine „NN. Vorlesung – …“-PDF im Vorlesungsordner, den das Google-Skript sieht, gilt die Datei, aus der die Einheit gebaut wurde
+# (vorlesungen/verarbeitet.json, Feld dateien). Grund: Seit 27.11. landen am PC einsortierte Dateien in einem zweiten Studium-Ordner in Drive.
+try:
+    QUELLE = {d: {"id": i, "name": str(e.get("name", ""))} for i, e in json.load(open(os.path.join(os.path.dirname(HIER), "vorlesungen", "verarbeitet.json"), encoding="utf-8")).get("dateien", {}).items()
+              for d in e.get("dateien", []) if str(d).startswith("src/inhalt/")}
+except (OSError, ValueError, AttributeError):
+    QUELLE = {}
 
 
 def stoff(d):
@@ -104,6 +111,10 @@ def modul(kz):
     for nr, liste in (FOLIEN.get(kz) or {}).items():
         if str(nr).isdigit() and int(nr) in vls:
             vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in liste if d.get("id")]
+    for v in vls.values():
+        q = QUELLE.get(f"src/inhalt/{kz}/v{v['nr']:02d}.json") or QUELLE.get(f"src/inhalt/{kz}/v{v['nr']:02d}.py")
+        if q and not v.get("pdf"):
+            v["pdf"] = [q]
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 
