@@ -38,6 +38,11 @@ try:
     OHNE |= set(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "material", "ki-lernen.json"), encoding="utf-8")).get("aus", []))
 except (OSError, ValueError):
     pass
+# Offizielle Folien (ab 5.60): Drive-Kennungen der PDFs in <Fach>/Vorlesungen, von werkzeug/wissen/drive.mjs im Ablauf „Neue Vorlesungen“
+try:
+    FOLIEN = json.load(open(os.path.join(os.path.dirname(HIER), "wissen", "folien.json"), encoding="utf-8"))
+except (OSError, ValueError):
+    FOLIEN = {}
 
 
 def stoff(d):
@@ -96,6 +101,9 @@ def modul(kz):
         if nr in vls:
             jm = json.load(open(pfad, encoding="utf-8"))
             vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
+    for nr, liste in (FOLIEN.get(kz) or {}).items():
+        if str(nr).isdigit() and int(nr) in vls:
+            vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in liste if d.get("id")]
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 

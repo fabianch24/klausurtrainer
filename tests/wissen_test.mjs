@@ -19,6 +19,9 @@ ok(tp.map((x) => x[0] + x[1]).join() === "F1,F2,F10" && /Stellenwerttafel/.test(
 ok(W.ueberspringen({ name: "03. Vorlesung – Zahlaspekte.pdf", pfad: "G1 Arithmetik/Vorlesungen" }) && W.ueberspringen({ id: "x1", name: "Neu_BWA_Bildung.pdf", pfad: "Eingang/BW-A Sb2" }, { x1: { ergebnis: "einheit" } })
   && !W.ueberspringen({ name: "Standke 2022.pdf", pfad: "Eingang/FD1 Literaturdidaktik" }) && !W.ueberspringen({ name: "Skript.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }), "Folien im KI-Material bleiben weg, Literatur und andere Fächer nicht");
 ok(W.dateiName({ name: "Standke 2022 – Übersicht.pdf", id: "1AbC/dEf" }) === "standke-2022-ubersicht-1AbCdEf.txt", "Dateiname lesbar und mit Kennung");
+const fl = W.folienListe([{ id: "a", name: "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "b", name: "06. Vorlesung – Inklusion (19.11.2026).pdf", pfad: "BW-A Sb1/Vorlesungen" },
+  { id: "c", name: "Aufgabe 1.pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "d", name: "01. Vorlesung – Musik.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }, { id: "e", name: "07. Vorlesung – Morphologie II.pdf", pfad: "Eingang/FW1 Sprachwissenschaft" }]);
+ok(JSON.stringify(fl) === '{"sb1":{"6":[{"id":"b","name":"06. Vorlesung – Inklusion (19.11.2026).pdf"},{"id":"a","name":"06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf"}]}}', "Folienliste: nur Vorlesungen der Lernfächer, datierte Fassung zuerst (" + JSON.stringify(fl) + ")");
 // Ganzer Lauf
 const wurzel = path.join(tmp, "repo"); fs.mkdirSync(path.join(wurzel, "vorlesungen"), { recursive: true });
 fs.writeFileSync(path.join(wurzel, "vorlesungen", "verarbeitet.json"), JSON.stringify({ dateien: { v1: { ergebnis: "einheit" } } }));
@@ -44,6 +47,7 @@ const datei = (x) => fs.readFileSync(path.join(wurzel, "wissen", x), "utf8"), st
 ok(r.neu === 4 && geholt.sort().join() === "d1,l1,p1,s1" && ausgaben.at(-1).neu === "1", "Erster Lauf: vier Dateien geholt, Folien im KI-Material nicht (" + geholt + ")");
 const lit = stand().dateien.l1;
 ok(/^# Standke 2022 – Literarisches Lernen\.pdf\nPfad: Eingang\/FD1 Literaturdidaktik\nId: l1\n## S1\nSpinner/.test(datei(lit.datei)) && !/^## Literaturverzeichnis/m.test(datei(lit.datei)), "Text mit Kopf und Seiten, „## “ im Text kann keine Seite vortäuschen");
+ok(JSON.parse(datei("folien.json")).sb1["1"][0].id === "f1", "Folienliste geschrieben");
 ok(stand().dateien.s1.datei === "" && !fs.readdirSync(path.join(wurzel, "wissen")).some((x) => x.startsWith("scan")), "Bild-PDF ohne Text: gemerkt, keine Datei");
 geholt.length = 0; r = await W.lauf(K);
 ok(r.neu + r.geaendert + r.entfernt === 0 && !geholt.length && ausgaben.at(-1).neu === "0", "Zweiter Lauf: nichts Neues, nichts geholt");

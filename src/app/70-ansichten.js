@@ -318,6 +318,14 @@ function mitlesenBlatt(p, v) {
     h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
     t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null)));
 }
+// Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Knopf zur PDF in Google Drive, nur für Fabian (wie Mein Tag, tagSichtbar). Die Dateien sind in
+// Drive nicht freigegeben, ein anderes Konto bekäme dort nur „Zugriff anfordern“. Kennungen aus wissen/folien.json (daten.py → v.pdf).
+function folienKnoepfe(v) {
+  if (!(v.pdf && v.pdf.length && tagSichtbar())) return null;
+  return h("div", { class: "folien-leiste", "data-k": "folien-pdf" }, v.pdf.map((d, i) => h("a", { class: "knopf klein zweit", href: "https://drive.google.com/file/d/" + encodeURIComponent(d.id) + "/view",
+    target: "_blank", rel: "noopener", title: d.name, "data-k": "folien-pdf-" + i }, ic("heft"),
+    v.pdf.length > 1 ? "Folien: " + d.name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, "") : "Offizielle Folien (PDF)")));
+}
 function viewRecap(p, m, nr) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
@@ -328,7 +336,7 @@ function viewRecap(p, m, nr) {
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    notizLeiste(m.id, nr), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
+    folienKnoepfe(v), notizLeiste(m.id, nr), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

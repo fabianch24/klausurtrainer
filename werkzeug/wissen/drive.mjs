@@ -94,12 +94,34 @@ export function txtDatei(d, teile) {
   return { text: aus.join("\n") + "\n", zeichen: n, buchstaben: b };
 }
 
+// Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Drive-Kennungen der PDFs in <Fach>/Vorlesungen („NN. Vorlesung – …“) als wissen/folien.json,
+// { kz: { nr: [{ id, name }] } }, kürzester Name zuerst (die datierte Fassung vor „Fassung Prof. …“). daten.py hängt sie als pdf an die Vorlesung,
+// die App zeigt nur Fabian einen Knopf zur Datei in Drive. Die Dateien sind dort nicht freigegeben, also nur mit seinem Konto zu öffnen.
+export function folienListe(dateien) {
+  const aus = {};
+  for (const d of dateien) {
+    const m = String(d.pfad || "").match(/^(.+)\/Vorlesungen$/), n = String(d.name || "").match(/^(\d{1,2})\.\s*Vorlesung\b/i);
+    if (!m || !n || !FAECHER[m[1]] || !/\.pdf$/i.test(d.name)) continue;
+    const kz = FAECHER[m[1]], nr = String(+n[1]);
+    ((aus[kz] ||= {})[nr] ||= []).push({ id: d.id, name: d.name });
+  }
+  const sortiert = {};
+  for (const kz of Object.keys(aus).sort()) {
+    sortiert[kz] = {};
+    for (const nr of Object.keys(aus[kz]).sort((a, b) => a - b)) sortiert[kz][nr] = aus[kz][nr].sort((a, b) => a.name.length - b.name.length || a.name.localeCompare(b.name));
+  }
+  return sortiert;
+}
+
 export async function lauf(K) {
   const ordner = path.join(K.wurzel, "wissen"), stPfad = path.join(ordner, "stand.json");
   const stand = fs.existsSync(stPfad) ? JSON.parse(fs.readFileSync(stPfad, "utf8")) : { dateien: {} };
   const vp = path.join(K.wurzel, "vorlesungen", "verarbeitet.json"), verarbeitet = fs.existsSync(vp) ? JSON.parse(fs.readFileSync(vp, "utf8")).dateien || {} : {};
   const { dateien } = await webApp(K, { was: "alle" });
   fs.mkdirSync(ordner, { recursive: true });
+  const fPfad = path.join(ordner, "folien.json"), fText = JSON.stringify(folienListe(dateien), null, 1) + "\n";
+  const folienNeu = (fs.existsSync(fPfad) ? fs.readFileSync(fPfad, "utf8") : "") !== fText;
+  if (folienNeu) fs.writeFileSync(fPfad, fText);
   const nachId = new Map(dateien.map((d) => [d.id, d])), bericht = [];
   let neu = 0, geaendert = 0, entfernt = 0, bytes = 0, geholt = 0, erkannt = 0;
   for (const [id, e] of Object.entries(stand.dateien)) { // nicht mehr in Drive oder inzwischen im KI-Material
@@ -132,9 +154,9 @@ export async function lauf(K) {
       if (alt) geaendert++; else neu++;
     } catch (e) { bericht.push(d.name + ": " + String(e.message).slice(0, 160)); K.log("Fehler:", d.name, e.message); }
   }
-  const anders = neu + geaendert + entfernt > 0;
+  const anders = neu + geaendert + entfernt > 0 || folienNeu;
   if (anders) fs.writeFileSync(stPfad, JSON.stringify(stand, null, 1) + "\n");
-  const nachricht = "Drive-Wissen: " + neu + " neu, " + geaendert + " geändert, " + entfernt + " entfernt";
+  const nachricht = "Drive-Wissen: " + neu + " neu, " + geaendert + " geändert, " + entfernt + " entfernt" + (folienNeu ? ", Folienliste neu" : "");
   K.ausgabe({ neu: anders ? "1" : "0", nachricht });
   K.log(nachricht + (bericht.length ? "\n" + bericht.join("\n") : ""));
   return { neu, geaendert, entfernt, bericht };

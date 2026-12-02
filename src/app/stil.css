@@ -251,6 +251,8 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .notiz-leiste.an { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 62px); z-index: 6; padding: 8px; border-radius: 16px; border: 1px solid var(--linie); background: color-mix(in srgb, var(--papier) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .notiz-leiste button[aria-pressed="true"] { outline: 2px solid var(--auf-blau, #3b82f6); outline-offset: 2px; }
 .notiz-leiste .warn { color: #dc2626; }
+.folien-leiste { display: flex; flex-wrap: wrap; gap: 8px; }
+.folien-leiste .knopf { max-width: 100%; white-space: normal; }
 .notiz-farben { display: inline-flex; gap: 8px; align-items: center; }
 .notiz-farbe { width: 30px; height: 30px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--tinte, #fff) 45%, transparent); cursor: pointer; padding: 0; }
 .notiz-hilfe { flex-basis: 100%; }
