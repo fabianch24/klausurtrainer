@@ -1,0 +1,179 @@
+{
+ "quelle": "e7f611a1d744fe17",
+ "art": 2,
+ "folien": 21,
+ "erstellt": "2026-12-02",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Kompetenzorientierung auf einen Blick",
+   "punkte": [
+    "Einführung in Entwicklungs-, Prozess-, Erziehungs- und Messmodelle des Lesens"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick zu Notwendigkeit, Entwicklungs-, Prozess-, Erziehungs- und Messmodellen der Lesekompetenz sowie IGLU-Selbstlernaufgabe"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Definition von Kompetenzen",
+   "punkte": [
+    "Definition nach **Weinert (2001)**: Kognitive Fähigkeiten/Fertigkeiten zur Problemlösung plus motivationale und soziale Bereitschaften.",
+    "Lesekompetenz begreift Lesen als Lösen von Problemen in Form schriftsprachlicher Texte."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Kompetenz-Modelle im Vergleich",
+   "punkte": [
+    "Frage nach der Notwendigkeit unterschiedlicher **Kompetenz-Modelle**",
+    "Vergleich der Schaubilder von **Klicpera et al.**, **Lenhard** und **Rosebrock/Nix**"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 6,
+   "titel": "Modelltypen im Überblick",
+   "punkte": [
+    "**Erwerbsmodelle**: Idealtypischer Phasenverlauf der Kompetenzentwicklung (Orientierung für Unterricht und Förderung).",
+    "**Prozessmodelle**: Identifizieren kognitive Einzelleistungen für Performanz und erklären deren Zusammenwirken.",
+    "**Erziehungsmodelle**: Skizzieren Bedingungen des Kompetenzerwerbs.",
+    "**Messmodelle**: Statistische Unterscheidung von Teil- und Niveauleistungen für Vergleiche."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Entwicklungsmodell des Leseerwerbs",
+   "punkte": [
+    "**Entwicklungsmodell** nach **Klicpera et al. (2010)** (Vorläufer u.a. **Frith 1985**).",
+    "Empirische Basis: Wiener Lese-Längsschnittstudie.",
+    "Phasen: **Präliterale Phase**, **Alphabetische Phase** (lautierend), **orthographische Phase** (ansatzweise automatisiert) und **vollautomatisiert-integrierte Phase**."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Fokus: Prozessmodelle",
+   "punkte": [
+    "**Prozessmodelle** erklären kognitive Grundlagen für erfolgreiche Performanz.",
+    "Dienen als Basis für die Entwicklung diagnostisch valider Messverfahren."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Kognitive Prozesse und Dispositionen",
+   "punkte": [
+    "**Modell der kognitiven Prozesse und Dispositionen beim Leseverstehen** nach **Lenhard (2019)**."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Fokus: Erziehungsmodelle",
+   "punkte": [
+    "**Erziehungsmodelle** beziehen ganze Person, Umgebung und System ein.",
+    "Geben Impulse für eine systematische schulische Leseförderung."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Mehrebenenmodell der Lesekompetenz",
+   "punkte": [
+    "Ein Erziehungsmodell: Das **Mehrebenenmodell der Lesekompetenz** nach **Rosebrock / Nix (2025)**."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Fokus: Messmodelle",
+   "punkte": [
+    "**Messmodelle** unterscheiden statistisch Leistungen auf verschiedenen Niveaus.",
+    "Diagnose-Instrumente bieten Grundlagen für individuelle Förderung.",
+    "Bildungs-Monitoring bildet Basis für politische Weichenstellungen."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Messmodelle zur Diagnose",
+   "punkte": [
+    "Messmodelle zum Zweck der Diagnose als Vorschau auf kommende Sitzungen."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Notwendigkeit pädagogischer Diagnostik",
+   "punkte": [
+    "Leistungsstarke Schüler:innen sowie Risikogruppen werden häufig unzureichend gefördert oder erkannt.",
+    "Diagnostik ist zentral für adäquate Förderung, Lernprozessbegleitung und Unterrichtsgestaltung.",
+    "Lektürehinweis: **Lenhard (2024)** zu Grundlagen, Diagnostik und Förderung."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Messmodelle für Bildungs-Monitoring",
+   "punkte": [
+    "Messmodelle zum Zweck des Monitorings des Outcomes im Bildungssystem."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "IGLU – Ergebnisse",
+   "punkte": [
+    "25,4 % der Viertklässler lesen nicht ausreichend gut (2016: 1/5).",
+    "Anteil sehr guter Leser:innen (Stufe 5) sank auf 8,9 % (2016: 11 %).",
+    "Stufe 2 erreichen 19 % (2016: 13,4 %), Stufe 1 erreichen 6 % (2016: 5,5 %)."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Zeit für Ihre Fragen",
+   "punkte": []
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Verpflichtende Selbstlernaufgabe",
+   "punkte": [
+    "Hinweis auf die verpflichtende Selbstlernaufgabe zur **IGLU-Studie**"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "**Fischer & Gasteiger-Klicpera (2013)** zu Prävention von Leseschwierigkeiten im Anfangsunterricht.",
+    "**Lenhard & Richter (2024)** zu kognitiven Komponenten, Prozessen und **simple view of reading**."
+   ]
+  }
+ ]
+}

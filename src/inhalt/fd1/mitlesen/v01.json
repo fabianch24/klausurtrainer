@@ -1,0 +1,94 @@
+{
+ "quelle": "91ebc5ee5638c8ca",
+ "art": 2,
+ "folien": 12,
+ "erstellt": "2026-12-02",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Lese- und Literaturdidaktik",
+   "punkte": [
+    "Sitzung 1: Einführung in die Lese- und Literaturdidaktik für die Grundschule (Modul FD 1.1, WiSem 2026/27) von Prof. Dr. Mark-Oliver Carl am 15. Oktober 2026."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick über Position/Funktion im Studium, Grundkonzeptionen, Sitzungsplan, Tutor:innen, Organisatorisches und Leseaufgabe."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 5,
+   "titel": "Position und Funktion im Studium",
+   "punkte": [
+    "Position und Funktion dieser Einführung im Studium für das Lehramt an Grundschulen mit dem Kurzfach Deutsch."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Grundkonzeptionen der Lese- und Literaturdidaktik",
+   "punkte": [
+    "Gegenwart zeigt Konfliktlinien zwischen **gegenstandsorientierter** und **kompetenzorientierter** Literatur-/Mediendidaktik.",
+    "Weitere Pole sind eine **machtkritische** Deutschdidaktik sowie methoden- und vermittlungsorientierte Pragmatiker."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Historische Hintergründe der Lese- und Literaturdidaktik",
+   "punkte": [
+    "Entstehung der Germanistik und des muttersprachlichen Unterrichts im Kontext preußischer Reformen (Kontroverse Hiecke/Wackernagel in den 1840ern).",
+    "Einflüsse durch Neuanfänge nach 1945, **Theory**, Erweiterung des Textbegriffs, Reformpädagogik und kritische Erziehungswissenschaft.",
+    "Volksschullehrerausbildung folgte lange **seminaristischen** Traditionen; Erforschung des Leseerwerbs primär durch Psycholog:innen."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Sitzungsplan Teil 1 (Block 1 & 2)",
+   "punkte": [
+    "Block 1: **Lesekompetenz** umfasst Grundkonzeptionen, basales/flüssiges Lesen sowie Textverstehen von Sachtexten.",
+    "Block 2: **Literarische Praktiken in Erwerbsperspektive** behandelt Sozialisation, literarisches Lernen, Kinderliteratur/-medien, Erzählen und Vielfalt."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Sitzungsplan Teil 2 (Block 3)",
+   "punkte": [
+    "Block 3: **Verfahren des Literaturunterrichts** (Verstehensunterstützung, handlungs-/produktionsorientierter Unterricht, Gespräche, Analyse/Interpretation) und Klausur am 11.02."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Tutorien",
+   "punkte": [
+    "Tutoriumstermine: 17.11.2026, 12.01.2027 und 09.02.2027 (jeweils 16-18 Uhr); Kontakt per Mail und via Tutoriums-Moodle."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Organisatorisches",
+   "punkte": [
+    "Bereitstellung von Texten und Abgabeaufgaben im Moodle; fristgerechte Abgabe aller Aufgaben und Selbsteinschätzungsbögen ist Pflicht für die **aktive Teilnahme (TN)**."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Lektüreaufgabe für nächste Woche",
+   "punkte": [
+    "Erarbeitung eines **Entwicklungsmodells** (Klicpera et al. 2010), **Prozessmodells** (Lenhard & Lenhard 2019) und **Erziehungsmodells** (Rosebrock & Nix 2025) des Lesens.",
+    "Ergänzung zu **Messmodellen** erfolgt in der nächsten Sitzung samt Vertiefung durch eine Abgabeaufgabe."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "quelle": "0a74e50c5c07c8ae",
+ "art": 2,
+ "folien": 30,
+ "erstellt": "2026-12-02",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Basales Lesen – Diagnose und Förderung",
+   "punkte": [
+    "Sitzung 3 im Modul FD 1.1 bei Prof. Dr. Mark-Oliver Carl am 28. Oktober 2026."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Orga vorab",
+   "punkte": [
+    "Klausurverlegung diskutieren: Do., 11.02. (12-14 Uhr, Campus Bockenheim) oder Fr., 12.02."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "Themen: Modelle, Vermittlungswege, Blicksteuerung, basale Probleme, Diagnoseverfahren und Förderansätze."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Dual Cascaded Route Model",
+   "punkte": [
+    "Modell nach **Coltheart et al. 2001**.",
+    "Beinhaltet Sehfähigkeit, Buchstabenerkennung, Sichtwortschatz, **GPK**, Wortabrufgeschwindigkeit, Wortschatz, phonologische Bewusstheit und Silbenerkennen."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Simple View of Reading",
+   "punkte": [
+    "Modell nach **Gough/Tunmer 1986**.",
+    "Leseverstehen = Hörverstehen + Decodierfähigkeit.",
+    "Beinhaltet u. a. Sehfähigkeit, Buchstabenerkennung, Sichtwortschatz, **GPK**, Wortabrufgeschwindigkeit, Wortschatz und Silbenerkennen."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Übliche Vermittlungswege",
+   "punkte": []
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Probleme auf der basalen Ebene",
+   "punkte": [
+    "Mangelnde **phonologische Bewusstheit** und langsamer Wortabruf.",
+    "Probleme bei Buchstabenerkennung und mangelnde **GPK**.",
+    "Verzögertes silbisches Lesen und Probleme beim Aufbau eines **Sichtwortschatzes**."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Automatisierte Graphemerkennung",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Automatisierte Graphemerkennung",
+   "punkte": []
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Unbewusste phonol. und morphol. Verarbeitungsprozesse",
+   "punkte": []
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Erlernen der Blicksteuerung: Sakkaden und Fixationen",
+   "punkte": [
+    "Blicksteuerung umfasst **Sakkaden** und **Fixationen**."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Entwicklung der Blicksteuerung",
+   "punkte": [
+    "Entwicklungstabelle von 1. Klasse bis Erwachsene nach **Rayner et al. (2006)** zu Fixationsdauer, Fixationen pro 100 Wörter und Regressionen (%).",
+    "Leseanfänger:innen und leistungsschwache Leser:innen haben kleine **Sakkaden**, häufige **Fixationen** und häufige **Regressionen**.",
+    "Anfänger sind am Buchstaben orientiert; bei flüssigen Lesern (oft ab 2. Kl.) verlaufen Prozesse unbewusst."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Entwicklung der Blicksteuerung",
+   "punkte": [
+    "Daten zu **Fixationsdauer**, **Fixationen** pro 100 Wörter und **Regressionen** von Kl. 1 bis Erwachsene zeigen stetige Reduktion.",
+    "Leseprozess bei Leseanfänger:innen/leistungsschwachen Leser:innen: kleine **Sakkaden**, häufige **Fixationen** und **Regressionen**.",
+    "Stärkere Orientierung am einzelnen Buchstaben und Schwierigkeiten beim **Zusammenlauten**.",
+    "Bei flüssigen Lesern (oft ab Kl. 2) verlaufen diese Prozesse völlig unbewusst."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Entwicklung der Blicksteuerung",
+   "punkte": []
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Einige Diagnoseverfahren für basale Probleme",
+   "punkte": [
+    "**ZLT-II SB**: Wortabrufgeschwindigkeit; **PWN**: phonologisches Rekodieren; **STM**: Silbenerkennung.",
+    "**WLT**: Worterkennung; **PWL**: GPK; **TA**: Textverstehen (lokale + globale Kohärenz).",
+    "**TEPHOBE-R**: phonologische Bewusstheit & Wortabrufgeschwindigkeit.",
+    "**AiDe-L in KOMPASS**: Buchstabenerkennung & Worterkennung."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Ein teures Komplettpaket",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Spezialisierter Test für Vorläuferfähigkeiten",
+   "punkte": [
+    "Auch schon im Elementarbereich einsetzbar."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Eine kostenfreie Online-Alternative",
+   "punkte": []
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Passende Förderverfahren für diagnostizierte Probleme",
+   "punkte": [
+    "**Phonologische Bewusstheit**: WST u. a.",
+    "**Buchstabenerkennung** und **GPK**: Lautarium u. a.",
+    "**Silbenlesen**; phonol. und morphol. Prozesse: PotsBlitz u. a.",
+    "**Wortschatz** und Sprachkenntnisse: DaF/DaZ-Didaktik."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Würzburger Sprachtraining",
+   "punkte": [
+    "Fördert die **phonologische Bewusstheit**."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Lautarium",
+   "punkte": [
+    "Trainiert **Buchstabenerkennung** und **Graphem-Phonem-Korrespondenz** (**GPK**)."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "PotsBlitz",
+   "punkte": [
+    "Fördert das **Silbenlesen**."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Fördermaterial: Große Dosen",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Fördermaterial: Anlaut-Puzzle",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Fördermaterial: Wortfächer",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Fördermaterial: Wickelkarten (Silben)",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Fördermaterial: Wortmaschine",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Fördermaterial: Halli-Galli",
+   "punkte": [
+    "Material für basale Lesefertigkeiten und Vorläuferfähigkeiten."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Zeit für Ihre Fragen",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "**Andreas Gold** (2018): *Lesen kann man lernen. Wie man die Lesekompetenz fördern kann.* 3. Aufl., S. 67-88."
+   ]
+  }
+ ]
+}

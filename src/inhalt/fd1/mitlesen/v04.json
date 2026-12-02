@@ -1,0 +1,232 @@
+{
+ "quelle": "e073aa4ab51dc0f5",
+ "art": 2,
+ "folien": 32,
+ "erstellt": "2026-12-02",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Organisatorisches",
+   "punkte": [
+    "Sitzung 4: Leseflüssigkeit diagnostizieren und fördern – Lesbarkeit von Texten (Prof. Dr. Mark-Oliver Carl, WiSem 2026/27)."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 3,
+   "bis": 5,
+   "titel": "Was Leseflüssigkeit ausmacht",
+   "punkte": [
+    "**Geschwindigkeit**: flüssiges Lesen > 100 Wörter pro Sekunde.",
+    "**Genauigkeit**: flüssiges Lesen < 5 Verlesungen auf 100 Wörter.",
+    "**Prosodie**: flüssiges Lesen = sinngebende Betonung (nach Rasinski 2004)."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 7,
+   "titel": "Entstehung und Bedeutung für das Verstehen",
+   "punkte": [
+    "Faktoren: **Wortüberlegenheitseffekt**, **Sichtwortschatz** und Wortschatz."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Wie flüssiges Lesen zustande kommt und warum es so wichtig für das Verstehen ist",
+   "punkte": [
+    "**Wortüberlegenheitseffekt**, **Sichtwortschatz** und **Wortschatz**",
+    "4. November 2026 Einführung in die Lese- und Literaturdidaktik für die Grundschule"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Entstehung und Bedeutung für das Verstehen",
+   "punkte": []
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Diagnose von Leseflüssigkeit",
+   "punkte": [
+    "Standardisierte Tests: z.B. **SLS 1-4** oder **SLS 2-9**.",
+    "Informelles Verfahren: **Lautleseprotokoll**."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 12,
+   "titel": "Diagnose: Salzburger Lese-Screening",
+   "punkte": []
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Salzburger Lese-Screening: Beispiel",
+   "punkte": [
+    "Beispielschüler Lauri (4. Klasse) bearbeitet 50 Items in 3 Minuten richtig.",
+    "Lesequotient liegt bei 103 (durchschnittlicher Leser)."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Laut-Lese-Protokolle: Abgabeaufgabe",
+   "punkte": [
+    "Abgabeaufgabe zum 17.11.: Auswertung von „Jan“ und „Lisa“ mittels Laut-Lese-Protokoll (nach Rasinski 2004)."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Laut-Lese-Protokoll: Jan und Lisa",
+   "punkte": [
+    "Textbeispiel für das Laut-Lese-Protokoll der 3. Klasse mit den Schülern Jan und Lisa."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Förderung von Leseflüssigkeit: Vielleseverfahren",
+   "punkte": [
+    "Erwerb hängt mit **Sichtwortschatz**, worterkennendem Lesen, **Sakkaden** und morphosyntaktischen Sprachkenntnissen zusammen.",
+    "Erster naheliegender Ansatz waren **Vielleseverfahren**."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Lautleseverfahren vs. Vielleseverfahren",
+   "punkte": [
+    "Vielleseverfahren wie **sustained silent reading** zeigen laut Metastudien kaum Effekte bei schwächeren Lesenden.",
+    "**Lautleseverfahren** sind sehr viel wirkungsvoller.",
+    "Kennzeichen von Lautleseverfahren: Wiederholung, Modell, Kontrolle und Korrektur."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Lautleseverfahren auf einen Blick",
+   "punkte": [
+    "Formen: wiederholtes Lesen, **chorisches Lesen**, **Lesetheater**, **Tandemlesen** („paired reading“)."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Lautlesetandems",
+   "punkte": [
+    "Beteiligte Personen: **Tutand** („Sportler“) und **Tutor** („Trainer“)."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Lesbarkeit von Texten",
+   "punkte": [
+    "**Lesbarkeit** ist ein Maß für sprachliche Oberflächenmerkmale.",
+    "Merkmale: typografische Merkmale, Wortlänge, Satzlänge, **lexikalische Frequenz**."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Lesbarkeit und Lesbarkeitsindex",
+   "punkte": [
+    "Der **Lesbarkeitsindex (LIX)** misst Wortlänge und Satzlänge."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Lesbarkeit",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Lesbarkeit von Texten",
+   "punkte": [
+    "Übersicht zu den sprachlichen Oberflächenmerkmalen der Lesbarkeit."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Online-Frequenzlexikon der Uni Leipzig",
+   "punkte": [
+    "Link zum Wortschatz-Portal der Universität Leipzig zur Ermittlung lexikalischer Frequenzen."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Lesbarkeit von Texten",
+   "punkte": []
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Online-Tool",
+   "punkte": []
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Vereinfachung und Vorentlastung von Texten",
+   "punkte": [
+    "Ziel: Passende, flüssig lesbare Texte für heterogene Lerngruppen bereitstellen.",
+    "Möglichkeiten: Auswahl/Generierung passender Texte, **Vereinfachung bestehender Texte**, **lexikalische Vorentlastung**."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Vereinfachung von Texten",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Lexikalische Vorentlastung von Texten",
+   "punkte": [
+    "Darstellung der Methoden zur lexikalischen Vorentlastung."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Vereinfachung und Vorentlastung von Texten in sehr heterogenen Lerngruppen",
+   "punkte": [
+    "gezielte Auswahl oder Generierung passender Texte",
+    "Vereinfachung bestehender Texte",
+    "lexikalische Vorentlastung von Texten",
+    "KI‑basierte Variante: **TRILL‑Projekt** (**Bay & Jünger 2025**) für Lautlesetandems"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "Andreas Gold: **Lesen kann man lernen**. 3. Aufl., Göttingen: Vandenhoeck & Rupprecht, 2018, S. 89‑99 & 114‑116.",
+    "Daniel Willingham & Gail Lovette: **Can Reading Comprehension Be Taught?** Teachers College Record, 2014. URL: http://www.danielwillingham.com/uploads/5/0/0/7/5007325/willingham&lovette_2014_can_reading_comprehe nsion_be_taught_.pdf",
+    "Julia Sander & Cornelia Rosebrock: **Komplexität literarischer Texte als didaktische Kategorie**. Literatur im Unterricht (2), 2016, S. 143‑148."
+   ]
+  }
+ ]
+}
