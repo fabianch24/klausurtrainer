@@ -1,0 +1,183 @@
+{
+ "quelle": "ee9084a3043c68e1",
+ "art": 2,
+ "folien": 24,
+ "erstellt": "2026-12-02",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Prof. Dr. Mark‑Oliver Carl – Sitzung 5",
+   "punkte": [
+    "Textverstehen von Sachtexten und Textverständlichkeit – Einführung in Lese‑ und Literaturdidaktik für Grundschule (Modul FD 1.1, WiSem 2026/27, 9. Nov 2026)"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Abschluss des Themenblocks „Lesekompetenz“",
+   "punkte": [
+    "Tutorium Dienstag, 17.11., 16‑18 Uhr, Raum NG 2.731",
+    "Selbsteinschätzungsbogen bis 16.11. im Moodle hochladen (Bedingung für TN)"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick Prozessebenen von **Lesekompetenz**, Textverstehen als Konstruktion, Messmethoden, Theorien zu Verständnis‑Problemen, Förderansätze (Lesestrategien, Wissensvermittlung), Befunde, Diskussion, Textverständlichkeit (Sander & Rosebrock 2016)"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 7,
+   "titel": "Noch einmal ein Überblick über die Prozessebenen von Lesekompetenz",
+   "punkte": [
+    "Basale Lesefähigkeiten (vor zwei Wochen)",
+    "Leseflüssigkeit (letzte Woche)",
+    "Textverstehen (heute)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Textverstehen ist Konstruktion",
+   "punkte": [
+    "Beispieltext (Bransford & Johnson 1972) illustriert den konstruktiven Charakter von Textverstehen"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Textverstehen ist Konstruktion – Ergebnisse",
+   "punkte": [
+    "Treatment I (no topic) Ø‑Score 2,29; II 2,12; III 4,50; Top‑Score 7 (Bransford & Johnson 1972)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Warum scheitern manche beim Verstehen von Texten? – Zwei Theorien",
+   "punkte": [
+    "Zwei Erklärungsansätze für Diskrepanz zwischen flüssigem Lesen und mangelndem Textverstehen"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Lesestrategietrainings",
+   "punkte": []
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Arten von Lesestrategien",
+   "punkte": [
+    "Übersicht (Gold 2018; Philipp 2015)"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Wirkungen von Lesestrategietrainings",
+   "punkte": [
+    "Positive Effekte für leseschwache und durchschnittliche Schüler:innen (Suggate 2010; Fukkink & de Glopper 1998; Meta‑Studie Mayer & Marks 2019)",
+    "PISA 2018: Hohe **Lesestrategiewissen**, aber durchschnittliche Textverstehensleistungen"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Strategietheoretische Erklärung 1",
+   "punkte": [
+    "Miller / Seyer 1994 (vgl. Philipp 2015, S. 111)"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Strategietheoretische Erklärung 2",
+   "punkte": [
+    "Konditionalisierung: Deklaratives Wissen reicht nicht, situationsangemessene Auswahl erfordert reziprokes Lehren"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Position von Willingham & Lovette (2014)",
+   "punkte": [
+    "Textverstehen hängt stark vom vorhandenen Wissen ab",
+    "Lesestrategietrainings fördern Bewusstsein, ersetzen aber kein fehlendes Vorwissen",
+    "Empfehlung: gezielte, kumulative Wissensvermittlung (Core Curriculum)"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Leseverstehens‑Effekte der „core curriculum“-Instruktion (Grissmer et al. 2023)",
+   "punkte": [
+    "Längsschnittsstudie 2010‑2019, N=2310, 9 „Core Knowledge charter schools“ (Colorado)",
+    "Interventionsgruppe +16 Prozentpunkte über Landesdurchschnitt, Top 5 weltweit (PIRLS/IGLU)",
+    "Starke Zuwächse auch an low‑income‑School"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Limitationen & Kritik am „core curriculum“-Ansatz",
+   "punkte": [
+    "Elternhaus‑Einfluss (Lottery‑Schools)",
+    "Kritik am Wissenskanon, hohe Lehrkraft‑Fidelity, Mobilitätshürden"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Welche Erklärung / welcher Lösungsansatz überzeugt Sie mehr?",
+   "punkte": []
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Dimensionen der Verständlichkeit vs. Schwierigkeit von Texten (Sander & Rosebroc",
+   "punkte": [
+    "Lesbarkeit, lokale & globale Kohärenz, Superstrukturen, Interpretation von Intentionen, subjektive Zugänglichkeit"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Vereinfachung eines literarischen Textes (Diederichs 2025)",
+   "punkte": [
+    "Erinnerung an Folie zur Textvereinfachung"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Freiwillige Abgabeaufgabe – Vorbereitung Lesesozialisation",
+   "punkte": [
+    "Aufgabe zur Vorbereitung auf das Thema Lesesozialisation"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Freiwillige Abgabeaufgabe – Lese‑ & literarische Sozialisation",
+   "punkte": [
+    "Verfassen Sie einen ca. 1‑Seiten‑Text zu Ihrer bisherigen Lese‑ und literarischen Sozialisation"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "Pieper 2019: Lese‑ und literarische Sozialisation (S. 105‑121, 139f.)",
+    "Rosebrock & Scherf 2019: Lesedidaktik? Literaturdidaktik? (S. 65‑76)"
+   ]
+  }
+ ]
+}
