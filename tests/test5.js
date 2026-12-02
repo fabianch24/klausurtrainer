@@ -187,7 +187,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await breit(page, 'Recap V1');
   await page.screenshot({ path: OUT + '/t-1-recap.png', fullPage: true });
   // Folie für Folie (ab 5.56): Umschalter nur, wenn es eine Mitlese-Liste gibt
-  await page.evaluate(() => { const S = window.__kt.S, render = window.__kt.render; const E = S.einheiten['fw1-spr'].find((x) => x.nr === 1); E.v.mitlesen = E.v.mitlesen || [{ von: 1, bis: 1, titel: 'Einführung', punkte: [] }, { von: 2, bis: 3, titel: 'Ein sehr langer Folientitel, der auf schmalen Bildschirmen umbrechen muss', punkte: ['**Phonetik** untersucht Laute', 'Zweiter Punkt mit einem langen Satz, der auf schmalen Bildschirmen sauber umbricht und nicht herausragt'] }]; render(); });
+  await page.evaluate(() => { const S = window.__kt.S, render = window.__kt.render; const E = S.einheiten['fw1-spr'].find((x) => x.nr === 1); E.v.mitlesen = [{ von: 1, bis: 1, titel: 'Einführung', punkte: [] }, { von: 2, bis: 3, titel: 'Ein sehr langer Folientitel, der auf schmalen Bildschirmen umbrechen muss', punkte: ['**Phonetik** untersucht Laute', 'Zweiter Punkt mit einem langen Satz, der auf schmalen Bildschirmen sauber umbricht und nicht herausragt'] }]; render(); });
   await page.click(k('recap-folien')); await page.waitForSelector(k('mitlesen'));
   ok(await page.locator('.folie-eintrag').count() >= 2 && /Folie 2–3/.test(await page.textContent(k('mitlesen'))) && await page.locator(k('mitlesen') + ' strong').count() >= 2, 'Recap: Folie für Folie mit Foliennummern und Fettdruck');
   await breit(page, 'Recap Folie für Folie');
