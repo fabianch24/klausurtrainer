@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-26T20:56:06.607Z",
- "gesucht": "2026-11-26T11:07:59.811Z",
+ "stand": "2026-12-02T22:13:12.469Z",
+ "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
    "pmid": "41343037",
@@ -103,6 +103,48 @@
    "studien": null,
    "teilnehmer": null,
    "aufgenommen": "2026-11-26",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "42950254",
+   "doi": "10.1177/10998004261502747",
+   "titel": "Acute and Chronic Cardiovascular and Neuromuscular Effects of Blood Flow Restriction Resistance Training in Older Adults: A Systematic Review and Meta-Analysis.",
+   "autoren": "Norouzi K, Nobari H, Jamali Masoomi S u. a.",
+   "jahr": 2026,
+   "journal": "Biol Res Nurs",
+   "art": "Metaanalyse",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Low-load BFR-Training stärkt die Muskelkraft älterer Menschen, erhöht akut den Blutdruck und zeigt kaum langfristige kardiovaskuläre Veränderungen.",
+   "ergebnis": "In 27 randomisierten Studien wurden Low-load BFR-Krafttrainingseinheiten mit keiner Übung bzw. herkömmlichem Krafttraining verglichen. Akut erhöhte BFR-Training den systolischen Blutdruck gegenüber keiner Übung um etwa 5 mmHg und den diastolischen Blutdruck sowie den mittleren arteriellen Druck gegenüber konventionellem Training. Herzfrequenz, Schlagvolumen und Herzzeitvolumen blieben unverändert. Langfristig änderten sich Ruhe-Blutdruck und Gefäßfunktion kaum. Im Vergleich zu keiner Übung verbesserten sich die Maximalkraft beim Knie- und Beinstreck- bzw. Beinpresse-Test und die Querschnittsfläche des Quadrizeps. Gegenüber herkömmlichem Krafttraining waren die Ergebnisse gemischt und abhängig vom jeweiligen Messwert.",
+   "praxis": "Du kannst mit leichtem BFR-Training Muskelkraft aufbauen, aber dein Blutdruck steigt während der Sätze; setze das Training daher vorsichtig und individuell ein.",
+   "grenzen": "",
+   "studien": 27,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-02",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "42903128",
+   "doi": "10.3389/fphys.2026.1953601",
+   "titel": "Heavy or light: is muscle fiber growth load-specific? A systematic review and meta-regression.",
+   "autoren": "Varovic D, Larsen S, Grgic J",
+   "jahr": 2026,
+   "journal": "Front Physiol",
+   "art": "Systematisches Review",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Der Zusammenhang zwischen Trainingsgewicht und Muskelzellwachstum ist unklar, zeigt aber ein mögliches Muster.",
+   "ergebnis": "Untersucht wurden acht Studien mit insgesamt 195 Teilnehmenden, die niedrige (20-30 % der Maximalkraft) und hohe (60-90 % der Maximalkraft) Belastungen verglichen. Die Schätzungen waren leicht negativ bei den niedrigen Belastungen und leicht positiv bei den hohen Belastungen, jedoch ohne klare Trennung. Die Autoren betonen, dass die Ergebnisse aufgrund der geringen Studienzahl unsicher bleiben.",
+   "praxis": "Für dein Training lässt sich daraus nicht eindeutig ableiten, ob du eher leichte oder schwere Gewichte wählen solltest – beide Belastungsbereiche können ähnlich wirksam sein.",
+   "grenzen": "Die wenigen einbezogenen Studien und die damit verbundene Unsicherheit schränken die Aussagekraft ein.",
+   "studien": 8,
+   "teilnehmer": 195,
+   "aufgenommen": "2026-12-02",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
    "fassung": 2
@@ -381,6 +423,27 @@
    "fassung": 2
   },
   {
+   "pmid": "42947921",
+   "doi": "10.3389/fnut.2026.1946052",
+   "titel": "Protein supplementation and resistance training-induced strength gains in young adults: a meta-analysis.",
+   "autoren": "Zhang C, Wang Y, Huang W",
+   "jahr": 2026,
+   "journal": "Front Nutr",
+   "art": "Metaanalyse",
+   "thema": "protein",
+   "kern": false,
+   "kurz": "Protein-Supplementierung erhöht die Kraft beim Bankdrücken und Kniebeugen zusätzlich zum reinen Krafttraining bei jungen Erwachsenen.",
+   "ergebnis": "Untersucht wurden 23 randomisierte kontrollierte Studien mit insgesamt 611 gesunden jungen Erwachsenen. Im Vergleich zum reinen Krafttraining erzielte die Kombination aus Krafttraining und Protein-Supplementierung im Schnitt +2,63 kg mehr beim Bankdrücken und +7,40 kg mehr beim Kniebeugen. Der Nutzen war besonders ausgeprägt bei Interventionen von höchstens 12 Wochen und wenn das Protein rund ums Training und vor dem Schlafen eingenommen wurde.",
+   "praxis": "Nimm nach dem Training und vor dem Schlafengehen Protein zu dir, um im Schnitt etwas mehr Bankdrück- und deutlich mehr Kniebeugen-Kraft zu gewinnen, vor allem wenn dein Trainingszyklus nicht länger als drei Monate dauert.",
+   "grenzen": "Die Studien wiesen unterschiedliche Proteinmengen und -quellen auf, sodass weitere gut konzipierte Untersuchungen nötig sind.",
+   "studien": 23,
+   "teilnehmer": 611,
+   "aufgenommen": "2026-12-02",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
    "pmid": "37432300",
    "doi": "10.3390/nu15092116",
    "titel": "The Effects of Creatine Supplementation Combined with Resistance Training on Regional Measures of Muscle Hypertrophy: A Systematic Review with Meta-Analysis.",
@@ -441,6 +504,27 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "43092893",
+   "doi": "10.3390/nu18223776",
+   "titel": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+   "autoren": "Almeida NR, Santos MAF, Fernandes JR u. a.",
+   "jahr": 2026,
+   "journal": "Nutrients",
+   "art": "Systematisches Review",
+   "thema": "supplemente",
+   "kern": false,
+   "kurz": "Kreatin verbessert Muskelkraft, Schnellkraft und fettfreie Masse, besonders in Verbindung mit Krafttraining.",
+   "ergebnis": "Die Übersichtsarbeit fasste 45 systematische Übersichtsarbeiten mit Daten aus 395 Einzelstudien zusammen, meist an gesunden und aktiven Personen. Die Einnahme von Kreatin zeigte positive Effekte auf Muskelkraft, Schnellkraft, fettfreie Masse und die körperliche Funktion. Diese Effekte waren besonders beständig, wenn Kreatin mit Krafttraining kombiniert wurde. Für Ausdauer, Erholung und Entzündungen waren die Ergebnisse uneinheitlich.",
+   "praxis": "Wenn Du Deine Kraft und Muskelmasse steigern möchtest, kann Kreatin Dein Training sinnvoll unterstützen. Kombiniere die Einnahme am besten direkt mit Deinem Krafttraining, um die besten Ergebnisse zu erzielen.",
+   "grenzen": "Die methodische Qualität der vorhandenen Übersichtsarbeiten war oft niedrig und viele Arbeiten griffen auf dieselben Einzelstudien zurück.",
+   "studien": 395,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-02",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
   {
@@ -539,7 +623,22 @@
   "40028215": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: Verwendung des englischen Fachworts „Hypertrophie“ in der Praxis-Sektion.; Ein Tipp, der nicht aus dem Abstract folgt: Der Satz „Du kannst davon ausgehen, dass du als Frau...“ spricht den Leser direkt an (Du-Form) und formuliert …"
+  },
+  "42954267": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Hypertrophie“ im Abstract-Kontext / Fehlerprüfung; Statistikbegriff „Konfidenzintervall“ im Abstract genannt, aber hier nicht Gegenstand des Fehlers, jedoch enthält die Zusammenfassung den englischen Begriff „Eiweiß-Ergänzung“ bzw. das nicht erlaubte Wort …"
+  },
+  "43017291": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / signifikant; Ein Tipp, der nicht aus dem Abstract folgt"
   }
  },
- "abgelehnt": {}
+ "abgelehnt": {
+  "42904163": "Patienten, Kinder oder Tiere",
+  "42906887": "Patienten, Kinder oder Tiere",
+  "42991260": "Patienten, Kinder oder Tiere",
+  "43022284": "Patienten, Kinder oder Tiere",
+  "43032781": "Patienten, Kinder oder Tiere",
+  "43092945": "Patienten, Kinder oder Tiere"
+ }
 }
