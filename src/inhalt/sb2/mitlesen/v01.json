@@ -1,0 +1,375 @@
+{
+ "quelle": "91a86d821c49fddb",
+ "art": 2,
+ "folien": 42,
+ "erstellt": "2026-12-02",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "BW-A/Sb2: Einführung in Erziehung sowie Innovation",
+   "punkte": [
+    "Dozent*innen: **Prof. Dr. Barbara Asbrand** (FB 04), **Prof. Dr. Birgit Becker** (FB 03), **Prof. Dr. Julian Garritzmann** (FB 03), **Prof. Dr. Merle Hummrich** (FB 04); 12. Oktober 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Lehrende",
+   "punkte": [
+    "Dozent*innen: **Prof. Dr. Barbara Asbrand**, **Prof. Dr. Julian Garritzmann**, **Prof. Dr. Birgit Becker**, **Prof. Dr. Merle Hummrich**"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Prof. Dr. Barbara Asbrand",
+   "punkte": [
+    "Professorin für Erziehungswissenschaft – Schwerpunkt **Allgemeine Didaktik** und Schulentwicklung (FB 04)",
+    "Forschungsschwerpunkte: qualitativ‑rekonstruktive Unterrichtsforschung, Schulentwicklung, Begleitung von Reformschulen, Verknüpfung von Schulforschung und Schulentwicklung",
+    "Zitat: Interesse an komplexen Interaktionsprozessen in Schule und Unterricht, Frage nach guter Schule, innovative Schulen und Forschung‑Praxis‑Kooperation"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Tutor:innen",
+   "punkte": [
+    "Tutor:innen: **Layla Laamouri**, **Can Ibicioglu** – Ansprechpersonen für Fragen",
+    "Kontaktaufnahme nach Anfangsbuchstaben des Nachnamens (Moodle‑Kurs)",
+    "Forum im Moodle‑Kurs für Fragen"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Und wer sitzt hier im Hörsaal?",
+   "punkte": [
+    "Becker/Garritzmann/Hummrich/Rosenberger: Einführung in Erziehung sowie Innovation"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Überblick über die heutige Sitzung",
+   "punkte": [
+    "Um was geht es in dieser Vorlesung?, Bildungswissenschaften und KMK‑Standards der Lehrer:innenbildung, Bildungswissenschaftliche Module an der Goethe‑Universität",
+    "Vorlesung BW‑A/Studienbereich 2: Erziehung und Innovation, Online‑Tutorium und das Lehramtsstudium aus Studierendensicht, Ablauf der Vorlesung, Aufgabe 1"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Um was geht es in dieser Vorlesung?",
+   "punkte": [
+    "Definition **Bildungswissenschaften** (KMK 2004, S. 4)",
+    "Wissenschaftliche Disziplinen/Fächer: **Erziehungswissenschaft/Pädagogik** (FB 04), **Pädagogische Psychologie** (FB 05), **Soziologie** und **Politikwissenschaft** (FB 03)",
+    "Vorlesung wird gemeinsam von FB 03 (Prof. Dr. Garritzmann, Prof. Dr. Becker) und FB 04 (Prof. Dr. Asbrand, Prof. Dr. Hummrich) angeboten"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "KMK‑Kompetenzbereiche",
+   "punkte": [
+    "KMK formuliert vier Kompetenzbereiche: **Unterrichten**, **Erziehen**, **Beurteilen**, **Innovieren**",
+    "Für jeden Bereich 11 Kompetenzen, Standards für universitäre und schulpraktische Phase",
+    "Link zu Standards: http://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Standards-Lehrerbildung.pdf"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Kompetenzbereich Erziehen",
+   "punkte": [
+    "Kompetenz 4: Kenntnis sozialer/kultureller Lebensbedingungen, Einfluss auf individuelle Entwicklung (KMK 2004, S. 9f)",
+    "Kompetenz 5: Vermittlung von Werten/Normen, Unterstützung selbstbestimmten Urteilens",
+    "Kompetenz 6: Lösungsansätze für Schwierigkeiten und Konflikte in Schule/Unterricht"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Kompetenzbereich Innovieren",
+   "punkte": [
+    "Kompetenz 9: Bewusstsein für besondere Anforderungen des Lehrerberufs, Verständnis als öffentliches Amt (KMK 2004, S. 9f)",
+    "Kompetenz 10: Beruf als ständige Lernaufgabe",
+    "Kompetenz 11: Beteiligung an Planung und Umsetzung schulischer Projekte"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Bildungswissenschaftliche Module an der Goethe‑Universität",
+   "punkte": [
+    "Modulübersicht: **BW‑A** (Einführung), **BW‑F** (Praxis), **BW‑B** (Unterricht), **BW‑C** (Erziehung), **BW‑D** (Diagnostik & Beratung), **BW‑E** (Innovation)",
+    "Studienbereiche (Sb) 1‑6 zu Themen wie Unterricht, Erziehung, Medien, Diversität, politische Bildung, Kommunikation, Geschlecht, etc."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Curriculum‑Grundlage",
+   "punkte": [
+    "KMK‑Standards bilden Grundlage für Curriculum der Bildungswissenschaften",
+    "Studienanteil **Bildungswissenschaften** (BW) besteht aus sechs Pflichtmodulen",
+    "Jedes Modul hat mehrere Studienbereiche (Sb) und endet mit einer Modulprüfung",
+    "Einführungsmodul **BW‑A** wird zuerst belegt; weitere Module in beliebiger Reihenfolge"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Einführungsmodul BW‑A",
+   "punkte": [
+    "Besteht aus zwei Vorlesungen: **BW‑A, Sb1** (Einführung in Unterricht & Diagnostik/Beratung) und **BW‑A, Sb2** (Einführung in Erziehung & Innovation)",
+    "Jede Vorlesung hat ein zugehöriges Online‑Tutorium",
+    "Modul führt in vier Kompetenzbereiche der Bildungswissenschaften ein",
+    "Modulprüfung: gemeinsame Klausur am Dienstag, 16. Februar 2027"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Inhalte dieser Vorlesung",
+   "punkte": [
+    "Themen: Bildungs‑ und Erziehungsauftrag der Schule, gesellschaftliche Bedingungen des Aufwachsens, (bildungs‑)politische Gestaltung des Schul‑/Bildungssystems, historische Entwicklung und Schulentwicklung",
+    "Überblick über Themen der Erziehungswissenschaft und Gesellschaftswissenschaften (Soziologie, Politikwissenschaft)"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Thematische Blöcke",
+   "punkte": [
+    "Block 1 (BW‑C): Grundbegriffe **Bildung**, **Erziehung**, **Sozialisation**, **Jugend**, **Demokratie**, **Ungleichheit**",
+    "Block 2 (BW‑E): Schule im Kontext von **Bildungssystemen** und Schule als Institution/Organisation",
+    "Dozent*innen: **Prof. Dr. Hummrich** (Erziehungswissenschaft) & **Prof. Dr. Garritzmann** (Politikwissenschaft) – Grundbegriffe I; **Prof. Dr. Becker** (Soziologie) & **Prof. Dr. Asbrand** (Erziehungswissenschaft) – Grundbegriffe II"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Querschnittsthemen",
+   "punkte": [
+    "Ungleichheiten in modernen Gesellschaften – Entstehung und Adressierung im Bildungssystem",
+    "Institutioneller und sozialer Wandel – Zusammenhang von sozialem Wandel und Bildungssystem‑Wandel, Gründe für (Nicht‑)Wandel",
+    "Macht, Herrschaft, Partizipation – Akteure und Faktoren, Zusammenhang von Demokratie, Partizipation, Macht und Bildung"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Organisatorisches",
+   "punkte": [
+    "Präsenztermine: Dienstag 8‑10 Uhr (SKW A), Mittwoch 10‑12 Uhr (HZ 5) – Vortrag, Austausch, Nachfragen",
+    "Selbststudium: Grundlagentexte zu jedem Thema eigenständig lesen und bearbeiten",
+    "Online‑Tutorium: Aufgaben zur Reflexion, Moodle‑Kurs mit Folien, Texten, Aufgaben"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Online‑Tutorium – Studierendenperspektive",
+   "punkte": [
+    "Thema: Online‑Tutorium und das Lehramtsstudium aus Studierendenperspektive"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Online‑Tutorium",
+   "punkte": [
+    "Im Semester fünf Aufgaben, davon vier fristgerecht zu bearbeiten; Aufgaben dienen Teilnahmenachweis, nicht bewertet, aber zu bestehen",
+    "Abgabefristen und Modalitäten im Manual_BW‑Vorlesung_Sb2",
+    "Erfolgreiche Bearbeitung beider Vorlesungen (Sb1 & Sb2) Voraussetzung für Klausurteilnahme"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Termine für Aufgaben und Klausur",
+   "punkte": [
+    "Aufgabe 1: 27.10.2026; Aufgabe 2: 11.11.2026; Aufgabe 3: 25.11.2026; Aufgabe 4: 09.12.2026; Aufgabe 5: 13.01.2027 – Abgabe über Moodle",
+    "Klausur: 16.02.2026 in Zeitslots 08‑18 Uhr (weitere Infos folgen)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Zugang zum Moodle‑Kurs",
+   "punkte": [
+    "Link: https://moodle.studiumdigitale.uni‑frankfurt.de/moodle/course/section.php?id=13"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Erste To‑Do in diesem Semester",
+   "punkte": [
+    "INFO‑Dokumente lesen!"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Moodle Kurs",
+   "punkte": []
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Moodle‑Kurs",
+   "punkte": []
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Moodle Kurs – E‑Mails an die Tutor:innen",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Grundlagen des wissenschaftlichen Arbeitens",
+   "punkte": [
+    "Wissenschaftliches Arbeiten = **Zitation** + Verwendung wissenschaftlicher Literatur",
+    "Grundsatz 1: Korrektes Zitieren von Informationen aus anderen Quellen",
+    "Grundsatz 2: Nutzung wissenschaftlicher Literatur zur Begründung eigener Aussagen, Hypothesen etc.",
+    "Ziele: Diskussion und Gegenüberstellung wissenschaftlicher Texte sowie Formulierung und wissenschaftliche Untermauerung eigener Ideen"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Grundlagen des wissenschaftlichen Arbeitens",
+   "punkte": [
+    "Literatur aus dem **Moodle**‑Kurs nutzen, weitere passende Lektüre recherchieren; Datenbanken in Checkliste.",
+    "Fremdes geistiges Eigentum immer mit Literatur‑ oder Quellenangaben belegen; kein Plagiat.",
+    "Alle entnommenen Informationen (wortwörtlich oder sinngemäß) kenntlich machen, sonst Gefahr von **Plagiat**.",
+    "Eigene Gedanken in Essays einfließen lassen; reine Zitate zeigen keine eigene geistige Leistung."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Das Lehramtsstudium – Studierendenperspektive",
+   "punkte": [
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 32"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Erstmeldung",
+   "punkte": [
+    "Link: https://leon.uni-frankfurt.de/anliegen/",
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 33"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Das Lehramtsstudium – Linkliste",
+   "punkte": [
+    "Moodle, Olat, Vigor, QIS, Goethe‑Campus (jeweils mit URL).",
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 34"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Das Lehramtsstudium – weitere Links",
+   "punkte": [
+    "ZPL, Schreibzentrum, LEON‑Modulplan + Visualisierung, Horde‑Mail, Beratungsstelle Chancengleichheit (jeweils mit URL).",
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 35"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Das Lehramtsstudium – Modulprüfung",
+   "punkte": [
+    "**Modulprüfung**: 3 Versuche, mit 5 Punkten bestanden; Leitfaden für Anmeldungen (URL); Achtung Fristen!",
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 36"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Das Lehramtsstudium – Attestpflicht",
+   "punkte": [
+    "**Attestpflicht** bei Klausuren (URL).",
+    "12. Oktober Asbrand/Becker/Garritzmann/Hummrich: 2026 **Einführung in Erziehung sowie Innovation** 37"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Tipps für die Aufgaben",
+   "punkte": [
+    "Aufgabenstellungen und CHECKLISTE AUFGABEN gründlich lesen, um typische Fehler zu vermeiden.",
+    "Für die **Klausur** Pflichtlektüre lesen und regelmäßig Vorlesungen besuchen."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Ablauf der Vorlesung",
+   "punkte": [
+    "Verantwortlich: Asbrand, Becker, Garritzmann, Hummrich (jeweils zugeordnet)."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Aufgabe 1 – Vision einer Schule",
+   "punkte": [
+    "Entwickeln Sie eine kreative Vision einer Schule, in der alle Lernenden ihre Interessen und Begabungen entfalten können."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Aufgabe 1 – Teilaufgabe 1: Mindmap",
+   "punkte": [
+    "Erstellen Sie eine Mindmap zu Ihrer Schulvision, allein oder mit ein bis zwei Kommiliton*innen."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Aufgabe 1 – Teilaufgabe 2: Grafik",
+   "punkte": [
+    "Gestalten Sie eine grafische Darstellung (Collage, Zeichnung etc.) Ihrer Schulvision; Einzelarbeit; Quelle: Ahlgrimm et al. 2023 **LemaS‑Toolbox**."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Vielen Dank für die Aufmerksamkeit!",
+   "punkte": [
+    "12. Oktober 2026 Becker/Garritzmann/Hummrich/Rosenberger: **Einführung in Erziehung sowie Innovation**"
+   ]
+  }
+ ]
+}

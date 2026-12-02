@@ -1,0 +1,426 @@
+{
+ "quelle": "928c529f7ef028c0",
+ "art": 2,
+ "folien": 51,
+ "erstellt": "2026-12-02",
+ "modell": "gemini-3.5-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung sowie Innovation",
+   "punkte": [
+    "Vorlesung: Das deutsche Bildungssystem im internationalen Vergleich (Prof. Dr. Julian Garritzmann, 12. Oktober 2026)."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Übersicht Vorlesungsinhalte der nächsten 3 Sitzungen",
+   "punkte": [
+    "Politikwissenschaftliche Perspektive auf 1) Bildungssysteme, 2) Bildungspolitik und 3) Zusammenhang Bildungssysteme & andere Systeme (**Sozialpolitik**, **Kapitalismus**)."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Prof. Dr. Julian Garritzmann",
+   "punkte": [
+    "Professor für Politikwissenschaft mit Schwerpunkt Bildungspolitik und Politische Sozialisationsforschung an der Uni Frankfurt.",
+    "Forschungsschwerpunkte: **Bildungspolitik**, **Sozialpolitik**, **Vergleichende Politische Ökonomie**, **Vergleichende Kapitalismusforschung**, **Parteipolitik**, **öffentliche Meinung**."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Beispiele für unterschiedliche Bildungssysteme",
+   "punkte": [
+    "Schulsysteme: Deutschland mit **mehrgliedrigem Schulsystem** (Gymnasium) vs. USA mit **Gesamtschulsystem** (High school).",
+    "Hochschulsysteme: Deutschland mit „Massenuni“ (staatlich, gebührenfrei) vs. USA mit „Elite-Unis“ (staatlich & privat, hohe Gebühren, z. B. Harvard)."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Überblick",
+   "punkte": [
+    "1) Was ist ein Bildungssystem?",
+    "2) Wie unterscheiden sich Bildungssysteme? Dimensionen, internationale & historische Entwicklungen.",
+    "3) Das deutsche Bildungssystem im internationalen Vergleich."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "1) Was ist ein Bildungssystem?",
+   "punkte": [
+    "Gefüge aller Bildungsinstitutionen in einem Staat (**Frühkindliche Bildung**, **Primarschulen**, **Sekundarschulen**, **Tertiäre Bildung**, **Weiter- & Erwachsenenbildung**).",
+    "Frage nach dem Bezug auf „Staat“ in **Mehrebenensystemen** (hat Deutschland ein System oder 16?)."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "2) Wie unterscheiden sich Bildungssysteme?",
+   "punkte": [
+    "Fokus auf 3 Dimensionen: 1) **enrollment** (Immatrikulationsquoten / Bildungsexpansion), 2) **Bildungsausgaben**, 3) **Bildungsorganisation** (**governance**)."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "2.1 Enrollment (Bildungsexpansion / Immatrikulationsquoten)",
+   "punkte": [
+    "Thema: **Enrollment**, **Bildungsexpansion** und Immatrikulationsquoten."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 11,
+   "titel": "Literatur zur Bildungsexpansion",
+   "punkte": [
+    "Verweis auf Garritzmann et al. (2022): *The Emergence of Knowledge Economies: Educational Expansion, Labor Market Changes, and the Politics of Social Investment*."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 16,
+   "titel": "Literatur und Darstellungen",
+   "punkte": [
+    "Verweise auf Busemeyer (2015) zu Bildungspolitik im internationalen Vergleich sowie Neimanns & Bremer (2025) zur Kita-Expansion in Deutschland."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Literatur: Neimanns & Bremer 2025",
+   "punkte": [
+    "Neimanns, E. & Bremer, B. (2025). *The Local Politics of Social Investment Under Fiscal Constraints*: The Case of Childcare Expansion in Germany. *Regulation & Governance*. DOI: 10.1111/rego.70037"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Take-aways zur Bildungsexpansion",
+   "punkte": [
+    "Weltweiter Trend: Kontinuierliche Expansion (Primar 19. Jhd., Sekundar 20. Jhd., Tertiär 2. Hälfte 20. Jhd.). Häufigster Abschluss bleibt Sekundarschule.",
+    "Parallele Entwicklungen: **Wissensgesellschaft** und **Dienstleistungsgesellschaft**.",
+    "Große Länderunterschiede: Frühe Expansion in westlichen Ländern; USA als Vorreiter der Hochschulexpansion (**G.I. Bill**).",
+    "**Berufliche Bildung** in Kontinentaleuropa; **Duale Ausbildung** u. a. in BRD, DK, AUT, CH, NLD."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "2.2 Bildungsausgaben",
+   "punkte": []
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Vor- und Nachteile der Analyse von Bildungsausgaben",
+   "punkte": [
+    "Vorteile: Einfach zu vergleichender Indikator, Daten verfügbar (OECD, Weltbank, Unesco).",
+    "Nachteile: Ausgaben schwanken aus verschiedenen Gründen; höhere Ausgaben bedeuten nicht zwingend bessere Bildung.",
+    "Arten von Ausgaben: Verschiedene Sektoren, öffentliche vs. private Stellen sowie Sach-, Personal- oder Stipendiosenformen."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Literatur: Higher Education Funding",
+   "punkte": [
+    "Verweis auf Garritzmann (forthcoming): *Politics of Higher Education Funding in Europe – and Beyond*."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Bildungsausgaben im Staatenvergleich",
+   "punkte": [
+    "Zentralfrage: Wie viel geben die unterschiedlichen Staaten für Bildung aus?"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Öffentliche Bildungsausgaben im internationalen Vergleich",
+   "punkte": [
+    "Daten und Darstellungen der OECD zu öffentlichen Bildungsausgaben für Bildungsinstitutionen als Anteil des **BIP**."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Öffentliche Bildungsausgaben im BIP",
+   "punkte": [
+    "Öffentliche Bildungsausgaben für Bildungsinstitutionen als Anteil des BIP (Quelle: OECD 2024, *Education at a Glance*, S. 274)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Private Bildungsausgaben",
+   "punkte": [
+    "Zentralfrage: Wie hoch sind private Bildungsausgaben? (Quelle: Garritzmann, forthcoming)."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Literatur zu Bildungsausgaben",
+   "punkte": [
+    "Verweis auf Grafiken aus Busemeyer (2015): *Bildungspolitik im internationalen Vergleich*."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Bildungs- und Sozialausgaben",
+   "punkte": [
+    "These von Arnold Heidenheimer (1973) zum Vergleich von Bildung und Sozialpolitik in verschiedenen **Wohlfahrtsstaaten** (**WFS**).",
+    "Liberale WFS (angelsächsisch): Bildung > Sozialpolitik; Konservative WFS (kontinentaleuropäisch): Bildung < Sozialpolitik.",
+    "Sozialdemokratische WFS (skandinavisch): Bildung UND Sozialpolitik."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Take-aways zu Bildungsausgaben",
+   "punkte": [
+    "Hohe Bildungsausgaben in skandinavischen & angelsächsischen Ländern; niedriger in Kontinental-, Ost- und Südeuropa.",
+    "Öffentliche Ausgaben überall höher als private; private Ausgaben v. a. bei tertiärer & frühkindlicher Bildung sowie in angelsächsischen Ländern, Asien & Lateinamerika.",
+    "Fast alle Länder geben mehr für Renten als für Bildung aus.",
+    "Typen: **Konservative WFS** (Sozialausgaben), **Sozialdemokratische WFS** (Bildung & Soziales), **Liberale WFS** (Bildung) – empirisch aber weniger eindeutig als bei Heidenheimer."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "2.3 Bildungsorganisation („Governance“)",
+   "punkte": [
+    "Einführung in den Themenbereich **Bildungsorganisation** (**Governance**)."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Governance",
+   "punkte": [
+    "Definiert als **Steuerung** und **Regelung** (vom frz. gouverner / lat. gubernare)",
+    "Abgrenzung bzw. Ergänzung zum Begriff des **Regierens** (govern)",
+    "Fokus auf 3 Elemente: **School tracking**, Privatisierung und Zuständigkeiten im **Mehrebenensystem**"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "School tracking",
+   "punkte": [
+    "Zuordnung von Schüler*innen zu unterschiedlichen Bildungsgängen; Gegenbegriff: **comprehensive schooling**",
+    "Wichtiger Unterscheidungsfaktor: Zeitpunkt (früh vs. spät)",
+    "Je früheres **tracking**, desto größer der Einfluss des Elternhauses auf Bildungsungleichheit"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Literaturhinweis Ruhose & Schwerdt (2015)",
+   "punkte": [
+    "Studie zu **Early Educational Tracking** und Migrant-Native Achievement Gaps"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Ländervergleich Schweden und Deutschland",
+   "punkte": [
+    "Quelle: Eurydice Report (2020) der Europäischen Kommission"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Bildungssysteme im internationalen Vergleich",
+   "punkte": [
+    "Große Vielfalt und Komplexität der Schulsysteme in Europa und weltweit"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Snapshots aller Systeme",
+   "punkte": [
+    "Evtl. eine slide mit snapshots von allen systemen, um zu zeigen, dass komplex!?",
+    "Quelle: **Europäische Kommission** (**2020**). **Eurydice Report**"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Privatisierung",
+   "punkte": [
+    "Bereitstellung von Bildung durch den privaten statt den öffentlichen Sektor",
+    "Formen: Studiengebühren, Firmenausgaben, private Schulen und Hochschulen",
+    "Führt ähnlich wie **tracking** zur Segmentierung der Schüler*innen nach Elternhintergrund"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Daten zur Privatisierung",
+   "punkte": [
+    "Statistiken zum Anteil von Privatschüler*innen und zur Hochschulentwicklung (OECD, Destatis, Helbig & Nikolai, Apfeld)"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Anteil Privatschüler*innen in Deutschland 1992‑2018",
+   "punkte": [
+    "Anteil Privatschüler*innen (/gesamte Schülerschaft), Deutschland, 1992‑2018",
+    "Quelle: **Statistisches Bundesamt** (**2020**). Destatis Kontext. Privatschulen in Deutschland – Fakten und Hintergründe: Seite 5"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Wandel der Schulsysteme seit 1949",
+   "punkte": [
+    "Quelle: **Helbig**, **M.** & **Nikolai**, **R.** (**2015**). **Die Unvergleichbaren**. Der Wandel der Schulsysteme in den deutschen Bundesländern seit **1949** (S. 134). Verlag Julius Klinghardt."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Spatial and Temporal University Database",
+   "punkte": [
+    "Quelle: **Apfeld**, **B.** (**2019**). Spatial and Temporal University Database. Unpublished manuscript. https://brendanapfeld.com/files/univ_database.pdf (S. 5)"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Zuständigkeiten in Mehrebenensystemen",
+   "punkte": [
+    "**Multilevel governance**: Zusammenspiel aus nationaler, substaatlicher und supranationaler Ebene",
+    "**Dezentralisierung** und **Föderalismus** übertragen Macht auf untere Ebenen",
+    "**Schulautonomie**: Selbst-Steuerung der Schulen",
+    "Bedeutsam für Entscheidungsstrukturen, Bildungsqualität und Bildungsungleichheit"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 44,
+   "titel": "Quellen zu Mehrebenensystemen",
+   "punkte": [
+    "Darstellungen nach Garritzmann et al. (2021) und Busemeyer (2015)"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Vorlesung 12. Oktober 2026",
+   "punkte": [
+    "12. Oktober **2026** BW-A/Sb2 – Prof. Garritzmann",
+    "Quelle: **Busemeyer**, **M. R.** (**2015**). Bildungspolitik im internationalen Vergleich (S. 143). UTB."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Take-aways Bildungsgovernance",
+   "punkte": [
+    "**Tracking**: Segmentierung variiert stark nach Alter (10–16 Jahre)",
+    "Privatschulen: Meist marginale Rolle, aber steigender Trend (DE: ca. 9% an Schulen in freier Trägerschaft)",
+    "**Mehrebenensteuerung**: Zunehmende **Schulautonomie** durch Dezentralisierung",
+    "Starke Effekte auf Ungleichheit, Qualität und Lehrergehälter"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Deutsches Bildungssystem: Enrollment",
+   "punkte": [
+    "Quasi-universell in Primar- und Sekundarstufe durch **Schulpflicht**",
+    "Tertiärbereich: Traditionell starker Fokus auf berufliche Bildung, Wandel zur Akademisierung im internat. Mittelfeld"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Historische Entwicklung der Hochschulbildung",
+   "punkte": [
+    "Meilensteine ab 1908 (Frauenstudium) über 1945 und 1969 (**Hochschulexpansion**) bis heute"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Vorlesung 12. Oktober 2026 – Bildungsexpansion",
+   "punkte": [
+    "12. Oktober **2026** BW-A/Sb2 – Prof. Garritzmann",
+    "Quelle: **Geißler**, **R.** (**2014**). Bildungsexpansion und Wandel der Bildungschancen: Veränderung im Zusammenhang von Bildungssystem und Sozialstruktur. DOI 10.1007/978-3-531-19151-5_13"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Deutsches Bildungssystem: Bildungsausgaben",
+   "punkte": [
+    "Dominanz öffentlicher Ausgaben (Ausnahme: Berufliche Bildung)",
+    "Im internationalen Vergleich eher geringe Ausgaben (v. a. Tertiärbereich), aber steigend",
+    "Sozialpolitikausgaben sind um ein Vielfaches höher"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 52,
+   "titel": "Öffentliche Ausgaben und Bildungsbudget",
+   "punkte": [
+    "Übersicht der Ausgabenstrukturen und des Bildungsbudgets (15 % der Gesamtausgaben 2019)"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Deutsches Bildungssystem im Vergleich: Übersicht",
+   "punkte": [
+    "Governance: Sehr frühes **tracking**, unter 10% in Gesamtschulen",
+    "Geringe, aber steigende Bedeutung privater Bildungsanbieter",
+    "**Bildungsföderalismus** („Bildung ist Ländersache“) und steigende **Schulautonomie**",
+    "Diskussion um den „Sonderfall Deutschland“"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Zusammenfassung & Ausblick",
+   "punkte": [
+    "Rückblick auf Begriff, Dimensionen und Unterschiede von Bildungssystemen",
+    "Spannungsverhältnis zwischen verschiedenen Interessen in der Bildungspolitik"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Literatur",
+   "punkte": [
+    "Pflichtliteratur: Busemeyer (2015), Von Below (2011)",
+    "Weiterführende Quellen: OECD (2021), Eurydice (2022), Bildungsbericht (2020), Helbig & Nikolai (2015)"
+   ]
+  }
+ ]
+}

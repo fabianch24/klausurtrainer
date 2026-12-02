@@ -1,0 +1,540 @@
+{
+ "quelle": "b094d88b12650c89",
+ "art": 2,
+ "folien": 60,
+ "erstellt": "2026-12-02",
+ "modell": "gemini-flash-latest",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Unterricht, Diagnostik und Beratung",
+   "punkte": [
+    "Vorlesung BW-A-Sb1 (Sitzung 7): Klassenführung von Prof. Dr. Ilonca Hardy."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung der Vorlesung",
+   "punkte": [
+    "Themen: Grundlagen von Unterricht, Grundlagen des Lernens, Inklusion, Unterrichtsqualität, Unterrichtsgestaltung, Diagnostik."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Fokus auf 4. Unterrichtsqualität und 4.1 Klassenführung (Sicht- und Tiefenstrukturen, Kounin-Studien, Strategien, Erlernbarkeit)."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was ist guter Unterricht?",
+   "punkte": []
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Das Angebots-Nutzungs-Modell",
+   "punkte": [
+    "Zusammenhang von Lehrperson (Angebot), Lernaktivitäten (Nutzung) und Ertrag/Wirkungen im Kontext von Familie und Kultur."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Was alles so im Unterricht passieren kann…",
+   "punkte": [
+    "Fragen zur Klassenorganisation, gewählten Methoden und Arbeitsformaten der Schüler*innen."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Literatur zum Nachlesen und Vertiefen",
+   "punkte": [
+    "Literaturangaben zu Kunter & Trautwein (2026), Helmke (2012), Marzano et al. (2005) und Ophardt & Thiel (2013)."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "4.1.1 Oberflächen- und Tiefenmerkmale",
+   "punkte": [
+    "Einleitung zum Unterkapitel Oberflächen- und Tiefenmerkmale."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Unterrichtsangebot: Begriffsklärung",
+   "punkte": [
+    "**Oberflächenmerkmale**: Organisationsformen, Methoden, Medien, Technologien, Sozialformen und Praktiken.",
+    "**Tiefenmerkmale**: Lehr-Lernprozesse."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Tiefenmerkmale des Unterrichts",
+   "punkte": [
+    "**Klassenführung (Classroom Management)**: Unterrichtssteuerung zur Störungsreduktion und effektiven Nutzung der Lernzeit.",
+    "**Kognitive Aktivierung**: Grad der Anregung zur vertieften Auseinandersetzung mit Lerninhalten.",
+    "**Konstruktive Unterstützung**: Hilfe bei Verständnisproblemen sowie wertschätzende und respektvolle Interaktion."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "4.1.2 Klassenführung als Tiefenmerkmal",
+   "punkte": [
+    "Einleitung zum Unterkapitel Klassenführung als Tiefenmerkmal."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Was ist „guter“ Unterricht?",
+   "punkte": [
+    "Frage nach der Steuerung einer Klasse und der Organisation von Lernprozessen = **Klassenführung (Classroom Management)**."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Ordnungen im Unterricht herstellen – zwei Beispiele",
+   "punkte": [
+    "Videbeispiele zur Frage, wie qualitätsvolles Klassenmanagement aussehen kann."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Anteil effektiver Lernzeit",
+   "punkte": [
+    "Frage nach dem Prozentanteil der effektiven Lernzeit an der Gesamtschulzeit in der Grundschule."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Was zählt: Time on Task",
+   "punkte": [
+    "**Time on Task** (Zeit der Beschäftigung mit dem Lernstoff) ist der wichtigste Prädiktor für Lernerfolge.",
+    "Große Unterschiede im Anteil der Time on Task zwischen Klassen und Lehrkräften."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Klassenführung als Tiefendimension des Unterrichts",
+   "punkte": [
+    "Definition **Klassenführung (Classroom Management)**: Handlungen und Strategien zur Herstellung und Aufrechterhaltung von Ordnungsstrukturen zur Maximierung der Lernzeit."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Komponenten der Klassenführung",
+   "punkte": [
+    "**Etablierung einer Interaktionsordnung**: Unterrichtsplanung, Regeln, Routinen, Rituale.",
+    "**Steuerung des Unterrichtsflusses**: Strukturierung, Monitoring, Aktivierung der Gesamtklasse, Umgang mit Störungen.",
+    "**Bearbeitung von Konflikten**: Benennung des Problems, Konfliktlösung.",
+    "Basiert auf dem Arbeitsbündnis der Lehrkraft mit den Schüler:innen."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "4.1.3 Die Studien von Kounin",
+   "punkte": [
+    "Einleitung zum Unterkapitel Die Studien von Kounin."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Die berühmten Studien von J. Kounin",
+   "punkte": [
+    "J. Kounin (1976) prägte den Begriff **Classroom Management**.",
+    "Ziel von Unterricht: Viel aktives Lernverhalten und wenig störendes Verhalten der Lernenden.",
+    "Untersuchung der Verhaltensweisen „guter Classroom-Manager“ mittels Interviews, Fragebögen und Beobachtungen."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Merkmale effektiver Klassenführung nach Kounin",
+   "punkte": [
+    "1. Disziplinierung (in Folgestudien als weniger relevant erwiesen).",
+    "2. Allgegenwärtigkeit und Überlappung.",
+    "3. Reibungslosigkeit und Schwung.",
+    "4. Gruppenmobilisierung."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Allgegenwärtigkeit und Überlappung",
+   "punkte": [
+    "**Allgegenwärtigkeit** („Withitness“): „Augen im Hinterkopf haben“.",
+    "**Überlappung**: Fähigkeit, sich um mehrere Bereiche gleichzeitig kümmern zu können."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Reibungslosigkeit und Schwung",
+   "punkte": [
+    "Unterricht folgt ohne viele Unterbrechungen durch die Lehrkraft einem Fluss und Schwung.",
+    "Keine thematischen oder organisatorischen Brüche und Ablenkungen.",
+    "Vergleichende Negativ- und Positivbeispiele zur Veranschaulichung."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Reibungslosigkeit und Schwung (Forts.)",
+   "punkte": [
+    "Wenige Unterbrechungen",
+    "Positivbeispiel: Fräulein Smith arbeitet mit der Gruppe der „Rockets“ im Unterricht, folgt Lesekreis, während die anderen Gruppen still arbeiten.",
+    "Mary hat soeben ihren Lesevortrag beendet. Die Lehrerin sagt: „Schön, Mary… Geht an eure Plätze zurück und macht eure Stillarbeit fertig.“ Sie sagt: „So, jetzt dürfen die Bluebirds zum Lesekreis.“",
+    "Ablenkungen"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Gruppenmobilisierung",
+   "punkte": [
+    "Lerngruppe als Ganzes bleibt im Fokus, alle Schüler*innen sind aktiviert und erhalten Aufmerksamkeit.",
+    "Beispiele: Spannung vor Aufruf erzeugen, Ungewissheit über Nächstaufgerufene, Nutzung neuer/ungewöhnlicher Materialien."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Abwechslung und Herausforderung",
+   "punkte": [
+    "Anregende Lernaktivitäten zur Überdrussvermeidung.",
+    "Vermittlung der Bedeutsamkeit von Inhalten.",
+    "Wahl kognitiver Herausforderungen."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Bedeutung der Arbeiten Kounins",
+   "punkte": [
+    "Paradigmenwechsel: Prävention von Störungen ist wichtiger als die Reaktion darauf.",
+    "Fokus auf proaktive Steuerung des Schüler*innenverhaltens.",
+    "Zentral: Vorab Strukturen entwickeln, damit Schüler*innen (un-)erwünschtes Verhalten selbst beurteilen können."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "4.1.4 Etablierung von Interaktionsordnungen in der Klasse",
+   "punkte": [
+    "Einleitung zum Unterkapitel Etablierung von Interaktionsordnungen."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Komponenten der Klassenführung",
+   "punkte": [
+    "Erneute Übersicht der Komponenten: Etablierung einer Interaktionsordnung, Steuerung des Unterrichtsflusses, Bearbeitung von Konflikten."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Was sind Interaktionsordnungen?",
+   "punkte": [
+    "Definition: Regelmäßige Interaktionen zwischen Lernenden, Lerngegenstand und Lehrperson als Rahmen für erwünschtes Verhalten.",
+    "Ziele: Optimierung der Lernzeit in Gruppen und wertschätzender Umgang im Klassenkontext.",
+    "Gelingen des Miteinanders durch Einhaltung gewisser Grundregeln."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Etablieren von Regeln und Routinen",
+   "punkte": [
+    "**Regeln**: Anforderungen und Vereinbarungen für Verhaltensweisen, Voraussetzung für reibungslosen Unterricht (z. B. „Wir akzeptieren das Eigentum anderer“).",
+    "**Routinen**: Wiederkehrende Verhaltensweisen in spezifischen Situationen (z. B. Morgenkreis, Beginn der Gruppenarbeit).",
+    "Regeln und Routinen mit Schüler*innen erarbeiten, besprechen und präsent halten (z. B. Poster, Erinnerung)."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Beispiele Regeln",
+   "punkte": [
+    "Regelbereich Antworten in die Klasse rufen: Melden notwendig, alternative Antwortformen, Verhalten beim Sprechen anderer.",
+    "Regelbereich vom Platz aufstehen: Erlaubtes Verlassen des Platzes, Gang zum Lehrerpult."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Videoanalyse: Unterrichtsbeispiele",
+   "punkte": [
+    "Beobachtungsauftrag zu vorhandenen Regeln und deren Kommunikation an die Klasse.",
+    "Analyse des Umgangs der Lehrkraft mit Regelstörungen und dessen Erfolg."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Planung von Unterricht und der richtige Anfang",
+   "punkte": [
+    "Gute Vorbereitung vor dem Zusammentreffen: Klassenzimmer und Materialien vorbereiten, Ruhe vor Betreten schaffen.",
+    "Die ersten Tage nach Klassenübernahme sind entscheidend für das ganze Schuljahr.",
+    "Regeln und Prozeduren sofort etablieren, besprechen und besonders zu Beginn mit großer Konsequenz vorgehen."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "4.1.4 Steuerung des Unterrichtsflusses",
+   "punkte": [
+    "Gliederungspunkt zur Steuerung des Unterrichtsflusses."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Komponenten der Klassenführung",
+   "punkte": [
+    "Etablierung einer Interaktionsordnung: Unterrichtsplanung, **Regeln**, **Routinen**, **Rituale**.",
+    "Steuerung des Unterrichtsflusses: **Strukturierung**, **Monitoring**, **Aktivierung der Gesamtklasse**, **Umgang mit Störungen**.",
+    "Bearbeitung von Konflikten: Problembenennung und Konfliktlösung.",
+    "Basis bildet das **Arbeitsbündnis** der Lehrkraft mit den Schüler:innen."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Strukturierung und Aufmerksamkeitslenkung",
+   "punkte": [
+    "Vorausschau auf Ablauf, **Advance Organizers** und Benennung der Unterrichtsziele als **Handlungsprogramm**.",
+    "Kennzeichnung von Phasen, Erwartungen und klare Signale für Phasenübergänge.",
+    "Einsatz von **Allgegenwärtigkeit**, **Monitoring** und **Gruppenmobilisierung** nach Kounin."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Beispiele für Aufmerksamkeitslenkung",
+   "punkte": [
+    "Fragen an die ganze Klasse stellen und Schülernamen erst nach der Frage nennen.",
+    "Auswahl für Präsentationen per Losverfahren sowie Abstimmungen und gemeinsame Handzeichen."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Störungen im Unterricht",
+   "punkte": [
+    "**Unterrichtsstörungen** nach Lohmann: Ereignisse, die den Lehr-Lern-Prozess beeinträchtigen, unterbrechen oder unmöglich machen.",
+    "Abkehr von reiner Fokussierung auf Verhaltensschwierigkeiten der Schüler:innen, **Labeling-Prozesse** und normativen Komponenten.",
+    "Verständnis als Störung im Zusammenwirken von Lehrkraft und Schüler:innen."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Modell der Produktion und Rezeption von Störungen",
+   "punkte": [
+    "Theoriemodell nach Eckstein, Grob & Reusser (2022) zu Produktion und Rezeption von Unterrichtsstörungen."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Primärer und sekundärer Handlungsvektor",
+   "punkte": [
+    "**Primärer Handlungsvektor**: Geplante Unterrichtsaktivität, bei der alle Aufmerksamkeit und Handeln auf das gemeinsame Lernziel richten.",
+    "**Sekundäre Handlungsvektoren**: Abweichende, konkurrierende Aktivitäten von Schüler:innen (z. B. Gespräche, Tagträumen, Unruhe).",
+    "Ziel: Den primären Handlungsvektor stabilisieren und sekundäre Vektoren schwächen."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Auf dem Weg zur Prävention von Störungen",
+   "punkte": [
+    "Grundsatz: Reaktion der Lehrperson darf nie mehr stören als die Störung selbst.",
+    "Abgestufte Interventionen: Beiläufig (nonverbal, Präsenz), direkt/knapp (Ermahnung) und ausdrücklich (klare Grenzziehung).",
+    "Sozial-integrative Maßnahmen, Unterrichtsebene (Klassenklima, Feedbackkultur, Motivierung) und Unterrichtsreflexion."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Videobeispiel",
+   "punkte": [
+    "Videobeispiel zu Unterrichtsstörungen und der Reflexion von Unterricht."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Weitere regulierende (disziplinäre) Maßnahmen",
+   "punkte": [
+    "Unmittelbare verbale Reaktionen (Lob/Tadel) und **Tokenpläne** (Punkte sammeln und umtauschen).",
+    "Direkte negative Konsequenzen (Umsetzen, Zusatzaufgaben) und gruppenbezogene Privilegien oder deren Entzug.",
+    "Einbeziehung der Familie (Elterninformation, Verhaltenspläne)."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Konflikte erkennen",
+   "punkte": [
+    "**Konflikte**: Aufeinandertreffen unterschiedlicher Werte und Interessen, die ein Heraustreten aus dem Interaktionsfluss erfordern.",
+    "Lösung findet außerhalb des Unterrichts statt.",
+    "Schritte: Problem benennen, Perspektiven aller Beteiligten einholen/anerkennen und Kompromisse finden."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Konstruktive Schüler*innen-Lehrkraftbeziehung",
+   "punkte": [
+    "Respektvoller, wertschätzender Umgang bei bestehender Asymmetrie.",
+    "Lehrkraft trägt besondere Verantwortung für Anleitung, Lernentwicklung und Wohlergehen.",
+    "Spannungsfeld zur Wahrung von Autorität: **Dominanz** und **Kooperation**."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Autorität in der Interaktion",
+   "punkte": [
+    "**Dominanz**: Erwartungen klar formulieren und einfordern, Selbstbewusstsein vermitteln (Körpersprache/Stimme), Regeln umsetzen.",
+    "**Kooperation**: Flexibel auf Klassensituation eingehen, Interesse/Wertschätzung zeigen, positives Verhalten anerkennen, Klassenklima gestalten."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Klassenführung im „PAUER-Haus“",
+   "punkte": [
+    "Grundlage: Gemeinsame Werte und professionelle Haltung der Lehrkraft.",
+    "Klassenführung umfasst Präsenz, Aktivierung, Unterrichtsfluss, Regeln sowie **Empathie** (nach Kiel et al., 2013)."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Forschungsbefunde zur Klassenführung",
+   "punkte": [
+    "Positiver Einfluss auf Lernerfolg und motivational-affektive Komponenten durch Metaanalysen belegt.",
+    "Klarheit, Strukturierung und Motivierungsqualität verringern aktive Unterrichtsstörungen.",
+    "Regeln zu Schuljahresbeginn, Konsequenz und Modellierung sind zentral."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "4.1.5 Kann Klassenführung erlernt werden?",
+   "punkte": [
+    "Gliederungsfolie zur Erlernbarkeit von Klassenführung."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Klassenführung erlernen",
+   "punkte": [
+    "Klassenführung kann man lernen."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "COMP – Grundidee",
+   "punkte": [
+    "Entwickelt von C. Evertson an der Vanderbilt University.",
+    "Mehrtägige Workshops für Lehrkräfte.",
+    "Inhalte umfassen Theorie, Techniken des Classroom Managements, Übungen mit Fallbeispielen und Selbstreflexion."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "COMP – Inhalte",
+   "punkte": [
+    "Sieben Kernthemen: Organisation des Klassenzimmers, Regeln/Prozeduren entwerfen, Bewertungssysteme entwickeln.",
+    "Verhaltenssteuerung durch Konsequenzen, Lob, Tadel und Interventionen; Unterrichtsplanung.",
+    "Strategien für Engagement und Bewältigung des Schuljahresanfangs."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Programme zur Professionalisierung – Effekte",
+   "punkte": [
+    "Befunde aus Programmen wie **KODEK** und **COMP**.",
+    "Lehrkräfte fühlen sich sicherer und setzen mehr Klassenführungsstrategien ein.",
+    "Klassen zeigen höhere Motivation, weniger Verhaltensprobleme und stärkere Leistungszuwächse."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Literatur",
+   "punkte": []
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Literatur (Forts.)",
+   "punkte": [
+    "Klieme, E. (2006). **Empirische Unterrichtsforschung**: Aktuelle Entwicklungen, theoretische Grundlagen und fachspezifische Befunde. Zeitschrift für Pädagogik, 52(6), 765‑773.",
+    "Klieme, E., & Rakoczy, K. (2008). **Empirische Unterrichtsforschung** und **Fachdidaktik**. Outcome‑orientierte Messung und Prozessqualität des Unterrichts. Zeitschrift für Pädagogik, 54(2), 222‑237."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Literatur (Forts.)",
+   "punkte": [
+    "Martens, M. (2015). Unterrichtsstörungen reflektieren? Zum Verhältnis von Verantwortungszuschreibung und Verantwortungsübernahme. Friedrich Jahresheft, 33, 21‑23.",
+    "Marusic, C. (2023). Handlungsorientierungen von Lehrpersonen im Umgang mit **Unterrichtsstörungen**. Springer VS, Wiesbaden.",
+    "Marzano, R. J., Gaddy, B. B. & Foseid, M. C. (2005). Handbook for classroom instruction that works. Association for Supervision and Curriculum Development (ASCD)."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Literatur (Forts.)",
+   "punkte": [
+    "Seidel, T., & Shavelson, R. J. (2007). Teaching Effectiveness Research in the Past Decade: The Role of Theory and Research Design in Disentangling **Meta‑Analysis** Results. Review of Educational Research, 77(4), 454‑499.",
+    "Wang, M. C., Haertel, G. D., & Walberg, H. J. (1993). Toward a knowledge base for school learning. Review of Educational Research, 63(3), 249‑294.",
+    "Wettstein, A., & Scherzinger, M. (2018). **Störungen im Unterricht** wirksam begegnen. Schweizerische Zeitschrift für Heilpädagogik, 24(5‑6), 26‑32.",
+    "Woolfolk, A. (2014). **Pädagogische Psychologie** (12. Aufl.). Pearson."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Abschluss",
+   "punkte": [
+    "Dank für die Aufmerksamkeit."
+   ]
+  }
+ ]
+}
