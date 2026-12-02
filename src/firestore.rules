@@ -1,5 +1,5 @@
 rules_version = '2';
-// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 01.12.2026, neu: zus im gym-Dokument für gemeinsame Trainings im Kraftbuch).
+// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 02.12.2026, neu: feed für geteilte Workouts im Kraftbuch).
 // Einfügen: Firebase-Konsole › prufungstrainer › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -70,6 +70,38 @@ service cloud.firestore {
         && (!('rek' in d) || (d.rek is list && d.rek.size() <= 5))
         && (!('zus' in d) || (d.zus is list && d.zus.size() <= 10))
         && d.t is int;
+    }
+
+    // Kraftbuch (ab 3.15): Feed mit geposteten Workouts. Lesen dürfen alle Angemeldeten. Anlegen, ändern und löschen nur die Person selbst.
+    // Das Foto liegt verkleinert als data:-Adresse im Dokument (kein Firebase Storage, der braucht den Blaze-Tarif).
+    // „Stark“ (likes): jede angemeldete Person darf nur die eigene Kennung hinzufügen oder entfernen, sonst nichts ändern.
+    match /feed/{id} {
+      allow read: if angemeldet();
+      allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data);
+      allow update: if angemeldet() && (
+        (resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data))
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes']) && likesOk()));
+      allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
+    }
+    function feedOk(d) {
+      return d.keys().hasOnly(['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes'])
+        && d.keys().hasAll(['uid', 'name', 't', 'titel'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 24
+        && d.titel is string && d.titel.size() <= 60
+        && d.t is int && d.t <= request.time.toMillis() + 600000
+        && (!('text' in d) || (d.text is string && d.text.size() <= 500))
+        && (!('dauer' in d) || (d.dauer is int && d.dauer >= 0 && d.dauer <= 1440))
+        && (!('saetze' in d) || (d.saetze is int && d.saetze >= 0 && d.saetze <= 1000))
+        && (!('kg' in d) || (d.kg is int && d.kg >= 0 && d.kg <= 10000000))
+        && (!('uebungen' in d) || (d.uebungen is list && d.uebungen.size() <= 12))
+        && (!('bild' in d) || (d.bild is string && d.bild.size() <= 700000))
+        && (!('tr' in d) || (d.tr is string && d.tr.size() <= 40))
+        && (!('likes' in d) || (d.likes is list && d.likes.size() <= 1000));
+    }
+    function likesOk() {
+      let neu = request.resource.data.get('likes', []).toSet();
+      let alt = resource.data.get('likes', []).toSet();
+      return neu.difference(alt).hasOnly([request.auth.uid]) && alt.difference(neu).hasOnly([request.auth.uid]) && neu.size() <= 1000;
     }
 
     // Alte Freundeskarten (bis 11.11.2026): nur noch zum Übernehmen alter Codes.

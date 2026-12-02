@@ -304,6 +304,54 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!!(await p.$(k('freunde-anmelden'))) && !fehler.length, 'Ohne Anmeldung: Hinweis auf Mehr, keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
+  // Ab 3.15: Feed mit Workout-Posts und Foto, nachgebautes Firestore samt Regeln (lesen alle Angemeldeten, schreiben nur die Person selbst)
+  for (const breite of [360, 390]) {
+    const { ctx, p, fehler } = await neueSeite(b, breite, breite === 360 ? 'dark' : 'light');
+    await p.evaluate(() => {
+      const K = window.__kb, DB = window.__fsDB = {}, jetzt = Date.now();
+      for (let i = 0; i < 12; i++) DB['feed/leaUid123456_' + i] = { uid: 'leaUid123456', name: 'Lea', t: jetzt - (i + 1) * 3600000, titel: 'Beine ' + i, text: i ? '' : 'Neuer Rekord beim Kreuzheben, mit einem langen Text, der auf schmalen Bildschirmen sauber umbrechen muss.', dauer: 62, saetze: 18, kg: 5400, uebungen: ['Kniebeuge', 'Kreuzheben'], likes: [] };
+      const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
+      K.FB.db = {};
+      K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, n) => ({ n }), orderBy: (f, r) => ({ orderBy: f, r }), limit: (n) => ({ limit: n }), startAfter: (d) => ({ startAfter: d }),
+        query: (c, ...teile) => ({ c, teile }), arrayUnion: (u) => ({ dazu: u }), arrayRemove: (u) => ({ weg: u }),
+        getDocs: async (q) => { if (!window.__kb.S.nutzer) nein(); let l = Object.entries(DB).filter(([x]) => x.startsWith(q.c.n + '/')).map(([x, v]) => ({ id: x.split('/')[1], data: () => v })).sort((x, y) => y.data().t - x.data().t);
+          const sa = q.teile.find((x) => x.startAfter), li = q.teile.find((x) => x.limit); if (sa) l = l.slice(l.findIndex((x) => x.id === sa.startAfter.id) + 1); return { docs: l.slice(0, li ? li.limit : 99) }; },
+        setDoc: async (r, v) => { const ich = window.__kb.S.nutzer.uid; if (v.uid !== ich || JSON.stringify(v).length > 1000000) nein(); DB[r.pfad] = JSON.parse(JSON.stringify(v)); },
+        updateDoc: async (r, v) => { const d = DB[r.pfad], ich = window.__kb.S.nutzer.uid; if (Object.keys(v).join() !== 'likes') nein(); const x = v.likes;
+          if (x.dazu) { if (x.dazu !== ich) nein(); d.likes = [...new Set([...(d.likes || []), ich])]; } else { if (x.weg !== ich) nein(); d.likes = (d.likes || []).filter((u) => u !== ich); } },
+        deleteDoc: async (r) => { if (DB[r.pfad].uid !== window.__kb.S.nutzer.uid) nein(); delete DB[r.pfad]; } };
+    });
+    await p.click(k('tab-feed')); await p.waitForSelector(k('feed-anmelden'));
+    ok(true, breite + ' px: Feed ohne Anmeldung zeigt den Hinweis auf Mehr');
+    await p.evaluate(() => { window.__kb.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian Chudzik' }; window.__kb.render(); });
+    await p.waitForSelector(k('post-leaUid123456_0'));
+    ok((await p.$$('[data-k^="post-leaUid"]')).length === 10 && /Lea/.test(await p.textContent(k('post-leaUid123456_0'))) && /Neuer Rekord/.test(await p.textContent(k('post-leaUid123456_0'))), 'Feed zeigt die neuesten 10 Posts mit Name und Text');
+    await p.click(k('feed-mehr')); await p.waitForSelector(k('post-leaUid123456_11'));
+    ok(!(await p.$(k('feed-mehr'))), 'Ältere Posts laden zeigt die restlichen, danach kein Knopf mehr');
+    await p.click(k('stark-leaUid123456_0')); await p.waitForFunction(() => (window.__fsDB['feed/leaUid123456_0'].likes || []).includes('ichUid12345'));
+    ok(/Stark · 1/.test(await p.textContent(k('stark-leaUid123456_0'))), '„Stark“ für Leas Post gesetzt');
+    // Eigenes Training beenden und mit Foto posten
+    await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8'); await beenden(p);
+    await p.click(k('fertig-posten')); await p.waitForSelector(k('posten-foto'));
+    ok((await layout(p)).length === 0, breite + ' px: Posten-Blatt passt in die Breite ' + JSON.stringify(await layout(p)));
+    await p.setInputFiles(k('posten-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('posten-vorschau'));
+    await p.fill(k('posten-text'), 'Guter Push-Tag');
+    await p.click(k('posten-los')); await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/ichUid12345_')));
+    const mein = await p.evaluate(() => Object.entries(window.__fsDB).find(([x]) => x.startsWith('feed/ichUid12345_')));
+    ok(mein[1].text === 'Guter Push-Tag' && mein[1].name === 'Fabian' && /^data:image\/jpeg;base64,/.test(mein[1].bild) && mein[1].saetze === 1 && Object.keys(mein[1]).every((x) => ['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes'].includes(x)), 'Post mit Foto liegt in feed/<uid>_<training>, nur erlaubte Felder');
+    const pid = mein[0].split('/')[1]; await p.waitForSelector(k('post-' + pid) + ' img.post-bild');
+    ok(await p.evaluate(() => window.__kb.S.ansicht) === 'feed' && await p.evaluate((x) => document.querySelector('[data-k="post-' + x + '"]') === document.querySelector('[data-k^="post-"]'), pid), 'Nach dem Posten steht der eigene Post mit Foto oben im Feed');
+    await p.waitForTimeout(300);
+    ok((await layout(p)).length === 0, breite + ' px: Feed passt in die Breite ' + JSON.stringify(await layout(p)));
+    if (process.env.FEED_BILD) await p.screenshot({ path: process.env.FEED_BILD + '-' + breite + '.png', fullPage: false });
+    // Großes Foto: wird unter die Grenze verkleinert
+    const gross = await p.evaluate(async () => { const c = document.createElement('canvas'); c.width = 4000; c.height = 3000; const g = c.getContext('2d'); for (let i = 0; i < 4000; i++) { g.fillStyle = 'hsl(' + (i * 37 % 360) + ',80%,' + (i * 13 % 90) + '%)'; g.fillRect(Math.random() * 4000, Math.random() * 3000, 60, 60); }
+      const blob = await new Promise((r) => c.toBlob(r, 'image/png')); const d = await window.__kb.bildVerkleinern(blob); const i = new Image(); i.src = d; await i.decode(); return { n: d.length, w: i.naturalWidth, h: i.naturalHeight }; });
+    ok(gross.n <= 400000 && Math.max(gross.w, gross.h) <= 1080, 'Großes Foto (4000 × 3000) wird auf ' + gross.w + ' × ' + gross.h + ' und ' + Math.round(gross.n / 1000) + ' KB verkleinert');
+    await p.click(k('post-loeschen-' + pid)); await p.click(k('post-loeschen-' + pid)); await p.waitForFunction((x) => !window.__fsDB['feed/' + x], pid);
+    ok(!(await p.$(k('post-' + pid))) && !fehler.length, 'Eigenen Post löschen (zweimal tippen), keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   // Ab 3.8: Varianten in der Übung wählen statt doppelter Einträge (Fabian: „Scott-Curl und Langhantel-Scott-Curl doppeln sich“)
   {
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light');

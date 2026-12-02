@@ -1,0 +1,147 @@
+/* ---------- Feed (ab 3.15, Fabians Wunsch „Feed, in dem Nutzer ihre Workouts mit Bild posten, ähnlich wie Strava“) ----------
+   Wer angemeldet ist, postet ein beendetes Training mit optionalem Foto und kurzem Text. Alle Angemeldeten sehen alle Posts, die neuesten zuerst.
+   Firebase Storage gibt es nur im kostenpflichtigen Blaze-Tarif. Deshalb verkleinert der Browser das Foto (JPEG, höchstens 1080 px, unter
+   BILD_MAX Zeichen) und es liegt als data:-Adresse direkt im Post-Dokument feed/<uid>_<training> (Firestore erlaubt 1 MB pro Dokument).
+   Regel „feed“ in src/firestore.rules: lesen alle Angemeldeten, schreiben und löschen nur die Person selbst, „Stark“ (likes) darf jede:r nur für sich setzen. */
+const FEED = "feed", FEED_SEITE = 10, BILD_MAX = 400000;
+const feedDok = (id) => FB.fs.doc(FB.db, FEED, id);
+
+// Foto im Browser verkleinern: längste Seite 1080 px, JPEG; wird die Datei zu groß, kleiner und stärker komprimiert
+async function bildVerkleinern(datei) {
+  const url = URL.createObjectURL(datei);
+  try {
+    const img = await new Promise((ok, nein) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => nein(new Error("Bild")); i.src = url; });
+    let seite = 1080, q = 0.82, daten = null;
+    for (let n = 0; n < 7; n++) {
+      const f = Math.min(1, seite / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(img.naturalWidth * f)); c.height = Math.max(1, Math.round(img.naturalHeight * f));
+      const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+      daten = c.toDataURL("image/jpeg", q);
+      if (daten.length <= BILD_MAX) return daten;
+      seite = Math.round(seite * 0.82); q = Math.max(0.55, q - 0.07);
+    }
+    return null;
+  } finally { URL.revokeObjectURL(url); }
+}
+
+function postVon(tr, text, bild) {
+  const uebungen = tr.uebungen.map((x) => String(uebung(x.u).name).slice(0, 60)).slice(0, 12);
+  const d = { uid: S.nutzer.uid, name: meinName(), t: jetzt(), titel: String(tr.name || "Training").slice(0, 60), dauer: Math.min(1440, Math.max(0, Math.round(((tr.ende || jetzt()) - tr.start) / 60000))),
+    saetze: Math.min(1000, tr.uebungen.reduce((a, x) => a + x.saetze.filter(zaehlt).length, 0)), kg: Math.min(10000000, Math.round(volumen(tr))), uebungen, tr: String(tr.id).slice(0, 40) };
+  const t = String(text || "").trim().slice(0, 500); if (t) d.text = t;
+  if (bild) d.bild = bild;
+  return d;
+}
+async function feedPosten(D) {
+  const tr = S.db.trainings[D.id];
+  if (!tr || !S.nutzer || !FB.fs || D.laeuft) return;
+  D.laeuft = true; render();
+  try {
+    const id = S.nutzer.uid + "_" + tr.id, post = postVon(tr, D.text, D.bild);
+    await FB.fs.setDoc(feedDok(id), post);
+    S.feedRegeln = true; S.dialog = null; S.feed = null; S.hinweis = "Gepostet. Alle im Kraftbuch sehen es jetzt im Feed.";
+    zeige("feed");
+  } catch (e) {
+    D.laeuft = false;
+    if (verweigert(e)) { S.feedRegeln = false; D.fehler = "Der Feed ist noch nicht freigeschaltet. Versuch es später noch einmal."; }
+    else D.fehler = "Posten hat nicht geklappt. Bist du online?";
+    render();
+  }
+}
+async function feedLaden(mehr) {
+  if (!S.nutzer || !FB.fs || S.feedLaedt) return;
+  S.feedLaedt = true;
+  const alt = mehr && S.feed ? S.feed : null;
+  try {
+    const teile = [FB.fs.collection(FB.db, FEED), FB.fs.orderBy("t", "desc")];
+    if (alt && alt.letzt) teile.push(FB.fs.startAfter(alt.letzt));
+    teile.push(FB.fs.limit(FEED_SEITE));
+    const snap = await FB.fs.getDocs(FB.fs.query(...teile));
+    const neu = snap.docs.map((x) => ({ id: x.id, ...x.data() }));
+    S.feed = { posts: [...(alt ? alt.posts : []), ...neu.filter((p) => !(alt && alt.posts.some((q) => q.id === p.id)))], letzt: snap.docs[snap.docs.length - 1] || (alt && alt.letzt) || null, ende: snap.docs.length < FEED_SEITE, t: jetzt() };
+    S.feedRegeln = true;
+  } catch (e) {
+    if (verweigert(e)) S.feedRegeln = false;
+    S.feed = { posts: alt ? alt.posts : [], letzt: alt && alt.letzt, ende: true, t: jetzt(), fehler: !verweigert(e) };
+  } finally { S.feedLaedt = false; }
+  if (S.ansicht === "feed") render();
+}
+async function feedLoeschen(id) {
+  try { await FB.fs.deleteDoc(feedDok(id)); S.feed.posts = S.feed.posts.filter((p) => p.id !== id); S.hinweis = "Post gelöscht."; }
+  catch (e) { S.hinweis = "Löschen hat nicht geklappt."; }
+  render();
+}
+async function feedStark(p) {
+  const ich = S.nutzer.uid, an = (p.likes || []).includes(ich);
+  p.likes = an ? (p.likes || []).filter((u) => u !== ich) : [...(p.likes || []), ich]; render();
+  try { await FB.fs.updateDoc(feedDok(p.id), { likes: an ? FB.fs.arrayRemove(ich) : FB.fs.arrayUnion(ich) }); }
+  catch (e) { p.likes = an ? [...p.likes, ich] : p.likes.filter((u) => u !== ich); S.hinweis = "Das hat nicht geklappt."; render(); }
+}
+function feedZeit(t) {
+  const m = Math.round((jetzt() - t) / 60000), d = new Date(t), uhrzeit = d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+  const heute = new Date(jetzt()); heute.setHours(0, 0, 0, 0);
+  if (m < 1) return "gerade eben"; if (m < 60) return "vor " + m + (m === 1 ? " Minute" : " Minuten");
+  if (t >= heute.getTime()) return "heute, " + uhrzeit; if (t >= heute.getTime() - TAG) return "gestern, " + uhrzeit;
+  return datumText(t) + ", " + uhrzeit;
+}
+function postKarte(p) {
+  const mein = S.nutzer && p.uid === S.nutzer.uid, likes = p.likes || [], an = S.nutzer && likes.includes(S.nutzer.uid);
+  const bild = typeof p.bild === "string" && p.bild.startsWith("data:image/") ? p.bild : null;
+  return h("article", { class: "karte stapel post", "data-k": "post-" + p.id },
+    h("div", { class: "zeile" }, h("span", { class: "avatar", "aria-hidden": "true" }, String(p.name || "?").slice(0, 1).toUpperCase()),
+      h("div", { class: "dehn stapel eng" }, h("strong", null, p.name || "Jemand"), h("span", { class: "klein leise" }, feedZeit(p.t || 0))),
+      mein ? h("button", { type: "button", class: "text-knopf klein" + (S.feedLoeschFrage === p.id ? " fehler" : ""), "data-k": "post-loeschen-" + p.id,
+        onclick: () => { if (S.feedLoeschFrage === p.id) { S.feedLoeschFrage = null; feedLoeschen(p.id); } else { S.feedLoeschFrage = p.id; render(); } } }, S.feedLoeschFrage === p.id ? "Wirklich löschen?" : "Löschen") : null),
+    h("h3", { translate: "no" }, p.titel || "Training"),
+    p.text ? h("p", { class: "post-text", translate: "no" }, p.text) : null,
+    h("div", { class: "werte post-werte" }, p.dauer != null ? h("span", null, h("strong", { class: "zahl" }, dauerText(p.dauer * 60000)), " Dauer") : null,
+      p.saetze != null ? h("span", null, h("strong", { class: "zahl" }, p.saetze), " Sätze") : null, p.kg ? h("span", null, h("strong", { class: "zahl" }, kgText(p.kg)), " kg bewegt") : null),
+    (p.uebungen || []).length ? h("p", { class: "klein leise", translate: "no" }, p.uebungen.join(" · ")) : null,
+    bild ? h("img", { class: "post-bild", src: bild, alt: "Foto zum Training von " + (p.name || "jemandem"), loading: "lazy", decoding: "async" }) : null,
+    h("div", { class: "zeile" }, h("button", { type: "button", class: "text-knopf stark-knopf" + (an ? " an" : ""), "data-k": "stark-" + p.id, "aria-pressed": an ? "true" : "false", disabled: mein ? true : null, onclick: () => feedStark(p) },
+      ic("flamme"), " Stark" + (likes.length ? " · " + likes.length : ""))));
+}
+function viewFeed() {
+  const kopf = h("header", { class: "kopf" }, h("h1", null, "Feed"), h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst."));
+  if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
+    h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
+    h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "feed-zu-mehr", "klein haupt")))];
+  if (!S.feed || jetzt() - S.feed.t > 60000) feedLaden();
+  const F = S.feed || { posts: [] }, letztes = trainingsNeu()[0];
+  return [kopf,
+    letztes ? knopf([ic("plus"), "Letztes Training posten"], () => { S.dialog = { art: "posten", id: letztes.id }; render(); }, "feed-posten", "haupt breit")
+      : h("p", { class: "klein leise" }, "Nach deinem ersten Training kannst du es hier posten."),
+    S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,
+    F.fehler ? h("p", { class: "karte klein fehler", "data-k": "feed-fehler" }, "Der Feed lädt gerade nicht. Bist du online?") : null,
+    !S.feed ? leer("Feed wird geladen …") : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer("Noch keine Posts. Poste dein letztes Training als Erstes!") : null,
+    h("div", { class: "stapel", "data-k": "feed-liste" }, F.posts.map(postKarte)),
+    F.posts.length && !F.ende ? knopf(S.feedLaedt ? "Lädt …" : "Ältere Posts laden", () => feedLaden(true), "feed-mehr", "zweit breit") : null];
+}
+// Blatt „Im Feed posten“ (Dialog art „posten“, aufgerufen aus der Zusammenfassung, dem Training im Verlauf und dem Feed)
+function postenDialog(D, zu) {
+  const tr = S.db.trainings[D.id]; if (!tr) return null;
+  if (!S.nutzer) return [h("h2", null, "Im Feed posten"), h("p", { class: "leise", "data-k": "posten-anmelden" }, "Melde dich unter Mehr mit Google an, dann kannst du dein Training posten."),
+    knopf("Zu Mehr", () => zeige("mehr"), "posten-zu-mehr", "haupt breit"), knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "posten-datei", onchange: async (e) => {
+    const f = e.target.files && e.target.files[0]; if (!f) return;
+    D.bildLaedt = true; D.fehler = null; render();
+    try { D.bild = await bildVerkleinern(f); if (!D.bild) D.fehler = "Das Foto ist zu groß. Nimm ein anderes."; }
+    catch (x) { D.bild = null; D.fehler = "Dieses Foto lässt sich nicht öffnen. Nimm ein anderes."; }
+    D.bildLaedt = false; render(); } });
+  const feld = h("textarea", { class: "suche post-feld", "data-k": "posten-text", rows: "3", maxlength: "500", placeholder: "Wie lief's? (freiwillig)", value: D.text || "", oninput: (e) => { D.text = e.target.value; } });
+  return [h("h2", null, "Im Feed posten"),
+    h("div", { class: "karte stapel eng" }, h("strong", { translate: "no" }, tr.name || "Training"),
+      h("span", { class: "klein leise" }, datumText(tr.start) + " · " + dauerText((tr.ende || jetzt()) - tr.start) + " · " + tr.uebungen.reduce((a, x) => a + x.saetze.filter(zaehlt).length, 0) + " Sätze · " + kgText(Math.round(volumen(tr))) + " kg bewegt")),
+    D.bild ? h("div", { class: "stapel eng" }, h("img", { class: "post-bild", src: D.bild, alt: "Gewähltes Foto", "data-k": "posten-vorschau" }),
+      knopf("Foto entfernen", () => { D.bild = null; render(); }, "posten-foto-weg", "text-knopf rot")) : null,
+    datei,
+    D.bild ? null : knopf([ic("kamera"), D.bildLaedt ? "Foto wird vorbereitet …" : "Foto hinzufügen (freiwillig)"], () => datei.click(), "posten-foto", "zweit breit"),
+    feld,
+    D.fehler ? h("p", { class: "klein fehler", "data-k": "posten-fehler" }, D.fehler) : null,
+    h("p", { class: "klein leise" }, "Alle, die im Kraftbuch angemeldet sind, sehen deinen Vornamen, das Training und das Foto."),
+    knopf(D.laeuft ? "Wird gepostet …" : "Posten", () => feedPosten(D), "posten-los", "haupt breit"),
+    knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
+}
+Object.assign(ICONS, { bild: "M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-11zM4 16l4.5-4.5 4 4 2.5-2.5 5 5M15.5 9.5h.01",
+  kamera: "M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9zM12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z",
+  flamme: "M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.6-5.6 3.9-8.8.9 1.9 1.6 3 3 3.6C12.8 7.3 13.6 5 14 3c2.6 2.4 4.5 6.1 4.5 10.2 0 4.6-2.7 7.8-6.5 7.8z" });
