@@ -398,3 +398,10 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .stark-knopf.an { color: var(--orange, #f26b1d); }
 .stark-knopf:disabled { opacity: .7; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
+/* ab 3.16: Änderungen aus dem Training in den Plan übernehmen */
+.pa-zeile { width: 100%; }
+.pa-kopf { width: 100%; gap: 10px; }
+.pa-zeile.an .auswahl { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
+.pa-zeile:not(.an) { opacity: .6; }
+.durch { text-decoration: line-through; }
+.pa-karte { border: 1px solid var(--linie); }

@@ -152,7 +152,7 @@ function ziehenStart(e, liste, von, verschieben) {
 }
 const umstellen = (a, von, zu) => { if (zu < 0 || zu >= a.length || zu === von) return false; a.splice(zu, 0, a.splice(von, 1)[0]); return true; };
 function uebungKarte(x, xi) {
-  const u = uebung(x.u), emp = empfehlung(x, S.aktiv.id);
+  const u = uebung(x.u), pk = planKg(x, S.aktiv.id), emp0 = empfehlung(x, S.aktiv.id), emp = pk != null && !(emp0 && emp0.kg === pk) ? { text: "Laut Plan heute " + kgText(pk) + " kg." } : emp0;
   return h("article", { class: "karte uebung" + (x.ss ? " im-supersatz" : ""), "data-k": "ue-" + xi, "data-sort": "training" },
     x.ss ? h("button", { type: "button", class: "mini ss-marke", "data-k": "ss-" + xi, title: "Zur anderen Übung springen", onclick: () => { // ab 3.6: antippen springt zum Partner
       const a = S.aktiv.uebungen, j = a.findIndex((y, k) => k > xi && y.ss === x.ss), p = j >= 0 ? j : a.findIndex((y, k) => k !== xi && y.ss === x.ss), el = document.querySelector('[data-k="ue-' + p + '"]');
@@ -344,7 +344,9 @@ function viewVorlage() {
         h("button", { type: "button", class: "text-knopf klein", "aria-label": "Nach oben", disabled: i === 0, onclick: () => { [v.uebungen[i - 1], v.uebungen[i]] = [v.uebungen[i], v.uebungen[i - 1]]; aend(); render(); } }, ic("hoch")),
         h("button", { type: "button", class: "text-knopf klein rot", "data-k": "v-weg-" + i, "aria-label": "Entfernen", onclick: () => { v.uebungen.splice(i, 1); aend(); render(); } }, ic("x"))),
       variantenWahl(uebung(x.u), (id) => { x.u = id; aend(); render(); }, "v-varianten-" + i),
-      h("div", { class: "felder" }, zahlFeld(x, "saetze", "Sätze", 1, 12), zahlFeld(x, "ziel", "Wiederholungen ab", 1, 50), zahlFeld(x, "bis", "bis", 1, 50), zahlFeld(x, "pause", "Pause in Sekunden", 15, 600)))) : leer("Noch keine Übungen in dieser Vorlage."),
+      h("div", { class: "felder" }, zahlFeld(x, "saetze", "Sätze", 1, 12), zahlFeld(x, "ziel", "Wiederholungen ab", 1, 50), zahlFeld(x, "bis", "bis", 1, 50), zahlFeld(x, "pause", "Pause in Sekunden", 15, 600),
+        h("label", { class: "feld" }, h("span", { class: "klein leise" }, "Gewicht in kg"), h("input", { class: "zahl-eingabe", inputmode: "decimal", "data-k": "v-kg-" + i, value: planKg(x) != null ? kgText(x.kg) : "", placeholder: (() => { const g = planGewicht(x); return g > 0 ? kgText(g) : "frei"; })(),
+          oninput: (e) => { const n = zahl(e.target.value); if (n > 0) { x.kg = n; x.kgT = jetzt(); } else { delete x.kg; delete x.kgT; } aend(); } }))))) : leer("Noch keine Übungen in dieser Vorlage."),
     knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: v.id, gew: [] }; render(); }, "v-uebung-dazu", "zweit breit"),
     knopf("Fertig", () => zeige("training"), "v-fertig", "haupt breit"),
     knopf("Vorlage löschen", () => { S.db.vorlagen[v.id] = { id: v.id, weg: true, t: jetzt() }; sichern(); zeige("training"); }, "v-loeschen", "text-knopf rot breit")];
@@ -464,6 +466,16 @@ function wochenSaetze() {
   return l.length ? l : [["Noch keine", 0]];
 }
 
+// Änderungen für den Plan in der Zusammenfassung (ab 3.16)
+function planAendKarte(D) {
+  const A = S.planAend;
+  if (A.fertig != null) return h("p", { class: "klein g-gruen fett", "data-k": "pa-fertig" }, ic("haken"), " " + A.fertig + (A.fertig === 1 ? " Änderung" : " Änderungen") + " in " + (A.plan ? "den Plan" : "die Vorlage") + " übernommen.");
+  return h("section", { class: "karte stapel eng pa-karte", "data-k": "pa-karte" },
+    h("h3", null, "Änderungen für " + (A.plan ? "den Plan" : "die Vorlage")),
+    h("p", { class: "klein leise" }, "Du hast anders trainiert als in „" + A.name + "“ geplant: " + A.liste.slice(0, 3).map((a) => a.text + (a.zeigen ? " " + a.zeigen : "")).join(", ") + (A.liste.length > 3 ? " und " + (A.liste.length - 3) + " mehr" : "") + "."),
+    knopf("Ansehen und übernehmen", () => { S.dialog = { art: "planaend", zurueck: D }; render(); }, "pa-ansehen", "zweit breit"));
+}
+
 /* Dialoge */
 function dialog() {
   const D = S.dialog, zu = () => { S.dialog = D.zurueck || null; render(); };
@@ -509,9 +521,22 @@ function dialog() {
             : h("span", { class: "klein fett " + (r.diff > 0 ? "plus" : r.diff < 0 ? "minus" : "leise") }, (r.diff > 0 ? "+" : r.diff < 0 ? "−" : "±") + kgText(Math.abs(r.diff)) + (r.wdh ? " Wiederholungen" : " kg"))),
           r.naechstes ? h("span", { class: "klein" }, r.naechstes) : null,
           r.stillstand ? h("span", { class: "klein tipp", "data-k": "stillstand-" + i }, "Seit 3 Trainings kein Fortschritt. Tipp: eine leichtere Woche mit etwa 10 % weniger Gewicht, danach wieder steigern, oder ein paar Wochen einen anderen Wiederholungsbereich.") : null))),
+      S.planAend && S.planAend.tr === tr.id ? planAendKarte(D) : null,
       knopf([ic("bild"), "Im Feed posten"], () => { S.dialog = { art: "posten", id: tr.id }; render(); }, "fertig-posten", "zweit breit"),
       tr.vorlage ? null : knopf("Als Vorlage speichern", () => { alsVorlage(tr); S.dialog = null; render(); }, "fertig-vorlage", "zweit breit"),
       knopf("Fertig", zu, "fertig-zu", "haupt breit")];
+  } else if (D.art === "planaend") {
+    const A = S.planAend; if (!A) { S.dialog = D.zurueck || null; return dialog(); }
+    const n = A.liste.filter((a) => a.an).length;
+    inhalt = [h("h2", null, A.plan ? "In den Plan übernehmen?" : "In die Vorlage übernehmen?"),
+      h("p", { class: "klein leise" }, (A.plan ? "Plantag „" : "Vorlage „") + A.name + "“. Tipp an, was nicht übernommen werden soll."),
+      h("div", { class: "stapel eng", "data-k": "pa-liste" }, A.liste.map((a, i) => h("button", { type: "button", class: "wahl-art pa-zeile" + (a.an ? " an" : ""), "data-k": "pa-" + i, "aria-pressed": a.an ? "true" : "false", onclick: () => { a.an = !a.an; render(); } },
+        h("span", { class: "zeile pa-kopf" }, h("span", { class: "auswahl" }, a.an ? ic("haken") : null), h("span", { class: "fett dehn" }, a.text)),
+        a.zeigen ? h("span", { class: "klein" }, h("span", { class: "leise durch" }, a.alt), " → ", h("span", { class: "fett" }, a.zeigen)) : a.detail ? h("span", { class: "klein leise" }, a.detail) : null))),
+      A.liste.some((a) => a.typ === "kg" && a.an) ? h("p", { class: "klein leise" }, "Das Gewicht gilt beim nächsten Training dieser Übung, danach steigert das Kraftbuch wie gewohnt weiter.") : null,
+      knopf(n ? "Übernehmen (" + n + ")" : "Nichts ausgewählt", () => { aenderungenUebernehmen(); S.dialog = D.zurueck || null; render(); }, "pa-ja", "haupt breit" + (n ? "" : " aus")),
+      knopf("Nicht übernehmen", () => { S.planAend = null; S.dialog = D.zurueck || null; render(); }, "pa-nein", "zweit breit")];
+    if (!n) inhalt[inhalt.length - 2].disabled = true;
   } else if (D.art === "posten") {
     inhalt = postenDialog(D, zu); if (!inhalt) { S.dialog = null; return null; }
   } else if (D.art === "uemenue") {

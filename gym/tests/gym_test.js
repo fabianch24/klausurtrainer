@@ -36,7 +36,7 @@ async function neueSeite(b, breite, schema) {
   await ctx.addInitScript(() => { window.__kb_test = true; });
   await ctx.route('**/studien.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STUDIEN) }));
   const p = await ctx.newPage(), fehler = [];
-  p.on('pageerror', (e) => fehler.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
+  p.on('pageerror', (e) => fehler.push(e.message + ' @ ' + (e.stack || '').split('\n').slice(1, 4).join(' '))); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
   await p.goto('http://localhost:' + PORT + '/'); await p.waitForSelector(k('start-leer'));
   await p.waitForFunction(() => !/Unbekannte/.test((document.querySelector('[data-k="mob-ham"]') || {}).textContent || 'x'));
   ok(!!(await p.$(k('mobility'))), 'Mobility-Bereich auf der Trainingsseite');
@@ -197,6 +197,32 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Oberkörper A/.test(await p.textContent(k('naechstes'))) && await p.locator('article.vorlage:not([data-k^="mob-"])').count() === 7, 'Plan übernommen: nächstes Training oben, vier neue Vorlagen');
     await p.click(k('naechstes-start')); await satz(p, 0, 0, '50', '5'); await beenden(p); await p.click(k('fertig-zu'));
     ok(/Unterkörper A/.test(await p.textContent(k('naechstes'))), 'Nach dem Training rückt der Plan zum nächsten Tag');
+    // Ab 3.16: Änderungen aus dem Training in den Plan übernehmen (Gewicht, Sätze, Wiederholungen, Übung weg und dazu)
+    await p.evaluate(() => window.__kb.zeige('meinplan')); await p.click(k('mp-start-0')); await p.waitForSelector(k('ok-0-0'));
+    const vorPa = await p.evaluate(() => { const P = window.__kb.S.db.plan; return window.__kb.S.db.vorlagen[P.tage[0]].uebungen.map((x) => ({ u: x.u, s: x.saetze || 3 })); });
+    await satz(p, 0, 0, '57,5', '6');
+    await p.click(k('satz-dazu-1')); await satz(p, 1, 0, '20', '15');
+    await p.click(k('ue-menue-1')); await p.click(k('bereich-15-20')); await p.click(k('ue-zu'));
+    await p.click(k('ue-menue-2')); await p.click(k('ue-weg'));
+    await p.click(k('uebung-dazu')); await p.click(k('wahl-waden')); await p.click(k('wahl-los'));
+    const neuIdx = await p.locator('.uebung').count() - 1; await satz(p, neuIdx, 0, '15', '12');
+    await beenden(p); await p.waitForSelector(k('pa-karte'));
+    ok(/Änderungen für den Plan/.test(await p.textContent(k('pa-karte'))), 'Zusammenfassung zeigt Änderungen für den Plan');
+    await p.click(k('pa-ansehen')); await p.waitForSelector(k('pa-liste'));
+    const paText = await p.textContent(k('pa-liste'));
+    ok(/Gewicht/.test(paText) && /57,5 kg/.test(paText) && /Sätze/.test(paText) && /15–20/.test(paText) && /entfernen/.test(paText) && / dazu/.test(paText), 'Übersicht: Gewicht, Sätze, Wiederholungen, Übung weg und dazu' + ' – ' + paText.slice(0, 200));
+    const lf = await layout(p); ok(!lf.length, 'Übersicht der Plan-Änderungen: Layout 390 px' + (lf.length ? ': ' + lf.join(', ') : ''));
+    await p.screenshot({ path: '/tmp/kb-pa.png' }).catch(() => {});
+    await p.click(k('pa-ja')); await p.waitForSelector(k('pa-fertig'));
+    const nachPa = await p.evaluate(() => { const P = window.__kb.S.db.plan; return window.__kb.S.db.vorlagen[P.tage[0]].uebungen.map((x) => ({ u: x.u, s: x.saetze || 3, ziel: x.ziel, bis: x.bis, kg: x.kg })); });
+    ok(nachPa[0].kg === 57.5 && nachPa[1].s === vorPa[1].s + 1 && nachPa[1].ziel === 15 && nachPa[1].bis === 20 && !nachPa.some((x) => x.u === vorPa[2].u) && nachPa.length === vorPa.length, 'Plan übernommen: Gewicht, Sätze, Bereich, Übung getauscht gegen die neue' + ' – ' + JSON.stringify(nachPa).slice(0, 300));
+    await p.click(k('fertig-zu')); await p.evaluate(() => window.__kb.zeige('meinplan')); await p.waitForSelector(k('mp-tag-0'));
+    ok(/57,5 kg/.test(await p.textContent(k('mp-kg-0-0'))) && /4 × 15–20/.test(await p.textContent(k('mp-tag-0'))), 'Mein Plan zeigt die neuen Werte');
+    await p.click(k('mp-start-0')); await p.waitForSelector(k('kg-0-0'));
+    ok(await p.getAttribute(k('kg-0-0'), 'placeholder') === '57,5' && /57,5 kg/.test(await p.textContent(k('empfehlung-0'))), 'Nächstes Training schlägt das übernommene Gewicht vor');
+    const vorgabe = await p.evaluate(() => { const S = window.__kb.S, x = S.aktiv.uebungen[0], alt = x.kg; x.kg = 45; x.kgT = Date.now(); window.__kb.render(); const v = window.__kb.vorschlag(x, 0).kg; x.kg = alt; return v; });
+    ok(vorgabe === 45, 'Übernommenes Gewicht hat Vorrang vor der Steigerung');
+    await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('training'); });
     const plaene = await p.evaluate(() => { const f = []; for (const tage of [2, 3, 4, 5, 6]) for (const geraete of ['studio', 'kurzhantel']) for (const dauer of [45, 90]) {
       const pl = window.__kb.planErstellen({ ziel: 'muskel', tage, dauer, erfahrung: 'neu', geraete });
       if (pl.tage.length !== tage) f.push(tage + ' Tage: ' + pl.tage.length);

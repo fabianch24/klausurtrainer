@@ -15,7 +15,7 @@ function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null, mobility: (vorlage && vorlage.mobility) || undefined,
-    uebungen: vorlage ? vorlage.uebungen.map((x) => ({ u: x.u, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, ss: x.ss || null, saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
+    uebungen: vorlage ? vorlage.uebungen.map((x, vi) => ({ u: x.u, vi, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, ss: x.ss || null, ...(x.kg != null ? { kg: x.kg, kgT: x.kgT || 0 } : {}), saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");
 }
 const nameNachZeit = (t) => { const h = new Date(t).getHours(); return h < 11 ? "Training am Morgen" : h < 17 ? "Training am Mittag" : "Training am Abend"; };
@@ -24,9 +24,10 @@ function vorschlag(x, i) {
   const ohne = S.aktiv && S.aktiv.id, l = letzteMit(x.u, ohne), warm = !!(x.saetze[i] && x.saetze[i].art === "w");
   const nr = x.saetze.slice(0, i).filter((s) => (s.art === "w") === warm).length; // Aufwärm- und Arbeitssätze getrennt mit dem letzten Mal vergleichen
   const alt = l ? l.x.saetze.filter((s) => s.ok && (s.art === "w") === warm)[nr] || null : null;
-  const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne);
+  const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne), pk = planKg(x, ohne);
   let kg = null, wdh = null;
   if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh; }
+  else if (!warm && pk != null && !(emp && emp.kg === pk)) { kg = pk; wdh = x.ziel || (alt ? alt.wdh : null); } // ab 3.16: ins Plan übernommenes Gewicht
   else if (!warm && emp && emp.kg != null) { kg = emp.kg; wdh = emp.mehr && alt ? Math.min(alt.wdh + 1, x.bis || alt.wdh + 1) : emp.wdh || x.ziel || (alt ? alt.wdh : null); }
   else if (alt) { kg = alt.kg; wdh = alt.wdh; }
   else if (oben) { const vo = vorschlag(x, i - 1); kg = zahl(oben.kg); wdh = zahl(oben.wdh); if (!(kg >= 0)) kg = vo.kg; if (!(wdh > 0)) wdh = vo.wdh; }
@@ -90,13 +91,78 @@ function supersatzMit(xi, j) {
 function trainingVerwerfen() { S.aktiv = null; stoppeTimer(); S.dialog = null; sichern(); render(); }
 function trainingBeenden() {
   const tr = S.aktiv; if (!tr) return;
+  const aend = planAenderungen(tr); // vor dem Aufräumen: auch nicht abgehakte, aber eingestellte Sätze zählen
   tr.uebungen = tr.uebungen.map((x) => ({ ...x, saetze: x.saetze.filter((s) => s.ok).map(({ kg, wdh, art, rekord, rir }) => ({ kg, wdh, art: art || "n", ok: true, ...(rekord ? { rekord } : {}), ...(rir != null ? { rir } : {}) })) })).filter((x) => x.saetze.length);
   if (!tr.uebungen.length) { S.dialog = null; S.hinweis = "Noch kein Satz abgehakt. Hake erst Sätze ab oder verwirf das Training."; return render(); }
   tr.ende = jetzt(); tr.t = jetzt();
   S.db.trainings[tr.id] = tr; S.aktiv = null; stoppeTimer(); S.rirFrage = null;
   const P = S.db.plan; if (P && !P.weg && tr.vorlage && (P.tage || []).includes(tr.vorlage)) { P.naechster = (P.tage.indexOf(tr.vorlage) + 1) % P.tage.length; P.t = jetzt(); }
+  S.planAend = aend && aend.liste.length ? { ...aend, tr: tr.id } : null;
   S.dialog = { art: "fertig", id: tr.id };
   sichern("t-" + monatVon(tr.start)); render();
+}
+// Änderungen im Training in den Plan übernehmen (ab 3.16, Guide-Wunsch „Änderungen während des Trainings direkt in den Plan übernehmen“).
+// Beim Beenden vergleicht planAenderungen() das Training mit seiner Vorlage (Tag im Plan oder eigene Vorlage): Übungen getauscht, dazu, weg oder
+// umgestellt, Zahl der Arbeitssätze, Wiederholungsbereich, Pause und Gewicht. Die Zusammenfassung zeigt sie, übernommen wird nur nach Bestätigung.
+// Gewicht: Die Vorlage hat kein festes Gewicht, sonst rechnet die Steigerung aus dem letzten Training. Ein übernommenes Gewicht (kg, kgT) gilt
+// für das nächste Training dieser Übung, danach rechnet die Steigerung wieder von dort weiter.
+function planKg(x, ohne) { if (x.kg == null) return null; const l = letzteMit(x.u, ohne); return !l || (l.tr.ende || l.tr.start) <= (x.kgT || 0) ? x.kg : null; }
+function planGewicht(x, ohne) { // Arbeitsgewicht laut Plan für die Anzeige in „Mein Plan“ und den Vergleich beim Beenden
+  const pk = planKg(x, ohne); if (pk != null) return pk;
+  const e = empfehlung(x, ohne); if (e && e.kg != null) return e.kg;
+  const l = letzteMit(x.u, ohne), top = l ? Math.max(0, ...l.x.saetze.filter((s) => s.ok && s.art !== "w").map((s) => s.kg || 0)) : 0;
+  return top > 0 ? top : null;
+}
+function planAenderungen(tr) {
+  const v = tr.vorlage && S.db.vorlagen[tr.vorlage]; if (!v || v.weg || !v.uebungen) return null;
+  const alt = v.uebungen, liste = [], da = new Set(), name = (u) => uebung(u).name, bereich = (a, b) => (b > a ? a + "–" + b : String(a));
+  tr.uebungen.forEach((x, xi) => {
+    const p = x.vi != null && alt[x.vi] && !da.has(x.vi) ? alt[x.vi] : null;
+    const arbeit = x.saetze.filter((s) => s.art !== "w").length, fertig = x.saetze.filter((s) => s.ok && s.art !== "w" && s.art !== "d" && s.kg != null);
+    const kg = fertig.length ? Math.max(...fertig.map((s) => zahl(s.kg) || 0)) : null;
+    if (!p) { // neu im Training
+      if (!x.saetze.some((s) => s.ok)) return;
+      const vor = tr.uebungen.slice(0, xi).reverse().find((y) => y.vi != null && alt[y.vi]);
+      liste.push({ typ: "dazu", text: name(x.u) + " dazu", detail: arbeit + " × " + bereich(x.ziel || standardBereich(x.u).ziel, x.bis || standardBereich(x.u).bis) + (kg > 0 ? " · " + kgText(kg) + " kg" : ""),
+        neu: { u: x.u, saetze: arbeit || 3, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.bis || standardBereich(x.u).bis, pause: x.pause || null, ...(kg > 0 ? { kg } : {}) }, nach: vor ? vor.vi : -1, xi, an: true });
+      return;
+    }
+    da.add(x.vi); const vi = x.vi, getauscht = x.u !== p.u;
+    if (getauscht) liste.push({ typ: "tausch", vi, text: name(x.u) + " statt " + name(p.u), neu: x.u, kg: kg > 0 ? kg : null, an: true });
+    if (arbeit && arbeit !== (p.saetze || 3)) liste.push({ typ: "saetze", vi, text: name(x.u) + ": Sätze", alt: String(p.saetze || 3), neu: arbeit, zeigen: String(arbeit), an: true });
+    const pz = p.ziel || standardBereich(p.u).ziel, pb = p.ziel ? p.bis || p.ziel : standardBereich(p.u).bis, xz = x.ziel || pz, xb = x.bis || xz;
+    if (!getauscht && (xz !== pz || xb !== pb)) liste.push({ typ: "bereich", vi, text: name(x.u) + ": Wiederholungen", alt: bereich(pz, pb), neu: [xz, xb], zeigen: bereich(xz, xb), an: true });
+    if ((x.pause || null) !== (p.pause || null) && x.pause) liste.push({ typ: "pause", vi, text: name(x.u) + ": Pause", alt: uhr(pauseVon(p)), neu: x.pause, zeigen: uhr(x.pause), an: true });
+    if (!getauscht && kg > 0) { const pg = planGewicht(p, tr.id); if (pg != null && Math.abs(pg - kg) > 0.01) liste.push({ typ: "kg", vi, text: name(x.u) + ": Gewicht", alt: kgText(pg) + " kg", neu: kg, zeigen: kgText(kg) + " kg", an: true }); }
+  });
+  alt.forEach((p, vi) => { if (!da.has(vi)) liste.push({ typ: "weg", vi, text: name(p.u) + " entfernen", an: true }); });
+  const folge = tr.uebungen.map((x) => x.vi).filter((vi) => vi != null && da.has(vi));
+  if (folge.some((vi, i) => i && vi < folge[i - 1])) liste.push({ typ: "reihenfolge", text: "Reihenfolge wie im Training", folge, an: true });
+  return { vorlage: v.id, name: v.name, plan: !!v.plan, liste };
+}
+function aenderungenUebernehmen() {
+  const A = S.planAend, v = A && S.db.vorlagen[A.vorlage]; if (!v || v.weg) { S.planAend = null; return; }
+  const an = A.liste.filter((a) => a.an), t = jetzt();
+  let l = v.uebungen.map((p, vi) => ({ p: { ...p }, vi }));
+  for (const a of an) {
+    const e = a.vi != null ? l.find((q) => q.vi === a.vi) : null; if (!e) continue;
+    if (a.typ === "tausch") { e.p.u = a.neu; delete e.p.kg; delete e.p.kgT; if (a.kg) { e.p.kg = a.kg; e.p.kgT = t; } }
+    else if (a.typ === "saetze") e.p.saetze = a.neu;
+    else if (a.typ === "bereich") { e.p.ziel = a.neu[0]; e.p.bis = a.neu[1]; }
+    else if (a.typ === "pause") e.p.pause = a.neu;
+    else if (a.typ === "kg") { e.p.kg = a.neu; e.p.kgT = t; }
+    else if (a.typ === "weg") e.weg = true;
+  }
+  const reihe = an.find((a) => a.typ === "reihenfolge");
+  if (reihe) { const rang = new Map(reihe.folge.map((vi, i) => [vi, i])); l = [...l.filter((q) => rang.has(q.vi)).sort((a, b) => rang.get(a.vi) - rang.get(b.vi)), ...l.filter((q) => !rang.has(q.vi))]; }
+  const zuletzt = new Map(); // mehrere neue Übungen hintereinander behalten ihre Reihenfolge
+  for (const a of an.filter((b) => b.typ === "dazu")) { // hinter die Übung, die im Training davor stand
+    const n = { p: { ...a.neu, ...(a.neu.kg ? { kgT: t } : {}) }, vi: null }, vor = zuletzt.get(a.nach), j = vor ? l.indexOf(vor) : l.findIndex((q) => q.vi === a.nach);
+    l.splice(j >= 0 ? j + 1 : a.nach === -1 ? 0 : l.length, 0, n); zuletzt.set(a.nach, n); }
+  const neu = l.filter((q) => !q.weg).map((q) => q.p);
+  neu.forEach((p, i) => { if (p.ss && !neu.some((q, j) => j !== i && q.ss === p.ss)) delete p.ss; }); // Supersatz ohne Partner lösen
+  v.uebungen = neu; v.t = t; S.planAend = { ...A, fertig: an.length };
+  sichern(); S.hinweis = (A.plan ? "Plan" : "Vorlage") + " „" + v.name + "“ aktualisiert.";
 }
 function alsVorlage(tr) {
   const id = neueId();
@@ -127,7 +193,7 @@ function scheibenFuer(kg) {
   const seite = []; for (const p of [...((S.db.einst.scheiben && S.db.einst.scheiben.length) ? S.db.einst.scheiben : SCHEIBEN)].sort((a, b) => b - a)) while (rest >= p - 0.001) { seite.push(p); rest = Math.round((rest - p) * 100) / 100; }
   return { stange, seite, rest: Math.round(rest * 200) / 100 };
 }
-function tauschen(xi, u) { const x = S.aktiv.uebungen[xi]; x.u = u; for (const s of x.saetze) if (!s.ok) { s.kg = null; s.wdh = null; } S.hinweis = "Getauscht gegen " + uebung(u).name + "."; sichern(); }
+function tauschen(xi, u) { const x = S.aktiv.uebungen[xi]; x.u = u; delete x.kg; for (const s of x.saetze) if (!s.ok) { s.kg = null; s.wdh = null; } S.hinweis = "Getauscht gegen " + uebung(u).name + "."; sichern(); }
 function reserveSetzen(xi, si, r) { const s = S.aktiv.uebungen[xi].saetze[si]; if (s) s.rir = r; S.rirFrage = null; sichern(); render(); }
 function trainingLoeschen(id) { S.db.trainings[id] = { id, weg: true, t: jetzt(), start: S.db.trainings[id].start }; sichern("t-" + monatVon(S.db.trainings[id].start)); zeige("verlauf"); }
 
