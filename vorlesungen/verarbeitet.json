@@ -762,6 +762,24 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-11-27T23:32"
+  },
+  "1mcG2rcQJLkNR_Oc4M8jQskrIA44CKP4g": {
+   "name": "Folien zur Sitzung 08.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-03T13:39"
+  },
+  "1z0Cyi65eGI53rg6OjY93uaZSCO1iSnl0": {
+   "name": "Bildungsungleichheit.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "fehler",
+   "grund": "Groq: HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50mgb5mefa91sb1za4a81r3` service tier `on_demand` on tokens per m",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-03T13:46"
   }
  }
 }

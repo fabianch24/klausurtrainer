@@ -1,0 +1,414 @@
+{
+ "quelle": "bca106d261a70348",
+ "art": 2,
+ "folien": 46,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Vorlesungsdaten",
+   "punkte": [
+    "V05: **Stellenwertsysteme** im Modul L1M-G1-Teil A, WiSe 2026-27 (09. November 2026)",
+    "Dozierende: Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Überblick über Veranstaltungsinhalte",
+   "punkte": [
+    "Terminübersicht der Vorlesungsthemen im WiSe 2026-27 mit Klausurtermin am 22.02.2027"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Überblick der Vorlesung V05",
+   "punkte": [
+    "Themen: **Zählen und Zahlenschreiben** bei Ägyptern, Babyloniern, Römern, im Dezimalsystem und anderen **Stellenwertsystemen**"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Einstieg 1: Punkte bündeln",
+   "punkte": [
+    "Eintragen der Zählergebnisse in eine **Stellenwerttabelle** (Hunderter, Zehner, Einer bzw. Fünfer, Einer)"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Einstieg 2: Analyse",
+   "punkte": [
+    "Impulsfrage zur Analyse einer Fehlvorstellung beim Zahlenschreiben („Was könnte hier passiert sein?“)"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Zahlen lesen und schreiben",
+   "punkte": [
+    "Ursachen für Fehler: **Inversion** im deutschen Zahlsystem",
+    "Rechts-Links-Schwäche und Unsicherheit bezüglich der Sprechweise deutscher Zahlen",
+    "Mangelndes **Stellenwertverständnis**"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Historische Entwicklung der Ziffernschreibweise",
+   "punkte": [
+    "**Sexagesimalsystem** der Babylonier auf Basis 60",
+    "Indien (6. Jhdt.): Nachweis des **dekadischen Stellenwertsystems** auf Basis 10 mit der **Null**",
+    "Übernahme ins arabische System (8. Jhdt.) und Verbreitung in Europa mit Verdrängung der römischen Zahlschrift (15./16. Jhdt.)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Ägyptisches Zahlsystem",
+   "punkte": [
+    "Teil der Hieroglyphen mit den Prinzipien **Reihung** und **Bündelung** zu je 10 Einheiten",
+    "Symbole: 100 (Seil), 1000 (Lotusblüte), 10.000 (Schilfhalm), 100.000 (Kaulquappe), 1.000.000 (Gottheit)"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Zählen mit den Händen",
+   "punkte": [
+    "Jeder Finger bildet ein Zählobjekt",
+    "Zählen mit einer Hand bis 5, mit zwei Händen bis 10"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Historisches Zählen mit Händen",
+   "punkte": [
+    "Jedes Fingerglied als Zählobjekt und Daumen als Positionsanzeiger",
+    "Zählen bis 12 an einer Hand (4 ⋅ 3 Fingerglieder) und bis 60 mit zwei Händen"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Sexagesimalsystem der Babylonier: Prinzip",
+   "punkte": [
+    "Eine Hand zählt bis 12, die andere Hand dient als Buchhaltung der vollen Zwölfer (z. B. 3 ⋅ 12 + 8 = 44)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Sexagesimalsystem der Babylonier: Eigenschaften",
+   "punkte": [
+    "Keilschrift mit nur 2 Zeichen für Einer und Zehner (Bündelung 10, 60, 600)",
+    "**Positionssystem** ab 60: **Stellenwertsystem mit der Basis 60**",
+    "Probleme mit der Eindeutigkeit der Zahlen und Schwierigkeiten beim Rechnen"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Römische Zahlschrift: Grundlagen",
+   "punkte": [
+    "Zeichen: I (1), V (5), X (10), L (50), C (100), D (500), M (1000)",
+    "Alternierende (abwechselnde) 5er- und 2er-Bündelung"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 15,
+   "titel": "Regeln der römischen Zahlschrift",
+   "punkte": [
+    "Merkhilfe: M (mille = 1000), C (centum = 100)",
+    "Reihenfolge von groß nach klein (Tausender, Hunderter, Zehner, Einer)",
+    "Zusätze stehen rechts von D, L, V; Subtraktionsregel: I, X, C links vor nächstgrößerem Fünf- oder Zehnfachen",
+    "Ziel: Unter Einhaltung der Regeln möglichst wenige Zeichen verwenden"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Rechnen mit römischen Zahlen",
+   "punkte": [
+    "Stellenweises Addieren funktioniert in der römischen Zahlschrift nicht",
+    "Für Rechnungen nutzte man ein Rechenbrett bzw. einen **Abakus**"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Zusammenfassung: Römische Zahlschrift",
+   "punkte": [
+    "Zeichenwert weitgehend ortsunabhängig (Ausnahme Subtraktionsregel); **additiv** und **subtraktiv**",
+    "Kein Zeichen für die **Null** vorhanden; für größere Zahlen müssen neue Buchstaben definiert werden",
+    "Schriftliche Rechenverfahren sind langwierig und kompliziert"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Römische Zahlen im Unterricht",
+   "punkte": [
+    "Beispiel für Schulbuchaufgaben zu römischen Zahlen im Mathematikunterricht der Grundschule"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Warum fremde Zahlsysteme betrachten?",
+   "punkte": [
+    "Zeigt Schwierigkeiten beim Erlernen von Zahlsystemen auf",
+    "Schärft den Blick für Vorteile und Bildungsgesetze des eigenen **Dezimalsystems** (kurze Darstellung, einfache Rechenregeln, regelmäßige **10er-Potenzen**)"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 21,
+   "titel": "Das Dezimalsystem: Aufbau",
+   "punkte": [
+    "**Positionssystem**: Position einer Ziffer bestimmt ihren Wert",
+    "Regelmäßige Bündelung in **Zehnerpotenzen**: 3517 = 3·10³ + 5·10² + 1·10¹ + 7·10⁰",
+    "Zahldarstellung ist **additiv** und **multiplikativ** aufgebaut"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Dezimalsystem",
+   "punkte": [
+    "**Positionssystem**: Die Position einer Ziffer innerhalb einer Zahl gibt Auskunft über ihren Wert.",
+    "**Bündelung**: Immer 10, Gliederung in Zehnerpotenzen (z. B. 3517 = 3·10³ + 5·10² + 1·10¹ + 7·10⁰).",
+    "Darstellung additiv und multiplikativ."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Struktur des Dezimalsystems",
+   "punkte": [
+    "Veranschaulichung der Zehnerpotenzen (positiv und negativ) in der **Stellenwerttafel**",
+    "Stufen von Tausender (10³) bis Tausendstel (10⁻³)"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Zerlegung im Dezimalsystem: Von links nach rechts",
+   "punkte": [
+    "Möglichkeit 1: Bestimmung der größten hineinpassenden **Zehnerpotenz** (Ausmessen)",
+    "Beispiel 3517: 3 Tausender verbleiben 517 → 5 Hunderter verbleiben 17 → 1 Zehner verbleiben 7 Einer"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Zerlegung im Dezimalsystem: Von rechts nach links",
+   "punkte": [
+    "Möglichkeit 2: Sukzessive Division mit Rest durch 10",
+    "Schrittweises Bündeln von den Einern ausgehend zu Zehnern, Hundertern und Tausendern"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Nicht-dekadische Stellenwertsysteme: Problemstellung",
+   "punkte": [
+    "Darstellung einer Zahl im Stellenwertsystem mit einer von 10 abweichenden Basis (z. B. Basis b = 7)"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Greedy-Algorithmus zur Basisumrechnung",
+   "punkte": [
+    "Möglichkeit 1: Von links nach rechts (Ausmessen) entspricht dem **Greedy-Algorithmus** („gieriger“ Algorithmus)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Divisionsrestverfahren / Horner-Schema",
+   "punkte": [
+    "Möglichkeit 2: Von rechts nach links mittels fortgesetzter Division durch die Basis mit Rest (**Divisionsrestverfahren**)",
+    "Rückwärts gelesen entspricht dies dem **Horner-Schema**"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Umrechnung ins Dezimalsystem",
+   "punkte": [
+    "Berechnung des Gesamtwerts einer Zahl aus einem fremden System durch Auswerten der Stufen (z. B. 162₇ = 2·7⁰ + 6·7¹ + 1·7² = 93₁₀)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Vergleich der Umrechnungsverfahren",
+   "punkte": [
+    "**Greedy-Algorithmus**: Ermittelt Ziffern von den größten Bündeln her durch Subtraktion",
+    "**Divisionsrestverfahren**: Ermittelt Ziffern von den Einern her durch fortgesetzte Division (Reste)",
+    "Beide Verfahren bilden das Prinzip des fortgesetzten Bündelns ab"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Übung: Umrechnen ins 4er- und 7er-System",
+   "punkte": [
+    "Rechnen Sie die Zahl 174 in das 4er‑ und 7er‑System um.",
+    "Nutzen Sie einmal den **Greedy-Algorithmus** und einmal das **Divisionsrestverfahren**.",
+    "Machen Sie die Probe mit dem **Horner‑Schema**.",
+    "Überlegen Sie, welche **Bündel** hinter jeder Ziffer stecken."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Lösung: (174)₁₀ = (2232)₄ = (336)₇",
+   "punkte": [
+    "Ergebnis: (174)₁₀ = (2232)₄ = (336)₇.",
+    "Verfahren: 4er‑System mit **Greedy‑Algorithmus**, 7er‑System mit **Divisionsrestverfahren**.",
+    "Probe mit **Horner‑Schema**: ((2·4+2)·4+3)·4+2 = 174 und (3·7+3)·7+6 = 174."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Stellenwertsysteme: Verallgemeinerung",
+   "punkte": [
+    "Prinzip der fortgesetzten **Bündelung** (z. B. Eierschachteln packen).",
+    "Basis der Bündelungsvorschrift: **Basis b** (Dekadisches System: Basis 10).",
+    "(Padberg & Benz, **2011**)"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Stellenwertsystem im Mathematikunterricht",
+   "punkte": [
+    "(Gaidoschik, **2025**, S. 34)"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Stellenwertsystem im Mathematikunterricht – Prinzip verstehen",
+   "punkte": [
+    "Abb. links: Lengnink, 2012, *Spürnasen Mathematik*. Zahlen u. Rechnen 1, S. 75.",
+    "Abb. rechts: Lengnink, 2012, *Spürnasen Mathematik*. Zahlen u. Rechnen 2, S. 9."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Stellenwertsystem im Mathematikunterricht – Prinzip",
+   "punkte": [
+    "(Das Zahlenbuch, Arbeitsheft 2, S. 11)"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Stellenwertsysteme: Verallgemeinerung – Stellenwertprinzip",
+   "punkte": [
+    "Notation der Bündelungsergebnisse → **Ziffernfolge** (z. B. 2509).",
+    "Jede Ziffer hat einen **Anzahlaspekt** (z. B. 5 Hunderterbündel) und einen **Stellenwert** (z. B. 1er, 10er, 100er).",
+    "(Krauthausen, **2018**)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Beispiel Lars – Stellenwerte und Halb‑Verstehen (Video)",
+   "punkte": [
+    "Video aus *Mathe sicher können*, A. Schink **2011**, 3:55 min."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Beispiel Lars – Kognitiver Konflikt",
+   "punkte": [
+    "Mit welchem kognitiven Konflikt kämpft Lars?",
+    "Wie löst er ihn?",
+    "Wie können wir ihm helfen?"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Zählen im Stellenwertsystem – Übung",
+   "punkte": [
+    "Zeichnen Sie eine Stellenwerttafel (Zehnersystem: Hunderter, Zehner, Einer).",
+    "Zählen Sie in dieser Tafel durch Dazulegen oder Zeichnen.",
+    "Arbeiten Sie anschließend an einer Stellenwerttafel für das Dreiersystem (Neuner, Dreier, Einer) und zählen Sie durch Handlung."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Rechnen im Stellenwertsystem – Aufgaben",
+   "punkte": [
+    "Dezimalsystem: 102₁₀ + 57₁₀, 342₁₀ + 69₁₀ usw.",
+    "Dreiersystem: 100₃ + 123₃, 211₃ + 223₃ + 12₃ usw."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Stellenwertsysteme zur Basis g > 10",
+   "punkte": [
+    "Ein System zur Basis g benötigt g verschiedene Ziffern 0 … g‑1.",
+    "Ab g > 10 werden neue Ziffern benötigt (z. B. **Hexadezimalsystem** A‑F, **Basis 16**).",
+    "Beispiel: (A3F)₁₆ = 10·16² + 3·16 + 15·1 = 2623₁₀.",
+    "Weitere Basen: Duodezimalsystem, Sexagesimalsystem der Babylonier."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Take Home Messages",
+   "punkte": [
+    "Das **Dezimalsystem** ist effizient und elegant, muss aber durchdrungen werden.",
+    "Jede Ziffer vermittelt Zahlenwert (Anzahl der Bündel) und Stellenwert (Mächtigkeit des Bündels).",
+    "Nicht besetzte Stellen werden durch Nullen kenntlich gemacht.",
+    "Kurzschreibweise: 403 statt 4H 0Z 3E."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Take‑home‑messages: Dezimalsystem",
+   "punkte": [
+    "Gesprochen wird kein reines Stellenwertsystem, sondern das **Bündelungsprinzip** (z. B. 3425 = dreitausend vierhundert fünfundzwanzig).",
+    "Das System beruht auf reiner Zehner‑Bündelung (Potenzen von 10).",
+    "Bündelungseinheiten: 10⁰, 10¹, 10², 10³, …",
+    "Veranschaulichungen: Eierkartons (10 Eier), Dienesmaterial, das die 10er‑Struktur widerspiegelt."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Take‑home‑messages: Dezimalsystem – Ziffern",
+   "punkte": [
+    "Verwendet werden 10 Ziffern: 0‑9.",
+    "Zahlenwert mehrstelliger Zahlworter entsteht durch Multiplikation und Addition der Ziffern mit den jeweiligen Stellenwerten.",
+    "Beispiel: 67342 = 6·10⁴ + 7·10³ + 3·10² + 4·10¹ + 2·10⁰ = 60000 + 7000 + 300 + 40 + 2.",
+    "Alle vier Grundrechenarten sind leicht durchführbar; das kleine Ein‑plus‑Eins und Ein‑mal‑Eins reichen aus."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Literatur",
+   "punkte": []
+  }
+ ]
+}

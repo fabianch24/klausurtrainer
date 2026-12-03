@@ -1,0 +1,428 @@
+{
+ "quelle": "fa31132005bcecf8",
+ "art": 2,
+ "folien": 49,
+ "erstellt": "2026-12-03",
+ "modell": "gemini-3.5-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Referenten",
+   "punkte": [
+    "V04: Zählen und Vorerfahrungen von Kindern (Grundlagen der Arithmetik & Diagnose)",
+    "Dozenten: Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr (02.11.2026)"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Veranstaltungsüberblick WiSe 2026-27",
+   "punkte": [
+    "Übersicht der Themen von Vorlesung 01 bis 15 inklusive Klausurtermin am 22.02.2027"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Überblick",
+   "punkte": [
+    "Anzahlbestimmung ohne Zählen",
+    "Zahlworte und Zählen",
+    "Zahlbegriffserwerb im Anfangsunterricht"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Einstieg: Punktefeld",
+   "punkte": [
+    "Think-Pair-Share-Aufgabe zum Finden und Vergleichen von Termen im Punktefeld"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Terme finden",
+   "punkte": []
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Simultane Anzahlerfassung",
+   "punkte": [
+    "Wenige, ungeordnete Objekte werden auf einen Blick („Hinsehen“) ohne **Zahlwortreihe** bzw. Zählprozess erfasst (**Subitizing**)",
+    "Spannweite: 2-jährigen (2-3 Elemente), 3- bis 8-jährige (3-5 Elemente), Erwachsene (max. 6 Objekte)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Quasi-simultane Anzahlerfassung",
+   "punkte": [
+    "Erfassung von Mengen ≥ 6 Objekten ohne Zählen durch Nutzung von Strukturen und gedanklicher Teilmengenbildung",
+    "Zwei Schritte: Wahrnehmung und Bestimmung der Anzahl",
+    "Beispiele: Würfelbilder, mentale Strukturierung unstrukturierter Mengen, Zwanzigerfeld mit Fünfer- oder Zehnerstruktur"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Quasi-simultane Anzahlerfassung",
+   "punkte": [
+    "Beispiel 1: Erfassung über bekannte **Würfelbilder** (z. B. 5 und 4).",
+    "Beispiel 2: Mental strukturierbare, unstrukturierte Mengen.",
+    "Beispiel 3: Erfassung über didaktische Materialien wie das **Zwanzigerfeld** (z. B. volles 10er-Feld plus 2 oder Blockdarstellung).",
+    "Quellen: Benz et al., 2015; Hasemann & Gasteiger, 2014."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Bedeutung der quasi-simultanen Anzahlerfassung",
+   "punkte": [
+    "Grundlage für Zahlvorstellungen und Entwicklung nicht-zählender Rechenstrategien",
+    "Unterstützung durch strukturierte Darstellungen wie Punktefelder (10er, 20er, 100er) oder Rechenrahmen"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Digitale Anzahlerfassung",
+   "punkte": [
+    "Hinweis auf die iPad-App „Fingermengen“ von Christian Urff"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokuswechsel auf den Themenbereich „Zahlworte und Zählen“"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Zahlwortbildung im Deutschen",
+   "punkte": [
+    "Einer (1-12): Jeweils ein neues Zahlwort",
+    "Zehner (13-19): **Komposita** aus Einer und Zehn mit **Inversion** (Zweier-Unregelmäßigkeiten: „sechzehn“, „siebzehn“)",
+    "Zehnerzahlen (20-90): **Komposita** mit „-zig“ (Unregelmäßigkeiten bei „zwanzig“, „dreißig“, „siebzig“)",
+    "Hunderter: „hundert“ vorangestellt, gefolgt von der Inversion"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Zahlwortbildung in anderen Sprachen",
+   "punkte": [
+    "Inversion als Herausforderung für anderssprachige Lernende; Vergleich mit Englisch und Französisch (z.B. 21, 41, 71, 81)",
+    "Weitere deutsche Wörter für unbestimmte Anzahlen: manche, ein Paar, ein Dutzend etc."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Typische Sprachkonstruktionen",
+   "punkte": [
+    "Beispiele für Übertragungen von Regeln durch Kinder (z.B. „einszehn“, „zweiundzehn“, „zehnundzwanzig“)"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Erwerb der Zahlwortreihe",
+   "punkte": [
+    "2. Lebensjahr: erste Zahlwörter (eins, zwei, viele)",
+    "Ab 3 Jahren: Zahlwortfolge bis 10; 4,5 bis 6 Jahre: Bildungsgesetze von 20 bis 100",
+    "Unterscheidung zwischen Eigenschaftswort und Zahlwort baut sich auf; Hinweis auf Zählklassen in anderen Kulturen"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Entwicklungsniveaus nach Fuson (Niveaus 1-3)",
+   "punkte": [
+    "1. Zahlwortreihe als Ganzheit (**string level**): Aufsagen als Gedicht/Zahlmelodie",
+    "2. Unflexible Zahlwortreihe (**unbreakable chain level**): Worttrennung möglich, Start immer bei „eins“",
+    "3. Teilweise flexible Zahlwortreihe (**breakable chain level**): Start bei beliebiger Zahl, Rückwärtszählen und Zählesstrategien möglich"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Entwicklungsniveaus nach Fuson (Niveaus 4-5)",
+   "punkte": [
+    "4. Flexible Zahlwortreihe (**numerable chain level**): Weiterzählen um Schritte von beliebiger Zahl aus",
+    "5. Vollständig reversible Zahlwortreihe (**bidirectional chain level**): Flexibles Vorwärts- und Rückwärtszählen",
+    "Gilt primär für 1-12/20; Erweiterung über dekadische Analogien"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Fünf Zählprinzipien",
+   "punkte": [
+    "**Eindeutigkeitsprinzip**: Jedem Objekt wird genau ein Zahlwort zugeordnet",
+    "**Prinzip der stabilen Ordnung**: Reihenfolge der Zahlwörter ist stabil",
+    "**Kardinalzahlprinzip**: Letztes Zahlwort benennt die Gesamtzahl",
+    "**Abstraktionsprinzip** & **Prinzip der Irrelevanz der Anordnung**"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Eindeutigkeitsprinzip",
+   "punkte": [
+    "Jedem Objekt wird genau ein Zahlwort zugeordnet; gezählte und ungezählte Objekte werden mental unterschieden"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Prinzip der stabilen Ordnung",
+   "punkte": [
+    "Reihenfolge der Zahlwortreihe ist fest und jederzeit wiederholbar"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Kardinalzahlprinzip",
+   "punkte": [
+    "Das bei der Auszählung zuletzt genannte Zahlwort gibt die Gesamtanzahl an"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Abstraktionsprinzip",
+   "punkte": [
+    "Jede beliebige Menge kann unabhängig von der Art der Objekte ausgezählt werden"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Prinzip der Irrelevanz der Anordnung",
+   "punkte": [
+    "Reihenfolge und Anordnung der Objekte sind für das Zählergebnis bedeutungslos"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Kategorisierung der Zählprinzipien",
+   "punkte": [
+    "**How-to-count Prinzipien** (Wie wird gezählt?): Eindeutigkeitsprinzip, Stabile Ordnung, Kardinalzahlprinzip",
+    "**What-to-count Prinzipien** (Was wird gezählt?): Abstraktionsprinzip, Irrelevanz der Anordnung"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Zählen – Mathematisches Fundament",
+   "punkte": [
+    "Durchlauf der Nachfolger (**Ordinalzahlaspekt** mit Peano-Axiomen)",
+    "Abbildung von Mengen (**Kardinalzahlaspekt** mit Zählen als Messvorgang)"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Funktionsbegriff",
+   "punkte": [
+    "Eine Funktion $f: A \\to B$ ordnet jedem Element aus A genau ein Element aus B zu",
+    "Bedingungen: **Totalität** (jedem Element aus A wird etwas zugeordnet) und **Eindeutigkeit** (höchstens ein Element aus B)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Beispiele zum Funktionsbegriff",
+   "punkte": []
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Eigenschaften von Funktionen",
+   "punkte": [
+    "**Injektiv**: Verschiedene Elemente aus A erhalten stets verschiedene Elemente aus B",
+    "**Surjektiv**: Jedes Element in B wird mindestens einmal getroffen",
+    "**Bijektiv**: Genau eineindeutige Zuordnung (sowohl injektiv als auch surjektiv)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Übung zu Funktionseigenschaften",
+   "punkte": [
+    "Grafische Aufgabenstellung zur Bestimmung von injektiven, surjektiven, bijektiven Zuordnungen oder Nicht-Funktionen"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Zählen – mathematisches Fundament: Selbsttest",
+   "punkte": [
+    "Testen Sie sich: Welche Funktion ist **surjektiv**, **injektiv**, **bijektiv** oder keine Funktion?"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Zählen als mathematische Abbildung",
+   "punkte": [
+    "Zählen ist mathematisch eine **bijektive Abbildung** zwischen Menge M und einem geordneten Anfangsabschnitt der natürlichen Zahlen.",
+    "Reihenfolge der Objekte ist irrelevant, Zahlen werden lückenlos und eineindeutig zugeteilt.",
+    "Die letzte Zahl des Anfangsabschnittes entspricht der Anzahl der Objekte (**Kardinalzahlprinzip**)."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Überblick",
+   "punkte": [
+    "Themen: Anzahlbestimmung ohne Zählen, Zahlworte und Zählen, Zahlbegriffserwerb im Anfangsunterricht."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Zahlenräume",
+   "punkte": [
+    "Ein **Zahlenraum** ist ein fest definierter Abschnitt auf einem Zahlbereich (meist $\\mathbb{N}$).",
+    "Häufig betrachtete Zahlenräume: bis 10/20, bis 100 (Ende Klasse 2) und bis 1.000.000 (Ende Klasse 4 laut Hessischem Kerncurriculum)."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Zahlbegriffserwerb im Anfangsunterricht",
+   "punkte": [
+    "Ziel Ende 1. Schuljahr: Fundierter Zahlbegriff im Zahlenraum bis 20.",
+    "Flexible Zuordnung von Mengen, Ziffern und Zahlwörtern sowie Nutzung von Zahlaspekten.",
+    "Vernetzen von Darstellungen, Entwickeln von Grundvorstellungen und Nutzen von Zahlbeziehungen."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Arithmetische Vorkenntnisse – Empirische Studien",
+   "punkte": [
+    "Studie Hasemann (2007): 77 % können vor Schuleintritt bis 20 zählen, 58 % 20 geordnete Klötze abzählen.",
+    "Studie Schmidt (1982) zu Schulanfänger:innen: 97 % zählen mind. zur Zahl 10, 70 % mind. zur Zahl 20."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Fingerzählen gezielt fördern – Trainingsstudie",
+   "punkte": [
+    "Studie Poletti et al. (2025) mit 328 Vorschulkindern in Frankreich.",
+    "Explizites Training von Fingerzählen bei Additionen führte zu deutlicher Verbesserung gegenüber Kontrollgruppe.",
+    "Fazit: Fingerzählen ist eine wirksame Strategie und keine zu unterbindende „Krücke“."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Drei Vorgehensweisen beim Zahlbegriffserwerb",
+   "punkte": [
+    "1. Schrittweise Einführung einer Zahl nach der anderen (in modernen Schulbüchern kaum noch zu finden).",
+    "2. Einführung einiger Zahlen (1–4 / 1–6), danach schrittweise/paarweise weitere Zahlen.",
+    "3. Ganzheitliche Betrachtung eines größeren Zahlenraums (1–10 oder 1–20; hat sich bewährt)."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Kritik an der kleinschrittigen Einführungslogik",
+   "punkte": [
+    "Entspricht dem „Prinzip der kleinen Schritte“ von 1955 (Kultusministerium NRW).",
+    "Heute umstritten: Widerspricht konstruktivistischen Erkenntnissen und erschwert das Untersuchen von Zahlbeziehungen."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Vorteile der ganzheitlichen Einführung",
+   "punkte": [
+    "Entspricht konstruktivistischem Lernen und knüpft an Erwartungen/Vorkenntnisse der Kinder an.",
+    "Bietet bessere Differenzierungsmöglichkeiten für leistungsschwache und leistungsstarke Kinder.",
+    "Ermöglicht mehr Raum für aktiv-entdeckendes Lernen und das Untersuchen von Zahlbeziehungen."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Beispielseite für die ganzheitliche Einführung",
+   "punkte": [
+    "Beispiel aus Hasemann & Gasteiger (2020) zur ganzheitlichen Einführung."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Darstellungen vernetzen / Zahlen darstellen",
+   "punkte": [
+    "Möglichkeiten: Mengen konkreter Objekte, Punktmengen, Strichlisten, Würfelbilder, Maßzahlen, Wiederholte Handlungen/Töne, Codierungen, Zahlzerlegungen."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Zahlbeziehungen erkennen und nutzen",
+   "punkte": [
+    "Zahlen vielseitig darstellen und Beziehungen nutzen, ohne jede Aufgabe neu abzuzählen.",
+    "Wichtige Voraussetzung zur Ablösung vom zählenden Rechnen (z. B. Vorgänger/Nachfolger, Verdoppeln, Zerlegen)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Zentrale Komponenten von Zahlbeziehungen",
+   "punkte": [
+    "**Teil-Ganzes-Konzept**: Zerlegen und Zusammensetzen von Mengen.",
+    "(An-)Zahlen vergleichen: Differenzmengen über 1-zu-1-Zuordnung oder Abzählen bestimmen.",
+    "Zahlen positionieren: Ordinale Beziehungen (Vorgänger, Nachfolger, Abstände am Zahlenstrahl) nutzen."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 46,
+   "titel": "Zählerfahrungen und Anzahlerfassung",
+   "punkte": [
+    "Darstellung von Zählerfahrungen, Anzahlerfassung und Strukturierung nach Lengnink & Helmerich (2012)."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Bilderbücher im Anfangsunterricht",
+   "punkte": [
+    "Bieten mathematische Inhalte in sinnstiftenden Kontexten und regen zum Zählen, Vergleichen und Sprechen an.",
+    "Beispiele: „Es fährt ein Boot nach Schangrila“, „Eins, fünf, viele“, „Fünfter sein“, „Alle zählen“, „Der Igel...“, „365 Pinguine“."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Take home messages",
+   "punkte": [
+    "Kleine Anzahlen können ohne Zählen über strukturierte Darstellungen erfasst werden.",
+    "Zählprozess basiert auf Regeln/Prinzipien und ist mathematisch eine **bijektive Abbildung**.",
+    "Unterricht sollte an Vorerfahrungen anknüpfen, den Zahlenraum bis 20 erfahrbar machen und nicht zu kleinschrittig vorgehen."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Literatur",
+   "punkte": [
+    "Verwendete Literatur und Quellen von Benz, Hasemann, Padberg, Poletti u. a."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "quelle": "1bc314f252ffa6f2",
+ "art": 2,
+ "folien": 57,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "V06: Grundrechenarten der Addition und Subtraktion",
+   "punkte": [
+    "Grundlagen der Arithmetik & Diagnose im WiSe 2026-27",
+    "Referent:innen: Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr",
+    "Datum: 16. November 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Überblick über Veranstaltungsinhalte",
+   "punkte": [
+    "Klausurtermin: 22.02.2027, 10-12 Uhr",
+    "Übersicht der Vorlesungsthemen von V01 bis V15 mit Schwerpunkten Arithmetik, Heterogenität und Diagnose"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Rückblick V05: Zahl- und Stellenwertsysteme",
+   "punkte": [
+    "**Bündelungsprinzip**: Fortgesetztes Zusammenfassen zu Bündeln gleicher Größe",
+    "**Stellenwertprinzip**: Position einer Ziffer zeigt Bündelgröße an (Anzahlaspekt vs. Stellenwert)",
+    "Null als Markierung einer nicht besetzten Stelle",
+    "Übertrag entspricht Bündeln, Entbündeln entspricht Umtauschen"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 5,
+   "titel": "Beispiel Lars, die Stellenwerte und das Halb-Verstehen",
+   "punkte": [
+    "Videoanalyse: Lars (5. Klasse) beim „Aufräumen“ in der Stellentafel"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Fallbeispiel Lars: Was lernen wir daraus?",
+   "punkte": [
+    "Lars nutzt die Stellentafel als Nebeneinanderschreiben der Anzahl („Halb-Verstehen“)",
+    "Jede Stelle darf nur eine Ziffer enthalten",
+    "Aufräumen bedeutet: 10 Einer gegen 1 Zehner umtauschen (Bündeln handeln und versprachlichen)",
+    "Ausblick: Beim Addieren mit Übertrag findet dieses Bündeln statt"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 8,
+   "titel": "Überblick V06",
+   "punkte": [
+    "Gliederung: Fallbeispiel Lars, EIS-Prinzip, Grundvorstellungen (Allgemein, Addition, Subtraktion), Vom Zählen zum Rechnen"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Mathematische Begriffe darstellen",
+   "punkte": [
+    "Vernetzung verschiedener Darstellungsebenen ergibt den mathematischen Begriff",
+    "Darstellungen sind mehrdeutig und eigener Lernstoff",
+    "Intendierte Bedeutung muss mit Lernenden ausgehandelt werden (Kuntze, 2013)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Mathematische Begriffe darstellen",
+   "punkte": [
+    "aus der Vernetzung verschiedener Darstellungen ergibt sich der **Mathematische Begriff**",
+    "Darstellungen sind immer mehrdeutig!",
+    "Sie sind ein eigener Lernstoff",
+    "Die intendierte Bedeutung muss mit den Lernenden zusammen ausgehandelt werden."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "E-I-S-Prinzip: Darstellungsebenen",
+   "punkte": [
+    "Nach Jerome Bruner (1974)",
+    "**Enaktiv**: Teil der haptisch erfahrbaren Wirklichkeit, Handeln",
+    "**Ikonisch**: Visuell erfassbar, Bildform",
+    "**Symbolisch**: Sprachliche Mitteilung oder formale Zeichen"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Theorie der Darstellungsebenen (Bruner, 1974)",
+   "punkte": [
+    "Denkentwicklung auf verschiedenen, wechselwirkenden Darstellungsebenen",
+    "Lernziel: Übersetzung, Rückübersetzung und flexibler Wechsel zwischen **enaktiv**, **ikonisch** und **symbolisch**"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "E-I-S-Prinzip: Übung",
+   "punkte": [
+    "Beispielaufgabe $3 + 5 = 8$ auf enaktiver, ikonischer und symbolisch-sprachlicher Ebene ausführen",
+    "Reflexion über Vorstellungen und strukturell unterschiedliche Handlungen/Bilder/Geschichten"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "E-I-S-Prinzip – Beispiele „Addition“",
+   "punkte": [
+    "**Enaktiv**: Mengen von 3 und 5 Objekten zusammenschieben",
+    "**Ikonisch**: Zu 3 Objekten 5 Objekte hinzuzeichnen",
+    "**Symbolisch (sprachlich)**: Sprechen der Begriffe oder Rechengeschichte",
+    "**Symbolisch (formal)**: $3 + 5 = 8$"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Darstellungswechsel",
+   "punkte": [
+    "Keine Hierarchie der Ebenen; Vernetzung für vollständiges Verständnis nötig",
+    "**Intramodaler Transfer**: Wechsel innerhalb einer Darstellungsebene",
+    "**Intermodaler Transfer**: Wechsel zwischen verschiedenen Darstellungsebenen"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Enaktive Ebene: Einsatz von Arbeitsmitteln",
+   "punkte": [
+    "Beispiel Rechenschiffchen: 5er- und 10er-Gliederung unterstützt strukturierte Anzahlerfassung",
+    "Enaktives Hinzulegen von Plättchen (rot/blau) zur Visualisierung von Summanden und Zahlzerlegungen"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Grundvorstellungen – Einstiegsaufgaben",
+   "punkte": [
+    "Beispielaufgaben zu Ernie/Bert (Kekse) und Floh Fips (Sprünge/Hund)",
+    "Aufforderung zum Aufstellen von symbolisch-formalen Gleichungen und Reflexion der Rechenoperationen"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Grundvorstellungen und individuelle Vorstellungen",
+   "punkte": [
+    "**Grundvorstellungen**: Präskriptive Kategorien für Standardinterpretationen (Soll-Zustand)",
+    "**Individuelle Vorstellungen**: Deskriptive Kategorien für tatsächliche, evtl. abweichende Vorstellungen der Lernenden"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Grundvorstellung – Definition",
+   "punkte": [
+    "Standardinterpretationen für mathematische Inhalte (Objekte und Operationen)",
+    "Brücke zwischen Mathematik und Realkontexten zum Lösen außermathematischer Probleme",
+    "Verbindung von Kalkül und inhaltlichem Denken"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Grundvorstellung – Aspekte nach Vom Hofe (1995)",
+   "punkte": [
+    "Sinnkonstituierung durch Anknüpfung an Handlungskontexte",
+    "Aufbau verinnerlichter visueller Repräsentationen für operatives Handeln (E-I-S)",
+    "Fähigkeit zur Anwendung und Modellierung in Sachzusammenhängen"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf Grundvorstellungen der Addition und Subtraktion"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Grundvorstellungen im Bereich natürlicher Zahlen",
+   "punkte": [
+    "Zahlaspekte als GVs: Kardinal-, Ordinal-, Maß-, Rechen-, Kodierungs- und relationaler Zahlaspekt"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Grundvorstellungen der Grundrechenarten",
+   "punkte": [
+    "**Addition**: Hinzufügen/Verändern, Ausgleichen, Vereinigen, Vergleichen",
+    "**Subtraktion**: Abziehen, Ergänzen, Vergleichen/Unterschied, Teil-Ganzes"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Erste Dimension: Dynamische Situation",
+   "punkte": [
+    "Handlungsablauf vorhanden",
+    "Addition: dazulegen, zusammenschieben, hinzufügen, verändern",
+    "Subtraktion: wegnehmen, abreißen, herunterfallen, abziehen, ergänzen"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Erste Dimension: Statische Situation",
+   "punkte": [
+    "Addition (vereinigen, vergleichen): Giraffe aus 10 blauen und 3 roten Würfeln",
+    "Subtraktion: Von 10 Blumen sind 3 umgeknickt"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Zweite Dimension: Mengenbeziehungen",
+   "punkte": [
+    "**Teil-Teil-Ganzes**: Teilmengen zu einer Gesamtmenge vereinigen",
+    "**Mengenvergleich**: Vergleich zweier Mengen über die **Differenzmenge**"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Zweite Dimension: Mengenbeziehungen (Details)",
+   "punkte": [
+    "**Mengen vereinigen / Differenzmenge**: Disjunkte Teilmengen bilden Gesamtmenge (z. B. 4 und 3 Kekse insgesamt)",
+    "**Mengen vergleichen**: Keine Vereinigung, sondern Vergleich zweier disjunkter Mengen (z. B. 3 Kekse mehr)"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Erste und zweite Dimension: Matrix",
+   "punkte": [
+    "Übersicht zur Kombination von Situationsdynamik (dynamisch/statisch) und Mengenbeziehungen (Mengenvereinigung/Mengenvergleich)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "„Dritte Dimension“: Syntaktische Struktur",
+   "punkte": [
+    "Addition: $a + b = c$ (1. Summand, 2. Summand, Summe)",
+    "Subtraktion: $a - b = c$ (Minuend, Subtrahend, Differenz)"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Addition – Analyse",
+   "punkte": [
+    "dynamisch oder statisch?",
+    "Mengenvereinigung oder Mengenvergleich?",
+    "Summe oder Summand?"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Addition",
+   "punkte": [
+    "3+4=7",
+    "dynamisch – statisch?",
+    "Ernie hat 3 Kekse, Bert hat 4 Kekse – zusammenzählen",
+    "Ernie bekommt von Bert 3 Kekse dazu"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Addition",
+   "punkte": [
+    "3+4=7",
+    "Mengen vergleichen oder vereinigen?",
+    "Ernie hat 3 Kekse, Bert hat 4 Kekse – zusammenzählen",
+    "Ernie bekommt von Bert 3 Kekse dazu"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Addition",
+   "punkte": [
+    "3+4=7",
+    "Summe oder Summand gesucht?",
+    "Ernie hat 3 Kekse, Bert hat 4 Kekse – zusammenzählen",
+    "Ernie bekommt von Bert 3 Kekse dazu"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Grundvorstellungen der Addition",
+   "punkte": [
+    "Vereinigen – statischer Handlungskontext",
+    "Hinzufügen/Verändern – dynamischer Kontext",
+    "Vergleichen – statischer Kontext",
+    "Ausgleichen – dynamischer Kontext"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Grundvorstellungen der Addition",
+   "punkte": [
+    "Situationsdynamik (dynamisch vs. statisch)",
+    "Vereinigung und Ausgleichen",
+    "Mengenbeziehungen",
+    "Hinzufügen/Verändern"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Addition und Subtraktion",
+   "punkte": [
+    "Grundvorstellungen eng verwoben",
+    "Addition und Subtraktion zusammen einführen (a+b=c)",
+    "Umkehrung: c‑a=b (Subtraktion)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Überblick",
+   "punkte": [
+    "Rückblick V05: Fallbeispiel Lars",
+    "EIS‑Prinzip zur Darstellung mathematischer Begriffe",
+    "Grundvorstellungen der Addition",
+    "Grundvorstellungen der Subtraktion"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Grundvorstellungen der Subtraktion – Übersicht",
+   "punkte": [
+    "Abziehen – dynamisch (Differenzmenge)",
+    "Ergänzen – dynamisch (Mengenvergleich)",
+    "Vergleichen/Unterschied – statisch (Mengenvergleich)",
+    "Teil‑Ganzes – statisch (Differenzmenge)"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Grundvorstellungen der Subtraktion – in Sachsituationen",
+   "punkte": [
+    "Abziehen: Lena hat 7 Äpfel, verschenkt 5 (dynamisch)",
+    "Ergänzen: Tim hat 5 Karten, braucht 2 (dynamisch)",
+    "Vergleichen: 7 Kekse vs. 5 Kekse – mehr? (statisch)",
+    "Teil‑Ganzes: 7 Kinder, 5 Mädchen – Jungen zählen (statisch)"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Grundvorstellungen der Subtraktion",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Operationsverständnis",
+   "punkte": [
+    "Operationsverständnis = Verknüpfung von Operation mit (gedachter) Handlung",
+    "Aufbau: konkrete Handlungen in Spielsituationen",
+    "Handlungen an strukturiertem Material (Zwanzigerfeld, Rechenrahmen, Zahlenstrahl)",
+    "Lorenz 2013: Nachdenken über das Handeln ist zentral"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Vom Zahlaspekt zur Operationsvorstellung",
+   "punkte": [
+    "Bisher Kardinalzahlaspekt (Mengen)",
+    "Zahlaspekte beeinflussen mentale Operationsvorstellungen",
+    "Maßzahlaspekt: Größen aneinanderlegen/abtrennen",
+    "Aufgabe: Situation für 4+3=7 und 7‑4=3 im Maßzahlaspekt"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Addition / Subtraktion im Maßzahlaspekt",
+   "punkte": [
+    "4+3=7 – Maßband von 4 cm + 3 cm = 7 cm",
+    "7‑4=3 – Restmaßband nach Abschneiden von 4 cm",
+    "Maßzahlaspekt: Größen (min, m, €) aneinanderlegen/abtrennen",
+    "Beispiele: 10 min, 2 m, 15 €"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Grundvorstellungen von Operationen",
+   "punkte": [
+    "Ordinalzahlaspekt – Zählzahl (weiterzählen) & Ordnungszahl (Rangplätze)",
+    "Maßzahlaspekt – Größen aneinanderlegen/abtrennen",
+    "Operatoraspekt – Handlung (z.B. Viermal schlafen)",
+    "Weitere Aspekte: Rechen‑, algebraischer, algorithmischer, Kodierungs‑ & relationaler Zahlaspekt"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Grundvorstellungen von Operationen",
+   "punkte": [
+    "Rechenzahlaspekt – Zahlen als Bausteine (3E+4E=7E)",
+    "Algebraischer Aspekt – Gesetze (36+17)+4",
+    "Algorithmischer Aspekt – Ziffernmanipulation (2Z‑2E=1Z+8E)",
+    "Kodierungs‑ & relationaler Zahlaspekt – Objekte (ISBN) & räumliche Anordnung"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Rechengesetze bei Addition und Subtraktion auf ℕ",
+   "punkte": [
+    "Kommutativgesetz: a+b=b+a (gilt nicht für Subtraktion)",
+    "Assoziativgesetz: a+(b+c)=(a+b)+c (gilt nicht für Subtraktion)",
+    "Distributivgesetz: a·(b+c)=a·b+a·c (gilt nicht für Subtraktion)",
+    "Beispiele: 5+4=4+5, 5-(4-2)≠(5-4)-2"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Überblick",
+   "punkte": [
+    "Rückblick V05: Fallbeispiel Lars",
+    "EIS‑Prinzip zur Darstellung mathematischer Begriffe",
+    "Grundvorstellungen der Addition",
+    "Grundvorstellungen der Subtraktion"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Zählstrategien: Addition",
+   "punkte": [
+    "3+6 – Vollständiges Auszählen",
+    "Weiterzählen vom ersten Summanden",
+    "Weiterzählen vom größeren Summanden (in größeren Schritten)",
+    "Dominante Lösungsmethode in Klasse 2"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Zählstrategien: Subtraktion",
+   "punkte": [
+    "Subtraktion als Abziehen (8‑5)",
+    "Minussprechweise (8‑5=___)",
+    "Subtraktion als Ergänzen (5+___=8)",
+    "Vorwärts‑ und Rückwärtszählen"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Zählstrategien: Chancen – Grenzen",
+   "punkte": [
+    "Chancen: Vorkenntnisse nutzen, anschaulich, erfolgreich",
+    "Grenzen: fehleranfällig, zeitaufwändig, Ergebnisvergessen, Zusammenhänge bleiben unerkannt"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Vom Zählen zum Rechnen: Ableitungsstrategien der Addition",
+   "punkte": [
+    "Tauschaufgabe (Kommutativgesetz)",
+    "Verdoppeln (6+6=12)",
+    "Fast‑Verdoppeln (6+7=13)",
+    "Kraft der Fünf (6+7=10+3)"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Der Zehnerübergang",
+   "punkte": [
+    "Schrittweise: 8+5=8+2+3=13",
+    "Gegensinniges Verändern: 9+6=10+5=15",
+    "Hilfsaufgabe: 9+6=10+6‑1",
+    "Kraft der Fünf: 7+8=10+5"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Übung: Rechenwege zur Addition",
+   "punkte": [
+    "Aufgaben auf mindestens zwei Wegen lösen (Zwanzigerfeld, Stellentafel)",
+    "Leitfragen: Zahlenbeziehungen nutzen, Bündelung, kindgerechte Darstellung"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Addition im Stellenwertsystem: Übertrag ist Bündeln",
+   "punkte": [
+    "Halbschriftlich: 40+20=60, 7+6=13, 60+13=73",
+    "Schriftlich: Übertrag = Bündelung, kein Ziffern‑Trick"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Take home messages",
+   "punkte": [
+    "Mathematische Begriffe über enaktive, ikonische, symbolische Ebenen verstehen",
+    "Grundvorstellungen = didaktisches Konstrukt für mentale Bilder",
+    "Strukturierung nach Situationsdynamik (statisch/dynamisch) & Mengenvergleich vs. -vereinigung",
+    "Operationsverständnis erfordert Handeln am Material + Nachdenken"
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Literatur",
+   "punkte": [
+    "Gaidoschik 2010; Hasemann & Gasteiger 2014; Hofe 1995; Jörissen & Schmidt‑Thieme 2015; Krauthausen 2018; Kuntze 2013; Padberg & Benz 2011; Padberg & Büchter 2015"
+   ]
+  }
+ ]
+}
