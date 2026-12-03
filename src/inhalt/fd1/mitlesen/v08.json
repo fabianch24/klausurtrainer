@@ -1,0 +1,28 @@
+{
+ "art": 2,
+ "folien": 22,
+ "erstellt": "2026-12-03",
+ "modell": "von Hand",
+ "teile": [
+  {"von": 1, "bis": 1, "titel": "Sitzung 8: Kinderliteratur und -medien in der Grundschule", "punkte": ["Prof. Dr. Mark-Oliver Carl, 2. Dezember 2026, Modul FD 1.1"]},
+  {"von": 2, "bis": 2, "titel": "Gliederung", "punkte": ["Fragen zu Spinner 2007, Was ist KJL? (Ewers 2012), Geschichte der KJL, Symbolsystem und Handlungssystem der KJL"]},
+  {"von": 3, "bis": 3, "titel": "Ihre Fragen zu Spinner (2007), kommentiert", "punkte": ["Spinner und Freudenberg vereinbar? Klar. Extremer: Bräuer 2020, Baum 2019; andere Seite: Boelmann et al. 2021 (BOLIVE), Schilcher/Pissarek 2013 (LILESTRA), Frederking et al. 2008 (LUK)", "Binnenstruktur der zehn Aspekte? Was und wie viel auf einmal adressieren? Welche Texte passen?", "Wie diagnostiziere ich den Lernstand, wie beurteile ich ohne trockene Analyse oder vorgegebene Deutungen?", "Wie fördere ich die Aspekte? Sitzungen im Januar"]},
+  {"von": 4, "bis": 4, "titel": "Was ist KJL? (Ewers 2012)", "punkte": ["**KJL** ist kein Genre", "**Faktische KJL**: was Kinder und Jugendliche tatsächlich lesen", "**Intentionale KJL**: was für Kinder und Jugendliche geeignet sei", "**Originäre KJL**: von KJL-Autor:innen für Kinder und Jugendliche geschrieben, von spezialisierten Verlagen verlegt, auf bestimmten Wegen vermarktet"]},
+  {"von": 5, "bis": 5, "titel": "Geschichte der Kinder- und Jugendliteratur", "punkte": ["Seit dem Mittelalter Kinderlieder, Kinderfabeln (Märchen: faktische, intentionale oder originäre KJL?)", "Intentionale KJL der Aufklärung und Kindheitsbilder, Romantik (Brüder Grimm), Genre-Ausdifferenzierung seit dem späten 19. Jh.", "Realistische KJL und autonome Kindheit (Kästner, Lindgren), kritische und antipädagogische KJL seit den 1970ern", "Gegenwart: **Serialisierung** der KJL in **Medienverbünden**"]},
+  {"von": 6, "bis": 6, "titel": "Serialisierung von KJL in Medienverbünden", "punkte": []},
+  {"von": 7, "bis": 7, "titel": "Systemtheoretischer Blick auf KJL (Ewers 2012)", "punkte": ["**Symbolsystem** KJL und **Handlungssystem** KJL"]},
+  {"von": 8, "bis": 8, "titel": "Symbolsystem KJL", "punkte": ["Oft **multimodal**", "Vielfältige und oft **hybridisierte Genres**", "Strukturell oft **Parallelismen und Oppositionen**", "Inhaltlich oft **Entwicklungsaufgaben der Kindheit** (aber: Vorstellungen von Kindheit wandeln sich!)"]},
+  {"von": 9, "bis": 10, "titel": "Multimodalität von KJL, am Beispiel Bilderbuch", "punkte": ["Sinnstiftende Dimensionen des Bilderbuchs nach **Staiger (2014)**", "Kontextuelle, paratextuelle, verbale, piktoriale Dimension", "Typographische, intermodale, narrative Dimension"]},
+  {"von": 11, "bis": 11, "titel": "Typen intermodaler Text-Bild-Relationen im Bilderbuch", "punkte": ["**Symmetrisch**, **komplementär**, **erweiternd**", "**Kontrapunktisch**, **kontradiktorisch / sylleptisch**"]},
+  {"von": 12, "bis": 12, "titel": "Symmetrische Text-Bild-Beziehung (Beispiel)", "punkte": []},
+  {"von": 13, "bis": 13, "titel": "Komplementäre Text-Bild-Beziehung (Beispiel)", "punkte": []},
+  {"von": 14, "bis": 14, "titel": "Erweiternde Text-Bild-Beziehung (Beispiel)", "punkte": []},
+  {"von": 15, "bis": 15, "titel": "Kontrapunktische Text-Bild-Beziehung (Beispiel)", "punkte": []},
+  {"von": 16, "bis": 16, "titel": "Kontradiktorische / Sylleptische Text-Bild-Beziehung (Beispiel)", "punkte": []},
+  {"von": 17, "bis": 17, "titel": "Genrehybridität in der KJL", "punkte": ["Frage: Beispiele kinderliterarischer Texte, die mehrere Genretraditionen vermischen?"]},
+  {"von": 18, "bis": 19, "titel": "Symbolsystem KJL (Wiederholung)", "punkte": ["Multimodal, hybridisierte Genres, Parallelismen und Oppositionen, Entwicklungsaufgaben der Kindheit"]},
+  {"von": 20, "bis": 20, "titel": "Handlungssystem KJL", "punkte": ["Autorschaft in der KJL vs. in anderen Subsystemen", "Distribution: spezialisierte Verlage (aber: all age); Rezeption: Freizeit vs. Schule; wie die KJL in die Schulen kam", "**Didaktische Funktionen nach Rosebrock (1997)**: thematisch-didaktisch, ästhetisch-didaktisch, leseanimatorisch-didaktisch"]},
+  {"von": 21, "bis": 21, "titel": "Lektüre zur nächsten Sitzung", "punkte": ["Nächste Sitzung: Kinder als selbst erzählerisch aktive Wesen, Erwerb von **Erzählkompetenz**", "Lesen: Becker, Tabea (2017): Erzählkompetenz. In: Mellmann (Hrsg.): Anthropologie des Erzählens, S. 335-345"]},
+  {"von": 22, "bis": 22, "titel": "Quellen", "punkte": ["Baum 2019, Boelmann/König 2021, Bräuer 2020, Ewers 2012, Frederking et al. 2008, Schilcher/Pissarek 2013, Staiger 2014"]}
+ ]
+}
