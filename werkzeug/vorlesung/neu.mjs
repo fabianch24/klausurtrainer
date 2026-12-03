@@ -630,6 +630,22 @@ async function auffrischen(K, d, kz, alt) {
   return { ...basis, neu: true, aufgefrischt: true, grund: "neue Fassung von Vorlesung " + alt.nr + " ins KI-Material" };
 }
 
+// ab 5.61: Das Google-Skript liest seit dem Umzug Drive › Claude › Studium. Die Dateien dort sind Kopien mit neuen Drive-Kennungen.
+// Bekanntes aus dem alten Ordner (gleicher Ort und Name, kein Fehler) gilt auch für die Kopie, damit nichts doppelt verarbeitet wird
+// und neue Vorlesungen nicht hinter alten Dateien warten. Gibt die Zahl der übernommenen Einträge zurück.
+export function uebernehmen(bekannt, dateien, jetzt = new Date()) {
+  const nachOrt = new Map();
+  for (const [id, e] of Object.entries(bekannt)) if (e && e.ort && e.name && e.ergebnis !== "fehler") nachOrt.set(e.ort + "/" + e.name, id);
+  let n = 0;
+  for (const d of dateien) {
+    const altId = bekannt[d.id] ? null : nachOrt.get(d.ort + "/" + d.name);
+    if (!altId || altId === d.id) continue;
+    bekannt[d.id] = { ...bekannt[altId], uebernommen: altId, zeit: jetzt.toISOString().slice(0, 16) };
+    n++;
+  }
+  return n;
+}
+
 export async function lauf(K) {
   const zustandPfad = path.join(K.wurzel, "vorlesungen", "verarbeitet.json");
   const zustand = fs.existsSync(zustandPfad) ? JSON.parse(fs.readFileSync(zustandPfad, "utf8")) : { dateien: {} };
@@ -639,6 +655,8 @@ export async function lauf(K) {
   const start = Date.now(), frist = (Number(K.env.VORLESUNG_MINUTEN) || 25) * 60000;
   let geaendert = false, ausgelastet = false; const kandidaten = [], bericht = [], neu = [];
   let frischZahl = 0;
+  const uebernommen = uebernehmen(zustand.dateien, dateien);
+  if (uebernommen) { geaendert = true; bericht.push(uebernommen + " Dateien aus dem alten Studium-Ordner übernommen"); }
   for (const d of dateien) {
     const kz = FAECHER[d.fach], alt = zustand.dateien[d.id], auchEinheit = !!kz && einheitTrotzNurKi(kz, d.name, module, alt);
     if (kz && frischZahl < 8 && neuerAlsVerarbeitet(d, alt)) { frischZahl++; kandidaten.push({ d, kz, nurKi: true, frisch: alt }); continue; } // höchstens 8 pro Lauf

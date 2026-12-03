@@ -219,5 +219,16 @@ const altEintrag = { ergebnis: "einheit", nr: 7, zeit: "2026-11-27T23:32" };
 ok(V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, altEintrag) && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-27T23:40Z") }, altEintrag)
   && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, { ergebnis: "fehler", nr: 7, zeit: "2026-11-27T23:32" }) && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, { ergebnis: "keine-vorlesung", zeit: "2026-11-27T23:32" }),
   "Neue Fassung: nur bei später geändertem Inhalt einer verarbeiteten Vorlesung");
+// ab 5.61: Kopien im neuen Studium-Ordner übernehmen den Stand der alten Datei (gleicher Ort und Name), Fehler nicht
+{
+  const bekannt = { alt1: { name: "07. Vorlesung – X.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen", ergebnis: "einheit", nr: 7, dateien: ["src/inhalt/fd1/v07.json"], zeit: "2026-11-20T10:00" },
+    alt2: { name: "Kaputt.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen", ergebnis: "fehler", versuche: 3 } };
+  const neuD = [{ id: "neu1", name: "07. Vorlesung – X.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen" }, { id: "neu2", name: "Kaputt.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen" },
+    { id: "neu3", name: "08. Vorlesung – Y.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen" }, { id: "alt1", name: "07. Vorlesung – X.pdf", ort: "FD1 Literaturdidaktik/Vorlesungen" }];
+  const zahl = V.uebernehmen(bekannt, neuD, new Date("2026-12-03T12:00Z"));
+  ok(zahl === 1 && bekannt.neu1.ergebnis === "einheit" && bekannt.neu1.nr === 7 && bekannt.neu1.dateien[0] === "src/inhalt/fd1/v07.json" && bekannt.neu1.uebernommen === "alt1"
+    && bekannt.neu1.zeit === "2026-12-03T12:00" && !bekannt.neu2 && !bekannt.neu3 && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-27T23:46Z") }, bekannt.neu1),
+    "Umzug: Kopie übernimmt den Stand, Fehler und neue Dateien nicht, keine unnötige Auffrischung");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

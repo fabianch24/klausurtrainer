@@ -72,7 +72,7 @@ Object.assign(ctx, {
     Labels: { get: () => ({ threadsUnread: 3 }) } } },
   Utilities: { ...ctx.Utilities, formatDate: (d) => d.toISOString().slice(0, 10) },
 });
-ctx.DriveApp = { getFolderById: (id) => id === "1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX" ? ordner(id, "Eingang", [datei("alt.pdf", 30)], [ordner("o2", "FD1 Literaturdidaktik", [datei("Folien zur Sitzung 06.pdf", 1)])])
+ctx.DriveApp = { getFolderById: (id) => id === "1q_pwTVZUmea5JOUlnqjB3GjuBarsptP0" ? ordner(id, "Eingang", [datei("alt.pdf", 30)], [ordner("o2", "FD1 Literaturdidaktik", [datei("Folien zur Sitzung 06.pdf", 1)])])
     : ordner(id, "Studium", [], [ordner("ordner-fd1", "FD1 Literaturdidaktik", [])]),
   searchFiles: (q) => { ctx.__suche = q; return /Abgabeaufgabe/.test(q) ? iter([datei("Abgabeaufgabe 3 – Literarisches Lernziel.pdf", 2), datei("Fabian_Chudzik_Aufgabe4.docx", 1)]) : iter([datei("Folien zur Sitzung 05.pdf", 3)]); } };
 const post = (body) => JSON.parse(vm.runInContext("doPost(" + JSON.stringify({ postData: { contents: JSON.stringify(body) } }) + ")", ctx));
@@ -180,12 +180,12 @@ const wOrdner = (id, name) => { const o = { id, name, dateien: [], unter: [], el
 const wDatei = (id, name, ordner) => { const d = { getId: () => id, getName: () => name, getSize: () => 2000, getLastUpdated: () => new Date(2026, 10, 1), getDateCreated: () => new Date(2026, 10, 1),
   getParents: () => iterW([ordner]), getBlob: () => ({ getBytes: () => Array.from(Buffer.from("inhalt " + id)) }) }; ordner.dateien.push(d); return d; };
 const haengen = (eltern, kind) => { kind.eltern = eltern; eltern.unter.push(kind); return kind; };
-const studium = wOrdner("18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV", "Studium"), ablage = wOrdner("root", "Meine Ablage");
+const studium = wOrdner("1Z6QUsfRmTVTIMIainfmDcilwD9VnfObe", "Studium"), ablage = wOrdner("root", "Meine Ablage");
 const eingang = haengen(studium, wOrdner("e1", "Eingang")), fd1 = haengen(eingang, wOrdner("e2", "FD1 Literaturdidaktik"));
 const claude = haengen(studium, wOrdner("c1", "Claude")), quiz = haengen(claude, wOrdner("c2", "Quiz-App")), hinweise = haengen(claude, wOrdner("c3", "Abgabe-Hinweise"));
 const dateienW = { lit: wDatei("lit-standke-2022", "Standke 2022.pdf", fd1), plan: wDatei("quiz-bauplan-0001", "Bauplan.md", quiz), hin: wDatei("hinweis-abgabe-2", "Abgabe 2 – Hinweise.docx", hinweise),
   bild: wDatei("foto-0000000001", "Foto.jpg", fd1), privat: wDatei("privat-0000000001", "Steuer.pdf", ablage) };
-ctx.DriveApp = { getFolderById: (id) => (id === studium.id ? studium : id === "1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX" ? eingang : wOrdner(id, "?")),
+ctx.DriveApp = { getFolderById: (id) => (id === studium.id ? studium : id === "1q_pwTVZUmea5JOUlnqjB3GjuBarsptP0" ? eingang : wOrdner(id, "?")),
   getFileById: (id) => { const d = Object.values(dateienW).find((x) => x.getId() === id); if (!d) throw new Error("nicht gefunden"); return d; } };
 const gh = (body) => post({ ...body, token: token(GUT) });
 const alleW = gh({ was: "alle" });

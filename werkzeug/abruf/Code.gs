@@ -9,8 +9,10 @@
 // Lernpfad: Die Web-App dieses Skripts (doPost) nennt GitHub die Vorlesungsfolien in den Fachordnern und gibt sie heraus.
 // Zugang ohne gemeinsames Geheimnis: nur mit dem signierten Ausweis (OIDC-Token) des Lernpfad-Workflows aus Fabians Repository.
 var MOODLE = 'https://moodle.studiumdigitale.uni-frankfurt.de/moodle';
-var EINGANG = '1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX'; // Drive › Computer › Studium › Eingang
-var STUDIUM = '18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV'; // Drive › Computer › Studium
+// Ab 5.61 (03.12.2026): Seit 27.11. spiegelt der PC Dokumente\Claude nach Drive › Computer › Claude. Der alte Sync-Ordner „Studium“
+// (18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV, Eingang 1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX) bekommt nichts Neues mehr und wird nicht mehr gelesen.
+var EINGANG = '1q_pwTVZUmea5JOUlnqjB3GjuBarsptP0'; // Drive › Computer › Claude › Studium › Claude › Eingang (am PC Dokumente\Claude\Studium\Claude\Eingang)
+var STUDIUM = '1Z6QUsfRmTVTIMIainfmDcilwD9VnfObe'; // Drive › Computer › Claude › Studium (am PC Dokumente\Claude\Studium)
 var LERNPFAD_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik', 'FW1 Sprachwissenschaft', 'G1 Arithmetik']; // Fachordner für die Lernpfad-Automatik (G1 nur fürs KI-Material)
 var GRENZE = 45 * 1024 * 1024, NEU_TAGE = 10, LAUFZEIT = 5 * 60 * 1000;
 var FAECHER = [[/Sb ?1\b|Studienbaustein ?1\b/i, 'BW-A Sb1'], [/Sb ?2\b|Studienbaustein ?2\b/i, 'BW-A Sb2'], [/Literaturdidaktik|Lese- und Literatur/i, 'FD1 Literaturdidaktik'],
@@ -128,7 +130,7 @@ function lauf_() {
     if (Date.now() - t0 > LAUFZEIT) { meldungen.push('Zeit um, ' + (offen.length - j) + ' Dateien kommen beim nächsten Lauf'); break; }
     if (d2.groesse > GRENZE) { zeilen.push(zeile_(d2, 'zu groß, bitte selbst laden', d2.web || '')); continue; }
     try {
-      var blob = d2.laden(), datei = d2.ersetzt ? ersetzen_(d2.ersetzt, blob) : null;
+      var blob = d2.laden(), datei = d2.ersetzt ? ersetzen_(imStudium_(d2.ersetzt), blob) : null;
       if (datei) { zeilen.push(zeile_(d2, 'neue Fassung', datei.getUrl())); neuer.push({ name: datei.getName(), fach: d2.fach, zeit: new Date().toISOString(), url: datei.getUrl() }); }
       else { datei = ablegen_(d2.fach, d2.ordner, d2.name, blob); zeilen.push(zeile_(d2, 'neu im Eingang', datei.getUrl())); neu.push(d2); }
       if (zeilen.length >= 10) schreiben();
@@ -164,9 +166,15 @@ function stabil_(blatt) {
   });
   return aus;
 }
+// Ab 5.61: Die Tabelle merkt sich Dateien aus dem alten Studium-Ordner. Liegt die gemerkte Datei nicht im aktuellen Studium-Ordner,
+// gilt die gleichnamige Kopie dort (Name oder ursprünglicher Name). Gibt es keine, null: Die neue Fassung kommt dann in den Eingang.
+function imStudium_(id) {
+  try { var f = DriveApp.getFileById(id); return imOrdner_(f, STUDIUM) ? id : olatOriginal_(f.getName(), id); } catch (e) { return null; }
+}
 // Inhalt einer vorhandenen Drive-Datei ersetzen (Drive hebt die alte Fassung auf). null, wenn sie fehlt oder im Papierkorb liegt.
 function ersetzen_(id, blob) {
   var f;
+  if (!id) return null;
   try { f = DriveApp.getFileById(id); if (f.isTrashed()) return null; } catch (e) { return null; }
   var r = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files/' + encodeURIComponent(id) + '?uploadType=media', { method: 'patch',
     contentType: blob.getContentType() || 'application/octet-stream', payload: blob.getBytes(), headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
@@ -334,12 +342,12 @@ function suche_(q) {
 }
 // Ordner unter Studium mit ihrem Pfad, sechs Stunden zwischengespeichert
 function studiumOrdner_() {
-  var c = CacheService.getScriptCache(), roh = c.get('studium-ordner');
+  var c = CacheService.getScriptCache(), roh = c.get('studium-ordner-2'); // -2 ab 5.61: neuer Studium-Ordner
   if (roh) return JSON.parse(roh);
   var aus = {};
   var lauf = function (o, pfad, tiefe) { aus[o.getId()] = pfad; if (tiefe >= 4) return; var it = o.getFolders(); while (it.hasNext()) { var u = it.next(); lauf(u, pfad + ' › ' + u.getName(), tiefe + 1); } };
   lauf(DriveApp.getFolderById(STUDIUM), 'Studium', 0);
-  var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner', s, 21600);
+  var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner-2', s, 21600);
   return aus;
 }
 /* ---------- Stundenplan (ab 5.40) ----------
