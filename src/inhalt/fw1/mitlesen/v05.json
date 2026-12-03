@@ -1,0 +1,404 @@
+{
+ "quelle": "b6b1f64e9502735e",
+ "art": 2,
+ "folien": 41,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "**Viktor Köhlich**",
+    "koehlich@em.uni-frankfurt.de",
+    "Sitzung 5: **Graphematik**",
+    "09.11.**2026**/11.11.**2026**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "1 Rückblick – 2 **Graphematik** und **Orthographie** – 3 Schriftsysteme – 4 **Graph** und **Graphem**",
+    "**Grapheme**, **Allographen**, **Vokale**",
+    "5 Schreibprinzipien",
+    "6 Ausblick"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Artikulatorische Phonetik",
+    "Phonologie",
+    "Grundsätzliches zur Artikulation von Sprachlauten, **IPA**",
+    "**Phon**, **Phonem**, **Allophon**, **Phonologische Prozesse**, **Silbe**, **Sonorität**"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Wiederholung",
+   "punkte": [
+    "Aus welchen Bestandteilen besteht eine **Silbe**?",
+    "Was ist die **Sonoritätshierarchie** und welchem Zweck dient sie?"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Aufgabe I",
+   "punkte": [
+    "Stellen Sie die **Silbenstruktur** für die Wörter Bus, Beet, Bett, grau, Anfang dar."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Silbenaufgaben – Bus; Beet",
+   "punkte": [
+    "σ Ansatz Reim b **Nukleus** **Koda** u s",
+    "σ Ansatz Reim b **Nukleus** **Koda** e : t 7 / 50"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Silbenaufgaben – Bett; grau",
+   "punkte": [
+    "σ Ansatz Reim b **Nukleus** **Koda** E t",
+    "σ Ansatz Reim g K **Nukleus** **Koda** a u 8 / 50"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Silbenaufgaben – Anfang",
+   "punkte": [
+    "σ σ Ansatz Reim Ansatz Reim ? **Nukleus** **Koda** f **Nukleus** **Koda** a n a N"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Aufgabe II",
+   "punkte": [
+    "Mögliche deutsche Wörter: Tumpf, Pfimp",
+    "Unmögliche: *Bmakf, *Fpim, *Kanl",
+    "Begründung: **Sonoritätshierarchie** muss beachtet werden!"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Heute",
+   "punkte": [
+    "Sprache und Schrift, **Graphematik**",
+    "Grundlage: Kapitel 3 (**Graphematik**) in **Pittner, Karin (2025)**: Einführung in die germanistische Linguistik, Bielefeld: WBF, 3. Auflage, S. 51‑64"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Graphematik vs Orthographie",
+   "punkte": [
+    "**Graphematik**: Schriftsystem mit eigenen, spontan innerhalb einer Sprachgemeinschaft entstandenen Regularitäten",
+    "**Orthographie**: „richtiges Schreiben“, durch Institution normierte Schrift, in amtlichen Regelwerken festgelegt"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Dependenzhypothese",
+   "punkte": [
+    "Abhängigkeit von der Lautsprache – Schrift ist ein sekundäres System, das auf Lautsprache basiert (Primat des Mündlichen)",
+    "Viele Sprachgemeinschaften ohne eigene Schrift; kompetenter Sprecher kann Schrift nicht beherrschen",
+    "Meist enge Bezüge zwischen Lautsprache und Schrift; Schrift dient der Abbildung der Lautsprache",
+    "Umgekehrt kann man nicht kompetenter Schreiber sein, ohne andere Sprachkomponenten (inkl. Phonologie) zu beherrschen"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Autonomie der Graphematik",
+   "punkte": [
+    "Schrift entwickelt eigene Gesetzmäßigkeiten, unabhängig von der Lautsprache",
+    "Beispiele: Großschreibung von Satzanfängen oder Nomen im Deutschen",
+    "Beispiele: Akronyme (Abkürzungen) – Aussprache oft nach Schrift (Buchstabennamen) – ARD, ZDF, C&A"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Interdependenz",
+   "punkte": [
+    "Gegenseitige Abhängigkeit von Laut‑ und Schriftsprache",
+    "Zitat: „synchrone Dominanz der gesprochenen über die geschriebene Sprachform“ (**Glück 2010**: 299)"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Schriftsysteme",
+   "punkte": [
+    "Quelle: Wikipedia – https://de.wikipedia.org/wiki/Keilschrift"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Logographisch vs phonographisch",
+   "punkte": [
+    "**Logogramme**: Konzepte durch Bilder repräsentiert, kein Bezug zur Lautebene (z.B. Hieroglyphen, chinesische/japanische Zeichen – 一、二、三、四、五; ergänzend & + @ ×)",
+    "**Phonogramme**: Bezug zur Lautung, Silbenschriften (z.B. Vai) und Alphabetschriften"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Silbenschrift – Beispiel Vai",
+   "punkte": [
+    "Vai (Niger‑Kongo; Liberia)",
+    "Quelle: Wikipedia – https://de.wikipedia.org/wiki/Vai-Schrift 20 / 50"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Silbenschrift – Japanisch",
+   "punkte": []
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Alphabetschriften",
+   "punkte": [
+    "Alphabet‑ oder **Segmente**chriften – Beispiele: phönizisch („Mutter“ der Alphabetschriften), griechisch, kyrillisch, lateinisch, hebraisch, arabisch, georgisch, mongolisch …",
+    "Enger Bezug zwischen Laut und Buchstabe"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Alphabetschriften: flache vs tiefe Systeme",
+   "punkte": [
+    "Flache Systeme: sehr enger Bezug zwischen Laut und Buchstabe – Beispiele: Türkisch, Finnisch, Georgisch …",
+    "Tiefe Systeme: unregelmäßige Beziehung zwischen Laut und Buchstabe – Beispiele: Französisch, Englisch"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Alphabetschriften: Historische Tiefe",
+   "punkte": [
+    "Früher flache Systeme wurden normiert über Dialektgrenzen hinweg → Standardisierung",
+    "Norm gilt lange, spätere Lautwandelprozesse werden nicht übernommen → Diskrepanz zwischen Lautung und Schreibung"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Graph und Graphem",
+   "punkte": [
+    "Paralleles Verhältnis wie Phon ↔ Phonem in Phonologie/Phonetik",
+    "**Graph** entspricht einem Buchstaben (z.B. a, f, p, x …)",
+    "**Graphem** entspricht einer Graphem‑Einheit (z.B. <a>, <f>, <sch>, <ch>, <p>, <x> …) – kann **Digraphe** (<ch>) oder **Trigraphe** (<sch>) sein"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Graphem",
+   "punkte": [
+    "**Grapheme** sind die schriftliche Entsprechung zu **Phonemen**, dargestellt in spitzen Klammern",
+    "Wie **Phoneme** sind **Grapheme** kleinste bedeutungsunterscheidende Einheiten der Schriftsprache",
+    "Nachweis durch **Minimalpaare**: <kippen> – <wippen>, <kippen> – <kappen>, <kippen> – <kippel>"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Graphem und Phonem",
+   "punkte": [
+    "/a:/ ↔ <a> (Wal), <aa> (Saal), <ah> (kahl)",
+    "/a/ ↔ <a> (matt)",
+    "/e:/ ↔ <e> (Met), <ee> (Beet), <eh> (Wehr)"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Allographen",
+   "punkte": [
+    "Austausch von Graphen/Buchstaben führt nicht immer zu neuer Bedeutung (z.B. <kühl> – <kuehl>, <draußen> – <draussen> – <drauszen>).",
+    "Orthographisch zweifelhafte Schreibweisen sind in manchen Kontexten (z.B. Kreuzworträtsel) angebracht.",
+    "Sie sind verschiedene Realisierungsvarianten eines Graphems und werden **Allographen** genannt.",
+    "Großbuchstaben (Majuskeln) gelten als **Allographen**, sind kontextuell vorhersagbar und brauchen keine extra Auflistung bei bekannter Zuordnung zu Kleinbuchstaben (Minuskel)."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Grapheme des Deutschen",
+   "punkte": [
+    "Auflistung der deutschen **Grapheme**: <a> <b> <c> <d> <e> <f> <g> <h> <i> <j> <k> <l> <m> <n> <o> <p> <r> <s> <t> <u> <v> <w> <x> <y> <z> <ä> <ö> <ü> <ß> <qu> <ch> <sch>.",
+    "<c> und <y> nur in Fremdwörtern; <x> sehr selten."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Vokalschreibung",
+   "punkte": [
+    "Über 20 Vokalphoneme, aber nur 8 Vokalbuchstaben.",
+    "Vokalgespanntheit wird in der Schrift kaum abgebildet.",
+    "Kurz‑ und Langvokal werden nicht nur über den Vokal, sondern über den Kontext markiert; Langvokale ggf. mit Dehnungzeichen, Kurzvokale durch Doppelkonsonanz."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Schärfung – Doppelkonsonanz",
+   "punkte": [
+    "Schärfungsschreibung (Schreibgeminaten) markiert den vorangehenden Vokal als kurz/ungespannt.",
+    "Fast alle Konsonanten: <p>, <b>, <m>, <t>, <d>, <n>, <s>, <l>, <r>, <f>, <g>.",
+    "Ausnahmen: <h> (*Ehhe), <ch> (*Bechcher), <sch> (*waschschen), *kk → <ck>, *zz → <tz> (Ausnahmen: Pizza, Skizze)."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Quantitätsbasierter Ansatz",
+   "punkte": [
+    "Doppelkonsonanz markiert den betonten Vokal; ein einzelner nachfolgender Konsonant → langer Vokal, mehrere → kurzer Vokal.",
+    "Ausnahmen: Lehn‑/Fremdwörter (Job, Chip, Gag …) und Funktionswörter (ab, mit, das …)."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Silbenbasierter Ansatz",
+   "punkte": [
+    "Doppelkonsonanz markiert ambisilbische Konsonanten und damit die Vokalposition in der Silbenstruktur.",
+    "Beispiel: [kIpe] – <kippe>; <p> ist Silbengelenk, Ansatz der zweiten Silbe und Koda der ersten Silbe.",
+    "Prinzip der Ansatzmaximierung; Reim einer betonten Silbe darf nicht nur durch Kurzvokal besetzt sein."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Dehnung",
+   "punkte": [
+    "Dehnung ergänzt Schärfung und kann durch Vokalverdoppelung oder Dehnungszeichen realisiert werden.",
+    "Vokalverdoppelung: <aa> (Saat, Waage, Paar, Aal), <ee> (Beet, Fee, Allee, Meer, Schnee), <oo> (Boot, Moor, doof, Zoo); weitere *ii, *uu, *ää, *öö, *üü.",
+    "Dehnungszeichen: <h> (Naht, Reh, ihr, Mohn, Kuhle, Möhre, kühl), <e> (Sieb, Lied, hier), <eh> (Vieh, stiehlt)."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Übungen",
+   "punkte": [
+    "Baum → <b> <a> <u> <m>.",
+    "Esel → <e> <s> <e> <l>.",
+    "schief → <sch> <i> <e> <f>."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Schreibprinzipien",
+   "punkte": [
+    "Schrift entspricht Lautsprache unterschiedlich; Alphabetschrift folgt **phonographisches Prinzip** (Lautung anzeigen).",
+    "Gegenprinzipien: **morphologisches Prinzip** (ähnliche Schreibweise verwandter Wörter), **etymologisches Prinzip** (Wortherkunft erkennbar), **ästhetisches Prinzip** (Einheitlichkeit).",
+    "Diese Prinzipien können zu Konflikten führen."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Phonologische Schreibung",
+   "punkte": [
+    "Idealfall der Alphabetschrift: 1:1 Beziehung zwischen Lautung und Schreibung („Schreib wie Du sprichst!“).",
+    "Nie erreicht, weil andere Prinzipien entgegenstehen.",
+    "Normproblem: Schrift konservativ, fixiert Gedanken über Jahrhunderte; Sprachwandel in Phonologie wird nicht übertragen → Diskrepanzen zwischen Lautung und Schrift."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Morphologisches Prinzip",
+   "punkte": [
+    "Ziel des **morphologischen Prinzips**: gleiche Schreibweise für verschiedene Vorkommen eines Wortes („Schemakonstanz“).",
+    "Führt zu unterschiedlichen Schreibweisen durch Auslautverhärtung: Kind – Kinder, [kInt] ∼ [kInd5], <*kint> ∼ <*kinda>, <kind> ∼ <kinder>.",
+    "Im Mittelhochdeutschen wurde Auslautverhärtung noch schriftlich dargestellt (z.B. Tag als <tac>, Tage als <tage>)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Etymologisches Prinzip",
+   "punkte": [
+    "Bei Entlehnungen aus Prestigefremdsprachen wird Originalschreibung übernommen (z.B. Philosophie, Phänotyp, Kalligraphie).",
+    "Je länger/häufiger ein Wort benutzt wird, desto stärker die Schreibung angepasst.",
+    "In anderen Fällen völlige Anpassung (engl. cakes → dt. Keks).",
+    "**Etymologisches Prinzip** führt zu vielen Zweifel­fällen."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Ästhetisches Prinzip",
+   "punkte": [
+    "**Ästhetisches Prinzip** ist Triebfeder für Rechtschreibreformen und erzeugt Zweifel‑ und Konfliktfälle (z.B. Kalligraphie vs Kalligrafie, Fotografie vs Photographie).",
+    "Mischformen innerhalb eines Wortes werden vermieden (Photografie vs Fotographie).",
+    "Vor letzter Reform: Schifffahrtneu mit nur zwei <f> geschrieben (Schiffahrtalt)."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Weitere Prinzipien",
+   "punkte": [
+    "Schrift bezieht sich auf Wortarten und Funktionen (syntaktisches Prinzip).",
+    "Großschreibung kennzeichnet Substantive und erstes Wort im Satz.",
+    "Zusammen‑ und Getrenntschreibung (Beispiele).",
+    "Anredepronomina (Sie, Ihnen …) großgeschrieben (pragmatisches Prinzip)."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Was Sie bis hierhin gelernt haben sollten",
+   "punkte": [
+    "Begriffe: Phon, Phonem, Allophon, Graphem, Allograph.",
+    "Darstellung: Phone in eckigen Klammern, Grapheme in spitzen Klammern, Phoneme in Schrägstrichen.",
+    "IPA (mindestens passives Verstehen).",
+    "Realisationen von Konsonanten und Vokalen, phonologische Prozesse, Silbe, Sonorität, Verhältnis Sprache‑Schrift, Schreibprinzipien."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Ausblick",
+   "punkte": [
+    "Nächste Sitzungen: Morphologie (Wörter und Wortbildung).",
+    "Wiederholen der bisherigen Themen.",
+    "Bearbeiten der folgenden Aufgaben."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Wie viele Grapheme hat das Wort „Woche“?",
+    "Welches Prinzip erklärt, dass „Hemd“ nicht *Hemt geschrieben wird?",
+    "Welche Prinzipien sind bei Übertragung des englischen Plurals „parties“ ins Deutsche relevant?"
+   ]
+  }
+ ]
+}

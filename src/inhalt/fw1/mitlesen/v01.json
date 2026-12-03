@@ -1,0 +1,502 @@
+{
+ "quelle": "ec6e997f7f9e078a",
+ "art": 2,
+ "folien": 51,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "**Viktor Köhlich** / **Yvonne Portele**",
+    "**koehlich@em.uni-frankfurt.de** / **portele@lingua.uni-frankfurt.de**",
+    "Sitzung 1, **12.10.2026**/**14.10.2026**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Inhalt",
+   "punkte": [
+    "1 Allgemeines",
+    "2 Sprache",
+    "3 Linguistik als Disziplin",
+    "4 Ausblick"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Unsere Daten – Viktor Köhlich",
+   "punkte": [
+    "Institut für Linguistik, Johann Wolfgang Goethe-Universität",
+    "**koehlich@em.uni-frankfurt.de**",
+    "IG 4.312",
+    "Sprechstunde: Mittwoch 16:00-17:00 Uhr (bitte über Olat eintragen)"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Unsere Daten – Yvonne Portele",
+   "punkte": [
+    "Institut für Linguistik, Johann Wolfgang Goethe-Universität",
+    "**portele@lingua.uni-frankfurt.de**",
+    "IG 4.318",
+    "offene Sprechstunde: Mittwoch 11:00-12:00 Uhr"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Herzlich Willkommen! – Räume und Zeiten",
+   "punkte": [
+    "Einsemestrige Einführung in die Sprachwissenschaft, für Lehramt Germanistik ab **PO 2023** sowie im Bachelor Germanistik ab **PO 2025**",
+    "Vorlesungstermine: Mo 10-12 H12, Mo 12-14 H12, Mi 08-10 H III",
+    "Umfang: 1 Semester",
+    "Leistungsnachweis: Anwesenheit, Klausur am Ende"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Tutorium",
+   "punkte": [
+    "Verpflichtendes Tutorium für Bachelor Germanistik",
+    "Donnerstag 10-12 in SH 2.106 (Westend)",
+    "Startet in Semesterwoche 2"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Zielsetzung",
+   "punkte": [
+    "Überblick über zentrale Teildisziplinen der Sprachwissenschaft",
+    "Erlernen der Fachsprache zur Beschreibung sprachlicher Phänomene",
+    "Methoden zur Analyse linguistischer Phänomene und Anwendung",
+    "Überprüfung eigener Überzeugungen zu Sprache und Muttersprache, größtenteils Deutsch"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Stellung im Studium",
+   "punkte": [
+    "Grundlage (Basismodul) für weiterführende Kurse in germanistischer Linguistik",
+    "Grundlage für Didaktik der Deutschen Sprache",
+    "Grundlage für allgemeine Sprachwissenschaft"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Mit wem habe ich es zu tun?",
+   "punkte": [
+    "Studiengang: Lehramt Deutsch, BA Germanistik",
+    "Studienziel/Fachsemester: Lehramt Primarstufe (L1): Kurzfach / Langfach L2, L3, L5",
+    "Weitere: Wirtschaftspädagogik, Muttersprachen, Deutsch, andere?"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Vorläufiger Ablauf (Oktober/November)",
+   "punkte": [
+    "12.10./15.10.: Organisation/Einführung",
+    "19.10./21.10.: Phonetik",
+    "26.10.–04.11.: Phonologie",
+    "09.11.–16.12.: Graphematik, Morphologie, Syntax, Wiederholung"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Vorläufiger Ablauf (Januar/Februar)",
+   "punkte": [
+    "11.01./13.01.2027: Semantik",
+    "18.01./20.01.: Semantik",
+    "25.01./27.01.: Pragmatik",
+    "01.02.–10.02.: Puffer, Übungen, Klausurvorbereitung"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Ablauf",
+   "punkte": [
+    "Vermittlung des notwendigen Wissens in der Vorlesung",
+    "Folien auf Olat (Kurs beitreten)",
+    "Kleinere Hausaufgaben zur Anwendung und Nachbereitung",
+    "Jede Sitzung beinhaltet Wiederholung; schriftliche Klausur (mehrheitlich Multiple Choice) am Semesterende"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Klausur",
+   "punkte": [
+    "Klausur: Mittwoch, **17.02.2027**, 14-16 Uhr, Hörsaaltrakt H V + H VI",
+    "Wiederholungsklausur: Mittwoch, **24.03.2027**, IG 1.741b (IG Farben, Campus Westend)",
+    "Bei mehreren Klausuren am Tag kann Wiederholungstermin in eine Klausur wahrgenommen werden (Antrag ans Prüfungsamt)"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Spielregeln",
+   "punkte": [
+    "Bitte keine Mails bei Fehlzeiten etc.",
+    "Fragen nach Sitzung oder in Sprechstunde",
+    "Eintragen im Olat‑Kurs",
+    "Aufmerksamkeit, aktive Mitarbeit, Fragen stellen"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Hilfestellungen",
+   "punkte": [
+    "Universität bietet zahlreiche Hilfestellungen für verschiedene Bedürfnisse",
+    "Siehe Foliensatz des Büros für Chancengerechtigkeit"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Nachteilsausgleich",
+   "punkte": [
+    "Bei eingeschränkter Teilnahme an Klausur Antrag beim Prüfungsamt stellen"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Fragen",
+   "punkte": []
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Einführende Literatur / Lexika",
+   "punkte": [
+    "Busch & Stenschke (**2018**): Germanistische Linguistik, 4. Aufl., Tübingen: Narr",
+    "Bußmann (**2008**): Lexikon der Sprachwissenschaft, Stuttgart: Kröner",
+    "Drügh et al. (**2012**): Germanistik – Sprachwissenschaft – Literaturwissenschaft – Schlüsselkompetenzen, Stuttgart: Metzler",
+    "Meibauer et al. (**2015**): Einführung in die germanistische Linguistik, 3. Aufl., Stuttgart: Metzler"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Folien",
+   "punkte": [
+    "Folien basieren auf Material von Gerrit Kentner"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Was ist Sprache?",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Was ist Sprache? – Definition",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Was ist Sprache? – Bedeutungsvarianten",
+   "punkte": [
+    "‘läuft bei Dir’ – Redewendung aus Jugendsprache; Unfall → Sprache verloren – neurophysiologische Basis; ‘die Sprache verschlagen’ – emotionale Situation; Sprache unterscheidet Mensch von Tier – genetische Veranlagung",
+    "Sprache der Blumen – metaphorisch; Französisch als Fremdsprache gewählt – Einzelsprache; Programmiersprachen – künstliches Zeichensystem; Goethes Sprache – stilistischer Aspekt"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Was ist Sprache? – Weitere Bedeutungsvarianten",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Was ist Sprache? – Saussure",
+   "punkte": [
+    "Langue: einzelsprachlich ausgeprägtes System von Zeichen und Kombinationsregeln (Grammatik)",
+    "Parole: individuelle Rede, konkreter Sprechvorgang",
+    "Faculté de langage: genetisch vorgegebene, neurophysiologische Fähigkeit, kognitive und kommunikative Prozesse mittels Sprache zu steuern"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Was ist Sprache? – Anzahl der Sprachen",
+   "punkte": [
+    "Keine Einigkeit, meist 4000–5000; Ethnologue listet 7170 (inkl. tote)",
+    "Tendenz abnehmend, viele Sprachen vom Aussterben bedroht",
+    "Dokumentation neuer, unerforschter Sprachen (Amazonas, Zentralafrika, Neuguinea)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Was ist Sprache? – Sprache oder Dialekt",
+   "punkte": [
+    "Konflikte, wenn Kriterien nationale Identität und gegenseitige Verständlichkeit nicht zusammenfallen",
+    "Beispiel: Chinesisch als eine Sprache, obwohl hunderte Dialekte, teilweise unverstehbar"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Was ist/macht die Linguistik/Sprachwissenschaft?",
+   "punkte": [
+    "Untersuchungsgegenstand: natürliche menschliche Sprache",
+    "Ziel: Phänomene in allen Sprachen erklären (z.B. Deutsch, Englisch, Yoruba…)",
+    "Fragen: Wie sieht die Grammatik einer Einzelsprache aus? Welche Theorie liefert beste Vorhersagen?",
+    "Was unterscheidet einzelne Sprachen und was haben sie gemeinsam?"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Linguistik – Natur‑ oder Geisteswissenschaft?",
+   "punkte": [
+    "Linguistik = Humanwissenschaft, kann natur‑ oder geisteswissenschaftlich sein",
+    "Naturwissenschaftlicher Teil: falsifizierbare Hypothesen, systematische Datenerhebung",
+    "Geisteswissenschaftlicher Teil: Beschreibung sprachlicher Phänomene, Funktion in Kultur/Kontext",
+    "Universitäten ordnen häufig zu den Geisteswissenschaften"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Herangehensweisen an die Sprachwissenschaft",
+   "punkte": [
+    "**Generative Linguistik** (Verknüpfung mit Psychologie, **Kognitionswissenschaft**)",
+    "Sprache in Kommunikationswissenschaft, **Soziolinguistik**, Historische Linguistik, Angewandte Linguistik"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Generative Linguistik – zentrale Fragen",
+   "punkte": [
+    "Wie ist sprachliches Wissen im Gehirn/Geist repräsentiert und wie kommt es dahin?",
+    "Fokus auf mentale Repräsentationen und deren Erwerb",
+    "Antworten müssen **Kreativität**, **Systemcharakter** und **Lernbarkeit** der Sprache berücksichtigen"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Generative Linguistik – Kreativität & System",
+   "punkte": [
+    "Kreativität: unendliche Anzahl möglicher Sätze, aber mit formalen Grenzen",
+    "Frage nach den Grenzen der Kreativität für den menschlichen Geist",
+    "Systemcharakter: Sprache als Regel‑System"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Kreativität – Beispiele",
+   "punkte": [
+    "a) Maria hat einen Apfel gegessen; b) 5487 Äpfel; c) x Äpfel (x∈{0…∞})",
+    "Relativsatzkette: Der Hund, der die Maus, die die Katze …"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Kreativität – Wortschöpfung",
+   "punkte": [
+    "Fähigkeit neue Wörter zu erfinden (simsen, darthvadern, chatgpten, kirschgrün)",
+    "Grenzen: Unaussprechlichkeit (z.B. Präsens von „Der Dirigent hat die Oper uraufgeführt“)"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Systemcharakter der Sprache",
+   "punkte": [
+    "Sprache als komplexes Regelsystem (Grammatik)",
+    "Grammatik besteht aus Subsystemen mit eigenen Regeln",
+    "Grammatik = implizites Wissen (Sprachkompetenz)",
+    "Ziel: das regelhafte Wissen erforschen"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Lernbarkeit – Muttersprache vs. Fremdsprache",
+   "punkte": [
+    "Muttersprache wird mühelos erlernt, Fremdsprache oft schwieriger",
+    "Kinder erwerben das komplexe System in 3‑5 Lebensjahren",
+    "Verbindung zur **Kognitionswissenschaft**"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Lernbarkeit – System statt Memorieren",
+   "punkte": [
+    "Unendliche Satzmenge kann nicht auswendig gelernt werden",
+    "Stattdessen muss das zugrundeliegende System (Grammatik) erlernt werden",
+    "Übung: KI einen noch nie gesprochenen Satz generieren lassen"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Sprachwissenschaft & Kommunikationswissenschaft",
+   "punkte": [
+    "Pragmalinguistik, linguistische Pragmatik (Teil der **Kommunikationswissenschaft**)",
+    "Sprache im Dialog: Informationsvermittlung, Funktionen (befehlen, überzeugen, danken…)",
+    "Interaktion verbaler und non‑verbaler Kommunikation (Mimik, Gestik, Blick)",
+    "„How to do things with words“ (Searle)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Sprachwissenschaft & Soziolinguistik",
+   "punkte": [
+    "Sprachgebrauch variiert nach sozialer Gruppe",
+    "Sprache kodiert gesellschaftliche Unterschiede und Normen",
+    "Beispiele für unterschiedliche Register (Los, mach schon! …)",
+    "Analyse von Sprecher‑, Situations‑ und Absichts‑Variablen"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Historische Linguistik",
+   "punkte": [
+    "Untersuchung der Sprachentwicklung über die Zeit",
+    "Etymologie (z.B. Grasmücke = grau geschmückter Vogel)",
+    "Lautwandel: mhd. tumb → nhd. dumm etc.",
+    "Rekonstruktion gemeinsamer Ursprache und Ableitung heutiger Differenzen"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Psycholinguistik",
+   "punkte": [
+    "Spracherwerb und -verarbeitung (Kind, Zweitsprachler)",
+    "Versprecher als Hinweis auf mentale Prozesse",
+    "Produktions‑ und Verstehensschritte (Schall → Bedeutung)",
+    "Beispiel: „dada … Ich will mitspielen!“"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Neurolinguistik",
+   "punkte": [
+    "Lokalisierung sprachlicher Funktionen im Gehirn",
+    "Anwendungsbereiche: Klinische Linguistik, Patholinguistik, Logopädie"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Computerlinguistik",
+   "punkte": [
+    "Welche Aspekte der Sprache sind computermodellierbar?",
+    "Maschinelles Sprachenlernen, Übersetzung, Textzusammenfassung",
+    "Anwendungen: Grammatik‑/Rechtschreibprüfung, ChatGPT, Dialogsysteme, Korpusanalyse"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Beziehungen zu anderen Disziplinen",
+   "punkte": [
+    "Verknüpfungen zu Philosophie, Mathematik (formale Logik), Biologie (Anthropologie)",
+    "Psychologie (**Kognitionswissenschaft**), Medizin (Patholinguistik, **Neurolinguistik**)",
+    "Jura, Physik (Akustik, Psychoakustik), Informatik, Soziologie, Literaturwissenschaft"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Kernbereiche der Linguistik",
+   "punkte": [
+    "Gemeinsamer Beschreibungsapparat für Analyse sprachlicher Phänomene",
+    "Kernbereiche: **Phonetik** & **Phonologie**, **Morphologie**, **Syntax**, **Semantik**, **Pragmatik**"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Phonetik & Phonologie",
+   "punkte": [
+    "Wie werden Laute realisiert? Lautinventar und **Phonotaktik**",
+    "Frage nach dem Wissen der SprecherInnen und Silbenstruktur"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Morphologie – Wortstruktur",
+   "punkte": [
+    "Wortbestandteile (z.B. ‘Frühstücksei’)",
+    "Wortbildungsprozesse (Blau‑beere, Stachel‑beere …)",
+    "Paradigmen: laufen‑lief‑gelaufen, dankbar‑keit etc.",
+    "Aufgabe: Beschreibung von Wortbildungs‑Möglichkeiten"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Syntax – Satzstruktur",
+   "punkte": [
+    "Wörter im Satz, erlaubte vs. unzulässige Kombinationen (Beispiele a‑g)",
+    "Ziel: Beschreibung aller grammatischen Satzstrukturen"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Syntax – Verbposition im Deutschen",
+   "punkte": []
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Semantik – Bedeutung",
+   "punkte": [
+    "Semantische Anomalien (z.B. „Colorless green ideas sleep furiously“)",
+    "Kontextabhängige Interpretation (z.B. Schlaf endlich ein! – *Heiß endlich Paul*)"
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Pragmatik – Sprachverwendung",
+   "punkte": [
+    "„How to do things with words“ – situationsgebundene Verwendung",
+    "Sprechakte: Aufforderung, Frage, Hinweis (z.B. Sitzungsende)",
+    "Bezug zu Weltwissen (Beispiel Nummer 50)"
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Ausblick",
+   "punkte": [
+    "Hinweis: Busch & Stenschke (2018) Germanistische Linguistik, 4. Auflage",
+    "Diese Folien basieren auf Einheit 1",
+    "Für Phonetik/Phonologie ist Einheit 3 relevant"
+   ]
+  }
+ ]
+}

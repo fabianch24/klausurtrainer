@@ -1,0 +1,412 @@
+{
+ "quelle": "a459383a28a0e061",
+ "art": 2,
+ "folien": 44,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "Viktor Köhlich – koehlich@em.uni-frankfurt.de",
+    "Sitzung 2 (Phonetik) 19.10.2026/21.10.2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "1 Rückblick – 2 Allgemeines – 3 Artikulatorische **Phonetik** – Prozesse der Lautbildung – Lautklassifikation – **IPA** – Konsonanten – Vokale – 4 **Phon** vs. **Phonem** – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Allgemeines zur Sprache",
+    "Linguistik als Disziplin",
+    "Die Teildisziplinen der Linguistik"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Phonetik & Phonologie – Überblick",
+   "punkte": [
+    "Unterschied der Disziplinen und ihr Zusammenspiel",
+    "Heute: Artikulatorische **Phonetik**",
+    "Literatur: Busch & Stenschke (2018) Kap. 3; Dipper et al. (2018) Kap. 2"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Phonetik & Phonologie – Analyseebenen",
+   "punkte": [
+    "Analyse von Lauten → Morpheme → Wörter → Phrasen/Text → Sätze",
+    "Phoneme (einfach + komplex) kombinierbar zu höheren Einheiten",
+    "Laute sind i.d.R. bedeutungslose Einheiten; Bedeutung entsteht erst auf höherer Ebene"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Phonetik und Phonologie in der Linguistik",
+   "punkte": [
+    "← analysierbar in ← **Laut**– **Morphem**– **Wort**– **Satz**– **Text**–",
+    "**Semantik** **Semantik** **Semantik** **Semantik** **Semantik**",
+    "l l l l l **Laute**/**Morpheme** **Wörter** **Phrasen**/**Texte** **Phoneme** (einfach+komplex) **Sätze** → kombinierbar zu →",
+    "Moment mal: **Lautsemantik**??? Welche Bedeutung hat ein [u], der **Laut** [p], der **Laut** [n]???"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Phonetik und Phonologie in der Linguistik",
+   "punkte": [
+    "← analysierbar in ← **Morphem**– **Wort**– **Satz**– **Text**–",
+    "l l l l **Laute**/**Morpheme** **Wörter** **Phrasen**/**Texte** **Phoneme** (einfach+komplex) **Sätze** → kombinierbar zu →",
+    "**Laute** sind i.d.R. bedeutungslose Einheiten.",
+    "Zeichen ohne Bedeutung?? es handelt sich bei einem **Laut** nicht um ein Zeichen"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Bedeutungsunterscheidung von Lauten",
+   "punkte": [
+    "Laute meist bedeutungslose, aber häufig bedeutungsunterscheidend (Minimalpaare)",
+    "Beispiele: Wand–Wald [n]–[l]; Dorf–Torf [d]–[t]; Tasse–Tasche [s]–[S]",
+    "Phonologie untersucht funktionale Rolle, **Phonetik** untersucht messbare physiologische/physikalische Eigenschaften"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Aufgaben der Phonetik",
+   "punkte": [
+    "Untersucht messbare physiologische und physikalische Eigenschaften von Sprachlauten",
+    "Beschränkt sich auf Laute, die von menschlichen Sprechorganen erzeugt werden",
+    "Ausschluss von nicht‑sprachlichen Geräuschen (z. B. Klatschen, Husten)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Kommunikationsmodell",
+   "punkte": []
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Teilbereiche der Phonetik",
+   "punkte": [
+    "Artikulatorische **Phonetik** – Bildungsweise der Laute mit den Sprechorganen",
+    "Akustische **Phonetik** – physikalische Eigenschaften des Sprachschalls",
+    "Auditive **Phonetik** – Wahrnehmung der Laute durch Ohr, Nerven, Gehirn"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Teilbereiche der Phonetik",
+   "punkte": [
+    "**Artikulatorische Phonetik**: beschreibt die Bildungsweise der **Laute** mit den Sprechorganen (besonders relevant für die **phonologische** Klassifikation von **Lauten**).",
+    "**Akustische Phonetik**: untersucht die physikalischen Eigenschaften des **Sprachschalls**.",
+    "**Auditive Phonetik**: untersucht die Wahrnehmung der **Laute** durch den **Wahrnehmungsapparat** (Ohr, Nerven, Gehirn)."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Ablauf der Lautbildung",
+   "punkte": [
+    "Ausatmung erzeugt Luftstrom",
+    "Larynx mit Stimmlippen erzeugt Grundton (Phonation)",
+    "Modifikation des Schallsignals durch Artikulation"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 19,
+   "titel": "Prozesse der Lautbildung",
+   "punkte": [
+    "Initiation: Ausatmung erzeugt Luftstrom",
+    "Phonation: Stimmgebung im Larynx (Kehlkopf)",
+    "Artikulation: Modifizierung im Ansatzrohr/Vokaltrakt (Mund‑/Nasenraum)",
+    "Quelle: Busch & Stenschke (2018)"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Glottis",
+   "punkte": [
+    "Die Glottis (Stimmritze) ist die Öffnung zwischen den Stimmlippen, verändert durch die Stimmbänder",
+    "Sie ist für die Stimmbildung zuständig und Teil des Stimmapparats"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Lautklassifikation – Grundprinzip",
+   "punkte": [
+    "Unterscheidung in **Konsonanten** und **Vokale**",
+    "Vokale entstehen bei offenem Ansatzrohr über der Glottis",
+    "Konsonanten entstehen bei verengtem/geschlossenen Ansatzrohr mit explosionsartiger Öffnung"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Vokale",
+   "punkte": [
+    "Kein Luftdruckunterschied zwischen Ansatzrohr und Umgebung – Luftstrom fließt ungehindert",
+    "Resonanzraum wird durch Artikulatorposition bestimmt (Zungenposition, Lippenrundung)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Lautklassifikation – Kriterien",
+   "punkte": [
+    "Nach Artikulationsart (z. B. Plosiv, Nasal, Frikativ, Vibrant, Tap/Flap, Approximant)",
+    "Nach aktivem und passivem Artikulator",
+    "Nach Artikulationsort"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Aktive & passive Artikulatoren",
+   "punkte": [
+    "Aktive: bewegliche Organe (Unterlippe, Zunge, Zungenspitze, Zungenkranz, Zungenblatt, Zungenrücken, Zungenseite, Glottis)",
+    "Passive: unbewegliche Organe (Oberlippe, Zähne, Alveolen, harter Gaumen, weicher Gaumen, Uvula)"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Artikulationsorgane",
+   "punkte": []
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Artikulationsorte",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Phonetische Symbole – IPA",
+   "punkte": [
+    "Internationales Phonetisches Alphabet (**IPA**) ermöglicht einheitliche Lautdarstellung für alle Sprachen",
+    "Lautschrift in eckigen Klammern, weitere Infos unter www.langsci.ucl.ac.uk/ipa/fullchart.html"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Warum ein eigenes Alphabet?",
+   "punkte": [
+    "Buchstaben repräsentieren Laute nur mangelhaft.",
+    "Buchstaben(-folgen) sind nicht eindeutig bestimmten Lauten zuzuordnen.",
+    "Normproblem: Realisationsvarianten sind in der Schrift nicht repräsentiert (z.B. 1. Laut in China, Chemie…)",
+    "Manie vs. Folie, Rad vs. Rat – Laute nicht eindeutig bestimmten Buchstaben zuzuordnen"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Konsonanten – Klassifikation",
+   "punkte": [
+    "Artikulationsart: plosive (plötzlicher Luftdruckausgleich) vs. frikative (kontinuierlicher Luftstrom)",
+    "Artikulationsort",
+    "Stimmhaftigkeit: stimmhaft oder stimmlos (Weiterhin: Nasalität)"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Konsonanten – Quelle",
+   "punkte": [
+    "Aus: Busch/Stenschke (**2018**)"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Konsonanten im Deutschen",
+   "punkte": [
+    "Labiale: bilabial [p,b,m] – Puppe, Bube, Mumie; labiodental [f,v] – Phase, Vase",
+    "Koronale: alveolare [t,d,s,z,n,l,(r)] – Tüte, Dorn, City, …; postalveolare [S,Z] – Schuh, Gelee",
+    "Dorsale: palatale [ç,j] – China, ja; velare [k,g,x] – Kai, Gau, Ach; uvulare [K] – Ritter",
+    "Zusätzlich: [h, PGlottalerPlosiv] – Hallo, Au (glottal, laryngal)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Artikulationsarten",
+   "punkte": [
+    "Unterscheidung von Artikulationsorten und -arten",
+    "Obstruenten: Plosive & Frikative – Luftstrom behindert, Geräuschbeteiligung",
+    "Sonoranten: Nasale, Laterale, Approximanten (auch Vokale) – keine Geräuschbeteiligung, spontan stimmhaft, Tonhöhe"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Konsonanten – Klassifikation nach Art & Artikulator",
+   "punkte": [
+    "Plosive: labial [p,b]; koronal [t,d]; dorsal [k,g]; glottal [P]",
+    "Frikative: labial [f,v]; koronal [s,z,S,Z]; dorsal [x,X,K]; glottal [h]",
+    "Vibranten (Trills): dorsal [K]; koronal [r]; labial [B] (paralinguistisch)",
+    "Nasale, Laterale, Approximanten: Nasale labial [m]; koronal [n]; dorsal [N]; Laterale [l]; Approximanten labial [w]; koronal [ô]"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Stimmhaftigkeit",
+   "punkte": [
+    "Stimmhaftigkeit entscheidet über Phonation (Vibration der Stimmlippen)",
+    "Bei Frikativen & Plosiven entstehen im Deutschen Minimalpaare",
+    "Übung: Wörter laut aussprechen – Papa, Bube, Theater, Duden, außerdem, See"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Nasale – Artikulation",
+   "punkte": [
+    "Velum (weicher Gaumen) entscheidet über Nasalität",
+    "Gesenktes Velum: Luft strömt durch Nase, Mundraum geschlossen",
+    "Gehobenes Velum: Nasalweg versperrt",
+    "Beispiel: Deutscher nasaler [N] in Anker; andere Sprachen (Französisch, Polnisch, Portugiesisch) haben produktive Vokalnasale"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Nasale – bilabialer Nasal",
+   "punkte": [
+    "Deutsch hat bilabialen Nasal [m] (z.B. Hammer)",
+    "Nur Wörter können mit bilabialem Nasal beginnen, nicht mit velarem Nasal"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Bilabialer Frikativ",
+   "punkte": [
+    "Bilabialer Frikativ klingt wie Ausblasen einer Kerze – kein Laut im Deutschen",
+    "Existiert in anderen Sprachen (z.B. Japanisch)"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Vokale im Deutschen",
+   "punkte": [
+    "8 kurze Vokale: a, ä, e, i, o, ö, u, ü",
+    "Diphthonge: aI, aU, OY, UI"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Parameter der Vokale",
+   "punkte": [
+    "Vertikale Zungenlage/Öffnungsgrad: hoch (geschlossen) vs. tief (offen)",
+    "Horizontale Zungenlage/Klangfarbe: vorn vs. hinten",
+    "Lippenrundung: gerundet vs. ungerundet",
+    "Spannung: gespannt vs. ungespannt (z.B. Miete – Mitte, Mut – Mutter)"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Vokaltrapez",
+   "punkte": []
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Phon vs. Phonem",
+   "punkte": [
+    "Phon = kleinste Einheit im Sprachschall (Lautkontinuum)",
+    "Phonem = kleinste bedeutungsunterscheidende Einheit der Sprache",
+    "Phonem entspricht meist dem Phon, aber terminologischer Unterschied nötig"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Phon vs. Phonem – Notationskonvention",
+   "punkte": [
+    "Objektiv unterschiedliche Phone: Kuh [k] vs. Kiel [kh] (aspiriertes k)",
+    "gerolltes Zungenspitzen‑r [r] vs. gerolltes Zäpfchen‑r [K]",
+    "Stella [t] vs. Teller [th]",
+    "Phoneme werden in Schrägstrichen notiert: /k/ /r/ /t/ …"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Wenn Zeit bleibt – Fragen",
+   "punkte": [
+    "Unterschied Obstruenten vs. Sonoranten?",
+    "Nennen Sie einen bilabialen Plosiv!",
+    "Nennen Sie ein Wort mit einem palatalen Frikativ!",
+    "Nennen Sie ein Wort mit einem velaren Nasal!"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Was Sie heute gelernt haben sollten",
+   "punkte": [
+    "Phonetik vs. Phonologie",
+    "Realisation von Konsonanten und Vokalen",
+    "Parameter für die Artikulation",
+    "Begriffe: Phon, Phonem"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Ausblick",
+   "punkte": [
+    "Weiterführende Themen: Phon vs. Phonem, Allophonie, phonologische Prozesse, Silbe, Sonorität",
+    "Aufgaben bearbeiten"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Aufgaben – Transkription",
+   "punkte": [
+    "a. Paxt@l; b. gKy:n; c. gYl@; d. madrIt",
+    "e. vant; f. b@le:k; g. f5Pu:5zax5",
+    "h. Pal5laI; i. “ mu:zika:lIS"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Aufgaben – Umlaut",
+   "punkte": [
+    "Überlegung zum Umlaut anhand des deutschen Vokalinventars",
+    "Gemeinsame artikulatorische Eigenschaften der betroffenen Vokale [a,u:,o:,U,O] und [E,y:,ø,Y,œ]",
+    "Beispiele: a. Huhn – Hü hner; b. Holz – Hö lzer; c. Kahn – Kä hne; d. Mutter – Mütter; e. hohl – Höhle",
+    "Warum keine Alternation für [e], [i] und [I:]?"
+   ]
+  }
+ ]
+}

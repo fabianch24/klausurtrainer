@@ -1,0 +1,354 @@
+{
+ "quelle": "7f700c22d279c511",
+ "art": 2,
+ "folien": 40,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "Viktor Köhlich, koehlich@em.uni-frankfurt.de, Sitzung 3 (Phonologie) 26.10.2026/28.10.2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Inhalt",
+   "punkte": [
+    "1 Rückblick 2 Phonem und Phon 3 Allophonie 4 Phonologische Prozesse",
+    "Elision, Epenthese, Assimilation/Dissimilation, Metathese, Auslautverhärtung 5 Ausblick"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Artikulatorische Phonetik, Klassifikation von Lauten/Lautinventar, Grundsätzliches zur Artikulation von Sprachlauten, IPA, Parameter für die Klassifikation von Konsonanten und Vokalen"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Wiederholung",
+   "punkte": [
+    "Nach welchen Parametern unterscheidet man Konsonanten‑ und Vokalqualitäten? Was ist das IPA? Worin besteht der Unterschied zwischen Obstruenten und Sonoranten?",
+    "Nennen Sie ein Wort mit einem bilabialen Plosiv! Nennen Sie ein Wort mit einem velaren Nasal!"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Aufgaben",
+   "punkte": [
+    "a. Paxt@l b. gKy:n c. gYl@ d. madrIt e. vant f. b@le:k g. f5Pu:5zax5 h. Pal5laI i. “ mu:zika:lIS"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Aufgaben",
+   "punkte": [
+    "a. Achtel b. grün c. Gülle d. Madrid e. Wand f. Beleg g. Verursacher h. allerlei i. musikalisch"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Überlegen Sie anhand des deutschen Vokalinventars, wie das Phänomen Umlaut erfasst werden kann. Welche gemeinsamen artikulatorischen Eigenschaften haben die von Umlaut betroffenen Vokale [a,u:,o:,U,O] sowie die Umlaute [E,y,ø,Y,œ]?",
+    "Beispiele: a. Huhn – Hühner b. Holz – Hölzer c. Krahn – Krähne d. Mutter – Mütter e. hohl – Höhle Warum gibt es keine Alternation für [e], [i] und [I]?"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Vokaltrapez",
+   "punkte": []
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Alle Umlaute sind gerundet bei vorderer Zungenlage. Die Vokale [e], [i] und [I:] werden schon vorne artikuliert. Daher kann hier keine weitere Umlautbildung stattfinden."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Heute",
+   "punkte": [
+    "Phon vs. Phonem, Phonologische Prozesse, Basierend auf: **Drügh (2012)**"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Phonetik und Phonologie",
+   "punkte": [
+    "Phonetik beschäftigt sich mit dem Entstehen und der Bildung von Lauten. Phonologie beschäftigt sich damit, wie Laute verstanden werden und welche lautunterscheidenden Mechanismen es gibt. Entscheidend sind die Begriffe **Phon** und **Phonem**."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Phon vs Phonem",
+   "punkte": [
+    "Phon = kleinste im Sprachschall (Lautkontinuum) unterscheidbare Einheit",
+    "Phonem = kleinste bedeutungsunterscheidende Einheit der Sprache",
+    "Das Phonem entspricht meist dem Phon. Warum benötigen wir diesen terminologischen Unterschied?"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Phon vs Phonem",
+   "punkte": [
+    "Objektiv unterschiedliche Phone: Kuh : [k]; Kiel : [kh] (aspiriertes k); gerolltes Zungenspitzen‑r : [r]; gerolltes Zäpfchen‑r : [K]; Stella : [t]; Teller : [th]"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Phonem vs. Phon",
+   "punkte": [
+    "Ein Phonem kann mehreren Phonen entsprechen: /ç/ – [ç, x, X, S, kh]",
+    "Beispiele: China, Macht, Kuchen, China (idiolektale/dialektale Variante)"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Phonem und Phon",
+   "punkte": [
+    "Ein Phon kann mehreren Phonemen zugrunde liegen: [k] – /k, g, ç/. Beispiele: Sack, Prag, China"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Segmente",
+   "punkte": [
+    "Segmente = Einzellaute, Kettenglieder des Sprachstroms. Für die Phonologie sind distinktive Segmente von Interesse, damit die Phoneme."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Notationskonventionen",
+   "punkte": [
+    "Phoneme werden in Schrägstrichen notiert: /b/. Phone (Allophone) werden in eckigen Klammern notiert: [b]."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Phonem",
+   "punkte": [
+    "Phoneme (z.B. /b/) sind keine Laute (keine Phone), sondern abstrakte Beschreibungseinheiten. Jedem Phonem entspricht eine Klasse von Realisierungen, sodass das Phonem bedeutungsunterscheidend ist.",
+    "Ein Phonem ist also eine Klasse von Phonen mit derselben Funktion."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Phonem",
+   "punkte": [
+    "Test: Minimalpaare. Änderung des Phonems führt zu Bedeutungswechsel (z.B. Dichter – Richter, Wald – Wand, ab – an). Diese Wörter unterscheiden sich jeweils in einem Laut (Phon) und damit in einem Phonem.",
+    "Bei dialektalen Unterschieden (z.B. China, Chemie) ändert sich die Bedeutung nicht, weil kein Phonemwechsel vorliegt."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Allophonie",
+   "punkte": [
+    "Manche Phoneme können verschiedenen Phonen entsprechen. Beispiel: Alternation des Ich‑Ach‑Lauts im Deutschen. Wovon hängt die Alternation ab? (2) [x] a. Loch b. Bach c. Kuchen (3) [ç] a. Löcher b. Bäche c. Küche"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Allophonie",
+   "punkte": [
+    "Unterschiedliche Realisation hängt von der Position des vorangehenden Vokals ab: [x] nach hinteren Vokalen (Loch, Bach, Buch); [ç] in allen anderen Kontexten (Löcher, Bäche, Bücher, China, Milch, echt…).",
+    "[x] und [ç] sind komplementär distribuiert – in der Umgebung von [x] kann [ç] nicht vorkommen und umgekehrt. Dieses Phänomen heißt **Allophonie**."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Allophone",
+   "punkte": [
+    "Komplementäre Distribution ähnlich wie Peter Parker vs. Spider‑Man: nur eine Variante gleichzeitig. Unterscheidung: freie Allophone (z.B. dialektale Unterschiede) und kontextuelle Allophone."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Allophonie",
+   "punkte": [
+    "Beispiel Graphematik: Graphem <a> hat Realisierungsvarianten A, a … Allographe sind kontextuell lizenziert: am Satzanfang und am Anfang eines Nomens ‘A’, sonst ‘a’. Beispiele: *BanAne, *apfel, *Rudi assauer"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Allophonie",
+   "punkte": [
+    "Welche Allophone hat das Deutsche? Systematische Allophonie zeigt sich auch bei Fantasiewörtern. Welche Aussprache würden Sie Wörtern wie kach, knech oder luch zuweisen?"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Konsonanten",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Vokale",
+   "punkte": []
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Phonologische Prozesse",
+   "punkte": [
+    "**Elision**: Tilgung von Segmenten (Synkope, Apokope)",
+    "**Epenthese**: Hinzufügung von Segmenten",
+    "**Assimilation** und **Dissimilation**: kontextuell lizensierte Veränderung von Segmenten",
+    "**Metathese**: Umstellung von Segmenten; **Neutralisierung** (Auslautverhärtung): Kontrastaufhebung"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Elision",
+   "punkte": [
+    "Tilgung von Segmenten in der Aussprache, beeinflusst durch Sprechtempo, rhythmische Gliederung und segmentelle Umgebung",
+    "Unterarten: **Synkope** (Ausfall im Wortinneren, z.B. Schwa‑Tilgung vor Nasal [ge:n] für ‘gehen’)",
+    "Unterarten: **Apokope** (Ausfall am Wortende, z.B. [nIç] für ‘nicht’)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Epenthese",
+   "punkte": [
+    "Einfügung von Stützkonsonanten oder -vokalen zur Lauterleichterung",
+    "Typisch: glottaler Plosiv am Anfang vokal‑anlautender Wörter und zwischen zwei Vokalen ([Pu:t@], [Pauto] …)",
+    "Plosivepenthese zwischen Nasal‑Frikativ‑Sequenzen: /fYnf/ → [fYmpf]; /hans/ → [hants]"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Assimilation",
+   "punkte": [
+    "Angleichung eines Lautes an Umgebungslaut, meist Artikulationsort, teilweise Stimmhaftigkeit",
+    "**Regressive Assimilation**: Angleichung des vorangehenden Lautes an den folgenden (z.B. [fYmpf] für 5, [baNk])",
+    "**Progressive Assimilation**: Angleichung des folgenden Lautes an den vorangehenden (häufig bei /en/), Beispiele [le:bm, re:gN, pakN]"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Assimilation (Ich‑Ach‑Laut‑Alternation)",
+   "punkte": [
+    "Nach hinteren Vokalen wird palataler Frikativ /ç/ zum velaren Frikativ [x] (z.B. x‑Loch, Bach, Kuchen → [x]; ç‑Löcher, Bäche …)",
+    "Dies ist ein Fall **progressiver Assimilation**"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Dissimilation",
+   "punkte": [
+    "Veränderung bzw. Hinzufügung von Lauten, historisch z.B. lat. -alis / -aris‑Alternation (navis → navalis)",
+    "Typisches Beispiel: Reduplikation im Deutschen (wischiwaschi, Krimskrams, Mischmasch, krikelkrakel …) und deren ungrammatische Formen (*wischiwischi, *kramskrams …)"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Metathese",
+   "punkte": [
+    "Lautumstellung innerhalb eines Wortes (z.B. Roland → Orlando → Ronaldo, brennen → burn)",
+    "Häufig in Kindersprache und bei Legasthenie (z.B. ‘Ulrike’ → [u:Kilk@], ‘Salagne’ für ‘Lasagne’)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Auslautverhärtung",
+   "punkte": [
+    "Unterart der **Neutralisierung**: stimmhafte Obstruenten (Plosive, Frikative) werden am Silbenrand stimmlos ausgesprochen",
+    "Führt zu Diskrepanz zwischen Lautschrift und Orthografie (z.B. Hund: [hUnt] vs. Schreibweise)",
+    "Weitere Beispiele: Maus [maUs], doof [do:f], Weg [ve:k]"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Auslautverhärtung (Ausnahmen)",
+   "punkte": [
+    "Stimmhafte Obstruenten bleiben innerhalb eines Wortes erhalten, wenn sie Silbenanfang der nächsten Silbe bilden (z.B. Hund – Hunde [hUnt – hUnd@])",
+    "Nicht an Silben‑ oder Wortgrenzen: Beispiele Mäuse, doofe, Nässe",
+    "Stimmhafte Obstruenten existieren nur im Silbenansatz"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Auslautverhärtung (Phonemfrage)",
+   "punkte": [
+    "Das zugrundeliegende Phonem des finalen Lautes in ‘Hund’ ist /d/",
+    "Auslautverhärtung erzeugt Allophone [d] und [t] zu Phonem /d/",
+    "Es gibt keinen Prozess, der aus stimmlosen Obstruenten stimmhafte macht"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Zusammenfassung",
+   "punkte": [
+    "Unterschiede zwischen **Phonetik** und **Phonologie**",
+    "Begriffe: **Artikulation**, **IPA**, **Phon**, **Phonem**, **Allophon**",
+    "**Phonologische Prozesse**"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Ausblick",
+   "punkte": [
+    "Aufgaben zu bearbeiten"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Aufgabe",
+   "punkte": [
+    "Bestimmen Sie Allophone und das zugrundeliegende Phonem im Paar Hase – Häuschen",
+    "Erklären Sie die Entstehung der Allophonie",
+    "Analysieren Sie das Paar Maus – Mäuse"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Klausuraufgabe",
+   "punkte": [
+    "Welche Laute werden mit Vibration der Stimmlippen artikuliert? Optionen: Vokale, stimmhafte Frikative, stimmlose Frikative, stimmlose Plosive, stimmhafte Plosive"
+   ]
+  }
+ ]
+}

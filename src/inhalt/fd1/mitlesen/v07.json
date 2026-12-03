@@ -1,0 +1,128 @@
+{
+ "quelle": "71f057f02916ab5c",
+ "art": 2,
+ "folien": 14,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Prof. Dr. Mark-Oliver Carl",
+   "punkte": [
+    "Sitzung 7: Literarisches Lernen in der Grundschule – Wo soll das hinführen?",
+    "Einführung in die Lese- und Literaturdidaktik für die Grundschule",
+    "Modul FD 1.1, WiSem **2026/27**",
+    "26. November **2026**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Verortung der beiden Modelle im Rahmen dieser Einführung sowie im disziplinären Diskurs",
+    "Spinner (**2007**): Ein Verkaufsschlager (**2006**), für die Grundschule neu aufgelegt",
+    "Die zehn Aspekte im Einzelnen",
+    "Freudenbergs (**2014**) ironisches Plädoyer für „Stolperkompetenz“"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Zwei Modelle literarischen Lernens, kontextualisiert",
+   "punkte": [
+    "Literarische Sozialisation = Erwerb sozial geprägter ästhetischer Praktiken → gelingt vielen nicht → explizites Lernen in Schule nötig",
+    "Bezugnahmen und Abgrenzungen beider Autor:innen von Lesekompetenz‑Modellen",
+    "Heute verhandeln wir Ziele literarischen Lernens, auf die die Verfahren (des letzten Blocks) hin ausgerichtet sind und für die wir passende Gegenstände suchen"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Zwei Modelle literarischen Lernens, kontextualisiert",
+   "punkte": [
+    "Spinner versucht, zwischen zwei sehr alten, rivalisierenden literaturdidaktischen Orientierungen Brücken zu bauen",
+    "Aufklärung, Empfindsamkeit; Ideengeschichte, Romantik",
+    "empowering durch Öffnung für die Überblick, kritische verändernde Kraft Urteilsfähigkeit erhabener Kunst"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Zwei Modelle literarischen Lernens, kontextualisiert",
+   "punkte": [
+    "Spinner versucht, zwischen zwei sehr alten, rivalisierenden literaturdidaktischen Orientierungen Brücken zu bauen",
+    "Aufklärung, Empfindsamkeit; Ideengeschichte, Romantik",
+    "empowering durch Öffnung für die Überblick, kritische verändernde Kraft Urteilsfähigkeit erhabener Kunst",
+    "Freudenberg (**2014**) stellt sich eindeutig gegen das Kompetenzparadigma."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Spinner (2007): Ein Verkaufsschlager (2006), für die Grundschule neu aufgelegt",
+   "punkte": [
+    "Literarisches Lernen schließt das Hören ein; Literarisches Verstehen hat mit Sinneswahrnehmung zu tun; Literarisches Verstehen setzt Vorstellungsbildung voraus",
+    "Literarisches Lernen heißt, sich auch auf ungewohnte Sprache einzulassen; Literarisches Lernen schließt subjektive Beteiligung ein; Literarisches Lernen hat mit psychologischem Erkunden zu tun",
+    "Zum literarischen Lernen gehört eine besondere Gesprächskultur; Literarische Texte regen ein Nachdenken über Fiktion und Wirklichkeit an",
+    "Für das literarische Verstehen ist die Erschließung symbolischer Bedeutungen wichtig; Literarisches Lernen erfolgt auch durch Schreiben nach literarischen Mustern"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 9,
+   "titel": "Ein Aspekt, exemplarisch vertieft",
+   "punkte": [
+    "Literarisches Lernen hat mit psychologischem Erkunden zu tun"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Für einen Aspekt ein informelles diagnostisches Verfahren",
+   "punkte": [
+    "Intradiegetische Fiktionswahrnehmung: „Hat Mias Papa die Geschichte von Prima erfunden?“ – „Woran hast du das gemerkt?“",
+    "Extradiegetische Fiktionswahrnehmung: „Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“ – „Woran hast du das gemerkt?“",
+    "Paratextuelle Fiktionswahrnehmung: „Kann man das auch schon merken, wenn man das Buch in die Hand nimmt?“ – „Von wem stammt denn die Geschichte?“",
+    "Entwicklung von Prototypen faktualer Narration: „Gibt es auch Geschichten, die wahr sind?“ – „Warum glaubst du, dass diese Geschichten wahr sind?“"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Prüfen Sie für Ihren Aspekt literarischen Lernens, welches Lernpotenzial Sie in ",
+   "punkte": [
+    "Literarisches Lernen schließt das Hören ein; Literarisches Verstehen hat mit Sinneswahrnehmung zu tun; Literarisches Verstehen setzt Vorstellungsbildung voraus",
+    "Literarisches Lernen heißt, sich auch auf ungewohnte Sprache einzulassen; Literarisches Lernen schließt subjektive Beteiligung ein; Literarisches Lernen hat mit psychologischem Erkunden zu tun",
+    "Zum literarischen Lernen gehört eine besondere Gesprächskultur; Literarische Texte regen ein Nachdenken über Fiktion und Wirklichkeit an",
+    "Für das literarische Verstehen ist die Erschließung symbolischer Bedeutungen wichtig; Literarisches Lernen erfolgt auch durch Schreiben nach literarischen Mustern"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Freudenberg (2014): Stolperkompetenz?",
+   "punkte": [
+    "Kompetenzdiskurs wolle Schüler:innen Können vermitteln, Orientierung geben",
+    "Freudenberg knüpft an deviationsästhetische Kunstverständnisse an (z.B. „ostranenie“ bei Šklovsky (**1916**); „Resonanzverlangen“ bei Rosa (**2018**)) – Literatur muss irritieren können, Schüler:innen sollen Irritationsbereitschaft ausprägen"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Abgabeaufgaben zum 01.12., 12:00 Uhr",
+   "punkte": [
+    "Fragen zu Spinners zehn Aspekten und ihrer Anwendung: Frage im Forum stellen oder Frage eines Kommilitonen beantworten"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "Standke, Jan (**2022**): Kinder- und Jugendliteratur. In: Von Brand, Tilman / Sosna, Anette / Riecke‑Baulecke, Thomas (Hrsg.): Basiswissen Lehrerbildung: Deutsch unterrichten. Stuttgart: Klett, S. 125–140."
+   ]
+  }
+ ]
+}

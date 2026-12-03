@@ -1,0 +1,381 @@
+{
+ "quelle": "25b3c3313ea8f8ad",
+ "art": 2,
+ "folien": 43,
+ "erstellt": "2026-12-03",
+ "modell": "groq/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "E‑Mail: koehlich@em.uni-frankfurt.de",
+    "Sitzung 4: **Phonologie II**",
+    "Datum: 02.11.2026 / 04.11.2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "2 **Silbe** (Allgemein, Anwendung, Regeln)",
+    "3 Fragen der **Phonologie** (Sonorität, Komplexität)",
+    "4 Weiteres (Ambisyllabität, Andere Sprachen, Ausblick)"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Bisheriges",
+   "punkte": [
+    "**Artikulatorische Phonetik**",
+    "Unterschied **Phon** – **Phonem**",
+    "**Phonologische Prozesse**"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Phon vs. Phonem & Allophone",
+   "punkte": [
+    "Unterschied zwischen **Phon** und **Phonem**; Darstellung im Schriftbild",
+    "Was sind **Allophone**?",
+    "Beispiel für freie Allophonie im Deutschen",
+    "Beispiel für kontextuelle Allophonie im Deutschen"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Aufgabe zu Allophonen",
+   "punkte": [
+    "Allophone im Paar **Hase – Häuschen**?",
+    "Zugrundeliegendes **Phonem**?",
+    "Entstehung der Allophonie?"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Lösung zur Allophon‑Aufgabe",
+   "punkte": [
+    "Zugrundeliegendes **Phonem** ist /z/",
+    "[s] entsteht durch **Auslautverhärtung**",
+    "Stimmhafte Variante ist das Grund‑**Phonem**",
+    "**Auslautverhärtung** macht stimmhafte Obstruenten am Silbenrand stimmlos"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Klausurfrage: Stimmlippenvibration",
+   "punkte": [
+    "Welche Laute gehen mit Stimmlippenvibration einher?",
+    "Optionen: **Vokale**, **stimmhafte Frikative**, **stimmlose Frikative**, **stimmlose Plosive**, **stimmhafte Plosive**"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Heutige Themen",
+   "punkte": [
+    "**Silbe**",
+    "Fragen der **Phonologie**",
+    "Basis: **Drügh (2012)**"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Suprasegmentalia / Prosodie",
+   "punkte": [
+    "Stimmhafte Obstruenten nur im **Silbenansatz**; **Auslautverhärtung** am Silbenende",
+    "Beispiel: Mund – (des) Mundes – Mund(art) [mUnt – mUnd@s – mUnt]",
+    "Prosodische Struktur (Betonung) bildet **Domänen** für phonologische Beschränkungen",
+    "Frage: Was ist die **Silbe**?"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Definition der Silbe",
+   "punkte": [
+    "Kleinste **suprasegmentale Sprecheinheit** (vgl. s.u.)",
+    "Besteht mindestens aus einem **Silbenkern** (Nukleus), i.d.R. **Vokal**",
+    "Beispiele: Bea [be:.a] und Theo [te:.o] – nur vokalischer Nukleus"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Silbenbestandteile",
+   "punkte": [
+    "Meistigerweise **Ansatz** (Onset/Kopf) – kann komplex sein; jedes Wort hat mindestens einen Ansatz",
+    "Viele Silben besitzen einen **Endrand** (Koda) – kann komplex sein",
+    "**Nukleus** und **Koda** bilden den **Reim**",
+    "Beispiele: Uhr, schlank, Pflicht; Tag, Rumpf, Quark"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Konstituenten der Silbe",
+   "punkte": [
+    "**σ** = Silbe",
+    "Bestandteile: **Ansatz**, **Nukleus**, **Koda**"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Silbenstruktur (Quelle)",
+   "punkte": [
+    "Darstellung der Silbenstruktur",
+    "Quelle: Busch / Stenschke (**2018**)"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Beispiele für Reimabhängigkeit",
+   "punkte": [
+    "Wörter, die sich reimen: Saum, Raum, Baum, kaum, Flaum; Rind, Kind, Wind, geschwind",
+    "Zeigt Abhängigkeit von **Nukleus** und **Koda**, nicht von **Ansatz** und **Nukleus**"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Silbenkonstituenten (Grafik)",
+   "punkte": [
+    "**σ** als Symbol für Silbe",
+    "Aufteilung in **Ansatz**, **Reim** (Nukleus + Koda)"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 23,
+   "titel": "Konstituenten der Silbe – Beispiele",
+   "punkte": [
+    "Beispiele: Bahn – Bann; lau; Kuh; Buch; Bucht; komplexe Koda (h a n f, K u m pf)",
+    "Darstellung: **σ** mit **Ansatz**, **Reim**, **Nukleus**, **Koda**"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Übungen: Silbensegmentierung",
+   "punkte": [
+    "Segmentieren Sie die Silbenstruktur für die Wörter/Wortteile: Ruf, rauf, raff",
+    "Übungsbeispiele mit **σ**, **Ansatz**, **Reim**, **Nukleus**, **Koda** (z.B. K u f, K a u f, a f)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Komplexe Koda – Regeln & Ausnahmen",
+   "punkte": [
+    "Silben mit komplexer **Koda** benötigen einfachen **Nukleus** (kurzer Vokal)",
+    "Silben mit komplexem **Nukleus** benötigen keine oder maximal eine einfache **Koda**",
+    "Ausnahme: koronale Obstruenten ([s, t]) dürfen im **Reim** überkomplexer Silben stehen (z.B. Mond, Haupt, Jagd, Obst)",
+    "Häufig bei flektierten Wörtern (z.B. (des) Arzts, (du) steigst)"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Komplexe Koda",
+   "punkte": [
+    "**Komplexe Koda**: *σ* *σ*",
+    "**Ansatz Reim** – **Nukleus Koda**: a : n f u : m pf",
+    "Ausnahme: **koronale Obstruenten** ([s,t]) dürfen im **Reim** von **überkomplexen Silben** stehen: **Mond** [mo:nt], **Haupt** [haUpt], **Jagd** [ja:kt], **Obst** [Po:pst]",
+    "gilt oft für flektierte Wörter: (des) **Arzts** [Pa:Ktsts]; (du) **steigst** [StaIkst]"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Silbenstruktur: Ansatzmaximierung & Ausnahmen",
+   "punkte": [
+    "Silben sollen einen **Ansatz** haben → Prinzip der **Ansatzmaximierung**",
+    "Beispiele: Glottalverschluss im Deutschen, Liaison im Französischen (l’ami)",
+    "**Assimilation/Resyllabifizierung** (ve:k → ve:.g@, *ve:g.@)",
+    "Komplexe **Ansätze** bevorzugt gegenüber einfacher **Koda** + einfachem **Ansatz** (Matrose vs. *mat.Ko:.z@)"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Sonoritätsabfolgebeschränkung",
+   "punkte": [
+    "Der Nukleus ist das sonorste Element, auch **Silbengipfel** genannt.",
+    "Sonorität nimmt von den **Silbenrändern** zum Nukleus zu.",
+    "Nukleus enthält meist einen **Vokal**, Silbenränder (Ansatz, Koda) bestehen aus **Konsonanten**."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Sonoritätshierarchie",
+   "punkte": [
+    "Reihenfolge: **Vokale** > **Liquide** > **Nasale** > **Frikative** > **Plosive**.",
+    "Gibt an, welche Laute am sonorsten sind."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Komplexe An­sätze",
+   "punkte": [
+    "Erlaubte komplexe An­sätze: **Obstruent‑Sonorant** (zunehmende Sonorität) – z.B. Blau, Brief, Plastik, …",
+    "Seltene **Plosiv+Nasal**: kn‑knapp, knatsch; gn‑gnädig; pn‑Pneu (Fremdwort).",
+    "Nicht erlaubt: *dl, *tl, *sn, *sl, *sm, *fn, *fm."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Komplexe An­sätze (Kombinationen von Obstruenten)",
+   "punkte": [
+    "**Plosiv‑Frikativ** (zunehmende Sonorität) erlaubt: pf‑Pfau, ps‑Psychologie, ts‑Zunder, kf‑Qual, ks‑Xaver, dZ‑Dschungel.",
+    "Andere Plosiv‑Frikativ‑Abfolgen mit stimmhaften Obstruenten nicht attestiert.",
+    "**Frikativ‑Plosiv** (abnehmende Sonorität) nur mit [s/S] erlaubt: sk‑Skat, st‑Stil, Sp‑Spiel, St‑Steuer, Sk‑Schkeuditz."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Komplexe Kodas",
+   "punkte": [
+    "**Sonorant‑Obstruent** in Koda unproblematisch: stark, derb, Alk, Berg, Alb, Bank, Lump, Sumpf, Ralf, Wurf, Hanf, Mönch, halb.",
+    "**Liquid‑Nasal** ebenfalls erlaubt: Wurm, Halm, Film, Harn.",
+    "Reihenfolge in Koda: Liquid vor Nasal vor Obstruent; koronale Obstruenten beliebig."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Komplexe Kodas (Frikativ‑Plosiv)",
+   "punkte": [
+    "**Frikativ‑Plosiv** in Koda erlaubt: ft‑Haft, xt‑acht, st‑Ast/Mist, ks‑Max.",
+    "Nicht erlaubt: *fk, *sk (Ausnahme englisch: disk, ask; deutsch: grotesk).",
+    "*fp, *sp ebenfalls nicht (Ausnahme englisch: wasp, crisp); dorsale Frikative folgen nicht auf Plosive."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Affrikaten",
+   "punkte": [
+    "Erlaubte Plosiv‑Frikativ‑Kombinationen (Affrikaten): ps‑Raps, pS‑hübsch, pf, ts, tS (Topf, Hatz, Matsch).",
+    "Affrikaten = **homorgan** gebildete Plosiv‑Frikativ‑Abfolgen.",
+    "Können im Ansatz und in der Koda vorkommen, verletzen dort jedoch die Sonoritätsabfolgebeschränkung → manchmal als ein Segment gewertet (umstritten)."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Konsonanten",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Anwendung",
+   "punkte": [
+    "Warum gibt es Silben [.amt.] und [.alm.] nicht [.atm.] und [.haml.]?",
+    "[.amt.] und [.alm.] entsprechen der **Sonoritätsabfolgebeschränkung**, [.atm.] und [.aml.] nicht (Sonorität müsste abnehmen).",
+    "Reihenfolge: **Vokale** > **Liquide** > **Nasale** > **Frikative** > **Plosive**."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Ambisyllabität",
+   "punkte": [
+    "Silbengrenze kann schwer festzustellen, Beispiel: Kippe – [kIp@]; Kiepe – [ki:p@]."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Ambisyllabität (Silbengelenk)",
+   "punkte": [
+    "/p/ in Kippe ist gleichzeitig Koda der ersten und Ansatz der zweiten Silbe → **Silbengelenk**.",
+    "Betonte Silben benötigen mindestens zwei Reimpositionen (Langvokal oder Kurzvokal mit Koda).",
+    "Silbengrenzen müssen nicht zwingend zwischen Segmentgrenzen liegen."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Hawaiianisch",
+   "punkte": [
+    "Viele Sprachen haben stark eingeschränkte Silbenstruktur.",
+    "Hawaiianisch erlaubt keine Koda.",
+    "Beispiele: English *ticket* → hawaiianisch *kikiki*; *market* → *makeke*."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Japanisch (Koda)",
+   "punkte": [
+    "Japanisch erlaubt (außer /n/ und Gemination) keine Kodas → nur KV, V oder KVV‑Silben.",
+    "Fremdwörter werden angepasst, z.B. *Starbucks* → *sutābakkusu*.",
+    "Prozess heißt **Epenthese** (Einfügung eines Stützvokals)."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Japanisch (Mora)",
+   "punkte": [
+    "Japanisch nutzt **Mora** als kleinste prosodische Einheit, jede Mora gleich lang.",
+    "Keine komplexen/simple Moren; gespannte Vokale und Geminaten werden aufgebrochen.",
+    "Beispiel: *kekkon* ‘Hochzeit’ → 4 Moren: ke‑k‑ko‑n."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Vokalharmonie",
+   "punkte": [
+    "Türkisch zeigt **Vokalharmonie**, wichtig für phonologische Prozesse.",
+    "Beispiel Plural: /dal/ → /dallar/ (nach hinteren Vokalen) vs. /diS/ → /diSler/ (nach vorderen Vokalen).",
+    "Endung **‑lar** nach hinteren Vokalen, **‑ler** nach vorderen Vokalen."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Zusammenfassung",
+   "punkte": [
+    "Unterschiede zwischen **Phonetik** und **Phonologie**.",
+    "**Phon**, **Phonem**, **Allophon**.",
+    "Phonologische Prozesse, die **Silbe**, Regeln der **Sonorität**."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Ausblick",
+   "punkte": [
+    "Nächstes Thema: **Sprache und Schrift**.",
+    "Wiederholung von **Phonetik** und **Phonologie** empfohlen.",
+    "Bearbeitung der folgenden Aufgaben."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Aufgabe",
+   "punkte": [
+    "Silbenstruktur für: Bus, Beet, Bett, grau, Anfang.",
+    "Bewertung von Fantasiewörtern (Tumpf, Bmakf, Pfimp, Fpim, Kanl) – mögliche deutsche Wörter? Warum/warum nicht."
+   ]
+  }
+ ]
+}
