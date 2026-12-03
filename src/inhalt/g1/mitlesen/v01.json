@@ -1,0 +1,272 @@
+{
+ "quelle": "c9fb6dbd0b7c7610",
+ "art": 2,
+ "folien": 30,
+ "erstellt": "2026-12-03",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Begrüßung",
+   "punkte": [
+    "V01: Vorstellung und organisatorische Hinweise zum Modul **L1M-G1-Teil A** (Grundlagen der Arithmetik & Diagnose) im WiSe 2026-27."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Ansprechpartner*innen im Modul G1",
+   "punkte": [
+    "Vorlesungsleitung: Prof.in Dr. Anna-Marietha Vogler (inhaltliche Fragen)",
+    "Übungsleitung: Lena Leoci und Lukas Knorr (organisatorische Fragen zu Vorlesung und OLAT)"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Studienaufbau Mathematik L1",
+   "punkte": [
+    "Übersicht über den Aufbau als Kurzfach und Langfach vom 1. bis 6. Semester",
+    "Der erfolgreiche Abschluss von **L1M-G1** ist Teilnahmevoraussetzung für alle anderen Module"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Aufbau Modul G1",
+   "punkte": [
+    "Modul besteht aus G1-A (Arithmetik & Diagnose im WiSe) und G1-G (Geometrie im SoSe)",
+    "Voraussetzungen für den Abschluss: Teilnahmenachweise (TN) in beiden Übungen und Bestehen der Modulabschlussklausur"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Credit Points (CP)",
+   "punkte": [
+    "1 CP entspricht 25–30 Stunden Arbeitsaufwand (**Workload**)",
+    "Modul G1 umfasst 10 CP (G1-A mit 5 CP = 125h–150h; G1-G mit 4 CP = 100h–120h)",
+    "Es verbleiben ca. 6h pro Woche für Hausaufgaben, Vor- und Nachbereitung"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 7,
+   "titel": "Studien- und Prüfungsordnung (SPoL)",
+   "punkte": [
+    "Wichtige Grundlagen in der SPoL auf den Seiten der ABL sowie im Hessischen Lehrerbildungsgesetz (**HlbG**)",
+    "Enthält Infos speziell zum Kurzfach und Langfach Mathematik im Studiengang L1"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Alles klar?",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Adressen und Kontakte",
+   "punkte": [
+    "FB 12, Institut für Didaktik der Mathematik und der Informatik (IDMI), Robert-Mayer-Straße 6-8",
+    "Bibliothek des IDMI im 4. Stock (Öffnungszeiten: Mo–Fr 9–11 Uhr)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Personen in der Lehre",
+   "punkte": [
+    "Professorinnen: Prof.in Dr. Susanne Schnell, Prof.in Dr. Rose Vogel, Prof.in Dr. Anna-Marietha Vogler",
+    "Vorstellung der wissenschaftlichen und pädagogischen Mitarbeiter*innen"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Inhalte SoSe 2026 (G1-G)",
+   "punkte": [
+    "Rückblick auf die 14 Themenwochen von G1-G (Geometrie, Raumvorstellung, Sachrechnen, Größen und Messen)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Veranstaltungsinhalte WiSe 2026-27 (G1-A)",
+   "punkte": [
+    "Wochenübersicht V01–V15 mit den Schwerpunkten Arithmetik sowie Diagnose & Heterogenität",
+    "Termin für die Klausur: 22.02.2027, 10–12 Uhr"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Inhaltlicher Überblick: V02 bis V05",
+   "punkte": [
+    "V02: Lerntheoretische Grundlagen, Grunderfahrungen nach Winter, bildungspolitische Vorgaben",
+    "V03 & V04: Zahlbereich ℕ, **Peano-Axiome**, Zahlaspekte, Zählkompetenzentwicklung und Zahlbegriffserwerb",
+    "V05: **Stellenwertsysteme**, Prinzip der fortgesetzten Bündelung, dezimale und nicht-dekadische Systeme"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Inhaltlicher Überblick: V06 bis V09",
+   "punkte": [
+    "V06 & V07: Grundvorstellungen und Zählstrategien bei Addition, Subtraktion, Multiplikation und Division",
+    "V08: Kopfrechnen, **halbschriftliches Rechnen**, Notationsformen und Strategien",
+    "V09: **EIS-Prinzip**, Darstellungsvernetzung, **Algorithmus** als fundamentale Idee und schriftliche Verfahren"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Inhaltlicher Überblick: V10 und V11",
+   "punkte": [
+    "V10: Argumentieren, Begründen, Beweisen (experimentell, inhaltlich-anschaulich, formal-deduktiv)",
+    "V11: **Direktes Beweisen** und **Vollständige Induktion** (Induktionsanfang, -voraussetzung, -schluss)"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Inhaltlicher Überblick: V12 bis V15",
+   "punkte": [
+    "V12: Diagnosebegriff, Verfahren, Standortbestimmung und Fehleranalyse",
+    "V13 & V14: Heterogenität, **natürliche Differenzierung**, Arbeitsmittel und **produktives Üben**",
+    "V15: Rückschau und Klausurvorbereitung"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Termine, Fristen und Teilnahme",
+   "punkte": [
+    "Vorlesung montags 10–12 Uhr; OLAT-Einschreibung 01.09.–01.11.2026",
+    "Übungsgruppen-Anmeldung via LSF/QIS bis 15.10.2026, 08:00 Uhr",
+    "Klausur am 22.02.2027 (10:15–11:45 Uhr) nach dem 2. Semester"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Vorlesungsinformationen",
+   "punkte": [
+    "Wöchentlich montags 10:15–11:45 Uhr in Präsenz im HV (römisch), Campus Bockenheim",
+    "Foliensätze werden spätestens zur Vorlesung auf OLAT bereitgestellt",
+    "Empfehlung zum Selbststudium von Fachliteratur zur Klausurvorbereitung"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Aufbau der Übungen",
+   "punkte": [
+    "Verpflichtende aktive Teilnahme; Bearbeitung von Präsenzaufgaben im Tutorium und Hausaufgaben zuhause",
+    "Bereitstellung der Übungsblätter jeden Montag ab ca. 12 Uhr auf OLAT"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Übungen: Hausaufgaben",
+   "punkte": [
+    "Abgabe zu Beginn der nächsten Übung",
+    "Zwei Modi: **Selbstkorrekturaufgabe**/**Klausuraufgabe** (mit OLAT-Lösung) und **Feedbackaufgabe** (kommentiert vom Tutor)"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Übungen: Präsenzaufgaben",
+   "punkte": [
+    "Gute Vorbereitung vorausgesetzt (Vorlesungsinhalt kennen, Material parat haben)",
+    "Aktive Mitarbeit im Tutorium (Kleingruppenarbeit, Ergebnisse präsentieren, Diskutieren)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Voraussetzungen für die aktive Teilnahme (TN)",
+   "punkte": [
+    "Maximal 2 Fehltermine bei den Präsenzaufgaben",
+    "Maximal 2 nicht abgegebene Hausaufgaben",
+    "Ansprechpartner: Lena Leoci und Lukas Knorr"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Modulabschlussklausur am 22.02.2027",
+   "punkte": [
+    "Prüfungsdauer: 90 Minuten (10:15–11:45 Uhr); umfasst Arithmetik und Geometrie",
+    "Erstes Semester schreibt nach dem SoSe 2027; Wiederholer nach Vorlesungsbesuch im WiSe 2026/27",
+    "Vorherige Prüfungsanmeldung über Goethe Campus ist zwingend erforderlich"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Zugang zu den Kursmaterialien (OLAT)",
+   "punkte": [
+    "Selbstständige Einschreibung im OLAT-Kurs bis 01.11.2026",
+    "OLAT enthält Materialien zu G1-A, Materialpakete aus G1-G (SoSe 2026) und Selbstlernumgebungen"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Zugang zu den Kursmaterialien (OLAT)",
+   "punkte": [
+    "Aktuelle Infos & Hinweise, u.a. weiterführende Literatur",
+    "Inhalte des aktuellen Semesters (G1-A) und des letzten Semesters (G1-G): Materialpakete aus SoSe 2026",
+    "Selbstlernumgebungen zum selbstständigen Erarbeiten (freiwilliges Angebot)"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Zugang zu den Kursmaterialen (OLAT)",
+   "punkte": [
+    "Wöchentlich erscheinende Vorlesungsfolien herunterladen",
+    "Übungsblätter und Lösungsskizzen einsehen und herunterladen"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Zugang zu den Kursmaterialen (OLAT)",
+   "punkte": [
+    "Privater Kursbereich: Sie sehen nur Ihre eigene Übungsgruppe",
+    "Kontaktaufnahme mit Ihrem/Ihrer Tutor:in"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Empfehlungen zur Selbstorganisation",
+   "punkte": [
+    "Termine im Blick behalten, untereinander vernetzen und aktiv mitarbeiten",
+    "Fristgerechte Abgabe der Aufgaben einhalten; bei Problemen frühzeitig Tutor*innen kontaktieren"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Hilfreiche Literatur",
+   "punkte": [
+    "Übersicht der Fachliteratur (u. a. Benölken et al., Götze et al., Hasemann & Gasteiger, Krauthausen, Padberg et al., PIKAS/adi DZLM)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Fragen und Verabschiedung",
+   "punkte": [
+    "Abschlussfolie mit Raum für Fragen und Wünschen für das Semester"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "quelle": "c4113357bb711850",
+ "art": 2,
+ "folien": 84,
+ "erstellt": "2026-12-03",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "Viktor Kö hlich – koehlich@em.uni-frankfurt.de",
+    "Sitzung 7: Morphologie II",
+    "23.11.2026/25.11.2026",
+    "1 / 84"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 4,
+   "titel": "Inhaltsverzeichnis",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Artikulatorische Phonetik, Phonologie, Graphematik, Morphologie",
+    "Wichtige Begriffe: Phon, Phonem, Allophon, Graph, Graphem, Allograph, Morphem, Allomorph",
+    "Phonologische Prozesse, Silbe, Sprache und Schrift, Morpheme, Morphemklassifikation, Flexion"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Wiederholung",
+   "punkte": [
+    "Wie stellt man **Morpheme** dar?",
+    "Wie lautet das Plural‑Allomorph bei den Nomen *Tempel* und *Salz*?",
+    "Was ist **Flexion**?",
+    "Nach welchen Kategorien flektieren Nomen, Verben und Adjektive im Deutschen?"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Flexion und Wortarten",
+   "punkte": [
+    "**Unflektierbare** Wortarten: Adverbien, Interjektionen, Konjunktionen, Partikeln, Präpositionen",
+    "**Flektierbare** Wortarten: Rest (Verben **konjugierbar**, Nomen **deklinierbar**, Adjektive **komparierbar**, Pronomen nicht)",
+    "Unterscheidung: konjugierbar (nach Tempus) vs. deklinierbar (nach Kasus)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Flexion – Kategorien",
+   "punkte": [
+    "geh: **Tempus**, **Komparation**",
+    "Kraft: **Kasus**, **Numerus**",
+    "alt: **Genus**, **Kasus**, **Numerus**, **Komparation**",
+    "mit: –; der: **Genus**, **Kasus**, **Numerus**; find: **Numerus**, **Tempus**"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Aufgabe – Segmentierung",
+   "punkte": [
+    "Segmentieren Sie die Lemmata: *Rührei*, *Eimer*, *Mogelei*, *essbar*, *gegessene*, *Rechner*",
+    "Klassifizieren Sie die Morpheme nach Basis‑, Wortbildungs‑ und Flexionsmorphem"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Lösungen – Morphem‑Analyse",
+   "punkte": [
+    "*Eimer*: Basis = freies Nomen",
+    "*Mogelei, essbar, gegessene, Rechner*: jeweils **Basis** + Wortbildungs‑ bzw. **Flexions‑**morphem (vgl. Folie)"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Heute",
+   "punkte": [
+    "Themen: Morphologie Teil II – **Derivation**, **Komposition**, Kopfbegriff",
+    "Literatur: Busch & Stenschke (2018) Kap. 5‑6; Meibauer et al. (2015) Kap. 2"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Gliederung",
+   "punkte": [
+    "**Derivation**: **Reine Derivation**, **Konversion**",
+    "**Komposition**: **Allgemeines**, **Kompositionstypen**, **Strukturbäume**, **Semantik der Komposition**, **Sonderfälle**, **Ausblick**"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Gliederung",
+   "punkte": [
+    "**Derivation**: **Reine Derivation**, **Konversion**",
+    "**Komposition**: **Allgemeines**, **Kompositionstypen**, **Strukturbäume**, **Semantik der Komposition**, **Sonderfälle**, **Ausblick**"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Teilgebiete der Morphologie",
+   "punkte": [
+    "**Wortbildung** vs. **Flexion** (Beispiele: Haus → Hauses, gehen → gingst, Lehr + stück, un + glaub + lich, heiser → heiserer, Wasser+eis, schein+bar, grau+blau, Plan+ung)"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Unterschied Derivation, Komposition, Flexion",
+   "punkte": [
+    "Was unterscheidet **Derivation** von **Komposition** und **Flexion**?"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Definition Derivation",
+   "punkte": [
+    "**Derivation** bildet neue Lexikoneinträge (Lemmata) durch **Affixe**, ggf. mit Wortartwechsel",
+    "Unterschied zu **Flexion**: neues Wort, nicht nur neue Wortform",
+    "Unterschied zu **Komposition**: Nutzung gebundener, nicht‑lexikalischer Morpheme"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Beispiele Derivation",
+   "punkte": [
+    "Mit Wortartänderung: Gesetz → gesetzlich, Zweifel → zweifelhaft, zerstören → Zerstörung",
+    "Ohne Wortartänderung: kaufen → verkaufen, Busch → Büsche, Frau → Frauchen"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Derivationsaffixe – Einschränkungen",
+   "punkte": [
+    "**Derivationsaffixe** sind nicht beliebig kombinierbar; es gelten morphologische, phonologische, semantische und syntaktische Beschränkungen",
+    "Beispiele für unwohlgeformte Wörter: *grün‑bar, *heiter‑ung, *such‑lich, *zer‑Wald, *gestern‑schaft"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Morphologische Beschränkungen",
+   "punkte": [
+    "**-bar** verbindet sich in der Regel mit Verben → Deverbativa (verwertbar, brauchbar, auffindbar, zahlbar)",
+    "**-heit / -keit** verbindet sich mit adjektivischen Stämmen → Deadjektiva (Offenheit, Stummheit, Schönheit, Gewandheit, Sauberkeit, Verwertbarkeit, Zählbarkeit, Väterlichkeit)"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Herkunfts‑Beschränkung",
+   "punkte": [
+    "Produktivität variiert bei **-abel**; akzeptabel: profitabel, rentabel; *annehmabel, *verwertabel sind unproduktiv"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Morphologische Basis‑Beschränkung",
+   "punkte": [
+    "Zirkumfix **Ge‑‑e** nicht mit Partikel‑ oder prägifizierten Verben (z. B. *Geherumrenne, *Geanhupe)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Semantische Beschränkung",
+   "punkte": [
+    "**Ge‑‑e** nicht mit statischen Verben; Beispiele: *Gewisse, *Gekenne, *Geheiße, *Gewohne – warum keine Nominalisierung mit wissen, kennen, heißen, wohnen?"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Phonologische Beschränkung",
+   "punkte": [
+    "Nach betonter Silbe → **-heit**, nach unbetonter Silbe → **-keit**, nach Schwa‑Silbe beides möglich (z. B. Dankbarkeit vs. *Dankbarheit)"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Syntaktische Beschränkung",
+   "punkte": [
+    "**-bar** meist mit transitiven Verben (spürbar, erkennbar, vorstellbar); Ausnahmen bei intransitiven Verben (*lachbar, *schlafbar, *hustbar)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Pragmatische Beschränkung – -er",
+   "punkte": [
+    "**-er** bildet Agens‑ und Instrumentnominalisierungen (Lehrer, Schalter); Person‑Nomen muss eindeutig bestimmbar sein (z. B. #Sager vs. Jasager, #Aufsteher vs. Frühaufsteher)"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Lexikalische Blockierung",
+   "punkte": [
+    "-er‑Suffix ist blockiert, wenn bereits ein Lemma mit gleicher Bedeutung existiert (kaufen → Käufer; kochen → #Kocher, stattdessen Koch)"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Produktivität von Affixen",
+   "punkte": [
+    "**Produktivität** ist graduell: unproduktiv (‑t, Alt‑er), gelegentlich produktiv (‑nis, ‑tum), produktiv (‑ung, ‑bar, ‑er); Beispiel: chatgpt‑bar"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Gliederung",
+   "punkte": [
+    "**Derivation**: **Reine Derivation**, **Konversion**",
+    "**Komposition**: **Allgemeines**, **Kompositionstypen**, **Strukturbäume**, **Semantik der Komposition**, **Sonderfälle**, **Ausblick**"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Konversion",
+   "punkte": [
+    "Bildung von Nomen aus Verben (Treffen, Rennen) und aus Adjektiven (Grün, Schöne) ohne Affixe; Unterart der **Derivation**"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Konversion",
+   "punkte": []
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Denkübung: Wörter mit Derivation",
+   "punkte": [
+    "Überlegen Sie Wörter, die durch Derivation entstanden sind: mindestens eines mit Suffix, eines mit Präfix und eines durch Konversion."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Gliederung",
+   "punkte": [
+    "1 Rückblick – 2 Derivation – 3 Köpfe – 4 Komposition – 5 Ausblick."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Hierarchie der Wortstruktur",
+   "punkte": [
+    "Entscheidung über Wortart: Stamm/Basis vs. Derivationsaffix?",
+    "Beispiele: ver‑ (verlaufen, vergessen, Verwunderung, verwundbar); un‑ (Unglück, unauffindbar, Unheiliger); -ei (Pendelei, Betrügerei); -schaft (Freundschaft, Vaterschaft, Belegschaft); -lich (täglich, gelblich, freundlich)."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Hierarchie der Wortstruktur (Fortsetzung)",
+   "punkte": [
+    "Am weitesten rechts stehendes Morphem bestimmt die Wortart; Derivationssuffixe entscheiden, Präfixe nicht unbedingt.",
+    "Suffixe: -ei → Nomen, -schaft → Nomen, -lich → Adjektiv."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Beispiel: Präfix ver‑",
+   "punkte": [
+    "ver‑ ist nicht wortartenspezifisch: verlaufen – Verb; Verwunderung – Nomen; verwundbar – Adjektiv."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Derivation Schritt für Schritt",
+   "punkte": [
+    "Ausgangspunkt: untragbar; Zerlegung: un + trag + bar; Kombinationsregeln: V+bar, N+bar, A+bar; un+V, un+N, un+A."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Baumdiagramm: 1. Schritt",
+   "punkte": [
+    "untragbar → tragbar (A); Struktur: trag + bar (V + A)."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Baumdiagramm: 2. Schritt",
+   "punkte": [
+    "untragbar; Wortartbestimmung durch Kopf (A); Struktur: un {A}/{A/N} + trag {V} + bar {A}."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Kopfbestimmung",
+   "punkte": [
+    "Das am weitesten rechts stehende Morphem ist der Kopf; der Kopf projiziert seine Merkmale und wählt Komplemente."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Beispiel: zählbar",
+   "punkte": [
+    "Kopf ist das Adjektivmorphem -bar → zählbar ist ein Adjektiv."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Beispiel zählbar (Erklärung)",
+   "punkte": [
+    "Das Adjektivmorphem -bar macht das Derivat zum Adjektiv."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Beispiel: Zählbarkeit",
+   "punkte": [
+    "Kopf ist das Nomenmorphem -keit; Struktur: zählbar {A} + keit {N}."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Beispiel Zählbarkeit (Ergebnis)",
+   "punkte": [
+    "Morphem -keit bestimmt, dass das Derivat ein Nomen ist."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Frage zu Derivationssuffixen",
+   "punkte": [
+    "Warum besitzen Derivationssuffixe Wortartmerkmale? (Beispiel zählbar {A})."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Antwort zu Derivationssuffixen",
+   "punkte": [
+    "Suffixe bestimmen die Wortart des komplexen Wortes; zumindest tun dies Suffixe."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Mehr Merkmale: Frauchen",
+   "punkte": [
+    "Welches Morphem ist der Kopf? (Frauchen)."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Genusmerkmale von -chen",
+   "punkte": [
+    "-chen vererbt sein Genus an das nominale Derivat; Frauchen {Neutrum}; Frau+chen {Fem}{Neutrum}."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Take‑home‑Message",
+   "punkte": [
+    "Kopf bestimmt grammatische Eigenschaften des Wortbildungsprodukts; Projektion überträgt diese Eigenschaften; Kopfvererbungsprinzip; Im Deutschen gilt die Right‑Hand‑Head‑Rule."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Interim‑Zusammenfassung",
+   "punkte": [
+    "Bisher: Morphologie, Morphem, Allomorphie, Flexion, Wortarten, Derivation, Kopf. Jetzt: Komposition. Aufgabe: Fragen diskutieren; Begriffe wiederholen."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation – 3 Köpfe – 4 Komposition – 5 Ausblick."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation – 3 Köpfe – 4 Komposition – 5 Ausblick."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Komposition – Beispiele",
+   "punkte": [
+    "Lehr+stück; Wasser+eis; grau+blau."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Komposition – weitere Beispiele",
+   "punkte": [
+    "Bunde+s+präsident; Rück+tritt; Wander+vogel; Mit+bewohner; Groß+meister; riesen+groß; hell+gelb; staub+saugen; leer+laufen; dreh+bohren; immer+fort; nötig+en+falls."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Wortmonster – Monsterworte",
+   "punkte": []
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Komposition vs Flexion",
+   "punkte": [
+    "Komposition = Wortbildung durch Kombination freier Morpheme; Flexion ist Wortformbildung; Flexion erzeugt neue Wortform, Komposition neues Lemma."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Komposition vs Derivation",
+   "punkte": [
+    "Komposition ohne Affixe; Beide erzeugen ein neues Lemma."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Bedeutungsänderung durch Reihenfolge",
+   "punkte": [
+    "Hausmusik – Musikhaus; Lehnsessel – Sessellehne; Rotwein – weinrot (Bedeutung und grammatische Eigenschaften ändern sich)."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Kopfposition bei Komposition",
+   "punkte": [
+    "Kopf steht rechts im Deutschen; Rotwein: Nomen; weinrot: Adjektiv; Musikhaus: Neutrum; Hausmusik: Femininum."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Kopf und Kern",
+   "punkte": [
+    "Kopf bestimmt grammatische Eigenschaften (Wortart, Genus) der Projektion; Kern trägt die Grundbedeutung des Kompositums."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Kopf und Kern – Beispiel Wildschwein",
+   "punkte": [
+    "Wildschwein = A+N; Nomen, Neutrum; Kern projiziert semantische Eigenschaften → ‘wildes Schwein’."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Kopf und Kern",
+   "punkte": [
+    "Keine ‘kopflosen’ **Komposita**, aber ‘kernlose’ (z.B. Untertasse ≠ Tasse, Grün­schnabel ≠ Schnabel, Wandervogel ≠ Vogel).",
+    "‘Kernlose’ **Komposita** werden **exozentrisch** genannt.",
+    "Normalfall: **Kopf** = **Kern** → **endozentrisch**.",
+    "Beispiel: Mein Liebling: Silberfisch."
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Gliederung",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Determinativkomposita",
+   "punkte": [
+    "**Determinativkomposita**: klassische Komposita aus mindestens zwei einfachen oder abgeleiteten Stämmen.",
+    "Zweites Element = **Kern** und **Kopf** (Determinatum).",
+    "Erstes Element = **Determinans**, bestimmt das Determinatum näher.",
+    "Beispiele: Computer + Programm, Schul + Heft, Edel + Gas, Falsch + Geld."
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Rektionskomposita",
+   "punkte": [
+    "Erstes Glied verhält sich wie syntaktisches Objekt des zweiten Glieds; semantische Relation ist festgelegt.",
+    "Unterklasse der **Determinativkomposita**.",
+    "Beispiele: Autofahrer (fahren(Auto)(x)), Wetterbeobachter, Mathematiklehrer."
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Kopulativkomposita",
+   "punkte": [
+    "Mindestens zwei Stämme, beide Bestandteile gleichberechtigt (parataktisch).",
+    "Glieder bezeichnen verschiedene Seiten der Projektion.",
+    "Beispiele: blau‑grün, süß‑sauer, Strumpf‑hose, nord‑ost, Österreich‑Ungarn, Meyer‑Landrut, nass‑kalt."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Possessivkomposita",
+   "punkte": [
+    "Mindestens zwei Stämme, immer **exozentrisch**.",
+    "Zweites Element ist **Kopf**, aber nicht **Kern**.",
+    "Beispiele: Rot + kehlchen, Milch + gesicht, Dumm + kopf."
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Univerbierung",
+   "punkte": [
+    "Grenzfall der Komposition: Präposition + Nomen häufig zusammen, wachsen im Grammatikalisierungsprozess.",
+    "Beispiele: aufgrund, anstelle, mithilfe, zugunsten, infrage (vgl. auf Grund, an Stelle, …).",
+    "Das Produkt kann andere Eigenschaften als seine Teile haben.",
+    "Unklar: Wo ist der **Kopf**?"
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Übung: Wortbestandteile",
+   "punkte": [
+    "Bestimmen Sie für die Wörter rot‑weiß, Universitäts‑lehrer, Haus‑katze, welche Rolle die beiden Bestandteile innehaben."
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Strukturbäume – Ambiguitäten",
+   "punkte": [
+    "Komposita können zweideutig sein: Rotweinglaskiste = Kiste für Rotweingläser oder Glaskiste für Rotwein."
+   ]
+  },
+  {
+   "von": 71,
+   "bis": 71,
+   "titel": "Strukturbaum‑Beispiel 1",
+   "punkte": [
+    "Rotweinglaskiste → Rotweinglas + Kiste → Rotwein + Glas → rot + Wein."
+   ]
+  },
+  {
+   "von": 72,
+   "bis": 72,
+   "titel": "Strukturbaum‑Beispiel 2",
+   "punkte": [
+    "Rotweinglaskiste → Rotwein + Glaskiste → rot + Wein + Glas + Kiste."
+   ]
+  },
+  {
+   "von": 73,
+   "bis": 73,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 74,
+   "bis": 74,
+   "titel": "Semantik – Beispiel Schweineschnitzel",
+   "punkte": [
+    "Ein Schweineschnitzel ist ein Schnitzel vom Schwein; Frage: Was ist ein Jägerschnitzel?",
+    "Welches semantische Verhältnis besteht zwischen Determinans und Determinatum?",
+    "Bedeutung wird häufig kontextuell festgelegt, z.B. Gold in Goldkette, Goldwaage, Goldesel, …"
+   ]
+  },
+  {
+   "von": 75,
+   "bis": 75,
+   "titel": "Semantik – Gold",
+   "punkte": [
+    "Goldkette = Kette aus Gold; Goldwaage = Waage zum Wiegen von Gold; Goldesel = Esel, der Gold produziert; Goldhändler = Händler, der mit Gold handelt.",
+    "Goldstandard = Währungsstandard, definiert durch Feingold; Goldpreis = Preis für eine bestimmte Menge Gold."
+   ]
+  },
+  {
+   "von": 76,
+   "bis": 76,
+   "titel": "Semantik – Fischfrau",
+   "punkte": [
+    "Komposition drückt allgemeine Verbindung aus (Willmann 1896, zitiert in Eisenberg 2020).",
+    "Fischfrau (nach Heringer 1984, zitiert in Eisenberg 2020) kann bedeuten: Frau eines Fisches; Frau, die Fisch verkauft; Frau, Sternzeichen Fische; Frau, die nie Fisch isst usw.",
+    "Bedeutung häufig kontextuell festgelegt."
+   ]
+  },
+  {
+   "von": 77,
+   "bis": 77,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 78,
+   "bis": 78,
+   "titel": "Sonderfälle",
+   "punkte": [
+    "Amalgamierung (Kofferwort/Portmanteau): Brunch, Teuro, Tomoffel, Kamelefant; Blending: Amtsschimmelpilz, Bilanzknecht.",
+    "Kontamination: Demokratur, verschlimmbessern; Kurzwörter (Akronyme): Auto, Rad, PKW; Multisegmentale Kurzwörter: Schiri, Vokuhila, Kirmess."
+   ]
+  },
+  {
+   "von": 79,
+   "bis": 79,
+   "titel": "Reduplikation",
+   "punkte": [
+    "Reduplikation = Komposition von Allomorphen mit phonologischer Variation.",
+    "Beispiele: Hickhack → hacken; Mischmasch → mischen; Schickimicki → schick."
+   ]
+  },
+  {
+   "von": 80,
+   "bis": 80,
+   "titel": "Gliederung (Wiederholung)",
+   "punkte": [
+    "1 Rückblick – 2 Derivation (Reine Derivation, Konversion) – 3 Köpfe – 4 Komposition (Allgemeines, Typen, Strukturbäume, Semantik, Sonderfälle) – 5 Ausblick"
+   ]
+  },
+  {
+   "von": 81,
+   "bis": 81,
+   "titel": "Wesentliches von heute",
+   "punkte": [
+    "Begriffe: Flexion, Derivation, Komposition.",
+    "Verschiedene Aufgaben der Morphologie, Arten der Wortbildung.",
+    "Strukturbäume + **Kopf**."
+   ]
+  },
+  {
+   "von": 82,
+   "bis": 82,
+   "titel": "Rückblick – Aufgabe",
+   "punkte": [
+    "Wie viele Wörter enthält der Satz: ‘Fliegt die Fliege oder flog die Fliege zu den Fliegen?’"
+   ]
+  },
+  {
+   "von": 83,
+   "bis": 83,
+   "titel": "Ausblick",
+   "punkte": [
+    "Weiter zur Satzebene – Syntax.",
+    "Morphologie‑Kenntnisse sind wichtig – bitte wiederholen.",
+    "Aufgaben bearbeiten."
+   ]
+  },
+  {
+   "von": 84,
+   "bis": 84,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Bestimmen Sie die Wortbildungsart für: Geschirrspüler, Geschirrspülmaschine, Leasing, verfassungswidrig, Privatisierung, Brunch, HSV, (das) Schreiben, (das) Hoch, filtern, unhöflich, Gerede, verrechnen, Kripo.",
+    "Entwickeln Sie weitere mehrdeutige **Komposita**.",
+    "Zerlegen Sie die Wörter Verkaufskandidat, Umweltfreundlichkeitsgegner, umdenkbar und bestimmen Sie jeweils den **Kopf**."
+   ]
+  }
+ ]
+}

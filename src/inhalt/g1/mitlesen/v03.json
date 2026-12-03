@@ -1,0 +1,391 @@
+{
+ "quelle": "a0c4ceada60d5652",
+ "art": 2,
+ "folien": 40,
+ "erstellt": "2026-12-03",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel & Angaben",
+   "punkte": [
+    "**Prof.in Dr. Anna-Marietha Vogler**, **Lena Leoci** & **Lukas Knorr**",
+    "Grundlagen der **Arithmetik** & **Diagnose**, V03: **Natürliche Zahlen** und **Zahlaspekte**",
+    "Modul **L1M‑G1‑Teil A**, WiSe **2026‑27**",
+    "26. Oktober **2026**"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Veranstaltungsübersicht WiSe 2026‑27",
+   "punkte": [
+    "Klausur: 22.02.2027, 10‑12 Uhr",
+    "Woche 1 – 12 Okt 2026: V01 Begrüßung und Organisation",
+    "Woche 3 – 26 Oct 2026: V03 **Natürliche Zahlen** und **Zahlaspekte**",
+    "Schwerpunkt **Arithmetik** (V06‑V10) und **Diagnose** (V12‑V15)"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Inhalt des Foliensatzes",
+   "punkte": [
+    "Zahlbereich **ℕ** – **Natürliche Zahlen**",
+    "**Zahlaspekte** natürlicher Zahlen",
+    "Zahlerwerb und **mentale Repräsentation** von Zahlen",
+    "Quelle: (Benz, **Peter‑Koop**, **Grüßing**, 2015, S. 117)"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Überblick über die Zahlbereiche",
+   "punkte": [
+    "**ℕ** (Natürliche Zahlen) – ggf. inkl. 0, Schreibweise **ℕ₀**",
+    "**ℕ** ⊂ **ℤ** ⊂ **ℚ** ⊂ **ℝ** – jede **natürliche Zahl** ist zugleich ganze, rationale und reelle Zahl",
+    "Beispiele: **ℕ** = 0, 1, 2,…; **ℤ** Ergänzung um negative Zahlen; **ℚ** Ergänzung um Brüche; **ℝ** Ergänzung um irrationale Zahlen (π, e)"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Zweck verschiedener Zahlbereiche",
+   "punkte": [
+    "**ℕ** – Anzahlen, Ordnungen, Rechenzahlen",
+    "**ℤ** – Relativ zu einer Vergleichsmarke (z. B. über/unter Null)",
+    "**ℚ** – Anteile eines Ganzen, Verhältnisse",
+    "**ℝ** – beliebig genaue Näherungen (Konstruktion)"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Mathematische Fundierung der Natürlichen Zahlen",
+   "punkte": [
+    "Wie sieht die Menge aus? Welche Eigenschaften? Wie viele?",
+    "Charakterisierung über **Axiome**",
+    "**Axiome** = Aussagen, deren Gültigkeit nicht weiter hinterfragt wird"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Peano‑Axiome für ℕ₀",
+   "punkte": [
+    "1. 0 ∈ **ℕ₀**; 2. Jeder **x ∈ ℕ₀** hat genau einen Nachfolger **x + 1**",
+    "3. 0 ist kein Nachfolger; verschiedene Zahlen haben verschiedene Nachfolger",
+    "4. Prinzip der vollständigen Induktion (Axiom 5)"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Perlenkettenmodell für ℕ",
+   "punkte": [
+    "Visualisierung: Zahlen wie Perlen auf einer Kette",
+    "Nummerierung zeigt Richtung +1",
+    "Jede Zahl hat exakt einen Nachfolger",
+    "0 ist kein Nachfolger einer natürlichen Zahl (Padberg et al., 2010)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Welche Kette stellt ℕ₀ dar?",
+   "punkte": [
+    "Nur eine Kette erfüllt alle **Peano‑Axiome**",
+    "Kette 1 verletzt Axiom 3 (0 hat Nachfolger)",
+    "Kette 2 verletzt Axiom 2 (eine Zahl hat mehrere Nachfolger) und Axiom 4 (unterschiedliche Zahlen gleichen Nachfolger)",
+    "Kette 3 erfüllt alle Axiome"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Anzahl der Natürlichen Zahlen",
+   "punkte": [
+    "Theoretisch abzählbar durch Aufzählen, aber unendlich lange Beschäftigung",
+    "Grund: jede Zahl hat einen Nachfolger (Peano‑Axiom 2)",
+    "Mächtigkeit der Menge ist **abzählbar unendlich**",
+    "Mächtigkeit = Fachbegriff für Anzahl der Elemente einer Menge"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Inhalt des Foliensatzes",
+   "punkte": [
+    "Zahlbereich **ℕ** – **Natürliche Zahlen**",
+    "**Zahlaspekte** natürlicher Zahlen",
+    "Zahlerwerb und **mentale Repräsentation** von Zahlen"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Übung: Gedanken zu einer Zahl",
+   "punkte": [
+    "Notieren/zeichnen Sie alles, was Ihnen zur genannten Zahl einfällt – je mehr, desto besser"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Zahlaspekte natürlicher Zahlen",
+   "punkte": [
+    "Wofür braucht man **Natürliche Zahlen**?",
+    "Wie kann man sie in verschiedenen Kontexten deuten? – Grundvorstellungen",
+    "Ziel: neben Zählkompetenz weitere Zahlaspekte kennenlernen und vertiefen"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Übersicht: sieben Zahlaspekte",
+   "punkte": [
+    "1. **Kardinalzahlaspekt**",
+    "2. **Ordinalzahlaspekt** (Ordnungs‑ & Zählzahl)",
+    "3. **Maß‑, Operator‑** und **Rechenzahlaspekt** (algebraisch, algorithmisch)",
+    "4. **Kodierungs‑** und **Relationaler Zahlaspekt**"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Kardinalzahlaspekt",
+   "punkte": [
+    "Beschreibt Anzahlen von Elementen in einer Menge – Frage „Wie viele?“, z. B. Max hat zwei Brüder",
+    "Weitere Beispiele: fünf Äpfel; 253 Studierende (Krauthausen & Scherer 2007; Padberg & Benz 2011)"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Ordinalzahlaspekt – Ordnungszahl",
+   "punkte": [
+    "Kennzeichnet Reihenfolge, Frage „An welcher Stelle?“, z. B. Ayla ist Erster beim Wettlauf",
+    "Beispiel: 28. Oktober"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Ordinalzahlaspekt – Zählzahl",
+   "punkte": [
+    "Kennzeichnet Reihenfolge im Zählprozess, z. B. Startnummer 3",
+    "Beispiel: Seite 112 im Buch"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Maßzahlaspekt",
+   "punkte": [
+    "Zahlen als Größenangaben zu einer Einheit, Frage „Wie lang?, Wie teuer?, Wie schwer?“, z. B. 2 km Schulweg",
+    "Weitere Beispiele: 12 min zur Schule; 60 ct Banane"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Operatoraspekt",
+   "punkte": [
+    "Zahlen geben Vielfachheit einer Handlung an, Frage „Wie oft?“, z. B. 44‑mal bis Weihnachten",
+    "Beispiel: nach zweimal Klatschen kommt dreimal Schnipsen"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Rechenzahlaspekt",
+   "punkte": [
+    "Algebraisch: Zahlen als Bausteine, Rechenregeln betont (z. B. 36 + 17 = 17 + 36)",
+    "Algorithmisch: Manipulation von Ziffern nach festen Regeln (z. B. 321 + 123)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Kodierungsaspekt",
+   "punkte": [
+    "Zahlen dienen zur Kennzeichnung, nicht zum Rechnen, z. B. Postleitzahl 63607",
+    "Beispiel: Telefonnummer 069/123456"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Relationaler Zahlaspekt – Aufgabe 1",
+   "punkte": [
+    "Zeichnen Sie Zahlenstrich 0‑1000 und tragen 217 ein",
+    "Zeichnen Sie Zahlenstrich 200‑220 und tragen 217 ein",
+    "Reflexion: Vorgehensweise und aktivierte Vorstellungen"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Relationaler Zahlaspekt – Aufgabe 2",
+   "punkte": [
+    "Zahlenstrich 200‑220 mit Markierungen 210, 215, 217"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Relationaler Zahlaspekt – Bedeutung",
+   "punkte": [
+    "Zahlen werden durch räumlich‑geometrische Beziehungen repräsentiert",
+    "5er‑ und 10er‑Reihe als Orientierung, wichtig für arithmetische Kompetenzen",
+    "Beispiele: 5 liegt zwischen 2 und 7; 18 liegt vor 20"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Zahlaspekte – Überblick & Reflexion",
+   "punkte": [
+    "Reflexion zum **Operatoraspekt**: Was fiel Ihnen zu 12 ein?",
+    "Identifizieren Sie verschiedene Zahlaspekte",
+    "Unterscheidung: erste vier mit inhaltlicher Interpretation, letzte drei ohne"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Erweiterung der Zahlaspekte",
+   "punkte": [
+    "**Geometrischer Aspekt** – Nutzung in geometrischen Zusammenhängen (z. B. Dreieck)",
+    "**Narrativer Aspekt** – symbolische Bedeutung in Märchen, z. B. 13 als Unglückszahl",
+    "Quelle: (Benz, **Peter‑Koop**, **Grüßing**, 2015, S. 121)",
+    "Ergänzt durch **Lorenz** (2012)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Analyse: Zahlaspekte im Text",
+   "punkte": [
+    "Kurzgeschichte zu Deniz (Alter, Geburtstag, Freunde, Platzierung)"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Verknüpfung der Zahlaspekte",
+   "punkte": [
+    "Zählen verbindet Ordinal‑ (Zählzahl) und Kardinalaspekt",
+    "Kinder bringen Vorerfahrungen mit, oft unsystematisch",
+    "Ziel: Erfahrungen ergänzen, Beziehungen zwischen Aspekten vertiefen",
+    "Entwicklung eines umfassenden Zahlbegriffs"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Rückblick: Peano‑Axiome",
+   "punkte": [
+    "Axiome legen natürlichen Zahlen die Ordinal‑ (Zähl‑) Sicht zugrunde",
+    "Betrachtet werden Reihenfolge und Nachfolger/Vorgänger"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Überblick über diesen Foliensatz",
+   "punkte": [
+    "Fokus auf Zahlerwerb und mentale Repräsentation von Zahlen"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Zahlerwerb & mentale Repräsentation von Zahlen",
+   "punkte": [
+    "Unstrukturierte Menge an Hundefiguren als Ausgangslage für die Frage „Wie viele habe ich?“",
+    "Zählen als Eins-zu-Eins-Zuordnung im Zusammenspiel von Lautsprache, Gesten und Handlung",
+    "12 als Zählergebnis"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Modell zum Aufbau des Zahlbegriffs",
+   "punkte": [
+    "**Ebene I: Basisfertigkeiten** nach Scherer & Moser-Opitz (2010)",
+    "Unterscheiden kleiner Anzahlen (1-4 Elemente) und Vergleichen von Mengen bezogen auf räumliche Ausdehnung (noch nicht numerisch)",
+    "Erwerb der Zahlwörter und Aufsagen der Zahlwortreihe ohne notwendige Zuordnung zu konkreten Mengen"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Modell zum Aufbau des Zahlbegriffs",
+   "punkte": [
+    "**Ebene II: Anzahlkonzept** (Erkenntnis: Zahlwörter repräsentieren Mengen)",
+    "Phase 1: Zahlwörter bedeuten 'wenig' (1 oder 2) oder 'viel' (20 oder 100), exakter Vergleich noch nicht möglich",
+    "Phase 2: Korrekte Zuordnung, exakter Mengenvergleich, Verständnis der Zählprinzipien, Mengenveränderung durch Zu-/Abnahme und **Teil-Ganzes-Konzept**"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Modell zum Aufbau des Zahlbegriffs",
+   "punkte": [
+    "**Ebene III: Mengenrelationen als Anzahlen** (Übergang zu arithmetischem Verständnis)",
+    "Zusammensetzung und Zerlegung von Anzahlen (z. B. 5 Plättchen in 2 und 3 Aufteilen)",
+    "Zahlen stellen Beziehungen dar (z. B. Unterschied zwischen 5 und 8 ist 3)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Modell zum Aufbau des Zahlbegriffs",
+   "punkte": [
+    "Abbildung des Modells nach Krajewski (2008)"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Triple-Code-Modell",
+   "punkte": [
+    "**Triple-Code-Modell** der Zahlverarbeitung nach Dehaene (1992)",
+    "**Analoge Größenrepräsentation**: Ungefähre Vorstellung der Größe/Mächtigkeit und Schätzen von Anzahlen",
+    "**Verbal-phonologische Zahlenform**: Fortlaufendes Zählen, Schreiben und Verstehen von Zahlwörtern",
+    "**Visuell-arabische Form**: Repräsentation arabischer Zahlen (z. B. 6, 14, 1309) zum Schreiben, Lesen und Operieren"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Triple-Code-Modell",
+   "punkte": [
+    "Automatische Aktivierung und Interaktion der drei Codes (z. B. verbindet 12 Zahlwort, Größe und Arabische Form)",
+    "Kulturell abhängiger **mentaler Zahlenstrahl** (von links nach rechts größer werdend)",
+    "Zahlen und Rechnen werden im Kopf nicht primär als Zahlzeichen repräsentiert"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Take home Messages",
+   "punkte": [
+    "Natürliche Zahlen sind der erste Zahlbereich, mit dem Kinder lange vor der Schule in Berührung kommen.",
+    "Mathematische Charakterisierung über die **Peano-Axiome**.",
+    "Sieben Zahlaspekte beschreiben die Verwendung natürlicher Zahlen in verschiedenen Kontexten.",
+    "Wichtig ist der Erwerb eines umfassenden Zahlbegriffs mit integrierten und aufeinander bezogenen Zahlaspekten."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturverzeichnis des Foliensatzes"
+   ]
+  }
+ ]
+}

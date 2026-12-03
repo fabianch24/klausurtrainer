@@ -1,0 +1,623 @@
+{
+ "quelle": "6492cc886536e134",
+ "art": 2,
+ "folien": 70,
+ "erstellt": "2026-12-03",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Vorlesungsdaten",
+   "punkte": [
+    "Sitzung 6: Morphologie I von Viktor Köhlich an der Uni Frankfurt."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "Themen: Rückblick, Das Wort, Morpheme, Morphemklassifikation, Flexion und Ausblick."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Artikulatorische Phonetik, Phonologie und Graphematik.",
+    "Wissen zu Artikulation, Phon, Phonem, Allophon, Graph, Graphem, Allograph, phonologischen Prozessen, Silbe, Sprache und Schrift."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Fragen zu Graphemanzahl von Woche, Schreibweise von Hemd und Plural von party / Partys."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Lösungen der Aufgaben",
+   "punkte": [
+    "Woche hat 4 Grapheme (<w> <o> <ch> <e>).",
+    "Hemd folgt dem morphologischen Prinzip.",
+    "Partys nutzt Großschreibung (syntaktisch), Pluralbildung mit <y> (morphologisch) statt <ie> (etymologisch)."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Heute: Morphologie",
+   "punkte": [
+    "Start der Morphologie (Wortlehre): Grundbegriffe, Teilgebiete, Morphembegriff, Klassifikation, Flexion.",
+    "Grundlage: Busch & Stenschke (2018), Kapitel 5 und 6."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Gliederung: Das Wort",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Morphologie Definition",
+   "punkte": [
+    "Beschäftigt sich mit Aufbau, Struktur und Bildung von Wörtern.",
+    "Hauptgebiete: **Wortbildung** (Erzeugung/Struktur komplexer **Lemmata**) und **Flexion** (Wortformbildung)."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Teilgebiete der Morphologie",
+   "punkte": [
+    "Wortbildung teilt sich auf in **Komposition** (Lehr+stück) und **Derivation** (un+glaub+lich).",
+    "Flexion betrifft Formen wie Haus - Hauses oder gehen - gingst."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Eigenschaften von Wörtern",
+   "punkte": [
+    "Analysierbar in Laute ohne Bedeutung sowie Wortbestandteile mit Bedeutung.",
+    "Kombinierbar mit anderen Wörtern zu Sätzen und Texten."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Der Wortbegriff",
+   "punkte": [
+    "Komplexes sprachliches Zeichen aus kleineren Einheiten (**Morphemen**).",
+    "Kann Bestandteil noch größerer Zeichenkomplexe sein."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 14,
+   "titel": "Definitionen des Wortbegriffs",
+   "punkte": [
+    "Beispielsätze mit verschiedenen Formen von Turm.",
+    "Phonologische/grafische Definition zählt 4 Wörter, syntaktische Definition 6 Wörter, lexikalische Definition 1 Wort."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Beispielsatz für Wortbegriff",
+   "punkte": [
+    "Satzbeispiel: Fliegt die Fliege oder flog die Fliege zu den Fliegen?"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Gliederung: Morpheme",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Der Morphembegriff",
+   "punkte": [
+    "Komplexe Wörter lassen sich in kleinere Einzelteile zerlegen.",
+    "Diese Einzelteile heißen in der Morphologie **Morpheme**."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Morpheme vs. Silben",
+   "punkte": [
+    "Silben- und Morphemgrenzen fallen nicht zwingend zusammen.",
+    "Morpheme sind keine Silben."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Klassische Definition und Probleme",
+   "punkte": [
+    "Klassische Definition: Kleinster Wortbestandteil mit eigener Bedeutung.",
+    "Unterscheidung in mono-morphematische und poly-morphematische Wörter.",
+    "Probleme entstehen bei Funktionswörtern (dass) oder grammatischen Endungen (-en in bauen)."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Morphem-Definition nach Wurzel (1984)",
+   "punkte": [
+    "Morphem ist die kleinste, formal einheitliche Folge von Segmenten mit mindestens einer außerphonologischen Eigenschaft.",
+    "Bedeutung ist kein notwendiges Kriterium, grammatische Funktion reicht aus.",
+    "Darstellung in geschwungenen Klammern: {Bett} + {en}."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Morpheme und Allomorphe",
+   "punkte": [
+    "Morpheme sind abstrakte Einheiten.",
+    "Unterschiedliche Realisierungsvarianten desselben Morphems heißen **Allomorphe** (z. B. Plural -e, -er)."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Morph, Morphem, Allomorph",
+   "punkte": [
+    "**Morph**: Elementare lautliche/graphische Einheit mit Bedeutung/Funktion.",
+    "Zwei Morphe mit derselben Bedeutung = **Allomorphie**.",
+    "Ein Morph mit mehreren Bedeutungen = Polysemie/Homonymie."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Pluralallomorphe im Deutschen",
+   "punkte": [
+    "Wahl des Pluralmorphems ist stammabhängig und folgt komplexen Regeln.",
+    "Varianten: {-e, -er, -n, -s, Umlaut, Umlaut+-e, Umlaut+-er, ...}."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Nullallomorph",
+   "punkte": [
+    "Wenn kein spezielles Morphem sichtbar/hörbar ist (z. B. Kabel), liegt ein **Nullallomorph** {∅} vor."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Gliederung: Morphemklassifikation",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "3 Klassifikationsschemata",
+   "punkte": [
+    "Nach semantischem Gehalt (Inhalts- vs. Funktionsmorpheme).",
+    "Nach Selbständigkeit (freie vs. gebundene Morpheme).",
+    "Nach funktionaler Rolle (Stamm-, Derivations-, Flexionsmorpheme, Fugenelemente)."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Inhalt- vs. Funktionsmorpheme",
+   "punkte": [
+    "Fokus auf die Unterscheidung nach semantischem Gehalt."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Inhaltsmorpheme",
+   "punkte": [
+    "**Inhaltsmorpheme** (**Lexeme**) haben selbst Bedeutung oder verändern die Bedeutung anderer Morpheme.",
+    "Beispiele: Haus, such, rot, un-, -bar, -ei."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Funktionsmorpheme",
+   "punkte": [
+    "**Funktionsmorpheme** (**Grammeme**) haben keine eigene Bedeutung, sondern ausschließlich grammatische Funktion.",
+    "Beispiele: -en (Infinitiv), es, Flexionsendungen, bestimmte Präpositionen, Pronomen, Konjunktionen."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Gliederung: Frei vs. Abhängig",
+   "punkte": []
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Morphemklassifikation: freie Morpheme",
+   "punkte": [
+    "Einteilung nach Selbstständigkeit: **freie** vs. **gebundene** Morpheme.",
+    "**freie Morpheme** können ohne weitere Morpheme als Wortform auftreten (z. B. Haus, auf, rot, hier, schreib‑…).",
+    "Beispiele für freie Morpheme: Nomina, Präpositionen, Adjektive, Adverbien, Verbstämme.",
+    "Weitere freie Morpheme: Partikeln, Konjunktionen, Pronomen, Determinierer (auch, dass, es, die)."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Morphemklassifikation: gebundene Morpheme",
+   "punkte": [
+    "**gebundene Morpheme** können nicht selbstständig als Wort vorkommen.",
+    "Affixe (Präfixe) wie be‑, ge‑, un‑, ver‑, zer‑, ent‑; (Suffixe) –bar, –lich, –keit, –heit, –s, –er, –en, –ung, –end, …",
+    "Stämme, die auch als Imperative frei sein können (les‑, ess‑, rechn‑, ordn‑).",
+    "Konfixe (z. B. Stief‑, Schwieger‑) und unikale Morpheme (z. B. Schorn‑, Him‑, Brom‑, –lier)."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Übung: freie vs. abhängige Morpheme",
+   "punkte": [
+    "Gliedern Sie die Morpheme „rad, heit, un, los, ver, poly“ nach **frei** oder **abhängig**."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick – 2 Das Wort – 3 Morpheme – 4 Morphemklassifikation (Inhalt‑ vs. Funktionsmorpheme, frei vs. abhängig, funktionale Klassifikation).",
+    "5 Flexion (Grundlagen, Flexion bei Nomen, Verbalflexion, Flexion und Wortarten).",
+    "6 Ausblick."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Funktionale Klassifikation",
+   "punkte": [
+    "**Stammmorpheme**",
+    "**Derivationsmorpheme**",
+    "**Flexionsmorpheme**",
+    "**Fugenelemente**"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Stammmorpheme",
+   "punkte": [
+    "Stammmorpheme besitzen gewöhnlich eine eigenständige Bedeutung (z. B. lauf, bald, Baum, grün).",
+    "Ein Wort besteht in der Regel aus mindestens einem Stammmorphem.",
+    "Stammmorpheme erscheinen meist als einfache Wortformen.",
+    "Ausnahmen: Konfixe (sonder‑, mega‑, bio‑) und unikale Morpheme (Schorn‑, zimper‑)."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Stamm vs. Wurzel",
+   "punkte": [
+    "Ablaut‑Problem: find‑fand‑gefunden → mehrere Stämme, Frage nach Grundmorphem (Wurzel).",
+    "Suppletion: bin‑bist‑ist‑sind‑seid‑war‑gewesen; gut‑besser‑besten.",
+    "Konvention: bei Verben 2. Person Plural Präsens → Stamm *find‑*; bei Adjektiven Positivform → Stamm *gut*."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Derivationsmorpheme",
+   "punkte": [
+    "Derivationsmorpheme ändern Bedeutung und/oder Wortart der Wurzel.",
+    "Sie stehen nicht allein und sind daher **gebundene** Morpheme.",
+    "Sie werden einem Stammmorphem als **Affixe** angefügt.",
+    "Unterscheidung: **Präfixe**, **Suffixe**, **Zirkumfixe** (Infixe im Deutschen nicht)."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Affixe",
+   "punkte": [
+    "**Suffixe**: –bar, –ung, –heit, –keit, –lich, –ig, –ei, –chen, …",
+    "**Zirkumfixe**: ge‑…‑t (z. B. gespielt).",
+    "**Infixe** (nicht im Deutschen): Beispiele aus Spanisch/Englisch."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Affixe und Wortartableitung",
+   "punkte": [
+    "Affixe (besonders Suffixe) leiten bestimmte Wortarten ab.",
+    "Nomen: Un‑wille, Bank‑er.",
+    "Adjektive: ur‑komisch, trink‑bar, lust‑ig.",
+    "Verben: über‑führen, ver‑kaufen, glück‑en; Adverbien: eimer‑weise, fieber‑haft."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Flexionsmorpheme",
+   "punkte": [
+    "Flexionsmorpheme gehören zur funktionalen Klassifikation und erscheinen im Deutschen meist als **Suffixe**.",
+    "Sie ändern weder Bedeutung noch Wortart, werden aber von syntaktischen Vorgaben (z. B. Kongruenz) verlangt.",
+    "Sie stehen an der Wortperipherie, also nach den Derivationsmorphemen.",
+    "Beispiele: schreib‑st; aufgib‑t."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Fugenelemente",
+   "punkte": [
+    "Fugenelemente werden aus phonologischen Gründen zur Lauterleichterung eingefügt.",
+    "Sie stellen einen Grenzfall der Morphologie dar, weil keine klare Funktion erkennbar ist.",
+    "Auftreten in Komposita: Bauer + n + hof, Frau + en + haus, Leben + s + lust usw.",
+    "Hinweis auf mögliche Flexion innerhalb des Kompositums."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Fugenelemente: Beispiele & Interpretation",
+   "punkte": [
+    "Fugenelemente sind nicht Genitiv‑ oder Pluralformen des ersten Stammes, obwohl –s historisch von Flexion stammt.",
+    "Beispiele mit scheinbarem Plural: Flaschenhals, Kinderwagen, Brillengestell, Hühnerei, Scheibenwischer, Sonnenschein, Zungenspitze, Filmeabend.",
+    "Beispiele mit scheinbarem Genitiv Singular, semantisch Plural: Bischofskonferenz, Anwaltskammer, Ortsverzeichnis, Freundeskreis.",
+    "Fälle ohne Wortform im Paradigma des ersten Stammes: Liebesbrief, Meinungsbild, Arbeitsamt, Freiheitswille."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Fugenelemente: Regelmäßigkeiten",
+   "punkte": [
+    "Einige Affixe verlangen ein **s** als Fugenelement bei Kompositionen (z. B. Schönheits‑chirurg, Gesundheits‑reform)."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick – 2 Das Wort – 3 Morpheme – 4 Morphemklassifikation (Inhalt‑ vs. Funktionsmorpheme, frei vs. abhängig, funktionale Klassifikation).",
+    "5 Flexion (Grundlagen, Flexion bei Nomen, Verbalflexion, Flexion und Wortarten).",
+    "6 Ausblick."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick – 2 Das Wort – 3 Morpheme – 4 Morphemklassifikation (Inhalt‑ vs. Funktionsmorpheme, frei vs. abhängig, funktionale Klassifikation).",
+    "5 Flexion (Grundlagen, Flexion bei Nomen, Verbalflexion, Flexion und Wortarten).",
+    "6 Ausblick."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Teilgebiete der Morphologie",
+   "punkte": [
+    "Morphologie umfasst **Wortbildung** und **Flexion**.",
+    "Wortbildung: **Komposition** (z. B. Haus → Hauses) und **Derivation** (z. B. Lehr‑stück, un‑glaub‑lich).",
+    "Beispiele für Flexion: gehen → gingst; heiser → heiserer; grau + blau → Plan‑ung."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Flexion vs. Komposition & Derivation",
+   "punkte": [
+    "Durch Affigierung entstehen neue Wortformen ohne Bedeutungs‑ und Wortartänderung.",
+    "Flexion ist **kategorieerhaltend**.",
+    "Beispiele: Haus → Hauses (Komposition), gehen → gingst (Derivation), heiser → heiserer (Flexion)."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Flexion: Begriff",
+   "punkte": [
+    "Flexion (lat. *flexum* ‘Gebogenes’) bezeichnet die Bildung einer (morpho‑syntaktischen) Wortform aus einem Stamm.",
+    "Eine Wortform ist ein syntaktisch verwendetes, ggf. flektiertes Wort.",
+    "Ein lexikalisches Wort besitzt ein **Flexionsparadigma** mit verschiedenen Wortformen.",
+    "Wörter mit gleichem Flexionsparadigma gehören zur selben **Flexionsklasse**."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Form‑Inhalt‑Beziehung",
+   "punkte": [
+    "Eine grammatische Bedeutung kann mehrere Exponenten haben (z. B. Pluralallomorpheme: –e, –en, –n, –s, ∅).",
+    "Ein Exponent kann gleichzeitig mehrere Funktionen haben (Fusion), z. B. –st in *geh‑st* = 2. Person, Sg., Indikativ, Präsens."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Flexion & Wortarten",
+   "punkte": [
+    "Verschiedene Wortarten flektieren nach unterschiedlichen **Flexionskategorien**.",
+    "Die Flexionskategorien können zur Bestimmung bzw. Charakterisierung einer Wortart genutzt werden."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick – 2 Das Wort – 3 Morpheme – 4 Morphemklassifikation (Inhalt‑ vs. Funktionsmorpheme, frei vs. abhängig, funktionale Klassifikation).",
+    "5 Flexion (Grundlagen, Flexion bei Nomen, Verbalflexion, Flexion und Wortarten).",
+    "6 Ausblick."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Nominalflexion: Grundlagen",
+   "punkte": [
+    "Nominalflexion wird als **Deklination** bezeichnet.",
+    "Nomen flektieren nach **Kasus** (Nom., Gen., Dat., Akk.) und **Numerus** (Sing., Pl.).",
+    "Weitere Kasus (Illativ, Essiv, …) existieren in anderen Sprachen.",
+    "Das **Genus** wird im Deutschen nicht am Nomen, sondern am Artikel/Adjektiv markiert."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Nominalflexion: Flexionsklassen",
+   "punkte": [
+    "Im Deutschen gibt es verschiedene **Flexionsklassen** mit jeweils eigenem Paradigma.",
+    "Beispiele: *Staat* (Plural –en), *Mann* (Plural –er), *Hund* (Plural –e), *Streik* (Plural –s), *Vogel* (Plural –n), *Bär* (Plural –en), *Frau* (Plural –en), *Wurst* (Plural –e), *Bar* (Plural –s), *Mutter* (Plural –n)."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Nominalflexion: Beobachtungen",
+   "punkte": [
+    "Formenzusammenfall (Synkretismus) ist häufig; kein Paradigma ist vollständig spezifiziert.",
+    "Feminina flektieren im Singular nicht.",
+    "Nur schwache Maskulina (z. B. **Bär**) zeigen Akkusativ‑Singular‑Flexion."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Nominalflexion: Numerusbildung",
+   "punkte": [
+    "Numerus kann durch **Affix** (Staat‑en), **Umlaut** (Mutter‑‑ Mütter) oder **Affix + Umlaut** (Stab‑‑ Stäbe) markiert werden.",
+    "**Nullmarkierung** bei manchen Nomen (Rudel, Gebirge).",
+    "Besondere Pluralformen: Kaktus → Kakteen."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Nominalflexion: Nullmarkierung & Ausnahme",
+   "punkte": [
+    "Nullmarkierung ist von **Unmöglichkeit der Numerusbildung** zu unterscheiden (z. B. Massennomen, unzählbare Nomen).",
+    "Beispiele für **Singularetantum**: Mehl, Sand, See (f.), Reis, Hass, Liebe.",
+    "Beispiele für **Pluraletantum**: Eltern, Leute, Kosten, Ferien, Anden."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Nominalflexion: Kongruenz",
+   "punkte": [
+    "Adjektive und Artikel flektieren nach Kasus, Numerus und Genus und zeigen **Kongruenz** mit dem Nomen.",
+    "Flexion unterscheidet sich je nach Bestimmtheit des Artikels (z. B. *ein schneller Junge* vs. *der schnelle Junge*).",
+    "**Komparation** ist Teil der Nominalflexion (schnell – schneller – am schnellsten; gut – besser – best)."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick – 2 Das Wort – 3 Morpheme – 4 Morphemklassifikation (Inhalt‑ vs. Funktionsmorpheme, frei vs. abhängig, funktionale Klassifikation).",
+    "5 Flexion (Grundlagen, Flexion bei Nomen, Verbalflexion, Flexion und Wortarten).",
+    "6 Ausblick."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Verbalflexion",
+   "punkte": [
+    "Verbalflexion wird als **Konjugation** bezeichnet.",
+    "Deutsche Verben flektieren nach **Person**, **Numerus**, **Tempus** (Präsens, Präteritum synthetisch; sonst periphrastisch), **Modus** (synthetisch oder periphrastisch) und **Genus verbi** (Aktiv vs. Passiv, letzteres periphrastisch).",
+    "Übung: Begriffe überlegen und die Flexion deutscher Verben danach beschreiben."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Verbalflexion",
+   "punkte": [
+    "**Regelmäßige Verben** bilden den Präteritalstamm mit dem Suffix -te (z. B. arbeiten – arbeitete – gearbeitet).",
+    "**Unregelmäßige Verben** bilden den Präteritalstamm durch Vokalwechsel (z. B. laufen – lief – gelaufen).",
+    "Zweifelsfall: Kombination aus Vokalwechsel und -te (brennen – brannte – gebrannt; wissen – wusste – gewusst).",
+    "**Suppletivparadigma**: sein (ist – war – gewesen)."
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Verbalflexion – Einteilung nach Finitheit",
+   "punkte": [
+    "**finite Verben/Verbformen** markieren Person, Numerus und Modus (du sing‑st, er arbeit‑et‑e).",
+    "**infinite Verben/Verbformen**: Infinitiv (+ zu) und Partizip II (er wollte singen – INF, Peter hat gearbeitet – PART II).",
+    "Infinite Formen mit adjektivischer Flexion: Partizip I (liebend) und Partizip II (geliebt‑e).",
+    "Beispiele für Gerundivum und Partizip II: mein zu liebend‑er Gatte, meine geliebt‑e Tochter."
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Zusammenfassung – Flexionsmerkmale",
+   "punkte": [
+    "**Kasus** (Nom, Gen, Dat, Akk), **Numerus** (Singular, Plural), **Genus** (mask., fem., neut.).",
+    "**Person** (1., 2., 3.) und **Tempus** (Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I, Futur II).",
+    "**Modus** (Indikativ, Imperativ, Konjunktiv I, Konjunktiv II) sowie **Genus Verbi** (Aktiv, Passiv).",
+    "**Komparation** (Positiv, Komparativ, Superlativ); im Deutschen nur lexikalisch: **Aspekt**."
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 67,
+   "titel": "Inhaltsübersicht",
+   "punkte": [
+    "1 Rückblick, 2 Das Wort, 3 Morpheme, 4 Morphemklassifikation, 5 Flexion, 6 Ausblick."
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Was Sie mitnehmen sollten",
+   "punkte": [
+    "Begriffe: **Morphem**, **Allomorph**, **Derivation**, **Flexion** (Deklination, Konjugation).",
+    "Darstellung: Morpheme werden in geschwungenen Klammern geschrieben.",
+    "Unterschiede: **Flexion** vs. Wortbildung (nächste Sitzung).",
+    "Verschiedene Morpheme und Kategorien der **Flexion** im Deutschen."
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Ausblick",
+   "punkte": [
+    "Weiter geht es mit der **Morphologie**.",
+    "Begriffe und Themen der heutigen Sitzung wiederholen.",
+    "Die zu bearbeitenden Aufgaben lösen."
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Nach welchen Kategorien flektieren **Adjektive**?",
+    "Segmentieren Sie die Lemmata und klassifizieren Sie die enthaltenen **Morpheme** nach Basis‑, Wortbildungs‑ und Flexions‑Morphem: Rührei, Eimer, Mogelei, essbar, gegessene, Rechner."
+   ]
+  }
+ ]
+}

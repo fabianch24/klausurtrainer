@@ -1,0 +1,683 @@
+{
+ "quelle": "d8ac0ee1149cc0d7",
+ "art": 2,
+ "folien": 83,
+ "erstellt": "2026-12-03",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titelblatt V02",
+   "punkte": [
+    "V02: Ziele und Funktionen des Mathematikunterrichts",
+    "Modul L1M-G1-Teil A, WiSe 2026-27 (19. Oktober 2026)",
+    "Referentinnen: Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Veranstaltungsüberblick WiSe 2026-27",
+   "punkte": [
+    "Überblick über Vorlesungsthemen von V01 bis V15",
+    "Schwerpunkte: **Arithmetik** sowie **Diagnose & Heterogenität**",
+    "Klausurtermin: 22.02.2027, 10-12 Uhr"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Aufgabenfeld der Mathematikdidaktik",
+   "punkte": [
+    "Zitat von Wittmann (1992): Erforschung und Entwicklung des Lernens und Lehrens von Mathematik in allen Altersstufen"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Lerntheoretischer Hintergrund & Blickwinkel",
+   "punkte": [
+    "Mathematikdidaktik reflektiert Denk-, Handlungs- und Kommunikationsprozesse (Lensing, 2021)",
+    "Erkenntnisgegenstand: Erkenntnisprozesse; Erkenntnismittel: **Lerntheorien**, Forschungsmethoden, Modelle u.a.",
+    "Perspektiven: analytischer, analytisch-konstruktiver und konstruktiver Blick"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 6,
+   "titel": "Überblick über den Foliensatz",
+   "punkte": [
+    "Inhalte: Lerntheoretischer Hintergrund, Ziele des Mathematikunterrichts, Rahmenvorgaben sowie Didaktische Prinzipien"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Ausgewählte Theorien zum mathematischen Lernen",
+   "punkte": [
+    "Frage: Wie funktioniert Mathematiklernen?",
+    "Beispiel: Figurierte Zahlen mit selbstkonstruierter Regel für gerade und ungerade Anzahlen (Huth & Billion, 2024)"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Auswahl an Theorien zum mathematischen Lernen",
+   "punkte": [
+    "Lernen als Abbilden",
+    "Lernen als Konzeptentwicklung",
+    "Lernen als aktives Konstruieren",
+    "Lernen in Interaktion mit anderen"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Historische Vorstellungen von Lernen",
+   "punkte": [
+    "Metaphern wie „Wissensdurst“ und „Nürnberger Trichter“ (Reklamemarke 1910)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Lernen als Abbilden",
+   "punkte": [
+    "Darstellung des Abbild-Modells nach vom Hofe (2001)"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Sprachliche Spuren von Lernbildern",
+   "punkte": [
+    "Sprachbilder in der Alltagssprache wie „Wissensdurst“ oder „eintrichtern“"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Einschub: Didaktische Rekonstruktion",
+   "punkte": [
+    "Verweis auf die Forschung zur Didaktischen Rekonstruktion (Universität Oldenburg)"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 17,
+   "titel": "Einschub: „Fisch ist Fisch“ (Lionni, 1970)",
+   "punkte": [
+    "Geschichte vom Frosch, der dem Fisch von Kühen an Land erzählt",
+    "Der Fisch stellt sich Kühe mit Fischkörper, Hörnern, Euter und Flecken vor"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Einschub: Etwas Lerntheorie",
+   "punkte": [
+    "Lionni, Leo (1970): **Fisch ist Fisch**. Middelhauve: Köln/München",
+    "„Kühe! Sie haben vier Beine, Hörner, fressen Gras, haben schwarze Flecken und tragen rosa Säcke voller Milch.“"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Reflexion zur Fabel „Fisch ist Fisch“",
+   "punkte": [
+    "Trotz ausführlicher Erklärung und hoher Aufmerksamkeit entsteht ein unbefriedigendes Lernergebnis",
+    "Fragen nach Wissenstransfer im Kopf, der Rolle von Vorerfahrungen und Lernmechanismen"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Abbildende vs. konstruktivistische Sicht",
+   "punkte": [
+    "**Abbildende Sicht**: Wissen wird übertragen (Empirismus, behavioristische Reiz-Reaktionsschemata)",
+    "**Konstruktivistische Sicht**: Wissen wird eigenständig konstruiert (Kognitionstheorie, Piaget)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Lernen als Abbilden (Behavioristische Sicht)",
+   "punkte": [
+    "Lehrkraft als Hauptakteur, Lernende sind passiv und aufmerksam",
+    "Informationsaufnahme verläuft eindeutig, unmittelbar und gleichförmig",
+    "Folgen: Kleinschrittigkeit, Fehlervermeidung, wiederholtes Erklären und Nachahmen (Krauthausen, 2018)"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Lernen als Konzeptentwicklung (Psychologische Sicht)",
+   "punkte": [
+    "Mathematische Konzepte als Vorstellungen und Deutungsmuster (Billion et al., 2020)",
+    "Prozess: Konfrontation mit Aufgabe führt zu Irritation und Konzepterweiterung/Umstrukturierung",
+    "Beispiel Addition: Erweiterung von dynamischem Hinzufügen zu statischem Mengenvergleich"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Lernen als aktives Konstruieren (Konstruktivistische Sicht)",
+   "punkte": [
+    "Aktiver, selbstgesteuerter und kreativer Prozess ausgehend von Erfahrungen",
+    "Lehrkräfte bereitstellen Möglichkeiten, Arbeitsmittel, Feedback und Hilfen",
+    "Fehler als normale Konstruktionen bei der Auseinandersetzung mit Vorwissen (Krauthausen, 2018)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Konstruktivistische Erkenntnistheorie",
+   "punkte": [
+    "Vertreter: Watzlawick (1981), von Glasersfeld (1981, 1989, 1995)",
+    "Prinzip 1: Wissen wird nicht passiv empfangen, sondern vom erkennenden Subjekt aktiv aufgebaut",
+    "Prinzip 2: Kognition ist adaptiv zur Organisation der Erfahrungswelt, nicht zum Entdecken ontologischer Realität"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Lernpsychologische Grundlagen nach Piaget",
+   "punkte": [
+    "Jean Piaget („Genfer Schule“): Kognitive Struktur besteht aus **Schemata**",
+    "**Adaption** durch **Assimilation** (Anpassung von Objekten an Schemata) und **Akkommodation** (Veränderung eines Schemas)"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Grundvorstellungen und individuelle Vorstellungen",
+   "punkte": [
+    "**Grundvorstellungen**: Präskriptive Kategorien für Standardinterpretationen (Soll-Zustand)",
+    "**Individuelle Vorstellungen**: Deskriptive Kategorien für tatsächliche Denkmuster (inkl. fehlerhafter Vorstellungen)"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Einflussmöglichkeiten der Lehrkraft im Piaget-Modell",
+   "punkte": [
+    "Lehrkraft kann nur auf Erfahrungen mit der Umwelt Einfluss nehmen und kognitive Konflikte anstoßen",
+    "Einsicht in kognitive Strukturen ist diagnostisch begrenzt; Adaptionsprozesse wirken nur indirekt"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Unterrichtliche Konsequenzen des Konstruktivismus",
+   "punkte": [
+    "Diagnostische Kompetenz der Lehrkraft ist entscheidend",
+    "Fehlerhafte individuelle Vorstellungen sind normale Etappen im Lernen (**Assimilation** & **Akkommodation**)",
+    "Zentrale Strategie: Erzeugung kognitiver Konflikte in Interaktionen"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Lernen in Interaktion (Interaktionssicht)",
+   "punkte": [
+    "Mathematisches Lernen findet in Interaktion statt; Bedeutungen werden gemeinsam/kollektiv ausgehandelt",
+    "Individuelle Deutungen werden verglichen, verworfen oder angepasst (Krummheuer, 1992; Krummheuer & Brandt, 2001)"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Überblick",
+   "punkte": [
+    "Inhalte des Foliensatzes: Lerntheoretischer Hintergrund, Ziele des Mathematikunterrichts, Rahmenvorgaben (Bildungsstandards/Kerncurriculum) und Didaktische Prinzipien."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Grunderfahrungen nach Winter (1996)",
+   "punkte": [
+    "Mathematikunterricht leistet Beitrag zur Allgemeinbildung über drei Grunderfahrungen nach Winter (1996).",
+    "**Anwendungsorientierung**: Erscheinungen der Welt aus Natur, Gesellschaft und Kultur wahrnehmen und verstehen.",
+    "**Strukturorientierung**: Mathematische Gegenstände als deduktiv geordnete Welt eigener Art kennenlernen und begreifen.",
+    "**Problemorientierung**: Erwerb von über die Mathematik hinausgehenden Problemlösefähigkeiten (heuristische Fähigkeiten)."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "1. Grunderfahrung: Anwendungsorientierung",
+   "punkte": [
+    "Mathematik dient der Alltagsbewältigung.",
+    "Übersetzen von Anwendungs- und Modellierungsaufgaben aus der Lebenswelt in mathematische Modelle.",
+    "Mathematische Modelle beschreiben und gestalten lebensweltliche Situationen (z. B. Verteilung von Müllgebühren)."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "2. Grunderfahrung: Strukturorientierung",
+   "punkte": [
+    "Mathematik als Wissenschaft der Muster und Strukturen.",
+    "Erfahren des meint stringenten Aufbaus: Aussagen durch Rückgriff auf Definitionen und Axiome beweisen.",
+    "Typische Aufgaben: Untersuchung, Begründung und Beschreibung mathematischer Muster (z. B. Gesetz der Konstanz der Differenz bei 'Schönen Päckchen')."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "3. Grunderfahrung: Problemorientierung",
+   "punkte": [
+    "Aufbau von Problemlösefähigkeiten durch Mathematik.",
+    "Üben und Reflektieren zur Verinnerlichung und Übertragung **heuristischer Strategien** (z. B. Analogien suchen, Rückwärtsarbeiten, Skizzen anfertigen, systematisches Probieren).",
+    "Beispielaufgabe: Das Problem des Teufels und des armen Mannes an der Brücke."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus im folgenden Abschnitt: Rahmenvorgaben wie Bildungsstandards und Kerncurriculum."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Rahmenvorgaben: Einleitung",
+   "punkte": [
+    "Zentrale Frage: Wer legt fest, welche Inhalte im Unterricht behandelt werden?"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Ebenen der Rahmenvorgaben",
+   "punkte": [
+    "Hierarchie: **Bildungsstandards** (KMK) -> **Kerncurricula** (Kultusministerien der Länder) -> **Schulcurricular** -> Mathematikunterricht."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Ziele laut KMK Bildungsstandards (2022)",
+   "punkte": [
+    "Greift frühe mathematische Erfahrungen auf, vertieft, systematisiert und erweitert sie zu grundlegenden mathematischen Kompetenzen.",
+    "Schafft Grundsteine für anschlussfähiges, vernetztes und nachhaltiges Lernen an zentralen Leitideen.",
+    "Verknüpft prozessbezogene und inhaltsbezogene mathematische Kompetenzen untrennbar miteinander."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Grunderfahrungen laut KMK (2022)",
+   "punkte": [
+    "Mathematik als Werkzeug zur Wahrnehmung und zum Verständnis der Welt.",
+    "Mathematik als geistige Schöpfung und deduktiv geordnete Welt eigener Art.",
+    "Mathematik als Mittel zum Erwerb überfachlicher heuristischer Fähigkeiten."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Prozessbezogene Kompetenzen: Überblick",
+   "punkte": [
+    "Zielen auf Tätigkeiten im Umgang mit Mathematik ab und sind charakteristisch für das Mathematiklernen.",
+    "Entscheidend für den Aufbau positiver Einstellungen und Grundhaltungen.",
+    "Eng verzahnt mit inhaltlichen Kompetenzbereichen und mindestens genauso wichtig."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Problemlösen und Mathematisch Kommunizieren",
+   "punkte": [
+    "**Problemlösen**: Entwicklung von Lösungsideen ohne bekannte Routinen, Nutzung und Anpassung heuristischer Strategien und Hilfsmittel.",
+    "**Mathematisch Kommunizieren**: Beschreiben, Erklären und Erläutern mathematischer Sachverhalte sowie Nachvollziehen und Hinterfragen fremder Lösungswege."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Mathematisch Argumentieren und Darstellen",
+   "punkte": [
+    "**Mathematisch Argumentieren**: Hinterfragen mathematischer Aussagen, Aufstellen von Vermutungen und Formulieren/Nachvollziehen von Begründungen.",
+    "**Mathematisch Darstellen**: Auswählen, Nutzen, Übertragen, Vergleichen und Bewerten von Darstellungsformen (z. B. Zahlenmauer)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Mathematisch Modellieren",
+   "punkte": [
+    "Entnehmen relevanter Informationen aus Texten, Darstellungen und der Lebenswirklichkeit.",
+    "Übersetzen von Sachproblemen in mathematische Sprache sowie Interpretieren und Prüfen der Lösung.",
+    "Durchlaufen des Modellierungskreislaufs: Erfassen, Mathematisieren, Lösen, Interpretieren und Validieren."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "punkte": [
+    "Übersetzen zwischen symbolischer/formaler Sprache und Alltagssprache.",
+    "Sachgerechte Verwendung von Fachbegriffen, Zeichen, mathematischen Objekten (z. B. Zahldarstellungen, Terme) und Werkzeugen (z. B. digitale Werkzeuge)."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Inhaltsbezogene Kompetenzen: Überblick",
+   "punkte": [
+    "Orientierung an mathematischen Leitideen, die schulformübergreifend von fundamentaler Bedeutung sind.",
+    "Eng verbunden untereinander sowie mit den prozessbezogenen Kompetenzen."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Leitidee Zahl und Operation",
+   "punkte": [
+    "Zahldarstellungen und -beziehungen verstehen.",
+    "Rechenoperationen verstehen, beherrschen und in Kontexten anwenden.",
+    "Beispiel für Aufgabenformate: Arbeiten mit Zahlengittern."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Leitidee Größen und Messen",
+   "punkte": [
+    "Größenvorstellungen besitzen.",
+    "Größen messen und Maßangaben bestimmen.",
+    "Mit Größen in sprachlichen und lebensweltlichen Kontexten umgehen."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Leitidee Raum und Form",
+   "punkte": [
+    "Über räumliches Vorstellungsvermögen verfügen.",
+    "Geometrische Figuren erkennen, benennen und darstellen.",
+    "Geometrische Abbildungen erkennen, benennen und darstellen."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Leitidee Daten und Zufall",
+   "punkte": [
+    "Mit Daten umgehen (z. B. Datenkarten, analoge Diagramme für bivariate Daten).",
+    "Ereignisse bei Zufallsexperimenten untersuchen."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Leitidee Muster, Strukturen, funktionaler Zusammenhang",
+   "punkte": [
+    "Mathematik als Wissenschaft der Muster (Zahlen-, Formen-, Symmetriemuster, logisches Schließen).",
+    "Gesetzmäßigkeiten erkennen, beschreiben und darstellen.",
+    "Funktionale Beziehungen erkennen, beschreiben und darstellen."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Verzahnung der Kompetenzbereiche",
+   "punkte": [
+    "Visualisierung der engen Verknüpfung aller inhaltsbezogenen Leitideen mit den prozessbezogenen Kompetenzbereichen nach KMK (2022)."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Schwerpunkte der Vorlesung G1-A",
+   "punkte": [
+    "Fokus auf prozessbezogene (Darstellen, Kommunizieren, Argumentieren, Werkzeuge nutzen) und inhaltsbezogene Kompetenzen (Muster, Größen, Zahl & Operation).",
+    "Problemlösen wird in Modul G2 vertieft, Modellieren in Modul G1-G."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus im nächsten Abschnitt: Didaktische Prinzipien für den Mathematikunterricht der Grundschule."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Didaktische Prinzipien: Leitfrage",
+   "punkte": [
+    "Fragestellung: An welchen Prinzipien orientiert sich die Gestaltung mathematischer Lehr- und Lernprozesse?"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Definition: Didaktische Prinzipien",
+   "punkte": [
+    "Handlungsleitende Orientierungen für die Planung und Gestaltung von Unterrichtseinheiten, Aufgaben und Gesprächen.",
+    "Begründet durch normative Grundorientierungen, empirische Studien und Erfahrungswissen (z. B. 'Entdeckendes Lernen', 'Inhaltliches Denken vor Kalkül').",
+    "Keine starren Dogmen, entlasten die Lehrkraft nicht von kindgerechten und fachdidaktisch fundierten Entscheidungen."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 60,
+   "titel": "Übersicht didaktischer Prinzipien nach Krauthausen (2018)",
+   "punkte": [
+    "Systematischer Überblick über epistemologisch-stoffliche, psychologische und interaktive Prinzipien.",
+    "Enthält u. a. **Spiralprinzip**, **Operatives Prinzip**, **Natürliche Differenzierung**, Fortgeschreitende Schematisierung und Zone der nächsten Entwicklung.",
+    "Betrifft Wechselwirkungen zwischen Inhalt/Sache, Lernenden und Lehrkraft."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 62,
+   "titel": "Didaktische Prinzipien und Grundideen Übersicht",
+   "punkte": [
+    "Übersichtsschema didaktischer Prinzipien nach Krauthausen (2018)",
+    "Gliederung nach Lernenden, Inhalt/Sache/Stoff und Lehrkraft",
+    "Hervorhebung: **aktiv-entdeckendes Lernen** bei der Organisation (inter-)aktiven, ganzheitlichen Lernens"
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Beispiel aktiv-entdeckendes Lernen",
+   "punkte": [
+    "Basiert auf der Grundidee des **Konstruktivismus**; Lernen in großen Sinnabschnitten durch Eigenaktivität",
+    "Lehrkraft initiiert, organisiert und begleitet Lernaktivitäten",
+    "Aufgabe: Terme zu einem Punktefeld finden und mit dem Punktefeld weiteroperieren (Aufgabenidee nach Wartha, 2025)"
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Beispiel des aktiv-entdeckenden Lernens: Punktefeld und Terme",
+   "punkte": [
+    "Aufgabe: Möglichst viele Terme zu einem Punktefeld finden (alle Grundrechenarten erlaubt).",
+    "Ein **Term** ist ein sinnvoller mathematischer Ausdruck aus Zahlen, Variablen und Rechenzeichen ohne Relationszeichen (=, <, >).",
+    "**Rekursive Definition**: Jede Zahl/Variable ist ein Term; Verknüpfungen (T₁ + T₂), (T₁ − T₂), (T₁ · T₂) und (T₁ : T₂) sind ebenfalls Terme."
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Beispiel des aktiv-entdeckenden Lernens: Weiteroperieren",
+   "punkte": [
+    "Weiteroperieren mit dem Punktefeld auf Basis der Entdeckungen (z. B. Quadratzahl, ungerade Zahl).",
+    "Impulse: Nächstes/vorhergehendes Punktefeld, algebraische Beschreibung (Formel) für das Punktewachstum finden."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 67,
+   "titel": "Einordnung des aktiv-entdeckenden Lernens",
+   "punkte": [
+    "Zuordnung der Beispielaufgabe im didaktischen Prinzipien-Netzwerk",
+    "Verknüpfung von Lehrkraft-Impulsen, Sozialformen (**Think, Pair, Share**), Vorwissen und inhalts-/prozessbezogenen Kompetenzen"
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Stadien nach Piaget und Aebli",
+   "punkte": [
+    "Grundlage des **Operativen Prinzips**: Entwicklungsstadien nach Piaget und Aebli",
+    "**Sensomotorisches Stadium** (0–1,5 J.), **Prä-operatives Stadium** (1,5–6 J.), **Konkret-operatives Stadium** (6–11 J.) und **Formal-operatives Stadium** (ab 12 J.)"
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Das Operative Prinzip",
+   "punkte": [
+    "Handlung an konkreten Objekten als zentrale Rolle zur Erforschung von Operationen und ihren Wirkungen („Was passiert mit …, wenn …?“)",
+    "Kreislauf: Lernende wirken auf Umwelt ein, beobachten Wirkungen und ziehen Schlüsse für weiteres Handeln",
+    "Konkretisierung am Beispiel Punktefeld: Erkennen geometrischer Strukturen und Zahlbeziehungen"
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Operatives Prinzip: Punktefeld-Impulse",
+   "punkte": [
+    "Impuls 1: Plättchen in strukturierter Anordnung (Objekt) -> Terme finden/Strukturen nutzen (Operation) -> Zahlbeziehungen/geometrische Strukturen erkennen (Wirkung).",
+    "Impuls 2: Geometriche Struktur fortführen, Vorgänger-/Nachfolgerfigur erstellen -> Darstellbarkeit der Zahlbeziehungen algebraisch beschreiben."
+   ]
+  },
+  {
+   "von": 71,
+   "bis": 71,
+   "titel": "Eigenschaften operativer Systeme",
+   "punkte": [
+    "**Reversibilität**: Handlung/Operation lässt sich umkehren (z. B. 4+3=7, Umkehrung: 7-4=3)",
+    "**Kompositionsfähigkeit**: Operationen lassen sich aus Teilhandlungen zusammensetzen",
+    "**Assoziativität**: Teilhandlungen können auf verschiedene Weisen zum gleichen Ergebnis führen",
+    "Ziel: Verinnerlichung von Handlungen zu Operationen und Gruppierungen für Beweglichkeit im Denken"
+   ]
+  },
+  {
+   "von": 72,
+   "bis": 72,
+   "titel": "Operatives Prinzip: Abschließende Betrachtung",
+   "punkte": [
+    "Es handelt sich um ein System von Operationen, auf deren Konstruktion und Gruppierung der Unterricht abzielen muss.",
+    "Verinnerlichung von Handlungen: Operationen müssen in der Vorstellung verfügbar sein.",
+    "Die Gruppierung von Operationen ermöglicht Beweglichkeit im Denken."
+   ]
+  },
+  {
+   "von": 73,
+   "bis": 73,
+   "titel": "Einordnung Auswahl von Darstellungsweisen",
+   "punkte": [
+    "Hervorhebung des Prinzips **Auswahl grundlegender Darstellungsweisen** in Krauthausens Übersicht"
+   ]
+  },
+  {
+   "von": 74,
+   "bis": 74,
+   "titel": "Das E-I-S Prinzip nach Bruner",
+   "punkte": [
+    "Drei Repräsentationsmodi nach Jerome S. Bruner: **Enaktiv** (aktiv-handelnd), **Ikonisch** (bildlich) und **Symbolisch** (Symbolsprache)",
+    "Lernziel: Übersetzung, Rückübersetzung und flexibler Wechsel zwischen den Darstellungsebenen für strukturelle Einsichten"
+   ]
+  },
+  {
+   "von": 75,
+   "bis": 75,
+   "titel": "Theorie der Darstellungsebenen: Das E-I-S Prinzip",
+   "punkte": [
+    "Lernziel: Übersetzung zwischen den Darstellungsebenen, meist von Handlungen ausgehend.",
+    "Rückübersetzung und flexibler Wechsel für strukturelle Einsichten.",
+    "Ebenen: **enaktiv** (Plättchen legen, aktiv-handelnd), **ikonisch** (zeichnerisch, bildlich), **symbolisch** (strukturbeschreibende Terme)."
+   ]
+  },
+  {
+   "von": 76,
+   "bis": 76,
+   "titel": "Überblick",
+   "punkte": [
+    "Gliederungspunkt 4: Fundamentale Ideen der Elementargeometrie"
+   ]
+  },
+  {
+   "von": 77,
+   "bis": 77,
+   "titel": "Einordnung Fundamentale Ideen",
+   "punkte": [
+    "Hervorhebung des Bereichs **Fundamentale Ideen** in Krauthausens Übersichtsnetzwerk"
+   ]
+  },
+  {
+   "von": 78,
+   "bis": 78,
+   "titel": "Fundamentale Ideen und Spiralprinzip",
+   "punkte": [
+    "**Fundamentale Ideen**: Ideen mit Wirklichkeitsbezug, verschiedenen Aspekten und hohem Beziehungsreichtum (Winter)",
+    "Enge Verknüpfung mit dem **Spiralprinzip**: Von kindgerechten Grundlagen zu struktureller Anreicherung auf höherem Niveau"
+   ]
+  },
+  {
+   "von": 79,
+   "bis": 79,
+   "titel": "Fundamentale Ideen",
+   "punkte": [
+    "**Fundamentale Ideen**: Ideen mit starken Bezügen zur Wirklichkeit, verschiedenen Zugängen, hohem Beziehungsreichtum und Ausbaumöglichkeit in Folgeschuljahren (Winter).",
+    "Dienen der Auswahl, Anordnung und Akzentuierung von Inhalten in enger Verknüpfung mit dem **Spiralprinzip**.",
+    "Vom kindgerechten Anfangsunterricht zur strukturellen Anreicherung auf höherem Niveau in folgenden Jahrgängen."
+   ]
+  },
+  {
+   "von": 80,
+   "bis": 80,
+   "titel": "Fundamentale Ideen nach Wittmann & Müller",
+   "punkte": [
+    "1. **Zahlreihe**, 2. **Rechnen/Rechengesetze**, 3. **Zehnersystem**, 4. **Rechenverfahren**.",
+    "5. **Arithmetische Muster**, 6. **Zahlen in der Umwelt**, 7. **Übersetzung in die Bildsprache**.",
+    "Inhalte reichen von Zählen, Grundrechenarten und Stellenwertprinzip bis zu Zahlaspekten im Alltag und dem Wechsel von Darstellungsformen (**EIS**)."
+   ]
+  },
+  {
+   "von": 81,
+   "bis": 81,
+   "titel": "Fundamentale Ideen nach Wittmann & Müller",
+   "punkte": [
+    "7 Grundideen im Arithmetikunterricht: Zahlreihe, Rechnen, Zehnersystem, Rechenverfahren, Arithmetische Muster, Zahlen in der Umwelt, Übersetzung in die Bildsprache"
+   ]
+  },
+  {
+   "von": 82,
+   "bis": 82,
+   "titel": "10 Didaktische Prinzipien nach PIKAS",
+   "punkte": [
+    "Übersicht über 10 Prinzipien nach Selter (2017) (u. a. **Operatives Prinzip**, **Spiralprinzip**, **Natürliche Differenzierung**)",
+    "Hinweis: Didaktische Prinzipien werden in unterschiedlichen Kontexten teils abweichend oder überlappend beschrieben"
+   ]
+  },
+  {
+   "von": 83,
+   "bis": 83,
+   "titel": "Take home Messages",
+   "punkte": [
+    "Mathematiklernen ist ein aktiver, konstruktiver Prozess; dominierendes Lernverständnis ist der **Konstruktivismus**",
+    "Beitrag zur Allgemeinbildung durch Anwendungs-, Struktur- und Problemorientierung",
+    "KMK-Bildungsstandards geben prozess- und inhaltsbezogene Kompetenzen vor",
+    "Didaktische Prinzipien strukturieren Lernprozesse, Repräsentationen und Inhalte"
+   ]
+  }
+ ]
+}
