@@ -8,8 +8,287 @@
   "erstellt": "2026-12-03"
  },
  "recap": "### Was ist KJL? (Ewers 2012, F4)\n- **KJL** ist kein Genre.\n- **Faktische KJL**: was Kinder und Jugendliche tatsächlich lesen.\n- **Intentionale KJL**: was für Kinder und Jugendliche geeignet sei.\n- **Originäre KJL**: von KJL-Autorinnen und -Autoren für Kinder und Jugendliche geschrieben, von spezialisierten Verlagen verlegt, auf bestimmten Wegen vermarktet.\n\n### Geschichte der KJL (F5)\n- Seit dem Mittelalter Kinderlieder und Kinderfabeln, intentionale KJL der Aufklärung, Romantik (Brüder Grimm), Genre-Ausdifferenzierung seit dem späten 19. Jahrhundert.\n- Realistische KJL und autonome Kindheit (Kästner, Lindgren), kritische und antipädagogische KJL seit den 1970ern, Gegenwart: **Serialisierung in Medienverbünden**.\n\n### Symbolsystem KJL (Ewers 2012, F8)\n- Oft **multimodal**, vielfältige und oft **hybridisierte Genres**, strukturell oft **Parallelismen und Oppositionen**, inhaltlich oft **Entwicklungsaufgaben der Kindheit**.\n\n### Bilderbuch: Dimensionen nach Staiger (2014, F9)\n- Kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal, narrativ.\n\n### Text-Bild-Relationen (F11 bis F16)\n- **Symmetrisch**, **komplementär**, **erweiternd**, **kontrapunktisch**, **kontradiktorisch / sylleptisch**.\n\n### Handlungssystem KJL (F20)\n- Autorschaft, Distribution (spezialisierte Verlage, aber all age), Rezeption in Freizeit und Schule.\n- **Didaktische Funktionen nach Rosebrock (1997)**: thematisch-didaktisch, ästhetisch-didaktisch, leseanimatorisch-didaktisch.\n",
- "karten": [],
- "fragen": [],
- "aussagen": [],
+ "karten": [
+  {
+   "id": "fd1-v8-k01",
+   "vl": 8,
+   "vorne": "Was ist **KJL** nach Ewers (2012) nicht?",
+   "hinten": "Kein Genre. KJL umfasst ganz verschiedene Genres.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-k02",
+   "vl": 8,
+   "vorne": "Was ist **faktische KJL**?",
+   "hinten": "Was Kinder und Jugendliche tatsächlich lesen.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-k03",
+   "vl": 8,
+   "vorne": "Was ist **intentionale KJL**?",
+   "hinten": "Was für Kinder und Jugendliche als geeignet gilt.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-k04",
+   "vl": 8,
+   "vorne": "Was ist **originäre KJL**?",
+   "hinten": "Von KJL-Autorinnen und -Autoren für Kinder und Jugendliche geschrieben, von spezialisierten Verlagen verlegt und auf eigenen Wegen vermarktet.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-k05",
+   "vl": 8,
+   "vorne": "Was kennzeichnet die **Gegenwart** der KJL?",
+   "hinten": "Die Serialisierung der KJL in Medienverbünden.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-k06",
+   "vl": 8,
+   "vorne": "Welche zwei Systeme unterscheidet Ewers (2012) bei der KJL?",
+   "hinten": "**Symbolsystem** (die Texte selbst) und **Handlungssystem** (Autorschaft, Distribution, Rezeption).",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v8-k07",
+   "vl": 8,
+   "vorne": "Vier typische Merkmale des **Symbolsystems KJL**?",
+   "hinten": "Oft multimodal, oft hybridisierte Genres, strukturell oft Parallelismen und Oppositionen, inhaltlich oft Entwicklungsaufgaben der Kindheit.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v8-k08",
+   "vl": 8,
+   "vorne": "Sinnstiftende Dimensionen des Bilderbuchs nach **Staiger (2014)**?",
+   "hinten": "Kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal, narrativ.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-k09",
+   "vl": 8,
+   "vorne": "Typen intermodaler **Text-Bild-Relationen** im Bilderbuch?",
+   "hinten": "Symmetrisch, komplementär, erweiternd, kontrapunktisch, kontradiktorisch beziehungsweise sylleptisch.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-k10",
+   "vl": 8,
+   "vorne": "Was meint **Genrehybridität** in der KJL?",
+   "hinten": "Ein kinderliterarischer Text vermischt mehrere Genretraditionen.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v8-k11",
+   "vl": 8,
+   "vorne": "Didaktische Funktionen der KJL nach **Rosebrock (1997)**?",
+   "hinten": "Thematisch-didaktisch, ästhetisch-didaktisch, leseanimatorisch-didaktisch.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-k12",
+   "vl": 8,
+   "vorne": "Was gehört zum **Handlungssystem KJL**?",
+   "hinten": "Autorschaft, Distribution über spezialisierte Verlage (aber auch all age) und Rezeption in Freizeit und Schule.",
+   "folie": 20
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v8-f01",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Ein Kind liest in der Freizeit am liebsten Comics für Erwachsene. Zu welcher KJL gehören sie für dieses Kind?",
+   "antworten": [
+    "Faktische KJL",
+    "Intentionale KJL",
+    "Originäre KJL",
+    "Gar keiner, weil Comics kein Genre der KJL sind"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Faktische KJL ist, was Kinder und Jugendliche tatsächlich lesen, egal für wen der Text gedacht war (F4).",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-f02",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Eine Lehrkraft stellt eine Liste mit Büchern zusammen, die sie für Kinder für geeignet hält, darunter auch Klassiker für Erwachsene. Welche Sicht auf KJL steckt dahinter?",
+   "antworten": [
+    "Intentionale KJL",
+    "Faktische KJL",
+    "Originäre KJL",
+    "Genrehybridität"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Intentionale KJL meint, was für Kinder und Jugendliche geeignet sei (F4). Was Kinder tatsächlich lesen, wäre faktische KJL.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-f03",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Ein Roman wurde von einer Kinderbuchautorin für Kinder geschrieben und von einem Kinderbuchverlag herausgebracht. Welche KJL liegt vor?",
+   "antworten": [
+    "Originäre KJL",
+    "Intentionale KJL",
+    "Faktische KJL",
+    "All-age-Literatur"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Originäre KJL wird von KJL-Autorinnen und -Autoren für Kinder geschrieben und von spezialisierten Verlagen verlegt (F4).",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-f04",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Einordnung passt zur Geschichte der KJL laut Vorlesung?",
+   "antworten": [
+    "Kästner und Lindgren stehen für realistische KJL und autonome Kindheit",
+    "Die Brüder Grimm stehen für die kritische KJL der 1970er",
+    "Serialisierung in Medienverbünden begann in der Aufklärung",
+    "Kinderlieder gibt es erst seit dem 19. Jahrhundert"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kästner und Lindgren nennt Folie 5 bei realistischer KJL und autonomer Kindheit. Grimm gehört zur Romantik, Serialisierung zur Gegenwart, Kinderlieder gibt es seit dem Mittelalter (F5).",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-f05",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Dimension gehört NICHT zu den Dimensionen des Bilderbuchs nach Staiger (2014)?",
+   "antworten": [
+    "Auditiv",
+    "Paratextuell",
+    "Piktorial",
+    "Intermodal"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Staiger nennt kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal und narrativ (F9).",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-f06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Im Seminar fallen drei Begriffe: „kontrapunktisch“, „piktorial“, „leseanimatorisch-didaktisch“. Welche Zuordnung stimmt?",
+   "antworten": [
+    "Text-Bild-Relation, Staiger-Dimension, Funktion nach Rosebrock",
+    "Staiger-Dimension, Text-Bild-Relation, Funktion nach Rosebrock",
+    "Funktion nach Rosebrock, Staiger-Dimension, Text-Bild-Relation",
+    "Text-Bild-Relation, Funktion nach Rosebrock, Staiger-Dimension"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kontrapunktisch ist ein Typ der Text-Bild-Relation (F11), piktorial eine Dimension nach Staiger (F9), leseanimatorisch-didaktisch eine Funktion nach Rosebrock (F20).",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-f07",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Ein Bilderbuch mischt Märchen, Abenteuergeschichte und Sachbuch. Welches Merkmal des Symbolsystems KJL zeigt sich?",
+   "antworten": [
+    "Hybridisierte Genres",
+    "Parallelismen und Oppositionen",
+    "Multimodalität",
+    "Entwicklungsaufgaben der Kindheit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Vermischung mehrerer Genretraditionen ist Genrehybridität (F8, F17).",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v8-f08",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Eine Lehrkraft fragt, wer KJL schreibt, wie sie verkauft wird und wo Kinder sie lesen. Mit welchem System der KJL beschäftigt sie sich?",
+   "antworten": [
+    "Handlungssystem",
+    "Symbolsystem",
+    "Intermodale Dimension",
+    "Intentionale KJL"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Autorschaft, Distribution und Rezeption gehören zum Handlungssystem KJL (F20). Das Symbolsystem betrifft die Texte selbst (F8).",
+   "folie": 20
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v8-a01",
+   "vl": 8,
+   "text": "KJL ist nach Ewers (2012) ein eigenes Genre.",
+   "wahr": false,
+   "erklaerung": "Folie 4 sagt ausdrücklich, dass KJL kein Genre ist (F4).",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-a02",
+   "vl": 8,
+   "text": "Faktische KJL ist, was Fachleute für Kinder als geeignet einstufen.",
+   "wahr": false,
+   "erklaerung": "Das wäre intentionale KJL. Faktische KJL ist, was Kinder tatsächlich lesen (F4).",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-a03",
+   "vl": 8,
+   "text": "In der Gegenwart wird KJL oft in Medienverbünden serialisiert.",
+   "wahr": true,
+   "erklaerung": "So steht es für die Gegenwart auf Folie 5 (F5).",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-a04",
+   "vl": 8,
+   "text": "Typographisch ist eine der Dimensionen des Bilderbuchs nach Staiger (2014).",
+   "wahr": true,
+   "erklaerung": "Staiger nennt die typographische Dimension neben sechs weiteren (F9).",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-a05",
+   "vl": 8,
+   "text": "Komplementär ist eine Funktion der KJL nach Rosebrock (1997).",
+   "wahr": false,
+   "erklaerung": "Komplementär ist ein Typ der Text-Bild-Relation (F11). Rosebrock nennt thematisch-, ästhetisch- und leseanimatorisch-didaktisch (F20).",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-a06",
+   "vl": 8,
+   "text": "Inhaltlich greift KJL oft Entwicklungsaufgaben der Kindheit auf, wobei sich Vorstellungen von Kindheit wandeln.",
+   "wahr": true,
+   "erklaerung": "So steht es beim Symbolsystem KJL (F8).",
+   "folie": 8
+  }
+ ],
  "reihen": []
 }
