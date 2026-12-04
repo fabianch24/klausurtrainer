@@ -49,8 +49,10 @@ function satzAbhaken(xi, si) {
   }
   // Supersatz (ab 3.2): nach jeder Übung außer der letzten der Gruppe direkt weiter, danach die längste Pause der Gruppe
   const alle = S.aktiv.uebungen, gruppe = x.ss ? alle.filter((y) => y.ss === x.ss) : [x], naechste = x.ss ? alle.slice(xi + 1).find((y) => y.ss === x.ss) : null;
-  if (naechste) { stoppeTimer(); S.hinweis = "Weiter mit " + uebung(naechste.u).name + " (Supersatz)"; } else starteTimer(Math.max(...gruppe.map(pauseVon)));
-  S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false ? { xi, si } : null;
+  const einheit = standardBereich(x.u).einheit;
+  if (naechste) { stoppeTimer(); S.hinweis = "Weiter mit " + uebung(naechste.u).name + " (Supersatz)"; } else if (einheit !== "min") starteTimer(Math.max(...gruppe.map(pauseVon)));
+  // Reserve nur bei Wiederholungen (ab 3.17, Fabian: „bei Ausdauerübungen macht es keinen Sinn, nach Reps in Reserve zu fragen“)
+  S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false && einheit === "wdh" && uebung(x.u).gruppe !== "Ausdauer" ? { xi, si } : null;
   S.frisch = xi + "-" + si; if (navigator.vibrate) navigator.vibrate(12);
   sichern(); render();
 }
@@ -179,7 +181,7 @@ function arbeitsGewicht(x) {
 function aufwaermen(xi) {
   const x = S.aktiv.uebungen[xi], w = arbeitsGewicht(x), g = uebung(x.u).geraet;
   if (!(w > 0)) { S.hinweis = "Trag zuerst das Arbeitsgewicht ein, dann rechnet das Kraftbuch die Aufwärmsätze aus."; return; }
-  const schritt = gewichtsSchritt(g), min = g === "lh" ? S.db.einst.stange || 20 : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
+  const schritt = gewichtsSchritt(g), min = g === "lh" || g === "sz" ? stangeVon(g) : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
   const stufen = (w >= 60 ? [[0.4, 8], [0.6, 5], [0.8, 3]] : [[0.5, 8], [0.75, 4]]).map(([p, wdh]) => ({ kg: rund(w * p), wdh, art: "w", ok: false }))
     .filter((s, i, a) => s.kg < w && (!i || s.kg > a[i - 1].kg));
   x.saetze = [...x.saetze.filter((s) => s.art === "w" && s.ok), ...stufen, ...x.saetze.filter((s) => s.art !== "w")];
@@ -187,13 +189,26 @@ function aufwaermen(xi) {
 }
 // Scheibenrechner: welche Scheiben auf jede Seite der Stange
 const SCHEIBEN = [25, 20, 15, 10, 5, 2.5, 1.25];
-function scheibenFuer(kg) {
-  const stange = S.db.einst.stange || 20; let rest = Math.round(((kg - stange) / 2) * 100) / 100;
+function scheibenFuer(kg, g) {
+  const stange = g === "sz" ? stangeVon("sz") : S.db.einst.stange || 20; let rest = Math.round(((kg - stange) / 2) * 100) / 100;
   if (!(rest >= 0)) return null;
   const seite = []; for (const p of [...((S.db.einst.scheiben && S.db.einst.scheiben.length) ? S.db.einst.scheiben : SCHEIBEN)].sort((a, b) => b - a)) while (rest >= p - 0.001) { seite.push(p); rest = Math.round((rest - p) * 100) / 100; }
   return { stange, seite, rest: Math.round(rest * 200) / 100 };
 }
 function tauschen(xi, u) { const x = S.aktiv.uebungen[xi]; x.u = u; delete x.kg; for (const s of x.saetze) if (!s.ok) { s.kg = null; s.wdh = null; } S.hinweis = "Getauscht gegen " + uebung(u).name + "."; sichern(); }
+// Stoppuhr für Zeitübungen (ab 3.17, Fabian: „Ausdauerübungen mit einem Timer, den man stoppen kann, wenn man fertig ist, bzw. Stoppuhr bei Plank“).
+// Start läuft mit der Startzeit (stimmt auch nach dem Sperren), Stopp trägt die Zeit in Sekunden oder Minuten ein und hakt den Satz ab.
+function stoppuhr(xi, si) {
+  const A = S.aktiv, l = A.stoppuhr;
+  if (l && l.xi === xi && l.si === si) {
+    const x = A.uebungen[xi], s = x && x.saetze[si], sek = (jetzt() - l.start) / 1000; A.stoppuhr = null;
+    if (!s) { sichern(); return render(); }
+    s.wdh = standardBereich(x.u).einheit === "min" ? Math.max(0.1, Math.round(sek / 6) / 10) : Math.max(1, Math.round(sek));
+    if (s.kg == null || s.kg === "") s.kg = 0;
+    return satzAbhaken(xi, si);
+  }
+  A.stoppuhr = { xi, si, start: jetzt() }; stoppeTimer(); sichern(); render(); tick();
+}
 function reserveSetzen(xi, si, r) { const s = S.aktiv.uebungen[xi].saetze[si]; if (s) s.rir = r; S.rirFrage = null; sichern(); render(); }
 function trainingLoeschen(id) { S.db.trainings[id] = { id, weg: true, t: jetzt(), start: S.db.trainings[id].start }; sichern("t-" + monatVon(S.db.trainings[id].start)); zeige("verlauf"); }
 
@@ -211,6 +226,7 @@ function tick() {
 function zeichneUhren() {
   const t = document.querySelector("[data-k=timer-zeit]"); if (t && S.timer) { t.textContent = S.timer.fertig ? "Weiter geht's" : uhr((S.timer.ende - jetzt()) / 1000); const b = document.querySelector(".timer-balken i"); if (b) b.style.width = Math.max(0, Math.min(100, 100 * (S.timer.ende - jetzt()) / S.timer.dauer)) + "%"; }
   for (const el of document.querySelectorAll("[data-k=dauer]")) if (S.aktiv) el.textContent = uhr((jetzt() - S.aktiv.start) / 1000);
+  const su = document.querySelector("[data-k=stoppuhr-zeit]"); if (su && S.aktiv && S.aktiv.stoppuhr) su.textContent = uhr((jetzt() - S.aktiv.stoppuhr.start) / 1000);
 }
 let audio = null;
 function ton(art) {

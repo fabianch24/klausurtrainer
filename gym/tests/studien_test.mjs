@@ -34,7 +34,9 @@ const e = (geschrieben || {}).eintraege || [];
 ok(e.length === 2 && e.some((x) => x.pmid === "111" && x.kern && x.thema === "volumen") && e.some((x) => x.pmid === "333" && !x.kern && x.thema === "supplemente"), "Kernarbeit und neue Arbeit aufgenommen, Kernthema bleibt vorgegeben");
 ok(e.every((x) => x.kurz === "Zweite Fassung" || x.kurz === "Erste Fassung") && e.some((x) => x.kurz === "Zweite Fassung"), "Nach gefundenen Fehlern wird nachgebessert und erneut geprüft");
 ok(geschrieben.abgelehnt["222"] && /KI/.test(geschrieben.abgelehnt["444"]) && geschrieben.abgelehnt["555"], "Unpassendes wird abgelehnt (Vorauswahl und KI)");
-ok(e.every((x) => x.ki && x.pruefer === "cloudflare/gpt-oss-120b" && x.aufgenommen === "2025-11-24") && geschrieben.gesucht && r.neu === 2, "Herkunft, Prüfer, Datum und Suchzeitpunkt gespeichert");
+ok(e.every((x) => x.en && x.en.kurz && x.en.praxis), "Jede Zusammenfassung bekommt eine englische Fassung (3.17)");
+ok(geschrieben.rueckschau && geschrieben.rueckschau.tag && geschrieben.rueckschau.start === 0, "Rückschau auf ältere Metaanalysen einmal am Tag (3.17)");
+ok(e.every((x) => x.ki && x.pruefer === "cloudflare/gpt-oss-120b" && x.aufgenommen === "2025-11-24") && geschrieben.gesucht && r.neu === 4, "Herkunft, Prüfer, Datum und Suchzeitpunkt gespeichert");
 // zweiter Lauf am selben Tag: keine neue Suche, nichts zu tun
 const vorher = gemini; fs.writeFileSync(path.join(dir, "studien", "studien.json"), JSON.stringify(geschrieben)); geschrieben = null;
 await lauf(K); ok(gemini === vorher && geschrieben === null, "Zweiter Lauf ohne neue Suche fragt keine KI");

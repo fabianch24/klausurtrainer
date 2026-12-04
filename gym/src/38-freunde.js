@@ -86,6 +86,20 @@ function mitMirText(x) {
   const z = l[0], d = new Date(z.d + "T12:00:00");
   return h("p", { class: "klein", "data-k": "mitmir-" + x.uid }, ic("leute"), " " + (x.name || "Freund") + " hat mit dir trainiert: " + z.n + " am " + datumText(d.getTime()) + (l.length > 1 ? " (" + l.length + " Mal in 30 Tagen)" : ""));
 }
+// Zusammen trainiert (ab 3.17, Fabian: „besserer Count, wie oft man zusammen trainiert hat“): zählt Tage, nicht Einträge, und nimmt beide Seiten zusammen:
+// eigene Trainings mit dem Freund (auch ältere Einträge nur mit Vornamen) und Trainings, in denen der Freund einen selbst eingetragen hat (letzte 30 Tage, aus seinem Wochenstand).
+function zusammenZahl(x) {
+  const ich = S.nutzer && S.nutzer.uid, vn = vorname(x.name).toLowerCase(), tage = new Map(), diesesJahr = new Date(jetzt()).getFullYear();
+  for (const tr of trainingsNeu()) if (mitListe(tr).some((m) => (m.uid ? m.uid === x.uid : vn && m.n.toLowerCase() === vn))) { const k = tagSchluessel(new Date(tr.start)); if (!tage.has(k)) tage.set(k, tr.start); }
+  for (const z of x.zus || []) if (z.u === ich && /^\d{4}-\d\d-\d\d$/.test(z.d) && !tage.has(z.d)) tage.set(z.d, new Date(z.d + "T12:00:00").getTime());
+  if (!tage.size) return null;
+  const zeiten = [...tage.values()], monat = zeiten.filter((t) => t >= jetzt() - 30 * TAG).length, jahr = zeiten.filter((t) => new Date(t).getFullYear() === diesesJahr).length;
+  return { zahl: tage.size, monat, jahr, zuletzt: Math.max(...zeiten) };
+}
+function zusammenZeile(x) {
+  const z = zusammenZahl(x); if (!z) return null;
+  return h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + (z.zahl === 1 ? "1 Mal" : z.zahl + " Mal") + (z.monat && z.monat !== z.zahl ? ", " + z.monat + " davon in den letzten 30 Tagen" : "") + ", zuletzt " + datumText(z.zuletzt));
+}
 function viewFreunde() {
   if (!S.nutzer) return [h("section", { class: "karte stapel", "data-k": "freunde-anmelden" }, h("h2", null, "Freunde"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du, wie oft deine Freunde trainieren, und sie sehen deinen Wochenstand."),
@@ -99,12 +113,12 @@ function viewFreunde() {
       h("strong", { class: "dehn" }, x.name || "Freund"), mein ? h("span", { class: "klein leise" }, "Du")
         : h("button", { type: "button", class: "text-knopf klein" + (S.entfernenFrage === x.uid ? " fehler" : ""), "data-k": "entfernen-" + x.uid, // zweimal tippen, damit niemand aus Versehen verschwindet
           onclick: () => { if (S.entfernenFrage === x.uid) { S.entfernenFrage = null; gymEntfreunden(x.uid); } else { S.entfernenFrage = x.uid; render(); } } }, S.entfernenFrage === x.uid ? "Wirklich entfernen?" : "Entfernen")),
-    x.leer ? [h("p", { class: "klein leise" }, "Noch kein Wochenstand im Kraftbuch."), !mein && zusammenMit(x.uid) ? h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + zusammenMit(x.uid).zahl + " Mal, zuletzt " + datumText(zusammenMit(x.uid).zuletzt)) : null]
+    x.leer ? [h("p", { class: "klein leise" }, "Noch kein Wochenstand im Kraftbuch."), !mein ? zusammenZeile(x) : null]
       : [h("div", { class: "freund-zahlen" }, [[x.woche || 0, x.woche === 1 ? "Training" : "Trainings"], [x.saetze || 0, "Sätze"], [x.serie || 0, x.serie === 1 ? "Woche in Folge" : "Wochen in Folge"]]
           .map(([z, t]) => h("span", null, h("strong", { class: "zahl" }, String(z)), h("small", null, t)))),
         tag(x) ? h("p", { class: "klein leise" }, "Zuletzt: " + tag(x)) : null,
         !mein ? mitMirText(x) : null,
-        !mein && zusammenMit(x.uid) ? h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + zusammenMit(x.uid).zahl + " Mal, zuletzt " + datumText(zusammenMit(x.uid).zuletzt)) : null,
+        !mein ? zusammenZeile(x) : null,
         (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null]);
   return [S.gymRegeln === false ? h("p", { class: "karte klein", "data-k": "freunde-regeln" }, "Die Freunde-Funktion wird gerade eingerichtet. Sobald sie freigeschaltet ist, erscheinen hier eure Wochenstände.") : null,
     h("p", { class: "klein leise" }, "Diese Woche (ab Montag). Deine Freunde aus dem Klausurtrainer sind hier auch dabei."),

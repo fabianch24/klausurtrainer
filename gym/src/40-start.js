@@ -1,5 +1,5 @@
 /* ---------- Start ---------- */
-const VERSION = "3.16.1";
+const VERSION = "3.17";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
@@ -7,6 +7,7 @@ S.db.einst = { ...EINST_START, ...(S.db.einst || {}) };
 S.aktiv = ls.get("kb-aktiv", null);
 if (!window.__kb_test && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) document.documentElement.classList.add("bewegt");
 document.documentElement.lang = S.db.einst.sprache || "de"; UEBUNGEN["sz-schraeg-skull"].name_en = "Incline EZ-Bar Skull Crusher";
+Object.assign(UEBUNGEN["kabelcurl-einarmig"], { name_en: "Single-Arm Cable Curl", v: "curl", vt: "Kabel einarmig", vte: "Cable, single-arm", vh: 0 });
 // iPhone (ab 3.6): Safari zeigt :active beim Antippen nur, wenn die Seite auf Berührungen hört
 document.addEventListener("touchstart", () => {}, { passive: true });
 ansichtWiederherstellen(); render(); tick();

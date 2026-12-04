@@ -50,13 +50,14 @@ const UEBUNGEN = Object.fromEntries([
   ["trizeps-ueberkopf", "Trizepsstrecken über Kopf", "Arme", "kh"], ["enges-bank", "Enges Bankdrücken", "Arme", "lh"],
   ["crunches", "Crunches", "Bauch", "kg"], ["beinheben", "Hängendes Beinheben", "Bauch", "kg"], ["kabelcrunch", "Kabel-Crunch", "Bauch", "ka"], ["abroller", "Ab-Roller", "Bauch", "kg"],
   ["kh-rdl", "Rumänisches Kreuzheben mit Kurzhanteln", "Beine", "kh"], ["vorgebeugt-seitheben", "Vorgebeugtes Seitheben", "Schultern", "kh"], ["kh-waden", "Wadenheben mit Kurzhanteln", "Beine", "kh"],
+  ["kabelcurl-einarmig", "Einarmiger Bizepscurl am Kabel", "Arme", "ka"], // ab 3.17 (Fabian), Variante von Bizepscurl
 ].map(([id, name, gruppe, geraet]) => [id, { id, name, gruppe, geraet }]));
 /* Muskeln für „Sätze pro Muskel“: Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben */
 const MUSKELN = [["brust", "Brust"], ["lat", "Breiter Rücken"], ["oben", "Oberer Rücken"], ["unten", "Unterer Rücken"], ["sv", "Vordere Schulter"], ["ss", "Seitliche Schulter"], ["sh", "Hintere Schulter"],
   ["bizeps", "Bizeps"], ["trizeps", "Trizeps"], ["quad", "Vorderer Oberschenkel"], ["ham", "Hinterer Oberschenkel"], ["po", "Gesäß"], ["waden", "Waden"], ["bauch", "Bauch"]];
 const MUSKEL_NAME = Object.fromEntries(MUSKELN);
 const MUSKEL_VON = {
-  "sz-schraeg-skull": "trizeps|",
+  "sz-schraeg-skull": "trizeps|", "kabelcurl-einarmig": "bizeps|",
   bankdruecken: "brust|trizeps sv", schraegbank: "brust sv|trizeps", "kh-bank": "brust|trizeps sv", "kh-schraeg": "brust sv|trizeps", butterfly: "brust|sv", crossover: "brust|sv",
   brustpresse: "brust|trizeps sv", dips: "brust trizeps|sv", liegestuetze: "brust|trizeps sv", kreuzheben: "po ham unten|quad oben", "lh-rudern": "lat oben|sh bizeps unten",
   klimmzuege: "lat|bizeps oben", latziehen: "lat|bizeps oben", kabelrudern: "oben lat|bizeps sh", "kh-rudern": "lat oben|bizeps sh", tbar: "oben lat|bizeps sh", hyperext: "unten po|ham",
@@ -84,7 +85,7 @@ const VORLAGEN_START = [
   ["start-pull", "Pull", [["kreuzheben", 3, 5, 180], ["klimmzuege", 3, 8, 120], ["lh-rudern", 3, 8, 120], ["facepull", 3, 15, 60], ["kh-curls", 3, 10, 60]]],
   ["start-beine", "Beine", [["kniebeugen", 3, 6, 180], ["rdl", 3, 8, 120], ["beinpresse", 3, 10, 90], ["beinbeuger", 3, 12, 60], ["waden", 3, 15, 60]]],
 ];
-const EINST_START = { pause: 90, schritt: 2.5, stange: 20, reserve: true, pauseAuto: true, scheiben: [20, 15, 10, 5, 2.5, 1.25], khSchritt: 2.5, wach: true, sprache: "de" };
+const EINST_START = { pause: 90, schritt: 2.5, stange: 20, szStange: 10, reserve: true, pauseAuto: true, scheiben: [20, 15, 10, 5, 2.5, 1.25], khSchritt: 2.5, wach: true, sprache: "de" };
 // Pause je Übung (ab 2.3, Fabian): große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15. Grundlage: Bei Grundübungen
 // bringen längere Pausen (etwa 2 bis 3 Minuten) mehr Kraft und Muskelaufbau als 1 Minute (Schoenfeld et al. 2016; Grgic et al. 2017).
 const GRUND_GROSS = new Set(["kreuzheben", "kniebeugen", "frontkniebeugen", "beinpresse", "rdl", "kh-rdl", "bankdruecken", "schraegbank", "lh-rudern", "hipthrust", "bulgarisch", "tbar"]);
@@ -109,9 +110,11 @@ function standardBereich(u) {
 }
 // Machbare Gewichte (ab 3.1, Fabian: „Keine 25-kg-Scheiben, die nächste Kurzhantel ist 2,5 kg schwerer“). Einstellungen in „Mehr“.
 const gewichtsSchritt = (g) => { const E = S.db.einst, kleinste = Math.min(...((E.scheiben && E.scheiben.length) ? E.scheiben : [1.25]));
-  return g === "kh" || g === "kb" ? E.khSchritt || 2.5 : g === "lh" || g === "sm" ? Math.max(E.schritt || 2.5, 2 * kleinste) : E.schritt || 2.5; };
+  return g === "kh" || g === "kb" ? E.khSchritt || 2.5 : g === "lh" || g === "sm" || g === "sz" ? Math.max(E.schritt || 2.5, 2 * kleinste) : E.schritt || 2.5; };
+// Gewicht der leeren Stange (ab 3.17: SZ-Stange eigenes Gewicht, Standard 10 kg, Fabian: „SZ-Stange hat keine 20 kg“)
+const stangeVon = (g) => (g === "lh" || g === "sm" ? S.db.einst.stange || 20 : g === "sz" ? S.db.einst.szStange || 10 : 0);
 function naechstesGewicht(kg, g, stufen) { // auf das nächste machbare Gewicht runden und um stufen Schritte verschieben
-  const s = gewichtsSchritt(g), basis = g === "lh" || g === "sm" ? S.db.einst.stange || 20 : 0;
+  const s = gewichtsSchritt(g), basis = stangeVon(g);
   return Math.max(basis, Math.round((Math.round((kg - basis) / s) + stufen) * s * 100) / 100 + basis);
 }
 // Richtwerte Arbeitssätze pro Muskel und Woche (ab 2.3): Studien sehen meist 10 bis 20 Sätze als guten Bereich (Schoenfeld, Ogborn & Krieger 2017;

@@ -74,6 +74,10 @@ EXTRA = {  # Fabians Wunsch 27.11.: Skullcrusher mit SZ-Stange auf der Schrägba
     "sz-schraeg-skull": ("ez-bar-lying-tricep-extension", ["Stelle die Schrägbank auf etwa 30 Grad und leg dich mit den Füßen fest am Boden darauf.",
         "Halte die SZ-Stange mit schulterbreitem Griff über der Brust, die Oberarme zeigen leicht nach hinten.", "Beuge nur die Ellbogen und senke die Stange kontrolliert Richtung Stirn oder knapp dahinter.",
         "Strecke die Arme wieder, ohne die Ellbogen nach außen fallen zu lassen."], ["Die Oberarme bleiben während der Bewegung möglichst ruhig.", "Wähle ein Gewicht, das du ohne Schwung bewegen kannst."]),
+    # Fabians Wunsch 04.12.: einarmige Bizepscurls am Kabelturm (Bild: Curl am Kabel)
+    "kabelcurl-einarmig": ("cable-curl", ["Stell den Kabelzug ganz nach unten und häng einen Einzelgriff ein.", "Stell dich seitlich oder frontal zum Turm und greif mit einer Hand im Untergriff, der Arm ist gestreckt.",
+        "Beuge den Ellbogen und zieh den Griff Richtung Schulter, der Oberarm bleibt dabei am Körper.", "Senke den Griff langsam, bis der Arm wieder gestreckt ist, dann die andere Seite."],
+        ["Mach mit beiden Armen gleich viele Wiederholungen und beginne mit der schwächeren Seite.", "Lehn dich nicht zurück, damit der Bizeps die Arbeit macht."]),
 }
 
 

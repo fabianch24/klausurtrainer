@@ -1,5 +1,5 @@
 rules_version = '2';
-// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 02.12.2026, neu: feed für geteilte Workouts im Kraftbuch).
+// Firestore-Regeln für das Projekt „prufungstrainer“ (Stand 04.12.2026, neu: Kommentare unter Posts im Kraftbuch-Feed).
 // Einfügen: Firebase-Konsole › prufungstrainer › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -82,6 +82,17 @@ service cloud.firestore {
         (resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data))
         || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes']) && likesOk()));
       allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
+    }
+    // Kommentare unter Posts (ab Kraftbuch 3.17): lesen alle Angemeldeten, schreiben nur als man selbst, löschen eigene oder alle unter dem eigenen Post
+    match /feed/{id}/kommentare/{kid} {
+      allow read: if angemeldet();
+      allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && kid.matches(request.auth.uid + '_[0-9]+')
+        && request.resource.data.keys().hasOnly(['uid', 'name', 't', 'text']) && request.resource.data.keys().hasAll(['uid', 'name', 't', 'text'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 24
+        && request.resource.data.text is string && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 300
+        && request.resource.data.t is int && request.resource.data.t <= request.time.toMillis() + 600000
+        && exists(/databases/$(database)/documents/feed/$(id));
+      allow delete: if angemeldet() && (resource.data.uid == request.auth.uid || get(/databases/$(database)/documents/feed/$(id)).data.uid == request.auth.uid);
     }
     function feedOk(d) {
       return d.keys().hasOnly(['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes'])

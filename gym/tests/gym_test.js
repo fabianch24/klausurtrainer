@@ -303,6 +303,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const lea = await p.textContent(k('freund-leaUid123456')), tom = await p.textContent(k('freund-tomUid1234567'));
     ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea), 'Freunde: Wochenstand von Lea (Trainings, Sätze, Serie, zuletzt, Rekord)');
     ok(/Lea hat mit dir trainiert: Beine am/.test(lea) && !/2 Mal/.test(lea), 'Freunde: Lea hat mich als Trainingspartner eingetragen');
+    ok(/Zusammen trainiert: 1 Mal/.test(lea), 'Zusammen trainiert zählt auch, wenn nur Lea mich eingetragen hat (3.17)');
     ok(/Tom/.test(tom) && /Noch kein Wochenstand/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
     ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
@@ -314,7 +315,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '[{"n":"Lea","uid":"leaUid123456"}]' && await p.getAttribute(k('mit-freund-leaUid123456'), 'aria-pressed') === 'true', 'Freundin Lea als Trainingspartnerin ausgewählt (mit Kennung)');
     await p.click(k('mit-zu')); await beenden(p); await p.click(k('fertig-zu'));
     await p.evaluate(() => { window.__kb.S.freunde = null; window.__kb.zeige('fortschritt', { teil: 'freunde' }); }); await p.waitForSelector(k('zusammen-leaUid123456'));
-    ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Freunde-Karte: „Zusammen trainiert: 1 Mal“');
+    ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Freunde-Karte: „Zusammen trainiert: 1 Mal“ (derselbe Tag zählt einmal, auch wenn beide sich eintragen)');
     await p.waitForFunction(() => ((window.__fsDB['gym/ichUid12345'] || {}).zus || []).some((z) => z.u === 'leaUid123456'));
     ok(true, 'Eigener Wochenstand enthält das gemeinsame Training mit Lea (zus)');
     await p.evaluate(() => { location.hash = '#freund-neuUid1234567'; window.__kb.einladungAusAdresse(); });
@@ -338,14 +339,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       for (let i = 0; i < 12; i++) DB['feed/leaUid123456_' + i] = { uid: 'leaUid123456', name: 'Lea', t: jetzt - (i + 1) * 3600000, titel: 'Beine ' + i, text: i ? '' : 'Neuer Rekord beim Kreuzheben, mit einem langen Text, der auf schmalen Bildschirmen sauber umbrechen muss.', dauer: 62, saetze: 18, kg: 5400, uebungen: ['Kniebeuge', 'Kreuzheben'], likes: [] };
       const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
       K.FB.db = {};
-      K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, n) => ({ n }), orderBy: (f, r) => ({ orderBy: f, r }), limit: (n) => ({ limit: n }), startAfter: (d) => ({ startAfter: d }),
+      K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, ...t) => ({ n: t.join('/') }), orderBy: (f, r) => ({ orderBy: f, r }), limit: (n) => ({ limit: n }), startAfter: (d) => ({ startAfter: d }),
         query: (c, ...teile) => ({ c, teile }), arrayUnion: (u) => ({ dazu: u }), arrayRemove: (u) => ({ weg: u }),
-        getDocs: async (q) => { if (!window.__kb.S.nutzer) nein(); let l = Object.entries(DB).filter(([x]) => x.startsWith(q.c.n + '/')).map(([x, v]) => ({ id: x.split('/')[1], data: () => v })).sort((x, y) => y.data().t - x.data().t);
+        getDocs: async (q) => { if (!window.__kb.S.nutzer) nein(); if (/kommentare/.test(q.c.n) && window.__kommRegeln === false) nein(); const auf = q.teile.some((x) => x.r === 'asc');
+          let l = Object.entries(DB).filter(([x]) => x.startsWith(q.c.n + '/') && !x.slice(q.c.n.length + 1).includes('/')).map(([x, v]) => ({ id: x.slice(q.c.n.length + 1), data: () => v })).sort((x, y) => (auf ? 1 : -1) * (x.data().t - y.data().t));
           const sa = q.teile.find((x) => x.startAfter), li = q.teile.find((x) => x.limit); if (sa) l = l.slice(l.findIndex((x) => x.id === sa.startAfter.id) + 1); return { docs: l.slice(0, li ? li.limit : 99) }; },
-        setDoc: async (r, v) => { const ich = window.__kb.S.nutzer.uid; if (v.uid !== ich || JSON.stringify(v).length > 1000000) nein(); DB[r.pfad] = JSON.parse(JSON.stringify(v)); },
+        setDoc: async (r, v) => { const ich = window.__kb.S.nutzer.uid; if (v.uid !== ich || JSON.stringify(v).length > 1000000) nein(); if (/kommentare/.test(r.pfad) && (r.pfad.split('/').length !== 4 || v.text.length > 300)) nein(); DB[r.pfad] = JSON.parse(JSON.stringify(v)); },
         updateDoc: async (r, v) => { const d = DB[r.pfad], ich = window.__kb.S.nutzer.uid; if (Object.keys(v).join() !== 'likes') nein(); const x = v.likes;
           if (x.dazu) { if (x.dazu !== ich) nein(); d.likes = [...new Set([...(d.likes || []), ich])]; } else { if (x.weg !== ich) nein(); d.likes = (d.likes || []).filter((u) => u !== ich); } },
-        deleteDoc: async (r) => { if (DB[r.pfad].uid !== window.__kb.S.nutzer.uid) nein(); delete DB[r.pfad]; } };
+        deleteDoc: async (r) => { const ich = window.__kb.S.nutzer.uid, post = DB[r.pfad.split('/').slice(0, 2).join('/')]; if (DB[r.pfad].uid !== ich && !(/kommentare/.test(r.pfad) && post && post.uid === ich)) nein(); delete DB[r.pfad]; } };
     });
     await p.click(k('tab-feed')); await p.waitForSelector(k('feed-anmelden'));
     ok(true, breite + ' px: Feed ohne Anmeldung zeigt den Hinweis auf Mehr');
@@ -356,6 +358,16 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$(k('feed-mehr'))), 'Ältere Posts laden zeigt die restlichen, danach kein Knopf mehr');
     await p.click(k('stark-leaUid123456_0')); await p.waitForFunction(() => (window.__fsDB['feed/leaUid123456_0'].likes || []).includes('ichUid12345'));
     ok(/Stark · 1/.test(await p.textContent(k('stark-leaUid123456_0'))), '„Stark“ für Leas Post gesetzt');
+    // Kommentare (3.17)
+    await p.evaluate(() => { window.__fsDB['feed/leaUid123456_0/kommentare/leaUid123456_1'] = { uid: 'leaUid123456', name: 'Lea', t: Date.now() - 60000, text: 'Danke fürs Mitkommen!' }; });
+    await p.click(k('komm-auf-leaUid123456_0')); await p.waitForSelector(k('komm-leaUid123456_1'));
+    await p.fill(k('komm-text-leaUid123456_0'), 'Starke Leistung, nächstes Mal wieder zusammen?'); await p.click(k('komm-senden-leaUid123456_0'));
+    await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_')));
+    ok(/Starke Leistung/.test(await p.textContent(k('kommentare-leaUid123456_0'))) && /Kommentieren · 2/.test(await p.textContent(k('komm-auf-leaUid123456_0'))) && !(await p.$(k('komm-weg-leaUid123456_1'))), breite + ' px: Kommentar geschrieben, fremde Kommentare unter fremdem Post nicht löschbar');
+    ok((await p.$$('[data-k^="post-leaUid"]')).length === 12, 'Kommentare erscheinen nicht als eigene Posts');
+    ok((await layout(p)).length === 0, breite + ' px: Kommentare passen in die Breite ' + JSON.stringify(await layout(p)));
+    await p.evaluate(() => { window.__kommRegeln = false; window.__kb.S.komm = {}; window.__kb.render(); }); await p.click(k('komm-auf-leaUid123456_1')); await p.waitForSelector(k('komm-regeln'));
+    ok(true, 'Ohne veröffentlichte Regel: Hinweis „Kommentare werden gerade eingerichtet“'); await p.evaluate(() => { window.__kommRegeln = true; });
     // Eigenes Training beenden und mit Foto posten
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8'); await beenden(p);
     await p.click(k('fertig-posten')); await p.waitForSelector(k('posten-foto'));
@@ -393,7 +405,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const dazu = async () => { await p.click(k('uebung-dazu')); await p.fill(k('wahl-suche'), 'Scott'); await p.click(k('wahl-preacher-curl')); await p.click(k('wahl-los'));
       return p.evaluate(() => window.__kb.S.aktiv.uebungen.length - 1); };
     const xi = await dazu();
-    await p.click(k('varianten-' + xi) + ' ' + k('variante-db-preacher-curl'));
+    ok(await p.locator(k('varianten-' + xi) + ' option').count() === 5 && !(await p.$(k('ue-' + xi) + ' ' + k('variante-db-preacher-curl'))), 'Im Training kompakte Auswahl statt Knopfliste (3.17)');
+    await p.selectOption(k('varianten-' + xi), 'db-preacher-curl');
     ok(await p.evaluate((i) => window.__kb.S.aktiv.uebungen[i].u, xi) === 'db-preacher-curl' && /Kurzhantel/.test(await p.textContent(k('ue-' + xi))), 'Im Training die Variante wechseln');
     await satz(p, xi, 0, '12', '10'); await beenden(p); await p.click(k('fertig-zu'));
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
@@ -422,6 +435,68 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('plan-satz-mehr-0-0'));
     ok(await p.locator(k('ki-plan-urteil')).count() === 0 && await p.locator(k('ki-plan-fragen')).count() === 1, 'Plan geändert: die alte Rückmeldung verschwindet');
     ok(!fehler.length, 'KI-Rückmeldung: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  // Ab 3.17: Wünsche aus Fabians Guide (Suche, Bizepscurl, SZ-Stange, Zurück mit Scrollstelle, Stoppuhr ohne Reserve, Kalender, Muskelkarte, Durchschnittsdauer)
+  {
+    const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
+    await p.click(k('tab-uebungen')); await p.waitForSelector(k('ue-liste'));
+    const sucht = async (q) => { await p.fill(k('suche'), q); return p.evaluate(() => [...document.querySelectorAll('[data-k="ue-liste"] > .zeile')].map((e) => e.dataset.k.slice(7))); };
+    let r = await sucht('plank'); ok(r[0] === 'plank', 'Suche „plank“: Plank steht oben (' + r.slice(0, 3).join(', ') + ')');
+    r = await sucht('Preacher Curls'); ok(r[0] === 'preacher-curl', 'Suche „Preacher Curls“ (Mehrzahl) findet den Scott-Curl (' + r.slice(0, 3).join(', ') + ')');
+    r = await sucht('bizeps kurzhantel'); ok(r.includes('lh-curls'), 'Suche mit zwei Wörtern in beliebiger Reihenfolge findet den Bizepscurl');
+    r = await sucht('Bankdrucken'); ok(r.includes('bankdruecken'), 'Suche ohne Umlaut findet Bankdrücken');
+    r = await sucht('Kniebeuhe'); ok(r.some((x) => /kniebeug|squat/.test(x)), 'Suche mit Tippfehler findet Kniebeugen');
+    r = await sucht('unterarmstütz'); ok(r.includes('plank'), 'Deutscher Begriff Unterarmstütz findet Plank');
+    r = await sucht('curl'); ok(!r.some((x) => /^(kh-curls|kabelcurls|machine-bicep-curl|close-grip-ez-bar-curl|kabelcurl-einarmig)$/.test(x)), 'Bizepscurl-Varianten stehen nicht einzeln in der Liste');
+    await p.fill(k('suche'), 'bizepscurl'); await p.click(k('uebung-lh-curls'));
+    const v = await p.evaluate(() => [...document.querySelectorAll('[data-k^="variante-"]')].map((e) => e.dataset.k.slice(9)));
+    ok(['kh-curls', 'kabelcurls', 'machine-bicep-curl', 'close-grip-ez-bar-curl', 'kabelcurl-einarmig', 'ez-bar-curl'].every((x) => v.includes(x)), 'Bizepscurl: alle Varianten zusammen, auch Maschine, SZ eng und Kabel einarmig');
+    await p.click(k('variante-ez-bar-curl'));
+    ok(await p.evaluate(() => { const K = window.__kb; return K.naechstesGewicht(9, 'sz', 0) >= 10 && K.naechstesGewicht(30, 'sz', 0) === 30 && K.scheibenFuer(20, 'sz').stange === 10; }), 'SZ-Stange: 10 kg statt 20 kg Stange');
+    // Zurück: Liste mit Suche und Scrollstelle bleibt
+    await p.click(k('zurueck')); await p.fill(k('suche'), ''); await p.click(k('gruppe-Alle'));
+    await p.evaluate(() => window.scrollTo(0, 2600)); await p.waitForTimeout(300);
+    const y0 = await p.evaluate(() => scrollY), ziel = await p.evaluate(() => { const e = [...document.querySelectorAll('[data-k="ue-liste"] > .zeile')].find((x) => x.getBoundingClientRect().top > 200); return e.dataset.k; });
+    await p.click(k(ziel)); await p.waitForSelector('h1'); await p.click(k('zurueck')); await p.waitForTimeout(200);
+    ok(Math.abs((await p.evaluate(() => scrollY)) - y0) < 5 && !!(await p.$(k(ziel))), 'Zurück aus der Übung landet an derselben Stelle der Liste (' + y0 + ')');
+    // Stoppuhr für Zeitübungen, keine Reserve-Frage
+    await p.click(k('tab-training')); await p.click(k('mob-ham-start')); await p.waitForSelector(k('stoppuhr-0-0'));
+    await p.click(k('stoppuhr-0-0')); await p.waitForTimeout(1200); ok(/0:0[1-2]/.test(await p.textContent(k('stoppuhr-zeit'))), 'Stoppuhr läuft');
+    await p.click(k('stoppuhr-0-0'));
+    ok(await p.evaluate(() => { const s = window.__kb.S.aktiv.uebungen[0].saetze[0]; return s.ok && s.wdh >= 1 && s.wdh <= 3; }) && !(await p.$(k('reserve-0-0'))), 'Stopp trägt die Sekunden ein, hakt ab und fragt nicht nach Reserve');
+    await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('training'); });
+    // Durchschnittsdauer, Kalender, Muskelkarte
+    await p.evaluate(() => { const K = window.__kb, t = Date.now() - 86400000; for (const [i, min] of [[1, 50], [2, 70]]) { const id = 'dz' + i; K.S.db.trainings[id] = { id, name: 'Push', vorlage: 'start-push', start: t - i * 86400000, ende: t - i * 86400000 + min * 60000, t: 1, uebungen: [{ u: 'bankdruecken', saetze: [{ kg: 60, wdh: 8, art: 'n', ok: true }, { kg: 60, wdh: 8, art: 'n', ok: true }] }] }; } K.zeige('training'); });
+    ok(/im Schnitt 1 h 00 min/.test(await p.textContent(k('vorlage-start-push'))), 'Vorlage zeigt die durchschnittliche Dauer');
+    await p.click(k('tab-fortschritt')); await p.waitForSelector(k('kalender'));
+    const tage = await p.locator('.kal-tag.an').count();
+    ok(tage >= 1 && /Trainingstag/.test(await p.textContent(k('kal-zahl'))), 'Kalender markiert Trainingstage (' + tage + ')');
+    await p.click(k('kal-zurueck')); await p.click(k('kal-vor'));
+    ok(await p.locator('.muskelkarte .muskel-form.stufe-0').count() > 5 && await p.locator('.muskelkarte [data-m="brust"]:not(.stufe-0)').count() === 2, 'Muskelkarte färbt trainierte Muskeln');
+    ok((await layout(p)).length === 0, 'Fortschritt mit Kalender und Muskelkarte: Layout ok ' + (await layout(p)).join(', '));
+    await p.screenshot({ path: '/tmp/kb-fortschritt.png', fullPage: true });
+    // Plan: getauschte Übung bleibt beim Wechsel der Tage
+    await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-3'));
+    const vorher = await p.textContent(k('plan-tausch-0-1'));
+    await p.click(k('plan-tausch-0-1')); await p.fill(k('wahl-suche'), 'Dips'); await p.click('[data-k^="wahl-dips"]');
+    const neuName = await p.textContent(k('plan-tausch-0-1'));
+    await p.click(k('pw-tage-4')); await p.click(k('pw-tage-3'));
+    ok(neuName !== vorher && await p.textContent(k('plan-tausch-0-1')) === neuName && !!(await p.$(k('plan-tausch-hinweis'))), 'Plan: Tausch bleibt nach Wechsel von 3 auf 4 und zurück auf 3 Tage (' + vorher + ' → ' + neuName + ')');
+    // Studien: Knopf klappt wirklich auf und zu, Frag die Studien, Englisch
+    await ctx.route('https://prufungstrainer.netlify.app/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
+      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst [S1].', studien: [{ nr: 1, titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
+    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
+    ok(!(await p.isVisible(k('studie-text-27433992'))), 'Studie: Text erst nach dem Antippen sichtbar');
+    await p.click(k('studie-mehr-27433992')); ok(await p.isVisible(k('studie-text-27433992')), '„Ergebnis und Tipp lesen“ klappt auf');
+    ok(await p.locator(k('studien-ki-anmelden')).count() === 1, 'Frag die Studien: ohne Anmeldung ein Hinweis');
+    await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.render(); });
+    await p.fill(k('studien-frage'), '8 oder 15 Wiederholungen?'); await p.click(k('studien-fragen')); await p.waitForSelector(k('studien-antwort-0'));
+    ok(/\[S1\]/.test(await p.textContent(k('studien-antwort-0'))), 'Frag die Studien: Antwort mit Beleg');
+    await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.db.einst.sprache = 'en'; const e = K.S.studien.eintraege[0]; e.en = { kurz: 'More sets bring more growth.', ergebnis: 'Fifteen studies.', praxis: 'Add sets slowly.', grenzen: 'Mostly young men.' }; K.render(); });
+    ok(/Add sets slowly/.test(await p.textContent(k('studie-27433992'))) && /More sets/.test(await p.textContent(k('studie-27433992'))), 'Englisch: Studie mit englischem Tipp');
+    await p.evaluate(() => { const K = window.__kb; K.S.db.einst.sprache = 'de'; K.render(); });
+    ok(!fehler.length, '3.17: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
   {

@@ -77,6 +77,48 @@ async function feedStark(p) {
   try { await FB.fs.updateDoc(feedDok(p.id), { likes: an ? FB.fs.arrayRemove(ich) : FB.fs.arrayUnion(ich) }); }
   catch (e) { p.likes = an ? [...p.likes, ich] : p.likes.filter((u) => u !== ich); S.hinweis = "Das hat nicht geklappt."; render(); }
 }
+// Kommentare (ab 3.17, Fabian: „im Kraftbuch-Feed soll man frei kommentieren“): feed/<post>/kommentare/<uid>_<zeit> mit uid, name, t, text (bis 300 Zeichen).
+// Regel in src/firestore.rules: lesen alle Angemeldeten, schreiben nur als man selbst, löschen eigene Kommentare oder alle unter dem eigenen Post.
+// Geladen wird erst beim Aufklappen. Ohne veröffentlichte Regel: Hinweis „wird eingerichtet“.
+S.komm = {}; // Post → { offen, liste, laedt, fehler, regeln, text, sendet }
+const kommSammlung = (pid) => FB.fs.collection(FB.db, FEED, pid, "kommentare");
+async function kommentareLaden(pid) {
+  const K = S.komm[pid] = S.komm[pid] || {}; if (!S.nutzer || !FB.fs || K.laedt) return;
+  K.laedt = true; render();
+  try { const snap = await FB.fs.getDocs(FB.fs.query(kommSammlung(pid), FB.fs.orderBy("t", "asc"), FB.fs.limit(100)));
+    K.liste = snap.docs.map((x) => ({ id: x.id, ...x.data() })); K.regeln = true; K.fehler = null; }
+  catch (e) { K.liste = K.liste || []; if (verweigert(e)) K.regeln = false; else K.fehler = "Kommentare laden gerade nicht. Bist du online?"; }
+  K.laedt = false; render();
+}
+async function kommentieren(pid) {
+  const K = S.komm[pid], text = String((K && K.text) || "").trim().slice(0, 300); if (!text || !S.nutzer || K.sendet) return;
+  const id = S.nutzer.uid + "_" + jetzt(), k = { uid: S.nutzer.uid, name: meinName(), t: jetzt(), text };
+  K.sendet = true; render();
+  try { await FB.fs.setDoc(FB.fs.doc(FB.db, FEED, pid, "kommentare", id), k); K.liste = [...(K.liste || []), { id, ...k }]; K.text = ""; K.fehler = null; }
+  catch (e) { if (verweigert(e)) K.regeln = false; else K.fehler = "Senden hat nicht geklappt. Bist du online?"; }
+  K.sendet = false; render();
+}
+async function kommentarLoeschen(pid, kid) {
+  const K = S.komm[pid];
+  try { await FB.fs.deleteDoc(FB.fs.doc(FB.db, FEED, pid, "kommentare", kid)); K.liste = K.liste.filter((x) => x.id !== kid); }
+  catch (e) { S.hinweis = "Löschen hat nicht geklappt."; }
+  render();
+}
+function kommentarTeil(p, postMein) {
+  const K = S.komm[p.id];
+  if (!K || !K.offen) return null;
+  const feld = h("textarea", { class: "suche post-feld komm-feld", rows: "2", maxlength: "300", "data-k": "komm-text-" + p.id, placeholder: "Kommentar schreiben", oninput: (e) => { K.text = e.target.value; } });
+  feld.value = K.text || "";
+  return h("div", { class: "stapel eng kommentare", "data-k": "kommentare-" + p.id },
+    K.regeln === false ? h("p", { class: "klein leise", "data-k": "komm-regeln" }, "Kommentare werden gerade eingerichtet. Bald kannst du hier schreiben.")
+      : [K.laedt && !K.liste ? h("p", { class: "klein leise" }, "Kommentare werden geladen …") : null,
+        (K.liste || []).map((c) => h("div", { class: "kommentar", "data-k": "komm-" + c.id }, h("span", { class: "avatar klein-avatar", "aria-hidden": "true" }, String(c.name || "?").slice(0, 1).toUpperCase()),
+          h("div", { class: "dehn stapel eng" }, h("span", { class: "klein" }, h("strong", null, c.name || "Jemand"), h("span", { class: "leise" }, " · " + feedZeit(c.t || 0))), h("p", { class: "komm-text", translate: "no" }, c.text)),
+          S.nutzer && (c.uid === S.nutzer.uid || postMein) ? h("button", { type: "button", class: "text-knopf klein", "data-k": "komm-weg-" + c.id, "aria-label": "Kommentar löschen", onclick: () => kommentarLoeschen(p.id, c.id) }, "×") : null)),
+        K.liste && !K.liste.length ? h("p", { class: "klein leise" }, "Noch keine Kommentare.") : null,
+        h("div", { class: "zeile komm-eingabe" }, feld, knopf(K.sendet ? "…" : "Senden", () => kommentieren(p.id), "komm-senden-" + p.id, "klein haupt"))],
+    K.fehler ? h("p", { class: "klein fehler" }, K.fehler) : null);
+}
 function feedZeit(t) {
   const m = Math.round((jetzt() - t) / 60000), d = new Date(t), uhrzeit = d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
   const heute = new Date(jetzt()); heute.setHours(0, 0, 0, 0);
@@ -99,7 +141,11 @@ function postKarte(p) {
     (p.uebungen || []).length ? h("p", { class: "klein leise", translate: "no" }, p.uebungen.join(" · ")) : null,
     bild ? h("img", { class: "post-bild", src: bild, alt: "Foto zum Training von " + (p.name || "jemandem"), loading: "lazy", decoding: "async" }) : null,
     h("div", { class: "zeile" }, h("button", { type: "button", class: "text-knopf stark-knopf" + (an ? " an" : ""), "data-k": "stark-" + p.id, "aria-pressed": an ? "true" : "false", disabled: mein ? true : null, onclick: () => feedStark(p) },
-      ic("flamme"), " Stark" + (likes.length ? " · " + likes.length : ""))));
+      ic("flamme"), " Stark" + (likes.length ? " · " + likes.length : "")),
+      h("button", { type: "button", class: "text-knopf", "data-k": "komm-auf-" + p.id, "aria-expanded": S.komm[p.id] && S.komm[p.id].offen ? "true" : "false",
+        onclick: () => { const K = S.komm[p.id] = S.komm[p.id] || {}; K.offen = !K.offen; if (K.offen && !K.liste) kommentareLaden(p.id); else render(); } },
+        ic("blase"), " Kommentieren" + (S.komm[p.id] && S.komm[p.id].liste && S.komm[p.id].liste.length ? " · " + S.komm[p.id].liste.length : ""))),
+    kommentarTeil(p, mein));
 }
 function viewFeed() {
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Feed"), h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst."));
@@ -142,6 +188,6 @@ function postenDialog(D, zu) {
     knopf(D.laeuft ? "Wird gepostet …" : "Posten", () => feedPosten(D), "posten-los", "haupt breit"),
     knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
 }
-Object.assign(ICONS, { bild: "M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-11zM4 16l4.5-4.5 4 4 2.5-2.5 5 5M15.5 9.5h.01",
+Object.assign(ICONS, { blase: "M5 5.5h14A1.5 1.5 0 0 1 20.5 7v8a1.5 1.5 0 0 1-1.5 1.5h-7l-4.5 3.5v-3.5H5A1.5 1.5 0 0 1 3.5 15V7A1.5 1.5 0 0 1 5 5.5z", bild: "M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-11zM4 16l4.5-4.5 4 4 2.5-2.5 5 5M15.5 9.5h.01",
   kamera: "M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9zM12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z",
   flamme: "M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.6-5.6 3.9-8.8.9 1.9 1.6 3 3 3.6C12.8 7.3 13.6 5 14 3c2.6 2.4 4.5 6.1 4.5 10.2 0 4.6-2.7 7.8-6.5 7.8z" });

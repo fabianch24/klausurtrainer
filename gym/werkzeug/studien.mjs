@@ -1,5 +1,7 @@
 // Kraftbuch-Studien: Metaanalysen zu Kraft und Muskelaufbau aus PubMed, verständlich auf Deutsch.
 // 1. Kernliste (gym/studien/quellen.json) ergänzen. 2. Höchstens alle 6 Tage PubMed nach neuen Metaanalysen durchsuchen.
+// 2b. Ab Kraftbuch 3.17 (Fabian: „mehr Studien hinzufügen“): einmal am Tag eine Rückschau auf ältere Metaanalysen (nach Relevanz, jeden Tag die nächsten 40 Treffer).
+// 4. Ab 3.17 (Fabian: „auf Englisch ist der Bereich für dein Training trotzdem deutsch“): jede Zusammenfassung zusätzlich auf Englisch (Feld en).
 // 3. Titel und Abstract holen, kostenlose KI fasst zusammen (Gemini, Ersatz Cloudflare, Groq, OpenRouter),
 //    eine zweite KI prüft jede Zahl und Aussage gegen den Abstract. Nur Geprüftes kommt in gym/studien/studien.json.
 // Aufruf im Ablauf .github/workflows/gym.yml: node gym/werkzeug/studien.mjs (Zeitbudget STUDIEN_MINUTEN, Standard 12)
@@ -11,7 +13,7 @@ const HIER = path.dirname(new URL(import.meta.url).pathname), GYM = path.join(HI
 const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 const SCHREIBER = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
 const PRUEFER = ["gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"]; // nur wenn Cloudflare fehlt
-const NEU_PRO_LAUF = 6, MAX_VERSUCHE = 3, FASSUNG = 2, UPDATES_PRO_LAUF = 10; // FASSUNG: Stand der Schreibregeln, ältere Einträge werden nach und nach neu geschrieben
+const NEU_PRO_LAUF = 8, ENGLISCH_PRO_LAUF = 15, RUECKSCHAU = 40, MAX_VERSUCHE = 3, FASSUNG = 2, UPDATES_PRO_LAUF = 10; // FASSUNG: Stand der Schreibregeln, ältere Einträge werden nach und nach neu geschrieben
 
 /* ---------- PubMed ---------- */
 const entity = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))
@@ -98,6 +100,16 @@ async function bearbeite(K, a, { thema, kern, heute, themen }) {
   return { fehler: "Prüfung nicht bestanden: " + kurzText(letzteFehler.join("; "), 300) };
 }
 
+// Englische Fassung: nur übersetzen, nichts hinzufügen (die deutsche Fassung ist bereits gegen den Abstract geprüft)
+const EN_SYSTEM = `Translate the German summary of a sports science review into clear, simple English for a gym-goer. Translate only; do not add, drop or change any number or claim.
+Keep "you" form in "praxis". Use decimal points instead of commas. Answer only with JSON: {"kurz": "...", "ergebnis": "...", "praxis": "...", "grenzen": "..."} (grenzen empty if empty in German).`;
+async function englisch(K, e) {
+  const s = await frage(K, { modelle: SCHREIBER, system: EN_SYSTEM, text: JSON.stringify({ kurz: e.kurz, ergebnis: e.ergebnis, praxis: e.praxis, grenzen: e.grenzen || "" }), maxTokens: 3000 });
+  const z = s.daten || {};
+  if (!z.kurz || !z.ergebnis || !z.praxis) throw new Error("Übersetzung unvollständig");
+  return { kurz: kurzText(z.kurz, 190), ergebnis: kurzText(z.ergebnis, 1000), praxis: kurzText(z.praxis, 450), grenzen: kurzText(z.grenzen, 330) };
+}
+
 /* ---------- Ablauf ---------- */
 export async function lauf(K) {
   const gym = K.gym || GYM, quellen = JSON.parse(fs.readFileSync(path.join(gym, "studien", "quellen.json"), "utf8")), zielDatei = path.join(gym, "studien", "studien.json");
@@ -120,7 +132,21 @@ export async function lauf(K) {
       K.log("PubMed-Suche: " + ids.length + " Treffer, " + neu.length + " neu");
     } catch (e) { K.log("PubMed-Suche fehlgeschlagen: " + e.message); }
   }
-  if (!aufgaben.length) { K.log("Nichts zu tun."); if (gesucht) { D.gesucht = new Date(K.jetzt()).toISOString(); K.schreibe(zielDatei, D); } return { neu: 0, bericht }; }
+  // Rückschau: einmal am Tag die nächsten 40 älteren Treffer nach Relevanz (am Ende der Liste wieder von vorn)
+  let rueckschau = false;
+  const R = D.rueckschau || { tag: null, start: 0 };
+  if (R.tag !== heute) {
+    try {
+      const r = await K.holen(EUTILS + "esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=" + RUECKSCHAU + "&retstart=" + (R.start || 0) + "&term=" + encodeURIComponent(quellen.suche));
+      const ids = (((await r.json()) || {}).esearchresult || {}).idlist || [];
+      const neu = ids.filter((p) => erlaubt(p) && !aufgaben.some((x) => x.pmid === p)).slice(0, 15);
+      aufgaben.push(...neu.map((pmid) => ({ pmid, thema: null, kern: false })));
+      D.rueckschau = { tag: heute, start: ids.length < RUECKSCHAU ? 0 : (R.start || 0) + RUECKSCHAU }; rueckschau = true;
+      K.log("Rückschau ab " + (R.start || 0) + ": " + ids.length + " Treffer, " + neu.length + " neu");
+    } catch (e) { K.log("Rückschau fehlgeschlagen: " + e.message); }
+  }
+  const ohneEnglisch = () => D.eintraege.filter((e) => !e.en && (e.enVersuche || 0) < MAX_VERSUCHE);
+  if (!aufgaben.length && !ohneEnglisch().length) { K.log("Nichts zu tun."); if (gesucht || rueckschau) { if (gesucht) D.gesucht = new Date(K.jetzt()).toISOString(); K.schreibe(zielDatei, D); } return { neu: 0, bericht }; }
   // Titel und Abstracts in Blöcken holen (PubMed erlaubt 3 Anfragen pro Sekunde ohne Schlüssel)
   const artikel = new Map();
   for (let i = 0; i < aufgaben.length; i += 20) {
@@ -146,11 +172,18 @@ export async function lauf(K) {
   // drei gleichzeitig, damit das Kontingent pro Minute reicht und der Lauf kurz bleibt
   const warteschlange = [...aufgaben];
   await Promise.all([0, 1, 2].map(async () => { while (warteschlange.length && K.jetzt() < frist) await arbeite(warteschlange.shift()); }));
+  // Englische Fassung für Einträge ohne (neue zuerst übersetzt, weil sie hinten stehen und alte schon eine haben)
+  let englische = 0;
+  for (const e of ohneEnglisch().slice(0, ENGLISCH_PRO_LAUF)) {
+    if (K.jetzt() > frist) break;
+    try { e.en = await englisch(K, e); delete e.enVersuche; englische++; } catch (err) { e.enVersuche = (e.enVersuche || 0) + 1; K.log(e.pmid + ": Englisch fehlgeschlagen, " + err.message); }
+  }
+  if (englische) bericht.push(englische + " Zusammenfassungen auf Englisch");
   D.eintraege.sort((a, b) => themen.indexOf(a.thema) - themen.indexOf(b.thema) || (b.kern - a.kern) || b.jahr - a.jahr);
   D.stand = new Date(K.jetzt()).toISOString(); if (gesucht) D.gesucht = D.stand;
   K.schreibe(zielDatei, D);
   K.log("Fertig: " + neu + " neu, " + D.eintraege.length + " insgesamt, " + Object.keys(D.offen).length + " offen.");
-  return { neu, bericht };
+  return { neu: neu + englische, bericht };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {

@@ -67,14 +67,40 @@ function planUebernehmen(plan) {
   const alt = aktiverPlan();
   if (alt) for (const id of alt.tage) if (S.db.vorlagen[id] && S.db.vorlagen[id].plan === alt.id) S.db.vorlagen[id] = { id, weg: true, t: jetzt() };
   const pid = "plan-" + neueId(), ids = [];
-  plan.tage.forEach((t, i) => { const id = pid + "-" + (i + 1); ids.push(id); S.db.vorlagen[id] = { id, name: t.name, plan: pid, farbe: t.farbe, t: jetzt(), uebungen: t.uebungen.map((x) => ({ ...x })) }; });
+  plan.tage.forEach((t, i) => { const id = pid + "-" + (i + 1); ids.push(id); S.db.vorlagen[id] = { id, name: t.name, plan: pid, farbe: t.farbe, t: jetzt(), uebungen: t.uebungen.map(({ vorschlag, ...x }) => ({ ...x })) }; });
   S.db.plan = { id: pid, name: plan.name, t: jetzt(), tage: ids, naechster: 0, optionen: plan.optionen };
   S.planWahl = null; sichern(); zeige("training"); S.hinweis = "Dein Plan steht. Das erste Training ist oben."; render();
 }
 // Plan vor dem Übernehmen anpassen (ab 2.5, Fabian: „eigene Übungen ergänzen statt nur vorgegebene“): tauschen, entfernen, hinzufügen
-function planAktuell(o) { const key = JSON.stringify(o); if (!S.planEntwurf || S.planEntwurf.key !== key) S.planEntwurf = { key, plan: planErstellen(o) }; return S.planEntwurf.plan; }
-function planTauschen(ti, xi, u) { S.planEntwurf.plan.tage[ti].uebungen[xi].u = u; S.planEntwurf.geaendert = true; }
-function planWeg(ti, xi) { S.planEntwurf.plan.tage[ti].uebungen.splice(xi, 1); S.planEntwurf.geaendert = true; render(); }
+// Getauschte Übungen bleiben (ab 3.17, Fabian: „beim Ändern der Wochenfrequenz sollen nicht die ganzen Übungstauschungen weggehen“): S.planTausch merkt
+// vorgeschlagene Übung → eigene Wahl (null = entfernt). Beim Neuberechnen für andere Tage oder Dauer wird jede Wahl wieder eingesetzt. Zu Beginn kommen
+// die Tausche aus dem bisherigen Plan dazu (Vergleich der Plantage mit dem, was der Plan damals vorgeschlagen hätte).
+function tauscheAusPlan() {
+  const P = aktiverPlan(), t = {}; if (!P || !P.optionen) return t;
+  try { const vorschlag = planErstellen({ ...PLAN_STANDARD, ...P.optionen });
+    P.tage.forEach((id, ti) => { const v = S.db.vorlagen[id], g = vorschlag.tage[ti]; if (!v || v.weg || !g) return;
+      const eigene = new Set(v.uebungen.map((x) => x.u)), vorg = new Set(g.uebungen.map((x) => x.u));
+      const neu = v.uebungen.map((x) => x.u).filter((u) => !vorg.has(u)), alt = g.uebungen.map((x) => x.u).filter((u) => !eigene.has(u));
+      alt.forEach((u, i) => { if (neu[i] && !(u in t)) t[u] = neu[i]; }); });
+  } catch (e) {}
+  return t;
+}
+function tauscheAnwenden(plan) {
+  const T = S.planTausch || {};
+  for (const t of plan.tage) {
+    t.uebungen = t.uebungen.filter((x) => T[x.u] !== null).map((x) => (T[x.u] && T[x.u] !== x.u ? { ...x, u: T[x.u], vorschlag: x.u } : x));
+    const da = new Set(); t.uebungen = t.uebungen.filter((x) => (da.has(x.u) ? false : (da.add(x.u), true))); // dieselbe Übung nicht zweimal am Tag
+  }
+  return plan;
+}
+function planAktuell(o) {
+  if (!S.planTausch) S.planTausch = tauscheAusPlan();
+  const key = JSON.stringify(o);
+  if (!S.planEntwurf || S.planEntwurf.key !== key) { const vorher = S.planEntwurf; S.planEntwurf = { key, plan: tauscheAnwenden(planErstellen(o)), geaendert: !!(vorher && vorher.geaendert) || Object.keys(S.planTausch).length > 0 }; }
+  return S.planEntwurf.plan;
+}
+function planTauschen(ti, xi, u) { const x = S.planEntwurf.plan.tage[ti].uebungen[xi], von = x.vorschlag || x.u; S.planTausch = S.planTausch || {}; S.planTausch[von] = u; if (u !== von) x.vorschlag = von; else delete x.vorschlag; x.u = u; S.planEntwurf.geaendert = true; }
+function planWeg(ti, xi) { const x = S.planEntwurf.plan.tage[ti].uebungen.splice(xi, 1)[0]; if (x && !S.planEntwurf.plan.tage.some((t) => t.uebungen.some((y) => (y.vorschlag || y.u) === (x.vorschlag || x.u)))) { S.planTausch = S.planTausch || {}; S.planTausch[x.vorschlag || x.u] = null; } S.planEntwurf.geaendert = true; render(); }
 // Plan besser bearbeiten (ab 3.9, Fabians Wunsch): verschieben, Sätze ändern, Supersatz mit der nächsten Übung
 function planVerschieben(ti, xi, d) { if (umstellen(S.planEntwurf.plan.tage[ti].uebungen, xi, xi + d)) { S.planEntwurf.geaendert = true; render(); } }
 function planSaetze(ti, xi, d) { const x = S.planEntwurf.plan.tage[ti].uebungen[xi]; x.saetze = Math.min(12, Math.max(1, (x.saetze || 3) + d)); S.planEntwurf.geaendert = true; render(); }
@@ -108,7 +134,7 @@ function viewPlan() {
   const planFrage = (titel, k, werte) => h("div", { class: "stapel eng" }, h("p", { class: "fett" }, titel), h("div", { class: "segment umbruch-segment", role: "group", "aria-label": titel },
     werte.map(([w, t]) => h("button", { type: "button", "data-k": "pw-" + k + "-" + w, "aria-pressed": o[k] === w ? "true" : "false", onclick: () => { o[k] = w; render(); } }, t))));
   const plan = planAktuell(o), mus = planMuskeln(plan);
-  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"), h("h1", null, "Plan erstellen"),
+  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("training") }, ic("links"), "Training"), h("h1", null, "Plan erstellen"),
       h("p", { class: "leise" }, "Wähle Tage und Dauer. Darunter siehst du sofort deinen Plan.")),
     h("div", { class: "karte stapel" },
       planFrage("Wie viele Tage pro Woche?", "tage", [[2, "2"], [3, "3"], [4, "4"], [5, "5"], [6, "6"]]),
@@ -130,7 +156,7 @@ function viewPlan() {
             xi < t.uebungen.length - 1 ? h("button", { type: "button", class: "text-knopf klein", "data-k": "plan-ss-" + i + "-" + xi, "aria-pressed": ss ? "true" : "false", title: "Mit der nächsten Übung als Supersatz", onclick: () => planSupersatz(i, xi) }, ss ? "Supersatz ✓" : "Supersatz") : null)); })),
       knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: "plan", tag: i, gew: [] }; render(); }, "plan-dazu-" + i, "klein zweit")))),
     h("p", { class: "klein leise" }, "Tippe auf eine Übung, um sie zu tauschen. Mit den Pfeilen verschiebst du sie, mit − und + änderst du die Sätze, „Supersatz“ verbindet sie mit der nächsten Übung. Über „Übung hinzufügen“ kommen auch deine eigenen Übungen in den Plan."),
-    S.planEntwurf && S.planEntwurf.geaendert ? knopf("Änderungen verwerfen", () => { S.planEntwurf = null; render(); }, "plan-zuruecksetzen", "klein text-knopf") : null,
+    S.planEntwurf && S.planEntwurf.geaendert ? knopf("Änderungen verwerfen", () => { S.planEntwurf = null; S.planTausch = {}; render(); }, "plan-zuruecksetzen", "klein text-knopf") : null,
     h("section", { class: "karte stapel", "data-k": "plan-rueckmeldung" }, h("h2", null, "Rückmeldung zum Plan"),
       planRueckmeldung(plan, o).map((r, ri) => h("div", { class: "zeile plan-rm", "data-k": "plan-rm-" + ri }, h("span", { class: "rm-zeichen " + (r.ok ? "gut" : "achtung"), "aria-label": r.ok ? "passt" : "Hinweis" }, r.ok ? "✓" : "!"),
         h("span", { class: "dehn klein" }, r.text, r.quelle ? h("span", { class: "leise" }, " (" + r.quelle + ")") : null)))),
@@ -139,14 +165,15 @@ function viewPlan() {
     kiPlanTeil(planFuerKi(plan.name, plan.tage, { tage: o.tage, dauer: o.dauer })),
     h("p", { class: "klein leise" }, "Die Gewichte trägst du beim ersten Training selbst ein. Danach schlägt das Kraftbuch vor, wann du steigerst: erst mehr Wiederholungen, und wenn alle Sätze das obere Ende des Bereichs erreichen, mehr Gewicht."),
     aktiverPlan() ? h("p", { class: "klein fehler" }, "Dein bisheriger Plan „" + aktiverPlan().name + "“ wird dabei ersetzt.") : null,
-    knopf("Plan übernehmen", () => { planUebernehmen(plan); S.planEntwurf = null; }, "plan-uebernehmen", "haupt breit")];
+    Object.keys(S.planTausch || {}).length ? h("p", { class: "klein leise", "data-k": "plan-tausch-hinweis" }, "Deine getauschten Übungen bleiben, auch wenn du Tage oder Dauer änderst.") : null,
+    knopf("Plan übernehmen", () => { planUebernehmen(plan); S.planEntwurf = null; S.planTausch = null; }, "plan-uebernehmen", "haupt breit")];
 }
 
 // Mein Plan (ab 3.9, Fabians Wunsch „den Trainingsplan immer sehen und bearbeiten können“): alle Tage des Plans mit Übungen, Sätzen und
 // Supersätzen. „Bearbeiten“ öffnet den Tag in der Vorlage (verschieben, Sätze, Supersatz, Variante), „Als Nächstes“ legt fest, womit es weitergeht.
 function viewMeinPlan() {
   const P = aktiverPlan();
-  const kopf = h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("training") }, ic("links"), "Training"), h("h1", null, "Mein Plan"),
+  const kopf = h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("training") }, ic("links"), "Training"), h("h1", null, "Mein Plan"),
     P ? h("p", { class: "leise", "data-k": "mp-name" }, P.name) : null);
   if (!P) return [kopf, leer("Du hast noch keinen Plan."), knopf("Plan erstellen", () => zeige("plan"), "mp-erstellen", "haupt breit")];
   const tage = P.tage.map((id) => S.db.vorlagen[id]).filter((v) => v && !v.weg), naechsteId = P.tage[(P.naechster || 0) % P.tage.length];

@@ -13,7 +13,43 @@ function ansichtWiederherstellen() {
     if (ANSICHTEN.includes(a) && (!["tr", "uebung", "vorlage"].includes(a) || Object.keys(p).length)) { S.ansicht = a; S.para = p; }
   } catch (e) {}
 }
-function zeige(ansicht, para) { S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); window.scrollTo(0, 0); }
+// Zurück wie in einer App (ab 3.17, Fabian: „Nach rechts wischen geht zurück“ und „bei den Übungen kommt man wieder ganz nach oben“): Detailseiten merken,
+// woher man kam (Ansicht, Suche, Scrollstelle, wie viele Listeneinträge geladen waren). Zurück (Knopf, Wischen vom linken Rand, Zurück im Browser) stellt das wieder her.
+// Im Browser bekommt jede Detailseite einen Eintrag im Verlauf, damit das Wischen von Safari dasselbe tut.
+const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan"]);
+S.stapel = [];
+function zeige(ansicht, para, o) {
+  o = o || {};
+  if (!o.zurueck && DETAIL.has(ansicht) && ansicht !== S.ansicht) {
+    S.stapel = S.stapel.slice(-19); S.stapel.push({ a: S.ansicht, p: S.para, y: window.scrollY, n: document.querySelectorAll("[data-k=ue-liste] > .zeile").length });
+    try { history.pushState({ kb: S.stapel.length }, "", "#" + ansicht); } catch (e) {}
+  } else if (!o.zurueck && !DETAIL.has(ansicht) && S.stapel.length) { verlaufLeeren(); }
+  S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); window.scrollTo(0, o.y || 0);
+}
+function verlaufLeeren() { const n = S.stapel.length; S.stapel = []; if (n) { S.popIgnorieren = (S.popIgnorieren || 0) + 1; try { history.go(-n); } catch (e) { S.popIgnorieren--; } } }
+function zurueck(standard, para) {
+  const z = S.stapel.pop();
+  if (!z) return zeige(standard, para, { zurueck: true });
+  S.popIgnorieren = (S.popIgnorieren || 0) + 1; try { history.back(); } catch (e) { S.popIgnorieren--; }
+  S.mehrMindest = z.n; zeige(z.a, z.p, { zurueck: true, y: z.y });
+}
+window.addEventListener("popstate", () => { // Zurück im Browser oder Wischen in Safari
+  if (S.popIgnorieren) { S.popIgnorieren--; merkeAnsicht(); return; } // eigener Schritt im Verlauf: nur die Adresse wieder auf die aktuelle Ansicht setzen
+  if (S.dialog) { S.dialog = null; render(); }
+  const z = S.stapel.pop(); if (z) { S.mehrMindest = z.n; zeige(z.a, z.p, { zurueck: true, y: z.y }); }
+});
+// Als App vom Home-Bildschirm gibt es kein Wischen des Systems: vom linken Rand nach rechts wischen schließt den Dialog oder geht zurück
+function zurueckWischen() {
+  if (S.dialog) { S.dialog = null; render(); return; }
+  const b = document.querySelector("[data-k=zurueck]"); if (b) b.click();
+}
+(() => {
+  const app = (window.navigator && navigator.standalone) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+  let x0 = null, y0 = 0, t0 = 0;
+  document.addEventListener("touchstart", (e) => { const t = e.touches[0]; x0 = app && e.touches.length === 1 && t.clientX < 28 ? t.clientX : null; y0 = t.clientY; t0 = Date.now(); }, { passive: true });
+  document.addEventListener("touchend", (e) => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = Math.abs(t.clientY - y0); x0 = null;
+    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) zurueckWischen(); }, { passive: true });
+})();
 
 // Englische Oberfläche (ab 3.4, Fabian: „vollständige deutsche und englische Oberfläche mit Sprachwahl“). Die App ist auf Deutsch geschrieben. Bei „English“
 // übersetzt das Wörterbuch I18N_EN nach jedem Zeichnen Texte, Platzhalter und Beschriftungen: ganze Texte direkt, sonst Bausteine (die längsten zuerst).
@@ -110,7 +146,14 @@ function vorlageKachel(v) {
 }
 const farbeVon = (v) => v.farbe || (Array.from(String(v.id)).reduce((a, c) => a + c.charCodeAt(0), 0) % 6) + 1;
 // Dauer grob: je Satz etwa 45 Sekunden Arbeit plus die Pause
-const dauerSchaetzung = (v) => { const sek = v.uebungen.reduce((a, x) => a + (x.saetze || 3) * (45 + pauseVon(x)), 0); return "etwa " + Math.max(10, Math.round(sek / 300) * 5) + " Minuten"; };
+// Ab 3.17 (Fabian: „durchschnittliche Zeit anzeigen, wie lange man für ein bestimmtes Workout braucht“): Durchschnitt der letzten 10 Trainings mit dieser Vorlage,
+// ohne Ausreißer (unter 5 Minuten oder über 4 Stunden, etwa vergessen zu beenden). Ohne frühere Trainings die Schätzung.
+function dauerSchnitt(v) {
+  const d = trainingsNeu().filter((tr) => tr.vorlage === v.id && tr.ende > tr.start).map((tr) => tr.ende - tr.start).filter((ms) => ms >= 5 * 60000 && ms <= 4 * 3600000).slice(0, 10);
+  return d.length ? { ms: d.reduce((a, b) => a + b, 0) / d.length, n: d.length } : null;
+}
+const dauerSchaetzung = (v) => { const s = dauerSchnitt(v); if (s) return "im Schnitt " + dauerText(s.ms); return dauerGrob(v); };
+const dauerGrob = (v) => { const sek = v.uebungen.reduce((a, x) => a + (x.saetze || 3) * (45 + pauseVon(x)), 0); return "etwa " + Math.max(10, Math.round(sek / 300) * 5) + " Minuten"; };
 const aktiverPlan = () => (S.db.plan && !S.db.plan.weg && S.db.plan.tage && S.db.plan.tage.length ? S.db.plan : null);
 const daumen = (uid) => { const b = bildVon(uid); return b ? h("img", { class: "daumen", src: b[2], alt: "", loading: "lazy" }) : h("span", { class: "daumen ohne", "aria-hidden": "true" }, ic("hantel")); };
 const zielText = (x) => [x.ziel ? (x.bis > x.ziel ? x.ziel + " bis " + x.bis : x.ziel) + " " + EINHEIT_NAME[standardBereich(x.u).einheit] : null, "Pause " + uhr(pauseVon(x))].filter(Boolean).join(" · ");
@@ -160,7 +203,7 @@ function uebungKarte(x, xi) {
       ic("rechts"), "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
-    variantenWahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
+    variantenAuswahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
@@ -181,10 +224,18 @@ function satzZeile(x, xi, s, si) {
     h("button", { type: "button", class: "haken", "data-k": "ok-" + xi + "-" + si, "aria-pressed": s.ok ? "true" : "false", "aria-label": "Satz " + (si + 1) + (s.ok ? " wieder öffnen" : " abhaken"), onclick: () => satzAbhaken(xi, si) }, ic("haken")),
     s.art && s.art !== "n" ? h("span", { class: "art-marke art-" + s.art, "data-k": "artmarke-" + xi + "-" + si }, ART_NAME[s.art]) : null,
     s.rekord ? h("span", { class: "rekord-marke", "data-k": "rekord-" + xi + "-" + si }, ic("pokal"), " Rekord: " + s.rekord.join(", ")) : null,
+    !s.ok && standardBereich(x.u).einheit !== "wdh" ? stoppuhrKnopf(xi, si) : null,
     S.rirFrage && S.rirFrage.xi === xi && S.rirFrage.si === si && s.ok ? h("div", { class: "reserve", "data-k": "reserve-" + xi + "-" + si }, h("span", { class: "dehn" }, "Wie viele Wiederholungen wären noch gegangen?"),
       h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, "aria-label": r === 0 ? "0, Versagen" : r === 4 ? "4 oder mehr" : String(r), onclick: () => reserveSetzen(xi, si, r) }, r === 0 ? [h("span", null, "0"), h("small", null, "Versagen")] : r === 4 ? "4+" : String(r))))) : null);
 }
 
+function stoppuhrKnopf(xi, si) {
+  const l = S.aktiv.stoppuhr, laeuft = l && l.xi === xi && l.si === si, andere = l && !laeuft;
+  if (andere) return null;
+  return h("button", { type: "button", class: "stoppuhr" + (laeuft ? " laeuft" : ""), "data-k": "stoppuhr-" + xi + "-" + si, onclick: () => stoppuhr(xi, si) },
+    laeuft ? [h("span", { class: "stopp-punkt", "aria-hidden": "true" }), h("strong", { class: "zahl", "data-k": "stoppuhr-zeit" }, uhr((jetzt() - l.start) / 1000)), h("span", null, "Stopp, Satz fertig")]
+      : [ic("uhr"), h("span", null, "Stoppuhr starten")]);
+}
 /* Mit wem trainiert (ab 3.11, Fabians Wunsch „eintragen, dass man mit einem Kollegen trainiert hat“, 3.11.1: vor allem Freunde aus der App auswählen).
    tr.mit = Liste von { n: Name, uid: Kennung des Freundes (fehlt bei Personen ohne Kraftbuch) }, ältere Einträge waren nur Namen. */
 const mitListe = (tr) => (tr.mit || []).map((m) => (typeof m === "string" ? { n: m } : m));
@@ -231,7 +282,7 @@ function viewVerlauf() {
 const besterSatz = (x) => x.saetze.filter(zaehlt).sort((a, b) => e1rm(b.kg, b.wdh) - e1rm(a.kg, a.wdh))[0] || null;
 function viewTraining() {
   const tr = S.db.trainings[S.para.id]; if (!tr || tr.weg) return viewVerlauf();
-  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("verlauf") }, ic("links"), "Verlauf"),
+  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("verlauf") }, ic("links"), "Verlauf"),
       h("h1", null, tr.name), h("p", { class: "leise" }, datumText(tr.start, true) + " · " + dauerText(tr.ende - tr.start) + " · " + kgText(volumen(tr)) + " kg bewegt"), mitKnopf(tr, tr.id)),
     tr.uebungen.map((x) => h("article", { class: "karte" }, h("h3", null, uebung(x.u).name),
       h("ol", { class: "satzliste" }, x.saetze.map((s) => h("li", { class: s.art === "w" ? "leise" : "" }, h("span", { class: "zahl" }, kgText(s.kg) + " kg × " + s.wdh), s.art !== "n" ? " · " + ART_NAME[s.art] : null, s.rekord ? h("span", { class: "gold" }, " · Rekord") : null))))),
@@ -245,9 +296,10 @@ function viewTraining() {
 // Lange Listen (über 700 Übungen, ab 3.6 alle, Fabians Wunsch): erst 80, beim Scrollen kommen je 80 dazu, bis alle da sind
 const uebersetzt = (liste) => { for (const el of liste) uebersetzen(el); return liste; };
 function mitMehr(t, fn, stueck = 80) {
-  const erste = uebersetzt(t.slice(0, stueck).map(fn));
-  if (t.length <= stueck) return erste;
-  let n = stueck;
+  const anfang = Math.max(stueck, S.mehrMindest || 0); S.mehrMindest = 0; // nach dem Zurück so viele wie vorher, damit die Scrollstelle passt
+  const erste = uebersetzt(t.slice(0, anfang).map(fn));
+  if (t.length <= anfang) return erste;
+  let n = anfang;
   const marke = h("div", { class: "ue-mehr", "data-k": "ue-mehr", "aria-hidden": "true" });
   const weiter = () => { if (!marke.isConnected) return beob && beob.disconnect(); marke.before(...uebersetzt(t.slice(n, n + stueck).map(fn))); n += stueck;
     if (n >= t.length) { if (beob) beob.disconnect(); marke.remove(); } else if (beob) { beob.unobserve(marke); beob.observe(marke); } };
@@ -270,6 +322,13 @@ function variantenWahl(u, wahl, k) {
   return vs.length ? h("div", { class: "chips varianten", role: "group", "aria-label": "Variante", "data-k": k || "varianten" },
     vs.map((v) => h("button", { type: "button", "data-k": "variante-" + v.id, "aria-pressed": v.id === u.id ? "true" : "false", onclick: () => { if (v.id !== u.id) wahl(v.id); } }, v.vt || v.name))) : null;
 }
+// Im Training kompakt (ab 3.17, Fabian: „keine lange Liste während dem Workout, welche Variante man macht“): eine Auswahl statt vieler Knöpfe
+function variantenAuswahl(u, wahl, k) {
+  const vs = variantenVon(u);
+  return vs.length ? h("label", { class: "varianten-auswahl", "data-k": k + "-feld" }, h("span", { class: "klein leise" }, "Variante"),
+    h("select", { "data-k": k, "aria-label": "Variante von " + (u.vn || u.name), onchange: (e) => { if (e.target.value !== u.id) wahl(e.target.value); } },
+      vs.map((v) => { const o = h("option", { value: v.id }, v.vt || v.name); if (v.id === u.id) o.selected = true; return o; }))) : null;
+}
 const listenUnter = (u) => u.gruppe + " · " + (variantenVon(u).length ? variantenVon(u).length + " Varianten" : u.geraet === "kg" ? "Körpergewicht, Zusatzgewicht möglich" : GERAETE[u.geraet] || ""); // ab 3.10.2: Zusatzgewicht in der Spalte „+kg“ (0 = ohne)
 function viewUebungen() {
   const liste = h("div", { class: "uebungen-liste", "data-k": "ue-liste" });
@@ -283,20 +342,64 @@ function viewUebungen() {
     h("div", { class: "chips", role: "group", "aria-label": "Muskelgruppe" }, ["Alle", ...GRUPPEN].map((g) => h("button", { type: "button", "data-k": "gruppe-" + g, "aria-pressed": (S.para.gruppe || "Alle") === g ? "true" : "false", onclick: () => { S.para.gruppe = g === "Alle" ? null : g; render(); } }, g))),
     liste, knopf([ic("plus"), "Eigene Übung anlegen"], () => { S.dialog = { art: "neu-uebung", gruppe: S.para.gruppe || "Brust", geraet: "lh" }; render(); }, "eigene-uebung", "zweit breit")];
 }
-// Suche auch in den Namen der Varianten, Bindestrich gleich Leerzeichen („Langhantel-Scott“ findet „Langhantel Scott-Curl“, ab 3.8)
-const suchForm = (t) => String(t).toLowerCase().replace(/[-\s]+/g, " ");
-const suchText = (u) => suchForm([u, ...variantenVon(u)].map((x) => x.name + " " + (x.name_en || "") + " " + (x.name_de || "") + " " + (x.vn || "")).join(" "));
+// Suche (ab 3.17, Fabian: „Plank und Preacher Curls findet man nicht“, „einfacher Übungen finden, egal was oder wie man sucht“):
+// Groß- und Kleinschreibung, Umlaute, Bindestriche und Leerzeichen egal, Mehrzahl egal (Curls = Curl), Wörter in beliebiger Reihenfolge, deutsche und
+// englische Begriffe gleichwertig (Synonyme), ein Tippfehler pro Wort erlaubt. Treffer im Namen stehen vor Treffern in Varianten.
+const suchForm = (t) => String(t).toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u")
+  .replace(/[^a-z0-9]+/g, " ").trim();
+const SYNONYME = [["plank", "unterarmstutz", "planke", "brett"], ["scott", "preacher"], ["sz", "ez"], ["kurzhantel", "dumbbell", "kh", "db"], ["langhantel", "barbell", "lh"],
+  ["kabel", "cable", "seilzug", "kabelzug"], ["bizeps", "bicep", "biceps", "bizepscurl"], ["trizeps", "tricep", "triceps"], ["klimmzug", "pull up", "pullup", "chin up", "klimmzuge"],
+  ["kniebeuge", "squat", "kniebeugen"], ["kreuzheben", "deadlift"], ["bankdrucken", "bench press", "bankdruck"], ["schulterdrucken", "shoulder press", "overhead press", "military press"],
+  ["rudern", "row"], ["ausfallschritt", "lunge", "ausfallschritte"], ["wadenheben", "calf raise", "waden", "calf"], ["beinpresse", "leg press"], ["seitheben", "lateral raise"],
+  ["einarmig", "single arm", "one arm", "einhandig"], ["maschine", "machine", "gerat"], ["liegestutz", "push up", "pushup", "liegestutze"], ["crunch", "sit up", "situp"],
+  ["butterfly", "pec deck", "fly", "flys", "flyes"], ["latziehen", "lat pulldown", "pulldown"], ["beinstrecker", "leg extension"], ["beinbeuger", "leg curl"], ["hip thrust", "huftstossen"],
+  ["stirndrucken", "skull crusher", "skullcrusher"], ["frontheben", "front raise"], ["dips", "dip"], ["hammer", "hammercurl"], ["schrag", "incline", "schragbank"], ["negativ", "decline"],
+  ["laufband", "treadmill", "laufen", "joggen"], ["fahrrad", "bike", "cycling", "ergometer"], ["rudergerat", "rower", "rowing"], ["dehnen", "stretch"], ["bauch", "core"]];
+const SYN_VON = {}; for (const g of SYNONYME) for (const w of g) SYN_VON[w.replace(/ /g, "")] = g.map((x) => x.replace(/ /g, ""));
+const stamm = (w) => (w.length > 4 ? w.replace(/(en|es|e|n|s)$/, "") : w);
+function fastGleich(a, b) { // höchstens ein Tippfehler (Buchstabe falsch, zu viel oder fehlt), bei langen Wörtern zwei
+  const grenze = a.length >= 8 ? 2 : 1; if (Math.abs(a.length - b.length) > grenze) return false;
+  let vor = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) { const jetzt = [i]; let min = i;
+    for (let j = 1; j <= b.length; j++) { jetzt[j] = Math.min(vor[j] + 1, jetzt[j - 1] + 1, vor[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); min = Math.min(min, jetzt[j]); }
+    if (min > grenze) return false; vor = jetzt; }
+  return vor[b.length] <= grenze;
+}
+const SUCH_CACHE = new Map();
+function suchDaten(u) { // je Übung einmal: Name (eigener Teil) und Varianten, als Text, ohne Leerzeichen und als Wörter
+  const schluessel = u.id + "|" + u.name + "|" + (VARIANTEN[u.v] || []).length; let d = SUCH_CACHE.get(schluessel); if (d) return d;
+  const name = suchForm([u.name, u.name_en, u.name_de, u.vn, u.vne].filter(Boolean).join(" ")), rest = suchForm(variantenVon(u).map((x) => [x.name, x.name_en, x.name_de, x.vt, x.vte].filter(Boolean).join(" ")).join(" ") + " " + (u.gruppe || ""));
+  const alles = name + " " + rest; d = { name, kompakt: alles.replace(/ /g, ""), namekompakt: name.replace(/ /g, ""), woerter: [...new Set(alles.split(" ").filter((w) => w.length > 2))], namewoerter: name.split(" "), alleWoerter: alles.split(" ") };
+  SUCH_CACHE.set(schluessel, d); return d;
+}
+function suchPunkte(u, woerter) { // null = kein Treffer, sonst kleiner ist besser
+  const d = suchDaten(u); let punkte = 0;
+  for (const w of woerter) {
+    const s = stamm(w), formen = [...new Set([w, s, ...(SYN_VON[w] || SYN_VON[s] || [])])];
+    const da = (f, kompakt, woerter) => (f.length <= 3 ? woerter.includes(f) : kompakt.includes(f)); // kurze Formen (sz, kh, db) nur als ganzes Wort
+    if (formen.some((f) => da(f, d.namekompakt, d.namewoerter))) continue;
+    if (formen.some((f) => da(f, d.kompakt, d.alleWoerter))) { punkte += 1; continue; }
+    if (s.length >= 4 && d.woerter.some((x) => fastGleich(s, x) || fastGleich(s, stamm(x)) || (x.length > s.length && fastGleich(s, x.slice(0, s.length))))) { punkte += 2; continue; }
+    return null;
+  }
+  const ganz = woerter.map(stamm).join(" ");
+  return punkte * 10 + (d.name.startsWith(ganz) ? 0 : d.name.includes(ganz) ? 2 : 5) + Math.min(d.name.length, 60) / 100; // bei Gleichstand der kürzere Name
+}
 // Seltene Übungen (ab 3.13: Yoga, Halteübungen, Bänder, Dehnen …) stehen nur in der Suche oder nach „Seltene Übungen zeigen“ in der Liste
-const uebungenTreffer = (suche, gruppe, mitSelten) => { const s = suchForm(suche.trim()); return alleUebungen().filter((u) => (!gruppe || u.gruppe === gruppe) && (!s || suchText(u).includes(s)) && (s || mitSelten || S.seltenZeigen || !u.selten)); };
+const uebungenTreffer = (suche, gruppe, mitSelten) => {
+  const woerter = suchForm(suche).split(" ").filter(Boolean), liste = alleUebungen().filter((u) => !gruppe || u.gruppe === gruppe);
+  if (!woerter.length) return liste.filter((u) => mitSelten || S.seltenZeigen || !u.selten);
+  return liste.map((u, i) => [u, suchPunkte(u, woerter), i]).filter((x) => x[1] != null).sort((a, b) => a[1] - b[1] || (a[0].selten ? 1 : 0) - (b[0].selten ? 1 : 0) || a[2] - b[2]).map((x) => x[0]);
+};
 function seltenKnopf(suche, gruppe, neu) {
-  if (suchForm(suche.trim())) return null;
+  if (suchForm(suche)) return null;
   const n = uebungenTreffer("", gruppe, true).filter((u) => u.selten).length; if (!n) return null;
   return h("button", { type: "button", class: "text-knopf breit", "data-k": "selten-zeigen", onclick: () => { S.seltenZeigen = !S.seltenZeigen; neu(); } }, S.seltenZeigen ? "Seltene Übungen ausblenden" : "Seltene Übungen zeigen (" + n + ")");
 }
 function viewUebung() {
   const u = uebung(S.para.id), r = rekorde(u.id), v = verlaufUebung(u.id), mass = S.para.mass || "e1rm";
   const verlauf = trainingsNeu().filter((tr) => tr.uebungen.some((x) => x.u === u.id)).slice(0, 12);
-  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige("uebungen") }, ic("links"), "Übungen"),
+  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("uebungen") }, ic("links"), "Übungen"),
       h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), variantenVon(u).length ? null : h("span", { class: "leise klein" }, GERAETE[u.geraet] || "")),
       variantenWahl(u, (id) => zeige("uebung", { id }))),
     bildVon(u.id) ? h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }), h("figcaption", { class: "klein" }, BILDER[u.id] === 1 ? "So sieht die Übung aus" : "Start und Ende der Bewegung")) : null,
@@ -335,7 +438,7 @@ function viewVorlage() {
   const aend = () => { v.t = jetzt(); sichern(); };
   const zahlFeld = (x, feld, label, min, max) => h("label", { class: "feld" }, h("span", { class: "klein leise" }, label),
     h("input", { class: "zahl-eingabe", inputmode: "numeric", "data-k": "v-" + feld + "-" + v.uebungen.indexOf(x), value: x[feld] == null ? "" : x[feld], oninput: (e) => { const n = Math.round(zahl(e.target.value)); x[feld] = n >= min && n <= max ? n : null; aend(); } }));
-  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zeige(S.para.zurueck || "training") }, ic("links"), S.para.zurueck === "meinplan" ? "Mein Plan" : "Training"),
+  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck(S.para.zurueck || "training") }, ic("links"), S.para.zurueck === "meinplan" ? "Mein Plan" : "Training"),
       h("input", { class: "titel-eingabe", "data-k": "vorlage-name", value: v.name, "aria-label": "Name der Vorlage", oninput: (e) => { v.name = e.target.value || "Vorlage"; aend(); } })),
     v.uebungen.length ? v.uebungen.map((x, i) => h("article", { class: "karte", "data-sort": "vorlage" },
       h("div", { class: "zeile" }, griff("vorlage", i, (von, zu) => { if (umstellen(v.uebungen, von, zu)) { aend(); render(); } }, uebung(x.u).name), h("h3", { class: "dehn" }, uebung(x.u).name),
@@ -376,6 +479,8 @@ function viewMehr() {
       h("div", { class: "segment", role: "group", "aria-label": "Gewichtssprung" }, [1.25, 2.5, 5].map((s) => h("button", { type: "button", "data-k": "schritt-" + s, "aria-pressed": E.schritt === s ? "true" : "false", onclick: () => setz("schritt", s) }, kgText(s) + " kg"))),
       h("p", { class: "klein leise" }, "Gewicht der Langhantelstange (für Scheibenrechner und Aufwärmsätze)"),
       h("div", { class: "segment", role: "group", "aria-label": "Stange" }, [20, 15, 10].map((s) => h("button", { type: "button", "data-k": "stange-" + s, "aria-pressed": (E.stange || 20) === s ? "true" : "false", onclick: () => setz("stange", s) }, s + " kg"))),
+      h("p", { class: "klein leise" }, "Gewicht der SZ-Stange"),
+      h("div", { class: "segment", role: "group", "aria-label": "SZ-Stange" }, [7, 8, 10, 12].map((s) => h("button", { type: "button", "data-k": "sz-stange-" + s, "aria-pressed": (E.szStange || 10) === s ? "true" : "false", onclick: () => setz("szStange", s) }, s + " kg"))),
       h("p", { class: "klein leise" }, "Hantelscheiben in deinem Gym (für Scheibenrechner und machbare Gewichte)"),
       h("div", { class: "chips", role: "group", "aria-label": "Hantelscheiben" }, [25, 20, 15, 10, 5, 2.5, 1.25].map((p) => { const an = (E.scheiben || []).includes(p);
         return h("button", { type: "button", "data-k": "scheibe-" + p, "aria-pressed": an ? "true" : "false", onclick: () => setz("scheiben", an ? E.scheiben.filter((y) => y !== p) : [...(E.scheiben || []), p].sort((a, b) => b - a)) }, kgText(p) + " kg"); })),
@@ -438,24 +543,57 @@ function viewStudien() {
   fuellen();
   const themen = (D.themen || []).filter(([id]) => alle.some((e) => e.thema === id));
   return [kopf,
+    studienFrageTeil(),
     h("input", { class: "suche", type: "search", "data-k": "studien-suche", placeholder: "Studien durchsuchen, zum Beispiel Kreatin", value: P.suche || "", oninput: (e) => { P.suche = e.target.value; fuellen(); } }),
     h("div", { class: "chips", role: "group", "aria-label": "Thema" }, [["", "Alle"], ...themen].map(([id, name]) => h("button", { type: "button", "data-k": "thema-" + (id || "alle"), "aria-pressed": (P.thema || "") === id ? "true" : "false",
       onclick: (e) => { P.thema = id || null; for (const b of e.currentTarget.parentNode.children) b.setAttribute("aria-pressed", b === e.currentTarget ? "true" : "false"); fuellen(); } }, name))),
     liste,
     h("p", { class: "klein leise mitte" }, alle.length + " Übersichtsarbeiten. Zusammengefasst von einer kostenlosen KI, jede Zahl von einer zweiten KI gegen den Abstract geprüft. Im Zweifel gilt die Originalarbeit.")];
 }
+// Frag die Studien (ab 3.17, Fabian: „eine KI bei Studien, die man Sachen für sein Workout fragen kann, zum Beispiel was ist optimaler“).
+// Die KI-Zentrale antwortet nur mit den Studien des Kraftbuchs und nennt sie als [S1], [S2]. Die letzten Fragen gehen als Verlauf mit.
+S.kiFragen = [];
+async function studienFragen(frage) {
+  frage = String(frage || "").trim(); if (!S.nutzer || frage.length < 3 || S.kiFrageLaeuft) return;
+  S.kiFrageLaeuft = true; S.kiFrageFehler = null; render();
+  try {
+    const token = await S.nutzer.getIdToken();
+    const r = await fetch(KI_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token },
+      body: JSON.stringify({ was: "studienfrage", frage, verlauf: S.kiFragen.slice(-3).map((x) => ({ frage: x.frage, antwort: x.erg.antwort })), sprache: S.db.einst.sprache === "en" ? "en" : "de" }) });
+    const j = await r.json().catch(() => null);
+    if (!j || !j.ok) throw { meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar." };
+    S.kiFragen.push({ frage, erg: j }); S.kiFrageText = "";
+  } catch (e) { S.kiFrageFehler = (e && e.meldung) || "Keine Verbindung zur KI. Bist du online?"; }
+  S.kiFrageLaeuft = false; render();
+}
+function studienFrageTeil() {
+  const feld = h("textarea", { class: "suche post-feld ki-frage-feld", rows: 2, "data-k": "studien-frage", placeholder: "Zum Beispiel: Was ist für Muskelaufbau besser, 8 oder 15 Wiederholungen?", oninput: (e) => { S.kiFrageText = e.target.value; } });
+  feld.value = S.kiFrageText || "";
+  return h("section", { class: "karte stapel", "data-k": "studien-ki" }, h("h2", null, "Frag die Studien"),
+    h("p", { class: "klein leise" }, "Die KI antwortet nur mit den Studien unten und nennt sie als [S1], [S2] und so weiter. Was die Studien nicht abdecken, sagt sie dazu."),
+    S.kiFragen.map((x, i) => h("div", { class: "stapel eng ki-antwort", "data-k": "studien-antwort-" + i }, h("p", { class: "fett klein", translate: "no" }, x.frage), h("p", { translate: "no" }, x.erg.antwort),
+      (x.erg.studien || []).map((s) => h("div", { class: "zeile umbruch klein" }, h("span", { class: "dehn", translate: "no" }, h("span", { class: "fett" }, "[S" + s.nr + "] "), s.titel + " (" + [s.autoren, s.jahr].filter(Boolean).join(", ") + ")"),
+        s.pmid ? h("button", { type: "button", class: "text-knopf klein", onclick: () => { const el = document.querySelector('[data-k="studie-' + s.pmid + '"]'); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); } }, "Ansehen")
+          : s.doi ? h("a", { class: "klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Zur Studie") : null)))),
+    !S.nutzer ? h("p", { class: "klein", "data-k": "studien-ki-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
+      : [feld, knopf(S.kiFrageLaeuft ? "Die KI liest die Studien …" : "Fragen", () => studienFragen(feld.value), "studien-fragen", "haupt breit" + (S.kiFrageLaeuft ? " laedt" : ""))],
+    S.kiFrageFehler ? h("p", { class: "fehler klein", role: "status", "data-k": "studien-ki-fehler" }, S.kiFrageFehler) : null,
+    S.kiFragen.length ? h("p", { class: "mini leise" }, "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen.") : null);
+}
 function studieKarte(e, namen) {
+  // Englisch (ab 3.17, Fabian: „wenn die App auf Englisch gestellt ist, ist der Bereich für dein Training bei den Studien trotzdem auf Deutsch“): e.en kommt aus der Studien-Automatik
+  if (S.db.einst.sprache === "en" && e.en && e.en.kurz) e = { ...e, ...e.en };
   const mehr = h("div", { class: "stapel", hidden: true, "data-k": "studie-text-" + e.pmid },
-    h("p", null, e.ergebnis),
-    h("p", { class: "praxis" }, h("strong", null, "Für dein Training: "), e.praxis),
-    e.grenzen ? h("p", { class: "klein leise" }, h("strong", null, "Grenzen: "), e.grenzen) : null,
+    h("p", { translate: e.en ? "no" : null }, e.ergebnis),
+    h("p", { class: "praxis" }, h("strong", null, "Für dein Training: "), h("span", { translate: e.en ? "no" : null }, e.praxis)),
+    e.grenzen ? h("p", { class: "klein leise" }, h("strong", null, "Grenzen: "), h("span", { translate: e.en ? "no" : null }, e.grenzen)) : null,
     h("p", { class: "klein leise" }, "Originaltitel: " + e.titel),
     h("div", { class: "zeile umbruch" }, h("a", { class: "knopf klein zweit", href: "https://pubmed.ncbi.nlm.nih.gov/" + e.pmid + "/", target: "_blank", rel: "noopener" }, "In PubMed ansehen"),
       e.doi ? h("a", { class: "knopf klein zweit", href: "https://doi.org/" + e.doi, target: "_blank", rel: "noopener" }, "Beim Verlag lesen") : null));
   const auf = h("button", { type: "button", class: "text-knopf links", "data-k": "studie-mehr-" + e.pmid, "aria-expanded": "false", onclick: () => { const zu = mehr.hidden; mehr.hidden = !zu; auf.setAttribute("aria-expanded", zu ? "true" : "false"); auf.textContent = zu ? "Weniger anzeigen" : "Ergebnis und Tipp lesen"; } }, "Ergebnis und Tipp lesen");
   return h("article", { class: "karte studie", "data-k": "studie-" + e.pmid },
     h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, [e.art, e.jahr, e.studien ? e.studien + " Studien" : null, e.teilnehmer ? e.teilnehmer.toLocaleString("de-DE") + " Teilnehmende" : null].filter(Boolean).join(" · ")), istNeu(e) ? h("span", { class: "marke-neu" }, "Neu") : null),
-    h("h3", null, e.kurz),
+    h("h3", { translate: e.en ? "no" : null }, e.kurz),
     h("p", { class: "klein leise" }, e.autoren + " · " + e.journal),
     mehr, auf);
 }
@@ -540,11 +678,11 @@ function dialog() {
   } else if (D.art === "posten") {
     inhalt = postenDialog(D, zu); if (!inhalt) { S.dialog = null; return null; }
   } else if (D.art === "uemenue") {
-    const x = S.aktiv.uebungen[D.xi], u = uebung(x.u), w = arbeitsGewicht(x), sch = u.geraet === "lh" && w > 0 ? scheibenFuer(w) : null;
+    const x = S.aktiv.uebungen[D.xi], u = uebung(x.u), w = arbeitsGewicht(x), sch = (u.geraet === "lh" || u.geraet === "sz") && w > 0 ? scheibenFuer(w, u.geraet) : null;
     inhalt = [h("h2", null, u.name),
       h("p", { class: "klein leise" }, "Wiederholungsbereich"),
       h("div", { class: "segment umbruch-segment", role: "group", "aria-label": "Wiederholungsbereich" }, [[3, 5], [5, 8], [6, 10], [8, 12], [10, 15], [15, 20]].map(([a, b]) => h("button", { type: "button", "data-k": "bereich-" + a + "-" + b, "aria-pressed": x.ziel === a && (x.bis || a) === b ? "true" : "false", onclick: () => { x.ziel = a; x.bis = b; sichern(); render(); } }, a + "–" + b))),
-      sch ? h("div", { class: "stapel eng", "data-k": "scheiben" }, h("p", { class: "klein leise" }, "Scheiben pro Seite für " + kgText(w) + " kg (Stange " + sch.stange + " kg): " + (sch.seite.length ? sch.seite.map(kgText).join(", ") : "keine") + (sch.rest ? ". " + kgText(sch.rest) + " kg lassen sich nicht genau stecken." : "")), scheibenBild(sch)) : null,
+      sch ? h("div", { class: "stapel eng", "data-k": "scheiben" }, h("p", { class: "klein leise" }, "Scheiben pro Seite für " + kgText(w) + " kg (" + (u.geraet === "sz" ? "SZ-Stange " : "Stange ") + kgText(sch.stange) + " kg): " + (sch.seite.length ? sch.seite.map(kgText).join(", ") : "keine") + (sch.rest ? ". " + kgText(sch.rest) + " kg lassen sich nicht genau stecken." : "")), scheibenBild(sch)) : null,
       knopf("Aufwärmsätze einfügen", () => { aufwaermen(D.xi); S.dialog = null; render(); }, "ue-aufwaermen", "zweit breit"),
       knopf("Übung tauschen", () => { S.dialog = { art: "wahl", fuer: "tausch", xi: D.xi, gew: [], gruppe: u.gruppe, einzeln: true }; render(); }, "ue-tauschen", "zweit breit"),
       x.ss ? knopf("Supersatz lösen", () => { S.dialog = null; supersatz(D.xi, false); }, "ue-supersatz-weg", "zweit breit")

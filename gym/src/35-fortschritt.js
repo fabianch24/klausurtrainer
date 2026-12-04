@@ -80,6 +80,62 @@ function gewichtKurve(daten) {
   svg.append(svgEl("text", { x: l, y: H - 6, class: "achse" }, datumText(t0)), svgEl("text", { x: B - r, y: H - 6, "text-anchor": "end", class: "achse" }, datumText(t1)));
   return svg;
 }
+// Kalender (ab 3.17, Fabian: „Kalender wie bei Strong, wo man sehen kann, an welchen Tagen man trainiert hat“). Monat vor und zurück, Tippen öffnet das Training.
+function kalender() {
+  const heute = new Date(jetzt()), versatz = S.kalMonat || 0, erster = new Date(heute.getFullYear(), heute.getMonth() + versatz, 1, 12);
+  const proTag = {}; for (const tr of trainingsNeu()) { const k = tagSchluessel(new Date(tr.start)); (proTag[k] = proTag[k] || []).push(tr); }
+  const tageImMonat = new Date(erster.getFullYear(), erster.getMonth() + 1, 0).getDate(), leerVorne = (erster.getDay() + 6) % 7;
+  const imMonat = Object.keys(proTag).filter((k) => k.startsWith(tagSchluessel(erster).slice(0, 7))).length;
+  const zellen = [];
+  for (let i = 0; i < leerVorne; i++) zellen.push(h("span", { class: "kal-tag leer" }));
+  for (let t = 1; t <= tageImMonat; t++) {
+    const d = new Date(erster.getFullYear(), erster.getMonth(), t, 12), k = tagSchluessel(d), trs = proTag[k] || [], istHeute = k === tagSchluessel(heute);
+    const name = d.toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" }) + (trs.length ? ": " + trs.map((x) => x.name).join(", ") : "");
+    zellen.push(trs.length ? h("button", { type: "button", class: "kal-tag an" + (istHeute ? " heute" : "") + (trs.some((x) => x.mobility) && trs.every((x) => x.mobility) ? " mob" : ""), "data-k": "kal-" + k, "aria-label": name, title: name,
+      onclick: () => zeige("tr", { id: trs[0].id }) }, String(t)) : h("span", { class: "kal-tag" + (istHeute ? " heute" : ""), "aria-label": name }, String(t)));
+  }
+  const monatName = erster.toLocaleDateString("de-DE", { month: "long", year: "numeric" });
+  return h("section", { class: "karte stapel", "data-k": "kalender" },
+    h("div", { class: "zeile" }, h("button", { type: "button", class: "rund klein-rund", "data-k": "kal-zurueck", "aria-label": "Monat davor", onclick: () => { S.kalMonat = versatz - 1; render(); } }, ic("links")),
+      h("h2", { class: "dehn mitte", "data-k": "kal-monat" }, monatName),
+      h("button", { type: "button", class: "rund klein-rund", "data-k": "kal-vor", "aria-label": "Nächster Monat", disabled: versatz >= 0, onclick: () => { S.kalMonat = Math.min(0, versatz + 1); render(); } }, ic("rechts"))),
+    h("div", { class: "kal-raster", role: "grid", "aria-label": "Trainingstage im " + monatName }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((w) => h("span", { class: "kal-kopf" }, w)), zellen),
+    h("p", { class: "klein leise mitte", "data-k": "kal-zahl" }, imMonat === 1 ? "1 Trainingstag in diesem Monat" : imMonat + " Trainingstage in diesem Monat"));
+}
+// Muskelkarte (ab 3.17, Fabian: „Trainingsvolumen als Muskel-Heatmap“): Vorder- und Rückseite, Farbe nach Sätzen der letzten 7 Tage im Vergleich zum Richtwert.
+// Stufen: 0 keine Sätze, 1 unter der Hälfte des Richtwerts, 2 unter dem Richtwert, 3 im Richtwert, 4 darüber.
+const KOERPER = { // je Muskel Formen: [Ansicht (v vorne, h hinten), Art (e Ellipse, r Rechteck), Werte]; Mitte der Figur x = 60
+  brust: [["v", "r", 41, 46, 18, 16, 6], ["v", "r", 61, 46, 18, 16, 6]], sv: [["v", "e", 35, 47, 7, 8], ["v", "e", 85, 47, 7, 8]], ss: [["v", "e", 29, 52, 5, 9], ["v", "e", 91, 52, 5, 9], ["h", "e", 29, 52, 5, 9], ["h", "e", 91, 52, 5, 9]],
+  bizeps: [["v", "e", 28, 70, 6, 12], ["v", "e", 92, 70, 6, 12]], bauch: [["v", "r", 49, 65, 22, 34, 6]], quad: [["v", "e", 49, 125, 9, 23], ["v", "e", 71, 125, 9, 23]],
+  waden: [["v", "e", 49, 170, 6, 14], ["v", "e", 71, 170, 6, 14], ["h", "e", 49, 168, 7, 15], ["h", "e", 71, 168, 7, 15]],
+  oben: [["h", "r", 44, 36, 32, 22, 8]], sh: [["h", "e", 35, 47, 7, 7], ["h", "e", 85, 47, 7, 7]], lat: [["h", "r", 39, 58, 14, 26, 7], ["h", "r", 67, 58, 14, 26, 7]],
+  trizeps: [["h", "e", 28, 70, 6, 12], ["h", "e", 92, 70, 6, 12]], unten: [["h", "r", 52, 82, 16, 18, 5]], po: [["h", "e", 50, 107, 11, 10], ["h", "e", 70, 107, 11, 10]],
+  ham: [["h", "e", 49, 135, 8, 20], ["h", "e", 71, 135, 8, 20]],
+};
+const stufeVon = (k, n) => { const [a, b] = RICHTWERT[k] || [10, 20]; return !n ? 0 : n < a / 2 ? 1 : n < a ? 2 : n <= b ? 3 : 4; };
+function muskelKarte(n) {
+  const figur = (seite, titel) => {
+    const g = svgEl("g", { class: "figur" });
+    // Umriss: Kopf, Rumpf, Arme, Beine (neutral)
+    g.append(svgEl("circle", { cx: 60, cy: 16, r: 11, class: "koerper-grund" }), svgEl("rect", { x: 54, y: 26, width: 12, height: 8, rx: 3, class: "koerper-grund" }),
+      svgEl("rect", { x: 34, y: 34, width: 52, height: 66, rx: 16, class: "koerper-grund" }), svgEl("rect", { x: 21, y: 40, width: 14, height: 52, rx: 7, class: "koerper-grund" }),
+      svgEl("rect", { x: 85, y: 40, width: 14, height: 52, rx: 7, class: "koerper-grund" }), svgEl("rect", { x: 19, y: 88, width: 12, height: 26, rx: 6, class: "koerper-grund" }),
+      svgEl("rect", { x: 89, y: 88, width: 12, height: 26, rx: 6, class: "koerper-grund" }), svgEl("rect", { x: 38, y: 96, width: 44, height: 18, rx: 8, class: "koerper-grund" }),
+      svgEl("rect", { x: 39, y: 100, width: 20, height: 90, rx: 9, class: "koerper-grund" }), svgEl("rect", { x: 61, y: 100, width: 20, height: 90, rx: 9, class: "koerper-grund" }));
+    for (const [k, formen] of Object.entries(KOERPER)) for (const f of formen) {
+      if (f[0] !== seite) continue;
+      const st = stufeVon(k, n[k] || 0), attr = { class: "muskel-form stufe-" + st, "data-m": k };
+      const el = f[1] === "e" ? svgEl("ellipse", { ...attr, cx: f[2], cy: f[3], rx: f[4], ry: f[5] }) : svgEl("rect", { ...attr, x: f[2], y: f[3], width: f[4], height: f[5], rx: f[6] });
+      el.append(svgEl("title", null, MUSKEL_NAME[k] + ": " + kgText(Math.round((n[k] || 0) * 2) / 2) + " Sätze")); g.append(el);
+    }
+    g.append(svgEl("text", { x: 60, y: 206, "text-anchor": "middle", class: "figur-titel" }, titel));
+    return g;
+  };
+  const svg = svgEl("svg", { viewBox: "0 0 240 214", class: "muskelkarte", role: "img", "aria-label": "Muskelkarte: " + MUSKELN.map(([k, name]) => name + " " + kgText(Math.round((n[k] || 0) * 2) / 2)).join(", ") });
+  const vorne = figur("v", "Vorne"), hinten = figur("h", "Hinten"); hinten.setAttribute("transform", "translate(120 0)"); svg.append(vorne, hinten);
+  return h("div", { class: "stapel eng", "data-k": "muskelkarte" }, svg,
+    h("div", { class: "legende klein leise" }, [[0, "keine"], [1, "wenig"], [2, "unter Richtwert"], [3, "im Richtwert"], [4, "darüber"]].map(([s, t]) => h("span", null, h("i", { class: "stufe-" + s }), t))));
+}
 function viewFortschritt() {
   const teil = S.ansicht === "verlauf" ? "verlauf" : S.para.teil || "ueberblick";
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Fortschritt"),
@@ -94,9 +150,10 @@ function viewFortschritt() {
   return [kopf,
     h("div", { class: "kennzahlen" }, [[dieseWoche, dieseWoche === 1 ? "Training diese Woche" : "Trainings diese Woche"], [serieWochen(), "Wochen in Folge"], [rekorde30.length, "Rekorde in 30 Tagen"]].map(([z, t]) => h("div", { class: "kennzahl" }, h("strong", null, z), h("span", null, t)))),
     alle.length ? null : leer("Sobald du dein erstes Training beendest, siehst du hier deine Woche, deine Muskeln und deine Kraftkurven."),
+    kalender(),
     h("section", { class: "karte stapel" }, h("h2", null, "Arbeitssätze pro Woche"), saeulen(wochenVerlauf(8))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel"), h("p", { class: "klein leise" }, "Letzte 7 Tage. Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben. Die Linie markiert 10 Sätze."),
-      muskelBalken(n, quellen), h("button", { type: "button", class: "text-knopf links", "data-k": "fs-volumen", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
+      muskelKarte(n), muskelBalken(n, quellen), h("button", { type: "button", class: "text-knopf links", "data-k": "fs-volumen", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
     kurven.length ? h("section", { class: "karte stapel" }, h("h2", null, "Kraft"), h("p", { class: "klein leise" }, "Geschätztes Maximum für eine Wiederholung, letzte 90 Tage."),
       kurven.map(([u, v]) => { const a = v[0].e1rm, b = v[v.length - 1].e1rm, d = Math.round((b - a) * 2) / 2;
         return h("button", { type: "button", class: "zeile kraft-zeile", "data-k": "kraft-" + u, onclick: () => zeige("uebung", { id: u }) }, h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, uebung(u).name),

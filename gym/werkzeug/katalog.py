@@ -29,7 +29,7 @@ MUSKEL = {"pectoralis_major": "brust", "latissimus_dorsi": "lat", "trapezius": "
           "brachioradialis": "unterarm", "triceps_brachii": "trizeps", "quadriceps": "quad", "hamstrings": "ham", "gluteus_maximus": "po", "gluteus_medius": "po",
           "abductors": "po", "adductors": "add", "gastrocnemius": "waden", "soleus": "waden", "tibialis_anterior": "waden", "rectus_abdominis": "bauch", "obliques": "bauch",
           "transverse_abdominis": "bauch", "forearm_flexors": "unterarm", "forearm_extensors": "unterarm"}  # hip_flexors zählt nicht (kein eigener Richtwert)
-LANGHANTEL = {"barbell", "ez_bar", "trap_bar"}
+LANGHANTEL = {"barbell", "trap_bar"}  # SZ-Stange eigenes Gerät „sz“ (ab Kraftbuch 3.17, Fabian: „SZ-Stange hat keine 20 kg“)
 KOERPER = {None, "pull_up_bar", "dip_station", "rings", "suspension_trainer", "flat_bench", "plyo_box", "climbing_rope", "ab_wheel"}
 BAND = {"resistance_band", "loop_band"}
 AUSDAUER = {"treadmill", "air_bike", "bicycle", "elliptical", "rower", "ski_erg", "stair_climber", "stationary_bike"}
@@ -39,6 +39,7 @@ SONST = {"bosu_ball", "stability_ball", "medicine_ball", "slam_ball", "wall_ball
 def geraet(e):
     q = e.get("equipment")
     if q in LANGHANTEL: return "lh"
+    if q == "ez_bar": return "sz"
     if q == "smith_machine": return "sm"
     if q == "dumbbell": return "kh"
     if q == "kettlebell": return "kb"
@@ -70,7 +71,9 @@ AUS = {"weighted-dips"}
 # ZUSAMMEN: Übungen, die dieselbe Bewegung sind und sich nur in Gerät, Griff, Fußstellung oder Pause unterscheiden, kommen in eine Gruppe
 # (Schlüssel → RepDB-Kennungen, die erste ist die Hauptvariante). GRUPPEN_NAME: Name der Gruppe in der Liste (deutsch, englisch).
 ZUSAMMEN = {
-    "curl": ["barbell-curl", "bicep-curl", "cable-curl", "ez-bar-curl", "seated-dumbbell-curl", "double-kettlebell-bicep-curl", "close-grip-barbell-curl"],
+    # ab 3.17 (Fabian: „Bicep Curl ist immer noch gespalten“): auch Maschine, SZ eng und Kettlebell einarmig in derselben Gruppe
+    "curl": ["barbell-curl", "bicep-curl", "cable-curl", "ez-bar-curl", "seated-dumbbell-curl", "machine-bicep-curl", "close-grip-ez-bar-curl", "double-kettlebell-bicep-curl",
+             "kettlebell-curl", "one-arm-kettlebell-bicep-curl", "close-grip-barbell-curl"],
     "overhead-tricep-extension": ["overhead-tricep-extension", "barbell-overhead-extension", "dumbbell-tricep-extension", "seated-dumbbell-tricep-extension", "cable-overhead-tricep-extension"],
     "tricep-pushdown": ["tricep-pushdown", "v-bar-tricep-pushdown"],
     "dip-machine": ["seated-dip-machine", "plate-loaded-seated-dip-machine"],
@@ -156,7 +159,8 @@ VT = {
     "wide-grip-pull-ups": ("Breit", "Wide grip"), "negative-pull-ups": ("Negativ", "Negative"), "assisted-pull-ups": ("Maschine (unterstützt)", "Assisted machine"),
     "standing-calf-raise": ("Maschine stehend", "Standing machine"), "machine-calf-raise": ("Maschine", "Machine"), "hack-squat-calf-raise": ("Hackenschmidt", "Hack squat"),
     "single-leg-calf-raise": ("Einbeinig", "Single-leg"), "bodyweight-calf-raise": ("Körpergewicht", "Bodyweight"),
-    "barbell-curl": ("Langhantel", "Barbell"), "bicep-curl": ("Kurzhantel", "Dumbbell"), "close-grip-barbell-curl": ("Langhantel eng", "Barbell, close grip"),
+    "barbell-curl": ("Langhantel", "Barbell"), "bicep-curl": ("Kurzhantel", "Dumbbell"), "machine-bicep-curl": ("Maschine", "Machine"),
+    "close-grip-ez-bar-curl": ("SZ-Stange eng", "EZ bar, close grip"), "one-arm-kettlebell-bicep-curl": ("Kettlebell einarmig", "Kettlebell, single-arm"), "cable-curl": ("Kabel", "Cable"), "ez-bar-curl": ("SZ-Stange", "EZ bar"), "close-grip-barbell-curl": ("Langhantel eng", "Barbell, close grip"),
     "double-kettlebell-bicep-curl": ("Zwei Kettlebells", "Two kettlebells"), "kettlebell-curl": ("Kettlebell", "Kettlebell"), "seated-dumbbell-curl": ("Kurzhantel sitzend", "Dumbbell, seated"),
     "overhead-tricep-extension": ("Kurzhantel beidarmig", "Dumbbell, two hands"), "dumbbell-tricep-extension": ("Kurzhantel liegend", "Dumbbell, lying"),
     "seated-dumbbell-tricep-extension": ("Kurzhantel sitzend", "Dumbbell, seated"), "single-arm-dumbbell-overhead-tricep-extension": ("Kurzhantel einarmig", "Dumbbell, single-arm"),

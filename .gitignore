@@ -12,3 +12,5 @@ __pycache__/
 *.pyc
 .netlify/
 /vorlesungen/letzter-lauf.json
+/gym/website/
+/gym/.cache/
