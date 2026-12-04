@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T22:13:12.469Z",
+ "stand": "2026-12-04T23:29:13.239Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -21,6 +21,33 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2,
+   "en": {
+    "kurz": "More weekly sets increase muscle growth and strength, but with diminishing returns.",
+    "ergebnis": "The analysis examined how weekly set volume and training frequency affect muscle growth and strength. For this, 67 studies with a total of 2058 participants were evaluated. More weekly sets led to greater gains in muscle size and strength, with benefits decreasing as volume increases further, especially sharply for strength. Training frequency showed little influence on muscle growth, but slightly increased strength, also with diminishing returns.",
+    "praxis": "You should increase your weekly set count to achieve more muscle growth and strength, but beyond a certain point each additional unit brings less benefit; for strength, a slightly higher training frequency can help a little.",
+    "grenzen": "The results are based on a classification of direct and indirect sets, which may limit generalizability."
+   }
+  },
+  {
+   "pmid": "39405023",
+   "doi": "10.1007/s40279-024-02123-z",
+   "titel": "Effects of Resistance Training Volume on Physical Function, Lean Body Mass and Lower-Body Muscle Hypertrophy and Strength in Older Adults: A Systematic Review and Network Meta-analysis of 151 Randomised Trials.",
+   "autoren": "Radaelli R, Rech A, Molinari T u. a.",
+   "jahr": 2025,
+   "journal": "Sports Med",
+   "art": "Netzwerk-Metaanalyse",
+   "thema": "volumen",
+   "kern": false,
+   "kurz": "Ein niedriges Trainingsvolumen reicht für ältere Menschen oft aus, aber für mehr Kraft ist ein höheres Volumen besser.",
+   "ergebnis": "Untersucht wurden die Auswirkungen von niedrigem, mittlerem und hohem Trainingsvolumen auf die körperliche Funktion, die Muskelmasse und die Kraft bei älteren Menschen ab 60 Jahren. Es wurden 151 Studien mit 6306 Teilnehmenden ausgewertet. Ein niedriges Volumen war am wirksamsten für Muskelwachstum, Muskelmasse und einige Funktionstests, während mittleres und hohes Volumen die Bein Kraft am stärksten verbesserten.",
+   "praxis": "Wenn du im höheren Alter Muskeln aufbauen willst, reicht bereits ein niedriges Trainingsvolumen aus. Für einen maximalen Kraftaufbau solltest du jedoch mehr Sätze einplanen.",
+   "grenzen": "Die Ergebnisse gelten hauptsächlich für gesunde ältere Erwachsene, während die Daten für körperlich beeinträchtigte Personen begrenzt waren.",
+   "studien": 151,
+   "teilnehmer": 6306,
+   "aufgenommen": "2026-12-04",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
   {
@@ -63,6 +90,27 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "38595233",
+   "doi": "10.1519/JSC.0000000000004774",
+   "titel": "Efficacy of Split Versus Full-Body Resistance Training on Strength and Muscle Growth: A Systematic Review With Meta-Analysis.",
+   "autoren": "Ramos-Campo DJ, Benito-Peinado PJ, Andreu-Caravaca L u. a.",
+   "jahr": 2024,
+   "journal": "J Strength Cond Res",
+   "art": "Metaanalyse",
+   "thema": "frequenz",
+   "kern": false,
+   "kurz": "Split- und Ganzkörpertraining führen bei gleichem Volumen zu vergleichbarem Muskelwachstum und Kraftaufbau.",
+   "ergebnis": "Untersucht wurden die Auswirkungen von Split-Routinen im Vergleich zu Ganzkörpertraining bei gesunden Erwachsenen anhand von 14 Studien mit 392 Teilnehmenden. Bei gleichem Trainingsvolumen zeigten sich ähnliche Kraftzuwächse beim Bankdrücken und für die Beine. Auch beim Muskelwachstum an Armen, Oberschenkeln sowie bei der fettfreien Körpermasse gab es keinen klaren Unterschied zwischen beiden Methoden.",
+   "praxis": "Du kannst frei entscheiden, ob du deinen Körper aufgeteilt oder ganzheitlich pro Einheit trainierst. Wähle einfach die Aufteilung, die dir persönlich besser gefällt, solange dein Gesamtvolumen passt.",
+   "grenzen": "",
+   "studien": 14,
+   "teilnehmer": 392,
+   "aufgenommen": "2026-12-04",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
   {
@@ -147,6 +195,27 @@
    "aufgenommen": "2026-12-02",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "35015560",
+   "doi": "10.1139/apnm-2021-0515",
+   "titel": "Muscle hypertrophy and strength gains after resistance training with different volume-matched loads: a systematic review and meta-analysis.",
+   "autoren": "Carvalho L, Junior RM, Barreira J u. a.",
+   "jahr": 2022,
+   "journal": "Appl Physiol Nutr Metab",
+   "art": "Metaanalyse",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Schwere Gewichte bringen mehr Maximalkraft, aber für das Muskelwachstum ist das Gewicht bei gleichem Gesamtvolumen egal.",
+   "ergebnis": "Die Übersichtsarbeit verglich sehr leichte, leichte, mittlere und schwere Trainingsgewichte bei jeweils gleichem Gesamttrainingsvolumen (Sätze mal Wiederholungen mal Gewicht). Schwere Gewichte steigerten die Maximalkraft (das höchste Gewicht für genau eine Wiederholung) deutlich mehr als mittlere oder leichte Gewichte. Für das Muskelwachstum gab es hingegen keinen Unterschied zwischen den verschiedenen Gewichtsbereichen.",
+   "praxis": "Wenn du vor allem stärker werden willst, solltest du mit schweren Gewichten trainieren. Geht es dir nur um Muskelwachstum, kannst du den Wiederholungsbereich frei wählen, solange dein gesamtes Bewegungsvolumen stimmt.",
+   "grenzen": "",
+   "studien": null,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-04",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
   {
@@ -528,6 +597,27 @@
    "fassung": 2
   },
   {
+   "pmid": "39074168",
+   "doi": "10.1519/JSC.0000000000004862",
+   "titel": "The Effect of Creatine Supplementation on Resistance Training-Based Changes to Body Composition: A Systematic Review and Meta-analysis.",
+   "autoren": "Desai I, Wewege MA, Jones MD u. a.",
+   "jahr": 2024,
+   "journal": "J Strength Cond Res",
+   "art": "Metaanalyse",
+   "thema": "supplemente",
+   "kern": false,
+   "kurz": "Kreatin zusätzlich zum Krafttraining baut im Schnitt gut 1 kg mehr fettfreie Masse auf und reduziert Körperfett.",
+   "ergebnis": "Untersucht wurde der zusätzliche Effekt von Kreatin beim Krafttraining auf die Körperzusammensetzung bei Erwachsenen unter 50 Jahren anhand von 12 Studien. Im Vergleich zu reinem Krafttraining steigerte Kreatin die fettfreie Masse um 1,14 kg. Zudem sanken der Körperfettanteil um 0,88 Prozent und die reine Fettmasse um 0,73 kg.",
+   "praxis": "Wenn du Kreatin nimmst (etwa 7 g oder 0,3 g pro Kilogramm Körpergewicht am Tag), kannst du mehr Muskeln aufbauen und Fett abbauen. Zusätzliche Kohlenhydrate im Shake bringen dabei laut den Daten keinen Extra-Vorteil für den Muskelaufbau.",
+   "grenzen": "",
+   "studien": 12,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-04",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
    "pmid": "34757594",
    "doi": "10.1007/s40279-021-01587-7",
    "titel": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
@@ -546,6 +636,27 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
+  },
+  {
+   "pmid": "22002517",
+   "doi": "10.1519/JSC.0b013e31823a3e2d",
+   "titel": "Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises.",
+   "autoren": "Wilson JM, Marin PJ, Rhea MR u. a.",
+   "jahr": 2012,
+   "journal": "J Strength Cond Res",
+   "art": "Metaanalyse",
+   "thema": "ausdauer",
+   "kern": false,
+   "kurz": "Ausdauertraining kann Muskelaufbau und Kraft bremsen, besonders wenn du läufst oder sehr oft und lange Ausdauer machst.",
+   "ergebnis": "Die Auswertung von 21 Studien verglich reines Krafttraining mit gleichzeitigem Ausdauer- und Krafttraining sowie reinem Ausdauertraining. Reines Krafttraining führte im Schnitt zu etwas mehr Muskelwachstum (Muskelaufbau) und Kraft sowie deutlich mehr Schnellkraft als die Kombination mit Ausdauer. Laufen beeinträchtigte Kraft und Muskelwachstum merklich, Radfahren hingegen nicht. Zudem bremsten eine höhere Häufigkeit und längere Dauer der Ausdauereinheiten die Zuwächse an Muskeln, Kraft und Schnellkraft.",
+   "praxis": "Wenn du Muskeln und Kraft aufbauen willst, setze bei zusätzlichem Ausdauertraining eher auf das Rad als aufs Laufen. Halte zudem die Dauer und Häufigkeit deiner Ausdauereinheiten in Grenzen.",
+   "grenzen": "",
+   "studien": 21,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-04",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
   {
@@ -612,6 +723,10 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe im Abstract wurden vermieden, aber die Zusammenfassung enthält keine verbotenen Begriffe. Allerdings enthält sie unerlaubte Angaben, die nicht im Abstract stehen: „kleinen, aber klaren Anstieg“ (im Abstract steht SMD = 0.20/0.17); Enthält Tipp, der so direkt nicht aus dem …"
   },
+  "34199420": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe von \"studien\": 0 und \"teilnehmer\": 0 – Zahlen, die im Abstract nicht genannt werden und fälschlicherweise suggerieren, dass keine Studien bzw. Teilnehmer vorlagen.; Der Praxis-Hinweis („Du kannst Kreatin …“) ist ein Tipp, der nicht im Abstract enthalten ist."
+  },
   "34623696": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des Statistikbegriffs „effektstärke“ bzw. des Symbols „-0,5“ (Abkürzung/Statistikbegriff im Text); Verwendung des englischen Fachworts „Gruppen“ bzw. des Kontextes"
@@ -619,6 +734,10 @@
   "37523092": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Set“ in der Zusammenfassung; Statistikbegriffe oder verbotene Wörter (wobei „Set“ explizit genannt wurde)"
+  },
+  "39519498": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Praxis-Abschnitt gibt eine Handlungsempfehlung, die im Abstract nicht ausdrücklich genannt wird"
   },
   "40028215": {
    "versuche": 3,
@@ -634,11 +753,21 @@
   }
  },
  "abgelehnt": {
+  "34407619": "Patienten, Kinder oder Tiere",
+  "34911483": "Patienten, Kinder oder Tiere",
+  "35411694": "Patienten, Kinder oder Tiere",
+  "35968662": "Patienten, Kinder oder Tiere",
+  "36497565": "Patienten, Kinder oder Tiere",
+  "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
   "42991260": "Patienten, Kinder oder Tiere",
   "43022284": "Patienten, Kinder oder Tiere",
   "43032781": "Patienten, Kinder oder Tiere",
   "43092945": "Patienten, Kinder oder Tiere"
+ },
+ "rueckschau": {
+  "tag": "2026-12-04",
+  "start": 40
  }
 }
