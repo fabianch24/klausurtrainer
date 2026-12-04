@@ -1,0 +1,11 @@
+# Info – Abgabe der Aufgaben.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb2
+Id: 1hKAyVaBqHQRkovOjx_Q59niTqnPF-gx6
+## S1
+Abgabe Aufgaben
+
+Die Aufgaben werden ausschließlich über Moodle eingereicht! Aufgaben, die Sie uns
+per Mail zukommen lassen, gelten als nicht abgegeben und werden demnach nicht
+gewertet. Um Aufgaben in Moodle hochzuladen, müssen Sie im Moodle-Kurs den Reiter
+der entsprechenden Aufgabe auswählen. Dort gelangen Sie dann zum Upload-Ordner.
+Der Upload-Button verschwindet, sobald die Abgabefrist abgelaufen ist.

@@ -1,0 +1,767 @@
+# Busemeyer (2015) – Bildungspolitik im internationalen Vergleich, S. 40-55.pdf
+Pfad: Claude/Literatur/BW-A Sb2
+Id: 1-4LtC-LOavrpEIUqLjA1e7_djEKpHLdd
+## S1
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 40
+
+ Busemeyer, M. B. (2015). Bildungspolitik im internationalen Vergleich.
+ utb. UVK Verlagsgesellschaft doi.org/10.36198/9783838544090
+
+ Die wesentlichen Erkenntnisse dieses Unterkapitels lauten wie folgt: Ers-
+tens haben wir gesehen, dass eine Vielzahl von unterschiedlichen Dimensio-
+nen herangezogen werden kann, um Bildungssysteme miteinander vergleich-
+bar zu machen. Die jüngsten Fortschritte im Bereich der nationalen und
+internationalen Bildungsberichterstattung führen sogar eher dazu, dass die
+Komplexität und Vielfalt der entwickelten Indikatorensysteme so groß wird,
+dass eine Konzentration auf das Wesentliche schwerer fällt. Aus diesem Grund
+habe ich mich auf die Diskussion zentraler Indikatoren zu Bildungsausgaben,
+-beteiligung und -performanz beschränkt. Zweitens hat der internationale
+Vergleich dieser Indikatoren ein beträchtliches Maß an Variation über Zeit
+und über Länder hinweg offengelegt. Ich habe angedeutet, dass eine Erklä-
+rung dieser Varianz, die im folgenden Unterkapitel erfolgt, eine Kombination
+aus unterschiedlichen Theorieansätzen (sozioökonomische, institutionalisti-
+sche und akteurszentrierte Theorien, vgl. Kapitel 2) erfordern wird.
+
+3.1.2 Welche Faktoren erklären die Varianz?
+In diesem Unterkapitel möchte ich die wichtigsten Befunde zur Erklärung
+der Varianz von Bildungspolitik im internationalen Vergleich vorstellen und
+kritisch diskutieren. Hierbei konzentriere ich mich auf den Policy-Output
+und weniger die Performanz im Sinne von Bildungsleistungen, denn dies ist
+die klassische Analyseperspektive der vergleichenden Policy-Forschung. Ich
+präsentiere zentrale Befunde zum besseren Verständnis in Form von bivaria-
+ten scatterplots. Diese Zusammenhänge sind aber allesamt in aufwändigeren
+multivariaten Regressionsanalysen, in denen statistisch gesprochen für
+potenzielle Alternativerklärung kontrolliert werden kann, getestet und für
+robust befunden worden (Busemeyer 2006a, b, 2007, 2008a, 2009d, 2015).
+
+Sozioökonomische Faktoren
+Kapitel 2 diskutierte bereits einige Variablen, die üblicherweise zur Operati-
+onalisiernug der zentralen Thesen der »sozioökonomischen Schule« (Schmidt/
+Ostheim 2007) verwendet werden, wie z. B. wirtschaftlicher Wohlstand, Ar-
+beitslosigkeit, demografische Variablen, aber auch der Grad der Offenheit
+einer Volkswirtschaft. Welche dieser Variablen haben nun einen Einfluss auf
+den bildungspolitischen Output?
+ Beginnen wir mit der Frage des Einflusses von wirtschaftlichem Wohl-
+stand. Bereits oben habe ich auf den vermeintlich engen Zusammenhang
+zwischen dem BIP pro Kopf und den Pro-Studierenden-Bildungsausgaben
+verwiesen. Dieser Zusammenhang wird in Abbildung 3.9 nochmals grafisch
+dargestellt. In der Tat können es sich reiche Gesellschaften leisten, absolut
+
+40
+## S2
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 41
+
+Bildungsausgaben pro Studierendem/Schüler (2010)
+ 20
+
+ USA
+ 15 Schweiz
+ Dänemark Norwegen
+ Österreich
+ Schweden
+ UK Belgien Niederlande
+ Japan Irland Australien
+ 10 Frankreich Finnland
+ Slovenien Island Spanien
+ Korea Italien
+ Portugal Neuseeland
+ Polen Israel
+ Estland Tschechien
+ 5 Slowakei
+ Ungarn
+ Chile
+ Mexiko
+
+ 0
+ 10.000 20.000 30.000 40.000 50.000 60.000
+ Nationaleinkommen pro Kopf (2010)
+ Quelle: Nationaleinkommen pro Kopf (2010): OECD Factbook 2014; Bildungsausgaben pro
+ Studierendem/Schüler (2010), alle Bildungssektoren, OECD 2013: 174.
+
+ Abbildung 3.9: Zusammenhang zwischen BIP pro Kopf und Bildungsausgaben pro
+ Studierendem, 2010.
+
+ mehr für die Bildung ihrer Schülerinnen, Schüler und Studierenden auszuge-
+ ben, selbst wenn die Bildungsausgaben als Prozentanteil des BIP nicht über-
+ durchschnittlich hoch ausfallen. Aus einer politikwissenschaftlichen Perspek-
+ tive interessanter ist die Frage, welche Faktoren erklären könnten, warum
+ einzelne Länder von diesem zu erwartenden Zusammenhang abweichen,
+ d. h. relativ zu ihrem wirtschaftlichen Entwicklungsstand mehr oder weniger
+ für Bildung ausgeben als eigentlich zu erwarten wäre (z. B. Norwegen).
+ Neben dem Stand der wirtschaftlichen Entwicklung haben auch demo-
+ grafische Faktoren eine Auswirkung auf den bildungspolitischen Output. Ein
+ wichtiger, wenngleich wenig überraschender Befund aus der vergleichenden
+ Analyse von Bildungsausgaben ist, dass diese (als Anteil vom BIP) in den
+ Ländern mit einem höheren Bevölkerungsanteil junger Menschen ebenfalls
+ höher sind (Busemeyer 2006a, b; Nikolai 2007; Schmidt 2007a, b). Umge-
+ kehrt könnte erwartet werden, dass die Bildungsausgaben in Ländern mit
+ einem höheren Anteil älterer Menschen niedriger ausfallen, da es hier zu
+ Finanzierungskonkurrenzen zwischen den Nutznießern unterschiedlicher so-
+ zialstaatlicher Leistungen kommen könnte. Hier sind die Befunde allerdings
+
+ 41
+## S3
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 42
+
+nicht eindeutig, aber es gibt einige Hinweise für einen solchen Zusammen-
+hang aus dem inter- und intranationalen Vergleich (Cattaneo/Wolter 2009;
+Poterba 1998). Ein eindeutig positiver Zusammenhang lässt sich allerdings
+zwischen der Höhe der öffentlichen Bildungsausgaben und dem Grad der
+Frauenerwerbsbeteiligung nachweisen (vgl. Abbildung 3.10). Auch der struk-
+turelle Wandel von der Industrie- zur Dienstleistungsökonomie übt – wie
+bei Wohlfahrtsstaaten allgemein (Iversen/Cusack 2000) – einen expansiven
+Druck auf die Größe des öffentlichen Bildungssektors aus (vgl. Jensen 2011).
+ Der Grad der Offenheit einer Volkswirtschaft, d. h. das Ausmaß ökono-
+mischer Globalisierung und Internationalisierung, wird in der vergleichen-
+den Wohlfahrtsstaatenforschung als weitere Variable genannt, die die Größe
+von Sozialstaaten beeinflusst. Aus der Perspektive der Kompensationsthese
+(Cameron 1978; Katzenstein 1985) kommt die Argumentation, dass der
+Sozialstaat in kleinen und besonders offenen Volkswirtschaften deswegen
+besonders ausgebaut ist, weil die Arbeitnehmerinnen und Arbeitnehmer für
+die globalisierungsbedingten Unsicherheiten durch eine großzügig ausge-
+baute Sozialpolitik kompensiert werden müssen. Die Effizienzthese hinge-
+gen (Busemeyer 2009c; Jahn 2006b) geht davon aus, dass die Zwänge der
+ökonomische Globalisierung die Möglichkeiten nationalstaatlicher Regie-
+rungen, Sozialausgaben zu erhöhen, zunehmend beschränken. Auf die Bil-
+dungspolitik bezogen ließe sich einwenden werden, dass Globalisierung
+tendenziell eine Umschichtung von Ausgabenarten innerhalb öffentlicher
+Haushalte von passiven und ökonomisch wenig produktiven Sozialtransfer-
+leistungen zu aktivierenden und investiven Ausgabenarten, insbesondere
+Investitionen in Bildungspolitik, nach sich ziehen könnte (vgl. grundlegend
+Boix 1997, 1998 sowie Kapitel 5.3). Ein damit zu erwartender klar positiver
+Zusammenhang zwischen Bildungsausgaben und der Offenheit von Volks-
+wirtschaften lässt sich für die Gruppe der OECD-Staaten allerdings nicht
+nachweisen (Busemeyer 2009c; Busemeyer/Garritzmann 2014), sondern
+nur bei einer Erweiterung des Samples um Schwellenländer und Nicht-
+Demokratien (Ansell 2010).
+ Ein häufig auftretendes Problem der vergleichenden Policy-Forschung, das
+sich im Fall einiger der bisher diskutierten sozioökonomischen Variablen
+allerdings in besonderer Weise stellt, ist die Frage der Kausalität: Kann man
+tatsächlich davon sprechen, dass ein höheres wirtschaftliches Entwicklungsni-
+veau höhere Bildungsinvestitionen verursacht oder müsste man nicht umge-
+kehrt davon ausgehen, dass höhere Bildungsausgaben die wirtschaftliche Ent-
+wicklung fördern? Dieses »Henne-Ei«-Problem lässt sich mit verschiedenen
+statistischen Verfahren zwar teilweise in den Griff bekommen, dennoch blei-
+ben konzeptionell-theoretische Probleme bei der Bestimmung der dominie-
+renden Kausalitätsrichtung bestehen, nicht zuletzt auch deshalb, weil zwi-
+
+42
+## S4
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 43
+
+ 8
+Öffentliche Bildungsausgaben, % vom BIP (2010)
+ Dänemark
+ Norwegen
+ 7 Island
+
+ Belgien Finnland
+ Neuseeland Schweden
+ 6
+ Irland
+ Frankreich UK
+ Israel Österreich
+ Slovenien Niederlande
+ Estland Schweiz
+ 5 Mexiko Korea Portugal Kanada
+ Polen
+ Spanien USA
+ Ungarn Tschechien Deutschland
+ Chile Australien
+ 4 Italien
+ Slowakei
+ Japan
+
+ 40 50 60 70 80
+ Frauenerwerbsbeteiligung (2010)
+ Quelle: Frauenerwerbsbeteiligung: OECD Factbook 2014; öffentliche Bildungsausgaben als
+ Prozent vom BIP, alle Sektoren, OECD 2013: 193.
+
+ Abbildung 3.10: Zusammenhang zwischen Frauenerwerbsbeteiligung und Bildungs-
+ ausgaben, 2010.
+
+ schen vielen sozialen Phänomenen eben keine eindeutige und einseitige
+ Kausalitätsbeziehung existiert, sondern wechselseitige Abhängigkeiten und
+ Feedback-Effekte auftreten. Das Beispiel des Zusammenhangs zwischen wirt-
+ schaftlicher Entwicklung und Bildungsausgaben ist ein gutes Beispiel hierfür,
+ denn wirtschaftlicher Wohlstand ermöglicht höhere Bildungsausgaben und
+ höhere Bildungsausgaben wirken sich wiederum positiv auf das Wirtschafts-
+ wachstum aus.7 Ein weiteres Beispiel ist der positive Zusammenhang zwi-
+ schen Frauenerwerbsbeteiligung und Bildungsausgaben. Sind die Bildungs-
+ ausgaben in Ländern mit hoher Frauenerwerbsbeteiligung höher, weil ein gut
+ ausgebauter öffentlicher Bildungssektor, vor allem im Bereich der frühkindli-
+ chen Bildung, eine bessere Vereinbarkeit von Beruf und Familie ermöglicht
+ und damit die Erwerbsbeteiligung ansteigen lässt? Oder wurden zuerst neue
+
+ 7 Dieses Beispiel zeigt auch die Grenzen der Erklärungskraft der sozioökonomi-
+ schen Schule, denn wenn Bildungsausgaben positive Auswirkungen auf das
+ Wirtschaftswachstum haben und dies im Interesse der Wählerinnen und Wähler
+ liegt, warum beobachten wir dann dennoch ein großes Maß an Variation im
+ Ländervergleich?
+
+ 43
+## S5
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 44
+
+Beschäftigungsmöglichkeiten für Frauen, etwa im Bildungssektor, geschaffen
+und diese haben dann die Bildungsausgaben ansteigen lassen?
+ Diese und ähnliche Fragen zur dominierenden Richtung der Kausalität
+zwischen zwei Variablen lassen sich am besten durch eine geschickte Kombi-
+nation von unterschiedlichen Analyseperspektiven und Methoden beant-
+worten. Man könnte eine Querschnittsanalyse der Unterschiede zwischen
+Ländern mit einer Längsschnitt- und/oder qualitativen Prozessanalysen kom-
+binieren, die eine Rekonstruktion der zeitlichen Abfolge von Entwicklungs-
+stufen ermöglichen (vgl. die Fallstudien in Kapitel 3.2). Es lassen sich in man-
+chen Fällen auch gute theoretische Argumente dafür finden, warum die
+Wahrscheinlichkeit, dass ein Faktor den anderen kausal bedingt, höher ist als
+umgekehrt. Bei dem Beispiel des Zusammenhangs zwischen Bildungsausga-
+ben und wirtschaftlichem Entwicklungsstand könnte man noch argumentie-
+ren, dass die Kausalität in beide Richtungen verläuft. Beim Zusammenhang
+zwischen dem Bevölkerungsanteil junger Menschen und Bildungsausgaben
+scheint hingegen eher die Annahme plausibel, dass demografische Faktoren
+dem bildungspolitischen Output kausal vorgelagert sind. Eine hohe Zahl von
+jungen bildungshungrigen Menschen stellt eine unmittelbare und direkte
+Nachfrage nach Bildungsleistungen dar, auf die die Politik reagieren muss.
+Umgekehrt wird ein Ausbau von Bildungsinvestitionen nicht direkt die
+demografische Zusammensetzung der Bevölkerung verändern können, selbst
+wenn die Politik diesen Steuerungsanspruch gern erhebt.
+
+Institutionen
+Wie oben in Kapitel 2 erwähnt, können bei institutionellen Theorien zwei
+Unterkategorien unterschieden werden. Die erste betrifft die Frage, wie poli-
+tische Institutionen den bildungspolitischen Prozess und damit auch Inhalte
+prägen; die zweite untersucht, wie das institutionelle und politische Erbe der
+bestehenden Institutionen selbst Handlungsspielräume beeinflussen und auf
+diese Weise Politikinhalte vorstrukturieren.
+ Bei der ersten Frage – dem Einfluss von politischen Institutionen auf
+Inhalte – geht es darum, wie politische Macht im Sinne formaler Kompeten-
+zen und informeller Einflussnahme auf unterschiedliche Akteure verteilt ist.
+Im Unterschied zu anderen sozialpolitischen Politikfeldern spielen lokale
+und regionale Regierungsstrukturen in fast allen Ländern eine zentrale Rolle
+in der Finanzierung und Bereitstellung von Bildung. Hier kann man zunächst
+grob unterscheiden zwischen föderalistisch organisierten Ländern einerseits,
+in denen die Verantwortung für Bildungspolitik in der Regel in den Händen
+der föderalen Gliedstaaten liegt, wie z. B. in den Bundesländern in Deutsch-
+land, den schweizerischen Kantonen oder den Provinzen Kanadas. In unita-
+rischen Staaten andererseits gibt es Beispiele für hochzentralisierte Bildungs-
+
+44
+## S6
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 45
+
+systeme wie etwa Frankreich, in denen der Großteil der bildungspolitischen
+Kompetenzen in den Händen der zentralstaatlichen Nationalregierung liegt,
+oder zunehmend dezentralisierte Systeme wie Schweden oder Dänemark, in
+denen die kommunale Ebene eine zentrale Rolle in der Finanzierung und
+Bereitstellung von Bildung spielt (vgl. ausführlicher Kapitel 5.2).
+ Diese Beispiele zeigen, dass die grobe Unterscheidung zwischen födera-
+len und unitarischen Staaten wichtige Unterschiede innerhalb dieser beiden
+Gruppen unterschätzt. Stattdessen kommt es auf die tatsächliche Verteilung
+von politischen und fiskalpolitischen Verantwortlichkeiten an. In diesem
+Punkt unterscheidet sich Bildungspolitik von anderen Sozialpolitiken wie
+der Arbeitsmarkt-, Gesundheits- oder Rentenpolitik. Bei letzteren spielen –
+zumindest in den kontinentaleuropäischen Staaten – Sozialversicherungen
+eine entscheidende Rolle, die auf dem Prinzip des Risikoausgleichs inner-
+halb einer möglichst umfassenden Gruppe von Versicherten beruhen. In der
+Bildungspolitik geht es allerdings weniger um die Absicherung eines Ar-
+beitsmarkt- oder Lebensrisikos, sondern um die Erbringung einer sozialen
+Dienstleistung. Hierzu reicht eine relativ kleine Gruppe von Personen aus,
+die sich auf die gemeinsame Finanzierung einer solchen Dienstleistung eini-
+gen. Aus diesem Grund sind Bildungssysteme historisch häufig »von unten
+nach oben« gewachsen: Am Anfang stand die dezentrale und häufig auch
+quasi-private Bereitstellung von Bildungsleistungen auf der lokalen Ebene.
+Erst im Laufe der Zeit fand eine gewisse Zentralisierung statt, wenn Koordi-
+nationsprobleme auf der lokalen Ebene auftauchten. Dieses historische Erbe
+hat heute noch Auswirkungen auf die Finanzierung von Bildung. In Staaten,
+in denen die lokale oder regionale Ebene eine hohe fiskalpolitische Autono-
+mie besitzt, d. h. selbst über Steuersätze und Ausgaben entscheiden kann,
+sind die öffentlichen Bildungsausgaben höher als in fiskalisch zentralisierten
+Staaten (Busemeyer 2008b). Dieses Muster kann man dadurch erklären, dass
+in fiskalisch dezentralisierten Staaten lokale Gebietskörperschaften mitein-
+ander konkurrieren. Die Bereitstellung attraktiver Bildungsmöglichkeiten
+spielt hierbei eine große Rolle.
+ Wie beeinflussen nun politische Institutionen bildungspolitische Inhalte
+und Prozesse? Der übliche Befund ist, dass eine hohe Zahl von Vetospie-
+lern (Tsebelis 2002) und eine hohe ideologische Distanz zwischen diesen
+die Wahrscheinlichkeit sinken lässt, dass es zu signifikantem Politikwandel
+kommt. Oder anders ausgedrückt: Es ist zu erwarten, dass in Mehrheitsdemo-
+kratien, in denen die politische Verantwortung in den Händen der nationalen
+Regierungen liegt, Politikreformen radikaler und weitreichender ausfallen als
+in Konsensdemokratien, in denen viele Akteure bei politischen Entscheidun-
+gen mitwirken und diese daher häufig den Charakter von Lösungen auf dem
+kleinsten gemeinsamen Nenner haben (vgl. zur Unterscheidung von Mehr-
+
+ 45
+## S7
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 46
+
+heits- und Konsensdemokratien grundlegend Lijphart 1999). Diese Muster
+des Politikwandels lassen sich in einzelnen Länderfällen durchaus erkennen
+(vgl. die Fallstudien in Kapitel 3.2): In Deutschland – einer typischen Kon-
+sensdemokratie – beispielsweise werden bildungspolitische Reformen häufig
+durch die Kultusministerkonferenz (KMK) vorentschieden, die ihre faktisch
+bindenden »Empfehlungen« bis vor Kurzem auf der Grundlage des Konsen-
+sprinzips aussprach. Im mehrheitsdemokratischen Großbritannien hingegen
+hat die nationale Regierung grundlegende Reformen häufig durch einfachen
+Parlamentsbeschluss verabschiedet, obwohl dieses Land ebenfalls eine starke
+Tradition der dezentralen Bildungsverwaltung hat.
+ Aus einer langfristigen Perspektive betrachtet ist es jedoch nicht unbedingt
+so, dass mehrheitsdemokratische Institutionen mit einer höheren Reformfä-
+higkeit einhergehen, zumindest nicht im Bereich der Bildungspolitik. Zwar
+kann die These von Tsebelis (2002) bestätigt werden, dass eine geringere Zahl
+von Vetospielern die Wahrscheinlichkeit von Politikwandel (policy change)
+erhöht. Dieser führt jedoch noch nicht zwangsläufig zu institutionellem Wan-
+del im Bildungssystem an sich. Bildungssysteme sind komplexe soziale Arran-
+gements. Die Nachfrage nach bestimmten (Aus-)Bildungsgängen hängt maß-
+geblich vom Bildungsverhalten und den Entscheidungen der Eltern und
+Jugendlichen, aber auch der Unternehmen im Bereich der beruflichen Bil-
+dung, ab. Änderungen in den gesetzlichen Rahmenbedingungen (policy
+change) können diese Entscheidungen beeinflussen, aber nur in begrenztem
+Maße. So hat die britische Regierung in den letzten Jahrzehnten mehrmals
+durch vergleichsweise radikale Reformen versucht, die betriebliche Ausbil-
+dung in diesem Land wiederzubeleben, ist dabei aber immer wieder geschei-
+tert (Finegold/Soskice 1988; Fuller/Unwin 2011). Im Gegensatz dazu kön-
+nen Reformen in konsensdemokratischen Staaten, die auf den ersten Blick
+lediglich inkrementelle Änderungen am System vornehmen, langfristig nach-
+haltige Veränderungen mit sich bringen (Busemeyer 2009e; Thelen/Buse-
+meyer 2012 für das Beispiel des deutschen Berufsbildungsbildungssystems).
+ Neben dem Einfluss von politischen Institutionen auf Entscheidungspro-
+zesse untersuchen institutionelle Ansätze auch, wie das politische und institu-
+tionelle Erbe eines Landes die gegenwärtigen Reformoptionen beeinflusst.
+Eine wichtige Rolle hierbei übernehmen das wohlfahrtsstaatliche Erbe und
+verschiedene »Spielarten des Kapitalismus«. Kapitel 4 behandelt diese The-
+men ausführlich, sie sollen daher an dieser Stelle nicht weiter vertieft werden.
+Ich möchte mich hier auf institutionelles Erbe beschränken, das aus dem Bil-
+dungssystem im engeren Sinne stammt. Ein bekannter Befund der Forschung
+zur öffentlichen Haushalts- und Ausgabenpolitik ist, dass öffentliche Haus-
+halte eine enorm hohe Trägheit aufweisen (Breunig 2011). Der Spielraum für
+haushaltspolitische Veränderungen von einem Jahr auf das nächste ist extrem
+
+46
+## S8
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 47
+
+beschränkt, da ein starker Ausbau einer bestimmten Ausgabenkategorie (zum
+Beispiel Bildungsausgaben) zwangsläufig mit Einschnitten in anderen Ausga-
+benkategorien, Steuererhöhungen oder ansteigender Staatsverschuldung ein-
+hergehen müssen. Im Zeitalter der wohlfahrtsstaatlichen Expansion, d. h.
+etwa von den 1960er- bis zu Beginn der 1980er-Jahre, waren Steuererhöhun-
+gen und Staatsverschuldung tatsächlich eher zu verkraften als in der Phase
+der fiskalpolitischen Austerität, die zu Beginn der 1980er einsetzte und sich
+im Zuge der Wirtschafts- und Finanzkrise der letzten Jahre weiter verschärft
+hat (Pierson 2001, 2011). Insofern sind signifikante Ausgabensteigerungen
+bzw. Veränderungen in der relativen Verteilung von öffentlichen Ausgaben
+über verschiedene Bereiche des Wohlfahrtsstaates kaum zu erwarten – höchs-
+tens unter besonderen Bedingungen, wenn Krisen wie der PISA-Schock die
+öffentliche Bedeutsamkeit eines Themas massiv ansteigen lassen (Breunig
+2011). Hinzu kommt, dass diskretionäre Ausgabenarten wie Bildungsaus-
+gaben in wirtschaftlichen und/oder fiskalpolitischen Krisen eher zurück-
+geschnitten werden, als Ausgaben, die mit sozialpolitischen entitlements
+verbunden sind (Breunig/Busemeyer 2012; Streeck/Mertens 2011). Wenn
+sozialpolitische entitlements wie zum Beispiel Renten oder Arbeitslosengeld
+gekürzt werden sollen, müssen die zugrunde liegenden Sozialgesetze geändert
+werden, was mit entsprechend hohen politischen Kosten verbunden ist. Dis-
+kretionäre Ausgaben wie Investitionen in neue Schulen oder andere Aspekte
+der öffentlichen Infrastruktur können hingegen leichter gekürzt werden, da
+sie auf separaten, eben diskretionären Entscheidungen beruhen.
+ Abgesehen von öffentlichen Ausgaben hat das Politikerbe jedoch auch
+Auswirkungen auf die Organisation von Interessen. Dies zeigt, dass es durch-
+aus wichtige Verbindungen zwischen institutionellen und machttheoreti-
+schen Ansätzen (siehe nächster Abschnitt) gibt. Für den Wohlfahrtsstaat all-
+gemein gesprochen hat Pierson (1994, 1996, 2001) herausgearbeitet, dass
+wohlfahrtsstaatliche Institutionen deswegen starke Pfadabhängigkeitseffekte
+erzeugen, weil die Nutznießer bestimmter sozialpolitischer Programme ein
+starkes Eigeninteresse am Fortbestand dieser Institutionen entwickeln. Da
+Wohlfahrtsstaaten die Kreise der Berechtigten auf unterschiedliche Weise
+definieren, führt dies zu unterschiedlichen Mustern in der öffentlichen
+Unterstützung für den Sozialstaat (Alber 1984; Svallfors 1997). Die univer-
+salistischen Sozialstaaten der skandinavischen Länder beispielsweise basieren
+historisch auf dem Prinzip der umfassenden Bürger- oder Volksversicherung,
+d. h. sozialstaatliche Leistungen werden wenig bis gar nicht nach unter-
+schiedlichen Bezugsgruppen differenziert. Im Gegensatz dazu weisen konti-
+nentaleuropäische – oder im Sinne von Esping-Andersen (1990) konserva-
+tive – Sozialstaaten historisch ein hohes Maß an Stratifizierung und
+Differenzierung auf: Der Versichertenkreis von Sozialversicherungen umfasst
+
+ 47
+## S9
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 48
+
+nicht die gesamte Bevölkerung, sondern Sozialversicherungen werden nach
+unterschiedlichen Gruppen funktional und in Abhängigkeit vom Erwerbs-
+status auf dem Arbeitsmarkt ausdifferenziert (z. B. getrennte Rentenversiche-
+rungen für Arbeiter, Beamte, Landwirte, Bergarbeiter …).
+ In diesem Sinne hat auch die institutionelle Ausgestaltung von Bildungs-
+systemen eine Auswirkung auf die Machtstellung unterschiedlicher Interes-
+sengruppen, deren Einfluss wiederum dazu beiträgt, dass die bestehende
+institutionelle Ordnung nicht grundsätzlich in Frage gestellt wird. Ein Bei-
+spiel dafür, wie sich dies konkret äußert, ist die Organisation von Lehrerin-
+nen und Lehrern in unterschiedlichen Verbänden und/oder Gewerkschaften.
+In Schweden, das die integrierte Gesamtschule auf Primar- und Sekundar-
+schulniveau in den 1960er- und 1970er-Jahren einführte, sind Lehrkräfte in
+einer umfassenden Gewerkschaft organisiert, dem »Lärarförbundet«, die die
+Interessen der gesamten Lehrerschaft vertritt. Im Unterschied dazu gibt es in
+Deutschland unterschiedliche Berufsverbände für Lehrerinnen und Lehrer,
+die die Vielfalt der Bildungswege im gegliederten Schulsystem widerspiegeln.
+So ist im »Deutschen Philologenverband« die Gymnasiallehrerschaft organi-
+siert, während der »Bundesverband der Lehrerinnen und Lehrer an berufli-
+chen Schulen« die Interessen der Berufsschullehrkräfte vertritt. Der Philolo-
+genverband setzt sich demnach stark für den Erhalt des Gymnasiums als
+eigenständige Schulform, also für den Fortbestand des gegliederten Sekun-
+darschulsystems, ein. Dieses Beispiel zeigt, dass institutionelles Erbe über
+den Einfluss organisierter Interessen die Wahrscheinlichkeit von grundlegen-
+dem Wandel mindert.
+
+Parteipolitik und Machtressourcen
+Neben sozioökonomischen und institutionellen Faktoren spielen Parteipoli-
+tik und der Einfluss organisierter Interessen eine wichtige Rolle bei der
+Erklärung von bildungspolitischem Output (Ansell 2008a, 2008b, 2010;
+Busemeyer 2006a, b, 2007, 2008a, 2009d; Boix 1997, 1998; Castles 1989,
+1998; Gingrich 2011; Jensen 2011; Nikolai 2007; Rauh et al. 2011; Schmidt
+2002, 2007a, b; Wolf 2006). Wie in Kapitel 2 bereits kurz erläutert, ist die
+zentrale These der sogenannten Parteiendifferenztheorie, dass die parteipoli-
+tische Zusammensetzung von Regierungen einen systematischen Einfluss auf
+den Policy-Output hat (Schmidt 1996). Linke Parteien, so die Erwartung,
+vertreten dabei tendenziell die Interessen der unteren Einkommensschichten
+und neigen demzufolge zu einem Ausbau des Sozialstaates und des öffentli-
+chen Sektors im Allgemeinen, während sich rechte bzw. bürgerliche Parteien
+für die Interessen der oberen Einkommensschichten stark machen und daher
+zu marktorientierter Politik tendieren. Die ursprüngliche Parteiendifferenz-
+these ist im Laufe der Jahre in verschiedener Form erweitert und modifiziert
+
+48
+## S10
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 49
+
+worden; zum Beispiel haben Van Kersbergen (1995) und vor ihm schon
+Wilensky (1981) darauf hingewiesen, dass die Sozialpolitik von christdemo-
+kratischen Parteien sich grundlegend sowohl von den Ansätzen sozialdemo-
+kratischer als auch denen konservativ-liberaler Parteien unterscheidet.
+Außerdem hat die Forschung zum Einfluss von parteipolitischen Faktoren
+konstatiert, dass die Erklärungskraft dieser Variablen im Zeitverlauf abnimmt
+(Kittel/Obinger 2003; Kwon/Pontusson 2010), was mit den zunehmenden
+Zwängen der fortschreitenden Globalisierung oder Effekten des Politikerbes
+erklärt werden könnte.
+ Die Anwendung der Parteiendifferenzthese auf den Fall Bildungspolitik
+ist komplexer, als es auf den ersten Blick erscheinen mag. Auf der einen Seite
+steht das Argument, dass im Fall der Bildungspolitik ähnlich wie bei der
+Sozialpolitik im Allgemeinen eine stärkere Beteiligung von linken Parteien
+an der Regierung mit einem Anstieg der (öffentlichen) Bildungsausgaben
+einhergehen müsste (vgl. Busemeyer 2007, 2009d; Castles 1989, 1998;
+Schmidt 2007a, b). Neben den Beiträgen von Castles (1989, 1998) spielen
+hier vor allem die Arbeiten von Boix (1997, 1998) eine zentrale Rolle. Boix
+argumentiert, dass sozialdemokratische Parteien in Zeiten der Globalisierung
+nicht mehr die klassischen Instrumente der keynesianischen Wirtschafts-
+und Sozialpolitik bemühen können und daher, statt Sozialtransfersysteme
+auszubauen, vermehrt auf Bildungsinvestitionen setzen. Allgemeiner gespro-
+chen ließe sich argumentieren, dass sozialdemokratische Parteien deswegen
+ein Interesse an der Ausweitung von Bildungsinvestitionen haben, weil diese
+dazu beitragen, den Zugang zu den höheren Niveaus des Bildungssystems für
+die Angehörigen der unteren Einkommensgruppen auszuweiten, zum Bei-
+spiel durch die Finanzierung von Stipendienprogrammen oder die Schaffung
+zusätzlicher Studienplätze.
+ Auf der anderen Seite könnte der Zusammenhang zwischen parteipoliti-
+schen Faktoren und Policy-Output im Fall der Bildungsausgaben weniger
+stark ausgeprägt sein als im Fall anderer Sozialpolitiken. Ansell (2008b, 2010;
+vgl. auch Jensen 2011 sowie Wilensky 1975: 3) argumentiert, dass Bildungs-
+investitionen unter bestimmten Umständen eine weniger starke Umvertei-
+lungswirkung haben als andere Sozialpolitiken, nämlich dann, wenn sie den
+Bildungsinteressen der oberen Einkommensschichten zugute kommen. In
+elitären Bildungssystemen, in denen der Zugang zu höheren Bildungsstufen
+stark vom sozioökonomischen Hintergrund der Eltern abhängt, könnten
+somit die oberen Einkommensschichten ein Interesse an steigenden öffentli-
+chen Bildungsinvestitionen aufbringen, wenn diese vor allem in die höheren
+Bildungssektoren fließen, sodass bürgerliche Parteien in elitistischen Syste-
+men die Ausgaben für Hochschulen anheben. Wenn sich der Zugang zu
+höheren Bildungsstufen für Angehörige vormals ausgeschlossener Schichten
+
+ 49
+## S11
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 50
+
+öffnet, ändert sich hingegen die politische Dynamik des Systems, denn nun
+haben auch und gerade die Angehörigen der unteren, vormals ausgeschlosse-
+nen Schichten ein Interesse an der Ausweitung von Bildungsausgaben. Somit
+trägt in dieser Konstellation die Regierungsbeteiligung von Sozialdemokraten
+zu höheren Ausgaben bei.
+ Aus einer empirischen Perspektive kann ein relativ starker Zusammen-
+hang zwischen der parteipolitischen Zusammensetzung der Regierung und
+der Höhe der öffentlichen Bildungsausgaben vor allem dann nachgewiesen
+werden, wenn man sich langfristige und eher historische Zusammenhänge
+statt kurzfristige Auswirkungen von parteipolitischer Regierungspolitik an-
+schaut. Abbildung 3.11 belegt den positiven Zusammenhang zwischen dem
+historischen Kabinettsitzanteil sozialdemokratischer Parteien in der zweiten
+Hälfte des 20. Jahrhunderts (Durchschnittswerte für die Jahre 1945 bis
+2000) und der aktuellen Höhe öffentlicher Bildungsausgaben. Diese Abbil-
+dung zeigt eindrücklich die Erklärungskraft sowohl der Parteiendifferenz-
+these als auch die institutionalistischer Ansätze. Die langfristige Dominanz
+einer bestimmten Parteifamilie – hier die der Sozialdemokraten – in der
+Nachkriegsperiode hat Auswirkungen auf die eingeschlagenen historischen
+Entwicklungspfade. Länder, die lange Zeit von Sozialdemokraten regiert
+wurden – also vor allem die skandinavischen Länder –, weisen auch heute
+noch überdurchschnittlich hohe Bildungsausgaben auf, selbst wenn sie in der
+Zwischenzeit von Regierungen mit anderer parteipolitischer Färbung regiert
+wurden (vgl. ausführlicher Busemeyer 2015). Im Gegensatz dazu sind partei-
+politische Effekte auf die Bildungsausgaben in der jüngeren Phase weniger
+stark ausgeprägt und bestätigen somit die Befunde der einschlägigen For-
+schung (Kittel/Obinger 2003; Kwon/Pontusson 2010). Lediglich im Bereich
+der Ausgaben für Hochschulen finden sich im internationalen Vergleich sig-
+nifikante Zusammenhänge: Busemeyer (2009d) zeigt, dass eine stärkere sozi-
+aldemokratische Regierungsbeteiligung mit höheren öffentlichen Ausgaben
+für Hochschulen sowie einer höheren Studierendenquote einhergeht. Die
+theoretische Begründung für diesen Zusammenhang könnte sein, dass sozi-
+aldemokratische Parteien angesichts der Erosion ihrer traditionellen Wähler-
+schichten in der Arbeiterklasse durch öffentliche Investitionen in Hochschu-
+len neue Wählergruppen in der Mittelschicht ansprechen wollen.
+ Wie in Kapitel 3.1 herausgearbeitet wurde, unterscheiden sich Länder
+jedoch nicht nur hinsichtlich der Höhe von öffentlichen oder privaten Aus-
+gaben, sondern auch hinsichtlich der relativen Verteilung auf öffentliche und
+private Quellen (Wolf 2009; Wolf/Zohlnhöfer 2009). Parteipolitische Fakto-
+ren könnten hier sogar eine besonders starke Erklärungskraft haben, denn die
+Unterscheidung zwischen der privaten und öffentlichen Finanzierung betrifft
+unmittelbar den zentralen Markt-Staat-Konflikt. In der Tat zeigen sich hier
+
+50
+## S12
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 51
+
+ 8
+Öffentliche Bildungsausgaben, % des BIP (2010) Dänemark
+ Norwegen
+ 7
+
+ Belgien
+ Finnland
+ Neuseeland Schweden
+ 6
+ Irland
+ Frankreich UK
+ Österreich
+ Niederlande
+ Kanada Schweiz
+ 5 Portugal
+ USA
+ Spanien
+ Deutschland
+ Australien
+ Italien
+ 4
+ Japan
+
+ 0 20 40 60 80
+ Kabinettsitzanteil sozialdemokratischer Parteien (1945−2002)
+ Quellen: öffentliche Bildungsausgaben als Prozent vom BIP, alle Sektoren, 2010, OECD 2013: 193;
+ Kabinettsitzanteil sozialdemokratischer Parteien, Durchschnitt 1945–2002: Schmidt, Manfred G.
+ (2003): Die parteipolitische Zusammensetzung von Regierungen in OECD-Demokratien,
+ Datensatz, Universität Heidelberg: Institut für Politische Wissenschaft.
+
+ Abbildung 3.11: Zusammenhang zwischen dem historischen Kabinettsitzanteil
+ sozialdemokratischer Parteien und öffentlichen Bildungsausgaben.
+
+ die zu erwartenden Zusammenhänge: Eine Regierungsbeteiligung linker
+ Parteien ist mit einem Fokus auf öffentliche Finanzierungsquellen assoziiert,
+ während eine Beteiligung konservativer oder liberaler Parteien mit höheren
+ privaten Bildungsausgaben einhergeht (vgl. Abbildung 3.12).
+ Eine zusätzliche Herausforderung für die klassische Parteiendifferenz-
+ these ergibt sich durch die Ausweitung der Analyseperspektive von der nati-
+ onalen auf die subnationale Ebene. In fast allen OECD-Ländern spielen
+ Kommunen oder regionale Gebietskörperschaften eine wichtige Rolle in der
+ Bildungspolitik. Daher erscheint es dringend notwendig, die Analysepers-
+ pektive von der Ebene der Nationalstaaten auf die Ebene subnationaler Ein-
+ heiten auszuweiten und die unterschiedlichen Befunde miteinander abzu-
+ gleichen (vgl. Nikolai 2007; Wolf 2006). Hier zeigen sich wieder gemischte
+ Befunde. Wolf (2006) findet Belege dafür, dass im Vergleich der deutschen
+ Bundesländer christdemokratisch regierte Länder mehr für Bildung ausge-
+ ben als sozialdemokratisch regierte Länder, natürlich unter Kontrolle anderer
+ möglicher Erklärungsfaktoren wie wirtschaftlichen Wohlstand. In eine ähn-
+
+ 51
+## S13
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 52
+
+ 100 Norwegen Finnland
+ Dänemark
+ Belgien
+Anteil öffentliche Bildungsausgaben, Schweden
+ Österreich
+ Frankreich Irland
+ 80 Spanien
+ tertiärer Sektor (2010)
+
+ Niederlande
+ Portugal
+ Italien Neuseeland
+ 60
+ Kanada
+
+ Australien
+ 40
+ USA
+ Japan
+
+ UK
+ 20
+ 0 20 40 60 80 100
+ Kabinettsitzanteil konservativer Parteien (1945−2002)
+
+ 100
+ Finnland Dänemark Norwegen
+ Belgien Schweden
+Anteil öffentliche Bildungsausgaben,
+
+ Österreich
+ Irland Frankreich
+ 80 Spanien
+ tertiärer Sektor (2010)
+
+ Niederlande Portugal
+ Italien
+ Neuseeland
+ 60
+ Kanada
+
+ Australien
+ 40
+ USA
+ Japan
+
+ UK
+ 20
+ 0 20 40 60 80
+ Kabinettsitzanteil sozialdemokratischer Parteien (1945−2002)
+ Quellen: öffentlicher Anteil der Bildungsausgaben, tertiärer Sektor, 2010, OECD 2013: 207;
+ Kabinettsitzanteil sozialdemokratischer Parteien, Durchschnitt 1945–2002: Schmidt, Manfred G.
+ (2003): Die parteipolitische Zusammensetzung von Regierungen in OECD-Demokratien,
+ Datensatz, Universität Heidelberg: Institut für Politische Wissenschaft.
+
+ Abbildung 3.12: Zusammenhang zwischen dem historischen Kabinettsitzanteil
+ sozialdemokratischer Parteien und dem öffentlichen Anteil an Bildungsausgaben im
+ tertiären Sektor.
+
+ 52
+## S14
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 53
+
+liche Richtung wie Ansell (2008) weisen die Befunde von Rauh et al. (2011),
+die belegen, dass christdemokratisch regierte Bundesländer relativ betrachtet
+mehr für Hochschulen ausgeben als sozialdemokratisch regierte. Andererseits
+gibt es nach Kauder und Protrafke (2013) einen empirisch eindeutigen Zu-
+sammenhang zwischen der parteipolitischen Zusammensetzung von Länder-
+regierungen und der Wahrscheinlichkeit, dass Studiengebühren erhoben
+werden: In Bundesländern mit von Christdemokraten dominierten Regie-
+rungen wurden in der Zeitperiode der 2000er- Jahre allgemeine Studienge-
+bühren eingeführt, während sozialdemokratisch geführte Länderregierungen
+diese entweder nicht eingeführt oder nach Einführung durch die Vorgänger-
+regierung bald wieder abgeschafft haben. Goerres und Tepe (2013) untersu-
+chen die parteipolitischen Determinanten von kommunalen Gebühren für
+Kindertagesstätten und ähnliche Einrichtungen der frühkindlichen Erzie-
+hung. Sie können zeigen, dass Gebühren in Gemeinden, die von linken Par-
+teien regiert werden, stärker einkommensabhängig sind, d. h. wohlhabende
+Eltern werden in links regierten Gemeinden stärker zur Kasse gebeten. Insge-
+samt kann man diese gemischten Befunde als Beleg dafür betrachten, dass die
+umverteilungspolitische Dimension von Bildungsinvestitionen in der Tat
+komplexer ist als bei anderen Sozialpolitiken.
+ Im Vergleich zur Parteipolitik ist der Einfluss organisierter Interessen auf
+den bildungspolitischen Output weniger gut erforscht. Dies mag daran lie-
+gen, dass Lehrergewerkschaften und -verbände als potenziell einflussreiche
+Akteure in diesem Feld international wenig erforscht sind. So finden sich
+lediglich einzelne Hinweise auf den Einfluss von organisierten Interessen in
+der Bildungspolitik. Wolf (2009) zeigt beispielsweise, dass eine hohe Ge-
+werkschaftsdichte (ein hoher Anteil von Gewerkschaftsmitgliedern unter
+der Arbeitnehmerschaft) mit einem höheren öffentlichen Anteil an Bildungs-
+ausgaben einhergeht. Wie in anderen Bereichen des Sozialstaates auch schei-
+nen somit starke Gewerkschaften die Effekte von Linksparteien zu verstär-
+ken. Im Vergleich zu anderen Gewerkschaften könnten die der Lehrer sogar
+besonders einflussreich sein, denn sie organisieren vornehmlich Beschäftigte
+des öffentlichen Sektors, und in diesem Bereich ist die gewerkschaftliche
+Organisationsdichte tendenziell höher als in der Privatwirtschaft. Die For-
+schung von Dobbins (2014) zeigt jedenfalls, dass die Lehrergewerkschaft in
+Frankreich – einem Land mit einer allgemein niedrigen gewerkschaftlichen
+Organisationsdichte – mächtig genug war, um eine Dezentralisierung des
+Bildungssystems und den damit einhergehenden Machtverlust für die Leh-
+rergewerkschaft zu verhindern.
+ In der Forschung zur Berufsbildungspolitik wird der Einfluss organisier-
+ter Interessen naturgemäß stärker wahrgenommen und diskutiert. Dieser
+Bereich des Bildungssystems ist besonders nah am Arbeitsmarkt, und in Län-
+
+ 53
+## S15
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 54
+
+dern mit betrieblicher oder betriebsnaher Ausbildung sind die Gewerkschaf-
+ten und Arbeitgeberverbände an der Gestaltung von Ausbildungsinhalten
+beteiligt. Da diese Thematik ausführlicher in Kapitel 4.3 behandelt wird,
+wenn es um den Zusammenhang zwischen Bildung und Spielarten des Kapi-
+talismus geht, möchte ich hier lediglich auf einige grundlegende Punkte hin-
+weisen. Der zentrale Konflikt zwischen Arbeitgebern und Gewerkschaften in
+der (Berufs-)Bildungspolitik dreht sich um den Zusammenhang zwischen
+Ausbildungsinhalten und Arbeitsmarktmobilität, was Implikationen für die
+relative Rolle des Staates hat. Gewerkschaften haben ein Interesse daran,
+durch eine breit angelegte Berufsbildung eine möglichst hohe Arbeitsmarkt-
+mobilität für ihre Mitglieder zu sichern (Streeck 1994), denn dann müssen
+sich diese nicht an einen einzelnen Arbeitgeber binden. Arbeitgeber hingegen
+möchten über die Berufsbildung möglichst (firmen-)spezifische Fertigkeiten
+vermitteln, da diese unmittelbar für den Produktionsprozess relevant sind.
+Aus diesem Grund hat die relative Machtverteilung zwischen Arbeitgeber-
+und Arbeitnehmerinteressen einen Einfluss auf die institutionelle Ausgestal-
+tung der Berufsbildung. In Ländern, in denen Gewerkschaften stark sind,
+wie zum Beispiel in Schweden, werden in der beruflichen Bildung stärker
+allgemeine und theoretische Inhalte vermittelt, so dass Absolventen berufli-
+cher Bildungsgänge prinzipiell auch ihre Ausbildung an einer Hochschule
+oder Universität fortsetzen können. Dies mindert die Attraktivität der
+Berufsbildung für die Arbeitgeber, die sich daher weitgehend aus der Berufs-
+bildung zurückziehen (Lundahl 1997; Lundahl et al. 2010). Das gegenteilige
+Beispiel ist das englische Berufsbildungssystem. In den entsprechenden Gre-
+mien dominieren hier die Interessen der Arbeitgeber mit der Folge, dass ein
+hochkomplexes System von National Vocational Qualifications entstanden ist,
+die für sich genommen sehr spezielle Fertigkeiten zertifizieren. Aus diesem
+Grund wird die Berufsbildung für die Jugendlichen unattraktiv, denn sie
+können keine Qualifikationen mit einer breiten Arbeitsmarktrelevanz erwer-
+ben. In Ländern wie Deutschland, in denen die Machtbalance zwischen
+Gewerkschaften und Arbeitgebern ausgeglichener ist, kam es historisch zu
+einem korporatistisch ausgehandelten Kompromiss, so dass die betriebliche
+Ausbildung hier eine Mischung aus breiten und spezifischen Fertigkeiten
+vermittelt, die auf dem Arbeitsmarkt gut nachgefragt werden.
+
+54
+## S16
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 55
+
+ ! Weiterführende Lektüre
+ Busemeyer, M. R. (2006). Der Kampf um knappe Mittel: Die Bestim-
+ mungsfaktoren der öffentlichen, privaten und sektoralen Bildungsaus-
+ gaben im OECD-Länder- Vergleich. Politische Vierteljahresschrift,
+ 47(3), 393–418.
+ Busemeyer, M. R., & Nikolai, R. (2010). Education. In H. Obinger, C.
+ Pierson, F. G. Castles, S. Leibfried & J. Lewis (Eds.), The Oxford
+ Handbook of the Welfare State (pp. 494–508). Oxford, New York:
+ Oxford University Press.
+ Castles, F. G. (1989). Explaining public education expenditure in OECD
+ nations. European Journal of Political Research, 17, 431–448.
+ Wolf, F. (2006). Die Bildungsausgaben der Bundesländer im Vergleich: Wel-
+ che Faktoren erklären ihre beträchtliche Variation? Münster: LIT Verlag.
+ Wolf, F. (2008). Bildungsfinanzierung in Deutschland. Wiesbaden: VS
+ Verlag für Sozialwissenschaften.
+ Wolf, F., & Zohlnhöfer, R. (2009). Investing in Human Capital? The
+ Determinants of Private Education Expenditure in 26 OECD Coun-
+ tries. Journal of European Social Policy, 19(3), 230–244.
+ Schmidt, M. G. (2002). Warum Mittelmaß? Deutschlands Bildungsaus-
+ gaben im internationalen Vergleich. Politische Vierteljahresschrift, 43,
+ 3–19.
+ Schmidt, M. G. (2007). Warum nicht einmal Mittelmaß? Die Finanzie-
+ rung der deutschen Hochschulen im internationalen Vergleich. Gesell-
+ schaft – Wirtschaft – Politik, 56, 465–480.
+
+3.2 Fallbeispiele8
+In Ergänzung zu der eher quantitativen Ausrichtung des vorherigen Kapitels
+möchte ich im Folgenden anhand von drei Fallbeispielen zeigen, wie in der
+historischen Entwicklung von Bildungssystemen die oben erwähnten Wir-
+kungsfaktoren ineinander greifen und miteinander interagieren. Wie eingangs
+erwähnt, liegt der wesentliche Unterschied zwischen qualitativen und quanti-
+tativen Forschungsansätzen darin, dass quantitative Ansätze auf die Identifi-
+zierung von kausalen Effekten über eine Vielzahl von Länderfällen hinweg
+
+8 Die Darstellung der drei betrachteten Fälle basiert in wesentlichen Teilen auf
+ Busemeyer (2015).
+
+ 55

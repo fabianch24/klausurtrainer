@@ -1,0 +1,466 @@
+# Klicpera et al. (2010).pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1SJenSoGQiV1W7dewHMCp3qwDWuq87PPs
+## S1
+|
+
+Christian Klicpera, Alfred Schabmann,
+Barbara Gasteiger-Klicpera
+
+Legasthenie - LRS
+Modelle, Diagnose, Therapie und Förderung
+
+@.>ktualisierte Auflage
+
+Mit 18 Abbildungen und 100 Übungsfragen
+
+EN
+
+G
+
+GAO:
+
+JOSL
+
+Bibliothek der B
+Pädagogischen Hochschule Freiburg Wi
+
+41015208
+
+Ernst Reinhardt Verlag München Basel
+## S2
+Christian Klicpera, Dr. med. Dr. phil. Facharzt für Psychiatrie und Neurologie, war
+
+Professor für Angewandte und Klinische Psychologie am Institut für Psychologie
+der Universität Wien.
+
+Alfred Schabmann, Dipl.-Psych. Dr. phil., ist Professor am Institut für Psychologie
+der Universität Wien.
+
+Barbara Gasteiger-Klicpera, Dipl.-Psych. Dr. phil., ist Professorin für Integra-
+tionspädagogik und Heilpädagogische Psychologie an der Universität Graz.
+
+Bibliografische Information der Deutschen Bibliothek
+
+Die Deutsche Bibliothek verzeichnet diese Publikation in der
+
+Deutschen Nationalbibliografie; detaillierte bibliografische Daten sind
+im Internet über <http://dnb.ddb.de> abrufbar.
+UTB-ISBN 978-3-8252-2472-1
+ISBN 978-3-497-02163-5
+
+©2010 by Ernst Reinhardt, GmbH & Co KG, Verlag, München
+
+Dieses Werk einschließlich seiner Teil
+wertung außerhalb der en;
+liche Zustimmung der E
+
+e ist urheberrechtlich geschützt. Jede Ver-
+gen Grenzen des Urheberrechtsgesetzes ist ohne schrift-
+rnst Reinhardt, GmbH & Co KG, München, unzulässig
+und strafbar. Das gilt insbesondere für Vervielfältigungen, Übersetzungen in andere
+Sprachen, Mikroverfilmungen und die Einspeicherung und Verarbeitung in elek-
+tronischen Systemen.
+
+Einbandgestaltung: Atelier Reichert, Stuttgart
+Satz: Fotosatz Reinhard Amann, Aichstetten
+Druck: Druckerei Pustet, Regensburg
+
+Printed in Germany
+
+ISBN 978-3-8252-2472-1 (UTB-Bestellnummer)
+
+Ernst Reinhardt Verlag,
+
+Kemnatenstr. 46, D-80639 München
+Net: www.reinhardt-verl
+
+lag.de E-Mail: info@reinhardt-verlag.de
+
+Inhalt
+
+Vorwort zur dritten Auflage .... ce eenrene
+Vorwort zur ersten Auflage
+Einleitung ........ een nt
+
+Erster Abschnitt - .
+Der geübte Leser und der geübte Schreiber
+i 2. 23
+1 Die Entwicklung des Lesens und Rechtschreibens
+igkei i herwerbs -
+11 Vorläuferfertigkeiten des Schriftsprache 33
+
+die metalinguistische Bewusstheit .......
+
+1.2 Die Entwicklung des Lesens .. A
+1.2.1 Phasenmodelle der Leseentwick Re In 50
+1.2.2 Das Kompetenzentwicklungsmodel es 1,
+13 Die Entwicklung des Rechtschreibens ı Br Ze “
+1.3.1 Phasenmodelle der Rechtschreibentwel ung .
+1.3.2 Spezielle Voraussetzungen fürkorrekies 0000 4
+Rechtschreiben ......renetttt
+1.4 Der Zusammenhang zwischen Lesen 004000 0
+und Rechtschreiben ..... rn" \
+1.5 Zusammenfassung und abschließende Bemerkung . 3
+zur Entwicklung - Stadien oder Strategien? .. "
+1.6 Übungsfragen .... nennt
+i ... 45
+2 Modellannahmen zum Lesen und Rechtschreiben W
+2.1 Modelle über den Wortleseprozess ... +" 8
+2.1.1 Zwei-Wege-Modelle ..... 000"
+2.1.2 Netzwerkmodelle= Theorien 04 2
+des einfachen Zugangsweges .. +."
+## S3
+28 Erster Abschnitt - Der geübte Leser und der geübte Schreiber
+
+Buchstaben-
+kenntnisse
+
+Buchstabenkenntnisse stehen in einem engen Zusammenhang zu
+verschiedenen Messungen der phonologischen Bewusstheit, vor allem
+Aufgaben zur Silbensegmentierung und Phonemerkennung, und es
+bestehen deutliche Unterschiede im Kenntnisstand bei Kindern
+unterschiedlicher Schulsysteme. Während z.B. bei Worden und
+Boettcher (1990) amerikanische Kinder im Alter von fünf Jahren bei-
+nahe alle Buchstaben mit ihrem Namen benennen konnten, konnten
+es dänische Siebenjährige nur bei ganz wenigen (vier) Buchstaben
+(Lundberg et al. 1988). Ähnlich geringe Buchstabenkenntnisse be-
+richten Wimmer et al. (1991) aus Österreich und Hoien et al. (1995)
+für norwegische Kinder. In der Wiener Längsschnittuntersuchung
+konnten die später durchschnittlichen und guten Leser zu Schulbe-
+ginn ungefähr ein Zehntel der vorgegebenen Buchstaben erkennen,
+die schwachen Leser ca. 6% (Klicpera et al. 1993b).
+
+1.2 Die Entwicklung des Lesens
+
+Kinder entwickeln häufig ein gewisses natürliches Interesse an der
+Schrift. Viele versuchen, die Bedeutung eines geschriebenen Wortes
+an bestimmten globalen Merkmalen, wie beispielsweise Schriftzug
+oder Farbe zu erkennen. Bestimmte Logos oder Markennamen be-
+kannter Produkte können schon lange vor Schuleintritt erkannt wer-
+den. Ändert man jedoch willkürlich diese Attribute, so ist ein „Lesen“
+freilich nicht mehr möglich, Dieses erste Herangehen an die Schrift
+Ist vom eigentlichen Prozess des Lesenlernens abzuheben, der erst
+
+mit der systematischen Einführung in die Schriftsprache, zumeist
+also mit Schuleintritt, beginnt.
+
+1.2.1 Phasenmodelle der Leseentwicklung
+
+Schon relativ früh wurde versucht, das Erlernen des Lesens in unter-
+Scheidbare Stadi
+
+i B
+fi ig als Vorstufen der Leseentwicklung zu interpretieren sind, etwa die
+CS so genannten
+
+i s „linguistischen Ratens“ bei Marsh etal.
+(1981), in der die Kinder vor allem nicht weiter analysierte visuelle
+
+Reize zum „Lesen“ benutzen und schr stark kontextabhängig sind.
+. ‚sondere Beachtung haben allerdings Stadienmodelle gefunden, die
+sich explizit auf Informationsverarbeitungstheorien beziehen. So las-
+
+Die Entwicklung des Lesens 29
+
+sen sich etwa die wesentlichen Phasen in dem Modell von Ehri (1999)
+mit bestimmten Modifikationen unschwer im Rahmen von Zwei-
+Wege-Modellen als sukzessive Verbesserung lexikalischer und nicht-
+lexikalischer Subsysteme interpretieren (Jackson / Coltheart 2001).
+
+Ehri unterscheidet eine voralphabetische Phase, in der die Kinder
+nur einige wenige visuelle Merkmale zum Erkennen von Wörtern
+heranziehen, von drei alphabetischen Phasen. In den alphabetischen
+Phasen werden nacheinander das Wissen um Buchstaben-Laut-Ver-
+bindungen, ein gewisser „Sichtwortschatz“, und der lexikalische Zu-
+gang bzw. die Lesegeschwindigkeit ausgebaut. .
+
+Ein ähnliches Modell, auf das immer wieder in der deutschsprachi-
+gen Leseforschung Bezug genommen wurde, ist jenes von
+(1985). Die Autorin unterscheidet drei Phasen: eine logographisc ec,
+eine alphabetische und eine orthographische Phase. Während Der
+graphischen Stadium Wörter nur aufgrund hervorstechender, globaler
+visueller Merkmale identifiziert werden (z.B. Anfangsbuchstaben),
+wird im alphabetischen Stadium das Wissen um die Zuordnung von
+Buchstaben und Phonemen systematisch beim Erlesen der Wörter
+eingesetzt. Das letzte Stadium des reifen Lesens, das orthographische
+Stadium, ist nach Frith (1985) dadurch gekennzeichnet, dass Kinder
+eine vollständige Repräsentation der Buchstabenfolge aufbauen, in
+der auch die Redundanz in der Orthographie ausgenutzt wird. Dazu
+kommt eine Automatisierung des phonologischen Rekodierens, mit
+einer deutlichen Erhöhung der Lesegeschwindigkeit. j
+
+Wiewohl versucht wurde, Phasenmodelle, wie das von Frith ( 1985),
+auf den deutschen Sprachraum zu übertragen (z.B. Günther 1986) ist
+vor allem die Annahme eines längeren logographischen Stadium
+nicht unbestritten geblieben. Im deutschsprachigen Raum und Mr
+einem lautorientierten Vorgehen der Lehrer dürfte die Leseentwick-
+lung der Kinder durch ein frühzeitiges Erlesen auf Basis der im
+Unterricht vermittelten Kenntnisse über Graphem-Phonem-Koren"
+pondenzen gekennzeichnet sein. Kinder können im Deutschen “ on
+recht früh unbekannte Wörter und selbst Pseudowörter erlesen
+(Klicpera etal. 1993c, d).
+
+1.2.2 Das Kompetenzentwicklungsmodell des Lesens
+Im Folgenden wollen wir ein Entwicklungsmodell vorstellen, das
+
+Forschungsbefunde aus dem deutschen Sprachraum berücksic hie!
+und aus diesem Grund der Entwicklung des Lesens in einer regulä
+
+Modell von Ehri
+
+Modell von Frith
+
+Anwendbarkeit
+der Modelle für das
+Deutsche
+
+Entwicklungs-
+perspektive
+## S4
+30 Erster Abschnitt - Der geübte Leser und der geübte Schreiber
+
+lexikalisches und
+
+nichtlexikalisches
+
+Schriftsprache angemessener erscheint. Das Modell sieht weniger
+eine eindeutige Abfolge bestimmter Entwicklungsphasen vor, son-
+dern orientiert sich an wesentlichen Lesekompetenzen, die im Lauf
+der Entwicklung zu erwerben sind. Wir haben dieses Modell dement-
+sprechend „Kompetenzentwicklungsmodell“ genannt.
+
+Nach dem Modell (Abb. 1.2) kann gemäß den theoretischen Kon-
+zepten zum Leseprozess beim reifen Leser das Worterkennen entweder
+
+Die Entwicklung des Lesens 31
+
+Lesen durch einen direkten Zugriff auf ein so genanntes „mentales Lexikon“
+erfolgen, in dem die Wörter als Ganzes abgespeichert sind, oder aber
+mittels der „phonologischen Rekodierung“. Bei diesem Vorgang wird
+das Wort sequenziell aus der Buchstabenfolge ermittelt. Beim reifen
+Leser müssen beide Zugangswege funktionieren, denn neue, in ihrer
+schriftlichen Form unbekannte Wörter, können nur über die phonolo-
+
+3 | Instruktion
+
+B
+
+3
+
+B =
+
+T
+
+€
+
+id Einschi
+
+Ih
+EN
+® geringe spezifiscor | 5
+Integrati 'Vorläufer- 3
+grauon kompetenzen 5
+&
+
+8 =
+
+€ E
+
+= &
+
+F
+
+8
+
+automatisierte
+und
+konsolidierte
+Integration
+Ppemalssche nicht lexikalisches Lesen parziell enikalischer lexikalisches Lesen v
+Abb. 1.2:
+
+Kompetenzentwicklungsmodell für das Wort-
+erkennen und laute Lesen. Kinder beginnen
+das Lesenlernen mit unterschiedlichen Ein-
+gangsvoraussetzungen. Je nach individuellen
+Leistungsvoraussetzungen und der Art und
+Weise, wie die Instruktion durchgeführt wird
+können sie sich in ihren Fähigkeiten verbessern
+(unterbrochene Linie) oder aber auch hinter
+
+anderen zurückbleiben (punktierte Linie). Die
+einzelnen Teilfertigkeiten des Lesens stehen
+Miteinander in Interaktion und geben jeweils
+eine bestimmte Bandbreite für die mögliche
+Entwicklung eines Kindes in einem bestimm-
+ten Bereich zu einem gegebenen Zeitpunkt
+
+vr ‚doppelt Punktierte bzw. unterbrochene
+inie).
+
+gische Rekodierung erlesen werden. Wörter hingegen, deren Schrei-
+bung von der Aussprache stark abweicht (z.B. Fremdwörter), können
+nur über den lexikalischen Zugriff erlesen werden. Zudem bietet der
+lexikalische Zugriff im Allgemeinen Geschwindigkeitsvorteile.
+
+Im Kompetenzentwicklungsmodell entwickeln sich beide Fertig-
+keiten - die des lexikalischen und die des nichtlexikalischen Lesens -
+in starker Interaktion mit der Leseinstruktion heraus. Der Begriff „In-
+struktion“ bezieht sich in erster Linie auf den Unterricht, beinhaltet
+aber auch zusätzliche Bemühungen wie individuelle Hilfe- und För-
+dermaßnahmen im schulischen Umfeld und auch außerhalb. Was das
+Modell von manchen anderen unterscheidet, ist die explizite Berück-
+sichtigung unterschiedlicher Entwicklungsverläufe in Abhängigkeit
+von den individuellen Lernvoraussetzungen der Schüler und der In-
+struktion. j
+
+Nach dem Modell beginnt die Leseentwicklung in einer Vorstufe,
+die in Anlehnung an Ehri (1999) als „präalphabetische Phase“ bezeich-
+net wird. Im deutschen Sprachraum haben Kinder vor Schuleintritt
+im Allgemeinen nur sehr geringe Kenntnisse über die Schrift, speziell
+sind ihnen zumeist nicht viel mehr als die Buchstaben des eigenen
+Namens bekannt. Trotzdem können — müssen aber nicht — in dieser
+Vorschulzeit Bemühungen auftreten, Wörter aufgrund weniger her-
+vorstechender Merkmale zu „lesen“. Dies kann als rudimentäre „l0g0-
+graphische“ Phase im Sinne von Frith (1985) interpretiert werden.
+
+Allerdings sind schon im Vorschulalter Unterschiede in verschie-
+denen für das Erlernen der Schriftsprache bedeutsamen Kompetenzen
+zu beobachten. Dies betrifft in erster Linie die phonologische Be-
+wusstheit, aber auch andere Kompetenzen wie etwa Gedächtnis und
+visuelle Aufmerksamkeitssteuerung. Diese Fertigkeiten sagen die
+spätere Leseentwicklung auch im deutschen Sprachraum voraus —
+aber, wie im Modell ausgeführt wird, nur unvollständig und nur unter
+bestimmten Bedingungen. . .
+
+Diese Bedingungen sind wie gesagt an den Unterricht bzw. die
+Erstleseinstruktion geknüpft, so dass aus diesem Blickwinkel der kri-
+tische Moment der Zeitpunkt der Einschulung ist. Individuelle Ent-
+wicklungsverläufe können ohne Berücksichtigung dieses Einflusses
+nicht adäquat abgebildet werden. . .
+
+Diese erste „echte“ Phase des Lesenlernens bezeichnen wir als
+„alphabetische Phase mit geringer Integration“, weil die zum Lesen
+notwendigen Kompetenzen erst allmählich herausgebildet werden
+und die verschiedenen Teilprozesse noch nicht zu einem fehlerlos
+funktionierenden Gesamtsystem verknüpft sind. Nach dem Modell
+
+Interaktion mit der
+Leseinstruktion
+
+präalphabetische
+Phase
+
+alphabetische Phase
+mit geringer
+Integration
+## S5
+32 Erster Abschnitt - Der geübte Leser und der geübte Schreiber
+
+logographische
+Phase?
+
+Automatisierung
+des Lesevorgangs
+
+steht bereits ganz am Anfang des Lesenlernens die Aneignung des
+alphabetischen Prinzips und das Erlernen der phonologischen Reko-
+dierung. Die relativ hohe Regelmäßigkeit der Graphem-Phonem-
+Korrespondenzen in der deutschen Sprache hat zur Folge, dass die
+meisten Kinder sich im Grunde von den ersten Anfängen des schuli-
+schen Lesenlernens an auf diese Strategie stützen und auch schon
+bald entsprechende Kompetenzen entwickelt haben. Man sieht dies
+vor allem daran, dass die meisten Kinder schon nach wenigen Wochen
+Unterricht gut in der Lage sind, Pseudowörter, die aus bekannten
+Buchstaben gebildet sind, zu erlesen (Klicpera et al. 1993c, d).
+
+Eine logographische Phase im Sinne von Frith ist im deutschen
+Sprachraum nur bei wenigen Kindern zu beobachten, und sie ist im
+Allgemeinen auch nur von geringer Dauer. Ob eine „logographische“
+Zugangsweise zum Lesen überhaupt auftritt und wie lange Kinder
+sich gegebenenfalls auf diese Strategie stützen, hängt nach dem Mo-
+dell in erster Linie von der Art der Erstleseinstruktion ab. Nur bei
+einigen sehr schwachen Lesern in einem Unterricht, der nur in gerin-
+gerem Ausmaß an der expliziten Instruktion in der Graphem-Phonem-
+Korrespondenz orientiert ist, kann man wenige Wochen nach Schul-
+beginn Merkmale einer logographischen Vorgangsweise feststellen
+(Schabmann et al. 2003).
+
+Allerdings ist das Ausmaß der entsprechenden Kompetenzen vor
+allem vom Leseunterricht abhängig. In einem stark lautorientierten
+Unterricht bildet sich die Fähigkeit zum phonologischen Rekodieren
+bei guten und durchschnittlichen Lesern recht rasch heraus. Dagegen
+haben in einem weniger lautorientierten Unterricht bereits durch-
+
+schnittliche Leser stärkere Probleme bei der Aufgabe, Pseudowörter
+zu lesen (Schabmann et al, 2003). '
+
+Vorläuferfertigkeiten Spielen zu diesem Zeitpunkt eine Rolle, die allerdings
+nicht überschätzt werden sollte. Explizit ist dies im Modell für die phono-
+logische Bewusstheit herausgearbeitet. Demnach erleichtern gute phono-
+logische Fähigkeiten das Lesenlernen ohne Zweifel; allerdings folgt umge-
+kehrt aus Defiziten in diesem Bereich keinesfalls ein Versagen bei der An-
+eignung der Schriftsprache. Hier dürfte von Bedeutung sein, dass viele
+phonologische Kompetenzen erst als Folge des Erstleseunterrichts erwor-
+ben werden. ‚Auch hier sagt das Modell voraus, dass der Einfluss des Lesen-
+lernens auf die phonologische Bewusstheit in einem stark lautorientierten
+
+Unterricht größer ist als in einer eher am itli R
+i f janzheitlichen W -
+tierten Unterrichtsform. 9 ortlesen orien
+
+Die Fähigkeit zum (schnellen) lexikalischen Abruf von Wörtern dürfte
+sich weitgehend gleichzeitig mit dem phonologischen Rekodieren
+
+Die Entwicklung des Rechtschreibens 33
+
+entwickeln. Dies bedeutet nach dem Modell allerdings nur, dass die
+Entwicklung des phonologischen Rekodierens (vor allem seine Auto-
+matisierung) für den beginnenden Aufbau des mentalen Lexikons
+nicht vollends abgeschlossen sein muss. Vielmehr unterstützen gute
+Rekodier- und damit auch gute phonologische Fähigkeiten die Eta-
+blierung des Lexikons. Dazu kommen weitere Voraussetzungen wie
+spezielle Gedächtniskomponenten. .
+
+Schon in der zweiten Klasse sind Unterschiede in den Strategien,
+wie sie in Abhängigkeit von der Instruktion auftreten, bei dem Groß-
+teil der Schüler weitgehend ausgeglichen. Die Entwicklung betrifft
+jetzt in erster Linie die Automatisierung des lexikalischen wie auch
+des nichtlexikalischen Lesezugangs. Die Kinder begehen zunehmend
+weniger Fehler und auch ihre Lesegeschwindigkeit steigert sich.
+
+Dieser Zuwachs an Geschwindigkeit dürfte auch damit zusam-
+menhängen, dass Teilprozesse der Informationsverarbeitung durch
+günstigere „Bündelung“ von Einheiten beschleunigt werden (partiell
+lexikalisches Lesen). So kann etwa als Fortführung des buchstaben-
+weisen Rekodierens der Verarbeitungsprozess auf Basis größerer
+schriftsprachlicher Strukturen, also z.B. häufig vorkommender Buch-
+stabencluster, vor sich gehen. Auch die interne „Entscheidung‘ ,
+welche der beiden Strategien des Lesens für ein gegebenes Wort die
+bessere ist, wird automatisiert, und die beiden Prozesse treten zuneh-
+mend stärker in Interaktion. Diese letzte Phase, die etwas länger an-
+dauert, markiert den Übergang in ein letztes Stadium der automatı-
+sierten und konsolidierten Integration aller beteiligten Verarbeitungs-
+Prozesse.
+
+1.3 Die Entwicklung des Rechtschreibens
+
+Die Anfänge des Schreibens beginnen bei Kindern in schriftsprach-
+lichen Gesellschaften im Allgemeinen nicht mit dem Eintritt in die
+Grundschule. Vielmehr können - ähnlich wie beim Lesen - bestimmte
+Vorstufen des Schreibens beobachtet werden (Treiman 19982). Ent-
+sprechend der Entwicklung der metalinguistischen Bewusstheit unter-
+scheiden sich die „Schriftzeichen“ älterer Vorschulkinder von anderen
+graphischen Repräsentationen. Sie sind beispielsweise meist kleiner
+als Zeichnungen und setzen sich aus einer Reihe von aneinander ge
+reihten Strichen oder Symbolen zusammen. Dieses „Schreiben he
+allerdings noch nicht der Kommunikation. Kinder glauben eher, die
+geschriebene Form von Wörtern (die meist Gegenstände bezeichnen)
+
+alphabetische
+Phase mit voller
+Integration
+
+kindliche
+„Schriftzeichen”

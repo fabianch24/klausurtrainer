@@ -1,0 +1,1311 @@
+# Busemeyer (2015) – Bildungspolitik im internationalen Vergleich, S. 93-121.pdf
+Pfad: Claude/Literatur/BW-A Sb2
+Id: 1aUy49IZNnAR6cxyT6mz6jJ3n8o1nRttq
+## S1
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 93
+
+ Busemeyer, M. B. (2015). Bildungspolitik im internationalen Vergleich. utb. UVK
+ Verlagsgesellschaft doi.org/10.36198/9783838544090
+
+4 Bildung und wohlfahrtsstaatliche
+ Politik
+
+4.1 Bildungswelten und Wohlfahrtsregime
+In diesem Kapitel möchte ich ausführlicher auf den Zusammenhang zwi-
+schen Bildungspolitik und anderen Teilbereichen des Wohlfahrtsstaates ein-
+gehen. Diese Frage basiert auf einem Argument von Harold Wilensky aus
+dem Jahr 1975 (Wilensky 1975: 3). Wilensky stellt hier die These auf, dass
+Bildung sich fundamental von anderen Sozialpolitiken unterscheide, da sie
+im Gegensatz zu diesen nicht auf die Verminderung von absoluter Ungleich-
+heit ziele (equality of outcomes), sondern auf die Herstellung von Chancenge-
+rechtigkeit (equality of opportunities). Neuere Forschung zeigt jedoch, dass es
+eine Vielzahl von politischen und institutionellen Verbindungen zwischen
+Bildungspolitik und anderen Teilbereichen des Sozialstaates gibt. Diese Ver-
+bindungen sind komplexer, als es auf den ersten Blick erscheinen mag, und
+sie unterscheiden sich je nach Länderkontext.
+ Zunächst einmal fällt auf, dass sich Bildungssysteme zu Ländergruppen
+(cluster) zusammenfassen lassen, die eine hohe Ähnlichkeit zu Esping-Ander-
+sens (1990) Drei-Welten-Typologie wohlfahrtsstaatlicher Regime aufweisen
+(Allmendinger/Nikolai 2010; Busemeyer 2015; Busemeyer/Nikolai 2010;
+Hega/Hokenmaier 2002; Iversen/Stephens 2008; West/Nikolai 2013;
+Willemse/de Beer 2012). Abbildung 4.1 versucht, diesen Zusammenhang
+grafisch darzustellen. Die beiden Achsen erfassen dabei – in Anlehnung an
+Esping-Andersen (1990) – die beiden Dimensionen der Stratifizierung und
+(De-) Kommodifizierung.
+
+ Infokasten
+ i Drei Welten des Wohlfahrtskapitalismus
+
+ Esping-Andersen (1990) definiert drei Wohlfahrtsregime, die sich ent-
+ lang der beiden Dimensionen Dekommodifizierung und Stratifizierung
+ unterscheiden. Das Konzept der Dekommodifizierung erfasst die relative
+ Unabhängigkeit des Individuums vom Arbeitsmarkt. Ein geringer Grad
+ an Dekommodifizierung (d. h. das Individuum ist nicht so stark gezwun-
+ gen, seine Arbeitskraft als Ware auf dem Markt anbieten zu müssen) geht
+ dabei mit einem großzügig ausgestalteten Sozialstaat einher. Stratifizie-
+ rung betrifft die Frage, inwiefern der Sozialstaat nicht nur Ungleichheiten
+
+ 93
+## S2
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 94
+
+ abbaut, sondern sie selbst erzeugt, z. B. durch die Privilegierung einzelner
+ Berufsgruppen. Die Regime im Einzelnen:
+ 1. Das sozialdemokratische Regime zeichnet sich durch einen hohen Grad
+ der Dekommodifizierung und einen geringen Grad der Stratifizierung
+ aus. Die weit ausgebauten Sozialstaaten der skandinavischen Länder
+ entsprechen diesem Modell am ehesten. Dieses Modell wird auch als
+ universalistischer Sozialstaat bezeichnet.
+ 2. Das liberale Modell (vor allem in angelsächsischen Ländern zu finden)
+ kombiniert einen geringen Grad der Dekommodifizierung mit einem
+ relativen geringen Grad an institutioneller Stratifizierung. In letzterem
+ Punkt ähneln sie den sozialdemokratischen Regimen. Sie unterschei-
+ den sich aber grundlegend von diesen durch die Tatsache, dass der
+ Sozialstaat als Ganzes weniger weit ausgebaut ist und stärker auf
+ Marktprozessen statt auf staatlicher Versorgung aufbaut.
+ 3. Das konservative oder korporatistische Modell – hier dienen kontinental-
+ europäische Staaten wie Deutschland als Beispiel – ist durch einen
+ mittleren Grad der Dekommodifizierung, aber einen relativ hohen
+ Grad der Stratifizierung gekennzeichnet. Der Zugang zu sozialstaatli-
+ chen Leistungen – insbesondere in den Sozialversicherungen – hängt
+ maßgeblich von der Position des Einzelnen auf dem Arbeitsmarkt ab.
+ Daher sind konservative Wohlfahrtsstaaten insgesamt weniger effektiv
+ in der Reduzierung von sozialer Ungleichheit als sozialdemokratische.
+
+Dekommodifizierung bedeutet im Zusammenhang von Sozialpolitik die
+Lockerung der Abhängigkeit des Individuums vom Arbeitsmarkt. In großzü-
+gigen und stark ausgebauten Sozialstaaten ist die Abhängigkeit des Einzelnen
+vom Arbeitsmarkt weniger ausgeprägt, denn es existiert ein umfassendes
+Netz der sozialen Absicherung. Gleichzeitig herrscht ein hoher Grad an
+Dekommodifizierung, weil Individuen nicht bzw. weniger stark gezwungen
+sind, ihre Arbeitskraft am Markt als Ware (commodity) anzubieten. Umge-
+kehrt ist der Grad der Dekommodifizierung gering, wenn das individuelle
+Wohlergehen stark von Marktprozessen abhängt.
+ Das Konzept der Dekommodifizierung kann – mit Einschränkungen –
+auch auf den Bildungsbereich angewendet werden. Ein offensichtlicher
+Unterschied zu anderen Sozialpolitiken besteht darin, dass der Erwerb von
+Bildung üblicherweise vor dem Eintritt in den Arbeitsmarkt geschieht. In die-
+sem Sinne kann Dekommodifizierung nicht die (Un-)Abhängigkeit des Ein-
+zelnen vom Arbeitsmarkt erfassen, denn bisher hat das Individuum seine
+Arbeitskraft noch nicht am Markt anbieten müssen. Es gibt allerdings, wie
+
+94
+## S3
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 95
+
+wir bereits oben in Kapitel 3.1 gesehen haben, große Unterschiede zwischen
+Ländern hinsichtlich des Ausmaßes privater Beteiligung an der Bildungsfi-
+nanzierung. Somit kann argumentiert werden, dass in den Ländern, in denen
+der private Anteil der Bildungsfinanzierung hoch ist, der Erwerb von Bildung
+stark von Marktprozessen abhängt. Gemäß der Humankapitaltheorie nach
+Gary Becker (1993) gelten Investitionen in die eigene Ausbildung aus dieser
+Perspektive als Ergebnis eines rationalen Abwägens zwischen den zu erwarten-
+den Kosten und dem zusätzlichen Nutzen des Bildungserwerbs. Die gegen-
+sätzliche Perspektive dazu bietet beispielhaft T. H. Marshalls (1964) Konzept
+der sozialen Grundrechte. Für Marshall ist die individuelle Teilhabe an Bil-
+dung ein soziales Bürgerrecht, d. h. es ist kein Investitionsgut, das auf Märk-
+ten gehandelt wird, sondern Baustein eines umfassenden Katalogs von sozia-
+len Grundrechten (social citizenship). Diese Perspektive dominiert – so die
+Überlegung – vor allen Dingen in den Ländern, in denen Bildung aus öffent-
+lichen Quellen finanziert wird. Demgemäß kann der Grad der Dekommodi-
+fizierung von Bildungssystemen vereinfachend durch den Anteil privater Bil-
+dungsausgaben operationalisiert werden (die y-Achse in Abbildung 4.1).
+ Die Dimension der Stratifizierung betrifft nach Esping-Andersen die
+Frage, wie stark sozialstaatliche Institutionen und Politiken zwischen unter-
+schiedlichen Berechtigtengruppen differenzieren und auf diese Weise selbst
+neue Ungleichheiten zwischen »Versorgungsklassen« (Alber 1984) produzie-
+ren statt diese abzubauen. Das Konzept der Stratifizierung ist in der Bil-
+dungsforschung weithin bekannt und betrifft das Ausmaß, in dem Bildungs-
+institutionen bestehende klassenbedingte Ungleichheiten im Zugang zu
+Bildung ausgleichen oder verstärken (vgl. beispielhaft Breen et al. 2009; Pfef-
+fer 2008). Das Ausmaß von Stratifizierung kann auf unterschiedliche Weise
+gemessen und operationalisiert werden, beispielsweise durch die Stärke des
+Zusammenhangs zwischen familiärem Hintergrund und Bildungsleistungen.
+Hierbei muss man allerdings zwischen dem Grad der institutionellen Strati-
+fizierung einerseits und den tatsächlichen Effekten auf der Ebene der Outco-
+mes (Bildungsleistungen und bildungsrelevante Entscheidungen) unterschei-
+den, wenngleich natürlich ein gewisser Zusammenhang zwischen den beiden
+besteht: Ein vergleichsweise sicherer Befund dieser Forschung ist, dass geglie-
+derte Schulsysteme, in denen eine frühe Aufteilung von Schülerinnen und
+Schülern auf unterschiedliche Bildungswege erfolgt, mit einer höheren Maß
+an Bildungsungleichheit auf der Outcome-Ebene einhergeht (Hanushek/
+Wößmann 2006; Pfeffer 2008). Wenn verschiedene Bildungswege für unter-
+schiedliche Gruppen von Schülerinnen und Schülern existieren, ist dies ein
+klarer Indikator für institutionelle Stratifizierung, die sich häufig ebenfalls in
+einer klaren Spaltung zwischen beruflicher und akademischer Bildung nie-
+derschlägt (Powell/Solga 2011). Der Indikator für Stratifizierung, der in
+
+ 95
+## S4
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 96
+
+Abbildung 4.1 auf der x-Achse abgetragen ist, erfasst diesen Aspekt, indem er
+den Unterschied zwischen einem Jugendlichen mit einem starken und einem
+Jugendlichen mit einem schwachen sozioökonomischen Familienhinter-
+grund hinsichtlich ihrer Erwartungen, erfolgreich ein Hochschulstudium
+abzuschließen, angibt (OECD 2007: 87). Hohe Werte dieses Indikators zei-
+gen demnach an, dass Jugendliche mit einem starken sozialen Hintergrund
+sehr viel eher erwarten, erfolgreich ein Hochschulstudium meistern zu kön-
+nen als Jugendliche aus bildungsfernen Schichten.
+ Abbildung 4.1 zeigt im Wesentlichen die Existenz von drei Länder-
+clustern, die sich auch in aufwändigeren Cluster-Analysen bestätigen lassen
+(Busemeyer/Nikolai 2010; Busemeyer 2015; mit leichten Abweichungen:
+West/Nikolai 2013). Die angelsächsischen Länder plus Japan bilden eine rela-
+tiv homogene Gruppe, die ein hohes Maß an privater Bildungsfinanzierung
+mit einem geringen Maß an institutioneller Stratifizierung kombiniert. Diese
+Gruppe korrespondiert gut mit derjenigen der liberalen Wohlfahrtsstaaten in
+Esping-Andersens Drei-Welten-Typologie. In diesen Ländern spielen private
+Bildungsausgaben, hauptsächlich in Form von Studiengebühren, eine starke
+Rolle. Dementsprechend ist auch die Steuerung und Governance von Hoch-
+schulen stark am Marktmodell ausgerichtet (siehe unten, Kapitel 5.2), d. h.
+Universitäten stehen miteinander in einem starken Wettbewerb um gute
+Studierende und Forschungspersonal. Das Ausmaß institutioneller Stratifi-
+zierung ist allerdings gering ausgeprägt: In angelsächsischen Ländern sowie
+in Japan dominiert im Sekundarschulbereich das Modell der integrierten
+Gesamtschule (z. B. die high schools in den USA oder die comprehensive secon-
+dary schools in Großbritannien), wenngleich in allen Ländern in mehr oder
+weniger starkem Ausmaß ein unabhängiger Privatschulsektor neben dem
+öffentlichen existiert. Analog zur Existenz der Gesamtschulen auf Sekundar-
+schulniveau ist der Zugang zum Hochschulsektor vergleichsweise offen, das
+heißt der familiäre Hintergrund spielt eine geringere Rolle hinsichtlich der
+Aussichten, ein Studium abzuschließen, als in kontinentaleuropäischen Län-
+dern. Es gibt allerdings große Qualitätsunterschiede zwischen Bildungsinsti-
+tutionen innerhalb des Hochschulsektors (Allmendinger 1989), und beim
+Zugang zu den selektiven Universitäten liegt die Vermutung nahe, dass der
+soziale Hintergrund wieder wichtiger wird.
+ Kontinentaleuropäische Staaten wie Deutschland, Österreich, die Schweiz
+und Belgien bilden eine zweite Gruppe. Griechenland steht in Abbildung 4.1
+dieser Gruppe ebenfalls sehr nahe, unterscheidet sich bei näherer Betrach-
+tung doch klar von den anderen. Die genannten kontinentaleuropäischen
+Staaten entsprechen Esping-Andersens (1990) konservativer Welt der Wohl-
+fahrtsstaatlichkeit. Sie zeichnen sich durch ein mittleres bis geringes Maß an
+Dekommodifizierung, aber ein hohes Maß an Stratifizierung aus. Beides
+
+96
+## S5
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 97
+
+ 30
+ USA
+Privater Anteil Bildungsausgaben, alle Sektoren Japan
+ Australien
+
+ Kanada
+ 20
+ Neuseeland
+ UK Deutschland
+
+ Spanien
+
+ 10 Niederlande Griechenland
+ Frankreich Schweiz
+ Irland Italien Österreich
+ Belgien
+ Dänemark
+ Portugal
+ Finnland Schweden Norwegen
+ 0
+ 1.5 2 2.5 3 3.5
+ Stratifizierung im Bildungssystem
+ Quelle: Privater Anteil an Bildungsausgaben, alle Sektoren, Durchschnitt 1997–2008, eigene
+ Berechnungen auf der Grundlage von OECD Education Statistics Database, stats.oecd.org;
+ Stratifizierung im Bildungssystem: Indikator aus OECD 2007: 87.
+
+ Abbildung 4.1: Bildungswelten im internationalen Vergleich.
+
+ hängt mit der hohe Bedeutung der beruflichen Bildung als Alternative zum
+ Hochschulstudium zusammen. In Deutschland und in der Schweiz domi-
+ niert die betriebliche Ausbildung, während schulische Formen der Ausbil-
+ dung in Belgien stark ausgebaut sind. In Österreich ist die betriebliche
+ Ausbildung ebenfalls sehr bedeutsam, aber schulische Berufsausbildung ist
+ beliebter als in Deutschland oder der Schweiz (Ebner/Nikolai 2010). Ent-
+ scheidend ist, dass berufliche Bildungswege im Unterschied zu skandinavi-
+ schen Ländern in der Regel nicht oder nur unter bestimmten Bedingungen
+ die Option des Wechsels zum Hochschulstudium vorsehen. Diese starke
+ Abschottung zwischen beruflicher und universitärer Bildung erklärt das hohe
+ Maß an Stratifizierung (Baethge 2006; Powell/Solga 2011).
+ Eine letzte, recht heterogene Gruppe wird von den skandinavischen und
+ einigen südeuropäischen Ländern gebildet. Die Bildungssysteme südeuropä-
+ ischer Länder weisen einige Besonderheiten auf und könnten bei genauerer
+ Betrachtung ein eigenständiges Cluster bilden (Allmendinger/Leibfried
+ 2003; West/Nikolai 2013). Daher möchte ich mich im Folgenden zunächst
+ auf Skandinavien konzentrieren. Die institutionelle Ausgestaltung der Bil-
+ dungssysteme in diesen Ländern zeigt deutliche Parallelen zum Modell des
+ sozialdemokratischen bzw. universalistischen Wohlfahrtsstaats (Esping-
+
+ 97
+## S6
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 98
+
+Andersen 1990). Die starke Dominanz des Staates geht mit einem geringen
+privaten Anteil in der Bildungsfinanzierung einher. Die skandinavischen
+Länder zeichnen sich außerdem durch ein besonders niedriges Maß an Stra-
+tifizierung aus. Obwohl berufliche Bildungsgänge auf dem Sekundarschulni-
+veau eine wichtige Rolle spielen (siehe oben, Kapitel 3.1), scheinen sich die
+Bildungserwartungen zwischen Jugendlichen mit einem starken und einem
+schwachen sozialen Hintergrund weniger stark zu unterscheiden als in ande-
+ren Ländern. Dies liegt daran, dass berufliche Bildungsgänge auch prinzipiell
+zum Hochschulstudium berechtigen und auf diese Weise Bildungsmobilität
+fördern. Allerdings, so muss einschränkend ergänzt werden, könnte der fami-
+liäre Hintergrund eine nicht unerhebliche Rolle bei der Wahl des Studien-
+fachs spielen.
+ Frankreich, die Niederlande und Dänemark lassen sich – wie auch in der
+Sozialpolitikforschung – als hybride Fälle eingestufen, die Elemente unter-
+schiedlicher Regimetypen kombinieren. Das französische Bildungssystem
+ist stark zentralistisch, der Staat spielt die entscheidende Rolle in der Finan-
+zierung und Bereitstellung von Bildung. Eine Ähnlichkeit zu liberalen Sys-
+temen besteht in dem hohen Ausmaß an Stratifizierung innerhalb des Uni-
+versitätssystems, d. h. der Unterscheidung zwischen den grand écoles und
+regulären Universitäten. Sozialdemokratische Systemelemente zeigen sich in
+dem starken Ausbau der frühkindlichen Erziehung. Die Niederlande und
+Dänemark können als Hybride zwischen dem skandinavischen und dem
+kontinentaleuropäischen Modell betrachtet werden, im Fall der Niederlande
+mit Anklängen an das liberale Modell. In beiden Ländern, vor allem aber in
+Dänemark, ist die betriebliche Berufsbildung stark ausgebaut, ohne dass dies
+jedoch mit einem hohen Maß an Stratifizierung einhergehen würde. Dies
+liegt daran, dass berufliche Bildungsgänge in diesen Ländern besser in das
+allgemeine Sekundarschulwesen integriert sind als in den anderen kontinen-
+taleuropäischen Ländern.
+ Wie eingangs erwähnt, gibt es nicht nur offensichtliche Parallelen in der
+institutionellen Ausgestaltung von Bildungssystemen und Sozialstaaten, son-
+dern auch regime-spezifische Besonderheiten hinsichtlich der Frage, wie das
+Verhältnis zwischen Bildungs- und Sozialpolitik politisch-normativ verstan-
+den wird (vgl. Allmendinger/Leibfried 2003; Allmendinger/Nikolai 2010).
+In liberalen Bildungssystemen kann man Bildungsinvestitionen als funktio-
+nales Äquivalent zu sozialstaatlicher Absicherung betrachten (»Bildung statt
+Sozialpolitik«). Die Förderung von Aufstieg durch Bildung entspricht den
+Grundprinzipien liberaler Ideologie, die individuelle Eigeninitiative im
+Sinne des meritokratischen Prinzips belohnen möchte. Staatlich induzierte
+Umverteilungspolitik widerspricht diesem Prinzip, denn individuelle Eigen-
+initiative wird dem kollektiven Bedürfnis nach Umverteilung untergeordnet.
+
+98
+## S7
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 99
+
+Es gibt viele Beispiele dafür, wie in angelsächsischen Ländern die Förderung
+von Bildungschancen explizit unter sozialpolitischen Gesichtspunkten statt-
+fand: Die groß angelegten Programme zur Bekämpfung der Jugendarbeitslo-
+sigkeit im Großbritannien der 1980er-Jahre hatten eine klare sozialpolitische
+Motivation. Ein anderes Beispiel wäre der Ausbau von Stipendienprogram-
+men und Bildungskrediten durch die US-amerikanische Regierung (Garritz-
+mann 2014). Entscheidend hierbei ist, dass die Förderung von Bildungs-
+chancen als präventive Investitionen zur Vermeidung von Arbeitsmarktrisiken
+Vorfahrt vor dem Ausbau des umverteilenden Sozialstaates erhält.
+ In sozialdemokratischen Bildungsregimen hingegen wird eine enge Ver-
+bindung zwischen Bildung und den anderen Bereichen des Sozialstaates
+gesehen (»Bildung und Sozialpolitik«). Gemäß dem Modell des social citizen-
+ship nach Marshall (1964) wird Bildung als integraler Bestandsteil eines
+umfassenden nordischen Wohlfahrtsmodells betrachtet (Arnesen & Lundahl
+2006), in dem der Staat als zentraler Akteur eine aktive Rolle sowohl bei der
+Herstellung von Chancengerechtigkeit als auch beim Ausgleich von sozialen
+Ungleichheiten spielt.
+ Der kontinentaleuropäische Regimetyp hingegen ist durch eine starke
+politische und institutionelle Trennung zwischen Bildungspolitik und ande-
+ren Bereichen des Sozialstaates gekennzeichnet. Diese institutionelle Tren-
+nung zwischen Bildung und Sozialpolitik zeigt sich besonders im Bereich der
+Arbeitsmarktpolitik und der beruflichen Bildung. In Deutschland sind die
+Länder für bildungspolitische Fragen zuständig, während die Bundesagen-
+tur für Arbeit als Bundesbehörde für Arbeitsmarktpolitik verantwortlich ist
+(vgl. Busemeyer 2009e). Die institutionelle Trennung zwischen Bildung und
+anderen Formen der Sozialpolitik hat auch dazu beigetragen, dass Bildungs-
+ausgaben bei Verteilungskonflikten eher gekürzt werden (Schmidt 2007b).
+Es ist jedenfalls auffallend, dass kontinentaleuropäische Sozialversicherungs-
+staaten zwar relativ viel für Sozialtransferleistungen ausgeben, aber wenig in
+Bildung investieren.
+
+ ! Weiterführende Lektüre
+ Allmendinger, J., & Leibfried, S. (2003). Education and the welfare state:
+ Germany’s poverty and plenty and the many worlds of ›competence
+ distribution‹ in the EC and the OECD. Journal of European Social
+ Policy, 13(1), 63–81.
+ Allmendinger, J., & Nikolai, R. (2010). Bildungs- und Sozialpolitik: Die
+ zwei Seiten des Sozialstaats im internationalen Vergleich. Soziale Welt,
+ 61(2), 105–119.
+
+ 99
+## S8
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 100
+
+ Busemeyer, M. R., & Nikolai, R. (2010). Education. In H. Obinger, C.
+ Pierson, F. G. Castles, S. Leibfried & J. Lewis (Eds.), The Oxford
+ Handbook of the Welfare State (pp. 494–508). Oxford, New York:
+ Oxford University Press.
+ Hega, G. M., & Hokenmaier, K. G. (2002). The Welfare State and Edu-
+ cation: A Comparison of Social and Educational Policy in Advanced
+ Industrial Societies. German Policy Studies, 2(1), 143–173.
+ Heidenheimer, A. J. (1981). Education and Social Security Entitlements
+ in Europe and America. In P. Flora & A. J. Heidenheimer (Eds.), The
+ Development of Welfare States in Europe and America (pp. 269–304).
+ New Brunswick, London: Transaction Books.
+ West, A., & Nikolai, R. (2013). Welfare regimes and education regimes:
+ Equality of opportunity and expenditure in the EU (and US). Journal
+ of Social Policy, 42(3), 469–493.
+
+4.2 Bildung und soziale Ungleichheit:
+ Effekte von Bildungspolitik auf Outcomes
+Welche Zusammenhänge lassen sich zwischen Bildungsinstitutionen und
+sozialer Ungleichheit beobachten? Hier möchte ich zunächst den Begriff der
+sozialen Ungleichheit etwas genauer fassen. Wenn in bildungssoziologischen
+Studien von Ungleichheit die Rede ist, bezieht sich dies vor allen Dingen auf
+Ungleichheiten im Zugang zu verschiedenen Bildungsstufen (vgl. z. B. All-
+mendinger 1989; Blossfeld/Shavit 1993; Breen et al. 2009; Müller/Shavit
+1998; Pfeffer 2008). Ein weithin bekannter Befund dieser Studien ist, dass
+Kinder aus Elternhäusern mit einem hohen Bildungsstand und/oder einem
+hohen Einkommen mit einer höheren Wahrscheinlichkeit ein Studium auf-
+nehmen als Kinder als bildungsfernen und sozial schwachen Familien.
+ Mit Boudon (1974) kann man weiter zwischen primären und sekundären
+Herkunftseffekten unterscheiden. Primäre Herkunftseffekte entstehen da-
+durch, dass Kinder aus bildungsnahen und wohlhabenden Familien im Rah-
+men ihrer Erziehung ihre intellektuellen Fähigkeiten besser entwickeln und
+entfalten können und aus diesem Grund im Durchschnitt höhere Bildungs-
+leistungen erbringen als Kinder aus sozial schwachen Familien. Sekundäre
+Herkunftseffekte sind im Gegensatz dazu jene Effekte des familiären Hinter-
+grunds, die unter Berücksichtigung unterschiedlicher Bildungsleistungen
+weiter nachweisbar sind. Um es mit einem Beispiel zu verdeutlichen: Die drei
+Kinder Anton, Bettina und Christian besuchen die gleiche Klasse. Anton
+
+100
+## S9
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 101
+
+stammt aus einer wohlhabenden Familie und erzielt durchweg gute Noten.
+Bettina hat ebenfalls gute Noten, kommt aber aus einer sozial schwachen
+Familie. Christian ist ebenfalls in schwierigen Verhältnissen aufgewachsen
+und schreibt schlechte Noten. Primäre Herkunftseffekte bezeichnen die
+Unterschiede in den Bildungsleistungen zwischen Anton und Christian.
+Sekundäre Herkunftseffekte erfassen die Unterschiede zwischen Anton und
+Bettina, wenn Bettina sich gegen den Besuch eines Gymnasiums und für die
+Realschule entscheidet und Anton auf das Gymnasium geht, obwohl ihr
+Notendurchschnitt genau gleich ist.
+ Im internationalen Vergleich gibt es natürlich beträchtliche Unterschiede
+hinsichtlich des Ausmaßes der Bildungsungleichheit. Ein relativ gesicherter
+Befund der Forschung in diesem Bereich ist, dass die institutionelle Ausge-
+staltung von Bildungssystemen einen wesentlichen Einfluss auf Bildungsun-
+gleichheit hat (Allmendinger 1989; Pfeffer 2008). Gegliederte Schulsysteme
+wie das deutsche gehen dabei tendenziell mit einem höheren Maß an Bil-
+dungsungleichheit einher als Gesamtschulmodelle, denn in diesen Systemen
+gibt es mehr kritische Entscheidungspunkte im Verlauf von Bildungskarrie-
+ren, an denen sekundäre Herkunftseffekt wirksam werden können. Die For-
+schung hat außerdem nachgewiesen, dass Bildungsungleichheiten sehr per-
+sistent und damit bestenfalls langfristig zu beseitigen sind (Blossfeld/Shavit
+1993; Breen et al. 2009).
+ Ungleichheit ist jedoch ein komplexes Phänomen mit verschiedenen
+Dimensionen. Neben Ungleichheiten im Zugang zu unterschiedlichen Bil-
+dungsstufen kann noch eine zweite Dimension identifiziert werden, die vor
+allem aus der Perspektive der vergleichenden Wohlfahrtsstaatenforschung
+eine zentrale Rolle spielt: sozioökonomische Ungleichheiten, d. h. Ungleich-
+heiten in Verteilung von Arbeitsmarkteinkommen und Vermögen. In Abbil-
+dung 4.2 ist auf der x-Achse der gleiche Indikator für Bildungsungleichheit
+abgetragen, der schon oben verwendet wurde. Die y-Achse ist ein einfaches
+Maß, das die Ungleichheit von Einkommen auf dem Arbeitsmarkt vor
+Steuern und Sozialtransfers misst: das Verhältnis zwischen dem Einkom-
+men eines Individuums auf der 9. Dezile in der Einkommensverteilung
+zum Einkommen eines Individuums auf der 1. Dezile. Bei beiden Indikato-
+ren zeigen höhere Werte ein höheres Maß an Bildungs- bzw. Einkommen-
+sungleichheit an.
+ Der zunächst überraschende Befund ist, dass der Zusammenhang zwi-
+schen Bildungsungleichheit und sozioökonomischer Ungleichheit sehr
+schwach ausfällt (vgl. auch Busemeyer 2015: Kapitel 4; Solga 2012, 2014).
+Es ist also keineswegs so, dass ein hohes Maß an Bildungsungleichheit quasi
+automatisch mit einem höheren Maß an sozioökonomischer Ungleichheit
+einhergeht. Vielmehr lassen sich wieder typische Ländercluster identifizieren.
+
+ 101
+## S10
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 102
+
+ 5
+ USA
+
+ Portugal
+
+ 4
+Lohnungleichheit
+
+ Irland
+ Kanada
+ UK
+ Spanien Griechenland
+ Österreich Deutschland
+ Australien
+ 3 Frankreich Japan
+ Niederlande
+ Neuseeland
+ Dänemark Schweiz
+ Finnland Italien Belgien
+ Schweden
+ Norwegen
+ 2
+ 1.5 2 2.5 3 3.5
+ Stratifizierung im Bildungssystem
+ Quelle: Lohnungleichheit: Verhältnis der Löhne (vor Steuern und Transfers) von der 9. zur 1.
+ Dezentile, Durchschnitt 1997–2008, OECD Earnings Inequality Database, stats.oced.org;
+ Stratifizierung im Bildungssystem: Indikator aus OECD 2007: 87.
+
+ Abbildung 4.2: Bildungs- und sozioökonomische Ungleichheit.
+
+ Abgesehen von dem Sonderfall Griechenland gibt es mit Deutschland,
+ Österreich, der Schweiz und Belgien eine Ländergruppe, in denen Bildungs-
+ ungleichheit besonders stark ausgeprägt, das Ausmaß der Einkommensun-
+ gleichheit aber vergleichsweise gering ist. Dieser scheinbare paradoxe Befund
+ lässt sich dadurch erklären, dass junge Menschen aus eher bildungsferneren
+ Schichten über ein ausgebautes berufliches Bildungssystem Zugang zu gut
+ bezahlter Ausbildung und Beschäftigung bekommen, was im Gesamteffekt
+ die Einkommensunterschiede zwischen akademisch und beruflich Gebilde-
+ ten zu einem gewissen Grad nivelliert (Estévez-Abe et al. 2001).
+ Die skandinavischen Länder finden sich in der unteren linken Ecke der
+ Grafik: Sie kombinieren eine niedrige Einkommensungleichheit mit einem
+ geringen Maß an Bildungsungleichheit. Auch in diesen Fällen scheint der
+ soziale Aufstieg über Bildung noch vergleichsweise gut möglich zu sein. Am
+ Beispiel der Fallstudie Schweden (Kapitel 3.2.3) war zu sehen, wie durch
+ berufliche Bildungsgänge mit Anschlussmöglichkeiten an die Hochschulbil-
+ dung auch Jugendlichen aus sozial schwächeren Familien Aufstiegsmöglich-
+ keiten über Bildung eröffnet werden. In diesem Ländercluster finden sich
+ neben den nordischen Ländern aber auch Frankreich, die Niederlande, Neu-
+
+ 102
+## S11
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 103
+
+seeland, Australien, Japan und – überraschenderweise – Italien. Abgesehen
+von Italien und Frankreich verfügen alle diese Länder über ein integriertes
+Sekundarschulsystem, in dem die Trennung zwischen beruflichen und aka-
+demischen Bildungswegen nicht mehr stark ausgeprägt ist. Auch aus diesem
+Grund sind die familiär bedingten Unterschiede in den Erwartungen, ein
+Hochschulstudium zu beenden (unser Indikator für Bildungsungleichheit),
+eher gering.
+ Eine dritte Ländergruppe zeichnet sich durch eine Kombination aus
+überdurchschnittlich hoher Einkommensungleichheit, aber vergleichsweise
+geringer Bildungsungleichheit aus (obere Hälfte von Abbildung 4.2). Der
+paradigmatische Fall für diese Gruppe ist die USA. Die USA waren aus einer
+historischen Perspektive lange Zeit den europäischen Ländern in der Öff-
+nung des Zugangs zum tertiären Bildungssektor weit voraus (Heidenheimer
+1981). Im Sekundarschulbereich haben die USA schon sehr früh das Ge-
+samtschulmodell eingeführt, d. h. Kinder aus unterschiedlichen Schichten
+und mit unterschiedlichen Fähigkeiten wurden gemeinsam beschult. Und
+dennoch weisen die USA im internationalen Vergleich ein besonders hohes
+Maß an Einkommensungleichheit auf.
+ Diese Beispiele zeigen, dass der Zusammenhang zwischen Bildungs- und
+Einkommensungleichheit komplexer ist, als es auf den ersten Blick erschei-
+nen mag. Hierbei kommt es ganz wesentlich auf verschiedene Faktoren an.
+Zum ersten ist die Bildungsfinanzierung zu nennen. Länder mit einem höhe-
+ren privaten Anteil der Bildungsausgaben haben in der Regel auch ein höhe-
+res Maß an Ungleichheit (vgl. Abbildung 4.3). Wie bereits in Kapitel 3.1
+erwähnt wurde, verstecken sich hinter den privaten Bildungsausgaben vor
+allem Studien- oder Schulgebühren, aber auch Subventionen und Spenden
+von privaten Individuen oder Unternehmen an Bildungsinstitutionen.
+ Eine erste mögliche Erklärung für den Zusammenhang zwischen priva-
+ten Bildungsausgaben und hoher sozialer Ungleichheit könnte darin beste-
+hen, dass hohe Studiengebühren junge Leute aus weniger wohlhabenderen
+Schichten von der Teilhabe an höherer Bildung abschrecken und ausgren-
+zen. Wenn nur Studierende aus wohlhabenderen Schichten die Universität
+besuchen, werden soziale Ungleichheiten von einer Generation in die nächste
+vererbt. Daraus folgt, dass das Niveau sozialer Ungleichheit in Ländern mit
+einem starken privaten Bildungsausgabenanteil höher sein sollte als in ande-
+ren Ländern.
+ Es gibt allerdings auch Argumente, die dieser These wiedersprechen.
+Zunächst ist die Auswirkung von Studiengebühren auf die Studienneigung
+nicht ganz unumstritten (vgl. Baier/Helbig 2011). Insbesondere in den Fäl-
+len, in denen die Gebühren nicht übermäßig hoch ausfallen und durch groß-
+zügige Stipendien oder Bildungskredite abgefedert werden, könnte der Ab-
+
+ 103
+## S12
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 104
+
+ 5
+ USA
+
+ Portugal
+
+ 4
+Lohnungleichheit
+
+ Irland
+ Kanada
+ UK
+ Spanien
+ Österreich Griechenland Deutschland
+ Australien
+ 3 Frankreich Japan
+ Niederlande
+ Neuseeland
+ Dänemark
+ Finnland Schweiz
+ Belgien Italien
+ Schweden
+ Norwegen
+ 2
+ 0 10 20 30
+ Privater Anteil Bildungsausgaben, alle Sektoren
+ Quellen: Privater Anteil an Bildungsausgaben, alle Sektoren, Durchschnitt 1997–2008, eigene
+ Berechnungen auf der Grundlage von OECD Education Statistics Database, stats.oecd.org;
+ Lohnungleichheit: Verhältnis der Löhne (vor Steuern und Transfers) von der 9. zur 1. Dezentile,
+ Durchschnitt 1997–2008, OECD Earnings Inequality Database, stats.oced.org.
+
+ Abbildung 4.3: Private Bildungsausgaben und soziale Ungleichheit.
+
+ schreckungseffekt eher gering sein. Jedenfalls lassen sich einige Länderbeispiele
+ finden, in denen die Studierendenquote (der Anteil der Studierenden an
+ einer typischen Alterskohorte) im internationalen Vergleich hoch ist, obwohl
+ hohe Studiengebühren anfallen (z. B. die USA, Japan oder Kanada). Auf der
+ anderen Seite gibt es auch Länder wie Deutschland, in denen keine bzw.
+ kaum Studiengebühren erhoben werden, der Zugang zu Universitäten und
+ Hochschulen jedoch weiterhin relativ beschränkt und ungleich ist.
+ Eine zweite mögliche Erklärung verweist auf den Einfluss von privater
+ Bildungsfinanzierung auf die individuelle Unterstützung von Umverteilung.
+ Busemeyer (2013) zeigt, dass in Ländern mit einem hohen privaten Anteil
+ in der Bildungsfinanzierung die öffentliche Unterstützung für staatliche Um-
+ verteilungspolitik geringer ausgeprägt ist. Darüber hinaus wird in diesen
+ Ländern soziale Ungleichheit auch weniger als Problem gesehen. Wenn die
+ öffentliche Nachfrage nach staatlicher Umverteilungspolitik jedoch gering
+ ist, dann bestehen für politische Akteure auch weniger Anreize, den Sozial-
+ staat entsprechend auszubauen.
+ Aber welche plausiblen Gründe könnte es dafür geben, dass hohe private
+ Bildungsausgaben zu weniger Unterstützung für Umverteilungspolitik füh-
+
+ 104
+## S13
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 105
+
+ren? Hier sind wiederum zwei Erklärungen möglich: die erste betont ratio-
+nal-individualistische Mechanismen, die zweite kulturelle. Aus einer ratio-
+nal-individualistischen Perspektive lässt sich argumentieren, dass Individuen,
+die für ihre Ausbildung signifikante private Kosten auf sich genommen
+haben, in ihrem späteren Erwerbsleben ein starkes Interesse daran haben,
+diese privaten Bildungsinvestitionen durch höhere Bildungsrenditen wieder
+auszugleichen. Wenn jemand mehrere 10.000 Dollar Schulden wegen hoher
+Studiengebühren hat, dann möchte diese Person entsprechend gut verdie-
+nen, um diese Schulden zurückbezahlen zu können. Diese Person hat dann
+auch wenig Interesse daran, dass der Staat durch Steuern ihre Einkommens-
+gewinne zunichte macht.
+ Eine kulturelle Interpretation des Zusammenhangs zwischen privaten
+Bildungsausgaben und Unterstützung für Umverteilung würde stärker die
+Bedeutung von normativen Erwartungen des Einzelnen an den Staat beto-
+nen. Demnach könnte es in den Ländern mit hohen privaten Bildungsaus-
+gaben eine stärkere kulturelle Unterstützung für individualistische Ansätze
+in der Wirtschafts- und Sozialpolitik geben, die die Rolle des Staates sowohl
+in Bildung als auch in der Wirtschaft allgemein kritisch bewerten. Umge-
+kehrt könnte die Akzeptanz eines stärker eingreifenden und umverteilenden
+Sozialstaats in den Ländern höher sein, die kulturell kollektiven Lösungs-
+ansätzen eher zugeneigt sind. Das Bildungssystem selbst könnte eine wich-
+tige Rolle bei der Ausprägung dieser kulturellen Normen und Erwartungen
+spielen, denn Menschen kommen naturgemäß zu einem frühen Zeitpunkt
+ihrer individuellen Bildungs- und Erwerbskarrieren mit dem Bildungswe-
+sen in Kontakt.
+ Neben der Art der Bildungsfinanzierung spielt auch die relative Bedeu-
+tung der beruflichen im Verhältnis zur akademischen Bildung eine wichtige
+Rolle. Abbildung 4.4 belegt einen eindeutig negativen Zusammenhang zwi-
+schen dem Anteil der Schülerinnen und Schüler in beruflichen Bildungs-
+gängen und dem Ausmaß an sozialer Ungleichheit (vgl. auch Busemeyer
+2015: 191 sowie Estévez-Abe et al. 2001: 156), d. h. das Niveau sozialer
+Ungleichheit ist in den Ländern mit ausgebautem Berufsbildungssystem
+niedriger als in den anderen Fällen. Dieser Befund mag zunächst verwun-
+dern, denn ein weit ausgebautes Berufsbildungssystem kann auch dazu füh-
+ren, dass Jugendliche aus eher bildungsfernen Schichten den vermeintlich
+einfacheren Weg über die Berufsbildung wählen, statt an die Universität zu
+gehen (Hillmert/Jacob 2002; Stocké 2007). In diesem Sinne verstärkt ein
+starkes Berufsbildungssystem potenziell die Bildungsungleichheit, denn es
+werden unterschiedliche Bildungswege für unterschiedliche Klassen vordefi-
+niert, was tendenziell zu einer Verstärkung von Klasseneffekten auf Bil-
+dungs- und Berufsentscheidungen beiträgt (Powell/Solga 2011).
+
+ 105
+## S14
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 106
+
+ 5
+
+ Portugal
+
+ 4
+Lohnungleichheit
+
+ Irland
+ Kanada
+ UK
+ Spanien
+ Österreich
+ Griechenland Deutschland
+ Australien
+ 3 Japan Frankreich
+ Niederlande
+
+ Dänemark Schweiz
+ Italien Finnland
+ Belgien
+ Schweden
+ Norwegen
+ 2
+ 0 20 40 60 80
+ Anteil Schüler/−innen in beruflicher Bildung
+ Quelle: Anteil der Schülerinnen und Schüler in beruflichen Bildungsgängen, Durchschnitt
+ 1997–2008, eigene Berechnungen auf der Grundlage von OECD Education Statistics Database,
+ stats.oecd.org; Lohnungleichheit: Verhältnis der Löhne (vor Steuern und Transfers) von der 9. zur
+ 1. Dezentile, Durchschnitt 1997–2008, OECD Earnings Inequality Database, stats.oced.org.
+
+ Abbildung 4.4: Berufliche Bildung und soziale Ungleichheit.
+
+ Der in Abbildung 4.4 dokumentierte Zusammenhang legt allerdings nahe,
+ dass dieser Effekt aus einer erweiterten Perspektive betrachtet, die neben dem
+ Bildungssystem auch den Arbeitsmarkt in den Blick nimmt, weniger ins
+ Gewicht fallen könnte. Der Grund ist, dass ein gut ausgebautes System der
+ beruflichen Bildung für Jugendliche mit schwächeren schulischen Leistungen
+ durchaus Zugangswege zu gut bezahlter und relativ hoch qualifizierter Be-
+ schäftigung eröffnen kann. Dies gilt insbesondere in den Ländern, in denen
+ eine ausgebaute Berufsbildung mit einer koordinierten Lohnpolitik einher-
+ geht, sodass Arbeitnehmer mit beruflichen Fertigkeiten höhere Löhne erzie-
+ len können (vgl. Kapitel 4.3 sowie Busemeyer/Iversen 2012). In Ländern
+ ohne funktionierendes Berufsbildungssystem hingegen können Bildungsins-
+ titutionen die Polarisierung auf dem Arbeitsmarkt verstärken (Estévez-Abe et
+ al. 2001): In den USA beispielweise gibt es einerseits Studierende, die ein
+ College oder eine Universität besuchen, und andererseits diejenigen, die nach
+ dem allgemeinen High-School-Abschluss ohne weitere Ausbildung auf den
+ Arbeitsmarkt einmünden. Natürlich existieren auch in den USA einige Colle-
+ ges mit einer stärker beruflichen Ausrichtung (z. B. die community colleges),
+
+ 106
+## S15
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 107
+
+aber dennoch sind in liberalen Ausbildungsregimen qualifizierte Fachkräfte
+auf dem mittleren Bildungsniveau weniger zahlreich vorhanden als in Län-
+dern mit starker Berufsbildung (Marsden/Ryan 1990, 1991), was langfristig
+zu einer höheren Polarisierung auf dem Arbeitsmarkt beitragen kann.
+ Wie weiter oben bereits an den Beispielen Schweden und Deutschland
+diskutiert wurde, unterscheiden sich Länder mit ausgebauter Berufsbildung
+in der institutionellen Ausgestaltung dieses Sektors ebenfalls. Dies hat Konse-
+quenzen für die Frage der sozialen Ungleichheit. Das schwedische Modell mit
+einer stark schulisch ausgerichteten beruflichen Bildung, die zudem fest in das
+allgemeine Sekundarschulwesen integriert ist und daher klare Übergänge von
+der beruflichen in die hochschulische Bildung vorsieht, geht mit einem gerin-
+geren Maß an sozialer Ungleichheit einher, wie auch die Position Schwedens
+in der rechten unteren Ecke von Abbildung 4.4 verdeutlicht. Dies mag daran
+liegen, dass in diesem integrierten und inklusiven Ausbildungsregime (Buse-
+meyer 2009a) berufliche Bildungsgänge effektiv Möglichkeiten des sozialen
+Aufstiegs für Jugendliche mit weniger guten Startvoraussetzungen bieten.
+ Im Gegensatz dazu erscheint das Potenzial der dual-betrieblichen Ausbil-
+dung zur Reduzierung von sozialer Ungleichheit geringer ausgeprägt.
+Deutschland befindet sich auf der y-Achse von Abbildung 4.4, die das Aus-
+maß sozialer Ungleichheit misst, auf einer weitaus höheren Position als
+Schweden, d. h. bei einem vergleichbar hohen Anteil von Schülerinnen und
+Schülern in beruflichen Bildungsgängen ist das Ausmaß sozialer Ungleich-
+heit in Deutschland wesentlich größer. Es gibt mehrere Gründe dafür, warum
+die betrieblich-duale Ausbildung weniger geeignet sein mag, zu einer effekti-
+ven Reduzierung von sozialer Ungleichheit beizutragen als schulisch ausge-
+richtete Berufsbildung: Zum einen spiegeln sich Einkommensunterschiede
+zwischen Berufsgruppen in der Hierarchie der Ausbildungsberufe wieder.
+Einige Ausbildungsberufe (z. B. Ausbildungsberufe in der Versicherungs-
+und Finanzindustrie, im Maschinenbau oder in der Automobilindustrie)
+sind heiß begehrt und bereits in der Ausbildungsphase solide bezahlt, da sie
+die Voraussetzung für gut entlohnte Jobs im späteren Berufsleben sind.
+Andere Ausbildungsberufe, zum Beispiel im Hotel- und Gaststättengewerbe
+oder in einfachen Dienstleistungen, führen hingegen häufig zu prekärer
+Beschäftigung. Ein zweiter Grund ist, dass die Übergänge zwischen betrieb-
+lich-dualer Ausbildung und Hochschulbildung wesentlich schwieriger sind
+als im Fall der schulischen Berufsbildungssysteme (Powell/Solga 2011), selbst
+wenn in Ländern wie Deutschland mit dem Meister-Abschluss Fortbildungs-
+möglichkeiten im Bereich der beruflichen Bildung existieren.
+ Schulisch ausgerichtete Berufsbildungssysteme haben allerdings auch
+Nachteile. Ein wesentlicher Nachteil besteht darin, dass die Übergänge zwi-
+schen Schule und Beruf nicht so flüssig verlaufen wie in dualen Ausbildungs-
+
+ 107
+## S16
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 108
+
+systemen (Breen 2005; Gangl 2003; Van der Welden/Wolbers 2003; Wolbers
+2007). In dualen Ausbildungssystemen sind Auszubildende in der Regel
+bereits in der Ausbildungsfirma angestellt. Ihre Ausbildung beinhaltet neben
+allgemeinen beruflichen Fertigkeiten auch stark firmenspezifische Elemente,
+sodass sie von den Arbeitgebern im Anschluss an die Ausbildung direkt pro-
+duktiv eingesetzt werden können. Im Gegensatz dazu ist die Sucharbeitslo-
+sigkeit in schulisch ausgerichteten Berufsbildungssystemen höher, denn die
+Anbindung an Arbeitgeber fällt lockerer aus und ist bestenfalls durch Prak-
+tika gewährleistet. Hinzu kommt, dass die beruflichen Abschlüsse in schuli-
+schen Systemen in der Regel weniger spezifisch sind, sodass Arbeitgeber die
+Auszubildenden zunächst firmenintern weiterbilden müssen, bevor sie voll
+eingesetzt werden können.
+ Diese kurzen Vergleiche legen einen ernüchternden Schluss nahe: Wenn
+Berufsbildungssysteme stärker schulisch ausgerichtet sind, gestalten sich die
+Übergänge von der beruflichen in die universitäre Bildung einfacher, was
+langfristig zu einer höheren sozialen Mobilität und geringer sozialer Un-
+gleichheit beitragen kann. Diese Systeme haben allerdings mit einer persis-
+tent hohen Jugendarbeitslosigkeit zu kämpfen. Umgekehrt zeichnen sich
+dual-betriebliche Ausbildungssysteme durch besonders niedrige Jugendar-
+beitslosigkeitsquoten aus. Dafür ist wiederum das Maß an Bildungsungleich-
+heit und -stratifizierung höher als in schulischen Systemen. Hybride Fälle
+wie Dänemark und Österreich, die – auf unterschiedliche Weise – eine starke
+duale Ausbildung mit vollzeitschulischen Elementen kombinieren, scheinen
+eher in der Lage zu sein, dieses Dilemma zu lösen als stärker idealtypische
+Fälle wie Deutschland und Schweden.
+
+ ! Weiterführende Lektüre
+ Breen, R. (2005). Explaining Cross-national Variation in Youth Unem-
+ ployment. European Sociological Review, 21(2), 125–134.
+ Busemeyer, M. R. (2015). Skills and Inequality: The Political Economy of
+ Education and Training Reforms in Western Welfare States. Cambridge,
+ New York: Cambridge University Press.
+ Busemeyer, M. R., & Iversen, T. (2012). Collective Skill Systems, Wage
+ Bargaining, and Labor Market Stratification. In M. R. Busemeyer
+ & C. Trampusch (Eds.), The Political Economy of Collective Skill For-
+ mation (pp. 205–233). Oxford, New York: Oxford University Press.
+ Powell, J. J. W., & Solga, H. (2011). Why are higher education participa-
+ tion rates in Germany so low? Institutional barriers to higher educa-
+ tion expansion. Journal of Education and Work, 24(1–2), 49–68.
+
+108
+## S17
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 109
+
+ Solga, H. (2012). Bildung und materielle Ungleichheiten: Der investive
+ Sozialstaat auf dem Prüfstand. In R. Becker & H. Solga (Eds.), Sozio-
+ logische Bildungsforschung, Sonderheft 52 der Kölner Zeitschrift für
+ Soziologie und Sozialpsychologie (pp. 459–487). Wiesbaden: VS Verlag
+ für Sozialwissenschaften.
+
+4.3 Spielarten des Kapitalismus, Arbeitsmärkte
+ und Bildung
+Die Debatte um verschiedene »Spielarten des Kapitalismus« (Varieties of
+Capitalism, oder kurz: VoC) hat wesentlich dazu beigetragen, das Thema der
+politikwissenschaftlichen und international vergleichenden Bildungsfor-
+schung von der Peripherie ins Zentrum der Aufmerksamkeit zu rücken
+(Busemeyer/Trampusch 2011). Im Folgenden möchte ich kurz die grundle-
+genden Charakteristika dieses Paradigmas darstellen (vgl. für eine umfas-
+sende Einführung: Schröder 2014) und dabei insbesondere die zentrale Rolle
+von Bildung herausarbeiten. Es folgt eine kritische Würdigung und Ausei-
+nandersetzung mit diesem Forschungsansatz.
+ Das VoC-Paradigma wurde maßgeblich durch die Arbeiten von Peter
+Hall und David Soskice geprägt (Hall/Soskice 2001). Hall und Soskice
+konnten dabei aber auf umfangreiche Vorarbeiten aus den 1980er- und
+1990er-Jahren aufbauen, in denen bereits wesentliche Argumente der VoC-
+Schule entwickelt wurden (vgl. z. B. Crouch/Streeck 1997; Finegold/Soskice
+1988; Streeck 1989, 1992; Soskice 1999). Über den grundlegenden Beitrag
+von Hall und Soskice hinaus sind wesentliche ergänzende Beiträge auch in
+weiteren Publikationen zu finden, insbesondere in den gemeinsamen Arbei-
+ten von Soskice und Iversen (Cusack et al. 2006; Estévez-Abe et al. 2001;
+Iversen/Soskice 2001; Iversen 2005; Iversen/Soskice 2009). Die zuletzt
+genannten Beiträge sind insbesondere wichtig, um die Verbindung zwischen
+nationalen Produktionsregimen einerseits und Bildungs- und Wohlfahrts-
+regimen andererseits zu verstehen.
+ Was sind nun die Grundzüge des Paradigmas? Wie bereits im Titel des
+Ansatzes angedeutet, lautet die grundlegende These, dass kapitalistische bzw.
+marktwirtschaftliche Systeme in entwickelten OECD-Staaten institutionell
+sehr unterschiedlich ausgestaltet sein können. Dies wäre an sich noch nicht
+bemerkenswert, denn es ist ja durchaus plausibel, dass unterschiedliche Län-
+der mit verschiedenen politischen, institutionellen und kulturellen Kontex-
+ten ihre Wirtschaftssysteme unterschiedlich gestalten. Der innovative Beitrag
+
+ 109
+## S18
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 110
+
+der VoC-Schule liegt darin, an dieser Stelle einen Schritt weiterzugehen und
+die These aufzustellen, dass den verschiedenen Varianten des Kapitalismus
+zwei idealtypische Modelle zugrunde liegen, die beide langfristig den Heraus-
+forderungen der ökonomischen Globalisierung gewachsen und beide ähnlich
+wirtschaftlich leistungsfähig sind: die liberalen Marktwirtschaften (liberal
+market economies, kurz: LMEs) einerseits und die koordinierten Marktwirt-
+schaften (coordinated market economies, CMEs) andererseits.
+ Diese These muss vor dem Hintergrund der Dominanz des Neoliberalis-
+mus als wirtschaftspolitisches Paradigma seit Anfang der 1980er-Jahre gesehen
+werden. Die VoC-Schule kann in diesem Sinne als Gegenthese zum Neolibe-
+ralismus gelten. Letzterer geht davon aus, dass wirtschaftliche Wettbewerbsfä-
+higkeit und Performanz dann am besten gewährleistet sind, wenn Staaten das
+liberale Paradigma möglichst weitgehend umsetzen. Demnach könne es somit
+nur eine Spielart des Kapitalismus geben, die langfristig den Herausforderun-
+gen der Globalisierung gewachsen ist. Im Gegensatz dazu behauptet der VoC-
+Ansatz, dass Marktwirtschaften, die dem idealtypischen Modell der koordi-
+nierten Marktwirtschaft sehr nahe kommen, genauso leistungsfähig sein
+können wie liberale Marktwirtschaften. Neben dem liberalen Wirtschaftsmo-
+dell gebe es also auch ein zweites, nämlich das koordinierte Modell, das lang-
+fristig überlebensfähig ist, und zudem noch andere positive Nebeneffekte pro-
+duziert, wie etwa ein geringeres Maß an sozialer Ungleichheit (Pontusson
+2005). Hall und Gingrich (2009) haben diese These im Rahmen einer um-
+fangreichen statistischen Analyse untersucht und im Wesentlichen bestätigt:
+Je näher Staaten den idealtypischen Modellen einer LME bzw. einer CME
+kommen, desto besser ist die wirtschaftliche Performanz, d. h. desto höher ist
+das langfristige Wirtschaftswachstum. Im Gegensatz dazu weisen sich Misch-
+modelle, die verschiedene Elemente aus LMEs und CMEs kombinieren,
+durch eine schlechtere Performanz aus. Andere Arbeiten (Campbell/Pedersen
+2007; Kenworthy 2006) stellen diese Befunde allerdings in Frage, sodass ins-
+gesamt im Bezug auf die Auswirkungen der Spielarten des Kapitalismus auf
+wirtschaftliche Performanz keine gesicherte Evidenz vorliegt.
+ Worin liegen die zentralen Unterschiede zwischen den beiden Idealtypen?
+Ausgangspunkt der Unterscheidung ist die Betrachtung von Firmen als zen-
+tralen Akteuren (Hall/Soskice 2001: 4). Dies ist ein wichtiger Perspektiven-
+wechsel in Abgrenzung zur Analyseperspektive der vergleichenden Policy-
+Forschung. In der Policy-Forschung stehen Akteure wie politische Parteien,
+Interessengruppen, Bürokraten oder Gesetzgeber im Mittelpunkt; im VoC-
+Ansatz sind es Unternehmen. Der zentrale Unterschied zwischen LMEs und
+CMEs liegt darin, welche unterschiedlichen Formen der Handlungskoordi-
+nation Unternehmen zur Verfügung stehen (ebd.: 15). In liberalen Mark-
+wirtschaften sind Unternehmen quasi gezwungen, auf Markt-Mechanismen
+
+110
+## S19
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 111
+
+zurückzugreifen. Das heißt, Unternehmen reagieren auf die Handlungen
+ihrer Wettbewerber; eine gezielte Abstimmung und Koordinierung von
+Unternehmensstrategien auf der überbetrieblichen Ebene findet nicht statt.
+ Im Gegensatz dazu können Unternehmen in koordinierten Marktwirt-
+schaften auf nichtmarktliche Formen der Koordinierung zurückgreifen. Dies
+kann auch als »strategische« Koordinierung bezeichnet werden (Hall/
+Gingrich 2009), da diese Art der Koordinierung die Verfolgung gemeinsa-
+mer Strategien und Ziele auf der überbetrieblichen Ebene ermöglicht. Eine
+entscheidende Rolle dabei spielen kollektive Akteure, d. h. Unternehmens-
+verbände oder -kammern. Natürlich gibt es auch in liberalen Marktwirt-
+schaften entsprechende Interessengruppen. Diese agieren jedoch eher im
+Sinne von pluralistischen Interessengruppen und können in der Regel gegen-
+über ihren Mitgliedern (den einzelnen Unternehmen) keine verbindlichen
+Entscheidungen durchsetzen. Dies sieht in koordinierten Marktwirtschaften
+anders aus, denn hier sind die Interessengruppenstrukturen stärker am kor-
+poratistischen statt am pluralistischen Modell ausgerichtet. Unternehmens-
+verbände haben gegenüber ihren Mitgliedern eine gewisse Verpflichtungsfä-
+higkeit, d. h. sie können kollektive Entscheidungen treffen, die für ihre
+Mitglieder bindend sind. Ein konkretes Beispiel wäre die Aushandlung eines
+Tarifvertrags durch einen Arbeitgeberverband, der dann von den einzelnen
+Unternehmen umgesetzt und angewendet wird.
+ Diese Unterscheidung zwischen marktförmiger und strategischer Koor-
+dinierung zeigt sich in verschiedenen Teilsegmenten der politischen Ökono-
+mie. Hall und Soskice (2001: 21–33) unterscheiden verschiedene institu-
+tionelle »Sphären« oder Teilsegmente von Ökonomien (vgl. stilisierend
+Abbildung 4.5):
+1. Corporate Governance und Finanzsystem: Diese Dimension betrifft die ins-
+ titutionelle Ausgestaltung von Steuerungsprozessen innerhalb von Unter-
+ nehmen und dabei insbesondere die Frage, wie Unternehmen ihre
+ Finanzierung organisieren. Grundlegend ist hierbei die Unterscheidung
+ zwischen shareholder capitalism und stakeholder capitalism.
+2. Beziehungen zu Arbeitnehmern: Dazu gehört die Frage, welche Art der
+ Beziehungen Unternehmen zur Arbeitnehmerschaft unterhalten. Hierbei
+ kann weiter unterschieden werden zwischen Arbeitgeber-Arbeitnehmer-
+ Beziehungen auf der Firmen-Ebene (z. B. zwischen Betriebsräten und
+ Unternehmensleitungen) und solchen auf der kollektiven, überbetriebli-
+ chen Ebene (zwischen Arbeitgeberverbänden und Gewerkschaften).
+ Diese Beziehungen können entweder konfliktiv-pluralistisch oder koope-
+ rativ-korporatistisch ausgestaltet sein.
+3. Beziehungen zu anderen Firmen: In dieser Dimension spielen die unter-
+ schiedlichen Koordinierungsmechanismen (marktlich vs. strategisch
+
+ 111
+## S20
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 112
+
+ Institutionelle »Sphären«
+
+ Bildungssystem Corporate Governance
+
+ Humankapital
+
+ Beziehungen zu Beziehungen zu
+ Arbeitnehmern anderen Firmen
+
+ Arbeitmarktspolitik Sozialpolitik
+
+Quelle: Eigene Darstellung in Anlehnung an Hall/Soskice (2001) und Estévez-Abe et al. (2001).
+
+Abbildung 4.5: Institutionelle Teilbereiche von politischen Ökonomien.
+
+ nicht-marktlich) eine zentrale Rolle, z. B. bei der Setzung gemeinsamer
+ Standards. Auf der einen Seite können Unternehmen eher distanzierte
+ Beziehungen unterhalten, d. h. Standards setzen sich durch Wettbewerb
+ auf dem Markt durch. Auf der anderen Seite können Unternehmen auch
+ explizit in der Entwicklung von Standards und beim Technologietransfer
+ zusammenarbeiten.
+4. Bildungssystem: Von zentraler Bedeutung für die unterschiedlichen Spiel-
+ arten des Kapitalismus ist die institutionelle Ausgestaltung des Bildungs-
+ systems. Hier stehen vor allem diejenigen Bildungssektoren im Vorder-
+ grund, die unmittelbar an den Übergang auf den Arbeitsmarkt angrenzen,
+ d. h. berufliche und hochschulische Bildung.
+
+Abgesehen von der Bedeutung des Bildungssystems als eine der wesentlichen
+institutionellen Stützpfeiler von politischen Ökonomien spielt Bildung darü-
+ber hinaus im VoC-Ansatz eine weitere wichtige Rolle: Der Kerngedanke von
+Hall und Soskice (2001) ist, dass die unterschiedliche institutionelle Ausge-
+staltung von politischen Ökonomien dazu führt, dass verschiedene Typen von
+Fertigkeiten (skills) in unterschiedlichen Maße vorhanden sind. Dies wiede-
+rum begünstige unterschiedliche Personal- und Innovationsstrategien, die
+dazu führen, dass Unternehmen in verschiedenen Varianten des Kapitalismus
+auf unterschiedlichen Produktmärkten wettbewerbsfähig sind. So kann erklärt
+werden, warum beide Spielarten ähnlich wirtschaftlich erfolgreich sind.
+
+112
+## S21
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 113
+
+ In der Unterscheidung von verschiedenen skills greifen Hall und Soskice
+(2001) auf die Unterscheidung zwischen general und specific skills zurück, die
+Gary Becker in seiner Theorie des Humankapitals entwickelt hat (Becker
+1993). Allgemeine Fertigkeiten sind solche, die in unterschiedlichen Firmen-
+kontexten in gleicher Weise zu einer Produktivitätssteigerung beitragen,
+während spezifischen Fertigkeiten im Extremfall nur in einer spezifischen
+Firma angewendet werden können.
+ Laut Hall und Soskice (2001) führt das institutionelle Regime der koor-
+dinierten Marktwirtschaft dazu, dass Unternehmen und Individuen vor
+allem in spezifische Fertigkeiten investieren. Die hohe Verfügbarkeit von
+Individuen mit spezifischen Fertigkeiten wiederum trägt dazu bei, dass
+Unternehmen stärker inkrementelle Innovationsstrategien verfolgen. Das
+heißt, Unternehmen in CMEs zielen eher darauf ab, bestehende Produkte
+schrittweise, eben: inkrementell, zu verbessern, statt in hoher Geschwindig-
+keit gänzlich neue Produkte und Dienstleistungen zu entwickeln. Deswegen
+sind sie besonders bei der Herstellung von Hochqualitätsgütern in Sektoren
+wie dem Maschinenbau, der Autoindustrie oder im Chemiebereich wettbe-
+werbsfähig (Hall/Soskice 2001: 42–43; vgl. grundlegend dazu auch schon
+Streeck 1992). In liberalen Marktwirtschaften hingegen investieren Unter-
+nehmen und Individuen in allgemeine Fertigkeiten, die schnell von einem
+Firmenkontext auf den anderen übertragen werden können. Aus diesem
+Grund zeichnen sich Unternehmen in LMEs durch radikale Innovationsstra-
+tegien und eine hohe Wettbewerbsfähigkeit in Produkt- und Dienstleis-
+tungsmärkten aus, die eine schnelle Reaktion auf sich verändernde Rahmen-
+bedingungen erfordern, z. B. in der Informations- und Technologiebranche,
+der Biotechnologie oder der Pharmazie.
+ In ihrer Betrachtung der Auswirkungen von institutionellen Regimen auf
+Unternehmensentscheidungen und -strategien weisen Hall und Soskice
+(2001: 17) auf die Bedeutung von institutionellen Komplementaritäten hin.
+Institutionelle Komplementaritäten liegen vor, wenn »das Vorhandensein
+(oder die Effizienz) einer Institution den Ertrag (oder die Effizienz) einer
+anderen Institution steigert« (ebd.: 17, Übersetzung des Autors). Dies bedeu-
+tet, dass die verschiedenen institutionellen Sphären von Ökonomien, die
+oben vorgestellt wurden, nicht willkürlich nebeneinander existieren, sondern
+funktional voneinander abhängen. Sie ergänzen sich quasi komplementär in
+ihrer Funktionsweise. Die Implikation dieser These – die auch kritisch gese-
+hen wird (siehe unten) – ist, dass sich Ökonomien langfristig in Richtung
+entweder des einen oder des anderen idealtypischen Pols entwickeln werden.
+Wie oben erwähnt, sind Mischtypen aus Sicht des VoC-Paradigmas wirt-
+schaftlich weniger produktiv, da die institutionellen Komplementaritäten
+zwischen den Sphären nicht optimal ausgenutzt werden können. Aus diesem
+
+ 113
+## S22
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 114
+
+Grund, so die These, müssten sich Institutionen entweder in die eine oder
+andere Richtung anpassen, da alle Akteure – Politiker und Unternehmen –
+ein Interesse an der Steigerung der wirtschaftlichen Performanz haben. Wenn
+ein Land dann einmal entweder dem einen oder anderen Kapitalismustyp
+entsprechend nahe gekommen ist, müsste, so das Argument, dieses Arrange-
+ment ein langfristiges Gleichgewicht darstellen, da keine ökonomischen
+Anreize bestünden, sich aus diesem Regime wieder wegzubewegen. Diese
+Implikation des VoC-Ansatz ist natürlich vielfach kritisiert worden, denn in
+einigen paradigmatischen Fällen wie Deutschland lassen sich in den letzten
+Jahren deutliche Veränderungen beobachten, die in der Summe eine Libera-
+lisierungstendenz belegen (Streeck 2009; Thelen 2014).
+ Ich möchte im Folgenden diese recht abstrakten Zusammenhänge anhand
+von zwei Beispielen deutlich machen, die auch in Hall und Soskice (2001)
+als typische Vertreter der beiden Spielarten gesehen werden: Deutschland
+und die USA.
+ Deutschland gilt als typischer Vertreter einer koordinierten Marktwirt-
+schaft (vgl. Abbildung 4.6). Im Bereich der Finanzbeziehungen war Deutsch-
+land lange gekennzeichnet durch ein enges Netz an wechselseitigen Verflech-
+tungen und Beteiligungen zwischen (Groß-)Unternehmen (der »Deutschland
+AG«), dass sich allerdings im letzten Jahrzehnt deutlich entflechtet hat (Höp-
+ner/Krempel 2004). Darüber hinaus ist ein wesentliches Merkmal des stakehol-
+der capitalism, dass Unternehmen in der Beschaffung von Kapital stärker auf
+Fremdkapitalfinanzierung durch Banken statt auf Aktienmärkte setzen. Aus
+
+ Koordinierte Marktwirtschaften
+
+ Corporate Governance:
+ Berufliche Bildung Stakeholder Capitalism
+ und »geduldiges Kapital«
+
+ Spezifische Skills
+
+ Industrielle Beziehungen
+ Kooperation mit
+ mit starken Gewerkschaften
+ anderen Unternehmen
+ und Arbeitgeberverbänden
+
+Quelle: Eigene Darstellung in Anlehnung an Hall/Soskice (2001).
+
+Abbildung 4.6: Institutionelles Regime einer typischen koordinierten Marktwirtschaft.
+
+114
+## S23
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 115
+
+diesen Gründen, so die These, sind Kapitalgeber eher bereit, kurzfristige
+Gewinneinbußen hinzunehmen, wenn dadurch langfristig Erträge erzielt wer-
+den können. Diese Langfristorientierung zeigt sich auch im Bereich der Perso-
+nalpolitik bzw. konkret dem Engagement der Unternehmen in der beruflichen
+Bildung. Hier sind deutsche Unternehmen durchaus bereit, kurzfristige Kos-
+ten durch Investitionen in die Ausbildung Jugendlicher zu tragen (vgl. Pfeifer
+et al. 2010), die sich langfristig durch die Erträge einer gut ausgebildeten
+Arbeitnehmerschaft amortisieren. Diese Investitionen in berufliche Bildung
+werden durch kooperative Beziehungen zwischen Gewerkschaften und Arbeit-
+geberverbänden gestützt und abgesichert. Gewerkschaften sind bereit, niedri-
+gere Löhne für Auszubildende zu akzeptieren, um dadurch langfristig den
+Ausbildungsstand der Arbeitnehmerschaft zu verbessern. Arbeitgeber erklären
+sich im Gegenzug bereit, in die Ausbildung Jugendlicher zu investieren. Dabei
+kooperieren sie auch mit anderen Unternehmen, zum Beispiel indem sie
+gemeinsame Ausbildungsstandards entwickeln oder Unternehmen gemeinsam
+das berufliche Prüfungswesen in den Handwerks- und Industrie- und Han-
+delskammern organisieren. Diese Beispiele zeigen, wie die unterschiedlichen
+Sphären ineinander greifen können und sich so gegenseitig stabilisieren.
+ In den USA als typischer Fall einer liberalen Marktwirtschaft (Abbil-
+dung 4.7) liegen die Dinge anders. Im angelsächsischen Modell des Share-
+holder-Kapitalismus verlassen sich Unternehmen vor allem auf den Aktien-
+markt, wenn sie frisches Kapital benötigen. Dadurch werden radikale
+Innovationsstrategien begünstigt, die kurzfristig hohe Erträge versprechen.
+Berufliche Bildung oder gar betriebliche Ausbildung spielen im US-amerika-
+
+ Liberale Marktwirtschaften
+
+ Corporate Governance:
+ Hochschul-Bildung
+ Shareholder Capitalism
+
+ Allgemeine Skills
+
+ Konfliktgeladene
+ Wettbewerb mit
+ Beziehungen zwischen
+ anderen Unternehmen
+ Kapital und Arbeit
+
+Quelle: Eigene Darstellung in Anlehnung an Hall/Soskice (2001).
+
+Abbildung 4.7: Institutionelles Regime einer typischen liberalen Marktwirtschaft.
+
+ 115
+## S24
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 116
+
+nischen Bildungssystem relativ zur akademischen Ausbildung an Colleges
+und Universitäten eine sehr untergeordnete Rolle, sodass die Arbeitnehmer-
+schaft vor allem über allgemeine Fertigkeiten verfügt. Aus diesem Grund
+können Arbeitnehmer auch relativ leicht den Arbeitgeber wechseln, da ihre
+Fertigkeiten in verschiedenen Kontexten gleichermaßen eingesetzt werden
+können. Zwischen den Unternehmen herrscht ein starker Wettbewerb um
+gut ausgebildete Fachkräfte. Kollektive Ansätze zur Entwicklung gemeinsa-
+mer Standards oder zum Ausbau von Ausbildungsverbünden werden dadurch
+erschwert. Schließlich sind auch die Beziehungen zwischen Arbeitgebern
+und Arbeitnehmern durch ein hohes Maß an Konflikten gekennzeichnet. Da
+Arbeitgeberverbände vergleichsweise schwach aufgestellt und Gewerkschaf-
+ten häufig nur auf betrieblicher Ebene stark sind, können auch hier kaum
+gemeinsame, klassenübergreifende Ansätze zur Entwicklung von beruflicher
+Bildung umgesetzt werden.
+ Der ursprüngliche Ansatz von Hall und Soskice (2001) wurde durch die
+zeitnah erschienen Beiträge von Iversen und Soskice (2001) und Estévez-
+Abe, Iversen und Soskice (2001) in wesentlichen Punkten erweitert. Insbe-
+sondere weisen diese Beiträge auf die Rolle von Sozial- und Arbeitsmarktpo-
+litik als weitere Faktoren hin, die nationale Produktionsregime langfristig
+ergänzen und stabilisieren. Im Unterschied zu Hall/Soskice (2001), in deren
+Perspektive Unternehmen die zentralen Akteure sind, geht es bei Iversen/
+Soskice (2001) und Estévez-Abe et al. (2001) stärker um Individuen (Haus-
+halte), die vor der Entscheidung stehen, in welche Form der (Aus-)Bildung
+sie investieren sollen. Der theoretische Rahmen baut dabei im Wesentlichen
+auf den Ansatz der rationalen Entscheidung (rational choice) auf (auch wieder
+in Anlehnung an Beckers (1993) Humankapitaltheorie). Aus dieser Perspek-
+tive entscheiden sich Individuen für diejenigen (Aus-)Bildungsinvestitionen,
+die die höchste langfristige Rendite im Sinne von bildungsbedingten Ein-
+kommenszuwächsen verspricht.
+ Das grundlegende Problem dabei ist, dass Investitionen in spezifische Fer-
+tigkeiten mit einem gewissen Risiko einhergehen, denn sie sind definitions-
+gemäß nur in einer bzw. einer kleinen Zahl von Firmen voll einsetzbar. Das
+Risiko bei Investitionen in allgemeine Fertigkeiten ist geringer, denn diese
+können bei verschiedenen Arbeitgebern gleichermaßen eingesetzt werden.
+Insofern stellt sich für Unternehmen in koordinierten Marktwirtschaften,
+deren Produktions- und Innovationsstrategien auf eine hohe Zahl von
+Arbeitnehmern mit spezifischen Fertigkeiten ausgerichtet ist, die Frage, wie
+Arbeitnehmer davon »überzeugt« werden können, trotz des höheren Risikos
+in spezifische Fertigkeiten zu investieren.
+ An dieser Stelle kommen Arbeitsmarkt- und Sozialpolitik ins Spiel, denn
+sie sorgen in koordinierten Marktwirtschaften, so die These, für die notwen-
+
+116
+## S25
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 117
+
+dige Absicherung, so dass Individuen bereit sind, das höhere Risiko, welches
+mit Investitionen in spezifische Fertigkeiten einhergeht, zu akzeptieren. So
+führt ein ausgebauter Kündigungsschutz dazu, dass Individuen eher willens
+sind, in firmenspezifische Fertigkeiten zu investieren (Estévez-Abe et al.
+2001: 154), denn sie können ihren Job ja nicht verlieren. Ein stark ausgebau-
+ter Kündigungsschutz trägt auch dazu bei, dass Unternehmen selbst eher in
+die Ausbildung ihrer Beschäftigten investieren (oder auch dazu gezwungen
+werden), denn die Wahrscheinlichkeit, dass diese den Arbeitgeber wechseln,
+ist geringer (Acemoglu/Pischke 1998; Streeck 1989). Des Weiteren fördert –
+so das Argument von Estévez-Abe et al. (2001: 154) – eine großzügig ausge-
+baute Arbeitslosenversicherung Investitionen in industriespezifische Fertig-
+keiten. Diese sind im Vergleich zu firmenspezifischen Fertigkeiten eher
+übertragbar, wenngleich lediglich mit begrenzter Reichweite, z. B. in einem
+bestimmten Industriesektor. Eine großzügige Arbeitslosenversicherung
+ermöglicht es Arbeitnehmern mit spezifischen Fertigkeiten auf ihrer Jobsu-
+che, auf ein Angebot zu warten, in dem sie einen möglichst großen Teil ihrer
+spezifischen Fertigkeiten verwenden können.
+ Zusammengenommen zeigen diese Beispiele, dass ein ausgebauter Kündi-
+gungsschutz und eine großzügige Arbeitslosenversicherung in koordinierten
+Marktwirtschaften die wichtige Funktion haben, Arbeitnehmer davon zu
+überzeugen, in spezifische Fertigkeiten zu investieren. In liberalen Marktwirt-
+schaften hingegen ist der Kündigungsschutz auf deregulierten und flexiblen
+Arbeitsmärkten auf einem niedrigen Niveau, und auch die Leistungen der
+Arbeitslosenversicherung sind weniger großzügig ausgestaltet (vgl. schon
+Esping-Andersen 1990). Aus diesen Gründen bleibt den Arbeitnehmern
+nichts anderes übrig, als in allgemeine Fertigkeiten zu investieren, um so ihre
+Beschäftigungsmöglichkeiten bei verschiedenen Arbeitgebern zu maximieren.
+ Iversen und Soskice (2001) ergänzen die Perspektive von Estévez-Abe et
+al. (2001) durch die Untersuchung der Frage, ob Individuen mit spezifischen
+Fertigkeiten denn tatsächlich eine höhere sozial- und arbeitsmarktpolitische
+Absicherung verlangen. Zu diesem Zweck entwickeln sie einen Indikator, der
+das Ausmaß an Investitionen in spezifische Fertigkeiten misst, die ein Indivi-
+duum getätigt hat. Auf der Grundlage einer Untersuchung von Umfrageda-
+ten aus zehn OECD-Ländern können sie bestätigen, dass Individuen, die
+über mehr spezifische Fertigkeiten verfügen, tatsächlich mehr Sozialausgaben
+fordern, selbst wenn man statistisch für mögliche andere Erklärungsfaktoren
+wie Einkommen, Geschlecht, Alter, Bildungsstand etc. kontrolliert (Iversen/
+Soskice 2001: 884; vgl. auch Cusack et al. 2006).
+ Die breitere Relevanz dieser Befunde erschließt sich erst, wenn man ihre
+Implikationen für die politischen und institutionellen Grundlagen von
+Wohlfahrtsstaaten bedenkt. Wie in Kapitel 2 erwähnt, haben die Machtres-
+
+ 117
+## S26
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 118
+
+sourcen- und die Parteiendifferenztheorie starke Gewerkschaften und starke
+Linksparteien als wesentliche Triebkräfte wohlfahrtsstaatlicher Expansion
+identifiziert (vgl. Korpi 1983; Stephens 1979). Der VoC-Ansatz stellt nun
+die kontraintuitive These auf, dass auch Arbeitgeber – zumindest in koordi-
+nierten Marktwirtschaften – den Ausbau des Sozialstaats unterstützen könn-
+ten, um Arbeitnehmer dazu zu ermuntern, in spezifische Fertigkeiten zu
+investieren. Es ist daher nicht verwunderlich, dass die VoC-These vehemente
+Kritik aus dem Lager der Machtressourcentheoretiker erfahren hat (Korpi
+2006), die bezweifelt, dass Arbeitgeber ein genuines Interesse am Ausbau von
+Sozialpolitik haben könnten.
+ Darüber hinaus ist der VoC-Ansatz auch in anderen Punkten auf Kritik
+gestoßen. Eine umfassende Darstellung dieser Debatte würde an dieser Stelle
+zu weit führen (vgl. für einen Überblick: Deeg/Jackson 2006; Hancké 2009;
+Schröder 2014). Ich möchte mich daher auf diejenigen Punkte konzentrie-
+ren, die einen starken Bezug zur Bildungsthematik haben (vgl. ausführlicher
+Busemeyer 2009a; Streeck 2012).
+ Der Dreh- und Angelpunkt dieser Kritik ist die Unterscheidung zwischen
+general und specific skills, die Hall und Soskice (2001) in Anlehnung an
+Becker (1993) verwenden. Aus der VoC-Perspektive wird daher das deutsche
+Berufsbildungssystem als typisches Beispiel eines Specific-skill-Systems be-
+trachtet. Für Kenner des Systems ist diese Einstufung verwunderlich, denn
+eine komparative Stärke des dualen Ausbildungsmodells ist nicht das hohe
+Maß an Spezifizität, das in der Ausbildung vermittelt wird, sondern die
+berufliche Breite. Die Stärke des dualen Modells liegt in der Kombination
+dieser breiten Ausbildung in bestimmten Berufsfeldern mit genuin firmen-
+spezifischen Ausbildungselementen. Die berufliche Breite hat für Arbeitneh-
+mer eine Absicherungsfunktion, denn sie gewährleistet, dass Ausbildungsab-
+solventen auch in anderen Firmen als der Ausbildungsfirma eingesetzt
+werden können. Dies macht es wiederum für Arbeitgeber leichter, sich an der
+Ausbildung zu beteiligen, selbst wenn sie nicht planen, alle Auszubildenden
+zu übernehmen. Auch Gewerkschaften haben ein Interesse daran, Berufsbil-
+der möglichst breit zu schneiden, damit die berufliche Mobilität nicht zu
+stark eingeschränkt wird (Streeck 1994). Langfristig profitieren auch Unter-
+nehmen von der »Überinvestition« in berufliche Ausbildung. Wenn in der
+Ausbildung breite Grundlagen gelegt werden, können Arbeitnehmer später
+flexibler und ohne allzu großen Weiterbildungsaufwand eingesetzt werden.
+Unter dem Strich ist somit festzuhalten, dass es in koordinierten Marktwirt-
+schaften wie der deutschen nicht primär um die Vermittlung von hochspezi-
+fischen Fertigkeiten im Sinne Beckers (1993) geht, sondern vielmehr um
+Investitionen in breiter angelegte berufliche Fertigkeiten. Im Gegensatz dazu
+zeigt sich in liberalen Marktwirtschaften eher eine starke Differenzierung in
+
+118
+## S27
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 119
+
+unspezifische, allgemeine Fertigkeiten, die im Schulsystem oder an Colleges
+und Universitäten vermittelt werden, einerseits, und hochspezifischen Fertig-
+keiten andererseits, die in Form von kurzfristigen Anlern-, Weiterbildungs-
+und Trainingsprogrammen vermitteln werden (training on the job).
+ Diese Perspektivenverschiebung hat bedeutsame Konsequenzen für das
+Theoriegebäude des VoC-Ansatzes. Wenn die in dualen Ausbildungssyste-
+men vermittelten Fertigkeiten nicht vollkommen spezifisch im Sinne Beckers
+(1993) sind, sondern so breit angelegt, dass sie sich prinzipiell auch transfe-
+rieren lassen (zumindest in einem bestimmten Berufsfeld), dann ist der
+Bedarf nach sozialpolitischer Absicherung für Arbeitnehmer ebenfalls gerin-
+ger. Warum sollten sie eine sozialpolitische Absicherung verlangen, wenn
+ihnen über ihre Ausbildung auch andere Beschäftigungsmöglichkeiten offen-
+stehen? Im Gegenzug stellt sich nun eher die Frage, warum Unternehmen
+bereit sind, in die Ausbildung ihrer Beschäftigten zu investieren, wenn diese
+im Anschluss den Arbeitgeber wechseln könnten, sobald ein Konkurrent
+höhere Löhne bietet. Im Fall Deutschlands jedenfalls erfreut sich die duale
+Ausbildung bei Jugendlichen weiterhin hoher Beliebtheit, und es sind eher
+die Unternehmen, die sich graduell aus der Ausbildung zurückziehen und
+somit eine Verknappung des Angebots an Ausbildungsplätzen bewirkten
+(vgl. ausführlicher Busemeyer 2009e). Darüber hinaus verkennt das Argu-
+ment von Iversen und Soskice (2001) sowie Estévez-Abe et al. (2001) die
+realen Bedingungen, unter denen Bildungsentscheidungen in gegliederten
+Schulsystem stattfinden. Jugendliche mit schwächeren Schulleistungen
+haben nicht die freie Wahl zwischen Universität oder Berufsausbildung.
+Wenn sie keinen Ausbildungsplatz finden, verbleiben sie als Niedrigqualifi-
+zierte auf dem Arbeitsmarkt mit geringen Beschäftigungsaussichten. Insofern
+müssen sie nicht erst vom Wert der Investition in berufliche Fertigkeiten
+überzeugt werden.
+ Die grundlegende Frage ist damit nicht mehr, welche Institutionen oder
+Politiken die Bereitschaft der Individuen erhöhen, in »spezifische«, d. h.
+berufliche Ausbildung zu investieren, sondern welche Institutionen dazu
+führen, dass Arbeitgeber sich stärker in der Ausbildung engagieren. Der
+Ansatz der institutional political economy (Streeck/Thelen 2005; Streeck
+2009) betont daher stärker die unterschiedliche Einbettung von Unterneh-
+men in soziale Netzwerke als Begründung dafür, warum Unternehmen in
+koordinierten Marktwirtschaften bereit sind, sich an der Bereitstellung von
+Kollektivgütern zu beteiligen. Im Vergleich zum eher rationalistisch argu-
+mentierenden VoC-Ansatz wird hier demnach eine stärker soziologisch aus-
+gerichtete Perspektive entwickelt, denn Unternehmen handeln nicht nur auf
+Grundlage von rationalen Entscheidungen, sondern reagieren auch auf sozi-
+ale Anreize. Hier spielen Unternehmensverbände, aber auch Kammern und
+
+ 119
+## S28
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 120
+
+andere intermediäre Assoziationen (Streeck/Schmitter 1985), eine zentrale
+Rolle (vgl. auch Martin/Swank 2008, 2012).
+ Bei aller Kritik lässt sich dennoch zusammenfassend festhalten, dass der
+VoC-Ansatz wesentlich dazu beigetragen hat, die Bildungsforschung aus der
+Perspektive der vergleichenden politischen Ökonomie und der vergleichen-
+den Policy-Forschung voranzutreiben. Insbesondere ist zu betonen, dass der
+VoC-Ansatz eine neue Perspektive auf das Verhältnis zwischen Bildung und
+Sozialpolitik entwickelt hat. Der Machtressourcenansatz erklärt Ähnlich-
+keiten in der institutionellen Ausgestaltung von Bildungs- und Sozialpolitik
+mit der Dominanz bestimmter politischer Interessen in Zeiten kritischer
+Weichenstellungen (vgl. Kapitel 4.1). Der VoC-Ansatz hingegen betont die
+funktionalen Komplementaritäten zwischen den beiden Bereichen: Ein gut
+ausgebauter Sozialstaat geht mit einem stärkeren Berufsbildungssystem ein-
+her, da Sozialpolitik dabei hilft, Investitionen in spezifische Fertigkeiten zu
+schützen. Iversen und Stephens (2008) haben als zwei prominente Vertreter
+der beiden Lager versucht, die unterschiedlichen Perspektiven zusammenzu-
+führen. Ein wichtiger Befund dieser Unternehmung ist die Feststellung, dass
+der Machtressourcenansatz besonders dann erklärungsstark ist, wenn es um
+die Erforschung der historischen und politischen Ursprünge von Bildungs-
+systemen geht. Der VoC-Ansatz hingegen kann dazu beitragen zu verstehen,
+warum diese institutionellen Regime auch heute in Zeiten wirtschaftlicher
+Globalisierung in weiten Teilen stabil sind.
+
+ ! Weiterführende Lektüre
+ Busemeyer, M. R. (2009). Asset specificity, Institutional Complementari-
+ ties and the Variety of Skill Regimes in Coordinated Market Econo-
+ mies. Socio-Economic Review, 7(3), 375–406.
+ Estevez-Abe, M., Iversen, T., & Soskice, D. (2001). Social Protection and
+ the Formation of Skills: A Reinterpretation of the Welfare State. In
+ P. A. Hall & D. Soskice (Eds.), Varieties of Capitalism: The Institutional
+ Foundations of Comparative Advantage (pp. 145–183). Oxford, New
+ York: Oxford University Press.
+ Hall, P. A., & Soskice, D. (Eds.). (2001). Varieties of Capitalism: The Ins-
+ titutional Foundations of Comparative Advantage. Oxford, New York:
+ Oxford University Press.
+ Iversen, T., & Soskice, D. (2001). An Asset Theory of Social Policy Prefe-
+ rences. American Political Science Review, 95(4), 875–893.
+
+120
+## S29
+www.claudia-wild.de: [UTB_S]__Busemeyer__Bildungspolitik__[Erstumbruch]/25.02.2015/Seite 121
+
+Iversen, T., & Stephens, J. D. (2008). Partisan Politics, the Welfare State,
+ and Three Worlds of Human Capital Formation. Comparative Politi-
+ cal Studies, 41(4–5), 600–637.
+Streeck, W. (2012). Skills and Politics: General and Specific. In M. R.
+ Busemeyer & C. Trampusch (Eds.), The Political Economy of Collective
+ Skill Formation (pp. 317–352). Oxford, New York: Oxford University
+ Press.
+
+ 121

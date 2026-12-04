@@ -1,0 +1,411 @@
+# Info – Manual zur Vorlesung Sb2.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb2
+Id: 12XNusy8J7YCz3PzQECPPn69UJsTgZB-K
+## S1
+Organisatorische Informationen zur Vorlesung und dem Online-Tutorium
+
+Liebe Studierende der Vorlesung „Einführung in Erziehung sowie Innovation“ im Modul BW-
+A/Sb2 (WiSe 26/26),
+
+in diesem Manual erfahren Sie, wie Sie die Vorlesung „BW-A/Sb2: Einführung in Erziehung
+sowie Innovation“, die im Sommersemester 2026 von den Lehrenden Prof.‘in Dr. Merle
+Hummrich, Prof. Dr. Julian Garritzmann, Desirée Rosenberger und Prof.‘in Dr. Birgit Becker
+gemeinsam verantwortet wird, nutzen können. Es wird erklärt, wie Sie den Moodle-Kurs ver-
+wenden, die Materialien herunterladen und die Aufgaben für das Online-Tutorium abgeben
+können. Bitte lesen Sie das gesamte Manual genau durch.
+## S2
+Inhaltsverzeichnis
+Aufbau BW-A-Vorlesung ....................................................................................................................... 3
+ Termine der Vorlesung ........................................................................................................................ 4
+ Zugriff auf die Texte und Folien der Vorlesung ................................................................................... 4
+ Umgang mit der Literatur .................................................................................................................... 6
+ Forum zur Vorlesung ........................................................................................................................... 7
+
+Online-Tutorium ..................................................................................................................................... 9
+ Aufgaben im Online-Tutorium von Sb2 ............................................................................................... 9
+ Format der Aufgaben ........................................................................................................................ 10
+ Einreichen der Aufgaben ....................................................................................................................11
+ Bewertung der Aufgaben................................................................................................................... 13
+
+Klausur ................................................................................................................................................. 17
+
+Erstmeldung ......................................................................................................................................... 18
+
+Webmail ................................................................................................................................................ 19
+
+Weitere wichtige Links für Studienanfänger/Lehramtsstudiengänge ............................................ 20
+
+Haben Sie weitere Fragen?................................................................................................................. 21
+## S3
+Aufbau BW-A-Vorlesung
+Das BW-A-Modul besteht aus:
+
+ (1) Vorlesung „Einführung in Unterricht sowie Diagnostik und Beratung“ (Sb1)
+ (2) Vorlesung „Einführung in Erziehung sowie Innovation“ (Sb2)
+ (3) Online-Tutorium (Sb1 + Sb2)
+
+Dieses Manual bezieht sich auf die Vorlesung und das Tutorium im Studienbereich 2 (Sb2:
+Erziehung sowie Innovation).
+
+In den Tutorien beider Vorlesungen wird von Ihnen verlangt, Aufgaben schriftlich zu bearbei-
+ten. Es handelt sich NICHT um Präsenztutorien. Sie werden online betreut und erst zur Mo-
+dulprüfung zugelassen, wenn Sie in jeder der beiden Vorlesungen die entsprechenden Auf-
+gaben fristgerecht eingereicht und bestanden haben. In Sb2 werden Ihnen 5 Aufgaben ge-
+stellt, von denen Sie 4 bestehen müssen. Die abschließende Modulprüfung besteht aus einer
+gemeinsamen Klausur (90 Min.) über die Inhalte beider Vorlesungen (weitere Informatio-
+nen zur Klausur folgen im Verlauf des Semesters, bitte sehen Sie daher zum jetzigen Zeitpunkt
+von Nachfragen ab).
+
+Moodle ist eine Lernplattform der Goethe-Universität. Im Moodle-Kurs der Vorlesung „BW-
+A/Sb2: Einführung in Erziehung sowie Innovation“ finden Sie neben den Aufgaben für das
+Tutorium auch die Folien der Lehrenden sowie die Grundlagentexte zu den einzelnen
+## S4
+Vorlesungsthemen, die Sie im Laufe des Semesters und im Hinblick auf eine gelingende Klau-
+sur lesen sollen.
+
+Termine der Vorlesung
+Die Vorlesung findet in Präsenz zu zwei Terminen statt: Dienstag, 8:15-9:45 Uhr in SKW-A
+und Mittwoch, 10:15-11:45 Uhr im HZ5. In jeder Woche findet zu diesen Terminen die gleiche
+Vorlesung statt – Sie können also wählen, ob Ihnen der Dienstag- oder der Mittwoch-Termin
+besser passt und bei Bedarf auch während des Semesters wechseln. Die Inhalte der einzelnen
+Sitzungen finden Sie in der Terminübersicht bzw. im Semesterplan. In diesem sind die Ter-
+mine, Themen und Abgabefristen dokumentiert, sodass Sie die Konzeption der Vorlesung nach-
+vollziehen können.
+
+Zugriff auf die Texte und Folien der Vorlesung
+Um auf alle Materialien der Vorlesung zugreifen zu können, müssen Sie sich zunächst im Kurs
+einschreiben. Dazu müssen Sie den Kurs in Moodle suchen und sich nach der Einschreibung
+in die Teilnehmerliste eintragen!
+## S5
+Die Vorlesung BW-A/Sb2 gliedert sich in die Themenbereiche „Erziehung“ sowie „Innova-
+tion“. Die vier thematischen Blöcke der Vorlesung werden von verschiedenen Lehrenden un-
+terrichtet. Dabei erhalten Sie Einblicke in erziehungs- und gesellschaftswissenschaftliche dis-
+ziplinäre Perspektiven auf Schule.
+
+ Bildungswissenschaftliche Grundbe- Bildungswissenschaftliche Grundbe-
+ griffe I griffe II
+Erzie-
+hung Prof. Dr. Merle Hummrich Prof. Dr. Birgit Becker
+
+ (FB 04, Erziehungswissenschaften) (FB 03, Soziologie)
+
+ Bildungssysteme und Gesellschaft Schulentwicklung
+Innova-
+ Prof. Dr. Julian Garritzmann Prof. Dr. Barbara Asbrand
+tion
+ (FB 03, Politikwissenschaften) (FB 04, Erziehungswissenschaften)
+
+Die Vorlesungsinhalte, PowerPoint-Folien und Grundlagentexte finden Sie unter dem Reiter
+„Themenbereiche“. Die Folien werden rechtzeitig vor den jeweiligen Vorlesungsterminen
+hochgeladen.
+## S6
+Umgang mit der Literatur
+Die Texte zur Vorlesung lesen Sie bitte in Eigenregie.
+Wissenschaftliches Lesen erfordert viel Aufmerksamkeit. Darum ist es nicht empfehlenswert,
+dies am Handybildschirm zu tun. Drucken Sie sich die Texte aus oder lesen Sie sie in einem
+geeigneten Reader auf einem Bildschirm, der es Ihnen erlaubt, eine Seite zu erfassen und lesen
+zu können und sich Anmerkungen und Markierungen zu machen.
+Streichen Sie wichtige Passagen an und machen Sie sich Notizen dazu, was Ihnen wichtig er-
+scheint. Wenn Sie etwas nicht verstehen, schreiben Sie sich die Frage in Ihren Notizen auf.
+Gerne können Sie diese Fragen auch im Forum des Moodle-Kurses oder in den Vorlesungs-
+sitzungen stellen, sodass die Dozent*innen sie beantworten können.
+
+Der Umgang mit wissenschaftlichen Texten wird in Veranstaltungen zur Einführung in wissen-
+schaftliches Arbeiten besprochen. Besuchen Sie diese Veranstaltungen, die in Ihren Fächern
+angeboten werden.
+
+Es gibt auch gute Bücher zur Einführung in das Studium, wir empfehlen zum Beispiel:
+
+Rost, F. (2018). Lern- und Arbeitstechniken für das Studium. 8. aktualisierte Aufl. Wies-
+baden: Springer VS.
+
+Das Buch ist über die Webseite der UB (Universalbibliothek Frankfurt am Main) der
+Goethe- Universität als E-Book verfügbar (für Studierende kostenlos).
+
+Wichtig: Die Folien alleine ersetzen nicht die Lektüre der Texte. Deshalb empfehlen wir Ihnen,
+sowohl die Vorlesung zu besuchen als auch die Texte zu rezipieren, um möglichst viel neues
+Wissen aus der Veranstaltung mitzunehmen.
+## S7
+Forum zur Vorlesung
+Im Forum zur Vorlesung können Sie jederzeit Ihre Fragen rund um die Vorlesungsinhalte und
+die Aufgaben stellen. Im Forum sind bereits vier Posts eröffnet, nämlich einer zu jedem The-
+menblock/jeder Lehrperson:
+
+  Inhaltliche Fragen an Prof. Dr. Julian Garritzmann / Bildungssysteme und Gesellschaft
+
+  Inhaltliche Fragen an Prof. Dr. Barbara Asbrand / Schulentwicklung
+
+  Inhaltliche Fragen an Prof. Dr. Merle Hummrich / Bildungswissenschaftliche Grundbe-
+ griffe I
+
+  Inhaltliche Fragen an Prof. Dr. Birgit Becker / Bildungswissenschaftliche Grundbegriffe
+ II
+
+Wenn sich bei Ihnen während der Lektüre der Texte oder bei der Aufgabenbearbeitung inhalt-
+liche Fragen ergeben, können Sie diese im jeweiligen Forums-Post stellen. Wir schauen regel-
+mäßig im Forum nach und antworten Ihnen zeitnah. Achten Sie bitte darauf, Ihre Frage dem
+richtigen Post/der richtigen Lehrperson zuzuordnen. Zusätzlich haben Sie in der Vorlesung na-
+türlich immer die Möglichkeit, Fragen an die Lehrenden zu adressieren.
+## S8
+Um eine Frage zu stellen, müssen Sie im jeweiligen Post auf den Button „Antworten” klicken.
+Dieser befindet sich unterhalb aller Post-Einträge. Ihre Frage gliedert sich dann in die bisher
+erstellten Beitrage ein. Möchten Sie hingegen auf einen konkreten Beitrag (und nur auf diesen)
+innerhalb eines Posts antworten, klicken Sie auf den Antworten-Butten eines bestimmten Bei-
+trages, auf den Sie sich beziehen möchten.
+
+Gerne können Sie auch einen neuen Beitrag eröffnen.
+## S9
+Online-Tutorium
+Die Vorlesung wird begleitet von den Tutor*innen Layla Laamouri und Can Ibicioglu. Die Tu-
+tor*innen kümmern sich um den Moodle-Kurs, korrigieren Ihre Aufgaben und stehen für alle
+Fragen rund um die Vorlesung und die Aufgaben zur Verfügung.
+
+Aufgaben im Online-Tutorium von Sb2
+Sie bekommen 5 thematische Aufgaben gestellt. Um zur Modulprüfung zugelassen zu werden,
+muss jeder*r Teilnehmer*in 4 der 5 Aufgaben bearbeiten und bestehen. Es gibt keine Wieder-
+holungsmöglichkeiten oder Nachbesserungsversuche für bereits gelöste Aufgaben. Stattdessen
+müssen Sie eine komplett neue Aufgabe lösen und fristgerecht einreichen, wenn Sie bei einer
+Aufgabe durchgefallen sind. Das heißt, wenn Sie bei zwei Aufgaben durchfallen, können Sie
+die Modulprüfung in diesem Semester nicht abschließen und müssen den Kurs wiederholen.
+
+Die fristgerechte und erfolgreiche Erledigung von den Aufgaben in beiden Vorlesungen
+(Sb1 und Sb2) ist Voraussetzung für die Teilnahme an der Klausur.
+
+Die Aufgabenstellungen werden im Moodle-Kurs unter dem Reiter „Aufgaben“ bereitgestellt.
+Ihre bearbeiteten Aufgaben laden Sie ebenfalls im Moodle-Kurs hoch (dies ist unten erklärt).
+Sobald die Abgabefrist abgelaufen ist, schließt sich der jeweilige Upload-Ordner automa-
+tisch und es ist nicht mehr möglich, Dokumente abzugeben. Laden Sie daher Ihre Lösungen
+bitte rechtzeitig hoch. Aufgaben, die nach Ablauf der Frist per Mail abgegeben werden, werden
+nicht akzeptiert.
+
+Bevor Sie mit der Bearbeitung der Aufgaben beginnen, sollten Sie sich gründlich mit den
+APA-Zitierregeln vertraut machen. Diese finden Sie unter dem Reiter „Wissenschaftliches
+Arbeiten“. Lesen Sie bitte zudem das Dokument „CHECKLISTE AUFGABEN”, das
+ebenfalls in Moodle-Kurs hinterlegt ist und u. a. typische Fehlerquellen beschreibt. Die
+
+korrekte Zitation ist eine wichtige Voraussetzung zum Bestehen !!
+## S10
+Format der Aufgaben
+Wichtig ist, dass Sie folgende Formalia einhalten:
+
+  Das PDF-Format ist obligatorisch.
+
+  Einreichen ausschließlich über Moodle, nicht per Mail.
+
+  Kopfzeile: Name, Matrikelnummer, universitäre E-Mail-Adresse, Datum (Sie können
+
+ ein Deckblatt gestalten, müssen aber nicht. Das Fehlen eines Deckblatts führt nicht
+
+ zum Nichtbestehen).
+
+  Benennen Sie Ihr Dokument bitte wie folgt (wie folgt meint genau wie folgt, nicht
+
+ ungefähr wie folgt): Vorname_Nachname_AufgabeX.
+
+  Text: vollständige Sätze, korrektes Deutsch inkl. Grammatik, Überschrift.
+
+  Schriftgröße 12, Zeilenabstand 1,5, Blocksatz.
+
+  1,5 – 2 DIN A4-Seiten, normale Seitenränder (2,5 cm), Standardschriften wie Arial,
+
+ Calibri oder Times New Roman, Seitenzahlen.
+
+  Beim Zitieren ist der APA-Zitationsstil zu verwenden.
+
+  Abgabefrist einhalten.
+## S11
+Einreichen der Aufgaben
+Die Aufgaben werden ausschließlich über Moodle eingereicht. Aufgaben, die Sie uns per
+Mail zukommen lassen, gelten als nicht abgegeben und werden demnach nicht gewertet.
+Um Aufgaben in Moodle hochzuladen, müssen Sie im Moodle-Kurs den Reiter der entspre-
+chenden Aufgabe auswählen. Dort gelangen Sie dann zum Upload-Ordner. Der Upload-Button
+verschwindet, sobald die Abgabefrist abgelaufen ist. Bitte geben Sie nur 4 Aufgaben ab, außer
+Sie haben eine Aufgabe nicht bestanden. Dann werden Sie dazu aufgefordert, die Zusatzaufgabe
+abzugeben.
+## S13
+Bewertung der Aufgaben
+Die Ergebnisse sind zur Wahrung der Anonymität nur individuell in Moodle einsehbar, sprich,
+sie werden nicht in Form einer Zwischenstandsliste veröffentlicht. Ihre eingereichten Aufgaben
+werden nicht mit einer Note bewertet, da die Aufgaben nur einem Teilnahmenachweis dienen
+und keine Modulprüfung darstellen (es gibt nur eine Note auf die Klausur). Stattdessen gibt es
+den Status „bestanden“/„nicht bestanden“, bzw. „100,00“ oder „00,00“ Punkte.
+## S14
+Wenn Sie keine Lösung eingereicht oder wir Ihre Aufgabe noch nicht korrigiert haben, ist dort
+keine Angabe zu finden. Sollte Ihre Aufgabe nur knapp bestanden sein, erkennen Sie dies daran,
+dass Sie nur 50,00 Punkte bekommen. Die Aufgabe ist zwar bestanden, allerdings bedeutet
+es für Sie, dass Sie bei der Bearbeitung der weiteren Aufgaben nochmal die typischen
+Fehler und Zitierregeln studieren sollten. Bestanden bedeutet nicht, dass die Aufgabe feh-
+lerfrei gelöst wurde. Wiederholungsfehler führen ebenfalls zum nicht-bestehen.
+
+Ein individuelles Feedback wird es nicht geben, ebenso wenig eine Eingangsbestätigung. Da
+mehrere hundert Studierende die Vorlesung besuchen, können wir detailliertes Feedback in der
+Vorlesung leider nicht leisten. Bei nichtbestandenen Aufgaben finden Sie jedoch einen Kom-
+mentar, der Hinweise für künftige Bearbeitungen enthält. Nehmen Sie bitte ernst, was wir in
+die Kommentare schreiben und versuchen Sie, dies künftig umzusetzen. Die Kommentare stel-
+len einen großen Mehraufwand für uns dar und wir erwarten, dass Sie unsere Hinweise berück-
+sichtigen. Sollten Sie Kommentare nicht nachvollziehen können, können Sie auch jederzeit die
+zuständigen Tutor*innen kontaktieren und um Präzisierung bitten.
+
+Bitte sehen Sie von Nachfragen ab, wann Ihre Aufgabe korrigiert wird und ob Sie bestanden
+haben. Sobald wir alle Aufgaben durchgesehen haben, informieren wir alle Studierenden per
+Rundmail. Sollte sich der Status Ihrer Aufgabe nicht verändert haben, obwohl Sie eine Lösung
+eingereicht haben und bereits eine entsprechende Rundmail verschickt wurde, kontaktieren Sie
+bitte Ihre*n zuständige*n Tutor*in. Aufgrund der vielen Einschreibungen kann die Korrektur-
+phase etwas dauern. Wir bitten daher um Geduld und Verständnis.
+## S15
+Zusätzlicher Hinweis 1: Bei den Aufgaben handelt es sich um Studienleistungen, die individuell
+zu erbringen sind. Sie können sich bei der Bearbeitung der Aufgaben mit Kommiliton*innen
+austauschen, jedoch muss jede*r eine eigene Aufgabenbearbeitung abgeben. Wenn Ihre Auf-
+gabe vollständig oder in Teilen mit dem Text einer Aufgabe übereinstimmt, die von einer ande-
+ren Person eingereicht wurde (auch in vorangegangenen Semestern), ist das ein Plagiat. Plagiate
+sind ein schweres wissenschaftliches Vergehen und führen darum automatisch zum Ausschluss
+aller Beteiligten von der Modulprüfung. Im Wiederholungsfall sind weitere Konsequenzen bis
+hin zur Exmatrikulation möglich. Wir werden in der Vorlesung eine Software einsetzen, mit der
+alle abgegebenen Aufgaben automatisch auf Plagiate getestet werden.
+
+Zusätzlicher Hinweis 2: Sie können ihre Abgabe innerhalb der Frist löschen und erneut hoch-
+laden, wenn Sie Ihre Abgabe nochmal bearbeiten möchten.
+
+WICHTIG I: Wurde Ihre Aufgabe bereits innerhalb der Abgabefrist korrigiert, können Sie keine
+neue Version mehr hochladen, da Sie schon eine Bewertung erhalten haben.
+
+WICHTIG II: Aufgrund der hohen Anzahl an Studierenden können wir Tutor*innen es uns lei-
+der NICHT leisten, jedem ein individuelles, ausführliches Feedback zu den Aufgaben zu geben
+und jeden einzelnen individuell zu betreuen, aber wir geben unser Bestes, Ihnen bei der Lösung
+der Aufgaben unterstützend zur Seite zu stehen. Beachten Sie aber: Studieren bedeutet Selbst-
+ständigkeit und Eigenverantwortung. Eine Betreuung, wie Sie sie vielleicht in der Schulzeit
+erfahren haben, entspricht nicht dem Universitätsalltag. Dort erwartet man von Ihnen, dass Sie
+sich selbst organisieren und Inhalte aneignen können. In dieser Vorlesung können Sie deshalb
+bereits zu Beginn Ihres Studiums lernen, selbstverantwortlich zu lernen und eigene Fehler zu
+suchen. Um erfolgreich zu studieren, benötigen Sie unbedingt ein gutes Selbstmanagement und
+zu diesem möchten wir Sie gerne anregen.
+## S16
+Erbrachter Teilnahmenachweis in vorherigen Semestern
+Wenn Sie bereits den aktiven Teilnahmenachweis im Online-Tutorium von BW-A/Sb2 in einem
+vergangenen Semester erworben haben, müssen Sie die Aufgaben nicht erneut bearbeiten und
+hochladen. Schicken Sie Ihrer/Ihrem zuständigen Tutor*in in diesem Fall eine E-Mail, in der
+Sie Ihren Namen, Ihre Matrikelnummer, das entsprechende Semester und die zuständige*en
+Lehrpersonen*en nennen. Wir leiten Ihre Informationen an das Zentrale Prüfungsamt für Lehr-
+amtsstudiengänge (ZPL) weiter. Dort werden Ihre Angaben geprüft. Bitte überprüfen Sie, ob
+Ihre Matrikelnummer auf der Liste der Klausureinteilung am Ende des Semesters erscheint.
+
+Auch wenn Sie die Aufgaben bereits bearbeitet haben und über die Klausurzulassung verfügen,
+müssen Sie sich dennoch zur Vorbereitung auf die Modulprüfung unbedingt mit den Vorle-
+sungsinhalten aus dem laufenden Semester auseinandersetzen, da die Inhalte der Vorlesung von
+Semester zu Semester variieren können. Ebenso müssen Sie sich rechtzeitig zur Klausur anmel-
+den, denn nur wer angemeldet ist, darf die Klausur mitschreiben.
+## S17
+Klausur
+Am Ende des Semesters wird eine elektronische Multiple-Choice-Klausur (= Modulprüfung für
+BWA-Sb1 + Sb2) geschrieben. Das Datum wird zeitnah bekannt gegeben. Die Klausur wird auf
+dem Campus Westend (PEG) in Präsenz stattfinden. Weitere Informationen (Struktur der Klau-
+sur, Zeiten, genaue Räume, Einteilungen) folgen rechtzeitig im Verlauf des Semesters.
+
+Die elektronische Prüfungsanmeldung wird nicht mehr wie bisher über QIS erfolgen. Stattdes-
+sen müssen Sie sich ab dem Sommersemester 2023 für die gewünschten Studien- und Prüfungs-
+leistungen über das Portal Goethe-Campus anmelden: www.goethe-campus.uni- frankfurt.de.
+Sie müssen sich für den Teilnahmenachweis UND die Modulprüfung anmelden. Wenn Sie in
+diesem Semester nur den Teilnahmenachweis anrechnen lassen möchten und nicht die Klausur
+mitschreiben wollen, müssen Sie sich nur für den TN anmelden.
+
+Nach Ablauf der Anmeldefrist ist es nicht mehr möglich, an der Klausur teilzunehmen. Auch
+ein Rücktritt von der Klausur ist nach Ablauf der Anmeldefrist nur aus triftigen Gründen
+möglich. Wir werden Sie aber nochmal rechtzeitig per Rundmail über die Anmeldefrist infor-
+mieren, sodass Sie sie nicht verpassen.
+## S18
+Erstmeldung
+Alle Studierende, die an der Goethe-Universität ein Lehramtsstudium beginnen (Erstsemester,
+Fachwechsel, Uniwechsel) sind verpflichtet, nach ihrer Immatrikulation oder spätestens inner-
+halb ihres ersten Fachsemesters ein Erstmeldeformular beim Zentralen Prüfungsamt für Lehr-
+amtsstudiengänge (ZPL) einzureichen. Ohne Erstmeldung sind keine Meldungen zu Mo-
+dulprüfungen möglich. Alle notwendigen Informationen dazu finden Sie hier: https://www.uni-
+frankfurt.de/102308703/ContentPage_102308703
+
+Kontakt bei Fragen bezüglich der Vorlesung und des Online-Tutoriums
+
+Für Ihre persönlichen Fragen sind die Tutor*innen zuständig. Schreiben Sie nicht den Do-
+zent*innen. Welche*r Tutor*in für Sie zuständig ist, hängt vom Anfangsbuchstaben Ihres
+Nachnamens ab. Die E-Mail-Adressen und Einteilungen finden Sie in den ersten Vorlesungs-
+wochen auf der Startseite des Moodle-Kurses.
+
+Can Ibicioglu (ibicioglu@em.uni-frankfurt.de)
+
+Layla Laamouri (laamouri@em.uni-frankfurt.de)
+## S19
+Webmail
+Bei allen universitären Angelegenheiten wird ausschließlich über den Webmail-Server kommu-
+niziert. Sehen Sie von der Verwendung privater E-Mail-Adressen ab und nutzen Sie stattdessen
+die Ihnen vom HRZ zugewiesene E-Mail (dies ist auch wichtig, damit Ihre Mails nicht als
+„Spam“ versehentlich verloren gehen können). Webmail finden Sie unter folgender Adresse:
+
+https://webmail.server.uni-frankfurt.de
+
+Der Login funktioniert analog zu OLAT und Moodle, also mit Ihrem HRZ-Account (Benutzer-
+name [z. B. s1234567] + Passwort). E-Mails von privaten Adressen werden ungelesen gelöscht.
+Bitte orientieren Sie sich bei der Formulierung Ihrer Mails an den Höflichkeitsstandards und
+bedenken Sie, dass wir oft nicht sofort antworten können (vor allem an Wochenenden). Wir
+bemühen uns aber, Ihnen schnellstmöglich zu antworten. Wichtige Anliegen (z. B. Unklarheiten
+bei den Aufgaben) sollten Sie unbedingt nicht am letzten Abgabetag per Mail an uns richten.
+
+Weitere Hinweise zur Einrichtung und Verwendung von universitären E-Mails (z. B. der Ein-
+stellung eines Alias-Namen) finden Sie auf den Seiten der E-Mail-Administration des Hoch-
+schulrechenzentrums der Universität:
+
+https://www.rz.uni-frankfurt.de/43918694/E_Mail.
+## S20
+Weitere wichtige Links für Studienanfänger/Lehr-
+amtsstudiengänge
+Folgende Links führen Sie zu den Homepages wichtiger Institutionen für Lehramtsstudi-
+engänge und zu anderen interessanten Angeboten:
+
+  Akademie für Bildungsforschung und Lehrkräftebildung (ABL): https://www.uni-
+ frankfurt.de/62115214/Akademie_f%C3%BCr_Bildungsfor-
+ schung_und_Lehrkr%C3%A4ftebildung
+
+  Zentrales Prüfungsamt für Lehramtsstudiengänge (ZPL):
+
+ https://www.uni-frankfurt.de/73861741/Das_Zentrale_Pr%C3%BCfungs-
+ amt_f%C3%BCr_Lehramtsstudieng%C3%A4ng
+
+  Die Hessische Lehrkräfteakademie:
+ https://lehrkraefteakademie.hessen.de/
+
+  Digitale Lehramtsorientierung:
+ https://main-lehramt.de/lov/#
+
+  Main-Lehramt (Online-Forum für Lehramts-Fragen):
+
+ https://main-lehramt.de/
+
+  Schreibzentrum (Unterstützung beim akademischen Schreiben/Arbeiten):
+
+ https://www.starkerstart.uni-frankfurt.de/82720027/Schreibzentrum
+
+  Studienordnungen und Modulscheine:
+ https://www.uni-frankfurt.de/62156132/Studienordnungen Modulscheine
+
+  Verschiedene Kontakte zu unterschiedlichen universitären Anliegen in den Lehr-
+ amtsstudiengängen:
+
+ https://www.uni-frankfurt.de/63261384/Kontaktseite
+## S21
+Haben Sie weitere Fragen?
+Wenn Sie weitere Fragen haben, die hier nicht beantwortet wurden, können Sie in Moodle auf
+folgende Hilfsmittel zugreifen:
+
+  FAQs
+
+  Checkliste Aufgaben
+
+  APA-Folien
+
+  Forum
+
+  Austausch mit Kommilitonen*innen
+
+Sollten Sie dort keine passende Antwort finden, können Sie uns gerne jederzeit kontaktieren.
+
+Wir wünschen Ihnen einen guten Start in das Semester und viel Erfolg bei der Bearbeitung der
+Aufgaben!
+
+Ihr BW-A/Sb2-Team

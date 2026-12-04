@@ -1,0 +1,4629 @@
+# Arbeitsheft Arithmetik (a2).pdf
+Pfad: Claude/Material/G1 Arithmetik
+Id: 1xJU36FHFddGvuG5XPs-PSvUJLk2EeDxp
+## S1
+Arbeitsheft Arithmetik
+Ricarda Holland und Jessica Hoth
+
+ Version 1 - WiSe 25/26
+## S2
+Inhalte
+1 Einführung 3
+ 1.1 Grundlage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+ 1.2 Zur Arbeit mit dem vorliegenden Arbeitsheft zur Schularithmetik . . . . . . . . . . . . . 4
+
+2 A1 6
+ 2.1 Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+ 2.2 Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+
+3 A2 9
+ 3.1 Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+ 3.2 Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+ 3.3 Rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+4 B1 19
+ 4.1 Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+ 4.2 Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+ 4.3 Rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+
+5 B2 39
+ 5.1 Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+ 5.2 Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+ 5.3 Rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+
+6 C1 66
+a26.1
+ 6.2
+ 6.3
+
+7 C2
+ 7.1
+ 7.2
+ 7.3
+ Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Natürliche Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Ganze Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Rationale Zahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8 Merkseite
+
+9 Impressum
+ 66
+ 70
+ 75
+
+ 84
+ 84
+ 87
+ 88
+
+ 96
+
+ 98
+
+ 2
+## S3
+1 Einführung
+
+ Intro
+1.1 Grundlage
+Die Arbeitshefte Arithmetik und Algebra entstammen dem Projekt a2 von Ricarda Holland, Carolin Wosch,
+Tobias Rolfes und Jessica Hoth.
+
+Hintergrund des Projekts:
+Vielen Studierenden fällt der Start in einen mathematikhaltigen Studiengang schwer. Das für die Uni-
+versität vorausgesetzte Schulwissen ist oftmals nicht mehr ausreichend präsent. Insbesondere in der
+Arithmetik und der Algebra treten vermehrt Schwierigkeiten auf. Dabei sind die arithmetischen und al-
+gebraischen Basiskompetenzen für alle weiteren mathematischen Teilgebiete und somit für ein erfol-
+greiches Studium von elementarer Bedeutung.
+Aus diesem Grund haben wir das Projekt a2 ins Leben gerufen, in welchem entsprechende Diagnosetests
+für die Schularithmetik und Schulalgebra und darauf abgestimmte Fördermaterialien entwickelt wur-
+den. Durch die enge Verzahnung zwischen Diagnostik und Förderung möchten wir Ihnen den Start in Ihr
+Studium erleichtern.
+Sie als Studierende sollen durch den Diagnosetest die Möglichkeit erhalten, ein individuelles Feedback in
+Bezug auf Ihre arithmetischen oder algebraischen Basiskompetenzen zu erhalten. Die Rückmeldung er-
+folgt dabei durch die Einordnung in eine Kompetenzstufe von A1 bis C2 (ähnlich wie beim Europäischen
+Referenzrahmen für Sprachen). Anhand dieses Feedbacks können Sie Ihr vorhandenes Wissen weiter
+festigen und mögliche Wissenslücken gezielter aufarbeiten.
+a2
+Für weitere Informationen und bei Fragen besuchen Sie unsere Webseite mathtest.de oder kontaktieren
+Sie uns über: kontakt@mathtest.de. Das vollständige Kompetenzstufenmodell können Sie ebenfalls auf
+unserer Homepage oder über den nachfolgenden QR-Code abrufen.
+
+ 3
+## S4
+1.2 Zur Arbeit mit dem vorliegenden Arbeitsheft zur Schularithmetik
+Intro
+
+ Das Arbeitsheft a2 Arithmetik bietet die Möglichkeit zur adaptiven Aufarbeitung schularithmetischer In-
+ halte. Sie finden Übungsmaterial, das empirisch validierten Kompetenzstufen zugeordnet wurde.
+
+ 1. Absolvieren des Diagnosetests für Zuordnung
+ zu einer der Kompetenzstufen A1–C2 (z. B. B2)
+
+ 2. Bearbeitung aller Inhaltsbereiche auf dieser Kompetenzstufe
+ (z. B. B2) (natürliche, ganze und rationale Zahlen)
+
+ 3. Bearbeitung aller Inhaltsbereiche auf der nächsthöheren Stufe
+ (z. B. C1)
+
+ 4. Erneute Absolvierung des Diagnosetests
+
+ Innerhalb einer Kompetenzstufe und pro Inhaltsbereich (Natürliche, Ganze, Rationale Zahlen) enthält
+ das Arbeitsheft folgende Elemente:
+
+ • Kompetenzbeschreibung am Anfang des Kapitels, sodass Ihnen die Inhalte der jeweiligen Kom-
+ petenzstufe bekannt sind
+ Kompetenzen
+a2 1
+ ...
+
+ • Merkkästen (mit einem Worked-Example)
+
+ Merkkasten
+ ...
+
+ • Übungsaufgaben
+ Lösen Sie die folgenden Übungsaufgaben.
+
+ a) ...
+ b) ...
+ c) ...
+ d) ...
+
+ – Smileys neben jeder Aufgabe zum Reflektieren der Bearbeitung
+
+ • Reflexionskästen mit Kompetenzbeschreibungen zur Selbsteinschätzung, sodass Sie Ihre Bear-
+ beitungen im Kapitel reflektieren können
+
+ Reflexionskasten
+ ...
+
+ 4
+## S5
+• Lösungen zum Kontrollieren Ihrer Bearbeitungen
+
+ Intro
+ • Merkseite mit einer Zusammenfassung der wichtigsten Begriffe, Regeln und Verfahren zum Nach-
+ sehen
+
+ Sollten Sie zusätzlich/nachträglich Diagnose- und Trainingsbedarf in der Algebra haben, erhalten
+Sie unter kontakt@mathtest.de weitere Informationen zum strukturgleichen Vorgehen wie in der Arith-
+metik.
+
+a2
+ 5
+## S6
+2 A1
+A1
+
+ 2.1 Natürliche Zahlen
+ Kompetenzen
+ • Halbschriftliche Addition (schrittweise) ausführen
+
+ • Zusammenhänge von wiederholter Addition und Multiplikation erkennen
+
+ Schrittweises Rechnen bei der halbschriftlichen Addition
+ Beim schrittweisen Rechnen wird eine Zahl (Summand) in kleinen Teilen zu einer anderen
+ dazugerechnet.
+ Dies ist im Normalfall die zweite Zahl (zweiter Summand), die oft in ihre Stellenwerte zerlegt wird
+ (siehe Beispiel 1). Andere Zerlegungen sind möglich (siehe Beispiel 2, wo in Schritten addiert
+ wurde) ebenso wie die Zerlegung des ersten Summanden.
+
+ Beispiel 1 Beispiel 2
+ 5 7 + 3 5 = 9 2 5 7 + 3 5 = 9 2
+ 5 7 + 3 0 = 8 7 5 7 + 3 = 6 0
+ 8 7 + 5 = 9 2 6 0 + 3 2 = 9 2
+a2 1 Berechnen Sie die Aufgabe mit schrittweiser Addition:
+
+ a) 328 + 64 = b) 574 + 17 = c) 748 + 39 = d) 410 + 925 =
+
+ Zusammenhänge zwischen wiederholter Addition und Multiplikation
+ Es gibt unterschiedliche Varianten, eine Rechnung zu notieren. Wenn bei einer Plusaufgabe immer
+ die gleiche Zahl (Summand) addiert wird, kann man auch eine Malaufgabe daraus machen, bei der
+ die addierte Zahl so oft multipliziert wird, wie sie addiert wurde.
+
+ Beispiel
+ Plusaufgabe: 5 + 5 + 5 = 15
+ 3 mal 5 gleich 15
+ Malaufgabe: 3 · 5 = 15
+
+ Seite 6
+## S7
+Natürliche Zahlen
+
+ A1
+ 2 Notieren Sie eine passende Plusaufgabe oder Malaufgabe:
+
+ a) 10 + 10 + 10 + 10 = . . . . . . . . . . . . . . . .
+
+ b) 4 · 4 = . . . . . . . . . . . . . . . .
+
+ c) 2 + 2 + 2 + 2 + 2 + 2 = . . . . . . . . . . . . . . . .
+
+ d) 7 · 12 = . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann die halbschriftliche Addition (schrittweise) ausführen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Zusammenhänge von wiederholter Addition und Multiplikation erken- ❑ ❑ ❑ ❑ ❑
+ nen.
+a2
+ Seite 7
+## S8
+Ganze Zahlen
+
+ 2.2 Ganze Zahlen
+A1
+
+ Kompetenzen
+ • Die Nachbarzahlen einer negativen Zahl bestimmen
+
+ Nachbarzahlen negativer Zahlen
+ Als Nachbarzahlen bezeichnet man Zahlen, die -1 oder +1 der eigentlichen Zahl sind.
+ Bei zwei negativen Zahlen muss man darauf achten, dass eine höhere negative Zahlen kleiner sind
+ als eine niedrigere negative Zahlen, da diese weiter von der 0 entfernt sind.
+
+ Beispiel -5
+
+ -1 +1
+
+ -9 -8 -7 -6 -5 -4 -3 -2 -1 0 1
+
+ Die Nachbarzahlen sind -6 und -4, da -5 - 1 = -6 und -5 + 1 = -4 ist.
+
+ 3 Notieren Sie die Nachbarzahlen der Zahl:
+
+ a) - 56: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 b) - 299: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) - 1: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) - 435: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann die Nachbarzahlen einer negativen Zahl bestimmen. ❑ ❑ ❑ ❑ ❑
+
+ Seite 8
+## S9
+3 A2
+
+ A2
+3.1 Natürliche Zahlen
+
+ Kompetenzen
+ • Punkte in einem Rechtecksmuster in eine Zahl übersetzen
+
+ • Zahlen aus einer sprachlichen in eine symbolisch-formale Darstellung überführen
+
+ • Eine Zahl auf einem Strich auf dem Zahlenstrahl zuordnen
+
+ • Division im Zahlenraum bis 100 durchführen
+
+ • Halbschriftliche Division (schrittweise) ausführen
+
+ • Schriftliche Addition mit einem Übertrag ausführen
+
+ • Hierarchie der Rechenregeln reflektieren
+
+ Zahlen in Punkteanordnungen
+ Zahlen können als Anzahlen repräsentiert werden, beispielsweise mithilfe von Punkten.
+ Sind Punkte in Form eines Rechtecks angeordnet, kann man die Anzahl durch das
+a2 Malrechnen (Multiplizieren) der Anzahl an Punkten je Zeile und Spalte bestimmen.
+
+ Beispiel
+
+ Jeweils 4 Punkte in jeder Zeile und 3 Punkte in jeder Spalte ergibt 3 · 4 = 12 Punkte insgesamt.
+
+ 1 Notieren Sie die passende Multipliktionsaufgabe und die hiermit
+ bestimmbare Anzahl an Punkten:
+
+ a) b) c) d)
+
+ Seite 9
+## S10
+Natürliche Zahlen
+
+ Zahlen auf dem Zahlenstrahl
+A2
+
+ Zahlen können unterschiedlich repräsentiert werden, beispielsweise auf einem Zahlengstrahl.
+ Wenn nicht alle Zahlen ausgewiesen sind, muss der Abstand beachtet werden, mit
+ welchem die Zahlen notiert sind, um Zahlen dazwischen identifizieren zu können.
+
+ Beispiel
+
+ 3 6 8
+
+ 0 2 4 6 8
+
+ 2 Notieren Sie die Zahl, auf welche der Pfeil zeigt:
+
+ a)
+a2 0
+
+ 0
+ 10
+
+ c)
+ 20
+
+ 100
+ 30
+
+ 200
+ 40 50
+
+ 300
+ 60 70
+
+ 400
+ 80
+
+ 500
+ 90
+
+ b)
+
+ 0 2 4 6 8 10 12 14 16 18 20
+
+ d)
+
+ 0 15 30 45 60 75 90 105 120
+
+ a) b) c) d)
+
+ Seite 10
+## S11
+Natürliche Zahlen
+
+ Division im Zahlenraum bis 100
+
+ A2
+ Divisionsaufgaben können von der Multiplikation als Umkehraufgabe abgewandelt werden.
+
+ Mögliche Aufgaben, die von einer 1*1 Tafel als Umkehraufgabe genutzt werden können:
+ 10 · 10
+ 9 · 10 = 100 10 · 9
+ 8 · 10 = 90 9 · 9 = 90 10 · 8
+ 7 · 10 = 80 8 · 9 = 81 9 · 8 = 80 10 · 7
+ 6 · 10 = 70 7 · 9 = 72 8 · 8 = 72 9 · 7 = 70 10 · 6
+ 5 · 10 = 60 6 · 9 = 63 7 · 8 = 64 8 · 7 = 63 9 · 6 = 60 10 · 5
+ 4 · 10 = 50 5 · 9 = 54 6 · 8 = 56 7 · 7 = 56 8 · 6 = 54 9 · 5 = 50 10 · 4
+ 3 · 10 = 40 4 · 9 = 45 5 · 8 = 48 6 · 7 = 49 7 · 6 = 48 8 · 5 = 45 9 · 4 = 40 10 · 3
+ 2 · 10 = 30 3 · 9 = 36 4 · 8 = 40 5 · 7 = 42 6 · 6 = 42 7 · 5 = 40 8 · 4 = 36 9 · 3 = 30 10 · 2
+ 1 · 10 = 20 2 · 9 = 27 3 · 8 = 32 4 · 7 = 35 5 · 6 = 36 6 · 5 = 35 7 · 4 = 32 8 · 3 = 27 9 · 2 = 20 10 · 1
+ = 10 1 · 9 = 18 2 · 8 = 24 3 · 7 = 28 4 · 6 = 30 5 · 5 = 30 6 · 4 = 28 7 · 3 = 24 8 · 2 = 18 9 · 1 = 10
+ =9 1 · 8 = 16 2 · 7 = 21 3 · 6 = 24 4 · 5 = 25 5 · 4 = 24 6 · 3 = 21 7 · 2 = 16 8 · 1 =9
+ =8 1·7 = 14 2·6 = 18 3·5 = 20 4·4 = 20 5·3 = 18 6·2 = 14 7·1 = 8
+ =7 1·6 = 12 2·5 = 15 3·4 = 16 4·3 = 15 5·2 = 12 6·1 =7
+ =6 1·5 = 10 2·4 = 12 3·3 = 12 4·2 = 10 5·1 =6
+ =5 1·4 =8 2·3 =9 3·2 =8 4·1 =5
+ =4 1·3 =6 2·2 =6 3·1 =4
+ =3 1·2 =4 2·1 =3
+ =2 1·1 =2
+ =1
+
+ 3 Dividieren Sie die Zahlen, indem Sie die passende Umkehraufgabe
+a2 nutzen:
+
+ a) 81 : 9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 42 : 7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 36 : 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 56 : 8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Halbschriftliche Division (schrittweise)
+ Beim schrittweisen Rechnen wird eine Zahl in kleinen Teilen geteilt (dividiert). Hierbei
+ kann die eine Zahl unterschiedlich aufgeteilt werden, um die Rechnung zu vereinfachen.
+
+ Beispiel 133 : 7
+ Ein leicht zu teilender Teil von 133 wäre 70.
+ Wenn 70 durch 7 geteilt wird, ergibt dies 10, sodass noch 63 übrig bleiben.
+
+ 1 3 3 : 7 = 1 9
+ 7 0 : 7 = 1 0
+ 6 3 : 7 = 9
+
+ 63 geteilt durch 7 ergibt 9, insgesamt erhält man also 133 : 7 = 19.
+
+ Seite 11
+## S12
+A2 Natürliche Zahlen
+
+ 4 Berechnen Sie die Aufgabe halbschriftlich mit der Strategie
+ "schrittweises Rechnen":
+
+ a) 544 : 4 = b) 189 : 9 = c) 276 : 3 = d) 37944 : 6 =
+
+ Schriftliche Addition
+ Die Zahlen werden stellengerecht untereinander geschrieben. Anschließend addiert man die Zif-
+ fern in jeder Spalte, wobei vom kleinsten zum größten Stellenwert (also von rechts nach links)
+ gearbeitet wird.
+ Ist das Ergebnis an einer Stelle größer als 10, notiert man den Zehner als
+a2 kleine 1 in der nächsten Spalte und den Einer unter den addierten Ziffern.
+
+ Beispiel
+
+ 5
+ +
+ 2 3 6 9
+ 3 7
+ + 4 1 2 7
+
+ Berechnen Sie die Aufgabe schriftlich:
+ 1
+ 6 5 3 3
+ 2
+
+ a) 520 + 391 = b) 17 + 349 + 14 = c) 922 + 999 = d) 147 + 537 + 368 =
+
+ Seite 12
+## S13
+Natürliche Zahlen
+
+ Rechenregeln
+
+ A2
+ Es gibt Vorgaben (Konventionen), die beim Rechnen berücksichtigt werden müssen.
+ Zuerst müssen in einer Aufgabe alle Teile mit einer Klammer berechnet, dann Punktrechnung und
+ als letztes Strichrechnung vollzogen werden.
+ Grundsätzlich wird nach diesen vorrangigen Regeln von links nach rechts gerechnet.
+
+ Beispiel Der Term lautet: 49 : 7 · (17 + 8) · 3 + 2.
+ Zuerst wird der Teil des Terms in Klammern berechnet: 49 : 7 · 25 · 3 + 2. Anschließend folgen
+ die Teile des Terms, in denen multipliziert oder dividiert wurde (Punktrechnung), wobei von links
+ nach rechts vorgegangen werden kann: 7 · 25 · 3 + 2 = 175 · 3 + 2 = 525 + 2 = 527.
+
+ 6 Markieren und nummerieren Sie die Teile im Term nach Relevanz.
+ Berechnen Sie anschließend den Term in korrekter Reihenfolge:
+
+ a) 35 : 7 + 9 · 10 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (14 + 9) : 5 - 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 49 · 5 + (8 : 4 - 2) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 525 : (17 + 8) + 9 · 4 - (34 : 17) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+a2
+ Ich kann Punkte in einem Rechtecksmuster in eine Zahl übersetzen.
+ Ich kann eine Zahl auf einem Strich auf dem Zahlenstrahl zuordnen.
+ Ich kann Division im Zahlenraum bis 100 durchführen.
+ Ich kann halbschriftliche Division (schrittweise) ausführen.
+ Ich kann schriftliche Addition mit einem Übertrag ausführen.
+ Ich kann die Hierarchie der Rechenregeln reflektieren.
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+
+ Seite 13
+## S14
+Ganze Zahlen
+
+ 3.2 Ganze Zahlen
+A2
+
+ Kompetenzen
+ • Zahlen aus einer sprachlichen in eine symbolisch-formale Darstellung überführen
+
+ • Eine Zahl einem Strich auf der Zahlengeraden zuordnen und umgekehrt
+
+ • Zwei Zahlen vergleichen (eine mit, eine ohne Vorzeichen)
+
+ • Drei Zahlen der Größe nach ordnen
+
+ Zahlen in sprachlicher und symbolisch-formaler Darstellung
+ Zahlen können auf unterschiedliche Weise dargestellt werden.
+ Ist eine Zahl als Zahlwort geschrieben, hilft es, dieses in Abschnitten von drei Stellen zu lesen und
+ dabei die Zahl mit Ziffern zu notieren.
+ Einige Zahlen werden andersherum gesprochen als notiert, weshalb beim
+ Notieren der Ziffern auf den jeweiligen Stellenwert geachtet werden muss.
+
+ Beispiel zwölftausendsiebenhundertdreiundneunzig
+ Für "zwölftausend" notieren wir 12, für siebenhundertdreiundneunzig folgt 12.793.
+
+ 7 Notieren Sie das Zahlwort als Zahl:
+a2 a) elf Millionen fünfhunderttausendeins: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) zweitausenddreihundertfünfundvierzig: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) eine Million neunhundertdreiundzwanzigtausend: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) vierundzwanzigtausendneunhundersiebenunddreißig: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Zahlen auf einer Zahlengeraden
+ Zahlen können unterschiedlich repräsentiert werden, beispielsweise auf einer Zahlengeraden. Die
+ Zahlen kleiner 0 (links von der 0) bezeichnen wir als negative Zahlen, was durch das Minus "-"
+ ausgedrückt wird.
+
+ Beispiel
+
+ -9 -1 8
+
+ -9 -8 -7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 6 7 8 9
+
+ Seite 14
+## S15
+Ganze Zahlen
+
+ A2
+8 Notieren Sie die Zahl, auf die der Pfeil zeigt oder markieren Sie mit einem
+ Pfeil die gesuchte Zahl:
+
+ a)
+
+ -50 -40 -30 -20 -10 0 10 20 30 40 50
+ b)
+
+ 50 100 150 200 250
+
+ -25 0 25 50 75
+
+ -735 -720 -705 -690 -675 -660 -645 -630
+a2
+9
+ a) . . . . . . . . . . . . . . . .
+
+ Zahlen vergleichen
+ b) . . . . . . . . . . . . . . . . c) -12
+
+ Wenn eine Zahl negativ und eine Zahl positiv ist, so ist die negative Zahl immer die kleinere.
+
+ Beispiel 248 > -249, da -249 kleiner als 0 ist
+
+ Vergleichen Sie die Zahlen, setzen Sie <, > oder = ein:
+ d) -666
+
+ a) 2 □ -5
+
+ b) -32 □ 31
+
+ c) 700 □ -800
+
+ d) -435 □ -435
+
+ Seite 15
+## S16
+Ganze Zahlen
+
+ Zahlen ordnen
+A2
+
+ Um zu identifizieren, welche von drei gegebenen Zahlen die kleinste und welche die größte Zahl
+ ist, können drei Informationen genutzt werden:
+
+ • negative und positive Zahl: Die positiven Zahlen sind immer größer als die negativen Zahlen.
+
+ • negative Zahlen: Je mehr Stellen desto kleiner eine Zahl. Bei gleich vielen Stellen müssen die
+ Ziffern in den jeweiligen Stellenwerten betrachtet werden, wobei beim größten Stellenwert
+ begonnen wird. Die Zahl mit der größeren Ziffer an dem höheren Stellenwert ist die kleinere
+ Zahl.
+
+ • positive Zahlen: Je mehr Stellen desto größer ist eine Zahl. Bei gleich vielen Stellen müssen
+ die Ziffern in den jeweiligen Stellenwerten betrachtet werden, wobei beim größten Stellen-
+ wert begonnen wird. Die Zahl mit der größeren Ziffer in dem höheren Stellenwert ist die
+ größere Zahl.
+
+ Um Zahlen der Größe nach zu ordnen, wird die kleinste Zahl zuerst identifiziert.
+
+ Beispiel 12,-17, -35
+ Zwei Zahlen haben ein negatives Vorzeichen: -17 und -35. Beide Zahlen haben zwei Stellen, jedoch
+ ist -35 kleiner, da sie an der größeren Stelle (Zehner) eine 3 und -17 nur eine 1 hat.
+ Im Vergleich dazu ist 112 positiv und damit größer als die beiden negativen Zahlen.
+ Die Zahlen nach Größe geordnet lauten also: -35, -17, 12.
+a2 10
+ -35
+
+ Ordnen Sie die Zahlen von klein nach groß:
+ -17 0
+
+ a) 518, -223, 660: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) -1298, -3156, 5283: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1243, -1243, -3142: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 12
+
+ d) 714, -11, 14, -5: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann Zahlen aus einer sprachlichen in eine symbolisch-formale Darstellung ❑ ❑ ❑ ❑ ❑
+ überführen.
+
+ Ich kann eine Zahl einem Strich auf der Zahlengeraden zuordnen und ❑ ❑ ❑ ❑ ❑
+ umgekehrt.
+
+ Ich kann zwei Zahlen vergleichen (eine mit, eine ohne Vorzeichen). ❑ ❑ ❑ ❑ ❑
+ Ich kann drei Zahlen der Größe nach ordnen. ❑ ❑ ❑ ❑ ❑
+
+ Seite 16
+## S17
+Rationale Zahlen
+
+3.3 Rationale Zahlen
+
+ A2
+ Kompetenzen
+ • Zum Teil eines Ganzen einen passenden Bruch wählen
+
+ • Prozentwert berechnen wenn Kommaverschiebung des Grundwerts möglich
+
+ Darstellen von Brüchen
+ Brüche können auf unterschiedliche Weise dargestellt werden.
+ Wird ein Bruch als Kreis dargestellt, wird der Kreis in gleich große Teile unterteilt. Die Gesamtan-
+ zahl aller Teile des Kreises bildet die Zahl unten (Nenner), die Anzahl der markierten Teile bildet
+ die Zahl oben (Zähler).
+ Alle Kreissegmente müssen dabei exakt gleichgroß sein. So zeigt der gefärbte Anteil am
+ Gesamtkreis den Wert des Bruchs.
+
+ Beispiel
+ 1
+ 3
+
+ Hier ist der Kreis in drei gleichgroße Stücke geteilt, von denen eines markiert ist. Daher wird hier
+ der Bruch 13 dargestellt.
+a2
+ 11 Ordnen Sie den Bildern passende Brüche zu:
+
+ 2
+ 8
+
+ 1
+ 2
+
+ 3
+ 7
+
+ 5
+ 6
+
+ Seite 17
+## S18
+Rationale Zahlen
+
+ Prozentwert berechnen
+A2
+
+ Der Prozentwert kann identifiziert werden, indem der Prozentsatz (angegebener Prozentanteil) als
+ Anteil des Grundwerts (der gegebenen Zahl) berechnet wird.
+ Hierbei kann es helfen, den Prozentsatz in eine Kommazahl (Dezi-
+ malzahl) umzuwandeln und diese mit dem Grundwert zu multiplizieren.
+
+ Beispiel
+
+ 10 % von 145
+
+ Anteil (Prozentsatz p %) Gegebene Zahl / Ganzes (Grundwert G)
+
+ 10 % sind 0,1 als Kommazahl (Dezimalzahl)
+ 0,1 · 145 sind 14,5
+ Der Prozentwert ist also 14,5.
+
+ 12 Berechnen Sie den Prozentwert:
+
+ a) 1 % von 320: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 50 % von 94: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 c) 20 % von 2300: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 10 % von 753,7: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann zum Teil eines Ganzen einen passenden Bruch wählen.
+
+ Ich kann Prozentwert berechnen, wenn Kommaverschiebung des Grundwerts
+ möglich.
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ Seite 18
+## S19
+4 B1
+
+ B1
+4.1 Natürliche Zahlen
+ Kompetenzen
+ • Zahlen aus einer sprachlichen in eine symbolisch-formale Darstellung überführen
+
+ • Zahlen aus einer Stellenwerttafel in eine symbolisch-formale Darstellung überführen
+
+ • Addition (Vereinigung) ausführen
+
+ • Zahlen subtrahieren
+
+ • Passende Überschläge für eine Addition mit drei/vier Zahlen wählen
+
+ • Passende Überschläge für eine Subtraktion mit drei/vier Zahlen wählen
+
+ • Halbschriftliche Subtraktion (Stellenweise) ausführen
+
+ • Halbschriftliche Multiplikation ausführen
+
+ • Schriftliche Subtraktion mit Übertrag ausführen
+
+ Darstellung von Zahlen (sprachlich, symbolisch-formal, ikonisch)
+ Zahlen können unterschiedlich repräsentiert werden. In einer Stellenwerttafel können die ver-
+a2 schiedenen Stellen einer natürlichen Zahl abgelesen werden. Hierbei stellen wir die Zahlen im
+ Zehnersystem dar. Der Wert einer Ziffer hängt dabei von der Position (Stelle) innerhalb der Zahl
+ ab. Es wird bei 10 zur nächstgrößeren Einheit gebündelt. Statt der entsprechenden Ziffer kann die
+ Zahl auch mit Punkten dargestellt werden.
+ Die Struktur der Stellenwerttafel kann hilfreich sein, um ein Zahlwort auszusprechen oder zu
+ schreiben, da immer drei Stellen zusammen betrachtet werden können.
+
+ H
+ Milliarden
+
+ gefüllt.
+ Z E H
+ Millionen
+ Z E H
+ Tausender
+ Z E H
+ Einer
+ Z E
+ Nicht gefüllte Stellen werden vorne ausgelassen, hintenstehende leere Stellen werden mit 0
+
+ Ist eine Zahl als Zahlwort geschrieben, hilft es, dieses in Abschnitten von drei Stellen zu lesen und
+ dabei die Zahl mit Ziffern zu notieren.
+ Einige Zahlen werden andersherum gesprochen als notiert, weshalb beim Notieren der Ziffern auf
+ den jeweiligen Stellenwert geachtet werden muss.
+
+ Beispiel
+ Milliarden Millionen Tausender Einer
+ H Z E H Z E H Z E H Z E
+ 8 0 3 8 7 2 0 0 5
+ Hier wird die Zahl 803.872.005 (achthundertdrei Millionen achthundertzweiundsiebzig-
+ tausendundfünf) dargestellt.
+
+ Seite 19
+## S20
+B1 Natürliche Zahlen
+
+ 1 Notieren Sie die Zahl mit Ziffern:
+
+ a) siebzehntausenddreihundertzwölf
+ ...........................................
+
+ b) neun Milliarden neunhundertsiebenundneunzig Millionen dreihundert
+ ...........................................
+
+ c) vierhundertzwanzig Millionen dreihundertachtzigtausendsechshundertdrei
+ ...........................................
+
+ d) fünfundsiebzig Millionen dreihunderttausendundachtzig
+ ...........................................
+
+ 2 Notieren Sie die Zahl aus der Stellenwerttafel mit Ziffern:
+ Billionen Milliarden Millionen Tausender Einer
+ H Z E H Z E H Z E H Z E H Z E
+ a) 8 3 8 7 2 5
+a2 b)
+ c)
+ d)
+
+ a)
+ 8 3
+ 1
+
+ Zahlen addieren durch Ergänzen
+ b)
+ 9
+
+ 7
+ 3
+ 2
+ 9
+ 3
+ 4
+
+ c)
+ 2
+
+ 7
+ 4
+ 3
+
+ d)
+ 3
+
+ 4
+
+ Beim Ergänzen muss eine Zahl gefunden werden, zu welcher nach Addition einer zweiten Zahl
+ (zweiter Summand genannt) ein bestimmtes Ergebnis (Summe) erreicht wird. Es kann dabei
+ helfen, sich die passende Subtraktionsaufgabe vorzustellen (Ergebnis - zweite Zahl = erste Zahl).
+
+ Beispiel + 2414 = 6314
+ Man denke sich die passende Subtraktionsaufgabe 6314 - 2414 und erhält 3900.
+
+ 3 Ergänzen Sie die Additionsaufgaben:
+
+ a) + 37 = 290
+
+ b) + 14 = 108
+
+ c) + 2743 = 29471
+
+ d) + 415 = 1412
+
+ Seite 20
+## S21
+Natürliche Zahlen
+
+ überschlagendes Rechnen
+
+ B1
+ Überschlagsrechnungen können dann helfen, wenn kein genaues Ergebnis im Kontext der Aufgabe
+ nötig ist. Hierbei werden Zahlen gerundet, um ein Gefühl für die Größenordnung des Ergebnisses
+ erhalten zu können. Es gilt wie beim Runden von Zahlen, dass größer gleich 5 auf-, kleiner als
+ 5 abgerundet wird. Zusätzlich kann man sich bei einer Überschlagsrechnung an der Anzahl der
+ Stellen der Zahlen orientieren.
+ Umso höher die Stelle, auf die gerundet wird, desto ungenauer wird das Ergebnis.
+
+ Beispiel 9364 + 2916 + 4937 ≈ 9400 + 2900 + 4900 ≈ 17200
+
+ 4 Notieren Sie eine passende Überschlagsrechnung für den Additionsterm:
+
+ a) 9302 + 20348 + 2342 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 521 + 117 + 50 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2934 + 28345 + 3840 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 193 + 8264 + 234 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 5 Notieren Sie eine passende Überschlagsrechnung für den Subtraktion-
+ sterm:
+a2
+ a) 2049585 - 293742 - 2304 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 4029471 - 3763 - 119 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 9831645 - 9142 - 9032 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 2399 - 1247 - 111 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ halbschriftliche Subtraktion
+ Beim stellenweisen Rechnen wird eine Zahl in ihre Stellenwerte zerlegt, sodass Subtrak-
+ tionsaufgaben je Stellenwert (Einer, Zehner...) entstehen. Diese Art des halbschriftlichen
+ Rechnens kann dann schwierig werden, wenn die Stellenwerte der zweiten Zahl (Sub-
+ trahend) größer sind als die der ersten Zahl (Minuend), da so negative Zahlen entstehen.
+
+ Beispiel
+
+ 9 6 - 2 5 = 7 1
+ 9 0 - 2 0 = 7 0
+ 6 - 5 = 1
+
+ Seite 21
+## S22
+B1 Natürliche Zahlen
+
+ 6 Rechnen Sie die Subtraktionsaufgabe halbschriftlich stellenweise:
+
+ a) 9364 - 2345 = b) 2349 - 1237 = c) 5825 - 914 = d) 7639 - 1408 =
+
+ halbschriftliche Multiplikation
+ Beim schrittweisen Rechnen wird eine Zahl in kleinere Teile zerlegt, sodass verschiedene, leichtere
+ Multiplikationsaufgaben entstehen. Hierbei muss aufgepasst werden, dass jeder Stellenwert der
+ einen Zahl mit dem der anderen multipliziert wird.
+ Auch kann man sich zunutze machen, wenn eine Zahl besonders nah an einer "glatten" Zahl ist,
+ mit welcher die Aufgabe leichter zu bewältigen ist.
+ Beispielsweise kann man eine Multiplikation mit 98 gut zu 100 ableiten.
+a2 Beispiel 43 · 415
+ Hierbei kann es helfen, erst 40 · 400 = 16000 und dann 40 · 15 = 600 und dann 3 · 415 = 1245 zu
+ rechnen.
+ 4 3
+ 4 0
+ 4 0
+ 3
+ · 4 1 5 = 1 7 0 1 5
+ · 4 0 0 = 1 6 0 0 0
+ · 1 5 =
+ · 4 1 5 =
+
+ Insgesamt erhält man 16000 + 600 + 415 = 17015.
+ 6 0 0
+ 1 2 4 5
+
+ 7 Rechnen Sie die Multiplikationsaufgabe halbschriftlich:
+
+ a) 905 · 38 = b) 15 · 97 = c) 34 · 523 = d) 14 · 617 =
+
+ Seite 22
+## S23
+Natürliche Zahlen
+
+ schriftliche Subtraktion
+
+ B1
+ Die Zahlen werden stellengerecht untereinander geschrieben. Anschließend subtrahiert man die
+ unteren Ziffern von der oberen Ziffer in jeder Spalte.
+ Soll mehr abgezogen werden, als zur Verfügung steht, nutzt man ein Bündel der nächstgrößeren
+ Einheit (Zehner) und notiert eine kleine 1 als aufgebündelten nächsthöheren Stellenwert in der
+ nächsten Spalte.
+
+ Beispiel
+
+ 2 3 6 7
+ - 4 6 2
+ - 1 1 7
+ 1 1 1
+ 1 7 8 8
+
+ 8 Berechnen Sie die Subtraktionsaufgabe schriftlich:
+
+ a) 578 - 282 = b) 31456 - 30561 = c) 94873 - 2948 = d) 2847 - 917 =
+a2
+ Reflexionskasten
+ Ich kann Zahlen aus einer sprachlichen in eine symbolisch-formale Darstellung
+ überführen.
+
+ Ich kann Zahlen aus einer Stellenwerttafel in eine symbolisch-formale Darstel-
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+ lung überführen.
+
+ Ich kann Addition (Vereinigung) ausführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlen subtrahieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann passende Überschläge für eine Addition mit drei/vier Zahlen wählen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann passende Überschläge für eine Subtraktion mit drei/vier Zahlen ❑ ❑ ❑ ❑ ❑
+ wählen.
+
+ Ich kann halbschriftliche Subtraktion (Stellenweise) ausführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann halbschriftliche Multiplikation ausführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann schriftliche Subtraktion mit Übertrag ausführen. ❑ ❑ ❑ ❑ ❑
+
+ Seite 23
+## S24
+Ganze Zahlen
+
+ 4.2 Ganze Zahlen
+B1
+
+ Kompetenzen
+ • Negative fünfstellige Zahlen vergleichen
+
+ • Addition zweier negativer Zahlen
+
+ • Negative und positive Zahl addieren
+
+ • Eine positive von einer negativen Zahl subtrahieren
+
+ • Negative Zahlen multiplizieren
+
+ • Division mit Rest im Sachzusammenhang berechnen
+
+ • Regeln zuordnen, nach denen eine Folge funktioniert
+
+ • Abwechselnd additive und subtraktive Zahlenfolgen ergänzen
+
+ • Term ohne Klammern und zwei Rechenoperationen lösen
+
+ Zahlen vergleichen
+ Im Kontext der negativen Zahlen sind diejenigen kleiner, welche eine größere Anzahl an Stellen
+ haben, da diese weiter von der 0 entfernt sind.
+ Wenn alle Zahlen das gleiche Vorzeichen und die gleiche Stellenanzahl haben, prüft man, welche
+a2 9
+ Zahl an einer größeren Stelle eine größere Ziffer hat und somit weiter von der 0 entfernt (und
+ kleiner) ist.
+
+ Beispiel - 539816 > -615914
+
+ Vergleichen Sie die Zahlen und setzen Sie <, > oder = ein:
+
+ a) -19723 □ -17923
+
+ b) -12498 □ -12489
+
+ c) -27542 □ -56127
+
+ d) -25672 □ -25672
+
+ ganze Zahlen addieren
+ Werden ganze Zahlen addiert, ist entscheidend, welche Vorzeichen die Zahlen im Term haben.
+ Sind die beiden Summanden negativ, so ist die Summe weiterhin negativ, da (-a) + (-b) = (-a) - b.
+ Ist ein Summand positiv und einer negativ, so wird die Summe negativ oder pos-
+ itiv, je nachdem, welcher Summand den größeren Betrag hat, da a + (-b) = a - b.
+ Wenn IaI > IbI dann ist die Summe positiv, wenn IaI < IbI dann ist die Summe negativ.
+
+ Beispiel (-42) + (-5) = -42 - 5 = -42
+ 23 + (-21) = 23 - 21 = 2 oder 23 + (-36) = 23 - 36 = -13
+
+ Seite 24
+## S25
+Ganze Zahlen
+
+ B1
+10 Addieren Sie die negativen Zahlen:
+
+ a) (-1596) + (-567) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-73) + (-96) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (-1) + (-396) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-685) + (-9726) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+11 Addieren Sie die negative und die positive Zahl:
+
+ a) -121 + 153 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 57 + (-21) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) -927 + 837 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 5986 + (-8152) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ ganze Zahlen subtrahieren
+ Werden ganze Zahlen subtrahiert, ist entscheidend, welche Vorzeichen die Zahlen
+a2
+ im Term haben. Ist der Subtrahend (die zweite Zahl in einer Subtraktion) neg-
+ ativ, so addiert man den Subtrahend als positive Zahl zum Minuend dazu.
+
+ Beispiel 71 - (-19) = 71 + 19 = 90 oder -71 - (-19)= -71 + 19 = -52 oder -71 - 19 = -90
+
+12 Subtrahieren Sie die negative und die positive Zahl:
+
+ a) 763 - (-763) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) -245 - 8256 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2865 - (-69324) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) -983 - 159 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ ganze Zahlen multiplizieren
+ Werden ganze Zahlen multipliziert, ist entscheidend, welche Vorzeichen die Zahlen im Term
+ haben. Sind beide Faktoren (Zahlen des Terms) negativ, so wird das Produkt (Ergebnis) positiv.
+ Ist nur ein Faktor negativ und der andere positiv, so wird das Produkt negativ.
+
+ Beispiel (-12) · (-4) = 48 oder 12 · -4 = -48 oder -12 · 4 = 48
+
+ Seite 25
+## S26
+B1 Ganze Zahlen
+
+ 13 Multiplizieren Sie die negativen Zahlen:
+
+ a) (-19) · (-23) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-112) · (-30) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (-9) · (-14) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-36) · (-25) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Division mit Rest im Sachzusammenhang
+ Bei der Division kann es vorkommen, dass ein Rest bleibt. Bei einer gegebenen Situation muss also
+ überlegt werden, ein größerer Quotient nötig ist, da der Dividend nicht vollständig vom Divisor
+ geteilt werden kann.
+
+ Beispiel 17 Karten werden an drei Kinder verteilt. Wie viele Karten bekommt jedes Kind und wie
+ viele bleiben übrig?
+ 17 : 3 = 5 Rest 2 Es gibt für jedes Kind 5 Karten und zwei bleiben übrig.
+
+ 14 Notieren Sie die passende Divisionsaufgabe mit Rest und lösen Sie diese,
+ schreiben Sie dann die für die Situation passende Lösung:
+a2 a) Es werden 22 Bälle in 5er-Pakete verpackt.
+ ................................................
+
+ b) Es sollen 19 Kinder in Autos mitfahren. Ein Sitzplatz wird jeweils von einem Erwachsenen belegt.
+ ................................................
+
+ c) 25 Flaschen werden im Sechserpack eingeschweißt.
+ ................................................
+
+ d) 14 Lernende sollen Dreiergruppen bilden.
+ ................................................
+ Folgen fortsetzen
+ Als Zahlenfolge bezeichnen wir Werte, die eine Funktion annehmen kann. Diese Funktion kann
+ verbalisiert auch als Regel über die Bildung der Zahlenfolge gesehen werden.
+ Die Werte an , also die Zahlen in der Folge, werden als Folgenglieder durch An-
+ wendung der Regel erzeugt. Die Regel einer Folge kann identifiziert werden, in-
+ dem die Differenzen (Abstände) zwischen den Zahlen der Folgen betrachtet werden.
+
+ Beispiel 1, 5, 2, 6, 3...
+ Hierbei sieht man, dass zwischen dem ersten und zweiten wie auch dritten und vierten Folgeglied
+ (Zahl in der Folge) +4 gerechnet wird. Zwischen dem zweiten und dritten wie auch vierten und
+ fünften Folgeglied -3.
+ Es handelt sich also um eine abwechselnd additive (also Addition) und subtraktive (also Subtrak-
+ tion) Folge.
+
+ Seite 26
+## S27
+Ganze Zahlen
+
+ B1
+15 Benennen Sie die Regel, nach welcher die Folge aufgebaut ist:
+
+ a) 1, 4, 9, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 225, 215, 205, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 17, -3, 11, -9, 5, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 0, 1, 1, 2, 3, 5, 8, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16 Setzen Sie die Folge fort:
+
+ a) 4, 16, 36, 63, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) -39, -32, -30, -23, -21, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) -15, 15, -5, 35, 15, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 11, -89, -60, -160, -131, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Terme ohne Klammern
+ Zuerst werden Multiplikation und Division gerechnet, anschließend Addition und Subtraktion.
+ Grundsätzlich wird von links nach rechts gerechnet.
+a2
+ Beispiel 38 + -12 : (-3) + -114 = 38 + 4 + -114 = 42 - 114 = -68
+
+17 Berechnen Sie den Term:
+
+ a) 25 - 15 : 5 (-18) : (-6) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 310 + 230 · (-12) · 2 + 8693 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) -56 · 3 - (-9) · 13 - 72 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 974 + (-32) : 8 + 567 : -9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 27
+## S28
+B1 Ganze Zahlen
+
+ Reflexionskasten
+ Ich kann negative fünfstellige Zahlen vergleichen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Addition zweier negativer Zahlen. ❑ ❑ ❑ ❑ ❑
+ Ich kann negative und positive Zahl addieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann eine positive von einer negativen Zahl subtrahieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann negative Zahlen multiplizieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann Division mit Rest im Sachzusammenhang berechnen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Regeln zuordnen, nach denen eine Folge funktioniert. ❑ ❑ ❑ ❑ ❑
+ Ich kann abwechselnd additive und subtraktive Zahlenfolgen ergänzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Term ohne Klammern und zwei Rechenoperationen lösen. ❑ ❑ ❑ ❑ ❑
+a2
+ Seite 28
+## S29
+Rationale Zahlen
+
+4.3 Rationale Zahlen
+
+ B1
+ Kompetenzen
+ • Ikonische Darstellungen (Rechteck) durch Teil eines Ganzes als (Dezimal)Bruch deuten
+
+ • Einstellige Dezimalzahlen an der Zahlengeraden ablesen
+
+ • Dezimalzahlen auf zwei Nachkommastellen runden
+
+ • Brüche vollständig oder mit einer vorgegebenen Zahl kürzen
+
+ • Brüche erweitern, wenn Zähler/Nenner vorgegeben
+
+ • Dezimalbrüche ohne Vorzeichen vergleichen
+
+ • Ungleichnamige Brüche vergleichen
+
+ • Brüche mit gleichem Zähler vergleichen
+
+ • Zwei oder mehrere Dezimalzahlen vergleichen und in Reihenfolge bringen
+
+ • Zahlen ordnen (passende Zahl zwischen zwei anderen wählen)
+
+ • Passende Überschläge für eine Addition mit zwei Zahlen wählen
+
+ • Passende Überschläge für eine Subtraktion mit drei Zahlen wählen
+a2• Zwei Dezimalzahlen addieren
+
+ • Korrekte schriftliche Addition mit Dezimalzahlen wählen
+
+ • Dezimalzahlen in Dezimalbrüche umwandeln und umgekehrt
+
+ • Brüche in periodische Dezimalzahlen umwandeln
+
+ • Einen periodischen Bruch in einen Prozentsatz umwandeln
+
+ • Prozentsätze in Dezimalzahlen umwandeln
+
+ • Prozentsätze im Sachkontext deuten
+
+ • Prozentwerte berechnen (bei 20 %)
+
+ Brüche darstellen
+ Brüche können unterschiedlich repräsentiert werden, beispielsweise als
+ Rechteck, bei welchem Teile des Rechtecks markiert werden (Teil eines
+ Ganzen). Der Zähler (Zahl oben im Bruch) entspricht dabei der Anzahl
+ markierter Felder, der Nenner (Zahl unten im Bruch) ist die Anzahl aller Felder.
+
+ Beispiel 3
+ 8
+
+ Seite 29
+## S30
+B1 Rationale Zahlen
+
+ 18 Nennen Sie den zur Darstellung passenden Bruch:
+
+ a) b) c) d)
+
+ a) b) c) d)
+ Dezimalzahlen darstellen
+a2 19
+ Dezimalzahlen können unterschiedlich repräsentiert werden, beispielsweise auf einer Zahlenger-
+ aden.
+
+ Beispiel
+
+ -119 -118 -117
+ -115,4
+
+ -116
+
+ Notieren Sie die dargestellte Dezimalzahl:
+ -115 -114 -113 -112 -111 -110 -109 -108
+
+ a)
+
+ -25 -24 -23 -22 -21 -20 -19 -18 -17 -16 -15 -14
+ b)
+
+ -5 -4 -3 -2 -1 0 1 2 3 4 5
+ c)
+
+ -256 -255 -254 -253 -252 -251 -250 -249 -248
+
+ Seite 30
+## S31
+Rationale Zahlen
+
+ d)
+
+ B1
+ -3 -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+
+ a) b) c) d)
+
+ Dezimalzahlen runden
+ Beim Runden wird bei einer Ziffer ≥ 5 rechts von der zu rundenden Stelle
+ aufgerundet. Zwei Nachkommastellen entsprechen der Stelle der Hundert-
+ stel, weshalb die dritte Stelle nach dem Komma betrachtet werden muss.
+
+ Beispiel 0,753 ≈ 0,75, da die nächste Stelle eine 3 ist, sodass abgerundet wird
+
+20 Runden Sie die Dezimalzahl auf zwei Nachkommastellen:
+
+ a) 11,1111 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 9,757 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 3,988 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ d) 184,006 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Brüche erweitern und kürzen
+ Beim Erweitern werden Zähler und Nenner mit derselben Zahl ungleich null multipliziert:
+ a
+ b
+ =
+ a·c
+ b·c
+ = .
+ d
+ e
+
+ Der Wert des Bruchs bleibt beim Erweitern und Kürzen gleich.
+ a, b, c, d, e, f, g, h sind Zahlen aus den ganzen Zahlen (∈ Z)
+ a
+ Beim Kürzen werden Zähler und Nenner durch dieselbe Zahl ungleich null geteilt: =
+ b
+ a:f
+ b:f
+ g
+ = .
+ h
+
+ Beispiel erweitern
+ 2 2·4 8
+ = =
+ 3 3·4 12
+ Beispiel kürzen
+ 8 8:4 2
+ = =
+ 12 12 : 4 3
+
+ Seite 31
+## S32
+B1 Rationale Zahlen
+
+ 21 Kürzen Sie den Bruch mit der vorgegebenen Zahl:
+
+ a) 144
+ 48
+ mit 12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) - 51
+ 90
+ mit -3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) −7777
+ 121
+ mit 11 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 300
+ 425
+ mit -25 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 22 Erweitern Sie den Bruch:
+
+ a) 114 =
+ 29 58
+
+ b) 15 =
+ 39 156
+
+ c) 57 = 155
+
+ d) 12 =
+ 40 200
+
+ Zahlen vergleichen und ordnen
+ Das Vergleichen von Zahlen kann unterschiedliche Strategien haben, je nachdem, in welcher Form
+a2 die Zahlen vorliegen.
+
+ • bei Dezimalzahlen bzw. Dezimalbrüchen: Ist diejenige Zahl größer, die mehr Stellen vor dem
+ Komma hat oder bei gleich vielen Stellen an einer höheren Stelle eine größere Ziffer hat. Für
+ Dezimalbrüche, ist der Bruch größer, welcher bei gleichem Nenner den größeren Zähler hat
+ oder der bei unterschiedlichem Nenner, eine kleinere Differenz von Zähler und Nenner hat.
+
+ • bei ungleichnamigen Brüchen: Vergleich und Differenz der Brüche zu 0, 1 oder 12 kann helfen.
+ Wahlweise können beide Brüche gleichnamig gemacht und anschließend Zähler verglichen
+ werden.
+
+ • bei Brüchen mit gleichem Zähler: Ist der Bruch mit dem kleineren Nenner größer, da die
+ Anteile größer sind.
+
+ • beim Ordnen von Dezimalzahlen: Vorgehensweise wie beim Vergleichen von zwei Dezi-
+ malzahlen, mit Beachtung aller gegebenen Zahlen
+
+ Beispiel Dezimalbrüche 100
+ 29
+ > 100
+ 19
+
+ Beispiel ungleichnamige Brüche 93 29
+ < 35
+ 73
+ Beispiel Brüche mit gleichem Zähler 7834
+ > 34
+ 88
+ Beispiel Dezimalzahlen -14,3; 14,5; 38,7
+
+ Seite 32
+## S33
+Rationale Zahlen
+
+ B1
+23 Vergleichen Sie die Dezimalbrüche und setzen Sie <, > oder = ein:
+
+ a) 10
+ 3 2
+ □ 10
+
+ b) 100
+ 38 4
+ □ 10
+
+ c) 1000
+ 6000
+ □ 6000
+ 100
+
+ d) 100
+ 43 430
+ □ 1000
+
+24 Vergleichen Sie die ungleichnamigen Brüche und setzen Sie <, > oder =
+ ein:
+
+ a) 49 □ 23
+
+ b) 12 □ 17
+ 8
+
+ c) 26
+ 45
+ 43
+ □ 80
+
+ d) 12
+ 33
+ 6
+ □ 14
+
+25 Vergleichen Sie die Brüche mit gleichem Zähler und setzen Sie <, > oder =
+ ein:
+a2
+ a) 35 □ 36
+
+ b) −20
+
+26
+ 13
+
+ c) 14
+ 37
+
+ d) 232
+ 55
+ □ −20
+ −13
+
+ 14
+ □ 36
+ 55
+ □ 323
+
+ Vergleichen Sie die Dezimalzahlen und setzen Sie <, > oder = ein oder ord-
+ nen Sie diese:
+
+ a) 8,65 □ 8,56
+
+ b) 24,97346 □ -3,2678
+
+ c) -67,4236; 67,2463; 67,4236
+
+ d) -9,08; 9,80; -8,09
+
+27 Ordnen Sie die Dezimalzahlen nach Größe und finden Sie eine passende
+ Zahl zwischen den beiden:
+
+ a) 5,97; -5,97 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 9,34; 10,28 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 9,875; 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 985,67; 984,77 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 33
+## S34
+Rationale Zahlen
+
+ Überschlagendes Rechnen bei der Addition und Subtraktion
+B1
+
+ Überschlagsrechnungen können dann helfen, wenn kein genaues Ergebnis im Kontext der Aufgabe
+ nötig ist. Hierbei werden Zahlen gerundet, um ein Gefühl für die Größenordnung des Ergebnisses
+ erhalten zu können. Es gilt wie beim Runden von Zahlen, dass größer gleich 5 auf-, kleiner als
+ 5 abgerundet wird. Zusätzlich kann man sich bei einer Überschlagsrechnung an der Anzahl der
+ Stellen der Zahlen orientieren.
+ Umso höher die Stelle, auf die gerundet wird, desto ungenauer wird das Ergebnis.
+
+ Beispiel Addition 198,85 + 305,45 + 97,44 ≈ 199 + 305 + 97 = 601
+ Beispiel Subtraktion 1,002 - 0,498 - 0,97 ≈ 1 - 0,5 - 1 = -0,5
+
+ 28 Notieren Sie eine passende Überschlagsrechnung für die Addition:
+
+ a) 1,249 + 2,751 + 4,98 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 67 + 134 + 289 + 52 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 3,99 + 1,002 + 1,498 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 88 + 123 + 176 + 92 + 221 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 29 Notieren Sie eine passende Überschlagsrechnung für die Subtraktion:
+a2 a) 3,749 - 1,249 - 1,498 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 289 - 134 - 67 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1,999 - 1,002 - 498 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 521 - 88 - 123 - 176 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Dezimalzahlen addieren und Dezimalzahlen schriftlich addieren
+ Wenn Dezimalzahlen addiert werden, muss darauf geachtet werden, dass gleiche Stellen
+ miteinander addiert werden. Es kann dabei helfen, die Zahl mit weniger Stellen hinter dem
+ Komma mit Nullen aufzufüllen, um anschließend stellenweise von klein nach groß zu addieren.
+ Ähnlich zur schriftlichen Addition natürlicher Zahlen werden auch Dezimalzahlen stellengerecht
+ (mit Beachtung des Kommas) untereinander geschrieben. Anschließend addiert man die Ziffern
+ in jeder Spalte.
+
+ Beispiel
+
+ 2 , 6 9
+ + 0 , 3 7
+ + 4 , 2 7
+ 1 2
+ 7 , 3 3
+
+ Seite 34
+## S35
+Rationale Zahlen
+
+ B1
+30 Addieren Sie die Dezimalzahlen:
+
+ a) 7,14 + 4,86 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 8,23 + 0,34 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 57,2912 + 0,0023 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 890,96 + 42,89 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+31 Addieren Sie die Dezimalzahlen schriftlich:
+
+ a) 4,371 + 34,3164 = b) 5,6823 + 0,8634 = c) 865,57 + 879,32 = d) 36,4289 + 3,64289
+ =
+a2
+ Dezimalzahlen und Dezimalbrüche umwandeln
+ Dezimalzahl → Dezimalbruch: Schreibe die Zahl als Bruch mit Zehnerpotenz im Nenner. Kürze den
+ Bruch, wenn möglich.
+ Dezimalbruch → Dezimalzahl: Teile den Zähler durch den Nenner.
+
+ Beispiel von Dezimalzahl zu Dezimalbruch: 0,4 = 10
+ 4
+ 0,125 = 1000
+ 125
+ = 81
+ Beispiel von Dezimalbruch zu Dezimalzahl: 10
+ 3
+ = 0,3 7
+ 1000
+ = 0,007
+
+32 Wandeln Sie die Dezimalzahl in einen Dezimalbruch um oder umgekehrt:
+
+ a) 0,25 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 38 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 0,6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 20
+ 7
+ = ................................................
+
+ Seite 35
+## S36
+Rationale Zahlen
+
+ Brüche in periodische Dezimalzahlen umwandeln
+B1
+
+ Jeder Bruch ab ergibt beim Dividieren entweder eine endliche oder eine periodische Dezimalzahl.
+ Teilt man den Zähler (a) durch den Nenner (b), kann der Rest sich wiederholen.
+ Um einen Bruch in eine Dezimalzahl umzuwandeln, kann man daher Zähler und Nenner
+ (schriftlich) dividieren. Dabei wird man merken, dass sich bei periodischen Dezimalzahlen Teile
+ des Quotienten wiederholen.
+ Dies geschieht, wenn der Nenner keine reine Zehnerpotenz ist. Es entsteht eine Periode, deren
+ Länge vom Nenner b abhängig ist.
+ Wenn b die Primfaktoren 2 oder 5 enthält, entsteht eine gemischt-periodische Dezimalzahl. En-
+ thält b keine 2 oder 5 handelt es sich um eine rein-periodische Dezimalzahl.
+ Die Periodenlänge entspricht der Anzahl an Nullen der kleinsten Zehnerpotenz (k), welche bei der
+ Division durch den Nenner den Rest 1 lässt: 10k : b = x R 1 Diese Zahl k ist die Periodenlänge der
+ Dezimaldarstellung von 1b . Für ab ist die Periodenlänge gleich oder ein Vielfaches davon.
+
+ Beispiel
+ 1
+ 3
+ = 0,3 Periode 3, da 10 : 3 = 3 R 1
+ 2
+ 11
+ = 0,18 Periode 18, da 100 : 11 = 9 R 1
+
+ 33 Wandeln Sie den Bruch in eine periodische Dezimalzahl um:
+
+ a) 13 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 b) 27 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 56 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 11
+ 4
+ = ................................................
+
+ Prozentsätze in Dezimalzahlen umwandeln und Prozentsätze deuten
+ Prozent steht für per cento (für Hundert) und stellt damit den Anteil von Hundert dar.
+ Somit können Prozentsätze (p %) in einen Bruch mit dem Nenner 100 umgewandelt werden. Wenn
+ möglich, kann der Bruch gekürzt werden.
+ p%
+ Dezimalzahl = 100
+
+ Beispiel 25 % = 100
+ 25
+ = 0,25
+
+ 34 Wandeln Sie den Prozentsatz in eine Dezimalzahl um:
+
+ a) 4,2 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 125 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 88,8 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 2,75 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 36
+## S37
+Rationale Zahlen
+
+ B1
+35 Kommentieren Sie die Aussage, indem Sie einen passenden Prozentsatz
+ notieren:
+
+ a) nur jede 200. Person konnte die Aufgabe lösen: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) das Produkt ist um die Hälfte teurer geworden: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 70 von 100 Personen sind pünktlich gewesen: . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) Das fünfte Teil war kostenlos: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Prozentwert berechnen
+ Der Prozentwert W kann mit folgender Formel berechnet werden, er stellt den Teil eines Ganzen
+ (des Grundwerts) dar: Prozentwert W = 100
+ p
+ ·G
+ p = Prozentsatz (in %)
+ G = Grundwert
+ W = Prozentwert
+
+ Beispiel Wie viel sind 15 % von 240?
+ W = 100
+ 15
+ · 240 = 36
+
+36 Berechnen Sie den Prozentwert:
+a2
+ a) 18 % von 750: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 42 % von 1,2: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 7,5 % von 980: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 62,5 % von 1,28: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 37
+## S38
+B1 Rationale Zahlen
+
+ Reflexionskasten
+ Ich kann ikonische Darstellungen (Rechteck) durch den Teil eines Ganzes als ❑ ❑ ❑ ❑ ❑
+ (Dezimal-)Bruch deuten.
+
+ Ich kann einstellige Dezimalzahlen an der Zahlengeraden ablesen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalzahlen auf zwei Nachkommastellen runden. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche vollständig oder mit einer vorgegebenen Zahl kürzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche erweitern, wenn Zähler/Nenner vorgegeben. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalbrüche ohne Vorzeichen vergleichen. ❑ ❑ ❑ ❑ ❑
+ Ich kann ungleichnamige Brüche vergleichen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche mit gleichem Zähler vergleichen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann zwei oder mehrere Dezimalzahlen vergleichen und in Reihenfolge brin- ❑ ❑ ❑ ❑ ❑
+ gen.
+
+ Ich kann Zahlen ordnen (passende Zahl zwischen zwei anderen wählen). ❑ ❑ ❑ ❑ ❑
+ Ich kann passende Überschläge für eine Addition mit zwei Zahlen wählen. ❑ ❑ ❑ ❑ ❑
+ Ich kann passende Überschläge für eine Subtraktion mit drei Zahlen wählen. ❑ ❑ ❑ ❑ ❑
+a2 Ich kann zwei Dezimalzahlen addieren.
+ Ich kann korrekte schriftliche Addition mit Dezimalzahlen wählen.
+ Ich kann Division mit Rest im Sachzusammenhang berechnen.
+ Ich kann Dezimalzahlen in Dezimalbrüche umwandeln und umgekehrt
+ Ich kann Brüche in periodische Dezimalzahlen umwandeln
+ Ich kann einen periodischen Bruch in einen Prozentsatz umwandeln
+ Ich kann Prozentsätze in Dezimalzahlen umwandeln
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ Ich kann Prozentsätze im Sachkontext deuten ❑ ❑ ❑ ❑ ❑
+ Ich kann Prozentwerte berechnen (bei 20 %). ❑ ❑ ❑ ❑ ❑
+
+ Seite 38
+## S39
+5 B2
+
+ B2
+5.1 Natürliche Zahlen
+ Kompetenzen
+ • Zahlen auf dem Zahlenstrahl ablesen (nur Anfang und Ende beschriftet sonst leer)
+
+ • Ikonische Darstellungen (räumlich-simultan) für eine Multiplikationsaufgabe wählen
+
+ • Zahlen auf Hunderter runden
+
+ • Zahlen vergleichen (symbolisch sprachlich)
+
+ • Zahlen vergleichen (symbolisch formal)
+
+ • Zahlen vergleichen (symbolisch formal und symbolisch sprachlich)
+
+ • Multiplikation im großen 1×1 durchführen
+
+ • Multiplikationsaufgabe für vorgegebenes Produkt wählen
+
+ • Schriftliche Division ausführen
+
+ • Überschlagendes Rechnen mit Addition und Subtraktion
+
+ • Passende Überschlagsrechnung für eine Multiplikation wählen
+a2 • Zahlenfolge (Subtraktion) fortsetzen
+
+ • Zahlenfolge (subtraktiv additiv abwechselnd) fortsetzen
+
+ • Passende Zahlenfolge zu einer Regel wählen
+
+ • Einen Term zu einer sprachlichen Formulierung wählen
+
+ • Terme ohne Klammern und mit einer Rechenoperation (Addition) lösen
+
+ • Terme ohne Klammern und mit drei Rechenoperationen lösen
+
+ • Terme mit Klammern und einer Rechenoperation (Subtraktion) lösen
+
+ • Veränderung von Termen durch Rechengesetze erkennen (Distributivgesetz)
+
+ Seite 39
+## S40
+Natürliche Zahlen
+
+ Zahlen auf dem Zahlenstrahl
+B2
+
+ Zahlen können unterschiedlich repräsentiert werden, beispielsweise durch Striche auf einem
+ Zahlenstrahl.
+
+ Beispiel
+
+ 26
+
+ 16 36
+
+ 1 Benennen Sie die Zahl auf dem Zahlenstrahl:
+
+ a)
+
+ 0 30
+ b)
+a2 120
+
+ 40
+
+ 9
+ c)
+
+ d)
+ 135
+
+ 66
+
+ 24
+
+ a) b) c) d)
+
+ räumlich-simultane Darstellung für Multiplikation
+ Rechenoperationen aus Aufgaben können unterschiedlich repräsentiert werden, beispielsweise
+ ikonisch (als Bild) mit Punkten. Eine Darstellung für die Multiplikation ist die Anordnung von Punk-
+ ten in Form eines Vierecks (Rechtecks), wobei die Seiten die Faktoren bilden.
+
+ Beispiel
+
+ Die Aufgabe 3 · 4 = 12 kann durch ein Rechteck mit den Seiten 3 und 4 dargestellt werden.
+
+ Seite 40
+## S41
+Natürliche Zahlen
+
+ B2
+ 2 Zeichnen Sie für die Multiplikationsaufgabe eine passende Darstellung:
+
+ a) 15 · 4 b) 3 · 9 c) 10 · 5 d) 8 · 13
+
+ Zahlen runden
+ Beim Runden wird bei einer Ziffer ≥ 5 rechts von der zu rundenden Stelle aufgerundet. Die dritte
+ Stelle von rechts entspricht der Stelle der Hunderter, weshalb beim Runden auf Hunderter die
+ Zehnerstelle betrachtet werden muss.
+a2
+ Beispiel 2308732 ≈ 2308700, da die Zehnerstelle eine 3 ist, sodass abgerundet wird
+
+ 3 Runden Sie die Zahl auf Hunderter:
+
+ a) 64371 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 957613 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2396581 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 13448 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Zahlen vergleichen
+ Zum Vergleichen natürlicher Zahlen ist diejenige Zahl größer, welche mehr Stellen (Ziffern) hat.
+ Haben zwei Zahlen gleich viele Stellen, müssen die Ziffern je Stellenwert betrachtet werden. Die
+ Zahl mit der größeren Ziffer in dem höheren Stellenwert ist auch die größere Zahl. Ist eine Zahl
+ symbolisch-sprachlich notiert, kann es helfen diese als symbolisch-formal zu notieren.
+
+ Beispiel Zahlwörter 9.361.363 < 9.360.363
+ Beispiel Zahlen einunddreißig Millionen > dreizehn Millionen
+ Beispiel Zahlwörter und Zahlen sechzehntausendfünfhundertdrei = 16.503
+
+ Seite 41
+## S42
+B2 Natürliche Zahlen
+
+ 4 Vergleichen Sie die Zahlen und setzen Sie <, > oder = ein:
+
+ a) fünfzehn Milliarden □ eine Million
+
+ b) fünfunddreißig □ fünfundzwanzig
+
+ c) dreizehntausend □ dreißigtausend
+
+ d) eine Billiarde □ eine Billion
+
+ 5 Vergleichen Sie die Zahlen und setzen Sie <, > oder = ein:
+
+ a) 94316 □ 4396
+
+ b) 36113 □ 63113
+
+ c) 1346 □ 7316
+
+ d) 9376 □ 9375
+
+ 6 Vergleichen Sie die Zahlen und setzen Sie <, > oder = ein:
+a2 a) siebentausendunddrei □ 703
+
+ b) 1630721 □ eine Million sechshundertdreißigtausendsiebenhunderteinundzwanzig
+
+ c) achtzig Billionen □ 800000000
+
+ d) 24000500000 □ vierundzwanzig Millionen fünfhunderttausend
+
+ Multiplikation im großen 1×1 und multiplikative Zerlegungen
+ Das große 1×1 ist im Vergleich zum kleinen 1×1 meistens nicht automatisiert. Es ist jedoch hilfre-
+ ich, sich mit halbschriftlichen Strategien am kleinen 1×1 zu orientieren und Aufgaben hiervon als
+ Hilfestellung zu nutzen.
+ Wenn ein Produkt in Faktoren zerlegt werden soll, kann es helfen, die Primfaktorzerlegung (also
+ Teilbarkeit durch 2, 3, 5 usw.) anzuwenden. Anschließend können diese neu verknüpft werden,
+ um eine Aufgabe zu erzeugen, die das ursprüngliche Produkt ergibt.
+
+ Beispiel großes 1×1 42 · 19
+ Hier kann es helfen, die 19 als Hilfsaufgabe in eine 20 abzuleiten. 42 · 20 ist nämlich das Dop-
+ pelte von 42 mit einer 0 hinten, somit 840. Da aber nun nicht 20, sondern nur 19 mal multipliziert
+ wurde, muss 42 vom Ergebnis subtrahiert werden: 840 - 42 = 798, was dem Ergebnis der Aufgabe
+ entspricht.
+ Beispiel multiplikative Zerlegung 840
+ 840 = 2 · 2 · 2 · 3 · 5 · 7
+ So könnte man beispielsweise die Aufgabe 40 · 21 erzeugen.
+
+ Seite 42
+## S43
+Natürliche Zahlen
+
+ B2
+ 7 Führen Sie die Multiplikationsaufgabe aus:
+
+ a) 81 · 15 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 54 · 22 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ c) 17 · 7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ d) 13 · 63 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 8 Finden Sie eine passende Multiplikationsaufgabe für das Produkt:
+
+ a) 105 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 3120 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ c) 675 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ d) 1890 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ schriftliche Division
+ Zum Lösen einer schriftlichen Divisionsaufgabe werden Dividend und Divisor nebeneinander
+ notiert.
+
+ • Von links beginnen und prüfen, ob die erste(n) Ziffer(n) des Dividenden durch den Divisor
+a2 geteilt werden können.
+
+ • wie oft der Divisior in diese Zahl passt wird rechts notiert
+
+ • Zahl wird mit dem Divisor multipliziert und das Produkt unter die betrachtete(n) Zahl(en)
+ geschrieben
+
+ • untereinander stehende Zahlen subtrahieren und Differenz unter einem Strich notieren
+
+ • weitere Ziffern des Dividenden hinzuziehen bis die Zahl vollständig dividiert wurde
+
+ Beispiel
+
+ 1 4 4 : 1 2 = 1 4 4 : 1 2 = 1 1 4 4 : 1 2 = 1
+ - 1 2 - 1 2
+ 2
+
+ 1 4 4 : 1 2 = 1 2 1 4 4 : 1 2 = 1 2 1 4 4 : 1 2 = 1 2
+ - 1 2 - 1 2 - 1 2
+ 2 4 2 4 2 4
+ - 2 4 - 2 4
+ 0
+
+ Seite 43
+## S44
+B2 Natürliche Zahlen
+
+ 9 Dividieren Sie die Zahlen schriftlich:
+
+ a) 225 : 15 = b) 368 : 8 = c) 512 : 16 = d) 735 : 21 =
+
+ überschlagendes Rechnen
+
+ Überschlagsrechnungen können dann helfen, wenn kein genaues Ergebnis im Kontext der Aufgabe
+ nötig ist. Hierbei werden Zahlen gerundet, um ein Gefühl für die Größenordnung des Ergebnisses
+ erhalten zu können.
+ Es gilt wie beim Runden von Zahlen, dass größer gleich 5 auf-, kleiner als 5 abgerundet wird. Zusät-
+ zlich kann man sich bei einer Überschlagsrechnung an der Anzahl der Stellen der Zahlen orien-
+ tieren.
+ Umso höher die Stelle, auf die gerundet wird, desto ungenauer wird das Ergebnis.
+ Bei der Multiplikation kann es hilfreich sein, bei Zahlen kleiner 5 auf 5 aufzurunden, um das Ergeb-
+ nis (Produkt) etwa approximieren zu können. Sonst könnte eine Multiplikation mit "0" entstehen.
+a2 Beispiel Addition 198 + 305 + 412 ≈ 200 + 300 + 400 = 900
+ Beispiel Subtraktion 950 - 312 - 198 ≈ 950 - 310 - 200 = 440
+ Beispiel Multiplikation 3 · 7 · 9 ≈ 2000
+
+ 10 Überschlagen Sie die Additionsaufgabe:
+
+ a) 123 + 287 + 399 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 76 + 145 + 289 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 321 + 478 + 199 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 88 + 134 + 267 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 11 Überschlagen Sie die Subtraktionsaufgabe:
+
+ a) 800 - 245 - 399 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 600 - 123 - 278 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 725 - 314 - 207 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 500 - 188 - 111 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 44
+## S45
+Natürliche Zahlen
+
+ B2
+12 Überschlagen Sie die Multiplikationsaufgabe:
+
+ a) 4 · 6 · 8 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 5 · 5 · 10 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2 · 9 · 117 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 6 · 4 · 7 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Zahlenfolgen fortsetzen und von Regeln ableiten
+ Als Zahlenfolge bezeichnen wir Werte, die eine Funktion annehmen kann. Diese Funktion kann
+ verbalisiert auch als Regel über die Bildung der Zahlenfolge gesehen werden.
+ Die Werte an , also die Zahlen in der Folge, werden als Folgenglieder durch An-
+ wendung der Regel erzeugt. Die Regel einer Folge kann identifiziert werden, in-
+ dem die Differenzen (Abstände) zwischen den Zahlen der Folgen betrachtet werden.
+
+ Beispiel 40, 36, 41,... Hierbei sieht man, dass zwischen dem ersten und zweiten wie auch zweiten
+ und dritten Folgeglied (Zahl in der Folge) immer -4 gerechnet wird.
+ Es handelt sich also um eine subtraktive Folge (ausschließlich Subtraktion).
+
+13 Setzen Sie die Zahlenfolge um fünf Folgenglieder fort:
+a2
+ a) 600, 550, 500, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 76, 51, 26, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 147, 89, 31, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 74, 63, 53, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+14 Setzen Sie die Zahlenfolge um fünf Folgenglieder fort:
+
+ a) 199, 149, 240, 190, 281, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 200, 165, 235, 200, 270, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1052, 2130, 1809, 2887, 2566, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 227, 164, 201, 138, 175, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 45
+## S46
+B2 Natürliche Zahlen
+
+ 15 Ordnen Sie den Zahlenfolgen die zugehörige Regel zu:
+
+ 1000, 500, 250, 125 Verdopplung
+
+ 101, 103, 105, 107 + 7 und - 12
+
+ 2, 4, 8, 16 Halbierung
+
+ 700, 707, 695, 702 ungerade Zahlen ab 100
+
+ sprachliche Formulierungen zu Termen
+ Um Begriffe aus einer sprachlichen Formulierung in einen Zahlenterm zu übersetzen, müssen die
+ Grundbegriffe der Rechenarten bekannt sein. Es muss außerdem darauf geachtet werden, welche
+ Operation zuerst vollzogen wird.
+ Wenn Punkt- und Strichrechenarten enthalten sind, müssen ggf. Klammern gesetzt werden, so-
+ dass Strichrechnung auch priorisiert berechnet wird.
+a2 Beispiel Der Quotient aus 39 und 13 wird mit 17 addiert, anschließend werden 9 subtrahiert. 39 :
+ 13 + 17 - 9
+
+ 16 Notieren Sie den zur Aussage passenden Term:
+
+ a) Die Summe aus zwölf und acht wird mit der Differenz aus zwölf und sieben multipliziert.
+ .....................................................
+ b) Die Differenz aus dreißig und fünf wird zu dem Produkt aus neun und sieben addiert.
+ .....................................................
+ c) Das Produkt aus sieben und sechs wird von einhundertdreizehn subtrahiert
+ .....................................................
+ d) Die Summe aus neun, vier und zwei wird mit dem Quotienten aus sechzig und zwölf multipliziert.
+ .....................................................
+
+ Terme ohne und mit Klammern
+ Klammern müssen in einem Term (Rechnung) zuerst berechnet werden, danach müssen Multip-
+ likation und Division aufgelöst, schließlich Addition und Subtraktion berechnet werden.
+
+ Beispiel ohne Klammern 9 · 2 + 7 - 3
+ Beispiel mit Klammern 60 - (18 - 12)
+
+ Seite 46
+## S47
+Natürliche Zahlen
+
+ B2
+17 Lösen Sie den Term ohne Klammern:
+
+ a) 251 + 152 + 215 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 142 + 48 + 11 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2 + 39 + 181 + 17 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 9 + 22 + 6 + 34 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18 Lösen Sie den Term ohne Klammern:
+
+ a) 12 + 5 · 3 - 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 20 - 6 + 8 · 2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 7 · 4 - 5 + 9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 15 : 3 - 2 · 6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+19 Lösen Sie den Term mit Klammern:
+a2
+ a) 50 - (12 - 8) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (100 - 25) - (30 - 10) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 75 - (37 - (15 - 5)) - 3 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (90 - 13) - 20 - 48 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Distributivgesetz
+ Das Distributivgesetz (auch Verteilungsgesetz genannt) kann angewandt werden, wenn eine
+ Klammer mit Addition oder Subtraktion mit einem Faktor (einer Zahl) multipliziert wird bzw.
+ umgekehrt, wenn zwei Zahlen mit demselben Faktor multipliziert und dies addiert/subtrahiert
+ wird.
+
+ Beispiel 2 · (11 + 70) = 2 · 11 + 2 · 70
+
+20 Nutzen Sie das Distributivgesetz um den Term zu lösen:
+
+ a) 25 · (-40) - 25 · 60 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-12) · (70 + (-30)) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 20 · 18 + (-10) · 18 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) -8 · (50 - 10) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 47
+## S48
+B2 Natürliche Zahlen
+
+ Reflexionskasten
+ Ich kann Zahlen auf dem Zahlenstrahl ablesen (nur Anfang und Ende beschriftet ❑ ❑ ❑ ❑ ❑
+ sonst leer).
+
+ Ich kann ikonische Darstellungen (räumlich-simultan) für eine Multiplikation- ❑ ❑ ❑ ❑ ❑
+ saufgabe wählen.
+
+ Ich kann Zahlen auf Hunderter runden. ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlen vergleichen (symbolisch-sprachlich). ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlen vergleichen (symbolisch formal). ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlen vergleichen (symbolisch formal und symbolisch sprachlich). ❑ ❑ ❑ ❑ ❑
+ Ich kann Multiplikationen im großen 1×1 durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Multiplikationsaufgabe für ein vorgegebenes Produkt wählen. ❑ ❑ ❑ ❑ ❑
+ Ich kann schriftliche Divisionen ausführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann überschlagend Rechnen für Addition und Subtraktion. ❑ ❑ ❑ ❑ ❑
+ Ich kann eine passende Überschlagsrechnung für eine Multiplikation wählen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlenfolgen (Subtraktion) fortsetzen. ❑ ❑ ❑ ❑ ❑
+a2 Ich kann Zahlenfolgen (subtraktiv additiv abwechselnd) fortsetzen.
+ Ich kann passende Zahlenfolge zu einer Regel wählen.
+ Ich kann einen Term zu einer sprachlichen Formulierung wählen.
+
+ Ich kann Terme ohne Klammern und mit einer Rechenoperation (Addition)
+ lösen.
+
+ Ich kann Terme ohne Klammern und mit drei Rechenoperationen lösen.
+ Ich kann Terme mit Klammern und einer Rechenoperation (Subtraktion) lösen
+
+ Ich kann Veränderung von Termen durch Rechengesetze erkennen (Distribu-
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+ tivgesetz)
+
+ Seite 48
+## S49
+Ganze Zahlen
+
+5.2 Ganze Zahlen
+
+ B2
+ Kompetenzen
+ • Division mit Rest durchführen
+
+ • Division im großen 1*1
+
+ • Zahlenfolge (nur Addition oder nur Subtraktion) fortsetzen
+
+ • Den ggT von zwei Zahlen berechnen
+
+ • Terme ohne Klammer und einer Rechenoperation (Multiplikation) lösen
+
+ • Terme ohne Klammern mit zwei/drei Rechenoperationen lösen
+
+ • Terme mit Klammern und einer Rechenoperation (Addition) lösen
+
+ • Terme mit Klammern und einer Rechenoperation (Division) lösen
+
+ • Terme mit Klammern und drei Rechenoperationen lösen
+
+ • Anwendung von Rechengesetzen (Kommutativgesetz oder Distributivgesetz) in Termen
+ ergänzen
+
+ Division mit Rest
+a2Bei der Division kann es vorkommen, dass ein Rest bleibt, da der Dividend nicht vollständig durch
+ den Divisor geteilt werden kann. Der Rest, welcher bei der Division entstehen kann, ist immer
+ positiv - also das, was bis zum nächsten Vielfachen des Teilers übrig ist.
+
+ Beispiel Für die Division durch 3 ist hier eine Zahlengerade gezeichnet. Dunkelblaue Zahlen lassen
+ sich durch 3 teilen, bei mittelblauen Zahlen bleibt ein Rest von 1, bei hellblauen Zahlen ein Rest
+ von zwei.
+
+ -14-13-12-11-10 -9 -8 -7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+
+ Daher ist 17 : 3 = 5 R 2.
+
+ 21 Dividieren Sie die Zahlen und notieren Sie den Rest:
+
+ a) 27 : 5 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 356 : 7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ c) 158 : 13 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ d) -282 : 16 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Division im großen 1*1
+ Bei Divisionsaufgaben aus dem großen 1*1 kann es helfen sich am halbschriftlichen Rechnen
+ zu orientieren und die Aufgabe in Teilaufgaben zu zerlegen. Auch kann man Aufgaben aus dem
+ kleinen 1*1 ableiten.
+
+ Seite 49
+## S50
+B2 Ganze Zahlen
+
+ 22 Dividieren Sie die Zahlen:
+
+ a) 96 : 8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 408 : 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 988 : 19 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 450 : 25 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ aufsteigende und absteigende Zahlenfolgen
+ Als Zahlenfolge bezeichnen wir Werte, die eine Funktion annehmen kann. Diese Funktion kann
+ verbalisiert auch als Regel über die Bildung der Zahlenfolge gesehen werden.
+ Die Werte an , also die Zahlen in der Folge, werden als Folgenglieder durch An-
+ wendung der Regel erzeugt. Die Regel einer Folge kann identifiziert werden, in-
+ dem die Differenzen (Abstände) zwischen den Zahlen der Folge betrachtet werden.
+
+ Beispiel -7, -3, 1...
+ Hierbei sieht man, dass zwischen dem ersten und zweiten wie auch zweiten und dritten Folgeglied
+ (Zahl in der Folge) immer +4 gerechnet wird.
+ Es handelt sich also um eine subtraktive Folge (ausschließlich Subtraktion).
+a2 23 Setzen Sie die Zahlenfolge fort:
+
+ a) -1, -4, -7... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) -54, -43, -32... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) -391, -415, -424... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) -637, -578, -519... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ ggT von zwei Zahlen
+ Der größte gemeinsame Teiler (ggT) von ganzen Zahlen beschreibt eine Zahl,
+ welche alle betreffenden Zahlen teilt und dabei größtmöglich ist. Hierbei kann
+ die Primfaktorzerlegung hilfreich sein. Gemeinsame Faktoren bilden den ggT.
+
+ Beispiel Der ggT von 25 und 40 kann mit Hilfe der Primfaktorzerlegung bestimmt werden.
+ 25 = 5 · 5
+ 40 = 5 · 2 · 2
+ ggT(25, 40) = 5
+
+ Seite 50
+## S51
+Ganze Zahlen
+
+ B2
+24 Bestimmen Sie den ggT:
+
+ a) 12 und 38 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 75 und 65 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 336 und 252 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 462 und 847 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Terme ohne und mit Klammern
+ Klammern müssen in einem Term (Rechnung) zuerst berechnet werden, danach müssen Multip-
+ likation und Division aufgelöst, schließlich Addition und Subtraktion berechnet werden.
+
+ Beispiel mit Klammern (15 - 3) : (-1) = 5 : (-1) = 5
+ Beispiel ohne Klammern 4 · 9 - 26 : 2 = 36 - 13 = 23
+
+25 Lösen Sie den Term ohne Klammern:
+
+ a) 12 · (-8) · 5 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-25) · 4 · (-3) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ c) 100 · (-2) · 6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-7) · (-9) · 11 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+26 Lösen Sie den Term ohne Klammern:
+
+ a) 500 - 300 + (-100) : 5 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-20) + 40 · 8 - 9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1000 - 250 : 5 + 3 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-15) · 10 + 200 : 50 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+27 Lösen Sie den Term mit Klammern:
+
+ a) (100 + (-50)) + 300 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-200 + 150) + (-100) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (75 + 25) + (400 + (-300)) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-500 + 100) + (50 + 50) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 51
+## S52
+B2 Ganze Zahlen
+
+ 28 Lösen Sie den Term mit Klammern:
+
+ a) 1000 : (-10 : 5) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-800 : 8) : (-2) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (600 : (-3)) : 10 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-900 : 9) : (-5) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 29 Lösen Sie den Term mit Klammern:
+
+ a) (100 + 200) · (-2) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-300 + 100) : 5 + (-20) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (50 · 4) - (100 : 2) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) (-600 + 200) · (-1) + 50 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Kommutativgesetz und Distributivgesetz
+ Das Kommutativgesetz (auch Vertauschungsgesetz genannt) kann bei der Addition und Multip-
+ likation angewandt werden.
+a2 Das Distributivgesetz (auch Verteilungsgesetz genannt) kann angewandt wer-
+ den, wenn eine Klammer mit Addition oder Subtraktion mit einem Fak-
+ tor (einer Zahl) multipliziert wird) bzw.
+ mit demselben Faktor multipliziert und
+ umgekehrt, wenn zwei Zahlen
+ dies addiert/subtrahiert
+
+ Beispiel Kommutativgesetz -2 + 7 = 7 + (-2) und -3 · 19 = 19 · -3
+ Beispiel Distributivgesetz 2 · (11 + 70) = 2 · -11 + 2 · 70
+
+ 30 Nutzen Sie das Kommutativ- oder Distrubutivgesetz:
+ wird.
+
+ a) -39 · 2 + 9 · 2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) -19 + (-38) + (-41) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (14 - (-39)) · 10 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 125 · 420 · -8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 52
+## S53
+Ganze Zahlen
+
+ B2
+ Reflexionskasten
+ Ich kann Division mit Rest durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Division im großen 1*1 durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Zahlenfolge (nur Addition oder nur Subtraktion) fortsetzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann den ggT von zwei Zahlen berechnen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Terme ohne Klammer und einer Rechenoperation (Multiplikation) ❑ ❑ ❑ ❑ ❑
+ lösen.
+
+ Ich kann Terme ohne Klammern mit drei Rechenoperationen lösen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Terme mit Klammern und einer Rechenoperation (Addition) lösen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Terme mit Klammern und einer Rechenoperation (Division) lösen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Terme mit Klammern und zwei/drei Rechenoperationen lösen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Anwendung von Rechengesetzen (Kommutativgesetz oder Distribu- ❑ ❑ ❑ ❑ ❑
+ tivgesetz) in Termen ergänzen.
+a2
+ Seite 53
+## S54
+Rationale Zahlen
+
+ 5.3 Rationale Zahlen
+B2
+
+ Kompetenzen
+ • Ikonische Darstellungen als Teil eines Ganzen durch Dezimalzahl deuten (Kreis)
+
+ • Bruch mit vorgegebener Zahl erweitern
+
+ • Brüche weitmöglichst kürzen
+
+ • Zwei Brüche vergleichen
+
+ • Drei Dezimalzahlen der Größe nach ordnen
+
+ • Gleichnamige Brüche subtrahieren
+
+ • Dezimalzahlen multiplizieren
+
+ • Multiplikation einer ganzen Zahl mit einer Dezimalzahl durchführen
+
+ • Bruch und eine ganze Zahl in der "von" Formulierung multiplizieren
+
+ • Division einer ganzen Zahl mit einer Dezimalzahl durchführen
+
+ • Division mit Dezimalzahlen durchführen
+
+ • Brüche dividieren
+a2 • Schriftliche Multiplikation mit zwei Dezimalzahlen ausführen
+
+ • Schriftliche Division mit Dezimalzahlen ausführen
+
+ • Passende Überschlagsrechnung für eine Multiplikation von zwei Dezimalzahlen wählen
+
+ • Terme ohne Klammern und einer Rechenoperation (Multiplikation) lösen
+
+ • Terme mit Klammern und zwei Rechenoperationen lösen
+
+ • Anwendung von Rechengesetzen (Assoziativgesetz oder Distributivgesetz) in Termen erkennen
+
+ • Dezimalzahlen in Prozentsätze umwandeln
+
+ • Dezimalzahlen in Brüche umwandeln (unechter Bruch)
+
+ • Brüche in Dezimalzahlen umwandeln
+
+ Seite 54
+## S55
+Rationale Zahlen
+
+ Brüche darstellen
+
+ B2
+ Brüche können auf unterschiedliche Weise dargestellt werden.
+ Wird ein Bruch als Kreis dargestellt, wird der Anteil einer Fläche am
+ Kreis gesucht. Hierbei bildet die Anzahl der Teilung die Zahl oben
+ (Nenner) und die Anzahl der markierten Teile die Zahl oben (Zähler).
+
+ 1
+ 3
+ Beispiel
+ Hier ist der Kreis in drei Stücke geteilt, von denen eines markiert ist.
+
+31 Zeichnen Sie eine passende Darstellung zum genannten Bruch:
+
+ a) 78 b) 42 c) 59 d) 14
+ 1
+a2
+ Brüche erweitern und kürzen
+
+ Beim Erweitern werden Zähler und Nenner mit derselben Zahl ungleich null multipliziert:
+ a·c
+ b·c
+ =
+ d
+ e
+
+ Der Wert des Bruchs bleibt beim Erweitern und Kürzen gleich.
+ a, b, c, d, e, f, g, h ∈ Z
+
+ Beispiel erweitern
+ 2 2·4
+ a
+ Beim Kürzen werden Zähler und Nenner durch dieselbe Zahl ungleich null geteilt: =
+ b
+
+ 8
+ a:f
+ b:f
+ a
+ b
+
+ =
+ =
+
+ g
+ h
+
+ = =
+ 3 3·4 12
+ Beispiel kürzen
+ 8 8:4 2
+ = =
+ 12 12 : 4 3
+
+32 Erweitern Sie den Bruch mit der vorgegebenen Zahl:
+
+ a) 14
+ 7
+ mit 9: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 100
+ 16
+ mit 34: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 89 mit 13: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 12
+ 4
+ mit 102: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 55
+## S56
+B2 Rationale Zahlen
+
+ 33 Kürzen Sie den Bruch so weit wie möglich:
+
+ a) 4620
+ 6930
+ = ................................................
+
+ b) 1288
+ 1932
+ = ................................................
+
+ c) 1248
+ 936
+ = ................................................
+
+ d) 1050
+ 1470
+ = ................................................
+
+ Brüche und Dezimalzahlen vergleichen
+ Das Vergleichen von Zahlen kann unterschiedliche Strategien haben, je nachdem, in welcher Form
+ die Zahlen vorliegen.
+
+ • bei ungleichnamigen Brüchen: Vergleich und Differenz der Brüche zu 0, 1 oder 12 kann helfen.
+ Wahlweise können beide Brüche gleichnamig gemacht und anschließend Zähler verglichen
+ werden.
+
+ • beim Ordnen von Dezimalzahlen: Diejenige Zahl, die mehr Stellen vor dem Komma hat oder
+ bei gleich vielen Stellen an einer höheren Stelle eine größere Ziffer hat. Für negative Zahlen
+ gilt dies umgekehrt.
+a2 Beispiel Brüche 93
+
+ 34
+
+ a) − 30
+ 27
+
+ b) 652
+ 482
+ □ − 28
+
+ □ 752
+ 346
+ 31
+ 29
+ < 35
+ 73
+ Beispiel Dezimalzahlen -14,3; 14,5; 38,7
+
+ Vergleichen Sie die Brüche:
+
+ c) 46
+ 9 9
+ □ 64
+
+ d) 16
+ 46
+ □ 32
+ 92
+
+ 35 Ordnen Sie die Dezimalzahlen:
+
+ a) -14,234; -14,345; 14, . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 54,1; 3648,234; -54,1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 451,235; 215,124; 643,36 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 215,2; 512,2; -125,2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 56
+## S57
+Rationale Zahlen
+
+ Brüche subtrahieren
+
+ B2
+ Gleichnamige Brüche sind diejenigen Brüche, welche einen gleichen Nenner (Zahl unten) haben.
+ Um sie zu subtrahieren, wird der Zähler des zweiten Bruchs vom ersten abgezogen. Der Nenner
+ bleibt bestehen.
+
+ Beispiel 49 - 69 = − 29
+
+36 Subtrahieren Sie die Brüche:
+
+ a) 18 - 85 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 18 - 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 21 21
+
+ c) 68 - 43 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 70 70
+
+ d) 256
+ 45
+ - 235
+ 35
+ = ................................................
+
+ Dezimalzahlen und Brüche multiplizieren
+ • Die Multiplikation von Dezimalzahlen erfolgt in Anlehnung an die Multiplikation mit ganzen
+ Zahlen. Es kann helfen, sich das Komma wegzudenken und es zum Schluss an die Position
+ im Produkt zu setzen, die ein Faktor maximal Stellen nach dem Komma hatte.
+a2 • Bei der Multiplikation von Brüchen werden Zähler (Zahl oben) und Nenner (Zahl unten) ge-
+
+ werden.
+ a d
+ trennt multipliziert: ·
+ b c
+ =
+ a·c
+ b·d
+ . Wenn möglich, kann anschließend der Bruch gekürzt
+
+ • Die Formulierung mit "von" entspricht der Multiplikation von Zahlen, da auf den Anteil der
+ ersten Zahl von der zweiten Zahl verwiesen wird.
+
+ Beispiel Brüche 32 · 10
+ 9 2·3
+ = 9·10 = 18
+ Beispiel Dezimalzahl 7,3 · 4 = 29,2
+ 30
+
+ Beispiel "von" 41 von 100 = 14 · 100 = 25
+ 9
+ = 15
+
+37 Multiplizieren Sie die Brüche:
+
+ a) 34 · 56 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 79 · 25 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 11 · 6 = ................................................
+ 12 11
+
+ d) 15
+ 8 3
+ · 10 = ................................................
+
+ Seite 57
+## S58
+B2 Rationale Zahlen
+
+ 38 Multiplizieren Sie die Dezimalzahl mit der ganzen Zahl:
+
+ a) 3,6 · 7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 5,85 · 9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 2,75 · 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 6,363 · 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 39 Notieren Sie zur Formulierung mit "von" eine passende Aufgabe und
+ berechnen diese:
+
+ a) 25 von 19: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 18 von 23 : . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 113
+ 81
+ von 226
+ 18
+ : ................................................
+
+ d) 14
+ 20
+ von 16
+ 9
+ : ................................................
+
+ Dezimalzahlen und Brüche dividieren
+ • Die Division von Dezimalzahlen erfolgt in Anlehnung an die Division mit ganzen Zahlen. Es
+ kann helfen, die Dezimalzahlen mit Zehnerpotenzen zu multiplizieren, sodass mit ganzen
+a2 Zahlen gerechnet wird. Anschließend wird durch jene Zehnerpotenzen dividiert, um zum
+ Endquotienten zu gelangen. Sollten die beiden Zehnerpotenzen identisch sein, muss nichts
+ verändert werden, da so durch gleichsinniges Verändern das Verhältnis der Zahlen bestehen
+ bleibt.
+
+ • Bei der Division von Brüchen kann mit dem Kehrwert des zweiten Bruchs multipliziert wer-
+ a c
+ den: : = · .
+ b d
+ a d
+ b c
+
+ Beispiel Dezimalzahl 167,2 : 0,19, wir multiplizieren die erste Zahl mit 10 und die zweite Zahl mit
+ 100.
+ 1672 : 19 = 88, wir haben den Divisor mit 10 mehr erweitert, weshalb das Ergebnis 880 lautet.
+ Beispiel Bruch 12 : 56 = 12 · 65 = 10
+ 6
+ = 53
+
+ 40 Dividieren Sie die Dezimalzahl mit der ganzen Zahl:
+
+ a) 4,5 : 3 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 6,4 : 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 7,2 : 2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 9,6 : 6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 58
+## S59
+Rationale Zahlen
+
+ B2
+41 Dividieren Sie die Dezimalzahlen:
+
+ a) 7,2 : 1,2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 5,6 : 0,7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1,17 : 1,3 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 16,8 : 1,4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+42 Dividieren Sie die Brüche:
+
+ a) 56 : 23 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 78 : 14 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 10
+ 9
+ : 35 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 23 : 59 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ Seite 59
+## S60
+Rationale Zahlen
+
+ schriftliche Multiplikation und Division
+B2
+
+ Das schrittweise Rechnen mit Dezimalzahlen funktioniert angelehnt an das schrittweise Rechnen
+ mit ganzen Zahlen.
+ Zum Lösen einer schriftlichen Multiplikationsaufgabe werden 1. und 2. Faktor nebeneinander
+ notiert. Dabei wird die Stelle des Kommas beim Durchführen des Algorithmus ignoriert.
+
+ • Von der größten Stelle im zweiten Faktor beginnend werden alle Stellen mit den Stellen des
+ 1. Faktoren multipliziert.
+
+ • das Ergebnis der größten Stelle mit der kleinsten Stelle des ersten Faktors wird unter dieser
+ notiert. Wenn das Produkt eine Zehnerstelle hat, wird sich diese gemerkt und nur der Einer
+ notiert.
+
+ • Dies geschieht, bis alle Stellen des ersten Faktors mit der ersten Stelle des zweiten Faktors
+ multipliziert wurden.
+
+ • dies geschieht analog für alle Stellen des zweiten Faktors vollzogen, wobei darauf geachtet
+ werden muss, dass diese je in einer neuen Zeile notiert werden.
+
+ • Teilprodukte werden durch eine schriftliche Addition zusammengerechnet
+
+ Zum Lösen einer schriftlichen Divisionsaufgabe werden Dividend und Divisor nebeneinander
+ notiert. Dabei wird die Stelle des Kommas beim Durchführen des Algorithmus ignoriert.
+
+ • Von links beginnen und prüfen, ob die erste(n) Ziffer(n) des Dividenden durch den Divisor
+a2 geteilt werden können.
+
+ • wie oft der Divisior in diese Zahl passt wird rechts notiert
+
+ • Zahl wird mit dem Divisor multipliziert und das Produkt unter die betrachtete(n) zahl(en)
+ geschrieben
+
+ • untereinander stehende Zahlen subtrahieren und Differenz unter einem Strich notieren
+
+ • weitere Ziffern des Dividenden hinzuziehen bis die Zahl vollständig dividiert wurde
+
+ Nun wird das Komma an der Stelle im Quotienten notiert.
+
+ Beispiel Division
+
+ 1 4 , 4 : 1 2 = 1 , 2
+ - 1 4
+ 2 4
+ - 2 4
+ 0
+
+ Beispiel Multiplikation
+
+ 3 2 6 · 4 7
+ 1 3 0 4
+ 2 2 8 2
+ 1
+ 1 5 3 2 2
+
+ Seite 60
+## S61
+Rationale Zahlen
+
+ B2
+43 Multiplizieren Sie die Dezimalzahlen schriftlich:
+
+ a) 4,5 · 3,6 = b) 5,22 · 2,44 = c) 7,8 · 1,99 = d) 6,3 · 4,75 =
+
+44 Dividieren Sie die Dezimalzahlen schriftlich:
+
+ a) 9,62 : 1,2 = b) 12,6 : 0,21 = c) 7,531 : 2,5 = d) 0,63 : 0,9 =
+a2
+ Überschlagendes Rechnen
+
+ Überschlagsrechnungen können dann helfen, wenn kein genaues Ergebnis im Kontext der Aufgabe
+ nötig ist. Hierbei werden Zahlen gerundet, um ein Gefühl für die Größenordnung des Ergebnisses
+ erhalten zu können.
+ Es gilt wie beim Runden von Zahlen, dass größer gleich 5 auf-, kleiner als 5 abgerundet wird. Zusät-
+ zlich kann man sich bei einer Überschlagsrechnung an der Anzahl der Stellen der Zahlen orien-
+ tieren.
+ Umso höher die Stelle, auf die gerundet wird, desto ungenauer wird das Ergebnis.
+ Bei der Multiplikation kann es hilfreich sein, bei Zahlen kleiner 5 auf 5 aufzurunden, um das Ergeb-
+ nis (Produkt) etwa approximieren zu können. Sonst könnte eine Multiplikation mit "0" entstehen.
+
+ Beispiel 2,38 · 5,417 ≈ 2,5 · 5,5 = 1,375
+
+45 Überschlagen Sie die Multiplikationsrechnung:
+
+ a) 7,83 · 4,2 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 5,6 · 3,9 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 6,63 · 2,77 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 8,19 · 5,20 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 61
+## S62
+Rationale Zahlen
+
+ Terme ohne und mit Klammern
+B2
+
+ Zuerst werden Multiplikation und Division gerechnet, anschließend Addition und Subtraktion.
+ Klammern werden zuerst aufgelöst.
+
+ Beispiel
+ 3
+ 10
+ · 18
+ 3
+ · − 19 = 10
+ 18
+ · − 19 = − 23
+ 3 1 2
+ (8 + 4) · 5 =
+
+ 46 Lösen Sie den Term ohne Klammern:
+
+ a) 23 · 34 · 56 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) − 21 · 45 · 37 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 95 · 23 · 78 · − 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 11
+ 6
+ · − 52 · 34 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 47 Lösen Sie den Term mit Klammern:
+
+ a) ( 32 − 16 ) · 43 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 b) ( 18
+
+ c) 10
+ 7
+ 2
+ − 59 ) + 31 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ : ( 35 − 12 ) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) ( 74 · 23 ) + 56 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Assoziativgesetz und Distributivgesetz
+ Das Assoziativgesetz (auch Verbindungsgesetz genannt) kann angewandt werden, wenn ein Term
+ mit reiner Addition oder Multiplikation und Klammern vorliegt. Es kann durch das Umsetzen der
+ Klammer eine Teilrechnung neu verbunden und damit zuerst berechnet werden.
+ Das Distributivgesetz (auch Verteilungsgesetz genannt) kann angewandt wer-
+ den, wenn eine Klammer mit Addition oder Subtraktion mit einem Fak-
+ tor (einer Zahl) multipliziert wird) bzw. umgekehrt, wenn zwei Zahlen
+ mit demselben Faktor multipliziert und dies addiert/subtrahiert wird.
+
+ Beispiel Assoziativgesetz (9 + -5) + 5 = 9 + (-5 + 5) = 9 + 0 = 9
+ Beispiel Distributivgesetz 2 · (11 + 70) = 2 · -11 + 2 · 70
+
+ Seite 62
+## S63
+Rationale Zahlen
+
+ B2
+48 Prüfen Sie, ob das Assoziativgesetz angewandt werden kann und nutzen
+ Sie es falls möglich:
+
+ a) ( 43 · 11
+ 9
+ ) : 18
+ 20
+ = ................................................
+
+ b) ( 31 + 23 ) + 43 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 15
+ 3 3
+ − ( 15 + 19 ) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) ( 85 · 25 ) · 24
+ 4
+ = ................................................
+
+49 Prüfen Sie, ob das Distributivgesetz angewandt werden kann und nutzen
+ Sie es falls möglich:
+
+ a) 34 · ( 25 + 10
+ 1
+ ) = ................................................
+
+ b) 12 + ( 34 · 56 ) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) − 65 · 37 + 56 · 37 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) ( 43 + 56 ) · 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Dezimalzahlen umwandeln
+ Dezimalzahlen können in andere Darstellungen wie Prozentsätze oder Brüche überführt werden -
+a2
+ und umgekehrt.
+ Dezimalzahl → Bruch: Die Zahl wird in einen Bruch mit Zehnerpotenz im Nenner umgewandelt.
+ Falls möglich, wird der Bruch gekürzt.
+ a
+ Bruch → Dezimalzahl: Der Zähler wird durch den Nenner dividiert: = a : b oder der Bruch auf
+ b
+ eine Zehnerpotenz erweitert und dabei bei der Dezimalzahl so viele Stellen vor der Zahlenfolge im
+ Zähler notiert, wie der Nenner mehr Stellen hat.
+
+ Beispiel 0,21 = 10021
+ = 21 %
+ Beispiel 7,56 = 100 = 14
+ 756
+
+ Beispiel 43 = 3 : 4 = 0,75
+
+50 Wandeln Sie die Dezimalzahl in einen Prozentsatz um:
+
+ a) 0,6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 0,025 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 1,2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 0,8965 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 63
+## S64
+B2 Rationale Zahlen
+
+ 51 Wandeln Sie die Dezimalzahl in einen Bruch um:
+
+ a) 2,75 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 1,2 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 0,63 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 4,02 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ 52 Wandeln Sie den Bruch in eine Dezimalzahl um:
+
+ a) 58 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 1000
+ 7
+ = ................................................
+
+ c) 95 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 11
+ 20
+ = ................................................
+a2
+ Seite 64
+## S65
+Rationale Zahlen
+
+ B2
+ Reflexionskasten
+ Ich kann ikonische Darstellungen als Teil eines Ganzen durch Dezimalzahl ❑ ❑ ❑ ❑ ❑
+ deuten (Kreis).
+
+ Ich kann Bruch mit vorgegebener Zahl erweitern. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche weitmöglichst kürzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann zwei Brüche vergleichen. ❑ ❑ ❑ ❑ ❑
+ Ich kann drei Dezimalzahlen der Größe nach ordnen. ❑ ❑ ❑ ❑ ❑
+ Ich kann gleichnamige Brüche subtrahieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalzahlen multiplizieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann Multiplikation einer ganzen Zahl mit einer Dezimalzahl durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Bruch und eine ganze Zahl in der "von" Formulierung multiplizieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann Division einer ganzen Zahl mit einer Dezimalzahl durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Division mit Dezimalzahlen durchführen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche dividieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann schriftliche Multiplikation mit zwei Dezimalzahlen ausführen. ❑ ❑ ❑ ❑ ❑
+a2
+ Ich kann schriftliche Division mit Dezimalzahlen ausführen.
+
+ Ich kann passende Überschlagsrechnung für eine Multiplikation von zwei Dezi-
+ malzahlen wählen.
+
+ Ich kann Terme ohne Klammern und einer Rechenoperation (Multiplikation)
+ lösen.
+
+ Ich kann Terme mit Klammern und zwei Rechenoperationen lösen
+
+ Ich kann Anwendung von Rechengesetzen (Assoziativgesetz oder Distributivge-
+ setz) in Termen erkennen.
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Dezimalzahlen in Prozentsätze umwandeln. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalzahlen in Brüche umwandeln (unechter Bruch). ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche in Dezimalzahlen umwandeln. ❑ ❑ ❑ ❑ ❑
+
+ Seite 65
+## S66
+6 C1
+C1
+
+ 6.1 Natürliche Zahlen
+ Kompetenzen
+ • Nachbarzehner dreistelliger Zahlen wählen
+
+ • Zahlen mit Ziffern nach Bedingungen bilden (größtmöglich oder kleinstmöglich)
+
+ • Zwei Zahlen vergleichen (eine symbolisch-formal, eine symbolisch sprachlich)
+
+ • Sechsstellige Zahlen auf Tausender runden
+
+ • Terme ohne Klammern und zwei oder drei Rechenoperationen lösen
+
+ • Terme mit Klammern und einer Rechenoperation (Multiplikation) oder zwei/drei Rechenopera-
+ tionen lösen
+
+ • Veränderungen von Termen durch Rechengesetze erkennen (Assoziativgesetz oder Distribu-
+ tivgesetz)
+
+ • Anwendung des Distributivgesetzes erkennen oder von Rechengesetzen (Distributivgesetz) in
+ Termen ergänzen
+
+ Nachbarzehner bestimmen
+a2 Als Nachbarzehner bezeichnet man die Zahlen, welche auf- und abgerundet auf die Zehnerstelle
+ entstehen.
+
+ Beispiel 536
+ Rundet man auf den nächstniedrigeren Zehner, erhält man 530.
+ Rundet man auf den nächsthöheren Zehner, erhält man 540.
+
+ 1 Notieren Sie die Nachbarzehner der Zahl:
+
+ a) 724: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 996: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 120: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 500: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Zahlen bilden
+ Zum Bilden möglichst großer oder kleiner Zahlen müssen die zur Verfügung stehenden Ziffern von
+ groß nach klein bzw. klein nach groß sortiert werden.
+
+ Beispiel kleinstmögliche Zahl mit den Ziffern 8, 3, 4 lautet 348
+
+ Seite 66
+## S67
+Natürliche Zahlen
+
+ C1
+ 2 Bilden Sie die Zahl nach entsprechenden Bedingungen:
+
+ a) kleinstmögliche Zahl mit den Ziffern 5, 2 und 9: . . . . . . . . . . . . . . . . . . . . .
+ b) größtmögliche Zahl mit den Ziffern 1, 8, 4, 0 und 6: . . . . . . . . . . . . . . . . . . . . .
+ c) kleinstmögliche Zahl mit den Ziffern 3, 8, 3, 2, 9 und 7: . . . . . . . . . . . . . . . . . . . . .
+ d) größtmögliche Zahl mit den Ziffern 1, 0, 1, 9, 8, 0 und 1: . . . . . . . . . . . . . . . . . . . . .
+ Zahlen vergleichen
+ Zum Vergleichen natürlicher Zahlen ist diejenige Zahl kleiner, welche weniger Ziffern hat oder
+ niedrigere Ziffern an höherwertigen Stellen hat. Ist eine Zahl symbolisch-sprachlich notiert, kann
+ es helfen diese als symbolisch-formal zu notieren.
+
+ Beispiel vierunddreißig < 37
+
+ 3 Vergleichen Sie die Zahlen, setzen Sie <, > oder = ein:
+
+ a) 700050000 □ sechs Milliarden fünfzigtausend
+ b) dreiundsiebzig Billionen □ 6300000000000
+a2
+ c) 102000000000000000 □ einhundertzwei Billiarden
+ d) drei Trillionen zweitausendeinundachtzig □ 3000000000000002181
+ Zahlen auf Tausender runden
+ Beim Runden wird bei einer Ziffer ≥ 5 auf der nächstkleineren Stelle aufgerundet. Somit muss zum
+ Runden auf Tausender die Hunderterstelle betrachtet werden.
+
+ Beispiel 1249 gerundet auf Tausender ergibt 1000
+
+ 4 Runden Sie die Zahl auf Tausender:
+
+ a) 9254823 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 45207671 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ c) 1056244 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ d) 7650691 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Terme ohne Klammern lösen
+ Im Fall von rationalen Zahlen ist darauf zu achten, dass diese bei Strichrechenarten erst auf einen
+ gemeinsamen Nenner gebracht werden müssen.
+ Wenn Dezimalzahlen und Brüche enthalten sind, sollten diese in eine Form umgewandelt werden.
+
+ Beispiel 75 + 3 - 12 = 78 - 12 = 66
+
+ Seite 67
+## S68
+C1 Natürliche Zahlen
+
+ 5 Lösen Sie den Term ohne Klammern:
+
+ a) 45 : 9 + 13 · 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 250 · 7 + 89 - 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 14 + 8 : 2 · 16 + 320 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 135 - 27 + 4 · 15 : 3 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Terme mit Klammern lösen
+ Klammern haben nach den Rechenregeln Priorität und müssen zuerst berech-
+ net werden. Im Fall von rationalen Zahlen ist darauf zu achten, dass diese bei
+ Strichrechenarten erst auf einen gemeinsamen Nenner gebracht werden müssen.
+
+ Beispiel (25 + 8) · (4 - 2) = 33 · 2 = 66
+
+ 6 Lösen Sie den Term mit Klammern:
+
+ a) (45 : 9 + 13) · 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 250 · ((7 + 89) - 12) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 c) (14 + 8) : 2 · (16 + 320) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 355 - (16 · 6 + 12) : (7 + 11) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Assoziativgesetz und Distributivgesetz
+ Das Assoziativgesetz kann angewandt werden, wenn ein Term mit reiner Addition oder Multiplika-
+ tion und Klammern vorliegt. Diese dürfen entsprechend dem Assoziativgesetz umgetauscht und
+ somit bestimmte Teilrechnungen zuerst berechnet werden.
+ Assoziativgesetz: ∀ a, b, c ∈ R : (a + b) + c = a + (b + c) und (a · b) · c = a · (b · c)
+ Das Distributivgesetz kann angewandt werden, wenn eine Klammer mit einem Faktor multipliziert
+ oder die Multiplikation mit einem gleichen Faktor additiv oder subtraktiv verknüpft vorliegt.
+ Distributivgesetz: ∀ a, b, c ∈ R : a · (b + c) = a · b + a · c
+
+ Beispiel Assoziativgesetz 2 + (11 + 70) = (2 + 11) + 70
+ Beispiel Distributivgesetz 2 · (11 + 70) = 2 · 11 + 2 · 70
+
+ 7 Notieren Sie das angewandte Rechengesetz:
+
+ a) (46 + 13) + 27 = 46 + (13 + 27) ................................................
+
+ b) (24 + 9) · 2 = 24 · 2 + 9 · 2 ................................................
+
+ c) 290 · (30 · 12) = (290 · 30) · 12 ................................................
+
+ d) 245 + 177 + 55 = 245 + 55 + 177 ................................................
+
+ Seite 68
+## S69
+Natürliche Zahlen
+
+ C1
+ 8 Wenden Sie - wenn sinnvoll - das Distributivgesetz an:
+
+ a) (125 - 40) · 8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 47 · 5 + 3 · 5 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (50 - 30) · 22 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) -3 · 44 - -3 · 23 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann Nachbarzehner dreistelliger Zahlen wählen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Zahlen mit Ziffern nach Bedingungen bilden (größtmöglich oder kle- ❑ ❑ ❑ ❑ ❑
+ instmöglich).
+
+ Ich kann zwei Zahlen vergleichen (eine symbolisch-formal, eine symbolisch- ❑ ❑ ❑ ❑ ❑
+ sprachlich).
+
+ Ich kann sechsstellige Zahlen auf Tausender runden. ❑ ❑ ❑ ❑ ❑
+ Ich kann Terme ohne Klammern und zwei/drei Rechenoperationen lösen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Terme mit Klammern und einer Rechenoperation (Multiplikation) oder ❑ ❑ ❑ ❑ ❑
+a2
+ zwei/drei Rechenoperationen lösen.
+
+ Ich kann Veränderungen von Termen durch Rechengesetze erkennen (Assozia-
+ tivgesetz oder Distributivgesetz).
+
+ Ich kann die Anwendung des Distributivgesetzes erkennen oder von Rechenge-
+ setzen (Distributivgesetz) in Termen ergänzen.
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ Seite 69
+## S70
+Ganze Zahlen
+
+ 6.2 Ganze Zahlen
+C1
+
+ Kompetenzen
+ • Zahlen auf einer Zahlengeraden ablesen
+
+ • Zwei Zahlen mit Vorzeichen vergleichen (symbolisch-schriftliche Darstellung)
+
+ • Absteigende Zahlenfolgen oder abwechselnd additive und subtraktive Zahlenfolgen fortsetzen
+
+ • ggT von drei Zahlen bestimmen
+
+ • kgV von zwei Zahlen (Vielfache von 5/10) oder allgemein kgV von zwei Zahlen bestimmen
+
+ • Veränderung von Termen durch Rechengesetze erkennen (Assoziativgesetz)
+
+ • Anwendung des Assoziativgesetzes oder Kommutativgesetzes erkennen
+
+ Zahlen auf der Zahlengeraden
+ Zahlen können unterschiedlich repräsentiert werden, beispielsweise durch Striche auf der
+ Zahlengeraden.
+
+ Beispiel
+a2 9
+
+ -200
+ -20
+
+ -196
+ -15
+
+ -192 -188
+ -11
+
+ -10
+
+ Lesen Sie die Zahl an der Zahlengeraden ab:
+
+ -184 -180
+ -5
+
+ -176 -172
+ 0
+
+ -168
+ 5
+
+ -164
+ a)
+
+ -160
+ 10
+
+ -156 -152
+ 15
+
+ b)
+
+ -20 0 35
+
+ c)
+
+ -2430 -2400
+
+ d
+
+ -15 -5 5 15 25 35 45
+
+ a) b) c) d)
+
+ Seite 70
+## S71
+Ganze Zahlen
+
+ Zahlen vergleichen
+
+ C1
+ Zum Vergleichen natürlicher Zahlen ist diejenige Zahl größer, welche mehr Stellen (Ziffern) hat.
+ Haben zwei Zahlen gleich viele Stellen, müssen die Ziffern je Stellenwert betrachtet werden. Die
+ Zahl mit der größeren Ziffer in dem höheren Stellenwert ist auch die größere Zahl. Ist eine Zahl
+ symbolisch-sprachlich notiert, kann es helfen diese als symbolisch-formal zu notieren.
+
+ Beispiel
+ siebenunddreißig Millionen < siebenhundert Milliarden
+
+10 Vergleichen Sie die Zahlen, setzen Sie <, > oder = ein:
+
+ a) siebzehn Billionen siebenhunderttausend □ sieben Billiarden
+
+ b) siebenundvierzigtausend □ sieben millionen vierhundertausend
+
+ c) Fünfhundertfünfundfünfzigtausend □ Fünfhundertfünfzigtausend
+
+ d) Vierzig Millionen dreihunderttausend □ Vierzehn Millionen dreihunderttausendfünfhundert
+
+ Zahlenfolgen fortsetzen
+ Eine Zahlenfolge ist eine Funktion f : N → R, n 7→ an , die jedem natürlichen Index n ∈ N ein
+ Folgenglied an nach einer bestimmten Bildungsvorschrift zuordnet. Die Folge wird häufig in der
+a2
+ Form (an )n∈N = a1 , a2 , a3 , . . . also als Auflistung der Folgenglieder notiert.
+ an : allgemeines Glied an der Stelle n
+ Absteigende Folgen entstehen durch konstante Subtraktion eines festen Werts d.
+ Die Bildungsvorschrift lautet: an = a1 + (n − 1) · d.
+ Alternierende Folgen wechseln zwischen Addition und Subtraktion eines festen Werts.
+
+ Beispiel 1 - absteigende Folge
+ Gegeben: a1 = 20, d = −3
+
+ a1 = 20
+ a2 = 20 + (2 − 1) · (−3) = 17
+ a3 = 20 + (3 − 1) · (−3) = 14
+ a4 = 20 + (4 − 1) · (−3) = 11
+
+ Folge: (an ) = 20, 17, 14, 11, . . .
+ Beispiel 2 – alternierende Folge (additiv/subtraktiv)
+ Gegeben: a1 = 5 
+ a + 3, wenn n gerade
+ n
+ an+1 = 
+ an − 4, wenn n ungerade
+ Folge: a1 = 5, a2 = 8, a3 = 4, a4 = 7, . . .
+
+ Seite 71
+## S72
+C1 Ganze Zahlen
+
+ 11 Setzen Sie die Zahlenfolge fort:
+
+ a) 34, 17, 0, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 2, 9, -3, 4, -8, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 15, -34, -21, -70, -57, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 7, -8, -11, 9, -6, -9, 14, ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ ggT bestimmen
+ Der größte gemeinsame Teiler (ggT) lässt sich mithilfe der Primfaktorzerlegung bestimmen.
+
+ a = pα1 1 · pα2 2 · · · · · pαnn , b = pβ1 1 · pβ2 2 · · · · · pβnn , b = pγ11 · pγ22 · · · · · pγnn
+ Dabei sind p1 , . . . , pn die vorkommenden Primzahlen und αi , βi , γi ∈ N0 die jeweiligen Exponen-
+ ten. Es wird das Produkt aller Primfaktoren mit den kleinsten Exponenten (dh, wenn ein Faktor bei
+ einer Zahl nicht vorkommt, wird der Exponent 0 genutzt) berechnet.
+ n
+ min(αi ,βi ,γi )
+ ggT(a, b, c) =
+a2 Beispiel a = 180 = 22 · 32 · 5, b = 120 = 23 · 3 · 5, c = 350 = 2 · 52 · 7
+
+ 12
+ Y
+
+ i=1
+ pi
+
+ ggT(a, b, c) = 2min(2,3,1) · 3min(2,1,0) · 5min(1,1,2) · 7min(0,0,1) = 21 · 30 · 51 · 70 = 10
+
+ Bestimmen Sie den ggT der drei Zahlen:
+
+ a) 17, 9, 21 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 70, 12, 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 480, 18, 24 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 48, 72, 120 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 72
+## S73
+Ganze Zahlen
+
+ kgV bestimmen
+
+ C1
+ Das kleinste gemeinsame Vielfache (kgV) lässt sich mithilfe der Primfaktorzerlegung bestimmen.
+
+ a = pα1 1 · pα2 2 · · · · · pαnn , b = pβ1 1 · pβ2 2 · · · · · pβnn
+
+ Dabei sind p1 , . . . , pn die vorkommenden Primzahlen und αi , βi ∈ N0 die jeweiligen Exponenten.
+ Es wird das Produkt aller Primfaktoren mit den größten Exponenten berechnet.
+ n
+ max(αi ,βi )
+ kgV(a, b) =
+ Y
+ pi
+ i=1
+
+ Beispiel a = 180 = 22 · 32 · 5, b = 120 = 23 · 3 · 5
+
+ kgV(a, b) = 2max(2,3) · 3max(2,1) · 5max(1,1) = 23 · 32 · 51 = 360
+
+13 Bestimmen Sie das kgV der Zahlen:
+
+ a) 175, 20 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 55, 50 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 300, 15 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ d) 28, 63 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Assoziativgesetz und Kommutativgesetz erkennen
+ Das Kommutativgesetz ist in Termen anzuwenden, in denen ausschließlich Addition oder Multip-
+ likation vorliegt. Hierbei dürfen Summanden oder Faktoren getauscht werden, wodurch sich der
+ Wert des Gesamtterms nicht verändert, aber die Zwischenrechnungen erleichtert werden können.
+ Kommutativgesetz: ∀ a, b ∈ R : a + b = b + a und a · b = b · a
+ Assoziativgesetz: ∀ a, b, c ∈ R: (a + b) + c = a + (b + c) und (a · b) · c = a · (b · c)
+
+ Beispiel 2 + 7 = 7 + 2 und 3 · 19 = 19 · 3
+
+ Seite 73
+## S74
+C1 Ganze Zahlen
+
+ 14 Notieren Sie das angewandte Rechengesetz:
+
+ a) 25 · (8 · 27) = (25 · 8) · 27 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) (-4) + 39 + (-9) = (-9) + 39 + (-4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (89 + 45) + 35 = 89 + (45 + 35) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 145 · 2 = 2 · 145 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann Zahlen auf einer Zahlengeraden ablesen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann zwei Zahlen mit Vorzeichen vergleichen (symbolisch-schriftliche ❑ ❑ ❑ ❑ ❑
+ Darstellung).
+
+ Ich kann absteigende Zahlenfolgen oder abwechselnd additive und subtraktive ❑ ❑ ❑ ❑ ❑
+ Zahlenfolgen fortsetzen.
+
+ Ich kann den ggT von drei Zahlen bestimmen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann das kgV von zwei Zahlen (Vielfache von 5/10) oder allgemein kgV von ❑ ❑ ❑ ❑ ❑
+ zwei Zahlen bestimmen.
+a2 Ich kann Veränderungen von Termen durch Rechengesetze erkennen (Assozia-
+ tivgesetz).
+
+ Ich kann die Anwendung des Assoziativgesetzes oder Kommutativgesetzes
+ erkennen.
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ Seite 74
+## S75
+Rationale Zahlen
+
+6.3 Rationale Zahlen
+
+ C1
+ Kompetenzen
+ • Brüche oder Dezimalzahlen auf einer Zahlengeraden ablesen
+
+ • Brüche weitmöglichst kürzen
+
+ • Gleichung zum Umwandeln eines Bruchs ergänzen
+
+ • zwei ungleichnamige Brüche ohne Vorzeichen vergleichen
+
+ • Runden auf Zehntel erkennen
+
+ • Subtraktion von Brüchen überschlagen oder Ergebnisse von Termen mit Addition und Subtrak-
+ tion überschlagen
+
+ • Brüche mit einer ganzen Zahl oder zwei Brüche dividieren
+
+ • Zwei gleichnamige Brüche subtrahieren (Differenz negativ)
+
+ • Verfahren der schriftlichen Subtraktion wählen
+
+ • Schriftliche Multiplikation mit zwei Dezimalzahlen ausführen
+
+ • Terme ohne Klammern und zwei Rechenoperationen mit Brüchen und Dezimalzahlen lösen
+a2• Terme mit Klammern und einer Rechenoperation (Division oder Multiplikation) oder zwei
+ Rechenoperationen mit Brüchen lösen
+
+ • (Dezimal-)Brüche oder Dezimalzahlen (>1) in Prozentsätze umwandeln
+
+ • Periodische Prozentsätze in einen Bruch umwandeln
+
+ • Prozentwert berechnen, wenn Kommaverschiebung des Grundwerts nicht möglich
+
+ • Anwendung des Kommutativgesetzes erkennen
+
+ Zahlen auf der Zahlengeraden
+ Zahlen können unterschiedlich repräsentiert werden, beispielsweise durch Striche auf der
+ Zahlengeraden.
+
+ Beispiel
+
+ -1,985
+
+ −2.22 −2.2 −2.18−2.16−2.14−2.12 −2.1 −2.08−2.06−2.04−2.02 −2 −1.98−1.96−1.94−1.92 −1.9 −1.88
+
+ Zum Identifizieren des Pfeils kann das arithmetische Mittel der beiden Markierungen rechts und
+ links davon gebildet werden, da der PFeil genau auf die Dezimalzahl dazwischen zeigt.
+
+ Seite 75
+## S76
+C1 Rationale Zahlen
+
+ 15 Notieren Sie die Dezimalzahl, auf die der Pfeil zeigt:
+
+ a)
+
+ −1.5 −1 −0.5 0 0.5 1 1.5
+
+ b)
+
+ −30 −25 −20
+
+ c)
+
+ −0.24 −0.2 −0.16 −0.12 −0.08 −0.04 0 0.04 0.08
+
+ d)
+
+ -10.00 -9.95 -9.90 -9.85 -9.80 -9.75
+a2 a)
+
+ Brüche weitmöglichst kürzen
+ b)
+
+ ihren größten gemeinsamen Teiler dividiert werden.
+ c)
+
+ Das Kürzen eines Bruchs bezeichnet die Äquivalenzumformung, bei der Zähler und Nenner durch
+
+ So entsteht der weitmöglichst gekürzte Bruch. Der Wert des Bruchs bleibt dabei unverändert.
+
+ Beispiel 12
+ 18
+ = 12:6
+ 18:6
+ = 32
+ d)
+
+ 16 Kürzen Sie den Bruch weitmöglichst:
+
+ a) 56
+ 72
+ =................................................
+
+ b) 126
+ 84
+ = ................................................
+
+ c) 132
+ 88
+ = ................................................
+
+ d) 1380
+ 4255
+ = ................................................
+
+ Seite 76
+## S77
+Rationale Zahlen
+
+ Brüche umwandeln
+
+ C1
+ Beim Erweitern werden Zähler und Nenner mit derselben Zahl multipliziert, beim Kürzen durch
+ denselben Teiler dividiert. Beide Operationen erhalten den Wert des Bruchs.
+
+ Beispiel
+
+ Kürzen mit 4
+ 64 16
+ 48 12
+ Erweitern mit 4
+
+17 Erweitern oder kürzen Sie, indem Sie die freien Felder füllen:
+
+ a) 105
+ 140
+ = 21
+
+ b) 42
+ 84
+ =7
+
+ c) 35 = 20
+
+ d) 78 = 84
+
+ Brüche vergleichen
+a2 • Vergleichen Sie nun die Zähler:
+ a
+ b
+ =
+ a c
+ Gegeben seien zwei ungleichnamige Brüche , mit b, d ∈ Z, b ̸= d.
+ b d
+ Es kann helfen, die Differenz der Brüche zu 0, 1 oder 21 zu überschlagen, wenn dies nicht intuitiv
+ möglich ist, hilft das Bilden eines gemeinsamen Nenners nach folgendem Schema.
+
+ • Bestimmen Sie das kleinste gemeinsame Vielfache: m = kgV(b, d)
+
+ • Erweitern Sie beide Brüche:
+ a · mb
+ m
+ ,
+ c
+ d
+ =
+ c · md
+ m
+
+ falls a · mb > c · md
+ 
+ c
+ > d
+ 
+ a
+ < dc falls a · mb < c · md
+ b c
+ falls a · mb = c · md
+ 
+ =d
+
+ Beispiel 52
+ 26
+ = 30
+ 15
+ , da nach Bilden eines gemeinsamen Nenners 195
+ 390
+ = 390
+ 195
+ entsteht.
+
+ Seite 77
+## S78
+C1 Rationale Zahlen
+
+ 18 Vergleichen Sie die Brüche, setzen Sie <, > oder = ein:
+
+ a) 17
+ 4
+ □ 19
+ 5
+
+ b) 22
+ 2
+ □ 22
+ 2
+
+ c) 65 □ 79
+
+ d) 34 □ 58
+
+ Zahlen runden
+ Beim Runden wird bei einer Ziffer ≥ 5 rechts von der zu rundenden Stelle aufgerundet. Zehntel
+ befinden sich an der ersten Stelle nach dem Komma, weshalb die zweite Stelle betrachtet werden
+ muss.
+
+ Beispiel 4,38 ist gerundet auf Zehntel 4,4.
+
+ 19 Kreuzen Sie an, wo auf Zehntel gerundet wurde:
+a2 a) 17,53 zu 17,5
+
+ b) 183,9264 zu 183,93
+
+ c) 0,6294 zu 0,629
+
+ d) 4,089 zu 4,1
+
+ überschlagendes Rechnen
+ Das überschlagende Rechnen ist eine heuristische Strategie zur Näherung von Ergebnis-
+ sen. Dabei werden Ausgangszahlen sinnvoll gerundet, um die Rechnung im Kopf zu erleichtern.
+
+ Beispiel 7,9 + 3,6 - 2,4 ≈ 8 + 4 - 2 = 8 + 2 = 10
+
+ 20 Berechnen Sie die Terme und führen Sie jeweils eine passende Über-
+ schlagsrechnung durch:
+
+ a) 45,2 - 19,7 + 8,3 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 6,5 · 4,1 - 10,8 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 3,75 + 2,9 · 5,2 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 100,4 - 49,6 · 1,9 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 78
+## S79
+Rationale Zahlen
+
+ Brüche dividieren
+
+ C1
+ Die Division zweier Brüche erfolgt durch Multiplikation des ersten Bruchs mit dem Kehrwert des
+ zweiten Bruchs.
+ a c a c a d
+ Für zwei Brüche und mit b ̸= 0 und d ̸= 0 mit a, b, c, d ∈ Z, b ̸= d gilt: : = · .
+ b d b d b c
+ Beispiel
+ 3
+ 4
+ : 25 = 43 · 52 = 15
+ 8
+
+21 Berechnen Sie den Quotienten der Brüche:
+
+ a) 78 : 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 65 : 34 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ c) 10
+ 9
+ : 35 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ d) 23 : 49 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ Brüche subtrahieren
+ Bei gleichnamigen Brüchen (gleicher Nenner) wird die Subtraktion durch Differenzbildung der
+ a b a b a−b
+ Zähler durchgeführt. Der Nenner bleibt unverändert. Für und gilt: − = .
+ n n n n n
+ Ungleichnamige Brüche müssten erst durch Erweitern gleichnamig gemacht werden.
+a2
+ Beispiel 56 − 31 = 56 − 62 = 36 = 12
+
+22
+
+ c) 11
+ 12
+
+ d) 34
+ 4
+ Berechnen Sie die Differenz der Brüche:
+
+ a) 38 − 78 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ b) 135
+ 92 107
+ − 135
+ − 23
+ 12
+
+ − 21
+ = ................................................
+ = ................................................
+ = ................................................
+ 34
+
+ schriftliche Subtraktion
+ Die Zahlen werden stellengerecht untereinander geschrieben. Anschließend subtrahiert man die
+ unteren Ziffern von der oberen Ziffer in jeder Spalte.
+ Soll mehr abgezogen werden, als zur Verfügung steht, nutzt man ein Bündel der nächstgrößeren
+ Einheit (Zehner) und notiert eine kleine 1 als aufgebündelten nächsthöheren Stellenwert in der
+ nächsten Spalte.
+
+ Beispiel 12,47 - 3,89
+
+ 1 2,4 7
+ - 3,8 9
+ 1 1 1
+ 9 ,5 8
+
+ Seite 79
+## S80
+C1 Rationale Zahlen
+
+ 23 Berechnen Sie die Differenz mit schriftlicher Subtraktion:
+
+ a) 10,03 - 7,68 = b) 9,25 - 4,97 = c) 11,60 - 8,75 = d) 12,75 - 4,38 - 2,96 =
+
+ schriftliche Multiplikation
+ Durch den Algorithmus der schriftlichen Multiplikation können Produkte eindeutig bestimmt wer-
+ den. Dabei werden die Stellen der Faktoren einzeln miteinander multipliziert.
+ Die Idee fußt auf dem Distributivgesetz.
+
+ Beispiel 1,7 · 4,9
+
+ 1,7 · 4,9
+ 6 8
+a2 24
+ 1 5 3
+ 1
+ 8,3 3
+
+ Berechnen Sie das Produkt mit schriftlicher Multiplikation:
+
+ a) 3,6 · 2,4 = b) 5,25 · 1,3 = c) 7,8 · 0,65 = d) 4,02 · 3,6 =
+
+ Terme ohne Klammern
+ Zuerst werden Multiplikation und Division gerechnet, anschließend Addition und Subtraktion.
+ Grundsätzlich wird von links nach rechts gerechnet. Wenn Dezimalzahlen und Brüche enthalten
+ sind, sollten diese in eine Form umgewandelt werden.
+
+ Beispiel 0,75 + 35 − 1,2 = 34 + 53 − 65 = 34 − 53 = 20
+ 15
+ − 12
+ 20
+ = 20
+ 3
+
+ Seite 80
+## S81
+Rationale Zahlen
+
+ C1
+25 Berechnen Sie den Term ohne Klammern:
+
+ a) 3,2 + 10
+ 5
+ - 1,7 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 78 · 2,5 + 0,75 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 4,2 - 43 · 1,6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 2,4 + 35 - 1,2 · 23 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Terme mit Klammern
+ Klammern haben nach den Rechenregeln Priorität und müssen zuerst berechnet werden. Im Fall
+ von rationalen Zahlen ist darauf zu achten, dass diese bei Strichrechenarten erst auf einen gemein-
+ samen Nenner gebracht werden müssen. Wenn Dezimalzahlen und Brüche enthalten sind, sollten
+ diese in eine Form umgewandelt werden.
+
+ Beispiel (0,25 + 38 ) · 23 − 41 = ( 14 + 38 ) · 32 − 14 = ( 82 + 38 ) · 23 − 41 = 85 · 23 − 14 = 12
+ 5
+ − 14 = 12
+ 5 3
+ − 12 = 12
+ 2
+ = 16
+
+26 Berechnen Sie den Term mit Klammern:
+
+ a) (2,5 + 34 ) · 1,2 - 0,4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ b) (4,8 - 25 ) + (1,6 · 34 )) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (3,2 + 1,5) · ( 32 - 0,2) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) ((5,1 - 21 ) · 0,9) + 10
+ 4
+ = ................................................
+
+ Brüche und Dezimalzahlen in Prozentsätze umwandeln
+ Ein Prozentsatz gibt an, wie viele Hundertstel ein Anteil vom Ganzen beträgt. Zur Umwandlung
+ a
+ b
+ a a
+ eines Bruchs in einen Prozentsatz multipliziert man mit 100: = ( · 100) %. Ebenso wird eine
+ b b
+ Dezimalzahl x ∈ R durch Multiplikation mit 100 in einen Prozentsatz überführt: x = (x · 100) %.
+
+ Beispiel
+ 3
+ 4
+ = 34 · 100 = 75 %
+ 0,2 = 0,2 · 100 = 20 %
+
+ Seite 81
+## S82
+C1 Rationale Zahlen
+
+ 27 Geben Sie als Bruch oder Prozentsatz an:
+
+ a) 13 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 37,5 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 17 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 41,04 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Prozentwerte berechnen
+ Der Prozentwert W ist der Anteil eines Grundwerts G entsprechend einem gegebenen Prozentsatz
+ p
+ p. Die Berechnung erfolgt über die Formel: W = G · .
+ 100
+ Beispiel Wie viel sind 20 % von 150?
+ 20
+ P = 150 · = 30
+ 100
+
+ 28 Bestimmen Sie den Prozentwert:
+
+ a) 12,5 % von 1300 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 b) 14,8 % von 875 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 7,25 % von 3800 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 112,3 % von 250 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Kommutativgesetz erkennen
+ Das Kommutativgesetz ist in Termen angewandt worden, in denen ausschließlich Addition oder
+ Multiplikation vorliegt. Hierbei dürfen Summanden oder Faktoren getauscht werden, wodurch
+ sich der Wert des Gesamtterms nicht verändert, aber die Zwischenrechnungen erleichtert werden
+ können. Kommutativgesetz: ∀ a, b ∈ R : a + b = b + a und a · b = b · a
+
+ Beispiel 100
+ 3 7
+ + 34 7
+ = 34 3
+ + 100 und 19
+ 3
+ · 18
+ 4
+ = 18
+ 4
+ · 19
+ 3
+
+ 29 Berechnen Sie den Term geschickt, indem Sie das Kommutativgesetz an-
+ wenden:
+
+ a) 59 · 22
+ 2
+ · 97 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 25
+ 4 16
+ + 37 + 20
+ 50
+ = ................................................
+
+ c) 17 · 55 · 8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 12 34 13
+
+ d) 18 + 15 + (− 75 ) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 82
+## S83
+Rationale Zahlen
+
+ C1
+ Reflexionskasten
+ Ich kann Brüche oder Dezimalzahlen auf einer Zahlengeraden ablesen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Brüche weitmöglichst kürzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann eine Gleichung zum Umwandeln eines Bruchs ergänzen. ❑ ❑ ❑ ❑ ❑
+ Ich kann zwei ungleichnamige Brüche ohne Vorzeichen vergleichen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Runden auf Zehntel erkennen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann die Subtraktion von Brüchen überschlagen oder Ergebnisse von Ter- ❑ ❑ ❑ ❑ ❑
+ men mit Addition und Subtraktion überschlagen.
+
+ Ich kann Brüche mit einer ganzen Zahl oder zwei Brüche dividieren. ❑ ❑ ❑ ❑ ❑
+ Ich kann zwei gleichnamige Brüche subtrahieren (Differenz negativ). ❑ ❑ ❑ ❑ ❑
+ Ich kann Verfahren der schriftlichen Subtraktion wählen. ❑ ❑ ❑ ❑ ❑
+ Ich kann eine schriftliche Multiplikation mit zwei Dezimalzahlen ausführen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Terme ohne Klammern und zwei Rechenoperationen mit Brüchen und ❑ ❑ ❑ ❑ ❑
+ Dezimalzahlen lösen.
+
+ Ich kann Terme mit Klammern und einer Rechenoperation (Division oder Multi- ❑ ❑ ❑ ❑ ❑
+ plikation) oder zwei Rechenoperationen mit Brüchen lösen.
+a2
+ Ich kann (Dezimal)Brüche oder Dezimalzahlen (>1) in Prozentsätze umwandeln.
+ Ich kann periodische Prozentsätze in einen Bruch umwandeln.
+
+ Ich kann den Prozentwert berechnen, wenn Kommaverschiebung des Grundw-
+ erts nicht möglich.
+
+ Ich kann die Anwendung des Kommutativgesetzes erkennen.
+ ❑ ❑ ❑ ❑ ❑
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ ❑ ❑ ❑ ❑ ❑
+
+ Seite 83
+## S84
+7 C2
+C2
+
+ 7.1 Natürliche Zahlen
+ Kompetenzen
+ • Zahlen identifizieren, die Rundungsbedingungen erfüllen
+
+ • Passende Variation einer Multiplikation wählen
+
+ • Einen Term ohne Klammern und der Möglichkeit zum Vereinfachen durch das Distributivgesetz
+ lösen
+
+ • Die Anwendung des Kommutativgesetzes erkennen
+
+ Zahlen runden
+ Beim Runden wird bei einer nächstkleineren Ziffer ≥ 5 aufgerundet. Somit muss zur Identifikation
+ einer bestimmten Zahl, die auf eine gegebene Zahl gerundet wurde, rückwärts die größtmögliche
+ bzw. kleinstmögliche Zahl gewählt werden.
+
+ Beispiel Größtmögliche Zahl, die auf Hunderter gerundet 1200 ergibt: 1249
+
+ 1 Geben Sie die gesuchte Zahl an, auf welche die Bedingung zum Runden
+ zutrifft:
+a2 a) kleinste Zahl, welche auf Tausender gerundet 75.000 ergibt: . . . . . . . . . . . . . . . . . . . . .
+
+ b) größte Zahl, die gerundet auf Zehntausender 7.490.000 ergibt: . . . . . . . . . . . . . . . . . . . . .
+
+ c) kleinste Zahl, die auf Hunderter gerundet 938.500 ergibt: . . . . . . . . . . . . . . . . . . . . .
+
+ d) kleinste Zahl, die auf Millionen gerundet 28.000.000 ergibt: . . . . . . . . . . . . . . . . . . . . .
+
+ Variationen einer Multiplikation
+ Ein Term mit der Rechenoperation Multiplikation kann dahingehend variiert werden, dass die
+ einzelnen Faktoren miteinander verrechnet oder durch Division der Faktoren dargestellt werden
+ können.
+
+ Beispiel 26 · 15 · 10 = 2 · 13 · 3 · 5 · 5 · 2
+
+ Seite 84
+## S85
+Natürliche Zahlen
+
+ C2
+ 2 Ordnen Sie die Variationen eines Terms korrekt zu:
+
+ 21 · 3 · 3 · 5 · 19 23 · 3 · 7 · 2
+
+ 21 · 3 · 3 · 9 · 6 63 · 15 · 19
+
+ 25 · 70 · 4 5·5·5·7·2·2·2
+
+ 23 · 42 21 · 9 · 54
+
+ Distributivgesetz anwenden
+ Das Distributivgesetz kann angewandt werden, wenn eine Klammer mit einem Faktor multipliziert
+ oder die Multiplikation mit einem gleichen Faktor additiv oder subtraktiv verknüpft vorliegt.
+ Distributivgesetz: ∀ a, b, c ∈ R : a · (b + c) = a · b + a · c
+a2
+ Beispiel 2 · (11 + 70) = 2 · 11 + 2 · 70
+
+ 3 Berechnen Sie den Term geschickt, indem Sie das Distributivgesetz an-
+ wenden:
+
+ a) 8 · 73 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 94 · 20 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 17 · 9 + 3 · 9 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 38 · 44 + 2 · 44 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Kommutativgesetz erkennen
+ Das Kommutativgesetz ist in Termen anzuwenden, in denen ausschließlich Addition oder Multip-
+ likation vorliegt. Hierbei dürfen Summanden oder Faktoren getauscht werden, wodurch sich der
+ Wert des Gesamtterms nicht verändert, aber die Zwischenrechnungen erleichtert werden können.
+ Kommutativgesetz: ∀ a, b ∈ R : a + b = b + a und a · b = b · a
+
+ Beispiel 2 + 7 = 7 + 2 und 3 · 19 = 19 · 3
+
+ Seite 85
+## S86
+C2 Natürliche Zahlen
+
+ 4 Berechnen Sie den Term geschickt, indem Sie das Kommutativgesetz an-
+ wenden:
+
+ a) 76 + 267 + 24 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 4 · 39 · 25 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 46 + 88 + 12 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 250 · 37 · 8 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Reflexionskasten
+ Ich kann Zahlen identifizieren, die Rundungsbedingungen erfüllen. ❑ ❑ ❑ ❑ ❑
+ Ich kann die passende Variation einer Multiplikation wählen. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann einen Term ohne Klammern und der Möglichkeit zum Vereinfachen ❑ ❑ ❑ ❑ ❑
+ durch das Distributivgesetz lösen.
+
+ Ich kann die Anwendung des Kommutativgesetzes erkennen. ❑ ❑ ❑ ❑ ❑
+a2
+ Seite 86
+## S87
+Ganze Zahlen
+
+7.2 Ganze Zahlen
+
+ C2
+ Kompetenzen
+ • kgV von vier Zahlen bestimmen
+
+ kgV bestimmen
+ Das kleinste gemeinsame Vielfache (kgV) lässt sich mithilfe der Primfaktorzerlegung bestimmen.
+
+ a = pα1 1 · pα2 2 · · · · · pαnn , b = pβ1 1 · pβ2 2 · · · · · pβnn , b = pγ11 · pγ22 · · · · · pγnn , b = pδ11 · pδ22 · · · · · pδnn
+
+ Dabei sind p1 , . . . , pn die vorkommenden Primzahlen und αi , βi , γi , δi ) ∈ N0 die jeweiligen Expo-
+ nenten. Es wird das Produkt aller Primfaktoren mit den größten Exponenten berechnet.
+ n
+ max(αi ,βi ,γi ,δi ))
+ kgV(a, b, c, d) =
+ Y
+ pi
+ i=1
+
+ Beispiel a = 180 = 22 · 32 · 5, b = 720 = 24 · 32 · 5, c = 120 = 23 · 3 · 5, d = 39 = 3 · 13
+
+ kgV(a, b, c, d) = 2max(2,4,3,0) · 3max(2,2,1,0) · 5max(1,1,1,0) · 13max(0,0,0,1) = 24 · 32 · 5 · 13 = 360
+
+ 5 Bestimmen Sie das kgV der Zahlen:
+a2a) 144, 9, 72, 4 b) 3, 120, 60, 2 c) 3, 120, 60, 2 d) 35, 7, 11, 45
+
+ Reflexionskasten
+ Ich kann das kgV von vier Zahlen bestimmen. ❑ ❑ ❑ ❑ ❑
+
+ Seite 87
+## S88
+Rationale Zahlen
+
+ 7.3 Rationale Zahlen
+C2
+
+ Kompetenzen
+ • Einen Bruch auf einer Zahlengeraden ablesen
+
+ • Den Teil mehrerer Ganzer als Dezimalzahl ablesen
+
+ • Dezimalzahlen auf Tausendstel runden
+
+ • Dezimalzahlen dividieren
+
+ • Terme mit Klammern und zwei Rechenoperationen mit Brüchen (und Dezimalzahlen) lösen
+
+ • Terme ohne Klammern und zwei/drei Rechenoperationen mit Brüchen und Dezimalzahlen lösen
+
+ • Die Anwendung des Assoziativgesetzes erkennen
+
+ • Periodische Dezimalzahlen in Brüche umwandeln
+
+ • Prozentsätze in Brüche umwandeln
+
+ • Prozentsatz bei Vergrößerung berechnen
+
+ Brüche auf einer Zahlengeraden
+ Brüche können unterschiedlich repräsentiert werden, beispielsweise durch Striche auf einer
+a2 Zahlengeraden.
+
+ Beispiel
+
+ − 84
+ − 64
+
+ − 64 − 44 − 42 0 2
+ 4
+ 3
+ 4
+
+ 4
+ 4
+ 6
+ 4
+ 8
+ 4
+
+ 8
+ 4
+
+ Zum Identifizieren des zweiten Pfeils kann das arithmetische Mittel der beiden Markierungen
+ rechts und links davon gebildet werden, da der Pfeil genau auf den Bruch dazwischen zeigt.
+
+ Seite 88
+## S89
+Rationale Zahlen
+
+ C2
+6 Notieren Sie den Bruch, auf den der Pfeil zeigt:
+
+ a)
+
+ 4
+ − 96 3
+ − 96 2
+ − 96 1
+ − 96 0 1 2 3 4
+ 96 96 96 96
+
+ b)
+
+ 1 0
+ − 10 9 8 7 6 5 4 3 2
+ 8 −8 −8 −8 −8 −8 −8 −8 −8 −8
+ 1
+ 8
+ 2
+ 8
+ 3
+ 8
+ 4
+ 8
+ 5
+ 8
+ 6
+ 8
+ 7
+ 8
+ 8
+ 8
+ 9
+ 8
+ 10
+ 8
+
+ c)
+
+ 6
+ − 25 5
+ − 25 4
+ − 25 3
+ − 25 2
+ − 25 1
+ − 25 0 1 2
+ 25 25
+a2
+ a)
+ −8
+ 12
+ −5
+ 12
+ d)
+
+ −2
+ 12
+
+ b)
+
+ Brüche als Teil mehrerer Ganzer deuten
+ 1
+ 12
+ 4
+ 12
+
+ c)
+ 7
+ 12
+ 10
+ 12
+
+ d)
+ 13
+ 12
+
+ Der Anteil in Form eines Bruchs kann auch an mehreren Ganzen verdeutlicht wer-
+ den, hierzu muss die Teilung entsprechend des Nenners bei allen Ganzen identi-
+ fiziert werden und die relevanten Teile - der Zähler - aller Ganzer abgelesen werden.
+
+ Beispiel
+ 5
+ 9
+
+ Seite 89
+## S90
+C2 Rationale Zahlen
+
+ 7 Nennen Sie den zur Darstellung passenden Bruch:
+
+ a)
+
+ b)
+
+ c)
+
+ d)
+a2 a)
+
+ Dezimalzahlen auf Tausendstel runden
+ b) c)
+
+ Beim Runden wird bei einer Ziffer ≥ 5 rechts von der zu rundenden Stelle aufgerundet. Tausendstel
+ befinden sich an der dritten Stelle nach dem Komma, weshalb die vierte Stelle betrachtet werden
+ muss.
+
+ Beispiel 7,3986 gerundet auf Tausendstel
+ An der Tausendstelstelle steht eine 8, rechts davon an der Zehntausendstelstelle eine 6, da 6 > 5
+ d)
+
+ ist, wird aufgerundet. 7,3986 ist gerundet auf Tausendstel, also ≈ 7,399.
+
+ 8 Runden Sie die Dezimalzahl auf Tausendstel:
+
+ a) 7408,37244 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 9,9999 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 179,5405 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) -0,041836 ≈ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 90
+## S91
+Rationale Zahlen
+
+ Dezimalzahlen dividieren
+
+ C2
+ Die Division von Dezimalzahlen erfolgt in Anlehnung an die Division mit ganzen Zahlen.
+ Es kann helfen, die Dezimalzahlen mit Zehnerpotenzen zu multiplizieren, sodass mit ganzen
+ Zahlen gerechnet wird. Anschließend wird durch jene Zehnerpotenzen dividiert, um zum Endquo-
+ tienten zu gelangen.
+ Sollten die beiden Zehnerpotenzen identisch sein, muss nichts verändert werden, da so durch gle-
+ ichsinniges Verändern das Verhältnis der Zahlen bestehen bleibt.
+
+ Beispiel
+ 167,2 : 0,19, wir multiplizieren die erste Zahl mit 10 und die zweite Zahl mit 100.
+ 16720 : 19 = 880, wir haben den Dividenden und den Divisor mit 10 multipliziert, weshalb das
+ Ergebnis 880 lautet.
+
+9 Dividieren Sie die Dezimalzahlen:
+
+ a) 13,5 : 4,5 = b) -0,9 : 0,6 = c) 4,8 : 3,2 = d) 31,0625 : 1,75 =
+a2
+ Terme ohne Klammern
+ Im Fall von rationalen Zahlen ist darauf zu achten, dass diese bei Strichrechenarten erst auf einen
+ gemeinsamen Nenner gebracht werden müssen.
+ Wenn Dezimalzahlen und Brüche enthalten sind, sollten diese in eine Form umgewandelt werden.
+
+ Beispiel 0,75 + 35 − 1,2 = 34 + 53 − 65 = 34 − 53 = 20
+ 15
+ − 12
+ 20
+ = 20
+ 3
+
+10 Lösen Sie die Terme:
+
+ a) 59 · 13
+ 3
+ · 45 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 78 · 45 + 21 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 34 + 56 − 23 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 18 + 7,32 : 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 91
+## S92
+Rationale Zahlen
+
+ Terme mit Klammern
+C2
+
+ Klammern haben nach den Rechenregeln Priorität und müssen zuerst berechnet werden. Im Fall
+ von rationalen Zahlen ist darauf zu achten, dass diese bei Strichrechenarten erst auf einen gemein-
+ samen Nenner gebracht werden müssen.
+ Wenn Dezimalzahlen und Brüche enthalten sind, sollten diese in eine Form umgewandelt werden.
+
+ Beispiel (0,25 + 38 ) · 23 − 41 = ( 14 + 38 ) · 32 − 14 = ( 82 + 38 ) · 23 − 41 = 85 · 23 − 14 = 12
+ 5
+ − 14 = 12
+ 5 3
+ − 12 = 12
+ 2
+ = 16
+
+ 11 Lösen Sie den Term mit Klammern:
+
+ a) ( 43 + 25 ) − ( 12 + 56 ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 10
+ 7
+ − ( 35 + 12 · 43 ) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) (1,2 (- 0,4 + 53 )) · 32 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 15
+ 39
+ · ( 32 - 15 ) + 0,75 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2 Assoziativgesetzerkennen
+ Das Assoziativgesetz kann angewandt werden, wenn ein Term mit reiner Addition oder Multiplika-
+ tion und Klammern vorliegt. Diese dürfen entsprechend dem Assoziativgesetz umgetauscht und
+ somit bestimmte Teilrechnungen zuerst berechnet werden.
+ ∀ a, b, c ∈ R: (a + b) + c = a + (b + c) und (a · b) · c = a · (b · c)
+
+ Beispiel (9 + 13) + 6 = 9 + (13 + 6) und (2 · 21) · 3 = 2 · (21 · 3)
+
+ 12 Verändern Sie den Term geschickt, indem Sie das Assoziativgesetz anwen-
+ den:
+
+ a) -0,2 + 15 + 12
+ 5
+ = ................................................
+
+ b) ( 19 · 8) · (-0,125) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 14,78 + (-5,28 + 6,5) = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 35 · 25 · 4 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 92
+## S93
+Rationale Zahlen
+
+ periodische Dezimalzahlen in Brüche umwandeln
+
+ C2
+ Periodische Dezimalzahlen - also Dezimalzahlen, die sich ab einer Stelle wiederholen - lassen sich
+ durch die Vervielfältigung mit einer Zehnerpotenz so weit verschieben, dass die Periodenlänge vor
+ dem Komma steht. Anschließend wird die Dezimalzahl subtrahiert. Die entstandene Gleichung
+ zeigt nach Äquivalenzumformung an, welcher Zähler und welcher Nenner die periodische Dezi-
+ malzahl repräsentieren.
+ Allgemeine Formel für eine Periode mit p Ziffern: x = 0, u1 u2 . . . up = u1 u2 ...up
+ 10p −1
+
+ Beispiel Gegeben sei die periodische Dezimalzahl x = 0, 123
+ Zum Umwandeln in einen Bruch dienen die nachfolgenden Schritte:
+
+ I. Multiplizieren Sie mit einer Zehnerpotenz, sodass die Periode rechts vom Komma steht. Die
+ Periode hat 3 Ziffern, sodass: 1000x = 123,123.
+
+ II. Subtrahieren Sie die ursprüngliche Dezimalzahl: 1000x - x = 123, 123 − 0, 123
+ 999x = 123
+
+ III. Lösen Sie nach x auf und kürzen Sie, wenn möglich, den Bruch: x = 123
+ 999
+ 41
+ = 333 .
+
+13 Wandeln Sie die periodische Dezimalzahl in einen Bruch um:
+
+ a) 0, 27 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a2
+ b) 0, 6 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 0, 54 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 0, 07 = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 93
+## S94
+Rationale Zahlen
+
+ Prozentsätze in Brüche umwandeln
+C2
+
+ Ein Anteil kann auf verschiedene Weisen dargestellt werden. Hierbei eignen sich Prozentangaben
+ oder Brüche besonders.
+ Um zwischen diesen Darstellungen zu wechseln, muss die Prozentangabe in einen Dezimalbruch
+ umgewandelt werden, der anschließend gekürzt werden kann.
+
+ Beispiel 25 % = 0,25
+ 0,25 = 100
+ 25
+ = 14
+
+ 14 Wandeln Sie den Prozentsatz in einen Bruch um:
+
+ a) 37 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 6 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 0,22 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 119 % = . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Prozentsatz berechnen
+ Der Prozentsatz p % wird durch die Division von Prozentwert W durch Grundwert G berechnet. Die
+ Berechnung erfolgt über die Formel: W = G · 100
+ p
+ . Hierbei kann der Prozentsatz größer sein, wenn
+a2 der Prozentwert im Vergleich zum Grundwert eine Vergrößerung darstellt.
+
+ Beispiel 370 von ursprünglich 125
+ 370 : 125 = 2,96 und damit 296 %
+
+ 15 Berechnen Sie den Prozentsatz:
+
+ a) 980 von 560: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ b) 444 von 37: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ c) 106,6 von 82: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ d) 0,1468 von 1468: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ Seite 94
+## S95
+Rationale Zahlen
+
+ C2
+ Reflexionskasten
+ Ich kann einen Bruch auf einer Zahlengeraden ablesen. ❑ ❑ ❑ ❑ ❑
+ Ich kann den Teil mehrerer Ganzer als Dezimalzahl ablesen. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalzahlen auf Tausendstel runden. ❑ ❑ ❑ ❑ ❑
+ Ich kann Dezimalzahlen dividieren. ❑ ❑ ❑ ❑ ❑
+
+ Ich kann Terme mit Klammern und zwei Rechenoperationen mit Brüchen (und ❑ ❑ ❑ ❑ ❑
+ Dezimalzahlen) lösen.
+
+ Ich kann Terme ohne Klammern und zwei/drei Rechenoperationen mit Brüchen ❑ ❑ ❑ ❑ ❑
+ und Dezimalzahlen lösen.
+
+ Ich kann die Anwendung des Assoziativgesetzes erkennen. ❑ ❑ ❑ ❑ ❑
+ Ich kann periodische Dezimalzahlen in Brüche umwandeln. ❑ ❑ ❑ ❑ ❑
+ Ich kann Prozentsätze in Brüche umwandeln. ❑ ❑ ❑ ❑ ❑
+ Ich kann Prozentsatz bei Vergrößerung berechnen. ❑ ❑ ❑ ❑ ❑
+a2
+ Seite 95
+## S96
+Merkseite
+
+ 8 Merkseite
+ Diese Seite umfasst viele relevante Begriffe und Regeln, welche im Rahmen der Arithmetik zentral wer-
+ den.
+
+ Zahlbereiche
+ N0 ⊂ Z ⊂ Q
+ natürliche Zahlen (N0 ) := {0, 1, 2, ...}
+ ganze Zahlen (Z) := {...,n-3, -2, -1, 0, 1, 2, 3, ...} =o N0 ∪ {−n | n ∈ N}
+ rationale Zahlen (Q) := ab a ∈ Z, b ∈ Z \ {0}
+
+ Darstellen
+ Zahlen können unterschiedlich repräsentiert werden, in einer Darstellung in Punkten, in einer Stel-
+ lenwerttafel oder auf einem Zahlenstrahl/einer Zahlengerade. In einer Stellenwerttafel können die
+ verschiedenen Stellen einer natürlichen Zahl abgelesen werden. Hierbei stellen wir die Zahlen im
+ Zehnersystem dar. Der Wert einer Ziffer hängt dabei von der Position (Stelle) innerhalb der Zahl
+ ab. Es wird bei 10 zur nächstgrößeren Einheit gebündelt.
+ Milliarden Millionen Tausender Einer
+ H Z E H Z E H Z E H Z E
+ Nicht gefüllte Stellen werden vorne ausgelassen, hintenstehende leere Stellen werden mit einer 0
+ gefüllt.
+ Ein Zahlenstrahl wird für die natürlichen Zahlen genutzt.
+a2 tung unendlich sind.
+
+ Vergleichen
+ 0
+
+ -5
+ 1
+
+ -4
+ 2
+
+ -3
+ 3
+
+ -2
+ 4
+
+ -1
+ 5
+
+ 0
+ 6
+
+ 1
+ 7
+
+ 2
+ 8
+
+ 3
+ 9
+
+ 4
+ 10
+
+ Eine Zahlengerade für die Ganzen und Rationalen Zahlen, da diese in positive und negative Rich-
+
+ 5
+
+ Von zwei natürlichen Zahlen ist diejenige die größere, die mehr Stellen hat. Bei gleich vielen Stellen
+ ist die Zahl mit der höchsten größeren Stelle die größere.
+
+ Runden
+ Beim Runden von Zahlen geht es um eine ungenauere Darstellung von einer Zahl. Diese kann nüt-
+ zlich sein, wenn kein genauer Wert benötigt wird, da das Rechnen mit gerundeten Zahlen leichter
+ ist. Zahlen werden auf eine bestimmte Stelle gerundet (z. B. Zehner). Steht rechts von der zu run-
+ denden Stelle eine 0, 1, 2, 3 oder 4 wird abgerundet (die bisherige Ziffer verwendet), bei 5, 6, 7, 8
+ oder 9 wird aufgerundet (die nächsthöhere Ziffer verwendet).
+
+ ggT und kgV
+ min(α ,β ,γ )
+ ggT(a, b, c) = ni=1 pi i i i
+ mit p1 , . . . , pn Primzahlen und αi , βi , γi ∈ N0 Exponenten
+ Q
+
+ Für alle a, b ∈ N gilt: ggT(a, b) · kgV(a, b) = a · b
+
+ Seite 96
+## S97
+Merkseite
+Prozentrechnung
+W = G · 100
+ p
+
+Rechengesetze
+Kommutativgesetz: ∀ a, b ∈ R : a + b = b + a und a · b = b · a
+Distributivgesetz: ∀ a, b, c ∈ R : a · (b + c) = a · b + a · c
+Assoziativgesetz: ∀ a, b, c ∈ R : (a + b) + c = a + (b + c) und (a · b) · c = a · (b · c)
+
+Rechenkonventionen
+links nach rechts
+Klammern
+Punktrechnung
+Strichrechnung
+a2
+ Seite 97
+## S98
+Impressum
+
+ 9 Impressum
+
+a2 2025 Holland, Wosch, Rolfes, Hoth
+
+ Illustration: Ricarda Holland und Carolin Wosch
+ Herausgebende: Ricarda Holland, Carolin Wosch, Tobias Rolfes und Jessica Hoth
+ Das Arbeitsheft und alle seine Teile, einschließlich Texte und Grafiken, unterliegen dem
+ Urheberrecht.
+ Jegliche Nutzung bedarf der ausdrücklichen Zustimmung des/der Rechteinhabers/Rechteinhaberin.
+ Nehmen Sie hierfür Kontakt auf über: kontakt@mathtest.de.
+ Druck Version 1/Jahr 2025
+
+ Seite 98

@@ -1,0 +1,54 @@
+# Vorlage – Deckblatt-Beispiel.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 1m0jtF4EA8QKM_j1J8VfraLRYHgZWdNa8
+## S1
+Das Deckblatt
+
+Folgende Fragen sollten darauf beantwortet werden:
+
+ • In welchem Rahmen?
+ o Institution (Universität), Fachbereich und Arbeitsbereich der dozierenden
+ Person
+ o Veranstaltung mit vollständigem Titel
+ o Dozent*in
+ o Semester
+ • Worum geht es in der Arbeit?
+ o Titel der Arbeit
+ o Datum der Fertigstellung bzw. Abgabe
+ • Von wem?
+ o Ihr Name als Verfasser*in
+ o Lehramt und Fächer
+ o Matrikelnummer
+ o universitäre E-Mail-Adresse
+
+Bitte beachten Sie, dass Sie alle Angaben auf Ihrem Deckblatt natürlich an die Veranstaltung
+anpassen und in folgenden Semestern aktualisieren müssen.
+
+Auch nutzen Sie bitte die für die restliche Arbeit geltenden Formalia (z. B. Schriftart,
+Schriftgröße, Zeilenabstand; nicht zwingend Blocksatz) auch auf dem Deckblatt.
+
+Dieses Deckblatt ist lediglich ein Beispiel.
+## S2
+Johann Wolfgang Goethe-Universität Frankfurt am Main
+
+Fachbereich 04 – Erziehungswissenschaften
+
+Arbeitsbereich: Pädagogik der Elementar- und Primarstufe
+
+Vorlesung: BW-A-Sb1 – Einführung in Unterricht sowie Diagnostik und Beratung
+
+Leitung: Prof‘in. Dr. Hardy
+
+Wintersemester 2026/27
+
+ Mustertitel
+
+ tt.mm.jjjj
+
+Vorname Nachname
+
+Lehramt (Fächer)
+
+Matrikelnummer: 1234567
+
+E-Mail: musterstudentin@stud.uni-frankfurt.de

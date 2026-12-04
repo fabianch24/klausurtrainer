@@ -1,0 +1,619 @@
+# Becker (2017) – Erzählkompetenz.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1B6A7KMGgfYGxP-pZdlhmDVVbw1YsNzE1
+## S1
+50 Erzählkompetenz 335
+
+50 Erzählkompetenz spiel von dem Schweizer Entwicklungspsychologen
+ Jean Piaget repräsentiert werden, sozial-kognitive As-
+Die Definition dessen, was unter Erzählkompetenz pekte im Vordergrund standen (Piaget 1972), wurden
+überhaupt zu verstehen ist, stellt in zweifacher Hin- sie von einem schematheoretischen Ansatz verdrängt,
+sicht eine große Herausforderung dar. Erstens ist der zu dem sich interaktiv-pragmatische Konzepte gesell-
+Kompetenzbegriff in den letzten Jahren vielfach und ten. Obwohl sich diese Ansätze aus unterschiedlichen
+dabei auch sehr vielfältig gebraucht worden. Seit Perspektiven dem Gegenstand zu nähern versuchten,
+Noam Chomsky, der in den 1960er Jahren den Begriff ist ihnen doch das Bemühen um ein konzeptionelles
+der Kompetenz dem der Performanz gegenüberge- Ergreifen des Erzählens gemein. Als Ergebnis dieser
+stellt hatte, erfuhr er eine immer größere Verbreitung Bemühungen können die folgenden Konzepte zusam-
+in der linguistischen und kognitionspsychologischen mengestellt werden, ohne jedoch den Anspruch auf
+Debatte. Heute ist er vor allem aus didaktischen und Vollständigkeit zu erheben.
+curricularen Kontexten nicht mehr wegzudenken. Die Zunächst hat sich bewährt, mit Konrad Ehlich
+Diskussion um den Kompetenzbegriff soll an dieser (1980) zwischen dem alltagsgebräuchlichen Begriff
+Stelle nicht geführt werden, es soll lediglich präsent des Erzählens, welcher auch sprachliche Handlungen
+gemacht werden, dass die Opposition zur Performanz, wie Berichten, Erklären, Darstellen usw. umfassen
+welche auch in nach-Chomskyschen Konzepten latent kann, und einem enger definierten, fachsprachlichen
+mitschwingt, dazu führt, dass sich Kompetenzen der Begriff zu unterscheiden. Im engeren Sinne bleibt
+unmittelbaren Anschauung und dem direkten Zugriff Erzählen dann beschränkt auf die vom übrigen Dis-
+eigentlich entziehen. So lassen sich zum Beispiel kurs deutlich abgegrenzte Wiedergabe vergangener
+streng genommen immer nur Leistungen abprüfen, oder fiktiver Ereignisse unter Berücksichtigung einer
+nie Kompetenzen. Außerdem birgt Kompetenz im- spezifischen Struktur, welche einen zentralen, er-
+mer die Gefahr der Atomisierung oder Zirkularisie- zählwürdigen Aspekt einschließt. Sowohl diese inne-
+rung, da sich jede Kompetenz – und erst recht die Er- re Struktur als auch das Kriterium der Erzählwürdig-
+zählkompetenz – in beliebig viele Teilkompetenzen keit sind mit verschiedenen, aber einander ver-
+ausdifferenzieren lässt. wandten Begriffen beschrieben worden. Bezüglich
+ Die zweite Herausforderung liegt im Erzählbegriff der Struktur wurden zum Beispiel unterschieden:
+selbst. So ist die Geschichte der Erzählforschung von Abstract, Orientierung, Komplikation, Auflösung,
+der Suche nach einem geeigneten Konzept des Erzäh- Coda (Labov/Waletzky 1967/1973, Peterson/McCa-
+lens geprägt. Ursache für die Schwierigkeiten, einen be 1983) oder auch Exposition, Komplikation,
+einheitlichen und auch für die Linguistik und ins- Schluss (Boueke u. a. 1995). Das Kriterium der Er-
+besondere die Psycholinguistik ausschöpfbaren Er- zählwürdigkeit versuchte man u. a. mit folgenden
+zählbegriff zu entwickeln, scheint in erster Linie die Bezeichnungen zu fassen: Komplikation (Labov/Wa-
+dem Erzählen inhärente Ambivalenz von kulturüber- letzky 1967/1973), point of a story (high point) (Pe-
+greifender Universalie (und damit kommunikativer terson/McCabe 1983), Zielorientiertheit (goal plan)
+Basiskategorie) und sprachlich-kognitiver Komplexi- (Stein/Trabasso 1982), Planbruch, Minimalbedin-
+tät zu sein. gung der Ungewöhnlichkeit, Relevanzpunktsetzung
+ Die Tatsache, dass die Erzählkompetenz ein inte- (Hoffmann 1984). Weiterhin wurde von verschiede-
+grativer Bestandteil der allgemeinen sprachlichen Fä- nen Seiten auf die konstitutive Bedeutung eines emo-
+higkeiten ist, da sie in jeder Sprache und Sprachkultur tional wertenden Aspektes hingewiesen (z. B. Boueke
+nachgewiesen werden kann, impliziert die Notwen- u. a. 1995).
+digkeit, sie innerhalb entwicklungspsychologischer Jedoch lassen sich Erzählungen, die den oben er-
+Paradigmen aufzuspüren. Dort wird jedoch deutlich, wähnten Kriterien gerecht würden, im sprachlichen
+dass Erzählkompetenz nicht nur eine Vielzahl an Alltag nur selten finden. Vielmehr handelt es sich um
+sprachlichen und kognitiven Fähigkeiten inkorporiert eine idealtypische Erzählung. Daher wurde vor-
+und voraussetzt, sondern auch bezüglich der Entwick- geschlagen, diese als Endpunkt eines Kontinuums zu
+lung in einem fast unentwirrbaren Bedingungsgefüge begreifen, auf dem sich die tatsächlich vorfindbaren
+befangen ist, selbst wenn diesbezüglich zunächst auf Erzählungen verorten lassen. Geprägt ist dieses Kon-
+den ontogenetisch primären Bereich des Mündlichen tinuum von den Dichotomien: monologisch – dia-
+fokussiert wird. logisch; kohäsiv/kohärent – inkohärent; erzählwürdig
+ Während in den frühen Forschungen, die zum Bei- – wenig erzählwürdig; oral – literal; affektiv/wertend
+## S2
+336 V Psychologie und Anthropo­logie des Erzählens
+
+– affekt-/wertungslos (vgl. Becker 2009). An dem der in Teilfähigkeiten, Dimensionen, Aspekte entwirrt
+idealtypischen Erzählung gegenüber liegenden Ende wird« (ebd.). Um dieser »Entwirrung« nachzukom-
+wäre dann eine Erzählung, die folgendermaßen cha- men, lassen sich die Aufgaben, die ein Erzähler zu
+rakterisierbar ist: in der Mündlichkeit verhaftet, von bewältigen hat, gemäß Hoffmann (1989) wie folgt
+mehreren Erzählern kokonstruiert, ohne Abgrenzung bestimmen: 1. Kommunikative Einbettung des Er-
+zum Diskurs, ohne kausale oder temporale Organisa- zählens, 2. Etablierung und Füllung (Aktanten, Zei-
+tion, ohne erzählwürdiges Ereignis und ohne klare ten, Orte) eines szenischen Vorstellungsraumes, 3.
+Wertungen. Selektion und Darstellung relevanter Handlungen
+ Ein solches Kontinuum besitzt eine entwicklungs- (Relevanzpunktsetzung), 4. Bewertung, 5. Abschluss/
+psychologische Realität, da es zu einem gewissen Gra- Rückführung/Überleitung.
+de auf die Progression der Entwicklung von Erzähl- Hausendorf/Quasthoff (1989, 1996) definieren ver-
+kompetenzen abbildbar ist. schiedene »Jobs«, die für die Entstehung einer narrati-
+ In der Verortung innerhalb eines Textsortenpara- ven Diskurseinheit erledigt werden müssen: 1. Dar-
+digmas gestaltet sich die Abgrenzung der Erzählung stellen von Inhalts- und/oder Formrelevanz, 2. The-
+zum Bericht theoretisch und praktisch schwierig. matisieren, 3. Elaborieren und/oder Dramatisieren, 4.
+Zum einen ist entwicklungsbezogen ein gemeinsamer Abschließen und 5. Überleiten.
+Ursprung zu vermuten, und erst mit der Zunahme An diesen Modellen wird zum einen kritisch dis-
+differenzierten Diskursmusterwissens lassen sich die kutiert, dass sie anhand von elizitierten Erlebniserzäh-
+Sprachhandlungen Erzählen und Berichten von- lungen entwickelt wurden und daher nur bedingt auf
+einander abgrenzen. Zum anderen bleibt eine klare fiktionale Erzählungen oder authentische Alltags-
+Abgrenzung auch in der Alltagskommunikation meist erzählungen anwendbar sind. Zudem bleibt eher vage,
+aus, auch wenn sich oft eine andere Funktionalität zu- ob alle definierten strukturellen Elemente vorhanden
+weisen lässt. sein müssen oder ob einige fakultativen Charakter ha-
+ Nachdem beschrieben wurde, wie das Erzählen ben. Und schließlich sind Elemente wie die Bewer-
+aus der Perspektive des Erwerbs heraus definiert tung selten auf bestimmte Stellen in einer Erzählung
+werden kann, ist es nun auch möglich festzulegen, beschränkt.
+was unter Erzählkompetenz verstanden werden soll.
+Wie bereits erwähnt ist jede Kompetenz weiter diffe-
+ Definitionsvorschlag und Beispielanalyse
+renzierbar, aber auch ihrerseits wieder als Teilkom-
+petenz begreifbar. So ist die Erzählkompetenz als Der Problematik, dass zum einen unterschiedliche
+Teilkompetenz allgemeiner sprachlicher Fähigkeiten Strukturmodelle vorliegen und zum anderen un-
+oder allgemeiner Gesprächskompetenz zu verste- geklärt ist, welche strukturellen Elemente obliga-
+hen, welche auch als ihre Voraussetzung betrachtet torisch sind, wird im folgenden Definitionsversuch
+werden können. Zudem bedarf es aber auch einer begegnet, indem dies offen gelassen wird. Erzählkom-
+Fiktionskompetenz, und zwar nicht unbedingt nur petenz kann demnach definiert werden als der Grad,
+zum Erzählen (und auch Rezipieren) fiktiver Ge- zu dem die relevanten sprachlichen Anforderungen
+schichten. und sprachlichen Handlungen innerhalb eines münd-
+ Gegenwärtig wird bei der Bestimmung von Ge- lichen oder schriftlichen Diskurses angemessen ein-
+sprächskompetenz im Allgemeinen für eine »funk- gelöst werden. Zur Veranschaulichung dieser Defini-
+tionale Fundierung des Kompetenzkonzepts aus den tion und der oben vorgestellten Aspekte des Erzählens
+Bedingungen bzw. Anforderungen einer erfolgrei- soll ein konkretes Beispiel dienen. In der folgenden
+chen Praxis heraus« (Quasthoff 2009, 85) plädiert. Es Erzählung unterhalten sich zwei junge Frauen (T. und
+wird versucht, »das komplexe Fähigkeitsbündel ana- L.) in einem Café (Transkript mit freundlicher Geneh-
+lytisch, diagnostisch und für Förderzugänge hand- migung von Luisa Lehmann; zu den Transkriptions-
+habbar zu machen, indem es möglichst erschöpfend konventionen s. Anhang des vorliegenden Bandes):
+
+010 L Ich hab im Moment EH glaub ich so ne Trottelphase.
+011 T <<verschwörerisch-aufgeregt> Ja=du AUCH?> ((lacht)) <<quietschend> Iiih au
+012 L Äh (.) ich hab gestern fast Stephans Ipad zerSTÖRT ne,
+013 T Kacke. Oh -
+014 L Äh:,
+## S3
+50 Erzählkompetenz 337
+
+015 T Wie hast du DAS hingekriegt?
+016 L Ich hab so ne ANgewohnheit (.) die ist vielleicht auch nicht die BESTE=
+017 aber wenn ich irgendwie länger was in der Küche MACHe,
+018 T Ja?
+019 L dann nehm ich mir das gerne MIT (.)
+020 T Ja:;
+021 L und hör MuSI:K oder guck irgendwie nen paar Youtube-Videos –
+022 T Habt ihr kein norMALES Radio (.) in der KÜche?
+023 L Nee (.) wir benutzen eigentlich als Radio IMMER nur das Ipad;
+ 
+024 T Okay (.) Hm –
+025 L also auch im WOHNzimmer weil der KLANG ist ziemlich gut (.)also -
+ 
+026 T Jaa, nö=das kann ich verstehen-in der KÜCHE muss ich auch immer Musik
+027 haben;
+028 L <<grinsend> Jaaa > ((lacht)) und (.) ich mach das dann haltauch SO (.)
+029 wenn ähm – wenn der HERD nicht an ist (.) dann stell ich das auch daDRAUF
+030 (.) also <<lachend mit Gestik> huch so=ne?>,
+031 T (lacht))oKAY:::
+032 L [Das -
+033 T [Ja GUT:
+034 L [ist dann schon MAL::;]
+035 T [WArum nicht? Also ich kann das [eigentlich verSTEHen
+036 L [Ja wenn der KALT ist ne?=also nich wenn ich den gerade benutzt hab-
+ 
+037 T Ja:
+038 L Ja und das hat ich dann gestern NAmittag dann auch geMACHT-
+039 T aha;
+040 L und dann hatte ich abends was zu essen gemacht (.) und das hätte
+041 eigentlich auch alles funktioNIERT-
+042 T Jaha:
+043 L aber ich Trottel HAB !BÄÄHM!]=äh ich hab die falsche HERDplatte angemacht
+044 T <<bedauernd> Oh:
+045 L Ich hab halt VORNE [links ne Pfanne stehen gehabt die ich ANmachen wollte
+046 – und hab aber HINTEN
+047 T [hm- hm- hm=Jaha]
+048 L links angemacht (.) und DA stand das Ipad drauf;
+049 T Oh::
+050 L !BOAH! und plötzlich dacht ich SO (.) !SCHEIßE! was leuchtet [<<lachend>
+051 da(h)a (.) und das I-Pad]
+052 [(lacht)]
+053 L stand=kennst du diese SMART-Cover?(.) die man so HINten so einrollt [und
+054 dann STEHT das so?
+055 T [Ja-so DREIeckig kann man das so HINstellen=irgendwie so -
+056 L [Genau (.) ja=und das STAND halt quasi an das Smart-Cover gelehnt hinten
+057 auf der PLATte=dadurch hat nicht das I-Pad äh die Herdplatte berührt-
+058 T hm-
+059 L sondern das COVER-
+060 T Oh GOTT-
+061 L Boah=und dann hab ich das so GANZ schnell hochgenommen [(.)]das SMART-
+062 Cover hatte schon voll so die Schröggelspur gehabt[(.)] <<belustigt> da
+063 war schon total das LOCH drin> ich dachte nur=
+064 T [oah] <<leicht gepresst>[ Oah NEIN>]
+065 L SCHEIßE SCHEIßE SCHEIßE=Stephan war auch schon zuHAUse=war grad am
+## S4
+338 V Psychologie und Anthropo­logie des Erzählens
+
+066 DUschen-
+067 T <<lachend>Ich wollt grad FRAgen?> äh(h)äh-
+068 L und ich nur so nein(.)NEIN::=MIST=weil (.) [das kann der halt GAR nicht
+069 [HAben wenn ich ] so – vor allem ist
+070 T hm[oah schei’] ja das GLAUB ich-]
+071 L das ja SEINS,
+072 T JA: und es ist ja auch ein WERTgegenstand ne?
+073 L Oah (.) und dann bin halt dann da=hab sofort das Smart-Cover abgeRISSEN=
+074 das Ipad getestet=das war nur relativ warm-
+075 T hm
+076 L das hat ja so ne=äh EdelstahlHÜLLE- [wie das MACBook] ja=und das hat aber
+077 noch funktioNIERT;
+078 T Ja: [relativ dick ] Hm;
+079 <<sehr leise> Oah GOTT sei DANK>
+080 L Und die Hülle (.) das ist ja eben so (.) dass das zu und an äh=dass das an
+081 und aus geht wenn man die HÜLle zu und AUF macht-
+082 T Aha (.) das WUSST ich nicht;
+083 L Und das hat AUCH noch funktioNIERT=aber die hat jetzt eben so ne
+084 SCHRÖGGELspur ne?=also TOtal [SCHWARZ] ja ja [ja das hab ich auch sofort
+085 (......) und ich dann so
+086 T [aber das kannste ja erSETzen ne?] [so ne Hülle ist ja NIX gegen das
+087 DING;]
+088 L <<Panik imitierend> Oh !NEIN! ich hab etwas ganz DUMMES gemacht>
+089 <<lachend> ich hab etwas ganz DUMMES gemacht> Und er kommt schon so aus
+090 dem BAD und guckt und sagt (.) <<Die Stimme ihres Freundes imitierend> WAS
+091 denn?
+092 T Hm?
+093 L Und ich so=äh(.) <<leicht gepresst, versucht Lachen zu unterdrücken> das
+094 IPAD und der HERD (.) öh:: und dann äh=dann bin dann äh=währenddessen
+095 musste ich ja noch weiter KOCHen und dann
+096 T [(lacht) oh ja::]
+097 L kam er irgendwie so an=meinte (.) <<Die Stimme ihres Freund imitierend>
+098 ja=ähm(.) müssen wir uns jetzt darüber unterHALTen was das fürn SINN macht
+099 solche Gegenstände> <<Abbruch der Stimmenimitation, stattdessen lachend>
+100 [auf den H(h)ERD zu stell(h)en?> <<beschämt-grinsend>NEI::N] machst du
+101 T (lacht) okay? NEI::N]
+102 L NI(H)E wieder;>
+103 T Jetzt demnächst-
+104 L <<Die Stimme ihres Freund imitierend> KÖNnen wir uns darauf EInigen,
+105 dass das I-Pad nur noch auf DIE Seite der Arbeitsfläche gestellt wird wo
+106 der Herd NICHT ist?> <<beschämt-grinsend>[JA::]> Wie
+107 T [JA::]
+108 L so ein kleines [KIND((lacht))
+109 T KIND Ja okay – aber irgendwie hat er es ja dann doch ganz okay gemacht;
+110 L Ja;
+111 T Kann man ja auch [verSTEHEN dass man dann irgendwie so ein bisschen]
+112 L [er hat es ja auch ich hab ihm auch direkt gesagt]=äh ich hol dir ein
+113 neues Smart-COVER=weil das sieht jetzt auch nicht unbedingt SCHÖN aus=
+114 und für ihn ist das auch WICHtig ähm -
+115 T dass es GUT aussieht?
+116 L RICHtig=Mir würde so was=äh wäre so was eGAL=glaub ich -
+## S5
+50 Erzählkompetenz 339
+
+117 T MIR wär das auch nicht so wichtig (.) Hauptsache das DING ist okay ne?
+118 L Hm- Aber -
+119 T Also das GeRÄT;
+120 L Ja [aber da] steht er schon so nen bißchen drauf – ja,aber=eh (.) so ein
+121 Glück dass da nichts RICHtig=äh
+122 T [aber gut;]
+123 L kaputt gegangen is;
+124 T Ja aber manchmal passiert einem so was=also ich hab ja auch schon mal den
+125 WASSERkocher in meiner Studi ...
+
+Die beiden Frauen sind versierte Erzählerinnen, ent- Erste Vorformen von Erzählungen können im drit-
+sprechend erfüllt die Erzählung die Anforderungen ten Lebensjahr beobachtet werden. In diesem Alter
+an eine prototypische Erzählung. In Z. 10 wird die Er- sind die allgemeinen Sprachfähigkeiten jedoch noch
+zählung inhaltlich relevant gesetzt, indem sie als ar- so begrenzt, dass Unverständlichkeit und Unvollstän-
+gumentative Stütze der dort ausgesprochenen Be- digkeit das Gelingen der Erzählung behindern. So
+hauptung erscheint. In Z. 12 wird sie ›thematisiert‹, mag ein knapp zweijähriges Kind seiner Mutter mit
+also die Geschichte im engeren Sinne angekündigt. den folgenden Worten ›erzählen‹, wie sie sich am
+William Labov/Joshua Waletzky (1967/1973) be- Knie verletzt hat: »Da weh tan, Nie!« Dies wird von
+zeichneten dieses Element als ›Abstract‹, da es eine Zeigegesten auf ihr Knie und einer Reinszenierung
+kurze Zusammenfassung des Folgenden gibt. Die Re- des Falls begleitet. Dem Kind scheint also deutlich be-
+zipientin der Geschichte, T., ermuntert in Z. 15 mit wusst, dass seine sprachlichen Mittel noch ungenü-
+ihrer Frage zum weiteren Ausführen. Nach einer län- gend sind und kompensiert diese empfundenen Defi-
+geren ›Orientierung‹ oder ›Exposition‹, in der die ge- zite durch ausführliche Gesten und parasprachliche
+nauen Umstände der Geschehnisse erläutert werden, Handlungen.
+erfolgt ab Z. 43 die ›Komplikation‹, welche die gefor- Zwischen den Lebensjahren drei bis fünf ent-
+derte Erzählwürdigkeit bedient. Die Erzählerin dra- wickelt das Kind die Fähigkeit, längere und komple-
+matisiert nun mit vielerlei sprachlichen Mitteln wie xere sprachliche Einheiten zu äußern, und kann auf
+wörtliche Rede, expressive Adjektive und Adverbien, diese Weise den Schwerpunkt kommunikativer Mit-
+Vulgarismen, Interjektionen usw. tel vom parasprachlichen auf den sprachlichen Be-
+ Abschluss und Auflösung der Ereignisse erfolgen reich verlagern. Damit ist eine wichtige Vorausset-
+durch die Beschreibung der Reaktion des Freundes. In zung für das Erzählen geschaffen. Zudem baut es
+Z. 116–123 werden die Geschehnisse evaluiert, und während dieser Zeit ein Wissen um verschiedene Dis-
+mit Z. 117 leitet die Hörerin zu einem weiteren Teil kursarten auf, so dass es produktiv und rezeptiv in der
+des Gesprächs über, der möglicherweise aus einer wei- Lage ist, zwischen Erzählen und zum Beispiel Erklä-
+teren Erzählung besteht. ren zu unterscheiden (Wagner/Steinsträter 1989b).
+ Auch für den Aufbau von Fiktionskompetenz stellt
+ die Vorschulzeit eine entscheidende Entwicklungs-
+Der Erwerb von Erzählkompetenz
+ phase dar. Zentrale Funktion übernimmt hierbei das
+Der Erwerb von Erzählfähigkeiten wurde in den 1980er Rollenspiel, das zugleich als Ausdruck und als Lern-
+und 1990er Jahren intensiv erforscht. Mittlerweile lässt kontext der Fiktionskompetenz gesehen werden
+sich ein recht genaues und differenziertes Bild davon kann. Mit Bezug auf Lew Wygotski beschreibt Helga
+zeichnen, wie dieser Erwerb verläuft (vgl. den Über- Andresen als wesentlichen Entwicklungsschritt den
+blick von Guckelsberger 2008). Als Ursprung narrati- Übergang zur schöpferischen Tätigkeit: »Ist das
+ver Strukturen sind zwei Bereiche bestimmbar: zum ei- Kleinkind vollständig gebunden an das Hier und Jetzt
+nen das Berichten von vergangenen Ereignissen und der Situation, so ist das Vorschulkind in atemberau-
+Erlebnissen innerhalb der Mutter-Kind-Interaktion bender Weise in der Lage, die reale Situation um-
+und zum anderen die Rezeption mündlicher, aber wohl zudeuten und gedanklich über sie hinauszugehen.«
+auch schriftlicher fiktionaler Erzähltexte. Hieran wird (2002, 65) Das Fiktionsspiel ist keine bloße Imitation
+deutlich, dass das, was von der Forschung gemeinhin der Realität, sondern es entsteht durch die Stereotypi-
+unter Erzählen subsumiert wird, ganz unterschiedli- sierung und Generalisierung realer Handlungsmus-
+che sprachliche Handlungen und Situationen umfasst. ter. Während bei den Dreijährigen eher eine Art pa-
+## S6
+340 V Psychologie und Anthropo­logie des Erzählens
+
+ralleles Spielen zu beobachten ist, nutzen Fünfjährige kriegt und jetzt isse fertig, die Geschichte.« (Quelle:
+gezielt sprachliche Rahmungen und Markierungen, unveröffentlichtes Datenkorpus der Vf.)
+um gemeinsam ein ›fiktionales‹ Spielsetting zu erzeu-
+gen. Typischerweise gebrauchen sie hierzu den Kon- Zunächst einmal wird deutlich, dass in diesem Alter
+junktiv und/oder Diskursmarker wie ›wohl‹, ›zum bei Kindern die Vorstellung herrscht, Geschichten
+Spiel‹ oder ›aus Spaß‹: »Aus Spaß ist das wohl unser existierten als statische Einheiten, die es lediglich zu
+Telefon« (Andresen 2002, 117). erinnern und wiederzugeben gilt (Stude 2012). Das
+ Phantasiegeschichten von Vorschulkindern sind Bewusstsein für die Gestaltungsmöglichkeiten des
+daher nicht selten fiktionalisierte Alltagssituationen Autors bildet sich erst später heraus. Zwar sind die
+und Erfahrungen. Oft werden aber auch Erzählmus- meisten Ereignisse in dieser Phantasiegeschichte ein-
+ter oder Versatzstücke aus zuvor rezipierten Ge- fach linear verkettet, sie weist aber bereits wichtige
+schichten oder Filmen in die Erzählungen auf- strukturelle Merkmale auf. So finden wir eine narrati-
+genommen. Zudem unterscheiden Kinder noch onstypische Eingangsformel und zumindest an einer
+nicht zuverlässig zwischen realen und fiktiven Ereig- Stelle eine Ereigniskontrastierung (»und dann war die
+nissen. So wird ein fünfjähriges Kind auch ›Erlebnis- aber schon kaputt«). Thematisch handelt es sich um
+se‹ berichten, welche fiktive Elemente enthalten, zu- eine typische Alltagsfiktionalisierung.
+mal in diesem Alter ein Traum sehr wohl als Erlebnis Um die Zeit der Einschulung ist in Bezug auf viele
+empfunden werden kann. Kennzeichnend für Erzäh- sprachliche und kognitive Fähigkeiten ein deutlicher
+lungen in dieser Altersphase ist, dass die Ereignisse Schub in der Entwicklung zu verzeichnen, welcher
+meist unverbunden – oder höchstens linear verkettet sich auch in den Erzählungen niederschlägt. Vor al-
+– aneinander gereiht werden (Boueke u. a. 1995). Bei lem Phantasieerzählungen geraten den Erstklässlern
+der Wiedergabe von Selbsterlebtem fungiert der er- nun zunehmend elaborierter (Becker 2001). Zwar
+wachsene Zuhörer als Impuls- und Strukturgeber handelt es sich meist nicht um strukturierte Höhe-
+(Quasthoff/Hausendorf 1996). Es gelingt den Kin- punkterzählungen, sondern eher um Reihenerzäh-
+dern meist noch nicht, eine Konfliktstruktur heraus- lungen, die aus vielen nur lose verbundenen Einzel-
+zuarbeiten, sondern sie reduzieren die Geschichte episoden bestehen; der qualitative (strukturiertere
+auf ein relevantes Ereignis oder Erlebnis, ohne dieses Erzählungen) und quantitative (längere Erzählun-
+strukturell einzubetten (Becker 2005a). Auch Nach- gen) Kompetenzzuwachs ist jedoch eindeutig.
+erzählungen können Fünfjährige noch selten inhalt- Auch die Nutzung text-kohäsiver sprachlicher Mit-
+lich-strukturell gestalten. Hier dominiert die Wie- tel weisen einen starken Alterseffekt auf: Je älter die
+dergabe von formelhaften Wendungen, Phraseolo- Kinder werden, desto eher entspricht die Einführung
+gismen und isolierten Ereignissequenzen (Becker der Aktanten, der Gebrauch von anaphorischen Pro-
+2001). nomina ebenso wie von Paraphrasen und Ellipsen den
+ Ein knapp sechsjähriges Mädchen erzählt folgende Anforderungen textueller Angemessenheit (Hickman
+Phantasiegeschichte: 1982, Bamberg 1987, Becker 2001). Es gibt jedoch
+ auch Bereiche, bei welchen U-förmige Entwicklungs-
+ »K: Es war mal eine Blume auf der Wiese. Mir fällt’s verläufe vorzuliegen scheinen, wie zum Beispiel bei
+ dauernd nimmer ein. der Differenzierung fiktiv-phantastischer und realer
+ E: Is doch schon ein schöner Anfang. Elemente oder dem Gebrauch bestimmter sprach-
+ K: Oh mir is’ wieder eingefallen. Dann hat’s mal an- licher Mittel wie der wörtlichen Rede, welche von Sie-
+ gefangen zu regnen und die Blume is weitergewach- benjährigen besonders intensiv genutzt wird. Nach
+ sen und dann äh ich vergess des andauernd so schnell. dem Schuleintritt nimmt auch die strukturelle Kom-
+ Ja jetzt weiß ich’s wieder und dann war’n Mädchen da plexität von Erzählungen generell zu (Boueke u. a.
+ und des hat die Blume abgepflückt, dann war wieder 1995, Becker 2001). Den Kindern gelingen nun schon
+ der Regen weg und die Sonne war hergekommen und vereinzelt Geschichten (vor allem Phantasieerzählun-
+ dann hat’s Mädchen die Blume in die Vase gestellt und gen), welche über die charakteristischen strukturellen
+ Wasser reingetan und dann ähm war die aber schon Phasen verfügen.
+ kaputt, weil sie se abgeroppt hat und und dann war se Die Erzählung der knapp achtjährigen Johanna ist
+ mit ihrer Mama einkaufen gegangen und und hat sich eine typische Reihenerzählung (lediglich der Beginn
+ n- und hat n’Schulranzen gekriegt und dann hat se Ge- ist abgedruckt, da sie eben sehr lang ist), in der zahl-
+ burtstag gehabt und hat n zu seinem Geburtstag ge- reiche Einzelepisoden aneinandergereiht werden und
+## S7
+50 Erzählkompetenz 341
+
+die deutlich macht, mit welch vielfältigen sprach- macht und da bin ich runtergefallen und da hab ich mir
+lichen Mitteln Kinder in diesem Alter ihre Erzählung den Arm gebrochen, und dann musst ich erst zum Not-
+gestalten. arzt und dann hat er gesagt, das is so schlimm, dass ich
+ ins Krankenhaus muss und dann musst ich noch sechs
+ »Rose und Hose, die haben zwei Häuschen, die eine Wochen im Krankenhaus bleiben, mussten wir noch
+ steht links der andere rechts, die Häuschen stehen ge- sechs Wochen warten bis wir nach Hause konnten.«
+ genüber. Rose und Hose haben immer das gleiche (Quelle: unveröffentlichtes Datenkorpus der Vf.)
+ Haus, jeder mag das haben, was der andere auch hat.
+ Eines Tages ging Rose zu Hose rüber ((kichert)) und In diesem Beispiel wird nicht nur eine klare chronolo-
+ wollte fragen, ob sie alle Sachen von ihr haben kann, gische Ereignisfolge eingehalten, es sind auch alle
+ dann sagt Hose NEIN! ((tiefe Stimme)) Dann geht Ho- strukturell relevanten Stellen berücksichtigt: Nach ei-
+ äh Rose wieder rüber und setzt sich auf’s Sofa und ner differenzierten Beschreibung des Settings, in wel-
+ guckt fern. Eines Tages wieder ruft Hose an und sagt, cher alle für den Adressaten nötigen Informationen
+ und sagt: ›Ich mag jetzt dein Sofa haben und dein verpackt sind, folgt die Komplikation, die hier aller-
+ Fernseh‹. Dann, dann stöhnt Rose verzweifelt: ›Es dings nicht deutlich sprachlich markiert wird. Auch
+ muss doch eine Möglichkeit geben‹.« (Quelle: unver- die Auflösung des Geschehens mit der Pointe der ver-
+ öffentlichtes Datenkorpus der Vf.) zögerten Heimfahrt ist ausführlich beschrieben. Eher
+ gering ist noch der Einsatz emotionaler und evaluati-
+Hervorzuheben ist in dieser Erzählung nicht nur der ver sprachlicher Mittel. Gerade diesbezüglich erfolgt
+kreative Einsatz der direkten Rede, sondern es finden bis zum Erwachsenenalter noch eine weitere Ausdiffe-
+sich auch typische formelhafte Wendungen und diffe- renzierung, aber auch in Bereichen, welche die sprach-
+renzierte evaluierende Adjektive und Verben. Zudem lichen Mittel, die globale Strukturierung und die Dis-
+zeugt die Erzählung von einer bereits weit ausgebau- kurseinbettung betreffen (Dannerer 2012).
+ten Fiktionskompetenz. Insgesamt lässt sich die Entwicklung narrativer
+ Gegen Ende der Grundschulzeit sind dann fast alle Kompetenzen charakterisieren als Entwicklung von
+Kinder in der Lage, eine Erzählung mit Exposition, der Bewältigung lokaler sprachlicher Aufgaben, bei
+Komplikation und Auflösung zu produzieren. Im welchen lediglich an einzelnen Stellen Anforderun-
+Laufe der Grundschule kommen außerdem eine zu- gen eingelöst werden, zur Bewältigung globaler Auf-
+nehmende Hörerorientierung, die Differenzierung gaben (Quasthoff 2009), bei welchen die Erzählung in
+von Hörer- und Sprecherrolle und die Fähigkeit, Ak- ihrer Gesamtstruktur gesehen wird – eine Charakte-
+tanten angemessen einzuführen, hinzu (Karmiloff- risierung, die auch auf die Gestaltung schriftlicher Er-
+Smith 1979, Boueke u. a. 1995, Hausendorf/Quasthoff zählungen angewendet werden kann (Schmidlin
+1996, Becker 2001). Dies zeigt sich vor allem auch in 1999). Generell verläuft die Entwicklung der Erzähl-
+den Erlebniserzählungen, welche die Erzähler jetzt fähigkeiten im Medium Schrift in vielerlei Hinsicht
+ohne die Unterstützung des (erwachsenen) Hörers relativ parallel zu der Entwicklung im Mündlichen
+meistern. Anne (9, 5 Jahre) erzählt folgendes Erlebnis: (so etwa der Einsatz räumlicher Mittel oder der Rede-
+ wiedergabe, s. Dannerer 2012), auch wenn man bis-
+ »Da war, da war ich bei meiner Oma, da wollten wir weilen von einer Verzögerung des Schriftlichen
+ grad Abendbrot essen, wir wollten den nächste Tag spricht (Feilke 1995). Einige Differenzen zwischen
+ wegfahren, weil die wohnt auf Rügen, das is ziemlich mündlichem und schriftlichem Erzählen werden wei-
+ weit weg, wollten wir grad Abendbrot essen, wollten ter unten noch einmal aufgegriffen.
+ wir den nächsten Morgen grad wegfahren, ganz früh.
+ Da hab ich, waren wir noch vorne auf’m Spielplatz mei-
+ Erwerbsmechanismen der Erzählkompetenz
+ ne Mutter, meine Oma und ich und dann hab ich an der
+ kleinen Stange so geturnt und da hab ich n’Purzelbaum Da ein enger Zusammenhang zwischen allgemeinen
+ rückwärts gekonnt und meine Oma, die hat auch so ne sprachlichen Kompetenzen und Erzählkompetenzen
+ ganz hohe, die is 10 Meter hoch, so’ne Stange, ne Tep- besteht – schließlich nutzt der Erzähler beim Erzählen
+ pichstange und da sind wer wieder nach Hause und seine lexikalischen, syntaktischen, textuellen und dis-
+ dann, meine Kusine, die konnte das an der großen Stan- kursiven Ressourcen – gelten grundsätzlich die glei-
+ ge, die is aber auch älter wie ich und da hab ich gesagt: chen Erwerbsmechanismen wie für die allgemeine
+ ›Guck mal, ich kann das auch.‹ und da hab ich’s ge- Sprachentwicklung.
+## S8
+342 V Psychologie und Anthropo­logie des Erzählens
+
+ Insbesondere der bereits konstatierte Alterseffekt sprachlicher Handlungen, sie stellen wohl auch einen
+spricht für eine Interdependenz der betroffenen Be- zentralen Aneignungsmotor dar (McCabe 1997,
+reiche (kohäsive Mittel, Hörerorientierung) mit der Quasthoff/Kern 2007). Erlebnis- und Ereigniserzäh-
+allgemeinen kognitiven Entwicklung. Daneben kön- lungen profitieren wesentlich von interaktiven Unter-
+nen als entscheidende Entwicklungsmechanismen stützungsmechanismen wie dem sogenannten ›Scaf-
+die familiale Sozialisation und Gesprächspraxis ge- folding‹ (Meng 1989, Hausendorf/Quasthoff 1996,
+nannt werden. Literale und diskursive Praktiken in Becker 2005a).
+der Familie bilden nicht nur den Ursprung narrativer
+
+E 
+ Jetzt möchte ich gern, dass du mir das nochma erzählst, was da genau passiert
+ ist, das hab ich nich so verstanden, irgendwas mim Kassettenrekorder ist da
+ ganz Schlimmes passiert.
+K der Kassettenre- der Kassettenrekorder is runtergefallen.
+E Ja? Erzähl mir das mal genau, wie das war.
+K 
+ Da hat einer den Stecker reingesteckt in den anderen und dann da is- wollte er
+ gehen und dann und da is sein Fuß über den Kassettenrekorder gefallen und
+ dann is der Kassettenrekorder runtergefallen und dann und dann und dann hat
+ die dann hat die Frau den Mann da geruft.
+E mh hm.
+K Dann hat der Mann da geschimpft.
+E Boah.
+K Dann dann hat er ganz doll geschimpft mit den anderen Mann
+E Ja? Und was hamse dann gemacht?
+K Dann hamse nix mehr gemacht.
+E Mh mh.
+K Dann wollten se den Kassettenrekorder ganz machen.
+E Aha.
+K Aber hamse noch nich.
+E Hamse noch nich? Das machen se bestimmt nachher, ne.
+
+(in: Hausendorf/Quasthoff, 1996, 379, Transkript vereinfacht)
+
+Die obige Erzählung ist ein Auszug aus einem Ge- werden derartige Erkenntnisse auch innerhalb des
+spräch zwischen einem Erwachsenen und einem fünf- Peer-Tutoring genutzt. Dabei handelt es sich um eine
+jährigen Jungen. An strukturell relevanten Stellen Methode zur Förderung sprachlicher und insbeson-
+fungiert der erwachsene Hörer als Impulsgeber: Zu- dere narrativer Fähigkeiten, bei welcher Kinder in
+nächst fordert er zum Erzählen auf, ratifiziert den ›Er- Spielsettings mit gleichaltrigen von dieser Unterstüt-
+zählvorschlag‹ des Kindes (»Erzähl mir das mal ge- zung profitieren (Licandro 2014).
+nau«), gibt wiederholt positive Rückmeldungen und Bei fiktionalen und stärker reproduktiven Formen
+unterstützt beim Beenden der Erzählung (»Und was dagegen, wie die Phantasie- oder die Nacherzählung,
+hamse dann gemacht?«). lässt sich vor allem durch literale Kontextualisierun-
+ Die »den Beteiligten in ihrer alltäglichen Interakti- gen nachweisen, dass hier der Zu- und Rückgriff auf
+on nicht bewusste Regelhaftigkeit des dialogischen ein narratives Repertoire (z. B. im Sinne der Verfüg-
+Zusammenspiels zwischen einem kindlichen Erzähler barkeit formelhafter Strukturmarkierungen) ent-
+und einem erwachsenen Zuhörer ist tatsächlich empi- scheidend ist (Becker 2005b, Ohlhus 2005). Sprach-
+risch rekonstruierbar so beschaffen, dass sie in struk- liche (Text-)Markierungen und Textmusterwissen
+turell vielfältiger Hinsicht den notwendigen Lernkon- scheinen sich vornehmlich über die Rezeption von
+text für die Weiterentwicklung von (Teil-)Fähigkeiten Texten, sowohl mündlichen als auch schriftlichen,
+des Erzählens in Gesprächen bereitstellt« (Quasthoff auszubilden. Die folgende Phantasieerzählung (Aus-
+2009, 95). Da aber zuweilen auch der kindliche Zuhö- zug) stammt von einer Drittklässlerin (9 Jahre) und
+rer den Erzählprozess konstruktiv beeinflussen kann, weist überdeutlich Spuren rezipierter Texte auf, da sie
+## S9
+50 Erzählkompetenz 343
+
+nicht nur Titel und formelhaften Anfang besitzt, son- sind, als dies zum Beispiel bei Phantasiegeschichten
+dern auch weitere narrationstypische Wendungen der Fall ist.
+und Phrasen: Weiterhin wirken Faktoren wie Zuhörerschaft, Er-
+ zählsituation, Erzählthema usw. auf die Erzählung
+ »Das kleine Mädchen und das große Pferd. Es war ein- ein (Wagner/Steinsträter 1989b). Ebenso ist die Me-
+ mal ein großes Pferd und ein kleines Mädchen. Das dialität zu berücksichtigen: Am Übergang zur me-
+ große Pferd musste jeden Tag auf dem Acker helfen, dialen Schriftlichkeit lässt sich beobachten, dass Er-
+ ähm des kleine Mädchen aber musste noch in den Kin- zählformen, die stark in der konzeptionellen Münd-
+ dergarten. Äh als aber das kleine Mädchen eines Tages lichkeit verankert sind (z. B. Erlebniserzählungen),
+ hörte, also mithörte, dass ihr Vater und ein Mann be- charakteristische Eigenschaften der Alltagsinterakti-
+ sprachen ähm einen Traktor zu kaufen und das Pferd on behalten (Becker 2005a, b). Erzählformen, die be-
+ soll wegkommen, ging sie in ihr Zimmer und weinte. reits konzeptionell stärker in der Schriftlichkeit zu
+ Sie überlegte sich, was sie machen könnte ... Ihr Vater verorten sind, erweisen sich dagegen als strukturell
+ tat so, als wenn er überhaupt nichts wüsste von der Sa- und sprachlich komplexer, wenn sie schriftlich reali-
+ che und arbeite ga- arbeitete ganz normal mit seinem siert werden (Quasthoff/Ohlhus 2005).
+ Pferd weiter.« Am Beispiel der folgenden Geschichtenanfänge
+ werden die charakteristischen Unterschiede zwischen
+Bei derartigen fiktiven Erzählformen muss natürlich mündlichem und schriftlichem Erzählen deutlich.
+auch auf die Fiktionskompetenz zurückgegriffen wer- Beide Anfänge stammen von einem etwa elfjährigen
+den. Helga Andresen (2003) sieht in diesem Zusam- Mädchen, welches nach einer Bildervorlage erzählen
+menhang das bereits erwähnte Rollenspiel als den sollte.
+wichtigsten Erwerbsmotor an, denn durch das ›So
+tun als ob‹ übt sich das Kind in der Erschaffung fik- Mündlich:
+tionaler Welten. »An einem eines abends sa ahm kochte papa moll das
+ Die Mechanismen, welche den Prozess des Erzäh- essen, fritzchen stand daneben und sah ihm zu, papa
+lenlernens steuern, sind damit äußerst vielfältig. For- moll war kein besonders guter koch und so schüttete
+schungsmethodisch scheint es kaum möglich, sie zu er sehr viel salz in die suppe die er kochte, ähm fritz-
+isolieren und in ihren jeweiligen Wirkungsweisen ge- chen deckte den tisch und papa moll brachte die sup-
+nau zu bestimmen; zumal auch ihr Einfluss je nach Er- pe«
+zählform variiert.
+ Schriftlich:
+ »Der Tag an dem Papa Moll das Essen kochte
+Varianzen: Was beeinflusst die Erzählkom­
+ Eines Tages war Mutter Moll nicht zu hause und Papa
+petenz?
+ Moll musste das Essen kochen.
+Wie bereits angedeutet, ist Erzählkompetenz ein Er machte Erbsensuppe, eine Suppe die Fritzchen nicht
+multidimensionales Fähigkeitsbündel. Sie wird be- leiden konnte. Und sein Vater würde die Suppe sicher-
+einflusst von den Faktoren, die generell auf sprach- lich wieder versalzen. Fritzchen hatte recht. Sein Vater
+liches Handeln einwirken. Neben den schon erwähn- schüttete jede Menge Salz in die Suppe. Werenddes-
+ten Erzählformen lassen sich auch bezüglich media- sen deckte Fritzchen den Tisch. Herr Moll brachte den
+ler und konzeptioneller Dichotomien Unterschiede Topf mit dem Essen.« (Transkripte leicht vereinfacht
+nachweisen. Nicht zuletzt spielen auch interindivi- aus Dannerer 2012, 141)
+duelle Differenzen eine Rolle. In fast allen relevanten
+Teilbereichen können ontogenetisch unterschiedli- Obwohl es sich um dieselbe Erzählerin handelt, wei-
+che Leistungen festgemacht werden, je nachdem, ob chen die beiden Versionen in vielerlei Hinsicht von-
+zum Beispiel ein Erlebnis oder etwas Phantastisches einander ab: Die schriftliche Erzählung ist länger, ela-
+erzählt wird oder ob eine Bildergeschichte versprach- borierter und syntaktisch komplexer. Ebenso hervor-
+licht wird gegenüber einer Nacherzählung (Becker zuheben ist der variationsreichere Gebrauch von
+2001). Allgemein lässt sich sagen, dass Erlebniser­ Verbmorphologie (Konjunktiv) und Konjunktionen.
+zählungen und Bildergeschichten mit erhöhten ko- Variationsreicher ist auch die Referenz: Mündlich
+gnitiven Anforderungen verbunden sind, die für Kin­ wird ausschließlich mit »Papa Moll« referiert, schrift-
+der fast jeder Altersstufe schwerer zu bewältigen lich wird variiert mit den Paraphrasen »Vater« und
+## S10
+344 V Psychologie und Anthropo­logie des Erzählens
+
+»Herr Moll«. Ohne Zweifel wirkt die schriftliche Ver- mindest solange es nicht gelinge, die »Unterstützung
+sion literarischer: Wo mündlich explizit benannt wird, durch den kompetenten Partner Lehrperson als wich-
+bleibt im Schriftlichen Raum für Interpretationen und tige externe Ressource sprachlichen Lernens« (Quast-
+Lesarten. Dieser Eindruck entsteht auch durch das hoff 2009, 97) zu nutzen. In der Tat beschrieben Dieter
+Spiel mit der Erzählperspektive. Flader/Bettina Hurrelmann (1984) das Erzählen im
+ Üblicherweise wirkt sich die Medialität auf den Klassenzimmer als von bestimmten Maximen-Kon-
+Tempusgebrauch aus, der wiederum einen wichtigen flikten geprägt, etwa dass eine ›natürliche‹ Erzählsi-
+Aspekt der Erzählkompetenz darstellt. Zwar verwen- tuation eine symmetrische Interaktionssituation for-
+det die Erzählerin in beiden Fassungen das Präteri- dere (›Störe den Erzählprozess nicht‹), die Lehrperson
+tum; im Allgemeinen nutzen wir aber die Tempora, aber als primärer Sprecher mit Korrekturverpflich-
+um unsere Hörer/Leser gezielt zu führen. Sicher wird tung auftritt (›Verbessere die Erzählung!‹). Auch Jutta
+der Gebrauch der Tempora noch von weiteren Fak- Fienemann/Rainer Kügelgen (2003) arbeiten heraus,
+toren wie dem allgemeinen Spracherwerb, aber auch dass Alltagserzählungen und Erlebniserzählungen im
+von schulischen Normen oder Textmustern beein- weit verbreiteten ›Erzählkreis‹ ungeeignet seien, Er-
+flusst. Während zum Beispiel der Konjunktivgebrauch zählkompetenzen auf- und auszubauen, da diese im
+beim schriftlichen Erzählen früher zu beobachten ist institutionellen Kontext nur als ›Zwangskommuni-
+als beim mündlichen – wie auch in unserem Beispiel kation‹ möglich seien, die ganz andere Zwecksetzun-
+–, geht der anfänglich dominierende Gebrauch von gen verfolge (z. B. Anteilnahme, Erlebnisverarbeitung
+Präsens und Perfekt phasenweise wieder zurück zu- vs. Profilierung, Aufgabenerfüllung). Aus ähnlichen
+gunsten des –meist schulisch geforderten – Präteri- Gründen sind auch sprachtherapeutische Ansätze als
+tums. Dieses wiederum wird gegen Ende der Schulzeit problematisch zu betrachten, bei denen zwar linguis-
+und im Erwachsenenalter situativ und erzählformen- tische Parameter wie Kohärenz berücksichtigt wer-
+abhängig mit den übrigen Tempora variiert (Danne- den, die aber interaktionale Aspekte ausklammern.
+rer 2012). Schließlich nutzen wir in Alltagserzählun- Als entscheidender Faktor bei der Förderung nar-
+gen fast ausschließlich das Perfekt und halten das Prä- rativer Fähigkeiten kommen eher narrative Vorbilder
+teritum eher für Phantastisches oder Fiktives vor. und Muster in Frage. Zwar bestehen wenig empirisch
+ Zuletzt sei noch erwähnt, dass auch Erzählkul- und methodisch überzeugende Studien; ein Zusam-
+turen einen großen Einfluss auf die Erzählkompetenz menhang zwischen Erzählkompetenz und literalen
+ausüben. In sprachvergleichenden Untersuchungen Praktiken in der Familie erscheint aber unzweifelhaft
+konnten verschiedene soziokulturelle Muster nach- (Heath 1982, Wieler 1997), da einem derartigen Zu-
+gewiesen werden, die in Erzählungen in den unter- sammenhang ja auch für andere sprachliche Bereiche
+schiedlichen Sprachen jeweils dominieren (Berman/ eindeutig eine zentrale Bedeutung zukommt.
+Slobin 1994). Selbst mündliche Kindererzählungen Sören Ohlhus/Juliane Stude (2009) plädieren für
+sind oft durch vorherrschende narrative Muster ge- eine ressourcenorientierte Erzähldidaktik, bei der die
+prägt, die Erzählungen japanischer Kinder etwa durch situativen Ressourcen, also die empirisch belegten er-
+das Haiku (Minami/McCabe 1991). werbsunterstützenden Interaktionssituationen, an die
+ spezifischen Ressourcen des Kindes angepasst wer-
+ den. Modi des (Erzähl-)Vollzugs werden dabei von
+Ausblick auf Förderung und Diagnose
+ Reflexionsaspekten ergänzt.
+Erzählkompetenzen nehmen in den Schulcurricula Dieser Zugang findet sich im Elementarbereich in
+eine prominente Stellung ein. Vor allem das mündli- Form der Methode des Peer-Tutoring wieder, welches,
+che Erzählen in der Primarstufe ist Lerngegenstand in auch mit dem Ziel der Erzählförderung, gegenwär-
+allen Bundesländern. In der Sekundarstufe verschiebt tig in verschiedenen Studien entwickelt und erprobt
+sich der Schwerpunkt dann hin zum schriftlichen Er- wird. Hierbei werden nicht nur erwachsene Interakti-
+zählen. Dieser festen Verankerung im Curriculum onspartner als Ressource genutzt, sondern auch
+steht die Tatsache gegenüber, dass bislang kein um- gleichaltrige Kinder. Entscheidend ist in diesem Set-
+fassendes didaktisches Konzept entwickelt wurde ting eine gewisse Ritualisierung und Musterhaftigkeit
+(Knapp 2001). Gerade aus erzähltheoretischer Sicht der Erzählinteraktion, welches sich zum Beispiel in
+äußerte man wiederholt die Befürchtung, dass sich die Form eines ritualisierten Rollenspiels realisieren lässt
+Entwicklung narrativer Fähigkeiten didaktischer Ein- (Drick 2015).
+flussnahme entzöge (Hausendorf/Wolf 1998), zu- An Verfahren und Instrumenten zur Diagnostik
+## S11
+50 Erzählkompetenz 345
+
+narrativer Kompetenzen wird noch gearbeitet. Für Fienemann, Jutta/Kügelgen, Rainer: Formen mündlicher
+den deutschsprachigen Raum existiert das Verfahren Kommunikation in Lehr- und Lernprozessen. In: Ursula
+DOBINE (Quasthoff u. a. 2011), welches zwar sehr Bredel/Hartmut Günther (Hg.): Didaktik der deutschen
+ Sprache. Paderborn 2003, 133–146.
+differenzierte Aussagen erlaubt, allerdings ein recht Flader, Dieter/Hurrelmann, Bettina: Erzählen im Klassen-
+aufwändiges Setting verlangt. zimmer. Eine empirische Studie zum »freien« Erzählen im
+ Eine zunehmende Rolle spielen Erzählungen im Unterricht. In: Konrad Ehlich (Hg.): Erzählen in der
+Rahmen von Sprachstandsmessung und Sprachdiag- Schule. Tübingen 1984, 223–249.
+nostik. Zahlreiche sprachliche Kategorien von Erzäh- Groeben, Norbert/Dutt, Carsten: Fiktionskompetenz. In:
+ Matías Martínez (Hg.): Handbuch Erzählliteratur. Stutt-
+lungen (z. B. das Maß des Einsatzes kohäsionsstiften-
+ gart 2011, 63–67.
+der sprachlicher Mittel) konnten als zuverlässige In- Guckelsberger, Susanne: Diskursive Basisqualifikation. In:
+dikatoren für verschiedene Kompetenzbereiche fest- Konrad Ehlich/Ursula Bredel/Hans H. Reich (Hg.): Refe-
+gelegt werden. Darüber hinaus bietet eine Erzählung renzrahmen zur altersspezifischen Sprachaneignung
+als übersatzmäßige Einheit die Gelegenheit, einzelne (BMBF). Berlin 2008, 103–134.
+sprachliche Fähigkeiten in ihrem komplexen Zusam- Hausendorf, Heiko/Quasthoff, Uta M.: Ein Modell zur
+ Beschreibung von Erzählerwerb bei Kindern. In: Konrad
+menwirken zu überprüfen. Ehlich/Klaus R. Wagner (Hg.): Erzähl-Erwerb. Frankfurt
+ a. M. 1989, 89–112.
+Literatur Hausendorf, Heiko/Quasthoff, Uta M.: Sprachentwicklung
+Andresen, Helga: Interaktion, Sprache und Spiel. Zur Funk- und Interaktion. Opladen 1996.
+ tion des Rollenspiels für die Sprachentwicklung im Vor- Hausendorf, Heiko/Wolf, Dagmar: Erzählentwicklung und
+ schulalter. Tübingen 2002. -didaktik. In: Der Deutschunterricht, 1 (1998), 38–52.
+Andresen, Helga: Erlebtes und Fiktives – Zur Dynamik der Heath, Shirley .B.: What no bedtime story means: narrative
+ Entwicklung von Erlebnis- und Phantasieerzählungen im skills at home and school. In: Language in society. 11
+ Vorschulalter. In: Petra Hüttis-Graf/Petra Wieler (Hg.): (1982), 49–76.
+ Übergänge zwischen Mündlichkeit und Schriftlichkeit im Hickmann, Maya: The development of narrative skills. Ph.D.,
+ Vor- und Grundschulalter. Freiburg 2011, 151–180. University of Chicago 1982.
+Bamberg, Michael: The acquisition of narratives. Learning to Hoffmann, Ludger: Berichten und Erzählen. In: Konrad
+ use language. Berlin 1987. Ehlich (Hg.): Erzählen in der Schule. Tübingen 1984,
+Becker, Tabea: Mündliches und schriftliches Erzählen: Ein 55–66.
+ Vergleich unter entwicklungstheoretischen Gesichtspunk- Hoffmann, Ludger: Zur Bestimmung von Erzählfähigkeit.
+ ten. In: Didaktik Deutsch 12 (2001), 23–38. Am Beispiel zweitsprachlichen Erzählens. In: Konrad
+Becker, Tabea: The role of narrative interaction in narrative Ehlich/Klaus R. Wagner (Hg.): Erzähl-Erwerb. Frankfurt
+ development. In: Tabea Becker/Uta Quasthoff (Hg.): Nar- a. M. 1989, 63–88.
+ rative Interaction. Amsterdam 2005a, 93–111. Knapp, Werner: Erzähltheorie und Erzählerwerb. In: Didak-
+Becker, Tabea: Mündliche Vorstufen literaler Textentwick- tik Deutsch 10 (2001), 26–48.
+ lung. Vier Erzählformen im Vergleich. In: Helmut Feilke/ Labov, William/Waletzky, Joshua: Erzählanalyse: Mündliche
+ Schmidlin, Regula (Hg.): Literale Textentwicklung. Frank- Versionen persönlicher Erfahrung [1967]. In: Jens Ihwe
+ furt a. M. 2005b, 19–42. (Hg.): Literaturwissenschaft und Linguistik. Eine Auswahl.
+Becker, Tabea: Erzählentwicklung beschreiben, diagnosti- Bd. 2. Frankfurt a. M. 1973, 78–126.
+ zieren und fördern. In: Michael Krelle/Carmen Spiegel Licandro, Ulla: Peerbeziehungen im Vorschulalter – Chan-
+ (Hg.): Sprechen und Kommunizieren. Baltmannsweiler cen für Sprachförderung und Sprachtherapie. In: Stephan
+ 2009, 64–81. Sallat u. a. (Hg.): Sprache professionell fördern: kompetent
+Becker, Tabea: Kinder lernen erzählen. Baltmannsweiler – vernetzt – innovativ. Idstein 2014, 335–340.
+ 32011.
+ Minami, Masahiko/McCabe, Alyssa: Haiku as a discourse
+Berman, Ruth/Slobin, Dan I.: Relating events in narrative. regulation device. A stanza analysis of Japanese children’s
+ A crosslinguistic developmental study. Hillsdale 1994. personal narratives. In: Language in Society 20 (1991),
+Boueke, Dietrich u. a.: Wie Kinder erzählen. München 577–599.
+ 1995. Ohlhus, Sören/Stude, Juliane: Erzählen im Unterricht der
+Dannerer, Monika: Narrative Fähigkeiten und Individualität. Grundschule. In: Michael Becker-Mrotzek (Hg.): Mündli-
+ Tübingen 2012. che Kommunikation und Gesprächsdidaktik. Baltmanns-
+Drick, Astrid: Sprachförderung im Kindergarten. Baltmanns- weiler 2009, 471–486.
+ weiler 2015. Peterson, Carol/McCabe, Alyssa: Developmental psycholin-
+Ehlich, Konrad: Der Alltag des Erzählens. In: Konrad Ehlich guistics. Three ways of looking at a child’s narrative. New
+ (Hg.): Erzählen im Alltag. Frankfurt a. M. 1980, 11–27. York 1983.
+Feilke, Helmuth: Auf dem Weg zum Text. Die Entwicklung Piaget, Jean: Sprechen und Denken des Kindes. Düsseldorf
+ der Textkompetenz im Grundschulalter. In: Gerhard 1972.
+ Augst (Hg.): Frühes Schreiben. Studien zur Ontogenese. Quasthoff, Uta M.: Entwicklung der mündlichen Kommuni-
+ Essen 1995, 69–88. kationskompetenz. In: Michael Becker-Mrotzek (Hg.):
