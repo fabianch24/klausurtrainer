@@ -1,0 +1,51 @@
+# Punktefeldvorlage (zu Vorlesung 4, Terme finden).pdf
+Pfad: Claude/Material/G1 Arithmetik
+Id: 1hZnjn9hTpi80vFlXQFwJSRZeR6g4fuwe
+## S1
+Grundlagen der Arithmetik & Diagnose · V04: Zählen und Vorerfahrungen von Kindern
+
+Punktefeldvorlage: Terme finden
+Finden Sie zum Punktefeld möglichst viele Terme. Schreiben Sie jeden Term auf und markieren Sie im Punktefeld
+daneben die passende Struktur, z. B. durch Einkreisen oder farbiges Markieren. Erlaubt sind alle Grundrechenarten.
+
+ Term(e):
+
+ __________________________________________________
+
+ __________________________________________________
+
+ __________________________________________________
+
+ Term(e):
+
+ __________________________________________________
+
+ __________________________________________________
+
+ __________________________________________________
+
+ Term(e):
+
+ __________________________________________________
+
+ __________________________________________________
+
+ __________________________________________________
+
+ Term(e):
+
+ __________________________________________________
+
+ __________________________________________________
+
+ __________________________________________________
+
+ Term(e):
+
+ __________________________________________________
+
+ __________________________________________________
+
+ __________________________________________________
+
+Prof.in Dr. Anna-Marietha Vogler · Modul L1M-G1-A, WiSe 2026-27

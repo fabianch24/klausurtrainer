@@ -780,6 +780,631 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-03T19:29"
+  },
+  "1CkJqkOpjlRNvp6ZNMsT6PtutaYzWnU7U": {
+   "name": "06. Vorlesung – Inklusion (19.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Inklusion",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v06.json",
+    "material/sb1-v06.k.txt"
+   ],
+   "grund": "18 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1cluOVaR4mdEvT4yIPkXsiU243LUNUMwi"
+  },
+  "1ulNFGdUXklyH_u7bLm-NeACcnOInguht": {
+   "name": "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "nr": 6,
+   "titel": "Inklusion",
+   "dateien": [
+    "src/inhalt/sb1/v06.json",
+    "material/sb1-v06.k.txt"
+   ],
+   "neu": true,
+   "aufgefrischt": true,
+   "grund": "neue Fassung von Vorlesung 6 ins KI-Material",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "184Gq-U7qwBrB71-iBcHHL2ZckbUVk1VD"
+  },
+  "1yCTIovudYm-bXDq9ILw9aGgp3SdJLuHa": {
+   "name": "05. Vorlesung – Differenzielles Lernpotential (12.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Differenzielles Lernpotenzial",
+   "dateien": [
+    "src/inhalt/sb1/v05.json",
+    "material/sb1-v05.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 2,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1vaXvF186FLUUvVyMVHYzYIrI9K7Ok--p"
+  },
+  "1aV_n2iJPRv6YAYZW_jPR2rsUZIDE3UDt": {
+   "name": "04. Vorlesung – Lerntheorien (05.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1pX-PPLQVWB51f92dh1XWP-1tNgw9-nCI"
+  },
+  "1p-tB0mJpEPTNwzGDCxzv6XftkgI_-5Zk": {
+   "name": "03. Vorlesung – Lernen und Gedächtnis (29.10.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "10fjDN3f54TQ12h6p-z2e-1iFLSj2dpmq"
+  },
+  "1R3nCO_RFN8tx3WQZ9O9obWiQ_pwzDJMG": {
+   "name": "02. Vorlesung – Grundlagen von Unterricht (22.10.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "19sxfbNTJ1lyybm1-IxMzqNudv1iTOjB-"
+  },
+  "1NTEvxDxPC4eotiwk5edZxy7cSyq8jIjO": {
+   "name": "01. Vorlesung – Einführung (15.10.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1ta_t-HMFE5LXYoZR2LpCdSa6t6QQThDP"
+  },
+  "1CLZ5rmkd5hMLOV5bqe465S0w6Xmufi8L": {
+   "name": "08. Vorlesung – Erziehung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 8,
+   "titel": "Erziehung",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v08.json",
+    "material/sb2-v08.k.txt"
+   ],
+   "grund": "15 Karten, 11 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1RL6H_BCb-id7JZVapn5jtCgmN4QfwRnw"
+  },
+  "1flts_boZXbUMgvQax8ZW9AQ1QWAeR13P": {
+   "name": "07. Vorlesung – Sozialisation.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 7,
+   "titel": "Grundbegriffe: Sozialisation",
+   "dateien": [
+    "src/inhalt/sb2/v07.json",
+    "material/sb2-v07.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1hTi1TaROEgmrVE9rvpDZLFayc7_DHEZc"
+  },
+  "1mAwd3c6oYR6s2rWRddhoGlZ6uj1LwoZL": {
+   "name": "06. Vorlesung – Politische Bildung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Politische Bildung",
+   "dateien": [
+    "src/inhalt/sb2/v06.json",
+    "material/sb2-v06.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "109fUuIoCqdokYL_MvgATeA8KoDHKGJ2s"
+  },
+  "1Maz4k1C4PLZbS7gad_klB4zD8d8e7N_P": {
+   "name": "05. Vorlesung – Bildung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Bildung und Innovation",
+   "dateien": [
+    "src/inhalt/sb2/v05.json",
+    "material/sb2-v05.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 2,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1-8CAbkKBZ177ym6ipyF8DU5IhqQhpM0f"
+  },
+  "1-CqLFfQKrwP5cBmNa1mrjDJLRUhsncCf": {
+   "name": "04. Vorlesung – Bildung in komplexen Gesellschaften.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1-TF5LYjWdbJoCNqf3xVshKyR8VpnYcP-"
+  },
+  "1QtevavRbDCNVjSBH4KZAmrpzwnovT68o": {
+   "name": "03. Vorlesung – Bildungspolitik.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1LAaWbH9S9mCU9RIxYz5xIi6hYAh0jIDl"
+  },
+  "1VQQ0FTj0TqKFqaY5PScSUHTGQfFmwkdm": {
+   "name": "02. Vorlesung – Bildungssysteme.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1savEG_wPv5qyMk9nvizkxamScSmgGtL9"
+  },
+  "1R2QYiyFzcDM2bls_UHnn_hj6vy6AZNz2": {
+   "name": "01. Vorlesung – Einführung.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1Q64ucN3EEsOs99RKcBx7HNPa95T4m-fl"
+  },
+  "1KFzyZKZrHDqcWSNf1zXBWI_O_4A1gg_f": {
+   "name": "06. Vorlesung – Lesesozialisation, Lesemotivation, Leseanimation und Vielleseverfahren (18.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Lesesozialisation und Lesemotivation",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fd1/v06.json",
+    "material/fd1-v06.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 4,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1NjTw5l7elXkU8GtYDrHOHdcGIYbvBCot"
+  },
+  "1Fx3hols2rd0L8GzVw-EIrOVlp84iUUFV": {
+   "name": "05. Vorlesung – Textverstehen von Sachtexten und Textverständlichkeit (09.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Textverstehen und Textverständlichkeit",
+   "dateien": [
+    "src/inhalt/fd1/v05.json",
+    "material/fd1-v05.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 2,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "14gaDc9QWNE7ta3Y3T6WfjqKtL4YBv9Da"
+  },
+  "1I7cn3Se3zoczDfWjj_up59g9iCi9k7oU": {
+   "name": "04. Vorlesung – Leseflüssigkeit diagnostizieren und fördern (04.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1UtPcaMDfDARNTjtwrTU_vkhoLxznumhT"
+  },
+  "172TPgivcS_PTmas_dDVji3u0etKRuKKC": {
+   "name": "03. Vorlesung – Basales Lesen, Diagnose und Förderung (28.10.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1DBfm7mpIVSVS8kdT-j-EoeCtfVAx-ZMg"
+  },
+  "1RNUjkkzruhCpCwjOSTKmK2jLjTpwKigC": {
+   "name": "02. Vorlesung – Kompetenzorientierung, Modelle des Lesens (22.10.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1Uu0SAEJsusFQVGGYhOLmnYwwakN8-KlD"
+  },
+  "16V92mYsAH2TA5QOMm8YvI3Xin8jt1k8S": {
+   "name": "01. Vorlesung – Einführung in die Lese- und Literaturdidaktik (15.10.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1nWbbw8pfu7y5dsmGKZhixASnDcN8YUB7"
+  },
+  "16Hip8mYQaupeH1wdCX_eKm8FquAa4z9M": {
+   "name": "Folien zur Sitzung 08.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1mcG2rcQJLkNR_Oc4M8jQskrIA44CKP4g"
+  },
+  "1N-hP6ujJ--VKFm7rAIpUaQ3O4-sqO7TL": {
+   "name": "06. Vorlesung – Morphologie I.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Morphologie I",
+   "dateien": [
+    "src/inhalt/fw1/v06.json",
+    "material/fw1-v06.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 3,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1BJy-Jg8rqsK4bJZLrXU0NINM06G8_iQ1"
+  },
+  "1iDsC4HkyVUKouJyvQFzWnGCcSnNzPVIw": {
+   "name": "05. Vorlesung – Graphematik.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1mwAgyfqmbMnSBHnPA0F8qoatSKbPY82r"
+  },
+  "1UdZbVvq-WlGTTQpjWw517nzjl280Bedv": {
+   "name": "04. Vorlesung – Phonologie II.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1sVbrRXyd6fgsNXP6KTAkDD1frzn8EuG3"
+  },
+  "1Ve5t8XeNabZUjZ7PGx2FT7XItmuKw7FI": {
+   "name": "03. Vorlesung – Phonologie.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1vsWs1tD_-DOW2xtQvC44NaUdh7jvIMYT"
+  },
+  "1FzKrtlVTAbaPQk7Nm73EQugTrt14YUFY": {
+   "name": "02. Vorlesung – Phonetik.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1k0ll-ZKf7yHdtXoTPzpGNt2qXxz9gVG1"
+  },
+  "1x6MASK7mOskFFHV_ajZLvFwOMXUN_5DP": {
+   "name": "01. Vorlesung – Einführung.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "grund": "Datei ist im Lernpfad",
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1w5Ol1brVPnzGem8jxsMy7XLWJC0-Fbdy"
+  },
+  "1wslrWq2nerbw27SfW-WcUoA1Qy5Qd61A": {
+   "name": "07. Vorlesung – Grundrechenarten der Multiplikation und Division.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 7,
+   "titel": "Multiplikation und Division",
+   "dateien": [
+    "src/inhalt/g1/v07.json",
+    "material/g1-v07.k.txt"
+   ],
+   "grund": "unverändert",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "10ceeAvwmAFHQX3vgBfr5GDQIR9zjTqe4"
+  },
+  "1dABjhOtCl-u_dV4KfxG263EQKdcLtoiV": {
+   "name": "06. Vorlesung – Grundrechenarten der Addition und Subtraktion.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 6,
+   "titel": "Addition und Subtraktion",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v06.json",
+    "material/g1-v06.k.txt"
+   ],
+   "grund": "18 Karten, 12 Fragen, 12 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1LW4BZcwmT4TvU03Maao0OLUUdgPgBhEs"
+  },
+  "1SDHExmFZtyqRtL_Xda5DUGd_AuaWl3Ct": {
+   "name": "05. Vorlesung – Stellenwertsysteme.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 5,
+   "titel": "Stellenwertsysteme",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v05.json",
+    "material/g1-v05.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1COAUfxzWwD4p4pjUy7WCndOMH1M6T5EZ"
+  },
+  "11T2soXLqdDCoK7GTL-QTXWd5LXEIu2M2": {
+   "name": "04. Vorlesung – Zählen und Vorerfahrungen von Kindern.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 4,
+   "titel": "Zählen und Vorerfahrungen",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v04.json",
+    "material/g1-v04.k.txt"
+   ],
+   "grund": "20 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1QbTgJfSF4eJilY_HS1A6vNlwX__uBFX7"
+  },
+  "1IWop1sjGvShucT9M9eE7hrP0ka872hIE": {
+   "name": "03. Vorlesung – Natürliche Zahlen und Zahlaspekte.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 3,
+   "titel": "Natürliche Zahlen und Zahlaspekte",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v03.json",
+    "material/g1-v03.k.txt"
+   ],
+   "grund": "20 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1QyWYX-q0WnMkwFbfak4v-FkofuI8rIdy"
+  },
+  "1AqkNXMIT_1CnOhwO0kh9sJ09G0JO336Z": {
+   "name": "02. Vorlesung – Ziele und Funktionen des Mathematikunterrichts.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 2,
+   "titel": "Ziele und Funktionen des Mathematikunterrichts",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v02.json",
+    "material/g1-v02.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 2,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1C5bUc2wlFcx-e3KhfvS5KBhdqmTnU0NU"
+  },
+  "1KeaXANGq1eYaTFJRQUwmkPgvYpLd0Owk": {
+   "name": "01. Vorlesung – Begrüßung und Organisation.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 1,
+   "titel": "Begrüßung und Organisation",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v01.json",
+    "material/g1-v01.k.txt"
+   ],
+   "grund": "15 Karten, 9 Fragen, 9 Aussagen, 1 Reihenfolgen · 5 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 2,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1Oe80YiP03G5JkYDRRhnw4f5DwK31MmQj"
+  },
+  "1n9ht5Jhk7a_eMlFyYa1jEB8haC8aqwgr": {
+   "name": "05. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 5,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v05.k.txt"
+   ],
+   "grund": "Aufgabenblatt 5 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1KCjIuRvM8bRv7Cg9-_2kPrAtkcLKhTDQ"
+  },
+  "1WOswtjN7bywd-7MlUy4nRDMXtm3Zyxw5": {
+   "name": "04. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 4,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v04.k.txt"
+   ],
+   "grund": "Lösungsskizze 4 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "159hevBr7rpLASUBVR8Gh_NEa-RTu07U6"
+  },
+  "1tFFeGnqOUwvMhOzoiRkZwiy5FPH8ghUg": {
+   "name": "04. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 4,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v04.k.txt"
+   ],
+   "grund": "Aufgabenblatt 4 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1Gs2QeTBHrg3t6Xnfe-53T4h8IkD3XikW"
+  },
+  "1HUufxPBPtOatqGMSUzEzPEeRcPTQUHq6": {
+   "name": "02. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 2,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v02.k.txt"
+   ],
+   "grund": "Lösungsskizze 2 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "10Xof2JotWS4xggUu59ulBuN1yzoH7TUh"
+  },
+  "1KXgEZh9J9jaOBxTrj7YsaWRnn0xWaHH6": {
+   "name": "03. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 3,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v03.k.txt"
+   ],
+   "grund": "Aufgabenblatt 3 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "11BdxpwYJpiFFtG1HNHovZdysZKBPS9mX"
+  },
+  "1Cc-IOxMp5N8TyzR5axrMIhKCKK9O2zxs": {
+   "name": "01. Übung – Lösungsskizze Selbstkontrollaufgabe.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 1,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v01.k.txt"
+   ],
+   "grund": "Lösungsskizze 1 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1W8mvVUs5Jg1QbHdeMGJd2dm6PjVc89bc"
+  },
+  "12p7ik6pSX68ZbwtaYLLsizz4xpoWEVkf": {
+   "name": "02. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 2,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v02.k.txt"
+   ],
+   "grund": "Aufgabenblatt 2 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1-KeOvf5zqwX796CaBIRLndE_oJn_qnVZ"
+  },
+  "1Fqs5s7NROuPLlGan4cFdRFjbrAvcGIEY": {
+   "name": "01. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 1,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v01.k.txt"
+   ],
+   "grund": "Aufgabenblatt 1 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41",
+   "uebernommen": "1oBoG4IUNAOK_0ZfUx-KacRnf1ldZ4hg-"
+  },
+  "1OYnNJF79FReJ4sKEkBeZ1Ewn9MvgZEeq": {
+   "name": "06. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 6,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v06.k.txt"
+   ],
+   "grund": "Aufgabenblatt 6 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:41"
+  },
+  "1ZT6DHceCHUj2APjFYzy6lOdjxD_p6rdB": {
+   "name": "06. Übung – Zusatz Zahlenbuch.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "schon-da",
+   "nr": 6,
+   "neu": true,
+   "aufgefrischt": true,
+   "dateien": [
+    "material/g1ueb-v06.k.txt"
+   ],
+   "grund": "neue Fassung ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:42"
+  },
+  "1u9s-wjHkYA6IYEuIxCTjhEWDPXyxycqP": {
+   "name": "07. Vorlesung – Literarisches Lernen in der Grundschule (26.11.2026).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "grund": "gleiche Folien wie Vorlesung 7",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:42"
+  },
+  "1zyLZ7ZCYZvUq6N1-2JQR7NS-D2pgYrh8": {
+   "name": "07. Vorlesung – Klassenführung (26.11.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "grund": "gleiche Folien wie Vorlesung 7",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:42"
+  },
+  "1HxZOQwHEekylNMuPg2ciBekZc6YQKwre": {
+   "name": "07. Vorlesung – Morphologie II.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "grund": "gleiche Folien wie Vorlesung 7",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T01:42"
   }
  }
 }

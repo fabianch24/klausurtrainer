@@ -1,0 +1,48 @@
+# Selbstlernkurs – Lesekompetenz im internationalen Vergleich (IGLU 2021).pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1Rs8X5DcTzSfNGA0nAcoxkF8IGiAUgQxr
+## S1
+Lesekompetenz im internationalen Vergleich: Daten lesen und verstehen
+
+Abbildung 1 Lesekompetenz der Schüler:innen im internationalen Vergleich. IGLU 2021. Entnommen aus Lorenz et al.
+2023, S. 72.
+
+In diesem Diagramm (Abbildung 1) aus der IGLU-Studie 2021 werden verschiedene
+Länder anhand ihrer Durchschnittswerte (Mittelwerte) und der Verteilung der Ergebnisse
+verglichen. Die wichtigsten BegriFe sind:
+ • M (Mittelwert): Der durchschnittliche Lesekompetenzwert der getesteten
+ Schüler*innen in einem Land.
+ • SE (Standardfehler): Gibt an, wie genau der Mittelwert geschätzt ist. Ein kleiner
+ SE bedeutet eine genauere Schätzung.
+## S2
+• SD (Standardabweichung): Zeigt, wie stark die Lesekompetenz innerhalb eines
+ Landes variiert. Ein großer SD bedeutet, dass es große Unterschiede zwischen
+ den Schüler*innen gibt.
+ • Konﬁdenzintervalle: Zeigen den Bereich, in dem der wahre Mittelwert mit hoher
+ Wahrscheinlichkeit liegt. Ein kleines Konﬁdenzintervall bedeutet, dass der
+ Mittelwert sehr genau geschätzt ist, während ein großes Konﬁdenzintervall mehr
+ Unsicherheit anzeigt.
+
+Exemplarische Analyse: Deutschland
+Nehmen wir Deutschland als Beispiel und analysieren seine Lesekompetenzdaten:
+
+Abbildung 2 IGLU-Ergebnisse mit Fokus auf Deutschland.
+
+ 1. Mittelwert (M): Deutschland hat einen Mittelwert von 524. Dies bedeutet, dass
+ die getesteten Schüler*innen in Deutschland im Durchschnitt 524 Punkte in der
+ Lesekompetenz erreicht haben. Dieser Wert liegt knapp unter dem OECD-
+ Durchschnitt, der bei 527 liegt.
+ 2. Standardabweichung (SD): Die Standardabweichung von 77 zeigt, dass die
+ Lesekompetenz in Deutschland stark variiert. Einige Schüler*innen schneiden
+ sehr gut ab, während andere schwächere Ergebnisse erzielen. Ein hoher SD-Wert
+ wie dieser deutet darauf hin, dass es in der Schüler*innenschaft signiﬁkante
+ Unterschiede in den Leistungen gibt.
+ 3. Standardfehler (SE): Der Standardfehler für Deutschland beträgt 2,1. Dieser
+ relativ kleine Wert zeigt, dass der geschätzte Mittelwert von 524 ziemlich genau
+ ist. Es besteht also eine hohe Sicherheit, dass der wahre Mittelwert nahe an di
+ esem Wert liegt.
+ 4. Konﬁdenzintervall: Das Konﬁdenzintervall für Deutschland ist relativ schmal
+ und bewegt sich zwischen 522,9 und 525,1. Das bedeutet, dass wir zu 95 %
+ sicher sind, dass der „wahre“ Mittelwert der Lesekompetenz in Deutschland
+ innerhalb dieses Bereichs liegt. Die enge Spanne zeigt, dass die Ergebnisse
+ verlässlich sind.

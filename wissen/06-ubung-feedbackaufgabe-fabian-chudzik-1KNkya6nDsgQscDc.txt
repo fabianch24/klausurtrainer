@@ -1,0 +1,19 @@
+# 06. Übung – Feedbackaufgabe (Fabian Chudzik).docx
+Pfad: G1 Arithmetik/Übungen
+Id: 1KNkya6nDsgQscDcAQTsS8ZIm15m1MHie
+## A1
+L1M-G1-A · Übung 06 · Feedbackaufgabe 3
+Aufgabe 3 – Rechenstrategie vertiefen
+a) Verdoppeln und Halbieren an der Aufgabe 40 : 5
+Ich würde die Strategie mit fünf Tellern und 40 Plättchen zeigen, von denen 20 rot und 20 blau sind. Die Aufgabe 40 : 5 wird dabei als Verteilen gedeutet. Gegeben sind die Grundmenge (40 Plättchen) und die Anzahl der Teilmengen (5 Teller), gesucht ist die Elementanzahl pro Teilmenge.
+Zuerst verteilen die Kinder nur die roten Plättchen reihum. Auf jedem Teller liegen dann 4, das entspricht der leichteren Aufgabe 20 : 5 = 4. Danach verteilen sie die blauen genauso. Jeder Teller hat nun 4 rote und 4 blaue, also 8 Plättchen, und damit ist 40 : 5 = 8 (Abbildung 1).
+Abbildung 1. Die Teller nach dem Verteilen der roten Plättchen (1) und mit den blauen Plättchen dazu (2).
+Warum die Strategie gilt, sieht man an den Tellern. Es sind doppelt so viele Plättchen wie im ersten Schritt, die Zahl der Teller bleibt aber gleich. Weil beide Hälften auf dieselbe Weise verteilt werden, bekommt jeder Teller zweimal den gleichen Anteil. Wird der Dividend verdoppelt und bleibt der Divisor gleich, verdoppelt sich also auch der Quotient. Die beiden Farben machen die zwei Anteile auf jedem Teller sichtbar. Nimmt man die blauen Plättchen wieder weg, bleiben auf jedem Teller 4 liegen. So zeigt dasselbe Material auch das Halbieren.
+## A2
+Im Sinne des E-I-S-Prinzips wird die Handlung anschließend gezeichnet (wie in Abbildung 1) und in Sprache und Zeichen übersetzt. Ein Kind könnte die Strategie so ausdrücken. „Ich kenne schon 20 : 5 = 4. Weil 40 das Doppelte von 20 ist, ist 40 : 5 das Doppelte von 4, also 8.“ Symbolisch-formal stehen die beiden Farben für die Summanden in 40 : 5 = (20 + 20) : 5 = 20 : 5 + 20 : 5 = 4 + 4 = 8.
+b) Zwei weitere Rechenstrategien für 24 : 6
+Umkehraufgabe. Die Division ist die Umkehrung der Multiplikation. Für 24 : 6 sucht man deshalb die Zahl, die mit 6 multipliziert 24 ergibt (□ · 6 = 24). Aus der 6er-Reihe ist 4 · 6 = 24 bekannt, also ist 24 : 6 = 4. Als Aufteilen gedacht heißt das, dass vier Sechsergruppen zusammen 24 ergeben und die 6 deshalb genau viermal in die 24 passt.
+Nachbaraufgabe. Hier leitet man das Ergebnis aus einer bekannten Aufgabe ab, deren Dividend um den Divisor größer oder kleiner ist. Bei 24 : 6 eignet sich 30 : 6 = 5, weil 5 · 6 = 30 zu den Kernaufgaben gehört. Da 24 genau 6 weniger ist als 30, passt die 6 einmal weniger in die 24, und das Ergebnis ist um 1 kleiner. Formal steckt das Distributivgesetz dahinter, denn 24 : 6 = (30 − 6) : 6 = 30 : 6 − 6 : 6 = 5 − 1 = 4.
+## A3
+Begriffe nach Vorlesung 07 „Grundrechenarten der Multiplikation und Division“ (23.11.2026), Folie 8 (Umkehrung), Folien 40–43 (Grundvorstellungen der Division), Folie 65 (Kernaufgaben) und Folie 67 (Rechenstrategien bei der Division) sowie Vorlesung 06 (16.11.2026), Folien 11–12 (E-I-S-Prinzip) und Folie 16 (rote und blaue Plättchen).
+Dieser Text ist eine Musterlösung zum Vergleichen. Er wurde mit dem KI-Assistenten Claude (Anthropic) erstellt.

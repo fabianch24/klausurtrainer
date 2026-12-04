@@ -1,0 +1,956 @@
+# Gold (2018) – Förderung der Leseflüssigkeit.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1vt9PkNT9GSOqNqF4a81K-Gm-GjMlRrS9
+## S1
+5 Förderung der Leseflüssigkeit
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Für die Ausbildung der Lesekompetenz ist es entscheidend, dass die
+ basalen Prozesse des Wortlesens mehr und mehr automatisiert von-
+ stattengehen und dass zunehmend flüssiger gelesen werden kann.
+ Unzureichend routinisierte hierarchieniedrige Leseprozesse beein-
+ trächtigen das flüssige Lesen, welches seinerseits sinnbildlich als
+ »Brücke« zwischen den hierarchieniedrigen Prozessen der Wort-
+ erkennung und den hierarchiehöheren Prozessen des Textverstehens
+ betrachtet wird ( Kap. 2). Leseflüssigkeit heißt also das Zauberwort,
+ weil erst ein hinreichend flüssiges das verstehende Lesen möglich
+ macht! Mühelos und fehlerfrei sollte das Wortlesen idealerweise
+ For personal use only.
+
+ funktionieren, damit die basalen Leseprozesse nicht zu viele kogni-
+ tive Ressourcen beanspruchen, die eigentlich für die höheren Ver-
+ stehensprozesse benötigt werden.
+
+ Leseflüssigkeit
+
+ Leseflüssigkeit ist eine Fertigkeit, die sich als Ergebnis des Funktio-
+ nierens einer Reihe hierarchieniedriger Teilprozesse einstellt: Wer
+ weitgehend fehlerfrei, in hohem Maße automatisiert, hinreichend
+ schnell sowie mit einer angemessenen Segmentierung und ausdrucks-
+ vollen Betonung laut oder innerlich still lesen kann, liest flüssig. Ver-
+ schiedentlich hat man sich um Präzisierungen bemüht, was denn unter
+ fehlerfrei, automatisiert, hinreichend schnell sowie angemessen seg-
+ mentiert und betont eigentlich zu verstehen sei. Aus lesedidaktischer
+ Sicht lässt sich das so fassen – immer vorausgesetzt, es werden zur
+ Feststellung der Leseflüssigkeit altersgemäße Texte verwendet:
+ 1. Fehlerfrei (genau) liest, wer mehr als 95 Prozent aller Wörter
+ eines Textes korrekt lesen kann. Wenn ein Lesefehler eigenständig
+ bemerkt und rasch selbst verbessert wird, wird dies nicht als Feh-
+ ler gewertet. Wo weniger als 95 Prozent der Wörter fehlerfrei
+
+ Leseflüssigkeit 67
+## S2
+gelesen werden, ist die lokale Kohärenzbildung auf der Satzebene
+ beeinträchtigt, von der Erschwernis der globalen Verstehenspro-
+ zesse auf der Ebene größerer Textabschnitte gar nicht zu reden.
+ 2. Automatisiert liest, wer mühelos, sicher und rasch einen Zugriff
+ auf die Wortbedeutung und -aussprache hat. Im Zwei-Wege-­
+ Modell des Lesens entspricht dies dem Zugriff auf der direkten
+ lexikalischen Route. Auch das Erkennen der Zusammengehörig-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ keit von Wortgruppen zeichnet den automatisierten Lesevorgang
+ aus. Eine hohe Anzahl von Wörtern, die noch auf dem indirekten
+ phonologischen Zugangsweg erlesen werden müssen, gilt hin-
+ gegen als Anzeichen eines geringeren Automatisierungsgrades.
+ Eine Richtgröße gibt es allerdings nicht.
+ 3. Die Lesegeschwindigkeit wird in aller Regel über die Anzahl der
+ Wörter (meist in Satz- oder Ganztextzusammenhängen) ermittelt,
+ die in einer Zeiteinheit (meist innerhalb einer Minute) korrekt
+ gelesen werden. Die Randbedingung »korrekt« ist an dieser
+ Stelle wichtig, um etwaiges Rateverhalten beim Lesen nicht zu
+ For personal use only.
+
+ belohnen. Als Mindestgeschwindigkeit flüssigen Lesens gilt eine
+ Leseleistung von 100 Wörtern pro Minute (WPM).
+ 4. Angemessen segmentiert und betont liest, wer zusammengehörende
+ Wörter sinnstiftend zusammenzieht und beim Vorlesen an den
+ richtigen Stellen Pausen macht. Zur Einschätzung der Intonations-
+ fähigkeit (Prosodie) lassen sich Lautleseprotokolle nutzen, die auf
+ Tonmitschnitten basieren können. Gar keine oder nur wenige
+ Wortgruppierungen beim Lesen oder Wortgruppierungen, die
+ keinen Bezug zur Syntax eines Satzes haben, sind Anzeichen
+ unzureichender prosodischer Fertigkeiten.
+
+ Die Leseflüssigkeit entwickelt sich. Als groben Anhaltspunkt nennt
+ Schneider (2017) eine durchschnittliche Lesegeschwindigkeit von
+ etwa 30 WPM am Ende der ersten Jahrgangsstufe und von 50 WPM
+ am Ende der zweiten. Dass es dabei sehr große Unterschiede zwi-
+ schen den Kindern gibt, überrascht nicht. Neben den unterschied-
+ lichen individuellen Lernvoraussetzungen (vor allem im sprachlichen
+ Bereich), ist dafür nicht zuletzt das unterschiedliche methodische
+ Vorgehen im Erstleseunterricht verantwortlich: Je nachdem, ob ein-
+ gangs überwiegend mit Ganzwörtern oder nach der synthetischen
+
+ 68 Förderung der Leseflüssigkeit
+## S3
+Methode gearbeitet wird, können die Kinder mehr oder weniger
+ früh und schnell bereits auf der Wortebene lesen.
+ Aus einer österreichischen Längsschnittstudie wissen wir, dass
+ sich die Lesegeschwindigkeiten der Kinder von der zweiten bis
+ zur achten Jahrgangsstufe zwar deutlich verbessern, dass aber die
+ Leistungsunterschiede zwischen den anfänglich schnelleren und
+ den anfänglich langsameren Lesern im Wesentlichen erhalten blei-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ ben. Im Ergebnis führt das dazu, dass die anfänglich sehr schwa-
+ chen Leser nach acht in der Schule verbrachten Jahren noch immer
+ so langsam (70 WPM) und noch immer so fehlerhaft lesen, wie es
+ dem Niveau der guten und durchschnittlichen Leser bereits in der
+ dritten Klasse entsprach. Die guten und durchschnittlichen Leser
+ lesen in der achten Klasse übrigens mehr als doppelt so schnell wie
+ die sehr schwachen (Klicpera & Gasteiger-Klicpera, 1998).
+ Natürlich sind die Angaben zur Lesegeschwindigkeit und zu den
+ Lesefehlern nur sehr grobe Richtgrößen. Die Textauswahl bzw. die
+ Altersangemessenheit der verwendeten Texte hat einen großen Ein-
+ For personal use only.
+
+ fluss darauf, wie schnell und fehlerfrei ein Text gelesen wird. Im
+ Lesealltag spielt auch die Zielsetzung der Lektüre eine Rolle. Im
+ »normalen« Lesemodus kommen Erwachsene auf etwa 200 bis
+ 300 WPM. Wenn wir Texte nur überfliegen, um ihre Grundaus-
+ sagen zu identifizieren, oder wenn wir gezielt nach einer Einzel-
+ information in einem Text suchen, sind bis zu 600 WPM möglich.
+ Alle diese Angaben beziehen sich auf das stille Lesen – für das laute
+ Vorlesen liegen die Werte etwa um ein Drittel niedriger.
+ In der Tradition der Lesedidaktik unterscheidet man drei Niveaus
+ der Leseflüssigkeit, um deutlich zu machen, dass es bei der Förde-
+ rung der Leseflüssigkeit vor allem auf die notwendige Passung von
+ Textschwierigkeit und Lesefertigkeit ankommt (Rosebrock & Nix,
+ 2017). Wer einen altersgemäßen Text in einem Tempo von mehr
+ als 100 WPM liest und dabei mehr als 95 Prozent der Wörter kor-
+ rekt, hat das Unabhängigkeitsniveau des Lesens erreicht. Bei solchen
+ Leserinnen und Lesern ist auch anhand eines Leseprotokolls augen-
+ scheinlich, dass nahezu alle Wörter direkt über die lexikalische Route
+ erkannt wurden und dass bei der Intonation größere, sinnvolle Ein-
+ heiten gebildet wurden. Alles gut! Einer zusätzlichen Förderung der
+ Leseflüssigkeit bedarf es für solche Kinder nicht.
+
+ Leseflüssigkeit 69
+## S4
+Wer etwas langsamer und zugleich fehlerhafter liest, befindet sich
+ auf dem Instruktionsniveau. Hier können pädagogische Fördermaß-
+ nahmen greifen. Wer die genannten Richtwerte hingegen deutlich
+ unterschreitet, wird dem Frustrations- oder Überforderungsniveau
+ zugerechnet. Hier ist individuelle Förderung dringend notwendig.
+ Der springende Punkt ist nun zum einen, dass für die unterhalb
+ des Unabhängigkeitsniveaus befindlichen Kinder die Schwierig-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ keiten der Übungstexte so gewählt werden, dass sie anhand der
+ Übungstexte lernen können, anstatt entmutigt zu werden. Das sind
+ Texte, deren Schwierigkeiten leicht über das hinausgehen, was Kin-
+ der noch ohne Hilfe flüssig lesen könnten. Und zum anderen ist es
+ wichtig, dass während der Übungsphase gezielte Hilfen gegeben
+ und Korrekturen vorgenommen werden, beispielsweise durch das
+ Modellieren des korrekten Lesens und durch das gemeinsame Üben.
+ Lektüren auf Frustrationsniveau – das bei Lesegeschwindigkeiten
+ unter 40 WPM und/oder bei Fehlerquoten von mehr als 20 Pro-
+ zent erreicht ist – sollten aus didaktischer Sicht auf jeden Fall
+ For personal use only.
+
+ vermieden werden. Denn wenn die Übungstexte offenkundig zu
+ schwierig sind, beschädigt das nicht nur die Lesemotivation, son-
+ dern verspricht zudem keinerlei Erfolgserlebnisse. Wo die Auf-
+ gabenanforderungen zu weit über die individuellen Lernfähigkeiten
+ hinausgehen, kann aus Fehlern nicht gelernt werden. Einfach ist es
+ allerdings nicht, geeignete Texte zur Förderung der Leseflüssigkeit
+ zu finden, die herausfordernd und altersgemäß und dennoch auf
+ dem Instruktionsniveau noch lesbar sind.
+ Leseflüssigkeit wird durch Üben erreicht und lässt sich durch
+ vermehrtes Üben verbessern. Wer viel liest, übt. Entscheidend ist
+ nun die Frage, wie man die Kinder zum Viellesen bringt und ob
+ das Viellesen ausreicht, um die Leseflüssigkeit zu verbessern. Als
+ Vielleseverfahren bezeichnet man Ansätze, in denen das stille Lesen
+ praktiziert wird, um die Leseflüssigkeit und die Lesekompetenz
+ insgesamt zu fördern. Als Lautleseverfahren werden Förderansätze
+ bezeichnet, in denen das laute Lesen geübt wird, um zum glei-
+ chen Ziel zu gelangen. Sowohl Viellese- als auch Lautleseverfahren
+ werden im Folgenden in ihren Grundzügen vorgestellt und hin-
+ sichtlich ihrer Wirksamkeit bewertet. Beide zielen explizit und
+ vordringlich auf eine Verbesserung der Leseflüssigkeit. Weil die
+
+ 70 Förderung der Leseflüssigkeit
+## S5
+Förderung der Leseflüssigkeit sinnvollerweise auf einer voran-
+ gegangenen Lernstandsdiagnose aufbaut, wird zunächst darauf
+ eingegangen.
+
+ Diagnose der Leseflüssigkeit
+
+ Wie lässt sich das Ausmaß der Leseflüssigkeit beurteilen? Zur
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Erfassung der Leseflüssigkeit gibt es eine Reihe formeller und
+ informeller Verfahren. Informelle Verfahren sind solche, die Leh-
+ rerinnen und Lehrer ohne großen Aufwand im Unterricht ein-
+ setzen können, um durch gezielte Beobachtungen das Ausmaß der
+ Leseflüssigkeit ihrer Schülerinnen und Schüler zu beurteilen. Dazu
+ später mehr. Formelle Verfahren sind in aller Regel von Wissen-
+ schaftlerinnen und Wissenschaftlern entwickelte Tests.4 Ihr Vorteil
+ besteht darin, dass sie eine besonders objektive und zuverlässige
+ Feststellung der Leseflüssigkeit zulassen. Hinzu kommt, dass die for-
+ mellen Verfahren vor ihrer Veröffentlichung in aller Regel über einen
+ For personal use only.
+
+ längeren Zeitraum erprobt wurden und dass es eine Auswahl von
+ Normierungswerten gibt, die sich zur Verortung und Interpretation
+ individueller Testwerte eignen.
+ Formelle Verfahren sind normierte und standardisierte Testver-
+ fahren, die einen Vergleich der individuellen Leistungswerte mit
+ alters- oder jahrgangsstufenbezogenen Normwerten zulassen. Meist
+ zielen die formellen Verfahren auf zwei leicht messbare Aspekte der
+ Leseflüssigkeit: auf die Lesegeschwindigkeit und auf die Lesegenauig-
+ keit (Lesefehler). Die Würzburger Leise Leseprobe – WLLP-R (Schnei-
+ der et al., 2011), für die Normwerte von der ersten bis zur vierten
+ Jahrgangsstufe vorliegen, und das Salzburger Lese-Screening für die
+ zweite bis neunte Jahrgangsstufe – SLS 2–9 (Wimmer & Mayringer,
+ 2014), sind solche Verfahren, bei denen unter Zeitbegrenzung ent-
+ weder einzelne Wörter zu lesen und einer von mehreren Bildalter-
+
+ 4 Auch wenn es die leichte Lesbarkeit dieses Textes beeinträchtigen mag,
+ werden die Testverfahren, wie auch die später vorzustellenden Trainings-
+ programme, jeweils mit vollständiger Zitation im Text aufgeführt. Wer sich
+ im Detail mit den Tests oder Trainingsprogrammen beschäftigen möchte,
+ findet so einen einfachen Zugang.
+
+ Diagnose der Leseflüssigkeit 71
+## S6
+nativen zuzuordnen sind oder kurze Sätze sinnentnehmend zu lesen
+ sind. Auch der Leseverständnistest für Erst- bis Siebtklässler – ELFE
+ II (Lenhard, Lenhard & Schneider, 2017) enthält einen Subtest zum
+ Wortverständnis und lässt sich zur Diagnose der Lesegenauigkeit
+ und -flüssigkeit nutzen.
+ In den genannten Diagnoseverfahren bzw. Subtests geht es
+ ausschließlich um die Lese- bzw. Dekodiergeschwindigkeit und
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ -genauigkeit, wobei die Anzahl der Lesefehler üblicherweise als
+ Indikator der Genauigkeit betrachtet wird. Der Automatisierungs-
+ grad, der unter den vier Wesensmerkmalen der Leseflüssigkeit eben-
+ falls aufgeführt war, ist natürlich mit den Indikatoren der Genauig-
+ keit und der Geschwindigkeit verknüpft. Denn ganz gleich, ob sich
+ der Automatisierungsaspekt auf das rasche Synthetisieren beim pho-
+ netischen Rekodieren bezieht oder auf das direkte Abrufen der Wort-
+ bedeutung und -aussprache auf der lexikalischen Route: Je höher
+ der Automatisierungsgrad der Worterkennung, desto mehr Wörter
+ können pro Zeiteinheit korrekt gelesen werden.
+ For personal use only.
+
+ Standardisierte Verfahren zur Erfassung der Segmentierungs- bzw.
+ Intonationsfähigkeit beim Lesen (Prosodie) gibt es nicht. In unserem
+ Frankfurter Forschungsprojekt haben wir ein informelles Verfahren
+ eingesetzt, um anhand von Tonmitschnitten unterschiedliche Niveaus
+ der Intonationsfähigkeit zu erfassen (Nix, 2011). Schülerinnen und
+ Schüler, die einfache Texte nur Wort für Wort oder nur in Zweier-
+ oder Dreier-Wortgruppen ohne syntaktischen Bezug lesen können,
+ befinden sich auf einem niedrigen prosodischen Niveau. Wer hingegen
+ ganz überwiegend in sinnvollen Dreier- oder Viererwortgruppen und
+ zudem expressiv, d. h. mit unterschiedlicher Geschwindigkeit, Laut-
+ stärke und Stimmlage lesen kann, liest prosodisch angemessen. Natür-
+ lich gestaltet sich die Erfassung der Intonationsfähigkeit aufwendiger
+ als die Erfassung der Lesegeschwindigkeit und die Auszählung der
+ Lesefehler. Denn man muss die Kinder dazu in einer Einzeltestung
+ laut vorlesen lassen, während die Lehrpersonen auf einer Textkopie
+ sorgfältig markieren, wo Pausen zum Luftholen genommen und Wör-
+ ter zu Wortgruppen gebündelt wurden.
+ Informelle Verfahren gibt es nicht nur zur Erfassung der Prosodie,
+ sondern auch zur Erfassung der Lesegeschwindigkeit und -genauig-
+ keit. Sie kommen zum Einsatz, wenn es bei der Erfassung der Lese-
+
+ 72 Förderung der Leseflüssigkeit
+## S7
+flüssigkeit gar nicht auf einen Vergleich mit Normen ankommt,
+ sondern auf ein pragmatisches Screening zur Vorbereitung unter-
+ richtlicher Entscheidungen oder auf das rasche Erkennen offensicht-
+ licher Förderbedarfe. Solche praxistauglichen Instrumente sind etwa
+ Beobachtungsverfahren in Form von Checklisten, die oft als Lautlese-
+ protokolle bezeichnet werden. Für ein Lautleseprotokoll stoppt die
+ Lehrperson die Zeit, die für das Vorlesen eines Textes benötigt wird
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ und verfolgt zugleich den Vorleseprozess auf einer Textkopie. Dort
+ werden Wörter markiert, die ohne Selbstkorrektur falsch gelesen
+ wurden und auch Wörter, bei denen mehrfach angesetzt werden
+ musste – die also ersichtlich noch nicht automatisiert erkannt wer-
+ den. Die Auswertung solcher Lautleseprotokolle ist einfach: Über
+ die relative Genauigkeit gibt der Prozentsatz der Lesefehler Auf-
+ schluss, der Automatisierungsgrad ermisst sich am Anteil der direkt
+ erkannten Wörter und die Lesegeschwindigkeit lässt sich bestimmen,
+ indem alle innerhalb einer Minute richtig gelesenen Wörter gezählt
+ werden (im Detail: Rosebrock et al., 2017 S. 81 ff.).
+ For personal use only.
+
+ Gut zu wissen: Lesegenauigkeit
+
+ Genaues ist fehlerfreies Lesen. Schwache Leserinnen und Leser
+ verlesen sich häufiger und korrigieren ihre Fehler seltener. Die
+ Lesegenauigkeit ist eine von vier Komponenten der Leseflüssigkeit.
+ Sie lässt sich durch den Einsatz von Lautleseverfahren fördern. Bei
+ besonders schwachen Lesern kann es allerdings angezeigt sein, mit
+ den Fördermaßnahmen noch »tiefer« anzusetzen, nämlich bei der
+ Vermittlung des alphabetischen Prinzips. Denn wo die Prozesse des
+ phonetischen Rekodierens noch nicht sicher und rasch vollzogen
+ werden, wird beim Wortlesen oftmals geraten. Zumal dann, wenn die
+ Alphabetisierungsphase als abgeschlossen gilt und im Unterricht
+ längst mit dem weiterführenden Leseunterricht begonnen wurde.
+ Mit spezifischen Trainingsprogrammen muss dann »nachgearbeitet«
+ werden. Dabei wird oftmals die eigentliche Alphabetisierung, also
+ das Vermitteln und Erlernen der Graphem-Phonem-Korresponden­
+ zen, mit Übungen zur Lautanalyse sowie zur Silbenerkennung und
+ -gliederung verknüpft.
+
+ Diagnose der Leseflüssigkeit 73
+## S8
+Werden solche Lautleseprotokolle wiederholt angefertigt, kön-
+ nen sie als Grundlage für individuelle Förderpläne dienen und zur
+ Erfolgskontrolle von Fördermaßnahmen. Als formative Lernver-
+ laufsmessungen bieten sie aber nicht nur den Lehrpersonen wich-
+ tige Hinweise über die Angemessenheit und Wirksamkeit ihres päd-
+ agogischen Vorgehens, sondern geben auch den Lernenden wichtige
+ Rückmeldungen über ihre eigenen Lernfortschritte.
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Lautleseprotokolle sind individualdiagnostische Verfahren
+ und damit natürlich aufwendiger als eine Gruppentestung. Zur
+ informellen Gruppendiagnostik der Leseflüssigkeit beim stillen
+ Lesen lassen sich beispielsweise Lückentexte mit Zeitmessungen
+ einsetzen, wofür es eine Reihe von Vorlagen und für deren öko-
+ nomische Durchführung und Auswertung es unterschiedliche Ver-
+ fahrensvorschläge gibt (Rosebrock et al., 2017). Um ein Lautlese-
+ tandem zusammenzustellen – wie es in mehreren der weiter unten
+ vorgestellten Förderverfahren geschieht –, ist etwa eine Gruppen-
+ diagnostik auf der Basis von Lückentexten geeignet.
+ For personal use only.
+
+ Förderung der Leseflüssigkeit durch Vielleseverfahren
+
+ Weil gute Leser meist auch Vielleser sind, ist die Grundüberlegung,
+ die hinter den Vielleseverfahren steckt, so naheliegend wie vernünftig:
+ »Flüssig lesen lernt man durch viel Lesen«. Wer viel liest, wird sei-
+ nen Sichtwortschatz vergrößern und infolgedessen zunehmend mehr
+ Wörter (automatisiert) auf dem direkten Zugangsweg erkennen kön-
+ nen, also weniger Wörter über die indirekte phonologische Route
+ erlesen müssen. Vielleser werden deshalb nicht nur schneller, son-
+ dern auch weniger fehleranfällig lesen. Nebenbei erweitern sie – je
+ nach Lektüre – auch ihr (Welt-)Wissen, das sie in künftige Lese-
+ prozesse einbringen können. Also: Lies viel! Wie aber bringt man
+ die Schülerinnen und Schüler zum Viellesen?
+ Die bekannteste unterrichtliche Viellesemethode ist das »stille
+ Lesen« (Sustained Silent Reading). Damit ist gemeint, dass während
+ des Unterrichts freie Lesezeiten gewährt werden, in denen die Kin-
+ der selbstständig und still in einem Sachbuch oder in einem litera-
+ rischen Buch ihrer Wahl lesen, ohne dass die Lektüre im Klassen-
+ unterricht vorstrukturiert oder nachbereitet wird. Zur Durchführung
+
+ 74 Förderung der Leseflüssigkeit
+## S9
+des stillen Lesens bedarf es einer klei-
+ nen Klassenbibliothek (hoffentlich)
+ motivierender Kinder- und Jugend-
+ bücher und der Einräumung solcher
+ Lesepausen – empfohlen werden
+ meist 20 Minuten ein- bis dreimal
+ wöchentlich. Gelegentlich wird die
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Methode zusätzlich mit motivieren-
+ den Anreizen für ein möglichst hohes
+ Lesepensum verknüpft, indem Lese-
+ pässe (Abbildung 6) oder Lesestempel
+ verwendet werden, oder gar mit wett-
+ bewerblichen Elementen, indem etwa
+ eine Leseolympiade veranstaltet wird.
+ Bewusst ist bei den Viellesever­fah­
+ ren das Lesen als Selbstzweck konzi-
+ piert und nicht in das vorange­gangene
+ For personal use only.
+
+ und nachfolgende Un­ter­richts­ge­sche­
+ hen eingebettet. Allerdings ist eine Lek-
+ türe für alle ver­pflichtend und findet
+ in der Unterrichtszeit statt. Das ist
+ anders als bei der reinen Animation
+ zum Freizeitlesen: »Lest doch mal das
+ Abb. 6: Lese-Reise-Pass Buch XY – das ist total spannend!«.
+ (Rieckmann, 2010, S. 293) Erhofft wird, dass es durch das Viel-
+ lesen zu einer Verbesserung der Lese-
+ kompetenz kommt, und zwar sowohl was die Leseflüssigkeit angeht
+ als auch im Hinblick auf das Textverstehen. Noch wichtiger vielleicht,
+ dass durch das erzwungene unterrichtliche Lesen am Aufbau eines
+ positiven »Rollenmodells« bzw. eines positiven habituellen Leseselbst-
+ konzepts vor allem für solche Kinder gearbeitet wird, die freiwillig kein
+ Buch in die Hand nehmen würden.
+ Neben der bereits angesprochenen Methode des stillen Lesens
+ bzw. der stillen Lesezeiten gibt es eine Reihe verwandter Methoden,
+ die sich allesamt als methodische Weiterentwicklungen mit einer
+ vergleichsweise stärkeren Lenkungskomponente charakterisieren
+ lassen (Rieckmann, 2015). Dazu gehören etwa die unterstützten stil-
+
+ Förderung der Leseflüssigkeit durch Vielleseverfahren 75
+## S10
+len Lesezeiten, bei denen die schwachen Leserinnen und Leser im
+ Zuge flankierender Maßnahmen mit ihrer Lektüre nicht völlig sich
+ selbst überlassen bleiben, besondere Programme zur Unterstützung
+ des Leseengagements sowie einige Ansätze zur Förderung der lese-
+ kulturellen Fähigkeiten.
+ Interessant für den Schulunterricht sind vor allem die unter-
+ stützten stillen Lesezeiten, weil diese Methode genau an der Stelle
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ ansetzt, die sich bei den stillen Lesezeiten im Hinblick auf ihre Wirk-
+ samkeit bei schwachen Lesern als problematisch erwies, nämlich
+ der mangelnden Unterstützung des Leseprozesses. Maßnahmen
+ der Unterstützung beziehen sich nun auf ganz unterschiedliche
+ Aspekte des stillen Lesens. So können bereits Hilfen bei der Aus-
+ wahl von Büchern zur stillen Lektüre gewährt werden, damit es zu
+ einer besseren Text-Leser-Passung kommt und zu geringeren Frus-
+ trationen mit der ausgewählten Lektüre. Vor allem die schwachen
+ Leserinnen und Leser sind nämlich häufig überfordert, Genre und
+ Schwierigkeitsniveau einer Lektüre vorab richtig einzuschätzen und
+ For personal use only.
+
+ realistisch auf ihre Möglichkeiten zu beziehen. Und es gibt regel-
+ mäßige Lehrer-Schüler-Konferenzen, die das Leseengagement auf-
+ rechterhalten sollen. Im Rahmen solcher Gespräche werden die bis-
+ lang erreichten Fortschritte überprüft, neue Ziele vereinbart und
+ es werden Anschlusskommunikationen gebahnt, indem über das
+ Gelesene gesprochen wird. Aussagekräftige Studien zur Wirksamkeit
+ der unterstützten stillen Lesezeiten gibt es allerdings bislang nicht.
+
+ Wirksamkeit der Vielleseverfahren
+
+ In unserem Frankfurter Forschungsprojekt haben wir mit den (nicht
+ unterstützten) stillen Lesezeiten bei leseschwachen Zwölfjährigen
+ keine nennenswerte Verbesserung ihrer Lesekompetenz und auch
+ keine positiven Auswirkungen auf die Lesemotivation und auf das
+ Selbstkonzept lesebezogener Fähigkeiten feststellen können. Im Ver-
+ gleich mit Kindern einer Kontrollgruppe, denen die freien Lesezeiten
+ nicht gewährt wurden, konnten sie nach einem Schulhalbjahr und
+ auch nach zwölf Monaten nicht flüssiger lesen und Texte auch nicht
+ besser verstehen. Im Vergleich zu Kindern, die während des gleichen
+ Zeitraums ein Lautlesetraining (s. u.) absolviert hatten, blieben sie in
+
+ 76 Förderung der Leseflüssigkeit
+## S11
+ihrer Leistungsentwicklung sogar signifikant hinter diesen zurück
+ (Rieckmann, 2010; Rosebrock, Rieckmann, Nix & Gold, 2010).
+ Dass das Viellesen mit den stillen Lesezeiten bei den leseschwachen
+ Zwölfjährigen im Hinblick auf ihre Kompetenzentwicklung nicht so
+ wirksam war wie erhofft, ist das eine. Dass die unterrichtenden Leh-
+ rerinnen und Lehrer dennoch von »positiven Auswirkungen« spra-
+ chen und dass viele Kinder, die zum ersten Mal in ihrem Leben ein
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ ganzes Buch allein gelesen hatten, begeistert waren und uns dies auch
+ mitteilten, ist eine andere wichtige Erkenntnis – auch wenn sie sich
+ in den (objektiven) Kompetenzmessungen nicht spiegelt. Möglicher-
+ weise muss man hier in längeren Wirkungszeiträumen denken oder
+ die Intensität der Förderung erhöhen. Möglich aber auch, dass die
+ Methode der stillen Lesezeiten den besonders Leseschwachen doch
+ zu wenig Rückmeldung und Unterstützung zukommen lässt und sie
+ deshalb nicht wirklich erreicht. Gute Leser – so hat es den Anschein –
+ profitieren jedenfalls von den stillen Lesezeiten.
+ Mit diesen Forschungsergebnissen, die die Wirksamkeit von
+ For personal use only.
+
+ Vielleseverfahren infrage stellen, stehen wir nicht allein. Auch
+ andere Studien, vor allem solche aus der amerikanischen Lese-
+ forschung, haben für das freie, nicht unterstützte Viellesen nur
+ geringe oder gar keine Effekte im Hinblick auf die Kompetenz-
+ entwicklung festgestellt. Meist wird das damit erklärt, dass das
+ stille Lesen gerade für die Kinder mit einer bislang ungünstig ver-
+ laufenden Lesesozialisation zu voraussetzungsreich sei. So seien
+ diese oft gar nicht in der Lage, Texte zur Lektüre auszuwählen, die
+ ihren Fähigkeiten entsprächen. Wählten sie zu anspruchsvolle Texte
+ aus, würden sie diese alsbald frustriert zur Seite legen. Wählten
+ sie eine zu anspruchslose Lektüre, langweilten sie sich. In beiden
+ Fällen wird nicht gelernt. Die stillen Lesezeiten – so lässt sich die
+ Argumentation zusammenfassen – setzen metakognitive und kog-
+ nitive, aber auch lesehandwerkliche Kompetenzen voraus, die durch
+ den Einsatz der Methode eigentlich erst aufgebaut werden sollen.
+ Hinzu kommt, dass der Leseprozess der leseschwächeren Kinder
+ beim Viellesen gar nicht überwacht und korrigiert wird: Wo sie
+ aber beim stillen Lesen über längere und schwierigere Wörter ein-
+ fach hinweglesen, wird sich durch Viellesen auch kein Leistungs-
+ fortschritt einstellen.
+
+ Wirksamkeit der Vielleseverfahren 77
+## S12
+Entscheidend ist nun, nach den Gelingensbedingungen der Viel-
+ leseverfahren zu suchen. Denn die Überlegung, die den Viellesever-
+ fahren zugrunde liegt, scheint nach wie vor plausibel: Besser lesen
+ lernt, wer möglichst viel liest. Die Frage ist nur, wie eigenständig
+ man die Kinder dabei vorgehen lässt bzw. wie engmaschig man sie
+ beim eigenständigen Lesen begleiten und unterstützen muss. Kön-
+ nen sich die leseschwachen Kinder sinnbildlich gesprochen tatsäch-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ lich am eigenen Schopf aus dem Sumpf ziehen?
+ Wahrscheinlich müssen die Leseforscher und -didaktiker die
+ Latte ihrer hohen Erwartungshaltung hinsichtlich der Wirksamkeits-
+ breite des Viellesens etwas niedriger legen. Denn erwartet werden
+ von den Vielleseverfahren wahre Wunderdinge: Dass anschließend
+ flüssiger gelesen wird, dass sich das Textverstehen verbessert, dass
+ die Lesemotivation gesteigert wird und dass es zu einer positiven
+ Selbstkonzept­entwicklung im Hinblick auf die lesebezogenen Fähig-
+ keiten kommt.
+ For personal use only.
+
+ Förderung der Leseflüssigkeit
+ durch Lautleseverfahren
+
+ Mehr noch als die Vielleseverfahren zielen Lautleseverfahren ganz
+ eindeutig und sehr direkt auf eine Verbesserung der Lesefertigkeiten
+ auf der hierarchieniedrigen Ebene, also auf die Prozesse der Wort-
+ erkennung und auf die Leseflüssigkeit. Dass es infolge einer ver-
+ besserten Leseflüssigkeit darüber hinaus zu Transfereffekten auf das
+ Textverstehen und auf die Lesemotivation kommen mag, ist ebenso
+ naheliegend wie erwünscht. Wer auf der basalen Ebene gut, fehler-
+ frei und flüssig lesen kann, wird besser verstehen und behalten kön-
+ nen, was er liest. Und wer gut lesen kann, wird vermutlich auch mehr
+ Freude am Lesen haben.
+ Alle Lautleseverfahren beinhalten das laute und wiederholte
+ (Vor-)Lesen von Wörtern, Textabschnitten oder ganzen Texten. Das
+ lernpsychologische Grundprinzip ist die Wiederholung (Übung),
+ die zur Steigerung des Sichtwortschatzes, zur Automatisierung der
+ Worterkennung und damit zu einer höheren Leseflüssigkeit füh-
+ ren soll. Nur auf das Prinzip der Wiederholung zu setzen, reicht
+ allerdings nicht aus. In nahezu allen Lautleseverfahren wird deshalb
+
+ 78 Förderung der Leseflüssigkeit
+## S13
+durch zusätzliche Kontroll- bzw. Korrekturelemente sichergestellt,
+ dass nicht nur wiederholt, sondern auch korrekt gelesen wird. Damit
+ ist bereits ein wesentlicher Unterschied zu den Vielleseverfahren
+ benannt: Lautleseverfahren zeichnen sich durch eine stärkere Len-
+ kungs-, Kontroll- und Korrekturkomponente aus.
+ Die einzelnen Lautleseverfahren unterscheiden sich vor allem
+ darin, wo diese Kontroll- und Korrekturkomponente angesiedelt
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ und wie sie ausgestaltet ist. Bei den Lautlesetandems kontrolliert
+ in der Regel ein Mitschüler (Tutor), ob richtig gelesen wird, und
+ korrigiert die Lesefehler seines Lesepartners. Über längere Zeiten
+ hinweg lesen die beiden dabei im Chor. Ein solches Verfahren wird
+ auch als Peer-Tutoring bezeichnet, weil kompetente Gleichaltrige die
+ Kontroll- und Korrekturfunktion wahrnehmen. Es gibt auch Laut-
+ leseverfahren, bei denen anstelle des Mitschülers ein Erwachsener
+ mit einem Kind übt. Das wiederholende bzw. wiederholte Lautlesen
+ kann – statt im Tandem – auch in der gesamten Klasse stattfinden.
+ Beim Klassenlautlesen liegt es zunächst einmal in der Verantwortung
+ For personal use only.
+
+ der Lehrperson, das korrekte Lesen modellhaft vorzuführen, bevor
+ wiederholt mit der gesamten Klasse und später gegebenenfalls
+ zusätzlich in Dyaden chorisch laut gelesen wird. In John Hatties
+ Metaanalysen ist für das wiederholte Lautlesen eine mittelhohe
+ Effektstärke ES = 0.67 ermittelt worden.5
+ Nicht als Lautleseverfahren im hier verstandenen Sinne gilt
+ die noch immer weit verbreitete Praxis des »Reihumlesens«, wo
+ Schülerinnen und Schüler Abschnitte eines zuvor in aller Regel
+ unbekannten Textes im Unterricht vorlesen müssen. Ein Übungs-
+ effekt kann sich beim Reihumlesen kaum einstellen, weil nicht
+ wiederholt der gleiche Textabschnitt gelesen wird, sondern fort-
+ laufend ein anderer. Und eine Modell- sowie Korrekturfunktion
+ ist in aller Regel auch nicht damit verbunden, wenn ein besonders
+ schwacher Leser mühsam und fehlerhaft einen Textabschnitt vor-
+
+ 5 Die Effektstärke ES ist eine Maßzahl, welche die standardisierte Differenz
+ zwischen zwei Mittelwerten ausdrückt, wobei der eine Mittelwert für die
+ Leistungen in einer Trainingsgruppe steht, die ein bestimmtes Förder-
+ programm erhalten hat, und der andere Mittelwert für die Leistungen in
+ einer Kontrollgruppe, die das Förderprogramm nicht erhalten hat. John
+ Hattie (2014) spricht ab ES > 0.40 von einem bedeutsamen Effekt.
+
+ Förderung der Leseflüssigkeit durch Lautleseverfahren 79
+## S14
+trägt und wenn dabei seine Lesefehler nicht systematisch verbessert
+ werden. Negativ wirkt sich im Übrigen auch die als belastend emp-
+ fundene soziale Situation beim Reihumlesen aus.
+ In der Tradition der amerikanischen Leseforschung wird im
+ Allgemeinen zwischen dem wiederholenden bzw. wiederholten
+ (Repeated Reading) und dem begleitenden bzw. begleiteten (Assisted
+ Reading) Lautlesen unterschieden. In seiner ursprünglichen Form
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ ist das Wiederholende Lautlesen relativ schlicht – um nicht zu sagen
+ monoton – als reine Drill & Practice-Methode konzipiert: Ein ein-
+ facher Text (oder auch eine Liste von Einzelwörtern) wird bis zum
+ Kriterium des Richtiglesens so oft gelesen, bis flüssig gelesen wer-
+ den kann. Ein Mitschüler oder ein Erwachsener üben Kontroll- und
+ Korrekturfunktionen aus. Auch beim Begleitenden Lautlesen kommt
+ das Prinzip der Wiederholung (Übung) zum Einsatz. Entscheidend
+ ist aber, dass beim Begleitenden Lautlesen zusätzlich und zuvörderst
+ auf das Prinzip des Modelllernens gesetzt wird. Ein kompetentes
+ Lesemodell (Tutor) liest gemeinsam mit dem weniger gut lesenden
+ For personal use only.
+
+ Kind. Dabei wird das Modelllernen entweder so realisiert, dass der
+ Tutor bzw. die Lehrperson einen Textabschnitt zunächst modellhaft
+ vorliest und der schwächere Leser (Tutand) anschließend den glei-
+ chen Textabschnitt erneut. Oder der Tutor setzt plötzlich mit dem
+ Lautlesen aus und bittet seinen Tutanden, mit der Lektüre fortzu-
+ fahren. Oft wird das Begleitende Lautlesen auch als Chorisches Laut-
+ lesen konzipiert und bezeichnet.
+ Eine Variante des Begleitenden Lautlesens ist das Paarlesen
+ (Paired Reading), wie es in den Lautlesetandems realisiert wird. In
+ Lautlesetandems wird grundsätzlich synchron (im Chor) gelesen.
+ Die Lehrperson stellt ein Lautlesetandem so zusammen, dass jeweils
+ ein lesestarkes Kind (Tutor) mit einem leseschwächeren Kind ein
+ solches Tandem bildet. Als kompetentes Lesemodell unterstützt
+ der Tutor die Kompetenzentwicklung seines Tutanden. Indem
+ er einen beiden gemeinsam vorliegenden Text – mit dem Finger
+ auf dem Blatt den Fortgang des Leseflusses anzeigend – möglichst
+ angemessen schnell und mit einer angemessenen Betonung vorliest
+ und den Tutanden zum (sozial wenig belastenden) halblauten Mit-
+ lesen auffordert, gewinnt dieser zunehmend an Lesesicherheit. Mehr
+ und mehr wird der Tutand auf diese Weise ermutigt und befähigt,
+
+ 80 Förderung der Leseflüssigkeit
+## S15
+einzelne Textpassagen selbst zu übernehmen. An dieser Stelle ist es
+ die Aufgabe des Tutors, auf mögliche Lesefehler seines Tutanden zu
+ achten und sie zu korrigieren.
+
+ Gut zu wissen: Lese-Meister und Lese-Lehrlinge
+
+ In der lehr-lernpsychologischen Tradition der Kognitiven Meister­lehre
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ bezeichnet man es in Anlehnung an das handwerkliche Meister-
+ Lehrlings-­Verhältnis als Aufstellen eines Lerngerüsts (Scaffolding),
+ wenn unterstützend-modellierende Hilfestellungen beim Erwerb
+ einer Fertigkeit zunächst gewährt und dann schrittweise wieder
+ zurückgenommen werden. Sobald ein Lehrling nämlich in der Lage
+ ist, Teilaufgaben selbstständig zu übernehmen, zieht der erfah­
+ rene Kognitive Meister seine Unterstützung mehr und mehr zurück.
+ Übertragen auf das Begleitende Lautlesen bedeutet dies, dass der
+ Lese-Lehrling nach einer einführenden, stark vom Lese-Meister ange­
+ leiteten Phase zunehmend Eigenverantwortung für das Lautlesen
+ For personal use only.
+
+ übernimmt.
+
+ In unserem Frankfurter Forschungsprojekt haben wir die Methode
+ der Lautlesetandems zur Steigerung der Leseflüssigkeit bei lese-
+ schwachen Hauptschülern der sechsten Jahrgangsstufe eingesetzt.
+ Der jeweils kompetentere Lesepartner wurde dabei als Lese-Trai-
+ ner, der Leseschwächere als Lese-Sportler bezeichnet. Trainer und
+ Sportler haben einen Text vor sich liegen, der für beide gut einseh-
+ bar ist. Auf ein verabredetes Zeichen beginnen sie synchron mit dem
+ halblauten Vorlesen des Textes. Das Mitführen des Fingers dient der
+ Aufmerksamkeitsfokussierung (Abbildung 7).
+ Wesentlich sind nun zwei weitere Routinen. Zum einen die Verbes-
+ serungs- oder Korrektur-Routine, die zum Einsatz kommt, wenn sich
+ der Lese-Sportler verliest – und seinen Lesefehler nicht rasch selbst
+ korrigiert. Der Lese-Trainer deutet dann auf das falsch gelesene Wort,
+ liefert die korrekte Aussprache und erklärt auch die Wortbedeutung,
+ wo dies nötig erscheint. Der Lese-Sportler repetiert zunächst das
+ so korrigierte Wort. Anschließend wird das gemeinsame Lesen am
+ vorangegangenen Satzanfang wieder aufgenommen.
+
+ Förderung der Leseflüssigkeit durch Lautleseverfahren 81
+## S16
+Fördermethode mit Lese-Trainer und Lese-Sportler
+
+ Lese-Trainer und Lese-Sportler fangen auf ein vereinbartes Zeichen hin an,
+ den Text synchron vorzulesen.
+
+ Kein Fehler des Sportlers Fehler des Sportlers
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Erfolgreiche Verbesserung durch
+ Selbstver­besserung den Trainer nach
+ Lob des Trainers innerhalb vier vier Sekunden,
+ Sekunden Neu­beginn am Satz­
+ anfang
+
+ Fühlt sich der Sportler beim Lesen sicher, gibt er dem Trainer ein Zeichen.
+ Trainer lobt und liest mit. Sportler liest alleine vor.
+ For personal use only.
+
+ Kein Fehler des Sportlers Fehler des Sportlers
+
+ Abb. 7: Routine der Lautlesetandems (Rosebrock et al., 2017, S. 98)
+
+ Neben der Korrektur-Routine gibt es die Allein-Lesen-Routine.
+ Anders als die Korrektur-Routine, die einen notwendigen Eingriff des
+ Trainers darstellt, wird sie vom Lese-Sportler selbst und aus eigenen
+ Stücken ausgelöst, und zwar dann, wenn sich dieser nach einer län-
+ geren fehlerlosen Episode hinreichend sicher zum Allein-Lesen fühlt.
+ Um auf die chorische Lesebegleitung zu verzichten, gibt er seinem
+ Trainer ein zuvor verabredetes Signal (z. B. Antippen), fortan nur
+ noch still (leise) mitzulesen. Der Lese-Trainer beschränkt sich nun
+ auf die Überwachungsfunktion und greift erst dann wieder ein, wenn
+ aufgrund eines Lesefehlers die Korrektur-Routine erforderlich wird.
+ Wie schon bei den Vielleseverfahren thematisiert, ist die Auswahl
+ geeigneter Texte von großer Bedeutung. Ausführlich wird dies im
+ Praxisbuch Leseflüssigkeit fördern behandelt (Rosebrock et al., 2017).
+ Dort ist auch im Detail beschrieben, wie die Zusammensetzung der
+ Lese-Tandems zustande kommt und wann man solche Tandems ggf.
+ neu zusammensetzen sollte. Anders als bei den stillen Lesezeiten,
+
+ 82 Förderung der Leseflüssigkeit
+## S17
+wo sich die Schülerinnen und Schüler ihre Übungstexte selbst aus-
+ suchen, wählt hier die Lehrperson die Texte aus. Idealerweise greift
+ man für die Arbeit mit Lautlesetandems auf ein Übungsheft mit Tex-
+ ten unterschiedlicher Schwierigkeit zurück. In der Regel muss jeder
+ Text wenigstens viermal zusammen fehlerfrei gelesen werden, bevor
+ zum nächsten Text vorangeschritten wird. Erst wenn die Lehrperson
+ das fehlerfreie Lesen durch einen Stempel im Übungsheft testiert, ist
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ ein solches Voranschreiten erlaubt.
+
+ Gut zu wissen: Textschwierigkeit
+
+ Damit Kinder flüssiger lesen lernen, sollten die Texte nicht zu leicht
+ und nicht zu schwer sein. Als Texte auf Instruktionsniveau bezeich­
+ net man Texte, die zwar noch nicht flüssig, aber auch nicht über­
+ mäßig stockend, langsam und fehlerhaft gelesen werden. Wie findet
+ man solche Texte, die nicht über-, aber auch nicht unterfordern?
+ Alexandra und Wolfgang Lenhard haben unter http://psychometrica.
+ For personal use only.
+
+ de/lix.html einen sprachoberflächlichen Lesbarkeitsindex (LIX) für
+ Texte deutscher Sprache programmiert und frei zugänglich gemacht,
+ der über die Bestimmung von Satz- und Wortlängen eine rasche
+ Einschätzung der Schwierigkeiten von Texten zulässt. Grob gilt
+ dabei, dass kurze Sätze mit kurzen Wörtern einfacher sind. Der
+ LIX wird online ermittelt, indem der fragliche Text in ein Dialogfeld
+ eingegeben wird. Für diesen Gut-zu-wissen-Text resultiert z. B. bei
+ 173 Wörtern in neun Sätzen ein LIX = 49, der ihn im Bereich mittel­
+ schwieriger Fachliteratur verortet.
+ Einen LIX = 38, also eine deutlich niedrigere Textkomplexität
+ berechnet das Programm für den Gut-zu-wissen-Text auf Seite 64
+ (Lesestrategien allein reichen nicht aus!). Dort waren es mehr als
+ zweimal so viele, aber kürzere Sätze (19), mit insgesamt 238 Wörtern.
+
+ Dass an Lesestrategietrainings erst zu denken ist, wenn bereits flüssig
+ gelesen werden kann, wurde bereits erwähnt. Gerheid Scheerer-Neu-
+ mann (2015) hat darauf hingewiesen, dass gelegentlich schon eine
+ Förderung der Leseflüssigkeit zu voraussetzungsreich sein mag und
+ deshalb einer Ergänzung durch ein Training der alphabetischen Stra-
+
+ Förderung der Leseflüssigkeit durch Lautleseverfahren 83
+## S18
+tegie bedarf. Vor allem, wenn Kinder beim Wortlesen zu schnell
+ »raten«, ist dies ein Hinweis darauf, dass das lautsprachliche
+ Rekodieren noch nicht in einer Weise automatisiert vonstattengeht,
+ wie es eigentlich sein sollte. In diesen Fällen sollten zur Steigerung
+ der Lesegenauigkeit gezielte Übungen zum Wortlesen unter Nut-
+ zung des indirekten Zugangsweges durchgeführt werden. Solche
+ Übungen lassen sich mit der Vermittlung von Strategien zur Silben-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ und Morphemgliederung kombinieren, um eine Nutzung größerer
+ funktionaler Einheiten zu ermöglichen. Auch Blitzwörter-Übungen
+ haben sich in diesem Zusammenhang bewährt ( Kap. 7).
+
+ Wirksamkeit der Lautleseverfahren
+
+ Für den Unterricht in deutschsprachigen Klassenzimmern haben
+ sich vor allem Varianten der Lautlesetandems bewährt, die als
+ Peer-Tutoring angelegt sind. Im Folgenden wird über Befunde aus
+ Forschungsprojekten berichtet, in denen bei Kindern im Grund-
+ For personal use only.
+
+ schulalter oder bei leseschwachen Kindern und Jugendlichen in der
+ Sekundarstufe Lautleseverfahren eingesetzt wurden. In allen Fällen
+ ist der Einsatz der Lautleseverfahren vergleichend evaluiert worden.
+ Elisabeth Kawohl (2015; Schulte & Souvignier, 2013) berichtet
+ für das adaptive Förderprogramm Lese-Sportler, das sowohl auf die
+ Leseflüssigkeit als auch auf das Leseverständnis zielt, von positiven
+ Einflüssen auf die Leseflüssigkeit für Kinder in der dritten und vier-
+ ten Jahrgangsstufe. Das Programm greift für das eigentliche Flüssig-
+ keitstraining (Lese-Sprinter) auf das Prinzip des wiederholenden
+ Lautlesens in Tandems zurück, um die Automatisierung der Wort-
+ erkennung zu erhöhen und den Sichtwortschatz zu mehren. Im
+ Verlauf mehrerer »Rennen« liest ein Kind einen Textabschnitt eine
+ Minute lang laut vor, während sein Tandempartner auf einem eige-
+ nen Blatt leise mitliest und die Lesefehler notiert. Für das zweite,
+ dritte und vierte Rennen werden jeweils die Rollen getauscht, so
+ dass am Ende jedes Kind zweimal laut und zweimal leise gelesen hat.
+ Üblicherweise verbessern sich die Kinder im Verlauf solcher Ren-
+ nen. Das Besondere bei dem Förderprogramm der Lese-Sportler ist
+ eine Kombination aus Lernverlaufsdiagnostik, also einer in kurzen
+ Zeitabständen wiederholten lernbegleitenden Verlaufsmessung der
+
+ 84 Förderung der Leseflüssigkeit
+## S19
+Kompetenzentwicklung, und individueller Förderung. Denn auf der
+ Grundlage diagnostischer Informationen, die im Laufe eines Schul-
+ jahres mehrfach und idealerweise engmaschig eine Aktualisierung
+ erfahren, werden Übungsmaterialien bereitgestellt, die dem jewei-
+ ligen Leistungsniveau der Kinder entsprechen.
+ Bettina Müller, Tobias Richter, Marco Ennemoser und Kolle-
+ gen (Müller et al., 2013) haben ihr Flüssigkeitstraining für Grund-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ schulkinder am Prinzip des begleitenden, chorischen Lautlesens
+ ausgerichtet. Zunächst liest eine kompetente Modellperson (die
+ Lesetrainerin) den Text einmal vor, anschließend wird derselbe Text
+ chorisch mit der gesamten Klasse gelesen und letztendlich noch-
+ mals in einem Lesetandem. Ein solches Tandem setzt sich jeweils
+ aus einem leseschwachen Kind und einem überdurchschnittlich
+ guten Leser zusammen. Positive Effekte sind vor allem für die lese-
+ stärkeren Zweitklässler und für die leseschwächeren Viertklässler zu
+ beobachten. Und in Bezug auf die Entwicklung des Leseverständ-
+ nisses profitieren vor allem diejenigen Kinder, deren Leseflüssigkeit
+ For personal use only.
+
+ sich überdurchschnittlich schnell entwickelt hat. Auf diese Brücken-
+ funktion der Leseflüssigkeit wurde bereits hingewiesen.
+ Jürgen Walter, Sarah Ide und Anna Petersen (2012) haben für
+ ihr elfwöchiges Trainingsprogramm Lautlesetandems in der Grund-
+ schule die Prinzipien des begleitenden und des wiederholenden
+ Lautlesens kombiniert und den Trainingsablauf – wie andere Lese-
+ forscher auch – in eine Sportmetaphorik eingebettet. In einer Reihe
+ von »Geländeläufen« trainiert ein Lesetrainer seinen Lesesportler im
+ Flüssiglesen. Die Kinder arbeiten während der elf Trainingswochen
+ in festen Teams. In jeder Trainingseinheit ermittelt der Lesetrainer
+ zu Beginn die in einer Minute korrekt bzw. fehlerhaft von seinem
+ Lesesportler gelesenen Wörter, sozusagen als Ausgangswert. Neue
+ Texte werden dann anhand zweier Fünf-Minuten-Methoden ein-
+ geübt. Zunächst wird so vorgegangen, dass der Lesetrainer seinen
+ Schützling alleine laut lesen lässt und ihn bei Lesefehlern unter-
+ bricht und korrigiert. Dann wird chorisch laut gelesen. Am Ende
+ einer Trainingseinheit kommt erneut das Eine-Minute-Lesen zum
+ Einsatz. In einer österreichischen Arbeitsgruppe (Klicpera, Rainer
+ & Gelautz, 2005) kam ein ähnliches paarweises Tutoring in Grund-
+ schulklassen zum Einsatz. Es beinhaltete eine Korrekturroutine in
+
+ Wirksamkeit der Lautleseverfahren 85
+## S20
+der bereits beschriebenen Art. In beiden Studien wurden mittlere
+ bis hohe Effektstärken berichtet.
+ In unserem bereits angesprochenen Frankfurter Forschungs-
+ projekt haben wir die oben beschriebenen Lautlesetandems in der
+ Primar- und Sekundarstufe eingesetzt (Gold & Rosebrock, 2017;
+ ­Lauer-Schmaltz, Rosebrock & Gold, 2014; Rosebrock, Rieckmann,
+ Nix & Gold, 2010). Wie die Arbeit in solchen Lautlesetandems von-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ stattengeht und welche Rolle die Korrektur- und die Allein-Lesen-­
+ Routine dabei spielen, wurde bereits geschildert. In der Studie mit
+ Grundschulkindern gab es zwei Vergleichsgruppen, um Aufschluss
+ über das relative Ausmaß der Trainingswirksamkeit zu erhalten: (1)
+ eine »unbehandelte« Kontrollgruppe, die während der Trainings-
+ zeiten regulären Deutschunterricht erhielt und (2) eine »alter-
+ nativ behandelte« Vergleichsgruppe, bei der ebenfalls ein Laut-
+ lesetraining durchgeführt wurde, und zwar nach der Methode des
+ Klassenlautlesens (s. o.). Auch in der Studie mit den leseschwachen
+ Hauptschülern gab es zwei Vergleichsgruppen: (1) wiederum eine
+ For personal use only.
+
+ »unbehandelte« Kontrollgruppe und (2) eine »alternativ behandelte«
+ Vergleichsgruppe, bei der die oben beschriebene Methode der Stillen
+ Lesezeiten zum Einsatz kam. Mehr als 500 Sechstklässler und fast
+ 900 Drittklässler nahmen an den beiden Trainingsstudien teil, die
+ sich einschließlich der notwendigen Kompetenzmessungen jeweils
+ über die Dauer eines ganzen Schuljahres erstreckten.
+ Die Ergebnisse der Frankfurter Studien lassen sich wie folgt
+ zusammenfassen: (1) Bei den leseschwachen Sechstklässlern führt
+ die Methode der Lautlesetandems zu einer substanziellen und nach-
+ haltigen Verbesserung der Leseflüssigkeit und zu einem Transfer-
+ effekt auf das Textverstehen. Beide Effekte sind sowohl im Vergleich
+ mit der unbehandelten Kontrollgruppe als auch im Vergleich mit
+ der Alternativmethode der Stillen Lesezeiten zu verzeichnen. (2) Bei
+ den Drittklässlern ist das Ergebnis weniger eindeutig. Zwar hat sich
+ auch hier die Methode der Lautlesetandems als wirksam erwiesen,
+ die Effektstärke gegenüber dem regulären Deutschunterricht ist
+ allerdings nur gering und kaum größer als die für das Klassen-
+ lautlesen beobachtete. Offenbar, so zeigen eine Reihe ergänzender
+ Analysen, Unterrichtsbeobachtungen sowie Lehrer- und Schüler-
+ befragungen, hat es bei der Trainingskonzeption und -durchführung
+
+ 86 Förderung der Leseflüssigkeit
+## S21
+in den Grundschulen an der erforderlichen Adaptivität gemangelt.
+ Dreißig Prozent der Drittklässler haben zu Protokoll gegeben, dass
+ ihnen das Training zu langweilig gewesen sei und weitere 20 Prozent
+ haben es als zu schwierig bezeichnet. Die einen waren also unter-,
+ die anderen überfordert. Wo für fünf von zehn Trainingsteilnehmern
+ das richtige Anspruchsniveau nicht getroffen wurde, sind nennens-
+ werte Trainingseffekte kaum zu erwarten!
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ Die oft beeindruckende Wirksamkeit von Lautleseverfahren hat
+ wohl damit zu tun, dass das laute Lesen die basalen Leseprozesse
+ sichtbar bzw. hörbar macht. So werden fehlerhaft verlaufende Pro-
+ zesse, die beim stillen Lesen verborgen bleiben, unmittelbar auf-
+ gedeckt. Für die pädagogische Arbeit sind damit die wichtigsten
+ Ansatzpunkte einer direkten Leseförderung benannt: Lesefehler
+ und ein stockender Lesefluss lassen sich gezielt angehen und durch
+ Korrektur, Wiederholung und Übung verbessern. Bei alledem lässt
+ sich die Leseförderung in hohem Maße als individuelle Förderung
+ betreiben, die das unterschiedliche Lerntempo und die unterschied-
+ For personal use only.
+
+ lichen Lernvoraussetzungen der Kinder konsequent berücksichtigt.
+
+ Kombinierte Verfahren
+
+ Es gibt eine Reihe kombinierter Verfahren, in denen sowohl die
+ Leseflüssigkeit als auch – mehr oder weniger explizit – zusätzlich
+ das Textverstehen gefördert werden. Das trifft etwa für die oben
+ bereits behandelten Lese-Sportler zu (Kawohl, 2015) und ebenso für
+ die Geländeläufe der Lautlesetandems in der Grundschule (Walter
+ et al., 2012).
+ Neben dem eigentlichen Flüssigkeitstraining der Lese-Sportler, das
+ unter der Bezeichnung Lese-Sprinter bereits vorgestellt wurde, gibt es
+ in diesem Trainingsprogramm einen zweiten Trainingsbaustein, die
+ Lese-Tandems, zur Förderung des Leseverständnisses. Die Lese-Tan-
+ dems bedienen sich der Methode des reziproken Lesens, auf die im
+ nachfolgenden Kapitel 6 ausführlich eingegangen wird. Hier nur so
+ viel: In Partnerarbeit werden beim reziproken Lesen der Lese-Tan-
+ dems arbeitsteilig und in wechselnden Rollen drei Lesestrategien
+ erlernt und eingeübt: (1) einen Textabschnitt zusammenfassen, (2)
+ Vorhersagen über den Fortgang eines Textes aufstellen und (3) Ver-
+
+ Kombinierte Verfahren 87
+## S22
+ständnisschwierigkeiten klären. Wie die Lese-Sprinter haben sich
+ auch die Lese-Tandems als wirksam erwiesen. Eine Veröffentlichung
+ der Trainingsmaterialien ist derzeit allerdings nicht geplant.
+ Auch die von der Arbeitsgruppe um Tobias Richter und Marco
+ Ennemoser (Müller et al., 2013) entwickelten Trainingsmaterialien
+ enthalten zusätzlich zum Leseflüssigkeits- einen Lesestrategiebaustein.
+ Darüber hinaus haben die Leseforscher einen dritten Trainingsbau-
+Lesen kann man lernen downloaded from www.vr-elibrary.de by Universitätsbibliothek Frankfurt on August, 13 2025
+
+ stein entwickelt, nämlich ein silbenbasiertes Training zur Verbesserung
+ des Wortlesens, also zum Erlernen des alphabetischen Prinzips.
+ Die jeweils 25 Sitzungen umfassenden Fördermaßnahmen werden
+ peer-gestützt und in Kleingruppen mit je zehn Kindern durchgeführt.
+ Alle drei Trainingsbausteine haben sich als wirksam erwiesen. Eine
+ Veröffentlichung der Trainingsmaterialien ist auch hier nicht geplant.
+ Auf weitere kombinierte Verfahren, bei denen der Schwerpunkt der
+ Konzeption auf der Förderung des Textverstehens und nicht bei der
+ Leseflüssigkeit liegt, wird im folgenden Kapitel eingegangen. Wie zu
+ zeigen sein wird, sind für die bewährten Strategietrainings und für die
+ For personal use only.
+
+ bewährten kombinierten Trainingsverfahren oftmals Handbücher oder
+ Handreichungen für den Unterricht publiziert worden. Bei den reinen
+ Lautleseverfahren zur Förderung der Leseflüssigkeit ist dies seltener
+ der Fall: Um sie durchzuführen, bedarf es letztlich »nur« geeigneter
+ Übungstexte und der Kenntnis bzw. des Anwendens der leicht zu ver-
+ mittelnden wiederholenden bzw. begleitenden Lautleseroutine.
+
+ Fazit
+
+ Im fünften Kapitel ist die Förderung der Leseflüssigkeit als dring-
+ liche Aufgabe im Anschluss an den Erstleselehrgang des Anfangs-
+ unterrichts bezeichnet worden. Leseflüssigkeit gilt als Brücke zwi-
+ schen den hierarchieniedrigen Prozessen des Wortlesens und den
+ hierarchiehöheren Prozessen des Textverstehens. Flüssig liest, wer
+ weitgehend fehlerfrei, in hohem Maße automatisiert, hinreichend
+ schnell sowie mit einer angemessenen Segmentierung und aus-
+ drucksvollen Betonung lesen kann. Zur Förderung der Leseflüssigkeit
+ haben sich vor allem Lautleseverfahren bewährt, die auf den Prin-
+ zipien des wiederholenden und des begleitenden Lautlesens fußen.
+
+ 88 Förderung der Leseflüssigkeit

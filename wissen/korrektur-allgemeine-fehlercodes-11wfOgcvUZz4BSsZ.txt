@@ -1,0 +1,45 @@
+# Korrektur – Allgemeine Fehlercodes.pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 11wfOgcvUZz4BSsZjV8MHdp-kSMVnGXV1
+## S1
+Allgemeine Fehlercodes
+
+AB = Arbeitsbereich
+
+APA = APA-Zitierweise
+
+B = Blocksatz
+
+D = Deckblatt
+
+FB = Fachbereich
+
+G = gendern
+
+HL = Hyperlinks
+
+I = Inhalt
+
+K = Kopfzeile
+
+KU = Kursivität
+
+LV = Literaturverzeichnis
+
+LVS = alphabetische Sortierung im Literaturverzeichnis
+
+LZ = Leerzeichenfehler
+
+RG = Rechtschreibung und Grammatik
+
+S = Stil
+
+SK = Sekundärliteratur
+
+Ü = Überschrift
+
+VA = vollständige Angaben
+
+VLT = Vorlesungstitel
+
+Z = Zeilenabstand

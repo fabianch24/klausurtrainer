@@ -1,0 +1,863 @@
+# Standke (2022) – Kinder- und Jugendliteratur.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1dtBIjmpRXK5bdmaoI7cvUuIiWrEbw1Xa
+## S1
+Jan Standke
+
+ Kinder- und Jugendliteratur
+ 8 Kinder- und Jugendliteratur
+ 8.1 Zur Bedeutung von Kinder- und Jugendliteratur im
+ Deutschunterricht und in der Freizeit
+ Im Deutschunterricht hat die gezielt für Kinder und Jugendliche geschriebe-
+ ne bzw. für sie als geeignet erachtete Literatur spätestens seit den 1970er-Jah-
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ ren einen festen Platz (vgl. hierzu bereits Krüger 1963). Die Geschichte der
+ Kinder- und Jugendliteratur (KJL) reicht natürlich wesentlich weiter zurück
+ und lässt sich in ihren Vorläufern bis ins Mittelalter und in die Frühe Neuzeit
+ verfolgen (vgl. Wild 2002; Kümmerling-Meibauer 2012, S. 34–83). Bis ins 20.
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Jahrhundert hinein wurde der KJL für Lern- und Bildungsprozesse im schu-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ lischen Deutschunterricht jedoch keine wesentliche Bedeutung zuerkannt.
+ KJL galt im Vergleich zu den im Unterricht dominierenden Texten des klas-
+ sischen Literaturkanons häufig als ästhetisch anspruchslos und blieb dem
+ Lesen in der Freizeit vorbehalten. Die Erweiterung des Literaturbegriffs und
+ eine verstärkte Ausrichtung auf die Interessen und Bedürfnisse von Schüle-
+ rinnen und Schülern in der zweiten Hälfte des 20. Jahrhunderts, aber auch
+ die qualitative Entwicklung der KJL trugen dann dazu bei, dass kinder- und
+ jugendliterarische Medien verstärkt Eingang in den Deutschunterricht fan-
+ den: Die KJL orientierte sich an anspruchsvollen ästhetischen Erzähl- und
+ Darstellungsweisen, sie öffnete sich für aktuelle Themen und Probleme von
+ Heranwachsenden und in vielen Genres wurden moralische und pädagogi-
+ sche Belehrungen spürbar reduziert.
+ Heutzutage lernen Kinder bereits im elementarpädagogischen Bereich
+ spezifisch kinderliterarische Reime und Lieder kennen und machen erste
+ literarästhetische Erfahrungen. Ihnen werden altersgemäße Märchen und
+ Geschichten vorgelesen, sie betrachten unter Anleitung und später auch zu-
+ nehmend eigenständig Bilderbücher, sie setzen sich spielerisch mit auf KJL
+ bezogenen digitalen Angeboten auseinander (vgl. Knopf 2018) und nehmen
+ kindgerechte Theaterangebote wahr.
+ In der Grundschule erwerben Schülerinnen und Schüler grundlegende
+ Fähigkeiten und Fertigkeiten des Lesens bzw. andere sprachliche Kompe-
+ tenzen und erweitern bereits angeeignete literarische Rezeptionsweisen, in-
+ dem sie sich im Deutschunterricht mit Kindergedichten, -erzählungen oder
+ -romanen, aber auch mit Sachbüchern auseinandersetzen (vgl. Ballis & Bur-
+ kard 2014). In den Bildungsstandards für den Primarbereich ist die Kenntnis
+ wichtiger Autorinnen und Autoren, Werke und Figuren der KJL explizit als
+ Zielstellung des Deutschunterrichts verankert (KMK 2004, S. 12) und auch
+
+ 125
+## S2
+die meisten fachdidaktischen Empfehlungen und Handreichungen für diese
+ Schulform verknüpfen Hinweise zur Kompetenzentwicklung mit Texten und
+ Medien aus dem Gegenstandsbereich der KJL. Durch den Griff in die Klas-
+ senbücherkiste, den Besuch der Schul- oder auch der öffentlichen Bibliothek,
+ Buchvorstellungen im Unterricht oder Begegnungen mit Autorinnen und Au-
+ toren werden Schülerinnen und Schüler zum Mehr- und Weiterlesen moti-
+ viert (vgl. Beiträge in Schulz 2012, S. 184–239). So kommen sie am Beispiel von
+ KJL auch mit wesentlichen Konventionen literaturbezogener Anschlusskom-
+ munikation in Berührung. Die ersten Erfahrungen mit der Lektüre einer um-
+ fangreicheren Ganzschrift werden meist mit erzählenden Texten der Kinder-
+ literatur, Klassikern wie Neuerscheinungen, gesammelt.
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ Auch in der frühen Sekundarstufe I spielt die Kinderliteratur als Ganzschrift
+ (vgl. von Brand 2020, S. 51 f.) noch eine wichtige Rolle, bevor in den folgen-
+ den Klassenstufen dann hauptsächlich Romane der Jugendliteratur (vgl. Rauch
+ 2012) in den Fokus rücken. Mit dem Übergang in die Sekundarstufe II endet die
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Beschäftigung mit der KJL jedoch nicht abrupt, vielmehr treten zunehmend ju-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ gendliterarische Texte, hier vor allem Adoleszenz- bzw. All-Age-Romane (vgl.
+ Gansel 2010, S. 158–200), neben die Titel des literarischen Kanons.
+ Aus der hier skizzierten kontinuierlichen Präsenz der KJL in unterschied-
+ lichen Handlungsfeldern des Deutschunterrichts der verschiedenen Jahr-
+ gangsstufen ergibt sich die Notwendigkeit, kinder- und jugendliterarische
+ Texte in ihrer thematischen, formalen und medialen Vielfalt wahrzunehmen
+ und mit Blick auf ihre Potenziale zur Förderung von Lesekompetenz, Lese-
+ motivation und literarischem Lernen zu reflektieren.
+ Die Bedeutung der KJL resultiert jedoch nicht nur aus ihrer faktischen
+ Verankerung im Deutschunterricht. Sie ist als bevorzugte Freizeitlektüre zu-
+ gleich auch das wichtigste außerschulische literarische Handlungsfeld von
+ Schülerinnen und Schülern und verknüpft somit unterschiedliche Felder li-
+ terarischer Sozialisation (vgl. Wrobel 2019). Vor allem durch ihre mediale
+ Erweiterung in den zurückliegenden Jahrzehnten und die Etablierung von
+ Medienverbünden (vgl. Kurwinkel 2020a) hat sich die KJL zu einem viel-
+ schichtigen Handlungs- und Symbolsystem entwickelt: Literarische Neuer-
+ scheinungen kommen heutzutage nicht mehr nur in Textform auf den Markt,
+ sondern es werden auch andere mediale Formate immer wichtiger, z. B. Film,
+ Hörbuch, digitales Spiel oder Graphic Novel. Durch das Zusammenspiel un-
+ terschiedlicher medialer Formen entstehen inter- oder transmediale Kons-
+ tellationen, die neue ästhetische Wirkungen und Erfahrungen ermöglichen,
+ zugleich aber auch komplexere Fähigkeiten der Wahrnehmung aufseiten der
+ Rezipienten erfordern (vgl. Kruse 2014). Trotz der steigenden Relevanz von
+ Medienverbundsystemen und der fortschreitenden Digitalisierung bleibt das
+ gedruckte Buch ein wichtiges Medium der KJL (vgl. Standke 2020).
+ Als Teil des allgemeinen Literatursystems steht die KJL in quantitativer
+ Hinsicht anderen literarischen Segmenten kaum noch nach. Mit jährlich
+
+ 126
+## S3
+über 8000 Neuerscheinungen bildet die KJL – allen voran das Kinderbuch,
+
+ Kinder- und Jugendliteratur
+ gefolgt vom Bilder- und Jugendbuch – als Teilbereich der Gesamtmenge der
+ jährlich erscheinenden literarischen und pragmatischen Texte hinter der
+ Belletristik die wichtigste Warengruppe des deutschen Buchhandels (vgl.
+ Weidenbach 2021).
+ Mitverantwortlich für diese Entwicklung ist fraglos auch die Tendenz,
+ dass viele Titel, die ursprünglich im Segment für Kinder und Jugendliche er-
+ scheinen, zunehmend auch gern von Leserinnen und Lesern anderer Alters-
+ gruppen rezipiert werden. Allen voran ist hierbei auf den Adoleszenzroman
+ hinzuweisen, der aufgrund seiner Themen und ästhetischen Gestaltung ge-
+ nerationelle Schranken der Leseinteressen überwindet. Gerade mit Blick auf
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ die Entwicklung der KJL in internationaler Perspektive ist festzustellen, dass
+ diese „Altersentgrenzung“ (Blümer 2020, S. 9) bei großen literarischen Erfol-
+ gen der letzten Jahre von entscheidender Bedeutung war (siehe hierzu exem-
+ plarisch die „Harry Potter“-Romane oder die dystopische Reihe „Tribute von
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Panem“ etc.) und zur Herausbildung neuer Genres wie der „New Adult Lite-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ rature“ führte (vgl. Kümmerling-Meibauer 2020, S. 6).
+
+ 8.2 Kinder- und Jugendliteratur: Begriffsbestimmung,
+ Gegenstandsbereich, System
+ Angesichts der großen formalen und thematischen Vielfalt der Texte und Me-
+ dien, die heutzutage als KJL bezeichnet werden, fällt eine präzise Bestimmung
+ des Begriffs sowie eine klare Abgrenzung des Gegenstandsbereichs gegenüber
+ anderen Feldern der Literatur nicht leicht. Seit den 1960er-Jahren wurden ver-
+ schiedene Systematisierungen diskutiert (vgl. Kümmerling-Meibauer 2020,
+ S. 4–6), die jeweils unterschiedliche Aspekte – z. B. Texteigenschaften und
+ -funktionen oder Adressierungen – fokussierten. Noch heute stehen mehrere
+ Begriffsverwendungen nebeneinander, wobei sich vor allem Ewers Vorschlag
+ (2012, S. 13 ff.) durchgesetzt hat, der drei Ebenen unterscheidet: (1) faktische
+ Kinder- und Jugendlektüre – hiermit werden die Texte bezeichnet, die Kinder
+ und Jugendliche tatsächlich lesen, unabhängig davon, ob sie für diese Ziel-
+ gruppe intendiert oder speziell verfasst wurden. (2) intendierte oder inten-
+ tionale KJL – gemeint sind Texte, die für Kinder- und Jugendliche als beson-
+ ders geeignet erachtet werden, auch wenn sie ursprünglich nicht für Kinder
+ verfasst wurden. (3) originäre oder spezifische KJL – hiermit werden die ge-
+ zielt für Kinder- und Jugendliche verfassten Texte bezeichnet. Die Vielfalt der
+ Begriffe verdeutlicht einerseits, dass es sich bei der KJL nicht um eine eigen-
+ ständige Gattung handelt, sondern vielmehr um eine „adressatenspezifische
+ Korpusbezeichnung“ (Preußer 2017b, S. 181). Anderseits zeigt sich, dass die Zu-
+ ordnung von Texten zur KJL von gesellschaftlichen Konventionen geprägt ist
+ und deshalb Wandlungen unterliegt.
+
+ 127
+## S4
+Eine weitere Unterscheidung, die sich im Rahmen der Systematisierung des
+ Gesamtkorpus der KJL durchgesetzt hat, ist die zwischen Kinder- und Ju-
+ gendliteratur. Es besteht weitgehender Konsens, dass Texte, die sich an Le-
+ serinnen und Leser bis zu einem Alter von 12 Jahren richten, der Kinderli-
+ teratur zugerechnet werden. Texte, die ein älteres Lesepublikum bis etwa
+ 18 Jahre ansprechen, gehören hingegen zur Jugendliteratur. Unterhalb die-
+ ser grundsätzlichen adressatenorientierten Trennung lassen sich die ge-
+ nannten Textbereiche nach unterschiedlichen Kriterien (etwa hinsichtlich
+ Form, Funktion, Wirkung, Genrezugehörigkeit etc.) noch weiter differen-
+ zieren (z. B. Erstlese- oder Einstiegsliteratur im Bereich der Kinderliteratur;
+ Adoleszenzliteratur, Young Adult Fiction und New Adult Fiction im Bereich
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ der Jugendliteratur). Die weiter oben bereits angesprochene Tendenz zur All-
+ Age-Literatur führt jedoch dazu, dass adressatenspezifische Abgrenzungen
+ zunehmend verwischen.
+ Neben den hier bereits angesprochenen Ansätzen der Ordnung des brei-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ ten Korpus kinder- und jugendliterarischer Texte und Medien ist auf eine
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Perspektive hinzuweisen, welche die KJL als System in den Blick nimmt und
+ für didaktische Anschlussüberlegungen großes Potenzial aufweist. Ewers
+ (2012, S. 86–90, 135) schlägt vor, die KJL als Symbol- wie auch als Handlungs-
+ system zu begreifen. Betrachtet man KJL als Symbolsystem, so stehen so-
+ wohl die konkreten Texte und Medien sowie die ihnen zugrundeliegenden
+ poetischen und ästhetischen Regeln (z. B. Wissen über Textstrukturen, Stil-
+ mittel usw.) als auch textübergreifendes kulturelles und historisches Wis-
+ sen (Mythen, Motive oder Figuren) im Vordergrund. Kenntnisse in diesen
+ Wissensbereichen sind für das angemessene Lesen und Verstehen erforder-
+ lich und deshalb im Unterricht verankert. Betrachtet man KJL hingegen als
+ Handlungssystem, so geht es um Strukturen und Prozesse der Produktion,
+ Verbreitung bzw. Vermittlung und Rezeption von Texten und Medien. Von
+ Relevanz sind in diesem Zusammenhang Instanzen und Akteure des litera-
+ rischen Betriebs sowie Einrichtungen der professionellen Vermittlung von
+ Literatur, zu denen u. a. die Schule gehört. Aus dieser Doppelperspektive
+ auf das System KJL gehen wichtige Impulse für die Vermittlung von kinder-
+ und jugendliterarischen Texten im gegenwärtigen Unterricht hervor: Die
+ Beschäftigung mit KJL ist nicht nur auf das Lesen und Analysieren von Tex-
+ ten beschränkt, sondern es werden vermehrt auch Autorinnen und Auto-
+ ren, Verlage, Literaturpreise und andere Wertungshandlungen wie Rezensi-
+ onen im Unterricht berücksichtigt (vgl. Brendel-Perpina 2020; 2019). Gerade
+ im Zuge der zunehmenden „medialen Grenzüberschreitungen“ (Kümmer-
+ ling-Meibauer 2020, S. 6) der KJL erweitern veränderte Produktionsbedin-
+ gungen im Handlungssystem das didaktische Spektrum der Umgangsfor-
+ men mit Texten und Medien im Unterricht und erweitern somit auch – etwa
+ hinsichtlich inter- oder transmedialer Lektüren – die Anforderungen an die
+ Rezeptionsfähigkeiten der Leserinnen und Leser.
+
+ 128
+## S5
+8.3 Medien, Funktionen und Formen der KJL
+
+ Kinder- und Jugendliteratur
+ 8.3.1 Medienspezifik
+ Angesichts der fortschreitenden medialen Erweiterung der KJL bietet es sich
+ an, den Gegenstandsbereich zunächst kategorial hinsichtlich seiner media-
+ len Spezifik sowie der damit verbundenen Wahrnehmungsweisen zu diffe-
+ renzieren. Unterschieden werden können folgende mediale Formen der KJL:
+ visuelle, auditive, audio-visuelle sowie Formate, die den sogenannten „neu-
+ en Medien“ zuzuordnen sind (vgl. hierzu auch Dawidowski 2016, S. 264). Da-
+ rüber hinaus spielen vor allem im Bereich der Elementarpädagogik und der
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ frühen Primarstufe im Umgang mit KJL auch andere Wahrnehmungsmoda-
+ litäten wie die Haptik eine Rolle (etwa beim Pop-up-Buch oder bei Fühl- bzw.
+ Streichelbüchern).
+ Zu den visuellen KJL-Medien zählen Printmedien, die entweder aus-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ schließlich Text oder auch Bild-Text-Kombinationen bzw. andere grafische
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Gestaltungsmittel beinhalten können. Die Spannbreite dieser Medienkatego-
+ rie reicht vom Bilderbuch mit variierenden Text-Bild-Anteilen über Kinder-
+ und Jugendromane mit und ohne Illustrationen bis zu Comics oder Graphic
+ Novels. Auditive KJL-Medien sind vor allem in der Freizeit in Form von Kin-
+ derhörspielen, aber auch Hörbüchern von kontinuierlicher Bedeutung. Ge-
+ rade in den letzten Jahren haben die Hörmedien im Deutschunterricht eine
+ deutliche Aufwertung erfahren und kommen in intermedialen Lernarran-
+ gements, aber auch in inklusiven Settings in differenzierender Absicht zum
+ Einsatz (vgl. Müller 2012). Die Attraktivität der Hörmedien wurde durch das
+ sich beständig erweiternde digitale Angebot an Radio, Podcasts und Hörbü-
+ chern für Kinder, das von den großen Streaming-Anbietern wie auch vom öf-
+ fentlichen Rundfunk vorgehalten wird, maßgeblich gesteigert. Audiovisuel-
+ le KJL-Medien umfassen neben animierten und nichtanimierten Filmen und
+ Serien für Kinder- und Jugendliche auch Theateraufführungen, die program-
+ matisch vom klassischen Puppentheater bis zu den mannigfaltigen Kinder-
+ und Jugendtheaterangeboten reichen. Der unpräzise Begriff der „neuen“ KJL-
+ Medien schließlich versammelt Formate wie Apps, Computer-, Handy- und
+ Videospiele, aber auch Hypertexte und symmediale Phänomene wie die tip-
+ toi-Bücher, Tonieboxen, Enhanced E-Books und Augmented-Reality-Erweite-
+ rungen anderer KJL-Medien (vgl. Standke 2020; Knopf 2019).
+ Im Kontext der medientheoretischen Diskussion über Vermittlungs- und
+ Rezeptionsformen der KJL kommt dem Phänomen des Medienverbundes seit
+ Längerem sowohl in der Literatur- und Mediendidaktik (vgl. Josting & Mai-
+ wald 2007) wie auch in der Kinder- und Jugendmedienforschung (vgl. Wein-
+ kauff et al. 2013) besondere Aufmerksamkeit zu. Dass Stoffe der KJL in unter-
+ schiedlichen Medien adaptiert werden, ist kein neues Phänomen (vgl. Josting
+ et al. 2020). Aufgrund der Expansion digitaler Vermittlungs- und Rezeptions-
+
+ 129
+## S6
+möglichkeiten stellen Medienverbundsysteme jedoch gegenwärtig ein höchst
+ relevantes Phänomen in Freizeit und Unterricht dar. Kurwinkel beschreibt
+ den Medienverbund folgendermaßen:
+
+ „Ein Medienverbund ist ein aus Einzelmedien […] bestehendes System, das aus einem
+ originären narrativen Text […] hervorgegangen ist. Die Einzelmedien und der originäre
+ Text stehen in intra- und/oder intermedialen Beziehungen unter- und zueinander. Die-
+ se umfassen auf intramedialer Ebene Phänomene, die nur ein Medium involvieren,
+ und auf intermedialer Ebene Phänomene, die Mediengrenzen überschreiten, wie Medi-
+ enwechsel und intermediale Bezüge.“ (Kurwinkel 2013)
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ Eng mit der medialen Entwicklung der KJL verbunden ist auch das Prinzip
+ der Serialität. War das serielle Erzählen bzw. das Reihenprinzip in der KJL
+ schon lange ein bedeutsames Strukturelement, so hat sich die Relevanz der
+ Serialität durch die anwachsende Beliebtheit von Serien im Bereich der Un-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ terhaltungsmedien für ein älteres Publikum durchaus noch gesteigert (vgl.
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Brendel-Perpina & Kretzschmar 2021; Dettmar 2020). Nicht nur Fernsehseri-
+ en und Hörspielreihen werden teilweise über Jahrzehnte hinweg produziert,
+ sondern auch Buchreihen erfreuen sich großer Beliebtheit und stellen des-
+ halb für Verlage ein wichtiges Segment dar. Im Deutschunterricht wird das
+ serielle Erzählen hinsichtlich der KJL u. a. durch den Umgang mit seriellen
+ Bilderbüchern, Kinder- und Jugendkrimis, verschiedenen Hörmedien oder
+ TV-Serien für Kinder und Jugendliche berücksichtigt (vgl. Anders & Staiger
+ 2016).
+ Neben den primär fiktionalen KJL-Medien machen die pragmatischen
+ Sachmedien im Gesamtangebot für Kinder und Jugendliche einen nicht un-
+ erheblichen Anteil aus (vgl. von Merveldt 2020; Ossowski & Ossowski 2011).
+ Gerade im Bereich der an Kinder adressierten Sachmedien ist die Trennung
+ zwischen fiktionalen und pragmatischen Angeboten nicht immer klar zu zie-
+ hen. Vielmehr setzt sich seit vielen Jahren ein Trend zur Hybridisierung fort,
+ sodass durch Sachmedien durchaus unterschiedliche Lesegratifikationen er-
+ reicht werden können.
+
+ 8.3.2 Didaktische Funktionen von KJL
+ Im Rahmen der Lesesozialisation wie auch der literarischen Sozialisation
+ kommt der KJL im Vergleich zu anderen Medien eine besondere Bedeutung
+ zu (vgl. Plath & Richter 2011; Richter & Hurrelmann 2004). Die KJL ist nicht
+ nur Gegenstand des Deutschunterrichts aller Schulformen und Jahrgangs-
+ stufen, sondern wird von Kindern und Jugendlichen auch im außerunter-
+ richtlichen Bereich rezipiert. KJL ist somit auf den Ebenen der Individua-
+ tion, der Sozialisation und der Enkulturation gleichermaßen relevant (vgl.
+ Abraham et al. 2020, S. 381 f.): Die Texte und andere Medien greifen The-
+
+ 130
+## S7
+men und Problemstellungen aus dem Alltag der Kinder und Jugendlichen
+
+ Kinder- und Jugendliteratur
+ auf, führen relevante Konflikte des Heranwachsens vor, machen mit gesell-
+ schaftlichen Normen und Werten bekannt, ermöglichen vielfältige ästheti-
+ sche Erfahrungen und laden zum symbolischen Probehandeln ein. Zugleich
+ bedienen KJL-Medien die Rezeptionserwartungen und Konsumbedürfnisse
+ ihrer Adressatinnen und Adressaten und prägen diese zugleich. Nicht ver-
+ nachlässigt werden darf in diesem Zusammenhang jedoch, dass gerade aus
+ der Konfrontation freizeitbezogener Leseinteressen mit den Konventionen
+ und Standards des schulischen Umgangs mit KJL Konflikte entstehen kön-
+ nen, die es im Unterricht gezielt zu berücksichtigen gilt (vgl. ebd., S. 382).
+ Über die konkreten Zielsetzungen und Bildungspotenziale der Behand-
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ lung von KJL im Deutschunterricht wird in der Fachdidaktik seit den 1970er-
+ Jahren durchaus kontrovers diskutiert (vgl. Josting 2020). Drei wesentliche
+ didaktische Funktionen der KJL im Unterricht, die heutzutage als weitge-
+ hend akzeptiert gelten können, stellt Cornelia Rosebrock (1997) heraus: Ers-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ tens erfüllt die KJL eine thematische Funktion, d. h., sie liefert Themen oder
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Schlüsselmotive, wie beispielsweise Freundschaft, Krankheit oder Flucht,
+ die im Rahmen des medienbezogenen Handelns im Unterricht häufig mit
+ dem Ziel der Identitätsbildung, des Erwerbs von Weltwissen oder der Er-
+ fahrung von Alterität bearbeitet werden. Zweitens trägt die KJL aufgrund
+ ihrer poetischen Strukturen und medialen Vielfalt zur medienästhetischen
+ Bildung bei. Sie liefert den Anlass zur Entwicklung von Rezeptionskompe-
+ tenzen und schafft damit eine Grundlage zur Teilhabe am literarischen Le-
+ ben. Drittens kommt KJL schulformübergreifend im Kontext von Leseför-
+ derung und Leseanimation zum Einsatz, weshalb sie zu den wichtigsten
+ Gegenständen im Bereich der Förderung der Lesemotivation gehört. In den
+ letzten Jahrzehnten wurden die didaktischen Zielstellungen für den Um-
+ gang mit KJL in den unterschiedlichen Jahrgangsstufen weiter ausdifferen-
+ ziert, wobei sich etwa aus der Sicht von verbreiteten Konzepten des litera-
+ rischen Lernens zeigt, dass „ein grundschulbezogener Literaturunterricht
+ im Grunde keine anderen Ziele als ein Literaturunterricht in der Sekundar-
+ stufe I oder II“ verfolgt (Heins & Jantzen 2019, S. 9). So zielt die Auseinan-
+ dersetzung mit KJL in der Primarstufe etwa darauf ab, die Freude am Le-
+ sen und Texterschließungskompetenz zu fördern, literarische Bildung zu
+ vermitteln, Imagination und Kreativität zu entwickeln, Identitätsfindung
+ und Fremdverstehen zu fördern, die Auseinandersetzung mit anthropologi-
+ schen Grundfragen anzubahnen, aber auch mit Bildungssprache in Kontakt
+ zu kommen und Sprache zu reflektieren (siehe ebd., S. 10; Preußer 2017a,
+ S. 178 ff.). Im weiterführenden Literaturunterricht wird beim Umgang mit
+ KJL unter Erweiterung der Aspekte literarischen Lernens (vgl. Spinner
+ 2020) und des Einbezugs unterschiedlichen Kontextwissens sowie der Be-
+ rücksichtigung komplexerer und thematisch altersentsprechender Texte an
+ die Ziele des Unterrichts der Primarstufe angeknüpft.
+
+ 131
+## S8
+Angesichts heterogener Lerngruppen kommt der Funktion der Förderung
+ von Lesemotivation bzw. basaler Lesekompetenz im Umgang mit KJL bis in
+ die Sek. I hinein eine besondere Bedeutung zu. Diese übergreifende Rele-
+ vanz der Leseförderung sollte jedoch im Umkehrschluss nicht dazu führen,
+ dass andere didaktische Funktionen der KJL aus dem Blick geraten. Im Ge-
+ genteil: Der Umgang mit KJL sollte stets ihre besonderen Darstellungs- und
+ Vermittlungsweisen sowie ihre ästhetische Wirkung berücksichtigen und so
+ von Beginn an auf die Entwicklung literarischer Kompetenzen abzielen.
+
+ 8.3.3 Literarische Formen und Genres der KJL
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ Beinahe alle Genres und Gattungen der allgemeinen Literatur finden sich in
+ der einen oder anderen Form auch im Bereich der KJL wieder: von Detektiv-
+ geschichten über klassische Abenteuernarrationen und Fantasy, Liebesge-
+ schichten und Texte, die Entwicklungsstufen der Kindheit und Adoleszenz
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ in den Blick nehmen, bis hin zu Kinderlyrik und Jugendtheater. Die Auswahl
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ der Genres für den Unterricht ist eng mit dem Alter der Schülerinnen und
+ Schüler, aber auch mit deren Geschlecht verknüpft, was von genderbezoge-
+ nen Strategien und Mechanismen des Buchmarkts sowie von diesbezüglich
+ unreflektierten Auswahlentscheidungen für den Unterricht stark beeinflusst
+ wird (vgl. Böhm 2017; Plath & Richter 2010). Gerade im Bereich serieller Me-
+ dien kommt es immer noch zu einer starken Differenzierung in Jungen- und
+ Mädchenliteratur (vgl. Krah 2016), die hinsichtlich der Textauswahl für den
+ Unterricht zumindest der kritischen Reflektion bedarf.
+ Anders als in der allgemeinen Literatur oft üblich, ist die Genrespezifik in
+ der KJL häufig weniger restriktiv. So kann es beispielsweise in einem Kinder-
+ krimi auf Ebene der Handlung um die prototypische Aufklärung eines Krimi-
+ nalfalls gehen, wobei das übergreifende Sinnangebot des Textes aber auch
+ auf eine Auseinandersetzung mit alterstypischen Entwicklungsaufgaben wie
+ Freundschaft oder Toleranz abzielt, wie z. B. in Andreas Steinhöfels Rico, Os-
+ kar und die Tieferschatten (2008).
+ Zu Beginn der Grundschule kommen Schülerinnen und Schüler im We-
+ sentlichen auf zweierlei Weise mit KJL in Berührung. Eine wichtige Rolle
+ spielt einerseits das Vorlesen von Texten durch die Lehrerinnen und Leh-
+ rer, anderseits kommt es zu ersten eigenen Leseversuchen. Wichtige Genres
+ sind hierbei neben der sich zunehmend ausdifferenzierenden Erstleselitera-
+ tur (vgl. Jentgens 2019) etwa in Form von Fibeln oder Geschichten zunächst
+ vor allem Märchen und andere Formen der intendierten Kinderliteratur, z. B.
+ Balladen und Gedichte, Letztere oft saisonal mit Jahreszeiten oder Festen ver-
+ knüpft. Weiterhin dominieren vor allem visuelle Medienformen wie das Bil-
+ derbuch mit unterschiedlich umfangreichen Text- und Bildanteilen, das aber
+ zumeist vorgelesen bzw. kooperativ erarbeitet wird (Kurwinkel 2020b; Knopf
+ & Abraham 2019). Gerade serielle Formate und andere mediale Formen wie
+
+ 132
+## S9
+audiovisuelle und neue Medien finden bislang erst zögerlich Eingang in den
+
+ Kinder- und Jugendliteratur
+ Unterricht der Grundschule, gleichwohl sie die Rezeptionsgewohnheiten der
+ Schülerinnen und Schüler vermehrt bestimmen und deshalb von der Fachdi-
+ daktik umfänglich reflektiert werden (vgl. Ballis & Burkard, S. 9–44).
+ Jenseits der intendierten nichtspezifischen Kinderliteratur kommen im
+ Deutschunterricht der Grundschule häufig lyrische Texte für Kinder zum Ein-
+ satz, die sehr stark durch Reim und Rhythmus markiert sind (vgl. Steitz-Kal-
+ lenbach 2003; Franz 2020). Neben Nonsensgedichten, Klanggedichten und
+ visuellen Formgedichten kommen auch Texte zum Einsatz, die eine spezi-
+ fische inhaltliche Ausrichtung und klare Adressierung auf Leserinnen und
+ Leser im Grundschulalter aufweisen, wobei gegenwärtig z. B. die lange Zeit
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ stark verbreiteten Tiergedichte um weitere Themenspektren wie Komische
+ Lyrik ergänzt werden (vgl. Lison 2019). Schülerinnen und Schüler erproben
+ an Texten der Kinderlyrik u. a. die genaue Wahrnehmung klanglicher und
+ anderer sprachlicher Strukturen und konkretisieren ihre Wahrnehmungen
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ durch produktive Verfahren wie etwa das Malen von Bildern oder das Ver-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ fassen von Paralleltexten. Schließlich sollte die Auseinandersetzung mit Kin-
+ derlyrik auch dazu führen, dass eine erste Annäherung an die Symbolik und
+ andere Formen der lyrischen Bildlichkeit, etwa durch literarische Gesprä-
+ che, erfolgt.
+ Der Kinderroman gehört nach dem Anfangsunterricht zu den wichtigen
+ literarischen Gegenständen der Primarstufe. Das Angebot an für den Unter-
+ richt verfügbaren Romanen ist überaus breit und weist ein großes Spektrum
+ erzählerischer Gestaltungsformen und Themen auf (vgl. Spinner & Standke
+ 2016). Neben einem großen Korpus an Klassikern (vgl. Hurrelmann 1995), die
+ generationsübergreifend in der Schule gelesen werden, lassen sich in den
+ letzten Jahren auch einige mehr oder weniger stabile Trends erkennen. Zu
+ konstatieren ist zunächst, dass die hinlänglich etablierten Genres und The-
+ men wie die Fantasy und das problemorientierte realistische Erzählen dabei
+ den literarischen Betrieb und die Behandlung im Unterricht gleichermaßen
+ prägen, was auch durch das außerschulische Rezeptionsverhalten der Lesen-
+ den abgebildet wird. Gerade in der Primarstufe verändern sich die Leseinter-
+ essen und Vorlieben der Schülerinnen und Schüler aber auch schnell. Empi-
+ rische Studien weisen darauf hin, dass die Textpräferenzen der Lehrerinnen
+ und Lehrer und jene der Schülerinnen und Schüler recht häufig divergieren,
+ sodass der regelmäßige Austausch über aktuelle Leseinteressen und der Ein-
+ bezug der Schülerinnen und Schüler für die Förderung von Lesemotivation
+ wichtig sind (vgl. Richter & Hurrelmann 1998). In den fortgeschrittenen Jahr-
+ gängen der Primarstufe stehen vermehrt problemorientierte Kinderroma-
+ ne im Mittelpunkt des Unterrichts, die nicht selten auch fächerübergreifend
+ besprochen werden. Im Fokus solcher Romane stehen vielfach reale Ent-
+ wicklungsherausforderungen aus der Lebenswelt von Kindern, die im Unter-
+ richt Anlass zu Gesprächen bieten. Auch in jüngster Zeit öffnet sich der Kin-
+
+ 133
+## S10
+derroman aktuellen gesellschaftlichen Themen und Entwicklungen, sodass
+ sich viele Titel jüngeren Datums z. B. mit Migration oder sexueller und ge-
+ schlechtlicher Vielfalt beschäftigen oder Aspekte von Mehrsprachigkeit auf-
+ greifen (vgl. Gawlitzek & Kümmerling-Meibauer 2013). Dies gilt neben dem
+ Kinderroman auch für das Bilderbuch, das freilich zuerst als eigenständig,
+ zunehmend ästhetisch komplexes Medium zu verstehen ist, aber auch im
+ Rahmen der Annäherung an komplexere narrative Formen von Bedeutung
+ ist (vgl. Kurwinkel 2020b). Im Unterricht kommen Kinderromane in der Pri-
+ marstufe häufig mit dem Ziel der Leseförderung (z. B. durch Vielleseverfah-
+ ren) zum Einsatz. Begleitet wird die Lektüre von Kinderromanen aber auch
+ durch Aufgaben, z. B. im Rahmen von Lesetagebüchern, die eine analytische
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ und produktive Auseinandersetzung mit literarischen Texten ermöglichen.
+ Beliebt sind ebenfalls weiterführende Ansätze der Leseanimation, die Lite-
+ ratur durch Besuche von Bibliotheken, Lesenächte oder Autorenbegegnun-
+ gen vielfältig erfahrbar machen.
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Die oben bereits angesprochenen Medienverbundphänomene sind in der
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Primarstufe von besonderer Bedeutung. In der Regel wird die Beschäftigung
+ mit einem Kinderroman von der Darbietung anderer Medien wie Bild, Hör-
+ spiel oder Film begleitet. Zuerst ist hierbei an erfolgreiche Medienerweite-
+ rungen literarischer Texte zu denken, wie Theater- und Musicaladaptionen
+ oder Remakes kinderfilmischer und -literarischer Klassiker, die oft generati-
+ onenübergreifend mehrfachadressiert sind. Mittlerweile hat die Fachdidak-
+ tik spezifische Lernangebote zum Umgang mit Medienverbünden entwickelt.
+ So macht z. B. die Methode der „intermedialen Lektüre […] kinderliterarische
+ Medienverbünde zum Lerngegenstand im (Literatur-)Unterricht und setzt für
+ die Herausforderung literarischen und medienästhetischen Lernens auf eine
+ eng verbundene Darbietung und Rezeption der verschiedenen medialen Prä-
+ sentationsformen einer kinderliterarischen Geschichte“ (Kruse 2020, S. 408).
+ Eine besondere Relevanz hat die Beschäftigung mit KJL im Deutschunterricht
+ der Primarstufe hinsichtlich des Umgangs mit ganz unterschiedlichen Facet-
+ ten von Heterogenität und Inklusion erlangt (vgl. Pompe 2015; Naugk et al.
+ 2016). Texte und Medien der KJL greifen Phänomene wie Behinderung, sozia-
+ le Ungleichheit, geschlechtliche Diversität oder Interkulturalität (siehe Sche-
+ rer & Vach 2019) kindgerecht auf und ermöglichen so die Verknüpfung inhalt-
+ licher Auseinandersetzung mit literarischem Kompetenzerwerb (vgl. Frickel
+ et al. 2020). Zugleich erlaubt KJL einen individualisierenden und differenzie-
+ renden Unterricht, indem z. B. die spezifischen Strukturen und Vermittlungs-
+ angebote von Bilderbüchern oder illustrierten Kinderromanen auch unter
+ Einbezug digitaler Formate (z. B. Apps) für ein gemeinsames Lernen im in-
+ klusiven Unterricht genutzt werden (vgl. z. B. Ritter 2017; Knopf 2018b).
+ Komplexere Texte des Genres Kinderroman kommen auch im Übergang
+ zur Sekundarstufe I noch vor. Die mit ihrer Behandlung im Unterricht ver-
+ bundenen Zielstellungen erweitern sich aber. Neben der nach wie vor rele-
+
+ 134
+## S11
+vanten Leseförderung treten nun mehr und mehr analytische Perspektiven
+
+ Kinder- und Jugendliteratur
+ auf Texte und Medien in den Vordergrund, die sowohl an den curricularen
+ Kompetenzbeschreibungen als auch an Aspekten des literarischen Lernens
+ (Spinner 2020) orientiert sind. Gerade im Zusammenhang mit der Entwick-
+ lung literarischer Kompetenzen, wie etwa Spinner sie vorschlägt, wird oft-
+ mals auf Ansätze des handlungs- und produktionsorientierten Umgangs mit
+ Texten und Medien zurückgegriffen (siehe Spinner 2013). Diese Verfahren
+ erweisen sich besonders dann als ergiebig für das literarische Lernen, wenn
+ Schülerinnen und Schüler auf zunehmend komplexe Handlungszusammen-
+ hänge und Figuren treffen, wie sie für den Jugendroman typisch sind.
+ Die Bezeichnung Jugendroman ist als Oberbegriff für eine ganze Vielfalt
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ von Formen und Subgenres zu verstehen (vgl. Rauch 2012). Eine Möglich-
+ keit, das große Feld der Jugendliteratur zu ordnen, ist der Bezug auf zwei we-
+ sentliche Modelle jugendliterarischen Erzählens, deren klare Trennung in
+ den letzten Jahrzehnten aber zunehmend verwischt (vgl. Weinkauff & Gla-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ senapp 2018, S. 132 f.). Auf der einen Seite stehen die Texte, die sich dem
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Abenteuermodell zuordnen lassen. In solchen Texten stellen sich jugendli-
+ che Protagonistinnen und (häufiger vorkommende) Protagonisten einer Be-
+ währungsaufgabe, bleiben dabei jedoch ohne tiefergehende psychologische
+ Zeichnung. Dem Abenteuermodell gegenüber steht das Adoleszenzmodell ju-
+ gendliterarischen Erzählens, dessen Protagonistinnen und Protagonisten als
+ Individuen am Übergang von Kindheit und Erwachsenenalter gezeigt wer-
+ den. Im Mittelpunkt der Adoleszenzromane (vgl. Gansel 2010, S. 158–200)
+ stehen meist alterstypische und nicht selten krisenhafte Entwicklungsaufga-
+ ben, die erzählerisch mit Innensicht und Fokussierung auf psychologische
+ Konflikte gekoppelt sind (vgl. Preußer 2017b, S. 182). Die traditionelle Unter-
+ scheidungstrias in klassische, moderne und postmoderne Adoleszenzroma-
+ ne erscheint immer noch sinnvoll, wenngleich diese Differenzierung nur zur
+ oberflächlichen Unterscheidung geeignet ist. Kaulen (1999, S. 327 f.) identifi-
+ ziert vier Merkmale für Adoleszenzliteratur: So schildern Adoleszenzromane
+ einen Abschnitt der Adoleszenzphase eines oder mehrerer Jugendlicher (1),
+ eine problematische Identitäts- und Sinnsuche, die durch Krisen- oder Ini-
+ tiationsphasen geprägt ist (2). Der Prozess der Ichfindung hat keine eindeu-
+ tige oder positive Lösung, auch den Leserinnen und Lesern wird keine Lö-
+ sung oder Handlungsanweisung angeboten (3) und die Figuren sind in sich
+ widersprüchlich oder komplex, wobei hier das Innenleben oft erzählerisch
+ vermittelt wird (4) (siehe hierzu auch Josting & Dreier 2013, S. 79). Die ju-
+ gendliterarischen Erzählmodelle haben sich in den letzten Jahren zu hybri-
+ den Varianten ausgeformt, wobei sich besonders die Fantasy und das Genre
+ der Dystopie (vgl. Rank 2014), hier z. B. mit Bezug auf Klima- und Umwelt-
+ themen, großer Beliebtheit erfreuen, wenngleich hier auch gesellschaftliche
+ Entwicklungen wie Überwachung und Faschismus eine reiche Tradition ha-
+ ben. Eine ganze Vielzahl medialer Adaptionen dystopischer Stoffe in Filmen,
+
+ 135
+## S12
+TV-Serien oder digitalen Spielen, die zumeist identifikationsstarke Protago-
+ nistinnen und Protagonisten präsentieren und von den Schülerinnen und
+ Schülern in der Freizeit rezipiert werden, lassen das Genre für medienüber-
+ greifendes Lernen besonders geeignet erscheinen. In der realistisch erzäh-
+ lenden Jugendliteratur finden sich in den zurückliegenden Jahren sowohl
+ typische Sozialisationsthemen wie Liebe, Freundschaft und generationelle
+ Konflikte als auch Einflüsse aktueller gesellschaftlicher Diskurse über Krank-
+ heit, sexuelle Diversität oder Interkulturalität sowie historische Figuren und
+ Ereignisse. Ein etabliertes Erzählmuster, das in vielen aktuellen Titeln auf-
+ gegriffen wird, ist der Road-Trip, der z. B. mit den Themen des Ausbrechens
+ und Ausreißens kindlicher und jugendlicher Protagonisten verbunden wird
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ (vgl. Bernhardt 2021).
+ Die Grenze zwischen pragmatischer und fiktionaler Literatur verschwimmt
+ bei den neuerdings einflussreicheren Aufklärungscomics: Oft deutlich per-
+ sönlich perspektiviert, werden neuere wissenschaftliche Erkenntnisse gera-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ de in Bezug auf Körperlichkeit und (oft vor allem weibliche) Anatomie ver-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ mittelt, wobei sexuelle Selbstbestimmung und ein positiver Zugang zum
+ eigenen Körper im Zentrum stehen. Über diese thematische Fokussierung
+ hinaus kommen grafische Erzählformen wie die Graphic Novel, Manga oder
+ Comic bislang nur am Rande im Unterricht der Sekundarstufen I und II vor,
+ gleichwohl sie in der Jugendliteraturforschung immer größere Aufmerksam-
+ keit finden (vgl. Giesa 2020).
+ Im Deutschunterricht bieten sich ganz unterschiedliche Umgangsweisen
+ mit der Jugendliteratur an:
+
+ „Der Einsatz von Jugendliteratur ermöglicht es, Themen in den Unterricht einzubringen,
+ die der Lebenswelt der Schülerinnen und Schüler entsprechen und sich daher grund-
+ sätzlich motivierend auf des Leseverhalten auswirken können. Gleichzeitig bietet – ins-
+ besondere aktuelle – Jugendliteratur vielfältige Erzähl- und Darstellungsformen, die
+ den Umgang mit komplexen literarischen Texten befördern und insofern literarisches
+ Lernen und einen Zuwachs an Lesekompetenz ermöglichen.“ (Preußer 2017b, S. 183)
+
+ Dabei gilt wie schon beim Kinderroman, dass Schülerinnen und Schüler
+ angesichts divergierender Leseinteressen und eines ständig wachsenden
+ Medienangebotes an der Textauswahl beteiligt werden sollten. Die TAMo-
+ Li-Studie (siehe Siebenhüner et al. 2019) konnte zeigen, dass die von Lehre-
+ rinnen und Lehrern getroffene Textauswahl die Interessen der Schülerin-
+ nen und Schüler häufig verfehlt, auch wenn Adressatinnen und Adressaten
+ durchaus zwischen Freizeit- und Schullektüre unterscheiden. Eine Mög-
+ lichkeit zur Partizipation bietet z. B. die gemeinsame Sichtung der Nomi-
+ nierungslisten des Deutschen Jugendliteraturpreises in der Sparte Jugend-
+ buch oder die Auswertung von Rezensionen zu aktuellen Neuerscheinungen
+ (vgl. Brendel-Perpina 2019). Neben der themenorientierten bzw. analyti-
+
+ 136
+## S13
+schen Erarbeitung von Texten, die mittelfristig auf den Erwerb von prü-
+
+ Kinder- und Jugendliteratur
+ fungsrelevanten Kompetenzen des Interpretierens perspektiviert werden
+ sollten, bieten sich auch in den Sekundarstufen I und II verschiedene An-
+ sätze handlungs- und produktionsorientierter Verfahren an (vgl. von Brand
+ 2018, S. 125 f.), die sich mit Aspekten des literarischen Lernens und Kompe-
+ tenzerwerbs verknüpfen lassen.
+ Wie auch die Kinderliteratur ist die Jugendliteratur in einen komplexen
+ Medienverbund integriert (Filme, TV-Serien, Hörmedien, digitale Spiele, Co-
+ mics usw.), der im Deutschunterricht unbedingt einbezogen werden sollte,
+ um die Rezeptionsgewohnheiten der Schülerinnen und Schüler zu berück-
+ sichtigen. Zudem bieten sich aufgrund der großen medialen Vielfalt zahl-
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ reiche Chancen zur Förderung medienästhetischer Kompetenzen sowie zur
+ Entwicklung von Medienbildung. In diesem Zusammenhang ist auch auf
+ filmdidaktische Überlegungen hinzuweisen, die eine intensivere Auseinan-
+ dersetzung mit dem Jugendfilm im Deutschunterricht fordern (Kurwinkel &
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Schmerheim 2020).
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Weniger stark im Fokus als der Jugendroman stehen im Deutschunter-
+ richt der Sekundarstufen I und II andere Genres der Jugendliteratur. Ju-
+ gendlyrik im engeren Sinne ist auf dem aktuellen Literaturmarkt kaum zu
+ haben. Das bedeutet jedoch nicht, dass die Auseinandersetzung mit alters-
+ typischen lyrischen Formen ausbleiben muss. Herangezogen werden in
+ diesem Zusammenhang z. B. Song- oder Raptexte, die mit oder ohne mu-
+ sikalische Rahmung als ( jugend-)lyrische Texte besprochen werden. Auch
+ werden Poetry-Slam-Formate immer öfter im Unterricht aufgegriffen (vgl.
+ Anders 2013).
+ Obwohl schon seit Längerem zahlreiche dramen- und theaterdidaktische
+ Materialien und Kommentare zu Gegenwartsstücken für den Deutschunter-
+ richt zur Verfügung stehen (vgl. Paule 2018; Standke 2021), ist das Jugend-
+ theater als Gegenstand des Deutschunterrichts nach wie vor kaum etabliert.
+
+ Literaturverzeichnis
+ Abraham, U.; Kepser, M.; Ritter, A. & Ritter, M. (2020): Kinder- und Jugendliteratur im Unter-
+ richt des Elementarbereichs sowie des Sekundarbereichs. In: T. Kurwinkel & P. Schmer-
+ heim (Hrsg.): Handbuch Kinder- und Jugendliteratur. Berlin, S. 381–399.
+ Anders, P. (2013): Lyrische Texte im Deutschunterricht: Grundlagen, Methoden, multimedia-
+ le Praxisvorschläge Taschenbuch. Seelze.
+ Anders, P. & Staiger, M. (Hrsg.) (2016): Serialität in Literatur und Medien. Bd. 1: Theorie und
+ Didaktik. Baltmannsweiler.
+ Ballis, A. & Burkard, M. (2014): Kinderliteratur im Medienzeitalter. Grundlagen und Perspek-
+ tiven für den Unterricht in der Grundschule. Berlin.
+ Bernhardt, S. (Hrsg.) (2021): „Ausreißen“ in der aktuellen Kinder- und Jugendliteratur. Analy-
+ sen und didaktische Perspektiven. Baltmannsweiler.
+ Blümer, A.: Crossover-Literatur. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch Kin-
+ der- und Jugendliteratur, Berlin, S. 9–13.
+
+ 137
+## S14
+Böhm, K. (2017): Archaisierung und Pinkifizierung. Mythen von Männlichkeit und Weiblich-
+ keit in der Kinder- und Jugendliteratur. Bielefeld.
+ Brendel-Perpina, I. & Kretzschmar, A. (Hrsg.) (2021): Serialität in der Kinder- und Jugendlite-
+ ratur: Fachwissenschaftliche und fachdidaktische Perspektiven, Baltmannsweiler.
+ Brendel-Perpina, I. (2019): Literarische Wertung als kulturelle Praxis: Kritik, Urteilsbildung
+ und die digitalen Medien im Deutschunterricht. Bamberg.
+ Brendel-Perpina, I. (2020): Autorenbegegnungen. In: T. Kurwinkel & P. Schmerheim (Hrsg.):
+ Handbuch Kinder- und Jugendliteratur. Berlin, S. 412–414.
+ Dawidowski, C. (2016): Literaturdidaktik Deutsch. Eine Einführung. Paderborn.
+ Dettmar, U. (2020): Serielles Erzählen. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch
+ Kinder- und Jugendliteratur, Berlin, S. 137–144.
+ Ewers, H.-H. (2012): Literatur für Kinder und Jugendliche. Eine Einführung in Grundbegriffe
+ der Kinder- und Jugendliteraturforschung. Paderborn.
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ Kurz, F. (2020): Lyrische Texte. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch Kinder-
+ und Jugendliteratur, Berlin, S. 177–182.
+ Frickel, D. A.; von Glasenapp, G.; Kagelmann, A. & Seidler, A. (Hrsg.) (2020): Kinder- und Ju-
+ gendmedien und Inklusion. Analytische und didaktische Perspektiven. Berlin.
+ Gabriela, P. (2018): Dramatische Texte für Kinder und Jugendliche. In: B. Bannasch &
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ E. Matthes (Hrsg.): Kinder- und Jugendliteratur. Historische, erzähl- und medientheoreti-
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ sche, pädagogische und therapeutische Perspektiven. Münster, S.  201–216.
+ Gansel, C. (2010): Moderne Kinder- und Jugendliteratur-Vorschläge für einen kompetenzori-
+ entierten Unterricht. Berlin.
+ Gawlitzek, I. & Kümmerling-Meibauer (Hrsg.) 2013: Mehrsprachigkeit und Kinderliteratur.
+ Freiburg im Breisgau.
+ Giesa, F. (2020): Comic, Manga und Graphic Novel. In: T. Kurwinkel & P. Schmerheim (Hrsg.):
+ Handbuch Kinder- und Jugendliteratur, Berlin, S. 220–229.
+ Heins, J. & Jantzen, C. (2019): Einleitung. In: Dies. (Hrsg.): Kinderliteratur unterrichten. Viel-
+ fältige Perspektiven auf den Literaturunterricht der Grundschule. München, S. 7–24.
+ Hurrelmann, B. (Hrsg.) (1995): Klassiker der Kinder- und Jugendliteratur. München.
+ Jentgens, S. (2019): Von der allmählichen Emanzipation einer verachteten Buchform. Das
+ Erstlesebuch. In: kjl&m 19.4., S. 3–10.
+ Josting, P.; Illies, M. A.; Preis, M. & Weber, A. (Hrsg.) 2020: Deutschsprachige Kinder- und Ju-
+ gendliteratur im Medienverbund 1900–1945. Stuttgart.
+ Josting, P. (2020): Geschichte der Didaktik der Kinder- und Jugendliteratur. In: T. Kurwinkel &
+ P. Schmerheim (Hrsg.): Handbuch Kinder- und Jugendliteratur. Berlin, S. 400–404.
+ Josting, P. & Dreier, R. (2013): Kinder- und Jugendliteratur im Literaturunterricht. In: V. Fre-
+ derking, A. Krommer & C. Meier (Hrsg.): Taschenbuch des Deutschunterrichts. Bd. 2: Lite-
+ ratur- und Mediendidaktik. Baltmannsweiler, S. 73–101.
+ Josting, P. & Maiwald, K. (Hrsg.) (2007): Kinder- und Jugendliteratur im Medienverbund.
+ Grundlagen, Beispiele und Ansätze für den Deutschunterricht. München.
+ Kaulen, H. (1999): Fun, Coolness und Spaßkultur? Adoleszenzromane der 90er-Jahre zwi-
+ schen Tradition und Postmoderne. In: Deutschunterricht 52, S. 325–336.
+ Ständige Konferenz der Kultusminister (Hrsg.) (2004): Bildungsstandards im Fach
+ Deutsch für den Primarbereich. In: https://www.kmk.org/fileadmin/veroeffentlichun-
+ gen_beschluesse/2004/2004_10_15-Bildungsstandards-Deutsch-Primar.pdf, S. 12 (Zugriff:
+ 05.06.2021).
+ Knopf, Julia (2018a): Wischen mit Fiete, Milli und Anna. Wie Bilderbuch-Apps literarisches
+ Lernen unterstützen. In: MeineKita 2, S. 24–27.
+ Knopf, J. (2018b): Bilderbuch-Apps im Kindergarten und in der Primarstufe. Potential für das
+ literarische Lernen?! In: S. Ladel, J. Knopf & A. Weinberger (Hrsg.): Digitalisierung und Bil-
+ dung. Berlin, S. 23–38.
+
+ 138
+## S15
+Knopf, J. (2019): Augmented Reality im Literaturunterricht der Primarstufe. In: A.-R. Meyer
+
+ Kinder- und Jugendliteratur
+ (Hrsg.): Internet – Literatur – Twitteratur: Erzählen und Lesen im Medienzeitalter. Perspek-
+ tiven für Forschung und Unterricht. Berlin, S. 127–141.
+ Knopf, J. & Abraham, U. (Hrsg.) (2019): Bilderbücher: Band 1. Theorie (Deutschdidaktik für
+ die Primarstufe). Baltmannsweiler.
+ Krah, Hans (2016): Gender, Kinder- und Jugendliteratur und analytischer Praxis. Grundla-
+ gen und Methodik. In: K. Müller, J.-O. Decker, H. Krah & A. Schilcher (Hrsg.): Genderkom-
+ petenz mit Kinder- und Jugendliteratur entwickeln. Grundlagen, Analysen, Modelle. Balt-
+ mannsweiler, S. 45–64.
+ Kruse, I. (2014): Brauchen wir eine Medienverbunddidaktik? Zur Funktion kinderliterari-
+ scher Medienverbünde im Literaturunterricht der Primar- und frühen Sekundarstufe. In:
+ Leseräume. Zeitschrift für Literalität in Schule und Forschung 1. In: http://xn-leserume-4za.
+ de/wp-content/uploads/2015/10/lr-2014-1-kruse.pdf (Zugriff: 05.06.2021)
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ Kruse, I. (2020): Intermediale Lektüre. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch
+ Kinder- und Jugendliteratur. Berlin, S. 408–411.
+ Krüger, A. (1963): Kinder- und Jugendbücher als Klassenlektüre. Analysen und Schulversu-
+ che. Ein Beitrag zur Reform des Leseunterrichts. Berlin.
+ Kümmerling-Meibauer, B. (2012): Kinder- und Jugendliteratur. Eine Einführung. Darmstadt.
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ Kümmerling-Meibauer, B. (2020): Begriffsdefinitionen. In: T. Kurwinkel & P. Schmerheim
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ (Hrsg.): Handbuch Kinder- und Jugendliteratur. Berlin, S. 3–8.
+ Kurwinkel, T. (2013): Medienverbund. In: http://www.kinderundjugendmedien.de/index.php/
+ begriffe-und-termini/661-medienverbund (Zugriff: 05.06.2021).
+ Kurwinkel, T. (2020a): Medien- und Produktverbund. In: T. Kurwinkel & P. Schmerheim
+ (Hrsg.): Handbuch Kinder- und Jugendliteratur. Berlin, S. 14–19.
+ Kurwinkel, T. (2020b): Bilderbuch. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch Kin-
+ der- und Jugendliteratur. Berlin, S. 201–219.
+ Kurwinkel, T. & Schmerheim, P. (2020): Film. In: T. Kurwinkel & P. Schmerheim (Hrsg.):
+ Handbuch Kinder- und Jugendliteratur. Berlin, S. 230–245.
+ Lison, I. (2019): „Gereimt, geschüttelt, gerührt“. Sprachspielereien und Wortwitz in der Kin-
+ derliteratur und -lyrik. In: JuLit 3, S. 26–32.
+ Merveldt, N. von (2020): Sachbuch. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Handbuch Kin-
+ der- und Jugendliteratur. Berlin, S. 189–200.
+ Müller, K. (2012): Hörtexte im Deutschunterricht. Poetische Texte hören und sprechen. Seelze.
+ Naugk, N.; Ritter, A.; Ritter, M. & Zielinski, S. (2016): Deutschunterricht in der inklusiven
+ Grundschule: Perspektiven und Beispiele. Weinheim.
+ Ossowski, E. & Ossowski, H. (2011): Sachbücher für Kinder und Jugendliche. In: G. Lange
+ (Hrsg.): Kinder- und Jugendliteratur der Gegenwart. Grundlagen, Gattungen, Medien, Le-
+ sesozialisation und Didaktik. Baltmannsweiler, S. 364–390.
+ Paule, G. (2018): Dramatische Texte für Kinder und Jugendliche. Türöffner ins Theater? In:
+ B. Bannasch & E. Matthes (Hrsg.): Kinder- und Jugendliteratur. Historische, erzähl- und
+ medientheoretische, pädagogische und therapeutische Perspektiven. Münster, S. 201–216.
+ Plath, M. & Richter, K. (Hrsg.) (2010): Literatur fur Jungen – Literatur fur Mädchen. Wege zur
+ Lesemotivation in der Schule. Baltmannsweiler.
+ Plath, M. & Richter, Karin (2011): Literarische Sozialisation in der mediatisierten Kindheit.
+ Ergebnisse neuer empirischer Untersuchungen. In: G. Lange (Hrsg.): Kinder- und Jugend-
+ literatur der Gegenwart. Grundlagen, Gattungen, Medien, Lesesozialisation und Didaktik.
+ Baltmannsweiler, S. 485–507.
+ Pompe, A. (Hrsg.) (2015): Deutsch inklusiv. Gemeinsam lernen in der Grundschule. Balt-
+ mannsweiler.
+ Preußer, U. (2017a): Kinderliteratur. In: J. Baurmann, C. Kammler & Astrid Müller (Hrsg.):
+ Handbuch für den Deutschunterricht. Seelze, S. 177–180.
+
+ 139
+## S16
+Preußer, U. (2017b): Jugendliteratur. In: J. Baurmann, C. Kammler & A. Müller (Hrsg.):
+ Handbuch für den Deutschunterricht. Theorie und Praxis des Lehrens und Lernens. Seel-
+ ze, S. 181–184.
+ Rank, B. (2014): Z. B. die jugendliterarische Dystopie. Über die Notwendigkeit eines Pers-
+ pektivenwechsels bei der Analyse eines aktuell erfolgreichen Genres. In: Leseräume. Zeit-
+ schrift für Literalität in Schule und Forschung 1. In: http://xn-leserume-4za.de/wp-content/
+ uploads/2015/10/lr-2014-1-rank.pdf (Zugriff: 05.06.2021).
+ Rauch, M. (2012): Jugendliteratur der Gegenwart: Grundlagen, Methoden, Unterrichtsvor-
+ schläge. Seelze-Velber.
+ Richter, K. & Hurrelmann, B. (Hrsg.) (2004): Kinderliteratur im Unterricht: Theorien und Mo-
+ delle zur Kinder- und Jugendliteratur im pädagogisch-didaktischen Kontext. Weinheim.
+ Ritter, M. (2017): Sprache von Format – Gerüste für vielfältiges Lernen. Literarische Baumus-
+ ter als Strukturierungshilfe für den inklusiven Deutschunterricht. In: J. Standke (Hrsg): Ge-
+ wurde mit IP-Adresse 134.095.007.150 aus dem Netz der UB Köln am September 5, 2023 um 06:11:03 (UTC) heruntergeladen.
+
+ genwartsliteratur im inklusiven Deutschunterricht. Trier, S. 37–52.
+ Rosebrock, C. (1997): Kinder- und Jugendliteratur im Unterricht aus der Perspektive der Leh-
+ rerbildung. In: B. Rank, C. Rosebrock & M. Dahrendorf (Hrsg.): Kinderliteratur, literarische
+ Sozialisation und Schule. Weinheim, S. 7–28.
+ Scherer, G. & Vach, K. (2019): Interkulturelles Lernen mit Kinderliteratur. Unterrichtsvor-
+Basiswissen Lehrerbildung: Deutsch unterrichten, 9783772714962, 2022
+
+ schläge und Praxisbeispiel. Seelze.
+ Das Weitergeben und Kopieren dieses Dokuments ist nicht zulässig.
+
+ Schulz, G. (Hrsg.) (2012): Lesen. Didaktik in der Grundschule. Berlin.
+ Siebenhüner, S.; Depner, S.; Fässler, D.; Kernen, N.; Bertschi-Kaufmann, A.; Böhme, K. & Pieper,
+ I. (2019): Unterrichtstextauswahl und schülerseitige Leseinteressen in der Sekundarstufe I:
+ Ergebnisse aus der binationalen Studie TAMoLi. In: Didaktik Deutsch 47, S. 44–64.
+ Spinner K. H. & Standke, J. (Hrsg.) 2016: Erzählende Kinder- und Jugendliteratur im Deutsch-
+ unterricht. Textvorschläge – Didaktik – Methodik. Paderborn.
+ Spinner, K. H. 2013: Handlungs- und produktionsorientierter Literaturunterricht. In: V. Fre-
+ derking, A. Krommer & C. Meier (Hrsg.): Taschenbuch des Deutschunterrichts. Bd. 2: Lite-
+ ratur- und Mediendidaktik. Baltmannsweiler, S. 319–333.
+ Spinner, K. H. 2020: Literarisches Lernen. In: T. Kurwinkel & P. Schmerheim (Hrsg.): Hand-
+ buch Kinder- und Jugendliteratur. Berlin, S. 405–407.
+ Standke, J. (Hrsg) 2021: Drama und Theater der Gegenwart. Literarisches Lernen und ästheti-
+ sche Bildung zwischen Textanalyse und Aufführungsrezeption. Trier.
+ Standke, J. 2020: Multimodale Literatur. Medienverbund, Erzählen und Lesen im digitalen
+ Zeitalter. In: Der Deutschunterricht 4, S. 38–48.
+ Steitz-Kallenbach, J. (2003): Kinderlyrik. In: J. Thiel & J. Steitz-Kallenbach (Hrsg.): Handbuch
+ Kinderliteratur. Grundwissen für Ausbildung und Praxis. Freiburg im Breisgau, S. 157–181.
+ von Brand, T. (2018): Deutsch unterrichten. Einführung in die Planung, Durchführung und
+ Auswertung in den Sekundarstufen. Seelze.
+ von Brand, T. (2020): Ganzschriften im Deutschunterricht. Mittelfristige Unterrichtsplanung
+ zu Romanen, Novellen, Dramen und Graphic Novels. Hannover.
+ Weidenbach, B. (2021): Umsatzanteile im Markt für Kinder- und Jugendbücher 2019. In:
+ https://de.statista.com/statistik/daten/studie/200482/umfrage/buchmarkt-umsatzanteile-
+ kinder-und-jugendbuch/ (Zugriff: 05.06.2021).
+ Weinkauff, G.; Dettmar, U.; Möbius, T. & Tomkowiak, I. (Hrsg.) (2013): Kinder- und Jugend-
+ literatur in Medienkontexten. Adaption – Hybridisierung – Intermedialität – Konvergenz.
+ Berlin.
+ Weinkauff, G. & von Glasenapp, G. (2018): Kinder- und Jugendliteratur. Paderborn.
+ Wild, R. (Hrsg.) (2002): Geschichte der deutschen Kinder- und Jugendliteratur. Stuttgart.
+ Wrobel, D. (2019): Literarische Sozialisation und literarisches Lernen. In: C. Lütge (Hrsg.):
+ ­Literaturdidaktik. Berlin, S. 135–160.
+
+ 140

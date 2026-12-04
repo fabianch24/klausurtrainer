@@ -1,0 +1,658 @@
+{
+ "quelle": "30c1e0bfc7e62d10",
+ "art": 2,
+ "folien": 71,
+ "erstellt": "2026-12-04",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Prof’in Dr. Anna-Marietha Vogler",
+   "punkte": [
+    "Grundlagen der Arithmetik & Diagnose",
+    "V07: Grundrechenarten der Multiplikation und Division",
+    "Modul L1M‑G1‑Teil A, WiSe 2026‑27, 23. November 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Überblick Veranstaltungsinhalte",
+   "punkte": [
+    "Veranstaltungsplan WiSe 2026/27 mit Vorlesungsthemen, Klausurtermin 22.02.2027"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Überblick – Inhalte",
+   "punkte": [
+    "Grundvorstellungen",
+    "Zusammenhänge zwischen den Grundrechenarten",
+    "Multiplikation und ihre Grundvorstellungen",
+    "Division und ihre Grundvorstellungen"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Grundvorstellungen – Definition",
+   "punkte": [
+    "Individuum – subjektive Erfahrungsbereiche",
+    "Handlungsvorstellungen – Beziehungen zwischen Erklärungsmodellen und mathematischen Inhalten",
+    "Mittler zwischen Mathematik, Individuum und Welt",
+    "Idealtypische Beschreibungen mathematischer Sachzusammenhänge"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Grundvorstellungen – Lehrperspektive",
+   "punkte": [
+    "Ansatzpunkt für mathematisches Lehren",
+    "Verschiedene GVs können zu multiplikativen Sachzusammenhängen korrespondieren",
+    "Lehrkraft muss GVs bestimmen und gezielt aktivieren",
+    "Ziel: vernetztes Verständnis von Begriffen, Verfahren und Resultaten"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Überblick – Inhalte",
+   "punkte": [
+    "Grundvorstellungen",
+    "Zusammenhänge zwischen den Grundrechenarten",
+    "Multiplikation und ihre Grundvorstellungen",
+    "Division und ihre Grundvorstellungen"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Zusammenhänge Grundrechenarten",
+   "punkte": [
+    "Addition ↔ Multiplikation ↔ Potenzieren (z. B. 2+2+2=3·2=6, 2·2·2=2³=8)",
+    "Subtraktion ↔ Division ↔ Logarithmus (z. B. 7‑2=5, 6÷2=3, log₂8=3)",
+    "Zahlenbereiche: ℤ, ℚ, ℝ",
+    "Umkehrungen von Operationen (Addition↔Subtraktion, Multiplikation↔Division)"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Überblick – Inhalte",
+   "punkte": [
+    "Grundvorstellungen",
+    "Zusammenhänge zwischen den Grundrechenarten",
+    "Multiplikation und ihre Grundvorstellungen",
+    "Division und ihre Grundvorstellungen"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Aufgabe – Kontext Multiplikation",
+   "punkte": [
+    "Erarbeiten Sie einen Sachzusammenhang zur symbolischen Darstellung 4·3"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Multiplikation – Fachbegriffe",
+   "punkte": [
+    "a·b=c",
+    "Faktor mal Faktor ergibt das Produkt"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Multiplikation – Vorerfahrungen",
+   "punkte": [
+    "Lebensweltliche Handlungserfahrungen vor Schuleintritt",
+    "Bedeutungszuschreibung „mal“ als Wiederholung („dreimal würfeln“)",
+    "Verdoppeln und Musterfortsetzung in 1./2. Klasse",
+    "Studien zeigen frühe Erfassung multiplikativer Situationen"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Strategien multiplikative Kontextaufgaben",
+   "punkte": [
+    "Direktes Modellieren mit Material / Vollständiges Auszählen",
+    "Rhythmisches Zählen in gleich großen Teilabschnitten",
+    "Wiederholtes Addieren gleicher Summanden",
+    "Multiplikative Rechnung (z. B. 3·4=12)"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Grundvorstellungen zur Multiplikation",
+   "punkte": [
+    "Zeitlich‑sukzessiv",
+    "Räumlich‑simultan",
+    "Kombinatorisch",
+    "Multiplikativer Vergleich, Skalierung, Proportionalität, Verkettung, Formelhafte Multiplikation"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Zeitlich‑sukzessive Vorstellung",
+   "punkte": [
+    "Dynamische Komponente – Wiederholung kardinaler Vorgänge",
+    "Multiplikation als a+a+… (b‑mal)",
+    "Beziehung zum Operator‑Zahl‑Aspekt",
+    "Bildung der Vereinigungsmenge X = #X!"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Multiplikation als wiederholte Addition",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Räumlich‑simultane Vorstellung",
+   "punkte": [
+    "Statische Komponente – kardinaler Aspekt",
+    "Multiplikation als a+a+… (b‑mal) in räumlicher Anordnung",
+    "Bildung der Vereinigungsmenge X = #X!",
+    "Kommutativität an Punktefeldern sichtbar"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Zugang über Mengenvereinigung",
+   "punkte": [
+    "Kommutativität von * in ℕ (3·5 ≠ 5·3 hinsichtlich Wiederholungszahl)",
+    "Unterschiedliche Bedeutung von 3 mal 5 und 5 mal 3",
+    "Entdeckung an Punktefeldern"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Dynamische und statische Vorstellung",
+   "punkte": [
+    "Sukzessive Handlungen → räumlich‑simultane Anordnung",
+    "Statische Darstellungen können dynamisch gedacht werden",
+    "Multiplikation als verkürzte Schreibweise wiederholter Addition"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "(Didaktische) Nachteile",
+   "punkte": [
+    "Kommutativität erschließt sich nicht automatisch (Unterscheidung Multiplikator/Multiplikand)",
+    "Multiplikation erscheint nur als verkürzte Schreibweise, nicht als eigenständige Operation"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Didaktischer Kunstgriff",
+   "punkte": [
+    "Schneller Übergang zu Punktmustern mildert Nachteil der nicht erkennbaren Kommutativität"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "(Didaktische) Vorteile",
+   "punkte": [
+    "Intuitive Vorstellungen in vertrauten Situationen",
+    "Anknüpfung an Umgangssprache (zweimal, dreimal)",
+    "Verbindung zur Schuleingangsphase mit wiederholter Addition",
+    "Räumlich‑simultane Anordnungen eignen sich für Rechengesetze und kleines Einmaleins"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Grundvorstellungen Multiplikation – Übersicht",
+   "punkte": [
+    "Zeitlich‑sukzessiv, räumlich‑simultan, kombinatorisch",
+    "Multiplikativer Vergleich, Skalierung, Proportionalität",
+    "Verkettung, formelhafte Multiplikation"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Kombinatorische Vorstellung",
+   "punkte": [
+    "Kartesisches Produkt A×B = Menge aller geordneten Paare (a∈A, b∈B)",
+    "Beispiel A={x,y,z}, B={1,2,3} → 9 Paare",
+    "Anzahl geordneter Paare = n·m für |A|=n, |B|=m",
+    "Darstellung mittels Tabelle oder Baumdiagramm"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Kombinatorischer Aspekt – Beispiel",
+   "punkte": [
+    "Menüwahl als Baumdiagramm (Suppe/Salat, Pizza/Spaghetti/Fischstäbchen, …)",
+    "Modellierung von 2·3·4 als kombinatorische Aufgabe"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Kombinatorische Vorstellung",
+   "punkte": []
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Kombinatorische Vorstellung",
+   "punkte": []
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Kombinatorische Vorstellung – Eiswaffeln",
+   "punkte": [
+    "Neun Eiswaffeln, Anordnung der Eiskugeln übereinander",
+    "Quelle: Schulz 1990"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Grundvorstellungen Multiplikation – Beispiele",
+   "punkte": [
+    "Räumlich‑simultan: 2·3 Flaschen in Körben, 3·4 Flaschen in Kiste",
+    "Zeitlich‑sukzessiv: 3‑mal‑4 Töne, 3‑mal‑Keller‑Gang",
+    "Kombinatorisch: Alle Kombinationen zweier Mengen"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Vor‑ und Nachteile kombinatorischer Ansatz",
+   "punkte": [
+    "Vorteile: Anknüpfung an Umwelt, Kombinatorik, Graphentheorie",
+    "Nachteile: Materialintensiv, geringe Vorerfahrungen, fehlende Alltagssprache, schwierige Verbindung zu Division"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Weitere Grundvorstellungen der Multiplikation",
+   "punkte": [
+    "**Skalierung**: Vergrößerung um einen Faktor (z. B. Einsatz 10 € → Faktor 3).",
+    "**Lotterie**: Gewinn verdreifacht Einsatz; Frage nach Auszahlung bei ⋅3.",
+    "**Multiplikativer Vergleich**: Giraffe ≈ 3‑mal so hoch wie Pferd; Katja 6 €, Schwester dreimal so viel.",
+    "**Proportionalität**: Gleiches Verhältnis bei Größenänderung (7 L/1 min → 9 min?)."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Weitere Grundvorstellungen der Multiplikation",
+   "punkte": [
+    "**Verkettung von Vervielfältigungsoperatoren**: Elefant verdreifacht Gewicht im 1. Jahr, verdoppelt im 2. Jahr – Wievielfaches des Geburtsgewichts?",
+    "**Formelhafte Multiplikation von Größen**: Rechteck 6 m × 11 m – Flächeninhalt berechnen."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Grundvorstellungen der Multiplikation",
+   "punkte": [
+    "**Räumlich‑simultaner Aspekt** (z. B. 4 Teller je 2 Törtchen).",
+    "**Zeitlich‑sukzessiver Aspekt** (z. B. 4‑mal 2 Flaschen holen).",
+    "**Kombinatorischer Aspekt** (4 Shirts × 2 Hosen).",
+    "**Skalierung, Vergleich, Proportionalität, Verkettung, Formel** (z. B. 4 € Einsatz, 2‑fach Auszahlung; 4 m × 2 m Fläche)."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Ambiguität",
+   "punkte": [
+    "Sachzusammenhang → Aufbauen → Umsetzen; Grundvorstellung am Beispiel 4·3 im Sportunterricht."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Ambiguität und Vorerfahrungen nutzen – Rechengeschichten schreiben",
+   "punkte": [
+    "Lena (7 Jahre) erstellt Rechengeschichte zu 3·5 = 15 (Sachzusammenhang, Grundvorstellung, mathematische Begriffe)."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Multiplikation vergrößert – immer?",
+   "punkte": [
+    "Multiplikation mit natürlicher Zahl > 0 liefert Produkt ≥ erster Faktor.",
+    "Bei rationalen Zahlen gilt das nicht (z. B. 4·0,5 = 2)."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Multiplikation am Zahlenstrahl – Darstellungen",
+   "punkte": [
+    "Verschiedene Schüler stellen 6·3 am Zahlenstrahl dar (Sprung, Bündelung, doppelte Zählung, Fokus Ergebnis, fehlender Faktor, Zählfehler).",
+    "Strategien: 1. Faktor als Sprung, 2. Faktor als Bündelung von Strichen, Ergebnis‑Fokus, Fehlerquellen."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Überblick",
+   "punkte": [
+    "Grundvorstellungen, Zusammenhänge der Grundrechenarten, Multiplikation & Division, Rechengesetze, geschicktes Rechnen bei beiden."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Division – fachsprachliche Bezeichnungen",
+   "punkte": [
+    "a : b = c – Dividend ÷ Divisor = Quotient.",
+    "Zentrale Grundvorstellungen: Größe der Teilmenge (Aufteilen) vs. Größe der Teilmenge (Verteilen); Beispiele 12 Kinder in 4er‑Teams, 12 Kinder in 3‑Teams."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Division – Aufteilen/Passen in",
+   "punkte": [
+    "Wie oft passt 2 in 6? → 6∶2 = 3 (Zerlegung in gleichmächtige Teilmengen).",
+    "Beispiel: 6 Objekte → Teilmengen zu je 2 Objekten → 3 Teilmengen (Bonbon‑Tüten)."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Division – Verteilen",
+   "punkte": [
+    "Gegeben Anzahl Teilmengen → gesuchte Elemente pro Teilmenge (6 Objekte, 2 Teilmengen → 3 pro Teilmenge).",
+    "Beispiel: 6 Bonbons an 2 Kinder → je 3 Bonbons."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Gegenüberstellung Aufteilen/Passen in – Verteilen",
+   "punkte": [
+    "Aufteilen: Grundmenge 24, gesuchte Anzahl Teilmengen? (4‑er‑Gruppen).",
+    "Verteilen: Grundmenge 24, gegebene Teilmengen 3 → gesuchte Elemente pro Teilmenge 4."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Aufteilen (Anzahl d. Teilmengen) oder Verteilen (Größe der Teilmengen)?",
+   "punkte": [
+    "Frage: Aufteilen (Anzahl Teilmengen) vs. Verteilen (Größe Teilmengen)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Division verkleinert – immer?",
+   "punkte": [
+    "Division durch natürliche Zahl > 0 liefert Quotient ≤ Dividend.",
+    "Bei rationalen Zahlen nicht immer (z. B. 4∶0,5 = 8) – Grundvorstellung: Wie oft passt 0,5 in 4? → 8."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Überblick",
+   "punkte": [
+    "Grundvorstellungen, Zusammenhänge der Grundrechenarten, Multiplikation & Division, Rechengesetze, geschicktes Rechnen bei beiden."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Mathematische Eigenschaften der Grundrechenarten",
+   "punkte": [
+    "Addition – Assoziativgesetz: a + b + c = (a + b) + c (z. B. 3+(2+1) = (3+2)+1).",
+    "Addition – Kommutativgesetz: a + b = b + a (z. B. 3+2 = 2+3)."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Mathematische Eigenschaften der Grundrechenarten",
+   "punkte": [
+    "Subtraktion – kein Assoziativgesetz (a‑b‑c ≠ a‑(b‑c); z. B. (6‑3)‑2 ≠ 6‑(3‑2)).",
+    "Subtraktion – kein Kommutativgesetz (a‑b ≠ b‑a; z. B. 3‑2 ≠ 2‑3)."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Mathematische Eigenschaften der Grundrechenarten",
+   "punkte": [
+    "Multiplikation – Assoziativgesetz: a·b·c = (a·b)·c (z. B. 4·(3·2) = (4·3)·2).",
+    "Multiplikation – Kommutativgesetz: a·b = b·a (z. B. 3·2 = 2·3).",
+    "Multiplikation – Distributivgesetz: a·b + c = a·b + a·c (z. B. 3·2+1 = 3·2+3·1)."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Mathematische Eigenschaften der Grundrechenarten",
+   "punkte": [
+    "Division – kein Assoziativgesetz (a:b:c ≠ (a:b):c; z. B. 9:(6:2) ≠ (9:6):2).",
+    "Division – kein Kommutativgesetz (a:b ≠ b:a; z. B. 3:2 ≠ 2:3).",
+    "Division – kein Distributivgesetz (a:b + c ≠ a:b + a:c; z. B. 3:2+1 ≠ 3:2+3:1)."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Überblick",
+   "punkte": [
+    "Grundvorstellungen, Zusammenhänge der Grundrechenarten, Multiplikation & Division, Rechengesetze, geschicktes Rechnen bei beiden."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Rechengesetze als Rechenstrategien",
+   "punkte": [
+    "Rechengesetze werden in der Grundschule als Rechenstrategien gelernt.",
+    "Zuerst material‑ und anschauungsgestütztes Verstehen, dann automatisiertes Üben."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Rechengesetze als Rechenstrategien",
+   "punkte": [
+    "Welche Grundvorstellung/Aspekt wird mit welcher Darstellung angesprochen? – Material: Hunderterpunktefeld mit 5er‑Struktur & Malwinkel.",
+    "Weiterführende Aufgaben/Infos: https://primakom.dzlm.de/..."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Rechengesetze als Rechenstrategien",
+   "punkte": [
+    "Malwinkel ermöglicht Darstellung von Multiplikationsaufgaben (z. B. 7·6).",
+    "Durch Distributivgesetz: 7·6 = 7·(5+1) = 7·5 + 7·1."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Rechengesetze als Rechenstrategien",
+   "punkte": [
+    "Alternative Aufgabe: 7·6 = 5·6 + 2·6."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Rechengesetze als Rechenstrategien",
+   "punkte": [
+    "Alternative Zerlegung: 7·6 = 5·5+5·1+2·5+2·1 (bzw. (5+2)·(5+1))."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Malkreuz",
+   "punkte": [
+    "Malkreuz überträgt Malwinkel‑Darstellung in symbolisch‑formale Form (Beispiel 5·7 → Summen 5·5 + 2·5).",
+    "Rechenweg: 5·5=25, 2·5=10 → 25+10=35."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Malkreuz",
+   "punkte": [
+    "Anwendung bei Faktoren > 10 (Beispiel 24·13): Zerlegung in 20·10 + 20·3 + 10·4 + 4·3 = 312.",
+    "Häufiger Fehler: 20·10 + 4·3 = 212 (falsch)."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Distributivgesetz zum geschickten Rechnen",
+   "punkte": [
+    "7·6 = 42 über Distributivgesetz (5·6 + 2·6) bzw. (7·5 + 7·1).",
+    "Grundlage für Kleines Einmaleins; Nutzung von 5er‑, 2er‑ und Quadratzahlen‑Reihen."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Rechengesetze zum geschickten Rechnen",
+   "punkte": [
+    "Kommutativgesetz: 7·3 = 3·7 (bekannte Aufgabe).",
+    "Assoziativgesetz: (9·2)·5 = 9·(2·5) = 9·10 (Erleichtert Weiterrechnen).",
+    "Distributivgesetz: 8·7 = 5·7 + 3·7 (Aufteilen).",
+    "Konstanz des Produktes: 5·4 = 10·2 (gleiche Rechnung)."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Weitere Rechenstrategien bei der Multiplikation",
+   "punkte": [
+    "Nachbaraufgabe: 3·8 = 4·8 – 8 = 24 bzw. 3·7 + 3 = 24.",
+    "Tauschaufgabe: 3·8 = 8·3.",
+    "Verdoppeln/Halbieren: 3·8 = 2·(3·4) = 6·4 = 24.",
+    "Gegensinniges Verändern beider Faktoren: 3·8 = (3·2)·(8·½) = 6·4."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Das kleine Einmaleins",
+   "punkte": [
+    "Das kleine 1×1 ist Grundlage für mathematische Strukturen, Überschlagsrechnen und schriftliches Multiplizieren/Dividieren.",
+    "Es sollte sicher und schnell beherrscht werden.",
+    "Durch Rückgriff auf Rechengesetze ist es nicht nötig, alle Produkte auswendig zu kennen. (Padberg & Benz, 2021)"
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Die 1x1‑Tafel",
+   "punkte": [
+    "Die 1×1‑Tafel ordnet alle Aufgaben des kleinen Einmaleins; farbige Felder markieren Aufgaben, die auswendig gelernt werden sollten, andere (hellgelb) lassen sich daraus ableiten."
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Die 1x1‑Tafel",
+   "punkte": [
+    "Hellgelbe Produkte können von benachbarten farbigen Produkten mittels **Distributivgesetz** abgeleitet werden (z. B. 9·3=9·2+9, 4·7=5·7−7, 4·3=3·3+3)."
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Einführung des kleinen Einmaleins",
+   "punkte": [
+    "Früher wurden die Reihen des kleinen Einmaleins einzeln eingeführt; heute wird eine ganzheitliche Sicht bevorzugt, um Strukturen und Zusammenhänge zu entdecken.",
+    "Kernaufgaben (1er, 2er, 5er, 10er Reihen und Quadratzahlen) dienen als Bezugspunkte und werden meist zuerst auswendig gelernt."
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Überblick",
+   "punkte": [
+    "Inhalte: Grundvorstellungen, Zusammenhänge der Grundrechenarten, Multiplikation und Division sowie deren Grundvorstellungen, Rechengesetze, geschicktes Rechnen bei Multiplikation und Division."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Rechenstrategien bei der Division",
+   "punkte": [
+    "Umkehraufgabe: 6·8=48 ⇒ 48÷8=6.",
+    "Nachbaraufgabe: 40÷8=5 ⇒ 48÷8=6 (Dividenden um Divisor vergrößern).",
+    "Verdoppeln/Halbieren: 24÷8=3, 48 ist das Doppelte von 24 ⇒ 48÷8=6.",
+    "**Distributivgesetz**: 48÷8=(40+8)÷8=40÷8+8÷8=5+1=6."
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Rechenstrategien bei der Division",
+   "punkte": [
+    "Gleichsinniges Verändern von Dividenden und Divisor (z. B. 48÷8 = 24÷4 = 6).",
+    "Konstanz des Quotienten: gleiche Quotienten bei proportionalen Zahlen (z. B. 6÷3 = 12÷6 = 2)."
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Rechenstrategien bei der Division",
+   "punkte": [
+    "Schrittweise rechnen: Dividenden additiv/subtraktiv in Vielfache des Divisors zerlegen (z. B. 48=40+8 ⇒ 48÷8=5+1=6; 42=30+12 ⇒ 42÷6=5+2=7)."
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Take home messages",
+   "punkte": [
+    "Vielfältige Grundvorstellungen zu Multiplikation und Division fördern ein umfassendes Operationsverständnis und verbinden die Grundrechenarten.",
+    "Hunderterfeld und 1×1‑Tafel visualisieren geschicktes Rechnen mit Rückgriff auf Rechengesetze.",
+    "Das Einmaleins ist Grundlage für Überschlagsrechnen und schriftliche Rechenalgorithmen."
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Literatur",
+   "punkte": [
+    "Bönig 1995; Buschmeier et al. 2022; Götze et al. 2020; Krauthausen 2018; Lorenz et al. 1995; Padberg & Benz 2011, 2020; Padberg & Büchter 2015; Padberg & Ventker 1997; Rasch 2009."
+   ]
+  },
+  {
+   "von": 71,
+   "bis": 71,
+   "titel": "Literatur (Fortsetzung)",
+   "punkte": [
+    "Rathgeb‑Schnierer & Rechtsteiner 2018; Rottmann & Träger 2021, 2022; Selter 1994; vom Hofe 1995, 1996, 2003; vom Hofe & Blum 2016; Wartha 2011; Wartha & Schulz 2011."
+   ]
+  }
+ ]
+}
