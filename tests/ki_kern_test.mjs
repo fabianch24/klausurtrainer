@@ -647,6 +647,13 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
   ok((await ruf(w, { was: "trainingsplan", plan }, GAST)).body.rest != null, "Trainingsplan auch mit offenem Zugang (zählt zum Tageskontingent)");
   ok((await ruf(w, { was: "trainingsplan", plan: { tage: [] } })).status === 400, "Plan ohne Tage: Eingabefehler");
+  // Fragen an die Studien (5.62)
+  const wf = welt({}, { vorher, text: (m, t) => (/FRAGE:/.test(t) ? JSON.stringify({ antwort: "Etwa 10 Sätze pro Woche reichen für den Anfang [S1].", studien: ["S1"] }) : "x") });
+  const q = await ruf(wf, { was: "studienfrage", frage: "Wie viele Sätze pro Woche für die Brust?", verlauf: [{ frage: "Vorher", antwort: "Ja" }] });
+  const qan = JSON.stringify(wf.anfragen[wf.anfragen.length - 1].body);
+  ok(q.body.ok && /\[S1\]/.test(q.body.antwort) && q.body.studien.length === 1 && q.body.studien[0].titel === "Dose Response" && /FRAGE:/.test(qan) && /Wie viele Sätze/.test(qan) && /Frühere Frage: Vorher/.test(qan) && /\[S2\] Frequenz/.test(qan),
+    "Studienfrage: Antwort nur mit den Studien, Belege aufgelöst, Gesprächsverlauf geht mit (5.62)");
+  ok((await ruf(wf, { was: "studienfrage", frage: " " })).status === 400, "Studienfrage ohne Frage: Eingabefehler");
   studienStatus = 500;
   const w2 = welt({}, { vorher });
   const f = await ruf(w2, { was: "trainingsplan", plan });

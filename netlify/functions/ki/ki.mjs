@@ -10,7 +10,7 @@ const zentrale = erstelle({ env, fetch: (...a) => fetch(...a), material, projekt
 const antwort = (status, body, extra = {}) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff", ...extra } });
 // Das Kraftbuch (eigene Website) darf von seiner Adresse aus nur die Rückmeldung zum Trainingsplan holen (ab 5.55). Alle anderen Schritte
 // bleiben für fremde Adressen gesperrt, auch wenn ein gültiger Ausweis mitkommt.
-const FREMD = { "https://fabians-kraftbuch.netlify.app": new Set(["status", "trainingsplan"]) };
+const FREMD = { "https://fabians-kraftbuch.netlify.app": new Set(["status", "trainingsplan", "studienfrage"]) };
 const herkunft = (req) => { const o = req.headers.get("origin") || ""; return Object.prototype.hasOwnProperty.call(FREMD, o) ? o : ""; };
 const cors = (o) => (o ? { "access-control-allow-origin": o, vary: "origin" } : {});
 
