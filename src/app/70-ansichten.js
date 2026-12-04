@@ -15,8 +15,21 @@ function geh(name, extra) {
   const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
     : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
   const ziel = BILDLAUF_ZURUECK.has(name) ? BILDLAUF[ansichtKey(S.ansicht)] || 0 : 0;
-  wechsel(() => { render(); window.scrollTo(0, ziel); }, held);
+  wechsel(() => { render(); window.scrollTo(0, ziel); zurueckFalleSetzen(); }, held);
 }
+// Zurück wie in einer App (ab 5.62, Fabian: „auf dem iPhone geht Wischen nach rechts zurück, kann man das in den Web-Apps einbauen?“):
+// Auf Seiten mit Zurück-Knopf liegt ein Eintrag im Browser-Verlauf. Die Zurück-Geste des Systems (Safari-Wischen, Android-Zurück) drückt dann den
+// Zurück-Knopf der App, statt die Seite zu verlassen. Als App vom Home-Bildschirm (dort gibt es keine Geste) wischt man vom linken Rand nach rechts.
+let zurueckFalle = false;
+function zurueckFalleSetzen() { if (!zurueckFalle && document.querySelector("[data-k=zurueck]")) { try { history.pushState({ kt: 1 }, ""); zurueckFalle = true; } catch (e) {} } }
+window.addEventListener("popstate", () => { if (!zurueckFalle) return; zurueckFalle = false; const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); setTimeout(zurueckFalleSetzen, 80); });
+(() => {
+  const app = (window.navigator && navigator.standalone) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+  let x0 = null, y0 = 0, t0 = 0;
+  document.addEventListener("touchstart", (e) => { const t = e.touches[0]; x0 = app && e.touches.length === 1 && t.clientX < 28 ? t.clientX : null; y0 = t.clientY; t0 = Date.now(); }, { passive: true });
+  document.addEventListener("touchend", (e) => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = Math.abs(t.clientY - y0); x0 = null;
+    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) { const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); } }, { passive: true });
+})();
 // Bildschirmwechsel (ab 5.33): Mit View Transitions gleitet der neue Bildschirm herein und held (alt, neu) verwandelt
 // ein Element ins andere. Ohne View Transitions tauchen die Bausteine nacheinander auf (.auftritt in stil.css).
 // Bei „Bewegung reduzieren“ und in automatischen Tests (BEWEGT, 10-kern.js) sofort.
@@ -316,7 +329,8 @@ function infoBox(p) {
 function mitlesenBlatt(p, v) {
   return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t) => h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
     h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
-    t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null)));
+    t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null,
+    h("div", { class: "folie-schreibraum", "aria-hidden": "true" }))));  // ab 5.62 (Fabian: „mehr Platz zum Schreiben bei Folie für Folie“): liniertes Feld unter jeder Folie
 }
 // Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Knopf zur PDF in Google Drive, nur für Fabian (wie Mein Tag, tagSichtbar). Die Dateien sind in
 // Drive nicht freigegeben, ein anderes Konto bekäme dort nur „Zugriff anfordern“. Kennungen aus wissen/folien.json (daten.py → v.pdf).
@@ -336,7 +350,7 @@ function viewRecap(p, m, nr) {
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), notizLeiste(m.id, nr), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap)))),
+    folienKnoepfe(v), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

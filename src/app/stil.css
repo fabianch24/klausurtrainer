@@ -257,6 +257,19 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .notiz-farbe { width: 30px; height: 30px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--tinte, #fff) 45%, transparent); cursor: pointer; padding: 0; }
 .notiz-hilfe { flex-basis: 100%; }
 .notiz-flaeche { position: relative; }
+/* Ab 5.62: Schreibraum unter jeder Folie (Folie für Folie) und Werkzeugleiste an der Seite (Samsung-Notes-Stil) */
+.folie-schreibraum { height: 150px; margin-top: 8px; border-radius: 10px; background: repeating-linear-gradient(to bottom, transparent 0 29px, color-mix(in srgb, var(--linie) 70%, transparent) 29px 30px); }
+.notiz-werkzeug { display: inline-flex; align-items: center; gap: 6px; }
+@media (min-width: 700px) {
+  .notiz-leiste.an { position: fixed; top: 50%; right: max(10px, env(safe-area-inset-right, 0px)); transform: translateY(-50%); z-index: 30; flex-direction: column; flex-wrap: nowrap; gap: 6px;
+    width: 68px; max-height: calc(100vh - 140px); overflow-y: auto; padding: 8px 6px; border-radius: 22px; box-shadow: 0 8px 30px rgba(0, 0, 0, .18); }
+  .notiz-leiste.an .notiz-werkzeug { width: 56px; min-height: 52px; padding: 6px 2px; flex-direction: column; gap: 2px; font-size: 11px; line-height: 1.1; justify-content: center; }
+  .notiz-leiste.an .notiz-werkzeug .ic { width: 22px; height: 22px; }
+  .notiz-leiste.an .notiz-farben { flex-direction: column; gap: 8px; padding: 4px 0; }
+  .notiz-leiste.an .notiz-hilfe { display: none; }
+}
+@media (max-width: 699px) { .notiz-leiste.an .notiz-werkzeug .ic { width: 18px; height: 18px; } }
+@media (min-width: 700px) and (max-width: 940px) { body:has(.notiz-leiste.an) .wrap { position: relative; left: -32px; } } /* Platz für die Leiste, ohne die Breite (und damit die Notizen) zu ändern */
 .notiz-canvas { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 2; }
 .notiz-canvas.an { pointer-events: auto; touch-action: none; cursor: crosshair; }
 .einheit-kopf .recap-knopf:hover { background: color-mix(in srgb, var(--auf-blau) 26%, transparent); }

@@ -5,26 +5,33 @@
 // weiter (selbst gescrollt, weil die Fläche touch-action: none braucht, sonst scrollt der Stift). Seitentaste des Stifts oder Radierer-Ende radiert.
 const NOTIZ = { an: false, werkzeug: "stift", farbe: 0, loeschen: false, key: null };
 const NOTIZ_FARBEN = ["#2563eb", "#dc2626", "#16a34a", "#111827"], NOTIZ_FARBNAMEN = ["Blau", "Rot", "Grün", "Schwarz"];
-const notizKey = (mid, nr) => "kt-notiz|" + mid + "|" + nr;
+// Ab 5.62 (Fabian: „wenn man zwischen Überblick und Folie für Folie wechselt, ist dieselbe Schrift zu sehen“): Folie für Folie hat eigene Notizen (…|folie),
+// der Überblick behält den alten Schlüssel.
+const notizKey = (mid, nr, art) => "kt-notiz|" + mid + "|" + nr + (art ? "|" + art : "");
 const notizStriche = (key) => { const s = ls.get(key, []); return Array.isArray(s) ? s : []; };
-function notizLeiste(mid, nr) {
-  const key = notizKey(mid, nr);
+// Werkzeugleiste an der Seite wie in Samsung Notes (ab 5.62, Fabians Wunsch): im Notizmodus senkrecht am rechten Rand, Werkzeuge als Symbol mit kurzem Wort.
+// Auf schmalen Handys bleibt sie oben. Der Knopf „Notizen schreiben“ steht weiter über dem Text.
+function notizLeiste(mid, nr, art) {
+  const key = notizKey(mid, nr, art);
   if (NOTIZ.key !== key) { NOTIZ.key = key; NOTIZ.an = false; NOTIZ.loeschen = false; }
-  const w = (id, text) => h("button", { type: "button", class: "knopf klein zweit", "aria-pressed": NOTIZ.werkzeug === id ? "true" : "false", "data-k": "notiz-" + id, onclick: () => { NOTIZ.werkzeug = id; NOTIZ.loeschen = false; render(); } }, text);
+  const w = (id, symbol, text) => h("button", { type: "button", class: "knopf klein zweit notiz-werkzeug", "aria-pressed": NOTIZ.werkzeug === id ? "true" : "false", "data-k": "notiz-" + id, title: text, onclick: () => { NOTIZ.werkzeug = id; NOTIZ.loeschen = false; render(); } }, ic(symbol), h("span", null, text));
   return h("div", { class: "notiz-leiste" + (NOTIZ.an ? " an" : ""), "data-k": "notiz-leiste" },
-    knopf([ic("stift"), NOTIZ.an ? "Fertig" : "Notizen schreiben"], () => { NOTIZ.an = !NOTIZ.an; NOTIZ.loeschen = false; render(); }, "notiz-an", "klein" + (NOTIZ.an ? "" : " zweit")),
-    ...(NOTIZ.an ? [w("stift", "Stift"), w("marker", "Marker"), w("radierer", "Radierer"),
+    knopf([ic(NOTIZ.an ? "check" : "stift"), h("span", null, NOTIZ.an ? "Fertig" : "Notizen schreiben")], () => { NOTIZ.an = !NOTIZ.an; NOTIZ.loeschen = false; render(); }, "notiz-an", "klein notiz-werkzeug" + (NOTIZ.an ? "" : " zweit")),
+    ...(NOTIZ.an ? [w("stift", "stift", "Stift"), w("marker", "marker", "Marker"), w("radierer", "radierer", "Radierer"),
       h("span", { class: "notiz-farben" }, NOTIZ_FARBEN.map((c, i) => h("button", { type: "button", class: "notiz-farbe", style: "background:" + c, "aria-label": NOTIZ_FARBNAMEN[i], title: NOTIZ_FARBNAMEN[i],
         "aria-pressed": NOTIZ.farbe === i && NOTIZ.werkzeug === "stift" ? "true" : "false", "data-k": "notiz-farbe-" + i, onclick: () => { NOTIZ.farbe = i; NOTIZ.werkzeug = "stift"; render(); } }))),
-      h("button", { type: "button", class: "knopf klein zweit", "data-k": "notiz-zurueck", onclick: () => { const s = notizStriche(key); if (s.length) { s.pop(); ls.set(key, s); render(); } } }, "Rückgängig"),
-      h("button", { type: "button", class: "knopf klein zweit" + (NOTIZ.loeschen ? " warn" : ""), "data-k": "notiz-loeschen", onclick: () => {
+      h("button", { type: "button", class: "knopf klein zweit notiz-werkzeug", "data-k": "notiz-zurueck", title: "Rückgängig", onclick: () => { const s = notizStriche(key); if (s.length) { s.pop(); ls.set(key, s); render(); } } }, ic("rueck"), h("span", null, "Zurück")),
+      h("button", { type: "button", class: "knopf klein zweit notiz-werkzeug" + (NOTIZ.loeschen ? " warn" : ""), "data-k": "notiz-loeschen", title: "Alles löschen", onclick: () => {
         if (!NOTIZ.loeschen) { NOTIZ.loeschen = true; return render(); }
-        ls.del(key); NOTIZ.loeschen = false; render(); } }, NOTIZ.loeschen ? "Wirklich alles löschen?" : "Alles löschen"),
+        ls.del(key); NOTIZ.loeschen = false; render(); } }, ic("muell"), h("span", null, NOTIZ.loeschen ? "Sicher?" : "Löschen")),
       h("span", { class: "mini leise notiz-hilfe" }, "Stift schreibt, Finger blättert. Seitentaste radiert. Nur auf diesem Gerät gespeichert.")]
       : notizStriche(key).length ? [h("span", { class: "mini leise" }, "Deine Notizen sind eingeblendet.")] : []));
 }
-function notizFlaeche(mid, nr, inhalt) {
-  const key = notizKey(mid, nr);
+// Seitentaste des Stifts: Radierer-Ende (button 5, buttons 32) oder Seitentaste (button 2, buttons 2). Manche Android-Browser melden den S Pen mit
+// gedrückter Taste als Maus mit rechter Taste. Hinweis: Ist auf dem Tablet „Air Actions“ oder „Air Command“ für die Taste an, kommt sie nicht im Browser an.
+const seitenTaste = (e) => e.button === 5 || !!(e.buttons & 32) || ((e.pointerType === "pen" || e.pointerType === "mouse") && (e.button === 2 || !!(e.buttons & 2)));
+function notizFlaeche(mid, nr, inhalt, art) {
+  const key = notizKey(mid, nr, art);
   let striche = notizStriche(key), breite = 0, hoehe = 0, aktiv = null, finger = null, rafOffen = false;
   const canvas = h("canvas", { class: "notiz-canvas" + (NOTIZ.an ? " an" : ""), "data-k": "notiz-canvas", "aria-hidden": "true" });
   const flaeche = h("div", { class: "notiz-flaeche", "data-k": "notiz-flaeche" }, inhalt, canvas);
@@ -49,7 +56,8 @@ function notizFlaeche(mid, nr, inhalt) {
   const bald = () => { if (rafOffen) return; rafOffen = true; requestAnimationFrame(() => { rafOffen = false; male(); }); };
   if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!flaeche.isConnected) return ro.disconnect(); groesse(); }); ro.observe(flaeche); }
   else requestAnimationFrame(groesse);
-  const punkt = (e) => { const r = canvas.getBoundingClientRect(), f = 10000 / (breite || 1); return [Math.round((e.clientX - r.left) * f), Math.round((e.clientY - r.top) * f)]; };
+  // ohne Größe (Fläche gerade erst gezeichnet) erst messen, sonst landen die Punkte im falschen Maßstab
+  const punkt = (e) => { if (!breite) groesse(); const r = canvas.getBoundingClientRect(), f = 10000 / (breite || 1); return [Math.round((e.clientX - r.left) * f), Math.round((e.clientY - r.top) * f)]; };
   const radiere = (q) => {
     const n = striche.length;
     striche = striche.filter((s) => { for (let i = 0; i < s.p.length; i += 2) if (Math.abs(s.p[i] - q[0]) < 150 && Math.abs(s.p[i + 1] - q[1]) < 150) return false; return true; });
@@ -59,7 +67,7 @@ function notizFlaeche(mid, nr, inhalt) {
     if (!NOTIZ.an) return;
     if (e.pointerType === "touch") { finger = { id: e.pointerId, y: e.clientY }; return; } // Finger blättert, auch die Handfläche schreibt nicht
     e.preventDefault(); try { canvas.setPointerCapture(e.pointerId); } catch (x) { /* ältere Browser */ }
-    const radier = NOTIZ.werkzeug === "radierer" || e.button === 5 || (e.buttons & 32) || (e.pointerType === "pen" && (e.buttons & 2));
+    const radier = NOTIZ.werkzeug === "radierer" || seitenTaste(e);
     if (radier) { aktiv = { id: e.pointerId, radier: true }; return radiere(punkt(e)); }
     aktiv = { id: e.pointerId, s: { p: punkt(e), f: NOTIZ.farbe, ...(NOTIZ.werkzeug === "marker" ? { m: 1, b: 220 } : { b: 32 }) } }; bald();
   });
@@ -70,6 +78,7 @@ function notizFlaeche(mid, nr, inhalt) {
     const evs = (e.getCoalescedEvents && e.getCoalescedEvents()) || [];
     for (const x of evs.length ? evs : [e]) {
       const q = punkt(x);
+      if (!aktiv.radier && seitenTaste(x)) { if (aktiv.s && aktiv.s.p.length > 2) { striche.push(aktiv.s); ls.set(key, striche); } aktiv = { id: aktiv.id, radier: true }; } // Taste erst während des Strichs gedrückt
       if (aktiv.radier) { radiere(q); continue; }
       const p = aktiv.s.p, n = p.length;
       if (Math.abs(q[0] - p[n - 2]) + Math.abs(q[1] - p[n - 1]) >= 6) p.push(q[0], q[1]);
@@ -83,5 +92,6 @@ function notizFlaeche(mid, nr, inhalt) {
     aktiv = null; bald();
   };
   canvas.addEventListener("pointerup", ende); canvas.addEventListener("pointercancel", ende);
+  canvas.addEventListener("contextmenu", (e) => { if (NOTIZ.an) e.preventDefault(); }); // Seitentaste als rechte Maustaste: kein Menü
   return flaeche;
 }

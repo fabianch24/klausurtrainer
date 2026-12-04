@@ -191,6 +191,31 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await page.click(k('recap-folien')); await page.waitForSelector(k('mitlesen'));
   ok(await page.locator('.folie-eintrag').count() >= 2 && /Folie 2–3/.test(await page.textContent(k('mitlesen'))) && await page.locator(k('mitlesen') + ' strong').count() >= 2, 'Recap: Folie für Folie mit Foliennummern und Fettdruck');
   await breit(page, 'Recap Folie für Folie');
+  // Notizen (ab 5.62): Folie für Folie hat eigene Notizen und Schreibraum unter jeder Folie, Seitentaste des Stifts radiert auch mitten im Strich
+  await page.click(k('notiz-an'));
+  ok(await page.locator(k('notiz-stift')).count() === 1 && await page.locator('.folie-schreibraum').count() >= 2, 'Folie für Folie: Notizmodus mit Schreibraum unter jeder Folie (5.62)');
+  const stift = (punkte, tasten) => page.evaluate(([pk, tk]) => { const c = document.querySelector('[data-k="notiz-canvas"]'), r = c.getBoundingClientRect();
+    const ev = (typ, [x, y], b) => c.dispatchEvent(new PointerEvent(typ, { pointerId: 7, pointerType: 'pen', clientX: r.left + x, clientY: r.top + y, buttons: b, button: typ === 'pointerdown' ? (b & 2 ? 2 : 0) : -1, bubbles: true, cancelable: true }));
+    ev('pointerdown', pk[0], tk[0]); pk.slice(1).forEach((q, i) => ev('pointermove', q, tk[Math.min(i + 1, tk.length - 1)])); ev('pointerup', pk[pk.length - 1], 0); }, [punkte, tasten]);
+  const striche = () => page.evaluate(() => (JSON.parse(localStorage.getItem('kt-notiz|fw1-spr|1|folie') || '[]')).length);
+  await stift([[20, 20], [60, 40], [100, 60]], [1]); await stift([[20, 120], [60, 130], [100, 140]], [1]);
+  ok(await striche() === 2, 'Stift schreibt in Folie für Folie (eigener Speicher)');
+  await stift([[60, 40], [62, 42]], [2]);
+  ok(await striche() === 1, 'Seitentaste des Stifts radiert');
+  await stift([[150, 200], [190, 210], [100, 140], [60, 130]], [1, 1, 3, 3]);
+  ok(await striche() === 1, 'Seitentaste erst während des Strichs gedrückt: radiert ab da (der Strich davor bleibt, der getroffene ist weg)');
+  const vorherGroesse = page.viewportSize(); await page.setViewportSize({ width: 800, height: 1280 }); await page.waitForTimeout(300);
+  const leiste = await page.evaluate(() => { const r = document.querySelector('[data-k="notiz-leiste"]').getBoundingClientRect(); return { rechts: innerWidth - r.right, hoch: r.height > r.width * 3, breit: r.width }; });
+  ok(leiste.rechts <= 20 && leiste.hoch && leiste.breit <= 90, 'Tablet: Werkzeugleiste senkrecht am rechten Rand (' + JSON.stringify(leiste) + ')');
+  await page.screenshot({ path: OUT + '/t-notiz-tablet.png' }); await page.setViewportSize(vorherGroesse);
+  await page.click(k('notiz-an'));
+  // Zurück-Geste des Systems (ab 5.62): Verlauf zurück drückt den Zurück-Knopf der App
+  await page.evaluate(() => history.back()); await page.waitForSelector('.einheit');
+  ok(!(await page.$(k('mitlesen'))), 'Zurück-Geste (Verlauf zurück) führt vom Recap zum Lernpfad statt aus der App');
+  await oeffne(page, 'st-fw1-spr-1-ue'); await page.waitForSelector(k('mitlesen'));
+  await page.click(k('recap-ueberblick')); await page.waitForSelector('.md');
+  ok(!(await page.evaluate(() => localStorage.getItem('kt-notiz|fw1-spr|1'))), 'Überblick zeigt die Notizen aus Folie für Folie nicht');
+  await page.click(k('recap-folien')); await page.waitForSelector(k('mitlesen'));
   await page.click(k('recap-ueberblick')); await page.waitForSelector('.md');
   await page.click(k('gelesen')); await page.waitForSelector('.einheit');
   ok((await page.textContent(k('xp-heute'))).startsWith('5/'), 'Recap gelesen: +5 XP');
