@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "nr": 8,
+  "titel": "Kognitive Aktivierung und Konstruktive Unterstützung",
+  "datum": "",
+  "datei": "Eingang/BW-A Sb1/08 Kognitive Aktivierung und konstruktive Unterstützung_WiSe 2026_27.pdf",
+  "folien": 85,
+  "erstellt": "2026-12-04",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 1
+ },
+ "recap": "### Tiefenmerkmale des Unterrichts\n\nUnterricht Merkmale lassen sich in **Oberflächenmerkmale** (z. B. Organisationsformen, Methoden, Sozialformen) und **Tiefenmerkmale** (Lehr-Lernprozesse) unterteilen (F21). Zu den wichtigsten Tiefenmerkmalen gehören:\n- **Klassenführung** (Classroom Management): Unterrichtssteuerung zur Vermeidung von Störungen und effektiven Zeitnutzung (F23).\n- **Kognitive Aktivierung**: Anregung der Lernenden zur aktiven, vertieften geistigen Auseinandersetzung mit dem Lernstoff (F23, F27).\n- **Konstruktive Unterstützung**: Ausmaß der methodisch-didaktischen sowie emotional-motivationalen Hilfestellung bei Verständnisproblemen (F23, F56).\n\n:::vergleich Oberflächen- vs. Tiefenmerkmale (F21)\n# Oberflächenmerkmale\n- Organisationsformen (Klassenunterricht, Lerngruppen)\n- Methoden (Direkte Instruktion, Projektarbeit)\n- Sozialformen, Medien & Technologien\n# Tiefenmerkmale\n- Kognitive Aktivierung\n- Konstruktive Unterstützung\n- Klassenführung\n:::\n\n### Kognitive Aktivierung\n\n**Kognitive Aktivierung** beschreibt den mentalen Prozess auf Seiten der Schüler:innen, während das **Potenzial zur kognitiven Aktivierung** den Anforderungsgehalt des Unterrichts bezeichnet (F27). Das Ziel ist der Aufbau langfristig abrufbarer und vernetzter Wissensstrukturen (F27).\n\n- **Aufgabenselektion**: Auswahl komplexer Aufgaben, die an Vorwissen anknüpfen, bestehende Konzepte hinterfragen oder Vernetzung erfordern (F30).\n- **Aufgabenimplementation**: Begleitung der Aufgabenbearbeitung durch diskursive Unterrichtskultur und Überprüfung von Lösungswegen (F30).\n- Abgrenzungen: Mentale Aktivität ist nicht gleich Verhaltensaktivität („Learning by Thinking“ statt bloßes „Learning by Doing“) (F41, F42). Stoffschwierigkeit unterscheidet sich von kognitiven Prozessen; kognitive Aktivierung ist auf jedem Fähigkeitsniveau möglich (F44).\n\n:::matrix Kognitive Aktivität vs. Verhaltensaktivität (F48)\n | Kognitive Aktivität: Hoch | Kognitive Aktivität: Niedrig\nVerhaltensaktivität: Hoch | Optimaler Lernprozess | Mentale Überforderung / Unproduktives Tun\nVerhaltensaktivität: Niedrig | Kognitiv aktiv (z.B. Nachdenken) | Inaktivität\n:::\n\n### Scaffolding und Feedback\n\nBeim **Scaffolding** wird Unterstützung in der **Zone der proximalen Entwicklung** (Vygotsky) angeboten (F58). Man unterscheidet:\n- **Diagnostische Strategien**: Fragen stellen, schriftliche Dokumente einsehen (F59).\n- **Instruktionale Strategien**: Rückmelden, Hinweise geben, Instruieren, Erklären, Modellieren, Fragen stellen (F59).\n\nBei **Feedback** wirken vor allem **elaborierte Rückmeldungen** (Hinweise zu Lösungsansätzen und Verständnis) lernförderlich, während einfache Rückmeldungen (nur Richtig/Falsch) geringe Effekte zeigen (F72).",
+ "karten": [
+  {
+   "id": "sb1-v8-k01",
+   "vl": 8,
+   "vorne": "Was bedeutet **Kognitive Aktivierung** als Tiefenmerkmal von Unterricht?",
+   "hinten": "Der Prozess der aktiven und vertieften geistigen Auseinandersetzung der Schüler:innen mit dem Lernstoff. Kognitive Aktivierung",
+   "folie": 23,
+   "paar": [
+    "Kognitive Aktivierung",
+    "Aktive mentale Auseinandersetzung der Lernenden mit Inhalten"
+   ]
+  },
+  {
+   "id": "sb1-v8-k02",
+   "vl": 8,
+   "vorne": "Was bedeutet **Konstruktive Unterstützung** im Unterricht?",
+   "hinten": "Das Ausmaß, in dem Lehrkräfte Schüler:innen bei Schwierigkeiten helfen und Lernprozesse begleiten. Konstruktive Unterstützung",
+   "folie": 56,
+   "paar": [
+    "Konstruktive Unterstützung",
+    "Hilfestellung bei Verständnisschwierigkeiten und Begleitung"
+   ]
+  },
+  {
+   "id": "sb1-v8-k03",
+   "vl": 8,
+   "vorne": "Was bezeichnet das **Potenzial zur kognitiven Aktivierung**?",
+   "hinten": "Den Anforderungsgehalt des Unterrichts zur mentalen Auseinandersetzung mit dem Gegenstand. Potenzial zur kognitiven Aktivierung",
+   "folie": 27,
+   "paar": [
+    "Potenzial zur kognitiven Aktivierung",
+    "Anforderungsgehalt des Unterrichts zur mentalen Verarbeitung"
+   ]
+  },
+  {
+   "id": "sb1-v8-k04",
+   "vl": 8,
+   "vorne": "Welcher Unterschied besteht zwischen **Aufgabenselektion** und **Aufgabenimplementation**?",
+   "hinten": "Selektion betrifft die Auswahl der gestellten Aufgaben, Implementation die Begleitung bei der Bearbeitung. Aufgabenselektion vs. Aufgabenimplementation",
+   "folie": 30,
+   "paar": [
+    "Aufgabenselektion",
+    "Auswahl der gestellten Aufgaben im Unterricht"
+   ]
+  },
+  {
+   "id": "sb1-v8-k05",
+   "vl": 8,
+   "vorne": "Was versteht man unter **Fehlerkultur** nach Oser und Spychiger?",
+   "hinten": "Die Haltung und der Umgang im Unterricht damit, wenn Äußerungen von Erwartungen abweichen. Fehlerkultur",
+   "folie": 66,
+   "paar": [
+    "Fehlerkultur",
+    "Haltung und Umgang mit Abweichungen von Lernnormen"
+   ]
+  },
+  {
+   "id": "sb1-v8-k06",
+   "vl": 8,
+   "vorne": "Was unterscheidet **einfache Rückmeldungen** von **elaborierten Rückmeldungen**?",
+   "hinten": "Einfache nennen nur Richtig/Falsch, elaborierte geben Hinweise zu Lösungsansätzen und Verständnis. Einfaches vs. elaboriertes Feedback",
+   "folie": 72,
+   "paar": [
+    "Elaborierte Rückmeldung",
+    "Feedback mit Hinweisen zu Lösungsansätzen und Verständnis"
+   ]
+  },
+  {
+   "id": "sb1-v8-k07",
+   "vl": 8,
+   "vorne": "Was besagt das Prinzip **Learning by Thinking** im Vergleich zu **Learning by Doing**?",
+   "hinten": "Bloße äußere Aktivität reicht nicht aus; entscheidend für den Lernerfolg sind die mentalen Prozesse. Learning by Thinking",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v8-k08",
+   "vl": 8,
+   "vorne": "Welche zwei Hauptkategorien von Strategien beim **Scaffolding** unterscheiden van de Pol et al. (2010)?",
+   "hinten": "Diagnostische Strategien und instruktionale Strategien. Scaffolding-Strategien",
+   "folie": 59
+  },
+  {
+   "id": "sb1-v8-k09",
+   "vl": 8,
+   "vorne": "Was bedeutet **Bermuda-Dreieck der Fehlerkorrektur** nach Oser und Spychiger?",
+   "hinten": "Eine fehlerfeindliche Praxis, bei der die Lehrkraft nach einer falschen Antwort sofort ein anderes Kind aufruft. Bermuda-Dreieck der Fehlerkorrektur",
+   "folie": 68
+  },
+  {
+   "id": "sb1-v8-k10",
+   "vl": 8,
+   "vorne": "Was ist der Unterschied zwischen **Oberflächenmerkmalen** und **Tiefenmerkmalen** von Unterricht?",
+   "hinten": "Oberflächenmerkmale sind sichtbare Formen (z.B. Methoden), Tiefenmerkmale betreffen Lehr-Lernprozesse. Oberflächen- und Tiefenmerkmale",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v8-k11",
+   "vl": 8,
+   "vorne": "Welche beiden Hauptaspekte umfasst **Konstruktive Unterstützung** nach den Folien?",
+   "hinten": "Sensitivität/Responsivität bezüglich Lernprozessen und Herstellen einer positiven Beziehungsqualität. Aspekte konstruktiver Unterstützung",
+   "folie": 57
+  },
+  {
+   "id": "sb1-v8-k12",
+   "vl": 8,
+   "vorne": "Wie unterscheidet sich **Stoffschwierigkeit** von **kognitiven Prozessen**?",
+   "hinten": "Stoffschwierigkeit beschreibt den Inhalt, kognitive Aktivierung beschreibt den Lernprozess auf jedem Niveau. Stoffschwierigkeit vs. kognitive Prozesse",
+   "folie": 44
+  },
+  {
+   "id": "sb1-v8-k13",
+   "vl": 8,
+   "vorne": "Welches Ergebnis zeigte die Metaanalyse von **Cornelius-White (2007)** zur Lehrkraft-Schüler:innen-Beziehung?",
+   "hinten": "Positiver Zusammenhang von Empathie und Wärme mit Noten, Leistung, Motivation und Mitarbeit. Metaanalyse Cornelius-White (2007)",
+   "folie": 60
+  },
+  {
+   "id": "sb1-v8-k14",
+   "vl": 8,
+   "vorne": "Was besagen internationale Befunde (z. B. **TIMS-Video 1995**) zur Häufigkeit kognitiv aktivierender Aufgaben im deutschen Unterricht?",
+   "hinten": "Das kognitive Aktivierungspotenzial im deutschen Unterricht ist im Vergleich eher niedrig. Forschungsbefunde kognitive Aktivierung",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v8-k15",
+   "vl": 8,
+   "vorne": "Welche Bedeutung hat **Autonomieunterstützung** als Maßnahme konstruktiver Unterstützung?",
+   "hinten": "Einräumen von Wahlmöglichkeiten und Ermutigung zu selbstreguliertem Handeln. Autonomieunterstützung",
+   "folie": 74
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb1-v8-f01",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Im Sachunterricht lässt Grundschullehrer Herr Braun die Kinder beim Thema 'Schmelzen von Eis' in Gruppen Experimente machen. Die Schülerinnen und Schüler sind eifrig dabei, Eiswürfel zu zertrümmern und mit Stoppuhren zu spielen, diskutieren jedoch nicht über die physikalischen Ursachen. Wie ist diese Situation hinsichtlich kognitiver Aktivität und Verhaltensaktivität einzuordnen?",
+   "antworten": [
+    "Hohe Verhaltensaktivität bei niedriger kognitiver Aktivität.",
+    "Hohe kognitive Aktivität bei niedriger Verhaltensaktivität.",
+    "Hohe kognitive Aktivität bei hoher Verhaltensaktivität.",
+    "Niedrige kognitive Aktivität bei niedriger Verhaltensaktivität.",
+    "Optimales Scaffolding in der Zone der proximalen Entwicklung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Kinder sind motorisch und handlungsmäßig sehr aktiv (hohe Verhaltensaktivität), setzen sich aber mental nicht vertieft mit dem Lerngegenstand auseinander (niedrige kognitive Aktivität) (F42, F48).",
+   "folie": "42–48"
+  },
+  {
+   "id": "sb1-v8-f02",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Frau Müller korrigiert im Mathematikunterricht eine falsche Schülerantwort nicht sofort selbst. Stattdessen stellt sie eine Gegenfrage, um die Denkweise des Schülers nachzuvollziehen, und bittet die Klasse, den Ansatz gemeinsam zu besprechen. Welches Prinzip zeigt sich hier?",
+   "antworten": [
+    "Fehlerfreundliche Fehlerkultur",
+    "Bermuda-Dreieck der Fehlerkorrektur",
+    "Fehlerfeindliche Fehlerkultur",
+    "Reine Verhaltensaktivierung",
+    "Einfache Rückmeldung (knowledge of results)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Fehler werden als Lerngelegenheiten genützt, die Denkprozesse werden erkundet und die Klasse wird in den Diskurs einbezogen (F69).",
+   "folie": 69
+  },
+  {
+   "id": "sb1-v8-f03",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Eine Grundschullehrkraft schaut sich während der Einzelarbeitsphase die ausgefüllten Arbeitsblätter der Kinder an, um zu erkennen, wo noch Fehlvorstellungen liegen. Welcher Scaffolding-Strategie nach van de Pol et al. (2010) entspricht dieses Verhalten?",
+   "antworten": [
+    "Diagnostische Strategie: Schriftliche Dokumente einsehen",
+    "Instruktionale Strategie: Instruieren",
+    "Instruktionale Strategie: Modellieren",
+    "Instruktionale Strategie: Rückmelden",
+    "Diagnostische Strategie: Autonomieunterstützung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Einsehen von schriftlichen Dokumenten zur Erfassung von Denkweisen zählt zu den diagnostischen Strategien des Scaffolding (F59).",
+   "folie": 59
+  },
+  {
+   "id": "sb1-v8-f04",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Herr Becker gibt einer Schülerin auf ihre Zeichnung folgendes Feedback: 'Das ist falsch, schau dir noch einmal die Seite 40 an.' Welcher Kategorie lässt sich diese Rückmeldung zuordnen und wie wirkt sie auf das Lernen?",
+   "antworten": [
+    "Einfache Rückmeldung mit meist geringer Wirkung auf das Lernen.",
+    "Elaborierte Rückmeldung mit hoher positiver Wirkung auf das Lernen.",
+    "Autonomieunterstützendes Feedback zur Selbstregulation.",
+    "Diagnostische Strategie zur Ermittlung des Lernstands.",
+    "Instruktionale Strategie des Modellierens."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Rückmeldungen, die sich lediglich auf Richtig/Falsch oder reine Lösungsverweise beschränken, sind einfache Rückmeldungen und zeigen meist geringe Effekte (F72).",
+   "folie": 72
+  },
+  {
+   "id": "sb1-v8-f05",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welcher Dimension der Unterrichtsqualität wird die Anregung der Lernenden zur vertieften Auseinandersetzung mit Inhalten zugeordnet?",
+   "antworten": [
+    "Kognitive Aktivierung",
+    "Klassenführung (Classroom Management)",
+    "Konstruktive Unterstützung",
+    "Oberflächenmerkmale",
+    "Organisationsformen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Anregung zur aktiven und vertieften Auseinandersetzung mit Lernstoff definiert das Tiefenmerkmal der kognitiven Aktivierung (F23).",
+   "folie": 23
+  },
+  {
+   "id": "sb1-v8-f06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Warum garantiert eine kognitiv anspruchsvolle Aufgabenstellung allein noch keine kognitive Aktivierung im Unterricht?",
+   "antworten": [
+    "Weil kognitive Aktivierung von den individuellen Voraussetzungen der Lernenden wie Vorwissen abhängt.",
+    "Weil kognitive Aktivierung nur in der Sekundarstufe I möglich ist.",
+    "Weil Aufgabenstellung und Aufgabenimplementation identische Konstrukte sind.",
+    "Weil dafür zwingend Gruppenarbeit durchgeführt werden muss.",
+    "Weil kognitive Aktivierung ausschließlich bei mathematischen Aufgaben gelingt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Ob eine Aufgabe kognitiv aktivierend wirkt, hängt stark vom Vorwissen und dem Vernetzungsgrad der Lernenden ab (F44).",
+   "folie": 44
+  },
+  {
+   "id": "sb1-v8-f07",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussage beschreibt das 'Bermuda-Dreieck der Fehlerkorrektur' nach Oser und Spychiger (2005)?",
+   "antworten": [
+    "Nach einer falschen Schülerantwort übergeht die Lehrkraft das Kind und ruft sofort ein anderes auf.",
+    "Die Lehrkraft bespricht den Fehler gemeinsam mit der Klasse an der Tafel.",
+    "Schüler:innen korrigieren ihre Fehler selbstständig in Einzelarbeit.",
+    "Die Lehrkraft gibt elaboriertes Feedback zur Fehlersuche.",
+    "Fehler werden im Unterricht vollständig ignoriert und nicht angemerkt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Bermuda-Dreieck nimmt die Lehrkraft nach einem Fehler direkt eine andere Person dran, um die Antwort korrigieren zu lassen (F68, F70).",
+   "folie": 68
+  },
+  {
+   "id": "sb1-v8-f08",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche der folgenden Maßnahmen zählt zur Autonomieunterstützung im Unterricht nach Kunter & Trautwein (2026)?",
+   "antworten": [
+    "Bereitstellung von Wahlmöglichkeiten bei Aufgaben",
+    "Direkte Korrektur von Schülerfehlern",
+    "Strikte Vorgabe eines einzigen Lösungswegs",
+    "Verwendung von Sarkasmus zur Leistungssteigerung",
+    "Verzicht auf jegliche Hilfestellungen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bereitstellung von Wahlmöglichkeiten ist eine explizite Form der Autonomieunterstützung (F74).",
+   "folie": 74
+  },
+  {
+   "id": "sb1-v8-f09",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Wie hängen Vorwissen und Arbeitsgedächtnis bei anspruchsvollen Denkprozessen zusammen?",
+   "antworten": [
+    "Gut abrufbares Vorwissen entlastet das Arbeitsgedächtnis und macht Kapazität für andere Prozesse frei.",
+    "Hohes Vorwissen überfordert das Arbeitsgedächtnis bei kognitiver Aktivierung.",
+    "Das Arbeitsgedächtnis wird durch Vorwissen nicht beeinflusst.",
+    "Vorwissen ist nur bei einfachen Routineaufgaben relevant.",
+    "Kognitiv aktivierende Aufgaben erfordern kein bereichsspezifisches Vorwissen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Leicht abrufbares Vorwissen entlastet das Arbeitsgedächtnis, sodass mentale Kapazität für anspruchsvolle Denkprozesse bereitsteht (F47).",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v8-f10",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche zwei Aspekte gehören laut Folien zur Konstruktiven Unterstützung?",
+   "antworten": [
+    "Sensitivität/Responsivität bezüglich Lernprozessen und Beziehungsqualität",
+    "Klassenführung und Unterrichtsstörungen",
+    "Oberflächenmerkmale und Tiefenmerkmale",
+    "Aufgabenselektion und Aufgabenimplementation",
+    "Stoffschwierigkeit und Verhaltensaktivität"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Konstruktive Unterstützung untergliedert sich in Sensitivität/Responsivität sowie Beziehungsqualität (F57).",
+   "folie": 57
+  },
+  {
+   "id": "sb1-v8-f11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was kennzeichnet eine fehlerfeindliche Unterrichtskultur nach Oser & Spychiger (2005)?",
+   "antworten": [
+    "Fehler werden als Defizite verstanden und direkt korrigiert oder ignoriert.",
+    "Fehler werden als willkommene Lerngelegenheiten genutzt.",
+    "Schüler:innen werden ermuntert, eigene Denkfehler im Diskurs zu erklären.",
+    "Lehrkräfte gehen offen mit eigenen Fehlern um.",
+    "Die Lehrkraft stellt vertiefende Fragen zum Schülerdenken."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "In einer fehlerfeindlichen Kultur gelten Fehler als etwas Negatives und werden rasch übergangen oder direkt korrigiert (F66, F69).",
+   "folie": "66–69"
+  },
+  {
+   "id": "sb1-v8-f12",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Was unterscheidet Oberflächenmerkmale von Tiefenmerkmalen des Unterrichts?",
+   "antworten": [
+    "Oberflächenmerkmale sind äußere Formen (Sichtebene), Tiefenmerkmale betreffen die Lehr-Lernprozesse.",
+    "Tiefenmerkmale sind leicht beobachtbar, Oberflächenmerkmale sind unsichtbar.",
+    "Oberflächenmerkmale beziehen sich nur auf Diagnostik.",
+    "Tiefenmerkmale betreffen ausschließlich Prüfungsformate.",
+    "Es gibt keinen Unterschied zwischen beiden Ebenen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Oberflächenmerkmale umfassen Organisations- und Sozialformen, Tiefenmerkmale die eigentlichen Lehr-Lernprozesse wie kognitive Aktivierung (F21).",
+   "folie": 21
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v8-a01",
+   "vl": 8,
+   "text": "Mentale Aktivität ist gleichbedeutend mit hoher Verhaltensaktivität der Schüler:innen im Unterricht.",
+   "wahr": false,
+   "erklaerung": "Mentale Aktivität unterscheidet sich von Verhaltensaktivität; bloßes Tun ('Learning by Doing') garantiert kein vertieftes Denken ('Learning by Thinking') (F41, F42).",
+   "folie": "41–42"
+  },
+  {
+   "id": "sb1-v8-a02",
+   "vl": 8,
+   "text": "Kognitive Aktivierung beschreibt den Lernprozess auf Seiten der Schüler:innen, nicht die Schwierigkeit des Inhalts.",
+   "wahr": true,
+   "erklaerung": "Kognitive Aktivierung bezieht sich auf die mentale Auseinandersetzung und ist auf jedem Fähigkeitsniveau möglich (F27, F44).",
+   "folie": "27–44"
+  },
+  {
+   "id": "sb1-v8-a03",
+   "vl": 8,
+   "text": "Empirische Studien zeigen, dass das Potenzial zur kognitiven Aktivierung im deutschen Unterricht sehr hoch ist.",
+   "wahr": false,
+   "erklaerung": "Forschungsbefunde (z. B. TIMS-Videostudie) belegen, dass die kognitive Aktivierung im deutschen Unterricht wie auch international eher niedrig ist (F37, F52).",
+   "folie": "37–52"
+  },
+  {
+   "id": "sb1-v8-a04",
+   "vl": 8,
+   "text": "Einfache Rückmeldungen (knowledge of results) zeigen in der Regel starke positive Effekte auf das Lernen.",
+   "wahr": false,
+   "erklaerung": "Einfache Rückmeldungen zeigen meist geringe Effekte auf das Lernen; elaborierte Rückmeldungen sind wirksamer (F72).",
+   "folie": 72
+  },
+  {
+   "id": "sb1-v8-a05",
+   "vl": 8,
+   "text": "Nach Oser und Spychiger zeichnet sich eine fehlerfreundliche Kultur dadurch aus, dass Fehler als Lerngelegenheiten genützt werden.",
+   "wahr": true,
+   "erklaerung": "In einer fehlerfreundlichen Kultur dienen Fehler dem Verständnis von Denkprozessen und werden konstruktiv eingebunden (F69).",
+   "folie": 69
+  },
+  {
+   "id": "sb1-v8-a06",
+   "vl": 8,
+   "text": "Scaffolding findet in der Zone der proximalen Entwicklung nach Vygotsky statt.",
+   "wahr": true,
+   "erklaerung": "Unterstützung beim Scaffolding setzt genau in der Zone der proximalen Entwicklung an (F58).",
+   "folie": 58
+  },
+  {
+   "id": "sb1-v8-a07",
+   "vl": 8,
+   "text": "Diagnostische Strategien des Scaffolding beinhalten das Erklären von Fachinhalten und Modellieren von Lösungsschritten.",
+   "wahr": false,
+   "erklaerung": "Erklären und Modellieren sind instruktionale Strategien. Diagnostische Strategien umfassen Fragen stellen und Dokumente einsehen (F59).",
+   "folie": 59
+  },
+  {
+   "id": "sb1-v8-a08",
+   "vl": 8,
+   "text": "Eine positive Beziehung zwischen Lehrkraft und Schüler:innen hängt laut Metaanalysen positiv mit Noten und Testleistungen zusammen.",
+   "wahr": true,
+   "erklaerung": "Cornelius-White (2007) belegt positive Zusammenhänge von Empathie und Wärme mit Leistungs- und Einstellungsmaßen (F60).",
+   "folie": 60
+  },
+  {
+   "id": "sb1-v8-a09",
+   "vl": 8,
+   "text": "Kognitive Aktivierung kann nur bei anspruchsvollem Grundwissen der Sekundarstufe angewendet werden.",
+   "wahr": false,
+   "erklaerung": "Kognitive Aktivierung ist auf jedem Fähigkeitsniveau und auch in der Primarstufe möglich (F44, F45).",
+   "folie": "44–45"
+  },
+  {
+   "id": "sb1-v8-a10",
+   "vl": 8,
+   "text": "Autonomieunterstützung beinhaltet unter anderem das Bereitstellen von Wahlmöglichkeiten und die Erklärung von Regeln.",
+   "wahr": true,
+   "erklaerung": "Wahlmöglichkeiten und Ko-Konstruktion von Regeln sind zentrale Elemente der Autonomieunterstützung (F74).",
+   "folie": 74
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb1-v8-r01",
+   "vl": 8,
+   "frage": "In welcher Reihenfolge verläuft die aktive Informationsverarbeitung im Gedächtnismodell laut den Vorlesungsfolien?",
+   "schritte": [
+    "Aufnahme von Umweltreizen im Sensorischen Register",
+    "Selegieren relevanter Informationen in das Arbeitsgedächtnis",
+    "Integrieren und Speichern von Informationen im Langzeitgedächtnis",
+    "Abruf von Wissen und Erzeugung von Output"
+   ],
+   "erklaerung": "Informationen werden selegiert, im Arbeitsgedächtnis verarbeitet, im Langzeitgedächtnis integriert/gespeichert und bei Bedarf abgerufen (F26).",
+   "folie": 26
+  }
+ ]
+}

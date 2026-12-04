@@ -1,0 +1,434 @@
+# Schulze 2023.pdf
+Pfad: Claude/Eingang/FD1 Literaturdidaktik
+Id: 1xdXEfNElzNiaTP6K6YMM6YKicP0Bzk9D
+## S1
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+W. Kohlhammer GmbH
+## S2
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+W. Kohlhammer GmbH
+## S3
+Die Herausgeberin
+
+ Prof. Dr. Erika Schulze lehrt Kindheits- und Jugendsoziologie an der Fachhoch-
+ schule Bielefeld.
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ W. Kohlhammer GmbH
+## S4
+Erika Schulze (Hrsg.)
+
+ Diversität im Kinderbuch
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Wie Vielfalt (nicht) vermittelt wird
+
+ Verlag W. Kohlhammer
+
+ W. Kohlhammer GmbH
+## S5
+Dieses Werk einschließlich aller seiner Teile ist urheberrechtlich geschützt. Jede Verwendung
+ außerhalb der engen Grenzen des Urheberrechts ist ohne Zustimmung des Verlags unzulässig
+ und strafbar. Das gilt insbesondere für Vervielfältigungen, Übersetzungen, Mikroverfilmungen
+ und für die Einspeicherung und Verarbeitung in elektronischen Systemen.
+ Die Wiedergabe von Warenbezeichnungen, Handelsnamen und sonstigen Kennzeichen in
+ diesem Buch berechtigt nicht zu der Annahme, dass diese von jedermann frei benutzt werden
+ dürfen. Vielmehr kann es sich auch dann um eingetragene Warenzeichen oder sonstige ge-
+ schützte Kennzeichen handeln, wenn sie nicht eigens als solche gekennzeichnet sind.
+ Es konnten nicht alle Rechtsinhaber von Abbildungen ermittelt werden. Sollte dem Verlag
+ gegenüber der Nachweis der Rechtsinhaberschaft geführt werden, wird das branchenübliche
+ Honorar nachträglich gezahlt.
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Dieses Werk enthält Hinweise/Links zu externen Websites Dritter, auf deren Inhalt der
+ Verlag keinen Einfluss hat und die der Haftung der jeweiligen Seitenanbieter oder -betreiber
+ unterliegen. Zum Zeitpunkt der Verlinkung wurden die externen Websites auf mögliche
+ Rechtsverstöße überprüft und dabei keine Rechtsverletzung festgestellt. Ohne konkrete Hin-
+ weise auf eine solche Rechtsverletzung ist eine permanente inhaltliche Kontrolle der verlinkten
+ Seiten nicht zumutbar. Sollten jedoch Rechtsverletzungen bekannt werden, werden die be-
+ troffenen externen Links soweit möglich unverzüglich entfernt.
+
+ 1. Auflage 2023
+
+ Alle Rechte vorbehalten
+ © W. Kohlhammer GmbH, Stuttgart
+ Gesamtherstellung: W. Kohlhammer GmbH, Stuttgart
+
+ Print:
+ ISBN 978-3-17-037986-2
+
+ E-Book-Formate:
+ pdf: ISBN 978-3-17-037987-9
+ epub: ISBN 978-3-17-037988-6
+
+ W. Kohlhammer GmbH
+## S6
+Inhaltsverzeichnis
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ 1 Einleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+ Erika Schulze
+
+ 2 Woanders hingehen. Migration im Kinderbuch – Kinderbuch
+ in der Migrationsgesellschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+ Viola B. Georgi, Janina M. Vernal Schmidt, Agata Wiezorek
+
+ 3 Rassifizierung in der Kindheit – Rassismus in Kinder- und
+ Jugendbüchern aufspüren? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+ Jens Mätschke-Gabel
+
+ 4 Von Ballettunterricht und plappernden Fernsehern. Soziale
+ Lage, Klassenbias und Armut im Kinderbuch . . . . . . . . . . . . . . . . . . 44
+ Melanie Plößer, Erika Schulze
+
+ 5 Familiennormen in Kinderbüchern. Eine
+ heteronormativitätskritische Betrachtung . . . . . . . . . . . . . . . . . . . . . . 58
+ Raphael Bak, Noelle O’Brien-Coker, Niki Vetter
+
+ 6 Geschlechtersensible Kinderliteratur . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+ Ulrike Becker, Marisa Beckmann
+
+ 7 »Alle behindert!« Zur Konstruktion von Behinderung im
+ Kinderbuch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 88
+ Teresa Vielstädte
+
+ 8 »… dann wäre das meine Familie«. Kindliche Perspektiven
+ im Kontext diversitätsbewusster Kinderliteratur . . . . . . . . . . . . . . 102
+ Erika Schulze
+
+ 9 Spiegel, Fenster und die Glasschiebetür.
+ Diskriminierungskritische Diversität im Kinderbuch . . . . . . . . . 117
+ Paula Humborg, Gabriele Koné
+
+ 5
+
+ W. Kohlhammer GmbH
+## S7
+Inhaltsverzeichnis
+
+ 10 Mehrsprachige Kinder- und Jugendliteratur. Neue
+ Perspektiven für Kinder mit der Zweitsprache Deutsch . . . . . . . 132
+ Yüksel Ekinci
+
+ 11 Kinderspielzeug aus diversitätsbewusster Perspektive.
+ Spielmaterialien rassismuskritisch reflektiert . . . . . . . . . . . . . . . . . . 144
+ Yasmina Gandouz-Touati
+
+ 12 Diversität im Kinderfernsehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 157
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Maya Götz
+
+ Autor*innenverzeichnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 170
+
+ Glossar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
+
+ 6
+
+ W. Kohlhammer GmbH
+## S8
+1 Einleitung
+ Erika Schulze
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Bücher nehmen einen zentralen Platz im Aufwachsen und im Alltag insbesondere
+ jüngerer Kinder ein, denn sie eröffnen ihnen eigene Sinnwelten – ungeachtet der
+ Entwicklung und des gestiegenen Einflusses elektronischer Medien. Sie ermögli-
+ chen Ausflüge in unbekannte und fantastische Welten, sind Begleiter von täglichen
+ Ritualen (z. B. beim Zubettgehen) und können sowohl Trost spenden als auch
+ Unterstützung bei der Bewältigung emotionaler Herausforderungen bieten. Diesen
+ hohe Stellenwert von Büchern im Alltag von Kindern bestätigt auch die aktuelle
+ miniKIM-Studie, in der die Mediennutzung von Kleinkindern mit einer Befragung
+ von Haupterzieher*innen, d. h. zumeist von Müttern, untersucht wurde. Dort
+ nimmt die Beschäftigung mit Büchern den dritten Platz der Alltagsaktivitäten von
+ zwei- bis fünfjährigen Kindern ein – nach dem Spiel inner- oder außerhalb des
+ Hauses. 70 % der befragten Bezugspersonen geben eine tägliche oder nahezu tägli-
+ che Beschäftigung mit Büchern für diese Altersgruppe an, was sowohl das eigene
+ oder gemeinsame Anschauen, das Vorlesen oder auch Selbstlesen umfassen kann
+ (Medienpädagogischer Forschungsverbund 2020a, S. 11). Dabei ist dieser Anteil seit
+ der Vorläuferstudie sogar noch deutlich gestiegen, denn 2014 beschäftigten sich
+ lediglich 43 % Kinder (nahezu) jeden Tag mit Büchern (ebd., S. 27). Mit steigendem
+ Kindesalter sinkt jedoch die Bedeutung des Mediums Buch, wie die KIM-Studie
+ zeigt: In der Altersgruppe der Sechs- bis 13-Jährigen lesen nur noch 16 % nahezu
+ täglich in ihrer Freizeit, weitere 39 % noch ein- bis mehrmals wöchentlich, 45 % der
+ Kinder dieser Altersgruppe lesen nur selten oder gar nicht (Medienpädagogischer
+ Forschungsverbund 2020b, S. 27). Mit zunehmendem Alter nimmt die Lesehäu-
+ figkeit kontinuierlich ab und die geschlechtsspezifischen Unterschiede werden
+ größer, da Mädchen häufiger zu Büchern greifen als Jungen (ebd.).
+ Auch aus pädagogischer und Bildungsperspektive sind Kinderbücher bedeutsam,
+ weshalb sie auch als »Miterzieher von Kindern« zu begreifen sind (Fleischer & Hajok
+ 2017, S. 2). Sie unterstützen die Sprach- und Leseentwicklung, vermitteln nicht nur
+ Wissen auf unterhaltsame Weise, sondern auch Normen und Werte. Kinder erwei-
+ tern über das Medium Buch ihren Erfahrungshorizont und sie erfahren Unterstüt-
+ zung in der Bewältigung der eigenen Lebenssituation.
+ Die jungen Leser*innen sind dabei unterschiedlich situiert: Ob sie aus ökono-
+ misch abgesicherten bürgerlichen Verhältnissen kommen oder ihr Aufwachsen
+ durch Armut geprägt ist bzw. in welcher Familienkonstellation sie zu Hause leben,
+ ist genauso vielfältig wie der Umstand, ob sie ein- oder mehrsprachig aufwachsen
+ bzw. in der Großstadt oder auf dem Land leben. Vor dem Hintergrund gesell-
+ schaftlicher Pluralisierungs- und Globalisierungsprozesse hat diese Diversität kind-
+ licher Lebenskonstellationen in den letzten Jahrzehnten kontinuierlich zugenom-
+
+ 7
+
+ W. Kohlhammer GmbH
+## S9
+1 Einleitung
+
+ men: Familienformen haben sich vervielfältigt, Deutschland ist immer stärker
+ multilingual geprägt, immer mehr Kinder haben familiäre Bezüge und Beheima-
+ tungen in mehr als einem Land. Mit Blick auf die Literatur stellt sich damit auch die
+ Frage, ob sich diese Heterogenität kindlichen Lebens dort auch entsprechend nie-
+ derschlägt. Machen die vorhandenen Kinderbücher allen Kindern ein Identifikati-
+ onsangebot und ermöglichen es ihnen, sich in den Geschichten wiederzufinden?
+ Bücher vermitteln immer auch soziales Wissen – über die Funktionsweise dieser
+ Gesellschaft, über Normen und Selbstverständlichkeiten, über das Verständnis von
+ Zugehörigkeiten und Hierarchien. Bücher können gesellschaftliche Ungleichheiten
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ reproduzieren, Stereotype fortschreiben, aber diese auch irritieren bzw. aufbrechen.
+ Dabei vermitteln sie diese Botschaften oftmals bewusst, transportieren das gesell-
+ schaftliche Wissen aber manchmal auch eher beiläufig – über das Auslassen von
+ bestimmten Lebensrealitäten, über die Auswahl der Held*innen und Hinter-
+ grundfiguren und über die Vorstellung und Einbettung verschiedener Lebensrea-
+ litäten. Nicht zuletzt werden diese Botschaften auch über die Illustrationen ver-
+ mittelt, denen gerade in Bilderbüchern eine zentrale und eigenständige Bedeutung
+ zukommt. Zudem können diese Illustrationen die Geschichte und Botschaften
+ unterstreichen oder aber auch ergänzen und unterlaufen (Rendtorff 1999, S. 87).
+ Büchern und den in ihnen erzählten Geschichten kommt vor diesem Hinter-
+ grund eine nicht zu unterschätzende Relevanz für die Entwicklung der kindlichen
+ »Welt-, Selbst- und Anderenverhältnisse« zu (Burghardt & Klenk 2016, S. 62). Dieses
+ Thema wird in den verschiedenen Beiträgen dieses Sammelbandes aus unter-
+ schiedlichen Perspektiven beleuchtet. Damit können sie einen wichtigen Beitrag zur
+ »Diversity Education« leisten – einer Erziehung, die »vielfältige Zugänge zu Bildung
+ eröffnet und möglichst umfassende Partizipation in allen Lebensbereichen ermög-
+ licht« (Georgi 2017, S. 18). Sie zielt darauf ab, die Vielfalt und Individualität jedes
+ einzelnen Kindes zu fördern und seine bestmögliche Entfaltung zu unterstützen.
+ Der Buchmarkt selbst ist – was die hier fokussierte Perspektive betrifft – ambi-
+ valent und zugleich hochdynamisch. Auf der einen Seite ist er in Bewegung geraten,
+ nicht zuletzt vor dem Hintergrund sozialer Bewegungen, die Teilhabe- und De-
+ mokratiedefizite ausgehend von der Diversität der heutigen pluralen Gesellschaft
+ skandalisieren und dabei auch die Frage nach deren Repräsentation stellen. Gerade
+ in den letzten zwei Jahren lässt sich hier eine gewachsene Selbstverständlichkeit
+ finden, die gesellschaftliche Pluralisierung und Diversität in den Geschichten auf-
+ zugreifen, verschiedene Lebensweisen gleichberechtigt abzubilden und Stereotype
+ abzubauen. Dieser Wandel lässt sich insbesondere in Bilderbüchern beobachten, die
+ sich an jüngere Kinder richten.
+ Zugleich steht diesen Veröffentlichungen weiterhin ein umfassendes Segment
+ von Kinderbüchern gegenüber, an denen die gesellschaftliche Diversität spurlos
+ vorbeigegangen ist, in denen stereotype Geschlechterbilder oder aber koloniale,
+ rassifizierende Narrative ungebrochen reproduziert werden. Dies offenbart bereits
+ ein erster Blick in die Auslagen der großen Buchhandelsketten.
+ Die fachwissenschaftliche Diskussion um Diversität und Kinderbuch, der kriti-
+ sche Blick auf die Reproduktion von Ungleichheitsverhältnissen und Stereotypen,
+ aber auch die Frage nach ihrem kritischen Potenzial wird seit Langem geführt: Sie
+ findet sowohl im Kontext inklusiver Pädagogik und vorurteilsbewusster Erziehung
+
+ 8
+
+ W. Kohlhammer GmbH
+## S10
+1 Einleitung
+
+ als auch in rassismuskritischen und geschlechterreflexiven Debatten statt. Sie erfolgt
+ aus erziehungs- und sozialwissenschaftlicher Perspektive, aber auch in der Litera-
+ turwissenschaft, wobei die verschiedenen Diversitäts- und Ungleichheitsdimensio-
+ nen unterschiedlich stark ausgearbeitet sind. So finden sich beispielsweise ge-
+ schlechtsreflexive oder rassismuskritische Perspektiven auf Kinderbücher häufiger,
+ während die Fragen nach der Repräsentation von sozialer Herkunft oder Behinde-
+ rung deutlich weniger Thematisierung erfahren. Hinzu kommt, dass diese Thema-
+ tisierungen immer auch zeitlichen Schwankungen unterworfen sind: So fand das
+ Thema Geschlecht einen hohen Anklang in den 1990er bis zum Anfang der 2000er
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Jahre, in der Folgezeit ebbte die Zahl der Veröffentlichungen dann allerdings ab.
+ Nicht zuletzt wird deutlich, dass der Fokus meist auf Jugendliteratur liegt, wohin-
+ gegen eine kritische Analyse von Büchern für die Phase der mittleren und vor allem
+ frühen Kindheit deutlich seltener Berücksichtigung in der Wissenschaft findet.
+ Der vorliegende Sammelband will hier ansetzen und versteht sich als Fortsetzung
+ und Ergänzung der bisherigen Debatte. Mit einer Schwerpunktsetzung auf Kin-
+ derliteratur werden in diesem Buch verschiedene Perspektiven zusammengeführt –
+ entlang der großen Ungleichheitsdimensionen race-class-gender-body (Winker &
+ Degele 2010), die getrennt, wenn auch mit intersektionalen Einblicken ausbuch-
+ stabiert werden. Ergänzt wird dies durch einen Blick »über den Tellerrand« auf
+ Spielmaterialien und Kinderfernsehen. Der Zugang der Autor*innen ist dabei un-
+ terschiedlich: Sie argumentieren aus pädagogischen, soziologischen, sprach- und
+ medienwissenschaftlichen Perspektiven, kommen aus der Wissenschaft und aus der
+ Praxis, weisen aber auch aktivistische Bezüge auf.
+
+ So beleuchten Viola B. Georgi, Janina M. Vernal Schmidt und Agata Wiezorek in
+ ihrem Beitrag die vielfältigen Repräsentationen von Migration im Kinderbuch,
+ ausgehend von einer migrationspädagogisch verorteten Perspektive (c Kap. 2).
+ Dabei richten die Autorinnen einen kritischen Blick auf die Reise-, Abenteuer- und
+ Kolonialliteratur des 18. und 19. Jahrhunderts über Entwicklungslinien im
+ 20. Jahrhundert bis hin zu aktuellen Kinderbuchveröffentlichungen. Auf diese
+ Weise arbeiten sie die Kontinuität von Stereotypisierungen, → Othering1- und Sel-
+ fingprozessen sowie kolonialer und rassifizierender Narrative heraus. Darüber hin-
+ aus stellen sie exemplarisch aktuelle Bücher vor, die mit diesen Traditionen brechen
+ und unaufgeregt gesellschaftliche Diversität in einer Migrationsgesellschaft selbst-
+ verständlich widerspiegeln – mit migrantischen Protagonist*innen, die in den Ge-
+ schichten mit Handlungsmacht ausgestattet sind.
+ Vertiefend beschäftigt sich anschließend Jens Mätschke-Gabel mit dem Beitrag
+ der Kinderliteratur im Prozess der Rassifizierung in der Kindheit, ausgehend von
+ einer Auseinandersetzung mit dem Erlernen rassistischer Wissensbestände im Kin-
+ desalter und den – auch nach Positionierung – unterschiedlichen Auswirkungen auf
+ das Aufwachsen und die Identitätsentwicklung von Kindern (c Kap. 3). Der Autor
+ verschränkt drei Analyseperspektiven: 1. das Auffinden von Differenzlinien, 2. die
+ Inhaltsanalyse von rassifizierenden Ausprägungen und 3. die machtkritische Ein-
+
+ 1 Begriffe, die mit → versehen sind, werden im Glossar erläutert.
+
+ 9
+
+ W. Kohlhammer GmbH
+## S11
+1 Einleitung
+
+ ordnung von »einseitigen Geschichten«, die er an zahlreichen Beispielen von aktu-
+ ellen populären Kinderbüchern anwendet. Auf diese Weise gibt er ein Instrumen-
+ tarium für eine rassismussensible Auswahl von Kinderbüchern im pädagogischen
+ Alltag an die Hand, das durch abschließende Überlegungen für eine rassismuskri-
+ tische Begleitung von Kindern ergänzt wird.
+ Der Kategorie class im Kinderbuch spüren Melanie Plößer und Erika Schulze in
+ ihrem Beitrag nach – ein bislang in der deutschsprachigen Debatte wenig beleuch-
+ tetes Themenfeld (c Kap. 4). Sie fragen danach, ob und in welcher Weise unter-
+ schiedliche soziale Lagen, aber auch das Thema Armut im Kinderbuch repräsentiert
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ werden. Anknüpfend an die Forschung aus dem angloamerikanischen Raum ar-
+ beiten sie auch für Deutschland eine Dominanz von Ober- und Mittelschichtsper-
+ spektiven im Kinderbuch heraus, beispielhaft wird dies an der populären Conny-
+ Reihe veranschaulicht. Die Problematik einer solchen Thematisierung offenbart die
+ exemplarische Analyse eines der wenigen Bücher für jüngere Kinder, welches das
+ Leben unter Armutsbedingungen zum Inhalt hat. Zumeist geht damit die Dethe-
+ matisierung struktureller Ungleichheit und der klassistischen Stereotypen einher.
+ Im Zentrum des Beitrags von Ulrike Becker und Marisa Beckmann stehen Kin-
+ derbücher in ihrer Bedeutung von Geschlechtersozialisation (c Kap. 6). Ihre Analyse
+ zeigt das → heteronormative Paradigma und binär gedachte Geschlechterkon-
+ struktionen und die hiermit verbundenen Geschlechterbilder in der bestehenden
+ Kinderliteratur auf. Daran anknüpfend fragen sie, wie geschlechtersensible Kin-
+ derliteratur aussehen kann, die diese Normierungen und Kategorisierungen auf-
+ bricht. Dies wird anschließend an Beispielen diversitätsbewusster und gendersensi-
+ bler Bücher verdeutlicht und vertieft.
+ An heteronormativen Mustern in der Kinderliteratur setzen auch Raphael Bak,
+ Noelle O’Brien-Coker und Niki Vetter an, die sich dabei aber auf die Verhandlung
+ des Themas Familie eingrenzen, was bislang als Thema ebenfalls noch wenig Be-
+ achtung in der Wissenschaft fand (c Kap. 5). Dabei gehen sie einerseits der Frage
+ nach, wie das heteronormative Familienverständnis erzählerisch konstruiert und
+ reproduziert wird, andererseits stellen sie dar, wie Kinderliteratur diese Muster auch
+ infrage stellen kann. Im Zentrum stehen dabei sieben aktuelle und populäre Kin-
+ derbücher, die anhand zentraler Normkriterien von Familie kritisch untersucht
+ werden. Zwar findet nach ihren Analysen vereinzelt ein Aufbrechen der Hetero-
+ normativität statt, gleichzeitig wird diese jedoch mit großer Selbstverständlichkeit in
+ den Geschichten weitergetragen.
+ Einem weiteren, in der Diskussion bislang ebenfalls vernachlässigten Thema
+ wendet sich Teresa Vielstädte in ihrem anschließenden Beitrag zu, in dem sie eine
+ Bestandsaufnahme der Darstellung von Behinderung im Bilderbuch vornimmt
+ (c Kap. 7). Ausgehend von der Perspektive der Disability Studies arbeitet sie ver-
+ schiedene typische Repräsentationen des Themas sowie zentrale Topoi und Dar-
+ stellungsweisen der Protagonist*innen in den Geschichten heraus. Dies wird bei-
+ spielhaft durch die Analyse eines aktuellen Bilderbuches vertieft, das explizit das
+ Thema Behinderung aufgreift und multiperspektivisch verhandelt. Über diesen Weg
+ wird nicht nur die Herausforderung, sondern auch das Dilemma sichtbar, hierzu
+ eine angemessene Sprache und Bilder zu finden, ohne dabei vorhandene Diffe-
+ renzkategorien mit der Thematisierung zu reproduzieren.
+
+ 10
+
+ W. Kohlhammer GmbH
+## S12
+1 Einleitung
+
+ Die Perspektive der Kinder steht im Mittelpunkt des Beitrages von Erika Schulze
+ (c Kap. 8). Ausgangspunkt bildet ein exploratives Forschungsprojekt, in dem bei
+ und nach der Lektüre diversitätssensibler Bücher mit Kindern zwischen vier und
+ sechs Jahren das Gespräch mit ihnen gesucht wurde. Der Fokus liegt dabei auf der
+ Rekonstruktion der aktiven und facettenreichen Auseinandersetzung der Kinder
+ mit den Büchern und der damit verbundenen kindlichen Konstruktion gesell-
+ schaftlichen Wissens. Sichtbar wird ein ambivalentes Feld: Während sich auf der
+ einen Seite die Reproduktion gesellschaftlicher Normalitätskonstruktionen und die
+ Bedeutung von Kategorisierungen abzeichnet, zeigt sich auf der anderen Seite auch,
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ wie diese Konstruktionen von den Kindern entlang den Geschichten aktiv ausge-
+ handelt werden. Sichtbar wird, wie diversitätssensible Literatur Möglichkeitsräume
+ für die Positionierung mit der je eigenen Lebenswelt eröffnen kann und wie diese
+ von den Kindern aktiv aufgegriffen werden.
+ Im Anschluss an die Beiträge zu den verschiedenen Diversitäts- und Differenz-
+ kategorien in der aktuellen Kinderliteratur nähert sich der Beitrag von Paula
+ Humborg und Gabriele Koné dem Thema aus einer übergreifenden pädagogischen
+ Perspektive (c Kap. 9). Vor dem Hintergrund des Ansatzes vorurteilsbewusster Bil-
+ dung und Erziehung wird dabei die Bedeutung von (vorurteilsbewussten) Kinder-
+ büchern für das Aufwachsen von Kindern, für ihre Identitätsentwicklung und ihre
+ Bildungschancen verdeutlicht. Daran anknüpfend gibt der Beitrag Anregungen für
+ die diskriminierungssensible Auswahl und die kritische Analyse von Kinderbüchern
+ sowie für den Umgang mit stereotypen oder diskriminierenden Inhalten im päd-
+ agogischern Alltag.
+ Eine weitere pädagogische Perspektive nimmt Yüksel Ekinci ein, die sich in ihrem
+ Beitrag auf das Thema Mehrsprachigkeit fokussiert (c Kap. 10). Die Autorin arbeitet
+ die Bildungspotenziale mehrsprachiger Kinderliteratur heraus, denn das Aufgreifen
+ der verschiedenen Herkunftssprachen in Kinderbüchern vermittelt nicht nur eine
+ gesellschaftliche Anerkennung dieser Sprachen. Vielmehr kommt dem auch eine
+ zentrale Bedeutung für die Sprachentwicklung insbesondere von mehrsprachig
+ aufwachsenden Kindern zu, wie die Autorin vor dem Hintergrund auch eigener
+ Forschungen herausarbeitet.
+ Eine andere Perspektiverweiterung wählt Yasmina Gandouz-Touati in ihrem
+ Beitrag, der sich mit Kinderspielzeug aus einer diversitätsbewussten und rassis-
+ muskritischen Perspektive befasst (c Kap. 11). Aufgrund der hohen Bedeutung des
+ Spiels im kindlichen Alltag und für Prozesse der Identitätsentwicklung und der
+ Beschäftigung mit der Welt betont sie die Wichtigkeit, dass sich alle Kinder mit
+ ihren heterogenen Lebenswelten in Spielmaterialien wiederfinden können. Dabei
+ kommt sie in ihrer kritischen Analyse anhand von zahlreichen Beispielen zu dem
+ Schluss, dass stattdessen oftmals eine Reproduktion des ›Weißseins‹ durch Spiel-
+ materialen stattfindet, wenngleich sich auch hier eine langsame Veränderung zu
+ mehr Diversität abzeichnet. In ihren Schlussfolgerungen entwickelt sie zahlreiche
+ Impulse für die kindheitspädagogische Praxis.
+ Einem weiteren bedeutsamen Medium im kindlichen Alltag widmet sich Maya
+ Götz in ihrem Beitrag, in dem sie der Frage nachgeht, wie divers Kinderfernsehen im
+ deutschen Fernsehprogramm tatsächlich ist (c Kap. 12). Entlang der Kategorien
+ → Gender, natio-ethno-kultureller Hintergrund und Behinderung analysiert sie,
+
+ 11
+
+ W. Kohlhammer GmbH
+## S13
+1 Einleitung
+
+ welche Figuren in Kindersendungen vorkommen, wie diese repräsentiert sind und
+ welche Stereotype und Rassifizierungen dabei sichtbar werden. Mit Blick auf den
+ aktuellen Forschungsstand und anhand von zahlreichen Kinderfernsehsendungen
+ zeigt sie auf, dass die real existierende gesellschaftliche Vielfalt keine adäquate Re-
+ präsentation findet, wenngleich es einige wenige gelungene Ausnahmen gibt.
+Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
+
+ Literaturverzeichnis
+
+ Burghardt, L. & Klenk, F. C. (2016): Geschlechterdarstellungen in Bilderbüchern – eine em-
+ pirische Analyse. GENDER, 3, 61–80. Online verfügbar unter: https://www.budrich-jour
+ nals.de/index.php/gender/article/view/25306/22122, Zugriff am 30. 12. 2021.
+ Fleischer, S. & Hajok, D. (2017): Medienbildungsprozesse. Entwicklung von medienbezogenen
+ Kompetenzen in Kindheit und Jugend als Ansatzpunkt. In: B. Kracke & P. Noack (Hrsg.),
+ Handbuch Entwicklungs- und Erziehungspsychologie. Springer Reference Psychologie (S. 1
+ −25). Berlin: Springer.
+ Georgi, V. (2017): Diversity Education im Fokus Kultureller Bildung. Diskurse vernetzen und
+ Synergien nutzen. In: A. Eitzeroth & W. Schneider (Hrsg.), Partizipation als Programm.
+ Wege ins Theater für Kinder und Jugendliche (S. 15–26). Bielefeld: transcript.
+ Medienpädagogischer Forschungsverbund Südwest (Hrsg.) (2020a): miniKIM-Studie 2020.
+ Kleinkinder und Medien. Basisuntersuchung zum Medienumgang von Kleinkindern in
+ Deutschland. Online verfügbar unter: https://www.mpfs.de/fileadmin/files/Studien/mini
+ KIM/2020/lfk_miniKIM_ 2020_211020_WEB_barrierefrei.pdf, Zugriff am 30. 12. 2021.
+ Medienpädagogischer Forschungsverbund Südwest (Hrsg.) (2020b): KIM-Studie 2020. Kind-
+ heit, Internet, Medien. Basisuntersuchung zum Medienumgang 6- bis 13-Jähriger. Online
+ verfügbar unter: https://www.mpfs.de/fileadmin/files/Studien/KIM/2020/KIM-Studie2020_
+ WEB_final.pdf, Zugriff am 22. 02. 2022.
+ Rendtorff, B. (1999): Geschlechtstypisierende Aspekte in Kinderbüchern. In: B. Rendtorff & V.
+ Moser (Hrsg.), Geschlecht und Geschlechterverhältnisse in der Erziehungswissenschaft.
+ Eine Einführung (S. 85−102). Opladen: Leske + Budrich.
+ Winker, G. & Degele, N. (2010): Intersektionalität. Zur Analyse sozialer Ungleichheiten. (2.,
+ unveränderte Auflage). Bielefeld: transcript.
+
+ 12
+
+ W. Kohlhammer GmbH

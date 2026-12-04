@@ -1,0 +1,437 @@
+{
+ "quelle": "d0d57f8a7c63a8f2",
+ "art": 2,
+ "folien": 52,
+ "erstellt": "2026-12-04",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Erziehung sowie Innovation: Bildungsungleichheit",
+   "punkte": [
+    "Vorlesung von Prof. Dr. Birgit Becker im WS 2026/27"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "1. Soziale Ungleichheit und Bildungsungleichheit (Definition, Determinanten/Dimensionen, Spezialfall)",
+    "2. Beispiele in Deutschland, 3. Familiäre & 4. Schulische Einflussfaktoren, 5. Fazit"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Menschen als Angehörige sozialer Kategorien",
+   "punkte": [
+    "**Soziale Kategorie**: Menge von Personen mit gemeinsamem, sozial relevantem Merkmal",
+    "Sozial relevante Kriterien beeinflussen das aufeinander bezogene Verhalten von Menschen (Bolte, 1990)",
+    "Beispiele: Geschlecht, Alter, Beruf, Bildung, Staatsangehörigkeit, Herkunft, Religion"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Soziale Ungleichheit",
+   "punkte": [
+    "Ungleicher Zugang zu sozialen Positionen für Angehörige sozialer Kategorien (Solga et al., 2009)",
+    "Positionen sind systematisch mit vorteilhaften oder nachteiligen Lebensbedingungen verbunden"
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Determinanten und Dimensionen sozialer Ungleichheit",
+   "punkte": [
+    "**Determinanten** (Input): Merkmale wie Geschlecht, Klasse der Eltern (**ascribed**), Bildungsniveau, Beruf (**achieved**)",
+    "**Dimensionen** (Output): Vor- und Nachteile wie Bildung, Gesundheit, Wohnbedingungen, Einkommen, Armut, Arbeitslosigkeit",
+    "Ursache/Mechanismus verbindet Determinanten und Dimensionen (Solga et al., 2009)"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 8,
+   "titel": "Bildungsungleichheit",
+   "punkte": [
+    "Determinanten (Input): Geschlecht, Klasse der Eltern, Einwanderungsgeschichte",
+    "Dimensionen (Output): **Bildung-Outcomes** wie Kompetenzniveau (Mathe, Lesen), Bildungsübergänge, Noten, Abschlüsse",
+    "Familiäre und schulische Einflussfaktoren reproduzieren Bildungsungleichheit"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Gliederung: Beispiele für Bildungsungleichheit",
+   "punkte": [
+    "Übersicht zu Ungleichheiten nach sozialer Herkunft, Geschlecht und Einwanderungsgeschichte"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Soziale Herkunft",
+   "punkte": [
+    "Defined über **sozioökonomischer Status** der Eltern (multidimensional)",
+    "Besteht aus Bildung, beruflicher Stellung und Einkommen der Eltern"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Kompetenzunterschiede nach sozialer Herkunft",
+   "punkte": [
+    "Darstellung der Kompetenzunterschiede nach sozialer Herkunft aus der Bildungsberichterstattung (2026)"
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Bildungsbeteiligung nach sozialer Herkunft",
+   "punkte": [
+    "Darstellung der Bildungsbeteiligung im Bildungstrichter (BMBF, 2018)"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Geschlechtsspezifische Schulabschlüsse (2023)",
+   "punkte": [
+    "Vergleich von Frauen und Männern ohne Schulabschluss",
+    "Anteile an allgemeiner Hochschulreife und Studienberechtigtenquote (Statistisches Bundesamt 2025)"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Geschlechtsspezifische Ausbildungs- und Studienfachwahl",
+   "punkte": [
+    "Anteile von Frauen und Männern in MINT-Berufen",
+    "Verteilung in Abschlussprüfungen der Ingenieurwissenschaften und Lehramt Primarbereich"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Einwanderungsgeschichte",
+   "punkte": [
+    "Fragen zur Definition von Einwanderungsgeschichte und deren Anteil in Frankfurt"
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Anteil Bevölkerung mit Einwanderungsgeschichte",
+   "punkte": [
+    "**Einwanderungsgeschichte**: Selbst eingewandert oder beide Elternteile seit 1950 nach Deutschland eingewandert",
+    "Daten vom Statistischen Bundesamt (2024)"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Migrationshintergrund in Frankfurt (2024)",
+   "punkte": [
+    "Insgesamt 58,0 % mit Migrationshintergrund in Frankfurt"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Leistungen nach Zuwanderungshintergrund (2024)",
+   "punkte": [
+    "Mittelwerte der Leistung in Mathematik und Biologie nach Zuwanderungsstatus der Schüler und Eltern (Schotte et al., 2025)"
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Gliederung: Familiäre Einflussfaktoren",
+   "punkte": [
+    "Erklärungstheorien von Kohn, Bourdieu und Boudon"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Bildungsungleichheit: Ursachen",
+   "punkte": [
+    "Fokus auf familiäre und schulische Einflussfaktoren bei der Reproduktion von Bildungsungleichheit"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Schichtspezifische Sozialisation",
+   "punkte": [
+    "Sozioökonomischer Status prägt Sozialisation und Persönlichkeitsentwicklung",
+    "Sozialer Status wird in der Sozialisation unbewusst vererbt und reproduziert Ungleichheit"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Schichtspezifische Sozialisation nach Melvin Kohn",
+   "punkte": [
+    "Eltern vermitteln Lektionen aus den Lebensbedingungen ihrer eigenen sozialen Schicht (Kohn, 1969)",
+    "Bildung/Beruf prägen Werte (**Selbstbestimmtheit** vs. **Konformität**)",
+    "Wertvorstellungen leiten Erziehungsstile und beeinflussen schulische Leistungen"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Schichtspezifische Werte und Erziehungsstile",
+   "punkte": [
+    "Melvin Kohn (1969): **Schichtspezifische Sozialisation**",
+    "Bildung und berufliche Position → Wertvorstellungen (**Selbstbestimmtheit**, **Konformität**)",
+    "Wertvorstellungen → Erziehungswerte und Erziehungsstile",
+    "Erziehungsstile → schulische Leistungen"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Zirkelförmiger Verlauf",
+   "punkte": [
+    "Modell zum zirkelförmigen Verlauf der schichtspezifischen Sozialisation nach Hurrelmann (2006)"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Die Theorie von Pierre Bourdieu",
+   "punkte": [
+    "Kapitelsorten: **ökonomisches**, **kulturelles** und **soziales Kapital**",
+    "Drei Formen des kulturellen Kapitals: **inkorporiert**, **objektiviert**, **institutionalisiert** (Bourdieu, 1983)"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Sozialer Raum und Habitus",
+   "punkte": [
+    "Kapitalmenge und -zusammensetzung bestimmen Position im **sozialen Raum** und den Lebensstil",
+    "Der **Habitus** fungiert als Vermittlungsinstanz zwischen Klassenlage und Lebensstil"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Inkorporiertes kulturelles Kapital",
+   "punkte": [
+    "Personengebundene Bildung, erfordert Zeit für den Verinnerlichungsprozess",
+    "Bestandteil des **Habitus**, Wert ergibt sich aus Seltenheitswert",
+    "Beispiele: Sprechweise, Ausdrucksformen, Geschmack, Wissen, Kunstverständnis, Benehmen"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Vererbung von kulturellem Kapital",
+   "punkte": [
+    "Transmission von kulturellem Kapital erfolgt unbewusst in der Familie über Sozialisation von Eltern auf Kind"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Mittelschicht-Bias der Schule",
+   "punkte": [
+    "Führt zur Verfestigung bestehender Ungleichheiten (Bourdieu, 1977)"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Die Theorie von Boudon (1974)",
+   "punkte": [
+    "Schematische Darstellung der Theorie von Raymond Boudon (Neugebauer, 2010)"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Die Theorie von Boudon (1974) – Primärer Effekt",
+   "punkte": [
+    "**Primärer Effekt der sozialen Herkunft**: Unterschiedliche Verteilung der schulischen Leistung nach sozialer Schicht",
+    "Ursache: Unterschiede im „kulturellen Hintergrund“"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Die Theorie von Boudon (1974) – Sekundärer Effekt",
+   "punkte": [
+    "**Sekundärer Effekt der sozialen Herkunft**: Unterschiedliche Bildungsentscheidungen nach sozialer Schicht (selbst bei gleicher Leistung)",
+    "Ursache: Unterschiede in den wahrgenommenen Erträgen und Kosten höherer Bildung"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Die Theorie von Boudon (1974) – Grafik",
+   "punkte": [
+    "Grafische Darstellung zum Modell von Boudon (1974) nach Becker (2009)"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Gliederung",
+   "punkte": [
+    "Übersicht der Vorlesungsinhalte von Soziale Ungleichheit bis Fazit"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Bildungsungleichheit",
+   "punkte": [
+    "Determinanten (Input): Geschlecht, Klasse der Eltern, Einwanderungsgeschichte etc.",
+    "Dimensionen (Output): Kompetenzniveau in Mathe/Lesen, Bildungsübergänge, Bildungsabschlüsse",
+    "Ursache (Mechanismus): Familiäre und schulische Einflussfaktoren, die Bildungsungleichheit (re)produzieren"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Experiment von Rosenthal & Jacobson (1966, 1971)",
+   "punkte": [
+    "Teilnehmende: Lehrkräfte und Schüler:innen in 18 Klassen",
+    "Ablauf: Leistungstest t1, fiktive Rückmeldung an Lehrkräfte, gleicher Test t2 nach 8 Monaten",
+    "Experimentalbedingung: Zu zufälligen 20 % der Schüler:innen wurde großer Fortschritt vorhergesagt",
+    "Abhängige Variable: Fortschritt der Schüler:innen im IQ-Test zwischen t1 und t2"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Ergebnisse des Experiments von Rosenthal & Jacobson",
+   "punkte": [
+    "Durchschnittlicher Zuwachs im IQ-Test: Experimentalgruppe 12,2 vs. Kontrollgruppe 8,4"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Erwartungseffekte in der Schule",
+   "punkte": [
+    "**Self-fulfilling prophecy**: Erwartungen der Lehrkräfte beeinflussen deren Verhalten gegenüber Schüler:innen und somit deren Leistung"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Entstehung von Erwartungen an Schüler:innen",
+   "punkte": [
+    "Quellen: Vorkenntnisse, bisherige Erfahrungen und **Stereotype** / **Vorurteile**",
+    "Erwartungen an schulische Leistungen variieren entsprechend existierender Stereotype",
+    "Vorkenntnisse und Erfahrungen können bereits durch Stereotype beeinflusst sein"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Exkurs: Stereotype",
+   "punkte": [
+    "Definition: Kognitive Struktur mit Wissen, Überzeugungen und Erwartungen über eine soziale Gruppe",
+    "Wirkungen: Beeinflussung von Wahrnehmung/Informationsverarbeitung, automatische Aktivierung, verzerrte Verhalteninterpretation",
+    "Möglicher **Bumerang-Effekt** beim Versuch der bewussten Unterdrückung"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Exkurs: Stereotype (Abbildung)",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Formen von Diskriminierung",
+   "punkte": [
+    "Systematik nach Intentionalität und Grad der Institutionalisierung",
+    "Formen: Unintendierte/Intendierte individuelle Diskriminierung, Direkte/Indirekte institutionelle Diskriminierung"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Individuelle Diskriminierung",
+   "punkte": [
+    "Definition: Ungleichbehandlung aufgrund askriptiver Merkmale (z.B. Herkunft, Geschlecht) durch einzelne Personen",
+    "Muss nicht notwendigerweise mit Absicht geschehen (z.B. **Lehrererwartungseffekte**)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Institutionelle Diskriminierung",
+   "punkte": [
+    "**Direkte institutionelle Diskriminierung**: Ungleichbehandlung von Personen je nach Gruppenzugehörigkeit durch institutionelle Verfahren",
+    "**Indirekte institutionelle Diskriminierung**: Negative Auswirkungen neutraler Normen für bestimmte Gruppen („Gleiche Behandlung von Ungleichen“)"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Indirekte institutionelle Diskriminierung (Karikatur)",
+   "punkte": [
+    "Illustration zur gleichen Aufgabenstellung für unterschiedliche Tiere („Klettert auf diesen Baum!“)"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 47,
+   "bis": 48,
+   "titel": "Fazit",
+   "punkte": [
+    "Soziale Ungleichheit: Determinanten (Input) wie Herkunft, Geschlecht, Einwanderungsgeschichte führen zu Vor-/Nachteilen",
+    "Bildungsergebnisse sind Dimensionen (Output) mit vielfältigen Ursachen für Bildungsungleichheiten"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Ausblick / Querverbindungen",
+   "punkte": [
+    "**Makroebene**: Rolle des Bildungssystems (Mittelschicht-Bias, Institutionelle Diskriminierung)",
+    "**Mesoebene**: Rolle der Einzelschule (Institutionelle Diskriminierung)",
+    "**Mikroebene**: Rolle von Individuen (schichtspezifische Werte, kulturelles Kapital, Kosten-Nutzen-Abwägung, Stereotype, Erwartungseffekte)"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturverzeichnis der Vorlesung"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturverzeichnis unter anderem mit Werken von Neugebauer (2010), Pendry (2014), Rosenthal & Jacobson (1966, 1971), Solga et al. (2009) sowie Statistischen Berichten."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Pflichtliteratur",
+   "punkte": [
+    "Grundlagentexte zum Thema Bildungsungleichheit von Solga, Berger & Powell (2009) sowie Brake & Büchner (2012)",
+    "Textabschnitte sind in Moodle verfügbar"
+   ]
+  }
+ ]
+}

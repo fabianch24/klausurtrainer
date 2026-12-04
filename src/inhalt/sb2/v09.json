@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "nr": 9,
+  "titel": "Bildungsungleichheit",
+  "datum": "",
+  "datei": "Eingang/BW-A Sb2/Bildungsungleichheit.pdf",
+  "folien": 52,
+  "erstellt": "2026-12-04",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Soziale Ungleichheit und Bildungsungleichheit\n**Soziale Kategorie** meint eine Menge von Personen, die ein sozial relevantes Merkmal gemeinsam haben (F4). **Soziale Ungleichheit** liegt vor, wenn Menschen als Zugehörige sozialer Kategorien ungleichen Zugang zu sozialen Positionen haben und diese mit vorteilhaften oder nachteiligen Lebensbedingungen verbunden sind (F5).\n\n:::matrix Grundschema (F6)\n | Determinanten (Input) | Dimensionen (Output)\nDefinition | Merkmale sozialer Kategorien (askriptiv / erworbene) | Arten von Vor- und Nachteilen\nBeispiele | Geschlecht, Herkunft, Beruf | Bildung, Gesundheit, Einkommen\n:::\n\n### Familiäre Einflussfaktoren\n- **Melvin Kohn (1969)**: Schichtspezifische Erziehungswerte (Konformität vs. Selbstbestimmtheit) beeinflussen Erziehungsstile und schulische Leistungen (F23).\n- **Pierre Bourdieu (1983, 1977)**: Kulturelles Kapital existiert in drei Formen (inkorporiert, objektiviert, institutionalisiert) (F25). Es wird in der Familie sozialisiert (F28); die Schule verlangt dieses Kapital im **Mittelschicht-Bias**, ohne es selbst zu vermitteln (F29).\n- **Raymond Boudon (1974)**: Unterscheidet den **primären Herkunftseffekt** (Schulische Leistungen variieren nach Schicht/Hintergrund) vom **sekundären Herkunftseffekt** (Bildungsentscheidungen variieren nach Abwägung von Kosten und Erträgen selbst bei gleicher Leistung) (F31, F32).\n\n:::baum Formen von kulturellem Kapital (F25, F27)\nKulturelles Kapital nach Bourdieu\n  Inkorporiertes Kapital :: Personengebundenes Wissen, Benehmen, Sprechweise\n  Objektiviertes Kapital :: Kulturelle Güter wie Bücher oder Kunstgegenstände\n  Institutionalisiertes Kapital :: Bildungsabschlüsse und Zertifikate\n:::\n\n### Schulische Einflussfaktoren und Diskriminierung\nLehrkräfte beeinflussen Leistungen über den **Lehrererwartungseffekt** (Pygmalion-Effekt / Self-fulfilling prophecy) (F36–F38). Erwartungen speisen sich häufig aus Stereotypen (F39–F40).\n\n:::matrix Formen von Diskriminierung (F42, F43, F44)\n | Institutionalisierung Niedrig | Institutionalisierung Hoch\nIntentionalität Niedrig | Unintendierte individuelle Diskriminierung | Indirekte institutionelle Diskriminierung\nIntentionalität Hoch | Intendierte individuelle Diskriminierung | Direkte institutionelle Diskriminierung\n:::\n\n- **Indirekte institutionelle Diskriminierung**: Entsteht durch eigentlich neutrale Normen, die bei Ungleichen zu Nachteilen führen („gleiche Behandlung von Ungleichen“) (F44, F45).",
+ "karten": [
+  {
+   "id": "sb2-v9-k01",
+   "vl": 9,
+   "vorne": "Was versteht man unter einer sozialen Kategorie?",
+   "hinten": "Eine Menge von Personen, die ein sozial relevantes Merkmal gemeinsam haben. Soziale Kategorie.",
+   "folie": 4,
+   "paar": [
+    "Soziale Kategorie",
+    "Menge von Personen mit gemeinsamem sozial relevantem Merkmal"
+   ]
+  },
+  {
+   "id": "sb2-v9-k02",
+   "vl": 9,
+   "vorne": "Wann liegt soziale Ungleichheit nach Solga et al. vor?",
+   "hinten": "Wenn der Zugang zu sozialen Positionen ungleich ist und diese systematisch mit Vor- oder Nachteilen verbunden sind. Soziale Ungleichheit.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v9-k03",
+   "vl": 9,
+   "vorne": "Was unterscheidet Determinanten von Dimensionen sozialer Ungleichheit?",
+   "hinten": "Determinanten sind Input-Merkmale für Gruppenzugehörigkeit; Dimensionen sind Output-Vor- und Nachteile. Determinanten und Dimensionen.",
+   "folie": 6,
+   "paar": [
+    "Determinanten",
+    "Input-Merkmale wie Herkunft oder Geschlecht"
+   ]
+  },
+  {
+   "id": "sb2-v9-k04",
+   "vl": 9,
+   "vorne": "Woraus setzt sich der sozioökonomische Status der Eltern meist zusammen?",
+   "hinten": "Aus Bildung, beruflicher Stellung und Einkommen der Eltern. Sozioökonomischer Status.",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v9-k05",
+   "vl": 9,
+   "vorne": "Was bedeutet Einwanderungsgeschichte nach der Definition des Statistischen Bundesamtes?",
+   "hinten": "Alle Personen, die selbst oder deren beide Elternteile seit 1950 nach Deutschland zugewandert sind. Einwanderungsgeschichte.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v9-k06",
+   "vl": 9,
+   "vorne": "Welche Erziehungswerte unterscheiden sich nach Melvin Kohn je nach Schicht?",
+   "hinten": "Konformität gegenüber Selbstbestimmtheit. Schichtspezifische Wertvorstellungen.",
+   "folie": 23,
+   "paar": [
+    "Konformität vs. Selbstbestimmtheit",
+    "Schichtspezifische Wertvorstellungen nach Kohn"
+   ]
+  },
+  {
+   "id": "sb2-v9-k07",
+   "vl": 9,
+   "vorne": "Welche drei Kapitalformen unterscheidet Pierre Bourdieu?",
+   "hinten": "Ökonomisches, kulturelles und soziales Kapital. Kapitelsorten.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v9-k08",
+   "vl": 9,
+   "vorne": "Was kennzeichnet inkorporiertes kulturelles Kapital?",
+   "hinten": "Es ist personengebunden und erfordert einen zeitintensiven Verinnerlichungsprozess. Inkorporiertes kulturelles Kapital.",
+   "folie": 27,
+   "paar": [
+    "Inkorporiertes kulturelles Kapital",
+    "Personengebundene verinnerlichte Bildung und Benehmen"
+   ]
+  },
+  {
+   "id": "sb2-v9-k09",
+   "vl": 9,
+   "vorne": "Was beschreibt der Mittelschicht-Bias der Schule nach Bourdieu?",
+   "hinten": "Dass das Schulsystem kulturelles Kapital bei allen voraussetzt und belohnt, das es selbst nicht vermittelt. Mittelschicht-Bias.",
+   "folie": 29
+  },
+  {
+   "id": "sb2-v9-k10",
+   "vl": 9,
+   "vorne": "Was ist der primäre Herkunftseffekt nach Raymond Boudon?",
+   "hinten": "Die schichtspezifische Verteilung schulischer Leistungen aufgrund des kulturellen Hintergrunds. Primärer Herkunftseffekt.",
+   "folie": 31,
+   "paar": [
+    "Primärer Herkunftseffekt",
+    "Schichtunterschiede in den schulischen Leistungen"
+   ]
+  },
+  {
+   "id": "sb2-v9-k11",
+   "vl": 9,
+   "vorne": "Was ist der sekundäre Herkunftseffekt nach Raymond Boudon?",
+   "hinten": "Schichtspezifische Bildungsentscheidungen bei Abwägung von Kosten und Erträgen selbst bei gleicher Leistung. Sekundärer Herkunftseffekt.",
+   "folie": 32,
+   "paar": [
+    "Sekundärer Herkunftseffekt",
+    "Schichtunterschiede bei Bildungsentscheidungen trotz gleicher Leistung"
+   ]
+  },
+  {
+   "id": "sb2-v9-k12",
+   "vl": 9,
+   "vorne": "Was zeigte das Experiment von Rosenthal und Jacobson (1966, 1971)?",
+   "hinten": "Fiktive positive Leistungserwartungen von Lehrkräften führten zu einem höheren IQ-Zuwachs bei den betroffenen Grundschulkindern. Rosenthal-Effekt.",
+   "folie": "36–37"
+  },
+  {
+   "id": "sb2-v9-k13",
+   "vl": 9,
+   "vorne": "Was ist ein Stereotyp nach Pendry (2014)?",
+   "hinten": "Eine kognitive Struktur, die Wissen, Überzeugungen und Erwartungen über eine soziale Gruppe enthält. Stereotyp.",
+   "folie": 40
+  },
+  {
+   "id": "sb2-v9-k14",
+   "vl": 9,
+   "vorne": "Was versteht man unter individueller Diskriminierung?",
+   "hinten": "Die Ungleichbehandlung von Menschen aufgrund askriptiver Merkmale durch einzelne Personen. Individuelle Diskriminierung.",
+   "folie": 43
+  },
+  {
+   "id": "sb2-v9-k15",
+   "vl": 9,
+   "vorne": "Was unterscheidet direkte von indirekter institutioneller Diskriminierung?",
+   "hinten": "Direkte diskriminiert durch unterschiedliche Behandlung je nach Gruppe; indirekte durch gleiche Behandlung von Ungleichen bei neutralen Regeln. Institutionelle Diskriminierung.",
+   "folie": 44
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb2-v9-f01",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Aussage beschreibt eine Determinante sozialer Ungleichheit im Unterschied zu einer Dimension?",
+   "antworten": [
+    "Die Zugehörigkeit zu einer sozialen Kategorie wie dem Geschlecht oder der sozialen Herkunft.",
+    "Das Erreichen eines bestimmten Bildungsabschlusses oder ein hohes Einkommen.",
+    "Der Gesundheitszustand einer Person im Verlaufe ihres Erwerbslebens.",
+    "Die Arbeitslosenquote von Absolventinnen und Absolventen der Grundschule."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Determinanten sind die Input-Merkmale, die die Gruppenzugehörigkeit definieren (z. B. Geschlecht, Herkunft). Dimensionen bezeichnen die Ergebnisse bzw. Vor- und Nachteile wie Bildung oder Gesundheit (F6).",
+   "folie": 6
+  },
+  {
+   "id": "sb2-v9-f02",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "In einer Grundschulklasse stammen Herr Müllers Schülerinnen und Schüler aus ganz unterschiedlichen Elternhäusern. Er stellt fest, dass Kinder aus sozial benachteiligten Familien im Durchschnitt geringere Leseleistungen zeigen. Welchem Begriff ordnet Boudon diese schulischen Leistungsunterschiede zu?",
+   "antworten": [
+    "Primärer Herkunftseffekt",
+    "Sekundärer Herkunftseffekt",
+    "Mittelschicht-Bias der Schule",
+    "Indirekte institutionelle Diskriminierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der primäre Herkunftseffekt nach Boudon erklärt die unterschiedliche Verteilung schulischer Leistungen durch den schichtspezifischen kulturellen Hintergrund. Der sekundäre Effekt betrifft Bildungsentscheidungen bei gleicher Leistung (F31, F32).",
+   "folie": 31
+  },
+  {
+   "id": "sb2-v9-f03",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Zwei Kinder einer 4. Klasse, Jonas und Max, erzielen in allen Fächern identische Noten. Die Eltern von Jonas (Akademiker) wählen das Gymnasium, während die Eltern von Max (ohne Abitur) eine Hauptschule präferieren. Welches theoretische Phänomen erklärt dieses Verhalten?",
+   "antworten": [
+    "Sekundärer Herkunftseffekt nach Boudon",
+    "Primärer Herkunftseffekt nach Boudon",
+    "Vererbung von inkorporiertem Kapital nach Bourdieu",
+    "Self-fulfilling prophecy nach Rosenthal"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der sekundäre Herkunftseffekt beschreibt unterschiedliche Bildungsentscheidungen nach der sozialen Schicht selbst bei identischen schulischen Leistungen, begründet durch Kosten-Nutzen-Abwägungen (F32).",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v9-f04",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was versteht Pierre Bourdieu unter inkorporiertem kulturellem Kapital?",
+   "antworten": [
+    "Personengebundene Fertigkeiten, Verhaltens- und Sprechweisen, die in einem zeitintensiven Verinnerlichungsprozess erworben werden.",
+    "Materieller Besitz von Büchern, Kunstgegenständen oder wissenschaftlichen Geräten.",
+    "Formal anerkannte Bildungs- und Studienabschlüsse einer Person.",
+    "Finanzielle Mittel und Ersparnisse, die für Bildung investiert werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Inkorporiertes kulturelles Kapital ist personengebunden und verinnerlicht (z. B. Sprechweise, Benehmen, Wissen). Bücher gehören zum objektivierten Kapital, Abschlüsse zum institutionalisierten Kapital (F25, F27).",
+   "folie": 27
+  },
+  {
+   "id": "sb2-v9-f05",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft teilt einer Klasse am Schuljahresbeginn unangekündigte Aufgaben aus. Sie geht davon aus, dass alle Kinder zu Hause dieselben sprachlichen Vorkenntnisse vermittelt bekommen haben, und benotet streng danach. Welcher schulische Mechanismus zeigt sich hier nach Bourdieu?",
+   "antworten": [
+    "Mittelschicht-Bias der Schule",
+    "Unintendierte individuelle Diskriminierung",
+    "Sekundärer Herkunftseffekt",
+    "Pygmalion-Effekt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Mittelschicht-Bias bezeichnet die Eigenschaft des Bildungssystems, kulturelles Kapital vorauszusetzen und zu belohnen, welches die Schule selbst nicht vermittelt hat (F29).",
+   "folie": 29
+  },
+  {
+   "id": "sb2-v9-f06",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Lehrer Schmidt glaubt aufgrund eines Stereotyps unbewusst, dass Jungen im Grundschulalter in Mathematik begabter sind als Mädchen. Dadurch fordert er Jungen öfter auf und gibt ihnen differenzierteres Feedback. Nach einem Jahr schneiden die Jungen im Mathetest besser ab. Was beschreibt dieses Phänomen?",
+   "antworten": [
+    "Self-fulfilling prophecy (Lehrererwartungseffekt)",
+    "Indirekte institutionelle Diskriminierung",
+    "Sekundärer Herkunftseffekt",
+    "Primärer Herkunftseffekt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Self-fulfilling prophecy beschreibt, wie Erwartungen von Lehrkräften ihr Verhalten beeinflussen, was wiederum die tatsächliche Leistung der Schülerinnen und Schüler verändert (F38).",
+   "folie": 38
+  },
+  {
+   "id": "sb2-v9-f07",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wie verlief das klassische Experiment zum Pygmalion-Effekt von Rosenthal und Jacobson (1966, 1971)?",
+   "antworten": [
+    "Lehrkräften wurde bei zufällig ausgewählten 20 % der Schulkinder vorab mitgeteilt, dass diese im Schuljahr große Fortschritte machen würden.",
+    "Den Schulkindern selbst wurde eingeredet, dass sie im Intelligenztest hervorragend abgeschnitten hätten.",
+    "Lehrkräfte wurden intensiv darin geschult, Kinder aus sozial benachteiligten Schichten gezielt zu fördern.",
+    "Die Leistungsunterschiede zwischen Gymnasial- und Hauptschulkindern wurden über einen Zeitraum von acht Jahren beobachtet."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Rosenthal und Jacobson gaben den Lehrkräften fiktive Rückmeldungen zu zufällig ausgewählten 20 % der Schülerinnen und Schüler, woraufhin diese nach 8 Monaten einen signifikant höheren IQ-Zuwachs zeigten (F36).",
+   "folie": 36
+  },
+  {
+   "id": "sb2-v9-f08",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Die Hausordnung einer Grundschule verlangt von allen Eltern schriftliche Entschuldigungen in einwandfreiem Deutsch innerhalb von 24 Stunden. Eltern ohne deutsche Sprachkenntnisse können dies oft nicht einhalten, weshalb deren Kinder unentschuldigte Fehlzeiten erhalten. Um welche Form der Diskriminierung handelt es sich?",
+   "antworten": [
+    "Indirekte institutionelle Diskriminierung",
+    "Direkte institutionelle Diskriminierung",
+    "Intendierte individuelle Diskriminierung",
+    "Unintendierte individuelle Diskriminierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Indirekte institutionelle Diskriminierung entsteht durch eigentlich neutrale Regeln, die bei der gleichen Behandlung von Ungleichen zu Benachteiligungen bestimmter Gruppen führen (F44).",
+   "folie": 44
+  },
+  {
+   "id": "sb2-v9-f09",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Nach Melvin Kohns Theorie zur schichtspezifischen Sozialisation stellen Eltern aus unteren sozialen Schichten in der Erziehung häufig welchen Wert in den Vordergrund?",
+   "antworten": [
+    "Konformität",
+    "Selbstbestimmtheit",
+    "Chancengleichheit",
+    "Leistungsmotivation"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Melvin Kohn vermitteln Eltern unterer Schichten verstärkt den Erziehungswert Konformität, während höhere Schichten eher Selbstbestimmtheit betonen (F23).",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v9-f10",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft korrigiert einen Aufsatz eines Kindes mit Einwanderungsgeschichte strenger als den eines Kindes ohne Einwanderungsgeschichte, weil sie persönlich glaubt, Kinder aus Zuwandererfamilien hätten schlechtere Sprachfertigkeiten. Welche Form der Diskriminierung liegt hier vor?",
+   "antworten": [
+    "Individuelle Diskriminierung",
+    "Direkte institutionelle Diskriminierung",
+    "Indirekte institutionelle Diskriminierung",
+    "Sekundäre schichtspezifische Selektion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Individuelle Diskriminierung ist die Ungleichbehandlung von Personen aufgrund askriptiver Merkmale durch einzelne Akteure wie eine Lehrkraft (F43).",
+   "folie": 43
+  },
+  {
+   "id": "sb2-v9-f11",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was unterscheidet zugeschriebene (ascribed) von erworbenen (achieved) Determinanten sozialer Ungleichheit nach Solga et al.?",
+   "antworten": [
+    "Zugeschriebene Merkmale wie das Geschlecht sind vorgegeben, während erworbene Merkmale wie der Beruf im Lebenslauf erlangt werden.",
+    "Zugeschriebene Merkmale betreffen die schulischen Noten, erworbene Merkmale die familiäre Herkunft.",
+    "Zugeschriebene Merkmale verändern sich stetig, erworbene Merkmale bleiben das ganze Leben lang unverändert.",
+    "Zugeschriebene Merkmale bilden die Dimensionen der Ungleichheit, erworbene Merkmale die Ursachen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zugeschriebene (ascribed) Merkmale sind Geburtseigenschaften wie Geschlecht oder Herkunft; erworbene (achieved) Merkmale umfassen das eigene Bildungsniveau oder den Beruf (F6).",
+   "folie": 6
+  },
+  {
+   "id": "sb2-v9-f12",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Wie hoch ist laut den Daten von 2024 der Anteil von Personen mit Migrationshintergrund bei den 0- bis 2-jährigen Kindern in Frankfurt am Main?",
+   "antworten": [
+    "75,0 %",
+    "58,0 %",
+    "25,0 %",
+    "42,0 %"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "In Frankfurt am Main hatten 2024 in der Altersgruppe der 0- bis 2-Jährigen genau 75,0 % einen Migrationshintergrund (F17).",
+   "folie": 17
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v9-a01",
+   "vl": 9,
+   "text": "Soziale Ungleichheit liegt bereits dann vor, wenn sich Menschen in einer Gesellschaft in beliebigen Merkmalen unterscheiden.",
+   "wahr": false,
+   "erklaerung": "Soziale Ungleichheit setzt voraus, dass Merkmale sozial relevant sind, ein ungleicher Zugang zu sozialen Positionen besteht und diese mit vorteilhaften oder nachteiligen Bedingungen verknüpft sind (F4, F5).",
+   "folie": "4–5"
+  },
+  {
+   "id": "sb2-v9-a02",
+   "vl": 9,
+   "text": "Der sozioökonomische Status von Eltern wird üblicherweise über die drei Komponenten Bildung, berufliche Stellung und Einkommen definiert.",
+   "wahr": true,
+   "erklaerung": "Der sozioökonomische Status ist multidimensional und stützt sich primär auf Bildung, Beruf und Einkommen der Eltern (F10).",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v9-a03",
+   "vl": 9,
+   "text": "In Deutschland erlangen anteilig mehr Männer als Frauen die allgemeine Hochschulreife an allgemeinbildenden Schulen.",
+   "wahr": false,
+   "erklaerung": "Im Jahr 2023 lag der Anteil der Frauen an den Personen mit allgemeiner Hochschulreife aus allgemeinbildenden Schulen bei 54,6 % und damit höher als der der Männer (45,4 %) (F13).",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v9-a04",
+   "vl": 9,
+   "text": "Der Anteil von Frauen an den Abschlussprüfungen im Lehramt Primarbereich ist mit über 80 % deutlich höher als der von Männern.",
+   "wahr": true,
+   "erklaerung": "Laut Statistischem Bundesamt lag der Frauenanteil bei den Abschlussprüfungen im Lehramt Primarbereich 2023 bei 86,2 % (F14).",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v9-a05",
+   "vl": 9,
+   "text": "Die Weitergabe von kulturellem Kapital von den Eltern an das Kind setzt stets ausdrücklich geplante und bewusste Erziehungsmaßnahmen voraus.",
+   "wahr": false,
+   "erklaerung": "Nach Bourdieu kann sich die Transmission von kulturellem Kapital völlig unbewusst und ohne gezielte Maßnahmen im Zuge der familiären Sozialisation vollziehen (F28).",
+   "folie": 28
+  },
+  {
+   "id": "sb2-v9-a06",
+   "vl": 9,
+   "text": "Der sekundäre Herkunftseffekt nach Boudon erklärt, warum Kinder bei gleicher Leistung je nach Schicht unterschiedliche Bildungsentscheidungen treffen.",
+   "wahr": true,
+   "erklaerung": "Der sekundäre Herkunftseffekt beruht auf schichtspezifischen Abwägungen von Kosten und Erträgen höherer Bildung unabhängig vom Leistungsniveau (F32).",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v9-a07",
+   "vl": 9,
+   "text": "Im Experiment von Rosenthal und Jacobson (1966) erzielte die Experimentalgruppe mit positiven Erwartungen der Lehrkräfte einen höheren IQ-Zuwachs als die Kontrollgruppe.",
+   "wahr": true,
+   "erklaerung": "Die Experimentalgruppe erzielte einen durchschnittlichen Zuwachs im IQ-Test von 12,2 Punkten im Vergleich zu 8,4 Punkten in der Kontrollgruppe (F37).",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v9-a08",
+   "vl": 9,
+   "text": "Stereotype wirken im Unterricht ausschließlich dann, wenn eine Lehrkraft diese bewusst und vorsätzlich anwendet.",
+   "wahr": false,
+   "erklaerung": "Stereotype können automatisch aktiviert werden, unbewusst wirken und die Informationsverarbeitung sowie Wahrnehmung verzerrt beeinflussen (F40).",
+   "folie": 40
+  },
+  {
+   "id": "sb2-v9-a09",
+   "vl": 9,
+   "text": "Indirekte institutionelle Diskriminierung setzt voraus, dass eine Schule explizit diskriminierende Sonderregeln für Minderheiten festlegt.",
+   "wahr": false,
+   "erklaerung": "Indirekte institutionelle Diskriminierung zeichnet sich dadurch aus, dass die vorgeschriebenen Normen eigentlich neutral sind, durch die gleiche Behandlung von Ungleichen aber Benachteiligungen entstehen (F44).",
+   "folie": 44
+  },
+  {
+   "id": "sb2-v9-a10",
+   "vl": 9,
+   "text": "Auf der Mikroebene der Entstehung von Bildungsungleichheiten spielen schichtspezifische Erziehungswerte und Lehrererwartungseffekte eine zentrale Rolle.",
+   "wahr": true,
+   "erklaerung": "Die Mikroebene betrifft das Handeln einzelner Individuen wie Eltern, Schülerinnen, Schüler und Lehrkräfte (F49).",
+   "folie": 49
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb2-v9-r01",
+   "vl": 9,
+   "frage": "In welcher Reihenfolge verläuft das Modell der schichtspezifischen Sozialisation nach Melvin Kohn (1969)?",
+   "schritte": [
+    "Bildung und berufliche Position der Eltern",
+    "Ausprägung von Wertvorstellungen",
+    "Entwicklung von Erziehungswerten und Erziehungsstilen",
+    "Einfluss auf die schulischen Leistungen des Kindes"
+   ],
+   "erklaerung": "Nach Kohn führt die berufliche Position zu Wertvorstellungen (Konformität vs. Selbstbestimmtheit), diese prägen die Erziehungsstile und wirken sich letztlich auf die schulischen Leistungen aus (F23).",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v9-r02",
+   "vl": 9,
+   "frage": "Wie verläuft die Wirkungskette eines Lehrererwartungseffekts (Self-fulfilling prophecy) in der Schule?",
+   "schritte": [
+    "Formierung von Erwartungen der Lehrkräfte an die Leistung von Schülerinnen und Schülern",
+    "Veränderung des Verhaltens der Lehrkräfte gegenüber den Schülerinnen und Schülern",
+    "Anpassung der tatsächlichen Leistung der Schülerinnen und Schüler"
+   ],
+   "erklaerung": "Die Erwartungen der Lehrkräfte schlagen sich in ihrem konkreten Unterrichtsverhalten nieder, was wiederum die schulische Leistung der Kinder beeinflusst (F38).",
+   "folie": 38
+  }
+ ]
+}

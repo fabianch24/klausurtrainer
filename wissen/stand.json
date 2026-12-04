@@ -926,8 +926,9 @@
    "name": "ZLT-II – Lesetest mit Normtabellen (Klasse 1-2).pdf",
    "pfad": "Claude/Literatur/FD1 Literaturdidaktik",
    "geaendert": 1793375624008,
-   "datei": "",
-   "zeichen": 0
+   "datei": "zlt-ii-lesetest-mit-normtabellen-klasse-1-2-1S-pLvEvWIwMTNq2.txt",
+   "zeichen": 81243,
+   "ocr": true
   },
   "12XubdupNhxCwOO2dEajwR-uRyDdfcXMm": {
    "name": "Folien Tutorium 1.pptx",
@@ -982,8 +983,9 @@
    "name": "Sander & Rosebrock (2016).pdf",
    "pfad": "Claude/Literatur/FD1 Literaturdidaktik",
    "geaendert": 1793378607880,
-   "datei": "",
-   "zeichen": 0
+   "datei": "sander-rosebrock-2016-11uQLYaHeyU_XQ-W.txt",
+   "zeichen": 43692,
+   "ocr": true
   },
   "1snT_j3wAW9SOMhnl8_DpGj5D8O8r6Eaa": {
    "name": "Heinemann & Akbaba (2023) – Einleitung, S. 14–31 (für Aufgabe 3).pdf",
@@ -1005,6 +1007,27 @@
    "geaendert": 1793379252046,
    "datei": "sprachwissenschaft-lernzettel-jul-2025-1oQ5FpAqEgnRaPeq.txt",
    "zeichen": 31249
+  },
+  "1ujrEEUvFLfWCbj_F55XyY7SDGW91Qk26": {
+   "name": "Zwischenstandsliste.pdf",
+   "pfad": "Claude/Eingang/BW-A Sb1",
+   "geaendert": 1796407425790,
+   "datei": "zwischenstandsliste-1ujrEEUvFLfWCbj_.txt",
+   "zeichen": 12985
+  },
+  "1xdXEfNElzNiaTP6K6YMM6YKicP0Bzk9D": {
+   "name": "Schulze 2023.pdf",
+   "pfad": "Claude/Eingang/FD1 Literaturdidaktik",
+   "geaendert": 1796393548333,
+   "datei": "schulze-2023-1xdXEfNElzNiaTP6.txt",
+   "zeichen": 25361
+  },
+  "1cvOjgT3_dpib_GeL8sJfI3x24CHS1a5f": {
+   "name": "BW-A Sb1+Sb2 Zusammenfassung (Studocu 2023).pdf",
+   "pfad": "Claude/Lernzettel (inoffiziell)/BW-A (Sb1 und Sb2)",
+   "geaendert": 1793379247464,
+   "datei": "bw-a-sb1-sb2-zusammenfassung-studocu-2023-1cvOjgT3_dpib_Ge.txt",
+   "zeichen": 51852
   }
  }
 }

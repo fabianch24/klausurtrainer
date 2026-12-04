@@ -1,0 +1,676 @@
+{
+ "quelle": "80114ea3c8eb6fd3",
+ "art": 2,
+ "folien": 85,
+ "erstellt": "2026-12-04",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in Unterricht, Diagnostik und Beratung",
+   "punkte": [
+    "Vorlesung **BW-A-Sb1** (Sitzung 8) bei Prof. Dr. Ilonca Hardy",
+    "Thema: Kognitive Aktivierung und konstruktive Unterstützung"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung der Vorlesung",
+   "punkte": [
+    "Überblick: Grundlagen Unterricht, Grundlagen des Lernens, Inklusion, Unterrichtsqualität, Unterrichtsgestaltung und Diagnostik"
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Besprechung Aufgabe 2",
+    "Unterrichtsqualität: Kognitive Aktivierung (Grundlagen, Unterricht, Forschungsbefunde)",
+    "Unterrichtsqualität: Konstruktive Unterstützung (Grundlagen, Unterricht, Forschungsbefunde)"
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Literatur zum Nachlesen und Vertiefen",
+   "punkte": [
+    "Literatur von Kunter & Trautwein (2026), Gold (2015) und Lipowsky (2015)"
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Besprechung Aufgabe 2 – Teil 1 und 2",
+   "punkte": [
+    "Generell gute Beschreibungen, Verknüpfung mit **Scaffolding** nicht immer deutlich durchdacht",
+    "Gute Integration der kognitiven Informationsverarbeitung mit **Scaffolding** durch Beispiele und Literatur",
+    "Gelungene Anwendungskontexte (Lesen, Naturwissenschaften, Sozialwissenschaften)",
+    "Differenzierte Beschreibungen, Lernziele nicht immer klar definiert, Bezüge zu Theorien wünschenswert"
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Besprechung Aufgabe 2 – Teil 2",
+   "punkte": [
+    "Gelungene Anwendungskontexte in unterschiedlichen Domänen (Lesen, Naturwissenschaften, Sozialwissenschaften).",
+    "Differenzierte Beschreibungen des Vorgehens der Lehrkraft.",
+    "Lernziele nicht immer klar definiert; teilweise wünschenswerte Bezüge zu den zugrundeliegenden Theorien."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Beschreibung Settings und Vorgehen",
+   "punkte": [
+    "Detaillierte Beschreibung von Setting, Vorwissen der Lernenden und Vorgehen in Verknüpfung mit Wissensaufbau",
+    "Fallbezogene Beschreibung, Lernziel, Vorgehen der Lehrkraft beim **Scaffolding** inklusive Arbeitsmaterial"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Fallbezogene Beschreibung beim Scaffolding",
+   "punkte": [
+    "Fallbezogene Beschreibung, Lernziel und Vorgehen der Lehrkraft beim **Scaffolding** inklusive Arbeitsmaterial.",
+    "Noch genauere Beschreibung des Settings."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Besprechung Aufgabe 3",
+   "punkte": [
+    "Allgemein gehaltene Zusammenführung zeigt eher wieder das Konstrukt selbst auf",
+    "Bitte selbständig formulieren"
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 12,
+   "titel": "Bezug zu den konstruierten Fällen",
+   "punkte": [
+    "Genauer Bezug auf die konstruierten Fälle unter Integration passender Literatur"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Kognitive Aktivierung - Grundlagen",
+   "punkte": [
+    "Kapitel 4.2 Kognitive Aktivierung: 4.2.1 Grundlagen"
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Unterrichtsszenen aus dem Mathematikunterricht",
+   "punkte": [
+    "Unterrichtsszenen aus dem Mathematikunterricht der Sekundarstufe I"
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Bild",
+   "punkte": []
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Stunde 1 - Matterhorn",
+   "punkte": [
+    "Unterrichtstranskript: Betrachtung des Matterhorns bezüglich Pyramidenform, spitzen Winkeln und Symmetrie im Spiegelbild"
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Stunde 1: Transkript Spiegelung",
+   "punkte": [
+    "S: Das Matterhorn spiegelt sich in dem See.",
+    "L: Im See, also. Situation auf Bergwanderung, Betrachten der Spiegelung des Matterhorns seitenverkehrt: Was fällt auf? Simon: Es ist symmetrisch.",
+    "(Pauli, 2006)"
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 19,
+   "titel": "Stunde 2 - Gleichungen",
+   "punkte": [
+    "Unterrichtstranskript: Produkt zweier Faktoren soll kleiner/gleich Null sein; Erarbeitung der Vorzeichenkonstellationen"
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Einschätzung der Beispiele",
+   "punkte": [
+    "Frage: Wie verständnisfördernd schätzen Sie die beiden Beispiele ein? Warum?"
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Unterrichtsangebot: Begriffsklärung",
+   "punkte": [
+    "**Oberflächenmerkmale**: Organisationsformen, Methoden, Medien & Technologien, Sozialformen & Praktiken",
+    "**Tiefenmerkmale**: Lehr-Lernprozesse (nach Kunter und Trautwein, 2026)"
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Unterrichtsgeschehen",
+   "punkte": [
+    "Ordnung und Struktur (Aktivitäten auf Verhaltensebene) vs. Kognitive Aktivitäten"
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Tiefenmerkmale des Unterrichts",
+   "punkte": [
+    "**Klassenführung** (**Classroom Management**): Unterrichtssteuerung zur Störungsvermeidung und effektiven Zeitnutzung",
+    "**Kognitive Aktivierung**: Anregung der Lernenden zur aktiven und vertieften Auseinandersetzung mit Lernstoff",
+    "**Konstruktive Unterstützung**: Hilfe bei Verständnisproblemen, wertschätzende und respektvolle Interaktion"
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Worum geht es bei „kognitiver Aktivierung“?",
+   "punkte": [
+    "Anregung der Lernenden zur aktiven Auseinandersetzung mit Lerninhalten",
+    "**Higher order thinking**: kognitive Aktivität kann verschiedene Qualitäten haben"
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Rückblick: Worum geht es im Unterricht?",
+   "punkte": [
+    "Lernen als aktiver individueller Konstruktionsprozess (Wissensstrukturen verändern, erweitern, neu generieren)",
+    "Entscheidend ist die aktive mentale Verarbeitung in Auseinandersetzung mit der Umwelt"
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Lernen als aktive Informationsverarbeitung",
+   "punkte": [
+    "Prozesse: Selektion, Konstruktion, Integration, Abruf",
+    "Informationsfluss: Sensorisches Register (Selegieren) -> Arbeitsgedächtnis (Integrieren/Speichern) <-> Langzeitgedächtnis -> Output"
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Definition: Kognitive Aktivierung",
+   "punkte": [
+    "**Kognitive Aktivierung**: Prozess auf Seiten der Schüler:innen",
+    "**Potenzial zur kognitiven Aktivierung**: Anforderungsgehalt des Unterrichts zur mentalen Auseinandersetzung",
+    "Ziel: Aufbau langfristig abrufbarer, vernetzter Wissensstrukturen; intensivere Auseinandersetzung erhöht Wissensvernetzung und Konzeptaufbau"
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Kognitive Aktivierung im Unterricht",
+   "punkte": [
+    "Kapitel 4.2.2 Kognitive Aktivierung im Unterricht"
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Aufgaben mit Potenzial zur kognitiven Aktivierung",
+   "punkte": [
+    "Anknüpfen an Vorwissen, Vernetzung anregen (Beispiele, Visualisierungen, Erklärungen), neue Problemlösungen",
+    "Wissenstransfer auf neue Kontexte, Denkprozesse erklären/begründen",
+    "Aufgaben mit mehreren Lösungswegen sowie Anregung **metakognitiver** Prozesse"
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Kognitive Aktivierung im Unterrichtsprozess",
+   "punkte": [
+    "**Aufgabenselektion**: Komplexe Aufgaben, Anknüpfen an Vorwissen, Infragestellen von Konzepten, neue Verknüpfungen/Transfer",
+    "**Aufgabenimplementation**: Begleitung beim Lernen; Unterrichtsgespräche zur Überprüfung von Lösungen, diskursive Kultur, Förderung kognitiver Selbstständigkeit"
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 34,
+   "titel": "Titelblatt",
+   "punkte": [
+    "Ilonca Hardy | BW-A-Sb1"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Die Ursprünge des Konstrukts: Die TIMS-Studie",
+   "punkte": [
+    "Beispielaufgabe K14 zur Längenbestimmung einer um einen Stab gewickelten Schnur (TIMSS)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Lösung zur Aufgabe K14",
+   "punkte": []
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Internationaler Vergleich: Aufgabenstellungen",
+   "punkte": [
+    "Vergleich der Aufgabenarten (Problemlösen, Operationen, Definitionen) im Mathematikunterricht (8. Klasse) zwischen Japan, USA und Deutschland (TIMS-Video 1995)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Internationaler Vergleich: Aufgabenumsetzung",
+   "punkte": [
+    "Vergleich der prozentualen Umsetzungen von Aufgaben in Japan, USA und Deutschland"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Filmbeispiel – Englischunterricht",
+   "punkte": [
+    "Kognitiv aktivierende Aufgabenstellung unter klarer Darstellung der Aufgabenanforderungen"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Fachdidaktisches Dreieck als Rahmung",
+   "punkte": [
+    "Beziehung zwischen Inhalte/Aufgaben, Schülerkognitionen und Vermittlung/Instruktion",
+    "Kognitives Potenzial von Aufgaben, Schüler-Vorstellungen und geeignete Darstellungsformen"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Vorsicht Falle! Was man beachten muss",
+   "punkte": [
+    "Mentale Aktivität ≠ Verhaltensaktivität",
+    "Stoffschwierigkeit ≠ kognitive Prozesse",
+    "Aktivieren und Üben"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Mentale Aktivität ≠ Verhaltensaktivität",
+   "punkte": [
+    "**Learning by Thinking** statt nur **Learning by Doing**",
+    "Hohe Verhaltensaktivität kann zur mentalen Überforderung des Arbeitsgedächtnisses führen"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Beispiel: Mentale Aktivität vs. Verhaltensaktivität",
+   "punkte": [
+    "Beispiel zur Unterrichtseinheit „Gesunde Ernährung“ nach Kunter & Trautwein (2018)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Stoffschwierigkeit ≠ kognitive Prozesse",
+   "punkte": [
+    "Kognitive Aktivierung beschreibt Lernprozesse, nicht die Schwierigkeit des Inhalts",
+    "Abhängigkeit von den Voraussetzungen der Lernenden (Vorwissen, Vernetzung, Automatisierung)",
+    "Kognitive Aktivierung auf jedem Fähigkeitsniveau möglich"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 46,
+   "titel": "Beispiele für kognitiv aktivierende Aufgaben",
+   "punkte": [
+    "Unterscheidung zwischen technischen Aufgaben und begrifflichen Modellierungsaufgaben auf verschiedenen Wissensstufen"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Aktivieren und Üben",
+   "punkte": [
+    "Vorwissen entlastet das Arbeitsgedächtnis für anspruchsvolle Denkprozesse",
+    "Notwendigkeit von Übungszeit für den Aufbau von prozeduralem Wissen"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Kognitive Aktivität vs. Verhaltensaktivität",
+   "punkte": [
+    "Vier-Felder-Matrix zur Unterscheidung hoher und niedriger kognitiver bzw. Verhaltensaktivität (Mayer, 2004)"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Kognitive Aktivierung in der Unterrichtsforschung",
+   "punkte": [
+    "Gliederungsfolie zum Thema Kognitive Aktivierung in der Unterrichtsforschung"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Forschungssynthese zur Unterrichtsforschung",
+   "punkte": [
+    "Übersicht zur fach- und schulstufenbezogenen Unterrichtsforschung nach Herbert et al. (2024)"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Methodische Zugänge zur kognitiven Aktivierung",
+   "punkte": [
+    "Darstellung unterschiedlicher methodischer Zugänge nach Herbert et al. (2024)"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Forschungsbefunde zur kognitiven Aktivierung",
+   "punkte": [
+    "Reine Verhaltensaktivität führt nicht zu besserem Lernen",
+    "Kognitiv aktivierender Unterricht korreliert mit dem Lernerfolg",
+    "Das kognitive Aktivierungspotenzial im Unterricht ist national und international oft niedrig",
+    "Kritik an theoretischer Unschärfe und unterschiedlichen Operationalisierungen"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Konstruktive Unterstützung: Grundlagen",
+   "punkte": [
+    "Gliederungsfolie zum Themenbereich Konstruktive Unterstützung"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Eine alltägliche Unterrichtsszene",
+   "punkte": [
+    "Impulsfrage „Was tun Sie?“ zu einer mathematischen Unterrichtsszene"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Mathematischer Hintergrund zur Unterrichtsszene",
+   "punkte": [
+    "Mathematischer Hintergrund der vorgestellten Unterrichtsszene"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Definition: Konstruktive Unterstützung",
+   "punkte": [
+    "Ausmaß der Hilfestellung bei Schwierigkeiten und Begleitung von Lernprozessen (Kunter & Trautwein, 2026)",
+    "Umfasst methodisch-didaktische Hilfestellungen sowie emotional-motivationale Unterstützung"
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Aspekte konstruktiver Unterstützung",
+   "punkte": [
+    "**Sensitivität und Responsivität**: Lernprozesse anpassen, konstruktiver Fehlerumgang, Feedback",
+    "**Positiv beziehungsgestaltend**: Empathie, Geduld, Wertschätzung, Vermeiden von Sarkasmus"
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Scaffolding und die Zone der proximalen Entwicklung",
+   "punkte": [
+    "Bezug zum Konzept der **Zone der proximalen Entwicklung** nach Vygotsky und **Scaffolding**"
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Strategien des Scaffolding",
+   "punkte": [
+    "**Diagnostische Strategien**: Fragen stellen, schriftliche Dokumente einsehen",
+    "**Instruktionale Strategien**: Rückmelden, Hinweise geben, Instruieren, Erklären, Modellieren, Fragen"
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Bedeutung der Lehrkraft-Schüler:innen-Beziehung",
+   "punkte": [
+    "Metaanalyse von Cornelius-White (2007) mit 119 Studien",
+    "Positiver Zusammenhang von Empathie, Wärme und Autonomieunterstützung mit Motivation, Leistungen und Verhalten"
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Konstruktive Unterstützung im Unterricht",
+   "punkte": [
+    "Themenbereich: 4.2.3 Konstruktive Unterstützung im Unterricht"
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Erreichen konstruktiver Unterstützung",
+   "punkte": [
+    "Erreicht durch **Fehlerkultur**, **Feedback** und **Autonomieunterstützung** (Kunter & Trautwein, 2026; Gold, 2015)"
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Lernförderliches Feedback",
+   "punkte": [
+    "Frage nach Merkmalen lernförderlichen Feedbacks",
+    "Filmbeispiel: Video 2 Collecting Ideas (Englisch in der Primarstufe)"
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Fehler im Unterricht",
+   "punkte": [
+    "Unterrichtsbeispiel zur Regelfindung zwischen Lehrkraft und Schüler:in (Lisa)"
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Umgang mit Fehlern",
+   "punkte": [
+    "**Fehler**: Äußerungen, die nicht Erwartungen, Normen oder Sachlagen entsprechen (Oser et al., 1999)",
+    "Fehler als natürlicher Bestandteil des Lernens (Helmke, 2012), treten in allen Stunden auf",
+    "Lehrkräfte unterscheiden sich im Fehlerumgang (z. B. Hascher & Mori, 2024)",
+    "Höheres Lernen und Motivation bei fehlerfreundlichem Umgang (Fischer & Freund, 2023; Steuer et al., 2025)"
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Fehlerfeindliche Fehlerkultur",
+   "punkte": [
+    "**Fehlerfeindlich**: Fehler als Defizite/negativ, wenig Risiko für Schüler, Fehler werden ignoriert, direkt korrigiert oder Schüler übergangen (Oser & Spychiger, 2005)"
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Bermuda-Dreieck der Fehlerkorrektur",
+   "punkte": [
+    "Illustration/Graphik: Das „Bermuda-Dreieck der Fehlerkorrektur“ nach Oser & Spychiger (2005) / Tulis (2013)"
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Das „Bermuda-Dreieck der Fehlerkorrektur“",
+   "punkte": [
+    "Thematisiert das **„Bermuda-Dreieck der Fehlerkorrektur“** nach **Oser & Spychiger (2005)** (vgl. **Tulis, 2013**)."
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Fehlerfeindliche vs. fehlerfreundliche Fehlerkultur",
+   "punkte": [
+    "**Fehlerfreundlich**: Fehler als Lerngelegenheiten nutzen, um Denkprozesse zu verstehen",
+    "An Gesagtes anknüpfen und Schüler:innen in den Diskurs einbinden",
+    "Offener Umgang der Lehrkraft mit eigenen Fehlern (Oser & Spychiger, 2005)"
+   ]
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Beispiele für Umgang mit Fehlern",
+   "punkte": [
+    "Beobachtungsdaten aus Mathematik-, Deutsch- und Wirtschaftsstunden der Klassen 5–13 an Gymnasien (Tulis, 2013)"
+   ]
+  },
+  {
+   "von": 71,
+   "bis": 71,
+   "titel": "Definition Feedback",
+   "punkte": [
+    "**Feedback**: Rückmeldung zu Leistung oder Verständnis durch Lehrperson, Mitschüler, sich selbst oder Medien (Lipowsky, 2015)",
+    "Wichtiges Merkmal zur Förderung von Leistung und Lernen im Unterricht (z. B. Hattie, 2009)"
+   ]
+  },
+  {
+   "von": 72,
+   "bis": 72,
+   "titel": "Formen des Feedbacks",
+   "punkte": [
+    "Einfache Rückmeldungen: **knowledge of results** (richtig/falsch), **knowledge of correct results** (richtige Lösung); geringe Effekte",
+    "Elaborierte Rückmeldungen: Hinweise zu Lösungsansätzen, Verständnis und Aufgabe; positive Effekte bei angemessener Komplexität (Lipowsky, 2015)"
+   ]
+  },
+  {
+   "von": 73,
+   "bis": 73,
+   "titel": "Merkmale effektiven Feedbacks",
+   "punkte": [
+    "Grafik/Modell zu lernförderlichem Feedback nach Hattie & Timperley (2007) / Kunter & Trautwein (2018)"
+   ]
+  },
+  {
+   "von": 74,
+   "bis": 74,
+   "titel": "Autonomieunterstützung",
+   "punkte": [
+    "Wahlmöglichkeiten bieten, Perspektive der Lernenden anerkennen, Regeln ko-konstruieren",
+    "Ermutigung zu selbstreguliertem/eigenverantwortlichem Lernen, Hilfen bereitstellen",
+    "Unterstützung von Peer-Beziehungen/Gruppenprozessen und Motivation durch angemessenen Humor (Kunter & Trautwein, 2026)"
+   ]
+  },
+  {
+   "von": 75,
+   "bis": 75,
+   "titel": "Theoretische Bezüge",
+   "punkte": [
+    "Sozial-konstruktivistische Lerntheorie",
+    "Selbstbestimmungstheorie der Motivation",
+    "Kognitive Lerntheorien (z. B. Selbstregulation)",
+    "Zusammenwirken der Tiefenmerkmale von Unterricht"
+   ]
+  },
+  {
+   "von": 76,
+   "bis": 76,
+   "titel": "Forschungsbefunde zur konstruktiven Unterstützung",
+   "punkte": [
+    "Themenbereich: 4.2.3 Forschungsbefunde zur konstruktiven Unterstützung"
+   ]
+  },
+  {
+   "von": 77,
+   "bis": 77,
+   "titel": "Forschungsbefunde zur kognitiven Aktivierung",
+   "punkte": [
+    "Positive Lehrkraft-Beziehung führt zu besseren Lernergebnissen, Noten, Motivation und Engagement (z. B. Emslander et al., 2025)",
+    "Kognitive Aktivierung im deutschen und internationalen Unterricht oft gering (z. B. Praetorius et al., 2024)",
+    "Kritik an theoretischer Unschärfe und unterschiedlichen Operationalisierungen des Begriffs (Praetorius & Gräsel, 2021)"
+   ]
+  },
+  {
+   "von": 78,
+   "bis": 78,
+   "titel": "Modell der Unterrichtsqualität",
+   "punkte": [
+    "Zusammenwirken der Tiefenmerkmale im **MAIN-Teach-Modell** (Praetorius, Charalambous et al., 2025)"
+   ]
+  },
+  {
+   "von": 79,
+   "bis": 79,
+   "titel": "Literatur",
+   "punkte": []
+  },
+  {
+   "von": 80,
+   "bis": 80,
+   "titel": "Literatur (Forts.)",
+   "punkte": []
+  },
+  {
+   "von": 81,
+   "bis": 81,
+   "titel": "Literatur (Forts.)",
+   "punkte": []
+  },
+  {
+   "von": 82,
+   "bis": 82,
+   "titel": "Literatur (Forts.)",
+   "punkte": []
+  },
+  {
+   "von": 83,
+   "bis": 83,
+   "titel": "Literatur (Forts.)",
+   "punkte": []
+  },
+  {
+   "von": 84,
+   "bis": 84,
+   "titel": "Literatur (Forts.)",
+   "punkte": []
+  },
+  {
+   "von": 85,
+   "bis": 85,
+   "titel": "Vielen Dank",
+   "punkte": [
+    "Abschlussfolie: Vielen Dank für Ihre Aufmerksamkeit!"
+   ]
+  }
+ ]
+}

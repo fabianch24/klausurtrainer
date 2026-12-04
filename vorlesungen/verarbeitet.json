@@ -1405,6 +1405,65 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-04T01:42"
+  },
+  "1xdXEfNElzNiaTP6K6YMM6YKicP0Bzk9D": {
+   "name": "Schulze 2023.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Literatur",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T18:31"
+  },
+  "1NbgNHDESaGLyL9PbQGGTq0p44gyAIDiX": {
+   "name": "Dannecker Diversität.pdf",
+   "ort": "Eingang/FD1 Literaturdidaktik",
+   "ergebnis": "fehler",
+   "grund": "pdftotext: Syntax Error: Document stream is empty\n",
+   "stufe": 2,
+   "versuche": 1,
+   "zeit": "2026-12-04T18:31"
+  },
+  "1ujrEEUvFLfWCbj_F55XyY7SDGW91Qk26": {
+   "name": "Zwischenstandsliste.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Einordnung: sonstiges",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T18:31"
+  },
+  "1ci-v1N7Rvt3B1dbca2N9zSBSDNbaf3E7": {
+   "name": "08 Kognitive Aktivierung und konstruktive Unterstützung_WiSe 2026_27.pdf",
+   "ort": "Eingang/BW-A Sb1",
+   "ergebnis": "einheit",
+   "nr": 8,
+   "titel": "Kognitive Aktivierung und Konstruktive Unterstützung",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v08.json",
+    "material/sb1-v08.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 1 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T18:33"
+  },
+  "1d9PgK25Kg0Sa7xIWFfvfPc7aHNXCncnY": {
+   "name": "Bildungsungleichheit.pdf",
+   "ort": "Eingang/BW-A Sb2",
+   "ergebnis": "einheit",
+   "nr": 9,
+   "titel": "Bildungsungleichheit",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v09.json",
+    "material/sb2-v09.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-04T18:35"
   }
  }
 }
