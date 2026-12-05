@@ -3,6 +3,11 @@
 name: OLAT-Anmeldung prüfen
 on:
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "Nur mit einem erfundenen Zugang prüfen (zeigt, wie OLAT auf falsche Daten antwortet)"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -16,7 +21,7 @@ jobs:
           node-version: 22
       - name: Anmelden und abmelden
         env:
-          OLAT_BENUTZER: ${{ secrets.OLAT_BENUTZER }}
-          OLAT_PASSWORT: ${{ secrets.OLAT_PASSWORT }}
+          OLAT_BENUTZER: ${{ inputs.probe && 'zz_probe_nutzer' || secrets.OLAT_BENUTZER }}
+          OLAT_PASSWORT: ${{ inputs.probe && 'falsch-probe-123' || secrets.OLAT_PASSWORT }}
           STUDIUM_URL: nicht-benutzt
         run: node werkzeug/olat/abruf.mjs --pruefen
