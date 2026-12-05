@@ -224,13 +224,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
         try { const r = await fetch(OLAT + p, { headers: { authorization: basis, accept: "application/json" }, redirect: "manual" }); const t = await r.text(); console.log("[diagnose] REST " + p + " > " + r.status + " " + (r.headers.get("x-olat-token") ? "mit Token " : "") + t.replace(/\s+/g, " ").replace(/<[^>]+>/g, " ").slice(0, 120)); } catch (e) { console.log("[diagnose] REST " + p + " > " + e.message); }
       }
     }
-    if (ok && process.env.OLAT_DIAGNOSE) { // Wo liegen die Mathe-Übungsblätter? Alle Kurse von Fabian (nur Nummern und Titel)
-      for (const s of ["/olat/auth/resource/resources", "/olat/auth/repository/catalog", "/olat/auth/resource/resources?typ=course"]) {
-        const h = await (await f(s)).text();
-        const ids = [...new Set([...h.matchAll(/RepositoryEntry\/(\d{8,})/g)].map((m) => m[1]))];
-        console.log("[diagnose] " + s + ": Kurse " + ids.join(",") + " · Links " + [...new Set((h.match(/href="[^"]{4,200}"/gi) || []).filter((x) => /resource|Repository|course|kurs|group|gruppe/i.test(x)))].join(" ").slice(0, 1500));
-        console.log("[diagnose] " + s + " Text: " + text(h).slice(0, 2500));
-      }
+    if (ok && process.env.OLAT_DIAGNOSE) { // Wo steht „Übung 07“ im Kursmenü von Arithmetik?
+      const kurs = await (await f("/olat/auth/RepositoryEntry/28278849536")).text();
+      for (const m of kurs.matchAll(/bung(?:&nbsp;|\s|&#x20;|\\u00a0)*0\d/gi)) console.log("[diagnose] UE-Stelle: " + kurs.slice(Math.max(0, m.index - 300), m.index + 300).replace(/\s+/g, " "));
+      const ids = [...new Set([...kurs.matchAll(/CourseNode\/(\d{10,})/g)].map((m) => m[1]))], ids2 = [...new Set([...kurs.matchAll(/"id":"id(\d+)"/g)].map((m) => m[1]))];
+      console.log("[diagnose] Knoten-IDs: " + ids2.length + " · Links " + ids.length + " · " + ids2.join(","));
     }
     if (ok) await f("/olat/logout").catch(() => {});
     process.exit(ok ? 0 : 1);
