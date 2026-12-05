@@ -744,6 +744,7 @@ a.ki-quelle { display: inline; }
 .tag-link:hover, .tag-link:focus-visible { border-color: var(--fach); }
 /* Stundenplan in Mein Tag (ab 5.40) */
 .plan-vorbei { opacity: .55; }
+.woche-heute { background: color-mix(in srgb, var(--fach) 8%, transparent); }
 /* Wochenraster (5.41) */
 .raster { display: grid; gap: 0 4px; overflow-x: auto; scrollbar-width: none; }
 .raster-block .raster-k { display: none; }

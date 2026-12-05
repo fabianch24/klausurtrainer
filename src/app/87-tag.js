@@ -347,6 +347,55 @@ function vorlesungenTeil() {
       h("button", { type: "button", class: "knopf klein zweit abgabe-knopf", "aria-label": "Öffnen: " + o.E.titel }, o.E.v && o.E.v.recap ? "Lesen" : "Lernpfad")))),
     h("p", { class: "mini leise" }, "Je Fach die neueste Vorlesung. Antippen öffnet die Zusammenfassung."));
 }
+// Diese Woche (ab 5.63, Fabian: „alle Vorlesungen der Woche oben sehen, genauso wie Unterlagen suchen“): jede Veranstaltung der laufenden
+// Woche aus dem Stundenplan, Vorlesungen mit ihrer Einheit im Lernpfad, sobald die Folien verarbeitet sind. Zuordnung über das Fach
+// (Stundenplan „BW-A Sb1“ zu Modul „BW-A Sb1“, „FD1 Literaturdidaktik“ zu „Literaturdidaktik“) und den Termin: zuerst das Datum der
+// Vorlesung aus den Folien, sonst die erste noch freie Einheit, die zwischen einem Tag vorher und sechs Tagen nachher erstellt wurde.
+const MONATE = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"];
+function vlDaten(text) { // „2. Dezember 2026“, „23.11.2026/25.11.2026“ -> ["2026-12-02"], ["2026-11-23", "2026-11-25"]
+  const aus = [], t = String(text || "");
+  for (const m of t.matchAll(/(\d{1,2})\.(\d{1,2})\.(\d{4})/g)) aus.push(m[3] + "-" + String(m[2]).padStart(2, "0") + "-" + String(m[1]).padStart(2, "0"));
+  for (const m of t.matchAll(/(\d{1,2})\.\s*([A-Za-zÄÖÜäöü]+)\s+(\d{4})/g)) { const i = MONATE.indexOf(m[2].toLowerCase()); if (i >= 0) aus.push(m[3] + "-" + String(i + 1).padStart(2, "0") + "-" + String(m[1]).padStart(2, "0")); }
+  return aus;
+}
+function moduleZuFach(fach) {
+  const f = String(fach || "").trim(), aus = [];
+  if (!f) return aus;
+  for (const p of (S.index && S.index.pruefungen) || []) for (const m of modsVon(p)) if (m.kurz === f || f.endsWith(" " + m.kurz)) aus.push({ p, m });
+  return aus;
+}
+function wocheTage() { // Montag bis Sonntag der laufenden Woche
+  const d = new Date(lokalerTag(jetzt()) + "T12:00:00"); d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return Array.from({ length: 7 }, (_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return lokalerTag(x.getTime()); });
+}
+function wocheListe() {
+  const tage = wocheTage(), termine = [];
+  for (const key of tage) for (const e of planAm(key)) termine.push({ e, key });
+  const vergeben = new Set(), zuordnen = (pm, pruef) => { for (const { p, m } of pm) for (const E of S.einheiten[m.id] || []) { const id = m.id + ":" + E.nr; if (!vergeben.has(id) && (E.lektionen.length || (E.v && E.v.recap)) && pruef(E)) { vergeben.add(id); return { p, m, E }; } } return null; };
+  for (const t of termine) t.pm = /vorlesung/i.test(t.e.art || "") ? moduleZuFach(t.e.fach) : [];
+  for (const t of termine) t.vl = t.pm.length ? zuordnen(t.pm, (E) => vlDaten(E.v && E.v.datum).includes(t.key)) : null;
+  for (const t of termine) if (t.pm.length && !t.vl) t.vl = zuordnen(t.pm, (E) => { const er = E.v && E.v.erstellt; if (!/^\d{4}-\d\d-\d\d$/.test(er || "")) return false; const n = tagNr(Date.parse(er + "T12:00:00")) - tagNr(Date.parse(t.key + "T12:00:00")); return n >= -1 && n <= 6 && !vlDaten(E.v.datum).length; });
+  return termine;
+}
+function wocheTeil() {
+  const p = planDaten();
+  if (!p) return null;
+  const liste = wocheListe(), heute = lokalerTag(jetzt()), t0 = jetzt();
+  if (!liste.length) return null;
+  return h("section", { class: "blatt stapel", "data-k": "tag-woche" },
+    h("h2", { class: "tag-titel" }, ic("buch"), "Diese Woche"),
+    h("div", { class: "stapel", style: "gap:8px" }, liste.map(({ e, key, vl, pm }) => {
+      const vorbei = planMs(key, e.bis) <= t0, laeuft = planMs(key, e.von) <= t0 && !vorbei;
+      const status = vl ? "Vorlesung " + vl.E.nr + ": " + vl.E.titel : !pm.length ? null : vorbei ? "Folien noch nicht verarbeitet" : "Folien kommen zur Vorlesung";
+      return h("div", { class: "abgabe tag-vl" + fachFarbe(e.fach) + (vorbei && !vl ? " plan-vorbei" : "") + (key === heute ? " woche-heute" : ""), "data-k": "woche-" + e.id + "-" + key, onclick: vl ? () => vorlesungOeffnen(vl) : null, style: vl ? "cursor:pointer" : null },
+        h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;flex:1 1 auto;overflow-wrap:anywhere" },
+          h("span", { class: "mini leise" }, tagName(key) + " · " + e.von + "–" + e.bis + (e.art ? " · " + e.art : "") + (laeuft ? " · jetzt" : "")),
+          h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel)),
+          status ? h("span", { class: "klein" + (vl ? "" : " leise") }, umbrechbar(status)) : null),
+        vl ? h("button", { type: "button", class: "knopf klein zweit abgabe-knopf", "aria-label": "Öffnen: " + vl.E.titel }, vl.E.v && vl.E.v.recap ? "Lesen" : "Lernpfad") : null);
+    })),
+    h("p", { class: "mini leise" }, "Alle Veranstaltungen von Montag bis Sonntag. Neue Folien holt die App kurz nach Beginn und nach Ende jeder Vorlesung."));
+}
 async function tagSuchen(q) {
   S.tag.q = String(q || "").trim(); if (S.tag.q.length < 2) return;
   S.tag.sucht = true; S.tag.treffer = null; render();
@@ -373,7 +422,8 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  return [kopf, klausurenTeil(), vorlesungenTeil(), abgabenTeil(), stundenplanTeil(), eingang, suche];
+  const woche = wocheTeil(); // ab 5.63 oben: die Woche und die Suche, „Aktuelle Vorlesungen“ nur noch ohne Veranstaltungen in dieser Woche
+  return [kopf, woche, suche, klausurenTeil(), woche ? null : vorlesungenTeil(), abgabenTeil(), stundenplanTeil(), eingang];
 }
 // Kurzer Blick auf der Startseite (nur für Fabian): Klausur in den nächsten zwei Wochen (ab 5.51), nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {
