@@ -24,7 +24,7 @@ export function sitzung(holen = fetch) {
     let adresse = new URL(url, OLAT).href, o = { ...opt };
     for (let i = 0; i < 10; i++) {
       if (new URL(adresse).origin !== OLAT) throw new Error("fremde Adresse"); // Zugang und Cookies gehen nur an OLAT
-      const headers = { "user-agent": "Mozilla/5.0 (Studium-Abruf)", ...(o.headers || {}) };
+      const headers = { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36", "accept-language": "de-DE,de;q=0.9", ...(o.headers || {}) };
       if (kekse.size) headers.cookie = [...kekse].map(([k, v]) => k + "=" + v).join("; ");
       const r = await holen(adresse, { method: o.method || "GET", body: o.body, headers, redirect: "manual", signal: AbortSignal.timeout(60000) });
       merke(r);
@@ -81,7 +81,8 @@ export async function anmelden(f, benutzer, passwort) {
     runden = runde + 1;
     weg.push((fm.benutzer.startsWith("loginForm") ? "W" : "K") + ">" + r.status + " " + new URL(r.adresse).pathname.replace(/[0-9]{6,}/g, "#").slice(0, 50) + " pw:" + (html.match(/type\s*=\s*["']password/gi) || []).length + " lf:" + (html.match(/loginForm:form/g) || []).length);
     // Fehlermeldung von OLAT (falsches Passwort): nicht noch einmal schicken, sonst droht eine Sperre
-    if (angemeldet(html) || /class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(html)) break;
+    if (angemeldet(html) || /ungültig|invalid|class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(text(html))) break;
+    if (angemeldet(await (await f("/olat/home")).text())) return true;
   }
   const home = await (await f("/olat/home")).text();
   if (angemeldet(home)) return true;
