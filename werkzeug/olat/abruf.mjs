@@ -95,6 +95,7 @@ export async function anmelden(f, benutzer, passwort) {
     // Fehlermeldung von OLAT (falsches Passwort): nicht noch einmal schicken, sonst droht eine Sperre
     if (angemeldet(html) || /ungültig|invalid|class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(text(html))) break;
     if (angemeldet(await (await f("/olat/home")).text())) return true;
+    if (process.env.OLAT_DIAGNOSE) { const k = await (await f("/olat/auth/RepositoryEntry/28928081926")).text(); console.log("[diagnose] Runde " + (runde + 1) + ": Kursseite " + ((/<title[^>]*>([^<]*)/i.exec(k) || [])[1] || "").trim().slice(0, 60) + " · Kursmenü " + /node-bc/.test(k) + " · Anmeldeformular " + /type\s*=\s*["']password/i.test(k) + " · Abmelden " + /Abmelden|Logout/.test(k)); }
   }
   const home = await (await f("/olat/home")).text();
   if (angemeldet(home)) return true;
