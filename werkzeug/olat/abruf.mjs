@@ -224,6 +224,18 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
         try { const r = await fetch(OLAT + p, { headers: { authorization: basis, accept: "application/json" }, redirect: "manual" }); const t = await r.text(); console.log("[diagnose] REST " + p + " > " + r.status + " " + (r.headers.get("x-olat-token") ? "mit Token " : "") + t.replace(/\s+/g, " ").replace(/<[^>]+>/g, " ").slice(0, 120)); } catch (e) { console.log("[diagnose] REST " + p + " > " + e.message); }
       }
     }
+    if (ok && process.env.OLAT_DIAGNOSE) { // Wo liegen die Mathe-Übungsblätter? Kursmenü von Arithmetik mit allen Knoten, Kurse und Gruppen (nur Titel und Nummern)
+      const OK = kern(f, path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../.."));
+      const kurs = await (await f("/olat/auth/RepositoryEntry/28278849536")).text();
+      for (const m of kurs.matchAll(/"id":"id(\d+)","text":"((?:[^"\\]|\\.)*)"([^{}]*?)"li_attr":\{"class":"([^"]*)"\}/g)) {
+        let n = 0; try { n = (await OK.dateien("28278849536", m[1])).length; } catch (e) { n = "Fehler"; }
+        console.log("[diagnose] G1-Knoten " + m[1] + " · " + text(m[2].replace(/\\\//g, "/")).slice(0, 70) + " · " + m[4] + " · Dateien " + n);
+      }
+      for (const s of ["/olat/home", "/olat/auth/MyCoursesSite/0", "/olat/auth/GroupsSite/0"]) {
+        const h = await (await f(s)).text();
+        console.log("[diagnose] " + s + ": Kurse " + [...new Set([...h.matchAll(/RepositoryEntry\/(\d{8,})/g)].map((m) => m[1]))].join(",") + " · Gruppen " + [...new Set([...h.matchAll(/BusinessGroup\/(\d{6,})/g)].map((m) => m[1]))].join(",") + " · Text " + text(h).replace(/.*?(Kurs|Gruppe)/, "$1").slice(0, 500));
+      }
+    }
     if (ok) await f("/olat/logout").catch(() => {});
     process.exit(ok ? 0 : 1);
   }
