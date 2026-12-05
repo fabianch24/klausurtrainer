@@ -1,0 +1,143 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 06
+ Teil (II) – Hausaufgaben
+Klausuraufgabe
+1) Grundvorstellungen Division
+ Geben Sie für jede der nachfolgenden Situation an, um welche Grundvorstellung der Division es sich
+ handelt und füllen Sie die Tabelle vollständig aus (d.h. ggf. müssen Sie zuerst die Aufgabe lösen). Kreuzen
+ Sie an, ob jeweils die Anzahl der Teilmengen oder die Elementanzahl pro Teilmenge gesucht ist.
+
+ (7,5 P / 2,5 P je Situation)
+
+ i) Wie viele Bonbons bekommt jedes Kind? gesucht
+
+ Grundvorstellung
+ Verteilen
+ der Division:
+
+ Grundmenge: 4 (Bonbons)
+
+ Anzahl der
+ 2 (Kinder)
+ Teilmengen:
+
+ Elementanzahl pro X
+ 2 (Bonbons)
+ Teilmenge:
+
+ ii) Wie viel Pappträger werden benötigt? gesucht
+
+ Grundvorstellung Aufteilen /
+ der Division: passen in
+
+ 12
+ Grundmenge:
+ (Kaffeebecher)
+
+ Anzahl der X
+ 3 (Pappträger)
+ Teilmengen:
+
+ Elementanzahl pro 4 (Becher pro
+ Teilmenge: Pappträger)
+
+ iii) Wie viele Gruppen gibt es? gesucht
+
+ Grundvorstellung Aufteilen /
+ der Division: passen in
+
+ Grundmenge: 30 (Kinder)
+
+ Anzahl der X
+ 5 (Gruppen)
+ Teilmengen:
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Auf dem Schulhof
+spielen 30 Kinder.
+Immer 6 Kinder bilden Elementanzahl pro 6 (Kinder pro
+eine Gruppe für ein Teilmenge: Gruppe)
+gemeinsames Spiel.
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Selbstkontrollaufgabe
+2) Zahlenrätsel
+ Zahlenrätsel sind in vielen Lehrwerken zu finden. Hierbei wird die syntaktische Struktur versprachlicht. Die
+ Anforderungen an sprachliche und an mathematische Kompetenzen der Kinder sind hoch. Nachstehend sehen
+ Sie einige Beispiele für die Klassenstufe 4. Im Fokus der Aufgabe steht die Übersetzung zwischen der
+ symbolisch-formalen Darstellungsebene und der symbolisch-sprachlichen Darstellungsebene.
+
+ a) Bearbeiten Sie zunächst die Aufgaben (1-5) und stellen Sie Ihren Rechenweg dar. Notieren Sie diesen
+ auf einem separaten Dokument und schreiben Sie nicht in das Bild.
+
+ b) Erstellen Sie nun selbst drei „Ich denke mir eine Zahl“-Aufgaben, die jeweils der syntaktischen Struktur
+ der Gleichung folgen. Geben Sie die gesuchte Zahl an.
+
+ i) 700 − □ = 300
+
+ ii) □ + 2 · 9 = 63
+
+ iii) 45 + 2 · □ = 63
+
+ 1 2 3
+ . < <
+
+ 4
+ < 5
+ <
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Lösung:
+
+a)
+ 1. „Meine Zahl ist ein Vielfaches von 400 und 700. Sie liegt zwischen 2000 und 3000.“
+ suche das kgV analog von 4 und 7, 4 x 7= 28, über Analogieaufgabe zur 2800. Stimmt, weil
+ zwischen 2000 und 3000.
+
+ 2. „Die Zahl ist sechsstellig, hat am Anfang eine 2 und lässt sich durch 80.000 teilen“
+ = (Vielfache von 80.000 suchen: 80.000, 160.000, 240.000)
+
+ 3. „Ich denke mir eine Zahl. Sie lässt sich durch 300 und 400 teilen und ist kleiner als 2000“
+ suche das kgV von 3 und 4, 3 x 4 = 12, über Analogieaufgabe zur 1200. Stimmt, weil kleiner 2000.
+
+ 4. „Wenn du von meiner Zahl die Zahl 333 subtrahierst und dann das Ergebnis verdoppelst, erhältst
+ du 500“
+ Rückwärtsrechnen 500 : 2 + 333 = 583
+
+ 5. „Das Doppelte meiner Zahl ist um drei größer als 57“.
+ 57 + 3 = 60, 60 : 2 = 30
+
+b)
+
+ i) „Ich denke mir eine Zahl. Subtrahiert man diese von 700, dann erhält man 300. Wie lautet meine Zahl?“
+ gesucht: 400
+
+ ii) „Ich denke mir eine Zahl. Addierst du diese zu dem Doppelten von 9, so erhältst du 63.“
+ gesucht: 45
+
+iii) „Ich denke mir eine Zahl. Wenn du sie verdoppelst und dann zu 45 addierst, erhältst du 63.“
+ gesucht: 9
+
+ 4

@@ -1501,6 +1501,34 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-05T20:35"
+  },
+  "1M4FZUeR3i1s1WdFfooFkhWT07MSppO_Y": {
+   "name": "06. Übung – Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 6,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v06.k.txt"
+   ],
+   "grund": "Lösungsskizze 6 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-05T23:16"
+  },
+  "1ftOv-_s8b8ikcbcEL45Qm8LvqW0ITIkO": {
+   "name": "07. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "material",
+   "nr": 7,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v07.k.txt"
+   ],
+   "grund": "Aufgabenblatt 7 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-05T23:16"
   }
  }
 }

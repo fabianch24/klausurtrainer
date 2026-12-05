@@ -1,0 +1,218 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 07
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 01.12. – 07.12. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 08.12. – 14.12. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+1) Übungen zum halbschriftlichen Rechnen
+
+ In der Vorlesung haben Sie zu allen vier Grundrechenarten verschiedene halbschriftliche Strategien und
+ unterschiedliche Notationsformen kennengelernt. Nennen Sie drei Notationsformen sowie die Strategien
+ des halbschriftlichen Rechnens.
+
+ a) Nun wird es „individuell“!
+ Sie würfeln zunächst als Kleingruppe fünf Mal. Falls Sie keinen Würfel parat haben, können Sie dazu
+ folgende Seite nutzen: online-wuerfel.de . Die so gewürfelten fünf Ziffern setzen Sie jeder individuell,
+ also beliebig verteilt in die untenstehenden Kästchen einer Subtraktionsaufgabe ein. Jede Person hat nun
+ eine andere Rechenaufgabe vor sich liegen.
+
+ Beispiel: Sie würfeln: 3, 6, 1, 4, 3
+ Mögliche Aufgabe:
+
+ 3 6 1 - 4 3
+
+ -
+ Berechnen Sie Ihre Aufgabe mit mindestens zwei verschiedenen Strategien.
+ Welche der gewählten Strategien ist geeigneter bzw. eleganter für Ihre Aufgabe? Versuchen Sie sich auch
+ an verschiedenen Notationsformen. Tauschen Sie sich anschließend mit Ihren Gruppenmitgliedern aus.
+ Wo liegen Vorteile/Nachteile und mögliche Strategien? Haben Sie Kombinationen aus Rechenstrategie
+ und Notationsform entdeckt, die nicht möglich sind?
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ b) Carla und Baran haben auch gewürfelt. Ihre Aufgabe lautet: 163 – 34.
+ Bilden Sie Kleingruppen und füllen Sie die nachstehende Tabelle aus. Dazu wird jeder Kleingruppe eine
+ Strategie zugeteilt, mit der Sie die Aufgabe von Carla und Baran berechnen und in den drei
+ unterschiedlichen Notationsformen darstellen sollen.
+
+Notationsform:
+
+ Rechenstrich
+ Gleichungsschreibweise Pfeildarstellung
+ (leerer Zahlenstrahl)
+
+Strategien:
+
+ Stellenweise
+ (163 – 34)
+ Minuend und
+ Subtrahend
+ werden beide
+ zerlegt.
+
+ Schrittweise
+ (163 – 34)
+
+ Ableiten
+ (163-34)
+ Vereinfachen
+
+ Ableiten
+ Hilfsaufgabe
+
+ (Ergänzen)
+ (102-96)
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Strategien des Ableitens
+ Beim Ableiten machen wir uns die bestehenden Zusammenhänge und wechselseitige Beziehungen zwischen
+ einigen Aufgaben zunutze (sogenannte "operative Beziehungen"). Beispielsweise vereinfachen wir eine
+ Aufgabe, indem wir das gleichsinnige Verändern nutzen. Oder wir greifen auf eine Hilfsaufgabe zurück, um
+ geschickt und elegant zur Lösung zu kommen. In der Vorlesung haben Sie noch weitere Strategien des
+ Ableitens kennengelernt, die sich jeweils dem Vereinfachen oder der Hilfsaufgaben zuordnen lassen.
+
+ a) Nachfolgend finden Sie verschiedene Aufgaben. Mit welcher Strategie lässt sich die Aufgabe jeweils
+ besonders geschickt rechnen? Ordnen Sie zu und berechnen Sie die Aufgabe mit der entsprechenden
+ Strategie.
+ b) Wie unterscheidet sich das Vereinfachen von den Hilfsaufgaben?
+
+ Hilfsaufgaben 28-9=__
+ 28-18=10
+ Auf-/Abrunden 10+9=19
+
+ Nachbaraufgaben (+/-1) 66-21=__
+ 70-25=45
+ Analogieaufgaben
+ 26-14=__
+ 26:2=13
+ Verdoppeln / Halbieren (des 13-1=12
+ Subtrahenden und/oder
+ Minuenden) 124-99=__
+ 124-100=24
+ 24+1=25
+ Fastverdoppeln/-halbieren
+ 2+18=__
+ 18+2=20
+
+ Vereinfachen
+ 64-28=__
+ 64-30=34
+ Konstanz der Differenz nutzen 34+2=36
+ (gleichsinniges Verändern)
+ 18-9=__
+ Tauschaufgaben (nur bei 18: 2=9
+ Addition)
+
+ Verdoppeln / Halbieren 700-400=__
+ (Änderung der Operation) 7-4=3
+ Also 700-400=300
+
+ b)
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+Klausuraufgabe
+1) Rechenstrategien – Division
+ a) Nennen Sie zwei verschiedene Strategien zum halbschriftlichen Dividieren und wenden Sie diese auf
+ die nachstehende Aufgabe an, um die Aufgabe halbschriftlich zu rechnen.
+
+ 261 : 9
+
+ (1,5 P; 1 P je Rechnung, 0,5 P je passende Strategie)
+
+ b) Unten sehen Sie verschiedene Darstellungen des halbschriftlichen Dividierens.
+ Beschreiben Sie, wie die Kinder hier sukzessive vorgegangen sind. Geben Sie außerdem jeweils einen
+ Vorteil der Schreibweisen an.
+
+ (3 P; 0,5 P je Beschreibung, 0,5 P je Nennung eines Vor- Nachteils
+
+ Name Schreibweise Vorgehen Vorteil / Nachteil
+
+ i.) Murat
+
+ ii.) Marijana
+
+ iii.) Manuela
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Selbstkontrollaufgabe
+2) Rechenstrategien – Addition
+ Die folgende Aufgabe soll aufzeigen, dass eine Aufgabe auf unterschiedlichsten Rechenwegen gelöst werden
+ kann. Im Unterrichtsalltag müssen wir als Lehrkräfte in der Lage sein, individuelle Herangehensweisen
+ nachzuvollziehen. Schauen Sie genau, wie Fritz, Paul und Co. rechnen.
+ 1) Beschreiben Sie in Stichworten die Strategien, die die Kinder jeweils angewandt haben.
+ 2) Suchen Sie sich fünf Kinder aus Aufgabe a) aus und rechnen Sie die Aufgabe 47+58 auf deren
+ jeweiligen Wegen. Notieren Sie auch (sofern nötig) die Zwischenergebnisse.
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+ 3) Multiplikation und Malkreuz
+ Lesen Sie genau:
+ Aus den nachstehenden Ziffernkarten sollen je zwei zweistellige Zahlen gebildet und multipliziert werden.
+ Jede Ziffernkarte kann nur 1x pro Aufgabe verwendet werden!
+
+ 1 2 3 4
+
+ a) Wie viele verschiedene Aufgaben gibt es? Notieren Sie diese.
+ Durch das Kommutativgesetz vertauschte Aufgaben können sie außer Acht lassen.
+ (Multiplikation mit jeweils zwei zweistelligen Zahlen also z.B.: 12 · 34,
+ NICHT erlaubt sind z.B.: 123 · 4 – dreistellige Zahlen, oder z.B.: 11 · 23 – 1 doppelt genutzte Zahlen)
+ b) Rechnen Sie zwei der Aufgaben am Malkreuz. Zerlegen Sie die Faktoren in Zehner und Einer.
+ c) Ordnen Sie die Aufgaben nach der Größe ihrer Ergebnisse. Bemühen Sie sich, das Ausrechnen
+ weitestgehend zu vermeiden. Versuchen Sie, auf Grundschulniveau mit dem Malkreuz zu
+ argumentieren.
+ d) Maja sagt, dass man mit dem Malkreuz auch dann rechnen kann, wenn man andere Zerlegungen als die
+ Zerlegung in die Stellenwerte vornimmt. Begründen Sie an einem Ihrer Beispiele aus Aufgabe b), warum
+ das auch möglich ist. Rechnen Sie Ihr Beispiel erneut am Malkreuz mit einer anderen Zerlegung.
+
+ a)
+
+ b)
+
+ 6
+
+## F7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c)
+
+d)
+
+ 7
