@@ -1,0 +1,990 @@
+# Schmid und Watermann 2016 Demokratische Bildung (2).pdf
+Pfad: Claude/Eingang
+Id: 15HJgZreUvJL1MlhvNAsq3bp8sSzlYY98
+## S1
+In R. Tippelt & B. Schmidt-Hertha (Hrsg.), Handbuch Bildungsforschung (S. 1–21). Springer
+Fachmedien Wiesbaden. https://doi.org/10.1007/978-3-531-20002-6_50-1
+
+Demokratische Bildung
+
+Christine Schmid und Rainer Watermann
+
+Inhalt
+1 Einleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2 Demokratische Kompetenzen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3 Internationale und nationale Studien zur politischen Bildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+4 Demokratische Kompetenzen im Spiegel von Längsschnittstudien . . . . . . . . . . . . . . . . . . . . . . . . . 11
+5 Modellprogramm und Schulversuch als Umsetzungen von Demokratiepädagogik . . . . . . . . 14
+6 Zusammenfassung und Fazit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+Literatur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+
+ Zusammenfassung
+ Im Beitrag werden Forschungsergebnisse zur demokratischen Bildung referiert,
+ die im Wesentlichen auf drei Fragen fokussiert sind: 1. Wie lässt sich die Ziel-
+ größe demokratischer Bildung bestimmen bzw. welche Art von Systematisierung
+ für die entsprechenden Kompetenzen erscheint vielversprechend? 2. Was kann
+ vor dem Hintergrund internationaler Vergleichsstudien über demokratische Kom-
+ petenzen deutscher Schülerinnen und Schüler gesagt werden? 3. Welche Hin-
+ weise lassen sich aus dem vorhandenen Forschungskorpus bezüglich der Wir-
+ kung verschiedener, demokratiepädagogisch relevanter Gestaltungsmerkmale
+ von Schule und Unterricht ableiten?
+
+ Schlüsselwörter
+ Demokratische Bildung • Demokratische Kompetenzen • Politische Bildung •
+ Differentielle Entwicklungsmilieus • Demokratiepädagogik
+
+C. Schmid (*)
+Deutsches Institut für Internationale Pädagogische Forschung (DIPF), Frankfurt a. M., Deutschland
+E-Mail: christine.schmid@dipf.de
+R. Watermann (*)
+Fb Erziehungswissenschaft und Psychologie, FU Berlin, Berlin, Deutschland
+E-Mail: rainer.watermann@fu-berlin.de
+
+# Springer Fachmedien Wiesbaden 2016 1
+R. Tippelt, B. Schmidt-Hertha (Hrsg.), Handbuch Bildungsforschung, Springer
+Reference Sozialwissenschaften, DOI 10.1007/978-3-531-20002-6_50-1
+## S2
+2 C. Schmid und R. Watermann
+
+1 Einleitung
+
+Demokratien sind für ihren Bestand angewiesen auf im Sinne der Demokratie
+handlungsfähige Bürger und überlassen die Ausbildung der entsprechenden Kom-
+petenzen deshalb nicht dem Zufall. In vielen demokratisch verfassten Staaten wird
+der Institution Schule ein entsprechender Bildungsauftrag erteilt. Inwieweit die
+Schule diese Aufgabe wahrnimmt und welche Wirkung sie dabei erzielt, ist Gegen-
+stand empirischer Untersuchungen, auf deren Ergebnisse im Folgenden eingegangen
+werden soll.
+ Für den hier zu leistenden Überblick erscheint es notwendig, zunächst einmal zu
+klären, worauf demokratische Bildung durch die Schule überhaupt zielt. Wie lässt sich
+das bestimmen, was heute als „demokratische Kompetenzen“ bezeichnet wird; welche
+Einstellungen und Fähigkeiten, welches Wissen und welche Handlungsbereitschaften
+fallen unter diese Begrifﬂichkeit? Zu dieser Frage liegen unterschiedliche Konzeptionen
+vor, von denen unserer Meinung nach diejenigen am überzeugendsten sind, die sich auf
+das Kompetenzkonzept von Weinert (2001) beziehen lassen.
+ Der anschließende Überblick beginnt mit der Darstellung von Ergebnissen inter-
+national vergleichender, repräsentativer Untersuchungen (Large-Scale-Assessments), da
+diese eine grundlegende Diagnose zum Stand von demokratischen Kompetenzen bei
+den jeweils befragten Alterskohorten liefern. Im Unterschied zu den nationalen
+Jugendstudien (Shell, DJI), die ebenfalls politische Kompetenzen von Jugendlichen
+in den Blick nehmen, liegt der Schwerpunkt der international vergleichenden
+IEA-Untersuchungen auf den schulischen Bedingungen politischer Bildung und
+Sozialisation. Neben den internationalen Vergleichsstudien soll eine größer ange-
+legte Untersuchung zur Wirkung des politischen Bildungsunterrichts, die in allge-
+mein- und berufsbildenden Schulen in Sachsen-Anhalt durchgeführt wurde, in die
+Betrachtung mit einbezogen werden.
+ Im dann folgenden Schritt wird auf ausgewählte Befunde von Längsschnittstu-
+dien eingegangen. Nur mit Längsschnittstudien auf individueller Ebene kann in
+methodisch angemessener Weise untersucht werden, wie stabil oder veränderbar
+politische Orientierungen und Handlungsbereitschaften von Schülerinnen und Schü-
+lern sind und welchen psychologischen Determinanten die Entwicklung dieser
+Orientierungen und Handlungsbereitschaften unterliegt. Zudem können auf der
+Grundlage von Längsschnittanalysen durch das Nachzeichnen von Entwicklungs-
+verläufen in unterschiedlichen Schulformen und unter Kontrolle der Eingangsselek-
+tivität wichtige Hinweise auf die differentielle Wirkung schulischen Unterrichts und
+schulischer Erziehung gewonnen werden.
+ In einem letzten Schritt sollen Initiativen in den Blick genommen werden, die
+sich in Form gezielter schulischer Interventionen auf die Förderung demokratischer
+Kompetenzen von Jugendlichen richten. Große Beachtung hat in diesem Zusam-
+menhang das BLK-Modellversuchsprogramm „Demokratie lernen und leben“ ge-
+funden. Radikalere Umsetzungen eines demokratiebezogenen Schulansatzes ﬁndet
+man in einigen Versuchs- oder Modellschulen. Am Beispiel der wohl bekanntesten
+deutschen Reformschule – der Laborschule Bielefeld – soll dargestellt werden, was
+Schulen im Bereich der Förderung demokratischer Kompetenzen erreichen können,
+## S3
+Demokratische Bildung 3
+
+wenn sie einen umfassenden und in die Schulkultur eingelassenen demokratiepäda-
+gogischen Ansatz verfolgen.
+
+2 Demokratische Kompetenzen
+
+In älteren Publikationen wird das Ziel der politischen Bildung in der Schule in der
+Regel mit dem Begriff des „politisch mündigen Bürgers“ beschrieben. Seit den
+Publikationen, die rund um das BLK-Programm „Demokratie lernen und leben“
+entstanden, ist jedoch häuﬁger vom „demokratisch handlungsfähigen“ oder „demo-
+kratisch kompetenten Bürger“ die Rede (Diedrich 2006). Die Wendung in der
+Begrifﬂichkeit hat ihre Ursache in der Diskussion, die um die Jahrtausendwende
+auf der Ebene der OECD über das Konzept der Kompetenz geführt wurde (Rychen
+und Salganik 2001). Aber was macht den demokratisch kompetenten Bürger aus?
+ Nach einer Deﬁnition von Weinert (2001) umfasst das Konzept der Kompetenz
+alle notwendigen Voraussetzungen, über die ein Individuum verfügen muss, um den
+komplexen Anforderungen einer Aufgabe oder eines Berufsfeldes zu genügen. Dazu
+gehören kognitive Fähigkeiten, domänenspeziﬁsches Wissen und handlungsrele-
+vante Fertigkeiten und Routinen, aber auch Motivationen, Volitionen, Wertorientie-
+rungen und soziale Verhaltenskomponenten. Die (psychologische) Struktur von
+Kompetenz lässt sich nach Weinert ableiten aus der logischen und psychologischen
+Struktur der Anforderungen der jeweiligen Aufgabe oder des Berufs.
+ Begreift man die Aufrechterhaltung der politischen Ordnung der Demokratie als
+eine Aufgabe, so lassen sich gemäß der oben getroffenen Deﬁnition die dafür
+notwendigen Kompetenzen aus den Anforderungen zur Bewältigung dieser Aufgabe
+ableiten. Zu klären wäre in diesem Rahmen, welches Wissen, welche Fähigkeiten,
+welche Wertorientierungen und Handlungsmotivationen, welche psychische Struk-
+tur und welche Identiﬁkationen bei den Bürgern vorhanden sein müssen, um die
+Aufrechterhaltung der politischen Ordnung zu gewährleisten.
+ Fend (1991) hat in seinem Werk „Identitätsentwicklung in der Adoleszenz“ der
+politischen Identitätsentwicklung ein eigenes Kapitel gewidmet. Ausgehend von der
+Frage, welches die „mentalen“ Grundlagen politischer Stabilität in modernen Demo-
+kratien sind, nennt er drei zentrale Gefährdungen: Ablehnung oder Unkenntnis
+demokratischer Werte, Unwissenheit und mangelnde Urteilsfähigkeit in politischen
+Angelegenheiten und mangelnde Beteiligungsbereitschaft. Nach Fend sind Demo-
+kratien angewiesen auf Bürger, die sich auf der einen Seite mit den grundlegenden
+Werten und Normen der politischen Ordnung der Demokratie identiﬁzieren und die
+auf der anderen Seite in der Lage und dazu bereit sind, wachsam und kritisch die
+politische Praxis zu verfolgen, die Abweichungen von demokratischen Normen
+erkennen und gegebenenfalls aktiv werden und handelnd eingreifen.
+ Auch Oesterreich (2002, S. 34) argumentiert, dass demokratische Kompetenzen
+dem idealtypischen Modell einer funktionierenden Demokratie entsprechen müssen
+und hebt in Anlehnung an Habermas (1981) die Bedeutung einer kommunikativen,
+am herrschaftsfreien Diskurs orientierten Grundhaltung der Bürger heraus. Die
+Bürger müssen in der Lage sein, mit anderen Menschen zu interagieren und zu
+## S4
+4 C. Schmid und R. Watermann
+
+kooperieren. Sie müssen bereit sein, die Interessen anderer Menschen als im Prinzip
+legitime anzuerkennen und fähig sein, Kompromisse zu schließen. Eine Vorausset-
+zung hierfür bilde das Vermögen zur Empathie.
+ Himmelmann (2006) bezieht sich ebenfalls auf Habermas, wenn er betont, dass
+Demokratien angewiesen seien auf „entgegenkommende“ oder „gelingende Identi-
+täten“ (vgl. den Begriff der „Ich-Identität“ bei Habermas 1976). Nur solchermaßen
+entwickelte Identitäten brächten die subjektiv-individuellen Voraussetzungen mit für
+eine vernunftbasierte Kommunikation, die allein einen rationalen gesellschaftlichen
+Diskurs bzw. eine auf Vernunft abzielende Öffentlichkeit hervorbringen kann. Ein
+wichtiges Regelungsprinzip, das sowohl auf der Ebene des lebensweltlichen Um-
+gangs der Individuen untereinander als auch auf der Ebene systemisch-gesellschaft-
+licher, institutionalisierter Konﬂiktlösungsmechanismen greift, sieht er in der
+„gegenseitigen Anerkennung“ (Honneth 1992; Joas 1992). Gegenseitigkeit und
+Anerkennung hielten die Gesellschaft wie die Individuen zusammen und befähigten
+diese zugleich zu Einfühlsamkeit, Ambiguitätstoleranz und Rollendistanz.
+ Das Beschriebene macht deutlich, dass politisches Wissen oder demokratisches
+Verständnis allenfalls Teilaspekte demokratischer Kompetenz sein können. Men-
+schen mit einem ausgeprägten Verständnis für politische Zusammenhänge stehen
+nicht automatisch für eine demokratische Grundhaltung, und Menschen mit einer
+demokratischen Grundhaltung haben nicht zwangsläuﬁg ein angemessenes Ver-
+ständnis von politischen Zusammenhängen (Oesterreich 2002). Neben politischem
+Wissen gehören die Identiﬁkation mit demokratischen Werten, die Motivation zu
+entsprechendem Handeln und die Fähigkeit Interessen durchzusetzen zu den erfor-
+derlichen Kompetenzen. Letzteres verweist auf Kompetenzen, die nicht mehr im
+engeren Sinne als politisch zu bezeichnen sind, wie etwa Kooperationsfähigkeit,
+Empathievermögen oder die Bereitschaft zur Verantwortungsübernahme.
+ Es gibt vielfältige Versuche das, was Demokratiekompetenzen ausmacht, inhalt-
+lich zu systematisieren. Einen umfassenden Überblick über verschiedene deutsche
+wie internationale Zugänge gibt Himmelmann (2006, Kap. VII; aber auch Abs
+2013). In der politischen Sozialisationsforschung wird im Wesentlichen von drei
+Dimensionen ausgegangen, die sich in verschiedenen empirischen Operationalisie-
+rungen wiederﬁnden (z. B. Claußen 1996; Fend 1991): Die erste Dimension, die
+kognitive, umfasst politisches Wissen und das Verständnis demokratischer Prozesse.
+Unter die zweite Dimension, die affektiv-motivationale, fallen politische Einstellun-
+gen wie etwa Präferenzen für Parteien oder für rechte wie linke politische Positionen,
+aber auch das Vertrauen in die politische Ordnung, in politische Institutionen und
+politische Autoritäten sowie grundlegende Haltungen gegenüber dem Bereich der
+Politik (z. B. politisches Interesse). Die dritte Dimension, die behaviorale, lässt sich
+häuﬁg nicht eindeutig gegenüber der affektiv-motivationalen Dimension abgrenzen.
+Sie umfasst tatsächliche soziale und politische Beteiligungen genauso wie Beteili-
+gungsbereitschaften und häuﬁg auch das politische Informationsverhalten.
+## S5
+Demokratische Bildung 5
+
+3 Internationale und nationale Studien zur politischen
+ Bildung
+
+Mittlerweile liegen die Ergebnisse von drei groß angelegten, international verglei-
+chenden IEA-Studien vor. Da sich Deutschland an der letzten nicht beteiligt hat,
+kann für diese nur auf zentrale Befunde aus dem internationalen Bericht eingegangen
+werden. Für Deutschland interessant sind die in der zweiten Studie sich abzeichnenden
+Schulformunterschiede, weshalb diesen ein eigenes Unterkapitel gewidmet ist.
+
+3.1 Die IEA-Studie „Civic Education in Ten Countries“
+
+Eine der ersten großen Untersuchungen zur politischen Bildung war die im Jahre
+1971 durchgeführte IEA-Studie „Civic Education in Ten Countries“ (Torney
+et al. 1975). Befragt wurden ca. 30.000 10-, 14- und 17/18-jährige Schülerinnen
+und Schüler. Erhoben wurde nicht nur politisches Wissen, sondern auch die Einstel-
+lung zu demokratischen Werten, zu den Idealen Toleranz und soziale Gerechtigkeit,
+das Vertrauen in das politische System und in die nationale Regierung, das Interesse
+am Verfolgen politischer Sachverhalte und die politische Partizipation.
+ Ein zentrales Ergebnis der internationalen Auswertungen war, dass zwischen den
+Erziehungszielen der Unterstützung demokratischer Werte, der Unterstützung der
+nationalen Regierung und hoher Partizipation eine gewisse Inkompatibilität zu
+bestehen schien. Eine überdurchschnittliche Unterstützung demokratischer Werte
+ging in der Regel mit einer nur unterdurchschnittlichen Unterstützung der nationalen
+Regierung sowie mit einer nur niedrigen politischen Partizipation einher, oder
+umgekehrt, eine überdurchschnittliche Unterstützung der nationalen Regierung mit
+einer hohen politischen Partizipation, aber nur unterdurchschnittlichen Unterstüt-
+zung demokratischer Werte. Insgesamt wurde den befragten Schülerinnen und
+Schülern über alle Länder hinweg ein unerwartet hohes Ausmaß an demokratischen
+Fehlkonzeptionen bescheinigt.
+ Die deutschen Schülerinnen und Schüler ﬁelen unter das zuerst genannte Muster:
+Sie wiesen eine relativ hohe Unterstützung demokratischer Werte auf, identiﬁzierten
+sich aber nur wenig mit der nationalen Regierung sowie mit nationaler Symbolik und
+zeigten eher niedrige Werte im politischen Interesse und in der politischen Partizi-
+pation. Im politischen Wissenstest lagen sie auf leicht überdurchschnittlichem
+Niveau.
+ Länderspeziﬁsch durchgeführte Zusammenhangsanalysen zeigten, dass eine tra-
+ditionelle, vor allem auf die Vermittlung von Faktenwissen ausgerichtete Unter-
+richtsgestaltung sowie eine Betonung nationaler Werte und patriotischer Rituale
+(z. B. Fahnenappell) sich zwar positiv auf politisches Interesse und auf politische
+Partizipation auswirkten, der Förderung politischen Wissens und der Unterstützung
+demokratischer Werte aber eher abträglich waren. Positive Zusammenhänge sowohl
+mit dem politischen Wissen wie auch mit der Unterstützung demokratischer Werte
+und dem Interesse und der Partizipation ergaben sich hingegen durchweg für die
+## S6
+6 C. Schmid und R. Watermann
+
+Schulklimavariablen, insbesondere für die Ermutigung der Schülerinnen und Schü-
+ler, im Unterricht offen die eigene Meinung zu äußern.
+
+3.2 Die IEA-Studie „Citizenship and Education in Twenty-eight
+ Countries“ (CIVED)
+
+In der zweiten IEA-Studie „Citizenship and Education in Twenty-eight Countries“
+(Torney-Purta et al. 2001b), die im Jahre 1999 durchgeführt wurde, wurden rund
+94.000 Schülerinnen und Schüler im Alter von 14 Jahren befragt. Die deutsche
+Stichprobe umfasste ca. 3.700 Schülerinnen und Schüler aus 8. Klassen. Dieser
+Studie ging, wie schon der ersten IEA-Studie, eine Phase voran, in der die Ziele und
+Rahmenbedingungen politischer Bildung in Schulen länderspeziﬁsch untersucht und
+dokumentiert wurden (Torney-Purta et al. 1999; Händle et al. 1999).
+ Als Ergebnisse dieser Expertenbefragung ließ sich eine klare Befürwortung
+liberal-humanistischer Lernziele wie Solidarität und Gleichheit, soziales Engage-
+ment und soziale Verantwortung feststellen. Die Vermittlung eines traditionell völ-
+kisch orientierten deutschen Nationalbewusstseins wurde abgelehnt, eine gleichbe-
+rechtigte Integration von Ausländern dagegen für wichtig erachtet. Zwischen Zielen
+und tatsächlich Erreichtem nahmen die Experten jedoch deutliche Diskrepanzen
+wahr, insbesondere hinsichtlich der beiden Lernziele „soziale Verantwortung über-
+nehmen“ und „Integration von Ausländern in die deutsche Gesellschaft“. Der wich-
+tigste Grund für diese Diskrepanzen wurde in dem begrenzten zeitlichen Rahmen für
+die politische Bildung gesehen. Politische Bildung als Fachunterricht wird in den
+meisten Bundesländern erst ab der Jahrgangsstufe 7 oder 8 und in der Regel mit nur
+einer Wochenstunde sowie häuﬁg fachfremd erteilt (ergänzt durch Unterricht in den
+Fächern Geschichte, Geograﬁe, Religion oder Sprachen; auch Ackermann 1996).
+Eine Verbesserung der Situation wurde allerdings weniger durch eine zeitliche
+Aufstockung des Fachunterrichts erhofft als durch einen Ausbau von Angeboten
+am Nachmittag oder im Rahmen von Projektwochen. Als wichtigste didaktische
+Maßnahme schlugen die Experten das Praktizieren demokratischer Umgangsformen
+in der Schule vor (Oesterreich et al. 2001).
+ Die Befragung der Schülerinnen und Schüler in der Hauptuntersuchung (Torney-
+Purta et al. 2001b) bezog sich auf politisches Wissen und auf die Fähigkeit, politi-
+sche Informationen zu interpretieren, auf das Verständnis von Demokratie, Staats-
+bürgerlichkeit und Regierung, auf Einstellungen gegenüber der Nation und der
+Regierung, gegenüber Einwanderern und den politischen Rechten von Frauen, auf
+soziale und politische Aktivitäten sowie auf Einstellungen der Schülerinnen und
+Schüler gegenüber politischem Engagement in der Schule und in Jugendorganisa-
+tionen.
+ Ein Hauptergebnis des internationalen Vergleichs war, dass in allen Ländern die
+Schülerinnen und Schüler zwar über ein basales Wissen über demokratische Ideale
+und Prozesse verfügten, dass sich dieses Wissen oder Verständnis aber doch als recht
+oberﬂächlich und wenig lebensbezogen erwies. Darüber hinaus zeigten die befragten
+Schülerinnen und Schüler nur moderate Fähigkeiten zur Interpretation politischen
+## S7
+Demokratische Bildung 7
+
+Materials. Ungefähr ein Drittel der Jugendlichen war nicht in der Lage, ein einfach
+gehaltenes Wahlprogramm angemessen zu interpretieren.
+ Im politischen Wissenstest lagen die deutschen Schülerinnen und Schüler auf
+durchschnittlichem Niveau. Im Vergleich mit Jugendlichen anderer reicher Indus-
+triestaaten ﬁel das Niveau des politischen Wissens der deutschen Schülerinnen und
+Schüler jedoch eher unterdurchschnittlich aus. Nach Oesterreich (2003a) bedeutet
+dieses Ergebnis eine Verschlechterung der Rangposition seit der ersten IEA-Studie
+von 1971, denn an dieser hatten nur reiche Industriestaaten teilgenommen.
+ Hinsichtlich der Unterstützung für die Demokratie und des Vertrauens in zentrale
+gesellschaftliche Institutionen lagen die deutschen Schülerinnen und Schüler eben-
+falls im Mittelfeld. Die nationale Identiﬁkation ﬁel dagegen, wie schon in der ersten
+IEA-Studie, eher unterdurchschnittlich aus. Ein ebenfalls unterdurchschnittliches
+Niveau zeigten die deutschen Schülerinnen und Schüler in den Einstellungen gegen-
+über den Rechten von Ausländern, ein überdurchschnittliches Niveau dagegen in
+den Einstellungen bezüglich gleicher Rechte von Frauen. Wiederum unterdurch-
+schnittlich ﬁelen die Werte für das soziale und politische Engagement aus, genauso
+wie für die Einstellungen gegenüber einer demokratischen Beteiligung in der Schule
+(Oesterreich 2001, 2002, 2003a).
+ Gründe für das relativ schlechte Abschneiden der deutschen Schülerinnen und
+Schüler, insbesondere im politischen Wissenstest und in der politischen Handlungsbe-
+reitschaft, wurden neben der schon erwähnten Randständigkeit des Faches politische
+Bildung vor allem in den Besonderheiten des deutschen Schulsystems gesehen.
+Deutschland kombiniere – und das sei im internationalen Vergleich nahezu einmalig –
+Halbtagsschule mit einem dreigliedrigen Schulsystem (Oesterreich 2001, 2003b). Bei-
+des wirke sich negativ auf soziales und politisches Lernen aus: Halbtagsschule, weil sie
+einen hohen Stoffdruck erzeuge und die Dreigliedrigkeit, weil durch sie soziale Lern-
+chancen verschenkt würden, die ein Miteinander von Jugendlichen unterschiedlicher
+sozialer und kognitiver Voraussetzungen biete.
+ Eine Erweiterung des deutschen Fragebogens um ein Konstrukt, das Oesterreich
+„demokratische Kompetenzen“1 nannte, erlaubte tiefer gehende Analysen zu der
+Frage, ob die unterschiedlichen Aspekte des demokratisch kompetenten Bürgers
+stärker durch politisches Wissen oder durch demokratische Persönlichkeitsmerkma-
+le beeinﬂusst werden (Oesterreich 2003c). Das politische Interesse, die Bereitschaft
+zur Erfüllung demokratischer Pﬂichten (Wählen) sowie eine niedrige Identiﬁkation
+mit nationalen Werten erwiesen sich als stärker abhängig vom politischen Wissen.
+Das Vertrauen in zentrale Regierungsinstitutionen, soziales politisches Engagement,
+die Bereitschaft zu friedlichem Protest, die Zurückweisung von Rechtsextremismus,
+die Befürwortung der Rechte von Ausländern, die Erwartung, in der Schule mittels
+Engagement etwas durchsetzen zu können, und die Bereitschaft zum Engagement in
+
+1
+ Das Konstrukt misst auf individualpsychologischer Ebene die Bereitschaft und Fähigkeit, sich in
+andere Personen hineinzuversetzen, sie zu verstehen, ihre Interessen zu berücksichtigen, mit ihnen
+zu kooperieren, Toleranz zu zeigen und Kompromisse zu schließen. Zu beachten ist, dass das
+Konstrukt nicht den Anspruch hat, ein im eingangs beschriebenen Sinne umfassendes Modell
+demokratischer Kompetenzen abzubilden.
+## S8
+8 C. Schmid und R. Watermann
+
+schulischen Konﬂiktlösungsprozessen zeigten sich dagegen als stärker abhängig von
+den „demokratischen Kompetenzen“. Die politische Apathie, die Zurückweisung
+illegalen Protests und die Befürwortung der Rechte von Frauen waren etwa gleich
+stark abhängig von beiden Größen (Oesterreich 2002, 2003c). Nach Oesterreich
+dokumentiert das Ergebnis, dass wichtige Aspekte des demokratisch kompetenten
+Bürgers stärker auf demokratischen Persönlichkeitsmerkmalen als auf politischem
+Wissen beruhen. Für die politische Bildung in der Schule bedeute dies, dass sie sich
+nicht allein auf die Vermittlung politischen Wissens beschränken dürfe, sondern den
+erzieherischen Aspekt der Unterstützung einer demokratischen Persönlichkeitsent-
+wicklung durch die Bereitstellung sozialer Lerngelegenheiten mit berücksichtigen
+müsse.
+ Weitere vertiefende Analysen zielten auf die Wirkung verschiedener Unterrichts-
+merkmale (Oesterreich 2003b). Der Unterrichtsstil bzw. das Unterrichtsklima wurde
+über vier Merkmale abgebildet: Auswendiglernen, die Förderung freier Meinungs-
+äußerung, das Fördern von Meinungsvielfalt und soziales Lernen in der Schule.
+Auswendiglernen zeigte lediglich mit dem politischen Wissen, und mit diesem auch
+nur einen schwachen Zusammenhang. Die Förderung freier Meinungsäußerung
+stand vor allem mit den normativ ausgerichteten Zielaspekten im Zusammenhang,
+das heißt mit politischen Einstellungen wie der Befürwortung gleicher Rechte für
+Ausländer, der Ablehnung von Rechtsextremismus, der Gleichstellung von Frauen,
+dem Vertrauen in zentrale gesellschaftliche Institutionen und mit einem positiven
+Bild der Demokratie. Die Förderung von Meinungsvielfalt hing stärker mit den auf
+Motivation und Handlung abzielenden Aspekten zusammen wie dem politischen
+Interesse, der politischen Diskussions- und Informationsbereitschaft, konventionel-
+ler politischer Partizipation, friedlichem politischen Protest und Engagement in der
+Schule. Soziales Lernen in der Schule wies mit fast allen Zielaspekten demokrati-
+scher Kompetenz Zusammenhänge auf; besonders stark ﬁelen diese mit dem sozia-
+len politischen Engagement und mit dem Engagement in der Schule aus, kein
+Zusammenhang ergab sich dagegen mit dem politischen Wissen.
+ Die sich abzeichnenden differentiellen Effekte für die auf den ersten Blick sehr
+ähnlich erscheinenden Unterrichtsmerkmale „Förderung der freien Meinungsäuße-
+rung“ und „Förderung von Meinungsvielfalt“ führten zu der Schlussfolgerung, dass
+ein offenes Diskussionsklima für sich alleine offenbar nicht ausreiche, um Jugend-
+liche zu politischer Partizipation zu ermutigen. Partizipation scheine eher durch eine
+kontroverse Diskussion von unterschiedlichen Standpunkten stimuliert zu werden.
+Diese Schlussfolgerung unterstreicht die Bedeutung des Kontroversprinzips, wie es
+in der Literatur zur Didaktik der politischen Bildung diskutiert wird (Cremer und
+Schiele 1992; Reinhardt 1992; Wehling 1992).
+
+3.3 Die sachsen-anhaltinische Studie zur politischen Bildung
+
+Die Befunde auf der Grundlage der IEA-Studie stehen im Einklang mit den Befun-
+den einer sachsen-anhaltinischen Studie, in der etwa 1.400 Schülerinnen und Schüler
+der Klassen 8, 9 und 11 per Fragebogen zu ihrem Unterricht im Fach politische
+## S9
+Demokratische Bildung 9
+
+Bildung befragt wurden. In dieser Untersuchung zeigten Klassen, deren Unterricht
+sich durch Methodenvielfalt auszeichnete (auf den Dimensionen Darbietung, Parti-
+zipation, Lebensweltorientierung, Meinungsäußerung, Diskussion, Kooperation und
+Medieneinsatz), günstigere Werte im politischen Verständnis, in der Aufgeschlos-
+senheit gegenüber dem Fach politische Bildung und in den politischen Handlungs-
+orientierungen als Klassen, deren Unterricht durch Methodenmonotonie und das
+hieß durch einen eher traditionellen, stärker lehrerzentrierten Unterricht gekenn-
+zeichnet war (Kötters-König 2001; Krüger et al. 2002). Ähnliche Ergebnisse wurden
+auch in israelischen und amerikanischen Untersuchungen erzielt (z. B. Ichilov 1991;
+Hahn 1998; für einen Überblick auch Torney-Purta et al. 2001a).
+
+3.4 Die IEA-Studie „International Civic and Citizenship Education
+ Study“ (ICCS)
+
+An der dritten IEA-Studie, die 2008/2009 durchgeführt wurde, nahmen über
+140.000 Schülerinnen und Schüler der 8. Schulstufe aus 38 Ländern teil (Schulz
+et al. 2010). Erhoben wurden ein Test, der sich auf Wissen und Verständnis politi-
+scher und demokratischer Institutionen, Prinzipien und Prozesse bezog, sowie Fra-
+gen zu Einstellungen und Werthaltungen gegenüber Institutionen und bestimmten
+Gruppierungen. Außerdem wurde nach tatsächlicher Partizipation und nach Parti-
+zipationsbereitschaften in verschiedenen Formen und auf verschiedenen Ebenen
+gefragt. Neben den Schülerinnen und Schülern wurden auch etwa 62.000 Lehrkräfte
+sowie 5.200 Schulleiter und Schulleiterinnen in die Untersuchung einbezogen.
+ Die Testergebnisse wurden erstmals in Form von Kompetenzstufen abgebildet
+und ein zentrales Ergebnis war, dass die Verteilung der Kompetenzstufen über die
+Länder hinweg beträchtlich variierte. In den vier Ländern, die insgesamt die höch-
+sten Kompetenzwerte erzielten, erreichten jeweils mehr als die Hälfte der Schüler-
+innen und Schüler die höchste Kompetenzstufe 3, dagegen lagen in den vier Ländern
+mit den niedrigsten Werten jeweils mehr als 70 Prozent auf oder sogar unter der
+niedrigsten Kompetenzstufe 1.
+ Bemerkenswert ist, dass in den meisten Ländern die Testwerte der weiblichen
+Schüler über denen der männlichen lagen und es kein Land gab, in dem es sich
+umgekehrt verhielt. Im Vergleich dazu schnitten in der IEA-Studie von 1975 noch in
+der Mehrheit der Länder die männlichen Schüler besser ab. In der IEA-Studie von
+1999 waren die Ergebnisse gemischt und in vielen Ländern ergaben sich keine
+Geschlechtsunterschiede. Es zeichnete sich also eine Entwicklung in Richtung
+höherer Testwerte bei den Mädchen ab, wobei nicht ausgeschlossen wurde, dass
+diese durch die Veränderung der Testinstrumente mit bedingt ist.
+ Mehrebenenanalysen offenbarten eine deutliche Abhängigkeit der Testwerte von
+sozialen Hintergrundvariablen (sozioökonomischer Status, politisches Interesse
+sowie Diskussions- und Medienverhalten der Eltern) und zwar auf individueller
+wie auf Schulebene. Schwächer, aber durchweg positiv, ﬁelen die Effekte von
+Lernkontextvariablen auf individueller Ebene aus (angestrebte weitere Schullauf-
+bahn, Teilnahme an Schulwahlen und Offenheit des Diskussionsklimas in der Klasse
+## S10
+10 C. Schmid und R. Watermann
+
+– letzteres bestätigt entsprechende Befunde aus den beiden vorangegangenen Stu-
+dien). Nur schwache Effekte ergaben sich für die Lernkontextvariablen auf der
+Schulebene (Zugehörigkeitsgefühl zur Schule, durchschnittliche Offenheit des Dis-
+kussionsklimas in der Klasse, durchschnittliche Teilnahme an Schulwahlen).
+
+3.5 Schulformunterschiede in den Outcomes politischer Bildung
+
+Mit Bezug auf Schulformunterschiede in Deutschland muss auf den nationalen
+Bericht der IEA-Studie von 1999 zurückgegriffen werden (Oesterreich 2002). Auf-
+grund der Unterschiedlichkeit der Schulsysteme in den verschiedenen Bundeslän-
+dern waren Schulformunterschiede dort nur dichotom als Unterschiede zwischen
+Gymnasien vs. andere Schulformen ausgewiesen. Der stärkste Unterschied zeigte
+sich beim politischen Wissenstest: Die Gymnasialschülerinnen und -schüler erreich-
+ten deutlich höhere Werte als die Schülerinnen und Schüler der anderen Schulfor-
+men. Unterschiede ergaben sich aber auch für die Erfüllung demokratischer Pﬂichten
+(Wahlbereitschaft), für Rechtsextremismus und für politische Apathie; auch hier
+wiesen die Gymnasialschülerinnen und -schüler die günstigeren Werte auf. Gerin-
+gere Unterschiede fanden sich bei den Einstellungen zu Rechten von Ausländern
+und zu Rechten von Frauen. Keine nennenswerten Unterschiede wurden für soziales,
+politisches und schulisches Engagement berichtet.
+ Schulformunterschiede können das Ergebnis sowohl schulischer als auch außer-
+schulischer Lernprozesse sein. Gymnasialschülerinnen und -schüler bewegen sich
+nicht nur innerhalb der Schule, sondern auch außerhalb im Elternhaus und unter
+Gleichaltrigen in einem kognitiv anregenderen Umfeld, in dem zum Teil auch
+unterschiedliche Werte und Verhaltensnormen gelten. Dementsprechend wurde ein
+Teil der Schulformunterschiede in diesbezüglichen Analysemodellen durch das
+Bildungsniveau des Elternhauses erklärt – zwischen dem Schulformbesuch und
+dem Bildungsniveau des Elternhauses bestand ein Zusammenhang in Höhe von
+r = .37 (Oesterreich 2002, 2003b). Jedoch schien auch der Unterrichtsstil systema-
+tisch mit der Schulform zu variieren, denn in einigen Analysemodellen verringerten
+sich die Effekte des Bildungsniveaus des Elternhauses und der besuchten Schulform
+etwas, wenn für die Effekte des Unterrichtsstils kontrolliert wurde (Oesterreich
+2003b; Watermann 2003). Somit bestehen schwache Hinweise auf eine Mediation
+des Schulformeffekts durch einen diskursiven Unterrichtsstil (Watermann 2003,
+S. 368; zur Logik von Mediationseffekten: Baron und Kenny 1986).
+ Anhand einer mehrebenenanalytischen Auswertung konnte Watermann (2003)
+zudem zeigen, dass ein diskursiver Unterrichtsstil nicht nur auf der Ebene der
+einzelnen Schüler, sondern darüber hinaus auch auf Klassenebene positive Zusam-
+menhänge mit ausgewählten Zielaspekten demokratischer Kompetenz (Einstellung
+gegenüber den Rechten von Ausländern und von Frauen, Vertrauen in Institutionen
+und politisches Wissen) aufwies. Die durchschnittliche bzw. geteilte Wahrnehmung
+auf Klassenebene gilt dabei als objektivere Messung der Unterrichtsqualität als die
+Wahrnehmung auf rein individueller Ebene (Ditton 2002).
+## S11
+Demokratische Bildung 11
+
+ In der bereits erwähnten sachsen-anhaltinischen Studie (Kötters-König 2001) war
+der Unterricht in den Gymnasialklassen häuﬁger als in den Klassen anderer Schulen
+durch Methodenvielfalt (vs. Methodenmonotonie bzw. traditionelle Unterrichtsge-
+staltung) gekennzeichnet. Bei wechselseitiger Kontrolle der Effekte der Schulform
+und der Unterrichtsgestaltung blieb jedoch – mit Ausnahme beim politischen Ver-
+ständnis und der Aufgeschlossenheit gegenüber dem Fach politische Bildung sowie
+der politischen Handlungsorientierung – nur der Effekt der Schulform erhalten. Die
+Unterrichtsgestaltung konnte in dieser Studie somit nur hinsichtlich der drei genann-
+ten Größen die Schulformunterschiede erklären.
+ Zusammenfassend kann festgehalten werden, dass die Frage nach der Ursache
+der Schulformunterschiede noch wenig geklärt ist. Neben institutionellen Faktoren
+wie etwa der Unterrichtsgestaltung, dem Unterrichtsklima oder dem breiter gefassten
+Konzept des Schulklimas (Grob 2007) müssen auch Merkmale in Betracht gezogen
+werden, die sich durch eine unterschiedliche soziokulturelle und leistungsmäßige
+Zusammensetzung der Schülerschaften ergeben, wie etwa kognitive Milieus, Werte-
+milieus und Verhaltensnormen (Baumert et al. 2006). Zudem muss berücksichtigt
+werden, dass bei vielen der abhängigen Größen die Varianz, die durch die Einzel-
+schulen erklärt werden kann, sehr viel höher liegen dürfte als die Varianz, die auf die
+Schulform zurück geht. Gezeigt werden konnte dies für die Einstellung gegenüber
+den Rechten von Ausländern und von Frauen sowie für das Vertrauen in gesell-
+schaftliche Institutionen. Umgekehrt verhielt es sich jedoch beim politischen Wissen
+(Watermann 2003, S. 364). Das politische Wissen hing stärker als andere Merkmale
+demokratischer Kompetenz von der Schulform ab, was in der ausgeprägten kognitiven
+Komponente dieses Merkmals sowie in den leistungsmäßig unterschiedlich zusam-
+mengesetzten Schülerschaften der verschiedenen Schulformen begründet liegen dürfte.
+
+4 Demokratische Kompetenzen im Spiegel von
+ Längsschnittstudien
+
+Im Folgenden wird auf Ergebnisse von Längsschnittuntersuchungen eingegangen,
+die die politische Sozialisation von Jugendlichen entweder als Schwerpunkt, oder
+aber zumindest als wichtigen Teilaspekt im Fokus hatten. Längsschnittuntersuchun-
+gen ermöglichen es, Annahmen über Entwicklungsprozesse anhand von Beobach-
+tungen individueller Veränderungen über längere Zeiträume hinweg zu überprüfen.
+Außerdem erlauben sie es, über den Vergleich individueller Veränderungen über
+Schulformen hinweg, Aussagen über eine differentielle Sozialisationswirkung der
+Schulformen und damit über Wirkungen von Schule überhaupt zu treffen.
+
+4.1 Individuelle Entwicklungsprozesse beim Erwerb
+ demokratischer Kompetenzen
+
+In demokratischen Gesellschaften wird es als ein wichtiges Ziel der politischen
+Bildung angesehen, dass Kinder und Jugendliche eine grundlegende Loyalität und
+## S12
+12 C. Schmid und R. Watermann
+
+Akzeptanz gegenüber der politischen Ordnung einerseits sowie begründete Stand-
+punkte und die Fähigkeit zur Kritik gegenüber der politischen Praxis andererseits
+entwickeln (Fend 1991). Die Politikwissenschaft verwendet in diesem Zusammen-
+hang den Begriff der politischen Unterstützung und unterscheidet zwischen diffuser
+und speziﬁscher Unterstützung (Easton 1975). Diffuse politische Unterstützung
+meint eine grundlegend positive Einstellung gegenüber dem politischen System,
+sie ist deutlich affektiv getönt und relativ robust gegenüber mangelhaften Leistungen
+politischer Institutionen und politischer Machtträger. Sie basiert auf Vertrauen, das
+die Individuen zum Teil aufgrund langfristig positiver Erfahrungen mit dem politi-
+schen System entwickeln, das zum Teil aber auch über frühe Sozialisationsprozesse
+erworben wird und als eine Art Vertrauensvorschuss verstanden werden kann. Die
+speziﬁsche politische Unterstützung ist im Unterschied dazu weniger stabil und
+stärker abhängig von den sichtbaren Leistungen der aktuellen Politik, ihren Institu-
+tionen und Machtträgern.
+ Fend (1991) betrachtete es als eine wichtige Entwicklungsaufgabe im Jugendal-
+ter, einerseits eine kritische Wachsamkeit gegenüber der politischen Praxis zu
+entwickeln und andererseits den in der Kindheit erworbenen Vertrauensvorschuss
+in die politische Ordnung und die politischen Autoritäten zwar nicht aufzugeben,
+aber doch zu relativieren. Zudem stellte er die Frage, ab welchem Alter Kinder in der
+Lage sind, eine politische Ordnung nicht nur verbal, sondern prinzipiell zu unter-
+stützen und politische Sachverhalte in ihrer Komplexität zu begreifen. Aus entwick-
+lungspsychologischer Sicht gilt die Fähigkeit zu abstraktem Denken, die sich etwa
+ab einem Alter von 11 bis 12 Jahren ausbildet, als eine entscheidende Voraussetzung
+(Fend 1991; Oerter 1998).
+ In der Untersuchung von Fend („Konstanzer Längsschnitt“; zur Anlage der
+Studie: Fend 1991) zeigte sich den Annahmen entsprechend im Alter zwischen
+12 und 16 Jahren eine kontinuierliche Abnahme des politischen Vertrauensvorschus-
+ses (im Sinne der Wahrnehmung, dass im Staate alles gut geregelt ist und man den
+Politikern vertrauen kann). Gleichzeitig war für die politische Wachheit (politisches
+Interesse und politisches Informationsverhalten) eine stetige Zunahme zu verzeichnen,
+was für Jugendliche aller Schulformen galt. Die politische Urteilsfähigkeit (politisches
+Wissen und Verständnis von Demokratie) stieg ebenfalls im Alter zwischen 13 und
+16 Jahren an, allerdings nicht bei den Hauptschülern (Fend 1991, S. 173). Für die
+Hauptschulen stellte sich somit die Frage nach der Wirksamkeit des politischen
+Bildungsunterrichts.
+ Im Alter von 13 Jahren zeigte sich zwischen dem politischen Vertrauensvorschuss
+und der politischen Urteilsfähigkeit noch ein schwacher positiver Zusammenhang.
+Dieser verwandelte sich interessanterweise bis zum Alter von 16 Jahren sukzessive
+in einen negativen Zusammenhang. Eine hohe politische Urteilsfähigkeit ging
+demnach mit zunehmendem Alter immer deutlicher mit einem niedrigeren politi-
+schen Vertrauensvorschuss einher.
+ Ähnliche Ergebnisse weist die Studie „Bildungsverläufe im Jugendalter“ (BIJU)
+aus, die am Max-Planck-Institut für Bildungsforschung durchgeführt wurde. In
+dieser Studie wurden Jugendliche aus vier Bundesländern (Ost und West) 1991/92
+im Alter von durchschnittlich 13 Jahren (Jahrgangsstufe 7) und noch einmal drei
+## S13
+Demokratische Bildung 13
+
+Jahre später im Alter von etwa 16 Jahren (Jahrgangsstufe 10) befragt. Individuelle
+Veränderungen wurden entlang der drei Dimensionen Vertrauen in gesellschaftliche
+Institutionen, Vertrauen in das politische System und Verständnis demokratischer
+Prinzipien nachgezeichnet (Watermann 2005). Wie erwartet zeigten sich deutliche
+Abnahmen mit dem Alter beim Vertrauen in die gesellschaftlichen Institutionen
+(Ausnahme: Gewerkschaften). Beim Vertrauen ins politische System waren eben-
+falls schwache Abnahmen zu verzeichnen. Beim Demokratieverständnis ergab sich
+dagegen eine klare Zunahme mit dem Alter.
+ In einem weiteren Beitrag (Watermann et al. 2004), in dem neben dem Längs-
+schnitt ein Kohortenvergleich einbezogen war, wurde deutlich, dass die Abnahme im
+Systemvertrauen vor allem der ostdeutschen Teilstichprobe zuzuschreiben war und
+dort wohl in erster Linie eine Reaktion auf die sich während des Untersuchungszeit-
+raums verschlechternden wirtschaftlichen Bedingungen darstellte. Dieser letzte
+Punkt beleuchtet ein Problem, das auf der Grundlage individueller Längsschnitte
+allein nicht gelöst werden kann: die Trennung individueller Entwicklungseffekte von
+Periodeneffekten. Individuelle Veränderungen politischer Einstellungen und Hand-
+lungsbereitschaften unterliegen neben entwicklungspsychologisch begründbaren
+Determinanten auch den Einﬂüssen der aktuellen Tagespolitik und des Wandels
+sozioökonomischer Bedingungen. Zu entscheiden, was jeweils die Ursache für
+empirisch beobachtbare individuelle Veränderungen ist, ist letztlich nur auf der
+Grundlage von Studien möglich, denen ein Kohorten-Sequenz-Design zugrunde
+liegt (Schaie 1965).
+
+4.2 Schulformen als differenzielle Entwicklungsmilieus für
+ demokratische Kompetenzen
+
+Es wurde bereits erwähnt, dass ein weiterer Vorteil individueller Längsschnittunter-
+suchungen darin besteht, dass Entwicklungsverläufe über Schulformen hinweg
+verglichen werden können. Auf der Grundlage der BIJU-Studie konnten Baumert
+et al. (2000) zeigen, dass die verschiedenen Schulformen (Hauptschule, Gesamt-
+schule, Realschule und Gymnasium) differentielle Entwicklungsmilieus bilden für
+die Bereitschaft zur Perspektivenübernahme, für egoistische und für altruistische
+Motivationen, für Ausländerfeindlichkeit und für liberale Gerechtigkeits- und Ver-
+antwortungswerte. Nach Kontrolle der Eingangsselektivität (kontrolliert wurden die
+jeweiligen Ausgangswerte in der Jahrgangsstufe 7, kognitive Grundfähigkeiten,
+Berufsprestige der Eltern, Verkehrssprache im Elternhaus, Eltern getrennt lebend
+und Arbeitslosigkeit der Eltern) ergaben sich in den Gymnasien im Vergleich zu den
+Gesamtschulen signiﬁkant positivere individuelle Veränderungen für alle untersuch-
+ten Zielaspekte demokratischer Kompetenz. Auch in den Realschulen fanden sich
+für einige Zielaspekte noch positivere individuelle Veränderungen im Vergleich zu
+den Gesamtschulen. Keine Unterschiede zeigten sich zwischen den Haupt- und den
+Gesamtschulen (Ausnahme: liberale Gerechtigkeits- und Verantwortungswerte).
+ Der Befund bestätigt, dass Gymnasien – unabhängig von der Eingangselektivität,
+von individuellen kognitiven Fähigkeiten sowie von wichtigen Merkmalen des fa-
+## S14
+14 C. Schmid und R. Watermann
+
+miliären Hintergrunds – eine günstigere Umgebung für die Entwicklung demokra-
+tischer Kompetenzen darstellen als andere Schulformen. Zu vermuten ist, dass
+solche schulformspeziﬁschen Unterschiede beim politischen Wissen noch deutlicher
+ausfallen als bei den untersuchten Zielgrößen (entsprechende Auswertungen liegen
+leider nicht vor). Offen bleibt, inwieweit „institutionelle“ Merkmale des Unterrichts
+und der Gestaltung des Schullebens für die differentiellen Entwicklungseffekte
+sorgen oder inwieweit diese auf der jeweils unterschiedlichen Zusammensetzung
+der Schülerschaft nach Leistungsniveau und soziokulturellem Hintergrund, und das
+heißt auf „kompositionellen“ Faktoren beruhen (Baumert et al. 2006). Mehrebenen-
+analytisch angelegte Auswertungen können hier Aufschluss geben. Lediglich für
+ausländerfeindliche Einstellungen liegt eine solche vor (Schmid und Watermann
+2010) und zeigt, dass der Schulformeffekt tatsächlich zum Teil auf Kompositions-
+effekte auf Klassenebene zurückgeführt werden kann. Schwach wirkte sich die
+Klassenzusammensetzung nach politischem Wissen und der wahrgenommenen
+Konkurrenz in der Klasse aus, deutlich stärker dagegen diejenige nach liberalen
+Werten. Insgesamt erwies sich das Wertemilieu in der Klasse als stärkster Prädiktor
+für die Entwicklung bzw. den Abbau von ausländerfeindlichen Einstellungen bei
+Jugendlichen und dieses war in den Gymnasien günstiger ausgeprägt als in den
+anderen Schulformen.
+
+5 Modellprogramm und Schulversuch als Umsetzungen von
+ Demokratiepädagogik
+
+Die bis hierher vorgestellten Untersuchungen basieren auf Erhebungen, die in
+Regelschulen ohne besondere Berücksichtigung demokratiepädagogischer Maßnah-
+men durchgeführt wurden. Um die Frage zu beantworten, welche Möglichkeiten der
+Förderung demokratischer Kompetenzen bestehen, wenn Schule zeitweise oder
+umfassender gezielt auf demokratiebezogene Maßnahmen umgestellt wird, soll im
+Folgenden exemplarisch auf zwei Evaluationsstudien eingegangen werden.
+
+5.1 Das BLK-Programm „Demokratie lernen und leben“
+
+Die eine entstand im Rahmen des von der Bund-Länder-Kommission für Bildungs-
+planung und Forschungsförderung initiierten Modellprogramms „Demokratie lernen
+und leben“. Das Programm hatte eine Laufzeit von 5 Jahren und bildete den Versuch,
+den Gefährdungen der Demokratie durch die Implementation demokratiepädagogi-
+scher Maßnahmen in Schulen (Himmelmann 2004; de Haan et al. 2007; Beutel und
+Fauser 2007) etwas entgegenzusetzen.
+ Ein von Edelstein und Fauser (2001) verfasstes Gutachten rollte zunächst den
+theoretischen Hintergrund auf und skizzierte die Ziele des Programms. Als Haupt-
+ziele nannten die Autoren den Aufbau „demokratischer Handlungskompetenz“ so-
+wie die Förderung eines „verständnisintensiven Lernens“. Der Aufbau demokrati-
+scher Handlungskompetenz sei angewiesen auf Erfahrungen von Demokratie als
+## S15
+Demokratische Bildung 15
+
+Lebensform, welche die Schule bereitstellen müsse (zur Unterscheidung von Demo-
+kratie als Lebens-, Gesellschafts- und Herrschaftsform: Himmelmann 2006, Kap. IV
+u. V 2007). Der Begriff des eines „verständnisintensiven Lernens“ gehe auf John
+Dewey (1993) zurück und sei anschlussfähig an das in der Politikdidaktik diskutierte
+Konzept der Handlungsorientierung (Breit und Schiele 1998; Reinhardt 1997) sowie
+an die pädagogisch-psychologische Lehr-Lernforschung, die gezeigt habe, dass
+schüleraktiver Unterricht bzw. projekt- und handlungsorientierte Formen des Ler-
+nens günstige Bedingungen für den Erwerb von Kompetenzen darstellen (Weinert
+1997). Das Programm zielte somit auf die Förderung demokratischer Kompetenzen
+bei Schülerinnen und Schülern durch eine Veränderung der Lernkultur in Schulen
+(„Projektdidaktik“) im Rahmen einer entsprechenden Umgestaltung der Institution
+Schule (Schulentwicklung). Auf eine detaillierte Darstellung der Vorschläge zur
+Umsetzung des Programms muss hier verzichtet werden, sie können dem Gutachten
+entnommen werden.
+ Das Programm wurde im Jahre 2002 gestartet, etwa 175 Schulen aller Schulfor-
+men aus 13 Bundesländern nahmen zumindest zeitweise teil. Unterstützt wurden die
+teilnehmenden Schulen auf Länderebene durch so genannte Netzwerkkoordinatoren
+und -koordinatorinnen und auf Bundesebene durch die zentrale Koordinierungsstelle
+an der Freien Universität Berlin sowie durch ein Multiplikatorenprogramm, das am
+Landesinstitut für Schule und Medien in Brandenburg angesiedelt war. Den Auftrag
+zur externen Evaluation erhielt das Deutsche Institut für Internationale Pädagogische
+Forschung (DIPF) in Frankfurt. Die Evaluation des Programms bestand im Wesent-
+lichen aus zwei Erhebungen, die im Jahre 2003 und 2006 durchgeführt wurden
+(Klieme et al. 2004; Abs et al. 2007). Befragt wurden sowohl die Schülerinnen und
+Schüler (N = 6.744 bzw. 4.788) als auch die Lehrerkollegien (N = 3.416 bzw.
+2.039) und die Schulleitungen (N = 137 bzw. 106) der teilnehmenden Schulen.
+ Als ein Ergebnis der Evaluation kann festgehalten werden, dass sich bei den
+Lehrkräften ein verkürztes Verständnis von Demokratie abzeichnete. Eine Analyse
+von Metaphern zeigte, dass ein großer Teil der Lehrkräfte mit dem Begriff Demo-
+kratie Vorstellungen verband, die auf den interpersonalen Raum beschränkt blieben
+(zur Unterscheidung von interpersonalem und transpersonalem Verständnis von
+Demokratie: Breit und Eckensberger 2004). Zudem sahen die befragten Lehrkräfte
+den größeren Handlungsbedarf zur Erreichung der Ziele des Programms nicht in
+einer Weiterentwicklung der Institution Schule, sondern in der Förderung von
+Sozial- und Selbstkompetenzen bei Schülerinnen und Schülern (Abs et al. 2004;
+Klieme et al. 2004).
+ Positiv hervorgehoben werden kann, dass der überwiegende Teil der befragten
+Lehrkräfte für sich, subjektiv einen Kompetenzgewinn verzeichnen konnte (Abs
+et al. 2007, S. 41). Weniger positiv ﬁelen jedoch die Befunde auf der Ebene der
+Schülerinnen und Schüler aus. Mittelwertvergleiche auf der Grundlage eines insti-
+tutionellen Längsschnitts von 2003 bis 20062 erbrachten nur für eine einzige Größe
+
+2
+ Befragt wurden nicht dieselben Schülerinnen und Schüler im Längsschnitt, sondern Klassen
+derselben Schulen in den jeweils selben Klassenstufen.
+## S16
+16 C. Schmid und R. Watermann
+
+signiﬁkante Veränderungen: Das Selbstkonzept der eigenen politischen Kompeten-
+zen lag bei den 2006 befragten Schülerinnen und Schüler geringfügig über den
+Werten der Eingangserhebung. Für alle anderen dokumentierten Zielaspekte demo-
+kratischer Kompetenz (Perspektivenübernahme, Verantwortungsübernahme, politi-
+sche Aktivität/Erfahrung, politische Aktivität/Bereitschaft, Partizipationsverdros-
+senheit) ergaben sich keine signiﬁkanten Veränderungen (Abs et al. 2007, S. 55).
+ Zu diesem auf den ersten Blick enttäuschenden Ergebnis wurde angemerkt, dass
+erstens, entgegen den Vorgaben im Gutachten, das jeweils implementierte Programm
+nicht in allen Schulen darauf angelegt war, die gesamte Schule zu erfassen und diese
+umfassend zu verändern. Zweitens hatten die einzelnen Maßnahmen im Detail recht
+unterschiedliche Zielsetzungen, so dass nicht in allen Schulen dieselben Kompeten-
+zen gefördert wurden.3 Eine differenzierte Überprüfung auf Schulebene könnte hier
+andere Ergebnisse zu Tage fördern. Drittens wurden in manchen Schulen die Maß-
+nahmen schon vor der ersten Erhebung durchgeführt oder zumindest in Varianten
+erprobt, so dass mögliche kompetenzförderliche Wirkungen schon in der Eingangs-
+erhebung zum Tragen gekommen sein könnten. Und viertens könnte ein Zeitraum
+von drei Jahren einfach zu kurz bemessen gewesen ein, um grundlegende schulpro-
+grammatische Veränderungen zum Wirken zu bringen.
+
+5.2 Die Laborschule Bielefeld
+
+Zum Abschluss soll deshalb mit der Laborschule Bielefeld ein Schulversuch näher
+betrachtet werden, für den demokratiepädagogische Maßnahmen schon seit der
+Gründung der Schule zum Schulalltag gehören. Für diesen Schulversuch besteht
+zudem die einmalige Situation, dass mit der PISA-2000- und der CIVED-Studie
+Daten zum Vergleich vorliegen (Watermann et al. 2005).
+ Die Laborschule Bielefeld wurde 1974 von Hartmut v. Hentig gegründet und war
+von Beginn an mit der Idee verbunden, die Schule als Polis zu gestalten, als eine
+Lebens- und Verantwortungsgemeinschaft. Das überschaubare Gemeinwesen der
+Schule soll die große Gesellschaft im Kleinen abbilden und Merkmale einer funk-
+tionierenden Demokratie in sich tragen. Die soziale Heterogenität der Schülerschaft
+gehört genauso zu ihren Prinzipien wie der schulische Ganztagsbetrieb. Neben der
+Einbindung von Schülerinnen und Schülern in die üblichen Formen der schulischen
+Mitbestimmung gibt es weitere Gestaltungselemente, welche Bereitschaften und
+Fähigkeiten zur Konﬂiktlösung, Kooperation und Verantwortungsübernahme för-
+dern sollen. So etwa die zu Beginn des Unterrichts stattﬁndenden Versammlungen,
+
+3
+ Im Rahmen des Modellversuchsprogramms entstand eine von der Koordinierungsstelle zusam-
+mengetragene Sammlung von „Best-Practices“ (vgl. http://www.blk-demokratie.de/index.php?id=
+82, zugegriffen am 06.10.2016), denen sich die teilnehmenden Schulen zuordnen konnten. Evalu-
+iert wurden nur diejenigen Schulen, die eine der am häuﬁgsten implementierten Maßnahmen
+durchgeführt hatten. Dabei handelte es sich um Streitschlichterprogramme, Schülervertretungs-
+arbeit, Konﬂiktbearbeitungsmaßnahmen, Klassenrat und kooperatives bzw. soziales Lernen (Abs
+et al. 2007, S. 23).
+## S17
+Demokratische Bildung 17
+
+in denen eigene Belange, Konﬂikte, Überzeugungen und Meinungen einander mit-
+geteilt, miteinander besprochen und in verantwortlicher Teilhabe aller zu möglichst
+konsensnahen Vereinbarungen geführt werden können; oder auch die Ausstattung
+mit Lernorten wie dem Zoo, dem Garten, dem Bauspielplatz, der Bibliothek, der
+Teestube und dem Materialienladen in Schülerhand, in denen Verlässlichkeit und
+Verantwortlichkeit täglich neu ausgehandelt werden müssen (Thurn 2002).
+ Die externe Evaluation der Laborschule Bielefeld, die nicht nur auf demokratische
+Kompetenzen, sondern auch auf Fachleistungen und weitere Aspekte überfachlichen
+Lernens ausgerichtet war, wurde im April 2002 durch Mitarbeiter des Max-Planck-
+Instituts für Bildungsforschung in Berlin durchgeführt (Watermann et al. 2005). In die
+Untersuchung einbezogen waren alle 64 Schülerinnen und Schüler im Alter von
+15 Jahren aus den Jahrgängen 8, 9 und 10. Die folgende Darstellung beschränkt sich
+auf die drei Bereiche, die auch als Zielaspekte eines demokratisch handlungsfähigen
+Bürgers betrachtet werden können: interpersonale Kompetenzen, gerechtigkeitsbe-
+zogene Werthaltungen und egalitäre Einstellungen sowie „politische Bildung“
+(Watermann et al. 2005).
+ Bei sozialen und gerechtigkeitsbezogenen Orientierungen sowie bei egalitären
+Einstellungen erzielten die Laborschülerinnen und -schüler sehr gute Ergebnisse. Sie
+wiesen deutlich positivere Einstellungen gegenüber Zuwanderern auf, zeigten eine
+stärkere Bereitschaft zu sozialem Engagement, eine höhere Bereitschaft zur Verant-
+wortungsübernahme, eine niedrigere Verantwortungsabwehr und hatten deutlich
+niedrigere individualistische und aggressive Orientierungen als die vergleichbaren
+Schülerinnen und Schüler der PISA 2000- bzw. der CIVED-Studie. Keine Unter-
+schiede zwischen den Laborschülerinnen und -schülern und den entsprechenden
+PISA-Werten ergaben sich überraschenderweise für die Bereitschaft zur Perspekti-
+venübernahme, für Empathie, für die Unterstützung Anderer bei unterrichtsbezoge-
+nen Aktivitäten und für die Unterstützung von Freunden. Gegenseitige Unterstüt-
+zung scheint demnach unter Laborschülerinnen und -schülern nicht stärker
+ausgeprägt zu sein als in Regelschulen (auch Wischer 2003). Für den Bereich
+„politische Bildung“ kann festgehalten werden, dass die Laborschülerinnen und
+-schüler ihren Unterricht als diskursiver wahrnahmen als die Schülerinnen und
+Schüler der CIVED-Studie. Ihre Effektivität bei der Interessensdurchsetzung inner-
+halb der Schule schätzten die Laborschülerinnen und -schüler aber nur tendenziell
+höher ein. Das politische Interesse und das Verständnis demokratischer Prinzipien
+(Wissenstest) lagen bei den Laborschülerinnen und -schülern auf dem Niveau von
+Gymnasiasten, und somit etwas über dem Niveau, das für die Klientel der Labor-
+schule zu erwarten gewesen wäre. Deutlich positiver schnitten die Laborschüler-
+innen und -schüler bei der Einschätzung der Bürgerrolle als kritischer Bürger ab.
+ Insgesamt sprechen die Befunde dafür, dass durch eine demokratische Gestaltung
+des Schullebens und die damit einher gehende Bereitstellung sozialer Lerngelegenhei-
+ten demokratische Kompetenzen effektiv gefördert werden können. Insbesondere
+scheint dies auf gerechtigkeitsbezogene Werthaltungen und auf die Bereitschaft zur
+Verantwortungsübernahme zuzutreffen. Weiterhin ergab die Evaluation, dass die Errei-
+chung dieser Ziele nicht mit anderen Zielbereichen von Schule, wie beispielsweise der
+Förderung der Lesekompetenz, in Konﬂikt geraten muss (Watermann et al. 2005).
+## S18
+18 C. Schmid und R. Watermann
+
+6 Zusammenfassung und Fazit
+
+Was lässt sich aus dem Dargestellten für den Stand demokratischer Kompetenzen
+von deutschen Schülerinnen und Schülern sowie für die Wirksamkeit sozialen
+Lernens und politischer Bildung in der Schule ableiten? Die in den international
+vergleichenden Studien befragten 14-jährigen Schülerinnen und Schüler verfügten
+noch über ein geringes politisches Wissen und ein nur mäßig ausgeprägtes demo-
+kratisches Verständnis. Vor dem Hintergrund entwicklungspsychologischer Betrach-
+tungen muss allerdings die Frage gestellt werden, ob überhaupt mehr erwartet wer-
+den kann. Die Längsschnittstudien zeigen, dass das Verständnis komplexer
+politischer Sachverhalte im Alter zwischen 12 und 18 Jahren deutlich anwächst,
+14-jährige Jugendliche sich mithin noch in einem frühen Stadium der Entwicklung
+eines politischen Verständnisses beﬁnden.
+ Die schulische politische Bildung setzt in der Regel in der Sekundarstufe I ein
+und damit in einer Phase, in der sich grundlegendes Systemvertrauen, kritische
+Wachsamkeit und Beteiligungsbereitschaft erst allmählich auszudifferenzieren be-
+ginnen. Dass in dieser Phase das politische Verständnis der Schülerinnen und
+Schüler durch einen kognitiv anregenden, Informationen und Standpunkte vermit-
+telnden und vor allem diskursiven Unterricht gefördert werden kann, zeigen die
+Untersuchung aus Sachsen-Anhalt und die IEA-Studien. Ein diskursiver Unter-
+richtsstil scheint – auch bei kritischer Betrachtung über einfache Zusammenhänge
+hinaus (Watermann 2003) – eine positive Wirkung auf das politische Wissen und
+Verständnis von Schülerinnen und Schülern zu haben.
+ Demokratisch kompetente oder handlungsfähige Personen zeichnen sich jedoch
+nicht nur durch politisches Wissen und demokratisches Verständnis aus, sondern
+darüber hinaus auch durch demokratische Haltungen und die Bereitschaft, sich
+handelnd an demokratischen Prozessen zu beteiligen. Wie die Analysen von
+Oesterreich (2003c) verdeutlichen, sind einige Zielaspekte demokratischer Kompe-
+tenz enger mit demokratischen Haltungen, das heißt mit in der Persönlichkeit
+verankerten Dispositionen wie der Bereitschaft, sich in andere Hineinzuversetzen
+oder Verantwortung zu übernehmen, verbunden als mit politischem Wissen oder
+demokratischem Verständnis. Die Entwicklung solcher Haltungen wiederum scheint
+nicht nur auf einen informativen und kognitiv anregenden Unterricht, sondern auch
+auf soziales Lernen in der Schule angewiesen zu sein.
+ Sozialem Lernen wird in deutschen Regelschulen nach Meinung von Experten
+nicht viel Raum zugestanden. Diesem Deﬁzit wurde mit dem bundesweit angelegten
+BLK-Programm „Demokratie lernen und leben“ zu begegnen versucht. Im Rahmen
+des Programms wurden verschiedene Ansätze zum sozialen und politischen Lernen
+zusammengetragen und von den teilnehmenden Schulen im Rahmen von Schulent-
+wicklung erprobt. Den Ergebnissen der Evaluation zufolge waren diese Bemühun-
+gen jedoch nur von mäßigem Erfolg gekrönt. Ein Grund hierfür kann darin gesehen
+werden, dass die demokratiepädagogischen Maßnahmen in den meisten Schulen
+nicht umfassend genug angelegt waren. Dass es möglich ist, durch umfassende
+Umgestaltungen des Schullebens Erfolge im Hinblick auf eine demokratische Per-
+sönlichkeitsentwicklung zu erzielen, zeigt die Evaluation der Laborschule Bielefeld.
+## S19
+Demokratische Bildung 19
+
+Literatur
+Abs, H. J. (2013). Die Vermessung des guten Bürgers – Zur empirischen (De-)konstruktion eines
+ Ideals. Zeitschrift für Soziologie der Erziehung und Sozialisation, 33(3), 267–282.
+Abs, H. J., Diedrich, M., & Klieme, E. (2004). Evaluation des BLK-Modellprogramms Demokratie
+ lernen und leben. dipf informiert, 6, 2–6.
+Abs, H. J., Roczen, N., & Klieme, E. (2007). Abschlussbericht zur Evaluation des BLK-Programms
+ „Demokratie lernen und leben“. Frankfurt a. M.: Deutsches Institut für Internationale Pädago-
+ gische Forschung.
+Ackermann, P. (1996). Das Schulfach „Politische Bildung“ als institutionalisierte politische Sozia-
+ lisation. In B. Claußen & R. Geißler (Hrsg.), Die Politisierung des Menschen. Instanzen der
+ politischen Sozialisation. Ein Handbuch (S. 91–100). Opladen: Leske & Budrich.
+Baron, R., & Kenny, D. A. (1986). The moderator-mediator variable distinction in social psycho-
+ logical research: Conceptual, strategic, and statistical considerations. Journal of Personality and
+ Social Psychology, 51(6), 1173–1182.
+Baumert, J., Köller, O., & Schnabel, K. (2000). Schulformen als differenzielle Entwicklungsmilieus –
+ eine ungehörige Fragestellung? In Gewerkschaft Erziehung und Wissenschaft (GEW) (Hrsg.),
+ Messung sozialer Motivation: Eine Kontroverse (S. 28–69). Frankfurt a. M.: Bildungs- und
+ Förderungswerk der GEW im DGB.
+Baumert, J., Stanat, P., & Watermann, R. (2006). Schulstruktur und die Entstehung differenzieller
+ Entwicklungsmilieus. In J. Baumert, P. Stana & R. Watermann (Hrsg.), Herkunftsbedingte
+ Disparitäten im Bildungswesen (S. 95–188). Wiesbaden: VS Verlag für Sozialwissenschaften.
+Beutel, W., & Fauser, P. (Hrsg.). (2007). Demokratiepädagogik. Lernen für die Zivilgesellschaft.
+ Schwalbach: Wochenschau Verlag.
+Breit, H., & Eckensberger, L. H. (2004). Demokratieerziehung zwischen Polis und Staat. dipf
+ informiert, 6, 6–11.
+Breit, G., & Schiele, S. (1998). Handlungsorientierung im Politikunterricht. Bonn: Bundeszentrale
+ für Politische Bildung.
+Claußen, B. (1996). Die Politisierung des Menschen und die Instanzen der politischen Sozialisation:
+ Problemfelder gesellschaftlicher Alltagspraxis und sozialwissenschaftlicher Theoriebildung. In
+ B. Claußen & R. Geißler (Hrsg.), Die Politisierung des Menschen. Instanzen der politischen
+ Sozialisation. Ein Handbuch (S. 15–48). Opladen: Leske & Budrich.
+Cremer, W., & Schiele, S. (1992). Zum Konsens und zur Kontroversität in der politischen Bildung.
+ In G. Breit & P. Massing (Hrsg.), Grundfragen und Praxisprobleme der politischen Bildung
+ (S. 135–139). Bonn: Bundeszentrale für Politische Bildung.
+de Haan, G., Edelstein, W., & Eikel, A. (2007). Qualitätsrahmen Demokratiepädagogik. Heft 1:
+ Grundlagen zur Demokratiepädagogik. Weinheim/Basel: Beltz.
+Dewey, J. (1993). Demokratie und Erziehung. Eine Einleitung in die philosophische Pädagogik.
+ Weinheim/Basel: Beltz.
+Diedrich, M. (2006). Demokratische Handlungskompetenzen. dipf informiert, 10, 11–15.
+Ditton, H. (2002). Lehrkräfte und Unterricht aus Schülersicht. Zeitschrift für Pädagogik, 48(2),
+ 262–286.
+Easton, D. (1975). A re-assessment of the concept of political support. British Journal of Political
+ Science, 5, 435–457.
+Edelstein, W., & Fauser, P. (2001). Demokratie lernen und leben. Gutachten zum Programm. Bonn:
+ Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung.
+Fend, H. (1991). Identitätsentwicklung in der Adoleszenz (Bd. 2). Bern: Hans Huber.
+Grob, U. (2007). Schulklima und politische Sozialisation. Zeitschrift für Pädagogik, 53(6),
+ 774–799.
+Habermas, J. (1976). Zur Rekonstruktion des Historischen Materialismus. Frankfurt a. M.: Suhr-
+ kamp.
+Habermas, J. (1981). Theorie des kommunikativen Handelns. Frankfurt a. M.: Suhrkamp.
+Hahn, C. (1998). Becoming political. Albany: State University of New York Press.
+## S20
+20 C. Schmid und R. Watermann
+
+Händle, C., Oesterreich, D., & Trommer, L. (1999). Aufgaben politischer Bildung in der Sekun-
+ darstufe I. Studien aus dem Projekt Civic Education. Opladen: Leske & Budrich.
+Himmelmann, G. (2004). Demokratie-Lernen: Was? Warum? Wozu? In Beiträge zur Demokratie-
+ pädagogik. Eine Schriftenreihe des BLK-Programms „Demokratie lernen & leben“. http://www.
+ blk-demokratie.de/ﬁleadmin/public/dokumente/Himmelmann.pdf. Zugegriffen am 06.10.2016.
+Himmelmann, G. (2006). Leitbild Demokratieerziehung. Vorläufer, Begleitstudien und internatio-
+ nale Ansätze zum Demokratie-Lernen. Schwalbach: Wochenschau-Verlag.
+Himmelmann, G. (2007). Demokratie Lernen als Lebens-, Gesellschafts- und Herrschaftsform. Ein
+ Lehr- und Arbeitsbuch. Schwalbach: Wochenschau-Verlag.
+Honneth, A. (1992). Kampf um Anerkennung. Zur moralischen Grammatik sozialer Konﬂikte.
+ Frankfurt a. M.: Suhrkamp.
+Ichilov, O. (1991). Political socialization and schooling effects among Israeli adolescents. Compa-
+ rative Education Review, 35, 430–446.
+Joas, H. (1992). Pragmatismus und Gesellschaftstheorie. Frankfurt a. M.: Suhrkamp.
+Klieme, E., Abs, H. J., & Diedrich, M. (2004). Evaluation des BLK-Programms Demokratie lernen
+ und leben. Erster Bericht über die Ergebnisse der Eingangserhebung 2003. Frankfurt a. M.:
+ Deutsches Institut für Internationale Pädagogische Forschung.
+Kötters-König, C. (2001). Handlungsorientierung und Kontroversität. Wege zur Wirksamkeit der
+ politischen Bildung im Sozialkundeunterricht. Aus Politik und Zeitgeschichte, 50, 6–12.
+Krüger, H.-H., Reinhardt, S., Kötters-König, C., Pfaff, N., Schmidt, R., Krappidel, A., & Tillmann,
+ F. (2002). Jugend und Demokratie – politische Bildung auf dem Prüfstand. Eine quantitative
+ und qualitative Studie aus Sachsen-Anhalt. Opladen: Leske & Budrich.
+Oerter, R. (1998). Psychologische Aspekte: Können Jugendliche politisch mitentscheiden? In
+ C. Palentien & K. Hurrelmann (Hrsg.), Jugend und Politik (S. 32–46). Neuwied: Luchterhand.
+Oesterreich, D. (2001). Die politische Handlungsbereitschaft von deutschen Jugendlichen im
+ internationalen Vergleich. Aus Politik und Zeitgeschichte, 50, 13–22.
+Oesterreich, D. (2002). Politische Bildung von 14-Jährigen in Deutschland. Studien aus dem
+ Projekt Civic Education. Opladen: Leske & Budrich.
+Oesterreich, D. (2003a). Politische Bildung von 14-Jährigen in Deutschland. Übersicht zu Ergeb-
+ nissen des Civic-Education-Projekts der IEA. Unsere Jugend, 55(9), 396–401.
+Oesterreich, D. (2003b). Offenes Diskussionsklima im Unterricht und politische Bildung von
+ Jugendlichen. Zeitschrift für Pädagogik, 49(6), 817–835.
+Oesterreich, D. (2003c). The impact of political knowledge and democratic competencies on
+ desirable aims of civic education. doi:10.2390/jsse-v2-i1-469
+Oesterreich, D., Händle, C., & Trommer, L. (2001). Perspektiven der politischen Bildung. Ergeb-
+ nisse einer Expertenbefragung über Deﬁzite und Chancen der aktuellen Entwicklung in Schu-
+ len. Die Deutsche Schule, 93(3), 363–372.
+Reinhardt, S. (1992). Kontroverses Denken. Überwältigungsverbot und Lehrerrolle. In G. Breit &
+ P. Massing (Hrsg.), Grundfragen und Praxisprobleme der politischen Bildung (S. 140–148).
+ Bonn: Bundeszentrale für Politische Bildung.
+Reinhardt, S. (1997). Handlungsorientierung. In W. Sander (Hrsg.), Handbuch politische Bildung
+ (S. 105–127). Schwalbach: Wochenschau-Verlag.
+Rychen, D. S., & Salganik, L. H. (Hrsg.). (2001). Deﬁning and selecting key competencies. Seattle:
+ Hogrefe & Huber.
+Schaie, W. K. (1965). A general model for the study of developmental problems. Psychological
+ Bulletin, 64(2), 92–107.
+Schmid, C., & Watermann, R. (2010). Schulische Prozessmerkmale und die Entwicklung aus-
+ länderfeindlicher Einstellungen bei Jugendlichen. Zeitschrift für Soziologie der Erziehung und
+ Sozialisation, 30(1), 74–95.
+Schulz, W., Ainley, J., Fraillon, J., Kerr, D., & Losito, B. (2010). ICCS 2009 international report:
+ Civic knowledge, attitudes, and engagement among lower-secondary school students in
+ 38 countries. Amsterdam: International Association for the Evaluation of Educational Achie-
+ vement (IEA).
+## S21
+Demokratische Bildung 21
+
+Thurn, S. (2002). Teilhabe durch Verantwortung – erfahren, einfühlen, handeln. Bayrische Schule,
+ 9, 23–26.
+Torney, J. V., Oppenheim, A. N., & Farnen, R. F. (1975). Civic education in ten countries. An
+ empirical study. New York: Wiley.
+Torney-Purta, J. V., Schwille, J., & Amadeo, J. (1999). Civic education across countries: Twenty-
+ four national case studies from the IEA civic education project. Amsterdam/Washington, DC:
+ IEA and National Council for Social Studies.
+Torney-Purta, J., Hahn, C. L., & Amadeo, J.-A. (2001a). Principles of subject-speciﬁc instruction in
+ education for citizenship. In J. Brophy (Hrsg.), Subject-speciﬁc instructional methods and
+ activities (S. 373–410). Amsterdam: Elsevier Science.
+Torney-Purta, J., Lehmann, R., Oswald, H., & Schulz, W. (2001b). Citizenship and education in
+ twenty-eight countries. Civic knowledge and engagement at age fourteen. Amsterdam: IEA.
+Watermann, R. (2003). Diskursive Unterrichtsgestaltung und multiple Zielerreichung im politisch
+ bildenden Unterricht. Zeitschrift für Soziologie der Erziehung und Sozialisation, 23(4),
+ 356–370.
+Watermann, R. (2005). Politische Sozialisation von Kindern und Jugendlichen. Aus Politik und
+ Zeitgeschichte, 41, 6–24.
+Watermann, R., Cortina, K., & Baumert, J. (2004). Politische Sozialisation bei Jugendlichen in der
+ Nachwendezeit: Befunde aus BIJU. In J. Abel (Hrsg.), Jugend im Fokus empirischer Forschung
+ (S. 87–107). München: Waxmann.
+Watermann, R., Thurn, S., Tillmann, K.-J., & Stanat, P. (Hrsg.). (2005). Die Laborschule im Spiegel
+ ihrer PISA-Ergebnisse. Weinheim/München: Juventa.
+Wehling, H.-G. (1992). Zehn Jahre Beutelsbacher Konsens. Eine Nachlese. In G. Breit &
+ P. Massing (Hrsg.), Grundfragen und Praxisprobleme der politischen Bildung (S. 129–134).
+ Bonn: Bundeszentrale für Politische Bildung.
+Weinert, F. E. (Hrsg.). (1997). Psychologie des Unterrichts und der Schule. Göttingen: Hogrefe.
+Weinert, F. E. (2001). Concept of competence: A conceptual clariﬁcation. In D. S. Rychen & L. H.
+ Salganik (Hrsg.), Deﬁning and selecting key competencies (S. 45–65). Seattle: Hogrefe &
+ Huber.
+Wischer, B. (2003). Soziales Lernen an einer Reformschule. Evaluationsstudie über Unterschiede
+ von Sozialisationsprozessen in Reform- und Regelschulen. Weinheim: Juventa.

@@ -1,0 +1,514 @@
+# Engartner (2010) – Politische Bildung, S. 38-45.pdf
+Pfad: Claude/Literatur/BW-A Sb2
+Id: 14gsThzaoNm1_xj8OVHT-3R6xe-5MDsKA
+## S1
+Tim Engartner
+
+Didaktik des Ökonomie- und Politikunterrichts
+
+Engartner, T. (2010). Didaktik des Ökonomie- und
+Politikunterrichts. Ferdinand Schöningh.
+
+Ferdinand Schöningh
+## S2
+Der Autor:
+Tim Engartner, Dr. phil., Jg. 1976, ist wissenschaftlicher Assistent (Akad. Rat) am Lehrstuhl für
+Wirtschaftswissenschaften und Didaktik der Wirtschaftslehre an der Universität Duisburg-Essen sowie
+Fellow der stiftung neue verantwortung im Projekt „Zukunft der ökonomischen Bildung“. Er studierte
+Wirtschafts- und Sozialwissenschaften in Bonn, Oxford und Köln.
+
+Bibliografische Information der Deutschen Nationalbibliothek
+Die Deutsche Nationalbibliothek verzeichnet diese Publikation in der Deutschen Nationalbibliografie;
+detaillierte bibliografische Daten sind im Internet über http://dnb.d-nb.de abrufbar.
+
+© 2010 Verlag Ferdinand Schöningh, Paderborn
+Verlag Ferdinand Schöningh GmbH, Jühenplatz 1, D-33098 Paderborn
+Internet: www.schoeningh.de
+
+Schöningh ISBN 10: 3-506-76889-6
+
+Das Werk, einschließlich aller seiner Teile, ist urheberrechtlich geschützt. Jede Verwertung außerhalb der
+engen Grenzen des Urheberrechtsgesetzes ist ohne Zustimmung des Verlages unzulässig und strafbar.
+Das gilt insbesondere für Vervielfältigungen, Übersetzungen, Mikroverfilmungen und die Einspeicherung
+und Verarbeitung in elektronischen Systemen.
+
+Printed in Germany
+Einbandgestaltung: Atelier Reichert, Stuttgart nach einem Entwurf von Alexandra Brand und Judith
+Karwelies
+Layout: Alexandra Brand und Judith Karwelies
+
+UTB-Bestellnummer: ISBN 978-3-8252-3329-7
+## S3
+Inhalt
+
+ Einleitung
+
+Seite 15 1 Die Notwendigkeit ökonomischer und politischer
+ Bildung – Ein Plädoyer
+
+ 25 2 Herkunft, Werte und Ziele des sozialwissenschaftli-
+ chen Unterrichts
+
+ 29 2.1 Grundzüge der Politik- und Ökonomiedidaktik
+
+ 38 2.2 Politische Bildung in Zeiten gesellschaftlicher Differenzierung
+
+ 46 2.3 Ökonomische Bildung im Zeichen des institutionellen Wandels
+
+ 65 3. „Leitmotive“ sozialwissenschaftlicher Bildung
+
+ 67 3.1 Pluralismus als tragende Säule jedes Dialogs
+
+ 72 3.2 Anforderungen an eine demokratisch verfasste Freiheit
+
+ 76 3.3 Mögliche Leitziele sozialwissenschaftlicher Bildung: Gerechtig-
+ keit und Solidarität
+
+ 79 3.4 Perspektiven der Nachhaltigkeitsbildung
+
+ 85 4. Didaktische Prinzipien
+
+ 88 4.1 Exemplarität, Betroffenheit und Bedeutsamkeit
+
+ 94 4.2 Handlungsorientierung – Motivationaler Wegweiser zu Selbst-
+ tätigkeit und Partizipation
+
+ 99 4.3 „Triebfeder“ Lösungssuche: Problemorientiertes Lernen in den
+ Sozialwissenschaften
+
+ 110 4.4 Wissenschafts- vs. Praxisorientierung – oder: Über die Notwen-
+ digkeit eines Spagats
+
+ 7
+## S4
+Inhalt
+
+ 113 4.5 Urteilskompetenz: Warum selbst gewonnene Ansichten
+ unverzichtbar sind
+
+ 121 4.6 Den gesellschaftlichen Diskurs nachvollziehen – oder: Warum
+ es Kontroversität braucht
+
+ 131 5. Methoden für den Ökonomie- und Politikunterricht
+
+ 134 5.1 Textanalyse: Ausgangs-, Dreh- und Angelpunkt des sozialwis-
+ senschaftlichen Unterrichts
+
+ 139 5.2 Zu- und Widerspruch erfahren: Pro-Contra-Debatten
+
+ 144 5.3 Motivations-, kommunikations- und ideenfördernd: Planspiele
+
+ 151 5.4 Lernen mit „Leitbildern“: Fotos, Karikaturen und Grafiken
+
+ 155 5.5 Differenzierter Kreislauf: Grundzüge des Stationenlernens
+
+ 158 5.6 Praxisnaher Erkenntnisgewinn mit Hilfe von Fallstudien
+
+ 165 5.7 Interessengeleitet, interdisziplinär und identitätsstiftend:
+ Projektarbeit unter besonderer Berücksichtigung von
+ Schülerfirmen
+
+ 184 5.8 Ideen als Kapital für die Zukunft: Zukunftswerkstatt und
+ Szenario-Technik
+
+ 191 5.9 Vielfalt statt Einfalt erkunden: Der unschätzbare Wert außer-
+ schulischer Lernorte
+
+ 199 6. Wohin entwickeln sich politische und ökonomische
+ Bildung? zur Debatte um Bildungsstandards und
+ Kompetenzen
+
+ 221 7. Literatur
+
+ 239 Index
+
+8
+## S5
+2. Herkunft, Werte und Ziele des sozialwissenschaftlichen Unterrichts
+
+2.2 Politische Bildung in Zeiten gesellschaftlicher Differenzierung
+
+ „Wer sich nicht mit Politik befasst, hat die politische Parteinahme,
+ die er sich sparen wollte, bereits vollzogen.“ Max Frisch
+
+Mit diesen Worten wies der Schweizer Schriftsteller Max Frisch Anfang der 1970er-Jahre
+darauf hin, dass man sich in einer modernen Industriegesellschaft nicht von der Politik
+abwenden könne. Schließlich sei auch ein vermeintlicher Verzicht auf Politik ein politi-
+scher Akt – ein politischer Akt jedoch, der demokratischen Prinzipien zuwiderlaufe. Der
+Wunsch, dass sich möglichst viele Menschen für die Zukunft unserer Gesellschaft ver-
+antwortlich fühlen und im Rahmen ihrer Möglichkeiten für Demokratie, (sozialen) Frie-
+den und Umweltschutz eintreten, ist weder neu noch sonderlich originell, aber ange-
+sichts der sich verschärfenden Individualisierungstendenzen hoch aktuell. Werbeslogans
+wie „Unterm Strich zähl’ ich“ (Postbank) und „Weil ich es mir wert bin“ (L’Oreal) ver-
+sinnbildlichen diesen Rückzug auf sich selbst, der immer deutlicher mit einer Abkehr
+vom Gemeinwesen als konstitutivem Merkmal des Politischen korrespondiert.
+ Dieser „Verengung des Interessen- und Handlungsfeldes auf die (eigene, Anm. T.
+E.) unmittelbare Lebenslage“ (Wacker 1981, 145) steht entgegen, dass keine andere
+soziale Institution in den letzten 20 Jahren einen derartigen Zustimmungszuwachs
+erfahren hat wie die Familie: Vier Fünftel der jungen Menschen empfinden Familie als
+wichtig bis sehr wichtig. Ebenso viele wollen selbst eine Familie gründen, d. h. sie wol-
+len auf Dauer mit einer Partnerin oder einem Partner zusammenleben – wenn auch
+nicht immer in Form einer Ehe. Während das Bedürfnis nach engen familiären Bezie-
+hungen prosperiert, erodieren politische Mobilisierung und Organisierung. Dies liegt
+nicht nur daran, dass die von Berufs wegen erforderliche Mobilitätsbereitschaft für das
+Eingehen langfristiger politischer Bindungen hinderlich ist. Die Gründe für die in ihren
+verschieden intensiven Ausprägungen auftretende Politikdistanz sind jedoch nicht nur
+auf der individuellen Ebene zu suchen, sondern auch in dem Verfall der politischen
+(Bildungs-)Kultur.
+ Wenn die zur Hauptsendezeit ausgestrahlten Talkshows Anne Will, Maybrit Illner und
+Hart aber fair die Debatten im Deutschen Bundestag in den Augen der Öffentlichkeit
+als „Ersatzparlamente“ abgelöst haben, politische Entscheidungen aber häufig im Wi-
+derspruch zum Mehrheitswillen der Bevölkerung getroffen werden (Anhebung des ge-
+setzlichen Renteneintrittsalters, Einsatz der Bundeswehr in Afghanistan, Einführung
+der Praxispauschale etc.) und die Wahlbeteiligung stetig sinkt, sollte der Krise der re-
+präsentativen Demokratie schon in der Schule entgegengewirkt werden. Den Kernge-
+danken der Demokratie hat schließlich bereits im fünften vorchristlichen Jahrhundert
+Thukydides (ca. 460-396 v. Chr.) formuliert, als er schrieb, dass die politische Ordnung
+Demokratie heiße, weil die Angelegenheiten nicht im Interesse weniger, sondern der
+
+38
+## S6
+Politische Bildung in Zeiten gesellschaftlicher Differenzierung 2.2
+
+Mehrheit gehandhabt würden. Die Suche nach Gründen für die seit Jahren sinkende
+Wahlbeteiligung, die insgesamt rückläufigen Mitgliederzahlen der Parteien und das
+schwindende Interesse am Parteienwettbewerb endet rasch beim Misstrauen gegenüber
+„denen da oben“: „Niemand mag mehr glauben, dass in den Parlamenten die Zentren
+der gesellschaftlichen Willensbildung zu sehen sind, eine rege Teilnahme am parteipo-
+litischen Leben bürgerliche Selbstbestimmung zur Geltung bringt (und) die Freiheit der
+Medien den vernunftbestimmten Diskurs über Politik garantiert“ (Klönne 2001, 262).
+Dieser „Demokratiemüdigkeit“ gilt es, in politischen Bildungsprozessen entgegenzu-
+wirken (vgl. weiterführend Lösch 2005).
+ Sollen Kinder und Jugendliche ein politisches Bewusstsein entwickeln, ist es uner-
+lässlich, sie Demokratie lernen und – ungleich wichtiger – leben zu lassen. Demokrati-
+sche Entscheidungsprozesse müssen deshalb nicht nur formal erläutert, sondern zu-
+gleich als Schul- und Unterrichtsprinzip etabliert werden: bei der viel zitierten Wahl der
+Klassensprecherin oder des Klassensprechers, bei der Festlegung von Unterrichtsinhal-
+ten, bei der Auswahl von Exkursionszielen und bei Planungen zur Um- oder Neugestal-
+tung des Schulgeländes. Schüler sollen durch politische Bildung Bürgerqualifikationen,
+Selbstvertrauen und ein breites Spektrum an Interessen ausbilden und dadurch lernen,
+sich selbst als demokratische Akteure zu begreifen. Abstrakt formuliert, besteht das
+Wesen der Demokratie schließlich darin, „dass sie die gesellschaftlichen Wandlungen
+vollstreckt, die die Freiheit der Menschen steigern (…) können“ (Habermas et. al. 1961,
+15). Dazu bedarf es einer Öffnung der Institution Schule gegenüber außerschulischen
+Erlebnis- und Erfahrungsmöglichkeiten, was verlangt, dass ein Bruch mit dem „Lehrler-
+nen“ vollzogen und der Schüler als Subjekt in das Zentrum des Lernprozesses gestellt
+wird, um ihnen zu Mündigkeit zu verhelfen (Kandzora 1996, 82).
+ Im Umkehrschluss zum Kantschen Plädoyer für Aufklärung als „Ausgang des Men-
+schen aus seiner selbst verschuldeten Unmündigkeit“, bedeutet Mündigkeit, dass sich
+der Mensch seines Verstandes ohne Leitung eines anderen bedienen kann, d. h. auf der
+Basis eigener Überlegungen verantwortungsfähig denkt, Entscheidungen trifft und han-
+delt: „Von Mündigkeit sprechen wir dort, wo der Mensch zu eigenem Denken gelangt,
+wo er – von Vorurteilen und Verblendungen frei – Distanz zur eigenen Zeit gewinnt, wo
+er gelernt hat, Vorgefundenes kritisch zu reflektieren, und wo er sich auf dieser Basis
+entscheiden kann, die jeweiligen gesellschaftlichen und politischen Verhältnisse zu
+akzeptieren und auf ihre Veränderung hin zu wirken“ (Massing 2005, 20). „Insofern ist
+der Begriff der Mündigkeit nicht nur auf die Förderung des Individuums konzentriert,
+sondern zugleich auf eine Veränderung der Gesamtgesellschaft ausgerichtet, da alle
+gesellschaftlichen Verhältnisse, die dem Mündigwerden der Individuen entgegenste-
+hen, zu kritisieren sind“ (Henkenborg 2001, 4). Diese Überlegungen unterstreichen die
+Forderung, wonach sozialkundlicher Unterricht einen spürbaren Beitrag zur Allgemein-
+bildung als Formung und Entwicklung der Persönlichkeit in geistiger und damit vor
+allem ethischer und ästhetischer Dimension leisten soll.
+
+ 39
+## S7
+2. Herkunft, Werte und Ziele des sozialwissenschaftlichen Unterrichts
+
+ Aus der Sozialphilosophie John Rawls hat der Erziehungswissenschaftler Micha
+Brumlik drei tragende Säulen für seine Idee von Mündigkeit abgeleitet. Demnach zeich-
+nen sich mündige Menschen dadurch aus, „dass sie oder er wissen und fühlen: worum
+es ihnen bei der Verwirklichung ihres Lebens geht; wie das Prädikat ‚gerecht‘ auf Insti-
+tutionen, Rechtssysteme oder ganze Gesellschaften jeweils sinnvoll anzuwenden ist;
+und wie im Lichte solcher Gerechtigkeitsgrundsätze auch noch die eigenen Konzeptio-
+nen eines guten Lebens verändert werden können“ (Brumlik 1997, 18). Günther Grass
+präzisierte den Begriff der Mündigkeit in einer Rede, die er dem Abiturjahrgang 2009
+an der Paul-Natorp-Oberschule auf deren Abschlussfeier in Berlin widmete, wie folgt:
+
+ Mündig sein
+
+ „Mündig, ein schönes, altdeutsches Wort. Es bedeutet: verantwortlich werden und
+ also den Mund aufmachen. Als ich im Alter der hier versammelten Schülerinnen
+ und Schüler war, herrschte Krieg. Und aufgewachsen unter der Zucht und ideolo-
+ gischen Prägung des Nationalsozialismus, standen wir unter Befehlsgewalt und
+ lernten einen blinden Gehorsam, der für viele meiner Generation in den Tod führte.
+ (…)
+ Sie hingegen wachsen in einer Zeit auf, in der die Floskel vom ‚mündigen Bürger‘
+ zum Allgemeinplatz geworden ist. In jeder Sonntagsrede wird er umworben. Da
+ ich aber das Vergnügen habe, an einem Wochentag zu Ihnen zu sprechen, soll
+ geprüft werden, ob es ihn im ausreichenden Maße gibt, den Bürger, der bereit ist,
+ den Mund aufzumachen und zu widersprechen, wenn die genauso oft berufene
+ ‚demokratische Grundordnung‘ aus den Fugen gerät. Da ich sicher bin, dass in
+ der Paul-Natorp-Oberschule insbesondere in diesem Jahr die Überprüfung unse-
+ rer Verfassung mit der Verfassungswirklichkeit zum Unterricht gehörte, ist Ihnen
+ allen sicher in Erinnerung, dass laut Verfassung vor dem Recht jeder Bundesbür-
+ ger gleich ist. Ein schöner Grundsatz. Ein demokratischer Rechtsanspruch, der
+ jahrhundertelang umstritten war, erkämpft werden musste. Doch hält diese Ga-
+ rantie, was sie verspricht? Ich nenne ein Beispiel dieser Tage: Dank unserer flei-
+ ßigen Medienberichterstattung sahen und hörten wir, wie der Beherrscher der
+ Post und Telekommunikation, ein Herr Zumwinkel, abgeführt wurde, weil er Steu-
+ ern in Millionenhöhe hinterzogen und in dem Schlupfloch Liechtenstein versteckt
+ hatte. Ungefähr gleichzeitig wurde eine Kassiererin fristlos entlassen, die an der
+ Kasse einer Selbstbedienungsfiliale einen Euro und 30 Cent unterschlagen hatte.
+ (…) Ich bezweifle, dass der namenlosen Kassiererin und Herrn Zumwinkel glei-
+ ches Recht widerfuhr.
+
+40
+## S8
+Politische Bildung in Zeiten gesellschaftlicher Differenzierung 2.2
+
+ Das alles ist schlimm, aber noch viel schlimmer und folgenreicher ist das Schwei-
+ gen im Lande. Kurz kocht Empörung hoch und legt sich wieder. In Zeitungskom-
+ mentaren wird geseufzt: ‚Ach, hätten wir doch einen Obama!‘, aber wir haben
+ keinen. Ich wünsche mir auch keinen. Weit lebensnotwendiger für den Erhalt der
+ Demokratie sind und bleiben – um wiederum auf mein Thema zu kommen – mün-
+ dige Bürger, die jedem Lobbyisten, der den Bundestag belagert, das verfassungs-
+ widrige Handwerk legen: mündige Bürger, die endlich begreifen, dass sie laut Ver-
+ fassung der Souverän des Staates sind, vor allem junge Menschen, die, weil es um
+ ihre Zukunft geht, den Mund aufmachen und jenen Ruf wiederbeleben, der vor
+ zwanzig Jahren mit der fordernden Behauptung ‚Wir sind das Volk!‘ ein Zwangs-
+ system hinwegfegte. (…)
+ Nichts Besseres kann ich Ihnen empfehlen. Die Älteren unter Ihnen werden dem-
+ nächst als Abiturienten die Schule verlassen. Die Schule ist ein geschützter Raum.
+ Außerhalb herrscht ein rauheres Klima. Mit Gegenwind ist zu rechnen. Doch darauf
+ wird es ankommen: auch bei Gegenwind den Mund aufzumachen, gegen den Wind
+ laut ‚Ja‘ oder ‚Nein‘ zu sagen und dieses ‚Ja‘ oder ‚Nein‘ zu begründen.“
+
+ Günther Grass, Mündig sein, in: Die Zeit, Nr. 29 v. 9.7.2009, S. 63
+
+Der Marburger Politikdidaktiker Peter Henkenborg hat die Idee der Mündigkeit über
+Schlüsselqualifikationen auf der Zielebene politischer Bildung in einer Lernzielmatrix
+dargestellt (vgl. Grafik 3). Deren Grundgedanke lässt sich wie folgt zusammenfassen:
+Politische Mündigkeit (a) als eine kognitive, pragmatische und affektiv-habituelle Struktur
+(b) besteht aus acht miteinander in Verbindung stehenden Schlüsselqualifikationen (c).
+ Eng verbunden ist der Begriff der Mündigkeit mit dem der Emanzipation, der „einer-
+seits eine Forderung, andererseits eine Wirklichkeitsbeschreibung“ sein und sich so-
+wohl auf den privaten wie auch auf den öffentlichen Raum erstrecken kann (Stein 1999,
+44). Mit dem von dem lateinischen Wort emancipatio abgeleiteten Terminus verbindet
+sich das Ziel, Menschen aus ihren materiellen, politischen und kulturellen Ungleichhei-
+ten zu befreien. Begreift man die gesamte Menschheitsgeschichte als Freiheits- bzw.
+Emanzipationsbewegung, so lässt sich eine Brücke schlagen von der Bauernbefreiung
+Ende des 18. Jahrhunderts, dem Ende der Sklaverei und der Französischen Revolution
+bis zu der hierzulande seit den 1960er-Jahren eingeforderten Emanzipation der Frau
+sowie der in China und Iran aufkeimenden Oppositionsbewegungen. Da diese „Befrei-
+ungsprogramme“ in Abhängigkeit von den jeweiligen Individuen, Gruppen und Schich-
+ten höchst unterschiedlich ausfallen, sollte der eng mit dem Gedanken der Aufklärung
+verbundene emanzipative Anspruch der politischen Bildung aufrechterhalten werden.
+Andernfalls werden z. B. das globale Nord-Süd-(Spannungs-)Verhältnis, die sich auch
+auf nationaler Ebene verschärfende Kluft zwischen Arm und Reich sowie die Diskrimi-
+
+ 41
+## S9
+2. Herkunft, Werte und Ziele des sozialwissenschaftlichen Unterrichts
+
+ Lernzielmatrix für die politische Bildung
+
+ Schlüsselqualifikationen Kognitive Pragmatische Affektiv-habituelle
+ Dimension Dimension Dimension
+
+ Identitätskompetenz 1. Anbahnung: 1. Kommunikati- 1. Anmutung:
+ Kompetenz der Selbst- und Wissen (Fakten, ves Lernen Interesse
+ Fremdwahrnehmung Begriffe, Äußerungen
+ a) Anbahnung:
+ Definitionen) anderer deuten,
+ Ich – Wir – Ihr Meinungen
+ eigene Anmutun-
+ 2. Entfaltung: äußern
+ Politikkompetenz gen bewusst
+ Erkenntnisse
+ Fähigkeit und Bereitschaft zur b) Entfaltung: machen und in
+ gewinnen
+ politischen Teilhabe und Gespräche führen Fragestellungen
+ (Regelmäßigkeiten
+ Gestaltung (z.B. zuhören, umsetzen
+ und Entwicklungs-
+ fragen, argumen-
+ reflektiertes Beobachten – zusammenhänge 2. Entfaltung:
+ tieren)
+ Intervention – Partizipation erkennen) Bewerten
+ c) Gestaltung: Beweggründe für
+ Toleranzkompetenz 3. Gestaltung:
+ Dialoge/ die fremden
+ Fähigkeit, mit pluralen und interrationale
+ Diskussionen Handlungen
+ kontroversen Weltverständnis- Urteilsfähigkeit
+ (z.B. diskutieren, finden und sich
+ sen umzugehen zweckrationale
+ kooperieren, mit ihnen
+ Urteile (Effizienz)
+ Konsens – Differenz – integrieren) auseinander
+ moralische Urteile
+ Kompromiss setzen
+ (Legitimität) 2. Methodisches
+ Gerechtigkeitskompetenz präferenzielle Lernen 3. Gestaltung:
+ Wahrnehmungsfähigkeit für Urteile (Wohlerge-
+ a) Anbahnung: a) Persönliche
+ (Un-)Recht und (Un-)Gleichheit hen)
+ Fähigkeiten wie Überzeugungen
+ richtig/gerecht – falsch/ z. B. hören, lesen, und Identifikati-
+ ungerecht beschreiben, onen
+ sammeln,
+ Ökonomische Kompetenz b) Politische
+ nachschlagen,
+ Fähigkeit, in Knappheitssituatio- Tugenden
+ informieren,
+ nen wirtschaftlich zu handeln demokratische
+ erläutern, ordnen
+ Sittlichkeit, z.B.
+ Kosten – Nutzen – Optimierung
+ b) Entfaltung: Toleranz,
+ Historische Kompetenz Fertigkeiten wie Solidarität und
+ Erinnerungs- und Utopiefähigkeit z.B. gegenüber- Zivilcourage
+ stellen, anordnen,
+ früher – heute – morgen
+ vergleichen,
+ Ökologische Kompetenz unterscheiden,
+ Pfleglicher Umgang mit Natur strukturieren,
+ Folgen entwickeln,
+ bewahren/unterlassen – verän-
+ abstrahieren,
+ dern/tun
+ zusammenfassen,
+ Technologische Kompetenz Analogien bilden
+ gesellschaftliche Wirkungen
+ c) Gewohnheiten:
+ begreifen und Unterscheidungs-
+ Lernen des
+ vermögen entwickeln
+ Lernens, Me-
+ Gestaltbarkeit – Verträglichkeit thodenkompetenz
+
+ Grafik 3 | Politische Mündigkeit
+ (in Anlehnung an: Peter Henkenborg (2001), S. 3)
+
+42
+## S10
+Politische Bildung in Zeiten gesellschaftlicher Differenzierung 2.2
+
+nierung von Migranten, Menschen mit Behinderung und sozial Deprivierten fortbeste-
+hen.
+ Die Beispiele zeigen, wie weit Politik reicht, die als gesellschaftliches Handeln be-
+griffen wird und darauf gerichtet ist, gesellschaftliche Konflikte über Werte verbindlich
+zu regeln. Leidenschaftlich gerungen wird indes um die Frage, wie weit der Politikbegriff
+strategisch und „im Kern“ reichen soll, haben die jeweiligen Antworten doch höchst
+unterschiedliche Konsequenzen für das Verständnis vom Fach und dessen Themen und
+Arbeitsweisen. Diejenigen, die einen weiten Politikbegriff postulieren, sehen sich mit
+dem Vorwurf konfrontiert, politische Bildung in das allgemein Unverbindliche zu über-
+führen, wohingegen den Verfechtern eines engen Politikbegriffs vorgehalten wird, die
+Lernenden zu entpolitisieren, indem sie an einem schematischen Politikbegriff festhal-
+ten und dem „Entgrenzungsphänomen“ nicht genügen (Hufer 2001 a; Kißler 2007, 61
+ff.). M. E. führt nur ein weiter Politikbegriff – letztlich im Sinne des von der Friedens-,
+Umwelt- und Emanzipationsbewegung formulierten Postulats „Das Private ist poli-
+tisch“ – aus dem Dilemma des zunehmend schwindenden Interesses an der instituti-
+onalisierten Politik, weshalb Fragen der Lebensqualität und -gestaltung sowie des sozi-
+alen Zusammenlebens stärker als bislang in den Lehrplänen verankert bzw. zum
+Gegenstand des Politikunterrichts gemacht werden sollten. Dabei geht es in erster Linie
+um die (Re-)Aktivierung der politischen Meinungs- und Willensbildung, die bei der
+heutigen Generation der Schulpflichtigen zu häufig hinter das Eintauchen in die Welt
+des Fernsehens, des Internets und der Spielekonsolen zurückgetreten ist.
+ Politik- und Wirtschaftskundelehrer können nutzen, dass politisches Lernen in der
+Schule nicht voraussetzungslos stattfindet, sondern „jeder Mensch seine eigene Welt
+im Kopf hat“, d. h. auf Erfahrungen, Orientierungen und Einstellungen zurückgreift, die
+sich schon vor der Einschulung ausgebildet haben (Bröcher 1997, 91). Dirk Lange
+streicht daher in seinem Zugang zum Politischen das Politikbewusstsein als wesentlich
+für den Lernerfolg heraus, wenngleich er einräumt, dass diese Kategorie konzeptionell
+bislang nur unzureichend operationalisiert wurde (2004; 2006). Soll der Fachunterricht
+Schüler zur aktiven Wahrnehmung ihrer staatsbürgerlichen Rechte und Pflichten befä-
+higen, d. h. ihre Lern- und Urteilsfähigkeit ausbilden, darf er weder ausschließlich auf
+Wissensvermittlung abzielen noch allein handlungsorientiert angelegt sein. Die unter-
+schiedlichen Formen, Prozesse und Inhalte des Politischen sind für Schüler nämlich
+nur dann erfahr- und lernbar, wenn auch auf die subjektive Seite von Politik Bezug ge-
+nommen wird, so dass politische Wachsamkeit, Aufgeschlossenheit und Urteilsfähig-
+keit gefördert werden, aus denen dann „Verantwortung, Augenmaß, Sachlichkeit (…),
+kritische Haltung, Vernünftigkeit (und) Transparenz“ erwachsen (Mickel 1999, 325).
+ Wird Politik als Transformation von Individualinteressen in allgemein verbindliche
+Absprachen wie Gesetze, Parteitagsbeschlüsse oder Memoranden verstanden, so leitet
+sich daraus die Forderung ab, dass die sich fortlaufend wandelnde politische Kultur
+Ausgangspunkt des Lernprozesses und dessen demokratische Gestaltung die Ziele
+
+ 43
+## S11
+2. Herkunft, Werte und Ziele des sozialwissenschaftlichen Unterrichts
+
+politischer Bildung sein müssen. Den Wandlungscharakter des politischen Bewusst-
+seins herauszustellen, ist in zweifacher Hinsicht von besonderer Bedeutung: Einerseits
+wird Schülern damit verdeutlicht, dass es aufgrund der historischen und regionalen
+Wandelbarkeit in den Sozial- gegenüber den Naturwissenschaften keine allgemeingül-
+tigen „Gesetze“ gibt, andererseits lernen sie, dass die von den Medien häufig als
+„geistiges Klima“ bezeichnete politische Kultur eine immense Aussagekraft bezüglich
+des Zustands einer Gesellschaft besitzt. Die Tatsache, dass im Jahre 2000 von der
+rot-grünen Bundesregierung der „Atom-Ausstieg“ beschlossen und im darauffolgen-
+den Jahr gleichgeschlechtlichen Paaren das Recht auf eingetragene Partnerschaften
+eingeräumt wurde, sagt ebenso viel über die politische Kultur der „Berliner Republik“
+aus wie die im Zuge der Finanz- und Wirtschaftskrise von der Großen Koalition ange-
+strengten (Teil-)Verstaatlichungen privater Geschäftsbanken wie der Hypo Real Estate.
+All dies wäre in der Bundesrepublik während der 1970er-Jahre kaum vorstellbar gewe-
+sen.
+ Diese real(politisch)en Entwicklungen leiten über zu Überlegungen Karl Raimund
+Poppers, der das Prinzip der Proliferation für die Sozialwissenschaften eingefordert hat:
+Demnach kommt es darauf an, auch den (anfänglich) scheinbar abwegigen Alternativen
+intellektuelle und institutionelle Entwicklungsmöglichkeiten einzuräumen. Dies gilt
+umso mehr, je weiter das Bekenntnis zu einer wertgebundenen sozialwissenschaftlichen
+Bildung reicht und je deutlicher sich wissenschaftlicher und schulischer Mainstream
+gegen Kritik verschließen. Gerhard Fröhlich, Professor für Philosophie und Wissen-
+schaftstheorie an der Universität Linz, merkt zugespitzt an: „In den Wissenschaften
+herrscht, ähnlich wie in der katholischen Kirche, (…) Zensur“ (zit. nach: Lotter 2008,
+115). Anpassung an den akademischen Mainstream ist die zwangsläufige Folge, obwohl
+diese künstliche Verengung des Blickwinkels eine Fülle von Nachteilen für die politische
+und wissenschaftliche Kultur mit sich bringt.
+ Da geistige Monokulturen überall dort besonders prächtig gedeihen, wo Entschei-
+dungsträger aus Politik und Wirtschaft „gängeln“, tut ein klares Bekenntnis zu Of-
+fenheit und Pluralismus gerade im schulischen Kontext Not. Schließlich sind selbst
+im Katholizismus die Zeiten überwunden, in denen ein schlichtes „Nihil obstat“ („Es
+steht nichts entgegen“) der kirchlichen Gutachter ausreichte, um ein Werk als einzi-
+ge und letzte Wahrheit zu klassifizieren – und den Hoffnungsstrahl der Aufklärung
+im Keim zu ersticken. Diese Offenheit hat uns nicht nur den von Nikolaus Kopernikus
+und Galileo Galilei eingeleiteten bahnbrechenden Wandel vom geo- zum heliozent-
+rischen (und darauf aufbauend neuerdings zum galaktozentrischen) Weltbild ge-
+bracht, sondern lehrt uns auch, dass es für den Schulunterricht ebenso wie für die
+Ausbildung an Hochschulen und Studienseminaren unverzichtbar ist, regelmäßig
+einen der einflussreichsten europäischen Aufklärer in Erinnerung zu rufen. Es war
+Voltaire (1694-1778), dem eine bis heute gültige, für jeden Rechtsstaat konstitutive
+und dennoch regelmäßig missachtete Erklärung zugeschrieben wird: „Du bist ande-
+
+44
+## S12
+Politische Bildung in Zeiten gesellschaftlicher Differenzierung 2.2
+
+rer Meinung als ich, aber ich werde dein Recht, sie äußern zu dürfen, mit meinem
+Leben verteidigen.“
+ Zuletzt sieht sich die politische Bildung mit der Herausforderung konfrontiert, dass
+die „Verbetriebswirtschaftlichung“ einer wachsenden Zahl von Gesellschaftsbereichen,
+d. h. deren (Re-)Strukturierung nach Markt-, Effizienz- und Konkurrenzkriterien, mit
+einem vielfach tolerierten Verzicht auf politische (Bildungs-)Ziele einhergeht (vgl. Ass-
+heuer 2008). Insofern müsste auch im Unterricht deutlich(er) herausgestellt werden,
+dass auf viele Fragen ökonomische Erklärungsansätze keine Antworten geben: Welchen
+Wert haben sozialstaatliche Grundsätze wie die Gleichwertigkeit der Lebensverhältnis-
+se oder die Verteilungs- und Chancengerechtigkeit? Wie soll das Vertrauen der Bevöl-
+kerung in Verwaltung und Gerichtsbarkeit monetär bewertet werden? Nach welchen
+Kriterien sollen institutionelle Arrangements wie Demokratie, Mitbestimmung, Minder-
+heitenschutz etc. bewertet werden? Antworten auf derartige Fragen, die an den Kern der
+Staatlichkeit heranreichen und diese letztlich begründen, entziehen sich effizienztheo-
+retischen Bewertungen, verlangen geradezu nach einer politischen, ethischen und nor-
+mativen Einschätzung.
+ Eine der großen Zukunftsaufgaben der politischen Bildung besteht wohl darin, in
+der Flut wahrer, unvollständiger und falscher Informationen jene Themen didaktisch
+und methodisch ansprechend auszuleuchten, die einerseits grundständige Kenntnis-
+se über politische Institutionen, Prozesse und Inhalte vermitteln, andererseits aber
+auch ein Bewusstsein für die zeitliche Gebundenheit des normativ einzuhegenden
+Wissens schaffen. Neben dieser informatorischen Dimension gilt es, die politische
+und pädagogische Aufgabe sozialwissenschaftlicher Bildung im Blick zu behalten: Der
+pädagogische Anspruch verbindet sich vordergründig mit der Notwendigkeit, die im
+Elternhaus immer häufiger versäumte Erziehung zu solidarischem, d. h. vor allem
+weniger egozentrischem Handeln auszugleichen, und leitet sich inhaltlich aus dem
+Anspruch ab, Emanzipation, Mündigkeit und Aufklärung zu fördern. Folgt man dem
+Befund von der „Entgrenzung“, „Entörtlichung“ und „Individualisierung“ der Gesell-
+schaft (Beck 1986, 311), muss die Auswahl von Unterrichtsgegenständen – wie oben
+angedeutet – auf der Basis eines möglichst weiten Politikverständnisses erfolgen, um
+der Abkehr von Systempolitik entgegenzuwirken. Der Verzicht auf eine aktive Ausein-
+andersetzung mit Politik hat nämlich dann unerwünschte Folgen, wenn Parteien und
+Verbände das (Macht-)Vakuum nutzen, die sich gegen die freiheitlich demokratische
+Grundordnung stellen, kurzsichtige „Klientelpolitik“ betreiben und/oder ökonomi-
+sche Gesetzmäßigkeiten missachten.
+
+ 45
