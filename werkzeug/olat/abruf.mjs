@@ -224,17 +224,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
         try { const r = await fetch(OLAT + p, { headers: { authorization: basis, accept: "application/json" }, redirect: "manual" }); const t = await r.text(); console.log("[diagnose] REST " + p + " > " + r.status + " " + (r.headers.get("x-olat-token") ? "mit Token " : "") + t.replace(/\s+/g, " ").replace(/<[^>]+>/g, " ").slice(0, 120)); } catch (e) { console.log("[diagnose] REST " + p + " > " + e.message); }
       }
     }
-    if (ok && process.env.OLAT_DIAGNOSE) { // Wo liegen die Mathe-Übungsblätter? Kursmenü von Arithmetik mit allen Knoten, Kurse und Gruppen (nur Titel und Nummern)
-      const OK = kern(f, path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../.."));
-      const kurs = await (await f("/olat/auth/RepositoryEntry/28278849536")).text();
-      for (const m of kurs.matchAll(/"id":"id(\d+)","text":"((?:[^"\\]|\\.)*)"([^{}]*?)"li_attr":\{"class":"([^"]*)"\}/g)) {
-        let n = 0; try { n = (await OK.dateien("28278849536", m[1])).length; } catch (e) { n = "Fehler"; }
-        console.log("[diagnose] G1-Knoten " + m[1] + " · " + text(m[2].replace(/\\\//g, "/")).slice(0, 70) + " · " + m[4] + " · Dateien " + n);
-      }
-      for (const kn of ["1730259939005725009", "1730259939005590009"]) { // ÜB06, ÜB07: wie sehen Aufgaben-Bausteine aus?
-        const h = await (await f("/olat/auth/RepositoryEntry/28278849536/CourseNode/" + kn)).text();
-        console.log("[diagnose] TA " + kn + " Links: " + [...new Set((h.match(/(?:href|src|data-[a-z]+)="[^"]{4,300}"/gi) || []).filter((x) => /\.(pdf|docx?|zip)|download|\/m\/|mapper|CourseNode|cid(%3A|:)/i.test(x)))].join(" ").slice(0, 2500));
-        console.log("[diagnose] TA " + kn + " Text: " + text(h).replace(/.*?(ÜB0|&Uuml;B0|Aufgabe)/, "$1").slice(0, 1500));
+    if (ok && process.env.OLAT_DIAGNOSE) { // Wo liegen die Mathe-Übungsblätter? Alle Kurse von Fabian (nur Nummern und Titel)
+      for (const s of ["/olat/auth/resource/resources", "/olat/auth/repository/catalog", "/olat/auth/resource/resources?typ=course"]) {
+        const h = await (await f(s)).text();
+        const ids = [...new Set([...h.matchAll(/RepositoryEntry\/(\d{8,})/g)].map((m) => m[1]))];
+        console.log("[diagnose] " + s + ": Kurse " + ids.join(",") + " · Links " + [...new Set((h.match(/href="[^"]{4,200}"/gi) || []).filter((x) => /resource|Repository|course|kurs|group|gruppe/i.test(x)))].join(" ").slice(0, 1500));
+        console.log("[diagnose] " + s + " Text: " + text(h).slice(0, 2500));
       }
     }
     if (ok) await f("/olat/logout").catch(() => {});
