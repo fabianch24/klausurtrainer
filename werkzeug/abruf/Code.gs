@@ -151,6 +151,7 @@ function lauf_() {
   var ernst = meldungen.filter(function (m) { return /abgelaufen|abgelehnt|Fehler|HTTP/.test(m); });
   var heute = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd');
   if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nSteht oben „Zugang abgelaufen“: am PC in Chrome bei Moodle anmelden, der Studium-Helfer verbindet den Abruf dann von selbst neu. Sonst Tabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
+  try { eingangAufraeumen_(); } catch (e) { Logger.log('Eingang aufräumen: ' + e.message); }
   return stand;
 }
 
@@ -476,7 +477,7 @@ function abgabenMoodle_() {
   return liste;
 }
 // Aufgabenblätter in Drive › Studium (ab 5.25): Fach und Nummer, z. B. „BW-A Sb2|a3“. Zählt nur in Fach- und Eingangsordnern,
-// nicht in Abgaben- oder Claude-Ordnern und nicht für eigene Abgaben (Fabian_Chudzik_…). Eine Stunde zwischengespeichert.
+// auch in Fach › Abgaben › Abgabe N (ab 05.12.2026), nicht in Claude-Ordnern und nicht für eigene Abgaben (Fabian_Chudzik_…). Eine Stunde zwischengespeichert.
 function aufgabenblaetter_() {
   var c = CacheService.getScriptCache(), roh = c.get('aufgabenblaetter');
   if (roh) return JSON.parse(roh);
@@ -488,7 +489,7 @@ function aufgabenblaetter_() {
     var p = f.getParents();
     while (p.hasNext()) {
       var pfad = ordner[p.next().getId()];
-      if (pfad == null || / › (Abgaben|Meine PDFs|Claude)( |$)/.test(pfad)) continue;
+      if (pfad == null || / › (Meine PDFs|Claude)( |$)/.test(pfad)) continue;
       pfad.split(' › ').forEach(function (s) { if (FACH_LANG[s]) aus[s + '|' + nr] = true; });
     }
   }
@@ -730,9 +731,49 @@ function ablegen_(fach, ordner, name, blob) {
   var f = DriveApp.getFolderById(EINGANG);
   [fach].concat(ordner || []).forEach(function (t) { t = sauber_(t); if (!t) return; var it = f.getFoldersByName(t); f = it.hasNext() ? it.next() : f.createFolder(t); });
   var n = sauber_(name) || 'Datei', punkt = n.lastIndexOf('.'), basis = punkt > 0 ? n.slice(0, punkt) : n, endung = punkt > 0 ? n.slice(punkt) : '', i = 2;
+  var vorh = f.getFilesByName(n); // gleiche Datei liegt schon da (gleicher Name, gleiche Größe): nicht als „Name (2)“ doppelt ablegen
+  if (vorh.hasNext()) { try { var v = vorh.next(); if (v.getSize() === blob.getBytes().length) return v; } catch (e) { /* wie bisher weiter */ } }
   while (f.getFilesByName(n).hasNext()) n = basis + ' (' + (i++) + ')' + endung;
   return f.createFile(blob.setName(n));
 }
+
+/* ---------- Eingang aufräumen (Fabians Wunsch 05.12.2026) ----------
+   Nach jedem Abruf: Doppelte („Name (2).pdf“ oder „Name (1).pdf“ mit gleicher Größe wie „Name.pdf“ im selben Ordner) kommen in den
+   Papierkorb. Aufgabenblätter („Aufgabe N.pdf“, „Abgabeaufgabe N.pdf“ in Eingang › Fach) wandern nach Fach › Abgaben › Abgabe N
+   als „Aufgabe N.pdf“. Liegt dort schon eine andere Datei gleichen Namens, bleibt das Blatt im Eingang. Vorlesungen und alles
+   andere benennt und sortiert Claude ein (Regeln für Claude.md). */
+function eingangAufraeumen_() {
+  var eingang = DriveApp.getFolderById(EINGANG), wurzel = DriveApp.getFolderById(STUDIUM), aus = [];
+  var unter = function (o, name, anlegen) { var it = o.getFoldersByName(name); return it.hasNext() ? it.next() : (anlegen ? o.createFolder(name) : null); };
+  var doppelt = function (ordner) {
+    var it = ordner.getFiles(), alle = {}, liste = [];
+    while (it.hasNext()) { var f = it.next(); if (f.isTrashed()) continue; liste.push(f); alle[f.getName()] = f; }
+    liste.forEach(function (f) {
+      var m = /^(.*) \((\d{1,2})\)(\.[^.]+)?$/.exec(f.getName()), orig = m && alle[m[1] + (m[3] || '')];
+      if (orig && orig.getId() !== f.getId() && orig.getSize() === f.getSize()) { f.setTrashed(true); aus.push('doppelt: ' + f.getName()); }
+    });
+  };
+  doppelt(eingang);
+  var fo = eingang.getFolders();
+  while (fo.hasNext()) {
+    var o = fo.next(), fach = o.getName();
+    doppelt(o);
+    var fachOrdner = FACH_LANG[fach] ? unter(wurzel, fach, false) : null;
+    if (!fachOrdner) continue;
+    var fi = o.getFiles();
+    while (fi.hasNext()) {
+      var f = fi.next(), m = /^(?:Aufgabe|Abgabeaufgabe)\s*(\d{1,2})\.pdf$/i.exec(f.getName());
+      if (!m || f.isTrashed()) continue;
+      var nr = Number(m[1]), name = 'Aufgabe ' + nr + '.pdf', ziel = unter(unter(fachOrdner, 'Abgaben', true), 'Abgabe ' + nr, true), da = ziel.getFilesByName(name);
+      if (da.hasNext()) { if (da.next().getSize() === f.getSize()) { f.setTrashed(true); aus.push('schon da: ' + fach + ' › ' + name); } continue; }
+      f.setName(name); f.moveTo(ziel); aus.push(fach + ' › Abgaben › Abgabe ' + nr + ' › ' + name);
+    }
+  }
+  if (aus.length) { CacheService.getScriptCache().remove('aufgabenblaetter'); Logger.log('Eingang aufgeräumt: ' + aus.join(' | ')); }
+  return aus;
+}
+// Im Editor ausführbar: Eingang jetzt aufräumen
+function eingangJetztAufraeumen() { Logger.log(eingangAufraeumen_().join('\n') || 'Nichts zu tun.'); }
 
 /* ---------- Moodle-Zugang frisch halten (ab 5.39) ----------
    Der Studium-Helfer in Chrome (werkzeug/olat-helfer/moodle.js) fragt bei jedem Lauf „moodle-stand“. Ist das Token abgelaufen
