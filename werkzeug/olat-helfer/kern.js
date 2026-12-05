@@ -19,7 +19,9 @@
     const r = await fetch(pfad.startsWith("http") ? pfad : OLAT + pfad, { credentials: "include" });
     return r.text();
   }
-  const angemeldet = (html) => /Abmelden/.test(html) && /RepositoryEntry/.test(html);
+  // Ab 1.4: Seit Ende November 2026 zeigt die OLAT-Startseite keine Kurslinks mehr. Angemeldet heißt daher nur noch:
+  // „Abmelden“ steht da und kein Anmeldeformular (vorher verlangte die Prüfung zusätzlich „RepositoryEntry“ und meldete immer „abgemeldet“).
+  const angemeldet = (html) => /Abmelden|Logout/.test(html) && !/HRZ-Passwort|name="dmzloginform|o_login_form/i.test(html);
   // „am 09.11.2026 um 09:26 Uhr“ (deutsche Zeit, auf eine Stunde genau reicht)
   function datum(zeile) {
     const m = /(\d\d)\.(\d\d)\.(\d{4})\s*um\s*(\d\d):(\d\d)/.exec(zeile);

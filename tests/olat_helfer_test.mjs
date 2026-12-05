@@ -30,6 +30,12 @@ const P555 = "/olat/auth/RepositoryEntry/28928081926/CourseNode/555"; SEITEN[P55
 const b3 = await K.abgleich(stand, async (x, ziel) => geladen.push(ziel));
 ok(b3.neu.length === 1 && geladen[geladen.length - 1] === "FW1 Sprachwissenschaft/EV5_graphematik (neue Fassung).pdf", "Neue Fassung (anderes Datum) kommt als „(neue Fassung)“ (ab 1.2)");
 ok(aufrufe.every((a) => a.opt && a.opt.credentials === "include") && aufrufe.every((a) => !a.opt.method || a.opt.method === "GET"), "Nur lesende Abrufe mit der Browser-Anmeldung");
+// Ab 1.4: Startseite ohne Kurslinks (so ist OLAT seit Ende November 2026) gilt trotzdem als angemeldet, die feste Kursliste wird geprüft
+const homeAlt = SEITEN["/olat/home"]; SEITEN["/olat/home"] = '<a href="/olat/logout">Abmelden</a> <div>Startseite ohne Kurse</div>';
+ok(await K.anmeldung() === true && (await K.abgleich(stand, async () => {})).gesehen === 2, "Startseite ohne Kurslinks: angemeldet, Kurse aus der festen Liste (ab 1.4)");
+SEITEN["/olat/home"] = homeAlt;
+globalThis.fetch = async () => new Response('<form name="dmzloginform">HRZ-Login HRZ-Passwort</form>');
+ok(await K.anmeldung() === false, "Anmeldeseite gilt als abgemeldet (ab 1.4)");
 globalThis.fetch = async () => new Response("<html>Bitte anmelden</html>");
 ok((await K.abgleich({ bekannt: {}, start: null }, async () => {})).abgemeldet === true, "Abgemeldet wird erkannt");
 

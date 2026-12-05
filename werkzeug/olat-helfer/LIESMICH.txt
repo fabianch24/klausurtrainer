@@ -1,4 +1,4 @@
-Studium-Helfer (OLAT und Moodle) – Chrome-Erweiterung, Version 1.3
+Studium-Helfer (OLAT und Moodle) – Chrome-Erweiterung, Version 1.4
 
 Was sie tut: Alle 3 Stunden (und beim Start von Chrome, nach der Anmeldung bei OLAT oder Moodle oder per Klick auf das Symbol)
 schaut sie in deinen OLAT-Kursen nach neuen Dateien und lädt sie in den Download-Ordner von Chrome
@@ -11,6 +11,9 @@ Ab 1.3 hält sie deine OLAT-Anmeldung wach (alle 15 Minuten ein Aufruf der OLAT-
 OLAT meldet sonst nach einiger Zeit ab, und der Helfer fand meist nur „bitte anmelden“ vor. So fehlte Mathe-Übung 6.
 Ist OLAT länger als 12 Stunden abgemeldet (zum Beispiel nach einem Neustart des PCs), zeigt Chrome einmal am Tag eine Mitteilung.
 Ein Klick darauf öffnet OLAT. Nach dem Anmelden holt der Helfer sofort nach, was liegen geblieben ist.
+
+Ab 1.4 erkennt sie die OLAT-Anmeldung wieder richtig. Seit Ende November zeigt die OLAT-Startseite keine Kurslinks mehr,
+deshalb hielt der Helfer dich für abgemeldet und lud nichts mehr (Symbol „!“, obwohl du angemeldet warst).
 
 Einrichten (einmalig):
 1. In Chrome die Adresse chrome://extensions öffnen.
