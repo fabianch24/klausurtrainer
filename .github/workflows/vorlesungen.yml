@@ -1,5 +1,5 @@
 # Neue Vorlesungen → Lernpfad: Alle 6 Stunden fragt GitHub die Web-App des Google-Skripts „Studium-Abruf“ nach neuen
-# Vorlesungsfolien (Moodle über das Skript, OLAT über den Studium-Helfer in Chrome, beides landet in Google Drive › Studium).
+# Vorlesungsfolien (Moodle über das Skript, OLAT ab 5.65 über werkzeug/olat/abruf.mjs hier im Ablauf, beides landet in Google Drive › Studium).
 # Aus jeder neuen Vorlesung baut werkzeug/vorlesung/neu.mjs mit kostenlosen Modellen eine Einheit für den Lernpfad,
 # prüft sie gegen die Folien, dann laufen alle Prüfungen der App. Nur bei Grün wird gespeichert und veröffentlicht.
 # Anmeldung bei der Web-App mit dem OIDC-Ausweis dieses Workflows (id-token), ohne gemeinsames Geheimnis.
@@ -58,6 +58,15 @@ jobs:
           python-version: "3.13"
       - name: Folien lesen können
         run: (command -v pdftotext && command -v tesseract && tesseract --list-langs 2>/dev/null | grep -qx deu) || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-deu)
+      # Ab 5.65: OLAT ohne PC. Meldet sich mit Fabians HRZ-Zugang (nur hier gesetzt, verschlüsselte Geheimnisse) bei OLAT an und legt
+      # neue Dateien über die Web-App in Drive › Claude › Studium › Claude › Eingang ab. Fehlt der Zugang, wird der Schritt übersprungen.
+      - name: OLAT-Dateien holen
+        id: olat
+        continue-on-error: true
+        env:
+          OLAT_BENUTZER: ${{ secrets.OLAT_BENUTZER }}
+          OLAT_PASSWORT: ${{ secrets.OLAT_PASSWORT }}
+        run: node werkzeug/olat/abruf.mjs
       - name: Neue Vorlesungen suchen und Einheiten bauen
         id: neu
         run: node werkzeug/vorlesung/neu.mjs
@@ -109,17 +118,18 @@ jobs:
         if: steps.wissen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: git checkout -- wissen && git clean -fdq wissen
       - name: Speichern
-        if: steps.neu.outputs.zustand == '1' || steps.alles.outputs.neu == '1'
+        if: steps.neu.outputs.zustand == '1' || steps.olat.outputs.zustand == '1' || steps.alles.outputs.neu == '1'
         run: |
           git config user.name "Lernpfad-Automatik"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add vorlesungen/verarbeitet.json src/inhalt material wissen
+          if [ -f vorlesungen/olat-stand.json ]; then git add vorlesungen/olat-stand.json; fi
           if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.mitlesen.outputs.nachricht }}"; fi
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
-          [ -n "$MSG" ] || MSG="Lernpfad: Stand der Verarbeitung aktualisiert" # nur verarbeitet.json geändert (z. B. Fehlversuch gezählt)
+          [ -n "$MSG" ] || MSG="Lernpfad: Stand der Verarbeitung aktualisiert" # nur verarbeitet.json oder olat-stand.json geändert
           git commit -q -m "$MSG"
           git pull -q --rebase origin main
           git push -q origin HEAD:main

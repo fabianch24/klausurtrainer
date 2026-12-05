@@ -203,6 +203,12 @@ ctx.Utilities = { ...ctx.Utilities, getUuid: () => crypto.randomUUID(), base64De
   newBlob: (b, typ, name) => ({ bytes: b, typ, name, getDataAsString: () => Buffer.from(b.map((x) => x & 255)).toString("utf8"), setName(n) { this.name = n; return this; } }) };
 // OLAT vom iPhone gestrichen (5.47): Der Empfang für Code und Dateien ist entfernt, beides wird abgelehnt
 ok(post({ was: "olat-datei", code: "x".repeat(64), fach: "FD1 Literaturdidaktik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung" && post({ was: "olat-code", token: token(FB) }).fehler === "was", "OLAT vom iPhone: Code und Dateien werden nicht mehr angenommen");
+// OLAT-Abruf auf GitHub (ab 5.65): legt Dateien im Eingang ab, nur mit dem Ausweis des Lernpfad-Workflows und nur für bekannte Fächer
+const oa = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
+const fw1 = eingang.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft");
+ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Datei landet in Eingang/Fach (" + JSON.stringify(oa) + ")");
+ok(gh({ was: "olat-ablegen", fach: "../Privat", name: "a.pdf", daten: "QQ==" }).fehler === "fach" && gh({ was: "olat-ablegen", fach: "G1 Arithmetik", name: "ohne-endung", daten: "QQ==" }).fehler === "name", "OLAT-Abruf: unbekanntes Fach und Name ohne Endung abgelehnt");
+ok(post({ was: "olat-ablegen", token: token(FB), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "was" && post({ was: "olat-ablegen", token: token({ ...GUT, workflow_ref: "fabianch24/klausurtrainer/.github/workflows/ki-agent.yml@refs/heads/main" }), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung", "OLAT-Abruf: nur der Lernpfad-Workflow darf ablegen");
 
 // Stundenplan (ab 5.40): Start aus dem Uni-Kalender, Ändern nur über die App, Eingaben geprüft
 const sp0 = post({ was: "tag", token: token(FB) }).stundenplan;

@@ -1,6 +1,6 @@
 // Studium-Abruf · holt neue Dateien aus Moodle nach Google Drive › Studium › Eingang.
 // Google Drive für Desktop bringt sie von dort automatisch in den Ordner „Studium“ auf dem PC.
-// OLAT holt der Studium-Helfer in Chrome (werkzeug/olat-helfer): Der WebDAV-Zugang der Uni liefert von außen nur leere Antworten.
+// OLAT holt seit 5.65 der OLAT-Abruf auf GitHub (werkzeug/olat/abruf.mjs) und legt neue Dateien über doPost („olat-ablegen“) hier ab, daneben der Studium-Helfer in Chrome.
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
 // Nur lesend: Moodle über die offizielle Schnittstelle der Moodle-App. Es wird nichts eingereicht oder geändert.
 // Den Moodle-Zugang hält der Studium-Helfer in Chrome frisch (moodle-stand und moodle-zugang, ab 5.39).
@@ -231,7 +231,10 @@ function moodleEintrag_(token, fach, c) {
    Geprüft werden Signatur (RS256 mit den öffentlichen Schlüsseln von GitHub), Aussteller, Zielgruppe, Ablauf und dass es genau
    der Lernpfad-Workflow aus fabianch24/klausurtrainer auf main ist.
    POST {token, was: "liste"}          -> {ok, dateien: [{id, name, fach, ort, groesse, erstellt, geaendert}]}
-   POST {token, was: "datei", id: "…"} -> {ok, name, daten (base64)}   nur PDFs aus den Fachordnern unten */
+   POST {token, was: "datei", id: "…"} -> {ok, name, daten (base64)}   nur PDFs aus den Fachordnern unten
+   Ab 5.65 schreibt der OLAT-Abruf im selben Workflow (werkzeug/olat/abruf.mjs) neue OLAT-Dateien in den Eingang:
+   POST {token, was: "olat-ablegen", fach, name, daten (base64)} -> {ok}   nur bekannte Fächer, höchstens 35 MB
+   POST {token, was: "olat-meldung", text}                        -> {ok}   Mail an Fabian, höchstens eine am Tag */
 var GITHUB_REPO = 'fabianch24/klausurtrainer', GITHUB_AUD = 'studium-abruf';
 var GITHUB_WORKFLOW = GITHUB_REPO + '/.github/workflows/vorlesungen.yml@refs/heads/main';
 function doPost(e) {
@@ -241,6 +244,8 @@ function doPost(e) {
     if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Studium-Helfer in Chrome hält den Moodle-Zugang frisch (ab 5.39)
     else if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
+    else if (d.was === 'olat-ablegen') aus = olatAblegen_(d); // OLAT-Abruf auf GitHub (ab 5.65, werkzeug/olat/abruf.mjs)
+    else if (d.was === 'olat-meldung') aus = olatMeldung_(d);
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
     else if (d.was === 'alle') aus = { ok: true, dateien: wissenListe_() };
     else if (d.was === 'datei') {
@@ -689,6 +694,26 @@ function folienListe_() {
     sammle(unter(eingang, fach), fach, 'Eingang/' + fach, 2);
   });
   return aus;
+}
+
+/* ---------- OLAT-Abruf auf GitHub (ab 5.65) ---------- */
+var OLAT_FAECHER = FAECHER.map(function (x) { return x[1]; });
+function olatAblegen_(d) {
+  var fach = String(d.fach || ''), name = sauber_(d.name), daten = String(d.daten || '');
+  if (OLAT_FAECHER.indexOf(fach) < 0) return { ok: false, fehler: 'fach' };
+  if (!name || !/\.[A-Za-z0-9]{1,5}$/.test(name)) return { ok: false, fehler: 'name' };
+  if (!daten || daten.length > 48 * 1024 * 1024) return { ok: false, fehler: 'zu-gross' };
+  var blob = Utilities.newBlob(Utilities.base64Decode(daten), /\.pdf$/i.test(name) ? MimeType.PDF : 'application/octet-stream', name);
+  var f = ablegen_(fach, [], name, blob);
+  if (/\(neue Fassung\)/.test(name)) { try { olatFassungen_(); } catch (e) { /* beim nächsten Abruf */ } }
+  return { ok: true, id: f.getId() };
+}
+function olatMeldung_(d) {
+  var sp = PropertiesService.getScriptProperties(), heute = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd');
+  if (sp.getProperty('OLAT_MELDUNG') === heute) return { ok: true, schon: true };
+  sp.setProperty('OLAT_MELDUNG', heute);
+  mail_('Studium: OLAT-Abruf braucht dich', String(d.text || '').slice(0, 600));
+  return { ok: true };
 }
 
 /* ---------- Ablage in Drive ---------- */

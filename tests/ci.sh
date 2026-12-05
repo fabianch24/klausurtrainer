@@ -9,6 +9,7 @@ python3 src/bauen.py alles
 python3 src/ki_material.py
 node tests/ki_kern_test.mjs
 node tests/olat_helfer_test.mjs
+node tests/olat_abruf_test.mjs # OLAT ohne PC (ab 5.65)
 node tests/abruf_test.mjs
 node tests/vorlesung_test.mjs
 node tests/wissen_test.mjs
