@@ -100,6 +100,7 @@ export async function anmelden(f, benutzer, passwort) {
     const wechsel = /href="([^"]*cid(?:%3A|:)switchLink[^"]*)"/i.exec(html);
     if (wechsel) { const w = await f(new URL(wechsel[1].replace(/&amp;/g, "&"), seite.adresse).href); html = antwort = await w.text(); seite = r = w; }
     if (angemeldet(await (await f("/olat/home")).text())) return true;
+    if (process.env.OLAT_DIAGNOSE) { const hm = await (await f("/olat/home")).text(); console.log("[diagnose] Home: " + text(hm).slice(0, 700) + " ### Links: " + (hm.match(/href="[^"]*cid(?:%3A|:)[A-Za-z.]+[^"]*"/gi) || []).map((x) => x.replace(/.*cid(?:%3A|:)/i, "").replace(/[/"].*/, "")).join(",").slice(0, 400)); }
     if (process.env.OLAT_DIAGNOSE) { const k = await (await f("/olat/auth/RepositoryEntry/28928081926")).text(); console.log("[diagnose] Runde " + (runde + 1) + (wechsel ? " (nach Wechsel)" : "") + ": Kursseite " + ((/<title[^>]*>([^<]*)/i.exec(k) || [])[1] || "").trim().slice(0, 60) + " · Kursmenü " + /node-bc/.test(k) + " · Anmeldeformular " + /type\s*=\s*["']password/i.test(k) + " · Abmelden " + /Abmelden|Logout/.test(k)); }
     if (wechsel) break;
   }
