@@ -226,9 +226,14 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const plaene = await p.evaluate(() => { const f = []; for (const tage of [2, 3, 4, 5, 6]) for (const geraete of ['studio', 'kurzhantel']) for (const dauer of [45, 90]) {
       const pl = window.__kb.planErstellen({ ziel: 'muskel', tage, dauer, erfahrung: 'neu', geraete });
       if (pl.tage.length !== tage) f.push(tage + ' Tage: ' + pl.tage.length);
-      for (const t of pl.tage) { const ids = t.uebungen.map((x) => x.u); if (ids.length < 3 || ids.length > 7 || new Set(ids).size !== ids.length || t.uebungen.some((x) => !(x.ziel < x.bis))) f.push(tage + '/' + geraete + '/' + dauer + ' ' + t.name + ': ' + ids.join()); } }
+      for (const t of pl.tage) { const ids = t.uebungen.map((x) => x.u); if (ids.length < 3 || ids.length > 10 || new Set(ids).size !== ids.length || t.uebungen.some((x) => !(x.ziel < x.bis))) f.push(tage + '/' + geraete + '/' + dauer + ' ' + t.name + ': ' + ids.join()); } }
       return f; });
-    ok(!plaene.length, 'Plan für 2 bis 6 Tage, Studio und Kurzhanteln: 3 bis 7 verschiedene Übungen je Tag' + (plaene.length ? ' – ' + plaene.slice(0, 3).join(' | ') : ''));
+    ok(!plaene.length, 'Plan für 2 bis 6 Tage, Studio und Kurzhanteln: 3 bis 10 verschiedene Übungen je Tag' + (plaene.length ? ' – ' + plaene.slice(0, 3).join(' | ') : ''));
+    // Planvorschläge nach den Studien (ab 3.18): ab 3 Tagen mit 60 Minuten keine Mängel, sonst die kleinste Änderung
+    const maengel = await p.evaluate(() => { const K = window.__kb, f = []; for (const tage of [3, 4, 5, 6]) for (const dauer of [60, 75, 90]) { const o = { ...K.PLAN_STANDARD, tage, dauer };
+      const rm = K.planRueckmeldung(K.planErstellen(o), o).filter((x) => !x.ok); if (rm.length) f.push(tage + 'x' + dauer + ': ' + rm[0].text.slice(0, 80)); } return f; });
+    ok(!maengel.length, 'Planvorschlag ab 3 Tagen und 60 Minuten ohne Mängel in der Rückmeldung' + (maengel.length ? ' – ' + maengel.join(' | ') : ''));
+    ok(await p.evaluate(() => { const K = window.__kb, o = { ...K.PLAN_STANDARD, tage: 2, dauer: 45 }; return K.planRueckmeldung(K.planErstellen(o), o).some((x) => /Mit \d Tagen zu je \d+ Minuten erreicht der Vorschlag alle Richtwerte/.test(x.text)); }), 'Zu wenig Zeit: Rückmeldung nennt die kleinste Änderung ohne Lücke');
     ok(await p.evaluate(() => JSON.stringify(window.__kb.scheibenFuer(62.5).seite) === '[20,1.25]' && window.__kb.scheibenFuer(15) === null), 'Scheibenrechner: 62,5 kg sind 20 und 1,25 pro Seite');
     // Abgleich: neuere Angabe gewinnt, Gelöschtes bleibt gelöscht
     const m = await p.evaluate(() => window.__kb.mische({ a: { id: 'a', t: 1, x: 1 }, b: { id: 'b', t: 5, weg: true } }, { a: { id: 'a', t: 3, x: 2 }, b: { id: 'b', t: 2, x: 9 }, c: { id: 'c', t: 1 } }));
@@ -418,7 +423,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
   // Ab 3.10: KI-Rückmeldung zum Plan (KI-Zentrale nachgestellt)
   {
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light'), anfragen = [];
-    await ctx.route('https://prufungstrainer.netlify.app/.netlify/functions/ki', async (route) => {
+    await ctx.route('**/.netlify/functions/ki', async (route) => {
       anfragen.push({ body: JSON.parse(route.request().postData() || '{}'), auth: route.request().headers()['authorization'] });
       route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, urteil: 'Solider Plan [S1].', gut: ['Jeder Muskel zweimal pro Woche [S2].'],
         aendern: ['Mehr Sätze für den Rücken an Tag 2 [S1].'], studien: [{ nr: 1, titel: 'Dose Response', autoren: 'Pelland u. a.', jahr: 2026, art: 'Metaanalyse', thema: 'volumen', doi: '10.1/x' }], von: { name: 'GPT-OSS 120B' } }) });
@@ -484,7 +489,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('pw-tage-4')); await p.click(k('pw-tage-3'));
     ok(neuName !== vorher && await p.textContent(k('plan-tausch-0-1')) === neuName && !!(await p.$(k('plan-tausch-hinweis'))), 'Plan: Tausch bleibt nach Wechsel von 3 auf 4 und zurück auf 3 Tage (' + vorher + ' → ' + neuName + ')');
     // Studien: Knopf klappt wirklich auf und zu, Frag die Studien, Englisch
-    await ctx.route('https://prufungstrainer.netlify.app/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
+    await ctx.route('**/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
       route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst [S1].', studien: [{ nr: 1, titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
     await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(!(await p.isVisible(k('studie-text-27433992'))), 'Studie: Text erst nach dem Antippen sichtbar');

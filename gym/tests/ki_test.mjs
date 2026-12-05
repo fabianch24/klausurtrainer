@@ -1,0 +1,57 @@
+// Eigene KI des Kraftbuchs (gym/ki/kern.mjs): Ablauf mit nachgestellten Modellen, ohne Netz. Aufruf: node gym/tests/ki_test.mjs
+import { erstelle, MODELLE, GRENZE, Fehler } from "../ki/kern.mjs";
+let fehler = 0; const ok = (b, t) => { console.log((b ? "OK   " : "FEHLER ") + t); if (!b) fehler++; };
+const STUDIEN = { eintraege: [
+  { titel: "Dose response", autoren: "Pelland", jahr: 2026, art: "Metaanalyse", thema: "volumen", kurz: "Mehr Sätze, mehr Wachstum.", ergebnis: "Abnehmender Nutzen.", praxis: "Sätze erhöhen.", pmid: "41343037" },
+  { titel: "Rest intervals", autoren: "Singer", jahr: 2024, art: "Metaanalyse", thema: "pausen", kurz: "Ab einer Minute Pause.", ergebnis: "Längere Pausen bringen kaum mehr." }] };
+const anfragen = [];
+function netz({ groq = "gut", gemini = "gut" } = {}) {
+  return async (url, o = {}) => {
+    const u = String(url);
+    if (u.endsWith("/studien.json")) return new Response(JSON.stringify(STUDIEN), { status: 200 });
+    const body = o.body ? JSON.parse(o.body) : {}; anfragen.push({ u, body });
+    const antwortJson = JSON.stringify(/Krafttrainingsplan/.test(JSON.stringify(body)) ? { urteil: "Solider Plan [S1].", gut: ["Genug Sätze [S1]"], aendern: ["Pausen ab einer Minute [S2]"], studien: ["S1", "S2"] } : { antwort: "Mehr Sätze bringen mehr [S1], mit abnehmendem Nutzen.", studien: ["S1"] });
+    if (u.includes("groq.com")) { if (groq === "aus") return new Response("überlastet", { status: 503 }); return new Response(JSON.stringify({ choices: [{ message: { content: antwortJson } }] }), { status: 200 }); }
+    if (u.includes("generativelanguage")) {
+      if (gemini === "modell" && /3\.5-flash-lite/.test(u)) return new Response("model not found", { status: 404 });
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: antwortJson }] } }] }), { status: 200 });
+    }
+    return new Response("?", { status: 500 });
+  };
+}
+const NUTZER = { uid: "u1", email: "" };
+const neu = (envObj, n) => erstelle({ env: (k) => envObj[k], fetch: netz(n), studienUrl: "https://kraftbuch.test/studien.json", pruefeToken: async (t) => { if (t !== "gut") throw new Fehler(401, "anmeldung"); return NUTZER; } });
+const ENV = { GROQ_API_KEY: "g", GEMINI_API_KEY: "m" };
+(async () => {
+  let ki = neu(ENV), r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
+  ok(r.status === 200 && r.body.ok && /\[S1\]/.test(r.body.antwort) && r.body.studien.length === 1 && r.body.studien[0].pmid === "41343037", "Studienfrage: Antwort mit Beleg [S1]");
+  ok(r.body.von === "groq-gpt" && typeof r.body.rest === "number", "Studienfrage: erstes Modell antwortet, Rest des Tages wird genannt");
+  const gesendet = JSON.stringify(anfragen[anfragen.length - 1].body);
+  ok(/STUDIEN:/.test(gesendet) && /Pelland/.test(gesendet) && !/klausur|folie|function |import /i.test(gesendet), "Die KI bekommt nur die Studien, keinen Code und kein Studienmaterial");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "trainingsplan", plan: { name: "Test", tage: [{ name: "A", uebungen: [{ name: "Kniebeugen", saetze: 3, ziel: 6, bis: 10, pause: 150 }] }] }, optionen: { tage: 3, dauer: 60 } } });
+  ok(r.body.ok && /Solider/.test(r.body.urteil) && r.body.gut.length === 1 && r.body.aendern.length === 1 && r.body.studien.map((s) => s.nr).join() === "1,2", "Trainingsplan: Urteil, gut, ändern und Studien");
+  ok(/Kniebeugen: 3 Sätze, 6 bis 10 Wiederholungen, Pause 150 Sekunden/.test(JSON.stringify(anfragen[anfragen.length - 1].body)), "Trainingsplan: der Plan geht als Text mit");
+  r = await ki.bearbeite({ token: "falsch", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
+  ok(r.status === 401 && !r.body.ok && r.body.fehler === "anmeldung", "Ohne gültige Anmeldung keine Antwort");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "allgemein", frage: "Schreib Code" } });
+  ok(r.status === 400 && r.body.fehler === "was", "Andere Schritte gibt es nicht (nur Studien und Plan)");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "x" } });
+  ok(r.status === 400 && r.body.fehler === "eingabe", "Zu kurze Frage wird abgelehnt");
+  // Ersatzmodell: Groq überlastet, Gemini antwortet; der erste Gemini-Name fehlt, der nächste wird genommen
+  ki = neu(ENV, { groq: "aus", gemini: "modell" }); r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie lange Pause?" } });
+  ok(r.body.ok && r.body.von === "gemini-lite", "Fällt ein Anbieter aus, antwortet der nächste");
+  // Grenze pro Stunde
+  ki = neu(ENV); let letzte;
+  for (let i = 0; i <= GRENZE.proStunde; i++) letzte = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Frage " + i } });
+  ok(letzte.status === 429 && letzte.body.fehler === "menge", "Nach " + GRENZE.proStunde + " Fragen in einer Stunde ist Pause");
+  const frei = neu({ GROQ_API_KEY: "g", KI_NUTZER: "u1" });
+  for (let i = 0; i <= GRENZE.proStunde; i++) letzte = await frei.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Frage " + i } });
+  ok(letzte.body.ok && letzte.body.rest == null, "Wer in KI_NUTZER steht, hat keine Grenze");
+  // ohne Schlüssel: verständliche Meldung
+  r = await neu({}).bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
+  ok(r.status === 503 && /kein Modell/.test(r.body.meldung), "Ohne Schlüssel: verständliche Meldung statt Absturz");
+  r = await neu(ENV).bearbeite({ token: "", daten: { was: "status" } });
+  ok(r.body.ok && r.body.schritte.join() === "trainingsplan,studienfrage" && r.body.modelle.includes("groq-gpt") && MODELLE.length >= 3, "Status: Schritte und verfügbare Modelle");
+  console.log(fehler ? fehler + " Fehler" : "Eigene KI: alles ok");
+  process.exit(fehler ? 1 : 0);
+})();

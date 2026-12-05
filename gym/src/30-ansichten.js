@@ -551,7 +551,7 @@ function viewStudien() {
     h("p", { class: "klein leise mitte" }, alle.length + " Übersichtsarbeiten. Zusammengefasst von einer kostenlosen KI, jede Zahl von einer zweiten KI gegen den Abstract geprüft. Im Zweifel gilt die Originalarbeit.")];
 }
 // Frag die Studien (ab 3.17, Fabian: „eine KI bei Studien, die man Sachen für sein Workout fragen kann, zum Beispiel was ist optimaler“).
-// Die KI-Zentrale antwortet nur mit den Studien des Kraftbuchs und nennt sie als [S1], [S2]. Die letzten Fragen gehen als Verlauf mit.
+// Die eigene KI des Kraftbuchs (ab 3.18, gym/ki/kern.mjs) antwortet nur mit den Studien des Kraftbuchs und nennt sie als [S1], [S2]. Die letzten Fragen gehen als Verlauf mit.
 S.kiFragen = [];
 async function studienFragen(frage) {
   frage = String(frage || "").trim(); if (!S.nutzer || frage.length < 3 || S.kiFrageLaeuft) return;

@@ -1,3 +1,8 @@
 # Kraftbuch: eigene Netlify-Seite. GitHub Actions baut, prüft und veröffentlicht (.github/workflows/gym.yml), Netlify baut nicht selbst.
 [build]
   publish = "website"
+
+# Eigene KI des Kraftbuchs (ab 3.18): netlify/functions/ki.mjs, Logik in ki/kern.mjs
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

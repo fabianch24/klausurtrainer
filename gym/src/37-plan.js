@@ -36,26 +36,109 @@ const TAGESARTEN = {
 const AUFTEILUNG = { 2: [["ga", 0], ["gb", 0]], 3: [["ga", 0], ["gb", 0], ["gc", 1]], 4: [["oa", 0], ["ua", 0], ["ob", 1], ["ub", 1]],
   5: [["push", 0], ["pull", 0], ["beine", 0], ["oa", 1], ["ua", 1]], 6: [["push", 0], ["pull", 0], ["beine", 0], ["push", 1], ["pull", 1], ["beine", 1]] };
 const PLAN_NAME = { 2: "Ganzkörper", 3: "Ganzkörper", 4: "Oberkörper und Unterkörper", 5: "Push, Pull, Beine, Oberkörper, Unterkörper", 6: "Push, Pull, Beine" };
+// Plan nach den Studien optimieren (ab 3.18, Fabian: „Planvorschläge sollen optimal sein, von den Studien her, keine Mängel“). Statt fester Listen
+// verteilt planErstellen Übungen und Sätze so, dass jeder Muskel möglichst den Richtwert an Sätzen pro Woche erreicht (RICHTWERT; mehr Sätze
+// bringen mehr, aber mit abnehmendem Nutzen: Pelland et al. 2026, Schoenfeld et al. 2017), kein Muskel darüber liegt (Baz-Valle et al. 2022),
+// die großen Muskeln zweimal pro Woche dran sind (Schoenfeld et al. 2016; bei gleichem Volumen ist die Häufigkeit frei: Schoenfeld et al. 2019),
+// Ziehen und Drücken ausgeglichen sind und jeder Tag in die gewählte Zeit passt (Satz etwa 45 Sekunden plus Pause, Pausen ab einer Minute
+// reichen für Muskelaufbau: Singer et al. 2024). Schritt für Schritt kommt der Satz oder die Übung dazu, die pro Minute die meisten Mängel behebt.
+// Die Tagesart bestimmt, welche Bewegungsmuster an einem Tag erlaubt sind; Grundübungen stehen vorn.
+const PLAN_MUSTER_VON = {
+  ga: Object.keys(MUSTER), gb: Object.keys(MUSTER), gc: Object.keys(MUSTER),
+  oa: ["druecken", "rudern", "ziehen", "schulter", "schraeg", "seitlich", "hinten", "bizeps", "trizeps", "bauch"],
+  ob: ["schraeg", "ziehen", "druecken", "rudern", "schulter", "seitlich", "hinten", "bizeps", "trizeps", "bauch"],
+  ua: ["kniebeuge", "huefte", "einbeinig", "beinbeuger", "beinstrecker", "waden", "bauch"],
+  ub: ["huefte", "kniebeuge", "einbeinig", "beinbeuger", "beinstrecker", "waden", "bauch"],
+  push: ["druecken", "schulter", "schraeg", "seitlich", "trizeps", "bauch"],
+  pull: ["ziehen", "rudern", "hinten", "bizeps", "bauch"],
+  beine: ["kniebeuge", "huefte", "einbeinig", "beinbeuger", "beinstrecker", "waden", "bauch"],
+};
+const GROSSE_MUSKELN = ["brust", "lat", "quad", "ham", "po"];
+function planMaengel(tage, nTage) { // Summe der Mängel, gewichtet; 0 wäre ein Plan ohne jede Schwäche bis zur Mitte der Richtwerte
+  const n = {}, tageJe = {};
+  for (const [k] of MUSKELN) { n[k] = 0; tageJe[k] = 0; }
+  for (const t of tage) { const da = new Set(); for (const x of t.uebungen) { const m = muskelnVon(x.u); for (const k of m.haupt) { n[k] += x.saetze; da.add(k); } for (const k of m.hilf) n[k] += x.saetze / 2; } for (const k of da) tageJe[k]++; }
+  let f = 0;
+  for (const [k] of MUSKELN) {
+    const [lo, hi] = RICHTWERT[k], mitte = (lo + hi) / 2, v = n[k];
+    f += 3 * Math.max(0, lo - v) + 0.6 * Math.max(0, mitte - Math.max(v, lo)) + 3 * Math.max(0, v - hi);
+  }
+  if (nTage >= 2) for (const k of GROSSE_MUSKELN) if (tageJe[k] < 2) f += 4;
+  const druck = n.brust + n.sv + n.trizeps, zug = n.lat + n.oben + n.sh + n.bizeps;
+  f += 1.5 * Math.max(0, druck * 0.8 - zug);
+  const wie = {}; for (const t of tage) for (const u of new Set(t.uebungen.map((x) => x.u))) wie[u] = (wie[u] || 0) + 1;
+  for (const u in wie) f += 1.5 * Math.max(0, wie[u] - 2); // dieselbe Übung höchstens zweimal pro Woche, sonst lieber eine Variante
+  return f;
+}
 function planErstellen(o) {
-  const nUeb = { 45: 4, 60: 5, 75: 6, 90: 7 }[o.dauer] || 5, studio = o.geraete !== "kurzhantel";
-  const tage = AUFTEILUNG[o.tage].map(([art, variante], ti) => {
-    const [basis, slots] = TAGESARTEN[art], genommen = new Set(), schon = {}, uebungen = [];
-    for (const slot of slots) {
-      if (uebungen.length >= nUeb) break;
-      const kand = MUSTER[slot][studio ? 0 : 1]; if (!kand.length) continue;
-      const k = (schon[slot] = (schon[slot] || 0) + 1) - 1; // gleiches Muster zweimal am Tag: die nächste Übung
-      const u = [...kand.slice((variante + k) % kand.length), ...kand].find((x) => !genommen.has(x));
-      if (!u) continue; genommen.add(u);
-      const grund = GRUNDUEBUNG.has(slot), erste = uebungen.length === 0;
-      const [ziel, bis] = o.ziel === "kraft" ? (erste ? [3, 5] : grund ? [5, 8] : [8, 12]) : o.ziel === "beides" ? (erste ? [5, 8] : grund ? [6, 10] : [10, 15]) : (erste ? [6, 10] : grund ? [8, 12] : [10, 15]);
-      const saetze = o.erfahrung === "neu" ? (grund ? 3 : 2) : (erste && o.dauer >= 75 ? 4 : 3);
-      const pause = erste ? (o.ziel === "kraft" ? 180 : 150) : grund ? 120 : 75;
-      uebungen.push({ u, saetze, ziel, bis, pause });
+  const studio = o.geraete !== "kurzhantel", budget = (o.dauer || 60) * 60, maxUeb = { 45: 6, 60: 7, 75: 9, 90: 10 }[o.dauer] || 7, maxSaetze = o.erfahrung === "neu" ? 3 : 4;
+  const arten = AUFTEILUNG[o.tage], genutzt = {}; // wie oft ein Muster schon an früheren Tagen vorkam: für Abwechslung die nächste Übung
+  const tage = arten.map(([art]) => ({ art, uebungen: [] }));
+  const pauseFuerSlot = (slot, erste) => (erste ? (o.ziel === "kraft" ? 180 : 150) : GRUNDUEBUNG.has(slot) ? 120 : 60); // Isolation: eine Minute reicht (Singer et al. 2024)
+  const sek = (t) => t.uebungen.reduce((a, x) => a + x.saetze * (45 + x.pause), 0);
+  // Übungen für ein Muster an diesem Tag, die abwechslungsreichste zuerst (an früheren Tagen schon genutzte rücken nach hinten)
+  const wahl = (ti, slot) => { const kand = MUSTER[slot][studio ? 0 : 1], var0 = arten[ti][1] + (genutzt[slot] || 0);
+    return [...new Set([...kand.slice(var0 % (kand.length || 1)), ...kand])].filter((u) => !tage[ti].uebungen.some((x) => x.u === u)); };
+  for (let runde = 0; runde < 400; runde++) {
+    const vorher = planMaengel(tage, o.tage); let best = null;
+    const probe = (ti, tun, kosten, abzug = 0) => { // tun() ändert, gibt rückgängig zurück; abzug: kleiner Malus für weniger Abwechslung
+      if (sek(tage[ti]) + kosten > budget) return;
+      const zurueck = tun(), nutzen = vorher - planMaengel(tage, o.tage) - abzug; zurueck();
+      const wert = nutzen / kosten * (1.3 - 0.6 * sek(tage[ti]) / budget); // leerere Tage leicht bevorzugt: Volumen gleichmäßig verteilt
+      if (nutzen > 1e-6 && (!best || wert > best.wert)) best = { wert, ti, tun };
+    };
+    tage.forEach((t, ti) => {
+      for (const x of t.uebungen) if (x.saetze < maxSaetze) probe(ti, () => { x.saetze++; return () => { x.saetze--; }; }, 45 + x.pause);
+      if (t.uebungen.length >= maxUeb) return;
+      for (const slot of PLAN_MUSTER_VON[t.art]) {
+        if (t.uebungen.some((x) => x.slot === slot) || (!t.uebungen.length && !GRUNDUEBUNG.has(slot))) continue;
+        wahl(ti, slot).forEach((u, i) => { const x = { u, slot, saetze: 2, pause: pauseFuerSlot(slot, false) };
+          probe(ti, () => { t.uebungen.push(x); return () => { t.uebungen.pop(); }; }, 2 * (45 + x.pause), i * 0.3); });
+      }
+    });
+    if (!best) break;
+    const vorZahl = tage[best.ti].uebungen.length; best.tun();
+    const t = tage[best.ti]; if (t.uebungen.length > vorZahl) genutzt[t.uebungen[t.uebungen.length - 1].slot] = (genutzt[t.uebungen[t.uebungen.length - 1].slot] || 0) + 1;
+  }
+  // Danach verbessern, was der schrittweise Aufbau nicht mehr erreicht: einen Satz von einer Übung zu einer anderen verschieben oder eine
+  // Übung durch ein anderes erlaubtes Muster ersetzen, solange das die Mängel senkt und jeder Tag in die Zeit passt.
+  for (let runde = 0; runde < 300; runde++) {
+    const vorher = planMaengel(tage, o.tage); let best = null;
+    const probe = (tun, abzug = 0) => { const zurueck = tun(), ok = tage.every((t) => sek(t) <= budget), nutzen = vorher - planMaengel(tage, o.tage) - abzug; zurueck(); if (ok && nutzen > 1e-6 && (!best || nutzen > best.nutzen)) best = { nutzen, tun }; };
+    const alle = tage.flatMap((t, ti) => t.uebungen.map((x) => ({ x, ti })));
+    for (const a of alle) for (const b of alle) if (a.x !== b.x && a.x.saetze > 2 && b.x.saetze < maxSaetze) probe(() => { a.x.saetze--; b.x.saetze++; return () => { a.x.saetze++; b.x.saetze--; }; });
+    for (const a of alle) for (const slot of PLAN_MUSTER_VON[tage[a.ti].art]) {
+      if (tage[a.ti].uebungen.some((y) => y.slot === slot && y !== a.x) || (tage[a.ti].uebungen[0] === a.x && !GRUNDUEBUNG.has(slot) && !tage[a.ti].uebungen.some((y) => y !== a.x && GRUNDUEBUNG.has(y.slot)))) continue;
+      wahl(a.ti, slot).forEach((u, i) => probe(() => { const alt = { u: a.x.u, slot: a.x.slot, pause: a.x.pause }; Object.assign(a.x, { u, slot, pause: pauseFuerSlot(slot, false) }); return () => Object.assign(a.x, alt); }, i * 0.3));
     }
+    if (!best) break;
+    best.tun();
+  }
+  // Jeder Tag hat mindestens drei Übungen: fehlt etwas, kommt die Übung dazu, die den Plan am wenigsten verschlechtert (mit zwei Sätzen)
+  tage.forEach((t, ti) => {
+    while (t.uebungen.length < 3) {
+      let best = null;
+      for (const slot of PLAN_MUSTER_VON[t.art]) {
+        if (t.uebungen.some((x) => x.slot === slot) || (!t.uebungen.length && !GRUNDUEBUNG.has(slot))) continue;
+        wahl(ti, slot).forEach((u, i) => { const x = { u, slot, saetze: 2, pause: pauseFuerSlot(slot, false) }; t.uebungen.push(x);
+          const f = planMaengel(tage, o.tage) + i * 0.3 + (sek(t) > budget ? 1e6 : 0); t.uebungen.pop(); if (!best || f < best.f) best = { f, x }; });
+      }
+      if (!best) break;
+      t.uebungen.push(best.x);
+    }
+  });
+  const aus = tage.map((t, ti) => {
+    const [art, variante] = arten[ti], [basis] = TAGESARTEN[art], reihe = PLAN_MUSTER_VON[art];
+    t.uebungen.sort((a, b) => (GRUNDUEBUNG.has(b.slot) - GRUNDUEBUNG.has(a.slot)) || (b.saetze - a.saetze) || (reihe.indexOf(a.slot) - reihe.indexOf(b.slot)));
+    const uebungen = t.uebungen.map((x, i) => {
+      const grund = GRUNDUEBUNG.has(x.slot), erste = i === 0;
+      const [ziel, bis] = o.ziel === "kraft" ? (erste ? [3, 5] : grund ? [5, 8] : [8, 12]) : o.ziel === "beides" ? (erste ? [5, 8] : grund ? [6, 10] : [10, 15]) : (erste ? [6, 10] : grund ? [8, 12] : [10, 15]);
+      return { u: x.u, saetze: x.saetze, ziel, bis, pause: pauseFuerSlot(x.slot, erste) };
+    });
     const name = o.tage === 6 ? basis + (variante ? " B" : " A") : o.tage === 5 && /^(oa|ua)$/.test(art) ? basis.replace(/ [AB]$/, "") : basis;
     return { name, farbe: (ti % 6) + 1, uebungen };
   });
-  return { name: PLAN_NAME[o.tage] + ", " + o.tage + " Tage", tage, optionen: { ...o } };
+  return { name: PLAN_NAME[o.tage] + ", " + o.tage + " Tage", tage: aus, optionen: { ...o } };
 }
 // Sätze pro Muskel und Woche, wenn jeder Plantag einmal pro Woche dran ist
 function planMuskeln(plan) {
@@ -111,11 +194,19 @@ function supersatzUmschalten(a, xi) { // gleiche Regel wie in der Vorlage: mit d
 function planSupersatz(ti, xi) { supersatzUmschalten(S.planEntwurf.plan.tage[ti].uebungen, xi); S.planEntwurf.geaendert = true; render(); }
 function planDazu(ti, ids) { const t = S.planEntwurf.plan.tage[ti]; for (const u of ids) t.uebungen.push({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null }); S.planEntwurf.geaendert = true; }
 // Rückmeldung zum Plan (ab 2.5, Fabian: „zu jedem Trainingsplan ein wissenschaftlich fundiertes Feedback“)
+const PLAN_MEHR = {}; // Zwischenspeicher: kleinste Änderung je Einstellung
 function planRueckmeldung(plan, o) {
   const aus = [], mus = planMuskeln(plan), tageJe = Object.fromEntries(MUSKELN.map(([k]) => [k, 0])), name = (k) => MUSKEL_NAME[k];
   for (const t of plan.tage) for (const k of new Set(t.uebungen.flatMap((x) => muskelnVon(x.u).haupt))) tageJe[k]++;
   const wenig = MUSKELN.filter(([k]) => mus[k] < RICHTWERT[k][0]).map(([k]) => name(k) + " (" + kgText(mus[k]) + ")"), viel = MUSKELN.filter(([k]) => mus[k] > RICHTWERT[k][1]).map(([k]) => name(k));
-  aus.push(wenig.length ? { ok: false, text: "Unter dem Richtwert pro Woche: " + wenig.join(", ") + ". Ein bis zwei Sätze mehr für diese Muskeln helfen, zum Beispiel über eine zusätzliche Übung.", quelle: "Schoenfeld, Ogborn & Krieger 2017" }
+  // Ab 3.18: Reicht die Zeit nicht für alle Richtwerte, nennt die Rückmeldung die kleinste Änderung, mit der der Vorschlag keine Lücke mehr hat
+  const reicht = (x) => { const p = planErstellen({ ...o, ...x }); return MUSKELN.every(([k]) => planMuskeln(p)[k] >= RICHTWERT[k][0]); };
+  const ck = JSON.stringify([o.tage, o.dauer, o.ziel, o.erfahrung, o.geraete]);
+  if (wenig.length && !(ck in PLAN_MEHR)) PLAN_MEHR[ck] = [{ dauer: o.dauer + 15 }, { tage: o.tage + 1 }, { dauer: o.dauer + 30 }, { tage: o.tage + 1, dauer: o.dauer + 15 }, { tage: o.tage + 2 }]
+    .find((x) => (x.tage || o.tage) <= 6 && (x.dauer || o.dauer) <= 90 && reicht(x)) || null;
+  const mehr = wenig.length ? PLAN_MEHR[ck] : null;
+  const mehrText = mehr ? " Mit " + (mehr.tage ? (mehr.tage) + " Tagen" : o.tage + " Tagen") + " zu je " + (mehr.dauer || o.dauer) + " Minuten erreicht der Vorschlag alle Richtwerte." : "";
+  aus.push(wenig.length ? { ok: false, text: "Unter dem Richtwert pro Woche: " + wenig.join(", ") + ". Ein bis zwei Sätze mehr für diese Muskeln helfen, zum Beispiel über eine zusätzliche Übung." + mehrText, quelle: "Schoenfeld, Ogborn & Krieger 2017" }
     : { ok: true, text: "Alle Muskeln erreichen den Richtwert an Sätzen pro Woche.", quelle: "Schoenfeld, Ogborn & Krieger 2017" });
   if (viel.length) aus.push({ ok: false, text: "Mehr als der Richtwert: " + viel.join(", ") + ". Zusätzliche Sätze bringen dort wenig und kosten Erholung.", quelle: "Baz-Valle et al. 2022" });
   const einmal = ["brust", "lat", "quad", "ham", "po"].filter((k) => mus[k] > 0 && tageJe[k] < 2);
@@ -192,10 +283,10 @@ function viewMeinPlan() {
     knopf("Neuen Plan erstellen", () => zeige("plan"), "mp-neu", "zweit breit")];
 }
 
-// KI-Rückmeldung zum Plan (ab 3.10, Fabians Wunsch „KI-Feedback für den Plan, wissenschaftlich fundiert“): Die KI-Zentrale des Klausurtrainers
-// (Schritt „trainingsplan“, netlify/functions/ki/kern.mjs) bewertet den Plan nur mit den Studien des Kraftbuchs und nennt sie mit [S…].
-// Braucht die Anmeldung (gleiches Firebase-Projekt). Ändert sich der Plan, gilt die alte Rückmeldung nicht mehr (Schlüssel aus den Plandaten).
-const KI_URL = "https://prufungstrainer.netlify.app/.netlify/functions/ki";
+// KI-Rückmeldung zum Plan (ab 3.10, Fabians Wunsch „KI-Feedback für den Plan, wissenschaftlich fundiert“): bewertet den Plan nur mit den Studien
+// des Kraftbuchs und nennt sie mit [S…]. Ab 3.18 die eigene KI des Kraftbuchs auf der eigenen Seite (gym/ki/kern.mjs, Funktion /.netlify/functions/ki),
+// nicht mehr die KI-Zentrale des Klausurtrainers. Braucht die Anmeldung. Ändert sich der Plan, gilt die alte Rückmeldung nicht mehr (Schlüssel aus den Plandaten).
+const KI_URL = location.origin + "/.netlify/functions/ki";
 S.kiPlan = null; // { key, laeuft, erg, fehler }
 function planFuerKi(name, tage, optionen) {
   const mus = planMuskeln({ tage: tage.map((t) => ({ uebungen: t.uebungen })) });

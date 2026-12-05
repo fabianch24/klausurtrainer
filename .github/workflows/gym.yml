@@ -96,6 +96,7 @@ jobs:
         if: github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1' || steps.namen.outputs.neu == '1'
         run: |
           node gym/tests/studien_test.mjs
+          node gym/tests/ki_test.mjs
           python3 gym/bauen.py
           node gym/tests/gym_test.js
       - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
@@ -108,7 +109,19 @@ jobs:
           if [ -z "$ID" ]; then for N in $NAMEN; do ID=$(curl -s -X POST -H "$AUTH" -H "content-type: application/json" -d "{\"name\":\"$N\"}" "$API/sites" | jq -r '.id // empty'); if [ -n "$ID" ]; then SEITE=$N; echo "Neue Seite angelegt: https://$N.netlify.app"; break; fi; done; fi
           test -n "$ID"
           echo "SEITE=$SEITE" >> "$GITHUB_ENV"
-          npx --yes netlify-cli@27.16.1 deploy --prod --dir website --site "$ID" --message "GitHub ${GITHUB_SHA::7}"
+          # Eigene KI des Kraftbuchs (ab 3.18): Schlüssel der kostenlosen Modelle als Umgebungsvariablen der Kraftbuch-Seite, aus den GitHub-Geheimnissen.
+          # Anlegen oder ersetzen; die Werte erscheinen nie im Protokoll. Wirksam mit der Veröffentlichung gleich danach.
+          KONTO=$(curl -sf -H "$AUTH" "$API/sites/$ID" | jq -r '.account_id // empty')
+          if [ -n "$KONTO" ]; then
+            for K in GROQ_API_KEY GEMINI_API_KEY CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+              W="${!K}"; [ -n "$W" ] || continue
+              EIN=$(jq -cn --arg k "$K" --arg w "$W" '{key: $k, values: [{value: $w, context: "all"}]}')
+              C=$(curl -s -o /dev/null -w "%{http_code}" -X PUT -H "$AUTH" -H "content-type: application/json" -d "$EIN" "$API/accounts/$KONTO/env/$K?site_id=$ID")
+              if [ "$C" != "200" ]; then C=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "$AUTH" -H "content-type: application/json" -d "[$EIN]" "$API/accounts/$KONTO/env?site_id=$ID"); fi
+              echo "KI-Schlüssel $K: $C"
+            done
+          else echo "::warning::Konto der Kraftbuch-Seite nicht gefunden, KI-Schlüssel nicht gesetzt"; fi
+          npx --yes netlify-cli@27.16.1 deploy --prod --dir website --functions netlify/functions --site "$ID" --message "GitHub ${GITHUB_SHA::7}"
       - name: Live prüfen
         if: env.NETLIFY_AUTH_TOKEN != '' && env.ENTWURF != 'true' && (github.event_name != 'schedule' || steps.speichern.outputs.neu == '1' || steps.uebersetzen.outputs.neu == '1' || steps.namen.outputs.neu == '1')
         run: |

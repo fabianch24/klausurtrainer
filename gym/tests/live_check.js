@@ -14,6 +14,9 @@ const BASIS = process.argv[2] || 'https://fabians-kraftbuch.netlify.app/', EIGEN
   const hole = (pfad) => p.evaluate(async (u) => { const r = await fetch(u, { cache: 'no-store' }); return { status: r.status, text: r.ok ? await r.text() : '' }; }, new URL(pfad, BASIS).href);
   const st = await hole('studien.json'); let d = null; try { d = JSON.parse(st.text); } catch (e) {}
   if (!d || !Array.isArray(d.eintraege)) fehler.push('studien.json fehlt oder ist kaputt'); else console.log('Studien live: ' + d.eintraege.length);
+  // Eigene KI (ab 3.18): Funktion antwortet und hat Schlüssel für mindestens ein Modell
+  const ki = await p.evaluate(async (u) => { try { const r = await fetch(u, { method: 'POST', body: JSON.stringify({ was: 'status' }) }); return await r.json(); } catch (e) { return null; } }, new URL('.netlify/functions/ki', BASIS).href);
+  if (!ki || !ki.ok) fehler.push('Eigene KI nicht erreichbar'); else if (!(ki.modelle || []).length) fehler.push('Eigene KI ohne Schlüssel'); else console.log('Eigene KI live: ' + ki.modelle.join(', '));
   const foto = await hole('abb/bankdruecken-k.webp'); if (foto.status !== 200) fehler.push('Übungsfotos fehlen (' + foto.status + ')');
   horchen = false;
   for (const pfad of ['LIESMICH.md', 'src/10-kern.js', 'bauen.py', 'tests/gym_test.js', 'netlify.toml', 'studien/quellen.json', 'werkzeug/studien.mjs']) {
