@@ -65,7 +65,7 @@ export function formular(html) {
 export const angemeldet = (html) => /Abmelden|Logout/.test(html) && !/HRZ-Passwort|name="dmzloginform|o_login_form/i.test(html);
 
 export async function anmelden(f, benutzer, passwort) {
-  let seite = await f("/olat/dmz/"), html = await seite.text(), r = seite, antwort = html, fm = null, felder = 0;
+  let seite = await f("/olat/dmz/"), html = await seite.text(), r = seite, antwort = html, fm = null, felder = 0, runden = 0;
   if (angemeldet(html)) return true;
   // OLAT zeigt nach dem ersten Absenden manchmal eine zweite Anmeldeseite („OLAT Anmeldung über LDAP“). Dann diese ausfüllen (höchstens 3 Formulare).
   for (let runde = 0; runde < 3; runde++) {
@@ -78,14 +78,16 @@ export async function anmelden(f, benutzer, passwort) {
     felder = fm.felder.length + (fm.knopf ? 1 : 0);
     r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
     antwort = html = await r.text(); seite = r;
-    if (angemeldet(html) || /falsch|ungültig|incorrect|invalid|gesperrt/i.test(text(html))) break;
+    runden = runde + 1;
+    // Fehlermeldung von OLAT (falsches Passwort): nicht noch einmal schicken, sonst droht eine Sperre
+    if (angemeldet(html) || /class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(html)) break;
   }
   const home = await (await f("/olat/home")).text();
   if (angemeldet(home)) return true;
   // Hinweis fürs Protokoll, ohne Zugang: Antwortcode, Pfad und die Meldung von OLAT (z. B. „Benutzername oder Passwort falsch“)
   const meldung = [...new Set(text(antwort).match(/[^.!?]{0,80}(Passwort|Benutzer|Login|ungültig|falsch|gesperrt|Cookie|Session|Sitzung|abgelaufen)[^.!?]{0,80}[.!?]?/gi) || [])]
     .filter((x) => !x.includes(benutzer) && !x.includes(passwort)).slice(0, 4).join(" | ");
-  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Felder " + felder + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
+  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Runden " + runden + " · Felder " + felder + " · Fehlerfeld: " + ((/class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>([^<]{0,120})/i.exec(antwort) || [])[2] || "-") + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
   return false;
 }
 const text = (html) => String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
