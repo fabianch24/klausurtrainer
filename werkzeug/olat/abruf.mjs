@@ -201,6 +201,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     const f = sitzung(); let ok = false;
     try { ok = await anmelden(f, process.env.OLAT_BENUTZER || "", process.env.OLAT_PASSWORT || ""); } catch (e) { console.log("[olat] " + e.message); }
     console.log("[olat] Anmeldung " + (ok ? "klappt." : "klappt nicht. " + (anmelden.hinweis || "")));
+    if (process.env.OLAT_DIAGNOSE) { // Schnittstelle (REST) mit demselben Zugang? Nur Antwortcodes
+      const basis = "Basic " + Buffer.from((process.env.OLAT_BENUTZER || "") + ":" + (process.env.OLAT_PASSWORT || "")).toString("base64");
+      for (const p of ["/olat/restapi/api/version", "/olat/restapi/users/me", "/olat/restapi/repo/courses/28928081926", "/olat/restapi/repo/entries/28928081926"]) {
+        try { const r = await fetch(OLAT + p, { headers: { authorization: basis, accept: "application/json" }, redirect: "manual" }); const t = await r.text(); console.log("[diagnose] REST " + p + " > " + r.status + " " + (r.headers.get("x-olat-token") ? "mit Token " : "") + t.replace(/\s+/g, " ").replace(/<[^>]+>/g, " ").slice(0, 120)); } catch (e) { console.log("[diagnose] REST " + p + " > " + e.message); }
+      }
+    }
     if (ok) await f("/olat/logout").catch(() => {});
     process.exit(ok ? 0 : 1);
   }
