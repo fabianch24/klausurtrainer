@@ -88,7 +88,7 @@ export async function anmelden(f, benutzer, passwort) {
   // Hinweis fürs Protokoll, ohne Zugang: Antwortcode, Pfad und die Meldung von OLAT (z. B. „Benutzername oder Passwort falsch“)
   const meldung = [...new Set(text(antwort).match(/[^.!?]{0,80}(Passwort|Benutzer|Login|ungültig|falsch|gesperrt|Cookie|Session|Sitzung|abgelaufen)[^.!?]{0,80}[.!?]?/gi) || [])]
     .filter((x) => !x.includes(benutzer) && !x.includes(passwort)).slice(0, 4).join(" | ");
-  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Gewählt: " + (fm ? JSON.stringify({ b: fm.benutzer, p: fm.passwort, k: fm.knopf && fm.knopf[0], f: fm.felder.map((x) => x[0]) }) : "-") + " · Roh: " + ((/<form\b[^>]*>[\s\S]*?<\/form>/gi.exec(antwort.slice(antwort.search(/type\s*=\s*["']password/i) - 3000)) || [""])[0].match(/<(input|button)\b[^>]*>/gi) || []).map((t) => t.replace(/value="[^"]*"/g, 'value="…"')).join(" ").slice(0, 900) + " · Weg: " + weg.join(" | ") + " · Runden " + runden + " · Felder " + felder + " · Fehlerfeld: " + ((/class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>([^<]{0,120})/i.exec(antwort) || [])[2] || "-") + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
+  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Weg: " + weg.join(" | ") + " · Runden " + runden + " · Felder " + felder + " · Fehlerfeld: " + ((/class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>([^<]{0,120})/i.exec(antwort) || [])[2] || "-") + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
   return false;
 }
 const text = (html) => String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
@@ -125,6 +125,10 @@ export async function lauf(K) {
   const standPfad = path.join(wurzel, "vorlesungen", "olat-stand.json");
   const stand = fs.existsSync(standPfad) ? JSON.parse(fs.readFileSync(standPfad, "utf8")) : { bekannt: {}, start: null };
   const vorher = JSON.stringify(stand);
+  // Nach einer abgelehnten Anmeldung 20 Stunden Pause (von Hand gestartete Läufe ausgenommen), damit falsche Zugangsdaten das HRZ-Konto nicht sperren
+  if (stand.abgelehnt && Date.now() - Date.parse(stand.abgelehnt) < 20 * 36e5 && env.GITHUB_EVENT_NAME !== "workflow_dispatch") {
+    log("[olat] Letzte Anmeldung wurde abgelehnt (" + stand.abgelehnt.slice(0, 16) + "), Pause bis 20 Stunden danach."); return { pause: true };
+  }
   const f = K.sitzung || sitzung();
   let ok;
   try { ok = await anmelden(f, env.OLAT_BENUTZER, env.OLAT_PASSWORT); }
@@ -134,10 +138,13 @@ export async function lauf(K) {
   if (!ok) {
     log("[olat] Anmeldung abgelehnt. Passwort geändert oder Konto gesperrt? " + (anmelden.hinweis || ""));
     try { await webApp(K, { was: "olat-meldung", text: "Der OLAT-Abruf auf GitHub konnte sich nicht anmelden. Wenn du dein HRZ-Passwort geändert hast, trag es auf GitHub neu ein: github.com/fabianch24/klausurtrainer › Settings › Secrets and variables › Actions › OLAT_PASSWORT." }); } catch (e) { /* Meldung ist nur ein Zusatz */ }
+    stand.abgelehnt = new Date().toISOString();
+    fs.writeFileSync(standPfad, JSON.stringify(stand, null, 1) + "\n"); ausgabe("zustand", "1");
     ausgabe("fehler", "anmeldung");
     return { abgemeldet: true };
   }
   log("[olat] Angemeldet.");
+  delete stand.abgelehnt;
   // Schon in Drive? (Dateiname im Fachordner oder im Eingang, z. B. vom Studium-Helfer in Chrome geladen)
   let inDrive = new Set();
   try { inDrive = new Set((await webApp(K, { was: "alle" })).dateien.map((d) => (d.pfad.split("/").find((t) => !/^(Claude|Eingang)$/.test(t)) || "") + "|" + d.name.toLowerCase())); }
