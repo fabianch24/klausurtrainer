@@ -14,6 +14,9 @@ const LOGIN = `<html><body>HRZ-Login <form id="id18" method="post" action="/olat
 const fm = formular(LOGIN);
 ok(fm && fm.benutzer.endsWith("fields:0:field:container:inputContainer:field") && fm.passwort.endsWith("fields:1:field:container:inputContainer:field") && fm.knopf[0] === "loginForm:form:fields:fields:2:field:btn" && fm.aktion.startsWith("/olat/login/"), "Anmeldeformular erkannt (Benutzer, Passwort, Knopf)");
 
+const KLASSISCH = `<form method="post" action="/olat/login/1%3A2%3A80%3A2%3A0%3Aofo_%3Afid/"><input type="hidden" name="dispatchuri" value=""><input type="hidden" name="dispatchevent" value=""><input type="text" name="o_fi81"><input type="password" name="o_fi82"><button type="button" name="o_fi83">Login</button><input type="submit" name="o_fi83" style="display:none"></form>`;
+const fk = formular(KLASSISCH);
+ok(fk && fk.benutzer === "o_fi81" && fk.passwort === "o_fi82" && fk.felder.find((x) => x[0] === "dispatchuri")[1] === "o_fi83" && fk.felder.find((x) => x[0] === "dispatchevent")[1] === "2", "Klassisches OpenOLAT-Formular: dispatchuri zeigt auf den Login-Knopf");
 const KURS = "28928081926", P = "/olat/auth/RepositoryEntry/" + KURS;
 const SEITEN = {
   [P]: String.raw`var t=[{"id":"id1","text":"<span>Einf&uuml;hrung Sprachwissenschaft<\/span>","parent":"#","li_attr":{"class":"node-st"}},{"id":"id555","text":"<span>Sitzung 9<\/span>","parent":"id1","li_attr":{"class":"node-bc"}}]`,

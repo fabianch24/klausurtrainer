@@ -56,6 +56,8 @@ export function formular(html) {
       else if (typ === "submit") { if (!knopf) knopf = [name, attr(t, "value") || ""]; }
       else if (typ === "hidden") felder.push([name, attr(t, "value") || ""]);
     }
+    // Klassische OpenOLAT-Formulare (o_fi…): Das Absenden setzt per JavaScript dispatchuri auf den Knopf und dispatchevent auf 2 (Klick)
+    if (knopf && felder.some(([k]) => k === "dispatchuri")) for (const x of felder) { if (x[0] === "dispatchuri") x[1] = knopf[0]; if (x[0] === "dispatchevent") x[1] = "2"; }
     if (benutzer && passwort) return { aktion: attr(kopf, "action") || "", benutzer, passwort, knopf, felder };
   }
   return null;
