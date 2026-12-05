@@ -63,22 +63,27 @@ export function formular(html) {
 export const angemeldet = (html) => /Abmelden|Logout/.test(html) && !/HRZ-Passwort|name="dmzloginform|o_login_form/i.test(html);
 
 export async function anmelden(f, benutzer, passwort) {
-  const start = await f("/olat/dmz/"), html = await start.text();
+  let seite = await f("/olat/dmz/"), html = await seite.text(), r = seite, antwort = html, fm = null, felder = 0;
   if (angemeldet(html)) return true;
-  const fm = formular(html);
-  if (!fm) throw new Error("Anmeldeformular nicht gefunden (OLAT geändert oder Wartung)");
-  const daten = new URLSearchParams();
-  for (const [k, v] of fm.felder) daten.append(k, v);
-  daten.append(fm.benutzer, benutzer); daten.append(fm.passwort, passwort);
-  if (fm.knopf) daten.append(fm.knopf[0], fm.knopf[1]);
-  const r = await f(new URL(fm.aktion || start.adresse, start.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: start.adresse } });
-  const antwort = await r.text();
+  // OLAT zeigt nach dem ersten Absenden manchmal eine zweite Anmeldeseite („OLAT Anmeldung über LDAP“). Dann diese ausfüllen (höchstens 3 Formulare).
+  for (let runde = 0; runde < 3; runde++) {
+    fm = formular(html);
+    if (!fm) { if (runde === 0) throw new Error("Anmeldeformular nicht gefunden (OLAT geändert oder Wartung)"); break; }
+    const daten = new URLSearchParams();
+    for (const [k, v] of fm.felder) daten.append(k, v);
+    daten.append(fm.benutzer, benutzer); daten.append(fm.passwort, passwort);
+    if (fm.knopf) daten.append(fm.knopf[0], fm.knopf[1]);
+    felder = fm.felder.length + (fm.knopf ? 1 : 0);
+    r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
+    antwort = html = await r.text(); seite = r;
+    if (angemeldet(html) || /falsch|ungültig|incorrect|invalid|gesperrt/i.test(text(html))) break;
+  }
   const home = await (await f("/olat/home")).text();
   if (angemeldet(home)) return true;
   // Hinweis fürs Protokoll, ohne Zugang: Antwortcode, Pfad und die Meldung von OLAT (z. B. „Benutzername oder Passwort falsch“)
   const meldung = [...new Set(text(antwort).match(/[^.!?]{0,80}(Passwort|Benutzer|Login|ungültig|falsch|gesperrt|Cookie|Session|Sitzung|abgelaufen)[^.!?]{0,80}[.!?]?/gi) || [])]
     .filter((x) => !x.includes(benutzer) && !x.includes(passwort)).slice(0, 4).join(" | ");
-  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Felder " + [...fm.felder.map((x) => x[0]), fm.knopf && fm.knopf[0]].filter(Boolean).length + " · " + (meldung || "keine Meldung");
+  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Felder " + felder + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
   return false;
 }
 const text = (html) => String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
