@@ -1,0 +1,503 @@
+{
+ "quelle": "7936d7f872f390e7",
+ "art": 2,
+ "folien": 63,
+ "erstellt": "2026-12-05",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Vorlesungsdaten",
+   "punkte": [
+    "V08: Halbschriftliches Rechnen im Modul L1M-G1-Teil A (WiSe 2026-27)",
+    "Dozentin: Prof'in Dr. Anna-Marietha Vogler, Datum: 30. November 2026"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Veranstaltungsüberblick WiSe 2026/27",
+   "punkte": [
+    "Übersicht der Vorlesungsthemen von V01 bis V15 mit Schwerpunkten **Arithmetik** sowie **Diagnose & Heterogenität** (Klausur am 22.02.2027)."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Überblick",
+   "punkte": [
+    "Themen: Rückblick Rechenstrategien (Multiplikation/Division), Verschiedene Rechenverfahren (**Kopfrechnen**, **Halbschriftliches Rechnen**), Notationsformen sowie Forschungsergebnisse."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Zum Einstieg: Erinnern Sie sich?",
+   "punkte": [
+    "Aufgabe zum Kopfrechnen mit Notieren des Rechenwegs (7·8, 19·8, 72:8, 84:4).",
+    "Reflexion über genutzte Rechenstrategie, zugrundeliegendes Rechengesetz und Vergleich mit Nachbarn."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Rückblick: Rechenstrategien bei der Multiplikation",
+   "punkte": [
+    "Strategien am Beispiel 3 · 8: **Nachbaraufgabe**, **Tauschaufgabe**, **Verdoppeln/Halbieren** eines Faktors und **Gegensinniges Verändern** beider Faktoren.",
+    "Formales gegensinniges Verändern: Multiplikation eines Faktors und Division des anderen mit derselben Zahl."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Rückblick: Rechenstrategien bei der Division",
+   "punkte": [
+    "Strategien bei 48:8: **Umkehraufgabe**, **Nachbaraufgabe**, **Verdoppeln/Halbieren** von Dividend/Divisor.",
+    "Anwendung des **Distributivgesetzes**: 48:8 = (40+8):8 = 40:8 + 8:8 = 6.",
+    "**Gleichsinniges Verändern** von Dividend und Divisor (**Konstanz des Quotienten**): 48:8 = 24:4 = 6."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Rückblick: Rechenstrategien bei der Division",
+   "punkte": [
+    "**Gleichsinniges Verändern** von **Dividenden** und **Divisor** (Konstanz des Quotienten) am Beispiel 48 : 8 = 24 : 4 = 6.",
+    "Beispiel: 6 Bonbons auf 3 Personen verteilt ergibt genauso viele pro Person wie 12 Bonbons auf 6 Personen (6 : 3 = 12 : 6 = 2)."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Rechengesetze als Rechenstrategien – sinnstiftend üben",
+   "punkte": [
+    "Rechengesetze werden in der Grundschule als Strategien gelernt; **Automatisieren** steht am Ende des Lernprozesses.",
+    "Fokus zu Beginn: material- und anschauungsgestütztes Verstehen sowie sinnstiftendes Üben zum Aufbau von Grundvorstellungen (z. B. Multi-Packs)."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf verschiedene Rechenverfahren mit Zitat von Roth zum Verhängnis des raschen Erfahrens der einzigen glatten Antwort."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 12,
+   "titel": "Übung: Kopfrechnen",
+   "punkte": [
+    "Aufgaben im Kopf lösen und Vorgehensweise/Schritte bewusst machen: 247 + 399, 437 − 217, 101 ⋅ 99, 354 ∶ 6."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Verschiedene Rechenverfahren",
+   "punkte": [
+    "**Kopfrechnen**: Lösen ohne Notieren von Zwischenschritten.",
+    "**Halbschriftliches Rechnen** („gestütztes Kopfrechnen“): Zwischenschritte oder Teilergebnisse notieren.",
+    "**Schriftliches Rechnen**: ziffernweises Ermitteln nach Konventionen im Stellenwertsystem.",
+    "**Nutzung des Taschenrechners**: Rechengerät gibt Lösung wieder."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Kopfrechnen",
+   "punkte": [
+    "Verankert in den Bildungsstandards (KMK 2022) im Bereich „Zahl und Operation“.",
+    "Funktionen: flexibles/schnelles Rechnen, Entlastung des Arbeitsgedächtnisses, Ergebnisabschätzung, Plausibilitätsprüfung und Entwicklung des **Zahlenblicks**."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Grundlagen für das Kopfrechnen",
+   "punkte": [
+    "Kein reines Auswendiglernen; zentral ist das Durchdringen mathematischer Muster und Ableiten aus bekannten Aufgaben.",
+    "Ziel: Entwicklung von nicht-zählenden Rechenstrategien (Beispiel: 1mal1-Tafel)."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Kopfrechnen und halbschriftliches Rechnen",
+   "punkte": [
+    "Halbschriftliches Rechnen ist **gestütztes Kopfrechnen** mit freien Notationsformen und Rechenwegen.",
+    "Fließender Übergang zum Kopfrechnen; beide nutzen dieselben Strategien des **Zahlenrechnens** (vs. Ziffernrechnen)."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Halbschriftliches Rechnen",
+   "punkte": [
+    "Ziel ist geschicktes und strategisches Vorgehen (**halbschriftliche Rechenstrategien**) statt fester Algorithmen.",
+    "**Hauptstrategien** basieren auf spontanen Kinder-Vorgehensweisen und innermathematischen Gesetzmäßigkeiten.",
+    "Dient als Vorkurs zur Algebra und bietet zukunftsfähige Strategien."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Halbschriftliches Rechnen (KIRA)",
+   "punkte": [
+    "Kernmerkmal: Zerlegen von Aufgaben in leichtere Teilaufgaben.",
+    "3 Charakteristika: nicht verbindlich vorgegebene Rechenwege, frei wählbare Notationsweise als Merkhilfe, Effektivität abhängig von der Aufgabe (Ziel: **flexibles Rechnen**)."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 22,
+   "titel": "Halbschriftliches Rechnen in Schulbüchern",
+   "punkte": [
+    "Beispiele für Darstellungen des halbschriftlichen Rechnens in Schulbüchern nach Helmerich & Lengnink (2013)."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Notationsformen beim halbschriftlichen Rechnen",
+   "punkte": [
+    "Formen: **Gleichungsschreibweise**, **Rechenstrich / leerer Zahlenstrahl**, **Pfeildarstellung**.",
+    "Vor-/Nachteile am Bsp. 613-475: Gleichungsschreibweise universell nutzbar, aber hoher Schreibaufwand."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Addition & Subtraktion: Strategienübersicht",
+   "punkte": [
+    "Strategien: **Schrittweises Rechnen**, **Stellenweises Rechnen / Stellenwerte extra**, Mischformen, **Ergänzen** (nur Subtraktion) und **Ableiten** (**Vereinfachen**, **Hilfsaufgabe**)."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 28,
+   "titel": "Addition & Subtraktion: Schrittweises Rechnen",
+   "punkte": [
+    "Zerlegung einer Zahl (bei Subtraktion meist Subtrahend) in mehrere Teilschritte."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 30,
+   "titel": "Addition & Subtraktion: Stellenweises Rechnen",
+   "punkte": [
+    "Beide Zahlen werden gemäß Dezimaldarstellung zerlegt; Stellenwerte werden jeweils extra verrechnet.",
+    "Hinweis: Der Rechenstrich ist für stellenweises Vorgehen nicht geeignet."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Addition & Subtraktion: Mischformen",
+   "punkte": [
+    "**Mischformen**: Kombination aus stellenweise und schrittweise rechnen",
+    "Wird bei Kindern sehr häufig angewendet"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Addition & Subtraktion: Ergänzen",
+   "punkte": [
+    "**Ergänzen** wird nur bei Subtraktion angewendet",
+    "Vom Subtrahenden wird schrittweise zum Minuenden ergänzt",
+    "Kann als Sonderfall des schrittweisen Rechnens verstanden werden",
+    "Bietet sich an, wenn Minuend und Subtrahend nah beieinander liegen"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Addition & Subtraktion: Ableiten",
+   "punkte": [
+    "**Ableiten**: Oberbegriff für Rechenstrategien, die operative Beziehungen nutzen",
+    "**Vereinfachen**: Lösung durch Veränderung der Zahlen bei gleichem Ergebnis (einschrittig)",
+    "**Hilfsaufgabe**: Lösung durch Aufstellen einer ähnlichen (einfacheren) Aufgabe mit anschließender Korrektur (mehrschrittig)"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Vereinfachen oder Hilfsaufgabe? – Die Prüffrage",
+   "punkte": [
+    "Prüffrage: Muss ich am Ende vom Ergebnis noch etwas zurückrechnen?",
+    "**Vereinfachen**: NEIN, gleichwertige leichtere Aufgabe ersetzt ursprüngliche Aufgabe (ein Schritt)",
+    "**Hilfsaufgabe**: JA, Ergebnis einer ähnlichen leichten Aufgabe muss korrigiert werden (mehrere Schritte)",
+    "**Verdoppeln/Halbieren** kommt in beiden Kategorien vor"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Ableiten → Vereinfachen",
+   "punkte": [
+    "Drei Strategien unter **Vereinfachen**: Konstanz der Summe/Differenz nutzen, Verdoppeln/Halbieren, Tauschaufgabe",
+    "Merkmal: Gleichwertige Aufgabe, Ergebnis bleibt gleich, kein Zurückrechnen erforderlich"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 37,
+   "titel": "Konstanz der Summe / Differenz nutzen",
+   "punkte": [
+    "Minuend und Subtrahend werden gleichsinnig verändert (gleicher Wert addiert/subtrahiert)",
+    "Für Addition gilt **Konstanz der Summe** (gegensinniges Verändern)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Verdoppeln / Halbieren und Tauschaufgabe",
+   "punkte": [
+    "**Verdoppeln / Halbieren**: Änderung der Operation, gleiches Ergebnis, nichts zurückrechnen",
+    "**Tauschaufgabe**: Nur bei Addition und Multiplikation (**Kommutativgesetz**)"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Ableiten → Hilfsaufgabe",
+   "punkte": [
+    "Fünf Strategien unter **Hilfsaufgabe**: Auf-/Abrunden, Nachbaraufgabe, Analogieaufgabe, Verdoppeln/Halbieren, Fastverdoppeln/-halbieren",
+    "Merkmal: Erst leichtere Aufgabe lösen, dann Ergebnis zurückrechnen (korrigieren)"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Auf-/Abrunden und Nachbaraufgabe",
+   "punkte": [
+    "**Auf-/Abrunden** vom Minuenden oder Subtrahenden auf den nächsten Zehner",
+    "**Nachbaraufgabe**: Veränderung des Minuenden oder Subtrahenden um +/-1"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Analogieaufgabe und Verdoppeln/Halbieren",
+   "punkte": [
+    "**Analogieaufgabe**: Rückschluss ausgehend von einer ähnlichen Aufgabe",
+    "**Verdoppeln / Halbieren**: Minuend/Subtrahend werden verdoppelt/halbiert, danach wird zurückgerechnet"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Fastverdoppeln/-halbieren",
+   "punkte": [
+    "**Fastverdoppeln / -halbieren**: Minuend und Subtrahend werden fast verdoppelt oder halbiert"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Überblick",
+   "punkte": [
+    "Themen: Rechenstrategien bei Multiplikation und Division, Notationsformen und Forschungsergebnisse"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Multiplikation: Schrittweise",
+   "punkte": [
+    "**Schrittweise**: Ein Faktor wird zerlegt (additiv, multiplikativ)",
+    "Bei einstelligem Multiplikator auch als stellweises Rechnen auffassbar"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Multiplikation: Stellenweise",
+   "punkte": [
+    "**Stellenweise**: Beide Faktoren werden stellenweise zerlegt",
+    "Führt wegen des **Distributivgesetzes** zu vielen Teilprodukten",
+    "Notation im **Malkreuz** bietet sich an, um kein Teilprodukt zu vergessen"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Multiplikation: Ableiten",
+   "punkte": [
+    "**Ableiten**: Nutzt operative Beziehungen",
+    "**Vereinfachen**: Lösung in einem Schritt durch Zahlenveränderung (kein Zurückrechnen)",
+    "**Hilfsaufgabe**: Mehrschrittige Lösung über ähnliche Aufgabe mit anschließender Korrektur"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Multiplikation: Ableiten → Vereinfachen",
+   "punkte": [
+    "Multiplikation des einen Faktors mit einer Zahl und Division des anderen Faktors durch dieselbe Zahl"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Multiplikation: Ableiten → Hilfsaufgabe",
+   "punkte": [
+    "**Verdoppeln / Halbieren**: Multiplikation/Division eines Faktors mit 2, danach zurückrechnen",
+    "**Sonstige Hilfsaufgabe**: Additive, subtraktive oder multiplikative Veränderung eines Faktors"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Überblick",
+   "punkte": [
+    "Themenübersicht zum halbschriftlichen Rechnen, Notationsformen und Forschungsergebnissen"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Division: Schrittweise",
+   "punkte": [
+    "**Schrittweise**: Zerlegung des Dividenden in geeignete Vielfache des Divisors"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Division: Ableiten",
+   "punkte": [
+    "**Vereinfachen**: Dividend und Divisor durch gleiche Zahl teilen oder multiplizieren",
+    "**Hilfsaufgabe**: Unterteilt in **Nachbaraufgabe** und **Analogieaufgabe**"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Vor-/Nachteile der Notationsformen",
+   "punkte": [
+    "**Gleichungsschreibweise**: Vorteil für alle Rechenarten; Nachteil hoher Schreibaufwand und fern der Denkwege",
+    "**Rechenstrich / leerer Zahlenstrahl**: Plastische Darstellung, nahe an Denkwegen; Nachteil nur schrittweises Rechnen darstellbar"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Forschungsergebnisse (Selter, 2000)",
+   "punkte": [
+    "Erfolg Kl. 3 (Selter, 2000): Kopfrechnen (78% Add / 62% Sub), Halbschriftlich (78% / 36%), Schriftlich (89% / 71%)",
+    "Beobachtete Strategien: Schrittweise und stellenweise bei Addition/Subtraktion, schrittweise bei Mult/Div",
+    "Ableiten wird bei allen vier Grundrechenarten kaum beobachtet"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Wahl der Rechenmethode (Selter, 2000)",
+   "punkte": [
+    "Bei 701 − 698 rechnet die Mehrheit nach Einführung der schriftlichen Verfahren schriftlich",
+    "Keines von 27 Kindern nutzte vorab das Ergänzen",
+    "Ergänzen und Hilfsaufgabe müssen gezielt im Unterricht thematisiert werden"
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 58,
+   "titel": "Aufgaben lösen am Rechenstrich (Sundermann & Selter, 1995)",
+   "punkte": [
+    "Studie in einer 3. Klasse im Zahlenraum bis 1000 im Kontext Kino-Center",
+    "Kinder nutzten eigene Wege am **Rechenstrich** (Rechentagebücher, Rechenkonferenzen)",
+    "Eigenes Rechnen erfordert auch den Erwerb effizienterer Vorgehensweisen"
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Umsetzung im Unterricht (Sundermann & Selter, 1995)",
+   "punkte": [
+    "Elegantere Wege explizit thematisieren, aber Schüler nicht zur Nutzung verpflichten",
+    "Reflexion über Vor- und Nachteile von Rechenstrategien; Offenheit heißt nicht Beliebigkeit",
+    "Anregung effizienter Wege durch „Rechne wie…“-Aufgaben"
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Stärken des halbschriftlichen Rechnens",
+   "punkte": [
+    "Ermöglicht individuelle und flexible Wege",
+    "Wahrnehmung von Zahlen als Ganzes fördert Zahl- und Größenvorstellungen",
+    "Beitrag zu prozessbezogenen mathematischen Kompetenzen und Differenzierung",
+    "Verständnisbasierte Vorbereitung auf schriftliche Rechenverfahren"
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Schwächen des halbschriftlichen Rechnens",
+   "punkte": [
+    "Hohe Anforderungen an Lehrkräfte durch Heterogenität; Orientierungsbedarf durch normierte Verfahren.",
+    "Ggf. zu herausfordernd für leistungsschwächere Schüler*innen; kaum Strategiewechsel oder Schulbuchunterstützung.",
+    "Gefahr sich verfestigender Fehlvorstellungen sowie hoher Schreib- und Zeitaufwand.",
+    "Bedeutungsverlust nach Einführung schriftlicher Verfahren, die höhere Erfolgsquoten aufweisen."
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Take Home Message & Konsequenzen für den Unterricht",
+   "punkte": [
+    "Kopf- und **halbschriftliches Rechnen** betonen Zahlenrechnen (nicht Ziffern) und verständnisbasiertes Operieren.",
+    "Drei Hauptstrategien: **Schrittweise Rechnen**, **Stellenweise Rechnen** und **Ableiten**.",
+    "Halbschriftliche Strategien unbedingt thematisieren; für Schwächere reicht evtl. ein gemeinsamer Weg mit gründlicher Voraussetzungs- und Fehlersuche.",
+    "Nach schriftlichen Verfahren weiterhin halbschriftliche Strategien nutzen, um Zahlenverständnis zu erhalten."
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturangaben u. a. zu Sundermann & Selter, Helmerich & Lengnink, Wittmann & Müller sowie DZLM-Materialien."
+   ]
+  }
+ ]
+}

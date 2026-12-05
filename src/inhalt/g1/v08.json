@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "nr": 8,
+  "titel": "Halbschriftliches Rechnen",
+  "datum": "2026-11-30",
+  "datei": "Eingang/G1 Arithmetik/G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf",
+  "folien": 63,
+  "erstellt": "2026-12-05",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Hauptstrategien des halbschriftlichen Rechnens\nBeim **halbschriftlichen Rechnen** (auch gestütztes Kopfrechnen genannt) werden Zwischenschritte oder Teilergebnisse notiert (F13, F18). Es unterscheidet sich vom schriftlichen Rechnen dadurch, dass mit Zahlen (Zahlenrechnen) statt stellenweise mit Ziffern (Ziffernrechnen) operiert wird (F18). Die Rechenwege und Notationsformen sind nicht strikt vorgegeben (F18, F20).\n\nEs lassen sich drei Hauptstrategien unterscheiden (F26, F62):\n- **Schrittweises Rechnen**: Zerlegung einer Zahl (z. B. des Subtrahenden oder eines Faktors) in Teilschritte (F27, F44, F50).\n- **Stellenweises Rechnen**: Beide Zahlen werden gemäß ihrer Dezimaldarstellung zerlegt und die Stellenwerte extra verrechnet (F29, F45).\n- **Ableiten**: Nutzung operativer Beziehungen (F33, F46). Unterteilt sich in:\n  - **Vereinfachen**: Ersetzen durch eine gleichwertige Aufgabe; es muss am Ende *nichts* zurückgerechnet werden (F33, F34).\n  - **Hilfsaufgabe**: Lösen einer ähnlichen, leichteren Aufgabe; das Ergebnis muss anschließend *zurückgerechnet* (korrigiert) werden (F33, F34).\n\n:::baum Hauptstrategien beim halbschriftlichen Rechnen (F26, F33)\nHalbschriftliches Rechnen\n  Schrittweises Rechnen :: Zerlegung einer Zahl in Teilschritte\n  Stellenweises Rechnen :: Zerlegung aller Zahlen nach Stellenwerten\n  Ableiten :: Nutzung operativer Beziehungen\n    Vereinfachen :: Gleichwertige Ersatzaufgabe (kein Zurückrechnen)\n    Hilfsaufgabe :: Ähnliche Ersatzaufgabe (Ergebnis zurückrechnen)\n:::\n\n### Notationsformen und deren Vor- und Nachteile\nFür die Notation stehen verschiedene Formen zur Verfügung, die unterschiedliche Eigenschaften aufweisen (F24, F53):\n\n:::matrix\nNotationsform | Vorteile | Nachteile\n**Gleichungsschreibweise** | Für alle Rechenoperationen und Hauptstrategien nutzbar (F24, F53) | Hoher Schreibaufwand; oft fern der tatsächlichen Denkwege der Kinder (F24, F53)\n**Rechenstrich / leerer Zahlenstrahl** | Lösungswege plastisch darstellbar; wenige Notizen; ähnelt Denkwegen (F53) | Nur für schrittweises Rechnen; stellenweises Rechnen nicht darstellbar (F30, F53)\n:::\n\n### Empirische Befunde (Studie von Selter, 2000)\nEmpirische Untersuchungen von Selter (2000) zeigen deutliche Verhaltensmuster bei Grundschulkindern (F55, F56):\n- Bei **Addition und Subtraktion** nutzen Kinder überwiegend schrittweises und vor allem stellenweises Rechnen; **Ableiten** wird kaum beobachtet (F55).\n- Bei der Aufgabe $701 - 698$ rechnete im Februar der 3. Klasse die Mehrheit im Kopf ($52{,}9\\%$) oder halbschriftlich ($35{,}2\\%$). Nach der Einführung schriftlicher Rechenverfahren (Juni Kl. 3 / Oktober Kl. 4) wählte die Mehrheit ($61{,}9\\%$ bzw. $53{,}4\\%$) das schriftliche Verfahren, obwohl die Aufgabe leicht im Kopf lösbar gewesen wäre (F56).\n- Keines der interviewten Kinder nutzte spontan die Strategie des **Ergänzens** bei $701 - 698$ (F56).\n\n:::zeit Entwicklung der Verfahrenswahl bei 701 - 698 (F56)\n02.2026 :: 52,9% Kopfrechnen / 35,2% Halbschriftlich / 6,5% Schriftlich\n06.2026 :: 29,1% Kopfrechnen / 6,0% Halbschriftlich / 61,9% Schriftlich\n10.2026 :: 33,1% Kopfrechnen / 8,6% Halbschriftlich / 53,4% Schriftlich\n:::",
+ "karten": [
+  {
+   "id": "g1-v8-k01",
+   "vl": 8,
+   "vorne": "Was versteht man unter halbschriftlichem Rechnen?",
+   "hinten": "Gestütztes Kopfrechnen mit Notation von Zwischenschritten, Teilergebnissen oder Rechenwegen.",
+   "folie": 13,
+   "paar": [
+    "Halbschriftliches Rechnen",
+    "Gestütztes Kopfrechnen mit Notation von Teilergebnissen"
+   ]
+  },
+  {
+   "id": "g1-v8-k02",
+   "vl": 8,
+   "vorne": "Worin unterscheidet sich Zahlenrechnen vom Ziffernrechnen?",
+   "hinten": "Zahlenrechnen operiert mit Zahlen als Ganzes, Ziffernrechnen ziffernweise nach festen Konventionen.",
+   "folie": 18,
+   "paar": [
+    "Zahlenrechnen vs. Ziffernrechnen",
+    "Operieren mit Ganzen Zahlen vs. ziffernweises Abarbeiten"
+   ]
+  },
+  {
+   "id": "g1-v8-k03",
+   "vl": 8,
+   "vorne": "Was ist das zentrale Kennzeichen des halbschriftlichen Rechnens laut KIRA?",
+   "hinten": "Das Zerlegen von Aufgaben in leichtere Teilaufgaben und Notieren einzelner Schritte.",
+   "folie": 20,
+   "paar": [
+    "Zentrales Kennzeichen",
+    "Zerlegen von Aufgaben in leichtere Teilaufgaben"
+   ]
+  },
+  {
+   "id": "g1-v8-k04",
+   "vl": 8,
+   "vorne": "Was zeichnet die Strategie des schrittweisen Rechnens aus?",
+   "hinten": "Die Zerlegung einer Zahl (bei Subtraktion meist des Subtrahenden) in Teilschritte.",
+   "folie": 27,
+   "paar": [
+    "Schrittweises Rechnen",
+    "Zerlegung einer Zahl in aufeinanderfolgende Teilschritte"
+   ]
+  },
+  {
+   "id": "g1-v8-k05",
+   "vl": 8,
+   "vorne": "Was bezeichnet stellenweises Rechnen bei der Addition und Subtraktion?",
+   "hinten": "Beide Zahlen werden gemäß ihrer Dezimaldarstellung zerlegt und die Stellenwerte extra verrechnet.",
+   "folie": 29,
+   "paar": [
+    "Stellenweises Rechnen",
+    "Zerlegung beider Zahlen nach Dezimalstellen und getrenntes Verrechnen"
+   ]
+  },
+  {
+   "id": "g1-v8-k06",
+   "vl": 8,
+   "vorne": "Wann bietet sich die Strategie Ergänzen bei der Subtraktion besonders an?",
+   "hinten": "Wenn Minuend und Subtrahend nah beieinander liegen.",
+   "folie": 32,
+   "paar": [
+    "Ergänzen",
+    "Schrittweises Ergänzen vom Subtrahenden zum Minuenden"
+   ]
+  },
+  {
+   "id": "g1-v8-k07",
+   "vl": 8,
+   "vorne": "Wie ist der Begriff Ableiten im Kontext halbschriftlicher Rechenstrategien definiert?",
+   "hinten": "Oberbegriff für Rechenstrategien, die operative Beziehungen und Rechengesetze nutzen.",
+   "folie": 33
+  },
+  {
+   "id": "g1-v8-k08",
+   "vl": 8,
+   "vorne": "Was unterscheidet Vereinfachen von einer Hilfsaufgabe?",
+   "hinten": "Beim Vereinfachen muss am Ende nichts zurückgerechnet werden, bei der Hilfsaufgabe schon.",
+   "folie": 34
+  },
+  {
+   "id": "g1-v8-k09",
+   "vl": 8,
+   "vorne": "Welche didaktische Prüffrage hilft bei der Unterscheidung von Vereinfachen und Hilfsaufgabe?",
+   "hinten": "Muss ich am Ende vom Ergebnis noch etwas zurückrechnen?",
+   "folie": 34
+  },
+  {
+   "id": "g1-v8-k10",
+   "vl": 8,
+   "vorne": "Welche Notationsform eignet sich nicht für stellenweises Vorgehen?",
+   "hinten": "Der Rechenstrich beziehungsweise leere Zahlenstrahl.",
+   "folie": 30
+  },
+  {
+   "id": "g1-v8-k11",
+   "vl": 8,
+   "vorne": "Welche Notation bietet sich bei der stellenweisen Multiplikation an?",
+   "hinten": "Das Malkreuz, um kein Teilprodukt zu vergessen.",
+   "folie": 45
+  },
+  {
+   "id": "g1-v8-k12",
+   "vl": 8,
+   "vorne": "Welcher Hauptnachteil kennzeichnet die Gleichungsschreibweise?",
+   "hinten": "Ein hoher Schreibaufwand und eine oft große Distanz zu den Denkwegen der Kinder.",
+   "folie": 53
+  },
+  {
+   "id": "g1-v8-k13",
+   "vl": 8,
+   "vorne": "Welche Erfolgsquote erzielte das halbschriftliche Rechnen bei der Subtraktion in Selters Studie (2000)?",
+   "hinten": "36 % Erfolgsquote.",
+   "folie": 55
+  },
+  {
+   "id": "g1-v8-k14",
+   "vl": 8,
+   "vorne": "Wie veränderte sich die Verfahrenswahl bei 701 - 698 nach Einführung schriftlicher Verfahren in Selters Studie (2000)?",
+   "hinten": "Die Mehrheit der Kinder rechnete schriftlich, obwohl die Aufgabe leicht im Kopf lösbar war.",
+   "folie": 56
+  },
+  {
+   "id": "g1-v8-k15",
+   "vl": 8,
+   "vorne": "Welche drei Hauptstrategien gibt es laut Vorlesung bei allen Grundrechenarten?",
+   "hinten": "Schrittweise Rechnen, Stellenweise Rechnen und Ableiten.",
+   "folie": 62
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v8-f01",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Ein Kind rechnet die Aufgabe $534 - 198$ auf folgendem Weg: $534 - 200 = 334$ $334 + 2 = 336$ Welche Strategie liegt hier vor und warum?",
+   "antworten": [
+    "Hilfsaufgabe, da zuerst eine einfachere Aufgabe ($534 - 200$) gelöst und am Ende der Ausgleich ($+ 2$) zurückgerechnet wurde.",
+    "Vereinfachen, da die Zahl 198 auf 200 gerundet wurde und die Aufgabe somit in einem Schritt gelöst ist.",
+    "Stellenweises Rechnen, da die Hunderter- und Einerstellen getrennt voneinander verrechnet wurden.",
+    "Ergänzen, da vom Subtrahenden 198 schrittweise bis zum Minuenden 534 hochgezählt wurde."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei einer Hilfsaufgabe wird eine leichtere Aufgabe gelöst und das Ergebnis anschließend korrigiert ($+2$). Die Prüffrage „Muss ich zurückrechnen?“ wird mit Ja beantwortet (F33, F34).",
+   "folie": "33–34"
+  },
+  {
+   "id": "g1-v8-f02",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Ein Schüler löst die Multiplikationsaufgabe $16 \\cdot 25$, indem er rechnet: $8 \\cdot 50 = 400$. Welcher Strategie entspricht dieses Vorgehen?",
+   "antworten": [
+    "Vereinfachen durch gegensinniges Verändern (Halbieren und Verdoppeln der Faktoren), da keine Korrektur am Ende nötig ist.",
+    "Hilfsaufgabe, da der erste Faktor halbiert wurde und das Ergebnis am Ende noch verdoppelt werden muss.",
+    "Schrittweises Rechnen, da die Aufgabe in zwei Teilmultiplikationen zerlegt wurde.",
+    "Stellenweises Rechnen, da die Zehner und Einer getrennt multipliziert wurden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Durch gleichzeitiges Halbieren des einen und Verdoppeln des anderen Faktors entsteht eine ergebnisgleiche Ersatzaufgabe ($16 \\cdot 25 = 8 \\cdot 50 = 400$). Es muss nichts zurückgerechnet werden, daher ist es Vereinfachen (F34, F47).",
+   "folie": "34–47"
+  },
+  {
+   "id": "g1-v8-f03",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Lukas rechnet $426 - 187$ wie folgt: $400 - 100 = 300$ $20 - 80 = -60$ $6 - 7 = -1$ $300 - 60 - 1 = 239$ Welche Strategie wendet Lukas an?",
+   "antworten": [
+    "Stellenweises Rechnen / Stellenwerte extra, da beide Zahlen in ihre Hunderter, Zehner und Einer zerlegt und getrennt verrechnet werden.",
+    "Schrittweises Rechnen, da Lukas vom Hunderter ausgehend schrittweise die Subtraktion durchführt.",
+    "Mischform, da Hunderter stellenweise und Einer schrittweise verrechnet werden.",
+    "Hilfsaufgabe, da negative Zwischenergebnisse als Korrekturwerte genutzt werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim stellenweisen Rechnen werden beide Zahlen gemäß ihrer Dezimaldarstellung zerlegt und die Stellenwerte (Hunderter, Zehner, Einer) extra verrechnet (F29).",
+   "folie": 29
+  },
+  {
+   "id": "g1-v8-f04",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Eine Grundschülerin rechnet $602 - 597 = 5$, indem sie aufschreibt: $597 + 3 = 600$, $600 + 2 = 602$, $3 + 2 = 5$. Welches Verfahren zeigt sie?",
+   "antworten": [
+    "Ergänzen, da sie schrittweise vom Subtrahenden (597) zum Minuenden (602) voranschreitet.",
+    "Schrittweises Subtrahieren, da sie die Zahl 597 schrittweise um 3 und 2 verringert.",
+    "Vereinfachen, da Minuend und Subtrahend um 3 erhöht wurden.",
+    "Stellenweises Rechnen, da Hunderter, Zehner und Einer getrennt addiert wurden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Ergänzen wird schrittweise vom Subtrahenden zum Minuenden hochgezählt. Diese Strategie bietet sich besonders an, wenn Minuend und Subtrahend nah beieinander liegen (F32).",
+   "folie": 32
+  },
+  {
+   "id": "g1-v8-f05",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welcher mathematische Zusammenhang erklärt, warum die Gleichung $(a + c) - (b + c) = a - b$ bei der Subtraktion gilt?",
+   "antworten": [
+    "Gleichsinniges Verändern von Minuend und Subtrahend (Konstanz der Differenz).",
+    "Gegensinniges Verändern von Minuend und Subtrahend (Konstanz der Summe).",
+    "Kommutativgesetz der Subtraktion.",
+    "Distributivgesetz der Subtraktion bezüglich der Addition."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Werden Minuend und Subtrahend um denselben Wert $c$ verändert (gleichsinnig addiert oder subtrahiert), bleibt die Differenz konstant (F36).",
+   "folie": 36
+  },
+  {
+   "id": "g1-v8-f06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Warum ist der Rechenstrich (leerer Zahlenstrahl) als Notationsform für stellenweises Rechnen ungeeignet?",
+   "antworten": [
+    "Weil der Rechenstrich eine fortlaufende Handlungsrichtung abbildet und getrennte Teilergebnisse auf verschiedenen Stellenwerten dort nicht sinnvoll dargestellt werden können.",
+    "Weil am Rechenstrich prinzipiell keine negativen Zwischenergebnisse notiert werden dürfen.",
+    "Weil der Rechenstrich ausschließlich für die Multiplikation und Division entwickelt wurde.",
+    "Weil beim stellenweisen Rechnen zu viele Pfeile gezeichnet werden müssten und das Papier nicht ausreicht."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Rechenstrich eignet sich für schrittweises Vorgehen. Das getrennte Verrechnen von Stellenwerten lässt sich darauf nicht adäquat darstellen (F30, F53).",
+   "folie": "30–53"
+  },
+  {
+   "id": "g1-v8-f07",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Vorgabe machen die Bildungsstandards der Kultusministerkonferenz (KMK 2022) für das Kopfrechnen am Ende von Jahrgangsstufe 4?",
+   "antworten": [
+    "Kinder sollen Grundaufgaben gedächtnismäßig beherrschen, Umkehrungen sicher ableiten und Aufgaben auf analoge Aufgaben im Zahlenraum bis zur Million übertragen.",
+    "Kinder sollen alle dreistelligen Additionsaufgaben schriftlich im Kopf berechnen können.",
+    "Kinder sollen das Auswendiglernen von Aufgaben vollständig durch halbschriftliche Notizen ersetzen.",
+    "Kinder sollen das schriftliche Rechnen beherrschen und auf halbschriftliche Strategien verzichten."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut KMK (2022) beherrschen die Kinder am Ende von Klasse 4 Grundaufgaben gedächtnismäßig und übertragen sie analog bis zur Million (F15).",
+   "folie": 15
+  },
+  {
+   "id": "g1-v8-f08",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Erkenntnis ergab die Untersuchung von Selter (2000) bezüglich der Aufgabe $701 - 698$ nach Einführung der schriftlichen Verfahren?",
+   "antworten": [
+    "Die Mehrheit der Kinder rechnete die Aufgabe schriftlich, obwohl sie leicht im Kopf oder halbschriftlich lösbar gewesen wäre.",
+    "Fast alle Kinder nutzten spontan die Strategie des Ergänzens, da Minuend und Subtrahend sehr nah beieinander liegen.",
+    "Die Erfolgsquote beim halbschriftlichen Rechnen stieg nach Einführung der schriftlichen Verfahren deutlich an.",
+    "Die Kinder gaben bevorzugt an, den Taschenrechner zur Lösung der Aufgabe zu verwenden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nach Einführung schriftlicher Rechenverfahren nutzten im Juni der 3. Klasse $61{,}9\\%$ der Kinder das schriftliche Verfahren für $701 - 698$, obwohl Kopfrechnen oder Ergänzen viel effizienter gewesen wäre (F56).",
+   "folie": 56
+  },
+  {
+   "id": "g1-v8-f09",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Was versteht man unter dem Begriff „Zahlenrechnen“ im Gegensatz zum „Ziffernrechnen“?",
+   "antworten": [
+    "Beim Zahlenrechnen wird mit Ganzen Zahlen unter Nutzung von Rechengesetzen operiert, während beim Ziffernrechnen nach Algorithmen ziffernweise gerechnet wird.",
+    "Zahlenrechnen bezeichnet das Rechnen mit Taschenrechnern, Ziffernrechnen das Rechnen mit Notizen.",
+    "Zahlenrechnen ist ein anderes Wort für schriftliches Rechnen, Ziffernrechnen steht für Kopfrechnen.",
+    "Zahlenrechnen erlaubt nur das Addieren, Ziffernrechnen umfasst alle vier Grundrechenarten."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kopfrechnen und halbschriftliches Rechnen sind Zahlenrechnen (Rechnen mit Zahlen als Ganzes). Schriftliches Rechnen ist Ziffernrechnen (F18, F62).",
+   "folie": "18–62"
+  },
+  {
+   "id": "g1-v8-f10",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Warum wird bei der stellenweisen Multiplikation (z. B. $23 \\cdot 37$) die Notation im Malkreuz empfohlen?",
+   "antworten": [
+    "Damit aufgrund der Verteilung nach dem Distributivgesetz kein Teilprodukt vergessen wird.",
+    "Damit die Aufgabe in ein schriftliches Normalverfahren umgewandelt wird.",
+    "Weil das Malkreuz das einzige Notationsverfahren ist, das ohne Additionszwischenschritte auskommt.",
+    "Weil dadurch das Kommutativgesetz außer Kraft gesetzt wird."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim stellenweisen Rechnen entstehen durch das Distributivgesetz mehrere Teilprodukte. Das Malkreuz hilft strukturell, kein Teilprodukt zu übersehen (F45).",
+   "folie": 45
+  },
+  {
+   "id": "g1-v8-f11",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Aussage beschreibt eine Stärke des halbschriftlichen Rechnens?",
+   "antworten": [
+    "Es fördert die Wahrnehmung von Zahlen als Ganzes und dient als verständnisbasierte Vorbereitung auf schriftliche Verfahren.",
+    "Es weist bei allen Kindern ohne Unterricht eine höhere Erfolgsquote als das schriftliche Rechnen auf.",
+    "Es entlastet Lehrkräfte vollständig, da keine Fehlvorstellungen auftreten können.",
+    "Es gibt feste, normierte Rechenwege vor, die Strenge und Sicherheit vermitteln."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zu den Stärken zählen das Erfassen von Zahlen als Ganzes, die Flexibilität sowie die verständnisbasierte Vorbereitung auf schriftliche Verfahren (F60).",
+   "folie": 60
+  },
+  {
+   "id": "g1-v8-f12",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Wie unterscheidet sich die Strategie „Nachbaraufgabe“ bei der Subtraktion von der Strategie „Auf-/Abrunden“?",
+   "antworten": [
+    "Bei der Nachbaraufgabe wird der Minuend oder Subtrahend um $\\pm 1$ verändert, beim Auf-/Abrunden auf den nächsten Zehner.",
+    "Bei der Nachbaraufgabe wird das Ergebnis verdoppelt, beim Auf-/Abrunden halbiert.",
+    "Die Nachbaraufgabe gehört zum Vereinfachen, während Auf-/Abrunden eine Hilfsaufgabe darstellt.",
+    "Nachbaraufgaben gibt es nur bei der Multiplikation, Auf-/Abrunden nur bei der Subtraktion."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beide sind Hilfsaufgaben. Die Nachbaraufgabe nutzt eine Veränderung um $\\pm 1$, während Auf-/Abrunden eine Veränderung zum nächsten Zehner nutzt (F40).",
+   "folie": 40
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v8-a01",
+   "vl": 8,
+   "text": "Halbschriftliches Rechnen unterscheidet sich vom Kopfrechnen dadurch, dass beim halbschriftlichen Rechnen feste Algorithmen vorgegeben sind.",
+   "wahr": false,
+   "erklaerung": "Auch beim halbschriftlichen Rechnen sind Rechenwege und Notationsformen frei wählbar und nicht starr vorgegeben.",
+   "folie": "18–20"
+  },
+  {
+   "id": "g1-v8-a02",
+   "vl": 8,
+   "text": "Beim Vereinfachen wird eine gegebene Aufgabe durch eine gleichwertige Ersatzaufgabe ausgetauscht, sodass am Ende kein Ergebnis zurückgerechnet werden muss.",
+   "wahr": true,
+   "erklaerung": "Das Kennzeichen des Vereinfachens ist, dass die Ersatzaufgabe denselben Wert hat und somit keine abschließende Korrekturrechnung erfordert.",
+   "folie": "33–34"
+  },
+  {
+   "id": "g1-v8-a03",
+   "vl": 8,
+   "text": "Die Strategie des Ergänzens kann bei der Addition und bei der Subtraktion gleichermaßen angewendet werden.",
+   "wahr": false,
+   "erklaerung": "Ergänzen ist eine Strategie, die ausschließlich bei der Subtraktion angewendet wird.",
+   "folie": "26–32"
+  },
+  {
+   "id": "g1-v8-a04",
+   "vl": 8,
+   "text": "Der Rechenstrich eignet sich hervorragend zur Abbildung des stellenweisen Rechnens.",
+   "wahr": false,
+   "erklaerung": "Der Rechenstrich eignet sich nur für schrittweises Rechnen; stellenweises Rechnen lässt sich darauf nicht abbilden.",
+   "folie": "30–53"
+  },
+  {
+   "id": "g1-v8-a05",
+   "vl": 8,
+   "text": "Die Gleichungsschreibweise kann bei allen Rechenoperationen und Hauptstrategien genutzt werden, bringt jedoch einen hohen Schreibaufwand mit sich.",
+   "wahr": true,
+   "erklaerung": "Die Gleichungsschreibweise ist universell einsetzbar, erfordert aber viel Schreibarbeit und liegt oft fern von den tatsächlichen Denkwegen der Kinder.",
+   "folie": "24–53"
+  },
+  {
+   "id": "g1-v8-a06",
+   "vl": 8,
+   "text": "In der Studie von Selter (2000) zeigte sich bei der Subtraktion eine höhere Erfolgsquote beim halbschriftlichen Rechnen als beim schriftlichen Rechnen.",
+   "wahr": false,
+   "erklaerung": "Bei der Subtraktion lag die Erfolgsquote des schriftlichen Rechnens bei 71 %, während das halbschriftliche Rechnen nur 36 % erreichte.",
+   "folie": 55
+  },
+  {
+   "id": "g1-v8-a07",
+   "vl": 8,
+   "text": "Schnelles Kopfrechnen beruht im Kern auf dem reinen Auswendiglernen von Ergebnisseminima.",
+   "wahr": false,
+   "erklaerung": "Zentral für schnelles Kopfrechnen ist das Durchdringen mathematischer Muster und das verständnisbasierte Ableiten aus bekannten Aufgaben.",
+   "folie": 16
+  },
+  {
+   "id": "g1-v8-a08",
+   "vl": 8,
+   "text": "Eine Hilfsaufgabe zeichnet sich dadurch aus, dass nach dem Lösen einer einfacheren Aufgabe eine Korrektur des Ergebnisses stattfinden muss.",
+   "wahr": true,
+   "erklaerung": "Das Hauptmerkmal der Hilfsaufgabe ist die Mehrschrittigkeit durch das abschließende Zurückrechnen bzw. Korrigieren des Ergebnisses.",
+   "folie": "33–34"
+  },
+  {
+   "id": "g1-v8-a09",
+   "vl": 8,
+   "text": "Für leistungsschwächere Kinder im Unterricht kann es laut den didaktischen Konsequenzen ausreichen, gemeinsam nur einen halbschriftlichen Weg gründlich zu erschließen.",
+   "wahr": true,
+   "erklaerung": "Statt sie mit allen Strategien zu überfordern, kann bei schwächeren Kindern die Fokussierung auf eine Strategie inklusive ihrer Voraussetzungen und Fehlinterpretationen sinnvoll sein.",
+   "folie": 62
+  },
+  {
+   "id": "g1-v8-a10",
+   "vl": 8,
+   "text": "Nach Einführung der schriftlichen Rechenverfahren nutzen Grundschulkinder für Aufgaben wie 701 - 698 weiterhin bevorzugt das Kopfrechnen.",
+   "wahr": false,
+   "erklaerung": "Nach Einführung der schriftlichen Verfahren greift die Mehrheit der Kinder auch bei leicht im Kopf lösbaren Aufgaben wie 701 - 698 auf das schriftliche Verfahren zurück.",
+   "folie": 56
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v8-r01",
+   "vl": 8,
+   "frage": "In welcher didaktischen Abfolge baut sich der Lernprozess zum Erwerb von Rechenkompetenzen auf?",
+   "schritte": [
+    "Material- und anschauungsgestütztes Verstehen",
+    "Sinnstiftendes Üben in Zusammenhängen zum Aufbau tragfähiger Grundvorstellungen",
+    "Automatisieren von Aufgaben und Ergebnissen am Ende des Lernprozesses"
+   ],
+   "erklaerung": "Automatisieren steht am Ende des Lernprozesses; am Anfang stehen Verständnis durch Anschauung und beziehungsreiches Üben.",
+   "folie": 9
+  }
+ ]
+}

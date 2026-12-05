@@ -1,0 +1,1022 @@
+## F1
+Prof’in Dr. Anna-Marietha Vogler
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V08: Halbschriftliches Rechnen
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+30. November 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026/27
+ G1-G Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Zum Einstieg: Erinnern Sie sich? (5 Min.)
+
+ • Rechnen Sie im Kopf und notieren Sie Ihren Rechenweg:
+ 7·8 19 · 8 72 : 8 84 : 4
+ • Welche Rechenstrategie haben Sie genutzt – und welches Rechengesetz steckt dahinter?
+ • Vergleichen Sie mit Ihrer Nachbarin oder Ihrem Nachbarn: Wer hat anders gerechnet?
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Rückblick: Rechenstrategien bei der Multiplikation
+
+ Beispiel 3 ⋅ 8
+ • Nachbaraufgabe:
+ Vergrößern oder Verkleinern des ersten oder zweiten Faktors um 1:
+ 4 ⋅ 8 = 32 also ist 3 ⋅ 8 um 8 kleiner, nämlich 24
+ 3 ⋅ 7 = 21 also ist 3 ⋅ 8 um 3 größer, nämlich 24
+ • Tauschaufgabe: 3 ⋅ 8 = 8 ⋅ 3
+ • Verdoppeln /Halbieren eines Faktors:
+ Ich kenne schon 3 ⋅ 4 = 12, also ist 3 ⋅ 8 doppelt so groß, nämlich 24
+ • Gegensinniges Verändern beider Faktoren:
+ Ich kann leichter rechnen 6 ⋅ 4 = 24. Das Ergebnis von 3 ⋅ 8 ist genauso groß.
+ 1 1
+ Formal: 3 ⋅ 8 = 3 ⋅ 8 ⋅ 2 ⋅ = 3 ⋅ 2 ⋅ 8 ⋅ = 6 ⋅ 4
+ 2 2
+ Man multipliziert also einen Faktor mit und dividiert den anderen Faktor durch die gleiche Zahl (hier: 2)
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Rückblick: Rechenstrategien bei der Division
+
+ Auch bei der Division bieten sich verschiedene Rechenstrategien zum geschickten Rechnen an
+ Beispiel 48: 8
+ • Umkehraufgabe: 6 ⋅ 8 = 48, also ist 48: 8 = 6
+
+ • Nachbaraufgabe:
+ Vergrößern oder Verkleinern des Dividenden um den Divisor:
+ 40: 8 = 5 also ist 48: 8 = 6
+ • Verdoppeln /Halbieren des Dividenden oder des Divisors:
+ Ich kenne schon 24: 8 = 3, weil 24 die Hälfte von 48 ist, ist 48: 8 das Doppelte von 3, also 6
+
+ Distributivgesetz gilt:
+ 48 : 8 = (40 + 8) : 8 = 40 : 8 + 8 : 8 = 5 + 1 = 6
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Rückblick: Rechenstrategien bei der Division
+
+ Beispiel 48: 8
+ Gleichsinniges Verändern von Dividenden und Divisor:
+ nur bei speziellen Zahlenkonstellationen sinnvoll anwendbar, z.B.
+ 24:4=6. 48 ist das Doppelte von 24, 8 ist das Doppelte von 4, also ist das Ergebnis
+ das gleiche, nämlich 48:8=6.
+
+ … erhält jede Person
+ genauso viele,
+
+ Wenn ich 6 Bonbons auf 3 … wie wenn ich 12 Bonbons auf 6
+ Personen verteilte, … Konstanz des Quotienten: Personen verteile.
+ 48 : 8 = 24 : 4 = 6;
+ 6 : 3 = 12 : 6 = 2
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Rückblick: Rechengesetze als Rechenstrategien – sinnstiftend üben
+
+ Rechengesetze: werden in der Grundschule als Rechenstrategien gelernt
+
+ Automatisieren steht am Ende des Lernprozesses
+ zunächst:
+ material- und anschauungsgestütztes Verstehen &
+ sinnstiftendes Üben in Zusammenhängen,
+ um tragfähige Grundvorstellungen aufzubauen
+
+ Abbildung aus: https://primakom.dzlm.de/node/396 → eine Möglichkeit für beziehungsreiches Üben: Multi-Packs
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 (Abbildung aus: Welt der Zahl 2, 2021, S. 111) 9
+
+## F10
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ „Das Verhängnis des Schülerdaseins ist, daß er
+ • Halbschriftliches Rechnen viel zu rasch die einzig richtige glatte Antwort erfährt.“
+ • Notationsformen
+ (ROTH, zit. nach Skowronek 1968; 129)
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Übung
+ Lösen Sie diese Aufgaben im Kopf. Machen Sie sich dabei bewusst, wie Sie dabei genau
+ vorgehen. Welche Schritte wenden Sie an?
+
+ 247 + 399 = 437 − 217 =
+
+ 101 ⋅ 99 = 354 ∶ 6 =
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Übung
+ Lösen Sie diese Aufgaben im Kopf. Machen Sie sich dabei bewusst, wie Sie dabei genau
+ vorgehen. Welche Schritte wenden Sie an?
+
+ 247 + 399 = 437 − 217 =
+
+ „Lösungen“ aufschreiben
+
+ 354 ∶ 6 =
+ 101 ⋅ 99 =
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Verschiedene Rechenverfahren
+
+ Grundsätzlich gibt es vier Methoden, Rechenaufgaben zu lösen:
+
+ • Kopfrechnen: Aufgabe lösen ohne Zwischenschritte zu notieren
+ • Halbschriftliches Rechnen (oder „gestütztes Kopfrechnen“): Zwischenschritte oder
+ Teilergebnisse notieren
+ • Schriftliches Rechnen: nach bestimmten Konventionen auf Grundlage des Stellenwertsystems
+ Ergebnis ziffernweise ermitteln
+ • Nutzung des Taschenrechners: Rechengerät gibt Lösung wieder
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 14
+
+## F15
+Kopfrechnen
+
+ Verankerung in den Bildungsstandards im Bereich „Zahl und Operation“:
+ Die Kinder sollen am Ende der vierten Jahrgangsstufe „beherrschen die Grundaufgaben des Kopfrechnens (u. a.
+ Zahlzerlegungen, Einspluseins, Einmaleins) gedächtnismäßig und leiten deren Umkehrungen sicher ab, übertragen die
+ Grundaufgaben des Kopfrechnens auf analoge Aufgaben im Zahlenraum bis zur Million.“ (KMK 2022, S. 14).
+ https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-
+ Mathe.pdf
+
+ • Kopfrechen ist kein Selbstzweck
+ • ermöglicht, flexibel und schnell zu rechnen (unter Rückgriff auf bestimmte Strategien)
+ • entlastet das Arbeitsgedächtnis
+ • ermöglicht Ergebnisse abzuschätzen
+ • ermöglicht Ergebnisse auf Plausibilität zu prüfen
+ • ermöglicht die Entwicklung eines Zahlenblicks (also ein Gefühl für Zahlen und den Umgang damit,
+ z.B. der relationale Zahlaspekt)
+
+ Weitere Infos: https://primakom.dzlm.de/inhalte/zahlen-und-operationen/kopfrechnen/hintergrund
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+Grundlagen für das Kopfrechnen
+
+ • schnelles Kopfrechnen ist nicht reines Auswendigkennen bestimmter Ergebnisse
+ • zentral: Durchdringen mathematischer Muster
+ • stattdessen: Ergebnisse aus bekannten Aufgaben ableiten
+
+ →Rechnen als verständnisbasierter Prozess, der mathematische Gesetzmäßigkeiten nutzt
+ →Ziel: Entwicklung von nicht-zählenden Rechenstrategien
+
+ Bei der 1mal1-Tafel deuten die Farben an,
+ welche Aufgaben auswendig gewusst werden
+ sollten. Die hellgelben lassen sich dann daraus ableiten.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 16
+
+## F17
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 17
+
+## F18
+Kopfrechnen und halbschriftliches Rechnen
+
+ • Grenzen des Kopfrechnens bei großen Zahlen/vielen Teilschritten
+ • Notizen als Unterstützung
+ • Halbschriftliches Rechnen = gestütztes Kopfrechnen mit Notation von Zwischenschritten
+ /-ergebnissen/Rechenwegen
+ • Notationsform und Rechenwege nicht festgelegt
+ • Übergang zwischen Kopf- und halbschriftlichem Rechnen fließend:
+ einzelne Notizen sind nicht zwingend halbschriftlich, ausführliche Notizen aber schon
+ • Beide nutzen gleiche Strategien → „Zahlenrechnen“ (vs. Ziffernrechnen beim schriftlichen Rechnen)
+ • Strategien des halbschriftlichen Rechnens gelten auch fürs Kopfrechnen
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 18
+
+## F19
+Halbschriftliches Rechnen
+
+ Beim halbschriftlichen Rechnen geht es nicht darum, einen bestimmten Algorithmus zu lernen und
+ durch diesen zur richtigen Lösung zu kommen. Stattdessen ist das Ziel, geschickt und strategisch
+ vorzugehen. Daher spricht man von halbschriftlichen Rechenstrategien (im Gegensatz zu
+ schriftlichen Rechenverfahren).
+
+ Obwohl Rechenwege und Notation weitestgehend freigestellt sind, gibt es zu jeder
+ Rechenoperation eine insgesamt überschaubare Anzahl von Vorgehensweisen. Diese werden
+ Hauptstrategien genannt. Dabei handelt es sich einerseits um spontan bevorzugte
+ Vorgehensweisen der Kinder und andererseits um fundamentale innermathematische Strukturen,
+ Beziehungen und Gesetze, die ausgenutzt werden.
+
+ Halbschriftliches Rechnen basiert auf Rechengesetzen; bietet zukunftsfähige Rechenstrategien;
+ dient als Vorkurs zur Algebra (Wittmann & Müller, 2020)
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+Halbschriftliches Rechnen
+
+ „Das zentrale Kennzeichen des halbschriftlichen Rechnens ist […] das Zerlegen von Aufgaben in
+ leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis
+ ermittelt ist“ (https://kira.dzlm.de/node/118)
+
+ 3 Charakteristika halbschriftlichen Rechnens:
+
+ 1. Rechenwege sind nicht verbindlich vorgegeben.
+ 2. Notationsweise ist frei wählbar. Nicht alle Teilschritte müssen notiert werden. Notation dient als
+ Merkhilfe. Manchmal Vorgehen daher schwer nachvollziehbar → nachfragen!
+ 3. Effektivität der Lösungsstrategie hängt von der Aufgabe ab:
+ 399 + 148 ist Zerlegung in Stellenwerte nicht geeignet.
+ Wichtig: Kennenlernen verschiedener Strategien mit dem Ziel der Effektivität und Flexibilität
+ (flexibles Rechnen)
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 20
+
+## F21
+Halbschriftliches Rechnen im Schulbuch
+
+ (Helmerich & Lengnink, 2013, S. 26 & 28)
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 21
+
+## F22
+Halbschriftliches Rechnen in Schulbüchern
+
+ (Helmerich & Lengnink, 2013, S. 44)
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Notationsformen beim halbschriftlichen Rechnen
+
+ 613 - 475 =
+ Vorteil:
+ • nutzbar bei allen Rechenoperationen
+ und allen Hauptstrategien
+ Gleichungsschreibweise Nachteil:
+ • hoher Schreibaufwand
+
+ Rechenstrich / leerer Zahlenstrahl
+
+ Pfeildarstellung
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Addition & Subtraktion: Überblick über die Strategien
+
+ • Schrittweises Rechnen
+ • Stellenweise Rechnen / Stellenwerte extra
+ • Mischformen aus schrittweisem und stellweisem Rechnen
+ • Ergänzen (nur bei Subtraktion)
+ • Ableiten
+ o Vereinfachen
+ o Hilfsaufgabe
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Addition & Subtraktion: Strategien
+
+ Schrittweises Rechnen
+
+ Zerlegung einer Zahl (bei Subtraktion meist Subtrahend) schrittweise
+
+ 247 + 399 = 437 − 217 =
+
+ 247 + 399 = 646
+ 437 − 217 = 220
+ ________________________
+ ________________________
+ 247 + 300 = 547
+ 547 + 90 = 637 437 − 200 = 237
+ 237 − 10 = 227
+ 637 + 9 = 646
+ 227 − 7 = 220
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Addition & Subtraktion: Strategien
+
+ Schrittweises Rechnen
+
+ Zerlegung einer Zahl (bei Subtraktion meist Subtrahend) schrittweise
+
+ 247 + 399 = 437 − 217 =
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Addition & Subtraktion: Strategien
+
+ Stellenweises Rechnen / Stellenwerte extra
+ Beide Zahlen werden gemäß ihrer Dezimaldarstellung zerlegt.
+ Die Stellenwerte werden jeweils extra verrechnet.
+
+ 247 + 399 = 437 − 217 =
+
+ 247 + 399 = 646
+ 437 − 217 = 220
+ ________________________
+ 200 + 300 = 500 ________________________
+ 40 + 90 = 130 400 − 200 = 200
+ 30 − 10 = 20
+ 7 + 9 = 16
+ 500 + 130 + 16 = 646 7−7=0
+ 200 + 20 + 0 = 220
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 29
+
+## F30
+Addition & Subtraktion: Strategien
+
+ Stellenweises Rechnen / Stellenwerte extra
+ Beide Zahlen werden gemäß ihrer Dezimaldarstellung zerlegt.
+ Die Stellenwerte werden jeweils extra verrechnet.
+
+ 247 + 399 = 437 − 217 =
+
+ Rechenstrich für Stellenweises Vorgehen nicht geeignet
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 30
+
+## F31
+Addition & Subtraktion: Strategien
+
+ Mischformen
+ Kombination aus stellenweise und schrittweise rechnen; wird bei Kindern sehr häufig angewendet
+
+ 247 + 399 = 437 − 217 =
+
+ 247 + 399 = 646
+ 437 − 217 = 220
+ ________________________
+ 200 + 300 = 500 ________________________
+ 500 + 40 = 540 400 − 200 = 200
+ 37 − 10 = 27
+ 540 + 90 = 630
+ 630 + 7 + 9 = 646 27 − 7 = 20
+ 200 + 20 = 220
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 31
+
+## F32
+Addition & Subtraktion: Strategien
+
+ Ergänzen (nur bei der Subtraktion)
+
+ Vom Subtrahenden wird schrittweise zum Minuenden ergänzt.
+ Kann als Sonderfall des schrittweisen Rechnens verstanden werden.
+ Die Strategie bietet sich vor allem an, wenn Minuend und Subtrahend nah beieinander liegen.
+
+ 437 − 217 =
+
+ 437 − 217 = 220
+ ________________________
+ 217 + 20 = 237
+ 237 + 200 = 437
+ 200 + 20 = 220
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 32
+
+## F33
+Addition & Subtraktion: Strategien
+
+ Ableiten = Oberbegriff für Rechenstrategien, die operative Beziehungen nutzen.
+ Darunter fallen:
+
+ → Vereinfachen
+ = Lösung der gegebenen Aufgabe durch Veränderung der Zahlen, wobei das Ergebnis das
+ gleiche ist wie das der ursprünglichen Aufgabe. Die Lösung erfolgt also in einem Schritt.
+
+ → Hilfsaufgabe
+ = Lösung der gegebenen Aufgabe durch Aufstellen einer ähnlichen (einfacheren) Aufgabe.
+ Anschließend muss ein Rückschluss von der Hilfsaufgabe bzw. deren Ergebnis auf die
+ ursprüngliche Aufgabe erfolgen, um das gesuchte Ergebnis zu erhalten.
+ Die Berechnung ist also mehrschrittig.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Vereinfachen oder Hilfsaufgabe? – Die Prüffrage
+
+ Prüffrage: Muss ich am Ende vom Ergebnis noch etwas zurückrechnen?
+
+ Vereinfachen Hilfsaufgabe
+ NEIN – nichts zurückrechnen JA – Ergebnis zurückrechnen
+ Die Aufgabe wird durch eine gleichwertige, leichtere Eine ähnliche, leichtere Aufgabe wird gelöst; ihr Ergebnis
+ Aufgabe ersetzt. Das Ergebnis bleibt gleich – ein Schritt. muss anschließend korrigiert werden – mehrere Schritte.
+ 437 − 217 = 420 − 200 = 220 393 − 146: 390 − 146 = 244, 244 + 3 = 247
+ 32 · 15 = 16 · 30 = 480 197 · 5: 200 · 5 = 1000, 1000 − 15 = 985
+ 75 : 15 = 150 : 30 = 5 276 : 4: 280 : 4 = 70, 70 − 1 = 69
+
+ Achtung: Verdoppeln/Halbieren kommt in beiden Kategorien vor – entscheidend ist, ob zurückgerechnet werden muss:
+ 16 · 25 = 8 · 50 = 400 (Vereinfachen) vs. 37 · 5: 37 · 10 = 370, 370 : 2 = 185 (Hilfsaufgabe)
+
+ Unterscheidung nach Götze, Selter & Zannetin (2019) und den DZLM-Handreichungen „Halbschriftliche Rechenstrategien – Vereinfachen / Hilfsaufgabe“ (Baiker et al., 2023); Prüffrage als didaktische Zuspitzung.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
+Addition & Subtraktion: Ableiten → Vereinfachen
+
+ Es fallen drei Strategien unter die Kategorie Vereinfachen:
+
+ Konstanz der Summe/Differenz nutzen (gegensinniges / gleichsinniges Verändern)
+
+ Verdoppeln / Halbieren
+
+ Tauschaufgabe (nur bei Addition und Multiplikation
+
+ Merkmal: Die Aufgabe wird durch eine gleichwertige ersetzt – das Ergebnis bleibt gleich, es muss
+ nichts zurückgerechnet werden.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 35
+
+## F36
+Addition & Subtraktion: Konstanz der Summe / Differenz nutzen (Vereinfachen)
+
+ Minuend und Subtrahend werden gleichsinnig verändert, d.h. der gleiche Wert wird jeweils addiert
+ oder subtrahiert … das geht, weil …
+ 𝑎+𝑐 − 𝑏+𝑐
+ =𝑎−𝑏
+ 𝑓ü𝑟 𝑎𝑙𝑙𝑒 𝑎, 𝑏, 𝑐 ∈ ℕ
+
+ 𝑎+𝑐 + 𝑏−𝑐
+ =𝑎+𝑏
+ Für die Addition gilt die Konstanz der Summe (gegensinniges Verändern): 𝑓ü𝑟 𝑎𝑙𝑙𝑒 𝑎, 𝑏, 𝑐 ∈ ℕ
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 36
+
+## F37
+Addition & Subtraktion: Konstanz der Summe / Differenz nutzen (Vereinfachen)
+
+ Minuend und Subtrahend werden gleichsinnig verändert, d.h. der gleiche Wert wird jeweils addiert
+ oder subtrahiert
+
+ Für die Addition gilt die Konstanz der Summe (gegensinniges Verändern):
+
+30. November 2026 37
+
+## F38
+Addition & Subtraktion: Verdoppeln / Halbieren und Tauschaufgabe (Vereinfachen)
+
+ Verdoppeln / Halbieren
+ Änderung der Operation
+ → gleiches Ergebnis,
+ nichts zurückrechnen
+
+ Tauschaufgabe
+ Geht nur bei der Addition und Multiplikation → Kommutativgesetz
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 38
+
+## F39
+Addition & Subtraktion: Ableiten → Hilfsaufgabe
+
+ Es fallen fünf Strategien unter die Kategorie Hilfsaufgabe:
+
+ Auf- / Abrunden
+
+ Nachbaraufgabe
+
+ Analogieaufgabe
+
+ Verdoppeln / Halbieren
+
+ Fastverdoppeln / - halbieren
+
+ Merkmal: Erst eine leichtere Aufgabe lösen – dann deren Ergebnis zurückrechnen (korrigieren).
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
+Addition & Subtraktion: Auf- / Abrunden und Nachbaraufgabe (Hilfsaufgabe)
+
+ Auf-/Abrunden vom Minuenden oder Subtrahenden auf den nächsten Zehner
+
+ Nachbaraufgabe: Veränderung des Minuenden oder Subtrahenden um +/-1
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 40
+
+## F41
+Addition & Subtraktion: Analogieaufgabe und Verdoppeln/Halbieren (Hilfsaufgabe)
+
+ Analogieaufgabe: Rückschluss, ausgehend von einer ähnlichen Aufgabe
+
+ Verdoppeln / Halbieren: Minuend und/oder Subtrahend werden verdoppelt oder halbiert – danach
+ wird zurückgerechnet
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 41
+
+## F42
+Addition & Subtraktion: Fastverdoppeln/-halbieren (Hilfsaufgabe)
+
+ Fastverdoppeln / -halbieren: Minuend und Subtrahend werden fast verdoppelt / halbiert
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 42
+
+## F43
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 43
+
+## F44
+Multiplikation: Strategien
+
+ Schrittweise
+ Schrittweise Rechnen:
+ 12 · 17 = 204 12 · 17 = 204
+ 12 · 10 = 120 3 · 17 = 51
+ 12 · 7 = 84 4 · 51 = 204
+
+ • ein Faktor wird zerlegt (additiv, multiplikativ)
+ • bei einstelligem Multiplikator könnte das erste Beispiel auch als stellweises
+ Rechnen aufgefasst werden
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 44
+
+## F45
+Multiplikation: Strategien
+
+ Stellenweise
+ Beide Faktoren werden stellenweise zerlegt.
+ Beim stellenweisen Rechnen erhält man aufgrund der wiederholten
+ Anwendung des Distributivgesetzes viele Teilprodukte.
+ 23 · 37 = 851
+ · 30 7
+ 20 · 30 = 600
+ 3 · 30 = 90 20 600 140 740
+ 20 · 7 = 140
+ 3 · 7 = 21 3 90 21 111
+
+ 690 161 851
+ Es bietet sich die Notation im Malkreuz an, damit kein Teilprodukt vergessen wird.
+ Auch kann man das Endprodukt zur Probe auf zwei Wegen berechnen.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 45
+
+## F46
+Multiplikation: Strategien
+
+ Ableiten
+ = Alle Strategien, die operative Beziehungen nutzen
+
+ Vereinfachen
+ = Lösung der gegebenen Aufgabe durch Veränderung der Zahlen, wobei das Ergebnis das gleiche
+ ist wie das der ursprünglichen Aufgabe. Die Lösung erfolgt also in einem Schritt.
+
+ Hilfsaufgabe
+ = Lösung der gegebenen Aufgabe durch Aufstellen einer ähnlichen (einfacheren) Aufgabe.
+ Anschließend muss ein Rückschluss von der Hilfsaufgabe bzw. deren Ergebnis auf die
+ ursprüngliche Aufgabe erfolgen, um das gesuchte Ergebnis zu erhalten. Die Berechnung ist also
+ mehrschrittig.
+ Prüffrage: Muss am Ende zurückgerechnet werden? Nein → Vereinfachen, Ja → Hilfsaufgabe.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 46
+
+## F47
+Multiplikation: Strategien
+
+ Ableiten → Vereinfachen
+
+ Multiplikation des einen Faktors mit einer Zahl und
+ Division des anderen Faktors durch die gleiche Zahl
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 47
+
+## F48
+Multiplikation: Strategien
+
+ Ableiten → Hilfsaufgabe
+
+ Verdoppeln / Halbieren
+ Multiplikation / Division eines Faktors mit 2
+ → danach zurückrechnen
+
+ Sonstige Hilfsaufgabe
+ (additive, subtraktive oder multiplikative Veränderung eines Faktors)
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 48
+
+## F49
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 49
+
+## F50
+Division: Strategien
+
+ Schrittweise
+
+ Zerlegung des Dividenden in geeignete Vielfache des Divisors
+
+ Schrittweise Division:
+
+ 68 : 4 = 17 68 : 4 = 17
+
+ 40 : 4 = 10 40 : 4 = 10
+ 20 : 4 = 5 28 : 4 = 7
+ 8:4 = 2
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 50
+
+## F51
+Division: Strategien → Ableiten
+
+ Vereinfachen (nichts zurückrechnen): Hilfsaufgabe (Ergebnis zurückrechnen):
+
+ Der Dividend und der Divisor sind durch die
+ gleichen Zahlen teilbar bzw. lassen sich mit der
+ gleichen Zahl multiplizieren, ohne dass sich das Nachbaraufgabe
+ Ergebnis ändert.
+
+ Analogieaufgabe
+
+ Quelle, KIRA (DZM)
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 51
+
+## F52
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 52
+
+## F53
+Vor-/Nachteile der Notationsformen
+
+ Gleichungsschreibweise
+ Vorteil Nachteil
+ • Eignet sich für alle Rechenoperationen • Hoher Schreibaufwand
+ • Oft fern der tatsächlichen Denkwege der
+ Kinder
+
+ Rechenstrich / leerer Zahlenstrahl (ähnlich Pfeildarstellung)
+ Vorteil Nachteil
+ • Lösungswege sind plastisch darstellbar • Nur schrittweises Rechnen; stellenweises
+ • Wenige Notizen notwendig Rechnen nicht darstellbar
+ • Notation ähnelt Denkwegen der Kinder
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 53
+
+## F54
+Überblick
+
+ • Rückblick: Rechenstrategien bei Multiplikation und Division
+
+ • Verschiedene Rechenverfahren
+ • Kopfrechnen
+ • Halbschriftliches Rechnen
+ • Notationsformen
+ • Addition & Subtraktion
+ • Multiplikation
+ • Division
+ • Vor- und Nachteile der Notationsformen
+ • Forschungsergebnisse zu halbschriftlichen Rechenstrategien
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 54
+
+## F55
+Forschungsergebnisse
+
+ Erfolg unterschiedlicher Rechenmethoden in einer Studie von Selter (2000):
+
+ Addition Subtraktion Zur Studie (Selter, 2000)
+ • ca. 300 Kinder im 3. Schuljahr (ca. 9 Jahre alt)
+ Kopfrechnen 78 % 62 % • Klassentest: je 6 Additions- und 6 Subtraktionsaufgaben mit
+ dreistelligen Zahlen; Rechenmethode frei wählbar
+ Halbschriftlich 78 % 36 %
+ • Drei Messzeitpunkte: Februar Kl. 3 (vor den schriftlichen Verfahren),
+ Schriftlich 89 % 71 % Juni Kl. 3 (direkt danach), Oktober Kl. 4
+ • Ergänzend: Interviews mit 36 Kindern zu ihren Rechenwegen
+
+ Welche halbschriftlichen Rechenstrategien lassen sich bei den Kindern beobachten?
+ • Schrittweises und vor allem stellenweises Rechnen bei Addition und Subtraktion
+ • Schrittweises Rechnen bei Multiplikation und Division
+ • Ableiten wird bei allen vier Grundrechenarten kaum beobachtet
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 55
+
+## F56
+Forschungsergebnisse
+
+ Welche Rechenmethode wählen die Kinder bei 701 − 698? (Selter, 2000)
+ Februar Kl. 3 Juni Kl. 3 Oktober Kl. 4 Klassentest mit ca. 300 Kindern; Anteil der gewählten Rechenmethoden bei 701
+ − 698. Zahlen nach PIKAS-Infotext „Flexibles Rechnen“ (Selter, 2000).
+ Kopfrechnen 52,9 % 29,1 % 33,1 %
+ Halbschriftlich 35,2 % 6,0 % 8,6 %
+ Schriftlich 6,5 % 61,9 % 53,4 %
+ Mischformen 5,4 % 3,0 % 4,9 %
+
+ Was zeigt sich?
+ • Nach Einführung der schriftlichen Verfahren rechnet die Mehrheit auch 701 − 698 schriftlich –
+ obwohl die Aufgabe leicht im Kopf lösbar ist.
+ • Interviews: Keines von 27 Kindern, die im Februar im Kopf oder halbschriftlich rechneten, nutzte
+ das Ergänzen (14 schrittweise, 8 stellenweise, 5 Mischform).
+ • Unterrichtet war nur das schrittweise Rechnen → Ergänzen und Hilfsaufgabe gezielt
+ thematisieren.
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 56
+
+## F57
+Forschungsergebnisse
+
+ Wie Kinder am Rechenstrich halbschriftlich Aufgaben lösen (Sundermann & Selter, 1995)
+
+ „In Kino 4 sitzen 128 Personen.
+ Es kommen noch 96 hinzu.“ (S. 167)
+
+ (Abbildung: S. 168)
+
+ Zur Studie (Sundermann & Selter, 1995)
+ • Unterrichtsreihe in einer 3. Klasse (ca. 8–9 Jahre alt), rund 15 Stunden über etwa einen Monat, Zahlenraum bis 1000
+ → Welche
+ • Kontext: Rechenstrategien
+ Kino-Center lassen
+ in Schulnähe (18 Säle mit 98 sich
+ bis 444bei dendas
+ Plätzen), Kindern
+ die Klassebeobachten?
+ vorher besucht hatte
+ • Kinder rechneten auf eigenen Wegen am Rechenstrich, hielten ihre Wege in Rechentagebüchern fest und
+ stellten sie in Rechenkonferenzen vor
+ • Kein Test, sondern ein qualitativer Bericht aus dem Unterricht
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 57
+
+## F58
+Forschungsergebnisse
+
+ Wie Kinder am Rechenstrich halbschriftlich Aufgaben lösen (Sundermann & Selter, 1995)
+
+ „Im Kino 2 können 216 Personen sitzen.
+ Es sind schon 148 da.“ (S. 187)
+
+ (Abbildung: S. 169)
+
+ →Welche Rechenstrategien lassen sich bei den Kindern beobachten?
+
+ →Vorsicht: Nicht absolute Individualisierung, sondern rechnen auf eigenen Wegen erfordert auch,
+ ggf. effizientere Vorgehensweisen zu erwerben; Rechenkonferenzen geben dabei Orientierung
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 58
+
+## F59
+Forschungsergebnisse
+
+ Wie Kinder am Rechenstrich halbschriftlich Aufgaben lösen (Sundermann & Selter, 1995)
+
+ „Das bedeutet auch, als elegant und effizient geltende Rechenwege explizit zu thematisieren […]
+ die Schüler sollten allerdings nicht zu deren Nutzung verpflichtet werden.
+ Die Integration anderer Rechenwege in das eigene Strategiepotenzial erfolgte dadurch, dass in der
+ Lerngruppe zu beobachtende und als geeignet erscheinende Vorgehensweisen ausgewählte und
+ bei einer Reihe von Aufgaben nachvollzogen wurden.“ (S. 174)
+
+ • Reflexion bei der Anwendung von verschiedenen Rechenstrategien
+ • Reflexion über Vor- und Nachteile der verschiedenen Rechenstrategien
+ • Offenheit heißt nicht Beliebigkeit
+ So wurde es im Unterricht umgesetzt (Sundermann & Selter, 1995)
+ • Die Kinder hielten ihre Rechenwege in Rechentagebüchern fest und stellten sie in kurzen Rechenkonferenzen vor.
+ • Die Lehrerin regte effiziente Wege indirekt über Aufgaben wie „Rechne wie …“ an, ohne die Kinder darauf zu verpflichten.
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 59
+
+## F60
+STÄRKEN des halbschriftlichen Rechnens
+
+ • Ermöglichen individueller Wege in einem offenen Mathematikunterricht
+ • Flexibler Verwendung der Strategien in Hinblick auf vorliegende Zahlen und eigenes Können
+ • Wahrnehmung von Zahlen als Ganzes = anschaulich und verständlich; inhaltliche Überprüfung
+ von Rechnungen ist möglich; besseres Verständnis des Dezimalsystems und Förderung
+ tragfähiger Zahl-und Größenvorstellungen
+ • Beitrag zum Erwerb allgemeiner (prozessbezogener) mathematischer Kompetenzen durch
+ Austausch und Diskussion
+ • Differenzierungspotenzial
+ • Entlastung, dadurch Strategiesicherheit beim Kopfrechnen
+ • Kopfrechentraining
+ • Verständnisbasierte Vorbereitung auf die schriftlichen Rechenverfahren
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 60
+
+## F61
+SCHWÄCHEN des halbschriftlichen Rechnens
+
+ • Hohe Anforderung an die Lehrkräfte aufgrund der hohen Heterogenität
+ • Manche Schüler*innen und Lehrer*innen brauchen normierte Verfahren zur Orientierung
+ • V.a. für leistungsschwächere Schüler*innen ggf. zu herausfordernd
+ • Schüler*innen wenden oft keine unterschiedlichen Strategien an
+ • Schulbücher unterstützen halbschriftliche Vielfalt nicht
+ • Vielfalt bringt Problematik, z.B. sich verfestigende Fehlvorstellungen
+ • Nach Einführung der schriftlichen Rechenverfahren verlieren halbschriftliche Rechenstrategien
+ oft an Bedeutung
+ • Höhere Erfolgsquote bei schriftlichen Verfahren
+ • Schreib-und damit zeitaufwändig
+ • Schüler*innen ist der Mehrwert gegenüber Taschenrechnern schwer vermittelbar
+
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 61
+
+## F62
+Take Home Message
+
+ • Kopfrechnen und halbschriftliches Rechnen betonen das Rechnen mit Zahlen (nicht mit Ziffern)
+ und fokussieren das verständnisbasierte Operieren unter Rückgriff auf Rechengesetze und
+ Rechenvorteile.
+ • Es gibt drei Hauptstrategien mit leicht unterschiedlichen Ausprägungen entlang der vier
+ Grundrechenarten: Schrittweise Rechnen, Stellenweise Rechnen und Ableiten
+
+ Konsequenzen für den Unterricht:
+ • Halbschriftliche Rechenstrategien sollten im Unterricht auf jeden Fall thematisiert werden
+ • möglichst breites Spektrum an Strategien für möglichst viele Kinder
+ • für leistungsschwächere Kinder kann es auch reichen:
+ • nur einen halbschriftlichen Weg gemeinsam zu erschließen
+ • notwendige Voraussetzungen für diese halbschriftliche Strategie gründlich zu thematisieren
+ • Interpretationen (auch Fehlinterpretationen), die bei der Anwendung der Strategie unterlaufen, gründlich zu
+ thematisieren
+ • Halbschriftliches und schriftliches Rechnen hängt eng zusammen. Wichtig ist, nach Behandlung der schriftlichen
+ Rechenverfahren immer wieder auch auf die halbschriftlichen Strategien zurückzugreifen, um den verständigen
+ Umgang mit Zahlen (statt nur Ziffern) nicht zu verlieren
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 62
+
+## F63
+Literatur
+
+ • Sundermann B. & Selter, Ch. (1995). Halbschriftliches Rechnen auf eigenen Wegen. In G. N.
+ Müller & E. Ch. Wittmann (Hrsg.), Mit Kindern rechnen (S. 165-178). Grundschulverband.
+ • Selter, Ch. (2000). Vorgehensweisen von Grundschüler(inne)n bei Aufgaben zur Addition und
+ Subtraktion im Zahlenraum bis 1000. Journal für Mathematikdidaktik, 21(2000), S. 227-258).
+ • Helmerich, M. & Lengnink, K. (2013. Spürnasen Mathematik. Themenheft Zahlen und Rechnen
+ 3. Duden.
+ • Wittmann, E. Ch. & Müller, G. N. (2020). Handbuch produktiver Rechenübungen. Band II:
+ Halbschriftliches und schriftliches Rechnen. Klett Kallmeyer.
+ • Götze, D., Selter, Ch. & Zannetin, E. (2019). Das KIRA-Buch: Kinder rechnen anders. Verstehen
+ und Fördern im Mathematikunterricht. Kallmeyer.
+ • Baiker, A., Gutscher, A., Giesen, A., Knaudt, K., Schröter, C. & Selter, Ch. (2023).
+ Halbschriftliche Rechenstrategien – Vereinfachen / Hilfsaufgabe. Informationen für Lehrkräfte.
+ DZLM. https://maco.dzlm.de
+30. November 2026 Modul L1M-G1-A, WiSe 2026-27 63

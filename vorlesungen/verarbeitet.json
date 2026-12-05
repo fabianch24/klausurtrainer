@@ -1421,8 +1421,8 @@
    "ergebnis": "fehler",
    "grund": "pdftotext: Syntax Error: Document stream is empty\n",
    "stufe": 2,
-   "versuche": 3,
-   "zeit": "2026-12-05T06:30"
+   "versuche": 4,
+   "zeit": "2026-12-05T19:37"
   },
   "1ujrEEUvFLfWCbj_F55XyY7SDGW91Qk26": {
    "name": "Zwischenstandsliste.pdf",
@@ -1464,6 +1464,31 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-04T18:35"
+  },
+  "1-t3hnUgcGISeCjncdlK3pZWBkDKSSv49": {
+   "name": "6. Morphologie_2 Bereiche der Morphologie proto.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "kein-lernpfad",
+   "grund": "Einordnung: tutorium",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-05T19:35"
+  },
+  "1gcHQV0f6sAoiStduBnOAfxustsPAw-q9": {
+   "name": "G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf",
+   "ort": "Eingang/G1 Arithmetik",
+   "ergebnis": "einheit",
+   "nr": 8,
+   "titel": "Halbschriftliches Rechnen",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v08.json",
+    "material/g1-v08.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-05T19:37"
   }
  }
 }
