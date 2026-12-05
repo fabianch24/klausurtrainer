@@ -118,7 +118,7 @@ function zustand({ stufe, art, LANG }) {
       for (const f of r.funde) alle.push(wo + ' → ' + f);
       for (const f of r.routing) alle.push(wo + ' → Bereichswahl falsch: ' + f);
       if (r.quer > 0) alle.push(wo + ' → Seite scrollt quer (' + r.quer + ' px)');
-      if (r.reiter !== 5 || r.aktiv.trim() !== 'KI') alle.push(wo + ' → Reiter: ' + r.reiter + ', aktiv „' + r.aktiv + '“');
+      if (r.reiter !== (stufe === 'voll' ? 6 : 5) || r.aktiv.trim() !== 'KI') // ab 5.66 mit „Mein Tag“ als Reiter für Fabian (voll) alle.push(wo + ' → Reiter: ' + r.reiter + ', aktiv „' + r.aktiv + '“');
       if (OUT && (art !== 'laeuft')) await p.screenshot({ path: OUT + '/ki-' + name + '-' + thema + '-' + stufe + '-' + art + '.png', fullPage: true });
     }
     for (const f of fehler) alle.push(name + ' ' + thema + ' → Seitenfehler: ' + f);

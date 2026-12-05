@@ -101,9 +101,13 @@ function zeichneRahmen() {
     h("div", { class: "status" },
       h("button", { class: "pille serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "tag"]], kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
-  $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
-    h("button", { class: "tab", "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) },
+  // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
+  const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
+  const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
+  $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
+    h("button", { class: "tab" + (gewechselt && ziel === aktiv && !S.ergebnis ? " neu" : ""), "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) },
       namen.includes(a || "start") && !S.ergebnis ? h("span", { class: "tab-pille", "aria-hidden": "true" }) : null, ic(icon), text))));
 }
 const fachKlasse = (p) => "fach-" + p.id;

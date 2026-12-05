@@ -43,6 +43,8 @@ const DATEN = {
       if (d.token === 'test-ausweis' && d.was === 'stundenplan') plan = { ...plan, quelle: 'App', stand: '2026-11-27', eintraege: d.eintraege.map((e, i) => ({ ...e, id: e.id || 'neu' + i, kurz: String(e.kurz).trim() })) };
       const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben, stundenplan: plan } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben()
         : d.was === 'stundenplan' ? { ok: true, stundenplan: plan } : d.was === 'olat-code' ? { ok: true, code: 'ab'.repeat(32) }
+        : d.was === 'suche' && /Vorlesung$/.test(d.q) ? { ok: true, treffer: [{ name: d.q + ' – Testthema.pdf', pfad: 'Studium › BW-A Sb1 › Vorlesungen', url: 'https://drive.google.com/file/d/v', zeit: new Date().toISOString() }, { name: d.q + ' – Anderes Fach.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/w', zeit: new Date().toISOString() }] }
+        : d.was === 'suche' && d.q === 'Übung' ? { ok: true, treffer: [{ name: '06. Übung – Lösungsskizze.pdf', pfad: 'Studium › G1 Arithmetik › Übungen', url: 'https://drive.google.com/file/d/u6', zeit: '' }, { name: '07. Übung – Aufgabenblatt.pdf', pfad: 'Studium › G1 Arithmetik › Übungen', url: 'https://drive.google.com/file/d/u7', zeit: '' }] }
         : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
       route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) });
     });
@@ -62,17 +64,19 @@ const DATEN = {
     ok(await p.locator('[data-k="plan-raster-sb1-v-' + morgen + '"]').count() === 1 && await p.locator('[data-k="plan-raster"] .raster-kopf').count() >= 5, 'Stundenplan: Wochenraster mit Tagen als Spalten');
     await p.click('[data-k="plan-vor"]'); ok(await p.locator('[data-k="plan-raster-sb1-v-' + key(tag(8, 12, 0)) + '"]').count() === 1, 'Wochenraster: nächste Woche blättern');
     await p.click('[data-k="plan-zurueck"]');
-    // Diese Woche (ab 5.63): Veranstaltungen der Woche oben, Vorlesungen mit ihrer Einheit, darunter gleich die Suche
-    const heute = key(new Date());
-    await p.evaluate((k) => { const S = window.__kt.S; const E = S.einheiten['bwa-sb1'].filter((x) => x.lektionen.length).pop(); E.v.erstellt = k; E.v.datum = '';
-      S.tag.daten.stundenplan.eintraege.push({ id: 'sb1-heute', titel: 'Sb1', kurz: 'Sb1 heute', fach: 'BW-A Sb1', art: 'Vorlesung', tag: 1, von: '00:00', bis: '00:01', ort: '', termine: [k] }); window.__kt.render(); }, heute);
-    await p.waitForSelector('[data-k="woche-sb1-heute-' + heute + '"]');
-    ok(/Heute · 00:00–00:01 · Vorlesung/.test(await p.textContent('[data-k="woche-sb1-heute-' + heute + '"]')) && /Vorlesung \d+:/.test(await p.textContent('[data-k="woche-sb1-heute-' + heute + '"]')) && await p.locator('[data-k="woche-sb1-heute-' + heute + '"] button').count() === 1, 'Diese Woche: Vorlesung von heute mit ihrer Einheit und Knopf');
-    ok(await p.evaluate(() => { const q = (k) => document.querySelector('[data-k="' + k + '"]'); return !!(q('tag-woche').compareDocumentPosition(q('tag-suche')) & 4) && !!(q('tag-suche').compareDocumentPosition(q('tag-abgaben')) & 4); }), 'Diese Woche und Unterlagen suchen stehen oben');
-    ok(await p.locator('[data-k="tag-vorlesungen"]').count() === 0, 'Aktuelle Vorlesungen entfallen, wenn die Woche Veranstaltungen hat');
-    await p.click('[data-k="woche-sb1-heute-' + heute + '"]'); await p.waitForFunction(() => !document.querySelector('[data-k="tag-woche"]'));
-    ok(true, 'Diese Woche: Antippen öffnet die Vorlesung');
-    await p.evaluate(() => { const pl = window.__kt.S.tag.daten.stundenplan; pl.eintraege = pl.eintraege.filter((e) => e.id !== 'sb1-heute'); window.__kt.geh('tag'); }); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
+    // Mein Tag als eigener Reiter (ab 5.66)
+    ok(await p.locator('[data-k="nav-tag"][aria-current="page"]').count() === 1, 'Mein Tag hat einen eigenen Reiter');
+    ok(await p.locator('[data-k="tag-woche"], [data-k="tag-eingang"], [data-k="tag-vorlesungen"]').count() === 0, '„Diese Woche“ und „Neu aus Moodle und OLAT“ entfallen (5.66)');
+    // Stundenplan antippen öffnet die Folien der Vorlesung (ab 5.66)
+    await p.click('[data-k="plan-sb1-v-' + morgen + '"]'); await p.waitForSelector('[data-k="plan-offen-dateien"] a');
+    const nrSb1 = await p.evaluate((k) => window.__kt.S.tag.offen.nr, morgen);
+    ok(nrSb1 >= 1 && /Vorlesung \d+/.test(await p.textContent('[data-k="plan-offen"]')) && await p.locator('[data-k="plan-offen-dateien"] a').count() === 1 && /Testthema/.test(await p.textContent('[data-k="plan-offen-dateien"]'))
+      && anfragen.some((a) => a.was === 'suche' && a.q === String(nrSb1).padStart(2, '0') + '. Vorlesung') && /1YYoIkxgnJuKMVzBI5mytMH1g5Mud2VXy/.test(await p.getAttribute('[data-k="plan-offen-ordner"]', 'href')), 'Stundenplan: Vorlesung antippen zeigt ihre Folien aus Drive (nur das richtige Fach) und den Ordner');
+    await p.click('[data-k="plan-offen-zu"]'); ok(await p.locator('[data-k="plan-offen"]').count() === 0, 'Folien-Feld schließt');
+    await p.click('[data-k="plan-raster-g1-ue-' + morgen + '"]').catch(() => {}); await p.waitForTimeout(300);
+    if (await p.locator('[data-k="plan-offen-dateien"]').count()) ok(/07\. Übung – Aufgabenblatt[\s\S]*06\. Übung/.test(await p.textContent('[data-k="plan-offen-dateien"]')), 'Mathe-Übung antippen zeigt die neuesten Übungsblätter zuerst');
+    else ok(false, 'Mathe-Übung antippen zeigt die Übungsblätter');
+    await p.evaluate(() => { window.__kt.S.tag.offen = null; window.__kt.render(); });
     // Abgaben
     ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-stundenplan"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');
     ok(await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 3 && /3 offen/.test(await p.textContent('[data-k="tag-abgaben"] h2')) && /Erledigt \(2\)/.test(await p.textContent('[data-k="abg-erledigt"]')), 'Abgaben: 3 offen, 2 erledigt eingeklappt');
@@ -101,7 +105,6 @@ const DATEN = {
     ok(/Beginn vor Ende/.test(await p.textContent('[data-k="plan-meldung"]')) && anfragen.filter((a) => a.was === 'stundenplan').length === 1, 'Stundenplan: Ende vor Beginn wird nicht gespeichert');
     await p.click('[data-k="plan-abbrechen"]');
     ok(await p.locator('[data-k="plan-editor"]').count() === 0 && /SKW B/.test(await p.textContent('[data-k="tag-stundenplan"]')), 'Stundenplan: Abbrechen verwirft, Gespeichertes bleibt');
-    ok(/neue Fassung/.test(await p.textContent('[data-k="tag-eingang"]')), 'Eingang: neue Fassung einer Datei ist markiert');
     await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
     ok(/Folien zur Sitzung 05/.test(await p.textContent('[data-k="tag-suche"]')), 'Suche in Drive zeigt Treffer mit Pfad');
     await p.evaluate(() => { window.__kt_ausweis = 'falsch'; });

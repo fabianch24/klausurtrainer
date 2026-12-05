@@ -959,3 +959,16 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 .folie-nr { font-size: 13px; font-weight: 700; opacity: .7; white-space: nowrap; }
 .folie-eintrag ul { margin: 6px 0 0; padding-left: 20px; }
 .folie-eintrag li { margin: 3px 0; overflow-wrap: anywhere; }
+
+/* Reiterleiste bewegt sich wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach, beim Wechsel hüpft das neue Symbol */
+.tab .ic { transition: transform .18s cubic-bezier(.3, 1.5, .5, 1); }
+.tab:active .ic { transform: scale(.84); }
+.bewegt .tab.neu .ic { animation: reiter-tipp .42s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes reiter-tipp { 40% { transform: scale(.78) translateY(1px); } }
+#tabs .innen.sechs .tab { font-size: .7rem; letter-spacing: -.01em; }
+#tabs .innen.sechs .tab .ic { width: 24px; height: 24px; }
+/* Stundenplan: Veranstaltung antippen öffnet ihre Folien (ab 5.66) */
+.tag-zeile[role="button"], .raster-block[role="button"] { cursor: pointer; }
+.tag-zeile[role="button"]:active, .raster-block[role="button"]:active { transform: scale(.98); }
+.tag-zeile.plan-gewaehlt, .raster-block.plan-gewaehlt { box-shadow: 0 0 0 2px var(--fach, var(--blau)); }
+.plan-offen { gap: 10px; padding: 12px; border-radius: 16px; background: color-mix(in srgb, var(--fach, var(--blau)) 9%, var(--blatt)); border: 1px solid color-mix(in srgb, var(--fach, var(--blau)) 30%, transparent); }

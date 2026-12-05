@@ -73,7 +73,7 @@ function planNaechste(n) { // die nächsten Veranstaltungen ab jetzt, laufende z
 function planZeile(e, key, amTag) {
   const t = jetzt(), laeuft = planMs(key, e.von) <= t && t < planMs(key, e.bis), vorbei = planMs(key, e.bis) <= t;
   const parallel = amTag.find((x) => x.id !== e.id && planMin(x.von) < planMin(e.bis) && planMin(e.von) < planMin(x.bis));
-  return h("div", { class: "tag-zeile" + fachFarbe(e.fach) + (vorbei ? " plan-vorbei" : ""), "data-k": "plan-" + e.id + "-" + key },
+  return h("div", { class: "tag-zeile" + fachFarbe(e.fach) + (vorbei ? " plan-vorbei" : "") + (planOffenIst(e, key) ? " plan-gewaehlt" : ""), "data-k": "plan-" + e.id + "-" + key, role: "button", tabindex: "0", onclick: () => planOeffnen(e, key), onkeydown: (ev) => { if (ev.key === "Enter") planOeffnen(e, key); } },
     h("span", { class: "tag-punkt", style: "background:var(--fach)" }),
     h("span", { class: "mono tag-zeit" }, e.von + "–" + e.bis),
     h("span", { class: "dehn stapel", style: "gap:0" },
@@ -140,7 +140,7 @@ function planRaster() {
     for (const e of am) { let s = ende.findIndex((x) => x <= planMin(e.von)); if (s < 0) s = ende.length; ende[s] = planMin(e.bis); spur.push(s); }
     const n = Math.max(1, ende.length);
     return h("div", { class: "raster-tag" + (k === heute ? " heute" : ""), style: "height:" + hoehe + "px;--px:" + PX + "px" },
-      am.map((e, i) => h("div", { class: "raster-block" + fachFarbe(e.fach) + (n > 1 ? " geteilt" : "") + (planMs(k, e.bis) <= t ? " plan-vorbei" : ""), "data-k": "plan-raster-" + e.id + "-" + k,
+      am.map((e, i) => h("div", { class: "raster-block" + fachFarbe(e.fach) + (n > 1 ? " geteilt" : "") + (planMs(k, e.bis) <= t ? " plan-vorbei" : "") + (planOffenIst(e, k) ? " plan-gewaehlt" : ""), "data-k": "plan-raster-" + e.id + "-" + k, role: "button", onclick: () => planOeffnen(e, k),
         title: e.von + "–" + e.bis + " " + (e.kurz || e.titel) + (e.art ? " (" + e.art + ")" : "") + (e.ort ? ", " + e.ort : ""),
         style: "top:" + (planMin(e.von) - ab * 60) * PX / 60 + "px;height:" + (planMin(e.bis) - planMin(e.von)) * PX / 60 + "px;left:" + spur[i] * 100 / n + "%;width:" + 100 / n + "%" },
         h("span", { class: "fett raster-l" }, e.kurz || e.titel), h("span", { class: "fett raster-k" }, planKuerzel(e)), e.ort ? h("span", { class: "leise raster-o" }, e.ort.split(",").pop().trim()) : null)));
@@ -154,6 +154,55 @@ function planRaster() {
       h("div", { class: "raster-zeiten", style: "height:" + hoehe + "px" }, Array.from({ length: bis - ab }, (_, i) => h("span", { class: "mini leise", style: "top:" + i * PX + "px" }, ab + i + ":00"))),
       tage.map(spalte)));
 }
+// Folien aus dem Stundenplan (ab 5.66, Fabian: „beim Stundenplan auf die Vorlesung drücken und zu den Folien weitergeleitet werden,
+// bei der Mathe-Übung die Mathe-Übungsblätter“; ersetzt „Diese Woche“, das nur schon verarbeitete Vorlesungen zeigte). Sucht über die
+// vorhandene Drive-Suche des Google-Skripts: Vorlesung N heißt in Drive „NN. Vorlesung – Thema“, N zählt die Vorlesungstermine des Fachs.
+// Übungen zeigen die neuesten Blätter („07. Übung – Aufgabenblatt“). Dazu der Ordner in Drive und, falls verarbeitet, die Einheit im Lernpfad.
+const PLAN_ORDNER = { "G1 Arithmetik": { v: "1yK0Din4qNzcA3Znpb4gzfxIIIle6qYwf", u: "1HL4XsqX7pvJ-el2ahNbSktlP70Y0U_Fi" }, "BW-A Sb1": { v: "1YYoIkxgnJuKMVzBI5mytMH1g5Mud2VXy" },
+  "BW-A Sb2": { v: "142DiL9r9mV_nAmHxPRmqI6A65g9ep88e" }, "FD1 Literaturdidaktik": { v: "1_GuzX8t8y-pRAfWJfdWEActM1FWVXJxM" }, "FW1 Sprachwissenschaft": { v: "1xCgDXIPnoYkBrLmEGEVAGI5RfCY5ZE0Q" },
+  "Ästhetische Bildung": { v: "1gP-SP3suU9nV2G4ucHxSIMl7NyB8l6wz" } };
+const planUebung = (e) => /übung|tutorium/i.test(e.art || "");
+const planOffenIst = (e, key) => !!(S.tag.offen && S.tag.offen.id === e.id && S.tag.offen.key === key);
+function planNummer(e, key) { // die wievielte Vorlesung (oder Übung) des Fachs an diesem Tag ist
+  const alle = new Set(); for (const x of (planDaten() || { eintraege: [] }).eintraege) if (x.fach === e.fach && planUebung(x) === planUebung(e)) for (const t of x.termine || []) alle.add(t);
+  return [...alle].sort().indexOf(key) + 1;
+}
+function planEinheit(e, key, nr) { // passende Einheit im Lernpfad: Datum aus den Folien, sonst die gleiche Nummer
+  if (planUebung(e)) return null;
+  const pm = moduleZuFach(e.fach), fertig = (E) => E.lektionen.length || (E.v && E.v.recap);
+  for (const { p, m } of pm) for (const E of S.einheiten[m.id] || []) if (fertig(E) && vlDaten(E.v && E.v.datum).includes(key)) return { p, m, E };
+  for (const { p, m } of pm) for (const E of S.einheiten[m.id] || []) if (fertig(E) && E.nr === nr) return { p, m, E };
+  return null;
+}
+async function planOeffnen(e, key) {
+  if (planOffenIst(e, key)) { S.tag.offen = null; return render(); }
+  const ue = planUebung(e), nr = planNummer(e, key), o = { id: e.id, key, e, nr, ue, laedt: true, treffer: [] };
+  S.tag.offen = o; render();
+  setTimeout(() => { const el = $app.querySelector('[data-k="plan-offen"]'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: BEWEGT ? "smooth" : "auto", block: "nearest" }); }, 30);
+  const ordner = "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen"), nn = String(nr).padStart(2, "0");
+  try {
+    const tr = ((await brueckeRuf({ was: "suche", q: ue ? "Übung" : nn + ". Vorlesung" })).treffer || []).filter((t) => t && t.pfad === ordner && t.url);
+    o.treffer = ue ? tr.sort((a, b) => b.name.localeCompare(a.name, "de", { numeric: true })).slice(0, 4) : tr.filter((t) => new RegExp("^0?" + nr + "\\.").test(t.name));
+  } catch (err) { o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
+  o.laedt = false; if (S.tag.offen === o) render();
+}
+function planOffenTeil() {
+  const o = S.tag.offen; if (!o) return null;
+  const e = o.e, kommt = planMs(o.key, e.bis) > jetzt(), ord = (PLAN_ORDNER[e.fach] || {})[o.ue ? "u" : "v"], vl = planEinheit(e, o.key, o.nr);
+  return h("div", { class: "plan-offen stapel" + fachFarbe(e.fach), "data-k": "plan-offen", role: "region", "aria-label": "Unterlagen zu " + (e.kurz || e.titel) },
+    h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "tag-punkt", style: "background:var(--fach)" }),
+      h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel) + (o.ue ? " · " + (e.art || "Übung") : o.nr ? " · Vorlesung " + o.nr : "")),
+        h("span", { class: "mini leise" }, tagName(o.key) + " · " + e.von + "–" + e.bis)),
+      knopf("Schließen", () => { S.tag.offen = null; render(); }, "plan-offen-zu", "klein zweit")),
+    o.laedt ? h("p", { class: "klein leise" }, "Sucht in Drive …")
+      : o.fehler ? h("p", { class: "fehler klein" }, o.fehler)
+      : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
+          h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? "Übungsblatt in Drive" : "Folien in Drive"))))
+      : h("p", { class: "klein leise", "data-k": "plan-offen-leer" }, o.ue ? "Noch keine Übungsblätter in Drive." : kommt ? "Die Folien kommen zur Vorlesung. Die App schaut kurz nach Beginn und nach dem Ende nach." : "Die Folien zu Vorlesung " + o.nr + " sind noch nicht in Drive. Moodle und OLAT werden zu den Vorlesungszeiten und morgens und abends abgefragt."),
+    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
+      vl ? knopf(vl.E.v && vl.E.v.recap ? "Zusammenfassung lesen" : "Im Lernpfad üben", () => vorlesungOeffnen(vl), "plan-offen-lernpfad", "klein") : null,
+      ord ? h("a", { class: "knopf klein zweit", href: "https://drive.google.com/drive/folders/" + ord, target: "_blank", rel: "noopener", "data-k": "plan-offen-ordner" }, o.ue ? "Alle Übungsblätter" : "Alle Folien") : null));
+}
 function stundenplanTeil() {
   const roh = S.tag.daten && S.tag.daten.stundenplan, p = planDaten(), heute = lokalerTag(jetzt());
   const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis);
@@ -164,7 +213,8 @@ function stundenplanTeil() {
     : h("div", { class: "stapel", style: "gap:10px" },
       frei ? h("p", { class: "klein", "data-k": "plan-frei" }, (frei.text || "Vorlesungsfrei") + " bis " + tagName(frei.bis) + ".") : null,
       naechste ? planTag(naechste.key) : h("p", { class: "klein leise" }, "Keine Veranstaltungen mehr in diesem Semester."),
-      planRaster());
+      planRaster(), planOffenTeil(),
+      h("p", { class: "mini leise" }, "Tippe auf eine Veranstaltung: Vorlesungen öffnen ihre Folien, die Mathe-Übung ihre Übungsblätter."));
   return h("section", { class: "blatt stapel", "data-k": "tag-stundenplan" },
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("h2", { class: "tag-titel dehn" }, ic("kalender"), "Stundenplan"),
       p && !S.tag.planEdit ? knopf("Bearbeiten", () => { S.tag.planEdit = JSON.parse(JSON.stringify(p.eintraege)); S.tag.planMeldung = null; render(); }, "plan-bearbeiten", "klein zweit") : null),
@@ -321,36 +371,13 @@ function klausurenTeil() {
 }
 // Aktuelle Vorlesungen (ab 5.57, Fabian: „die aktuellen Folien der Woche auf einen Blick, sodass ich sofort draufgehen kann“): je Fach
 // die neueste Vorlesung mit Stoff, Antippen öffnet die Zusammenfassung (Recap) oder die Vorlesung im Lernpfad. „Neu“ bis 7 Tage nach dem Erstellen.
-function neuesteVorlesungen() {
-  const out = [];
-  for (const p of (S.index && S.index.pruefungen) || []) for (const m of modsVon(p)) {
-    const E = [...(S.einheiten[m.id] || [])].reverse().find((x) => x.lektionen.length || (x.v && x.v.recap));
-    if (E && !out.some((o) => o.E === E)) out.push({ p, m, E, neu: !!(E.v && E.v.erstellt) && tagNr(jetzt()) - tagNr(Date.parse(E.v.erstellt + "T12:00:00")) <= 7 });
-  }
-  return out;
-}
 function vorlesungOeffnen(o) {
   ls.set("kt-pid", o.p.id);
   if (o.E.v && o.E.v.recap) return geh("recap", { pid: o.p.id, mid: o.m.id, nr: o.E.nr });
   ls.set("kt-mid", o.m.id); geh("pruefung", { pid: o.p.id });
   setTimeout(() => { const el = $app.querySelector('[data-k="einheit-' + o.m.id + '-' + o.E.nr + '"]'); if (el) el.scrollIntoView({ block: "start" }); }, 60);
 }
-function vorlesungenTeil() {
-  const vs = neuesteVorlesungen();
-  if (!vs.length) return null;
-  return h("section", { class: "blatt stapel", "data-k": "tag-vorlesungen" },
-    h("h2", { class: "tag-titel" }, ic("buch"), "Aktuelle Vorlesungen"),
-    h("div", { class: "stapel", style: "gap:8px" }, vs.map((o) => h("div", { class: "abgabe tag-vl" + fachFarbe(o.p.code), "data-k": "vl-" + o.m.id + "-" + o.E.nr, onclick: () => vorlesungOeffnen(o), style: "cursor:pointer" },
-      h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;flex:1 1 auto;overflow-wrap:anywhere" },
-        h("span", { class: "mini leise" }, umbrechbar(teilName(o.m)) + " · Vorlesung " + o.E.nr + (o.neu ? " · neu" : "")),
-        h("span", { class: "fett" }, umbrechbar(o.E.titel))),
-      h("button", { type: "button", class: "knopf klein zweit abgabe-knopf", "aria-label": "Öffnen: " + o.E.titel }, o.E.v && o.E.v.recap ? "Lesen" : "Lernpfad")))),
-    h("p", { class: "mini leise" }, "Je Fach die neueste Vorlesung. Antippen öffnet die Zusammenfassung."));
-}
-// Diese Woche (ab 5.63, Fabian: „alle Vorlesungen der Woche oben sehen, genauso wie Unterlagen suchen“): jede Veranstaltung der laufenden
-// Woche aus dem Stundenplan, Vorlesungen mit ihrer Einheit im Lernpfad, sobald die Folien verarbeitet sind. Zuordnung über das Fach
-// (Stundenplan „BW-A Sb1“ zu Modul „BW-A Sb1“, „FD1 Literaturdidaktik“ zu „Literaturdidaktik“) und den Termin: zuerst das Datum der
-// Vorlesung aus den Folien, sonst die erste noch freie Einheit, die zwischen einem Tag vorher und sechs Tagen nachher erstellt wurde.
+// Datum einer Vorlesung aus den Folien (für die Einheit im Lernpfad, ab 5.63)
 const MONATE = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"];
 function vlDaten(text) { // „2. Dezember 2026“, „23.11.2026/25.11.2026“ -> ["2026-12-02"], ["2026-11-23", "2026-11-25"]
   const aus = [], t = String(text || "");
@@ -363,40 +390,6 @@ function moduleZuFach(fach) {
   if (!f) return aus;
   for (const p of (S.index && S.index.pruefungen) || []) for (const m of modsVon(p)) if (m.kurz === f || f.endsWith(" " + m.kurz)) aus.push({ p, m });
   return aus;
-}
-function wocheTage() { // Montag bis Sonntag der laufenden Woche
-  const d = new Date(lokalerTag(jetzt()) + "T12:00:00"); d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
-  return Array.from({ length: 7 }, (_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return lokalerTag(x.getTime()); });
-}
-function wocheListe() {
-  const tage = wocheTage(), termine = [];
-  for (const key of tage) for (const e of planAm(key)) termine.push({ e, key });
-  const vergeben = new Set(), zuordnen = (pm, pruef) => { for (const { p, m } of pm) for (const E of S.einheiten[m.id] || []) { const id = m.id + ":" + E.nr; if (!vergeben.has(id) && (E.lektionen.length || (E.v && E.v.recap)) && pruef(E)) { vergeben.add(id); return { p, m, E }; } } return null; };
-  for (const t of termine) t.pm = /vorlesung/i.test(t.e.art || "") ? moduleZuFach(t.e.fach) : [];
-  for (const t of termine) t.vl = t.pm.length ? zuordnen(t.pm, (E) => vlDaten(E.v && E.v.datum).includes(t.key)) : null;
-  for (const t of termine) if (t.pm.length && !t.vl) t.vl = zuordnen(t.pm, (E) => { const er = E.v && E.v.erstellt; if (!/^\d{4}-\d\d-\d\d$/.test(er || "")) return false; const n = tagNr(Date.parse(er + "T12:00:00")) - tagNr(Date.parse(t.key + "T12:00:00")); return n >= -1 && n <= 6 && !vlDaten(E.v.datum).length; });
-  return termine;
-}
-function wocheTeil() {
-  const p = planDaten();
-  if (!p) return null;
-  const liste = wocheListe(), heute = lokalerTag(jetzt()), t0 = jetzt();
-  if (!liste.length) return null;
-  return h("section", { class: "blatt stapel", "data-k": "tag-woche" },
-    h("h2", { class: "tag-titel" }, ic("buch"), "Diese Woche"),
-    h("div", { class: "stapel", style: "gap:8px" }, liste.map(({ e, key, vl, pm }) => {
-      const vorbei = planMs(key, e.bis) <= t0, laeuft = planMs(key, e.von) <= t0 && !vorbei;
-      // OLAT-Fächer (ab 5.64, Text ab 5.65): Folien holt der OLAT-Abruf auf GitHub, sobald sie in OLAT stehen
-      const olat = /^(FW1|G1)\b|Ästhetische/.test(e.fach || "");
-      const status = vl ? "Vorlesung " + vl.E.nr + ": " + vl.E.titel : !pm.length ? null : vorbei ? (olat ? "Noch keine Folien in OLAT. Der Abruf schaut zu den Vorlesungszeiten und morgens und abends nach." : "Folien noch nicht verarbeitet") : "Folien kommen zur Vorlesung";
-      return h("div", { class: "abgabe tag-vl" + fachFarbe(e.fach) + (vorbei && !vl ? " plan-vorbei" : "") + (key === heute ? " woche-heute" : ""), "data-k": "woche-" + e.id + "-" + key, onclick: vl ? () => vorlesungOeffnen(vl) : null, style: vl ? "cursor:pointer" : null },
-        h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;flex:1 1 auto;overflow-wrap:anywhere" },
-          h("span", { class: "mini leise" }, tagName(key) + " · " + e.von + "–" + e.bis + (e.art ? " · " + e.art : "") + (laeuft ? " · jetzt" : "")),
-          h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel)),
-          status ? h("span", { class: "klein" + (vl ? "" : " leise") }, umbrechbar(status)) : null),
-        vl ? h("button", { type: "button", class: "knopf klein zweit abgabe-knopf", "aria-label": "Öffnen: " + vl.E.titel }, vl.E.v && vl.E.v.recap ? "Lesen" : "Lernpfad") : null);
-    })),
-    h("p", { class: "mini leise" }, "Alle Veranstaltungen von Montag bis Sonntag. Neue Folien holt die App kurz nach Beginn und nach Ende jeder Vorlesung."));
 }
 async function tagSuchen(q) {
   S.tag.q = String(q || "").trim(); if (S.tag.q.length < 2) return;
@@ -413,10 +406,6 @@ function viewTag() {
       knopf(S.tag.laedt ? "Lädt …" : "Aktualisieren", () => tagLaden(), "tag-neu", "klein zweit", { disabled: S.tag.laedt })),
     S.tag.fehler ? h("p", { class: "fehler klein", "data-k": "tag-fehler" }, S.tag.fehler) : null,
     d.stand ? h("span", { class: "mini leiser" }, "Stand " + tagUhr(d.stand) + " Uhr") : null);
-  const neu = Array.isArray(d.eingang) ? d.eingang : [];
-  const eingang = h("section", { class: "blatt stapel", "data-k": "tag-eingang" }, h("h2", { class: "tag-titel" }, ic("ordner"), "Neu aus Moodle und OLAT"),
-    teilFehler(d.eingang) ? h("p", { class: "fehler klein" }, "Google Drive nicht lesbar.") : !neu.length ? h("p", { class: "klein leise" }, d.eingang ? "Nichts Neues in den letzten 14 Tagen." : "Noch nichts geladen.")
-      : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit))), f.aktualisiert ? "neue Fassung" : ""].filter(Boolean).join(" · "))))));
   const tr = S.tag.treffer;
   const suche = h("section", { class: "blatt stapel", "data-k": "tag-suche" }, h("h2", { class: "tag-titel" }, ic("lupe"), "Unterlagen suchen"),
     h("form", { class: "eingabe-zeile", onsubmit: (ev) => { ev.preventDefault(); tagSuchen(ev.currentTarget.q.value); } },
@@ -424,8 +413,8 @@ function viewTag() {
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  const woche = wocheTeil(); // ab 5.63 oben: die Woche und die Suche, „Aktuelle Vorlesungen“ nur noch ohne Veranstaltungen in dieser Woche
-  return [kopf, woche, suche, klausurenTeil(), woche ? null : vorlesungenTeil(), abgabenTeil(), stundenplanTeil(), eingang];
+  // ab 5.66: „Diese Woche“ und „Neu aus Moodle und OLAT“ entfallen (Fabian: unnötig), die Folien öffnet der Stundenplan
+  return [kopf, suche, klausurenTeil(), abgabenTeil(), stundenplanTeil()];
 }
 // Kurzer Blick auf der Startseite (nur für Fabian): Klausur in den nächsten zwei Wochen (ab 5.51), nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
 function tagKarte() {
