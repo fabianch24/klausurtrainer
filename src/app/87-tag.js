@@ -386,7 +386,9 @@ function wocheTeil() {
     h("h2", { class: "tag-titel" }, ic("buch"), "Diese Woche"),
     h("div", { class: "stapel", style: "gap:8px" }, liste.map(({ e, key, vl, pm }) => {
       const vorbei = planMs(key, e.bis) <= t0, laeuft = planMs(key, e.von) <= t0 && !vorbei;
-      const status = vl ? "Vorlesung " + vl.E.nr + ": " + vl.E.titel : !pm.length ? null : vorbei ? "Folien noch nicht verarbeitet" : "Folien kommen zur Vorlesung";
+      // OLAT-Fächer (ab 5.64): Folien kommen nur über den Studium-Helfer in Chrome am PC, das Google-Skript erreicht OLAT nicht
+      const olat = /^(FW1|G1)\b|Ästhetische/.test(e.fach || "");
+      const status = vl ? "Vorlesung " + vl.E.nr + ": " + vl.E.titel : !pm.length ? null : vorbei ? (olat ? "Noch keine Folien. Sie kommen aus OLAT über den Studium-Helfer in Chrome am PC." : "Folien noch nicht verarbeitet") : "Folien kommen zur Vorlesung";
       return h("div", { class: "abgabe tag-vl" + fachFarbe(e.fach) + (vorbei && !vl ? " plan-vorbei" : "") + (key === heute ? " woche-heute" : ""), "data-k": "woche-" + e.id + "-" + key, onclick: vl ? () => vorlesungOeffnen(vl) : null, style: vl ? "cursor:pointer" : null },
         h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;flex:1 1 auto;overflow-wrap:anywhere" },
           h("span", { class: "mini leise" }, tagName(key) + " · " + e.von + "–" + e.bis + (e.art ? " · " + e.art : "") + (laeuft ? " · jetzt" : "")),
