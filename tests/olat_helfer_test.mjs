@@ -39,7 +39,7 @@ ok(await K.anmeldung() === false, "Anmeldeseite gilt als abgemeldet (ab 1.4)");
 globalThis.fetch = async () => new Response("<html>Bitte anmelden</html>");
 ok((await K.abgleich({ bekannt: {}, start: null }, async () => {})).abgemeldet === true, "Abgemeldet wird erkannt");
 
-// Moodle-Zugang (ab 5.39, werkzeug/olat-helfer/moodle.js): Token nur weiterreichen, nie anzeigen oder speichern
+/* Moodle-Teil des Studium-Helfers (moodle.js) ist seit 05.12.2026 entfernt (Fabian), den Zugang erneuert der OLAT-Abruf auf GitHub.
 const hoerer = [], anBruecke = [], moodleSeiten = [];
 let lage = "abgelaufen";
 const T_NEU = "d".repeat(32), appOrt = "moodlemobile://token=" + Buffer.from("x:::" + T_NEU).toString("base64");
@@ -73,6 +73,7 @@ ok(mh.zustand === "anmelden" && anBruecke.length === 1 && moodleSeiten.length ==
 lage = "moodle-weg"; anBruecke.length = moodleSeiten.length = 0;
 mh = await MH.pruefen();
 ok(mh.zustand === "offen" && moodleSeiten.length === 0, "Moodle nicht erreichbar: später noch einmal, nichts geholt");
+*/
 
 console.log(fehler ? `OLAT-Helfer: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `OLAT-Helfer: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

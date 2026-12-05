@@ -59,7 +59,7 @@ jobs:
       - name: Folien lesen können
         run: (command -v pdftotext && command -v tesseract && tesseract --list-langs 2>/dev/null | grep -qx deu) || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-deu)
       # Ab 5.65: OLAT ohne PC. Meldet sich mit Fabians HRZ-Zugang (nur hier gesetzt, verschlüsselte Geheimnisse) bei OLAT an und legt
-      # neue Dateien über die Web-App in Drive › Claude › Studium › Claude › Eingang ab. Fehlt der Zugang, wird der Schritt übersprungen.
+      # neue Dateien über die Web-App direkt in die Fachordner von Drive › Claude › Studium ab. Fehlt der Zugang, wird der Schritt übersprungen.
       - name: OLAT-Dateien holen
         id: olat
         continue-on-error: true

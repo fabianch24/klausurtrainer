@@ -149,7 +149,7 @@ export async function moodleZugang(K) {
   const body = new URLSearchParams({ username: env.OLAT_BENUTZER, password: env.OLAT_PASSWORT, service: "moodle_mobile_app" }).toString();
   const r = await holen(MOODLE + "/login/token.php", { method: "POST", body, headers: { "content-type": "application/x-www-form-urlencoded" }, redirect: "error", signal: AbortSignal.timeout(60000) });
   let j = {}; try { j = await r.json(); } catch (e) { /* unten */ }
-  if (!/^[0-9a-f]{32}$/i.test(j.token || "")) { log("[moodle] Neuer Zugang ging nicht (" + (j.errorcode || "HTTP " + r.status) + "). Der Studium-Helfer in Chrome kann ihn weiter erneuern."); return "abgelehnt"; }
+  if (!/^[0-9a-f]{32}$/i.test(j.token || "")) { log("[moodle] Neuer Zugang ging nicht (" + (j.errorcode || "HTTP " + r.status) + "). Der nächste Lauf versucht es wieder."); return "abgelehnt"; }
   await webApp(K, { was: "moodle-zugang", wert: j.token });
   log("[moodle] Zugang war abgelaufen und ist erneuert.");
   return "erneuert";
@@ -183,9 +183,9 @@ export async function lauf(K) {
   }
   log("[olat] Angemeldet.");
   delete stand.abgelehnt;
-  // Schon in Drive? (Dateiname im Fachordner oder im Eingang, z. B. vom Studium-Helfer in Chrome geladen)
+  // Schon in Drive? (Dateiname irgendwo im Fach, auch unter Claude/Literatur/<Fach> oder Claude/Material/<Fach>)
   let inDrive = new Set();
-  try { inDrive = new Set((await webApp(K, { was: "alle" })).dateien.map((d) => (d.pfad.split("/").find((t) => !/^(Claude|Eingang)$/.test(t)) || "") + "|" + d.name.toLowerCase())); }
+  try { inDrive = new Set((await webApp(K, { was: "alle" })).dateien.map((d) => (d.pfad.split("/").find((t) => !/^(Claude|Eingang|Literatur|Material|Abgabe-Hinweise)$/.test(t)) || "") + "|" + d.name.toLowerCase())); }
   catch (e) { log("[olat] Drive-Liste nicht verfügbar (" + e.message + "), lade ohne Abgleich."); }
   const OK = kern(f, wurzel);
   let geladen = 0, uebersprungen = 0;

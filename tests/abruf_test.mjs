@@ -78,7 +78,7 @@ ctx.DriveApp = { getFolderById: (id) => id === "1q_pwTVZUmea5JOUlnqjB3GjuBarsptP
 const post = (body) => JSON.parse(vm.runInContext("doPost(" + JSON.stringify({ postData: { contents: JSON.stringify(body) } }) + ")", ctx));
 const tag = post({ was: "tag", token: token(FB) });
 ok(tag.ok && !("termine" in tag) && !("mails" in tag) && tag.stundenplan, "Mein Tag: ohne Termine und Mails, mit Stundenplan (ab 5.40)");
-ok(tag.eingang.length === 1 && tag.eingang[0].fach === "FD1 Literaturdidaktik", "Mein Tag: neue Dateien im Eingang mit Fach, alte nicht");
+ok(Array.isArray(tag.eingang) && tag.eingang.length === 0, "Mein Tag: ohne abgelegte Dateien ist „Neu aus Moodle und OLAT“ leer");
 ok(post({ was: "tag", token: token({ ...FB, email: "freund@test.de" }) }).grund === "person", "Mein Tag: anderes Konto bekommt nichts");
 ok(post({ was: "tag", token: token({ ...FB, email_verified: false }) }).grund === "person", "Mein Tag: unbestätigte E-Mail bekommt nichts");
 ok(post({ was: "tag", token: token({ ...FB, aud: "anderes-projekt" }) }).grund === "iss", "Mein Tag: Ausweis eines anderen Firebase-Projekts gilt nicht");
@@ -197,18 +197,26 @@ ok(post({ was: "alle", token: token(FB) }).fehler === "was", "Drive-Wissen: nur 
 
 // Ablage im Eingang (Nachbildung von DriveApp und Utilities, auch für spätere Prüfungen)
 const mitAblage = (o) => Object.assign(o, { createFolder: (n) => mitAblage(haengen(o, wOrdner("neu-" + n, n))), getFilesByName: (n) => iterW(o.dateien.filter((d) => d.getName() === n)),
-  createFile: (blob) => { const d = wDatei("olat-" + o.dateien.length, blob.name, o); d.typ = blob.typ; d.bytes = blob.bytes; return d; } });
-mitAblage(eingang); mitAblage(fd1);
+  createFile: (blob) => { const d = wDatei("olat-" + o.dateien.length, blob.name, o); d.typ = blob.typ; d.bytes = blob.bytes; d.getUrl = () => "https://drive.test/" + blob.name; return d; } });
+mitAblage(studium); mitAblage(eingang); mitAblage(fd1);
 ctx.Utilities = { ...ctx.Utilities, getUuid: () => crypto.randomUUID(), base64Decode: (s) => signed(Buffer.from(s, "base64")),
   newBlob: (b, typ, name) => ({ bytes: b, typ, name, getDataAsString: () => Buffer.from(b.map((x) => x & 255)).toString("utf8"), setName(n) { this.name = n; return this; } }) };
 // OLAT vom iPhone gestrichen (5.47): Der Empfang für Code und Dateien ist entfernt, beides wird abgelehnt
 ok(post({ was: "olat-datei", code: "x".repeat(64), fach: "FD1 Literaturdidaktik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung" && post({ was: "olat-code", token: token(FB) }).fehler === "was", "OLAT vom iPhone: Code und Dateien werden nicht mehr angenommen");
 // OLAT-Abruf auf GitHub (ab 5.65): legt Dateien im Eingang ab, nur mit dem Ausweis des Lernpfad-Workflows und nur für bekannte Fächer
 const oa = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
-const fw1 = eingang.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft");
-ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Datei landet in Eingang/Fach (" + JSON.stringify(oa) + ")");
+const fw1 = (studium.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft") || { unter: [] }).unter.find((o) => o.getName() === "Vorlesungen");
+ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Folien landen direkt in Fach/Vorlesungen, ohne Eingang (" + JSON.stringify(oa) + ")");
 const nochmal = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
-ok(nochmal.ok && nochmal.schon && fw1.dateien.filter((d) => /^EV9 Morphologie/.test(d.getName())).length === 1, "OLAT-Abruf: gleiche Datei im Eingang wird nicht doppelt abgelegt");
+ok(nochmal.ok && nochmal.schon && fw1.dateien.filter((d) => /^EV9 Morphologie/.test(d.getName())).length === 1, "OLAT-Abruf: gleiche Datei im Zielordner wird nicht doppelt abgelegt");
+ok(post({ was: "tag", token: token(FB) }).eingang.some((x) => x.name === "EV9 Morphologie.pdf" && x.fach === "FW1 Sprachwissenschaft"), "Mein Tag: zeigt neu abgelegte Dateien");
+const ziel = (f, nm) => vm.runInContext("zielPfad_", ctx)(f, nm).join("/");
+ok(ziel("BW-A Sb2", "Aufgabe 5.pdf") === "BW-A Sb2/Abgaben/Abgabe 5" && ziel("FD1 Literaturdidaktik", "Abgabeaufgabe2.pdf") === "FD1 Literaturdidaktik/Abgaben/Abgabe 2"
+  && ziel("FD1 Literaturdidaktik", "Selbsteinschätzungsbogen zum Lernblock 2.docx") === "FD1 Literaturdidaktik/Abgaben/Selbsteinschätzungsbogen 2"
+  && ziel("G1 Arithmetik", "07. Übung – Aufgabenblatt.pdf") === "G1 Arithmetik/Übungen" && ziel("FD1 Literaturdidaktik", "Schulze 2023.pdf") === "Claude/Literatur/FD1 Literaturdidaktik"
+  && ziel("BW-A Sb1", "08 Kognitive Aktivierung_WiSe 2026_27.pdf") === "BW-A Sb1/Vorlesungen" && ziel("Ästhetische Bildung", "Tanz 1_01.12.2026.zip") === "Claude/Material/Ästhetische Bildung"
+  && ziel("FW1 Sprachwissenschaft", "6. Tutorium Morphologie.pdf") === "FW1 Sprachwissenschaft/Tutorien" && ziel("BW-A Sb1", "Zwischenstandsliste.pdf") === "Claude/Abgabe-Hinweise/BW-A Sb1"
+  && ziel("Tutorien", "Plan.pdf") === "Claude/Material/Tutorien" && ziel("G1 Arithmetik", "G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf") === "G1 Arithmetik/Vorlesungen", "Ablage: Zielordner nach Dateiname");
 ok(gh({ was: "olat-ablegen", fach: "../Privat", name: "a.pdf", daten: "QQ==" }).fehler === "fach" && gh({ was: "olat-ablegen", fach: "G1 Arithmetik", name: "ohne-endung", daten: "QQ==" }).fehler === "name", "OLAT-Abruf: unbekanntes Fach und Name ohne Endung abgelehnt");
 ok(post({ was: "olat-ablegen", token: token(FB), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "was" && post({ was: "olat-ablegen", token: token({ ...GUT, workflow_ref: "fabianch24/klausurtrainer/.github/workflows/ki-agent.yml@refs/heads/main" }), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung", "OLAT-Abruf: nur der Lernpfad-Workflow darf ablegen");
 

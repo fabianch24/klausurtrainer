@@ -2,7 +2,7 @@
    Nur für Fabian (voller KI-Zugang, kiVoll()). Die Daten kommen von der Web-App des Google-Skripts „Studium-Abruf“
    (werkzeug/abruf/Code.gs, doPost mit dem Firebase-Ausweis; das Skript antwortet nur Fabians eigenem Konto):
    Termine der nächsten Tage aus Google Kalender, ungelesene Mails (nur Absender und Betreff, nichts wird als gelesen markiert),
-   neue Dateien im Studium-Eingang und Suche in Drive › Studium. „Erinnerung eintragen“ legt einen Termin mit Benachrichtigung
+   neue Dateien aus Moodle und OLAT und Suche in Drive › Studium. „Erinnerung eintragen“ legt einen Termin mit Benachrichtigung
    im Google-Kalender an. Auf dem iPhone erinnert die Kalender-App, wenn das Google-Konto dort eingerichtet ist; für
    iCloud-Erinnerungen gibt es keine offizielle Schnittstelle. Der letzte Stand liegt in localStorage „kt-tag“ (schneller Start, offline).
    Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar; gespeichert im Google-Skript, gleich auf allen Geräten. */
@@ -414,7 +414,7 @@ function viewTag() {
     S.tag.fehler ? h("p", { class: "fehler klein", "data-k": "tag-fehler" }, S.tag.fehler) : null,
     d.stand ? h("span", { class: "mini leiser" }, "Stand " + tagUhr(d.stand) + " Uhr") : null);
   const neu = Array.isArray(d.eingang) ? d.eingang : [];
-  const eingang = h("section", { class: "blatt stapel", "data-k": "tag-eingang" }, h("h2", { class: "tag-titel" }, ic("ordner"), "Neu im Studium-Eingang"),
+  const eingang = h("section", { class: "blatt stapel", "data-k": "tag-eingang" }, h("h2", { class: "tag-titel" }, ic("ordner"), "Neu aus Moodle und OLAT"),
     teilFehler(d.eingang) ? h("p", { class: "fehler klein" }, "Google Drive nicht lesbar.") : !neu.length ? h("p", { class: "klein leise" }, d.eingang ? "Nichts Neues in den letzten 14 Tagen." : "Noch nichts geladen.")
       : h("div", { class: "stapel", style: "gap:6px" }, neu.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" }, h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, [f.fach || "Eingang", tagName(lokalerTag(Date.parse(f.zeit))), f.aktualisiert ? "neue Fassung" : ""].filter(Boolean).join(" · "))))));
   const tr = S.tag.treffer;

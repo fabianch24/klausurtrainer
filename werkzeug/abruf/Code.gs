@@ -1,4 +1,4 @@
-// Studium-Abruf · holt neue Dateien aus Moodle nach Google Drive › Studium › Eingang.
+// Studium-Abruf · holt neue Dateien aus Moodle nach Google Drive › Studium, direkt in die Fachordner (ab 05.12.2026 ohne Eingang, zielPfad_).
 // Google Drive für Desktop bringt sie von dort automatisch in den Ordner „Studium“ auf dem PC.
 // OLAT holt seit 5.65 der OLAT-Abruf auf GitHub (werkzeug/olat/abruf.mjs) und legt neue Dateien über doPost („olat-ablegen“) hier ab, daneben der Studium-Helfer in Chrome.
 // Läuft nur in Fabians Google-Konto (Tabelle „Studium-Abruf“, Menü „Studium-Abruf“). Quelle: werkzeug/abruf/Code.gs im Repository.
@@ -11,7 +11,7 @@
 var MOODLE = 'https://moodle.studiumdigitale.uni-frankfurt.de/moodle';
 // Ab 5.61 (03.12.2026): Seit 27.11. spiegelt der PC Dokumente\Claude nach Drive › Computer › Claude. Der alte Sync-Ordner „Studium“
 // (18Tmak6SnDW8V2nMTaXrZh9vlHxgw9gyV, Eingang 1aBnjKLFWl9Cv3356DYVYoOZ3DgcmSMiX) bekommt nichts Neues mehr und wird nicht mehr gelesen.
-var EINGANG = '1q_pwTVZUmea5JOUlnqjB3GjuBarsptP0'; // Drive › Computer › Claude › Studium › Claude › Eingang (am PC Dokumente\Claude\Studium\Claude\Eingang)
+// Einen Eingang gibt es seit 05.12.2026 nicht mehr (Fabian): Moodle- und OLAT-Dateien kommen gleich in den passenden Ordner (zielPfad_).
 var STUDIUM = '1Z6QUsfRmTVTIMIainfmDcilwD9VnfObe'; // Drive › Computer › Claude › Studium (am PC Dokumente\Claude\Studium)
 var LERNPFAD_FAECHER = ['BW-A Sb1', 'BW-A Sb2', 'FD1 Literaturdidaktik', 'FW1 Sprachwissenschaft', 'G1 Arithmetik']; // Fachordner für die Lernpfad-Automatik (G1 nur fürs KI-Material)
 var GRENZE = 45 * 1024 * 1024, NEU_TAGE = 10, LAUFZEIT = 5 * 60 * 1000;
@@ -40,14 +40,14 @@ function abrufen() {
   try { terminAusloeser_(); } catch (e) { Logger.log('Termin-Auslöser: ' + e.message); }
   try { olatFassungen_(); } catch (e) { Logger.log('OLAT-Fassungen: ' + e.message); }
 }
-// Neue Fassungen von OLAT-Dateien (ab 5.43): Der Studium-Helfer (1.2) lädt sie als „Name (neue Fassung).pdf“ in den Eingang. Das Skript ersetzt damit den
+// Neue Fassungen von OLAT-Dateien (ab 5.43): Der OLAT-Abruf legt sie als „Name (neue Fassung).pdf“ ab. Das Skript ersetzt damit den
 // Inhalt der schon vorhandenen Datei im Studium-Ordner (gleiche Datei-ID, auch wenn sie einsortiert oder umbenannt ist, über originalFilename) und legt
 // die Kopie in den Papierkorb. Gibt es die alte Datei nicht, bekommt die neue einfach den ursprünglichen Namen.
 function olatFassungen_() {
   var it = DriveApp.searchFiles("title contains 'neue Fassung' and trashed = false"), neuer = [];
   while (it.hasNext()) {
     var f = it.next(), name = f.getName(), basis = name.replace(/ \(neue Fassung\)( \(\d+\))?(\.[A-Za-z0-9]{1,5})?$/, '$2');
-    if (basis === name || !imOrdner_(f, EINGANG)) continue;
+    if (basis === name || !imOrdner_(f, STUDIUM)) continue;
     var eltern = f.getParents(), fach = eltern.hasNext() ? eltern.next().getName() : '', altId = olatOriginal_(basis, f.getId()), alt = altId ? ersetzen_(altId, f.getBlob()) : null;
     if (alt) { f.setTrashed(true); neuer.push({ name: alt.getName(), fach: fach, zeit: new Date().toISOString(), url: alt.getUrl() }); } else f.setName(basis);
   }
@@ -132,7 +132,7 @@ function lauf_() {
     try {
       var blob = d2.laden(), datei = d2.ersetzt ? ersetzen_(imStudium_(d2.ersetzt), blob) : null;
       if (datei) { zeilen.push(zeile_(d2, 'neue Fassung', datei.getUrl())); neuer.push({ name: datei.getName(), fach: d2.fach, zeit: new Date().toISOString(), url: datei.getUrl() }); }
-      else { datei = ablegen_(d2.fach, d2.ordner, d2.name, blob); zeilen.push(zeile_(d2, 'neu im Eingang', datei.getUrl())); neu.push(d2); }
+      else { datei = ablegen_(d2.fach, d2.ordner, d2.name, blob); zeilen.push(zeile_(d2, 'neu abgelegt', datei.getUrl())); neu.push(d2); }
       if (zeilen.length >= 10) schreiben();
     } catch (e) { meldungen.push(d2.name + ': ' + e.message); }
   }
@@ -140,8 +140,8 @@ function lauf_() {
   var stand = Utilities.formatDate(new Date(), 'Europe/Berlin', 'dd.MM.yyyy HH:mm') + ' · ' + neu.length + ' neu · ' + dateien.length + ' Dateien gesehen' + (neuer.length ? ' · ' + neuer.length + (neuer.length === 1 ? ' neue Fassung' : ' neue Fassungen') : '') + (meldungen.length ? ' · ' + meldungen.join(' | ') : '');
   p.setProperty('STAND', stand);
   try { SpreadsheetApp.getActive().toast(stand, 'Studium-Abruf', 8); } catch (e) {}
-  if (neu.length) mail_('Studium: ' + neu.length + (neu.length === 1 ? ' neue Datei' : ' neue Dateien') + ' im Eingang',
-    neu.map(function (x) { return '• ' + x.fach + ': ' + x.name + ' (' + x.quelle + ')'; }).join('\n') + '\n\nLiegt in Google Drive › Studium › Eingang und kommt beim nächsten Start von Google Drive für Desktop auf den PC.');
+  if (neu.length) mail_('Studium: ' + neu.length + (neu.length === 1 ? ' neue Datei' : ' neue Dateien') + ' in Studium',
+    neu.map(function (x) { return '• ' + x.fach + ': ' + x.name + ' (' + x.quelle + ')'; }).join('\n') + '\n\nLiegt in Google Drive › Studium im passenden Ordner (Vorlesungen, Abgaben, Übungen oder Claude) und kommt beim nächsten Start von Google Drive für Desktop auf den PC.');
   if (neuer.length) {
     var sp = PropertiesService.getScriptProperties();
     sp.setProperty('AKTUALISIERT', JSON.stringify(neuer.concat(json_(sp.getProperty('AKTUALISIERT'), [])).slice(0, 10)));
@@ -150,8 +150,7 @@ function lauf_() {
   }
   var ernst = meldungen.filter(function (m) { return /abgelaufen|abgelehnt|Fehler|HTTP/.test(m); });
   var heute = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd');
-  if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nSteht oben „Zugang abgelaufen“: am PC in Chrome bei Moodle anmelden, der Studium-Helfer verbindet den Abruf dann von selbst neu. Sonst Tabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
-  try { eingangAufraeumen_(); } catch (e) { Logger.log('Eingang aufräumen: ' + e.message); }
+  if (ernst.length && p.getProperty('FEHLER_MAIL') !== heute) { p.setProperty('FEHLER_MAIL', heute); mail_('Studium-Abruf: bitte kurz prüfen', ernst.join('\n') + '\n\nSteht oben „Zugang abgelaufen“: der Ablauf „Neue Vorlesungen“ auf GitHub erneuert den Zugang beim nächsten Lauf selbst. Sonst Tabelle „Studium-Abruf“ › Menü Studium-Abruf › Zugänge eintragen.'); }
   return stand;
 }
 
@@ -168,7 +167,7 @@ function stabil_(blatt) {
   return aus;
 }
 // Ab 5.61: Die Tabelle merkt sich Dateien aus dem alten Studium-Ordner. Liegt die gemerkte Datei nicht im aktuellen Studium-Ordner,
-// gilt die gleichnamige Kopie dort (Name oder ursprünglicher Name). Gibt es keine, null: Die neue Fassung kommt dann in den Eingang.
+// gilt die gleichnamige Kopie dort (Name oder ursprünglicher Name). Gibt es keine, null: Die neue Fassung wird dann neu abgelegt.
 function imStudium_(id) {
   try { var f = DriveApp.getFileById(id); return imOrdner_(f, STUDIUM) ? id : olatOriginal_(f.getName(), id); } catch (e) { return null; }
 }
@@ -233,7 +232,7 @@ function moodleEintrag_(token, fach, c) {
    der Lernpfad-Workflow aus fabianch24/klausurtrainer auf main ist.
    POST {token, was: "liste"}          -> {ok, dateien: [{id, name, fach, ort, groesse, erstellt, geaendert}]}
    POST {token, was: "datei", id: "…"} -> {ok, name, daten (base64)}   nur PDFs aus den Fachordnern unten
-   Ab 5.65 schreibt der OLAT-Abruf im selben Workflow (werkzeug/olat/abruf.mjs) neue OLAT-Dateien in den Eingang:
+   Ab 5.65 schreibt der OLAT-Abruf im selben Workflow (werkzeug/olat/abruf.mjs) neue OLAT-Dateien direkt in die Fachordner (zielPfad_):
    POST {token, was: "olat-ablegen", fach, name, daten (base64)} -> {ok}   nur bekannte Fächer, höchstens 35 MB
    POST {token, was: "olat-meldung", text}                        -> {ok}   Mail an Fabian, höchstens eine am Tag */
 var GITHUB_REPO = 'fabianch24/klausurtrainer', GITHUB_AUD = 'studium-abruf';
@@ -242,7 +241,7 @@ function doPost(e) {
   var aus;
   try {
     var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), tok = String(d.token || ''), ok;
-    if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Studium-Helfer in Chrome hält den Moodle-Zugang frisch (ab 5.39)
+    if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Moodle-Zugang erneuern (ab 5.65 der OLAT-Abruf auf GitHub, der Studium-Helfer ist seit 05.12.2026 entfernt)
     else if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'olat-ablegen') aus = olatAblegen_(d); // OLAT-Abruf auf GitHub (ab 5.65, werkzeug/olat/abruf.mjs)
@@ -290,7 +289,7 @@ function aussteller_(jwt) { try { return String(JSON.parse(text_(String(jwt).spl
    hat wie das Konto, unter dem dieses Skript läuft (Fabian). Termine und Erinnerungen über Google Kalender (auf dem iPhone in der
    Kalender-App, wenn das Google-Konto dort eingerichtet ist; für iCloud-Erinnerungen gibt es keine offizielle Schnittstelle).
    Mails nur lesend über den Gmail-Dienst (gmail.readonly) und nur Absender, Betreff, Zeit; nichts wird als gelesen markiert.
-   Dateien: neu im Studium-Eingang und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json.
+   Dateien: neu aus Moodle und OLAT und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json.
    Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar (siehe abgaben_). */
 var FIREBASE_PROJEKT = 'prufungstrainer', FIREBASE_ISS = 'https://securetoken.google.com/prufungstrainer';
 var FIREBASE_JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
@@ -321,15 +320,10 @@ function tag_(d, tok) {
   return { ok: false, fehler: 'was' };
 }
 // Termine und Mails zeigt „Mein Tag“ ab 5.40 nicht mehr (Fabian: dort steht ohnehin nichts), dafür den Stundenplan (unten).
-// Neue Dateien im Studium-Eingang (mit Fachordnern), neueste zuerst
+// Neu aus Moodle und OLAT (ab 05.12.2026 ohne Eingang): zuletzt vom Abruf abgelegte Dateien (neuGemerkt_), neueste zuerst
 function eingang_(tage) {
   var grenze = Date.now() - tage * 864e5, aus = [];
-  var sammle = function (ordner, fach, tiefe) {
-    var it = ordner.getFiles();
-    while (it.hasNext()) { var f = it.next(), t = f.getDateCreated().getTime(); if (t >= grenze) aus.push({ name: f.getName(), fach: fach, zeit: new Date(t).toISOString(), url: f.getUrl() }); }
-    if (tiefe < 2) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); sammle(o, fach || o.getName(), tiefe + 1); } }
-  };
-  sammle(DriveApp.getFolderById(EINGANG), '', 0);
+  try { json_(PropertiesService.getScriptProperties().getProperty('NEU_ABGELEGT'), []).forEach(function (x) { if (Date.parse(x.zeit) >= grenze) aus.push(x); }); } catch (e) { /* ohne Liste weiter */ }
   // Neue Fassungen schon einsortierter Moodle-Dateien (ab 5.40, vom Abruf gemerkt)
   try { json_(PropertiesService.getScriptProperties().getProperty('AKTUALISIERT'), []).forEach(function (x) { if (Date.parse(x.zeit) >= grenze) aus.push({ name: x.name, fach: x.fach, zeit: x.zeit, url: x.url, aktualisiert: true }); }); } catch (e) { /* ohne neue Fassungen weiter */ }
   aus.sort(function (a, b) { return a.zeit < b.zeit ? 1 : a.zeit > b.zeit ? -1 : 0; });
@@ -620,7 +614,7 @@ function abgabenProbe() {
 }
 // Einmal im Editor ausführen: Google fragt dann nach den neuen Rechten (Kalender, Gmail lesen). Ändert nichts.
 function meinTagFreigeben() {
-  var s = 'Kalender: ' + CalendarApp.getDefaultCalendar().getName() + ' · ungelesene Mails: ' + (Gmail.Users.Labels.get('me', 'INBOX').threadsUnread || 0) + ' · Eingang: ' + DriveApp.getFolderById(EINGANG).getName();
+  var s = 'Kalender: ' + CalendarApp.getDefaultCalendar().getName() + ' · ungelesene Mails: ' + (Gmail.Users.Labels.get('me', 'INBOX').threadsUnread || 0) + ' · Studium: ' + DriveApp.getFolderById(STUDIUM).getName();
   Logger.log(s);
   return s;
 }
@@ -674,9 +668,9 @@ function wissenDatei_(id) {
   return null;
 }
 
-// PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien, <Fach>/Übungen und Eingang/<Fach> (mit Unterordnern), nur für die Fächer in LERNPFAD_FAECHER.
+// PDFs in <Fach>/Vorlesungen, <Fach>/Tutorien und <Fach>/Übungen (mit Unterordnern), nur für die Fächer in LERNPFAD_FAECHER. Ohne Eingang seit 05.12.2026.
 function folienListe_() {
-  var wurzel = DriveApp.getFolderById(STUDIUM), eingang = DriveApp.getFolderById(EINGANG), aus = [];
+  var wurzel = DriveApp.getFolderById(STUDIUM), aus = [];
   var unter = function (o, name) { if (!o) return null; var it = o.getFoldersByName(name); return it.hasNext() ? it.next() : null; };
   var sammle = function (ordner, fach, ort, tiefe) {
     if (!ordner) return;
@@ -692,7 +686,6 @@ function folienListe_() {
     sammle(unter(o, 'Vorlesungen'), fach, fach + '/Vorlesungen', 1);
     sammle(unter(o, 'Tutorien'), fach, fach + '/Tutorien', 1);
     sammle(unter(o, 'Übungen'), fach, fach + '/Übungen', 1); // Aufgabenblätter und Lösungsskizzen (Arithmetik) fürs KI-Material
-    sammle(unter(eingang, fach), fach, 'Eingang/' + fach, 2);
   });
   return aus;
 }
@@ -704,10 +697,8 @@ function olatAblegen_(d) {
   if (OLAT_FAECHER.indexOf(fach) < 0) return { ok: false, fehler: 'fach' };
   if (!name || !/\.[A-Za-z0-9]{1,5}$/.test(name)) return { ok: false, fehler: 'name' };
   if (!daten || daten.length > 48 * 1024 * 1024) return { ok: false, fehler: 'zu-gross' };
-  if (!/\(neue Fassung\)/.test(name)) { // gleiche Datei liegt schon im Eingang (z. B. vom Studium-Helfer in Chrome): nicht doppelt ablegen
-    var e = DriveApp.getFolderById(EINGANG).getFoldersByName(fach);
-    if (e.hasNext() && e.next().getFilesByName(name).hasNext()) return { ok: true, schon: true };
-  }
+  // gleiche Datei liegt schon im Zielordner: nicht doppelt ablegen
+  if (!/\(neue Fassung\)/.test(name) && zielOrdner_(zielPfad_(fach, name)).getFilesByName(name).hasNext()) return { ok: true, schon: true };
   var blob = Utilities.newBlob(Utilities.base64Decode(daten), /\.pdf$/i.test(name) ? MimeType.PDF : 'application/octet-stream', name);
   var f = ablegen_(fach, [], name, blob);
   if (/\(neue Fassung\)/.test(name)) { try { olatFassungen_(); } catch (e) { /* beim nächsten Abruf */ } }
@@ -727,56 +718,52 @@ function fach_(text, sonst) {
   return sauber_(sonst).slice(0, 60) || 'Sonstiges';
 }
 function sauber_(t) { return String(t || '').replace(/[\\\/:*?"<>|\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120); }
+/* Ablage direkt im Studium-Ordner (ab 05.12.2026, Fabian: „es gibt keinen Eingang mehr“). Wohin, entscheidet der Dateiname:
+   Aufgabenblätter → Fach/Abgaben/Abgabe N, Selbsteinschätzungsbögen → Fach/Abgaben/Selbsteinschätzungsbogen N, Übungsblätter und
+   Lösungsskizzen → Fach/Übungen, Tutorien → Fach/Tutorien, Hinweise und Korrekturen → Claude/Abgabe-Hinweise/Fach, andere Dateitypen
+   (Zip, Video, Word …) → Claude/Material/Fach, Literatur (Jahreszahl im Namen) → Claude/Literatur/Fach, übrige PDFs und Folien →
+   Fach/Vorlesungen. Fächer ohne Fachordner (z. B. Tutorien) → Claude/Material/<Fach>. Gleich große Datei gleichen Namens: nichts doppelt.
+   Vorlesungen benennt Claude später nach Fabians Muster um („01. Vorlesung – Thema“). */
+var FACHORDNER = FAECHER.map(function (x) { return x[1]; }).filter(function (f) { return f !== 'Tutorien'; });
+function zielPfad_(fach, name) {
+  var n = String(name || ''), m;
+  if (FACHORDNER.indexOf(fach) < 0) return ['Claude', 'Material', fach];
+  if (/^Fabian_Chudzik/i.test(n) && (m = /aufgabe\s*(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Abgabe ' + Number(m[1])];
+  if ((m = /selbsteinsch\D{0,40}?(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Selbsteinschätzungsbogen ' + Number(m[1])];
+  if (/(ü|ue)bung|l(ö|oe)sung|selbstkontroll/i.test(n)) return [fach, 'Übungen'];
+  if ((m = /(?:^|[^a-zäöü])(?:abgabe)?aufgabe\s*(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Abgabe ' + Number(m[1])];
+  if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return [fach, 'Tutorien'];
+  if (/hinweis|checkliste|zitier|\bapa\b|fehlerquelle|korrektur|zwischenstand|bewertung|deckblatt|manual|leitfaden|sitzungsplan/i.test(n)) return ['Claude', 'Abgabe-Hinweise', fach];
+  if (!/\.(pdf|pptx?)$/i.test(n)) return ['Claude', 'Material', fach];
+  if (/\b(19|20)\d\d\b/.test(n) && !/vorlesung|sitzung|folien|wise|sose|\bv\s?\d|ev\s?\d/i.test(n)) return ['Claude', 'Literatur', fach];
+  return [fach, 'Vorlesungen'];
+}
+function zielOrdner_(teile) {
+  var f = DriveApp.getFolderById(STUDIUM);
+  teile.forEach(function (t) { t = sauber_(t); if (!t) return; var it = f.getFoldersByName(t); f = it.hasNext() ? it.next() : f.createFolder(t); });
+  return f;
+}
+// Für „Mein Tag“: zuletzt abgelegte Dateien (höchstens 15)
+function neuGemerkt_(datei, fach) {
+  try {
+    var sp = PropertiesService.getScriptProperties(), liste = json_(sp.getProperty('NEU_ABGELEGT'), []);
+    liste.unshift({ name: datei.getName(), fach: fach, zeit: new Date().toISOString(), url: datei.getUrl() });
+    sp.setProperty('NEU_ABGELEGT', JSON.stringify(liste.slice(0, 15)));
+  } catch (e) { /* nur Anzeige */ }
+}
 function ablegen_(fach, ordner, name, blob) {
-  var f = DriveApp.getFolderById(EINGANG);
-  [fach].concat(ordner || []).forEach(function (t) { t = sauber_(t); if (!t) return; var it = f.getFoldersByName(t); f = it.hasNext() ? it.next() : f.createFolder(t); });
+  var f = zielOrdner_(zielPfad_(fach, name));
   var n = sauber_(name) || 'Datei', punkt = n.lastIndexOf('.'), basis = punkt > 0 ? n.slice(0, punkt) : n, endung = punkt > 0 ? n.slice(punkt) : '', i = 2;
   var vorh = f.getFilesByName(n); // gleiche Datei liegt schon da (gleicher Name, gleiche Größe): nicht als „Name (2)“ doppelt ablegen
   if (vorh.hasNext()) { try { var v = vorh.next(); if (v.getSize() === blob.getBytes().length) return v; } catch (e) { /* wie bisher weiter */ } }
   while (f.getFilesByName(n).hasNext()) n = basis + ' (' + (i++) + ')' + endung;
-  return f.createFile(blob.setName(n));
+  var neu = f.createFile(blob.setName(n));
+  neuGemerkt_(neu, fach);
+  return neu;
 }
-
-/* ---------- Eingang aufräumen (Fabians Wunsch 05.12.2026) ----------
-   Nach jedem Abruf: Doppelte („Name (2).pdf“ oder „Name (1).pdf“ mit gleicher Größe wie „Name.pdf“ im selben Ordner) kommen in den
-   Papierkorb. Aufgabenblätter („Aufgabe N.pdf“, „Abgabeaufgabe N.pdf“ in Eingang › Fach) wandern nach Fach › Abgaben › Abgabe N
-   als „Aufgabe N.pdf“. Liegt dort schon eine andere Datei gleichen Namens, bleibt das Blatt im Eingang. Vorlesungen und alles
-   andere benennt und sortiert Claude ein (Regeln für Claude.md). */
-function eingangAufraeumen_() {
-  var eingang = DriveApp.getFolderById(EINGANG), wurzel = DriveApp.getFolderById(STUDIUM), aus = [];
-  var unter = function (o, name, anlegen) { var it = o.getFoldersByName(name); return it.hasNext() ? it.next() : (anlegen ? o.createFolder(name) : null); };
-  var doppelt = function (ordner) {
-    var it = ordner.getFiles(), alle = {}, liste = [];
-    while (it.hasNext()) { var f = it.next(); if (f.isTrashed()) continue; liste.push(f); alle[f.getName()] = f; }
-    liste.forEach(function (f) {
-      var m = /^(.*) \((\d{1,2})\)(\.[^.]+)?$/.exec(f.getName()), orig = m && alle[m[1] + (m[3] || '')];
-      if (orig && orig.getId() !== f.getId() && orig.getSize() === f.getSize()) { f.setTrashed(true); aus.push('doppelt: ' + f.getName()); }
-    });
-  };
-  doppelt(eingang);
-  var fo = eingang.getFolders();
-  while (fo.hasNext()) {
-    var o = fo.next(), fach = o.getName();
-    doppelt(o);
-    var fachOrdner = FACH_LANG[fach] ? unter(wurzel, fach, false) : null;
-    if (!fachOrdner) continue;
-    var fi = o.getFiles();
-    while (fi.hasNext()) {
-      var f = fi.next(), m = /^(?:Aufgabe|Abgabeaufgabe)\s*(\d{1,2})\.pdf$/i.exec(f.getName());
-      if (!m || f.isTrashed()) continue;
-      var nr = Number(m[1]), name = 'Aufgabe ' + nr + '.pdf', ziel = unter(unter(fachOrdner, 'Abgaben', true), 'Abgabe ' + nr, true), da = ziel.getFilesByName(name);
-      if (da.hasNext()) { if (da.next().getSize() === f.getSize()) { f.setTrashed(true); aus.push('schon da: ' + fach + ' › ' + name); } continue; }
-      f.setName(name); f.moveTo(ziel); aus.push(fach + ' › Abgaben › Abgabe ' + nr + ' › ' + name);
-    }
-  }
-  if (aus.length) { CacheService.getScriptCache().remove('aufgabenblaetter'); Logger.log('Eingang aufgeräumt: ' + aus.join(' | ')); }
-  return aus;
-}
-// Im Editor ausführbar: Eingang jetzt aufräumen
-function eingangJetztAufraeumen() { Logger.log(eingangAufraeumen_().join('\n') || 'Nichts zu tun.'); }
 
 /* ---------- Moodle-Zugang frisch halten (ab 5.39) ----------
-   Der Studium-Helfer in Chrome (werkzeug/olat-helfer/moodle.js) fragt bei jedem Lauf „moodle-stand“. Ist das Token abgelaufen
+   Bis 05.12.2026 fragte der Studium-Helfer in Chrome bei jedem Lauf „moodle-stand“, jetzt erneuert der OLAT-Abruf auf GitHub den Zugang. Ist das Token abgelaufen
    und Fabian in Chrome bei Moodle angemeldet, holt der Helfer über die offizielle App-Anmeldung (launch.php, wie die Moodle-App)
    ein neues und schickt die App-Adresse (moodlemobile://token=…) als „moodle-zugang“. Ohne gemeinsames Geheimnis: Angenommen
    wird nur ein Token, das Moodle bestätigt und das zu Fabians Moodle-Konto gehört. Antworten nennen weder Konto noch Namen.
@@ -898,7 +885,7 @@ function automatikAn() {
   automatikAus_();
   PropertiesService.getUserProperties().setProperty('TABELLE', SpreadsheetApp.getActive().getId());
   ScriptApp.newTrigger('abrufen').timeBased().everyHours(3).create();
-  SpreadsheetApp.getUi().alert('Automatik an: alle 3 Stunden. Neue Dateien landen in Google Drive › Studium › Eingang, du bekommst dazu eine Mail.');
+  SpreadsheetApp.getUi().alert('Automatik an: alle 3 Stunden. Neue Dateien landen direkt in den Fachordnern in Google Drive › Studium, du bekommst dazu eine Mail.');
 }
 function automatikAus() { automatikAus_(); SpreadsheetApp.getUi().alert('Automatik aus.'); }
 function automatikAus_() { ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'abrufen') ScriptApp.deleteTrigger(t); }); }
