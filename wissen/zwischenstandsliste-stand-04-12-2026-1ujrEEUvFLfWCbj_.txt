@@ -1,5 +1,5 @@
-# Zwischenstandsliste.pdf
-Pfad: Claude/Eingang/BW-A Sb1
+# Zwischenstandsliste (Stand 04.12.2026).pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
 Id: 1ujrEEUvFLfWCbj_F55XyY7SDGW91Qk26
 ## S1
 Matrikelnummer 1 2 3 4 5 Gesamt

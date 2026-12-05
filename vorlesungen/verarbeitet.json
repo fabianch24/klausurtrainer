@@ -1401,10 +1401,10 @@
    "ort": "FW1 Sprachwissenschaft/Vorlesungen",
    "ergebnis": "schon-da",
    "nr": 7,
-   "grund": "gleiche Folien wie Vorlesung 7",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-04T01:42"
+   "zeit": "2026-12-05T22:32"
   },
   "1xdXEfNElzNiaTP6K6YMM6YKicP0Bzk9D": {
    "name": "Schulze 2023.pdf",
@@ -1434,36 +1434,34 @@
    "zeit": "2026-12-04T18:31"
   },
   "1ci-v1N7Rvt3B1dbca2N9zSBSDNbaf3E7": {
-   "name": "08 Kognitive Aktivierung und konstruktive Unterstützung_WiSe 2026_27.pdf",
-   "ort": "Eingang/BW-A Sb1",
+   "name": "08. Vorlesung – Kognitive Aktivierung und konstruktive Unterstützung (03.12.2026).pdf",
+   "ort": "BW-A Sb1/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 8,
    "titel": "Kognitive Aktivierung und Konstruktive Unterstützung",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb1/v08.json",
     "material/sb1-v08.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 1 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-04T18:33"
+   "zeit": "2026-12-05T22:32"
   },
   "1d9PgK25Kg0Sa7xIWFfvfPc7aHNXCncnY": {
-   "name": "Bildungsungleichheit.pdf",
-   "ort": "Eingang/BW-A Sb2",
+   "name": "09. Vorlesung – Bildungsungleichheit.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 9,
    "titel": "Bildungsungleichheit",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb2/v09.json",
     "material/sb2-v09.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-04T18:35"
+   "zeit": "2026-12-05T22:32"
   },
   "1-t3hnUgcGISeCjncdlK3pZWBkDKSSv49": {
    "name": "6. Morphologie_2 Bereiche der Morphologie proto.pdf",
@@ -1475,20 +1473,19 @@
    "zeit": "2026-12-05T19:35"
   },
   "1gcHQV0f6sAoiStduBnOAfxustsPAw-q9": {
-   "name": "G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf",
-   "ort": "Eingang/G1 Arithmetik",
+   "name": "08. Vorlesung – Halbschriftliches Rechnen.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
    "ergebnis": "einheit",
    "nr": 8,
    "titel": "Halbschriftliches Rechnen",
-   "neu": true,
    "dateien": [
     "src/inhalt/g1/v08.json",
     "material/g1-v08.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-05T19:37"
+   "zeit": "2026-12-05T22:32"
   },
   "1-XTAje_dh1ZRjS9NiFg5qX-v8NA7AIVi": {
    "name": "EV7_morpho2.pdf",

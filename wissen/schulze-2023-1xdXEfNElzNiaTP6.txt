@@ -1,5 +1,5 @@
-# Schulze 2023.pdf
-Pfad: Claude/Eingang/FD1 Literaturdidaktik
+# Schulze (2023).pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
 Id: 1xdXEfNElzNiaTP6K6YMM6YKicP0Bzk9D
 ## S1
 Lizenziert für Carl von Ossietzky Universität Oldenburg Universitätsbibliothek am 20.02.2025 um 16:37 Uhr
