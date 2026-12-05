@@ -67,6 +67,11 @@ export function formular(html) {
   }
   return null;
 }
+// Adresse des AJAX-Aufrufs, den Wicket für den Login-Knopf registriert ("sc" = Name des Knopfs)
+export function wicketAjax(html, knopf) {
+  for (const m of html.matchAll(/Wicket\.Ajax\.ajax\(\{"u":"([^"]+)"([^]{0,400}?)"sc":"([^"]+)"/g)) if (m[3] === knopf && !/"u":"/.test(m[2])) return m[1].replace(/\\\//g, "/").replace(/&amp;/g, "&");
+  return null;
+}
 export const angemeldet = (html) => /Abmelden|Logout/.test(html) && !/HRZ-Passwort|name="dmzloginform|o_login_form/i.test(html);
 
 export async function anmelden(f, benutzer, passwort) {
@@ -81,8 +86,20 @@ export async function anmelden(f, benutzer, passwort) {
     daten.append(fm.benutzer, benutzer); daten.append(fm.passwort, passwort);
     if (fm.knopf) daten.append(fm.knopf[0], fm.knopf[1]);
     felder = fm.felder.length + (fm.knopf ? 1 : 0);
-    r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
-    antwort = html = await r.text(); seite = r;
+    // Die neue OLAT-Oberfläche (Wicket) meldet im Browser per AJAX an: POST an die Adresse des Login-Knopfs, Antwort <redirect>.
+    // Ein gewöhnliches Absenden landet dagegen in der alten Ansicht ohne gültige Sitzung (beobachtet am 05.12.2026).
+    const aj = fm.knopf && wicketAjax(html, fm.knopf[0]);
+    if (aj) {
+      daten.set(fm.knopf[0], "1");
+      r = await f(new URL(aj, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded; charset=UTF-8", "wicket-ajax": "true", "wicket-ajax-baseurl": new URL(seite.adresse).pathname.replace(/^\/olat\//, "") + new URL(seite.adresse).search, "x-requested-with": "XMLHttpRequest", accept: "text/xml, application/xml", referer: seite.adresse } });
+      const xml = await r.text(), ziel = /<redirect>\s*<!\[CDATA\[([^\]]+)\]\]>/i.exec(xml) || /<redirect>([^<]+)</i.exec(xml);
+      if (process.env.OLAT_DIAGNOSE) console.log("[diagnose] AJAX-Antwort: " + r.status + " · Weiterleitung " + !!ziel + " · " + text(xml.replace(/<!\[CDATA\[|\]\]>/g, " ")).slice(0, 200));
+      if (ziel) { r = await f(new URL(ziel[1].replace(/&amp;/g, "&"), r.adresse).href); antwort = html = await r.text(); seite = r; }
+      else { antwort = html = xml; }
+    } else {
+      r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
+      antwort = html = await r.text(); seite = r;
+    }
     runden = runde + 1;
     if (runde === 0 && process.env.OLAT_DIAGNOSE) { // nur im Ablauf „OLAT-Anmeldung prüfen“: was zeigt OLAT nach dem ersten Absenden? (ohne Zugang)
       const roh = html.replace(new RegExp(benutzer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g"), "<B>").replace(new RegExp(passwort.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g"), "<P>");
