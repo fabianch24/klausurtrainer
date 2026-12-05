@@ -28,6 +28,7 @@ export function sitzung(holen = fetch) {
       if (kekse.size) headers.cookie = [...kekse].map(([k, v]) => k + "=" + v).join("; ");
       const r = await holen(adresse, { method: o.method || "GET", body: o.body, headers, redirect: "manual", signal: AbortSignal.timeout(60000) });
       merke(r);
+      if (process.env.OLAT_DIAGNOSE) { const sc = typeof r.headers.getSetCookie === "function" ? r.headers.getSetCookie() : []; console.log("[diagnose] " + (o.method || "GET") + " " + new URL(adresse).pathname.replace(/;jsessionid=[^/?]*/i, ";jsid").slice(0, 50) + (new URL(adresse).search ? "?…" : "") + " > " + r.status + (r.headers.get("location") ? " nach " + r.headers.get("location").replace(/https:\/\/[^/]+/, "").replace(/;jsessionid=[^/?]*/i, ";jsid").replace(/\?.*/, "?…").slice(0, 60) : "") + " · Cookies gesetzt: " + sc.map((c) => c.split("=")[0] + "(" + ((/path=([^;]*)/i.exec(c) || [])[1] || "") + ")").join(",") + " · gesendet: " + [...kekse.keys()].join(",")); }
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
         adresse = new URL(r.headers.get("location"), adresse).href;
         // Neue Sitzung nur in der Adresse (;jsessionid=…, z. B. nach der Anmeldung): als Cookie übernehmen, sonst gilt die alte, abgemeldete Sitzung
