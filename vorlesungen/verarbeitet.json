@@ -1489,6 +1489,21 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-05T19:37"
+  },
+  "1-XTAje_dh1ZRjS9NiFg5qX-v8NA7AIVi": {
+   "name": "EV7_morpho2.pdf",
+   "ort": "Eingang/FW1 Sprachwissenschaft",
+   "ergebnis": "schon-da",
+   "nr": 7,
+   "neu": true,
+   "aufgefrischt": true,
+   "dateien": [
+    "material/fw1-v07.k.txt"
+   ],
+   "grund": "neue Fassung von Vorlesung 7 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-05T20:35"
   }
  }
 }

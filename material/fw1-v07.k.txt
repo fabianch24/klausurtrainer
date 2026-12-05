@@ -7,7 +7,7 @@ Rückblick Derivation Köpfe Komposition Ausblick
  koehlich@em.uni-frankfurt.de
  Sitzung 7: Morphologie II
 
- 23.11.2026/25.11.2026
+ 25.11.2027/30.11.2027
 
  1 / 84
 
@@ -32,18 +32,6 @@ Rückblick Derivation Köpfe Komposition Ausblick
 ## F3
 Rückblick Derivation Köpfe Komposition Ausblick
 
- Klausur
-
- Klausur: Mittwoch, 17.02.2027, 14-16:00 Uhr in H V und
- H VI (Hörsaaltrakt, Bockenheim)
- Nachholklausur: Dienstag, 23.03.2027, 10-12:00 Uhr in IG
- 411 (IG Farben, Westend)
-
- 3 / 84
-
-## F4
-Rückblick Derivation Köpfe Komposition Ausblick
-
  1 Rückblick
  2 Derivation
  Reine Derivation
@@ -56,6 +44,18 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Semantik der Komposition
  Sonderfälle
  5 Ausblick
+
+ 3 / 84
+
+## F4
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Klausur
+
+ Klausur: Mittwoch, 17.02.2027, 14-16 ct, Hörsäle H V
+ und H VI im Hörsaaltrakt Bockenheim
+ Nachholklausur: Dienstag, 23.03.2027, 10-12 ct, IG411
+ (IG Farben, Westend)
 
  4 / 84
 
@@ -118,12 +118,12 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Flexion und Wortarten
 
  Genus Kasus Numerus Tempus Komparation
- geh ✖ ✖ ✔ ✔ ✖
- Kraft ✖ ✔ ✔ ✖ ✖
- alt ✔ ✔ ✔ ✖ ✔
- mit ✖ ✖ ✖ ✖ ✖
- der ✔ ✔ ✔ ✖ ✖
- find ✖ ✖ ✔ ✔ ✖
+ geh 6 6 4 4 6
+ Kraft 6 4 4 6 6
+ alt 4 4 4 6 4
+ mit 6 6 6 6 6
+ der 4 4 4 6 6
+ find 6 6 4 4 6
 
  8 / 84
 
@@ -438,6 +438,7 @@ Rückblick Derivation Köpfe Komposition Ausblick
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Produktivität
+
  Produktivität beschreibt, wie wahrscheinlich es ist, dass
  bestimmte Affixe spontan neue Wortformen bilden
  können (d.h. wie produktiv sie sind).
@@ -579,21 +580,13 @@ Rückblick Derivation Köpfe Komposition Ausblick
  Ausgangspunkt: untragbar
 
  1 Zerlegung in Morpheme: un + trag + bar
-
-  / /
  2 Kombinationsregeln:
-
- /  
- V+bar ; N+bar ; A+bar
- un+V ; un+N ; un+A
-
-  /
+ V+bar; N+bar /; A+bar /
+ un+V / ; un+N ; un+A 
  3 trag ist ein verbaler Stamm, also:
-
- ☞ un+tragbar  /
- trag+bar ; un+trag
- 4 ; untrag+bar
-
+ ; un+trag /
+ trag+bar
+ 4 + un+tragbar  ; untrag+bar /
  36 / 84
 
 ## F37
@@ -1004,9 +997,9 @@ Rückblick Derivation Köpfe Komposition Ausblick
 
  Es gibt keine ‘kopflosen’ Komposita, aber ‘kernlose’:
 
- Untertasse(Nomen, fem) ̸= Tasse(Nomen, fem)
- Grünschnabel(Nomen, mask) ̸= Schnabel(Nomen, mask)
- Wandervogel(Nomen, mask) ̸= Vogel(Nomen, mask)
+ Untertasse(Nomen, fem) 6= Tasse(Nomen, fem)
+ Grünschnabel(Nomen, mask) 6= Schnabel(Nomen, mask)
+ Wandervogel(Nomen, mask) 6= Vogel(Nomen, mask)
  Mein Liebling: Silberfisch
 
  ‘Kernlose’ Komposita werden exozentrisch genannt.
@@ -1100,6 +1093,7 @@ Rückblick Derivation Köpfe Komposition Ausblick
 Rückblick Derivation Köpfe Komposition Ausblick
 
  Univerbierung
+
  Die sog. Univerbierung stellt einen Grenzfall der
  Komposition.
 
