@@ -72,10 +72,16 @@ export async function anmelden(f, benutzer, passwort) {
   daten.append(fm.benutzer, benutzer); daten.append(fm.passwort, passwort);
   if (fm.knopf) daten.append(fm.knopf[0], fm.knopf[1]);
   const r = await f(new URL(fm.aktion || start.adresse, start.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: start.adresse } });
-  await r.text();
+  const antwort = await r.text();
   const home = await (await f("/olat/home")).text();
-  return angemeldet(home);
+  if (angemeldet(home)) return true;
+  // Hinweis fürs Protokoll, ohne Zugang: Antwortcode, Pfad und die Meldung von OLAT (z. B. „Benutzername oder Passwort falsch“)
+  const meldung = [...new Set(text(antwort).match(/[^.!?]{0,80}(Passwort|Benutzer|Login|ungültig|falsch|gesperrt|Cookie|Session|Sitzung|abgelaufen)[^.!?]{0,80}[.!?]?/gi) || [])]
+    .filter((x) => !x.includes(benutzer) && !x.includes(passwort)).slice(0, 4).join(" | ");
+  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Felder " + [...fm.felder.map((x) => x[0]), fm.knopf && fm.knopf[0]].filter(Boolean).length + " · " + (meldung || "keine Meldung");
+  return false;
 }
+const text = (html) => String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
 
 // kern.js des Studium-Helfers laden, mit unserer Sitzung statt der Browser-Anmeldung
 export function kern(f, wurzel) {
@@ -84,10 +90,28 @@ export function kern(f, wurzel) {
   return g.OlatKern;
 }
 
+// Moodle-Zugang des Google-Skripts erneuern (ab 5.65, Fabian: derselbe HRZ-Login gilt auch für Moodle). Ist das Token abgelaufen, holt
+// dieser Schritt über die offizielle App-Anmeldung von Moodle (login/token.php, wie die Moodle-App) ein neues und gibt es an das Skript.
+// Vorher ging das nur über den Studium-Helfer in Chrome am PC. Zugang und Token stehen in keinem Protokoll.
+const MOODLE = "https://moodle.studiumdigitale.uni-frankfurt.de/moodle";
+export async function moodleZugang(K) {
+  const { env, webApp, log } = K, holen = K.moodleHolen || fetch;
+  const stand = await webApp(K, { was: "moodle-stand" });
+  if (stand.gueltig !== false) { log("[moodle] Zugang " + (stand.gueltig ? "gültig" : "nicht prüfbar (Moodle nicht erreichbar)") + "."); return stand.gueltig ? "gueltig" : "offen"; }
+  const body = new URLSearchParams({ username: env.OLAT_BENUTZER, password: env.OLAT_PASSWORT, service: "moodle_mobile_app" }).toString();
+  const r = await holen(MOODLE + "/login/token.php", { method: "POST", body, headers: { "content-type": "application/x-www-form-urlencoded" }, redirect: "error", signal: AbortSignal.timeout(60000) });
+  let j = {}; try { j = await r.json(); } catch (e) { /* unten */ }
+  if (!/^[0-9a-f]{32}$/i.test(j.token || "")) { log("[moodle] Neuer Zugang ging nicht (" + (j.errorcode || "HTTP " + r.status) + "). Der Studium-Helfer in Chrome kann ihn weiter erneuern."); return "abgelehnt"; }
+  await webApp(K, { was: "moodle-zugang", wert: j.token });
+  log("[moodle] Zugang war abgelaufen und ist erneuert.");
+  return "erneuert";
+}
+
 export async function lauf(K) {
   const { env, wurzel, webApp, log } = K;
   const ausgabe = (k, v) => { if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, k + "=" + v + "\n"); };
   if (!env.OLAT_BENUTZER || !env.OLAT_PASSWORT) { log("[olat] Kein Zugang eingetragen (Geheimnisse OLAT_BENUTZER und OLAT_PASSWORT), übersprungen."); return { uebersprungen: true }; }
+  try { await moodleZugang(K); } catch (e) { log("[moodle] Prüfen ging nicht: " + e.message); }
   const standPfad = path.join(wurzel, "vorlesungen", "olat-stand.json");
   const stand = fs.existsSync(standPfad) ? JSON.parse(fs.readFileSync(standPfad, "utf8")) : { bekannt: {}, start: null };
   const vorher = JSON.stringify(stand);
@@ -98,7 +122,7 @@ export async function lauf(K) {
     log("[olat] OLAT nicht erreichbar oder in Wartung: " + e.message); ausgabe("fehler", "olat"); return { abgemeldet: true, nichtErreichbar: true };
   }
   if (!ok) {
-    log("[olat] Anmeldung abgelehnt. Passwort geändert oder Konto gesperrt?");
+    log("[olat] Anmeldung abgelehnt. Passwort geändert oder Konto gesperrt? " + (anmelden.hinweis || ""));
     try { await webApp(K, { was: "olat-meldung", text: "Der OLAT-Abruf auf GitHub konnte sich nicht anmelden. Wenn du dein HRZ-Passwort geändert hast, trag es auf GitHub neu ein: github.com/fabianch24/klausurtrainer › Settings › Secrets and variables › Actions › OLAT_PASSWORT." }); } catch (e) { /* Meldung ist nur ein Zusatz */ }
     ausgabe("fehler", "anmeldung");
     return { abgemeldet: true };
@@ -135,6 +159,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const { webApp } = await import("../vorlesung/neu.mjs");
   const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
   if (!process.env.STUDIUM_URL) { console.log("[olat] STUDIUM_URL fehlt"); process.exit(2); }
+  if (process.argv.includes("--pruefen")) { // nur Anmeldung prüfen (Ablauf „OLAT-Anmeldung prüfen“), nichts wird abgelegt
+    const f = sitzung(); let ok = false;
+    try { ok = await anmelden(f, process.env.OLAT_BENUTZER || "", process.env.OLAT_PASSWORT || ""); } catch (e) { console.log("[olat] " + e.message); }
+    console.log("[olat] Anmeldung " + (ok ? "klappt." : "klappt nicht. " + (anmelden.hinweis || "")));
+    if (ok) await f("/olat/logout").catch(() => {});
+    process.exit(ok ? 0 : 1);
+  }
   const e = await lauf({ env: process.env, wurzel, webApp, holen: fetch, log: (t) => console.log(t) });
   process.exit(e.abgemeldet && !e.nichtErreichbar ? 1 : 0);
 }

@@ -39,14 +39,18 @@ const olat = async (url, opt) => {
 const wurzel = fs.mkdtempSync(path.join(os.tmpdir(), "olat-"));
 fs.mkdirSync(path.join(wurzel, "werkzeug/olat-helfer"), { recursive: true }); fs.mkdirSync(path.join(wurzel, "vorlesungen"));
 fs.copyFileSync(new URL("../werkzeug/olat-helfer/kern.js", import.meta.url), path.join(wurzel, "werkzeug/olat-helfer/kern.js"));
-const abgelegt = [], meldungen = [], logs = [];
+const abgelegt = [], meldungen = [], logs = [], moodleNeu = [], moodleAufrufe = [];
+let moodleGueltig = true;
 const webApp = async (K, body) => {
   if (body.was === "alle") return { ok: true, dateien: [{ pfad: "FW1 Sprachwissenschaft/Vorlesungen", name: "EV8_schon_da.pdf" }] };
   if (body.was === "olat-ablegen") { abgelegt.push(body); return { ok: true }; }
   if (body.was === "olat-meldung") { meldungen.push(body); return { ok: true }; }
+  if (body.was === "moodle-stand") return { ok: true, gueltig: moodleGueltig };
+  if (body.was === "moodle-zugang") { moodleNeu.push(body.wert); return { ok: true }; }
   throw new Error("unerwartet " + body.was);
 };
-const K = (env) => ({ env: { OLAT_BENUTZER: "hrz-name", OLAT_PASSWORT: "geheim", ...env }, wurzel, webApp, sitzung: sitzung(olat), log: (t) => logs.push(t) });
+const moodle = async (url, opt) => { moodleAufrufe.push({ url, opt }); const p = new URLSearchParams(opt.body); return new Response(JSON.stringify(p.get("username") === "hrz-name" && p.get("password") === "geheim" ? { token: "0123456789abcdef0123456789abcdef" } : { error: "x", errorcode: "invalidlogin" })); };
+const K = (env) => ({ env: { OLAT_BENUTZER: "hrz-name", OLAT_PASSWORT: "geheim", ...env }, wurzel, webApp, sitzung: sitzung(olat), moodleHolen: moodle, log: (t) => logs.push(t) });
 
 const r1 = await lauf(K({}));
 ok(gesendet && gesendet.get(fm.knopf[0]) !== null, "Anmeldung schickt Benutzer, Passwort und Knopf an das Formular");
@@ -67,6 +71,11 @@ const r4 = await lauf(K({ OLAT_PASSWORT: "" }));
 ok(r4.uebersprungen === true, "Ohne Geheimnisse wird übersprungen");
 const r5 = await lauf({ ...K({}), sitzung: sitzung(async () => new Response("<html>Wartung</html>", { status: 503 })) });
 ok(r5.nichtErreichbar && meldungen.length === 1, "OLAT in Wartung: keine Mail, nächster Lauf versucht es wieder");
+ok(moodleAufrufe.length === 0, "Moodle-Zugang gültig: keine Anmeldung bei Moodle");
+moodleGueltig = false;
+await lauf(K({}));
+ok(moodleNeu.join() === "0123456789abcdef0123456789abcdef" && moodleAufrufe.length === 1 && moodleAufrufe[0].url.endsWith("/moodle/login/token.php") && moodleAufrufe[0].opt.method === "POST", "Moodle-Zugang abgelaufen: neues Token über die App-Anmeldung, geht an das Skript");
+ok(!logs.join("\n").includes("0123456789abcdef"), "Moodle-Token steht nicht im Protokoll");
 let fremd = false;
 try { await sitzung(async () => new Response("", { status: 302, headers: { location: "https://boese.example/klau" } }))(O + "/olat/home"); } catch (e) { fremd = /fremde Adresse/.test(e.message); }
 ok(fremd, "Weiterleitung zu einer fremden Adresse wird nicht verfolgt (Cookies bleiben bei OLAT)");

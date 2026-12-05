@@ -1,0 +1,22 @@
+# OLAT-Anmeldung prüfen (ab 5.65): nur von Hand starten. Meldet sich mit den Geheimnissen OLAT_BENUTZER und OLAT_PASSWORT
+# bei OLAT an und wieder ab und schreibt ins Protokoll, ob es klappt (ohne Zugang). Legt nichts ab, ändert nichts.
+name: OLAT-Anmeldung prüfen
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Anmelden und abmelden
+        env:
+          OLAT_BENUTZER: ${{ secrets.OLAT_BENUTZER }}
+          OLAT_PASSWORT: ${{ secrets.OLAT_PASSWORT }}
+          STUDIUM_URL: nicht-benutzt
+        run: node werkzeug/olat/abruf.mjs --pruefen
