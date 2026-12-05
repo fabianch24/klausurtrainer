@@ -30,7 +30,10 @@ export function sitzung(holen = fetch) {
       merke(r);
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
         adresse = new URL(r.headers.get("location"), adresse).href;
-        (f.weg || (f.weg = [])).push(r.status + " " + new URL(adresse).pathname.replace(/;jsessionid=[^/?]*/i, ";jsid").slice(0, 60));
+        // Neue Sitzung nur in der Adresse (;jsessionid=…, z. B. nach der Anmeldung): als Cookie übernehmen, sonst gilt die alte, abgemeldete Sitzung
+        const sid = /;jsessionid=([^/?#;]+)/i.exec(adresse);
+        if (sid) { kekse.set("JSESSIONID", sid[1]); adresse = adresse.replace(/;jsessionid=[^/?#;]+/i, ""); }
+        (f.weg || (f.weg = [])).push(r.status + " " + new URL(adresse).pathname.slice(0, 60) + (sid ? " (neue Sitzung)" : ""));
         if (r.status !== 307 && r.status !== 308) o = { headers: o.headers }; // nach POST mit GET weiter
         continue;
       }
