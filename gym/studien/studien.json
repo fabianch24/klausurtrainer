@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T23:10:54.365Z",
+ "stand": "2026-12-05T23:28:47.549Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -642,7 +642,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Protein timing has no clear impact on strength or muscle growth when total protein intake is taken into account.",
+    "ergebnis": "Randomized controlled trials comparing the effect of protein timing on strength and muscle growth were examined (20 studies, 478 participants for strength; 23 studies, 525 participants for muscle growth). A simple overall analysis showed a small to medium effect on muscle growth, but no effect on strength. However, in a comprehensive analysis that accounted for all confounding factors, there was no difference between timing and control groups for strength or muscle growth; total protein intake was the most important predictor for muscle growth.",
+    "praxis": "For your training, this means that the exact timing of protein around your workout is not crucial – instead, make sure you consume enough protein throughout the day.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "42947921",
@@ -663,7 +669,13 @@
    "aufgenommen": "2026-12-02",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Protein supplementation increases bench press and squat strength in addition to resistance training alone in young adults.",
+    "ergebnis": "Twenty-three randomized controlled trials with a total of 611 healthy young adults were examined. Compared to resistance training alone, the combination of resistance training and protein supplementation achieved an average of +2.63 kg more on the bench press and +7.40 kg more on the squat. The benefit was especially pronounced in interventions of at most 12 weeks and when the protein was consumed around training and before sleeping.",
+    "praxis": "Take in protein after training and before going to sleep to gain slightly more bench press and noticeably more squat strength on average, especially if your training cycle lasts no longer than three months.",
+    "grenzen": "The studies featured varying amounts and sources of protein, meaning further well-designed investigations are needed."
+   }
   },
   {
    "pmid": "37432300",
@@ -684,7 +696,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine combined with resistance training leads to a small amount of additional muscle growth.",
+    "ergebnis": "A total of 10 randomized controlled trials with 44 measured outcomes in healthy adults were examined. The combination of creatine supplementation and resistance training showed a very small additional effect on muscle growth (about 0.11 standardized units) and increased muscle thickness by 0.10–0.16 cm in the upper and lower body. Younger participants benefited slightly more than older ones.",
+    "praxis": "If you take creatine along with your resistance training, you can build a little more muscle mass on average.",
+    "grenzen": "The effect is very small and the uncertainty is high."
+   }
   },
   {
    "pmid": "27328852",
@@ -705,7 +723,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine increases upper-body strength during short exercises, regardless of age, sex, and training conditions.",
+    "ergebnis": "The analysis compared 53 randomized studies with a total of 1138 participants who received creatine or a placebo. Strength performance in exercises like the bench press and chest press was, on average, higher after creatine supplementation than with a placebo. The benefit was seen across all investigated upper-body muscle groups, without the outcome depending on age, sex, or type of training.",
+    "praxis": "If you take creatine, you can get a bit stronger in short upper-body exercises like the bench press, no matter how old you are or how you train.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "25946994",
@@ -726,7 +750,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine increases lower-body muscle strength during short exercises.",
+    "ergebnis": "In 60 randomized studies, 646 people taking creatine were compared to 651 control subjects. Squat and leg press strength was slightly higher on average, as was quad and overall leg strength. Improvements occurred regardless of age, sex, training status, dose, or duration of intake.",
+    "praxis": "You can supplement creatine to gain a bit more strength during short, intense leg exercises, no matter how old you are or how you train.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "43092893",
@@ -747,7 +777,13 @@
    "aufgenommen": "2026-12-02",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine improves muscle strength, power, and lean mass, especially when combined with resistance training.",
+    "ergebnis": "The review synthesized 45 systematic reviews with data from 395 individual studies, mostly in healthy and active individuals. Taking creatine showed positive effects on muscle strength, power, lean mass, and physical function. These effects were particularly consistent when creatine was combined with resistance training. Results were inconsistent for endurance, recovery, and inflammation.",
+    "praxis": "If you want to increase your strength and muscle mass, creatine can meaningfully support your training. It is best to combine taking it directly with your resistance training to achieve the best results.",
+    "grenzen": "The methodological quality of the available reviews was often low, and many reviews relied on the same individual studies."
+   }
   },
   {
    "pmid": "39074168",
@@ -768,7 +804,13 @@
    "aufgenommen": "2026-12-04",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine in addition to resistance training builds on average a good 1 kg more fat-free mass and reduces body fat.",
+    "ergebnis": "The additional effect of creatine during resistance training on body composition in adults under 50 years of age was examined based on 12 studies. Compared to resistance training alone, creatine increased fat-free mass by 1.14 kg. In addition, body fat percentage decreased by 0.88 percent and pure fat mass by 0.73 kg.",
+    "praxis": "If you take creatine (about 7 g or 0.3 g per kilogram of body weight per day), you can build more muscle and lose fat. According to the data, additional carbohydrates in your shake do not provide an extra benefit for muscle building.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "24576864",
@@ -789,7 +831,13 @@
    "aufgenommen": "2026-12-05",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Creatine combined with resistance training increases muscle mass, strength, and everyday function in older adults more than training alone.",
+    "ergebnis": "The effect of creatine added to at least 6 weeks of resistance training was examined in 357 older adults compared to a placebo. Taking creatine led to more fat-free mass and total body weight, but did not change fat mass. In addition, maximum strength (the heaviest weight for exactly one repetition) in the bench press and leg press, as well as performance in rising from a chair, increased significantly more.",
+    "praxis": "If you train as an older adult or coach older people, taking creatine alongside resistance training can help build more muscle and further increase strength in basic exercises.",
+    "grenzen": "The researchers point out that the number of existing studies is limited and further research is needed."
+   }
   },
   {
    "pmid": "34757594",
@@ -810,7 +858,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Concurrent endurance and strength training does not impair muscle size and maximum strength, but it can reduce explosive strength.",
+    "ergebnis": "The study investigated whether concurrent endurance and strength training affects maximum strength, explosive strength, and muscle growth compared to strength training alone. A total of 43 studies with healthy adults were evaluated. Muscle growth and maximum strength showed no clear difference, whereas explosive strength was slightly lower. The disadvantage regarding explosive strength was greater when endurance and strength training took place in the same workout session.",
+    "praxis": "You can combine endurance and strength training without your muscle size or maximum strength suffering. However, make sure to separate the sessions if explosive strength is important to you.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "22002517",
@@ -831,7 +885,13 @@
    "aufgenommen": "2026-12-04",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Endurance training can slow down muscle growth and strength, especially when you run or do endurance a lot and for long periods.",
+    "ergebnis": "The analysis of 21 studies compared pure strength training with combined strength and endurance training as well as pure endurance training. Pure strength training resulted on average in slightly more muscle growth and strength and clearly more power (explosive strength) than the combination with endurance. Running noticeably reduced strength and muscle growth, whereas cycling did not. In addition, a higher frequency and longer duration of endurance sessions slowed the gains in muscle, strength and power.",
+    "praxis": "If you want to build muscle and strength, choose cycling rather than running for any extra endurance work. Also keep the duration and frequency of your endurance sessions limited.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "35708888",
@@ -852,7 +912,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Sleep deprivation reduces physical performance by about 7% on average.",
+    "ergebnis": "The analysis compared performance under normal sleep (> 6 h) and with sleep deprivation (≤ 6 h) across various sports. It included 69 studies with a total of about 959 participants, predominantly men. On average, sleep deprivation led to a performance drop of about 7.6%, with every awake hour before training further reducing performance by around 0.4%. Complete sleep deprivation and late sleep restriction had a particularly strong effect, while morning training sessions were less affected.",
+    "praxis": "If you sleep less than six hours, you can expect a noticeable drop in performance – therefore, rather schedule intense sessions for the morning and avoid late sleep restrictions.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "23347054",
@@ -873,7 +939,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Strength loss occurs after a training break, especially in older and inactive people.",
+    "ergebnis": "The meta-analysis examined the effect of a training break on muscle strength and included 103 of the 284 studies found. Stopping strength training reduced submaximal strength (SMD -0.62), maximal strength (SMD -0.46) and maximal power (SMD -0.20). The loss was larger the longer the break, in people over 65 years old and in inactive people.",
+    "praxis": "If you take a training break, your strength will decline; the loss is greater for older or less-trained people.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "37388207",
@@ -894,7 +966,13 @@
    "aufgenommen": "2026-12-05",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Sport improves body composition after menopause: strength training builds muscle, cardio training burns fat.",
+    "ergebnis": "The review combined 101 studies with a total of 5.697 post-menopausal women and compared exercise with no activity. Physical training increased muscle mass, muscle cross-section and fat-free mass while significantly lowering total body fat and abdominal fat. For fat loss, cardio training or a combination of both training types was most effective, whereas strength training and combined training promoted muscle growth the most.",
+    "praxis": "If you train post-menopausal women or are one yourself, combine strength and cardio training. That way you build muscle and cut body fat efficiently.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "39484808",
@@ -915,7 +993,13 @@
    "aufgenommen": "2026-12-05",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Strength training improves sugar metabolism, but this effect does not directly depend on muscle growth.",
+    "ergebnis": "The researchers looked at 33 studies on the link between strength training, gains in lean mass, and improvements in sugar metabolism. Strength training led, compared with before training, to more lean mass as well as better glucose tolerance (blood sugar processing) and higher insulin sensitivity. However, the increase in lean mass was not a clear cause of the improvements in blood sugar values.",
+    "praxis": "When you do strength training, you can improve your metabolic health without that success having to be tied to visible muscle growth.",
+    "grenzen": "More precisely controlled studies with exact details on training parameters are needed to create concrete guidelines for metabolic health."
+   }
   },
   {
    "pmid": "28936703",
@@ -936,7 +1020,13 @@
    "aufgenommen": "2026-12-05",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Unilateral strength training increases the strength in the untrained arm or leg by an average of 11.9 percent.",
+    "ergebnis": "The researchers examined the strength gain of the untrained side from unilateral training. They analyzed 31 studies with a total of 785 participants. The untrained side became on average 11.9 percent stronger, with eccentric training (controlled lengthening under load) producing the biggest increase at 17.7 percent.",
+    "praxis": "If you can’t train one arm or leg side, you should still train the other side. This way you maintain or increase the strength of the untrained side.",
+    "grenzen": "Many of the included studies had methodological flaws and a high risk of biased results."
+   }
   }
  ],
  "offen": {
