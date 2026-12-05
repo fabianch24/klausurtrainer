@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T02:08:37.566Z",
+ "stand": "2026-12-05T23:10:54.365Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -237,7 +237,13 @@
    "aufgenommen": "2026-12-02",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "The relationship between training weight and muscle cell growth is unclear, but shows a possible pattern.",
+    "ergebnis": "Eight studies with a total of 195 participants were examined, comparing low (20-30% of maximum strength) and high (60-90% of maximum strength) loads. The estimates were slightly negative for low loads and slightly positive for high loads, but without a clear separation. The authors emphasize that the results remain uncertain due to the small number of studies.",
+    "praxis": "For your training, it cannot be clearly derived from this whether you should choose lighter or heavier weights – both load ranges can be similarly effective.",
+    "grenzen": "The few included studies and the associated uncertainty limit the conclusiveness."
+   }
   },
   {
    "pmid": "35015560",
@@ -258,7 +264,13 @@
    "aufgenommen": "2026-12-04",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Heavy weights build more maximum strength, but for muscle growth, the weight does not matter as long as the total volume is the same.",
+    "ergebnis": "The review compared very light, light, moderate, and heavy training weights with the same total training volume (sets times reps times weight). Heavy weights increased maximum strength (the highest weight for exactly one rep) significantly more than moderate or light weights. For muscle growth, however, there was no difference between the different weight ranges.",
+    "praxis": "If you mainly want to get stronger, you should train with heavy weights. If you are only interested in muscle growth, you can freely choose the rep range as long as your total volume of movement is right.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "20385254",
@@ -279,7 +291,13 @@
    "aufgenommen": "2026-12-05",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Strength training effectively increases muscle strength in older adults, especially at higher training intensities.",
+    "ergebnis": "This meta-analysis examined the effect of strength training on muscle strength in adults aged 50 and older. 47 studies with a total of 1.079 participants were evaluated. The training led to 29 percent more strength in the leg press, 24 percent in the bench press, 33 percent in the leg extension, and 25 percent in the lat pulldown. Higher training intensity (higher weight) was associated with greater strength gains.",
+    "praxis": "If you want to increase your strength, the study suggests that training at a higher intensity is particularly effective.",
+    "grenzen": "There were differences between the results of the individual studies."
+   }
   },
   {
    "pmid": "38970765",
@@ -300,7 +318,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Muscle growth increases the closer sets are finished to muscle failure, while strength gains hardly depend on it.",
+    "ergebnis": "In a series of meta-regressions, the study examined proximity to muscle failure (measured as repetitions in reserve, RIR) and its influence on strength and muscle size. Numerous studies were evaluated, taking into account training volume, load, intervention duration, and training status. For strength gains, no clear relationship with RIR was shown, whereas for muscle growth, a negative relationship existed – the fewer repetitions in reserve, the more muscle growth.",
+    "praxis": "If you want more muscle mass, you should train sets almost to muscle failure; for pure strength gains, this is not necessary.",
+    "grenzen": "The analysis is exploratory and based on estimates of RIR, so the exact relationship remains unclear."
+   }
   },
   {
    "pmid": "36334240",
@@ -321,7 +345,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "neuVersuche": 3
+   "neuVersuche": 3,
+   "en": {
+    "kurz": "Training to muscle failure probably offers no clear advantage for muscle building compared to training without failure.",
+    "ergebnis": "15 studies on healthy adults were examined regarding the influence of proximity to muscle failure on hypertrophy (muscle growth). When any definition of failure was used, there was a tiny advantage for failure over non-failure (effect size 0.19). However, when true muscle failure was compared directly with non-failure, no advantage remained (effect size 0.12).",
+    "praxis": "You do not have to train to absolute muscle failure in every set for effective muscle building. According to the results, getting closer to failure does not automatically lead to more muscle growth.",
+    "grenzen": "The studies used different definitions for what exactly was counted as the end of a set or failure."
+   }
   },
   {
    "pmid": "33497853",
@@ -342,7 +372,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Training to muscle failure is not strictly necessary for strength and muscle growth.",
+    "ergebnis": "Fifteen studies with young adults compared training to failure with non-failure training. Overall, there was no clear difference in strength gains or muscle growth. In studies that did not equate training volume, non-failure training was slightly better for strength. For already trained individuals, there was a small advantage for muscle growth from training to failure.",
+    "praxis": "So you don't always have to train to muscle failure to get stronger or build muscle. If you keep the training volume the same, you can do non-failure training just as well.",
+    "grenzen": "The results are based only on young adults; older or very well-trained individuals were barely studied."
+   }
   },
   {
    "pmid": "39205815",
@@ -363,7 +399,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Longer rest periods between sets (>60 s) can slightly improve muscle growth, but differences >90 s are barely noticeable.",
+    "ergebnis": "The review examined randomized studies that compared different rest lengths between sets. Nine studies with a total of 19 measurements (legs, arms, whole body) were included. On average, there was a slight advantage for rest periods of more than one minute, while rest periods over 90 s provided no clear additional benefit. Training to muscle failure did not significantly influence the relationship between rest length and muscle growth.",
+    "praxis": "Rest for at least one minute between sets if you want to build muscle mass; longer rest periods bring hardly any extra benefit.",
+    "grenzen": "The study results varied widely, which limits the reliability of the findings."
+   }
   },
   {
    "pmid": "34170576",
@@ -384,7 +426,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 3
+   "neuVersuche": 3,
+   "en": {
+    "kurz": "Full range of motion in strength training increases muscle strength and lower-body hypertrophy more than partial range of motion.",
+    "ergebnis": "16 studies comparing full-ROM (full range of motion) and partial-ROM training were examined. Full-ROM led to significantly greater gains in maximum strength (effect size = 0.56, p = 0.004) and in lower-body hypertrophy (effect size = 0.88, p = 0.027). Functional performance was also better, but not significantly (effect size = 0.44, p = 0.186). No significant differences were found in muscle architecture (thickness, pennation angle, fascicle length).",
+    "praxis": "For more strength and muscle growth in the lower body, you should perform exercises through a full range of motion. Partial movements show no clear advantage.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "28486337",
@@ -405,7 +453,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Eccentric movements lead to slightly more muscle growth than concentric ones, but there is no clear difference.",
+    "ergebnis": "Randomized controlled trials comparing conventional resistance training with purely concentric or purely eccentric muscle actions were examined. 15 studies met the inclusion criteria. The average gain in muscle mass was around 10.0% for eccentric actions and around 6.8% for concentric ones. The difference was not clearly larger.",
+    "praxis": "Include both the eccentric and concentric phases in your training, because both support muscle growth.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "25601394",
@@ -426,7 +480,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "neuVersuche": 3
+   "neuVersuche": 3,
+   "en": {
+    "kurz": "Repetition duration of 0.5–8 s leads to similar muscle growth; very slow repetitions >10 s are likely less effective.",
+    "ergebnis": "The study investigated how different repetition durations affect muscle growth. Eight experimental studies with healthy adults who trained to muscle failure for at least six weeks were included. The analysis showed that hypertrophy results are comparable for tempos from 0.5 to 8 seconds. Very slow repetitions of more than 10 seconds appear to be less effective, although the evidence for this is limited.",
+    "praxis": "You can choose your repetition tempo between 0.5 s and 8 s – this provides similar muscle building. Very slow repetitions over 10 s might be less effective.",
+    "grenzen": "Few controlled studies on very slow tempos (>10 s) limit the conclusiveness."
+   }
   },
   {
    "pmid": "37582807",
@@ -447,7 +507,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Free weights and machines lead to similar results for strength, jumping, and muscle growth.",
+    "ergebnis": "Thirteen studies with a total of 1016 participants who trained with free weights or machines for at least 6 weeks were investigated. Strength in free-weight tests increased slightly more than in machine tests, while strength in machine tests improved slightly more, but the difference was small. In direct comparisons, there were no clear differences in dynamic strength, isometric strength, jump performance, or muscle growth.",
+    "praxis": "You can use both free weights and machines – both lead to similar strength and muscle gains. Choose the equipment that you like better or that better fits your training goal.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "37414459",
@@ -468,7 +534,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "All forms of training increased strength and muscle growth; heavy weights and multiple sets were the most effective.",
+    "ergebnis": "The analysis included 178 randomized studies with 5097 healthy adults for strength (45% of them women) and 119 studies with 3364 participants for muscle growth (47% women). Any form of resistance training was better than no training. Heavy training with more than 80% of the maximum weight led to the greatest strength gains, while multiple sets per session produced the greatest muscle growth. The top-rated strength program was heavy, multi-set training three times per week; the best muscle growth program was heavy, multi-set training twice per week.",
+    "praxis": "For more strength, you should use heavy weights (>80% of your maximum weight), for more muscle growth, plan for multiple sets per exercise, and carry out the training two to three times per week.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "35044672",
@@ -489,7 +561,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Periodized training increases maximum strength more than non-periodized training, while muscle growth remains the same.",
+    "ergebnis": "35 studies comparing the effects of periodized versus non-periodized training on strength and muscle growth were examined. With equal training volume, periodized training showed a slight advantage in maximum strength, while muscle growth was no different. When comparing linear and undulating periodization, the undulating version was slightly better for strength, especially in already trained individuals; no difference was found in muscle growth.",
+    "praxis": "If you want to increase your strength, a periodized program with varying loads throughout the week can be more effective, especially if you are already trained. For pure muscle growth, the type of periodization does not make much of a difference.",
+    "grenzen": "Only a few studies are available for other periodization models, so statements about them remain uncertain."
+   }
   },
   {
    "pmid": "35187864",
@@ -510,7 +588,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "More daily protein leads to small additional gains in muscle mass and strength in healthy adults doing resistance training.",
+    "ergebnis": "The analysis examined 74 randomized controlled trials, 62 of which looked at gains in muscle mass. More daily protein slightly increased muscle mass, especially in people who did resistance training. In older adults (≥ 65 years), this beneficial outcome was seen at 1.2–1.59 g of protein per kilogram of body weight per day; in younger adults (< 65 years), it was seen at at least 1.6 g/kg/day. Lower-body strength increased slightly more when at least 1.6 g/kg/day was consumed (19 studies). Bench press strength also improved slightly (32 studies). Grip strength and functional tests showed hardly any clear effects.",
+    "praxis": "If you do resistance training, a daily protein intake of about 1.2–1.6 g per kilogram of body weight can increase your muscle mass and lower-body strength a bit more. For younger lifters, at least 1.6 g/kg/day is recommended, while older lifters already benefit at 1.2–1.59 g/kg/day.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "28698222",
@@ -531,7 +615,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Protein supplements increase strength and muscle gains during resistance training in healthy adults.",
+    "ergebnis": "The analysis evaluated 49 randomized studies with a total of 1 863 participants, comparing at least six weeks of resistance training with or without additional protein intake. On average, protein supplementation led to an additional strength gain of about 2.5 kg in maximum weight, a muscle mass gain of 0.3 kg of fat-free mass, as well as enlarged muscle fibers (approx. 310 µm²) and a larger thigh cross-sectional area (7.2 mm²). The benefit was slightly lower in older individuals, but stronger in already trained athletes, and a total protein intake of more than 1.62 g per kilogram of body weight brought no further muscle gains.",
+    "praxis": "Consume about 1.6 g of protein per kilogram of body weight daily, especially if you do regular resistance training. Although older exercisers benefit slightly less, experienced athletes can feel the effect more strongly.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "24299050",
