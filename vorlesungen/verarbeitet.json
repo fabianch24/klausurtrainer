@@ -1421,8 +1421,8 @@
    "ergebnis": "fehler",
    "grund": "pdftotext: Syntax Error: Document stream is empty\n",
    "stufe": 2,
-   "versuche": 2,
-   "zeit": "2026-12-05T02:10"
+   "versuche": 3,
+   "zeit": "2026-12-05T06:30"
   },
   "1ujrEEUvFLfWCbj_F55XyY7SDGW91Qk26": {
    "name": "Zwischenstandsliste.pdf",
