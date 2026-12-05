@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T23:29:13.239Z",
+ "stand": "2026-12-05T02:08:37.566Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -48,7 +48,13 @@
    "aufgenommen": "2026-12-04",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "A low training volume is often enough for older adults, but a higher volume is better for more strength.",
+    "ergebnis": "The effects of low, medium, and high training volumes on physical function, muscle mass, and strength in older adults aged 60 and over were investigated. 151 studies with 6306 participants were analyzed. Low volume was most effective for muscle growth, muscle mass, and some functional tests, while medium and high volumes improved leg strength the most.",
+    "praxis": "If you want to build muscle at an older age, a low training volume is already enough. For maximum strength gains, however, you should plan for more sets.",
+    "grenzen": "The results apply mainly to healthy older adults, while data for physically impaired individuals were limited."
+   }
   },
   {
    "pmid": "30558493",
@@ -69,7 +75,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "groq/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Training frequency barely affects muscle growth if the training volume remains the same.",
+    "ergebnis": "The analysis examined the influence of weekly training frequency on muscle growth across 25 studies. With the same training volume, there was no clear difference between frequent and less frequent training. In studies without volume equivalence, there was a slight advantage for 3+ training days per week compared to 1 day. However, the difference was overall small.",
+    "praxis": "You can choose the frequency with which you train a muscle per week according to your schedule, as long as you achieve the same total volume.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "29470825",
@@ -90,7 +102,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "On average, a higher training frequency leads to greater strength gains.",
+    "ergebnis": "A total of 22 studies comparing different training frequencies (1, 2, 3, or ≥4 times per week) were examined. Strength gains were lowest at 1 time per week and steadily increased at 2, 3, and ≥4 times per week. When training volume was kept the same, there was no clear difference between frequencies. The benefit was particularly pronounced for upper-body multi-joint exercises, in women, and in younger adults.",
+    "praxis": "If you want to gain more strength, you can increase your training frequency as long as you achieve more total training volume. Pay special attention to upper-body multi-joint exercises when you train frequently.",
+    "grenzen": "Most studies were conducted with untrained individuals, so the transferability to already trained people is unclear."
+   }
   },
   {
    "pmid": "38595233",
@@ -111,7 +129,13 @@
    "aufgenommen": "2026-12-04",
    "ki": "gemini-flash-latest",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Split and full-body training lead to comparable muscle growth and strength gains when the volume is the same.",
+    "ergebnis": "The effects of split routines compared to full-body training in healthy adults were examined based on 14 studies with 392 participants. When training volume was equal, similar strength gains were found for the bench press and for the legs. There was also no clear difference between the two methods regarding muscle growth in the arms, thighs, or in fat-free mass.",
+    "praxis": "You can freely decide whether you train your body divided into splits or as a whole per session. Simply choose the split you personally prefer, as long as your total volume matches.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "33433148",
@@ -132,7 +156,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Muscle growth is independent of the load, while strength gains are greater with higher loads.",
+    "ergebnis": "A total of 28 studies with 747 healthy adults who trained to muscle failure with low (>15 repetitions), moderate (9-15 repetitions), or high (≤8 repetitions) loads were examined. When comparing the loads, no clear difference was found for muscle growth. Untrained participants achieved slightly larger gains, and in individuals with training experience, a higher number of training sessions led to more muscle growth. For strength gains, improvements were significantly greater with moderate and high loads compared to low loads, while no clear difference was found between high and moderate loads.",
+    "praxis": "You can achieve muscle growth with any load as long as you train to muscle failure. For more strength, you should prefer heavy weights (≤8 repetitions) or at least moderate weights (9-15 repetitions).",
+    "grenzen": "The difference between high and moderate loads for strength could not be clearly proven."
+   }
   },
   {
    "pmid": "29043659",
@@ -153,7 +183,13 @@
    "aufgenommen": "2026-11-26",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Training with heavy weights increases strength more, while muscle growth is similar with both methods.",
+    "ergebnis": "The analysis compared heavy-load training (> 65% of the one-rep max) with light training using blood flow restriction (< 50% of the one-rep max). Strength and muscle mass were measured before and after training. It turned out that the increase in strength was significantly greater with heavy-load training, while the gain in muscle mass was similar for both training forms. These results applied regardless of pressure, cuff size, and the type of pressure setting.",
+    "praxis": "If you want to increase your maximum strength, you should tend to use heavy weights; for muscle building, light training with blood flow restriction is also sufficient, which is especially useful if you have physical limitations.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "42950254",
@@ -174,7 +210,13 @@
    "aufgenommen": "2026-12-02",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Low-load BFR training increases muscle strength in older adults, acutely raises blood pressure, and shows almost no long-term cardiovascular changes.",
+    "ergebnis": "In 27 randomized studies, low-load BFR resistance training sessions were compared with no exercise or conventional resistance training. Acutely, BFR training increased systolic blood pressure by about 5 mmHg compared to no exercise, and increased diastolic blood pressure as well as mean arterial pressure compared to conventional training. Heart rate, stroke volume, and cardiac output remained unchanged. In the long term, resting blood pressure and vascular function barely changed. Compared to no exercise, maximum strength in knee extension, leg extension, or leg press tests and quadriceps cross-sectional area improved. Compared to conventional resistance training, the results were mixed and depended on the specific measurement.",
+    "praxis": "You can build muscle strength with light BFR training, but your blood pressure rises during the sets; therefore, use the training cautiously and individually.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "42903128",
@@ -215,6 +257,27 @@
    "teilnehmer": null,
    "aufgenommen": "2026-12-04",
    "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
+   "pmid": "20385254",
+   "doi": "10.1016/j.arr.2010.03.004",
+   "titel": "Resistance exercise for muscular strength in older adults: a meta-analysis.",
+   "autoren": "Peterson MD, Rhea MR, Sen A u. a.",
+   "jahr": 2010,
+   "journal": "Ageing Res Rev",
+   "art": "Metaanalyse",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Krafttraining steigert die Muskelkraft bei älteren Erwachsenen effektiv, besonders bei höherer Trainingsintensität.",
+   "ergebnis": "Diese Metaanalyse untersuchte die Wirkung von Krafttraining auf die Muskelkraft bei Erwachsenen ab 50 Jahren. Es wurden 47 Studien mit insgesamt 1.079 Teilnehmenden ausgewertet. Das Training führte bei der Beinpresse zu 29 Prozent mehr Kraft, beim Bankdrücken zu 24 Prozent, beim Beinstrecken zu 33 Prozent und beim Latzug zu 25 Prozent. Eine höhere Trainingsintensität (höheres Gewicht) war mit größeren Kraftgewinnen verbunden.",
+   "praxis": "Wenn du deine Kraft steigern möchtest, deutet die Studie darauf hin, dass ein Training mit höherer Intensität besonders wirksam ist.",
+   "grenzen": "Es gab Unterschiede zwischen den Ergebnissen der einzelnen Studien.",
+   "studien": 47,
+   "teilnehmer": 1079,
+   "aufgenommen": "2026-12-05",
+   "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
    "fassung": 2
   },
@@ -618,6 +681,27 @@
    "fassung": 2
   },
   {
+   "pmid": "24576864",
+   "doi": "10.1249/MSS.0000000000000220",
+   "titel": "Creatine supplementation during resistance training in older adults-a meta-analysis.",
+   "autoren": "Devries MC, Phillips SM",
+   "jahr": 2014,
+   "journal": "Med Sci Sports Exerc",
+   "art": "Metaanalyse",
+   "thema": "supplemente",
+   "kern": false,
+   "kurz": "Kreatin zusammen mit Krafttraining steigert Muskelmasse, Kraft und Alltagsfunktion bei älteren Erwachsenen stärker als Training allein.",
+   "ergebnis": "Untersucht wurde der Effekt von Kreatin zusätzlich zu mindestens 6 Wochen Krafttraining bei 357 älteren Erwachsenen im Vergleich zu einem Scheinmedikament. Die Einnahme von Kreatin führte zu mehr fettfreier Masse und Gesamtkörpergewicht, veränderte die Fettmasse jedoch nicht. Zudem stieg die Maximalkraft (das höchste Gewicht für genau eine Wiederholung) beim Bankdrücken und an der Beinpresse sowie die Leistung beim Aufstehen vom Stuhl deutlich mehr an.",
+   "praxis": "Wenn du im Alter trainierst oder ältere Menschen betreust, kann die Einnahme von Kreatin zum Krafttraining helfen, mehr Muskeln aufzubauen und die Kraft bei Grundübungen weiter zu steigern.",
+   "grenzen": "Die Forschenden weisen darauf hin, dass die Anzahl der vorhandenen Studien begrenzt ist und weitere Untersuchungen nötig sind.",
+   "studien": null,
+   "teilnehmer": 357,
+   "aufgenommen": "2026-12-05",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
    "pmid": "34757594",
    "doi": "10.1007/s40279-021-01587-7",
    "titel": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
@@ -700,6 +784,69 @@
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
    "fassung": 2
+  },
+  {
+   "pmid": "37388207",
+   "doi": "10.3389/fendo.2023.1183765",
+   "titel": "The effects of exercise training on body composition in postmenopausal women: a systematic review and meta-analysis.",
+   "autoren": "Khalafi M, Habibi Maleki A, Sakhaei MH u. a.",
+   "jahr": 2023,
+   "journal": "Front Endocrinol (Lausanne)",
+   "art": "Metaanalyse",
+   "thema": "personen",
+   "kern": false,
+   "kurz": "Sport verbessert die Körperzusammensetzung nach den Wechseljahren: Krafttraining baut Muskeln auf, Ausdauertraining verbrennt Fett.",
+   "ergebnis": "Die Untersuchung fasste 101 Studien mit insgesamt 5.697 Frauen nach den Wechseljahren zusammen und verglich Sport mit Nichtstun. Körperliches Training steigerte die Muskelmasse, den Muskelquerschnitt sowie die fettfreie Masse und senkte gleichzeitig das Körperfett und das Bauchfett deutlich. Für den Fettabbau waren Ausdauertraining oder die Kombination aus beiden Trainingsformen am wirksamsten, während Krafttraining und kombiniertes Training den Muskelaufbau am stärksten förderten.",
+   "praxis": "Wenn du Frauen nach den Wechseljahren trainierst oder selbst dazu gehörst, kombiniere am besten Kraft- und Ausdauertraining. So baust du gleichzeitig Muskeln auf und reduzierst Körperfett effektiv.",
+   "grenzen": "",
+   "studien": 101,
+   "teilnehmer": 5697,
+   "aufgenommen": "2026-12-05",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
+   "pmid": "39484808",
+   "doi": "10.1139/apnm-2024-0128",
+   "titel": "Resistance training, skeletal muscle hypertrophy, and glucose homeostasis: how related are they? A Systematic review and Meta-analysis.",
+   "autoren": "Paquin J, Tremblay R, Islam H u. a.",
+   "jahr": 2024,
+   "journal": "Appl Physiol Nutr Metab",
+   "art": "Metaanalyse",
+   "thema": "sonstiges",
+   "kern": false,
+   "kurz": "Krafttraining verbessert den Zuckerstoffwechsel, aber dieser Effekt hängt nicht direkt vom Muskelwachstum ab.",
+   "ergebnis": "Die Forscher untersuchten in 33 Studien den Zusammenhang zwischen Krafttraining, dem Zuwachs an fettfreier Masse und Verbesserungen des Zuckerstoffwechsels. Krafttraining führte im Vergleich zu vor dem Training zu mehr fettfreier Masse sowie zu einer besseren Glukosetoleranz (Zuckerverarbeitung im Blut) und Höheren Insulinempfindlichkeit. Der Anstieg der fettfreien Masse war jedoch kein klarer Auslöser für die Verbesserungen der Blutzuckerwerte.",
+   "praxis": "Wenn du Krafttraining machst, kannst du deine Stoffwechselgesundheit verbessern, ohne dass dieser Erfolg zwingend an deinen sichtbaren Muskelaufbau gekoppelt ist.",
+   "grenzen": "Es braucht genauer kontrollierte Untersuchungen mit genauen Angaben zu den Trainingsparametern, um konkrete Richtlinien für die Stoffwechselgesundheit zu erstellen.",
+   "studien": 33,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-05",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
+   "pmid": "28936703",
+   "doi": "10.1007/s00421-017-3720-z",
+   "titel": "Cross-education of muscular strength following unilateral resistance training: a meta-analysis.",
+   "autoren": "Manca A, Dragone D, Dvir Z u. a.",
+   "jahr": 2017,
+   "journal": "Eur J Appl Physiol",
+   "art": "Metaanalyse",
+   "thema": "sonstiges",
+   "kern": false,
+   "kurz": "Einseitiges Krafttraining steigert die Kraft im untrainierten Arm oder Bein im Schnitt um 11,9 Prozent.",
+   "ergebnis": "Die Wissenschaftler untersuchten die Kraftsteigerung der nicht trainierten Seite durch einseitiges Training. Dafür werteten sie 31 Studien mit insgesamt 785 Personen aus. Die untrainierte Seite wurde im Schnitt um 11,9 Prozent stärkere, wobei exzentrisches Training (überraschendes Nachgeben unter Last) mit 17,7 Prozent den größten Zuwachs brachte.",
+   "praxis": "Wenn du eine Arm- oder Beinseite nicht trainieren kannst, solltest du trotzdem die andere Seite trainieren. So erhältst oder steigerst du die Kraft auf der nicht trainierten Seite.",
+   "grenzen": "Viele der einbezogenen Studien hatten methodische Mängel und ein hohes Risiko für verzerrte Ergebnisse.",
+   "studien": 31,
+   "teilnehmer": 785,
+   "aufgenommen": "2026-12-05",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
   }
  ],
  "offen": {
@@ -753,11 +900,21 @@
   }
  },
  "abgelehnt": {
+  "20974785": "Patienten, Kinder oder Tiere",
+  "31233069": "Patienten, Kinder oder Tiere",
+  "32415386": "Patienten, Kinder oder Tiere",
+  "32483625": "KI: Die Arbeit untersucht ältere Menschen mit Sarkopenie (einer Muskelerkrankung) und richtet sich nicht an gesunde Erwachsene.",
+  "33715964": "Patienten, Kinder oder Tiere",
   "34407619": "Patienten, Kinder oder Tiere",
   "34911483": "Patienten, Kinder oder Tiere",
+  "35248264": "Patienten, Kinder oder Tiere",
+  "35273011": "Patienten, Kinder oder Tiere",
   "35411694": "Patienten, Kinder oder Tiere",
   "35968662": "Patienten, Kinder oder Tiere",
   "36497565": "Patienten, Kinder oder Tiere",
+  "37196876": "Patienten, Kinder oder Tiere",
+  "37571361": "Patienten, Kinder oder Tiere",
+  "39636953": "Patienten, Kinder oder Tiere",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
@@ -767,7 +924,7 @@
   "43092945": "Patienten, Kinder oder Tiere"
  },
  "rueckschau": {
-  "tag": "2026-12-04",
-  "start": 40
+  "tag": "2026-12-05",
+  "start": 80
  }
 }
