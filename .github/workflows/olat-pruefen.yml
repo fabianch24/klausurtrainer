@@ -24,4 +24,5 @@ jobs:
           OLAT_BENUTZER: ${{ inputs.probe && 'zz_probe_nutzer' || secrets.OLAT_BENUTZER }}
           OLAT_PASSWORT: ${{ inputs.probe && 'falsch-probe-123' || secrets.OLAT_PASSWORT }}
           STUDIUM_URL: nicht-benutzt
+          OLAT_DIAGNOSE: "1"
         run: node werkzeug/olat/abruf.mjs --pruefen

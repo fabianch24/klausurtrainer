@@ -30,6 +30,7 @@ export function sitzung(holen = fetch) {
       merke(r);
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
         adresse = new URL(r.headers.get("location"), adresse).href;
+        (f.weg || (f.weg = [])).push(r.status + " " + new URL(adresse).pathname.replace(/;jsessionid=[^/?]*/i, ";jsid").slice(0, 60));
         if (r.status !== 307 && r.status !== 308) o = { headers: o.headers }; // nach POST mit GET weiter
         continue;
       }
@@ -79,6 +80,14 @@ export async function anmelden(f, benutzer, passwort) {
     r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
     antwort = html = await r.text(); seite = r;
     runden = runde + 1;
+    if (runde === 0 && process.env.OLAT_DIAGNOSE) { // nur im Ablauf „OLAT-Anmeldung prüfen“: was zeigt OLAT nach dem ersten Absenden? (ohne Zugang)
+      const roh = html.replace(new RegExp(benutzer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g"), "<B>").replace(new RegExp(passwort.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g"), "<P>");
+      console.log("[diagnose] Weiterleitungen: " + (f.weg || []).join(" > "));
+      console.log("[diagnose] Skripte: " + [...roh.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).filter((t) => /location|submit|o_ffEvent|auth|dmz|redirect/i.test(t)).map((t) => t.replace(/\s+/g, " ").slice(0, 300)).join(" ||| ").slice(0, 1500));
+      console.log("[diagnose] Meta/Links: " + (roh.match(/<meta[^>]*refresh[^>]*>|href="[^"]*(auth|dmz|login)[^"]*"/gi) || []).slice(0, 10).join(" "));
+      console.log("[diagnose] Eingaben mit Wert: " + (roh.match(/<input\b[^>]*value="[^"]+"[^>]*>/gi) || []).map((t) => t.replace(/value="([^"]{0,6})[^"]*"/, 'value="$1…"')).join(" ").slice(0, 800));
+      console.log("[diagnose] Text: " + text(roh).slice(0, 600));
+    }
     weg.push((fm.benutzer.startsWith("loginForm") ? "W" : "K") + ">" + r.status + " " + new URL(r.adresse).pathname.replace(/[0-9]{6,}/g, "#").slice(0, 50) + " pw:" + (html.match(/type\s*=\s*["']password/gi) || []).length + " lf:" + (html.match(/loginForm:form/g) || []).length);
     // Fehlermeldung von OLAT (falsches Passwort): nicht noch einmal schicken, sonst droht eine Sperre
     if (angemeldet(html) || /ungültig|invalid|class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(text(html))) break;
