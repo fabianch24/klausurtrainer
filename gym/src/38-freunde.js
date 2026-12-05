@@ -47,7 +47,7 @@ async function freundeLaden() {
     S.freunde = { liste: liste.sort((x, y) => (y.woche || 0) - (x.woche || 0) || String(x.name).localeCompare(String(y.name))), t: jetzt() };
   } catch (e) { S.freunde = { liste: [], t: jetzt(), fehler: true }; }
   finally { S.freundeLaedt = false; }
-  gymVeroeffentlichen(); if (S.ansicht === "fortschritt") render();
+  gymVeroeffentlichen(); if (S.ansicht === "feed") render(); // ab 3.19 im Reiter Freunde
 }
 async function gymBefreunden(uid) {
   if (!S.nutzer || !FB.fs || !uid || uid === S.nutzer.uid) return false;
@@ -71,7 +71,7 @@ async function einladungAnnehmen() {
   if (!f || !S.nutzer || !FB.fs) return;
   ls.set("kb-einladung", null);
   if (f === S.nutzer.uid) return;
-  try { await gymBefreunden(f); S.hinweis = "Ihr seid jetzt verbunden."; S.freunde = null; zeige("fortschritt", { teil: "freunde" }); }
+  try { await gymBefreunden(f); S.hinweis = "Ihr seid jetzt verbunden."; S.freunde = null; zeige("feed", { teil: "freunde" }); }
   catch (e) { S.hinweis = "Verbinden hat nicht geklappt. Öffne den Link noch einmal."; render(); }
 }
 async function einladen() {

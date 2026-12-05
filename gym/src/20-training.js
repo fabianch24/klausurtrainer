@@ -37,8 +37,9 @@ function vorschlag(x, i) {
 function satzAbhaken(xi, si) {
   const x = S.aktiv.uebungen[xi], s = x.saetze[si];
   if (s.ok) { s.ok = false; delete s.rekord; S.rirFrage = null; sichern(); return render(); }
-  const v = vorschlag(x, si), kg = s.kg != null && s.kg !== "" ? zahl(s.kg) : v.kg, wdh = s.wdh != null && s.wdh !== "" ? zahl(s.wdh) : v.wdh;
-  if (!(kg >= 0) || !(wdh > 0)) { S.hinweis = "Trag erst Gewicht und Wiederholungen ein."; return render(); }
+  const ohneKg = standardBereich(x.u).einheit === "min"; // Ausdauer (ab 3.19): nur Minuten, kein Gewicht
+  const v = vorschlag(x, si), kg = ohneKg ? 0 : s.kg != null && s.kg !== "" ? zahl(s.kg) : v.kg, wdh = s.wdh != null && s.wdh !== "" ? zahl(s.wdh) : v.wdh;
+  if (!(kg >= 0) || !(wdh > 0)) { S.hinweis = ohneKg ? "Trag erst die Minuten ein." : "Trag erst Gewicht und Wiederholungen ein."; return render(); }
   s.kg = kg; s.wdh = wdh; s.ok = true;
   if (s.art !== "w") { // Rekord gegen alle früheren Trainings und die Sätze davor in diesem Training
     const r = rekorde(x.u, S.aktiv.id);

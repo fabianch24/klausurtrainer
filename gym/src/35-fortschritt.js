@@ -104,44 +104,73 @@ function kalender() {
 }
 // Muskelkarte (ab 3.17, Fabian: „Trainingsvolumen als Muskel-Heatmap“): Vorder- und Rückseite, Farbe nach Sätzen der letzten 7 Tage im Vergleich zum Richtwert.
 // Stufen: 0 keine Sätze, 1 unter der Hälfte des Richtwerts, 2 unter dem Richtwert, 3 im Richtwert, 4 darüber.
-const KOERPER = { // je Muskel Formen: [Ansicht (v vorne, h hinten), Art (e Ellipse, r Rechteck), Werte]; Mitte der Figur x = 60
-  brust: [["v", "r", 41, 46, 18, 16, 6], ["v", "r", 61, 46, 18, 16, 6]], sv: [["v", "e", 35, 47, 7, 8], ["v", "e", 85, 47, 7, 8]], ss: [["v", "e", 29, 52, 5, 9], ["v", "e", 91, 52, 5, 9], ["h", "e", 29, 52, 5, 9], ["h", "e", 91, 52, 5, 9]],
-  bizeps: [["v", "e", 28, 70, 6, 12], ["v", "e", 92, 70, 6, 12]], bauch: [["v", "r", 49, 65, 22, 34, 6]], quad: [["v", "e", 49, 125, 9, 23], ["v", "e", 71, 125, 9, 23]],
-  waden: [["v", "e", 49, 170, 6, 14], ["v", "e", 71, 170, 6, 14], ["h", "e", 49, 168, 7, 15], ["h", "e", 71, 168, 7, 15]],
-  oben: [["h", "r", 44, 36, 32, 22, 8]], sh: [["h", "e", 35, 47, 7, 7], ["h", "e", 85, 47, 7, 7]], lat: [["h", "r", 39, 58, 14, 26, 7], ["h", "r", 67, 58, 14, 26, 7]],
-  trizeps: [["h", "e", 28, 70, 6, 12], ["h", "e", 92, 70, 6, 12]], unten: [["h", "r", 52, 82, 16, 18, 5]], po: [["h", "e", 50, 107, 11, 10], ["h", "e", 70, 107, 11, 10]],
-  ham: [["h", "e", 49, 135, 8, 20], ["h", "e", 71, 135, 8, 20]],
+// Ab 3.19 (Fabian: „Muscle-Heatmap schöner machen“): Muskeln als weiche Formen (Catmull-Rom-Kurven) statt Rechtecke, linke Hälfte gespiegelt,
+// Antippen zeigt Muskel, Sätze und Richtwert. Punkte je Muskel: [Ansicht, Liste x,y der linken Seite]; Mitte der Figur x = 60.
+const KOERPER = {
+  ss: [["v", [31, 38, 27, 43, 25, 51, 27, 56, 30, 50, 32, 43]], ["h", [31, 38, 27, 43, 25, 51, 27, 56, 30, 50, 32, 43]]],
+  sv: [["v", [37, 37, 32, 39, 29, 45, 30, 53, 35, 49, 38, 43]]],
+  brust: [["v", [58, 40, 50, 38, 42, 40, 38, 45, 39, 52, 44, 57, 52, 58, 58, 55]]],
+  bizeps: [["v", [32, 55, 28, 58, 26, 66, 26, 74, 29, 77, 32, 70, 33, 61]]],
+  bauch: [["v", [52, 61, 58, 61, 58, 69, 52, 70]], ["v", [52, 73, 58, 72, 58, 81, 52, 81]], ["v", [52, 84, 58, 84, 58, 94, 53, 93]], ["v", [40, 62, 46, 64, 48, 80, 47, 93, 43, 90, 41, 76]]],
+  quad: [["v", [45, 108, 41, 122, 42, 140, 46, 153, 51, 155, 55, 143, 57, 125, 55, 110]]],
+  waden: [["v", [44, 163, 43, 174, 45, 187, 48, 187, 50, 175, 49, 164]], ["h", [44, 160, 41, 170, 43, 182, 47, 187, 50, 178, 51, 165, 48, 159]]],
+  oben: [["h", [60, 26, 53, 29, 43, 34, 50, 41, 56, 52, 60, 58]]],
+  sh: [["h", [37, 37, 32, 39, 29, 46, 31, 52, 35, 48, 39, 42]]],
+  lat: [["h", [42, 47, 38, 57, 40, 71, 46, 84, 53, 79, 56, 62, 51, 52]]],
+  trizeps: [["h", [32, 53, 28, 56, 26, 64, 27, 74, 31, 77, 33, 67]]],
+  unten: [["h", [59, 72, 54, 76, 52, 94, 56, 98, 59, 98]]],
+  po: [["h", [44, 100, 41, 110, 44, 120, 52, 122, 59, 118, 59, 104, 52, 100]]],
+  ham: [["h", [44, 124, 41, 140, 44, 154, 50, 156, 55, 146, 57, 128, 52, 123]]],
 };
+const KOERPER_GRUND = [ // Umriss (linke Hälfte, Rumpf und Beine werden gespiegelt), Arme und Kopf
+  [60, 27, 52, 28, 42, 32, 36, 37, 35, 48, 37, 62, 40, 78, 40, 92, 42, 100, 50, 104, 60, 106],
+  [36, 36, 29, 39, 25, 48, 23, 62, 21, 76, 19, 90, 17, 104, 20, 111, 24, 104, 27, 90, 30, 76, 33, 62, 35, 50],
+  [42, 100, 39, 120, 39, 140, 41, 158, 42, 175, 43, 195, 48, 200, 53, 196, 54, 176, 56, 158, 58, 138, 59, 118, 60, 106],
+];
+// geschlossene, weiche Form durch die Punkte (Catmull-Rom als Bézier); halbe Formen, die an der Mitte enden, werden zur ganzen gespiegelt
+function weicheForm(z, spiegeln) {
+  let p = []; for (let i = 0; i < z.length; i += 2) p.push([z[i], z[i + 1]]);
+  if (spiegeln && p[0][0] === 60 && p[p.length - 1][0] === 60) p = p.concat(p.slice(1, -1).reverse().map(([x, y]) => [120 - x, y]));
+  const n = p.length, q = (i) => p[(i + n) % n], f = (v) => Math.round(v * 10) / 10;
+  let d = "M" + f(p[0][0]) + " " + f(p[0][1]);
+  for (let i = 0; i < n; i++) { const a = q(i - 1), b = q(i), c = q(i + 1), e = q(i + 2);
+    d += "C" + [b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6, c[0] - (e[0] - b[0]) / 6, c[1] - (e[1] - b[1]) / 6, c[0], c[1]].map(f).join(" "); }
+  return d + "Z";
+}
 const stufeVon = (k, n) => { const [a, b] = RICHTWERT[k] || [10, 20]; return !n ? 0 : n < a / 2 ? 1 : n < a ? 2 : n <= b ? 3 : 4; };
 function muskelKarte(n) {
+  const satzText = (k) => { const z = Math.round((n[k] || 0) * 2) / 2, [a, b] = RICHTWERT[k] || [10, 20];
+    return MUSKEL_NAME[k] + ": " + kgText(z) + (z === 1 ? " Satz" : " Sätze") + " in 7 Tagen, Richtwert " + a + " bis " + b; };
+  const anzeige = h("p", { class: "klein mitte muskel-info", "data-k": "muskel-info", "aria-live": "polite" }, S.muskelWahl ? satzText(S.muskelWahl) : "Tippe auf einen Muskel.");
   const figur = (seite, titel) => {
     const g = svgEl("g", { class: "figur" });
-    // Umriss: Kopf, Rumpf, Arme, Beine (neutral)
-    g.append(svgEl("circle", { cx: 60, cy: 16, r: 11, class: "koerper-grund" }), svgEl("rect", { x: 54, y: 26, width: 12, height: 8, rx: 3, class: "koerper-grund" }),
-      svgEl("rect", { x: 34, y: 34, width: 52, height: 66, rx: 16, class: "koerper-grund" }), svgEl("rect", { x: 21, y: 40, width: 14, height: 52, rx: 7, class: "koerper-grund" }),
-      svgEl("rect", { x: 85, y: 40, width: 14, height: 52, rx: 7, class: "koerper-grund" }), svgEl("rect", { x: 19, y: 88, width: 12, height: 26, rx: 6, class: "koerper-grund" }),
-      svgEl("rect", { x: 89, y: 88, width: 12, height: 26, rx: 6, class: "koerper-grund" }), svgEl("rect", { x: 38, y: 96, width: 44, height: 18, rx: 8, class: "koerper-grund" }),
-      svgEl("rect", { x: 39, y: 100, width: 20, height: 90, rx: 9, class: "koerper-grund" }), svgEl("rect", { x: 61, y: 100, width: 20, height: 90, rx: 9, class: "koerper-grund" }));
-    for (const [k, formen] of Object.entries(KOERPER)) for (const f of formen) {
-      if (f[0] !== seite) continue;
-      const st = stufeVon(k, n[k] || 0), attr = { class: "muskel-form stufe-" + st, "data-m": k };
-      const el = f[1] === "e" ? svgEl("ellipse", { ...attr, cx: f[2], cy: f[3], rx: f[4], ry: f[5] }) : svgEl("rect", { ...attr, x: f[2], y: f[3], width: f[4], height: f[5], rx: f[6] });
-      el.append(svgEl("title", null, MUSKEL_NAME[k] + ": " + kgText(Math.round((n[k] || 0) * 2) / 2) + " Sätze")); g.append(el);
+    g.append(svgEl("circle", { cx: 60, cy: 15, r: 10.5, class: "koerper-grund" }), svgEl("rect", { x: 55, y: 23, width: 10, height: 8, rx: 3, class: "koerper-grund" }));
+    KOERPER_GRUND.forEach((z, i) => { g.append(svgEl("path", { d: weicheForm(z, i !== 1), class: "koerper-grund" }));
+      if (i) g.append(svgEl("path", { d: weicheForm(z, false), class: "koerper-grund", transform: "matrix(-1 0 0 1 120 0)" })); });
+    for (const [k, formen] of Object.entries(KOERPER)) for (const [s2, z] of formen) {
+      if (s2 !== seite) continue;
+      const st = stufeVon(k, n[k] || 0), mitte = z[0] === 60 && z[z.length - 2] === 60;
+      for (const spiegel of mitte ? [false] : [false, true]) {
+        const el = svgEl("path", { d: weicheForm(z, mitte), class: "muskel-form stufe-" + st + (S.muskelWahl === k ? " gewaehlt" : ""), "data-m": k, ...(spiegel ? { transform: "matrix(-1 0 0 1 120 0)" } : {}) });
+        el.append(svgEl("title", null, satzText(k)));
+        el.addEventListener("click", () => { S.muskelWahl = S.muskelWahl === k ? null : k; anzeige.textContent = S.muskelWahl ? satzText(k) : "Tippe auf einen Muskel.";
+          for (const m of svg.querySelectorAll(".muskel-form")) m.classList.toggle("gewaehlt", m.getAttribute("data-m") === S.muskelWahl); });
+        g.append(el);
+      }
     }
-    g.append(svgEl("text", { x: 60, y: 206, "text-anchor": "middle", class: "figur-titel" }, titel));
+    g.append(svgEl("text", { x: 60, y: 214, "text-anchor": "middle", class: "figur-titel" }, titel));
     return g;
   };
-  const svg = svgEl("svg", { viewBox: "0 0 240 214", class: "muskelkarte", role: "img", "aria-label": "Muskelkarte: " + MUSKELN.map(([k, name]) => name + " " + kgText(Math.round((n[k] || 0) * 2) / 2)).join(", ") });
+  const svg = svgEl("svg", { viewBox: "0 0 240 220", class: "muskelkarte", role: "img", "aria-label": "Muskelkarte: " + MUSKELN.map(([k, name]) => name + " " + kgText(Math.round((n[k] || 0) * 2) / 2)).join(", ") });
   const vorne = figur("v", "Vorne"), hinten = figur("h", "Hinten"); hinten.setAttribute("transform", "translate(120 0)"); svg.append(vorne, hinten);
-  return h("div", { class: "stapel eng", "data-k": "muskelkarte" }, svg,
+  return h("div", { class: "stapel eng", "data-k": "muskelkarte" }, svg, anzeige,
     h("div", { class: "legende klein leise" }, [[0, "keine"], [1, "wenig"], [2, "unter Richtwert"], [3, "im Richtwert"], [4, "darüber"]].map(([s, t]) => h("span", null, h("i", { class: "stufe-" + s }), t))));
 }
 function viewFortschritt() {
   const teil = S.ansicht === "verlauf" ? "verlauf" : S.para.teil || "ueberblick";
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Fortschritt"),
-    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["ueberblick", "Überblick"], ["verlauf", "Verlauf"], ["freunde", "Freunde"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige(k === "verlauf" ? "verlauf" : "fortschritt", { teil: k }) }, t))));
+    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["ueberblick", "Überblick"], ["verlauf", "Verlauf"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige(k === "verlauf" ? "verlauf" : "fortschritt", { teil: k }) }, t))));
   if (teil === "verlauf") return [kopf, viewVerlauf()];
-  if (teil === "freunde") return [kopf, ...viewFreunde()];
   const alle = trainingsNeu(), wochenBeginn = montag(jetzt()).setHours(0, 0, 0, 0), dieseWoche = alle.filter((tr) => tr.start >= wochenBeginn).length;
   const rekorde30 = alle.filter((tr) => tr.start >= jetzt() - 30 * TAG).flatMap((tr) => tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord).map((s) => ({ tr, x, s }))));
   const { n, quellen } = saetzeProMuskel(jetzt() - 7 * TAG), kurven = kraftKurven(), kg = gewichtTrend(gewichte());

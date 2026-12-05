@@ -24,12 +24,12 @@ const neu = (envObj, n) => erstelle({ env: (k) => envObj[k], fetch: netz(n), stu
 const ENV = { GROQ_API_KEY: "g", GEMINI_API_KEY: "m" };
 (async () => {
   let ki = neu(ENV), r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
-  ok(r.status === 200 && r.body.ok && /\[S1\]/.test(r.body.antwort) && r.body.studien.length === 1 && r.body.studien[0].pmid === "41343037", "Studienfrage: Antwort mit Beleg [S1]");
+  ok(r.status === 200 && r.body.ok && r.body.antwort === "Mehr Sätze bringen mehr (Pelland 2026), mit abnehmendem Nutzen." && r.body.studien.length === 1 && r.body.studien[0].pmid === "41343037" && r.body.studien[0].name === "Pelland 2026", "Studienfrage: Beleg beim Namen statt [S1]");
   ok(r.body.von === "groq-gpt" && typeof r.body.rest === "number", "Studienfrage: erstes Modell antwortet, Rest des Tages wird genannt");
   const gesendet = JSON.stringify(anfragen[anfragen.length - 1].body);
   ok(/STUDIEN:/.test(gesendet) && /Pelland/.test(gesendet) && !/klausur|folie|function |import /i.test(gesendet), "Die KI bekommt nur die Studien, keinen Code und kein Studienmaterial");
   r = await ki.bearbeite({ token: "gut", daten: { was: "trainingsplan", plan: { name: "Test", tage: [{ name: "A", uebungen: [{ name: "Kniebeugen", saetze: 3, ziel: 6, bis: 10, pause: 150 }] }] }, optionen: { tage: 3, dauer: 60 } } });
-  ok(r.body.ok && /Solider/.test(r.body.urteil) && r.body.gut.length === 1 && r.body.aendern.length === 1 && r.body.studien.map((s) => s.nr).join() === "1,2", "Trainingsplan: Urteil, gut, ändern und Studien");
+  ok(r.body.ok && /Solider/.test(r.body.urteil) && r.body.gut.length === 1 && r.body.aendern.length === 1 && r.body.studien.map((s) => s.nr).join() === "1,2" && r.body.urteil === "Solider Plan (Pelland 2026)." && r.body.aendern[0] === "Pausen ab einer Minute (Singer 2024)", "Trainingsplan: Urteil, gut, ändern und Studien beim Namen");
   ok(/Kniebeugen: 3 Sätze, 6 bis 10 Wiederholungen, Pause 150 Sekunden/.test(JSON.stringify(anfragen[anfragen.length - 1].body)), "Trainingsplan: der Plan geht als Text mit");
   r = await ki.bearbeite({ token: "falsch", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
   ok(r.status === 401 && !r.body.ok && r.body.fehler === "anmeldung", "Ohne gültige Anmeldung keine Antwort");

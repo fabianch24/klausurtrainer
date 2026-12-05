@@ -147,8 +147,13 @@ function postKarte(p) {
         ic("blase"), " Kommentieren" + (S.komm[p.id] && S.komm[p.id].liste && S.komm[p.id].liste.length ? " · " + S.komm[p.id].liste.length : ""))),
     kommentarTeil(p, mein));
 }
+// Ab 3.19 (Fabian: „Feed und Freunde kombinieren, nicht bei Fortschritt“): ein Reiter „Freunde“ mit Feed und Wochenstand
 function viewFeed() {
-  const kopf = h("header", { class: "kopf" }, h("h1", null, "Feed"), h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst."));
+  const teil = S.para.teil === "freunde" ? "freunde" : "feed";
+  const kopf = h("header", { class: "kopf" }, h("h1", null, "Freunde"),
+    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["feed", "Feed"], ["freunde", "Wochenstand"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige("feed", { teil: k }) }, t))),
+    teil === "feed" ? h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst.") : null);
+  if (teil === "freunde") return [kopf, ...viewFreunde()];
   if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
     h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "feed-zu-mehr", "klein haupt")))];

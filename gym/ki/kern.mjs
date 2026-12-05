@@ -110,6 +110,17 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       return { nr: n, titel: e.titel, autoren: e.autoren || "", jahr: e.jahr || "", art: e.art || "", thema: e.thema || "", ...(e.doi ? { doi: String(e.doi) } : {}), ...(e.pmid ? { pmid: String(e.pmid) } : {}) }; });
   };
 
+  // Ab 3.19 (Fabian: „Ich mag es nicht, dass die Studien so nummeriert sind. Entweder gar nicht nennen oder beim Namen“):
+  // Das Modell arbeitet weiter mit [S1], [S2], die Antwort nennt die Studie aber beim Namen, zum Beispiel „(Schoenfeld u. a. 2019)“.
+  const kurzName = (e, en) => { const a = String(e.autoren || "").split(",").map((x) => x.trim()).filter(Boolean);
+    const erster = a.length ? a[0].replace(/\s+[A-Z]{1,3}$/, "") : String(e.titel || "Studie").split(/\s+/).slice(0, 3).join(" ");
+    return erster + (a.length > 1 || /u\. a\.|et al/.test(e.autoren || "") ? (en ? " et al." : " u. a.") : "") + (e.jahr ? " " + e.jahr : ""); };
+  const mitNamen = (text, liste, en) => String(text)
+    .replace(/[\[(]\s*S\d{1,2}(?:\s*(?:[,;]|und|and|&)\s*S?\d{1,2})*\s*[\])]/g, (m) => { const nrn = [...new Set([...m.matchAll(/\d{1,2}/g)].map((x) => +x[0]))].filter((nr) => nr >= 1 && nr <= liste.length);
+      return nrn.length ? "(" + nrn.map((nr) => kurzName(liste[nr - 1], en)).join("; ") + ")" : ""; })
+    .replace(/\bS(\d{1,2})\b/g, (m, nr) => (+nr >= 1 && +nr <= liste.length ? kurzName(liste[+nr - 1], en) : m))
+    .replace(/\s+([.,;:!?])/g, "$1").replace(/ {2,}/g, " ").trim();
+
   async function sende(m, name, anfrage, ms) {
     const key = env(m.schluessel), max = anfrage.max + (m.denkt || 0);
     let url, kopf = { "content-type": "application/json" }, body;
@@ -172,7 +183,8 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       const j = jsonAus(r.text), liste = (x, n) => (Array.isArray(x) ? x : []).filter((y) => typeof y === "string" && y.trim()).slice(0, n).map((y) => satzKurz(y, 400));
       const urteil = j && typeof j.urteil === "string" ? satzKurz(j.urteil, 700) : satzKurz(String(r.text).replace(/[{}"[\]]/g, " "), 900);
       const gut = j ? liste(j.gut, 3) : [], aendern = j ? liste(j.aendern, 4) : [];
-      return { urteil, gut, aendern, studien: belegeVon([urteil, ...gut, ...aendern], j, studien), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
+      const belege = belegeVon([urteil, ...gut, ...aendern], j, studien), en = d.sprache === "en", nm = (t) => mitNamen(t, studien, en);
+      return { urteil: nm(urteil), gut: gut.map(nm), aendern: aendern.map(nm), studien: belege.map((b) => ({ ...b, name: kurzName(studien[b.nr - 1], en) })), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
     },
     async studienfrage(d, nutzer, ende) {
       const f = typeof d.frage === "string" ? d.frage.replace(/\s+/g, " ").trim().slice(0, 600) : "";
@@ -183,7 +195,8 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       const system = d.sprache === "en" ? STUDIENFRAGE.replace("5. Deutsch, du-Form,", "5. " + ENGLISCH + " Du-Form,") : STUDIENFRAGE;
       const r = await frage({ system, max: 900, text: "STUDIEN:\n" + studienBlock(studien, true) + (vorher ? "\n\nGESPRÄCH BISHER:\n" + vorher : "") + "\n\nFRAGE:\n" + f }, ende);
       const j = jsonAus(r.text), antwort = j && typeof j.antwort === "string" ? satzKurz(j.antwort, 1500) : satzKurz(String(r.text).replace(/[{}"[\]]/g, " "), 1500);
-      return { antwort, studien: belegeVon([antwort], j, studien), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
+      const belege = belegeVon([antwort], j, studien), en = d.sprache === "en";
+      return { antwort: mitNamen(antwort, studien, en), studien: belege.map((b) => ({ ...b, name: kurzName(studien[b.nr - 1], en) })), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
     },
   };
 

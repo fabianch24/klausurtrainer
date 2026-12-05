@@ -431,10 +431,12 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .rund.klein-rund:disabled { opacity: .35; }
 .muskelkarte { width: 100%; max-width: 360px; margin: 0 auto; display: block; }
 .koerper-grund { fill: var(--linie); }
-.muskel-form { stroke: var(--papier); stroke-width: 1; }
+.muskel-form { stroke: var(--papier); stroke-width: .8; stroke-linejoin: round; cursor: pointer; transition: opacity .2s, filter .2s; }
+.muskel-form.gewaehlt { stroke: var(--tinte); stroke-width: 1.4; filter: drop-shadow(0 0 3px color-mix(in srgb, #f2542d 60%, transparent)); }
+.muskel-info { min-height: 1.4em; }
 .figur-titel { font-size: 11px; fill: var(--leise); font-weight: 650; }
-.stufe-0 { fill: var(--linie-2); background: var(--linie-2); } .stufe-1 { fill: #ffd0a8; background: #ffd0a8; } .stufe-2 { fill: #ff9a5c; background: #ff9a5c; }
-.stufe-3 { fill: #f2542d; background: #f2542d; } .stufe-4 { fill: #b0122a; background: #b0122a; }
+.stufe-0 { fill: var(--linie-2); background: var(--linie-2); } .stufe-1 { fill: #ffd8b0; background: #ffd8b0; } .stufe-2 { fill: #ffa25e; background: #ffa25e; }
+.stufe-3 { fill: #f2542d; background: #f2542d; } .stufe-4 { fill: #a8102a; background: #a8102a; }
 .legende { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; }
 .legende span { display: inline-flex; align-items: center; gap: 5px; } .legende i { width: 12px; height: 12px; border-radius: 4px; display: inline-block; }
 /* Kommentare im Feed (ab 3.17) */
@@ -443,3 +445,29 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .klein-avatar { width: 28px !important; height: 28px !important; font-size: 13px !important; flex: none; }
 .komm-text { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
 .komm-eingabe { align-items: flex-end; } .komm-feld { flex: 1; min-width: 0; min-height: 44px; }
+
+/* KI als kleiner runder Punkt unten rechts über der Reiterleiste (ab 3.19), öffnet „Frag die Studien“ als Blatt */
+.ki-punkt { position: absolute; right: max(var(--rand-r), calc((100% - 560px) / 2)); bottom: calc(100% + 10px); width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--glas-rand);
+  display: grid; place-items: center; color: var(--auf-blau); background: linear-gradient(140deg, var(--blau), color-mix(in srgb, var(--blau) 55%, #8b5cf6));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 26px -6px color-mix(in srgb, var(--blau) 70%, transparent); transition: transform .18s cubic-bezier(.3, 1.5, .5, 1); }
+.ki-punkt .ic { width: 25px; height: 25px; }
+.ki-punkt:active { transform: scale(.88); }
+.bewegt .unten.rein .ki-punkt { animation: tipp .5s cubic-bezier(.3, 1.6, .5, 1); }
+.dialog.ki-blatt { min-height: 55vh; }
+.dialog.ki-blatt h2 .ic { width: 20px; height: 20px; vertical-align: -3px; color: var(--blau); }
+.ki-hinweis { width: 100%; text-align: left; align-items: center; gap: 12px; color: inherit; font: inherit; cursor: pointer; }
+.ki-hinweis > .ic:first-child { width: 26px; height: 26px; color: var(--blau); flex: none; }
+.ki-hinweis > .ic:last-child { width: 18px; height: 18px; color: var(--leise); flex: none; }
+/* Vorlage bearbeiten fürs Handy (ab 3.19): Sätze, Bereich und Pause in einer Zeile */
+.vorlage-werte { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: start; }
+.vorlage-werte .feld { min-width: 0; }
+.stepper { display: flex; align-items: center; height: 44px; border-radius: 12px; background: var(--blatt-2); overflow: hidden; }
+.stepper button { width: 36px; height: 44px; border: 0; background: none; font-size: 20px; font-weight: 700; color: var(--blau); }
+.stepper button:disabled { color: var(--leise); opacity: .5; }
+.stepper strong { min-width: 22px; text-align: center; font-size: 17px; }
+.bereich { display: flex; align-items: center; gap: 4px; }
+.bereich .zahl-eingabe { width: 100%; min-width: 0; text-align: center; padding: 0 4px; }
+.pause-wahl { height: 44px; border-radius: 12px; border: 1px solid var(--linie); background: var(--blatt-2); color: var(--tinte); font: inherit; font-weight: 650; padding: 0 8px; font-variant-numeric: tabular-nums; }
+.ss-knopf { align-self: flex-start; }
+.ss-knopf[aria-pressed="true"] { color: var(--g-lila, var(--blau)); font-weight: 700; }
+.kein-kg { display: block; }

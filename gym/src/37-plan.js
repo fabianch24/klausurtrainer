@@ -311,12 +311,12 @@ function kiPlanTeil(daten) {
   const key = JSON.stringify(daten), k = S.kiPlan && S.kiPlan.key === key ? S.kiPlan : null, e = k && k.erg;
   const liste = (titel, punkte, dk) => punkte && punkte.length ? h("div", { class: "stapel eng", "data-k": dk }, h("p", { class: "fett" }, titel), h("ul", { class: "ki-plan-liste", translate: "no" }, punkte.map((x) => h("li", null, x)))) : null;
   return h("section", { class: "karte stapel", "data-k": "ki-plan" }, h("h2", null, "Rückmeldung der KI"),
-    h("p", { class: "klein leise" }, "Die KI bewertet deinen Plan nur mit den Studien, die im Kraftbuch stehen, und nennt sie als [S1], [S2] und so weiter."),
+    h("p", { class: "klein leise" }, "Die KI bewertet deinen Plan nur mit den Studien, die im Kraftbuch stehen, und nennt sie beim Namen."),
     !S.nutzer ? h("p", { class: "klein", "data-k": "ki-plan-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
       // translate="no": die Antwort der KI nicht Wort für Wort übersetzen, sie kommt schon in der eingestellten Sprache
       : e ? [h("p", { "data-k": "ki-plan-urteil", translate: "no" }, e.urteil), liste("Was gut ist", e.gut, "ki-plan-gut"), liste("Was du ändern könntest", e.aendern, "ki-plan-aendern"),
         e.studien && e.studien.length ? h("div", { class: "stapel eng", "data-k": "ki-plan-studien" }, h("p", { class: "fett" }, "Studien"),
-          e.studien.map((s) => h("div", { class: "stapel eng" }, h("p", { class: "klein", translate: "no" }, h("span", { class: "fett" }, "[S" + s.nr + "] "), s.titel + " (" + [s.autoren, s.jahr, s.art].filter(Boolean).join(", ") + ")"),
+          e.studien.map((s) => h("div", { class: "stapel eng" }, h("p", { class: "klein", translate: "no" }, s.name ? h("span", { class: "fett" }, s.name + ": ") : null, s.titel + (s.art ? " (" + s.art + ")" : "")),
             h("div", { class: "zeile" }, s.thema ? h("button", { type: "button", class: "text-knopf klein", "data-k": "ki-plan-studie-" + s.nr, onclick: () => zeige("studien", { thema: s.thema }) }, "Im Kraftbuch") : null,
               s.doi ? h("a", { class: "klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Zur Studie") : null)))) : null,
         h("p", { class: "klein leise" }, (e.von && e.von.name ? "Von " + e.von.name + ". " : "") + "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen."),

@@ -425,8 +425,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light'), anfragen = [];
     await ctx.route('**/.netlify/functions/ki', async (route) => {
       anfragen.push({ body: JSON.parse(route.request().postData() || '{}'), auth: route.request().headers()['authorization'] });
-      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, urteil: 'Solider Plan [S1].', gut: ['Jeder Muskel zweimal pro Woche [S2].'],
-        aendern: ['Mehr Sätze für den Rücken an Tag 2 [S1].'], studien: [{ nr: 1, titel: 'Dose Response', autoren: 'Pelland u. a.', jahr: 2026, art: 'Metaanalyse', thema: 'volumen', doi: '10.1/x' }], von: { name: 'GPT-OSS 120B' } }) });
+      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, urteil: 'Solider Plan (Pelland u. a. 2026).', gut: ['Jeder Muskel zweimal pro Woche.'],
+        aendern: ['Mehr Sätze für den Rücken an Tag 2 (Pelland u. a. 2026).'], studien: [{ nr: 1, name: 'Pelland u. a. 2026', titel: 'Dose Response', autoren: 'Pelland u. a.', jahr: 2026, art: 'Metaanalyse', thema: 'volumen', doi: '10.1/x' }], von: { name: 'GPT-OSS 120B' } }) });
     });
     await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-3'));
     ok(await p.locator(k('ki-plan-anmelden')).count() === 1, 'KI-Rückmeldung: ohne Anmeldung ein Hinweis');
@@ -436,7 +436,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(a && a.body.was === 'trainingsplan' && a.auth === 'Bearer test-ausweis' && a.body.plan.tage.length === 3 && a.body.plan.tage[0].uebungen.every((x) => x.name && x.saetze >= 1 && x.ziel >= 1)
       && Object.keys(a.body.wochensaetze).includes('Brust') && a.body.optionen.tage === 3 && a.body.sprache === 'de' && await p.getAttribute(k('ki-plan-urteil'), 'translate') === 'no', 'KI-Rückmeldung: Plan mit Tagen, Übungen, Sätzen und Sätzen pro Muskel geht mit Ausweis an die KI-Zentrale');
     ok(/Solider Plan/.test(await p.textContent(k('ki-plan-urteil'))) && /zweimal/.test(await p.textContent(k('ki-plan-gut'))) && /Rücken/.test(await p.textContent(k('ki-plan-aendern')))
-      && /\[S1\] Dose Response/.test(await p.textContent(k('ki-plan-studien'))), 'KI-Rückmeldung: Urteil, Gutes, Vorschläge und Studien');
+      && /Pelland u\. a\. 2026: Dose Response/.test(await p.textContent(k('ki-plan-studien'))) && !/\[S\d/.test(await p.textContent(k('ki-plan'))), 'KI-Rückmeldung: Urteil, Gutes, Vorschläge und Studien');
     await p.click(k('plan-satz-mehr-0-0'));
     ok(await p.locator(k('ki-plan-urteil')).count() === 0 && await p.locator(k('ki-plan-fragen')).count() === 1, 'Plan geändert: die alte Rückmeldung verschwindet');
     ok(!fehler.length, 'KI-Rückmeldung: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
@@ -490,17 +490,29 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(neuName !== vorher && await p.textContent(k('plan-tausch-0-1')) === neuName && !!(await p.$(k('plan-tausch-hinweis'))), 'Plan: Tausch bleibt nach Wechsel von 3 auf 4 und zurück auf 3 Tage (' + vorher + ' → ' + neuName + ')');
     // Studien: Knopf klappt wirklich auf und zu, Frag die Studien, Englisch
     await ctx.route('**/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
-      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst [S1].', studien: [{ nr: 1, titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
+      route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst (Schoenfeld 2017).', studien: [{ nr: 1, name: 'Schoenfeld 2017', titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
     await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(!(await p.isVisible(k('studie-text-27433992'))), 'Studie: Text erst nach dem Antippen sichtbar');
     await p.click(k('studie-mehr-27433992')); ok(await p.isVisible(k('studie-text-27433992')), '„Ergebnis und Tipp lesen“ klappt auf');
+    // ab 3.19: KI als runder Punkt unten rechts, öffnet „Frag die Studien“ als Blatt
+    ok(await p.isVisible(k('ki-punkt')), 'KI-Punkt unten rechts sichtbar');
+    await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
     ok(await p.locator(k('studien-ki-anmelden')).count() === 1, 'Frag die Studien: ohne Anmeldung ein Hinweis');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.render(); });
     await p.fill(k('studien-frage'), '8 oder 15 Wiederholungen?'); await p.click(k('studien-fragen')); await p.waitForSelector(k('studien-antwort-0'));
-    ok(/\[S1\]/.test(await p.textContent(k('studien-antwort-0'))), 'Frag die Studien: Antwort mit Beleg');
+    ok(/Schoenfeld 2017/.test(await p.textContent(k('studien-antwort-0'))) && !/\[S\d/.test(await p.textContent(k('studien-antwort-0'))), 'Frag die Studien: Beleg beim Namen');
+    await p.click(k('dialog-zu')); ok(!(await p.$(k('dialog-ki'))), 'KI-Blatt schließt');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.db.einst.sprache = 'en'; const e = K.S.studien.eintraege[0]; e.en = { kurz: 'More sets bring more growth.', ergebnis: 'Fifteen studies.', praxis: 'Add sets slowly.', grenzen: 'Mostly young men.' }; K.render(); });
     ok(/Add sets slowly/.test(await p.textContent(k('studie-27433992'))) && /More sets/.test(await p.textContent(k('studie-27433992'))), 'Englisch: Studie mit englischem Tipp');
+    // 3.19: bekannte Namen (Plank bleibt auf Englisch Plank, Preacher Curl auf Deutsch), Freunde im Reiter mit dem Feed
+    await p.click(k('tab-uebungen')); await p.fill(k('suche'), 'plank'); await p.waitForTimeout(200);
+    const planks = await p.textContent('main');
+    ok(/Plank/.test(planks) && !/Workoutk|Resistance Banded/.test(planks), 'Englisch: Plank heißt Plank (nicht „Workoutk“)');
     await p.evaluate(() => { const K = window.__kb; K.S.db.einst.sprache = 'de'; K.render(); });
+    await p.fill(k('suche'), 'scott'); await p.waitForTimeout(200);
+    ok(/Preacher Curl/.test(await p.textContent('main')) && !/Scott-Curl/.test(await p.textContent('main')), 'Deutsch: Preacher Curl statt Scott-Curl, Suche nach Scott findet ihn');
+    await p.click(k('tab-fortschritt')); ok(!(await p.$(k('fs-freunde'))), 'Fortschritt ohne Freunde');
+    await p.click(k('tab-feed')); ok(!!(await p.$(k('fs-freunde'))) && !!(await p.$(k('fs-feed'))), 'Reiter Freunde mit Feed und Wochenstand');
     ok(!fehler.length, '3.17: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
