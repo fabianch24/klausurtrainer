@@ -65,7 +65,7 @@ export function formular(html) {
 export const angemeldet = (html) => /Abmelden|Logout/.test(html) && !/HRZ-Passwort|name="dmzloginform|o_login_form/i.test(html);
 
 export async function anmelden(f, benutzer, passwort) {
-  let seite = await f("/olat/dmz/"), html = await seite.text(), r = seite, antwort = html, fm = null, felder = 0, runden = 0;
+  let seite = await f("/olat/dmz/"), html = await seite.text(), r = seite, antwort = html, fm = null, felder = 0, runden = 0, weg = [];
   if (angemeldet(html)) return true;
   // OLAT zeigt nach dem ersten Absenden manchmal eine zweite Anmeldeseite („OLAT Anmeldung über LDAP“). Dann diese ausfüllen (höchstens 3 Formulare).
   for (let runde = 0; runde < 3; runde++) {
@@ -79,6 +79,7 @@ export async function anmelden(f, benutzer, passwort) {
     r = await f(new URL(fm.aktion || seite.adresse, seite.adresse).href, { method: "POST", body: daten.toString(), headers: { "content-type": "application/x-www-form-urlencoded", referer: seite.adresse } });
     antwort = html = await r.text(); seite = r;
     runden = runde + 1;
+    weg.push((fm.benutzer.startsWith("loginForm") ? "W" : "K") + ">" + r.status + " " + new URL(r.adresse).pathname.replace(/[0-9]{6,}/g, "#").slice(0, 50) + " pw:" + (html.match(/type\s*=\s*["']password/gi) || []).length + " lf:" + (html.match(/loginForm:form/g) || []).length);
     // Fehlermeldung von OLAT (falsches Passwort): nicht noch einmal schicken, sonst droht eine Sperre
     if (angemeldet(html) || /class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>[^<]*\S/i.test(html)) break;
   }
@@ -87,7 +88,7 @@ export async function anmelden(f, benutzer, passwort) {
   // Hinweis fürs Protokoll, ohne Zugang: Antwortcode, Pfad und die Meldung von OLAT (z. B. „Benutzername oder Passwort falsch“)
   const meldung = [...new Set(text(antwort).match(/[^.!?]{0,80}(Passwort|Benutzer|Login|ungültig|falsch|gesperrt|Cookie|Session|Sitzung|abgelaufen)[^.!?]{0,80}[.!?]?/gi) || [])]
     .filter((x) => !x.includes(benutzer) && !x.includes(passwort)).slice(0, 4).join(" | ");
-  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Gewählt: " + (fm ? JSON.stringify({ b: fm.benutzer, p: fm.passwort, k: fm.knopf && fm.knopf[0], f: fm.felder.map((x) => x[0]) }) : "-") + " · Roh: " + ((/<form\b[^>]*>[\s\S]*?<\/form>/gi.exec(antwort.slice(antwort.search(/type\s*=\s*["']password/i) - 3000)) || [""])[0].match(/<(input|button)\b[^>]*>/gi) || []).map((t) => t.replace(/value="[^"]*"/g, 'value="…"')).join(" ").slice(0, 900) + " · Runden " + runden + " · Felder " + felder + " · Fehlerfeld: " + ((/class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>([^<]{0,120})/i.exec(antwort) || [])[2] || "-") + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
+  anmelden.hinweis = "HTTP " + r.status + " " + new URL(r.adresse).pathname.replace(/;.*/, "") + " · Gewählt: " + (fm ? JSON.stringify({ b: fm.benutzer, p: fm.passwort, k: fm.knopf && fm.knopf[0], f: fm.felder.map((x) => x[0]) }) : "-") + " · Roh: " + ((/<form\b[^>]*>[\s\S]*?<\/form>/gi.exec(antwort.slice(antwort.search(/type\s*=\s*["']password/i) - 3000)) || [""])[0].match(/<(input|button)\b[^>]*>/gi) || []).map((t) => t.replace(/value="[^"]*"/g, 'value="…"')).join(" ").slice(0, 900) + " · Weg: " + weg.join(" | ") + " · Runden " + runden + " · Felder " + felder + " · Fehlerfeld: " + ((/class="[^"]*(o_error|o_warning|alert-danger)[^"]*"[^>]*>([^<]{0,120})/i.exec(antwort) || [])[2] || "-") + " · Formulare: " + [...antwort.matchAll(/<form\b[^>]*>[\s\S]*?<\/form>/gi)].map((m) => (attr(/<form\b[^>]*>/i.exec(m[0])[0], "action") || "").split(/[;?]/)[0] + "[" + [...m[0].matchAll(/<(?:input|button|select)\b[^>]*>/gi)].map((t) => (attr(t[0], "type") || "") + ":" + (attr(t[0], "name") || "").replace(/^.*:(fields:\d+).*$/, "$1")).join(",") + "]").join(" ") + " · " + (meldung || "keine Meldung");
   return false;
 }
 const text = (html) => String(html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
