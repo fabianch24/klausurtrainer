@@ -207,6 +207,8 @@ ok(post({ was: "olat-datei", code: "x".repeat(64), fach: "FD1 Literaturdidaktik"
 const oa = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
 const fw1 = eingang.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft");
 ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Datei landet in Eingang/Fach (" + JSON.stringify(oa) + ")");
+const nochmal = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
+ok(nochmal.ok && nochmal.schon && fw1.dateien.filter((d) => /^EV9 Morphologie/.test(d.getName())).length === 1, "OLAT-Abruf: gleiche Datei im Eingang wird nicht doppelt abgelegt");
 ok(gh({ was: "olat-ablegen", fach: "../Privat", name: "a.pdf", daten: "QQ==" }).fehler === "fach" && gh({ was: "olat-ablegen", fach: "G1 Arithmetik", name: "ohne-endung", daten: "QQ==" }).fehler === "name", "OLAT-Abruf: unbekanntes Fach und Name ohne Endung abgelehnt");
 ok(post({ was: "olat-ablegen", token: token(FB), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "was" && post({ was: "olat-ablegen", token: token({ ...GUT, workflow_ref: "fabianch24/klausurtrainer/.github/workflows/ki-agent.yml@refs/heads/main" }), fach: "G1 Arithmetik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung", "OLAT-Abruf: nur der Lernpfad-Workflow darf ablegen");
 

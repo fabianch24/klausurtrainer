@@ -703,6 +703,10 @@ function olatAblegen_(d) {
   if (OLAT_FAECHER.indexOf(fach) < 0) return { ok: false, fehler: 'fach' };
   if (!name || !/\.[A-Za-z0-9]{1,5}$/.test(name)) return { ok: false, fehler: 'name' };
   if (!daten || daten.length > 48 * 1024 * 1024) return { ok: false, fehler: 'zu-gross' };
+  if (!/\(neue Fassung\)/.test(name)) { // gleiche Datei liegt schon im Eingang (z. B. vom Studium-Helfer in Chrome): nicht doppelt ablegen
+    var e = DriveApp.getFolderById(EINGANG).getFoldersByName(fach);
+    if (e.hasNext() && e.next().getFilesByName(name).hasNext()) return { ok: true, schon: true };
+  }
   var blob = Utilities.newBlob(Utilities.base64Decode(daten), /\.pdf$/i.test(name) ? MimeType.PDF : 'application/octet-stream', name);
   var f = ablegen_(fach, [], name, blob);
   if (/\(neue Fassung\)/.test(name)) { try { olatFassungen_(); } catch (e) { /* beim nächsten Abruf */ } }
