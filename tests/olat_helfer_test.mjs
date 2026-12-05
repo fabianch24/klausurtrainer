@@ -30,6 +30,16 @@ const P555 = "/olat/auth/RepositoryEntry/28928081926/CourseNode/555"; SEITEN[P55
 const b3 = await K.abgleich(stand, async (x, ziel) => geladen.push(ziel));
 ok(b3.neu.length === 1 && geladen[geladen.length - 1] === "FW1 Sprachwissenschaft/EV5_graphematik (neue Fassung).pdf", "Neue Fassung (anderes Datum) kommt als „(neue Fassung)“ (ab 1.2)");
 ok(aufrufe.every((a) => a.opt && a.opt.credentials === "include") && aufrufe.every((a) => !a.opt.method || a.opt.method === "GET"), "Nur lesende Abrufe mit der Browser-Anmeldung");
+// Ab 1.5: Ordner mit Unterknoten (Arithmetik „Übung 07“ mit „Abgabe ÜB07“) werden erkannt; in einem neu erkannten Ordner gilt Älteres als vorhanden
+const G1 = "/olat/auth/RepositoryEntry/28278849536";
+SEITEN[G1] = String.raw`var t=[{"id":"id9","text":"<span class=\"jstree-title\">L1M-G1-A<\/span>","parent":"#","icon":"x","li_attr":{"class":"node-st"},"a_attr":{"href":"y"}},{"id":"id70","text":"<span class=\"jstree-title\">&Uuml;bung 07<\/span>","parent":"id9","icon":"fonticon icon-bc","children":[{"id":"id71","text":"<span class=\"jstree-title\">Abgabe &Uuml;B07<\/span>","parent":"id70","icon":"fonticon icon-ta","li_attr":{"class":"node-ta"},"a_attr":{"href":"y","class":"node-ta"}}],"li_attr":{"class":"node-bc"},"a_attr":{"href":"y","class":"node-bc"}},{"id":"id60","text":"<span class=\"jstree-title\">&Uuml;bung 06<\/span>","parent":"id9","icon":"fonticon icon-bc","children":[],"li_attr":{"class":"node-bc"},"a_attr":{"href":"y","class":"node-bc"}}]`;
+SEITEN[G1 + "/CourseNode/70"] = '<table><tr><td>PDF</td><td><a href="' + G1 + '/CourseNode/70/WiSe_26-27_G1_%C3%9CB07_stud.pdf">x</a></td><td>am ' + tt(2) + ' um 10:27 Uhr</td></tr></table>';
+SEITEN[G1 + "/CourseNode/60"] = '<table><tr><td>PDF</td><td><a href="' + G1 + '/CourseNode/60/WiSe_26-27_G1_%C3%9CB06_stud.pdf">x</a></td><td>am ' + tt(8) + ' um 10:27 Uhr</td></tr></table>';
+const og = await K.ordnerKnoten("28278849536");
+ok(og.knoten.map((x) => x.id).sort().join() === "60,70" && og.knoten.find((x) => x.id === "70").name === "Übung 07", "Ordner mit Unterknoten werden erkannt (ab 1.5): " + og.knoten.map((x) => x.id + " " + x.name).join(", "));
+const vorG1 = geladen.length, bg = await K.abgleich(stand, async (x, ziel) => geladen.push(ziel));
+ok(geladen.length === vorG1 + 1 && geladen[geladen.length - 1] === "G1 Arithmetik/WiSe_26-27_G1_ÜB07_stud.pdf" && bg.gesehen === 4, "Neu erkannter Ordner: nur das frische Übungsblatt, Älteres nicht doppelt (" + geladen.slice(vorG1).join(", ") + ")");
+delete SEITEN[G1]; delete SEITEN[G1 + "/CourseNode/70"]; delete SEITEN[G1 + "/CourseNode/60"];
 // Ab 1.4: Startseite ohne Kurslinks (so ist OLAT seit Ende November 2026) gilt trotzdem als angemeldet, die feste Kursliste wird geprüft
 const homeAlt = SEITEN["/olat/home"]; SEITEN["/olat/home"] = '<a href="/olat/logout">Abmelden</a> <div>Startseite ohne Kurse</div>';
 ok(await K.anmeldung() === true && (await K.abgleich(stand, async () => {})).gesehen === 2, "Startseite ohne Kurslinks: angemeldet, Kurse aus der festen Liste (ab 1.4)");

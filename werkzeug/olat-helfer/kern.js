@@ -7,7 +7,7 @@
   const FAECHER = [[/Sb ?1\b|Studienbaustein ?1\b/i, "BW-A Sb1"], [/Sb ?2\b|Studienbaustein ?2\b/i, "BW-A Sb2"], [/Literaturdidaktik|Lese- und Literatur/i, "FD1 Literaturdidaktik"],
     [/Sprachwissenschaft/i, "FW1 Sprachwissenschaft"], [/\bG1\b|Arithmetik/i, "G1 Arithmetik"], [/Ästhetische Bildung/i, "Ästhetische Bildung"], [/Tutorien|LOV/i, "Tutorien"]];
   const AUSLASSEN = [/Literaturwissenschaft/i, /Fachdidaktische Vertiefung Kunst/i]; // belegt Fabian nicht
-  const NEU_TAGE = 10;
+  const NEU_TAGE = 10, NEU_TAGE_NEUER_ORDNER = 6;
   const pause = (ms) => new Promise((r) => setTimeout(r, ms));
   const ZEICHEN = { nbsp: " ", amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", auml: "ä", ouml: "ö", uuml: "ü", Auml: "Ä", Ouml: "Ö", Uuml: "Ü", szlig: "ß", ndash: "–", mdash: "—", bdquo: "„", ldquo: "“", rdquo: "”" };
   const text = (html) => String(html || "").replace(/<[^>]+>/g, " ")
@@ -43,6 +43,11 @@
     for (const m of html.matchAll(/"id":"id(\d+)","text":"((?:[^"\\]|\\.)*)"[^{}]*?"li_attr":\{"class":"node-bc"\}/g)) {
       if (!knoten.has(m[1])) knoten.set(m[1], text(m[2].replace(/\\\//g, "/").replace(/\\"/g, '"')).slice(0, 80));
     }
+    // Ab 1.5 (05.12.2026): Ordner mit Unterknoten (z. B. „Übung 07“ mit „Abgabe ÜB07“ in Arithmetik) haben vor li_attr ein children-Feld.
+    // Deshalb Ordner zusätzlich am Symbol icon-bc erkennen, sonst fehlen die Mathe-Übungsblätter.
+    for (const m of html.matchAll(/"id":"id(\d+)","text":"((?:[^"\\]|\\.)*)","parent":"[^"]*","icon":"fonticon icon-bc"/g)) {
+      if (!knoten.has(m[1])) knoten.set(m[1], text(m[2].replace(/\\\//g, "/").replace(/\\"/g, '"')).slice(0, 80));
+    }
     return { titel, knoten: [...knoten].map(([id, name]) => ({ id, name })) };
   }
   async function dateien(kursId, knotenId, tiefe = 0, pfad) {
@@ -68,6 +73,7 @@
     const erster = !stand.start, grenze = Date.now() - NEU_TAGE * 864e5, neu = [], fehler = [];
     let gesehen = 0;
     const basen = new Set(Object.keys(stand.bekannt).map((k) => k.slice(0, k.lastIndexOf("|")))); // Kurs|Knoten|Name, ohne Datum (ab 1.2)
+    const knotenBekannt = new Set([...basen].map((b) => b.split("|").slice(0, 2).join("|"))); // Kurs|Knoten (ab 1.5)
     for (const id of ids) {
       let k;
       try { k = await ordnerKnoten(id); } catch (e) { fehler.push("Kurs " + id + ": " + e); continue; }
@@ -82,6 +88,7 @@
           if (stand.bekannt[schluessel]) continue;
           const fassung = basen.has(basis); stand.bekannt[schluessel] = 1; basen.add(basis);
           if (erster && d.datum && d.datum < grenze) continue; // beim ersten Mal gilt Älteres als schon vorhanden
+          if (!erster && !knotenBekannt.has(id + "|" + kn.id) && d.datum && d.datum < Date.now() - NEU_TAGE_NEUER_ORDNER * 864e5) continue; // ab 1.5: neu erkannter Ordner, Älteres liegt schon in Drive
           // Neue Fassung einer schon geladenen Datei (ab 1.2): Name mit „(neue Fassung)“, das Google-Skript ersetzt damit die alte Datei in Drive
           const name = fassung ? sauber(d.name).replace(/(\.[a-z0-9]{1,5})?$/i, " (neue Fassung)$1") : sauber(d.name);
           try { await laden(d, f + "/" + name); neu.push(f + ": " + d.name + (fassung ? " (neue Fassung)" : "")); }

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { formular, sitzung, lauf } from "../werkzeug/olat/abruf.mjs";
+import { formular, sitzung, lauf, uebungsName } from "../werkzeug/olat/abruf.mjs";
 let fehler = 0, n = 0;
 const ok = (b, t) => { n++; if (!b) { fehler++; console.log("FEHLER " + t); } };
 const O = "https://olat-ce.server.uni-frankfurt.de";
@@ -87,5 +87,9 @@ ok(!logs.join("\n").includes("0123456789abcdef"), "Moodle-Token steht nicht im P
 let fremd = false;
 try { await sitzung(async () => new Response("", { status: 302, headers: { location: "https://boese.example/klau" } }))(O + "/olat/home"); } catch (e) { fremd = /fremde Adresse/.test(e.message); }
 ok(fremd, "Weiterleitung zu einer fremden Adresse wird nicht verfolgt (Cookies bleiben bei OLAT)");
+// Mathe-Übungsblätter nach Fabians Muster (ab 05.12.2026), damit sie in G1 Arithmetik/Übungen landen
+ok(uebungsName("G1 Arithmetik", "WiSe_26-27_G1_ÜB07_stud.pdf") === "07. Übung – Aufgabenblatt.pdf", "ÜB07_stud wird „07. Übung – Aufgabenblatt.pdf“");
+ok(uebungsName("G1 Arithmetik", "WiSe_26-27_G1_ÜB07_Loesung.pdf") === "07. Übung – Lösungsskizze.pdf" && uebungsName("G1 Arithmetik", "ÜB07_Feedbackaufgabe.docx") === "07. Übung – Feedbackaufgabe.docx", "Lösung und Feedbackaufgabe");
+ok(uebungsName("FW1 Sprachwissenschaft", "UEB07.pdf") === "UEB07.pdf" && uebungsName("G1 Arithmetik", "G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf") === "G1-A_WiSe26-27_V08_Halbschriftliches_Rechnen-online.pdf", "Andere Fächer und Vorlesungen bleiben unverändert");
 console.log(fehler ? `OLAT-Abruf: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `OLAT-Abruf: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

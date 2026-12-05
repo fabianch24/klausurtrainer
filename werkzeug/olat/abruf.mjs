@@ -155,6 +155,17 @@ export async function moodleZugang(K) {
   return "erneuert";
 }
 
+// Mathe-Übungsblätter (ab 05.12.2026): OLAT nennt sie „WiSe_26-27_G1_ÜB07_stud.pdf“. Nach Fabians Muster „07. Übung – Aufgabenblatt.pdf“
+// (Lösungen „… – Lösungsskizze.pdf“), damit das Google-Skript sie nach G1 Arithmetik/Übungen legt und schon Vorhandenes erkennt.
+export function uebungsName(fach, name) {
+  const m = fach === "G1 Arithmetik" && /(?:^|[^a-zäöü])(?:ÜB|UEB|UB)[ _-]?0*(\d{1,2})(?!\d)/i.exec(name);
+  if (!m) return name;
+  const endung = (/\.[a-z0-9]{1,5}$/i.exec(name) || [".pdf"])[0], neu = /neue Fassung/.test(name) ? " (neue Fassung)" : "";
+  const art = /l(ö|oe|o)s/i.test(name) ? "Lösungsskizze" : /feedback/i.test(name) ? "Feedbackaufgabe" : /_stud\b|_stud\.|blatt/i.test(name) ? "Aufgabenblatt" : null;
+  if (!art) return String(m[1]).padStart(2, "0") + ". Übung – " + name; // anderes Material zur Übung: Originalname behalten
+  return String(m[1]).padStart(2, "0") + ". Übung – " + art + neu + endung;
+}
+
 export async function lauf(K) {
   const { env, wurzel, webApp, log } = K;
   const ausgabe = (k, v) => { if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, k + "=" + v + "\n"); };
@@ -190,7 +201,7 @@ export async function lauf(K) {
   const OK = kern(f, wurzel);
   let geladen = 0, uebersprungen = 0;
   const b = await OK.abgleich(stand, async (d, ziel) => {
-    const i = ziel.indexOf("/"), fach = ziel.slice(0, i), name = ziel.slice(i + 1);
+    const i = ziel.indexOf("/"), fach = ziel.slice(0, i), name = uebungsName(fach, ziel.slice(i + 1));
     if (!/\(neue Fassung\)/.test(name) && inDrive.has(fach + "|" + name.toLowerCase())) { uebersprungen++; return; }
     const r = await f(d.href);
     const typ = r.headers.get("content-type") || "", daten = Buffer.from(await r.arrayBuffer());
