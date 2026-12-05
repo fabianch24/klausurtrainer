@@ -231,9 +231,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
         let n = 0; try { n = (await OK.dateien("28278849536", m[1])).length; } catch (e) { n = "Fehler"; }
         console.log("[diagnose] G1-Knoten " + m[1] + " · " + text(m[2].replace(/\\\//g, "/")).slice(0, 70) + " · " + m[4] + " · Dateien " + n);
       }
-      for (const s of ["/olat/home", "/olat/auth/MyCoursesSite/0", "/olat/auth/GroupsSite/0"]) {
-        const h = await (await f(s)).text();
-        console.log("[diagnose] " + s + ": Kurse " + [...new Set([...h.matchAll(/RepositoryEntry\/(\d{8,})/g)].map((m) => m[1]))].join(",") + " · Gruppen " + [...new Set([...h.matchAll(/BusinessGroup\/(\d{6,})/g)].map((m) => m[1]))].join(",") + " · Text " + text(h).replace(/.*?(Kurs|Gruppe)/, "$1").slice(0, 500));
+      for (const kn of ["1730259939005725009", "1730259939005590009"]) { // ÜB06, ÜB07: wie sehen Aufgaben-Bausteine aus?
+        const h = await (await f("/olat/auth/RepositoryEntry/28278849536/CourseNode/" + kn)).text();
+        console.log("[diagnose] TA " + kn + " Links: " + [...new Set((h.match(/(?:href|src|data-[a-z]+)="[^"]{4,300}"/gi) || []).filter((x) => /\.(pdf|docx?|zip)|download|\/m\/|mapper|CourseNode|cid(%3A|:)/i.test(x)))].join(" ").slice(0, 2500));
+        console.log("[diagnose] TA " + kn + " Text: " + text(h).replace(/.*?(ÜB0|&Uuml;B0|Aufgabe)/, "$1").slice(0, 1500));
       }
     }
     if (ok) await f("/olat/logout").catch(() => {});
