@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T23:28:47.549Z",
+ "stand": "2026-12-06T23:07:43.908Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -840,6 +840,33 @@
    }
   },
   {
+   "pmid": "35809162",
+   "doi": "10.1007/s40279-022-01716-w",
+   "titel": "The Ergogenic Effects of Acute Carbohydrate Feeding on Resistance Exercise Performance: A Systematic Review and Meta-analysis.",
+   "autoren": "King A, Helms E, Zinn C u. a.",
+   "jahr": 2022,
+   "journal": "Sports Med",
+   "art": "Metaanalyse",
+   "thema": "ernaehrung",
+   "kern": false,
+   "kurz": "Die Einnahme von Kohlenhydraten steigert das Trainingsvolumen, besonders bei langen Einheiten und nach dem Fasten.",
+   "ergebnis": "Untersucht wurde die akute Einnahme von Kohlenhydraten im Vergleich zu einem Scheinpräparat (Placebo) oder Wasser beim Krafttraining. In 21 Studien mit 226 Teilnehmenden führte die Kohlenhydrateinnahme zu mehr absolviertem Trainingsvolumen. Dieser Nutzen zeigte sich besonders bei Trainingseinheiten von mehr als 45 Minuten sowie nach einer Fastenzeit von mindestens 8 Stunden. Zudem stieg der Vorteil mit der Anzahl der Sätze mit maximaler Anstrengung.",
+   "praxis": "Wenn du länger als 45 Minuten trainierst oder mindestens 8 Stunden gefastet hast, können dir Kohlenhydrate helfen, mehr Sätze und Wiederholungen zu schaffen.",
+   "grenzen": "Es ist unklar, ob der erhöhte Blutzuckerspiegel die Leistung beeinflusst und ob das höhere Volumen die Erholungszeit verlängert.",
+   "studien": 21,
+   "teilnehmer": 226,
+   "aufgenommen": "2026-12-06",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Taking carbohydrates increases training volume, especially during long sessions and after fasting.",
+    "ergebnis": "The acute intake of carbohydrates compared to a dummy preparation (placebo) or water during strength training was investigated. In 21 studies with 226 participants, carbohydrate intake led to a higher completed training volume. This benefit was particularly evident in workout sessions lasting more than 45 minutes as well as after a fasting period of at least 8 hours. In addition, the advantage increased with the number of sets performed with maximum effort.",
+    "praxis": "If you train for longer than 45 minutes or have fasted for at least 8 hours, carbohydrates can help you complete more sets and repetitions.",
+    "grenzen": "It is unclear whether the elevated blood sugar level affects performance and whether the higher volume prolongs recovery time."
+   }
+  },
+  {
    "pmid": "34757594",
    "doi": "10.1007/s40279-021-01587-7",
    "titel": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
@@ -948,6 +975,33 @@
    }
   },
   {
+   "pmid": "37755666",
+   "doi": "10.1007/s40279-023-01911-3",
+   "titel": "The Effect of Hormonal Contraceptive Use on Skeletal Muscle Hypertrophy, Power and Strength Adaptations to Resistance Exercise Training: A Systematic Review and Multilevel Meta-analysis.",
+   "autoren": "Nolan D, McNulty KL, Manninen M u. a.",
+   "jahr": 2024,
+   "journal": "Sports Med",
+   "art": "Metaanalyse",
+   "thema": "personen",
+   "kern": false,
+   "kurz": "Die Einnahme der Antibabypille hat keinen deutlichen Einfluss auf Muskelwachstum, Schnellkraft und Maximalkraft durch Krafttraining.",
+   "ergebnis": "Die Studie untersuchte den Einfluss von Antibabypillen auf die Anpassungen durch Krafttraining bei Frauen. Es wurden 8 Studien mit insgesamt 325 Teilnehmerinnen ausgewertet. Es zeigte sich kein klarer Unterschied beim Muskelwachstum, der Schnellkraft oder der Maximalkraft zwischen Frauen, die die Pille nahmen, und Frauen, die sie nicht nahmen.",
+   "praxis": "Wenn du die Pille nimmst oder überlegst sie zu nehmen, musst du für deinen Muskel- und Kraftaufbau keine Nachteile befürchten. Entscheide individuell nach deinen persönlichen Bedürfnissen.",
+   "grenzen": "Alle eingeschlossenen Studien untersuchten nur orale Verhütungsmittel (Pille) und keine anderen Formen hormoneller Verhütung.",
+   "studien": 8,
+   "teilnehmer": 325,
+   "aufgenommen": "2026-12-06",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Taking the birth control pill has no significant impact on muscle growth, power, and maximum strength from strength training.",
+    "ergebnis": "The study investigated the influence of birth control pills on adaptations from strength training in women. A total of 8 studies with 325 participants were evaluated. There was no clear difference in muscle growth, power, or maximum strength between women who took the pill and women who did not take it.",
+    "praxis": "If you take the pill or are considering taking it, you do not have to fear any disadvantages for your muscle and strength gains. Decide individually according to your personal needs.",
+    "grenzen": "All included studies only examined oral contraceptives (the pill) and no other forms of hormonal contraception."
+   }
+  },
+  {
    "pmid": "37388207",
    "doi": "10.3389/fendo.2023.1183765",
    "titel": "The effects of exercise training on body composition in postmenopausal women: a systematic review and meta-analysis.",
@@ -1046,6 +1100,10 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriff 'signifikant' bzw. sinngemäße Verwendung im Abstract (wird in den Regeln explizit genannt)"
   },
+  "29462923": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl: Es wird '0' angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl gemacht wird."
+  },
   "29527137": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe im Abstract wurden vermieden, aber die Zusammenfassung enthält keine verbotenen Begriffe. Allerdings enthält sie unerlaubte Angaben, die nicht im Abstract stehen: „kleinen, aber klaren Anstieg“ (im Abstract steht SMD = 0.20/0.17); Enthält Tipp, der so direkt nicht aus dem …"
@@ -1058,9 +1116,17 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des Statistikbegriffs „effektstärke“ bzw. des Symbols „-0,5“ (Abkürzung/Statistikbegriff im Text); Verwendung des englischen Fachworts „Gruppen“ bzw. des Kontextes"
   },
+  "36235862": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl ist mit 0 angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl gemacht wird."
+  },
   "37523092": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Set“ in der Zusammenfassung; Statistikbegriffe oder verbotene Wörter (wobei „Set“ explizit genannt wurde)"
+  },
+  "38090747": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Ergebnis: Formulierung, dass ein höheres wöchentliches Volumen positiv mit dem Kraftgewinn zusammenhing, übertreibt die im Abstract angegebene nur annähernde Signifikanz (p = 0.053).; Praxis: Hinweis auf mehr Trainingseinheiten pro Woche geht über die im Abstract genannte Gesamtanzahl der …"
   },
   "39519498": {
    "versuche": 1,
@@ -1069,6 +1135,14 @@
   "40028215": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: Verwendung des englischen Fachworts „Hypertrophie“ in der Praxis-Sektion.; Ein Tipp, der nicht aus dem Abstract folgt: Der Satz „Du kannst davon ausgehen, dass du als Frau...“ spricht den Leser direkt an (Du-Form) und formuliert …"
+  },
+  "40456806": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe \"studien\": 54 ist nicht korrekt – im Abstract werden für verschiedene Endpunkte 20, 54, 18, 41, 10 und 28 Studien genannt, nicht insgesamt 54.; Angabe \"teilnehmer\": 0 ist falsch – der Abstract enthält keine Angabe zur Teilnehmerzahl, aber 0 ist eindeutig nicht zutreffend."
+  },
+  "41712097": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl wird mit 0 angegeben, obwohl im Abstract keine Gesamtzahl genannt wird und diese Angabe offensichtlich falsch ist.; Die Behauptung, dass „genaue Messungen zum Energieverbrauch fehlten“, stammt nicht aus dem Abstract; dort wird nur von fehlender strenger Kontrolle der Energieaufnahme …"
   },
   "42954267": {
    "versuche": 1,
@@ -1082,6 +1156,7 @@
  "abgelehnt": {
   "20974785": "Patienten, Kinder oder Tiere",
   "31233069": "Patienten, Kinder oder Tiere",
+  "31505890": "Patienten, Kinder oder Tiere",
   "32415386": "Patienten, Kinder oder Tiere",
   "32483625": "KI: Die Arbeit untersucht ältere Menschen mit Sarkopenie (einer Muskelerkrankung) und richtet sich nicht an gesunde Erwachsene.",
   "33715964": "Patienten, Kinder oder Tiere",
@@ -1092,9 +1167,16 @@
   "35411694": "Patienten, Kinder oder Tiere",
   "35968662": "Patienten, Kinder oder Tiere",
   "36497565": "Patienten, Kinder oder Tiere",
+  "36882046": "Patienten, Kinder oder Tiere",
   "37196876": "Patienten, Kinder oder Tiere",
+  "37254274": "Patienten, Kinder oder Tiere",
   "37571361": "Patienten, Kinder oder Tiere",
+  "37788151": "Patienten, Kinder oder Tiere",
+  "38612975": "Patienten, Kinder oder Tiere",
+  "39567607": "Patienten, Kinder oder Tiere",
   "39636953": "Patienten, Kinder oder Tiere",
+  "39946864": "Patienten, Kinder oder Tiere",
+  "41205420": "Patienten, Kinder oder Tiere",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
@@ -1104,7 +1186,7 @@
   "43092945": "Patienten, Kinder oder Tiere"
  },
  "rueckschau": {
-  "tag": "2026-12-05",
-  "start": 80
+  "tag": "2026-12-06",
+  "start": 120
  }
 }
