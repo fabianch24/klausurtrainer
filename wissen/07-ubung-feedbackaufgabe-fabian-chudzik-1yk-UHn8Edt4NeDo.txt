@@ -1,0 +1,95 @@
+# 07. Übung – Feedbackaufgabe (Fabian Chudzik).docx
+Pfad: G1 Arithmetik/Übungen
+Id: 1yk-UHn8Edt4NeDooTQAdc8IhfP92pKYw
+## A1
+L1M-G1-A · Übung 07 · Feedbackaufgabe 3
+Aufgabe 3 – Multiplikation und Malkreuz
+a) Wie viele verschiedene Aufgaben gibt es?
+Zwei zweistellige Zahlen brauchen zusammen vier Ziffern. Bei vier Ziffernkarten werden also in jeder Aufgabe alle Karten genau einmal benutzt. Für die Reihenfolge der vier Karten gibt es 4 · 3 · 2 · 1 = 24 Möglichkeiten. Je zwei davon sind nur Tauschaufgaben wie 12 · 34 und 34 · 12. Nach dem Kommutativgesetz zählen sie als eine Aufgabe, deshalb gibt es 24 : 2 = 12 verschiedene Aufgaben.
+Damit keine fehlt, habe ich nach den beiden Zehnerziffern sortiert. Für jedes Paar von Zehnerziffern bleiben zwei Ziffern für die Einer übrig, und die kann man auf zwei Arten verteilen.
+Zehnerziffern
+Aufgabe 1
+Aufgabe 2
+1 und 2
+13 · 24
+14 · 23
+1 und 3
+12 · 34
+14 · 32
+1 und 4
+12 · 43
+13 · 42
+2 und 3
+21 · 34
+24 · 31
+2 und 4
+21 · 43
+23 · 41
+3 und 4
+31 · 42
+32 · 41
+Abbildung 1. Die zwölf Aufgaben, geordnet nach den Zehnerziffern.
+b) Zwei Aufgaben am Malkreuz
+Beim Malkreuz werden beide Faktoren in Zehner und Einer zerlegt. Jeder Teil des einen Faktors wird mit jedem Teil des anderen multipliziert, so entstehen vier Teilprodukte. Ihre Summe ist das Ergebnis. Zur Probe kann man einmal die Zeilen und einmal die Spalten addieren, beide Wege müssen dasselbe ergeben.
+Für 14 · 32 rechne ich 10 · 30 = 300, 10 · 2 = 20, 4 · 30 = 120 und 4 · 2 = 8. Zusammen sind das 300 + 20 + 120 + 8 = 448 (Abbildung 2).
+·
+30
+2
+10
+300
+20
+320
+4
+120
+8
+128
+420
+28
+448
+## A2
+Abbildung 2. Malkreuz zu 14 · 32 = 448 mit Zeilensummen (rechts) und Spaltensummen (unten).
+Für 23 · 41 rechne ich 20 · 40 = 800, 20 · 1 = 20, 3 · 40 = 120 und 3 · 1 = 3. Zusammen sind das 800 + 20 + 120 + 3 = 943 (Abbildung 3).
+·
+40
+1
+20
+800
+20
+820
+3
+120
+3
+123
+920
+23
+943
+Abbildung 3. Malkreuz zu 23 · 41 = 943.
+c) Die Aufgaben nach der Größe ordnen
+Ich vergleiche die Felder im Malkreuz, ohne jede Aufgabe ganz auszurechnen. Das größte Teilprodukt steht immer im Feld Zehner mal Zehner. Bei 14 · 32 sind das 10 · 30 = 300, also 1 · 3 Hunderter. Allgemein liefert dieses Feld so viele Hunderter, wie das Produkt der beiden Zehnerziffern angibt. Für die sechs Paare von Zehnerziffern ergibt das 1 · 2 = 2, 1 · 3 = 3, 1 · 4 = 4, 2 · 3 = 6, 2 · 4 = 8 und 3 · 4 = 12 Hunderter.
+Die anderen drei Felder sind viel kleiner. In den beiden Feldern Zehner mal Einer stehen nur Zehnerzahlen, weil die Einer höchstens 4 sind. Das Feld Einer mal Einer ist höchstens 3 · 4 = 12. Zusammen kommen diese drei Felder deshalb nur auf gut 100 bis knapp 150. Weil die Paare von Zehnerziffern sich um mindestens einen Hunderter unterscheiden, bestimmt das Feld Zehner mal Zehner die Reihenfolge der sechs Paare. Diese Abschätzung ist meine eigene Überlegung.
+## A3
+Bleibt der Vergleich innerhalb eines Paares, zum Beispiel 13 · 24 und 14 · 23. Beide Aufgaben haben dasselbe Feld Zehner mal Zehner (10 · 20 = 200) und dasselbe Feld Einer mal Einer (3 · 4 = 12). Unterschiede gibt es nur in den beiden gemischten Feldern. Bei 13 · 24 sind das 10 · 4 = 40 und 3 · 20 = 60, zusammen 100. Bei 14 · 23 sind es 10 · 3 = 30 und 4 · 20 = 80, zusammen 110. Die größere Einerziffer bringt mehr, wenn sie mit dem größeren Zehner multipliziert wird. Sie muss also zur kleineren Zehnerziffer, weil sie dann im anderen Faktor auf den größeren Zehner trifft. Mit dieser Regel lässt sich jedes Paar entscheiden.
+Daraus ergibt sich die Reihenfolge vom kleinsten zum größten Ergebnis.
+13 · 24 < 14 · 23 < 12 · 34 < 14 · 32 < 12 · 43 < 13 · 42 < 21 · 34 < 24 · 31 < 21 · 43 < 23 · 41 < 31 · 42 < 32 · 41
+Zur Kontrolle habe ich die Ergebnisse danach doch ausgerechnet. Sie lauten in dieser Reihenfolge 312, 322, 408, 448, 516, 546, 714, 744, 903, 943, 1302 und 1312. Die Ordnung stimmt also.
+d) Andere Zerlegungen am Malkreuz
+## A4
+Maja hat recht. Das Malkreuz ist eine Darstellung des Distributivgesetzes. Wird ein Faktor in Summanden zerlegt, multipliziert man jeden Summanden mit dem anderen Faktor und addiert die Teilergebnisse, so wie 7 · 6 = 5 · 6 + 2 · 6. Dabei ist egal, ob die Summanden Zehner und Einer sind. Wichtig ist nur, dass die Teile zusammen wieder den ganzen Faktor ergeben und jeder Teil mit jedem Teil multipliziert wird. Man kann sich das Malkreuz auch als Rechteck aus 14 mal 32 Kästchen vorstellen. Wie man das Rechteck in kleinere Rechtecke schneidet, ändert nichts an der Gesamtzahl der Kästchen.
+An 14 · 32 aus Aufgabe b) zerlege ich die 14 in 7 + 7 und lasse die 32 als 30 + 2. Dann ist 7 · 30 = 210 und 7 · 2 = 14, und beides kommt zweimal vor. Das ergibt 210 + 14 + 210 + 14 = 448, also dasselbe wie mit der Zerlegung in die Stellenwerte (Abbildung 4). Diese Zerlegung ist hier sogar bequem, weil man nur die Siebenerreihe braucht und am Ende verdoppeln kann.
+·
+30
+2
+7
+210
+14
+224
+7
+210
+14
+224
+420
+28
+448
+Abbildung 4. Malkreuz zu 14 · 32 = 448 mit der Zerlegung 14 = 7 + 7.
+Begriffe nach Vorlesung 08 „Halbschriftliches Rechnen“ (30.11.2026), Folie 45 (stellenweises Multiplizieren im Malkreuz), und Vorlesung 07 „Grundrechenarten der Multiplikation und Division“ (23.11.2026), Folie 48 (Rechengesetze), Folien 53 und 58 (Distributivgesetz).
+Dieser Text ist eine Musterlösung zum Vergleichen. Er wurde mit dem KI-Assistenten Claude (Anthropic) erstellt.
