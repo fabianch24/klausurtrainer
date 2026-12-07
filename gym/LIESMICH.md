@@ -59,6 +59,7 @@
 - **Mehr Studien:** Die Studien-Automatik nimmt je Lauf bis zu 15 neue auf (vorher 8).
 - **Vorschlag je Satz:** Auch Satz 2, 3 … schlagen eine Wiederholung mehr als letztes Mal vor (bis zum oberen Ende des Bereichs), farbig: grün mehr, orange weniger. Die Empfehlung nennt die Studienlage (Plotkin u. a. 2022, bei Reserve Refalo u. a. 2023).
 - **Weniger neu laden:** Der Stamm führt je Monat die letzte Änderung (`mt`), der Browser merkt sich seinen Stand (`kb-mt`) und lädt nur geänderte Monate, den aktuellen Monat und einmal am Tag alles. Noch nicht Hochgeladenes übersteht das Schließen (`kb-offen`). Feed und Freunde zeigen sofort den letzten Stand aus dem Browser (`kb-feed`, `kb-freunde`, je Konto, beim Abmelden gelöscht).
+- **Studien-Seite:** Die Karte „Frag die Studien“ ist weg, die KI öffnet der runde Punkt unten rechts.
 - **Farben:** Mehr › Einstellungen: sieben Akzentfarben und Erscheinungsbild Automatisch, Hell oder Dunkel.
 - **Animationen:** Die Bildquelle (RepDB) hat nur Start- und Endbild. Echte Zwischenbilder per Bildverformung (optischer Fluss) sahen verschmiert aus, deshalb gleitet das Bild jetzt langsam und weich hin und zurück, und ein Regler geht die Bewegung von Hand durch. Echte Zwischenschritte bräuchten neue Zeichnungen.
 

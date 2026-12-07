@@ -591,7 +591,6 @@ function viewStudien() {
   fuellen();
   const themen = (D.themen || []).filter(([id]) => alle.some((e) => e.thema === id));
   return [kopf,
-    h("button", { type: "button", class: "karte zeile ki-hinweis", "data-k": "studien-ki-oeffnen", onclick: () => { S.dialog = { art: "ki" }; render(); } }, ic("funken"), h("span", { class: "dehn" }, h("strong", null, "Frag die Studien"), h("br"), h("span", { class: "klein leise" }, "Die KI antwortet nur mit den Studien im Kraftbuch.")), ic("rechts")),
     h("input", { class: "suche", type: "search", "data-k": "studien-suche", placeholder: "Studien durchsuchen, zum Beispiel Kreatin", value: P.suche || "", oninput: (e) => { P.suche = e.target.value; fuellen(); } }),
     h("div", { class: "chips", role: "group", "aria-label": "Thema" }, [["", "Alle"], ...themen].map(([id, name]) => h("button", { type: "button", "data-k": "thema-" + (id || "alle"), "aria-pressed": (P.thema || "") === id ? "true" : "false",
       onclick: (e) => { P.thema = id || null; for (const b of e.currentTarget.parentNode.children) b.setAttribute("aria-pressed", b === e.currentTarget ? "true" : "false"); fuellen(); } }, name))),

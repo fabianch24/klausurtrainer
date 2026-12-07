@@ -531,9 +531,6 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .ki-senden:disabled { opacity: .45; }
 .ki-anmelden { padding: 12px var(--rand-r) calc(12px + env(safe-area-inset-bottom)) var(--rand); border-top: 1px solid var(--linie); margin: 0; }
 .dialog.ki-blatt h2 .ic { width: 20px; height: 20px; vertical-align: -3px; color: var(--blau); }
-.ki-hinweis { width: 100%; text-align: left; align-items: center; gap: 12px; color: inherit; font: inherit; cursor: pointer; }
-.ki-hinweis > .ic:first-child { width: 26px; height: 26px; color: var(--blau); flex: none; }
-.ki-hinweis > .ic:last-child { width: 18px; height: 18px; color: var(--leise); flex: none; }
 /* Vorlage bearbeiten fürs Handy (ab 3.19): Sätze, Bereich und Pause in einer Zeile */
 .vorlage-werte { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: start; }
 .vorlage-werte .feld { min-width: 0; }
