@@ -306,16 +306,24 @@ function viewVerlauf() {
       const m = new Date(tr.start).toLocaleDateString("de-DE", { month: "long", year: "numeric" }), kopf = m !== monat ? h("h2", { class: "monat" }, m) : null; monat = m;
       const rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
       return [kopf, h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
-        h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), h("span", { class: "klein leise" }, datumText(tr.start, true))),
+        h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), sterneText(tr), h("span", { class: "klein leise" }, datumText(tr.start, true))),
         h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), mitListe(tr).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(mitListe(tr))) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
         h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + kgText(b.kg) + " × " + b.wdh) : null); })))];
     }) : leer("Hier stehen deine Trainings, sobald du eins beendet hast.")];
 }
+// Eigenes Training bewerten (ab 3.21, Fabian: „Training bewerten können mit Sternen, also sein eigenes, nachdem man fertig ist“): 1 bis 5 Sterne in tr.sterne.
+// Nochmal auf denselben Stern tippen nimmt die Bewertung zurück.
+function sterneWahl(tr) {
+  const n = tr.sterne || 0, setzen = (k) => { tr.sterne = n === k ? 0 : k; if (!tr.sterne) delete tr.sterne; tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); render(); };
+  return h("div", { class: "sterne", role: "group", "aria-label": "Training bewerten", "data-k": "sterne-" + tr.id }, [1, 2, 3, 4, 5].map((k) =>
+    h("button", { type: "button", class: "stern" + (k <= n ? " an" : ""), "data-k": "stern-" + k, "aria-label": k + (k === 1 ? " Stern" : " Sterne"), "aria-pressed": k <= n ? "true" : "false", onclick: () => setzen(k) }, ic("stern"))));
+}
+const sterneText = (tr) => (tr.sterne ? h("span", { class: "sterne-klein", "aria-label": tr.sterne + " von 5 Sternen", "data-k": "sterne-text-" + tr.id }, "★".repeat(tr.sterne) + "☆".repeat(5 - tr.sterne)) : null);
 const besterSatz = (x) => x.saetze.filter(zaehlt).sort((a, b) => e1rm(b.kg, b.wdh) - e1rm(a.kg, a.wdh))[0] || null;
 function viewTraining() {
   const tr = S.db.trainings[S.para.id]; if (!tr || tr.weg) return viewVerlauf();
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("verlauf") }, ic("links"), "Verlauf"),
-      h("h1", null, tr.name), h("p", { class: "leise" }, datumText(tr.start, true) + " · " + dauerText(tr.ende - tr.start) + " · " + kgText(volumen(tr)) + " kg bewegt"), mitKnopf(tr, tr.id)),
+      h("h1", null, tr.name), h("p", { class: "leise" }, datumText(tr.start, true) + " · " + dauerText(tr.ende - tr.start) + " · " + kgText(volumen(tr)) + " kg bewegt"), sterneWahl(tr), mitKnopf(tr, tr.id)),
     tr.uebungen.map((x) => h("article", { class: "karte" }, h("h3", null, uebung(x.u).name),
       h("ol", { class: "satzliste" }, x.saetze.map((s) => h("li", { class: s.art === "w" ? "leise" : "" }, h("span", { class: "zahl" }, kgText(s.kg) + " kg × " + s.wdh), s.art !== "n" ? " · " + ART_NAME[s.art] : null, s.rekord ? h("span", { class: "gold" }, " · Rekord") : null))))),
     h("div", { class: "stapel" }, knopf("Nochmal so trainieren", () => starteTraining({ id: null, name: tr.name, uebungen: tr.uebungen.map((x) => ({ u: x.u, saetze: x.saetze.length, ziel: x.ziel, pause: x.pause })) }), "nochmal", "haupt breit"),
@@ -726,6 +734,7 @@ function dialog() {
     inhalt = [h("div", { class: "fertig-kopf" }, ic("pokal"), h("h2", null, rek.length ? "Stark, neue Rekorde!" : "Stark gemacht!")),
       h("div", { class: "werte gross-werte" }, h("span", null, h("strong", { class: "zahl" }, dauerText(tr.ende - tr.start)), "Dauer"), h("span", null, h("strong", { class: "zahl" }, kgText(volumen(tr))), "kg bewegt"),
         h("span", null, h("strong", { class: "zahl" }, tr.uebungen.reduce((a, x) => a + x.saetze.length, 0)), "Sätze")),
+      h("div", { class: "stapel eng mitte", "data-k": "bewerten" }, h("p", { class: "klein leise" }, "Wie war dein Training?"), sterneWahl(tr)),
       h("div", { class: "mitte" }, mitKnopf(tr, tr.id)),
       rek.length ? h("p", { class: "gold" }, ic("pokal"), " Rekorde: " + [...new Set(rek)].join(", ")) : null,
       h("div", { class: "stapel eng", "data-k": "rueckmeldung" }, h("p", { class: "klein leise" }, "Im Vergleich zum letzten Mal (bester Satz, geschätztes Maximum)"),
@@ -814,6 +823,7 @@ const ICONS = {
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
   punkte: "M5 12h.01M12 12h.01M19 12h.01", griff: "M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
   pfeil: "M5 19L19 5M10 5h9v9", leute: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", senden: "M12 19V5M5.5 11.5L12 5l6.5 6.5", x: "M6 6l12 12M18 6L6 18",
+  stern: "M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.5z",
 };
 function ic(name) {
   const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");

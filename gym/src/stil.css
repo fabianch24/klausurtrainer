@@ -58,6 +58,21 @@
 :root[data-farbe="violett"][data-modus="dunkel"] { --blau: #8E8BFF; } :root[data-farbe="pink"][data-modus="dunkel"] { --blau: #FF6FA0; } :root[data-farbe="orange"][data-modus="dunkel"] { --blau: #FF9F43; }
 :root[data-farbe="gruen"][data-modus="dunkel"] { --blau: #3DDC74; } :root[data-farbe="tuerkis"][data-modus="dunkel"] { --blau: #40C8E0; } :root[data-farbe="grafit"][data-modus="dunkel"] { --blau: #D6D9E6; }
 :root[data-modus="hell"] { color-scheme: light; }
+/* ab 3.21 (Fabian: „Farboptionen ändern nur die Farbe vom Icon und nicht das Design der App“): Die Farbe färbt die ganze App,
+   also Hintergrund, Himmel, Kacheln der Vorlagen, Plan-Karte und Verläufe, nicht nur Knöpfe. */
+:root[data-farbe] { --papier: color-mix(in srgb, var(--blau) 6%, #F3F4F9); --blatt-2: color-mix(in srgb, var(--blau) 8%, #EDEFF5);
+  --himmel-grund: linear-gradient(180deg, color-mix(in srgb, var(--blau) 7%, #F6F7FC) 0%, color-mix(in srgb, var(--blau) 12%, #EEF1F9) 100%); --aurora-staerke: .42; }
+@media (prefers-color-scheme: dark) { :root[data-farbe]:not([data-modus="hell"]) { --papier: color-mix(in srgb, var(--blau) 9%, #070B1C); --blatt: color-mix(in srgb, var(--blau) 10%, #131A34); --blatt-2: color-mix(in srgb, var(--blau) 14%, #1B2445);
+  --himmel-grund: linear-gradient(180deg, color-mix(in srgb, var(--blau) 10%, #070B1C) 0%, color-mix(in srgb, var(--blau) 16%, #0A1130) 100%); } }
+:root[data-farbe][data-modus="dunkel"] { --papier: color-mix(in srgb, var(--blau) 9%, #070B1C); --blatt: color-mix(in srgb, var(--blau) 10%, #131A34); --blatt-2: color-mix(in srgb, var(--blau) 14%, #1B2445);
+  --himmel-grund: linear-gradient(180deg, color-mix(in srgb, var(--blau) 10%, #070B1C) 0%, color-mix(in srgb, var(--blau) 16%, #0A1130) 100%); }
+:root[data-farbe="violett"] { --violett: #8E44AD; --k1: #5856D6; --k2: #7A4FD0; --k3: #8E44AD; --k4: #4B5BD6; --k5: #6E3FC2; --k6: #A04FC0; --aurora-2: #C9A2FF; --aurora-3: #E8A2FF; }
+:root[data-farbe="pink"] { --violett: #B0124E; --k1: #D11A5B; --k2: #E0407A; --k3: #B0124E; --k4: #C2185B; --k5: #E8577D; --k6: #9C1C5A; --aurora-2: #FFA2C9; }
+:root[data-farbe="orange"] { --violett: #C0392B; --k1: #C25400; --k2: #D9730D; --k3: #B54708; --k4: #A64B00; --k5: #E07B1A; --k6: #C0392B; --aurora-3: #FFD08A; }
+:root[data-farbe="gruen"] { --violett: #157A6E; --k1: #1D7A3A; --k2: #2E8B57; --k3: #1F6F50; --k4: #3C8D2F; --k5: #157A6E; --k6: #4A7A1D; --aurora-3: #B8E6A0; }
+:root[data-farbe="tuerkis"] { --violett: #1B6F9E; --k1: #00798A; --k2: #0E7C9B; --k3: #00838F; --k4: #127F7A; --k5: #1B6F9E; --k6: #00897B; --aurora-3: #9FE6E0; }
+:root[data-farbe="grafit"] { --violett: #5A5F6E; --k1: #3A3A44; --k2: #4A4F5C; --k3: #5A5F6E; --k4: #2F3440; --k5: #555A66; --k6: #444955; }
+
 .farb-wahl { display: flex; flex-wrap: wrap; gap: 10px; }
 .farb-wahl button { width: 38px; height: 38px; border-radius: 50%; border: 3px solid var(--blatt); box-shadow: 0 0 0 1px var(--linie-2); background: var(--f); cursor: pointer; }
 .farb-wahl button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--tinte); }
@@ -564,3 +579,12 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .ss-knopf[aria-pressed="true"] { color: var(--g-lila, var(--blau)); font-weight: 700; }
 .kein-kg { display: block; }
 .ki-blatt .ki-fuss, .ki-blatt .ki-anmelden { padding-bottom: 12px; }
+
+/* Sterne (3.21) */
+.sterne { display: flex; gap: 6px; justify-content: center; }
+.stern { width: 44px; height: 44px; border: 0; background: none; color: var(--linie-2); display: grid; place-items: center; cursor: pointer; padding: 0; }
+.stern .ic { width: 32px; height: 32px; }
+.stern.an { color: #F5A524; } .stern.an .ic { fill: currentColor; }
+.stern:active { transform: scale(.88); }
+.kopf .sterne { justify-content: flex-start; margin: 2px 0 4px -6px; }
+.sterne-klein { color: #F5A524; font-size: 14px; letter-spacing: 1px; white-space: nowrap; }

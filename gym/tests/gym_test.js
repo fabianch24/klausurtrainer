@@ -518,6 +518,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Preacher Curl/.test(await p.textContent('main')) && !/Scott-Curl/.test(await p.textContent('main')), 'Deutsch: Preacher Curl statt Scott-Curl, Suche nach Scott findet ihn');
     await p.click(k('tab-fortschritt')); ok(!(await p.$(k('fs-freunde'))), 'Fortschritt ohne Freunde');
     await p.click(k('tab-feed')); ok(!!(await p.$(k('fs-freunde'))) && !!(await p.$(k('fs-feed'))), 'Reiter Freunde mit Feed und Wochenstand');
+    // 3.21: eigenes Training mit Sternen bewerten
+    const sterne = await p.evaluate(async () => { const K = window.__kb, S = K.S, t0 = Date.now() - 7200000; S.db.trainings.st1 = { id: 'st1', start: t0, ende: t0 + 3600000, t: t0, name: 'Push', uebungen: [] };
+      S.dialog = { art: 'fertig', id: 'st1' }; K.render(); document.querySelector('[data-k="sterne-st1"] [data-k="stern-4"]').click(); await new Promise((r) => setTimeout(r, 50));
+      const a = S.db.trainings.st1.sterne; S.dialog = null; K.zeige('verlauf'); await new Promise((r) => setTimeout(r, 50));
+      const txt = (document.querySelector('[data-k="sterne-text-st1"]') || {}).textContent; delete S.db.trainings.st1; K.render(); return [a, txt]; });
+    ok(sterne[0] === 4 && sterne[1] === '★★★★☆', 'Training mit 4 Sternen bewertet, im Verlauf sichtbar (' + JSON.stringify(sterne) + ')');
     // 3.20: KI als Chat (Frage als Blase, Feld leer), Farbe und Erscheinungsbild, Tastatur bleibt offen, Wiederholungsvorschlag je Satz
     await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.S.kiFragen = []; K.render(); });
