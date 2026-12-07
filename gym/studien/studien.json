@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T23:07:43.908Z",
+ "stand": "2026-12-07T19:03:16.898Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -512,6 +512,60 @@
     "kurz": "Free weights and machines lead to similar results for strength, jumping, and muscle growth.",
     "ergebnis": "Thirteen studies with a total of 1016 participants who trained with free weights or machines for at least 6 weeks were investigated. Strength in free-weight tests increased slightly more than in machine tests, while strength in machine tests improved slightly more, but the difference was small. In direct comparisons, there were no clear differences in dynamic strength, isometric strength, jump performance, or muscle growth.",
     "praxis": "You can use both free weights and machines – both lead to similar strength and muscle gains. Choose the equipment that you like better or that better fits your training goal.",
+    "grenzen": ""
+   }
+  },
+  {
+   "pmid": "40817007",
+   "doi": "10.1016/j.jsams.2025.07.011",
+   "titel": "Effects of isometric vs. dynamic resistance training on isometric and isokinetic muscular strength: A systematic review with meta-analysis.",
+   "autoren": "Ghayomzadeh M, Li J, Eidy F u. a.",
+   "jahr": 2025,
+   "journal": "J Sci Med Sport",
+   "art": "Metaanalyse",
+   "thema": "uebungen",
+   "kern": false,
+   "kurz": "Isometrisches Training steigert die isometrische Kraft stärker als dynamisches Krafttraining, während beide die dynamische Kraft ähnlich verbessern.",
+   "ergebnis": "Die Studie verglich isometrisches Krafttraining (Halten ohne Bewegung) mit dynamischem Krafttraining (Training mit Bewegung) und einer Kontrollgruppe ohne Training. Insgesamt wurden 32 Studien mit 621 gesunden Erwachsenen im Alter von 18 bis 45 Jahren ausgewertet. Isometrisches Training steigerte die isometrische Kraft (Kraft bei fester Gelenkposition) deutlicher als dynamisches Training. Bei der isokinetischen Kraft (Kraft über eine Bewegung bei fixer Geschwindigkeit) gab es keinen klaren Unterschied zwischen den beiden Trainingsarten.",
+   "praxis": "Du kannst isometrische Übungen nutzen, um deine Kraft gezielt in einer Position zu steigern. Sie sind eine wirksame Ergänzung oder Alternative zu deinem normalen dynamischen Krafttraining.",
+   "grenzen": "",
+   "studien": 32,
+   "teilnehmer": 621,
+   "aufgenommen": "2026-12-07",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Isometric training increases isometric strength more than dynamic strength training, while both improve dynamic strength similarly.",
+    "ergebnis": "The study compared isometric strength training (holding without movement) with dynamic strength training (training with movement) and a control group without training. A total of 32 studies with 621 healthy adults aged 18 to 45 years were evaluated. Isometric training increased isometric strength (force at a fixed joint position) more significantly than dynamic training. For isokinetic strength (force through a movement at a fixed speed), there was no clear difference between the two types of training.",
+    "praxis": "You can use isometric exercises to targetedly increase your strength in one position. They are an effective addition or alternative to your normal dynamic strength training.",
+    "grenzen": ""
+   }
+  },
+  {
+   "pmid": "40452461",
+   "doi": "10.1159/000546346",
+   "titel": "The Effects of Different Resistance Training Modalities on Muscle Strength in Community-Dwelling Older Adults: A Network Meta-Analysis.",
+   "autoren": "Wiedenmann T, Held S, Morat T u. a.",
+   "jahr": 2025,
+   "journal": "Gerontology",
+   "art": "Netzwerk-Metaanalyse",
+   "thema": "uebungen",
+   "kern": false,
+   "kurz": "Verschiedene Arten von Krafttraining steigern die Kraft im Alter, wobei Training an Maschinen den stärksten Effekt zeigt.",
+   "ergebnis": "Untersucht wurden die Wirkungen von Training an Maschinen, mit freien Gewichten, mit dem eigenen Körpergewicht, mit Elastikbändern sowie gemischtem Training auf die Kraft bei älteren Menschen. Es wurden 102 Studien mit insgesamt 4.754 Teilnehmenden im Alter von durchschnittlich 70 Jahren ausgewertet. Alle Trainingsarten steigerten die Kraft im Vergleich zu keiner Gruppe deutlich, wobei das Training an Maschinen die stärksten Zuwächse erzielte, gefolgt von freien Gewichten, Elastikbändern, gemischtem Training und Körpergewichtstraining.",
+   "praxis": "Du kannst die Trainingsart wählen, die dir am meisten Spaß macht und für dich am praktischsten ist, solange Intensität und Umfang stimmen. Wenn du die Kraft im höheren Alter maximieren möchtest, sind Maschinen laut der Studie am wirksamsten.",
+   "grenzen": "",
+   "studien": 102,
+   "teilnehmer": 4754,
+   "aufgenommen": "2026-12-07",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Different types of strength training increase strength in older age, with machine-based training showing the strongest effect.",
+    "ergebnis": "The effects of machine-based training, free weights, bodyweight exercises, elastic bands, and mixed training on strength in older adults were investigated. 102 studies with a total of 4.754 participants with an average age of 70 years were evaluated. All training types significantly increased strength compared to a control group, with machine-based training achieving the largest gains, followed by free weights, elastic bands, mixed training, and bodyweight training.",
+    "praxis": "You can choose the type of training that you enjoy the most and is most practical for you, as long as the intensity and volume are right. If you want to maximize strength in older age, machines are the most effective according to the study.",
     "grenzen": ""
    }
   },
@@ -1132,6 +1186,10 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Praxis-Abschnitt gibt eine Handlungsempfehlung, die im Abstract nicht ausdrücklich genannt wird"
   },
+  "39794667": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl erfolgt; die Zahl ist nicht korrekt."
+  },
   "40028215": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: Verwendung des englischen Fachworts „Hypertrophie“ in der Praxis-Sektion.; Ein Tipp, der nicht aus dem Abstract folgt: Der Satz „Du kannst davon ausgehen, dass du als Frau...“ spricht den Leser direkt an (Du-Form) und formuliert …"
@@ -1155,10 +1213,13 @@
  },
  "abgelehnt": {
   "20974785": "Patienten, Kinder oder Tiere",
+  "30192317": "Patienten, Kinder oder Tiere",
   "31233069": "Patienten, Kinder oder Tiere",
   "31505890": "Patienten, Kinder oder Tiere",
   "32415386": "Patienten, Kinder oder Tiere",
   "32483625": "KI: Die Arbeit untersucht ältere Menschen mit Sarkopenie (einer Muskelerkrankung) und richtet sich nicht an gesunde Erwachsene.",
+  "32889774": "KI: Die Arbeit untersucht Tierversuche an Nagetieren und keine Menschen.",
+  "32943392": "kein Abstract",
   "33715964": "Patienten, Kinder oder Tiere",
   "34407619": "Patienten, Kinder oder Tiere",
   "34911483": "Patienten, Kinder oder Tiere",
@@ -1170,13 +1231,22 @@
   "36882046": "Patienten, Kinder oder Tiere",
   "37196876": "Patienten, Kinder oder Tiere",
   "37254274": "Patienten, Kinder oder Tiere",
+  "37400288": "Patienten, Kinder oder Tiere",
   "37571361": "Patienten, Kinder oder Tiere",
   "37788151": "Patienten, Kinder oder Tiere",
+  "38332806": "Patienten, Kinder oder Tiere",
   "38612975": "Patienten, Kinder oder Tiere",
   "39567607": "Patienten, Kinder oder Tiere",
+  "39572015": "Patienten, Kinder oder Tiere",
   "39636953": "Patienten, Kinder oder Tiere",
   "39946864": "Patienten, Kinder oder Tiere",
+  "40090422": "Patienten, Kinder oder Tiere",
+  "40456518": "Patienten, Kinder oder Tiere",
+  "40469857": "Patienten, Kinder oder Tiere",
+  "40944241": "Patienten, Kinder oder Tiere",
+  "40972257": "KI: Die Arbeit untersucht Intensivpatienten auf der Intensivstation unter beatmeten Bedingungen und keine gesunden Erwachsenen.",
   "41205420": "Patienten, Kinder oder Tiere",
+  "41365305": "Patienten, Kinder oder Tiere",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
@@ -1186,7 +1256,7 @@
   "43092945": "Patienten, Kinder oder Tiere"
  },
  "rueckschau": {
-  "tag": "2026-12-06",
-  "start": 120
+  "tag": "2026-12-07",
+  "start": 200
  }
 }
