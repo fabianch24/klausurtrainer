@@ -23,7 +23,7 @@ export function dateiName(d) {
 export function ueberspringen(d, verarbeitet = {}) {
   const v = verarbeitet[d.id];
   if (v && IM_MATERIAL.has(v.ergebnis)) return "schon im KI-Material";
-  if (/\.pdf$/i.test(d.name) && Object.keys(FAECHER).some((f) => new RegExp("^" + f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "/(Vorlesungen|Tutorien|Übungen)(/|$)").test(d.pfad || "")))
+  if (/\.pdf$/i.test(d.name) && !/\(zu (Vorlesung|VL)\s*\d/i.test(d.name) && Object.keys(FAECHER).some((f) => new RegExp("^" + f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "/(Vorlesungen|Tutorien|Übungen)(/|$)").test(d.pfad || "")))
     return "Folien im KI-Material";
   return null;
 }
@@ -100,7 +100,7 @@ export function txtDatei(d, teile) {
 export function folienListe(dateien) {
   const aus = {};
   for (const d of dateien) {
-    const m = String(d.pfad || "").match(/^(.+)\/Vorlesungen$/), n = String(d.name || "").match(/^(\d{1,2})\.\s*Vorlesung\b/i);
+    const m = String(d.pfad || "").match(/^(.+?)\/Vorlesungen(?:\/[^/]+)?$/), n = String(d.name || "").match(/^(\d{1,2})\.\s*Vorlesung\b/i);
     if (!m || !n || !FAECHER[m[1]] || !/\.pdf$/i.test(d.name)) continue;
     const kz = FAECHER[m[1]], nr = String(+n[1]);
     ((aus[kz] ||= {})[nr] ||= []).push({ id: d.id, name: d.name });

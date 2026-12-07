@@ -181,7 +181,7 @@ async function planOeffnen(e, key) {
   setTimeout(() => { const el = $app.querySelector('[data-k="plan-offen"]'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: BEWEGT ? "smooth" : "auto", block: "nearest" }); }, 30);
   const ordner = "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen"), nn = String(nr).padStart(2, "0");
   try {
-    const tr = ((await brueckeRuf({ was: "suche", q: ue ? "Übung" : nn + ". Vorlesung" })).treffer || []).filter((t) => t && t.pfad === ordner && t.url);
+    const tr = ((await brueckeRuf({ was: "suche", q: ue ? "Übung" : nn + ". Vorlesung" })).treffer || []).filter((t) => t && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && t.url); // ab 5.67 auch Unterordner „Vorlesung NN“ und „Übung NN“
     o.treffer = ue ? tr.sort((a, b) => b.name.localeCompare(a.name, "de", { numeric: true })).slice(0, 4) : tr.filter((t) => new RegExp("^0?" + nr + "\\.").test(t.name));
   } catch (err) { o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
   o.laedt = false; if (S.tag.offen === o) render();

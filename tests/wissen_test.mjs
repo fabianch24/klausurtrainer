@@ -17,9 +17,9 @@ const td = W.textAus(docx, "a.docx"), tp = W.textAus(pptx, "b.pptx");
 ok(td[0][0] === "A" && /Lautleseprotokoll & Running Record\nFehler werden/.test(td[0][2]), "Word: Absätze als Text, Zeichen entschlüsselt");
 ok(tp.map((x) => x[0] + x[1]).join() === "F1,F2,F10" && /Stellenwerttafel/.test(tp[0][2]), "PowerPoint: Folien in der richtigen Reihenfolge");
 ok(W.ueberspringen({ name: "03. Vorlesung – Zahlaspekte.pdf", pfad: "G1 Arithmetik/Vorlesungen" }) && W.ueberspringen({ id: "x1", name: "Neu_BWA_Bildung.pdf", pfad: "Eingang/BW-A Sb2" }, { x1: { ergebnis: "einheit" } })
-  && !W.ueberspringen({ name: "Standke 2022.pdf", pfad: "Eingang/FD1 Literaturdidaktik" }) && !W.ueberspringen({ name: "Skript.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }), "Folien im KI-Material bleiben weg, Literatur und andere Fächer nicht");
+  && !W.ueberspringen({ name: "Standke 2022.pdf", pfad: "Eingang/FD1 Literaturdidaktik" }) && !W.ueberspringen({ name: "Skript.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }) && !W.ueberspringen({ name: "Vorlage (zu Vorlesung 5).pdf", pfad: "G1 Arithmetik/Vorlesungen/Vorlesung 05" }), "Folien im KI-Material bleiben weg, Literatur und andere Fächer nicht");
 ok(W.dateiName({ name: "Standke 2022 – Übersicht.pdf", id: "1AbC/dEf" }) === "standke-2022-ubersicht-1AbCdEf.txt", "Dateiname lesbar und mit Kennung");
-const fl = W.folienListe([{ id: "a", name: "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "b", name: "06. Vorlesung – Inklusion (19.11.2026).pdf", pfad: "BW-A Sb1/Vorlesungen" },
+const fl = W.folienListe([{ id: "a", name: "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "b", name: "06. Vorlesung – Inklusion (19.11.2026).pdf", pfad: "BW-A Sb1/Vorlesungen/Vorlesung 06" },
   { id: "c", name: "Aufgabe 1.pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "d", name: "01. Vorlesung – Musik.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }, { id: "e", name: "07. Vorlesung – Morphologie II.pdf", pfad: "Eingang/FW1 Sprachwissenschaft" }]);
 ok(JSON.stringify(fl) === '{"sb1":{"6":[{"id":"b","name":"06. Vorlesung – Inklusion (19.11.2026).pdf"},{"id":"a","name":"06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf"}]}}', "Folienliste: nur Vorlesungen der Lernfächer, datierte Fassung zuerst (" + JSON.stringify(fl) + ")");
 // Ganzer Lauf

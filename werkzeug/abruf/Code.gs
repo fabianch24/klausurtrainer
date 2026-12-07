@@ -342,12 +342,12 @@ function suche_(q) {
 }
 // Ordner unter Studium mit ihrem Pfad, sechs Stunden zwischengespeichert
 function studiumOrdner_() {
-  var c = CacheService.getScriptCache(), roh = c.get('studium-ordner-2'); // -2 ab 5.61: neuer Studium-Ordner
+  var c = CacheService.getScriptCache(), roh = c.get('studium-ordner-3'); // -3 ab 5.67: Unterordner je Vorlesung und Übung
   if (roh) return JSON.parse(roh);
   var aus = {};
   var lauf = function (o, pfad, tiefe) { aus[o.getId()] = pfad; if (tiefe >= 4) return; var it = o.getFolders(); while (it.hasNext()) { var u = it.next(); lauf(u, pfad + ' › ' + u.getName(), tiefe + 1); } };
   lauf(DriveApp.getFolderById(STUDIUM), 'Studium', 0);
-  var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner-2', s, 21600);
+  var s = JSON.stringify(aus); if (s.length < 90000) c.put('studium-ordner-3', s, 21600);
   return aus;
 }
 /* ---------- Stundenplan (ab 5.40) ----------
@@ -677,6 +677,7 @@ function folienListe_() {
     var it = ordner.getFilesByType(MimeType.PDF);
     while (it.hasNext()) {
       var f = it.next();
+      if (/\(zu (Vorlesung|VL)\s*\d/i.test(f.getName())) continue; // ab 5.67: Begleitmaterial im Vorlesungsordner (Vorlagen, Texte) ist keine Folie
       aus.push({ id: f.getId(), name: f.getName(), fach: fach, ort: ort, groesse: f.getSize(), erstellt: f.getDateCreated().getTime(), geaendert: f.getLastUpdated().getTime() });
     }
     if (tiefe > 0) { var u = ordner.getFolders(); while (u.hasNext()) { var o = u.next(); sammle(o, fach, ort + '/' + o.getName(), tiefe - 1); } }
@@ -723,24 +724,32 @@ function sauber_(t) { return String(t || '').replace(/[\\\/:*?"<>|\u0000-\u001f]
    Lösungsskizzen → Fach/Übungen, Tutorien → Fach/Tutorien, Hinweise und Korrekturen → Claude/Abgabe-Hinweise/Fach, andere Dateitypen
    (Zip, Video, Word …) → Claude/Material/Fach, Literatur (Jahreszahl im Namen) → Claude/Literatur/Fach, übrige PDFs und Folien →
    Fach/Vorlesungen. Fächer ohne Fachordner (z. B. Tutorien) → Claude/Material/<Fach>. Gleich große Datei gleichen Namens: nichts doppelt.
-   Vorlesungen benennt Claude später nach Fabians Muster um („01. Vorlesung – Thema“). */
+   Vorlesungen benennt Claude später nach Fabians Muster um („01. Vorlesung – Thema“).
+   Ab 5.67 (Fabian, 07.12.2026: „jede Vorlesung und jede Übung in einem eigenen Ordner“): Mit erkennbarer Nummer kommen Folien nach
+   Fach/Vorlesungen/Vorlesung NN, Übungsblätter und Lösungen nach Fach/Übungen/Übung NN, Tutorien nach Fach/Tutorien/Tutorium NN. */
+function nummer_(n, wort) {
+  var m = /^(\d{1,2})(?!\d)[.\s_–-]/.exec(n) || new RegExp('(?:^|[^a-zäöü])(?:' + wort + ')\\s?_?(\\d{1,2})(?!\\d)', 'i').exec(n);
+  var z = m ? Number(m[1]) : 0;
+  return z > 0 ? (z < 10 ? '0' : '') + z : '';
+}
+function mitNummer_(fach, art, einzeln, nr) { return nr ? [fach, art, einzeln + ' ' + nr] : [fach, art]; }
 var FACHORDNER = FAECHER.map(function (x) { return x[1]; }).filter(function (f) { return f !== 'Tutorien'; });
 function zielPfad_(fach, name) {
   var n = String(name || ''), m;
   if (FACHORDNER.indexOf(fach) < 0) return ['Claude', 'Material', fach];
   if (/^Fabian_Chudzik/i.test(n) && (m = /aufgabe\s*(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Abgabe ' + Number(m[1])];
   if ((m = /selbsteinsch\D{0,40}?(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Selbsteinschätzungsbogen ' + Number(m[1])];
-  if (/(ü|ue)bung|l(ö|oe)sung|selbstkontroll/i.test(n)) return [fach, 'Übungen'];
+  if (/(ü|ue)bung|l(ö|oe)sung|selbstkontroll/i.test(n)) return mitNummer_(fach, 'Übungen', 'Übung', nummer_(n, '(?:ü|ue)b(?:ung)?|l(?:ö|oe)sung'));
   if ((m = /(?:^|[^a-zäöü])(?:abgabe)?aufgabe\s*(\d{1,2})(?!\d)/i.exec(n))) return [fach, 'Abgaben', 'Abgabe ' + Number(m[1])];
-  if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return [fach, 'Tutorien'];
+  if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return mitNummer_(fach, 'Tutorien', 'Tutorium', nummer_(n, 'tut(?:orium)?'));
   if (/hinweis|checkliste|zitier|\bapa\b|fehlerquelle|korrektur|zwischenstand|bewertung|deckblatt|manual|leitfaden|sitzungsplan/i.test(n)) return ['Claude', 'Abgabe-Hinweise', fach];
   if (!/\.(pdf|pptx?)$/i.test(n)) return ['Claude', 'Material', fach];
   if (/\b(19|20)\d\d\b/.test(n) && !/vorlesung|sitzung|folien|wise|sose|\bv\s?\d|ev\s?\d/i.test(n)) return ['Claude', 'Literatur', fach];
-  return [fach, 'Vorlesungen'];
+  return mitNummer_(fach, 'Vorlesungen', 'Vorlesung', nummer_(n, 'e?v|vl|vorlesung|sitzung'));
 }
 function zielOrdner_(teile) {
   var f = DriveApp.getFolderById(STUDIUM);
-  teile.forEach(function (t) { t = sauber_(t); if (!t) return; var it = f.getFoldersByName(t); f = it.hasNext() ? it.next() : f.createFolder(t); });
+  teile.forEach(function (t) { t = sauber_(t); if (!t) return; var it = f.getFoldersByName(t); if (it.hasNext()) f = it.next(); else { f = f.createFolder(t); try { CacheService.getScriptCache().remove('studium-ordner-3'); } catch (e) { /* Suche kennt ihn nach sechs Stunden */ } } });
   return f;
 }
 // Für „Mein Tag“: zuletzt abgelegte Dateien (höchstens 15)
