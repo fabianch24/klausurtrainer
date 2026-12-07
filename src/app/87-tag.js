@@ -179,10 +179,15 @@ async function planOeffnen(e, key) {
   const ue = planUebung(e), nr = planNummer(e, key), o = { id: e.id, key, e, nr, ue, laedt: true, treffer: [] };
   S.tag.offen = o; render();
   setTimeout(() => { const el = $app.querySelector('[data-k="plan-offen"]'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: BEWEGT ? "smooth" : "auto", block: "nearest" }); }, 30);
-  const ordner = "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen"), nn = String(nr).padStart(2, "0");
+  const ordner = "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen");
   try {
-    const tr = ((await brueckeRuf({ was: "suche", q: ue ? "Übung" : nn + ". Vorlesung" })).treffer || []).filter((t) => t && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && t.url); // ab 5.67 auch Unterordner „Vorlesung NN“ und „Übung NN“
-    o.treffer = ue ? tr.sort((a, b) => b.name.localeCompare(a.name, "de", { numeric: true })).slice(0, 4) : tr.filter((t) => new RegExp("^0?" + nr + "\\.").test(t.name));
+    // ab 5.67 auch Unterordner „Vorlesung NN“ und „Übung NN“; ab 5.67.1 zählen Übungen wie Vorlesungen ihre Termine (Übung 07 = 01.12.),
+    // gesucht wird „NN. Übung“ (die Suche liefert höchstens 20 Treffer, „Übung“ allein reichte nicht mehr), vor dem Termin das letzte Blatt
+    const suchen = async (n) => ((await brueckeRuf({ was: "suche", q: String(n).padStart(2, "0") + ". " + (ue ? "Übung" : "Vorlesung") })).treffer || [])
+      .filter((t) => t && t.url && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && new RegExp("^0?" + n + "\\.").test(t.name))
+      .sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true }));
+    o.treffer = await suchen(nr);
+    if (ue && !o.treffer.length && nr > 1) { o.treffer = await suchen(nr - 1); if (o.treffer.length) o.vorher = nr - 1; }
   } catch (err) { o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
   o.laedt = false; if (S.tag.offen === o) render();
 }
@@ -191,13 +196,13 @@ function planOffenTeil() {
   const e = o.e, kommt = planMs(o.key, e.bis) > jetzt(), ord = (PLAN_ORDNER[e.fach] || {})[o.ue ? "u" : "v"], vl = planEinheit(e, o.key, o.nr);
   return h("div", { class: "plan-offen stapel" + fachFarbe(e.fach), "data-k": "plan-offen", role: "region", "aria-label": "Unterlagen zu " + (e.kurz || e.titel) },
     h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "tag-punkt", style: "background:var(--fach)" }),
-      h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel) + (o.ue ? " · " + (e.art || "Übung") : o.nr ? " · Vorlesung " + o.nr : "")),
+      h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel) + (o.nr ? " · " + (o.ue ? (e.art || "Übung") : "Vorlesung") + " " + o.nr : "")),
         h("span", { class: "mini leise" }, tagName(o.key) + " · " + e.von + "–" + e.bis)),
       knopf("Schließen", () => { S.tag.offen = null; render(); }, "plan-offen-zu", "klein zweit")),
     o.laedt ? h("p", { class: "klein leise" }, "Sucht in Drive …")
       : o.fehler ? h("p", { class: "fehler klein" }, o.fehler)
       : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
-          h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? "Übungsblatt in Drive" : "Folien in Drive"))))
+          h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? (o.vorher ? "Letztes Blatt (Übung " + o.vorher + "), das neue ist noch nicht da" : "Übung " + o.nr + " in Drive") : "Folien in Drive"))))
       : h("p", { class: "klein leise", "data-k": "plan-offen-leer" }, o.ue ? "Noch keine Übungsblätter in Drive." : kommt ? "Die Folien kommen zur Vorlesung. Die App schaut kurz nach Beginn und nach dem Ende nach." : "Die Folien zu Vorlesung " + o.nr + " sind noch nicht in Drive. Moodle und OLAT werden zu den Vorlesungszeiten und morgens und abends abgefragt."),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
       vl ? knopf(vl.E.v && vl.E.v.recap ? "Zusammenfassung lesen" : "Im Lernpfad üben", () => vorlesungOeffnen(vl), "plan-offen-lernpfad", "klein") : null,

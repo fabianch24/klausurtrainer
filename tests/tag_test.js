@@ -44,7 +44,7 @@ const DATEN = {
       const j = d.token !== 'test-ausweis' ? { ok: false, fehler: 'anmeldung' } : d.was === 'tag' ? { ...DATEN, abgaben: abgaben().abgaben, stundenplan: plan } : /^(abhaken|frist|frist-weg)$/.test(d.was) ? abgaben()
         : d.was === 'stundenplan' ? { ok: true, stundenplan: plan } : d.was === 'olat-code' ? { ok: true, code: 'ab'.repeat(32) }
         : d.was === 'suche' && /Vorlesung$/.test(d.q) ? { ok: true, treffer: [{ name: d.q + ' – Testthema.pdf', pfad: 'Studium › BW-A Sb1 › Vorlesungen', url: 'https://drive.google.com/file/d/v', zeit: new Date().toISOString() }, { name: d.q + ' – Anderes Fach.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/w', zeit: new Date().toISOString() }] }
-        : d.was === 'suche' && d.q === 'Übung' ? { ok: true, treffer: [{ name: '06. Übung – Lösungsskizze.pdf', pfad: 'Studium › G1 Arithmetik › Übungen', url: 'https://drive.google.com/file/d/u6', zeit: '' }, { name: '07. Übung – Aufgabenblatt.pdf', pfad: 'Studium › G1 Arithmetik › Übungen', url: 'https://drive.google.com/file/d/u7', zeit: '' }] }
+        : d.was === 'suche' && /Übung$/.test(d.q) ? { ok: true, treffer: [{ name: d.q + ' – Lösungsskizze.pdf', pfad: 'Studium › G1 Arithmetik › Übungen › Übung 01', url: 'https://drive.google.com/file/d/u2', zeit: '' }, { name: d.q + ' – Aufgabenblatt.pdf', pfad: 'Studium › G1 Arithmetik › Übungen › Übung 01', url: 'https://drive.google.com/file/d/u1', zeit: '' }, { name: d.q + ' – Fremd.pdf', pfad: 'Studium › BW-A Sb1 › Tutorien', url: 'https://drive.google.com/file/d/x', zeit: '' }] }
         : d.was === 'suche' ? { ok: true, treffer: [{ name: 'Folien zur Sitzung 05.pdf', pfad: 'Studium › FD1 Literaturdidaktik › Vorlesungen', url: 'https://drive.google.com/file/d/y', zeit: new Date().toISOString() }] } : { ok: false, fehler: 'was' };
       route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) });
     });
@@ -74,7 +74,7 @@ const DATEN = {
       && anfragen.some((a) => a.was === 'suche' && a.q === String(nrSb1).padStart(2, '0') + '. Vorlesung') && /1YYoIkxgnJuKMVzBI5mytMH1g5Mud2VXy/.test(await p.getAttribute('[data-k="plan-offen-ordner"]', 'href')), 'Stundenplan: Vorlesung antippen zeigt ihre Folien aus Drive (nur das richtige Fach) und den Ordner');
     await p.click('[data-k="plan-offen-zu"]'); ok(await p.locator('[data-k="plan-offen"]').count() === 0, 'Folien-Feld schließt');
     await p.click('[data-k="plan-raster-g1-ue-' + morgen + '"]').catch(() => {}); await p.waitForTimeout(300);
-    if (await p.locator('[data-k="plan-offen-dateien"]').count()) ok(/07\. Übung – Aufgabenblatt[\s\S]*06\. Übung/.test(await p.textContent('[data-k="plan-offen-dateien"]')), 'Mathe-Übung antippen zeigt die neuesten Übungsblätter zuerst');
+    if (await p.locator('[data-k="plan-offen-dateien"]').count()) ok(/01\. Übung – Aufgabenblatt[\s\S]*01\. Übung – Lösungsskizze/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && !/Fremd/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && anfragen.some((a) => a.was === 'suche' && a.q === '01. Übung'), 'Mathe-Übung antippen zeigt die Blätter ihrer Nummer aus dem Übungsordner');
     else ok(false, 'Mathe-Übung antippen zeigt die Übungsblätter');
     await p.evaluate(() => { window.__kt.S.tag.offen = null; window.__kt.render(); });
     // Abgaben
