@@ -30,9 +30,6 @@ function zustand({ stufe, art, LANG }) {
     { r: 's', t: 'Prüfstand: 5 von 6 Aufgaben richtig gelöst.' },
   ];
   S.ki.bwahl = 'auto'; S.ki.mwahl = 'auto'; S.ki.extras = art === 'info' || art === 'allg'; // Einstellungen offen zeigen
-  S.ki.gh = { liste: art === 'werk' ? { auftraege: [{ nr: 9, titel: 'Vorlesefunktion für Antworten im KI-Chat mit langem Titel', url: 'https://github.com/x/issues/9' }],
-    aenderungen: [{ nr: 21, titel: 'Reiter KI mit Funken-Symbol und neuer Erweiterung „Würfel“', url: 'https://github.com/x/pull/21', auftrag: 7, pruefung: 'gruen', vorschau: 'https://ki-7--prufungstrainer.netlify.app' },
-      { nr: 22, titel: 'Rot', url: 'https://github.com/x/pull/22', auftrag: 8, pruefung: 'rot' }] } : null, laedt: false, fehler: null, nach: art === 'werk' ? 21 : null, text: 'Bitte kleiner', t: Date.now() };
   S.ki.websuche = art === 'allg';
   S.ki.allg = art === 'allg' ? [
     { r: 'n', t: 'Was gibt es Neues zur Lehrkräfte-Ausbildung in Hessen?' },

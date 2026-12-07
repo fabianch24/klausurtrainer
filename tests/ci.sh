@@ -17,7 +17,6 @@ node tests/wissen_test.mjs
 node tests/mitlesen_test.mjs # Folie für Folie (ab 5.56)
 node tests/lernen_test.mjs # KI lernt aus Fehlern aller Nutzer (ab 5.59)
 node tests/anschluss_test.mjs
-env -i PATH="$PATH" HOME="$HOME" node tests/agent_test.mjs # ohne Geheimnisse der Abläufe: sonst versucht der Agent eine echte Vorschau
 node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
 if [ "$ART" = "voll" ]; then
   T=$(mktemp -d); B=$(mktemp -d)

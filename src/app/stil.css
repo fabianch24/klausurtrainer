@@ -725,12 +725,6 @@ a.ki-quelle { display: inline; }
 .gd-detail .knopf { align-self: flex-start; }
 @media (max-width: 420px) { .ki-zeile { flex-wrap: wrap; } }
 /* Selbstentwicklung: Änderungen des Programmier-Agenten */
-.gh-box { gap: 10px; }
-.gh-zeile { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .92rem; }
-.gh-zeile .dehn { flex: 1 1 160px; min-width: 0; overflow-wrap: break-word; }
-.gh-karte { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--linie); background: var(--blatt-2); }
-.gh-karte strong { min-width: 0; overflow-wrap: break-word; }
-.gh-karte .marker .ic { width: 12px; height: 12px; }
 .ki-notiz { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 14px; background: var(--gelb-hell); border: 2px solid var(--gelb-tief); color: var(--tinte); }
 .ki-notiz .ic { flex: none; width: 20px; height: 20px; color: var(--gelb-tief); }
 /* Mein Tag (87-tag.js) */

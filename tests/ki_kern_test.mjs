@@ -404,7 +404,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   r = await ruf(w3, { was: "antwort", bereich: "allgemein", frage: "Was gibt es Neues?", suche: true });
   ok(r.body.ok && r.body.suche === "nicht möglich" && !w3.anfragen[w3.anfragen.length - 1].body.tools, "Websuche nicht möglich: Antwort ohne Suche");
   ok((await ruf(w, { was: "antwort", bereich: "allgemein", frage: "Hallo" }, GAST)).status === 403, "Allgemein ist für andere gesperrt");
-  for (const was of ["merken", "repo", "auftrag"]) ok((await ruf(w, { was, frage: "x" }, GAST)).status === 403, "Schritt „" + was + "“ ist für andere gesperrt");
+  for (const was of ["merken", "repo"]) ok((await ruf(w, { was, frage: "x" }, GAST)).status === 403, "Schritt „" + was + "“ ist für andere gesperrt");
   // Gedächtnis-Vorschlag
   const m = welt({}, { text: () => 'Gern: {"knoten": [{"n": "Fabian", "typ": "person", "f": ["studiert Grundschullehramt"]}, {"n": "Goethe-Universität", "typ": "organisation", "a": ["Goethe-Uni", 5]}, {"n": "", "typ": "x"}, {"n": "Pizza", "typ": "essen"}], "kanten": [{"von": "Fabian", "zu": "Goethe-Universität", "rel": "studiert an", "k": "EXTRACTED"}, {"von": "Fabian", "zu": "Fabian", "rel": "ist"}, {"von": "Fabian", "zu": "Pizza", "rel": "mag", "k": "SICHER"}]}' });
   r = await ruf(m, { was: "merken", frage: "Ich studiere an der Goethe-Uni.", antwort: "Schön!", bekannt: ["Fabian", "Klausurtrainer"] });
@@ -439,8 +439,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(r.body.ok && r.body.dateien === 1 && r.body.geloescht === 1 && gh.trees[1].tree.some((x) => x.path === "alt/weg.mjs" && x.sha === null) && !gh.trees[1].tree.some((x) => x.path === "../boese.txt"),
     "Repo: Dateien löschen im selben Commit (sha null), unsichere Pfade und gleichzeitig hochgeladene Dateien nicht");
   r = await ruf(g, { was: "auftrag", titel: "Vorlesefunktion", text: "### Ziel\nVorlesen" });
-  ok(r.body.ok && r.body.nummer === 7 && gh.issues[0].labels[0] === "ki-auftrag" && gh.issues[0].body.startsWith("### Ziel"), "Auftrag wird ein GitHub-Issue");
-  ok((await ruf(w, { was: "auftrag", titel: "x", text: "y" })).body.fehler === "github", "Ohne GitHub-Schlüssel: klare Meldung");
+  ok(r.status === 400 && !(gh.issues || []).length, "Ab 5.69: keine Aufträge mehr an GitHub (kein Issue)");
   const g404 = welt({ GITHUB_TOKEN: "github_pat_geheim" }, { vorher: (a, json) => (a.host === "api.github.com" ? json(404, { message: "Not Found" }) : null) });
   r = await ruf(g404, { was: "repo", dateien: [{ p: "a.txt", b64: "eA==" }] });
   ok(r.status === 502 && r.body.fehler === "github-fehlt" && r.body.meldung.includes("(GitHub 404: Not Found)") && !JSON.stringify(r.body).includes("github_pat"), "GitHub sieht das Repository nicht: Meldung nennt 404 und den Grund, ohne Schlüssel");
@@ -473,46 +472,13 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   const kaputt = welt({}, { vorher: (a, json) => (a.host === "api.groq.com" && a.body && a.body.tools ? json(500, {}) : null) });
   r = await ruf(kaputt, { was: "antwort", bereich: "allgemein", frage: "Rechne 2+2" });
   ok(r.body.ok && !r.body.erweiterungen, "Fallen die Werkzeug-Modelle aus, kommt eine Antwort ohne Werkzeuge");
-  // Werkstatt liest Code über GitHub; Selbstentwicklung über Pull Requests
-  const gh = { merged: [], geschlossen: [], kommentare: [], geloescht: [] };
-  const PRS = [{ number: 12, title: "Vorlesefunktion", html_url: "https://github.com/x/pull/12", head: { ref: "ki/auftrag-7", sha: "s1" }, labels: [{ name: "tests-gruen" }], draft: false, state: "open", created_at: "2026-11-16T10:00:00Z" },
-    { number: 13, title: "Rot", html_url: "https://github.com/x/pull/13", head: { ref: "ki/auftrag-8", sha: "s2" }, labels: [{ name: "tests-rot" }], draft: true, state: "open" },
-    { number: 14, title: "Fremd", html_url: "u", head: { ref: "feature/x", sha: "s3" }, labels: [{ name: "tests-gruen" }], state: "open" }];
-  let lesen = 0;
-  const g = welt({ GITHUB_TOKEN: "github_pat_geheim" }, { vorher: (a, json) => {
-    if (a.host === "api.groq.com" && a.body && a.body.tools && !a.body.messages.some((m) => m.role === "tool")) return json(200, { choices: [{ message: { role: "assistant", content: null, tool_calls: [{ id: "c1", type: "function", function: { name: "code", arguments: JSON.stringify({ aktion: "lesen", pfad: "src/app/85-ki.js", von: 1, bis: 2 }) } }] } }] });
-    if (a.host === "api.groq.com" && a.body && a.body.messages && a.body.messages.some((m) => m.role === "tool")) return json(200, { choices: [{ message: { role: "assistant", content: "### Ziel\nVorlesen [1]" } }] });
-    if (a.host !== "api.github.com") return null;
-    const u = new URL(a.url), pfad = u.pathname.replace("/repos/fabianch24/klausurtrainer", ""), m = a.body ? "x" : "GET";
-    if (pfad === "/contents/src/app/85-ki.js") { lesen++; return json(200, { content: Buffer.from("// Zeile 1\n// Zeile 2\n// Zeile 3").toString("base64") }); }
-    if (pfad === "/pulls" ) return json(200, PRS);
-    if (pfad === "/issues" && u.searchParams.get("labels") === "ki-auftrag") return json(200, [{ number: 7, title: "Vorlesen" }, { number: 9, title: "Neu, noch ohne PR", html_url: "i9" }, { number: 10, pull_request: {} }]);
-    const prm = /^\/pulls\/(\d+)$/.exec(pfad);
-    if (prm && !a.body) return json(200, PRS.find((p) => p.number === Number(prm[1])) || {});
-    if (prm && a.body) { gh.geschlossen.push(Number(prm[1])); return json(200, {}); }
-    if (/^\/pulls\/\d+\/merge$/.test(pfad)) { gh.merged.push(pfad); return json(200, { sha: "m1", merged: true }); }
-    if (pfad.startsWith("/git/refs/heads/")) { gh.geloescht.push(decodeURIComponent(pfad.slice(16))); return new Response(null, { status: 204 }); }
-    if (/^\/issues\/\d+$/.test(pfad)) { gh.geschlossen.push(pfad); return json(200, {}); }
-    if (/^\/issues\/\d+\/comments$/.test(pfad)) { gh.kommentare.push(a.body.body); return json(201, { html_url: "k1" }); }
-    return json(404, {});
-  } });
-  ok((await ruf(g, { was: "status" })).body.erweiterungen.some((x) => x.id === "code"), "Mit GitHub-Schlüssel gibt es „Code lesen“");
-  r = await ruf(g, { was: "antwort", bereich: "website", frage: "Die KI soll Antworten vorlesen." });
-  ok(r.body.ok && lesen === 1 && r.body.erweiterungen.join() === "Code lesen" && r.body.text.startsWith("### Ziel") && r.body.stellen.length >= 1, "Werkstatt liest echten Code, bevor sie den Auftrag schreibt");
-  r = await ruf(g, { was: "aenderungen" });
-  ok(r.body.ok && r.body.aenderungen.length === 2 && r.body.aenderungen[0].pruefung === "gruen" && r.body.aenderungen[0].vorschau === "https://ki-7--prufungstrainer.netlify.app" && r.body.aenderungen[1].pruefung === "rot", "Änderungen: nur Zweige des Agenten, mit Teststand und Vorschau");
-  ok(r.body.auftraege.length === 1 && r.body.auftraege[0].nr === 9, "Aufträge ohne Pull Request werden als „in Arbeit“ gezeigt");
-  r = await ruf(g, { was: "uebernehmen", nr: 13 });
-  ok(r.status === 409 && r.body.fehler === "tests" && !gh.merged.length, "Rote Tests: Übernehmen wird abgelehnt");
-  ok((await ruf(g, { was: "uebernehmen", nr: 14 })).status === 403 && !gh.merged.length, "Fremde Zweige kann die KI nicht übernehmen");
-  r = await ruf(g, { was: "uebernehmen", nr: 12 });
-  ok(r.body.ok && gh.merged.length === 1 && gh.geloescht.includes("ki/auftrag-7") && gh.geschlossen.includes("/issues/7"), "Übernehmen: zusammenführen, Zweig löschen, Auftrag schließen");
-  r = await ruf(g, { was: "verwerfen", nr: 13 });
-  ok(r.body.ok && gh.geschlossen.includes(13) && gh.geloescht.includes("ki/auftrag-8"), "Verwerfen: Pull Request zu, Zweig weg");
-  r = await ruf(g, { was: "kommentar", nr: 7, text: "Bitte auch ein Lautstärkesymbol." });
-  ok(r.body.ok && gh.kommentare[0] === "/ki Bitte auch ein Lautstärkesymbol.", "Nachbessern: Kommentar /ki startet den Agenten erneut");
-  const GAST = await token({ email: "jemand@example.org", sub: "fremdeUid" });
-  for (const was of ["aenderungen", "uebernehmen", "verwerfen", "kommentar"]) ok((await ruf(g, { was, nr: 12 }, GAST)).status === 403, "„" + was + "“ ist für andere gesperrt");
+  // Ab 5.69 (Fabian: „Wir wollten eigentlich nicht, dass die KI Code lesen kann und Aufträge auf GitHub sendet“): kein „Code lesen“, keine Pull Requests steuern
+  let gelesen = 0;
+  const g = welt({ GITHUB_TOKEN: "github_pat_geheim" }, { vorher: (a, json) => { if (a.host === "api.github.com") { gelesen++; return json(200, {}); } return null; } });
+  const st569 = (await ruf(g, { was: "status" })).body;
+  ok(!st569.erweiterungen.some((x) => x.id === "code"), "Auch mit GitHub-Schlüssel kein „Code lesen“");
+  for (const was of ["auftrag", "aenderungen", "uebernehmen", "verwerfen", "kommentar"]) ok((await ruf(g, { was, nr: 12, titel: "x", text: "y" })).status === 400, "„" + was + "“ gibt es nicht mehr");
+  ok(gelesen === 0, "Dabei keine Anfrage an GitHub");
 }
 
 /* ---------- 8. Selbst denken: Anforderungsbereiche II und III (Transfer), Teilfragen, Prüfer prüft fachlich ---------- */

@@ -16,8 +16,7 @@
 const KI_PFAD = "/.netlify/functions/ki", KI_MAX = 40;
 const KI_MODI = { auto: ["Auto", "Die KI wählt selbst."], schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
 S.ki = { status: ls.get("kt-ki-status", null), chat: ls.get("kt-ki-chat", []), werk: ls.get("kt-ki-werk", []), allg: ls.get("kt-ki-allg", []), bwahl: ls.get("kt-ki-bwahl", "auto"),
-  mwahl: ls.get("kt-ki-mwahl", "auto"), engine: ls.get("kt-ki-engine", "auto"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null,
-  gh: { liste: null, laedt: false, fehler: null, nach: null, text: "", t: 0 } }; // gh: Änderungen des Programmier-Agenten
+  mwahl: ls.get("kt-ki-mwahl", "auto"), engine: ls.get("kt-ki-engine", "auto"), websuche: ls.get("kt-ki-websuche", false), extras: false, laeuft: null, entwurf: "", info: false, test: null };
 const kiBereiche = () => { const st = S.ki.status || {}; return [["auto", "Auto"], ["lernen", "Lernen"], ...(st.allgemein ? [["allgemein", "Allgemein"]] : []), ...(st.werkstatt ? [["website", "Website"]] : [])]; };
 const kiVoll = () => !!(S.ki.status && S.ki.status.stufe === "voll");
 const kiListe = () => S.ki.chat;
@@ -325,53 +324,7 @@ async function kiMerken(frage, antwort, stellen) { // stellen: Quellen der Antwo
     if ((j.knoten || []).length || (j.kanten || []).length) { gdMerge(j, { stellen: (stellen || []).map((x) => ({ m: x.m, v: x.v, name: x.name })) }); if (S.gd.zeig && (S.ansicht || {}).name === "ki") renderWennRuhig(); }
   } catch (e) { /* nächstes Mal */ }
 }
-/* --- Selbstentwicklung: Änderungen des Programmier-Agenten (GitHub) ansehen, übernehmen, verwerfen, nachbessern --- */
-async function kiAenderungenLaden() {
-  if (!S.ki.status || !S.ki.status.github || S.ki.gh.laedt) return;
-  S.ki.gh.laedt = true; S.ki.gh.fehler = null; kiZeichneGh();
-  try { const j = await kiRuf({ was: "aenderungen" }); S.ki.gh.liste = { aenderungen: j.aenderungen || [], auftraege: j.auftraege || [] }; S.ki.gh.t = jetzt(); }
-  catch (e) { S.ki.gh.fehler = e.meldung || "GitHub antwortet nicht"; }
-  S.ki.gh.laedt = false; kiZeichneGh();
-}
-async function kiGhAktion(was, daten, erfolg) {
-  S.ki.gh.laedt = true; kiZeichneGh();
-  try { await kiRuf({ was, ...daten }); toast(erfolg); S.ki.gh.nach = null; S.ki.gh.text = ""; }
-  catch (e) { toast(e.meldung || "Das hat nicht geklappt"); }
-  S.ki.gh.laedt = false; kiAenderungenLaden();
-}
-function kiZeichneGh() { const alt = document.getElementById("ki-gh"); if (alt) alt.replaceWith(kiGhBox()); }
-function kiGhBox() {
-  const g = S.ki.gh, l = g.liste, pruef = { gruen: ["gruen", "Tests grün"], rot: ["rot", "Tests rot"], offen: ["leer", "Tests laufen"] };
-  const kopf = h("div", { class: "zeile", style: "justify-content:space-between" }, h("strong", null, "Änderungen der KI"),
-    h("button", { class: "ki-rund", type: "button", "data-k": "ki-gh-neu", "aria-label": "Aktualisieren", title: "Aktualisieren", disabled: g.laedt, onclick: kiAenderungenLaden }, ic("wdh")));
-  const inhalt = [];
-  if (g.fehler) inhalt.push(h("p", { class: "klein fehler" }, g.fehler));
-  else if (!l) inhalt.push(h("p", { class: "klein leise" }, g.laedt ? "Lädt …" : ""));
-  else if (!l.aenderungen.length && !l.auftraege.length) inhalt.push(h("p", { class: "klein leise" }, "Keine offenen Aufträge. Beschreib unten einen Wunsch und schick den Auftrag an GitHub."));
-  for (const a of (l && l.auftraege) || []) inhalt.push(h("div", { class: "gh-zeile" }, h("span", { class: "ki-punkte", "aria-hidden": "true" }, h("i"), h("i"), h("i")),
-    h("a", { class: "ki-quelle dehn", href: a.url, target: "_blank", rel: "noopener noreferrer" }, "#" + a.nr + " " + a.titel), h("span", { class: "mini leise" }, "KI arbeitet")));
-  for (const p of (l && l.aenderungen) || []) {
-    const m = pruef[p.pruefung] || pruef.offen;
-    inhalt.push(h("div", { class: "gh-karte", "data-k": "ki-pr-" + p.nr },
-      h("div", { class: "zeile", style: "justify-content:space-between;flex-wrap:nowrap" }, h("strong", { class: "dehn" }, p.titel), h("span", { class: "marker " + m[0] }, m[1])),
-      h("div", { class: "zeile mini" }, p.vorschau && p.pruefung === "gruen" ? h("a", { class: "ki-quelle", href: p.vorschau, target: "_blank", rel: "noopener noreferrer" }, "Vorschau") : null,
-        h("a", { class: "ki-quelle", href: p.url, target: "_blank", rel: "noopener noreferrer" }, "Auf GitHub ansehen")),
-      h("div", { class: "aktionen-zeile" },
-        p.pruefung === "gruen" ? h("button", { class: "knopf klein gruen", type: "button", "data-k": "ki-uebernehmen-" + p.nr, disabled: g.laedt, onclick: () => kiGhAktion("uebernehmen", { nr: p.nr }, "Übernommen. Die Website wird gebaut und geprüft.") }, "Übernehmen") : null,
-        p.auftrag ? h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-nachbessern-" + p.nr, disabled: g.laedt, onclick: () => { g.nach = g.nach === p.nr ? null : p.nr; kiZeichneGh(); } }, "Nachbessern") : null,
-        h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-verwerfen-" + p.nr, disabled: g.laedt, onclick: () => kiGhAktion("verwerfen", { nr: p.nr }, "Verworfen") }, "Verwerfen")),
-      g.nach === p.nr ? h("form", { class: "stapel", style: "gap:8px", onsubmit: (ev) => { ev.preventDefault(); if (g.text.trim()) kiGhAktion("kommentar", { nr: p.auftrag, text: g.text.trim() }, "Die KI bessert nach"); } },
-        h("textarea", { class: "eingabe", rows: "2", "data-k": "ki-nachbessern-text", placeholder: "Was soll anders werden?", "aria-label": "Was soll anders werden?", oninput: (ev) => { g.text = ev.target.value; } }, g.text),
-        h("button", { class: "knopf klein", type: "submit", "data-k": "ki-nachbessern-los" }, "Senden")) : null));
-  }
-  return h("section", { class: "blatt stapel gh-box", id: "ki-gh", "data-k": "ki-gh" }, kopf, inhalt);
-}
-async function kiAnGitHub(knopfEl, n) {
-  knopfEl.disabled = true;
-  const titel = ((n.t.match(/###\s*Ziel\s*\n+([^\n]+)/) || [])[1] || "Auftrag aus der Werkstatt").replace(/\[\d+\]/g, "").trim().slice(0, 100);
-  try { const j = await kiRuf({ was: "auftrag", titel, text: n.t }); n.issue = { nr: j.nummer, url: j.url }; kiSichern(); toast("Auftrag #" + j.nummer + ": Die KI arbeitet daran"); render(); kiAenderungenLaden(); }
-  catch (e) { knopfEl.disabled = false; toast(e.meldung || "GitHub antwortet nicht"); }
-}
+// Ab 5.69 sendet die KI keine Aufträge mehr an GitHub und liest keinen Code (Fabian: „Wir wollten eigentlich nicht, dass die KI Code lesen kann und Aufträge auf GitHub sendet“).
 // Auftrag aus der Werkstatt in die Zwischenablage (für den Programmier-Agenten oder Claude)
 async function kiKopieren(knopfEl, text) {
   let ok = false;
@@ -436,8 +389,7 @@ function kiAntwort(n) {
     n.puterHinweis ? h("p", { class: "mini leise", "data-k": "puter-hinweis" }, n.puterHinweis) : null,
     offeneHinweise.length ? h("details", { class: "ki-hinweis" }, h("summary", null, "Hinweis des Prüfers"), h("p", null, offeneHinweise.join(" "))) : null,
     n.werk && /###\s*Ziel/.test(n.t) ? h("div", { class: "aktionen-zeile" }, h("button", { class: "knopf klein zweit", type: "button", "data-k": "ki-kopieren", onclick: (ev) => kiKopieren(ev.currentTarget, n.t) }, "Auftrag kopieren"),
-      n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen")
-        : S.ki.status && S.ki.status.github ? h("button", { class: "knopf klein", type: "button", "data-k": "ki-github", onclick: (ev) => kiAnGitHub(ev.currentTarget, n) }, "An GitHub senden") : null) : null,
+      n.issue ? h("a", { class: "knopf klein zweit", href: n.issue.url, target: "_blank", rel: "noopener noreferrer", "data-k": "ki-issue" }, "Auftrag #" + n.issue.nr + " öffnen") : null) : null,
     n.suche === "nicht möglich" ? h("p", { class: "mini leise" }, "Die Websuche war gerade nicht möglich. Antwort ohne Suche.") : null,
     stimmeKnoepfe(n), // Vorlesen und Audio (88-stimme.js)
     kiFehlerZeile(n), // Fehler melden (ab 5.59)
@@ -492,7 +444,6 @@ function kiZeichne(unten) {
 }
 function viewKi() {
   const st = S.ki.status || {}, modi = ["auto", ...(st.modi || [])].filter((m) => KI_MODI[m]), bereiche = kiBereiche();
-  const zeigGh = st.github && (kiLetzterBereich() === "website" || !!(S.ki.gh.liste && (S.ki.gh.liste.aenderungen || []).length));
   const kopf = h("section", { class: "stapel ki-kopf" },
     h("div", { class: "zeile", style: "flex-wrap:nowrap" }, h("h1", { class: "dehn" }, "KI-Chat"), h("span", { class: "marker" }, "Beta"),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
@@ -528,9 +479,8 @@ function viewKi() {
     onkeydown: (ev) => { if (ev.key === "Enter" && !ev.shiftKey && !ev.isComposing && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)) { ev.preventDefault(); kiSenden(); } } });
   feld.value = S.ki.entwurf;
   if (S.ki.entwurf) requestAnimationFrame(() => { feld.style.height = "auto"; feld.style.height = Math.min(feld.scrollHeight + 4, 150) + "px"; });
-  if (st.github && !S.ki.gh.liste && !S.ki.gh.laedt && !S.ki.gh.fehler) setTimeout(kiAenderungenLaden, 0);
   if (kiWahl() !== "gratis" && !window.puter && !S.puter.laden) puterHolen().then(() => renderWennRuhig(), () => {}); // vorladen: die Anmeldung muss später sofort gehen
-  return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null, zeigGh ? kiGhBox() : null,
+  return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null,
     h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : "") + (S.ki.laeuft ? " denkt" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
       stimmeKannHoeren() ? stimmeMikroKnopf() : null,

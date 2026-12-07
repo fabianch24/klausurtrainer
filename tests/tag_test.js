@@ -70,12 +70,16 @@ const DATEN = {
     // Stundenplan antippen öffnet die Folien der Vorlesung (ab 5.66)
     await p.click('[data-k="plan-sb1-v-' + morgen + '"]'); await p.waitForSelector('[data-k="plan-offen-dateien"] a');
     const nrSb1 = await p.evaluate((k) => window.__kt.S.tag.offen.nr, morgen);
-    ok(nrSb1 >= 1 && /Vorlesung \d+/.test(await p.textContent('[data-k="plan-offen"]')) && await p.locator('[data-k="plan-offen-dateien"] a').count() === 1 && /Testthema/.test(await p.textContent('[data-k="plan-offen-dateien"]'))
-      && anfragen.some((a) => a.was === 'suche' && a.q === String(nrSb1).padStart(2, '0') + '. Vorlesung') && /1YYoIkxgnJuKMVzBI5mytMH1g5Mud2VXy/.test(await p.getAttribute('[data-k="plan-offen-ordner"]', 'href')), 'Stundenplan: Vorlesung antippen zeigt ihre Folien aus Drive (nur das richtige Fach) und den Ordner');
+    ok(nrSb1 >= 1 && /Vorlesung \d+/.test(await p.textContent('[data-k="plan-offen"]')) && await p.locator('[data-k="plan-offen-dateien"] a').count() === 1 && (/Testthema/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && anfragen.some((a) => a.was === 'suche' && a.q === String(nrSb1).padStart(2, '0') + '. Vorlesung')
+        || /drive\.google\.com\/file\/d\//.test(await p.getAttribute('[data-k="plan-offen-dateien"] a', 'href')) && await p.evaluate(() => !window.__kt.S.tag.offen.laedt)) /* ab 5.69: Folien aus der App sofort */ && /1YYoIkxgnJuKMVzBI5mytMH1g5Mud2VXy/.test(await p.getAttribute('[data-k="plan-offen-ordner"]', 'href')), 'Stundenplan: Vorlesung antippen zeigt ihre Folien aus Drive (nur das richtige Fach) und den Ordner');
     await p.click('[data-k="plan-offen-zu"]'); ok(await p.locator('[data-k="plan-offen"]').count() === 0, 'Folien-Feld schließt');
     await p.click('[data-k="plan-raster-g1-ue-' + morgen + '"]').catch(() => {}); await p.waitForTimeout(300);
     if (await p.locator('[data-k="plan-offen-dateien"]').count()) ok(/01\. Übung – Aufgabenblatt[\s\S]*01\. Übung – Lösungsskizze/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && !/Fremd/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && anfragen.some((a) => a.was === 'suche' && a.q === '01. Übung'), 'Mathe-Übung antippen zeigt die Blätter ihrer Nummer aus dem Übungsordner');
     else ok(false, 'Mathe-Übung antippen zeigt die Übungsblätter');
+    // ab 5.69: zweites Öffnen zeigt das gemerkte Ergebnis sofort, ohne auf Drive zu warten
+    await p.evaluate(() => { window.__kt.S.tag.offen = null; window.__kt.render(); });
+    await p.click('[data-k="plan-raster-g1-ue-' + morgen + '"]').catch(() => {});
+    ok(await p.evaluate(() => { const o = window.__kt.S.tag.offen; return !!o && !o.laedt && o.treffer.length > 0; }) && !!(await p.locator('[data-k="plan-offen-dateien"] a').count()), 'Stundenplan: zweites Öffnen sofort aus dem Browser (5.69)');
     await p.evaluate(() => { window.__kt.S.tag.offen = null; window.__kt.render(); });
     // Abgaben
     ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-stundenplan"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');

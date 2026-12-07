@@ -174,25 +174,62 @@ function planEinheit(e, key, nr) { // passende Einheit im Lernpfad: Datum aus de
   for (const { p, m } of pm) for (const E of S.einheiten[m.id] || []) if (fertig(E) && E.nr === nr) return { p, m, E };
   return null;
 }
+// ab 5.69 (Fabian: „sucht sehr lange nach den Vorlesungen, kann man es beschleunigen? Ggf. die Folien automatisch auf die Seite hochladen“):
+// 1. Folien, die schon in der App stehen (wissen/folien.json → v.pdf der Vorlesung), erscheinen sofort ohne Drive-Suche.
+// 2. Sonst zeigt die App das letzte Suchergebnis aus dem Browser (kt-plansuche, 12 Stunden) sofort und fragt Drive im Hintergrund.
+// 3. Die Suchen nach früheren Nummern laufen gleichzeitig statt nacheinander. 4. Beim Öffnen von Mein Tag sucht die App die Folien von heute vorab.
+const PLAN_SUCHE_MS = 12 * 3600000;
+function planOrdnerPfad(e, ue) { return "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen"); }
+function planSucheRoh(q) { // eine Drive-Suche, gemerkt im Browser; gleiche laufende Suchen teilen sich die Antwort
+  const c = ls.get("kt-plansuche", {}), x = c[q];
+  S.tag.suchen = S.tag.suchen || {};
+  if (!S.tag.suchen[q]) S.tag.suchen[q] = brueckeRuf({ was: "suche", q }).then((j) => { const l = j.treffer || [], c2 = ls.get("kt-plansuche", {});
+    for (const k of Object.keys(c2)) if (jetzt() - c2[k].t > PLAN_SUCHE_MS) delete c2[k];
+    c2[q] = { t: jetzt(), l }; ls.set("kt-plansuche", c2); return l; }).finally(() => { delete S.tag.suchen[q]; });
+  return { gemerkt: x && jetzt() - x.t < PLAN_SUCHE_MS ? x.l : null, frisch: S.tag.suchen[q] };
+}
+function planFilter(l, ordner, n) {
+  return (l || []).filter((t) => t && t.url && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && new RegExp("^0?" + n + "\\.").test(t.name))
+    .sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true }));
+}
+function planNummern(ue, nr) { // gesuchte Nummern in Reihenfolge: die eigene, dann frühere (Übung: das letzte Blatt, Vorlesung: bis zu drei zurück)
+  const l = [nr]; for (let k = nr - 1; k >= Math.max(1, nr - (ue ? 1 : 3)); k--) l.push(k); return l;
+}
+function planWaehlen(o, listen) { // erste Nummer mit Treffern
+  const nums = planNummern(o.ue, o.nr);
+  for (let i = 0; i < nums.length; i++) if (listen[i] && listen[i].length) { o.treffer = listen[i]; o.vorher = i ? nums[i] : null; return true; }
+  o.treffer = []; o.vorher = null; return false;
+}
+function planAusApp(e, key, nr) { // Folien aus den App-Daten (nur Vorlesungen, die schon im Lernpfad stehen; Zuordnung über das Datum wie planEinheit)
+  const vl = planEinheit(e, key, nr), pdf = vl && vl.E.v && vl.E.v.pdf;
+  return (pdf || []).map((d) => ({ name: d.name, url: "https://drive.google.com/file/d/" + encodeURIComponent(d.id) + "/view" }));
+}
 async function planOeffnen(e, key) {
   if (planOffenIst(e, key)) { S.tag.offen = null; return render(); }
   const ue = planUebung(e), nr = planNummer(e, key), o = { id: e.id, key, e, nr, ue, laedt: true, treffer: [] };
-  S.tag.offen = o; render();
+  S.tag.offen = o;
+  const ordner = planOrdnerPfad(e, ue), nums = planNummern(ue, nr), app = ue ? [] : planAusApp(e, key, nr);
+  if (app.length) { o.treffer = app; o.laedt = false; }
+  const suchen = nums.map((n) => planSucheRoh(String(n).padStart(2, "0") + ". " + (ue ? "Übung" : "Vorlesung")));
+  if (o.laedt && suchen.every((x) => x.gemerkt)) { planWaehlen(o, suchen.map((x, i) => planFilter(x.gemerkt, ordner, nums[i]))); o.laedt = false; o.frischt = true; }
+  render();
   setTimeout(() => { const el = $app.querySelector('[data-k="plan-offen"]'); if (el && el.scrollIntoView) el.scrollIntoView({ behavior: BEWEGT ? "smooth" : "auto", block: "nearest" }); }, 30);
-  const ordner = "Studium › " + e.fach + " › " + (ue ? "Übungen" : "Vorlesungen");
+  if (app.length) return; // schon da, keine Suche nötig
   try {
     // ab 5.67 auch Unterordner „Vorlesung NN“ und „Übung NN“; ab 5.67.1 zählen Übungen wie Vorlesungen ihre Termine (Übung 07 = 01.12.),
-    // gesucht wird „NN. Übung“ (die Suche liefert höchstens 20 Treffer, „Übung“ allein reichte nicht mehr), vor dem Termin das letzte Blatt
-    const suchen = async (n) => ((await brueckeRuf({ was: "suche", q: String(n).padStart(2, "0") + ". " + (ue ? "Übung" : "Vorlesung") })).treffer || [])
-      .filter((t) => t && t.url && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && new RegExp("^0?" + n + "\\.").test(t.name))
-      .sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true }));
-    o.treffer = await suchen(nr);
-    if (ue && !o.treffer.length && nr > 1) { o.treffer = await suchen(nr - 1); if (o.treffer.length) o.vorher = nr - 1; }
-    // ab 5.68 (Fabian: „wieso gibt es in Sprachwissenschaft nicht die neunte Vorlesung?“): Die Foliensätze zählen nicht immer wie die Termine.
-    // Fällt ein Termin aus oder reicht ein Foliensatz für zwei Termine, heißen die Folien von Termin 9 „08. Vorlesung“. Dann die neueste frühere Nummer.
-    if (!ue && !o.treffer.length && nr > 1) for (let k = nr - 1; k >= Math.max(1, nr - 3) && !o.treffer.length; k--) { o.treffer = await suchen(k); if (o.treffer.length) o.vorher = k; }
-  } catch (err) { o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
-  o.laedt = false; if (S.tag.offen === o) render();
+    // gesucht wird „NN. Übung“ (die Suche liefert höchstens 20 Treffer), vor dem Termin das letzte Blatt. Ab 5.68: Die Foliensätze zählen nicht immer
+    // wie die Termine (Termin ausgefallen oder ein Foliensatz für zwei Termine), dann die neueste frühere Nummer.
+    const listen = await Promise.all(suchen.map((x, i) => x.frisch.then((l) => planFilter(l, ordner, nums[i]))));
+    planWaehlen(o, listen);
+  } catch (err) { if (o.laedt) o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
+  o.laedt = false; o.frischt = false; if (S.tag.offen === o) render();
+}
+// Vorab suchen (ab 5.69): die Veranstaltungen von heute, damit das Antippen sofort Ergebnisse zeigt. Höchstens alle 30 Minuten.
+function planVorab() {
+  const p = planDaten(), heute = lokalerTag(jetzt()); if (!p || !p.eintraege || jetzt() - (S.tag.vorabT || 0) < 1800000) return;
+  S.tag.vorabT = jetzt();
+  for (const e of p.eintraege) if ((e.termine || []).includes(heute)) { const ue = planUebung(e), nr = planNummer(e, heute); if (!nr || (!ue && planAusApp(e, heute, nr).length)) continue;
+    for (const n of planNummern(ue, nr)) planSucheRoh(String(n).padStart(2, "0") + ". " + (ue ? "Übung" : "Vorlesung")).frisch.catch(() => {}); }
 }
 function planOffenTeil() {
   const o = S.tag.offen; if (!o) return null;
@@ -203,6 +240,7 @@ function planOffenTeil() {
         h("span", { class: "mini leise" }, tagName(o.key) + " · " + e.von + "–" + e.bis)),
       knopf("Schließen", () => { S.tag.offen = null; render(); }, "plan-offen-zu", "klein zweit")),
     o.laedt ? h("p", { class: "klein leise" }, "Sucht in Drive …")
+      : o.frischt && !o.treffer.length ? h("p", { class: "klein leise" }, "Schaut in Drive nach, ob es schon Neues gibt …")
       : o.fehler ? h("p", { class: "fehler klein" }, o.fehler)
       : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
           h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? (o.vorher ? "Letztes Blatt (Übung " + o.vorher + "), das neue ist noch nicht da" : "Übung " + o.nr + " in Drive") : o.vorher ? "Neueste Folien (Nummer " + o.vorher + "). Die Foliensätze zählen anders als die Termine." : "Folien in Drive"))))
@@ -213,6 +251,7 @@ function planOffenTeil() {
 }
 function stundenplanTeil() {
   const roh = S.tag.daten && S.tag.daten.stundenplan, p = planDaten(), heute = lokalerTag(jetzt());
+  if (p && !S.tag.planEdit) setTimeout(() => { try { planVorab(); } catch (e) { /* nur Vorarbeit */ } }, 0);
   const naechste = planNaechste(1)[0], frei = p && (p.frei || []).find((f) => heute >= f.von && heute <= f.bis);
   const inhalt = S.tag.planEdit ? planEditor()
     : teilFehler(roh) ? h("p", { class: "fehler klein" }, "Stundenplan nicht lesbar.")
