@@ -71,8 +71,8 @@ const datumText = (k) => new Date(k + "T12:00:00Z").toLocaleDateString("de-DE", 
 async function moodleDateien(K, auslassen) {
   const { env, holen } = K;
   const r = await holen(MOODLE + "/login/token.php", { method: "POST", body: new URLSearchParams({ username: env.OLAT_BENUTZER, password: env.OLAT_PASSWORT, service: "moodle_mobile_app" }).toString(), headers: { "content-type": "application/x-www-form-urlencoded" }, redirect: "error", signal: AbortSignal.timeout(60000) });
-  const token = (await r.json().catch(() => ({}))).token;
-  if (!/^[0-9a-f]{32}$/i.test(token || "")) throw new Error("kein Moodle-Zugang (HTTP " + r.status + ")");
+  const antwort = await r.json().catch(() => ({})), token = antwort.token;
+  if (!/^[0-9a-f]{32}$/i.test(token || "")) throw new Error("kein Moodle-Zugang (HTTP " + r.status + ", " + String(antwort.errorcode || antwort.error || "ohne Grund").slice(0, 120) + ")");
   const ruf = async (fn, args = {}) => {
     const b = new URLSearchParams({ wstoken: token, wsfunction: fn, moodlewsrestformat: "json", ...args });
     const j = await (await holen(MOODLE + "/webservice/rest/server.php", { method: "POST", body: b.toString(), headers: { "content-type": "application/x-www-form-urlencoded" }, signal: AbortSignal.timeout(60000) })).json();
