@@ -188,12 +188,15 @@ async function planOeffnen(e, key) {
       .sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true }));
     o.treffer = await suchen(nr);
     if (ue && !o.treffer.length && nr > 1) { o.treffer = await suchen(nr - 1); if (o.treffer.length) o.vorher = nr - 1; }
+    // ab 5.68 (Fabian: „wieso gibt es in Sprachwissenschaft nicht die neunte Vorlesung?“): Die Foliensätze zählen nicht immer wie die Termine.
+    // Fällt ein Termin aus oder reicht ein Foliensatz für zwei Termine, heißen die Folien von Termin 9 „08. Vorlesung“. Dann die neueste frühere Nummer.
+    if (!ue && !o.treffer.length && nr > 1) for (let k = nr - 1; k >= Math.max(1, nr - 3) && !o.treffer.length; k--) { o.treffer = await suchen(k); if (o.treffer.length) o.vorher = k; }
   } catch (err) { o.fehler = (err && err.meldung) || "Drive gerade nicht erreichbar."; }
   o.laedt = false; if (S.tag.offen === o) render();
 }
 function planOffenTeil() {
   const o = S.tag.offen; if (!o) return null;
-  const e = o.e, kommt = planMs(o.key, e.bis) > jetzt(), ord = (PLAN_ORDNER[e.fach] || {})[o.ue ? "u" : "v"], vl = planEinheit(e, o.key, o.nr);
+  const e = o.e, kommt = planMs(o.key, e.bis) > jetzt(), ord = (PLAN_ORDNER[e.fach] || {})[o.ue ? "u" : "v"], vl = planEinheit(e, o.key, o.vorher || o.nr);
   return h("div", { class: "plan-offen stapel" + fachFarbe(e.fach), "data-k": "plan-offen", role: "region", "aria-label": "Unterlagen zu " + (e.kurz || e.titel) },
     h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "tag-punkt", style: "background:var(--fach)" }),
       h("span", { class: "dehn stapel", style: "gap:0" }, h("span", { class: "fett" }, umbrechbar(e.kurz || e.titel) + (o.nr ? " · " + (o.ue ? (e.art || "Übung") : "Vorlesung") + " " + o.nr : "")),
@@ -202,7 +205,7 @@ function planOffenTeil() {
     o.laedt ? h("p", { class: "klein leise" }, "Sucht in Drive …")
       : o.fehler ? h("p", { class: "fehler klein" }, o.fehler)
       : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
-          h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? (o.vorher ? "Letztes Blatt (Übung " + o.vorher + "), das neue ist noch nicht da" : "Übung " + o.nr + " in Drive") : "Folien in Drive"))))
+          h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? (o.vorher ? "Letztes Blatt (Übung " + o.vorher + "), das neue ist noch nicht da" : "Übung " + o.nr + " in Drive") : o.vorher ? "Neueste Folien (Nummer " + o.vorher + "). Die Foliensätze zählen anders als die Termine." : "Folien in Drive"))))
       : h("p", { class: "klein leise", "data-k": "plan-offen-leer" }, o.ue ? "Noch keine Übungsblätter in Drive." : kommt ? "Die Folien kommen zur Vorlesung. Die App schaut kurz nach Beginn und nach dem Ende nach." : "Die Folien zu Vorlesung " + o.nr + " sind noch nicht in Drive. Moodle und OLAT werden zu den Vorlesungszeiten und morgens und abends abgefragt."),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
       vl ? knopf(vl.E.v && vl.E.v.recap ? "Zusammenfassung lesen" : "Im Lernpfad üben", () => vorlesungOeffnen(vl), "plan-offen-lernpfad", "klein") : null,
