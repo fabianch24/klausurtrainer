@@ -1,0 +1,628 @@
+{
+ "quelle": "0d1035e8794398e1",
+ "art": 2,
+ "folien": 67,
+ "erstellt": "2026-12-07",
+ "modell": "cloudflare/gpt-oss-120b",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Grundlagen der Arithmetik & Diagnose: Schriftliches Rechnen",
+   "punkte": [
+    "Vorlesung 09 von Prof'in Dr. Anna-Marietha Vogler am 7. Dezember 2026."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Supergrobi gegen Sorgen",
+   "punkte": [
+    "Anonyme Möglichkeit, Sorgen bezüglich des Moduls G1 mitzuteilen."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Überblick über Veranstaltungsinhalte im WiSe 2026/27",
+   "punkte": [
+    "Übersicht über die Vorlesungsthemen von V01 bis V15 sowie den Klausurtermin am 22.02.2027."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 5,
+   "titel": "Überblick",
+   "punkte": [
+    "Themen: Rückblick halbschriftliches Rechnen, **Algorithmus**, schriftliche Verfahren (Addition, Subtraktion, Multiplikation, Division)."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Rückblick: Warum halbschriftliches Rechnen so wichtig ist",
+   "punkte": [
+    "Rechnen mit Zahlen statt Ziffern, Nutzung und Verständnis von Rechengesetzen (z. B. **Distributivgesetz**).",
+    "Stärkt Zahl- und Stellenwertverständnis sowie Größenvorstellungen.",
+    "Fördert **flexibles Rechnen** und prozessbezogene Kompetenzen (**Darstellen**, **Kommunizieren**, **Argumentieren**).",
+    "Dient als verständnisbasierte Grundlage für schriftliche Verfahren und zur Ergebniskontrolle durch Überschlagen."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Rückblick: Studie von Selter (2000) – Erfolgsquoten",
+   "punkte": [
+    "Erfolgsquoten bei Kl. 3: Schriftlich am erfolgreichsten (Addition 89 %, Subtraktion 71 %).",
+    "Studienumfang: ca. 300 Kinder in Kl. 3 mit frei wählbarer Rechenmethode bei dreistelligen Aufgaben.",
+    "Beobachtete Strategien: Vor allem stellen- und schrittweises Rechnen, **Ableiten** wird kaum genutzt."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Rückblick: Studie von Selter (2000) – Wahl der Rechenmethode",
+   "punkte": [
+    "Nach Einführung schriftlicher Verfahren wählt die Mehrheit auch bei leichten Aufgaben (701 − 698) das schriftliche Rechnen (61,9 % in Kl. 3).",
+    "Keines von 27 interviewten Kindern nutzte das **Ergänzen** im Februar.",
+    "Konsequenz: Schriftliche Verfahren verständnisbasiert einführen und halbschriftliche Strategien wachhalten."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf die fundamentale Idee des Algorithmus."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Halbschriftliche Strategien und schriftliche Rechenverfahren",
+   "punkte": [
+    "Halbschriftlich: geschicktes, flexibles Rechnen ohne Standardverfahren.",
+    "Schriftlich: Rechnen nach vorgegebenem Verfahren (**Standardverfahren**) ohne Flexibilität, führt bei korrekter Anwendung sicher zur Lösung.",
+    "Schriftliche Verfahren veranschaulichen die fundamentale Idee des **Algorithmus**."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Fundamentale Ideen der Mathematik",
+   "punkte": [
+    "Fundamentale Ideen haben starken Wirklichkeitsbezug, hohe Beziehungsdichte und begleiten spätere Schuljahre.",
+    "Beispiele im Mathematikunterricht: **Stellenwertdarstellung**, **Teil-Ganzes-Relation**, **Symmetrie**, **Messung**, **Näherung**, **Funktion**, **Algorithmus**."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Fundamentale Ideen des Algorithmus",
+   "punkte": [
+    "**Algorithmen** sind geordnete Folgen von endlichen, klaren Regeln vom Gegebenen zum Gesuchten für maximale Sicherheit und Effizienz.",
+    "Alltagsbeispiele: Telefonieren, Möbelaufbau nach Anleitung.",
+    "Zentrales Element der Informationsverarbeitung."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf schriftliche Rechenverfahren allgemein."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Schriftliche Rechenverfahren",
+   "punkte": [
+    "Ziel: Effizienz und sicheres Erzielen eines korrekten Ergebnisses.",
+    "Rechnen erfolgt mit Ziffern und Stellenwerten, Zahlen werden nicht mehr als Ganzes aufgefasst.",
+    "Rechnungen sind rein symbolische Manipulationen; Fehler im **Algorithmus** müssen vermieden werden."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Vorteile schriftlicher Rechenverfahren",
+   "punkte": [
+    "Hohe Rechensicherheit durch schematische Abläufe und Entlastung des Arbeitsgedächtnisses.",
+    "Schnelles Rechnen beliebig großer Zahlen; Kenntnisse des kleinen **1plus1** und **1mal1** reichen aus.",
+    "International standardisiert und fördert Einsichten in das **dezimale Stellenwertsystem**."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Nachteile schriftlicher Rechenverfahren",
+   "punkte": [
+    "Gefahr von mechanischem Ziffernmanipulieren ohne inhaltliches Denken und Verständnis.",
+    "Fehler in der Größenordnung werden oft nicht bemerkt und Ergebnisse blind akzeptiert.",
+    "Zu frühe Automatisierung verdrängt halbschriftliche Strategien und führt zu Regelverwechslungen."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Konsequenzen",
+   "punkte": [
+    "Lösungswege erst selbstständig erarbeiten und schrittweise zu **Normalverfahren** weiterentwickeln (**fortschreitende Schematisierung**).",
+    "Normalverfahren stehen am Ende des Lernprozesses.",
+    "Umfassendes Verständnis durch Reflexion, verständnisbasierte Prüfung und bewusste Methodenwahl fördern."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Voraussetzungen",
+   "punkte": [
+    "Voraussetzungen vor Einführung: Kenntnis des kleinen **1plus1**, Verständnis des **Bündelungsprinzips** und der **Stellenwertschreibweise**."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf Rechenverfahren der schriftlichen Addition."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Zugangswege zur schriftlichen Addition: Rechengeld",
+   "punkte": [
+    "Weg 1: Sachsituation mit Rechengeld (10x 1 € in 10 € tauschen als Motivation des **Übertrags**).",
+    "Beginn bei den Einern explizit thematisieren.",
+    "Übergang von der **Stellenwerttafel** zur symbolischen Ebene."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Zugangswege zur schriftlichen Addition: Stellenweise Rechnen",
+   "punkte": [
+    "Weg 2: Rückgriff auf **stellenweises Rechnen** des halbschriftlichen Rechnens.",
+    "Verwendung der Stellenwerttafel reduziert Aufschreibaufwand.",
+    "Erklärung des Übertrags durch Zerlegung von z. B. 15 in 1 Zehner und 5 Einer."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 23,
+   "titel": "Zugangswege zur schriftlichen Addition: Zehnerblöcke",
+   "punkte": [
+    "Weg 3: Nutzung von **Dienesmaterial** (Einerwürfel, Zehnerstangen, Hunderterplatten, Tausenderwürfel).",
+    "Zusammenhang zwischen 10 Einern und 1 Zehner direkt visualisierbar.",
+    "Vorteil gegenüber Rechengeld: Exakte mathematische Struktur."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Algorithmus der schriftlichen Addition",
+   "punkte": [
+    "Eindeutiges Verfahren: Stellengerechtes Untereinanderschreiben der Summanden.",
+    "Start bei den Einern, untereinanderstehende Ziffern addieren.",
+    "Bei Überschreitung von 9: **Übertragszahl** in die nächste linke Spalte notieren und mitaddieren."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Sprechweisen der schriftlichen Addition",
+   "punkte": [
+    "Ausführliche Sprechweise: Benennung der Stellenwerte (z. B. „6 Einer plus 7 Einer... Schreibe 3, übertrage 1“).",
+    "Verkürzte Sprechweise: Nur Ziffern nennen (z. B. „6 plus 7 gleich 13. Schreibe 3, übertrage 1“)."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Typische Fehler bei der schriftlichen Addition",
+   "punkte": [
+    "Übertragsfehler: Übertrag vergessen, an falsche Stelle geschrieben oder zu viel addiert.",
+    "Ziffernanzahl: Kein Übertrag in leere Stellen oder nicht stellengerechte Notation.",
+    "Besondere Ziffern: Probleme/Irritationen bei Überträgen zur Null, zur 9 oder mit Null als Ergebnis."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Maßnahmen gegen Übertragsfehler",
+   "punkte": [
+    "Vorab **Überschlag** und Schätzen zur Ergebniskontrolle nutzen.",
+    "Rückgriff auf Anschauungsmaterial und Stellenwerttafel zur Klärung der Übertragsbedeutung.",
+    "Konsequente Notation der Übertragungsziffer in einer freien Kästchenzeile über dem Summenstrich."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Überblick",
+   "punkte": [
+    "Fokus auf Rechenverfahren der schriftlichen Subtraktion."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Algorithmen der schriftlichen Subtraktion – Abziehen oder Ergänzen?",
+   "punkte": [
+    "Unterschiedliche Verfahren bei Sprechweise und Übertragsbehandlung.",
+    "**Abziehen** (Wegnehmen): Minussprechweise (z. B. „4 minus 1 gleich 3“).",
+    "**Ergänzen** (Hinzufügen): Plussprechweise (z. B. „1 plus wie viel gleich 4“ bzw. „von 1 bis 4 fehlen 3“)."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Algorithmen der schriftlichen Subtraktion – Abziehen oder Ergänzen?",
+   "punkte": [
+    "Argumente für Abziehen: Keine Verwechslung mit Addition, Passung von Sprech- und Schreibweise, klarer Bezug zum Wegnehmen.",
+    "Argumente für Ergänzen: Nur **1plus1** nötig, Vorwärtszählen ist einfacher, Alltagspraxis (Wechselgeld), leichter bei mehreren Subtrahenden."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Subtraktionsverfahren: Entbündeln, Erweitern, Auffüllen",
+   "punkte": [
+    "Nach der Entscheidung für das Abziehen oder Ergänzen gibt es mindestens 3 völlig verschiedene Wege mit Überträgen umzugehen:",
+    "Entbündeln",
+    "Erweitern",
+    "Auffüllen"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Subtraktionsverfahren: Entbündeln",
+   "punkte": [
+    "Entbündeln 6 € wegnehmen geht nicht!",
+    "Bei der oberen Zahl wird 1 Zehner in 10 Einer gewechselt",
+    "(Padberg & Benz, 2011, S. 241)",
+    "Ist in einer Spalte der Subtrahend größer als der Minuend, wird der Minuend durch Entbündelung verändert; die Veränderung wird meist über dem Minuenden notiert."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Subtraktionsverfahren: Entbündeln – Beispiel 241‑126",
+   "punkte": [
+    "Ikonische bzw. enaktive Durchführung der Subtraktion 241‑126 durch Entbündeln (Abziehen)",
+    "Ergebnis: 1 Hunderter, 1 Zehner, 5 Einer → 115"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Subtraktionsverfahren: Entbündeln – Übung",
+   "punkte": [
+    "Entbündeln 243‑145 – Probieren Sie das Verfahren jeweils aus – ikonisch und in der symbolischen Schreibweise (untereinander)! Was erzeugt Schwierigkeiten?",
+    "2003‑9",
+    "312‑9‑15"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Subtraktionsverfahren: Entbündeln – Besonderheiten",
+   "punkte": [
+    "Entbündeln – Zweimaliges Entbündeln notwendig bei 243‑145",
+    "Zwischennullen können bei 2003‑9 Probleme erzeugen",
+    "Subtraktion bei 312‑9‑15 mehreren Subtrahenden ist schwierig"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Subtraktionsverfahren: Entbündeln – Vor‑ und Nachteile",
+   "punkte": [
+    "Vorteile: leicht verständlich, nur eine Kernidee nötig, enaktiv und ikonisch gut zu veranschaulichen, kann von Kindern selbstständig entdeckt werden",
+    "Nachteile: Aufgaben mit mehreren Subtrahenden erfordern mehrere Entbündelungen, Zwischennullen relativ kompliziert & fehleranfällig, häufige Tricks nötig"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Subtraktionsverfahren: Erweitern",
+   "punkte": [
+    "Erweitern – gleichsinniges Verändern von Minuenden und Subtrahend",
+    "Mathematisches Gesetz: Konstanz der Differenz – gleiche Zahl zu beiden addieren bzw. subtrahieren lässt die Differenz unverändert",
+    "Die Änderung wird am Subtrahenden und Minuenden notiert (Padberg & Benz, 2011, S. 245)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Subtraktionsverfahren: Erweitern – Ikonische Darstellung",
+   "punkte": [
+    "Ikonische Darstellung: Minuend und Subtrahend als Plättchenmengen in der Stellenwerttafel",
+    "Subtrahend ist die abzuziehende Menge (Minus‑Plättchen) – nicht gut mit Kardinalzahlinterpretation verträglich",
+    "Schritte: 1. Darstellung von Minuend und Subtrahend, 2. Minuenden erweitern, 3. Weiter mit Stellenwerten rechnen"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Subtraktionsverfahren: Erweitern – Übung",
+   "punkte": [
+    "Erweitern 243‑145 – Probieren Sie das Verfahren aus – ikonisch und in der symbolischen Schreibweise untereinander. Welche Schwierigkeiten können auftreten?"
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Subtraktionsverfahren: Erweitern – Hinweis",
+   "punkte": [
+    "Verständnis des Verfahrens fällt vielen Kindern (und Erwachsenen) schwer; sie können es ausführen, aber das genaue „Warum“ fehlt, Fehler können leichter entstehen."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Subtraktionsverfahren: Erweitern – Vor‑ und Nachteile",
+   "punkte": [
+    "Vorteile: gut enaktiv und ikonisch zu veranschaulichen; Aufgaben mit Nullen im Minuenden bilden keinen Sonderfall; Aufgaben mit mehreren Subtrahenden lassen sich ohne Probleme lösen; leicht vorzubereiten durch halbschriftliches Rechnen",
+    "Nachteile: wirkliches Verständnis oft schwer, Ableitung basiert auf zwei „Tricks“, Kurzformschreibweise kann zu gedankenloser Mechanisierung führen, Vorbereitung ist aufwändig"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Subtraktionsverfahren: Auffüllen",
+   "punkte": [
+    "Auffüllen – Ausgangspunkt Subtrahend; es wird eine durch Rechnung zu bestimmende Zahl hinzugefügt, um den Minuenden als Zielbetrag zu erreichen; wichtig: lässt sich nur mit dem Ergänzen kombinieren",
+    "Schulbuchbeispiel (Padberg & Benz, 2011, S. 249): Zählermodell ergänzt Stellenweise, bis das Drehrad die richtige Ziffer anzeigt; Zwischenschritte werden notiert und addiert"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Subtraktionsverfahren: Auffüllen – Beispiel",
+   "punkte": [
+    "Beispiel: 9 + 8 = 17, schreibe 8, übertrage 1; 4 + 2 = 6, schreibe 2; 4 + 1 = 5, schreibe 1. Die Zahlen selbst werden bei dieser Variante nicht verändert."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Subtraktionsverfahren: Auffüllen – Ikonische Darstellung",
+   "punkte": [
+    "Ikonische Darstellung: Subtrahend & Minuend als Plättchenmengen, Minuend ist Zielperspektive; Vorgehen: Auffüllen zum nächsthöheren Stellenwert, Umbündeln, Weiterauffüllen bis Zielzahl",
+    "Beispielrechnung führt zu Ergebnis 115, insgesamt 5 Einer ergänzt"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Subtraktionsverfahren: Auffüllen – Zahlenstrahl",
+   "punkte": [
+    "Auffüllen mit Ergänzen lässt sich gut am Zahlenstrahl darstellen, Zehnerübertrag wird nicht deutlich",
+    "Problematik der enaktiven Plättchen‑Darstellung: Ergebnis nach der Handlung nicht ablesbar, da nur der Minuend dargestellt wird"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Subtraktionsverfahren: Auffüllen – Übung",
+   "punkte": [
+    "Auffüllen 243‑145 – Probieren Sie das Verfahren aus – ikonisch und in der symbolischen Schreibweise untereinander. Welche Schwierigkeiten können auftreten?"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Subtraktionsverfahren: Auffüllen – Herausforderungen",
+   "punkte": [
+    "Ein inhaltliches Verständnis der Auffülltechnik (Auffüllen zum nächsthöheren Stellenwert, Umbündeln, Weiterauffüllen bis zur Zielzahl) ist herausfordernd",
+    "Beim Einsatz von Material ist das Ergebnis der Aufgabe nicht ablesbar, nachdem alle Handlungen durchgeführt wurden",
+    "Die Sprechweise kann problematisch sein und lässt den Auffüllvorgang nicht mehr sichtbar werden",
+    "Das Ergänzungsverfahren liegt vielen Sachaufgaben nicht nahe"
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Subtraktionsverfahren: Auffüllen – Vor‑ und Nachteile",
+   "punkte": [
+    "Vorteile: schrittweises Auffüllen vom Subtrahenden zum Minuenden ist naheliegend, gut vorbereitet durch halbschriftliches Rechnen, Minuend und Subtrahend bleiben unverändert",
+    "Nachteile: inhaltliches Verständnis der Technik herausfordernd, Ergebnis nach Material nicht ablesbar, Sprechweise problematisch, Aufgaben mit Zwischennullen besonders leicht, Ergänzungsverfahren liegt vielen Sachaufgaben nicht nahe"
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Mögliche Zugänge schriftliche Subtraktion – Übersicht",
+   "punkte": [
+    "Umgang mit dem Übertrag: Entbündeln, Erweitern, Auffüllen",
+    "Abziehen (Minus‑Sprechweise)",
+    "Ergänzen (Plus‑Sprechweise)"
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Sprechweisen der schriftlichen Subtraktion im Vergleich",
+   "punkte": [
+    "Beispiel 243 − 145 = 98 – gleiche Schreibweise, unterschiedliche Sprechweisen",
+    "Entbündeln + Abziehen (Minus‑Sprechweise): z. B. „13 minus 5 gleich 8, schreibe 8 …“",
+    "Entbündeln + Ergänzen (Plus‑Sprechweise): z. B. „5 plus 8 gleich 13, schreibe 8 …“",
+    "Erweitern + Abziehen (Minus‑Sprechweise) und Erweitern + Ergänzen bzw. Auffüllen + Ergänzen (Plus‑Sprechweise) – unterschiedliche Wortlaute und Übertragungsregeln"
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Überblick",
+   "punkte": [
+    "Rückblick: Warum halbschriftliches Rechnen so wichtig ist",
+    "Die fundamentale Idee des Algorithmus",
+    "Schriftliche Rechenverfahren allgemein",
+    "Rechenverfahren der schriftlichen: Addition, Subtraktion, Multiplikation, Division"
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Einführung Multiplikation: Aktiv‑entdeckendes Lernen & Fortschreitende Schematis",
+   "punkte": [
+    "Zentral für ein konstruktivistisches Lernverständnis: Lernwege von den Kindern ausgehend zu denken und zu strukturieren",
+    "Reines Erklären und Vormachen durch die Lehrkraft führt ggf. nur zu unverstanden abgespulten Prozeduren → hohe Fehleranfälligkeit",
+    "Grundlage: didaktische Prinzipien des Mathematiklernens – Aktiv‑entdeckendes Lernen & Fortschreitende Schematisierung (Selter, 2017; Krauthausen, 2018)"
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Didaktische Prinzipien nach PIKAS",
+   "punkte": [
+    "Aktives Lernen: selbsttätiges, eigenverantwortliches Lernen, eigene Vorgehensweisen reflektieren, Austausch und Kommunikation",
+    "Schematisierung/Mathematisierung: vielfältige Arbeitsmittel, effiziente Strategien entwickeln, Lernziele individuell",
+    "Kultur der eigenen Lernwege: Ich‑Du‑Wir, Diskussion, gemeinsame Weiterentwicklung"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Prinzip der fortschreitenden Schematisierung/Mathematisierung",
+   "punkte": [
+    "Beschreibt den Weg von individuellen Lösungswegen der Kinder hin zu Standardverfahren durch zunehmendes Schematisieren, Verkürzen und Verinnerlichen",
+    "Beispiel: Einführung der schriftlichen Multiplikation"
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Prinzip des aktiv‑entdeckenden Lernens",
+   "punkte": [
+    "Nach Heinrich Winter: herausfordernde Aufgaben & Eigenaktivität in allen Phasen des Mathematikunterrichts",
+    "Vier Phasen: 1. Herausfordernde Situation anbieten, 2. Eigenständige Lösungsentwicklung, 3. Vorstellung & Sammlung der Ergebnisse, 4. Bündeln, Zusammenfassen, Reflektieren"
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Fortschreitende Schematisierung zur schriftlichen Multiplikation",
+   "punkte": [
+    "Im Unterschied zur schriftlichen Addition lässt sich das Verfahren nicht direkt aus halbschriftlichen Strategien ableiten; über wiederholte Addition kann es gelöst werden",
+    "Durch Addition der Teilergebnisse entsteht das Gesamtprodukt, ggf. abgekürzte Schreibweise"
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Fortschreitende Schematisierung zur schriftlichen Multiplikation – Überträge",
+   "punkte": [
+    "Überträge im Kopf merken, z. B. mit den Fingern",
+    "Einführung Normalverfahren: 1. Multiplikation mit einstelligem Multiplikator – Notation, Zwischenergebnisse, Merken von Überträgen (z. B. 6 × 8, 6 × 7, 6 × 3)",
+    "2. Multiplikation mit Vielfachen von 10 – Anwendung des Assoziativgesetzes (378 · 6 · 10)"
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Fortschreitende Schematisierung zur schriftlichen Multiplikation – Distributivge",
+   "punkte": [
+    "Multiplikation mit mehrstelligen Multiplikatoren: Anwendung des Distributivgesetzes (378 · 63 = 378 · 60 + 378 · 3)"
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Fortschreitende Schematisierung zur schriftlichen Multiplikation – Kurzschreibwe",
+   "punkte": [
+    "Notation: Weglassen der Null(en) am Ende der Zwischenergebnisse, stellengerechte Position beibehalten (Padberg & Benz, 2021, S. 288)"
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Überblick",
+   "punkte": [
+    "Rückblick: Warum halbschriftliches Rechnen so wichtig ist",
+    "Die fundamentale Idee des Algorithmus",
+    "Schriftliche Rechenverfahren allgemein",
+    "Rechenverfahren der schriftlichen: Addition, Subtraktion, Multiplikation, Division"
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Einführung der schriftlichen Division",
+   "punkte": [
+    "738 : 3 = …",
+    "**schriftliche Division** unter Rückgriff auf das wiederholte Subtrahieren",
+    "(1) Arbeit mit konkretem Material",
+    "(2) Sukzessive Verteilung ohne Material (**Padberg & Benz, 2021**, S. 305)"
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Verteilung größerer Portionen",
+   "punkte": [
+    "**schriftliche Division** unter Rückgriff auf das wiederholte Subtrahieren",
+    "(3) Verteilung größerer Portionen",
+    "Beispiel: 10 € pro Kind → 50 €, 30 €, 1 € pro Kind"
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Verteilung größtmöglicher Portionen & Normalverfahren",
+   "punkte": [
+    "**schriftliche Division** unter Rückgriff auf das wiederholte Subtrahieren",
+    "(4) Verteilung der jeweils größtmöglichen Portion je Runde",
+    "(5) Einführung des **Normalverfahrens** – Fortführung mit mehrstelligen Divisoren",
+    "Beispiel: 80 € je Kind, dann 1 € je Kind"
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Übergang zum Normalverfahren",
+   "punkte": [
+    "**schriftliche Division** unter Rückgriff auf das wiederholte Subtrahieren – schriftlich, halbschriftlich oder im Kopf?",
+    "(5) Einführung des **Normalverfahrens**",
+    "→ Übergang zum **Normalverfahren**",
+    "(**Padberg & Benz, 2021**, S. 320)"
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Grundvorstellungen: Verteilen und Aufteilen",
+   "punkte": [
+    "Verteilen (bisher genutzt) – Aufteilen – „passt in“",
+    "Beispiel: 324 € an 4 Kinder → gesuchte Teilgröße 81 €",
+    "Beispiel: 324 € in Portionen zu 4 € → gesuchte Teilanzahl 81 Portionen",
+    "Sprechweise im Normalverfahren nutzt Aufteilen: 738 : 3 = 246, 3 passt 2‑mal in 7 usw."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Take‑home‑messages",
+   "punkte": [
+    "Im Unterschied zu halbschriftlichen Strategien werden beim schriftlichen Rechnen klare Algorithmen gelernt – Idee des Algorithmus ist fundamental",
+    "Vorteile, aber Gefahr des mechanischen Rechnens; Rückgriff auf halbschriftliche Strategien und Schätzen nötig",
+    "Einführung des **Normalverfahrens** sollte kindzentriert, aktiv‑entdeckend und schrittweise erfolgen"
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Literatur",
+   "punkte": [
+    "**Winter, H.**, o.J. – Fundamentale Ideen in der Grundschule. https://grundschule.bildung‑rp.de/…",
+    "**Wittmann, E. Ch. & Müller, G. N.**, 2020 – Handbuch produktiver Rechenübungen. Band II. Klett Kallmeyer.",
+    "**Krauthausen, G.**, 2018 – Einführung in die Mathematikdidaktik – Grundschule. 4. Auflage. Springer Spektrum.",
+    "**Selter, C.**, 2017 – Guter Mathematikunterricht. Cornelsen."
+   ]
+  }
+ ]
+}

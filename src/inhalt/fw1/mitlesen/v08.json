@@ -1,0 +1,526 @@
+{
+ "quelle": "e38e49a460d9bcf5",
+ "art": 2,
+ "folien": 67,
+ "erstellt": "2026-12-07",
+ "modell": "gemini-flash-latest",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Syntax I – Titelfolie",
+   "punkte": [
+    "Einführung in die Sprachwissenschaft, Sitzung 8: **Syntax I** (Viktor Köhlich)."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "Themen: Rückblick, Allgemeines (Sätze, Wortabfolgen), Hierarchische Struktur, Klassifikation von Konstituenten, Valenz, Ausblick."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Rückblick auf Sprachbegriff, Phonetik/Phonologie, Graphematik und Morphologie (Flexion, Wortbildung, Konzept des **Kopfes**).",
+    "Neues Thema heute: **Syntax**."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Wiederholung",
+   "punkte": [
+    "Fragen zur Unterscheidung von Flexion, Derivation, Komposition und der Rolle des Kopfes.",
+    "Frage nach der Anzahl der Wörter im Beispielsatz „Fliegt die Fliege oder flog die Fliege zu den Fliegen?“."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Besprechung der Hausaufgaben",
+   "punkte": [
+    "Analyse von Wortbildungsarten: Geschirrspüler (**Rektionskompositum**), Leasing (Nominales Derivat), Brunch (**Portmanteau**), HSV (**Akronym**).",
+    "Gerede (**Zirkumfix** Ge-e), verrechnen (Derivation mit Präfix ver-)."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Geschirrspüler: Derivation (spülen + -er), **Rektionskompositum**",
+    "Geschirrspülmaschine: **Determinativkompositum** (Geschirr = **Determinans**, Spülmaschine = **Determinatum**)",
+    "Leasing: Nominales Derivat mit Suffix -ing (von engl. to lease); verfassungswidrig: adjektivisches Kompositum mit widrig als freiem **Inhaltsmorphem**",
+    "Privatisierung: Deadjektivisches **Nominalderivat**, -(is)ierung als gebundenes **Inhaltsmorphem**"
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Brunch: **Portmanteau** (breakfast + lunch)",
+    "HSV: **Akronym** (Hamburger Sportverein)",
+    "(das) Schreiben / (das) Hoch: **Konversion** (Derivation ohne Suffix) von Verb bzw. Adjektiv",
+    "filtern: **Konversion** von Nomen Filter zum Verb (-n ist **Flexionssuffix**)"
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Aufgaben",
+   "punkte": [
+    "Gerede: Nominale Derivation mit **Zirkumfix** Ge-e vom nicht-statischen Verb reden",
+    "verrechnen: Derivation mit **Präfix** ver- vom Verb rechnen ohne Änderung der Wortart",
+    "Kripo: Multisegmentales **Kurzwort** (Kriminal + Polizei)"
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Hausaufgaben: Komposita und Kopf",
+   "punkte": [
+    "Zerlegung von Beispielen (Verkaufskandidat, Umweltfreundlichkeitsgegner, umdenkbar).",
+    "Der **Kopf** steht im Deutschen immer rechts."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Übersicht Syntax Teil I",
+   "punkte": [
+    "Schwerpunkte: Hierarchie, Konstituenten und Konstituententests, Valenz.",
+    "Grundlagenliteratur: Busch & Stenschke (2018) und Meibauer et al. (2015)."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 13,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Wörter und Sätze",
+   "punkte": [
+    "Sätze sind nicht listenförmig gespeichert, sondern basieren auf regelbasiertem Wissen.",
+    "**Syntax**: System von Regeln zur Ableitung wohlgeformter Sätze aus einem Grundinventar kleinerer Einheiten."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Was ist ein Satz?",
+   "punkte": [
+    "Ein Satz besteht minimal aus einem finiten Verb (**Prädikat**) und den geforderten Satzgliedern (z. B. Subjekt, Objekt).",
+    "Der Satz ist eine abgeschlossene und die größte Einheit der **Syntax**.",
+    "Bestandteile müssen in bestimmten Reihenfolgen auftreten."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Gliederung – Wortabfolgen",
+   "punkte": [
+    "Abschnitt: Wortabfolgen."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Wortabfolge",
+   "punkte": []
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Wortabfolge und Bedeutung",
+   "punkte": [
+    "Wortreihenfolge beeinflusst oft die Bedeutung, aber nicht immer.",
+    "Nicht jede Reihenfolge führt zu grammatikalischen Sätzen."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 20,
+   "titel": "Syntaktischer Status",
+   "punkte": [
+    "Mehreren Einzelwörtern kann dieselbe syntaktische Funktion (z. B. **Subjekt**, **Prädikat**, **Akkusativobjekt**) zukommen.",
+    "Gleichartige Wortabfolgen besitzen nicht zwingend denselben syntaktischen Status."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Aufgaben der Syntax",
+   "punkte": [
+    "Untersuchung der den grammatischen Sätzen zugrundeliegenden Struktur."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 23,
+   "titel": "Gliederung – Hierarchische Struktur",
+   "punkte": [
+    "Abschnitt: Hierarchische Struktur."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Komplexität und Konstituenten",
+   "punkte": [
+    "Einzelwörter im Satz gruppieren sich in höhere Einheiten, sogenannte **Konstituenten**.",
+    "Alle Einzelwörter sowie der gesamte Satz sind Konstituenten; auch Wortgruppen dazwischen können Konstituentenstatus haben."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Konstituenten",
+   "punkte": [
+    "Arbeitsdefinition: Eine **Konstituente** ist eine kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung.",
+    "Die Ermittlung von Konstituenten heißt **Konstituentenanalyse** oder **IC-Analyse** und erfolgt über **Konstituententests**."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Gliederung – Konstituententests",
+   "punkte": [
+    "Abschnitt: Konstituententests."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Übersicht Konstituententests",
+   "punkte": [
+    "Verfahren: Ersetzung, Pronominalisierung, Weglassen, Fragen, Koordination, Verschieben, Topikalisieren."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Ersetzungsprobe",
+   "punkte": [
+    "Die **Ersetzungsprobe** (**Substitution**) prüft, ob eine Wortfolge ohne Grammatikalitätsverlust durch ein Einzelwort ersetzt werden kann.",
+    "Erfolgreicher Austausch spricht für den Konstituentenstatus."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 30,
+   "titel": "Pronominalisierung",
+   "punkte": [
+    "**Pronominalisierung**: Ersetzung einer Wortgruppe durch ein Pronomen (Personal-, Determinativ- oder Adverbialpronomen).",
+    "Gilt als Untergruppe der Ersatzprobe, ist jedoch relativ grob, da sich manche Konstituententypen nicht pronominalisieren lassen."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Weglassprobe",
+   "punkte": [
+    "Weglassung von Konstituenten in geeigneten Konstruktionen als **Ellipse** (Weglassprobe)."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Weglassprobe",
+   "punkte": [
+    "Führt nicht immer zu glaubwürdigen Ergebnissen."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Frageprobe",
+   "punkte": [
+    "Was erfragt werden kann, besitzt Konstituentenstatus."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Koordinationstest",
+   "punkte": [
+    "Was koordiniert werden kann, bildet eine Konstituente."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Verschiebeprobe",
+   "punkte": [
+    "Konstituentenstatus hat, was umgestellt/verschoben werden kann (**Permutation**)."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Topikalisierung",
+   "punkte": [
+    "Besondere Umstellung: Konstituente wandert vor das finite Verb im Hauptsatz und besetzt das Vorfeld.",
+    "Im Deutschen möglich durch V2-Stellung im Hauptsatz."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Anwendungsbeispiel",
+   "punkte": [
+    "Identifikation von Konstituenten im Beispielsatz mithilfe der gelernten Tests."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 39,
+   "bis": 40,
+   "titel": "Ambiguitäten",
+   "punkte": [
+    "In der Syntax treten häufig **Ambiguitäten** (Mehrdeutigkeiten) auf.",
+    "Unterschiedliche Lesarten führen zu verschiedenen Konstituentenstrukturen.",
+    "Konstituententests tragen zur Auflösung von Ambiguitäten bei."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Anwendung",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Konstituentenklassifikation",
+   "punkte": [
+    "**IC-Analyse** ermittelt hierarchische Struktur, sagt aber wenig über Abfolgeregularitäten.",
+    "Klassifikationskriterium: Wortarten und ihre **Distribution** (Verteilung/Verwendung)."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Konstituentenklassifikation",
+   "punkte": [
+    "Ermittelte Konstituenten werden klassifiziert, um Abfolgeregularitäten zu beschreiben.",
+    "Klassifikationskriterium sind **Wortarten** und ihre **Distribution** (Verteilung/Verwendung im Satz)."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Konstituentenklassifikation & Köpfe",
+   "punkte": [
+    "Beantwortet die Fragen nach der Art und der Aufgabe eines Elements X im Satz.",
+    "Komplexe Konstituenten (z. B. *die grüne Ente*) sind wie ihr **Kopf** (*Ente*) distribuiert.",
+    "**Köpfe** projizieren ihre Eigenschaften in eine **Phrase**."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Wortarten und Phrasen",
+   "punkte": [
+    "Konstituenten mit derselben Distribution wie ein Nomen bilden eine **Nominalphrase**."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Wortarten und Phrasen: Verbalphrase",
+   "punkte": [
+    "Konstituenten mit derselben Distribution wie Verben bilden eine **Verbalphrase**.",
+    "Enthält im Prinzip alles, was vom **Verb** abhängig ist."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Wortarten und Phrasen: Adjektivphrase",
+   "punkte": [
+    "Primitivste Konstituente der Verteilungsgruppe ist das **Adjektiv**.",
+    "Konstituenten mit derselben Distribution wie Adjektive bilden eine **Adjektivphrase**."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Wortarten und Phrasen: Adverbphrase",
+   "punkte": [
+    "Primitivste Konstituente der Verteilungsgruppe ist das **Adverb**.",
+    "Konstituenten mit derselben Distribution wie Adverbien bilden eine **Adverbphrase**."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Wortarten und Phrasen: Präpositionalphrase",
+   "punkte": [
+    "Komplexe Konstituenten enthalten eine **Präposition**, die unter anderem einen bestimmten **Kasus** fordert."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Darstellung",
+   "punkte": [
+    "Darstellung syntaktischer Zusammenhänge in Strukturbäumen.",
+    "Das Verb bildet den Kopf eines Satzes und projiziert auf die gesamte **Verbalphrase** (VP)."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Rollen von Konstituenten",
+   "punkte": [
+    "Syntaktische Kategorie und Funktion korrelieren, sind aber nicht gleichzusetzen.",
+    "Funktionen: Subjekt, Prädikat, Dativobjekt, Akkusativobjekt und Präpositionalobjekt."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Rollen von Konstituenten",
+   "punkte": [
+    "Beispiel: *Peter gibt Anna das Buch für seine Kinder.*"
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Zwischenaufgabe",
+   "punkte": [
+    "Bestimmung von Konstituenten, syntaktischen Funktionen und Phrasenkategorien in Beispielsätzen."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Valenz",
+   "punkte": [
+    "**Valenz**: Obligatorisches Binden anderer Konstituenten (Mitspieler) für Grammatikalität.",
+    "Verben: **intransitiv** (einwertig), **transitiv** (zweiwertig), **ditransitiv** (dreiwertig), **nullwertig** (expletives „es“ / Pseudoaktant)."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Valenz beim Verb",
+   "punkte": [
+    "**intransitiv** / **einwertig** (*schlafen*): fordert ein Subjekt.",
+    "**transitiv** / **zweiwertig** (*reparieren*): fordert Subjekt und Objekt.",
+    "**ditransitiv** / **dreiwertig** (*schenken*): fordert Subjekt, direktes und indirektes Objekt.",
+    "**nullwertig** (*schneien*): Subjektstelle wird durch expletives *es* (**Pseudoaktant**) besetzt."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Valenz bei anderen Wortarten",
+   "punkte": [
+    "Präpositionen, Adjektive und Nomen (z. B. Relationsnomen) besitzen ebenfalls Valenzen."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Valenz von Nomen",
+   "punkte": [
+    "Betrifft **Relationsnomen** (z. B. *Neffe*, *Fahrer*).",
+    "Beispiele für Ergänzungen: *Herberts Neffe*, *Fahrer des roten Fiats* oder Zusammensetzung als **Rektionskompositum** (*Porschefahrer*)."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Regens und Dependens",
+   "punkte": [
+    "**Regens**: Das Valenz fordernde / regierende Element.",
+    "**Dependens**: Das abhängige Element im Satz."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Argumente und Modifikatoren",
+   "punkte": [
+    "**Argumente**: obligatorisch auszudrückende Konstituenten; notwendig genau in der vom **Regens** geforderten Anzahl.",
+    "**Modifikatoren**: nicht obligatorische Konstituenten, z. B. **Attribute** im nominalen oder **Adverbiale** im verbalen Bereich.",
+    "Adjektive sind klassische Modifikatoren in Nominalphrasen; theoretisch können unendlich viele auftreten."
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick über die behandelten Themen: Rückblick, Allgemeines, Hierarchische Struktur, Klassifikation, Valenz und Ausblick."
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Was Sie mitnehmen sollten",
+   "punkte": [
+    "Zentrale Begriffe: **Konstituente**, **Phrase**, **Kopf** sowie Aufgaben der Syntax und syntaktische Funktionen.",
+    "Wichtige Konzepte: **Konstituententests** und der **Valenzbegriff**."
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Ausblick",
+   "punkte": [
+    "Fortsetzung der Syntax mit dem **topologischen Feldermodell** sowie Bearbeitung von Übungsaufgaben."
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Übungen: Konstituenten",
+   "punkte": [
+    "Aufgabe zur Prüfung unterstrichener Wortfolgen auf Konstituentenstatus mittels passender Konstituententests an Beispielsätzen."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Übungen: Phrasen und Konstituenten ermitteln",
+   "punkte": [
+    "Aufgabe zur Ermittlung aller Konstituenten sowie Phrasen in drei Beispielsätzen."
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Übungen: Ungrammatikalität erklären",
+   "punkte": []
+  }
+ ]
+}

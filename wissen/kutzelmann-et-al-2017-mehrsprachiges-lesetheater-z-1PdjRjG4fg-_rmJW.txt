@@ -1,5 +1,5 @@
-# S04 – Kutzelmann et al. (2017) – Mehrsprachiges Lesetheater.pdf
-Pfad: Claude/Literatur/FD1 Literaturdidaktik
+# Kutzelmann et al. (2017) – Mehrsprachiges Lesetheater (zu Vorlesung 4).pdf
+Pfad: FD1 Literaturdidaktik/Vorlesungen/Vorlesung 04
 Id: 1PdjRjG4fg-_rmJWZ5GUhvo67OK8JVxbE
 ## S1
 Mehrsprachiges Lesetheater, 9783847421214, 2017

@@ -1,5 +1,5 @@
-# S04 – Klett (2020) – Tandem-Lesen mit den wilden Schulzwergen.pdf
-Pfad: Claude/Literatur/FD1 Literaturdidaktik
+# Klett (2020) – Tandem-Lesen mit den wilden Schulzwergen (zu Vorlesung 4).pdf
+Pfad: FD1 Literaturdidaktik/Vorlesungen/Vorlesung 04
 Id: 1w3cTIIxbVjy6rBLPOT22hGlSKqkTXQrZ
 ## S1
 Tandem-Lesen mit

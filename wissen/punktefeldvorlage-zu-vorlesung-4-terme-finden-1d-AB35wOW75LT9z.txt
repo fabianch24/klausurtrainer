@@ -1,6 +1,6 @@
 # Punktefeldvorlage (zu Vorlesung 4, Terme finden).pdf
-Pfad: Claude/Material/G1 Arithmetik
-Id: 1hZnjn9hTpi80vFlXQFwJSRZeR6g4fuwe
+Pfad: G1 Arithmetik/Vorlesungen/Vorlesung 04
+Id: 1d-AB35wOW75LT9z97JwXmZe4IpWf7orZ
 ## S1
 Grundlagen der Arithmetik & Diagnose · V04: Zählen und Vorerfahrungen von Kindern
 

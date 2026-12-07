@@ -1,0 +1,140 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 07
+Klausuraufgabe
+1) Rechenstrategien – Division
+ a) Nennen Sie zwei verschiedene Strategien zum halbschriftlichen Dividieren und wenden Sie diese auf
+ die nachstehende Aufgabe an, um die Aufgabe halbschriftlich zu rechnen.
+
+ 261 : 9
+
+ (1,5 P; 1 P je Rechnung, 0,5 P je passende Strategie)
+
+ b) Unten sehen Sie verschiedene Darstellungen des halbschriftlichen Dividierens.
+ Beschreiben Sie, wie die Kinder hier sukzessive vorgegangen sind. Geben Sie außerdem jeweils einen
+ Vorteil der Schreibweisen an.
+
+ (3 P; 0,5 P je Beschreibung, 0,5 P je Nennung eines Vor- Nachteils)
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösung:
+
+ a) Verschiedene Strategien:
+
+ b)
+ Name Schreibweise Vorgehen Vorteil / Nachteil
+
+ Vorgehen:
+ - Größtmögliches Vielfaches Vorteil:
+ suchen (das dennoch kleiner als
+ Dividend ist), Teiler notieren - Rest der ersten
+ i.) Murat - Rest notieren (51) Divisionsaufgabe
+ - größtmögliches Vielfaches muss nicht „im Sinn“
+ des Rests, Teiler notieren behalten werden
+ - Teiler als Ergebnis addieren, à Entlastung
+ Rest nicht vergessen!
+
+ Vorgehen:
+ - Größtmögliches Vielfaches Vorteil:
+ suchen (das dennoch kleiner als
+ Dividend ist), Teiler notieren
+ für fitte Kopfrechner
+ - größtmögliches Vielfaches
+ ii.) Marijana gut geeignet, Rest der
+ des Rests, Teiler notieren
+ ersten
+ - Rest notieren
+ (Subtraktionsaufgabe) Divisionsaufgabe
+ - Teiler als Ergebnis addieren, muss „im Sinn“
+ behalten werden
+ Rest nicht vergessen!
+
+ Vorteil:
+
+ - Rückgriff auf kleines
+ Einmaleins ist gut
+ möglich, flexibler
+ Vorgehen: Umgang mit Zahlen
+ - kleinstmögliches Vielfaches wird gefördert,
+ suchen, das größer als Dividend
+ ist; Teiler notieren
+ iii.) Manuela - Rest notieren - Rest beider
+ - kleinstmögliches Vielfaches Divisionsschritte
+ suchen, das größer als Rest- konsequent notiert
+ Dividend ist; Teiler notieren
+ - Rest notieren Herausforderung:
+
+ - Zahlensinn
+ erforderlich, um die
+ Subtraktion im
+ Nachhinein nicht zu
+ vergessen.
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Selbstkontrollaufgabe
+2) Rechenstrategien – Addition
+ Die folgende Aufgabe soll aufzeigen, dass eine Aufgabe auf unterschiedlichsten Rechenwegen gelöst werden
+ kann. Im Unterrichtsalltag müssen wir als Lehrkräfte in der Lage sein, individuelle Herangehensweisen
+ nachzuvollziehen. Schauen Sie genau, wie Fritz, Paul und Co. rechnen.
+ 1) Beschreiben Sie in Stichworten die Strategien, die die Kinder jeweils angewandt haben.
+ 2) Suchen Sie sich fünf Kinder aus Aufgabe a) aus und rechnen Sie die Aufgabe 47+58 auf deren
+ jeweiligen Wegen. Notieren Sie auch (sofern nötig) die Zwischenergebnisse.
+
+ Fritz: rechnet stellenweise, beide Summanden werden jeweils stellenweise
+ zerlegt
+
+ Paul: rechnet schrittweise, Zerlegung des zweiten Summanden in Zehner
+ und Einer, Zehner zuerst
+
+ Ernst: rechnet schrittweise, Zerlegung des zweiten Summanden in Einer und
+ Zehner, Einer zuerst
+
+ Max: Ableiten (Vereinfachen), in dem er die beiden Summanden
+ gegensinnig verändert, dabei zunächst ersten Summanden ergänzen zum
+ vollen Zehner
+ Martha: Ableiten (Vereinfachen), in dem sie die beiden Summanden
+ gegensinnig verändert, beginnt mit dem zweiten (größeren) Summanden,
+ ergänzt zum vollen Zehner
+ Elfriede: Ableiten (Hilfsaufgabe – Abrunden/ Aufrunden), löst die Aufgabe,
+ indem sie die 38 auf 40 ergänzt, und vom Ergebnis die 2, die sie zum
+ Ergänzen benötigt hat, wieder subtrahiert.
+ Kurt: Ableiten (Hilfsaufgabe – Abrunden / Aufrunden), rechnet analog zu
+ Elfriede, allerdings ergänzt er den zweiten Summanden zum vollen Zehner
+ und muss am Ende fünf wieder wegnehmen.
+
+ Willi: Ableiten (Hilfsaufgabe), in dem er einen der beieinanderliegenden
+ Summanden verdoppelt, und dann vom Ergebnis 7 wieder subtrahiert.
+
+ Walter: nutzt des Ableitens, in dem er den ersten Summanden bis zum
+ nächsten Zehner ergänzt, und den zweiten bis zum kleineren Nachbarzehner
+ verringert. Als letzten Schritt muss er doppelt ausgleichen: die +2 der 38
+ werden zu -2, und die -5 der 45 werden zu +5. Insgesamt ist das Ergebnis
+ seines ersten Teilschritts also um 3 zu klein.
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösung:
+
+ b)
+
+ 4

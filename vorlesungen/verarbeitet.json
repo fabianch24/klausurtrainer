@@ -1531,36 +1531,107 @@
    "zeit": "2026-12-05T23:16"
   },
   "1255DZN5z7w_i4f0olWFhSDkIflQddMfh": {
-   "name": "EV8_syntaxI.pdf",
-   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "name": "08. Vorlesung – Syntax I.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen/Vorlesung 08",
    "ergebnis": "einheit",
    "nr": 8,
    "titel": "Syntax I",
-   "neu": true,
    "dateien": [
     "src/inhalt/fw1/v08.json",
     "material/fw1-v08.k.txt"
    ],
-   "grund": "15 Karten, 8 Fragen, 10 Aussagen, 0 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-07T11:00"
+   "zeit": "2026-12-07T19:01"
   },
   "1Htge_rkiay3W5pBRdMEW3TZHhvK8Jjnw": {
-   "name": "V09_Schriftliches_Rechnen_WiSe26-27-online .pdf",
-   "ort": "G1 Arithmetik/Vorlesungen",
+   "name": "09. Vorlesung – Schriftliches Rechnen.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen/Vorlesung 09",
    "ergebnis": "einheit",
    "nr": 9,
    "titel": "Schriftliches Rechnen",
-   "neu": true,
    "dateien": [
     "src/inhalt/g1/v09.json",
     "material/g1-v09.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-07T11:05"
+   "zeit": "2026-12-07T19:01"
+  },
+  "1CbpJa4sqgIW-ou1c1PCV_QAaaCdc8LzA": {
+   "name": "01. Tutorium – Kompetenzorientierung und Modelle des Lesens.pdf",
+   "ort": "FD1 Literaturdidaktik/Tutorien/Tutorium 01",
+   "ergebnis": "kein-lernpfad",
+   "grund": "Tutorium",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:00"
+  },
+  "1EF4Gp4U6dgabnzZyuBCqmELzhc4kZq1r": {
+   "name": "07. Übung – Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen/Übung 07",
+   "ergebnis": "material",
+   "nr": 7,
+   "neu": true,
+   "dateien": [
+    "material/g1loe-v07.k.txt"
+   ],
+   "grund": "Lösungsskizze 7 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:02"
+  },
+  "1nTr085hIdBKfFGZZL_J0c4vArk2sDfei": {
+   "name": "08. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen/Übung 08",
+   "ergebnis": "material",
+   "nr": 8,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v08.k.txt"
+   ],
+   "grund": "Aufgabenblatt 8 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:02"
+  },
+  "1_i449js0MLTu7Xu54QHwLf_5GCnD22pA": {
+   "name": "03. Tutorium – Phonologische Prozesse, Silbe, Sonorität.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 03",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 3 ist schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:03"
+  },
+  "1OtQOOr-oLjeLggtFzxdQyG0SaBU0PdUP": {
+   "name": "04. Tutorium – Graphematik.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 04",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 4 ist schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:03"
+  },
+  "1L-H-qeCXzHaW_rYiT1y2Nm97zXG-N2YY": {
+   "name": "02. Tutorium – Phonologie, Phoneme, phonologische Prozesse.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 02",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 2 ist schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:03"
+  },
+  "1W28nWTv-rLsBhm2hzqNYcASb-i_iKnzV": {
+   "name": "01. Tutorium – Phonetik.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 01",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 1 ist schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T19:04"
   }
  }
 }
