@@ -205,8 +205,8 @@ ctx.Utilities = { ...ctx.Utilities, getUuid: () => crypto.randomUUID(), base64De
 ok(post({ was: "olat-datei", code: "x".repeat(64), fach: "FD1 Literaturdidaktik", name: "a.pdf", daten: "QQ==" }).fehler === "anmeldung" && post({ was: "olat-code", token: token(FB) }).fehler === "was", "OLAT vom iPhone: Code und Dateien werden nicht mehr angenommen");
 // OLAT-Abruf auf GitHub (ab 5.65): legt Dateien im Eingang ab, nur mit dem Ausweis des Lernpfad-Workflows und nur für bekannte Fächer
 const oa = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
-const fw1 = (studium.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft") || { unter: [] }).unter.find((o) => o.getName() === "Vorlesungen");
-ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Folien landen direkt in Fach/Vorlesungen, ohne Eingang (" + JSON.stringify(oa) + ")");
+const fw1 = ((studium.unter.find((o) => o.getName() === "FW1 Sprachwissenschaft") || { unter: [] }).unter.find((o) => o.getName() === "Vorlesungen") || { unter: [] }).unter.find((o) => o.getName() === "Vorlesung 09"); // ab 5.67 Ordner je Vorlesung
+ok(oa.ok && fw1 && fw1.dateien.some((d) => d.getName() === "EV9 Morphologie.pdf" && d.typ === "application/pdf" && Buffer.from(d.bytes.map((x) => x & 255)).toString() === "pdf-inhalt"), "OLAT-Abruf: Folien landen direkt in Fach/Vorlesungen/Vorlesung 09, ohne Eingang (" + JSON.stringify(oa) + ")");
 const nochmal = gh({ was: "olat-ablegen", fach: "FW1 Sprachwissenschaft", name: "EV9 Morphologie.pdf", daten: Buffer.from("pdf-inhalt").toString("base64") });
 ok(nochmal.ok && nochmal.schon && fw1.dateien.filter((d) => /^EV9 Morphologie/.test(d.getName())).length === 1, "OLAT-Abruf: gleiche Datei im Zielordner wird nicht doppelt abgelegt");
 ok(post({ was: "tag", token: token(FB) }).eingang.some((x) => x.name === "EV9 Morphologie.pdf" && x.fach === "FW1 Sprachwissenschaft"), "Mein Tag: zeigt neu abgelegte Dateien");
