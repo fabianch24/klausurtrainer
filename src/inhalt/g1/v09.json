@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "nr": 9,
+  "titel": "Schriftliches Rechnen",
+  "datum": "07.12.2026",
+  "datei": "G1 Arithmetik/Vorlesungen/V09_Schriftliches_Rechnen_WiSe26-27-online .pdf",
+  "folien": 67,
+  "erstellt": "2026-12-07",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Halbschriftliches vs. Schriftliches Rechnen und Studienbefunde\nHalbschriftliches Rechnen nutzt Zahlen als Ganzes und passt Strategien flexibel an (F6). Die Studie von Selter (2000) belegt jedoch, dass Kinder nach der Einführung schriftlicher Normalverfahren selbst einfachste Aufgaben wie 701 − 698 überwiegend schriftlich statt durch Kopfrechnen/Ergänzen lösen (F8).\n\n### Algorithmus als fundamentale Idee\nEin **Algorithmus** ist ein geordneter Vorgehensplan aus endlich vielen klaren Schritten, der sicher von einer Startsituation zur Zielsituation führt (F12). Beim schriftlichen Rechnen wird auf symbolischer Ebene mit Ziffern bzw. Stellenwerten statt mit Zahlganzen operiert (F14).\n\n:::vergleich Halbschriftlich vs. Schriftlich (F10)\n# Halbschriftliche Strategien\n- Flexibles Rechnen mit Zahlganzen\n- Verschiedene, nicht festgelegte Notationen\n- Kein Standardverfahren\n# Schriftliche Rechenverfahren\n- Feste Schrittabfolge (Algorithmus)\n- Standardisiert und ziffernorientiert\n- Sicherer Weg zur Lösung bei hoher Effizienz\n:::\n\n### Didaktische Prinzipien der Einführung\nDer Aufbau schriftlicher Verfahren soll verständnisbasiert erfolgen (F17):\n- **Aktiv-entdeckendes Lernen** (Winter): 4 Phasen von der herausfordernden Situation bis zum Bündeln (F55).\n- **Fortschreitende Schematisierung** (Treffers): Schrittweise Zuspitzung von individuellen Wegen über Zwischenschritte hin zum Normalverfahren (F54).\n\n:::kette Stufen der schriftlichen Division (F61–64)\nKonkretes Material :: Anschauliches Verteilen mit Zehnerblöcken oder Geld\n-> Entfall von Material\nSukzessive Verteilung :: Rechnerisches schrittweises Abziehen von Teilbeträgen\n-> Größere Portionen\nVerteilung maximaler Einheiten :: Stellenweise Bestimmung der größtmöglichen Vielfachen\n-> Schematisierung\nNormalverfahren :: Algorithmus mit Aufteil-Sprechweise („passt in“)\n:::\n\n### Gegenüberstellung der Subtraktionsverfahren\nBei der schriftlichen Subtraktion wird zwischen den Sprechweisen (**Abziehen** vs. **Ergänzen**) und den Techniken der Übertragsbehandlung unterschieden (F29, F31):\n\n:::matrix Subtraktionsverfahren (F49)\n | Entbündeln | Erweitern | Auffüllen\nAbziehen | Möglich (F32) | Möglich (F37) | Nicht möglich\nErgänzen | Möglich (F50) | Möglich (F50) | Möglich (F42)\n:::\n\n### Grundvorstellungen der Division\nBeim Normalverfahren der schriftlichen Division wechselt die Sprechweise zur Grundvorstellung des **Aufteilens** („Wie oft passt die Zahl in...?“), obwohl der Einstieg meist über das **Verteilen** an Personen erfolgt (F65).",
+ "karten": [
+  {
+   "id": "g1-v9-k01",
+   "vl": 9,
+   "vorne": "Was versteht man unter der fundamentalen Idee des Algorithmus im Mathematikunterricht?",
+   "hinten": "Eine geordnete Folge von einer endlichen Anzahl an klaren Regeln bzw. Einzelschritten, die sicher von einer Start- zu einer Zielsituation führt. Algorithmus",
+   "folie": 12,
+   "paar": [
+    "Algorithmus",
+    "Geordnete Folge endlicher Regeln, die sicher zur Zielsituation führt"
+   ]
+  },
+  {
+   "id": "g1-v9-k02",
+   "vl": 9,
+   "vorne": "Was kennzeichnet das didaktische Prinzip der fortschreitenden Schematisierung nach Treffers?",
+   "hinten": "Den Weg von individuellen Lösungswegen der Kinder hin zu Standardverfahren durch schrittweises Verkürzen und Verinnerlichen. Fortschreitende Schematisierung",
+   "folie": 54,
+   "paar": [
+    "Fortschreitende Schematisierung",
+    "Entwicklung von individuellen Wegen hin zum Standardverfahren"
+   ]
+  },
+  {
+   "id": "g1-v9-k03",
+   "vl": 9,
+   "vorne": "Was unterscheidet das Entbündelungsverfahren vom Erweitungsverfahren bei der Subtraktion?",
+   "hinten": "Beim Entbündeln wird der Minuend zerlegt, beim Erweitern werden Minuend und Subtrahend gleichsinnig vergrößert. Entbündeln vs. Erweitern",
+   "folie": "32–37",
+   "paar": [
+    "Entbündeln",
+    "Veränderung des Minuenden durch Zerlegen höherer Stellenwerte"
+   ]
+  },
+  {
+   "id": "g1-v9-k04",
+   "vl": 9,
+   "vorne": "Auf welchem mathematischen Gesetz beruht das Erweitungsverfahren der schriftlichen Subtraktion?",
+   "hinten": "Auf der Konstanz der Differenz. Gesetz der Konstanz der Differenz",
+   "folie": 37,
+   "paar": [
+    "Konstanz der Differenz",
+    "Gleichsinnige Addition/Subtraktion verändert die Differenz nicht"
+   ]
+  },
+  {
+   "id": "g1-v9-k05",
+   "vl": 9,
+   "vorne": "Welche Grundvorstellung der Division wird bei der Sprechweise des Normalverfahrens genutzt?",
+   "hinten": "Die Grundvorstellung des Aufteilens („passt in“). Aufteilen",
+   "folie": 65,
+   "paar": [
+    "Aufteilen",
+    "Bestimmung der Anzahl der Teile bei gegebener Teilgröße"
+   ]
+  },
+  {
+   "id": "g1-v9-k06",
+   "vl": 9,
+   "vorne": "Welche Grundvorstellung liegt vor, wenn eine Menge gleichmäßig an eine feste Anzahl Personen ausgehändigt wird?",
+   "hinten": "Die Grundvorstellung des Verteilens. Verteilen",
+   "folie": 65,
+   "paar": [
+    "Verteilen",
+    "Bestimmung der Größe eines Teils bei gegebener Anzahl von Empfängern"
+   ]
+  },
+  {
+   "id": "g1-v9-k07",
+   "vl": 9,
+   "vorne": "Welche mathematische Gesetzmäßigkeit begründet das Aufspalten des Multiplikators beim schriftlichen Rechnen?",
+   "hinten": "Das Distributivgesetz. Distributivgesetz",
+   "folie": 58
+  },
+  {
+   "id": "g1-v9-k08",
+   "vl": 9,
+   "vorne": "Welches mathematische Gesetz erlaubt das Umstellen bei der Multiplikation mit Vielfachen von 10?",
+   "hinten": "Das Assoziativgesetz. Assoziativgesetz",
+   "folie": 57
+  },
+  {
+   "id": "g1-v9-k09",
+   "vl": 9,
+   "vorne": "Welches konkrete Veranschaulichungsmittel wird neben dem Rechengeld zur Einführung der schriftlichen Addition genutzt?",
+   "hinten": "Das Dienesmaterial bzw. Zehnerblöcke. Dienesmaterial",
+   "folie": 22
+  },
+  {
+   "id": "g1-v9-k10",
+   "vl": 9,
+   "vorne": "Wie lauten die vier Phasen des aktiv-entdeckenden Lernens nach Winter?",
+   "hinten": "Herausfordernde Situation, Eigenständige Lösung, Vorstellung der Ergebnisse und Bündelung/Reflexion. Phasen des aktiv-entdeckenden Lernens",
+   "folie": 55
+  },
+  {
+   "id": "g1-v9-k11",
+   "vl": 9,
+   "vorne": "Welcher Hauptnachteil zeigt sich laut der Studie von Selter (2000) nach Einführung schriftlicher Verfahren?",
+   "hinten": "Kinder nutzen schriftliche Verfahren auch bei Aufgaben, die kopfrechnerisch viel einfacher sind. Verdrängung flexibler Strategien",
+   "folie": 8
+  },
+  {
+   "id": "g1-v9-k12",
+   "vl": 9,
+   "vorne": "Welche inhaltlichen Voraussetzungen müssen vor der Einführung der schriftlichen Addition erfüllt sein?",
+   "hinten": "Kenntnisse des kleinen 1plus1, Verständnis des Bündelungsprinzips und der Stellenwertschreibweise. Voraussetzungen schriftliche Addition",
+   "folie": 18
+  },
+  {
+   "id": "g1-v9-k13",
+   "vl": 9,
+   "vorne": "Welche Maßnahme im Heftbild hilft laut Vorlesung zur Vermeidung von Übertragsfehlern bei der Addition?",
+   "hinten": "Das Freilassen einer vollen Kästchenzeile für die Übertragungsziffern direkt über dem Summenstrich. Kästchenzeile für Überträge",
+   "folie": 27
+  },
+  {
+   "id": "g1-v9-k14",
+   "vl": 9,
+   "vorne": "Warum kann das Auffüllverfahren bei der Subtraktion nicht mit der Minus-Sprechweise kombiniert werden?",
+   "hinten": "Weil beim Auffüllen vom Subtrahenden aus zum Minuenden hinzugefügt (ergänzt) wird. Ergänzen-Zwang beim Auffüllen",
+   "folie": 42
+  },
+  {
+   "id": "g1-v9-k15",
+   "vl": 9,
+   "vorne": "Welcher didaktische Vorteil zeichnet das Entbündelungsverfahren aus?",
+   "hinten": "Es beruht auf nur einer Kernidee und ist enaktiv sowie ikonisch sehr leicht verständlich. Anschaulichkeit des Entbündelns",
+   "folie": 36
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v9-f01",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Kind rechnet die Aufgabe 368 + 254 schriftlich und erhält als Ergebnis 512. Welcher typische Schülerfehler liegt hier vor?",
+   "antworten": [
+    "Der Übertrag von den Einern zu den Zehnern wurde nicht berücksichtigt.",
+    "Es wurde ein Übertrag an einer falschen Stelle notiert.",
+    "Der Minuend wurde fälschlicherweise entbündelt.",
+    "Die Aufgaben wurden nicht stellengerecht untereinander geschrieben."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "8 + 4 = 12 (2 Einer, 1 Zehner Übertrag). Rechnet das Kind 6 + 5 = 11 ohne den Übertrag 1, entsteht an der Zehnerstelle die 1 (von 11). Der Übertrag wurde vergessen (F26).",
+   "folie": 26
+  },
+  {
+   "id": "g1-v9-f02",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Mia rechnet 243 − 145 schriftlich. Sie spricht: „5 plus 8 gleich 13, schreibe 8, übertrage 1. 1 plus 4 gleich 5; 5 plus 9 gleich 14, schreibe 9, übertrage 1.“ Welches Verfahren nutzt Mia?",
+   "antworten": [
+    "Erweitern mit Ergänzen (Plus-Sprechweise)",
+    "Entbündeln mit Abziehen (Minus-Sprechweise)",
+    "Entbündeln mit Ergänzen (Plus-Sprechweise)",
+    "Auffüllen mit Abziehen (Minus-Sprechweise)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Mia nutzt die Plus-Sprechweise („plus... gleich...“) und notiert Überträge beim Subtrahenden („übertrage 1“), was dem Erweitern mit Ergänzen entspricht (F50).",
+   "folie": 50
+  },
+  {
+   "id": "g1-v9-f03",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Schülersatz zur Aufgabe 738 : 3 lautet: „Wie oft passt die 3 in die 7? 2-mal. 2 mal 3 gleich 6...“ Welche Grundvorstellung spricht aus diesem Vorgehen?",
+   "antworten": [
+    "Aufteilen",
+    "Verteilen",
+    "Gleichsinniges Verändern",
+    "Fortschreitende Schematisierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Frage „Wie oft passt x in y?“ entspricht exakt der Grundvorstellung des Aufteilens (F65).",
+   "folie": 65
+  },
+  {
+   "id": "g1-v9-f04",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Beim Rechnen von 378 ⋅ 63 zerlegt ein Kind die Aufgabe in 378 ⋅ 60 + 378 ⋅ 3. Auf welchem mathematischen Gesetz beruht dieser Teilschritt?",
+   "antworten": [
+    "Distributivgesetz",
+    "Assoziativgesetz",
+    "Kommutativgesetz",
+    "Konstanz der Differenz"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Zerlegung einer Klammer der Form a ⋅ (b + c) = a ⋅ b + a ⋅ c beruht auf dem Distributivgesetz (F58).",
+   "folie": 58
+  },
+  {
+   "id": "g1-v9-f05",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Warum ist die reine Nutzung des Dienesmaterials bei der Subtraktion nach dem Auffüllverfahren problematisch?",
+   "antworten": [
+    "Das Handlungsergebnis ist am Ende auf der Legetafel nicht direkt als eigenständige Plättchenmenge ablesbar.",
+    "Es erfordert die Anwendung des Assoziativgesetzes.",
+    "Zehnerstangen dürfen bei diesem Verfahren nicht umgebündelt werden.",
+    "Das Verfahren lässt sich nicht auf der symbolischen Ebene darstellen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Auffüllen wird der Subtrahend so lange ergänzt, bis er dem Minuenden gleicht. Am Ende liegt nur noch das Zielbild da, das eigentliche Ergebnis (die dazugelegten Plättchen) muss isoliert betrachtet werden (F45, F47).",
+   "folie": "45–47"
+  },
+  {
+   "id": "g1-v9-f06",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Befund zur Vorgehensweise von Grundschulkindern bei 701 − 698 ergab sich in der Untersuchung von Selter (2000)?",
+   "antworten": [
+    "Nach der Einführung schriftlicher Verfahren rechnete die Mehrheit der Kinder die Aufgabe schriftlich.",
+    "Die meisten Kinder nutzten spontan die halbschriftliche Strategie des Ergänzens.",
+    "Fast alle Kinder lösten die Aufgabe fehlerfrei im Kopf.",
+    "Kinder verweigerten die Lösung, weil die Differenz zu klein war."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Juni der 3. Klasse rechneten 61,9 % der Kinder die Aufgabe 701 − 698 schriftlich, obwohl ein kopf- oder halbschriftliches Ergänzen viel einfacher gewesen wäre (F8).",
+   "folie": 8
+  },
+  {
+   "id": "g1-v9-f07",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welche der folgenden Optionen nennt KEINE fundamentale Idee der Mathematik nach Winter?",
+   "antworten": [
+    "Schriftliche Normalverfahren",
+    "Stellenwertdarstellung von Zahlen",
+    "Teil-Ganzes-Relation",
+    "Symmetrie"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zu den fundamentalen Ideen gehören u.a. Stellenwertdarstellung, Teil-Ganzes-Relation, Symmetrie und Algorithmus. Schriftliche Normalverfahren sind konkrete Ausprägungen, aber selbst keine übergeordnete fundamentale Idee (F11).",
+   "folie": 11
+  },
+  {
+   "id": "g1-v9-f08",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Aspekt gilt als Vorteil schriftlicher Rechenverfahren?",
+   "antworten": [
+    "Entlastung des Arbeitsgedächtnisses durch schematische Einzelschritte",
+    "Förderung des flexiblen Rechnens mit Zahlganzen",
+    "Automatische Vermeidung von Fehlern in der Größenordnung",
+    "Ständige Stärkung des inhaltlichen Zahlverständnisses"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der klar vorgegebene Ablauf entlastet das Arbeitsgedächtnis. Flexibilität und Zahlverständnis werden durch schriftliche Verfahren hingegen eher vernachlässigt (F15, F16).",
+   "folie": 15
+  },
+  {
+   "id": "g1-v9-f09",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Lukas rechnet 2003 − 9 schriftlich mit dem Entbündelungsverfahren. Welches spezifische Problem tritt bei dieser Aufgabe besonders auf?",
+   "antworten": [
+    "Das Entbündeln über mehrere Zwischennullen hinweg ist kompliziert und fehleranfällig.",
+    "Das Gesetz der Konstanz der Differenz wird verletzt.",
+    "Das Verfahren erfordert zwingend die Anwendung der Plus-Sprechweise.",
+    "Es müssen zwei Subtrahenden gleichzeitig verarbeitet werden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Entbündeln von 2003 muss von den Tausendern über Hunderter und Zehner hinweg entbündelt werden; Zwischennullen erzeugen hierbei bekanntermaßen große Schwierigkeiten (F35, F36).",
+   "folie": "35–36"
+  },
+  {
+   "id": "g1-v9-f10",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was unterscheidet halbschriftliche Rechenstrategien von schriftlichen Rechenverfahren?",
+   "antworten": [
+    "Halbschriftliche Strategien operieren mit Zahlganzen, schriftliche Verfahren mit Ziffern bzw. Stellenwerten.",
+    "Halbschriftliche Strategien führen immer schneller zur Lösung als schriftliche Verfahren.",
+    "Schriftliche Verfahren erlauben eine individuelle Wahl der Notationsform.",
+    "Halbschriftliche Strategien sind streng standardisierte Algorithmen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Halbschriftliches Rechnen verarbeitet Zahlen als Ganzes; schriftliche Verfahren verarbeiten Ziffern auf symbolischer Ebene nach festem Standard (F6, F10, F14).",
+   "folie": "10–14"
+  },
+  {
+   "id": "g1-v9-f11",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Wie viele Verfahren gibt es für die schriftliche Addition im Mathematikunterricht der Grundschule?",
+   "antworten": [
+    "Nur ein einziges Verfahren",
+    "Zwei verschiedene Verfahren (Entbündeln und Erweitern)",
+    "Drei Verfahren (Auffüllen, Erweitern, Zerlegen)",
+    "Vier Verfahren je nach Anzahl der Summanden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei der schriftlichen Addition gibt es im Gegensatz zur Subtraktion nur ein einziges Standardverfahren (F24).",
+   "folie": 24
+  },
+  {
+   "id": "g1-v9-f12",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft führt die schriftliche Multiplikation ein, indem sie Aufgaben der Form 3542 ⋅ 6 zunächst als 3542 + 3542 + 3542 + 3542 + 3542 + 3542 schreiben lässt. Welches Prinzip nutzt sie?",
+   "antworten": [
+    "Fortschreitende Schematisierung",
+    "Gleichsinniges Verändern",
+    "Entbündelung des Multiplikanden",
+    "Reines Vormachen des Normalverfahrens"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die schrittweise Entwicklung von der wiederholten Addition über Zeilenzerlegungen hin zum abgekürzten Normalverfahren ist das Schulbeispiel für fortschreitende Schematisierung (F56).",
+   "folie": 56
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v9-a01",
+   "vl": 9,
+   "text": "Bei allen vier Grundrechenarten lässt sich das schriftliche Normalverfahren direkt aus den halbschriftlichen Strategien ableiten.",
+   "wahr": false,
+   "erklaerung": "Anders als bei der Addition lässt sich die schriftliche Multiplikation nicht direkt aus halbschriftlichen Strategien ableiten, sondern erfordert z. B. den Rückgriff auf die wiederholte Addition (F56).",
+   "folie": 56
+  },
+  {
+   "id": "g1-v9-a02",
+   "vl": 9,
+   "text": "Algorithmen sind geordnete Folgen einer endlichen Anzahl von Regeln, die von einer Startsituation zu einer Zielsituation führen.",
+   "wahr": true,
+   "erklaerung": "Dies entspricht der exakten Definition nach Winter (F12).",
+   "folie": 12
+  },
+  {
+   "id": "g1-v9-a03",
+   "vl": 9,
+   "text": "Beim Erweitungsverfahren der Subtraktion wird ausschließlich der Minuend verändert.",
+   "wahr": false,
+   "erklaerung": "Beim Erweitern werden Minuend und Subtrahend gleichsinnig verändert (Konstanz der Differenz). Nur beim Entbündeln wird ausschließlich der Minuend verändert (F32, F37).",
+   "folie": "32–37"
+  },
+  {
+   "id": "g1-v9-a04",
+   "vl": 9,
+   "text": "Vor der Einführung der schriftlichen Addition müssen Bündelungsprinzip und Stellenwertschreibweise verinnerlicht sein.",
+   "wahr": true,
+   "erklaerung": "Diese Grundkenntnisse gehören zu den expliziten Voraussetzungen (F18).",
+   "folie": 18
+  },
+  {
+   "id": "g1-v9-a05",
+   "vl": 9,
+   "text": "Die Sprechweise des Normalverfahrens bei der schriftlichen Division nutzt die Grundvorstellung des Verteilens.",
+   "wahr": false,
+   "erklaerung": "Die Sprechweise nutzt die Grundvorstellung des Aufteilens („Wie oft passt x in y?“) (F65).",
+   "folie": 65
+  },
+  {
+   "id": "g1-v9-a06",
+   "vl": 9,
+   "text": "In der Studie von Selter (2000) wurde die Strategie des Ableitens von Kindern bei allen Grundrechenarten häufig genutzt.",
+   "wahr": false,
+   "erklaerung": "Ableiten wurde bei allen vier Grundrechenarten kaum beobachtet (F7).",
+   "folie": 7
+  },
+  {
+   "id": "g1-v9-a07",
+   "vl": 9,
+   "text": "Ein Vorteil schriftlicher Rechenverfahren ist die Entlastung des Arbeitsgedächtnisses.",
+   "wahr": true,
+   "erklaerung": "Durch die schematische Abfolge der Teilschritte wird das Arbeitsgedächtnis entlastet (F15).",
+   "folie": 15
+  },
+  {
+   "id": "g1-v9-a08",
+   "vl": 9,
+   "text": "Das Auffüllverfahren bei der Subtraktion lässt sich problemlos mit der Minus-Sprechweise kombinieren.",
+   "wahr": false,
+   "erklaerung": "Auffüllen lässt sich ausschließlich mit der Plus-Sprechweise (Ergänzen) kombinieren (F42).",
+   "folie": 42
+  },
+  {
+   "id": "g1-v9-a09",
+   "vl": 9,
+   "text": "Beim aktiv-entdeckenden Lernen nach Winter steht am Anfang das Angebot einer herausfordernden Situation.",
+   "wahr": true,
+   "erklaerung": "Phase 1 ist das Angebot einer „Herausfordernden Situation“ (F55).",
+   "folie": 55
+  },
+  {
+   "id": "g1-v9-a10",
+   "vl": 9,
+   "text": "Zu frühe Automatisierung schriftlicher Verfahren kann zum Verdrängen halbschriftlicher Strategien führen.",
+   "wahr": true,
+   "erklaerung": "Zu frühe Automatisierung verdrängt halbschriftliche Wege und fördert fehleranfälliges Ziffernmanipulieren (F16).",
+   "folie": 16
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v9-r01",
+   "vl": 9,
+   "frage": "In welcher Reihenfolge verläuft die methodische Erarbeitung der schriftlichen Division unter Rückgriff auf das wiederholte Subtrahieren?",
+   "schritte": [
+    "Arbeit mit konkretem Material (z. B. Geld oder Zehnerblöcke)",
+    "Sukzessive Verteilung ohne Material",
+    "Verteilung größerer Portionen (z. B. 50 €, 30 €, 1 €)",
+    "Verteilung der jeweils größtmöglichen Portion je Runde",
+    "Einführung des Normalverfahrens"
+   ],
+   "erklaerung": "Die Entwicklung verläuft schrittweise von der enaktiven Handlung hin zum schematisierten Normalverfahren (F61–63).",
+   "folie": "61–63"
+  },
+  {
+   "id": "g1-v9-r02",
+   "vl": 9,
+   "frage": "In welcher Reihenfolge vollziehen sich die Phasen des aktiv-entdeckenden Lernens nach Winter?",
+   "schritte": [
+    "Angebot einer herausfordernden Situation",
+    "Eigenständige Entwicklungen von Lösungen durch die Schülerinnen und Schüler",
+    "Vorstellung und Sammlung der Ergebnisse durch die Lösenden",
+    "Arbeitsergebnisse bündeln, zusammenfassen, ordnen und korrigieren"
+   ],
+   "erklaerung": "Dies stellt die 4 didaktischen Phasen des aktiv-entdeckenden Lernens nach Winter dar (F55).",
+   "folie": 55
+  }
+ ]
+}

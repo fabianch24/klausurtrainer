@@ -1529,6 +1529,38 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-05T23:16"
+  },
+  "1255DZN5z7w_i4f0olWFhSDkIflQddMfh": {
+   "name": "EV8_syntaxI.pdf",
+   "ort": "FW1 Sprachwissenschaft/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 8,
+   "titel": "Syntax I",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fw1/v08.json",
+    "material/fw1-v08.k.txt"
+   ],
+   "grund": "15 Karten, 8 Fragen, 10 Aussagen, 0 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T11:00"
+  },
+  "1Htge_rkiay3W5pBRdMEW3TZHhvK8Jjnw": {
+   "name": "V09_Schriftliches_Rechnen_WiSe26-27-online .pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 9,
+   "titel": "Schriftliches Rechnen",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/g1/v09.json",
+    "material/g1-v09.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-07T11:05"
   }
  }
 }

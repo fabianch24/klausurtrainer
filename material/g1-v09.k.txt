@@ -1,0 +1,1168 @@
+## F1
+Prof’in Dr. Anna-Marietha Vogler
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V09: Schriftliches Rechnen
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+7. Dezember 2026
+
+## F2
+Supergrobi gegen Sorgen
+
+ Sie können Grobi anonym schreiben, welche Sorgen Sie noch in G1 quälen.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Überblick über Veranstaltungsinhalte im WiSe 2026/27
+ G1-G Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Rechnen mit Zahlen statt mit Ziffern: Zahlen bleiben als Ganzes sichtbar, Ergebnisse lassen sich
+ inhaltlich prüfen
+ • Rechengesetze werden genutzt und verstanden (z. B. Distributivgesetz, Konstanz der Summe
+ bzw. Differenz)
+ • Stärkt Zahl- und Stellenwertverständnis sowie tragfähige Größenvorstellungen
+ • Flexibles Rechnen: die Strategie passt sich den Zahlen und dem eigenen Können an
+ • Austausch über Rechenwege fördert prozessbezogene Kompetenzen (Darstellen,
+ Kommunizieren, Argumentieren)
+ • Verständnisbasierte Grundlage der schriftlichen Verfahren: stellenweises Rechnen →
+ schriftliche Addition, schrittweises Dividieren → schriftliche Division
+ • Überschlagen und Schätzen als Kontrolle schriftlich berechneter Ergebnisse
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Rückblick: Studie von Selter (2000) – Erfolgsquoten
+
+ Erfolg unterschiedlicher Rechenmethoden in einer Studie von Selter (2000):
+
+ Addition Subtraktion Zur Studie (Selter, 2000)
+ • ca. 300 Kinder im 3. Schuljahr (ca. 9 Jahre alt)
+ Kopfrechnen 78 % 62 % • Klassentest: je 6 Additions- und 6 Subtraktionsaufgaben mit
+ dreistelligen Zahlen; Rechenmethode frei wählbar
+ Halbschriftlich 78 % 36 %
+ • Drei Messzeitpunkte: Februar Kl. 3 (vor den schriftlichen Verfahren),
+ Schriftlich 89 % 71 % Juni Kl. 3 (direkt danach), Oktober Kl. 4
+ • Ergänzend: Interviews mit 36 Kindern zu ihren Rechenwegen
+
+ Welche halbschriftlichen Rechenstrategien lassen sich bei den Kindern beobachten?
+ • Schrittweises und vor allem stellenweises Rechnen bei Addition und Subtraktion
+ • Schrittweises Rechnen bei Multiplikation und Division
+ • Ableiten wird bei allen vier Grundrechenarten kaum beobachtet
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Rückblick: Studie von Selter (2000) – Wahl der Rechenmethode
+
+ Welche Rechenmethode wählen die Kinder bei 701 − 698? (Selter, 2000)
+
+ Februar Kl. 3 Juni Kl. 3 Oktober Kl. 4 Klassentest mit ca. 300 Kindern; Anteil der gewählten Rechenmethoden bei 701
+ − 698. Zahlen nach PIKAS-Infotext „Flexibles Rechnen“ (Selter, 2000).
+ Kopfrechnen 52,9 % 29,1 % 33,1 %
+ Halbschriftlich 35,2 % 6,0 % 8,6 %
+ Schriftlich 6,5 % 61,9 % 53,4 %
+ Mischformen 5,4 % 3,0 % 4,9 %
+
+ Was zeigt sich?
+ • Nach Einführung der schriftlichen Verfahren rechnet die Mehrheit auch 701 − 698 schriftlich –
+ obwohl die Aufgabe leicht im Kopf lösbar ist.
+ • Interviews: Keines von 27 Kindern, die im Februar im Kopf oder halbschriftlich rechneten, nutzte
+ das Ergänzen (14 schrittweise, 8 stellenweise, 5 Mischform).
+ • Konsequenz für heute: schriftliche Verfahren verständnisbasiert einführen – und halbschriftliche
+ Strategien danach wach halten
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 9
+
+## F10
+Halbschriftliche Rechenstrategien und schriftliche Rechenverfahren
+
+ Halbschriftliche Rechenstrategien Schriftliche Rechenverfahren
+
+ • geschicktes, flexibles Rechnen • Rechnen nach vorgegebenem Verfahren,
+ • verschiedene Vorgehensweisen und keine Flexibilität oder Individualität in der
+ Notationen (nicht festgelegt) Verfahrenswahl und Ausführung
+ • Verwendung nach individueller Präferenz • passt zu vielen Anwendungsfällen
+ • Kombinationen sinnvoll • bei korrekter Anwendung führt es sicher zur
+ • kein Standardverfahren Lösung
+ • es handelt sich um Standardverfahren
+
+ → fundamentale Idee des Algorithmus
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Fundamentale Ideen der Mathematik
+
+ Was sind fundamentale Ideen?
+ → geben Orientierung bei Auswahl, Anordnung und Akzentuierung der Inhalte
+ mathematischen Lernens
+
+ Fundamentale Ideen sind „Ideen, die starke Bezüge der Wirklichkeit haben, verschiedene Aspekte
+ und Zugänge aufweisen, sich durch hohen inneren Beziehungsreichtum auszeichnen und in den
+ folgenden Schuljahren immer weiter ausbauen lassen.“ (Winter, o.J., S. 1)
+
+ Beispiele für fundamentale Ideen der Mathematik in der Grundschule sind:
+ • Stellenwertdarstellung von Zahlen
+ • Teil-Ganzes-Relation
+ • Symmetrie
+ • Messung
+ • Näherung
+ • Funktion
+ • Algorithmus → wird bei den schriftlichen Rechenverfahren in grundlegender Weise erfahrbar
+ (Winter, o.J.)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+Fundamentale Ideen des Algorithmus
+
+ Algorithmen sind Vorgehenspläne, Rezepte, Normalverfahren,
+ also eine geordnete Folge von einer endlichen Anzahl an klaren Regeln bzw. Einzelschritten,
+ deren Einhaltung bzw. Ausführung von einer gegebenen Startsituation (Gegebenes) zu einer
+ angestrebten Zielsituation (Gesuchtes) gelangen lässt. Ziel ist es, bestimmte Aufgaben maximal
+ sicher und effizient zu erledigen.
+
+ • Beispiele für alltägliche Algorithmen: Telefonieren, einen Schrank nach Anleitung
+ zusammenbauen etc.
+ • Bei Beherrschung von Algorithmen gilt man oft als Profi bzw. Expert/in
+ • Algorithmen sind zentral in der Informationsverarbeitung
+
+ (Winter, o.J.)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+Schriftliche Rechenverfahren* *(Normal)Verfahren und Algorithmen werden im
+ Folgenden synonym verwendet
+
+ Ziel: Effizienz und das sichere Erzielen eines korrekten Ergebnisses
+
+ • Es mit Ziffern, genauer mit Stellenwerten gerechnet
+ • Zahlen werden zum Operieren nicht mehr als Ganzes aufgefasst und nicht notwendigerweise in
+ verschiedenen Zahlaspekten interpretiert, Deutung z.B. als Kardinalzahl s ist für den
+ Algorithmus selbst nicht relevant
+ • Rechnungen: ausschließlich Manipulationen auf der symbolischen Ebene
+ • Fehler im Algorithmus sind möglichst zu vermeiden, da sie inkorrekten Ergebnissen führen
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 14
+
+## F15
+Vorteile schriftlicher Rechenverfahren
+
+ • Hohe Rechensicherheit durch…
+ • ... schematische, einprägsame Abfolge der Einzelschritte eines Verfahrens
+ • … Entlastung des Arbeitsgedächtnisses
+ • … weitestgehende Ausschaltung potenzieller Fehlerquellen
+ • ... Erfolgserlebnisse können Einstellung zur Mathematik positiv beeinflussen
+ (gerade auch für leistungsschwächere Kinder)
+
+ • Schnelles Erzeugen von Ergebnissen auch bei beliebig großen Zahlen
+ • Kenntnisse zum kleinen 1plus1 und 1mal1 sind im Wesentlichen ausreichend
+ • Standardisierung (auch international) der Verfahren führt zu weniger Schwierigkeiten bei Orts- oder
+ Schulwechsel und bietet vor allem auch schwächeren Lernenden eine klare Orientierung
+ • Förderung von Einsichten in den Aufbau des dezimalen Stellenwertsystems: schriftliche Rechenverfahren
+ lassen sich auch in anderen Stellenwertsystemen anwenden
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+Nachteile schriftlicher Rechenverfahren
+
+ • Gefahr: mechanisches Ziffernmanipulieren ohne Einsicht in Zusammenhänge (Inhaltliches Denken fehlt)
+ • Zahlverständnis wird nicht unterstützt, kann sogar negativ beeinflusst werden, da Kinder sich nur noch auf
+ das Lernen der Schrittabfolge konzentrieren
+ • Schwerwiegende Fehler wie z. B. eine falsche Größenordnung des Ergebnisses werden dann nicht
+ bemerkt
+ • Ergebnisse werden blind akzeptiert
+ • Gefahr bei der Einführung der Normalverfahren:
+ Werden am Anfang zu viele Teilschritte auf einmal und ohne dahinterliegendes Verständnis behandelt,
+ werden die Lernenden unsicher und verwechseln/vergessen Teilschritte
+ • Zu frühe Automatisierung führt zu einem mangelhaften Verständnis der Schritte und damit zum Auftreten
+ von Fehlern sowie zu einem Vergessen / Verdrängen halbschriftlicher Strategien – auch wenn diese
+ leichter zum Ziel geführt hätten
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 16
+
+## F17
+Konsequenzen
+
+ ➢ Lernende sollten zunächst verschiedene Lösungswege so weit wie möglich selbstständig
+ erarbeiten bzw. kennenlernen, die erst nach und nach zu den standardisierten Verfahren
+ weiterentwickelt werden
+
+ ➢ Normalverfahren sollten also nicht am Anfang der Lernprozesse stehen, sondern am Ende
+ (siehe fortschreitende Schematisierung in den folgenden Folien)
+
+ ➢ Von zentraler Bedeutung ist das umfassende Verständnis der Normalverfahren:
+ • Alle Teilschritte sollten sorgfältig entwickelt werden (auf formaler und sprachlicher Ebene)
+ • Die Reflexion über das Vorgehen, eine verständnisbasierte Prüfung von Ergebnissen sowie
+ eine bewusste Wahl von schriftlichen, halbschriftlichen oder mentalen Herangehensweisen
+ sollte immer wieder eingefordert werden
+ • so entwickelt sich die Fähigkeit jeweils flexibel und abhängig von den konkret gegebenen
+ Zahlen eine Berechnungsweise auszuwählen
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 17
+
+## F18
+Voraussetzungen
+
+ Vor Einführung der schriftlichen Addition müssen folgende Prinzipien und Inhalte bekannt
+ und verinnerlicht sein:
+
+ • Kenntnisse des kleinen 1plus1
+ • Verständnis des Bündelungsprinzips
+ • Verständnis der Stellenwertschreibweise
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 18
+
+## F19
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+Zugangswege zur schriftlichen Addition: Rechengeld
+
+ Weg 1: Ausgehend von einer Sachsituation
+
+ Padberg & Benz (2011), S. 224
+ • Zehn 1-Euro-Münzen lassen sich umtauschen in einen 10-Euro-Schein → Motivation des Übertrages
+ • Beginn des Algorithmus mit den Einern bzw. dem kleinsten Stellenwert; dies sollte von der Lehrkraft explizit
+ thematisiert werden!
+ • Anordnung der Geldbeträge im Bild leitet über zur (bereits bekannten) Stellenwerttafel
+ • Transfer von der ikonischen zur symbolischen Darstellung
+ • kann auch auf enaktiver Ebene zunächst gelegt werden
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 20
+
+## F21
+Zugangswege zur schriftlichen Addition: Stellenweise Rechnen
+
+ Weg 2: Rückgriff auf das schon vertraute halbschriftliche Rechnen (stellenweise)
+
+ Padberg & Benz (2011), S. 225
+ • Das aufwändige Aufschreiben wird durch den Einsatz der Stellenwerttafel reduziert.
+ • Dabei muss erarbeitet werden, dass die Zahl 15 aufgrund der Eindeutigkeit der
+ Stellenwertschreibweise in 1 Zehner und 5 Einer zerlegt werden muss, was den Übertrag erklärt.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 21
+
+## F22
+Zugangswege zur schriftlichen Addition: Zehnerblöcke
+
+ Weg 3: Verwendung Dienesmaterials (strukturiertes Material aus einzelnen Würfeln (Einer), Zehnerstangen aus 10 Einern
+ (Zehner), Hunderterplatten aus 10 Zehnerstangen (Hunderter) und Tausenderwürfel (10 Hunderterplatten)
+
+ Padberg & Benz (2011), S. 226
+ • Einführung ist analog zum Rechengeld
+ • Vorteil: Zusammenhang zwischen 10 Einerblöcken und 1 Zehnerstange direkt seh- und erfahrbar
+ • Vorteil Rechengeld: höherer Realitätsbezug für die Kinder
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Zugangswege zur schriftlichen Addition: Zehnerblöcke
+
+ Weg 3: Verwendung Dienesmaterials
+
+ Padberg & Benz (2021), S. 250
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Algorithmus der schriftlichen Addition
+
+ Bei der schriftlichen Addition gibt es nur ein Verfahren:
+ • Stellengerechtes Untereinanderschreiben der Summanden
+ • Beginn der Addition bei den Einern
+ • Addition der beiden untereinanderstehenden Ziffern
+ • Wird bei der Addition innerhalb einer Spalte der Stellenwert 9 überschritten, notiert man die
+ Übertragszahl am unteren Rand der nächsten linken Spalte
+ • Übertragszahl wird als weiterer Summand in der nächsten Spalte behandelt
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Sprechweisen der schriftlichen Addition
+
+ • 6 Einer plus 7 Einer gleich 13 Einer.
+ 13 Einer sind 1 Zehner und 3 Einer, schreibe 3, übertrage 1.
+ 1 Zehner plus 4 Zehner gleich 5 Zehner, plus 3 Zehner ist gleich 8 Zehner.
+ Schreibe 8.
+ 3 Hunderter plus 4 Hunderter ist gleich 7 Hunderter. Schreibe 7.
+ • Verkürzung:
+ 6 plus 7 gleich 13. Schreibe 3, übertrage 1.
+ 1 plus 4 ist gleich 5, plus 3 ist gleich 8. Schreibe 8.
+ 3 plus 4 ist gleich 7. Schreibe 7.
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Typische Fehler bei der schriftlichen Addition
+
+ Allgemeine Übertragsfehler: Verschiedene Anzahlen von Ziffern in Summanden:
+
+ Übertrag nicht Kein Übertrag in
+ berücksichtigt leere Stelle
+
+ Übertrag in Nicht stellengerechte
+ falsche Stelle Notation
+
+ Übertrag zu viel
+
+ Probleme bei besonderen Ziffern:
+
+ Kein Übertrag Kein Übertrag Irritation bei 0
+ zur Null zur 9 als Ergebnis
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Maßnahmen gegen Übertragsfehler
+
+ Überschlag vorab
+
+ • Sensibilisierung für Probleme durch Rückgriff auf Strategien des 368 + 254 ≈ 370 + 250 = 620
+ Ergebnis 512? Kann nicht stimmen!
+ halbschriftlichen Rechnens und Schätzen der Ergebnisse vorab
+
+ • Rückgriff auf Material (und Stellenwerttafel) und Thematisierung Bedeutung des Übertrags an der Stellenwerttafel
+
+ der Bedeutung des Übertrags H Z E
+
+ 3 6 8 8 E + 4 E = 12 E
+ 12 E = 1 Z + 2 E
+ 2 5 4
+ • Konsequente Notation der Übertragungsziffer Der Übertrag ist ein gebündelter Zehner.
+
+ • Zusammenhang zwischen Schreiben und Sprechen bei den
+ Notation im Kästchenheft und Sprechweise
+ Überträgen
+ 3 6 8 8 plus 4 gleich 12,
+ schreibe 2, übertrage 1.
+ + 2 5 4
+ • Freilassen einer vollen Kästchenzeile zwischen dem letzten 1 plus 6 plus 5 gleich 12,
+ schreibe 2, übertrage 1.
+ Summanden und dem Summenstrich für die Übertragungsziffern 6
+ 1 1
+
+ 2 2 1 plus 3 plus 2 gleich 6,
+ Freie Zeile für die Überträge schreibe 6.
+ direkt über dem Summenstrich
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Algorithmen der schriftlichen Subtraktion – Abziehen oder Ergänzen?
+
+ Unterschiedliche Verfahren bezüglich der Sprechweisen und Umgangs mit dem Übertrag
+
+ Die Differenz von zwei Zahlen kann (unter anderem) auf zwei Weisen bestimmt werden:
+ • Abziehen (Wegnehmen), also eine Minussprechweise 12 - 3 = 
+ • Ergänzen (Hinzufügen), also eine Plussprechweise 12 -  = 9
+
+ Schreibweise gleich, Sprechweise unterschiedlich
+
+ Abziehen Ergänzen
+ Sprechweise:
+ Sprechweise: 1 plus 3 gleich 4
+ 4 minus 1 gleich 3 4 plus 1 gleich 5
+ 5 minus 4 gleich 1 3 plus 4 gleich 7
+ 7 minus 3 gleich 4
+ Bzw. in der Langform:
+ Von der 1 bis zur 4 fehlen noch 3
+ Von der 4 bis zur 5 fehlt 1
+ Von der 3 bis zur 7 fehlen 4
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 29
+
+## F30
+Algorithmen der schriftlichen Subtraktion – Abziehen oder Ergänzen?
+
+ Argumente für das Abziehen Argumente für das Ergänzen
+ Keine Verwechslung mit der Addition Notwendigkeit ausschließlich des 1 plus 1, nicht des 1
+ minus 1
+ Passung von Sprech- und Schreibweise: Ergebnis wird Vorwärtszählen ist einfacher als Rückwärtszählen
+ als letztes genannt und geschrieben
+
+ Subtraktion wird eher mit dem Wegnehmen identifiziert Herausgabe von Wechselgeld im Alltag entspricht dem
+ als dem Hinzufügen Ergänzen (wird allerdings heute nur noch wenig erlebt)
+
+ Bei mehreren Subtrahenden einfacher
+ Zusammenhang zwischen Addition und Subtraktion wird
+ deutlicher
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 30
+
+## F31
+Subtraktionsverfahren: Entbündeln, Erweitern, Auffüllen
+
+ Nach der Entscheidung für das Abziehen oder Ergänzen gibt es
+ mindestens 3 völlig verschiedene Wege mit Überträgen umzugehen:
+
+ Entbündeln
+
+ Erweitern
+
+ Auffüllen
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 31
+
+## F32
+Subtraktionsverfahren: Entbündeln
+
+ Entbündeln 6 € wegnehmen
+ geht nicht!
+
+ Bei der oberen Zahl
+ wird 1 Zehner in 10
+ Einer gewechselt
+
+ (Padberg & Benz, 2011, S. 241)
+
+ Ist in einer Spalte der Subtrahend größer als der Minuend,
+ wird der Minuend verändert durch Entbündelung.
+ Die Veränderung wird meist über dem Minuenden notiert.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 32
+
+## F33
+Subtraktionsverfahren: Entbündeln
+
+ Entbündeln 241 – 126
+
+ Ikonische bzw. Enaktive Durchführung der Subtraktion mit Entbündeln (hier als Abziehen)
+
+ 1. Von der Zahl 241 2. Daher wird ein Zehner- 3. Von den jetzt 11 Einer- 4. Anschließend werden in den
+ soll 126 abgezogen Plättchen umgetauscht Plättchen können 6 anderen Spalten entsprechend
+ werden. In der (entbündelt) in 10 Einer- weggenommen werden, 2 Zehner-Plättchen und 1
+ Einerspalte ist dies in Plättchen und in einem so dass 5 übrig bleiben Hunderterplättchen
+ der Kardinazahl- solchen Zwischenschritt weggenommen. Übrig bleibt
+ darstellung nicht notiert das Ergebnis: 1 Hunderter, 1
+ möglich Zehner, 5 Einer, also 115
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Subtraktionsverfahren: Entbündeln
+
+ Entbündeln
+
+ 243 – 145
+ Probieren Sie das Verfahren jeweils aus –
+ ikonisch und in der symbolischen Schreibweise
+ (untereinander)!
+ Was erzeugt Schwierigkeiten?
+
+ 2003 – 9
+
+ 312 – 9 – 15
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
+Subtraktionsverfahren: Entbündeln
+
+ Entbündeln Zweimaliges Entbündeln
+ notwendig
+
+ 243 – 145
+
+ Zwischennullen können
+ 2003 – 9 Probleme erzeugen
+
+ Subtraktion bei
+ 312 – 9 – 15 mehreren Subtrahenden
+ ist schwierig
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 35
+
+## F36
+Subtraktionsverfahren: Entbündeln
+
+ Entbündeln
+ Vorteile Nachteile
+ • Begründung des Verfahrens ist für Lernende • Aufgaben mit mehreren
+ leicht verständlich und nachvollziehbar Subtrahenden erfordern häufig
+ • Nur eine Kernidee nötig, keine zusätzlichen mehrere Entbündelungen
+ Tricks zur Rechnung notwendig • Aufgaben mit mehreren
+ • Enaktiv und ikonisch gut zu Zwischennullen relativ
+ veranschaulichen kompliziert & fehleranfällig
+ • Kann von Kindern selbstständig entdeckt
+ werden
+ • Gut vorzubereiten durch halbschriftliches
+ Rechnen
+ • Umformungen ausschließlich am Minuenden
+ wobei der Zahlenwert unverändert bleibt
+ • Abziehen bietet Vorteile bei der Sprechweise
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 36
+
+## F37
+Subtraktionsverfahren: Erweitern
+
+ Erweitern
+ • gleichsinniges Verändern vom Minuenden und Subtrahend
+ • mathematisches Gesetz: Konstanz der Differenz
+ wenn zum Subtrahenden und Minuend die gleiche Zahl addiert bzw. davon subtrahiert wird,
+ bleibt die Differenz gleich.
+
+ Die Änderung wird
+ am Subtrahenden
+ Padberg & Benz (2011), S. 245
+ und Minuenden
+ notiert
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 37
+
+## F38
+Subtraktionsverfahren: Erweitern
+
+ Erweitern
+ Ikonische bzw. enaktive Darstellung des Vorgangs:
+ Achtung, hier werden zur Visualisierung Subtrahend und Minuend als Plättchenmengen in der Stellenwerttafel dargestellt.
+ Der Subtrahend ist jedoch die jeweils abzuziehende Menge, also sozusagen „Minus-Plättchen“. Dies entspricht zwar der
+ Notation der beiden Zahlen bei der symbolischen Schreibweise, ist jedoch nicht gut mit der Kardinazahlinterpretation der
+ Zahlen (wie beim Entbündeln) verträglich
+
+ 1. Darstellung von Minuend und 2. Man erweitert den Minuenden 3. Nun können die weiteren
+ Subtrahend. Man rechnet von mit 10 Einern und gleichzeitig den Stellenwerte berechnet
+ rechts nach links: 6 Einer plus Subtrahenden mit 1 Zehner. Nun werden: 3 Zehner plus 1
+ wie viel Einer sind 1 Einer? Das kann man rechnen 6 Einer des Zehner gleich 4 Zehnern,
+ geht nicht. Es ist eine Subtrahenden plus 5 Einer gleich 1 Hunderter plus 1 Hunderter
+ Erweiterung nötig. 11 Einer des Minuenden. gleich 2 Hunderter.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 38
+
+## F39
+Subtraktionsverfahren: Erweitern
+
+ Erweitern
+
+ 243-145
+ Probieren Sie das Verfahren aus – ikonisch
+ und in der symbolischen Untereinander-
+ Schreibweise.
+ Welche Schwierigkeiten können bei dieser
+ Technik auftreten?
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
+Subtraktionsverfahren: Erweitern
+
+ Erweitern
+ LÖSUNG 243-145
+
+ Das Verständnis dieses
+ Verfahrens fällt vielen Kindern
+ (und Erwachsenen) schwer; so
+ können sie es zwar ggf.
+ ausführen, aber das genaue
+ Verständnis über das „Warum“
+ fehlt. Fehler können leichter
+ entstehen.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 40
+
+## F41
+Subtraktionsverfahren: Erweitern
+
+ Erweitern
+ Vorteile Nachteile
+ • Gut enaktiv und ikonisch zu • Wirkliches Verständnis fällt oft schwer
+ veranschaulichen • Ableitung basiert auf zwei „Tricks“:
+ • Aufgaben mit Nullen im Minuenden • Durch die Konstanz der Differenz wird
+ bilden keinen Sonderfall (dennoch eine neue Aufgabe konstruiert
+ machen Kinder hier häufig Fehler) • Im Minuenden und Subtrahenden wird
+ • Aufgaben mit mehreren Subtrahenden die gleiche Zahl in unterschiedlicher
+ lassen sich ohne Probleme lösen Form (z.B. 10 Einer und 1 Zehner)
+ addiert
+ • Schwer vorzubereiten durch halbschriftliches
+ Rechnen
+ • Selbstständiges Entdecken dieser Technik
+ kaum möglich
+ • Kurzformschreibweise lässt die Idee des
+ Erweiterns nicht mehr sichtbar werden ->
+ Gefahr der gedankenlosen Mechanisierung
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 41
+
+## F42
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+ • Ausgangspunkt Subtrahend
+ • es wird eine durch Rechnung zu bestimmende Zahl hinzugefügt,
+ um den Minuenden als Zielbetrag zu erreichen
+ • Wichtig: lässt sich nur mit dem Ergänzen kombinieren!
+
+ Schulbuchbeispiel: Idee wird durch Zählermodell realisiert
+
+ Padberg & Benz (2011), S. 249
+ Hier wird stellenweise so lange ergänzt, bis das Drehrad jeweils die richtige Ziffer anzeigt. Auf den Ziffern
+ zwischen den getrennten Stellenwerttafeln werden die einzelnen Stellenwerte notiert und schließlich addiert.
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 42
+
+## F43
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+
+ Sprich:
+ 9 plus 8 gleich 17, schreibe 8, übertrage 1
+ 4 plus 2 gleich 6, schreibe 2.
+ 4 plus 1 gleich 5, schreibe 1.
+
+ Die Zahlen selber werden bei dieser Variante nicht verändert.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 43
+
+## F44
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+ Ikonische bzw. enaktive Darstellung des Vorgangs:
+ Achtung: Subtrahend & Minuend sind als Plättchenmengen in der Stellenwerttafel dargestellt. Der
+ Minuend ist die Zielperspektive! Der Subtrahend wird nach und nach aufgefüllt, bis er den gleichen
+ Wert hat wie der Minuend. Das Vorgehen entspricht einem Dreischritt:
+ Auffüllen zum nächsthöheren Stellenwert, Umbündeln, Weiterauffüllen bis zur Zielzahl
+
+ 1. Darstellung von 2. In der Einerspalte ist der 3. Da sich in der Einerspalte 4. Um nun in der Zehnerspalte des
+ Minuend und Subtrahend größer als der nun 11 Einer befinden, Subtrahenden genausoviele Zehner-Plättchen
+ Subtrahend. Operiert Minuend, so dass zunächst werden 10 davon nun zu haben wie beim Minuenden, fehlt 1 Zehner-
+ wird nur am Subtrahend, auf 10 Einer aufgefüllt wird umgebündelt zu 1 Zehner. Plättchen und analog 1 Hunderter-Plättchen.
+ beginnend mit der und dann auf den 1 Einer im Die jeweils pro Spalte hinzugelegten Plättchen
+ Einerspalte. Minuend. Es werden also ergeben die Lösung 115.
+ insgesamt 5 Einer ergänzt.
+
+7. Dezember 2026 44
+
+## F45
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+ Für das Auffüllen mit Ergänzen bietet sich eine Darstellung am Zahlenstrahl an;
+ allerding wird dabei der Zehnerübertrag nicht per se deutlich.
+
+ Bei dieser ikonischen Darstellung wird der Bezug zum halbschriftlichen Rechnen deutlich.
+
+ Problematisch an der enaktiven Darstellung mit Plättchen ist, dass das Ergebnis nach dem Ende
+ der Handlung nicht ablesbar ist – schließlich wird nur der Minuend dargestellt, wenn das Ziel
+ erreicht wurde.
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 45
+
+## F46
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+
+ 243-145
+ Probieren Sie das Verfahren
+ aus – ikonisch und in der
+ symbolischen Untereinander-
+ Schreibweise.
+ Welche Schwierigkeiten kann
+ es bei dieser Technik geben?
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 46
+
+## F47
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen • Ein inhaltliches Verständnis der
+ Auffülltechnik des Tricks
+ (Auffüllen zum nächsthöheren
+ Stellenwert, Umbündeln,
+ 243-145
+ Weiterauffüllen bis zur Zielzahl)
+ ist herausfordernd
+ • Beim Einsatz von Material ist
+ das Ergebnis der Aufgabe nicht
+ ablesbar nachdem alle
+ Handlungen durchgeführt
+ wurden
+ • Die Sprechweise kann
+ problematisch sein und lässt
+ den Auffüllvorgang nicht mehr
+ sichtbar werden
+ • Das Ergänzungsverfahren liegt
+ vielen Sachaufgaben nicht
+ nahe
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 47
+
+## F48
+Subtraktionsverfahren: Auffüllen
+
+ Auffüllen
+
+ Vorteile Nachteile
+
+ • Das schrittweisende Auffüllen • Ein inhaltliches Verständnis der Auffülltechnik des
+ vom Subtrahenden zum Tricks (Auffüllen zum nächsthöheren Stellenwert,
+ Minuenden ist naheliegend Umbündeln, Weiterauffüllen bis zur Zielzahl) ist
+ • Die Auffülltechnik wird durch herausfordernd
+ das halbschriftliche Rechnen • Beim Einsatz von Material ist das Ergebnis der
+ gut vorbereitet Aufgabe nicht ablesbar nachdem alle
+ • Minuend und Subtrahend Handlungen durchgeführt wurden
+ bleiben bei dieser Technik • Die Sprechweise kann problematisch sein und
+ unverändert lässt den Auffüllvorgang nicht mehr sichtbar
+ • Aufgaben mit Zwischennullen werden
+ im Minuenden sind besonders • Das Ergänzungsverfahren liegt vielen
+ leicht zu lösen Sachaufgaben nicht nahe
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 48
+
+## F49
+Mögliche Zugänge schriftliche Subtraktion – Übersicht
+
+ Umgang mit dem Übertrag
+
+ Entbündeln Erweitern Auffüllen
+
+ Abziehen (Minus-
+ X X
+ Sprechweise)
+ Sprechweise
+
+ Ergänzen (Plus-
+ X X X
+ Sprechweise)
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 49
+
+## F50
+Sprechweisen der schriftlichen Subtraktion im Vergleich
+ Beispiel: 243 − 145 = 98 · gleiche Schreibweise, unterschiedliches Sprechen
+ Verfahren Sprechweise Was wird notiert?
+
+ „13 minus 5 gleich 8, schreibe 8. Entbündelung über dem Minuenden: 1 Zehner
+ Entbündeln + Abziehen
+ (Minus-Sprechweise)
+ 13 minus 4 gleich 9, schreibe 9. → 10 Einer (3 → 13), 1 Hunderter → 10
+ 1 minus 1 gleich 0.“ Zehner
+
+ „5 plus 8 gleich 13, schreibe 8.
+ Entbündeln + Ergänzen wie oben über dem Minuenden; das Ergebnis
+ (Plus-Sprechweise)
+ 4 plus 9 gleich 13, schreibe 9. steckt in der Mitte des Satzes
+ 1 plus 0 gleich 1.“
+
+ „13 minus 5 gleich 8, schreibe 8, übertrage 1.
+ Erweitern + Abziehen kleine 1 vor der Ziffer im Minuenden (10 Einer)
+ (Minus-Sprechweise)
+ 1 plus 4 gleich 5; 14 minus 5 gleich 9, schreibe 9, übertrage 1. und Übertrag 1 beim Subtrahenden (1 Zehner)
+ 1 plus 1 gleich 2; 2 minus 2 gleich 0.“
+
+ Erweitern + Ergänzen bzw. „5 plus 8 gleich 13, schreibe 8, übertrage 1. Übertrag beim Subtrahenden. Gleicher
+ Auffüllen + Ergänzen 1 plus 4 gleich 5; 5 plus 9 gleich 14, schreibe 9, übertrage 1. Wortlaut, andere Idee: Konstanz der Differenz
+ (Plus-Sprechweise) 1 plus 1 gleich 2; 2 plus 0 gleich 2.“ bzw. Auffüllen bis zum Minuenden
+
+ Abziehen: Das Ergebnis wird zuletzt gesprochen und zuletzt geschrieben – Sprechen und Schreiben passen zusammen.
+ Ergänzen: Gesprochen wird „Subtrahend plus Ergebnis gleich Minuend“ – nur das kleine Einspluseins nötig, aber das Ergebnis steht in der Mitte.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 50
+
+## F51
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 51
+
+## F52
+Einführung Multiplikation: Aktiv-entdeckendes Lernen & Fortschreitende Schematisierung
+
+ • zentral für ein konstruktivistisches Lernverständnis: Lernwege von den Kindern ausgehend zu
+ denken und zu strukturieren
+ • reines Erklären und Vormachen durch die Lehrkraft führt ggf. nur zu unverstanden abgespulten
+ Prozeduren → hohe Fehleranfälligkeit
+
+ Grundlage der Einführung sind die beiden didaktischen Prinzipien des Mathematiklernens:
+
+ Aktiv-entdeckendes Lernen & Fortschreitende Schematisierung
+
+ (Selter, 2017; Krauthausen, 2018)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 52
+
+## F53
+Teil der 10 Didaktische Prinzipien nach PIKAS (V02!)
+
+ Prinzip der zunehmenden Prinzip des aktiven Lernens
+ Schematisierung/Mathematisierung • Mathematiklernen als konstruktiver, aktiver Prozess
+ • kontextbezogene, bedeutungsvolle Lernangebote eröffnen, • vielfältige Gelegenheiten zum selbsttätigen,
+ die das Beschreiten eigener Lernwege initiieren selbstverantwortlichen Lernen; Eigenaktivität
+ • über eigene Vorgehensweisen nachdenken, gegenseitig • Auswahl ergiebiger Arbeitsmittel und reichhaltiger Aufgaben
+ austauschen, zur Diskussion stellen, miteinander • Beteiligung aller Lernenden
+ vergleichen • Austausch und Kommunikation über eigene Lösungswege
+ • Lernanregungen zu eleganten, effizienten, wenig und mathematische Denkweisen aufbauen und erhalten
+ fehleranfälligen Strategien, ohne den ‘einen, richtigen‘ Weg
+ vorzugeben → Aufbau eigener, flexibler Strategien ‚Schöne Päckchen‘ → Was fällt dir auf?
+ • Verkürzung und Schematisierung als effiziente Strategien
+ der Klasse etablieren
+ • Lernziele & Lerntempo können individuell sein und bleiben
+
+ Kultur der
+ eigenen Lernwege Ich – Du – Wir
+ https://kira.dzlm.de/node/137
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 53
+
+## F54
+Prinzip der fortschreitenden Schematisierung/ Mathematisierung
+
+ Die Fortschreitende Schematisierung nach dem niederländischen Mathematikdidaktiker Adri
+ Treffers ist ein Prinzip, mit dem Einführungen neuer Begriffe und Verfahren im
+ (Mathematik-)Unterricht gestaltet werden sollen.
+
+ Es beschreibt den Weg von individuellen Lösungswegen der Kinder hin zu Standardverfahren
+ durch zunehmendes Schematisieren, Verkürzen und Verinnerlichen.
+ Im Folgenden thematisieren wir ein Beispiel anhand der Einführung der schriftlichen Multiplikation
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 54
+
+## F55
+Prinzip des aktiv-entdeckenden Lernens
+
+ Aktiv-entdeckendes Lernen nach dem Mathematikdidaktiker Heinrich Winter setzt auf
+ herausfordernde Aufgaben und Eigenaktivität der Lernenden. Es kann in allen Phasen eines
+ Lernprozesses im Mathematikunterricht realisiert werden. Strukturiert wird es in 4 Phasen:
+
+ 1. Angebot einer „Herausfordernden Situation“ (Problem-/Aufgabenstellung entwickeln)
+ 2. Eigenständige Entwicklungen von Lösungen durch die Schüler:innen (Begriffsbildungen/
+ Lösungsverfahren entwickeln in Einzel-, Partner- oder Gruppenarbeit)
+ 3. Vorstellung und Sammlung der Ergebnisse durch die Lösenden (Integration und erste
+ Ausgestaltung vielfältiger Beziehungen)
+ 4. Arbeitsergebnisse bündeln, zusammenfassen, ordnen, korrigieren (Reflexion der
+ Lösungszugänge und Heurismen, Organisation und gezielte Versuche des Transfers).
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 55
+
+## F56
+Fortschreitende Schematisierung zur schriftlichen Multiplikation
+
+ Anders als bei der schriftlichen Addition, lässt sich das Verfahren der schriftlichen Multiplikation nicht direkt aus den halbschriftlichen
+ Strategien der Multiplikation ableiten.
+
+ Dies lässt sich über eine
+ wiederholte Addition lösen:
+ Je Spalte addiert man also die Durch Addition der Teilergebnisse Daraus lässt sich schließlich
+ Ziffer 6-mal, so dass sich eine ergibt sich das Gesamtprodukt: die abgekürzte Schreibweise
+ Zerlegung anbietet: ableiten
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 56
+
+## F57
+Fortschreitende Schematisierung zur schriftlichen Multiplikation
+
+ Überträge im "Kopf" merken –
+ z. B. mit den Fingern
+ Einführung des Normalverfahrens
+ 1. Multiplikation mit einstelligem Multiplikator
+ a) Notation der b) Sukzessive Notation mit gemerkten Überträgen:
+ Zwischenergebnisse • 6 mal 8 Einer gleich 48, schreibe 8 Einer, merke 4 Zehner.
+ • 6 mal 7 Zehner gleich 42 Zehner, plus 4 Zehner gleich 46 Zehner. Schreibe 6
+ Zehner, merke 4 Hunderter.
+ • 6 mal 3 Hunderter gleich 18 Hunderter, plus 4 Hunderter gleich 22 Hunderter.
+ Schreibe 22 Hunderter bzw. 2 Hunderter und 2 Tausender.
+
+ 2. Multiplikation mit Vielfachen von 10
+
+ Grundlage: Anwendung des Assoziativgesetzes
+ 378 ⋅ 6 ⋅ 10 = 378 ⋅ 6 ⋅ 10
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 57
+
+## F58
+Fortschreitende Schematisierung zur schriftlichen Multiplikation
+
+ 3. Multiplikation mit mehrstelligen Multiplikatoren mit Zwischenergebnissen
+
+ a) Multiplikation mit Vielfachem b) Multiplikation mit einstelliger c) Addition der Teilergebnisse
+ von 10 Zahl
+
+ Grundlage: Anwendung des Distributivgesetzes
+ 378 ⋅ 63 = 378 ⋅ 60 + 3
+ = 378 ⋅ 60 + 378 ⋅ 3
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 58
+
+## F59
+Fortschreitende Schematisierung zur schriftlichen Multiplikation
+
+ 3. Multiplikation mit mehrstelligen Multiplikatoren mit Übergang zur verkürzten Schreibweise und
+ Normalverfahren
+
+ Notation der Weglassen der Null(en) am Ende der
+ Zwischenergebnisse Zwischenergebnisse wobei
+ untereinander (stellengerecht) stellengerechte Position beibehalten
+ werden muss
+
+ (Padberg & Benz, 2021, S. 288)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 59
+
+## F60
+Überblick
+
+ • Rückblick: Warum halbschriftliches Rechnen so wichtig ist
+
+ • Die fundamentale Idee des Algorithmus
+
+ • Schriftliche Rechenverfahren allgemein
+
+ • Rechenverfahren der schriftlichen
+ • Addition
+ • Subtraktion
+ • Multiplikation
+ • Division
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 60
+
+## F61
+Einführung der schriftlichen Division
+
+ 738: 3 =
+
+ Schriftliche Division unter
+ Rückgriff auf das wiederholte
+ Subtrahieren
+ (1) Arbeit mit konkretem Material
+ (2) Sukzessive Verteilung ohne
+ Material
+
+ (Padberg & Benz, 2021, S. 305)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 61
+
+## F62
+Einführung der schriftlichen Division
+
+ Schriftliche Division unter Rückgriff auf das wiederholte Subtrahieren
+ (3) Verteilung größerer Portionen
+
+ → jede „Runde“ 10 € pro Kind bis alles Geld
+ verteilt ist → größere Portionen je Runde: 50 € pro Kind,
+ dann 30 € pro Kind, dann 1 € pro Kind
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 62
+
+## F63
+Einführung der schriftlichen Division
+
+ Schriftliche Division unter Rückgriff auf das wiederholte Subtrahieren
+ (4) Verteilung der jeweils größtmöglichen Portion je Runde
+ (5) Einführung des Normalverfahrens
+
+ Fortführung mit mehrstelligen Divisoren
+
+ → Verteilung größtmöglicher Portionen:
+ 80 € je Kind, dann 1 € je Kind
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 63
+
+## F64
+Einführung der schriftlichen Division
+
+ Schriftliche Division unter Rückgriff auf das wiederholte
+ Subtrahieren schriftlich, halbschriftlich oder im Kopf?
+ (5) Einführung des Normalverfahrens
+
+ → Übergang zum Normalverfahren
+
+ (Padberg & Benz, 2021, S. 320)
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 64
+
+## F65
+Grundvorstellungen der Division: Verteilen und Aufteilen
+
+ Verteilen (bisher genutzt) Aufteilen – „passt in“
+ „324 € werden an 4 Kinder verteilt. Wie viel bekommt jedes „324 € werden in Portionen zu 4 € aufgeteilt. Wie viele
+ Kind?“ Portionen gibt es?“
+
+ Gegeben: Anzahl der Teile (4 Kinder) Gegeben: Größe eines Teils (4 €)
+ Gesucht: Größe eines Teils (81 €) Gesucht: Anzahl der Teile (81 Portionen)
+ Handlung: reihum austeilen, Runde für Runde Frage: Wie oft passt die 4 in die 324?
+
+ Die Sprechweise im Normalverfahren nutzt das Aufteilen: 738 : 3 = 246
+ Wie oft passt die 3 in die 7? 2-mal. 2 mal 3 gleich 6, 7 minus 6 gleich 1. Zum Vergleich mit Stellenwerten (Verteilen):
+ 3 herunterholen: 13. 7 H : 3 = 2 H, Rest 1 H = 10 Z
+ Wie oft passt die 3 in die 13? 4-mal. 4 mal 3 gleich 12, 13 minus 12 gleich 13 Z : 3 = 4 Z, Rest 1 Z = 10 E
+ 1. 18 E : 3 = 6 E
+ 8 herunterholen: 18.
+ Wie oft passt die 3 in die 18? 6-mal. 6 mal 3 gleich 18, Rest 0. Der Wechsel vom Verteilen (Einführung) zum
+ „passt in“ (Sprechweise) muss ausdrücklich
+ thematisiert werden.
+
+ Beide Grundvorstellungen gehören zur Division; Kinder sollten Sachaufgaben beiden zuordnen und zwischen ihnen wechseln können.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 65
+
+## F66
+Take home messages
+
+ • Im Unterschied zu halbschriftlichen Rechenstrategien werden beim schriftlichen Rechnen klar
+ vorgegebene Verfahren bzw. Algorithmen gelernt. Dabei ist die Idee des Algorithmus eine fundamentale
+ Idee des Mathematikunterrichts.
+ • Die Thematisierung und das Lernen schriftlicher Rechenverfahren weisen eine Reihe von Vorteilen auf;
+ allerdings bergen sie auch die Gefahr, zu „kopflosem bzw. mechanischem“ Rechnen zu verleiten. Um dem
+ entgegenzuwirken ist ein konsequentes Zurückgreifen und In-Bezug-setzen zu halbschriftlichen Strategien
+ sowie zum Schätzen von (Teil-)Ergebnissen notwendig. Außerdem sollten Kinder in die Lage versetzt
+ werden, bewusst über die Verwendung von Kopfrechnen, halbschriftlichen oder schriftlichen
+ Vorgehensweisen je nach Aufgabe zu entscheiden.
+ • Obwohl es nur wenige Normalverfahren für das schriftliche Rechnen gibt, sollte eine Einführung vom Kind
+ aus erfolgend, also durch aktiv-entdeckende Unterrichtsgestaltung und fortschreitende Schematisierung.
+ So kann dem unverstandenen Abspulen von auswendig gelernten Schrittabfolgen und der damit
+ einhergehenden hohen Fehleranfälligkeit beim schriftlichen Rechnen vorgebeugt werden.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 66
+
+## F67
+Literatur
+
+ • Winter, H. (o.J.). Fundamentale Ideen in der Grundschule. https://grundschule.bildung-
+ rp.de/fileadmin/user_upload/grundschule.bildung-
+ rp.de/Downloads/Mathemathik/Winter_Inhalte_math_Lernens.pdf
+ • Wittmann, E. Ch. & Müller, G. N. (2020). Handbuch produktiver Rechenübungen. Band II:
+ Halbschriftliches und schriftliches Rechnen. Klett Kallmeyer.
+ • Krauthausen, G. (2018). Einführung in die Mathematikdidaktik – Grundschule. 4. Auflage.
+ Springer Spektrum.
+ • Selter, C. (2017). Guter Mathematikunterricht. Konzeptionelles und Beispiele aus dem Projekt
+ PIKAS. Cornelsen.
+ • Selter, Ch. (2000). Vorgehensweisen von Grundschüler(inne)n bei Aufgaben zur Addition und
+ Subtraktion im Zahlenraum bis 1000. Journal für Mathematikdidaktik, 21, 227–258.
+ • Padberg, F. & Benz, C. (2011). Didaktik der Arithmetik. Springer Spektrum.
+ • Padberg, G. & Benz, C. (2021). Didaktik der Arithmetik. Fundiert, vielseitig, praxisnah. Springer
+ Spektrum.
+
+7. Dezember 2026 Modul L1M-G1-A, WiSe 2026-27 67
