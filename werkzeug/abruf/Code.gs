@@ -234,7 +234,8 @@ function moodleEintrag_(token, fach, c) {
    POST {token, was: "datei", id: "…"} -> {ok, name, daten (base64)}   nur PDFs aus den Fachordnern unten
    Ab 5.65 schreibt der OLAT-Abruf im selben Workflow (werkzeug/olat/abruf.mjs) neue OLAT-Dateien direkt in die Fachordner (zielPfad_):
    POST {token, was: "olat-ablegen", fach, name, daten (base64)} -> {ok}   nur bekannte Fächer, höchstens 35 MB
-   POST {token, was: "olat-meldung", text}                        -> {ok}   Mail an Fabian, höchstens eine am Tag */
+   POST {token, was: "olat-meldung", text}                        -> {ok}   Mail an Fabian, höchstens eine am Tag
+   POST {token, was: "stand"}                                     -> {ok, stand}   letzter Moodle-Abruf („07.12.2026 19:30 · 0 neu · …“), ab 5.68 für den Wächter */
 var GITHUB_REPO = 'fabianch24/klausurtrainer', GITHUB_AUD = 'studium-abruf';
 var GITHUB_WORKFLOW = GITHUB_REPO + '/.github/workflows/vorlesungen.yml@refs/heads/main';
 function doPost(e) {
@@ -247,6 +248,7 @@ function doPost(e) {
     else if (d.was === 'olat-ablegen') aus = olatAblegen_(d); // OLAT-Abruf auf GitHub (ab 5.65, werkzeug/olat/abruf.mjs)
     else if (d.was === 'olat-meldung') aus = olatMeldung_(d);
     else if (d.was === 'liste') aus = { ok: true, dateien: folienListe_() };
+    else if (d.was === 'stand') aus = { ok: true, stand: PropertiesService.getUserProperties().getProperty('STAND') || '' }; // ab 5.68: letzter Moodle-Abruf für den Wächter auf GitHub
     else if (d.was === 'alle') aus = { ok: true, dateien: wissenListe_() };
     else if (d.was === 'datei') {
       var f = d.wissen ? wissenDatei_(String(d.id || '')) : folienListe_().filter(function (x) { return x.id === d.id; })[0];

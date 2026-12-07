@@ -3,7 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { ausCode, termine, berlin, vorlesungsTermine, folienPruefung, moodleFehlt, lauf } from "../werkzeug/waechter/pruefen.mjs";
+import { ausCode, termine, berlin, vorlesungsTermine, folienPruefung, moodleProblem, lauf } from "../werkzeug/waechter/pruefen.mjs";
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 let fehler = 0;
@@ -31,12 +31,12 @@ ok(p && p.neu.length === 0, "Ohne neue Vorlesungsfolie (Tutorium zählt nicht): 
 ok(!folienPruefung(vorlesungsTermine(plan), [morpho], Date.parse("2026-12-07T14:00:00Z")).some((x) => x.fach === "FW1 Sprachwissenschaft"), "Bis 4 Stunden nach dem Ende noch keine Meldung");
 ok(!folienPruefung(vorlesungsTermine(plan), [morpho], Date.parse("2026-12-09T12:00:00Z")).some((x) => x.fach === "FW1 Sprachwissenschaft"), "Nach 36 Stunden keine Meldung mehr");
 
-// Moodle-Abgleich: umbenannte Datei über die Größe erkannt
-const jetzt = Date.parse("2026-12-07T19:00:00Z");
-const m = [{ kurs: "Sb2", name: "VL8_Folien.pdf", groesse: 12345, zeit: jetzt - 10 * 36e5 }, { kurs: "Sb2", name: "neu.pdf", groesse: 999, zeit: jetzt - 36e5 },
-  { kurs: "Sb1", name: "Blatt.pdf", groesse: 777, zeit: jetzt - 8 * 36e5 }, { kurs: "Sb1", name: "alt.pdf", groesse: 5, zeit: jetzt - 40 * 864e5 }];
-const f = moodleFehlt(m, [{ name: "08. Vorlesung – Thema.pdf", groesse: 12345 }], jetzt);
-ok(f.length === 1 && f[0].name === "Blatt.pdf", "Moodle: fehlt nur, was über 6 Stunden da und nicht in Drive ist");
+// Moodle-Abruf im Google-Skript: Stand der Web-App
+const jetzt = Date.parse("2026-12-07T19:00:00Z"); // 20 Uhr Frankfurt
+ok(moodleProblem("07.12.2026 18:30 · 0 neu · 41 Dateien gesehen", jetzt) === null, "Moodle-Abruf vor 1,5 Stunden: gut");
+ok(/vor 2[0-9] Stunden/.test(moodleProblem("06.12.2026 21:11 · 0 neu · 41 Dateien gesehen", jetzt) || ""), "Moodle-Abruf seit fast einem Tag still: Problem");
+ok(/Problem/.test(moodleProblem("07.12.2026 18:30 · 0 neu · 0 Dateien gesehen · Moodle: Zugang abgelaufen, bitte Moodle neu verbinden", jetzt) || ""), "Abgelaufener Zugang: Problem");
+ok(!!moodleProblem("", jetzt), "Ohne Stand: Problem");
 
 // Ganzer Lauf: meldet einmal, schließt, wenn die Folien kommen
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "waechter-"));
@@ -46,8 +46,8 @@ const issues = [], rufe = [];
 const holen = async (url, o = {}) => { rufe.push((o.method || "GET") + " " + url); if (/\/issues$/.test(url)) { issues.push(JSON.parse(o.body)); return { ok: true, json: async () => ({ number: 41 }) }; } return { ok: true, json: async () => ({}) }; };
 let liste = [morpho];
 const K = { env: { GH_TOKEN: "x", GITHUB_REPOSITORY: "fabianch24/klausurtrainer", OLAT_BENUTZER: "u", OLAT_PASSWORT: "p" }, wurzel: tmp, holen, log: () => {}, jetzt: abends,
-  webApp: async (K2, b) => b.was === "liste" ? { ok: true, dateien: liste } : { ok: true, dateien: [{ name: "x.pdf", groesse: 12345 }] },
-  moodleDateien: async () => [m[0]] };
+  webApp: async (K2, b) => b.was === "liste" ? { ok: true, dateien: liste } : { ok: true, stand: mstand } };
+let mstand = "07.12.2026 18:30 · 0 neu · 41 Dateien gesehen";
 await lauf(K);
 ok(issues.length === 1 && /Sprachwissenschaft/.test(issues[0].title) && /@fabianch24/.test(issues[0].body), "Fehlende Folien: ein Issue mit Erwähnung");
 await lauf(K);
@@ -57,8 +57,9 @@ await lauf(K);
 ok(rufe.some((r) => /PATCH .*issues\/41$/.test(r)), "Folien später da: Issue wird geschlossen");
 const st = JSON.parse(fs.readFileSync(path.join(tmp, "vorlesungen/waechter.json"), "utf8"));
 ok(st.gemeldet["FW1 Sprachwissenschaft|2026-12-07"].erledigt, "Stand merkt sich das Erledigte");
-K.moodleDateien = async () => m; await lauf(K);
-ok(issues.some((i) => /Moodle-Abruf hängt: 1 Datei/.test(i.title)), "Moodle-Datei fehlt in Drive: Issue");
+ok(!issues.some((i) => /Moodle/.test(i.title)), "Moodle-Abruf läuft: keine Meldung");
+mstand = "05.12.2026 21:11 · 0 neu · 41 Dateien gesehen"; await lauf(K);
+ok(issues.some((i) => /Moodle-Abruf läuft nicht/.test(i.title) && /05\.12\. um 21:11/.test(i.body)), "Moodle-Abruf still: Issue mit letzter Zeit");
 await lauf(K);
 ok(issues.filter((i) => /Moodle/.test(i.title)).length === 1, "Moodle-Meldung höchstens einmal am Tag");
 fs.rmSync(tmp, { recursive: true, force: true });

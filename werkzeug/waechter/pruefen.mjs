@@ -3,17 +3,16 @@
 //  1. Folien nach der Vorlesung: Für jeden Vorlesungstermin laut Stundenplan (STUNDENPLAN_START in werkzeug/abruf/Code.gs), der 4 bis 36 Stunden
 //     vorbei ist, muss seit dem vorigen Termin des Fachs eine neue PDF unter <Fach>/Vorlesungen in Drive liegen. Bis 4 Stunden nach dem Ende
 //     versuchen es Google-Skript und dieser Ablauf weiter (Lauf 45 Minuten nach Ende, Moodle alle 3 Stunden), erst danach kommt eine Meldung.
-//  2. Moodle-Abruf: Liegt eine Datei seit über 6 Stunden in Moodle, aber nicht in Drive (weder gleicher Name noch gleiche Größe, also auch
-//     nach dem Umbenennen erkannt), läuft das Google-Skript „Studium-Abruf“ nicht (so am 05.–07.12.2026: Projekt im Papierkorb).
+//  2. Moodle-Abruf: Lief der Abruf im Google-Skript „Studium-Abruf“ über 7 Stunden nicht (so am 05.–07.12.2026: Projekt im Papierkorb) oder meldet
+//     er einen Fehler (z. B. abgelaufener Zugang), kommt eine Meldung. Ein eigener Moodle-Abgleich geht nicht: Moodle-GU lehnt login/token.php ab (invalidlogin, Uni-Login).
 // Meldung als GitHub-Issue mit Erwähnung, das schickt Fabian eine Mail. Je Termin bzw. je Tag höchstens einmal (vorlesungen/waechter.json).
-// Kommen die Folien später doch, schließt der Wächter das Issue mit einem Kommentar (wieder eine Mail). Nur lesend gegenüber Moodle.
+// Kommen die Folien später doch, schließt der Wächter das Issue mit einem Kommentar (wieder eine Mail). Ändert nichts in Moodle, OLAT oder Drive.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const MOODLE = "https://moodle.studiumdigitale.uni-frankfurt.de/moodle";
 const STUNDE = 36e5, TAG = 24 * STUNDE;
-export const WARTEN = 4 * STUNDE, FENSTER = 36 * STUNDE, MOODLE_ALT = 6 * STUNDE, MOODLE_TAGE = 14;
+export const WARTEN = 4 * STUNDE, FENSTER = 36 * STUNDE, MOODLE_ALT = 7 * STUNDE;
 
 // Stundenplan, Ferien und ausgelassene Kurse aus Code.gs, damit es nur eine Quelle gibt
 export function ausCode(code) {
@@ -60,34 +59,17 @@ export function folienPruefung(jeFach, liste, jetzt) {
   }
   return aus;
 }
-// Moodle-Dateien, die seit über 6 Stunden (und höchstens 14 Tage) da sind, aber nicht in Drive. alle: Antwort „alle“ der Web-App
-export function moodleFehlt(moodle, alle, jetzt) {
-  const namen = new Set(alle.map((d) => String(d.name).toLowerCase())), groessen = new Set(alle.map((d) => d.groesse));
-  return moodle.filter((m) => /\.(pdf|docx|pptx|txt|md)$/i.test(m.name) && m.groesse <= 30 * 1024 * 1024 && m.zeit < jetzt - MOODLE_ALT && m.zeit > jetzt - MOODLE_TAGE * TAG
-    && !namen.has(m.name.toLowerCase()) && !groessen.has(m.groesse));
+// Letzter Lauf des Moodle-Abrufs im Google-Skript (Antwort „stand“ der Web-App, z. B. „07.12.2026 19:30 · 0 neu · 41 Dateien gesehen“).
+// Liefert null, wenn alles gut ist, sonst den Grund. Der Zeitauslöser läuft alle 3 Stunden, nach 7 Stunden ohne Lauf stimmt etwas nicht.
+export function moodleProblem(stand, jetzt) {
+  const m = /^(\d\d)\.(\d\d)\.(\d{4}) (\d\d:\d\d)/.exec(String(stand || ""));
+  if (!m) return "Das Google-Skript hat noch keinen Stand des Moodle-Abrufs.";
+  const zeit = berlin(m[3] + "-" + m[2] + "-" + m[1], m[4]), alt = jetzt - zeit;
+  if (alt > MOODLE_ALT) return "Der Moodle-Abruf im Google-Skript lief zuletzt am " + m[1] + "." + m[2] + ". um " + m[4] + " Uhr, also vor " + Math.round(alt / STUNDE) + " Stunden (sonst alle 3 Stunden).";
+  if (/abgelaufen|abgelehnt|Fehler|HTTP|nicht verbunden/i.test(stand)) return "Der Moodle-Abruf meldet ein Problem: " + String(stand).slice(0, 300);
+  return null;
 }
 const datumText = (k) => new Date(k + "T12:00:00Z").toLocaleDateString("de-DE", { weekday: "long", day: "2-digit", month: "2-digit", timeZone: "UTC" });
-
-async function moodleDateien(K, auslassen) {
-  const { env, holen } = K;
-  const r = await holen(MOODLE + "/login/token.php", { method: "POST", body: new URLSearchParams({ username: env.OLAT_BENUTZER, password: env.OLAT_PASSWORT, service: "moodle_mobile_app" }).toString(), headers: { "content-type": "application/x-www-form-urlencoded" }, redirect: "error", signal: AbortSignal.timeout(60000) });
-  const antwort = await r.json().catch(() => ({})), token = antwort.token;
-  if (!/^[0-9a-f]{32}$/i.test(token || "")) throw new Error("kein Moodle-Zugang (HTTP " + r.status + ", " + String(antwort.errorcode || antwort.error || "ohne Grund").slice(0, 120) + ")");
-  const ruf = async (fn, args = {}) => {
-    const b = new URLSearchParams({ wstoken: token, wsfunction: fn, moodlewsrestformat: "json", ...args });
-    const j = await (await holen(MOODLE + "/webservice/rest/server.php", { method: "POST", body: b.toString(), headers: { "content-type": "application/x-www-form-urlencoded" }, signal: AbortSignal.timeout(60000) })).json();
-    if (j && j.exception) throw new Error(fn + ": " + (j.errorcode || j.message));
-    return j;
-  };
-  const info = await ruf("core_webservice_get_site_info"), jetzt = Date.now() / 1000, aus = [];
-  const kurse = (await ruf("core_enrol_get_users_courses", { userid: String(info.userid) }))
-    .filter((k) => k.visible !== 0 && (!k.enddate || k.enddate > jetzt - 60 * 86400) && !auslassen.some((r2) => r2.test(k.fullname + " " + k.shortname)));
-  for (const k of kurse) for (const a of await ruf("core_course_get_contents", { courseid: String(k.id) })) for (const m of a.modules || []) {
-    if (m.uservisible === false || (m.modname !== "resource" && m.modname !== "folder")) continue;
-    for (const c of m.contents || []) if (c.type === "file" && c.fileurl) aus.push({ kurs: k.shortname || k.fullname, name: c.filename, groesse: c.filesize || 0, zeit: (c.timemodified || 0) * 1000 });
-  }
-  return aus;
-}
 
 async function issue(K, titel, text) { // GitHub-Issue mit Erwähnung: GitHub schickt Fabian eine Mail
   const { env, holen } = K;
@@ -133,22 +115,20 @@ export async function lauf(K) {
     }
   } catch (e) { log("[wächter] Folien prüfen ging nicht: " + e.message); }
 
-  // 2. Läuft der Moodle-Abruf im Google-Skript?
-  if (env.OLAT_BENUTZER && env.OLAT_PASSWORT) {
+  // 2. Läuft der Moodle-Abruf im Google-Skript? (Antwort „stand“ ab 5.68; ältere Bereitstellungen antworten mit Fehler „was“)
+  const heute = new Date(jetzt).toISOString().slice(0, 10);
+  let problem = null;
+  try { problem = moodleProblem((await webApp(K, { was: "stand" })).stand, jetzt); }
+  catch (e) { problem = /Web-App: was/.test(e.message) ? null : "Die Web-App des Google-Skripts antwortet nicht richtig: " + e.message; if (!problem) log("[wächter] Web-App kennt „stand“ noch nicht (alte Bereitstellung)."); }
+  ergebnis.moodle = problem;
+  log("[wächter] Moodle-Abruf: " + (problem || "läuft."));
+  if (problem && !stand.gemeldet["moodle|" + heute]) {
     try {
-      const [moodle, alle] = [await (K.moodleDateien || moodleDateien)(K, plan.auslassen), (await webApp(K, { was: "alle" })).dateien || []];
-      const fehlt = moodleFehlt(moodle, alle, jetzt), heute = new Date(jetzt).toISOString().slice(0, 10);
-      ergebnis.moodle = fehlt;
-      log("[wächter] Moodle: " + moodle.length + " Dateien, " + fehlt.length + " seit über 6 Stunden nicht in Drive.");
-      if (fehlt.length && !stand.gemeldet["moodle|" + heute]) {
-        const nr = await issue(K, "Moodle-Abruf hängt: " + fehlt.length + (fehlt.length === 1 ? " Datei fehlt" : " Dateien fehlen") + " in Drive",
-          "Diese Dateien liegen seit über 6 Stunden in Moodle, aber nicht in Drive › Studium:\n" + fehlt.slice(0, 15).map((m) => "- " + m.kurs + ": " + m.name + " (" + new Date(m.zeit).toLocaleString("de-DE", { timeZone: "Europe/Berlin" }) + ")").join("\n")
-          + "\n\nWahrscheinlich läuft das Google-Skript „Studium-Abruf“ nicht. Bitte prüfen: script.google.com/home/triggers (Auslöser „abrufen“ vorhanden?) und der Papierkorb von script.google.com (so war es am 05.12.2026). "
-          + "Hast du eine dieser Dateien absichtlich gelöscht, kannst du das Issue einfach schließen.");
-        stand.gemeldet["moodle|" + heute] = { zeit: new Date(jetzt).toISOString(), issue: nr };
-      }
-    } catch (e) { log("[wächter] Moodle prüfen ging nicht: " + e.message); }
-  } else log("[wächter] Ohne HRZ-Zugang kein Moodle-Abgleich.");
+      const nr = await issue(K, "Moodle-Abruf läuft nicht", problem + "\n\nBitte prüfen: script.google.com/home/triggers (Auslöser „abrufen“ vorhanden?) und der Papierkorb von script.google.com (so war es am 05.12.2026, das Projekt heißt „Studium-Abruf“). "
+        + "Steht „Zugang abgelaufen“ da, muss der Moodle-Zugang neu eingetragen werden: GitHub kann ihn nicht selbst erneuern, weil Moodle-GU die App-Anmeldung mit dem HRZ-Passwort ablehnt (invalidlogin). Claude kann das am PC übernehmen.");
+      stand.gemeldet["moodle|" + heute] = { zeit: new Date(jetzt).toISOString(), issue: nr };
+    } catch (e) { log("[wächter] Meldung ging nicht: " + e.message); }
+  }
 
   for (const k of Object.keys(stand.gemeldet)) if (Date.parse(stand.gemeldet[k].zeit) < jetzt - 45 * TAG) delete stand.gemeldet[k];
   if (JSON.stringify(stand) !== vorher) { fs.writeFileSync(standPfad, JSON.stringify(stand, null, 1) + "\n"); ausgabe("zustand", "1"); }
