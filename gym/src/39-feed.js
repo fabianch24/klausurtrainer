@@ -1,9 +1,27 @@
 /* ---------- Feed (ab 3.15, Fabians Wunsch „Feed, in dem Nutzer ihre Workouts mit Bild posten, ähnlich wie Strava“) ----------
-   Wer angemeldet ist, postet ein beendetes Training mit optionalem Foto und kurzem Text. Alle Angemeldeten sehen alle Posts, die neuesten zuerst.
+   Wer angemeldet ist, postet ein beendetes Training mit optionalem Foto und kurzem Text. Ab 3.21 sehen nur die eigenen Freunde die Posts (Feld „sicht“), die neuesten zuerst.
    Firebase Storage gibt es nur im kostenpflichtigen Blaze-Tarif. Deshalb verkleinert der Browser das Foto (JPEG, höchstens 1080 px, unter
    BILD_MAX Zeichen) und es liegt als data:-Adresse direkt im Post-Dokument feed/<uid>_<training> (Firestore erlaubt 1 MB pro Dokument).
    Regel „feed“ in src/firestore.rules: lesen alle Angemeldeten, schreiben und löschen nur die Person selbst, „Stark“ (likes) darf jede:r nur für sich setzen. */
-const FEED = "feed", FEED_SEITE = 10, BILD_MAX = 400000;
+const FEED = "feed", FEED_SEITE = 10, FEED_MAX = 100, BILD_MAX = 400000;
+// Ab 3.21 (Fabian: Feed „nur meine Freunde“): Jeder Post trägt „sicht“ = eigene Kennung und die der Freunde. Die Regel lässt nur diese lesen,
+// der Feed fragt mit array-contains nach der eigenen Kennung (ohne Sortierung in Firestore, sonst bräuchte es einen eigenen Index) und sortiert im Browser.
+// Ändern sich die Freunde, bekommen die eigenen Posts die neue Liste (feedSichtAbgleich), so sehen neue Freunde auch ältere Posts.
+async function sichtListe() {
+  if (!S.freunde || !S.freunde.liste) await freundeLaden();
+  const l = ((S.freunde && S.freunde.liste) || []).map((x) => x.uid).filter(Boolean);
+  return [S.nutzer.uid, ...[...new Set(l)].sort()].slice(0, 300);
+}
+async function feedSichtAbgleich() {
+  if (!S.nutzer || !FB.fs || !S.freunde || S.freunde.fehler) return;
+  const soll = [S.nutzer.uid, ...[...new Set(S.freunde.liste.map((x) => x.uid).filter(Boolean))].sort()].slice(0, 300), schluessel = S.nutzer.uid + ":" + soll.join(",");
+  if (ls.get("kb-feedsicht", "") === schluessel) return;
+  try {
+    const snap = await FB.fs.getDocs(FB.fs.query(FB.fs.collection(FB.db, FEED), FB.fs.where("uid", "==", S.nutzer.uid), FB.fs.limit(FEED_MAX)));
+    for (const d of snap.docs) if (JSON.stringify(d.data().sicht || []) !== JSON.stringify(soll)) await FB.fs.updateDoc(feedDok(d.id), { sicht: soll });
+    ls.set("kb-feedsicht", schluessel);
+  } catch (e) { /* nächstes Mal */ }
+}
 const feedDok = (id) => FB.fs.doc(FB.db, FEED, id);
 
 // Foto im Browser verkleinern: längste Seite 1080 px, JPEG; wird die Datei zu groß, kleiner und stärker komprimiert
@@ -37,9 +55,9 @@ async function feedPosten(D) {
   if (!tr || !S.nutzer || !FB.fs || D.laeuft) return;
   D.laeuft = true; render();
   try {
-    const id = S.nutzer.uid + "_" + tr.id, post = postVon(tr, D.text, D.bild);
+    const id = S.nutzer.uid + "_" + tr.id, post = postVon(tr, D.text, D.bild); post.sicht = await sichtListe();
     await FB.fs.setDoc(feedDok(id), post);
-    S.feedRegeln = true; S.dialog = null; S.feed = null; S.hinweis = "Gepostet. Alle im Kraftbuch sehen es jetzt im Feed.";
+    S.feedRegeln = true; S.dialog = null; S.feed = null; S.hinweis = "Gepostet. Deine Freunde sehen es jetzt im Feed.";
     zeige("feed");
   } catch (e) {
     D.laeuft = false;
@@ -49,20 +67,18 @@ async function feedPosten(D) {
   }
 }
 async function feedLaden(mehr) {
+  if (mehr && S.feed) { S.feed.zeigen = (S.feed.zeigen || FEED_SEITE) + FEED_SEITE; return render(); } // ältere Posts sind schon geladen
   if (!S.nutzer || !FB.fs || S.feedLaedt) return;
   S.feedLaedt = true;
-  const alt = mehr && S.feed ? S.feed : null;
+  const zeigen = (S.feed && S.feed.zeigen) || FEED_SEITE;
   try {
-    const teile = [FB.fs.collection(FB.db, FEED), FB.fs.orderBy("t", "desc")];
-    if (alt && alt.letzt) teile.push(FB.fs.startAfter(alt.letzt));
-    teile.push(FB.fs.limit(FEED_SEITE));
-    const snap = await FB.fs.getDocs(FB.fs.query(...teile));
-    const neu = snap.docs.map((x) => ({ id: x.id, ...x.data() }));
-    S.feed = { posts: [...(alt ? alt.posts : []), ...neu.filter((p) => !(alt && alt.posts.some((q) => q.id === p.id)))], letzt: snap.docs[snap.docs.length - 1] || (alt && alt.letzt) || null, ende: snap.docs.length < FEED_SEITE, t: jetzt() };
-    S.feedRegeln = true; if (!alt) cacheSetzen("kb-feed", S.feed.posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
+    const snap = await FB.fs.getDocs(FB.fs.query(FB.fs.collection(FB.db, FEED), FB.fs.where("sicht", "array-contains", S.nutzer.uid), FB.fs.limit(FEED_MAX)));
+    const posts = snap.docs.map((x) => ({ id: x.id, ...x.data() })).sort((a, b) => (b.t || 0) - (a.t || 0));
+    S.feed = { posts, zeigen, t: jetzt() };
+    S.feedRegeln = true; cacheSetzen("kb-feed", posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
   } catch (e) {
     if (verweigert(e)) S.feedRegeln = false;
-    S.feed = { posts: alt ? alt.posts : [], letzt: alt && alt.letzt, ende: true, t: jetzt(), fehler: !verweigert(e) };
+    S.feed = { posts: S.feed ? S.feed.posts : [], zeigen, t: jetzt(), fehler: !verweigert(e) };
   } finally { S.feedLaedt = false; }
   if (S.ansicht === "feed") renderLeise();
 }
@@ -151,13 +167,13 @@ function postKarte(p) {
 function viewFeed() {
   const teil = S.para.teil === "freunde" ? "freunde" : "feed";
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Freunde"),
-    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["feed", "Feed"], ["freunde", "Wochenstand"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige("feed", { teil: k }) }, t))),
+    h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["feed", "Feed"], ["freunde", "Freunde"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige("feed", { teil: k }) }, t))),
     teil === "feed" ? h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst.") : null);
   if (teil === "freunde") return [kopf, ...viewFreunde()];
   if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
     h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "feed-zu-mehr", "klein haupt")))];
-  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) S.feed = { posts: c, letzt: null, ende: false, t: 0, alt: true }; } // ab 3.20: sofort den letzten Stand zeigen
+  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) S.feed = { posts: c, zeigen: FEED_SEITE, t: 0, alt: true }; } // ab 3.20: sofort den letzten Stand zeigen
   if (!S.feed || jetzt() - S.feed.t > 60000) feedLaden();
   const F = S.feed || { posts: [] }, letztes = trainingsNeu()[0];
   return [kopf,
@@ -165,9 +181,9 @@ function viewFeed() {
       : h("p", { class: "klein leise" }, "Nach deinem ersten Training kannst du es hier posten."),
     S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,
     F.fehler ? h("p", { class: "karte klein fehler", "data-k": "feed-fehler" }, "Der Feed lädt gerade nicht. Bist du online?") : null,
-    !S.feed ? leer("Feed wird geladen …") : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer("Noch keine Posts. Poste dein letztes Training als Erstes!") : null,
-    h("div", { class: "stapel", "data-k": "feed-liste" }, F.posts.map(postKarte)),
-    F.posts.length && !F.ende ? knopf(S.feedLaedt ? "Lädt …" : "Ältere Posts laden", () => feedLaden(true), "feed-mehr", "zweit breit") : null];
+    !S.feed ? leer("Feed wird geladen …") : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer("Noch keine Posts von dir oder deinen Freunden. Poste dein letztes Training als Erstes!") : null,
+    h("div", { class: "stapel", "data-k": "feed-liste" }, F.posts.slice(0, F.zeigen || FEED_SEITE).map(postKarte)),
+    F.posts.length > (F.zeigen || FEED_SEITE) ? knopf(S.feedLaedt ? "Lädt …" : "Ältere Posts laden", () => feedLaden(true), "feed-mehr", "zweit breit") : null];
 }
 // Blatt „Im Feed posten“ (Dialog art „posten“, aufgerufen aus der Zusammenfassung, dem Training im Verlauf und dem Feed)
 function postenDialog(D, zu) {

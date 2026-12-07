@@ -306,10 +306,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     });
     await p.waitForSelector(k('freund-leaUid123456'));
     const lea = await p.textContent(k('freund-leaUid123456')), tom = await p.textContent(k('freund-tomUid1234567'));
-    ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea), 'Freunde: Wochenstand von Lea (Trainings, Sätze, Serie, zuletzt, Rekord)');
+    ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea) && /Lea hat Push trainiert/.test(await p.textContent(k('freunde-neuigkeiten'))), 'Freunde: Lea mit Neuigkeiten (Trainings, Sätze, Serie, zuletzt, Rekord)');
     ok(/Lea hat mit dir trainiert: Beine am/.test(lea) && !/2 Mal/.test(lea), 'Freunde: Lea hat mich als Trainingspartner eingetragen');
     ok(/Zusammen trainiert: 1 Mal/.test(lea), 'Zusammen trainiert zählt auch, wenn nur Lea mich eingetragen hat (3.17)');
-    ok(/Tom/.test(tom) && /Noch kein Wochenstand/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
+    ok(/Tom/.test(tom) && /Noch nicht im Kraftbuch aktiv/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
     ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
     // Freund als Trainingspartner auswählen (3.11.1)
@@ -341,23 +341,28 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, breite, breite === 360 ? 'dark' : 'light');
     await p.evaluate(() => {
       const K = window.__kb, DB = window.__fsDB = {}, jetzt = Date.now();
-      for (let i = 0; i < 12; i++) DB['feed/leaUid123456_' + i] = { uid: 'leaUid123456', name: 'Lea', t: jetzt - (i + 1) * 3600000, titel: 'Beine ' + i, text: i ? '' : 'Neuer Rekord beim Kreuzheben, mit einem langen Text, der auf schmalen Bildschirmen sauber umbrechen muss.', dauer: 62, saetze: 18, kg: 5400, uebungen: ['Kniebeuge', 'Kreuzheben'], likes: [] };
+      for (let i = 0; i < 12; i++) DB['feed/leaUid123456_' + i] = { uid: 'leaUid123456', sicht: ['leaUid123456', 'ichUid12345'], name: 'Lea', t: jetzt - (i + 1) * 3600000, titel: 'Beine ' + i, text: i ? '' : 'Neuer Rekord beim Kreuzheben, mit einem langen Text, der auf schmalen Bildschirmen sauber umbrechen muss.', dauer: 62, saetze: 18, kg: 5400, uebungen: ['Kniebeuge', 'Kreuzheben'], likes: [] };
       const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
       K.FB.db = {};
       K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, ...t) => ({ n: t.join('/') }), orderBy: (f, r) => ({ orderBy: f, r }), limit: (n) => ({ limit: n }), startAfter: (d) => ({ startAfter: d }),
-        query: (c, ...teile) => ({ c, teile }), arrayUnion: (u) => ({ dazu: u }), arrayRemove: (u) => ({ weg: u }),
+        query: (c, ...teile) => ({ c, teile }), where: (f, op, v) => ({ wo: { f, op, v } }), arrayUnion: (u) => ({ dazu: u }), arrayRemove: (u) => ({ weg: u }),
         getDocs: async (q) => { if (!window.__kb.S.nutzer) nein(); if (/kommentare/.test(q.c.n) && window.__kommRegeln === false) nein(); const auf = q.teile.some((x) => x.r === 'asc');
           let l = Object.entries(DB).filter(([x]) => x.startsWith(q.c.n + '/') && !x.slice(q.c.n.length + 1).includes('/')).map(([x, v]) => ({ id: x.slice(q.c.n.length + 1), data: () => v })).sort((x, y) => (auf ? 1 : -1) * (x.data().t - y.data().t));
+          const wo = q.teile.find((x) => x.wo); if (wo) { const { f, op, v } = wo.wo; if (q.c.n === 'feed' && !(op === 'array-contains' && f === 'sicht' && v === window.__kb.S.nutzer.uid) && !(op === '==' && f === 'uid' && v === window.__kb.S.nutzer.uid)) nein();
+            l = l.filter((x) => (op === 'array-contains' ? (x.data()[f] || []).includes(v) : x.data()[f] === v)); }
+          if (q.c.n === 'feed' && !wo) nein(); // ab 3.21: der Feed darf nur nach der eigenen Kennung fragen
           const sa = q.teile.find((x) => x.startAfter), li = q.teile.find((x) => x.limit); if (sa) l = l.slice(l.findIndex((x) => x.id === sa.startAfter.id) + 1); return { docs: l.slice(0, li ? li.limit : 99) }; },
         setDoc: async (r, v) => { const ich = window.__kb.S.nutzer.uid; if (v.uid !== ich || JSON.stringify(v).length > 1000000) nein(); if (/kommentare/.test(r.pfad) && (r.pfad.split('/').length !== 4 || v.text.length > 300)) nein(); DB[r.pfad] = JSON.parse(JSON.stringify(v)); },
-        updateDoc: async (r, v) => { const d = DB[r.pfad], ich = window.__kb.S.nutzer.uid; if (Object.keys(v).join() !== 'likes') nein(); const x = v.likes;
+        updateDoc: async (r, v) => { const d = DB[r.pfad], ich = window.__kb.S.nutzer.uid; if (Object.keys(v).join() === 'sicht' && d.uid === ich && v.sicht.includes(ich)) { d.sicht = v.sicht; return; } if (Object.keys(v).join() !== 'likes') nein(); const x = v.likes;
           if (x.dazu) { if (x.dazu !== ich) nein(); d.likes = [...new Set([...(d.likes || []), ich])]; } else { if (x.weg !== ich) nein(); d.likes = (d.likes || []).filter((u) => u !== ich); } },
         deleteDoc: async (r) => { const ich = window.__kb.S.nutzer.uid, post = DB[r.pfad.split('/').slice(0, 2).join('/')]; if (DB[r.pfad].uid !== ich && !(/kommentare/.test(r.pfad) && post && post.uid === ich)) nein(); delete DB[r.pfad]; } };
     });
+    await p.evaluate(() => { window.__fsDB['feed/fremdUid1234_1'] = { uid: 'fremdUid1234', name: 'Fremd', t: Date.now(), titel: 'Geheim', sicht: ['fremdUid1234'] }; });
     await p.click(k('tab-feed')); await p.waitForSelector(k('feed-anmelden'));
     ok(true, breite + ' px: Feed ohne Anmeldung zeigt den Hinweis auf Mehr');
     await p.evaluate(() => { window.__kb.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian Chudzik' }; window.__kb.render(); });
     await p.waitForSelector(k('post-leaUid123456_0'));
+    ok(!(await p.$(k('post-fremdUid1234_1'))), 'Feed nur von Freunden: fremder Post unsichtbar (3.21)');
     ok((await p.$$('[data-k^="post-leaUid"]')).length === 10 && /Lea/.test(await p.textContent(k('post-leaUid123456_0'))) && /Neuer Rekord/.test(await p.textContent(k('post-leaUid123456_0'))), 'Feed zeigt die neuesten 10 Posts mit Name und Text');
     await p.click(k('feed-mehr')); await p.waitForSelector(k('post-leaUid123456_11'));
     ok(!(await p.$(k('feed-mehr'))), 'Ältere Posts laden zeigt die restlichen, danach kein Knopf mehr');
@@ -381,7 +386,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.fill(k('posten-text'), 'Guter Push-Tag');
     await p.click(k('posten-los')); await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/ichUid12345_')));
     const mein = await p.evaluate(() => Object.entries(window.__fsDB).find(([x]) => x.startsWith('feed/ichUid12345_')));
-    ok(mein[1].text === 'Guter Push-Tag' && mein[1].name === 'Fabian' && /^data:image\/jpeg;base64,/.test(mein[1].bild) && mein[1].saetze === 1 && Object.keys(mein[1]).every((x) => ['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes'].includes(x)), 'Post mit Foto liegt in feed/<uid>_<training>, nur erlaubte Felder');
+    ok(mein[1].text === 'Guter Push-Tag' && mein[1].name === 'Fabian' && /^data:image\/jpeg;base64,/.test(mein[1].bild) && mein[1].saetze === 1 && Object.keys(mein[1]).every((x) => ['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes', 'sicht'].includes(x)) && mein[1].sicht[0] === 'ichUid12345', 'Post mit Foto liegt in feed/<uid>_<training>, nur erlaubte Felder');
     const pid = mein[0].split('/')[1]; await p.waitForSelector(k('post-' + pid) + ' img.post-bild');
     ok(await p.evaluate(() => window.__kb.S.ansicht) === 'feed' && await p.evaluate((x) => document.querySelector('[data-k="post-' + x + '"]') === document.querySelector('[data-k^="post-"]'), pid), 'Nach dem Posten steht der eigene Post mit Foto oben im Feed');
     await p.waitForTimeout(300);
@@ -519,8 +524,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!!(await p.$('.ki-leer .ki-chip')), 'KI-Chat: leer mit Vorschlägen');
     await p.fill(k('studien-frage'), 'Wie lange Pause?'); await p.press(k('studien-frage'), 'Enter'); await p.waitForSelector(k('studien-antwort-0'));
     ok(await p.locator('.ki-blase.ich').count() === 1 && await p.inputValue(k('studien-frage')) === '', 'KI-Chat: Frage als Blase, Eingabefeld wieder leer');
-    const blatt = await p.evaluate(() => { const d = document.querySelector('[data-k="dialog-ki"]').getBoundingClientRect(), f = document.querySelector('.ki-fuss').getBoundingClientRect(); return { h: d.height / innerHeight, unten: innerHeight - f.bottom }; });
-    ok(blatt.h > 0.85 && blatt.unten < 2, 'KI-Chat: Blatt fast bildschirmhoch, Eingabe ganz unten (' + blatt.h.toFixed(2) + ')');
+    const blatt = await p.evaluate(() => { const d = document.querySelector('[data-k="dialog-ki"]').getBoundingClientRect(), f = document.querySelector('.ki-fuss').getBoundingClientRect(); return { h: d.height / innerHeight, unten: d.bottom - f.bottom }; });
+    ok(blatt.h > 0.4 && blatt.h < 0.72 && Math.abs(blatt.unten) < 2, 'KI-Chat: Popout, nicht ganzes Fenster, Eingabe unten im Popout (' + blatt.h.toFixed(2) + ')');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.dialog = null; K.render(); });
     await p.click(k('tab-mehr')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
     const aussehen = await p.evaluate(() => [document.documentElement.dataset.farbe, document.documentElement.dataset.modus, getComputedStyle(document.documentElement).getPropertyValue('--papier').trim()]);

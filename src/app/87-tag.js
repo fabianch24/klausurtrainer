@@ -463,17 +463,3 @@ function viewTag() {
   // ab 5.66: „Diese Woche“ und „Neu aus Moodle und OLAT“ entfallen (Fabian: unnötig), die Folien öffnet der Stundenplan
   return [kopf, suche, klausurenTeil(), abgabenTeil(), stundenplanTeil()];
 }
-// Kurzer Blick auf der Startseite (nur für Fabian): Klausur in den nächsten zwei Wochen (ab 5.51), nächste offene Abgabe und nächste Veranstaltung (ab 5.40)
-function tagKarte() {
-  if (!tagSichtbar()) return null;
-  tagFrisch(15);
-  const d = S.tag.daten || {}, naechste = planNaechste(1)[0], ab = (abgabenListe() || []).find((x) => !x.erledigt && !x.unsicher), kl = klausurenBald()[0];
-  return h("button", { class: "blatt flach tag-karte", type: "button", "data-k": "tag-karte", onclick: () => geh("tag") },
-    h("div", { class: "ic-box" }, ic("kalender")),
-    h("div", { class: "stapel dehn", style: "gap:2px;text-align:left" },
-      h("span", { class: "fett" }, "Mein Tag"),
-      kl ? h("span", { class: "klein", "data-k": "tag-karte-klausur" }, h("span", { class: "fett" }, "Klausur " + klausurWann(kl) + ": "), umbrechbar(kl.kurz)) : null,
-      ab ? h("span", { class: "klein" + (fristTage(ab.faellig) < 0 ? " fehler" : ""), "data-k": "tag-karte-abgabe" }, h("span", { class: "fett" }, "Abgabe " + fristWann(ab) + ": "), umbrechbar(ab.titel) + " (" + fachAnzeige(ab.fach) + ")") : null,
-      h("span", { class: "klein leise", "data-k": "tag-karte-plan" }, naechste ? tagName(naechste.key) + " " + naechste.von + ": " + umbrechbar(naechste.kurz || naechste.titel) + (naechste.ort ? " (" + umbrechbar(naechste.ort.split(",").pop().trim()) + ")" : "")
-        : planDaten() ? "Keine Veranstaltungen in den nächsten Wochen" : S.tag.fehler && !S.tag.laedt ? S.tag.fehler : "Stundenplan lädt …")));
-}

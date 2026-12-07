@@ -401,6 +401,24 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 @media (prefers-reduced-motion: reduce) { button:not(:disabled):active { transform: none; } }
 /* Freunde (ab 3.7) */
 .freund .avatar, [data-k=mit-freunde] .avatar { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--blau), var(--violett)); }
+/* Freunde ab 3.21: Leiste mit Ringen, Neuigkeiten, kompakte Karten */
+.freunde-leiste { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.freunde-leiste::-webkit-scrollbar { display: none; }
+.freund-blase { flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 64px; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.freund-blase .avatar { width: 56px; height: 56px; font-size: 22px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--blau), var(--violett));
+  box-shadow: 0 0 0 3px var(--papier), 0 0 0 5px var(--linie-2); }
+.freund-blase.woche .avatar { box-shadow: 0 0 0 3px var(--papier), 0 0 0 5px var(--blau); }
+.freund-blase.heute .avatar { box-shadow: 0 0 0 3px var(--papier), 0 0 0 5px var(--gruen); }
+.freund-blase.klein { min-width: 0; } .freund-blase.klein .avatar { width: 40px; height: 40px; font-size: 17px; }
+.neu-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.neu-eintrag { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--linie); font-size: 15px; line-height: 1.35; }
+.neu-eintrag:first-child { border-top: 0; }
+.neu-symbol { flex: none; width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: var(--blau-hell); color: var(--blau); }
+.neu-symbol .ic { width: 17px; height: 17px; }
+.art-rekord .neu-symbol { background: var(--gold-hell); color: var(--gold); } .art-zusammen .neu-symbol { background: var(--gruen-hell); color: var(--gruen); }
+.serie-marke { flex: none; margin-top: 4px; display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; color: var(--gold); background: var(--gold-hell); border-radius: 999px; padding: 3px 9px; }
+.serie-marke .ic { width: 13px; height: 13px; }
+h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .freund-zahlen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .freund-zahlen span { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 8px 4px; border-radius: 14px; background: var(--blatt-2); text-align: center; }
 .freund-zahlen strong { font-size: 20px; line-height: 1.1; } .freund-zahlen small { font-size: 12px; color: var(--leise); }
@@ -493,10 +511,11 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .ki-punkt .ic { width: 25px; height: 25px; }
 .ki-punkt:active { transform: scale(.88); }
 .bewegt .unten.rein .ki-punkt { animation: tipp .5s cubic-bezier(.3, 1.6, .5, 1); }
-/* KI als Chat-Blatt (3.20): fast volle Höhe, Verlauf scrollt, Eingabe bleibt unten über der Tastatur */
-.dialog-hg { top: var(--vv-top, 0px); bottom: auto; height: var(--vv-h, 100%); }
-.dialog.ki-blatt { height: 92vh; height: min(92dvh, calc(var(--vv-h, 100dvh) - 10px)); max-height: none; padding: 0; gap: 0; overflow: hidden; }
-@media (min-width: 700px) { .dialog.ki-blatt { height: min(760px, 86dvh); } }
+/* KI als Chat-Popout (3.20, ab 3.21 wieder kleiner: Fabian „soll weiterhin nur ein Popout sein und nicht das ganze Fenster einnehmen“).
+   Schwebt unten (auf großen Bildschirmen unten rechts), der Verlauf scrollt, die Eingabe bleibt unten über der Tastatur. */
+.dialog-hg.ki-hg { background: rgba(4, 8, 24, .22); padding: 0 10px calc(10px + env(safe-area-inset-bottom)); }
+.dialog.ki-blatt { height: min(560px, 66vh); height: min(560px, 66dvh, calc(var(--vv-h, 100dvh) - 20px)); max-height: none; padding: 0; gap: 0; overflow: hidden; border-radius: 24px; box-shadow: 0 18px 50px rgba(0, 0, 0, .28); }
+@media (min-width: 700px) { .dialog-hg.ki-hg { align-items: flex-end; justify-content: flex-end; padding: 0 24px 96px; } .dialog.ki-blatt { width: 400px; height: min(600px, calc(100dvh - 140px)); } }
 .ki-chat { display: flex; flex-direction: column; height: 100%; min-height: 0; }
 .ki-kopf { position: relative; display: flex; align-items: center; gap: 10px; padding: 18px var(--rand-r) 10px var(--rand); border-bottom: 1px solid var(--linie); }
 .ki-kopf h2 { font-size: 19px; margin: 0; }
@@ -544,3 +563,4 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .ss-knopf { align-self: flex-start; }
 .ss-knopf[aria-pressed="true"] { color: var(--g-lila, var(--blau)); font-weight: 700; }
 .kein-kg { display: block; }
+.ki-blatt .ki-fuss, .ki-blatt .ki-anmelden { padding-bottom: 12px; }

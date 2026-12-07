@@ -75,27 +75,30 @@ service cloud.firestore {
     // Kraftbuch (ab 3.15): Feed mit geposteten Workouts. Lesen dürfen alle Angemeldeten. Anlegen, ändern und löschen nur die Person selbst.
     // Das Foto liegt verkleinert als data:-Adresse im Dokument (kein Firebase Storage, der braucht den Blaze-Tarif).
     // „Stark“ (likes): jede angemeldete Person darf nur die eigene Kennung hinzufügen oder entfernen, sonst nichts ändern.
+    // Ab Kraftbuch 3.21 (Fabian: „nur meine Freunde“): lesen nur die eigene Person und wer in „sicht“ steht (Freunde zum Zeitpunkt des Posts,
+    // die App gleicht die Liste bei neuen Freunden an). Der Feed fragt mit array-contains nach der eigenen Kennung.
     match /feed/{id} {
-      allow read: if angemeldet();
+      allow read: if angemeldet() && (resource.data.uid == request.auth.uid || ('sicht' in resource.data && request.auth.uid in resource.data.sicht));
       allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data);
       allow update: if angemeldet() && (
         (resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data))
-        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes']) && likesOk()));
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes']) && likesOk() && 'sicht' in resource.data && request.auth.uid in resource.data.sicht));
       allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
     }
     // Kommentare unter Posts (ab Kraftbuch 3.17): lesen alle Angemeldeten, schreiben nur als man selbst, löschen eigene oder alle unter dem eigenen Post
+    function postSicht(id) { let p = get(/databases/$(database)/documents/feed/$(id)).data; return p.uid == request.auth.uid || ('sicht' in p && request.auth.uid in p.sicht); }
     match /feed/{id}/kommentare/{kid} {
-      allow read: if angemeldet();
+      allow read: if angemeldet() && postSicht(id);
       allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && kid.matches(request.auth.uid + '_[0-9]+')
         && request.resource.data.keys().hasOnly(['uid', 'name', 't', 'text']) && request.resource.data.keys().hasAll(['uid', 'name', 't', 'text'])
         && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 24
         && request.resource.data.text is string && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 300
         && request.resource.data.t is int && request.resource.data.t <= request.time.toMillis() + 600000
-        && exists(/databases/$(database)/documents/feed/$(id));
+        && exists(/databases/$(database)/documents/feed/$(id)) && postSicht(id);
       allow delete: if angemeldet() && (resource.data.uid == request.auth.uid || get(/databases/$(database)/documents/feed/$(id)).data.uid == request.auth.uid);
     }
     function feedOk(d) {
-      return d.keys().hasOnly(['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes'])
+      return d.keys().hasOnly(['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes', 'sicht'])
         && d.keys().hasAll(['uid', 'name', 't', 'titel'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 24
         && d.titel is string && d.titel.size() <= 60
@@ -107,7 +110,8 @@ service cloud.firestore {
         && (!('uebungen' in d) || (d.uebungen is list && d.uebungen.size() <= 12))
         && (!('bild' in d) || (d.bild is string && d.bild.size() <= 700000))
         && (!('tr' in d) || (d.tr is string && d.tr.size() <= 40))
-        && (!('likes' in d) || (d.likes is list && d.likes.size() <= 1000));
+        && (!('likes' in d) || (d.likes is list && d.likes.size() <= 1000))
+        && (!('sicht' in d) || (d.sicht is list && d.sicht.size() <= 300 && d.uid in d.sicht));
     }
     function likesOk() {
       let neu = request.resource.data.get('likes', []).toSet();

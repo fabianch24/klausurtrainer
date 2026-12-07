@@ -138,7 +138,7 @@ function viewStart() {
   const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
   const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
   const cta = [];
-  out.push(nameKarte(), sichtHinweis(), tagKarte());
+  out.push(nameKarte(), sichtHinweis()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
   if (z) {
     const { p, st, next } = z;
     if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));

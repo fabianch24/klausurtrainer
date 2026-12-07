@@ -53,10 +53,8 @@ const DATEN = {
     await p.evaluate(() => { const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'offen', modi: [], modelle: [] }; S.index.fristen = []; window.__kt.geh('start'); });
     ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Freund:innen (offener KI-Zugang) sehen „Mein Tag“ nicht');
     await p.evaluate(() => { const S = window.__kt.S; S.ki.status.stufe = 'voll'; window.__kt.geh('start'); });
-    await p.waitForFunction(() => /Morgen 10:00/.test((document.querySelector('[data-k="tag-karte-plan"]') || {}).textContent || ''));
-    ok(/Morgen 10:00: Bildungswissenschaften Sb1 \(Raum SKW A\)/.test((await p.textContent('[data-k="tag-karte-plan"]')).replace(/​/g, '')), 'Startseite: nächste Veranstaltung mit Zeit und Raum');
-    ok(/seit gestern überfällig: Abgabeaufgabe 3/.test(await p.textContent('[data-k="tag-karte-abgabe"]')) && /fehler/.test(await p.getAttribute('[data-k="tag-karte-abgabe"]', 'class')), 'Startseite: nächste offene Abgabe, überfällig in Rot');
-    await p.click('[data-k="tag-karte"]'); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
+    await p.waitForSelector('[data-k="nav-tag"]'); ok(await p.locator('[data-k="tag-karte"]').count() === 0, 'Ab 5.70: Mein Tag nicht mehr beim Lernen, nur im eigenen Reiter');
+    await p.click('[data-k="nav-tag"]'); await p.waitForSelector('[data-k="tag-stundenplan"] .tag-zeile');
     ok(await p.locator('[data-k="tag-termine"], [data-k="tag-mails"], [data-k="tag-form"]').count() === 0, 'Mein Tag ohne Termine, Mails und Erinnerungen (ab 5.40)');
     const morgen = key(tag(1, 12, 0));
     ok(/Morgen/.test(await p.textContent('[data-k="tag-stundenplan"]')) && await p.locator('.tag-zeile[data-k^="plan-"][data-k$="-' + morgen + '"]').count() === 2, 'Stundenplan: nächster Tag mit Veranstaltungen');
@@ -142,8 +140,6 @@ const DATEN = {
     ok(await p.locator('[data-k="tag-klausuren"] .abgabe').count() === 1 && /Literaturdidaktik/.test(await p.textContent('[data-k="klausur-fd1"]')) && /in 9 Tagen/.test(await p.textContent('[data-k="klausur-fd1"]'))
       && await p.evaluate(() => !!(document.querySelector('[data-k="tag-klausuren"]').compareDocumentPosition(document.querySelector('[data-k="tag-abgaben"]')) & 4)),
       'Klausur zwei Wochen vorher in Mein Tag, ganz oben; spätere und Fächer ohne Klausur nicht');
-    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector('[data-k="tag-karte-klausur"]');
-    ok(/Klausur in 9 Tagen: Literaturdidaktik/.test((await p.textContent('[data-k="tag-karte-klausur"]')).replace(/\u200b/g, '')), 'Startkarte nennt die Klausur in den nächsten zwei Wochen');
     await p.evaluate(() => window.__kt.geh('tag')); await p.click('[data-k="klausur-fd1-lernen"]');
     ok(await p.evaluate(() => localStorage.getItem('kt-pid')) === '"fd1"' && await p.locator('[data-k="tag-klausuren"]').count() === 0, '„Lernen“ öffnet die Prüfung');
     ok(!seitenfehler.length, 'Keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');

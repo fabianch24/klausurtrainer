@@ -758,11 +758,8 @@ a.ki-quelle { display: inline; }
 .plan-feld { border: 1px solid var(--linie); border-radius: 12px; padding: 10px 12px; margin: 0; min-width: 0; gap: 8px; }
 .plan-feld .eingabe { flex: none; } /* sonst wächst .eingabe in der Spalte (flex-basis 150px) */
 .plan-feld .eingabe-zeile > label { min-width: 0; }
-.tag-karte { display: flex; align-items: center; gap: 12px; width: 100%; font: inherit; color: inherit; cursor: pointer; text-align: left; }
-.tag-karte .ic-box { flex: 0 0 auto; }
 .ok-text { color: var(--gruen-tief, var(--gruen)); font-weight: 700; }
 select.eingabe { appearance: auto; }
-.tag-karte .ic-box { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--fach-hell, var(--blau-hell)); color: var(--fach, var(--blau)); }
 .tag-form .eingabe { flex: 0 0 auto; width: 100%; }
 .abgabe { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border: 1px solid var(--linie); border-left: 6px solid var(--fach); border-radius: 12px; min-width: 0; }
 .abgabe > label { min-width: 0; overflow-wrap: anywhere; cursor: pointer; }
