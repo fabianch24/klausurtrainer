@@ -67,6 +67,15 @@ jobs:
           OLAT_BENUTZER: ${{ secrets.OLAT_BENUTZER }}
           OLAT_PASSWORT: ${{ secrets.OLAT_PASSWORT }}
         run: node werkzeug/olat/abruf.mjs
+      # Ab 5.68: Wächter. Nach jeder Vorlesung laut Stundenplan (ab 4 Stunden nach dem Ende) prüfen, ob neue Folien da sind, und Moodle mit Drive
+      # abgleichen (Google-Skript läuft?). Meldet per GitHub-Issue (Mail an Fabian), je Termin bzw. Tag einmal, Stand in vorlesungen/waechter.json.
+      - name: Wächter (Folien und Moodle-Abruf)
+        id: waechter
+        continue-on-error: true
+        env:
+          OLAT_BENUTZER: ${{ secrets.OLAT_BENUTZER }}
+          OLAT_PASSWORT: ${{ secrets.OLAT_PASSWORT }}
+        run: node werkzeug/waechter/pruefen.mjs
       - name: Neue Vorlesungen suchen und Einheiten bauen
         id: neu
         run: node werkzeug/vorlesung/neu.mjs
@@ -118,12 +127,13 @@ jobs:
         if: steps.wissen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: git checkout -- wissen && git clean -fdq wissen
       - name: Speichern
-        if: steps.neu.outputs.zustand == '1' || steps.olat.outputs.zustand == '1' || steps.alles.outputs.neu == '1'
+        if: steps.neu.outputs.zustand == '1' || steps.olat.outputs.zustand == '1' || steps.waechter.outputs.zustand == '1' || steps.alles.outputs.neu == '1'
         run: |
           git config user.name "Lernpfad-Automatik"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add vorlesungen/verarbeitet.json src/inhalt material wissen
           if [ -f vorlesungen/olat-stand.json ]; then git add vorlesungen/olat-stand.json; fi
+          if [ -f vorlesungen/waechter.json ]; then git add vorlesungen/waechter.json; fi
           if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi

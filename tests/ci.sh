@@ -11,6 +11,7 @@ node tests/ki_kern_test.mjs
 node tests/olat_helfer_test.mjs
 node tests/olat_abruf_test.mjs # OLAT ohne PC (ab 5.65)
 node tests/abruf_test.mjs
+node tests/waechter_test.mjs # Wächter: Folien nach der Vorlesung, Moodle-Abruf (ab 5.68)
 node tests/vorlesung_test.mjs
 node tests/wissen_test.mjs
 node tests/mitlesen_test.mjs # Folie für Folie (ab 5.56)
