@@ -45,9 +45,10 @@ async function freundeLaden() {
     try { const pd = await FB.fs.getDoc(FB.fs.doc(FB.db, "profile", ich)); if (pd.exists() && pd.data().name) S.profilName = pd.data().name; } catch (e) { /* ohne Profil */ }
     if (liste.some((x) => x.gesperrt)) S.gymRegeln = false;
     S.freunde = { liste: liste.sort((x, y) => (y.woche || 0) - (x.woche || 0) || String(x.name).localeCompare(String(y.name))), t: jetzt() };
+    cacheSetzen("kb-freunde", S.freunde.liste);
   } catch (e) { S.freunde = { liste: [], t: jetzt(), fehler: true }; }
   finally { S.freundeLaedt = false; }
-  gymVeroeffentlichen(); if (S.ansicht === "feed") render(); // ab 3.19 im Reiter Freunde
+  gymVeroeffentlichen(); if (S.ansicht === "feed") renderLeise(); // ab 3.19 im Reiter Freunde
 }
 async function gymBefreunden(uid) {
   if (!S.nutzer || !FB.fs || !uid || uid === S.nutzer.uid) return false;
@@ -104,6 +105,7 @@ function viewFreunde() {
   if (!S.nutzer) return [h("section", { class: "karte stapel", "data-k": "freunde-anmelden" }, h("h2", null, "Freunde"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du, wie oft deine Freunde trainieren, und sie sehen deinen Wochenstand."),
     h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "freunde-zu-mehr", "klein haupt")))];
+  if (!S.freunde) { const c = cacheHolen("kb-freunde"); if (c) S.freunde = { liste: c, t: 0 }; } // ab 3.20: sofort den letzten Stand zeigen
   if (!S.freunde || jetzt() - S.freunde.t > 60000) freundeLaden();
   const F = S.freunde || { liste: [] }, ich = gymStand();
   const tag = (x) => { if (!x.letztes || !x.letztes.d) return null; const d = new Date(x.letztes.d + "T12:00:00"), heute = new Date(jetzt()); heute.setHours(12, 0, 0, 0);

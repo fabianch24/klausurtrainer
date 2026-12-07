@@ -9,8 +9,12 @@ function netz({ groq = "gut", gemini = "gut" } = {}) {
   return async (url, o = {}) => {
     const u = String(url);
     if (u.endsWith("/studien.json")) return new Response(JSON.stringify(STUDIEN), { status: 200 });
+    if (u.includes("esearch.fcgi")) return new Response(JSON.stringify({ esearchresult: { idlist: ["111"] } }), { status: 200 });
+    if (u.includes("efetch.fcgi")) return new Response("<PubmedArticleSet><PubmedArticle><PMID Version=\"1\">111</PMID><ArticleTitle>Sleep and muscle recovery: a meta-analysis</ArticleTitle><Abstract><AbstractText>" + "Sleep restriction reduced recovery of strength. ".repeat(8) + "</AbstractText></Abstract><AuthorList><Author><LastName>Knowles</LastName></Author><Author><LastName>Other</LastName></Author></AuthorList><PubDate><Year>2018</Year></PubDate></PubmedArticle></PubmedArticleSet>", { status: 200 });
     const body = o.body ? JSON.parse(o.body) : {}; anfragen.push({ u, body });
-    const antwortJson = JSON.stringify(/Krafttrainingsplan/.test(JSON.stringify(body)) ? { urteil: "Solider Plan [S1].", gut: ["Genug Sätze [S1]"], aendern: ["Pausen ab einer Minute [S2]"], studien: ["S1", "S2"] } : { antwort: "Mehr Sätze bringen mehr [S1], mit abnehmendem Nutzen.", studien: ["S1"] });
+    const netzFrage = /Schlaf/.test(JSON.stringify(body)), zweiter = /Suche in PubMed/.test(JSON.stringify(body));
+    const antwortJson = netzFrage ? JSON.stringify(zweiter ? { antwort: "Wenig Schlaf bremst die Erholung [S3]. Diese Studie stammt aus einer PubMed-Suche.", studien: ["S3"] } : { antwort: "Dazu gibt es im Kraftbuch keine Studie.", studien: [], abgedeckt: false, suche: "sleep muscle recovery" })
+      : JSON.stringify(/Krafttrainingsplan/.test(JSON.stringify(body)) ? { urteil: "Solider Plan [S1].", gut: ["Genug Sätze [S1]"], aendern: ["Pausen ab einer Minute [S2]"], studien: ["S1", "S2"] } : { antwort: "Mehr Sätze bringen mehr [S1], mit abnehmendem Nutzen.", studien: ["S1"] });
     if (u.includes("groq.com")) { if (groq === "aus") return new Response("überlastet", { status: 503 }); return new Response(JSON.stringify({ choices: [{ message: { content: antwortJson } }] }), { status: 200 }); }
     if (u.includes("generativelanguage")) {
       if (gemini === "modell" && /3\.5-flash-lite/.test(u)) return new Response("model not found", { status: 404 });
@@ -26,6 +30,8 @@ const ENV = { GROQ_API_KEY: "g", GEMINI_API_KEY: "m" };
   let ki = neu(ENV), r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
   ok(r.status === 200 && r.body.ok && r.body.antwort === "Mehr Sätze bringen mehr (Pelland 2026), mit abnehmendem Nutzen." && r.body.studien.length === 1 && r.body.studien[0].pmid === "41343037" && r.body.studien[0].name === "Pelland 2026", "Studienfrage: Beleg beim Namen statt [S1]");
   ok(r.body.von === "groq-gpt" && typeof r.body.rest === "number", "Studienfrage: erstes Modell antwortet, Rest des Tages wird genannt");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie wichtig ist Schlaf für die Erholung?" } });
+  ok(r.body.ok && r.body.netz === true && /Knowles u\. a\. 2018/.test(r.body.antwort) && r.body.studien.length === 1 && r.body.studien[0].web === true && r.body.studien[0].pmid === "111", "Studienfrage ohne passende Studie: PubMed-Suche ergänzt, Beleg beim Namen und als Internet-Fund markiert");
   const gesendet = JSON.stringify(anfragen[anfragen.length - 1].body);
   ok(/STUDIEN:/.test(gesendet) && /Pelland/.test(gesendet) && !/klausur|folie|function |import /i.test(gesendet), "Die KI bekommt nur die Studien, keinen Code und kein Studienmaterial");
   r = await ki.bearbeite({ token: "gut", daten: { was: "trainingsplan", plan: { name: "Test", tage: [{ name: "A", uebungen: [{ name: "Kniebeugen", saetze: 3, ziel: 6, bis: 10, pause: 150 }] }] }, optionen: { tage: 3, dauer: 60 } } });

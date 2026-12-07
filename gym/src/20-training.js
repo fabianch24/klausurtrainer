@@ -26,7 +26,9 @@ function vorschlag(x, i) {
   const alt = l ? l.x.saetze.filter((s) => s.ok && (s.art === "w") === warm)[nr] || null : null;
   const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne), pk = planKg(x, ohne);
   let kg = null, wdh = null;
-  if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh; }
+  if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh;
+    // ab 3.20 (Fabian: „letztes Mal 10, dann 11 vorschlagen“): auch die weiteren Sätze je eine Wiederholung mehr, solange das Gewicht gleich bleibt
+    if (alt && emp && emp.mehr && zahl(oben.kg) === zahl(alt.kg)) wdh = Math.min(alt.wdh + 1, x.bis || alt.wdh + 1); }
   else if (!warm && pk != null && !(emp && emp.kg === pk)) { kg = pk; wdh = x.ziel || (alt ? alt.wdh : null); } // ab 3.16: ins Plan übernommenes Gewicht
   else if (!warm && emp && emp.kg != null) { kg = emp.kg; wdh = emp.mehr && alt ? Math.min(alt.wdh + 1, x.bis || alt.wdh + 1) : emp.wdh || x.ziel || (alt ? alt.wdh : null); }
   else if (alt) { kg = alt.kg; wdh = alt.wdh; }
@@ -220,7 +222,7 @@ function timerPlus(sek) { if (!S.timer) return; S.timer.ende += sek * 1000; S.ti
 let tickUhr = null;
 function tick() {
   clearTimeout(tickUhr);
-  if (S.timer && !S.timer.fertig && S.timer.ende <= jetzt()) { S.timer.fertig = true; ton("pause"); if (navigator.vibrate) navigator.vibrate([200, 100, 200]); setTimeout(() => { if (S.timer && S.timer.fertig) { stoppeTimer(); render(); } }, 4000); }
+  if (S.timer && !S.timer.fertig && S.timer.ende <= jetzt()) { S.timer.fertig = true; ton("pause"); if (navigator.vibrate) navigator.vibrate([200, 100, 200]); setTimeout(() => { if (S.timer && S.timer.fertig) { stoppeTimer(); renderLeise(); } }, 4000); }
   zeichneUhren();
   if (S.timer || S.aktiv) tickUhr = setTimeout(tick, 250);
 }

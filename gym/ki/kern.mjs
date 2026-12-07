@@ -33,7 +33,9 @@ Regeln:
 4. Keine medizinischen Ratschläge. Bei Schmerzen oder Verletzungen: ärztlich abklären lassen.
 5. Deutsch, du-Form, freundlich, höchstens 6 Sätze oder 5 kurze Punkte, keine Abkürzungen außer kg.
 6. Fragen, die nichts mit Training, Ernährung fürs Training oder Erholung zu tun haben, beantwortest du nicht, sondern sagst freundlich, dass du nur Fragen zu den Studien im Kraftbuch beantwortest.
-Gib NUR JSON zurück: {"antwort": "die Antwort", "studien": ["S1"]}`;
+7. Decken die STUDIEN die Frage nicht oder nur am Rand ab, setze "abgedeckt" auf false und schreib unter "suche" eine kurze englische PubMed-Suchanfrage (3 bis 6 Fachbegriffe, ohne Operatoren). Sonst "abgedeckt": true und "suche": "".
+Gib NUR JSON zurück: {"antwort": "die Antwort", "studien": ["S1"], "abgedeckt": true, "suche": ""}`;
+const STUDIENFRAGE_NETZ = "\n8. Die Studien ab [S{AB}] hat eben eine Suche in PubMed zu dieser Frage gefunden. Von ihnen kennst du nur den Abstract, sie sind nicht wie die anderen geprüft. Nutze sie, wenn sie passen, und sag in einem kurzen Satz dazu, dass diese Studien aus einer PubMed-Suche stammen.";
 const ENGLISCH = "Antworte auf ENGLISCH (die Studien sind deutsch zusammengefasst, übersetze, was du verwendest).";
 
 export class Fehler extends Error { constructor(status, code, extra = {}) { super(code); this.status = status; this.code = code; Object.assign(this, extra); } }
@@ -97,7 +99,7 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
     if (studienStand.liste && jetzt() - studienStand.t < 36e5) return studienStand.liste;
     let j = null;
     try { const r = await holen(studienUrl, { signal: AbortSignal.timeout(4000) }); if (r.ok) j = await r.json(); } catch (e) { /* unten */ }
-    const liste = j && Array.isArray(j.eintraege) ? j.eintraege.filter((e) => e && typeof e.titel === "string" && typeof e.kurz === "string").slice(0, 60) : [];
+    const liste = j && Array.isArray(j.eintraege) ? j.eintraege.filter((e) => e && typeof e.titel === "string" && typeof e.kurz === "string").slice(0, 400) : [];
     if (!liste.length) { if (studienStand.liste) return studienStand.liste; throw new Fehler(503, "studien"); }
     studienStand = { t: jetzt(), liste };
     return liste;
@@ -107,19 +109,46 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
   const belegeVon = (texte, j, liste) => {
     const nrn = new Set([...texte.join(" ").matchAll(/\bS(\d{1,2})\b/g)].map((m) => +m[1]).concat((j && Array.isArray(j.studien) ? j.studien : []).map((x) => +String(x).replace(/\D/g, ""))));
     return [...nrn].filter((n) => n >= 1 && n <= liste.length).sort((a, b) => a - b).map((n) => { const e = liste[n - 1];
-      return { nr: n, titel: e.titel, autoren: e.autoren || "", jahr: e.jahr || "", art: e.art || "", thema: e.thema || "", ...(e.doi ? { doi: String(e.doi) } : {}), ...(e.pmid ? { pmid: String(e.pmid) } : {}) }; });
+      return { nr: n, titel: e.titel, autoren: e.autoren || "", jahr: e.jahr || "", art: e.art || "", thema: e.thema || "", ...(e.doi ? { doi: String(e.doi) } : {}), ...(e.pmid ? { pmid: String(e.pmid) } : {}), ...(e.web ? { web: true } : {}) }; });
   };
 
   // Ab 3.19 (Fabian: „Ich mag es nicht, dass die Studien so nummeriert sind. Entweder gar nicht nennen oder beim Namen“):
   // Das Modell arbeitet weiter mit [S1], [S2], die Antwort nennt die Studie aber beim Namen, zum Beispiel „(Schoenfeld u. a. 2019)“.
   const kurzName = (e, en) => { const a = String(e.autoren || "").split(",").map((x) => x.trim()).filter(Boolean);
-    const erster = a.length ? a[0].replace(/\s+[A-Z]{1,3}$/, "") : String(e.titel || "Studie").split(/\s+/).slice(0, 3).join(" ");
+    const erster = a.length ? a[0].replace(/\s+(u\. a\.|et al\.?)$/, "").replace(/\s+[A-Z]{1,3}$/, "") : String(e.titel || "Studie").split(/\s+/).slice(0, 3).join(" ");
     return erster + (a.length > 1 || /u\. a\.|et al/.test(e.autoren || "") ? (en ? " et al." : " u. a.") : "") + (e.jahr ? " " + e.jahr : ""); };
   const mitNamen = (text, liste, en) => String(text)
     .replace(/[\[(]\s*S\d{1,2}(?:\s*(?:[,;]|und|and|&)\s*S?\d{1,2})*\s*[\])]/g, (m) => { const nrn = [...new Set([...m.matchAll(/\d{1,2}/g)].map((x) => +x[0]))].filter((nr) => nr >= 1 && nr <= liste.length);
       return nrn.length ? "(" + nrn.map((nr) => kurzName(liste[nr - 1], en)).join("; ") + ")" : ""; })
     .replace(/\bS(\d{1,2})\b/g, (m, nr) => (+nr >= 1 && +nr <= liste.length ? kurzName(liste[+nr - 1], en) : m))
     .replace(/\s+([.,;:!?])/g, "$1").replace(/ {2,}/g, " ").trim();
+
+  // Ab 3.20 (Fabian: „mehr Studien, und die KI soll ins Internet schauen, falls es zu der Frage keine Studie in der App gibt“):
+  // passende Studien nach Stichworten statt der ersten 60, und PubMed (Metaanalysen, Übersichtsarbeiten, randomisierte Studien) als Ergänzung.
+  function passende(liste, text, n) {
+    const woerter = [...new Set(String(text).toLowerCase().normalize("NFC").split(/[^a-zäöüß0-9]+/).filter((w) => w.length >= 4))];
+    const punkte = liste.map((e, i) => { const t = [e.titel, e.kurz, e.ergebnis, e.praxis, e.thema].filter((x) => typeof x === "string").join(" ").toLowerCase();
+      return { e, i, p: woerter.reduce((a, w) => a + (t.includes(w) ? 1 : t.includes(w.slice(0, 5)) ? 0.5 : 0), 0) + (e.kern ? 0.2 : 0) }; });
+    return punkte.sort((a, b) => b.p - a.p || a.i - b.i).slice(0, n).sort((a, b) => a.i - b.i).map((x) => x.e);
+  }
+  const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
+  const xmlText = (x) => String(x || "").replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  async function pubmed(suche, n, ende) {
+    const q = String(suche).replace(/[^A-Za-z0-9 \-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 120); if (q.length < 3) return [];
+    const zeit = () => AbortSignal.timeout(Math.max(1000, Math.min(4000, ende - jetzt() - 9000)));
+    const term = "(" + q + ") AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt]) AND humans[mh] AND hasabstract";
+    const r = await holen(EUTILS + "esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=" + n + "&term=" + encodeURIComponent(term), { signal: zeit() });
+    const ids = r.ok ? (((await r.json()).esearchresult || {}).idlist || []).filter((x) => /^\d+$/.test(x)) : [];
+    if (!ids.length) return [];
+    const x = await holen(EUTILS + "efetch.fcgi?db=pubmed&retmode=xml&id=" + ids.join(","), { signal: zeit() });
+    if (!x.ok) return [];
+    return (await x.text()).split("<PubmedArticle>").slice(1).map((a) => {
+      const pmid = (/<PMID[^>]*>(\d+)<\/PMID>/.exec(a) || [])[1], titel = xmlText((/<ArticleTitle>([\s\S]*?)<\/ArticleTitle>/.exec(a) || [])[1]);
+      const abstract = xmlText([...a.matchAll(/<AbstractText[^>]*>([\s\S]*?)<\/AbstractText>/g)].map((m) => m[1]).join(" "));
+      const namen = [...a.matchAll(/<LastName>([\s\S]*?)<\/LastName>/g)].map((m) => xmlText(m[1])), jahr = (/<PubDate>[\s\S]*?<Year>(\d{4})<\/Year>/.exec(a) || [])[1] || "";
+      return pmid && titel && abstract.length > 200 ? { pmid, titel, jahr, autoren: namen.length ? namen[0] + (namen.length > 1 ? " u. a." : "") : "", art: "PubMed-Suche", kurz: abstract.slice(0, 900), web: true } : null;
+    }).filter(Boolean).slice(0, n);
+  }
 
   async function sende(m, name, anfrage, ms) {
     const key = env(m.schluessel), max = anfrage.max + (m.denkt || 0);
@@ -177,7 +206,9 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
   const SCHRITTE = {
     async trainingsplan(d, nutzer, ende) {
       if (!d.plan || typeof d.plan !== "object" || !Array.isArray(d.plan.tage) || !d.plan.tage.length) throw new Fehler(400, "eingabe");
-      const studien = await studienLaden(), rest = zaehle(nutzer);
+      const alle = await studienLaden(), rest = zaehle(nutzer);
+      // ab 3.20 mehr Studien: zum Plan die Kernarbeiten und passende Themen, höchstens 40 (sonst wird die Anfrage zu groß)
+      const studien = passende(alle, "volumen sätze frequenz häufigkeit wiederholungen pausen versagen übungen programm muskel " + planText(d), 40);
       const system = d.sprache === "en" ? TRAININGSPLAN.replace("5. Deutsch, kurz, freundlich, du-Form, keine Abkürzungen außer kg.", "5. " + ENGLISCH + " Kurz, freundlich, keine Abkürzungen außer kg.") : TRAININGSPLAN;
       const r = await frage({ system, max: 1200, text: "STUDIEN:\n" + studienBlock(studien, false) + "\n\nPLAN:\n" + planText(d) }, ende);
       const j = jsonAus(r.text), liste = (x, n) => (Array.isArray(x) ? x : []).filter((y) => typeof y === "string" && y.trim()).slice(0, n).map((y) => satzKurz(y, 400));
@@ -193,10 +224,23 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       const vorher = (Array.isArray(d.verlauf) ? d.verlauf : []).filter((x) => x && typeof x.frage === "string" && typeof x.antwort === "string").slice(-3)
         .map((x) => "Frühere Frage: " + x.frage.slice(0, 300) + "\nFrühere Antwort: " + x.antwort.slice(0, 600)).join("\n");
       const system = d.sprache === "en" ? STUDIENFRAGE.replace("5. Deutsch, du-Form,", "5. " + ENGLISCH + " Du-Form,") : STUDIENFRAGE;
-      const r = await frage({ system, max: 900, text: "STUDIEN:\n" + studienBlock(studien, true) + (vorher ? "\n\nGESPRÄCH BISHER:\n" + vorher : "") + "\n\nFRAGE:\n" + f }, ende);
-      const j = jsonAus(r.text), antwort = j && typeof j.antwort === "string" ? satzKurz(j.antwort, 1500) : satzKurz(String(r.text).replace(/[{}"[\]]/g, " "), 1500);
-      const belege = belegeVon([antwort], j, studien), en = d.sprache === "en";
-      return { antwort: mitNamen(antwort, studien, en), studien: belege.map((b) => ({ ...b, name: kurzName(studien[b.nr - 1], en) })), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
+      let auswahl = passende(studien, f + " " + vorher, 30), netz = false;
+      let r = await frage({ system, max: 900, text: "STUDIEN:\n" + studienBlock(auswahl, true) + (vorher ? "\n\nGESPRÄCH BISHER:\n" + vorher : "") + "\n\nFRAGE:\n" + f }, ende);
+      let j = jsonAus(r.text);
+      if (j && j.abgedeckt === false && typeof j.suche === "string" && j.suche.trim() && ende - jetzt() > 12000) {
+        const extra = await pubmed(j.suche, 4, ende).catch(() => []);
+        if (extra.length) {
+          const liste2 = auswahl.concat(extra);
+          try {
+            const r2 = await frage({ system: system.replace("\nGib NUR JSON zurück", STUDIENFRAGE_NETZ.replace("{AB}", auswahl.length + 1) + "\nGib NUR JSON zurück"), max: 900,
+              text: "STUDIEN:\n" + studienBlock(liste2, true) + (vorher ? "\n\nGESPRÄCH BISHER:\n" + vorher : "") + "\n\nFRAGE:\n" + f }, ende);
+            const j2 = jsonAus(r2.text); if (j2 && typeof j2.antwort === "string" && j2.antwort.trim()) { r = r2; j = j2; auswahl = liste2; netz = true; }
+          } catch (e) { /* bei Ausfall bleibt die erste Antwort */ }
+        }
+      }
+      const antwort = j && typeof j.antwort === "string" ? satzKurz(j.antwort, 1500) : satzKurz(String(r.text).replace(/[{}"[\]]/g, " "), 1500);
+      const belege = belegeVon([antwort], j, auswahl), en = d.sprache === "en";
+      return { antwort: mitNamen(antwort, auswahl, en), studien: belege.map((b) => ({ ...b, name: kurzName(auswahl[b.nr - 1], en) })), netz, von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
     },
   };
 

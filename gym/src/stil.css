@@ -16,7 +16,7 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-modus="hell"]) {
     --papier: #070B1C; --blatt: #131A34; --blatt-2: #1B2445; --tinte: #F2F4FF; --tinte-2: #C5CBE4; --leise: #A9B1D2; --linie: #242D50; --linie-2: #36416D;
     --blau: #4DA3FF; --blau-tief: #2E86E6; --blau-hell: #0E2C55; --auf-blau: #001B33;
     --gruen: #30D158; --gruen-hell: #0E2A17; --auf-gruen: #04210F; --rot: #FF6961; --rot-hell: #3A1414; --auf-rot: #2B0606;
@@ -29,6 +29,38 @@
     color-scheme: dark;
   }
 }
+/* ab 3.20 (Fabian: „mehr Farboptionen“): Erscheinungsbild fest auf Dunkel und eigene Akzentfarbe (Mehr › Einstellungen) */
+:root[data-modus="dunkel"] {
+    --papier: #070B1C; --blatt: #131A34; --blatt-2: #1B2445; --tinte: #F2F4FF; --tinte-2: #C5CBE4; --leise: #A9B1D2; --linie: #242D50; --linie-2: #36416D;
+    --blau: #4DA3FF; --blau-tief: #2E86E6; --blau-hell: #0E2C55; --auf-blau: #001B33;
+    --gruen: #30D158; --gruen-hell: #0E2A17; --auf-gruen: #04210F; --rot: #FF6961; --rot-hell: #3A1414; --auf-rot: #2B0606;
+    --gold: #FFD60A; --gold-hell: #2E2700; --violett: #7D7AFF;
+    --g-rot: #FF6961; --g-blau: #4DA3FF; --g-gelb: #FFD60A; --g-gruen: #30D158; --g-lila: #7D7AFF; --g-grau: #A9B1D2;
+    --himmel-grund: linear-gradient(180deg, #070B1C 0%, #0A1130 55%, #0E0B25 100%);
+    --aurora-1: #2D6BFF; --aurora-2: #7A4BFF; --aurora-3: #FF3F8E; --aurora-staerke: .32;
+    --glas: rgba(19, 26, 52, .66); --glas-rand: rgba(170, 190, 255, .12); --glanz: rgba(255, 255, 255, .08); --tab-pille: rgba(255, 255, 255, .13);
+    --schatten: 0 12px 32px rgba(0, 0, 0, .32);
+    color-scheme: dark;
+}
+:root[data-farbe] { --blau-tief: color-mix(in srgb, var(--blau) 82%, #000); --blau-hell: color-mix(in srgb, var(--blau) 13%, var(--blatt)); --tab-pille: color-mix(in srgb, var(--blau) 15%, transparent); --auf-blau: #FFFFFF; }
+:root[data-farbe="violett"] { --blau: #5856D6; --aurora-1: #9B8CFF; }
+:root[data-farbe="pink"] { --blau: #D11A5B; --aurora-1: #FF9FC6; --aurora-3: #FFB38A; }
+:root[data-farbe="orange"] { --blau: #C25400; --aurora-1: #FFB86B; --aurora-2: #FF9F8A; }
+:root[data-farbe="gruen"] { --blau: #1D7A3A; --aurora-1: #7FD8A0; --aurora-2: #8FD3FF; }
+:root[data-farbe="tuerkis"] { --blau: #00798A; --aurora-1: #6FD6E0; --aurora-2: #8FB8FF; }
+:root[data-farbe="grafit"] { --blau: #3A3A44; --aurora-1: #B5B9C8; --aurora-2: #C9C2DD; --aurora-3: #D8C8D0; }
+@media (prefers-color-scheme: dark) { :root[data-farbe]:not([data-modus="hell"]) { --auf-blau: #0B0B12; --blau-hell: color-mix(in srgb, var(--blau) 24%, var(--papier)); --blau-tief: color-mix(in srgb, var(--blau) 85%, #FFF); } }
+:root[data-farbe][data-modus="dunkel"] { --auf-blau: #0B0B12; --blau-hell: color-mix(in srgb, var(--blau) 24%, var(--papier)); --blau-tief: color-mix(in srgb, var(--blau) 85%, #FFF); }
+@media (prefers-color-scheme: dark) {
+  :root[data-farbe="violett"]:not([data-modus="hell"]) { --blau: #8E8BFF; } :root[data-farbe="pink"]:not([data-modus="hell"]) { --blau: #FF6FA0; } :root[data-farbe="orange"]:not([data-modus="hell"]) { --blau: #FF9F43; }
+  :root[data-farbe="gruen"]:not([data-modus="hell"]) { --blau: #3DDC74; } :root[data-farbe="tuerkis"]:not([data-modus="hell"]) { --blau: #40C8E0; } :root[data-farbe="grafit"]:not([data-modus="hell"]) { --blau: #D6D9E6; }
+}
+:root[data-farbe="violett"][data-modus="dunkel"] { --blau: #8E8BFF; } :root[data-farbe="pink"][data-modus="dunkel"] { --blau: #FF6FA0; } :root[data-farbe="orange"][data-modus="dunkel"] { --blau: #FF9F43; }
+:root[data-farbe="gruen"][data-modus="dunkel"] { --blau: #3DDC74; } :root[data-farbe="tuerkis"][data-modus="dunkel"] { --blau: #40C8E0; } :root[data-farbe="grafit"][data-modus="dunkel"] { --blau: #D6D9E6; }
+:root[data-modus="hell"] { color-scheme: light; }
+.farb-wahl { display: flex; flex-wrap: wrap; gap: 10px; }
+.farb-wahl button { width: 38px; height: 38px; border-radius: 50%; border: 3px solid var(--blatt); box-shadow: 0 0 0 1px var(--linie-2); background: var(--f); cursor: pointer; }
+.farb-wahl button[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--tinte); }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--papier); }
 /* ab 3.16.1: Jede Ansicht mindestens so hoch wie der ganze Bildschirm. Der Feed war kürzer als der Bildschirm, und iOS malt in der Web-App auf dem Home-Bildschirm unter einer zu kurzen Seite einen schwarzen Balken. */
@@ -148,6 +180,7 @@ input, select, textarea { font-size: max(16px, 1em); }
 .titel-eingabe { border: 0; background: none; font-family: var(--font-titel); font-size: 26px; font-weight: 800; letter-spacing: -.02em; padding: 4px 0; min-width: 0; width: 100%; border-bottom: 1px dashed transparent; }
 .titel-eingabe:focus { outline: none; border-bottom-color: var(--linie-2); }
 .empfehlung { color: var(--gruen); background: var(--gruen-hell); border-radius: 12px; padding: 8px 10px; }
+.emp-quelle { opacity: .75; font-size: 12px; }
 .saetze { display: flex; flex-direction: column; gap: 4px; }
 .satz { display: grid; grid-template-columns: 38px minmax(0, 1fr) 74px 58px 44px; gap: 6px; align-items: center; border-radius: 12px; padding: 3px 2px; }
 .satz.kopfzeile { font-size: 12px; font-weight: 650; color: var(--leise); padding-bottom: 0; }
@@ -159,6 +192,8 @@ input, select, textarea { font-size: max(16px, 1em); }
 .vorher:not(:disabled):active { color: var(--blau); }
 .zahl-eingabe { width: 100%; height: 38px; border-radius: 10px; border: 1px solid var(--linie); background: var(--blatt); text-align: center; font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; padding: 0 4px; }
 .zahl-eingabe::placeholder { color: var(--leise); opacity: .75; font-weight: 500; }
+.zahl-eingabe.steigt::placeholder { color: var(--gruen); opacity: 1; font-weight: 700; }
+.zahl-eingabe.sinkt::placeholder { color: var(--g-gelb); opacity: 1; font-weight: 700; }
 .zahl-eingabe:disabled { background: transparent; border-color: transparent; opacity: 1; -webkit-text-fill-color: var(--tinte); }
 .haken { width: 44px; height: 38px; border-radius: 11px; border: 0; background: var(--blatt-2); color: var(--leise); display: grid; place-items: center; }
 .haken[aria-pressed="true"] { background: var(--gruen); color: var(--auf-gruen); }
@@ -199,8 +234,13 @@ input, select, textarea { font-size: max(16px, 1em); }
 .ue-zeile.an .auswahl { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
 .clip { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #DBF1FD; aspect-ratio: 4 / 3; box-shadow: var(--schatten); }
 .clip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.clip img:nth-of-type(2) { animation: wechsel 3.2s ease-in-out infinite; } /* Start und Ende kurz überblenden statt hart springen */
-@keyframes wechsel { 0%, 38% { opacity: 0; } 50%, 88% { opacity: 1; } 100% { opacity: 0; } }
+/* ab 3.20 (Fabian: „Animationen smoother, nicht nur Start und Endposition“): Die Bildquelle hat nur Start und Ende. Statt kurz umzuschalten
+   gleitet das Bild jetzt langsam und weich hinüber und zurück (wie eine Wiederholung: hoch, kurz halten, runter). Mit dem Regler geht man die Bewegung selbst durch. */
+.clip img:nth-of-type(2) { animation: wechsel 4.4s cubic-bezier(.45, 0, .55, 1) infinite; }
+.clip.manuell img:nth-of-type(2) { animation: none; opacity: var(--t, 0); }
+@keyframes wechsel { 0%, 12% { opacity: 0; } 46%, 58% { opacity: 1; } 92%, 100% { opacity: 0; } }
+.clip-regler { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 13px; color: var(--leise); }
+.clip-regler input { flex: 1; accent-color: var(--blau); }
 .clip figcaption { position: absolute; left: 10px; bottom: 8px; background: rgba(255, 255, 255, .92); color: #1D1D1F; border-radius: 8px; padding: 2px 8px; }
 .muskeln { display: flex; flex-wrap: wrap; gap: 6px; }
 .muskel-chip { border-radius: 999px; padding: 4px 10px; font-size: 13px; font-weight: 650; background: var(--blatt-2); color: var(--tinte-2); }
@@ -453,7 +493,43 @@ button:not(:disabled):not(.griff):active { transform: scale(.96); }
 .ki-punkt .ic { width: 25px; height: 25px; }
 .ki-punkt:active { transform: scale(.88); }
 .bewegt .unten.rein .ki-punkt { animation: tipp .5s cubic-bezier(.3, 1.6, .5, 1); }
-.dialog.ki-blatt { min-height: 55vh; }
+/* KI als Chat-Blatt (3.20): fast volle Höhe, Verlauf scrollt, Eingabe bleibt unten über der Tastatur */
+.dialog-hg { top: var(--vv-top, 0px); bottom: auto; height: var(--vv-h, 100%); }
+.dialog.ki-blatt { height: 92vh; height: min(92dvh, calc(var(--vv-h, 100dvh) - 10px)); max-height: none; padding: 0; gap: 0; overflow: hidden; }
+@media (min-width: 700px) { .dialog.ki-blatt { height: min(760px, 86dvh); } }
+.ki-chat { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.ki-kopf { position: relative; display: flex; align-items: center; gap: 10px; padding: 18px var(--rand-r) 10px var(--rand); border-bottom: 1px solid var(--linie); }
+.ki-kopf h2 { font-size: 19px; margin: 0; }
+.griff-strich { position: absolute; top: 7px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 3px; background: var(--linie-2); }
+@media (min-width: 700px) { .griff-strich { display: none; } }
+.rund-x { width: 32px; height: 32px; border-radius: 50%; border: 0; background: var(--blatt-2); color: var(--leise); display: grid; place-items: center; cursor: pointer; flex: none; }
+.rund-x .ic { width: 16px; height: 16px; }
+.ki-verlauf { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 10px; padding: 14px var(--rand-r) 14px var(--rand); }
+.ki-leer { margin: auto 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 10px 6px; }
+.ki-leer-symbol { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: var(--blau-hell); color: var(--blau); margin-bottom: 4px; }
+.ki-leer-symbol .ic { width: 28px; height: 28px; }
+.ki-vorschlaege { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px; }
+.ki-chip { border: 1px solid var(--linie-2); background: var(--blatt); color: var(--tinte); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+.ki-chip:active { transform: scale(.96); }
+.ki-blase { max-width: 86%; padding: 10px 14px; border-radius: 20px; line-height: 1.45; overflow-wrap: anywhere; }
+.ki-blase p { margin: 0; white-space: pre-line; }
+.ki-blase.ich { align-self: flex-end; background: var(--blau); color: var(--auf-blau); border-bottom-right-radius: 6px; }
+.ki-blase.ki { align-self: flex-start; background: var(--blatt); border: 1px solid var(--linie); border-bottom-left-radius: 6px; }
+.ki-belege { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--linie); }
+.ki-beleg { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 1.3; }
+.ki-beleg a { text-decoration: none; }
+.ki-netz { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 650; background: var(--gold-hell); color: var(--gold); }
+.laedt-punkte { display: flex; gap: 5px; padding: 14px 16px; }
+.laedt-punkte i { width: 7px; height: 7px; border-radius: 50%; background: var(--leise); animation: tippen 1.1s infinite ease-in-out; }
+.laedt-punkte i:nth-child(2) { animation-delay: .15s; } .laedt-punkte i:nth-child(3) { animation-delay: .3s; }
+@keyframes tippen { 0%, 60%, 100% { opacity: .3; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-4px); } }
+.ki-fuss { display: flex; align-items: flex-end; gap: 8px; padding: 10px var(--rand-r) calc(10px + env(safe-area-inset-bottom)) var(--rand); border-top: 1px solid var(--linie); background: var(--papier); }
+.ki-eingabe { flex: 1; resize: none; min-height: 40px; max-height: 120px; border: 1px solid var(--linie-2); border-radius: 20px; padding: 9px 14px; font: inherit; font-size: 16px; line-height: 1.35; background: var(--blatt); color: var(--tinte); }
+.ki-eingabe:focus { outline: none; border-color: var(--blau); }
+.ki-senden { width: 40px; height: 40px; flex: none; border-radius: 50%; border: 0; background: var(--blau); color: var(--auf-blau); display: grid; place-items: center; cursor: pointer; }
+.ki-senden .ic { width: 20px; height: 20px; stroke-width: 2.6; }
+.ki-senden:disabled { opacity: .45; }
+.ki-anmelden { padding: 12px var(--rand-r) calc(12px + env(safe-area-inset-bottom)) var(--rand); border-top: 1px solid var(--linie); margin: 0; }
 .dialog.ki-blatt h2 .ic { width: 20px; height: 20px; vertical-align: -3px; color: var(--blau); }
 .ki-hinweis { width: 100%; text-align: left; align-items: center; gap: 12px; color: inherit; font: inherit; cursor: pointer; }
 .ki-hinweis > .ic:first-child { width: 26px; height: 26px; color: var(--blau); flex: none; }

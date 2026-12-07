@@ -513,6 +513,38 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Preacher Curl/.test(await p.textContent('main')) && !/Scott-Curl/.test(await p.textContent('main')), 'Deutsch: Preacher Curl statt Scott-Curl, Suche nach Scott findet ihn');
     await p.click(k('tab-fortschritt')); ok(!(await p.$(k('fs-freunde'))), 'Fortschritt ohne Freunde');
     await p.click(k('tab-feed')); ok(!!(await p.$(k('fs-freunde'))) && !!(await p.$(k('fs-feed'))), 'Reiter Freunde mit Feed und Wochenstand');
+    // 3.20: KI als Chat (Frage als Blase, Feld leer), Farbe und Erscheinungsbild, Tastatur bleibt offen, Wiederholungsvorschlag je Satz
+    await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
+    await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.S.kiFragen = []; K.render(); });
+    ok(!!(await p.$('.ki-leer .ki-chip')), 'KI-Chat: leer mit Vorschlägen');
+    await p.fill(k('studien-frage'), 'Wie lange Pause?'); await p.press(k('studien-frage'), 'Enter'); await p.waitForSelector(k('studien-antwort-0'));
+    ok(await p.locator('.ki-blase.ich').count() === 1 && await p.inputValue(k('studien-frage')) === '', 'KI-Chat: Frage als Blase, Eingabefeld wieder leer');
+    const blatt = await p.evaluate(() => { const d = document.querySelector('[data-k="dialog-ki"]').getBoundingClientRect(), f = document.querySelector('.ki-fuss').getBoundingClientRect(); return { h: d.height / innerHeight, unten: innerHeight - f.bottom }; });
+    ok(blatt.h > 0.85 && blatt.unten < 2, 'KI-Chat: Blatt fast bildschirmhoch, Eingabe ganz unten (' + blatt.h.toFixed(2) + ')');
+    await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.dialog = null; K.render(); });
+    await p.click(k('tab-mehr')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
+    const aussehen = await p.evaluate(() => [document.documentElement.dataset.farbe, document.documentElement.dataset.modus, getComputedStyle(document.documentElement).getPropertyValue('--papier').trim()]);
+    ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /070B1C/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
+    await p.click(k('farbe-blau')); await p.click(k('modus-auto'));
+    ok(await p.evaluate(() => !document.documentElement.dataset.farbe && !document.documentElement.dataset.modus), 'Farbe und Erscheinungsbild zurück auf Standard');
+    const leise = await p.evaluate(async () => { const K = window.__kb, i = document.createElement('input'); document.querySelector('#app main, #app').appendChild(i); i.focus(); K.renderLeise(); const blieb = document.activeElement === i && i.isConnected; i.blur(); await new Promise((r) => setTimeout(r, 30)); return [blieb, !i.isConnected]; });
+    ok(leise[0] && leise[1], 'Tastatur: Hintergrund-Aktualisierung wartet, bis man fertig getippt hat');
+    const vs = await p.evaluate(() => { const K = window.__kb, S = K.S, t0 = Date.now() - 60000;
+      S.db.trainings.vt1 = { id: 'vt1', start: t0, ende: t0 + 3600000, t: t0, uebungen: [{ u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 60, wdh: 10, ok: true }, { kg: 60, wdh: 9, ok: true }, { kg: 60, wdh: 12, ok: true }] }] };
+      const x = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 60, wdh: 11, ok: true }, {}, {}] }, v0 = K.vorschlag({ ...x, saetze: [{}, {}, {}] }, 0), v1 = K.vorschlag(x, 1), v2 = K.vorschlag(x, 2), e = K.empfehlung(x);
+      delete S.db.trainings.vt1; return { v0: [v0.kg, v0.wdh], v1: [v1.kg, v1.wdh], v2: [v2.kg, v2.wdh], q: e && e.quelle }; });
+    ok(vs.v0.join() === '60,11' && vs.v1.join() === '60,10' && vs.v2.join() === '60,12' && vs.q === 'Plotkin u. a. 2022', 'Vorschlag je Satz: letztes Mal 10, 9, 12 → heute 11, 10, 12 bei 60 kg (' + JSON.stringify(vs) + ')');
+    const sync = await p.evaluate(async () => { const K = window.__kb, S = K.S, altFs = K.FB.fs, altDb = K.FB.db, gelesen = [], D = {};
+      K.FB.db = {}; K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), getDoc: async (r) => { gelesen.push(r.pfad.split('gym-')[1]); return { exists: () => !!D[r.pfad], data: () => D[r.pfad] }; }, setDoc: async (r, v) => { D[r.pfad] = JSON.parse(JSON.stringify(v)); } };
+      S.nutzer = { uid: 'syncUid', getIdToken: async () => 'x' }; S.mt = {}; S.sync = 'aus';
+      const alt = Date.now() - 400 * 86400000; S.db.trainings.alt1 = { id: 'alt1', start: alt, ende: alt + 1, t: alt, uebungen: [] };
+      await K.abgleich(); const erst = gelesen.length; gelesen.length = 0;
+      await K.abgleich(); const zweit = gelesen.slice(); gelesen.length = 0;
+      const m = Object.keys(D).find((k) => /t-/.test(k) && !k.endsWith(new Date().toISOString().slice(0, 7))); D[m].trainings.fremd = { id: 'fremd', start: alt + 5, ende: alt + 6, t: Date.now(), uebungen: [] }; D[m].t = Date.now(); D['nutzer/syncUid/daten/gym-stamm'].mt[m.split('gym-')[1].slice(2)] = D[m].t;
+      await K.abgleich(); const dritt = gelesen.slice(), da = !!S.db.trainings.fremd;
+      delete S.db.trainings.alt1; delete S.db.trainings.fremd; K.FB.fs = altFs; K.FB.db = altDb; S.nutzer = null; S.sync = 'aus'; S.offen.clear(); S.mt = {};
+      return { erst, zweit, dritt, da }; });
+    ok(sync.erst >= 2 && !sync.zweit.some((x) => x.startsWith('t-' + new Date(Date.now() - 400 * 86400000).toISOString().slice(0, 7))) && sync.dritt.length === sync.zweit.length + 1 && sync.da, 'Weniger neu laden: unveränderte Monate werden nicht erneut geholt, geänderte schon (' + JSON.stringify(sync) + ')');
     ok(!fehler.length, '3.17: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

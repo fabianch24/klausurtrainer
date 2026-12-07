@@ -59,12 +59,12 @@ async function feedLaden(mehr) {
     const snap = await FB.fs.getDocs(FB.fs.query(...teile));
     const neu = snap.docs.map((x) => ({ id: x.id, ...x.data() }));
     S.feed = { posts: [...(alt ? alt.posts : []), ...neu.filter((p) => !(alt && alt.posts.some((q) => q.id === p.id)))], letzt: snap.docs[snap.docs.length - 1] || (alt && alt.letzt) || null, ende: snap.docs.length < FEED_SEITE, t: jetzt() };
-    S.feedRegeln = true;
+    S.feedRegeln = true; if (!alt) cacheSetzen("kb-feed", S.feed.posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
   } catch (e) {
     if (verweigert(e)) S.feedRegeln = false;
     S.feed = { posts: alt ? alt.posts : [], letzt: alt && alt.letzt, ende: true, t: jetzt(), fehler: !verweigert(e) };
   } finally { S.feedLaedt = false; }
-  if (S.ansicht === "feed") render();
+  if (S.ansicht === "feed") renderLeise();
 }
 async function feedLoeschen(id) {
   try { await FB.fs.deleteDoc(feedDok(id)); S.feed.posts = S.feed.posts.filter((p) => p.id !== id); S.hinweis = "Post gelöscht."; }
@@ -157,6 +157,7 @@ function viewFeed() {
   if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
     h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "feed-zu-mehr", "klein haupt")))];
+  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) S.feed = { posts: c, letzt: null, ende: false, t: 0, alt: true }; } // ab 3.20: sofort den letzten Stand zeigen
   if (!S.feed || jetzt() - S.feed.t > 60000) feedLaden();
   const F = S.feed || { posts: [] }, letztes = trainingsNeu()[0];
   return [kopf,

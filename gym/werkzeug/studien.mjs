@@ -13,7 +13,8 @@ const HIER = path.dirname(new URL(import.meta.url).pathname), GYM = path.join(HI
 const EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
 const SCHREIBER = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
 const PRUEFER = ["gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"]; // nur wenn Cloudflare fehlt
-const NEU_PRO_LAUF = 8, ENGLISCH_PRO_LAUF = 15, RUECKSCHAU = 40, MAX_VERSUCHE = 3, FASSUNG = 2, UPDATES_PRO_LAUF = 10; // FASSUNG: Stand der Schreibregeln, ältere Einträge werden nach und nach neu geschrieben
+const NEU_PRO_LAUF = 15, ENGLISCH_PRO_LAUF = 20, RUECKSCHAU = 80, // ab 3.20 mehr Studien (Fabian: „mehr Studien in die App“)
+  MAX_VERSUCHE = 3, FASSUNG = 2, UPDATES_PRO_LAUF = 10; // FASSUNG: Stand der Schreibregeln, ältere Einträge werden nach und nach neu geschrieben
 
 /* ---------- PubMed ---------- */
 const entity = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d))

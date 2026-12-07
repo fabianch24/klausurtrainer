@@ -179,7 +179,8 @@ function verlaufUebung(uid) {
 // (Plotkin et al. 2022). Viel Luft (im Schnitt 3 oder mehr Wiederholungen in Reserve) erlaubt einen größeren Schritt, weniger als beim Training davor
 // bei gleichem Gewicht spricht gegen eine Steigerung (Helms et al. 2016).
 function letzteZwei(uid, ohne) { const aus = []; for (const tr of trainingsNeu()) { if (aus.length > 1) break; if (tr.id === ohne) continue; const x = tr.uebungen.find((y) => y.u === uid && y.saetze.some((s) => s.ok)); if (x) aus.push({ tr, x }); } return aus; }
-function empfehlung(x, ohne) {
+function empfehlung(x, ohne) { const e = empfehlungRoh(x, ohne); if (e && !e.quelle) e.quelle = "Plotkin u. a. 2022"; return e; }
+function empfehlungRoh(x, ohne) {
   const [l, v] = letzteZwei(x.u, ohne); if (!l) return null;
   const std = standardBereich(x.u), z0 = x.ziel || l.x.ziel, ziel = z0 || std.ziel, bis = Math.max(ziel || 0, x.bis || l.x.bis || (z0 ? 0 : std.bis)), arbeit = l.x.saetze.filter((s) => s.ok && s.art !== "w");
   if (!ziel || !arbeit.length) return null;
@@ -190,7 +191,7 @@ function empfehlung(x, ohne) {
   if (arbeit.every((s) => s.wdh >= bis)) {
     if (top === 0) return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft. Heute 1 bis 2 Wiederholungen mehr oder eine schwerere Variante.", kg: null, wdh: bis + 1 };
     const leicht = schnitt != null && schnitt >= 3, neu = naechstesGewicht(top, geraet, leicht ? 2 : 1);
-    return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft" + (leicht ? " und noch viel Luft gehabt" : "") + ". Heute " + kgText(neu) + " kg mit " + ziel + " Wiederholungen, danach wieder steigern.", kg: neu, wdh: ziel };
+    return { text: "Letztes Mal alle Sätze mit " + bis + " geschafft" + (leicht ? " und noch viel Luft gehabt" : "") + ". Heute " + kgText(neu) + " kg mit " + ziel + " Wiederholungen, danach wieder steigern.", kg: neu, wdh: ziel, quelle2: leicht ? "Refalo u. a. 2023" : null };
   }
   if (top === 0) return { text: "Schaff je Satz eine Wiederholung mehr als letztes Mal, bis alle Sätze " + bereich + " haben.", kg: null, mehr: true };
   const summe = (y) => y.saetze.filter((s) => s.ok && s.art !== "w" && s.kg === top).reduce((a, s) => a + s.wdh, 0), alt = v ? summe(v.x) : 0, zuletzt = summe(l.x);
@@ -199,7 +200,7 @@ function empfehlung(x, ohne) {
     return { text: "Weniger geschafft als beim Training davor und unter dem Bereich. Heute " + kgText(leichter) + " kg (etwa 10 Prozent weniger), danach wieder steigern.", kg: leichter, wdh: ziel }; }
   if (zurueck) return { text: "Letztes Mal weniger als beim Training davor. Bleib bei " + kgText(top) + " kg und versuch die Wiederholungen von davor zu schaffen.", kg: top };
   if (arbeit.every((s) => s.wdh < ziel) && schnitt === 0) { const leichter = naechstesGewicht(top, geraet, -1);
-    return { text: "Alle Sätze unter " + ziel + " und am Limit. Heute " + kgText(leichter) + " kg, damit du in den Bereich " + bereich + " kommst.", kg: leichter, wdh: ziel }; }
+    return { text: "Alle Sätze unter " + ziel + " und am Limit. Heute " + kgText(leichter) + " kg, damit du in den Bereich " + bereich + " kommst.", kg: leichter, wdh: ziel, quelle2: "Refalo u. a. 2023" }; }
   if (bis > ziel && arbeit.every((s) => s.wdh >= ziel)) return { text: "Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr. Wenn alle Sätze " + bis + " haben, geht es hoch.", kg: top, mehr: true };
   return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr, bis alle Sätze " + bereich + " haben.", kg: top, mehr: true };
 }
@@ -207,9 +208,17 @@ function empfehlung(x, ohne) {
 /* Speichern: im Browser sofort, online (wenn angemeldet) kurz danach */
 function sichern(monat) {
   ls.set("kb-db", S.db); ls.set("kb-aktiv", S.aktiv);
-  if (S.nutzer) { S.offen.add("stamm"); if (monat) S.offen.add(monat); clearTimeout(S.syncUhr); S.syncUhr = setTimeout(hochladen, 1500); }
+  if (S.nutzer) { S.offen.add("stamm"); if (monat) S.offen.add(monat); offenMerken(); clearTimeout(S.syncUhr); S.syncUhr = setTimeout(hochladen, 1500); }
 }
-S.offen = new Set();
+// Weniger neu laden (ab 3.20, Fabian: „nicht immer alles neu laden, vieles lokal im Browser speichern“): Noch nicht hochgeladene Teile überstehen
+// das Schließen der App (kb-offen). Der Stamm führt je Monat die Zeit der letzten Änderung (mt), der Browser merkt sich, welchen Stand er schon hat
+// (kb-mt). Beim Abgleich lädt das Kraftbuch nur Monate, die sich woanders geändert haben, statt jedes Mal alle.
+S.offen = new Set(ls.get("kb-offen", []));
+S.mt = ls.get("kb-mt", {});
+function offenMerken() { ls.set("kb-offen", [...S.offen]); }
+// Feed und Freunde (ab 3.20) je Konto im Browser, damit die Reiter sofort etwas zeigen und im Hintergrund aktualisieren
+function cacheSetzen(k, daten) { if (S.nutzer) ls.set(k, { uid: S.nutzer.uid, daten }); }
+function cacheHolen(k) { const c = ls.get(k, null); return c && S.nutzer && c.uid === S.nutzer.uid ? c.daten : null; }
 const monatVon = (t) => { const d = new Date(t); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); };
 function mische(a, b) { // je Kennung gewinnt die neuere Angabe
   const out = { ...a };
@@ -229,7 +238,7 @@ function fbLaden() {
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else S.sync = "aus"; render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); S.feed = S.freunde = null; S.mt = {}; } render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });
@@ -249,34 +258,54 @@ function anmelden() {
 function abmelden() { if (FB.auth) FB.au.signOut(FB.auth); }
 const dok = (name) => FB.fs.doc(FB.db, "nutzer", S.nutzer.uid, "daten", "gym-" + name);
 const sauber = (x) => JSON.parse(JSON.stringify(x));
+// Ab 3.20 (Fabian: „Manchmal bugged die App beim Eintragen, die Tastatur geht nach einem Moment wieder zu“): render() baut alles neu,
+// ein Neuzeichnen im Hintergrund (Abgleich fertig, Pause vorbei) nahm dem Eingabefeld den Fokus. Solange getippt wird, wartet es bis zum Verlassen des Felds.
+function tipptGerade() { const el = document.activeElement; return !!(el && el.closest && el.closest("#app") && (el.tagName === "TEXTAREA" || (el.tagName === "INPUT" && !/^(checkbox|radio|button|submit|range|file)$/.test(el.type)))); }
+// iPhone-Tastatur (3.20): Dialoge passen sich dem sichtbaren Bereich an, damit das Eingabefeld der KI über der Tastatur bleibt.
+if (typeof window !== "undefined" && window.visualViewport) {
+  const vv = window.visualViewport, anpassen = () => { const r = document.documentElement.style; r.setProperty("--vv-h", vv.height + "px"); r.setProperty("--vv-top", vv.offsetTop + "px"); };
+  vv.addEventListener("resize", anpassen); vv.addEventListener("scroll", anpassen); anpassen();
+}
+function renderLeise() {
+  if (!tipptGerade()) return render();
+  if (S.renderWartet) return; S.renderWartet = true;
+  document.addEventListener("focusout", function nachher() { setTimeout(() => { if (tipptGerade()) return; document.removeEventListener("focusout", nachher); S.renderWartet = false; render(); }, 0); });
+}
 async function abgleich() {
   if (!S.nutzer || S.sync === "laeuft") return;
-  S.sync = "laeuft"; render();
+  S.sync = "laeuft"; renderLeise();
   try {
     const stamm = await FB.fs.getDoc(dok("stamm")), r = stamm.exists() ? stamm.data() : {};
     S.db.uebungen = mische(S.db.uebungen, r.uebungen); S.db.vorlagen = mische(S.db.vorlagen, r.vorlagen); S.db.koerper = mische(S.db.koerper || {}, r.koerper);
     if (r.plan && (r.plan.t || 0) > ((S.db.plan || {}).t || 0)) S.db.plan = r.plan;
     if (r.einst && (r.einst.t || 0) > (S.db.einst.t || 0)) S.db.einst = r.einst;
     const monate = new Set([...(r.monate || []), ...Object.values(S.db.trainings).map((x) => monatVon(x.start))]);
+    // Einmal am Tag und für den aktuellen Monat immer alles holen (falls ein Gerät noch eine ältere Version ohne mt hat)
+    const mt = r.mt || {}, uid = S.nutzer.uid, bekannt = S.mt.uid === uid ? S.mt.m || {} : {}, voll = !(S.mt.uid === uid && jetzt() - (S.mt.voll || 0) < 86400000), heute = monatVon(jetzt());
     for (const m of monate) {
+      if (!voll && m !== heute && mt[m] && bekannt[m] === mt[m] && !S.offen.has("t-" + m)) continue; // unverändert seit dem letzten Abgleich
       const d = await FB.fs.getDoc(dok("t-" + m)), rt = d.exists() ? d.data().trainings || {} : {};
+      bekannt[m] = mt[m] || (d.exists() && d.data().t) || 1;
       const vorher = JSON.stringify(Object.values(S.db.trainings).filter((x) => monatVon(x.start) === m));
       S.db.trainings = mische(S.db.trainings, rt);
       if (JSON.stringify(Object.values(rt)) !== vorher || Object.values(S.db.trainings).some((x) => monatVon(x.start) === m && !rt[x.id])) S.offen.add("t-" + m);
     }
+    S.mt = { uid, m: bekannt, voll: voll ? jetzt() : S.mt.voll }; ls.set("kb-mt", S.mt);
     S.offen.add("stamm"); ls.set("kb-db", S.db);
     await hochladen(true); S.sync = "ok"; gymVeroeffentlichen(); // Wochenstand für Freunde (ab 3.7)
   } catch (e) { S.sync = "fehler"; }
-  render();
+  renderLeise();
 }
 async function hochladen(imAbgleich) {
   if (!S.nutzer || !FB.fs) return;
-  const offen = [...S.offen]; S.offen.clear();
+  const offen = [...S.offen].sort((a, b) => (a === "stamm") - (b === "stamm")); S.offen.clear(); // Monate vor dem Stamm, damit mt stimmt
+  const uid = S.nutzer.uid; if (S.mt.uid !== uid) S.mt = { uid, m: {} };
   try {
     for (const name of offen) {
-      if (name === "stamm") await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], t: jetzt() }));
-      else { const m = name.slice(2); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t: jetzt() })); }
+      if (name === "stamm") { await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], mt: S.mt.m, t: jetzt() })); }
+      else { const m = name.slice(2), t = jetzt(); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t })); S.mt.m[m] = t; }
     }
-    if (!imAbgleich) { S.sync = "ok"; render(); gymVeroeffentlichen(); }
-  } catch (e) { for (const n of offen) S.offen.add(n); S.sync = "fehler"; if (!imAbgleich) render(); }
+    ls.set("kb-mt", S.mt); offenMerken();
+    if (!imAbgleich) { S.sync = "ok"; renderLeise(); gymVeroeffentlichen(); }
+  } catch (e) { for (const n of offen) S.offen.add(n); offenMerken(); S.sync = "fehler"; if (!imAbgleich) renderLeise(); }
 }

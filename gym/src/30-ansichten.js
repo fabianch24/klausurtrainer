@@ -87,7 +87,16 @@ function uebersetzen(wurzel) {
   for (const el of [wurzel, ...wurzel.querySelectorAll("[placeholder],[aria-label],[title]")]) for (const a of ["placeholder", "aria-label", "title"]) {
     const v = el.getAttribute && el.getAttribute(a); if (v) { const w = tr(v); if (w !== v) el.setAttribute(a, w); } }
 }
+function aussehenSetzen() { // ab 3.20: Akzentfarbe und Erscheinungsbild
+  const E = (S.db && S.db.einst) || {}, r = document.documentElement;
+  if (E.farbe && E.farbe !== "blau") r.dataset.farbe = E.farbe; else delete r.dataset.farbe;
+  if (E.modus === "hell" || E.modus === "dunkel") r.dataset.modus = E.modus; else delete r.dataset.modus;
+  const metas = document.querySelectorAll('meta[name="theme-color"]'); // Statusleiste passend zum festen Erscheinungsbild
+  if (metas.length === 2) { metas[0].content = E.modus === "dunkel" ? "#070B1C" : "#F3F4F9"; metas[1].content = E.modus === "hell" ? "#F3F4F9" : "#070B1C"; }
+}
+const FARBEN = [["blau", "Blau", "#0071E3"], ["violett", "Violett", "#5856D6"], ["pink", "Pink", "#D11A5B"], ["orange", "Orange", "#C25400"], ["gruen", "Grün", "#1D7A3A"], ["tuerkis", "Türkis", "#00798A"], ["grafit", "Grafit", "#3A3A44"]];
 function render() {
+  aussehenSetzen();
   S.frischJetzt = S.frisch; S.frisch = null; // gerade abgehakter Satz leuchtet nur in diesem Durchgang auf (ab 3.6)
   if (S.ansicht === "fortschritt" && S.para.teil === "freunde") { S.ansicht = "feed"; } // ab 3.19 gehören Freunde zum Feed
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
@@ -225,7 +234,7 @@ function uebungKarte(x, xi) {
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     variantenAuswahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
-    emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text) : null,
+    emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text, emp.quelle ? h("span", { class: "emp-quelle" }, " Studienlage: " + emp.quelle + (emp.quelle2 ? ", " + emp.quelle2 : "") + ".") : null) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", standardBereich(x.u).einheit === "min" ? "" : u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
       x.saetze.map((s, si) => satzZeile(x, xi, s, si))),
@@ -234,7 +243,9 @@ function uebungKarte(x, xi) {
 }
 function satzZeile(x, xi, s, si) {
   const v = vorschlag(x, si), nr = x.saetze.slice(0, si + 1).filter((y) => y.art !== "w").length, ohneKg = standardBereich(x.u).einheit === "min"; // Ausdauer: kein kg-Feld (ab 3.19)
-  const feld = (art, wert, platz, label) => h("input", { class: "zahl-eingabe", inputmode: art === "kg" ? "decimal" : "numeric", "data-k": art + "-" + xi + "-" + si, "aria-label": label,
+  // ab 3.20: Vorschlag gegenüber dem letzten Mal farbig (grün = mehr, orange = weniger Gewicht), damit man ihn auf einen Blick sieht
+  const richtung = (art) => { if (!v.alt || s.ok) return ""; const a = zahl(v.alt[art]), n = zahl(v[art]); if (!(a >= 0) || !(n >= 0) || a === n) return ""; return art === "wdh" && zahl(v.kg) !== zahl(v.alt.kg) ? "" : n > a ? " steigt" : " sinkt"; };
+  const feld = (art, wert, platz, label) => h("input", { class: "zahl-eingabe" + richtung(art), inputmode: art === "kg" ? "decimal" : "numeric", "data-k": art + "-" + xi + "-" + si, "aria-label": label,
     value: wert == null ? "" : String(wert).replace(".", ","), placeholder: platz == null ? "" : kgText(platz), disabled: s.ok,
     oninput: (e) => { s[art] = e.target.value; ls.set("kb-aktiv", S.aktiv); }, onfocus: (e) => { const el = e.target; setTimeout(() => { try { el.setSelectionRange(0, el.value.length); } catch (x) { /* ältere Browser */ } }, 0); } });
   const frisch = s.ok && S.frischJetzt === xi + "-" + si; // gerade abgehakt: einmal kurz aufleuchten (ab 3.6)
@@ -423,7 +434,7 @@ function viewUebung() {
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("uebungen") }, ic("links"), "Übungen"),
       h("h1", null, u.name), h("p", { class: "zeile" }, chip(u.gruppe), variantenVon(u).length ? null : h("span", { class: "leise klein" }, GERAETE[u.geraet] || "")),
       variantenWahl(u, (id) => zeige("uebung", { id }))),
-    bildVon(u.id) ? h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }), h("figcaption", { class: "klein" }, BILDER[u.id] === 1 ? "So sieht die Übung aus" : "Start und Ende der Bewegung")) : null,
+    bildVon(u.id) ? clipTeil(u) : null,
     anleitungTeil(u.id),
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
@@ -503,6 +514,10 @@ function viewMehr() {
       : [h("p", { class: "leise klein" }, "Noch kein Plan. Das Kraftbuch stellt dir einen zusammen, passend zu Ziel, Zeit und Ausstattung."), h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-mehr", "klein haupt"))]),
     h("section", { class: "karte stapel" }, h("h2", null, "Einstellungen"),
       h("div", { class: "segment", role: "group", "aria-label": "Sprache", translate: "no" }, [["de", "Deutsch"], ["en", "English"]].map(([w, t]) => h("button", { type: "button", "data-k": "sprache-" + w, "aria-pressed": (E.sprache || "de") === w ? "true" : "false", onclick: () => { document.documentElement.lang = w; setz("sprache", w); } }, t))),
+      h("p", { class: "klein leise" }, "Farbe"),
+      h("div", { class: "farb-wahl", role: "group", "aria-label": "Farbe" }, FARBEN.map(([w, t, f]) => h("button", { type: "button", "data-k": "farbe-" + w, title: t, "aria-label": t, "aria-pressed": (E.farbe || "blau") === w ? "true" : "false", style: "--f:" + f, onclick: () => setz("farbe", w) }))),
+      h("p", { class: "klein leise" }, "Erscheinungsbild"),
+      h("div", { class: "segment", role: "group", "aria-label": "Erscheinungsbild" }, [["auto", "Automatisch"], ["hell", "Hell"], ["dunkel", "Dunkel"]].map(([w, t]) => h("button", { type: "button", "data-k": "modus-" + w, "aria-pressed": (E.modus || "auto") === w ? "true" : "false", onclick: () => setz("modus", w) }, t))),
       h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Pause je Übung automatisch: große Grundübungen 2:30, andere Grundübungen 2:00, Isolationsübungen 1:15"),
         h("input", { type: "checkbox", "data-k": "pause-auto", checked: E.pauseAuto !== false, onchange: (e) => setz("pauseAuto", e.target.checked) })),
       h("p", { class: "klein leise" }, E.pauseAuto !== false ? "Pause für eigene Übungen" : "Pause nach jedem Satz (wenn die Vorlage nichts anderes sagt)"),
@@ -588,30 +603,58 @@ function viewStudien() {
 S.kiFragen = [];
 async function studienFragen(frage) {
   frage = String(frage || "").trim(); if (!S.nutzer || frage.length < 3 || S.kiFrageLaeuft) return;
-  S.kiFrageLaeuft = true; S.kiFrageFehler = null; render();
+  S.kiFrageLaeuft = frage; S.kiFrageText = ""; S.kiFrageFehler = null; render();
   try {
     const token = await S.nutzer.getIdToken();
     const r = await fetch(KI_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token },
       body: JSON.stringify({ was: "studienfrage", frage, verlauf: S.kiFragen.slice(-3).map((x) => ({ frage: x.frage, antwort: x.erg.antwort })), sprache: S.db.einst.sprache === "en" ? "en" : "de" }) });
     const j = await r.json().catch(() => null);
     if (!j || !j.ok) throw { meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar." };
-    S.kiFragen.push({ frage, erg: j }); S.kiFrageText = "";
-  } catch (e) { S.kiFrageFehler = (e && e.meldung) || "Keine Verbindung zur KI. Bist du online?"; }
+    S.kiFragen.push({ frage, erg: j });
+  } catch (e) { S.kiFrageFehler = (e && e.meldung) || "Keine Verbindung zur KI. Bist du online?"; S.kiFrageText = frage; }
   S.kiFrageLaeuft = false; render();
 }
+// Ab 3.20 (Fabian: „cleaneres Popout von der KI auf dem iPhone“): wie ein Chat. Oben Titel und Schließen, in der Mitte Fragen und Antworten
+// als Blasen, unten das Eingabefeld mit rundem Senden-Knopf (bleibt über der Tastatur). Studien aus der PubMed-Suche sind markiert.
 function studienFrageTeil() {
-  const feld = h("textarea", { class: "suche post-feld ki-frage-feld", rows: 2, "data-k": "studien-frage", placeholder: "Zum Beispiel: Was ist für Muskelaufbau besser, 8 oder 15 Wiederholungen?", oninput: (e) => { S.kiFrageText = e.target.value; } });
+  const feld = h("textarea", { class: "ki-eingabe", rows: 1, "data-k": "studien-frage", enterkeyhint: "send", placeholder: S.kiFragen.length ? "Noch eine Frage …" : "Frag etwas zum Training",
+    oninput: (e) => { S.kiFrageText = e.target.value; e.target.style.height = "auto"; e.target.style.height = Math.min(120, e.target.scrollHeight) + "px"; },
+    onkeydown: (e) => { if (e.key === "Enter" && !e.shiftKey && matchMedia("(pointer: fine)").matches) { e.preventDefault(); studienFragen(feld.value); } } });
   feld.value = S.kiFrageText || "";
-  return h("section", { class: "stapel", "data-k": "studien-ki" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, ic("funken"), " Frag die Studien"), h("button", { type: "button", class: "text-knopf", "data-k": "dialog-zu", onclick: () => { S.dialog = null; render(); } }, "Schließen")),
-    h("p", { class: "klein leise" }, "Die KI antwortet nur mit den Studien unten und nennt sie beim Namen. Was die Studien nicht abdecken, sagt sie dazu."),
-    S.kiFragen.map((x, i) => h("div", { class: "stapel eng ki-antwort", "data-k": "studien-antwort-" + i }, h("p", { class: "fett klein", translate: "no" }, x.frage), h("p", { translate: "no" }, x.erg.antwort),
-      (x.erg.studien || []).map((s) => h("div", { class: "zeile umbruch klein" }, h("span", { class: "dehn", translate: "no" }, s.name ? h("span", { class: "fett" }, s.name + ": ") : null, s.titel),
-        s.pmid ? h("button", { type: "button", class: "text-knopf klein", onclick: () => { zeige("studien"); setTimeout(() => { const el = document.querySelector('[data-k="studie-' + s.pmid + '"]'); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 60); } }, "Ansehen")
-          : s.doi ? h("a", { class: "klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Zur Studie") : null)))),
-    !S.nutzer ? h("p", { class: "klein", "data-k": "studien-ki-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
-      : [feld, knopf(S.kiFrageLaeuft ? "Die KI liest die Studien …" : "Fragen", () => studienFragen(feld.value), "studien-fragen", "haupt breit" + (S.kiFrageLaeuft ? " laedt" : ""))],
+  const beleg = (s) => h("div", { class: "ki-beleg" }, h("span", { class: "dehn", translate: "no" }, s.name ? h("span", { class: "fett" }, s.name) : null, s.web ? h("span", { class: "ki-netz" }, "PubMed-Suche") : null, h("br"), h("span", { class: "leise" }, s.titel)),
+    s.web && s.pmid ? h("a", { class: "text-knopf klein", href: "https://pubmed.ncbi.nlm.nih.gov/" + s.pmid + "/", target: "_blank", rel: "noopener" }, "Öffnen")
+      : s.pmid ? h("button", { type: "button", class: "text-knopf klein", onclick: () => { zeige("studien"); setTimeout(() => { const el = document.querySelector('[data-k="studie-' + s.pmid + '"]'); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 60); } }, "Ansehen")
+      : s.doi ? h("a", { class: "text-knopf klein", href: "https://doi.org/" + s.doi, target: "_blank", rel: "noopener" }, "Öffnen") : null);
+  const verlauf = h("div", { class: "ki-verlauf", "data-k": "ki-verlauf" },
+    !S.kiFragen.length ? h("div", { class: "ki-leer" }, h("div", { class: "ki-leer-symbol" }, ic("funken")), h("p", { class: "fett" }, "Frag die Studien"),
+      h("p", { class: "klein leise" }, "Die KI antwortet mit den Studien im Kraftbuch und nennt sie beim Namen. Gibt es dazu keine, sucht sie in PubMed."),
+      h("div", { class: "ki-vorschlaege" }, ["8 oder 15 Wiederholungen?", "Wie lange Pause zwischen Sätzen?", "Bringt Kreatin etwas?"].map((t) => h("button", { type: "button", class: "ki-chip", onclick: () => { S.kiFrageText = t; studienFragen(t); } }, t)))) : null,
+    S.kiFragen.map((x, i) => [h("div", { class: "ki-blase ich", translate: "no" }, x.frage),
+      h("div", { class: "ki-blase ki", "data-k": "studien-antwort-" + i }, h("p", { translate: "no" }, x.erg.antwort),
+        (x.erg.studien || []).length ? h("div", { class: "ki-belege" }, x.erg.studien.map(beleg)) : null)]),
+    S.kiFrageLaeuft ? h("div", { class: "ki-blase ich", translate: "no" }, S.kiFrageLaeuft) : null,
+    S.kiFrageLaeuft ? h("div", { class: "ki-blase ki laedt-punkte", "aria-label": "Die KI liest die Studien" }, h("i"), h("i"), h("i")) : null,
     S.kiFrageFehler ? h("p", { class: "fehler klein", role: "status", "data-k": "studien-ki-fehler" }, S.kiFrageFehler) : null,
-    S.kiFragen.length ? h("p", { class: "mini leise" }, "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen.") : null);
+    S.kiFragen.length ? h("p", { class: "mini leise mitte" }, "Ersetzt keine Trainerin und keinen Trainer. Bei Schmerzen ärztlich abklären lassen.") : null);
+  setTimeout(() => { verlauf.scrollTop = verlauf.scrollHeight; });
+  return h("section", { class: "ki-chat", "data-k": "studien-ki" },
+    h("div", { class: "ki-kopf" }, h("span", { class: "griff-strich", "aria-hidden": "true" }), h("h2", { class: "dehn" }, ic("funken"), " KI"),
+      S.kiFragen.length ? h("button", { type: "button", class: "text-knopf klein", "data-k": "ki-neu", onclick: () => { S.kiFragen = []; S.kiFrageFehler = null; render(); } }, "Neu") : null,
+      h("button", { type: "button", class: "rund-x", "data-k": "dialog-zu", "aria-label": "Schließen", onclick: () => { S.dialog = null; render(); } }, ic("x"))),
+    verlauf,
+    !S.nutzer ? h("p", { class: "klein ki-anmelden", "data-k": "studien-ki-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
+      : h("form", { class: "ki-fuss", onsubmit: (e) => { e.preventDefault(); studienFragen(feld.value); } }, feld,
+        h("button", { type: "submit", class: "ki-senden" + (S.kiFrageLaeuft ? " laedt" : ""), "data-k": "studien-fragen", "aria-label": "Senden", disabled: !!S.kiFrageLaeuft }, ic("senden"))));
+}
+// Übungsbild mit weichem Übergang zwischen Start und Ende, ab 3.20 mit Regler zum selbst Durchgehen
+function clipTeil(u) {
+  const zwei = BILDER[u.id] !== 1, fig = h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), zwei ? h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }) : null,
+    h("figcaption", { class: "klein" }, zwei ? "Start und Ende der Bewegung" : "So sieht die Übung aus"));
+  if (!zwei) return fig;
+  const regler = h("input", { type: "range", min: 0, max: 100, value: 0, "data-k": "clip-regler", "aria-label": "Bewegung von Start bis Ende",
+    oninput: (e) => { fig.classList.add("manuell"); fig.style.setProperty("--t", e.target.value / 100); } });
+  return h("div", null, fig, h("div", { class: "clip-regler" }, h("span", null, "Start"), regler, h("span", null, "Ende"),
+    h("button", { type: "button", class: "text-knopf klein", "data-k": "clip-abspielen", onclick: () => { fig.classList.remove("manuell"); regler.value = 0; } }, "Abspielen")));
 }
 function studieKarte(e, namen) {
   // Englisch (ab 3.17, Fabian: „wenn die App auf Englisch gestellt ist, ist der Bereich für dein Training bei den Studien trotzdem auf Deutsch“): e.en kommt aus der Studien-Automatik
@@ -771,7 +814,7 @@ const ICONS = {
   funken: "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z",
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
   punkte: "M5 12h.01M12 12h.01M19 12h.01", griff: "M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
-  pfeil: "M5 19L19 5M10 5h9v9", leute: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", x: "M6 6l12 12M18 6L6 18",
+  pfeil: "M5 19L19 5M10 5h9v9", leute: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", senden: "M12 19V5M5.5 11.5L12 5l6.5 6.5", x: "M6 6l12 12M18 6L6 18",
 };
 function ic(name) {
   const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
