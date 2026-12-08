@@ -216,9 +216,13 @@ def varianten(alle, rueck, deutsch):
         rang = lambda e: (fest.index(e["id"]) if fest and e["id"] in fest else 99, e["id"] not in rueck, e["id"] != k, e.get("equipment") != "barbell", e.get("is_unilateral") or False, e["id"])
         liste.sort(key=rang)
         eq = lambda e: e.get("equipment") if e.get("equipment") in VARIANTE else ("machine" if str(e.get("equipment") or "").endswith("_machine") else e.get("equipment"))
-        etiketten = [VARIANTE.get(eq(e), ("Maschine", "Machine") if eq(e) == "machine" else (str(e.get("equipment")).replace("_", " ").capitalize(),) * 2) for e in liste]
+        # ab 3.26 (Fabian: „beim Beinstrecker steht Leg Extensions als Auswahl, englisch und nur der Name“): unbekanntes Gerät → deutscher Übungsname
+        voll = lambda e: ((deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), (e.get("name_en") or "").strip())
+        bekannt = lambda e: eq(e) in VARIANTE or eq(e) == "machine"
+        etiketten = [VARIANTE.get(eq(e), ("Maschine", "Machine")) if bekannt(e) else voll(e) for e in liste]
         beide = len({bool(e.get("is_unilateral")) for e in liste}) > 1
-        etiketten = [(de + " einarmig", en + ", single-arm") if beide and e.get("is_unilateral") else (de, en) for e, (de, en) in zip(liste, etiketten)]
+        seite = lambda e: (" einbeinig", ", single-leg") if any(w in e["id"] for w in ("leg", "split", "lunge", "pistol", "calf", "step")) else (" einarmig", ", single-arm")
+        etiketten = [(de + seite(e)[0], en + seite(e)[1]) if beide and e.get("is_unilateral") and bekannt(e) else (de, en) for e, (de, en) in zip(liste, etiketten)]
         etiketten = [VT.get(e["id"], et) for e, et in zip(liste, etiketten)]
         for i, (e, (de, en)) in enumerate(zip(liste, etiketten)):
             if [x[0] for x in etiketten].count(de) > 1:  # gleiches Gerät zweimal: dann der volle Name

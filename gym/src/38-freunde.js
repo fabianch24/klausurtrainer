@@ -7,7 +7,7 @@
 const GYM = "gym";
 const gymDok = (uid) => FB.fs.doc(FB.db, GYM, uid);
 const verweigert = (e) => /permission|insufficient/i.test(String(e && (e.code || e.message || e)));
-function meinName() { const n = (S.profilName || (S.nutzer && S.nutzer.displayName) || "").trim().split(/\s+/)[0]; return (n || "Ich").slice(0, 24); }
+function meinName() { const n = ((S.db && S.db.einst && S.db.einst.profilName) || S.profilName || (S.nutzer && S.nutzer.displayName) || "").trim().split(/\s+/)[0]; return (n || "Ich").slice(0, 24); }
 function gymStand() {
   const alle = trainingsNeu(), ab = montag(jetzt()).setHours(0, 0, 0, 0), woche = alle.filter((tr) => tr.start >= ab);
   const saetze = woche.reduce((a, tr) => a + tr.uebungen.reduce((b, x) => b + x.saetze.filter(zaehlt).length, 0), 0);
@@ -18,7 +18,7 @@ function gymStand() {
   // Gemeinsame Trainings der letzten 30 Tage (ab 3.12): Freunde sehen, dass man sie eingetragen hat
   const tagVon = (t) => { const x = new Date(t); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
   const zus = alle.filter((tr) => tr.start >= jetzt() - 30 * TAG).flatMap((tr) => mitListe(tr).filter((m) => m.uid).map((m) => ({ u: String(m.uid).slice(0, 40), d: tagVon(tr.start), n: String(tr.name || "Training").slice(0, 40) }))).slice(0, 10);
-  return { name: meinName(), woche: woche.length, saetze: Math.min(saetze, 2000), serie, letztes: l ? { d: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"), n: String(l.name || "Training").slice(0, 40) } : { d: "", n: "" }, rek, ...(zus.length ? { zus } : {}), t: jetzt() };
+  return { name: meinName(), woche: woche.length, saetze: Math.min(saetze, 2000), serie, letztes: l ? { d: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"), n: String(l.name || "Training").slice(0, 40) } : { d: "", n: "" }, rek, ...(zus.length ? { zus } : {}), ...(meinBild() && S.avaErlaubt !== false ? { ava: meinBild() } : {}), t: jetzt() };
 }
 // Eigenen Wochenstand ablegen (nach jedem Abgleich), nur wenn sich etwas geändert hat
 async function gymVeroeffentlichen() {
@@ -27,7 +27,9 @@ async function gymVeroeffentlichen() {
     if (S.db.einst.freundeSicht === false) { if (S.gymLetzter !== "weg") await FB.fs.deleteDoc(gymDok(S.nutzer.uid)); S.gymLetzter = "weg"; return; }
     const st = gymStand(), schluessel = JSON.stringify({ ...st, t: 0 });
     if (schluessel === S.gymLetzter) return;
-    await FB.fs.setDoc(gymDok(S.nutzer.uid), st); S.gymLetzter = schluessel; S.gymRegeln = true;
+    try { await FB.fs.setDoc(gymDok(S.nutzer.uid), st); }
+    catch (e) { if (!st.ava || !verweigert(e)) throw e; S.avaErlaubt = false; delete st.ava; await FB.fs.setDoc(gymDok(S.nutzer.uid), st); } // Regel ohne Profilbild: ohne Bild speichern
+    S.gymLetzter = schluessel; S.gymRegeln = true;
   } catch (e) { if (verweigert(e)) S.gymRegeln = false; }
 }
 async function freundeLaden() {
@@ -48,7 +50,7 @@ async function freundeLaden() {
     cacheSetzen("kb-freunde", S.freunde.liste);
   } catch (e) { S.freunde = { liste: (S.freunde && S.freunde.liste) || [], t: jetzt() - 50000, fehler: true }; } // ab 3.25: alte Liste bleiben lassen, gleich neu versuchen
   finally { S.freundeLaedt = false; }
-  gymVeroeffentlichen(); feedSichtAbgleich(); if (S.ansicht === "feed") renderLeise(); // ab 3.19 im Reiter Freunde
+  gymVeroeffentlichen(); feedSichtAbgleich(); if (["feed", "profil", "freund"].includes(S.ansicht)) renderLeise(); // ab 3.19 im Reiter Freunde, ab 3.26 auch im Profil
 }
 async function gymBefreunden(uid) {
   if (!S.nutzer || !FB.fs || !uid || uid === S.nutzer.uid) return false;
@@ -65,14 +67,14 @@ function einladungAusAdresse() {
   const m = location.hash.match(/^#freund-([A-Za-z0-9]{10,40})$/);
   if (!m) return;
   ls.set("kb-einladung", m[1]); history.replaceState(null, "", location.pathname + location.search);
-  if (S.nutzer) einladungAnnehmen(); else { S.hinweis = "Melde dich unter Mehr mit Google an, dann seid ihr verbunden."; zeige("mehr"); }
+  if (S.nutzer) einladungAnnehmen(); else { S.hinweis = "Melde dich mit Google an, dann seid ihr verbunden."; zeige("profil"); }
 }
 async function einladungAnnehmen() {
   const f = ls.get("kb-einladung", null);
   if (!f || !S.nutzer || !FB.fs) return;
   ls.set("kb-einladung", null);
   if (f === S.nutzer.uid) return;
-  try { await gymBefreunden(f); S.hinweis = "Ihr seid jetzt verbunden."; S.freunde = null; zeige("feed", { teil: "freunde" }); }
+  try { await gymBefreunden(f); S.hinweis = "Ihr seid jetzt verbunden."; S.freunde = null; zeige("feed"); }
   catch (e) { S.hinweis = "Verbinden hat nicht geklappt. Öffne den Link noch einmal."; render(); }
 }
 async function einladen() {
@@ -80,12 +82,6 @@ async function einladen() {
   try { if (navigator.share) { await navigator.share({ title: "Kraftbuch", text: "Trainier mit mir im Kraftbuch", url: link }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
   try { await navigator.clipboard.writeText(text); S.hinweis = "Link kopiert. Schick ihn deinem Freund."; } catch (e) { S.hinweis = link; }
   render();
-}
-// Hat dieser Freund mich als Trainingspartner eingetragen? (aus seinem Wochenstand, ab 3.12)
-function mitMirText(x) {
-  const ich = S.nutzer && S.nutzer.uid, l = (x.zus || []).filter((z) => z.u === ich); if (!l.length) return null;
-  const z = l[0], d = new Date(z.d + "T12:00:00");
-  return h("p", { class: "klein", "data-k": "mitmir-" + x.uid }, ic("leute"), " " + (x.name || "Freund") + " hat mit dir trainiert: " + z.n + " am " + datumText(d.getTime()) + (l.length > 1 ? " (" + l.length + " Mal in 30 Tagen)" : ""));
 }
 // Zusammen trainiert (ab 3.17, Fabian: „besserer Count, wie oft man zusammen trainiert hat“): zählt Tage, nicht Einträge, und nimmt beide Seiten zusammen:
 // eigene Trainings mit dem Freund (auch ältere Einträge nur mit Vornamen) und Trainings, in denen der Freund einen selbst eingetragen hat (letzte 30 Tage, aus seinem Wochenstand).
@@ -97,10 +93,6 @@ function zusammenZahl(x) {
   const zeiten = [...tage.values()], monat = zeiten.filter((t) => t >= jetzt() - 30 * TAG).length, jahr = zeiten.filter((t) => new Date(t).getFullYear() === diesesJahr).length;
   return { zahl: tage.size, monat, jahr, zuletzt: Math.max(...zeiten) };
 }
-function zusammenZeile(x) {
-  const z = zusammenZahl(x); if (!z) return null;
-  return h("p", { class: "klein", "data-k": "zusammen-" + x.uid }, ic("leute"), " Zusammen trainiert: " + (z.zahl === 1 ? "1 Mal" : z.zahl + " Mal") + (z.monat && z.monat !== z.zahl ? ", " + z.monat + " davon in den letzten 30 Tagen" : "") + ", zuletzt " + datumText(z.zuletzt));
-}
 // Ab 3.21 (Fabian: „Wochenstand nicht so schön, weniger ein Wochenstand, sondern einfach mal sehen, wie es bei den anderen abgeht“):
 // oben eine Reihe mit allen (Ring grün = heute trainiert, blau = diese Woche), darunter „Neuigkeiten“ als Verlauf (Trainings, Rekorde,
 // gemeinsame Trainings, Serien), unten kompakte Karten je Person.
@@ -108,46 +100,4 @@ function wannText(dStr) {
   if (!dStr) return ""; const d = new Date(dStr + "T12:00:00"), heute = new Date(jetzt()); heute.setHours(12, 0, 0, 0);
   const n = Math.round((heute - d) / TAG); return n <= 0 ? "heute" : n === 1 ? "gestern" : n < 7 ? "vor " + n + " Tagen" : d.toLocaleDateString("de-DE", { day: "numeric", month: "numeric" });
 }
-function neuigkeiten(liste) {
-  const ich = S.nutzer && S.nutzer.uid, ev = [];
-  for (const x of liste) { if (x.leer) continue; const n = x.name || "Freund", d = x.letztes && x.letztes.d;
-    if (d) ev.push({ d, x, art: "training", text: [h("strong", null, n), " hat " + (x.letztes.n || "ein Training") + " trainiert"] });
-    for (const r of x.rek || []) ev.push({ d: d || "", x, art: "rekord", text: [h("strong", null, n), " hat einen neuen Rekord: " + r.u + " " + r.w] });
-    for (const z of (x.zus || []).filter((z) => z.u === ich).slice(0, 2)) ev.push({ d: z.d, x, art: "zusammen", text: [h("strong", null, n), " hat mit dir trainiert: " + z.n] });
-    if ((x.serie || 0) >= 3 && d) ev.push({ d, x, art: "serie", text: [h("strong", null, n), " ist seit " + x.serie + " Wochen jede Woche dabei"] }); }
-  const rang = { training: 0, zusammen: 1, rekord: 2, serie: 3 };
-  return ev.sort((a, b) => (b.d > a.d ? 1 : b.d < a.d ? -1 : rang[a.art] - rang[b.art])).slice(0, 12);
-}
-// Ab 3.25 (Fabian: „Reiter Freunde nicht so schön, mehr an Instagram orientieren“): „Aktivität“ als ruhige Liste wie die Mitteilungen bei Instagram,
-// darunter „Deine Freunde“ als Liste mit Trennlinien statt Karten. Die runden Bilder stehen jetzt im Kopf (freundeKopf in 39-feed.js).
-function viewFreunde() {
-  if (!S.nutzer) return [h("section", { class: "karte stapel", "data-k": "freunde-anmelden" }, h("h2", null, "Freunde"),
-    h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du, was bei deinen Freunden los ist, und sie sehen, was du trainierst."),
-    h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "freunde-zu-mehr", "klein haupt")))];
-  const F = S.freunde || { liste: [] }, ich = gymStand();
-  const bildMitRing = (x) => h("span", { class: "freund-blase klein" + freundeRing(x) }, h("span", { class: "blase-bild" }, avatarVon(x.name)));
-  const ev = neuigkeiten(F.liste);
-  const verlauf = h("section", { class: "stapel eng", "data-k": "freunde-neuigkeiten" }, h("h2", { class: "abschnitt" }, "Neuigkeiten"),
-    ev.length ? h("ol", { class: "neu-liste" }, ev.map((e) => h("li", { class: "neu-eintrag art-" + e.art }, avatarVon(e.x.name),
-      h("span", { class: "dehn" }, ...e.text, h("span", { class: "leise" }, " · " + (e.art === "rekord" ? "letzte 2 Wochen" : wannText(e.d)))))))
-      : h("p", { class: "klein leise" }, F.liste.length ? "Bei deinen Freunden ist gerade noch nichts los." : "Hier siehst du, wann deine Freunde trainieren, neue Rekorde und gemeinsame Trainings."));
-  const zeile = (x, mein) => h("article", { class: "freund", "data-k": mein ? "freund-ich" : "freund-" + x.uid },
-    bildMitRing(x),
-    h("div", { class: "dehn freund-inhalt" },
-      h("div", { class: "zeile freund-name" }, h("strong", { class: "dehn", translate: "no" }, mein ? x.name + " (du)" : x.name || "Freund"),
-        !mein ? h("button", { type: "button", class: "text-knopf mini" + (S.entfernenFrage === x.uid ? " fehler" : " leise"), "data-k": "entfernen-" + x.uid, // zweimal tippen, damit niemand aus Versehen verschwindet
-          onclick: () => { if (S.entfernenFrage === x.uid) { S.entfernenFrage = null; gymEntfreunden(x.uid); } else { S.entfernenFrage = x.uid; render(); } } }, S.entfernenFrage === x.uid ? "Wirklich entfernen?" : "Entfernen") : null),
-      x.leer ? h("span", { class: "klein leise" }, "Noch nicht im Kraftbuch aktiv.")
-        : h("span", { class: "klein leise" }, x.woche ? (x.woche + (x.woche === 1 ? " Training" : " Trainings") + " · " + (x.saetze || 0) + " Sätze diese Woche") : "Diese Woche noch kein Training",
-          (x.serie || 0) > 0 ? " · " + x.serie + (x.serie === 1 ? " Woche in Folge" : " Wochen in Folge") : ""),
-      x.leer ? (!mein ? zusammenZeile(x) : null) : [
-        x.letztes && x.letztes.d ? h("p", { class: "klein" }, "Zuletzt: " + x.letztes.n + ", " + wannText(x.letztes.d)) : null,
-        (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null,
-        !mein ? mitMirText(x) : null, !mein ? zusammenZeile(x) : null]));
-  return [S.gymRegeln === false ? h("p", { class: "karte klein", "data-k": "freunde-regeln" }, "Die Freunde-Funktion wird gerade eingerichtet. Sobald sie freigeschaltet ist, siehst du hier, was bei deinen Freunden los ist.") : null,
-    verlauf,
-    S.db.einst.freundeSicht === false ? h("p", { class: "klein leise" }, "Was du trainierst, ist für Freunde verborgen (Mehr › Einstellungen).") : null,
-    h("section", { class: "stapel eng" }, h("h2", { class: "abschnitt" }, "Deine Freunde"), h("div", { class: "freund-liste" }, ...F.liste.map((x) => zeile(x, false)), zeile(ich, true))),
-    !F.liste.length && !S.freundeLaedt ? h("p", { class: "leise", "data-k": "freunde-leer" }, "Noch keine Freunde verbunden. Schick deinen Link, wer ihn öffnet und sich anmeldet, ist mit dir verbunden. Freunde aus dem Klausurtrainer sind automatisch dabei.") : null,
-    knopf([ic("plus"), "Freund einladen"], einladen, "freund-einladen", "zweit breit")].filter(Boolean);
-}
+// Ab 3.26 ersetzt das Profil (33-profil.js) die Ansicht „Aktivität“ mit Neuigkeiten und Freundeskarten (Fabian: „weniger ist mehr, vom Text überrumpelt“).

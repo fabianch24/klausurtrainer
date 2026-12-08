@@ -5,26 +5,64 @@ const leer = (text) => h("p", { class: "leer" }, text);
 const GRUPPE_KLASSE = { Brust: "g-rot", "Rücken": "g-blau", Beine: "g-gelb", Schultern: "g-gruen", Arme: "g-lila", Bauch: "g-grau" };
 const chip = (gruppe) => h("span", { class: "chip " + (GRUPPE_KLASSE[gruppe] || "g-grau") }, gruppe || "Eigene");
 // Nach dem Neuladen auf derselben Seite bleiben (ab 2.2, Fabian): Ansicht in der Adresse (#…), Angaben dazu in sessionStorage
-const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan", "feed", "essen"];
+const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan", "feed", "essen", "profil", "freund", "meinplan"];
 function merkeAnsicht() { try { sessionStorage.setItem("kb-ansicht", JSON.stringify({ a: S.ansicht, p: S.para || {} })); history.replaceState(null, "", "#" + S.ansicht); } catch (e) {} }
 function ansichtWiederherstellen() {
   try {
     const a = location.hash.slice(1), m = JSON.parse(sessionStorage.getItem("kb-ansicht") || "null"), p = m && m.a === a && m.p && typeof m.p === "object" ? m.p : {};
-    if (ANSICHTEN.includes(a) && (!["tr", "uebung", "vorlage"].includes(a) || Object.keys(p).length)) { S.ansicht = a; S.para = p; }
+    if (ANSICHTEN.includes(a) && (!["tr", "uebung", "vorlage", "freund"].includes(a) || Object.keys(p).length)) { S.ansicht = a; S.para = p; }
+    const st = JSON.parse(sessionStorage.getItem("kb-stapel") || "null"); if (Array.isArray(st) && DETAIL.has(S.ansicht)) S.stapel = st; // Zurück klappt auch nach dem Neuladen
+    const z = S.tabPos[posKey()]; if (z) { S.mehrMindest = z.n || 0; S.startY = z.y || 0; }
   } catch (e) {}
+}
+// Scrollstelle je Bildschirm (ab 3.26, Fabian: „wenn man zurückkommt, soll man dort sein, wo man war, bei allem“). Jeder Reiter und jede Ansicht
+// (mit Teil und Kennung) merkt sich Scrollstelle und Länge der Liste, auch über das Neuladen hinweg (sessionStorage kb-pos).
+S.tabPos = (() => { try { return JSON.parse(sessionStorage.getItem("kb-pos") || "{}") || {}; } catch (e) { return {}; } })();
+function posKey(a, p) { a = a || S.ansicht; p = a === S.ansicht && !arguments.length ? S.para || {} : p || {}; return a + (a === "training" && S.aktiv ? ":aktiv" : "") + (p.teil ? ":" + p.teil : "") + (p.id ? ":" + p.id : ""); }
+function seitenY() { return S.sperrY != null ? S.sperrY : window.scrollY; }
+function listenZahl() { return document.querySelectorAll("[data-k=ue-liste] > .zeile").length; }
+function posMerken() {
+  S.tabPos[S.posKeyAktuell || posKey()] = { y: Math.round(seitenY()), n: listenZahl() }; // Schlüssel des gerade gezeichneten Bildschirms
+  try { sessionStorage.setItem("kb-pos", JSON.stringify(S.tabPos)); sessionStorage.setItem("kb-stapel", JSON.stringify(S.stapel || [])); } catch (e) {}
+}
+// Inhalte kommen manchmal erst einen Moment später (Liste, Feed aus dem Speicher): so lange nachscrollen, bis die Stelle erreichbar ist (höchstens 1,5 s)
+function scrollZu(y) {
+  S.scrollZiel = y; window.scrollTo(0, y); if (!y) return;
+  const bis = Date.now() + 1500, nach = () => { // nur solange die Seite noch zu kurz ist; danach (oder wenn jemand anders scrollt) aufhören
+    if (S.scrollZiel !== y || Date.now() > bis || S.sperrY != null) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight; if (max >= y - 2) { if (Math.abs(window.scrollY - y) > 2 && window.scrollY >= max - 2) window.scrollTo(0, y); S.scrollZiel = null; return; }
+    window.scrollTo(0, y); requestAnimationFrame(nach); };
+  requestAnimationFrame(nach);
+}
+if (typeof window !== "undefined") {
+  let uhrPos = 0;
+  window.addEventListener("scroll", () => { clearTimeout(uhrPos); uhrPos = setTimeout(posMerken, 250); }, { passive: true });
+  for (const t of ["touchstart", "wheel"]) window.addEventListener(t, () => { S.scrollZiel = null; }, { passive: true }); // eigenes Scrollen beendet das Nachscrollen
+  window.addEventListener("pagehide", posMerken);
 }
 // Zurück wie in einer App (ab 3.17, Fabian: „Nach rechts wischen geht zurück“ und „bei den Übungen kommt man wieder ganz nach oben“): Detailseiten merken,
 // woher man kam (Ansicht, Suche, Scrollstelle, wie viele Listeneinträge geladen waren). Zurück (Knopf, Wischen vom linken Rand, Zurück im Browser) stellt das wieder her.
 // Im Browser bekommt jede Detailseite einen Eintrag im Verlauf, damit das Wischen von Safari dasselbe tut.
-const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan", "essen"]);
+const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan", "essen", "mehr", "studien", "freund"]);
 S.stapel = [];
 function zeige(ansicht, para, o) {
   o = o || {};
-  if (!o.zurueck && DETAIL.has(ansicht) && ansicht !== S.ansicht) {
-    S.stapel = S.stapel.slice(-19); S.stapel.push({ a: S.ansicht, p: S.para, y: window.scrollY, n: document.querySelectorAll("[data-k=ue-liste] > .zeile").length });
+  posMerken();
+  const vor = !o.zurueck && DETAIL.has(ansicht) && ansicht !== S.ansicht; // gleiche Ansicht mit anderem Inhalt (z. B. Variante) ersetzt nur
+  if (vor) {
+    S.stapel = S.stapel.slice(-19); S.stapel.push({ a: S.ansicht, p: S.para, y: seitenY(), n: listenZahl() });
     try { history.pushState({ kb: S.stapel.length }, "", "#" + ansicht); } catch (e) {}
   } else if (!o.zurueck && !DETAIL.has(ansicht) && S.stapel.length) { verlaufLeeren(); }
-  S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); window.scrollTo(0, o.y || 0);
+  // Ziel-Scrollstelle: zurück = wie vorher, neuer Reiter = wo man dort zuletzt war, neue Detailseite = oben
+  let y = o.y; if (y == null && !vor && !o.oben) { const z = S.tabPos[posKey(ansicht, para)]; if (z) { y = z.y; S.mehrMindest = Math.max(S.mehrMindest || 0, z.n || 0); } }
+  S.richtung = o.zurueck ? "zurueck" : vor ? "vor" : "reiter";
+  S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); scrollZu(y || 0); posMerken();
+}
+// Reiter antippen wie in nativen Apps: in einer Unterseite zurück zur Wurzel des Reiters, auf der Wurzel nach oben scrollen
+function reiterTippen(id, aktivTab) {
+  if (aktivTab !== id) return zeige(id);
+  if (S.ansicht !== id || (S.para && S.para.teil && id !== "fortschritt")) return zeige(id, {}, { y: S.ansicht === id ? 0 : undefined });
+  S.scrollZiel = null; window.scrollTo({ top: 0, behavior: document.documentElement.classList.contains("bewegt") ? "smooth" : "auto" });
 }
 function verlaufLeeren() { const n = S.stapel.length; S.stapel = []; if (n) { S.popIgnorieren = (S.popIgnorieren || 0) + 1; try { history.go(-n); } catch (e) { S.popIgnorieren--; } } }
 function zurueck(standard, para) {
@@ -34,6 +72,7 @@ function zurueck(standard, para) {
   S.mehrMindest = z.n; zeige(z.a, z.p, { zurueck: true, y: z.y });
 }
 window.addEventListener("popstate", () => { // Zurück im Browser oder Wischen in Safari
+  if (/^#freund-/.test(location.hash)) return; // Einladungslink, kein Zurück
   if (S.popIgnorieren) { S.popIgnorieren--; merkeAnsicht(); return; } // eigener Schritt im Verlauf: nur die Adresse wieder auf die aktuelle Ansicht setzen
   if (S.dialog) { S.dialog = null; render(); }
   const z = S.stapel.pop(); if (z) { S.mehrMindest = z.n; zeige(z.a, z.p, { zurueck: true, y: z.y }); }
@@ -96,30 +135,50 @@ function aussehenSetzen() { // ab 3.20: Akzentfarbe und Erscheinungsbild
 }
 const FARBEN = [["blau", "Blau", "#2F6BEA"], ["violett", "Violett", "#5856D6"], ["pink", "Pink", "#D11A5B"], ["orange", "Orange", "#C25400"], ["gruen", "Grün", "#1D7A3A"], ["tuerkis", "Türkis", "#00798A"], ["grafit", "Grafit", "#3A3A44"]];
 function render() {
-  aussehenSetzen();
+  aussehenSetzen(); S.aktualisieren = null; // Ziehen zum Aktualisieren setzt die Ansicht selbst (Feed, Profil)
   S.frischJetzt = S.frisch; S.frisch = null; // gerade abgehakter Satz leuchtet nur in diesem Durchgang auf (ab 3.6)
   if (S.ansicht === "fortschritt" && S.para.teil === "freunde") { S.ansicht = "feed"; } // ab 3.19 gehören Freunde zum Feed
+  if (S.ansicht === "feed" && S.para.teil === "freunde") { S.ansicht = "profil"; S.para = {}; } // ab 3.26: statt „Aktivität“ das Profil
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
-    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : a === "essen" ? viewEssen() : S.aktiv ? viewAktiv() : viewStart();
-  const tabs = [["training", "Training", "hantel"], ["fortschritt", "Fortschritt", "kurve"], ["feed", "Freunde", "leute"], ["uebungen", "Übungen", "liste"], ["studien", "Studien", "buch"], ["mehr", "Mehr", "punkte"]];
-  const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training", essen: "training" }[a] || a;
+    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : a === "essen" ? viewEssen() : a === "profil" ? viewProfil() : a === "freund" ? viewFreundProfil() : S.aktiv ? viewAktiv() : viewStart();
+  // Ab 3.26 fünf Reiter wie in den großen Apps (Instagram, Strava, Hevy): Studien und Einstellungen stehen im Profil
+  const tabs = [["training", "Training", "hantel"], ["fortschritt", "Fortschritt", "kurve"], ["feed", "Freunde", "leute"], ["uebungen", "Übungen", "liste"], ["profil", "Profil", "person"]];
+  const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training", essen: "training", mehr: "profil", studien: "profil", freund: "feed" }[a] || a;
   // Bewegung (ab 3.6): Auftritte nur beim Wechsel, nicht bei jedem Neuzeichnen (render baut alles neu)
   const rein = S.neuAnsicht, dialogNeu = !!S.dialog && S.dialog !== S.dialogVorher, timerNeu = !!S.timer && S.timer !== S.timerVorher, hinweisNeu = !!S.hinweis && S.hinweis !== S.hinweisVorher;
   S.neuAnsicht = false; S.dialogVorher = S.dialog; S.timerVorher = S.timer; S.hinweisVorher = S.hinweis;
   const dlg = S.dialog ? dialog() : null, tl = S.timer ? timerLeiste() : null;
   if (dlg && dialogNeu) dlg.classList.add("neu"); if (tl && timerNeu) tl.classList.add("neu");
-  $app.replaceChildren(...[
-    h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") + (rein ? " rein" : "") }, inhalt),
+  // Ab 3.26: Scrollstellen in Dialogen und Listen und schon geladene Bilder bleiben beim Neuzeichnen erhalten (kein Springen, kein Flackern)
+  const altScroll = new Map(); for (const el of $app.querySelectorAll(".dialog, .dialog [data-k], [data-k].quer")) if (el.scrollTop > 0 || el.scrollLeft > 0) altScroll.set(el.getAttribute("data-k") || el.className, [el.scrollTop, el.scrollLeft]);
+  const altBilder = new Map(); for (const el of $app.querySelectorAll("img[src]")) if (el.complete && el.naturalWidth) altBilder.set(el.getAttribute("src"), el);
+  const neu = [
+    h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") + (rein ? " rein r-" + (S.richtung || "reiter") : "") }, inhalt),
     S.hinweis ? h("div", { class: "hinweis" + (hinweisNeu ? " neu" : ""), role: "status", "data-k": "hinweis" }, S.hinweis) : null,
     h("div", { class: "unten" + (rein ? " rein" : "") },
       S.aktiv && S.ansicht !== "training" ? h("button", { type: "button", class: "laeuft", "data-k": "zum-training", onclick: () => zeige("training") }, h("span", { class: "punkt" }), h("span", { class: "dehn" }, S.aktiv.name), h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - S.aktiv.start) / 1000))) : null,
       tl,
       // KI als kleiner runder Punkt unten rechts (ab 3.19, Fabian: „wie bei der KI von Mediamarkt als Icon“), nicht während des Trainings
       S.ansicht === "training" && S.aktiv ? null : h("button", { type: "button", class: "ki-punkt", "data-k": "ki-punkt", "aria-label": "Frag die Studien (KI)", onclick: () => { S.dialog = { art: "ki" }; render(); setTimeout(() => { const f = document.querySelector("[data-k=studien-frage]"); if (f && matchMedia("(pointer: fine)").matches) f.focus(); }); } }, ic("funken")),
-      h("nav", { class: "tabs", "aria-label": "Bereiche" }, tabs.map(([id, name, icon]) => h("button", { type: "button", "data-k": "tab-" + id, "aria-current": aktivTab === id ? "page" : null, onclick: () => zeige(id) }, ic(icon), h("span", null, name))))),
-    dlg].filter(Boolean));
+      h("nav", { class: "tabs", "aria-label": "Bereiche" }, tabs.map(([id, name, icon]) => h("button", { type: "button", "data-k": "tab-" + id, "aria-current": aktivTab === id ? "page" : null, onclick: () => reiterTippen(id, aktivTab) },
+        id === "profil" ? profilBildKlein() : ic(icon), h("span", null, name))))),
+    dlg].filter(Boolean);
+  for (const t of neu) for (const img of t.querySelectorAll ? t.querySelectorAll("img[src]") : []) { const alt = altBilder.get(img.getAttribute("src"));
+    if (alt && alt !== img && !img.isConnected) { alt.className = img.className; alt.alt = img.alt; img.replaceWith(alt); altBilder.delete(img.getAttribute("src")); } }
+  $app.replaceChildren(...neu);
+  for (const el of $app.querySelectorAll(".dialog, .dialog [data-k], [data-k].quer")) { const w = altScroll.get(el.getAttribute("data-k") || el.className); if (w) { el.scrollTop = w[0]; el.scrollLeft = w[1]; } }
+  sperreSetzen(!!S.dialog);
   if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, 3500); }
   zeichneUhren(); wachHalten(); uebersetzen($app);
+  if (S.startY != null) { const y = S.startY; S.startY = null; scrollZu(y); } // nach dem Neuladen an dieselbe Stelle
+  S.posKeyAktuell = posKey();
+}
+// Ab 3.26 (Fabian: „wenn man auf die KI drückt und scrollt, sieht man, wie sich der Hintergrund bewegt“): Solange ein Blatt offen ist, steht die Seite dahinter fest.
+// Auf dem iPhone reicht overflow: hidden nicht, deshalb wird der Körper fixiert und die Scrollstelle danach wiederhergestellt.
+function sperreSetzen(an) {
+  const r = document.documentElement, b = document.body;
+  if (an && S.sperrY == null) { S.sperrY = window.scrollY; b.style.top = -S.sperrY + "px"; r.classList.add("gesperrt"); }
+  else if (!an && S.sperrY != null) { const y = S.sperrY; S.sperrY = null; r.classList.remove("gesperrt"); b.style.top = ""; window.scrollTo(0, y); }
 }
 function timerLeiste() {
   return h("div", { class: "timer" + (S.timer.fertig ? " fertig" : ""), "data-k": "timer", role: "timer" },
@@ -243,8 +302,7 @@ function uebungKarte(x, xi) {
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", standardBereich(x.u).einheit === "min" ? "" : u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
       x.saetze.map((s, si) => satzZeile(x, xi, s, si))),
-    h("div", { class: "zeile" }, knopf([ic("plus"), "Satz"], () => satzDazu(xi), "satz-dazu-" + xi, "klein zweit dehn"),
-      x.saetze.length > 1 ? knopf("Letzten Satz entfernen", () => satzWeg(xi, x.saetze.length - 1), "satz-weg-" + xi, "klein text-knopf") : null));
+    h("div", { class: "zeile" }, knopf([ic("plus"), "Satz"], () => satzDazu(xi), "satz-dazu-" + xi, "klein zweit dehn")));
 }
 function satzZeile(x, xi, s, si) {
   const v = vorschlag(x, si), nr = x.saetze.slice(0, si + 1).filter((y) => y.art !== "w").length, ohneKg = standardBereich(x.u).einheit === "min"; // Ausdauer: kein kg-Feld (ab 3.19)
@@ -254,13 +312,15 @@ function satzZeile(x, xi, s, si) {
     value: wert == null ? "" : String(wert).replace(".", ","), placeholder: platz == null ? "" : kgText(platz), disabled: s.ok,
     oninput: (e) => { s[art] = e.target.value; ls.set("kb-aktiv", S.aktiv); }, onfocus: (e) => { const el = e.target; setTimeout(() => { try { el.setSelectionRange(0, el.value.length); } catch (x) { /* ältere Browser */ } }, 0); } });
   const frisch = s.ok && S.frischJetzt === xi + "-" + si; // gerade abgehakt: einmal kurz aufleuchten (ab 3.6)
-  return h("div", { class: "satz" + (s.ok ? " ok" : "") + (s.rekord ? " rekord" : "") + (frisch ? " frisch" : ""), role: "row", "data-k": "satz-" + xi + "-" + si },
+  // ab 3.26 (Fabian: „beliebigen Satz durch Wischen löschen, auch einen in der Mitte“)
+  return h("div", { class: "satz" + (s.ok ? " ok" : "") + (s.rekord ? " rekord" : "") + (frisch ? " frisch" : "") + (v.runter && !s.ok ? " runter" : ""), role: "row", "data-k": "satz-" + xi + "-" + si, "data-wisch": "", onwisch: () => satzWeg(xi, si) },
     h("button", { type: "button", class: "satz-nr art-" + (s.art || "n"), "data-k": "art-" + xi + "-" + si, title: ART_NAME[s.art || "n"] + " (tippen zum Ändern)", "aria-label": "Satz " + (si + 1) + ", " + ART_NAME[s.art || "n"] + ", Art ändern", onclick: () => { S.dialog = { art: "satzart", xi, si }; render(); } }, String(si + 1)),
     h("button", { type: "button", class: "vorher", "data-k": "vorher-" + xi + "-" + si, disabled: !v.alt || s.ok, onclick: () => { s.kg = v.alt.kg; s.wdh = v.alt.wdh; sichern(); render(); } }, v.alt ? (ohneKg ? kgText(v.alt.wdh) + " min" : kgText(v.alt.kg) + " × " + v.alt.wdh) : "–"),
     ohneKg ? h("span", { class: "kein-kg", "aria-hidden": "true" }) : feld("kg", s.kg, v.kg != null ? v.kg : uebung(x.u).geraet === "kg" ? 0 : null, (uebung(x.u).geraet === "kg" ? "Zusatzgewicht Satz " : "Gewicht Satz ") + (si + 1)), feld("wdh", s.wdh, v.wdh, (ohneKg ? "Minuten Satz " : "Wiederholungen Satz ") + (si + 1)),
     h("button", { type: "button", class: "haken", "data-k": "ok-" + xi + "-" + si, "aria-pressed": s.ok ? "true" : "false", "aria-label": "Satz " + (si + 1) + (s.ok ? " wieder öffnen" : " abhaken"), onclick: () => satzAbhaken(xi, si) }, ic("haken")),
     s.art && s.art !== "n" ? h("span", { class: "art-marke art-" + s.art, "data-k": "artmarke-" + xi + "-" + si }, ART_NAME[s.art]) : null,
     s.rekord ? h("span", { class: "rekord-marke", "data-k": "rekord-" + xi + "-" + si }, ic("pokal"), " Rekord: " + s.rekord.join(", ")) : null,
+    v.runter && !s.ok ? h("span", { class: "runter-marke", "data-k": "runter-" + xi + "-" + si }, "Satz davor am Limit: heute etwas leichter") : null,
     !s.ok && standardBereich(x.u).einheit !== "wdh" ? stoppuhrKnopf(xi, si) : null,
     S.rirFrage && S.rirFrage.xi === xi && S.rirFrage.si === si && s.ok ? h("div", { class: "reserve", "data-k": "reserve-" + xi + "-" + si }, h("span", { class: "dehn" }, "Wie viele Wiederholungen wären noch gegangen?"),
       h("div", { class: "reserve-knoepfe" }, [0, 1, 2, 3, 4].map((r) => h("button", { type: "button", "data-k": "rir-" + xi + "-" + si + "-" + r, "aria-label": r === 0 ? "0, Versagen" : r === 4 ? "4 oder mehr" : String(r), onclick: () => reserveSetzen(xi, si, r) }, r === 0 ? [h("span", null, "0"), h("small", null, "Versagen")] : r === 4 ? "4+" : String(r))))) : null);
@@ -517,7 +577,7 @@ function viewMehr() {
   const alle = trainingsNeu(), vol = alle.reduce((a, tr) => a + volumen(tr), 0), E = S.db.einst;
   const setz = (k, w) => { E[k] = w; E.t = jetzt(); sichern(); render(); };
   const syncText = { aus: "", laeuft: "Gleicht ab …", ok: "Gesichert", fehler: "Abgleich gerade nicht möglich, alles bleibt im Browser." }[S.sync] || "";
-  return [h("header", { class: "kopf" }, h("h1", null, "Mehr")),
+  return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("profil") }, ic("links"), "Profil"), h("h1", null, "Einstellungen")),
     h("section", { class: "karte stapel" }, h("h2", null, "Sichern mit Google"),
       S.nutzer ? [h("p", null, "Angemeldet als ", h("strong", null, S.nutzer.displayName || S.nutzer.email || "du"), ". ", h("span", { class: "leise", "data-k": "sync" }, syncText)), knopf("Abmelden", abmelden, "abmelden", "klein zweit")]
         : [h("p", { class: "leise" }, "Ohne Anmeldung bleiben deine Trainings nur in diesem Browser. Mit Google sind sie auf allen Geräten und sicher gespeichert, im selben Konto wie der Klausurtrainer."),
@@ -586,7 +646,7 @@ const istNeu = (e) => !e.kern && e.aufgenommen && jetzt() - Date.parse(e.aufgeno
 function viewStudien() {
   studienLaden();
   const D = S.studien, P = S.para;
-  const kopf = h("header", { class: "kopf" }, h("h1", null, "Studien"), h("p", { class: "leise" }, "Was Metaanalysen über Kraft und Muskelaufbau herausgefunden haben, verständlich zusammengefasst. Jede Karte führt zur Originalarbeit."));
+  const kopf = h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("profil") }, ic("links"), "Profil"), h("h1", null, "Studien"), h("p", { class: "leise" }, "Metaanalysen zu Kraft und Muskelaufbau, kurz erklärt."));
   if (D === "laedt") return [kopf, leer("Studien werden geladen …")];
   if (D === "fehler") return [kopf, leer("Die Studien lassen sich gerade nicht laden. Ohne Internet gibt es sie erst, nachdem du sie einmal online geöffnet hast."), knopf("Nochmal versuchen", () => { S.studien = null; render(); }, "studien-nochmal", "zweit breit")];
   const namen = Object.fromEntries(D.themen || []), alle = D.eintraege;
@@ -732,7 +792,8 @@ function dialog() {
         ["d", "Direkt nach dem Satz davor mit weniger Gewicht weitermachen, ohne Pause. Zählt als Arbeitssatz."]].map(([a, t]) =>
         h("button", { type: "button", class: "wahl-art" + (jetztArt === a ? " an" : ""), "data-k": "satzart-" + a, "aria-pressed": jetztArt === a ? "true" : "false", onclick: () => satzArtSetzen(D.xi, D.si, a) },
           h("span", { class: "fett art-" + a }, ART_NAME[a]), h("span", { class: "klein leise" }, t)))),
-      h("p", { class: "klein leise" }, "Bis zum Versagen gibst du nach dem Satz als 0 Wiederholungen in Reserve an."),
+      h("p", { class: "klein leise" }, "Bis zum Versagen gibst du nach dem Satz als 0 Wiederholungen in Reserve an. Löschen geht auch durch Wischen nach links."),
+      knopf("Satz löschen", () => { S.dialog = null; satzWeg(D.xi, D.si); }, "satzart-loeschen", "text-knopf rot breit"),
       knopf("Abbrechen", zu, "satzart-zu", "zweit breit")];
   } else if (D.art === "fertig") {
     const tr = S.db.trainings[D.id], rek = tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord).map(() => uebung(x.u).name));
@@ -774,7 +835,7 @@ function dialog() {
       h("p", { class: "klein leise" }, "Wiederholungsbereich"),
       h("div", { class: "segment umbruch-segment", role: "group", "aria-label": "Wiederholungsbereich" }, [[3, 5], [5, 8], [6, 10], [8, 12], [10, 15], [15, 20]].map(([a, b]) => h("button", { type: "button", "data-k": "bereich-" + a + "-" + b, "aria-pressed": x.ziel === a && (x.bis || a) === b ? "true" : "false", onclick: () => { x.ziel = a; x.bis = b; sichern(); render(); } }, a + "–" + b))),
       sch ? h("div", { class: "stapel eng", "data-k": "scheiben" }, h("p", { class: "klein leise" }, "Scheiben pro Seite für " + kgText(w) + " kg (" + (u.geraet === "sz" ? "SZ-Stange " : "Stange ") + kgText(sch.stange) + " kg): " + (sch.seite.length ? sch.seite.map(kgText).join(", ") : "keine") + (sch.rest ? ". " + kgText(sch.rest) + " kg lassen sich nicht genau stecken." : "")), scheibenBild(sch)) : null,
-      knopf("Aufwärmsätze einfügen", () => { aufwaermen(D.xi); S.dialog = null; render(); }, "ue-aufwaermen", "zweit breit"),
+      knopf("Aufwärmsatz hinzufügen", () => { aufwaermen(D.xi); S.dialog = null; render(); }, "ue-aufwaermen", "zweit breit"),
       knopf("Übung tauschen", () => { S.dialog = { art: "wahl", fuer: "tausch", xi: D.xi, gew: [], gruppe: u.gruppe, einzeln: true }; render(); }, "ue-tauschen", "zweit breit"),
       x.ss ? knopf("Supersatz lösen", () => { S.dialog = null; supersatz(D.xi, false); }, "ue-supersatz-weg", "zweit breit")
         : S.aktiv.uebungen.length > 1 ? h("div", { class: "stapel eng", "data-k": "ss-wahl" }, h("p", { class: "klein leise" }, "Supersatz mit … (die gewählte Übung rückt direkt dahinter)"),
@@ -804,6 +865,10 @@ function dialog() {
       h("div", { class: "zeile" }, feld, knopf("Dazu", () => mitDazu(tr, feld.value), "mit-dazu", "zweit")),
       vorschlaege.length ? h("div", { class: "chips", "data-k": "mit-vorschlaege" }, vorschlaege.map((n) => h("button", { type: "button", "aria-pressed": "false", "data-k": "mit-vor-" + n, onclick: () => mitDazu(tr, n) }, ic("plus"), " ", n))) : null,
       knopf("Fertig", zu, "mit-zu", "haupt breit")];
+  } else if (D.art === "aktion") { inhalt = aktionDialog(D, zu);
+  } else if (D.art === "komm") { inhalt = kommDialog(D, zu);
+  } else if (D.art === "profil") { inhalt = profilDialog(D, zu);
+  } else if (D.art === "post") { inhalt = postDialog(D, zu); if (!inhalt) { S.dialog = null; return null; }
   } else if (D.art === "ki") {
     inhalt = [studienFrageTeil()];
   } else if (D.art === "neu-uebung") {
@@ -813,7 +878,7 @@ function dialog() {
       knopf("Anlegen", () => { const name = (D.name || "").trim(); if (!name) { S.hinweis = "Gib der Übung einen Namen."; return render(); } const id = "eigen-" + neueId(); S.db.uebungen[id] = { id, name, gruppe: D.gruppe, geraet: D.geraet, eigen: true, t: jetzt() }; sichern(); S.dialog = null; render(); }, "neu-los", "haupt breit"),
       knopf("Abbrechen", zu, "neu-zu", "zweit breit")];
   }
-  const el = h("div", { class: "dialog-hg" + (D.art === "ki" ? " ki-hg" : ""), onclick: (e) => { if (e.target === el && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : D.art === "ki" ? " ki-blatt" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
+  const el = h("div", { class: "dialog-hg" + (D.art === "ki" ? " ki-hg" : ""), onclick: (e) => { if (e.target === el && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : D.art === "ki" ? " ki-blatt" : D.art === "aktion" ? " aktion-blatt" : D.art === "komm" ? " komm-blatt" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
   if (D.art === "neu-uebung" && D.name) setTimeout(() => { const i = el.querySelector("[data-k=neu-name]"); if (i) i.value = D.name; });
   return el;
 }

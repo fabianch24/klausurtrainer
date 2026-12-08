@@ -60,7 +60,8 @@ service cloud.firestore {
       allow delete: if ich(uid);
     }
     function gymOk(d) {
-      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'])
+      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 'ava', 't'])
+        && (!('ava' in d) || (d.ava is string && d.ava.size() <= 60000))
         && d.keys().hasAll(['name', 't'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 24
         && (!('woche' in d) || (d.woche is int && d.woche >= 0 && d.woche <= 50))

@@ -14,6 +14,7 @@ async function wachHalten() {
 function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
+  if (S.tabPos) delete S.tabPos["training:aktiv"]; // neues Training beginnt oben
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null, mobility: (vorlage && vorlage.mobility) || undefined,
     uebungen: vorlage ? vorlage.uebungen.map((x, vi) => ({ u: x.u, vi, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, ss: x.ss || null, ...(x.kg != null ? { kg: x.kg, kgT: x.kgT || 0 } : {}), saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");
@@ -26,7 +27,13 @@ function vorschlag(x, i) {
   const alt = l ? l.x.saetze.filter((s) => s.ok && (s.art === "w") === warm)[nr] || null : null;
   const oben = i > 0 ? x.saetze[i - 1] : null, emp = empfehlung(x, ohne), pk = planKg(x, ohne);
   let kg = null, wdh = null;
-  if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh;
+  let runter = false;
+  // ab 3.26 (Fabian: „den Vorschlag, das Gewicht zu reduzieren, soll es auch geben“): Satz davor am Limit (0 in Reserve oder bis zum Versagen) und unter dem Bereich
+  // → nächster Satz etwa 10 Prozent leichter, damit die Wiederholungen wieder in den Bereich kommen (Plotkin u. a. 2022, Refalo u. a. 2023)
+  const ziel0 = x.ziel || standardBereich(x.u).ziel;
+  if (oben && oben.ok && oben.art !== "w" && !warm && zahl(oben.kg) > 0 && ziel0 && zahl(oben.wdh) < ziel0 && (oben.rir === 0 || oben.art === "f") && standardBereich(x.u).einheit === "wdh") {
+    kg = naechstesGewicht(zahl(oben.kg) * 0.9, uebung(x.u).geraet, 0); if (!(kg < zahl(oben.kg))) kg = naechstesGewicht(zahl(oben.kg), uebung(x.u).geraet, -1); wdh = ziel0; runter = kg < zahl(oben.kg); }
+  else if (oben && oben.ok && oben.art !== "w" && !warm) { kg = oben.kg; wdh = alt ? alt.wdh : oben.wdh;
     // ab 3.20 (Fabian: „letztes Mal 10, dann 11 vorschlagen“): auch die weiteren Sätze je eine Wiederholung mehr, solange das Gewicht gleich bleibt
     if (alt && emp && emp.mehr && zahl(oben.kg) === zahl(alt.kg)) wdh = Math.min(alt.wdh + 1, x.bis || alt.wdh + 1); }
   else if (!warm && pk != null && !(emp && emp.kg === pk)) { kg = pk; wdh = x.ziel || (alt ? alt.wdh : null); } // ab 3.16: ins Plan übernommenes Gewicht
@@ -34,7 +41,7 @@ function vorschlag(x, i) {
   else if (alt) { kg = alt.kg; wdh = alt.wdh; }
   else if (oben) { const vo = vorschlag(x, i - 1); kg = zahl(oben.kg); wdh = zahl(oben.wdh); if (!(kg >= 0)) kg = vo.kg; if (!(wdh > 0)) wdh = vo.wdh; }
   if (wdh == null && x.ziel) wdh = x.ziel;
-  return { kg, wdh, alt };
+  return { kg, wdh, alt, runter };
 }
 function satzAbhaken(xi, si) {
   const x = S.aktiv.uebungen[xi], s = x.saetze[si];
@@ -60,7 +67,7 @@ function satzAbhaken(xi, si) {
   sichern(); render();
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
-function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
+function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; if (!x || !x.saetze[si]) return; x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); if (S.rirFrage && S.rirFrage.xi === xi) S.rirFrage = null; sichern(); render(); }
 // Satzart in Worten wählen (ab 2.3, Fabian: „A, D, V“ war verwirrend)
 function satzArtSetzen(xi, si, art) { S.aktiv.uebungen[xi].saetze[si].art = art; S.dialog = null; sichern(); render(); }
 function artWechseln(xi, si) { const s = S.aktiv.uebungen[xi].saetze[si], f = ["n", "w", "d", "f"]; s.art = f[(f.indexOf(s.art || "n") + 1) % f.length]; sichern(); render(); }
@@ -187,8 +194,11 @@ function aufwaermen(xi) {
   const schritt = gewichtsSchritt(g), min = g === "lh" || g === "sz" ? stangeVon(g) : 0, rund = (k) => Math.max(min, Math.round(k / schritt) * schritt);
   const stufen = (w >= 60 ? [[0.4, 8], [0.6, 5], [0.8, 3]] : [[0.5, 8], [0.75, 4]]).map(([p, wdh]) => ({ kg: rund(w * p), wdh, art: "w", ok: false }))
     .filter((s, i, a) => s.kg < w && (!i || s.kg > a[i - 1].kg));
-  x.saetze = [...x.saetze.filter((s) => s.art === "w" && s.ok), ...stufen, ...x.saetze.filter((s) => s.art !== "w")];
-  S.hinweis = stufen.length + " Aufwärmsätze eingefügt."; sichern();
+  // ab 3.26 (Fabian: „wieso kommen gleich drei Aufwärmsätze, wenn man einen hinzufügen möchte“): je Tippen genau ein Satz, die nächste Stufe der Leiter
+  const da = x.saetze.filter((s) => s.art === "w"), neu = stufen.length ? stufen[da.length] || { ...stufen[stufen.length - 1] } : null;
+  if (!neu) { S.hinweis = "Bei diesem Gewicht brauchst du keinen Aufwärmsatz."; return; }
+  const pos = x.saetze.findIndex((s) => s.art !== "w"); x.saetze.splice(pos < 0 ? x.saetze.length : pos, 0, neu);
+  S.hinweis = "Aufwärmsatz mit " + kgText(neu.kg) + " kg eingefügt."; sichern();
 }
 // Scheibenrechner: welche Scheiben auf jede Seite der Stange
 const SCHEIBEN = [25, 20, 15, 10, 5, 2.5, 1.25];

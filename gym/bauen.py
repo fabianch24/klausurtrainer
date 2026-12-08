@@ -173,17 +173,32 @@ def main():
                 "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
                           {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
     json.dump(manifest, open(os.path.join(ZIEL, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    # Offline-Hilfe: Seite zuerst aus dem Netz, ohne Netz aus dem Speicher. Firebase und Symbole aus dem Speicher.
+    # Offline-Hilfe (ab 3.26, Fabian: „richtiges App-Gefühl, das auch offline funktioniert“, „auch ohne WLAN Übungen aussuchen“):
+    # Die App startet sofort aus dem Speicher und holt sich im Hintergrund den neuen Stand (wie native Apps). Katalog, Studien und die kleinen
+    # Übungsbilder werden nach dem Einrichten im Hintergrund vorgeladen; Bilder und Anleitungen liegen in einem eigenen Speicher, der Updates übersteht.
     version = hashlib.sha1(html.encode("utf-8")).hexdigest()[:10]
-    vorab = ["./", "manifest.webmanifest", "cloud.json", "icon-192.png", "apple-touch-icon.png"] + [f"firebase/{FIREBASE_VERSION}/{f}" for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js")]
-    sw = f"""const CACHE = "kraftbuch-{version}", VORAB = {json.dumps(vorab)};
+    vorab = ["./", "manifest.webmanifest", "cloud.json", "katalog.json", "studien.json", "icon-192.png", "apple-touch-icon.png"] + [f"firebase/{FIREBASE_VERSION}/{f}" for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js")]
+    import re as _re; stand = (_re.search(r'const BILD_STAND = "([^"]*)"', app) or [None, ""])[1]  # Bilder werden mit ?Stand geladen
+    klein = sorted(f"abb/{n}{stand}" for n in os.listdir(os.path.join(ZIEL, "abb")) if n.endswith("-k.webp")) if os.path.isdir(os.path.join(ZIEL, "abb")) else []
+    sw = f"""const CACHE = "kraftbuch-{version}", DAUER = "kraftbuch-bilder-1", VORAB = {json.dumps(vorab)}, KLEIN = {json.dumps(klein, separators=(",", ":"))};
 self.addEventListener("install", (e) => {{ e.waitUntil(caches.open(CACHE).then((c) => c.addAll(VORAB)).then(() => self.skipWaiting())); }});
-self.addEventListener("activate", (e) => {{ e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); }});
+self.addEventListener("activate", (e) => {{
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== DAUER).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.open(DAUER).then(async (c) => {{ for (let i = 0; i < KLEIN.length; i += 24) await Promise.all(KLEIN.slice(i, i + 24).map((u) => c.match(u).then((r) => r || c.add(u)).catch(() => {{}}))); }}));
+}});
+const holen = (req, c) => fetch(req).then((r) => {{ if (r.ok) c.put(req, r.clone()); return r; }});
 self.addEventListener("fetch", (e) => {{
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  if (u.pathname.includes("/firebase/") || /\\.(png|webp)$/.test(u.pathname)) {{ e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request))); return; }}
-  e.respondWith(fetch(e.request).then((r) => {{ if (r.ok) {{ const k = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, k)); }} return r; }}).catch(() => caches.match(e.request).then((r) => r || caches.match("./"))));
+  if (/\\.(webp|png)$/.test(u.pathname) || u.pathname.includes("/anleitung/")) {{ // Bilder und Anleitungen: aus dem Speicher, sonst laden und merken
+    e.respondWith(caches.match(e.request).then((r) => r || caches.open(DAUER).then((c) => holen(e.request, c)))); return; }}
+  if (u.pathname.includes("/firebase/")) {{ e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request))); return; }}
+  const seite = e.request.mode === "navigate", schluessel = seite ? "./" : e.request;
+  e.respondWith(caches.open(CACHE).then(async (c) => {{ // sofort aus dem Speicher, im Hintergrund erneuern
+    const alt = await c.match(schluessel, {{ ignoreSearch: seite }}), neu = fetch(e.request).then((r) => {{ if (r.ok) c.put(schluessel, r.clone()); return r; }});
+    if (alt) {{ e.waitUntil(neu.catch(() => {{}})); return alt; }}
+    return neu.catch(() => c.match("./"));
+  }}));
 }});
 """
     open(os.path.join(ZIEL, "sw.js"), "w", encoding="utf-8").write(sw)

@@ -65,6 +65,7 @@ async function essenSpeichern(D) {
   const e = { id, t: jetzt(), zeit, art: ESSEN_ART_NAME[D.art2] ? D.art2 : essenArtZuZeit(zeit) };
   const notiz = String(D.notiz || "").trim().slice(0, 500); if (notiz) e.notiz = notiz;
   if (alt.gepostet) e.gepostet = alt.gepostet; if (alt.makros) e.makros = alt.makros;
+  const mit = (D.mit || []).filter((m) => m && m.n).slice(0, 6); if (mit.length) e.mit = mit; // ab 3.26: mit wem man gegessen hat
   D.laeuft = true; render();
   if (D.bild) {
     e.foto = true; FOTOS.set(id, D.bild);
@@ -73,7 +74,7 @@ async function essenSpeichern(D) {
   } else if (alt.foto && D.bildVorher) fotoWeg(id); // Foto entfernt
   S.db.essen[id] = e; sichern("essen");
   S.dialog = null;
-  if (D.posten && e.foto && S.nutzer) await essenPosten(id); else { S.hinweis = D.id ? "Mahlzeit geändert." : "Mahlzeit gespeichert."; render(); }
+  if (D.posten && S.nutzer) { await essenPosten(id); if (S.ansicht !== "feed") zeige("feed"); } else { S.hinweis = D.id ? "Mahlzeit geändert." : "Mahlzeit gespeichert."; render(); }
 }
 function fotoWeg(id) {
   FOTOS.delete(id); fotoIdb("del", id).catch(() => {}); S.offen.delete("foto-" + id);
@@ -88,7 +89,9 @@ function essenLoeschen(id) {
 }
 // Post für den Feed: gleiche Felder wie ein Training (Regel feedOk), erkennbar an tr = "essen-<id>"
 function essenPostVon(e, bild) {
-  const d = { uid: S.nutzer.uid, name: meinName(), t: jetzt(), titel: ESSEN_ART_NAME[e.art] || "Mahlzeit", tr: ("essen-" + e.id).slice(0, 40) };
+  const art = ESSEN_ART_NAME[e.art] || "Mahlzeit", namen = (e.mit || []).map((m) => vorname(m.n)).filter(Boolean);
+  const mitText = namen.length ? " mit " + (namen.length > 1 ? namen.slice(0, -1).join(", ") + " und " + namen[namen.length - 1] : namen[0]) : "";
+  const d = { uid: S.nutzer.uid, name: meinName(), t: jetzt(), titel: (art + mitText).slice(0, 60), tr: ("essen-" + e.id).slice(0, 40) }; // „mit wem“ steht im Titel, so braucht es keine neue Regel
   if (e.notiz) d.text = String(e.notiz).slice(0, 500);
   if (bild) d.bild = bild;
   return d;
@@ -97,7 +100,7 @@ async function essenPosten(id) {
   const e = S.db.essen[id]; if (!e || !S.nutzer || !FB.fs) return;
   S.essenPostet = id; render();
   try {
-    const bild = await fotoDaten(id); if (!bild) throw new Error("ohne Foto");
+    const bild = e.foto ? await fotoDaten(id) : null; // ab 3.26 auch ohne Foto
     const post = essenPostVon(e, bild); post.sicht = await sichtListe();
     await FB.fs.setDoc(feedDok(S.nutzer.uid + "_essen-" + id), post);
     e.gepostet = jetzt(); e.t = jetzt(); sichern("essen");
@@ -137,7 +140,7 @@ function essenKarte(e) {
   return h("article", { class: "karte stapel essen-karte", "data-k": "essen-" + e.id },
     e.foto ? (bild ? h("img", { class: "essen-bild", src: bild, alt: (ESSEN_ART_NAME[e.art] || "Mahlzeit") + " am " + datumText(e.zeit), loading: "lazy", decoding: "async" })
       : h("div", { class: "essen-bild leer-bild klein leise" }, FOTOS.get(e.id) === "fehlt" ? "Foto nicht verfügbar" : "Foto lädt …")) : null,
-    h("div", { class: "zeile" }, h("div", { class: "dehn stapel eng" }, h("strong", null, ESSEN_ART_NAME[e.art] || "Mahlzeit"), h("span", { class: "klein leise" }, uhrzeitText(e.zeit) + (e.gepostet ? " · im Feed" : ""))),
+    h("div", { class: "zeile" }, h("div", { class: "dehn stapel eng" }, h("strong", null, ESSEN_ART_NAME[e.art] || "Mahlzeit"), h("span", { class: "klein leise" }, uhrzeitText(e.zeit) + ((e.mit || []).length ? " · mit " + e.mit.map((m) => m.n).join(", ") : "") + (e.gepostet ? " · im Feed" : ""))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "essen-bearbeiten-" + e.id, onclick: () => { S.dialog = { art: "essen", id: e.id, zeit: e.zeit, art2: e.art, notiz: e.notiz || "", bild: e.foto ? bild : null, bildVorher: e.foto ? bild : null }; render(); } }, "Bearbeiten")),
     e.notiz ? h("p", { class: "post-text", translate: "no" }, e.notiz) : null,
     makroTeil(e),
@@ -185,9 +188,24 @@ function essenDialog(D, zu) {
     h("label", { class: "stapel eng" }, h("span", { class: "klein leise" }, "Wann"), h("input", { type: "datetime-local", class: "suche", "data-k": "essen-zeit", value: zeitWert, max: (() => { const d = new Date(jetzt() + 3600000); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); })(),
       onchange: (e) => { const t = new Date(e.target.value).getTime(); if (Number.isFinite(t)) D.zeit = Math.min(t, jetzt() + 3600000); } })),
     feld,
-    D.bild && S.nutzer && !(D.id && S.db.essen[D.id] && S.db.essen[D.id].gepostet) ? h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Auch im Feed posten (nur deine Freunde sehen es)"),
+    mitWemTeil(D),
+    S.nutzer && !(D.id && S.db.essen[D.id] && S.db.essen[D.id].gepostet) ? h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Auch im Feed posten (nur deine Freunde sehen es)"),
       h("input", { type: "checkbox", "data-k": "essen-posten", checked: !!D.posten, onchange: (e) => { D.posten = e.target.checked; } })) : null,
     D.fehler ? h("p", { class: "klein fehler", "data-k": "essen-fehler" }, D.fehler) : null,
     knopf(D.laeuft ? "Wird gespeichert …" : "Speichern", () => essenSpeichern(D).catch(() => { D.laeuft = false; S.hinweis = "Speichern hat nicht geklappt."; render(); }), "essen-speichern", "haupt breit"),
     knopf("Abbrechen", zu, "essen-zu", "text-knopf breit")];
+}
+
+// Mit wem gegessen (ab 3.26, Fabian: „eintragen können, mit wem man essen war“): Freunde antippen oder einen Namen eintippen
+function mitWemTeil(D) {
+  if (!D.mit) D.mit = (D.id && S.db.essen[D.id] && S.db.essen[D.id].mit) ? S.db.essen[D.id].mit.map((m) => ({ ...m })) : [];
+  const freunde = ((S.freunde || {}).liste || []).filter((x) => !x.leer || x.name), an = (m) => D.mit.some((y) => (m.uid ? y.uid === m.uid : y.n === m.n));
+  const umschalten = (m) => { D.mit = an(m) ? D.mit.filter((y) => !(m.uid ? y.uid === m.uid : y.n === m.n)) : [...D.mit, m]; render(); };
+  const eigene = D.mit.filter((m) => !m.uid);
+  return h("div", { class: "stapel eng", "data-k": "essen-mit" }, h("span", { class: "klein leise" }, "Mit wem? (freiwillig)"),
+    h("div", { class: "chips umbruch" },
+      freunde.map((x) => h("button", { type: "button", "data-k": "essen-mit-" + x.uid, "aria-pressed": an({ uid: x.uid }) ? "true" : "false", onclick: () => umschalten({ uid: x.uid, n: vorname(x.name) || "Freund" }) }, avatarVon(x.name, "mini-avatar", x.uid), " ", vorname(x.name) || "Freund")),
+      eigene.map((m) => h("button", { type: "button", "aria-pressed": "true", onclick: () => umschalten(m) }, m.n, " ", ic("x")))),
+    h("input", { class: "suche", "data-k": "essen-mit-name", placeholder: "Name eintippen und Enter", enterkeyhint: "done", maxlength: "24",
+      onkeydown: (e) => { if (e.key === "Enter") { e.preventDefault(); const n = e.target.value.trim(); if (n && !an({ n })) { e.target.value = ""; umschalten({ n }); } } } }));
 }

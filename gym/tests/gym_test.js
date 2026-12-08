@@ -143,7 +143,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.fill(k('v-bis-0'), '8'); await p.click(k('v-fertig'));
     ok(await p.evaluate(() => { const x = window.__kb.S.db.vorlagen['start-pull'].uebungen[0]; return x.ziel === 6 && x.bis === 8; }), 'Vorlage gespeichert (6 bis 8 Wiederholungen)');
     // Studien: Themen, Suche, Aufklappen mit Link zur Originalarbeit, Wege aus „Mehr“
-    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
+    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(await p.locator('article.studie').count() === 3 && /Neu dazugekommen/.test(await p.textContent(k('studien-liste'))), 'Studien: alle drei Karten, die neue oben');
     await p.click(k('thema-pausen'));
     ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-39205815'))), 'Studien: Thema filtert');
@@ -151,7 +151,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-99999999'))), 'Studien: Suche findet Kreatin');
     await p.fill(k('studien-suche'), ''); await p.click(k('studie-mehr-27433992'));
     ok(await p.isVisible(k('studie-text-27433992')) && /Für dein Training/.test(await p.textContent(k('studie-text-27433992'))) && /pubmed\.ncbi\.nlm\.nih\.gov\/27433992/.test(await p.innerHTML(k('studie-text-27433992'))), 'Studien: Karte klappt auf, Link zu PubMed');
-    await p.click(k('tab-mehr'));
+    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen'));
     ok(/Brust/.test(await p.textContent(k('wochensaetze'))), 'Mehr: Arbeitssätze pro Muskelgruppe der letzten 7 Tage');
     await p.click(k('zu-pausen'));
     ok(await p.locator('article.studie').count() === 1 && await p.getAttribute(k('thema-pausen'), 'aria-pressed') === 'true', 'Aus den Einstellungen direkt zu den Studien über Satzpausen');
@@ -160,8 +160,19 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('vorlage-start-start-beine')); await satz(p, 0, 0, '100', '5');
     await p.click(k('ue-menue-0'));
     ok(/100 kg/.test(await p.textContent(k('scheiben'))) && /20, 20/.test(await p.textContent(k('scheiben'))), 'Scheibenrechner ohne 25-kg-Scheiben: 100 kg sind 20 und 20 pro Seite');
-    await p.click(k('ue-aufwaermen'));
+    await p.click(k('ue-aufwaermen')); ok(await p.locator('[data-k^="ue-0"] .satz-nr.art-w').count() === 1, 'Aufwärmsatz hinzufügen fügt genau einen Satz ein (3.26)');
+    await p.click(k('ue-menue-0')); await p.click(k('ue-aufwaermen')); await p.click(k('ue-menue-0')); await p.click(k('ue-aufwaermen'));
     ok(await p.locator('[data-k^="ue-0"] .satz-nr.art-w').count() === 3 && await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.slice(0, 3).map((s) => s.kg).join() === '40,60,80'), 'Aufwärmsätze mit 40, 60 und 80 kg eingefügt');
+    // 3.26: beliebigen Satz durch Wischen löschen, Vorschlag leichter nach einem Satz am Limit, Einheiten
+    { const vor = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.map((s) => s.kg + '/' + (s.art || 'n')));
+      await p.evaluate(() => document.querySelector('[data-k="satz-0-1"]').dispatchEvent(new Event('wisch')));
+      const nach = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.map((s) => s.kg + '/' + (s.art || 'n')));
+      ok(nach.length === vor.length - 1 && nach[0] === vor[0] && nach[1] === vor[2], 'Satz in der Mitte durch Wischen gelöscht (3.26)');
+      const r = await p.evaluate(() => { const K = window.__kb, x = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 100, wdh: 5, ok: true, rir: 0 }, { }] }, v = K.vorschlag(x, 1);
+        const y = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 100, wdh: 9, ok: true, rir: 2 }, { }] }, w = K.vorschlag(y, 1);
+        return [v.kg, v.wdh, v.runter, w.kg, w.runter, K.standardBereich('chest-supported-machine-row').einheit, K.standardBereich('plank').einheit]; });
+      ok(r[0] === 90 && r[1] === 8 && r[2] === true && r[3] === 100 && !r[4], 'Satz am Limit unter dem Bereich: nächster Satz 90 kg mit 8 Wiederholungen, sonst gleich (3.26) ' + r);
+      ok(r[5] === 'wdh' && r[6] === 's', 'Brustgestütztes Maschinenrudern in Wiederholungen, Plank in Sekunden (3.26)'); }
     await p.click(k('ue-menue-1')); await p.click(k('ue-tauschen')); await p.click(k('wahl-hipthrust'));
     ok(/Hip Thrust/.test(await p.textContent(k('ue-1'))), 'Übung getauscht (Rumänisches Kreuzheben gegen Hip Thrust)');
     await p.reload(); await p.waitForSelector(k('ok-0-0'));
@@ -253,9 +264,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await beenden(p); await pruef('Zusammenfassung'); await p.click(k('fertig-zu'));
     await p.click(k('tab-fortschritt')); await pruef('Fortschritt'); await p.click(k('fs-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
     await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
-    await p.click(k('tab-mehr')); await pruef('Mehr');
+    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen')); await pruef('Mehr');
     await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-5')); await pruef('Plan erstellen');
-    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
+    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
     ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
     ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
@@ -302,16 +313,27 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
         getDoc: async (r) => { darf(r.pfad, false); return { exists: () => !!DB[r.pfad], data: () => DB[r.pfad] }; },
         setDoc: async (r, v) => { darf(r.pfad, true); DB[r.pfad] = JSON.parse(JSON.stringify(v)); }, deleteDoc: async (r) => { darf(r.pfad, true); delete DB[r.pfad]; } };
       K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian Chudzik' }; K.S.freunde = null;
-      K.zeige('fortschritt', { teil: 'freunde' });
+      K.zeige('feed');
     });
     await p.waitForSelector(k('freund-leaUid123456'));
-    const lea = await p.textContent(k('freund-leaUid123456')), tom = await p.textContent(k('freund-tomUid1234567'));
-    ok(/Lea/.test(lea) && /3\s*Trainings/.test(lea) && /54\s*Sätze/.test(lea) && /4\s*Wochen in Folge/.test(lea) && /Push, heute/.test(lea) && /Bankdrücken 60 kg × 8/.test(lea) && /Lea hat Push trainiert/.test(await p.textContent(k('freunde-neuigkeiten'))), 'Freunde: Lea mit Neuigkeiten (Trainings, Sätze, Serie, zuletzt, Rekord)');
-    ok(/Lea hat mit dir trainiert: Beine am/.test(lea) && !/2 Mal/.test(lea), 'Freunde: Lea hat mich als Trainingspartner eingetragen');
+    ok(!!(await p.$(k('freund-tomUid1234567'))) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde-Leiste: Lea und Tom, Fremde nicht sichtbar (3.26)');
+    await p.click(k('freund-leaUid123456')); await p.waitForSelector(k('freund-woche'));
+    const lea = await p.textContent('main');
+    ok(/Lea/.test(lea) && /3\s*Trainings/.test(await p.textContent(k('freund-woche'))) && /54\s*Sätze/.test(await p.textContent(k('freund-saetze'))) && /4\s*Wochen in Folge/.test(await p.textContent(k('freund-serie'))) && /Push, heute/.test(lea) && /Bankdrücken\s*60 kg × 8/.test(lea), 'Profil von Lea: Trainings, Sätze, Serie, zuletzt, Rekord (3.26)');
     ok(/Zusammen trainiert: 1 Mal/.test(lea), 'Zusammen trainiert zählt auch, wenn nur Lea mich eingetragen hat (3.17)');
-    ok(/Tom/.test(tom) && /Noch nicht im Kraftbuch aktiv/.test(tom) && !(await p.$(k('freund-fremdUid1234'))), 'Freunde: Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer, Fremde nicht sichtbar');
+    await p.click(k('zurueck')); await p.click(k('freund-tomUid1234567')); await p.waitForSelector(k('freund-woche'));
+    ok(/Tom/.test(await p.textContent('main')) && /Noch nicht im Kraftbuch aktiv/.test(await p.textContent('main')), 'Profil von Tom ohne Kraftbuch mit Namen aus dem Klausurtrainer');
+    await p.click(k('zurueck'));
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
-    ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't'].includes(x)); }) && /Fabian/.test(await p.textContent(k('freund-ich'))), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
+    ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't', 'ava'].includes(x)); }), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
+    await p.click(k('tab-profil')); ok(/Fabian/.test(await p.textContent('main')) && !!(await p.$(k('profil-studien'))) && !!(await p.$(k('profil-einstellungen'))), 'Profil: Name, Studien und Einstellungen (3.26)');
+    // Profilbild und Name ändern (3.26)
+    await p.click(k('profil-bearbeiten')); await p.setInputFiles(k('profil-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('profil-bild') + ' img');
+    await p.fill(k('profil-name'), 'Fabi'); await p.click(k('profil-fertig'));
+    ok(await p.evaluate(() => { const E = window.__kb.S.db.einst; return E.profilName === 'Fabi' && /^data:image\/jpeg/.test(E.profilBild); }) && !!(await p.$(k('tab-profil') + ' img')) && /Fabi/.test(await p.textContent('main')), 'Profilbild und Name gespeichert, Bild im Reiter');
+    await p.waitForFunction(() => (window.__fsDB['gym/ichUid12345'] || {}).name === 'Fabi');
+    ok(true, 'Wochenstand mit neuem Namen');
+    await p.evaluate(() => { const E = window.__kb.S.db.einst; delete E.profilName; delete E.profilBild; window.__kb.render(); });
     // Freund als Trainingspartner auswählen (3.11.1)
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8');
     await p.click(k('mit')); await p.waitForSelector(k('mit-freund-leaUid123456'));
@@ -319,21 +341,19 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('mit-freund-leaUid123456'));
     ok(await p.evaluate(() => JSON.stringify(window.__kb.S.aktiv.mit)) === '[{"n":"Lea","uid":"leaUid123456"}]' && await p.getAttribute(k('mit-freund-leaUid123456'), 'aria-pressed') === 'true', 'Freundin Lea als Trainingspartnerin ausgewählt (mit Kennung)');
     await p.click(k('mit-zu')); await beenden(p); await p.click(k('fertig-zu'));
-    await p.evaluate(() => { window.__kb.S.freunde = null; window.__kb.zeige('fortschritt', { teil: 'freunde' }); }); await p.waitForSelector(k('zusammen-leaUid123456'));
-    ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Freunde-Karte: „Zusammen trainiert: 1 Mal“ (derselbe Tag zählt einmal, auch wenn beide sich eintragen)');
+    await p.evaluate(() => { window.__kb.S.freunde = null; window.__kb.zeige('freund', { id: 'leaUid123456' }); }); await p.waitForSelector(k('zusammen-leaUid123456'));
+    ok(/Zusammen trainiert: 1 Mal/.test(await p.textContent(k('zusammen-leaUid123456'))), 'Profil von Lea: „Zusammen trainiert: 1 Mal“ (derselbe Tag zählt einmal, auch wenn beide sich eintragen)');
     await p.waitForFunction(() => ((window.__fsDB['gym/ichUid12345'] || {}).zus || []).some((z) => z.u === 'leaUid123456'));
     ok(true, 'Eigener Wochenstand enthält das gemeinsame Training mit Lea (zus)');
     await p.evaluate(() => { location.hash = '#freund-neuUid1234567'; window.__kb.einladungAusAdresse(); });
     await p.waitForFunction(() => !!window.__fsDB['freundschaften/ichUid12345_neuUid1234567']);
     ok(!/#freund-/.test(await p.evaluate(() => location.hash)), 'Einladungslink verbindet und verschwindet aus der Adresse');
-    await p.click(k('entfernen-leaUid123456')); ok(/Wirklich/.test(await p.textContent(k('entfernen-leaUid123456'))) && !!(await p.evaluate(() => window.__fsDB['freundschaften/ichUid12345_leaUid123456'])), 'Entfernen fragt erst nach'); await p.click(k('entfernen-leaUid123456')); await p.waitForFunction(() => !window.__fsDB['freundschaften/ichUid12345_leaUid123456']);
-    ok(!(await p.$(k('freund-leaUid123456'))), 'Freund entfernen löscht die Freundschaft');
-    await p.evaluate(() => { window.__regeln = false; window.__kb.S.freunde = null; window.__kb.S.gymLetzter = null; window.__kb.render(); });
-    await p.waitForSelector(k('freunde-regeln'));
-    ok(true, 'Ohne die neuen Regeln: Hinweis statt Fehler');
+    await p.evaluate(() => window.__kb.zeige('freund', { id: 'leaUid123456' })); await p.click(k('freund-menue')); await p.click(k('entfernen-leaUid123456'));
+    await p.waitForFunction(() => !window.__fsDB['freundschaften/ichUid12345_leaUid123456']);
+    ok(!(await p.$(k('freund-leaUid123456'))), 'Freund entfernen (über das Menü im Profil) löscht die Freundschaft');
     ok((await layout(p)).length === 0, '390 px: Freunde passen in die Breite ' + JSON.stringify(await layout(p)));
-    await p.evaluate(() => { window.__kb.S.nutzer = null; window.__kb.render(); });
-    ok(!!(await p.$(k('freunde-anmelden'))) && !fehler.length, 'Ohne Anmeldung: Hinweis auf Mehr, keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await p.evaluate(() => { window.__kb.S.nutzer = null; window.__kb.zeige('feed'); });
+    ok(!!(await p.$(k('feed-zu-mehr'))) && !fehler.length, 'Ohne Anmeldung: Anmelden-Knopf, keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
   // Ab 3.15: Feed mit Workout-Posts und Foto, nachgebautes Firestore samt Regeln (lesen alle Angemeldeten, schreiben nur die Person selbst)
@@ -375,6 +395,14 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_')));
     ok(/Starke Leistung/.test(await p.textContent(k('kommentare-leaUid123456_0'))) && /Kommentieren · 2/.test(await p.textContent(k('komm-auf-leaUid123456_0'))) && !(await p.$(k('komm-weg-leaUid123456_1'))), breite + ' px: Kommentar geschrieben, fremde Kommentare unter fremdem Post nicht löschbar');
     ok((await p.$$('[data-k^="post-leaUid"]')).length === 12, 'Kommentare erscheinen nicht als eigene Posts');
+    { const id = await p.evaluate(() => Object.keys(window.__fsDB).find((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_')).split('/').pop());
+      ok(!(await p.$(k('komm-leaUid123456_1') + '[data-lang]')) && !!(await p.$(k('komm-' + id) + '[data-lang]')), 'Nur eigene Kommentare lassen sich durch langes Drücken löschen, kein Kreuz (3.26)');
+      await p.evaluate((x) => document.querySelector('[data-k="komm-' + x + '"]').dispatchEvent(new Event('lang')), id); await p.click(k('komm-loeschen-' + id));
+      await p.waitForFunction((x) => !window.__fsDB['feed/leaUid123456_0/kommentare/' + x], id);
+      ok(!!(await p.$(k('kommentare-leaUid123456_0'))) && !(await p.$(k('komm-' + id))), 'Eigener Kommentar gelöscht, Blatt bleibt offen (3.26)');
+      if (process.env.FEED_BILD) await p.screenshot({ path: process.env.FEED_BILD + '-komm-' + breite + '.png' });
+      await p.fill(k('komm-text-leaUid123456_0'), 'Starke Leistung, nächstes Mal wieder zusammen?'); await p.click(k('komm-senden-leaUid123456_0'));
+      await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_'))); }
     // 3.25: Safari meldet kein focusout, wenn das Feld beim Neuzeichnen verschwindet. Neue Posts müssen trotzdem erscheinen.
     await p.focus(k('komm-text-leaUid123456_0'));
     const leise = await p.evaluate(async () => { const K = window.__kb, stopp = (e) => e.stopImmediatePropagation(); window.addEventListener('focusout', stopp, true);
@@ -383,10 +411,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       const feld = document.querySelector('[data-k="komm-text-leaUid123456_0"]'); feld.parentNode.removeChild(feld); await new Promise((r) => setTimeout(r, 900));
       window.removeEventListener('focusout', stopp, true); const danach = !!document.querySelector('[data-k="post-leaUid123456_neu"]'); delete window.__fsDB['feed/leaUid123456_neu']; K.S.feed.t = 0; await K.feedLaden(); return { waehrend, danach, wartet: !!K.S.renderWartet }; });
     ok(!leise.waehrend && leise.danach && !leise.wartet, breite + ' px: Neuer Post erscheint auch ohne focusout (iPhone), Tippen wird nicht gestört ' + JSON.stringify(leise));
-    ok(!!(await p.$(k('freunde-leiste'))) && !!(await p.$(k('kopf-einladen'))) && !!(await p.$(k('fs-freunde'))), breite + ' px: Instagram-Kopf mit runden Bildern, Einladen und Umschaltung');
+    ok(!!(await p.$(k('freunde-leiste'))) && !!(await p.$(k('kopf-einladen'))) && !!(await p.$(k('leiste-einladen'))), breite + ' px: Instagram-Kopf mit runden Bildern und Einladen');
     ok((await layout(p)).length === 0, breite + ' px: Kommentare passen in die Breite ' + JSON.stringify(await layout(p)));
-    await p.evaluate(() => { window.__kommRegeln = false; window.__kb.S.komm = {}; window.__kb.render(); }); await p.click(k('komm-auf-leaUid123456_1')); await p.waitForSelector(k('komm-regeln'));
-    ok(true, 'Ohne veröffentlichte Regel: Hinweis „Kommentare werden gerade eingerichtet“'); await p.evaluate(() => { window.__kommRegeln = true; });
+    await p.evaluate(() => { window.__kommRegeln = false; window.__kb.S.komm = {}; window.__kb.S.dialog = null; window.__kb.render(); }); await p.click(k('komm-auf-leaUid123456_1')); await p.waitForSelector(k('komm-regeln'));
+    ok(true, 'Ohne veröffentlichte Regel: Hinweis „Kommentare werden gerade eingerichtet“'); await p.evaluate(() => { window.__kommRegeln = true; window.__kb.S.dialog = null; window.__kb.render(); });
     // Eigenes Training beenden und mit Foto posten
     await p.click(k('tab-training')); await p.click(k('vorlage-start-start-push')); await satz(p, 0, 0, '40', '8'); await beenden(p);
     await p.click(k('fertig-posten')); await p.waitForSelector(k('posten-foto'));
@@ -401,11 +429,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForTimeout(300);
     ok((await layout(p)).length === 0, breite + ' px: Feed passt in die Breite ' + JSON.stringify(await layout(p)));
     if (process.env.FEED_BILD) await p.screenshot({ path: process.env.FEED_BILD + '-' + breite + '.png', fullPage: false });
+    if (process.env.FEED_BILD) { await p.click(k('tab-profil')); await p.waitForTimeout(200); await p.screenshot({ path: process.env.FEED_BILD + '-profil-' + breite + '.png' }); await p.click(k('tab-feed')); }
     // Großes Foto: wird unter die Grenze verkleinert
     const gross = await p.evaluate(async () => { const c = document.createElement('canvas'); c.width = 4000; c.height = 3000; const g = c.getContext('2d'); for (let i = 0; i < 4000; i++) { g.fillStyle = 'hsl(' + (i * 37 % 360) + ',80%,' + (i * 13 % 90) + '%)'; g.fillRect(Math.random() * 4000, Math.random() * 3000, 60, 60); }
       const blob = await new Promise((r) => c.toBlob(r, 'image/png')); const d = await window.__kb.bildVerkleinern(blob); const i = new Image(); i.src = d; await i.decode(); return { n: d.length, w: i.naturalWidth, h: i.naturalHeight }; });
     ok(gross.n <= 400000 && Math.max(gross.w, gross.h) <= 1080, 'Großes Foto (4000 × 3000) wird auf ' + gross.w + ' × ' + gross.h + ' und ' + Math.round(gross.n / 1000) + ' KB verkleinert');
-    await p.click(k('post-loeschen-' + pid)); await p.click(k('post-loeschen-' + pid)); await p.waitForFunction((x) => !window.__fsDB['feed/' + x], pid);
+    await p.click(k('post-menue-' + pid)); await p.click(k('post-loeschen-' + pid)); await p.click(k('post-loeschen-ja')); await p.waitForFunction((x) => !window.__fsDB['feed/' + x], pid);
     ok(!(await p.$(k('post-' + pid))) && !fehler.length, 'Eigenen Post löschen (zweimal tippen), keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
@@ -592,12 +621,13 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Studien: Knopf klappt wirklich auf und zu, Frag die Studien, Englisch
     await ctx.route('**/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
       route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst (Schoenfeld 2017).', studien: [{ nr: 1, name: 'Schoenfeld 2017', titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
-    await p.click(k('tab-studien')); await p.waitForSelector(k('studie-27433992'));
+    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(!(await p.isVisible(k('studie-text-27433992'))), 'Studie: Text erst nach dem Antippen sichtbar');
     await p.click(k('studie-mehr-27433992')); ok(await p.isVisible(k('studie-text-27433992')), '„Ergebnis und Tipp lesen“ klappt auf');
     // ab 3.19: KI als runder Punkt unten rechts, öffnet „Frag die Studien“ als Blatt
     ok(await p.isVisible(k('ki-punkt')), 'KI-Punkt unten rechts sichtbar');
     await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
+    ok(await p.evaluate(() => document.documentElement.classList.contains('gesperrt') && getComputedStyle(document.body).position === 'fixed'), 'KI offen: Seite dahinter steht fest (3.26)');
     ok(await p.locator(k('studien-ki-anmelden')).count() === 1, 'Frag die Studien: ohne Anmeldung ein Hinweis');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.render(); });
     await p.fill(k('studien-frage'), '8 oder 15 Wiederholungen?'); await p.click(k('studien-fragen')); await p.waitForSelector(k('studien-antwort-0'));
@@ -613,7 +643,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.fill(k('suche'), 'scott'); await p.waitForTimeout(200);
     ok(/Preacher Curl/.test(await p.textContent('main')) && !/Scott-Curl/.test(await p.textContent('main')), 'Deutsch: Preacher Curl statt Scott-Curl, Suche nach Scott findet ihn');
     await p.click(k('tab-fortschritt')); ok(!(await p.$(k('fs-freunde'))), 'Fortschritt ohne Freunde');
-    await p.click(k('tab-feed')); ok(!!(await p.$(k('fs-freunde'))) && !!(await p.$(k('fs-feed'))), 'Reiter Freunde mit Feed und Wochenstand');
+    await p.click(k('tab-feed')); ok(!!(await p.$(k('freunde-leiste')) || await p.$(k('feed-zu-mehr'))) && !(await p.$(k('fs-freunde'))), 'Reiter Freunde mit Leiste und Feed, ohne „Aktivität“ (3.26)');
     // 3.21: eigenes Training mit Sternen bewerten
     const sterne = await p.evaluate(async () => { const K = window.__kb, S = K.S, t0 = Date.now() - 7200000; S.db.trainings.st1 = { id: 'st1', start: t0, ende: t0 + 3600000, t: t0, name: 'Push', uebungen: [] };
       S.dialog = { art: 'fertig', id: 'st1' }; K.render(); document.querySelector('[data-k="sterne-st1"] [data-k="stern-4"]').click(); await new Promise((r) => setTimeout(r, 50));
@@ -629,7 +659,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const blatt = await p.evaluate(() => { const d = document.querySelector('[data-k="dialog-ki"]').getBoundingClientRect(), f = document.querySelector('.ki-fuss').getBoundingClientRect(); return { h: d.height / innerHeight, unten: d.bottom - f.bottom }; });
     ok(blatt.h > 0.4 && blatt.h < 0.72 && Math.abs(blatt.unten) < 2, 'KI-Chat: Popout, nicht ganzes Fenster, Eingabe unten im Popout (' + blatt.h.toFixed(2) + ')');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.dialog = null; K.render(); });
-    await p.click(k('tab-mehr')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
+    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
     const aussehen = await p.evaluate(() => [document.documentElement.dataset.farbe, document.documentElement.dataset.modus, getComputedStyle(document.documentElement).getPropertyValue('--papier').trim()]);
     ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /0F1114/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
     await p.click(k('farbe-blau')); await p.click(k('modus-auto'));

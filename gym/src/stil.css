@@ -749,3 +749,115 @@ h2.abschnitt { font-size: 17px; color: var(--tinte); margin: 6px 0 0; font-weigh
 }
 @keyframes auf { from { transform: scale(.97); opacity: 0; } }
 .freund-blase.woche .avatar, .freund-blase.heute .avatar, .freund-blase .avatar { box-shadow: none; }
+
+/* ---------- ab 3.26: App-Gefühl (Fabian 08.12.2026: „soll sich auf dem iPhone wie eine echte, hochwertige App anfühlen“) ----------
+   Orientierung an Instagram, Strava und Apple Fitness: fünf Reiter mit Profil, Blätter von unten mit Griff, Aktionsblatt statt Kreuz,
+   Übergänge vor und zurück, Platzhalter statt „wird geladen“, feste Seite hinter Blättern, Wischen und langes Drücken. */
+html, body { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
+html.gesperrt body { position: fixed; left: 0; right: 0; overflow: hidden; }
+.dialog { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.dialog-hg { touch-action: none; } .dialog { touch-action: auto; }
+/* Griff oben an jedem Blatt (Handy) */
+@media (max-width: 699px) {
+  .dialog:not(.ki-blatt) { padding-top: 22px; }
+  .dialog:not(.ki-blatt)::before { content: ""; position: absolute; top: 8px; left: 50%; width: 36px; height: 5px; margin-left: -18px; border-radius: 3px; background: var(--linie-2); }
+  .dialog { position: relative; }
+}
+/* Übergänge: neue Seite kommt von rechts, zurück von links, Reiter blenden nur weich über */
+@keyframes kb-vor { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+@keyframes kb-zurueck { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
+@keyframes kb-reiter { from { opacity: .4; } to { opacity: 1; } }
+.bewegt .seite.rein.r-vor > * { animation: kb-vor .28s cubic-bezier(.2, .8, .2, 1) both; }
+.bewegt .seite.rein.r-zurueck > * { animation: kb-zurueck .28s cubic-bezier(.2, .8, .2, 1) both; }
+.bewegt .seite.rein.r-reiter > * { animation: kb-reiter .16s ease-out both; }
+/* Reiterleiste: durchscheinend mit Unschärfe wie bei iOS */
+.tabs { background: color-mix(in srgb, var(--papier) 82%, transparent); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); padding-bottom: max(6px, env(safe-area-inset-bottom)); }
+.tabs button { min-height: 50px; }
+.tab-bild { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 1px var(--linie-2); }
+.tab-bild img { width: 100%; height: 100%; object-fit: cover; }
+.tabs button[aria-current="page"] .tab-bild { box-shadow: 0 0 0 2px var(--tinte); }
+/* Runde Bilder mit Foto */
+.avatar.mit-bild { background: var(--blatt-2) !important; overflow: hidden; padding: 0; }
+.avatar.mit-bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.avatar.mini-avatar { width: 20px !important; height: 20px !important; font-size: 10px !important; display: inline-grid; vertical-align: -5px; }
+.avatar.gross { width: 86px !important; height: 86px !important; font-size: 34px !important; }
+.avatar.riesig { width: 112px; height: 112px; font-size: 44px; border: 0; cursor: pointer; }
+.post-avatar { border: 0; background: none; padding: 0; border-radius: 50%; cursor: pointer; }
+/* Profil */
+.profil-kopf { gap: 12px; }
+.titel-klein { font-size: 22px; }
+.profil-oben { display: flex; align-items: center; gap: 18px; }
+.profil-bild-knopf { border: 0; background: none; padding: 0; border-radius: 50%; cursor: pointer; }
+.freund-blase.gross { width: auto; } .freund-blase.gross .blase-bild { width: 96px; height: 96px; }
+.profil-zahlen { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.profil-zahl { display: flex; flex-direction: column; align-items: center; gap: 1px; border: 0; background: none; color: inherit; font: inherit; padding: 4px 0; border-radius: 10px; text-align: center; }
+.profil-zahl strong { font-size: 19px; font-weight: 650; }
+.profil-zahl span { font-size: 12.5px; color: var(--leise); line-height: 1.2; }
+.profil-bild-wahl { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 0; }
+.profil-bild-wahl .avatar.riesig { display: grid; place-items: center; color: #fff; font-weight: 800; border-radius: 50%; background: linear-gradient(135deg, var(--blau), var(--violett)); }
+.post-raster { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); }
+.raster-feld { aspect-ratio: 1; border: 0; padding: 0; background: var(--blatt-2); overflow: hidden; cursor: pointer; display: block; }
+.raster-feld img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.raster-tafel { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; height: 100%; padding: 8px; text-align: center; color: var(--tinte); }
+.raster-tafel strong { font-size: 13px; font-weight: 650; line-height: 1.2; }
+.menue { display: flex; flex-direction: column; border-top: 1px solid var(--linie); }
+.menue-zeile { display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 2px; border: 0; border-bottom: 1px solid var(--linie); background: none; color: var(--tinte); font: inherit; font-size: 16px; text-align: left; cursor: pointer; }
+.menue-zeile .ic { width: 22px; height: 22px; color: var(--tinte-2); }
+.menue-zeile .ic:last-child { width: 16px; height: 16px; color: var(--leise); }
+.schlicht-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.freund-blase.einladen .blase-bild { box-shadow: inset 0 0 0 1px var(--linie-2); color: var(--leise); }
+.freund-blase.einladen .blase-bild .ic { width: 24px; height: 24px; }
+/* Aktionsblatt (wie iOS und Instagram) */
+.dialog.aktion-blatt { gap: 8px; }
+.aktion-liste { display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; background: var(--blatt); border: 1px solid var(--linie); }
+.aktion { min-height: 54px; border: 0; border-bottom: 1px solid var(--linie); background: none; color: var(--tinte); font: inherit; font-size: 17px; cursor: pointer; }
+.aktion:last-child { border-bottom: 0; }
+.aktion.rot { color: var(--rot, #D92D20); font-weight: 600; }
+.aktion.abbrechen { border-radius: 14px; border: 1px solid var(--linie); background: var(--blatt); font-weight: 650; }
+.aktion:active { background: var(--blatt-2); }
+/* Kommentare als Blatt */
+.dialog.komm-blatt { height: min(78vh, 680px); height: min(78dvh, 680px, calc(var(--vv-h, 100dvh) - 20px)); max-height: none; display: flex; flex-direction: column; gap: 0; padding-bottom: 0; overflow: hidden; }
+.blatt-kopf { text-align: center; padding-bottom: 10px; border-bottom: 1px solid var(--linie); margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); }
+.blatt-kopf h2 { font-size: 16px; }
+.komm-blatt .kommentare { flex: 1; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 16px; padding: 14px 0; border: 0; margin: 0; }
+.komm-blatt .kommentar { display: flex; gap: 12px; align-items: flex-start; border-radius: 12px; transition: background .15s; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.komm-blatt .kommentar.drueckt { background: var(--blatt-2); }
+.komm-text { margin: 0; font-size: 13.5px; } .komm-inhalt { margin: 2px 0 0; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
+.komm-leer { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 40px 0; text-align: center; }
+.komm-blatt .komm-eingabe { display: flex; align-items: flex-end; gap: 10px; padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--linie); margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); padding-left: var(--rand); padding-right: var(--rand-r); background: var(--papier); }
+.komm-blatt .komm-feld { flex: 1; min-height: 40px; max-height: 120px; border-radius: 20px; padding: 9px 14px; resize: none; font-size: 16px; }
+.komm-senden { color: var(--blau); font-weight: 650; min-height: 40px; }
+.komm-senden:disabled { opacity: .5; }
+.komm-vorschau .komm-kurz { cursor: pointer; }
+/* Platzhalter statt „wird geladen“ */
+@keyframes kb-schimmer { 0% { opacity: .55; } 50% { opacity: 1; } 100% { opacity: .55; } }
+.platzhalter .avatar, .platzhalter i, .platz-bild { background: var(--blatt-2) !important; color: transparent; }
+.platzhalter i { display: block; height: 10px; width: 60%; border-radius: 5px; }
+.platzhalter i + i { width: 85%; }
+.platz-bild { aspect-ratio: 4 / 5; max-height: 60vh; }
+.platzhalter .post-kopf i { width: 120px; }
+.bewegt .platzhalter { animation: kb-schimmer 1.4s ease-in-out infinite; }
+/* Doppeltippen auf das Foto */
+.post-bild-rahmen { position: relative; }
+.herz-gross { position: absolute; left: 50%; top: 50%; color: #fff; pointer-events: none; filter: drop-shadow(0 4px 18px rgba(0, 0, 0, .35)); animation: kb-herz .8s cubic-bezier(.2, .9, .3, 1.3) both; }
+.herz-gross .ic { width: 96px; height: 96px; fill: currentColor; }
+@keyframes kb-herz { 0% { opacity: 0; transform: translate(-50%, -50%) scale(.4); } 25% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); } 70% { opacity: 1; transform: translate(-50%, -50%) scale(1); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(.9); } }
+/* Herunterziehen zum Aktualisieren */
+#ziehen { position: fixed; z-index: 40; left: 50%; top: calc(env(safe-area-inset-top) - 30px); width: 30px; height: 30px; border-radius: 50%; background: var(--blatt); box-shadow: 0 2px 10px rgba(0, 0, 0, .15); opacity: 0; transform: translate(-50%, 0); pointer-events: none; display: grid; place-items: center; }
+#ziehen i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--blau); border-right-color: transparent; }
+#ziehen.laeuft i { animation: kb-dreh .7s linear infinite; }
+@keyframes kb-dreh { to { transform: rotate(360deg); } }
+/* Wischen zum Löschen (Sätze) */
+.saetze { overflow-x: hidden; }
+[data-wisch] { position: relative; touch-action: pan-y; }
+[data-wisch]::after { content: "Löschen"; position: absolute; top: 0; bottom: 0; left: 100%; width: 100vw; display: flex; align-items: center; padding-left: 18px; background: var(--rot, #D92D20); color: #fff; font-weight: 650; font-size: 15px; pointer-events: none; }
+.satz.runter .zahl-eingabe[data-k^="kg-"]::placeholder { color: var(--orange, #C25400); }
+.runter-marke { grid-column: 1 / -1; font-size: 12.5px; color: var(--orange, #C25400); padding: 0 0 4px 2px; }
+.chips.umbruch { flex-wrap: wrap; overflow: visible; }
+.chips button .avatar { box-shadow: none; }
+/* Dunkles Design mit eigener Farbe: Vorlagen in Tönen der gewählten Farbe wie im hellen Design (Fabian: „im dunklen Design sind die Workouts unterschiedlich gefärbt“) */
+@media (prefers-color-scheme: dark) {
+  :root[data-farbe]:not([data-modus="hell"]) { --k1: var(--blau); --k2: color-mix(in srgb, var(--blau) 78%, #fff); --k3: color-mix(in srgb, var(--blau) 85%, #000); --k4: color-mix(in srgb, var(--blau) 65%, #fff); --k5: color-mix(in srgb, var(--blau) 72%, #000); --k6: color-mix(in srgb, var(--blau) 90%, #fff); }
+}
+:root[data-farbe][data-modus="dunkel"] { --k1: var(--blau); --k2: color-mix(in srgb, var(--blau) 78%, #fff); --k3: color-mix(in srgb, var(--blau) 85%, #000); --k4: color-mix(in srgb, var(--blau) 65%, #fff); --k5: color-mix(in srgb, var(--blau) 72%, #000); --k6: color-mix(in srgb, var(--blau) 90%, #fff); }
+@media (prefers-reduced-motion: reduce) { .bewegt .seite.rein > * { animation: none !important; } }

@@ -66,24 +66,30 @@ async function feedPosten(D) {
     render();
   }
 }
-async function feedLaden(mehr) {
-  if (mehr && S.feed) { S.feed.zeigen = (S.feed.zeigen || FEED_SEITE) + FEED_SEITE; kommVorladen(S.feed.posts.slice(0, S.feed.zeigen)); return render(); } // ältere Posts sind schon geladen
-  if (!S.nutzer || !FB.fs || S.feedLaedt) return;
-  S.feedLaedt = true;
+// Ab 3.26 (Fabian: „manchmal sieht man die Kommentare erst, wenn man auf die Kommentare drückt, und dann spawnen die erst“): Posts und ihre Kommentare
+// kommen zusammen und werden einmal gezeichnet. Beide liegen zusätzlich im Speicher (kb-feed, kb-komm), damit der Feed beim Öffnen sofort vollständig dasteht, auch offline.
+async function feedLaden(mehr, erzwingen) {
+  if (mehr && S.feed) { S.feed.zeigen = (S.feed.zeigen || FEED_SEITE) + FEED_SEITE; await kommVorladen(S.feed.posts.slice(0, S.feed.zeigen)); return render(); } // ältere Posts sind schon geladen
+  if (!S.nutzer || !FB.fs) return;
+  if (S.feedLaedt) return S.feedLaedt;
   const zeigen = (S.feed && S.feed.zeigen) || FEED_SEITE;
-  try {
-    const snap = await FB.fs.getDocs(FB.fs.query(FB.fs.collection(FB.db, FEED), FB.fs.where("sicht", "array-contains", S.nutzer.uid), FB.fs.limit(FEED_MAX)));
-    const posts = snap.docs.map((x) => ({ id: x.id, ...x.data() })).sort((a, b) => (b.t || 0) - (a.t || 0));
-    S.feed = { posts, zeigen, t: jetzt() };
-    S.feedRegeln = true; cacheSetzen("kb-feed", posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
-    kommVorladen(posts.slice(0, zeigen));
-  } catch (e) {
-    if (verweigert(e)) S.feedRegeln = false;
-    S.feed = { posts: S.feed ? S.feed.posts : [], zeigen, t: jetzt() - 50000, fehler: !verweigert(e) }; // ab 3.25: nach 10 Sekunden neu versuchen, alte Posts bleiben stehen
-  } finally { S.feedLaedt = false; }
-  if (S.ansicht === "feed") renderLeise();
+  S.feedLaedt = (async () => {
+    try {
+      const snap = await FB.fs.getDocs(FB.fs.query(FB.fs.collection(FB.db, FEED), FB.fs.where("sicht", "array-contains", S.nutzer.uid), FB.fs.limit(FEED_MAX)));
+      const posts = snap.docs.map((x) => ({ id: x.id, ...x.data() })).sort((a, b) => (b.t || 0) - (a.t || 0));
+      await kommVorladen(posts.slice(0, zeigen), true);
+      S.feed = { posts, zeigen, t: jetzt() };
+      S.feedRegeln = true; cacheSetzen("kb-feed", posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
+    } catch (e) {
+      if (verweigert(e)) S.feedRegeln = false;
+      S.feed = { posts: S.feed ? S.feed.posts : [], zeigen, t: jetzt() - 50000, fehler: !verweigert(e) }; // ab 3.25: nach 10 Sekunden neu versuchen, alte Posts bleiben stehen
+    }
+  })();
+  try { await S.feedLaedt; } finally { S.feedLaedt = null; }
+  if (["feed", "profil", "freund"].includes(S.ansicht) || (S.dialog && S.dialog.art === "post")) renderLeise();
 }
 async function feedLoeschen(id) {
+  S.dialog = null;
   try { await FB.fs.deleteDoc(feedDok(id)); S.feed.posts = S.feed.posts.filter((p) => p.id !== id); S.hinweis = "Post gelöscht."; }
   catch (e) { S.hinweis = "Löschen hat nicht geklappt."; }
   render();
@@ -96,19 +102,21 @@ async function feedStark(p) {
 }
 // Kommentare (ab 3.17, Fabian: „im Kraftbuch-Feed soll man frei kommentieren“): feed/<post>/kommentare/<uid>_<zeit> mit uid, name, t, text (bis 300 Zeichen).
 // Regel in src/firestore.rules: lesen alle Angemeldeten, schreiben nur als man selbst, löschen eigene Kommentare oder alle unter dem eigenen Post.
-// Geladen wird erst beim Aufklappen. Ohne veröffentlichte Regel: Hinweis „wird eingerichtet“.
+// Ab 3.26 stehen sie in einem Blatt wie bei Instagram, Löschen durch langes Drücken auf den Kommentar. Ohne veröffentlichte Regel: Hinweis „wird eingerichtet“.
 S.komm = {}; // Post → { offen, liste, laedt, fehler, regeln, text, sendet }
 const kommSammlung = (pid) => FB.fs.collection(FB.db, FEED, pid, "kommentare");
+function kommAusSpeicher() { const c = cacheHolen("kb-komm") || {}; for (const pid in c) { const K = S.komm[pid] = S.komm[pid] || {}; if (!K.liste) K.liste = c[pid]; } }
+function kommMerken() { const o = {}; for (const p of ((S.feed || {}).posts || []).slice(0, 15)) { const K = S.komm[p.id]; if (K && K.liste) o[p.id] = K.liste.slice(-30); } cacheSetzen("kb-komm", o); }
 async function kommentareLaden(pid) {
   const K = S.komm[pid] = S.komm[pid] || {}; if (!S.nutzer || !FB.fs || K.laedt) return;
-  K.laedt = true; render();
+  K.laedt = true; if (!K.liste) render();
   try { const snap = await FB.fs.getDocs(FB.fs.query(kommSammlung(pid), FB.fs.orderBy("t", "asc"), FB.fs.limit(100)));
     K.liste = snap.docs.map((x) => ({ id: x.id, ...x.data() })); K.regeln = true; K.fehler = null; }
   catch (e) { K.liste = K.liste || []; if (verweigert(e)) K.regeln = false; else K.fehler = "Kommentare laden gerade nicht. Bist du online?"; }
-  K.laedt = false; render();
+  K.laedt = false; kommMerken(); renderLeise();
 }
 // Ab 3.25 (Instagram-Art): Anzahl und die letzten zwei Kommentare stehen schon unter dem Post. Still geladen, ein Neuzeichnen am Ende.
-async function kommVorladen(posts) {
+async function kommVorladen(posts, still) {
   if (!S.nutzer || !FB.fs || !posts.length) return;
   await Promise.all(posts.map(async (p) => {
     const K = S.komm[p.id] = S.komm[p.id] || {}; if (K.laedt || K.sendet || K.regeln === false) return;
@@ -116,41 +124,48 @@ async function kommVorladen(posts) {
       if (!K.laedt && !K.sendet) { K.liste = snap.docs.map((x) => ({ id: x.id, ...x.data() })); K.regeln = true; } }
     catch (e) { if (verweigert(e)) K.regeln = false; }
   }));
-  if (S.ansicht === "feed") renderLeise();
+  kommMerken(); if (!still && S.ansicht === "feed") renderLeise();
 }
-function kommAuf(pid) { const K = S.komm[pid] = S.komm[pid] || {}; K.offen = !K.offen; if (K.offen) kommentareLaden(pid); else render(); } // beim Öffnen immer frisch laden
+function kommAuf(pid) { S.komm[pid] = S.komm[pid] || {}; S.dialog = { art: "komm", id: pid, zurueck: S.dialog && S.dialog.art === "post" ? S.dialog : undefined }; render(); kommentareLaden(pid); } // Blatt öffnen, im Hintergrund frisch laden
 async function kommentieren(pid) {
   const K = S.komm[pid], text = String((K && K.text) || "").trim().slice(0, 300); if (!text || !S.nutzer || K.sendet) return;
   const id = S.nutzer.uid + "_" + jetzt(), k = { uid: S.nutzer.uid, name: meinName(), t: jetzt(), text };
   K.sendet = true; render();
   try { await FB.fs.setDoc(FB.fs.doc(FB.db, FEED, pid, "kommentare", id), k); K.liste = [...(K.liste || []), { id, ...k }]; K.text = ""; K.fehler = null; }
   catch (e) { if (verweigert(e)) K.regeln = false; else K.fehler = "Senden hat nicht geklappt. Bist du online?"; }
-  K.sendet = false; render();
+  K.sendet = false; kommMerken(); render();
+  const v = document.querySelector('[data-k="kommentare-' + pid + '"]'); if (v) v.scrollTop = v.scrollHeight;
 }
 async function kommentarLoeschen(pid, kid) {
-  const K = S.komm[pid];
+  const K = S.komm[pid]; S.dialog = { art: "komm", id: pid };
   try { await FB.fs.deleteDoc(FB.fs.doc(FB.db, FEED, pid, "kommentare", kid)); K.liste = K.liste.filter((x) => x.id !== kid); }
   catch (e) { S.hinweis = "Löschen hat nicht geklappt."; }
   render();
 }
-function kommentarTeil(p, postMein) {
-  const K = S.komm[p.id];
-  if (!K || !K.offen) return null;
-  const feld = h("textarea", { class: "post-feld komm-feld", rows: "1", maxlength: "300", "data-k": "komm-text-" + p.id, placeholder: "Kommentar schreiben …", oninput: (e) => { K.text = e.target.value; } });
+// Blatt „Kommentare“ (Dialog art „komm“): Liste, unten das Eingabefeld. Langes Drücken auf einen eigenen Kommentar (oder einen unter dem eigenen Post) bietet „Löschen“ an.
+function kommDialog(D, zu) {
+  const p = ((S.feed || {}).posts || []).find((x) => x.id === D.id) || { id: D.id }, K = S.komm[p.id] = S.komm[p.id] || {}, postMein = S.nutzer && p.uid === S.nutzer.uid;
+  const feld = h("textarea", { class: "post-feld komm-feld", rows: "1", maxlength: "300", "data-k": "komm-text-" + p.id, placeholder: "Kommentar hinzufügen …", enterkeyhint: "send",
+    oninput: (e) => { K.text = e.target.value; e.target.style.height = "auto"; e.target.style.height = Math.min(e.target.scrollHeight, 120) + "px"; },
+    onkeydown: (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); kommentieren(p.id); } } });
   feld.value = K.text || "";
-  return h("div", { class: "kommentare", "data-k": "kommentare-" + p.id },
-    K.regeln === false ? h("p", { class: "klein leise", "data-k": "komm-regeln" }, "Kommentare werden gerade eingerichtet. Bald kannst du hier schreiben.")
-      : [K.laedt && !K.liste ? h("p", { class: "klein leise" }, "Kommentare werden geladen …") : null,
-        (K.liste || []).map((c) => h("div", { class: "kommentar", "data-k": "komm-" + c.id }, avatarVon(c.name, "klein-avatar"),
-          h("div", { class: "dehn" }, h("p", { class: "komm-text", translate: "no" }, h("strong", null, c.name || "Jemand"), " ", c.text), h("span", { class: "mini leise" }, feedZeit(c.t || 0))),
-          S.nutzer && (c.uid === S.nutzer.uid || postMein) ? h("button", { type: "button", class: "text-knopf mini leise", "data-k": "komm-weg-" + c.id, "aria-label": "Kommentar löschen", onclick: () => kommentarLoeschen(p.id, c.id) }, ic("x")) : null)),
-        K.liste && !K.liste.length ? h("p", { class: "klein leise" }, "Noch keine Kommentare. Schreib den ersten.") : null,
-        h("div", { class: "komm-eingabe" }, avatarVon(meinName(), "klein-avatar"), feld, h("button", { type: "button", class: "text-knopf komm-senden", "data-k": "komm-senden-" + p.id, onclick: () => kommentieren(p.id) }, K.sendet ? "…" : "Senden"))],
-    K.fehler ? h("p", { class: "klein fehler" }, K.fehler) : null);
+  const darf = (c) => S.nutzer && (c.uid === S.nutzer.uid || postMein);
+  const menue = (c) => { if (!darf(c)) return; S.dialog = { art: "aktion", zurueck: { art: "komm", id: p.id }, titel: "Kommentar", aktionen: [["Löschen", () => kommentarLoeschen(p.id, c.id), "komm-loeschen-" + c.id, true]] }; render(); };
+  return [h("div", { class: "blatt-kopf" }, h("h2", null, "Kommentare")),
+    h("div", { class: "kommentare", "data-k": "kommentare-" + p.id },
+      K.regeln === false ? h("p", { class: "klein leise", "data-k": "komm-regeln" }, "Kommentare werden gerade eingerichtet. Bald kannst du hier schreiben.")
+        : [!K.liste ? [1, 2, 3].map(() => h("div", { class: "kommentar platzhalter", "aria-hidden": "true" }, h("span", { class: "avatar klein-avatar" }), h("span", { class: "dehn stapel eng" }, h("i"), h("i")))) : null,
+          (K.liste || []).map((c) => h("div", { class: "kommentar" + (darf(c) ? " lang-druck" : ""), "data-k": "komm-" + c.id, "data-lang": darf(c) ? "" : null, onlang: () => menue(c) },
+            avatarVon(c.name, "klein-avatar", c.uid),
+            h("div", { class: "dehn" }, h("p", { class: "komm-text", translate: "no" }, h("strong", null, c.name || "Jemand"), " ", h("span", { class: "mini leise" }, feedZeit(c.t || 0))), h("p", { class: "komm-inhalt", translate: "no" }, c.text)))),
+          K.liste && !K.liste.length ? h("div", { class: "komm-leer" }, h("strong", null, "Noch keine Kommentare"), h("span", { class: "klein leise" }, "Schreib den ersten.")) : null],
+      K.fehler ? h("p", { class: "klein fehler" }, K.fehler) : null),
+    K.regeln === false ? null : h("div", { class: "komm-eingabe" }, avatarVon(meinName(), "klein-avatar", S.nutzer && S.nutzer.uid), feld,
+      h("button", { type: "button", class: "text-knopf komm-senden", "data-k": "komm-senden-" + p.id, disabled: K.sendet ? true : null, onclick: () => kommentieren(p.id) }, K.sendet ? "…" : "Posten"))];
 }
 // Vorschau unter dem Post wie bei Instagram: „Alle N Kommentare ansehen“ und die letzten zwei
 function kommVorschau(p) {
-  const K = S.komm[p.id]; if (!K || K.offen || !K.liste || !K.liste.length) return null;
+  const K = S.komm[p.id]; if (!K || !K.liste || !K.liste.length) return null;
   return h("div", { class: "komm-vorschau" },
     K.liste.length > 2 ? h("button", { type: "button", class: "text-knopf leise komm-alle", "data-k": "komm-alle-" + p.id, onclick: () => kommAuf(p.id) }, "Alle " + K.liste.length + " Kommentare ansehen") : null,
     K.liste.slice(-2).map((c) => h("p", { class: "komm-kurz", translate: "no", onclick: () => kommAuf(p.id) }, h("strong", null, c.name || "Jemand"), " ", c.text)));
@@ -173,7 +188,6 @@ function postBild(id, bild, alt) {
   if (POST_BILDER.size > 60) POST_BILDER.delete(POST_BILDER.keys().next().value);
   return el;
 }
-function avatarVon(name, art) { return h("span", { class: "avatar" + (art ? " " + art : ""), "aria-hidden": "true" }, String(name || "?").trim().slice(0, 1).toUpperCase() || "?"); }
 function postKarte(p) {
   const mein = S.nutzer && p.uid === S.nutzer.uid, likes = p.likes || [], an = S.nutzer && likes.includes(S.nutzer.uid);
   const bild = typeof p.bild === "string" && p.bild.startsWith("data:image/") ? p.bild : null, essen = String(p.tr || "").startsWith("essen-"); // ab 3.23 auch Mahlzeiten
@@ -181,69 +195,77 @@ function postKarte(p) {
   const werte = [p.dauer != null ? [dauerText(p.dauer * 60000), "Dauer"] : null, p.saetze != null ? [String(p.saetze), "Sätze"] : null, p.kg ? [kgText(p.kg), "kg bewegt"] : null].filter(Boolean);
   const zahlTeil = (wort, z) => [h("span", { class: "sr" }, wort + (z ? " · " : "")), z ? h("span", { class: "zahl" }, String(z)) : null];
   return h("article", { class: "post", "data-k": "post-" + p.id },
-    h("div", { class: "post-kopf" }, avatarVon(p.name),
+    h("div", { class: "post-kopf" }, h("button", { type: "button", class: "post-avatar", "aria-label": "Profil von " + (p.name || "jemandem"), onclick: () => (mein ? zeige("profil") : zeige("freund", { id: p.uid })) }, avatarVon(p.name, null, p.uid)),
       h("div", { class: "dehn post-wer" }, h("strong", { translate: "no" }, p.name || "Jemand"), h("span", { class: "klein leise" }, essen ? h("span", { "data-k": "post-essen-" + p.id }, "Mahlzeit · ") : null, feedZeit(p.t || 0))),
-      mein ? h("button", { type: "button", class: "text-knopf klein" + (S.feedLoeschFrage === p.id ? " fehler" : " leise"), "data-k": "post-loeschen-" + p.id,
-        onclick: () => { if (S.feedLoeschFrage === p.id) { S.feedLoeschFrage = null; feedLoeschen(p.id); } else { S.feedLoeschFrage = p.id; render(); } } }, S.feedLoeschFrage === p.id ? "Wirklich löschen?" : "Löschen") : null),
-    bild ? postBild(p.id, bild, (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem"))
+      mein ? h("button", { type: "button", class: "symbol-knopf leise", "data-k": "post-menue-" + p.id, "aria-label": "Mehr zum Post",
+        onclick: () => { S.dialog = { art: "aktion", aktionen: [["Löschen", () => { S.dialog = { art: "aktion", titel: "Post löschen? Er verschwindet auch bei deinen Freunden.", aktionen: [["Löschen", () => feedLoeschen(p.id), "post-loeschen-ja", true]] }; render(); }, "post-loeschen-" + p.id, true]] }; render(); } }, ic("punkte")) : null),
+    bild ? h("div", { class: "post-bild-rahmen", "data-doppel": "", ondoppel: (e) => { if (!mein && S.nutzer && !(p.likes || []).includes(S.nutzer.uid)) feedStark(p); herzZeigen(e.currentTarget); } },
+      postBild(p.id, bild, (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem")))
       : h("div", { class: "post-tafel" }, h("span", { class: "klein leise" }, essen ? "Mahlzeit" : "Training"), h("strong", { class: "post-tafel-titel", translate: "no" }, p.titel || "Training"),
         werte.length ? h("div", { class: "post-tafel-werte" }, werte.map(([z, w]) => h("span", null, h("strong", { class: "zahl" }, z), h("span", { class: "klein leise" }, w)))) : null),
     h("div", { class: "post-aktionen" },
       h("button", { type: "button", class: "symbol-knopf stark-knopf" + (an ? " an" : ""), "data-k": "stark-" + p.id, "aria-pressed": an ? "true" : "false", title: "Stark", disabled: mein ? true : null, onclick: () => feedStark(p) }, ic("flamme"), ...zahlTeil("Stark", likes.length)),
-      h("button", { type: "button", class: "symbol-knopf", "data-k": "komm-auf-" + p.id, "aria-expanded": K && K.offen ? "true" : "false", title: "Kommentieren", onclick: () => kommAuf(p.id) }, ic("blase"), ...zahlTeil("Kommentieren", n))),
+      h("button", { type: "button", class: "symbol-knopf", "data-k": "komm-auf-" + p.id, title: "Kommentieren", onclick: () => kommAuf(p.id) }, ic("blase"), ...zahlTeil("Kommentieren", n))),
     h("div", { class: "post-text-teil" },
       bild ? h("p", { class: "post-titel", translate: "no" }, h("strong", null, p.titel || "Training"), werte.length ? h("span", { class: "leise" }, " · " + werte.map(([z, w]) => z + " " + w).join(" · ")) : null) : null,
       p.text ? h("p", { class: "post-text", translate: "no" }, h("strong", null, p.name || "Jemand"), " ", p.text) : null,
       (p.uebungen || []).length ? h("p", { class: "klein leise", translate: "no" }, p.uebungen.join(" · ")) : null,
-      kommVorschau(p)),
-    kommentarTeil(p, mein));
+      kommVorschau(p)));
 }
 // Kopf des Reiters Freunde (ab 3.25): Titel mit zwei Symbolknöpfen (Posten, Einladen), darunter die Reihe mit runden Bildern wie bei Instagram,
 // dann die Umschaltung Feed / Aktivität (vorher „Freunde“ › „Freunde“).
 function freundeRing(x) { return x.leer || !x.letztes || !x.letztes.d ? "" : wannText(x.letztes.d) === "heute" ? " heute" : (x.woche || 0) > 0 ? " woche" : ""; }
-function zuFreund(uid) { zeige("feed", { teil: "freunde" }); setTimeout(() => { const el = document.querySelector('[data-k="freund-' + uid + '"]'); if (el) el.scrollIntoView({ block: "center" }); }, 60); }
+function zuFreund(uid) { if (uid === "ich" || (S.nutzer && uid === S.nutzer.uid)) zeige("profil"); else zeige("freund", { id: uid }); }
+// Plus im Feed (ab 3.26, Fabian: „beim Feed, wenn man auf das Plus drückt, auch Essen hinzufügen können“): Auswahl wie bei Instagram
+function postenAuswahl() {
+  const letztes = trainingsNeu()[0];
+  S.dialog = { art: "aktion", titel: "Was möchtest du posten?", aktionen: [
+    letztes ? ["Letztes Training: " + (letztes.name || "Training"), () => { S.dialog = { art: "posten", id: letztes.id }; render(); }, "plus-training"] : null,
+    ["Essen", () => { S.dialog = { art: "essen", zeit: jetzt(), posten: true }; render(); }, "plus-essen"]].filter(Boolean) };
+  render();
+}
+function herzZeigen(el) { if (!el || !document.documentElement.classList.contains("bewegt")) return; const x = h("span", { class: "herz-gross", "aria-hidden": "true" }, ic("flamme")); el.append(x); setTimeout(() => x.remove(), 800); if (navigator.vibrate) navigator.vibrate(10); }
 function freundeKopf(teil) {
-  const letztes = trainingsNeu()[0], posten = letztes ? () => { S.dialog = { art: "posten", id: letztes.id }; render(); } : null;
+  const posten = postenAuswahl;
   let leiste = null;
-  if (S.nutzer) {
+  if (ichVorab()) {
     if (!S.freunde) { const c = cacheHolen("kb-freunde"); if (c) S.freunde = { liste: c, t: 0 }; } // ab 3.20: sofort den letzten Stand zeigen
-    if (!S.freunde || jetzt() - S.freunde.t > 60000) freundeLaden();
+    if (S.nutzer && (!S.freunde || jetzt() - S.freunde.t > 60000)) freundeLaden();
     const ich = gymStand();
     leiste = h("div", { class: "freunde-leiste", "data-k": "freunde-leiste", role: "list" },
-      h("button", { type: "button", class: "freund-blase ich" + freundeRing(ich), role: "listitem", "aria-label": posten ? "Letztes Training posten" : "Du", onclick: () => (posten ? posten() : zuFreund("ich")) },
-        h("span", { class: "blase-bild" }, avatarVon(ich.name), posten ? h("span", { class: "blase-plus", "aria-hidden": "true" }, ic("plus")) : null), h("span", { class: "mini" }, "Du")),
-      ((S.freunde || {}).liste || []).map((x) => h("button", { type: "button", class: "freund-blase" + freundeRing(x), role: "listitem", onclick: () => zuFreund(x.uid) },
-        h("span", { class: "blase-bild" }, avatarVon(x.name)), h("span", { class: "mini", translate: "no" }, String(x.name || "Freund").split(" ")[0]))));
+      h("button", { type: "button", class: "freund-blase ich" + freundeRing(ich), role: "listitem", "data-k": "freund-ich", "aria-label": "Dein Profil", onclick: () => zuFreund("ich") },
+        h("span", { class: "blase-bild" }, avatarVon(ich.name, null, ichVorab().uid)), h("span", { class: "mini" }, "Du")),
+      ((S.freunde || {}).liste || []).map((x) => h("button", { type: "button", class: "freund-blase" + freundeRing(x), role: "listitem", "data-k": "freund-" + x.uid, onclick: () => zuFreund(x.uid) },
+        h("span", { class: "blase-bild" }, avatarVon(x.name, null, x.uid)), h("span", { class: "mini", translate: "no" }, String(x.name || "Freund").split(" ")[0]))),
+      h("button", { type: "button", class: "freund-blase einladen", role: "listitem", "data-k": "leiste-einladen", onclick: einladen }, h("span", { class: "blase-bild" }, ic("plus")), h("span", { class: "mini" }, "Einladen")));
   }
   return h("header", { class: "kopf freunde-kopf" },
     h("div", { class: "zeile" }, h("h1", { class: "dehn" }, "Freunde"),
-      S.nutzer && posten ? h("button", { type: "button", class: "symbol-knopf", "data-k": "feed-posten", "aria-label": "Letztes Training posten", title: "Letztes Training posten", onclick: posten }, ic("plus")) : null,
+      S.nutzer ? h("button", { type: "button", class: "symbol-knopf", "data-k": "feed-posten", "aria-label": "Posten", title: "Posten", onclick: posten }, ic("plus")) : null,
       S.nutzer ? h("button", { type: "button", class: "symbol-knopf", "data-k": "kopf-einladen", "aria-label": "Freund einladen", title: "Freund einladen", onclick: einladen }, ic("leute")) : null),
-    leiste,
-    h("div", { class: "reiter-linie", role: "group", "aria-label": "Ansicht" }, [["feed", "Feed"], ["freunde", "Aktivität"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige("feed", { teil: k }) }, t))));
+    leiste);
 }
 // Ab 3.19 (Fabian: „Feed und Freunde kombinieren, nicht bei Fortschritt“): ein Reiter „Freunde“ mit Feed und Wochenstand
 function viewFeed() {
-  const teil = S.para.teil === "freunde" ? "freunde" : "feed", kopf = freundeKopf(teil);
-  if (teil === "freunde") return [kopf, ...viewFreunde()];
-  if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
-    h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
-    h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "feed-zu-mehr", "klein haupt")))];
-  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) S.feed = { posts: c, zeigen: FEED_SEITE, t: 0, alt: true }; } // ab 3.20: sofort den letzten Stand zeigen
-  if (!S.feed || jetzt() - S.feed.t > 60000) feedLaden();
+  const kopf = freundeKopf("feed");
+  if (!ichVorab()) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
+    h("p", { class: "leise" }, "Melde dich an, dann siehst du die Trainings deiner Freunde und kannst deine eigenen mit Foto posten."),
+    h("div", null, knopf("Mit Google anmelden", anmelden, "feed-zu-mehr", "klein haupt")))];
+  feedVorbereiten(); // ab 3.20: sofort den letzten Stand zeigen, ab 3.26 mit Kommentaren
+  S.aktualisieren = () => Promise.all([feedLaden(false, true), freundeLaden()]);
   const F = S.feed || { posts: [] };
   return [kopf,
     S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,
     F.fehler ? h("p", { class: "klein fehler", "data-k": "feed-fehler" }, "Der Feed lädt gerade nicht. Bist du online? Er versucht es gleich noch einmal.") : null,
-    !S.feed ? leer("Feed wird geladen …") : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer(trainingsNeu()[0] ? "Noch keine Posts. Tippe oben auf Plus und poste dein letztes Training." : "Noch keine Posts von dir oder deinen Freunden.") : null,
+    !S.feed ? h("div", { class: "feed-liste" }, [1, 2].map(() => h("div", { class: "post platzhalter", "aria-hidden": "true" }, h("div", { class: "post-kopf" }, h("span", { class: "avatar" }), h("i")), h("div", { class: "platz-bild" })))) : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer(trainingsNeu()[0] ? "Noch keine Posts. Tippe oben auf Plus und poste dein letztes Training." : "Noch keine Posts von dir oder deinen Freunden.") : null,
     h("div", { class: "feed-liste", "data-k": "feed-liste" }, F.posts.slice(0, F.zeigen || FEED_SEITE).map(postKarte)),
     F.posts.length > (F.zeigen || FEED_SEITE) ? knopf(S.feedLaedt ? "Lädt …" : "Ältere Posts laden", () => feedLaden(true), "feed-mehr", "zweit breit") : null];
 }
 // Blatt „Im Feed posten“ (Dialog art „posten“, aufgerufen aus der Zusammenfassung, dem Training im Verlauf und dem Feed)
 function postenDialog(D, zu) {
   const tr = S.db.trainings[D.id]; if (!tr) return null;
-  if (!S.nutzer) return [h("h2", null, "Im Feed posten"), h("p", { class: "leise", "data-k": "posten-anmelden" }, "Melde dich unter Mehr mit Google an, dann kannst du dein Training posten."),
-    knopf("Zu Mehr", () => zeige("mehr"), "posten-zu-mehr", "haupt breit"), knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
+  if (!S.nutzer) return [h("h2", null, "Im Feed posten"), h("p", { class: "leise", "data-k": "posten-anmelden" }, "Melde dich mit Google an, dann kannst du dein Training posten."),
+    knopf("Mit Google anmelden", anmelden, "posten-zu-mehr", "haupt breit"), knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
   const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "posten-datei", onchange: async (e) => {
     const f = e.target.files && e.target.files[0]; if (!f) return;
     D.bildLaedt = true; D.fehler = null; render();

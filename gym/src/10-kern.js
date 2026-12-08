@@ -102,7 +102,7 @@ function standardBereich(u) {
   const e = uebung(u), k = KATALOG[u], name = (e.name || "") + " " + ((k && k.name_en) || "");
   if (e.gruppe === "Ausdauer") return { ziel: 10, bis: 20, einheit: "min" };
   if (e.gruppe === "Dehnen") return { ziel: 30, bis: 60, einheit: "s" };
-  if (/halten|hold|plank|stütz|wall sit/i.test(name)) return { ziel: 20, bis: 45, einheit: "s" };
+  if (/halten|\bhold\b|plank|unterarmstütz|seitstütz|wall sit|shoulderstand|single-leg stand/i.test(name)) return { ziel: 20, bis: 45, einheit: "s" }; // ab 3.26: „stütz“ traf auch Liegestütz und Brustgestütztes Rudern
   if (e.gruppe === "Bauch") return { ziel: 12, bis: 20, einheit: "wdh" };
   if (GRUND_GROSS.has(u)) return { ziel: 6, bis: 10, einheit: "wdh" };
   if (GRUND.has(u) || (k && k.art === "v")) return { ziel: 8, bis: 12, einheit: "wdh" };
@@ -218,7 +218,10 @@ S.mt = ls.get("kb-mt", {});
 function offenMerken() { ls.set("kb-offen", [...S.offen]); }
 // Feed und Freunde (ab 3.20) je Konto im Browser, damit die Reiter sofort etwas zeigen und im Hintergrund aktualisieren
 function cacheSetzen(k, daten) { if (S.nutzer) ls.set(k, { uid: S.nutzer.uid, daten }); }
-function cacheHolen(k) { const c = ls.get(k, null); return c && S.nutzer && c.uid === S.nutzer.uid ? c.daten : null; }
+function cacheHolen(k) { const c = ls.get(k, null), ich = ichVorab(); return c && ich && c.uid === ich.uid ? c.daten : null; }
+// Ab 3.26 (Fabian: „soll sich wie eine echte App anfühlen, auch offline“): Beim Start ist die Anmeldung erst nach einem Moment bekannt.
+// Bis dahin gilt die zuletzt angemeldete Person (uid und Name aus kb-angemeldet), damit Feed, Freunde und Profil sofort aus dem Speicher erscheinen.
+function ichVorab() { if (S.nutzer) return S.nutzer; const a = ls.get("kb-angemeldet", false); return a && a.uid ? a : null; }
 const monatVon = (t) => { const d = new Date(t); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); };
 function mische(a, b) { // je Kennung gewinnt die neuere Angabe
   const out = { ...a };
@@ -238,7 +241,7 @@ function fbLaden() {
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", u ? { uid: u.uid, displayName: u.displayName || "" } : false); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });
