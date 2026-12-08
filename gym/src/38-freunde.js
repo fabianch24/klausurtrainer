@@ -46,7 +46,7 @@ async function freundeLaden() {
     if (liste.some((x) => x.gesperrt)) S.gymRegeln = false;
     S.freunde = { liste: liste.sort((x, y) => (y.woche || 0) - (x.woche || 0) || String(x.name).localeCompare(String(y.name))), t: jetzt() };
     cacheSetzen("kb-freunde", S.freunde.liste);
-  } catch (e) { S.freunde = { liste: [], t: jetzt(), fehler: true }; }
+  } catch (e) { S.freunde = { liste: (S.freunde && S.freunde.liste) || [], t: jetzt() - 50000, fehler: true }; } // ab 3.25: alte Liste bleiben lassen, gleich neu versuchen
   finally { S.freundeLaedt = false; }
   gymVeroeffentlichen(); feedSichtAbgleich(); if (S.ansicht === "feed") renderLeise(); // ab 3.19 im Reiter Freunde
 }
@@ -118,39 +118,36 @@ function neuigkeiten(liste) {
   const rang = { training: 0, zusammen: 1, rekord: 2, serie: 3 };
   return ev.sort((a, b) => (b.d > a.d ? 1 : b.d < a.d ? -1 : rang[a.art] - rang[b.art])).slice(0, 12);
 }
+// Ab 3.25 (Fabian: „Reiter Freunde nicht so schön, mehr an Instagram orientieren“): „Aktivität“ als ruhige Liste wie die Mitteilungen bei Instagram,
+// darunter „Deine Freunde“ als Liste mit Trennlinien statt Karten. Die runden Bilder stehen jetzt im Kopf (freundeKopf in 39-feed.js).
 function viewFreunde() {
   if (!S.nutzer) return [h("section", { class: "karte stapel", "data-k": "freunde-anmelden" }, h("h2", null, "Freunde"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du, was bei deinen Freunden los ist, und sie sehen, was du trainierst."),
     h("div", null, knopf("Zu Mehr", () => zeige("mehr"), "freunde-zu-mehr", "klein haupt")))];
-  if (!S.freunde) { const c = cacheHolen("kb-freunde"); if (c) S.freunde = { liste: c, t: 0 }; } // ab 3.20: sofort den letzten Stand zeigen
-  if (!S.freunde || jetzt() - S.freunde.t > 60000) freundeLaden();
-  const F = S.freunde || { liste: [] }, ich = gymStand(), heute = wannText(ich.letztes.d) === "heute";
-  const ring = (x) => (x.leer || !x.letztes || !x.letztes.d ? "" : wannText(x.letztes.d) === "heute" ? " heute" : (x.woche || 0) > 0 ? " woche" : "");
-  const avatar = (x) => h("span", { class: "avatar", "aria-hidden": "true" }, String(x.name || "?").slice(0, 1).toUpperCase());
-  const leiste = h("div", { class: "freunde-leiste", "data-k": "freunde-leiste", role: "list" }, [{ ...ich, uid: "ich", name: ich.name }, ...F.liste].map((x) =>
-    h("button", { type: "button", class: "freund-blase" + ring(x), role: "listitem", onclick: () => { const el = document.querySelector('[data-k="freund-' + x.uid + '"]'); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); } },
-      avatar(x), h("span", { class: "mini" }, x.uid === "ich" ? "Du" : String(x.name || "Freund").split(" ")[0]), h("span", { class: "mini leise" }, x.leer ? "–" : wannText(x.letztes && x.letztes.d) || "–"))));
-  const ev = neuigkeiten(F.liste), symbol = { training: "hantel", rekord: "pokal", zusammen: "leute", serie: "kurve" };
-  const verlauf = h("section", { class: "karte stapel eng", "data-k": "freunde-neuigkeiten" }, h("h2", null, "Neuigkeiten"),
-    ev.length ? h("ol", { class: "neu-liste" }, ev.map((e) => h("li", { class: "neu-eintrag art-" + e.art }, h("span", { class: "neu-symbol" }, ic(symbol[e.art])),
-      h("span", { class: "dehn" }, ...e.text), h("span", { class: "mini leise" }, e.art === "rekord" ? "letzte 2 Wochen" : wannText(e.d)))))
+  const F = S.freunde || { liste: [] }, ich = gymStand();
+  const bildMitRing = (x) => h("span", { class: "freund-blase klein" + freundeRing(x) }, h("span", { class: "blase-bild" }, avatarVon(x.name)));
+  const ev = neuigkeiten(F.liste);
+  const verlauf = h("section", { class: "stapel eng", "data-k": "freunde-neuigkeiten" }, h("h2", { class: "abschnitt" }, "Neuigkeiten"),
+    ev.length ? h("ol", { class: "neu-liste" }, ev.map((e) => h("li", { class: "neu-eintrag art-" + e.art }, avatarVon(e.x.name),
+      h("span", { class: "dehn" }, ...e.text, h("span", { class: "leise" }, " · " + (e.art === "rekord" ? "letzte 2 Wochen" : wannText(e.d)))))))
       : h("p", { class: "klein leise" }, F.liste.length ? "Bei deinen Freunden ist gerade noch nichts los." : "Hier siehst du, wann deine Freunde trainieren, neue Rekorde und gemeinsame Trainings."));
-  const karte = (x, mein) => h("article", { class: "karte stapel eng freund", "data-k": mein ? "freund-ich" : "freund-" + x.uid },
-    h("div", { class: "zeile" }, h("span", { class: "freund-blase klein" + ring(x) }, avatar(x)),
-      h("span", { class: "dehn stapel", style: "gap:0" }, h("strong", null, x.name || "Freund"),
-        x.leer ? h("span", { class: "klein leise" }, "Noch nicht im Kraftbuch aktiv.")
-          : h("span", { class: "klein leise" }, x.woche ? (x.woche + (x.woche === 1 ? " Training" : " Trainings") + " · " + (x.saetze || 0) + " Sätze diese Woche") : "Diese Woche noch kein Training"),
-        !x.leer && (x.serie || 0) > 0 ? h("span", null, h("span", { class: "serie-marke" }, ic("kurve"), String(x.serie) + (x.serie === 1 ? " Woche in Folge" : " Wochen in Folge"))) : null)),
-    x.leer ? (!mein ? zusammenZeile(x) : null) : [
-      x.letztes && x.letztes.d ? h("p", { class: "klein" }, "Zuletzt: " + x.letztes.n + ", " + wannText(x.letztes.d)) : null,
-      (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null,
-      !mein ? mitMirText(x) : null, !mein ? zusammenZeile(x) : null],
-    !mein ? h("div", { class: "zeile" }, h("span", { class: "dehn" }), h("button", { type: "button", class: "text-knopf mini" + (S.entfernenFrage === x.uid ? " fehler" : ""), "data-k": "entfernen-" + x.uid, // zweimal tippen, damit niemand aus Versehen verschwindet
-      onclick: () => { if (S.entfernenFrage === x.uid) { S.entfernenFrage = null; gymEntfreunden(x.uid); } else { S.entfernenFrage = x.uid; render(); } } }, S.entfernenFrage === x.uid ? "Wirklich entfernen?" : "Entfernen")) : null);
+  const zeile = (x, mein) => h("article", { class: "freund", "data-k": mein ? "freund-ich" : "freund-" + x.uid },
+    bildMitRing(x),
+    h("div", { class: "dehn freund-inhalt" },
+      h("div", { class: "zeile freund-name" }, h("strong", { class: "dehn", translate: "no" }, mein ? x.name + " (du)" : x.name || "Freund"),
+        !mein ? h("button", { type: "button", class: "text-knopf mini" + (S.entfernenFrage === x.uid ? " fehler" : " leise"), "data-k": "entfernen-" + x.uid, // zweimal tippen, damit niemand aus Versehen verschwindet
+          onclick: () => { if (S.entfernenFrage === x.uid) { S.entfernenFrage = null; gymEntfreunden(x.uid); } else { S.entfernenFrage = x.uid; render(); } } }, S.entfernenFrage === x.uid ? "Wirklich entfernen?" : "Entfernen") : null),
+      x.leer ? h("span", { class: "klein leise" }, "Noch nicht im Kraftbuch aktiv.")
+        : h("span", { class: "klein leise" }, x.woche ? (x.woche + (x.woche === 1 ? " Training" : " Trainings") + " · " + (x.saetze || 0) + " Sätze diese Woche") : "Diese Woche noch kein Training",
+          (x.serie || 0) > 0 ? " · " + x.serie + (x.serie === 1 ? " Woche in Folge" : " Wochen in Folge") : ""),
+      x.leer ? (!mein ? zusammenZeile(x) : null) : [
+        x.letztes && x.letztes.d ? h("p", { class: "klein" }, "Zuletzt: " + x.letztes.n + ", " + wannText(x.letztes.d)) : null,
+        (x.rek || []).length ? h("p", { class: "klein" }, ic("pokal"), " " + x.rek.map((r) => r.u + " " + r.w).join(" · ")) : null,
+        !mein ? mitMirText(x) : null, !mein ? zusammenZeile(x) : null]));
   return [S.gymRegeln === false ? h("p", { class: "karte klein", "data-k": "freunde-regeln" }, "Die Freunde-Funktion wird gerade eingerichtet. Sobald sie freigeschaltet ist, siehst du hier, was bei deinen Freunden los ist.") : null,
-    leiste, verlauf,
+    verlauf,
     S.db.einst.freundeSicht === false ? h("p", { class: "klein leise" }, "Was du trainierst, ist für Freunde verborgen (Mehr › Einstellungen).") : null,
-    h("h2", { class: "abschnitt" }, "Alle"), ...F.liste.map((x) => karte(x, false)), karte(ich, true),
+    h("section", { class: "stapel eng" }, h("h2", { class: "abschnitt" }, "Deine Freunde"), h("div", { class: "freund-liste" }, ...F.liste.map((x) => zeile(x, false)), zeile(ich, true))),
     !F.liste.length && !S.freundeLaedt ? h("p", { class: "leise", "data-k": "freunde-leer" }, "Noch keine Freunde verbunden. Schick deinen Link, wer ihn öffnet und sich anmeldet, ist mit dir verbunden. Freunde aus dem Klausurtrainer sind automatisch dabei.") : null,
-    knopf([ic("plus"), "Freund einladen"], einladen, "freund-einladen", "haupt breit")].filter(Boolean);
+    knopf([ic("plus"), "Freund einladen"], einladen, "freund-einladen", "zweit breit")].filter(Boolean);
 }

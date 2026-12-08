@@ -656,3 +656,96 @@ h3 { font-weight: 650; }
 .ki-punkt { width: 48px; height: 48px; border: 0; background: var(--tinte); color: var(--blau); bottom: calc(100% + 12px);
   box-shadow: 0 4px 14px rgba(0, 0, 0, .2); }
 .ki-punkt .ic { width: 22px; height: 22px; stroke-width: 1.8; }
+
+/* ===== ab 3.25: ruhigere Bewegung und Schrift (Leitlinien aus „unslop“), Reiter Freunde wie Instagram, KI-Popout auf dem Handy mittig ===== */
+/* Schrift: höchstens 650 für Überschriften, sonst 600 */
+h1 { font-weight: 650; } h2, h3 { font-weight: 600; } strong, b { font-weight: 600; }
+/* Bewegung: nur noch ein kurzes Hereinblenden beim Bildschirmwechsel, kein Federn, kein Dauerblinken */
+/* ohne „both“: bleibt die Animation auf dem iPhone stehen (Seite im Hintergrund), ist der Inhalt trotzdem sichtbar */
+.bewegt .seite.rein > * { animation: rein .2s cubic-bezier(.2, .8, .2, 1) none; animation-delay: 0s !important; }
+@keyframes rein { from { opacity: 0; transform: translateY(6px); } }
+.bewegt .unten.rein .tabs [aria-current="page"] .ic, .bewegt .unten.rein .ki-punkt, .bewegt .satz.frisch .haken { animation: none; }
+.bewegt .satz.frisch .rekord-marke, .bewegt .satz.frisch .reserve { animation: sanft .2s cubic-bezier(.2, .8, .2, 1); }
+@keyframes sanft { from { opacity: 0; } }
+.bewegt .dialog-hg.neu .dialog { animation-duration: .28s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+.bewegt .timer.neu, .bewegt .hinweis.neu { animation-duration: .22s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+.punkt { animation: none; }
+.ki-punkt { transition: transform .15s cubic-bezier(.2, .8, .2, 1); } .ki-punkt:active { transform: scale(.94); }
+.chips button:not(:disabled):active, .segment button:not(:disabled):active, .haken:not(:disabled):active, .reserve-knoepfe button:active { transform: scale(.97); }
+
+/* Einheitliche Profilbilder: ruhige Fläche statt Farbverlauf */
+.avatar, .freund .avatar, .post .avatar, .freund-blase .avatar, [data-k=mit-freunde] .avatar { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 600; font-size: 15px; color: var(--blau); background: var(--blau-hell, color-mix(in srgb, var(--blau) 14%, var(--blatt))); box-shadow: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.symbol-knopf { display: inline-flex; align-items: center; gap: 6px; min-width: 44px; min-height: 44px; justify-content: center; border: 0; background: none; color: var(--tinte); padding: 0 6px; border-radius: 10px; font: inherit; font-size: 15px; font-variant-numeric: tabular-nums; }
+.symbol-knopf .ic { width: 24px; height: 24px; }
+.symbol-knopf:disabled { opacity: .45; }
+
+/* Kopf: Titel, Symbolknöpfe, Reihe mit runden Bildern, Umschaltung als Unterstrich-Reiter */
+.freunde-kopf { gap: 10px; }
+.freunde-kopf > .zeile { gap: 2px; }
+.freunde-leiste { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 2px; margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); padding-inline: var(--rand) var(--rand-r); scrollbar-width: none; }
+.freund-blase { flex: none; display: flex; flex-direction: column; align-items: center; gap: 5px; width: 66px; min-width: 0; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.freund-blase .mini { max-width: 66px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--tinte); }
+.blase-bild { position: relative; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--linie); }
+.blase-bild .avatar { width: 56px; height: 56px; font-size: 21px; }
+.freund-blase.woche .blase-bild { box-shadow: inset 0 0 0 2px var(--leise); }
+.freund-blase.heute .blase-bild { box-shadow: inset 0 0 0 2px var(--blau); }
+.blase-plus { position: absolute; right: 0; bottom: 0; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--blau); color: var(--auf-blau, #fff); box-shadow: 0 0 0 2px var(--papier); }
+.blase-plus .ic { width: 14px; height: 14px; stroke-width: 2.4; }
+.freund-blase.klein { width: auto; } .freund-blase.klein .blase-bild { width: 48px; height: 48px; } .freund-blase.klein .avatar { width: 42px; height: 42px; font-size: 17px; }
+.reiter-linie { display: flex; border-bottom: 1px solid var(--linie); margin: 2px calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); }
+.reiter-linie button { flex: 1; min-height: 44px; border: 0; background: none; font: inherit; font-size: 15px; font-weight: 500; color: var(--leise); box-shadow: inset 0 -2px 0 transparent; }
+.reiter-linie button[aria-pressed="true"] { color: var(--tinte); font-weight: 600; box-shadow: inset 0 -2px 0 var(--tinte); }
+
+/* Feed: Posts ohne Kartenrahmen, Foto über die ganze Breite */
+.feed-liste { display: flex; flex-direction: column; margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); }
+.post { display: flex; flex-direction: column; padding: 4px 0 18px; border-bottom: 1px solid var(--linie); background: none; }
+.post:last-child { border-bottom: 0; }
+.post-kopf { display: flex; align-items: center; gap: 10px; padding: 8px var(--rand-r) 10px var(--rand); }
+.post-wer { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.post-bild { display: block; width: 100%; max-height: 75vh; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0; background: var(--blatt-2); }
+.post-tafel { display: flex; flex-direction: column; gap: 6px; padding: 22px var(--rand-r) 22px var(--rand); background: var(--blatt); border-block: 1px solid var(--linie); }
+.post-tafel-titel { font-size: 22px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.post-tafel-werte { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+.post-tafel-werte span { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.post-tafel-werte strong { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.post-aktionen { display: flex; gap: 4px; padding: 4px calc(var(--rand-r) - 8px) 0 calc(var(--rand) - 8px); }
+.stark-knopf { color: var(--tinte); } .stark-knopf.an { color: #E5484D; } .stark-knopf.an .ic { fill: currentColor; }
+.post-text-teil { display: flex; flex-direction: column; gap: 4px; padding: 2px var(--rand-r) 0 var(--rand); }
+.post-titel, .post-text { margin: 0; line-height: 1.4; overflow-wrap: anywhere; } .post-text { white-space: pre-wrap; }
+.post-text-teil > p.klein { margin: 0; }
+.komm-vorschau { display: flex; flex-direction: column; gap: 2px; margin-top: 2px; }
+.komm-alle { align-self: flex-start; padding: 2px 0; min-height: 0; font-size: 15px; font-weight: 400; }
+.komm-kurz { margin: 0; line-height: 1.4; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+.kommentare { display: flex; flex-direction: column; gap: 10px; margin: 10px var(--rand-r) 0 var(--rand); padding-top: 10px; border-top: 1px solid var(--linie); }
+.kommentar { display: flex; align-items: flex-start; gap: 10px; padding: 0; }
+.kommentar .dehn { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.kommentar .text-knopf { min-height: 32px; padding: 0 4px; } .kommentar .text-knopf .ic { width: 16px; height: 16px; }
+.klein-avatar { width: 30px !important; height: 30px !important; font-size: 13px !important; }
+.komm-eingabe { display: flex; align-items: center; gap: 10px; }
+.komm-feld { flex: 1; min-width: 0; min-height: 40px; resize: none; border: 1px solid var(--linie); border-radius: 20px; background: var(--blatt); color: var(--tinte); padding: 9px 14px; font: inherit; font-size: 16px; line-height: 1.35; }
+.komm-senden { font-weight: 600; color: var(--blau); }
+
+/* Aktivität: Liste wie die Mitteilungen, Freunde als Liste mit Trennlinien */
+h2.abschnitt { font-size: 17px; color: var(--tinte); margin: 6px 0 0; font-weight: 600; }
+.neu-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.neu-eintrag { display: flex; align-items: center; gap: 12px; padding: 8px 0; border: 0; font-size: 15px; line-height: 1.35; }
+.neu-eintrag .avatar { width: 40px; height: 40px; }
+.freund-liste { display: flex; flex-direction: column; }
+.freund { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linie); background: none; border-radius: 0; }
+.freund:last-child { border-bottom: 0; }
+.freund-inhalt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.freund-inhalt p { margin: 0; } .freund-inhalt .ic { width: 15px; height: 15px; vertical-align: -2px; }
+.freund-name { gap: 8px; align-items: center; } .freund-name .text-knopf { min-height: 32px; padding: 0; }
+
+/* KI-Popout auf dem Handy: mittig im sichtbaren Bereich, mit Abstand zum Rand und weichen Ecken (Fabian, 08.12.2026). Am PC bleibt es unten rechts. */
+@media (max-width: 699px) {
+  .dialog-hg.ki-hg { top: var(--vv-top, 0px); bottom: auto; height: var(--vv-h, 100dvh); align-items: center; justify-content: center; padding: 16px max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); }
+  .dialog.ki-blatt { width: 100%; height: min(560px, 64dvh, calc(var(--vv-h, 100dvh) - 32px)); border-radius: 22px; box-shadow: 0 12px 40px rgba(0, 0, 0, .22); }
+  .ki-blatt .griff-strich { display: none; }
+  .ki-blatt .ki-fuss { padding-bottom: 10px; }
+  .bewegt .dialog-hg.ki-hg.neu .dialog { animation-name: auf; }
+}
+@keyframes auf { from { transform: scale(.97); opacity: 0; } }
+.freund-blase.woche .avatar, .freund-blase.heute .avatar, .freund-blase .avatar { box-shadow: none; }

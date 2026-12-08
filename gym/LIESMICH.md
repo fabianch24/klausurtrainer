@@ -120,3 +120,9 @@
 
 ## Ideen für später
 Körpergewicht und Maße. Übungsbewegung als echte Animation geht nicht: RepDB hat je Übung nur Start- und Endbild (keine Videos), errechnete Zwischenbilder (optischer Fluss, 28.11. getestet) zeigen die Stange doppelt. Es bleibt beim Wechsel zwischen Start und Ende. Gestrichen (28.11.2026): Apple Health über Kurzbefehle, Ton zum Pausenende bei gesperrtem Bildschirm über Push (bräuchte ein Konto bei einem Zeitplan-Dienst), Garmin.
+
+## Ab 3.25
+- Verschwindende Posts und Kommentare (Fabian, 08.12.2026): Safari meldet kein „focusout“, wenn ein Feld beim Neuzeichnen entfernt wird. renderLeise (10-kern.js) blieb dann hängen und schluckte jedes spätere stille Neuzeichnen. Jetzt prüft es alle 400 ms nach. Foto-Elemente der Posts bleiben über das Neuzeichnen erhalten (postBild), Freundesliste und Feed behalten bei Fehlern den alten Stand und versuchen nach 10 Sekunden neu. Kommentare werden vorgeladen und beim Öffnen immer frisch geholt.
+- Reiter Freunde wie Instagram: Kopf mit Plus (Posten) und Einladen, Reihe mit runden Bildern, Umschaltung Feed / Aktivität als Unterstrich-Reiter. Posts ohne Kartenrahmen, Foto über die ganze Breite, ohne Foto eine Tafel mit Werten, Symbolleiste (Stark, Kommentieren), „Alle N Kommentare ansehen“. Aktivität als Liste, Freunde als Liste mit Trennlinien.
+- KI-Popout auf dem Handy mittig mit 16 px Abstand und 22 px Rundung, am PC unverändert unten rechts.
+- Ruhigere Bewegung und Schrift nach den Leitlinien von „unslop“ (github.com/heydamir/unslop): keine federnden und blinkenden Animationen, Schriftstärken höchstens 650, Profilbilder ohne Farbverlauf.

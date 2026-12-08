@@ -375,6 +375,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_')));
     ok(/Starke Leistung/.test(await p.textContent(k('kommentare-leaUid123456_0'))) && /Kommentieren · 2/.test(await p.textContent(k('komm-auf-leaUid123456_0'))) && !(await p.$(k('komm-weg-leaUid123456_1'))), breite + ' px: Kommentar geschrieben, fremde Kommentare unter fremdem Post nicht löschbar');
     ok((await p.$$('[data-k^="post-leaUid"]')).length === 12, 'Kommentare erscheinen nicht als eigene Posts');
+    // 3.25: Safari meldet kein focusout, wenn das Feld beim Neuzeichnen verschwindet. Neue Posts müssen trotzdem erscheinen.
+    await p.focus(k('komm-text-leaUid123456_0'));
+    const leise = await p.evaluate(async () => { const K = window.__kb, stopp = (e) => e.stopImmediatePropagation(); window.addEventListener('focusout', stopp, true);
+      window.__fsDB['feed/leaUid123456_neu'] = { uid: 'leaUid123456', sicht: ['leaUid123456', 'ichUid12345'], name: 'Lea', t: Date.now(), titel: 'Ganz neu', likes: [] };
+      K.S.feed.t = 0; await K.feedLaden(); const waehrend = !!document.querySelector('[data-k="post-leaUid123456_neu"]');
+      const feld = document.querySelector('[data-k="komm-text-leaUid123456_0"]'); feld.parentNode.removeChild(feld); await new Promise((r) => setTimeout(r, 900));
+      window.removeEventListener('focusout', stopp, true); const danach = !!document.querySelector('[data-k="post-leaUid123456_neu"]'); delete window.__fsDB['feed/leaUid123456_neu']; K.S.feed.t = 0; await K.feedLaden(); return { waehrend, danach, wartet: !!K.S.renderWartet }; });
+    ok(!leise.waehrend && leise.danach && !leise.wartet, breite + ' px: Neuer Post erscheint auch ohne focusout (iPhone), Tippen wird nicht gestört ' + JSON.stringify(leise));
+    ok(!!(await p.$(k('freunde-leiste'))) && !!(await p.$(k('kopf-einladen'))) && !!(await p.$(k('fs-freunde'))), breite + ' px: Instagram-Kopf mit runden Bildern, Einladen und Umschaltung');
     ok((await layout(p)).length === 0, breite + ' px: Kommentare passen in die Breite ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => { window.__kommRegeln = false; window.__kb.S.komm = {}; window.__kb.render(); }); await p.click(k('komm-auf-leaUid123456_1')); await p.waitForSelector(k('komm-regeln'));
     ok(true, 'Ohne veröffentlichte Regel: Hinweis „Kommentare werden gerade eingerichtet“'); await p.evaluate(() => { window.__kommRegeln = true; });

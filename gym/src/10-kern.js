@@ -266,10 +266,14 @@ if (typeof window !== "undefined" && window.visualViewport) {
   const vv = window.visualViewport, anpassen = () => { const r = document.documentElement.style; r.setProperty("--vv-h", vv.height + "px"); r.setProperty("--vv-top", vv.offsetTop + "px"); };
   vv.addEventListener("resize", anpassen); vv.addEventListener("scroll", anpassen); anpassen();
 }
+// Ab 3.25 (Fabian: „manchmal verschwinden die Kommentare und Posts, bis man wieder auf den Reiter geht“): Safari meldet kein focusout,
+// wenn das Feld beim Neuzeichnen entfernt wird. Dann blieb renderWartet hängen und schluckte jedes spätere leise Neuzeichnen. Jetzt wird nachgesehen.
 function renderLeise() {
-  if (!tipptGerade()) return render();
+  if (!tipptGerade()) { S.renderWartet = false; return render(); }
   if (S.renderWartet) return; S.renderWartet = true;
-  document.addEventListener("focusout", function nachher() { setTimeout(() => { if (tipptGerade()) return; document.removeEventListener("focusout", nachher); S.renderWartet = false; render(); }, 0); });
+  const fertig = () => { if (!S.renderWartet) return true; if (tipptGerade()) return false; S.renderWartet = false; document.removeEventListener("focusout", beiFocusout); render(); return true; };
+  const beiFocusout = () => setTimeout(fertig, 0), pruefen = () => { if (!fertig()) setTimeout(pruefen, 400); };
+  document.addEventListener("focusout", beiFocusout); setTimeout(pruefen, 400);
 }
 async function abgleich() {
   if (!S.nutzer || S.sync === "laeuft") return;
