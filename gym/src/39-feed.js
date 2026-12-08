@@ -77,7 +77,10 @@ async function feedLaden(mehr, erzwingen) {
     try {
       const snap = await FB.fs.getDocs(FB.fs.query(FB.fs.collection(FB.db, FEED), FB.fs.where("sicht", "array-contains", S.nutzer.uid), FB.fs.limit(FEED_MAX)));
       const posts = snap.docs.map((x) => ({ id: x.id, ...x.data() })).sort((a, b) => (b.t || 0) - (a.t || 0));
-      await kommVorladen(posts.slice(0, zeigen), true);
+      // Kommentare höchstens 0,8 s abwarten, danach erscheinen die Posts trotzdem und die Kommentare kommen nach (ab 3.27.2, Fabian: „hat teilweise sehr lange geladen“)
+      const komm = kommVorladen(posts.slice(0, zeigen), true); let spaet = false;
+      await Promise.race([komm, new Promise((r) => setTimeout(() => { spaet = true; r(); }, 800))]);
+      if (spaet) komm.then(() => { if (["feed", "profil", "freund"].includes(S.ansicht)) renderLeise(); });
       S.feed = { posts, zeigen, t: jetzt() };
       S.feedRegeln = true; cacheSetzen("kb-feed", posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
     } catch (e) {
@@ -257,7 +260,7 @@ function viewFeed() {
     h("p", { class: "leise" }, "Melde dich an, dann siehst du die Trainings deiner Freunde und kannst deine eigenen mit Foto posten."),
     h("div", null, knopf("Mit Google anmelden", anmelden, "feed-zu-mehr", "klein haupt")))];
   feedVorbereiten(); // ab 3.20: sofort den letzten Stand zeigen, ab 3.26 mit Kommentaren
-  S.aktualisieren = () => Promise.all([feedLaden(false, true), freundeLaden()]);
+  S.aktualisieren = () => { freundeLaden(); return feedLaden(false, true); }; // Freunde laden nebenher, der Kreis wartet nur auf die Posts
   const F = S.feed || { posts: [] };
   return [kopf,
     S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,

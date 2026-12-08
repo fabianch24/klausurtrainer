@@ -73,7 +73,7 @@ function feedVorbereiten() { // Feed aus dem Speicher und im Hintergrund frisch 
 function viewProfil() {
   const ich = ichVorab(), alle = trainingsNeu(), st = gymStand(), E = S.db.einst;
   if (ich) { feedVorbereiten(); if (!S.freunde) { const c = cacheHolen("kb-freunde"); if (c) S.freunde = { liste: c, t: 0 }; } if (S.nutzer && (!S.freunde || jetzt() - S.freunde.t > 60000)) freundeLaden(); }
-  if (S.nutzer) S.aktualisieren = () => Promise.all([feedLaden(false, true), freundeLaden()]);
+  if (S.nutzer) S.aktualisieren = () => { freundeLaden(); return feedLaden(false, true); }; // Freunde laden nebenher, der Kreis wartet nur auf die Posts
   const meine = ich ? ((S.feed || {}).posts || []).filter((p) => p.uid === ich.uid) : [];
   const freunde = ((S.freunde || {}).liste || []);
   return [h("header", { class: "kopf profil-kopf" },
@@ -100,7 +100,7 @@ function viewFreundProfil() {
   if (!S.freunde) { const c = cacheHolen("kb-freunde"); if (c) S.freunde = { liste: c, t: 0 }; } if (S.nutzer && (!S.freunde || jetzt() - S.freunde.t > 60000)) freundeLaden();
   const uid = S.para.id, x = ((S.freunde || {}).liste || []).find((f) => f.uid === uid) || { uid, name: "Freund", leer: true };
   feedVorbereiten();
-  if (S.nutzer) S.aktualisieren = () => Promise.all([feedLaden(false, true), freundeLaden()]);
+  if (S.nutzer) S.aktualisieren = () => { freundeLaden(); return feedLaden(false, true); }; // Freunde laden nebenher, der Kreis wartet nur auf die Posts
   const posts = ((S.feed || {}).posts || []).filter((p) => p.uid === uid), z = zusammenZahl(x);
   return [h("header", { class: "kopf profil-kopf" },
       h("div", { class: "zeile" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("feed") }, ic("links"), "Freunde"), h("span", { class: "dehn" }),
