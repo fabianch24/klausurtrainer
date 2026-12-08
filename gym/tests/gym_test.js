@@ -146,7 +146,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('tab-training')); await p.click(k('vorlage-bearbeiten-start-pull')); await p.fill(k('v-ziel-0'), '6'); await p.fill(k('v-bis-0'), '8'); await p.click(k('v-fertig'));
     ok(await p.evaluate(() => { const x = window.__kb.S.db.vorlagen['start-pull'].uebungen[0]; return x.ziel === 6 && x.bis === 8; }), 'Vorlage gespeichert (6 bis 8 Wiederholungen)');
     // Studien: Themen, Suche, Aufklappen mit Link zur Originalarbeit, Wege aus „Mehr“
-    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(await p.locator('article.studie').count() === 3 && /Neu dazugekommen/.test(await p.textContent(k('studien-liste'))), 'Studien: alle drei Karten, die neue oben');
     await p.click(k('thema-pausen'));
     ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-39205815'))), 'Studien: Thema filtert');
@@ -154,7 +154,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.locator('article.studie').count() === 1 && !!(await p.$(k('studie-99999999'))), 'Studien: Suche findet Kreatin');
     await p.fill(k('studien-suche'), ''); await p.click(k('studie-mehr-27433992'));
     ok(await p.isVisible(k('studie-text-27433992')) && /Für dein Training/.test(await p.textContent(k('studie-text-27433992'))) && /pubmed\.ncbi\.nlm\.nih\.gov\/27433992/.test(await p.innerHTML(k('studie-text-27433992'))), 'Studien: Karte klappt auf, Link zu PubMed');
-    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen'));
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-einstellungen'));
     ok(/Brust/.test(await p.textContent(k('wochensaetze'))), 'Mehr: Arbeitssätze pro Muskelgruppe der letzten 7 Tage');
     await p.click(k('zu-pausen'));
     ok(await p.locator('article.studie').count() === 1 && await p.getAttribute(k('thema-pausen'), 'aria-pressed') === 'true', 'Aus den Einstellungen direkt zu den Studien über Satzpausen');
@@ -267,9 +267,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await beenden(p); await pruef('Zusammenfassung'); await p.click(k('fertig-zu'));
     await p.click(k('tab-fortschritt')); await pruef('Fortschritt'); await p.click(k('fs-verlauf')); await pruef('Verlauf'); await p.click('.verlauf-karte'); await pruef('Training');
     await p.click(k('tab-uebungen')); await pruef('Übungen'); await p.click(k('uebung-kreuzheben')); await pruef('Übung');
-    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen')); await pruef('Mehr');
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-einstellungen')); await pruef('Mehr');
     await p.click(k('tab-training')); await p.click(k('plan-erstellen')); await p.click(k('pw-tage-5')); await pruef('Plan erstellen');
-    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992')); await p.click(k('studie-mehr-27433992')); await pruef('Studien');
     ok(!funde.length, breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell') + ': alles passt' + (funde.length ? ' – ' + funde.join(' | ') : ''));
     ok(!fehler.length, breite + ' px: keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
@@ -329,7 +329,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('zurueck'));
     await p.waitForFunction(() => !!window.__fsDB['gym/ichUid12345']);
     ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't', 'ava'].includes(x)); }), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
-    await p.click(k('tab-profil')); ok(/Fabian/.test(await p.textContent('main')) && !!(await p.$(k('profil-studien'))) && !!(await p.$(k('profil-einstellungen'))), 'Profil: Name, Studien und Einstellungen (3.26)');
+    await p.click(k('tab-profil')); ok(/Fabian/.test(await p.textContent('main')) && !!(await p.$(k('profil-menue'))) && !(await p.$(k('profil-studien'))), 'Profil: Name, Studien und Einstellungen (3.26)');
     // Profilbild und Name ändern (3.26)
     await p.click(k('profil-bearbeiten')); await p.setInputFiles(k('profil-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('profil-bild') + ' img');
     await p.fill(k('profil-name'), 'Fabi'); await p.click(k('profil-fertig'));
@@ -624,7 +624,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // Studien: Knopf klappt wirklich auf und zu, Frag die Studien, Englisch
     await ctx.route('**/.netlify/functions/ki', (route) => { const b = JSON.parse(route.request().postData() || '{}');
       route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify(b.was === 'studienfrage' ? { ok: true, antwort: 'Beides geht, wenn du nah ans Muskelversagen trainierst (Schoenfeld 2017).', studien: [{ nr: 1, name: 'Schoenfeld 2017', titel: 'Original title 27433992', autoren: 'Schoenfeld BJ', jahr: 2017, pmid: '27433992' }] } : { ok: false }) }); });
-    await p.click(k('tab-profil')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-studien')); await p.waitForSelector(k('studie-27433992'));
     ok(!(await p.isVisible(k('studie-text-27433992'))), 'Studie: Text erst nach dem Antippen sichtbar');
     await p.click(k('studie-mehr-27433992')); ok(await p.isVisible(k('studie-text-27433992')), '„Ergebnis und Tipp lesen“ klappt auf');
     // ab 3.19: KI als runder Punkt unten rechts, öffnet „Frag die Studien“ als Blatt
@@ -662,7 +662,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const blatt = await p.evaluate(() => { const d = document.querySelector('[data-k="dialog-ki"]').getBoundingClientRect(), f = document.querySelector('.ki-fuss').getBoundingClientRect(); return { h: d.height / innerHeight, unten: d.bottom - f.bottom }; });
     ok(blatt.h > 0.4 && blatt.h < 0.72 && Math.abs(blatt.unten) < 2, 'KI-Chat: Popout, nicht ganzes Fenster, Eingabe unten im Popout (' + blatt.h.toFixed(2) + ')');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.dialog = null; K.render(); });
-    await p.click(k('tab-profil')); await p.click(k('profil-einstellungen')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
+    await p.click(k('tab-profil')); await p.click(k('profil-menue')); await p.click(k('profil-einstellungen')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
     const aussehen = await p.evaluate(() => [document.documentElement.dataset.farbe, document.documentElement.dataset.modus, getComputedStyle(document.documentElement).getPropertyValue('--papier').trim()]);
     ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /0F1114/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
     await p.click(k('farbe-blau')); await p.click(k('modus-auto'));

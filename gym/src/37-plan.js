@@ -312,7 +312,7 @@ function kiPlanTeil(daten) {
   const liste = (titel, punkte, dk) => punkte && punkte.length ? h("div", { class: "stapel eng", "data-k": dk }, h("p", { class: "fett" }, titel), h("ul", { class: "ki-plan-liste", translate: "no" }, punkte.map((x) => h("li", null, x)))) : null;
   return h("section", { class: "karte stapel", "data-k": "ki-plan" }, h("h2", null, "Rückmeldung der KI"),
     h("p", { class: "klein leise" }, "Die KI bewertet deinen Plan nur mit den Studien, die im Kraftbuch stehen, und nennt sie beim Namen."),
-    !S.nutzer ? h("p", { class: "klein", "data-k": "ki-plan-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
+    !S.nutzer ? h("p", { class: "klein", "data-k": "ki-plan-anmelden" }, "Dafür musst du angemeldet sein (im Profil anmelden).")
       // translate="no": die Antwort der KI nicht Wort für Wort übersetzen, sie kommt schon in der eingestellten Sprache
       : e ? [h("p", { "data-k": "ki-plan-urteil", translate: "no" }, e.urteil), liste("Was gut ist", e.gut, "ki-plan-gut"), liste("Was du ändern könntest", e.aendern, "ki-plan-aendern"),
         e.studien && e.studien.length ? h("div", { class: "stapel eng", "data-k": "ki-plan-studien" }, h("p", { class: "fett" }, "Studien"),

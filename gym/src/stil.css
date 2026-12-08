@@ -862,3 +862,25 @@ html.gesperrt body { position: fixed; left: 0; right: 0; overflow: hidden; }
 }
 :root[data-farbe][data-modus="dunkel"] { --k1: var(--blau); --k2: color-mix(in srgb, var(--blau) 78%, #fff); --k3: color-mix(in srgb, var(--blau) 85%, #000); --k4: color-mix(in srgb, var(--blau) 65%, #fff); --k5: color-mix(in srgb, var(--blau) 72%, #000); --k6: color-mix(in srgb, var(--blau) 90%, #fff); }
 @media (prefers-reduced-motion: reduce) { .bewegt .seite.rein > * { animation: none !important; } }
+/* ---------- ab 3.26.1: iPhone (Fabian 08.12.2026: „optimiere die ganze App für das iPhone“, Screenshot: Safari hatte den Feed herausgezoomt) ----------
+   Nichts darf breiter als der Bildschirm werden, sonst zoomt Safari die ganze Seite heraus. Deshalb: Bilder höchstens so breit wie ihr Platz,
+   waagerecht abschneiden statt verbreitern, Mindestzoom 1 (rumpf.html). Eingabefelder mit mindestens 16 px, sonst zoomt Safari beim Antippen hinein. */
+html, body { overflow-x: clip; max-width: 100%; } /* clip statt hidden: kein eigener Scrollbereich, „sticky“ bleibt heil */
+img, svg, video, canvas { max-width: 100%; }
+#app, .seite, .post, .post-text-teil, .kopf { min-width: 0; max-width: 100%; }
+.feed-liste, .post-raster { min-width: 0; max-width: none; }
+.seite { width: 100%; box-sizing: border-box; }
+.post { overflow: hidden; position: relative; }
+.post-bild { height: auto; max-width: 100%; }
+.herz-gross { top: 50%; }
+[data-wisch]::after { width: 100%; }
+.saetze { overflow-x: clip; }
+input, select, textarea { font-size: max(16px, 1em); }
+.varianten-auswahl select { font-size: 16px; }
+.titel-klein { font-size: 22px; }
+/* Fester, ruhiger Streifen unter der Statusleiste (Home-Bildschirm-App), damit Inhalte beim Scrollen sauber darunter verschwinden */
+body::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: env(safe-area-inset-top, 0px); z-index: 25; background: color-mix(in srgb, var(--papier) 88%, transparent);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); pointer-events: none; }
+/* Reiterleiste über die ganze Breite, Inhalt mittig; Abstand zur Home-Leiste */
+.unten { left: 0; right: 0; width: 100%; }
+.tabs { box-sizing: border-box; padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right)); }

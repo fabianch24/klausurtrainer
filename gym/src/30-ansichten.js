@@ -714,7 +714,7 @@ function studienFrageTeil() {
       S.kiFragen.length ? h("button", { type: "button", class: "text-knopf klein", "data-k": "ki-neu", onclick: () => { S.kiFragen = []; S.kiFrageFehler = null; render(); } }, "Neu") : null,
       h("button", { type: "button", class: "rund-x", "data-k": "dialog-zu", "aria-label": "Schließen", onclick: () => { S.dialog = null; render(); } }, ic("x"))),
     verlauf,
-    !S.nutzer ? h("p", { class: "klein ki-anmelden", "data-k": "studien-ki-anmelden" }, "Dafür musst du angemeldet sein (Mehr › Anmelden).")
+    !S.nutzer ? h("p", { class: "klein ki-anmelden", "data-k": "studien-ki-anmelden" }, "Dafür musst du angemeldet sein (im Profil anmelden).")
       : h("form", { class: "ki-fuss", onsubmit: (e) => { e.preventDefault(); studienFragen(feld.value); } }, feld,
         h("button", { type: "submit", class: "ki-senden" + (S.kiFrageLaeuft ? " laedt" : ""), "data-k": "studien-fragen", "aria-label": "Senden", disabled: !!S.kiFrageLaeuft }, ic("senden"))));
 }
@@ -862,7 +862,7 @@ function dialog() {
     const alteFreunde = mit.filter((m) => m.uid && !freunde.some((f) => f.uid === m.uid)).map((m) => ({ uid: m.uid, name: m.n }));
     inhalt = [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Mit wem hast du trainiert?"), h("button", { type: "button", class: "text-knopf", "data-k": "mit-x", onclick: zu }, "Fertig")),
       h("p", { class: "klein leise" }, "Deine Freunde"),
-      !S.nutzer ? h("p", { class: "klein leise", "data-k": "mit-anmelden" }, "Melde dich unter Mehr mit Google an, dann wählst du hier deine Freunde aus.")
+      !S.nutzer ? h("p", { class: "klein leise", "data-k": "mit-anmelden" }, "Melde dich im Profil mit Google an, dann wählst du hier deine Freunde aus.")
         : freunde.length || alteFreunde.length ? h("div", { class: "stapel eng", "data-k": "mit-freunde" }, [...freunde, ...alteFreunde].map(freundZeile))
         : h("div", { class: "stapel eng", "data-k": "mit-freunde-leer" }, h("p", { class: "klein leise" }, S.freundeLaedt ? "Freunde werden geladen …" : "Noch keine Freunde verbunden."), S.freundeLaedt ? null : knopf([ic("plus"), "Freund einladen"], einladen, "mit-einladen", "zweit breit")),
       h("p", { class: "klein leise" }, "Jemand ohne Kraftbuch"),

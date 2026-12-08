@@ -184,7 +184,8 @@ function feedZeit(t) {
 const POST_BILDER = new Map();
 function postBild(id, bild, alt) {
   let el = POST_BILDER.get(id);
-  if (!el || el._quelle !== bild) { el = h("img", { class: "post-bild", src: bild, alt, decoding: "async" }); el._quelle = bild; POST_BILDER.set(id, el); }
+  // ab 3.26: doppelt tippen = Stark (wie Instagram). Ohne Hülle um das Bild: die Hülle ließ Safari die Seite herauszoomen (Fabians Screenshot vom 08.12.).
+  if (!el || el._quelle !== bild) { el = h("img", { class: "post-bild", src: bild, alt, decoding: "async", "data-doppel": "", ondoppel: () => postDoppel(id, el) }); el._quelle = bild; POST_BILDER.set(id, el); }
   if (POST_BILDER.size > 60) POST_BILDER.delete(POST_BILDER.keys().next().value);
   return el;
 }
@@ -199,8 +200,7 @@ function postKarte(p) {
       h("div", { class: "dehn post-wer" }, h("strong", { translate: "no" }, p.name || "Jemand"), h("span", { class: "klein leise" }, essen ? h("span", { "data-k": "post-essen-" + p.id }, "Mahlzeit · ") : null, feedZeit(p.t || 0))),
       mein ? h("button", { type: "button", class: "symbol-knopf leise", "data-k": "post-menue-" + p.id, "aria-label": "Mehr zum Post",
         onclick: () => { S.dialog = { art: "aktion", aktionen: [["Löschen", () => { S.dialog = { art: "aktion", titel: "Post löschen? Er verschwindet auch bei deinen Freunden.", aktionen: [["Löschen", () => feedLoeschen(p.id), "post-loeschen-ja", true]] }; render(); }, "post-loeschen-" + p.id, true]] }; render(); } }, ic("punkte")) : null),
-    bild ? h("div", { class: "post-bild-rahmen", "data-doppel": "", ondoppel: (e) => { if (!mein && S.nutzer && !(p.likes || []).includes(S.nutzer.uid)) feedStark(p); herzZeigen(e.currentTarget); } },
-      postBild(p.id, bild, (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem")))
+    bild ? postBild(p.id, bild, (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem"))
       : h("div", { class: "post-tafel" }, h("span", { class: "klein leise" }, essen ? "Mahlzeit" : "Training"), h("strong", { class: "post-tafel-titel", translate: "no" }, p.titel || "Training"),
         werte.length ? h("div", { class: "post-tafel-werte" }, werte.map(([z, w]) => h("span", null, h("strong", { class: "zahl" }, z), h("span", { class: "klein leise" }, w)))) : null),
     h("div", { class: "post-aktionen" },
@@ -224,7 +224,12 @@ function postenAuswahl() {
     ["Essen", () => { S.dialog = { art: "essen", zeit: jetzt(), posten: true }; render(); }, "plus-essen"]].filter(Boolean) };
   render();
 }
-function herzZeigen(el) { if (!el || !document.documentElement.classList.contains("bewegt")) return; const x = h("span", { class: "herz-gross", "aria-hidden": "true" }, ic("flamme")); el.append(x); setTimeout(() => x.remove(), 800); if (navigator.vibrate) navigator.vibrate(10); }
+function postDoppel(id, img) {
+  const p = ((S.feed || {}).posts || []).find((x) => x.id === id); if (!p) return;
+  if (S.nutzer && p.uid !== S.nutzer.uid && !(p.likes || []).includes(S.nutzer.uid)) feedStark(p);
+  const post = document.querySelector('[data-k="post-' + id + '"]'), bild = post && post.querySelector("img.post-bild"); if (!bild || !document.documentElement.classList.contains("bewegt")) return;
+  const x = h("span", { class: "herz-gross", "aria-hidden": "true", style: "top:" + (bild.offsetTop + bild.offsetHeight / 2) + "px" }, ic("flamme")); post.append(x); setTimeout(() => x.remove(), 800); if (navigator.vibrate) navigator.vibrate(10);
+}
 function freundeKopf(teil) {
   const posten = postenAuswahl;
   let leiste = null;

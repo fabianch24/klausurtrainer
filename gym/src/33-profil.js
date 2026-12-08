@@ -76,24 +76,24 @@ function viewProfil() {
   if (S.nutzer) S.aktualisieren = () => Promise.all([feedLaden(false, true), freundeLaden()]);
   const meine = ich ? ((S.feed || {}).posts || []).filter((p) => p.uid === ich.uid) : [];
   const freunde = ((S.freunde || {}).liste || []);
-  const zeile = (icon, text, k, fn, rechts) => h("button", { type: "button", class: "menue-zeile", "data-k": k, onclick: fn }, ic(icon), h("span", { class: "dehn" }, text), rechts ? h("span", { class: "leise klein" }, rechts) : null, ic("rechts"));
   return [h("header", { class: "kopf profil-kopf" },
       h("div", { class: "zeile" }, h("h1", { class: "dehn titel-klein", translate: "no" }, ich ? meinName() : "Profil"),
-        h("button", { type: "button", class: "symbol-knopf", "data-k": "profil-einstellungen", "aria-label": "Einstellungen", title: "Einstellungen", onclick: () => zeige("mehr") }, ic("zahnrad"))),
+        h("button", { type: "button", class: "symbol-knopf", "data-k": "profil-menue", "aria-label": "Menü", title: "Menü", onclick: profilMenue }, ic("menue"))),
       h("div", { class: "profil-oben" },
-        h("button", { type: "button", class: "profil-bild-knopf", "data-k": "profil-bild-oben", "aria-label": "Profil bearbeiten", onclick: () => { S.dialog = { art: "profil" }; render(); } }, avatarVon(meinName(), "gross", ich && ich.uid)),
+        h("button", { type: "button", class: "profil-bild-knopf", "data-k": "profil-bild-oben", "aria-label": "Profil bearbeiten", onclick: () => { S.dialog = { art: "profil" }; render(); } }, ich ? avatarVon(meinName(), "gross", ich.uid) : h("span", { class: "avatar gross", "aria-hidden": "true" }, ic("person"))),
         profilZahlen([[alle.length, alle.length === 1 ? "Training" : "Trainings", "profil-trainings", () => zeige("fortschritt")], [st.serie || 0, (st.serie || 0) === 1 ? "Woche in Folge" : "Wochen in Folge", "profil-serie"],
           [freunde.length, freunde.length === 1 ? "Freund" : "Freunde", "profil-freunde", ich ? () => zeige("feed") : null]])),
       h("p", { class: "klein leise", "data-k": "profil-woche" }, st.woche ? "Diese Woche " + st.woche + (st.woche === 1 ? " Training" : " Trainings") + ", " + (st.saetze || 0) + ((st.saetze || 0) === 1 ? " Satz" : " Sätze") : "Diese Woche noch kein Training"),
       ich ? h("div", { class: "zeile" }, knopf("Profil bearbeiten", () => { S.dialog = { art: "profil" }; render(); }, "profil-bearbeiten", "klein zweit dehn"), knopf("Freund einladen", einladen, "profil-einladen", "klein zweit dehn"))
         : h("div", { class: "stapel eng" }, h("p", { class: "klein leise" }, "Melde dich an, dann sind deine Trainings auf allen Geräten gesichert und du kannst mit Freunden posten."), knopf("Mit Google anmelden", anmelden, "anmelden", "haupt"),
           S.fehler ? h("p", { class: "fehler klein" }, S.fehler) : null)),
-    ich ? h("section", { class: "stapel eng" }, h("h2", { class: "abschnitt" }, "Beiträge"), postRaster(meine, "Noch keine Posts. Teile dein nächstes Training im Feed.")) : null,
-    h("nav", { class: "menue", "aria-label": "Mehr" },
-      zeile("buch", "Studien", "profil-studien", () => zeige("studien")),
-      aktiverPlan() ? zeile("kalender", "Mein Plan", "profil-plan", () => zeige("meinplan")) : zeile("kalender", "Plan erstellen", "profil-plan", () => zeige("plan")),
-      zeile("kamera", "Essen", "profil-essen", () => zeige("essen")),
-      zeile("zahnrad", "Einstellungen", "profil-einstellungen-zeile", () => zeige("mehr"), S.nutzer ? { ok: "Gesichert", laeuft: "Gleicht ab …", fehler: "Offline" }[S.sync] || "" : ""))];
+    ich ? h("section", { class: "stapel eng" }, h("h2", { class: "abschnitt" }, "Beiträge"), postRaster(meine, "Noch keine Posts. Teile dein nächstes Training im Feed.")) : null];
+}
+// Menü oben rechts wie bei Instagram (Fabian: „das unter den Beiträgen mag ich nicht“): Studien, Plan, Essen, Einstellungen
+function profilMenue() {
+  const geh = (a) => () => { S.dialog = null; zeige(a); };
+  S.dialog = { art: "aktion", aktionen: [["Studien", geh("studien"), "profil-studien"], [aktiverPlan() ? "Mein Plan" : "Plan erstellen", geh(aktiverPlan() ? "meinplan" : "plan"), "profil-plan"],
+    ["Essen", geh("essen"), "profil-essen"], ["Einstellungen" + (S.nutzer && S.sync === "fehler" ? " (offline)" : ""), geh("mehr"), "profil-einstellungen"]] }; render();
 }
 // Profil eines Freundes (ersetzt die Karten aus „Aktivität“): wenig Text, Zahlen, Rekorde, gemeinsame Trainings, Posts
 function viewFreundProfil() {
@@ -122,5 +122,6 @@ function aktionDialog(D, zu) {
 Object.assign(ICONS, {
   person: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c.8-3.6 3.8-5.5 7.5-5.5s6.7 1.9 7.5 5.5",
   zahnrad: "M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zM19.4 13.5l1.6 1.2-1.8 3.1-1.9-.7a7 7 0 0 1-1.7 1l-.3 2h-3.6l-.3-2a7 7 0 0 1-1.7-1l-1.9.7-1.8-3.1 1.6-1.2a7 7 0 0 1 0-3l-1.6-1.2 1.8-3.1 1.9.7a7 7 0 0 1 1.7-1l.3-2h3.6l.3 2a7 7 0 0 1 1.7 1l1.9-.7 1.8 3.1-1.6 1.2a7 7 0 0 1 0 3z",
+  menue: "M4 7h16M4 12h16M4 17h16",
   kalender: "M5 6.5A1.5 1.5 0 0 1 6.5 5h11A1.5 1.5 0 0 1 19 6.5v12a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18.5v-12zM5 10h14M9 3.5v3M15 3.5v3",
 });
