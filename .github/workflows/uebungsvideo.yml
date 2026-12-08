@@ -30,10 +30,11 @@ jobs:
           test -n "$GEMINI_API_KEY" || { echo "FEHLER: Geheimnis GEMINI_API_KEY fehlt"; exit 1; }
           B=https://raw.githubusercontent.com/RepDB/exercise-dataset/f12da458a90f353a86c953f204304d5a8bd98275/images/flat
           mkdir -p /tmp/v; cd /tmp/v
+          IM=$(command -v magick || command -v convert || { sudo apt-get install -y imagemagick >/dev/null && command -v convert; })
           for n in start peak; do
             curl -sfL -o $n.webp "$B/$ID-$n.webp"
-            BG=$(convert $n.webp -format '%[pixel:p{2,2}]' info:)
-            convert $n.webp -resize 720x720 -background "$BG" -gravity center -extent 1280x720 -quality 95 $n.png
+            BG=$($IM $n.webp -format '%[pixel:p{2,2}]' info:)
+            $IM $n.webp -resize 720x720 -background "$BG" -gravity center -extent 1280x720 -quality 95 $n.png
           done
           ls -la
       - name: Veo aufrufen (ein Versuch)
