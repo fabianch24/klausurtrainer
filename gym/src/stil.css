@@ -249,6 +249,7 @@ input, select, textarea { font-size: max(16px, 1em); }
 .ue-zeile.an .auswahl { background: var(--gruen); border-color: var(--gruen); color: var(--auf-gruen); }
 .clip { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #DBF1FD; aspect-ratio: 4 / 3; box-shadow: var(--schatten); }
 .clip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.clip.bank { background: #F6F3EC; } .clip.bank .bank-svg { display: block; width: 100%; height: 100%; }
 /* ab 3.20 (Fabian: „Animationen smoother, nicht nur Start und Endposition“): Die Bildquelle hat nur Start und Ende. Statt kurz umzuschalten
    gleitet das Bild jetzt langsam und weich hinüber und zurück (wie eine Wiederholung: hoch, kurz halten, runter). Mit dem Regler geht man die Bewegung selbst durch. */
 .clip img:nth-of-type(2) { animation: wechsel 4.4s cubic-bezier(.45, 0, .55, 1) infinite; }

@@ -660,6 +660,11 @@ function studienFrageTeil() {
 }
 // Übungsbild mit weichem Übergang zwischen Start und Ende, ab 3.20 mit Regler zum selbst Durchgehen
 function clipTeil(u) {
+  if (u.id === "bankdruecken" && typeof bankClip === "function") { // gezeichnete Animation (39-bank.js), Probe ab 3.26
+    const b = bankClip(u.name), r = h("input", { type: "range", min: 0, max: 100, value: 0, "data-k": "clip-regler", "aria-label": "Bewegung von oben bis unten", oninput: (e) => b.setHand(e.target.value / 100) });
+    return h("div", null, b, h("div", { class: "clip-regler" }, h("span", null, "Oben"), r, h("span", null, "Unten"),
+      h("button", { type: "button", class: "text-knopf klein", "data-k": "clip-abspielen", onclick: () => { b.setHand(null); r.value = 0; } }, "Abspielen")));
+  }
   const zwei = BILDER[u.id] !== 1, fig = h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), zwei ? h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }) : null,
     h("figcaption", { class: "klein" }, zwei ? "Start und Ende der Bewegung" : "So sieht die Übung aus"));
   if (!zwei) return fig;
