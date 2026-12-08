@@ -596,3 +596,63 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .stern:active { transform: scale(.88); }
 .kopf .sterne { justify-content: flex-start; margin: 2px 0 4px -6px; }
 .sterne-klein { color: #F5A524; font-size: 14px; letter-spacing: 1px; white-space: nowrap; }
+
+/* ---------- ab 3.24: ruhigeres, hochwertigeres Design (Fabian 08.12.2026: „es soll professioneller aussehen“, Entwurf in Figma „Kraftbuch – Designvorschlag“)
+   Warmes Papier statt Farbschleier, keine Verläufe, Karten nur mit feiner Linie, eine klare Hauptaktion, Vorlagen als helle Karten mit Farbstreifen
+   (Hantelscheiben-Farben aus dem App-Symbol), Reiterleiste fest am unteren Rand, KI-Punkt kleiner und dunkel. Die gewählte Farbe färbt weiter Knöpfe,
+   Reiter, Links, Streifen und leicht den Hintergrund. */
+:root {
+  --papier: #F5F4F0; --blatt: #FFFFFF; --blatt-2: #EEEDE8; --tinte: #121418; --tinte-2: #3F434B; --leise: #63676F; --linie: #E3E1DA; --linie-2: #D3D0C7;
+  --blau: #2F6BEA; --blau-tief: #2457C4; --blau-hell: #E7EEFD;
+  --k1: #2F6BEA; --k2: #D9483B; --k3: #C99400; --k4: #2E8B57; --k5: #C25400; --k6: #5856D6;
+  --glas: var(--blatt); --glas-rand: var(--linie); --glanz: transparent; --tab-pille: transparent; --schatten: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-modus="hell"]) { --papier: #0F1114; --blatt: #181B20; --blatt-2: #22262D; --tinte: #F1EFEA; --tinte-2: #C9C6BF; --leise: #9A9890; --linie: #2A2E36; --linie-2: #3A3F48;
+    --blau: #5B8DF5; --blau-tief: #7EA5F8; --blau-hell: #1C2840; --auf-blau: #0B0D10; --k1: #5B8DF5; --k2: #FF6B5E; --k3: #F2C230; --k4: #3DDC74; --k5: #FF9F43; --k6: #8E8BFF;
+    --glas: var(--blatt); --glas-rand: var(--linie); --glanz: transparent; --schatten: none; }
+  :root[data-farbe]:not([data-modus="hell"]) { --papier: color-mix(in srgb, var(--blau) 4%, #0F1114); --blatt: color-mix(in srgb, var(--blau) 3%, #181B20); --blatt-2: color-mix(in srgb, var(--blau) 5%, #22262D); }
+}
+:root[data-modus="dunkel"] { --papier: #0F1114; --blatt: #181B20; --blatt-2: #22262D; --tinte: #F1EFEA; --tinte-2: #C9C6BF; --leise: #9A9890; --linie: #2A2E36; --linie-2: #3A3F48;
+  --blau: #5B8DF5; --blau-tief: #7EA5F8; --blau-hell: #1C2840; --auf-blau: #0B0D10; --k1: #5B8DF5; --k2: #FF6B5E; --k3: #F2C230; --k4: #3DDC74; --k5: #FF9F43; --k6: #8E8BFF;
+  --glas: var(--blatt); --glas-rand: var(--linie); --glanz: transparent; --schatten: none; }
+:root[data-farbe] { --papier: color-mix(in srgb, var(--blau) 3%, #F5F4F0); --blatt-2: color-mix(in srgb, var(--blau) 4%, #EEEDE8); }
+:root[data-farbe][data-modus="dunkel"] { --papier: color-mix(in srgb, var(--blau) 4%, #0F1114); --blatt: color-mix(in srgb, var(--blau) 3%, #181B20); --blatt-2: color-mix(in srgb, var(--blau) 5%, #22262D); }
+:root[data-farbe="blau"] { --blau: #2F6BEA; }
+#himmel { display: none; }
+h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.02em; font-weight: 700; }
+h2 { font-weight: 650; letter-spacing: -.01em; }
+h3 { font-weight: 650; }
+.gross-titel { font-size: 20px; letter-spacing: -.01em; line-height: 1.25; }
+.seite { gap: 16px; }
+/* Karten und Knöpfe: flach, feine Linie, einheitliche Ecken (Karten 16, Knöpfe 12, kleine Knöpfe 10) */
+.karte { background: var(--blatt); border: 1px solid var(--linie); border-radius: 16px; padding: 16px; box-shadow: none; }
+.kennzahl { background: var(--blatt); border-radius: 16px; box-shadow: inset 0 0 0 1px var(--linie); }
+.knopf { min-height: 48px; border-radius: 12px; background: var(--blatt); box-shadow: inset 0 0 0 1px var(--linie); }
+.knopf.klein { border-radius: 10px; }
+.knopf.haupt { box-shadow: none; }
+.knopf.weiss { background: var(--blau-hell); color: var(--blau); box-shadow: none; }
+.chips button { background: var(--blatt); border-color: var(--linie); }
+.segment { background: var(--blatt-2); box-shadow: none; }
+.segment button[aria-pressed="true"] { box-shadow: 0 1px 2px rgba(0, 0, 0, .1); }
+/* Kacheln (Vorlagen, Plan, Mobility): helle Karte mit Farbstreifen statt Verlauf */
+.kachel { background: var(--blatt); color: var(--tinte); border: 1px solid var(--linie); border-radius: 16px; padding: 16px 16px 16px 30px; box-shadow: none; }
+.kachel::after { inset: 16px auto 16px 14px; width: 5px; border-radius: 3px; background: var(--f); }
+.kachel .leise { color: var(--leise); }
+.kachel .text-knopf.hell { color: var(--blau); }
+.kachel.held { padding: 18px 18px 18px 32px; }
+.kachel.held[data-k="naechstes"] .knopf.weiss { background: var(--blau); color: var(--auf-blau); }
+/* Unten: Reiterleiste fest am Rand über die ganze Breite, laufendes Training und Pause schweben darüber */
+.unten { padding-bottom: 0; }
+.unten > .laeuft, .unten > .timer { margin-bottom: 2px; }
+.laeuft { border-radius: 14px; box-shadow: none; }
+.timer { border-radius: 14px; background: var(--tinte); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
+.tabs { width: calc(100% + var(--rand) + var(--rand-r)); margin: 0 calc(-1 * var(--rand-r)) 0 calc(-1 * var(--rand)); border-radius: 0; border: 0; border-top: 1px solid var(--linie);
+  background: var(--blatt); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none;
+  padding: 6px max(6px, calc((100% - 560px) / 2)) max(8px, env(safe-area-inset-bottom, 0px)); }
+.tabs button { font-size: 11px; font-weight: 550; gap: 3px; }
+.tabs button[aria-current="page"] { background: none; color: var(--blau); font-weight: 650; }
+.tabs button .ic { width: 24px; height: 24px; stroke-width: 1.8; }
+.ki-punkt { width: 48px; height: 48px; border: 0; background: var(--tinte); color: var(--blau); bottom: calc(100% + 12px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .2); }
+.ki-punkt .ic { width: 22px; height: 22px; stroke-width: 1.8; }

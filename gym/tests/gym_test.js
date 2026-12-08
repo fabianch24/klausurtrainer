@@ -400,6 +400,17 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$(k('post-' + pid))) && !fehler.length, 'Eigenen Post löschen (zweimal tippen), keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
+  // Ab 3.24: ruhigeres Design (Fabian 08.12.2026: „es soll professioneller aussehen“): kein Farbschleier, Reiterleiste am unteren Rand über die
+  // ganze Breite, ohne Plan ist „Leeres Training starten“ die Hauptaktion vor der Plan-Karte, KI-Punkt überdeckt die Reiter nicht
+  for (const [breite, schema] of [[390, 'light'], [360, 'dark']]) {
+    const { ctx, p, fehler } = await neueSeite(b, breite, schema);
+    const d = await p.evaluate(() => { const r = (s) => document.querySelector(s).getBoundingClientRect(), t = r('.tabs'), ki = r('.ki-punkt'), leer = document.querySelector('[data-k="start-leer"]'), plan = document.querySelector('[data-k="plan-cta"]');
+      return { himmel: getComputedStyle(document.getElementById('himmel')).display, links: t.left, rechts: innerWidth - t.right, unten: innerHeight - t.bottom, kiUeber: ki.bottom <= t.top,
+        haupt: leer.classList.contains('haupt'), vorPlan: !!plan && !!(leer.compareDocumentPosition(plan) & Node.DOCUMENT_POSITION_FOLLOWING) }; });
+    ok(d.himmel === 'none' && Math.abs(d.links) < 1 && Math.abs(d.rechts) < 1 && Math.abs(d.unten) < 1 && d.kiUeber && d.haupt && d.vorPlan && !fehler.length,
+      'Design 3.24 (' + breite + ', ' + schema + '): Reiter unten über die ganze Breite, KI-Punkt darüber, leeres Training als Hauptaktion vor dem Plan ' + JSON.stringify(d) + (fehler.length ? ' ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   // Ab 3.23: Essen mit Foto (Fabian: „Essen tracken und fotografieren, gerne das Foto vom Essen in den Feed stellen“), Makros noch nicht
   for (const [breite, schema] of [[390, 'light'], [360, 'dark']]) {
     const { ctx, p, fehler } = await neueSeite(b, breite, schema);
@@ -611,7 +622,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = null; K.S.dialog = null; K.render(); });
     await p.click(k('tab-mehr')); await p.click(k('farbe-pink')); await p.click(k('modus-dunkel'));
     const aussehen = await p.evaluate(() => [document.documentElement.dataset.farbe, document.documentElement.dataset.modus, getComputedStyle(document.documentElement).getPropertyValue('--papier').trim()]);
-    ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /070B1C/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
+    ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /0F1114/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
     await p.click(k('farbe-blau')); await p.click(k('modus-auto'));
     ok(await p.evaluate(() => !document.documentElement.dataset.farbe && !document.documentElement.dataset.modus), 'Farbe und Erscheinungsbild zurück auf Standard');
     const leise = await p.evaluate(async () => { const K = window.__kb, i = document.createElement('input'); document.querySelector('#app main, #app').appendChild(i); i.focus(); K.renderLeise(); const blieb = document.activeElement === i && i.isConnected; i.blur(); await new Promise((r) => setTimeout(r, 30)); return [blieb, !i.isConnected]; });
