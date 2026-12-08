@@ -997,7 +997,7 @@ function docxXml_(blob) {
   for (var i = 0; i < teile.length; i++) if (teile[i].getName() === 'word/document.xml') return { teile: teile, i: i, xml: teile[i].getDataAsString('UTF-8') };
   throw new Error('kein word/document.xml');
 }
-/* --- Word-Absätze als reiner Text (ohne Google-Dienste, damit testbar: tests/claude_ablage_test.mjs) --- */
+/* --- Word-Absätze als reiner Text (ohne Google-Dienste, damit testbar: tests/abruf_test.mjs) --- */
 var DOCX_P = /<w:p\b[^>]*\/>|<w:p\b[^>]*>[\s\S]*?<\/w:p>/g;
 function xmlText_(s) { return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&'); }
 function xmlEsc_(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
