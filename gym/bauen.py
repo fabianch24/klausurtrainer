@@ -141,6 +141,10 @@ def main():
     html = rumpf.replace("/*STIL*/", stil).replace("/*APP*/", app)
     assert "/*APP*/" not in html and "/*STIL*/" not in html and html.count("const BILDER = {};") == 1
     html = html.replace("const BILDER = {};", "const BILDER = " + json.dumps(repdb(), separators=(",", ":")) + ";")
+    media = os.path.join(HIER, "media")
+    videos = sorted(f[:-4] for f in os.listdir(media) if f.endswith(".mp4")) if os.path.isdir(media) else []
+    assert html.count("const VIDEOS = [];") == 1
+    html = html.replace("const VIDEOS = [];", "const VIDEOS = " + json.dumps(videos) + ";")
     # Englische Oberfläche (ab 3.4): Wörterbuch aus gym/src/i18n_en.json (KI, werkzeug/uebersetzen.mjs) und gym/src/i18n_fix.json (Korrekturen von Hand)
     woerter = {}
     for name in ("i18n_en.json", "i18n_fix.json"):

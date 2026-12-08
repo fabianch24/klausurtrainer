@@ -719,9 +719,10 @@ function studienFrageTeil() {
         h("button", { type: "submit", class: "ki-senden" + (S.kiFrageLaeuft ? " laedt" : ""), "data-k": "studien-fragen", "aria-label": "Senden", disabled: !!S.kiFrageLaeuft }, ic("senden"))));
 }
 // Übungsbild mit weichem Übergang zwischen Start und Ende, ab 3.20 mit Regler zum selbst Durchgehen
+const VIDEOS = []; // wird beim Bauen mit den Dateien aus gym/media gefüllt (bauen.py)
 function clipTeil(u) {
-  if (u.id === "bankdruecken") { // echtes Video (Gemini, Schleife aus Absenken und Hochdrücken), ab 3.26
-    const v = h("video", { src: "media/bankdruecken.mp4", muted: true, loop: true, playsinline: true, preload: "auto", "aria-label": u.name + ", Bewegung als Video" });
+  if (VIDEOS.includes(u.id)) { // echtes Video (Gemini, Schleife), ab 3.27 für jede Übung mit Datei gym/media/<Kennung>.mp4
+    const v = h("video", { src: "media/" + u.id + ".mp4", muted: true, loop: true, playsinline: true, preload: "auto", "aria-label": u.name + ", Bewegung als Video" });
     v.muted = true; v.setAttribute("playsinline", ""); if (!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) { v.autoplay = true; v.addEventListener("canplay", () => v.play().catch(() => {}), { once: true }); }
     return h("figure", { class: "clip video", "data-k": "clip", onclick: () => { v.paused ? v.play().catch(() => {}) : v.pause(); } }, v, h("figcaption", { class: "klein" }, "Tippen zum Anhalten"));
   }
