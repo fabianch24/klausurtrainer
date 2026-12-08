@@ -720,6 +720,11 @@ function studienFrageTeil() {
 }
 // Übungsbild mit weichem Übergang zwischen Start und Ende, ab 3.20 mit Regler zum selbst Durchgehen
 function clipTeil(u) {
+  if (u.id === "bankdruecken") { // echtes Video (Gemini, Schleife aus Absenken und Hochdrücken), ab 3.26
+    const v = h("video", { src: "media/bankdruecken.mp4", muted: true, loop: true, playsinline: true, preload: "auto", "aria-label": u.name + ", Bewegung als Video" });
+    v.muted = true; v.setAttribute("playsinline", ""); if (!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) { v.autoplay = true; v.addEventListener("canplay", () => v.play().catch(() => {}), { once: true }); }
+    return h("figure", { class: "clip video", "data-k": "clip", onclick: () => { v.paused ? v.play().catch(() => {}) : v.pause(); } }, v, h("figcaption", { class: "klein" }, "Tippen zum Anhalten"));
+  }
   const zwei = BILDER[u.id] !== 1, fig = h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), zwei ? h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }) : null,
     h("figcaption", { class: "klein" }, zwei ? "Start und Ende der Bewegung" : "So sieht die Übung aus"));
   if (!zwei) return fig;

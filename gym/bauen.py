@@ -159,6 +159,8 @@ def main():
             s = s.replace(cdn, 'from"./firebase-app.js"')
         open(os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f), "w", encoding="utf-8").write(s)
     shutil.copy(os.path.join(WURZEL, "src", "cloud.json"), os.path.join(ZIEL, "cloud.json"))
+    # Übungsvideos (ab 3.26): gym/media/*.mp4 liegen öffentlich unter media/
+    if os.path.isdir(os.path.join(HIER, "media")): shutil.copytree(os.path.join(HIER, "media"), os.path.join(ZIEL, "media"))
     # Studien: nur die Felder, die die App zeigt (ohne Arbeitslisten der Automatik)
     quellen = json.load(open(os.path.join(HIER, "studien", "quellen.json"), encoding="utf-8"))
     datei = os.path.join(HIER, "studien", "studien.json")
@@ -189,7 +191,7 @@ self.addEventListener("activate", (e) => {{
 const holen = (req, c) => fetch(req).then((r) => {{ if (r.ok) c.put(req, r.clone()); return r; }});
 self.addEventListener("fetch", (e) => {{
   const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== location.origin) return;
+  if (e.request.method !== "GET" || u.origin !== location.origin || /\\.mp4$/.test(u.pathname)) return; // Videos (Bereichsanfragen) lädt der Browser selbst
   if (/\\.(webp|png)$/.test(u.pathname) || u.pathname.includes("/anleitung/")) {{ // Bilder und Anleitungen: aus dem Speicher, sonst laden und merken
     e.respondWith(caches.match(e.request).then((r) => r || caches.open(DAUER).then((c) => holen(e.request, c)))); return; }}
   if (u.pathname.includes("/firebase/")) {{ e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request))); return; }}
