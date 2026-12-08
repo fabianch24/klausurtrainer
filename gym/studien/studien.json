@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T09:18:18.471Z",
+ "stand": "2026-12-08T11:33:54.923Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -1128,7 +1128,13 @@
    "aufgenommen": "2026-12-08",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Electric muscle stimulation during strength training leads to more muscle strength and muscle growth than strength training alone.",
+    "ergebnis": "The difference between conventional strength training and strength training combined with neuromuscular electrical stimulation (NMES) was investigated. 13 studies were evaluated for the analysis. Compared to pure strength training, the combined training led to slightly greater gains in muscle strength and muscle growth.",
+    "praxis": "If you use electric muscle stimulation in addition to normal strength training, you can build a little more strength and muscle mass.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "39484808",
