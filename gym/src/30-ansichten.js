@@ -5,7 +5,7 @@ const leer = (text) => h("p", { class: "leer" }, text);
 const GRUPPE_KLASSE = { Brust: "g-rot", "Rücken": "g-blau", Beine: "g-gelb", Schultern: "g-gruen", Arme: "g-lila", Bauch: "g-grau" };
 const chip = (gruppe) => h("span", { class: "chip " + (GRUPPE_KLASSE[gruppe] || "g-grau") }, gruppe || "Eigene");
 // Nach dem Neuladen auf derselben Seite bleiben (ab 2.2, Fabian): Ansicht in der Adresse (#…), Angaben dazu in sessionStorage
-const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan", "feed"];
+const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan", "feed", "essen"];
 function merkeAnsicht() { try { sessionStorage.setItem("kb-ansicht", JSON.stringify({ a: S.ansicht, p: S.para || {} })); history.replaceState(null, "", "#" + S.ansicht); } catch (e) {} }
 function ansichtWiederherstellen() {
   try {
@@ -16,7 +16,7 @@ function ansichtWiederherstellen() {
 // Zurück wie in einer App (ab 3.17, Fabian: „Nach rechts wischen geht zurück“ und „bei den Übungen kommt man wieder ganz nach oben“): Detailseiten merken,
 // woher man kam (Ansicht, Suche, Scrollstelle, wie viele Listeneinträge geladen waren). Zurück (Knopf, Wischen vom linken Rand, Zurück im Browser) stellt das wieder her.
 // Im Browser bekommt jede Detailseite einen Eintrag im Verlauf, damit das Wischen von Safari dasselbe tut.
-const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan"]);
+const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan", "essen"]);
 S.stapel = [];
 function zeige(ansicht, para, o) {
   o = o || {};
@@ -100,9 +100,9 @@ function render() {
   S.frischJetzt = S.frisch; S.frisch = null; // gerade abgehakter Satz leuchtet nur in diesem Durchgang auf (ab 3.6)
   if (S.ansicht === "fortschritt" && S.para.teil === "freunde") { S.ansicht = "feed"; } // ab 3.19 gehören Freunde zum Feed
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
-    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : S.aktiv ? viewAktiv() : viewStart();
+    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : a === "essen" ? viewEssen() : S.aktiv ? viewAktiv() : viewStart();
   const tabs = [["training", "Training", "hantel"], ["fortschritt", "Fortschritt", "kurve"], ["feed", "Freunde", "leute"], ["uebungen", "Übungen", "liste"], ["studien", "Studien", "buch"], ["mehr", "Mehr", "punkte"]];
-  const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training" }[a] || a;
+  const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training", essen: "training" }[a] || a;
   // Bewegung (ab 3.6): Auftritte nur beim Wechsel, nicht bei jedem Neuzeichnen (render baut alles neu)
   const rein = S.neuAnsicht, dialogNeu = !!S.dialog && S.dialog !== S.dialogVorher, timerNeu = !!S.timer && S.timer !== S.timerVorher, hinweisNeu = !!S.hinweis && S.hinweis !== S.hinweisVorher;
   S.neuAnsicht = false; S.dialogVorher = S.dialog; S.timerVorher = S.timer; S.hinweisVorher = S.hinweis;
@@ -145,6 +145,7 @@ function viewStart() {
         h("p", { class: "leise" }, "Fünf kurze Fragen, dann stellt das Kraftbuch dir Trainingstage mit Übungen, Sätzen und Wiederholungsbereichen zusammen."),
         h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-erstellen", "weiss"))),
     knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit"),
+    essenTeil(),
     h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), knopf("Neue Vorlage", () => neueVorlage(), "vorlage-neu", "klein zweit")),
     vorlagen.length ? h("div", { class: "raster" }, vorlagen.map(vorlageKachel)) : leer("Noch keine Vorlagen. Erstell einen Plan, leg eine Vorlage an oder speichere ein Training als Vorlage."),
     mobilityTeil(),
@@ -564,7 +565,7 @@ function sicherungSpeichern() {
 function sicherungLaden(datei) {
   if (!datei) return;
   datei.text().then((t) => { const d = JSON.parse(t); if (!d || !d.trainings) throw new Error();
-    S.db.trainings = mische(S.db.trainings, d.trainings); S.db.vorlagen = mische(S.db.vorlagen, d.vorlagen || {}); S.db.uebungen = mische(S.db.uebungen, d.uebungen || {});
+    S.db.trainings = mische(S.db.trainings, d.trainings); if (d.essen) { S.db.essen = mische(S.db.essen || {}, d.essen); S.offen.add("essen"); } S.db.vorlagen = mische(S.db.vorlagen, d.vorlagen || {}); S.db.uebungen = mische(S.db.uebungen, d.uebungen || {});
     for (const tr of Object.values(d.trainings)) if (tr && tr.start) S.offen.add("t-" + monatVon(tr.start));
     sichern(); S.hinweis = "Sicherung geladen."; render(); }).catch(() => { S.hinweis = "Diese Datei ist keine Kraftbuch-Sicherung."; render(); });
 }
@@ -759,6 +760,8 @@ function dialog() {
       knopf(n ? "Übernehmen (" + n + ")" : "Nichts ausgewählt", () => { aenderungenUebernehmen(); S.dialog = D.zurueck || null; render(); }, "pa-ja", "haupt breit" + (n ? "" : " aus")),
       knopf("Nicht übernehmen", () => { S.planAend = null; S.dialog = D.zurueck || null; render(); }, "pa-nein", "zweit breit")];
     if (!n) inhalt[inhalt.length - 2].disabled = true;
+  } else if (D.art === "essen") {
+    inhalt = essenDialog(D, zu);
   } else if (D.art === "posten") {
     inhalt = postenDialog(D, zu); if (!inhalt) { S.dialog = null; return null; }
   } else if (D.art === "uemenue") {

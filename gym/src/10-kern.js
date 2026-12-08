@@ -125,7 +125,7 @@ const S = { db: null, aktiv: null, ansicht: "training", para: {}, timer: null, n
 function leereDb() {
   const vorlagen = {};
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
-  return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, plan: null, einst: { ...EINST_START, t: 0 } };
+  return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, essen: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
 const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name, vn: e.vne || e.vn, vt: e.vte || e.vt } : e); // Übungsname in der gewählten Sprache (ab 3.4)
 const uebung = (id) => lokal(UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" });
@@ -238,7 +238,7 @@ function fbLaden() {
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); S.feed = S.freunde = null; S.mt = {}; } render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", !!u); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });
@@ -291,6 +291,10 @@ async function abgleich() {
       if (JSON.stringify(Object.values(rt)) !== vorher || Object.values(S.db.trainings).some((x) => monatVon(x.start) === m && !rt[x.id])) S.offen.add("t-" + m);
     }
     S.mt = { uid, m: bekannt, voll: voll ? jetzt() : S.mt.voll }; ls.set("kb-mt", S.mt);
+    // Essen (ab 3.23): Einträge ohne Fotos in gym-essen, Fotos einzeln in gym-foto-<id> (lädt erst beim Anzeigen)
+    const es = await FB.fs.getDoc(dok("essen")), re = es.exists() ? es.data().essen || {} : {};
+    S.db.essen = mische(S.db.essen || {}, re); if (JSON.stringify(re) !== JSON.stringify(S.db.essen)) S.offen.add("essen");
+    for (const e of lebend(S.db.essen)) if (e.foto && !fotoOben(uid).has(e.id)) S.offen.add("foto-" + e.id); // z. B. ohne Anmeldung fotografiert
     S.offen.add("stamm"); ls.set("kb-db", S.db);
     await hochladen(true); S.sync = "ok"; gymVeroeffentlichen(); // Wochenstand für Freunde (ab 3.7)
   } catch (e) { S.sync = "fehler"; }
@@ -302,6 +306,9 @@ async function hochladen(imAbgleich) {
   const uid = S.nutzer.uid; if (S.mt.uid !== uid) S.mt = { uid, m: {} };
   try {
     for (const name of offen) {
+      if (name === "essen") { await FB.fs.setDoc(dok("essen"), sauber({ essen: S.db.essen || {}, t: jetzt() })); continue; }
+      if (name.startsWith("foto-")) { const id = name.slice(5), e = S.db.essen[id], b = await fotoIdb("get", id).catch(() => null); // nur Fotos von diesem Gerät
+        if (b && e && !e.weg) await FB.fs.setDoc(dok(name), { bild: b, t: jetzt() }); fotoObenMerken(uid, id); continue; }
       if (name === "stamm") { await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], mt: S.mt.m, t: jetzt() })); }
       else { const m = name.slice(2), t = jetzt(); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t })); S.mt.m[m] = t; }
     }

@@ -144,18 +144,19 @@ function feedZeit(t) {
 }
 function postKarte(p) {
   const mein = S.nutzer && p.uid === S.nutzer.uid, likes = p.likes || [], an = S.nutzer && likes.includes(S.nutzer.uid);
-  const bild = typeof p.bild === "string" && p.bild.startsWith("data:image/") ? p.bild : null;
+  const bild = typeof p.bild === "string" && p.bild.startsWith("data:image/") ? p.bild : null, essen = String(p.tr || "").startsWith("essen-"); // ab 3.23 auch Mahlzeiten
   return h("article", { class: "karte stapel post", "data-k": "post-" + p.id },
     h("div", { class: "zeile" }, h("span", { class: "avatar", "aria-hidden": "true" }, String(p.name || "?").slice(0, 1).toUpperCase()),
       h("div", { class: "dehn stapel eng" }, h("strong", null, p.name || "Jemand"), h("span", { class: "klein leise" }, feedZeit(p.t || 0))),
       mein ? h("button", { type: "button", class: "text-knopf klein" + (S.feedLoeschFrage === p.id ? " fehler" : ""), "data-k": "post-loeschen-" + p.id,
         onclick: () => { if (S.feedLoeschFrage === p.id) { S.feedLoeschFrage = null; feedLoeschen(p.id); } else { S.feedLoeschFrage = p.id; render(); } } }, S.feedLoeschFrage === p.id ? "Wirklich löschen?" : "Löschen") : null),
+    essen ? h("span", { class: "klein fett leise post-art", "data-k": "post-essen-" + p.id }, "Mahlzeit") : null,
     h("h3", { translate: "no" }, p.titel || "Training"),
     p.text ? h("p", { class: "post-text", translate: "no" }, p.text) : null,
     h("div", { class: "werte post-werte" }, p.dauer != null ? h("span", null, h("strong", { class: "zahl" }, dauerText(p.dauer * 60000)), " Dauer") : null,
       p.saetze != null ? h("span", null, h("strong", { class: "zahl" }, p.saetze), " Sätze") : null, p.kg ? h("span", null, h("strong", { class: "zahl" }, kgText(p.kg)), " kg bewegt") : null),
     (p.uebungen || []).length ? h("p", { class: "klein leise", translate: "no" }, p.uebungen.join(" · ")) : null,
-    bild ? h("img", { class: "post-bild", src: bild, alt: "Foto zum Training von " + (p.name || "jemandem"), loading: "lazy", decoding: "async" }) : null,
+    bild ? h("img", { class: "post-bild", src: bild, alt: (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem"), loading: "lazy", decoding: "async" }) : null,
     h("div", { class: "zeile" }, h("button", { type: "button", class: "text-knopf stark-knopf" + (an ? " an" : ""), "data-k": "stark-" + p.id, "aria-pressed": an ? "true" : "false", disabled: mein ? true : null, onclick: () => feedStark(p) },
       ic("flamme"), " Stark" + (likes.length ? " · " + likes.length : "")),
       h("button", { type: "button", class: "text-knopf", "data-k": "komm-auf-" + p.id, "aria-expanded": S.komm[p.id] && S.komm[p.id].offen ? "true" : "false",
@@ -168,7 +169,7 @@ function viewFeed() {
   const teil = S.para.teil === "freunde" ? "freunde" : "feed";
   const kopf = h("header", { class: "kopf" }, h("h1", null, "Freunde"),
     h("div", { class: "segment", role: "group", "aria-label": "Ansicht" }, [["feed", "Feed"], ["freunde", "Freunde"]].map(([k, t]) => h("button", { type: "button", "data-k": "fs-" + k, "aria-pressed": teil === k ? "true" : "false", onclick: () => zeige("feed", { teil: k }) }, t))),
-    teil === "feed" ? h("p", { class: "leise" }, "Workouts aus dem Kraftbuch, die neuesten zuerst.") : null);
+    teil === "feed" ? h("p", { class: "leise" }, "Workouts und Mahlzeiten von dir und deinen Freunden, die neuesten zuerst.") : null);
   if (teil === "freunde") return [kopf, ...viewFreunde()];
   if (!S.nutzer) return [kopf, h("section", { class: "karte stapel", "data-k": "feed-anmelden" }, h("h2", null, "Mitmachen"),
     h("p", { class: "leise" }, "Melde dich unter Mehr mit Google an. Dann siehst du die Workouts der anderen und kannst deine eigenen mit Foto posten."),
@@ -206,7 +207,7 @@ function postenDialog(D, zu) {
     D.bild ? null : knopf([ic("kamera"), D.bildLaedt ? "Foto wird vorbereitet …" : "Foto hinzufügen (freiwillig)"], () => datei.click(), "posten-foto", "zweit breit"),
     feld,
     D.fehler ? h("p", { class: "klein fehler", "data-k": "posten-fehler" }, D.fehler) : null,
-    h("p", { class: "klein leise" }, "Alle, die im Kraftbuch angemeldet sind, sehen deinen Vornamen, das Training und das Foto."),
+    h("p", { class: "klein leise" }, "Nur deine Freunde sehen deinen Vornamen, das Training und das Foto."),
     knopf(D.laeuft ? "Wird gepostet …" : "Posten", () => feedPosten(D), "posten-los", "haupt breit"),
     knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
 }

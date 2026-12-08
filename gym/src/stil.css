@@ -476,6 +476,14 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .stark-knopf.an { color: var(--orange, #f26b1d); }
 .stark-knopf:disabled { opacity: .7; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
+/* Essen (ab 3.23) */
+.essen-bild { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; background: var(--blatt-2); }
+.leer-bild { display: grid; place-items: center; }
+.essen-leiste { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.essen-leiste::-webkit-scrollbar { display: none; }
+.essen-mini { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: 0; padding: 0; color: var(--leise); font: inherit; }
+.essen-mini img, .essen-mini-leer { width: 64px; height: 64px; border-radius: 14px; object-fit: cover; background: var(--blatt-2); display: grid; place-items: center; }
+.post-art { text-transform: uppercase; letter-spacing: .04em; margin-bottom: -6px; }
 /* ab 3.16: Änderungen aus dem Training in den Plan übernehmen */
 .pa-zeile { width: 100%; }
 .pa-kopf { width: 100%; gap: 10px; }

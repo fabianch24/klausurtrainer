@@ -400,6 +400,82 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$(k('post-' + pid))) && !fehler.length, 'Eigenen Post löschen (zweimal tippen), keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
+  // Ab 3.23: Essen mit Foto (Fabian: „Essen tracken und fotografieren, gerne das Foto vom Essen in den Feed stellen“), Makros noch nicht
+  for (const [breite, schema] of [[390, 'light'], [360, 'dark']]) {
+    const { ctx, p, fehler } = await neueSeite(b, breite, schema);
+    await p.waitForSelector(k('essen-heute'));
+    ok(/Noch nichts eingetragen/.test(await p.textContent(k('essen-heute'))), breite + ' px: Karte „Essen heute“ auf der Trainingsseite');
+    await p.setInputFiles(k('essen-foto-datei'), path.join(WURZEL, 'icon-512.png')); await p.waitForSelector(k('essen-vorschau'));
+    ok(!(await p.$(k('essen-posten'))), 'Ohne Anmeldung kein Schalter „Auch im Feed posten“');
+    ok((await layout(p)).length === 0, breite + ' px: Blatt „Mahlzeit eintragen“ passt in die Breite ' + JSON.stringify(await layout(p)));
+    await p.click(k('essen-art-mittag')); await p.fill(k('essen-notiz'), 'Reis mit Hähnchen und Brokkoli'); await p.click(k('essen-speichern'));
+    await p.waitForSelector('[data-k^="essen-mini-"] img');
+    const e1 = await p.evaluate(() => Object.values(window.__kb.S.db.essen)[0]);
+    const lsGross = await p.evaluate(() => localStorage.getItem('kb-db').length), idb = await p.evaluate((id) => window.__kb.fotoDaten(id), e1.id);
+    ok(e1.art === 'mittag' && e1.foto === true && e1.notiz === 'Reis mit Hähnchen und Brokkoli' && !e1.bild && !e1.makros && lsGross < 60000 && /^data:image\/jpeg;base64,/.test(idb),
+      'Mahlzeit gespeichert: Art, Notiz, Foto im Browser (IndexedDB), nicht in localStorage, keine Makros');
+    await p.click(k('essen-tagebuch')); await p.waitForSelector(k('essen-' + e1.id) + ' img.essen-bild');
+    ok(/Heute/.test(await p.textContent('main')) && /Mittagessen/.test(await p.textContent(k('essen-' + e1.id))) && /Brokkoli/.test(await p.textContent(k('essen-' + e1.id))), 'Tagebuch zeigt die Mahlzeit unter „Heute“ mit Foto und Notiz');
+    ok(!(await p.$(k('essen-posten-' + e1.id))), 'Ohne Anmeldung kein Knopf „Im Feed posten“');
+    await p.click(k('essen-neu-ohne')); await p.click(k('essen-art-snack')); await p.fill(k('essen-notiz'), 'Apfel'); await p.click(k('essen-speichern'));
+    await p.waitForFunction(() => Object.values(window.__kb.S.db.essen).length === 2);
+    const e2 = await p.evaluate(() => Object.values(window.__kb.S.db.essen).find((e) => e.notiz === 'Apfel'));
+    ok(e2.art === 'snack' && !e2.foto, 'Mahlzeit ohne Foto eintragen');
+    await p.waitForTimeout(250);
+    ok((await layout(p)).length === 0, breite + ' px: Tagebuch passt in die Breite ' + JSON.stringify(await layout(p)));
+    if (process.env.ESSEN_BILD) await p.screenshot({ path: process.env.ESSEN_BILD + '-' + breite + '.png' });
+    // Nach dem Neuladen kommt das Foto aus dem Browser
+    await p.reload(); await p.waitForSelector(k('essen-' + e1.id) + ' img.essen-bild');
+    ok(true, 'Nach dem Neuladen: Foto aus dem Browser');
+    // Anmelden: Abgleich legt Einträge und Foto getrennt ab, Posten in den Feed
+    await p.evaluate(() => {
+      const K = window.__kb, DB = window.__fsDB = {}, ich = 'ichUid12345';
+      const nein = () => { const e = new Error('Missing or insufficient permissions.'); e.code = 'permission-denied'; throw e; };
+      const FELDER = ['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes', 'sicht'];
+      K.FB.db = {};
+      K.FB.fs = { doc: (db, ...t) => ({ pfad: t.join('/') }), collection: (db, ...t) => ({ n: t.join('/') }), limit: (n) => ({ limit: n }), query: (c, ...teile) => ({ c, teile }), where: (f, op, v) => ({ wo: { f, op, v } }),
+        getDoc: async (r) => ({ exists: () => !!DB[r.pfad], data: () => JSON.parse(JSON.stringify(DB[r.pfad])) }),
+        getDocs: async (q) => ({ docs: Object.entries(DB).filter(([x, v]) => x.startsWith(q.c.n + '/') && v.uid === ich).map(([x, v]) => ({ id: x.split('/')[1], data: () => v })) }),
+        setDoc: async (r, v) => { const t = r.pfad.split('/'); if (t[0] === 'nutzer') { if (t[1] !== ich) nein(); }
+          else if (t[0] === 'feed') { if (v.uid !== ich || !Object.keys(v).every((x) => FELDER.includes(x)) || String(v.titel).length > 60 || String(v.tr).length > 40 || (v.bild || '').length > 700000 || !v.sicht.includes(ich)) nein(); } else nein();
+          if (JSON.stringify(v).length > 1000000) nein(); DB[r.pfad] = JSON.parse(JSON.stringify(v)); },
+        updateDoc: async (r, v) => { Object.assign(DB[r.pfad], v); },
+        deleteDoc: async (r) => { delete DB[r.pfad]; } };
+      K.S.freunde = { liste: [{ uid: 'leaUid123456', name: 'Lea' }], t: Date.now() };
+      K.S.nutzer = { uid: ich, displayName: 'Fabian Chudzik' }; K.abgleich();
+    });
+    await p.waitForFunction((id) => window.__fsDB['nutzer/ichUid12345/daten/gym-essen'] && window.__fsDB['nutzer/ichUid12345/daten/gym-foto-' + id], e1.id);
+    const online = await p.evaluate((id) => ({ e: window.__fsDB['nutzer/ichUid12345/daten/gym-essen'], f: window.__fsDB['nutzer/ichUid12345/daten/gym-foto-' + id] }), e1.id);
+    ok(Object.keys(online.e.essen).length === 2 && !JSON.stringify(online.e).includes('data:image') && /^data:image\/jpeg/.test(online.f.bild), 'Abgleich: Mahlzeiten ohne Foto in gym-essen, Foto in eigenem Dokument (auch wenn vor der Anmeldung fotografiert)');
+    await p.click(k('essen-posten-' + e1.id)); await p.waitForFunction((id) => window.__fsDB['feed/ichUid12345_essen-' + id], e1.id);
+    const post = await p.evaluate((id) => window.__fsDB['feed/ichUid12345_essen-' + id], e1.id);
+    ok(post.titel === 'Mittagessen' && post.text === 'Reis mit Hähnchen und Brokkoli' && /^data:image\/jpeg/.test(post.bild) && post.tr === 'essen-' + e1.id && post.sicht.includes('leaUid123456') && post.dauer === undefined,
+      'Im Feed posten: Post mit Foto, Art und Notiz, sichtbar für Freunde, Felder wie die bestehende Feed-Regel');
+    await p.waitForFunction((id) => !document.querySelector('[data-k="essen-posten-' + id + '"]') && /im Feed/.test(document.querySelector('[data-k="essen-' + id + '"]').textContent), e1.id);
+    ok(true, 'Nach dem Posten: Mahlzeit trägt „im Feed“, kein zweiter Post-Knopf');
+    // Neue Mahlzeit gleich beim Speichern posten
+    await p.setInputFiles(k('essen-neu-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('essen-posten'));
+    await p.click(k('essen-art-abend')); await p.check(k('essen-posten')); await p.click(k('essen-speichern'));
+    await p.waitForFunction(() => Object.keys(window.__fsDB).filter((x) => x.startsWith('feed/ichUid12345_essen-')).length === 2);
+    ok(true, 'Schalter „Auch im Feed posten“ postet beim Speichern');
+    await p.click(k('tab-feed')); await p.waitForSelector(k('post-ichUid12345_essen-' + e1.id) + ' img.post-bild');
+    ok(/Mahlzeit/.test(await p.textContent(k('post-ichUid12345_essen-' + e1.id))) && /Mittagessen/.test(await p.textContent(k('post-ichUid12345_essen-' + e1.id))), 'Feed zeigt die Mahlzeit mit Foto und Kennzeichnung');
+    // Vorbereitung für die spätere KI-Schätzung: Makros werden nur angezeigt, wenn sie da sind
+    await p.evaluate(() => window.__kb.zeige('essen'));
+    ok(!(await p.$('[data-k^="essen-makros-"]')), 'Keine Makros, solange keine geschätzt sind');
+    await p.evaluate((id) => window.__kb.essenMakrosSetzen(id, { kcal: 650.4, eiweiss: 45, kohlenhydrate: 70, fett: 18 }), e1.id);
+    ok(/Geschätzt: 650 kcal · 45 g Eiweiß/.test(await p.textContent(k('essen-makros-' + e1.id))), 'Vorbereitet: gespeicherte Makros erscheinen auf der Karte');
+    // Anderes Gerät: Foto fehlt im Browser und kommt aus Firestore
+    await p.evaluate((id) => new Promise((ok) => { window.__kb.FOTOS.clear(); const r = indexedDB.open('kb-fotos'); r.onsuccess = () => { const tx = r.result.transaction('fotos', 'readwrite'); tx.objectStore('fotos').delete(id); tx.oncomplete = ok; }; }), e1.id);
+    await p.evaluate(() => window.__kb.render()); await p.waitForSelector(k('essen-' + e1.id) + ' img.essen-bild');
+    ok(true, 'Foto fehlt im Browser: wird aus dem eigenen Dokument geladen');
+    // Löschen: Eintrag, Foto online und Post im Feed
+    await p.click(k('essen-loeschen-' + e1.id)); await p.click(k('essen-loeschen-' + e1.id));
+    await p.waitForFunction((id) => !window.__fsDB['feed/ichUid12345_essen-' + id] && !window.__fsDB['nutzer/ichUid12345/daten/gym-foto-' + id], e1.id);
+    ok(!(await p.$(k('essen-' + e1.id))) && await p.evaluate((id) => window.__kb.S.db.essen[id].weg === true, e1.id), 'Mahlzeit löschen entfernt Eintrag, Foto und Post');
+    ok(!fehler.length, breite + ' px: Essen ohne Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   // Ab 3.8: Varianten in der Übung wählen statt doppelter Einträge (Fabian: „Scott-Curl und Langhantel-Scott-Curl doppeln sich“)
   {
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light');
