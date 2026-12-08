@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T19:03:16.898Z",
+ "stand": "2026-12-08T09:18:18.471Z",
  "gesucht": "2026-12-02T22:13:12.469Z",
  "eintraege": [
   {
@@ -867,6 +867,33 @@
    }
   },
   {
+   "pmid": "35684018",
+   "doi": "10.3390/nu14112221",
+   "titel": "Effects of Omega-3 Supplementation Alone and Combined with Resistance Exercise on Skeletal Muscle in Older Adults: A Systematic Review and Meta-Analysis.",
+   "autoren": "Cornish SM, Cordingley DM, Shaw KA u. a.",
+   "jahr": 2022,
+   "journal": "Nutrients",
+   "art": "Metaanalyse",
+   "thema": "supplemente",
+   "kern": false,
+   "kurz": "Omega-3-Fettsäuren können die Kraft der Beine und die Alltagsfunktion bei älteren Erwachsenen verbessern.",
+   "ergebnis": "Untersucht wurde die Wirkung von Omega-3-Fettsäuren mit oder ohne Krafttraining bei älteren Menschen ab 55 Jahren. Es wurden 16 Studien mit insgesamt 2438 Teilnehmenden (1660 Frauen und 778 Männer) ausgewertet. Omega-3 verbesserte die Kraft der Beine sowie die Leistung beim Stuhl-Aufstehen um 1,93 Wiederholungen, hatte aber keinen Einfluss auf die Muskelmasse, die Oberkörperkraft oder die Gehleistung.",
+   "praxis": "Wenn du älter bist, kann dir die Einnahme von Omega-3-Fettsäuren dabei helfen, deine Beinkraft und die Beweglichkeit im Alltag zu verbessern.",
+   "grenzen": "",
+   "studien": 16,
+   "teilnehmer": 2438,
+   "aufgenommen": "2026-12-08",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Omega-3 fatty acids can improve leg strength and daily functioning in older adults.",
+    "ergebnis": "The effect of omega-3 fatty acids with or without resistance training was investigated in older adults aged 55 and older. 16 studies with a total of 2438 participants (1660 women and 778 men) were evaluated. Omega-3 improved leg strength as well as performance in the chair rise test by 1.93 repetitions, but had no effect on muscle mass, upper body strength, or walking performance.",
+    "praxis": "If you are older, taking omega-3 fatty acids can help you improve your leg strength and mobility in everyday life.",
+    "grenzen": ""
+   }
+  },
+  {
    "pmid": "24576864",
    "doi": "10.1249/MSS.0000000000000220",
    "titel": "Creatine supplementation during resistance training in older adults-a meta-analysis.",
@@ -1083,6 +1110,27 @@
    }
   },
   {
+   "pmid": "39747583",
+   "doi": "10.1007/s00421-024-05700-2",
+   "titel": "The additive effect of neuromuscular electrical stimulation and resistance training on muscle mass and strength.",
+   "autoren": "Narvaez G, Apaflo J, Wagler A u. a.",
+   "jahr": 2025,
+   "journal": "Eur J Appl Physiol",
+   "art": "Metaanalyse",
+   "thema": "sonstiges",
+   "kern": false,
+   "kurz": "Elektrische Muskelstimulation beim Krafttraining führt zu mehr Muskelkraft und Muskelwachstum als Krafttraining allein.",
+   "ergebnis": "Untersucht wurde der Unterschied zwischen herkömmlichem Krafttraining und Krafttraining in Kombination mit elektrischer Muskelstimulation (NMES). Für die Analyse wurden 13 Studien ausgewertet. Das kombinierte Training führte im Vergleich zu reinem Krafttraining zu etwas größeren Zuwächsen bei der Muskelkraft und beim Muskelwachstum.",
+   "praxis": "Wenn du zusätzlich zum normalen Krafttraining elektrische Muskelstimulation nutzt, kannst du noch etwas mehr Kraft und Muskelmasse aufbauen.",
+   "grenzen": "",
+   "studien": 13,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-08",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
+  },
+  {
    "pmid": "39484808",
    "doi": "10.1139/apnm-2024-0128",
    "titel": "Resistance training, skeletal muscle hypertrophy, and glucose homeostasis: how related are they? A Systematic review and Meta-analysis.",
@@ -1146,6 +1194,14 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter wie „Set“ oder „Hypertrophie“ (im Abstract kommen diese vor, aber in der deutschen Zusammenfassung wurde 'Sätze' verwendet, jedoch enthält die Zusammenfassung den englischen Fachbegriff nicht, prüfe auf verbotene Begriffe wie p-Wert etc.: 'Effektstärke' …"
   },
+  "28105573": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe der Teilnehmendenzahl (0) ist nicht im Abstract angegeben bzw. falsch"
+  },
+  "28385560": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Formulierung 'nach den Ergebnissen dieser Studie' impliziert eine einzelne Studie, obwohl im Abstract von einer Meta-Analyse mehrerer Studien die Rede ist."
+  },
   "28755103": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts \"Set\" bzw. \"Sätze\"; Verwendung von Statistikbegriffen (p-Wert, Effektstärke, Konfidenzintervall etc. sind zwar nicht wörtlich als Formel drin, aber \"Sätze\" und \"Effekte\" grenzen daran - hier aber primär: \"Set\" / \"Sätze\" als englischer …"
@@ -1162,6 +1218,18 @@
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe im Abstract wurden vermieden, aber die Zusammenfassung enthält keine verbotenen Begriffe. Allerdings enthält sie unerlaubte Angaben, die nicht im Abstract stehen: „kleinen, aber klaren Anstieg“ (im Abstract steht SMD = 0.20/0.17); Enthält Tipp, der so direkt nicht aus dem …"
   },
+  "32233989": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe von 10 Studien (Kontrollvergleich) und 9 Studien (Vergleich mit moderatem Training), obwohl im Abstract nur 8 bzw. 7 Studien in die Meta-Analyse einbezogen wurden.; Nennung einer Teilnehmendenzahl von 0, die im Abstract nicht angegeben ist und somit nicht korrekt übertragen wurde."
+  },
+  "32911822": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe der Teilnehmendenzahl (0) fehlt im Abstract und ist wahrscheinlich falsch"
+  },
+  "34176406": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Praxisempfehlung (Tipp) 'Du musst kein Citrullin-Malat einnehmen...' ist nicht im Abstract enthalten und stellt eine übertriebene Schlussfolgerung dar."
+  },
   "34199420": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe von \"studien\": 0 und \"teilnehmer\": 0 – Zahlen, die im Abstract nicht genannt werden und fälschlicherweise suggerieren, dass keine Studien bzw. Teilnehmer vorlagen.; Der Praxis-Hinweis („Du kannst Kreatin …“) ist ein Tipp, der nicht im Abstract enthalten ist."
@@ -1169,6 +1237,10 @@
   "34623696": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des Statistikbegriffs „effektstärke“ bzw. des Symbols „-0,5“ (Abkürzung/Statistikbegriff im Text); Verwendung des englischen Fachworts „Gruppen“ bzw. des Kontextes"
+  },
+  "35689750": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe der Teilnehmerzahl (0) ist nicht im Abstract enthalten bzw. falsch"
   },
   "36235862": {
    "versuche": 1,
@@ -1185,6 +1257,10 @@
   "39519498": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Praxis-Abschnitt gibt eine Handlungsempfehlung, die im Abstract nicht ausdrücklich genannt wird"
+  },
+  "39579806": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl wird mit 0 angegeben, obwohl im Abstract keine Angabe dazu erfolgt und 0 offensichtlich falsch ist.; Formulierung \"deutlichen Muskelwachstum\" übertreibt den im Abstract berichteten kleinen Effekt (SMD=0.34) und geht damit über die dortige Aussage hinaus."
   },
   "39794667": {
    "versuche": 1,
@@ -1213,6 +1289,7 @@
  },
  "abgelehnt": {
   "20974785": "Patienten, Kinder oder Tiere",
+  "28040292": "Patienten, Kinder oder Tiere",
   "30192317": "Patienten, Kinder oder Tiere",
   "31233069": "Patienten, Kinder oder Tiere",
   "31505890": "Patienten, Kinder oder Tiere",
@@ -1220,12 +1297,16 @@
   "32483625": "KI: Die Arbeit untersucht ältere Menschen mit Sarkopenie (einer Muskelerkrankung) und richtet sich nicht an gesunde Erwachsene.",
   "32889774": "KI: Die Arbeit untersucht Tierversuche an Nagetieren und keine Menschen.",
   "32943392": "kein Abstract",
+  "33592324": "Patienten, Kinder oder Tiere",
   "33715964": "Patienten, Kinder oder Tiere",
   "34407619": "Patienten, Kinder oder Tiere",
   "34911483": "Patienten, Kinder oder Tiere",
+  "34993651": "Patienten, Kinder oder Tiere",
   "35248264": "Patienten, Kinder oder Tiere",
   "35273011": "Patienten, Kinder oder Tiere",
   "35411694": "Patienten, Kinder oder Tiere",
+  "35619569": "Patienten, Kinder oder Tiere",
+  "35754291": "Patienten, Kinder oder Tiere",
   "35968662": "Patienten, Kinder oder Tiere",
   "36497565": "Patienten, Kinder oder Tiere",
   "36882046": "Patienten, Kinder oder Tiere",
@@ -1236,6 +1317,7 @@
   "37788151": "Patienten, Kinder oder Tiere",
   "38332806": "Patienten, Kinder oder Tiere",
   "38612975": "Patienten, Kinder oder Tiere",
+  "39368450": "Patienten, Kinder oder Tiere",
   "39567607": "Patienten, Kinder oder Tiere",
   "39572015": "Patienten, Kinder oder Tiere",
   "39636953": "Patienten, Kinder oder Tiere",
@@ -1256,7 +1338,7 @@
   "43092945": "Patienten, Kinder oder Tiere"
  },
  "rueckschau": {
-  "tag": "2026-12-07",
-  "start": 200
+  "tag": "2026-12-08",
+  "start": 280
  }
 }
