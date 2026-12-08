@@ -9,9 +9,9 @@ on:
         required: true
         default: "pec-deck"
       modell:
-        description: "Veo-Modell"
+        description: "Veo-Modell (auto = aus der Modellliste das neueste Veo 3.x)"
         required: true
-        default: "veo-3.1-generate-preview"
+        default: "auto"
 permissions:
   contents: write
 jobs:
@@ -41,6 +41,13 @@ jobs:
         run: |
           set -e
           cd /tmp/v
+          curl -sS -H "x-goog-api-key: $GEMINI_API_KEY" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" -o modelle.json
+          echo "Veo-Modelle:"; jq -r '.models[]?|select(.name|test("veo"))|"\(.name) \(.supportedGenerationMethods|join(","))"' modelle.json
+          if [ "$MODELL" = "auto" ]; then
+            MODELL=$(jq -r '[.models[]?|select((.name|test("veo-3"))and(.supportedGenerationMethods|index("predictLongRunning")))|.name|sub("models/";"")]|(map(select(test("3\\.1")and(test("fast")|not)and(test("preview")|not)))+map(select(test("3\\.1")and(test("fast")|not)))+map(select(test("3\\.1")))+.)|.[0] // empty' modelle.json)
+            test -n "$MODELL" || { echo "FEHLER: kein Veo-3-Modell in der Liste"; exit 1; }
+          fi
+          echo "Gewähltes Modell: $MODELL"
           base64 -w0 start.png > s.b64; base64 -w0 peak.png > e.b64
           PROMPT="Flat vector illustration exactly as in the images, same style and colors. The man performs one smooth, slow repetition of the exercise, moving continuously from the first image to the last image. Static camera, no zoom, no cuts, no text, no logos, no watermark, plain background unchanged."
           jq -n --arg p "$PROMPT" --rawfile s s.b64 --rawfile e e.b64 '{instances:[{prompt:$p,image:{bytesBase64Encoded:$s,mimeType:"image/png"},lastFrame:{bytesBase64Encoded:$e,mimeType:"image/png"}}],parameters:{aspectRatio:"16:9",durationSeconds:8,resolution:"720p",personGeneration:"allow_adult"}}' > req.json
