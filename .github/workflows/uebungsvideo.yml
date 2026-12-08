@@ -41,9 +41,9 @@ jobs:
         run: |
           set -e
           cd /tmp/v
-          S=$(base64 -w0 start.png); E=$(base64 -w0 peak.png)
+          base64 -w0 start.png > s.b64; base64 -w0 peak.png > e.b64
           PROMPT="Flat vector illustration exactly as in the images, same style and colors. The man performs one smooth, slow repetition of the exercise, moving continuously from the first image to the last image. Static camera, no zoom, no cuts, no text, no logos, no watermark, plain background unchanged."
-          jq -n --arg p "$PROMPT" --arg s "$S" --arg e "$E" '{instances:[{prompt:$p,image:{bytesBase64Encoded:$s,mimeType:"image/png"},lastFrame:{bytesBase64Encoded:$e,mimeType:"image/png"}}],parameters:{aspectRatio:"16:9",durationSeconds:8,resolution:"720p",personGeneration:"allow_adult"}}' > req.json
+          jq -n --arg p "$PROMPT" --rawfile s s.b64 --rawfile e e.b64 '{instances:[{prompt:$p,image:{bytesBase64Encoded:$s,mimeType:"image/png"},lastFrame:{bytesBase64Encoded:$e,mimeType:"image/png"}}],parameters:{aspectRatio:"16:9",durationSeconds:8,resolution:"720p",personGeneration:"allow_adult"}}' > req.json
           curl -sS -o start_resp.json -w "HTTP %{http_code}\n" -X POST "https://generativelanguage.googleapis.com/v1beta/models/$MODELL:predictLongRunning" -H "x-goog-api-key: $GEMINI_API_KEY" -H "Content-Type: application/json" -d @req.json
           head -c 600 start_resp.json; echo
           OP=$(jq -r '.name // empty' start_resp.json); test -n "$OP" || { echo "FEHLER: kein Vorgang gestartet"; exit 1; }
