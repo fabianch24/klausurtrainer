@@ -287,5 +287,17 @@ ok(post({ was: "moodle-stand" }).gueltig === true && post({ was: "moodle-zugang"
 for (let i = 0; i < 45; i++) post({ was: "moodle-stand" });
 ok(post({ was: "moodle-stand" }).fehler === "zu-oft", "Moodle-Zugang: höchstens 40 Anfragen pro Stunde");
 
+// Claude-Ablage (ab 08.12.2026): Pfade, Ersetzungen und Word-Absätze ohne Google-Dienste
+let wirft = false; try { ctx.claudeTeile_("Gedächtnis/../x"); } catch (e) { wirft = true; }
+ok(wirft && ctx.claudeTeile_("Gedächtnis\\Projektgedächtnis\\a.md").join("/") === "Gedächtnis/Projektgedächtnis/a.md", "Ablage: keine Sprünge nach oben, \\ und / als Trenner");
+ok(ctx.textErsetzen_("a\nb\nc", [{ alt: "b", neu: "B" }]) === "a\nB\nc", "Ablage: Ersetzung genau einmal");
+let doppelt = ""; try { ctx.textErsetzen_("a a", [{ alt: "a", neu: "b" }]); } catch (e) { doppelt = e.message; }
+ok(/mehrmals/.test(doppelt), "Ablage: mehrdeutige Ersetzung wird abgelehnt");
+const DOC = '<w:document><w:body><w:p w:rsidR="1"><w:pPr><w:pStyle w:val="H1"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t>Machen</w:t></w:r></w:p><w:p><w:r><w:t>Punkt A</w:t></w:r></w:p><w:p><w:r><w:t xml:space="preserve">Punkt </w:t></w:r><w:r><w:t>B &amp; C</w:t></w:r></w:p><w:p><w:pPr><w:pStyle w:val="H1"/></w:pPr><w:r><w:t>Noch nicht machen</w:t></w:r></w:p><w:p/><w:sectPr/></w:body></w:document>';
+const texte = (x) => Array.from(ctx.docxAbsaetze_(x), (p) => p.text).join("|");
+ok(texte(DOC) === "Machen|Punkt A|Punkt B & C|Noch nicht machen|", "Ablage: Word-Absätze als Text");
+const neuDoc = ctx.docxAendern_(DOC, [{ op: "verschieben", nr: 2, nach: 4 }, { op: "neu", nach: 4, text: "Neu <1>" }, { op: "text", nr: 1, text: "Tun" }]);
+ok(texte(neuDoc) === "Tun|Punkt B & C|Noch nicht machen|Punkt A|Neu <1>|" && neuDoc.includes('<w:pStyle w:val="H1"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Tun</w:t>') && neuDoc.endsWith("<w:sectPr/></w:body></w:document>"), "Ablage: Absätze verschieben, einfügen und ändern, Format bleibt");
+
 console.log(fehler ? `Google-Skript: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Google-Skript: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

@@ -314,6 +314,7 @@ function tag_(d, tok) {
   if (ok !== true) return { ok: false, fehler: 'anmeldung', grund: ok };
   var teil = function (f) { try { return f(); } catch (e) { return { fehler: String((e && e.message) || e).slice(0, 160) }; } };
   if (d.was === 'tag') return { ok: true, stand: new Date().toISOString(), abgaben: teil(function () { return abgaben_(); }), eingang: teil(function () { return eingang_(14); }), stundenplan: teil(function () { return stundenplan_(); }) };
+  if (/^claude-/.test(String(d.was))) return claude_(d); // Claude-Ablage (ab 08.12.2026, siehe claude_)
   if (d.was === 'abhaken') return abhaken_(d);
   if (d.was === 'frist') return fristNeu_(d);
   if (d.was === 'frist-weg') return fristWeg_(d);
@@ -900,6 +901,151 @@ function automatikAn() {
 }
 function automatikAus() { automatikAus_(); SpreadsheetApp.getUi().alert('Automatik aus.'); }
 function automatikAus_() { ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'abrufen') ScriptApp.deleteTrigger(t); }); }
+
+/* ---------- Claude-Ablage (ab 08.12.2026): Dateien in Drive › Mein Computer › Claude lesen und ändern, auch wenn der PC aus ist ----------
+   Nur über tag_ (Firebase-Ausweis mit Fabians bestätigter E-Mail: Fabian selbst oder seine KI-Zentrale mit seinem Ausweis).
+   Nur unterhalb von CLAUDE (am PC Dokumente\Claude), keine Sprünge nach oben. Drive für Desktop bringt Änderungen auf den PC, sobald er
+   online ist; Drive hebt die alten Fassungen auf (Versionsverlauf). Pfade mit / oder \, z. B. „Gedächtnis/Projektgedächtnis/x.md“.
+   {was: "claude-liste", pfad}   -> {ok, pfad, eintraege: [{name, ordner, groesse, geaendert}]}
+   {was: "claude-lesen", pfad}   -> {ok, name, geaendert, text} (Textdateien, Zeilenenden als \n) | {ok, name, geaendert, absaetze: […]} (docx)
+   {was: "claude-schreiben", pfad, stand?, neu?, text | ersetzen: [{alt, neu}] | absaetze: [{op, …}]} -> {ok, name, geaendert}
+     stand: geaendert aus claude-lesen; passt es nicht mehr, wird nichts geschrieben (fehler „geaendert“).
+     neu: true legt eine fehlende Textdatei an (der Ordner muss es geben).
+     absaetze (docx, Nummern ab 1 wie bei claude-lesen, jeweils nach den vorigen Schritten gezählt):
+       {op: "text", nr, text} · {op: "weg", nr} · {op: "verschieben", nr, nach} (nach 0 = an den Anfang) · {op: "neu", nach, text, wie?} (Format wie Absatz wie, sonst wie nach) */
+var CLAUDE = '1YCjUjouvj7rYeveWrVk1Wv445nTGIBP8';
+var CLAUDE_TEXT = /\.(md|txt|json|csv|tsv|gs|js|mjs|html|css|ya?ml|xml|log|ini)$/i, CLAUDE_DOCX = /\.docx$/i;
+var DOCX_TYP = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+function claude_(d) {
+  try {
+    var teile = claudeTeile_(d.pfad);
+    if (d.was === 'claude-liste') {
+      var o = claudeOrdner_(teile), aus = [], it = o.getFolders();
+      while (it.hasNext() && aus.length < 300) { var u = it.next(); if (!u.isTrashed()) aus.push({ name: u.getName(), ordner: true, geaendert: u.getLastUpdated().toISOString() }); }
+      it = o.getFiles();
+      while (it.hasNext() && aus.length < 300) { var x = it.next(); if (!x.isTrashed()) aus.push({ name: x.getName(), ordner: false, groesse: x.getSize(), geaendert: x.getLastUpdated().toISOString() }); }
+      aus.sort(function (a, b) { return a.ordner !== b.ordner ? (a.ordner ? -1 : 1) : a.name.localeCompare(b.name); });
+      return { ok: true, pfad: teile.join('/'), eintraege: aus };
+    }
+    if (!teile.length) return { ok: false, fehler: 'pfad fehlt' };
+    var ordner = claudeOrdner_(teile.slice(0, -1)), name = teile[teile.length - 1], f = claudeKind_(ordner, name, true);
+    if (d.was === 'claude-lesen') {
+      if (!f) return { ok: false, fehler: 'datei fehlt: ' + teile.join('/') };
+      var kopf = { ok: true, name: f.getName(), geaendert: f.getLastUpdated().toISOString(), groesse: f.getSize() };
+      if (CLAUDE_TEXT.test(name)) { kopf.text = claudeText_(f.getBlob()).text; return kopf; }
+      if (CLAUDE_DOCX.test(name)) { kopf.absaetze = docxAbsaetze_(docxXml_(f.getBlob()).xml).map(function (p) { return p.text; }); return kopf; }
+      if (f.getSize() > 5 * 1024 * 1024) return { ok: false, fehler: 'zu gross' };
+      kopf.daten = Utilities.base64Encode(f.getBlob().getBytes()); return kopf;
+    }
+    if (d.was !== 'claude-schreiben') return { ok: false, fehler: 'was' };
+    if (!f) {
+      if (!d.neu || typeof d.text !== 'string' || !CLAUDE_TEXT.test(name)) return { ok: false, fehler: 'datei fehlt: ' + teile.join('/') };
+      f = ordner.createFile(Utilities.newBlob(d.text, 'text/plain', name));
+      return { ok: true, name: f.getName(), geaendert: f.getLastUpdated().toISOString(), neu: true };
+    }
+    if (d.stand && f.getLastUpdated().toISOString() !== String(d.stand)) return { ok: false, fehler: 'geaendert', geaendert: f.getLastUpdated().toISOString() };
+    var blob;
+    if (CLAUDE_TEXT.test(name)) {
+      var alt = claudeText_(f.getBlob()), neuText = typeof d.text === 'string' ? d.text.replace(/\r\n/g, '\n') : textErsetzen_(alt.text, d.ersetzen);
+      if (alt.crlf) neuText = neuText.replace(/\n/g, '\r\n');
+      blob = Utilities.newBlob((alt.bom ? '﻿' : '') + neuText, f.getMimeType() || 'text/plain', name);
+    } else if (CLAUDE_DOCX.test(name)) {
+      var doc = docxXml_(f.getBlob());
+      if (!Array.isArray(d.absaetze) || !d.absaetze.length) return { ok: false, fehler: 'absaetze fehlt' };
+      doc.teile[doc.i] = Utilities.newBlob(docxAendern_(doc.xml, d.absaetze), 'application/xml', 'word/document.xml');
+      blob = Utilities.zip(doc.teile, name).setContentType(DOCX_TYP);
+    } else return { ok: false, fehler: 'nur Text- und Word-Dateien' };
+    ersetzen_(f.getId(), blob);
+    f = DriveApp.getFileById(f.getId());
+    return { ok: true, name: f.getName(), geaendert: f.getLastUpdated().toISOString() };
+  } catch (e) { return { ok: false, fehler: String((e && e.message) || e).slice(0, 200) }; }
+}
+function claudeTeile_(pfad) {
+  var t = String(pfad || '').replace(/\\/g, '/').split('/').map(function (x) { return x.trim(); }).filter(Boolean);
+  if (t.some(function (x) { return x === '.' || x === '..'; })) throw new Error('pfad ungültig');
+  return t;
+}
+function claudeKind_(ordner, name, datei) {
+  var it = datei ? ordner.getFilesByName(name) : ordner.getFoldersByName(name), treffer = [];
+  while (it.hasNext()) { var x = it.next(); if (!x.isTrashed()) treffer.push(x); }
+  if (treffer.length > 1) throw new Error('mehrdeutig, ' + treffer.length + '× ' + name);
+  return treffer[0] || null;
+}
+function claudeOrdner_(teile) {
+  var o = DriveApp.getFolderById(CLAUDE);
+  for (var i = 0; i < teile.length; i++) { o = claudeKind_(o, teile[i], false); if (!o) throw new Error('ordner fehlt: ' + teile.slice(0, i + 1).join('/')); }
+  return o;
+}
+function claudeText_(blob) {
+  var t = blob.getDataAsString('UTF-8'), bom = t.charAt(0) === '﻿';
+  if (bom) t = t.slice(1);
+  return { text: t.replace(/\r\n/g, '\n'), crlf: /\r\n/.test(t), bom: bom };
+}
+// Jedes alt muss genau einmal vorkommen, sonst wird nichts geändert (wie repo_aendern).
+function textErsetzen_(text, liste) {
+  if (!Array.isArray(liste) || !liste.length) throw new Error('text oder ersetzen fehlt');
+  liste.forEach(function (e, i) {
+    var alt = String((e && e.alt) || '').replace(/\r\n/g, '\n'), neu = String((e && e.neu) == null ? '' : e.neu).replace(/\r\n/g, '\n'), erst = alt ? text.indexOf(alt) : -1;
+    if (erst < 0) throw new Error('Ersetzung ' + (i + 1) + ': alt kommt nicht vor');
+    if (text.indexOf(alt, erst + 1) >= 0) throw new Error('Ersetzung ' + (i + 1) + ': alt kommt mehrmals vor');
+    text = text.slice(0, erst) + neu + text.slice(erst + alt.length);
+  });
+  return text;
+}
+function docxXml_(blob) {
+  var teile = Utilities.unzip(blob.setContentType('application/zip'));
+  for (var i = 0; i < teile.length; i++) if (teile[i].getName() === 'word/document.xml') return { teile: teile, i: i, xml: teile[i].getDataAsString('UTF-8') };
+  throw new Error('kein word/document.xml');
+}
+/* --- Word-Absätze als reiner Text (ohne Google-Dienste, damit testbar: tests/claude_ablage_test.mjs) --- */
+var DOCX_P = /<w:p\b[^>]*\/>|<w:p\b[^>]*>[\s\S]*?<\/w:p>/g;
+function xmlText_(s) { return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&'); }
+function xmlEsc_(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function docxAbsaetze_(xml) {
+  var aus = [], m; DOCX_P.lastIndex = 0;
+  while ((m = DOCX_P.exec(xml))) {
+    var p = m[0], t = '', r = /<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:tab\/>|<w:br\/>/g, x;
+    while ((x = r.exec(p))) t += x[0] === '<w:tab/>' ? '\t' : x[0] === '<w:br/>' ? '\n' : xmlText_(x[1]);
+    aus.push({ xml: p, start: m.index, ende: m.index + p.length, text: t });
+  }
+  return aus;
+}
+// Neuer Absatz mit dem Format (Absatz- und erste Zeichenformatierung) von vorlage
+function docxAbsatz_(vorlage, text) {
+  var auf = (/^<w:p\b[^>]*?(?=\/?>)/.exec(vorlage) || ['<w:p'])[0], ppr = (/<w:pPr>[\s\S]*?<\/w:pPr>/.exec(vorlage) || [''])[0], rpr = (/<w:r\b[^>]*>\s*(<w:rPr>[\s\S]*?<\/w:rPr>)/.exec(vorlage) || ['', ''])[1];
+  return auf + '>' + ppr + (text ? '<w:r>' + rpr + '<w:t xml:space="preserve">' + xmlEsc_(text) + '</w:t></w:r>' : '') + '</w:p>';
+}
+function docxAendern_(xml, ops) {
+  if (/w:txbxContent/.test(xml)) throw new Error('Dokument mit Textfeldern wird nicht geändert');
+  var ps = docxAbsaetze_(xml);
+  if (!ps.length) throw new Error('keine Absätze');
+  var liste = ps.map(function (p, i) { return { xml: p.xml, slot: i }; });
+  var hol = function (nr, wer) { var n = Number(nr); if (!(n >= 1 && n <= liste.length && n % 1 === 0)) throw new Error(wer + ': Absatz ' + nr + ' gibt es nicht (1 bis ' + liste.length + ')'); return n - 1; };
+  var einfuegen = function (nach, eintrag, wer) {
+    var n = Number(nach);
+    if (n === 0) { eintrag.slot = liste[0].slot; eintrag.vorn = true; liste.unshift(eintrag); return; }
+    var j = hol(n, wer); eintrag.slot = liste[j].slot; eintrag.vorn = false; liste.splice(j + 1, 0, eintrag);
+  };
+  ops.forEach(function (o, k) {
+    var wer = 'Schritt ' + (k + 1) + ' (' + (o && o.op) + ')';
+    if (o.op === 'text') { var i = hol(o.nr, wer); liste[i].xml = docxAbsatz_(liste[i].xml, String(o.text == null ? '' : o.text)); }
+    else if (o.op === 'weg') { liste.splice(hol(o.nr, wer), 1); if (!liste.length) throw new Error(wer + ': das Dokument wäre leer'); }
+    else if (o.op === 'verschieben') {
+      var von = hol(o.nr, wer), nach = Number(o.nach); if (nach !== 0) hol(nach, wer);
+      if (nach === von + 1) return; // steht schon dort
+      var e = liste.splice(von, 1)[0]; einfuegen(nach > von ? nach - 1 : nach, e, wer);
+    } else if (o.op === 'neu') {
+      var nachN = Number(o.nach), wie = o.wie != null ? liste[hol(o.wie, wer)] : nachN === 0 ? liste[0] : liste[hol(nachN, wer)];
+      einfuegen(nachN, { xml: docxAbsatz_(wie.xml, String(o.text == null ? '' : o.text)) }, wer);
+    } else throw new Error(wer + ': unbekannt');
+  });
+  var aus = xml.slice(0, ps[0].start);
+  for (var s = 0; s < ps.length; s++) {
+    aus += liste.filter(function (x) { return x.slot === s; }).map(function (x) { return x.xml; }).join('');
+    aus += xml.slice(ps[s].ende, s + 1 < ps.length ? ps[s + 1].start : xml.length);
+  }
+  return aus;
+}
 
 var DIALOG_ = '<style>body{font:14px Arial,sans-serif;margin:0 4px}label{display:block;margin:12px 0 4px;font-weight:bold}input{width:100%;box-sizing:border-box;padding:7px}'
   + 'p{margin:4px 0;color:#555;font-size:12px}button{margin-top:16px;padding:8px 16px;background:#1a73e8;color:#fff;border:0;border-radius:4px;cursor:pointer}#aus{white-space:pre-wrap;margin-top:12px}</style>'
