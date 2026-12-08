@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-08T11:33:54.923Z",
- "gesucht": "2026-12-02T22:13:12.469Z",
+ "stand": "2026-12-08T23:22:12.914Z",
+ "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
    "pmid": "41343037",
@@ -624,6 +624,33 @@
    }
   },
   {
+   "pmid": "43139663",
+   "doi": "10.1002/jcsm.70451",
+   "titel": "Effects of Exercise Training on Fascicle Geometry in Health and Disease: A Systematic Review With Meta-Analyses.",
+   "autoren": "Hortobágyi T, Blazevich AJ, Emam MA u. a.",
+   "jahr": 2026,
+   "journal": "J Cachexia Sarcopenia Muscle",
+   "art": "Meta-Regression",
+   "thema": "programm",
+   "kern": false,
+   "kurz": "Körperliches Training vergrößert die Muskelfaserbündellänge und den Muskelfaserbündelwinkel, wobei Krafttraining am stärksten wirkt.",
+   "ergebnis": "Untersucht wurden die Auswirkungen von Training auf die Architektur der Muskelfaserbündel anhand von 66 Studien mit 2090 Personen. Krafttraining führte zu deutlich größeren Steigerungen der Länge der Muskelfaserbündel als Ausdauertraining oder Dehnen. Veränderungen dieser Muskelstruktur hingen zudem mit dem Zuwachs an Muskelgröße und Muskelkraft zusammen.",
+   "praxis": "Wenn du deine Muskelfaserbündellänge und den Faserwinkel vergrößern möchtest, zeigt die Forschung, dass Krafttraining dazu führt.",
+   "grenzen": "Es gab Hinweise auf Verzerrungen durch kleine Studien und nur vier der 66 Arbeiten hatten ein geringes Risiko für methodische Fehler.",
+   "studien": 66,
+   "teilnehmer": 2090,
+   "aufgenommen": "2026-12-08",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Exercise increases muscle fascicle length and muscle fascicle angle, with resistance training having the strongest effect.",
+    "ergebnis": "The effects of exercise on muscle fascicle architecture were examined using 66 studies with 2090 people. Resistance training led to significantly greater increases in muscle fascicle length than endurance training or stretching. Changes in this muscle structure were also related to gains in muscle size and muscle strength.",
+    "praxis": "If you want to increase your muscle fascicle length and fascicle angle, research shows that resistance training leads to this.",
+    "grenzen": "There was evidence of small-study bias, and only four of the 66 studies had a low risk of methodological bias."
+   }
+  },
+  {
    "pmid": "35187864",
    "doi": "10.1002/jcsm.12922",
    "titel": "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults.",
@@ -837,6 +864,33 @@
     "ergebnis": "The review synthesized 45 systematic reviews with data from 395 individual studies, mostly in healthy and active individuals. Taking creatine showed positive effects on muscle strength, power, lean mass, and physical function. These effects were particularly consistent when creatine was combined with resistance training. Results were inconsistent for endurance, recovery, and inflammation.",
     "praxis": "If you want to increase your strength and muscle mass, creatine can meaningfully support your training. It is best to combine taking it directly with your resistance training to achieve the best results.",
     "grenzen": "The methodological quality of the available reviews was often low, and many reviews relied on the same individual studies."
+   }
+  },
+  {
+   "pmid": "43151248",
+   "doi": "10.3389/fnut.2026.1960589",
+   "titel": "Adjunctive effects of single-plant-derived supplementation on dynamic maximal strength in adult men undertaking resistance training: a systematic review and meta-analysis of randomized controlled trials.",
+   "autoren": "Gu J, Shao J, Shen G u. a.",
+   "jahr": 2026,
+   "journal": "Front Nutr",
+   "art": "Metaanalyse",
+   "thema": "supplemente",
+   "kern": false,
+   "kurz": "Pflanzliche Nahrungsergänzungsmittel können die Maximalkraft und den Testosteronspiegel bei trainierenden Männern leicht steigern.",
+   "ergebnis": "Untersucht wurden 16 Studien mit 564 erwachsenen Männern, die neben dem Krafttraining mindestens vier Wochen lang pflanzliche Einzelstoff-Präparate einnahmen. Die Einnahme verbesserte die Maximalkraft (das höchste Gewicht für genau eine Wiederholung) im Ober- und Unterkörper sowie die Kraftausdauer des Oberkörpers im Schnitt leicht. Zudem zeigte sich ein höherer Gesamt-Testosteronspiegel, während es keine klaren Effekte auf den Körperfettanteil oder die fettfreie Masse (Muskelmasse) gab.",
+   "praxis": "Bestimmte pflanzliche Ergänzungsmittel können deine Kraftzuwächse im Training möglicherweise leicht unterstützen. Erwarte dadurch jedoch keine messbaren Vorteile für deinen Muskelaufbau oder deinen Fettabbau.",
+   "grenzen": "Die Ergebnisse lassen sich nicht verallgemeinern, da sehr unterschiedliche Pflanzenpräparate getestet wurden und die Vertrauenswürdigkeit der Daten teils gering war.",
+   "studien": 16,
+   "teilnehmer": 564,
+   "aufgenommen": "2026-12-08",
+   "ki": "gemini-flash-latest",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Herbal supplements can slightly increase maximal strength and testosterone levels in resistance-trained men.",
+    "ergebnis": "A total of 16 studies involving 564 adult men who took single-ingredient herbal supplements alongside resistance training for at least four weeks were analyzed. Supplementation slightly improved maximal strength (the maximum weight lifted for exactly one repetition) in both the upper and lower body on average, as well as upper-body muscular endurance. In addition, total testosterone levels were higher, while there were no clear effects on body fat percentage or fat-free mass (muscle mass).",
+    "praxis": "Certain herbal supplements may slightly support your strength gains in training. However, do not expect any measurable benefits for your muscle building or fat loss.",
+    "grenzen": "The results cannot be generalized, as very different herbal supplements were tested and the trustworthiness of the data was partly low."
    }
   },
   {
@@ -1284,13 +1338,21 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Teilnehmerzahl wird mit 0 angegeben, obwohl im Abstract keine Gesamtzahl genannt wird und diese Angabe offensichtlich falsch ist.; Die Behauptung, dass „genaue Messungen zum Energieverbrauch fehlten“, stammt nicht aus dem Abstract; dort wird nur von fehlender strenger Kontrolle der Energieaufnahme …"
   },
-  "42954267": {
+  "42924672": {
    "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Hypertrophie“ im Abstract-Kontext / Fehlerprüfung; Statistikbegriff „Konfidenzintervall“ im Abstract genannt, aber hier nicht Gegenstand des Fehlers, jedoch enthält die Zusammenfassung den englischen Begriff „Eiweiß-Ergänzung“ bzw. das nicht erlaubte Wort …"
+   "grund": "Prüfung nicht bestanden: Zusammenfassung nennt „gesunde Menschen“, obwohl im Abstract die Population nicht als gesund beschrieben wird.; Praxis-Abschnitt impliziert eine sichere kausale Wirkung des Trainings auf Kraft und Sehne, während der Abstract nur vorsichtige, nicht-kausale Schlussfolgerungen zulässt."
+  },
+  "42954267": {
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl gemacht wird"
+  },
+  "42977993": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Abkürzungen NHRT und NRT werden nicht erklärt"
   },
   "43017291": {
-   "versuche": 1,
-   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / signifikant; Ein Tipp, der nicht aus dem Abstract folgt"
+   "versuche": 2,
+   "grund": "Prüfung nicht bestanden: Praxis-Abschnitt enthält einen Hinweis/Tipp, der nicht aus dem Abstract folgt (z. B. die Aussage, dass das Ergebnis keine direkte Handlungsanweisung für das eigene Krafttraining liefert)."
   }
  },
  "abgelehnt": {
@@ -1338,10 +1400,15 @@
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
+  "42947012": "Patienten, Kinder oder Tiere",
+  "42977938": "KI: Die Arbeit untersucht ältere Erwachsene im Kontext von Sarkopenie und Muskel-Skelett-Erkrankungen.",
   "42991260": "Patienten, Kinder oder Tiere",
+  "43021367": "Patienten, Kinder oder Tiere",
   "43022284": "Patienten, Kinder oder Tiere",
   "43032781": "Patienten, Kinder oder Tiere",
-  "43092945": "Patienten, Kinder oder Tiere"
+  "43069206": "Patienten, Kinder oder Tiere",
+  "43092945": "Patienten, Kinder oder Tiere",
+  "43128551": "KI: Die Studie untersucht das Ertragen von hohen Fliehkräften bei Kampfpiloten und keine typischen Ziele des Krafttrainings wie Muskelaufbau oder Kraftgewinn."
  },
  "rueckschau": {
   "tag": "2026-12-08",
