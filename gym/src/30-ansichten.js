@@ -497,14 +497,16 @@ function suchPunkte(u, woerter) { // null = kein Treffer, sonst kleiner ist bess
     if (s.length >= 4 && d.woerter.some((x) => fastGleich(s, x) || fastGleich(s, stamm(x)) || (x.length > s.length && fastGleich(s, x.slice(0, s.length))))) { punkte += 2; continue; }
     return null;
   }
-  const ganz = woerter.map(stamm).join(" ");
-  return punkte * 10 + (d.name.startsWith(ganz) ? 0 : d.name.includes(ganz) ? 2 : 5) + Math.min(d.name.length, 60) / 100; // bei Gleichstand der kürzere Name
+  const ganz = woerter.map(stamm).join(" "), roh = woerter.join(" "), titel = suchForm(listenName(lokal(u))), tStamm = titel.split(" ").map(stamm).join(" ");
+  // ab 3.29.2 (Fabian: „bei Kniebeuge soll zuerst die klassische Kniebeuge kommen“): genau der angezeigte Name vor allem anderen
+  const lage = titel === roh || tStamm === ganz ? 0 : titel.startsWith(roh) || tStamm.startsWith(ganz) ? 1 : titel.includes(roh) ? 1.5 : d.name.startsWith(ganz) ? 2 : d.name.includes(ganz) ? 3 : 5;
+  return punkte * 10 + lage + Math.min(titel.length, 60) / 100; // bei Gleichstand der kürzere Name
 }
 // Seltene Übungen (ab 3.13: Yoga, Halteübungen, Bänder, Dehnen …) stehen nur in der Suche oder nach „Seltene Übungen zeigen“ in der Liste
 const uebungenTreffer = (suche, gruppe, mitSelten) => {
   const woerter = suchForm(suche).split(" ").filter(Boolean), liste = alleUebungen().filter((u) => !gruppe || u.gruppe === gruppe);
   if (!woerter.length) return liste.filter((u) => mitSelten || S.seltenZeigen || !u.selten);
-  return liste.map((u, i) => [u, suchPunkte(u, woerter), i]).filter((x) => x[1] != null).sort((a, b) => a[1] - b[1] || (a[0].selten ? 1 : 0) - (b[0].selten ? 1 : 0) || a[2] - b[2]).map((x) => x[0]);
+  return liste.map((u, i) => [u, suchPunkte(u, woerter), i]).filter((x) => x[1] != null).sort((a, b) => (a[0].selten ? 1 : 0) - (b[0].selten ? 1 : 0) || a[1] - b[1] || a[2] - b[2]) /* ab 3.29.2 bekannte Übungen immer vor seltenen */.map((x) => x[0]);
 };
 // ab 3.28: nur Gruppen mit Übungen in der kompakten Liste (Dehnen steht unter Mobility)
 function sichtbareGruppen() { const da = new Set(alleUebungen().filter((u) => !u.selten || S.seltenZeigen).map((u) => u.gruppe)); return GRUPPEN.filter((g) => da.has(g)); }
