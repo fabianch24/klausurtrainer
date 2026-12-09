@@ -65,7 +65,7 @@ async function postsUebernehmen(adb, altUid, ich) {
   for (const d of snap.docs) {
     if (!d.id.startsWith(pre)) continue;
     const p = d.data(), id = ich + "_" + d.id.slice(pre.length), z = feedDok(id);
-    if ((await FB.fs.getDoc(z)).exists()) continue;
+    // kein getDoc vorher: die Regel „feed“ wertet bei einem nicht vorhandenen Dokument resource.data aus und verweigert das Lesen
     const likes = []; for (const l of p.likes || []) { const n = await neuVon(l); if (n) likes.push(n); }
     const neu = { ...p, uid: ich, sicht: [ich] }; if (likes.length) neu.likes = likes; else delete neu.likes; // sicht: gleicht feedSichtAbgleich mit den Freunden ab
     await FB.fs.setDoc(z, neu);
