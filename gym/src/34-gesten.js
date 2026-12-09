@@ -76,17 +76,19 @@
     if (dy > 110 && hg && !(S.dialog && S.dialog.art === "fertig")) { d.style.transform = "translateY(110%)"; setTimeout(() => { hg.unten = true; hg.click(); }, 160); } else d.style.transform = "";
   }, { passive: true });
 
-  // Oben herunterziehen zum Aktualisieren (wie bei Instagram), nur wo die Ansicht S.aktualisieren setzt
+  // Oben herunterziehen zum Aktualisieren (wie bei Instagram): überall nach Updates suchen, im Feed und Profil auch Posts neu laden
   let z = null; const anzeige = document.createElement("div"); anzeige.id = "ziehen"; anzeige.setAttribute("aria-hidden", "true"); anzeige.innerHTML = '<i></i>';
   document.addEventListener("DOMContentLoaded", () => document.body.append(anzeige)); if (document.body) document.body.append(anzeige);
   const setzen = (y, laeuft) => { anzeige.style.transform = "translate(-50%, " + Math.min(y, 90) + "px) rotate(" + y * 3 + "deg)"; anzeige.style.opacity = laeuft ? 1 : Math.min(1, y / 70); anzeige.classList.toggle("laeuft", !!laeuft); };
-  document.addEventListener("touchstart", (e) => { z = null; if (!S.aktualisieren || S.dialog || window.scrollY > 0 || e.touches.length !== 1 || anzeige.classList.contains("laeuft")) return; z = { y: e.touches[0].clientY, dy: 0 }; }, { passive: true });
+  document.addEventListener("touchstart", (e) => { z = null; if (S.dialog || window.scrollY > 0 || e.touches.length !== 1 || anzeige.classList.contains("laeuft")) return; z = { y: e.touches[0].clientY, dy: 0 }; }, { passive: true });
   document.addEventListener("touchmove", (e) => { if (!z) return; const dy = (e.touches[0].clientY - z.y) * 0.5; if (dy <= 0 || window.scrollY > 0) { z.dy = 0; setzen(0); return; } z.dy = dy; setzen(dy); }, { passive: true });
   document.addEventListener("touchend", () => {
     if (!z) return; const { dy } = z; z = null;
-    if (dy < 70 || !S.aktualisieren) { anzeige.style.transition = "transform .2s, opacity .2s"; setzen(0); setTimeout(() => { anzeige.style.transition = ""; }, 220); return; }
+    if (dy < 70) { anzeige.style.transition = "transform .2s, opacity .2s"; setzen(0); setTimeout(() => { anzeige.style.transition = ""; }, 220); return; }
     vib(10); setzen(60, true); const fertig = () => { anzeige.style.transition = "transform .2s, opacity .2s"; setzen(0); setTimeout(() => { anzeige.style.transition = ""; anzeige.classList.remove("laeuft"); }, 220); };
     // ab 3.27.2 (Fabian: „nicht schlimm, solange es nur kurz ist, aber es hat teilweise sehr lange geladen“): Kreis höchstens 2 Sekunden
-    Promise.race([Promise.resolve(S.aktualisieren()), new Promise((r) => setTimeout(r, 2000))]).then(fertig, fertig);
+    // ab 3.29 auf allen Reitern: sucht zusätzlich nach einer neuen App-Version und lädt sie sofort (Fabian)
+    const ansicht = S.aktualisieren ? Promise.resolve(S.aktualisieren()) : Promise.resolve();
+    Promise.race([Promise.all([ansicht, updatePruefen(true)]), new Promise((r) => setTimeout(r, 2000))]).then(fertig, fertig);
   }, { passive: true });
 })();
