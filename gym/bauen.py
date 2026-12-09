@@ -185,7 +185,7 @@ def main():
     # Offline-Hilfe (ab 3.26, Fabian: „richtiges App-Gefühl, das auch offline funktioniert“, „auch ohne WLAN Übungen aussuchen“):
     # Die App startet sofort aus dem Speicher und holt sich im Hintergrund den neuen Stand (wie native Apps). Katalog, Studien und die kleinen
     # Übungsbilder werden nach dem Einrichten im Hintergrund vorgeladen; Bilder und Anleitungen liegen in einem eigenen Speicher, der Updates übersteht.
-    version = hashlib.sha1(html.encode("utf-8")).hexdigest()[:10]
+    version = hashlib.sha1((html + open(os.path.join(ZIEL, "cloud.json"), encoding="utf-8").read()).encode("utf-8")).hexdigest()[:10]  # ab 3.30.1 auch cloud.json: sonst blieb die alte Konfiguration im Speicher des Geräts
     vorab = ["./", "manifest.webmanifest", "cloud.json", "katalog.json", "studien.json", "icon-192.png", "apple-touch-icon.png"] + [f"firebase/{FIREBASE_VERSION}/{f}" for f in ("firebase-app.js", "firebase-auth.js", "firebase-firestore.js")]
     import re as _re; stand = (_re.search(r'const BILD_STAND = "([^"]*)"', app) or [None, ""])[1]  # Bilder werden mit ?Stand geladen
     klein = sorted(f"abb/{n}{stand}" for n in os.listdir(os.path.join(ZIEL, "abb")) if n.endswith("-k.webp")) if os.path.isdir(os.path.join(ZIEL, "abb")) else []
