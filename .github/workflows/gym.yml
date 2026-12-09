@@ -25,6 +25,8 @@ jobs:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      MAIL_KONTO: ${{ secrets.MAIL_KONTO }}
+      MAIL_PASSWORT: ${{ secrets.MAIL_PASSWORT }}
       STUDIEN_MINUTEN: ${{ github.event_name == 'push' && '4' || '25' }}
       ENTWURF: ${{ contains(github.event.head_commit.message, '[entwurf]') }}
     steps:
@@ -97,6 +99,7 @@ jobs:
         run: |
           node gym/tests/studien_test.mjs
           node gym/tests/ki_test.mjs
+          node gym/tests/mail_test.mjs
           python3 gym/bauen.py
           node gym/tests/gym_test.js
       - name: Seite anlegen (nur beim ersten Mal) und veröffentlichen
@@ -113,7 +116,7 @@ jobs:
           # Anlegen oder ersetzen; die Werte erscheinen nie im Protokoll. Wirksam mit der Veröffentlichung gleich danach.
           KONTO=$(curl -sf -H "$AUTH" "$API/sites/$ID" | jq -r '.account_id // empty')
           if [ -n "$KONTO" ]; then
-            for K in GROQ_API_KEY GEMINI_API_KEY CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            for K in GROQ_API_KEY GEMINI_API_KEY CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID MAIL_KONTO MAIL_PASSWORT; do
               W="${!K}"; [ -n "$W" ] || continue
               EIN=$(jq -cn --arg k "$K" --arg w "$W" '{key: $k, values: [{value: $w, context: "all"}]}')
               C=$(curl -s -o /dev/null -w "%{http_code}" -X PUT -H "$AUTH" -H "content-type: application/json" -d "$EIN" "$API/accounts/$KONTO/env/$K?site_id=$ID")

@@ -242,7 +242,7 @@ function fbLaden() {
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", u ? { uid: u.uid, displayName: u.displayName || "" } : false); if (u) { Promise.resolve(abgleich()).then(() => uebernahmeNachlauf()); einladungAnnehmen(); } else { S.uebernahme = null; S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", u ? { uid: u.uid, displayName: u.displayName || "" } : false); if (u) { Promise.resolve(abgleich()).then(() => uebernahmeNachlauf()).then(() => willkommenPruefen()); einladungAnnehmen(); } else { S.uebernahme = null; S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });

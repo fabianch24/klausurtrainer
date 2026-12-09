@@ -1,0 +1,33 @@
+# Einmalige Rundmail des Kraftbuchs (ab 3.31): nur von Hand starten. modus: vorschau (nichts senden), test (nur an das eigene Konto), senden (an alle Empfänger).
+# Geheimnisse: MAIL_KONTO (Gmail-Adresse), MAIL_PASSWORT (Gmail-App-Passwort).
+name: Kraftbuch-Rundmail
+on:
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "vorschau, test oder senden"
+        default: vorschau
+        type: choice
+        options: [vorschau, test, senden]
+      empfaenger:
+        description: "Adressen, durch Komma getrennt"
+        default: ""
+        type: string
+permissions:
+  contents: read
+jobs:
+  rundmail:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Rundmail
+        env:
+          MAIL_KONTO: ${{ secrets.MAIL_KONTO }}
+          MAIL_PASSWORT: ${{ secrets.MAIL_PASSWORT }}
+          MODUS: ${{ inputs.modus }}
+          EMPFAENGER: ${{ inputs.empfaenger }}
+        run: node gym/mail/rundmail.mjs
