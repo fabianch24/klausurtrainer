@@ -107,6 +107,7 @@ async function uebernehmen() {
     const zu = FB.fs.doc(FB.db, "uebernahme", altUid);
     if (!(await FB.fs.getDoc(zu)).exists()) await FB.fs.setDoc(zu, { neu: ich, t: Math.round(jetzt()) });
     schritt = "Posts";
+    await FB.fs.setDoc(FB.fs.doc(FB.db, "nutzer", ich, "daten", "gym-uebernahme-log"), { schritt: "Posts begonnen", t: Math.round(jetzt()) }).catch(() => {});
     await postsUebernehmen(adb, altUid, ich);
     schritt = "Freunde";
     // 3. Freundschaften merken, Marker setzen (ab hier gilt die Übernahme als erledigt)
@@ -123,6 +124,7 @@ async function uebernehmen() {
     render();
   } catch (e) {
     const code = (e && (e.code || e.message)) || "";
+    try { await FB.fs.setDoc(FB.fs.doc(FB.db, "nutzer", S.nutzer.uid, "daten", "gym-uebernahme-log"), { schritt, code: String(code).slice(0, 200), text: String(e && e.message).slice(0, 300), t: Math.round(jetzt()) }); } catch (x) { /* nur zur Diagnose */ }
     S.uebernahme = "frage";
     S.uebFehler = /popup-closed|cancelled/.test(code) ? null : code === "konto" ? "Das war ein anderes Google-Konto als hier. Wähl dasselbe Konto." : "Übernahme hat nicht geklappt (" + schritt + ": " + String(code).slice(0, 60) + "). Versuch es noch einmal.";
     if (aa) FB.au.signOut(aa).catch(() => {});
