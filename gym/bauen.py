@@ -165,7 +165,7 @@ def main():
             assert s.count(cdn) == 1, f + ": Import von firebase-app.js nicht gefunden"
             s = s.replace(cdn, 'from"./firebase-app.js"')
         open(os.path.join(ZIEL, "firebase", FIREBASE_VERSION, f), "w", encoding="utf-8").write(s)
-    shutil.copy(os.path.join(WURZEL, "src", "cloud.json"), os.path.join(ZIEL, "cloud.json"))
+    shutil.copy(os.path.join(HIER, "cloud.json"), os.path.join(ZIEL, "cloud.json"))  # ab 3.30 eigenes Firebase-Projekt (nicht mehr src/cloud.json des Klausurtrainers)
     # Übungsvideos (ab 3.26): gym/media/*.mp4 liegen öffentlich unter media/
     if os.path.isdir(os.path.join(HIER, "media")): shutil.copytree(os.path.join(HIER, "media"), os.path.join(ZIEL, "media"))
     # Studien: nur die Felder, die die App zeigt (ohne Arbeitslisten der Automatik)
