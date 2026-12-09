@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T23:22:12.914Z",
+ "stand": "2026-12-09T14:05:26.030Z",
  "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
@@ -55,6 +55,27 @@
     "praxis": "If you want to build muscle at an older age, a low training volume is already enough. For maximum strength gains, however, you should plan for more sets.",
     "grenzen": "The results apply mainly to healthy older adults, while data for physically impaired individuals were limited."
    }
+  },
+  {
+   "pmid": "38128241",
+   "doi": "10.1016/j.archger.2023.105303",
+   "titel": "Different resistance training volumes on strength, functional fitness, and body composition of older people: A systematic review with meta-analysis.",
+   "autoren": "Rocha JNS, Pereira-Monteiro MR, Vasconcelos ABS u. a.",
+   "jahr": 2024,
+   "journal": "Arch Gerontol Geriatr",
+   "art": "Metaanalyse",
+   "thema": "volumen",
+   "kern": false,
+   "kurz": "Ein hohes Trainingsvolumen führt bei älteren Menschen zu mehr Muskelkraft als ein niedriges Volumen.",
+   "ergebnis": "Die Studie untersuchte die Auswirkungen von hohem und niedrigem Trainingsvolumen auf die Muskelkraft, Alltagstauglichkeit und Körperzusammensetzung von älteren Menschen. Es wurden 31 Studien mit insgesamt 1.744 Personen im Alter von 60 bis 83 Jahren ausgewertet. Ein hohes Trainingsvolumen steigerte die Kraft in den Armen und Beinen im Schnitt deutlicher als ein niedriges Volumen, besonders bei Trainingseinheiten von über 12 Wochen.",
+   "praxis": "Wenn du älter bist oder ältere Menschen trainierst, führt ein höheres Trainingsvolumen über längere Zeit zu besseren Kraftzuwächsen.",
+   "grenzen": "",
+   "studien": 31,
+   "teilnehmer": 1744,
+   "aufgenommen": "2026-12-09",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
   },
   {
    "pmid": "30558493",
@@ -271,6 +292,27 @@
     "praxis": "If you mainly want to get stronger, you should train with heavy weights. If you are only interested in muscle growth, you can freely choose the rep range as long as your total volume of movement is right.",
     "grenzen": ""
    }
+  },
+  {
+   "pmid": "35508279",
+   "doi": "10.1016/j.exger.2022.111827",
+   "titel": "Effect of blood flow restriction combined with low-intensity training on the lower limbs muscle strength and function in older adults: A meta-analysis.",
+   "autoren": "Zhang T, Wang X, Wang J",
+   "jahr": 2022,
+   "journal": "Exp Gerontol",
+   "art": "Metaanalyse",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Leichtes Krafttraining mit abgeklemmtem Blutfluss steigert Kraft und Muskeleinfluss bei älteren Menschen deutlich.",
+   "ergebnis": "Die Studie untersuchte die Wirkung von leichtem Training mit Blutflussrestriktion (Abklemmen des Blutflusses) auf die Beinkraft älterer Menschen. Insgesamt wurden 18 Studien mit 419 Personen ausgewertet. Das leichte Training mit Blutflussrestriktion steigerte die Beinkraft und die Muskelfunktion stärker als normales leichtes Training, war aber schwächer als schweres Training.",
+   "praxis": "Wenn du mit leichten Gewichten und Blutflussrestriktion trainierst, kannst du deine Kraft besser steigern als mit normalem leichten Training. Es erreicht aber nicht ganz die Erfolge von schwerem Training.",
+   "grenzen": "Mangelhafte Studienqualität, kleine Teilnahmezahlen sowie Unsicherheiten beim genauen Druck und dem Trainingsrisiko schränken die Ergebnisse ein.",
+   "studien": 18,
+   "teilnehmer": 419,
+   "aufgenommen": "2026-12-09",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
   },
   {
    "pmid": "20385254",
@@ -757,6 +799,27 @@
     "praxis": "Take in protein after training and before going to sleep to gain slightly more bench press and noticeably more squat strength on average, especially if your training cycle lasts no longer than three months.",
     "grenzen": "The studies featured varying amounts and sources of protein, meaning further well-designed investigations are needed."
    }
+  },
+  {
+   "pmid": "39889852",
+   "doi": "10.1016/j.tjnut.2025.01.017",
+   "titel": "Comparison of the Effectiveness of Protein Supplementation Combined with Resistance Training on Body Composition and Physical Function in Healthy Elderly Adults.",
+   "autoren": "Tian H, Qiao W, Wen X",
+   "jahr": 2025,
+   "journal": "J Nutr",
+   "art": "Netzwerk-Metaanalyse",
+   "thema": "protein",
+   "kern": false,
+   "kurz": "Die Kombination aus Eiweiß und Krafttraining verbessert Muskelmasse, Kraft und Funktion bei älteren Erwachsenen am besten.",
+   "ergebnis": "Untersucht wurde die Wirkung von Eiweiß, Krafttraining und deren Kombination bei älteren Menschen ab 50 Jahren. Es wurden 38 Studien mit 2610 Teilnehmenden ausgewertet. Die Kombination aus Eiweiß und Krafttraining verbesserte die fettfreie Masse und die Muskelmasse im Vergleich zu reiner Eiweißeinnahme deutlich. Krafttraining allein und die Kombination verbesserten zudem die Muskelkraft und die körperliche Funktion am stärksten.",
+   "praxis": "Wenn du deine Muskelmasse, Kraft und körperliche Funktion bestmöglich aufbauen möchtest, solltest du Krafttraining immer mit einer Eiweißeinnahme kombinieren.",
+   "grenzen": "Zukünftige große Studien sind notwendig, um diese Ergebnisse zu bestätigen.",
+   "studien": 38,
+   "teilnehmer": 2610,
+   "aufgenommen": "2026-12-09",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2
   },
   {
    "pmid": "37432300",
@@ -1246,6 +1309,10 @@
   }
  ],
  "offen": {
+  "24151875": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Praxis-Empfehlung (Krafttraining lohnt sich) ist ein Tipp, der nicht aus dem Abstract folgt; Angabe der Teilnehmendenzahl = 0, obwohl im Abstract keine Teilnehmerzahl genannt wird"
+  },
   "27102172": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriff verwendet: Effektgröße; Statistikbegriff verwendet: Effektgröße 0,49 vs. 0,30"
@@ -1282,9 +1349,21 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe von 10 Studien (Kontrollvergleich) und 9 Studien (Vergleich mit moderatem Training), obwohl im Abstract nur 8 bzw. 7 Studien in die Meta-Analyse einbezogen wurden.; Nennung einer Teilnehmendenzahl von 0, die im Abstract nicht angegeben ist und somit nicht korrekt übertragen wurde."
   },
+  "32551869": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl ist mit 0 angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl gemacht wird – die Zahl ist falsch.; Erklärung zu Maximalkraft („das höchste Gewicht für genau eine Wiederholung“) ist ein zusätzlicher Tipp, der nicht im Abstract steht."
+  },
   "32911822": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe der Teilnehmendenzahl (0) fehlt im Abstract und ist wahrscheinlich falsch"
+  },
+  "33442864": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl ist mit 0 angegeben, obwohl im Abstract keine Angabe zur Gesamtzahl der Teilnehmenden gemacht wird und 0 offensichtlich falsch ist."
+  },
+  "33774145": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl ist mit 0 angegeben, obwohl im Abstract keine Teilnehmerzahl genannt wird und 0 falsch ist; Formulierung \"deutlich\" übertreibt die Stärke des Effekts, der im Abstract nur als moderat (SMD 0.54) beschrieben wird"
   },
   "34176406": {
    "versuche": 1,
@@ -1294,9 +1373,17 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe von \"studien\": 0 und \"teilnehmer\": 0 – Zahlen, die im Abstract nicht genannt werden und fälschlicherweise suggerieren, dass keine Studien bzw. Teilnehmer vorlagen.; Der Praxis-Hinweis („Du kannst Kreatin …“) ist ein Tipp, der nicht im Abstract enthalten ist."
   },
+  "34510028": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Im Feld „ergebnis“ wird von „Beinkraft“ gesprochen, das im Abstract nicht erwähnt wird (nur „Muskelkraft\").; Im Feld „grenzen“ wird die Aussage ergänzt, dass die fehlende Aufrechterhaltung der Kraft nur bei einer Trainingsdauer < 24 Wochen gilt, obwohl das Abstract die Bedingung DD > RTD ohne …"
+  },
   "34623696": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Verwendung des Statistikbegriffs „effektstärke“ bzw. des Symbols „-0,5“ (Abkürzung/Statistikbegriff im Text); Verwendung des englischen Fachworts „Gruppen“ bzw. des Kontextes"
+  },
+  "34878640": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl 0 ist im Abstract nicht angegeben und ist somit ein falscher Wert; Formulierung 'deutlichen Einbußen' übertreibt die im Abstract beschriebenen moderaten Rückgänge"
   },
   "35689750": {
    "versuche": 1,
@@ -1334,6 +1421,14 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe \"studien\": 54 ist nicht korrekt – im Abstract werden für verschiedene Endpunkte 20, 54, 18, 41, 10 und 28 Studien genannt, nicht insgesamt 54.; Angabe \"teilnehmer\": 0 ist falsch – der Abstract enthält keine Angabe zur Teilnehmerzahl, aber 0 ist eindeutig nicht zutreffend."
   },
+  "40917577": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben, obwohl im Abstract keine Gesamtzahl genannt wird"
+  },
+  "41228181": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Praxis-Hinweis, dass Molkenprotein zwingend mit Krafttraining kombiniert werden muss, um fettfreie Muskelmasse aufzubauen – diese Aussage geht über den Abstract hinaus und ist kein direkter Tipp aus dem Abstract."
+  },
   "41712097": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Teilnehmerzahl wird mit 0 angegeben, obwohl im Abstract keine Gesamtzahl genannt wird und diese Angabe offensichtlich falsch ist.; Die Behauptung, dass „genaue Messungen zum Energieverbrauch fehlten“, stammt nicht aus dem Abstract; dort wird nur von fehlender strenger Kontrolle der Energieaufnahme …"
@@ -1363,6 +1458,7 @@
   "31505890": "Patienten, Kinder oder Tiere",
   "32415386": "Patienten, Kinder oder Tiere",
   "32483625": "KI: Die Arbeit untersucht ältere Menschen mit Sarkopenie (einer Muskelerkrankung) und richtet sich nicht an gesunde Erwachsene.",
+  "32750124": "Patienten, Kinder oder Tiere",
   "32889774": "KI: Die Arbeit untersucht Tierversuche an Nagetieren und keine Menschen.",
   "32943392": "kein Abstract",
   "33592324": "Patienten, Kinder oder Tiere",
@@ -1374,6 +1470,7 @@
   "35273011": "Patienten, Kinder oder Tiere",
   "35411694": "Patienten, Kinder oder Tiere",
   "35619569": "Patienten, Kinder oder Tiere",
+  "35687555": "Patienten, Kinder oder Tiere",
   "35754291": "Patienten, Kinder oder Tiere",
   "35968662": "Patienten, Kinder oder Tiere",
   "36497565": "Patienten, Kinder oder Tiere",
@@ -1393,11 +1490,13 @@
   "40090422": "Patienten, Kinder oder Tiere",
   "40456518": "Patienten, Kinder oder Tiere",
   "40469857": "Patienten, Kinder oder Tiere",
+  "40493599": "kein Abstract",
   "40944241": "Patienten, Kinder oder Tiere",
   "40972257": "KI: Die Arbeit untersucht Intensivpatienten auf der Intensivstation unter beatmeten Bedingungen und keine gesunden Erwachsenen.",
   "41205420": "Patienten, Kinder oder Tiere",
   "41365305": "Patienten, Kinder oder Tiere",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
+  "42155970": "Patienten, Kinder oder Tiere",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
   "42947012": "Patienten, Kinder oder Tiere",
@@ -1411,7 +1510,7 @@
   "43128551": "KI: Die Studie untersucht das Ertragen von hohen Fliehkräften bei Kampfpiloten und keine typischen Ziele des Krafttrainings wie Muskelaufbau oder Kraftgewinn."
  },
  "rueckschau": {
-  "tag": "2026-12-08",
-  "start": 280
+  "tag": "2026-12-09",
+  "start": 360
  }
 }
