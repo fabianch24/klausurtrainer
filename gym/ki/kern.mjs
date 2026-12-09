@@ -53,7 +53,8 @@ export function jsonAus(text) {
 }
 
 export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now(), pruefeToken: tokenTest = null }) {
-  const projekt = env("FIREBASE_PROJEKT") || "prufungstrainer";
+  // ab 3.30 eigenes Projekt „fabians-kraftbuch“; „prufungstrainer“ bleibt nur für Geräte, die noch die alte App-Version haben (danach streichen)
+  const projekte = String(env("FIREBASE_PROJEKT") || "fabians-kraftbuch,prufungstrainer").split(/[\s,;]+/).filter(Boolean);
   let jwk = { bis: 0, geholt: 0, keys: {} }, studienStand = { t: 0, liste: null }, alleHeute = { tag: "", n: 0 };
   const gezaehlt = new Map(), gemerkt = {}; // gemerkt: Modell-ID -> Name, der zuletzt antwortete
 
@@ -81,7 +82,7 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       ok = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64u(teile[2]), new TextEncoder().encode(teile[0] + "." + teile[1]));
     } catch (e) { ok = false; }
     const t = jetzt() / 1000;
-    if (!ok || daten.aud !== projekt || daten.iss !== "https://securetoken.google.com/" + projekt || typeof daten.sub !== "string" || !daten.sub || !(daten.exp > t) || !(daten.iat <= t + 300)) throw new Fehler(401, "anmeldung");
+    if (!ok || !projekte.includes(daten.aud) || daten.iss !== "https://securetoken.google.com/" + daten.aud || typeof daten.sub !== "string" || !daten.sub || !(daten.exp > t) || !(daten.iat <= t + 300)) throw new Fehler(401, "anmeldung");
     return { uid: daten.sub, email: daten.email_verified === true ? String(daten.email || "").toLowerCase() : "" };
   }
   const berlinTag = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Berlin" }).format(new Date(jetzt()));

@@ -229,19 +229,20 @@ function mische(a, b) { // je Kennung gewinnt die neuere Angabe
   return out;
 }
 
-/* Abgleich über Firebase (gleiches Projekt wie der Klausurtrainer, Dokumente nutzer/<uid>/daten/gym-…) */
+/* Abgleich über Firebase (ab 3.30 eigenes Projekt „fabians-kraftbuch“, Dokumente nutzer/<uid>/daten/gym-…; vorher gemeinsam mit dem Klausurtrainer) */
 const FB = { laden: null };
 function fbLaden() {
   if (FB.laden) return FB.laden;
   FB.laden = (async () => {
-    const cfg = await (await fetch("cloud.json", { cache: "no-store" })).json();
-    if (!cfg || !cfg.apiKey) throw new Error("ohne Firebase");
+    const roh = await (await fetch("cloud.json", { cache: "no-store" })).json();
+    if (!roh || !roh.apiKey) throw new Error("ohne Firebase");
+    const { alt, ...cfg } = roh; FB.alt = alt || null; // alt = altes gemeinsames Projekt, nur für die einmalige Übernahme (41-uebernahme.js)
     const v = "./firebase/12.19.0/";
     const [a, au, fs] = await Promise.all([import(v + "firebase-app.js"), import(v + "firebase-auth.js?v=2"), import(v + "firebase-firestore.js?v=2")]);
     Object.assign(FB, { a, au, fs, app: a.initializeApp(cfg) });
     FB.auth = au.getAuth(FB.app); FB.db = fs.getFirestore(FB.app);
     au.getRedirectResult(FB.auth).catch((e) => { S.fehler = "Anmeldung hat nicht geklappt (" + (e && e.code || "Fehler") + ")."; render(); });
-    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", u ? { uid: u.uid, displayName: u.displayName || "" } : false); if (u) { abgleich(); einladungAnnehmen(); } else { S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
+    au.onAuthStateChanged(FB.auth, (u) => { S.nutzer = u || null; ls.set("kb-angemeldet", u ? { uid: u.uid, displayName: u.displayName || "" } : false); if (u) { Promise.resolve(abgleich()).then(() => uebernahmeNachlauf()); einladungAnnehmen(); } else { S.uebernahme = null; S.sync = "aus"; for (const k of ["kb-feed", "kb-freunde", "kb-mt", "kb-offen"]) ls.del(k); FOTOS.clear(); S.feed = S.freunde = null; S.mt = {}; } render(); });
     return FB;
   })();
   FB.laden.catch(() => { FB.laden = null; });

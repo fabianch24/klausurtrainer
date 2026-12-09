@@ -592,8 +592,9 @@ function viewMehr() {
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("profil") }, ic("links"), "Profil"), h("h1", null, "Einstellungen")),
     h("section", { class: "karte stapel" }, h("h2", null, "Sichern mit Google"),
       S.nutzer ? [h("p", null, "Angemeldet als ", h("strong", null, S.nutzer.displayName || S.nutzer.email || "du"), ". ", h("span", { class: "leise", "data-k": "sync" }, syncText)), knopf("Abmelden", abmelden, "abmelden", "klein zweit")]
-        : [h("p", { class: "leise" }, "Ohne Anmeldung bleiben deine Trainings nur in diesem Browser. Mit Google sind sie auf allen Geräten und sicher gespeichert, im selben Konto wie der Klausurtrainer."),
+        : [h("p", { class: "leise" }, "Ohne Anmeldung bleiben deine Trainings nur in diesem Browser. Mit Google sind sie auf allen Geräten und sicher gespeichert, in einem eigenen Konto nur für das Kraftbuch."),
           knopf("Mit Google anmelden", anmelden, "anmelden", "haupt"), S.fehler ? h("p", { class: "fehler klein" }, S.fehler) : null]),
+    uebernahmeKarte(),
     h("section", { class: "karte stapel" }, h("h2", null, "Trainingsplan"), aktiverPlan() ? [h("p", null, h("strong", null, aktiverPlan().name), h("span", { class: "leise" }, ", " + aktiverPlan().tage.length + " Trainingstage im Wechsel")),
       h("div", { class: "zeile umbruch" }, knopf("Neuen Plan erstellen", () => zeige("plan"), "plan-neu", "klein zweit"), knopf("Plan beenden", () => { S.db.plan = { id: aktiverPlan().id, weg: true, t: jetzt() }; sichern(); render(); }, "plan-beenden", "klein text-knopf rot"))]
       : [h("p", { class: "leise klein" }, "Noch kein Plan. Das Kraftbuch stellt dir einen zusammen, passend zu Ziel, Zeit und Ausstattung."), h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-mehr", "klein haupt"))]),

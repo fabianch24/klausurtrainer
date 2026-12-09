@@ -11,5 +11,13 @@
 "Wochenstand": "This week",
 "Frag die Studien": "Ask the studies",
 "Schließen": "Close",
-"Die KI antwortet nur mit den Studien im Kraftbuch.": "The AI answers only with the studies in Kraftbuch."
+"Die KI antwortet nur mit den Studien im Kraftbuch.": "The AI answers only with the studies in Kraftbuch.",
+"Alte Daten übernehmen": "Import old data",
+"Habe ich nicht": "I have none",
+"Das Kraftbuch hat jetzt ein eigenes Konto, getrennt vom Klausurtrainer. Hol dir einmal deine bisherigen Trainings, Essen, Posts und Freunde aus dem alten Konto. Dafür öffnet sich noch einmal die Google-Anmeldung.": "Kraftbuch now has its own account, separate from Klausurtrainer. Import your workouts, food log, posts and friends from the old account once. The Google sign-in opens one more time for this.",
+"Übernehme …": "Importing …",
+"Alte Daten übernommen.": "Old data imported.",
+"Deine alten Daten sind übernommen. Freunde werden verbunden, sobald sie sich hier angemeldet und ihre Daten übernommen haben.": "Your old data has been imported. Friends are linked as soon as they have signed in here and imported their data.",
+"Das war ein anderes Google-Konto als hier. Wähl dasselbe Konto.": "That was a different Google account than here. Pick the same account.",
+"Übernahme hat nicht geklappt. Versuch es noch einmal.": "Import did not work. Please try again."
 }
