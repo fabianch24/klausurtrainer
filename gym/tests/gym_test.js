@@ -134,8 +134,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Brust/.test(await p.textContent(k('muskeln'))) && /Trizeps hilft mit/.test(await p.textContent(k('muskeln'))), 'Übung zeigt Haupt- und Hilfsmuskeln');
     if (await p.evaluate(() => Object.keys(window.__kb.bilder || {}).length >= 40)) {
       ok(await p.evaluate(() => { const v = document.querySelector('[data-k="clip"] video'); return !!v && /media\/bankdruecken\.mp4$/.test(v.getAttribute('src')) && v.loop && v.muted; }), 'Bankdrücken zeigt das Video in Schleife (ab 3.27)');
-      await p.click(k('tab-uebungen')); await p.click(k('uebung-kreuzheben'));
-      ok(await p.evaluate(async () => { const b = [...document.querySelectorAll('[data-k="clip"] img')]; await Promise.all(b.map((i) => i.decode().catch(() => {}))); return b.length >= 1 && b.every((i) => i.naturalWidth >= 300); }), 'Übung zeigt Fotos (Kreuzheben)');
+      await p.click(k('tab-uebungen')); await p.click(k('uebung-lh-rudern'));
+      ok(await p.evaluate(async () => { const b = [...document.querySelectorAll('[data-k="clip"] img')]; await Promise.all(b.map((i) => i.decode().catch(() => {}))); return b.length >= 1 && b.every((i) => i.naturalWidth >= 300); }), 'Übung zeigt Fotos (Langhantelrudern)');
       await p.click(k('tab-uebungen')); await p.click(k('uebung-bankdruecken'));
     } else console.log('Hinweis: ohne Übungsfotos gebaut (kein Netz?)');
     await p.click(k('mass-vol'));
