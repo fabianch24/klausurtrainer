@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T14:05:26.030Z",
+ "stand": "2026-12-09T14:16:36.089Z",
  "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
@@ -75,7 +75,13 @@
    "aufgenommen": "2026-12-09",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "A high training volume leads to more muscle strength in older adults than a low volume.",
+    "ergebnis": "The study examined the effects of high and low training volume on muscle strength, functional ability in daily life, and body composition of older adults. 31 studies with a total of 1,744 individuals aged 60 to 83 years were evaluated. On average, a high training volume increased arm and leg strength more significantly than a low volume, especially in training programs lasting longer than 12 weeks.",
+    "praxis": "If you are older or train older adults, a higher training volume over a longer period leads to better strength gains.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "30558493",
@@ -312,7 +318,13 @@
    "aufgenommen": "2026-12-09",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Light strength training with restricted blood flow significantly increases strength and muscle influence in older adults.",
+    "ergebnis": "The study examined the effect of light training with blood flow restriction (restricting blood flow) on leg strength in older adults. A total of 18 studies with 419 people were evaluated. Light training with blood flow restriction increased leg strength and muscle function more than normal light training, but was weaker than heavy training.",
+    "praxis": "If you train with light weights and blood flow restriction, you can improve your strength better than with normal light training. However, it does not quite achieve the results of heavy training.",
+    "grenzen": "Poor study quality, small numbers of participants, as well as uncertainties regarding the exact pressure and the training risk limit the results."
+   }
   },
   {
    "pmid": "20385254",
@@ -819,7 +831,13 @@
    "aufgenommen": "2026-12-09",
    "ki": "gemini-3.6-flash",
    "pruefer": "cloudflare/gpt-oss-120b",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "The combination of protein and resistance training improves muscle mass, strength, and function best in older adults.",
+    "ergebnis": "The effect of protein, resistance training, and their combination in older adults aged 50 and over was investigated. 38 studies with 2610 participants were evaluated. The combination of protein and resistance training significantly improved fat-free mass and muscle mass compared to protein intake alone. Resistance training alone and the combination also improved muscle strength and physical function the most.",
+    "praxis": "If you want to build your muscle mass, strength, and physical function in the best possible way, you should always combine resistance training with protein intake.",
+    "grenzen": "Future large studies are necessary to confirm these results."
+   }
   },
   {
    "pmid": "37432300",
