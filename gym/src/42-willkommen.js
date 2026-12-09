@@ -1,9 +1,12 @@
 /* ---------- Willkommensmail (ab 3.31, Fabian 09.12.2026: „wenn man sich einloggt, bekommt man automatisch eine Mail, wie man die Website als Web-App benutzt“) ----------
    Nach der ersten Anmeldung schickt die Netlify-Funktion „willkommen“ eine Mail an die bestätigte Google-Adresse der Person (Anleitung: zum Home-Bildschirm hinzufügen).
    Dass es erledigt ist, steht in nutzer/<uid>/daten/willkommen (private Daten, keine neue Regel nötig). Klappt der Versand nicht, versucht es der nächste Start (höchstens stündlich). */
+// Nur Konten, die ab diesem Zeitpunkt angelegt wurden (2026-12-09 16:30 UTC): Wer vorher schon ein Konto hatte, bekommt stattdessen die einmalige Rundmail (kein doppelter Versand).
+const WILLKOMMEN_AB = 1796833800000;
 const MAIL_URL = location.origin + "/.netlify/functions/willkommen";
 async function willkommenPruefen() {
   if (!S.nutzer || !FB.fs || !S.nutzer.email || !navigator.onLine) return;
+  const seit = Date.parse(S.nutzer.metadata && S.nutzer.metadata.creationTime || ""); if (!(seit >= WILLKOMMEN_AB)) return;
   const uid = S.nutzer.uid, schl = "kb-willkommen-" + uid;
   if (ls.get(schl, 0) === 1 || jetzt() - ls.get(schl + "-t", 0) < 3600000) return;
   try {
