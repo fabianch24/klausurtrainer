@@ -17,7 +17,7 @@ export default async (req) => {
   try { nutzer = await pruefeAusweis(token, { projekte: String(env("FIREBASE_PROJEKT") || "fabians-kraftbuch").split(/[\s,;]+/).filter(Boolean) }); } catch (e) { return antwort(401, { ok: false, fehler: "anmeldung" }); }
   if (!nutzer.email) return antwort(422, { ok: false, fehler: "ohne-mail" });
   const t = Date.now(); if (t - (gesendet.get(nutzer.uid) || 0) < 3600000) return antwort(200, { ok: true, schon: true });
-  try { const m = willkommen(nutzer.name); await sendeMail({ konto, passwort, an: nutzer.email, betreff: m.betreff, text: m.text, html: m.html, vonName: "Fabians Kraftbuch" }); }
+  try { const m = willkommen(nutzer.name); await sendeMail({ konto, passwort, an: nutzer.email, betreff: m.betreff, text: m.text, html: m.html, vonName: "Kraftbuch" }); }
   catch (e) { console.log(JSON.stringify({ was: "willkommen", fehler: String(e && e.message).slice(0, 60) })); return antwort(502, { ok: false, fehler: "senden" }); }
   gesendet.set(nutzer.uid, t); if (gesendet.size > 2000) gesendet.delete(gesendet.keys().next().value);
   return antwort(200, { ok: true });

@@ -19,7 +19,7 @@ if (!ziele) { console.error("Unbekannter Modus."); process.exit(1); }
 let ok = 0, fehl = 0;
 for (const z of ziele) {
   const m = neuesSymbol(z.name);
-  try { await sendeMail({ konto: e.MAIL_KONTO, passwort: e.MAIL_PASSWORT, an: z.an, betreff: m.betreff, text: m.text, html: m.html, vonName: "Fabians Kraftbuch" }); ok++; console.log("Gesendet " + ok + "/" + ziele.length); }
+  try { await sendeMail({ konto: e.MAIL_KONTO, passwort: e.MAIL_PASSWORT, an: z.an, betreff: m.betreff, text: m.text, html: m.html, vonName: "Kraftbuch" }); ok++; console.log("Gesendet " + ok + "/" + ziele.length); }
   catch (x) { fehl++; console.log("Fehler bei Empfänger " + (ok + fehl) + ": " + String(x && x.message).slice(0, 60)); }
   await new Promise((r) => setTimeout(r, 1500));
 }
