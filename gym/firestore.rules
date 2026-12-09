@@ -1,0 +1,102 @@
+rules_version = '2';
+// Firestore-Regeln für das EIGENE Firebase-Projekt des Kraftbuchs „fabians-kraftbuch“ (ab 3.30, 09.12.2026). Nur Kraftbuch-Teile,
+// der Klausurtrainer hat seine eigenen Regeln in src/firestore.rules (Projekt „prufungstrainer“).
+// Einfügen: Firebase-Konsole › fabians-kraftbuch › Firestore Database › Regeln › alles ersetzen › „Veröffentlichen“.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function angemeldet() { return request.auth != null; }
+    function ich(uid) { return angemeldet() && request.auth.uid == uid; }
+
+    // Privater Stand (Trainings, Essen, Plan): nur die Person selbst.
+    match /nutzer/{uid}/daten/{dokument} {
+      allow read, write: if ich(uid);
+    }
+
+    // Übernahme aus dem alten gemeinsamen Projekt: alte Kennung -> neue Kennung. Anlegen darf nur die neue Kennung selbst, nie ändern oder löschen.
+    // Freunde schlagen darin nach, welche neue Kennung zu einer alten Freundschaft gehört.
+    match /uebernahme/{alt} {
+      allow read: if angemeldet();
+      allow create: if angemeldet() && request.resource.data.keys().hasOnly(['neu', 't']) && request.resource.data.neu == request.auth.uid && request.resource.data.t is int;
+    }
+
+    // Freundschaft: Dokument-ID „<von>_<an>“. Wer jemanden hinzufügt, legt sie an. Sie gilt sofort für beide Seiten.
+    match /freundschaften/{id} {
+      allow read: if angemeldet() && resource.data.von == request.auth.uid;
+      allow read: if angemeldet() && resource.data.an == request.auth.uid;
+      allow delete: if angemeldet() && (resource.data.von == request.auth.uid || resource.data.an == request.auth.uid);
+      allow create, update: if angemeldet()
+        && request.resource.data.keys().hasOnly(['von', 'an', 't'])
+        && request.resource.data.von == request.auth.uid
+        && request.resource.data.an is string && request.resource.data.an.size() > 0 && request.resource.data.an.size() <= 128
+        && request.resource.data.an != request.auth.uid
+        && id == request.auth.uid + '_' + request.resource.data.an
+        && request.resource.data.t is int;
+    }
+
+    // Wochenstand für Freunde: lesen die Person selbst und ihre Freund:innen, schreiben nur sie selbst.
+    match /gym/{uid} {
+      allow read: if ich(uid)
+        || (angemeldet() && (exists(/databases/$(database)/documents/freundschaften/$(request.auth.uid + '_' + uid))
+                          || exists(/databases/$(database)/documents/freundschaften/$(uid + '_' + request.auth.uid))));
+      allow create, update: if ich(uid) && gymOk(request.resource.data);
+      allow delete: if ich(uid);
+    }
+    function gymOk(d) {
+      return d.keys().hasOnly(['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 'ava', 't'])
+        && (!('ava' in d) || (d.ava is string && d.ava.size() <= 60000))
+        && d.keys().hasAll(['name', 't'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 24
+        && (!('woche' in d) || (d.woche is int && d.woche >= 0 && d.woche <= 50))
+        && (!('saetze' in d) || (d.saetze is int && d.saetze >= 0 && d.saetze <= 2000))
+        && (!('serie' in d) || (d.serie is int && d.serie >= 0 && d.serie <= 1000))
+        && (!('letztes' in d) || (d.letztes is map && d.letztes.keys().hasOnly(['d', 'n'])))
+        && (!('rek' in d) || (d.rek is list && d.rek.size() <= 5))
+        && (!('zus' in d) || (d.zus is list && d.zus.size() <= 10))
+        && d.t is int;
+    }
+
+    // Feed: lesen nur die eigene Person und wer in „sicht“ steht (Freunde). Anlegen, ändern, löschen nur die Person selbst.
+    // „Stark“ (likes): jede Person darf nur die eigene Kennung hinzufügen oder entfernen.
+    match /feed/{id} {
+      allow read: if angemeldet() && (resource.data.uid == request.auth.uid || ('sicht' in resource.data && request.auth.uid in resource.data.sicht));
+      allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data);
+      allow update: if angemeldet() && (
+        (resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid && feedOk(request.resource.data))
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes']) && likesOk() && 'sicht' in resource.data && request.auth.uid in resource.data.sicht));
+      allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
+    }
+    function postSicht(id) { let p = get(/databases/$(database)/documents/feed/$(id)).data; return p.uid == request.auth.uid || ('sicht' in p && request.auth.uid in p.sicht); }
+    match /feed/{id}/kommentare/{kid} {
+      allow read: if angemeldet() && postSicht(id);
+      allow create: if angemeldet() && request.resource.data.uid == request.auth.uid && kid.matches(request.auth.uid + '_[0-9]+')
+        && request.resource.data.keys().hasOnly(['uid', 'name', 't', 'text']) && request.resource.data.keys().hasAll(['uid', 'name', 't', 'text'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 24
+        && request.resource.data.text is string && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 300
+        && request.resource.data.t is int && request.resource.data.t <= request.time.toMillis() + 600000
+        && exists(/databases/$(database)/documents/feed/$(id)) && postSicht(id);
+      allow delete: if angemeldet() && (resource.data.uid == request.auth.uid || get(/databases/$(database)/documents/feed/$(id)).data.uid == request.auth.uid);
+    }
+    function feedOk(d) {
+      return d.keys().hasOnly(['uid', 'name', 't', 'titel', 'text', 'dauer', 'saetze', 'kg', 'uebungen', 'bild', 'tr', 'likes', 'sicht'])
+        && d.keys().hasAll(['uid', 'name', 't', 'titel'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 24
+        && d.titel is string && d.titel.size() <= 60
+        && d.t is int && d.t <= request.time.toMillis() + 600000
+        && (!('text' in d) || (d.text is string && d.text.size() <= 500))
+        && (!('dauer' in d) || (d.dauer is int && d.dauer >= 0 && d.dauer <= 1440))
+        && (!('saetze' in d) || (d.saetze is int && d.saetze >= 0 && d.saetze <= 1000))
+        && (!('kg' in d) || (d.kg is int && d.kg >= 0 && d.kg <= 10000000))
+        && (!('uebungen' in d) || (d.uebungen is list && d.uebungen.size() <= 12))
+        && (!('bild' in d) || (d.bild is string && d.bild.size() <= 700000))
+        && (!('tr' in d) || (d.tr is string && d.tr.size() <= 40))
+        && (!('likes' in d) || (d.likes is list && d.likes.size() <= 1000))
+        && (!('sicht' in d) || (d.sicht is list && d.sicht.size() <= 300 && d.uid in d.sicht));
+    }
+    function likesOk() {
+      let neu = request.resource.data.get('likes', []).toSet();
+      let alt = resource.data.get('likes', []).toSet();
+      return neu.difference(alt).hasOnly([request.auth.uid]) && alt.difference(neu).hasOnly([request.auth.uid]) && neu.size() <= 1000;
+    }
+    // Alles andere ist gesperrt.
+  }
+}
