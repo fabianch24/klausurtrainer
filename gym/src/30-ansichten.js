@@ -728,11 +728,7 @@ function clipTeil(u) {
   }
   const zwei = BILDER[u.id] !== 1, fig = h("figure", { class: "clip", "data-k": "clip" }, h("img", { src: bildVon(u.id)[0], alt: u.name + ", Startposition" }), zwei ? h("img", { src: bildVon(u.id)[1], alt: u.name + ", Endposition" }) : null,
     h("figcaption", { class: "klein" }, zwei ? "Start und Ende der Bewegung" : "So sieht die Übung aus"));
-  if (!zwei) return fig;
-  const regler = h("input", { type: "range", min: 0, max: 100, value: 0, "data-k": "clip-regler", "aria-label": "Bewegung von Start bis Ende",
-    oninput: (e) => { fig.classList.add("manuell"); fig.style.setProperty("--t", e.target.value / 100); } });
-  return h("div", null, fig, h("div", { class: "clip-regler" }, h("span", null, "Start"), regler, h("span", null, "Ende"),
-    h("button", { type: "button", class: "text-knopf klein", "data-k": "clip-abspielen", onclick: () => { fig.classList.remove("manuell"); regler.value = 0; } }, "Abspielen")));
+  return fig;
 }
 function studieKarte(e, namen) {
   // Englisch (ab 3.17, Fabian: „wenn die App auf Englisch gestellt ist, ist der Bereich für dein Training bei den Studien trotzdem auf Deutsch“): e.en kommt aus der Studien-Automatik

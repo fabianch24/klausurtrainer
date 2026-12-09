@@ -252,9 +252,9 @@ input, select, textarea { font-size: max(16px, 1em); }
 .clip.video { background: #D1EAF7; } .clip.video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 /* ab 3.20 (Fabian: „Animationen smoother, nicht nur Start und Endposition“): Die Bildquelle hat nur Start und Ende. Statt kurz umzuschalten
    gleitet das Bild jetzt langsam und weich hinüber und zurück (wie eine Wiederholung: hoch, kurz halten, runter). Mit dem Regler geht man die Bewegung selbst durch. */
-.clip img:nth-of-type(2) { animation: wechsel 4.4s cubic-bezier(.45, 0, .55, 1) infinite; }
-.clip.manuell img:nth-of-type(2) { animation: none; opacity: var(--t, 0); }
-@keyframes wechsel { 0%, 12% { opacity: 0; } 46%, 58% { opacity: 1; } 92%, 100% { opacity: 0; } }
+/* ab 3.28 (Fabian): keine weichen Übergänge und kein Regler mehr, Start und Ende wechseln hart */
+.clip img:nth-of-type(2) { animation: wechsel 3s steps(1, end) infinite; }
+@keyframes wechsel { 0%, 50% { opacity: 0; } 50.01%, 100% { opacity: 1; } }
 .clip-regler { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 13px; color: var(--leise); }
 .clip-regler input { flex: 1; accent-color: var(--blau); }
 .clip figcaption { position: absolute; left: 10px; bottom: 8px; background: rgba(255, 255, 255, .92); color: #1D1D1F; border-radius: 8px; padding: 2px 8px; }
