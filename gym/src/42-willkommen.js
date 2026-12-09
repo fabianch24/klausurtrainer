@@ -12,6 +12,8 @@ async function willkommenPruefen() {
   try {
     const dok = FB.fs.doc(FB.db, "nutzer", uid, "daten", "willkommen");
     if ((await FB.fs.getDoc(dok)).exists()) { ls.set(schl, 1); return; }
+    // Solange es das alte Konto noch gibt (FB.alt): Wer Daten übernommen hat (oder noch entscheiden muss), kannte das Kraftbuch schon und bekommt die Rundmail, keine Willkommensmail.
+    if (FB.alt) { const u = await FB.fs.getDoc(uebDok()); if (!u.exists() || !u.data().nein) return; }
     ls.set(schl + "-t", jetzt());
     const token = await S.nutzer.getIdToken();
     const r = await fetch(MAIL_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: "{}" });
