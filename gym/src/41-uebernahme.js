@@ -79,7 +79,7 @@ async function postsUebernehmen(adb, altUid, ich) {
 async function uebernehmen() {
   if (S.uebernahme === "laeuft" || !S.nutzer || !FB.alt || !FB.fs) return;
   S.uebernahme = "laeuft"; S.uebFehler = null; render();
-  let aa = null;
+  let aa = null, schritt = "Anmeldung";
   try {
     FB.altApp = FB.altApp || FB.a.initializeApp(FB.alt, "alt");
     aa = FB.au.getAuth(FB.altApp);
@@ -88,6 +88,7 @@ async function uebernehmen() {
     if (S.nutzer.email && r.user.email && S.nutzer.email.toLowerCase() !== r.user.email.toLowerCase()) throw new Error("konto");
     if (altUid === ich) throw new Error("gleich");
     // 1. Stamm, Monate, Essen: einmischen und hochladen
+    schritt = "Daten lesen";
     const snap = await FB.fs.getDocs(FB.fs.collection(adb, "nutzer", altUid, "daten")), D = {};
     snap.docs.forEach((x) => { if (x.id.startsWith("gym-")) D[x.id.slice(4)] = x.data(); });
     const st = D.stamm || {};
@@ -98,16 +99,22 @@ async function uebernehmen() {
       if (/^t-\d{4}-\d\d$/.test(name)) { S.db.trainings = mische(S.db.trainings, d.trainings || {}); S.offen.add(name); }
       else if (name === "essen") { S.db.essen = mische(S.db.essen || {}, d.essen || {}); S.offen.add("essen"); }
     }
+    schritt = "Fotos";
     for (const [name, d] of Object.entries(D)) if (name.startsWith("foto-")) { const z = dok(name); if (!(await FB.fs.getDoc(z)).exists()) await FB.fs.setDoc(z, d); }
     ls.set("kb-db", S.db); S.offen.add("stamm"); offenMerken();
     // 2. Zuordnung alt -> neu ablegen (Freunde schlagen hier nach), dann eigene Posts
-    await FB.fs.setDoc(FB.fs.doc(FB.db, "uebernahme", altUid), { neu: ich, t: jetzt() }).catch(() => { /* gibt es schon */ });
+    schritt = "Zuordnung";
+    const zu = FB.fs.doc(FB.db, "uebernahme", altUid);
+    if (!(await FB.fs.getDoc(zu)).exists()) await FB.fs.setDoc(zu, { neu: ich, t: Math.round(jetzt()) });
+    schritt = "Posts";
     await postsUebernehmen(adb, altUid, ich);
+    schritt = "Freunde";
     // 3. Freundschaften merken, Marker setzen (ab hier gilt die Übernahme als erledigt)
     const c = FB.fs.collection(adb, "freundschaften");
     const [a, b] = await Promise.all([FB.fs.getDocs(FB.fs.query(c, FB.fs.where("von", "==", altUid))), FB.fs.getDocs(FB.fs.query(c, FB.fs.where("an", "==", altUid)))]);
     const offen = [...new Set([...a.docs.map((x) => x.data().an), ...b.docs.map((x) => x.data().von)])].filter((u) => u && u !== altUid);
     const marker = { offen, karte: {}, alt: altUid, t: jetzt() };
+    schritt = "Abschluss";
     await FB.fs.setDoc(uebDok(), sauber(marker));
     FB.au.signOut(aa).catch(() => {});
     S.uebernahme = "fertig"; S.feed = null; S.freunde = null; render();
@@ -117,7 +124,7 @@ async function uebernehmen() {
   } catch (e) {
     const code = (e && (e.code || e.message)) || "";
     S.uebernahme = "frage";
-    S.uebFehler = /popup-closed|cancelled/.test(code) ? null : code === "konto" ? "Das war ein anderes Google-Konto als hier. Wähl dasselbe Konto." : "Übernahme hat nicht geklappt. Versuch es noch einmal.";
+    S.uebFehler = /popup-closed|cancelled/.test(code) ? null : code === "konto" ? "Das war ein anderes Google-Konto als hier. Wähl dasselbe Konto." : "Übernahme hat nicht geklappt (" + schritt + ": " + String(code).slice(0, 60) + "). Versuch es noch einmal.";
     if (aa) FB.au.signOut(aa).catch(() => {});
     render();
   }
