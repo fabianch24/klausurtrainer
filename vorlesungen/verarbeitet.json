@@ -1659,6 +1659,34 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-08T12:53"
+  },
+  "1_1_rIesAuxVNJzxlLo7QTaB74GE6jcp0": {
+   "name": "6. Tut_Morphologie_2_Bereiche der Morphologie.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 06",
+   "ergebnis": "tutorium",
+   "nr": 6,
+   "dateien": [
+    "material/fw1tut-v06.k.txt"
+   ],
+   "neu": true,
+   "grund": "Tutorium 6 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-09T07:20"
+  },
+  "1E8MU1IMkxGVhEvT_UTuPHMSa1uYrtyrn": {
+   "name": "7. Tut_SyntaxI_Konstituente Valenz proto.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 07",
+   "ergebnis": "tutorium",
+   "nr": 7,
+   "dateien": [
+    "material/fw1tut-v07.k.txt"
+   ],
+   "neu": true,
+   "grund": "Tutorium 7 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-09T07:20"
   }
  }
 }

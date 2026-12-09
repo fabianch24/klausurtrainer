@@ -1,0 +1,325 @@
+## F1
+Syntax
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026
+
+## F2
+Fragen?
+
+## F3
+Wiederholung
+ Morphologie
+ 3
+
+## F4
+Welche Aussagen treffen zu?
+o Zu den Wortbildungsprozessen zählen bspw. Flexion und
+ Derivation
+o Aus durch Suffigierung entstandenen Wörtern können wiederrum
+ durch Suffigierung neue Wörter gebildet werden
+o Das –es- in Tageslicht ist eine Flexionsendung
+o Plural kann mithilfe mehrerer Morpheme gebildet werden, was
+ man auch als Allomorphie bezeichnet
+o Derivationsaffixe verändern immer die Wortart eines Worts
+ 4
+
+## F5
+Verschiedene Typen von Komposita
+Determinativ-: besteht aus näher bestimmendem Determinans und näher
+bestimmten Determinatum (Kopf=Kern) (Edelgas)
+
+Rektions-: erstes Glied als syntaktisches Objekt (Mathelehrerin lehrt Mathe)
+
+Kopulativ-: Stämme nebengeordnet (blaugrün)
+
+Possessiv-: exozentrisch, Teil bestimmt das Ganze (Milchgesicht > bezeichnet eine
+Person (das Ganze), die ein blasses Gesicht (einen Teil) hat)
+
+Univerbierung: Grenzfall, Zusammenziehen von Wörtern/Phrasen,
+Grammatikalisierung
+ 5
+
+## F6
+Aufgabe
+ Aufgaben
+Bestimmen Sie den Typ der folgenden Komposita.
+1. Rennradfahrer
+2. Rotschopf
+3. Blechblasinstrument
+4. Gelbgrün
+5. Angsthase
+Wie lassen sich im Kontrast diese Wörter näher bestimmen?
+Spork, HZ, spielen > Spiel, plemplem
+
+ 6
+
+## F7
+Aufgabe
+Zeichnen Sie die Strukturbäume für die folgenden Wörter.
+Geben Sie den Kopf an:
+1. Frauenfilmfestival
+
+ 7
+
+## F8
+Syntax
+ 8
+
+## F9
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• Das Aufgabenfeld der Syntax benennen.
+• Konstituenten in Sätzen erkennen.
+• Konstituententests aufzählen und mithilfe dieser Konstituenten in
+ Sätzen bestimmen.
+• Konstituenten in unterschiedliche Phrasen einteilen und die Köpfe
+ markieren.
+• Valenz von Wörtern (v.a. Verben) identifizieren.
+
+ 9
+
+## F10
+Phone Morphe Phras
+Laute me me
+ Wörter
+ en Sätze …
+
+ 10
+
+## F11
+Was ist Syntax?
+• Syntax > Bereich der Sprache, die den Satzbau regelt
+• Beschreibt ein Regelsystem, das vorgibt, wie aus kleineren
+ Einheiten sich grammatische Sätze ableiten können
+ • Welche Bestandteile braucht ein Satz?
+ • Welche Funktionen erfüllen die einzelnen Bestandteile?
+ • Welche Reihenfolgen sind zulässig?
+• Struktur von Sätzen aufdecken
+
+ 11
+
+## F12
+Konstituente
+
+• Syntaktische Gliederungseinheit
+• Ist eine kohärente Wortgruppe mit Bedeutung oder syntaktischer Funktion
+• Kann aus einzelnen Wörtern oder mehreren zusammenhängenden bestehen
+• Jedes einzelne Wort auch immer eine Konstituente und jeder Satz eine
+ komplexe Konsitutente
+
+Wie lassen sich Konstituenten ermitteln?
+
+ 12
+
+## F13
+Konstituente
+
+• Syntaktische Gliederungseinheit
+• Ist eine kohärente Wortgruppe mit Bedeutung oder syntaktischer Funktion
+• Kann aus einzelnen Wörtern oder mehreren zusammenhängenden bestehen
+• Jedes einzelne Wort auch immer eine Konstituente und jeder Satz eine
+ komplexe Konstituente
+
+Wie lassen sich Konstituenten ermitteln?
+Mithilfe von Konstituententests!
+
+ 13
+
+## F14
+Nicht alle Tests funktionieren immer, aber
+
+ Konstituententests mindestens drei müssen bestanden werden
+
+ Ersetzungsprobe • was ersetzet werden kann mit einer anderen Konstituente > Konstituente
+
+ Pronominalisierungstest • Was mit einem Pronomen ersetzt werden kann >Konstituente
+
+ Weglassprobe/Tilgungstest • Was weggelassen werden kann > Konstituente
+
+ Frageprobe • Was erfragt werden kann mit einem Fragepronomen > Konstituente
+
+ Koordinationstest • Was mit einem gleichwertigen Element koordiniert (und-Konjunktion) werden kann
+
+Verschiebeprobe (Permutation) • Was im Satz verschoben werden kann > Konstituente
+
+ (Topikalisierung) • Was im Satz and die erste Stelle im Satz verschoben werden kann > Konstituente
+ 14
+
+## F15
+Aufgaben
+ Aufgabe
+Bestimmen Sie, ob die eingeklammerten Elemente in den folgenden
+Sätzen Konstituenten sind oder nicht.
+
+1. Mein Bruder verkauft [seiner Nachbarin] sein altes Radio.
+2. Mein Bruder [liest gerne] Bücher.
+3. Sie sieht [den Mann mit dem Fernglas].
+
+ 15
+
+## F16
+Aufgaben
+ Lösung
+1. Mein Bruder verkauft [seiner Nachbarin] seine alten CDs.
+
+→ Ersetzungstest: Mein Bruder verkauft seinem Freund seine alten CDs.
+→ Pronominalisierungstest: Mein Bruder verkauft ihr seine alten CDs.
+→ Fragetest: Wem verkauft mein Bruder seine alten CDs? Seiner
+Nachbarin.
+→ Verschiebungstest: Seiner Nachbarin verkauft mein Bruder seine alten
+CDs.
+→ Koordinationstest: Mein Bruder verkauft seiner Nachbarin und seinem
+Freund seine alten CDs.
+ 16
+
+## F17
+Aufgaben
+ Lösung
+2. Mein Bruder [liest gerne] Bücher.
+
+→ Ersetzungstest:
+→ Pronominalisierungstest: Mein Bruder .
+→ Fragetest: Was macht mein Brüder Bücher? – liest gerne
+→ Verschiebungstest: liest gerne mein Brüder Bücher
+
+ 17
+
+## F18
+Aufgaben
+ Lösung
+3. Sie sieht [den Mann mit dem Fernglas].
+
+Sonderfall: Dieser Satz ist ambig.
+→Kann auf zwei unterschiedliche Arten gelesen werden und weist zwei
+ unterschiedliche Strukturen auf
+a. Sie sieht den Mann, der ein Fernglas hält.
+b. Sie sieht den Mann durch ihr Fernglas.
+
+ 18
+
+## F19
+Aufgaben
+ Lösung
+3a. Sie sieht [den Mann mit dem Fernglas].
+Ersetzungstest: Sie sieht den Esel.
+Pronominalisierungstest: Sie sieht ihn.
+Frageprobe: Wen sieht sie? – Den Mann mit dem Fernglas.
+Tilgungstest: Sie sieht d̶en
+ ̶ ̶ ̶Ma
+ ̶ ̶n̶n̶ ̶m̶it̶ ̶ ̶d̶em
+ ̶ ̶ ̶Fe
+ ̶ r̶ n
+ ̶ ̶gl̶ ̶a̶s̶ und hört den Mann mit
+dem Fernglas.
+Verschiebungstest: Den Mann mit dem Fernglas sieht sie.
+
+3b. Sie sieht [den Mann mit dem Fernglas].
+ 19
+
+## F20
+Konstituentenklassifikation
+• Wortarten und Distributionen von Konstituenten sollten bestimmt werden, um
+ Abfolgeregularitäten festhalten zu können.
+• Fragen zur Analyse:
+ • Was für ein Element ist X?
+ • Welche Aufgabe hat X im Satz?
+• Jedes Wort in einem Satz hat eine Wortart/morphosyntaktische Kategorie, die die
+ Phrase bestimmen kann, in der das Wort vorkommt
+• > Wörter projizieren ihre Eigenschaften auf eine Phrase und bilden den Kopf
+ (Nomen > Nominalphrase, Adverben > AdvPhrase)
+• Was problemlos austauschbar ist, besitzt dieselbe Distribution > lässt sich
+ desselben Phrasentyps zuordnen
+• Konstituenten haben Satzgliedfunktionen (Subjekt, Prädikat, Adverb…) [und andere
+ syntaktische Rollen (Argument, Modifikator…)]
+ 20
+
+## F21
+Konstituentenklassifikation - Phrasen
+
+ 21
+
+## F22
+Konstituentenklassifikation
+
+ 22
+
+## F23
+Aufgaben
+ Aufgabe
+Bestimmen Sie die einzelnen Konstituenten in den folgenden Sätzen und
+ordnen Sie sie den Phrasen zu. Bestimmen Sie auch die Satzgliedfunktion.
+
+ 1. Sie stellt die Tasse schnell auf den Tisch.
+
+ 2. Peter wird das Paket morgen auf die Post bringen.
+
+ 23
+
+## F24
+Aufgaben
+ Aufgabe
+Was fällt Ihnen auf, wenn Sie sich die folgenden Verben anschauen.
+Worin unterscheiden sie sich?
+
+ 1. Sie gähnt.
+ 2. Es regnet.
+ 3. Sie gibt ihm einen Keks.
+ 4. Sie kennt ihn.
+
+ 24
+
+## F25
+Schlüsselbegriffe
+• Valenz
+ • Fähigkeit, Konstituenten (auch: Argumente) einzufordern/an sich zu binden, um einen
+ grammatischen Satz bilden zu können.
+• Regens
+ • Element, das eine Valenz, bzw. bestimmte Konstituenten/Ergänzungen fordert
+• Dependens
+ • Erfordertes, bzw. abhängiges Element, das sich nach den Anforderungen des Regens
+ richtet.
+• Argument
+ • Obligatorische Konstituente; Dependens; wenn sie ausgelassen werden, wird der Satz
+ ungrammatisch, ist ergänzend
+• Modifikator
+ • Fakultative Konstituente; können ausgelassen werden, wobei der Satz weiterhin
+ grammatisch bleibt; dienen der näheren Beschreibung. Es können theoretisch unendlich
+ wiederholt werden (sind iterierbar). Als Satzglieder: Adverbiale (beschreiben Verb näher,
+ VP Ebene) und Attribute (beschreiben Nomen näher, NP-Ebene) 25
+
+## F26
+Aufgaben
+ Aufgabe
+1. Wie viele Argumente benötigen die jeweiligen Verben? - schlafen,
+ verheimlichen, vorstellen, unterstützen. Fallen Ihnen noch weitere
+ Beispiele ein?
+2. Welche Wörter oder Wortarten erfordern wie Verben noch
+ bestimmte Ergänzungen? Nennen Sie Beispiele.
+3. Bestimmen Sie die Modifikatoren in den folgenden Sätzen:
+ 1. Tom streicht das Haus seiner besten Freundin rot.
+ 2. Es schneit in der Nacht.
+ 3. Sie besuchen gerne die Universität Frankfurts.
+
+ 26
+
+## F27
+Zusammenfassung
+• Die Syntax beschreibt ein Regelsystem, aus dem wir aus kleineren Einheiten
+ grammatische Sätze einer Sprache ableiten können.
+• Konstituenten sind Wortgruppen in Sätzen, die sich über Konstituententests
+ bestimmen lassen.
+• Konstituenten lassen sich auf unterschiedliche Weise klassifizieren – in
+ verschiedene Kategorien (Nominalphrase, Verbalphrase… die Wortart projiziert
+ den Kopf), Satzglieder (Subjekte, Prädikate…) einteilen.
+• Valenz beschreibt die Fähigkeit, Konstituenten an sich zu binden. Verben
+ können intransitiv, transitiv, ditransitiv, nullwertig sein.
+• Argumente sind erforderte Konstituenten, Modifikatoren (Attribute, Adverbien)
+ können dagegen ausgelassen werde.
+ 27
+
+## F28
+Danke fürs Kommen und
+schönes Wochenende!
+Nächste Woche: mehr Syntax – u.a. topologisches Feldermodell
+
+ 28

@@ -1,0 +1,398 @@
+## F1
+Morphologie
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Wintersemester 2026
+
+## F2
+Fragen?
+
+## F3
+Wiederholung/Zusammenfassung
+
+ Wie können
+Was ist ein Morpheme Was ist ein Was ist
+Morphem? unterschiede Allomorph? Flexion?
+ n werden?
+
+ 3
+
+## F4
+Wiederholung/Zusammenfassung
+• Was ist ein Morphem?
+ • Ein Morphem ist das kleinste Element einer Sprache, dass eine außerphonologische
+ Bedeutung (also eine grammatische oder lexikalische) trägt.
+• Wie können Morpheme unterschieden werden?
+ • In frei (bspw. {Haus}) vs. Gebunden ({-lich})
+ • Lexikalisch ({Haus}) vs. Grammatisch ({-t})
+ • Stamm- ({Tier} in bspw. ‚Tiere‘), Derivations- ({-ung}), Flexionsmorphem ({-e} in ‚Tiere‘)
+ und Fugenelemente ({-s-} in ‚Königsstube‘)
+• Was ist ein Allomorph?
+ • Eine Realisierungsvariante desselben Morphems
+• Was ist Flexion?
+ • Bildung einer syntaktischen Wortform, Kategorie wird dabei beibehalten
+ 4
+
+## F5
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• Flexion von Derivation unterscheiden.
+• Aufzählen, welche grammatischen Merkmale in der deutschen
+ Sprache durch Flexion ausgedrückt werden.
+• Die Unterschiede zwischen Komposition, Derivation, Flexion
+ nennen.
+• Derivation und Komposition bestimmen und erklären.
+• Schlüsselbegriffe und Konzepte der Wortbildung erläutern.
+• Strukturbäume zeichnen und Köpfe korrekt markieren.
+• Verschiedene Typen von Kompositionen erkennen
+ 5
+
+## F6
+6
+
+## F7
+Flexion
+• Kategoriehaltend (=verändert nicht die Kategorie/Klasse eines
+ Wortes)
+ Im Vergleich dazu ändert sich bei Derivation und
+ Komposition die Bedeutung oder Wortart
+
+• Bildung von Wortformen (=syntaktischem Wort) auf Basis eines
+ Stamms
+
+ 7
+
+## F8
+Flexion – Nominalflexion
+• Hinsichtlich welcher Kategorien flektieren Nomen?
+
+➢Welche Wortarten sind ebenfalls von Deklination betroffen?
+
+ 8
+
+## F9
+Flexion – Nominalflexion
+• Hinsichtlich welcher Kategorien flektieren Nomen?
+ ➢Kasus (Nominativ, Genitiv, Dativ, Akkusativ) + mehr in anderen
+ Sprachen
+ ➢Numerus (Singular, Plural) + mehr in anderen Sprachen
+ ➢keine Genusmarkierung am Nomen im Deutschen > Genus
+ ist dem Nomen inhärent
+
+➢Welche Wortarten sind ebenfalls von Deklination betroffen?
+ ➢Adjektive, Artikel/Determinierer, Pronomen
+
+ 9
+
+## F10
+Flexion – Verbalflexion
+• Hinsichtlich welcher Merkmale flektieren Verben?
+
+- In welche Kategorien können Verben aufgeteilt werden?
+
+ 10
+
+## F11
+Flexion – Verbalflexion
+• Hinsichtlich welcher Merkmale flektieren Verben?
+ • Person (1, 2, 3)
+ • Numerus (Singular, Plural)
+ • Tempus (Präsens, Perfekt, Plusquamperfekt, Futur I +II, Präteritum…)
+ • Modus (Konjunktiv I + II, Indikativ, Imperativ)
+ • Genus verbi (aktiv, passiv)
+ • (Aspekt)
+• In welche Kategorien können Verben aufgeteilt werden?
+ • Stark vs. Schwach flektiert (+Mischformen, Suppletion)
+
+ • Finite (flektiert) vs. Infinite (nicht flektierte) Verbformen
+ 11
+
+## F12
+Grammatische/morphosyntaktische Merkmale, die
+durch Flexion im Dt. ausgedrückt werden – insgesamt
+ Genus (mask.,
+ Kasus (Nom, Gen, Numerus (Singular, fem., neutr.; 6 =
+ Dat, Akk) Plural) Sexus - natürliches
+ Geschlecht)
+
+ Person (1., 2., 3.) Tempus Modus
+
+ Komparation
+ (Positiv, im dt. nur
+ Genus Verbi
+ Komparativ, lexikalisch: Aspekt
+ Superlativ) 12
+
+## F13
+Klassifikationen von Wortarten anhand von Flexion
+
+ • Flektierbar vs. Nicht flektierbar? Welche Wortarten flektieren
+ nicht?
+ • Konjugierbar vs. Deklinierbar?
+ • Mit festem Genus vs. Nach Genus flektierbar?
+ • Komparierbar vs. Nicht komparierbar
+
+ 13
+
+## F14
+Klassifikationen von Wortarten anhand von Flexion
+ • Flektierbar vs. Nicht flektierbar? Welche Wortarten flektieren
+ nicht?
+ Nicht flektierbar flektierbar
+ Interjektionen, Konjunktionen, Rest (Pronomen, Adjektive, Verben,
+ Präpositionen, Adverbien Partikel Nomen…)
+ • Konjugierbar vs. Deklinierbar?
+ • Nur Verben konjugieren, der Rest folgt der Deklination
+ • Mit festem Genus vs. Nach Genus flektierbar?
+ • Nur Nomen haben ein festes Genus
+ • Komparierbar vs. Nicht komparierbar
+ • Nur Adjektive lassen sich komparieren
+
+ 14
+
+## F15
+Weitere Darstellung
+
+ 15
+
+## F16
+16
+
+## F17
+Was ist Derivation? Wie unterscheidet
+sie sich von Flexion und Komposition?
+
+ 17
+
+## F18
+Was ist Derivation?
+• Derivation schafft neue Lexikoneinträge (=Lemmata), indem sich die
+ Bedeutung oder Wortart eines Worts ändert
+• Erfolgt durch das Anfügen von Affixen (=Affingierung), dadurch häufiger
+ Rückgriff auf gebundene und grammatische Morpheme
+ Flexion bildet keine neuen Lexikoneinträge, sondern nur neue
+ Wortformen. Übrigens: Derivation näher am Stamm als Flexion.
+
+ Komposition nutzt meist freie und lexikalische Morpheme, um neue
+ Lexikoneinträge zu produzieren
+
+ 18
+
+## F19
+Aufgaben
+ Aufgabe
+Nennen Sie Beispiele für Wörter, die durch Derivation entstanden sind.
+
+Können sich Derivationssuffixe beliebig an Wörter anhängen?
+
+ 19
+
+## F20
+Aufgaben
+ Aufgabe
+Nennen Sie Beispiele für Wörter, die durch Derivation entstanden sind.
+
+Können sich Derivationssuffixe beliebig an Wörter anhängen?
+➢Nein, es gibt Beschränkungen!
+ ➢Morphologische Beschränkungen (manche Suffixe sind auf bestimmte Wortarten
+ beschränkt)
+ ➢Beschränkungen nach Herkunft
+ ➢Nach morphologischer Beschaffenheit der Basis
+ ➢Nach semantischer Eigenschaft der Basis (*Gekenne)
+ ➢Nach phonologischer Beschaffenheit der Basis
+ ➢Nach syntaktischen Eigenschaften der Basis (*lachbar)
+ ➢Pragmatische Beschränkungen
+ ➢Lexikalische Beschränkungen (#Stehler) 20
+
+## F21
+Auch relevant in der Flexion!
+ Manche Wortbildungsmuster sind produktiver als
+
+ Was ist Produktivität? andere!
+ {-e} und {-s} als produktive Pluralmorpheme
+ Schwache Konjugation produktiver als starke
+
+• Fähigkeit von Wortbildungselementen zur Neubildung sprachlicher
+ Ausdrücke
+➢Wahrscheinlichkeit oder Häufigkeit, ein bestimmtes Element zu
+ nutzen, bzw. wie bevorzugt es ist, um neue Formen zu bilden
+Beispiele:
+ • Unproduktiv: Suffix –t, um aus Verben Nomen zu machen (wie in ‚Fahrt‘)
+ • Gelegentlich produktiv: -nis
+ • Produktiv: Suffix –ung, um aus Verben Nomen zu machen (wie in ‚Genesung‘)
+
+ 21
+
+## F22
+Was ist Konversion?
+
+• Unterart der Derivation
+• Änderung der Wortart ohne (sichtbares) Derivationsaffix
+• Bspw. (zu) treffen (V) vs. (das) Treffen (N), zu staunen (V) vs.
+ (das) Staunen (N)
+
+ 22
+
+## F23
+Aufgaben
+ Aufgabe
+Was fällt Ihnen auf, wenn Sie sich folgende Wörter insbesondere
+in Hinblick auf ihre Wortarten und Suffixe anschauen?
+
+ schlafen schlaflos
+
+ verschlafen Schlafloser
+
+ 23
+
+## F24
+Aufgaben
+ Aufgabe
+Was fällt Ihnen auf, wenn Sie sich folgende Wörter insbesondere
+in Hinblick auf ihre Wortarten und Suffixe anschauen?
+
+ schlafen (V) schlaflos (A)
+
+ verschlafen (V) Schlafloser (N)
+ Das Derivationssuffix bzw. das am weitesten rechts stehende
+ Morphem bestimmt die Wortart!
+ Welche Prinzipien greifen hier? 24
+
+## F25
+Schlüsselbegriffe
+
+• Kopfvererbungsprinzip:
+ • Morpho-syntaktische Eigenschaften eines Wortes werden vom
+ Kopf des Wortes auf das Wort übertragen/projiziert
+• Im Deutschen gilt in der Morphologie die sog. Right-Hand-Head-
+ Rule
+ • der Kopf eines Worts steht rechts
+• Köpfe selegieren/suchen aus, an welche Stämme sie sich hängen
+
+ 25
+
+## F26
+Aufgaben
+ Aufgabe
+Gebt den Strukturbaum für die folgenden Worte an:
+ verschlafen, Schlafloser, Furchtsamkeit
+
+ 26
+
+## F27
+Aufgaben
+ Aufgabe
+Gebt den Strukturbaum für die folgenden Worte an:
+ verschlafen, Schlafloser, Furchtsamkeit
+
+ 27
+
+## F28
+28
+
+## F29
+Was ist Komposition?
+• Komposition schafft neue Lexikoneinträge (=Lemmata), indem sich die
+ Bedeutung oder Wortart eines Worts ändert
+• Erfolgt durch die Kombination von lexikalischen/(meist) freien Morphemen
+• Right-Hand-Head Rule gilt auch hier (grammatisch)
+
+ Flexion bildet keine neuen, komplexen Lexeme, sondern nur neue
+ Wortformen.
+
+ Derivation nutzt meist (gebundene) Affixe, um neue Lexikoneinträge zu
+ produzieren.
+ 29
+
+## F30
+Aufgaben
+ Aufgabe
+Nennen Sie Beispiele für Wörter, die durch Komposition entstanden sind.
+
+Geben Sie den Kopf der Wörter an! Haben sie alle einen Kern?
+
+ 30
+
+## F31
+Aufgaben
+ Aufgabe
+Nennen Sie Beispiele für Wörter, die durch Komposition entstanden sind.
+Bspw. Trockeneis, eiskalt, Landungsfeld (Landung + feld)
+
+Geben Sie den Kopf der Wörter an! Haben sie alle einen Kern?
+ ➢Kern: trägt Grundbedeutung eines Kompositums, projiziert also
+ semantische Eigenschaften
+ ➢Komposita mit Kern (häufig: Kopf=Kern) > endozentrisches Kompositum
+ ➢Aber! Auch Komposita ohne Kern > exozentrische Komposita
+ Nennen Sie ein Beispiel für ein exozentrisches Kompositum!
+ 31
+
+## F32
+Verschiedene Typen von Komposita
+Determinativ-: besteht aus näher bestimmendem Determinans und näher
+bestimmten Determinatum (Kopf=Kern) (Edelgas)
+
+Rektions-: erstes Glied als syntaktisches Objekt (Mathelehrerin lehrt Mathe)
+
+Kopulativ-: Stämme nebengeordnet (blaugrün)
+
+Possessiv-: exozentrisch, Teil bestimmt das Ganze (Milchgesicht > bezeichnet eine
+Person (das Ganze), die ein blasses Gesicht (einen Teil) hat)
+
+Univerbierung: Grenzfall, Zusammenziehen von Wörtern/Phrasen,
+Grammatikalisierung
+ 32
+
+## F33
+Aufgabe
+ Aufgaben
+Bestimmen Sie den Typ der folgenden Komposita.
+1. Rennradfahrer
+2. Rotschopf
+3. Blechblasinstrument
+4. Gelbgrün
+5. Angsthase
+Wie lassen sich im Kontrast diese Wörter näher bestimmen?
+Spork, HZ, spielen > Spiel, plemplem
+
+ 33
+
+## F34
+Aufgaben
+ Lösung
+1. Rennradfahrer > Rektionskompositum
+2. Rotschopf > Possessivkompositum
+3. Blechblasinstrument > Determinativkompositum
+4. Gelbgrün > je nach Lesart: Kopulativ- (gelb UND grün) oder
+ Determinativ (gelbliches Grün)
+5. Angsthase > exozentrisch
+
+Spork > Kofferwort
+HZ > Akronym
+Spiel > Konversion
+Plemplem > Reduplikation 34
+
+## F35
+Zusammenfassung
+• Durch Flexion werden neue Wortformen gebildet, wobei sich die Kategorie
+ oder Bedeutung des Wortes nicht ändert.
+• Wörter/Wortarten lassen sich anhand ähnlichem Flexionsverhalten in
+ Gruppen zusammenziehen und von anderen unterscheiden (bspw. Verben
+ heben sich von anderen Klassen ab, da sie konjugiert statt dekliniert werden
+• Komposition und Derivation schaffen anders als Flexion neue
+ Lexikoneinträge, wobei Komposition v.a. auf lexikalische und freie Morpheme
+ und Derivation auf gebundene und grammatische zurückgreifen.
+• Der ‚Kopf‘ eines Wortes selegiert Wortelemente und bestimmt die
+ grammatischen Merkmale des gesamten Worts > Kopfvererbungsprinzip.
+• Right-Hand-Head-Rule: Kopf im dt. steht rechts.
+• Endozentrische Komposita haben einen Kern, exozentrische nicht.
+• Strukturbäume können Ambiguität auflösen, indem sie Hierarchien in der
+ Wortbildung aufzeichnen
+
+ 35
+
+## F36
+Danke fürs Kommen und
+schönes Wochenende!
+Nächste Woche: Syntax
+
+ 36
