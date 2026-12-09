@@ -13,6 +13,9 @@ DUNKEL, KREIDE, BLAU, ROT, GELB = "#121418", "#F1EFEA", "#2F6BEA", "#D9483B", "#
 
 
 def symbol(groesse):
+    # ab 3.29: Fabians Logo (aufgeschlagenes Buch mit Hantel, gym/symbol.png, 09.12.2026); die alte Zeichnung bleibt als Ersatz
+    eigen = os.path.join(os.path.dirname(os.path.abspath(__file__)), "symbol.png")
+    if os.path.exists(eigen): return Image.open(eigen).convert("RGB").resize((groesse, groesse), Image.LANCZOS)
     # Hantel aus Hantelscheiben (rot 25 kg, blau 20 kg, gelb 15 kg) auf dunklem Grund, 4-fach gezeichnet und verkleinert
     n = groesse * 4
     bild = Image.new("RGB", (n, n), DUNKEL)
@@ -176,8 +179,8 @@ def main():
         symbol(groesse).save(os.path.join(ZIEL, name), optimize=True)
     manifest = {"name": "Kraftbuch", "short_name": "Kraftbuch", "description": "Dein Trainingstagebuch fürs Gym", "lang": "de",
                 "start_url": "./", "scope": "./", "display": "standalone", "background_color": DUNKEL, "theme_color": DUNKEL,
-                "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-                          {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
+                "icons": [{"src": "icon-192.png?2", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+                          {"src": "icon-512.png?2", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
     json.dump(manifest, open(os.path.join(ZIEL, "manifest.webmanifest"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # Offline-Hilfe (ab 3.26, Fabian: „richtiges App-Gefühl, das auch offline funktioniert“, „auch ohne WLAN Übungen aussuchen“):
     # Die App startet sofort aus dem Speicher und holt sich im Hintergrund den neuen Stand (wie native Apps). Katalog, Studien und die kleinen
