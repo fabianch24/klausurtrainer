@@ -16,7 +16,7 @@ const SCHRITTE = {
 const liste = (a) => a.map((s, i) => (i + 1) + ". " + s).join("\n");
 const listeHtml = (a) => "<ol style=\"margin:6px 0 16px;padding-left:22px\">" + a.map((s) => "<li style=\"margin:4px 0\">" + esc(s) + "</li>").join("") + "</ol>";
 const rahmen = (inhalt) => "<!doctype html><html lang=\"de\"><body style=\"margin:0;background:#f5f1ea\"><div style=\"max-width:520px;margin:0 auto;padding:24px 20px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#1d1d1f\">" + inhalt
-  + "<p style=\"color:#6e6e73;font-size:13px;margin-top:28px\">Kraftbuch · " + esc(SEITE.replace("https://", "")) + "</p></div></body></html>";
+  + "<table role=\"presentation\" style=\"margin-top:28px;border-top:1px solid #ddd6ca;padding-top:14px\"><tr><td style=\"padding-right:10px\"><img src=\"" + SEITE + "/icon-192.png\" width=\"36\" height=\"36\" alt=\"Kraftbuch\" style=\"border-radius:9px;display:block\"></td><td style=\"color:#6e6e73;font-size:13px;line-height:1.4\"><strong style=\"color:#1d1d1f\">Kraftbuch</strong><br>" + esc(SEITE.replace("https://", "")) + "</td></tr></table></div></body></html>";
 
 export function willkommen(name) {
   const text = gruss(name) + "\n\nschön, dass du im Kraftbuch angemeldet bist. Damit es sich wie eine echte App anfühlt (eigenes Symbol, ohne Browserleiste, schneller Start), füge die Seite zum Home-Bildschirm hinzu. Das dauert eine halbe Minute.\n\n"
