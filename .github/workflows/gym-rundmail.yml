@@ -9,6 +9,11 @@ on:
         default: vorschau
         type: choice
         options: [vorschau, test, senden]
+      vorlage:
+        description: "symbol (Rundmail neues Symbol) oder willkommen (nur Test der Willkommensmail)"
+        default: symbol
+        type: choice
+        options: [symbol, willkommen]
       empfaenger:
         description: "Adressen, durch Komma getrennt"
         default: ""
@@ -29,5 +34,6 @@ jobs:
           MAIL_KONTO: ${{ secrets.MAIL_KONTO }}
           MAIL_PASSWORT: ${{ secrets.MAIL_PASSWORT }}
           MODUS: ${{ inputs.modus }}
+          VORLAGE: ${{ inputs.vorlage }}
           EMPFAENGER: ${{ inputs.empfaenger }}
         run: node gym/mail/rundmail.mjs
