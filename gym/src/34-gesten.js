@@ -25,28 +25,39 @@
   }, true);
 
   // Wischen zum Löschen
-  let w = null, offen = null;
+  // ab 3.28 (Fabian: „wenn man wischt und dann auf Löschen tippt, hakt man den Satz ab“): Das rote Feld fängt keine Berührung (pointer-events: none),
+  // deshalb landete der Tipp auf dem Haken darunter. Jetzt prüft schon touchstart, ob der Finger im roten Feld liegt; touchend löscht dann sofort und
+  // unterdrückt den Klick. Jeder andere Tipp schließt die offene Zeile nur, ohne etwas darunter auszulösen.
+  let w = null, offen = null, loeschTipp = null, schluck = 0;
   const zu = (el) => { if (!el) return; el.style.transition = "transform .22s cubic-bezier(.2, .8, .2, 1)"; el.style.transform = ""; el.classList.remove("wisch-offen"); if (offen === el) offen = null; };
+  const imRoten = (el, x, y) => { const r = el.getBoundingClientRect(); return x > r.right - 2 && y >= r.top - 4 && y <= r.bottom + 4; };
   document.addEventListener("touchstart", (e) => {
-    const el = e.touches.length === 1 && e.target.closest && e.target.closest("[data-wisch]");
-    if (offen && offen !== el) zu(offen);
-    if (!el) return; const t = e.touches[0]; w = { el, x: t.clientX, y: t.clientY, dx: 0, an: false, start: el === offen ? -88 : 0 };
+    const t = e.touches[0], el = e.touches.length === 1 && e.target.closest && e.target.closest("[data-wisch]"); loeschTipp = null; schluck = 0;
+    if (offen) {
+      if (e.touches.length === 1 && imRoten(offen, t.clientX, t.clientY)) { loeschTipp = { el: offen, x: t.clientX, y: t.clientY }; w = null; return; }
+      if (offen !== el) { zu(offen); schluck = Date.now(); } else schluck = Date.now();
+    }
+    if (!el) { w = null; return; } w = { el, x: t.clientX, y: t.clientY, dx: 0, an: false, start: el === offen ? -88 : 0 };
   }, { passive: true });
   document.addEventListener("touchmove", (e) => {
+    if (loeschTipp) { const t = e.touches[0]; if (Math.abs(t.clientX - loeschTipp.x) > 10 || Math.abs(t.clientY - loeschTipp.y) > 10) loeschTipp = null; }
     if (!w) return; const t = e.touches[0], dx = t.clientX - w.x, dy = t.clientY - w.y;
     if (!w.an) { if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { w = null; return; } if (Math.abs(dx) < 10) return; w.an = true; w.el.style.transition = "none"; w.el.classList.add("wischt"); }
     e.preventDefault(); w.dx = Math.min(0, w.start + dx); w.el.style.transform = "translateX(" + w.dx + "px)";
   }, { passive: false });
-  document.addEventListener("touchend", () => {
-    if (!w) return; const { el, dx, an } = w; w = null; el.classList.remove("wischt"); if (!an) return;
+  document.addEventListener("touchend", (e) => {
+    if (loeschTipp) { const el = loeschTipp.el; loeschTipp = null; e.preventDefault(); offen = null; schluck = Date.now(); vib(12);
+      el.style.transition = "transform .18s ease-in, opacity .18s"; el.style.transform = "translateX(-100%)"; el.style.opacity = "0"; setTimeout(() => el.dispatchEvent(new Event("wisch")), 160); return; }
+    if (!w) return; const { el, dx, an } = w; w = null; el.classList.remove("wischt"); if (!an) { if (el === offen) zu(el); return; }
     const breite = el.getBoundingClientRect().width;
     if (dx < -Math.min(220, breite * 0.55)) { el.style.transition = "transform .2s ease-in"; el.style.transform = "translateX(-100%)"; vib(12); offen = null; setTimeout(() => el.dispatchEvent(new Event("wisch")), 180); }
     else if (dx < -50) { el.style.transition = "transform .22s cubic-bezier(.2, .8, .2, 1)"; el.style.transform = "translateX(-88px)"; el.classList.add("wisch-offen"); offen = el; }
     else zu(el);
-  }, { passive: true });
-  document.addEventListener("click", (e) => { // offene Zeile: Tippen auf „Löschen“ löscht, sonst schließt sich die Zeile
-    if (!offen) return; const el = offen, r = el.getBoundingClientRect();
-    if (e.clientX > r.right && Math.abs(e.clientY - (r.top + r.height / 2)) < r.height / 2 + 4) { e.preventDefault(); e.stopPropagation(); offen = null; vib(12); el.dispatchEvent(new Event("wisch")); return; }
+  }, { passive: false });
+  document.addEventListener("click", (e) => {
+    if (Date.now() - schluck < 700) { schluck = 0; e.preventDefault(); e.stopPropagation(); return; } // Tipp, der nur eine offene Zeile geschlossen hat
+    if (!offen) return; const el = offen; // Maus: Klick auf „Löschen“ löscht, sonst schließt sich die Zeile
+    if (imRoten(el, e.clientX, e.clientY)) { e.preventDefault(); e.stopPropagation(); offen = null; vib(12); el.dispatchEvent(new Event("wisch")); return; }
     e.preventDefault(); e.stopPropagation(); zu(el);
   }, true);
 
@@ -62,7 +73,7 @@
   document.addEventListener("touchend", () => {
     if (!b) return; const { d, dy } = b; b = null; d.style.transition = "transform .25s cubic-bezier(.2, .8, .2, 1)";
     const hg = d.closest(".dialog-hg");
-    if (dy > 110 && hg && !(S.dialog && S.dialog.art === "fertig")) { d.style.transform = "translateY(110%)"; setTimeout(() => hg.click(), 160); } else d.style.transform = "";
+    if (dy > 110 && hg && !(S.dialog && S.dialog.art === "fertig")) { d.style.transform = "translateY(110%)"; setTimeout(() => { hg.unten = true; hg.click(); }, 160); } else d.style.transform = "";
   }, { passive: true });
 
   // Oben herunterziehen zum Aktualisieren (wie bei Instagram), nur wo die Ansicht S.aktualisieren setzt

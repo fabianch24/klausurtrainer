@@ -149,17 +149,18 @@ function essenKarte(e) {
       h("button", { type: "button", class: "text-knopf klein" + (frage ? " fehler" : ""), "data-k": "essen-loeschen-" + e.id, onclick: () => { if (frage) essenLoeschen(e.id); else { S.essenLoeschFrage = e.id; render(); } } }, frage ? "Wirklich löschen?" : "Löschen")));
 }
 // Karte auf der Trainingsseite: heute gegessen, schnell ein Foto machen
+// ab 3.28 (Fabian: „Mobility und Essen heute sollen versteckter sein, die App ist vor allem fürs Training“): eine schlichte Zeile unten auf der Trainingsseite
 function essenTeil() {
   const heute = new Date(jetzt()); heute.setHours(0, 0, 0, 0);
   const liste = mahlzeiten().filter((e) => e.zeit >= heute.getTime());
-  return h("section", { class: "karte stapel", "data-k": "essen-heute" },
-    h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Essen heute"), h("button", { type: "button", class: "text-knopf", "data-k": "essen-tagebuch", onclick: () => zeige("essen") }, "Tagebuch")),
-    liste.length ? h("div", { class: "essen-leiste" }, liste.slice().reverse().map((e) => { const b = e.foto ? fotoFuer(e.id) : null;
-      return h("button", { type: "button", class: "essen-mini", "data-k": "essen-mini-" + e.id, onclick: () => zeige("essen"), "aria-label": ESSEN_ART_NAME[e.art] + " um " + uhrzeitText(e.zeit) },
-        b ? h("img", { src: b, alt: "" }) : h("span", { class: "essen-mini-leer" }, ic("kamera")), h("span", { class: "klein" }, uhrzeitText(e.zeit))); }))
-      : h("p", { class: "klein leise" }, "Noch nichts eingetragen. Fotografier deine Mahlzeit, dann siehst du hier, was du heute gegessen hast."),
-    h("div", { class: "zeile umbruch" }, ...essenFotoWahl(null, [ic("kamera"), "Mahlzeit fotografieren"], "essen-foto"),
-      knopf("Ohne Foto", () => { S.dialog = { art: "essen", zeit: jetzt() }; render(); }, "essen-ohne-foto", "klein text-knopf")));
+  const kamera = essenFotoWahl(null, [ic("kamera")], "essen-foto"); kamera.forEach((x) => { if (x.tagName === "BUTTON") { x.className = "rund neben-knopf"; x.setAttribute("aria-label", "Mahlzeit fotografieren"); } });
+  return h("section", { class: "neben-zeile", "data-k": "essen-heute" },
+    h("button", { type: "button", class: "neben-haupt", "data-k": "essen-tagebuch", onclick: () => zeige("essen") },
+      h("span", { class: "stapel eng dehn" }, h("span", { class: "fett" }, "Essen heute"),
+        h("span", { class: "klein leise" }, liste.length ? liste.length + (liste.length === 1 ? " Mahlzeit" : " Mahlzeiten") : "Noch nichts eingetragen")),
+      liste.length ? h("span", { class: "essen-leiste klein-leiste" }, liste.slice(-3).reverse().map((e) => { const b = e.foto ? fotoFuer(e.id) : null;
+        return h("span", { class: "essen-mini", "data-k": "essen-mini-" + e.id }, b ? h("img", { src: b, alt: "" }) : h("span", { class: "essen-mini-leer" }, ic("kamera"))); })) : null),
+    ...kamera);
 }
 function viewEssen() {
   const alle = mahlzeiten(), tage = S.para.tage || ESSEN_TAGE, grenze = new Date(jetzt()); grenze.setHours(0, 0, 0, 0);

@@ -113,6 +113,57 @@ GRUPPEN_NAME = {"curl": ("Bizepscurl", "Biceps Curl"), "overhead-tricep-extensio
                 "romanian-deadlift": ("Rumänisches Kreuzheben", "Romanian Deadlift"), "bulgarian-split-squat": ("Bulgarische Kniebeuge", "Bulgarian Split Squat")}
 FEST = {rid: k for k, ids in ZUSAMMEN.items() for rid in ids}
 
+
+# Kompakte Liste (ab Kraftbuch 3.28, Fabian 09.12.2026: „so so viele Übungen … nur die wesentlichen und bekannten Übungen, spezielle Übungen
+# ebenfalls in Varianten“, zum Beispiel doppelt Butterfly und Butterfly-Maschine). UMLEITEN hängt Sondergruppen an eine bekannte Übung an
+# (Gruppenschlüssel → Zielgruppe), KERN sind die Gruppen und Übungen, die in der Liste stehen. Alles andere bleibt für alte Trainings und die
+# Suche erhalten, steht aber nur unter „Weitere Übungen zeigen“. Kennungen ändern sich nicht (gespeicherte Trainings, Pläne, Videos in gym/media).
+UMLEITEN = {
+    "decline-bench-press": "bench-press", "floor-press": "bench-press", "incline-fly": "fly", "decline-fly": "fly", "bench-dips": "dips",
+    "close-grip-push-ups": "push-up", "decline-push-up": "push-up", "diamond-push-ups": "push-up", "incline-push-ups": "push-up", "knee-push-ups": "push-up",
+    "wide-grip-push-ups": "push-up", "pike-push-ups": "push-up",
+    "straight-arm-pulldown": "lat-pulldown", "seated-row": "seated-cable-row", "reverse-grip-bent-over-row": "bent-over-row", "bench-pull": "chest-supported-row",
+    "pause-deadlift": "deadlift", "deficit-deadlift": "deadlift", "hex-bar-deadlift": "deadlift", "sumo-deadlift": "deadlift", "rack-pull": "deadlift",
+    "superman": "back-extension", "behind-the-back-shrug": "shrug", "chest-supported-shrug": "shrug", "loaded-shrug": "shrug",
+    "arnold-press": "shoulder-press", "loaded-lateral-raise": "lateral-raise",
+    "spider-curl": "curl", "concentration-curl": "curl", "incline-curl": "curl", "reverse-curl": "curl",
+    "cross-body-hammer-curl": "hammer-curl", "incline-hammer-curl": "hammer-curl", "preacher-hammer-curl": "hammer-curl",
+    "overhead-extension": "overhead-tricep-extension", "lying-tricep-extension": "skull-crusher", "triceps-extension": "dip-machine",
+    "box-squat": "squat", "bodyweight-squat": "squat", "sumo-squat": "squat", "goblet-squat": "squat",
+    "nordic-hamstring-curl": "leg-curl", "stiff-leg-deadlift": "romanian-deadlift", "single-leg-romanian-deadlift": "romanian-deadlift",
+    "single-leg-deadlift": "romanian-deadlift", "good-morning": "romanian-deadlift",
+    "walking-lunge": "lunge", "reverse-lunge": "lunge", "side-lunge": "lunge", "split-squat": "lunge", "goblet-lunge": "lunge", "step-ups": "lunge",
+    "glute-bridge": "hip-thrust", "glute-kickback": "kickback", "standing-hip-abduction": "hip-abduction",
+    "seated-calf-raise": "calf-raise", "donkey-calf-raise": "calf-raise",
+    "bicycle-crunch": "crunches", "cross-body-crunch": "crunches", "decline-crunch": "crunches", "reverse-crunches": "crunches", "sit-ups": "crunches",
+    "v-ups": "crunches", "jackknife-sit-up": "crunches", "seated-crunch": "crunch",
+    "hanging-knee-raise": "hanging-leg-raise", "captains-chair": "hanging-leg-raise", "lying-leg-raise": "hanging-leg-raise", "toes-to-bar": "hanging-leg-raise",
+    "side-plank": "plank", "plank-knee-tuck": "plank", "side-plank-leg-lift": "plank", "copenhagen-plank": "plank",
+    "ab-rollout": "ab-wheel-rollout", "suitcase-carry": "farmers-walk",
+}
+KERN = [
+    "bench-press", "incline-bench-press", "pec-deck", "fly", "chest-press", "dips", "push-up",
+    "pull-up", "lat-pulldown", "seated-cable-row", "bent-over-row", "row", "chest-supported-row", "t-bar-row", "deadlift", "back-extension", "shrug",
+    "shoulder-press", "lateral-raise", "reverse-fly", "face-pull", "front-raise", "upright-row",
+    "curl", "preacher-curl", "hammer-curl", "tricep-pushdown", "overhead-tricep-extension", "skull-crusher", "close-grip-bench-press", "dip-machine",
+    "squat", "front-squat", "hack-squat", "leg-press", "leg-extension", "leg-curl", "romanian-deadlift", "lunge", "bulgarian-split-squat", "hip-thrust",
+    "kickback", "hip-abduction", "hip-adduction", "calf-raise",
+    "crunches", "crunch", "hanging-leg-raise", "plank", "ab-wheel-rollout", "russian-twist", "farmers-walk",
+    "running", "walking", "treadmill-running", "incline-treadmill-walk", "cycling", "stationary-bike", "elliptical-trainer", "rowing", "stair-climber",
+]
+KERN_SET = set(KERN)
+OHNE_GRUPPE = set()
+GRUPPEN_NAME.update({"push-up": ("Liegestütz", "Push-Up"), "fly": ("Fliegende", "Fly"), "deadlift": ("Kreuzheben", "Deadlift"), "shrug": ("Shrug", "Shrug"),
+    "crunches": ("Crunches", "Crunches"), "crunch": ("Crunch am Kabel", "Cable Crunch"), "hanging-leg-raise": ("Beinheben", "Leg Raise"), "plank": ("Plank", "Plank"),
+    "lunge": ("Ausfallschritt", "Lunge"), "kickback": ("Gluteus-Kickback", "Glute Kickback"), "hip-abduction": ("Abduktion", "Hip Abduction"),
+    "calf-raise": ("Wadenheben", "Calf Raise"), "chest-supported-row": ("Brustgestütztes Rudern", "Chest-Supported Row"), "row": ("Einarmiges Rudern", "Single-Arm Row"),
+    "back-extension": ("Rückenstrecker", "Back Extension"), "farmers-walk": ("Farmer's Walk", "Farmer's Walk"), "skull-crusher": ("Skull Crusher", "Skull Crusher"),
+    "hammer-curl": ("Hammer-Curl", "Hammer Curl"), "ab-wheel-rollout": ("Bauchroller", "Ab Wheel"), "chest-press": ("Brustpresse", "Chest Press"),
+    "shoulder-press": ("Schulterdrücken", "Shoulder Press"), "face-pull": ("Face Pull", "Face Pull"), "upright-row": ("Aufrechtes Rudern", "Upright Row"),
+    "close-grip-bench-press": ("Enges Bankdrücken", "Close-Grip Bench Press"), "front-squat": ("Frontkniebeuge", "Front Squat"), "russian-twist": ("Russian Twist", "Russian Twist")})
+# Doppelt (Fabian: „Butterfly und Butterfly an der Maschine“): ausgeblendet wie AUS, alte Trainings bleiben lesbar
+AUS = AUS | {"machine-chest-fly"}
+
 # SELTEN: Übungen, die man im Studio kaum macht (Yoga, Pilates, Halteübungen, Turnen, Kettlebell-Komplexe, Bänder, Schlingentrainer, Dehnen,
 # Sprünge, olympisches Heben). Sie stehen nicht in der Liste, die Suche findet sie aber, und „Seltene Übungen zeigen“ blendet sie ein.
 SELTEN_GERAET = {"suspension_trainer", "rings", "bosu_ball", "stability_ball", "sandbag", "sled", "battle_rope", "climbing_rope", "wall_ball", "medicine_ball", "slam_ball", "jump_rope", "resistance_band", "loop_band"}
@@ -186,9 +237,57 @@ VT = {
     "tricep-pushdown": ("Stange", "Bar"), "v-bar-tricep-pushdown": ("V-Griff", "V-bar"), "single-arm-tricep-pushdown": ("Einarmig", "Single-arm"),
 }
 
+VT.update({"seated-calf-raise": ("Sitzend", "Seated"), "donkey-calf-raise": ("Esel", "Donkey"), "plate-loaded-donkey-calf-raise": ("Esel an der Maschine", "Donkey machine"),
+    "arnold-press": ("Arnold Press", "Arnold press"), "goblet-squat": ("Goblet Kettlebell", "Goblet, kettlebell"), "db-goblet-squat": ("Goblet Kurzhantel", "Goblet, dumbbell"),
+    "pec-deck": ("Maschine", "Machine"), "glute-bridge": ("Glute Bridge", "Glute bridge"), "single-leg-glute-bridge": ("Glute Bridge einbeinig", "Glute bridge, single-leg"),
+    "barbell-glute-bridge": ("Glute Bridge Langhantel", "Glute bridge, barbell")})
+
+VT.update({  # ab 3.28: kurze Knöpfe in den zusammengelegten Gruppen
+    "bench-press": ("Langhantel", "Barbell"), "db-bench-press": ("Kurzhantel", "Dumbbell"), "smith-machine-bench-press": ("Multipresse", "Smith machine"), "ez-bar-bench-press": ("SZ-Stange", "EZ bar"),
+    "single-arm-dumbbell-bench-press": ("Kurzhantel einarmig", "Dumbbell, single-arm"), "decline-bench-press": ("Negativ Kurzhantel", "Decline, dumbbell"),
+    "decline-bench-press-barbell": ("Negativ Langhantel", "Decline, barbell"), "decline-bench-press-ez-bar": ("Negativ SZ-Stange", "Decline, EZ bar"),
+    "smith-machine-decline-bench-press": ("Negativ Multipresse", "Decline, Smith machine"), "floor-press": ("Am Boden Langhantel", "Floor, barbell"),
+    "dumbbell-floor-press": ("Am Boden Kurzhantel", "Floor, dumbbell"), "floor-ez-bar-press": ("Am Boden SZ-Stange", "Floor, EZ bar"),
+    "reverse-curl": ("Obergriff Langhantel", "Reverse, barbell"), "db-reverse-curl": ("Obergriff Kurzhantel", "Reverse, dumbbell"), "ez-bar-reverse-curl": ("Obergriff SZ-Stange", "Reverse, EZ bar"),
+    "spider-curl": ("Spider Kurzhantel", "Spider, dumbbell"), "ez-bar-spider-curl": ("Spider SZ-Stange", "Spider, EZ bar"), "incline-db-curl": ("Schrägbank", "Incline"),
+    "concentration-curl": ("Konzentration", "Concentration"),
+    "lunge": ("Körpergewicht", "Bodyweight"), "db-lunge": ("Kurzhantel", "Dumbbell"), "barbell-lunge": ("Langhantel", "Barbell"), "reverse-lunge": ("Rückwärts Kurzhantel", "Reverse, dumbbell"),
+    "barbell-reverse-lunge": ("Rückwärts Langhantel", "Reverse, barbell"), "bodyweight-reverse-lunge": ("Rückwärts", "Reverse"), "smith-machine-reverse-lunge": ("Rückwärts Multipresse", "Reverse, Smith machine"),
+    "walking-lunge": ("Gehend", "Walking"), "side-lunge": ("Seitlich", "Side"), "split-squat": ("Split Squat", "Split squat"), "dumbbell-split-squat": ("Split Squat Kurzhantel", "Split squat, dumbbell"),
+    "smith-machine-split-squat": ("Split Squat Multipresse", "Split squat, Smith machine"), "step-ups": ("Step-Ups", "Step-ups"),
+    "squat": ("Langhantel", "Barbell"), "db-squat": ("Kurzhantel", "Dumbbell"), "smith-machine-squat": ("Multipresse", "Smith machine"), "barbell-box-squat": ("Box Langhantel", "Box, barbell"),
+    "box-squat": ("Box", "Box"), "bodyweight-squat": ("Körpergewicht", "Bodyweight"), "sumo-squat": ("Sumo Langhantel", "Sumo, barbell"), "db-sumo-squat": ("Sumo Kurzhantel", "Sumo, dumbbell"),
+    "db-goblet-squat": ("Goblet", "Goblet"),
+    "deadlift": ("Langhantel", "Barbell"), "deficit-deadlift": ("Defizit", "Deficit"), "pause-deadlift": ("Mit Pause", "Paused"), "rack-pull": ("Rack Pull", "Rack pull"),
+    "sumo-deadlift": ("Sumo", "Sumo"), "hex-bar-deadlift": ("Trap-Bar", "Trap bar"), "dumbbell-deadlift": ("Kurzhantel", "Dumbbell"),
+    "romanian-deadlift": ("Langhantel", "Barbell"), "dumbbell-romanian-deadlift": ("Kurzhantel", "Dumbbell"), "smith-machine-rdl": ("Multipresse", "Smith machine"),
+    "ez-bar-romanian-deadlift": ("SZ-Stange", "EZ bar"), "stiff-leg-deadlift": ("Gestreckte Beine", "Stiff-leg"), "good-morning": ("Good Morning", "Good morning"),
+    "smith-machine-good-morning": ("Good Morning Multipresse", "Good morning, Smith machine"), "single-leg-romanian-deadlift": ("Einbeinig", "Single-leg"),
+    "one-arm-single-leg-dumbbell-romanian-deadlift": ("Einbeinig einarmig", "Single-leg, single-arm"),
+    "plank": ("Unterarmstütz", "Plank"), "side-plank": ("Seitstütz", "Side plank"), "side-plank-leg-lift": ("Seitstütz mit Beinheben", "Side plank, leg lift"),
+    "single-arm-plank": ("Einarmig", "Single-arm"), "plank-knee-tuck": ("Mit Knieanziehen", "Knee tuck"), "copenhagen-plank": ("Copenhagen", "Copenhagen"),
+    "hanging-leg-raise": ("Hängend, Beine gestreckt", "Hanging, straight legs"), "hanging-knee-raise": ("Hängend, Knie", "Hanging, knees"),
+    "captains-chair-leg-raise": ("Am Stütz, Beine gestreckt", "Captain's chair, straight legs"), "captains-chair-knee-raise": ("Am Stütz, Knie", "Captain's chair, knees"),
+    "lying-leg-raise": ("Liegend", "Lying"), "toes-to-bar": ("Toes to Bar", "Toes to bar"),
+    "push-up": ("Normal", "Standard"), "close-grip-push-ups": ("Eng", "Close grip"), "decline-push-up": ("Füße erhöht", "Feet elevated"), "diamond-push-ups": ("Diamant", "Diamond"),
+    "incline-push-ups": ("Hände erhöht", "Hands elevated"), "knee-push-ups": ("Auf den Knien", "Knees"), "pike-push-ups": ("Pike", "Pike"), "wide-grip-push-ups": ("Breit", "Wide grip"),
+    "crunches": ("Crunch", "Crunch"), "machine-seated-crunch": ("Maschine", "Machine"), "cable-crunch": ("Kabel", "Cable"),
+    "cable-fly": ("Kabel", "Cable"), "db-fly": ("Kurzhantel flach", "Dumbbell, flat"), "incline-dumbbell-fly": ("Kurzhantel schräg", "Dumbbell, incline"), "decline-db-fly": ("Kurzhantel negativ", "Dumbbell, decline"),
+    "straight-arm-pulldown": ("Gestreckte Arme", "Straight-arm"),
+    "shrug": ("Langhantel", "Barbell"), "behind-the-back-barbell-shrug": ("Langhantel hinter dem Rücken", "Barbell, behind the back"), "db-shrug": ("Kurzhantel", "Dumbbell"),
+    "chest-supported-dumbbell-shrug": ("Kurzhantel, Brust auf der Bank", "Dumbbell, chest supported"),
+    "chest-supported-machine-row": ("Maschine", "Machine"), "chest-supported-db-row": ("Kurzhantel", "Dumbbell"), "single-arm-chest-supported-dumbbell-row": ("Kurzhantel einarmig", "Dumbbell, single-arm"),
+    "bench-pull": ("Langhantel auf der Bank", "Barbell, bench"), "dumbbell-bench-pull": ("Kurzhantel auf der Bank", "Dumbbell, bench"),
+    "hammer-curl": ("Kurzhantel", "Dumbbell"), "cross-body-hammer-curl": ("Vor dem Körper", "Cross-body"), "incline-hammer-curl": ("Schrägbank", "Incline"), "preacher-hammer-curl": ("Preacher", "Preacher"),
+    "machine-triceps-extension": ("Trizepsmaschine", "Triceps machine"), "seated-dip-machine": ("Maschine", "Machine"),
+    "smith-machine-bent-over-row": ("Multipresse", "Smith machine"), "smith-machine-reverse-grip-bent-over-row": ("Multipresse Untergriff", "Smith machine, underhand"),
+    "machine-reverse-fly": ("Maschine", "Machine"),
+})
+ZUSAMMEN.update({"chest-supported-row": ["chest-supported-machine-row", "chest-supported-db-row"], "plank": ["plank", "side-plank"], "push-up": ["push-up"]})
+
 
 def gruppenschluessel(rid):
-    if rid in FEST: return FEST[rid]
+    if rid in FEST: return UMLEITEN.get(FEST[rid], FEST[rid])
     t, weiter = rid, True
     while weiter:
         weiter = False
@@ -196,7 +295,7 @@ def gruppenschluessel(rid):
             if t.startswith(w + "-"): t, weiter = t[len(w) + 1:], True
             if t.endswith("-" + w): t, weiter = t[:-len(w) - 1], True
             if "-" + w + "-" in t: t, weiter = t.replace("-" + w + "-", "-"), True
-    return t
+    return UMLEITEN.get(t, t)
 
 
 def ohne_geraet(name, muster):
@@ -211,6 +310,11 @@ def varianten(alle, rueck, deutsch):
         gruppen.setdefault(gruppenschluessel(e["id"]), []).append(e)
     aus = {}
     for k, liste in gruppen.items():
+        # ab 3.28: in den Gruppen der kompakten Liste keine Kettlebell-Varianten (im Studio selten, machten die Auswahl lang)
+        if k in KERN_SET and any(e.get("equipment") != "kettlebell" for e in liste):
+            for e in liste:
+                if e.get("equipment") == "kettlebell": OHNE_GRUPPE.add(e["id"])
+            liste[:] = [e for e in liste if e.get("equipment") != "kettlebell"]
         if len(liste) < 2: continue
         fest = ZUSAMMEN.get(k)
         rang = lambda e: (fest.index(e["id"]) if fest and e["id"] in fest else 99, e["id"] not in rueck, e["id"] != k, e.get("equipment") != "barbell", e.get("is_unilateral") or False, e["id"])
@@ -250,7 +354,8 @@ def main(quelle):
         bilder = e.get("images", {}).get("flat", {})
         zeilen.append([uid, e["id"], (deutsch.get(e["id"]) or e.get("name_de") or e["name_en"]).strip(), gruppe, geraet(e), haupt, hilf, "v" if e.get("mechanic") == "compound" else "i",
                        1 if e.get("is_unilateral") else 0, "sp" if "start" in bilder and "peak" in bilder else "m", e.get("met") or 0, (e.get("name_en") or "").strip(), 1 if e["id"] in AUS else 0,
-                       *[var.get(e["id"], {}).get(f, "" if f != "vh" else 0) for f in ("v", "vt", "vte", "vh", "vn", "vne")], 1 if selten(e) else 0])
+                       *[var.get(e["id"], {}).get(f, "" if f != "vh" else 0) for f in ("v", "vt", "vte", "vh", "vn", "vne")],
+                       0 if (var.get(e["id"], {}).get("v") or gruppenschluessel(e["id"])) in KERN_SET and e["category"] != "stretching" and e["id"] not in OHNE_GRUPPE else 1])
         anleitung[uid] = [e.get("instructions_de") or [], e.get("tips_de") or [], e.get("instructions_en") or [], e.get("tips_en") or []]
     ZIEL.mkdir(exist_ok=True)
     kopf = {"hinweis": "Erzeugt von gym/werkzeug/katalog.py aus RepDB (free tier, " + str(daten.get("count")) + " Übungen). Exercise data by RepDB (repdb.co).",

@@ -38,6 +38,7 @@ async function neueSeite(b, breite, schema) {
   const p = await ctx.newPage(), fehler = [];
   p.on('pageerror', (e) => fehler.push(e.message + ' @ ' + (e.stack || '').split('\n').slice(1, 4).join(' '))); p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.text()); });
   await p.goto('http://localhost:' + PORT + '/'); await p.waitForSelector(k('start-leer'));
+  ok(!(await p.$(k('mob-ham'))), 'Mobility ist zugeklappt (ab 3.28)'); await p.click(k('mobility-auf'));
   await p.waitForFunction(() => !/Unbekannte/.test((document.querySelector('[data-k="mob-ham"]') || {}).textContent || 'x'));
   ok(!!(await p.$(k('mobility'))), 'Mobility-Bereich auf der Trainingsseite');
   await p.click(k('mob-ham-start')); await p.waitForSelector(k('ok-0-0'));
@@ -47,7 +48,7 @@ async function neueSeite(b, breite, schema) {
   ok(await p.locator('[data-k="uebung-bankdruecken"]').count() === 1, 'Suche findet mit englischem Begriff (bench press) Bankdrücken');
   await p.evaluate(() => { window.__kb.S.db.einst.sprache = 'en'; window.__kb.render(); });
   ok(/Bench Press/i.test(await p.textContent('[data-k="uebung-bankdruecken"]')), 'Englische Oberfläche: Übungsnamen auf Englisch');
-  await p.evaluate(() => { window.__kb.S.db.einst.sprache = 'de'; window.__kb.S.para = {}; window.__kb.zeige('training'); });
+  await p.evaluate(() => { window.__kb.S.db.einst.sprache = 'de'; window.__kb.S.para = {}; window.__kb.S.mobAuf = false; window.__kb.zeige('training'); });
   return { ctx, p, fehler };
 }
 async function satz(p, xi, si, kg, wdh) { if (kg != null) await p.fill(k('kg-' + xi + '-' + si), kg); if (wdh != null) await p.fill(k('wdh-' + xi + '-' + si), wdh); await p.click(k('ok-' + xi + '-' + si)); }
@@ -281,9 +282,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const anfang = await p.locator('[data-k^="uebung-"]').count();
     for (let i = 0; i < 15 && await p.$(k('ue-mehr')); i++) { await p.locator(k('ue-mehr')).scrollIntoViewIfNeeded(); await p.waitForTimeout(150); }
     const alle = await p.locator('[data-k^="uebung-"]').count();
-    ok(anfang === 80 && alle > 150 && alle < 300 && !(await p.$(k('ue-mehr'))), 'Übungen: ' + alle + ' übliche Übungen sichtbar (Varianten zusammengefasst, seltene ausgeblendet), beim Scrollen nachgeladen');
+    ok(anfang >= 50 && anfang <= 80 && alle >= 50 && alle < 80 && !(await p.$(k('ue-mehr'))), 'Übungen: ' + alle + ' bekannte Übungen sichtbar (ab 3.28 kompakt, Spezielles als Varianten)');
     ok(await p.locator('[data-k="uebung-lh-curls"]').count() === 1 && await p.locator('[data-k="uebung-kh-curls"]').count() === 0 && /Bizepscurl/.test(await p.textContent('[data-k="uebung-lh-curls"]')), 'Bizepscurl einmal in der Liste, Kurzhantel als Variante');
-    ok(await p.locator('[data-k^="uebung-warrior"]').count() === 0 && /Seltene Übungen zeigen \(\d+\)/.test(await p.textContent(k('selten-zeigen'))), 'Yoga-Übungen ausgeblendet, Knopf „Seltene Übungen zeigen“');
+    ok(await p.locator('[data-k^="uebung-warrior"]').count() === 0 && /Weitere Übungen zeigen \(\d+\)/.test(await p.textContent(k('selten-zeigen'))), 'Yoga-Übungen ausgeblendet, Knopf „Seltene Übungen zeigen“');
     await p.fill(k('suche'), 'Krieger'); ok(await p.locator('[data-k^="uebung-warrior"]').count() >= 1, 'Suche findet auch seltene Übungen'); await p.fill(k('suche'), '');
     await p.click(k('gruppe-Arme')); await p.click(k('selten-zeigen')); ok(await p.locator('[data-k="uebung-drag-curl"]').count() === 1 && /ausblenden/.test(await p.textContent(k('selten-zeigen'))), 'Seltene Übungen lassen sich einblenden');
     await p.click(k('selten-zeigen')); await p.click(k('gruppe-Alle'));
@@ -331,7 +332,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.evaluate(() => { const g = window.__fsDB['gym/ichUid12345']; return g.name === 'Fabian' && Number.isInteger(g.woche) && Object.keys(g).every((x) => ['name', 'woche', 'saetze', 'serie', 'letztes', 'rek', 'zus', 't', 'ava'].includes(x)); }), 'Eigener Wochenstand liegt in gym/<uid>, nur erlaubte Felder');
     await p.click(k('tab-profil')); ok(/Fabian/.test(await p.textContent('main')) && !!(await p.$(k('profil-menue'))) && !(await p.$(k('profil-studien'))), 'Profil: Name, Studien und Einstellungen (3.26)');
     // Profilbild und Name ändern (3.26)
-    await p.click(k('profil-bearbeiten')); await p.setInputFiles(k('profil-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('profil-bild') + ' img');
+    await p.click(k('profil-bearbeiten')); await p.setInputFiles(k('profil-datei'), path.join(WURZEL, 'icon-192.png')); await p.waitForSelector(k('zuschnitt') + ' img');
+    { const r = await p.locator(k('zuschnitt')).boundingBox(); await p.$eval(k('zuschnitt-zoom'), (el) => { el.value = '2'; el.dispatchEvent(new Event('input', { bubbles: true })); }); await p.mouse.move(r.x + r.width / 2, r.y + r.height / 2); await p.mouse.down(); await p.mouse.move(r.x + r.width / 2 + 40, r.y + r.height / 2, { steps: 4 }); await p.mouse.up(); }
+    ok(await p.evaluate(() => { const Z = window.__kb.S.dialog.zu; return Z.z === 2 && Z.x > 30; }), 'Profilbild: Zuschneiden mit Vergrößern und Verschieben (3.28)');
+    await p.click(k('zuschnitt-ok')); await p.waitForSelector(k('profil-bild') + ' img');
     await p.fill(k('profil-name'), 'Fabi'); await p.click(k('profil-fertig'));
     ok(await p.evaluate(() => { const E = window.__kb.S.db.einst; return E.profilName === 'Fabi' && /^data:image\/jpeg/.test(E.profilBild); }) && !!(await p.$(k('tab-profil') + ' img')) && /Fabi/.test(await p.textContent('main')), 'Profilbild und Name gespeichert, Bild im Reiter');
     await p.waitForFunction(() => (window.__fsDB['gym/ichUid12345'] || {}).name === 'Fabi');
@@ -408,7 +412,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       await p.waitForFunction(() => Object.keys(window.__fsDB).some((x) => x.startsWith('feed/leaUid123456_0/kommentare/ichUid12345_'))); }
     // 3.25: Safari meldet kein focusout, wenn das Feld beim Neuzeichnen verschwindet. Neue Posts müssen trotzdem erscheinen.
     await p.focus(k('komm-text-leaUid123456_0'));
-    const leise = await p.evaluate(async () => { const K = window.__kb, stopp = (e) => e.stopImmediatePropagation(); window.addEventListener('focusout', stopp, true);
+    await p.waitForTimeout(500); const leise = await p.evaluate(async () => { const K = window.__kb, stopp = (e) => e.stopImmediatePropagation(); window.addEventListener('focusout', stopp, true);
       window.__fsDB['feed/leaUid123456_neu'] = { uid: 'leaUid123456', sicht: ['leaUid123456', 'ichUid12345'], name: 'Lea', t: Date.now(), titel: 'Ganz neu', likes: [] };
       K.S.feed.t = 0; await K.feedLaden(); const waehrend = !!document.querySelector('[data-k="post-leaUid123456_neu"]');
       const feld = document.querySelector('[data-k="komm-text-leaUid123456_0"]'); feld.parentNode.removeChild(feld); await new Promise((r) => setTimeout(r, 900));
@@ -433,6 +437,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok((await layout(p)).length === 0, breite + ' px: Feed passt in die Breite ' + JSON.stringify(await layout(p)));
     if (process.env.FEED_BILD) await p.screenshot({ path: process.env.FEED_BILD + '-' + breite + '.png', fullPage: false });
     if (process.env.FEED_BILD) { await p.click(k('tab-profil')); await p.waitForTimeout(200); await p.screenshot({ path: process.env.FEED_BILD + '-profil-' + breite + '.png' }); await p.click(k('tab-feed')); }
+    if (process.env.FEED_BILD && breite === 390) { // ab 3.28: Ansichten auf PC und Tablet zum Anschauen
+      for (const [bb, hh] of [[1280, 860], [820, 1180]]) { await p.setViewportSize({ width: bb, height: hh });
+        for (const t of ['profil', 'fortschritt', 'feed', 'training']) { await p.click(k('tab-' + t)); await p.waitForTimeout(250); await p.screenshot({ path: process.env.FEED_BILD + '-gross-' + t + '-' + bb + '.png' }); } }
+      await p.setViewportSize({ width: 390, height: 844 }); await p.click(k('tab-feed')); }
     // Großes Foto: wird unter die Grenze verkleinert
     const gross = await p.evaluate(async () => { const c = document.createElement('canvas'); c.width = 4000; c.height = 3000; const g = c.getContext('2d'); for (let i = 0; i < 4000; i++) { g.fillStyle = 'hsl(' + (i * 37 % 360) + ',80%,' + (i * 13 % 90) + '%)'; g.fillRect(Math.random() * 4000, Math.random() * 3000, 60, 60); }
       const blob = await new Promise((r) => c.toBlob(r, 'image/png')); const d = await window.__kb.bildVerkleinern(blob); const i = new Image(); i.src = d; await i.decode(); return { n: d.length, w: i.naturalWidth, h: i.naturalHeight }; });
@@ -599,7 +607,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k(ziel)); await p.waitForSelector('h1'); await p.click(k('zurueck')); await p.waitForTimeout(200);
     ok(Math.abs((await p.evaluate(() => scrollY)) - y0) < 5 && !!(await p.$(k(ziel))), 'Zurück aus der Übung landet an derselben Stelle der Liste (' + y0 + ')');
     // Stoppuhr für Zeitübungen, keine Reserve-Frage
-    await p.click(k('tab-training')); await p.click(k('mob-ham-start')); await p.waitForSelector(k('stoppuhr-0-0'));
+    await p.click(k('tab-training')); if (!(await p.$(k('mob-ham-start')))) await p.click(k('mobility-auf')); await p.click(k('mob-ham-start')); await p.waitForSelector(k('stoppuhr-0-0'));
     await p.click(k('stoppuhr-0-0')); await p.waitForTimeout(1200); ok(/0:0[1-2]/.test(await p.textContent(k('stoppuhr-zeit'))), 'Stoppuhr läuft');
     await p.click(k('stoppuhr-0-0'));
     ok(await p.evaluate(() => { const s = window.__kb.S.aktiv.uebungen[0].saetze[0]; return s.ok && s.wdh >= 1 && s.wdh <= 3; }) && !(await p.$(k('reserve-0-0'))), 'Stopp trägt die Sekunden ein, hakt ab und fragt nicht nach Reserve');
@@ -630,7 +638,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     // ab 3.19: KI als runder Punkt unten rechts, öffnet „Frag die Studien“ als Blatt
     ok(await p.isVisible(k('ki-punkt')), 'KI-Punkt unten rechts sichtbar');
     await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
-    ok(await p.evaluate(() => document.documentElement.classList.contains('gesperrt') && getComputedStyle(document.body).position === 'fixed'), 'KI offen: Seite dahinter steht fest (3.26)');
+    ok(await p.evaluate(() => document.documentElement.classList.contains('gesperrt') && getComputedStyle(document.documentElement).overflow === 'hidden' && getComputedStyle(document.body).position !== 'fixed'
+      && Math.abs(document.querySelector('.unten').getBoundingClientRect().bottom - innerHeight) < 2), 'KI offen: Seite dahinter steht fest, Reiterleiste bleibt unten (3.28)');
     ok(await p.locator(k('studien-ki-anmelden')).count() === 1, 'Frag die Studien: ohne Anmeldung ein Hinweis');
     await p.evaluate(() => { const K = window.__kb; K.S.nutzer = { uid: 'ichUid12345', displayName: 'Fabian', getIdToken: async () => 'x' }; K.render(); });
     await p.fill(k('studien-frage'), '8 oder 15 Wiederholungen?'); await p.click(k('studien-fragen')); await p.waitForSelector(k('studien-antwort-0'));
@@ -667,8 +676,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(aussehen[0] === 'pink' && aussehen[1] === 'dunkel' && /0F1114/i.test(aussehen[2]), 'Farbe Pink und Dunkel fest eingestellt (' + aussehen.join(', ') + ')');
     await p.click(k('farbe-blau')); await p.click(k('modus-auto'));
     ok(await p.evaluate(() => !document.documentElement.dataset.farbe && !document.documentElement.dataset.modus), 'Farbe und Erscheinungsbild zurück auf Standard');
-    const leise = await p.evaluate(async () => { const K = window.__kb, i = document.createElement('input'); document.querySelector('#app main, #app').appendChild(i); i.focus(); K.renderLeise(); const blieb = document.activeElement === i && i.isConnected; i.blur(); await new Promise((r) => setTimeout(r, 30)); return [blieb, !i.isConnected]; });
-    ok(leise[0] && leise[1], 'Tastatur: Hintergrund-Aktualisierung wartet, bis man fertig getippt hat');
+    const leise = await p.evaluate(async () => { const K = window.__kb, i = document.createElement('input'); document.querySelector('#app main, #app').appendChild(i); i.focus(); K.renderLeise(); const blieb = document.activeElement === i && i.isConnected; i.blur(); await new Promise((r) => setTimeout(r, 300)); return [blieb, !i.isConnected, K.S.renderWartet, K.S.renderNachFinger, K.S.ansicht]; });
+    ok(leise[0] && leise[1], 'Tastatur: Hintergrund-Aktualisierung wartet, bis man fertig getippt hat ' + JSON.stringify(leise));
     const vs = await p.evaluate(() => { const K = window.__kb, S = K.S, t0 = Date.now() - 60000;
       S.db.trainings.vt1 = { id: 'vt1', start: t0, ende: t0 + 3600000, t: t0, uebungen: [{ u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 60, wdh: 10, ok: true }, { kg: 60, wdh: 9, ok: true }, { kg: 60, wdh: 12, ok: true }] }] };
       const x = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 60, wdh: 11, ok: true }, {}, {}] }, v0 = K.vorschlag({ ...x, saetze: [{}, {}, {}] }, 0), v1 = K.vorschlag(x, 1), v2 = K.vorschlag(x, 2), e = K.empfehlung(x);

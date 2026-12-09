@@ -755,7 +755,7 @@ h2.abschnitt { font-size: 17px; color: var(--tinte); margin: 6px 0 0; font-weigh
    Orientierung an Instagram, Strava und Apple Fitness: fünf Reiter mit Profil, Blätter von unten mit Griff, Aktionsblatt statt Kreuz,
    Übergänge vor und zurück, Platzhalter statt „wird geladen“, feste Seite hinter Blättern, Wischen und langes Drücken. */
 html, body { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
-html.gesperrt body { position: fixed; left: 0; right: 0; overflow: hidden; }
+html.gesperrt, html.gesperrt body { overflow: hidden; } /* ab 3.28 ohne fixierten Körper (Streifen unten auf dem iPhone) */
 .dialog { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
 .dialog-hg { touch-action: none; } .dialog { touch-action: auto; }
 /* Griff oben an jedem Blatt (Handy) */
@@ -884,3 +884,46 @@ body::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 
 /* Reiterleiste über die ganze Breite, Inhalt mittig; Abstand zur Home-Leiste */
 .unten { left: 0; right: 0; width: 100%; }
 .tabs { box-sizing: border-box; padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right)); }
+
+/* ---------- ab 3.28 (Fabian 09.12.2026: „die App ist vor allem fürs Training, alles andere ist überflüssig“, Abstände, iPhone-Feinschliff) ---------- */
+/* Essen und Mobility als schlichte Zeilen unten auf der Trainingsseite */
+.neben { display: flex; flex-direction: column; margin-top: 18px; border-top: 1px solid var(--linie); }
+.neben > section { border-bottom: 1px solid var(--linie); }
+.neben-zeile { display: flex; align-items: center; gap: 10px; min-height: 60px; }
+.neben-haupt { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 10px 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; }
+.neben-haupt > .ic { width: 18px; height: 18px; color: var(--leise); transition: transform .2s; }
+.neben-haupt[aria-expanded="true"] > .ic { transform: rotate(90deg); }
+.neben-knopf { width: 40px; height: 40px; flex: none; display: grid; place-items: center; }
+.neben .essen-leiste.klein-leiste { display: flex; gap: 4px; overflow: visible; padding: 0; margin: 0; }
+.neben .klein-leiste .essen-mini { width: 34px; height: 34px; min-width: 0; padding: 0; border-radius: 8px; overflow: hidden; display: block; }
+.neben .klein-leiste .essen-mini img, .neben .klein-leiste .essen-mini-leer { width: 100%; height: 100%; object-fit: cover; display: grid; place-items: center; }
+.neben section.stapel { padding-bottom: 14px; }
+/* Statusleiste (Fabian: „oben ist es ein bisschen unblurred, den Wochentag sieht man verschwommen“): fester, deckender Streifen ohne Weichzeichner,
+   der Weichzeichner von Safari strahlte über den Rand hinaus auf die Zeile darunter. Unten ein kurzer Verlauf, damit Inhalte weich verschwinden. */
+body::before { height: calc(env(safe-area-inset-top, 0px) + 6px); background: linear-gradient(var(--papier) calc(100% - 6px), color-mix(in srgb, var(--papier) 0%, transparent));
+  -webkit-backdrop-filter: none; backdrop-filter: none; }
+@supports not (padding: env(safe-area-inset-top)) { body::before { display: none; } }
+.seite { padding-top: max(14px, calc(env(safe-area-inset-top, 0px) + 6px)); }
+/* Profilbild zuschneiden */
+.zuschnitt { position: relative; width: min(300px, 78vw); aspect-ratio: 1; margin: 6px auto 0; overflow: hidden; border-radius: 18px; background: #000; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.zuschnitt-bild { position: absolute; left: 50%; top: 50%; max-width: none !important; pointer-events: none; -webkit-user-drag: none; }
+.zuschnitt-kreis { position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 999px rgba(0, 0, 0, .55); outline: 1px solid rgba(255, 255, 255, .7); pointer-events: none; }
+.zuschnitt-regler { display: flex; align-items: center; gap: 12px; width: min(300px, 78vw); margin: 4px auto 0; color: var(--leise); }
+.zuschnitt-regler input { flex: 1; accent-color: var(--blau); }
+.mitte { text-align: center; }
+/* Abstände im Profil (Fabian: „zum Beispiel zwischen Beiträge und den Fotos“) */
+.seite section.stapel.eng:has(> .post-raster), .seite section.stapel.eng:has(> [data-k=raster-leer]) { gap: 0; margin-top: 6px; }
+h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { margin: 0; padding: 14px 0 12px; border-top: 1px solid var(--linie); font-size: 17px; }
+.profil-zahlen + p, .profil-kopf + p { margin-top: 0; }
+.feed-filter { margin: -4px 0 2px; }
+.post { flex-shrink: 0; }
+.dialog > .post { padding-bottom: 6px; }
+/* PC und Tablet (Fabian 09.12.2026: „auf dem PC und Tablet sieht es gerade fatal aus, vor allem Profil und Fortschritt“): Seit 3.26.1 hob
+   max-width: 100% die Spaltenbreite auf, alles lief über die ganze Breite. Jetzt wieder eine ruhige Spalte in der Mitte, auch die Reiterleiste. */
+.seite { max-width: min(100%, 680px); }
+@media (min-width: 720px) {
+  .tabs { padding-left: max(8px, calc((100% - 680px) / 2)); padding-right: max(8px, calc((100% - 680px) / 2)); }
+  .post-raster { margin: 0; gap: 4px; } .post-raster .raster-feld { border-radius: 4px; overflow: hidden; }
+  .feed-liste .post { border-radius: 0; }
+}
+.neben-knopf { background: none !important; border: 0; color: var(--blau); box-shadow: none; } .neben-knopf .ic { width: 22px; height: 22px; }

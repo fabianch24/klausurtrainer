@@ -26,6 +26,45 @@ async function profilBildVerkleinern(datei) {
     return c.toDataURL("image/jpeg", 0.82);
   } finally { URL.revokeObjectURL(url); }
 }
+// Zuschneiden (ab 3.28, Fabian: „wenn man ein Profilbild hinzufügt, soll man es auch zuschneiden können“), wie bei Instagram: Bild im Kreis
+// verschieben (ein Finger) und vergrößern (zwei Finger oder Regler). Das Ziehen ändert nur die Darstellung, erst „Übernehmen“ rechnet das Bild.
+async function zuschnittVorbereiten(datei) {
+  const url = URL.createObjectURL(datei);
+  const img = await new Promise((ok, nein) => { const i = new Image(); i.onload = () => ok(i); i.onerror = nein; i.src = url; });
+  // Große Handyfotos vorab auf 1200 px verkleinern, damit Ziehen flüssig bleibt
+  const m = Math.min(1, 1200 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+  c.width = Math.round(img.naturalWidth * m); c.height = Math.round(img.naturalHeight * m); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+  return { src: c.toDataURL("image/jpeg", 0.9), nw: c.width, nh: c.height, z: 1, x: 0, y: 0 };
+}
+function zuschnittTeil(D) {
+  const Z = D.zu, bild = h("img", { src: Z.src, alt: "", draggable: "false", class: "zuschnitt-bild" });
+  const flaeche = h("div", { class: "zuschnitt", "data-k": "zuschnitt" }, bild, h("div", { class: "zuschnitt-kreis", "aria-hidden": "true" }));
+  const B = () => flaeche.clientWidth || 280, mass = () => Math.max(B() / Z.nw, B() / Z.nh) * Z.z;
+  const zeigen = () => { const b = B(), sk = mass(), rx = Math.max(0, (Z.nw * sk - b) / 2), ry = Math.max(0, (Z.nh * sk - b) / 2);
+    Z.x = Math.max(-rx, Math.min(rx, Z.x)); Z.y = Math.max(-ry, Math.min(ry, Z.y));
+    bild.style.width = Z.nw * sk + "px"; bild.style.height = Z.nh * sk + "px"; bild.style.transform = "translate(-50%, -50%) translate(" + Z.x + "px, " + Z.y + "px)"; };
+  const finger = new Map(); let start = null;
+  const neuStart = () => { const p = [...finger.values()]; start = { x: Z.x, y: Z.y, z: Z.z, px: p.reduce((a, q) => a + q.x, 0) / p.length, py: p.reduce((a, q) => a + q.y, 0) / p.length, d: p.length > 1 ? Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) : 0 }; };
+  flaeche.addEventListener("pointerdown", (e) => { e.preventDefault(); flaeche.setPointerCapture(e.pointerId); finger.set(e.pointerId, { x: e.clientX, y: e.clientY }); neuStart(); });
+  flaeche.addEventListener("pointermove", (e) => { if (!finger.has(e.pointerId)) return; finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const p = [...finger.values()], mx = p.reduce((a, q) => a + q.x, 0) / p.length, my = p.reduce((a, q) => a + q.y, 0) / p.length;
+    if (p.length > 1 && start.d) { Z.z = Math.max(1, Math.min(5, start.z * Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) / start.d)); regler.value = String(Z.z); }
+    Z.x = start.x + mx - start.px; Z.y = start.y + my - start.py; zeigen(); });
+  const los = (e) => { finger.delete(e.pointerId); if (finger.size) neuStart(); };
+  flaeche.addEventListener("pointerup", los); flaeche.addEventListener("pointercancel", los);
+  flaeche.addEventListener("wheel", (e) => { e.preventDefault(); Z.z = Math.max(1, Math.min(5, Z.z * (e.deltaY < 0 ? 1.08 : 0.92))); regler.value = String(Z.z); zeigen(); }, { passive: false });
+  const regler = h("input", { type: "range", min: "1", max: "5", step: "0.01", value: String(Z.z), "data-k": "zuschnitt-zoom", "aria-label": "Vergrößern", oninput: (e) => { Z.z = Number(e.target.value); zeigen(); } });
+  requestAnimationFrame(zeigen); bild.onload = zeigen;
+  const uebernehmen = () => {
+    const b = B(), sk = mass(), seite = b / sk, cx = Z.nw / 2 - Z.x / sk, cy = Z.nh / 2 - Z.y / sk, g = 256, c = document.createElement("canvas"); c.width = c.height = g;
+    c.getContext("2d").drawImage(bild, cx - seite / 2, cy - seite / 2, seite, seite, 0, 0, g, g);
+    D.bild = c.toDataURL("image/jpeg", 0.82); D.zu = null; render();
+  };
+  return [h("div", { class: "zeile" }, h("button", { type: "button", class: "text-knopf", "data-k": "zuschnitt-abbrechen", onclick: () => { D.zu = null; render(); } }, "Abbrechen"),
+      h("h2", { class: "dehn mitte" }, "Zuschneiden"), h("button", { type: "button", class: "text-knopf fett", "data-k": "zuschnitt-ok", onclick: uebernehmen }, "Übernehmen")),
+    flaeche, h("label", { class: "zuschnitt-regler" }, ic("bild"), regler),
+    h("p", { class: "klein leise mitte" }, "Zum Verschieben ziehen, zum Vergrößern mit zwei Fingern spreizen.")];
+}
 function profilSpeichern(name, bild) {
   const E = S.db.einst; E.profilName = String(name || "").trim().slice(0, 24) || undefined; if (bild !== undefined) E.profilBild = bild || undefined;
   E.t = jetzt(); S.gymLetzter = null; sichern(); gymVeroeffentlichen(); S.dialog = null; S.hinweis = "Profil gespeichert."; render();
@@ -35,8 +74,10 @@ function profilDialog(D, zu) {
   if (D.bild === undefined) D.bild = meinBild();
   const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "profil-datei", onchange: async (e) => {
     const f = e.target.files && e.target.files[0]; if (!f) return;
-    try { D.bild = await profilBildVerkleinern(f); D.fehler = null; } catch (x) { D.fehler = "Dieses Foto lässt sich nicht öffnen."; }
+    e.target.value = "";
+    try { D.zu = await zuschnittVorbereiten(f); D.fehler = null; } catch (x) { D.fehler = "Dieses Foto lässt sich nicht öffnen."; }
     render(); } });
+  if (D.zu) return zuschnittTeil(D);
   const ich = ichVorab();
   return [h("div", { class: "zeile" }, h("button", { type: "button", class: "text-knopf", "data-k": "profil-abbrechen", onclick: zu }, "Abbrechen"), h("h2", { class: "dehn mitte" }, "Profil bearbeiten"),
       h("button", { type: "button", class: "text-knopf fett", "data-k": "profil-fertig", onclick: () => profilSpeichern(D.name, D.bild) }, "Fertig")),
@@ -59,7 +100,7 @@ function postRaster(posts, leerText) {
   return h("div", { class: "post-raster", "data-k": "post-raster" }, posts.map((p) => {
     const bild = typeof p.bild === "string" && p.bild.startsWith("data:image/") ? p.bild : null;
     return h("button", { type: "button", class: "raster-feld", "data-k": "raster-" + p.id, "aria-label": p.titel || "Post", onclick: () => { S.dialog = { art: "post", id: p.id }; render(); } },
-      bild ? h("img", { src: bild, alt: "", decoding: "async", loading: "lazy" }) : h("span", { class: "raster-tafel", translate: "no" }, h("strong", null, p.titel || "Training"), h("span", { class: "mini" }, feedZeit(p.t || 0))));
+      bild ? h("img", { src: bild, alt: "" }) : p.bildIdb ? h("span", { class: "raster-tafel platzhalter" }) : h("span", { class: "raster-tafel", translate: "no" }, h("strong", null, p.titel || "Training"), h("span", { class: "mini" }, feedZeit(p.t || 0))));
   }));
 }
 function postDialog(D, zu) {
@@ -67,7 +108,7 @@ function postDialog(D, zu) {
   return [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Post"), h("button", { type: "button", class: "text-knopf", "data-k": "dialog-zu", onclick: zu }, "Schließen")), postKarte(p)];
 }
 function feedVorbereiten() { // Feed aus dem Speicher und im Hintergrund frisch (für Profil und Freunde)
-  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) { S.feed = { posts: c, zeigen: FEED_SEITE, t: 0, alt: true }; kommAusSpeicher(); } }
+  if (!S.feed) { const c = cacheHolen("kb-feed"); if (c) { S.feed = { posts: c, zeigen: FEED_SEITE, t: 0, alt: true }; kommAusSpeicher(); postBilderAusSpeicher(c).then(() => renderLeise()); } }
   if (S.nutzer && (!S.feed || jetzt() - S.feed.t > 60000)) feedLaden();
 }
 function viewProfil() {

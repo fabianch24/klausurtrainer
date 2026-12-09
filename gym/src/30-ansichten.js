@@ -175,11 +175,19 @@ function render() {
 }
 // Ab 3.26 (Fabian: „wenn man auf die KI drückt und scrollt, sieht man, wie sich der Hintergrund bewegt“): Solange ein Blatt offen ist, steht die Seite dahinter fest.
 // Auf dem iPhone reicht overflow: hidden nicht, deshalb wird der Körper fixiert und die Scrollstelle danach wiederhergestellt.
-function sperreSetzen(an) {
-  const r = document.documentElement, b = document.body;
-  if (an && S.sperrY == null) { S.sperrY = window.scrollY; b.style.top = -S.sperrY + "px"; r.classList.add("gesperrt"); }
-  else if (!an && S.sperrY != null) { const y = S.sperrY; S.sperrY = null; r.classList.remove("gesperrt"); b.style.top = ""; window.scrollTo(0, y); }
-}
+// ab 3.28 (Fabian: „wenn man auf die KI drückt, gibt es auf einmal unten einen zusätzlichen Streifen“): Der fixierte Körper verschob auf dem iPhone
+// die Reiterleiste. Jetzt bleibt die Seite, wo sie ist; overflow: hidden und ein Wächter für Wischbewegungen außerhalb scrollbarer Bereiche halten sie fest.
+function sperreSetzen(an) { document.documentElement.classList.toggle("gesperrt", !!an); }
+if (typeof document !== "undefined") document.addEventListener("touchmove", (e) => {
+  if (!S.dialog || e.defaultPrevented || e.touches.length !== 1) return;
+  for (let el = e.target; el && el.nodeType === 1; el = el.parentElement) {
+    if (el.classList.contains("dialog-hg") || el === document.body) break;
+    const st = getComputedStyle(el);
+    if ((/(auto|scroll)/.test(st.overflowY) && el.scrollHeight > el.clientHeight + 1) || (/(auto|scroll)/.test(st.overflowX) && el.scrollWidth > el.clientWidth + 1)) return;
+    if (el.tagName === "TEXTAREA" || (el.tagName === "INPUT" && el.type === "range")) return;
+  }
+  e.preventDefault();
+}, { passive: false });
 function timerLeiste() {
   return h("div", { class: "timer" + (S.timer.fertig ? " fertig" : ""), "data-k": "timer", role: "timer" },
     h("div", { class: "timer-balken" }, h("i")),
@@ -210,8 +218,7 @@ function viewStart() {
     // ab 3.24: Vorlagen vor „Essen heute“ (Training ist die Hauptsache der Seite); „Neue Vorlage“ als Textknopf
     h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlage-neu", onclick: () => neueVorlage() }, "Neue Vorlage")),
     vorlagen.length ? h("div", { class: "raster" }, vorlagen.map(vorlageKachel)) : leer("Noch keine Vorlagen. Erstell einen Plan, leg eine Vorlage an oder speichere ein Training als Vorlage."),
-    essenTeil(),
-    mobilityTeil(),
+    h("div", { class: "neben" }, essenTeil(), mobilityTeil()),
   ];
 }
 // Mobility (ab 3.3, Fabian: eingeschränkte Schultermobilität, verkürzte Oberschenkelrückseiten). Optional und getrennt vom Krafttraining: Diese Trainings
@@ -224,7 +231,10 @@ const MOBILITY = [
     uebungen: [["banded-hamstring-stretch", 3, 30, 60], ["wall-hamstring-stretch", 2, 30, 60], ["worlds-greatest-stretch", 2, 30, 45], ["bodyweight-good-morning", 2, 10, 12], ["standing-forward-fold", 2, 30, 45]] },
 ];
 function mobilityTeil() {
-  return h("section", { class: "stapel", "data-k": "mobility" }, h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Mobility (optional)")),
+  const kopf = h("button", { type: "button", class: "neben-haupt", "data-k": "mobility-auf", "aria-expanded": S.mobAuf ? "true" : "false", onclick: () => { S.mobAuf = !S.mobAuf; render(); } },
+    h("span", { class: "stapel eng dehn" }, h("span", { class: "fett" }, "Mobility"), h("span", { class: "klein leise" }, "Optional, für Schulter und Oberschenkelrückseite")), ic("rechts"));
+  if (!S.mobAuf) return h("section", { class: "neben-zeile", "data-k": "mobility" }, kopf);
+  return h("section", { class: "stapel", "data-k": "mobility" }, h("div", { class: "neben-zeile" }, kopf),
     h("p", { class: "klein leise" }, "Ruhig und nur im schmerzfreien Bereich bewegen, ohne Wippen. Bei Schmerzen, Kribbeln oder Taubheit abbrechen. Das ersetzt keine ärztliche oder physiotherapeutische Abklärung."),
     h("div", { class: "raster" }, MOBILITY.map((m) => h("article", { class: "kachel vorlage farbe-" + m.farbe, "data-k": m.id }, h("h3", null, m.name), h("p", { class: "klein leise" }, m.text),
       h("p", { class: "klein leise" }, m.uebungen.map(([u]) => uebung(u).name).join(" · ")),
@@ -444,7 +454,7 @@ function viewUebungen() {
   fuellen();
   return [h("header", { class: "kopf" }, h("h1", null, "Übungen")),
     h("input", { class: "suche", type: "search", "data-k": "suche", placeholder: "Übung suchen", value: S.para.suche || "", oninput: (e) => { S.para.suche = e.target.value; fuellen(); } }),
-    h("div", { class: "chips", role: "group", "aria-label": "Muskelgruppe" }, ["Alle", ...GRUPPEN].map((g) => h("button", { type: "button", "data-k": "gruppe-" + g, "aria-pressed": (S.para.gruppe || "Alle") === g ? "true" : "false", onclick: () => { S.para.gruppe = g === "Alle" ? null : g; render(); } }, g))),
+    h("div", { class: "chips", role: "group", "aria-label": "Muskelgruppe" }, ["Alle", ...sichtbareGruppen()].map((g) => h("button", { type: "button", "data-k": "gruppe-" + g, "aria-pressed": (S.para.gruppe || "Alle") === g ? "true" : "false", onclick: () => { S.para.gruppe = g === "Alle" ? null : g; render(); } }, g))),
     liste, knopf([ic("plus"), "Eigene Übung anlegen"], () => { S.dialog = { art: "neu-uebung", gruppe: S.para.gruppe || "Brust", geraet: "lh" }; render(); }, "eigene-uebung", "zweit breit")];
 }
 // Suche (ab 3.17, Fabian: „Plank und Preacher Curls findet man nicht“, „einfacher Übungen finden, egal was oder wie man sucht“):
@@ -496,10 +506,12 @@ const uebungenTreffer = (suche, gruppe, mitSelten) => {
   if (!woerter.length) return liste.filter((u) => mitSelten || S.seltenZeigen || !u.selten);
   return liste.map((u, i) => [u, suchPunkte(u, woerter), i]).filter((x) => x[1] != null).sort((a, b) => a[1] - b[1] || (a[0].selten ? 1 : 0) - (b[0].selten ? 1 : 0) || a[2] - b[2]).map((x) => x[0]);
 };
+// ab 3.28: nur Gruppen mit Übungen in der kompakten Liste (Dehnen steht unter Mobility)
+function sichtbareGruppen() { const da = new Set(alleUebungen().filter((u) => !u.selten || S.seltenZeigen).map((u) => u.gruppe)); return GRUPPEN.filter((g) => da.has(g)); }
 function seltenKnopf(suche, gruppe, neu) {
   if (suchForm(suche)) return null;
   const n = uebungenTreffer("", gruppe, true).filter((u) => u.selten).length; if (!n) return null;
-  return h("button", { type: "button", class: "text-knopf breit", "data-k": "selten-zeigen", onclick: () => { S.seltenZeigen = !S.seltenZeigen; neu(); } }, S.seltenZeigen ? "Seltene Übungen ausblenden" : "Seltene Übungen zeigen (" + n + ")");
+  return h("button", { type: "button", class: "text-knopf breit", "data-k": "selten-zeigen", onclick: () => { S.seltenZeigen = !S.seltenZeigen; neu(); } }, S.seltenZeigen ? "Weitere Übungen ausblenden" : "Weitere Übungen zeigen (" + n + ")");
 }
 function viewUebung() {
   const u = uebung(S.para.id), r = rekorde(u.id), v = verlaufUebung(u.id), mass = S.para.mass || "e1rm";
@@ -777,7 +789,7 @@ function dialog() {
     fuellen();
     inhalt = [h("div", { class: "zeile" }, h("h2", { class: "dehn" }, D.einzeln ? "Übung tauschen" : "Übungen wählen"), h("button", { type: "button", class: "text-knopf", "data-k": "dialog-zu", onclick: zu }, "Abbrechen")),
       h("input", { class: "suche", type: "search", "data-k": "wahl-suche", placeholder: "Übung suchen", oninput: (e) => { D.suche = e.target.value; fuellen(); } }),
-      h("div", { class: "chips" }, ["Alle", ...GRUPPEN].map((g) => h("button", { type: "button", "aria-pressed": (D.gruppe || "Alle") === g ? "true" : "false", onclick: (e) => { D.gruppe = g === "Alle" ? null : g; for (const b of e.target.parentNode.children) b.setAttribute("aria-pressed", b === e.target ? "true" : "false"); fuellen(); } }, g))),
+      h("div", { class: "chips" }, ["Alle", ...sichtbareGruppen()].map((g) => h("button", { type: "button", "aria-pressed": (D.gruppe || "Alle") === g ? "true" : "false", onclick: (e) => { D.gruppe = g === "Alle" ? null : g; for (const b of e.target.parentNode.children) b.setAttribute("aria-pressed", b === e.target ? "true" : "false"); fuellen(); } }, g))),
       liste, D.einzeln ? null : los];
   } else if (D.art === "beenden") {
     const offen = S.aktiv.uebungen.reduce((a, x) => a + x.saetze.filter((s) => !s.ok).length, 0);
@@ -880,7 +892,7 @@ function dialog() {
       knopf("Anlegen", () => { const name = (D.name || "").trim(); if (!name) { S.hinweis = "Gib der Übung einen Namen."; return render(); } const id = "eigen-" + neueId(); S.db.uebungen[id] = { id, name, gruppe: D.gruppe, geraet: D.geraet, eigen: true, t: jetzt() }; sichern(); S.dialog = null; render(); }, "neu-los", "haupt breit"),
       knopf("Abbrechen", zu, "neu-zu", "zweit breit")];
   }
-  const el = h("div", { class: "dialog-hg" + (D.art === "ki" ? " ki-hg" : ""), onclick: (e) => { if (e.target === el && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : D.art === "ki" ? " ki-blatt" : D.art === "aktion" ? " aktion-blatt" : D.art === "komm" ? " komm-blatt" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
+  const el = h("div", { class: "dialog-hg" + (D.art === "ki" ? " ki-hg" : ""), onpointerdown: (e) => { el.unten = e.target === el; }, onclick: (e) => { if (e.target === el && el.unten && D.art !== "fertig") zu(); } }, h("div", { class: "dialog" + (D.art === "wahl" ? " hoch" : D.art === "ki" ? " ki-blatt" : D.art === "aktion" ? " aktion-blatt" : D.art === "komm" ? " komm-blatt" : ""), role: "dialog", "aria-modal": "true", "data-k": "dialog-" + D.art }, inhalt));
   if (D.art === "neu-uebung" && D.name) setTimeout(() => { const i = el.querySelector("[data-k=neu-name]"); if (i) i.value = D.name; });
   return el;
 }

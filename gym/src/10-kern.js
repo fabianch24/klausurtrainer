@@ -139,7 +139,7 @@ function bevorzugteVariante(id) { // zuletzt trainierte Variante der Gruppe, son
   for (const tr of trainingsNeu()) { const x = tr.uebungen.find((y) => ids.includes(y.u)); if (x) return x.u; }
   return id;
 }
-const alleUebungen = () => [...Object.values(UEBUNGEN).filter((u) => !verborgeneVariante(u)), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => (a.katalog ? 1 : 0) - (b.katalog ? 1 : 0) || a.name.localeCompare(b.name, "de"));
+const alleUebungen = () => [...Object.values(UEBUNGEN).filter((u) => !verborgeneVariante(u)), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => listenName(a).localeCompare(listenName(b), "de")); // ab 3.28 eine alphabetische Liste
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
 const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
 
@@ -271,13 +271,27 @@ if (typeof window !== "undefined" && window.visualViewport) {
 }
 // Ab 3.25 (Fabian: „manchmal verschwinden die Kommentare und Posts, bis man wieder auf den Reiter geht“): Safari meldet kein focusout,
 // wenn das Feld beim Neuzeichnen entfernt wird. Dann blieb renderWartet hängen und schluckte jedes spätere leise Neuzeichnen. Jetzt wird nachgesehen.
+// ab 3.28 (Fabian: „wenn man auf etwas drückt, scheint die App zu hängen, und teilweise schließt sich das Fenster wieder“): Lädt im Hintergrund etwas
+// nach, während ein Finger auf dem Bildschirm liegt, baute render() den Knopf unter dem Finger neu. Safari verwirft dann den Tipp oder gibt ihn an
+// den Hintergrund des Blatts weiter, der das Blatt schließt. Jetzt wartet leises Neuzeichnen, bis der Finger weg und der Klick durch ist.
+let fingerBis = 0, fingerAuf = 0;
+if (typeof document !== "undefined") {
+  document.addEventListener("touchstart", () => { fingerAuf = performance.now(); }, { passive: true, capture: true });
+  const los = () => { fingerAuf = 0; fingerBis = performance.now() + 450; };
+  document.addEventListener("touchend", los, { passive: true, capture: true }); document.addEventListener("touchcancel", los, { passive: true, capture: true });
+  document.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch" || e.pointerType === "pen") fingerBis = performance.now() + 450; }, { passive: true, capture: true }); // Maus: kein Warten
+}
+const fingerDran = () => (fingerAuf && performance.now() - fingerAuf < 1500) || performance.now() < fingerBis; // performance.now: unabhängig von der Uhrzeit // höchstens 1,5 s, falls ein touchend verloren geht
 function renderLeise() {
+  if (fingerDran()) { if (S.renderNachFinger) return; S.renderNachFinger = true;
+    const warten = () => { if (fingerDran()) return setTimeout(warten, 120); S.renderNachFinger = false; renderLeise(); }; return setTimeout(warten, 120); }
   if (!tipptGerade()) { S.renderWartet = false; return render(); }
   if (S.renderWartet) return; S.renderWartet = true;
-  const fertig = () => { if (!S.renderWartet) return true; if (tipptGerade()) return false; S.renderWartet = false; document.removeEventListener("focusout", beiFocusout); render(); return true; };
-  const beiFocusout = () => setTimeout(fertig, 0), pruefen = () => { if (!fertig()) setTimeout(pruefen, 400); };
-  document.addEventListener("focusout", beiFocusout); setTimeout(pruefen, 400);
+  const pruefen = () => { if (!leiseFertig()) setTimeout(pruefen, 400); }; setTimeout(pruefen, 400);
 }
+// ab 3.28 ein fester Zuhörer für focusout statt einer je Aufruf (ein früher Aufruf konnte sonst den späteren um bis zu 0,4 s verzögern)
+function leiseFertig() { if (!S.renderWartet) return true; if (tipptGerade()) return false; S.renderWartet = false; render(); return true; }
+if (typeof document !== "undefined") document.addEventListener("focusout", () => setTimeout(leiseFertig, 0));
 async function abgleich() {
   if (!S.nutzer || S.sync === "laeuft") return;
   S.sync = "laeuft"; renderLeise();

@@ -82,7 +82,7 @@ async function feedLaden(mehr, erzwingen) {
       await Promise.race([komm, new Promise((r) => setTimeout(() => { spaet = true; r(); }, 800))]);
       if (spaet) komm.then(() => { if (["feed", "profil", "freund"].includes(S.ansicht)) renderLeise(); });
       S.feed = { posts, zeigen, t: jetzt() };
-      S.feedRegeln = true; cacheSetzen("kb-feed", posts.slice(0, 15).map((p) => (p.bild && p.bild.length > 300000 ? { ...p, bild: null } : p)));
+      S.feedRegeln = true; postBilderMerken(posts.slice(0, 30));
     } catch (e) {
       if (verweigert(e)) S.feedRegeln = false;
       S.feed = { posts: S.feed ? S.feed.posts : [], zeigen, t: jetzt() - 50000, fehler: !verweigert(e) }; // ab 3.25: nach 10 Sekunden neu versuchen, alte Posts bleiben stehen
@@ -185,10 +185,21 @@ function feedZeit(t) {
 // Ab 3.25: Das Foto-Element bleibt über das Neuzeichnen hinweg dasselbe. Vorher wurde bei jedem Neuzeichnen (Stark, Kommentar, Abgleich)
 // ein neues Bild aus der langen data:-Adresse gebaut; auf dem iPhone blieb es dann oft leer, bis man den Reiter wechselte.
 const POST_BILDER = new Map();
+// ab 3.28 (Fabian: „oft fehlen Fotos und laden erst im Nachhinein“): Die Fotos lagen mit im localStorage (kb-feed). Der ist auf dem iPhone schnell
+// voll, dann blieb der ganze Speicher leer oder große Fotos fehlten, bis der Feed online da war. Jetzt liegen die Fotos im Browser-Speicher (IndexedDB,
+// wie die Essensfotos) und kb-feed nur noch als Text. Beim Öffnen kommen beide zusammen, bevor der Feed gezeichnet wird.
+function postBilderMerken(posts) {
+  for (const p of posts) if (p.bild && POST_GEMERKT.get(p.id) !== p.bild.length) { POST_GEMERKT.set(p.id, p.bild.length); fotoIdb("put", "post-" + p.id, p.bild).catch(() => {}); }
+  cacheSetzen("kb-feed", posts.map((p) => (p.bild ? { ...p, bild: null, bildIdb: true } : p)));
+}
+const POST_GEMERKT = new Map();
+async function postBilderAusSpeicher(posts) {
+  await Promise.all(posts.filter((p) => p.bildIdb && !p.bild).map((p) => fotoIdb("get", "post-" + p.id).then((d) => { if (d) { p.bild = d; POST_GEMERKT.set(p.id, d.length); } }, () => {})));
+}
 function postBild(id, bild, alt) {
   let el = POST_BILDER.get(id);
   // ab 3.26: doppelt tippen = Stark (wie Instagram). Ohne Hülle um das Bild: die Hülle ließ Safari die Seite herauszoomen (Fabians Screenshot vom 08.12.).
-  if (!el || el._quelle !== bild) { el = h("img", { class: "post-bild", src: bild, alt, decoding: "async", "data-doppel": "", ondoppel: () => postDoppel(id, el) }); el._quelle = bild; POST_BILDER.set(id, el); }
+  if (!el || el._quelle !== bild) { el = h("img", { class: "post-bild", src: bild, alt, "data-doppel": "", ondoppel: () => postDoppel(id, el) }); el._quelle = bild; POST_BILDER.set(id, el); }
   if (POST_BILDER.size > 60) POST_BILDER.delete(POST_BILDER.keys().next().value);
   return el;
 }
@@ -204,13 +215,14 @@ function postKarte(p) {
       mein ? h("button", { type: "button", class: "symbol-knopf leise", "data-k": "post-menue-" + p.id, "aria-label": "Mehr zum Post",
         onclick: () => { S.dialog = { art: "aktion", aktionen: [["Löschen", () => { S.dialog = { art: "aktion", titel: "Post löschen? Er verschwindet auch bei deinen Freunden.", aktionen: [["Löschen", () => feedLoeschen(p.id), "post-loeschen-ja", true]] }; render(); }, "post-loeschen-" + p.id, true]] }; render(); } }, ic("punkte")) : null),
     bild ? postBild(p.id, bild, (essen ? "Foto vom Essen von " : "Foto zum Training von ") + (p.name || "jemandem"))
+      : p.bildIdb ? h("div", { class: "post-bild platzhalter", "aria-hidden": "true" })
       : h("div", { class: "post-tafel" }, h("span", { class: "klein leise" }, essen ? "Mahlzeit" : "Training"), h("strong", { class: "post-tafel-titel", translate: "no" }, p.titel || "Training"),
         werte.length ? h("div", { class: "post-tafel-werte" }, werte.map(([z, w]) => h("span", null, h("strong", { class: "zahl" }, z), h("span", { class: "klein leise" }, w)))) : null),
     h("div", { class: "post-aktionen" },
       h("button", { type: "button", class: "symbol-knopf stark-knopf" + (an ? " an" : ""), "data-k": "stark-" + p.id, "aria-pressed": an ? "true" : "false", title: "Stark", disabled: mein ? true : null, onclick: () => feedStark(p) }, ic("flamme"), ...zahlTeil("Stark", likes.length)),
       h("button", { type: "button", class: "symbol-knopf", "data-k": "komm-auf-" + p.id, title: "Kommentieren", onclick: () => kommAuf(p.id) }, ic("blase"), ...zahlTeil("Kommentieren", n))),
     h("div", { class: "post-text-teil" },
-      bild ? h("p", { class: "post-titel", translate: "no" }, h("strong", null, p.titel || "Training"), werte.length ? h("span", { class: "leise" }, " · " + werte.map(([z, w]) => z + " " + w).join(" · ")) : null) : null,
+      bild || p.bildIdb ? h("p", { class: "post-titel", translate: "no" }, h("strong", null, p.titel || "Training"), werte.length ? h("span", { class: "leise" }, " · " + werte.map(([z, w]) => z + " " + w).join(" · ")) : null) : null,
       p.text ? h("p", { class: "post-text", translate: "no" }, h("strong", null, p.name || "Jemand"), " ", p.text) : null,
       (p.uebungen || []).length ? h("p", { class: "klein leise", translate: "no" }, p.uebungen.join(" · ")) : null,
       kommVorschau(p)));
@@ -261,8 +273,13 @@ function viewFeed() {
     h("div", null, knopf("Mit Google anmelden", anmelden, "feed-zu-mehr", "klein haupt")))];
   feedVorbereiten(); // ab 3.20: sofort den letzten Stand zeigen, ab 3.26 mit Kommentaren
   S.aktualisieren = () => { freundeLaden(); return feedLaden(false, true); }; // Freunde laden nebenher, der Kreis wartet nur auf die Posts
-  const F = S.feed || { posts: [] };
-  return [kopf,
+  // ab 3.28 (Fabian: „man soll im Feed einstellen können, ob man zum Beispiel das Essen sehen möchte“): Alles, nur Training oder nur Essen
+  const filter = S.db.einst.feedFilter || "alle", istEssen = (p) => String(p.tr || "").startsWith("essen-");
+  const F0 = S.feed || { posts: [] }, F = { ...F0, posts: (F0.posts || []).filter((p) => filter === "alle" || (filter === "essen") === istEssen(p)) };
+  const wahl = h("div", { class: "chips feed-filter", role: "group", "aria-label": "Im Feed zeigen", "data-k": "feed-filter" },
+    [["alle", "Alles"], ["training", "Training"], ["essen", "Essen"]].map(([id, name]) => h("button", { type: "button", "data-k": "feed-filter-" + id, "aria-pressed": filter === id ? "true" : "false",
+      onclick: () => { if (filter === id) return; S.db.einst.feedFilter = id; sichern(); render(); } }, name)));
+  return [kopf, S.feed && (F0.posts || []).length ? wahl : null,
     S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,
     F.fehler ? h("p", { class: "klein fehler", "data-k": "feed-fehler" }, "Der Feed lädt gerade nicht. Bist du online? Er versucht es gleich noch einmal.") : null,
     !S.feed ? h("div", { class: "feed-liste" }, [1, 2].map(() => h("div", { class: "post platzhalter", "aria-hidden": "true" }, h("div", { class: "post-kopf" }, h("span", { class: "avatar" }), h("i")), h("div", { class: "platz-bild" })))) : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer(trainingsNeu()[0] ? "Noch keine Posts. Tippe oben auf Plus und poste dein letztes Training." : "Noch keine Posts von dir oder deinen Freunden.") : null,
