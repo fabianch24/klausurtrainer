@@ -34,7 +34,7 @@ export function neuesSymbol(name) {
   const text = gruss(name) + "\n\ndas Kraftbuch hat ein neues App-Symbol (siehe Bild in der HTML-Ansicht dieser Mail: " + SEITE + "/icon-512.png).\n\n"
     + "Willst du es sehen, musst du die App einmal löschen und neu hinzufügen, denn dein Handy merkt sich das alte Symbol:\n\n1. Öffne das Kraftbuch noch einmal mit Internet, damit alles gespeichert ist.\n2. App löschen:\n   " + loeschen.join("\n   ")
     + "\n3. Seite im Browser öffnen und neu hinzufügen:\n\niPhone (Safari)\n" + liste(SCHRITTE.iphone) + "\n\nAndroid (Chrome)\n" + liste(SCHRITTE.android)
-    + "\n\nMelde dich danach wieder an, deine Trainings liegen in deinem Konto.\n\nFabian\n";
+    + "\n\nMelde dich danach wieder an und tippe im Kraftbuch auf „Alte Daten übernehmen“ (auf der Profilseite). Dann kommen deine bisherigen Trainings, dein Essen, deine Posts und deine Freunde mit.\n\nFabian\n";
   const html = rahmen("<p>" + esc(gruss(name)) + "</p><p>das Kraftbuch hat ein <strong>neues App-Symbol</strong>:</p>"
     + "<img src=\"" + SEITE + "/icon-512.png\" width=\"128\" height=\"128\" alt=\"Neues Kraftbuch-Symbol\" style=\"border-radius:28px;display:block;margin:12px 0 18px\">"
     + "<p>Willst du es sehen, musst du die App einmal löschen und neu hinzufügen, denn dein Handy merkt sich das alte Symbol.</p>"
@@ -42,6 +42,6 @@ export function neuesSymbol(name) {
     + "<li style=\"margin:6px 0\">App löschen:<ul style=\"padding-left:18px\">" + loeschen.map((s) => "<li>" + esc(s) + "</li>").join("") + "</ul></li>"
     + "<li style=\"margin:6px 0\">Seite im Browser öffnen und neu hinzufügen:</li></ol>"
     + "<p style=\"margin-bottom:0\"><strong>iPhone (Safari)</strong></p>" + listeHtml(SCHRITTE.iphone) + "<p style=\"margin-bottom:0\"><strong>Android (Chrome)</strong></p>" + listeHtml(SCHRITTE.android)
-    + "<p>Melde dich danach wieder an, deine Trainings liegen in deinem Konto.</p><p>Fabian</p>");
+    + "<p>Melde dich danach wieder an und tippe im Kraftbuch auf <strong>„Alte Daten übernehmen“</strong> (auf der Profilseite). Dann kommen deine bisherigen Trainings, dein Essen, deine Posts und deine Freunde mit.</p><p>Fabian</p>");
   return { betreff: "Das Kraftbuch hat ein neues App-Symbol", text, html };
 }
