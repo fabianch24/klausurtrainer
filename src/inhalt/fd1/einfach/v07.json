@@ -1,0 +1,90 @@
+{
+ "quelle": "93ea28e33a1f3e86",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "groq/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 2,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Freudenberg und Stolperkompetenz (Folie 12)",
+   "kurz": "Der Kompetenzdiskurs will, dass Schülerinnen und Schüler klare Fähigkeiten und Orientierung im Umgang mit Literatur bekommen. Freudenberg stellt dagegen die Stolperkompetenz vor, die darauf abzielt, dass Lernende bewusst irritiert werden, um kritisches Denken zu fördern. Dabei geht es um die Bereitschaft, sich von gewohnten Sichtweisen zu lösen.",
+   "beispiel": "Eine Lehrkraft lässt die Klasse ein überraschendes Ende eines Märchens diskutieren, um die Schüler zu irritieren und zum Nachdenken zu bringen.",
+   "begriffe": [
+    {
+     "begriff": "Kompetenzdiskurs",
+     "einfach": "Diskussion, die darauf abzielt, konkrete Fähigkeiten im Literaturunterricht zu vermitteln"
+    },
+    {
+     "begriff": "Stolperkompetenz",
+     "einfach": "Fähigkeit, sich von Irritationen leiten zu lassen und kritisch zu denken"
+    },
+    {
+     "begriff": "Irritationsbereitschaft",
+     "einfach": "Die Bereitschaft, sich von ungewöhnlichen oder störenden Elementen im Text herausfordern zu lassen"
+    },
+    {
+     "begriff": "deviationsästhetische Kunstverständnisse",
+     "einfach": "Kunstauffassungen, die Abweichungen von Gewohntem als ästhetisch wertvoll ansehen"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Diagnostisches Verfahren: Fiktionsverstehen (Folie 10)",
+   "kurz": "Das diagnostische Verfahren Fiktionsverstehen prüft, ob Schülerinnen und Schüler erkennen können, was erfunden ist. Es nutzt vier Fragearten: intradiagetisch (innerhalb der Geschichte), extradiagetisch (außerhalb der Geschichte), paratextuell (bezogen auf das Buch selbst) und Prototyp‑Fragen (allgemeine Fragen zu wahren und erfundenen Geschichten).",
+   "beispiel": "Die Lehrkraft fragt: „Hat Mias Papa die Geschichte erfunden?“ und lässt die Kinder erklären, woran sie das gemerkt haben.",
+   "begriffe": [
+    {
+     "begriff": "intradiagetisch",
+     "einfach": "Fragen, die sich auf das Geschehen innerhalb der Geschichte beziehen"
+    },
+    {
+     "begriff": "extradiagetisch",
+     "einfach": "Fragen, die das Erzählen außerhalb der eigentlichen Geschichte thematisieren"
+    },
+    {
+     "begriff": "paratextuell",
+     "einfach": "Fragen, die das Buch, den Einband oder andere äußere Merkmale betreffen"
+    },
+    {
+     "begriff": "Prototyp‑Fragen",
+     "einfach": "Allgemeine Fragen, die helfen zu unterscheiden, ob eine Erzählung wahr oder erfunden ist"
+    },
+    {
+     "begriff": "Fiktionsverstehen",
+     "einfach": "Die Fähigkeit, zwischen erfundenen und realen Inhalten zu unterscheiden"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Ein informelles Verfahren nach König (2020) diagnostiziert das Fiktionsverstehen, indem es zu jeder Wahrnehmungsart konkrete Fragen stellt. Intradiagetische Fragen prüfen, ob die Geschichte im Text erfunden ist, extradiagetische Fragen beziehen das Erzählen selbst ein, paratextuelle Fragen nutzen das Buch als Hinweis und Prototyp‑Fragen vergleichen erfundene mit wahren Erzählungen.",
+   "beispiel": "Ein Kind wird gefragt: „Kann man das schon merken, wenn man das Buch in die Hand nimmt?“ und erklärt, welche Hinweise es dafür gibt, dass es sich um Fiktion handelt.",
+   "begriffe": [
+    {
+     "begriff": "intradiegetische Fiktionswahrnehmung",
+     "einfach": "Erkennen, dass ein Ereignis innerhalb der Geschichte erfunden ist"
+    },
+    {
+     "begriff": "extradiagetische Fiktionswahrnehmung",
+     "einfach": "Erkennen, dass das Erzählen selbst eine Erfindung sein kann"
+    },
+    {
+     "begriff": "paratextuelle Fiktionswahrnehmung",
+     "einfach": "Erkennen von Fiktion anhand von Buchcover, Titel oder anderen äußeren Merkmalen"
+    },
+    {
+     "begriff": "Prototypen faktualer Narration",
+     "einfach": "Beispiele für Erzählungen, die als wahr gelten und zum Vergleich mit erfundenen Geschichten dienen"
+    },
+    {
+     "begriff": "Fiktionsverstehen diagnostizieren",
+     "einfach": "Systematisches Prüfen, wie gut Lernende zwischen erfundenen und realen Texten unterscheiden können"
+    }
+   ]
+  }
+ ]
+}

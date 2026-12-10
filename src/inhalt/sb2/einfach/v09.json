@@ -1,0 +1,70 @@
+{
+ "quelle": "58d45cd66e7706a3",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-flash-latest",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Soziale Ungleichheit und Bildungsungleichheit",
+   "kurz": "In der Gesellschaft teilen Menschen bestimmte Merkmale, wie das Geschlecht oder den Beruf. Wenn Personen wegen dieser Gruppenmerkmale schlechtere oder bessere Chancen auf wichtige Dinge wie Bildung haben, spricht man von sozialer Ungleichheit. Man unterscheidet dabei Merkmale, die Menschen mitbringen, von den Vorteilen oder Nachteilen, die daraus im Leben entstehen.",
+   "beispiel": "Zwei Kinder haben Eltern mit ganz unterschiedlichen Berufen, weshalb sie in der Schule ungleiche Startchancen und Noten bekommen können.",
+   "begriffe": [
+    {
+     "begriff": "Soziale Kategorie",
+     "einfach": "Eine Gruppe von Menschen, die ein gemeinsam geteiltes Merkmal hat, das ihr Verhalten zueinander beeinflusst."
+    },
+    {
+     "begriff": "Soziale Ungleichheit",
+     "einfach": "Der ungleiche Zugang zu gesellschaftlichen Positionen, der zu besseren oder schlechteren Lebensbedingungen führt."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Familiäre Einflussfaktoren",
+   "kurz": "Das Elternhaus beeinflusst den Bildungsweg von Kindern auf verschiedene Weisen. Eltern vermitteln ihren Kindern je nach Schicht unterschiedliche Werte sowie Wissen und Verhaltensweisen, die in der Schule oft unausgesprochen vorausgesetzt werden. Außerdem fällen Familien bei Bildungsentscheidungen unterschiedliche Urteile über den Nutzen und die Kosten von Abschlüssen, selbst wenn die Kinder die gleichen Schulnoten haben.",
+   "beispiel": "Ein Kind lernt zu Hause durch viele Bücher bereits eine sehr gehobene Sprache, wodurch es sich in der Grundschule mühelos ausdrückt und vom Lehrer bessere Noten erhält.",
+   "begriffe": [
+    {
+     "begriff": "Mittelschicht-Bias",
+     "einfach": "Die Erwartung der Schule, dass alle Kinder bereits Wissen und Verhaltensweisen aus der Mittelschicht mitbringen, ohne dass die Schule diese selbst beibringt."
+    },
+    {
+     "begriff": "primären Herkunftseffekt",
+     "einfach": "Der Unterschied in den schulischen Leistungen von Kindern, der durch ihre soziale Schicht und ihren kulturellen Hintergrund entsteht."
+    },
+    {
+     "begriff": "sekundären Herkunftseffekt",
+     "einfach": "Die unterschiedliche Wahl von Bildungswegen nach Schicht, selbst wenn die Kinder dieselbe Leistung zeigen, weil Kosten und Nutzen anders abgewogen werden."
+    },
+    {
+     "begriff": "Inkorporiertes Kapital",
+     "einfach": "Verinnerlichte Fähigkeiten, Wissen, gute Umgangsformen und die persönliche Sprechweise eines Menschen."
+    },
+    {
+     "begriff": "Objektiviertes Kapital",
+     "einfach": "Kulturelle Gegenstände im Besitz von Personen, wie beispielsweise Bücher oder Kunstwerke."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Schulische Einflussfaktoren und Diskriminierung",
+   "kurz": "Auch Lehrkräfte und feste Schulregeln können zu Ungleichheiten führen. Lehrkräfte haben oft unbewusste Vorstellungen über bestimmte Gruppen, die ihr Verhalten beeinflussen und die Leistung der Schülerinnen und Schüler verändern. Zudem können eigentlich neutral gemeinte Regeln in Institutionen dazu führen, dass manche Kinder benachteiligt werden.",
+   "beispiel": "Eine Lehrerin glaubt unbewusst, dass Mädchen in Mathe schwächer sind, fördert sie deshalb weniger, und am Ende schreiben die Mädchen tatsächlich schlechtere Noten.",
+   "begriffe": [
+    {
+     "begriff": "Lehrererwartungseffekt",
+     "einfach": "Das Phänomen, dass Erwartungen von Lehrkräften deren Verhalten leiten und so die tatsächliche Leistung der Kinder unbewusst beeinflussen."
+    },
+    {
+     "begriff": "Indirekte institutionelle Diskriminierung",
+     "einfach": "Die Benachteiligung bestimmter Gruppen durch scheinbar neutrale Regeln, weil ungleiche Personen alle gleich behandelt werden."
+    }
+   ]
+  }
+ ]
+}

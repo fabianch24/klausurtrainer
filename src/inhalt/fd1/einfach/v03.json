@@ -1,0 +1,50 @@
+{
+ "quelle": "d1343f5407895b6c",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "groq/gpt-oss-120b",
+ "entfernt": 2,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Modelle basaler Leseprozesse",
+   "kurz": "Beim grundlegenden Lesen verarbeiten wir Wörter auf zwei Wegen: Entweder erkennen wir sie sofort als Ganzes oder wir übersetzen Buchstaben einzeln in Laute. Das Verstehen von Texten gelingt nur, wenn man geschriebene Wörter entziffern kann und gleichzeitig die gesprochene Sprache versteht. Diese Modelle sind wichtig, um zu begreifen, welche Teilfähigkeiten beim Leseenlernen zusammenwirken.",
+   "beispiel": "Ein Kind erkennt das Wort 'Mama' sofort auf einen Blick, muss das unbekannte Wort 'Umi' aber Buchstabe für Buchstabe in Laute übersetzen.",
+   "begriffe": [
+    {
+     "begriff": "Sichtwortschatz",
+     "einfach": "Die Gesamtheit aller Wörter, die man beim Lesen sofort auf einen Blick wiedererkennen kann."
+    },
+    {
+     "begriff": "Graphem-Phonem-Korrespondenz (GPK)",
+     "einfach": "Die feste Zuordnung von geschriebenen Buchstaben zu ihren passenden gesprochenen Lauten."
+    },
+    {
+     "begriff": "Decodierfähigkeit",
+     "einfach": "Die Fähigkeit, geschriebene Buchstaben und Wörter Schritt für Schritt zu entziffern."
+    },
+    {
+     "begriff": "Hörverstehen",
+     "einfach": "Das Verstehen von Inhalten, die man über die gesprochene Sprache hört."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Probleme auf der basalen Ebene (Folie 7)",
+   "kurz": "Auf der grundlegenden Leseebene können verschiedene Schwierigkeiten auftreten, die das Lesen stark hemmen. Manche Kinder verwechseln Buchstaben, haben Probleme mit der Lautzuordnung oder können Wörter nicht schnell aus dem Gedächtnis abrufen. Es ist wichtig, diese Probleme zu kennen, um Leseanfängern gezielt an der richtigen Stelle zu helfen.",
+   "beispiel": "Ein Kind verwechselt beim Lesen dauernd die ähnlich aussehenden Buchstaben b und d und liest deshalb Wörter falsch.",
+   "begriffe": [
+    {
+     "begriff": "phonologische Bewusstheit",
+     "einfach": "Die Fähigkeit, die sprachlichen Laute und Silben in gesprochenen Wörtern zu erkennen und zu unterscheiden."
+    },
+    {
+     "begriff": "Wortabruf",
+     "einfach": "Das schnelle Abrufen von Wörtern und ihren Bedeutungen aus dem eigenen Gedächtnis."
+    }
+   ]
+  }
+ ]
+}

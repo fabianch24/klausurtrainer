@@ -1,0 +1,122 @@
+{
+ "quelle": "a8f49bfd939382df",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "groq/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Was ist eine Erzählung?",
+   "kurz": "Eine Erzählung ist die Wiedergabe eines vergangenen oder erfundenen Ereignisses. Man unterscheidet zwischen dem alltagssprachlichen Erzählen, das auch Berichten und Erklären einschließt, und dem fachsprachlichen Erzählen, das ein klares Ereignis mit Komplikation oder Planbruch hat. Wichtig ist das, weil nur so erkennbar wird, was in einer Geschichte wirklich erzählt wird.",
+   "beispiel": "Ein Kind sagt: ‚Gestern hat meine Katze die Vase umgestoßen und dann ist das Wasser über den Boden gelaufen.‘ Das ist eine Erzählung im fachlichen Sinn, weil ein konkretes Ereignis mit einem Planbruch beschrieben wird.",
+   "begriffe": [
+    {
+     "begriff": "Erzählen im alltagssprachlichen Sinn",
+     "einfach": "Bedeutet, dass man neben Geschichten auch berichtet, erklärt oder beschreibt"
+    },
+    {
+     "begriff": "Erzählen im engeren, fachsprachlichen Sinn",
+     "einfach": "Bezeichnet die Wiedergabe eines klaren Ereignisses mit Komplikation oder Planbruch"
+    },
+    {
+     "begriff": "Planbruch",
+     "einfach": "Eine unerwartete Wendung, die den Ablauf der Geschichte ändert"
+    },
+    {
+     "begriff": "monologisch",
+     "einfach": "Erzählen, das von einer einzigen Person ohne Dialog erfolgt"
+    },
+    {
+     "begriff": "dialogisch",
+     "einfach": "Erzählen, das im Austausch zwischen mehreren Personen stattfindet"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Entwicklung mündlicher Erzählkompetenz",
+   "kurz": "Die mündliche Erzählkompetenz entwickelt sich in mehreren Phasen. Im Vorschulalter erzählen Kinder oft sprunghaft und ungeordnet, im frühen Grundschulalter werden die Erzählungen linearer, und am Ende der Grundschulzeit achten sie mehr auf den Zuhörer und zeigen klare Höhepunkte. Diese Entwicklung ist wichtig, weil mündliches Erzählen die Basis für das spätere schriftliche Erzählen bildet.",
+   "beispiel": "Ein Erstklässler erzählt von einem Drachen, der zuerst fliegt, dann plötzlich vom Himmel fällt – das zeigt den ersten Planbruch in einer Geschichte.",
+   "begriffe": [
+    {
+     "begriff": "Vorschulalter",
+     "einfach": "Alter von Kindern vor dem Schuleintritt"
+    },
+    {
+     "begriff": "Grundschulalter",
+     "einfach": "Alter von Kindern im Zeitraum der Grundschule"
+    },
+    {
+     "begriff": "Planbruch",
+     "einfach": "Unerwartete Wendung, die den Handlungsverlauf ändert"
+    },
+    {
+     "begriff": "adressatenorientierte Gestaltung",
+     "einfach": "Erzählen, das bewusst auf die Bedürfnisse des Zuhörers abgestimmt ist"
+    },
+    {
+     "begriff": "Exposition",
+     "einfach": "Einleitung, in der die Ausgangssituation und Figuren vorgestellt werden"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Entwicklungsmodell schriftlicher Erzählkompetenz",
+   "kurz": "Schriftliche Erzählkompetenz verläuft in vier Stufen. In Stufe 1 werden einzelne Ereignisse ohne Zusammenhang genannt, in Stufe 2 folgen sie in einer einfachen Reihenfolge, in Stufe 3 entstehen klare Wendungen, und in Stufe 4 gibt es einen Rahmen, Dialoge und eine Pointe. Zu wissen, auf welcher Stufe ein Text steht, hilft, gezielt zu fördern.",
+   "beispiel": "Ein Schüler schreibt: ‚Ich ging nach Hause, dann regnete es, dann kam ein Freund vorbei und wir spielten.‘ Das entspricht Stufe 2, weil die Ereignisse nur chronologisch aneinandergereiht werden.",
+   "begriffe": [
+    {
+     "begriff": "Stufe 1 isoliert‑enumerativ",
+     "einfach": "Erzählungen, die nur einzelne Elemente aufzählen und keinen Planbruch zeigen"
+    },
+    {
+     "begriff": "Stufe 2 linear‑sequenziell",
+     "einfach": "Erzählungen mit einer klaren zeitlichen Reihenfolge und einem kleinen Planbruch"
+    },
+    {
+     "begriff": "Stufe 3 kontrastiv‑diskontinuierlich",
+     "einfach": "Erzählungen mit deutlichem Planbruch und Versuchen, Spannung aufzubauen"
+    },
+    {
+     "begriff": "Stufe 4 evaluativ‑involvierend",
+     "einfach": "Erzählungen mit Rahmen, Dialogen, klarer Pointe und adressatenorientiertem Stil"
+    },
+    {
+     "begriff": "Planbruch",
+     "einfach": "Unerwartete Wendung, die den Handlungsverlauf ändert"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Diagnose und Unterrichtskonsequenzen",
+   "kurz": "Zur Diagnose von Erzählkompetenz gibt es das Instrument DOBINE, das kindliche Erzählungen per Video analysiert. Mündliche Erzählkreise unterstützen den Erwerb wahrscheinlich nicht, weil Lehrkräfte oft andere Ziele verfolgen. Stattdessen kann man Peers einsetzen, zum Beispiel durch Tutoring, Ko‑Konstruktion oder Performance, und das schriftliche Erzählen gezielt unterstützen. Das ist wichtig, um die Erzählfähigkeiten der Kinder gezielt zu fördern.",
+   "beispiel": "In einer Klasse erklärt ein Kind einem Partner, wie es einen Aufsatz strukturiert, und der Partner gibt Rückmeldung – das ist Peer‑Tutoring.",
+   "begriffe": [
+    {
+     "begriff": "DOBINE",
+     "einfach": "Ein videobasiertes Beobachtungsinstrument zur Analyse kindlicher Erzählungen"
+    },
+    {
+     "begriff": "Erzählkreise",
+     "einfach": "Mündliche Gruppenaktivität, bei der Kinder Geschichten erzählen"
+    },
+    {
+     "begriff": "Peers",
+     "einfach": "Gleichaltrige, die beim Lernen zusammenarbeiten"
+    },
+    {
+     "begriff": "Tutoring",
+     "einfach": "Eine Lernform, bei der ein Kind einem anderen gezielt hilft"
+    },
+    {
+     "begriff": "Ko‑Konstruktion",
+     "einfach": "Gemeinsames Erarbeiten von Inhalten durch mehrere Lernende"
+    }
+   ]
+  }
+ ]
+}

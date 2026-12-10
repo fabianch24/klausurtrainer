@@ -1,0 +1,54 @@
+{
+ "quelle": "2f6be1e8f80ba5be",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "groq/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Grundkonzeptionen der Lese- und Literaturdidaktik",
+   "kurz": "In der Lese- und Literaturdidaktik, also der Wissenschaft vom Lehren und Lernen von Lesen und Literatur, gibt es vier verschiedene Hauptrichtungen. Diese Strömungen legen jeweils den Schwerpunkt auf das Buch selbst, die Fähigkeiten der Kinder, gesellschaftliche Machtfragen oder praktische Unterrichtsmethoden. Es ist wichtig diese Richtungen zu kennen, weil sie bestimmen, wie Unterricht geplant und begründet wird.",
+   "beispiel": "Eine Lehrkraft wählt ein bestimmtes Buch aus, weil es ein berühmter Klassiker ist, während eine andere Lehrkraft das Buch nur nutzt, um gezielt die Lesefähigkeit der Kinder zu verbessern.",
+   "begriffe": [
+    {
+     "begriff": "gegenstandsorientiert",
+     "einfach": "Bei diesem Ansatz geht der Unterricht direkt vom ausgewählten Text oder Medium aus."
+    },
+    {
+     "begriff": "kompetenzorientiert",
+     "einfach": "Bei diesem Ansatz stehen die Fähigkeiten und Fertigkeiten der Schülerinnen und Schüler im Mittelpunkt."
+    },
+    {
+     "begriff": "machtkritisch",
+     "einfach": "Dies bezeichnet eine Haltung in der Deutschdidaktik, die gesellschaftliche Herrschafts- und Machtstrukturen im Unterricht hinterfragt."
+    },
+    {
+     "begriff": "pragmatisch",
+     "einfach": "Dieser Ansatz konzentriert sich ganz praktisch auf die konkreten Unterrichtsmethoden und die Vermittlung."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Woher das kommt (Folie 7)",
+   "kurz": "Der heutige Deutschunterricht ist durch viele verschiedene historische Einflüsse entstanden. Zum Beispiel entwickelte sich der Unterricht an Gymnasien im Rahmen der preußischen Reformen, während Volksschullehrkräfte lange Zeit ganz anders ausgebildet wurden. Zudem erforschten zu Beginn vor allem Psychologinnen und Psychologen, wie Kinder lesen lernen.",
+   "beispiel": "An höheren Schulen wurde früher vor allem Sprach- und Literaturwissenschaft unterrichtet, während das eigentliche Lesen- und Schreibenlernen der jüngeren Kinder lange Zeit vor allem von der Psychologie untersucht wurde.",
+   "begriffe": [
+    {
+     "begriff": "preußischen Reformen",
+     "einfach": "Das waren historische Reformen im Staat Preußen, in deren Zeit die Germanistik und der Deutschunterricht an Gymnasien entstanden."
+    },
+    {
+     "begriff": "Hiecke / Wackernagel",
+     "einfach": "Dies bezeichnet eine historische Auseinandersetzung in den 1840er Jahren über die Gestaltung des Deutschunterrichts."
+    },
+    {
+     "begriff": "seminaristischen",
+     "einfach": "Dies beschreibt eine traditionelle Form der Lehrerausbildung an eigenen Lehrerseminaren außerhalb der Universität."
+    }
+   ]
+  }
+ ]
+}

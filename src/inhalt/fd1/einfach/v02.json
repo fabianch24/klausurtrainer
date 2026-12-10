@@ -1,0 +1,46 @@
+{
+ "quelle": "80fedc0df3fc2d7a",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "groq/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Lesekompetenz",
+   "kurz": "Kompetenz bedeutet, dass jemand kognitive Fähigkeiten und Fertigkeiten hat, um variable Probleme zu lösen, und zusätzlich die Motivation, den Willen und die sozialen Fähigkeiten, diese Lösungen verantwortungsbewusst anzuwenden. Lesekompetenz ist diese Art von Problemlösen, wenn die Probleme in schriftsprachlichen Texten auftreten. Das ist wichtig, weil Lesen nicht nur das Entziffern von Buchstaben ist, sondern ein aktives Verstehen und Handeln mit Texten erfordert.",
+   "beispiel": "Ein Kind liest ein Märchen und kann danach die Handlung zusammenfassen und die Moral des Textes erklären.",
+   "begriffe": [
+    {
+     "begriff": "Kompetenz",
+     "einfach": "Kognitive Fähigkeiten und Fertigkeiten plus Motivation, Willen und soziale Bereitschaft, Probleme zu lösen"
+    },
+    {
+     "begriff": "Lesekompetenz",
+     "einfach": "Problemlösen, wenn die Probleme in schriftsprachlichen Texten vorkommen"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Warum Diagnostik?",
+   "kurz": "Diagnostik ist nötig, weil leistungsstarke Schülerinnen und Schüler oft übersehen werden und Kinder mit Risikofaktoren häufig nicht erkannt werden; nur durch genaue Diagnose kann gezielte Förderung erfolgen. Die IGLU‑Studie zeigt, dass ein Viertel der Viertklässler nicht ausreichend gut liest und dass der Anteil sehr guter Leser*innen rückläufig ist. Diese Zahlen verdeutlichen, dass systematisches Erfassen von Lesefähigkeiten zentral für Unterricht und Bildungspolitik ist.",
+   "beispiel": "Durch einen kurzen Lesetest erkennt die Lehrkraft, dass ein Schüler Schwierigkeiten beim flüssigen Vorlesen hat, und kann gezielte Fördermaßnahmen einleiten.",
+   "begriffe": [
+    {
+     "begriff": "Diagnostik",
+     "einfach": "Systematisches Erfassen von Lernständen, um Förderung zu planen"
+    },
+    {
+     "begriff": "IGLU",
+     "einfach": "Studie, die Lesefähigkeiten von Viertklässlern in Deutschland misst"
+    },
+    {
+     "begriff": "Risikofaktoren",
+     "einfach": "Merkmale, die die Wahrscheinlichkeit von Leseschwierigkeiten erhöhen"
+    }
+   ]
+  }
+ ]
+}
