@@ -141,7 +141,7 @@ function viewStart() {
   const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
   const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
   const cta = [];
-  out.push(nameKarte(), sichtHinweis()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
+  out.push(nameKarte(), sichtHinweis(), neuKarte()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
   if (z) {
     const { p, st, next } = z;
     if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));
@@ -149,6 +149,8 @@ function viewStart() {
       knopf(st.faellig > 0 ? "Weiter im Lernpfad" : neu ? "Erste Lektion starten" : "Weiterlernen", () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", "gross breit " + (st.faellig > 0 ? "zweit" : "")),
       h("span", { class: "mini leise", style: "text-align:center" }, p.kurz + " · Vorlesung " + next.E.nr + ": " + next.E.titel + " · " + next.l.titel)));
     if (!st.faellig && !next) cta.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gross breit"));
+    const af = allesFaellig(); // ab 5.76: Fälliges aus mehreren Prüfungen gemischt
+    if (af.je.length > 1) cta.push(knopf([ic("wdh"), "Alles Fällige mischen", h("span", { class: "marker" }, af.n)], () => starteAllesFaellig(p.id), "alles-faellig", "breit zweit"));
   }
   out.push(h("section", { class: "blatt heute" },
     figur(geschafft ? "jubel" : !se.heuteOk && se.serie > 0 ? "mut" : "froh"),
@@ -436,6 +438,7 @@ function viewErfolge() {
       kachel("karten", kGelernt, "Karten gelernt", "blau"), kachel("ziel", fSicher, "Aufgaben sicher", "gruen")),
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Letzte 14 Tage"), h("span", { class: "klein leise" }, "XP pro Tag")), chart, achse,
       h("p", { class: "mini leise" }, "Ab " + SERIE_MIN + " XP zählt ein Tag für die Serie. Alle 7 Serientage gibt es einen Joker, der einen verpassten Tag überbrückt (höchstens 2).")),
+    wochenRueckblick(), // ab 5.76
     lernkalender(), // ab 5.74
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Stempelheft"), h("span", { class: "klein leise" }, verdient + " von " + STEMPEL.length)),
       h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map((st) => {

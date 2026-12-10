@@ -1,0 +1,46 @@
+// Kleine Extras (ab 5.76): Neu-Karte, Alles Fällige über alle Prüfungen, Wochenrückblick.
+// Aufruf: node tests/extras_test.js (Testseite auf Port 8770, siehe tests/start.sh)
+const { chromium } = require('playwright');
+const { ueberlauf } = require('./layout');
+const URL = process.env.KT_URL || 'http://localhost:8770/';
+let fehlerZahl = 0;
+const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
+const k = (x) => `[data-k="${x}"]`;
+const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!r.length, was + ' ohne Überlauf' + (r.length ? ': ' + r.slice(0, 3).join(' | ') : '')); };
+(async () => {
+  const b = await chromium.launch();
+  for (const [breite, schema] of [[360, 'light'], [390, 'dark'], [1280, 'light']]) {
+    const w = breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell');
+    const ctx = await b.newContext({ viewport: { width: breite, height: 860 }, deviceScaleFactor: 1, colorScheme: schema });
+    await ctx.addInitScript(() => { window.__kt_test = true; localStorage.removeItem('kt-neu'); });
+    const p = await ctx.newPage(), fehler = [];
+    p.on('pageerror', (e) => fehler.push(e.message));
+    await p.goto(URL); await p.waitForSelector(k('neu-karte'));
+    await layout(p, w + ': Startseite mit Neu-Karte');
+    await p.click(k('neu-weg'));
+    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => !!localStorage.getItem('kt-neu')), w + ': Neu-Karte lässt sich ausblenden und bleibt weg');
+    // Fälliges in zwei Prüfungen: je 3 zuletzt falsche Aufgaben
+    await p.evaluate(() => {
+      const S = window.__kt.S, ps = S.index.pruefungen.filter((x) => !x.ohneKlausur).slice(0, 2), j = Date.now();
+      for (const pr of ps) S.einheiten[pr.module[0]].flatMap((E) => E.fragen).slice(0, 3).forEach((id) => { S.prog.fragen[id] = { n: 1, r: 0, l: 0, s: 0, t: j }; });
+      S.profil.tage[new Date(j - 7 * 86400000).toISOString().slice(0, 10)] = { t: { x: 40, l: 2, k: 10, f: 5 } };
+      window.__kt.geh('start');
+    });
+    await p.waitForSelector(k('alles-faellig'));
+    ok(/6/.test(await p.textContent(k('alles-faellig'))), w + ': Knopf „Alles Fällige mischen“ mit 6');
+    await layout(p, w + ': Startseite mit „Alles Fällige“');
+    await p.click(k('alles-faellig')); await p.waitForSelector('.spiel.lektion');
+    const L = await p.evaluate(() => { const S = window.__kt.S; return { n: S.lektion.queue.length, mods: [...new Set(S.lektion.queue.map((x) => S.items[x.id].mid))].length }; });
+    ok(L.n === 6 && L.mods === 2, w + ': Lektion mischt beide Prüfungen (' + JSON.stringify(L) + ')');
+    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.profil.tage[new Date().toISOString().slice(0, 10)] = { t: { x: 25, l: 1, k: 4, f: 3 } }; window.__kt.geh('erfolge'); });
+    await p.waitForSelector(k('wochenrueckblick'));
+    const wr = await p.textContent(k('wochenrueckblick'));
+    ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich');
+    await layout(p, w + ': Erfolge mit Wochenrückblick');
+    ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  await b.close();
+  console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Extras: alles ok');
+  process.exit(fehlerZahl ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(1); });

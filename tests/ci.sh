@@ -34,5 +34,6 @@ if [ "$ART" = "voll" ]; then
   node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
   node tests/plan_test.js # Klausurplan, Baustellen, Stoffsuche, Lernkalender (ab 5.74)
   node tests/blitz_test.js # Blitzrunde (ab 5.75)
+  node tests/extras_test.js # Neu-Karte, Alles Fällige, Wochenrückblick (ab 5.76)
 fi
 echo "Alle Prüfungen bestanden ($ART)."
