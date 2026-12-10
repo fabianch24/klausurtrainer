@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T18:29:40.006Z",
+ "stand": "2026-12-10T22:41:34.067Z",
  "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
@@ -696,7 +696,13 @@
    "aufgenommen": "2026-12-10",
    "ki": "cloudflare/gpt-oss-120b",
    "pruefer": "gemini-3.5-flash-lite",
-   "fassung": 2
+   "fassung": 2,
+   "en": {
+    "kurz": "Elastic resistance exercises increase strength and function, but are not better than other forms of training.",
+    "ergebnis": "Elastic resistance exercises were investigated in healthy adults. They were compared with passive (no exercise) and active forms of training. Five controlled studies were included. Compared to no exercise, strength and functional performance improved; compared to other forms of training, the functional improvement was smaller, while strength was similar.",
+    "praxis": "You can use elastic bands to improve strength and everyday function, but they provide no additional benefit over classic strength training.",
+    "grenzen": ""
+   }
   },
   {
    "pmid": "37414459",
