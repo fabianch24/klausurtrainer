@@ -122,3 +122,38 @@ function viewRueckblick() {
       h("div", { class: "rb-monate", role: "img", "aria-label": "Trainings pro Monat" }, r.monate.map((n, i) => h("div", { class: "rb-monat" + (i === r.monat ? " top" : "") }, h("span", { class: "rb-wert zahl" }, n ? String(n) : ""), h("i", { style: "height:" + Math.round((n / maxM) * 100) + "%" }), h("span", { class: "rb-m" }, MON[i].slice(0, 1)))))),
     h("p", { class: "klein leise mitte" }, "Gerechnet nur aus deinen Trainings im Kraftbuch, ohne Mobility. Gewicht mal Wiederholungen ohne Aufwärmsätze.")];
 }
+
+// Training als Bild teilen (ab 3.36, Vorbild: Hevy und Strava teilen ein fertiges Bild für Instagram-Storys). Hochformat 1080 × 1350,
+// gezeichnet im Browser (canvas), nichts geht an einen Server. Teilen über das Teilen-Menü des Handys, am PC wird das Bild gespeichert.
+function trainingBild(tr) {
+  const B = 1080, H = 1350, c = document.createElement("canvas"); c.width = B; c.height = H; const g = c.getContext("2d");
+  const blau = getComputedStyle(document.documentElement).getPropertyValue("--blau").trim() || "#2F6BEA", schrift = (gr, st) => st + " " + gr + "px Inter, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  const hg = g.createLinearGradient(0, 0, B, H); hg.addColorStop(0, "#0f1430"); hg.addColorStop(1, "#1d1240"); g.fillStyle = hg; g.fillRect(0, 0, B, H);
+  const licht = (x, y, r, f) => { const l = g.createRadialGradient(x, y, 0, x, y, r); l.addColorStop(0, f); l.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = l; g.fillRect(0, 0, B, H); };
+  licht(120, 80, 700, blau + "88"); licht(B, H, 650, "rgba(234,88,12,.45)");
+  const text = (t, x, y, gr, st, f, a) => { g.font = schrift(gr, st); g.fillStyle = f || "#fff"; g.textAlign = a || "left"; g.fillText(t, x, y); };
+  const kuerzen = (t, gr, st, max) => { g.font = schrift(gr, st); if (g.measureText(t).width <= max) return t; while (t.length > 1 && g.measureText(t + "…").width > max) t = t.slice(0, -1); return t + "…"; };
+  text("KRAFTBUCH", 80, 120, 30, "700", "rgba(255,255,255,.7)"); text(datumText(tr.start, true), B - 80, 120, 30, "500", "rgba(255,255,255,.7)", "right");
+  text(kuerzen(tr.name || "Training", 84, "700", B - 160), 80, 240, 84, "700");
+  const saetze = tr.uebungen.reduce((a, x) => a + x.saetze.filter(zaehlt).length, 0), rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
+  const werte = [[dauerText(tr.ende - tr.start), "Dauer"], [kgText(Math.round(volumen(tr))) + " kg", "bewegt"], [String(saetze), "Sätze"]];
+  werte.forEach(([w, t], i) => { const x = 80 + i * 320; text(kuerzen(w, 56, "700", 300), x, 370, 56, "700"); text(t, x, 420, 30, "500", "rgba(255,255,255,.65)"); });
+  g.fillStyle = "rgba(255,255,255,.14)"; g.fillRect(80, 470, B - 160, 2);
+  let y = 545; const liste = tr.uebungen.filter((x) => x.saetze.some(zaehlt)), zeigen = liste.slice(0, rek ? 5 : 6);
+  for (const x of zeigen) { const b = besterSatz(x), n = x.saetze.filter(zaehlt).length, istRek = x.saetze.some((s) => s.rekord);
+    text(kuerzen(uebung(x.u).name, 40, "600", 640), 80, y, 40, "600"); text(n === 1 ? "1 Satz" : n + " Sätze", 80, y + 40, 28, "500", "rgba(255,255,255,.55)");
+    if (b) text((b.kg ? kgText(b.kg) + " kg × " : "") + b.wdh, B - 80, y + 18, 40, "600", istRek ? "#fbbf24" : "rgba(255,255,255,.85)", "right"); y += 102; }
+  if (liste.length > zeigen.length) text("und " + (liste.length - zeigen.length) + " weitere Übungen", 80, y, 32, "500", "rgba(255,255,255,.6)");
+  if (rek) { g.fillStyle = "rgba(251,191,36,.16)"; const bx = 80, by = H - 220; g.beginPath(); g.roundRect ? g.roundRect(bx, by, B - 160, 90, 45) : g.rect(bx, by, B - 160, 90); g.fill();
+    text("★ " + rek + (rek === 1 ? " neuer Rekord" : " neue Rekorde"), B / 2, by + 60, 40, "700", "#fbbf24", "center"); }
+  text("Mit dem Kraftbuch getrackt", B / 2, H - 60, 28, "500", "rgba(255,255,255,.5)", "center");
+  return new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.92));
+}
+async function trainingTeilen(tr) {
+  try {
+    const blob = await trainingBild(tr), datei = new File([blob], "kraftbuch-" + new Date(tr.start).toISOString().slice(0, 10) + ".jpg", { type: "image/jpeg" });
+    if (navigator.canShare && navigator.canShare({ files: [datei] })) { await navigator.share({ files: [datei], title: tr.name }); return; }
+    const a = document.createElement("a"); a.href = URL.createObjectURL(datei); a.download = datei.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    S.hinweis = "Bild gespeichert."; render();
+  } catch (e) { if (e && e.name !== "AbortError") { S.hinweis = "Teilen hat nicht geklappt."; render(); } }
+}
