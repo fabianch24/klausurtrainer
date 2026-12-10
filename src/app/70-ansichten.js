@@ -364,7 +364,7 @@ function viewRecap(p, m, nr) {
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), folienweise ? null : einfachBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
+    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

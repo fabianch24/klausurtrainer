@@ -45,6 +45,19 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const tv = await p.evaluate(() => ({ n: document.querySelectorAll('.tv-saeule').length, text: document.querySelector('[data-k="testverlauf"]').textContent }));
     ok(tv.n === 4 && /Bestwert 85 %/.test(tv.text) && /▲ 13/.test(tv.text), w + ': Testverlauf mit 4 Säulen, Bestwert und Trend (' + tv.text.slice(0, 60) + ')');
     await layout(p, w + ': Teststart mit Verlauf');
+    // Überblick vorlesen (Sprachausgabe nachgebaut)
+    await p.evaluate(() => { window.__gesprochen = []; let ende = null;
+      Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: { speak(u) { window.__gesprochen.push(u.text); ende = u; }, cancel() {}, getVoices() { return []; }, get speaking() { return false; } } });
+      window.__fertig = () => ende && ende.onend && ende.onend();
+      const S = window.__kt.S, m = Object.values(S.module).find((x) => x.vorlesungen.some((v) => v.recap && /:::/.test(v.recap))), v = m.vorlesungen.find((x) => x.recap && /:::/.test(x.recap)), pr = S.index.pruefungen.find((x) => x.module.includes(m.id));
+      S.opt.mitlesen = false; window.__kt.geh('recap', { pid: pr.id, mid: m.id, nr: v.nr }); });
+    await p.waitForSelector(k('recap-vorlesen'));
+    await layout(p, w + ': Überblick mit „Vorlesen“');
+    await p.click(k('recap-vorlesen'));
+    const sp = await p.evaluate(() => ({ n: window.__gesprochen.length, text: window.__gesprochen.join(' '), knopf: document.querySelector('[data-k="recap-vorlesen"]').textContent }));
+    ok(sp.n > 0 && !/:::|\(F\d/.test(sp.text) && /Stopp/.test(sp.knopf), w + ': Vorlesen spricht den Überblick ohne Grafikcode und Folienangaben, Knopf zeigt „Stopp“ (' + sp.n + ' Stücke)');
+    await p.evaluate(() => window.__fertig());
+    ok(/Vorlesen/.test(await p.textContent(k('recap-vorlesen'))), w + ': nach dem Ende steht wieder „Vorlesen“ da');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

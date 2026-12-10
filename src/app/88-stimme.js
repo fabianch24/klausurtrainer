@@ -52,6 +52,7 @@ function stimmeStopp() {
   const war = S.stimme.n; S.stimme.n = null;
   if (S.stimme.lock) { S.stimme.lock.release().catch(() => {}); S.stimme.lock = null; }
   if (war) kiZeichne(false);
+  if (war && war.recap && typeof recapStimmeZeichnen === "function") recapStimmeZeichnen(); // Überblick vorlesen (ab 5.78)
 }
 function stimmeVorlesen(n) {
   if (!stimmeKannVorlesen()) return;

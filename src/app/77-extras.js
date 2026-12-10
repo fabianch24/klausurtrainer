@@ -71,3 +71,29 @@ function testVerlauf(p) {
     h("div", { class: "tv-achse", style: "--n:" + Math.max(5, t.length), "aria-hidden": "true" }, t.map((v) => h("span", null, v.datum.slice(0, 6)))),
     h("p", { class: "mini leise", style: "margin:0" }, letzte >= 80 ? "Stark! So kann die Klausur kommen." : letzte >= 50 ? "Solide. Die Baustellen auf der Prüfungsseite zeigen, was noch fehlt." : "Noch wackelig. Erst die Baustellen üben, dann wieder testen."));
 }
+
+/* Überblick vorlesen (ab 5.78, Fabian hört gern im Auto): Recap als gesprochener Text, ohne Grafiken und Folienangaben.
+   Nutzt die Sprachausgabe aus 88-stimme.js (Vorlesen, auf Apple-Geräten auch „Als Audio“ über die Kurzbefehle-App). */
+function recapSprechtext(v) {
+  return String(v.recap || "")
+    .replace(/^:::\s*[a-z]+\s*(.*)\n[\s\S]*?\n:::\s*$/gm, (m, titel) => (titel ? "Grafik: " + titel.trim() + "." : ""))
+    .replace(/\s*\((?:F|Folien?\s*)\d+[^)]*\)/g, "")
+    .replace(/\bF(\d+)\b/g, "Folie $1");
+}
+const RECAP_STIMME = {};
+function recapStimmeN(m, nr, v) { const key = m.id + "|" + nr; return (RECAP_STIMME[key] = RECAP_STIMME[key] || { recap: key, t: "" }), (RECAP_STIMME[key].t = v.titel + ".\n" + recapSprechtext(v)), RECAP_STIMME[key]; }
+function recapStimmeKnoepfe(m, nr, v) {
+  if (!v.recap || !(stimmeKannVorlesen() || stimmeApple())) return null;
+  const n = recapStimmeN(m, nr, v), an = S.stimme.n === n;
+  const minuten = Math.max(1, Math.round(stimmeText(n.t).split(/\s+/).length / 150));
+  return h("div", { class: "recap-stimme", "data-k": "recap-stimme" },
+    stimmeKannVorlesen() ? h("button", { class: "knopf klein zweit", "data-k": "recap-vorlesen", "aria-pressed": an ? "true" : "false", onclick: () => { stimmeVorlesen(n); recapStimmeZeichnen(); } }, ic(an ? "stopp" : "ton"), an ? "Stopp" : "Vorlesen") : null,
+    stimmeApple() ? h("button", { class: "knopf klein zweit", "data-k": "recap-audio", onclick: () => stimmeAudio(n) }, ic("kopfhoerer"), "Als Audio") : null,
+    h("span", { class: "mini leise" }, "etwa " + minuten + " Min. zum Anhören"));
+}
+function recapStimmeZeichnen() {
+  const alt = $app.querySelector('[data-k="recap-stimme"]'), a = S.ansicht || {};
+  if (!alt || a.name !== "recap") return;
+  const m = S.module[a.mid], E = m && S.einheiten[m.id].find((x) => x.nr === a.nr);
+  const neu = E && recapStimmeKnoepfe(m, a.nr, E.v); if (neu) alt.replaceWith(neu);
+}

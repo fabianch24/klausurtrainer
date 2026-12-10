@@ -1101,3 +1101,8 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 .tv-achse { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; }
 .tv-achse span { font-size: .65rem; color: var(--tinte-3); text-align: center; white-space: nowrap; overflow: hidden; }
 .tv-linie span { padding: 0 4px; border-radius: 4px; background: var(--blatt); }
+/* Überblick vorlesen (ab 5.78) */
+.recap-stimme { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.recap-stimme .knopf { gap: 6px; }
+.recap-stimme .knopf .ic { width: 18px; height: 18px; }
+.recap-stimme .knopf[aria-pressed="true"] { --k: var(--blau); --k-text: var(--auf-blau); box-shadow: none; }
