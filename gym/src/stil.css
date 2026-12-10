@@ -1027,3 +1027,7 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .masse-feld { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .masse-feld .zahl-eingabe { width: 100%; }
 .masse-wert .plus, .masse-wert .minus { color: var(--tinte-2); font-weight: 600; }
+/* ab 3.39: Erholung */
+.erholung-liste { display: flex; flex-wrap: wrap; gap: 6px; }
+.erholung-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 5px; border-radius: 999px; background: var(--blatt-2); font-size: 13px; max-width: 100%; }
+.erholung-ring { --p: 0; flex: none; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(closest-side, var(--blatt-2) 58%, transparent 62%), conic-gradient(#e08a00 calc(var(--p) * 1%), color-mix(in srgb, var(--tinte) 12%, transparent) 0); }

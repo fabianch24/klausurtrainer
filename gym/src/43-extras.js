@@ -211,3 +211,25 @@ function masseTeil() {
       h("p", { class: "klein leise" }, "Am besten morgens, entspannt und immer an derselben Stelle messen. Taille auf Höhe des Bauchnabels, Oberarm und Oberschenkel an der dicksten Stelle."),
       h("div", { class: "zeile" }, knopf("Speichern", () => masseSpeichern(werte), "masse-speichern", "haupt dehn"), knopf("Abbrechen", () => { S.masseAuf = false; render(); }, "masse-zu", "zweit"))) : null);
 }
+
+// Erholung je Muskel (ab 3.39, Vorbild: Fitbod zeigt „Muscle Recovery“). Faustregel: Ein Muskel braucht nach harten Sätzen etwa 48 bis 72
+// Stunden, nach sehr vielen Sätzen länger. Hier: 36 h plus 6 h je Satz der letzten Einheit, mindestens 48 h, höchstens 96 h. Hilfsmuskeln zählen halb.
+// Nur ein Hinweis auf der Startseite: welche Muskeln sich noch erholen und wie lange etwa. Ohne Training in den letzten 4 Tagen keine Karte.
+function erholung() {
+  const jetztT = jetzt(), ab = jetztT - 4 * 864e5, letzt = {};
+  for (const tr of trainingsNeu()) { if (tr.start < ab) break; if (tr.mobility) continue; const last = {};
+    for (const x of tr.uebungen) { const z = x.saetze.filter(zaehlt).length; if (!z) continue; const m = muskelnVon(x.u);
+      for (const k of m.haupt) last[k] = (last[k] || 0) + z; for (const k of m.hilf) last[k] = (last[k] || 0) + z / 2; }
+    for (const [k, z] of Object.entries(last)) if (!letzt[k] && z >= 2) letzt[k] = { z, t: tr.ende || tr.start }; }
+  return Object.entries(letzt).map(([k, v]) => { const dauer = Math.min(96, Math.max(48, 36 + 6 * v.z)), weg = (jetztT - v.t) / 36e5;
+    return { k, prozent: Math.min(100, Math.round((weg / dauer) * 100)), rest: Math.max(0, Math.round(dauer - weg)) }; }).filter((e) => e.prozent < 100).sort((a, b) => a.prozent - b.prozent);
+}
+function erholungKarte() {
+  const liste = erholung(); if (!liste.length) return null;
+  const rest = (h) => h >= 30 ? "noch " + kgText(Math.round(h / 12) / 2) + " Tage" : "noch " + h + " h";
+  return h("section", { class: "karte stapel eng erholung-karte", "data-k": "erholung" },
+    h("div", { class: "zeile" }, h("strong", { class: "dehn" }, "Erholt sich noch"), h("span", { class: "klein leise" }, "alles andere ist bereit")),
+    h("div", { class: "erholung-liste" }, liste.map((e) => h("span", { class: "erholung-chip", "data-k": "erholt-" + e.k, title: e.prozent + " % erholt" },
+      h("span", { class: "erholung-ring", style: "--p:" + e.prozent }), h("span", { class: "fett" }, MUSKEL_NAME[e.k]), h("span", { class: "leise" }, rest(e.rest))))),
+    h("p", { class: "klein leise" }, "Faustregel: 48 bis 72 Stunden zwischen harten Einheiten für denselben Muskel."));
+}
