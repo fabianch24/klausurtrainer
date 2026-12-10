@@ -33,5 +33,6 @@ if [ "$ART" = "voll" ]; then
   node tests/puter_test.js # Claude und ChatGPT über Puter (ab 5.34)
   node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
   node tests/plan_test.js # Klausurplan, Baustellen, Stoffsuche, Lernkalender (ab 5.74)
+  node tests/blitz_test.js # Blitzrunde (ab 5.75)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

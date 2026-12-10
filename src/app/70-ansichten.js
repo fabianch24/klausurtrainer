@@ -63,7 +63,7 @@ function setzeThema() {
 function render() {
   if (!S.index) return;
   const fokus = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.k : null;
-  const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion"));
+  const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion") || (S.blitz && !S.blitz.vorbei && S.ansicht && S.ansicht.name === "blitz" && S.ansicht.pid === S.blitz.pid));
   document.body.classList.toggle("im-spiel", vollbild);
   clearInterval(tick);
   // Auftritt der Bausteine (siehe wechsel); wird währenddessen neu gezeichnet, laufen die Animationen an der gleichen Stelle weiter.
@@ -71,7 +71,7 @@ function render() {
   $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
   if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
   // Der Himmel nimmt die Farbe der offenen Prüfung an.
-  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -85,6 +85,7 @@ function render() {
     else if (a.name === "test" && p) zeige(viewTestStart(p));
     else if (a.name === "offen" && p && kiSichtbar()) zeige(viewOffen(p));
     else if (a.name === "suche") zeige(viewSuche());
+    else if (a.name === "blitz" && p) zeige(viewBlitz(p));
     else if (a.name === "erfolge") zeige(viewErfolge());
     else if (a.name === "profil") zeige(viewProfil());
     else if (a.name === "freunde") zeige(viewFreunde());
@@ -105,7 +106,7 @@ function zeichneRahmen() {
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
   // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
   const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
@@ -241,7 +242,8 @@ function viewPruefung(p) {
     aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben", () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
   out.push(planKarte(p), baustellenKarte(p)); // ab 5.74
-  out.push(knopf([ic("buch"), "Lernzettel: alles auf einer Seite"], () => geh("lernzettel", { pid: p.id }), "lernzettel", "zweit breit"));
+  out.push(h("div", { class: "zwei-knoepfe" }, knopf([ic("buch"), "Lernzettel"], () => geh("lernzettel", { pid: p.id }), "lernzettel", "zweit breit"),
+    blitzPool(p).length >= 5 ? knopf([ic("blitz"), "Blitzrunde"], () => geh("blitz", { pid: p.id }), "blitz-start", "zweit breit") : null)); // Blitzrunde ab 5.75
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
   if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>
