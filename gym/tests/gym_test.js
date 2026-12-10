@@ -708,6 +708,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, breite, schema);
     await p.evaluate(() => { const S = window.__kb.S, T = 864e5, n = Date.now();
       for (let i = 0; i < 7; i++) { const st = n - (40 - i * 5) * T; S.db.trainings['ex' + i] = { id: 'ex' + i, t: st, start: st, ende: st + 3600e3, name: 'Push', uebungen: [{ u: 'bankdruecken', saetze: [{ kg: i < 2 ? 60 + i * 5 : 70, wdh: 8, art: 'n', ok: true }] }] }; } });
+    await p.evaluate(() => window.__kb.render());
+    ok(/Ziel 3×/.test(await p.textContent(k('wochenziel'))) && /0\/3/.test(await p.textContent(k('woche'))) && await p.locator('.tag-punkt').count() === 7, breite + ' px: Wochenziel-Karte mit Ring und sieben Tagen');
+    await p.click(k('wochenziel'));
+    ok(/Ziel 4×/.test(await p.textContent(k('wochenziel'))) && await p.evaluate(() => window.__kb.S.db.einst.wochenziel) === 4 && (await layout(p)).length === 0, breite + ' px: Wochenziel änderbar und gespeichert, Startseite passt ' + JSON.stringify(await layout(p)));
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     ok(!(await p.$(k('notiz-0-zettel'))) && !!(await p.$(k('notiz-0-knopf'))), breite + ' px: Notiz ist zu, das Symbol ist da');
     await p.click(k('notiz-0-knopf')); await p.waitForSelector(k('notiz-0-zettel'));
