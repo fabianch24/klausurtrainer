@@ -1,0 +1,70 @@
+{
+ "quelle": "64d0c6a6b8838a21",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 2,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Was ist ein Bildungssystem?",
+   "kurz": "Ein Bildungssystem umfasst alle Einrichtungen für Lernen und Ausbildung in einem Staat. Dazu gehören Kindergärten, Grundschulen, weiterführende Schulen und Universitäten. Es ist wichtig zu verstehen, wie diese Teile zusammenhängen und wer darin Entscheidungen trifft. In Staaten mit verschiedenen politischen Ebenen ist der Aufbau oft sehr komplex.",
+   "beispiel": "Ein Kind besucht zuerst den Kindergarten, wechselt dann in die Grundschule und geht später auf eine weiterführende Schule.",
+   "begriffe": [
+    {
+     "begriff": "Bildungssystem",
+     "einfach": "Das Gefüge aller Bildungsinstitutionen wie Schulen und Hochschulen innerhalb eines Staates."
+    },
+    {
+     "begriff": "Mehrebenensystem",
+     "einfach": "Ein politisches System, in dem Entscheidungen auf mehreren Ebenen wie dem Gesamtstaat und den Bundesländern getroffen werden."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "1. Enrollment: Bildungsexpansion",
+   "kurz": "Über die Jahrzehnte haben immer mehr Menschen weltweit höhere Bildungsabschlüsse erworben. Diesen Trend nennt man Bildungsexpansion, was das Wachstum von Bildungschancen bedeutet. Gleichzeitig verändert sich der Arbeitsmarkt hin zu einer Wissensgesellschaft, in der Berufe vor allem geistige Arbeit erfordern. In einigen Ländern wie Deutschland spielt neben der Hochschule auch die duale Ausbildung in Betrieb und Schule eine wichtige Rolle.",
+   "beispiel": "Vor vielen Jahrzehnten beendeten die meisten Menschen ihre Ausbildung nach der Volksschule, während heute immer mehr Jugendliche an einer Universität studieren.",
+   "begriffe": [
+    {
+     "begriff": "Enrollment",
+     "einfach": "Die Zahl oder Quote der Personen, die in eine Bildungseinrichtung eingeschrieben sind."
+    },
+    {
+     "begriff": "Bildungsexpansion",
+     "einfach": "Die historische Entwicklung, dass immer mehr Menschen immer höhere Bildungsabschlüsse machen."
+    },
+    {
+     "begriff": "Duale Ausbildung",
+     "einfach": "Eine Berufsausbildung, die kombiniert im Betrieb und in der Berufsschule stattfindet."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "3. Governance: Wie wird Bildung gesteuert?",
+   "kurz": "Governance bezeichnet die Steuerung und Organisation des gesamten Bildungssystems. Dazu gehört das Tracking, also die Einteilung von Schulkindern auf verschiedene Schulformen nach ihrer Leistung. Ebenso gehört dazu die Privatisierung, bei der private Anbieter Schulen betreiben. Je früher Kinder auf getrennte Schulen verteilt werden, desto stärker hängt der Schulerfolg vom Elternhaus ab.",
+   "beispiel": "Schülerinnen und Schüler werden nach der Grundschule auf unterschiedliche Schulformen wie Gymnasium oder Gesamtschule verteilt.",
+   "begriffe": [
+    {
+     "begriff": "Tracking",
+     "einfach": "Die Zuordnung von Schülerinnen und Schülern zu unterschiedlichen Bildungsgängen oder Schulformen nach ihrer Leistung."
+    },
+    {
+     "begriff": "Privatisierung",
+     "einfach": "Die Bereitstellung und Finanzierung von Bildung durch private Organisationen statt durch den Staat."
+    },
+    {
+     "begriff": "Schulautonomie",
+     "einfach": "Die Freiheit einer einzelnen Schule, eigene Entscheidungen selbstständig zu treffen."
+    },
+    {
+     "begriff": "Föderalismus",
+     "einfach": "Die in der Verfassung verankerte Verteilung von Aufgaben und Macht an regionale Teilstaaten."
+    }
+   ]
+  }
+ ]
+}

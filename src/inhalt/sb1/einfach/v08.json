@@ -1,0 +1,86 @@
+{
+ "quelle": "bbc0b8bafcf6e432",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Tiefenmerkmale des Unterrichts",
+   "kurz": "Unterricht lässt sich in äußere Merkmale und innere Lehr-Lernprozesse unterteilen. Die inneren Prozesse nennt man Tiefenmerkmale. Dazu gehören eine gute Unterrichtssteuerung, das Anregen zum Nachdenken und Hilfestellungen bei Problemen. Diese Eigenschaften sorgen dafür, dass Kinder effektiv und nachhaltig lernen.",
+   "beispiel": "Eine Lehrkraft sorgt für Ruhe im Raum und gibt den Kindern eine Aufgabe, bei der sie eigenständig einen Lösungsweg begründen müssen.",
+   "begriffe": [
+    {
+     "begriff": "Oberflächenmerkmale",
+     "einfach": "Sichtbare äußere Formen des Unterrichts wie die Sitzordnung, die gewählten Methoden oder genutzte Medien."
+    },
+    {
+     "begriff": "Tiefenmerkmale",
+     "einfach": "Versteckte Qualitäten der eigentlichen Lehr-Lernprozesse, wie die gedankliche Einbindung der Kinder."
+    },
+    {
+     "begriff": "Klassenführung",
+     "einfach": "Die vorausschauende Unterrichtssteuerung der Lehrkraft zur Vermeidung von Störungen und effizienten Zeitnutzung."
+    },
+    {
+     "begriff": "Kognitive Aktivierung",
+     "einfach": "Das gezielte Anregen der Schülerinnen und Schüler zur tiefen gedanklichen Auseinandersetzung mit dem Lernstoff."
+    },
+    {
+     "begriff": "Konstruktive Unterstützung",
+     "einfach": "Die didaktische und freundliche Hilfestellung der Lehrkraft, wenn bei Kindern Verständnisprobleme auftreten."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Kognitive Aktivierung",
+   "kurz": "Hier geht es um das tiefere Nachdenken der Kinder während des Lernens. Lehrkräfte wählen Aufgaben aus, die zum Verknüpfen von Wissen anregen und Vorwissen hinterfragen. Wichtig ist, dass bloßes Handeln nicht automatisch bedeutet, dass die Kinder auch gedanklich aktiv sind. Auch schwere Aufgaben führen nicht automatisch zu tiefem Nachdenken.",
+   "beispiel": "Die Schülerinnen und Schüler sollen erklären, warum sich der Flächeninhalt eines Kreises vervierfacht, wenn man den Radius verdoppelt.",
+   "begriffe": [
+    {
+     "begriff": "Potenzial zur kognitiven Aktivierung",
+     "einfach": "Der gedankliche Anforderungsgehalt, den eine Aufgabenstellung den Lernenden bietet."
+    },
+    {
+     "begriff": "Aufgabenselektion",
+     "einfach": "Die gezielte Auswahl von komplexen Aufgaben, die zum Vernetzen und Nachdenken anregen."
+    },
+    {
+     "begriff": "Aufgabenimplementation",
+     "einfach": "Die Begleitung der Aufgabenbearbeitung im Unterricht durch das Erklären und Vergleichen verschiedener Lösungswege."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Scaffolding und Feedback",
+   "kurz": "Lehrkräfte unterstützen Kinder Schritt für Schritt genau auf dem Niveau, das sie noch nicht alleine bewältigen können. Dazu beobachten sie den Lernstand und geben gezielte Hinweise oder Erklärungen. Rückmeldungen helfen vor allem dann, wenn sie den Lösungsweg erklären und nicht nur sagen, ob etwas richtig oder falsch war.",
+   "beispiel": "Ein Kind kommt bei einer Rechenaufgabe nicht weiter, und die Lehrkraft gibt einen kleinen Hinweis auf den nächsten Rechenschritt, anstatt das Ergebnis zu verraten.",
+   "begriffe": [
+    {
+     "begriff": "Scaffolding",
+     "einfach": "Eine gezielte, vorübergehende Baugerüst-Unterstützung für Lernende bei schwierigen Aufgaben."
+    },
+    {
+     "begriff": "Zone der proximalen Entwicklung",
+     "einfach": "Der Bereich zwischen dem, was ein Kind alleine kann, und dem, was es mit Hilfe schafft."
+    },
+    {
+     "begriff": "Diagnostische Strategien",
+     "einfach": "Methoden wie Nachfragen oder Durchsehen von Arbeitsblättern, um den Wissensstand der Kinder zu erkennen."
+    },
+    {
+     "begriff": "Instruktionale Strategien",
+     "einfach": "Konkrete Hilfestellungen wie Vormachen, Erklären oder Hinweise geben."
+    },
+    {
+     "begriff": "Elaborierte Rückmeldungen",
+     "einfach": "Ausführliches Feedback, das verständliche Erklärungen und Denkimpulse zur richtigen Lösung enthält."
+    }
+   ]
+  }
+ ]
+}

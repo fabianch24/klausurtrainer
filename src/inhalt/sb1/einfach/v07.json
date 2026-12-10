@@ -1,0 +1,134 @@
+{
+ "quelle": "650c65cdb06fd88d",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Einführung",
+   "kurz": "In diesem Abschnitt geht es um die Grundidee der Klassenführung, was auf Englisch Classroom Management genannt wird. Es beinhaltet alle Handlungen der Lehrkraft, um Ordnung im Schulzimmer herzustellen. Das ist wichtig, damit möglichst viel Lernzeit genutzt werden kann und Störungen verringert werden.",
+   "beispiel": "Eine Lehrkraft sorgt zu Stundenbeginn schnell für Ruhe, damit die Kinder sofort mit den Aufgaben anfangen können und keine Zeit verloren geht.",
+   "begriffe": [
+    {
+     "begriff": "Classroom Management",
+     "einfach": "Ein anderer englischer Begriff für Klassenführung, der alle Maßnahmen zur Ordnung und zur Maximierung der Lernzeit umfasst."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Klassenführung als Tiefenmerkmal",
+   "kurz": "Klassenführung gehört zu den Tiefenmerkmalen von Unterricht, also zu den unsichtbaren Lehr-Lernprozessen im Klassenzimmer. Neben der Steuerung von Störungen gehören dazu auch die kognitive Aktivierung und die konstruktive Unterstützung. Zusammen sorgen sie dafür, dass Schülerinnen und Schüler sich vertieft mit Inhalten beschäftigen und bei Fragen Hilfe bekommen.",
+   "beispiel": "Während die Lehrkraft eine Matheaufgabe erklärt, achtet sie auf Störungsfreiheit und unterstützt ein Kind sofort, wenn dieses ein Verständnisproblem hat.",
+   "begriffe": [
+    {
+     "begriff": "Klassenführung",
+     "einfach": "Die Steuerung des Unterrichtsflusses mit dem Ziel, Störungen zu minimieren."
+    },
+    {
+     "begriff": "Kognitive Aktivierung",
+     "einfach": "Die Anregung der Lernenden, sich vertieft und aktiv mit dem Schulstoff auseinanderzusetzen."
+    },
+    {
+     "begriff": "Konstruktive Unterstützung",
+     "einfach": "Die Hilfe der Lehrkraft bei Verständnisproblemen in einer wertschätzenden Atmosphäre."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Kounins Merkmale",
+   "kurz": "Dieser Abschnitt erklärt wichtige Merkmale der Klassenführung nach dem Forscher Kounin. Eine Lehrkraft sollte alles im Blick haben und Schwung im Unterricht bewahren. Zudem geht es darum, die ganze Gruppe einzubinden und abwechslungsreiche Aufgaben zu stellen.",
+   "beispiel": "Eine Lehrkraft hilft einer Kleingruppe und schaut gleichzeitig kurz zur Klasse rüber, um zu zeigen, dass sie auch das Verhalten der restlichen Kinder bemerkt.",
+   "begriffe": [
+    {
+     "begriff": "Withitness",
+     "einfach": "Die Allgegenwärtigkeit einer Lehrkraft, die das Geschehen im Klassenzimmer jederzeit im Blick hat."
+    },
+    {
+     "begriff": "Überlappung",
+     "einfach": "Die Fähigkeit der Lehrperson, sich gleichzeitig um mehrere Dinge im Unterricht zu kümmern."
+    },
+    {
+     "begriff": "Reibungslosigkeit & Schwung",
+     "einfach": "Ein flüssiger Unterrichtsablauf ohne unnötige Unterbrechungen oder Ablenkungen."
+    },
+    {
+     "begriff": "Gruppenmobilisierung",
+     "einfach": "Die Fähigkeit, alle Schülerinnen und Schüler im Fokus zu behalten und aufmerksam zu halten."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Interaktionsordnungen & Regeln",
+   "kurz": "Hier geht es um die Regeln und festen Abläufe im Unterricht, welche zusammen Interaktionsordnungen bilden. Regelbasierte Absprachen geben den Kindern Orientierung für ein soziales Miteinander. Dazu gehören konkrete Verhaltensregeln und fest gelernte Routinen.",
+   "beispiel": "Jeden Morgen setzen sich die Kinder automatisch auf die gleichen Stühle in den Morgenkreis, weil diese Routine fest eingeübt ist.",
+   "begriffe": [
+    {
+     "begriff": "Interaktionsordnungen",
+     "einfach": "Regelbasierte Wechselwirkungen zwischen Lernenden, Lernstoff und der Lehrkraft."
+    },
+    {
+     "begriff": "Regeln",
+     "einfach": "Konkrete Anforderungen an das Verhalten im Klassenzimmer."
+    },
+    {
+     "begriff": "Routinen",
+     "einfach": "Immer wiederkehrende Verhaltensweisen in bestimmten Schulsituationen."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Prävention & Intervention von Störungen",
+   "kurz": "Der Abschnitt beschreibt den Umgang mit Störungen im Unterricht. Der primäre Handlungsvektor ist die geplante Lernaktivität, während der sekundäre Handlungsvektor stöhrende Eigenaktivitäten der Kinder umfasst. Die Lehrkraft greift gestuft ein, um den Fokus auf die Lernaufgabe zurückzulenken.",
+   "beispiel": "Wenn zwei Kinder leise schwatzen, stellt sich die Lehrkraft beiläufig neben sie, anstatt laut durch den Raum zu rufen.",
+   "begriffe": [
+    {
+     "begriff": "Primärer Handlungsvektor",
+     "einfach": "Die von der Lehrkraft geplante Unterrichtsaktivität rund um das Lernziel."
+    },
+    {
+     "begriff": "Sekundärer Handlungsvektor",
+     "einfach": "Vom Unterricht abweichende Eigenaktivitäten der Kinder wie Tagträumen oder Schwatzen."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Professionalisierung",
+   "kurz": "Hier geht es darum, dass Lehrkräfte Klassenführung in Trainings wie dem COMP-Programm erlernen können. Das Programm vermittelt Kernthemen wie Raumorganisation, Regeln und die Gestaltung des Schuljahresbeginns. Dadurch erlangen Lehrkräfte mehr Sicherheit und die Motivation in den Klassen steigt.",
+   "beispiel": "Eine Lehrkraft nimmt an einem mehrtägigen Workshop teil und lernt dort, wie sie am ersten Schultag gezielt Sitzordnungen und Regeln einführt.",
+   "begriffe": [
+    {
+     "begriff": "COMP-Programm",
+     "einfach": "Ein Training für Lehrkräfte zur Verbesserung ihrer Fähigkeiten im Classroom Management."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Dieser Abschnitt behandelt wichtige Grundsätze wie die aktive Lernzeit, genannte Time on Task. Reaktionen auf Störungen sollten möglichst wenig Unruhe stiften und gestuft erfolgen. Zudem erfordert Autorität eine gute Mischung aus klaren Erwartungen, also Dominanz, und Wertschätzung, also Kooperation.",
+   "beispiel": "Eine Lehrkraft erinnert ein abgelenktes Kind erst mit einem kurzen Blick und lobt es später, wenn es wieder aufmerksam mitarbeitet.",
+   "begriffe": [
+    {
+     "begriff": "Time on Task",
+     "einfach": "Die aktive Zeit, in der sich Schülerinnen und Schüler wirklich mit dem Lernstoff beschäftigen."
+    },
+    {
+     "begriff": "Dominanz",
+     "einfach": "Das klare Formulieren von Erwartungen und Durchsetzen von Regeln im Unterricht."
+    },
+    {
+     "begriff": "Kooperation",
+     "einfach": "Das Zeigen von Interesse, Wertschätzung und Flexibilität gegenüber den Schülern."
+    }
+   ]
+  }
+ ]
+}

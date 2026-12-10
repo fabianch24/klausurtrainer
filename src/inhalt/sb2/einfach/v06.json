@@ -1,0 +1,94 @@
+{
+ "quelle": "776c29585c5c7983",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 1,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "2. Erziehungs- und Bildungsauftrag der Schule",
+   "kurz": "Hier geht es um den gesetzlichen und gesellschaftlichen Auftrag, den Schulen erfüllen müssen. Internationale Verträge wie die UN-Kinderrechtskonvention und Gesetze wie das Hessische Schulgesetz legen fest, dass Kinder ein Recht auf Bildung haben und zu verantwortungsvollen Menschen erzogen werden müssen. Der Soziologe Fend beschreibt zudem, dass Schule wichtige Aufgaben für die Gesellschaft übernimmt, wie etwa das Vermitteln von Berufswissen oder das Vergeben von Abschlüssen. Das Verstehen dieser Aufgaben hilft zu begreifen, warum Schule genau so aufgebaut ist.",
+   "beispiel": "Wenn eine Grundschule ein Zeugnis ausstellt, mit dem ein Kind auf eine weiterführende Schule wechselt, erfüllt sie die Selektions- und Zuordnungsfunktion, die in der Fachsprache Allokation genannt wird.",
+   "begriffe": [
+    {
+     "begriff": "UN-Kinderrechtskonvention",
+     "einfach": "Ein internationaler Vertrag, der Kindern grundlegende Rechte auf Bildung und eine persönliche Entfaltung zusichert."
+    },
+    {
+     "begriff": "Enkulturation",
+     "einfach": "Die Funktion von Schule, Kindern die grundlegende Kultur, Sprache und Werte einer Gesellschaft beizubringen."
+    },
+    {
+     "begriff": "Qualifikation",
+     "einfach": "Die Funktion von Schule, Wissen und Fähigkeiten zu vermitteln, die für das spätere Berufsleben wichtig sind."
+    },
+    {
+     "begriff": "Allokation",
+     "einfach": "Die Vergabe von Schulabschlüssen und Berechtigungen durch Leistungsmessung, um Schüler unterschiedlichen Positionen in der Gesellschaft zuzuweisen."
+    },
+    {
+     "begriff": "Integration und Legitimation",
+     "einfach": "Die Funktion von Schule, den gesellschaftlichen Zusammenhalt zu stärken und das politische System von den Schülern anerkennen zu lassen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "3. Erwerb von demokratischen Kompetenzen & Beutelsbacher Konsens",
+   "kurz": "Dieser Abschnitt erklärt, wie Grundschulkinder im Alltag lernen, sich demokratisch zu verhalten. Die Kultusministerkonferenz fordert, dass Demokratie als durchgängige Aufgabe im gesamten Schulleben verankert sein muss und nicht nur in einem einzigen Fach unterrichtet wird. Wissen erwerben Kinder im Unterricht, richtiges Handeln und Werthaltungen lernen sie jedoch vor allem durch eine gelebte Schulkultur mit echten Mitbestimmungsrechten. Der Beutelsbacher Konsens schützt die Schüler dabei vor politischer Beeinflussung durch die Lehrkräfte.",
+   "beispiel": "In einem wöchentlichen Klassenrat besprechen die Kinder eigenständig Konflikte der Hofpause und stimmen gemeinsam über faire Lösungen ab.",
+   "begriffe": [
+    {
+     "begriff": "Querschnittsaufgabe",
+     "einfach": "Eine Aufgabe, die nicht isoliert behandelt werden darf, sondern alle Schulfächer und den gesamten Schulalltag betrifft."
+    },
+    {
+     "begriff": "Beutelsbacher Konsens",
+     "einfach": "Drei Richtlinien aus dem Jahr 1977 für den Politikunterricht, die Schüler vor Manipulation schützen und das Darstellen unterschiedlicher Meinungen vorschreiben."
+    },
+    {
+     "begriff": "Überwältigungsverbot",
+     "einfach": "Die Regel, dass Lehrkräfte Schülern nicht ihre eigene politische Meinung aufdrängen oder sie unerlaubt beeinflussen dürfen."
+    },
+    {
+     "begriff": "Kontroversitätsgebot",
+     "einfach": "Die Vorgabe, dass Themen, die in der Gesellschaft unterschiedlich gesehen werden, auch im Unterricht mit verschiedenen Blickwinkeln dargestellt werden müssen."
+    },
+    {
+     "begriff": "Schülerorientierung",
+     "einfach": "Das Prinzip, Schüler so zu fördern, dass sie ihre eigenen Interessen in politischen Fragen erkennen und eigenständig vertreten können."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "4. Werteerziehung (Top-down vs. Bottom-up) und Sozialisation",
+   "kurz": "Hier wird verglichen, wie Werte und Moral am besten an Kinder weitergegeben werden können. Der klassische Top-down-Ansatz dachte, dass das bloße Auswendiglernen von abstrakten Werten automatisch zu gutem Verhalten führt, was Experimente jedoch widerlegt haben. Der moderne Bottom-up-Ansatz stellt fest, dass konkrete Situationen, Gefühle und die allgemeine Persönlichkeitsentwicklung viel entscheidender für moralisches Handeln sind. Zudem wird erklärt, dass Sozialisation die gesamte Persönlichkeitsentwicklung umfasst, zu der auch unbewusste Einflüsse gehören.",
+   "beispiel": "Ein Schüler hilft einem gestürzten Mitschüler auf dem Schulhof nicht, weil er vorher Definitionen von Hilfsbereitschaft gelernt hat, sondern weil er gelernt hat, Mitgefühl zu empfinden und spontan zu handeln.",
+   "begriffe": [
+    {
+     "begriff": "Top-down-Perspektive",
+     "einfach": "Ein Erziehungsansatz, der annimmt, dass die Vorgabe von allgemeinen Regeln und Werten direkt zu moralischem Handeln führt."
+    },
+    {
+     "begriff": "Bottom-up-Perspektive",
+     "einfach": "Ein Erziehungsansatz, der bei den Gefühlen, Bedürfnissen und Alltagserfahrungen des Kindes ansetzt, um moralisches Verhalten zu entwickeln."
+    },
+    {
+     "begriff": "Sozialisation",
+     "einfach": "Der gesamte Prozess, durch den sich die Persönlichkeit eines Menschen im Austausch mit der Umwelt und durch unbewusste Einflüsse entwickelt."
+    },
+    {
+     "begriff": "Erziehung",
+     "einfach": "Das gezielte und bewusste Einwirken von Erwachsenen auf Kinder, um bestimmte positive Eigenschaften und Haltungen zu fördern."
+    },
+    {
+     "begriff": "Bildung",
+     "einfach": "Das übergeordnete Ziel des gesamten Lern- und Entwicklungsprozesses, einen mündigen und gebildeten Zustand zu erreichen."
+    }
+   ]
+  }
+ ]
+}

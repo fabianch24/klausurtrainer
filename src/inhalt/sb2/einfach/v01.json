@@ -1,0 +1,30 @@
+{
+ "quelle": "2b0f53973012f46f",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.5-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Bildungswissenschaften und KMK-Standards",
+   "kurz": "In den Bildungswissenschaften geht es darum, wie Menschen lernen, wie Erziehung funktioniert und wie Schulen aufgebaut sind. Lehrkräfte lernen in ihrer Ausbildung vier Grundaufgaben, die sogenannten Kompetenzbereiche, um ihren Beruf professionell auszuüben. Das ist wichtig, damit Lehrkräfte nicht nur Fachwissen vermitteln, sondern Kinder auch fördern und Schule mitgestalten können.",
+   "beispiel": "Eine Lehrkraft bemerkt Streit in der Klasse, vermittelt ruhig zwischen den Kindern und entwickelt danach ein neues Projekt zur Streitschlichtung an der Schule.",
+   "begriffe": [
+    {
+     "begriff": "Bildungswissenschaften",
+     "einfach": "Wissenschaftliche Fächer, die untersuchen, wie Erziehung, Lernen und Schulsysteme funktionieren."
+    },
+    {
+     "begriff": "Erziehen",
+     "einfach": "Ein Kompetenzbereich, bei dem Lehrkräfte Werte vermitteln, die Entwicklung von Kindern fördern und Konflikte lösen."
+    },
+    {
+     "begriff": "Innovieren",
+     "einfach": "Ein Kompetenzbereich, bei dem Lehrkräfte die Schule und ihr eigenes Können ständig weiterentwickeln."
+    }
+   ]
+  }
+ ]
+}

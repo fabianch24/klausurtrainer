@@ -1,0 +1,106 @@
+{
+ "quelle": "8314fa134f8c20f4",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.5-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Warum unterscheiden sich Bildungssysteme?",
+   "kurz": "Verschiedene Länder haben ganz unterschiedlich aufgebaute Bildungssysteme. Deutschland schickt Kinder zum Beispiel schon mit zehn Jahren auf verschiedene Schulformen, während Schweden das erst mit 16 Jahren tut. Welches System ein Land hat, liegt an wirtschaftlichen Entwicklungen, beteiligten Gruppen und bestehenden Regeln.",
+   "beispiel": "Während in Schweden traditionell die Hälfte aller Kinder eine Kita besucht, waren es in Deutschland früher nur etwa zehn Prozent.",
+   "begriffe": [
+    {
+     "begriff": "Tracking",
+     "einfach": "Das Aufteilen von Schülerinnen und Schülern auf verschiedene Schulformen nach Leistung."
+    },
+    {
+     "begriff": "Akademisierung",
+     "einfach": "Der Trend, dass immer mehr Menschen an einer Hochschule studieren statt eine Lehre zu machen."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "1. Sozio-ökonomische Faktoren",
+   "kurz": "Wirtschaft und Gesellschaft beeinflussen, wie viel Geld für Schulen da ist und was Kinder lernen müssen. Ein reicher Staat kann mehr Steuern einnehmen und dadurch mehr Geld für Bildung ausgeben. Gleichzeitig verändert Technik die Arbeitswelt, weshalb zum Beispiel immer mehr Frauen erwerbstätig sind und Kinderbetreuung brauchen.",
+   "beispiel": "Weil der Staat durch eine gute Wirtschaft hohe Steuereinnahmen hat, kann er neue Kitas bauen und mehr Lehrkräfte einstellen.",
+   "begriffe": [
+    {
+     "begriff": "Wagner's law",
+     "einfach": "Die Theorie, dass höherer Wohlstand zu mehr staatlichen Einnahmen und somit zu höheren Bildungsausgaben führt."
+    },
+    {
+     "begriff": "Henne-Ei-Problem",
+     "einfach": "Die Schwierigkeit herauszufinden, ob Wohlstand mehr Bildung erzeugt oder Bildung zu mehr Wohlstand führt."
+    },
+    {
+     "begriff": "Effizienztheorie",
+     "einfach": "Die Annahme, dass Staaten im internationalen Wettbewerb Ausgaben wie Bildungsgelder senken, um Unternehmen anzulocken."
+    },
+    {
+     "begriff": "Kompensationstheorie",
+     "einfach": "Die Annahme, dass Staaten Bildungsausgaben erhöhen, um der Bevölkerung Schutz vor weltweiten Unsicherheiten zu bieten."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "2. Politische Akteure",
+   "kurz": "Politische Gruppen entscheiden mit, wie Bildung organisiert wird. Linke Parteien möchten oft spätere Schulaufteilungen und kostenfreie Bildung, während Gewerkschaften oder Kirchen eigene Interessen vertreten. Auch internationale Organisationen nehmen Einfluss, indem sie Länder miteinander vergleichen.",
+   "beispiel": "Eine linke Regierung beschließt, Kitas gebührenfrei zu machen und mehr Gesamtschulen einzurichten.",
+   "begriffe": [
+    {
+     "begriff": "Parteiendifferenztheorie",
+     "einfach": "Die Idee, dass unterschiedliche politische Parteien wegen ihrer Überzeugungen auch eine unterschiedliche Politik machen."
+    },
+    {
+     "begriff": "Salienz",
+     "einfach": "Die Wichtigkeit oder Aufmerksamkeit, die ein bestimmtes Thema in der Öffentlichkeit gerade hat."
+    },
+    {
+     "begriff": "Soft Power",
+     "einfach": "Einflussnahme ohne Gesetze oder Zwang, zum Beispiel nur durch Empfehlungen und Vergleiche."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "3. Institutionen: die „Spielregeln“ der Politik",
+   "kurz": "Die festen Regeln eines Landes bestimmen, wie schnell sich Schulsysteme verändern können. Wenn Macht aufgeteilt ist, entstehen oft regionale Unterschiede und Verhandlungen dauern länger. Zudem behält ein Staat alte Traditionen oft bei, weil Veränderungen mühsam sind.",
+   "beispiel": "In Deutschland regeln die einzelnen Bundesländer ihre Schulen selbst, weshalb sich die Schulsysteme zwischen Bayern und Berlin unterscheiden.",
+   "begriffe": [
+    {
+     "begriff": "Mehrebenensysteme",
+     "einfach": "Politisches System, bei dem Vertretungen auf verschiedenen Stufen wie Bund und Bundesländern gemeinsam entscheiden."
+    },
+    {
+     "begriff": "Korporatismus",
+     "einfach": "Die Zusammenarbeit von Staat, Arbeitgeberverbänden und Gewerkschaften bei der politischen Steuerung."
+    },
+    {
+     "begriff": "Pfadabhängigkeit",
+     "einfach": "Das Phänomen, dass einmal getroffene Entscheidungen nur sehr schwer wieder verändert werden können."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Die Zusammensetzung der Bevölkerung und Arbeitsmarktregeln prägen Schulen stark. Die Demographie zeigt auf, wie viele Kinder überhaupt in die Schule gehen werden. Der Korporatismus wiederum regelt, wie Betrieb und Staat bei einer Ausbildung zusammenarbeiten.",
+   "beispiel": "Wenn in einer Stadt immer weniger Kinder geboren werden, müssen dort in den Folgejahren Grundschulen geschlossen werden.",
+   "begriffe": [
+    {
+     "begriff": "Demographie",
+     "einfach": "Die wissenschaftliche Untersuchung der Entwicklung und Struktur einer Bevölkerung."
+    },
+    {
+     "begriff": "Korporatismus",
+     "einfach": "Das Zusammenwirken von Regierung, Gewerkschaften und Arbeitgebern zur gemeinsamen Ausbildungssteuerung."
+    }
+   ]
+  }
+ ]
+}

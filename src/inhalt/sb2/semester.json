@@ -1,66 +1,315 @@
 {
  "quelle": "d361bb1f2c0f2625",
- "art": 1,
+ "art": 2,
  "erstellt": "2026-12-10",
- "modell": "gemini-3.6-flash",
+ "modell": "cloudflare/gpt-oss-120b",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
- "worum": "Dieses Fach gibt eine Einführung in die Bildungswissenschaften und untersucht, wie Bildungssysteme und Schulen aufgebaut sind und wie sie gesteuert werden. Es analysiert die zentralen pädagogischen Grundbegriffe Bildung, Erziehung und Sozialisation im gesellschaftlichen Kontext. Ein besonderer Schwerpunkt liegt auf den Voraussetzungen für politische Bildung und Demokratie in der Schule. Zudem wird beleuchtet, wie soziale Ungleichheit und Diskriminierung im Bildungswesen entstehen.",
- "faden": "Das Fach beginnt mit dem internationalen Vergleich von Bildungssystemen und den Einflüssen der Politik auf schulische Strukturen. Darauf aufbauend wird untersucht, wie Bildung und Wohlfahrtsstaaten in modernen Gesellschaften zusammenhängen. Anschließend werden die theoretischen Grundlagen der zentralen Begriffe Bildung, Erziehung und Sozialisation geklärt. Auf dieser Basis behandelt das Fach die Vermittlung von Demokratiekompetenz sowie den konkreten Bildungs- und Erziehungsauftrag der Schule. Abschließend wird kritisch analysiert, wie schuleigene Mechanismen und familiäre Hintergründe zu Bildungsungleichheit und Diskriminierung führen.",
+ "worum": "In diesem Fach geht es um die Grundlagen von Erziehung und Bildung, um die Strukturen und Prozesse von Bildungssystemen, um die politischen und gesellschaftlichen Rahmenbedingungen und um die Frage, wie Lernen, Bildung und Innovation zusammenwirken. Es werden zentrale Kompetenzbereiche, die Organisation von Schulen und Hochschulen sowie die gesellschaftlichen Folgen von Bildungsentscheidungen behandelt. Ziel ist, ein umfassendes Bild davon zu bekommen, wie Erziehung, Innovation und Bildungs‑ und Sozialpolitik miteinander verknüpft sind.",
+ "faden": "Zunächst lernen wir, was Bildungs‑ und Erziehungswissenschaften untersuchen und welche Kompetenzbereiche laut KMK‑Standards wichtig sind. Darauf aufbauend wird das Bildungssystem als Ganzes erklärt – von der frühen Kindheit bis zur Hochschule – und wie es durch Governance, Tracking und Föderalismus gesteuert wird. Anschließend werden die sozio‑ökonomischen und politischen Ursachen von Unterschieden zwischen den Systemen beschrieben, bevor wir die Zielkonflikte und die Einbettung von Bildung in Wohlfahrtsstaaten und unterschiedliche Kapitalismus‑Varianten betrachten. Danach wird der Unterschied zwischen Lernen und Bildung sowie kritische und de‑koloniale Perspektiven diskutiert. Im nächsten Schritt stehen Demokratie, schulischer Bildungs‑ und Erziehungsauftrag sowie Werteerziehung im Fokus. Darauf folgen die Grundlagen von Sozialisation und Persönlichkeit sowie die schulischen Sozialisationsinstanzen. Schließlich werden Erziehungstheorien, Kants Erziehungsaspekte und kritische Reflexionen behandelt, bevor wir die Mechanismen von Bildungs‑ und Sozial‑Ungleichheit sowie Formen von Diskriminierung abschließend zusammenfassen.",
  "themen": [
   {
-   "titel": "Bildungssysteme im Vergleich und Bildungspolitik",
-   "erklaerung": "Ein Bildungssystem umfasst alle staatlichen Einrichtungen des Lernens von der Kita bis zur Erwachsenenbildung. Diese Systeme unterscheiden sich international stark bezüglich ihrer Ausgaben, Organisation und Teilnehmerzahlen. In Deutschland gibt es den Bildungsföderalismus, bei dem die Bildung Sache der einzelnen Bundesländer ist. Zudem trennt das Schulsystem Kinder schon sehr früh nach Leistung auf verschiedene Schulformen, was man Tracking nennt. Bildungspolitische Entscheidungen werden dabei von wirtschaftlichen Einflüssen, Parteien, Gewerkschaften und Traditionen geprägt. Letztlich gibt es kein perfektes Bildungssystem, da immer Zielkonflikte zwischen Qualität, Gleichheit und Kosten bestehen.",
-   "beispiel": "In Deutschland wechseln Kinder meist schon nach der vierten Klasse auf Hauptschule, Realschule oder Gymnasium, während in Schweden alle Kinder bis zum Alter von 16 Jahren gemeinsam eine Schule besuchen.",
+   "titel": "Bildungswissenschaften und Kompetenzbereiche",
+   "erklaerung": "Bildungswissenschaften untersuchen Bildungs‑ und Erziehungsprozesse, Bildungssysteme und deren Rahmenbedingungen. Sie verbinden Erziehungswissenschaft, pädagogische Psychologie, Soziologie und Politikwissenschaft. Die KMK‑Standards definieren vier Kompetenzbereiche mit elf konkreten Kompetenzen. Der Bereich Erziehen umfasst das Kennen von Lebensbedingungen, das Vermitteln von Werten und Normen sowie das Finden von Lösungen für Schwierigkeiten und Konflikte. Der Bereich Innovieren beinhaltet das Verständnis des Berufs als öffentliches Amt, die Sicht des Berufs als ständige Lernaufgabe und die Mitarbeit an schulischen Projekten. Lehrkräfte üben ihre Erziehungsaufgabe aus, indem sie diese Kompetenzen im Unterricht umsetzen. Die KMK‑Standards geben den Lehrkräften klare Leitlinien für ihre Arbeit. So wird das Ziel verfolgt, Schülerinnen und Schüler zu selbstbestimmten, kompetenten Menschen zu machen.",
+   "beispiel": "Eine Lehrerin plant im Fach Sozialkunde eine Unterrichtseinheit, in der die Klasse gemeinsam Wege erarbeitet, Konflikte in der Schule zu lösen, und dabei die Werte von Respekt und Gerechtigkeit vermittelt.",
    "begriffe": [
     {
-     "begriff": "Bildungssystem",
-     "einfach": "Das gesamte Gefüge aller Bildungsinstitutionen in einem Staat."
+     "begriff": "Bildungswissenschaften",
+     "einfach": "Untersucht, wie Bildung funktioniert und welche Rahmenbedingungen wichtig sind"
     },
     {
-     "begriff": "Tracking",
-     "einfach": "Die Zuordnung von Schülerinnen und Schülern zu verschiedenen Bildungsgängen nach ihrer Leistung."
+     "begriff": "Erziehungsaufgabe",
+     "einfach": "Die Aufgabe von Lehrkräften, Kinder zu erziehen"
     },
     {
-     "begriff": "Bildungsföderalismus",
-     "einfach": "Die gesetzliche Regelung in Deutschland, dass Bildung die Sache der einzelnen Bundesländer ist."
+     "begriff": "Kompetenzbereiche",
+     "einfach": "Große Themenfelder, in denen Kompetenzen gefordert werden"
     },
     {
-     "begriff": "Pfadabhängigkeit",
-     "einfach": "Die Eigenschaft bestehender Institutionen, zukünftige Handlungsspielräume einzuschränken und schwer veränderbar zu sein."
+     "begriff": "Kompetenzen",
+     "einfach": "Fähigkeiten, die Schülerinnen und Schüler entwickeln sollen"
     },
     {
-     "begriff": "Korporatismus",
-     "einfach": "Die gemeinsame Steuerung von Aufgaben durch Regierung, Gewerkschaften und Arbeitgeber."
+     "begriff": "KMK‑Standards",
+     "einfach": "Regeln, die die Kultusministerkonferenz für Schulen festlegt"
+    },
+    {
+     "begriff": "Lebensbedingungen",
+     "einfach": "Umstände, in denen Menschen leben"
+    },
+    {
+     "begriff": "Werte und Normen",
+     "einfach": "Gemeinsame Vorstellungen darüber, was gut und richtig ist"
+    },
+    {
+     "begriff": "Lösungen für Schwierigkeiten",
+     "einfach": "Strategien, um Probleme zu bewältigen"
+    },
+    {
+     "begriff": "Beruf als öffentliches Amt",
+     "einfach": "Lehrkraft sieht ihren Beruf als Dienst an der Gesellschaft"
+    },
+    {
+     "begriff": "Beruf als Lernaufgabe",
+     "einfach": "Lehrkraft versteht ihre Arbeit als kontinuierliches Lernen"
+    },
+    {
+     "begriff": "schulische Projekte",
+     "einfach": "Gemeinsame Arbeiten von Lehrkräften und Schülern an der Schule"
     }
    ],
    "vorlesungen": [
-    1,
-    2,
-    3,
+    1
+   ]
+  },
+  {
+   "titel": "Struktur und Governance von Bildungssystemen",
+   "erklaerung": "Ein Bildungssystem ist das Gefüge aller Bildungsinstitutionen in einem Staat, von der frühkindlichen Bildung bis zur Erwachsenenbildung. In föderalen Ländern wie Deutschland gibt es ein Mehrebenensystem, das die Verantwortung auf Bund, Länder und Kommunen verteilt. Die drei Analyse‑Dimensionen sind Enrollment (wie viele Menschen Bildung nutzen), Bildungsausgaben und Governance (wie das System gesteuert wird). Enrollment beschreibt die Bildungsexpansion, also den Trend, dass immer mehr Menschen höhere Abschlüsse erreichen. Bildungsausgaben zeigen, wie viel Geld in das System fließt, wobei öffentliche Ausgaben meist höher sind als private. Governance umfasst Elemente wie Tracking (Früh- oder Spätzuordnung zu Bildungsgängen), Privatisierung (private Träger) und Dezentralisierung (Föderalismus, Schulautonomie). Tracking kann die soziale Ungleichheit verstärken, wenn es früh erfolgt. Privatisierung kann zu einer Segmentierung nach Elternhaus führen. Die Schulautonomie gibt Schulen mehr Selbststeuerung, während Föderalismus die Entscheidungsgewalt auf die Länder verlagert. Die duale Ausbildung ist ein besonderes Merkmal des deutschen Systems, das Berufsschule und Betrieb kombiniert.",
+   "beispiel": "Ein Schüler wird nach der Grundschule in ein Gymnasium oder eine Realschule eingeteilt (Tracking) und besucht später eine duale Ausbildung, bei der er drei Tage in einem Betrieb und zwei Tage in der Berufsschule lernt.",
+   "begriffe": [
+    {
+     "begriff": "Bildungssystem",
+     "einfach": "Alle Schulen, Hochschulen und Bildungseinrichtungen eines Landes"
+    },
+    {
+     "begriff": "Mehrebenensystem",
+     "einfach": "Verteilung von Zuständigkeiten auf verschiedene Ebenen wie Bund und Länder"
+    },
+    {
+     "begriff": "Enrollment",
+     "einfach": "Anzahl der Menschen, die eine Bildungsform nutzen"
+    },
+    {
+     "begriff": "Bildungsausgaben",
+     "einfach": "Geld, das für Bildung ausgegeben wird"
+    },
+    {
+     "begriff": "Governance",
+     "einfach": "Wie das Bildungssystem organisiert und gesteuert wird"
+    },
+    {
+     "begriff": "Tracking",
+     "einfach": "Frühe Zuordnung von Schülerinnen und Schülern zu bestimmten Bildungsgängen"
+    },
+    {
+     "begriff": "Gesamtschule",
+     "einfach": "Eine Schulform, die mehrere Bildungsgänge zusammenführt"
+    },
+    {
+     "begriff": "Privatisierung",
+     "einfach": "Anteil privater Träger an Bildungseinrichtungen"
+    },
+    {
+     "begriff": "Dezentralisierung",
+     "einfach": "Verlagerung von Entscheidungen von der Zentralregierung auf regionale Ebenen"
+    },
+    {
+     "begriff": "Föderalismus",
+     "einfach": "Staatliche Gliederung, bei der die Länder eigene Zuständigkeiten haben"
+    },
+    {
+     "begriff": "Schulautonomie",
+     "einfach": "Selbstbestimmte Gestaltung von Schule und Unterricht"
+    },
+    {
+     "begriff": "duale Ausbildung",
+     "einfach": "Kombination von betrieblicher Ausbildung und Berufsschule"
+    }
+   ],
+   "vorlesungen": [
+    2
+   ]
+  },
+  {
+   "titel": "Sozio‑ökonomische Determinanten von Bildungssystemen",
+   "erklaerung": "Sozio‑ökonomische Faktoren beschreiben, wie gesellschaftliche und wirtschaftliche Rahmenbedingungen Bildung beeinflussen. Demographie bezieht sich auf die Altersstruktur, Geburtenrate und Migration und bestimmt, wie viele Schülerinnen und Schüler es gibt. Wagner’s law besagt, dass ein höherer Wohlstand zu höheren Staatseinnahmen und damit zu höheren Bildungsausgaben führt. Die Mincer‑Studien zeigen, dass mehr Bildung zu höheren Einkommen führt, während Barro‑Ergebnisse einen positiven Zusammenhang zwischen Bildung und Wirtschaftswachstum nachweisen. Technologischer Wandel, etwa die Digitalisierung, verändert die Anforderungen an Lerninhalte und Berufsfelder. Routinisierbarkeit beschreibt, wie stark ein Beruf automatisierbar ist; sinkende Routinisierbarkeit führt zu mehr Bedarf an komplexen Fähigkeiten. Globalisierung erhöht den Konkurrenzdruck und kann sowohl zu höheren Ausgaben als auch zu Effizienzdruck führen. All diese Faktoren wirken zusammen und erklären, warum Bildungssysteme in verschiedenen Ländern unterschiedlich entwickelt sind.",
+   "beispiel": "Durch die zunehmende Digitalisierung benötigen Schulen mehr IT‑Ausstattung, was die Ausgaben erhöht, während gleichzeitig neue Berufsfelder entstehen, die höhere Qualifikationen verlangen.",
+   "begriffe": [
+    {
+     "begriff": "Sozio‑ökonomische Faktoren",
+     "einfach": "Gesellschaftliche und wirtschaftliche Einflüsse auf Bildung"
+    },
+    {
+     "begriff": "Demographie",
+     "einfach": "Bevölkerungsstruktur wie Alter und Geburtenrate"
+    },
+    {
+     "begriff": "Wagner's law",
+     "einfach": "Mehr Wohlstand → mehr Staatseinnahmen → mehr Geld für Bildung"
+    },
+    {
+     "begriff": "Mincer",
+     "einfach": "Forschung, die den Zusammenhang von Bildung und Einkommen zeigt"
+    },
+    {
+     "begriff": "Barro",
+     "einfach": "Forschung, die Bildung mit Wirtschaftswachstum verknüpft"
+    },
+    {
+     "begriff": "Technologischer Wandel",
+     "einfach": "Veränderungen durch neue Technologien"
+    },
+    {
+     "begriff": "Routinisierbarkeit",
+     "einfach": "Wie stark ein Beruf automatisierbar ist"
+    },
+    {
+     "begriff": "Globalisierung",
+     "einfach": "Weltweite Verflechtung von Wirtschaft und Kultur"
+    }
+   ],
+   "vorlesungen": [
+    3
+   ]
+  },
+  {
+   "titel": "Politische Akteure und Institutionen im Bildungsbereich",
+   "erklaerung": "Bildungspolitik wird von verschiedenen Akteuren gestaltet. Die Parteiendifferenztheorie geht davon aus, dass linke und rechte Parteien unterschiedliche Bildungsziele verfolgen. Lehrergewerkschaften vertreten die Interessen der Lehrkräfte und können bei Reformen ein Veto einlegen. Kirchen haben historisch viele Schulen betrieben und beeinflussen heute noch Bildungspolitik. Internationale Organisationen wie die OECD, UNESCO, die Weltbank oder die EU nutzen Vergleichsdaten (z. B. PISA) und üben Soft‑Power aus. Mehrebenensysteme bedeuten, dass Entscheidungen auf Bundes‑, Landes‑ und kommunaler Ebene getroffen werden. Der Korporatismus beschreibt die enge Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften, wie bei der dualen Ausbildung. Pfadabhängigkeit erklärt, warum einmal etablierte Institutionen schwer zu ändern sind. Das Wahlsystem (Verhältnis‑ oder Mehrheitswahl) beeinflusst, welche Parteien an der Macht sind und damit welche Bildungsreformen möglich werden.",
+   "beispiel": "Eine linke Regierungskoalition erhöht das Budget für frühkindliche Bildung, weil ihr Wahlprogramm mehr soziale Gerechtigkeit fordert, während die Lehrergewerkschaft gleichzeitig bessere Arbeitsbedingungen für Lehrkräfte aushandelt.",
+   "begriffe": [
+    {
+     "begriff": "Parteiendifferenztheorie",
+     "einfach": "Erklärung, dass Parteien unterschiedliche Bildungsziele haben"
+    },
+    {
+     "begriff": "Lehrergewerkschaften",
+     "einfach": "Vertreterinnen und Vertreter der Lehrkräfte"
+    },
+    {
+     "begriff": "Kirchen",
+     "einfach": "Religiöse Institutionen, die Schulen betreiben"
+    },
+    {
+     "begriff": "Internationale Organisationen",
+     "einfach": "Globale Institutionen wie OECD, UNESCO, Weltbank, EU"
+    },
+    {
+     "begriff": "Mehrebenensysteme",
+     "einfach": "Verteilung von Zuständigkeiten auf verschiedene Regierungsebenen"
+    },
+    {
+     "begriff": "Korporatismus",
+     "einfach": "Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften"
+    },
+    {
+     "begriff": "Pfadabhängigkeit",
+     "einfach": "Einmal getroffene Entscheidungen bestimmen zukünftige Möglichkeiten"
+    },
+    {
+     "begriff": "Wahlsysteme",
+     "einfach": "Regeln, nach denen Parteien in ein Parlament kommen"
+    }
+   ],
+   "vorlesungen": [
+    3
+   ]
+  },
+  {
+   "titel": "Bildung im Kontext von Gesellschaft und Wirtschaft",
+   "erklaerung": "Bildung steht immer im Spannungsfeld verschiedener gesellschaftlicher Ziele, was zu Zielkonflikten führt. Eine starke duale Ausbildung reduziert Jugendarbeitslosigkeit, erhöht aber gleichzeitig Bildungs‑ und Geschlechterungleichheit. Niedrige Studiengebühren erleichtern den Zugang, bedeuten aber weniger finanzielle Mittel für Hochschulen. Der Wohlfahrtsstaat kann Bildung entweder ergänzen (liberale Länder) oder durch Sozialpolitik ersetzen (konservative Länder). Varieties of Capitalism unterscheidet koordinierte und liberale Kapitalismus‑Varianten, die unterschiedliche Institutionen und Innovationsformen begünstigen. In koordinierten Systemen gibt es spezifische Skills, die durch enge Zusammenarbeit von Unternehmen und Schulen entstehen. In liberalen Systemen werden generelle Skills gefördert, die flexibel auf dem Arbeitsmarkt einsetzbar sind. Institutionelle Komplementaritäten zeigen, dass Institutionen sich gegenseitig verstärken und nicht isoliert reformiert werden können. Jede Spielart hat Vorteile und Nachteile, und die Wahl hängt von gesellschaftlichen Prioritäten ab.",
+   "beispiel": "In Deutschland unterstützt die duale Ausbildung viele junge Menschen beim Berufseinstieg, während in den USA ein stärkeres Hochschulsystem mit generellen Fähigkeiten auf dem Arbeitsmarkt gefragt ist.",
+   "begriffe": [
+    {
+     "begriff": "Zielkonflikte",
+     "einfach": "Widersprüchliche Ziele, die gleichzeitig verfolgt werden sollen"
+    },
+    {
+     "begriff": "duale Ausbildung",
+     "einfach": "Kombination von betrieblicher Ausbildung und Berufsschule"
+    },
+    {
+     "begriff": "Studiengebühren",
+     "einfach": "Kosten, die Studierende für das Studium zahlen müssen"
+    },
+    {
+     "begriff": "Wohlfahrtsstaat",
+     "einfach": "Staat, der soziale Sicherheit und Leistungen bereitstellt"
+    },
+    {
+     "begriff": "Sozialpolitik",
+     "einfach": "Politik, die soziale Risiken abfedert"
+    },
+    {
+     "begriff": "Varieties of Capitalism",
+     "einfach": "Theorie, die unterschiedliche Formen des Kapitalismus beschreibt"
+    },
+    {
+     "begriff": "koordinierter Kapitalismus",
+     "einfach": "Kapitalismus, in dem Unternehmen und Staat eng zusammenarbeiten"
+    },
+    {
+     "begriff": "liberaler Kapitalismus",
+     "einfach": "Kapitalismus, der stark auf Marktmechanismen setzt"
+    },
+    {
+     "begriff": "institutionelle Komplementaritäten",
+     "einfach": "Wechselseitige Verstärkung von Institutionen"
+    },
+    {
+     "begriff": "spezifische Skills",
+     "einfach": "Berufsspezifische Fähigkeiten"
+    },
+    {
+     "begriff": "generelle Skills",
+     "einfach": "Allgemeine, übertragbare Fähigkeiten"
+    }
+   ],
+   "vorlesungen": [
     4
    ]
   },
   {
-   "titel": "Der Begriff der Bildung und kritische Perspektiven",
-   "erklaerung": "Lernen meint den reinen Aufbau von Wissen und Fähigkeiten, was leicht überprüft werden kann. Bildung hingegen bezeichnet eine tiefere Veränderung des eigenen Selbst- und Weltverhältnisses, deren Ausgang ungewiss ist. Wilhelm von Humboldt verstand Bildung als Wechselwirkung zwischen dem Menschen und der Welt als Selbstzweck. Kritische Theorien betonen, dass Bildung zur eigenen Reflexion befähigen muss und nicht nur der reinen Selbstoptimierung dient. Die dekoloniale Kritik weist darauf hin, dass traditionelle Bildungs ideals historisch oft europäisch und männlich geprägt waren. Dadurch entsteht epistemische Gewalt, weil westliches Wissen andere Wissensformen verdrängt.",
-   "beispiel": "Wenn ein Kind im Chemieunterricht Formeln auswendig lernt, ist das Lernen; wenn es durch das Experimentieren ein völlig neues Verständnis für Naturphänomene entwickelt und seinen Blick auf die Umwelt verändert, findet Bildung statt.",
+   "titel": "Lernen, Bildung und kritische Perspektiven",
+   "erklaerung": "Lernen bedeutet, neues Wissen und Kompetenzen zu erwerben, und ist messbar. Bildung geht darüber hinaus: Sie verändert das Selbst‑ und Weltverständnis und ist nicht vollständig kontrollierbar. Humboldt sah Bildung als Wechselwirkung zwischen Mensch und Welt und als Selbstzweck. Die kritische Theorie, vertreten durch Adorno und Horkheimer, fordert, dass Bildung zur Reflexion und zum Nicht‑Mitmachen befähigt, also nicht nur zur Anpassung. Das klassische Bildungsideal war historisch europäisch, männlich und bürgerlich geprägt. Dekoloniale Kritik weist darauf hin, dass westliche Wissensordnungen andere Kulturen marginalisieren (epistemische Gewalt). Koloniale Wissensordnungen ordnen Sprachen und Kulturen hierarchisch. Schulische Sozialisation kann Differenz produzieren, wenn bestimmte Lebensläufe als normal gelten und andere unsichtbar bleiben. So entsteht ein Spannungsfeld zwischen individueller Entwicklung und gesellschaftlichen Machtstrukturen.",
+   "beispiel": "Ein Schüler lernt im Biologieunterricht Fakten über Pflanzen (Lernen) und erkennt dabei, dass seine eigene Sichtweise auf die Natur sich verändert hat (Bildung).",
    "begriffe": [
     {
      "begriff": "Lernen",
-     "einfach": "Der messbare und überprüfbare Aufbau von Wissen und Kompetenzen."
+     "einfach": "Erwerb von neuem Wissen und Fähigkeiten"
     },
     {
      "begriff": "Bildung",
-     "einfach": "Die nicht vollständig steuerbare Veränderung des eigenen Selbst- und Weltverhältnisses."
+     "einfach": "Veränderung des Selbst‑ und Weltverhältnisses"
+    },
+    {
+     "begriff": "Humboldt",
+     "einfach": "Philosoph, der Bildung als Selbstzweck verstand"
+    },
+    {
+     "begriff": "kritische Theorie",
+     "einfach": "Denkschule, die Bildung zur Reflexion fordert"
+    },
+    {
+     "begriff": "Adorno",
+     "einfach": "Denker, der Bildung zur kritischen Reflexion sieht"
+    },
+    {
+     "begriff": "Horkheimer",
+     "einfach": "Denker, der Bildung gegen reine Selbstoptimierung richtet"
+    },
+    {
+     "begriff": "Bildungsideal",
+     "einfach": "Historisches Bild eines universellen, europäischen Subjekts"
+    },
+    {
+     "begriff": "dekoloniale Kritik",
+     "einfach": "Kritik, die westliche Wissensordnungen hinterfragt"
     },
     {
      "begriff": "epistemische Gewalt",
-     "einfach": "Die Verdrängung alternativer Wissensformen durch die Durchsetzung westlicher Wissensordnungen."
+     "einfach": "Verdrängung nicht‑westlicher Wissensformen"
+    },
+    {
+     "begriff": "koloniale Wissensordnungen",
+     "einfach": "Hierarchische Ordnung von Sprachen und Kulturen"
     },
     {
      "begriff": "schulische Sozialisation",
-     "einfach": "Der Prozess, durch den Kinder zu Schülerinnen und Schülern im Schulsystem werden."
+     "einfach": "Prozess, durch den Schule Identität formt"
+    },
+    {
+     "begriff": "Differenz",
+     "einfach": "Entstehung von Ungleichheiten durch Bildung"
     }
    ],
    "vorlesungen": [
@@ -68,21 +317,57 @@
    ]
   },
   {
-   "titel": "Politische Bildung und der Beutelsbacher Konsens",
-   "erklaerung": "Schulen haben den klaren gesetzlichen Auftrag, Kinder zu mündigen Bürgerinnen und Bürgern in einer Demokratie zu erziehen. Demokratische Kompetenz setzt sich aus Wissen, praktischem Können und einer passenden inneren Haltung zusammen. Für den Unterricht in politischer Bildung gilt der Beutelsbacher Konsens. Dieser verbietet es Lehrkräften, Schülerinnen und Schüler mit einer bestimmten Meinung zu überwältigen. Zudem müssen Themen, die in der Gesellschaft kontrovers diskutiert werden, auch im Unterricht vielschichtig dargestellt werden. Die Werteerziehung sollte dabei vor allem Lerngelegenheiten und Kompetenzen fördern, anstatt nur Regeln von oben vorzugeben.",
-   "beispiel": "Bei einer Diskussion über Umweltschutz im Unterricht stellt die Lehrkraft verschiedene politische Meinungen gleichwertig dar und drängt die Kinder nicht zu einer bestimmten Haltung.",
+   "titel": "Demokratie, schulischer Auftrag und Werteerziehung",
+   "erklaerung": "Demokratie umfasst drei Dimensionen: Herrschaftsform (Rechtsstaat, Wahlen), Gesellschaftsform (Pluralismus, Zivilgesellschaft) und Lebensform (Fairness, Toleranz). Der mündige Bürger kennt die Grundrechte, versteht Kompromisse und kann demokratisch handeln. Weinert definiert Kompetenz als Zusammenspiel von Wissen, Können und Orientierung. Das Milgram‑Experiment zeigt, wie leicht Menschen Autoritäten gehorchen, was die Bedeutung demokratischer Bildung unterstreicht. Die UN‑Kinderrechtskonvention verankert das Recht auf Bildung und definiert Bildungsziele. Das Hessische Schulgesetz konkretisiert den Bildungs‑ und Erziehungsauftrag, etwa die Befähigung zur Ausübung von Grundrechten. Brezinka beschreibt Erziehung als gezielte Einflussnahme, während Fend die vier Schulfunktionen (Enkulturation, Qualifikation, Allokation, Integration) nennt. Der Beutelsbacher Konsens legt drei Prinzipien für den Politikunterricht fest: Überwältigungsverbot, Kontroversitätsgebot und Schülerorientierung. Werteerziehung kann top‑down (von oben) oder bottom‑up (aus der Lebenswelt der Schüler) erfolgen, wobei beide Ansätze unterschiedliche Wirkungen haben.",
+   "beispiel": "Im Klassenrat diskutieren die Schülerinnen und Schüler ein aktuelles politisches Thema, wobei die Lehrkraft darauf achtet, dass alle Meinungen gehört werden (Kontroversitätsgebot) und keine Meinung aufgezwungen wird (Überwältigungsverbot).",
    "begriffe": [
     {
-     "begriff": "Überwältigungsverbot",
-     "einfach": "Das Verbot, Schülerinnen und Schüler im Sinne einer erwünschten Meinung zu überrumpeln."
+     "begriff": "Demokratie",
+     "einfach": "System mit Wahlen, Rechtsstaat und Meinungsfreiheit"
     },
     {
-     "begriff": "Kontroversitätsgebot",
-     "einfach": "Die Vorgabe, was in Politik und Wissenschaft kontrovers ist, auch im Unterricht kontrovers darzustellen."
+     "begriff": "Demokratiekompetenz",
+     "einfach": "Fähigkeit, demokratisch zu handeln und zu entscheiden"
     },
     {
-     "begriff": "Schülerorientierung",
-     "einfach": "Die Befähigung von Schülerinnen und Schülern, ihre eigenen politischen Interessen zu analysieren."
+     "begriff": "Himmelmann",
+     "einfach": "Forscher, der Demokratie in drei Dimensionen einteilt"
+    },
+    {
+     "begriff": "mündiger Bürger",
+     "einfach": "Person, die Rechte kennt und aktiv an Demokratie teilnimmt"
+    },
+    {
+     "begriff": "Weinert",
+     "einfach": "Forscher, der Kompetenz als Zusammenspiel von Wissen, Können und Orientierung definiert"
+    },
+    {
+     "begriff": "Milgram‑Experiment",
+     "einfach": "Studie, die Gehorsam gegenüber Autoritäten untersucht"
+    },
+    {
+     "begriff": "UN‑Kinderrechtskonvention",
+     "einfach": "Internationaler Vertrag, der das Recht auf Bildung festlegt"
+    },
+    {
+     "begriff": "Hessisches Schulgesetz",
+     "einfach": "Landesrecht, das den Bildungs‑ und Erziehungsauftrag regelt"
+    },
+    {
+     "begriff": "Brezinka",
+     "einfach": "Pädagoge, der Erziehung als gezielte Einflussnahme beschreibt"
+    },
+    {
+     "begriff": "Fend",
+     "einfach": "Forscher, der vier zentrale Schulfunktionen definiert"
+    },
+    {
+     "begriff": "Enkulturation",
+     "einfach": "Weitergabe kultureller Werte und Normen"
+    },
+    {
+     "begriff": "Qualifikation",
+     "einfach": "Vermittlung von beruflichen Fähigkeiten"
     }
    ],
    "vorlesungen": [
@@ -90,135 +375,199 @@
    ]
   },
   {
-   "titel": "Sozialisation und Schulfunktionen",
-   "erklaerung": "Sozialisation umfasst das gesamte Wechselspiel aus innerer Anlage und allen äußeren Umweltbedingungen, durch das sich die Persönlichkeit entwickelt. Émile Durkheim verstand darunter die Vergesellschaftung des Menschen durch das Verinnerlichen sozialer Normen. Das Modell der produktiven Realitätsverarbeitung beschreibt dies als dauerhafte Balance zwischen persönlicher Individuation und gesellschaftlicher Integration. Die Schule als sekundäre Sozialisationsinstanz erfüllt nach Helmut Fend wichtige Aufgaben wie Qualifikation, Zuweisung von Berechtigungen und Wertevermittlung. Neben dem offiziellen Lehrplan wirkt im Schulalltag immer auch der heimliche Lehrplan durch ungeschriebene Verhaltensregeln und Routinen.",
-   "beispiel": "Ein Kind lernt in der Grundschule nicht nur das Lesen, sondern verinnerlicht durch das tägliche Melden und Stillsitzen ganz unbewusst gesellschaftliche Verhaltensregeln.",
+   "titel": "Sozialisation, Persönlichkeit und schulische Sozialisationsprozesse",
+   "erklaerung": "Persönlichkeit ist die Gesamtheit von körperlichen und psychischen Merkmalen einer Person. Persönlichkeitsentwicklung beschreibt, wie sich diese Merkmale im Lebenslauf verändern. Durkheim prägte das Sozialisationskonzept, das die Internalisierung gesellschaftlicher Normen bedeutet – also das Verinnerlichen von Regeln. Der Homo sociologicus ist das Modell des Menschen als Träger sozialer Rollen, die sich aus einer sozialen Position ergeben. Das Coleman‑Boot‑Modell erklärt, wie gesellschaftliche Strukturen (Makro) auf das Individuum (Mikro) wirken. Soziales Lernen nach Bandura zeigt, dass Menschen Verhalten von Vorbildern übernehmen, wenn das Verhalten belohnt wird. Die Realitätsverarbeitung nach Hurrelmann und Bauer beschreibt, wie innere (Körper, Psyche) und äußere (soziale, physische Umwelt) Realität zusammenwirken, um Identität zu sichern. Sozialisationsinstanzen – primär (Familie), sekundär (Schule, Kita) und tertiär (Freizeit, Medien) – prägen diesen Prozess. Der hidden curriculum (heimlicher Lehrplan) beeinflusst unbewusst Werte und Normen. Bronfenbrenners ökosystemischer Ansatz verdeutlicht, wie verschiedene Umweltebenen das Individuum beeinflussen. Das Leistungsprinzip beschreibt, dass Bildung sowohl Qualifikation als auch Allokation bewirkt, wobei Nebenwirkungen wie Leistungsangst entstehen können.",
+   "beispiel": "Ein Kind lernt im Kindergarten, wie man mit anderen teilt (sozialer Lernprozess) und entwickelt dabei ein Selbstbild als kooperatives Mitglied der Gruppe (Identitätsbildung).",
    "begriffe": [
     {
-     "begriff": "Sozialisation",
-     "einfach": "Die Gesamtheit aller Umwelteinflüsse im Wechselspiel mit der Anlage auf die Persönlichkeitsentwicklung."
+     "begriff": "Persönlichkeit",
+     "einfach": "Individuelle Kombination von Merkmalen und Eigenschaften"
     },
     {
-     "begriff": "Internalisierung",
-     "einfach": "Das Verinnerlichen von gesellschaftlichen Normen und Werten."
+     "begriff": "Persönlichkeitsentwicklung",
+     "einfach": "Veränderung der Persönlichkeit im Laufe des Lebens"
     },
     {
-     "begriff": "heimlicher Lehrplan",
-     "einfach": "Unintendierte Sozialisationseinflüsse und ungeschriebene Verhaltensregeln im Schulalltag."
+     "begriff": "Durkheim",
+     "einfach": "Soziologe, der Sozialisation als Internalisierung von Normen beschrieb"
     },
     {
-     "begriff": "Individuation",
-     "einfach": "Der Prozess der Entwicklung einer einzigartigen persönlichen Identität."
+     "begriff": "Internalisation",
+     "einfach": "Verinnerlichung gesellschaftlicher Regeln"
+    },
+    {
+     "begriff": "Homo sociologicus",
+     "einfach": "Modell des Menschen als Träger sozialer Rollen"
+    },
+    {
+     "begriff": "soziale Position",
+     "einfach": "Ort einer Person im sozialen Gefüge"
+    },
+    {
+     "begriff": "soziale Rolle",
+     "einfach": "Erwartungen, die an eine Position geknüpft sind"
+    },
+    {
+     "begriff": "Coleman‑Boot",
+     "einfach": "Modell, das Makro‑ und Mikro‑Ebene verbindet"
+    },
+    {
+     "begriff": "Soziales Lernen",
+     "einfach": "Lernen durch Beobachtung und Nachahmung von Vorbildern"
+    },
+    {
+     "begriff": "Bandura",
+     "einfach": "Forscher, der das soziale Lernmodell entwickelte"
+    },
+    {
+     "begriff": "Realitätsverarbeitung",
+     "einfach": "Zusammenspiel von innerer und äußerer Realität"
+    },
+    {
+     "begriff": "Hurrelmann",
+     "einfach": "Forscher, der das Modell der Realitätsverarbeitung mitentwickelte"
     }
    ],
    "vorlesungen": [
-    6,
     7
    ]
   },
   {
-   "titel": "Pädagogische Erziehung und Machtbeziehungen",
-   "erklaerung": "Erziehung unterscheidet sich von der umfassenden Sozialisation durch die gezielte und bewusste Beeinflussung durch Erziehende. Wolfgang Brezinka versteht Erziehung als geplante Einwirkung, während alternative Ansätze sie als wechselseitige Interaktion zwischen Subjekten sehen. Immanuel Kant beschrieb das Grundparadox, dass Erziehung zur Freiheit führen soll, dafür aber zunächst Zwang anwenden muss. Historisch zeigt sich, dass Erziehungssysteme auch Macht- und Herrschaftsverhältnisse widerspiegeln und aufrechterhalten können. Pädagogische Beziehungen bewegen sich dabei immer in Spannungsfeldern wie Nähe und Distanz oder Autonomie und Zwang.",
-   "beispiel": "Eine Lehrkraft fordert von Kindern das leise Zuhören ein, um ihnen dadurch die Grundlagen für ein eigenständiges und selbstbestimmtes Lernen zu ermöglichen.",
+   "titel": "Erziehungstheorien, Kant und kritische Perspektiven",
+   "erklaerung": "Brezinka versteht Erziehung als Technologie, also als planmäßige, gezielte Einflussnahme auf das Verhalten von Lernenden. Mollenhauer und Kron sehen Erziehung als Interaktion, also als wechselseitigen Beziehungsprozess, bei dem das Kind aktiv mitgestaltet. Kant unterscheidet vier Erziehungsaspekte: Disziplinierung (Zähmung der Rohheit), Kultivierung (Erwerb von Fertigkeiten), Zivilisierung (Anpassung an gesellschaftliche Normen) und Moralisierung (Entwicklung des vernünftig‑sittlichen Menschen). Das Paradoxon „Freiheit bei Zwang“ beschreibt, dass Erziehung zwar Zwang benötigt, aber Freiheit zum Ziel hat. Antinomien zeigen, dass Erziehung immer widersprüchliche Anforderungen (z. B. Nähe vs. Distanz) hat. Bourdieu betont das kulturelle Kapital (inkorporiert, objektiviert, institutionalisiert) als Ressource, die in der Familie erworben und in der Schule bewertet wird. Diese Theorien werden kritisch hinterfragt, weil sie Machtverhältnisse reproduzieren können.",
+   "beispiel": "Eine Lehrerin nutzt klare Regeln (Disziplinierung), fördert das Lesen (Kultivierung), ermutigt die Klasse, respektvoll miteinander umzugehen (Zivilisierung) und diskutiert ethische Fragen (Moralisierung).",
    "begriffe": [
     {
-     "begriff": "Erziehung",
-     "einfach": "Die gezielte und bewusste Einwirkung auf Menschen zur Ausprägung bestimmter Merkmale."
+     "begriff": "Brezinka",
+     "einfach": "Pädagoge, der Erziehung als planmäßige Technologie sieht"
+    },
+    {
+     "begriff": "Mollenhauer",
+     "einfach": "Pädagoge, der Erziehung als wechselseitige Interaktion versteht"
+    },
+    {
+     "begriff": "Kron",
+     "einfach": "Gemeinsamer Ansatz zu Erziehung als Interaktion"
+    },
+    {
+     "begriff": "Erziehung als Technologie",
+     "einfach": "Gezielte, planmäßige Einflussnahme"
+    },
+    {
+     "begriff": "Erziehung als Interaktion",
+     "einfach": "Beziehungsprozess, bei dem beide Seiten mitgestalten"
+    },
+    {
+     "begriff": "Kant",
+     "einfach": "Philosoph, der vier Erziehungsaspekte formulierte"
     },
     {
      "begriff": "Disziplinierung",
-     "einfach": "Die Bezähmung der Unbeherrschtheit als erste Stufe der Erziehung nach Kant."
+     "einfach": "Zähmung der Rohheit als Voraussetzung"
     },
     {
-     "begriff": "Adressierung",
-     "einfach": "Das Anrufen oder Einstufen von Personen als ein bestimmtes Subjekt durch Erziehende."
+     "begriff": "Kultivierung",
+     "einfach": "Erwerb von Fertigkeiten und Wissen"
+    },
+    {
+     "begriff": "Zivilisierung",
+     "einfach": "Anpassung an gesellschaftliche Normen"
+    },
+    {
+     "begriff": "Moralisierung",
+     "einfach": "Entwicklung von Vernunft und Moral"
+    },
+    {
+     "begriff": "Antinomien",
+     "einfach": "Widersprüchliche Anforderungen in der Erziehung"
+    },
+    {
+     "begriff": "Bourdieu",
+     "einfach": "Soziologe, der kulturelles Kapital erklärt"
     }
    ],
    "vorlesungen": [
-    6,
-    7,
     8
    ]
   },
   {
    "titel": "Bildungsungleichheit und Diskriminierung",
-   "erklaerung": "Soziale Ungleichheit entsteht, wenn Menschen aufgrund ihrer Herkunft ungleichen Zugang zu Vorteilen wie einer guten Bildung haben. Nach Pierre Bourdieu bringen Kinder unterschiedliche Mengen an kulturellem Kapital aus dem Elternhaus mit, was den Schulerfolg stark beeinflusst. Raymond Boudon unterscheidet primäre Herkunftseffekte bei der Schulleistung von sekundären Herkunftseffekten bei der Wahl der Schulform. Schulische Entscheidungen und Lehrererwartungen können schichtspezifische Stereotype unbeabsichtigt verstärken. Wenn eigentlich neutrale Schulregeln für benachteiligte Gruppen zu Nachteilen führen, spricht man von indirekter institutioneller Diskriminierung.",
-   "beispiel": "Zwei Kinder haben identische Noten, aber die Lehrkraft empfiehlt dem Kind aus einer Akademikerfamilie das Gymnasium, dem Kind aus einer Arbeiterfamilie jedoch die Realschule.",
+   "erklaerung": "Soziale Ungleichheit bezeichnet Unterschiede im Zugang zu Ressourcen, die durch soziale Kategorien wie Herkunft, Geschlecht oder Klasse entstehen. Bildungsungleichheit ist ein Teil dieser Gesamtheit und entsteht, wenn bestimmte Gruppen systematisch schlechtere Bildungschancen haben. Determinanten wie familiäre Ressourcen, kulturelles Kapital und ökonomische Lage beeinflussen die Bildungsbeteiligung (Input). Der Output zeigt sich in unterschiedlichen Bildungsabschlüssen und späteren Lebensbedingungen. Kohn zeigte, dass erziehungswerte je nach sozialer Schicht variieren und das Lernverhalten prägen. Bourdieu betonte, dass kulturelles Kapital in drei Formen (inkorporiert, objektiviert, institutionalisiert) weitergegeben wird und im Schulsystem privilegiert wird. Boudon unterschied primäre Herkunftseffekte (Leistungen variieren nach Schicht) und sekundäre Herkunftseffekte (Entscheidungen nach Kosten‑Nutzen‑Abwägung). Der Lehrererwartungseffekt (Pygmalion‑Effekt) beschreibt, wie hohe Erwartungen von Lehrkräften die Leistungen von Schülern positiv beeinflussen können. Diskriminierung kann intentional oder unintentional, individuell oder institutionell sein; indirekte institutionelle Diskriminierung entsteht, wenn neutrale Regeln Ungleichen benachteiligen. Diese Mechanismen erklären, warum Bildung nicht immer gerecht verteilt ist.",
+   "beispiel": "Ein Schüler aus einer bildungsfernen Familie bekommt von der Lehrkraft weniger anspruchsvolle Aufgaben, weil die Lehrkraft niedrige Erwartungen hat – ein klassischer Lehrererwartungseffekt.",
    "begriffe": [
     {
+     "begriff": "Soziale Ungleichheit",
+     "einfach": "Unterschiede im Zugang zu Ressourcen zwischen sozialen Gruppen"
+    },
+    {
+     "begriff": "soziale Kategorie",
+     "einfach": "Gruppe von Menschen mit einem gemeinsamen Merkmal"
+    },
+    {
+     "begriff": "Determinanten",
+     "einfach": "Faktoren, die Bildungsbeteiligung beeinflussen"
+    },
+    {
+     "begriff": "Kohn",
+     "einfach": "Forscher, der schichtspezifische Erziehungswerte untersuchte"
+    },
+    {
+     "begriff": "Bourdieu",
+     "einfach": "Soziologe, der kulturelles Kapital analysierte"
+    },
+    {
      "begriff": "kulturelles Kapital",
-     "einfach": "Der Bestand an personengebundenem Wissen, kulturellen Gütern und Bildungsabschlüssen."
+     "einfach": "Wissen, Sprache und Abschlüsse, die Vorteile bringen"
+    },
+    {
+     "begriff": "Boudon",
+     "einfach": "Forscher, der primäre und sekundäre Herkunftseffekte unterschied"
     },
     {
      "begriff": "primärer Herkunftseffekt",
-     "einfach": "Die direkte Auswirkung des Elternhauses auf die schulischen Leistungen des Kindes."
+     "einfach": "Leistungen variieren nach sozialer Herkunft"
     },
     {
      "begriff": "sekundärer Herkunftseffekt",
-     "einfach": "Die vom Elternhaus abhängige Bildungsentscheidung bei der Schulwahl unabhängig von der Leistung."
+     "einfach": "Bildungsentscheidungen nach Kosten‑Nutzen‑Abwägung"
     },
     {
      "begriff": "Lehrererwartungseffekt",
-     "einfach": "Die Auswirkung der Erwartungen einer Lehrkraft auf die tatsächliche Leistung von Schülern."
+     "einfach": "Einfluss der Erwartungen von Lehrkräften auf Schülerleistungen"
     },
     {
-     "begriff": "indirekte institutionelle Diskriminierung",
-     "einfach": "Die Benachteiligung bestimmter Gruppen durch eigentlich neutrale Regeln einer Einrichtung."
+     "begriff": "Pygmalion‑Effekt",
+     "einfach": "Selbst erfüllende Prophezeiung bei hohen Erwartungen"
+    },
+    {
+     "begriff": "Diskriminierung",
+     "einfach": "Ungleiche Behandlung von Personen"
     }
    ],
    "vorlesungen": [
-    8,
     9
    ]
   }
  ],
  "merken": [
   {
-   "text": "Die KMK unterscheidet die vier zentralen Kompetenzbereiche Unterrichten, Erziehen, Beurteilen und Innovieren.",
-   "v": 1
+   "text": "Bildung ist mehr als reines Lernen – sie verändert das Selbst‑ und Weltverständnis.",
+   "v": 5
   },
   {
-   "text": "Je früher das Tracking in einem Bildungssystem stattfindet, desto stärker ist der Einfluss des Elternhauses auf den Bildungserfolg.",
+   "text": "Frühes Tracking kann Bildungsungleichheit verstärken.",
    "v": 2
   },
   {
-   "text": "Eine starke duale Ausbildung verringert zwar die Jugendarbeitslosigkeit, kann aber die Bildungsungleichheit erhöhen.",
-   "v": 4
+   "text": "Politische Akteure, Institutionen und sozio‑ökonomische Faktoren bestimmen die Ausgestaltung von Bildungssystemen.",
+   "v": 3
   },
   {
-   "text": "Während Lernen den messbaren Aufbau von Wissen meint, bedeutet Bildung die Ungewisse Veränderung des Selbst- und Weltverhältnisses.",
-   "v": 5
-  },
-  {
-   "text": "Die dekoloniale Theorie macht darauf aufmerksam, dass westliche Wissensordnungen andere Wissensformen verdrängen.",
-   "v": 5
-  },
-  {
-   "text": "Der Beutelsbacher Konsens verpflichtet Lehrkräfte auf das Überwältigungsverbot, das Kontroversitätsgebot und die Schülerorientierung.",
+   "text": "Der Beutelsbacher Konsens schützt Schüler vor einseitiger Meinungsvermittlung.",
    "v": 6
   },
   {
-   "text": "Nach Fend erfüllt die Schule die vier gesellschaftlichen Funktionen Enkulturation, Qualifikation, Allokation sowie Integration und Legitimation.",
-   "v": 6
-  },
-  {
-   "text": "Sozialisation ist die ständige Persönlichkeitsentwicklung im Wechselspiel zwischen der inneren Realität und der äußeren Umwelt.",
-   "v": 7
-  },
-  {
-   "text": "Neben dem offiziellen Lehrplan vermittelt die Schule über den heimlichen Lehrplan ungeschriebene Regeln und Verhaltensweisen.",
-   "v": 7
-  },
-  {
-   "text": "Erziehung nach Kant steht vor dem Paradox, wie persönliche Freiheit durch die Anwendung von Zwang kultiviert werden kann.",
-   "v": 8
-  },
-  {
-   "text": "Das in der Familie erworbene kulturelle Kapital wird von Schulen vorausgesetzt, aber selten direkt dort vermittelt.",
-   "v": 9
-  },
-  {
-   "text": "Der sekundäre Herkunftseffekt beschreibt schichtspezifische Bildungsentscheidungen bei völlig gleicher schulischer Leistung.",
+   "text": "Kulturelles Kapital ist ein zentraler Mechanismus für Bildungsungleichheit.",
    "v": 9
   }
  ]
