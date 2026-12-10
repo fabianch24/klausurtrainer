@@ -1,6 +1,6 @@
 // Semesterüberblick (ab 5.72, Fabians Wunsch 10.12.2026: „einen Semesterüberblick und nicht je Vorlesung“).
 // Aus allen Überblicken eines Fachs schreibt ein kostenloses Modell EINEN zusammenhängenden Überblick über das ganze Semester: worum es geht, der rote Faden,
-// 5 bis 9 Themenblöcke nach Sachzusammenhang (nicht nach Vorlesung) mit einfacher Erklärung, Beispiel und Fachbegriffen, dazu die Kernaussagen zum Merken.
+// 6 bis 10 Themenblöcke nach Sachzusammenhang (nicht nach Vorlesung) mit einfacher Erklärung, Beispiel und Fachbegriffen, dazu die Kernaussagen zum Merken.
 // Quelle sind nur die Überblicke (die schon gegen die Folien geprüft sind). Prüfung ohne Vertrauen ins Modell:
 //  1. Zahlen ab zwei Stellen müssen in den Überblicken stehen (Beispiele dürfen eigene Zahlen haben).
 //  2. Ein zweites Modell prüft jeden Block und jede Kernaussage gegen die Überblicke, Beanstandetes fällt weg.
@@ -15,17 +15,17 @@ export const FAECHER = ["sb1", "sb2", "fd1", "fw1", "g1"];
 const MODUL = { sb1: "bwa-sb1", sb2: "bwa-sb2", fd1: "fd1-lit", fw1: "fw1-spr", g1: "g1-ari" };
 const STARK = ["gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash"];
 const LEICHT = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"];
-export const ART = 1;
+export const ART = 2; // 2: ausführlicher (mehr Themen, Begriffe und Kernaussagen)
 
 const SYSTEM = `Du schreibst für jemanden OHNE Vorwissen (Lehramtsstudium Grundschule, erstes Semester) den Semesterüberblick zu einem Fach. Grundlage sind NUR die Überblicke aller Vorlesungen (je „## Vorlesung N“).
 Schreibe auf Deutsch in einfacher Alltagssprache, aber fachlich genau. Jedes Fachwort erklärst du beim ersten Mal sofort in einem Halbsatz. Ordne nach Sachzusammenhang, NICHT Vorlesung für Vorlesung.
 Gib genau dieses JSON:
 {"worum": "3 bis 5 Sätze: Worum geht es in diesem Fach insgesamt?",
  "faden": "4 bis 8 Sätze: Wie bauen die Themen aufeinander auf, was hängt womit zusammen?",
- "themen": [{"titel": "kurz", "erklaerung": "4 bis 8 kurze Sätze, einfach erklärt", "beispiel": "1 bis 3 Sätze Beispiel aus Schule oder Alltag (darf erfunden sein, passt zum Block)",
+ "themen": [{"titel": "kurz", "erklaerung": "8 bis 14 kurze Sätze, einfach erklärt: erst der Grundgedanke, dann die wichtigen Unterscheidungen, Modelle, Namen und Zusammenhänge, so vollständig wie die Überblicke es hergeben", "beispiel": "1 bis 3 Sätze Beispiel aus Schule oder Alltag (darf erfunden sein, passt zum Block)",
    "begriffe": [{"begriff": "genau wie im Überblick", "einfach": "ein Satz"}], "vorlesungen": [2, 3]}],
  "merken": [{"text": "ein Satz, den man am Ende wissen sollte", "v": 3}]}
-Mengen: 5 bis 9 Themenblöcke, je 3 bis 8 Begriffe, 8 bis 14 Kernaussagen. "vorlesungen" und "v" sind Nummern der Vorlesungen, aus denen es stammt.
+Mengen: 6 bis 10 Themenblöcke, je 5 bis 12 Begriffe (alle wichtigen Fachbegriffe des Blocks), 15 bis 25 Kernaussagen. Der Semesterüberblick soll das ganze Fach abdecken: jedes Thema und jeder wichtige Fachbegriff der Überblicke kommt vor. Achte auf korrekte Rechtschreibung. "vorlesungen" und "v" sind Nummern der Vorlesungen, aus denen es stammt.
 Regeln: Nichts erfinden: keine Fakten, Namen, Jahreszahlen, Zahlen, Studien oder Zusammenhänge, die nicht in den Überblicken stehen. Keine Aussage dazu, was in der Klausur dran kommt. Keine Abkürzungen, die nicht in den Überblicken stehen. Nur JSON.`;
 
 const PRUEFEN = `Du prüfst einen Semesterüberblick streng gegen die Überblicke der Vorlesungen. Für jedes Element [w], [f], [t1] …, [m1] …: Steht der Inhalt so in den Überblicken? Ist etwas falsch, verdreht, vertauscht oder erfunden? Nenne nur Elemente mit echtem Fehler, nicht Kürzungen oder andere Wortwahl.
@@ -44,11 +44,11 @@ export function saeubern(roh, nummern, quelle) {
   const vls = (a) => [...new Set((Array.isArray(a) ? a : []).map(ganz).filter((n) => n && nummern.includes(n)))];
   const themen = (Array.isArray(r.themen) ? r.themen : []).map((t) => {
     const begriffe = (Array.isArray(t && t.begriffe) ? t.begriffe : []).map((b) => ({ begriff: flach(b && b.begriff).replace(/\*\*/g, ""), einfach: gut(b && b.einfach, 10, 300) }))
-      .filter((b) => b.begriff.length >= 2 && b.begriff.length <= 70 && b.einfach).slice(0, 8);
+      .filter((b) => b.begriff.length >= 2 && b.begriff.length <= 70 && b.einfach).slice(0, 12);
     const beispiel = flach(t && t.beispiel);
-    return { titel: flach(t && t.titel).replace(/\*\*/g, "").slice(0, 90), erklaerung: gut(t && t.erklaerung, 120, 1600), ...(beispiel.length >= 20 && beispiel.length <= 600 ? { beispiel } : {}), begriffe, vorlesungen: vls(t && t.vorlesungen) };
-  }).filter((t) => t.titel.length >= 3 && t.erklaerung).slice(0, 9);
-  const merken = (Array.isArray(r.merken) ? r.merken : []).map((m) => ({ text: gut(m && m.text, 20, 320), ...(ganz(m && m.v) && nummern.includes(ganz(m.v)) ? { v: ganz(m.v) } : {}) })).filter((m) => m.text).slice(0, 14);
+    return { titel: flach(t && t.titel).replace(/\*\*/g, "").slice(0, 90), erklaerung: gut(t && t.erklaerung, 120, 3200), ...(beispiel.length >= 20 && beispiel.length <= 600 ? { beispiel } : {}), begriffe, vorlesungen: vls(t && t.vorlesungen) };
+  }).filter((t) => t.titel.length >= 3 && t.erklaerung).slice(0, 10);
+  const merken = (Array.isArray(r.merken) ? r.merken : []).map((m) => ({ text: gut(m && m.text, 20, 320), ...(ganz(m && m.v) && nummern.includes(ganz(m.v)) ? { v: ganz(m.v) } : {}) })).filter((m) => m.text).slice(0, 25);
   return { worum: gut(r.worum, 80, 1000), faden: gut(r.faden, 80, 1600), themen, merken };
 }
 export function pruefText(s) {
@@ -63,7 +63,7 @@ export const ueberblicke = (vls) => vls.map((v) => `## Vorlesung ${v.nr}: ${v.ti
 
 export async function bauen(K, vls, modulTitel) {
   const quelle = ueberblicke(vls), nummern = vls.map((v) => v.nr);
-  const r = await frage(K, { modelle: STARK, system: SYSTEM, text: `Fach: ${modulTitel}\n\n${quelle}`.slice(0, 90000), maxTokens: 16000 });
+  const r = await frage(K, { modelle: STARK, system: SYSTEM, text: `Fach: ${modulTitel}\n\n${quelle}`.slice(0, 90000), maxTokens: 24000 });
   let s = saeubern(r.daten, nummern, quelle);
   if (s.themen.length < 3 || s.merken.length < 4) throw new Error("zu wenig brauchbarer Inhalt");
   const z = await frage(K, { modelle: LEICHT, system: PRUEFEN, text: "Semesterüberblick:\n" + pruefText(s) + "\n\nÜberblicke der Vorlesungen:\n" + quelle.slice(0, 80000), maxTokens: 6000 });
