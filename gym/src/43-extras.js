@@ -157,3 +157,28 @@ async function trainingTeilen(tr) {
     S.hinweis = "Bild gespeichert."; render();
   } catch (e) { if (e && e.name !== "AbortError") { S.hinweis = "Teilen hat nicht geklappt."; render(); } }
 }
+
+// Kraftniveau (ab 3.37, Vorbild: Strength Level und Symmetric Strength): geschätztes Maximum der vier Grundübungen geteilt durch das
+// Körpergewicht, eingeordnet in fünf Stufen. Grobe Richtwerte, angelehnt an verbreitete Kraftstandards; Männer und Frauen getrennt (einst.niveau).
+function niveauStufen(w) {
+  return w ? { bankdruecken: [0.25, 0.5, 0.75, 1, 1.5], kniebeugen: [0.5, 0.75, 1.25, 1.5, 2], kreuzheben: [0.5, 1, 1.25, 1.75, 2.5], schulterdruecken: [0.2, 0.35, 0.5, 0.75, 1] }
+    : { bankdruecken: [0.5, 0.75, 1, 1.5, 2], kniebeugen: [0.75, 1, 1.5, 2, 2.5], kreuzheben: [1, 1.25, 1.75, 2.5, 3], schulterdruecken: [0.35, 0.55, 0.75, 1, 1.25] };
+}
+function kraftNiveauTeil() {
+  const E = S.db.einst, w = E.niveau === "w", stufen = niveauStufen(w), namen = ["Anfang", "Einsteiger", "Fortgeschritten", "Stark", "Elite"];
+  const kg = gewichte(), koerper = kg.length ? kg[kg.length - 1].kg : 0;
+  const zeilen = Object.keys(stufen).map((u) => ({ u, max: rekorde(u).e1rm })).filter((z) => z.max > 0);
+  if (!zeilen.length) return null;
+  const umschalten = h("div", { class: "segment klein-segment", role: "group", "aria-label": "Richtwerte für" }, [["m", "Männer"], ["w", "Frauen"]].map(([k, t]) =>
+    h("button", { type: "button", "data-k": "niveau-" + k, "aria-pressed": (k === "w") === w ? "true" : "false", onclick: () => { E.niveau = k; E.t = jetzt(); sichern(); render(); } }, t)));
+  return h("section", { class: "karte stapel", "data-k": "kraftniveau" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Kraftniveau"), umschalten),
+    !koerper ? h("p", { class: "klein leise" }, "Trag unten dein Körpergewicht ein, dann siehst du hier, wo du bei Bankdrücken, Kniebeugen, Kreuzheben und Schulterdrücken stehst.")
+      : [h("p", { class: "klein leise" }, "Geschätztes Maximum im Verhältnis zu deinem Körpergewicht (" + kgText(koerper) + " kg). Grobe Richtwerte, angelehnt an verbreitete Kraftstandards."),
+        zeilen.map((z) => { const f = z.max / koerper, st = stufen[z.u], i = st.filter((s) => f >= s).length, naechste = st[Math.min(i, 4)];
+          const pos = Math.min(100, i >= 5 ? 100 : ((i + (i === 0 ? f / st[0] : (f - st[i - 1]) / (st[i] - st[i - 1]))) / 5) * 100);
+          return h("div", { class: "niveau-zeile", "data-k": "niveau-" + z.u },
+            h("div", { class: "zeile" }, h("span", { class: "fett dehn" }, uebung(z.u).name), h("span", { class: "klein niveau-stufe s" + Math.max(1, i) }, i ? namen[i - 1] : "Am Anfang")),
+            h("div", { class: "niveau-skala", "aria-hidden": "true" }, [0, 1, 2, 3, 4].map((k) => h("i", { class: k < i ? "an" : "" })), h("b", { style: "left:" + pos.toFixed(1) + "%" })),
+            h("span", { class: "klein leise" }, kgText(Math.round(f * 100) / 100) + " × Körpergewicht" + (i < 5 ? " · " + namen[Math.min(i, 4)] + " ab " + kgText(Math.ceil((naechste * koerper) / 2.5) * 2.5) + " kg" : " · Spitzenklasse")));
+        })]);
+}

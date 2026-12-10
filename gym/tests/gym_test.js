@@ -724,6 +724,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Seit 4 Trainings/.test(await p.textContent(k('stagnation'))) && /Bank auf Stufe 3/.test(await p.inputValue(k('notiz-uebung'))), breite + ' px: Stagnation erkannt (4 Trainings ohne neues Maximum), Notiz in der Übung');
     ok(/1\s*87,5 kg/.test(rechner.replace(/\s+/g, ' ')) && /8\s*70 kg/.test(rechner.replace(/\s+/g, ' ')) && (await layout(p)).length === 0, breite + ' px: Kraftrechner rechnet aus dem Maximum (70×8 → 87,5 kg) und passt ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('fortschritt')); await p.waitForSelector(k('rueckblick-auf'));
+    ok(/Trag unten dein Körpergewicht ein/.test(await p.textContent(k('kraftniveau'))), breite + ' px: Kraftniveau bittet ohne Körpergewicht um einen Eintrag');
+    await p.fill(k('gewicht'), '80'); await p.click(k('gewicht-eintragen')); await p.waitForSelector(k('niveau-bankdruecken'));
+    const niv = await p.textContent(k('niveau-bankdruecken'));
+    await p.click(k('niveau-w')); const nivW = await p.textContent(k('niveau-bankdruecken'));
+    ok(/1,11 × Körpergewicht/.test(niv) && /Fortgeschritten/.test(niv) && /Stark/.test(nivW) && (await layout(p)).length === 0, breite + ' px: Kraftniveau (70×8 bei 80 kg = 1,11×, Männer Fortgeschritten, Frauen Stark) ' + JSON.stringify([niv, nivW, await layout(p)]));
+    await p.evaluate(() => window.scrollTo(0, 0));
     await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
     ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('tr', { id: 'ex6' })); await p.waitForSelector(k('tr-teilen'));

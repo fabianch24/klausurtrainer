@@ -188,6 +188,7 @@ function viewFortschritt() {
       kurven.map(([u, v]) => { const a = v[0].e1rm, b = v[v.length - 1].e1rm, d = Math.round((b - a) * 2) / 2;
         return h("button", { type: "button", class: "zeile kraft-zeile", "data-k": "kraft-" + u, onclick: () => zeige("uebung", { id: u }) }, h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, uebung(u).name),
           h("span", { class: "klein leise" }, kgText(Math.round(b * 2) / 2) + " kg" + (d ? ", " + (d > 0 ? "+" : "") + kgText(d) + " kg" : ""))), funkel(v.map((p) => p.e1rm), d >= 0 ? "hoch" : "runter")); })) : null,
+    kraftNiveauTeil(), // ab 3.37
     h("section", { class: "karte stapel" }, h("h2", null, "Körpergewicht"),
       letzt ? h("p", { class: "leise", "data-k": "gewicht-trend" }, "Geglättet " + kgText(Math.round(letzt.trend * 10) / 10) + " kg" + (kg.length > 1 ? ", seit " + datumText(kg[0].datum) + " " + (diff >= 0 ? "+" : "") + kgText(diff) + " kg" : ""))
         : h("p", { class: "klein leise" }, "Trag dein Gewicht ab und zu morgens ein. Die geglättete Linie zeigt den Trend, auch wenn die Waage von Tag zu Tag schwankt."),

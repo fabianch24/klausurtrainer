@@ -1006,3 +1006,16 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .rb-wert { font-size: 11px; color: var(--leise); }
 .rb-m { font-size: 11px; color: var(--leise); }
 .mitte { text-align: center; }
+/* ab 3.37: Kraftniveau */
+.segment.klein-segment { flex: none; width: auto; }
+.klein-segment button { padding: 4px 12px; font-size: 13px; flex: none; }
+.niveau-zeile { display: flex; flex-direction: column; gap: 6px; padding: 10px 0; }
+.niveau-zeile + .niveau-zeile { border-top: 1px solid var(--linie); }
+.niveau-skala { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; height: 8px; }
+.niveau-skala i { border-radius: 4px; background: var(--blatt-2); }
+.niveau-skala i.an { background: color-mix(in srgb, var(--blau) 70%, var(--blatt-2)); }
+.niveau-skala b { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--blatt); box-shadow: 0 0 0 3px var(--blau), 0 1px 3px rgba(0, 0, 0, .3); }
+.niveau-stufe { font-weight: 650; padding: 2px 8px; border-radius: 999px; background: var(--blatt-2); }
+.niveau-stufe.s3 { background: color-mix(in srgb, var(--blau) 16%, var(--blatt)); color: var(--blau); }
+.niveau-stufe.s4 { background: color-mix(in srgb, #059669 18%, var(--blatt)); color: #059669; }
+.niveau-stufe.s5 { background: color-mix(in srgb, #d97706 20%, var(--blatt)); color: #b45309; }
