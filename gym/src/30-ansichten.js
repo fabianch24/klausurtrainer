@@ -546,12 +546,14 @@ function viewUebung() {
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
       h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),
+    stagnationTeil(u.id),
     h("section", { class: "karte" }, h("div", { class: "zeile umbruch" }, h("h2", { class: "dehn" }, "Verlauf"),
       h("div", { class: "segment", role: "group", "aria-label": "Kurve" }, [["e1rm", "Maximum"], ["kg", "Gewicht"], ["vol", "Volumen"]].map(([k, t]) => h("button", { type: "button", "data-k": "mass-" + k, "aria-pressed": mass === k ? "true" : "false", onclick: () => { S.para.mass = k; render(); } }, t)))),
       v.length >= 2 ? kurve(v, mass) : leer(v.length ? "Nach dem nächsten Training mit dieser Übung siehst du hier die Kurve." : "Noch keine Sätze mit dieser Übung."),
       h("p", { class: "klein leise" }, "Maximum: geschätztes Höchstgewicht für eine Wiederholung nach der Epley-Formel (Gewicht × (1 + Wiederholungen / 30)).")),
     verlauf.length ? h("section", { class: "karte" }, h("h2", null, "Letzte Trainings"), h("ul", { class: "verlauf-liste" }, verlauf.map((tr) => h("li", null, h("span", { class: "leise klein" }, datumText(tr.start)), " ",
       tr.uebungen.filter((x) => x.u === u.id).flatMap((x) => x.saetze.filter((s) => s.art !== "w")).map((s) => kgText(s.kg) + "×" + s.wdh).join(", "))))) : null,
+    kraftRechner(u, r),
     S.db.uebungen[u.id] ? knopf("Eigene Übung löschen", () => { S.db.uebungen[u.id] = { id: u.id, weg: true, t: jetzt() }; sichern(); zeige("uebungen"); }, "ue-loeschen", "text-knopf rot breit") : null];
 }
 // Kurve als SVG: Zeitachse waagerecht, Wert senkrecht, letzter Punkt beschriftet

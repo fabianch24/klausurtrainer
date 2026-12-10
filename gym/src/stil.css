@@ -944,3 +944,16 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
   .feed-liste .post { border-radius: 0; }
 }
 .neben-knopf { background: none !important; border: 0; color: var(--blau); box-shadow: none; } .neben-knopf .ic { width: 22px; height: 22px; }
+/* ab 3.33: Kraftrechner und Stagnation (43-extras.js) */
+.rechner { display: grid; gap: 2px; }
+.rechner-zeile { display: grid; grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1.3fr); align-items: center; gap: 10px; padding: 7px 0; border-top: 1px solid var(--linie); }
+.rechner-zeile.kopf { border-top: 0; padding-top: 0; font-size: 12px; color: var(--leise); font-weight: 600; }
+.rechner-zeile > span:first-child { color: var(--leise); }
+.rechner-balken { position: relative; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.rechner-balken .spur { flex: 1; height: 6px; border-radius: 3px; background: var(--blatt-2); overflow: hidden; }
+.rechner-balken i { display: block; height: 100%; border-radius: 3px; background: var(--blau); }
+.rechner-balken small { color: var(--leise); font-size: 12px; white-space: nowrap; width: 38px; text-align: right; }
+.hinweis-karte { border-color: color-mix(in srgb, #e0a800 55%, var(--linie)); background: color-mix(in srgb, #ffd84d 10%, var(--blatt)); }
+.hinweis-karte h2 { font-size: 17px; }
+.tipp-liste { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.uebung h3 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }

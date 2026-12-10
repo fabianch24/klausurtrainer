@@ -703,6 +703,25 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.evaluate(() => [...document.querySelectorAll('.chips button')].every((e) => { const r = e.getBoundingClientRect(); return r.right <= innerWidth && r.left >= 0; })), '1280 px: alle Muskelgruppen ohne Wischen anklickbar');
     await ctx.close();
   }
+  // ab 3.32/3.33 (Nachtschicht): Haftnotiz, Kraftrechner, Stagnation
+  for (const [breite, schema] of [[360, 'dark'], [390, 'light']]) {
+    const { ctx, p, fehler } = await neueSeite(b, breite, schema);
+    await p.evaluate(() => { const S = window.__kb.S, T = 864e5, n = Date.now();
+      for (let i = 0; i < 7; i++) { const st = n - (40 - i * 5) * T; S.db.trainings['ex' + i] = { id: 'ex' + i, t: st, start: st, ende: st + 3600e3, name: 'Push', uebungen: [{ u: 'bankdruecken', saetze: [{ kg: i < 2 ? 60 + i * 5 : 70, wdh: 8, art: 'n', ok: true }] }] }; } });
+    await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
+    ok(!(await p.$(k('notiz-0-zettel'))) && !!(await p.$(k('notiz-0-knopf'))), breite + ' px: Notiz ist zu, das Symbol ist da');
+    await p.click(k('notiz-0-knopf')); await p.waitForSelector(k('notiz-0-zettel'));
+    await p.fill(k('notiz-0'), 'Bank auf Stufe 3');
+    ok((await layout(p)).length === 0 && !/Sitzposition/.test(await p.getAttribute(k('notiz-0'), 'placeholder')), breite + ' px: Haftnotiz offen, passt, kein Sitzpositions-Beispiel ' + JSON.stringify(await layout(p)));
+    await p.click(k('notiz-0-zu'));
+    ok(!(await p.$(k('notiz-0-zettel'))) && await p.evaluate(() => /hat/.test(document.querySelector('[data-k="notiz-0-knopf"]').className)) && await p.evaluate(() => window.__kb.S.db.notizen[window.__kb.S.aktiv.uebungen[0].u].text) === 'Bank auf Stufe 3', breite + ' px: Notiz zugeklappt, bleibt gespeichert, Symbol markiert');
+    await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('uebung', { id: 'bankdruecken' }); }); await p.waitForSelector(k('kraftrechner'));
+    const rechner = await p.textContent(k('kraftrechner'));
+    ok(/Seit 4 Trainings/.test(await p.textContent(k('stagnation'))) && /Bank auf Stufe 3/.test(await p.inputValue(k('notiz-uebung'))), breite + ' px: Stagnation erkannt (4 Trainings ohne neues Maximum), Notiz in der Übung');
+    ok(/1\s*87,5 kg/.test(rechner.replace(/\s+/g, ' ')) && /8\s*70 kg/.test(rechner.replace(/\s+/g, ' ')) && (await layout(p)).length === 0, breite + ' px: Kraftrechner rechnet aus dem Maximum (70×8 → 87,5 kg) und passt ' + JSON.stringify(await layout(p)));
+    ok(!fehler.length, breite + ' px Nachtschicht: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
   await b.close(); server.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Kraftbuch: alles ok');
   process.exit(fehlerZahl ? 1 : 0);
