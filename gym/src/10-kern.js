@@ -125,7 +125,7 @@ const S = { db: null, aktiv: null, ansicht: "training", para: {}, timer: null, n
 function leereDb() {
   const vorlagen = {};
   for (const [id, name, ue] of VORLAGEN_START) vorlagen[id] = { id, name, t: 1, uebungen: ue.map(([u, saetze, ziel, pause]) => ({ u, saetze, ziel, pause })) };
-  return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, essen: {}, plan: null, einst: { ...EINST_START, t: 0 } };
+  return { v: 1, uebungen: {}, vorlagen, trainings: {}, koerper: {}, essen: {}, notizen: {}, plan: null, einst: { ...EINST_START, t: 0 } };
 }
 const lokal = (e) => (S.db && S.db.einst.sprache === "en" && e && e.name_en ? { ...e, name: e.name_en, name_de: e.name, vn: e.vne || e.vn, vt: e.vte || e.vt } : e); // Übungsname in der gewählten Sprache (ab 3.4)
 const uebung = (id) => lokal(UEBUNGEN[id] || (S.db.uebungen[id] && !S.db.uebungen[id].weg ? S.db.uebungen[id] : null) || KATALOG[id] || { id, name: "Unbekannte Übung", gruppe: "", geraet: "kg" });
@@ -298,7 +298,7 @@ async function abgleich() {
   S.sync = "laeuft"; renderLeise();
   try {
     const stamm = await FB.fs.getDoc(dok("stamm")), r = stamm.exists() ? stamm.data() : {};
-    S.db.uebungen = mische(S.db.uebungen, r.uebungen); S.db.vorlagen = mische(S.db.vorlagen, r.vorlagen); S.db.koerper = mische(S.db.koerper || {}, r.koerper);
+    S.db.uebungen = mische(S.db.uebungen, r.uebungen); S.db.vorlagen = mische(S.db.vorlagen, r.vorlagen); S.db.koerper = mische(S.db.koerper || {}, r.koerper); S.db.notizen = mische(S.db.notizen || {}, r.notizen);
     if (r.plan && (r.plan.t || 0) > ((S.db.plan || {}).t || 0)) S.db.plan = r.plan;
     if (r.einst && (r.einst.t || 0) > (S.db.einst.t || 0)) S.db.einst = r.einst;
     const monate = new Set([...(r.monate || []), ...Object.values(S.db.trainings).map((x) => monatVon(x.start))]);
@@ -331,7 +331,7 @@ async function hochladen(imAbgleich) {
       if (name === "essen") { await FB.fs.setDoc(dok("essen"), sauber({ essen: S.db.essen || {}, t: jetzt() })); continue; }
       if (name.startsWith("foto-")) { const id = name.slice(5), e = S.db.essen[id], b = await fotoIdb("get", id).catch(() => null); // nur Fotos von diesem Gerät
         if (b && e && !e.weg) await FB.fs.setDoc(dok(name), { bild: b, t: jetzt() }); fotoObenMerken(uid, id); continue; }
-      if (name === "stamm") { await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], mt: S.mt.m, t: jetzt() })); }
+      if (name === "stamm") { await FB.fs.setDoc(dok("stamm"), sauber({ uebungen: S.db.uebungen, vorlagen: S.db.vorlagen, einst: S.db.einst, koerper: S.db.koerper || {}, notizen: S.db.notizen || {}, plan: S.db.plan || null, monate: [...new Set(Object.values(S.db.trainings).map((x) => monatVon(x.start)))], mt: S.mt.m, t: jetzt() })); }
       else { const m = name.slice(2), t = jetzt(); await FB.fs.setDoc(dok(name), sauber({ trainings: Object.fromEntries(Object.entries(S.db.trainings).filter(([, x]) => monatVon(x.start) === m)), t })); S.mt.m[m] = t; }
     }
     ls.set("kb-mt", S.mt); offenMerken();

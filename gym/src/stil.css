@@ -477,6 +477,7 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .stark-knopf.an { color: var(--orange, #f26b1d); }
 .stark-knopf:disabled { opacity: .7; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
+.notiz-feld { min-height: 0; font-size: 14px; }
 /* Essen (ab 3.23) */
 .essen-bild { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; background: var(--blatt-2); }
 .leer-bild { display: grid; place-items: center; }

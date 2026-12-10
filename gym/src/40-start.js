@@ -1,7 +1,7 @@
 /* ---------- Start ---------- */
-const VERSION = "3.30.4";
+const VERSION = "3.31.0";
 S.db = ls.get("kb-db", null) || leereDb();
-for (const k of ["uebungen", "vorlagen", "trainings", "koerper", "essen"]) S.db[k] = S.db[k] || {};
+for (const k of ["uebungen", "vorlagen", "trainings", "koerper", "essen", "notizen"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
 S.db.einst = { ...EINST_START, ...(S.db.einst || {}) };
 S.aktiv = ls.get("kb-aktiv", null);

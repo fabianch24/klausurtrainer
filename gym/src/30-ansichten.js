@@ -298,6 +298,13 @@ function ziehenStart(e, liste, von, verschieben) {
   knopfEl.addEventListener("pointermove", bewegen); knopfEl.addEventListener("pointerup", ende); knopfEl.addEventListener("pointercancel", ende);
 }
 const umstellen = (a, von, zu) => { if (zu < 0 || zu >= a.length || zu === von) return false; a.splice(zu, 0, a.splice(von, 1)[0]); return true; };
+// ab 3.31 (Fabian: „Notizen je Übung, z. B. Sitzposition, die bei jedem Workout mitkommen, freiwillig“): eine dauerhafte Notiz je Übung (S.db.notizen[uebungsId]),
+// gehört zur Übung und nicht zum Training, erscheint in jedem Training und in der Übungsansicht, leer lassen ist erlaubt
+const notizVon = (uid) => { const n = (S.db.notizen || {})[uid]; return n && n.text ? n.text : ""; };
+function notizFeld(uid, k) {
+  return h("textarea", { class: "suche post-feld notiz-feld", rows: "2", maxlength: "300", "data-k": k, "aria-label": "Notiz zur Übung", placeholder: "Notiz zur Übung, z. B. Sitzposition (freiwillig)", value: notizVon(uid),
+    oninput: (e) => { S.db.notizen = S.db.notizen || {}; S.db.notizen[uid] = { id: uid, t: jetzt(), text: e.target.value }; sichern(); } });
+}
 function uebungKarte(x, xi) {
   const u = uebung(x.u), pk = planKg(x, S.aktiv.id), emp0 = empfehlung(x, S.aktiv.id), emp = pk != null && !(emp0 && emp0.kg === pk) ? { text: "Laut Plan heute " + kgText(pk) + " kg." } : emp0;
   return h("article", { class: "karte uebung" + (x.ss ? " im-supersatz" : ""), "data-k": "ue-" + xi, "data-sort": "training" },
@@ -308,6 +315,7 @@ function uebungKarte(x, xi) {
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     variantenAuswahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
+    notizFeld(x.u, "notiz-" + xi),
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text, emp.quelle ? h("span", { class: "emp-quelle" }, " Studienlage: " + emp.quelle + (emp.quelle2 ? ", " + emp.quelle2 : "") + ".") : null) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", standardBereich(x.u).einheit === "min" ? "" : u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
@@ -523,6 +531,7 @@ function viewUebung() {
       variantenWahl(u, (id) => zeige("uebung", { id }))),
     bildVon(u.id) ? clipTeil(u) : null,
     anleitungTeil(u.id),
+    h("section", { class: "karte" }, h("h2", null, "Notiz"), notizFeld(u.id, "notiz-uebung"), h("p", { class: "klein leise" }, "Gilt für diese Übung in jedem Training.")),
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
       h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),

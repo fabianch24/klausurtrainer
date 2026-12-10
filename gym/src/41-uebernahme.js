@@ -92,7 +92,7 @@ async function uebernehmen() {
     const snap = await FB.fs.getDocs(FB.fs.collection(adb, "nutzer", altUid, "daten")), D = {};
     snap.docs.forEach((x) => { if (x.id.startsWith("gym-")) D[x.id.slice(4)] = x.data(); });
     const st = D.stamm || {};
-    S.db.uebungen = mische(S.db.uebungen, st.uebungen); S.db.vorlagen = mische(S.db.vorlagen, st.vorlagen); S.db.koerper = mische(S.db.koerper || {}, st.koerper);
+    S.db.uebungen = mische(S.db.uebungen, st.uebungen); S.db.vorlagen = mische(S.db.vorlagen, st.vorlagen); S.db.koerper = mische(S.db.koerper || {}, st.koerper); S.db.notizen = mische(S.db.notizen || {}, st.notizen);
     if (st.plan && (st.plan.t || 0) > ((S.db.plan || {}).t || 0)) S.db.plan = st.plan;
     if (st.einst && (st.einst.t || 0) > (S.db.einst.t || 0)) S.db.einst = st.einst;
     for (const [name, d] of Object.entries(D)) {
