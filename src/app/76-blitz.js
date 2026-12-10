@@ -101,6 +101,7 @@ function viewBlitzErgebnis(p, B) {
       !B.rekord && B.rekordAlt ? h("p", { class: "klein leise" }, "Bestwert: " + B.rekordAlt + (B.rekordAlt - B.punkte <= 3 && B.punkte < B.rekordAlt ? " · knapp dran!" : "")) : null,
       h("div", { class: "aktionen-zeile", style: "justify-content:center" },
         knopf([ic("wdh"), "Nochmal"], () => blitzStart(p), "blitz-nochmal", "klein"),
+        B.punkte ? teilenKnopf("Ich habe in der Blitzrunde " + p.kurz + " " + B.punkte + " Punkte geschafft. Schaffst du mehr?", "blitz-teilen") : null,
         B.fehler.length ? knopf("Fehler gründlich üben", () => { S.blitz = null; starteLektion({ pid: p.id, titel: "Fehler aus der Blitzrunde", art: "fehler", unter: p.kurz, schritte: B.fehler.slice(0, 12).map((id) => schritt(id, true)) }); }, "blitz-fehler-ueben", "klein zweit") : null)),
     B.fehler.length ? h("section", { class: "stapel", style: "gap:8px" }, h("span", { class: "label" }, "Das war falsch"),
       B.fehler.map((id) => { const d = S.items[id].d; return h("div", { class: "blatt flach stapel", style: "gap:4px" },
