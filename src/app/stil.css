@@ -457,6 +457,10 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .lz-einfach-teil { display: flex; flex-direction: column; gap: 6px; }
 .lz-einfach-teil h3 { font-size: 1rem; }
 .lz-beispiel { font-size: .95rem; }
+.lz-semester { display: flex; flex-direction: column; gap: 14px; }
+.lz-thema { display: flex; flex-direction: column; gap: 6px; padding-top: 10px; border-top: 1px solid var(--linie); }
+.lz-thema h3 { font-size: 1.05rem; color: var(--fach); }
+.lz-alle > summary { cursor: pointer; font-weight: 700; padding: 12px 4px; }
 .lz-chip { align-self: flex-start; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--blatt-2); color: var(--tinte-2); }
 .lz-chip.belegt { background: var(--fach); color: #fff; }
 .lz-chip.wichtig { font-weight: 700; }

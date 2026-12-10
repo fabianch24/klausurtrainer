@@ -108,6 +108,15 @@ def modul(kz):
         if nr in vls:
             jm = json.load(open(pfad, encoding="utf-8"))
             vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
+    # Semesterüberblick (ab 5.72, werkzeug/vorlesung/semester.mjs): ein Überblick über das ganze Fach
+    pfad = os.path.join(ordner, "semester.json")
+    if os.path.exists(pfad):
+        js = json.load(open(pfad, encoding="utf-8"))
+        a = ausschreiben
+        m["semester"] = {"worum": a(js.get("worum", "")), "faden": a(js.get("faden", "")),
+                         "themen": [{"titel": a(t["titel"]), "erklaerung": a(t["erklaerung"]), **({"beispiel": a(t["beispiel"])} if t.get("beispiel") else {}),
+                                     "begriffe": [{"begriff": a(b["begriff"]), "einfach": a(b["einfach"])} for b in t.get("begriffe", [])], "vorlesungen": t.get("vorlesungen", [])} for t in js.get("themen", [])],
+                         "merken": [{"text": a(x["text"]), **({"v": x["v"]} if x.get("v") else {})} for x in js.get("merken", [])]}
     # Einfach erklärt (ab 5.71, werkzeug/vorlesung/einfach.mjs): Erklärung für Einsteiger je Abschnitt des Überblicks
     for pfad in sorted(glob.glob(os.path.join(ordner, "einfach", "v[0-9][0-9].json"))):
         nr = int(os.path.basename(pfad)[1:3])

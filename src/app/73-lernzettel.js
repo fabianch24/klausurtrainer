@@ -45,6 +45,24 @@ function lernzettelFolien(v) {
       h("ul", null, x.punkte.map((y) => inline(y, "li")))))));
 }
 function lernzettelDrucken() { $app.querySelectorAll("details").forEach((d) => { d.open = true; }); setTimeout(() => window.print(), 50); }
+// Semesterüberblick (ab 5.72): ein zusammenhängender Überblick über das ganze Fach, nach Sachzusammenhang statt nach Vorlesung.
+// Erklärung und Begriffe stammen aus den Überblicken (gegen die Folien geprüft), Beispiele sind Veranschaulichungen und so beschriftet.
+function semesterBlock(m, p, mehrere) {
+  const s = m.semester; if (!s) return null;
+  const vl = (a) => (a && a.length ? "Aus Vorlesung " + a.join(", ") : null);
+  return h("section", { class: "blatt lz-semester " + fachKlasse(p), "data-k": "semester-" + m.id },
+    h("span", { class: "label" }, "Semesterüberblick" + (mehrere ? " · " + teilName(m) : "")),
+    s.worum ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Worum geht es?"), inline(s.worum, "p")) : null,
+    s.faden ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Der rote Faden"), inline(s.faden, "p")) : null,
+    h("h2", { class: "lz-titel" }, "Die Themen im Zusammenhang"),
+    s.themen.map((t, i) => h("section", { class: "lz-thema", "data-k": "thema-" + m.id + "-" + (i + 1) },
+      h("h3", null, (i + 1) + ". " + t.titel), inline(t.erklaerung, "p"),
+      t.beispiel ? h("p", { class: "lz-beispiel" }, h("strong", null, "Beispiel (zur Veranschaulichung, nicht aus den Folien): "), t.beispiel) : null,
+      t.begriffe.length ? h("dl", null, t.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null,
+      vl(t.vorlesungen) ? h("p", { class: "mini leise" }, vl(t.vorlesungen)) : null)),
+    s.merken && s.merken.length ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Das solltest du am Ende wissen"),
+      h("ol", null, s.merken.map((x) => h("li", null, x.text + (x.v ? " (Vorlesung " + x.v + ")" : ""))))) : null);
+}
 function viewLernzettel(p) {
   const teile = lernzettelStoff(p), out = [zurueck(p.kurz, () => geh("pruefung", { pid: p.id }))];
   out.push(h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, "Lernzettel"), h("h1", null, p.titel)));
@@ -56,21 +74,26 @@ function viewLernzettel(p) {
     h("p", { class: "klein" }, h("strong", null, "Klausur: "), (p.termin || "kein Termin") + (p.format ? " · " + p.format : "")),
     (p.details || []).length ? h("ul", { class: "klein" }, p.details.map((t) => h("li", null, t))) : null,
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, knopf([ic("heft"), "Drucken oder als PDF"], lernzettelDrucken, "lz-druck", "klein zweit"))));
-  if (verz.length) out.push(h("nav", { class: "blatt lz-verz", "aria-label": "Inhaltsverzeichnis" }, h("strong", null, "Inhalt"),
+  const hatSemester = teile.some((t) => t.m.semester);
+  for (const { m } of teile) { const b = semesterBlock(m, p, teile.length > 1); if (b) out.push(b); }
+  const einzeln = [];
+  if (verz.length) einzeln.push(h("nav", { class: "blatt lz-verz", "aria-label": "Inhaltsverzeichnis" }, h("strong", null, "Inhalt"),
     h("div", { class: "lz-liste" }, verz.map(([m, v]) => h("button", { class: "text-knopf", type: "button", "data-k": "lz-sprung-" + m.id + "-" + v.nr,
-      onclick: () => { const el = $app.querySelector('[data-k="lz-' + m.id + '-' + v.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); } },
+      onclick: () => { const el = $app.querySelector('[data-k="lz-' + m.id + '-' + v.nr + '"]'); const d = el && el.closest("details"); if (d) d.open = true; if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); } },
       (teile.length > 1 ? teilName(m, true) + " · " : "") + v.nr + ". " + v.titel)))));
   for (const { m, vls } of teile) for (const { v, karten } of vls) {
     if (!v.recap) continue;
-    out.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
+    einzeln.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
       h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr + (v.datum ? " · " + v.datum : "")),
       h("h2", { class: "lz-titel" }, v.titel),
       einfachBlock(v, false), md(folienAusschreiben(v.recap)), lernzettelBegriffe(karten), lernzettelFolien(v),
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
-  if (luecken.length) out.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
+  if (luecken.length) einzeln.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
     h("p", { class: "klein" }, "Zu diesen Vorlesungen gibt es noch keinen Überblick in der App. Sie fehlen hier:"),
     h("ul", { class: "klein" }, luecken.map(([m, v]) => h("li", null, (teile.length > 1 ? teilName(m, true) + " · " : "") + "Vorlesung " + v.nr + ": " + v.titel)))));
+  out.push(h("details", { class: "lz-alle", open: !hatSemester, "data-k": "lz-alle" },
+    h("summary", null, hatSemester ? "Alles im Einzelnen, Vorlesung für Vorlesung (zum Nachschlagen)" : "Alles im Einzelnen, Vorlesung für Vorlesung"), h("div", { class: "stapel" }, einzeln)));
   out.push(h("p", { class: "mini leiser" }, "Themen, die noch gar nicht als Vorlesung in der App sind, stehen hier nicht. Sobald neue Vorlesungen dazukommen, erscheinen sie automatisch."));
   return out;
 }
