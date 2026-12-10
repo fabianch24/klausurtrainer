@@ -4,6 +4,16 @@
 function lernzettelStoff(p) {
   return modsVon(p).map((m) => ({ m, vls: (m.vorlesungen || []).map((v) => ({ v, karten: (m.karten || []).filter((k) => k.vl === v.nr) })) }));
 }
+// Einfach erklärt (ab 5.71): je Abschnitt des Überblicks eine Erklärung in Alltagssprache, ein Beispiel und die Fachbegriffe in einem Satz.
+// Erklärung und Begriffe sind gegen die Folien geprüft, das Beispiel ist eine Veranschaulichung und steht so da.
+function einfachBlock(v, offen) {
+  if (!(v.einfach && v.einfach.length)) return null;
+  return h("details", { class: "lz-einfach", open: !!offen, "data-k": "einfach" }, h("summary", null, "Einfach erklärt (für den Einstieg)"),
+    h("div", { class: "lz-einfachliste" }, v.einfach.map((a) => h("section", { class: "lz-einfach-teil" },
+      h("h3", null, a.titel), inline(a.kurz, "p"),
+      a.beispiel ? h("p", { class: "lz-beispiel" }, h("strong", null, "Beispiel (zur Veranschaulichung, nicht aus den Folien): "), a.beispiel) : null,
+      a.begriffe.length ? h("dl", null, a.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null))));
+}
 function lernzettelBegriffe(karten) {
   if (!karten.length) return null;
   return h("details", { class: "lz-begriffe", open: true }, h("summary", null, "Begriffe (" + karten.length + ")"),
@@ -55,7 +65,7 @@ function viewLernzettel(p) {
     out.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
       h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr + (v.datum ? " · " + v.datum : "")),
       h("h2", { class: "lz-titel" }, v.titel),
-      md(folienAusschreiben(v.recap)), lernzettelBegriffe(karten), lernzettelFolien(v),
+      einfachBlock(v, false), md(folienAusschreiben(v.recap)), lernzettelBegriffe(karten), lernzettelFolien(v),
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
   if (luecken.length) out.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),

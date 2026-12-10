@@ -92,6 +92,15 @@ jobs:
           MITLESEN_MAX: "6"
           MITLESEN_MINUTEN: "15"
         run: node werkzeug/vorlesung/mitlesen.mjs
+      # Ab 5.71: Einfach erklärt (Erklärung in Alltagssprache, Beispiel, Fachbegriffe je Abschnitt des Überblicks, mit Zweitprüfung gegen die Folien)
+      - name: Einfach erklärt (ab 5.71)
+        id: einfach
+        if: env.SCHNELL != '1'
+        continue-on-error: true
+        env:
+          EINFACH_MAX: "6"
+          EINFACH_MINUTEN: "15"
+        run: python3 src/bauen.py alles > /dev/null && node werkzeug/vorlesung/einfach.mjs
       - name: KI lernt aus Fehlern (ab 5.59)
         id: lernen
         if: env.SCHNELL != '1'
@@ -101,7 +110,7 @@ jobs:
         run: python3 src/bauen.py alles > /dev/null && python3 src/ki_material.py > /dev/null && node werkzeug/lernen/lernen.mjs # fragen/index.json entsteht erst beim Bauen
       - name: Etwas Neues?
         id: alles
-        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
+        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1' || steps.einfach.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
       - name: Werkzeuge für die Prüfungen
         if: steps.alles.outputs.neu == '1'
         run: |
@@ -120,6 +129,9 @@ jobs:
       - name: Mitlesen bei Rot zurücknehmen
         if: steps.mitlesen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: (git checkout -- 'src/inhalt/*/mitlesen' 2>/dev/null || true) && git clean -fdq src/inhalt/*/mitlesen
+      - name: Einfach erklärt bei Rot zurücknehmen
+        if: steps.einfach.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
+        run: (git checkout -- 'src/inhalt/*/einfach' 2>/dev/null || true) && git clean -fdq src/inhalt/*/einfach
       - name: Erfahrungen bei Rot zurücknehmen
         if: steps.lernen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: git checkout -- material/ki-lernen.json 2>/dev/null || git clean -fq material/ki-lernen.json
@@ -138,7 +150,8 @@ jobs:
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.mitlesen.outputs.nachricht }}"; fi
-          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ]; then MSG="${{ steps.einfach.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ] && [ "${{ steps.einfach.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
           [ -n "$MSG" ] || MSG="Lernpfad: Stand der Verarbeitung aktualisiert" # nur verarbeitet.json oder olat-stand.json geändert
           git commit -q -m "$MSG"
           git pull -q --rebase origin main

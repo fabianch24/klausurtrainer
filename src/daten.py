@@ -108,6 +108,13 @@ def modul(kz):
         if nr in vls:
             jm = json.load(open(pfad, encoding="utf-8"))
             vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
+    # Einfach erklärt (ab 5.71, werkzeug/vorlesung/einfach.mjs): Erklärung für Einsteiger je Abschnitt des Überblicks
+    for pfad in sorted(glob.glob(os.path.join(ordner, "einfach", "v[0-9][0-9].json"))):
+        nr = int(os.path.basename(pfad)[1:3])
+        if nr in vls:
+            je = json.load(open(pfad, encoding="utf-8"))
+            vls[nr]["einfach"] = [{"titel": ausschreiben(a["titel"]), "kurz": ausschreiben(a["kurz"]), **({"beispiel": ausschreiben(a["beispiel"])} if a.get("beispiel") else {}),
+                                   "begriffe": [{"begriff": ausschreiben(b["begriff"]), "einfach": ausschreiben(b["einfach"])} for b in a.get("begriffe", [])]} for a in je.get("abschnitte", [])]
     for nr, liste in (FOLIEN.get(kz) or {}).items():
         if str(nr).isdigit() and int(nr) in vls:
             vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in liste if d.get("id")]
