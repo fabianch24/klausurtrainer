@@ -44,6 +44,13 @@ const wahrheit = (p) => p.evaluate(() => { const B = window.__kt.S.blitz; return
     await layout(p, w + ': Ergebnis der Blitzrunde');
     await p.click(k('blitz-fehler-ueben')); await p.waitForSelector('.spiel.lektion');
     ok(await p.evaluate(() => window.__kt.S.lektion.queue.length === 1), w + ': „Fehler gründlich üben“ startet eine Lektion mit dem Fehler');
+    // Stempel „Blitzmerker“ ab 20 Punkten
+    await p.evaluate((pid) => { localStorage.setItem('kt-blitz', JSON.stringify({ [pid]: 0 })); delete window.__kt.S.profil.abz.blitz20; window.__kt.S.blitz = null; window.__kt.S.lektion = null; window.__kt.geh('blitz', { pid }); }, pid);
+    await p.click(k('blitz-los')); await p.waitForSelector(k('blitz-aussage'));
+    for (let i = 0; i < 12; i++) await p.click(k((await wahrheit(p)) ? 'blitz-wahr' : 'blitz-falsch'));
+    await p.evaluate(() => { window.__kt.S.blitz.ende = Date.now() + 200; });
+    await p.waitForSelector(k('spiel-stempel'), { timeout: 5000 });
+    ok(/Blitzmerker/.test(await p.textContent(k('spiel-stempel'))) && await p.evaluate(() => !!window.__kt.S.profil.abz.blitz20), w + ': Stempel „Blitzmerker“ bei 20 Punkten');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

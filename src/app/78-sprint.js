@@ -56,7 +56,7 @@ function sprintEnde() {
   T.rekord = !rek[T.pid] || T.zeit < rek[T.pid];
   if (T.rekord) { rek[T.pid] = T.zeit; ls.set("kt-sprint", rek); }
   T.xp = 5 * T.runden.length;
-  buche(T.xp); questPruefen(); sammleStempel(); speichern([], false, true);
+  buche(T.xp); questPruefen(); T.stempel = sammleStempel(); speichern([], false, true);
   ton(T.rekord ? "level" : "fertig"); if (T.rekord && T.rekordAlt) konfetti();
   render();
 }
@@ -97,6 +97,7 @@ function viewSprintErgebnis(p, T) {
       h("div", { class: "blitz-gross" }, sprintZeitText(T.zeit)),
       h("div", { class: "zeile", style: "gap:8px;justify-content:center" },
         h("span", { class: "marker leer" }, mehrzahl(T.fehler, "Fehlgriff", "Fehlgriffe")), h("span", { class: "marker" }, "+" + T.xp + " XP")),
+      spielStempel(T.stempel),
       !T.rekord && T.rekordAlt ? h("p", { class: "klein leise" }, "Bestzeit: " + sprintZeitText(T.rekordAlt)) : null,
       h("div", { class: "aktionen-zeile", style: "justify-content:center" },
         knopf([ic("wdh"), "Nochmal"], () => sprintStart(p), "sprint-nochmal", "klein"),
@@ -113,3 +114,5 @@ function teilenKnopf(text, k) {
     try { await navigator.clipboard.writeText(text + " " + url); toast("Text kopiert"); } catch (e) { toast("Teilen geht hier nicht."); }
   }, k, "klein zweit");
 }
+// Neu verdiente Stempel im Ergebnis eines Spiels
+const spielStempel = (liste) => (liste && liste.length ? h("div", { class: "zeile", style: "gap:10px;justify-content:center", "data-k": "spiel-stempel" }, liste.map((st) => h("div", { class: "zeile", style: "gap:6px" }, stempelBild(st, true), h("span", { class: "klein fett" }, "Neuer Stempel: " + st.name)))) : null);

@@ -91,6 +91,9 @@ const STEMPEL = [
   { id: "quest5", name: "Tagwerk", text: "5 Tagesaufgaben erledigt", icon: "kalender", farbe: "orange", wert: () => summeAlle("q"), ziel: 5 },
   { id: "frueh", name: "Frühschicht", text: "Vor 8 Uhr gelernt", icon: "sonne", farbe: "orange", wert: () => (S.profil.abz.frueh ? 1 : 0), ziel: 1 },
   { id: "nacht", name: "Nachtschicht", text: "Nach 22 Uhr gelernt", icon: "mond", farbe: "", wert: () => (S.profil.abz.nacht ? 1 : 0), ziel: 1 },
+  // ab 5.80: Spiele (Bestwerte liegen im Browser, der Stempel selbst geht mit aufs Konto)
+  { id: "blitz20", name: "Blitzmerker", text: "20 Punkte in einer Blitzrunde", icon: "blitz", farbe: "orange", wert: () => Math.max(0, ...Object.values(ls.get("kt-blitz", {}) || {})), ziel: 20 },
+  { id: "sprint45", name: "Sprinter", text: "Begriffe-Sprint unter 45 Sekunden", icon: "uhr", farbe: "gruen", wert: () => (Object.values(ls.get("kt-sprint", {}) || {}).some((ms) => ms > 0 && ms < 45000) ? 1 : 0), ziel: 1 },
 ];
 // Vergibt neu verdiente Stempel. still = ohne Feier (z. B. nach dem Abgleich mit einem anderen Gerät).
 function pruefeStempel(still) {

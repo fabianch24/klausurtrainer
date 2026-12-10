@@ -55,7 +55,7 @@ function blitzEnde() {
   B.rekord = B.punkte > (rek[B.pid] || 0);
   if (B.rekord) { rek[B.pid] = B.punkte; ls.set("kt-blitz", rek); }
   B.xp = Math.min(BLITZ_XP_MAX, B.richtig);
-  if (B.xp) { buche(B.xp); questPruefen(); sammleStempel(); speichern([], false, true); }
+  if (B.xp) { buche(B.xp); questPruefen(); B.stempel = sammleStempel(); speichern([], false, true); }
   ton(B.rekord && B.punkte > 0 ? "level" : "fertig"); if (B.rekord && B.punkte >= 10) konfetti();
   render();
 }
@@ -98,6 +98,7 @@ function viewBlitzErgebnis(p, B) {
       h("div", { class: "blitz-gross" }, B.punkte, h("small", null, " Punkte")),
       h("div", { class: "zeile", style: "gap:8px;justify-content:center" },
         h("span", { class: "marker gruen" }, B.richtig + " richtig"), h("span", { class: "marker leer" }, B.falsch + " falsch"), B.xp ? h("span", { class: "marker" }, "+" + B.xp + " XP") : null),
+      spielStempel(B.stempel),
       !B.rekord && B.rekordAlt ? h("p", { class: "klein leise" }, "Bestwert: " + B.rekordAlt + (B.rekordAlt - B.punkte <= 3 && B.punkte < B.rekordAlt ? " · knapp dran!" : "")) : null,
       h("div", { class: "aktionen-zeile", style: "justify-content:center" },
         knopf([ic("wdh"), "Nochmal"], () => blitzStart(p), "blitz-nochmal", "klein"),
