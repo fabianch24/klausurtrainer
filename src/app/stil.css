@@ -1090,3 +1090,14 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 .wr-wert { font-family: var(--font-display); font-size: 1.35rem; font-variant-numeric: tabular-nums; }
 .wr-diff { align-self: center; font-weight: 700; white-space: nowrap; }
 .wr-diff.hoch { color: var(--gruen); } .wr-diff.runter { color: var(--orange); } .wr-diff.gleich { color: var(--tinte-3); }
+/* Testverlauf (ab 5.77) */
+.tv-saeulen { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; align-items: end; height: 140px; padding-top: 20px; border-bottom: 1px solid var(--linie-2); }
+.tv-saeule { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.tv-saeule i { display: block; width: 100%; max-width: 44px; border-radius: 8px 8px 3px 3px; background: var(--blau); }
+.tv-saeule.gut i { background: var(--gruen); } .tv-saeule.schwach i { background: var(--orange); }
+.tv-wert { font-size: .72rem; font-weight: 700; color: var(--tinte-2); font-variant-numeric: tabular-nums; margin-bottom: 3px; }
+.tv-linie { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--linie-2); pointer-events: none; }
+.tv-linie span { position: absolute; right: 0; top: -15px; font-size: .65rem; color: var(--tinte-3); }
+.tv-achse { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; }
+.tv-achse span { font-size: .65rem; color: var(--tinte-3); text-align: center; white-space: nowrap; overflow: hidden; }
+.tv-linie span { padding: 0 4px; border-radius: 4px; background: var(--blatt); }

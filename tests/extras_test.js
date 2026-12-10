@@ -37,6 +37,14 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const wr = await p.textContent(k('wochenrueckblick'));
     ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich');
     await layout(p, w + ': Erfolge mit Wochenrückblick');
+    // Testverlauf
+    const tpid = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur), j = Date.now();
+      [40, 55, 72, 85].forEach((q, i) => S.prog.verlauf.unshift({ ts: j - (4 - i) * 86400000, datum: new Date(j - (4 - i) * 86400000).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }), p: pr.id, titel: 'Test', modus: 'klausur', r: q, n: 100, g: 0, xp: 10 }));
+      window.__kt.geh('test', { pid: pr.id }); return pr.id; });
+    await p.waitForSelector(k('testverlauf'));
+    const tv = await p.evaluate(() => ({ n: document.querySelectorAll('.tv-saeule').length, text: document.querySelector('[data-k="testverlauf"]').textContent }));
+    ok(tv.n === 4 && /Bestwert 85 %/.test(tv.text) && /▲ 13/.test(tv.text), w + ': Testverlauf mit 4 Säulen, Bestwert und Trend (' + tv.text.slice(0, 60) + ')');
+    await layout(p, w + ': Teststart mit Verlauf');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

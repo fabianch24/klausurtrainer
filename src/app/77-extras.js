@@ -55,3 +55,19 @@ function wochenRueckblick() {
     h("p", { class: "klein leise", style: "margin:0" }, lob),
     h("div", { class: "wr-liste" }, zeile("XP", a.xp, b.xp), zeile("Lerntage", a.tage, b.tage), zeile("Lektionen", a.lekt, b.lekt), zeile("Kartenabrufe", a.karten, b.karten), zeile("Richtige Aufgaben", a.aufgaben, b.aufgaben), zeile("Trefferquote", a.quote, b.quote, " %")));
 }
+
+/* Testverlauf (ab 5.77): die letzten Tests und Probeklausuren dieser Prüfung als Säulen, mit Bestwert und Trend */
+const testErgebnisse = (p) => S.prog.verlauf.filter((v) => v.p === p.id && v.modus === "klausur" && v.n).slice(0, 10).reverse();
+function testVerlauf(p) {
+  const t = testErgebnisse(p); if (!t.length) return null;
+  const werte = t.map((v) => proz(v.r, v.n)), best = Math.max(...werte), letzte = werte[werte.length - 1];
+  const trend = werte.length >= 2 ? letzte - werte[werte.length - 2] : null;
+  return h("section", { class: "blatt stapel testverlauf", "data-k": "testverlauf" },
+    h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Deine Tests"),
+      h("span", { class: "klein leise" }, "Bestwert " + best + " %" + (trend == null ? "" : trend > 0 ? " · ▲ " + trend : trend < 0 ? " · ▼ " + Math.abs(trend) : " · ="))),
+    h("div", { class: "tv-saeulen", style: "--n:" + Math.max(5, t.length), role: "img", "aria-label": "Ergebnisse der letzten Tests: " + werte.join(", ") + " Prozent" },
+      h("div", { class: "tv-linie", style: "bottom:42.5%" }, h("span", null, "50 %")),
+      t.map((v, i) => { const s = h("div", { class: "tv-saeule" + (werte[i] >= 80 ? " gut" : werte[i] < 50 ? " schwach" : "") }, h("span", { class: "tv-wert" }, werte[i]), h("i")); s.lastChild.style.height = Math.max(3, Math.round(werte[i] * 0.85)) + "%"; return s; })),
+    h("div", { class: "tv-achse", style: "--n:" + Math.max(5, t.length), "aria-hidden": "true" }, t.map((v) => h("span", null, v.datum.slice(0, 6)))),
+    h("p", { class: "mini leise", style: "margin:0" }, letzte >= 80 ? "Stark! So kann die Klausur kommen." : letzte >= 50 ? "Solide. Die Baustellen auf der Prüfungsseite zeigen, was noch fehlt." : "Noch wackelig. Erst die Baustellen üben, dann wieder testen."));
+}

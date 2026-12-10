@@ -141,7 +141,7 @@ function viewStart() {
   const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
   const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
   const cta = [];
-  out.push(nameKarte(), sichtHinweis(), neuKarte()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
+  out.push(nameKarte(), sichtHinweis()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
   if (z) {
     const { p, st, next } = z;
     if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));
@@ -161,6 +161,7 @@ function viewStart() {
           h("span", { class: "fett" }, lg.heute + " von " + lg.ziel + " XP heute"),
           h("span", { class: "klein leise" }, [ic("flamme"), " ", mehrzahl(se.serie, "Tag", "Tage") + " Serie", se.joker ? [" · ", ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")] : null]))),
       cta)));
+  out.push(neuKarte()); // ab 5.76: nach dem großen Knopf, damit „Weiterlernen“ oben bleibt
   // Woche
   const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
   out.push(h("section", { class: "blatt flach" }, h("div", { class: "woche", "data-k": "woche" }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => {
@@ -412,7 +413,8 @@ function viewTestStart(p) {
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
         h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."))),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
-    knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n })];
+    knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
+    testVerlauf(p)]; // ab 5.77
 }
 
 /* ---------- Erfolge ---------- */
