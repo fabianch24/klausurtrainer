@@ -300,10 +300,21 @@ function ziehenStart(e, liste, von, verschieben) {
 const umstellen = (a, von, zu) => { if (zu < 0 || zu >= a.length || zu === von) return false; a.splice(zu, 0, a.splice(von, 1)[0]); return true; };
 // ab 3.31 (Fabian: „Notizen je Übung, z. B. Sitzposition, die bei jedem Workout mitkommen, freiwillig“): eine dauerhafte Notiz je Übung (S.db.notizen[uebungsId]),
 // gehört zur Übung und nicht zum Training, erscheint in jedem Training und in der Übungsansicht, leer lassen ist erlaubt
+// ab 3.32 (Fabian: „ein Icon drücken, dann taucht es als Sticky Note auf“): im Training ein Notiz-Symbol neben dem Menü, das eine gelbe Haftnotiz auf- und zuklappt.
+// Hat die Übung schon eine Notiz, ist der Zettel von selbst offen (sie soll ja in jedem Training mitkommen) und das Symbol gelb. Kein Beispiel mehr im Platzhalter.
 const notizVon = (uid) => { const n = (S.db.notizen || {})[uid]; return n && n.text ? n.text : ""; };
-function notizFeld(uid, k) {
-  return h("textarea", { class: "suche post-feld notiz-feld", rows: "2", maxlength: "300", "data-k": k, "aria-label": "Notiz zur Übung", placeholder: "Notiz zur Übung, z. B. Sitzposition (freiwillig)", value: notizVon(uid),
+const notizOffen = (uid) => { const a = (S.notizAuf || {})[uid]; return a == null ? !!notizVon(uid).trim() : a; };
+function notizFeld(uid, k, immer) {
+  const feld = h("textarea", { class: "notiz-feld", rows: "3", maxlength: "300", "data-k": k, "aria-label": "Notiz zur Übung", placeholder: "Notiz zur Übung …", value: notizVon(uid),
     oninput: (e) => { S.db.notizen = S.db.notizen || {}; S.db.notizen[uid] = { id: uid, t: jetzt(), text: e.target.value }; sichern(); } });
+  return h("div", { class: "notiz-zettel", "data-k": k + "-zettel" },
+    immer ? null : h("button", { type: "button", class: "notiz-zu", "data-k": k + "-zu", "aria-label": "Notiz schließen", onclick: () => { S.notizAuf = S.notizAuf || {}; S.notizAuf[uid] = false; render(); } }, ic("x")),
+    feld);
+}
+function notizKnopf(uid, k) {
+  const offen = notizOffen(uid);
+  return h("button", { type: "button", class: "text-knopf klein notiz-knopf" + (notizVon(uid).trim() ? " hat" : "") + (offen ? " an" : ""), "data-k": k, "aria-label": offen ? "Notiz schließen" : "Notiz öffnen", "aria-pressed": offen ? "true" : "false",
+    onclick: () => { S.notizAuf = S.notizAuf || {}; S.notizAuf[uid] = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="' + k.replace("-knopf", "") + '"]'); if (f) f.focus(); }); } }, ic("notiz"));
 }
 function uebungKarte(x, xi) {
   const u = uebung(x.u), pk = planKg(x, S.aktiv.id), emp0 = empfehlung(x, S.aktiv.id), emp = pk != null && !(emp0 && emp0.kg === pk) ? { text: "Laut Plan heute " + kgText(pk) + " kg." } : emp0;
@@ -313,9 +324,10 @@ function uebungKarte(x, xi) {
       if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("zeigen"); void el.offsetWidth; el.classList.add("zeigen"); } } },
       ic("rechts"), "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
     h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
+      notizKnopf(x.u, "notiz-" + xi + "-knopf"),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     variantenAuswahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
-    notizFeld(x.u, "notiz-" + xi),
+    notizOffen(x.u) ? notizFeld(x.u, "notiz-" + xi) : null,
     emp ? h("p", { class: "empfehlung klein", "data-k": "empfehlung-" + xi }, ic("pfeil"), " ", emp.text, emp.quelle ? h("span", { class: "emp-quelle" }, " Studienlage: " + emp.quelle + (emp.quelle2 ? ", " + emp.quelle2 : "") + ".") : null) : null,
     h("div", { class: "saetze", role: "table", "aria-label": "Sätze " + u.name },
       h("div", { class: "satz kopfzeile", role: "row" }, ["Satz", "Zuletzt", standardBereich(x.u).einheit === "min" ? "" : u.geraet === "kg" ? "+kg" : "kg", { wdh: "Wdh", s: "Sek", min: "Min" }[standardBereich(x.u).einheit], ""].map((t) => h("span", { role: "columnheader" }, t))),
@@ -531,7 +543,7 @@ function viewUebung() {
       variantenWahl(u, (id) => zeige("uebung", { id }))),
     bildVon(u.id) ? clipTeil(u) : null,
     anleitungTeil(u.id),
-    h("section", { class: "karte" }, h("h2", null, "Notiz"), notizFeld(u.id, "notiz-uebung"), h("p", { class: "klein leise" }, "Gilt für diese Übung in jedem Training.")),
+    h("section", { class: "stapel" }, h("h2", null, "Notiz"), notizFeld(u.id, "notiz-uebung", true), h("p", { class: "klein leise" }, "Gilt für diese Übung in jedem Training.")),
     h("div", { class: "muskeln", "data-k": "muskeln" }, muskelnVon(u.id).haupt.map((k) => h("span", { class: "muskel-chip haupt" }, MUSKEL_NAME[k])), muskelnVon(u.id).hilf.map((k) => h("span", { class: "muskel-chip" }, MUSKEL_NAME[k] + " hilft mit"))),
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
       h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),
@@ -922,6 +934,7 @@ const ICONS = {
   hantel: "M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10", uhr: "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", liste: "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01",
   punkte: "M5 12h.01M12 12h.01M19 12h.01", griff: "M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01", plus: "M12 5v14M5 12h14", haken: "M5 12.5l4.5 4.5L19 7.5", pokal: "M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6",
   pfeil: "M5 19L19 5M10 5h9v9", leute: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.5a6 6 0 0 1 3 5.5", kurve: "M4 19h16M5 15l4-5 4 3 6-7", buch: "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6", links: "M15 5l-7 7 7 7", rechts: "M9 5l7 7-7 7", hoch: "M6 15l6-6 6 6", senden: "M12 19V5M5.5 11.5L12 5l6.5 6.5", x: "M6 6l12 12M18 6L6 18",
+  notiz: "M5 4h14v10l-6 6H5V4zM13 20v-6h6M8.5 8.5h7M8.5 11.5h4",
   stern: "M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.5z",
 };
 function ic(name) {

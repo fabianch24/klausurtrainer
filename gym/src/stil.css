@@ -477,7 +477,19 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .stark-knopf.an { color: var(--orange, #f26b1d); }
 .stark-knopf:disabled { opacity: .7; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
-.notiz-feld { min-height: 0; font-size: 14px; }
+/* Notiz als Haftnotiz (ab 3.32) */
+.notiz-knopf.hat { color: #e0a800; }
+.notiz-knopf.hat .ic path { fill: rgba(255, 220, 80, .35); }
+.notiz-zettel { position: relative; margin: 6px 4px 2px; padding: 16px 30px 16px 16px; color: #4a3b00; background: linear-gradient(170deg, #fff8b0 0%, #ffec7a 100%); border-radius: 2px 2px 3px 18px;
+  box-shadow: 0 8px 16px -6px rgba(0, 0, 0, .28), 0 1px 2px rgba(0, 0, 0, .12); transform: rotate(-1.2deg); animation: notiz-rein .22s ease-out; }
+.notiz-zettel::before { content: ""; position: absolute; top: -9px; left: 50%; width: 60px; height: 18px; margin-left: -30px; background: rgba(255, 255, 255, .55); box-shadow: 0 1px 2px rgba(0, 0, 0, .12); transform: rotate(2deg); }
+.notiz-zettel .notiz-feld { display: block; width: 100%; min-height: 66px; padding: 0; margin: 0; border: 0; outline: 0; box-shadow: none; resize: none; background: transparent; color: inherit;
+  font: 500 17px/1.45 "Segoe Print", "Bradley Hand", "Marker Felt", "Comic Sans MS", cursive; }
+.notiz-zettel .notiz-feld::placeholder { color: rgba(74, 59, 0, .45); }
+.notiz-zu { position: absolute; top: 6px; right: 6px; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: none; color: rgba(74, 59, 0, .55); }
+.notiz-zu .ic { width: 16px; height: 16px; }
+@keyframes notiz-rein { from { opacity: 0; transform: rotate(-5deg) scale(.92) translateY(-8px); } to { opacity: 1; transform: rotate(-1.2deg); } }
+@media (prefers-reduced-motion: reduce) { .notiz-zettel { animation: none; } }
 /* Essen (ab 3.23) */
 .essen-bild { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; background: var(--blatt-2); }
 .leer-bild { display: grid; place-items: center; }
