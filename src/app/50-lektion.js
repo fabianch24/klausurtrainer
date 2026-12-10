@@ -187,6 +187,7 @@ function beendeLektion(abbruch) {
     if (std >= 22 && !S.profil.abz.nacht) S.profil.abz.nacht = 0;
   }
   const quest = questPruefen(); if (quest) L.xp += XP.quest;
+  if (L.versuche) buche(0, { z: lernSekunden(jetzt() - L.start) }); // Lernzeit (ab 5.81)
   if (L.versuche) {
     S.prog.verlauf.unshift({ ts: jetzt(), datum: datumLang(jetzt()), p: L.pid, titel: L.titel, modus: L.art, r: L.richtig, n: L.versuche, xp: L.xp });
     S.prog.verlauf = S.prog.verlauf.slice(0, 60);
@@ -260,7 +261,7 @@ function klausurAbgeben() {
     mods.add(modulVon(it.id));
   }
   const n = K.items.length, xp = r * XP.klausurJe + XP.klausur;
-  buche(xp, { e: 1, f: r });
+  buche(xp, { e: 1, f: r, z: lernSekunden(t - K.start, 120) });
   if (K.echt) S.profil.rek.klausur = Math.max(S.profil.rek.klausur || 0, proz(r, n));
   const quest = questPruefen();
   S.prog.verlauf.unshift({ ts: t, datum: datumLang(t), p: K.pid, titel: K.titel, modus: "klausur", r, n, g, xp });

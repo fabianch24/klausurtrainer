@@ -7,7 +7,8 @@
          reset: Zeitpunkt des letzten Zurücksetzens. Ältere Einträge (z. B. von einem anderen Gerät) gelten nicht mehr.
      verlauf                 {eintraege: [{ts, datum, p, titel, modus, r, n, g, xp}], vreset: {<prüfung>: Zeit}}
      profil                  {tage: {<JJJJ-MM-TT>: {<gerät>: {x, k, f, p, l, q, e}}}, ziel, zielT, abz: {<stempel>: Zeit}, rek: {klausur: %}}
-         tage: pro Tag und Gerät x XP, k Kartenabrufe, f richtige Aufgaben, p perfekte Lektionen, l Lektionen, q Tagesaufgabe belohnt, e Probeklausuren.
+         tage: pro Tag und Gerät x XP, k Kartenabrufe, f richtige Aufgaben, p perfekte Lektionen, l Lektionen, q Tagesaufgabe belohnt, e Probeklausuren,
+               z Lernzeit in Sekunden (ab 5.81). rek: auch Bestwerte der Blitzrunde je Prüfung („blitz-<prüfung>“, ab 5.81).
          Pro Gerät getrennt, damit zwei Geräte am selben Tag sich nichts überschreiben. Serie, Joker und Level werden daraus berechnet.
    localStorage "kt-prog" und "kt-profil" sind Zwischenspeicher und Ersatz, falls nichts online erreichbar ist.
    IDs von Fragen und Karten nie umbenennen oder neu vergeben, sonst geht ihr Stand verloren. */

@@ -16,7 +16,8 @@ function blitzPool(p) {
   }
   return shuffle(gelernt.length >= 15 ? gelernt : alle);
 }
-const blitzRekorde = () => ls.get("kt-blitz", {}) || {};
+// Bestwerte: im Browser und in profil.rek („blitz-<prüfung>“, wird mit dem Maximum über alle Geräte abgeglichen)
+const blitzRekorde = () => { const r = { ...(ls.get("kt-blitz", {}) || {}) }; for (const [k, v] of Object.entries(S.profil.rek || {})) if (k.startsWith("blitz-")) r[k.slice(6)] = Math.max(r[k.slice(6)] || 0, v || 0); return r; };
 function blitzStart(p) {
   const pool = blitzPool(p); if (!pool.length) return;
   S.blitz = { pid: p.id, pool, idx: 0, punkte: 0, richtig: 0, falsch: 0, folge: 0, ende: jetzt() + BLITZ_S * 1000, fehler: [], vorbei: false, fb: null, rekordAlt: blitzRekorde()[p.id] || 0 };
@@ -53,9 +54,10 @@ function blitzEnde() {
   B.vorbei = true;
   const rek = blitzRekorde();
   B.rekord = B.punkte > (rek[B.pid] || 0);
-  if (B.rekord) { rek[B.pid] = B.punkte; ls.set("kt-blitz", rek); }
+  if (B.rekord) { rek[B.pid] = B.punkte; ls.set("kt-blitz", rek); S.profil.rek["blitz-" + B.pid] = B.punkte; }
   B.xp = Math.min(BLITZ_XP_MAX, B.richtig);
-  if (B.xp) { buche(B.xp); questPruefen(); B.stempel = sammleStempel(); speichern([], false, true); }
+  buche(0, { z: BLITZ_S });
+  buche(B.xp); questPruefen(); B.stempel = sammleStempel(); speichern([], false, true);
   ton(B.rekord && B.punkte > 0 ? "level" : "fertig"); if (B.rekord && B.punkte >= 10) konfetti();
   render();
 }

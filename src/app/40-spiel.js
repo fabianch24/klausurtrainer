@@ -7,6 +7,8 @@ const XP = { karte: 2, frage: 3, aussage: 2, wdh: 1, geraten: 1, paar: 1, lektio
 const tagEintrag = (d) => { const t = S.profil.tage[d] || (S.profil.tage[d] = {}); return t[GID] || (t[GID] = { x: 0 }); };
 const tagSumme = (d, feld = "x") => Object.values(S.profil.tage[d] || {}).reduce((a, e) => a + (e[feld] || 0), 0);
 const summeAlle = (feld = "x") => Object.keys(S.profil.tage).reduce((a, d) => a + tagSumme(d, feld), 0);
+// Lernzeit in Sekunden für profil.tage (Feld z, ab 5.81). Gedeckelt, damit eine offen gelassene Lektion nicht stundenlang zählt.
+const lernSekunden = (ms, maxMin = 45) => Math.max(0, Math.min(maxMin * 60, Math.round((ms || 0) / 1000)));
 function buche(xp, mehr) {
   const vorher = levelVon(summeAlle()).level;
   if (S.profil.lvG == null) S.profil.lvG = vorher; // ältere Stände: ab jetzt mitzählen, nichts nachfeiern
@@ -92,7 +94,7 @@ const STEMPEL = [
   { id: "frueh", name: "Frühschicht", text: "Vor 8 Uhr gelernt", icon: "sonne", farbe: "orange", wert: () => (S.profil.abz.frueh ? 1 : 0), ziel: 1 },
   { id: "nacht", name: "Nachtschicht", text: "Nach 22 Uhr gelernt", icon: "mond", farbe: "", wert: () => (S.profil.abz.nacht ? 1 : 0), ziel: 1 },
   // ab 5.80: Spiele (Bestwerte liegen im Browser, der Stempel selbst geht mit aufs Konto)
-  { id: "blitz20", name: "Blitzmerker", text: "20 Punkte in einer Blitzrunde", icon: "blitz", farbe: "orange", wert: () => Math.max(0, ...Object.values(ls.get("kt-blitz", {}) || {})), ziel: 20 },
+  { id: "blitz20", name: "Blitzmerker", text: "20 Punkte in einer Blitzrunde", icon: "blitz", farbe: "orange", wert: () => Math.max(0, ...Object.values(blitzRekorde())), ziel: 20 },
   { id: "sprint45", name: "Sprinter", text: "Begriffe-Sprint unter 45 Sekunden", icon: "uhr", farbe: "gruen", wert: () => (Object.values(ls.get("kt-sprint", {}) || {}).some((ms) => ms > 0 && ms < 45000) ? 1 : 0), ziel: 1 },
 ];
 // Vergibt neu verdiente Stempel. still = ohne Feier (z. B. nach dem Abgleich mit einem anderen Gerät).

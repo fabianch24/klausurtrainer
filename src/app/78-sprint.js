@@ -56,7 +56,7 @@ function sprintEnde() {
   T.rekord = !rek[T.pid] || T.zeit < rek[T.pid];
   if (T.rekord) { rek[T.pid] = T.zeit; ls.set("kt-sprint", rek); }
   T.xp = 5 * T.runden.length;
-  buche(T.xp); questPruefen(); T.stempel = sammleStempel(); speichern([], false, true);
+  buche(T.xp, { z: lernSekunden(T.ende - T.start, 10) }); questPruefen(); T.stempel = sammleStempel(); speichern([], false, true);
   ton(T.rekord ? "level" : "fertig"); if (T.rekord && T.rekordAlt) konfetti();
   render();
 }

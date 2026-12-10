@@ -39,7 +39,7 @@ function wochenWerte(montag) {
   const summe = (feld) => tage.reduce((a, d) => a + (d <= heute ? tagSumme(d, feld) : 0), 0);
   const von = keyZuMs(montag) - 12 * 3600000, bis = von + 7 * TAG;
   const vl = S.prog.verlauf.filter((v) => v.ts >= von && v.ts < bis), r = vl.reduce((a, v) => a + (v.r || 0), 0), n = vl.reduce((a, v) => a + (v.n || 0), 0);
-  return { xp: summe("x"), tage: tage.filter((d) => d <= heute && tagSumme(d) >= SERIE_MIN).length, lekt: summe("l"), karten: summe("k"), aufgaben: summe("f"), quote: n ? Math.round((100 * r) / n) : null };
+  return { xp: summe("x"), zeit: Math.round(summe("z") / 60), tage: tage.filter((d) => d <= heute && tagSumme(d) >= SERIE_MIN).length, lekt: summe("l"), karten: summe("k"), aufgaben: summe("f"), quote: n ? Math.round((100 * r) / n) : null };
 }
 function wochenRueckblick() {
   const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
@@ -54,7 +54,7 @@ function wochenRueckblick() {
   return h("section", { class: "blatt stapel wochen-rueckblick", "data-k": "wochenrueckblick" },
     h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Diese Woche"), h("span", { class: "klein leise" }, "im Vergleich zur letzten")),
     h("p", { class: "klein leise", style: "margin:0" }, lob),
-    h("div", { class: "wr-liste" }, zeile("XP", a.xp, b.xp), zeile("Lerntage", a.tage, b.tage), zeile("Lektionen", a.lekt, b.lekt), zeile("Kartenabrufe", a.karten, b.karten), zeile("Richtige Aufgaben", a.aufgaben, b.aufgaben), zeile("Trefferquote", a.quote, b.quote, " %")));
+    h("div", { class: "wr-liste" }, zeile("XP", a.xp, b.xp), a.zeit || b.zeit ? zeile("Lernzeit", a.zeit, b.zeit, " min") : null, zeile("Lerntage", a.tage, b.tage), zeile("Lektionen", a.lekt, b.lekt), zeile("Kartenabrufe", a.karten, b.karten), zeile("Richtige Aufgaben", a.aufgaben, b.aufgaben), zeile("Trefferquote", a.quote, b.quote, " %")));
 }
 
 /* Testverlauf (ab 5.77): die letzten Tests und Probeklausuren dieser Prüfung als Säulen, mit Bestwert und Trend */
