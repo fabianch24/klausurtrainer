@@ -323,8 +323,7 @@ function uebungKarte(x, xi) {
       const a = S.aktiv.uebungen, j = a.findIndex((y, k) => k > xi && y.ss === x.ss), p = j >= 0 ? j : a.findIndex((y, k) => k !== xi && y.ss === x.ss), el = document.querySelector('[data-k="ue-' + p + '"]');
       if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("zeigen"); void el.offsetWidth; el.classList.add("zeigen"); } } },
       ic("rechts"), "Supersatz mit " + S.aktiv.uebungen.filter((y) => y !== x && y.ss === x.ss).map((y) => uebung(y.u).name).join(", ")) : null,
-    h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x))),
-      notizKnopf(x.u, "notiz-" + xi + "-knopf"),
+    h("div", { class: "zeile" }, griff("training", xi, (von, zu) => { if (umstellen(S.aktiv.uebungen, von, zu)) { sichern(); render(); } }, u.name), daumen(x.u), h("div", { class: "dehn stapel eng" }, h("h3", null, h("button", { type: "button", class: "link", onclick: () => zeige("uebung", { id: x.u }) }, u.name)), h("div", { class: "notiz-zeile" }, h("span", { class: "klein ziel-text", "data-k": "ziel-" + xi }, zielText(x)), notizKnopf(x.u, "notiz-" + xi + "-knopf"))),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "ue-menue-" + xi, "aria-label": "Mehr zu " + u.name, onclick: () => { S.dialog = { art: "uemenue", xi }; render(); } }, ic("punkte"))),
     variantenAuswahl(u, (id) => { tauschen(xi, id); sichern(); render(); }, "varianten-" + xi),
     notizOffen(x.u) ? notizFeld(x.u, "notiz-" + xi) : null,

@@ -478,7 +478,11 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .stark-knopf:disabled { opacity: .7; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
 /* Notiz als Haftnotiz (ab 3.32) */
-.notiz-knopf.hat { color: #e0a800; }
+.notiz-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; min-width: 0; }
+.text-knopf.notiz-knopf { min-height: 28px; padding: 2px 6px; margin: -2px 0; color: var(--leise); }
+.notiz-knopf .ic { width: 18px; height: 18px; }
+.notiz-knopf.an { color: var(--blau); }
+.text-knopf.notiz-knopf.hat { color: #e0a800; }
 .notiz-knopf.hat .ic path { fill: rgba(255, 220, 80, .35); }
 .notiz-zettel { position: relative; margin: 6px 4px 2px; padding: 16px 30px 16px 16px; color: #4a3b00; background: linear-gradient(170deg, #fff8b0 0%, #ffec7a 100%); border-radius: 2px 2px 3px 18px;
   box-shadow: 0 8px 16px -6px rgba(0, 0, 0, .28), 0 1px 2px rgba(0, 0, 0, .12); transform: rotate(-1.2deg); animation: notiz-rein .22s ease-out; }
