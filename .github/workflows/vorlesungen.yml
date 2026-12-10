@@ -99,7 +99,7 @@ jobs:
         continue-on-error: true
         env:
           EINFACH_MAX: "10"
-          EINFACH_MINUTEN: "18"
+          EINFACH_MINUTEN: "12"
         run: python3 src/bauen.py alles > /dev/null && node werkzeug/vorlesung/einfach.mjs
       # Ab 5.72: Semesterüberblick je Fach (ein zusammenhängender Überblick statt Vorlesung für Vorlesung, mit Prüfung gegen die Überblicke)
       - name: Semesterüberblick (ab 5.72)
@@ -108,7 +108,7 @@ jobs:
         continue-on-error: true
         env:
           SEMESTER_MAX: "5"
-          SEMESTER_MINUTEN: "15"
+          SEMESTER_MINUTEN: "10"
         run: python3 src/bauen.py alles > /dev/null && node werkzeug/vorlesung/semester.mjs
       - name: KI lernt aus Fehlern (ab 5.59)
         id: lernen
