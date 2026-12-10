@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T14:16:36.089Z",
+ "stand": "2026-12-10T18:29:40.006Z",
  "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
@@ -327,6 +327,33 @@
    }
   },
   {
+   "pmid": "26302881",
+   "doi": "10.1111/sms.12536",
+   "titel": "Effects of resistance training with moderate vs heavy loads on muscle mass and strength in the elderly: A meta-analysis.",
+   "autoren": "Csapo R, Alegre LM",
+   "jahr": 2016,
+   "journal": "Scand J Med Sci Sports",
+   "art": "Metaanalyse",
+   "thema": "last",
+   "kern": false,
+   "kurz": "Bei älteren Menschen bringt Krafttraining mit schweren Gewichten etwas mehr Kraft als mit mittleren Gewichten.",
+   "ergebnis": "Die Metaanalyse wertete 15 Studien mit 448 älteren Teilnehmenden im Alter von durchschnittlich 67,8 Jahren aus. Verglichen wurden schwere Gewichte (etwa 80 Prozent der Maximalkraft) mit leichten bis mittleren Gewichten (etwa 45 Prozent der Maximalkraft). Schweres Training führte zu etwas mehr Kraftgewinn und geringfügig mehr Muskelwachstum. Solange genug Wiederholungen gemacht werden, reichen auch leichtere Gewichte für deutliche Kraftgewinne aus.",
+   "praxis": "Du kannst auch mit leichteren Gewichten effektiv trainieren und Kraft aufbauen, solange du genügend Wiederholungen machst.",
+   "grenzen": "",
+   "studien": 15,
+   "teilnehmer": 448,
+   "aufgenommen": "2026-12-10",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "In older adults, heavy weight training gives a little more strength than moderate weight training.",
+    "ergebnis": "The meta-analysis evaluated 15 studies with 448 older participants with an average age of 67.8 years. Heavy weights (about 80% of one-rep max) were compared with light to moderate weights (about 45% of one-rep max). Heavy training produced a slightly larger strength gain and a marginally greater muscle growth. As long as enough repetitions are performed, lighter weights are also sufficient for noticeable strength gains.",
+    "praxis": "You can also train effectively with lighter weights and build strength, as long as you do enough repetitions.",
+    "grenzen": ""
+   }
+  },
+  {
    "pmid": "20385254",
    "doi": "10.1016/j.arr.2010.03.004",
    "titel": "Resistance exercise for muscular strength in older adults: a meta-analysis.",
@@ -432,6 +459,33 @@
     "ergebnis": "Fifteen studies with young adults compared training to failure with non-failure training. Overall, there was no clear difference in strength gains or muscle growth. In studies that did not equate training volume, non-failure training was slightly better for strength. For already trained individuals, there was a small advantage for muscle growth from training to failure.",
     "praxis": "So you don't always have to train to muscle failure to get stronger or build muscle. If you keep the training volume the same, you can do non-failure training just as well.",
     "grenzen": "The results are based only on young adults; older or very well-trained individuals were barely studied."
+   }
+  },
+  {
+   "pmid": "42410632",
+   "doi": "10.1186/s13102-026-01861-z",
+   "titel": "Effects of resistance training performed to repetition non-failure on exercise performance in healthy adults: a systematic review and meta-analysis.",
+   "autoren": "Wu S, Xie L, Zhao Z u. a.",
+   "jahr": 2026,
+   "journal": "BMC Sports Sci Med Rehabil",
+   "art": "Metaanalyse",
+   "thema": "versagen",
+   "kern": false,
+   "kurz": "Training ohne Muskelversagen ist genauso gut für Muskelwachstum und bietet bei dynamischer Kraft sogar einen kleinen Vorteil.",
+   "ergebnis": "Die Studie verglich Training bis zum Muskelversagen mit Training ohne Muskelversagen. Es wurden 20 Studien mit insgesamt 556 Teilnehmenden ausgewertet. Training ohne Muskelversagen führte zu etwas mehr dynamischer Muskelkraft. Beim Muskelwachstum, der Ausdauer und der Schnellkraft gab es keinen klaren Unterschied zwischen beiden Methoden.",
+   "praxis": "Du musst in deinen Sätzen nicht bis zum Muskelversagen gehen, um Muskeln aufzubauen. Für deine Muskelkraft ist es sogar etwas besser, kurz vor dem Versagen aufzuhören.",
+   "grenzen": "Zukünftige Forschung muss die langfristigen Anpassungen bei unterschiedlichen Personen und Trainingsständen noch genauer untersuchen.",
+   "studien": 20,
+   "teilnehmer": 556,
+   "aufgenommen": "2026-12-10",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "cloudflare/gpt-oss-120b",
+   "fassung": 2,
+   "en": {
+    "kurz": "Training without muscle failure is just as good for muscle growth and even gives a small edge for dynamic strength.",
+    "ergebnis": "The study compared training to muscle failure with training without muscle failure. It reviewed 20 studies with a total of 556 participants. Training without muscle failure resulted in slightly higher dynamic muscle strength. There was no clear difference between the two methods for muscle growth, endurance, or explosive strength.",
+    "praxis": "You don’t have to train to muscle failure in your sets to build muscle. For your strength, it’s even a bit better to stop just short of failure.",
+    "grenzen": "Future research needs to examine long-term adaptations in different people and training levels more closely."
    }
   },
   {
@@ -622,6 +676,27 @@
     "praxis": "You can choose the type of training that you enjoy the most and is most practical for you, as long as the intensity and volume are right. If you want to maximize strength in older age, machines are the most effective according to the study.",
     "grenzen": ""
    }
+  },
+  {
+   "pmid": "28032811",
+   "doi": "10.1123/jpah.2016-0415",
+   "titel": "Effects of Elastic Resistance Exercise on Muscle Strength and Functional Performance in Healthy Adults: A Systematic Review and Meta-Analysis.",
+   "autoren": "de Oliveira PA, Blasczyk JC, Souza Junior G u. a.",
+   "jahr": 2017,
+   "journal": "J Phys Act Health",
+   "art": "Systematisches Review",
+   "thema": "uebungen",
+   "kern": false,
+   "kurz": "Elastische Widerstandsübungen steigern Kraft und Funktion, sind aber nicht besser als andere Trainingsformen.",
+   "ergebnis": "Untersucht wurden elastische Widerstandsübungen bei gesunden Erwachsenen. Sie wurden mit passiven (keine Übung) und mit aktiven Trainingsformen verglichen. Fünf kontrollierte Studien wurden einbezogen. Im Vergleich zu keiner Übung verbesserten sich Kraft und funktionelle Leistung, gegenüber anderen Trainingsformen war die funktionelle Verbesserung geringer, die Kraft war ähnlich.",
+   "praxis": "Du kannst elastische Bänder nutzen, um Kraft und Alltagsfunktion zu verbessern, aber sie bringen keinen zusätzlichen Vorteil gegenüber klassischem Krafttraining.",
+   "grenzen": "",
+   "studien": 5,
+   "teilnehmer": null,
+   "aufgenommen": "2026-12-10",
+   "ki": "cloudflare/gpt-oss-120b",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2
   },
   {
    "pmid": "37414459",
@@ -1403,6 +1478,10 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Teilnehmerzahl 0 ist im Abstract nicht angegeben und ist somit ein falscher Wert; Formulierung 'deutlichen Einbußen' übertreibt die im Abstract beschriebenen moderaten Rückgänge"
   },
+  "35564788": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Angabe \"teilnehmer\": 0 – eine Teilnehmerzahl wird im Abstract nicht genannt und die 0 ist offensichtlich falsch.; Die Aussage, dass die körperliche Leistungsfähigkeit mittelstark verbessert wurde, widerspricht dem Abstract, das sowohl einen positiven (SMD = 0.55) als auch einen negativen (SMD = …"
+  },
   "35689750": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Angabe der Teilnehmerzahl (0) ist nicht im Abstract enthalten bzw. falsch"
@@ -1418,6 +1497,10 @@
   "38090747": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Ergebnis: Formulierung, dass ein höheres wöchentliches Volumen positiv mit dem Kraftgewinn zusammenhing, übertreibt die im Abstract angegebene nur annähernde Signifikanz (p = 0.053).; Praxis: Hinweis auf mehr Trainingseinheiten pro Woche geht über die im Abstract genannte Gesamtanzahl der …"
+  },
+  "39235953": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe (Effektstärke) bzw. falsche Interpretation der SMD („0,6-mal höher“ statt standardisierter Mittelwertunterschied)"
   },
   "39519498": {
    "versuche": 1,
@@ -1451,6 +1534,18 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Teilnehmerzahl wird mit 0 angegeben, obwohl im Abstract keine Gesamtzahl genannt wird und diese Angabe offensichtlich falsch ist.; Die Behauptung, dass „genaue Messungen zum Energieverbrauch fehlten“, stammt nicht aus dem Abstract; dort wird nur von fehlender strenger Kontrolle der Energieaufnahme …"
   },
+  "41857158": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Der Praxis-Abschnitt gibt eine Handlungsempfehlung („könnte ... einen mittleren Reiz … bieten“), die im Abstract nicht vorkommt."
+  },
+  "42228847": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Verwendung von Statistikbegriffen (SMD) in der Zusammenfassung; Verwendung von englischen Fachwörtern (Squat-Jump) in der Zusammenfassung"
+  },
+  "42660338": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter verwendet: 'Standardabweichungen'; Ein Tipp, der nicht aus dem Abstract folgt oder über ihn hinausgeht bzw. ungenau ist ('für Schnellkraft eher zweimal pro Woche' statt 'low-frequency training (≤2 sessions per week)')"
+  },
   "42924672": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Zusammenfassung nennt „gesunde Menschen“, obwohl im Abstract die Population nicht als gesund beschrieben wird.; Praxis-Abschnitt impliziert eine sichere kausale Wirkung des Trainings auf Kraft und Sehne, während der Abstract nur vorsichtige, nicht-kausale Schlussfolgerungen zulässt."
@@ -1470,7 +1565,9 @@
  },
  "abgelehnt": {
   "20974785": "Patienten, Kinder oder Tiere",
+  "25691582": "Patienten, Kinder oder Tiere",
   "28040292": "Patienten, Kinder oder Tiere",
+  "28366821": "Patienten, Kinder oder Tiere",
   "30192317": "Patienten, Kinder oder Tiere",
   "31233069": "Patienten, Kinder oder Tiere",
   "31505890": "Patienten, Kinder oder Tiere",
@@ -1481,12 +1578,14 @@
   "32943392": "kein Abstract",
   "33592324": "Patienten, Kinder oder Tiere",
   "33715964": "Patienten, Kinder oder Tiere",
+  "34174085": "KI: Untersucht wird nur Personen mit chronischen Krankheiten, nicht gesunde Erwachsene.",
   "34407619": "Patienten, Kinder oder Tiere",
   "34911483": "Patienten, Kinder oder Tiere",
   "34993651": "Patienten, Kinder oder Tiere",
   "35248264": "Patienten, Kinder oder Tiere",
   "35273011": "Patienten, Kinder oder Tiere",
   "35411694": "Patienten, Kinder oder Tiere",
+  "35577407": "Patienten, Kinder oder Tiere",
   "35619569": "Patienten, Kinder oder Tiere",
   "35687555": "Patienten, Kinder oder Tiere",
   "35754291": "Patienten, Kinder oder Tiere",
@@ -1498,6 +1597,7 @@
   "37400288": "Patienten, Kinder oder Tiere",
   "37571361": "Patienten, Kinder oder Tiere",
   "37788151": "Patienten, Kinder oder Tiere",
+  "37880727": "KI: Die Studie untersucht Patientinnen und Patienten mit Muskel-Skelett-Erkrankungen statt gesunder Erwachsener.",
   "38332806": "Patienten, Kinder oder Tiere",
   "38612975": "Patienten, Kinder oder Tiere",
   "39368450": "Patienten, Kinder oder Tiere",
@@ -1514,7 +1614,9 @@
   "41205420": "Patienten, Kinder oder Tiere",
   "41365305": "Patienten, Kinder oder Tiere",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
+  "42045298": "KI: Studie untersucht ältere Menschen mit kognitiver Beeinträchtigung, nicht gesunde Erwachsene.",
   "42155970": "Patienten, Kinder oder Tiere",
+  "42698552": "Patienten, Kinder oder Tiere",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
   "42947012": "Patienten, Kinder oder Tiere",
@@ -1528,7 +1630,7 @@
   "43128551": "KI: Die Studie untersucht das Ertragen von hohen Fliehkräften bei Kampfpiloten und keine typischen Ziele des Krafttrainings wie Muskelaufbau oder Kraftgewinn."
  },
  "rueckschau": {
-  "tag": "2026-12-09",
-  "start": 360
+  "tag": "2026-12-10",
+  "start": 440
  }
 }
