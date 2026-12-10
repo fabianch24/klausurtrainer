@@ -729,6 +729,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const niv = await p.textContent(k('niveau-bankdruecken'));
     await p.click(k('niveau-w')); const nivW = await p.textContent(k('niveau-bankdruecken'));
     ok(/1,11 × Körpergewicht/.test(niv) && /Fortgeschritten/.test(niv) && /Stark/.test(nivW) && (await layout(p)).length === 0, breite + ' px: Kraftniveau (70×8 bei 80 kg = 1,11×, Männer Fortgeschritten, Frauen Stark) ' + JSON.stringify([niv, nivW, await layout(p)]));
+    await p.click(k('masse-auf')); await p.fill(k('masse-taille'), '84,5'); await p.fill(k('masse-arm'), '36'); await p.click(k('masse-speichern'));
+    await p.waitForSelector(k('mass-taille'));
+    const masse = await p.evaluate(() => Object.values(window.__kb.S.db.koerper).find((e) => e.masse));
+    ok(masse && masse.masse.taille === 84.5 && masse.masse.arm === 36 && /84,5/.test(await p.textContent(k('mass-taille'))) && /Geglättet 80/.test(await p.textContent(k('gewicht-trend'))) && (await layout(p)).length === 0, breite + ' px: Körpermaße gespeichert und angezeigt, Gewicht unverändert ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.scrollTo(0, 0));
     await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
     ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));

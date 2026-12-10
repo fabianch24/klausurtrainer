@@ -479,7 +479,7 @@ h2.abschnitt { font-size: 15px; color: var(--leise); margin: 6px 2px -4px; }
 .post-feld { width: 100%; min-height: 84px; resize: vertical; font: inherit; line-height: 1.4; }
 /* Notiz als Haftnotiz (ab 3.32) */
 .notiz-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; min-width: 0; }
-.text-knopf.notiz-knopf { min-height: 28px; padding: 2px 6px; margin: -2px 0; color: var(--leise); }
+.text-knopf.notiz-knopf { min-height: 28px; padding: 2px 6px; margin: -2px 0 -2px -6px; gap: 4px; font-size: 13px; color: var(--leise); }
 .notiz-knopf .ic { width: 18px; height: 18px; }
 .notiz-knopf.an { color: var(--blau); }
 .text-knopf.notiz-knopf.hat { color: #e0a800; }
@@ -1019,3 +1019,11 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .niveau-stufe.s3 { background: color-mix(in srgb, var(--blau) 16%, var(--blatt)); color: var(--blau); }
 .niveau-stufe.s4 { background: color-mix(in srgb, #059669 18%, var(--blatt)); color: #059669; }
 .niveau-stufe.s5 { background: color-mix(in srgb, #d97706 20%, var(--blatt)); color: #b45309; }
+/* ab 3.38: Körpermaße */
+.masse-raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 10px; }
+.masse-wert { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.masse-wert strong { font-size: 20px; }
+.masse-wert small { font-size: 12px; color: var(--leise); font-weight: 600; }
+.masse-feld { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.masse-feld .zahl-eingabe { width: 100%; }
+.masse-wert .plus, .masse-wert .minus { color: var(--tinte-2); font-weight: 600; }

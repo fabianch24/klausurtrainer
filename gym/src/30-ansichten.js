@@ -315,7 +315,7 @@ function notizFeld(uid, k, immer) {
 function notizKnopf(uid, k) {
   const offen = notizOffen(uid);
   return h("button", { type: "button", class: "text-knopf klein notiz-knopf" + (notizVon(uid).trim() ? " hat" : "") + (offen ? " an" : ""), "data-k": k, "aria-label": offen ? "Notiz schließen" : "Notiz öffnen", "aria-pressed": offen ? "true" : "false",
-    onclick: () => { S.notizAuf = S.notizAuf || {}; S.notizAuf[uid] = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="' + k.replace("-knopf", "") + '"]'); if (f) f.focus(); }); } }, ic("notiz"));
+    onclick: () => { S.notizAuf = S.notizAuf || {}; S.notizAuf[uid] = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="' + k.replace("-knopf", "") + '"]'); if (f) f.focus(); }); } }, ic("notiz"), h("span", null, "Notiz"));
 }
 function uebungKarte(x, xi) {
   const u = uebung(x.u), pk = planKg(x, S.aktiv.id), emp0 = empfehlung(x, S.aktiv.id), emp = pk != null && !(emp0 && emp0.kg === pk) ? { text: "Laut Plan heute " + kgText(pk) + " kg." } : emp0;

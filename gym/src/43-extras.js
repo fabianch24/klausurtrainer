@@ -182,3 +182,32 @@ function kraftNiveauTeil() {
             h("span", { class: "klein leise" }, kgText(Math.round(f * 100) / 100) + " × Körpergewicht" + (i < 5 ? " · " + namen[Math.min(i, 4)] + " ab " + kgText(Math.ceil((naechste * koerper) / 2.5) * 2.5) + " kg" : " · Spitzenklasse")));
         })]);
 }
+
+// Körpermaße (ab 3.38, stand in „Ideen für später“): Umfänge in cm unter Fortschritt, neben dem Körpergewicht. Gespeichert in S.db.koerper
+// als eigener Eintrag je Tag („mass-JJJJ-MM-TT“ mit masse: {…}), also mit demselben Abgleich wie das Gewicht. gewichte() übersieht sie (kein kg).
+function masseFelder() { return [["brust", "Brust"], ["taille", "Taille"], ["huefte", "Hüfte"], ["arm", "Oberarm"], ["bein", "Oberschenkel"], ["wade", "Wade"]]; }
+function masseListe() { return lebend(S.db.koerper || {}).filter((e) => e.masse).sort((a, b) => a.datum - b.datum); }
+function masseSpeichern(werte) {
+  const masse = {}; for (const [k] of masseFelder()) { const z = zahl(werte[k]); if (z >= 10 && z <= 250) masse[k] = Math.round(z * 10) / 10; }
+  if (!Object.keys(masse).length) { S.hinweis = "Trag mindestens ein Maß zwischen 10 und 250 cm ein."; return render(); }
+  const d = new Date(); d.setHours(12, 0, 0, 0); const id = "mass-" + tagSchluessel(d), alt = S.db.koerper[id];
+  S.db.koerper[id] = { id, t: jetzt(), datum: d.getTime(), masse: { ...((alt && !alt.weg && alt.masse) || {}), ...masse } };
+  S.masseAuf = false; sichern(); S.hinweis = "Maße für heute gespeichert."; render();
+}
+function masseTeil() {
+  const liste = masseListe(), werte = {}, letzt = {}, erst = {};
+  for (const e of liste) for (const [k, v] of Object.entries(e.masse)) { if (!(k in erst)) erst[k] = { v, datum: e.datum }; letzt[k] = { v, datum: e.datum }; }
+  const zeilen = masseFelder().filter(([k]) => letzt[k]);
+  return h("section", { class: "karte stapel", "data-k": "masse" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Körpermaße"),
+      S.masseAuf ? null : h("button", { type: "button", class: "text-knopf", "data-k": "masse-auf", onclick: () => { S.masseAuf = true; render(); } }, ic("plus"), "Messen")),
+    !zeilen.length && !S.masseAuf ? h("p", { class: "klein leise" }, "Miss alle paar Wochen deine Umfänge. Gerade beim Muskelaufbau zeigt das Maßband oft mehr als die Waage.") : null,
+    zeilen.length ? h("div", { class: "masse-raster" }, zeilen.map(([k, t]) => { const d = Math.round((letzt[k].v - erst[k].v) * 10) / 10;
+      return h("div", { class: "masse-wert", "data-k": "mass-" + k }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl" }, kgText(letzt[k].v), h("small", null, " cm")),
+        h("span", { class: "klein " + (d > 0 ? "plus" : d < 0 ? "minus" : "leise") }, erst[k].datum === letzt[k].datum ? "erste Messung" : (d > 0 ? "+" : d < 0 ? "−" : "±") + kgText(Math.abs(d)) + " cm")); })) : null,
+    liste.length > 1 ? h("p", { class: "klein leise" }, "Veränderung seit der ersten Messung am " + datumText(liste[0].datum) + ", zuletzt gemessen am " + datumText(liste[liste.length - 1].datum) + ".") : null,
+    S.masseAuf ? h("div", { class: "stapel", "data-k": "masse-form" },
+      h("div", { class: "masse-raster" }, masseFelder().map(([k, t]) => h("label", { class: "masse-feld" }, h("span", { class: "klein leise" }, t),
+        h("input", { class: "zahl-eingabe", inputmode: "decimal", "data-k": "masse-" + k, placeholder: letzt[k] ? kgText(letzt[k].v) : "cm", "aria-label": t + " in cm", oninput: (e) => { werte[k] = e.target.value; } })))),
+      h("p", { class: "klein leise" }, "Am besten morgens, entspannt und immer an derselben Stelle messen. Taille auf Höhe des Bauchnabels, Oberarm und Oberschenkel an der dicksten Stelle."),
+      h("div", { class: "zeile" }, knopf("Speichern", () => masseSpeichern(werte), "masse-speichern", "haupt dehn"), knopf("Abbrechen", () => { S.masseAuf = false; render(); }, "masse-zu", "zweit"))) : null);
+}
