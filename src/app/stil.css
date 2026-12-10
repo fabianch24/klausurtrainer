@@ -441,6 +441,15 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 /* ---------- Recap und Grafiken ---------- */
 .md { display: flex; flex-direction: column; gap: 10px; font-size: 1rem; line-height: 1.55; }
 .md h2 { margin-top: 8px; color: var(--fach); font-size: 1.05rem; }
+/* Lernzettel (5.68) */
+.lz-titel { font-size: 1.25rem; margin: 2px 0 6px; }
+.lz-kopf, .lz-verz, .lz-vl, .lz-luecken { display: flex; flex-direction: column; gap: 10px; }
+.lz-liste { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.lz-begriffe summary { cursor: pointer; font-weight: 700; color: var(--fach); }
+.lz-begriffe dl { margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.lz-begriff dt { font-weight: 700; }
+.lz-begriff dd { margin: 0; }
+@media print { #himmel, #kopf, #tabs, #lage, .zurueck, .lz-kopf button, .lz-verz { display: none !important; } .lz-vl { break-inside: avoid-page; } }
 .md ul, .md ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .md li { min-width: 0; }
 .md li > ul, .md li > ol { margin-top: 6px; }
