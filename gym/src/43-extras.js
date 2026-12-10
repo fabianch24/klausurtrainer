@@ -4,15 +4,21 @@ Wichtig: Diese Datei läuft nach 40-start.js, das schon zeichnet. Deshalb oben k
 
 // Kraftrechner (wie die Prozenttabelle in Strong, aber mit machbaren Gewichten): aus dem geschätzten Maximum (Epley) rückwärts das Gewicht,
 // das für eine Wiederholungszahl ungefähr bis zum Versagen geht. Gerundet auf das nächste machbare Gewicht (Scheiben, Kurzhantelschritt).
+function bestwerteJeWdh(uid) { // schwerstes Gewicht, das schon mit mindestens w Wiederholungen geschafft wurde
+  const saetze = []; for (const tr of trainingsNeu()) for (const x of tr.uebungen) if (x.u === uid) for (const s of x.saetze) if (zaehlt(s)) saetze.push(s);
+  return (w) => saetze.filter((s) => s.wdh >= w).reduce((m, s) => Math.max(m, s.kg), 0);
+}
 function kraftRechner(u, r) {
   if (!(r.e1rm > 0) || standardBereich(u.id).einheit !== "wdh" || u.geraet === "kg") return null;
-  const zeilen = [1, 3, 5, 8, 10, 12, 15].map((w) => { const roh = w <= 1 ? r.e1rm : r.e1rm / (1 + w / 30), kg = Math.max(stangeVon(u.geraet), naechstesGewicht(roh, u.geraet, 0)); return { w, kg, p: Math.round((roh / r.e1rm) * 100) }; });
+  const best = bestwerteJeWdh(u.id);
+  const zeilen = [1, 3, 5, 8, 10, 12, 15].map((w) => { const roh = w <= 1 ? r.e1rm : r.e1rm / (1 + w / 30), kg = Math.max(stangeVon(u.geraet), naechstesGewicht(roh, u.geraet, 0)); return { w, kg, p: Math.round((roh / r.e1rm) * 100), bisher: best(w) }; });
   return h("section", { class: "karte", "data-k": "kraftrechner" }, h("h2", null, "Kraftrechner"),
-    h("p", { class: "klein leise" }, "So viel schaffst du ungefähr bis zum Versagen, geschätzt aus deinem Maximum von " + kgText(Math.round(r.e1rm * 2) / 2) + " kg. Für Arbeitssätze mit 1 bis 3 Wiederholungen Reserve etwas weniger nehmen."),
+    h("p", { class: "klein leise" }, "Geschätzt aus deinem Maximum (" + kgText(Math.round(r.e1rm * 2) / 2) + " kg): so viel schaffst du etwa bis zum Versagen. Für Arbeitssätze mit 1 bis 3 Wiederholungen Reserve etwas weniger. Rechts dein bestes Gewicht mit mindestens so vielen Wiederholungen."),
     h("div", { class: "rechner", role: "table", "aria-label": "Gewicht je Wiederholungszahl" },
-      h("div", { class: "rechner-zeile kopf", role: "row" }, ["Wdh", "Gewicht", "vom Maximum"].map((t) => h("span", { role: "columnheader" }, t))),
-      zeilen.map((z) => h("div", { class: "rechner-zeile", role: "row" }, h("span", { role: "cell", class: "zahl" }, String(z.w)), h("strong", { role: "cell", class: "zahl" }, kgText(z.kg) + " kg"),
-        h("span", { role: "cell", class: "rechner-balken" }, h("b", { class: "spur" }, h("i", { style: "width:" + z.p + "%" })), h("small", { class: "zahl" }, z.p + " %"))))));
+      h("div", { class: "rechner-zeile kopf", role: "row" }, ["Wdh", "Geschätzt", "Bisher geschafft"].map((t) => h("span", { role: "columnheader" }, t))),
+      zeilen.map((z) => h("div", { class: "rechner-zeile", role: "row" }, h("span", { role: "cell", class: "zahl" }, String(z.w)),
+        h("span", { role: "cell", class: "rechner-balken" }, h("strong", { class: "zahl" }, kgText(z.kg) + " kg"), h("small", { class: "zahl" }, z.p + " %")),
+        h("span", { role: "cell", class: "zahl rechner-bisher" + (z.bisher && z.bisher >= z.kg ? " gut" : "") }, z.bisher ? kgText(z.bisher) + " kg" : "–")))));
 }
 
 // Stagnation (ab 3.33): Hat eine Übung seit mindestens 4 Trainings kein neues geschätztes Maximum, schlägt die App etwas vor. Vorbild: Fitbod und
