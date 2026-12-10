@@ -660,6 +660,9 @@ function viewMehr() {
       h("p", { class: "klein leise" }, "Speichert alle Trainings, Vorlagen und eigenen Übungen in einer Datei. Laden führt sie mit dem Stand hier zusammen."),
       h("div", { class: "zeile" }, knopf("Sicherung speichern", sicherungSpeichern, "export", "klein zweit"),
         h("label", { class: "knopf klein zweit", "data-k": "import" }, "Sicherung laden", h("input", { type: "file", accept: "application/json,.json", hidden: true, onchange: (e) => sicherungLaden(e.target.files[0]) })))),
+    h("section", { class: "karte stapel" }, h("h2", null, "Als Tabelle exportieren"), // ab 3.40
+      h("p", { class: "klein leise" }, "Alle Sätze als CSV-Datei für Excel, Numbers oder Google Tabellen: Datum, Übung, Gewicht, Wiederholungen, Reserve und geschätztes Maximum."),
+      h("div", { class: "zeile" }, knopf("Tabelle speichern", tabelleSpeichern, "export-csv", "klein zweit"))),
     knopf(S.neueVersion ? "Version " + S.neueVersion + " laden" : "Nach Update suchen", () => (S.neueVersion ? updateLaden() : updatePruefen("knopf")), "update-knopf", (S.neueVersion ? "haupt" : "zweit") + " breit"),
     h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Exercise data by ", h("a", { href: "https://repdb.co", target: "_blank", rel: "noopener", "data-k": "repdb" }, "RepDB (repdb.co)"))];
 }

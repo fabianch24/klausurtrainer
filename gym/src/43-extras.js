@@ -233,3 +233,17 @@ function erholungKarte() {
       h("span", { class: "erholung-ring", style: "--p:" + e.prozent }), h("span", { class: "fett" }, MUSKEL_NAME[e.k]), h("span", { class: "leise" }, rest(e.rest))))),
     h("p", { class: "klein leise" }, "Faustregel: 48 bis 72 Stunden zwischen harten Einheiten für denselben Muskel."));
 }
+
+// Export als Tabelle (ab 3.40, wie in Strong und Hevy): alle Sätze als CSV für Excel, Numbers oder Google Tabellen. Semikolon und
+// Komma als Dezimalzeichen, damit deutsches Excel die Zahlen erkennt; BOM für Umlaute.
+function tabelleSpeichern() {
+  const feld = (v) => { const t = v == null ? "" : String(v); return /[;"\n]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; }, zahlD = (v) => (v == null || v === "" ? "" : String(v).replace(".", ","));
+  const zeilen = [["Datum", "Uhrzeit", "Training", "Dauer (min)", "Übung", "Satz", "Art", "Gewicht (kg)", "Wiederholungen", "Reserve", "Rekord", "Geschätztes Maximum (kg)"]];
+  for (const tr of trainingsNeu().slice().reverse()) { const d = new Date(tr.start), dauer = tr.ende > tr.start ? Math.round((tr.ende - tr.start) / 60000) : "";
+    for (const x of tr.uebungen) x.saetze.forEach((s, i) => { if (!s.ok) return;
+      zeilen.push([tagSchluessel(d), String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"), tr.name || "", dauer, uebung(x.u).name, i + 1, ART_NAME[s.art || "n"],
+        zahlD(s.kg), s.wdh, s.rir != null ? s.rir : "", s.rekord ? "ja" : "", zaehlt(s) ? zahlD(Math.round(e1rm(s.kg, s.wdh) * 10) / 10) : ""]); }); }
+  const text = "﻿" + zeilen.map((z) => z.map(feld).join(";")).join("\r\n"), blob = new Blob([text], { type: "text/csv;charset=utf-8" });
+  const a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Trainings " + new Date().toISOString().slice(0, 10) + ".csv" });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}

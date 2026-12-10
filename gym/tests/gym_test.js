@@ -744,6 +744,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const [bild] = await Promise.all([p.waitForEvent('download'), p.click(k('tr-teilen'))]);
     const groesse = fs.statSync(await bild.path()).size;
     ok(/kraftbuch-.*\.jpg/.test(bild.suggestedFilename()) && groesse > 20000 && (await layout(p)).length === 0, breite + ' px: Training als Bild (ohne Teilen-Menü als Datei, ' + groesse + ' Bytes)');
+    await p.evaluate(() => window.__kb.zeige('mehr')); await p.waitForSelector(k('export-csv'));
+    const [csv] = await Promise.all([p.waitForEvent('download'), p.click(k('export-csv'))]);
+    const csvText = fs.readFileSync(await csv.path(), 'utf8');
+    ok(/^\ufeffDatum;Uhrzeit;Training/.test(csvText) && /;Bankdrücken;1;Normaler Satz;70;8;;;88,7\r?$/m.test(csvText) && /\.csv$/.test(csv.suggestedFilename()), breite + ' px: Export als Tabelle (CSV mit Semikolon und Dezimalkomma) ' + csvText.split('\n')[1]);
     ok(!fehler.length, breite + ' px Nachtschicht: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }
