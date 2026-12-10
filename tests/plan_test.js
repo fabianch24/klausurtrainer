@@ -30,7 +30,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const plan = await p.textContent(k('plan'));
     ok(/Klausurreife/.test(plan) && /\d+%/.test(plan) && /Heute 2 von \d+/.test(plan), w + ': Klausurplan zeigt Reife und „Heute 2 von …“ (' + plan.slice(0, 120) + ')');
     ok(!!(await p.$(k('plan-los'))), w + ': Knopf „Pensum starten“');
-    ok(!!(await p.$(k('baustellen'))) && /5 Aufgaben/.test(await p.textContent(k('baustellen'))), w + ': Baustellen mit 5 Aufgaben');
+    ok(!!(await p.$(k('baustellen'))) && /Fehlerheft · 5/.test(await p.textContent(k('baustellen'))), w + ': Baustellen mit 5 Aufgaben');
     await layout(p, w + ': Prüfungsseite mit Plan und Baustellen');
     await p.click(k('baustellen-los')); await p.waitForSelector('.spiel.lektion');
     const L = await p.evaluate(() => ({ n: window.__kt.S.lektion.queue.length, titel: window.__kt.S.lektion.titel }));

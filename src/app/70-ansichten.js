@@ -247,9 +247,12 @@ function viewPruefung(p) {
     aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben", () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
   out.push(planKarte(p), baustellenKarte(p)); // ab 5.74
-  out.push(h("div", { class: "zwei-knoepfe" }, knopf([ic("buch"), "Lernzettel"], () => geh("lernzettel", { pid: p.id }), "lernzettel", "zweit breit"),
-    blitzPool(p).length >= 5 ? knopf([ic("blitz"), "Blitzrunde"], () => geh("blitz", { pid: p.id }), "blitz-start", "zweit breit") : null, // Blitzrunde ab 5.75
-    sprintPool(p).length >= 5 ? knopf([ic("paare"), "Begriffe-Sprint"], () => geh("sprint", { pid: p.id }), "sprint-start", "zweit breit") : null)); // ab 5.79
+  // ab 5.83: Lernzettel und die Spiele als zweite Reihe Aktionen (vorher Knöpfe, die am Handy umbrachen)
+  const rb = blitzRekorde()[p.id], rs = sprintRekorde()[p.id];
+  out.push(h("section", { class: "aktionen zweite " + fachKlasse(p) },
+    aktion("buch", "Lernzettel", "alles auf einer Seite", () => geh("lernzettel", { pid: p.id }), "lernzettel"),
+    blitzPool(p).length >= 5 ? aktion("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 s wahr oder falsch", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
+    sprintPool(p).length >= 5 ? aktion("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Begriffe zuordnen", () => geh("sprint", { pid: p.id }), "sprint-start") : null)); // ab 5.79
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
   if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>

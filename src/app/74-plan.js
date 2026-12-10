@@ -72,12 +72,12 @@ function baustellenKarte(p) {
   if (alle.length < 3) return null;
   const max = b[0].n;
   return h("section", { class: "blatt stapel baustellen " + fachKlasse(p), "data-k": "baustellen" },
-    h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Deine Baustellen"), h("span", { class: "klein leise" }, mehrzahl(alle.length, "Aufgabe", "Aufgaben"))),
+    h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Deine Baustellen"),
+      h("button", { class: "such-knopf", "data-k": "fehlerheft", onclick: () => geh("fehlerheft", { pid: p.id }) }, ic("liste"), "Fehlerheft · " + alle.length)),
     h("div", { class: "stapel", style: "gap:8px" }, b.slice(0, 3).map((x) => h("div", { class: "baustelle" },
       h("span", { class: "nr" }, pad(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
       h("span", { class: "marker leer" }, x.n)))),
-    h("div", { class: "zwei-knoepfe" }, knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
-      knopf([ic("liste"), "Fehlerheft"], () => geh("fehlerheft", { pid: p.id }), "fehlerheft", "breit zweit")),
+    knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
     h("p", { class: "mini leise" }, "Zuletzt falsch oder geraten beantwortet und oft vergessene Karten, am meisten oben."));
 }
 
