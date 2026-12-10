@@ -1,0 +1,74 @@
+// Klausurplan, Baustellen, Stoffsuche und Lernkalender (ab 5.74).
+// Aufruf: node tests/plan_test.js (Testseite auf Port 8770, siehe tests/start.sh)
+const { chromium } = require('playwright');
+const { ueberlauf } = require('./layout');
+const URL = process.env.KT_URL || 'http://localhost:8770/';
+let fehlerZahl = 0;
+const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
+const k = (x) => `[data-k="${x}"]`;
+const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!r.length, was + ' ohne Überlauf' + (r.length ? ': ' + r.slice(0, 3).join(' | ') : '')); };
+(async () => {
+  const b = await chromium.launch();
+  for (const [breite, schema] of [[360, 'light'], [390, 'dark'], [1280, 'light'], [1280, 'dark']]) {
+    const w = breite + ' px ' + (schema === 'dark' ? 'dunkel' : 'hell');
+    const ctx = await b.newContext({ viewport: { width: breite, height: 860 }, deviceScaleFactor: 1, colorScheme: schema });
+    await ctx.addInitScript(() => { window.__kt_test = true; });
+    const p = await ctx.newPage(), fehler = [];
+    p.on('pageerror', (e) => fehler.push(e.message));
+    await p.goto(URL); await p.waitForSelector(k('weiter'));
+    // Stand vorbereiten: 4 Lektionen geschafft (2 davon heute), 5 Aufgaben zuletzt falsch, XP an vielen Tagen
+    const pid = await p.evaluate(() => {
+      const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur && x.module.length === 1), es = S.einheiten[pr.module[0]];
+      const jetzt = Date.now(), lekt = es.flatMap((E) => E.lektionen.map((l) => E.mid + '|' + E.nr + '|' + l.lid));
+      lekt.slice(0, 4).forEach((key, i) => { S.prog.lekt[key] = { t: jetzt - (i < 2 ? 0 : 3 * 86400000), p: 80 }; });
+      es.flatMap((E) => E.fragen).slice(0, 5).forEach((id) => { S.prog.fragen[id] = { n: 1, r: 0, l: 0, s: 0, t: jetzt }; });
+      for (let i = 0; i < 120; i += (i % 3) + 1) { const d = new Date(jetzt - i * 86400000), key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); S.profil.tage[key] = { test: { x: (i * 17) % 90 + 5 } }; }
+      return pr.id;
+    });
+    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid);
+    await p.waitForSelector(k('plan'));
+    const plan = await p.textContent(k('plan'));
+    ok(/Klausurreife/.test(plan) && /\d+%/.test(plan) && /Heute 2 von \d+/.test(plan), w + ': Klausurplan zeigt Reife und „Heute 2 von …“ (' + plan.slice(0, 120) + ')');
+    ok(!!(await p.$(k('plan-los'))), w + ': Knopf „Pensum starten“');
+    ok(!!(await p.$(k('baustellen'))) && /5 Aufgaben/.test(await p.textContent(k('baustellen'))), w + ': Baustellen mit 5 Aufgaben');
+    await layout(p, w + ': Prüfungsseite mit Plan und Baustellen');
+    await p.click(k('baustellen-los')); await p.waitForSelector('.spiel.lektion');
+    const L = await p.evaluate(() => ({ n: window.__kt.S.lektion.queue.length, titel: window.__kt.S.lektion.titel }));
+    ok(L.n === 5 && L.titel === 'Baustellen', w + ': „Baustellen üben“ startet genau diese Aufgaben (' + JSON.stringify(L) + ')');
+    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); });
+    // Endspurt: 2 Tage vor der Klausur
+    await p.evaluate((pid) => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === pid); window.__zeit = new Date(pr.datum + 'T09:00:00').getTime() - 2 * 86400000 - Date.now(); window.__kt.geh('pruefung', { pid }); }, pid);
+    await p.waitForSelector(k('plan'));
+    ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
+    await p.evaluate(() => { window.__zeit = 0; });
+    // Lernkalender
+    await p.evaluate(() => window.__kt.geh('erfolge')); await p.waitForSelector(k('lernkalender'));
+    const lk = await p.evaluate(() => ({ felder: document.querySelectorAll('.lk-gitter .lk-tag').length, voll: document.querySelectorAll('.lk-gitter .lk-tag.s1, .lk-gitter .lk-tag.s2, .lk-gitter .lk-tag.s3, .lk-gitter .lk-tag.s4').length, heute: document.querySelectorAll('.lk-gitter .lk-tag.heute').length }));
+    ok(lk.felder === 182 && lk.voll > 30 && lk.heute === 1, w + ': Lernkalender mit 26 Wochen, gefüllten Tagen und heute markiert (' + JSON.stringify(lk) + ')');
+    await layout(p, w + ': Erfolge mit Lernkalender');
+    // Stoffsuche
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('suche'));
+    await p.click(k('suche')); await p.waitForSelector(k('such-feld'));
+    await layout(p, w + ': Suche leer mit Vorschlägen');
+    await p.fill(k('such-feld'), 'leseflüssigkeit');
+    await p.waitForSelector(k('such-liste'));
+    const s1 = await p.evaluate(() => ({ n: document.querySelectorAll('.such-treffer').length, mark: document.querySelectorAll('.such-treffer mark').length, fokus: document.activeElement && document.activeElement.dataset.k }));
+    ok(s1.n > 0 && s1.mark > 0, w + ': Suche findet „Leseflüssigkeit“ und markiert den Begriff (' + JSON.stringify(s1) + ')');
+    ok(s1.fokus === 'such-feld', w + ': Eingabefeld behält beim Tippen den Fokus');
+    await p.fill(k('such-feld'), 'Leseflussigkeit'); await p.waitForTimeout(400);
+    ok(await p.evaluate(() => document.querySelectorAll('.such-treffer').length) > 0, w + ': Suche ohne Umlaut findet dasselbe');
+    await p.click(k('treffer-0')); await p.waitForSelector('.such-mehr');
+    await layout(p, w + ': Suche mit aufgeklapptem Treffer');
+    const kannUeben = !!(await p.$(k('treffer-ueben')));
+    if (kannUeben) { await p.click(k('treffer-ueben')); await p.waitForSelector('.spiel.lektion'); ok(await p.evaluate(() => window.__kt.S.lektion.queue.length === 1), w + ': „Jetzt üben“ startet die gefundene Aufgabe'); await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); }); }
+    else { await p.click(k('treffer-recap')); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'recap'); ok(true, w + ': „Zum Überblick“ öffnet den Überblick'); }
+    await p.evaluate(() => window.__kt.geh('suche'));
+    await p.fill(k('such-feld'), 'xqzvj'); await p.waitForTimeout(400);
+    ok(/Nichts gefunden/.test(await p.textContent('#app')), w + ': ohne Treffer ein Hinweis');
+    ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  await b.close();
+  console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Plan, Baustellen, Suche, Lernkalender: alles ok');
+  process.exit(fehlerZahl ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(1); });

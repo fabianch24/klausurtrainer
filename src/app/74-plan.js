@@ -1,0 +1,181 @@
+/* ---------- Klausurplan, Baustellen, Stoffsuche und Lernkalender (ab 5.74) ----------
+   Ideen aus anderen Lern-Apps, für die Klausuren im Februar zugeschnitten:
+   - Klausurplan (wie der Prüfungsplaner von RemNote): Tage bis zur Klausur, offene Lektionen, Pensum pro Tag und eine
+     Klausurreife in Prozent. Die letzten PLAN_PUFFER Tage bleiben für Wiederholen und Probeklausur frei.
+   - Baustellen: die Vorlesungen mit den meisten zuletzt falschen oder geratenen Aufgaben und oft vergessenen Karten,
+     mit einem Knopf, der genau diese Aufgaben übt (zählt normal in den Lernstand).
+   - Stoffsuche: findet einen Begriff in allen Karten, Aufgaben, Aussagen und Überblicken aller Prüfungen.
+   - Lernkalender (wie die Heatmap in Anki und GitHub): jeder Tag der letzten 26 Wochen als Feld, Farbe nach XP. */
+const PLAN_PUFFER = 4;
+
+function klausurPlan(p) {
+  if (!p || p.ohneKlausur || !p.datum) return null;
+  const tage = tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
+  if (tage < 0) return null;
+  const st = standPruefung(p); if (!st.lekt) return null;
+  const heute = tagNr(jetzt());
+  let heuteFertig = 0;
+  for (const E of einheitenVon(p)) for (const l of E.lektionen) { const e = S.prog.lekt[lektKey(E.mid, E.nr, l.lid)]; if (e && e.t && tagNr(e.t) === heute) heuteFertig++; }
+  const offen = st.lekt - st.lektFertig, lernTage = Math.max(1, tage - PLAN_PUFFER);
+  // Pensum bleibt über den Tag gleich: heute Geschafftes zählt zum Tagesziel, nicht zu „weniger übrig“
+  const proTag = offen + heuteFertig ? Math.ceil((offen + heuteFertig) / lernTage) : 0;
+  const pfad = st.lektFertig / st.lekt, frisch = st.ok ? 1 - Math.min(1, st.faellig / st.ok) : 0;
+  // Klausurreife: sicher Gewusstes zählt am meisten, dazu der Lernpfad und dass nichts liegen bleibt
+  const reife = Math.round(100 * (0.6 * st.anteil + 0.25 * pfad + 0.15 * frisch));
+  const phase = tage <= PLAN_PUFFER ? "endspurt" : offen === 0 ? "festigen" : "lernen";
+  return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
+}
+
+function reifeRing(wert) {
+  const r = 26, u = 2 * Math.PI * r, anteil = Math.max(0, Math.min(1, wert / 100));
+  return h("div", { class: "ring reife-ring" + (wert >= 80 ? " voll" : ""), role: "img", "aria-label": "Klausurreife " + wert + " Prozent" },
+    s("svg", { viewBox: "0 0 64 64" }, s("circle", { class: "spur", cx: 32, cy: 32, r }), s("circle", { class: "wert", cx: 32, cy: 32, r, "stroke-dasharray": u.toFixed(1), "stroke-dashoffset": (u * (1 - anteil)).toFixed(1) })),
+    h("div", { class: "mitte" }, wert + "%"));
+}
+
+function planKarte(p) {
+  const k = klausurPlan(p); if (!k) return null;
+  const next = naechsteLektion(p);
+  const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? "Pensum für heute geschafft" : "Dein Plan bis zur Klausur";
+  const text = k.phase === "endspurt"
+    ? (k.tage === 0 ? "Heute ist die Klausur. Viel Erfolg!" : "Jetzt nur noch wiederholen und eine Probeklausur schreiben.")
+    : k.phase === "festigen" ? "Jeden Tag die fälligen Wiederholungen, dazu ab und zu ein Test."
+    : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - PLAN_PUFFER === 1 ? "morgen" : PLAN_PUFFER + " Tage vorher") + " durch.";
+  const knoepfe = [];
+  if (k.phase === "lernen" && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
+  if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length ? " zweit" : "")));
+  if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
+  return h("section", { class: "blatt kplan " + fachKlasse(p), "data-k": "plan" },
+    h("div", { class: "kplan-oben" }, reifeRing(k.reife),
+      h("div", { class: "stapel dehn", style: "gap:3px;flex:1;min-width:0" },
+        h("span", { class: "label" }, "Klausurreife · " + (k.tage === 0 ? "heute" : k.tage === 1 ? "morgen" : "noch " + k.tage + " Tage")),
+        h("strong", null, titel), h("span", { class: "klein leise" }, text))),
+    k.phase === "lernen" ? h("div", { class: "kplan-heute", "aria-label": "Heute " + k.heuteFertig + " von " + k.proTag + " Lektionen" },
+      Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
+      h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
+    knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
+    h("p", { class: "mini leiser" }, "Neue Vorlesungen kommen bis zum Semesterende dazu, dann steigt das Pensum etwas."));
+}
+
+/* Baustellen */
+function baustellen(p) {
+  const out = [];
+  for (const E of einheitenVon(p)) {
+    const fr = ungemeldet([...E.fragen, ...E.aussagen]).filter((id) => frageOffen(S.prog.fragen[id]));
+    const ka = ungemeldet(E.karten).filter((id) => { const e = S.prog.karten[id]; return e && e.n >= 2 && e.f / e.n >= 0.4; });
+    if (fr.length + ka.length) out.push({ E, ids: [...fr, ...ka], n: fr.length + ka.length });
+  }
+  return out.sort((a, b) => b.n - a.n);
+}
+function baustellenKarte(p) {
+  const b = baustellen(p), alle = b.flatMap((x) => x.ids);
+  if (alle.length < 3) return null;
+  const max = b[0].n;
+  return h("section", { class: "blatt stapel baustellen " + fachKlasse(p), "data-k": "baustellen" },
+    h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Deine Baustellen"), h("span", { class: "klein leise" }, mehrzahl(alle.length, "Aufgabe", "Aufgaben"))),
+    h("div", { class: "stapel", style: "gap:8px" }, b.slice(0, 3).map((x) => h("div", { class: "baustelle" },
+      h("span", { class: "nr" }, pad(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
+      h("span", { class: "marker leer" }, x.n)))),
+    knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
+    h("p", { class: "mini leise" }, "Zuletzt falsch oder geraten beantwortet und oft vergessene Karten, am meisten oben."));
+}
+
+/* Stoffsuche */
+const sucheNorm = (x) => String(x || "").toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+// zweite Schreibweise: Umlaut ohne e (wer „Leseflussigkeit“ tippt, findet auch „Leseflüssigkeit“)
+const sucheNorm2 = (x) => String(x || "").toLowerCase().replace(/ß/g, "ss").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+S.suche = { q: "", pid: null, offen: null };
+function sucheTreffer(q, pid) {
+  const woerter = sucheNorm(q).split(/\s+/).filter((w) => w.length > 1);
+  if (!woerter.length) return [];
+  const ps = (S.index.pruefungen || []).filter((p) => !pid || p.id === pid), treffer = [];
+  const passt = (text) => { const t = sucheNorm(text), t2 = sucheNorm2(text); return woerter.every((w) => t.includes(w) || t2.includes(w)); };
+  for (const p of ps) for (const m of modsVon(p)) {
+    for (const v of m.vorlesungen || []) if (v.recap) for (const teil of String(v.recap).split(/\n(?=###\s)/)) {
+      const kopf = (teil.match(/^###\s+(.+)/) || [])[1];
+      if (kopf && passt(teil)) treffer.push({ art: "ueberblick", p, m, vl: v.nr, titel: kopf, text: teil.replace(/^###.*\n?/, "").replace(/:::[a-z]+[^\n]*\n[\s\S]*?\n:::/g, "").replace(/[*`#|]/g, "").trim(), rang: passt(kopf) ? 0 : 3 });
+    }
+    for (const [feld, typ] of TYPEN) for (const d of m[feld] || []) {
+      if (gemeldet(d.id)) continue;
+      const vorn = typ === "k" ? d.vorne : typ === "a" ? d.text : d.frage;
+      const hinten = typ === "k" ? [].concat(d.hinten).join("; ") : typ === "f" ? d.richtig.map((j) => d.antworten[j]).join(" / ") : typ === "r" ? d.schritte.join(" → ") : (d.wahr ? "Stimmt. " : "Stimmt nicht. ");
+      const alles = vorn + " " + hinten + " " + (d.erklaerung || "");
+      if (passt(alles)) treffer.push({ art: typ, p, m, vl: d.vl, id: d.id, titel: vorn, text: hinten + (d.erklaerung && typ !== "k" ? " " + d.erklaerung : ""), rang: typ === "k" ? (passt(vorn) ? 1 : 2) : passt(vorn) ? 2 : 4 });
+    }
+  }
+  return treffer.sort((a, b) => a.rang - b.rang).slice(0, 60);
+}
+const SUCH_ART = { ueberblick: "Überblick", k: "Karte", f: "Aufgabe", a: "Aussage", r: "Reihenfolge" };
+const sucheAnzeige = (x) => String(x || "").replace(/\s+/g, " ");
+// Treffer markieren: jedes Zeichen einzeln normalisieren (ä wird ae), damit die Stellen im Originaltext stimmen
+function markiereText(text, q) {
+  const t = sucheAnzeige(text), woerter = sucheNorm(q).split(/\s+/).filter((w) => w.length > 1);
+  const an = new Array(t.length).fill(false);
+  for (const norm of [sucheNorm, sucheNorm2]) {
+    let n = ""; const zu = [];
+    for (let i = 0; i < t.length; i++) { const c = norm(t[i]); for (let j = 0; j < c.length; j++) zu.push(i); n += c; }
+    for (const w of woerter) { let i = n.indexOf(w); while (i >= 0) { for (let j = i; j < i + w.length; j++) an[zu[j]] = true; i = n.indexOf(w, i + w.length); } }
+  }
+  if (!an.some(Boolean)) return t;
+  const out = []; let i = 0;
+  while (i < t.length) { let j = i; while (j < t.length && an[j] === an[i]) j++; out.push(an[i] ? h("mark", null, t.slice(i, j)) : t.slice(i, j)); i = j; }
+  return out;
+}
+function viewSuche() {
+  const Q = S.suche, ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length);
+  const feld = h("input", { type: "search", class: "eingabe such-feld", "data-k": "such-feld", placeholder: "Begriff, Name oder Modell", value: Q.q, "aria-label": "Im Stoff suchen", enterkeyhint: "search", autocomplete: "off" });
+  let warte = null;
+  feld.addEventListener("input", () => { Q.q = feld.value; Q.offen = null; clearTimeout(warte); warte = setTimeout(() => { const pos = feld.selectionStart; render(); const neu = $app.querySelector("[data-k=such-feld]"); if (neu) { neu.focus({ preventScroll: true }); try { neu.setSelectionRange(pos, pos); } catch (e) {} } }, 180); });
+  const treffer = Q.q.trim().length >= 2 ? sucheTreffer(Q.q, Q.pid) : null;
+  const liste = treffer && treffer.map((t, i) => {
+    const offen = Q.offen === i, kurz = sucheAnzeige(t.text);
+    return h("div", { class: "such-treffer " + fachKlasse(t.p) + (offen ? " offen" : "") },
+      h("button", { class: "such-kopf", "data-k": "treffer-" + i, "aria-expanded": offen ? "true" : "false", onclick: () => { Q.offen = offen ? null : i; render(); } },
+        h("span", { class: "mini such-wo" }, h("span", { class: "such-art" }, SUCH_ART[t.art]), t.p.kurz + " · Vorlesung " + t.vl),
+        h("span", { class: "such-titel" }, markiereText(t.titel, Q.q)),
+        offen ? null : h("span", { class: "klein leise such-vorschau" }, markiereText(kurz.length > 140 ? kurz.slice(0, 140) + " …" : kurz, Q.q))),
+      offen ? h("div", { class: "such-mehr stapel" }, h("p", { class: "klein" }, markiereText(kurz, Q.q)),
+        h("div", { class: "aktionen-zeile" },
+          knopf([ic("buch"), "Zum Überblick"], () => geh("recap", { pid: t.p.id, mid: t.m.id, nr: t.vl }), "treffer-recap", "klein zweit"),
+          t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · Vorlesung " + t.vl, schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
+  });
+  return [
+    zurueck("Start", () => geh("start")),
+    h("section", { class: "stapel", style: "gap:10px" }, h("h1", null, "Im Stoff suchen"),
+      h("p", { class: "klein leise" }, "Durchsucht Karten, Aufgaben, Aussagen und Überblicke aller Vorlesungen."),
+      feld,
+      ps.length > 1 ? h("div", { class: "chips", role: "group", "aria-label": "Prüfung" },
+        [null, ...ps].map((p) => h("button", { class: "chip", "data-k": "such-p-" + (p ? p.id : "alle"), "aria-pressed": (Q.pid || null) === (p ? p.id : null) ? "true" : "false", onclick: () => { Q.pid = p ? p.id : null; Q.offen = null; render(); } }, p ? p.kurz : "Alle"))) : null),
+    treffer == null ? h("div", { class: "blatt flach stapel such-tipps" }, h("span", { class: "label" }, "Zum Beispiel"),
+      h("div", { class: "chips" }, sucheVorschlaege().map((w) => h("button", { class: "chip", onclick: () => { Q.q = w; render(); } }, w))))
+      : treffer.length ? h("section", { class: "stapel", style: "gap:8px", "data-k": "such-liste" }, h("span", { class: "label" }, mehrzahl(treffer.length, "Treffer", "Treffer") + (treffer.length >= 60 ? " (die ersten 60)" : "")), liste)
+      : h("div", { class: "blatt flach" }, h("p", { class: "leise" }, "Nichts gefunden. Versuch ein kürzeres Wort oder einen Teil des Namens.")),
+    fuss()];
+}
+// Vorschläge: Begriffe aus Karten mit Begriffspaar, über die Prüfungen gemischt, jeden Tag andere
+function sucheVorschlaege() {
+  const alle = [];
+  for (const m of Object.values(S.module)) for (const d of m.karten || []) if (d.paar && d.paar[0] && d.paar[0].length <= 22 && !gemeldet(d.id)) alle.push(d.paar[0]);
+  const tag = tagNr(jetzt()), ein = [...new Set(alle)];
+  return ein.length <= 6 ? ein : Array.from({ length: 6 }, (_, i) => ein[(tag * 7 + i * Math.floor(ein.length / 6)) % ein.length]);
+}
+
+/* Lernkalender */
+function lernkalender() {
+  const WOCHEN = 26, heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, start = tagDanach(heute, -wt - (WOCHEN - 1) * 7), ziel = Math.max(1, lage().ziel);
+  let aktiv = 0, summe = 0, bester = null;
+  const spalten = Array.from({ length: WOCHEN }, (_, w) => h("div", { class: "lk-woche" }, Array.from({ length: 7 }, (_, t) => {
+    const d = tagDanach(start, w * 7 + t), zukunft = d > heute, xp = zukunft ? 0 : tagSumme(d);
+    if (xp > 0) { aktiv++; summe += xp; if (!bester || xp > bester.xp) bester = { d, xp }; }
+    const stufe = zukunft ? -1 : xp <= 0 ? 0 : xp < ziel * 0.34 ? 1 : xp < ziel * 0.67 ? 2 : xp < ziel ? 3 : 4;
+    return h("i", { class: "lk-tag s" + stufe + (d === heute ? " heute" : ""), title: zukunft ? "" : d.split("-").reverse().join(".") + ": " + xp + " XP" });
+  })));
+  const monate = Array.from({ length: WOCHEN }, (_, w) => { const d = tagDanach(start, w * 7), vor = w ? tagDanach(start, (w - 1) * 7) : null; return h("span", null, (!vor || d.slice(5, 7) !== vor.slice(5, 7)) && w < WOCHEN - 2 ? new Date(keyZuMs(d)).toLocaleDateString("de-DE", { month: "short" }).replace(".", "") : ""); });
+  return h("section", { class: "blatt stapel lernkalender", "data-k": "lernkalender" },
+    h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Lernkalender"), h("span", { class: "klein leise" }, "letzte 6 Monate")),
+    h("div", { class: "lk-rahmen" }, h("div", { class: "lk-monate", style: "--w:" + WOCHEN, "aria-hidden": "true" }, monate),
+      h("div", { class: "lk-gitter", style: "--w:" + WOCHEN, role: "img", "aria-label": aktiv + " Lerntage in den letzten 6 Monaten" }, spalten)),
+    h("div", { class: "zeile lk-fuss", style: "justify-content:space-between;gap:10px" },
+      h("span", { class: "mini leise" }, mehrzahl(aktiv, "Lerntag", "Lerntage") + (aktiv ? " · Ø " + Math.round(summe / aktiv) + " XP" : "") + (bester ? " · Rekord " + bester.xp + " XP am " + bester.d.split("-").reverse().slice(0, 2).join(".") + "." : "")),
+      h("span", { class: "lk-legende mini leise", "aria-hidden": "true" }, "wenig", [0, 1, 2, 3, 4].map((x) => h("i", { class: "lk-tag s" + x })), "Ziel")));
+}

@@ -1,7 +1,7 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
 // Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
-const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "tag", "recap", "lernzettel"]);
+const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "tag", "recap", "lernzettel", "suche"]);
 const ansichtKey = (a) => JSON.stringify(a || {});
 const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
@@ -84,6 +84,7 @@ function render() {
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
     else if (a.name === "offen" && p && kiSichtbar()) zeige(viewOffen(p));
+    else if (a.name === "suche") zeige(viewSuche());
     else if (a.name === "erfolge") zeige(viewErfolge());
     else if (a.name === "profil") zeige(viewProfil());
     else if (a.name === "freunde") zeige(viewFreunde());
@@ -104,7 +105,7 @@ function zeichneRahmen() {
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
   // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
   const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
@@ -172,7 +173,8 @@ function viewStart() {
       leiste(q.wert / q.ziel, q.fertig ? "gruen" : ""))));
   // Prüfungen
   const ps = (S.index.pruefungen || []).slice().sort((x, y) => x.datum.localeCompare(y.datum));
-  out.push(h("section", { class: "abschnitt" }, h("span", { class: "label" }, "Deine Prüfungen"), h("div", { class: "hefte" }, ps.map((p) => {
+  out.push(h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, "Deine Prüfungen"),
+    h("button", { class: "such-knopf", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen")), h("div", { class: "hefte" }, ps.map((p) => {
     const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0;
     const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
     return h("button", { class: "heft " + fachKlasse(p), "data-k": "p-" + p.id, onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } },
@@ -238,6 +240,7 @@ function viewPruefung(p) {
     aktion("wdh", "Wiederholen", st.faellig ? st.faellig + " fällig" : "nichts fällig", () => starteWiederholen(p), "wdh", { cls: st.faellig ? "dringend" : "", aus: !st.faellig }),
     aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben", () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
+  out.push(planKarte(p), baustellenKarte(p)); // ab 5.74
   out.push(knopf([ic("buch"), "Lernzettel: alles auf einer Seite"], () => geh("lernzettel", { pid: p.id }), "lernzettel", "zweit breit"));
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
@@ -431,6 +434,7 @@ function viewErfolge() {
       kachel("karten", kGelernt, "Karten gelernt", "blau"), kachel("ziel", fSicher, "Aufgaben sicher", "gruen")),
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Letzte 14 Tage"), h("span", { class: "klein leise" }, "XP pro Tag")), chart, achse,
       h("p", { class: "mini leise" }, "Ab " + SERIE_MIN + " XP zählt ein Tag für die Serie. Alle 7 Serientage gibt es einen Joker, der einen verpassten Tag überbrückt (höchstens 2).")),
+    lernkalender(), // ab 5.74
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Stempelheft"), h("span", { class: "klein leise" }, verdient + " von " + STEMPEL.length)),
       h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map((st) => {
         const hat = !!S.profil.abz[st.id], wert = Math.min(st.ziel, st.wert());
