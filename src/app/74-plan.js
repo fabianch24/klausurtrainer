@@ -76,7 +76,8 @@ function baustellenKarte(p) {
     h("div", { class: "stapel", style: "gap:8px" }, b.slice(0, 3).map((x) => h("div", { class: "baustelle" },
       h("span", { class: "nr" }, pad(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
       h("span", { class: "marker leer" }, x.n)))),
-    knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
+    h("div", { class: "zwei-knoepfe" }, knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
+      knopf([ic("liste"), "Fehlerheft"], () => geh("fehlerheft", { pid: p.id }), "fehlerheft", "breit zweit")),
     h("p", { class: "mini leise" }, "Zuletzt falsch oder geraten beantwortet und oft vergessene Karten, am meisten oben."));
 }
 
@@ -178,4 +179,29 @@ function lernkalender() {
     h("div", { class: "zeile lk-fuss", style: "justify-content:space-between;gap:10px" },
       h("span", { class: "mini leise" }, mehrzahl(aktiv, "Lerntag", "Lerntage") + (aktiv ? " · Ø " + Math.round(summe / aktiv) + " XP" : "") + (bester ? " · Rekord " + bester.xp + " XP am " + bester.d.split("-").reverse().slice(0, 2).join(".") + "." : "")),
       h("span", { class: "lk-legende mini leise", "aria-hidden": "true" }, "wenig", [0, 1, 2, 3, 4].map((x) => h("i", { class: "lk-tag s" + x })), "Ziel")));
+}
+
+/* Fehlerheft (ab 5.82): alles, was gerade auf den Baustellen liegt, zum Durchlesen vor der Klausur, je Vorlesung mit Lösung und Erklärung.
+   Druckbar (window.print, die Druckansicht blendet Leisten aus). */
+function fehlerLoesung(id) {
+  const { typ, d } = S.items[id];
+  if (typ === "k") return { frage: d.vorne, loesung: [].concat(d.hinten).join("; "), mehr: "" };
+  if (typ === "a") return { frage: d.text, loesung: d.wahr ? "Stimmt." : "Stimmt nicht.", mehr: d.erklaerung || "" };
+  if (typ === "r") return { frage: d.frage, loesung: d.schritte.join(" → "), mehr: d.erklaerung || "" };
+  return { frage: d.frage, loesung: d.richtig.map((j) => d.antworten[j]).join(" / "), mehr: d.erklaerung || "" };
+}
+function viewFehlerheft(p) {
+  const b = baustellen(p).sort((x, y) => x.E.nr - y.E.nr || String(x.E.mid).localeCompare(String(y.E.mid))), n = b.reduce((a, x) => a + x.n, 0);
+  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+    h("section", { class: "stapel", style: "gap:6px" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Fehlerheft"),
+      h("p", { class: "klein leise", style: "margin:0" }, n ? mehrzahl(n, "Stelle", "Stellen") + ", die zuletzt nicht saßen, mit Lösung. Zum Durchlesen vor dem Üben oder kurz vor der Klausur." : "Gerade nichts: Alles, was du zuletzt beantwortet hast, saß.")),
+    n ? h("div", { class: "aktionen-zeile kein-druck" },
+      knopf([ic("ziel"), "Jetzt üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Aus dem Fehlerheft", schritte: shuffle(b.flatMap((x) => x.ids)).slice(0, 12).map((id) => schritt(id, true)) }), "fehlerheft-ueben", "klein"),
+      knopf("Drucken", () => window.print(), "fehlerheft-drucken", "klein zweit")) : null,
+    b.map((x) => h("section", { class: "blatt stapel fehlerheft-vl " + fachKlasse(p), "data-k": "fh-" + x.E.mid + "-" + x.E.nr },
+      h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Vorlesung " + x.E.nr + ": " + x.E.titel), h("span", { class: "marker leer" }, x.n)),
+      x.ids.map((id) => { const f = fehlerLoesung(id), typ = S.items[id].typ; return h("div", { class: "fh-eintrag" },
+        h("span", { class: "mini such-art" }, SUCH_ART[typ]), h("p", { class: "klein fett" }, inline(f.frage)),
+        h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null); }))),
+    fuss()];
 }

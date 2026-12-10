@@ -36,6 +36,14 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const L = await p.evaluate(() => ({ n: window.__kt.S.lektion.queue.length, titel: window.__kt.S.lektion.titel }));
     ok(L.n === 5 && L.titel === 'Baustellen', w + ': „Baustellen üben“ startet genau diese Aufgaben (' + JSON.stringify(L) + ')');
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); });
+    // Fehlerheft
+    await p.click(k('fehlerheft')); await p.waitForSelector('.fh-eintrag');
+    const fh = await p.evaluate(() => ({ n: document.querySelectorAll('.fh-eintrag').length, loes: document.querySelectorAll('.fh-loesung').length }));
+    ok(fh.n === 5 && fh.loes === 5, w + ': Fehlerheft zeigt die 5 Stellen mit Lösung (' + JSON.stringify(fh) + ')');
+    await layout(p, w + ': Fehlerheft');
+    await p.click(k('fehlerheft-ueben')); await p.waitForSelector('.spiel.lektion');
+    ok(await p.evaluate(() => window.__kt.S.lektion.queue.length === 5), w + ': „Jetzt üben“ aus dem Fehlerheft');
+    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); });
     // Endspurt: 2 Tage vor der Klausur
     await p.evaluate((pid) => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === pid); window.__zeit = new Date(pr.datum + 'T09:00:00').getTime() - 2 * 86400000 - Date.now(); window.__kt.geh('pruefung', { pid }); }, pid);
     await p.waitForSelector(k('plan'));

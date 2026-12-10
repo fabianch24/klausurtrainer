@@ -1113,3 +1113,13 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 .sprint-punkte i.fertig { background: var(--gruen); box-shadow: none; }
 .sprint-punkte i.jetzt { background: var(--fach); box-shadow: none; }
 .sprint .paar { min-height: 64px; }
+/* Fehlerheft (ab 5.82) */
+.fehlerheft-vl h2 { font-size: 1.05rem; overflow-wrap: anywhere; }
+.fh-eintrag { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding-top: 10px; border-top: 1px solid var(--linie); }
+.fh-eintrag p { margin: 0; overflow-wrap: anywhere; }
+.fh-loesung { display: flex; gap: 6px; align-items: flex-start; color: var(--gruen-tief); }
+.fh-loesung .ic { flex: none; width: 16px; height: 16px; margin-top: 2px; }
+:root[data-theme="dark"] .fh-loesung { color: var(--gruen); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fh-loesung { color: var(--gruen); } }
+.fehlerheft-vl .such-art { background: var(--blatt-2); }
+@media print { .kein-druck, #tabs, #kopf, .zurueck, #himmel { display: none !important; } .fehlerheft-vl { break-inside: avoid-page; border: 1px solid #ccc; } }
