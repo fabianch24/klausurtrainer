@@ -723,6 +723,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const rechner = await p.textContent(k('kraftrechner'));
     ok(/Seit 4 Trainings/.test(await p.textContent(k('stagnation'))) && /Bank auf Stufe 3/.test(await p.inputValue(k('notiz-uebung'))), breite + ' px: Stagnation erkannt (4 Trainings ohne neues Maximum), Notiz in der Übung');
     ok(/1\s*87,5 kg/.test(rechner.replace(/\s+/g, ' ')) && /8\s*70 kg/.test(rechner.replace(/\s+/g, ' ')) && (await layout(p)).length === 0, breite + ' px: Kraftrechner rechnet aus dem Maximum (70×8 → 87,5 kg) und passt ' + JSON.stringify(await layout(p)));
+    await p.evaluate(() => window.__kb.zeige('fortschritt')); await p.waitForSelector(k('rueckblick-auf'));
+    await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
+    ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));
     ok(!fehler.length, breite + ' px Nachtschicht: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

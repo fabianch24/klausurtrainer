@@ -64,3 +64,61 @@ function wochenKarte() {
       h("div", { class: "tage-reihe" }, tage.map((t, i) => h("span", { class: "tag-punkt" + (t.an ? " an" : "") + (t.heute ? " heute" : ""), title: tagKurz()[i] }, h("i", null, t.an ? ic("haken") : null), tagKurz()[i]))),
       serie > 1 ? h("span", { class: "klein serie-text" }, serie + " Wochen in Folge trainiert") : null));
 }
+
+// Jahresrückblick (ab 3.35, Vorbild: Spotify Wrapped und Strava „Year in Sport“): eigene Seite „rueckblick“ aus dem Fortschritt. Alles aus den
+// Trainings des Jahres gerechnet: Trainings, Stunden, bewegte Tonnen, Sätze, Wiederholungen, Rekorde, Lieblingsübung, größter Kraftzuwachs,
+// stärkster Monat, Lieblingstag, Tageszeit, längste Serie in Wochen. Januar und Februar zeigen das Vorjahr.
+function rueckblickJahr() { const d = new Date(); return d.getMonth() < 2 ? d.getFullYear() - 1 : d.getFullYear(); }
+function rueckblickDaten(jahr) {
+  const von = new Date(jahr, 0, 1).getTime(), bis = new Date(jahr + 1, 0, 1).getTime();
+  const trs = trainingsNeu().filter((tr) => tr.start >= von && tr.start < bis && !tr.mobility).reverse();
+  if (!trs.length) return null;
+  let min = 0, saetze = 0, wdh = 0, tonnen = 0, rek = 0, zusammen = 0; const proUe = {}, monate = Array(12).fill(0), tage = Array(7).fill(0), zeit = [0, 0, 0], ueVerlauf = {};
+  for (const tr of trs) {
+    if (tr.ende > tr.start) min += Math.min(240, (tr.ende - tr.start) / 60000);
+    const d = new Date(tr.start); monate[d.getMonth()]++; tage[(d.getDay() + 6) % 7]++; zeit[d.getHours() < 11 ? 0 : d.getHours() < 17 ? 1 : 2]++;
+    if (tr.mit && tr.mit.length) zusammen++;
+    for (const x of tr.uebungen) { let best = 0; for (const s of x.saetze) if (zaehlt(s)) { saetze++; wdh += s.wdh; tonnen += s.kg * s.wdh; proUe[x.u] = (proUe[x.u] || 0) + 1; best = Math.max(best, e1rm(s.kg, s.wdh)); if (s.rekord) rek++; }
+      if (best > 0) (ueVerlauf[x.u] = ueVerlauf[x.u] || []).push(best); }
+  }
+  const liebling = Object.entries(proUe).sort((a, b) => b[1] - a[1])[0];
+  let zuwachs = null; for (const [u, v] of Object.entries(ueVerlauf)) { if (v.length < 3) continue; const a = v[0], b = Math.max(...v.slice(-3)), d = b - a; if (d > 0 && (!zuwachs || d / a > zuwachs.p)) zuwachs = { u, kg: d, p: d / a, von: a, bis: b }; }
+  const wochen = [...new Set(trs.map((tr) => tagSchluessel(montag(tr.start))))].sort(); let serie = 0, lauf = 0, vorher = null;
+  for (const w of wochen) { const t = new Date(w + "T12:00:00").getTime(); lauf = vorher != null && Math.round((t - vorher) / (7 * 864e5)) === 1 ? lauf + 1 : 1; serie = Math.max(serie, lauf); vorher = t; }
+  const maxI = (a) => a.indexOf(Math.max(...a));
+  return { jahr, n: trs.length, stunden: Math.round(min / 60), saetze, wdh, tonnen: tonnen / 1000, rek, zusammen, liebling: liebling && { u: liebling[0], n: liebling[1] }, zuwachs, monate, monat: maxI(monate), tag: maxI(tage), zeit: maxI(zeit), serie, erstes: trs[0].start };
+}
+function tonnenVergleich(t) { // anschaulich: Afrikanischer Elefant etwa 6 t, Auto etwa 1,5 t, Blauwal etwa 150 t
+  if (t >= 300) return "so viel wie " + Math.round(t / 150) + " Blauwale";
+  if (t >= 12) return "so viel wie " + Math.round(t / 6) + " Elefanten";
+  if (t >= 3) return "so viel wie " + Math.round(t / 1.5) + " Autos";
+  return "ein guter Anfang";
+}
+function rueckblickKarte() {
+  const j = rueckblickJahr(), r = rueckblickDaten(j); if (!r || r.n < 3) return null;
+  return h("button", { type: "button", class: "rueckblick-karte", "data-k": "rueckblick-auf", onclick: () => zeige("rueckblick", { jahr: j }) },
+    h("span", { class: "rb-klein" }, "Jahresrückblick"), h("strong", null, "Dein Kraftbuch-Jahr " + j), h("span", { class: "rb-zeile" }, r.n + " Trainings · " + kgText(Math.round(r.tonnen * 10) / 10) + " Tonnen bewegt"), h("span", { class: "rb-pfeil" }, ic("rechts")));
+}
+function viewRueckblick() {
+  const j = S.para.jahr || rueckblickJahr(), r = rueckblickDaten(j);
+  const kopf = h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("fortschritt") }, ic("links"), "Fortschritt"), h("h1", null, "Dein Jahr " + j));
+  if (!r) return [kopf, leer("In " + j + " gibt es noch keine Trainings.")];
+  const MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"], TAG = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
+  const kachel = (k, zahl, titel, text, farbe) => h("div", { class: "rb-kachel rb-f" + farbe, "data-k": "rb-" + k }, h("span", { class: "rb-titel" }, titel), h("strong", { class: "zahl" + (String(zahl).length > 9 ? " lang" : "") }, zahl), text ? h("span", { class: "rb-text" }, text) : null);
+  const tonnen = Math.round(r.tonnen * 10) / 10, maxM = Math.max(...r.monate, 1);
+  return [kopf,
+    h("section", { class: "rb-held", "data-k": "rb-held" }, h("span", { class: "rb-klein" }, "Seit " + datumText(r.erstes) + " im Kraftbuch"),
+      h("strong", { class: "rb-riesig zahl" }, String(r.n)), h("span", { class: "rb-unter" }, r.n === 1 ? "Training" : "Trainings"),
+      h("p", null, "Das sind etwa " + r.stunden + " Stunden Training, " + r.saetze + " Arbeitssätze und " + r.wdh.toLocaleString("de-DE") + " Wiederholungen.")),
+    h("div", { class: "rb-raster" },
+      kachel("tonnen", kgText(tonnen) + " t", "Bewegtes Gewicht", tonnenVergleich(r.tonnen), 1),
+      kachel("rekorde", String(r.rek), "Rekorde", r.rek ? "neue Bestwerte in deinen Sätzen" : "kommen mit der Zeit", 2),
+      r.liebling ? kachel("liebling", uebung(r.liebling.u).name, "Lieblingsübung", r.liebling.n + " Arbeitssätze", 3) : null,
+      r.zuwachs ? kachel("zuwachs", "+" + kgText(Math.round(r.zuwachs.kg * 2) / 2) + " kg", "Größter Kraftzuwachs", uebung(r.zuwachs.u).name + ", geschätztes Maximum von " + kgText(Math.round(r.zuwachs.von * 2) / 2) + " auf " + kgText(Math.round(r.zuwachs.bis * 2) / 2) + " kg", 4) : null,
+      kachel("serie", String(r.serie), r.serie === 1 ? "Woche am Stück" : "Wochen am Stück", "deine längste Serie", 5),
+      kachel("typ", ["Frühaufsteher", "Mittagstrainer", "Abendmensch"][r.zeit], "Dein Trainingstyp", "am liebsten " + TAG[r.tag] + "s", 6),
+      r.zusammen ? kachel("zusammen", String(r.zusammen), "Zusammen trainiert", "Trainings mit Freund:innen", 2) : null),
+    h("section", { class: "karte stapel" }, h("h2", null, "Trainings pro Monat"), h("p", { class: "klein leise" }, "Stärkster Monat: " + MON[r.monat] + " mit " + r.monate[r.monat] + " Trainings."),
+      h("div", { class: "rb-monate", role: "img", "aria-label": "Trainings pro Monat" }, r.monate.map((n, i) => h("div", { class: "rb-monat" + (i === r.monat ? " top" : "") }, h("span", { class: "rb-wert zahl" }, n ? String(n) : ""), h("i", { style: "height:" + Math.round((n / maxM) * 100) + "%" }), h("span", { class: "rb-m" }, MON[i].slice(0, 1)))))),
+    h("p", { class: "klein leise mitte" }, "Gerechnet nur aus deinen Trainings im Kraftbuch, ohne Mobility. Gewicht mal Wiederholungen ohne Aufwärmsätze.")];
+}

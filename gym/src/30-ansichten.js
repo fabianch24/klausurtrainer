@@ -43,7 +43,7 @@ if (typeof window !== "undefined") {
 // Zurück wie in einer App (ab 3.17, Fabian: „Nach rechts wischen geht zurück“ und „bei den Übungen kommt man wieder ganz nach oben“): Detailseiten merken,
 // woher man kam (Ansicht, Suche, Scrollstelle, wie viele Listeneinträge geladen waren). Zurück (Knopf, Wischen vom linken Rand, Zurück im Browser) stellt das wieder her.
 // Im Browser bekommt jede Detailseite einen Eintrag im Verlauf, damit das Wischen von Safari dasselbe tut.
-const DETAIL = new Set(["uebung", "tr", "vorlage", "meinplan", "plan", "essen", "mehr", "studien", "freund"]);
+const DETAIL = new Set(["rueckblick", "uebung", "tr", "vorlage", "meinplan", "plan", "essen", "mehr", "studien", "freund"]);
 S.stapel = [];
 function zeige(ansicht, para, o) {
   o = o || {};
@@ -140,10 +140,10 @@ function render() {
   if (S.ansicht === "fortschritt" && S.para.teil === "freunde") { S.ansicht = "feed"; } // ab 3.19 gehören Freunde zum Feed
   if (S.ansicht === "feed" && S.para.teil === "freunde") { S.ansicht = "profil"; S.para = {}; } // ab 3.26: statt „Aktivität“ das Profil
   const a = S.ansicht, inhalt = a === "verlauf" || a === "fortschritt" ? viewFortschritt() : a === "tr" ? viewTraining() : a === "uebungen" ? viewUebungen() : a === "uebung" ? viewUebung()
-    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : a === "essen" ? viewEssen() : a === "profil" ? viewProfil() : a === "freund" ? viewFreundProfil() : S.aktiv ? viewAktiv() : viewStart();
+    : a === "vorlage" ? viewVorlage() : a === "mehr" ? viewMehr() : a === "studien" ? viewStudien() : a === "plan" ? viewPlan() : a === "meinplan" ? viewMeinPlan() : a === "feed" ? viewFeed() : a === "essen" ? viewEssen() : a === "profil" ? viewProfil() : a === "freund" ? viewFreundProfil() : a === "rueckblick" ? viewRueckblick() : S.aktiv ? viewAktiv() : viewStart();
   // Ab 3.26 fünf Reiter wie in den großen Apps (Instagram, Strava, Hevy): Studien und Einstellungen stehen im Profil
   const tabs = [["training", "Training", "hantel"], ["fortschritt", "Fortschritt", "kurve"], ["feed", "Freunde", "leute"], ["uebungen", "Übungen", "liste"], ["profil", "Profil", "person"]];
-  const aktivTab = { tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training", essen: "training", mehr: "profil", studien: "profil", freund: "feed" }[a] || a;
+  const aktivTab = { rueckblick: "fortschritt", tr: "fortschritt", verlauf: "fortschritt", uebung: "uebungen", vorlage: "training", plan: "training", meinplan: "training", essen: "training", mehr: "profil", studien: "profil", freund: "feed" }[a] || a;
   // Bewegung (ab 3.6): Auftritte nur beim Wechsel, nicht bei jedem Neuzeichnen (render baut alles neu)
   const rein = S.neuAnsicht, dialogNeu = !!S.dialog && S.dialog !== S.dialogVorher, timerNeu = !!S.timer && S.timer !== S.timerVorher, hinweisNeu = !!S.hinweis && S.hinweis !== S.hinweisVorher;
   S.neuAnsicht = false; S.dialogVorher = S.dialog; S.timerVorher = S.timer; S.hinweisVorher = S.hinweis;

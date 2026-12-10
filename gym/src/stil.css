@@ -975,3 +975,34 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .tag-punkt.heute { color: var(--tinte); font-weight: 650; }
 .tag-punkt.heute:not(.an) i { box-shadow: inset 0 0 0 2px var(--blau); }
 .serie-text { color: var(--tinte-2); font-weight: 600; }
+/* ab 3.35: Jahresrückblick */
+.rueckblick-karte { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; text-align: left; border: 0; border-radius: 16px; padding: 16px 44px 16px 18px; color: #fff; font: inherit;
+  background: linear-gradient(135deg, #1b1f4b 0%, color-mix(in srgb, var(--blau) 85%, #000) 55%, #c2410c 130%); box-shadow: 0 10px 24px -14px rgba(20, 30, 90, .7); }
+.rueckblick-karte strong { font-size: 19px; font-weight: 650; }
+.rb-klein { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; font-weight: 600; }
+.rb-zeile { font-size: 14px; opacity: .9; }
+.rb-pfeil { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); opacity: .85; }
+.rb-held { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; padding: 28px 20px 22px; border-radius: 22px; color: #fff;
+  background: radial-gradient(120% 90% at 20% 0%, #4f46e5 0%, transparent 60%), radial-gradient(100% 80% at 100% 100%, #ea580c 0%, transparent 55%), #111633; }
+.rb-riesig { font-size: 76px; line-height: 1; font-weight: 700; letter-spacing: -.03em; margin-top: 8px; }
+.rb-unter { font-size: 17px; font-weight: 600; opacity: .9; }
+.rb-held p { margin: 12px 0 0; font-size: 15px; opacity: .88; max-width: 30em; }
+.rb-raster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.rb-kachel { display: flex; flex-direction: column; gap: 4px; padding: 14px; border-radius: 16px; min-width: 0; color: #fff; }
+.rb-kachel strong { font-size: 24px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.rb-kachel strong.lang { font-size: 18px; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+.rb-titel { font-size: 12px; font-weight: 600; opacity: .85; text-transform: uppercase; letter-spacing: .04em; }
+.rb-text { font-size: 13px; opacity: .9; line-height: 1.35; }
+.rb-f1 { background: linear-gradient(150deg, #2563eb, #1e3a8a); }
+.rb-f2 { background: linear-gradient(150deg, #d97706, #92400e); }
+.rb-f3 { background: linear-gradient(150deg, #db2777, #831843); }
+.rb-f4 { background: linear-gradient(150deg, #059669, #064e3b); }
+.rb-f5 { background: linear-gradient(150deg, #7c3aed, #3b0764); }
+.rb-f6 { background: linear-gradient(150deg, #0891b2, #164e63); }
+.rb-monate { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; height: 130px; align-items: end; }
+.rb-monat { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 3px; min-width: 0; }
+.rb-monat i { display: block; width: 100%; max-width: 22px; min-height: 2px; border-radius: 5px 5px 2px 2px; background: color-mix(in srgb, var(--blau) 45%, var(--blatt-2)); }
+.rb-monat.top i { background: var(--blau); }
+.rb-wert { font-size: 11px; color: var(--leise); }
+.rb-m { font-size: 11px; color: var(--leise); }
+.mitte { text-align: center; }

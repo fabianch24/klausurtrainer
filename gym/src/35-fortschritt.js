@@ -178,6 +178,7 @@ function viewFortschritt() {
   const letzt = kg[kg.length - 1], diff = kg.length > 1 ? Math.round((letzt.trend - kg[0].trend) * 10) / 10 : 0;
   return [kopf,
     h("div", { class: "kennzahlen" }, [[dieseWoche, dieseWoche === 1 ? "Training diese Woche" : "Trainings diese Woche"], [serieWochen(), "Wochen in Folge"], [rekorde30.length, "Rekorde in 30 Tagen"]].map(([z, t]) => h("div", { class: "kennzahl" }, h("strong", null, z), h("span", null, t)))),
+    rueckblickKarte(), // ab 3.35
     alle.length ? null : leer("Sobald du dein erstes Training beendest, siehst du hier deine Woche, deine Muskeln und deine Kraftkurven."),
     kalender(),
     h("section", { class: "karte stapel" }, h("h2", null, "Arbeitssätze pro Woche"), saeulen(wochenVerlauf(8))),
