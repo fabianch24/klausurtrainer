@@ -451,6 +451,9 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .lz-begriff dd { margin: 0; }
 .lz-folien summary { cursor: pointer; font-weight: 700; color: var(--fach); }
 .lz-folienliste { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.lz-chip { align-self: flex-start; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--blatt-2); color: var(--tinte-2); }
+.lz-chip.belegt { background: var(--fach); color: #fff; }
+.lz-chip.wichtig { font-weight: 700; }
 @media print { #himmel, #kopf, #tabs, #lage, .zurueck, .lz-kopf button, .lz-verz { display: none !important; } .lz-vl { break-inside: avoid-page; } }
 .md ul, .md ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .md li { min-width: 0; }

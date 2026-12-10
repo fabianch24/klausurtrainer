@@ -130,6 +130,7 @@ PRUEFUNGEN = [
      "details": [
          "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Das Aufgabenformat steht in den Folien bisher nicht, du rechnest mit Ankreuzen und offenen Fragen gemischt. Offene Antworten übst du am besten mit den Karteikarten. Die Fragen hier sind Übungsfragen, kein Abbild der Klausur.",
          "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
+         "Zur Klausurrelevanz sagen die Folien nichts Einzelnes. Als Orientierung gilt, was in den Überblicken und Karten steht, dazu die Pflichttexte aus der Vorlesung.",
          "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
     {"id": "bwa", "kurz": "Bildungswissenschaften", "code": "BW-A", "titel": "Bildungswissenschaften", "art": "Zwei Teile, eine Klausur",
      "datum": "2027-02-16", "termin": "Di 16.02.2027 · Zeitslots 8–18 Uhr · Westend",
@@ -141,7 +142,9 @@ PRUEFUNGEN = [
          "Die beiden Studienbereiche Unterricht, Diagnostik und Beratung (Sb1) sowie Erziehung und Innovation (Sb2) werden zusammen in einer Klausur geprüft (Moodle-FAQ „Worin besteht die Klausur?“ beider Teile).",
          "Die FAQ zu Unterricht, Diagnostik und Beratung nennt 5 Antwortmöglichkeiten pro Frage, die zu Erziehung und Innovation 4. Die Fragen hier folgen dem.",
          "Zulassung: aktive Teilnahme am Online-Tutorium, in beiden Teilen je mindestens 4 von 5 Aufgaben (Moodle-FAQ, fsA_Bildungswissenschaften-L1-2023.pdf S. 6).",
-         "Ab wie vielen richtigen Antworten die Klausur bestanden ist, steht in den Unterlagen nicht."]},
+         "Ab wie vielen richtigen Antworten die Klausur bestanden ist, steht in den Unterlagen nicht.",
+         "Widerspruch: Die Folie zur Klausur in Unterrichts-Vorlesung 1 (Folie 30) nennt etwa 20 Multiple-Choice-Fragen je Teil, die Moodle-FAQ 25 je Teil. Die Folien stammen noch aus dem Vorjahr, deshalb gilt die FAQ.",
+         "Hinweise der Lehrenden zur Vorbereitung: Pflichtlektüre lesen und regelmäßig zu den Vorlesungen kommen (Erziehung und Innovation, Vorlesung 1, Folie 38). Die selbst durchgearbeiteten Grundlagentexte bereiten „bestmöglich“ auf die Klausur vor (ebenda, Folie 37)."]},
     {"id": "fw1", "kurz": "Sprachwissenschaft", "code": "FW1", "titel": "Sprachwissenschaft", "art": "Modulprüfung, benotet",
      "datum": "2027-02-17", "termin": "Mi 17.02.2027 · 14–16 Uhr · Bockenheim H V + H VI",
      "format": "Schriftliche Klausur · größtenteils Multiple Choice",
@@ -149,13 +152,15 @@ PRUEFUNGEN = [
      "details": [
          "Format und Termin stehen in Vorlesung 1, Folien 13–14. Die Nachholklausur ist laut Vorlesung 7, Folie 3 am Di 23.03.2027, 10–12 Uhr in IG 411 (Vorlesung 1 nannte noch Mi 24.03.).",
          "Fotos eines alten Klausurbogens (inoffiziell, Claude/Lernzettel) zeigen zwei Aufgabenarten: „Kreuzen Sie alle zutreffenden Aussagen an“ zu einem konkreten Beispiel und Aussagen mit wahr/falsch. Die Fragen hier sind danach gebaut.",
-         "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht."]},
+         "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht.",
+         "Auf Folien ausdrücklich als Klausuraufgabe gekennzeichnet: Stimmhaftigkeit von Lauten (Vorlesung 3, Folie 51; Vorvorlesung wiederholt in Vorlesung 4, Folie 8)."]},
     # Arithmetik (ab 5.35): keine Klausur in diesem Semester. datum nur zum Sortieren (ganz hinten), die App zeigt „ohne Klausur“.
     {"id": "g1", "kurz": "Arithmetik", "code": "G1", "titel": "Arithmetik", "art": "Vorlesung und Übung", "ohneKlausur": True,
      "datum": "2027-09-30", "termin": "Keine Klausur in diesem Semester",
      "format": "Übungsblatt jede Woche, dienstags in der Übung vorzeigen",
      "module": ["g1-ari"],
-     "details": ["Die Modulklausur Arithmetik schreibst du in diesem Semester nicht. Hier stehen die Vorlesungen zum Nachlesen und Üben."]},
+     "details": ["Die Modulklausur Arithmetik schreibst du in diesem Semester nicht. Hier stehen die Vorlesungen zum Nachlesen und Üben.",
+         "Laut Vorlesung 1 (Folie 23) umfasst die Modulabschlussklausur Arithmetik und Geometrie, dauert 90 Minuten und ist eine Präsenzklausur. Die Übungen sind „zentrale Vorbereitung auf die Klausur“ (Folie 19), Literatur ist „unbedingt empfehlenswert“ (Folie 18)."]},
 ]
 
 
