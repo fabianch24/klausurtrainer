@@ -744,6 +744,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const [bild] = await Promise.all([p.waitForEvent('download'), p.click(k('tr-teilen'))]);
     const groesse = fs.statSync(await bild.path()).size;
     ok(/kraftbuch-.*\.jpg/.test(bild.suggestedFilename()) && groesse > 20000 && (await layout(p)).length === 0, breite + ' px: Training als Bild (ohne Teilen-Menü als Datei, ' + groesse + ' Bytes)');
+    await p.evaluate(() => window.__kb.zeige('profil')); await p.waitForSelector(k('erfolge'));
+    await p.click(k('erfolg-t10'));
+    ok(/an/.test(await p.getAttribute(k('erfolg-erst'), 'class')) && !/\ban\b/.test(await p.getAttribute(k('erfolg-t50'), 'class')) && /10 Trainings/.test(await p.textContent('body')) && (await layout(p)).length === 0, breite + ' px: Erfolge im Profil (erstes Training geschafft, 50 noch nicht) ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('mehr')); await p.waitForSelector(k('export-csv'));
     const [csv] = await Promise.all([p.waitForEvent('download'), p.click(k('export-csv'))]);
     const csvText = fs.readFileSync(await csv.path(), 'utf8');

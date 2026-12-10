@@ -247,3 +247,29 @@ function tabelleSpeichern() {
   const a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Trainings " + new Date().toISOString().slice(0, 10) + ".csv" });
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
+
+// Erfolge (ab 3.41, Vorbild: Abzeichen in Strava, Hevy und Apple Fitness): Medaillen im Profil, alle aus vorhandenen Daten gerechnet.
+// Freigeschaltete leuchten, die anderen zeigen den Fortschritt. Antippen nennt die Bedingung.
+function erfolge() {
+  const alle = trainingsNeu().filter((tr) => !tr.mobility), n = alle.length; let tonnen = 0, rek = 0, frueh = 0, spaet = 0, zus = 0; const ues = new Set();
+  for (const tr of alle) { const std = new Date(tr.start).getHours(); if (std < 8) frueh++; if (std >= 20) spaet++; if (tr.mit && tr.mit.length) zus++;
+    for (const x of tr.uebungen) for (const s of x.saetze) if (zaehlt(s)) { tonnen += (s.kg * s.wdh) / 1000; ues.add(x.u); if (s.rekord) rek++; } }
+  const wochen = [...new Set(alle.map((tr) => tagSchluessel(montag(tr.start))))].sort(); let serie = 0, lauf = 0, vor = null;
+  for (const w of wochen) { const t = new Date(w + "T12:00:00").getTime(); lauf = vor != null && Math.round((t - vor) / 6048e5) === 1 ? lauf + 1 : 1; serie = Math.max(serie, lauf); vor = t; }
+  const kg = gewichte(), koerper = kg.length ? kg[kg.length - 1].kg : 0, bank = rekorde("bankdruecken").kg;
+  const e = (id, icon, name, wert, ziel, text) => ({ id, icon, name, wert: Math.min(wert, ziel), ziel, an: wert >= ziel, text });
+  return [e("erst", "hantel", "Erstes Training", n, 1, "Ein Training beenden."), e("t10", "hantel", "10 Trainings", n, 10, "10 Trainings beenden."), e("t50", "hantel", "50 Trainings", n, 50, "50 Trainings beenden."),
+    e("t100", "pokal", "100 Trainings", n, 100, "100 Trainings beenden."), e("s4", "kurve", "4 Wochen am Stück", serie, 4, "4 Wochen hintereinander mindestens einmal trainieren."),
+    e("s12", "kurve", "12 Wochen am Stück", serie, 12, "12 Wochen hintereinander mindestens einmal trainieren."), e("ton10", "funken", "10 Tonnen", Math.floor(tonnen), 10, "Insgesamt 10 Tonnen bewegen (Gewicht mal Wiederholungen)."),
+    e("ton100", "funken", "100 Tonnen", Math.floor(tonnen), 100, "Insgesamt 100 Tonnen bewegen."), e("rek10", "stern", "10 Rekorde", rek, 10, "10 neue Bestwerte in Sätzen aufstellen."),
+    e("bank", "pokal", "Körpergewicht auf der Bank", koerper && bank >= koerper ? 1 : 0, 1, "Beim Bankdrücken einmal so viel wie dein Körpergewicht bewegen (Körpergewicht im Fortschritt eintragen)."),
+    e("vielfalt", "liste", "25 Übungen", ues.size, 25, "25 verschiedene Übungen trainieren."), e("frueh", "uhr", "Frühaufsteher", frueh, 10, "10 Trainings vor 8 Uhr beginnen."),
+    e("spaet", "uhr", "Nachteule", spaet, 10, "10 Trainings nach 20 Uhr beginnen."), e("zusammen", "leute", "Zusammen stark", zus, 5, "5 Trainings mit Freund:innen eintragen („Mit wem trainiert?“).")];
+}
+function erfolgeTeil() {
+  const liste = erfolge(), an = liste.filter((e) => e.an).length; if (!trainingsNeu().length) return null;
+  return h("section", { class: "stapel eng", "data-k": "erfolge" }, h("div", { class: "zeile" }, h("h2", { class: "abschnitt dehn" }, "Erfolge"), h("span", { class: "klein leise" }, an + " von " + liste.length)),
+    h("div", { class: "erfolge-raster" }, liste.map((e) => h("button", { type: "button", class: "erfolg" + (e.an ? " an" : ""), "data-k": "erfolg-" + e.id, "aria-label": e.name + (e.an ? ", geschafft" : ", " + e.wert + " von " + e.ziel),
+      onclick: () => { S.hinweis = e.name + ": " + e.text + (e.an ? " Geschafft!" : " Stand: " + e.wert + " von " + e.ziel + "."); render(); } },
+      h("span", { class: "medaille" }, ic(e.icon), e.an ? null : h("i", { style: "--p:" + Math.round((e.wert / e.ziel) * 100) })), h("span", { class: "erfolg-name" }, e.name)))));
+}

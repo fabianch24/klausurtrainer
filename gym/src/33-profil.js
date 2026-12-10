@@ -129,6 +129,7 @@ function viewProfil() {
         : h("div", { class: "stapel eng" }, h("p", { class: "klein leise" }, "Melde dich an, dann sind deine Trainings auf allen Geräten gesichert und du kannst mit Freunden posten."), knopf("Mit Google anmelden", anmelden, "anmelden", "haupt"),
           S.fehler ? h("p", { class: "fehler klein" }, S.fehler) : null)),
     uebernahmeKarte(),
+    erfolgeTeil(), // ab 3.41
     ich ? h("section", { class: "stapel eng" }, h("h2", { class: "abschnitt" }, "Beiträge"), postRaster(meine, "Noch keine Posts. Teile dein nächstes Training im Feed.")) : null];
 }
 // Menü oben rechts wie bei Instagram (Fabian: „das unter den Beiträgen mag ich nicht“): Studien, Plan, Essen, Einstellungen
