@@ -1,0 +1,432 @@
+{
+ "quelle": "a432ff2d2fd77c3b",
+ "art": 2,
+ "folien": 52,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel",
+   "punkte": [
+    "Einführung in Unterricht, Diagnostik und Beratung: Lehrkraftgesteuerte Methoden."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick über die Vorlesungsthemen von den Grundlagen bis zur Diagnostik."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heute",
+   "punkte": [
+    "Inhalte der Sitzung zu lehrkraftgesteuerten Methoden der Unterrichtsgestaltung."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturhinweise zu Psychologie des Unterrichts und Unterrichtsmethoden."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Grundlagen der Unterrichtsgestaltung",
+   "punkte": []
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Unterrichtsangebot: Begriffsklärung",
+   "punkte": [
+    "**Oberflächenmerkmale**: Organisationsformen, Methoden, Medien & Technologien sowie Sozialformen & Praktiken.",
+    "**Tiefenmerkmale**: Eigentliche Lehr-Lernprozesse im Unterricht."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Was ist eine „Methode“?",
+   "punkte": [
+    "Übergeordnete Muster zur Planung und Umsetzung längerer, geschlossener Unterrichtssequenzen.",
+    "Umfassen Handlungsmuster von Lehrkräften und nutzen verschiedene **Sozialformen** (Einzel-, Gruppen-, Partnerarbeit)."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Welche Methode ist das?",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 10,
+   "titel": "Eingesetzte Methoden",
+   "punkte": [
+    "Ergebnisse einer Befragung von 720 bayerischen Lehrkräften aller Schulformen zum Methodeneinsatz."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Gibt es die „richtige“ Methode?",
+   "punkte": [
+    "Methodenwahl hängt wie bei Werkzeugen von der jeweiligen Aufgabe und den Materialien ab.",
+    "Vor- und Nachteile richten sich nach Lernzielen; **Methodenvielfalt** ist entscheidend.",
+    "Erfolg hängt nicht von einer bestimmten Methode ab, sondern von deren fach- und situationsgerechter Umsetzung."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Gibt es die „richtige“ Methode?",
+   "punkte": [
+    "Methoden haben Vor- und Nachteile (lerntheoretische Verortung, Zielsetzungen); unterschiedliche Lernziele erfordern verschiedene Methoden.",
+    "**Methodenvielfalt**: Erfolgreiche Lehrkräfte nutzen Methoden situations- und gegenstandsangemessen.",
+    "Empirie zeigt: Nicht die Methode per se entscheidet, sondern deren Umsetzung (z. B. Helmke, 2013; Meyer, 2004; Weinert, 1996, 1999)."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Übersicht lehrkraftgeleitete Methoden",
+   "punkte": [
+    "Beispiele: **Vortrag**, **Direkte Instruktion**, **fragend-entwickelndes Gespräch** und **dialogische Gesprächsführung**."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Vortrag",
+   "punkte": []
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Übersicht: Vortrag",
+   "punkte": [
+    "Fokussierung auf die Methode Vortrag."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Der Vortrag: Grundidee",
+   "punkte": [
+    "Typische Form des darbietenden Unterrichts mit vorbereiteter Präsentation und visuellen Mitteln.",
+    "Geeignet, um allen Lernenden gleichzeitig klar umschriebene und didaktisch aufbereitete Inhalte zu vermitteln."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Der Vortrag: Wichtig zu beachten!",
+   "punkte": [
+    "Aufmerksamkeit steuern, z. B. durch einen **Advance Organizer**.",
+    "Kapazitätsgrenzen des Arbeitsgedächtnisses beachten (Strukturierung, kein Übermaß an Tempo/Information).",
+    "Überführung ins Langzeitgedächtnis durch Visualisierungen, Verknüpfungen und Zeit unterstützen."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Vortrag im Frontalunterricht",
+   "punkte": [
+    "Phasen: (1) Darbieten, (2) Konstruktives Durcharbeiten, (3) Übendes Wiederholen, (4) Problemorientiertes Anwenden.",
+    "Lehrkraft als Expert:in erklärt Inhalte und leitet Übungen ab.",
+    "Zerlegung von Informationen in verarbeitbare Einheiten für Wiederholungs- und Elaborationsprozesse."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Wer macht den besseren Unterricht?",
+   "punkte": [
+    "Exkurs zum **Doktor-Fox-Effekt** betreffend das nonverbale Verhalten von Lehrkräften."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Doktor-Fox-Effekt",
+   "punkte": [
+    "Studie von Naftulin et al. (1973): Ein Schauspieler präsentiert fachlichen Unsinn mit hoher Expressivität.",
+    "Verzerrungsphänomen: **Oberflächenmerkmale** wie Enthusiasmus täuschen über tatsächliche Fachkompetenz hinweg."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Doktor-Fox-Effekt (Forts.)",
+   "punkte": [
+    "Verzerrungsphänomen bei der Beurteilung von Lehrenden.",
+    "Oberflächenmerkmale (**Enthusiasmus**, **Charisma**) täuschen höhere Kompetenz vor.",
+    "Im weiteren Sinne: Hohe **Expressivität** und wahrgenommener Enthusiasmus beeinflussen Merkmale der Schülerinnen und Schüler."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Theoretische Erklärungsansätze",
+   "punkte": [
+    "**Emotionale Ansteckung**: Positive Emotionen der Lehrkraft steigern Wohlbefinden und Motivation.",
+    "**Verführung**: Ausstrahlung erhöht die Lernbereitschaft und Anstrengung.",
+    "**Non-verbale Botschaften**: Unterstreichen Inhalte und halten die Aufmerksamkeit aufrecht.",
+    "Bislang nur wenige Befunde zu langfristigen Lerneffekten."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Fragend-entwickelndes Gespräch",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Übersicht: Gesprächsführung",
+   "punkte": [
+    "Fokussierung auf das fragend-entwickelnde Gespräch."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Beispiel Unterrichtsgespräch",
+   "punkte": []
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Stunde 1 (Unterrichtstranskript)",
+   "punkte": [
+    "Dialog zwischen Schüler (S) und Lehrperson (L) über die Spiegelung des Matterhorns im See.",
+    "Frage der Lehrperson nach Auffälligkeiten bei seitenverkehrter Betrachtung.",
+    "Schülerantwort: „Es ist symmetrisch.“ (Pauli, 2006)."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Fragend-entwickelndes Gespräch: Grundidee",
+   "punkte": [
+    "Klassische Form im Sinne eines **sokratischen Dialogs** und am häufigsten genutzte Methode.",
+    "Lehrkraft moderiert ein Problem und versucht, gemeinsam mit der Klasse die Lösung zu erarbeiten.",
+    "Ziel: Anregung von Erkenntnisprozessen bei den Schülerinnen und Schülern durch gezielte Fragen."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Unterrichtsvideo",
+   "punkte": [
+    "Verweis auf ein Videobeispiel für ein fragend-entwickelndes Gespräch."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 30,
+   "titel": "Beispiel Unterrichtsentwurf",
+   "punkte": [
+    "Analyse eines Entwurfs zur Einführung gebrochenrationaler Funktionen in Klasse 10.",
+    "Einordnung nach Stoffstruktur, Lehrkraft-Schüler-Interaktion, Medien, Lernzielen und Kognitiver Aktivierung."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Das fragend-entwickelnde Gespräch: Eine schwierige Aufgabe",
+   "punkte": [
+    "Zitat (Baumert, 2002): Lehrkraft steht vor dem Balanceakt zwischen festem Stundenziel und offener Gesprächssituation",
+    "Aufgrund des schnellen Wechselspiels können Schülerbeiträge oft nicht überlegt ausgewählt und geordnet werden",
+    "Schüler:innen müssen einen Argumentationsgang mitgestalten, dessen Ziel sie nicht kennen, was zu assoziativem Herantasten führt"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Das fragend-entwickelnde Gespräch: Probleme",
+   "punkte": [
+    "Sehr anspruchsvoll ohne feste Struktur; erfordert hohe Flexibilität der Lehrkraft",
+    "Oft nur scheinbare Offenheit, große Unvorhersagbarkeit und eng geführte Abfolge nach dem **IRE-Schema** (Mehan, 1979)",
+    "Geringe Partizipation und Risiko einer fehlerfeindlichen Kultur (Pauli, 2006; 2010)"
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "5.1.4 Dialogische Gesprächsführung",
+   "punkte": [
+    "Abschnitt 5.1.4: **Dialogische Gesprächsführung**"
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Übersicht: Beispiele lehrkraftgeleitete Methoden",
+   "punkte": [
+    "Einordnung der **dialogischen Gesprächsführung** als lehrkraftgeleitete Methode"
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Verortung im Didaktischen Dreieck",
+   "punkte": [
+    "Einordnung im **Didaktischen Dreieck** nach Reusser (2005)"
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Problemorientierung im Unterrichtsgespräch",
+   "punkte": [
+    "Qualität des Klassendiskurses (Pauli, 2006): Anregung kognitiver/metakognitiver Prozesse, interaktive Qualität und gemeinschaftsbildende Aspekte",
+    "1. Anspruchsvolle, offene Problemstellungen formulieren (keine Pseudo-Fragen, kontroverse Themen)",
+    "2. Schüler:innenpartizipation sichern (z. B. **Think-Pair-Share**, Meldekette)",
+    "3. Kognitive Aktivierung hoch halten (vgl. Kunter & Trautwein, 2026)"
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Dialogische Unterrichtsgespräche",
+   "punkte": [
+    "Auch bezeichnet als **accountable talk** oder **dialogic teaching** (Mercer, 2019; Gröschner et al., 2022)",
+    "Geteilte Verantwortlichkeit für Gesprächsgestaltung; Lehrkraft tritt aus bewertender Funktion zurück",
+    "Partizipatives Verhalten, Orientierung an Kompetenzzielen und Nutzung von Fachsprache",
+    "Positive Effekte auf Lernleistung, Motivation und Interesse (Resnick et al., 2010; Howe et al., 2019; Mercer et al., 2009)"
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "5.1.5 Direkte Instruktion",
+   "punkte": [
+    "Abschnitt 5.1.5: **Direkte Instruktion**"
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 40,
+   "titel": "Übersicht: Beispiele lehrkraftgeleitete Methoden",
+   "punkte": [
+    "Einordnung der **Direkten Instruktion** als lehrkraftgeleitete Methode"
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Die direkte Instruktion: Grundidee",
+   "punkte": [
+    "Entwickelt von Rosenshine und Stevens (1986); basiert auf dem **Informationsverarbeitungsansatz**",
+    "Ziel 1: Aufmerksamkeit auf relevante Inhalte lenken (**lehrkraftgeleitete Instruktion/Input**)",
+    "Ziel 2: Verarbeitung des Gelernten ermöglichen (**Übung und Feedback**)",
+    "Ziel 3: Späteren Abruf des Gelernten erleichtern durch Übungen"
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Die direkte Instruktion: Vier Phasen",
+   "punkte": [
+    "1. **Einführung**: Zusammenfassung und Wiederholung gelernter Inhalte",
+    "2. **Darbietung**: Darstellung neuer Lernziele/-inhalte durch Lehrervortrag etc.",
+    "3. **Übungsphase in der Gruppe**: Mit Fragen, Beteiligung aller und direktem Feedback",
+    "4. **Individuelle Übungsphase**: Mit klarer Anleitung und korrigierendem Feedback"
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Die direkte Instruktion: Beispiel",
+   "punkte": [
+    "Anwendung zur Leseförderung für funktionale Analphabeten (Engel, Hintz, & Scholz, 2009)",
+    "Verweis auf das ABC-Projekt und ein Praxisbeispiel (Lerneinheit Obst und Gemüse)"
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Direkte Instruktion im Religionsunterricht",
+   "punkte": [
+    "Kontextualisierung der Direkten Instruktion im Religionsunterricht (Kunter & Trautwein, 2018)"
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Unterschiede: Direkte Instruktion vs. herkömmlicher Frontalunterricht",
+   "punkte": [
+    "**Direkte Instruktion (DI)**: Binnendifferenzierung, angeleitetes Üben, Offenlegung der Lernziele, hohe Phasenstruktur",
+    "**Herkömmlicher Frontalunterricht (hFr)**: Lehrperson steuert stärker, keine Differenzierung, Darbieten als Hauptgeschehen",
+    "Empirie: DI ist sehr wirksam (Hattie, 2023); hFr zeigt wenig nachhaltigen Lernerfolg (Harter et al., 2009)"
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Die direkte Instruktion: Empirische Befunde",
+   "punkte": [
+    "Sehr gut erforscht mit positiven Lernerfolgen (Grünke, 2006; Hattie, 2023; Rosenshine & Meister, 1994)",
+    "Besonders geeignet bei geringen Vorkenntnissen oder Lernschwierigkeiten",
+    "Ideal für hoch strukturierte Inhalte, die sich gut in Teilbereiche gliedern lassen"
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Literaturverzeichnis",
+   "punkte": [
+    "Literaturangaben u. a. zu Harter et al. (2009), Hattie (2015, 2023), Helmke (2002), Howe et al. (2019), Klieme et al. (2001), Kunter & Trautwein, Mehan (1979) und Meyer (1987)."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Literaturverzeichnis",
+   "punkte": [
+    "Literaturangaben u. a. zu Meyer (2003, 2006), Mercer (2019), Mercer et al. (2009), Naftulin et al. (1973) sowie Pauli (2006, 2010)."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Literaturverzeichnis",
+   "punkte": [
+    "Literaturangaben u. a. zu Resnick et al. (2010), Reusser (2005), Rosenshine & Meister (1994), Rosenshine & Stevens (1986), Veenman et al. (2000), Wagenschein (1968) und Weinert & Helmke (1996)."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Literaturverzeichnis",
+   "punkte": [
+    "Literaturangaben zu Weinert (1999) sowie Wiechmann (2011) und Wiechmann & Wildhirt (2016)."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Abschlussfolie",
+   "punkte": [
+    "Vielen Dank für Ihre Aufmerksamkeit!"
+   ]
+  }
+ ]
+}

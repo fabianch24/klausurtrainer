@@ -1687,6 +1687,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-09T07:20"
+  },
+  "1ZXL-yaTrvFmHYeIVTopu9QKbMdtFIKKq": {
+   "name": "09_Unterrichtsgestaltung I WiSe26_27.pdf",
+   "ort": "BW-A Sb1/Vorlesungen/Vorlesung 09",
+   "ergebnis": "einheit",
+   "nr": 9,
+   "titel": "Lehrkraftgesteuerte Methoden",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v09.json",
+    "material/sb1-v09.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-10T07:22"
   }
  }
 }
