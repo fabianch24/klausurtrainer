@@ -1,0 +1,286 @@
+{
+ "quelle": "1d21073de1a4b083",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "worum": "In der Arithmetik geht es um das Lernen und Lehren von Zahlen, Grundrechenarten und Rechenverfahren im Mathematikunterricht der Grundschule. Lehramtsstudierende lernen, wie Kinder Zahlbegriffe entwickeln, Rechenstrategien aufbauen und mathematische Zusammenhänge verstehen. Neben den fachlichen Grundlagen wie den Zahlaspekten oder Stellenwertsystemen behandelt das Fach didaktische Prinzipien für einen verständnisorientierten Unterricht. Zudem werden unterschiedliche Rechenwege – von eigenen Strategien bis zu festen Schriftverfahren – analysiert.",
+ "faden": "Ausgehend von den Zielen des Mathematikunterrichts und lerntheoretischen Grundlagen wird zunächst der Zahlbegriff mit seinen verschiedenen Aspekten aufgebaut. Darauf folgen das Zählen sowie der Aufbau unseres Stellenwertsystems, die als Fundament für alle weiteren Rechenoperationen dienen. Anschließend werden die vier Grundrechenarten – Addition, Subtraktion, Multiplikation und Division – mit ihren jeweiligen Grundvorstellungen und Rechengesetzen erarbeitet. Auf diesem Verständnis bauen die halbschriftlichen Rechenstrategien auf, bei denen flexibel mit Ganzzahlen operiert wird. Den Abschluss bilden die schriftlichen Rechenverfahren, die als feste Handlungsanweisungen, sogenannte Algorithmen, das Rechnen mit einzelnen Ziffern strukturieren.",
+ "themen": [
+  {
+   "titel": "Grundlagen und Didaktik des Mathematikunterrichts",
+   "erklaerung": "Die Mathematikdidaktik erforscht, wie Menschen Mathematik lernen und lehren. Lernen kann aus verschiedenen mathematikdidaktischen Blickwinkeln betrachtet werden. In der konstruktivistischen Sichtweise bauen Lernende ihr Wissen aktiv durch Eigenaktivität auf. Dabei passen sie neue Erfahrungen an bestehende Denkmuster an, was als Assimilation bezeichnet wird, oder verändern ihre Denkmuster bei Gegenwind, was man Akkommodation nennt. Didaktische Prinzipien helfen dabei, Unterricht passend zu gestalten. Nach dem Operativen Prinzip erfolgen Handlungen an konkreten Objekten. Das E-I-S-Prinzip beschreibt, dass Lernende Inhalte über drei Repräsentationsmodi darstellen können: enaktiv durch Handeln, ikonisch durch Bilder und symbolisch durch Zeichen oder Sprache.",
+   "beispiel": "Kinder legen Rechenaufgaben zuerst mit Plättchen auf den Tisch (enaktiv), zeichnen danach Punkte in ihr Heft (ikonisch) und schreiben schließlich die dazugehörige Aufgabe mit Ziffern auf (symbolisch).",
+   "begriffe": [
+    {
+     "begriff": "Mathematikdidaktik",
+     "einfach": "Die Wissenschaft vom Lernen und Lehren der Mathematik."
+    },
+    {
+     "begriff": "Assimilation",
+     "einfach": "Das Einfügen neuer Erfahrungen in bereits vorhandene Denkmuster."
+    },
+    {
+     "begriff": "Akkommodation",
+     "einfach": "Die Anpassung eigener Denkmuster, wenn neue Erfahrungen nicht hineinpassen."
+    },
+    {
+     "begriff": "Operatives Prinzip",
+     "einfach": "Ein Grundsatz, nach dem mathematische Erkenntnisse durch gezieltes Handeln an Objekten gewonnen werden."
+    },
+    {
+     "begriff": "E-I-S-Prinzip",
+     "einfach": "Ein Modell, das mathematische Darstellungen in handlungsspezifische, bildliche und symbolische Formen unterteilt."
+    }
+   ],
+   "vorlesungen": [
+    2,
+    6
+   ]
+  },
+  {
+   "titel": "Zahlaspekte und Zahlbegriffsentwicklung",
+   "erklaerung": "Zahlen haben im Alltag ganz unterschiedliche Bedeutungen, die als Zahlaspekte bezeichnet werden. Der Kardinalzahlaspekt beschreibt Anzahlen und gibt Antwort auf die Frage nach dem Wie-Viel. Der Ordinalzahlaspekt umfasst Plätze in einer Reihenfolge als Ordnungszahl sowie die Nutzung im Zählprozess als Zählzahl. Der Maßzahlaspekt verbindet Zahlen mit Einheiten wie Geld oder Längen. Beim Operatoraspekt drückt eine Zahl die Vielfachheit einer Handlung aus. Wenn mit Zahlen nach Regeln gerechnet wird, spricht man vom Rechenzahlaspekt, der in algebraisch und algorithmisch unterteilt wird. Der Kodierungsaspekt dient zum Unterscheiden, während der Relationale Zahlaspekt Lagebeziehungen beschreibt. Die Entwicklung des Zahlbegriffs verläuft über mehrere Stufen von einfachen Basisfertigkeiten bis hin zum Verständnis von Mengenrelationen.",
+   "beispiel": "Wenn ein Kind sagt, dass es den 1. Platz beim Lauf gewonnen hat, nutzt es den Ordinalzahlaspekt, genauer gesagt die Ordnungszahl.",
+   "begriffe": [
+    {
+     "begriff": "Kardinalzahlaspekt",
+     "einfach": "Die Bedeutung einer Zahl als Antwort auf die Frage nach der Anzahl."
+    },
+    {
+     "begriff": "Ordinalzahlaspekt",
+     "einfach": "Die Bedeutung einer Zahl zur Kennzeichnung einer Stelle in einer Reihenfolge oder beim Zählen."
+    },
+    {
+     "begriff": "Maßzahlaspekt",
+     "einfach": "Die Verwendung von Zahlen zusammen mit einer Größeneinheit."
+    },
+    {
+     "begriff": "Operatoraspekt",
+     "einfach": "Die Verwendung einer Zahl zur Angabe, wie oft eine Handlung wiederholt wird."
+    },
+    {
+     "begriff": "Rechenzahlaspekt",
+     "einfach": "Die Nutzung von Zahlen zum Ausführen von Rechenoperationen oder Regeln."
+    },
+    {
+     "begriff": "Kodierungsaspekt",
+     "einfach": "Die Verwendung von Zahlen als Bezeichnung oder Identifikation ohne Mengenbedeutung."
+    },
+    {
+     "begriff": "Relationaler Zahlaspekt",
+     "einfach": "Die Beschreibung von Lagebeziehungen zwischen Zahlen auf einem Zahlenstrahl."
+    }
+   ],
+   "vorlesungen": [
+    3
+   ]
+  },
+  {
+   "titel": "Zählen und Anzahlerfassung",
+   "erklaerung": "Um Anzahlen zu bestimmen, müssen Kinder nicht immer zählen. Bei der simultanen Anzahlerfassung werden ungeordnete Objekte bis zu einer Menge von etwa 3 bis 5 Elementen auf einen Blick erfasst. Sind die Objekte strukturiert, gelingt dies auch bei größeren Mengen durch die quasi-simultane Anzahlerfassung über das Bilden von Teilmengen. Beim richtigen Zählen wenden Kinder mathematische Zählprinzipien an. Dazu gehören die How-to-count-Prinzipien für den Ablauf des Zählens und die What-to-count-Prinzipien dafür, was gezählt werden kann. Mathematisch betrachtet ist Zählen eine bijektive Abbildung, also eine eindeutige Eins-zu-Eins-Zuordnung zwischen Elementen einer Menge und den Zahlwörtern. Die Entwicklung der Zahlwortreihe verläuft schrittweise von einer unstrukturierten Ganzheit bis hin zur flexiblen Nutzung in beide Richtungen.",
+   "beispiel": "Ein Kind erkennt auf einem Spielwürfel sofort die Augenzahl 6, weil die Punkte in einer bekannten Anordnung liegen, ohne sie einzeln abzuzählen.",
+   "begriffe": [
+    {
+     "begriff": "Simultane Anzahlerfassung",
+     "einfach": "Das Erfassen einer kleinen Menge von Objekten auf einen einzigen Blick ohne Zählen."
+    },
+    {
+     "begriff": "Quasi-simultane Anzahlerfassung",
+     "einfach": "Das rasche Erkennen einer Objektmenge durch gedankliches Aufteilen strukturierter Anordnungen."
+    },
+    {
+     "begriff": "How-to-count-Prinzipien",
+     "einfach": "Regeln, die beschreiben, wie der Vorgang des Zählens korrekt durchgeführt wird."
+    },
+    {
+     "begriff": "What-to-count-Prinzipien",
+     "einfach": "Regeln, die festlegen, welche Objekte überhaupt gezählt werden können."
+    },
+    {
+     "begriff": "Bijektive Abbildung",
+     "einfach": "Eine genaue Paarzuordnung, bei der jedem Element der einen Menge exakt ein Element der anderen Menge entspricht."
+    }
+   ],
+   "vorlesungen": [
+    4
+   ]
+  },
+  {
+   "titel": "Stellenwertsysteme und das Dezimalsystem",
+   "erklaerung": "Zahlsysteme dienen der Darstellung von Zahlen. Unser heutiges Dezimalsystem basiert auf dem Stellenwertprinzip, bei dem der Wert einer Ziffer von ihrer Stelle innerhalb der Ziffernfolge abhängt. Im Dezimalsystem erfolgt die Bündelung immer in Zehnerschritten nach Potenzen der Zahl 10. Leere Stellen werden durch die Ziffer Null gekennzeichnet, was das schriftliche Rechnen stark erleichtert. Historische Systeme funktionierten anders: Das ägyptische Zahlsystem nutzte reine Bündelungen ohne Stellenwert. Die römische Zahlschrift arbeitete weitgehend ohne feste Positionen und nutzte eine alternierende Fünfer- und Zweierbündelung ohne eigene Null. Das babylonische Sexagesimalsystem war hingegen ein Stellenwertsystem zur Basis 60.",
+   "beispiel": "In der Zahl 22 bedeutet die linke 2 genau zwei Zehner (20), während die rechte 2 nur zwei Einer darstellt.",
+   "begriffe": [
+    {
+     "begriff": "Stellenwertprinzip",
+     "einfach": "Ein Prinzip, bei dem der Wert einer Ziffer durch ihre Position innerhalb der Zahl bestimmt wird."
+    },
+    {
+     "begriff": "Dezimalsystem",
+     "einfach": "Unser Zählsystem, das auf Bündelungen von Zehnergruppen aufbaut."
+    },
+    {
+     "begriff": "Römische Zahlschrift",
+     "einfach": "Ein historisches Schreibsystem für Zahlen mit Buchstaben, das keine Null besitzt."
+    },
+    {
+     "begriff": "Sexagesimalsystem",
+     "einfach": "Ein altes Zahlsystem, das auf Bündelungen zur Basis 60 beruht."
+    }
+   ],
+   "vorlesungen": [
+    5
+   ]
+  },
+  {
+   "titel": "Grundrechenarten: Addition und Subtraktion",
+   "erklaerung": "Für ein rechnerisches Verständnis der Addition und Subtraktion müssen Kinder Grundvorstellungen aufbauen, die Mathematik mit Alltagssituationen verbinden. Grundvorstellungen lassen sich nach der Situationsdynamik in dynamische Abläufe und statische Zustände sowie nach Mengenbeziehungen einteilen. Bei der Addition unterscheiden wir dynamisch das Hinzufügen, statisch das Vereinigen sowie das Ausgleichen und Vergleichen. Bei der Subtraktion gibt es das dynamische Abziehen, das statische Teil-Ganzes-Verhältnis sowie das Ergänzen und Erfassen von Unterschieden. Um vom reinen Zählen wegzukommen, lernen Kinder systematische Ableitungsstrategien. Dazu nutzen sie mathematische Gesetzmäßigkeiten wie das Kommutativgesetz für Tauschaufgaben oder das Assoziativgesetz zur Umgruppierung von Summanden.",
+   "beispiel": "Rechnet ein Kind die Aufgabe 2 + 7, indem es sie mithilfe des Kommutativgesetzes in die einfachere Tauschaufgabe 7 + 2 umwandelt, nutzt es eine Ableitungsstrategie.",
+   "begriffe": [
+    {
+     "begriff": "Grundvorstellungen",
+     "einfach": "Inhaltliche Deutungen mathematischer Operationen, die eine Verbindung zu realen Situationen herstellen."
+    },
+    {
+     "begriff": "Kommutativgesetz",
+     "einfach": "Das Vertauschungsgesetz, nach dem Summanden bei der Addition beliebig vertauscht werden dürfen."
+    },
+    {
+     "begriff": "Assoziativgesetz",
+     "einfach": "Das Verbindungsgesetz, nach dem Klammern bei der Addition beliebig gesetzt oder weggelassen werden können."
+    },
+    {
+     "begriff": "Ableitungsstrategien",
+     "einfach": "Denkwege, um schwierige Rechenaufgaben aus bekannten, einfacheren Aufgaben herzuleiten."
+    }
+   ],
+   "vorlesungen": [
+    6
+   ]
+  },
+  {
+   "titel": "Grundrechenarten: Multiplikation und Division",
+   "erklaerung": "Auch für die Multiplikation und Division werden verschiedene Grundvorstellungen unterschieden. Die zeitlich-sukzessive Vorstellung betrachtet die Multiplikation als Handlung, die zeitlich nacheinander wiederholt wird, oder als wiederholte Addition. Die räumlich-simultane Vorstellung beschreibt die gleichzeitige Anordnung gleicher Mengen in Rastern. Die kombinatorische Vorstellung ermittelt alle Verknüpfungsmöglichkeiten aus zwei Mengen. Bei der Division unterscheidet man im Wesentlichen die Grundvorstellungen des Aufteilens und des Verteilens. Mathematisch gelten für die Multiplikation das Kommutativgesetz, das Assoziativgesetz und das Distributivgesetz, welches das Aufteilen von Faktoren auf Summanden regelt.",
+   "beispiel": "Wer 12 Kekse gerecht an 3 Kinder verteilt, nutzt die Grundvorstellung des Verteilens bei der Division.",
+   "begriffe": [
+    {
+     "begriff": "Zeitlich-sukzessive Vorstellung",
+     "einfach": "Die Deutung der Multiplikation als eine Handlung, die mehrmals nacheinander ausgeführt wird."
+    },
+    {
+     "begriff": "Räumlich-simultane Vorstellung",
+     "einfach": "Die Deutung der Multiplikation als ein gleichzeitig sichtbares Raster oder Muster."
+    },
+    {
+     "begriff": "Kombinatorische Vorstellung",
+     "einfach": "Die Bestimmung aller möglichen Paarverbindungen zwischen Elementen zweier Mengen."
+    },
+    {
+     "begriff": "Distributivgesetz",
+     "einfach": "Das Verteilungsgesetz, das beschreibt, wie Klammern bei der Multiplikation mit einer Summe aufgelöst werden."
+    },
+    {
+     "begriff": "Aufteilen",
+     "einfach": "Eine Grundvorstellung der Division, bei der gemessen wird, wie oft eine feste Gruppengröße hineinpasst."
+    },
+    {
+     "begriff": "Verteilen",
+     "einfach": "Eine Grundvorstellung der Division, bei der eine Gesamtmenge schrittweise auf eine feste Anzahl von Empfängern aufgeteilt wird."
+    }
+   ],
+   "vorlesungen": [
+    7
+   ]
+  },
+  {
+   "titel": "Halbschriftliches und schriftliches Rechnen",
+   "erklaerung": "Beim halbschriftlichen Rechnen nutzen Kinder flexible Rechenwege mit Zahlganzen und schreiben sich Eigene Zwischenschritte auf. Es lassen sich drei Hauptstrategien unterscheiden: das schrittweise Rechnen, das stellenweise Rechnen nach Zehnern und Einern sowie das Ableiten. Das Ableiten teilt sich auf in das Vereinfachen, bei dem eine gleichwertige Aufgabe gewählt wird, und das Nutzen einer Hilfsaufgabe, bei der am Ende korrigiert werden muss. Demgegenüber steht das schriftliche Rechnen. Hier wird ein fester Algorithmus angewendet, der ziffernorientiert Schritt für Schritt abläuft. Ein Algorithmus ist ein geordneter Vorgehensplan aus klar festgelegten Schritten, der verlässlich zur Lösung führt.",
+   "beispiel": "Ein Kind rechnet die Aufgabe 49 + 25 halbschriftlich über die Hilfsaufgabe 50 + 25 = 75 und zieht danach den 1 zu viel addierten Einer ab, um 74 zu erhalten.",
+   "begriffe": [
+    {
+     "begriff": "Halbschriftliches Rechnen",
+     "einfach": "Ein flexibles Rechenverfahren mit ganzen Zahlen, bei dem Teilschritte individuell notiert werden."
+    },
+    {
+     "begriff": "Schrittweises Rechnen",
+     "einfach": "Eine halbschriftliche Strategie, bei der eine Zahl zerlegt und nacheinander verrechnet wird."
+    },
+    {
+     "begriff": "Stellenweises Rechnen",
+     "einfach": "Eine halbschriftliche Strategie, bei der Zahlen nach ihren Stellenwerten getrennt verrechnet werden."
+    },
+    {
+     "begriff": "Vereinfachen",
+     "einfach": "Das Abändern einer Aufgabe in eine gleichwertige Ersatzaufgabe ohne anschließendes Zurückrechnen."
+    },
+    {
+     "begriff": "Hilfsaufgabe",
+     "einfach": "Das Rechnen einer einfacheren Nachbaraufgabe, deren Ergebnis anschließend noch korrigiert werden muss."
+    },
+    {
+     "begriff": "Algorithmus",
+     "einfach": "Eine eindeutige und schrittweise Handlungsanweisung zur Lösung einer Aufgabe."
+    }
+   ],
+   "vorlesungen": [
+    8,
+    9
+   ]
+  }
+ ],
+ "merken": [
+  {
+   "text": "Das Modul L1M-G1 besteht aus Arithmetik & Diagnose sowie Geometrie und ist die zwingende Voraussetzung für alle weiteren Mathematikmodule im Grundschullehramt.",
+   "v": 1
+  },
+  {
+   "text": "Die Mathematikdidaktik erforscht das Lernen und Lehren von Mathematik über alle Altersstufen hinweg.",
+   "v": 2
+  },
+  {
+   "text": "Nach der konstruktivistischen Sichtweise entsteht Wissen durch aktive Eigenaktivität über Anpassungsprozesse wie Assimilation und Akkommodation.",
+   "v": 2
+  },
+  {
+   "text": "In der Mengendarstellung der natürlichen Zahlen schließt die Notation N0 in diesem Modul die Zahl Null explizit mit ein.",
+   "v": 3
+  },
+  {
+   "text": "Das Triple-Code-Modell unterscheidet die analoge Größenrepräsentation, die verbal-phonologische Zahlenform und die visuell-arabische Form.",
+   "v": 3
+  },
+  {
+   "text": "Die simultane Anzahlerfassung erlaubt es ungeordnete Mengen von etwa 3 bis 5 Objekten auf einen Blick ohne Zählen zu erfassen.",
+   "v": 4
+  },
+  {
+   "text": "Zählen lässt sich mathematisch als eine bijektive Abbildung zwischen einer Objektmenge und einem geordneten Abschnitt der natürlichen Zahlen beschreiben.",
+   "v": 4
+  },
+  {
+   "text": "Das Stellenwertprinzip im Dezimalsystem kombiniert den Anzahlaspekt einer Ziffer mit ihrem jeweiligen Stellenwert.",
+   "v": 5
+  },
+  {
+   "text": "Grundvorstellungen dienen als verbindendes Element zwischen mathematischen Begriffen und lebensweltlichen Situationen.",
+   "v": 6
+  },
+  {
+   "text": "Für die Addition natürlicher Zahlen gelten das Kommutativ- und das Assoziativgesetz, für die Subtraktion hingegen gelten sie nicht.",
+   "v": 6
+  },
+  {
+   "text": "Die Multiplikation lässt sich über zeitlich-sukzessive, räumlich-simultane oder kombinatorische Grundvorstellungen interpretieren.",
+   "v": 7
+  },
+  {
+   "text": "Beim halbschriftlichen Rechnen wird strategisch mit ganzen Zahlen operiert, während beim schriftlichen Rechnen stellenweise mit Ziffern gearbeitet wird.",
+   "v": 8
+  },
+  {
+   "text": "Ein Algorithmus ist ein geordneter Vorgehensplan aus endlich vielen Schritten, der sicher zur Lösung einer Aufgabe führt.",
+   "v": 9
+  }
+ ]
+}

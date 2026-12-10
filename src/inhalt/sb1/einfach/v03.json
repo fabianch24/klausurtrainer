@@ -1,0 +1,126 @@
+{
+ "quelle": "8394a1ec5d07ac04",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Was ist Lernen?",
+   "kurz": "Lernen bezeichnet eine langfristige Veränderung unseres Verhaltenspotenzials, die durch eigene Erfahrungen entsteht. Diese Veränderung muss nicht immer sofort im Verhalten sichtbar werden. Es unterscheidet sich damit von kurzen Schwankungen wie Müdigkeit sowie von biologischer Reifung.",
+   "beispiel": "Ein Kind lernt durch Ausprobieren, wie man eine Schleife bindet, und kann es auch am nächsten Tag noch.",
+   "begriffe": [
+    {
+     "begriff": "Lernen",
+     "einfach": "Ein Prozess, der zu dauerhaften Veränderungen im Verhaltenspotenzial durch Erfahrung führt."
+    },
+    {
+     "begriff": "Fluktuation",
+     "einfach": "Eine kurzfristige Schwankung der Leistung oder des Verhaltens."
+    },
+    {
+     "begriff": "Reifung oder Degeneration",
+     "einfach": "Veränderungen des Körpers oder Verhaltens, die nicht auf Erfahrungen beruhen."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Gedächtnisformen",
+   "kurz": "Unser Gedächtnis wird in explizite und implizite Formen unterteilt. Explizites Gedächtnis umfasst Wissen, das wir bewusst ausdrücken und mit Worten mitteilen können. Implizites Gedächtnis beinhaltet Fertigkeiten und Routinen, die meist unbewusst ablaufen.",
+   "beispiel": "Eine Schülerin weiß, dass Wasser aus Wasserstoff und Sauerstoff besteht, und fährt nach der Schule mit dem Fahrrad nach Hause.",
+   "begriffe": [
+    {
+     "begriff": "Explizit (deklarativ)",
+     "einfach": "Gedächtnisform für sprachlich mitteilbares Wissen über Fakten und Ereignisse."
+    },
+    {
+     "begriff": "Episodisch",
+     "einfach": "Erinnerungen an persönliche Erlebnisse zusammen mit dem jeweiligen Kontext."
+    },
+    {
+     "begriff": "Semantisch",
+     "einfach": "Gedächtnis für reine Fakten und Regeln ohne den ursprünglichen Lernkontext."
+    },
+    {
+     "begriff": "Implizit (nicht-deklarativ)",
+     "einfach": "Gedächtnisform für automatische Handlungsabläufe und Muster."
+    },
+    {
+     "begriff": "Prozedural",
+     "einfach": "Gedächtnis für praktische Fertigkeiten und gelernte Routinen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Mehr-Speicher-Modell",
+   "kurz": "Das Mehr-Speicher-Modell erklärt, wie Informationen über das sensorische Register und das Arbeitsgedächtnis ins Langzeitgedächtnis gelangen. Das Arbeitsgedächtnis ist zeitlich und kapazitätsmäßig stark begrenzt. Im Langzeitgedächtnis werden Inhalte dauerhaft in einem semantischen Netzwerk verknüpft.",
+   "beispiel": "Eine Lehrkraft liest eine Zahl vor, die sich die Kinder kurz im Arbeitsgedächtnis merken, um sie aufzuschreiben.",
+   "begriffe": [
+    {
+     "begriff": "Sensorisches Gedächtnis",
+     "einfach": "Speicher, der Sinneseindrücke für sehr kurze Zeit getreu aufnimmt."
+    },
+    {
+     "begriff": "Arbeitsgedächtnis",
+     "einfach": "Zentrale Speicherstation mit geringer Kapazität zur aktiven Verarbeitung von Informationen."
+    },
+    {
+     "begriff": "Langzeitgedächtnis",
+     "einfach": "Speicher mit unbegrenzter Kapazität für die jahrelange Sicherung von Wissen."
+    },
+    {
+     "begriff": "semantisches Netzwerk",
+     "einfach": "Eine Wissensstruktur im Langzeitgedächtnis aus vernetzten Begriffen und Knoten."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Cognitive Load (Sweller et al., 2011)",
+   "kurz": "Diese Theorie beschreibt die mentale Belastung des Arbeitsgedächtnisses beim Lernen. Störende äußere Einflüsse belasten das Gedächtnis unnötig und sollten vermieden werden. Lehrkräfte versuchen, schwierige Aufgaben schrittweise aufzubauen und lernförderliche Anstrengung zu unterstützen.",
+   "beispiel": "Ein Lehrer entfernt ablenkende Bilder von einem Arbeitsblatt, damit sich die Klasse ganz auf die Rechenaufgabe konzentriert.",
+   "begriffe": [
+    {
+     "begriff": "Intrinsisch",
+     "einfach": "Belastung des Arbeitsgedächtnisses, die direkt aus der Komplexität des Stoffs entsteht."
+    },
+    {
+     "begriff": "Extrinsisch",
+     "einfach": "Unnötige Belastung durch schlechte Darstellungen oder Ablenkungen."
+    },
+    {
+     "begriff": "Lernrelevant",
+     "einfach": "Belastung durch eigene Denkarbeit, die das Verstehen und Speichern fördert."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Aktive Informationsverarbeitung",
+   "kurz": "Lernen erfordert eine aktive Verarbeitung von Reizen durch Aufmerksamkeit und gezielte Strategien. Man unterscheidet einfaches Wiederholen von tiefergehenden Methoden wie dem Ordnen oder Verknüpfen von Wissen. Die Überwachung und Planung des eigenen Lernens heißt Metakognition und lässt sich trainieren.",
+   "beispiel": "Ein Schüler erstellt eine Mindmap zum Thema Haustiere, um den Lernstoff besser zu ordnen.",
+   "begriffe": [
+    {
+     "begriff": "Wiederholen",
+     "einfach": "Eine einfache Lernstrategie durch mehrmaliges Aufsagen oder Durchlesen."
+    },
+    {
+     "begriff": "Organisieren",
+     "einfach": "Lernstrategie zum Ordnen und Strukturieren des Lernstoffs in Oberbegriffe oder Mindmaps."
+    },
+    {
+     "begriff": "Elaborieren",
+     "einfach": "Lernstrategie, bei der neue Informationen mit persönlichem Vorwissen verknüpft werden."
+    },
+    {
+     "begriff": "Metakognition",
+     "einfach": "Das Wissen und die Steuerung über die eigenen Denk- und Lernprozesse."
+    }
+   ]
+  }
+ ]
+}

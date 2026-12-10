@@ -1,0 +1,268 @@
+{
+ "quelle": "6c0ab477bf52cf3b",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "worum": "Dieses Fach beschäftigt sich wissenschaftlich mit der menschlichen Sprache und untersucht deren Aufbau sowie deren Verwendung. Dabei lernen Studierende, wie Laute erzeugt werden, wie Wörter aufgebaut sind und nach welchen Regeln Sätze gebildet werden. Zudem wird betrachtet, wie die gesprochene Sprache mit der Schrift zusammenhängt. Das Fach vermittelt somit das grundlegende Handwerkszeug, um Sprache in all ihren Ebenen systematisch zu analysieren.",
+ "faden": "Das Fach baut vom kleinsten sprachlichen Baustein systematisch bis zum kompletten Satz auf. Zu Beginn werden die Grundlagen der Sprachwissenschaft vermittelt und gezeigt, was menschliche Sprache überhaupt ausmacht. Danach geht es in der Phonetik und Phonologie um die einzelnen Laute, deren Erzeugung und die Regeln für deren Kombination in Silben. Über die Graphematik wird der Bogen von der gesprochenen Lautsprache zur geschriebenen Schriftsprache geschlagen. Darauf aufbauend untersucht die Morphologie, wie aus einzelnen Bedeutungsbausteinen neue Wörter und Wortformen entstehen. Den Abschluss bildet die Syntax, die erklärt, wie aus einzelnen Wörtern hierarchisch strukturierte Sätze geformt werden.",
+ "themen": [
+  {
+   "titel": "Grundlagen der Sprache und Linguistik",
+   "erklaerung": "Sprache dient als Mittel zum Ausdruck von Gedanken und verändere sich historisch. Die Linguistik, also die Sprachwissenschaft, untersucht die natürliche menschliche Sprache und deren innere Regelsysteme. Ferdinand de Saussure unterscheidet dabei drei Aspekte von Sprache: das abstrakte Sprachsystem, das konkrete Sprechen sowie die angeborene menschliche Sprachfähigkeit. Jede linguistische Theorie muss dabei erklären, wie Kinder Sprache so schnell lernen und warum Menschen unendlich viele neue Sätze bilden können. Die Grammatik ist dabei das unbewusste Sprachwissen, das Sprechende in ihrem Geist tragen. Zudem unterteilt sich die Sprachwissenschaft in verschiedene Kernbereiche vom Laut bis zum sprachlichen Handeln.",
+   "beispiel": "Menschen können mühelos völlig neue Wörter wie „simsen“ verstehen und in grammatisch korrekte Sätze einbauen.",
+   "begriffe": [
+    {
+     "begriff": "Langue",
+     "einfach": "Das abstrakte Zeichen- und Regelsystem einer Einzelsprache."
+    },
+    {
+     "begriff": "Parole",
+     "einfach": "Das konkrete Sprechen einer Person in einer bestimmten Situation."
+    },
+    {
+     "begriff": "Faculté de langage",
+     "einfach": "Die angeborene biologische Fähigkeit des Menschen, Sprache zu erwerben."
+    },
+    {
+     "begriff": "Generative Linguistik",
+     "einfach": "Eine Sprachtheorie nach Chomsky, die fragt, wie sprachliches Wissen im Geist repräsentiert ist."
+    }
+   ],
+   "vorlesungen": [
+    1
+   ]
+  },
+  {
+   "titel": "Phonetik: Die physikalische Seite der Laute",
+   "erklaerung": "Die Phonetik untersucht die messbaren und körperlichen Eigenschaften von Sprachlauten. Sie gliedert sich in die Bildung der Laute, deren akustische Übertragung sowie deren Wahrnehmung im Ohr. Bei der Lautentstehung strömt Luft aus den Lungen durch den Kehlkopf und wird im Mund- oder Nasenraum geformt. Vokale entstehen durch einen ungehinderten Luftstrom, während Konsonanten durch Verengungen oder Verschlüsse gebildet werden. Um Laute unabhängig von der oft ungenauen Rechtschreibung exakt aufzuschreiben, nutzt die Sprachwissenschaft das Internationale Phonetische Alphabet. Konsonanten werden dabei nach Artikulationsort, Artikulationsart und Stimmhaftigkeit beschrieben.",
+   "beispiel": "Beim Wort „Rad“ und „Rat“ hören wir am Ende denselben Laut, obwohl die Wörter anders geschrieben werden.",
+   "begriffe": [
+    {
+     "begriff": "Phonetik",
+     "einfach": "Die Wissenschaft von den körperlichen und physikalischen Eigenschaften der Sprachlaute."
+    },
+    {
+     "begriff": "Glottis",
+     "einfach": "Die Stimmritze, also die Öffnung zwischen den Stimmlippen im Kehlkopf."
+    },
+    {
+     "begriff": "Ansatzrohr",
+     "einfach": "Die gesamten Luftwege oberhalb des Kehlkopfs, die zur Formen der Laute dienen."
+    },
+    {
+     "begriff": "IPA",
+     "einfach": "Das Internationale Phonetische Alphabet zur eindeutigen Notierung von Lauten in eckigen Klammern."
+    }
+   ],
+   "vorlesungen": [
+    2
+   ]
+  },
+  {
+   "titel": "Phonologie: Das Lautsystem einer Sprache",
+   "erklaerung": "Die Phonologie untersucht die Funktion der Laute im Regelsystem einer Sprache. Einzelne Laute haben zwar selbst keine Bedeutung, können aber Bedeutungen zwischen Wörtern unterscheiden. Das zeigt man mit Minimalpaaren, also Wortpaaren, die sich nur durch einen einzigen Laut an derselben Stelle unterscheiden. Abstrakte Lautklassen, die Bedeutungen unterscheiden, heißen Phoneme und werden in Schrägstriche geschrieben. Verschiedene konkrete Ausprägungen desselben Phonems nennt man Allophone. Zudem verändern sich Laute in der gesprochenen Sprache oft durch phonologische Prozesse, indem sie wegfallen, hinzugefügt oder aneinander angepasst werden.",
+   "beispiel": "Die Wörter „Wand“ und „Wald“ unterscheiden sich nur im Laut [n] beziehungsweise [l], wodurch eine andere Bedeutung entsteht.",
+   "begriffe": [
+    {
+     "begriff": "Phonem",
+     "einfach": "Die kleinste bedeutungsunterscheidende Einheit einer Sprache."
+    },
+    {
+     "begriff": "Minimalpaar",
+     "einfach": "Zwei Wörter mit unterschiedlicher Bedeutung, die sich in genau einem Laut unterscheiden."
+    },
+    {
+     "begriff": "Allophon",
+     "einfach": "Eine Aussprachevariante eines Phonems, die keine Bedeutungsänderung bewirkt."
+    },
+    {
+     "begriff": "Auslautverhärtung",
+     "einfach": "Ein Prozess, bei dem stimmhafte Konsonanten am Silbenende stimmlos ausgesprochen werden."
+    }
+   ],
+   "vorlesungen": [
+    2,
+    3
+   ]
+  },
+  {
+   "titel": "Die Silbe und lautliche Bausteine",
+   "erklaerung": "Die Silbe ist die kleinste zusammenhängende Sprecheinheit und besteht aus verschiedenen Abschnitten. Der wichtigste Teil ist der Silbenkern, welcher meist aus einem Vokal besteht. Um den Silbenkern herum liegen der Silbenanfang und das Silbenende, welche aus Konsonanten gebildet werden. Wie Konsonanten in einer Silbe angeordnet sein dürfen, regelt die Sonoritätshierarchie, also die Rangfolge der Klangfülle von Lauten. Zum Silbenkern hin muss die Klangfülle der Laute stets zunehmen. Zudem gibt es Wörter, bei denen ein Konsonant gleichzeitig zum Ende der ersten und zum Anfang der zweiten Silbe gehört.",
+   "beispiel": "Im Wort „Rumpf“ bildet der Vokal [ʊ] den Silbenkern, während die Konsonanten drumherum den Anfang und das Ende der Silbe formen.",
+   "begriffe": [
+    {
+     "begriff": "Nukleus",
+     "einfach": "Der Silbenkern, der den sonorsten Teil einer Silbe bildet."
+    },
+    {
+     "begriff": "Sonoritätshierarchie",
+     "einfach": "Die Rangfolge von Lauten nach ihrer Klangfülle."
+    },
+    {
+     "begriff": "Ambisyllabizität",
+     "einfach": "Das Phänomen, dass ein Konsonant als Silbengelenk zwei benachbarten Silben gleichzeitig angehört."
+    }
+   ],
+   "vorlesungen": [
+    4
+   ]
+  },
+  {
+   "titel": "Graphematik: Das Schriftsystem",
+   "erklaerung": "Die Graphematik ist die Lehre vom Schriftsystem und seinen unbewussten Regularitäten, während Orthographie die offiziell festgelegte Rechtschreibung beschreibt. Grapheme sind die kleinsten bedeutungsunterscheidenden Einheiten der Schrift und stehen in spitzen Klammern. Sie bestehen manchmal aus mehreren Buchstaben wie im Falle von <sch>. Die gesprochene Sprache und die Schriftsprache stehen in Wechselwirkung zueinander, besitzen aber auch eigene Regeln. Da das Deutsche mehr Vokallaute als Vokalbuchstaben hat, nutzt die Schrift besondere Prinzipien zur Kennzeichnung von kurzen und langen Vokalen. Verschiedene Schreibprinzipien wie das morphologische Prinzip sorgen zudem dafür, dass verwandte Wörter trotz unterschiedlicher Aussprache ähnlich geschrieben werden.",
+   "beispiel": "Man schreibt „Kind“ mit <d> am Ende und nicht mit <t>, weil die verwandte Form „Kinder“ mit [d] gesprochen wird.",
+   "begriffe": [
+    {
+     "begriff": "Graphematik",
+     "einfach": "Die wissenschaftliche Erforschung des Schriftsystems einer Sprache."
+    },
+    {
+     "begriff": "Orthographie",
+     "einfach": "Die von Institutionen normierte und als amtlich festgesetzte Rechtschreibung."
+    },
+    {
+     "begriff": "Graphem",
+     "einfach": "Die kleinste bedeutungsunterscheidende Einheit der geschriebenen Sprache."
+    },
+    {
+     "begriff": "Schärfung",
+     "einfach": "Die Kennzeichnung eines kurzen Vokals durch die nachfolgende Verdopplung von Konsonantenbuchstaben."
+    }
+   ],
+   "vorlesungen": [
+    5
+   ]
+  },
+  {
+   "titel": "Morphologie I: Bausteine der Wörter und Flexion",
+   "erklaerung": "Die Morphologie untersucht die innere Struktur und den Aufbau von Wörtern. Ein Morphem ist dabei die kleinste bedeutungstragende oder grammatisch funktionale Einheit einer Sprache. Man unterscheidet freie Morpheme, die alleine als Wort stehen können, von gebundenen Morphemen, die nur in Kombination mit anderen Bausteinen auftreten. Die Flexion ist die Abwandlung von Wörtern, um grammatische Merkmale wie Fall, Zahl oder Zeitform auszudrücken. Durch Flexion verändert sich weder die Wortart noch die Grundbedeutung des Wortes. Werden durch ein einziges Formelement mehrere grammatische Merkmale gleichzeitig ausgedrückt, spricht man von Fusion.",
+   "beispiel": "Aus dem Stamm morphem „Haus“ wird durch Anfügen der Endung „-es“ die grammatische Genitivform „Hauses“ gebildet.",
+   "begriffe": [
+    {
+     "begriff": "Morphem",
+     "einfach": "Die kleinste bedeutungstragende oder grammatisch funktionale Einheit der Sprache."
+    },
+    {
+     "begriff": "Flexion",
+     "einfach": "Die Beugung von Wörtern zur Bildung verschiedener Grammatikformen eines Wortes."
+    },
+    {
+     "begriff": "Deklination",
+     "einfach": "Die Flexion von Nomen, Pronomen, Artikeln und Adjektiven nach Kasus, Numerus und Genus."
+    },
+    {
+     "begriff": "Konjugation",
+     "einfach": "Die Flexion von Verben nach Merkmalen wie Person, Numerus, Tempus und Modus."
+    }
+   ],
+   "vorlesungen": [
+    6
+   ]
+  },
+  {
+   "titel": "Morphologie II: Wortbildung und Wortstruktur",
+   "erklaerung": "Die Wortbildung erzeugt im Gegensatz zur Flexion völlig neue Wörter und Lexikoneinträge. Zu den Hauptverfahren zählen die Zusammensetzung von Stämmen sowie die Ableitung mittels Vor- und Nachsilben. Im Deutschen bestimmt das am weitesten rechts stehende Element, der sogenannte Kopf, die grammatischen Eigenschaften des gesamten neuen Wortes. Ist das Gesamtwort eine Unterart seines Kopfes, nennt man die Zusammensetzung endozentrisch. Verweist ein zusammengesetztes Wort hingegen auf etwas außerhalb Liegendes, ist die Wortbildung exozentrisch. Auch der Wechsel der Wortart ohne sichtbare Nachsilbe gehört zu den Prozessen der Wortbildung.",
+   "beispiel": "Ein „Wildschwein“ ist eine bestimmte Art von Schwein, weshalb das Wort endozentrisch aufgebaut ist.",
+   "begriffe": [
+    {
+     "begriff": "Komposition",
+     "einfach": "Die Wortbildung durch das Zusammenfügen von mehreren lexikalischen Morphemen."
+    },
+    {
+     "begriff": "Derivation",
+     "einfach": "Die Ableitung eines neuen Wortes durch das Hinzufügen von Affixen an einen Stamm."
+    },
+    {
+     "begriff": "Konversion",
+     "einfach": "Der Wechsel der Wortart eines Wortes ohne Änderung der äußeren Form."
+    },
+    {
+     "begriff": "Right-Hand-Head-Rule",
+     "einfach": "Die Regel im Deutschen, dass das rechte Element eines Wortes dessen grammatische Eigenschaften bestimmt."
+    }
+   ],
+   "vorlesungen": [
+    6,
+    7
+   ]
+  },
+  {
+   "titel": "Syntax: Der Aufbau von Sätzen",
+   "erklaerung": "Die Syntax befasst sich mit den Regeln, nach denen Wörter zu grammatisch korrekten Sätzen zusammengefügt werden. Sätze sind nicht einfach nur Ketten aus Wörtern, sondern besitzen eine hierarchische Gruppenstruktur aus Satzbausteinen. Diese zusammengehörigen Wortgruppen nennt man Konstituenten, was mit verschiedenen Sprachtests überprüft werden kann. Jede Wortgruppe hat einen zentralen Kopf, der die Eigenschaften auf die gesamte Gruppe überträgt. Die Eigenschaft eines Verbs, eine bestimmte Anzahl von Ergänzungen im Satz einzufordern, nennt man Valenz. Dabei unterscheidet man obligatorische Ergänzungen von optionalen Hinzufügungen wie Orts- oder Zeitangaben.",
+   "beispiel": "Das Verb „schenken“ verlangt drei Bausteine im Satz: wer etwas schenkt, was geschenkt wird und wer es empfängt.",
+   "begriffe": [
+    {
+     "begriff": "Syntax",
+     "einfach": "Das Regelsystem zur Bildung von Sätzen aus kleineren sprachlichen Einheiten."
+    },
+    {
+     "begriff": "Konstituente",
+     "einfach": "Eine zusammengehörige Wortgruppe im Satz, die eine syntaktische Funktion erfüllt."
+    },
+    {
+     "begriff": "Phrase",
+     "einfach": "Eine syntaktische Einbettung von Wörtern um einen bestimmenden Kopf."
+    },
+    {
+     "begriff": "Valenz",
+     "einfach": "Die Eigenschaft eines Wortes, andere Leerstellen im Satz verpflichtend oder wahlweise zu binden."
+    }
+   ],
+   "vorlesungen": [
+    8
+   ]
+  }
+ ],
+ "merken": [
+  {
+   "text": "Sprache ist ein historisch veränderliches, gesellschaftlich bedingtes und auf kognitiven Prozessen beruhendes System.",
+   "v": 1
+  },
+  {
+   "text": "Die Sprachkompetenz ist das implizite, unbewusste Regelwissen der Sprechenden über ihre Sprache.",
+   "v": 1
+  },
+  {
+   "text": "Phonetik untersucht die messbaren physikalischen Eigenschaften von Lauten, Phonologie dagegen deren Rolle im Sprachsystem.",
+   "v": 2
+  },
+  {
+   "text": "Das Internationale Phonetische Alphabet ordnet jedem Sprachlaut eindeutig genau ein Symbol zu.",
+   "v": 2
+  },
+  {
+   "text": "Phoneme sind die kleinsten bedeutungsunterscheidenden Einheiten einer Sprache und lassen sich mit Minimalpaaren nachweisen.",
+   "v": 3
+  },
+  {
+   "text": "Bei der Auslautverhärtung werden stimmhafte Obstruenten am Silbenende stimmlos gesprochen.",
+   "v": 3
+  },
+  {
+   "text": "Jede Silbe besitzt zwingend einen Silbenkern, der meist von einem Vokal gebildet wird.",
+   "v": 4
+  },
+  {
+   "text": "Die Schriftsprache besitzt eigene autonome Regeln und ist nicht bloß eine reine Abbildung der Lautsprache.",
+   "v": 5
+  },
+  {
+   "text": "Ein Morphem ist die kleinste bedeutungstragende oder grammatisch funktionale Einheit einer Sprache.",
+   "v": 6
+  },
+  {
+   "text": "Flexion bildet unterschiedliche Wortformen desselben Lexems und verändert weder Wortart noch Grundbedeutung.",
+   "v": 6
+  },
+  {
+   "text": "Im Deutschen bestimmt das rechte Element eines Wortbildungsprodukts als Kopf dessen grammatische Eigenschaften.",
+   "v": 7
+  },
+  {
+   "text": "Sätze weisen eine hierarchische Struktur auf und bestehen aus zusammengehörigen Wortgruppen.",
+   "v": 8
+  }
+ ]
+}

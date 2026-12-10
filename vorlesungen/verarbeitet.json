@@ -1703,6 +1703,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-10T07:22"
+  },
+  "1jtUHR7m-pVcGzLRzjgxoYtCFhGxwXw5X": {
+   "name": "Folien zur Sitzung 09.pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen/Vorlesung 09",
+   "ergebnis": "einheit",
+   "nr": 9,
+   "titel": "Erzählkompetenz und ihr Erwerb",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fd1/v09.json",
+    "material/fd1-v09.k.txt"
+   ],
+   "grund": "17 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-10T11:46"
   }
  }
 }

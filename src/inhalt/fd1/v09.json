@@ -1,0 +1,485 @@
+{
+ "meta": {
+  "nr": 9,
+  "titel": "Erzählkompetenz und ihr Erwerb",
+  "datum": "09.12.2026",
+  "datei": "FD1 Literaturdidaktik/Vorlesungen/Vorlesung 09/Folien zur Sitzung 09.pdf",
+  "folien": 16,
+  "erstellt": "2026-12-10",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Was ist eine Erzählung?\nNach **Ehlich (1980)** lässt sich unterscheiden zwischen (F4):\n- **Erzählen im alltagssprachlichen Sinn**: Umfasst auch Berichten, Erklären usw.\n- **Erzählen im engeren, fachsprachlichen Sinn**: Wiedergabe eines vergangenen oder fiktiven erzählwürdigen Ereignisses (gekennzeichnet durch Ereignishaftigkeit, Komplikation, Planbruch oder den „point of a story“).\n- Erzählungen können mündlich/schriftlich, monologisch/dialogisch, fiktional/faktual sowie affektiv/wertend oder wertungslos sein.\n\n### Entwicklung mündlicher Erzählkompetenz\nDer Erwerb verläuft über verschiedene Phasen (F5–7):\n- **Vorschulalter**: Sprunghafte Entwicklung mündlicher Erzählungen, oft formelhaft und ungeordnet (F5).\n- **Beginn des Grundschulalters**: Zunehmend linearisierte, reihende Erzählungen (v. a. Phantasiegeschichten inklusive Figurenrede); noch kein Bewusstsein von Gestaltungsmöglichkeiten und keine Höhepunkte/Planbrüche (F6).\n- **Ende des Grundschulalters**: Zunehmende adressatenorientierte Gestaltung; Exposition und Planbruch sind klar erkennbar; deutlicher Vorsprung des mündlichen gegenüber dem schriftlichen Erzählen (F7).\n\n### Entwicklungsmodell schriftlicher Erzählkompetenz\nNach **Boueke (1995)** und **Augst (2010)** gliedert sich die Entwicklung in vier Stufen (F9–10):\n\n:::baum Stufen nach Boueke/Augst (F9–10)\nStufe 1: isoliert-enumerativ :: Einzelelemente, kein Planbruch, Ich-Erzählungen, expressiv\nStufe 2: linear-sequenziell :: Chronologische Reihe, ahnbarer Planbruch, viel „und dann“\nStufe 3: kontrastiv-diskontinuierlich :: Klarer Planbruch, mehr Er-Erzählungen, Versuche von Spannungsaufbau\nStufe 4: evaluativ-involvierend :: Rahmen/Szenen, klare Pointe/Coda, Präteritum, Dialoge, adressatenorientiert\n:::\n\n:::matrix\nStufe | Bezeichnung | Struktur | Sprache | Ton\n1 | isoliert-enumerativ | Einzelelemente, kein Planbruch | Ich-Erzählungen, einzelne Formeln | expressiv, nicht adressatenorientiert\n2 | linear-sequenziell | Chronolog. Reihe, ahnbarer Planbruch | Viel „und dann“, viele Formeln | Ton tritt hinter Inhalt/Genre zurück\n3 | kontrastiv-diskontinuierlich | Klarer Planbruch, tlw. Einleitung/Pointe | Mehr Er-Erzählungen, vielfältige Verknüpfungen | Versuche, Spannung aufzubauen\n4 | evaluativ-involvierend | Rahmen, Szenen, klare Pointe, Coda | Präteritum, Dialoge | Adressaten- & musterorientiert\n:::\n\n### Diagnose und Unterrichtskonsequenzen\n- **DOBINE** (*Dortmunder Beobachtungsinstrument zur Interaktions- und Narrationsentwicklung*, Fried et al. 2022): Videographierte Diagnose für Kinder von 4 bis 7 Jahren anhand geskripteter Vorfälle entlang globalstruktureller, globalsemantischer und globalformaler Kategorien (F13).\n- **Erzählkreise**: Mündliche Erzählkreise unterstützen den Erwerb wahrscheinlich nicht wegen Zielkonflikten der Lehrperson (institutionelle Leistungssituation vs. personale Mitteilungsbedürfnisse) (F14).\n- **Förderung**: Nutzung von Peers (Tutoring, Ko-Konstruktion, Performance), prozess- und ressourcenorientierte Unterstützung des schriftlichen Erzählens sowie Erforschen von Kriterien guten Erzählens (z. B. „Schreibgeheimnisse“-Konzept von Lessmann) (F14–15).",
+ "karten": [
+  {
+   "id": "fd1-v9-k01",
+   "vl": 9,
+   "vorne": "Was bedeutet Erzählen im engeren, fachsprachlichen Sinn nach Ehlich (1980)?",
+   "hinten": "Die Wiedergabe eines vergangenen oder fiktiven erzählwürdigen Ereignisses.",
+   "folie": 4,
+   "paar": [
+    "Erzählen (engerer Sinn)",
+    "Wiedergabe eines vergangenen oder fiktiven erzählwürdigen Ereignisses"
+   ]
+  },
+  {
+   "id": "fd1-v9-k02",
+   "vl": 9,
+   "vorne": "Welche Merkmale kennzeichnen mündliche Erzählungen im Vorschulalter?",
+   "hinten": "Oft formelhaft und ungeordnet bei sprunghafter Entwicklung.",
+   "folie": 5,
+   "paar": [
+    "Erzählen im Vorschulalter",
+    "Oft formelhaft und ungeordnet"
+   ]
+  },
+  {
+   "id": "fd1-v9-k03",
+   "vl": 9,
+   "vorne": "Wie zeichnen sich mündliche Erzählungen zu Beginn des Grundschulalters aus?",
+   "hinten": "Zunehmend linearisiert und reihend, ohne Bewusstsein für Gestaltung oder Höhepunkte.",
+   "folie": 6,
+   "paar": [
+    "Erzählen zu Grundschulbeginn",
+    "Linearisiert und reihend, keine Höhepunkte"
+   ]
+  },
+  {
+   "id": "fd1-v9-k04",
+   "vl": 9,
+   "vorne": "Welches Merkmal kennzeichnet mündliche Erzählungen bis zum Ende des Grundschulalters?",
+   "hinten": "Klar erkennbare Exposition und Planbruch bei zunehmender Adressatenorientierung.",
+   "folie": 7,
+   "paar": [
+    "Erzählen Ende Grundschule",
+    "Exposition und Planbruch klar erkennbar"
+   ]
+  },
+  {
+   "id": "fd1-v9-k05",
+   "vl": 9,
+   "vorne": "Wie heisst Stufe 1 im Entwicklungsmodell schriftlicher Erzählkompetenz?",
+   "hinten": "Isoliert-enumerativ.",
+   "folie": 9,
+   "paar": [
+    "Stufe 1 (Boueke/Augst)",
+    "Isoliert-enumerativ"
+   ]
+  },
+  {
+   "id": "fd1-v9-k06",
+   "vl": 9,
+   "vorne": "Wie heisst Stufe 2 im Entwicklungsmodell schriftlicher Erzählkompetenz?",
+   "hinten": "Linear-sequenziell.",
+   "folie": 9,
+   "paar": [
+    "Stufe 2 (Boueke/Augst)",
+    "Linear-sequenziell"
+   ]
+  },
+  {
+   "id": "fd1-v9-k07",
+   "vl": 9,
+   "vorne": "Wie heisst Stufe 3 im Entwicklungsmodell schriftlicher Erzählkompetenz?",
+   "hinten": "Kontrastiv-diskontinuierlich.",
+   "folie": 9,
+   "paar": [
+    "Stufe 3 (Boueke/Augst)",
+    "Kontrastiv-diskontinuierlich"
+   ]
+  },
+  {
+   "id": "fd1-v9-k08",
+   "vl": 9,
+   "vorne": "Wie heisst Stufe 4 im Entwicklungsmodell schriftlicher Erzählkompetenz?",
+   "hinten": "Evaluativ-involvierend.",
+   "folie": 9,
+   "paar": [
+    "Stufe 4 (Boueke/Augst)",
+    "Evaluativ-involvierend"
+   ]
+  },
+  {
+   "id": "fd1-v9-k09",
+   "vl": 9,
+   "vorne": "Welche sprachlichen Merkmale zeigt ein Text auf Stufe 1 nach Augst?",
+   "hinten": "Ich-Erzählungen und einzelne narrative Formeln.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-k10",
+   "vl": 9,
+   "vorne": "Welche sprachlichen Merkmale prägen Stufe 2 des Entwicklungsmodells schriftlicher Erzählkompetenz?",
+   "hinten": "Häufiges „und dann“, viele narrative Formeln sowie Ich- und Er-Erzählungen.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-k11",
+   "vl": 9,
+   "vorne": "Welche strukturellen Merkmale kennzeichnen Stufe 3 im Modell von Augst?",
+   "hinten": "Klarer Planbruch sowie teilweise Einleitung, Pointe und Coda.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-k12",
+   "vl": 9,
+   "vorne": "Welche Merkmale kennzeichnen Stufe 4 im Modell von Augst in Struktur und Sprache?",
+   "hinten": "Rahmen, Szenen, klare Pointe, Präteritum und Dialoge.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-k13",
+   "vl": 9,
+   "vorne": "Was bedeutet DOBINE als Abkürzung im Kontext der Erzähldiagnose?",
+   "hinten": "Dortmunder Beobachtungsinstrument zur Interaktions- und Narrationsentwicklung.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-k14",
+   "vl": 9,
+   "vorne": "Für welche Altersgruppe ist das Diagnoseinstrument DOBINE einsetzbar?",
+   "hinten": "Für Kinder im Alter von 4 bis 7 Jahren.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-k15",
+   "vl": 9,
+   "vorne": "Entlang welcher drei Kategorien erfolgt die Analyse bei DOBINE?",
+   "hinten": "Globalstrukturell, globalsemantisch und globalformal.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-k16",
+   "vl": 9,
+   "vorne": "Warum fördern mündliche Erzählkreise den Erzählkompetenzerwerb wahrscheinlich nicht?",
+   "hinten": "Wegen Zielkonflikten der Lehrkraft zwischen Leistungssituation und personalen Mitteilungsbedürfnissen.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v9-k17",
+   "vl": 9,
+   "vorne": "Von wem stammt das Konzept der „Schreibgeheimnisse“ zur Erforschung von Kriterien guten Erzählens?",
+   "hinten": "Von Lessmann.",
+   "folie": 15
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v9-f01",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Wie unterscheidet Konrad Ehlich (1980) den Begriff des Erzählens?",
+   "antworten": [
+    "In Erzählen im alltagssprachlichen Sinn und Erzählen im engeren, fachsprachlichen Sinn.",
+    "In monologisches Erzählen im Unterricht und dialogisches Erzählen in der Familie.",
+    "In fiktionales Erzählen von Phantasiegeschichten und faktuales Berichten von Ereignissen.",
+    "In mündliches Erzählen im Vorschulalter und schriftliches Erzählen in der Grundschule."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Ehlich trennt den alltagssprachlichen Begriff (der auch Berichten/Erklären umfasst) vom fachsprachlichen Sinn der Wiedergabe erzählwürdiger Ereignisse.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v9-f02",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Aussage beschreibt das Verhältnis von mündlichem und schriftlichem Erzählen bis zum Ende des Grundschulalters korrekt?",
+   "antworten": [
+    "Es besteht weiterhin ein deutlicher Vorsprung beim mündlichen gegenüber dem schriftlichen Erzählen.",
+    "Das schriftliche Erzählen holt das mündliche Erzählen durch schriftsprachliche Routine vollständig ein.",
+    "Mündliche Erzählungen verlieren an Struktur, während schriftliche Erzählungen dominierten.",
+    "Schülerinnen und Schüler entwickeln das schriftliche Erzählen völlig unabhängig vom mündlichen Erzählen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 7 wird explizit betont, dass bis zum Ende des Grundschulalters ein deutlicher Vorsprung beim mündlichen gegenüber dem schriftlichen Erzählen bestehen bleibt.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v9-f03",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Zweitklässler schreibt eine Geschichte: „Ich war im Wald. Und dann habe ich einen Pilz gesehen. Und dann bin ich weitergegangen. Und dann kam ein Hund.“ Welcher Stufe des Entwicklungsmodells entspricht dieser Text am ehesten?",
+   "antworten": [
+    "Stufe 2: linear-sequenziell",
+    "Stufe 1: isoliert-enumerativ",
+    "Stufe 3: kontrastiv-diskontinuierlich",
+    "Stufe 4: evaluativ-involvierend"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die chronologische Reihung mit gehäuftem „und dann“ ohne klaren Planbruch oder Pointe entspricht typischerweise Stufe 2 (linear-sequenziell).",
+   "folie": "9–10"
+  },
+  {
+   "id": "fd1-v9-f04",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Lina schreibt: „Es war einmal ein Ritter. Plötzlich tauchte ein Drache auf und versperrte den Weg! Der Ritter zog mutig sein Schwert und kämpfte. Am Ende gewann er und zog weiter.“ Welcher Stufe lässt sich diese Schriftprobe zuordnen?",
+   "antworten": [
+    "Stufe 3: kontrastiv-diskontinuierlich",
+    "Stufe 1: isoliert-enumerativ",
+    "Stufe 2: linear-sequenziell",
+    "Stufe 4: evaluativ-involvierend"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der klare Planbruch (Auftauchen des Drachen) und der Versuch, Spannung aufzubauen, kennzeichnen Stufe 3 (kontrastiv-diskontinuierlich).",
+   "folie": "9–10"
+  },
+  {
+   "id": "fd1-v9-f05",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Kind verfasst eine Er-Erzählung mit einer echten Rahmenerzählung, gegliederten Szenen, wörtlicher Rede im Präteritum und einer Pointe am Schluss. Auf welcher Stufe befindet sich das Kind?",
+   "antworten": [
+    "Stufe 4: evaluativ-involvierend",
+    "Stufe 1: isoliert-enumerativ",
+    "Stufe 2: linear-sequenziell",
+    "Stufe 3: kontrastiv-diskontinuierlich"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Rahmen, Szenen, klare Pointe, Coda, Präteritum und Dialoge zeichnen Stufe 4 (evaluativ-involvierend) aus.",
+   "folie": "9–10"
+  },
+  {
+   "id": "fd1-v9-f06",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was passiert bei der Erhebung mit dem Diagnoseinstrument DOBINE (Dortmunder Beobachtungsinstrument zur Interaktions- und Narrationsentwicklung)?",
+   "antworten": [
+    "Zwei Untersuchungsleiter spielen einen geskripteten Vorfall nach, den das Kind anschließend der hinzugeholten Lehrkraft erzählt.",
+    "Das Kind liest eine Bildgeschichte vor und beantwortet dazu Fragen der Lehrkraft.",
+    "Die Lehrkraft erzählt eine Geschichte unvollständig, die das Kind schriftlich fortsetzen muss.",
+    "Zwei Kinder spielen eine Szene im Rollenspiel nach und bewerten sich gegenseitig."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei DOBINE wird ein geskripteter Vorfall ohne Lehrkraft vorgeführt; danach erzählt das Kind der hinzugeholten Lehrkraft, was passiert ist (F13).",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-f07",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Warum stehen mündliche Erzählkreise in der Grundschule didaktisch in der Kritik?",
+   "antworten": [
+    "Weil Zielkonflikte der Lehrkraft zwischen institutioneller Leistungssituation und personalen Mitteilungsbedürfnissen bestehen.",
+    "Weil Grundschulkinder im Unterricht generell noch keine mündlichen Geschichten erzählen können.",
+    "Weil dadurch das schriftliche Erzählen systematisch verschlechtert und gehemmt wird.",
+    "Weil Erzählkreise ausschließlich im Vorschulalter und Kindergarten sinnvoll eingesetzt werden dürfen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14 führt aus, dass Erzählkreise den Erwerb wahrscheinlich nicht unterstützen, da institutionelle Leistungsanforderungen mit personalen Mitteilungsbedürfnissen kollidieren.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v9-f08",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Frau Weber möchte die schriftliche Erzählkompetenz ihrer Klasse fördern. Welche Maßnahme deckt sich mit den Empfehlungen der Vorlesung?",
+   "antworten": [
+    "Sie nutzt Peers für Tutoring und Ko-Konstruktion und unterstützt das Schreiben prozess- und ressourcenorientiert.",
+    "Sie führt jeden Morgen einen verpflichtenden mündlichen Erzählkreis im Plenum durch.",
+    "Sie verbietet Ko-Konstruktionen unter Peers, um Einzelleistungen objektiv zu bewerten.",
+    "Sie bewertet ausschließlich das fertige Endprodukt und verzichtet auf Prozessunterstützung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Folien 14–15 empfehlen die Nutzung von Peers (Tutoring, Ko-Konstruktion, Performance) und prozessorientierte Unterstützung.",
+   "folie": "14–15"
+  },
+  {
+   "id": "fd1-v9-f09",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welches Konzept wird genannt, um Kriterien guten Erzählens gemeinsam mit Schülerinnen und Schülern zu erforschen?",
+   "antworten": [
+    "Das „Schreibgeheimnisse“-Konzept von Lessmann.",
+    "Das „Erzählkreis“-Konzept von Boueke.",
+    "Das „DOBINE“-Konzept von Fried et al.",
+    "Das „Ereignishaftigkeit“-Konzept von Ehlich."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15 nennt explizit das „Schreibgeheimnisse“-Konzept von Lessmann.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v9-f10",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Worauf orientieren sich Phantasieerzählungen von Kindern beim Erwerb von Erzählkompetenz primär?",
+   "antworten": [
+    "An rezipierten Fiktionen.",
+    "An eigenen realen Alltagserlebnissen.",
+    "An geskripteten Testvorfällen der Lehrkraft.",
+    "An linguistischen Grammatikregeln."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 12 hält fest: „Phantasieerzählungen orientieren sich an rezipierten Fiktionen; teilweise Ko-Konstruktion als Anschlusskommunikation unter Peers.“",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v9-f11",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welche Autoren entwickelten das vierstufige Entwicklungsmodell schriftlicher Erzählkompetenz?",
+   "antworten": [
+    "Boueke (1995) und Augst (2010).",
+    "Ehlich (1980) und Fried (2022).",
+    "Lessmann (2015) und Carl (2026).",
+    "Flower (1981) und Hayes (1981)."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Stufenmodell auf Folie 9 und 10 geht auf Boueke (1995) und Augst (2010) zurück.",
+   "folie": "9–10"
+  },
+  {
+   "id": "fd1-v9-f12",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Begriff bezeichnet nach Ehlich (1980) ein zentrales Bestimmungsmerkmal einer Erzählung im engeren Sinn?",
+   "antworten": [
+    "Planbruch oder Komplikation",
+    "Wortschatzumfang oder Satzlänge",
+    "Sachtextstruktur oder Argumentation",
+    "Rechtschreibquote oder Zeichensetzung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Was erzählwürdig ist, wird begrifflich durch Komplikation, Planbruch, ungewöhnliche Ereignisse oder den „point of a story“ bestimmt (F4).",
+   "folie": 4
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v9-a01",
+   "vl": 9,
+   "text": "Erzählen im alltagssprachlichen Sinn meint nach Ehlich (1980) auch Berichten und Erklären.",
+   "wahr": true,
+   "erklaerung": "Ehlich unterscheidet das alltagssprachliche Erzählen (inkl. Berichten/Erklären) vom engeren fachsprachlichen Sinn.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v9-a02",
+   "vl": 9,
+   "text": "Mündliche Erzählungen im Vorschulalter weisen meist schon gut geordnete Höhepunkte auf.",
+   "wahr": false,
+   "erklaerung": "Im Vorschulalter sind mündliche Erzählungen zwar sprunghaft entwickelt, aber oft formelhaft und ungeordnet.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v9-a03",
+   "vl": 9,
+   "text": "Zu Beginn des Grundschulalters fehlen in Erzählungen meist noch Bewusstsein für Gestaltungsmöglichkeiten sowie Höhepunkte.",
+   "wahr": true,
+   "erklaerung": "Kinder erzählen zu Beginn der Grundschule zunehmend linearisiert/reihend, aber noch ohne Bewusstsein von Gestaltung und ohne Höhepunkte/Planbrüche.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v9-a04",
+   "vl": 9,
+   "text": "Auf Stufe 1 des Entwicklungsmodells schriftlicher Erzählkompetenz finden sich typischerweise Er-Erzählungen im Präteritum.",
+   "wahr": false,
+   "erklaerung": "Stufe 1 ist geprägt von Ich-Erzählungen und einzelnen narrativen Formeln; Er-Erzählungen und Präteritum dominieren erst auf höheren Stufen (3 und 4).",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-a05",
+   "vl": 9,
+   "text": "Auf Stufe 2 (linear-sequenziell) treten gehäuft Verknüpfungen wie „und dann“ auf.",
+   "wahr": true,
+   "erklaerung": "Auf Stufe 2 ist die Sprache durch viel „und dann“, viele narrative Formeln und chronologisches Reihen gekennzeichnet.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-a06",
+   "vl": 9,
+   "text": "Stufe 3 zeichnet sich durch einen klaren Planbruch aus.",
+   "wahr": true,
+   "erklaerung": "Die Struktur von Stufe 3 (kontrastiv-diskontinuierlich) beinhaltet einen klaren Planbruch sowie teilweise Einleitung, Pointe und Coda.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-a07",
+   "vl": 9,
+   "text": "Das Diagnoseinstrument DOBINE setzt Videographie ein.",
+   "wahr": true,
+   "erklaerung": "DOBINE ist ein videographiertes Beobachtungsinstrument zur Analyse erzählerischer Fähigkeiten.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-a08",
+   "vl": 9,
+   "text": "DOBINE ist für Jugendliche ab der 5. Klasse konzipiert.",
+   "wahr": false,
+   "erklaerung": "DOBINE ist von 4 bis 7 Jahren (also bis in die 2. Klasse) einsetzbar.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-a09",
+   "vl": 9,
+   "text": "Mündliche Erzählkreise im Unterricht gelten laut Vorlesung als die wirksamste Methode zur Förderung der Erzählkompetenz.",
+   "wahr": false,
+   "erklaerung": "Mündliche Erzählkreise unterstützen den Erwerb wahrscheinlich nicht, unter anderem wegen Zielkonflikten der Lehrperson.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v9-a10",
+   "vl": 9,
+   "text": "Der Erwerb schriftlicher Erzählkompetenz erweitert Gestaltungsmittel stark, wenn entsprechende Produktionskompetenz vorliegt.",
+   "wahr": true,
+   "erklaerung": "Schriftlichkeit ermöglicht Veränderbarkeit und Überarbeitbarkeit, was Gestaltungsmittel und narrative Textqualität stark erweitert.",
+   "folie": 12
+  }
+ ],
+ "reihen": [
+  {
+   "id": "fd1-v9-r01",
+   "vl": 9,
+   "frage": "In welcher Reihenfolge verlaufen die Stufen des Entwicklungsmodells schriftlicher Erzählkompetenz nach Boueke (1995) und Augst (2010)?",
+   "schritte": [
+    "isoliert-enumerativ",
+    "linear-sequenziell",
+    "kontrastiv-diskontinuierlich",
+    "evaluativ-involvierend"
+   ],
+   "erklaerung": "Das Modell gliedert die Entwicklung der schriftlichen Erzählkompetenz aufsteigend von Stufe 1 (isoliert-enumerativ) bis Stufe 4 (evaluativ-involvierend).",
+   "folie": 9
+  }
+ ]
+}

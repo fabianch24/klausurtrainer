@@ -1,0 +1,146 @@
+{
+ "quelle": "d06f48adaf0421b6",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 1,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Bildung",
+   "kurz": "Bildung bedeutet in der Erziehungswissenschaft, dass sich die eigene Persönlichkeit entfaltet und man aktiv am Leben in der Gesellschaft teilhaben kann. Dieser Prozess der Selbstbildung ist nie ganz abgeschlossen und findet das ganze Leben lang statt. Es ist wichtig, Bildung zu verstehen, da Schule genau dieses selbstbestimmte Handeln fördern soll.",
+   "beispiel": "Ein Kind lernt in der Schule nicht nur Lesen, sondern entwickelt auch eine eigene Meinung und vertritt diese selbstbewusst vor anderen.",
+   "begriffe": [
+    {
+     "begriff": "Individualität",
+     "einfach": "Die einzigartige Entwicklung der eigenen Fähigkeiten und persönlichen Haltungen."
+    },
+    {
+     "begriff": "Totalität",
+     "einfach": "Die Entfaltung aller unterschiedlichen Kräfte und Fähigkeiten eines Menschen."
+    },
+    {
+     "begriff": "Universalität",
+     "einfach": "Die Möglichkeit zur Teilhabe an allen Bereichen des gesellschaftlichen und kulturellen Lebens."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Pädagogische Traditionen",
+   "kurz": "Im Laufe der Geschichte haben sich die Vorstellungen darüber verändert, was guten Unterricht ausmacht. Frühere Ansätze betonten das Heranführen an Lerninhalte oder das Lernen mit allen Sinnen. Moderne Ansätze setzen vor allem darauf, Wissen, Können und Verstehen gezielt und systematisch aufzubauen.",
+   "beispiel": "Anstatt nur Vorträgen zuzuhören, bauen die Kinder im Unterricht eigenständig Modelle aus Holz, um die Funktion einer Waage selbstständig zu begreifen.",
+   "begriffe": [
+    {
+     "begriff": "Traditionelle Schulpädagogik",
+     "einfach": "Eine von Herbart begründete Richtung, in der die Lehrkraft die Selbsttätigkeit des Kindes beim Heranführen an Themen unterstützt."
+    },
+    {
+     "begriff": "Reformpädagogik",
+     "einfach": "Eine Bewegung ab 1900, die das Kind mit seinen Bedürfnissen in den Mittelpunkt stellt und Prinzipien wie Lebensnähe und Selbsttätigkeit betont."
+    },
+    {
+     "begriff": "Lernziel- und Kompetenzorientierung",
+     "einfach": "Ein Ansatz seit den 1960er Jahren, der Unterricht strukturiert ausrichtet, um Wissen und Fertigkeiten systematisch aufzubauen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Ziele von Unterricht",
+   "kurz": "Unterricht verfolgt klare Ziele, zu denen fachliche Kenntnisse ebenso gehören wie das Erlernen von sozialem Verhalten. Das Erreichen von Kompetenzen bedeutet, dass Kinder Wissen nicht nur auswendig lernen, sondern es in neuen Situationen praktisch anwenden können. Lehrkräfte müssen Auswahlentscheidungen treffen, da nicht jeder Inhalt automatisch einen echten Bildungswert besitzt.",
+   "beispiel": "Ein Schüler nutzt sein mathematisches Wissen aus dem Unterricht, um beim Einkaufen selbstständig das Wechselgeld richtig auszurechnen.",
+   "begriffe": [
+    {
+     "begriff": "Kompetenz",
+     "einfach": "Die Fähigkeit und Bereitschaft, erlernte Kenntnisse und Fertigkeiten zu nutzen, um Aufgaben in wechselnden Situationen erfolgreich zu lösen."
+    },
+    {
+     "begriff": "kategoriale Bildung",
+     "einfach": "Ein Bildungsverständnis nach Klafki, bei dem sich dem Lernenden eine Welt durch einen Inhalt erschließt und er dadurch gleichzeitig seine eigenen Fertigkeiten entfaltet."
+    },
+    {
+     "begriff": "Klafkis fünf Grundfragen",
+     "einfach": "Fragen zur Vorbereitung von Unterricht, die unter anderem prüfen, welche Gegenwarts- und Zukunftsbedeutung ein Thema für die Lernenden hat."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Steuerung von Unterricht",
+   "kurz": "Die Vorgaben für den Unterricht haben sich gewandelt: Früher lag der Schwerpunkt auf Lehrplänen, die Inhalte fest vorschrieben. Heute bestimmen Bildungsstandards, welche Fähigkeiten Kinder an bestimmten Punkten ihrer Schullaufbahn erreicht haben müssen. Dadurch lässt sich überprüfen, ob die Ziele erreicht werden, aber nicht, mit welchen Methoden unterrichtet werden muss.",
+   "beispiel": "Ein Kerncurriculum gibt vor, dass Kinder am Ende der vierten Klasse bestimmte Rechtschreibregeln anwenden können müssen, überlässt den genauen Übungsweg aber der Lehrkraft.",
+   "begriffe": [
+    {
+     "begriff": "Lehrplan",
+     "einfach": "Eine staatlich verbindliche Aufzählung von Unterrichtsinhalten und Lernzielen für bestimmte Fächer und Zeiträume."
+    },
+    {
+     "begriff": "Bildungsstandards",
+     "einfach": "Länderübergreifende Vorgaben, die festlegen, welche Kompetenzen Schülerinnen und Schüler zu bestimmten Abschlüssen erreicht haben müssen."
+    },
+    {
+     "begriff": "Bildungsmonitoring",
+     "einfach": "Die regelmäßige wissenschaftliche Überprüfung des Bildungssystems, wie etwa beim IQB-Bildungstrend, um die Qualität des Unterrichts zu messen."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Was wirkt? Hattie",
+   "kurz": "Die Forschung zeigt, dass fast jede Unterrichtsmaßnahme irgendeinen kleinen positiven Effekt auf den Lernerfolg hat. Wichtig ist jedoch zu erkennen, welche Methoden besonders stark wirken und den Lernerfolg überdurchschnittlich steigern. Lehrkräfte sollten vor allem Ansätze nutzen, die nachweislich einen hohen Nutzen für das Lernen haben.",
+   "beispiel": "Eine Lehrkraft nutzt regelmäßiges Feedback zum Lernstand der Kinder, weil diese Methode das Lernen deutlich stärker fördert als das reine Wiederholen einer Klasse.",
+   "begriffe": [
+    {
+     "begriff": "Visible Learning",
+     "einfach": "Eine Veröffentlichung von John Hattie, die Ergebnisse aus zahlreichen Studien zusammenfasst, um die Wirksamkeit verschiedener Einflussfaktoren auf den Lernerfolg zu vergleichen."
+    },
+    {
+     "begriff": "Durchschnittseffekt d = .40",
+     "einfach": "Ein Richtwert aus der Hattie-Studie, ab dem eine Unterrichtsmaßnahme als überdurchschnittlich wirksam für den Lernerfolg gilt."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "titel": "Unterricht ist komplex",
+   "kurz": "Unterricht ist eine sehr vielschichtige Situation, da viele Dinge gleichzeitig und spontan ablaufen. Das Didaktische Dreieck veranschaulicht, wie Lehrkraft, Schüler und der Lernstoff ständig miteinander in Beziehung stehen. Für das Gelingen von Lernen ist die soziale Beziehung zwischen der Lehrperson und den Lernenden ebenso entscheidend wie die fachliche Ausrichtung.",
+   "beispiel": "Während die Lehrkraft eine Aufgabe an der Tafel erklärt, hebt ein Kind die Hand, während ein anderes abgelenkt aus dem Fenster schaut.",
+   "begriffe": [
+    {
+     "begriff": "Didaktisches Dreieck",
+     "einfach": "Ein Modell, das die Wechselwirkungen zwischen Lehrperson, Lernenden und dem Gegenstand des Unterrichts darstellt."
+    },
+    {
+     "begriff": "pädagogische Beziehung",
+     "einfach": "Die persönliche und unterrichtliche Verbindung zwischen der Lehrperson und den Lernenden im Didaktischen Dreieck."
+    },
+    {
+     "begriff": "Aneignungsprozess",
+     "einfach": "Der Weg, über den sich die Lernenden aktiv mit dem Lerngegenstand auseinandersetzen."
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "titel": "Angebots-Nutzungs-Modell",
+   "kurz": "Unterricht ist ein Angebot der Lehrkraft, das von den Schülerinnen und Schülern aktiv genutzt werden muss, damit ein Lernerfolg entsteht. Wie gut diese Nutzung gelingt, hängt stark von der Anstrengung, der Motivation und den Voraussetzungen des einzelnen Kindes ab. Lehrkräfte können das Angebot durch gute Klassenführung und denkfördernde Aufgaben möglichst hochwertig gestalten.",
+   "beispiel": "Die Lehrkraft stellt eine spannende Sachaufgabe bereit, aber wie intensiv sich das Kind damit beschäftigt, hängt von seinem eigenen Interesse und Vorwissen ab.",
+   "begriffe": [
+    {
+     "begriff": "Angebots-Nutzungs-Modell",
+     "einfach": "Ein Modell, das beschreibt, dass Unterricht ein Angebot ist, das erst durch die aktive Nutzung der Lernenden zu Erträgen führt."
+    },
+    {
+     "begriff": "kognitive Aktivierung",
+     "einfach": "Ein Tiefenmerkmal von Unterricht, das die Lernenden zu eigenständigem und tiefem Nachdenken anregt."
+    },
+    {
+     "begriff": "Klassenführung",
+     "einfach": "Ein Tiefenmerkmal des Unterrichtsangebots, das für geordnete Abläufe und maximale Lernzeit in der Klasse sorgt."
+    }
+   ]
+  }
+ ]
+}

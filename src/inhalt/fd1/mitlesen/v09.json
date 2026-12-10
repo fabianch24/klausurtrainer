@@ -1,0 +1,149 @@
+{
+ "quelle": "717b5efdc9fea476",
+ "art": 2,
+ "folien": 16,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel und Organisatorisches",
+   "punkte": [
+    "Sitzung 9: **Erzählkompetenz** und ihr Erwerb im Modul FD 1.1 bei Prof. Dr. Mark-Oliver Carl."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Gliederung: Was ist eine Erzählung, Erwerb der Erzählkompetenz sowie Diagnose und Förderung."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Was ist eine Erzählung?",
+   "punkte": [
+    "Unterscheidung nach **Ehlich (1980)**: Alltagssprachlicher Sinn (auch Berichten/Erklären) vs. fachsprachlicher Sinn.",
+    "Fachsprachlich: Wiedergabe eines vergangenen/fiktiven erzählwürdigen Ereignisses (Planbruch, Komplikation, „point of a story“).",
+    "Erzählen erfolgt monologisch/dialogisch, kohärent/weniger kohärent, schriftlich/mündlich, fiktional/faktual sowie affektiv/wertungslos."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was ist eine Erzählung?",
+   "punkte": [
+    "Unterscheidung nach **Ehlich (1980)**: **Erzählen** alltagssprachlich (auch Berichten/Erklären) vs. fachsprachlich eng (Wiedergabe eines vergangenen/fiktiven erzählwürdigen Ereignisses).",
+    "Erzählwürdig/ereignishaft umfasst Begrifflichkeiten wie **Komplikation**, **Planbruch**, **point of a story** oder ungewöhnlich.",
+    "Merkmale: monologisch/dialogisch, mehr/weniger kohärent, schriftlich/mündlich, fiktional/faktual, affektiv/wertend oder wertungslos.",
+    "Bezugsbeispiel: transkribierte Erzählung „Das iPad auf dem Herd“."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Erwerb von Erzählkompetenz",
+   "punkte": [
+    "Vorschulalter: sprunghafte Entwicklung mündlicher Erzählungen, oft formelhaft und ungeordnet.",
+    "Beginn Grundschulalter: linearisierte, reihende Erzählungen (Phantasiegeschichten, Figurenrede), noch kein Höhepunkte-/Planbruch-Bewusstsein.",
+    "Ende Grundschulalter: adressatenorientierte Gestaltung, Exposition und Planbruch erkennbar; mündliches Erzählen hat Vorsprung vor schriftlichem."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Erwerb von Erzählkompetenz",
+   "punkte": [
+    "Vorschulalter: sprunghafte Entwicklung mündlicher Erzählungen, oft formelhaft und ungeordnet.",
+    "Beginn Grundschulalter: zunehmend linearisierte, reihende Erzählungen (v. a. Phantasiegeschichten mit Figurenrede, steigende Länge).",
+    "Noch kein Bewusstsein für Gestaltungsmöglichkeiten, Höhepunkte oder Planbrüche.",
+    "Enthält ein Transkriptbeispiel („Rose und Hose...“)."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Erwerb von Erzählkompetenz",
+   "punkte": [
+    "Vorschulalter: sprunghafte Entwicklung, oft formelhaft/ungeordnet; Beginn Grundschule: linearisiert, reihend, ohne Bewusstsein für Gestaltung/Höhepunkte.",
+    "Ende Grundschulalter: zunehmend adressatenorientierte Gestaltung, **Exposition** und **Planbruch** klar erkennbar, sprachlich ausdifferenziert.",
+    "Deutlicher Vorsprung des mündlichen gegenüber dem schriftlichen Erzählen bleibt bestehen."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Beispielerzählung",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Entwicklungsmodell schriftlicher Erzählkompetenz",
+   "punkte": [
+    "Stufenmodell nach **Boueke (1995)** / **Augst (2010)**: 1. isoliert-enumerativ, 2. linear-sequenziell, 3. kontrastiv-diskontinuierlich, 4. evaluativ-involvierend.",
+    "Stufen unterscheiden sich in Struktur (von Einzelelementen bis Szenen/Pointe/Coda) und Sprache (Ich-Erzählung bis Präteritum/Dialoge).",
+    "Wandel beim Ton: von expressiv/nicht-adressatenorientiert bis zu muster- und adressatenorientiertem Spannungsaufbau."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Entwicklungsmodell schriftlicher Erzählkompetenz",
+   "punkte": [
+    "Modell nach **Boueke (1995)** und **Augst (2010)** in 4 Stufen.",
+    "Struktur: von Einzelelementen/ohne Planbruch (Stufe 1) über chronologische Reihen (Stufe 2) bis zu klarem Planbruch, Rahmen, Szenen, Pointe und **Coda** (Stufe 4).",
+    "Sprache: Wandel von Ich-Erzählungen und „und dann“-Verknüpfungen hin zu Er-Erzählungen, Präteritum, Dialogen und vielfältigen Verknüpfungen.",
+    "Ton: von expressiv/nicht adressatenorientiert zu adressaten- und musterorientiertem Spannungsaufbau."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Arbeitsauftrag",
+   "punkte": [
+    "Beurteilung von drei Grundschul-Märchen (Moodle-Datei) nach den Stufen von Augst in Partnerarbeit."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Faktoren des Erwerbs von Erzählkompetenz",
+   "punkte": [
+    "Mündliche Erlebniserzählungen: **Scaffolding** und **Ko-Konstruktion** im Familien-/Kindergartenumfeld.",
+    "Phantasieerzählungen orientieren sich an rezipierten Fiktionen; Peer-Kommunikation als Anschlusskommunikation.",
+    "Schriftliche Erzählkompetenz erweitert Gestaltungsmittel stark, wenn schriftsprachliche Produktionskompetenz vorliegt."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Diagnose von Erzählkompetenz",
+   "punkte": [
+    "**DOBINE** (Fried et al. 2022): Beobachtungsinstrument von 4 bis 7 Jahren.",
+    "Analyse entlang globalstruktureller, globalsemantischer und globalformaler Kategorien."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 15,
+   "titel": "Konsequenzen für den Unterricht",
+   "punkte": [
+    "Mündliche Erzählkreise unterstützen den Erwerb meist nicht ausreichend (Zielkonflikte, Leistungssituation vs. Mitteilung).",
+    "Peers nutzen: Tutoring, Ko-Konstruktion, Performance; schriftliches Erzählen prozess- und ressourcenorientiert fördern.",
+    "Kriterien guten Erzählens gemeinsam erforschen (z. B. Konzept der „Schreibgeheimnisse“ nach Lessmann)."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Lektüre zur nächsten Sitzung",
+   "punkte": [
+    "Vorbereitung auf das Thema Vielfalt in Kinderliteratur/Medien (Schulze 2023) und in Klassenzimmern (Dannecker)."
+   ]
+  }
+ ]
+}

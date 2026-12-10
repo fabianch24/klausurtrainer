@@ -1,0 +1,26 @@
+{
+ "quelle": "3c6fc042238c4312",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 1,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Lehrkräfte als „Fachleute für das Lernen“",
+   "kurz": "Lehrkräfte arbeiten als Fachleute für das Lernen von Kindern. Zu ihren Hauptaufgaben gehören die Planung, Organisation und die Reflexion, also das gezielte Nachdenken über den eigenen Unterricht. Ebenso gehören die Bewertung einzelner Schulkinder und die Evaluation, also die überprüfende Auswertung von Lernprozessen, dazu. Dies ist wichtig, damit Unterricht gezielt gestaltet und fair bewertet werden kann.",
+   "beispiel": "Eine Grundschullehrerin plant eine Unterrichtsstunde zum Lesen, teilt die Kinder in passende Gruppen ein und überprüft am Ende der Woche systematisch, welche Fortschritte erzielt wurden.",
+   "begriffe": [
+    {
+     "begriff": "Reflexion",
+     "einfach": "Das gezielte Nachdenken über den eigenen Unterricht und das eigene Handeln als Lehrkraft."
+    },
+    {
+     "begriff": "Evaluation",
+     "einfach": "Die systematische Auswertung und Überprüfung von Lehr- und Lernprozessen."
+    }
+   ]
+  }
+ ]
+}

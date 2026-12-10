@@ -1,0 +1,218 @@
+{
+ "quelle": "a3c97dd65d1df466",
+ "art": 1,
+ "erstellt": "2026-12-10",
+ "modell": "gemini-3.6-flash",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "worum": "Dieses Fach beschäftigt sich mit dem Erwerb und der Förderung von Lese- und Literaturkompetenz im Grundschulalter. Es geht darum, wie Kinder das Lesen lernen, flüssig werden und Texte sowie Kinderliteratur verstehen. Zudem wird beleuchtet, wie Motivation, soziales Umfeld und Medien die kindliche Entwicklung beim Lesen und Erzählen beeinflussen. Angehende Lehrkräfte lernen dazu theoretische Modelle, Diagnoseverfahren und konkrete Förderangebote kennen.",
+ "faden": "Ausgehend von den Grundkonzeptionen und historischen Grundlagen der Lese- und Literaturdidaktik wird zunächst betrachtet, was Lesekompetenz ist und wie Modelle den Erwerb sowie kognitive Prozesse erklären. Darauf aufbauend geht es konkret um die basale Ebene des Lesens wie die Buchstabe-Laut-Zuordnung und die Blicksteuerung, gefolgt von der Diagnostik und Förderung der Leseflüssigkeit. Ist die flüssige Wort- und Satzerkennung gesichert, rückt das Verstehen von Sachtexten und die Gestaltung verständlicher Texte in den Fokus. Anschließend wird beleuchtet, welche Rolle soziale Hintergründe, die Familie und Motivation für das Lesen spielen. Schließlich erweitert sich die Perspektive auf das literarische Lernen an Kinder- und Jugendmedien sowie auf die Entwicklung der mündlichen und schriftlichen Erzählkompetenz.",
+ "themen": [
+  {
+   "titel": "Grundlagen und Modelle der Lesekompetenz",
+   "erklaerung": "Lesekompetenz ist die Fähigkeit, Probleme mithilfe von schriftsprachlichen Texten zu lösen. Um diese Kompetenz zu verstehen, gibt es verschiedene Modelltypen. Erwerbsmodelle beschreiben idealtypische Phasen, die ein Kind beim Lesenlernen durchläuft, wie etwa die alphabetische Phase beim lautierenden Lesen. Prozessmodelle stellen alle kognitiven Teilleistungen dar, die beim Lesen zusammenwirken, was für Diagnosen wichtig ist. Erziehungsmodelle wie das Mehrebenenmodell beziehen die ganze Person und die soziale Umgebung mit ein. Messmodelle schließlich ermitteln Niveaustufen und Vergleiche, um die Leseleistung statistisch zu erfassen.",
+   "beispiel": "Ein Kind liest in der alphabetischen Phase ein Wort mühsam Buchstabe für Buchstabe lautierend vor, bevor es in der orthographischen Phase Wörter auf einen Blick erkennt.",
+   "begriffe": [
+    {
+     "begriff": "Kompetenz",
+     "einfach": "Kognitive Fähigkeiten und Bereitschaften, um variable Probleme erfolgreich und verantwortungsvoll zu lösen."
+    },
+    {
+     "begriff": "Lesekompetenz",
+     "einfach": "Die Fähigkeit, Probleme zu lösen, die als geschriebene Texte vorliegen."
+    },
+    {
+     "begriff": "alphabetische Phase",
+     "einfach": "Eine Phase des Leseerwerbs, in der Texte mühsam lautierend erlesen werden."
+    }
+   ],
+   "vorlesungen": [
+    1,
+    2
+   ]
+  },
+  {
+   "titel": "Basale Leseprozesse, Blicksteuerung und Diagnose",
+   "erklaerung": "Auf der basalen Ebene des Lesens müssen Buchstaben und Laute zusammengesetzt werden. Beim Lesen steuert das Auge kurze Haltepunkte, sogenannte Fixationen, und Sprünge, die Sakkaden genannt werden. Leseanfänger machen kleine Sakkaden, halten oft an und schauen häufig im Text zurück. Wörter werden entweder über die Laut-Zuordnung erlesen oder direkt aus dem gespeicherten Sichtwortschatz abgerufen. Probleme entstehen etwa bei mangelnder phonologischer Bewusstheit oder langsamem Wortabruf. Mit speziellen Diagnoseverfahren lassen sich solche Schwächen feststellen und gezielt fördern.",
+   "beispiel": "Beim Betrachten des Wortes 'Haus' springt das Auge eines geübten Lesers direkt zum ganzen Wort, während ein Anfänger mehrfach anhält und den Blick zurückschweifen lässt.",
+   "begriffe": [
+    {
+     "begriff": "Graphem-Phonem-Korrespondenz (GPK)",
+     "einfach": "Die Zuordnung von geschriebenen Buchstaben zu ihren entsprechenden Lauten."
+    },
+    {
+     "begriff": "Sichtwortschatz",
+     "einfach": "Die Gesamtheit aller Wörter, die eine Person beim Lesen sofort auf einen Blick wiedererkennen kann."
+    },
+    {
+     "begriff": "Regressionen",
+     "einfach": "Rückwärtsgerichtete Blickbewegungen des Auges beim Lesen eines Textes."
+    }
+   ],
+   "vorlesungen": [
+    3
+   ]
+  },
+  {
+   "titel": "Leseflüssigkeit und Textlesbarkeit",
+   "erklaerung": "Leseflüssigkeit setzt sich aus Geschwindigkeit, Genauigkeit und der passenden Betonung, der Prosodie, zusammen. Wer flüssig liest, verbraucht weniger kognitive Kraft für das bloße Entziffern und hat mehr Kapazität für das Verstehen. Zur Förderung der Flüssigkeit sind Lautleseverfahren wie Lautlesetandems besonders wirksam, während reines Viellesen schwachen Lesenden kaum hilft. Um Texte an die Klasse anzupassen, kann die Lesbarkeit über Merkmale wie Satz- und Wortlänge gesteuert werden. Solche Oberflächenmerkmale lassen sich berechnen und für heterogene Klassen vereinfachen.",
+   "beispiel": "In einem Lautlesetandem liest ein stärkerer 'Trainer' gemeinsam mit einem schwächeren 'Sportler' einen Text laut vor und korrigiert Fehler direkt.",
+   "begriffe": [
+    {
+     "begriff": "Prosodie",
+     "einfach": "Die sinngebende Betonung, Rhythmisiereung und Sprachmelodie beim Vorlesen."
+    },
+    {
+     "begriff": "Lautlesetandem",
+     "einfach": "Eine Fördermethode, bei der ein stärkerer und ein schwächerer Leser gemeinsam synchron laut lesen."
+    },
+    {
+     "begriff": "LIX",
+     "einfach": "Ein Lesbarkeitsindex, der die Schwierigkeit eines Textes anhand von Wort- und Satzlängen misst."
+    }
+   ],
+   "vorlesungen": [
+    4
+   ]
+  },
+  {
+   "titel": "Textverstehen und Textverständlichkeit",
+   "erklaerung": "Textverstehen ist ein aktiver Konstruktionsprozess im Kopf des Lesenden. Ein entscheidender Faktor für das Verstehen ist das Vorwissen: Wird das Thema oder ein Titel vor dem Lesen genannt, steigert dies die Verstehensleistung erheblich. Strategien zum Lesen lassen sich zwar vermitteln, führen aber ohne passendes Hintergrundwissen nicht automatisch zu besserem Verstehen. Bei der ersten Anwendung neuer Lesestrategien kann die Leistung sogar kurzzeitig sinken. Die Verständlichkeit eines Textes hängt zudem von sprachlichen Merkmalen, dem logischen Zusammenhang und dem Aufbau ab.",
+   "beispiel": "Wenn Kinder vor dem Lesen eines Sachtextes über Wüstentiere erfahren, worum es geht, können sie den Inhalt doppelt so gut behalten wie ohne vorheriges Thema.",
+   "begriffe": [
+    {
+     "begriff": "Konstruktionsprozess",
+     "einfach": "Der aktive gedankliche Aufbau von Bedeutung im Kopf der lesenden Person."
+    },
+    {
+     "begriff": "Motivationstal",
+     "einfach": "Ein vorübergehender Abfall der Leistung und Motivation beim ersten Ausprobieren neuer Strategien."
+    },
+    {
+     "begriff": "Core Curriculum",
+     "einfach": "Ein fester Lehrplan zur gezielten Vermittlung von grundlegendem Vorwissen."
+    }
+   ],
+   "vorlesungen": [
+    5
+   ]
+  },
+  {
+   "titel": "Lesesozialisation und Lesemotivation",
+   "erklaerung": "Die Lesesozialisation beschreibt, wie Menschen in ihrer Familie, Schule und Freizeit zum Lesen geprägt werden. Unterschiedliche gesellschaftliche Voraussetzungen und das familiäre Umfeld prägen das Leseverhalten und schaffen ungleiche Startchancen. Lesemotivation kann intrinsisch aus Interesse am Thema entstehen oder extrinsisch durch Noten und Lob ausgelöst werden. Der sogenannte Engelskreis zeigt, wie ein positives Selbstkonzept zu mehr Lesenwollen, mehr Viellesen und schließlich zu besserem Lesenkönnen führt. Reine Leseanimationsverfahren werben zwar für Bücher, enthalten aber selbst kein Lesen.",
+   "beispiel": "Ein Kind, das zu Hause viele Bücher vorgelebt bekommt, entwickelt Freude am Lesen und liest freiwillig mehr, wodurch sich seine Lesefähigkeit weiter verbessert.",
+   "begriffe": [
+    {
+     "begriff": "intrinsisch",
+     "einfach": "Eine Motivation, die aus eigenem Antrieb und sachbezogenem Interesse entsteht."
+    },
+    {
+     "begriff": "Engelskreis",
+     "einfach": "Ein positiver Verstärkungskreislauf aus Lese-Selbstkonzept, Motivation, Viel-Lesen und Lesefertigkeit."
+    },
+    {
+     "begriff": "Leseanimationsverfahren",
+     "einfach": "Aktionen, die zum Lesen werben und motivieren sollen, ohne dass dabei selbst gelesen wird."
+    }
+   ],
+   "vorlesungen": [
+    6
+   ]
+  },
+  {
+   "titel": "Literarisches Lernen und Kinder- und Jugendmedien",
+   "erklaerung": "Literarisches Lernen geht über das reine Entziffern hinaus und umfasst das Sich-Einlassen auf Vorstellungen, ungewohnte Sprache und fiktionale Welten. Dabei unterscheidet man gewöhnliche Kompetenzen von der Stolperkompetenz, welche die Bereitschaft bezeichnet, sich durch Texte irritieren zu lassen. Kinder- und Jugendliteratur tritt in faktischen, intentionalen und originären Formen auf und ist häufig multimodal aufgebaut. In Bilderbüchern stehen Text und Bild in unterschiedlichsten Beziehungen zueinander, etwa ergänzend oder widersprüchlich.",
+   "beispiel": "In einem Bilderbuch zeigt der Text 'Der Hund ist ganz lieb', während das Bild einen zähneforschenden Hund darstellt, was eine kontrapunktische Beziehung erzeugt.",
+   "begriffe": [
+    {
+     "begriff": "Stolperkompetenz",
+     "einfach": "Die Fähigkeit und Bereitschaft, sich von literarischen Texten irritieren zu lassen."
+    },
+    {
+     "begriff": "originäre KJL",
+     "einfach": "Kinder- und Jugendliteratur, die eigens von Fachautorinnen für Kinder geschrieben und vermarktet wird."
+    },
+    {
+     "begriff": "multimodal",
+     "einfach": "Texte oder Medien, die verschiedene Darstellungsformen wie Schrift und Bild miteinander kombinieren."
+    }
+   ],
+   "vorlesungen": [
+    7,
+    8
+   ]
+  },
+  {
+   "titel": "Entwicklung der Erzählkompetenz",
+   "erklaerung": "Erzählen im fachlichen Sinn bedeutet die Wiedergabe eines vergangenen oder erfundenen Ereignisses mit einem zentralen Wendepunkt oder Planbruch. Die mündliche Erzählkompetenz entwickelt sich von unstrukturierten Äußerungen im Vorschulalter hin zu zielgerichteten, am Zuhörer orientierten Geschichten. Die schriftliche Erzählkompetenz verläuft in vier Stufen von der einfachen Aufzählung bis hin zu komplexen, bewertenden Geschichten im Präteritum. In der Grundschule kann das Erzählen durch Rückmeldung von Gleichaltrigen und das Erforschen von Schreibkriterien gefördert werden.",
+   "beispiel": "Ein Kind auf Stufe 2 schreibt eine Kette von Sätzen mit 'und dann', während ein Kind auf Stufe 4 eine Geschichte mit Einleitung, Spannungshöhepunkt und Dialogen aufbaut.",
+   "begriffe": [
+    {
+     "begriff": "Planbruch",
+     "einfach": "Ein unerwartetes Ereignis oder eine Komplikation, die den Kern einer Erzählung ausmacht."
+    },
+    {
+     "begriff": "isoliert-enumerativ",
+     "einfach": "Eine frühe Entwicklungsstufe des Schreibens, die aus unverbundenen Einzelelementen besteht."
+    },
+    {
+     "begriff": "evaluativ-involvierend",
+     "einfach": "Die höchste Stufe der schriftlichen Erzählentwicklung mit klarer Pointe, Rahmen und Zuhörerorientierung."
+    }
+   ],
+   "vorlesungen": [
+    9
+   ]
+  }
+ ],
+ "merken": [
+  {
+   "text": "Die Volksschullehrerausbildung stand lange in einer ganz anderen, seminaristischen Tradition.",
+   "v": 1
+  },
+  {
+   "text": "Lesekompetenz bedeutet, Probleme zu lösen, deren Gestalt schriftsprachliche Texte sind.",
+   "v": 2
+  },
+  {
+   "text": "Laut der IGLU-Studie liest ein Viertel der Viertklässler nicht ausreichend gut.",
+   "v": 2
+  },
+  {
+   "text": "Fehlt beim Lesen entweder das Hörverstehen oder die Decodierfähigkeit, entsteht kein Leseverstehen.",
+   "v": 3
+  },
+  {
+   "text": "Geübte Leser lesen nicht Buchstabe für Buchstabe, sondern nutzen Wörter als Ganzes über den Sichtwortschatz.",
+   "v": 4
+  },
+  {
+   "text": "Lautleseverfahren mit Wiederholung und Korrektur sind für die Leseflüssigkeit deutlich wirksamer als reine Vielleseverfahren.",
+   "v": 4
+  },
+  {
+   "text": "Ein bekanntes Thema vor dem Lesen verdoppelt nahezu die Verstehensleistung bei Texten.",
+   "v": 5
+  },
+  {
+   "text": "Verstehen hängt primär vom Vorwissen ab und Strategien ersetzen kein fehlendes Wissen.",
+   "v": 5
+  },
+  {
+   "text": "Die Weitergabe von kulturellem Kapital in der Familie prägt als Habitus das Leseverhalten.",
+   "v": 6
+  },
+  {
+   "text": "Literarisches Lernen beinhaltet auch die Förderung von Irritationsbereitschaft und das Nachdenken über Fiktion.",
+   "v": 7
+  },
+  {
+   "text": "Kinder- und Jugendliteratur ist kein eigenes Genre, sondern tritt in verschiedenen Formen und Medienverbünden auf.",
+   "v": 8
+  },
+  {
+   "text": "Erzählen im fachlichen Sinn erfordert ein erzählwürdiges Ereignis mit einer Komplikation oder einem Planbruch.",
+   "v": 9
+  }
+ ]
+}
