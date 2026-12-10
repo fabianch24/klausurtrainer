@@ -14,6 +14,8 @@ function einfachBlock(v, offen) {
       a.beispiel ? h("p", { class: "lz-beispiel" }, h("strong", null, "Beispiel (zur Veranschaulichung, nicht aus den Folien): "), a.beispiel) : null,
       a.begriffe.length ? h("dl", null, a.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null))));
 }
+// Lange Internetadressen sprengen schmale Bildschirme und sind für den Lernzettel nur Beiwerk: es bleibt der Name der Seite.
+const lzText = (t) => String(t || "").replace(/https?:\/\/[^\s)]+/g, (u) => "Link (" + u.replace(/^https?:\/\/(www\.)?/, "").split(/[\/?#]/)[0] + ")");
 function lernzettelBegriffe(karten) {
   if (!karten.length) return null;
   return h("details", { class: "lz-begriffe", open: true }, h("summary", null, "Begriffe (" + karten.length + ")"),
@@ -42,7 +44,7 @@ function lernzettelFolien(v) {
     h("div", { class: "lz-folienliste" }, t.map((x) => h("section", { class: "folie-eintrag" },
       h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, x.bis > x.von ? "Folie " + x.von + "–" + x.bis : "Folie " + x.von), h("strong", null, x.titel)),
       (() => { const r = lernzettelRelevanz(x); return r ? h("span", { class: "lz-chip " + r[0] }, r[1]) : null; })(),
-      h("ul", null, x.punkte.map((y) => inline(y, "li")))))));
+      h("ul", null, x.punkte.map((y) => inline(lzText(y), "li")))))));
 }
 function lernzettelDrucken() { $app.querySelectorAll("details").forEach((d) => { d.open = true; }); setTimeout(() => window.print(), 50); }
 // Semesterüberblick (ab 5.72): ein zusammenhängender Überblick über das ganze Fach, nach Sachzusammenhang statt nach Vorlesung.
@@ -86,7 +88,7 @@ function viewLernzettel(p) {
     einzeln.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
       h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr + (v.datum ? " · " + v.datum : "")),
       h("h2", { class: "lz-titel" }, v.titel),
-      einfachBlock(v, false), md(folienAusschreiben(v.recap)), lernzettelBegriffe(karten), lernzettelFolien(v),
+      einfachBlock(v, false), md(lzText(folienAusschreiben(v.recap))), lernzettelBegriffe(karten), lernzettelFolien(v),
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
   if (luecken.length) einzeln.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
