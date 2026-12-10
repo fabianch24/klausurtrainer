@@ -205,3 +205,25 @@ function viewFehlerheft(p) {
         h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null); }))),
     fuss()];
 }
+
+/* Heute dran (ab 5.84): das Tagespensum aller Klausurpläne auf der Startseite, jede Prüfung mit „Los“ für ihre nächste Lektion.
+   Steht nur da, wenn mindestens zwei Prüfungen einen Plan in der Lernphase haben (sonst reicht der große Knopf). */
+function heuteDranKarte() {
+  const ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length);
+  const plaene = ps.map((p) => ({ p, k: klausurPlan(p) })).filter((x) => x.k && x.k.phase === "lernen");
+  if (plaene.length < 2) return null;
+  const offen = plaene.filter((x) => !x.k.geschafft).length;
+  return h("section", { class: "blatt stapel heute-dran", "data-k": "heute-dran" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Heute dran"),
+      h("span", { class: "klein leise" }, offen ? "laut Klausurplan" : "alles geschafft")),
+    plaene.sort((a, b) => a.k.tage - b.k.tage).map(({ p, k }) => {
+      const next = naechsteLektion(p);
+      return h("div", { class: "hd-zeile " + fachKlasse(p) + (k.geschafft ? " fertig" : "") },
+        h("span", { class: "hd-farbe", "aria-hidden": "true" }),
+        h("div", { class: "dehn stapel", style: "gap:3px;min-width:0;flex:1" }, h("span", { class: "klein fett" }, p.kurz),
+          h("div", { class: "kplan-heute" }, Array.from({ length: Math.min(k.proTag, 8) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
+            h("span", { class: "mini leise" }, Math.min(k.heuteFertig, k.proTag) + "/" + k.proTag + " · " + bisText(p.datum)))),
+        k.geschafft ? h("span", { class: "hd-haken", "aria-label": "geschafft" }, ic("check"))
+          : next ? h("button", { class: "knopf klein", "data-k": "hd-los-" + p.id, onclick: () => startePfadLektion(p, next.E, next.l) }, "Los") : null);
+    }));
+}

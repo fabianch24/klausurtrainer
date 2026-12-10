@@ -1123,3 +1123,11 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fh-loesung { color: var(--gruen); } }
 .fehlerheft-vl .such-art { background: var(--blatt-2); }
 @media print { .kein-druck, #tabs, #kopf, .zurueck, #himmel { display: none !important; } .fehlerheft-vl { break-inside: avoid-page; border: 1px solid #ccc; } }
+/* Heute dran (ab 5.84) */
+.heute-dran { gap: 10px; }
+.hd-zeile { display: flex; align-items: center; gap: 12px; }
+.hd-farbe { flex: none; width: 6px; align-self: stretch; border-radius: 999px; background: var(--fach); }
+.hd-zeile.fertig .fett { color: var(--tinte-3); }
+.hd-zeile .kplan-heute i { width: 16px; height: 7px; }
+.hd-haken { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--gruen-hell); color: var(--gruen); }
+.hd-haken .ic { width: 18px; height: 18px; }

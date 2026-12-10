@@ -49,6 +49,12 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.waitForSelector(k('plan'));
     ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
     await p.evaluate(() => { window.__zeit = 0; });
+    // Heute dran auf der Startseite (mehrere Prüfungen mit Plan)
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute-dran'));
+    const hd = await p.evaluate(() => ({ zeilen: document.querySelectorAll('.hd-zeile').length, los: document.querySelectorAll('[data-k^="hd-los-"]').length, fertig: document.querySelectorAll('.hd-zeile.fertig').length }));
+    ok(hd.zeilen >= 2 && hd.los + hd.fertig === hd.zeilen, w + ': „Heute dran“ mit einer Zeile je Prüfung (' + JSON.stringify(hd) + ')');
+    await layout(p, w + ': Startseite mit „Heute dran“');
+    if (hd.los) { await p.click('[data-k^="hd-los-"]'); await p.waitForFunction(() => window.__kt.S.lektion || (window.__kt.S.ansicht || {}).name === 'recap'); ok(true, w + ': „Los“ startet die nächste Lektion'); await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.geh('start'); }); }
     // Lernkalender
     await p.evaluate(() => window.__kt.geh('erfolge')); await p.waitForSelector(k('lernkalender'));
     const lk = await p.evaluate(() => ({ felder: document.querySelectorAll('.lk-gitter .lk-tag').length, voll: document.querySelectorAll('.lk-gitter .lk-tag.s1, .lk-gitter .lk-tag.s2, .lk-gitter .lk-tag.s3, .lk-gitter .lk-tag.s4').length, heute: document.querySelectorAll('.lk-gitter .lk-tag.heute').length }));
