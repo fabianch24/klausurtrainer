@@ -1198,3 +1198,15 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .bz-zeit.best .bz-spur i { background: var(--gruen); }
 .bz-zeit.best span:first-child { font-weight: 700; }
 .bz-wert { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* 5.99: Test nach Vorlesung */
+.tnv-zeile { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--linie); }
+.tnv-zeile:first-of-type { border-top: 0; }
+.tnv-titel { overflow-wrap: anywhere; }
+.tnv-spur { display: block; height: 6px; margin-top: 3px; border-radius: 999px; background: var(--linie); overflow: hidden; }
+.tnv-spur i { display: block; height: 100%; border-radius: 999px; background: var(--gelb); }
+.tnv-zeile.gut .tnv-spur i { background: var(--gruen); }
+.tnv-zeile.schwach .tnv-spur i { background: var(--rot); }
+.tnv-wert { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; }
+.tnv-haken { display: grid; place-items: center; width: 34px; color: var(--gruen); }
+.tnv-haken .ic { width: 18px; height: 18px; }

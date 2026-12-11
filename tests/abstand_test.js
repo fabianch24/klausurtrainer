@@ -2,6 +2,7 @@
 // Gemischter Test mit Zeit (ab 5.95): Zeitvorgabe wählbar, gemerkt je Prüfung.
 // Aufruf: node tests/abstand_test.js (Testseite auf Port 8770, siehe tests/start.sh)
 const { chromium } = require('playwright');
+const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;
 const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
@@ -39,8 +40,19 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   ok(/in 20 Minuten/.test(await p.textContent('#app')), 'Mit Wahl „20 Minuten“ steht die Zeit in der Beschreibung');
   await p.click('[data-k="test-start"]'); await p.waitForSelector('#timer');
   ok(/^(20:00|19:5\d)$/.test(await p.textContent('#timer')), 'Test läuft mit 20-Minuten-Uhr (' + await p.textContent('#timer') + ')');
-  const { ueberlauf } = require('./layout'); const ue = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x));
+  const ue = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x));
   ok(!ue.length, 'Test mit Uhr ohne Überlauf' + (ue.length ? ': ' + ue.slice(0, 2).join(' | ') : ''));
+  // 5.99: Auswertung nach Vorlesung (einige richtig beantworten, dann abgeben)
+  await p.evaluate(() => { const K = window.__kt.S.klausur; K.items.slice(0, 8).forEach((it) => { const x = window.__kt.S.items[it.id]; const d = x.d; if (x.typ === 'a') it.sel = [d.wahr ? 0 : 1]; else if (d.richtig) it.sel = d.richtig.slice(); }); });
+  await p.click('[data-k="k-abgeben"]'); await p.click('[data-k="k-abgeben-ja"]'); await p.waitForSelector('[data-k="ergebnis"]');
+  if (await p.locator('.levelup').count()) { await p.click('[data-k="levelup-ok"]'); }
+  await p.waitForSelector('[data-k="test-vorlesungen"]');
+  const tv = await p.evaluate(() => { const z = [...document.querySelectorAll('.tnv-zeile')]; const w = z.map((e) => e.querySelector('.tnv-wert').textContent.split('/').map(Number)); return { n: z.length, w, sum: w.reduce((a, x) => a + x[1], 0) }; });
+  ok(tv.n >= 2 && tv.sum === 20 && tv.w.every((x, i) => !i || x[0] / x[1] >= tv.w[i - 1][0] / tv.w[i - 1][1]), 'Auswertung nach Vorlesung, schwächste zuerst, zusammen 20 Aufgaben (' + JSON.stringify(tv.w) + ')');
+  const ue2 = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ue2.length, 'Ergebnis mit Auswertung nach Vorlesung ohne Überlauf' + (ue2.length ? ': ' + ue2.slice(0, 2).join(' | ') : ''));
+  const erste = tv.w[0][1] - tv.w[0][0];
+  await p.click('.tnv-zeile .knopf'); await p.waitForSelector('.spiel.lektion');
+  ok(await p.evaluate(() => window.__kt.S.lektion.queue.length) === erste, '„Üben“ startet genau die Fehler dieser Vorlesung (' + erste + ')');
   ok(!fehler.length, 'keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
   await b.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Klausurnahe Abstände: alles ok');

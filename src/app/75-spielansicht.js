@@ -179,6 +179,7 @@ function viewKlausurErgebnis() {
       meldungen(E)),
     falsche.length ? knopf("Fehler jetzt üben · " + falsche.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: falsche.slice(0, 20).map((it) => schritt(it.id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
     knopf("Zur Prüfungsseite", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
+    testNachVorlesung(E), // ab 5.99
     h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("span", { class: "label" }, "Auswertung"),
       falsche.length ? h("div", { class: "segment" }, h("button", { "data-k": "rev-alle", "aria-pressed": E.nurFehler ? "false" : "true", onclick: () => { E.nurFehler = false; render(); } }, "Alle"), h("button", { "data-k": "rev-fehler", "aria-pressed": E.nurFehler ? "true" : "false", onclick: () => { E.nurFehler = true; render(); } }, "Fehler und Geratenes")) : null),
       h("div", { class: "rev" }, liste))];

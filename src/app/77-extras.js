@@ -257,3 +257,31 @@ function lernzeitKarte() {
       h("span", { class: "mini leise bz-wert" }, x.n ? proz(x.r, x.n) + " %" : "–")))),
     h("p", { class: "mini leiser", style: "margin:0" }, "Aus deinen letzten Lektionen und Tests. Blasse Zeilen haben noch wenige Antworten."));
 }
+
+/* Test nach Vorlesung (ab 5.99): Auswertung einer Probeklausur oder eines Tests je Vorlesung, schwächste zuerst.
+   „Üben“ startet eine Lektion mit genau den Fehlern dieser Vorlesung. */
+function testNachVorlesung(E) {
+  const p = pruefung(E.pid), gruppen = new Map();
+  for (const it of E.items) {
+    const x = S.items[it.id]; if (!x) continue;
+    const key = x.mid + "|" + x.d.vl;
+    if (!gruppen.has(key)) {
+      const ein = (S.einheiten[x.mid] || []).find((e) => String(e.nr) === String(x.d.vl));
+      gruppen.set(key, { mid: x.mid, nr: x.d.vl, titel: ein ? ein.titel : "", r: 0, n: 0, fehler: [] });
+    }
+    const g = gruppen.get(key), ok = itemRichtig(it) && !it.geraten; g.n++; if (ok) g.r++; else g.fehler.push(it.id);
+  }
+  const liste = [...gruppen.values()];
+  if (liste.length < 2) return null;
+  liste.sort((a, b) => a.r / a.n - b.r / b.n || b.n - a.n);
+  const mehrTeile = new Set(liste.map((g) => g.mid)).size > 1;
+  const name = (g) => (mehrTeile && S.module[g.mid] && S.module[g.mid].code ? S.module[g.mid].code + " · " : "") + "Vorlesung " + g.nr;
+  return h("section", { class: "blatt stapel tnv", "data-k": "test-vorlesungen" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Nach Vorlesung"), h("span", { class: "klein leise" }, "schwächste zuerst")),
+    liste.map((g) => h("div", { class: "tnv-zeile " + (g.r === g.n ? "gut" : g.r / g.n < 0.5 ? "schwach" : "mittel"), "data-k": "tnv-" + g.mid + "-" + g.nr },
+      h("div", { class: "stapel", style: "gap:2px;flex:1;min-width:0" }, h("span", { class: "klein fett" }, name(g)), g.titel ? h("span", { class: "mini leise tnv-titel" }, g.titel) : null,
+        h("span", { class: "tnv-spur" }, h("i", { style: "width:" + proz(g.r, g.n) + "%" }))),
+      h("span", { class: "mini tnv-wert" }, g.r + "/" + g.n),
+      g.fehler.length ? h("button", { class: "knopf klein zweit", "data-k": "tnv-ueben-" + g.mid + "-" + g.nr,
+        onclick: () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", unter: (p ? p.kurz + " · " : "") + name(g), schritte: g.fehler.map((id) => schritt(id)) }) }, "Üben") : h("span", { class: "tnv-haken", "aria-label": "alles richtig" }, ic("check")))));
+}
