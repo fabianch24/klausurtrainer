@@ -1035,14 +1035,9 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .erholung-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 5px; border-radius: 999px; background: var(--blatt-2); font-size: 13px; max-width: 100%; }
 .erholung-ring { --p: 0; flex: none; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(closest-side, var(--blatt-2) 58%, transparent 62%), conic-gradient(#e08a00 calc(var(--p) * 1%), color-mix(in srgb, var(--tinte) 12%, transparent) 0); }
 /* ab 3.41: Erfolge */
-.erfolge-raster { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 8px; }
-.erfolg { display: flex; flex-direction: column; align-items: center; gap: 6px; background: none; border: 0; padding: 0; font: inherit; color: var(--leise); min-width: 0; }
 .medaille { position: relative; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--blatt-2); color: color-mix(in srgb, var(--tinte) 35%, transparent); }
 .medaille .ic { width: 24px; height: 24px; }
 .medaille i { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--blau) calc(var(--p) * 1%), transparent 0); -webkit-mask: radial-gradient(closest-side, transparent 88%, #000 90%); mask: radial-gradient(closest-side, transparent 88%, #000 90%); }
-.erfolg.an .medaille { color: #fff; background: radial-gradient(circle at 30% 25%, #ffe08a, #f5a524 45%, #b45309 100%); box-shadow: 0 6px 14px -6px rgba(180, 83, 9, .7), inset 0 0 0 3px rgba(255, 255, 255, .35); }
-.erfolg.an { color: var(--tinte); }
-.erfolg-name { font-size: 11.5px; line-height: 1.25; text-align: center; font-weight: 600; overflow-wrap: anywhere; hyphens: auto; }
 .timer:has(.timer-naechst) { flex-wrap: wrap; row-gap: 4px; }
 .timer-naechst { flex: 1 0 100%; order: 9; text-align: center; font-size: 13px; color: inherit; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 6px 2px; }
 .timer-naechst b { font-weight: 650; }
@@ -1146,9 +1141,6 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 
 /* Spracheingabe (ab 3.58) */
 .kopf-knoepfe { gap: 14px; align-items: center; }
-.sprach-knopf.an { color: #dc2626; animation: sprach-puls 1.2s ease-in-out infinite; }
-@keyframes sprach-puls { 50% { opacity: .45; } }
-@media (prefers-reduced-motion: reduce) { .sprach-knopf.an { animation: none; } }
 
 /* Monatsrückblick (ab 3.60) */
 .monat-karte { background: linear-gradient(135deg, color-mix(in srgb, var(--blau) 10%, var(--blatt)), var(--blatt)); }
@@ -1174,12 +1166,9 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 .kopf-knoepfe > .text-knopf, .kopf-knoepfe > .text-knopf.notiz-knopf, .kopf-knoepfe > .mit-knopf { margin: 0; min-height: 34px; padding: 5px 12px; font-size: 14px; font-weight: 600; border: 1px solid var(--linie-2); border-radius: 999px; color: var(--tinte); background: var(--blatt); align-self: auto; }
 .kopf-knoepfe > .text-knopf .ic { width: 17px; height: 17px; color: var(--blau); }
 .kopf-knoepfe > .notiz-knopf.hat { border-color: #e0a800; }
-.kopf-knoepfe > .notiz-knopf.an, .kopf-knoepfe > .sprach-knopf.an { border-color: var(--blau); color: var(--blau); }
-.kopf-knoepfe > .sprach-knopf.an { border-color: #dc2626; color: #dc2626; }
+.kopf-knoepfe > .notiz-knopf.an { border-color: var(--blau); color: var(--blau); }
 
 /* Neue Erfolge im Fertig-Dialog (ab 3.70) */
-.neue-erfolge { display: flex; flex-direction: column; gap: 8px; }
-.neuer-erfolg { gap: 12px; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, #f5a623 14%, var(--blatt)); text-align: left; }
 .klein-medaille { width: 44px; height: 44px; flex: none; color: #fff; background: radial-gradient(circle at 30% 25%, #ffe08a, #f5a524 45%, #b45309 100%); box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .35); }
 
 /* Wenig Zeit (ab 3.71) */
@@ -1235,8 +1224,6 @@ label.knopf { text-align: center; justify-content: center; }
 .makro-feld .zahl-eingabe { width: 100%; }
 .bib-gruppe { font-size: 13px; font-weight: 700; color: var(--leise); margin: 8px 0 0; text-transform: none; } /* ab 3.95 */
 /* ab 3.98 Erfolge mit mehr Luft unter der Überschrift */
-.erfolge-teil { gap: 14px; }
-.erfolge-teil > .text-knopf { align-self: flex-start; }
 /* ab 3.99 (Fabian: „die Farben sind unterschiedlich bei Training“ und „bei der Farbe Blau sind die Farben immer noch unterschiedlich“):
    alle Vorlagen tragen genau den Akzentton der App (Leiste, Bearbeiten, Uhr, Starten, Navigation), in jeder Farbe und hell wie dunkel, ohne Verlauf */
 .kachel, .kachel[class*="farbe-"] { --f: var(--blau); }

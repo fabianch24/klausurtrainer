@@ -261,36 +261,6 @@ function tabelleSpeichern() {
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 
-// Erfolge (ab 3.41, Vorbild: Abzeichen in Strava, Hevy und Apple Fitness): Medaillen im Profil, alle aus vorhandenen Daten gerechnet.
-// Freigeschaltete leuchten, die anderen zeigen den Fortschritt. Antippen nennt die Bedingung.
-function erfolge() {
-  const alle = trainingsNeu().filter((tr) => !tr.mobility), n = alle.length; let tonnen = 0, rek = 0, frueh = 0, spaet = 0, zus = 0; const ues = new Set();
-  for (const tr of alle) { const std = new Date(tr.start).getHours(); if (std < 8) frueh++; if (std >= 20) spaet++; if (tr.mit && tr.mit.length) zus++;
-    for (const x of tr.uebungen) for (const s of x.saetze) if (zaehlt(s)) { tonnen += (s.kg * s.wdh) / 1000; ues.add(x.u); if (s.rekord) rek++; } }
-  const wochen = [...new Set(alle.map((tr) => tagSchluessel(montag(tr.start))))].sort(); let serie = 0, lauf = 0, vor = null;
-  for (const w of wochen) { const t = new Date(w + "T12:00:00").getTime(); lauf = vor != null && Math.round((t - vor) / 6048e5) === 1 ? lauf + 1 : 1; serie = Math.max(serie, lauf); vor = t; }
-  const kg = gewichte(), koerper = kg.length ? kg[kg.length - 1].kg : 0, bank = rekorde("bankdruecken").kg;
-  const e = (id, icon, name, wert, ziel, text) => ({ id, icon, name, wert: Math.min(wert, ziel), ziel, an: wert >= ziel, text });
-  return [e("erst", "hantel", "Erstes Training", n, 1, "Ein Training beenden."), e("t10", "hantel", "10 Trainings", n, 10, "10 Trainings beenden."), e("t50", "hantel", "50 Trainings", n, 50, "50 Trainings beenden."),
-    e("t100", "pokal", "100 Trainings", n, 100, "100 Trainings beenden."), e("s4", "kurve", "4 Wochen am Stück", serie, 4, "4 Wochen hintereinander mindestens einmal trainieren."),
-    e("s12", "kurve", "12 Wochen am Stück", serie, 12, "12 Wochen hintereinander mindestens einmal trainieren."), e("ton10", "funken", "10 Tonnen", Math.floor(tonnen), 10, "Insgesamt 10 Tonnen bewegen (Gewicht mal Wiederholungen)."),
-    e("ton100", "funken", "100 Tonnen", Math.floor(tonnen), 100, "Insgesamt 100 Tonnen bewegen."), e("rek10", "stern", "10 Rekorde", rek, 10, "10 neue Bestwerte in Sätzen aufstellen."),
-    e("bank", "pokal", "Körpergewicht auf der Bank", koerper && bank >= koerper ? 1 : 0, 1, "Beim Bankdrücken einmal so viel wie dein Körpergewicht bewegen (Körpergewicht im Fortschritt eintragen)."),
-    e("vielfalt", "liste", "25 Übungen", ues.size, 25, "25 verschiedene Übungen trainieren."), e("frueh", "uhr", "Frühaufsteher", frueh, 10, "10 Trainings vor 8 Uhr beginnen."),
-    e("spaet", "uhr", "Nachteule", spaet, 10, "10 Trainings nach 20 Uhr beginnen."), e("zusammen", "leute", "Zusammen stark", zus, 5, "5 Trainings mit Freund:innen eintragen („Mit wem trainiert?“).")];
-}
-function erfolgeTeil() {
-  const liste = erfolge(), an = liste.filter((e) => e.an).length; if (!trainingsNeu().length) return null;
-  // ab 3.98 (Fabian: „zwischen Erfolge und dem Icon ist wenig Platz, Erfolge kannst du gerne einklappen“): mehr Luft unter der Überschrift,
-  // eingeklappt nur eine Reihe: geschaffte zuerst, dann die, die am nächsten dran sind; „Alle zeigen“ klappt auf
-  const sortiert = liste.map((e, i) => ({ e, i })).sort((a, b) => (b.e.an - a.e.an) || (b.e.wert / b.e.ziel - a.e.wert / a.e.ziel) || a.i - b.i).map((x) => x.e);
-  const zeigen = S.erfolgeAlle ? liste : sortiert.slice(0, 4);
-  return h("section", { class: "stapel erfolge-teil", "data-k": "erfolge" }, h("div", { class: "zeile" }, h("h2", { class: "abschnitt dehn" }, "Erfolge"), h("span", { class: "klein leise" }, an + " von " + liste.length)),
-    h("div", { class: "erfolge-raster" }, zeigen.map((e) => h("button", { type: "button", class: "erfolg" + (e.an ? " an" : ""), "data-k": "erfolg-" + e.id, "aria-label": e.name + (e.an ? ", geschafft" : ", " + e.wert + " von " + e.ziel),
-      onclick: () => { S.hinweis = e.name + ": " + e.text + (e.an ? " Geschafft!" : " Stand: " + e.wert + " von " + e.ziel + "."); render(); } },
-      h("span", { class: "medaille" }, ic(e.icon), e.an ? null : h("i", { style: "--p:" + Math.round((e.wert / e.ziel) * 100) })), h("span", { class: "erfolg-name" }, e.name)))),
-    h("button", { type: "button", class: "text-knopf klein links", "data-k": "erfolge-alle", "aria-expanded": S.erfolgeAlle ? "true" : "false", onclick: () => { S.erfolgeAlle = !S.erfolgeAlle; render(); } }, S.erfolgeAlle ? "Weniger zeigen" : "Alle " + liste.length + " zeigen"));
-}
 
 // Nächster Satz in der Pausenleiste (ab 3.43, wie Hevy): Während der Pause steht über der Zeit, was als Nächstes kommt, mit dem Vorschlag
 // für Gewicht und Wiederholungen. Reihenfolge: erst die Übung, in der zuletzt abgehakt wurde, sonst der erste offene Satz.
@@ -412,7 +382,7 @@ function neuKarte() {
     ["plus", "Import aus Strong und Hevy", "auch der neue Strong-Export und kopierter Text, in den Einstellungen"], ["funken", "Reserve zählt", "4+ in Reserve macht den nächsten Satz schwerer"],
     ["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["funken", "Vorschlag für heute", "passend zu erholten Muskeln, hier auf der Startseite"],
     ["kurve", "Kraftrechner, Ziele, alle Bestwerte", "in jeder Übung und im Fortschritt"], ["uhr", "Wenig Zeit? Kürzere Version jeder Vorlage", "Uhr-Knopf an der Vorlage"],
-    ["pokal", "Erfolge, Jahresrückblick, Rangliste", "im Profil, im Fortschritt und bei Freunden"]];
+    ["pokal", "Jahresrückblick und Rangliste", "im Fortschritt und bei Freunden"]];
   return h("section", { class: "karte stapel neu-karte", "data-k": "neu-karte" }, h("div", { class: "zeile" }, h("span", { class: "neu-marke" }, "Neu"), h("h2", { class: "dehn" }, "Neu im Kraftbuch")),
     h("ul", { class: "neu-liste" }, (S.neuAlle ? punkte : punkte.slice(0, 3)).map(([i, t, z]) => h("li", null, h("span", { class: "neu-symbol" }, ic(i)), h("span", { class: "stapel eng" }, h("strong", null, t), h("span", { class: "klein leise" }, z))))),
     S.neuAlle ? null : h("button", { type: "button", class: "text-knopf klein links", "data-k": "neu-alle", onclick: () => { S.neuAlle = true; render(); } }, "Und " + (punkte.length - 3) + " weitere zeigen"), /* ab 3.69 kompakt */
@@ -623,47 +593,7 @@ function sprungLeiste() {
     onclick: () => { const el = document.querySelector('[data-k="' + k + '"]'); if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); else { S.hinweis = "Dafür gibt es noch keine Daten."; render(); } } }, t)));
 }
 
-// Sätze per Sprache (ab 3.58, Ideenliste; Vorbild: keine der großen Apps kann das im Browser). Knopf „Satz sagen“ im laufenden Training,
-// nur wenn der Browser Spracherkennung hat (Safari und Chrome: webkitSpeechRecognition). „80 Kilo 8 Wiederholungen“, „82,5 mal 6“,
-// „8 Wiederholungen mit 80 Kilo“ oder nur „12 Wiederholungen“ füllt den nächsten offenen Satz (erste Übung mit offenem Satz) und hakt ihn ab.
-function sprachZahlen(t) {
-  const W = { null: 0, eins: 1, ein: 1, eine: 1, zwei: 2, drei: 3, vier: 4, fünf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwölf: 12, dreizehn: 13, vierzehn: 14, fünfzehn: 15, sechzehn: 16, siebzehn: 17, achtzehn: 18, neunzehn: 19, zwanzig: 20, dreißig: 30, vierzig: 40, fünfzig: 50, sechzig: 60, siebzig: 70, achtzig: 80, neunzig: 90, hundert: 100 };
-  const E = ["", "ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"], Z = { zwanzig: 20, dreißig: 30, vierzig: 40, fünfzig: 50, sechzig: 60, siebzig: 70, achtzig: 80, neunzig: 90 };
-  t = t.toLowerCase().replace(/(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)/g, (m, a, b) => String(E.indexOf(a) + Z[b]));
-  return t.replace(/[a-zäöüß]+/g, (w) => (w in W ? String(W[w]) : w)).replace(/(\d+)\s*(komma|,|\.)\s*(\d)/g, "$1.$3").replace(/(\d+)\s*und\s*(\d+)/g, (m, a, b) => (+a < 10 && +b >= 20 ? String(+a + +b) : m));
-}
-function sprachVerstehen(text) {
-  const t = sprachZahlen(text), num = "(\\d+(?:\\.\\d)?)";
-  const kgM = t.match(new RegExp(num + "\\s*(kilo|kg|kilogramm)")), wdhM = t.match(new RegExp(num + "\\s*(wiederholung|wdh|mal\\b|x\\b|×|stück)"));
-  let kg = kgM ? +kgM[1] : null, wdh = wdhM ? +wdhM[1] : null;
-  const zahlen = (t.match(/\d+(?:\.\d)?/g) || []).map(Number);
-  if (kg == null && wdh == null && zahlen.length === 2) { kg = zahlen[0]; wdh = zahlen[1]; }
-  else if (kg == null && wdh != null && zahlen.length === 2 && /mal|x|×/.test(wdhM[2])) { kg = zahlen[0]; wdh = zahlen[1]; }
-  else if (kg != null && wdh == null && zahlen.length === 2) wdh = zahlen.find((z) => z !== kg) || null;
-  if (wdh != null && !(wdh >= 1 && wdh <= 100 && Number.isInteger(wdh))) wdh = null;
-  if (kg != null && !(kg >= 0 && kg <= 500)) kg = null;
-  return wdh == null ? null : { kg, wdh };
-}
-function sprachSatz(text) {
-  const A = S.aktiv; if (!A) return; const v = sprachVerstehen(text);
-  if (!v) { S.hinweis = "Nicht verstanden: „" + text + "“. Sag zum Beispiel „80 Kilo 8 Wiederholungen“."; return render(); }
-  for (let xi = 0; xi < A.uebungen.length; xi++) { const x = A.uebungen[xi], si = x.saetze.findIndex((s) => !s.ok); if (si < 0) continue;
-    const s = x.saetze[si]; s.wdh = v.wdh; if (v.kg != null) s.kg = v.kg;
-    S.hinweis = "Verstanden: " + (v.kg != null ? kgText(v.kg) + " kg × " : "") + v.wdh + " bei " + uebung(x.u).name + ", Satz " + (si + 1) + ".";
-    return satzAbhaken(xi, si); }
-  S.hinweis = "Alle Sätze sind abgehakt. Füge erst einen Satz hinzu."; render();
-}
-function sprachKnopf(A) {
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!A || !SR) return null;
-  return h("button", { type: "button", class: "text-knopf klein sprach-knopf" + (S.sprachAn ? " an" : ""), "data-k": "sprach-knopf", "aria-label": "Satz per Sprache eintragen", onclick: () => {
-    if (S.sprachAn) return; let r; try { r = new SR(); } catch (x) { S.hinweis = "Spracherkennung ist hier nicht verfügbar."; return render(); }
-    r.lang = "de-DE"; r.interimResults = false; r.maxAlternatives = 3; S.sprachAn = true; render();
-    r.onresult = (e) => { S.sprachAn = false; const alt = [...(e.results[0] || [])].map((a) => a.transcript); sprachSatz(alt.find((a) => sprachVerstehen(a)) || alt[0] || ""); };
-    r.onerror = (e) => { S.sprachAn = false; const f = e && e.error; S.hinweis = f === "not-allowed" ? "Erlaube das Mikrofon in den Einstellungen des Browsers." : f === "service-not-allowed" ? "Spracheingabe geht hier nicht. Auf dem iPhone klappt sie im Safari-Tab, nicht in der App vom Home-Bildschirm." : "Nichts gehört. Versuch es nochmal."; render(); };
-    r.onend = () => { if (S.sprachAn) { S.sprachAn = false; render(); } };
-    r.start(); } }, ic("mikro"), S.sprachAn ? "Hört zu …" : "Satz sagen");
-}
-function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A); return [h("div", { class: "kopf-knoepfe" }, mitKnopf(A, "aktiv"), notizK, sprachKnopf(A)), zettel]; }
+function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A); return [h("div", { class: "kopf-knoepfe" }, mitKnopf(A, "aktiv"), notizK), zettel]; } /* ab 3.108 ohne „Satz sagen“ (Fabian will es nicht) */
 
 // Gewichtstempo und Zielgewicht (ab 3.59, Vorbild: MacroFactor zeigt das Tempo des geglätteten Gewichts). Tempo = Änderung des Trends über
 // die letzten bis zu 4 Wochen, umgerechnet auf eine Woche (mindestens 14 Tage Abstand). Einordnung nach gängigen Empfehlungen (Helms u. a. 2014:
@@ -784,21 +714,6 @@ function kartenWahlTeil() {
       h("input", { type: "checkbox", "data-k": "karte-" + k, checked: !karteAus(k), onchange: (e) => { const a = new Set(E.aus || []); if (e.target.checked) a.delete(k); else a.add(k); E.aus = [...a]; E.t = jetzt(); sichern(); render(); } }))));
 }
 
-// Neue Erfolge feiern (ab 3.70, wie Abzeichen in Apple Fitness): Beim Beenden eines Trainings vergleicht erfolgePruefen die geschafften
-// Erfolge mit einst.erfolgeGesehen. Neue erscheinen im Fertig-Dialog als goldene Medaille, dazu Konfetti. Beim ersten Mal (Liste fehlt)
-// wird nur gemerkt, damit nicht alle alten Erfolge auf einmal kommen.
-function erfolgePruefen(D) {
-  const E = S.db.einst, jetztAn = erfolge().filter((e) => e.an);
-  if (!Array.isArray(E.erfolgeGesehen)) { const erstes = trainingsNeu().length <= 1; E.erfolgeGesehen = erstes ? [] : jetztAn.map((e) => e.id); E.t = jetzt(); if (!erstes) return; }
-  const neu = jetztAn.filter((e) => !E.erfolgeGesehen.includes(e.id)); if (!neu.length) return;
-  D.neueErfolge = neu.map((e) => ({ id: e.id, name: e.name, text: e.text, icon: e.icon })); E.erfolgeGesehen = [...E.erfolgeGesehen, ...neu.map((e) => e.id)]; E.t = jetzt();
-  setTimeout(konfetti, 350);
-}
-function neueErfolgeTeil(D) {
-  const n = D && D.neueErfolge; if (!n || !n.length) return null;
-  return h("div", { class: "neue-erfolge", "data-k": "neue-erfolge" }, n.map((e) => h("div", { class: "zeile neuer-erfolg" }, h("span", { class: "medaille klein-medaille" }, ic(e.icon)),
-    h("span", { class: "stapel eng dehn" }, h("strong", null, "Neuer Erfolg: " + e.name), h("span", { class: "klein leise" }, e.text)))));
-}
 
 // Wenig Zeit (ab 3.71, Vorbild: Fitbod lässt die Dauer von 15 bis 90 Minuten wählen). Knopf mit Uhr neben „Starten“: 30, 45 oder 60 Minuten.
 // kurzVorlage streicht erst Sätze bei den hinteren Übungen (bis 2 je Übung), dann hintere Übungen (mindestens 2 bleiben), bis die grobe
