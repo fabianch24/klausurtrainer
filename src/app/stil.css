@@ -1229,3 +1229,21 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .ktag { box-shadow: inset 0 0 0 2px var(--fach); background: color-mix(in srgb, var(--fach) 7%, var(--blatt)); }
 .ktag .ic { width: 15px; height: 15px; vertical-align: -2px; }
 .ktag.vorbei { box-shadow: inset 0 0 0 2px var(--gruen); background: color-mix(in srgb, var(--gruen) 7%, var(--blatt)); }
+
+/* 6.07: Wissensleiter */
+@media (min-width: 441px) { .aktionen.vier { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.leiter { display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start; }
+.leiter-sprossen { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.leiter-sprossen li { display: grid; place-items: center; height: 26px; border-radius: 8px; font-size: .78rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--tinte-2); background: var(--blatt); box-shadow: inset 0 0 0 1px var(--linie-2); }
+.leiter-sprossen li.sicher { box-shadow: inset 0 0 0 2px var(--gelb); }
+.leiter-sprossen li.geschafft { background: var(--fach); color: #fff; box-shadow: none; }
+.leiter-sprossen li.jetzt { background: var(--gelb); color: var(--auf-gelb); box-shadow: none; transform: scale(1.08); }
+.leiter-frage { gap: 10px; min-width: 0; }
+.leiter-text { font-family: var(--font-display); font-size: 1.1rem; line-height: 1.4; margin: 0; text-wrap: pretty; overflow-wrap: break-word; }
+.leiter-optionen { display: grid; gap: 8px; }
+.leiter-opt { display: flex; align-items: flex-start; gap: 10px; padding: 11px 12px; border: 0; border-radius: 12px; background: var(--blatt); box-shadow: inset 0 0 0 1px var(--linie-2); color: var(--tinte); font: inherit; text-align: left; min-width: 0; overflow-wrap: break-word; }
+.leiter-opt:not(:disabled):active { transform: scale(.99); }
+.leiter-buchst { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--linie); font-weight: 700; font-size: .8rem; }
+.leiter-opt.weg { opacity: .25; text-decoration: line-through; }
+.leiter-opt.richtig { box-shadow: inset 0 0 0 2px var(--gruen); background: var(--gruen-hell); }
+.leiter-opt.falsch { box-shadow: inset 0 0 0 2px var(--rot); }

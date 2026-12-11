@@ -97,6 +97,7 @@ const STEMPEL = [
   { id: "blitz20", name: "Blitzmerker", text: "20 Punkte in einer Blitzrunde", icon: "blitz", farbe: "orange", wert: () => Math.max(0, ...Object.values(blitzRekorde())), ziel: 20 },
   { id: "sprint45", name: "Sprinter", text: "Begriffe-Sprint unter 45 Sekunden", icon: "uhr", farbe: "gruen", wert: () => (Object.values(ls.get("kt-sprint", {}) || {}).some((ms) => ms > 0 && ms < 45000) ? 1 : 0), ziel: 1 },
   // ab 6.04
+  { id: "leiter10", name: "Gipfelstürmer", text: "Die Wissensleiter ganz hinauf", icon: "pokal", farbe: "gelb", wert: () => Math.max(0, ...Object.values(leiterRekorde())), ziel: 10 },
   { id: "fokus4", name: "Tiefenfokus", text: "4 Fokus-Runden an einem Tag", icon: "uhr", farbe: "", wert: () => Math.max(0, ...Object.values(ls.get("kt-fokus-runden", {}) || {})), ziel: 4 },
   { id: "reife75", name: "Klausurreif", text: "75 % Klausurreife in einer Prüfung", icon: "ziel", farbe: "rot", wert: () => Math.max(0, ...(S.index && S.index.pruefungen || []).map((p) => (klausurPlan(p) || {}).reife || 0)), ziel: 75 },
 ];

@@ -41,5 +41,6 @@ if [ "$ART" = "voll" ]; then
   node tests/abstand_test.js # Klausurnahe Abstände (ab 5.94)
   node tests/tagesfrage_test.js # Frage des Tages (ab 5.96)
   node tests/einstufung_test.js # Einstufung „Kann ich schon“ (ab 6.02)
+  node tests/leiter_test.js # Wissensleiter (ab 6.07)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

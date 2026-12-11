@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.07 Wissensleiter (11.12.2026):** Viertes Spiel auf der Prüfungsseite (zweite Aktionsreihe jetzt mit vier Kacheln, am Handy untereinander): 10 Stufen mit je einer Ankreuzaufgabe mit genau einer richtigen Antwort, die erste falsche beendet den Aufstieg, ein 50:50-Joker. Unter Stufe 5 zählt der Versuch 0, XP gibt es je Stufe. Bestwert in `kt-leiter` und `profil.rek["leiter-<pid>"]`, Stempel „Gipfelstürmer“. Lernstand unverändert (`81-leiter.js`, Ansicht „leiter“). Test: `tests/leiter_test.js`.
+
 - **6.06 Anki-Export (11.12.2026):** Unter „Infos zur Prüfung“ neben dem Lernpaket: „Karten und Aufgaben für Anki herunterladen“. Textdatei mit Anki-Kopfzeilen (Tab, HTML, Schlagwörter je Vorlesung, Stapel Klausurtrainer::Prüfung); Karten als Vorder-/Rückseite, Aufgaben mit Antwortmöglichkeiten und Lösung, Aussagen als wahr/falsch (`ankiText`, `ankiTeilen` in `77-extras.js`). Teilen-Menü auf dem iPhone, sonst Download. Test in `abstand_test.js`.
 
 - **6.05 Fällige anhören (11.12.2026):** Im Klausurplan neben „Wiederholen“ der Knopf „Anhören“: liest bis zu 40 fällige Karten und Aufgaben als „Frage … Antwort …“ vor (`faelligAnhoerenKnopf` in `74-plan.js`). Zählt nicht als Wiederholung. Test in `plan_test.js`.
