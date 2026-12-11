@@ -113,7 +113,7 @@ function trainingBeenden() {
   S.db.trainings[tr.id] = tr; S.aktiv = null; stoppeTimer(); S.rirFrage = null;
   const P = S.db.plan; if (P && !P.weg && tr.vorlage && (P.tage || []).includes(tr.vorlage)) { P.naechster = (P.tage.indexOf(tr.vorlage) + 1) % P.tage.length; P.t = jetzt(); }
   S.planAend = aend && aend.liste.length ? { ...aend, tr: tr.id } : null;
-  S.dialog = { art: "fertig", id: tr.id };
+  S.dialog = { art: "fertig", id: tr.id }; erfolgePruefen(S.dialog); // ab 3.70: neue Erfolge feiern
   sichern("t-" + monatVon(tr.start)); render();
 }
 // Änderungen im Training in den Plan übernehmen (ab 3.16, Guide-Wunsch „Änderungen während des Trainings direkt in den Plan übernehmen“).

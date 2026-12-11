@@ -95,6 +95,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('mit-zu')); ok(/Mit Tim/.test(await p.textContent(k('mit'))), 'Kopf des Trainings zeigt „Mit Tim“');
     await beenden(p);
     ok(/Mit Tim/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung zeigt den Trainingspartner');
+    ok(/Neuer Erfolg: Erstes Training/.test(await p.textContent(k('neue-erfolge'))) && (await layout(p)).length === 0, 'Erstes Training: neuer Erfolg im Fertig-Dialog (ab 3.70)');
     await p.click(k('dialog-fertig') + ' ' + k('mit')); await p.fill(k('mit-name'), 'Lena'); await p.click(k('mit-dazu')); await p.click(k('mit-zu'));
     ok(!!(await p.$(k('dialog-fertig'))) && /Tim und Lena/.test(await p.textContent(k('dialog-fertig'))), 'Partner in der Zusammenfassung ergänzt, Zusammenfassung bleibt offen');
     ok(/1\.440/.test(await p.textContent(k('dialog-fertig'))), 'Zusammenfassung: 1.440 kg bewegt');

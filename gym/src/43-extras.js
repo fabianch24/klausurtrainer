@@ -774,3 +774,19 @@ function kartenWahlTeil() {
     liste.map(([k, t, wo]) => h("label", { class: "schalter" }, h("span", { class: "dehn stapel eng" }, h("span", null, t), h("span", { class: "mini leise" }, wo)),
       h("input", { type: "checkbox", "data-k": "karte-" + k, checked: !karteAus(k), onchange: (e) => { const a = new Set(E.aus || []); if (e.target.checked) a.delete(k); else a.add(k); E.aus = [...a]; E.t = jetzt(); sichern(); render(); } }))));
 }
+
+// Neue Erfolge feiern (ab 3.70, wie Abzeichen in Apple Fitness): Beim Beenden eines Trainings vergleicht erfolgePruefen die geschafften
+// Erfolge mit einst.erfolgeGesehen. Neue erscheinen im Fertig-Dialog als goldene Medaille, dazu Konfetti. Beim ersten Mal (Liste fehlt)
+// wird nur gemerkt, damit nicht alle alten Erfolge auf einmal kommen.
+function erfolgePruefen(D) {
+  const E = S.db.einst, jetztAn = erfolge().filter((e) => e.an);
+  if (!Array.isArray(E.erfolgeGesehen)) { const erstes = trainingsNeu().length <= 1; E.erfolgeGesehen = erstes ? [] : jetztAn.map((e) => e.id); E.t = jetzt(); if (!erstes) return; }
+  const neu = jetztAn.filter((e) => !E.erfolgeGesehen.includes(e.id)); if (!neu.length) return;
+  D.neueErfolge = neu.map((e) => ({ id: e.id, name: e.name, text: e.text, icon: e.icon })); E.erfolgeGesehen = [...E.erfolgeGesehen, ...neu.map((e) => e.id)]; E.t = jetzt();
+  setTimeout(konfetti, 350);
+}
+function neueErfolgeTeil(D) {
+  const n = D && D.neueErfolge; if (!n || !n.length) return null;
+  return h("div", { class: "neue-erfolge", "data-k": "neue-erfolge" }, n.map((e) => h("div", { class: "zeile neuer-erfolg" }, h("span", { class: "medaille klein-medaille" }, ic(e.icon)),
+    h("span", { class: "stapel eng dehn" }, h("strong", null, "Neuer Erfolg: " + e.name), h("span", { class: "klein leise" }, e.text)))));
+}
