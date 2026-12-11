@@ -15,6 +15,7 @@ function starteTraining(vorlage) {
   if (S.aktiv) return zeige("training");
   const t = jetzt();
   if (S.tabPos) delete S.tabPos["training:aktiv"]; // neues Training beginnt oben
+  S.trNotizAuf = null; // ab 3.44: Notiz zum Training beginnt zu
   S.aktiv = { id: neueId(), name: vorlage ? vorlage.name : nameNachZeit(t), start: t, vorlage: vorlage ? vorlage.id : null, mobility: (vorlage && vorlage.mobility) || undefined,
     uebungen: vorlage ? vorlage.uebungen.map((x, vi) => ({ u: x.u, vi, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis, pause: x.pause || null, ss: x.ss || null, ...(x.kg != null ? { kg: x.kg, kgT: x.kgT || 0 } : {}), saetze: Array.from({ length: x.saetze || 3 }, () => neuerSatz()) })) : [] };
   sichern(); zeige("training");

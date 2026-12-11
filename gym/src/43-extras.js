@@ -290,3 +290,20 @@ function naechsterSatz() {
   const wert = e === "wdh" ? (v.kg ? kgText(v.kg) + " kg × " : "") + (v.wdh || "") : (v.wdh || "") + (e === "s" ? " s" : " min");
   return uebung(x.u).name + (String(wert).trim() ? " · " + wert : "");
 }
+
+// Notiz zum ganzen Training (ab 3.44, wie in Strong und Hevy): gleiche Haftnotiz wie je Übung, im laufenden Training unter „Mit wem trainiert?“,
+// danach in der Trainingsansicht. Gespeichert als tr.notiz (höchstens 500 Zeichen), geht mit dem Training auf andere Geräte.
+function trainingsZettel(k, wert, setzen, zu) {
+  return h("div", { class: "notiz-zettel", "data-k": k + "-zettel" },
+    zu ? h("button", { type: "button", class: "notiz-zu", "data-k": k + "-zu", "aria-label": "Notiz schließen", onclick: zu }, ic("x")) : null,
+    h("textarea", { class: "notiz-feld", rows: "3", maxlength: "500", "data-k": k, "aria-label": "Notiz zum Training", placeholder: "Notiz zum Training …", value: wert || "", oninput: (e) => setzen(e.target.value) }));
+}
+function trainingsNotizAktiv(A) {
+  const offen = S.trNotizAuf != null ? S.trNotizAuf : !!(A.notiz || "").trim();
+  const knopfEl = h("button", { type: "button", class: "text-knopf klein notiz-knopf" + ((A.notiz || "").trim() ? " hat" : "") + (offen ? " an" : ""), "data-k": "tr-notiz-knopf", "aria-pressed": offen ? "true" : "false",
+    onclick: () => { S.trNotizAuf = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="tr-notiz"]'); if (f) f.focus(); }); } }, ic("notiz"), h("span", null, "Notiz zum Training"));
+  return [knopfEl, offen ? trainingsZettel("tr-notiz", A.notiz, (v) => { A.notiz = v; ls.set("kb-aktiv", A); }, () => { S.trNotizAuf = false; render(); }) : null];
+}
+function trainingsNotizFertig(tr) {
+  return h("section", { class: "stapel eng" }, h("h2", null, "Notiz"), trainingsZettel("tr-notiz-fertig", tr.notiz, (v) => { tr.notiz = v.slice(0, 500); tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); }));
+}
