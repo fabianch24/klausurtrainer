@@ -195,6 +195,7 @@ document.addEventListener("keydown", (e) => {
   const L = S.lektion, K = S.klausur, aufKnopf = t && t.tagName === "BUTTON", zahl = /^[1-6]$/.test(e.key) ? Number(e.key) - 1 : -1;
   if (L && !L.fragtZu && !L.meldet) {
     const st = akt(); if (!st) return;
+    if ((e.key === "m" || e.key === "M") && (L.fb || (st.typ === "k" && st.offen)) && st.id) { e.preventDefault(); merkUmschalten(st.id); zeichneLektion(); return; } // ab 6.13
     if (L.fb) { if (e.key === "Enter" && !aufKnopf) { e.preventDefault(); weiter(); } return; }
     if (st.typ === "k") {
       if (!st.offen && (e.key === " " || e.key === "Enter") && !aufKnopf) { e.preventDefault(); aufdecken(); }

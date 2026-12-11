@@ -29,6 +29,10 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await layout(p, w + ': Rückmeldung mit „Merken“');
     await p.click(k('merken'));
     ok(await p.getAttribute(k('merken'), 'aria-pressed') === 'true', w + ': nach dem Tippen „Gemerkt“');
+    await p.keyboard.press('m');
+    ok(await p.getAttribute(k('merken'), 'aria-pressed') === 'false', w + ': Taste M nimmt den Stern wieder weg');
+    await p.keyboard.press('m');
+    ok(await p.getAttribute(k('merken'), 'aria-pressed') === 'true', w + ': Taste M merkt wieder');
     const id = await p.evaluate(() => window.__kt.S.lektion.queue[0].id);
     ok(await p.evaluate((id) => JSON.parse(localStorage.getItem('kt-merk') || '[]').includes(id), id), w + ': Aufgabe in der Merkliste gespeichert');
     await p.evaluate((pid) => { const S = window.__kt.S; S.lektion = null; S.ergebnis = null; window.__kt.geh('pruefung', { pid }); }, z.pid);
@@ -37,6 +41,15 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await layout(p, w + ': Prüfungsseite mit Merkliste');
     await p.click(k('merk-ueben')); await p.waitForSelector('.spiel.lektion');
     ok(await p.evaluate((id) => { const L = window.__kt.S.lektion; return L.art === 'merken' && L.queue.length === 1 && L.queue[0].id === id; }, id), w + ': Übungsrunde aus der Merkliste');
+    // ab 6.13: Merkliste ansehen und Stern wegnehmen
+    await p.evaluate((pid) => { const S = window.__kt.S; S.lektion = null; S.ergebnis = null; window.__kt.geh('pruefung', { pid }); }, z.pid);
+    await p.click(k('merk-ansehen')); await p.waitForSelector(k('merk-liste'));
+    ok(await p.locator('[data-k="merk-liste"] .fh-eintrag').count() === 1, w + ': Merkliste zeigt die Aufgabe mit Lösung');
+    ok(await p.locator('[data-k="merk-liste"] .fh-loesung').count() === 1, w + ': mit Lösung');
+    await layout(p, w + ': Merkliste');
+    await p.click(k('merk-weg-' + id));
+    ok(/Keine Aufgabe mit Stern/.test(await p.textContent('#app')), w + ': nach „Nicht mehr merken“ ist die Liste leer');
+    ok(await p.evaluate(() => JSON.parse(localStorage.getItem('kt-merk') || '[]').length) === 0, w + ': Stern auch gespeichert weg');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

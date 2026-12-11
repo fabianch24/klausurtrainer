@@ -113,7 +113,7 @@ function zeigeTasten() {
   const ok = h("button", { class: "knopf breit", "data-k": "tasten-ok", onclick: zu }, "Schließen");
   const el = h("div", { class: "levelup tasten-hilfe", role: "dialog", "aria-modal": "true", "aria-labelledby": "tasten-titel", onclick: (e) => { if (e.target === el) zu(); } },
     h("div", { class: "levelup-karte stapel", style: "gap:12px;text-align:left" }, h("h2", { id: "tasten-titel" }, "Tastenkürzel"),
-      gruppe("Lektion", zeile(["Leertaste", "Enter"], "Karte aufdecken, Antworten zeigen"), zeile(["1", "2", "3"], "Karte bewerten, Antwort wählen"), zeile(["W", "F"], "Wahr oder falsch"), zeile(["Enter"], "Prüfen und weiter")),
+      gruppe("Lektion", zeile(["Leertaste", "Enter"], "Karte aufdecken, Antworten zeigen"), zeile(["1", "2", "3"], "Karte bewerten, Antwort wählen"), zeile(["W", "F"], "Wahr oder falsch"), zeile(["Enter"], "Prüfen und weiter"), zeile(["M"], "Aufgabe merken")),
       gruppe("Test", zeile(["1", "…", "6"], "Antwort wählen"), zeile(["←", "→"], "Vorige oder nächste Aufgabe")),
       gruppe("Blitzrunde", zeile(["→", "W"], "Wahr"), zeile(["←", "F"], "Falsch")),
       gruppe("Überall", zeile(["?"], "Diese Hilfe")),
