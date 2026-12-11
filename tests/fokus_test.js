@@ -42,6 +42,10 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.click(k('fokus-start')); await p.waitForSelector(k('fokus-stopp'));
     await p.click(k('fokus-stopp')); await p.waitForSelector(k('fokus-start'));
     ok(!(await p.$(k('fokus-fertig'))) && await p.evaluate(() => window.__ktFokus.fokusRundenHeute() === 1), w + ': vorzeitig beendet zählt nicht als Runde');
+    // 6.04: Stempel „Tiefenfokus“ zeigt den Stand
+    await p.evaluate(() => window.__kt.geh('erfolge')); await p.waitForSelector('[data-k="stempel"]');
+    ok(/Tiefenfokus1 \/ 4/.test((await p.textContent('[data-k="stempel"]')).replace(/\s+/g, '')) || /Tiefenfokus\s*1 \/ 4/.test(await p.textContent('[data-k="stempel"]')), w + ': Stempel „Tiefenfokus“ mit 1 / 4');
+    ok(/Klausurreif/.test(await p.textContent('[data-k="stempel"]')), w + ': Stempel „Klausurreif“ ist dabei');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

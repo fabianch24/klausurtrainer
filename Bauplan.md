@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.04 Zwei neue Stempel (11.12.2026):** „Tiefenfokus“ (4 Fokus-Runden an einem Tag) und „Klausurreif“ (75 % Klausurreife in einer Prüfung) in `STEMPEL` (`40-spiel.js`). Test in `fokus_test.js`.
+
 - **6.03 Klausurtag (11.12.2026):** Am Vortag und am Tag einer Klausur steht ganz oben auf der Startseite eine Karte mit Termin, Format, einem kurzen Rat und den Knöpfen Lernzettel und Fehlerheft; am Tag danach ein „Geschafft!“ (`klausurTagKarte` in `74-plan.js`). Test in `tagesfrage_test.js`.
 
 - **6.02 Einstufung „Kann ich schon?“ (11.12.2026):** Im Lernpfad unter jedem Vorlesungstitel mit offenen Lektionen: 6 zufällige Aufgaben dieser Vorlesung. Höchstens ein Fehler hakt alle offenen Lektionen außer dem Überblick ab (`S.prog.lekt[...] = { t, p, einst: 1 }`), sonst bleibt alles offen; die Antworten zählen normal (`starteEinstufung`, `einstufungAuswerten` in `77-extras.js`, Aufruf in `beendeLektion`, Hinweis im Ergebnis). Test: `tests/einstufung_test.js`.
