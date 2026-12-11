@@ -53,6 +53,10 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const fh = await p.evaluate(() => ({ n: document.querySelectorAll('.fh-eintrag').length, loes: document.querySelectorAll('.fh-loesung').length }));
     ok(fh.n === 5 && fh.loes === 5, w + ': Fehlerheft zeigt die 5 Stellen mit Lösung (' + JSON.stringify(fh) + ')');
     await layout(p, w + ': Fehlerheft');
+    // 5.93: Fehlerheft anhören
+    const fht = await p.evaluate((pid) => window.__ktFhText(pid), pid);
+    ok((fht.match(/Frage: /g) || []).length === 5 && (fht.match(/ … Antwort: /g) || []).length === 5, w + ': Sprechtext des Fehlerhefts mit 5 Fragen und Antworten');
+    ok(!!(await p.$(k('fehlerheft-vorlesen'))) || !(await p.evaluate(() => 'speechSynthesis' in window)), w + ': Knopf „Anhören“ im Fehlerheft');
     // 5.91: Eselsbrücke nur mit KI
     ok(!(await p.$('.fh-esel')), w + ': ohne KI keine Eselsbrücke');
     await p.evaluate(() => { const S = window.__kt.S; window.__kiAlt = [S.cloud, S.ki.status, S.uid]; S.cloud = S.cloud || {}; S.ki.status = { erlaubt: true, uid: 'esel' }; S.uid = 'esel'; window.__kt.render(); });

@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.93 Fehlerheft anhören, Fokus im Wochenrückblick (11.12.2026):** Im Fehlerheft „Anhören“ (Sprachausgabe) und auf Apple-Geräten „Als Audio“ (Kurzbefehl wie beim Überblick): jede Stelle als „Frage … Antwort …“ (`fehlerheftSprechtext`, `fehlerheftStimme` in `74-plan.js`; `stimmeStopp` zeichnet das Fehlerheft neu). Der Wochenrückblick zeigt die Fokus-Runden der Woche, sobald es welche gibt. Tests in `plan_test.js` und `extras_test.js`.
+
 - **5.92 Lernplan in den Kalender (11.12.2026):** Knopf „In den Kalender“ unten im Klausurplan lädt eine .ics-Datei: Klausurtermin (ganztägig, Erinnerung am Vortag 9 Uhr), tägliche Lernzeit 18:00–18:30 bis zum Puffer mit dem Pensum im Titel, danach die Endspurt-Tage (`planIcs`, `planKalender` in `74-plan.js`). Entsteht im Browser, ohne Server oder Google-Skript; Zeilen nach RFC 5545 gefaltet. Gleiche UID je Prüfung, damit ein erneuter Import die Termine ersetzt statt verdoppelt (sofern der Kalender das unterstützt). Test in `plan_test.js`.
 
 - **5.91 Eselsbrücke im Fehlerheft (11.12.2026):** Wenn der KI-Chat für das Konto freigeschaltet ist, hat jede Stelle im Fehlerheft den Knopf „Eselsbrücke“. Er öffnet den Chat und fragt nach einer kurzen Merkhilfe mit Prüfung, Vorlesung, Frage und Lösung (`eselsbruecke` in `74-plan.js`). Nicht im Druck. Test in `plan_test.js`.

@@ -32,10 +32,10 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.click(k('alles-faellig')); await p.waitForSelector('.spiel.lektion');
     const L = await p.evaluate(() => { const S = window.__kt.S; return { n: S.lektion.queue.length, mods: [...new Set(S.lektion.queue.map((x) => S.items[x.id].mid))].length }; });
     ok(L.n === 6 && L.mods === 2, w + ': Lektion mischt beide Prüfungen (' + JSON.stringify(L) + ')');
-    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.profil.tage[new Date().toISOString().slice(0, 10)] = { t: { x: 25, l: 1, k: 4, f: 3, z: 1500 } }; window.__kt.geh('erfolge'); });
+    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.profil.tage[new Date().toISOString().slice(0, 10)] = { t: { x: 25, l: 1, k: 4, f: 3, z: 1500 } }; localStorage.setItem('kt-fokus-runden', JSON.stringify({ [new Date().toISOString().slice(0, 10)]: 2 })); window.__kt.geh('erfolge'); });
     await p.waitForSelector(k('wochenrueckblick'));
     const wr = await p.textContent(k('wochenrueckblick'));
-    ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /Lernzeit25 min/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich und Lernzeit (' + wr.replace(/\s+/g, ' ').slice(0, 140) + ')');
+    ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /Lernzeit25 min/.test(wr) && /Fokus-Runden2/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich und Lernzeit (' + wr.replace(/\s+/g, ' ').slice(0, 140) + ')');
     await layout(p, w + ': Erfolge mit Wochenrückblick');
     // Testverlauf
     const tpid = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur), j = Date.now();

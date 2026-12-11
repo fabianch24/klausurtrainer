@@ -233,6 +233,22 @@ function fehlerLoesung(id) {
   if (typ === "r") return { frage: d.frage, loesung: d.schritte.join(" → "), mehr: d.erklaerung || "" };
   return { frage: d.frage, loesung: d.richtig.map((j) => d.antworten[j]).join(" / "), mehr: d.erklaerung || "" };
 }
+/* Fehlerheft anhören (ab 5.93): jede Stelle als „Frage … Antwort …“, zum Wiederholen im Auto oder beim Spazierengehen.
+   Vorlesen über die Sprachausgabe des Browsers, auf Apple-Geräten auch „Als Audio“ über den Kurzbefehl (wie beim Überblick). */
+const FH_STIMME = {};
+function fehlerheftSprechtext(p, b) {
+  const teile = ["Fehlerheft " + p.kurz + "."];
+  for (const x of b) { teile.push("Vorlesung " + x.E.nr + ": " + x.E.titel + ".");
+    for (const id of x.ids) { const f = fehlerLoesung(id); teile.push("Frage: " + f.frage + " … Antwort: " + f.loesung + "." + (f.mehr ? " " + f.mehr : "")); } }
+  return teile.join("\n\n");
+}
+function fehlerheftStimme(p, b) {
+  if (!b.length || !(stimmeKannVorlesen() || stimmeApple())) return [];
+  const n = (FH_STIMME[p.id] = FH_STIMME[p.id] || { fehlerheft: p.id, t: "" }); n.t = fehlerheftSprechtext(p, b);
+  const an = S.stimme.n === n;
+  return [stimmeKannVorlesen() ? knopf([ic(an ? "stopp" : "ton"), an ? "Stopp" : "Anhören"], () => { stimmeVorlesen(n); render(); }, "fehlerheft-vorlesen", "klein zweit", { "aria-pressed": an ? "true" : "false" }) : null,
+    stimmeApple() ? knopf([ic("kopfhoerer"), "Als Audio"], () => stimmeAudio(n), "fehlerheft-audio", "klein zweit") : null].filter(Boolean);
+}
 // Eselsbrücke (ab 5.91): öffnet den KI-Chat mit der Stelle aus dem Fehlerheft
 function eselsbruecke(p, E, f) {
   const ohne = (t) => String(t || "").replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim();
@@ -248,7 +264,8 @@ function viewFehlerheft(p) {
       h("p", { class: "klein leise", style: "margin:0" }, n ? mehrzahl(n, "Stelle", "Stellen") + ", die zuletzt nicht saßen, mit Lösung. Zum Durchlesen vor dem Üben oder kurz vor der Klausur." : "Gerade nichts: Alles, was du zuletzt beantwortet hast, saß.")),
     n ? h("div", { class: "aktionen-zeile kein-druck" },
       knopf([ic("ziel"), "Jetzt üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Aus dem Fehlerheft", schritte: shuffle(b.flatMap((x) => x.ids)).slice(0, 12).map((id) => schritt(id, true)) }), "fehlerheft-ueben", "klein"),
-      knopf("Drucken", () => window.print(), "fehlerheft-drucken", "klein zweit")) : null,
+      knopf("Drucken", () => window.print(), "fehlerheft-drucken", "klein zweit"),
+      ...fehlerheftStimme(p, b)) : null,
     b.map((x) => h("section", { class: "blatt stapel fehlerheft-vl " + fachKlasse(p), "data-k": "fh-" + x.E.mid + "-" + x.E.nr },
       h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Vorlesung " + x.E.nr + ": " + x.E.titel), h("span", { class: "marker leer" }, x.n)),
       x.ids.map((id) => { const f = fehlerLoesung(id), typ = S.items[id].typ; return h("div", { class: "fh-eintrag" },
@@ -279,3 +296,4 @@ function heuteDranKarte() {
           : next ? h("button", { class: "knopf klein", "data-k": "hd-los-" + p.id, onclick: () => startePfadLektion(p, next.E, next.l) }, "Los") : null);
     }));
 }
+if (window.__kt_test) window.__ktFhText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); return fehlerheftSprechtext(p, baustellen(p)); }; // nur für Tests
