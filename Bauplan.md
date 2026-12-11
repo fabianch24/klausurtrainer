@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.90 Karten andersherum (11.12.2026):** Bei Wiederholungen zeigt etwa jede dritte geeignete Karte zuerst die Erklärung („Andersherum: Welcher Begriff ist gemeint?“), Aufdecken zeigt den Begriff und darunter die ursprüngliche Frage. Geeignet: kurze Begriffe oder Begriffsfragen mit genau einem fett gedruckten Begriff („Was ist **Phonotaktik**?“), Erklärung verrät den Begriff nicht, keine Listen, nie bei neuen Karten (`karteRueckwaerts` in `77-extras.js`, etwa 250 von 760 Karten). Bewertung zählt wie sonst. Schalter „Karten auch andersherum“ im Profil (`S.opt.rueck`). In Tests nur mit `window.__ktRueck`. Test: `tests/rueck_test.js`.
+
 - **5.89 Fokus-Runde (11.12.2026):** Knopf „Fokus 25“ neben „Im Stoff suchen“ startet 25 Minuten Lernzeit (Pomodoro). Eine kleine Uhr unten rechts läuft über alle Seiten und Lektionen mit (`79-fokus.js`, liegt in `#lage`). Am Ende Konfetti und eine Karte mit „5 Min Pause“ oder „Weiter“; geschaffte Runden pro Tag in `kt-fokus-runden` (nur Browser), vorzeitig beendet zählt nicht. Neu-Karte auf Stand 5.89 (Fokus, Lückentext). Test: `tests/fokus_test.js`.
 - **5.88 Puffer einstellbar (11.12.2026):** Im Klausurplan wählbar, ob der Stoff 2, 4 (Standard) oder 7 Tage vor der Klausur durch sein soll (`planPuffer()`, `kt-puffer`, nur Browser). Pensum und Endspurt rechnen damit, auch „Heute dran“.
 

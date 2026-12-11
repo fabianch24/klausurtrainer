@@ -1155,3 +1155,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .fokus-karte { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .fokus-karte.fertig { box-shadow: inset 0 0 0 2px var(--gruen, #2f9e5b); }
 @media print { .fokus-uhr { display: none; } }
+
+/* 5.90: Karten andersherum */
+.kkarte .vorne.rueck { font-family: inherit; font-size: 1.08rem; font-weight: 500; }
+.kkarte .rueck-begriff { font-family: var(--font-display); font-size: 1.25rem; }

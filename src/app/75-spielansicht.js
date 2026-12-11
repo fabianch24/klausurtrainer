@@ -45,11 +45,12 @@ function zeichneLektion() {
   const kopf = (icon, text) => h("div", { class: "art" }, ic(icon), text);
   const teile = [], fussTeile = [];
   if (typ === "k") {
-    const hinten = Array.isArray(d.hinten) ? h("ul", null, d.hinten.map((x) => inline(x, "li"))) : inline(d.hinten, "div");
-    teile.push(kopf("karten", st.neu ? "Neue Karte" : "Wiederholung"),
+    if (st.rueck === undefined) st.rueck = karteRueckwaerts(st, d); // ab 5.90: manche Wiederholungen andersherum
+    const hinten = st.rueck ? h("div", { class: "stapel", style: "gap:6px" }, inline(st.rueck.begriff, "div", "rueck-begriff"), st.rueck.begriff !== d.vorne ? inline(d.vorne, "p", "mini leise") : null) : Array.isArray(d.hinten) ? h("ul", null, d.hinten.map((x) => inline(x, "li"))) : inline(d.hinten, "div");
+    teile.push(kopf(st.rueck ? "wdh" : "karten", st.rueck ? "Andersherum: Welcher Begriff ist gemeint?" : st.neu ? "Neue Karte" : "Wiederholung"),
       h("div", { class: "kkarte", "data-k": "karte" },
         h("div", { class: "ecke" }, h("span", { class: "mini leiser" }, st.offen ? folieChip(d, true) : "Erst erinnern"), st.ziel > 1 ? h("span", { class: "punkte3", title: st.ok + " von " + st.ziel + " mal gewusst" }, Array.from({ length: st.ziel }, (_, i) => h("i", { class: i < st.ok ? "an" : "" }))) : null),
-        inline(d.vorne, "div", "vorne"), st.offen ? h("div", { class: "hinten" }, hinten, fundstelle(d).zusatz ? h("p", { class: "mini leise zusatz" }, fundstelle(d).zusatz + ".") : null) : null));
+        inline(st.rueck ? d.hinten : d.vorne, "div", "vorne" + (st.rueck ? " rueck" : "")), st.offen ? h("div", { class: "hinten" }, hinten, fundstelle(d).zusatz ? h("p", { class: "mini leise zusatz" }, fundstelle(d).zusatz + ".") : null) : null));
     if (!st.offen) fussTeile.push(knopf("Aufdecken", aufdecken, "aufdecken", "gross breit"));
     else fussTeile.push(h("div", { class: "fb-zeile karte-melden" }, meldeKnopf()), h("div", { class: "bewertung" },
       knopf(["Nicht gewusst", h("small", null, "1")], () => bewerte(0), "r0", "rot"), knopf(["Unsicher", h("small", null, "2")], () => bewerte(1), "r1", "gelb"), knopf(["Gewusst", h("small", null, "3")], () => bewerte(2), "r2", "gruen")));

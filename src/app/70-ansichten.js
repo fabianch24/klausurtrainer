@@ -488,6 +488,7 @@ function viewProfil() {
       h("p", { class: "klein leise" }, aktuell[0] + " XP am Tag, das sind etwa " + aktuell[2] + ". Für die Serie reichen schon " + SERIE_MIN + " XP.")),
     h("section", { class: "blatt" },
       zeile("Töne", "Kurze Klänge bei richtig, falsch und am Ende.", schalter(S.opt.toene, () => setzeOpt({ toene: !S.opt.toene }), "opt-toene", "Töne")),
+      zeile("Karten auch andersherum", "Bei Wiederholungen zeigt etwa jede dritte Karte zuerst die Erklärung, du nennst den Begriff.", schalter(S.opt.rueck !== false, () => setzeOpt({ rueck: S.opt.rueck === false }), "opt-rueck", "Karten auch andersherum")),
       zeile("Erst überlegen", "Antworten bleiben verdeckt, bis du selbst nachgedacht hast.", schalter(S.opt.denken, () => setzeOpt({ denken: !S.opt.denken }), "opt-denken", "Erst überlegen")),
       IN_CLAUDE ? null : zeile("Aussehen", null, h("div", { class: "segment", role: "group", "aria-label": "Aussehen" }, [["system", "Auto"], ["hell", "Heft"], ["dunkel", "Tafel"]].map(([v, t]) => h("button", { "data-k": "thema-" + v, "aria-pressed": S.opt.thema === v ? "true" : "false", onclick: () => setzeOpt({ thema: v }) }, t))))),
     meldungenListe(),

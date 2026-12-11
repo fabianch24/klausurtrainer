@@ -175,3 +175,28 @@ function lernstandKarte() {
     h("p", { class: "klein leise", style: "margin:0" }, "Lädt deinen Lernstand, Verlauf, XP, Stempel und Bestwerte als Datei herunter. Gut vor der Klausurphase als Sicherung."),
     knopf([ic("pfeil-u"), "Als Datei sichern"], lernstandSichern, "lernstand-sichern", "klein zweit"));
 }
+
+/* Karten andersherum (ab 5.90): Bei Wiederholungen zeigt etwa jede dritte geeignete Karte zuerst die Erklärung,
+   du erinnerst den Begriff. Geeignet sind kurze Begriffe und Begriffsfragen („Was ist **Phonotaktik**?“) mit genau
+   einem fett gedruckten Begriff; die Erklärung darf den Begriff nicht verraten, Listen bleiben normal.
+   Die Auswahl hängt von Karte und Tag ab, damit sie beim Neuzeichnen gleich bleibt. Abschaltbar im Profil.
+   Ergebnis: false oder { begriff } (Text, der beim Aufdecken erscheint). */
+const RUECK_FRAGE = /^(was (ist|sind|bezeichnet|bedeutet|meint|versteht man unter|verstehen .{2,30} unter)|womit (befasst|beschäftigt) sich|wofür steht|wie (heißt|nennt man))\b/i;
+function karteRueckwaerts(st, d) {
+  if (S.opt.rueck === false || !st || st.neu || !d || Array.isArray(d.hinten)) return false;
+  const vorne = String(d.vorne || "").trim(), hinten = String(d.hinten || "").trim();
+  if (hinten.length < 12 || hinten.length > 220) return false;
+  let begriff = null;
+  if (/\?\s*$/.test(vorne)) {
+    const fett = vorne.match(/\*\*([^*]{2,60})\*\*/g) || [];
+    if (fett.length !== 1 || !RUECK_FRAGE.test(vorne.replace(/\*\*/g, ""))) return false;
+    begriff = fett[0];
+  } else if (vorne.length >= 2 && vorne.length <= 70) begriff = vorne;
+  else return false;
+  const kern = begriff.replace(/[*_`()„“"]/g, "").toLowerCase().split(/[\s\-–\/]+/).filter((w) => w.length > 4);
+  if (kern.some((w) => hinten.toLowerCase().includes(w.slice(0, Math.max(5, w.length - 2))))) return false; // Erklärung verrät den Begriff
+  if (window.__kt_test) return window.__ktRueck ? { begriff } : false; // Tests: nur wenn ausdrücklich gewünscht, sonst bleiben alte Tests vom Tag unabhängig
+  let x = 7; for (const c of String(st.id) + heuteKey()) x = (x * 31 + c.charCodeAt(0)) >>> 0;
+  return x % 3 === 0 ? { begriff } : false;
+}
+if (window.__kt_test) window.__ktKarteRueck = karteRueckwaerts; // nur für Tests (tests/rueck_test.js)
