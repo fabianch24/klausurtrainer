@@ -57,6 +57,18 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   const anki = await p.evaluate(() => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === 'fw1'); return window.__ktAnki(pr.id); });
   const az = anki.trim().split('\n'), daten = az.filter((z) => !z.startsWith('#'));
   ok(az[0] === '#separator:tab' && daten.length > 100 && daten.every((z) => z.split('\t').length === 3) && !/\*\*/.test(anki) && /<b>/.test(anki), 'Anki-Datei: Kopfzeilen, ' + daten.length + ' Zeilen mit je 3 Feldern, Fettdruck als HTML');
+  // 6.08: Bogen zum Ausdrucken
+  await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.ergebnis = null; window.__kt.S.klausur = null; window.__kt.geh('test', { pid: 'fd1' }); });
+  await p.waitForSelector('[data-k="test-druck"]'); await p.click('[data-k="test-druck"]'); await p.waitForSelector('[data-k="druck"]');
+  const dr = await p.evaluate(() => ({ n: document.querySelectorAll('.druck-aufgabe').length, l: document.querySelectorAll('.druck-schluessel li').length, box: document.querySelectorAll('.druck-box').length }));
+  ok(dr.n === 20 && dr.l === 20 && dr.box >= 40, 'Druckbogen mit 20 Aufgaben, Kästchen und Lösungsschlüssel (' + JSON.stringify(dr) + ')');
+  const ue3 = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ue3.length, 'Druckbogen ohne Überlauf' + (ue3.length ? ': ' + ue3.slice(0, 2).join(' | ') : ''));
+  const ersteFrage = await p.evaluate(() => document.querySelector('.druck-frage').textContent);
+  await p.evaluate(() => window.__kt.render());
+  ok(await p.evaluate(() => document.querySelector('.druck-frage').textContent) === ersteFrage, 'Beim Neuzeichnen bleiben die Aufgaben gleich');
+  await p.emulateMedia({ media: 'print' });
+  ok(await p.evaluate(() => getComputedStyle(document.querySelector('.druck-loesung')).breakBefore === 'page' && getComputedStyle(document.querySelector('[data-k="druck-drucken"]').parentElement).display === 'none'), 'Im Druck: Lösung auf neuer Seite, Knöpfe ausgeblendet');
+  await p.emulateMedia({ media: 'screen' });
   ok(!fehler.length, 'keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
   await b.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Klausurnahe Abstände: alles ok');

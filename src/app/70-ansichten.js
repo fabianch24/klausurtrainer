@@ -71,7 +71,7 @@ function render() {
   $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
   if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
   // Der Himmel nimmt die Farbe der offenen Prüfung an.
-  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "fehlerheft"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "druck", "fehlerheft"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -87,6 +87,7 @@ function render() {
     else if (a.name === "suche") zeige(viewSuche());
     else if (a.name === "blitz" && p) zeige(viewBlitz(p));
     else if (a.name === "leiter" && p) zeige(viewLeiter(p)); // ab 6.07
+    else if (a.name === "druck" && p) zeige(viewDruck(p)); // ab 6.08
     else if (a.name === "sprint" && p) zeige(viewSprint(p));
     else if (a.name === "fehlerheft" && p) zeige(viewFehlerheft(p));
     else if (a.name === "erfolge") zeige(viewErfolge());
@@ -110,7 +111,7 @@ function zeichneRahmen() {
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
   // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "fehlerheft"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "druck", "fehlerheft"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
   const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
@@ -429,6 +430,7 @@ function viewTestStart(p) {
         h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."))),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
+    n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08
     testVerlauf(p)]; // ab 5.77
 }
 

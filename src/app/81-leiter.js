@@ -98,3 +98,29 @@ function viewLeiterEnde(p, T) {
       h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.antworten[f.richtig[0]]))), f.erklaerung ? inline(f.erklaerung, "p", "mini leise") : null) : null,
     fuss()];
 }
+
+/* ---------- Probeklausur zum Ausdrucken (ab 6.08) ----------
+   Ein Testbogen auf Papier: die Aufgaben eines gemischten Tests (oder der Probeklausur) mit Ankreuzkästchen, Platz für Name und Datum,
+   am Ende auf eigener Seite der Lösungsschlüssel mit Fundstelle. Die Auswahl bleibt bis „Neue Aufgaben“ gleich, damit Bogen und Schlüssel passen. */
+S.druck = null; // { pid, ids }
+function druckStart(p) { S.druck = { pid: p.id, ids: klausurIds(p) }; geh("druck", { pid: p.id }); }
+function viewDruck(p) {
+  if (!S.druck || S.druck.pid !== p.id) S.druck = { pid: p.id, ids: klausurIds(p) };
+  const ids = S.druck.ids, abc = "abcdefghij", min = p.klausur ? klausurMinuten(p, ids.length) : testZeitWahl(p);
+  const aufgaben = ids.map((id, n) => { const q = alsFrage(id);
+    return h("li", { class: "druck-aufgabe" }, inline(q.frage, "p", "druck-frage"), q.mehrfach ? h("p", { class: "mini leise" }, "Mehrere Antworten können richtig sein.") : null,
+      h("ul", { class: "druck-opts" }, q.antworten.map((a, i) => h("li", null, h("span", { class: "druck-box", "aria-hidden": "true" }), h("span", { class: "druck-bst" }, abc[i] + ")"), inline(a, "span"))))); });
+  const loesung = ids.map((id, n) => { const q = alsFrage(id);
+    return h("li", null, h("strong", null, q.richtig.map((j) => abc[j]).join(", ")), " · ", h("span", { class: "leise" }, fundstelle(q).haupt)); });
+  return [zurueck("Test", () => geh("test", { pid: p.id })),
+    h("div", { class: "aktionen-zeile kein-druck" }, knopf([ic("heft"), "Drucken"], () => window.print(), "druck-drucken", "klein"),
+      knopf([ic("wdh"), "Neue Aufgaben"], () => { S.druck = { pid: p.id, ids: klausurIds(p) }; render(); }, "druck-neu", "klein zweit")),
+    h("section", { class: "blatt stapel druck-bogen", "data-k": "druck" },
+      h("div", { class: "druck-kopf" }, h("div", { class: "stapel", style: "gap:2px" }, h("span", { class: "label" }, p.code || p.kurz), h("h1", null, (p.klausur ? "Probeklausur " : "Übungstest ") + p.titel)),
+        h("div", { class: "druck-felder" }, h("span", null, "Name: ______________"), h("span", null, "Datum: __________"))),
+      h("p", { class: "klein leise", style: "margin:0" }, mehrzahl(ids.length, "Aufgabe", "Aufgaben") + (min ? " · " + min + " Minuten" : "") + " · Kreuze die richtigen Antworten an. Der Lösungsschlüssel steht auf der letzten Seite."),
+      h("ol", { class: "druck-liste" }, aufgaben)),
+    h("section", { class: "blatt stapel druck-loesung", "data-k": "druck-loesung" }, h("h2", null, "Lösungsschlüssel"), h("ol", { class: "druck-schluessel" }, loesung),
+      h("p", { class: "mini leise", style: "margin:0" }, "Erstellt mit dem Klausurtrainer am " + datumLang(jetzt()) + ".")),
+    fuss()];
+}
