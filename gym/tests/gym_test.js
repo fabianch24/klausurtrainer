@@ -750,6 +750,10 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.locator('.neu-liste li').count() === 3, breite + ' px: Neu-Karte zeigt erst 3 Punkte'); await p.click(k('neu-alle')); ok(await p.locator('.neu-liste li').count() === 9, breite + ' px: alle 9 Neuerungen aufklappbar');
     await p.click(k('neu-ok'));
     ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.101', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
+    await p.evaluate(() => window.__kb.zeige('uebung', { id: 'bankdruecken' })); await p.waitForSelector(k('anleitung-auf'));
+    ok(await p.locator('[data-k="anleitung"] ol li').count() === 2 && await p.getAttribute('h1 + p .muskel-chip, .kopf .muskel-chip', 'class') !== null, breite + ' px: Übung schon trainiert: Anleitung kurz, Gruppe im Akzent-Chip (ab 3.103)');
+    await p.click(k('anleitung-auf')); ok(await p.locator('[data-k="anleitung"] ol li').count() > 2 && (await layout(p)).length === 0, breite + ' px: Ganze Anleitung aufklappbar');
+    await p.evaluate(() => window.__kb.zeige('training'));
     ok(!(await p.$(k('erholung'))), breite + ' px: ohne Training in den letzten Tagen keine Erholungs-Karte');
     ok(/7 Trainings liegen nur auf diesem Handy/.test(await p.textContent(k('sicherung-karte'))) && (await layout(p)).length === 0, breite + ' px: Erinnerung an eine Sicherung ohne Anmeldung');
     const [sich] = await Promise.all([p.waitForEvent('download'), p.click(k('sicherung-datei'))]);

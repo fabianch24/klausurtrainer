@@ -3,7 +3,7 @@ const $app = document.getElementById("app");
 const knopf = (text, onclick, k, cls) => h("button", { type: "button", class: "knopf " + (cls || ""), "data-k": k, onclick }, text);
 const leer = (text) => h("p", { class: "leer" }, text);
 const GRUPPE_KLASSE = { Brust: "g-rot", "Rücken": "g-blau", Beine: "g-gelb", Schultern: "g-gruen", Arme: "g-lila", Bauch: "g-grau" };
-const chip = (gruppe) => h("span", { class: "chip " + (GRUPPE_KLASSE[gruppe] || "g-grau") }, gruppe || "Eigene");
+const chip = (gruppe) => h("span", { class: "muskel-chip haupt" }, gruppe || "Eigene"); // ab 3.103 im selben Akzentton wie die Muskel-Chips weiter unten (vorher Rot für Brust, Blau unten)
 // Nach dem Neuladen auf derselben Seite bleiben (ab 2.2, Fabian): Ansicht in der Adresse (#…), Angaben dazu in sessionStorage
 const ANSICHTEN = ["training", "fortschritt", "verlauf", "tr", "uebungen", "uebung", "vorlage", "mehr", "studien", "plan", "feed", "essen", "profil", "freund", "meinplan"];
 function merkeAnsicht() { try { sessionStorage.setItem("kb-ansicht", JSON.stringify({ a: S.ansicht, p: S.para || {} })); history.replaceState(null, "", "#" + S.ansicht); } catch (e) {} }
@@ -462,8 +462,11 @@ function anleitungTeil(id) {
   S.anleitung = S.anleitung || {};
   if (!(id in S.anleitung) && (KATALOG[id] || UEBUNGEN[id])) { S.anleitung[id] = null; fetch("anleitung/" + encodeURIComponent(id) + ".json").then((r) => (r.ok ? r.json() : [[], []])).then((a) => { S.anleitung[id] = a; if (S.ansicht === "uebung" && S.para.id === id) render(); }).catch(() => {}); }
   const roh = S.anleitung[id], a = roh && S.db.einst.sprache === "en" && roh[2] && roh[2].length ? [roh[2], roh[3] || []] : roh;
-  return a && (a[0].length || a[1].length) ? h("section", { class: "karte stapel", "data-k": "anleitung" }, h("h2", null, "So geht's"), a[0].length ? h("ol", { class: "anleitung" }, a[0].map((t) => h("li", null, t))) : null,
-    a[1].length ? h("p", { class: "fett klein" }, "Tipps") : null, a[1].length ? h("ul", { class: "anleitung klein" }, a[1].map((t) => h("li", null, t))) : null) : null;
+  // ab 3.103 (Vorbild Hevy: Zahlen zuerst, Anleitung auf Wunsch): wer die Übung schon gemacht hat, sieht erst 2 Schritte und „Ganze Anleitung“
+  const kurz = !!letzteMit(id) && !(S.anlAuf && S.anlAuf[id]) && (a && (a[0].length > 2 || a[1].length));
+  return a && (a[0].length || a[1].length) ? h("section", { class: "karte stapel", "data-k": "anleitung" }, h("h2", null, "So geht's"), a[0].length ? h("ol", { class: "anleitung" }, (kurz ? a[0].slice(0, 2) : a[0]).map((t) => h("li", null, t))) : null,
+    !kurz && a[1].length ? h("p", { class: "fett klein" }, "Tipps") : null, !kurz && a[1].length ? h("ul", { class: "anleitung klein" }, a[1].map((t) => h("li", null, t))) : null,
+    kurz ? h("button", { type: "button", class: "text-knopf klein links", "data-k": "anleitung-auf", onclick: () => { S.anlAuf = { ...(S.anlAuf || {}), [id]: true }; render(); } }, "Ganze Anleitung und Tipps") : null) : null;
 }
 // Variante wählen (ab 3.8): Geräte-Knöpfe, wenn die Übung Varianten hat
 function variantenWahl(u, wahl, k) {
