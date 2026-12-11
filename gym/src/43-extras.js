@@ -891,12 +891,31 @@ function importDatum(s) {
   m = String(s).match(/^(\d{1,2}) ([A-Za-z]{3})\w* (\d{4}),? (\d{1,2}):(\d\d)/); if (m && M[m[2].toLowerCase()] != null) return new Date(+m[3], M[m[2].toLowerCase()], +m[1], +m[4], +m[5]).getTime();
   const t = Date.parse(s); return Number.isFinite(t) ? t : null;
 }
+// ab 3.107 (Fabians Strong-Export, 54 Übungen geprüft): feste Zuordnung der Strong-Namen, bei denen die Suche das Gerät übersah
+// (zum Beispiel „Bicep Curl (Dumbbell)“ landete bei Langhantelcurls). null = als eigene Übung anlegen statt falsch zuordnen.
+function strongName(name) {
+  const T = { "bicep curl (dumbbell)": "kh-curls", "bicep curl (cable)": "kabelcurls", "bicep curl (machine)": "machine-bicep-curl", "bench press (dumbbell)": "kh-bank",
+    "incline bench press (dumbbell)": "kh-schraeg", "incline bench press (smith machine)": "smith-machine-incline-bench-press", "incline curl (dumbbell)": "incline-db-curl",
+    "preacher curl (dumbbell)": "db-preacher-curl", "preacher curl (barbell)": "barbell-preacher-curl", "seated overhead press (dumbbell)": "seated-db-press", "arnold press (dumbbell)": "arnold",
+    "squat (smith machine)": "smith-machine-squat", "incline chest fly (dumbbell)": "incline-dumbbell-fly", "chest fly (dumbbell)": "db-fly", "chest fly": "butterfly", "chest fly (machine)": "machine-chest-fly",
+    "reverse fly (machine)": "reverse-fly", "reverse fly (cable)": "cable-reverse-fly", "lateral raise (cable)": "seitheben-kabel", "lateral raise (machine)": "plate-loaded-lateral-raise",
+    "seated row (machine)": "chest-supported-machine-row", "crunch (machine)": "machine-seated-crunch", "triceps dip": "dips", "triceps extension (cable)": "cable-overhead-tricep-extension",
+    "lat pulldown (single arm)": "one-arm-lat-pulldown", "incline row (dumbbell)": "chest-supported-db-row", "bent over one arm row (dumbbell)": "kh-rudern",
+    "knee raise (captain's chair)": "captains-chair-knee-raise", "hanging knee raise": "hanging-knee-raise", "seated wide-grip row (cable)": "wide-grip-seated-cable-row",
+    "standing calf raise (machine)": "machine-calf-raise", "pullover (machine)": null, "chest fly (band)": null, "incline chest press (machine)": null };
+  const k = String(name).trim().toLowerCase(); if (!(k in T)) return undefined; const id = T[k]; return id && (KATALOG[id] || UEBUNGEN[id]) ? id : id === null ? null : undefined;
+}
 function importUebung(name, cache) {
-  if (cache[name]) return cache[name]; const ohne = name.replace(/\s*\(.*?\)\s*/g, " ").trim(), klammer = (name.match(/\((.*?)\)/) || [])[1] || "";
+  if (cache[name]) return cache[name];
+  const fest = strongName(name); if (fest) return (cache[name] = fest);
+  if (fest === null) return (cache[name] = importEigen(name)); const ohne = name.replace(/\s*\(.*?\)\s*/g, " ").trim(), klammer = (name.match(/\((.*?)\)/) || [])[1] || "";
   for (const q of [name, (klammer + " " + ohne).trim(), ohne]) { const t = uebungenTreffer(q, null, true)[0]; if (t && suchPunkte(t, suchForm(q).split(" ").filter(Boolean)) != null) return (cache[name] = t.id); }
+  return (cache[name] = importEigen(name));
+}
+function importEigen(name) {
   const id = "eigen-imp-" + suchForm(name).replace(/[^a-z0-9]+/g, "-").slice(0, 40);
   if (!S.db.uebungen[id]) S.db.uebungen[id] = { id, name: name.slice(0, 60), gruppe: "Ganzkörper", geraet: /dumbbell|kurzhantel/i.test(name) ? "kh" : /barbell|langhantel/i.test(name) ? "lh" : /cable|kabel/i.test(name) ? "ka" : /machine|maschine/i.test(name) ? "ma" : "kg", eigen: true, t: jetzt() };
-  return (cache[name] = id);
+  return id;
 }
 function importLesen(text) {
   const rows = csvLesen(text); if (!rows.length) return textLesen(text); const h0 = Object.keys(rows[0]);
