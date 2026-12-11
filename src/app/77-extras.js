@@ -304,3 +304,35 @@ function einstufungAuswerten(L) {
   if (n) L.mods.add(E.mid);
   return { ok, n, nr: E.nr, fehler: L.fehler };
 }
+
+/* Anki-Export (ab 6.06): alle Karten und Aufgaben einer Prüfung als Textdatei, die Anki direkt importiert
+   (Datei > Importieren; Trenner Tab, HTML an, Schlagwörter je Vorlesung). Gemeldete Aufgaben bleiben draußen. */
+function ankiFeld(t) {
+  return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\*([^*]+)\*/g, "<i>$1</i>").replace(/\t/g, " ").replace(/\r?\n/g, "<br>");
+}
+function ankiText(p) {
+  const zeilen = ["#separator:tab", "#html:true", "#tags column:3", "#deck:Klausurtrainer::" + p.kurz.replace(/\s+/g, "_")];
+  for (const E of einheitenVon(p)) {
+    const m = S.module[E.mid], tag = (p.code || p.kurz).replace(/\s+/g, "_") + "::" + ((m && m.code) ? m.code + "_" : "") + "V" + pad(E.nr);
+    for (const id of ungemeldet(E.karten)) { const d = S.items[id].d; zeilen.push([ankiFeld(d.vorne), Array.isArray(d.hinten) ? d.hinten.map((x) => "• " + ankiFeld(x)).join("<br>") : ankiFeld(d.hinten), tag].join("\t")); }
+    for (const id of ungemeldet([...E.fragen, ...E.aussagen])) {
+      const x = S.items[id]; if (!x) continue; const d = x.d;
+      if (x.typ === "f") zeilen.push([ankiFeld(d.frage) + "<br><br>" + d.antworten.map((a, i) => "abcdefghij"[i] + ") " + ankiFeld(a)).join("<br>"),
+        d.richtig.map((j) => "abcdefghij"[j] + ") " + ankiFeld(d.antworten[j])).join("<br>") + (d.erklaerung ? "<br><br>" + ankiFeld(d.erklaerung) : ""), tag].join("\t"));
+      else if (x.typ === "a") zeilen.push(["Wahr oder falsch?<br>" + ankiFeld(d.text), (d.wahr ? "Wahr." : "Falsch.") + (d.erklaerung ? "<br>" + ankiFeld(d.erklaerung) : ""), tag].join("\t"));
+    }
+  }
+  return zeilen.join("\n") + "\n";
+}
+async function ankiTeilen(p) {
+  const text = ankiText(p), name = "Klausurtrainer " + p.kurz + " für Anki.txt";
+  try {
+    const datei = new File([text], name, { type: "text/plain" });
+    if (navigator.canShare && navigator.canShare({ files: [datei] })) { await navigator.share({ files: [datei], title: name }); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  const a = h("a", { href: URL.createObjectURL(new Blob([text], { type: "text/plain" })), download: name, hidden: true });
+  document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  toast("Anki-Datei gespeichert");
+}
+if (window.__kt_test) window.__ktAnki = (pid) => ankiText(S.index.pruefungen.find((x) => x.id === pid));

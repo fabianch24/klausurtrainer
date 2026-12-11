@@ -53,6 +53,10 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   const erste = tv.w[0][1] - tv.w[0][0];
   await p.click('.tnv-zeile .knopf'); await p.waitForSelector('.spiel.lektion');
   ok(await p.evaluate(() => window.__kt.S.lektion.queue.length) === erste, '„Üben“ startet genau die Fehler dieser Vorlesung (' + erste + ')');
+  // 6.06: Anki-Export
+  const anki = await p.evaluate(() => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === 'fw1'); return window.__ktAnki(pr.id); });
+  const az = anki.trim().split('\n'), daten = az.filter((z) => !z.startsWith('#'));
+  ok(az[0] === '#separator:tab' && daten.length > 100 && daten.every((z) => z.split('\t').length === 3) && !/\*\*/.test(anki) && /<b>/.test(anki), 'Anki-Datei: Kopfzeilen, ' + daten.length + ' Zeilen mit je 3 Feldern, Fettdruck als HTML');
   ok(!fehler.length, 'keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
   await b.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Klausurnahe Abstände: alles ok');

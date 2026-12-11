@@ -341,6 +341,7 @@ function infoBox(p) {
       h("p", null, h("strong", null, "Termin: "), p.termin), h("p", null, h("strong", null, "Format: "), p.format),
       h("ul", null, (p.details || []).map((t) => h("li", null, t))),
       modsVon(p).length ? h("button", { class: "text-knopf", type: "button", "data-k": "lernpaket", onclick: () => lernpaketTeilen(p) }, "Lernpaket für ChatGPT herunterladen") : null,
+      modsVon(p).length ? h("button", { class: "text-knopf", type: "button", "data-k": "anki-export", onclick: () => ankiTeilen(p) }, "Karten und Aufgaben für Anki herunterladen") : null, // ab 6.06
       modsVon(p).length ? (fragt
         ? h("div", { class: "nachfrage" }, h("strong", null, "Lernstand für " + p.kurz + " wirklich löschen?"), h("span", { class: "leise" }, "Karten, Aufgaben und Lernpfad dieser Prüfung fangen von vorn an. XP, Serie und Stempel bleiben."),
             h("div", { class: "zeile" }, knopf("Ja, zurücksetzen", () => { S.offen.reset = null; zuruecksetzen(p); }, "reset-ja", "klein rot"), knopf("Abbrechen", () => { S.offen.reset = null; render(); }, "reset-nein", "klein zweit")))
