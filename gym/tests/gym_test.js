@@ -813,6 +813,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
     ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && await p.locator('[data-k="rb-raster"] rect').count() >= 365 && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('tr', { id: 'ex6' })); await p.waitForSelector(k('tr-teilen'));
+    await p.evaluate(() => { window.__kopie = null; navigator.clipboard.writeText = (t) => { window.__kopie = t; return Promise.resolve(); }; });
+    await p.click(k('tr-text')); await p.waitForFunction(() => !!window.__kopie);
+    ok(/^Push · /.test(await p.evaluate(() => window.__kopie)) && /- Bankdrücken: 70 kg × 8/.test(await p.evaluate(() => window.__kopie)), breite + ' px: Training als Text kopiert ' + JSON.stringify(await p.evaluate(() => window.__kopie)).slice(0, 120));
     await p.fill(k('tr-notiz-fertig'), 'Gute Einheit');
     ok(await p.evaluate(() => window.__kb.S.db.trainings.ex6.notiz) === 'Gute Einheit', breite + ' px: Notiz zum Training nachträglich in der Trainingsansicht');
     const [bild] = await Promise.all([p.waitForEvent('download'), p.click(k('tr-teilen'))]);
@@ -842,6 +845,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$(k('woche'))), breite + ' px: ausgeblendete Wochenziel-Karte fehlt auf der Startseite');
     await p.evaluate(() => window.__kb.zeige('mehr')); await p.waitForSelector(k('karte-woche')); await p.click(k('karte-woche'));
     ok(JSON.stringify(await p.evaluate(() => window.__kb.S.db.einst.aus)) === '[]', breite + ' px: Karte wieder eingeblendet');
+    await p.evaluate(() => { window.__kopie = null; navigator.clipboard.writeText = (t) => { window.__kopie = t; return Promise.resolve(); }; });
+    await p.click(k('ki-text-kopieren')); await p.waitForFunction(() => !!window.__kopie);
+    ok(/letzten 4 Wochen/.test(await p.evaluate(() => window.__kopie)) && /Bankdrücken/.test(await p.evaluate(() => window.__kopie)), breite + ' px: Trainings für eine KI kopiert');
     // ab 3.55: Trainingszeiten als .ics
     await p.click(k('kal-tag-2')); await p.click(k('kal-tag-1')); await p.fill(k('kal-zeit'), '07:30'); await p.dispatchEvent(k('kal-zeit'), 'change');
     const [ics] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);

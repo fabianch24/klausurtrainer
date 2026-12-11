@@ -834,3 +834,31 @@ function balanceTeil() {
       h("div", { class: "balance-balken", role: "img", "aria-label": z.links[0] + " " + a + " Sätze, " + z.rechts[0] + " " + b + " Sätze" }, h("i", { style: "width:" + anteil + "%" })), h("span", { class: "klein leise" }, urteil)); };
   return h("section", { class: "karte stapel", "data-k": "balance" }, h("h2", null, "Balance"), h("p", { class: "klein leise" }, "Arbeitssätze der letzten 4 Wochen, nur Hauptmuskeln."), d.filter((z) => z.links[1] + z.rechts[1] >= 6).map(zeile));
 }
+
+// Training als Text (ab 3.73, Vorbild: Hevy schickt Trainings an ChatGPT und Claude). „Als Text kopieren“ in der Trainingsansicht und in den
+// Einstellungen „Für eine KI kopieren“: die letzten 4 Wochen als lesbarer Text mit einer Bitte um Rückmeldung, zum Einfügen in einen Chat.
+function trainingText(trs) {
+  return trs.map((tr) => { const d = new Date(tr.start), min = tr.ende > tr.start ? Math.round((tr.ende - tr.start) / 60000) : null;
+    const kopf = (tr.name || "Training") + " · " + d.toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric", year: "numeric" }) + (min ? " · " + min + " min" : "") + (tr.leicht ? " · leichte Woche" : "");
+    const z = tr.uebungen.map((x) => { const e = standardBereich(x.u).einheit, s = x.saetze.filter((y) => y.ok).map((y) => (y.art === "w" ? "Aufwärmen " : y.art === "d" ? "Drop " : "") + (e === "wdh" ? (y.kg ? kgText(y.kg) + " kg × " : "") + y.wdh : y.wdh + (e === "s" ? " s" : " min")) + (y.rir != null ? " (" + y.rir + " in Reserve)" : y.art === "f" ? " (bis zum Versagen)" : "") + (y.rekord ? " Rekord" : ""));
+      return s.length ? "- " + uebung(x.u).name + ": " + s.join(", ") : null; }).filter(Boolean);
+    return [kopf, ...z, tr.notiz ? "Notiz: " + tr.notiz : null].filter(Boolean).join("\n"); }).join("\n\n");
+}
+function textKopieren(text, meldung) {
+  const fertig = () => { S.hinweis = meldung; render(); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(fertig, () => textFallback(text, meldung)); else textFallback(text, meldung);
+}
+function textFallback(text, meldung) {
+  const f = document.createElement("textarea"); f.value = text; f.setAttribute("readonly", ""); f.style.position = "fixed"; f.style.opacity = "0"; document.body.append(f); f.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} f.remove(); S.hinweis = ok ? meldung : "Kopieren ging nicht. Versuch es in Safari oder Chrome."; render();
+}
+function kiText() {
+  const ab = jetzt() - 28 * TAG, trs = trainingsNeu().filter((tr) => tr.start >= ab && !tr.mobility).slice().reverse(), g = gewichte(), kg = g.length ? g[g.length - 1].kg : null;
+  return "Hier sind meine Krafttrainings der letzten 4 Wochen aus meiner App Kraftbuch" + (kg ? " (Körpergewicht etwa " + kgText(kg) + " kg)" : "") + ". Bitte gib mir eine kurze Rückmeldung: Was läuft gut, wo stagniere ich, und was sollte ich in den nächsten Wochen ändern?\n\n" + (trs.length ? trainingText(trs) : "(keine Trainings)");
+}
+function kiTextTeil() {
+  if (!trainingsNeu().length) return null;
+  return h("section", { class: "karte stapel", "data-k": "ki-text" }, h("h2", null, "Für eine KI kopieren"),
+    h("p", { class: "klein leise" }, "Kopiert deine Trainings der letzten 4 Wochen als Text mit einer Bitte um Rückmeldung. Einfach in ChatGPT, Claude oder Gemini einfügen."),
+    h("div", { class: "zeile" }, knopf("Text kopieren", () => textKopieren(kiText(), "Kopiert. Jetzt in einen KI-Chat einfügen."), "ki-text-kopieren", "klein zweit")));
+}
