@@ -282,7 +282,7 @@ function viewAktiv() {
       h("div", { class: "zeile" }, h("input", { class: "titel-eingabe dehn", "data-k": "name", value: A.name, "aria-label": "Name des Trainings", oninput: (e) => { A.name = e.target.value; ls.set("kb-aktiv", A); } }),
         knopf("Fertig", () => { S.dialog = { art: "beenden" }; render(); }, "beenden", "klein gruen")),
       h("p", { class: "leise klein" }, ic("uhr"), " ", h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - A.start) / 1000)), " · " + datumText(A.start, true)),
-      mitKnopf(A, "aktiv"), kopfKnoepfe(A), leichtHinweis(A)), /* ab 3.58 Notiz und Spracheingabe in einer Zeile */ // ab 3.44 Notiz zum Training, ab 3.54 leichte Woche
+      kopfKnoepfe(A), leichtHinweis(A)), /* ab 3.68: Mit wem, Notiz und Sprache als eine Reihe */ /* ab 3.58 Notiz und Spracheingabe in einer Zeile */ // ab 3.44 Notiz zum Training, ab 3.54 leichte Woche
     A.uebungen.length ? A.uebungen.map((x, xi) => uebungKarte(x, xi)) : leer("Füge deine erste Übung hinzu."),
     knopf([ic("plus"), "Übung hinzufügen"], () => { S.dialog = { art: "wahl", fuer: "training", gew: [] }; render(); }, "uebung-dazu", "zweit breit"),
     knopf("Training verwerfen", () => { S.dialog = { art: "verwerfen" }; render(); }, "verwerfen", "text-knopf rot breit"),

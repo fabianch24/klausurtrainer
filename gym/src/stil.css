@@ -1165,3 +1165,11 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 .mv-uebungen { padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); }
 .mv-ue { background: none; border: 0; border-top: 1px solid var(--linie-2); padding: 8px 0; color: inherit; font: inherit; text-align: left; cursor: pointer; gap: 8px; }
 .mv-ue:first-of-type { border-top: 0; }
+
+/* Kopf des laufenden Trainings (ab 3.68): Mit wem, Notiz und Satz sagen als eine Reihe Pillen */
+.kopf-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.kopf-knoepfe > .text-knopf, .kopf-knoepfe > .text-knopf.notiz-knopf, .kopf-knoepfe > .mit-knopf { margin: 0; min-height: 34px; padding: 5px 12px; font-size: 14px; font-weight: 600; border: 1px solid var(--linie-2); border-radius: 999px; color: var(--tinte); background: var(--blatt); align-self: auto; }
+.kopf-knoepfe > .text-knopf .ic { width: 17px; height: 17px; color: var(--blau); }
+.kopf-knoepfe > .notiz-knopf.hat { border-color: #e0a800; }
+.kopf-knoepfe > .notiz-knopf.an, .kopf-knoepfe > .sprach-knopf.an { border-color: var(--blau); color: var(--blau); }
+.kopf-knoepfe > .sprach-knopf.an { border-color: #dc2626; color: #dc2626; }

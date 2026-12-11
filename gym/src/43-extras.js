@@ -308,7 +308,7 @@ function trainingsZettel(k, wert, setzen, zu) {
 function trainingsNotizAktiv(A) {
   const offen = S.trNotizAuf != null ? S.trNotizAuf : !!(A.notiz || "").trim();
   const knopfEl = h("button", { type: "button", class: "text-knopf klein notiz-knopf" + ((A.notiz || "").trim() ? " hat" : "") + (offen ? " an" : ""), "data-k": "tr-notiz-knopf", "aria-pressed": offen ? "true" : "false",
-    onclick: () => { S.trNotizAuf = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="tr-notiz"]'); if (f) f.focus(); }); } }, ic("notiz"), h("span", null, "Notiz zum Training"));
+    onclick: () => { S.trNotizAuf = !offen; render(); if (!offen) setTimeout(() => { const f = document.querySelector('[data-k="tr-notiz"]'); if (f) f.focus(); }); } }, ic("notiz"), h("span", null, "Notiz"));
   return [knopfEl, offen ? trainingsZettel("tr-notiz", A.notiz, (v) => { A.notiz = v; ls.set("kb-aktiv", A); }, () => { S.trNotizAuf = false; render(); }) : null];
 }
 function trainingsNotizFertig(tr) {
@@ -653,7 +653,7 @@ function sprachKnopf(A) {
     r.onend = () => { if (S.sprachAn) { S.sprachAn = false; render(); } };
     r.start(); } }, ic("mikro"), S.sprachAn ? "Hört zu …" : "Satz sagen");
 }
-function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A), sprache = sprachKnopf(A); return [sprache ? h("div", { class: "zeile umbruch kopf-knoepfe" }, notizK, sprache) : notizK, zettel]; }
+function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A); return [h("div", { class: "kopf-knoepfe" }, mitKnopf(A, "aktiv"), notizK, sprachKnopf(A)), zettel]; }
 
 // Gewichtstempo und Zielgewicht (ab 3.59, Vorbild: MacroFactor zeigt das Tempo des geglätteten Gewichts). Tempo = Änderung des Trends über
 // die letzten bis zu 4 Wochen, umgerechnet auf eine Woche (mindestens 14 Tage Abstand). Einordnung nach gängigen Empfehlungen (Helms u. a. 2014:
