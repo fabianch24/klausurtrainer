@@ -987,3 +987,6 @@ function zuletztTeil(D, zeileVon) {
   return [h("p", { class: "wahl-titel klein leise fett", "data-k": "wahl-zuletzt" }, "Zuletzt benutzt"), ...liste.map((u) => zeileVon(u, "z-")),
     h("p", { class: "wahl-titel klein leise fett" }, "Alle Übungen")];
 }
+
+// ab 3.78 (Fabian: Startseite ruhiger): von mehreren Hinweiskarten nur die wichtigste zeigen, die nächste kommt nach „Später“ oder Erledigen
+function einHinweis(...karten) { return karten.find(Boolean) || null; }
