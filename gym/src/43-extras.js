@@ -38,7 +38,8 @@ function stagnationTeil(uid) {
       h("li", null, h("strong", null, "Eine leichtere Woche: "), "gleiche Übungen, etwa die Hälfte der Sätze, Gewicht 10 Prozent runter. Danach geht es meist weiter."),
       h("li", null, h("strong", null, "Anderer Wiederholungsbereich: "), "zum Beispiel 4 Wochen 5 bis 8 statt 8 bis 12. Für Muskelaufbau wirkt das ähnlich."),
       h("li", null, h("strong", null, "Eine Variante: "), "etwa Kurzhantel statt Langhantel, oben bei den Varianten."),
-      h("li", null, h("strong", null, "Schlaf und Essen: "), "genug Eiweiß (etwa 1,6 g pro kg Körpergewicht) und 7 bis 9 Stunden Schlaf.")));
+      h("li", null, h("strong", null, "Schlaf und Essen: "), "genug Eiweiß (etwa 1,6 g pro kg Körpergewicht) und 7 bis 9 Stunden Schlaf.")),
+    leichteWoche() ? null : knopf("Leichte Woche starten", leichtStarten, "stagnation-leicht", "zweit klein")); /* ab 3.54 */
 }
 
 // Wochenziel (ab 3.34): Karte oben auf der Trainingsseite statt der Textzeile „Diese Woche …“. Ring mit Trainings dieser Woche gegen das Ziel,
@@ -516,3 +517,35 @@ function eiweissKarte(alle) {
       h("span", { class: "klein leise", "data-k": "eiweiss-info" }, n >= ziel.g ? "Ziel erreicht. Mehr bringt für die Muskeln kaum noch etwas." : "Noch " + (ziel.g - n) + " g. " + (ziel.geschaetzt ? "Ziel für 75 kg, trag im Fortschritt dein Gewicht ein." : "Ziel: 1,6 g pro kg Körpergewicht.")),
       schnitt ? h("span", { class: "mini leise" }, "Schnitt der letzten Tage mit Einträgen: " + schnitt + " g") : null));
 }
+
+// Leichte Woche (Deload, ab 3.54, Ideenliste). Vorbild: RP Hypertrophy und Juggernaut planen Deloads ein, Strong und Hevy kennen sie nicht.
+// einst.leicht = { ab, bis } (7 Tage). In dieser Zeit: jedes Training aus einer Vorlage startet mit der Hälfte der Arbeitssätze (aufgerundet),
+// der erste Arbeitssatz schlägt etwa 10 Prozent weniger vor, das Training trägt tr.leicht und zählt weder für die Steigerung (letzteZwei)
+// noch für Planänderungen. Vorschlag auf der Startseite nach 6 Wochen am Stück ohne leichte Woche (Bell u. a. 2023: meist alle 4 bis 8 Wochen),
+// „Später“ blendet ihn 14 Tage aus (einst.leichtSpaeter). Außerdem ein Knopf im Stagnations-Hinweis der Übung.
+function leichteWoche() { const L = S.db.einst.leicht; return L && L.bis > jetzt() ? L : null; }
+function leichtAnwenden(A) {
+  if (!A || !leichteWoche() || A.mobility) return; A.leicht = true;
+  for (const x of A.uebungen) { const arbeit = x.saetze.filter((s) => s.art !== "w").length, weg = arbeit - Math.ceil(arbeit / 2);
+    for (let i = 0; i < weg; i++) { const j = x.saetze.map((s) => s.art !== "w").lastIndexOf(true); if (j >= 0) x.saetze.splice(j, 1); } }
+}
+function leichtStarten() { const E = S.db.einst, t = jetzt(); E.leicht = { ab: t, bis: t + 7 * TAG }; E.t = t; sichern(); S.hinweis = "Leichte Woche läuft 7 Tage: halbe Sätze, etwa 10 Prozent weniger Gewicht."; render(); }
+function leichtBeenden() { const E = S.db.einst; E.leicht = { ...(E.leicht || {}), bis: jetzt() - 1 }; E.t = jetzt(); if (S.aktiv) delete S.aktiv.leicht; sichern(); S.hinweis = "Leichte Woche beendet."; render(); }
+function leichtFaellig() {
+  const E = S.db.einst, letzt = E.leicht ? E.leicht.ab : 0;
+  return serieWochen() >= 6 && jetzt() - letzt > 6 * 7 * TAG && !(E.leichtSpaeter > jetzt() - 14 * TAG) && trainingsNeu().length >= 12;
+}
+function leichtKarte() {
+  const L = leichteWoche();
+  if (L) { const rest = Math.max(1, Math.ceil((L.bis - jetzt()) / TAG));
+    return h("section", { class: "karte zeile leicht-karte", "data-k": "leicht-karte" }, h("span", { class: "neu-symbol" }, ic("uhr")),
+      h("div", { class: "stapel eng dehn" }, h("strong", null, "Leichte Woche"), h("span", { class: "klein leise" }, "Noch " + rest + (rest === 1 ? " Tag" : " Tage") + ". Halbe Sätze, etwa 10 Prozent weniger Gewicht.")),
+      h("button", { type: "button", class: "text-knopf klein", "data-k": "leicht-ende", onclick: leichtBeenden }, "Beenden")); }
+  if (!leichtFaellig()) return null;
+  return h("section", { class: "karte stapel eng leicht-karte", "data-k": "leicht-vorschlag" },
+    h("strong", null, serieWochen() + " Wochen am Stück trainiert. Zeit für eine leichte Woche?"),
+    h("p", { class: "klein leise" }, "Eine Woche mit halben Sätzen und etwas weniger Gewicht lässt Gelenke und Kopf durchatmen. Danach geht es meist mit mehr Schwung weiter. Viele planen das alle 4 bis 8 Wochen ein."),
+    h("div", { class: "zeile" }, knopf("Leichte Woche starten", leichtStarten, "leicht-start", "haupt klein dehn"),
+      knopf("Später", () => { const E = S.db.einst; E.leichtSpaeter = jetzt(); E.t = jetzt(); sichern(); render(); }, "leicht-spaeter", "zweit klein")));
+}
+function leichtHinweis(A) { return A && A.leicht ? h("p", { class: "klein leicht-band", "data-k": "leicht-band" }, "Leichte Woche: halbe Sätze, Gewicht etwa 10 Prozent runter. Zählt nicht für die Steigerung.") : null; }

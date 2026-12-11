@@ -1123,3 +1123,7 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .eiweiss-zeile .zahl-eingabe { width: 80px; }
 .eiweiss-zeile .chip { cursor: pointer; background: none; color: var(--blau); font: inherit; font-size: 13px; font-weight: 700; padding: 4px 12px; }
 .ring-zahl b.eiweiss-zahl { font-size: 18px; }
+
+/* Leichte Woche (ab 3.54) */
+.leicht-karte { gap: 12px; align-items: center; border-left: 4px solid #0ea5a4; }
+.leicht-band { margin: 6px 0 0; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, #0ea5a4 14%, var(--blatt)); color: inherit; }

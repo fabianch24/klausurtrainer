@@ -725,6 +725,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { delete window.__kb.S.db.trainings.er1; window.__kb.render(); });
     await p.click(k('wochenziel'));
     ok(/Ziel 4×/.test(await p.textContent(k('wochenziel'))) && await p.evaluate(() => window.__kb.S.db.einst.wochenziel) === 4 && (await layout(p)).length === 0, breite + ' px: Wochenziel änderbar und gespeichert, Startseite passt ' + JSON.stringify(await layout(p)));
+    // ab 3.54: leichte Woche halbiert die Arbeitssätze, erster Satz etwa 10 Prozent leichter, Plan bleibt unverändert
+    const saetzeNormal = await p.evaluate(() => (window.__kb.S.db.vorlagen['start-push'].uebungen[0].saetze || 3));
+    await p.evaluate(() => { const E = window.__kb.S.db.einst; E.leicht = { ab: Date.now(), bis: Date.now() + 7 * 864e5 }; window.__kb.render(); });
+    ok(/Noch 7 Tage/.test(await p.textContent(k('leicht-karte'))) && (await layout(p)).length === 0, breite + ' px: Karte „Leichte Woche“ auf der Startseite');
+    await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('leicht-band'));
+    const leichtKg = Number((await p.getAttribute(k('kg-0-0'), 'placeholder')).replace(',', '.')), leichtN = await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze.filter((s) => s.art !== 'w').length);
+    ok(leichtN === Math.ceil(saetzeNormal / 2) && leichtKg > 0 && leichtKg < 70 && (await layout(p)).length === 0, breite + ' px: Leichte Woche: ' + leichtN + ' statt ' + saetzeNormal + ' Sätze, Vorschlag ' + leichtKg + ' statt 70 kg');
+    await p.evaluate(() => { const K = window.__kb; K.S.aktiv = null; K.zeige('training'); });
+    await p.click(k('leicht-ende')); ok(!(await p.$(k('leicht-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.leicht.bis < Date.now()), breite + ' px: Leichte Woche beenden');
     await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('ok-0-0'));
     ok(!(await p.$(k('notiz-0-zettel'))) && !!(await p.$(k('notiz-0-knopf'))), breite + ' px: Notiz ist zu, das Symbol ist da');
     await p.click(k('tr-notiz-knopf')); await p.fill(k('tr-notiz'), 'Schulter etwas müde');
