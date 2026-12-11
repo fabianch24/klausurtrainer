@@ -11,7 +11,7 @@
    Website (nur Besitzer, früher „Werkstatt“): Fragen zum Projekt und Aufträge für Änderungen, mit Wissen aus Bauplan und Dateiübersicht;
    der Auftrag lässt sich kopieren oder als GitHub-Issue an den Programmier-Agenten geben. Erkannt an Wörtern wie „Website“, „Layout“,
    „Knopf“ mit einem Änderungswunsch; kurze Folgenachrichten bleiben im Bereich der letzten Antwort.
-   Allgemein (nur Besitzer): persönlicher Assistent ohne Vorlesungsbezug, mit Gedächtnis-Netz (86-gedaechtnis.js); entscheidet die Zentrale
+   Allgemein (nur Besitzer): persönlicher Assistent ohne Vorlesungsbezug, (das Gedächtnis liegt seit 11.12.2026 in der KI-Zentrale-Konsole); entscheidet die Zentrale
    im Plan (aufgabe „allgemein“). Websuche bei aktuellen Themen von selbst. */
 const KI_PFAD = "/.netlify/functions/ki", KI_MAX = 40;
 const KI_MODI = { auto: ["Auto", "Die KI wählt selbst."], schnell: ["Schnell", "Ein Modell antwortet sofort."], gruendlich: ["Gründlich", "Ein zweites Modell prüft die Antwort."], rat: ["Rat", "Mehrere Modelle antworten, eines führt zusammen."] };
@@ -52,7 +52,6 @@ const kiSichern = () => { for (const [k, key] of [["chat", "kt-ki-chat"], ["werk
 function kiVergessen() {
   S.ki.status = null; S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.laeuft = null; S.ki.entwurf = ""; S.ki.test = null;
   for (const key of ["kt-ki-status", "kt-ki-chat", "kt-ki-werk", "kt-ki-allg"]) ls.del(key);
-  gdVergessen();
 }
 
 async function kiRuf(daten) {
@@ -111,7 +110,6 @@ async function kiStatusLaden(erzwingen) {
     const j = await kiRuf({ was: "status" }), vorher = kiSichtbar();
     S.ki.status = { erlaubt: !!j.erlaubt, stufe: j.stufe || null, modi: j.modi || [], stimmen: j.stimmen || [], modelle: j.modelle || [], werkstatt: !!j.werkstatt, allgemein: !!j.allgemein, github: !!j.github, erweiterungen: j.erweiterungen || [], t: jetzt(), uid: S.uid };
     ls.set("kt-ki-status", S.ki.status);
-    if (kiVoll()) gdLaden();
     if (vorher !== kiSichtbar() || (S.ansicht || {}).name === "ki") renderWennRuhig();
   } catch (e) { /* Zentrale nicht erreichbar (zum Beispiel in einer lokalen Kopie): Es bleibt beim letzten Stand. */ }
 }
@@ -197,10 +195,9 @@ async function kiSenden(text) {
   const allgemein = async () => {
     const suche = S.ki.websuche || KI_AKTUELL.test(frage);
     zeige(suche ? "Suche im Web" : "Antwort wird geschrieben");
-    const ged = gdAuszug(frage + "\n" + verlauf().slice(-2).map((n) => n.t).join("\n"));
-    const a = await kiMitAusweichen({ was: "antwort", ...basis(), ...(ged ? { gedaechtnis: ged } : {}), ...(suche ? { suche: true } : {}) });
+    const a = await kiMitAusweichen({ was: "antwort", ...basis(), ...(suche ? { suche: true } : {}) });
     merke("Antwort", a);
-    return { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt, ...(a.suche ? { suche: a.suche } : {}), ...(ged ? { ged: true } : {}), ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) };
+    return { t: a.text, stellen: a.stellen || [], gekuerzt: !!a.gekuerzt, ...(a.suche ? { suche: a.suche } : {}), ...(a.erweiterungen ? { erw: a.erweiterungen } : {}) };
   };
   let aus;
   try {
@@ -276,12 +273,6 @@ async function kiSenden(text) {
     if (art && !aus.puter && PUTER_HINWEIS[S.puter.hinweis]) aus.puterHinweis = PUTER_HINWEIS[S.puter.hinweis];
     if (ab && bereich === "lernen" && aus.t) Object.assign(aus, kiBuchen(aus.t));
     liste.push({ r: "k", bereich, modus: bereich === "allgemein" ? "allgemein" : modus, spur, ...aus, ...(bereich === "website" ? { werk: true } : {}) });
-    // Gedächtnis nebenher (ab 5.26 erst mit dem neuesten Stand aus Firestore, sonst überschreibt eine alte Kopie im Browser, was Claude aufgeräumt hat)
-    if (kiVoll() && S.gd.aktiv) (async () => {
-      await gdLaden();
-      if (aus.t) gdAktivieren(frage + "\n" + kiOhneMarken(aus.t)); // genutzte Verbindungen werden stärker
-      if (bereich !== "website") kiMerken(frage, kiOhneMarken(aus.t), aus.stellen);
-    })();
   } catch (e) {
     // Gratis-Modelle ausgelastet oder ausgefallen: bei „Automatisch“ springt ChatGPT mini ein (ab 5.35)
     const ersatz = auto && e && ["limit", "ausfall", "zeit", "keinmodell"].includes(e.fehler) ? await kiMitPuter("chatgpt", { bereich, basis, zeige, spur, lernstand: "" }).catch(() => null) : null;
@@ -317,13 +308,6 @@ async function kiPruefstand() {
   S.ki.chat.push({ r: "s", t: "Prüfstand: " + gut + " von " + KI_PRUEFSTAND.length + " Aufgaben richtig gelöst." }); kiSichern(); kiZeichne(true);
 }
 function kiNeu() { if (S.ki.laeuft) return; stimmeStopp(); S.ki.chat = []; S.ki.werk = []; S.ki.allg = []; S.ki.abfrage = null; kiSichern(); render(); }
-// Gedächtnis: Die Zentrale schlägt Knoten und Kanten vor, die App führt sie zusammen. Läuft nebenher, Fehler bleiben still.
-async function kiMerken(frage, antwort, stellen) { // stellen: Quellen der Antwort, damit neue Begriffe an ihrer Vorlesung hängen (ab 5.26)
-  try {
-    const j = await kiRuf({ was: "merken", frage, antwort: String(antwort || "").slice(0, 2500), bekannt: gdBekannt() });
-    if ((j.knoten || []).length || (j.kanten || []).length) { gdMerge(j, { stellen: (stellen || []).map((x) => ({ m: x.m, v: x.v, name: x.name })) }); if (S.gd.zeig && (S.ansicht || {}).name === "ki") renderWennRuhig(); }
-  } catch (e) { /* nächstes Mal */ }
-}
 // Ab 5.69 sendet die KI keine Aufträge mehr an GitHub und liest keinen Code (Fabian: „Wir wollten eigentlich nicht, dass die KI Code lesen kann und Aufträge auf GitHub sendet“).
 // Auftrag aus der Werkstatt in die Zwischenablage (für den Programmier-Agenten oder Claude)
 async function kiKopieren(knopfEl, text) {
@@ -380,7 +364,7 @@ function kiZurStelle(s) {
 }
 function kiAntwort(n) {
   const stellen = (n.stellen || []).filter((s) => s && s.name), spurL = (n.spur || []).filter((x) => x && x.name), letzter = spurL.filter((x) => ["Antwort", "Korrektur", "Vorsitz", "Stimme"].includes(x.rolle)).pop();
-  const marke = n.puter ? ["", "Von " + n.puter] : n.modus === "allgemein" ? (stellen.length ? ["", "Mit Websuche"] : ["leer", n.ged ? "Mit Gedächtnis" : "Allgemein"]) : n.rat ? ["", "Rat aus " + n.rat + " Modellen"] : n.verbessert ? ["gruen", "Geprüft und verbessert"] : n.urteil === "ok" ? ["gruen", "Geprüft"]
+  const marke = n.puter ? ["", "Von " + n.puter] : n.modus === "allgemein" ? (stellen.length ? ["", "Mit Websuche"] : ["leer", "Allgemein"]) : n.rat ? ["", "Rat aus " + n.rat + " Modellen"] : n.verbessert ? ["gruen", "Geprüft und verbessert"] : n.urteil === "ok" ? ["gruen", "Geprüft"]
     : n.urteil === "kleinigkeit" ? ["", "Geprüft, mit Hinweis"] : n.urteil === "fehler" ? ["rot", "Prüfer hat Zweifel"] : ["leer", "Ungeprüft"];
   const offeneHinweise = !n.verbessert && (n.urteil === "kleinigkeit" || n.urteil === "fehler") ? n.hinweise || [] : [];
   return h("article", { class: "ki-antwort blatt" },
@@ -447,7 +431,6 @@ function viewKi() {
   const kopf = h("section", { class: "stapel ki-kopf" },
     h("div", { class: "zeile", style: "flex-wrap:nowrap" }, h("h1", { class: "dehn" }, "KI-Chat"), h("span", { class: "marker" }, "Beta"),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
-      kiVoll() ? h("button", { class: "ki-rund", type: "button", "data-k": "ki-gedaechtnis", "aria-label": "Gedächtnis", title: "Gedächtnis", "aria-expanded": S.gd.zeig ? "true" : "false", onclick: () => { S.gd.zeig = !S.gd.zeig; if (S.gd.zeig) gdLaden(); render(); } }, ic("netz")) : null,
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-extras", "aria-label": "Einstellungen", title: "Einstellungen", "aria-expanded": S.ki.extras ? "true" : "false", onclick: () => { S.ki.extras = !S.ki.extras; render(); } }, ic("liste")),
       h("button", { class: "ki-rund", type: "button", "data-k": "ki-info", "aria-label": "Modelle und Verbindung", title: "Modelle und Verbindung", "aria-expanded": S.ki.info ? "true" : "false", onclick: () => { S.ki.info = !S.ki.info; render(); } }, ic("info"))),
     S.ki.extras ? h("section", { class: "blatt stapel klein", "data-k": "ki-extras-box" },
@@ -480,8 +463,7 @@ function viewKi() {
   feld.value = S.ki.entwurf;
   if (S.ki.entwurf) requestAnimationFrame(() => { feld.style.height = "auto"; feld.style.height = Math.min(feld.scrollHeight + 4, 150) + "px"; });
   if (kiWahl() !== "gratis" && !window.puter && !S.puter.laden) puterHolen().then(() => renderWennRuhig(), () => {}); // vorladen: die Anmeldung muss später sofort gehen
-  return [kopf, info, kiVoll() && S.gd.zeig ? gdAnsicht() : null,
-    h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
+  return [kopf, info, h("div", { class: "ki-liste", id: "ki-liste", "aria-live": "polite" }, kiNachrichten()),
     h("form", { class: "ki-eingabe" + (S.ki.abfrage ? " mit-abfrage" : "") + (S.ki.laeuft ? " denkt" : ""), "data-k": "ki-form", onsubmit: (ev) => { ev.preventDefault(); kiSenden(); } }, S.ki.abfrage ? kiAbfrageLeiste() : null, feld,
       stimmeKannHoeren() ? stimmeMikroKnopf() : null,
       h("button", { class: "knopf ki-los", type: "submit", "data-k": "ki-senden", "aria-label": "Senden", disabled: !!S.ki.laeuft }, ic("pfeil-r")))];

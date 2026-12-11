@@ -12,7 +12,6 @@
   --gelb: #FFCC00; --gelb-tief: #A05A00; --gelb-hell: #FFF7D6; --auf-gelb: #3A2E00;
   --orange: #C25400; --orange-hell: #FFF0E0;
   --holz: #F2D3A0; --radierer: #F29BB2; --metall: #B9C2D3;
-  --gd-sb1: #0071E3; --gd-sb2: #5856D6; --gd-bw: #4A6FA5; --gd-fd1: #D11A5B; --gd-fw1: #00838F; --gd-g1: #C25400; --gd-mathe: #8A5A2B; --gd-ae: #1D8A3A; --gd-x1: #AF52DE; --gd-x2: #D70015;
   --fach: var(--blau); --fach-tief: var(--blau-tief); --fach-hell: var(--blau-hell);
   --schatten: 0 1px 2px rgba(16, 24, 64, .05), 0 10px 30px rgba(16, 24, 64, .08);
   /* Himmel und Glas (ab 5.33) */
@@ -36,7 +35,6 @@
   --gelb: #FFD60A; --gelb-tief: #E0B400; --gelb-hell: #2E2700; --auf-gelb: #1E1800;
   --orange: #FF9F0A; --orange-hell: #33210A;
   --holz: #D9B982; --radierer: #E58AA2; --metall: #7E8A9C;
-  --gd-sb1: #4DA3FF; --gd-sb2: #7D7AFF; --gd-bw: #8FA9D6; --gd-fd1: #FF6B9A; --gd-fw1: #40C8C8; --gd-g1: #FFA14A; --gd-mathe: #C89B6D; --gd-ae: #30D158; --gd-x1: #BF5AF2; --gd-x2: #FF6961;
   --schatten: 0 12px 32px rgba(0, 0, 0, .32);
   --himmel-grund: linear-gradient(180deg, #070B1C 0%, #0A1130 55%, #0E0B25 100%);
   --aurora-1: #2D6BFF; --aurora-2: #7A4BFF; --aurora-3: #FF3F8E; --aurora-4: #13C2B0; --aurora-staerke: .32; --fach-anteil: 100%;
@@ -54,7 +52,6 @@
   --gelb: #FFD60A; --gelb-tief: #E0B400; --gelb-hell: #2E2700; --auf-gelb: #1E1800;
   --orange: #FF9F0A; --orange-hell: #33210A;
   --holz: #D9B982; --radierer: #E58AA2; --metall: #7E8A9C;
-  --gd-sb1: #4DA3FF; --gd-sb2: #7D7AFF; --gd-bw: #8FA9D6; --gd-fd1: #FF6B9A; --gd-fw1: #40C8C8; --gd-g1: #FFA14A; --gd-mathe: #C89B6D; --gd-ae: #30D158; --gd-x1: #BF5AF2; --gd-x2: #FF6961;
   --schatten: 0 12px 32px rgba(0, 0, 0, .32);
   --himmel-grund: linear-gradient(180deg, #070B1C 0%, #0A1130 55%, #0E0B25 100%);
   --aurora-1: #2D6BFF; --aurora-2: #7A4BFF; --aurora-3: #FF3F8E; --aurora-4: #13C2B0; --aurora-staerke: .32; --fach-anteil: 100%;
@@ -729,24 +726,6 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .ki-schalter .ic { width: 16px; height: 16px; }
 .ki-schalter[aria-pressed="true"] { border-color: var(--blau); background: var(--blau-hell); color: var(--blau); }
 a.ki-quelle { display: inline; }
-.gd-box { gap: 10px; }
-.gd-rahmen { border: 1px solid var(--linie); border-radius: 12px; background: var(--papier); overflow: hidden; }
-.gd-netz { display: block; width: 100%; height: auto; max-height: 420px; }
-.gd-3d { max-height: none; touch-action: pan-y; cursor: grab; } .gd-3d:active { cursor: grabbing; }
-.gd-hinweis { margin: -4px 0 0; }
-.gd-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
-.gd-chip { padding: 6px 12px; font-size: .85rem; }
-.gd-chip.an { border-color: var(--blau); background: var(--blau-hell); }
-.gd-legende { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: -2px 0 0; }
-.gd-legende span { display: inline-flex; align-items: center; gap: 5px; }
-.gd-legende i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
-.gd-lose { display: flex; flex-direction: column; gap: 6px; } .gd-lose p { margin: 0; }
-.gd-schalter { flex-wrap: wrap; gap: 6px; }
-.gd-detail { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); border: 1px solid var(--linie); }
-.gd-detail ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; }
-.gd-detail p { margin: 0; }
-.gd-bez em { color: var(--tinte-2); }
-.gd-detail .knopf { align-self: flex-start; }
 @media (max-width: 420px) { .ki-zeile { flex-wrap: wrap; } }
 /* Selbstentwicklung: Änderungen des Programmier-Agenten */
 .ki-notiz { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 14px; background: var(--gelb-hell); border: 2px solid var(--gelb-tief); color: var(--tinte); }

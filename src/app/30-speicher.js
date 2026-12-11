@@ -278,9 +278,6 @@ function gemeinschaft(fb, uid) {
     alteKarte: async (code) => { const d = await getDoc(doc(db, "karten", code)); return d.exists() ? d.data() : null; },
     alteKarteKuerzen: (code, name) => setDoc(doc(db, "karten", code), { uid, name, t: Math.round(jetzt()) }),
     alteKarteLoeschen: (code) => deleteDoc(doc(db, "karten", code)),
-    // Gedächtnis-Netz der KI (86-gedaechtnis.js), nur das eigene Konto (Regel nutzer/<uid>/daten)
-    kiNetzLesen: async () => { const d = await getDoc(doc(db, "nutzer", uid, "daten", "ki-gedaechtnis")); return d.exists() ? d.data() : null; },
-    kiNetzSchreiben: (daten) => setDoc(doc(db, "nutzer", uid, "daten", "ki-gedaechtnis"), daten),
   };
 }
 async function abmelden() {

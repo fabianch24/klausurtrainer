@@ -231,22 +231,6 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
     w.remove(); return r;
   });
   ok(vt.punkte === 11 && vt.farbig === 15 && vt.grau === 13 && vt.eps && vt.altWirdTrapez, 'Vokaltrapez wie Folie 45 (' + JSON.stringify(vt) + ')');
-  // Gedächtnis-Ordnung (ab 5.26): lose Begriffe hängen an ihrer Vorlesung, Ordner am Fach, Folien sind keine Knoten, Farben nach Fach
-  const gd = await page.evaluate(() => {
-    const { S, gd } = window.__kt, k = (n, typ, a) => ({ n, typ, a: a || [], f: [], z: 1, t: 1 }), alt = S.gd.netz;
-    S.gd.netz = { v: 1, t: 1, uid: S.uid || null, knoten: { fabian: k('Fabian', 'person'), sprachwissenschaft: k('Sprachwissenschaft', 'fach', ['FW1']),
-      vokaltrapez: k('Vokaltrapez', 'konzept'), zungenhoehe: k('Zungenhöhe', 'konzept'), 'fw1-sprachwissenschaft-vorlesungen': k('FW1 Sprachwissenschaft/Vorlesungen', 'ordner'), quatsch: k('Quatsch', 'ding') },
-      kanten: [{ von: 'fabian', zu: 'sprachwissenschaft', rel: 'belegt', k: 'EXTRACTED', t: 1, z: 1 }, { von: 'fabian', zu: 'vokaltrapez', rel: 'hat Problem mit', k: 'INFERRED', t: 1, z: 1 },
-        { von: 'vokaltrapez', zu: 'zungenhoehe', rel: 'zeigt', k: 'INFERRED', t: 1, z: 1 }] }; // Vokaltrapez hängt nur an Fabian, an keiner Vorlesung
-    const neu = gd.gdOrdnen(), N = S.gd.netz, kante = (a, b) => N.kanten.find((e) => e.von === a && e.zu === b);
-    const vl = kante('vokaltrapez', 'phonetik'), fach = kante('phonetik', 'sprachwissenschaft'), ordner = kante('sprachwissenschaft', 'fw1-sprachwissenschaft-vorlesungen');
-    gd.gdMerge({ knoten: [{ n: 'Folie43', typ: 'termin' }, { n: 'Vorlesung 2', typ: 'ding' }, { n: 'Fabian' }], kanten: [{ von: 'Folie43', zu: 'Vokaltrapez', rel: 'zeigt' }, { von: 'Fabian', zu: 'Vorlesung 2', rel: 'fragt nach' }] }, { stellen: [{ m: 'fw1-spr', v: 2 }] });
-    const t = gd.gdTeile(), ids = Object.keys(N.knoten), f = gd.gdFachFarben(ids, N.kanten);
-    const r = { neu, vl: !!vl && vl.k === 'INFERRED', fach: !!fach && N.knoten.phonetik.typ === 'vorlesung' && (N.knoten.phonetik.a || []).includes('Sprachwissenschaft Vorlesung 2'), ordner: !!ordner && ordner.rel === 'Vorlesungen in',
-      folie: !N.knoten.folie43, nummer: !!kante('fabian', 'phonetik') && !N.knoten['vorlesung-2'], lose: t.inseln.map((x) => x.join()).join('|'), farbe: f.zu.get('zungenhoehe') === 'sprachwissenschaft' && !f.zu.has('fabian') && f.farben.get('sprachwissenschaft') === 'var(--gd-fw1)' };
-    S.gd.netz = alt; return r;
-  });
-  ok(gd.neu === 2 && gd.vl && gd.fach && gd.ordner && gd.folie && gd.nummer && gd.lose === 'quatsch' && gd.farbe, 'Gedächtnis-Ordnung: Begriff an Vorlesung, Vorlesung am Fach, Ordner am Fach, keine Folien-Knoten, Farben nach Fach (' + JSON.stringify(gd) + ')');
   ok(await page.locator(k('st-fw1-spr-1-ue') + '.fertig').count() === 1, 'Recap-Station ist erledigt');
   // Karten-Lektion (6 neue Karten, je dreimal gewusst, dazu Paare)
   await oeffne(page, 'st-fw1-spr-1-k1'); await page.waitForSelector('.kkarte');

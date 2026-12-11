@@ -36,15 +36,6 @@ function zustand({ stufe, art, LANG }) {
     { r: 'k', modus: 'allgemein', t: 'Laut aktuellen Berichten [1] gibt es Änderungen beim **Vorbereitungsdienst** [2].\n\n```\nnpm run bauen -- --sehr-lange-option-damit-die-zeile-quer-scrollt\n```', stellen: [{ nr: 1, a: 'w', name: 'Hessisches Kultusministerium: Neuigkeiten zur Lehrkräftebildung mit sehr langem Titel', url: 'https://kultusministerium.hessen.de/presse/lehrkraeftebildung-2026' }, { nr: 2, a: 'w', name: 'Frankfurter Rundschau', url: 'https://www.fr.de/rhein-main/x' }], spur, suche: 'ok' },
     { r: 'k', modus: 'allgemein', t: 'Ohne Suche beantwortet.', stellen: [], spur, suche: 'nicht möglich', ged: true },
   ] : [];
-  const netz = { v: 1, knoten: {}, kanten: [], t: Date.now(), uid: 'qa-konto' };
-  if (art === 'netz') {
-    const namen = ['Fabian', 'Goethe-Universität Frankfurt', 'Grundschullehramt', 'Sprachwissenschaft', 'Literaturdidaktik', 'Bildungswissenschaften', 'Klausurtrainer', 'KI-Zentrale', 'Netlify', 'Firebase', 'Groq', 'Gemini', 'Phonem', 'Leseflüssigkeit', 'Februar 2027', 'kurze Antworten', 'Moodle', 'OLAT', 'Tutorium', 'Bildungsmonitoring', 'Werkstatt', 'GitHub', 'Lernplan', 'Karteikarten', 'Freunde-Tab', 'Rangliste', 'Vokaltrapez', 'Minimalpaar', 'Allophon', 'Lautleseverfahren'];
-    const slug = (x) => x.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    namen.forEach((n, i) => { netz.knoten[slug(n)] = { n, typ: ['person', 'organisation', 'fach', 'projekt', 'konzept'][i % 5], a: i === 1 ? ['Goethe-Uni'] : [], f: i === 0 ? ['studiert Grundschullehramt', 'mag kurze Antworten'] : ['Fakt ' + i], z: 1, t: Date.now() - i * 1000 }; });
-    namen.slice(1).forEach((n, i) => netz.kanten.push({ von: i % 3 ? slug(namen[(i * 7) % namen.length]) : 'fabian', zu: slug(n), rel: ['studiert an', 'baut', 'lernt', 'nutzt'][i % 4], k: ['EXTRACTED', 'INFERRED', 'AMBIGUOUS'][i % 3], t: Date.now(), z: 1 }));
-    netz.kanten = netz.kanten.filter((e) => e.von !== e.zu);
-  }
-  S.gd.netz = netz; S.gd.zeig = art === 'netz' || art === 'netzleer'; S.gd.offen = art === 'netz' ? 'fabian' : null;
   S.ki.werk = art === 'werk' ? [
     { r: 'n', t: 'Der Reiter KI soll ein Symbol mit Funken bekommen.' },
     { r: 'k', modus: 'gruendlich', werk: true, t: '### Ziel\nDer Reiter KI zeigt ein Funken-Symbol [1].\n\n### Betroffene Dateien\n- src/app/10-kern.js (ICONS) [2]\n- src/app/70-ansichten.js (zeichneRahmen)\n\n### Schritte\n1. Neues Symbol funke in ICONS anlegen.\n2. In zeichneRahmen chat durch funke ersetzen.\n\n```\nPOST /access-control/bb-api/api/v1/sites/<site-id>/deploys { files, functions, draft: true, title: \"Version 5.8.1 mit sehr langer Zeile zum Querscrollen\" }\n```\n\n### Prüfen\n- Tests und Layout-Prüfung auf Handy und Desktop, hell und dunkel.',
@@ -110,7 +101,7 @@ function zustand({ stufe, art, LANG }) {
     p.on('pageerror', (e) => fehler.push(e.message));
     await ctx.addInitScript(() => { window.__kt_test = true; });
     await p.goto(SEITE + '?v=' + Date.now()); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
-    for (const [stufe, art] of [['voll', 'leer'], ['voll', 'chat'], ['voll', 'info'], ['voll', 'laeuft'], ['voll', 'werk'], ['voll', 'allg'], ['voll', 'netz'], ['voll', 'netzleer'], ['offen', 'chat']]) {
+    for (const [stufe, art] of [['voll', 'leer'], ['voll', 'chat'], ['voll', 'info'], ['voll', 'laeuft'], ['voll', 'werk'], ['voll', 'allg'], ['offen', 'chat']]) {
       const r = await p.evaluate(zustand, { stufe, art, LANG }), wo = name + ' ' + thema + ' ' + stufe + '/' + art;
       for (const f of r.funde) alle.push(wo + ' → ' + f);
       for (const f of r.routing) alle.push(wo + ' → Bereichswahl falsch: ' + f);
