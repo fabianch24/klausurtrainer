@@ -312,6 +312,8 @@ function trainingsNotizAktiv(A) {
   return [knopfEl, offen ? trainingsZettel("tr-notiz", A.notiz, (v) => { A.notiz = v; ls.set("kb-aktiv", A); }, () => { S.trNotizAuf = false; render(); }) : null];
 }
 function trainingsNotizFertig(tr) {
+  if (!(tr.notiz || "").trim() && S.trFertigAuf !== tr.id) /* ab 3.85 (Fabian: Notiz hinter einem Knopf): leer nur als Knopf */
+    return h("button", { type: "button", class: "text-knopf links notiz-knopf-fertig", "data-k": "tr-notiz-fertig-knopf", onclick: () => { S.trFertigAuf = tr.id; render(); setTimeout(() => { const f = document.querySelector('[data-k="tr-notiz-fertig"]'); if (f) f.focus(); }); } }, ic("notiz"), "Notiz hinzufügen");
   return h("section", { class: "stapel eng" }, h("h2", null, "Notiz"), trainingsZettel("tr-notiz-fertig", tr.notiz, (v) => { tr.notiz = v.slice(0, 500); tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); }));
 }
 

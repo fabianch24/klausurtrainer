@@ -1210,3 +1210,4 @@ label.knopf { text-align: center; justify-content: center; }
 /* ab 3.80 Vorschlag für heute */
 .heute-knopf { align-self: center; display: inline-flex; gap: 6px; align-items: center; }
 .heute-liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.notiz-knopf-fertig { display: inline-flex; gap: 6px; align-items: center; } /* ab 3.85 */

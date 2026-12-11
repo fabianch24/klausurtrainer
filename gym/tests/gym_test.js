@@ -843,7 +843,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { window.__kopie = null; navigator.clipboard.writeText = (t) => { window.__kopie = t; return Promise.resolve(); }; });
     await p.click(k('tr-text')); await p.waitForFunction(() => !!window.__kopie);
     ok(/^Push · /.test(await p.evaluate(() => window.__kopie)) && /- Bankdrücken: 70 kg × 8/.test(await p.evaluate(() => window.__kopie)), breite + ' px: Training als Text kopiert ' + JSON.stringify(await p.evaluate(() => window.__kopie)).slice(0, 120));
-    await p.fill(k('tr-notiz-fertig'), 'Gute Einheit');
+    await p.click(k('tr-notiz-fertig-knopf')); await p.fill(k('tr-notiz-fertig'), 'Gute Einheit');
     ok(await p.evaluate(() => window.__kb.S.db.trainings.ex6.notiz) === 'Gute Einheit', breite + ' px: Notiz zum Training nachträglich in der Trainingsansicht');
     const [bild] = await Promise.all([p.waitForEvent('download'), p.click(k('tr-teilen'))]);
     const groesse = fs.statSync(await bild.path()).size;
