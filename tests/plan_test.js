@@ -125,6 +125,12 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok((ft.match(/Frage: /g) || []).length >= 5, w + ': Sprechtext der fälligen Wiederholungen (' + (ft.match(/Frage: /g) || []).length + ' Fragen)');
     ok(!!(await p.$(k('plan-anhoeren'))) || !(await p.evaluate(() => 'speechSynthesis' in window)), w + ': Knopf „Anhören“ im Klausurplan');
     await layout(p, w + ': Klausurplan mit „Anhören“');
+    // 6.10: Reife-Verlauf
+    await p.evaluate((pid) => { const d = (n) => { const x = new Date(Date.now() - n * 86400000); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
+      const v = JSON.parse(localStorage.getItem('kt-reife-verlauf') || '{}'); v[pid] = Object.assign({ [d(9)]: 0, [d(5)]: 0, [d(2)]: 0 }, v[pid] || {}); localStorage.setItem('kt-reife-verlauf', JSON.stringify(v)); window.__kt.render(); }, pid);
+    await p.waitForSelector(k('reife-verlauf'));
+    ok(/Klausurreife seit .*: \+\d+ Prozentpunkte/.test(await p.textContent(k('reife-verlauf'))) && !!(await p.$('.rv-linie')), w + ': Reife-Verlauf mit Zuwachs (' + await p.textContent(k('reife-verlauf')) + ')');
+    await layout(p, w + ': Klausurplan mit Reife-Verlauf');
     await p.evaluate(() => { window.__zeit = 0; window.__kt.render(); });
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();

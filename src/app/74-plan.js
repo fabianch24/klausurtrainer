@@ -38,6 +38,7 @@ function reifeRing(wert) {
 function planKarte(p) {
   const k = klausurPlan(p); if (!k) return null;
   reifeMeilenstein(p, k.reife); // ab 5.85
+  reifeMerken(p, k.reife); // ab 6.10
   const next = naechsteLektion(p);
   const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? "Pensum für heute geschafft" : "Dein Plan bis zur Klausur";
   const text = k.phase === "endspurt"
@@ -59,6 +60,7 @@ function planKarte(p) {
       h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
     vorschauZeile(p), // ab 6.00
+    reifeVerlauf(p), // ab 6.10
     k.phase !== "endspurt" ? h("div", { class: "kplan-puffer", role: "group", "aria-label": "Wann der Stoff durch sein soll" },
       h("span", { class: "mini leise" }, "Durch sein"),
       PUFFER_WAHL.map((n) => h("button", { class: "chip", "data-k": "puffer-" + n, "aria-pressed": n === planPuffer() ? "true" : "false",
@@ -375,3 +377,26 @@ function faelligAnhoerenKnopf(p, st) {
   return knopf([ic(an ? "stopp" : "kopfhoerer"), an ? "Stopp" : "Anhören"], () => { stimmeVorlesen(n); render(); }, "plan-anhoeren", "klein zweit", { "aria-pressed": an ? "true" : "false" });
 }
 if (window.__kt_test) window.__ktFaelligText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); faelligAnhoerenKnopf(p, standPruefung(p)); return FAELLIG_STIMME[pid].t; };
+
+/* Reife-Verlauf (ab 6.10): die Klausurreife jedes Tages, an dem du die Prüfungsseite geöffnet hast, als kleine Linie.
+   Nur in diesem Browser (kt-reife-verlauf), höchstens 120 Tage je Prüfung. Sichtbar ab drei Tagen. */
+function reifeMerken(p, reife) {
+  const alle = ls.get("kt-reife-verlauf", {}) || {}, v = alle[p.id] || {}, heute = heuteKey();
+  if (v[heute] === reife) return;
+  v[heute] = reife; const keys = Object.keys(v).sort(); while (keys.length > 120) delete v[keys.shift()];
+  alle[p.id] = v; ls.set("kt-reife-verlauf", alle);
+}
+function reifeVerlauf(p) {
+  const v = ((ls.get("kt-reife-verlauf", {}) || {})[p.id]) || {}, keys = Object.keys(v).sort();
+  if (keys.length < 3) return null;
+  const t0 = tagNr(keyZuMs(keys[0])), t1 = Math.max(t0 + 1, tagNr(keyZuMs(keys[keys.length - 1]))), B = 300, H = 60;
+  const pkt = keys.map((k) => [((tagNr(keyZuMs(k)) - t0) / (t1 - t0)) * (B - 8) + 4, H - 4 - (Math.max(0, Math.min(100, v[k])) / 100) * (H - 8)]);
+  const linie = pkt.map((q, i) => (i ? "L" : "M") + q[0].toFixed(1) + " " + q[1].toFixed(1)).join(" ");
+  const erst = v[keys[0]], jetztW = v[keys[keys.length - 1]], diff = jetztW - erst;
+  return h("div", { class: "reife-verlauf", "data-k": "reife-verlauf" },
+    h("span", { class: "mini leise" }, "Klausurreife seit " + new Date(keyZuMs(keys[0])).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) + ": " + (diff > 0 ? "+" : "") + diff + " Prozentpunkte"),
+    s("svg", { viewBox: "0 0 " + B + " " + H, class: "rv-svg", role: "img", "aria-label": "Klausurreife von " + erst + " auf " + jetztW + " Prozent", preserveAspectRatio: "none" },
+      s("line", { x1: 0, x2: B, y1: H - 4 - 0.75 * (H - 8), y2: H - 4 - 0.75 * (H - 8), class: "rv-ziel" }),
+      s("path", { d: linie + " L" + pkt[pkt.length - 1][0].toFixed(1) + " " + (H - 4) + " L" + pkt[0][0].toFixed(1) + " " + (H - 4) + " Z", class: "rv-flaeche" }),
+      s("path", { d: linie, class: "rv-linie" })));
+}

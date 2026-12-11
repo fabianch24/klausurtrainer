@@ -1269,3 +1269,10 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
   .druck-box { border-color: #000; }
   .fuss-info { display: none !important; }
 }
+
+/* 6.10: Reife-Verlauf */
+.reife-verlauf { display: flex; flex-direction: column; gap: 4px; }
+.rv-svg { width: 100%; height: 60px; display: block; overflow: visible; }
+.rv-linie { fill: none; stroke: var(--fach); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.rv-flaeche { fill: color-mix(in srgb, var(--fach) 14%, transparent); stroke: none; }
+.rv-ziel { stroke: var(--linie-2); stroke-width: 1; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }

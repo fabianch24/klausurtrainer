@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.10 Reife-Verlauf (11.12.2026):** Der Klausurplan merkt sich je Tag die Klausurreife (`kt-reife-verlauf`, nur Browser, 120 Tage) und zeigt ab drei Tagen eine kleine Linie mit dem Zuwachs seit dem ersten Tag und einer gestrichelten 75-%-Marke (`reifeMerken`, `reifeVerlauf` in `74-plan.js`). Test in `plan_test.js`.
+
 - **6.09 Neu-Karte auf Stand 6.08 (11.12.2026):** „Neu in der App“ zeigt jetzt Wissensleiter, „Kann ich schon?“, Probeklausur auf Papier, Klausurplan/Wissenslandkarte/Vorschau, Anhören sowie Frage des Tages und Fokus-Runde.
 
 - **6.08 Probeklausur zum Ausdrucken (11.12.2026):** Auf der Teststartseite „Als Bogen zum Ausdrucken“: Testbogen mit den Aufgaben eines Tests bzw. der Probeklausur, Ankreuzkästchen, Name/Datum, Zeitangabe und auf eigener Druckseite der Lösungsschlüssel mit Fundstelle (`druckStart`, `viewDruck` in `81-leiter.js`, Ansicht „druck“). „Neue Aufgaben“ zieht neu, sonst bleibt die Auswahl. Druck-CSS blendet Knöpfe und Fuß aus. Test in `abstand_test.js`.
