@@ -154,7 +154,7 @@ function render() {
   const altBilder = new Map(); for (const el of $app.querySelectorAll("img[src]")) if (el.complete && el.naturalWidth) altBilder.set(el.getAttribute("src"), el);
   const neu = [
     h("main", { class: "seite" + (S.aktiv && S.ansicht === "training" ? " im-training" : "") + (rein ? " rein r-" + (S.richtung || "reiter") : "") }, inhalt),
-    S.hinweis ? h("div", { class: "hinweis" + (hinweisNeu ? " neu" : ""), role: "status", "data-k": "hinweis" }, S.hinweis) : null,
+    S.hinweis ? h("div", { class: "hinweis" + (hinweisNeu ? " neu" : "") + (S.rueck ? " mit-rueck" : ""), role: "status", "data-k": "hinweis" }, S.hinweis, S.rueck ? h("button", { type: "button", class: "rueck-knopf", "data-k": "rueckgaengig", onclick: rueckgaengig }, "Rückgängig") : null) : null, /* ab 3.88 */
     h("div", { class: "unten" + (rein ? " rein" : "") },
       S.aktiv && S.ansicht !== "training" ? h("button", { type: "button", class: "laeuft", "data-k": "zum-training", onclick: () => zeige("training") }, h("span", { class: "punkt" }), h("span", { class: "dehn" }, S.aktiv.name), h("span", { class: "zahl", "data-k": "dauer" }, uhr((jetzt() - S.aktiv.start) / 1000))) : null,
       tl,
@@ -168,7 +168,7 @@ function render() {
   $app.replaceChildren(...neu);
   for (const el of $app.querySelectorAll(".dialog, .dialog [data-k], [data-k].quer")) { const w = altScroll.get(el.getAttribute("data-k") || el.className); if (w) { el.scrollTop = w[0]; el.scrollLeft = w[1]; } }
   sperreSetzen(!!S.dialog);
-  if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, 3500); }
+  if (S.hinweis) { clearTimeout(S.hinweisUhr); S.hinweisUhr = setTimeout(() => { S.hinweis = null; S.rueck = null; const el = document.querySelector("[data-k=hinweis]"); if (el) el.remove(); }, Array.isArray(S.hinweis) ? 6000 : 3500); } /* ab 3.88: mit Rückgängig länger */
   zeichneUhren(); wachHalten(); uebersetzen($app);
   if (S.startY != null) { const y = S.startY; S.startY = null; scrollZu(y); } // nach dem Neuladen an dieselbe Stelle
   S.posKeyAktuell = posKey();

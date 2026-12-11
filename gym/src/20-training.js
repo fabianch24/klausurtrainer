@@ -70,12 +70,12 @@ function satzAbhaken(xi, si) {
   sichern(); render();
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
-function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; if (!x || !x.saetze[si]) return; x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); if (S.rirFrage && S.rirFrage.xi === xi) S.rirFrage = null; sichern(); render(); }
+function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; if (!x || !x.saetze[si]) return; aktivMerken("Satz gelöscht."); /* ab 3.88 Rückgängig */ x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); if (S.rirFrage && S.rirFrage.xi === xi) S.rirFrage = null; sichern(); render(); }
 // Satzart in Worten wählen (ab 2.3, Fabian: „A, D, V“ war verwirrend)
 function satzArtSetzen(xi, si, art) { S.aktiv.uebungen[xi].saetze[si].art = art; S.dialog = null; sichern(); render(); }
 function artWechseln(xi, si) { const s = S.aktiv.uebungen[xi].saetze[si], f = ["n", "w", "d", "f"]; s.art = f[(f.indexOf(s.art || "n") + 1) % f.length]; sichern(); render(); }
 function uebungenDazu(ids) { for (const u of ids) S.aktiv.uebungen.push({ u, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null, saetze: [neuerSatz(), neuerSatz(), neuerSatz()] }); sichern(); render(); }
-function uebungWeg(xi) { S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
+function uebungWeg(xi) { aktivMerken(uebung(S.aktiv.uebungen[xi].u).name + " entfernt."); /* ab 3.88 */ S.aktiv.uebungen.splice(xi, 1); sichern(); render(); }
 function uebungSchieben(xi, d) { const a = S.aktiv.uebungen, j = xi + d; if (j < 0 || j >= a.length) return; [a[xi], a[j]] = [a[j], a[xi]]; sichern(); render(); }
 // Rückmeldung nach dem Training (ab 2.4, Fabian: „Feedback nach jedem Training und Tipps, zum Beispiel wenn ich stagniere“).
 // Vergleich: bester Satz als geschätztes Maximum (Epley), ohne Zusatzgewicht die meisten Wiederholungen. Stillstand: die letzten 3 Trainings nicht besser als die 3 davor.
@@ -226,7 +226,7 @@ function stoppuhr(xi, si) {
   A.stoppuhr = { xi, si, start: jetzt() }; stoppeTimer(); sichern(); render(); tick();
 }
 function reserveSetzen(xi, si, r) { const s = S.aktiv.uebungen[xi].saetze[si]; if (s) s.rir = r; S.rirFrage = null; sichern(); render(); }
-function trainingLoeschen(id) { S.db.trainings[id] = { id, weg: true, t: jetzt(), start: S.db.trainings[id].start }; sichern("t-" + monatVon(S.db.trainings[id].start)); zeige("verlauf"); }
+function trainingLoeschen(id) { trainingMerken(id); /* ab 3.88 */ S.db.trainings[id] = { id, weg: true, t: jetzt(), start: S.db.trainings[id].start }; sichern("t-" + monatVon(S.db.trainings[id].start)); zeige("verlauf"); }
 
 /* Pausentimer: rechnet mit der Endzeit, stimmt also auch nach dem Sperren des Handys */
 function starteTimer(sek) { S.timer = { ende: jetzt() + sek * 1000, dauer: sek * 1000, fertig: false }; tick(); }

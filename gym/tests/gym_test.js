@@ -220,6 +220,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await satz(p, 0, 0, '57,5', '6');
     await p.click(k('satz-dazu-1')); await satz(p, 1, 0, '20', '15');
     await p.click(k('ue-menue-1')); await p.click(k('bereich-15-20')); await p.click(k('ue-zu'));
+    const vorWeg = await p.locator('.uebung').count();
+    await p.click(k('ue-menue-2')); await p.click(k('ue-weg')); await p.waitForSelector(k('rueckgaengig'));
+    ok(/entfernt/.test(await p.textContent(k('hinweis'))) && await p.locator('.uebung').count() === vorWeg - 1, 'Übung entfernt mit Rückgängig-Knopf');
+    await p.click(k('rueckgaengig'));
+    ok(await p.locator('.uebung').count() === vorWeg && !(await p.$(k('rueckgaengig'))), 'Rückgängig holt die Übung zurück');
     await p.click(k('ue-menue-2')); await p.click(k('ue-weg'));
     await p.click(k('uebung-dazu')); await p.click(k('wahl-waden')); await p.click(k('wahl-los'));
     const neuIdx = await p.locator('.uebung').count() - 1; await satz(p, neuIdx, 0, '15', '12');

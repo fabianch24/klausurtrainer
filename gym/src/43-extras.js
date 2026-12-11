@@ -1057,3 +1057,15 @@ function satzKurz(uid, s, eng) {
   if (!s.kg) return s.wdh + " Wdh.";
   return (uebung(uid).geraet === "kg" ? "+" : "") + kgText(s.kg) + x + s.wdh;
 }
+
+// ab 3.88 (wie in Hevy und Strong): Rückgängig nach Satz löschen, Übung entfernen und Training löschen. Der Hinweis unten bleibt 6 Sekunden.
+function rueckMerken(text, fn) { S.rueck = fn; S.hinweis = [text]; }
+function rueckgaengig() { const fn = S.rueck; S.rueck = null; S.hinweis = null; if (fn) fn(); render(); }
+function aktivMerken(text) {
+  if (!S.aktiv) return; const id = S.aktiv.id, vorher = JSON.parse(JSON.stringify(S.aktiv.uebungen));
+  rueckMerken(text, () => { if (S.aktiv && S.aktiv.id === id) { S.aktiv.uebungen = vorher; sichern(); } });
+}
+function trainingMerken(id) {
+  const alt = S.db.trainings[id]; if (!alt) return; const kopie = JSON.parse(JSON.stringify(alt));
+  rueckMerken("Training gelöscht.", () => { S.db.trainings[id] = { ...kopie, t: jetzt() }; sichern("t-" + monatVon(kopie.start)); zeige("tr", { id }); });
+}
