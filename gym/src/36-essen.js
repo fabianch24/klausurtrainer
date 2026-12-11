@@ -176,7 +176,7 @@ function viewEssen() {
     h("div", { class: "zeile umbruch" }, ...essenFotoWahl(null, [ic("kamera"), "Mahlzeit fotografieren"], "essen-neu"),
       knopf("Ohne Foto", () => { S.dialog = { art: "essen", zeit: jetzt() }; render(); }, "essen-neu-ohne", "klein text-knopf")),
     !alle.length ? leer("Noch keine Mahlzeiten. Fotografier dein nächstes Essen.") : null,
-    gruppen.map((g) => h("section", { class: "stapel", "data-k": "essen-tag-" + g.tag }, h("h2", null, tagName(g.tag)), h("div", { class: "stapel" }, g.liste.map(essenKarte)))),
+    gruppen.map((g) => h("section", { class: "stapel", "data-k": "essen-tag-" + g.tag }, h("div", { class: "stapel eng" }, h("h2", null, tagName(g.tag)), tagSummeTeil(g.liste, g.tag)) /* ab 3.96 */, h("div", { class: "stapel" }, g.liste.map(essenKarte)))),
     alle.length > sichtbar.length ? knopf("Ältere zeigen", () => { S.para = { ...S.para, tage: tage + ESSEN_TAGE }; merkeAnsicht(); render(); }, "essen-mehr", "zweit breit") : null];
 }
 // Blatt „Mahlzeit“ (Dialog art „essen“): Foto, Art, Zeit, Notiz, optional gleich posten

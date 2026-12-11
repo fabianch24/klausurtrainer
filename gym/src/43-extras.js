@@ -1202,3 +1202,15 @@ function makrosUebernehmen(e, D) {
   const werte = Object.keys(m).filter((k) => k !== "quelle" && k !== "t");
   if (werte.length) { m.t = jetzt(); if (!m.quelle) m.quelle = "hand"; e.makros = m; } else delete e.makros;
 }
+
+// Tagessumme im Essens-Tagebuch (ab 3.96, Folge der KI-Makros 3.94): Kalorien, Eiweiß, Kohlenhydrate und Fett des Tages unter der Überschrift,
+// sobald mindestens eine Mahlzeit Kalorien hat. „etwa“, wenn nicht alle Mahlzeiten des Tages Werte haben.
+function tagSumme(liste) {
+  const z = { kcal: 0, eiweiss: 0, kohlenhydrate: 0, fett: 0, mit: 0 };
+  for (const e of liste) { const m = e.makros; if (!m || !(m.kcal > 0)) continue; z.mit++; for (const k of ["kcal", "eiweiss", "kohlenhydrate", "fett"]) if (m[k] > 0) z[k] += m[k]; }
+  return z;
+}
+function tagSummeTeil(liste, tag) {
+  const z = tagSumme(liste); if (!z.mit) return null;
+  return h("p", { class: "klein leise", "data-k": "essen-summe-" + tag }, (z.mit < liste.length ? "etwa " : "") + z.kcal.toLocaleString("de-DE") + " kcal · " + z.eiweiss + " g Eiweiß · " + z.kohlenhydrate + " g Kohlenhydrate · " + z.fett + " g Fett");
+}
