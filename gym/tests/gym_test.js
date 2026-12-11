@@ -583,6 +583,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const { ctx, p, fehler } = await neueSeite(b, 390, 'light'), anfragen = [];
     await ctx.route('**/.netlify/functions/ki', async (route) => {
       anfragen.push({ body: JSON.parse(route.request().postData() || '{}'), auth: route.request().headers()['authorization'] });
+      if (anfragen[anfragen.length - 1].body.was === 'essen') return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ ok: true, essen: true, name: 'Hähnchen mit Reis', kcal: 650, eiweiss: 48, kohlenhydrate: 70, fett: 14, sicher: 'mittel', hinweis: 'Öl ist schwer zu sehen.' }) });
       route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, urteil: 'Solider Plan (Pelland u. a. 2026).', gut: ['Jeder Muskel zweimal pro Woche.'],
         aendern: ['Mehr Sätze für den Rücken an Tag 2 (Pelland u. a. 2026).'], studien: [{ nr: 1, name: 'Pelland u. a. 2026', titel: 'Dose Response', autoren: 'Pelland u. a.', jahr: 2026, art: 'Metaanalyse', thema: 'volumen', doi: '10.1/x' }], von: { name: 'GPT-OSS 120B' } }) });
     });
@@ -597,6 +598,18 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       && /Pelland u\. a\. 2026: Dose Response/.test(await p.textContent(k('ki-plan-studien'))) && !/\[S\d/.test(await p.textContent(k('ki-plan'))), 'KI-Rückmeldung: Urteil, Gutes, Vorschläge und Studien');
     await p.click(k('plan-satz-mehr-0-0'));
     ok(await p.locator(k('ki-plan-urteil')).count() === 0 && await p.locator(k('ki-plan-fragen')).count() === 1, 'Plan geändert: die alte Rückmeldung verschwindet');
+    // ab 3.94: Nährwerte einer Mahlzeit aus dem Foto
+    await p.evaluate(() => { const c = document.createElement('canvas'); c.width = 1200; c.height = 900; const g = c.getContext('2d'); g.fillStyle = '#c84'; g.fillRect(0, 0, 1200, 900);
+      window.__kb.S.dialog = { art: 'essen', zeit: Date.now(), bild: c.toDataURL('image/jpeg', 0.8) }; window.__kb.render(); });
+    await p.click(k('essen-ki-los')); await p.waitForSelector(k('essen-ki-ergebnis'));
+    const ea = anfragen[anfragen.length - 1];
+    ok(ea.body.was === 'essen' && /^data:image\/jpeg;base64,/.test(ea.body.bild) && ea.body.bild.length < 300000 && ea.auth === 'Bearer test-ausweis', 'KI-Makros: Foto geht verkleinert mit Ausweis an die KI');
+    ok(await p.inputValue(k('essen-eiweiss')) === '48' && await p.inputValue(k('essen-kcal')) === '650' && await p.inputValue(k('essen-fett')) === '14' && /Hähnchen mit Reis/.test(await p.textContent(k('essen-ki-ergebnis'))) && (await layout(p)).length === 0,
+      'KI-Makros: Zahlen stehen in den Feldern ' + JSON.stringify(await layout(p)));
+    await p.fill(k('essen-kcal'), '700'); await p.click(k('essen-speichern'));
+    await p.waitForFunction(() => Object.values(window.__kb.S.db.essen).some((e) => e.makros && e.makros.kcal === 700));
+    const em = await p.evaluate(() => Object.values(window.__kb.S.db.essen).find((e) => e.makros && e.makros.kcal === 700).makros);
+    ok(em.eiweiss === 48 && em.kohlenhydrate === 70 && em.fett === 14 && em.quelle === 'ki' && /Hähnchen/.test(await p.evaluate(() => Object.values(window.__kb.S.db.essen).find((e) => e.makros).notiz || '')), 'KI-Makros: geänderte Zahl wird gespeichert, als Schätzung markiert ' + JSON.stringify(em));
     ok(!fehler.length, 'KI-Rückmeldung: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

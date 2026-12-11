@@ -16,6 +16,8 @@ function netz({ groq = "gut", gemini = "gut" } = {}) {
     const antwortJson = netzFrage ? JSON.stringify(zweiter ? { antwort: "Wenig Schlaf bremst die Erholung [S3]. Diese Studie stammt aus einer PubMed-Suche.", studien: ["S3"] } : { antwort: "Dazu gibt es im Kraftbuch keine Studie.", studien: [], abgedeckt: false, suche: "sleep muscle recovery" })
       : JSON.stringify(/Krafttrainingsplan/.test(JSON.stringify(body)) ? { urteil: "Solider Plan [S1].", gut: ["Genug Sätze [S1]"], aendern: ["Pausen ab einer Minute [S2]"], studien: ["S1", "S2"] } : { antwort: "Mehr Sätze bringen mehr [S1], mit abnehmendem Nutzen.", studien: ["S1"] });
     if (u.includes("groq.com")) { if (groq === "aus") return new Response("überlastet", { status: 503 }); return new Response(JSON.stringify({ choices: [{ message: { content: antwortJson } }] }), { status: 200 }); }
+    if (u.includes("generativelanguage") && /inlineData/.test(JSON.stringify(body))) // ab 3.94 Foto einer Mahlzeit
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(/kein-essen/.test(JSON.stringify(body)) ? { essen: false, kcal: 0 } : { essen: true, name: "Hähnchen mit Reis", kcal: 652.4, eiweiss: 48, kohlenhydrate: 70, fett: 9000, sicher: "mittel", hinweis: "Öl ist schwer zu sehen." }) }] } }] }), { status: 200 });
     if (u.includes("generativelanguage")) {
       if (gemini === "modell" && /3\.5-flash-lite/.test(u)) return new Response("model not found", { status: 404 });
       return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: antwortJson }] } }] }), { status: 200 });
@@ -43,6 +45,19 @@ const ENV = { GROQ_API_KEY: "g", GEMINI_API_KEY: "m" };
   ok(r.status === 400 && r.body.fehler === "was", "Andere Schritte gibt es nicht (nur Studien und Plan)");
   r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "x" } });
   ok(r.status === 400 && r.body.fehler === "eingabe", "Zu kurze Frage wird abgelehnt");
+  // ab 3.94: Nährwerte aus dem Foto, nur Gemini bekommt das Bild
+  const BILD = "data:image/jpeg;base64," + "A".repeat(400);
+  ki = neu(ENV); let vorher = anfragen.length;
+  r = await ki.bearbeite({ token: "gut", daten: { was: "essen", bild: BILD, notiz: "200 g Reis" } });
+  const neue = anfragen.slice(vorher);
+  ok(r.status === 200 && r.body.ok && r.body.essen === true && r.body.kcal === 652 && r.body.eiweiss === 48 && r.body.fett === 300 && r.body.name === "Hähnchen mit Reis" && r.body.sicher === "mittel", "Essen: Nährwerte aus dem Foto, gerundet und begrenzt");
+  ok(neue.length === 1 && neue[0].u.includes("generativelanguage") && neue[0].body.contents[0].parts[0].inlineData.mimeType === "image/jpeg" && /200 g Reis/.test(JSON.stringify(neue[0].body)), "Essen: nur Gemini bekommt das Bild, die Notiz geht mit");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "essen", bild: BILD, notiz: "kein-essen" } });
+  ok(r.body.ok && r.body.essen === false, "Essen: ohne Essen auf dem Foto sagt die KI das");
+  r = await ki.bearbeite({ token: "gut", daten: { was: "essen", bild: "data:text/html;base64,AAAA" } });
+  ok(r.status === 400 && r.body.fehler === "eingabe", "Essen: nur Bilder werden angenommen");
+  r = await neu({ GROQ_API_KEY: "g" }).bearbeite({ token: "gut", daten: { was: "essen", bild: BILD } });
+  ok(r.status === 503 && !r.body.ok, "Essen: ohne Gemini-Schlüssel eine Meldung statt einer Textantwort ohne Bild");
   // Ersatzmodell: Groq überlastet, Gemini antwortet; der erste Gemini-Name fehlt, der nächste wird genommen
   ki = neu(ENV, { groq: "aus", gemini: "modell" }); r = await ki.bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie lange Pause?" } });
   ok(r.body.ok && r.body.von === "gemini-lite", "Fällt ein Anbieter aus, antwortet der nächste");
@@ -57,7 +72,7 @@ const ENV = { GROQ_API_KEY: "g", GEMINI_API_KEY: "m" };
   r = await neu({}).bearbeite({ token: "gut", daten: { was: "studienfrage", frage: "Wie viele Sätze?" } });
   ok(r.status === 503 && /kein Modell/.test(r.body.meldung), "Ohne Schlüssel: verständliche Meldung statt Absturz");
   r = await neu(ENV).bearbeite({ token: "", daten: { was: "status" } });
-  ok(r.body.ok && r.body.schritte.join() === "trainingsplan,studienfrage" && r.body.modelle.includes("groq-gpt") && MODELLE.length >= 3, "Status: Schritte und verfügbare Modelle");
+  ok(r.body.ok && r.body.schritte.join() === "trainingsplan,essen,studienfrage" && r.body.modelle.includes("groq-gpt") && MODELLE.length >= 3, "Status: Schritte und verfügbare Modelle");
   console.log(fehler ? fehler + " Fehler" : "Eigene KI: alles ok");
   process.exit(fehler ? 1 : 0);
 })();

@@ -1,11 +1,11 @@
 // Eigene KI des Kraftbuchs (ab 3.18, Fabian: „Die KI im Kraftbuch soll keinen Code lesen, sie soll nur mit Studien gefüttert sein“ und
 // „eigene KI“). Unabhängig von der KI-Zentrale des Klausurtrainers: eigene Netlify-Funktion auf der Kraftbuch-Seite (gym/netlify/functions/ki.mjs),
-// kennt nur die Studien des Kraftbuchs (studien.json der eigenen Seite) und kann genau zwei Dinge: Fragen an die Studien beantworten
+// kennt nur die Studien des Kraftbuchs (studien.json der eigenen Seite) und kann (bis 3.93) genau zwei Dinge: Fragen an die Studien beantworten
 // („studienfrage“) und einen Trainingsplan bewerten („trainingsplan“). Kein Material aus dem Studium, kein Quellcode, keine Werkzeuge.
 // Anmeldung mit dem Firebase-Ausweis der App (Projekt FIREBASE_PROJEKT, bis zum eigenen Firebase das gemeinsame „prufungstrainer“).
 // Modelle: kostenlose Kontingente, der Reihe nach, bis eines antwortet. Schlüssel als Umgebungsvariablen der Kraftbuch-Seite
 // (setzt .github/workflows/gym.yml aus den GitHub-Geheimnissen).
-export const VERSION = "3.18";
+export const VERSION = "3.94"; // ab 3.94 dritte Aufgabe „essen“ (Fabian hat am 11.12. zugestimmt: Foto der Mahlzeit an die KI)
 const JWK_URL = "https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com";
 // Je Modell mehrere Namen: Anbieter benennen Modelle um, der erste, den es gibt, wird gemerkt.
 export const MODELLE = [
@@ -36,6 +36,15 @@ Regeln:
 7. Decken die STUDIEN die Frage nicht oder nur am Rand ab, setze "abgedeckt" auf false und schreib unter "suche" eine kurze englische PubMed-Suchanfrage (3 bis 6 Fachbegriffe, ohne Operatoren). Sonst "abgedeckt": true und "suche": "".
 Gib NUR JSON zurück: {"antwort": "die Antwort", "studien": ["S1"], "abgedeckt": true, "suche": ""}`;
 const STUDIENFRAGE_NETZ = "\n8. Die Studien ab [S{AB}] hat eben eine Suche in PubMed zu dieser Frage gefunden. Von ihnen kennst du nur den Abstract, sie sind nicht wie die anderen geprüft. Nutze sie, wenn sie passen, und sag in einem kurzen Satz dazu, dass diese Studien aus einer PubMed-Suche stammen.";
+// ab 3.94 (Fabian, 11.12.: „Ja, mit Foto an die KI“): Nährwerte einer Mahlzeit aus dem Foto schätzen. Keine Studien nötig, nur Schätzung.
+const ESSEN = `Du schätzt die Nährwerte einer Mahlzeit auf einem Foto.
+Regeln:
+1. Erkenne die Lebensmittel und schätze die Portionsgröße am Teller, Besteck und an der Verpackung. Steht eine NOTIZ dabei (zum Beispiel Mengen), hat sie Vorrang.
+2. Gib ganze Zahlen: kcal, Eiweiß, Kohlenhydrate und Fett in Gramm, für die ganze sichtbare Portion.
+3. Ist auf dem Bild kein Essen oder Getränk, setze "essen" auf false und alle Zahlen auf 0.
+4. "sicher": "hoch", "mittel" oder "niedrig". "hinweis": höchstens ein kurzer Satz, was die Schätzung unsicher macht (zum Beispiel Öl oder Soße), sonst leer.
+5. Deutsch, keine Abkürzungen außer kcal und g.
+Gib NUR JSON zurück: {"essen": true, "name": "kurzer Name der Mahlzeit", "kcal": 0, "eiweiss": 0, "kohlenhydrate": 0, "fett": 0, "sicher": "mittel", "hinweis": ""}`;
 const ENGLISCH = "Antworte auf ENGLISCH (die Studien sind deutsch zusammengefasst, übersetze, was du verwendest).";
 
 export class Fehler extends Error { constructor(status, code, extra = {}) { super(code); this.status = status; this.code = code; Object.assign(this, extra); } }
@@ -156,7 +165,8 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
     let url, kopf = { "content-type": "application/json" }, body;
     if (m.art === "gemini") {
       url = m.basis + "/models/" + encodeURIComponent(name) + ":generateContent"; kopf["x-goog-api-key"] = key;
-      body = { systemInstruction: { parts: [{ text: anfrage.system }] }, contents: [{ role: "user", parts: [{ text: anfrage.text }] }], generationConfig: { temperature: 0.3, maxOutputTokens: max } };
+      const teile = [{ text: anfrage.text }]; if (anfrage.bild) teile.unshift({ inlineData: { mimeType: anfrage.bild.typ, data: anfrage.bild.daten } }); // ab 3.94 Foto
+      body = { systemInstruction: { parts: [{ text: anfrage.system }] }, contents: [{ role: "user", parts: teile }], generationConfig: { temperature: 0.2, maxOutputTokens: max } };
     } else {
       url = m.basis.replace(/\{(\w+)\}/g, (_, k) => env(k) || "") + "/chat/completions"; kopf.authorization = "Bearer " + key;
       body = { model: name, messages: [{ role: "system", content: anfrage.system }, { role: "user", content: anfrage.text }], [m.maxFeld || "max_tokens"]: max, temperature: 0.3, ...(m.extra || {}) };
@@ -176,6 +186,7 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
     const versucht = [];
     for (const m of MODELLE) {
       if (!env(m.schluessel) || (m.basis.includes("{CLOUDFLARE_ACCOUNT_ID}") && !env("CLOUDFLARE_ACCOUNT_ID"))) continue;
+      if (anfrage.bild && m.art !== "gemini") continue; // ab 3.94: Fotos verstehen hier nur die Gemini-Modelle
       for (const name of gemerkt[m.id] ? [gemerkt[m.id]] : m.namen) {
         const rest = ende - jetzt(); if (rest < 3000) break;
         const start = jetzt();
@@ -217,6 +228,17 @@ export function erstelle({ env, fetch: holen, studienUrl, jetzt = () => Date.now
       const gut = j ? liste(j.gut, 3) : [], aendern = j ? liste(j.aendern, 4) : [];
       const belege = belegeVon([urteil, ...gut, ...aendern], j, studien), en = d.sprache === "en", nm = (t) => mitNamen(t, studien, en);
       return { urteil: nm(urteil), gut: gut.map(nm), aendern: aendern.map(nm), studien: belege.map((b) => ({ ...b, name: kurzName(studien[b.nr - 1], en) })), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
+    },
+    async essen(d, nutzer, ende) { // ab 3.94
+      const m = /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(typeof d.bild === "string" ? d.bild : "");
+      if (!m || m[2].length > 300000) throw new Fehler(400, "eingabe");
+      const rest = zaehle(nutzer), notiz = kuerze(d.notiz, 300);
+      const r = await frage({ system: ESSEN, max: 400, bild: { typ: m[1], daten: m[2] }, text: notiz ? "NOTIZ: " + notiz : "Schätze die Nährwerte dieser Mahlzeit." }, ende);
+      const j = jsonAus(r.text); if (!j) throw new Fehler(502, "ausfall");
+      const ganz = (x, max) => { const n = Math.round(Number(x)); return Number.isFinite(n) && n >= 0 ? Math.min(n, max) : 0; };
+      if (j.essen === false) return { essen: false, von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
+      return { essen: true, name: satzKurz(j.name, 80), kcal: ganz(j.kcal, 4000), eiweiss: ganz(j.eiweiss, 300), kohlenhydrate: ganz(j.kohlenhydrate, 500), fett: ganz(j.fett, 300),
+        sicher: ["hoch", "mittel", "niedrig"].includes(j.sicher) ? j.sicher : "mittel", hinweis: satzKurz(j.hinweis, 160), von: r.von, ms: r.ms, ...(rest != null ? { rest } : {}) };
     },
     async studienfrage(d, nutzer, ende) {
       const f = typeof d.frage === "string" ? d.frage.replace(/\s+/g, " ").trim().slice(0, 600) : "";

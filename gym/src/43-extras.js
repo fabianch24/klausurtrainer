@@ -1117,3 +1117,59 @@ function reserveHinweis(xi, si, r) {
   if (r >= 4) return zahl(s.wdh) >= ziel && weiter && zahl(s.kg) > 0 ? "Viel Luft: der nächste Satz ist schwerer vorgeschlagen." : "Viel Luft: beim nächsten Mal geht es einen größeren Schritt hoch.";
   return r <= 2 ? "Genau richtig: 1 bis 2 in Reserve bringt am meisten." : "Noch etwas Luft. Bei 3 im Schnitt geht es beim nächsten Mal schneller hoch.";
 }
+
+/* ab 3.94 (Fabian, 11.12.: „Ja, mit Foto an die KI“): Nährwerte einer Mahlzeit aus dem Foto schätzen.
+   Das Foto geht verkleinert (640 px, JPEG) an die eigene KI (Schritt „essen“ in gym/ki/kern.mjs, nur Gemini versteht Bilder).
+   Die Zahlen landen in den Feldern des Blatts und lassen sich vor dem Speichern ändern. Gespeichert in e.makros mit quelle "ki". */
+function kiBildKlein(url) {
+  return new Promise((ok, nein) => { const i = new Image(); i.onerror = () => nein(new Error("Bild")); i.onload = () => {
+    const f = Math.min(1, 640 / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(i.naturalWidth * f)); c.height = Math.max(1, Math.round(i.naturalHeight * f));
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height);
+    ok(c.toDataURL("image/jpeg", 0.72)); }; i.src = url; });
+}
+async function essenKiSchaetzen(D) {
+  if (!S.nutzer || !D.bild || D.kiLaeuft) return;
+  D.kiLaeuft = true; D.kiFehler = null; render();
+  try {
+    const bild = await kiBildKlein(D.bild), token = await S.nutzer.getIdToken();
+    const r = await fetch(KI_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token },
+      body: JSON.stringify({ was: "essen", bild, notiz: String(D.notiz || "").slice(0, 300), sprache: S.db.einst.sprache === "en" ? "en" : "de" }) });
+    const j = await r.json().catch(() => null);
+    if (!j || !j.ok) throw { meldung: (j && j.meldung) || "Die KI ist gerade nicht erreichbar." };
+    if (j.essen === false) D.kiFehler = "Auf dem Foto erkennt die KI kein Essen.";
+    else {
+      D.eiweiss = String(j.eiweiss); D.kcal = String(j.kcal); D.kh = String(j.kohlenhydrate); D.fett = String(j.fett); D.kiQuelle = true;
+      D.ki = { name: j.name || "", sicher: j.sicher || "mittel", hinweis: j.hinweis || "" };
+      if (!String(D.notiz || "").trim() && j.name) D.notiz = j.name;
+    }
+  } catch (e) { D.kiFehler = (e && e.meldung) || "Keine Verbindung zur KI. Bist du online?"; }
+  D.kiLaeuft = false; render();
+}
+function essenKiTeil(D) {
+  if (!D.bild) return null;
+  if (D.kcal == null && D.id && S.db.essen[D.id] && S.db.essen[D.id].makros) { const m = S.db.essen[D.id].makros; D.kcal = m.kcal != null ? String(m.kcal) : ""; D.kh = m.kohlenhydrate != null ? String(m.kohlenhydrate) : ""; D.fett = m.fett != null ? String(m.fett) : ""; }
+  const zahlFeld = (key, titel, einheit) => { const f = h("input", { class: "zahl-eingabe", inputmode: "numeric", "data-k": "essen-" + key, "aria-label": titel + " in " + einheit, placeholder: einheit, oninput: (e) => { D[key] = e.target.value; } }); f.value = D[key] || "";
+    return h("label", { class: "stapel eng makro-feld" }, h("span", { class: "mini leise" }, titel), f); };
+  const zeigt = D.ki || [D.kcal, D.kh, D.fett].some((x) => x != null && String(x).trim() !== "");
+  return h("div", { class: "stapel eng", "data-k": "essen-ki" },
+    !S.nutzer ? h("p", { class: "mini leise", "data-k": "essen-ki-anmelden" }, "Im Profil anmelden, dann schätzt die KI Kalorien und Eiweiß aus dem Foto.")
+      : knopf([ic("funken"), D.kiLaeuft ? "Die KI schaut sich das Foto an …" : D.ki ? "Noch einmal schätzen" : "Nährwerte mit KI schätzen"], () => essenKiSchaetzen(D), "essen-ki-los", "zweit breit" + (D.kiLaeuft ? " laedt" : "")),
+    D.kiFehler ? h("p", { class: "klein fehler", role: "status", "data-k": "essen-ki-fehler" }, D.kiFehler) : null,
+    D.ki ? h("p", { class: "klein", role: "status", "data-k": "essen-ki-ergebnis", translate: "no" }, h("span", { class: "fett" }, D.ki.name || "Geschätzt"),
+      " · Sicherheit " + D.ki.sicher + (D.ki.hinweis ? ". " + D.ki.hinweis : "")) : null,
+    zeigt ? h("div", { class: "makro-felder" }, zahlFeld("kcal", "Kalorien", "kcal"), zahlFeld("kh", "Kohlenhydrate", "g"), zahlFeld("fett", "Fett", "g")) : null,
+    D.ki ? h("p", { class: "mini leise" }, "Nur eine Schätzung aus dem Foto. Öl, Soße und Menge kann sie schlecht sehen, ändere die Zahlen ruhig.") : null);
+}
+function makrosUebernehmen(e, D) {
+  if (D.kcal == null && !D.kiQuelle) return;
+  const z = {}; let leer = 0;
+  for (const [k, key, max] of [["kcal", "kcal", 5000], ["kohlenhydrate", "kh", 600], ["fett", "fett", 400]]) {
+    const roh = String(D[key] == null ? "" : D[key]).trim(), n = Math.round(zahl(roh));
+    if (!roh) leer++; else if (n >= 0 && n <= max) z[k] = n;
+  }
+  const m = { ...(e.makros || {}) }; delete m.kcal; delete m.kohlenhydrate; delete m.fett; Object.assign(m, z);
+  if (D.kiQuelle) m.quelle = "ki";
+  const werte = Object.keys(m).filter((k) => k !== "quelle" && k !== "t");
+  if (werte.length) { m.t = jetzt(); if (!m.quelle) m.quelle = "hand"; e.makros = m; } else delete e.makros;
+}

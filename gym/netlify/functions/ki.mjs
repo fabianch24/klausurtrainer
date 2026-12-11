@@ -10,7 +10,7 @@ const antwort = (status, body) => new Response(JSON.stringify(body), { status, h
 export default async (req) => {
   if (req.method !== "POST") return antwort(405, { ok: false, fehler: "eingabe", meldung: "Nur POST." });
   let daten = null;
-  try { const roh = await req.text(); if (roh.length <= 40000) daten = JSON.parse(roh); } catch (e) { daten = null; }
+  try { const roh = await req.text(); if (roh.length <= 320000) daten = JSON.parse(roh); /* ab 3.94 Platz für ein kleines Essensfoto */ if (daten && daten.was !== "essen" && roh.length > 40000) daten = null; } catch (e) { daten = null; }
   const token = (/^Bearer\s+(.+)$/i.exec(req.headers.get("authorization") || "") || [])[1] || "";
   const r = await ki.bearbeite({ token, daten });
   if (r.log) console.log(JSON.stringify(r.log)); // nur Schritt, Dauer, Modell. Keine Fragen, keine Namen.

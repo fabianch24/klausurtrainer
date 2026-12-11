@@ -7,11 +7,12 @@
    Feed: „Im Feed posten“ legt feed/<uid>_essen-<id> an, mit denselben Feldern wie ein Trainings-Post (titel = Art, text = Notiz, bild, tr = "essen-<id>"),
    deshalb braucht es keine neue Firestore-Regel. Sehen können es wie alle Posts nur die eigenen Freunde (Feld sicht).
 
-   Später: KI schätzt die Makros aus dem Foto (Fabian: „in Zukunft, aber erstmal nicht“). Vorbereitet ist:
+   Ab 3.94 (Fabian, 11.12.: „Ja, mit Foto an die KI“): Knopf „Nährwerte mit KI schätzen“ im Blatt (essenKiTeil in 43-extras.js), Schritt „essen“ in gym/ki/kern.mjs.
+   Früher vorbereitet (Fabian damals: „in Zukunft, aber erstmal nicht“):
    - das Feld makros je Mahlzeit, Form siehe ESSEN_MAKROS (alles in Gramm, kcal ganzzahlig, dazu quelle: "ki" und t),
    - fotoDaten(id) liefert das Foto als data:-Adresse (zum Schicken an die KI-Funktion in gym/ki/kern.mjs),
    - makroTeil(e) zeigt vorhandene Makros schon auf der Karte an; essenMakrosSetzen(id, makros) speichert sie und gleicht ab.
-   Fehlt nur: ein Schritt „essen“ in gym/ki/kern.mjs (Bild an ein Modell mit Bildverständnis) und ein Knopf „Makros schätzen“ in essenKarte. */
+   */
 const ESSEN_ARTEN = [["fruehstueck", "Frühstück"], ["mittag", "Mittagessen"], ["abend", "Abendessen"], ["snack", "Snack"]];
 const ESSEN_ART_NAME = Object.fromEntries(ESSEN_ARTEN);
 const ESSEN_MAKROS = ["kcal", "eiweiss", "kohlenhydrate", "fett"];
@@ -66,6 +67,7 @@ async function essenSpeichern(D) {
   const notiz = String(D.notiz || "").trim().slice(0, 500); if (notiz) e.notiz = notiz;
   if (alt.gepostet) e.gepostet = alt.gepostet; if (alt.makros) e.makros = alt.makros;
   eiweissUebernehmen(e, D); /* ab 3.53: Eiweiß von Hand */
+  makrosUebernehmen(e, D); /* ab 3.94: Kalorien, Kohlenhydrate, Fett (von der KI geschätzt oder von Hand) */
   const mit = (D.mit || []).filter((m) => m && m.n).slice(0, 6); if (mit.length) e.mit = mit; // ab 3.26: mit wem man gegessen hat
   D.laeuft = true; render();
   if (D.bild) {
@@ -185,7 +187,7 @@ function essenDialog(D, zu) {
   feld.value = D.notiz || "";
   return [h("h2", null, D.id ? "Mahlzeit bearbeiten" : "Mahlzeit eintragen"),
     D.bild ? h("div", { class: "stapel eng" }, h("img", { class: "post-bild", src: D.bild, alt: "Foto der Mahlzeit", "data-k": "essen-vorschau" }),
-      knopf("Foto entfernen", () => { D.bild = null; D.posten = false; render(); }, "essen-foto-weg", "text-knopf rot"))
+      knopf("Foto entfernen", () => { D.bild = null; D.posten = false; render(); }, "essen-foto-weg", "text-knopf rot"), essenKiTeil(D)) /* ab 3.94 KI schätzt Nährwerte */
       : essenFotoWahl(D, [ic("kamera"), D.bildLaedt ? "Foto wird vorbereitet …" : "Foto hinzufügen"], "essen-dlg-foto").map((x) => (x.tagName === "BUTTON" ? (x.classList.add("zweit", "breit"), x) : x)),
     h("div", { class: "segment umbruch-segment", role: "group", "aria-label": "Mahlzeit" }, ESSEN_ARTEN.map(([w, t]) => h("button", { type: "button", "data-k": "essen-art-" + w, "aria-pressed": D.art2 === w ? "true" : "false", onclick: () => { D.art2 = w; render(); } }, t))),
     h("label", { class: "stapel eng" }, h("span", { class: "klein leise" }, "Wann"), h("input", { type: "datetime-local", class: "suche", "data-k": "essen-zeit", value: zeitWert, max: (() => { const d = new Date(jetzt() + 3600000); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); })(),
