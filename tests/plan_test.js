@@ -46,6 +46,12 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const fh = await p.evaluate(() => ({ n: document.querySelectorAll('.fh-eintrag').length, loes: document.querySelectorAll('.fh-loesung').length }));
     ok(fh.n === 5 && fh.loes === 5, w + ': Fehlerheft zeigt die 5 Stellen mit Lösung (' + JSON.stringify(fh) + ')');
     await layout(p, w + ': Fehlerheft');
+    // 5.91: Eselsbrücke nur mit KI
+    ok(!(await p.$('.fh-esel')), w + ': ohne KI keine Eselsbrücke');
+    await p.evaluate(() => { const S = window.__kt.S; window.__kiAlt = [S.cloud, S.ki.status, S.uid]; S.cloud = S.cloud || {}; S.ki.status = { erlaubt: true, uid: 'esel' }; S.uid = 'esel'; window.__kt.render(); });
+    ok(await p.evaluate(() => document.querySelectorAll('.fh-esel').length) === 5, w + ': mit KI an jeder Stelle „Eselsbrücke“');
+    await layout(p, w + ': Fehlerheft mit Eselsbrücken');
+    await p.evaluate(() => { const S = window.__kt.S; [S.cloud, S.ki.status, S.uid] = window.__kiAlt; window.__kt.render(); });
     await p.click(k('fehlerheft-ueben')); await p.waitForSelector('.spiel.lektion');
     ok(await p.evaluate(() => window.__kt.S.lektion.queue.length === 5), w + ': „Jetzt üben“ aus dem Fehlerheft');
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); });

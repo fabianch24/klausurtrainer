@@ -197,8 +197,16 @@ function fehlerLoesung(id) {
   if (typ === "r") return { frage: d.frage, loesung: d.schritte.join(" → "), mehr: d.erklaerung || "" };
   return { frage: d.frage, loesung: d.richtig.map((j) => d.antworten[j]).join(" / "), mehr: d.erklaerung || "" };
 }
+// Eselsbrücke (ab 5.91): öffnet den KI-Chat mit der Stelle aus dem Fehlerheft
+function eselsbruecke(p, E, f) {
+  const ohne = (t) => String(t || "").replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim();
+  geh("ki");
+  kiSenden("Gib mir eine kurze, einprägsame Eselsbrücke (höchstens zwei Sätze), damit ich mir das für die Klausur " + p.kurz +
+    " merke (Vorlesung " + E.nr + ": " + ohne(E.titel) + "). Frage: " + ohne(f.frage) + " Lösung: " + ohne(f.loesung));
+}
 function viewFehlerheft(p) {
   const b = baustellen(p).sort((x, y) => x.E.nr - y.E.nr || String(x.E.mid).localeCompare(String(y.E.mid))), n = b.reduce((a, x) => a + x.n, 0);
+  const ki = kiSichtbar(); // ab 5.91: Eselsbrücke von der KI zu jeder Stelle
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel", style: "gap:6px" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Fehlerheft"),
       h("p", { class: "klein leise", style: "margin:0" }, n ? mehrzahl(n, "Stelle", "Stellen") + ", die zuletzt nicht saßen, mit Lösung. Zum Durchlesen vor dem Üben oder kurz vor der Klausur." : "Gerade nichts: Alles, was du zuletzt beantwortet hast, saß.")),
@@ -209,7 +217,8 @@ function viewFehlerheft(p) {
       h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Vorlesung " + x.E.nr + ": " + x.E.titel), h("span", { class: "marker leer" }, x.n)),
       x.ids.map((id) => { const f = fehlerLoesung(id), typ = S.items[id].typ; return h("div", { class: "fh-eintrag" },
         h("span", { class: "mini such-art" }, SUCH_ART[typ]), h("p", { class: "klein fett" }, inline(f.frage)),
-        h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null); }))),
+        h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null,
+        ki ? h("button", { class: "text-knopf klein fh-esel kein-druck", "data-k": "fh-esel-" + id, onclick: () => eselsbruecke(p, x.E, f) }, ic("lampe"), "Eselsbrücke") : null); }))),
     fuss()];
 }
 
