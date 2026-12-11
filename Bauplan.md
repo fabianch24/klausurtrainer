@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.97 Wissenslandkarte (11.12.2026):** Auf der Prüfungsseite unter den Baustellen: eine Säule je Vorlesung mit dem sicheren Anteil (rot unter 40 %, gelb bis 75 %, grün), bei mehreren Teilen nach Teil gruppiert (Sb1, Sb2), dazu die schwächste Vorlesung. Antippen öffnet den Überblick (`wissenKarte` in `74-plan.js`). Erst sichtbar, wenn schon etwas sitzt. Die Test-Aktion zeigt eine gewählte Zeitvorgabe. Test in `plan_test.js`.
+
 - **5.96 Frage des Tages (11.12.2026):** Karte auf der Startseite mit einer Aussage zum Antippen (wahr/falsch), jeden Tag aus einer anderen Prüfung reihum, auf allen Geräten dieselbe (`tagesfrageId`, `tagesfrageKarte` in `77-extras.js`, Antwort in `kt-tagesfrage`). Richtig gibt 5 XP, danach Urteil und Erklärung; Lernstand unverändert wie bei den Spielen. Test: `tests/tagesfrage_test.js`.
 
 - **5.95 Gemischter Test mit Zeit (11.12.2026):** Für Prüfungen ohne bekanntes Klausurformat (ohne `klausur` in den Daten) lässt sich auf der Teststartseite „Ohne Zeit“, „20 Minuten“ oder „30 Minuten“ wählen (`TEST_ZEITEN`, `testZeitWahl`, gemerkt je Prüfung in `kt-testzeit`). Der Text nennt das bekannte Format aus `p.format`. Entscheidung: keine erfundene Probeklausur für FD1/FW1, solange Aufgabenzahl und Zeit nicht feststehen. Test in `abstand_test.js`.

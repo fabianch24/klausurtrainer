@@ -101,6 +101,16 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.evaluate(() => window.__kt.geh('suche'));
     await p.fill(k('such-feld'), 'xqzvj'); await p.waitForTimeout(400);
     ok(/Nichts gefunden/.test(await p.textContent('#app')), w + ': ohne Treffer ein Hinweis');
+    // 5.97: Wissenslandkarte
+    await p.evaluate((pid) => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), es = S.einheiten[pr.module[0]];
+      es[0].karten.slice(0, 8).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; }); es[1].karten.slice(0, 2).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; });
+      window.__kt.geh('pruefung', { pid }); }, pid);
+    await p.waitForSelector(k('wissen'));
+    const wk = await p.evaluate(() => ({ n: document.querySelectorAll('.wk-saeule').length, voll: [...document.querySelectorAll('.wk-balken i')].filter((i) => parseInt(i.style.height) > 4).length, txt: document.querySelector('[data-k="wissen"]').textContent }));
+    ok(wk.n >= 2 && wk.voll >= 2 && /Am wenigsten sicher: Vorlesung/.test(wk.txt), w + ': Wissenslandkarte mit Säulen je Vorlesung (' + JSON.stringify({ n: wk.n, voll: wk.voll }) + ')');
+    await layout(p, w + ': Prüfungsseite mit Wissenslandkarte');
+    await p.click('.wk-saeule'); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'recap');
+    ok(true, w + ': Säule öffnet den Überblick');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

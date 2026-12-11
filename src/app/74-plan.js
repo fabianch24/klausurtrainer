@@ -297,3 +297,25 @@ function heuteDranKarte() {
     }));
 }
 if (window.__kt_test) window.__ktFhText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); return fehlerheftSprechtext(p, baustellen(p)); }; // nur für Tests
+
+/* Wissenslandkarte (ab 5.97): wie sicher du jede Vorlesung kannst, als Säulen nebeneinander. Rot unter 40 %, gelb bis 75 %, grün darüber.
+   Antippen öffnet den Überblick der Vorlesung. Erst sichtbar, wenn schon etwas sitzt. */
+function wissenKarte(p) {
+  const es = einheitenVon(p); if (es.length < 2) return null;
+  const werte = es.map((E) => ({ E, st: standEinheit(E) })).filter((x) => x.st.n);
+  if (!werte.some((x) => x.st.ok)) return null;
+  const mids = [...new Set(werte.map((x) => x.E.mid))], mehrTeile = mids.length > 1;
+  const code = (mid) => { const m = S.module[mid]; return (m && (m.code || m.kurz)) || ""; };
+  const stufe = (a) => (a < 0.4 ? "rot" : a < 0.75 ? "gelb" : "gruen");
+  const schwach = werte.filter((x) => x.st.anteil < 1).sort((a, b) => a.st.anteil - b.st.anteil)[0];
+  const saeule = ({ E, st }) => h("button", { class: "wk-saeule " + stufe(st.anteil), role: "listitem", "data-k": "wk-" + E.mid + "-" + E.nr,
+    title: "Vorlesung " + E.nr + ": " + E.titel + " · " + proz(st.ok, st.n) + " % sicher", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + "Vorlesung " + E.nr + ", " + proz(st.ok, st.n) + " Prozent sicher",
+    onclick: () => E.v && E.v.recap ? geh("recap", { pid: p.id, mid: E.mid, nr: E.nr }) : null },
+    h("span", { class: "wk-balken" }, h("i", { style: "height:" + Math.max(4, Math.round(st.anteil * 100)) + "%" })), h("span", { class: "mini wk-name" }, String(E.nr)));
+  return h("section", { class: "blatt stapel wissen-karte " + fachKlasse(p), "data-k": "wissen" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Wissenslandkarte"), h("span", { class: "klein leise" }, "sicher je Vorlesung")),
+    h("div", { class: "wk-saeulen" }, mids.map((mid) => { const w = werte.filter((x) => x.E.mid === mid);
+      return h("div", { class: "wk-gruppe", style: "flex-grow:" + w.length, role: "list", "aria-label": mehrTeile ? code(mid) : "Vorlesungen" },
+        mehrTeile ? h("span", { class: "mini leise wk-teil" }, code(mid)) : null, h("div", { class: "wk-reihe" }, w.map(saeule))); })),
+    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten sicher: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + proz(schwach.st.ok, schwach.st.n) + " %).") : null);
+}

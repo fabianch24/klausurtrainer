@@ -245,9 +245,9 @@ function viewPruefung(p) {
   const aktion = (icon, titel, sub, onclick, k, mehr) => h("button", { class: "aktion " + ((mehr && mehr.cls) || ""), "data-k": k, onclick, disabled: mehr && mehr.aus }, ic(icon), h("strong", null, titel), h("span", { class: "mini leise" }, sub));
   out.push(h("section", { class: "aktionen " + fachKlasse(p) },
     aktion("wdh", "Wiederholen", st.faellig ? st.faellig + " fällig" : "nichts fällig", () => starteWiederholen(p), "wdh", { cls: st.faellig ? "dringend" : "", aus: !st.faellig }),
-    aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben", () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
+    aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben" + (testZeitWahl(p) ? " · " + testZeitWahl(p) + " Min." : ""), () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
-  out.push(planKarte(p), baustellenKarte(p)); // ab 5.74
+  out.push(planKarte(p), baustellenKarte(p), wissenKarte(p)); // ab 5.74, Wissenslandkarte ab 5.97
   // ab 5.83: Lernzettel und die Spiele als zweite Reihe Aktionen (vorher Knöpfe, die am Handy umbrachen)
   const rb = blitzRekorde()[p.id], rs = sprintRekorde()[p.id];
   out.push(h("section", { class: "aktionen zweite " + fachKlasse(p) },

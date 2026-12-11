@@ -1176,3 +1176,15 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .tf-urteil .ic { width: 16px; height: 16px; }
 .tagesfrage.ok .tf-urteil { color: var(--gruen-tief); }
 .tagesfrage.falsch .tf-urteil { color: var(--rot); }
+
+/* 5.97: Wissenslandkarte */
+.wk-saeulen { display: flex; gap: 12px; }
+.wk-gruppe { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.wk-teil { font-weight: 700; }
+.wk-reihe { display: flex; align-items: flex-end; gap: 3px; }
+.wk-saeule { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.wk-balken { display: flex; align-items: flex-end; width: 100%; height: 72px; border-radius: 5px; background: var(--linie); overflow: hidden; }
+.wk-balken i { display: block; width: 100%; border-radius: 5px 5px 0 0; background: var(--gruen); }
+.wk-saeule.gelb .wk-balken i { background: var(--gelb); }
+.wk-saeule.rot .wk-balken i { background: var(--rot); }
+.wk-name { color: var(--tinte-2); font-size: .68rem; font-variant-numeric: tabular-nums; }
