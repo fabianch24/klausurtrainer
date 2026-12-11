@@ -979,13 +979,42 @@ function bibliothek() {
     { id: "arme", name: "Arme und Schultern", text: "Als Zusatztag", uebungen: [v("seitheben", 3), v("reverse-fly", 3), v("kh-curls", 3), v("stirndruecken", 3), v("hammercurls", 2), v("trizeps-kabel", 2)] },
   ];
 }
-function bibliothekNehmen(b) {
+// Bekannte Programme (ab 3.95, aus der Ideenliste, Vorbild: Hevy und Boostcamp bieten fertige Programme): ein Antippen legt alle Tage eines
+// Programms als eigene Vorlagen an. Feste Wiederholungen (ziel = bis) steigern über die bestehende Empfehlung: alle Sätze geschafft → mehr Gewicht.
+// GZCLP nach Cody Lefever: T1 schwer 5×3, T2 3×10, T3 leicht 3×15. Push/Pull/Beine im Bereich der Standardregel. 5/3/1 bewusst nicht, es rechnet mit Prozenten vom Trainingsmaximum.
+function programme() {
+  const v = (u, saetze, ziel, bis) => ({ u, saetze, ziel, bis });
+  return [
+    { id: "ppl", name: "Push / Pull / Beine", text: "3 oder 6 Tage pro Woche, jeder Muskel ein- oder zweimal", tage: [
+      { name: "Push", uebungen: [v("bankdruecken", 3), v("kh-schraeg", 3), v("kh-schulter", 3), v("seitheben", 3), v("trizeps-kabel", 3)] },
+      { name: "Pull", uebungen: [v("latziehen", 3), v("lh-rudern", 3), v("kabelrudern", 3), v("reverse-fly", 3), v("kh-curls", 3)] },
+      { name: "Beine", uebungen: [v("kniebeugen", 3), v("rdl", 3), v("beinpresse", 3), v("beinbeuger", 3), v("waden", 3)] }] },
+    { id: "gzclp", name: "GZCLP", text: "4 Tage im Wechsel, 3 bis 4 pro Woche: schwer, mittel, leicht in jedem Training", tage: [
+      { name: "GZCLP A1", uebungen: [v("kniebeugen", 5, 3, 3), v("bankdruecken", 3, 10, 10), v("latziehen", 3, 15, 15)] },
+      { name: "GZCLP B1", uebungen: [v("schulterdruecken", 5, 3, 3), v("kreuzheben", 3, 10, 10), v("kh-rudern", 3, 15, 15)] },
+      { name: "GZCLP A2", uebungen: [v("bankdruecken", 5, 3, 3), v("kniebeugen", 3, 10, 10), v("latziehen", 3, 15, 15)] },
+      { name: "GZCLP B2", uebungen: [v("kreuzheben", 5, 3, 3), v("schulterdruecken", 3, 10, 10), v("kh-rudern", 3, 15, 15)] }] },
+  ];
+}
+function programmNehmen(pr) {
+  for (const t of pr.tage) vorlageAnlegen(t);
+  S.bibAuf = false; sichern(); S.hinweis = "„" + pr.name + "“: " + pr.tage.length + " Vorlagen angelegt (" + pr.tage.map((t) => t.name).join(", ") + ")."; render();
+}
+function vorlageAnlegen(b) {
   const id = neueId(); S.db.vorlagen[id] = { id, name: b.name, t: jetzt(), uebungen: b.uebungen.map((x) => ({ u: x.u, saetze: x.saetze, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis })) };
+  return id;
+}
+function bibliothekNehmen(b) {
+  vorlageAnlegen(b);
   S.bibAuf = false; sichern(); S.hinweis = "„" + b.name + "“ ist jetzt bei deinen Vorlagen. Du kannst sie frei ändern."; render();
 }
 function bibliothekTeil() {
   if (!S.bibAuf) return null;
   return h("section", { class: "karte stapel bibliothek", "data-k": "bibliothek" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Fertige Vorlagen"), h("button", { type: "button", class: "text-knopf klein", "data-k": "bib-zu", onclick: () => { S.bibAuf = false; render(); } }, "Schließen")),
+    h("h3", { class: "bib-gruppe" }, "Programme"),
+    programme().map((pr) => h("button", { type: "button", class: "bib-zeile", "data-k": "prog-" + pr.id, onclick: () => programmNehmen(pr) },
+      h("span", { class: "stapel eng dehn" }, h("strong", null, pr.name), h("span", { class: "klein leise" }, pr.text), h("span", { class: "mini leise" }, pr.tage.length + " Vorlagen: " + pr.tage.map((t) => t.name).join(" · "))), ic("plus"))),
+    h("h3", { class: "bib-gruppe" }, "Einzelne Vorlagen"),
     bibliothek().map((b) => h("button", { type: "button", class: "bib-zeile", "data-k": "bib-" + b.id, onclick: () => bibliothekNehmen(b) },
       h("span", { class: "stapel eng dehn" }, h("strong", null, b.name), h("span", { class: "klein leise" }, b.text), h("span", { class: "mini leise" }, b.uebungen.map((x) => uebung(x.u).name).join(" · "))), ic("plus"))));
 }

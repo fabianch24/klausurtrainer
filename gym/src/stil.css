@@ -1233,3 +1233,4 @@ label.knopf { text-align: center; justify-content: center; }
 /* ab 3.94 KI-Nährwerte im Mahlzeit-Blatt */
 .makro-felder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .makro-feld .zahl-eingabe { width: 100%; }
+.bib-gruppe { font-size: 13px; font-weight: 700; color: var(--leise); margin: 8px 0 0; text-transform: none; } /* ab 3.95 */
