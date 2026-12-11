@@ -35,6 +35,13 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.click(k('puffer-7')); await p.waitForSelector(k('puffer-7') + '[aria-pressed="true"]');
     ok(/7 Tage vorher durch/.test(await p.textContent(k('plan'))), w + ': nach Wahl „7 Tage vorher“ rechnet der Plan mit 7 Tagen');
     await p.click(k('puffer-4')); await p.waitForSelector(k('puffer-4') + '[aria-pressed="true"]');
+    // 5.92: Lernplan als Kalenderdatei
+    const ics = await p.evaluate((pid) => window.__ktPlanIcs(window.__kt.S.index.pruefungen.find((x) => x.id === pid)), pid);
+    const zeilen = ics.split('\r\n'), datum = await p.evaluate((pid) => window.__kt.S.index.pruefungen.find((x) => x.id === pid).datum.replace(/-/g, ''), pid);
+    ok(/^BEGIN:VCALENDAR/.test(ics) && (ics.match(/BEGIN:VEVENT/g) || []).length === 3 && ics.includes('DTSTART;VALUE=DATE:' + datum) && /RRULE:FREQ=DAILY;COUNT=\d+/.test(ics) && /RRULE:FREQ=DAILY;COUNT=4\r\n/.test(ics),
+      w + ': Kalenderdatei mit Klausur, täglicher Lernzeit und 4 Endspurt-Tagen');
+    ok(zeilen.every((z) => new TextEncoder().encode(z).length <= 75), w + ': Kalenderzeilen höchstens 75 Byte (gefaltet)');
+    ok(!!(await p.$(k('plan-kalender'))), w + ': Knopf „In den Kalender“');
     ok(!!(await p.$(k('baustellen'))) && /Fehlerheft · 5/.test(await p.textContent(k('baustellen'))), w + ': Baustellen mit 5 Aufgaben');
     await layout(p, w + ': Prüfungsseite mit Plan und Baustellen');
     await p.click(k('baustellen-los')); await p.waitForSelector('.spiel.lektion');

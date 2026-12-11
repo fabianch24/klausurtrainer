@@ -61,8 +61,44 @@ function planKarte(p) {
       h("span", { class: "mini leise" }, "Durch sein"),
       PUFFER_WAHL.map((n) => h("button", { class: "chip", "data-k": "puffer-" + n, "aria-pressed": n === planPuffer() ? "true" : "false",
         onclick: () => { ls.set("kt-puffer", n); render(); } }, n + " Tage vorher"))) : null,
-    h("p", { class: "mini leiser" }, "Neue Vorlesungen kommen bis zum Semesterende dazu, dann steigt das Pensum etwas."));
+    h("div", { class: "zeile kplan-fuss", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" },
+      h("p", { class: "mini leiser", style: "margin:0;flex:1;min-width:180px" }, "Neue Vorlesungen kommen bis zum Semesterende dazu, dann steigt das Pensum etwas."),
+      h("button", { class: "text-knopf klein kplan-kal", "data-k": "plan-kalender", onclick: () => planKalender(p) }, ic("kalender"), "In den Kalender")));
 }
+
+/* Lernplan als Kalenderdatei (ab 5.92): Klausurtermin, tägliche Lernzeit bis zum Puffer und die Endspurt-Tage als .ics.
+   Das iPhone (und jeder andere Kalender) übernimmt die Termine mit Erinnerung. Uhrzeit 18:00, im Kalender verschiebbar.
+   Ohne Server und ohne Google-Skript: die Datei entsteht hier im Browser. */
+const KAL_UHR = "180000", KAL_ENDE = "183000";
+function kalTag(key, plus) { const d = new Date(key + "T12:00:00"); d.setDate(d.getDate() + plus); return d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()); }
+function kalText(t) { return String(t || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/([,;])/g, "\\$1"); }
+// Zeilen über 75 Byte werden gefaltet (RFC 5545); 60 Zeichen lassen Platz für Umlaute
+function kalFalte(z) { let out = z.slice(0, 60); for (let i = 60; i < z.length; i += 59) out += "\r\n " + z.slice(i, i + 59); return out; }
+function planIcs(p) {
+  const k = klausurPlan(p); if (!k) return null;
+  const heute = heuteKey(), puffer = planPuffer(), stamp = new Date(jetzt()).toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const ev = [], uid = (art) => "kt-" + p.id + "-" + art + "@klausurtrainer";
+  const termin = (art, start, ende, titel, text, mehr = [], alarm = "-PT10M") => ev.push(["BEGIN:VEVENT", "UID:" + uid(art), "DTSTAMP:" + stamp, ...start, ...ende,
+    "SUMMARY:" + kalText(titel), "DESCRIPTION:" + kalText(text), ...mehr, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + kalText(titel), "TRIGGER:" + alarm, "END:VALARM", "END:VEVENT"]);
+  termin("klausur", ["DTSTART;VALUE=DATE:" + kalTag(p.datum, 0)], ["DTEND;VALUE=DATE:" + kalTag(p.datum, 1)], "Klausur: " + p.titel,
+    [p.termin, p.format].filter(Boolean).join("\n"), [], "-PT15H");
+  const lernBis = k.tage - puffer; // Tage ab heute, an denen neuer Stoff dran ist
+  if (k.phase === "lernen" && lernBis > 0)
+    termin("lernen", ["DTSTART:" + kalTag(heute, 0) + "T" + KAL_UHR], ["DTEND:" + kalTag(heute, 0) + "T" + KAL_ENDE], "Lernen: " + p.kurz + " (" + mehrzahl(k.proTag, "Lektion", "Lektionen") + ")",
+      "Pensum laut Klausurplan im Klausurtrainer. Fällige Wiederholungen nicht vergessen.", ["RRULE:FREQ=DAILY;COUNT=" + lernBis]);
+  const endspurtAb = Math.max(0, k.tage - puffer), endTage = k.tage - endspurtAb;
+  if (endTage > 0)
+    termin("endspurt", ["DTSTART:" + kalTag(heute, endspurtAb) + "T" + KAL_UHR], ["DTEND:" + kalTag(heute, endspurtAb) + "T" + KAL_ENDE], "Endspurt: " + p.kurz + " wiederholen",
+      "Nur noch wiederholen und eine Probeklausur schreiben.", ["RRULE:FREQ=DAILY;COUNT=" + endTage]);
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Klausurtrainer//Lernplan//DE", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", ...ev.flat(), "END:VCALENDAR"].map(kalFalte).join("\r\n") + "\r\n";
+}
+function planKalender(p) {
+  const text = planIcs(p); if (!text) return;
+  const a = h("a", { href: URL.createObjectURL(new Blob([text], { type: "text/calendar" })), download: "Lernplan " + p.kurz + ".ics", hidden: true });
+  document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  toast("Kalenderdatei gespeichert. Öffnen, um die Termine zu übernehmen.");
+}
+if (window.__kt_test) window.__ktPlanIcs = planIcs; // nur für Tests (tests/plan_test.js)
 
 /* Baustellen */
 function baustellen(p) {

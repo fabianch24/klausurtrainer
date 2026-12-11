@@ -1163,3 +1163,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 /* 5.91: Eselsbrücke im Fehlerheft */
 .fh-esel { align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; }
 .fh-esel .ic { width: 15px; height: 15px; }
+
+/* 5.92: Lernplan in den Kalender */
+.kplan-kal { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.kplan-kal .ic { width: 15px; height: 15px; }

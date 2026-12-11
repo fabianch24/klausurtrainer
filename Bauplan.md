@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.92 Lernplan in den Kalender (11.12.2026):** Knopf „In den Kalender“ unten im Klausurplan lädt eine .ics-Datei: Klausurtermin (ganztägig, Erinnerung am Vortag 9 Uhr), tägliche Lernzeit 18:00–18:30 bis zum Puffer mit dem Pensum im Titel, danach die Endspurt-Tage (`planIcs`, `planKalender` in `74-plan.js`). Entsteht im Browser, ohne Server oder Google-Skript; Zeilen nach RFC 5545 gefaltet. Gleiche UID je Prüfung, damit ein erneuter Import die Termine ersetzt statt verdoppelt (sofern der Kalender das unterstützt). Test in `plan_test.js`.
+
 - **5.91 Eselsbrücke im Fehlerheft (11.12.2026):** Wenn der KI-Chat für das Konto freigeschaltet ist, hat jede Stelle im Fehlerheft den Knopf „Eselsbrücke“. Er öffnet den Chat und fragt nach einer kurzen Merkhilfe mit Prüfung, Vorlesung, Frage und Lösung (`eselsbruecke` in `74-plan.js`). Nicht im Druck. Test in `plan_test.js`.
 
 - **5.90 Karten andersherum (11.12.2026):** Bei Wiederholungen zeigt etwa jede dritte geeignete Karte zuerst die Erklärung („Andersherum: Welcher Begriff ist gemeint?“), Aufdecken zeigt den Begriff und darunter die ursprüngliche Frage. Geeignet: kurze Begriffe oder Begriffsfragen mit genau einem fett gedruckten Begriff („Was ist **Phonotaktik**?“), Erklärung verrät den Begriff nicht, keine Listen, nie bei neuen Karten (`karteRueckwaerts` in `77-extras.js`, etwa 250 von 760 Karten). Bewertung zählt wie sonst. Schalter „Karten auch andersherum“ im Profil (`S.opt.rueck`). In Tests nur mit `window.__ktRueck`. Test: `tests/rueck_test.js`.
