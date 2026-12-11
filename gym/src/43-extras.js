@@ -871,7 +871,7 @@ function kiTextTeil() {
 // Kraftbuch („Übung“, „Satz“). Übungen werden über die Suche zugeordnet (auch englische Namen), unbekannte als eigene Übung angelegt.
 // Trainings bekommen eine feste id aus Start und Name: zweimal importieren legt nichts doppelt an; ein Training mit gleichem Start bleibt.
 function csvLesen(text) {
-  text = String(text || "").replace(/^﻿/, ""); const erste = text.split(/\r?\n/)[0] || "", trenn = (erste.match(/;/g) || []).length > (erste.match(/,/g) || []).length ? ";" : ",";
+  text = String(text || "").replace(/^﻿/, ""); const erste = text.split(/\r?\n/)[0] || "", nT = (erste.match(/\t/g) || []).length, nS = (erste.match(/;/g) || []).length, nK = (erste.match(/,/g) || []).length, trenn = nT > nS && nT > nK ? "\t" : nS > nK ? ";" : ","; /* ab 3.90 auch Tabulator */
   const zeilen = []; let z = [], f = "", q = false;
   for (let i = 0; i < text.length; i++) { const c = text[i];
     if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
@@ -893,13 +893,18 @@ function importUebung(name, cache) {
   return (cache[name] = id);
 }
 function importLesen(text) {
-  const rows = csvLesen(text); if (!rows.length) return null; const h0 = Object.keys(rows[0]);
-  const art = h0.includes("exercise_title") ? "hevy" : h0.includes("Exercise Name") ? "strong" : h0.includes("Übung") && h0.includes("Satz") ? "kraftbuch" : null; if (!art) return null;
+  const rows = csvLesen(text); if (!rows.length) return textLesen(text); const h0 = Object.keys(rows[0]);
+  const sp = (re) => h0.find((k) => re.test(k)); /* ab 3.90 (Fabian: Strong exportiert als Textdatei): Spalten tolerant finden, alte und neue Strong-Fassung, Deutsch und Englisch */
+  const SP = { datum: sp(/^(date|datum)\b/i), name: sp(/workout.?name|^training$/i), ue: sp(/exercise.?name|name der übung|^übung$/i), reihe: sp(/set.?order|satz.?(reihenfolge|nr)|^satz$/i), kg: sp(/^(weight|gewicht)/i), wdh: sp(/^(reps|wiederh)/i), rpe: sp(/^rpe$/i), dauer: sp(/^(duration|dauer)/i), sek: sp(/^(seconds|sekunden)$/i) };
+  const art = h0.includes("exercise_title") ? "hevy" : h0.includes("Übung") && h0.includes("Satz") && h0.includes("Gewicht (kg)") ? "kraftbuch" : SP.ue && SP.datum && SP.wdh ? "strong" : null; if (!art) return textLesen(text);
+  const lb = SP.kg && /lb/i.test(SP.kg);
   const num = (x) => { const n = zahl(String(x || "").replace(/[^\d,.-]/g, "")); return Number.isFinite(n) ? n : null; }, trs = {}, cache = {};
   for (const r of rows) {
     let start, name, dauer = null, ue, typ = "n", kg, wdh, rir = null;
-    if (art === "strong") { start = importDatum(r["Date"]); name = r["Workout Name"]; ue = r["Exercise Name"]; const d = String(r["Duration"] || ""); const hh = +(d.match(/(\d+)h/) || [0, 0])[1], mm = +(d.match(/(\d+)m/) || [0, 0])[1]; dauer = (hh * 60 + mm) || null;
-      const so = String(r["Set Order"] || ""); typ = /^w/i.test(so) ? "w" : /^d/i.test(so) ? "d" : /^f/i.test(so) ? "f" : "n"; kg = num(r["Weight"]); wdh = num(r["Reps"]); const rpe = num(r["RPE"]); if (rpe) rir = Math.max(0, Math.round(10 - rpe)); }
+    if (art === "strong") { start = importDatum(r[SP.datum]); name = SP.name ? r[SP.name] : ""; ue = r[SP.ue]; const d = String(SP.dauer ? r[SP.dauer] : "");
+      if (/^\d+$/.test(d.trim())) dauer = /sec|sek/i.test(SP.dauer) ? Math.round(+d / 60) : +d; else { const hh = +(d.match(/(\d+)\s*h/) || [0, 0])[1], mm = +(d.match(/(\d+)\s*m/) || [0, 0])[1]; dauer = (hh * 60 + mm) || null; }
+      const so = String(SP.reihe ? r[SP.reihe] : ""); typ = /^w/i.test(so) ? "w" : /^d/i.test(so) ? "d" : /^f/i.test(so) ? "f" : "n"; if (/^rest/i.test(so)) continue;
+      kg = num(r[SP.kg]); if (kg != null && lb) kg = Math.round(kg * 0.4536 * 4) / 4; wdh = num(r[SP.wdh]); if (!(wdh > 0) && SP.sek && num(r[SP.sek])) wdh = num(r[SP.sek]); const rpe = SP.rpe ? num(r[SP.rpe]) : null; if (rpe) rir = Math.max(0, Math.round(10 - rpe)); }
     else if (art === "hevy") { start = importDatum(r["start_time"]); name = r["title"]; ue = r["exercise_title"]; const e = importDatum(r["end_time"]); dauer = e && start && e > start ? Math.round((e - start) / 60000) : null;
       typ = { warmup: "w", dropset: "d", failure: "f" }[String(r["set_type"]).toLowerCase()] || "n"; kg = num(r["weight_kg"]); wdh = num(r["reps"]); if (wdh == null && num(r["duration_seconds"])) wdh = num(r["duration_seconds"]); const rpe = num(r["rpe"]); if (rpe) rir = Math.max(0, Math.round(10 - rpe)); }
     else { start = importDatum(r["Datum"] + " " + (r["Uhrzeit"] || "12:00")); name = r["Training"]; ue = r["Übung"]; dauer = num(r["Dauer (min)"]);
@@ -912,17 +917,51 @@ function importLesen(text) {
   return { art, trainings: Object.values(trs) };
 }
 function importieren(datei) {
-  if (!datei) return; datei.text().then((text) => { const r = importLesen(text);
-    if (!r || !r.trainings.length) { S.hinweis = "Diese Datei kann das Kraftbuch nicht lesen. Exportiere sie in Strong oder Hevy als CSV."; return render(); }
+  if (!datei) return; datei.text().then((text) => importText(text)).catch(() => { S.hinweis = "Diese Datei kann das Kraftbuch nicht lesen."; render(); });
+}
+function importText(text) {
+  { const r = importLesen(text);
+    if (!r || !r.trainings.length) { S.hinweis = "Darin hat das Kraftbuch keine Trainings gefunden. Nimm die Exportdatei aus Strong oder Hevy oder kopierten Trainingstext."; return render(); }
     const starts = new Set(trainingsNeu().map((tr) => Math.round(tr.start / 60000))); let neu = 0;
     for (const tr of r.trainings) { if (S.db.trainings[tr.id] || starts.has(Math.round(tr.start / 60000))) continue; S.db.trainings[tr.id] = tr; S.offen.add("t-" + monatVon(tr.start)); neu++; }
-    sichern(); S.hinweis = neu + (neu === 1 ? " Training" : " Trainings") + " aus " + ({ strong: "Strong", hevy: "Hevy", kraftbuch: "der Tabelle" }[r.art]) + " übernommen" + (r.trainings.length > neu ? ", " + (r.trainings.length - neu) + " waren schon da" : "") + "."; render();
-  }).catch(() => { S.hinweis = "Diese Datei kann das Kraftbuch nicht lesen."; render(); });
+    sichern(); S.hinweis = neu + (neu === 1 ? " Training" : " Trainings") + " aus " + ({ strong: "Strong", hevy: "Hevy", kraftbuch: "der Tabelle", text: "dem Text" }[r.art]) + " übernommen" + (r.trainings.length > neu ? ", " + (r.trainings.length - neu) + " waren schon da" : "") + "."; S.importAuf = false; render();
+  }
+}
+// ab 3.90: Trainings als Text, so wie Strong sie beim Teilen schreibt („Satz 1: 80 kg × 8“ oder „Set 1: 80 kg × 8“), auch eingefügt.
+// Aufbau: Name, Datumszeile, dann je Übung eine Zeile mit dem Namen und darunter die Sätze; Leerzeilen trennen. Mehrere Trainings hintereinander gehen auch.
+function textDatum(z) {
+  const M = { jan: 0, feb: 1, mär: 2, mar: 2, apr: 3, mai: 4, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, okt: 9, oct: 9, nov: 10, dez: 11, dec: 11 };
+  let m = z.match(/(\d{1,2})\.\s*([A-Za-zÄäÖöÜü]{3})[a-zäöü]*\.?\s+(\d{4})(?:\D+(\d{1,2}):(\d\d))?/); if (m && M[m[2].toLowerCase()] != null) return new Date(+m[3], M[m[2].toLowerCase()], +m[1], +(m[4] || 12), +(m[5] || 0)).getTime();
+  m = z.match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})(?:\D+(\d{1,2}):(\d\d)\s*(AM|PM)?)?/i); if (m && M[m[1].toLowerCase()] != null) { let hh = +(m[4] || 12); if (m[6] && /pm/i.test(m[6]) && hh < 12) hh += 12; if (m[6] && /am/i.test(m[6]) && hh === 12) hh = 0; return new Date(+m[3], M[m[1].toLowerCase()], +m[2], hh, +(m[5] || 0)).getTime(); }
+  m = z.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\D+(\d{1,2}):(\d\d))?/); if (m) return new Date(+m[3], +m[2] - 1, +m[1], +(m[4] || 12), +(m[5] || 0)).getTime();
+  m = z.match(/(\d{4})-(\d\d)-(\d\d)/); if (m) return new Date(+m[1], +m[2] - 1, +m[3], 12).getTime();
+  return null;
+}
+function textLesen(text) {
+  const zeilen = String(text || "").replace(/\r/g, "").split("\n").map((z) => z.trim()), trs = [], cache = {};
+  const satzRe = /^(?:(?:satz|set|w|d|f)\s*\d*\s*[:.)-]?\s*)?([+]?\d+(?:[.,]\d+)?)\s*(kg|lbs?)?\s*[×x*]\s*(\d+)(?:\s*(?:@|rpe)\s*(\d+(?:[.,]\d)?))?/i, nurWdh = /^(?:(?:satz|set)\s*\d+\s*[:.]?\s*)?(\d+)\s*(?:wdh|wiederholungen|reps)\b/i;
+  let tr = null, x = null, name = "", vorher = "";
+  for (const z of zeilen) {
+    if (!z) { x = null; continue; }
+    const d = textDatum(z);
+    if (d && !satzRe.test(z)) { tr = { id: "imp-" + d.toString(36) + "-" + suchForm(vorher || "t").replace(/[^a-z0-9]/g, "").slice(0, 12), t: jetzt(), start: d, ende: d + 3600e3, name: (vorher || "Training").slice(0, 60), uebungen: [], importiert: "text" }; trs.push(tr); x = null; vorher = ""; continue; }
+    const s1 = z.match(satzRe), s2 = s1 ? null : z.match(nurWdh);
+    if ((s1 || s2) && tr && x) { const typ = /^w/i.test(z) || /aufwärm|warm/i.test(z) ? "w" : /^d\b|drop/i.test(z) ? "d" : /^f\b|versagen|failure/i.test(z) ? "f" : "n";
+      let kg = s1 ? zahl(s1[1].replace("+", "")) : 0; if (s1 && /lb/i.test(s1[2] || "")) kg = Math.round(kg * 0.4536 * 4) / 4; const rpe = s1 && s1[4] ? zahl(s1[4]) : null;
+      x.saetze.push({ kg: kg || 0, wdh: +(s1 ? s1[3] : s2[1]), art: typ, ok: true, ...(rpe ? { rir: Math.max(0, Math.round(10 - rpe)) } : {}) }); continue; }
+    if (tr && !(s1 || s2) && !/^(https?:|@|#)/.test(z) && z.length < 80) { const uid = importUebung(z.replace(/^\d+\s*[×x]\s*/, ""), cache); x = { u: uid, saetze: [] }; tr.uebungen.push(x); vorher = z; continue; }
+    vorher = z;
+  }
+  const gut = trs.map((t) => ({ ...t, uebungen: t.uebungen.filter((y) => y.saetze.length) })).filter((t) => t.uebungen.length);
+  return gut.length ? { art: "text", trainings: gut } : null;
 }
 function importTeil() {
   return h("section", { class: "karte stapel", "data-k": "import-csv" }, h("h2", null, "Aus Strong oder Hevy übernehmen"),
-    h("p", { class: "klein leise" }, "In Strong: Einstellungen › Daten exportieren. In Hevy: Profil › Einstellungen › Daten exportieren. Die CSV-Datei hier laden, Übungen werden zugeordnet. Gewichte werden als kg gelesen."),
-    h("div", { class: "zeile" }, h("label", { class: "knopf klein zweit", "data-k": "import-csv-knopf" }, "CSV-Datei laden", h("input", { type: "file", accept: ".csv,text/csv", hidden: true, "data-k": "import-csv-datei", onchange: (e) => importieren(e.target.files[0]) }))));
+    h("p", { class: "klein leise" }, "In Strong: Einstellungen › Daten exportieren, in Hevy: Profil › Einstellungen › Daten exportieren. Die Datei hier laden, egal ob .csv oder .txt. Oder ein geteiltes Training als Text einfügen. Übungen werden zugeordnet, Pfund in kg umgerechnet."),
+    h("div", { class: "zeile umbruch" }, h("label", { class: "knopf klein zweit", "data-k": "import-csv-knopf" }, "Datei laden", h("input", { type: "file", accept: ".csv,.txt,text/csv,text/plain,text/*", hidden: true, "data-k": "import-csv-datei", "aria-label": "Exportdatei wählen", onchange: (e) => importieren(e.target.files[0]) })),
+      h("button", { type: "button", class: "knopf klein zweit", "data-k": "import-text-auf", "aria-expanded": S.importAuf ? "true" : "false", onclick: () => { S.importAuf = !S.importAuf; render(); } }, "Text einfügen")),
+    S.importAuf ? h("div", { class: "stapel eng" }, h("textarea", { class: "suche import-feld", rows: "6", "data-k": "import-text", "aria-label": "Trainingstext", placeholder: "Push\nDonnerstag, 3. Dezember 2026 um 18:02\n\nBankdrücken (Langhantel)\nSatz 1: 80 kg × 8\nSatz 2: 80 kg × 8", oninput: (e) => { S.importTextWert = e.target.value; }, value: S.importTextWert || "" }),
+      knopf("Übernehmen", () => importText(S.importTextWert || ""), "import-text-los", "haupt klein")) : null);
 }
 
 // Fertige Vorlagen (ab 3.75, Vorbild: Hevy hat 26 fertige Programme, Strong Beispiel-Routinen). Neben „Neue Vorlage“ klappt „Fertige“ eine
