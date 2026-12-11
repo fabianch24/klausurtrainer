@@ -456,3 +456,32 @@ function bilderTeil() {
         h("button", { type: "button", class: "bild-weg", "data-k": "bild-weg-" + e.id, "aria-label": "Foto vom " + datumText(e.datum) + " löschen", onclick: () => bildLoeschen(e.id) }, S.bildWegFrage === e.id ? "Weg?" : "×")); })) : null,
     liste.length === 1 ? h("button", { type: "button", class: "text-knopf klein", "data-k": "bild-weg-" + neu.id, onclick: () => bildLoeschen(neu.id) }, S.bildWegFrage === neu.id ? "Wirklich löschen?" : "Foto löschen") : null);
 }
+
+// Muskeln über 12 Wochen (ab 3.52, Ideenliste; Vorbild: Hevy „Muscle distribution“ und Fitbod, hier als Wärmekarte). Zeilen = Muskeln,
+// Spalten = Wochen (Montag bis Sonntag), Farbe wie die Muskelkarte (stufeVon gegen RICHTWERT). Rechts der Schnitt der abgeschlossenen
+// Wochen. Darunter ein Satz, welche Muskeln im Schnitt unter dem Richtwert bleiben. Erst ab Trainings in mindestens drei verschiedenen Wochen.
+function muskelWochen(anzahl) {
+  const d = montag(jetzt()), wochen = [];
+  for (let i = 0; i < anzahl; i++) { const s = new Date(d); s.setHours(0, 0, 0, 0); wochen.unshift({ start: s.getTime(), n: {}, tr: 0 }); d.setDate(d.getDate() - 7); }
+  for (const tr of trainingsNeu()) { if (tr.mobility || tr.start < wochen[0].start) continue; const w = [...wochen].reverse().find((x) => tr.start >= x.start); w.tr++;
+    for (const x of tr.uebungen) { const z = x.saetze.filter(zaehlt).length; if (!z) continue; const m = muskelnVon(x.u);
+      for (const k of m.haupt) w.n[k] = (w.n[k] || 0) + z; for (const k of m.hilf) w.n[k] = (w.n[k] || 0) + z / 2; } }
+  return wochen;
+}
+function muskelVerlaufTeil() {
+  const wochen = muskelWochen(12), aktiv = wochen.filter((w) => w.tr).length; if (aktiv < 3) return null;
+  const fertig = wochen.slice(0, -1), erste = fertig.findIndex((w) => w.tr), basis = erste < 0 ? [] : fertig.slice(erste);
+  const schnitt = (k) => basis.length ? basis.reduce((s, w) => s + (w.n[k] || 0), 0) / basis.length : 0;
+  const anteil = (k) => schnitt(k) / (RICHTWERT[k] || [10, 20])[0];
+  const zuWenig = MUSKELN.filter(([k]) => anteil(k) < 0.5).sort((x, y) => anteil(x[0]) - anteil(y[0])).slice(0, 4).map(([, t]) => t);
+  const raster = h("div", { class: "mv-raster", "data-k": "mv-raster", style: "--n:" + wochen.length, role: "table", "aria-label": "Sätze pro Muskel und Woche, letzte 12 Wochen" },
+    h("span", { class: "mv-kopf" }), wochen.map((w, i) => h("span", { class: "mv-kopf mini leise" }, i % 3 === (wochen.length - 1) % 3 ? new Date(w.start).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) : "")), h("span", { class: "mv-kopf mini leise" }, "Ø"),
+    MUSKELN.map(([k, t]) => [h("span", { class: "mv-name klein" }, t),
+      wochen.map((w, i) => { const z = Math.round((w.n[k] || 0) * 2) / 2; return h("span", { class: "mv-zelle stufe-" + stufeVon(k, z) + (i === wochen.length - 1 ? " jetzt" : ""), title: t + ", Woche ab " + datumText(w.start) + ": " + kgText(z) + " Sätze" }); }),
+      h("span", { class: "mv-schnitt klein zahl", "data-k": "mv-" + k }, kgText(Math.round(schnitt(k) * 2) / 2))]));
+  return h("section", { class: "karte stapel", "data-k": "muskelverlauf" }, h("h2", null, "Muskeln über 12 Wochen"),
+    h("p", { class: "klein leise" }, "Jede Spalte eine Woche, ganz rechts die laufende. Farben wie oben bei der Muskelkarte. Ø = Sätze pro Woche im Schnitt seit deinem ersten Training in diesem Zeitraum, ohne die laufende Woche."),
+    raster,
+    zuWenig.length ? h("p", { class: "klein", "data-k": "mv-zuwenig" }, h("span", { class: "fett" }, "Kommt zu kurz: "), zuWenig.join(", ") + ". Im Schnitt am weitesten unter dem Richtwert.")
+      : h("p", { class: "klein", "data-k": "mv-zuwenig" }, "Alle Muskeln bekommen im Schnitt mindestens die Hälfte des Richtwerts. Gut verteilt."));
+}

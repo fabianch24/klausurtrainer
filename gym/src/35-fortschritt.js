@@ -185,6 +185,7 @@ function viewFortschritt() {
     h("section", { class: "karte stapel" }, h("h2", null, "Arbeitssätze pro Woche"), saeulen(wochenVerlauf(8))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel"), h("p", { class: "klein leise" }, "Letzte 7 Tage. Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben. Die Linie markiert 10 Sätze."),
       muskelKarte(n), muskelBalken(n, quellen), h("button", { type: "button", class: "text-knopf links", "data-k": "fs-volumen", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),
+    muskelVerlaufTeil(), // ab 3.52
     kurven.length ? h("section", { class: "karte stapel" }, h("h2", null, "Kraft"), h("p", { class: "klein leise" }, "Geschätztes Maximum für eine Wiederholung, letzte 90 Tage."),
       kurven.map(([u, v]) => { const a = v[0].e1rm, b = v[v.length - 1].e1rm, d = Math.round((b - a) * 2) / 2;
         return h("button", { type: "button", class: "zeile kraft-zeile", "data-k": "kraft-" + u, onclick: () => zeige("uebung", { id: u }) }, h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, uebung(u).name),

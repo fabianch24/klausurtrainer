@@ -1108,3 +1108,11 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .bild-mini img, .bild-mini .bild-leer { display: block; width: 56px; height: 72px; object-fit: cover; border-radius: 8px; background: rgba(127,127,127,.15); border: 2px solid transparent; }
 .bild-mini.an img, .bild-mini.an .bild-leer { border-color: var(--blau); }
 .bild-weg { position: absolute; top: -4px; right: -4px; min-width: 22px; height: 22px; border-radius: 11px; border: 0; padding: 0 5px; font-size: 13px; line-height: 22px; background: rgba(0,0,0,.65); color: #fff; cursor: pointer; }
+
+/* Muskeln über 12 Wochen (ab 3.52) */
+.mv-raster { display: grid; grid-template-columns: minmax(70px, auto) repeat(var(--n), minmax(0, 1fr)) 34px; gap: 3px; align-items: center; }
+.mv-kopf { text-align: center; white-space: nowrap; overflow: visible; font-size: 10px; height: 14px; }
+.mv-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 4px; }
+.mv-zelle { height: 16px; border-radius: 4px; }
+.mv-zelle.jetzt { opacity: .55; outline: 1.5px dashed currentColor; outline-offset: -1.5px; }
+.mv-schnitt { text-align: right; font-weight: 600; }
