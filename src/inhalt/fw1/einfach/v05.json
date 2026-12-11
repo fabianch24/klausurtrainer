@@ -1,0 +1,150 @@
+{
+ "quelle": "0d178f74c5c66f6f",
+ "art": 1,
+ "erstellt": "2026-12-11",
+ "modell": "groq/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Sprache und Schrift",
+   "kurz": "In der Graphematik geht es um die Regeln, die sich in einer Sprachgemeinschaft für das Schreiben entwickeln. Orthographie ist das von Behörden festgelegte „richtige“ Schreiben. Die Dependenz‑Hypothese sagt, dass die Schrift die Lautsprache abbildet. Autonomie und Interdependenz zeigen, dass Schrift eigene Regeln hat, aber trotzdem von der gesprochenen Sprache beeinflusst wird.",
+   "beispiel": "Ein Kind lernt, das Wort „Haus“ zu schreiben, obwohl es das gesprochene Wort schon kennt.",
+   "begriffe": [
+    {
+     "begriff": "Graphematik",
+     "einfach": "Regeln, die sich spontan in einer Sprachgemeinschaft für das Schreiben herausbilden"
+    },
+    {
+     "begriff": "Orthographie",
+     "einfach": "Amtlich festgelegte Normen für das richtige Schreiben"
+    },
+    {
+     "begriff": "Dependenz",
+     "einfach": "Idee, dass Schrift ein sekundäres System ist, das die Lautsprache abbildet"
+    },
+    {
+     "begriff": "Autonomie",
+     "einfach": "Schrift hat eigene Regeln, die nicht von der Lautsprache abhängen"
+    },
+    {
+     "begriff": "Interdependenz",
+     "einfach": "Wechselseitige Abhängigkeit von Laut‑ und Schriftsprache"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Schriftsysteme",
+   "kurz": "Schriftsysteme können Zeichen für Bedeutungen (logographisch) oder für Laute (phonographisch) benutzen. Bei phonographischen Systemen gibt es Silbenschriften wie das japanische Kana und Alphabetschriften wie das lateinische Alphabet. Flache Alphabetschriften haben einen engen Laut‑Buchstaben‑Zusammenhang, tiefe Systeme nicht. So entstehen Unterschiede zwischen Schreibweise und Aussprache.",
+   "beispiel": "Im Deutschen schreibt man „Boot“ mit <oo>, obwohl das <oo> nicht wie ein einzelner Laut klingt.",
+   "begriffe": [
+    {
+     "begriff": "Logographisch",
+     "einfach": "Zeichen, die für Konzepte stehen, ohne Lautbezug"
+    },
+    {
+     "begriff": "Phonographisch",
+     "einfach": "Zeichen, die einen Bezug zur Lautung haben"
+    },
+    {
+     "begriff": "Silbenschrift",
+     "einfach": "Schriftsystem, bei dem jedes Zeichen eine Silbe repräsentiert"
+    },
+    {
+     "begriff": "Alphabetschrift",
+     "einfach": "Schriftsystem, bei dem einzelne Zeichen einzelne Laute (Buchstaben) darstellen"
+    },
+    {
+     "begriff": "flach",
+     "einfach": "Alphabetische Systeme mit engem Laut‑Buchstaben‑Verhältnis (z. B. Türkisch)"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Graph, Graphem, Allograph",
+   "kurz": "Ein Graph ist das konkrete Zeichen, zum Beispiel der Buchstabe a. Das Graphem ist die kleinste bedeutungsunterscheidende Einheit der Schrift, also <a> oder <sch>. Allographen sind verschiedene Schreibvarianten desselben Graphems, zum Beispiel <ü> und <ue>. Die Beziehung zwischen Phonem und Graphem ist nicht immer eindeutig.",
+   "beispiel": "Die Wörter „kippen“ und „wippen“ unterscheiden sich nur im Graphem <k> vs <w>.",
+   "begriffe": [
+    {
+     "begriff": "Graph",
+     "einfach": "Das konkrete Schriftzeichen, also ein Buchstabe"
+    },
+    {
+     "begriff": "Graphem",
+     "einfach": "Kleinste bedeutungsunterscheidende Einheit der Schrift, dargestellt in spitzen Klammern"
+    },
+    {
+     "begriff": "Allograph",
+     "einfach": "Alternative Schreibweise eines Graphems, die keine Bedeutungsänderung bewirkt"
+    },
+    {
+     "begriff": "Phonem",
+     "einfach": "Kleinste bedeutungsunterscheidende Einheit der Lautsprache, dargestellt in Schrägstrichen"
+    },
+    {
+     "begriff": "Allophon",
+     "einfach": "Alternative Lautausprägung eines Phonems"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Vokallänge in der Schrift",
+   "kurz": "Deutsch hat mehr Vokallaut‑Unterschiede als Vokalbuchstaben, deshalb wird die Länge meist durch den Kontext angezeigt. Schärfung (Kurzvokal) wird durch Doppelkonsonanten wie <ck> markiert, Dehnung (Langvokal) durch Vokalverdopplung oder Dehnungs‑h/e. Ein quantitätsbasierter Ansatz sagt, dass ein einzelner nachfolgender Konsonant einen langen Vokal bedeutet, mehrere Konsonanten einen kurzen. Der silbenbasierte Ansatz erklärt das gleiche über das Silbengelenk.",
+   "beispiel": "Das Wort „Boot“ hat ein Dehnungs‑<oo> und wird lang ausgesprochen, während „Bett“ mit Doppel‑<tt> kurz ist.",
+   "begriffe": [
+    {
+     "begriff": "Vokallänge",
+     "einfach": "Unterscheidung zwischen kurzem und langem Vokal in der Schrift"
+    },
+    {
+     "begriff": "Schärfung",
+     "einfach": "Kurzvokal‑Schreibung mit Doppelkonsonanten"
+    },
+    {
+     "begriff": "Dehnung",
+     "einfach": "Langvokal‑Schreibung durch Vokalverdopplung oder Dehnungs‑h/e"
+    },
+    {
+     "begriff": "Quantitätsbasiert",
+     "einfach": "Ansatz, bei dem die Anzahl der nachfolgenden Konsonanten die Vokallänge bestimmt"
+    },
+    {
+     "begriff": "Silbenbasiert",
+     "einfach": "Ansatz, bei dem die Position des Konsonanten im Silbengelenk die Vokallänge markiert"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Schreibprinzipien (Folie 41–46)",
+   "kurz": "Schreibprinzipien beschreiben, warum Wörter so geschrieben werden. Das phonographische Prinzip will die Lautung abbilden, das morphologische Prinzip gleiche Wortformen gleich schreiben, das etymologische Prinzip die Herkunft sichtbar machen, das ästhetische Prinzip ein einheitliches Aussehen sichern und das syntaktische Prinzip Wortart und Satzfunktion zeigen. Oft stehen diese Prinzipien im Konflikt.",
+   "beispiel": "Man schreibt „Kinder“ mit <er> weil das morphologische Prinzip die Wortfamilie Kind‑Kinder zusammenhält, obwohl das <er> nicht lautlich zu <i> passt.",
+   "begriffe": [
+    {
+     "begriff": "phonographisch",
+     "einfach": "Prinzip, das die Lautung in der Schrift wiedergeben will"
+    },
+    {
+     "begriff": "morphologisch",
+     "einfach": "Prinzip, das verwandte Wortformen gleich schreibt"
+    },
+    {
+     "begriff": "etymologisch",
+     "einfach": "Prinzip, das die Herkunft eines Wortes in der Schreibweise erkennbar macht"
+    },
+    {
+     "begriff": "ästhetisch",
+     "einfach": "Prinzip, das ein einheitliches und ansprechendes Schriftbild anstrebt"
+    },
+    {
+     "begriff": "syntaktisch",
+     "einfach": "Prinzip, das Wortart und Satzfunktion in der Schreibweise kennzeichnet"
+    }
+   ]
+  }
+ ]
+}

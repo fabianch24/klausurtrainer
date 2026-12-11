@@ -1,0 +1,82 @@
+{
+ "quelle": "a878e6100e391fde",
+ "art": 1,
+ "erstellt": "2026-12-11",
+ "modell": "gemini-3.6-flash",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Phon, Phonem, Allophon",
+   "kurz": "Dieser Abschnitt erklärt den Unterschied zwischen Phone und Phoneme. Ein Phonem ist eine gedankliche Einheit von Lauten, die Bedeutungen unterscheidet. Ein Phon ist der tatsächlich gesprochene Laut. Das ist wichtig, um zu verstehen, wie wir Sprachlaute im Geist ordnen.",
+   "beispiel": "Wenn wir in 'Wald' den ersten Laut austauschen, entsteht 'Wand'. Weil sich die Bedeutung ändert, sind [l] und [n] verschiedene Phoneme.",
+   "begriffe": [
+    {
+     "begriff": "Phonem",
+     "einfach": "Eine abstrakte Einheit von Lauten, die Bedeutungen von Wörtern unterscheidet."
+    },
+    {
+     "begriff": "Minimalpaar",
+     "einfach": "Zwei Wörter mit unterschiedlicher Bedeutung, die sich nur in einem einzigen Laut unterscheiden."
+    },
+    {
+     "begriff": "Allophone",
+     "einfach": "Verschiedene Varianten zur Aussprache desselben Phonems."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Phonologische Prozesse",
+   "kurz": "Hier geht es darum, wie sich Laute beim Sprechen verändern oder anpassen. Menschen verändern Laute oft, um Wörter schneller oder leichter auszusprechen. Das ist wichtig, weil gesprochene Sprache selten exakt der Reinschrift entspricht.",
+   "beispiel": "Bei dem Wort 'gehen' sprechen viele Menschen das 'e' innen nicht mit und sagen 'gen'. Das nennt man Elision.",
+   "begriffe": [
+    {
+     "begriff": "Elision",
+     "einfach": "Der Wegfall eines Lautes beim Sprechen."
+    },
+    {
+     "begriff": "Epenthese",
+     "einfach": "Das Hinzufügen eines zusätzlichen Lautes beim Sprechen."
+    },
+    {
+     "begriff": "Assimilation",
+     "einfach": "Die Angleichung eines Lautes an einen Nachbarlaut."
+    },
+    {
+     "begriff": "Dissimilation",
+     "einfach": "Das Unähnlichwerden von zwei ähnlichen Lauten."
+    },
+    {
+     "begriff": "Metathese",
+     "einfach": "Das Vertauschen der Position von Lauten innerhalb eines Wortes."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Auslautverhärtung",
+   "kurz": "Dieser Abschnitt behandelt eine feste Regel der deutschen Aussprache am Ende einer Silbe. Wenn ein weicher Laut am Silbenende steht, wird er automatisch hart und ohne Stimmbandseptum gesprochen. Das erklärt, warum Kinder oft Fehler beim Schreiben machen.",
+   "beispiel": "Das Wort 'Hund' wird am Ende mit einem harten 't' gesprochen, aber man schreibt es mit 'd', weil die Mehrzahl 'Hunde' mit einem weichen 'd' beginnt.",
+   "begriffe": [
+    {
+     "begriff": "Auslautverhärtung",
+     "einfach": "Der Prozess, bei dem stimmhafte Laute am Silbenende stimmlos gesprochen werden."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Hier wird kurz gezeigt, wie Sprachwissenschaftler Phone und Phoneme aufschreiben. Diese Notationsregeln verhindern Missverständnisse in wissenschaftlichen Texten.",
+   "beispiel": "Das Phonem schreibt man mit Schrägstrichen wie /b/, den genauen Laut aber in eckigen Klammern wie [b].",
+   "begriffe": [
+    {
+     "begriff": "Notation",
+     "einfach": "Die festgelegte Schreibweise von Lauten und Phonemen mit Schrägstrichen oder eckigen Klammern."
+    }
+   ]
+  }
+ ]
+}
