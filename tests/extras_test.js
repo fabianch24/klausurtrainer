@@ -82,6 +82,12 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(ms.erst === 0 && ms.nach === 25, w + ': Reife wird beim ersten Mal nur gemerkt, danach gefeiert (' + JSON.stringify(ms) + ')');
     await p.waitForSelector('.toast', { timeout: 3000 });
     ok(/Klausurreife/.test(await p.textContent('.toast')), w + ': Hinweis zum Meilenstein');
+    // Lernstand sichern
+    await p.evaluate(() => window.__kt.geh('profil')); await p.waitForSelector(k('lernstand-sichern'));
+    const [dl] = await Promise.all([p.waitForEvent('download'), p.click(k('lernstand-sichern'))]);
+    const inhalt = JSON.parse(require('fs').readFileSync(await dl.path(), 'utf8'));
+    ok(/^Klausurtrainer Lernstand \d{4}-\d\d-\d\d\.json$/.test(dl.suggestedFilename()) && inhalt.prog && inhalt.profil && inhalt.art === 'Lernstand', w + ': Lernstand als Datei (' + dl.suggestedFilename() + ')');
+    await layout(p, w + ': Profil mit „Lernstand sichern“');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

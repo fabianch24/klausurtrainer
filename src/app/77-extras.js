@@ -154,3 +154,23 @@ $app.addEventListener("click", (e) => {
   const st = e.target.closest && e.target.closest(".recap-text strong"); if (!st) return;
   st.classList.toggle("offen");
 });
+
+/* Lernstand sichern (ab 5.87): eine JSON-Datei mit Lernstand, Verlauf, Profil und den Spiel-Bestwerten dieses Browsers.
+   Nur zum Aufbewahren; Einspielen geht bewusst nicht von selbst (das würde den Stand auf allen Geräten überschreiben). */
+function lernstandDaten() {
+  return { app: "Fabians Klausurtrainer", art: "Lernstand", stand: new Date(jetzt()).toISOString(), prog: S.prog, profil: S.profil,
+    browser: { blitz: ls.get("kt-blitz", {}), sprint: ls.get("kt-sprint", {}), reife: ls.get("kt-reife", {}) } };
+}
+function lernstandSichern() {
+  const text = JSON.stringify(lernstandDaten(), null, 1), name = "Klausurtrainer Lernstand " + heuteKey() + ".json";
+  const a = h("a", { href: URL.createObjectURL(new Blob([text], { type: "application/json" })), download: name, hidden: true });
+  document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  toast("Lernstand gespeichert");
+}
+function lernstandKarte() {
+  const n = Object.keys(S.prog.fragen).length + Object.keys(S.prog.karten).length;
+  return h("section", { class: "blatt stapel", "data-k": "lernstand", style: "gap:8px" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Lernstand sichern"), h("span", { class: "klein leise" }, mehrzahl(n, "Eintrag", "Einträge"))),
+    h("p", { class: "klein leise", style: "margin:0" }, "Lädt deinen Lernstand, Verlauf, XP, Stempel und Bestwerte als Datei herunter. Gut vor der Klausurphase als Sicherung."),
+    knopf([ic("pfeil-u"), "Als Datei sichern"], lernstandSichern, "lernstand-sichern", "klein zweit"));
+}

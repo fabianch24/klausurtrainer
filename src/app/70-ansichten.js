@@ -499,6 +499,7 @@ function viewProfil() {
         h("li", null, h("strong", null, "Geraten zählt nicht. "), "Rückmeldung hilft gerade bei richtigen, aber unsicheren Antworten (Butler, Karpicke & Roediger, 2008). Geratene Treffer kommen deshalb wieder."),
         h("li", null, h("strong", null, "Spielerisch, aber ehrlich. "), "Punkte, Serie und Stempel verbessern Lernen und Motivation leicht (Sailer & Homner, 2020). XP gibt es nur für echten Abruf."),
         h("li", null, h("strong", null, "Kleine Hürde. "), "Für die Serie reicht eine kurze Lektion am Tag. Bei Duolingo blieben so mehr Menschen dran als mit einem hohen Pflichtziel (Yu, 2020)."))),
+    lernstandKarte(), // ab 5.87
     S.cloud ? h("details", { class: "blatt" }, h("summary", { "data-k": "datenschutz" }, ic("info"), "Datenschutz"),
       h("ul", { class: "klein" },
         h("li", null, "Ohne Anmeldung bleibt dein Lernstand nur in diesem Browser."),
