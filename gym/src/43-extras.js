@@ -593,3 +593,10 @@ function kalenderTeil() {
       knopf("In den Kalender", kalenderSpeichern, "kal-speichern", "klein haupt")),
     h("p", { class: "mini leise" }, "Dauer der Termine: " + kalenderDauer() + " Minuten (Schnitt deiner letzten Trainings). Ändern sich die Zeiten, die alten Termine im Kalender löschen."));
 }
+
+// Sprungleiste im Fortschritt (ab 3.57): Die Seite ist mit allen Karten lang geworden. Chips unter den Kennzahlen springen weich zur Karte.
+function sprungLeiste() {
+  const ziele = [["wochenvergleich", "Woche"], ["fs-muskeln", "Muskeln"], ["fs-kraft", "Kraft"], ["ziele", "Ziele"], ["kraftniveau", "Niveau"], ["fs-koerper", "Körper"], ["bilder", "Fotos"]];
+  return h("nav", { class: "sprung-leiste", "aria-label": "Springen zu" }, ziele.map(([k, t]) => h("button", { type: "button", class: "sprung-chip", "data-k": "sprung-" + k,
+    onclick: () => { const el = document.querySelector('[data-k="' + k + '"]'); if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); else { S.hinweis = "Dafür gibt es noch keine Daten."; render(); } } }, t)));
+}

@@ -1134,3 +1134,9 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .kal-tag[aria-pressed="true"] { background: var(--blau); border-color: var(--blau); color: #fff; }
 .kal-zeit { gap: 10px; align-items: center; }
 .kal-zeit input { max-width: 130px; }
+
+/* Sprungleiste im Fortschritt (ab 3.57) */
+.sprung-leiste { display: flex; flex-wrap: wrap; gap: 6px; }
+.sprung-leiste::-webkit-scrollbar { display: none; }
+.sprung-chip { flex: none; border: 1px solid var(--linie-2); background: var(--blatt); color: inherit; font: inherit; font-size: 14px; font-weight: 600; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+[data-k="wochenvergleich"], [data-k="fs-muskeln"], [data-k="fs-kraft"], [data-k="ziele"], [data-k="kraftniveau"], [data-k="fs-koerper"], [data-k="bilder"] { scroll-margin-top: 16px; }
