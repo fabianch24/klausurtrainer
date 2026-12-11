@@ -224,7 +224,8 @@ function viewStart() {
     sicherungKarte(), // ab 3.63
     erholungKarte(), // ab 3.39: nach der Hauptaktion, vor den Vorlagen
     // ab 3.24: Vorlagen vor „Essen heute“ (Training ist die Hauptsache der Seite); „Neue Vorlage“ als Textknopf
-    h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlage-neu", onclick: () => neueVorlage() }, "Neue Vorlage")),
+    h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlagen-bib", onclick: () => { S.bibAuf = !S.bibAuf; render(); } }, "Fertige"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlage-neu", onclick: () => neueVorlage() }, "Neue Vorlage")),
+    bibliothekTeil(), // ab 3.75
     vorlagen.length ? h("div", { class: "raster" }, vorlagen.map(vorlageKachel)) : leer("Noch keine Vorlagen. Erstell einen Plan, leg eine Vorlage an oder speichere ein Training als Vorlage."),
     h("div", { class: "neben" }, essenTeil(), mobilityTeil()),
   ];

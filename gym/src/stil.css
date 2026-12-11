@@ -1189,3 +1189,7 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 .balance-zeile + .balance-zeile { margin-top: 6px; }
 .balance-balken { height: 10px; border-radius: 99px; background: color-mix(in srgb, #1f9d55 70%, var(--blatt)); overflow: hidden; }
 .balance-balken i { display: block; height: 100%; background: var(--blau); border-right: 2px solid var(--blatt); }
+
+/* Fertige Vorlagen (ab 3.75) */
+.bib-zeile { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--linie-2); padding: 10px 0; color: inherit; font: inherit; cursor: pointer; }
+.bib-zeile .ic { color: var(--blau); flex: none; }

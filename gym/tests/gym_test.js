@@ -731,6 +731,13 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { delete window.__kb.S.db.trainings.er1; window.__kb.render(); });
     await p.click(k('wochenziel'));
     ok(/Ziel 4×/.test(await p.textContent(k('wochenziel'))) && await p.evaluate(() => window.__kb.S.db.einst.wochenziel) === 4 && (await layout(p)).length === 0, breite + ' px: Wochenziel änderbar und gespeichert, Startseite passt ' + JSON.stringify(await layout(p)));
+    // ab 3.75: fertige Vorlagen
+    await p.click(k('vorlagen-bib')); await p.waitForSelector(k('bib-zuhause'));
+    ok(!/Unbekannt/.test(await p.textContent(k('bibliothek'))) && (await layout(p)).length === 0, breite + ' px: Fertige Vorlagen ohne unbekannte Übungen ' + JSON.stringify(await layout(p)));
+    await p.click(k('bib-zuhause'));
+    const bibV = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).find((v) => v.name === 'Zuhause mit Kurzhanteln'));
+    ok(bibV && bibV.uebungen.length === 6 && bibV.uebungen[0].u === 'goblet' && bibV.uebungen[0].ziel > 0, breite + ' px: Fertige Vorlage übernommen');
+    await p.evaluate((id) => { delete window.__kb.S.db.vorlagen[id]; window.__kb.render(); }, bibV.id);
     // ab 3.71: wenig Zeit
     const voll = await p.evaluate(() => window.__kb.S.db.vorlagen['start-push'].uebungen.reduce((a, x) => a + (x.saetze || 3), 0));
     await p.click(k('kurz-start-push')); await p.waitForSelector(k('kurz-30-start-push'));

@@ -921,3 +921,27 @@ function importTeil() {
     h("p", { class: "klein leise" }, "In Strong: Einstellungen › Daten exportieren. In Hevy: Profil › Einstellungen › Daten exportieren. Die CSV-Datei hier laden, Übungen werden zugeordnet. Gewichte werden als kg gelesen."),
     h("div", { class: "zeile" }, h("label", { class: "knopf klein zweit", "data-k": "import-csv-knopf" }, "CSV-Datei laden", h("input", { type: "file", accept: ".csv,text/csv", hidden: true, "data-k": "import-csv-datei", onchange: (e) => importieren(e.target.files[0]) }))));
 }
+
+// Fertige Vorlagen (ab 3.75, Vorbild: Hevy hat 26 fertige Programme, Strong Beispiel-Routinen). Neben „Neue Vorlage“ klappt „Fertige“ eine
+// kleine Bibliothek auf; Antippen legt eine eigene Kopie an, die sich danach frei ändern lässt. Bereiche nach der Standardregel der App.
+function bibliothek() {
+  const v = (u, saetze) => ({ u, saetze });
+  return [
+    { id: "ganz-a", name: "Ganzkörper A", text: "Für 2 bis 3 Tage pro Woche, im Wechsel mit B", uebungen: [v("kniebeugen", 3), v("bankdruecken", 3), v("lh-rudern", 3), v("seitheben", 2), v("kh-curls", 2), v("crunches", 2)] },
+    { id: "ganz-b", name: "Ganzkörper B", text: "Im Wechsel mit A", uebungen: [v("rdl", 3), v("schulterdruecken", 3), v("latziehen", 3), v("ausfall", 2), v("trizeps-kabel", 2), v("beinheben", 2)] },
+    { id: "oben", name: "Oberkörper", text: "Oberkörper/Unterkörper, 4 Tage pro Woche", uebungen: [v("bankdruecken", 3), v("kabelrudern", 3), v("kh-schulter", 3), v("latziehen", 3), v("hammercurls", 2), v("trizeps-ueberkopf", 2)] },
+    { id: "unten", name: "Unterkörper", text: "Im Wechsel mit Oberkörper", uebungen: [v("kniebeugen", 3), v("rdl", 3), v("beinpresse", 3), v("beinbeuger", 3), v("waden", 3), v("abroller", 2)] },
+    { id: "zuhause", name: "Zuhause mit Kurzhanteln", text: "Nur Kurzhanteln und eine Bank", uebungen: [v("goblet", 3), v("kh-bank", 3), v("kh-rudern", 3), v("kh-rdl", 3), v("kh-schulter", 2), v("kh-curls", 2)] },
+    { id: "arme", name: "Arme und Schultern", text: "Als Zusatztag", uebungen: [v("seitheben", 3), v("reverse-fly", 3), v("kh-curls", 3), v("stirndruecken", 3), v("hammercurls", 2), v("trizeps-kabel", 2)] },
+  ];
+}
+function bibliothekNehmen(b) {
+  const id = neueId(); S.db.vorlagen[id] = { id, name: b.name, t: jetzt(), uebungen: b.uebungen.map((x) => ({ u: x.u, saetze: x.saetze, ziel: standardBereich(x.u).ziel, bis: standardBereich(x.u).bis })) };
+  S.bibAuf = false; sichern(); S.hinweis = "„" + b.name + "“ ist jetzt bei deinen Vorlagen. Du kannst sie frei ändern."; render();
+}
+function bibliothekTeil() {
+  if (!S.bibAuf) return null;
+  return h("section", { class: "karte stapel bibliothek", "data-k": "bibliothek" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Fertige Vorlagen"), h("button", { type: "button", class: "text-knopf klein", "data-k": "bib-zu", onclick: () => { S.bibAuf = false; render(); } }, "Schließen")),
+    bibliothek().map((b) => h("button", { type: "button", class: "bib-zeile", "data-k": "bib-" + b.id, onclick: () => bibliothekNehmen(b) },
+      h("span", { class: "stapel eng dehn" }, h("strong", null, b.name), h("span", { class: "klein leise" }, b.text), h("span", { class: "mini leise" }, b.uebungen.map((x) => uebung(x.u).name).join(" · "))), ic("plus"))));
+}
