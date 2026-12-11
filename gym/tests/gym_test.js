@@ -670,6 +670,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('studie-mehr-27433992')); ok(await p.isVisible(k('studie-text-27433992')), '„Ergebnis und Tipp lesen“ klappt auf');
     // ab 3.19: KI als runder Punkt unten rechts, öffnet „Frag die Studien“ als Blatt
     ok(await p.isVisible(k('ki-punkt')), 'KI-Punkt unten rechts sichtbar');
+    { const weg = await p.evaluate(async () => { const z = (ms) => new Promise((r) => setTimeout(r, ms)), w = document.documentElement; document.querySelector('.seite').style.minHeight = '3000px';
+        scrollTo(0, 300); await z(80); scrollTo(0, 600); await z(80); const a = w.classList.contains('ki-weg'); scrollTo(0, 400); await z(80); const b = w.classList.contains('ki-weg'); scrollTo(0, 0); await z(80); document.querySelector('.seite').style.minHeight = ''; return [a, b]; });
+      ok(weg[0] === true && weg[1] === false, 'KI-Punkt weicht beim Runterscrollen aus und kommt beim Hochscrollen zurück (ab 3.102) ' + JSON.stringify(weg)); }
     await p.click(k('ki-punkt')); await p.waitForSelector(k('dialog-ki'));
     ok(await p.evaluate(() => document.documentElement.classList.contains('gesperrt') && getComputedStyle(document.documentElement).overflow === 'hidden' && getComputedStyle(document.body).position !== 'fixed'
       && Math.abs(document.querySelector('.unten').getBoundingClientRect().bottom - innerHeight) < 2), 'KI offen: Seite dahinter steht fest, Reiterleiste bleibt unten (3.28)');

@@ -37,6 +37,10 @@ function scrollZu(y) {
 if (typeof window !== "undefined") {
   let uhrPos = 0;
   window.addEventListener("scroll", () => { clearTimeout(uhrPos); uhrPos = setTimeout(posMerken, 250); }, { passive: true });
+  // ab 3.102 (Fabians Screenshot: der KI-Punkt lag über „Starten“): beim Runterscrollen weg, beim Hochscrollen, oben und am Seitenende wieder da
+  let kiY = 0;
+  window.addEventListener("scroll", () => { const y = scrollY, w = document.documentElement, unten = innerHeight + y >= w.scrollHeight - 40;
+    if (y <= 80 || unten || y < kiY - 6) w.classList.remove("ki-weg"); else if (y > kiY + 6) w.classList.add("ki-weg"); kiY = y; }, { passive: true });
   for (const t of ["touchstart", "wheel"]) window.addEventListener(t, () => { S.scrollZiel = null; }, { passive: true }); // eigenes Scrollen beendet das Nachscrollen
   window.addEventListener("pagehide", posMerken);
 }
