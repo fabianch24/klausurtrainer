@@ -771,6 +771,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('vorlagen-bib')); await p.waitForSelector(k('prog-gzclp'));
     ok((await layout(p)).length === 0, breite + ' px: Programme in der Bibliothek passen ' + JSON.stringify(await layout(p)));
     await p.click(k('prog-gzclp'));
+    { const fs = await p.evaluate(() => [...document.querySelectorAll('.kachel.vorlage, .kachel.held[data-k="naechstes"]')].filter((e) => !e.closest('[data-k="mobility"]')).map((e) => (e.className.match(/farbe-(\d)/) || [])[1]));
+      ok(fs.length >= 2 && new Set(fs).size === Math.min(fs.length, 6), breite + ' px: Vorlagen haben verschiedene Farben (ab 3.98) ' + fs.join()); }
     const gz = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).filter((v) => /^GZCLP/.test(v.name)));
     ok(gz.length === 4 && gz.find((v) => v.name === 'GZCLP A1').uebungen.map((x) => x.saetze + 'x' + x.ziel).join() === '5x3,3x10,3x15', breite + ' px: GZCLP legt 4 Vorlagen mit T1 5×3, T2 3×10, T3 3×15 an');
     const gzPlan = await p.evaluate(() => { const P = window.__kb.S.db.plan; return P && !P.weg ? { name: P.name, n: P.tage.length, vorher: P.t } : null; });
@@ -889,6 +891,8 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const groesse = fs.statSync(await bild.path()).size;
     ok(/kraftbuch-.*\.jpg/.test(bild.suggestedFilename()) && groesse > 20000 && (await layout(p)).length === 0, breite + ' px: Training als Bild (ohne Teilen-Menü als Datei, ' + groesse + ' Bytes)');
     await p.evaluate(() => window.__kb.zeige('profil')); await p.waitForSelector(k('erfolge'));
+    ok(await p.locator('[data-k="erfolge"] .erfolg').count() === 4 && /Alle 14 zeigen/.test(await p.textContent(k('erfolge-alle'))) && /an/.test(await p.getAttribute('[data-k="erfolge"] .erfolg >> nth=0', 'class')), breite + ' px: Erfolge eingeklappt auf eine Reihe, Geschafftes zuerst (ab 3.98)');
+    await p.click(k('erfolge-alle')); await p.waitForSelector(k('erfolg-t50'));
     await p.click(k('erfolg-t10'));
     ok(/an/.test(await p.getAttribute(k('erfolg-erst'), 'class')) && !/\ban\b/.test(await p.getAttribute(k('erfolg-t50'), 'class')) && /10 Trainings/.test(await p.textContent('body')) && (await layout(p)).length === 0, breite + ' px: Erfolge im Profil (erstes Training geschafft, 50 noch nicht) ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('mehr')); await p.waitForSelector(k('export-csv'));
@@ -925,6 +929,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.evaluate(() => Object.values(window.__kb.S.db.trainings).filter((t) => t.importiert === 'strong').length) === 2, breite + ' px: zweimal importieren legt nichts doppelt an');
     await p.evaluate(() => { const S = window.__kb.S; for (const t of Object.values(S.db.trainings)) if (t.importiert) delete S.db.trainings[t.id]; delete S.db.uebungen['eigen-imp-weird-thing']; window.__kb.render(); });
     // ab 3.90: neue Strong-Fassung (Spalten mit Einheit, als .txt), Pfund, und Strong-Teilen-Text
+    // ab 3.98: Fabians echter Strong-Export (Spalten Workout, Exercise, Set, Workout Duration (s), Duration (s) je Satz)
+    const echt = await p.evaluate(() => window.__kb.importLesen('Date,Timezone,Workout,Workout Duration (s),Group,Exercise,Set,Weight (kg),Reps,RPE,Distance (m),Duration (s)\n2025-04-26 20:35:16,Europe/Berlin (+02:00) [device],Abend-Workout,4098,,Chest Press (Machine),W,40,12,,,\n2025-04-26 20:35:16,Europe/Berlin (+02:00) [device],Abend-Workout,4098,,Chest Press (Machine),1,50,9,,,\n2025-04-26 20:35:16,Europe/Berlin (+02:00) [device],Abend-Workout,4098,,Pull Up,1,0,4,,,\n2025-04-26 20:35:16,Europe/Berlin (+02:00) [device],Abend-Workout,4098,,Plank,1,,,,,60\n'));
+    const et = echt && echt.trainings[0];
+    ok(echt.art === 'strong' && echt.trainings.length === 1 && et.name === 'Abend-Workout' && Math.round((et.ende - et.start) / 60000) === 68 && et.uebungen.map((x) => x.u).join() === 'brustpresse,klimmzuege,plank'
+      && et.uebungen[0].saetze[0].art === 'w' && et.uebungen[0].saetze[1].kg === 50 && et.uebungen[2].saetze[0].wdh === 60, 'Strong-Export im neuen Format (Workout, Exercise, Set) ' + JSON.stringify(et && et.uebungen));
     const neuStrong = await p.evaluate(() => window.__kb.importLesen('Workout #;Date;Workout Name;Duration (sec);Exercise Name;Set Order;Weight (lbs);Reps;RPE;Distance (meters);Seconds;Notes;Workout Notes\n1;2025-05-02 17:30:00;Oberkörper;3900;Bench Press (Barbell);1;176,4;8;8;0;0;;\n1;2025-05-02 17:30:00;Oberkörper;3900;Bench Press (Barbell);Rest Timer;0;0;;0;90;;'));
     ok(neuStrong && neuStrong.art === 'strong' && neuStrong.trainings.length === 1 && neuStrong.trainings[0].uebungen[0].saetze.length === 1 && Math.abs(neuStrong.trainings[0].uebungen[0].saetze[0].kg - 80) < 0.5 && (neuStrong.trainings[0].ende - neuStrong.trainings[0].start) / 60000 === 65, breite + ' px: neue Strong-Fassung mit Pfund und Sekunden ' + JSON.stringify(neuStrong && neuStrong.trainings[0]).slice(0, 200));
     const txtEn = await p.evaluate(() => window.__kb.importLesen('Evening Workout\nMonday, March 3, 2025 at 6:02 PM\n\nSquat (Barbell)\nW1: 60 kg × 5\nSet 1: 100 kg × 5\nSet 2: 100 kg × 5 @ 9\n\nPull Up\nSet 1: 10 reps\n'));

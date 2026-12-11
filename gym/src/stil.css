@@ -1234,3 +1234,6 @@ label.knopf { text-align: center; justify-content: center; }
 .makro-felder { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .makro-feld .zahl-eingabe { width: 100%; }
 .bib-gruppe { font-size: 13px; font-weight: 700; color: var(--leise); margin: 8px 0 0; text-transform: none; } /* ab 3.95 */
+/* ab 3.98 Erfolge mit mehr Luft unter der Überschrift */
+.erfolge-teil { gap: 14px; }
+.erfolge-teil > .text-knopf { align-self: flex-start; }

@@ -255,7 +255,7 @@ function vorlageKachel(v) {
     h("p", { class: "klein leise" }, namen.slice(0, 4).join(" · ") + (namen.length > 4 ? " und " + (namen.length - 4) + " mehr" : "")),
     h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, (tr ? "zuletzt " + datumText(tr.start) : "noch nicht gemacht") + " · " + dauerSchaetzung(v)), kurzKnopf(v), knopf("Starten", () => starteTraining(v), "vorlage-start-" + v.id, "klein weiss")), kurzWahl(v)); /* ab 3.71 wenig Zeit */
 }
-const farbeVon = (v) => v.farbe || (Array.from(String(v.id)).reduce((a, c) => a + c.charCodeAt(0), 0) % 6) + 1;
+const farbeVon = (v) => vorlagenFarben()[v.id] || v.farbe || (Array.from(String(v.id)).reduce((a, c) => a + c.charCodeAt(0), 0) % 6) + 1; // ab 3.98 eindeutig (vorlagenFarben in 43-extras.js)
 // Dauer grob: je Satz etwa 45 Sekunden Arbeit plus die Pause
 // Ab 3.17 (Fabian: „durchschnittliche Zeit anzeigen, wie lange man für ein bestimmtes Workout braucht“): Durchschnitt der letzten 10 Trainings mit dieser Vorlage,
 // ohne Ausreißer (unter 5 Minuten oder über 4 Stunden, etwa vergessen zu beenden). Ohne frühere Trainings die Schätzung.

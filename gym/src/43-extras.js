@@ -281,10 +281,15 @@ function erfolge() {
 }
 function erfolgeTeil() {
   const liste = erfolge(), an = liste.filter((e) => e.an).length; if (!trainingsNeu().length) return null;
-  return h("section", { class: "stapel eng", "data-k": "erfolge" }, h("div", { class: "zeile" }, h("h2", { class: "abschnitt dehn" }, "Erfolge"), h("span", { class: "klein leise" }, an + " von " + liste.length)),
-    h("div", { class: "erfolge-raster" }, liste.map((e) => h("button", { type: "button", class: "erfolg" + (e.an ? " an" : ""), "data-k": "erfolg-" + e.id, "aria-label": e.name + (e.an ? ", geschafft" : ", " + e.wert + " von " + e.ziel),
+  // ab 3.98 (Fabian: „zwischen Erfolge und dem Icon ist wenig Platz, Erfolge kannst du gerne einklappen“): mehr Luft unter der Überschrift,
+  // eingeklappt nur eine Reihe: geschaffte zuerst, dann die, die am nächsten dran sind; „Alle zeigen“ klappt auf
+  const sortiert = liste.map((e, i) => ({ e, i })).sort((a, b) => (b.e.an - a.e.an) || (b.e.wert / b.e.ziel - a.e.wert / a.e.ziel) || a.i - b.i).map((x) => x.e);
+  const zeigen = S.erfolgeAlle ? liste : sortiert.slice(0, 4);
+  return h("section", { class: "stapel erfolge-teil", "data-k": "erfolge" }, h("div", { class: "zeile" }, h("h2", { class: "abschnitt dehn" }, "Erfolge"), h("span", { class: "klein leise" }, an + " von " + liste.length)),
+    h("div", { class: "erfolge-raster" }, zeigen.map((e) => h("button", { type: "button", class: "erfolg" + (e.an ? " an" : ""), "data-k": "erfolg-" + e.id, "aria-label": e.name + (e.an ? ", geschafft" : ", " + e.wert + " von " + e.ziel),
       onclick: () => { S.hinweis = e.name + ": " + e.text + (e.an ? " Geschafft!" : " Stand: " + e.wert + " von " + e.ziel + "."); render(); } },
-      h("span", { class: "medaille" }, ic(e.icon), e.an ? null : h("i", { style: "--p:" + Math.round((e.wert / e.ziel) * 100) })), h("span", { class: "erfolg-name" }, e.name)))));
+      h("span", { class: "medaille" }, ic(e.icon), e.an ? null : h("i", { style: "--p:" + Math.round((e.wert / e.ziel) * 100) })), h("span", { class: "erfolg-name" }, e.name)))),
+    h("button", { type: "button", class: "text-knopf klein links", "data-k": "erfolge-alle", "aria-expanded": S.erfolgeAlle ? "true" : "false", onclick: () => { S.erfolgeAlle = !S.erfolgeAlle; render(); } }, S.erfolgeAlle ? "Weniger zeigen" : "Alle " + liste.length + " zeigen"));
 }
 
 // Nächster Satz in der Pausenleiste (ab 3.43, wie Hevy): Während der Pause steht über der Zeit, was als Nächstes kommt, mit dem Vorschlag
@@ -895,14 +900,17 @@ function importUebung(name, cache) {
 function importLesen(text) {
   const rows = csvLesen(text); if (!rows.length) return textLesen(text); const h0 = Object.keys(rows[0]);
   const sp = (re) => h0.find((k) => re.test(k)); /* ab 3.90 (Fabian: Strong exportiert als Textdatei): Spalten tolerant finden, alte und neue Strong-Fassung, Deutsch und Englisch */
-  const SP = { datum: sp(/^(date|datum)\b/i), name: sp(/workout.?name|^training$/i), ue: sp(/exercise.?name|name der übung|^übung$/i), reihe: sp(/set.?order|satz.?(reihenfolge|nr)|^satz$/i), kg: sp(/^(weight|gewicht)/i), wdh: sp(/^(reps|wiederh)/i), rpe: sp(/^rpe$/i), dauer: sp(/^(duration|dauer)/i), sek: sp(/^(seconds|sekunden)$/i) };
+  // ab 3.98 (Fabians echter Export vom 11.12.: Spalten „Workout“, „Exercise“, „Set“, „Workout Duration (s)“ und „Duration (s)“ je Satz)
+  const trDauer = sp(/workout.?duration|trainingsdauer/i);
+  const SP = { datum: sp(/^(date|datum)\b/i), name: sp(/^workout(.?name)?$|^training$/i), ue: sp(/^exercise(.?name)?$|name der übung|^übung$/i), reihe: sp(/^set(.?order)?$|satz.?(reihenfolge|nr)|^satz$/i), kg: sp(/^(weight|gewicht)/i), wdh: sp(/^(reps|wiederh)/i), rpe: sp(/^rpe$/i),
+    dauer: trDauer || sp(/^(duration|dauer)/i), sek: sp(/^(seconds|sekunden)$/i) || (trDauer ? sp(/^(duration|dauer)\s*\((s|sec|sek)/i) : null) };
   const art = h0.includes("exercise_title") ? "hevy" : h0.includes("Übung") && h0.includes("Satz") && h0.includes("Gewicht (kg)") ? "kraftbuch" : SP.ue && SP.datum && SP.wdh ? "strong" : null; if (!art) return textLesen(text);
   const lb = SP.kg && /lb/i.test(SP.kg);
   const num = (x) => { const n = zahl(String(x || "").replace(/[^\d,.-]/g, "")); return Number.isFinite(n) ? n : null; }, trs = {}, cache = {};
   for (const r of rows) {
     let start, name, dauer = null, ue, typ = "n", kg, wdh, rir = null;
     if (art === "strong") { start = importDatum(r[SP.datum]); name = SP.name ? r[SP.name] : ""; ue = r[SP.ue]; const d = String(SP.dauer ? r[SP.dauer] : "");
-      if (/^\d+$/.test(d.trim())) dauer = /sec|sek/i.test(SP.dauer) ? Math.round(+d / 60) : +d; else { const hh = +(d.match(/(\d+)\s*h/) || [0, 0])[1], mm = +(d.match(/(\d+)\s*m/) || [0, 0])[1]; dauer = (hh * 60 + mm) || null; }
+      if (/^\d+$/.test(d.trim())) dauer = /sec|sek|\(s\)/i.test(SP.dauer) ? Math.round(+d / 60) : +d; else { const hh = +(d.match(/(\d+)\s*h/) || [0, 0])[1], mm = +(d.match(/(\d+)\s*m/) || [0, 0])[1]; dauer = (hh * 60 + mm) || null; }
       const so = String(SP.reihe ? r[SP.reihe] : ""); typ = /^w/i.test(so) ? "w" : /^d/i.test(so) ? "d" : /^f/i.test(so) ? "f" : "n"; if (/^rest/i.test(so)) continue;
       kg = num(r[SP.kg]); if (kg != null && lb) kg = Math.round(kg * 0.4536 * 4) / 4; wdh = num(r[SP.wdh]); if (!(wdh > 0) && SP.sek && num(r[SP.sek])) wdh = num(r[SP.sek]); const rpe = SP.rpe ? num(r[SP.rpe]) : null; if (rpe) rir = Math.max(0, Math.round(10 - rpe)); }
     else if (art === "hevy") { start = importDatum(r["start_time"]); name = r["title"]; ue = r["exercise_title"]; const e = importDatum(r["end_time"]); dauer = e && start && e > start ? Math.round((e - start) / 60000) : null;
@@ -1218,4 +1226,16 @@ function tagSumme(liste) {
 function tagSummeTeil(liste, tag) {
   const z = tagSumme(liste); if (!z.mit) return null;
   return h("p", { class: "klein leise", "data-k": "essen-summe-" + tag }, (z.mit < liste.length ? "etwa " : "") + z.kcal.toLocaleString("de-DE") + " kcal · " + z.eiweiss + " g Eiweiß · " + z.kohlenhydrate + " g Kohlenhydrate · " + z.fett + " g Fett");
+}
+
+// Eindeutige Farben der Vorlagen (ab 3.98, Fabian: „die Farben sind unterschiedlich bei Training“, Ganzkörper C und Ganzkörper hatten beide Gelb):
+// in der Reihenfolge der Startseite (Plan zuerst, dann nach Name) bekommt jede Vorlage ihre gewählte Farbe, wenn sie noch frei ist, sonst die nächste freie.
+// Erst ab mehr als 6 Vorlagen wiederholen sich Farben. Zwischengespeichert, bis sich die Vorlagen ändern.
+function vorlagenFarben() {
+  const liste = lebend(S.db.vorlagen).sort((a, b) => (a.plan ? 0 : 1) - (b.plan ? 0 : 1) || String(a.name).localeCompare(String(b.name), "de"));
+  const schluessel = liste.map((v) => v.id + ":" + (v.farbe || "")).join("|"); if (S.farbenCache && S.farbenCache.k === schluessel) return S.farbenCache.m;
+  const m = {}, frei = () => [1, 2, 3, 4, 5, 6].filter((f) => !Object.values(m).includes(f));
+  for (const v of liste) { const wunsch = v.farbe || (Array.from(String(v.id)).reduce((a, c) => a + c.charCodeAt(0), 0) % 6) + 1, f = frei();
+    m[v.id] = !f.length ? wunsch : f.includes(wunsch) ? wunsch : f[0]; }
+  S.farbenCache = { k: schluessel, m }; return m;
 }
