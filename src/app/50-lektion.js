@@ -14,7 +14,7 @@ function schritt(id, wdh) {
 const paarSchritt = (ids) => ({ typ: "p", ids, rechts: shuffle(ids), l: null, r: null, weg: [], daneben: null });
 // zuerst zuletzt falsche oder geratene, dann fällige, dann neue, zuletzt noch nicht fällige
 function priorisiere(ids) {
-  const rang = (id) => { const e = S.prog.fragen[id]; if (!e || !e.n) return 2; if (e.l !== 1) return 0; return frageFaellig(e) ? 1 : 3; };
+  const rang = (id) => { const e = S.prog.fragen[id]; if (!e || !e.n) return 2; if (e.l !== 1) return 0; return frageFaellig(e, id) ? 1 : 3; };
   return shuffle(ids).sort((a, b) => rang(a) - rang(b));
 }
 function lektionSchritte(l) {
@@ -233,10 +233,13 @@ function klausurIds(p) {
   return ids;
 }
 // Fehlen noch Fragen, wird die Zeit anteilig gekürzt, damit das Tempo pro Frage dem Original entspricht.
+// Gemischter Test mit Zeit (ab 5.95): ohne bekanntes Klausurformat wählbar, gemerkt je Prüfung in diesem Browser
+const TEST_ZEITEN = [0, 20, 30];
+const testZeitWahl = (p) => { const v = (ls.get("kt-testzeit", {}) || {})[p.id]; return TEST_ZEITEN.includes(v) && v ? v : null; };
 const klausurMinuten = (p, n) => { if (!p.klausur) return null; const soll = klausurSoll(p); return n < soll ? Math.max(1, Math.round((p.klausur.minuten * n) / soll)) : p.klausur.minuten; };
 function starteKlausur(p) {
   const ids = klausurIds(p); if (!ids.length) return;
-  const min = klausurMinuten(p, ids.length);
+  const min = p.klausur ? klausurMinuten(p, ids.length) : testZeitWahl(p); // ab 5.95: gemischter Test wahlweise mit Zeit
   S.klausur = { pid: p.id, titel: p.klausur ? "Probeklausur" : "Gemischter Test", echt: !!p.klausur, idx: 0, start: jetzt(), ende: min ? jetzt() + min * 60000 : null, fragt: false,
     items: ids.map((id) => { const q = alsFrage(id); return { id, order: q.fest ? [0, 1] : shuffle(q.antworten.map((_, i) => i)), sel: [], geraten: false, markiert: false }; }) };
   S.ergebnis = null; ls.set("kt-pid", p.id); sichereAktiv(); render(); window.scrollTo(0, 0);

@@ -8,9 +8,19 @@ const ZIEL_NEU = 3, ZIEL_WDH = 1;
 const folgeF = (e) => (e.s != null ? e.s : e.l ? 1 : 0);
 const frageSicher = (e) => !!e && e.n > 0 && e.l === 1;
 const frageOffen = (e) => !!e && e.n > 0 && e.l !== 1; // zuletzt falsch oder geraten
-const frageFaellig = (e) => frageSicher(e) && tagNr(jetzt()) >= tagNr(e.t) + ABSTAND_FRAGEN[Math.min(folgeF(e), 5)];
+/* Klausurnahe Abstände (ab 5.94): Wer vor dem Endspurt gelernt hat, sieht jede Karte und Aufgabe im Endspurt noch einmal.
+   Ein Abstand, der über den Beginn des Endspurts (Klausurtag minus Puffer aus dem Klausurplan) hinausreicht, endet dort.
+   Statt FSRS: Die festen Abstände bleiben (kompatibel mit dem Lernstand auf allen Geräten), nur auf die Klausur ausgerichtet.
+   id: Aufgabe oder Karte, daraus die Prüfung. Ohne id oder ohne Klausur gelten die festen Abstände. */
+function klausurGrenze(id) {
+  const it = id && S.items && S.items[id]; if (!it || !S.index || !S.index.pruefungen) return null;
+  const p = S.index.pruefungen.find((x) => !x.ohneKlausur && x.datum && (x.module || []).includes(it.mid)); if (!p) return null;
+  return tagNr(keyZuMs(p.datum)) - (typeof planPuffer === "function" ? planPuffer() : 4);
+}
+const faelligAb = (t, tage, id) => { const g = klausurGrenze(id), t0 = tagNr(t), normal = tagNr(t + tage * TAG); return g != null && t0 < g ? Math.min(normal, Math.max(t0 + 1, g)) : normal; };
+const frageFaellig = (e, id) => frageSicher(e) && tagNr(jetzt()) >= faelligAb(e.t, ABSTAND_FRAGEN[Math.min(folgeF(e), 5)], id);
 const gelernt = (e) => !!e && e.s > 0;
-const karteFaellig = (e) => gelernt(e) && tagNr(jetzt()) >= tagNr(e.t + ABSTAND_KARTEN[Math.min(e.s, 6)] * TAG);
+const karteFaellig = (e, id) => gelernt(e) && tagNr(jetzt()) >= faelligAb(e.t, ABSTAND_KARTEN[Math.min(e.s, 6)], id);
 
 /* ---------- Zustand ---------- */
 function leer() { return { fragen: {}, karten: {}, lekt: {}, verlauf: [], reset: {}, vreset: {}, meldungen: {} }; }
@@ -109,10 +119,10 @@ function standEinheit(E) {
 function standPruefung(p) {
   const st = { kFaellig: [], fOffen: [], fFaellig: [], kGelernt: 0, kGesamt: 0, fSicher: 0, fGesamt: 0, lekt: 0, lektFertig: 0 };
   for (const E of einheitenVon(p)) {
-    for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e)) st.kFaellig.push(id); } }
+    for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e, id)) st.kFaellig.push(id); } }
     for (const id of ungemeldet([...E.fragen, ...E.aussagen])) {
       const e = S.prog.fragen[id]; st.fGesamt++;
-      if (frageSicher(e)) { st.fSicher++; if (frageFaellig(e)) st.fFaellig.push(id); } else if (frageOffen(e)) st.fOffen.push(id);
+      if (frageSicher(e)) { st.fSicher++; if (frageFaellig(e, id)) st.fFaellig.push(id); } else if (frageOffen(e)) st.fOffen.push(id);
     }
     st.lekt += E.lektionen.length; st.lektFertig += E.lektionen.filter((l) => lektFertig(E, l)).length;
   }

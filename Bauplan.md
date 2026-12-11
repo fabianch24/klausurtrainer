@@ -265,6 +265,10 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.95 Gemischter Test mit Zeit (11.12.2026):** Für Prüfungen ohne bekanntes Klausurformat (ohne `klausur` in den Daten) lässt sich auf der Teststartseite „Ohne Zeit“, „20 Minuten“ oder „30 Minuten“ wählen (`TEST_ZEITEN`, `testZeitWahl`, gemerkt je Prüfung in `kt-testzeit`). Der Text nennt das bekannte Format aus `p.format`. Entscheidung: keine erfundene Probeklausur für FD1/FW1, solange Aufgabenzahl und Zeit nicht feststehen. Test in `abstand_test.js`.
+
+- **5.94 Klausurnahe Abstände statt FSRS (11.12.2026):** Entscheidung: kein FSRS. Die festen Abstände bleiben (Lernstand auf allen Geräten kompatibel, bis zur Klausur zu wenige Wiederholungen, damit FSRS sich lohnt). Neu: Reicht ein Abstand über den Beginn des Endspurts (Klausurtag minus Puffer) hinaus, wird die Karte oder Aufgabe dort fällig (`klausurGrenze`, `faelligAb` in `20-daten.js`; `karteFaellig`/`frageFaellig` nehmen die id). Im Endspurt gelten die festen Abstände. Erklärt unter „Warum die App so lernt“. Test: `tests/abstand_test.js`.
+
 - **5.93 Fehlerheft anhören, Fokus im Wochenrückblick (11.12.2026):** Im Fehlerheft „Anhören“ (Sprachausgabe) und auf Apple-Geräten „Als Audio“ (Kurzbefehl wie beim Überblick): jede Stelle als „Frage … Antwort …“ (`fehlerheftSprechtext`, `fehlerheftStimme` in `74-plan.js`; `stimmeStopp` zeichnet das Fehlerheft neu). Der Wochenrückblick zeigt die Fokus-Runden der Woche, sobald es welche gibt. Tests in `plan_test.js` und `extras_test.js`.
 
 - **5.92 Lernplan in den Kalender (11.12.2026):** Knopf „In den Kalender“ unten im Klausurplan lädt eine .ics-Datei: Klausurtermin (ganztägig, Erinnerung am Vortag 9 Uhr), tägliche Lernzeit 18:00–18:30 bis zum Puffer mit dem Pensum im Titel, danach die Endspurt-Tage (`planIcs`, `planKalender` in `74-plan.js`). Entsteht im Browser, ohne Server oder Google-Skript; Zeilen nach RFC 5545 gefaltet. Gleiche UID je Prüfung, damit ein erneuter Import die Termine ersetzt statt verdoppelt (sofern der Kalender das unterstützt). Test in `plan_test.js`.

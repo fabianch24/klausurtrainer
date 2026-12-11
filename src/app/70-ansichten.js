@@ -388,7 +388,7 @@ function viewUeben(p) {
   const nrs = einzeln ? Es.map((E) => E.nr) : [], gew = einzeln && w.vls ? w.vls.filter((n) => nrs.includes(n)) : nrs;
   if (einzeln) Es = Es.filter((E) => gew.includes(E.nr));
   const karten = Es.flatMap((E) => E.karten), aufgaben = Es.flatMap((E) => [...E.fragen, ...E.aussagen]);
-  const kSort = shuffle(karten).sort((x, y) => (karteFaellig(S.prog.karten[y]) ? 1 : 0) - (karteFaellig(S.prog.karten[x]) ? 1 : 0) || (gelernt(S.prog.karten[y]) ? 1 : 0) - (gelernt(S.prog.karten[x]) ? 1 : 0));
+  const kSort = shuffle(karten).sort((x, y) => (karteFaellig(S.prog.karten[y], y) ? 1 : 0) - (karteFaellig(S.prog.karten[x], x) ? 1 : 0) || (gelernt(S.prog.karten[y]) ? 1 : 0) - (gelernt(S.prog.karten[x]) ? 1 : 0));
   const pool = w.art === "karten" ? kSort : w.art === "aufgaben" ? priorisiere(aufgaben) : [...kSort.slice(0, Math.ceil(w.anzahl * 0.4)), ...priorisiere(aufgaben).slice(0, Math.ceil(w.anzahl * 0.6))];
   const ids = pool.slice(0, w.anzahl);
   const seg = (optionen, wert, feld, name) => h("div", { class: "segment" + (feld === "teil" ? " teile3" : ""), role: "group", "aria-label": name }, optionen.map(([v, text]) =>
@@ -410,11 +410,14 @@ function viewUeben(p) {
 
 /* ---------- Test starten ---------- */
 function viewTestStart(p) {
-  const n = Math.min(klausurSoll(p), klausurIds(p).length), min = klausurMinuten(p, n), a = aktiveKlausur();
+  const n = Math.min(klausurSoll(p), klausurIds(p).length), min = p.klausur ? klausurMinuten(p, n) : testZeitWahl(p), a = aktiveKlausur();
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, p.klausur ? "Probeklausur" : "Gemischter Test")),
     h("section", { class: "blatt stapel" },
-      h("p", null, p.klausur ? p.format : "Das Format der echten Klausur ist nicht bekannt. Der Test mischt Aufgaben aus allen Vorlesungen, ohne Zeitvorgabe."),
+      h("p", null, p.klausur ? p.format : "Das genaue Format der echten Klausur ist nicht bekannt. Der Test mischt Aufgaben aus allen Vorlesungen." + (p.format ? " Bekannt ist: " + p.format + "." : "")),
+      p.klausur ? null : h("div", { class: "kplan-puffer", role: "group", "aria-label": "Zeitvorgabe" }, h("span", { class: "mini leise" }, "Zeit"),
+        TEST_ZEITEN.map((z) => h("button", { class: "chip", "data-k": "testzeit-" + z, "aria-pressed": (testZeitWahl(p) || 0) === z ? "true" : "false",
+          onclick: () => { const w = ls.get("kt-testzeit", {}) || {}; w[p.id] = z; ls.set("kt-testzeit", w); render(); } }, z ? z + " Minuten" : "Ohne Zeit"))),
       h("ul", { class: "klein leise", style: "margin:0;padding-left:1.1rem" },
         h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
@@ -496,6 +499,7 @@ function viewProfil() {
       h("ul", { class: "klein" },
         h("li", null, h("strong", null, "Abrufen statt lesen. "), "Selbsttesten und verteiltes Wiederholen bringen am meisten, Markieren und Wiederlesen wenig (Dunlosky et al., 2013)."),
         h("li", null, h("strong", null, "Dreimal, dann mit Abstand. "), "Eine neue Karte gilt erst nach dreimal „Gewusst“ als gelernt und kommt nach 1, 3, 7, 14, 30 und 60 Tagen wieder (Rawson, Dunlosky & Sciartelli, 2013)."),
+        h("li", null, h("strong", null, "Auf die Klausur ausgerichtet. "), "Reicht ein Abstand über den Beginn des Endspurts hinaus, kommt die Karte oder Aufgabe schon dann wieder. So siehst du alles kurz vor der Klausur noch einmal."),
         h("li", null, h("strong", null, "Erst überlegen. "), "Wer sich zuerst ohne Auswahl erinnert, übt den Abruf statt das Ausschlussverfahren (Learning Scientists, 2018)."),
         h("li", null, h("strong", null, "Geraten zählt nicht. "), "Rückmeldung hilft gerade bei richtigen, aber unsicheren Antworten (Butler, Karpicke & Roediger, 2008). Geratene Treffer kommen deshalb wieder."),
         h("li", null, h("strong", null, "Spielerisch, aber ehrlich. "), "Punkte, Serie und Stempel verbessern Lernen und Motivation leicht (Sailer & Homner, 2020). XP gibt es nur für echten Abruf."),

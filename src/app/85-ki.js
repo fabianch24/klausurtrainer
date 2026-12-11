@@ -126,7 +126,7 @@ const kiMarken = (t) => (String(t || "").match(KI_MARKE) || []).map((x) => x.tri
 const KI_BEWERTUNG = { richtig: ["gruen", "Richtig"], teilweise: ["gelb", "Teilweise richtig"], falsch: ["rot", "Falsch"] };
 function kiSchwaechen() {
   const a = S.ki.abfrage, p = a && (S.index.pruefungen || []).find((x) => x.id === a.pid); if (!p) return [];
-  const rang = (d) => { const e = S.prog.fragen[d.id]; return frageOffen(e) ? 0 : !e ? 2 : frageFaellig(e) ? 1 : 3; };
+  const rang = (d) => { const e = S.prog.fragen[d.id]; return frageOffen(e) ? 0 : !e ? 2 : frageFaellig(e, d.id) ? 1 : 3; };
   return modsVon(p).filter((m) => !a.mid || m.id === a.mid).flatMap((m) => [...(m.fragen || []), ...(m.aussagen || [])])
     .filter((d) => (a.nr == null || d.vl === a.nr) && !a.gefragt.includes(d.id) && rang(d) < 3 && !gemeldet(d.id))
     .map((d) => [rang(d), lernpaketHash(d.id + a.t), d]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).slice(0, 10)

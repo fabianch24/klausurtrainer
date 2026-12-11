@@ -38,5 +38,6 @@ if [ "$ART" = "voll" ]; then
   node tests/sprint_test.js # Begriffe-Sprint (ab 5.79)
   node tests/fokus_test.js # Fokus-Runde (ab 5.89)
   node tests/rueck_test.js # Karten andersherum (ab 5.90)
+  node tests/abstand_test.js # Klausurnahe Abstände (ab 5.94)
 fi
 echo "Alle Prüfungen bestanden ($ART)."
