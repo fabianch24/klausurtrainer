@@ -686,6 +686,7 @@ function sicherungLaden(datei) {
   datei.text().then((t) => { const d = JSON.parse(t); if (!d || !d.trainings) throw new Error();
     S.db.trainings = mische(S.db.trainings, d.trainings); if (d.essen) { S.db.essen = mische(S.db.essen || {}, d.essen); S.offen.add("essen"); } S.db.vorlagen = mische(S.db.vorlagen, d.vorlagen || {}); S.db.uebungen = mische(S.db.uebungen, d.uebungen || {});
     S.db.koerper = mische(S.db.koerper || {}, d.koerper || {}); S.db.notizen = mische(S.db.notizen || {}, d.notizen || {}); koerperBilderLaden(d.koerperbilder); // ab 3.64: Körperwerte, Notizen, Fotos
+    if (d.plan && typeof d.plan === "object" && (!S.db.plan || (d.plan.t || 0) > (S.db.plan.t || 0))) S.db.plan = d.plan; if (d.einst && (d.einst.t || 0) > (S.db.einst.t || 0)) S.db.einst = { ...S.db.einst, ...d.einst }; // ab 3.64.1: Plan und Einstellungen, wenn neuer
     for (const tr of Object.values(d.trainings)) if (tr && tr.start) S.offen.add("t-" + monatVon(tr.start));
     sichern(); S.hinweis = "Sicherung geladen."; render(); }).catch(() => { S.hinweis = "Diese Datei ist keine Kraftbuch-Sicherung."; render(); });
 }
