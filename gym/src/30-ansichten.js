@@ -56,7 +56,7 @@ function zeige(ansicht, para, o) {
   // Ziel-Scrollstelle: zurück = wie vorher, neuer Reiter = wo man dort zuletzt war, neue Detailseite = oben
   let y = o.y; if (y == null && !vor && !o.oben) { const z = S.tabPos[posKey(ansicht, para)]; if (z) { y = z.y; S.mehrMindest = Math.max(S.mehrMindest || 0, z.n || 0); } }
   S.richtung = o.zurueck ? "zurueck" : vor ? "vor" : "reiter";
-  S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; merkeAnsicht(); render(); scrollZu(y || 0); posMerken();
+  S.ansicht = ansicht; S.para = para || {}; S.dialog = null; S.neuAnsicht = true; S.zielBearbeiten = false; merkeAnsicht(); render(); scrollZu(y || 0); posMerken();
 }
 // Reiter antippen wie in nativen Apps: in einer Unterseite zurück zur Wurzel des Reiters, auf der Wurzel nach oben scrollen
 function reiterTippen(id, aktivTab) {
@@ -552,6 +552,7 @@ function viewUebung() {
     h("div", { class: "rekorde" }, [["Höchstgewicht", r.kg, "kg"], ["Geschätztes Maximum", r.e1rm, "kg"], ["Bester Satz", r.satz, ""]].map(([t, w, e]) =>
       h("div", { class: "karte rekord-karte" }, h("span", { class: "klein leise" }, t), h("strong", { class: "zahl gross" }, !w ? "–" : typeof w === "object" ? kgText(w.kg) + "×" + w.wdh : kgText(Math.round(w * 2) / 2), w && e ? h("small", null, " " + e) : null)))),
     stagnationTeil(u.id),
+    zielTeil(u, r), // ab 3.46
     h("section", { class: "karte" }, h("div", { class: "zeile umbruch" }, h("h2", { class: "dehn" }, "Verlauf"),
       h("div", { class: "segment", role: "group", "aria-label": "Kurve" }, [["e1rm", "Maximum"], ["kg", "Gewicht"], ["vol", "Volumen"]].map(([k, t]) => h("button", { type: "button", "data-k": "mass-" + k, "aria-pressed": mass === k ? "true" : "false", onclick: () => { S.para.mass = k; render(); } }, t)))),
       v.length >= 2 ? kurve(v, mass) : leer(v.length ? "Nach dem nächsten Training mit dieser Übung siehst du hier die Kurve." : "Noch keine Sätze mit dieser Übung."),

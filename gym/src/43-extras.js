@@ -321,3 +321,28 @@ function jahresRaster(jahr) {
   return h("section", { class: "karte stapel", "data-k": "rb-raster" }, h("h2", null, "Dein Jahr in Tagen"), svg,
     h("div", { class: "zeile klein leise jr-legende" }, "weniger", [0, 1, 2, 3].map((s) => h("i", { class: "jr-punkt s" + s })), "mehr Sätze"));
 }
+
+// Ziel je Übung mit Prognose (ab 3.46; Strong und Hevy kennen keine Prognose): Zielgewicht für das geschätzte Maximum (einst.ziele[uid]).
+// Die Prognose legt eine Gerade durch das Maximum der letzten 90 Tage (kleinste Quadrate) und rechnet, wann sie das Ziel erreicht.
+function zielPrognose(uid, ziel) {
+  const v = verlaufUebung(uid).filter((d) => d.t >= jetzt() - 90 * 864e5); if (v.length < 3) return { text: "Für eine Prognose braucht es 3 Trainings mit dieser Übung in den letzten 90 Tagen." };
+  const n = v.length, mx = v.reduce((a, d) => a + d.t, 0) / n, my = v.reduce((a, d) => a + d.e1rm, 0) / n;
+  const steig = v.reduce((a, d) => a + (d.t - mx) * (d.e1rm - my), 0) / (v.reduce((a, d) => a + (d.t - mx) ** 2, 0) || 1), jetztWert = my + steig * (jetzt() - mx);
+  const proMonat = steig * 30 * 864e5; if (!(proMonat > 0.05)) return { text: "Gerade geht es nicht nach oben. Mit Fortschritt erscheint hier, wann du das Ziel etwa erreichst.", proMonat };
+  const wann = jetzt() + (ziel - jetztWert) / steig; if (wann <= jetzt()) return { text: "Fast geschafft: Nach deinem Trend bist du schon da.", proMonat };
+  const d = new Date(wann), monate = (wann - jetzt()) / (30 * 864e5);
+  return { text: monate > 24 ? "Nach deinem Trend dauert das noch über zwei Jahre. Kleinere Zwischenziele motivieren oft mehr." : "Nach deinem Trend (+" + kgText(Math.round(proMonat * 10) / 10) + " kg im Monat) etwa im " + ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][d.getMonth()] + " " + d.getFullYear() + ".", proMonat, wann };
+}
+function zielTeil(u, r) {
+  if (standardBereich(u.id).einheit !== "wdh" || u.geraet === "kg") return null;
+  const E = S.db.einst, ziele = E.ziele || {}, ziel = ziele[u.id], aktuell = r.e1rm || 0;
+  const setzen = (wert) => { const z = zahl(wert); E.ziele = { ...(E.ziele || {}) }; if (z > 0 && z < 1000) E.ziele[u.id] = z; else delete E.ziele[u.id]; E.t = jetzt(); sichern(); S.zielBearbeiten = false; render(); };
+  if (!ziel || S.zielBearbeiten) { const feld = h("input", { class: "zahl-eingabe", inputmode: "decimal", "data-k": "ziel-kg", placeholder: aktuell ? kgText(Math.ceil((aktuell * 1.1) / 2.5) * 2.5) : "kg", "aria-label": "Ziel für das Maximum in kg", value: ziel ? kgText(ziel) : null });
+    return h("section", { class: "karte stapel", "data-k": "ziel" }, h("h2", null, "Ziel"), h("p", { class: "klein leise" }, "Welches Maximum (eine Wiederholung) willst du schaffen? Das Kraftbuch zeigt dir den Weg und wann du es nach deinem Trend etwa erreichst."),
+      h("div", { class: "zeile" }, feld, h("span", { class: "leise" }, "kg"), knopf("Ziel setzen", () => setzen(feld.value), "ziel-setzen", "klein haupt"), ziel ? knopf("Entfernen", () => setzen(0), "ziel-weg", "klein zweit") : null)); }
+  const v = verlaufUebung(u.id), start = v.length ? v[0].e1rm : 0, anteil = Math.max(0, Math.min(1, ziel > start ? (aktuell - start) / (ziel - start) : aktuell >= ziel ? 1 : 0)), p = zielPrognose(u.id, ziel), da = aktuell >= ziel;
+  return h("section", { class: "karte stapel", "data-k": "ziel" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Ziel: " + kgText(ziel) + " kg"), h("button", { type: "button", class: "text-knopf klein", "data-k": "ziel-aendern", onclick: () => { S.zielBearbeiten = true; render(); } }, "Ändern")),
+    h("div", { class: "ziel-balken" + (da ? " da" : "") }, h("i", { style: "width:" + Math.round(anteil * 100) + "%" })),
+    h("div", { class: "zeile klein" }, h("span", { class: "leise dehn" }, "Start " + kgText(Math.round(start * 2) / 2) + " kg"), h("strong", null, "jetzt " + kgText(Math.round(aktuell * 2) / 2) + " kg")),
+    h("p", { class: "klein", "data-k": "ziel-prognose" }, da ? "Geschafft! Zeit für ein neues Ziel." : p.text));
+}

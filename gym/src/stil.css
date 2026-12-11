@@ -1059,3 +1059,8 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .jr-punkt.s1 { background: color-mix(in srgb, var(--blau) 35%, var(--blatt-2)); }
 .jr-punkt.s2 { background: color-mix(in srgb, var(--blau) 65%, var(--blatt-2)); }
 .jr-punkt.s3 { background: var(--blau); }
+/* ab 3.46: Ziel je Übung */
+.ziel-balken { height: 12px; border-radius: 6px; background: var(--blatt-2); overflow: hidden; }
+.ziel-balken i { display: block; height: 100%; border-radius: 6px; background: linear-gradient(90deg, color-mix(in srgb, var(--blau) 60%, #fff), var(--blau)); }
+.ziel-balken.da i { background: linear-gradient(90deg, #34d399, #059669); }
+[data-k="ziel"] .zahl-eingabe { width: 96px; }
