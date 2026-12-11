@@ -325,6 +325,7 @@ function jahresRaster(jahr) {
 // Ziel je Übung mit Prognose (ab 3.46; Strong und Hevy kennen keine Prognose): Zielgewicht für das geschätzte Maximum (einst.ziele[uid]).
 // Die Prognose legt eine Gerade durch das Maximum der letzten 90 Tage (kleinste Quadrate) und rechnet, wann sie das Ziel erreicht.
 function zielPrognose(uid, ziel) {
+  if (stagnation(uid)) return { text: "Gerade stagniert dein Maximum (siehe oben). Mit neuem Fortschritt erscheint hier wieder eine Prognose." };
   const v = verlaufUebung(uid).filter((d) => d.t >= jetzt() - 90 * 864e5); if (v.length < 3) return { text: "Für eine Prognose braucht es 3 Trainings mit dieser Übung in den letzten 90 Tagen." };
   const n = v.length, mx = v.reduce((a, d) => a + d.t, 0) / n, my = v.reduce((a, d) => a + d.e1rm, 0) / n;
   const steig = v.reduce((a, d) => a + (d.t - mx) * (d.e1rm - my), 0) / (v.reduce((a, d) => a + (d.t - mx) ** 2, 0) || 1), jetztWert = my + steig * (jetzt() - mx);

@@ -732,7 +732,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('uebung', { id: 'bankdruecken' }); }); await p.waitForSelector(k('kraftrechner'));
     const rechner = await p.textContent(k('kraftrechner'));
     await p.fill(k('ziel-kg'), '100'); await p.click(k('ziel-setzen')); await p.waitForSelector(k('ziel-aendern'));
-    ok(await p.evaluate(() => window.__kb.S.db.einst.ziele.bankdruecken) === 100 && /Ziel: 100 kg/.test(await p.textContent(k('ziel'))) && /nicht nach oben/.test(await p.textContent(k('ziel-prognose'))) && (await layout(p)).length === 0, breite + ' px: Ziel je Übung gesetzt, ohne Aufwärtstrend keine Prognose');
+    ok(await p.evaluate(() => window.__kb.S.db.einst.ziele.bankdruecken) === 100 && /Ziel: 100 kg/.test(await p.textContent(k('ziel'))) && /stagniert/.test(await p.textContent(k('ziel-prognose'))) && (await layout(p)).length === 0, breite + ' px: Ziel je Übung gesetzt, bei Stagnation keine Prognose ' + (await p.textContent(k('ziel-prognose'))));
     ok(/Seit 4 Trainings/.test(await p.textContent(k('stagnation'))) && /Bank auf Stufe 3/.test(await p.inputValue(k('notiz-uebung'))), breite + ' px: Stagnation erkannt (4 Trainings ohne neues Maximum), Notiz in der Übung');
     ok(/1\s*87,5 kg/.test(rechner.replace(/\s+/g, ' ')) && /8\s*70 kg/.test(rechner.replace(/\s+/g, ' ')) && (await layout(p)).length === 0, breite + ' px: Kraftrechner rechnet aus dem Maximum (70×8 → 87,5 kg) und passt ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('fortschritt')); await p.waitForSelector(k('rueckblick-auf'));
