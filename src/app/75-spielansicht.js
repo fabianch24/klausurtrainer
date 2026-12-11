@@ -173,7 +173,7 @@ function viewKlausurErgebnis() {
     return h("div", { class: "rev-eintrag " + (ok ? (it.geraten ? "geraten" : "ok") : "falsch") },
       h("button", { "data-k": "rev-" + nr, "aria-expanded": auf ? "true" : "false", onclick: () => { E.offen[it.id] = !auf; render(); } }, ic(ok ? (it.geraten ? "lampe" : "check") : "x"), h("span", { class: "dehn klein", style: "flex:1" }, h("span", { class: "mono leiser" }, pad(nr + 1) + " "), inline(q.frage.length > 110 && !auf ? q.frage.slice(0, 108) + " …" : q.frage))),
       auf ? h("div", { class: "inhalt" }, h("ul", null, it.order.map((oi) => { const r = q.richtig.includes(oi), g = it.sel.includes(oi); return h("li", { class: r ? "r" : g ? "f" : "" }, inline(q.antworten[oi]), g ? " (deine Wahl)" : ""); })),
-        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", null, folieChip(q))) : null);
+        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, folieChip(q), merkKnopf(it.id, render, "rev-merken-" + nr))) : null); // Stern ab 6.15
   });
   const kachel = (cls, titel, icon, inhalt) => h("div", { class: "kachel " + cls }, h("span", { class: "oben" }, titel), h("span", { class: "wert" }, ic(icon), inhalt));
   return [h("section", { class: "ergebnis", "data-k": "ergebnis", style: "padding-top:4px" }, figur(quote >= 80 ? "jubel" : quote >= 50 ? "froh" : "mut"),
@@ -182,6 +182,7 @@ function viewKlausurErgebnis() {
       meldungen(E)),
     falsche.length ? knopf("Fehler jetzt üben · " + falsche.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: falsche.slice(0, 20).map((it) => schritt(it.id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
     knopf("Zur Prüfungsseite", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
+    falscheMerkenKnopf(falsche.map((it) => it.id)), // ab 6.15
     testNachVorlesung(E), // ab 5.99
     h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("span", { class: "label" }, "Auswertung"),
       falsche.length ? h("div", { class: "segment" }, h("button", { "data-k": "rev-alle", "aria-pressed": E.nurFehler ? "false" : "true", onclick: () => { E.nurFehler = false; render(); } }, "Alle"), h("button", { "data-k": "rev-fehler", "aria-pressed": E.nurFehler ? "true" : "false", onclick: () => { E.nurFehler = true; render(); } }, "Fehler und Geratenes")) : null),

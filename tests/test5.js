@@ -344,6 +344,14 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok((await page.textContent(k('ergebnis'))).includes('15 von 20 richtig'), 'Test ausgewertet: 15 von 20, davon 1 geraten');
   await page.click(k('rev-fehler')); ok(await page.locator('.rev-eintrag').count() === 6, 'Auswertung: Filter zeigt 5 Fehler und 1 Geratenes');
   await page.click(k('rev-0')).catch(() => {}); await breit(page, 'Auswertung');
+  // ab 6.15: Stern in der Auswertung und „Fehler merken“
+  if (!(await page.locator('.rev-eintrag .merk-knopf').count())) await page.locator('.rev-eintrag > button').first().click();
+  ok(await page.locator('.rev-eintrag .merk-knopf').count() === 1, 'Auswertung: aufgeklappte Aufgabe hat „Merken“');
+  ok(/Fehler merken · 6/.test(await page.textContent(k('falsche-merken'))), 'Knopf „Fehler merken · 6“');
+  await page.click(k('falsche-merken')); await page.waitForSelector(k('falsche-gemerkt'));
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kt-merk') || '[]').length) === 6, '„Fehler merken“ setzt 6 Aufgaben auf die Merkliste');
+  ok(await page.getAttribute('.rev-eintrag .merk-knopf', 'aria-pressed') === 'true', 'Stern in der Auswertung zeigt „Gemerkt“');
+  await breit(page, 'Auswertung mit gemerkten Fehlern');
   await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.einheit');
   ok(true, '„Fehler jetzt üben“ startet und lässt sich abbrechen');
   // Lernpaket für ChatGPT (ab 5.28): eine Datei mit Anleitung, unsicheren Fragen und allen Lektionen

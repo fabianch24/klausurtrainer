@@ -71,3 +71,13 @@ function fehlRueckblick(E, p) {
           ki ? h("button", { class: "text-knopf klein", "data-k": "fr-erklaeren-" + id, onclick: () => erklaerenLassen(p, id) }, ic("chat"), "Erklären") : null));
     })));
 }
+// ab 6.15: nach einem Test alle falschen (und geratenen) Aufgaben auf einmal merken
+function falscheMerkenKnopf(ids) {
+  ids = ids.filter((id) => S.items[id]);
+  if (!ids.length) return null;
+  const neu = ids.filter((id) => !gemerkt(id));
+  if (!neu.length) return h("p", { class: "mini leise", style: "text-align:center;margin:0", "data-k": "falsche-gemerkt" }, ic("stern"), " Alle Fehler sind auf deiner Merkliste.");
+  return h("button", { class: "text-knopf klein merk-knopf", "data-k": "falsche-merken", style: "align-self:center",
+    onclick: () => { const m = merkListe(); for (const id of neu) if (!m.includes(id)) m.push(id); ls.set("kt-merk", m.slice(-MERK_MAX)); toast(mehrzahl(neu.length, "Aufgabe", "Aufgaben") + " gemerkt."); render(); } },
+    ic("stern"), "Fehler merken · " + neu.length);
+}
