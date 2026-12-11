@@ -711,3 +711,17 @@ function konfetti() {
     requestAnimationFrame(schritt); };
   requestAnimationFrame(schritt);
 }
+
+// Erinnerung an eine Sicherung (ab 3.63). Ohne Anmeldung liegen alle Trainings nur in diesem Browser; löscht Safari die Website-Daten
+// (bei Web-Apps, die lange nicht geöffnet wurden, möglich), sind sie weg. Ab 5 Trainings und wenn die letzte Sicherung länger als 30 Tage
+// her ist, eine Karte unter der Hauptaktion: anmelden (dann gleicht die App online ab) oder als Datei sichern. „Später“ = 7 Tage Ruhe.
+// Merker nur im Browser (kb-gesichert, kb-sicherung-spaeter), weil es um genau dieses Gerät geht.
+function sicherungKarte() {
+  if (S.nutzer || ls.get("kb-angemeldet", false) || trainingsNeu().length < 5) return null;
+  const t = jetzt(); if (t - (ls.get("kb-gesichert", 0) || 0) < 30 * TAG || t - (ls.get("kb-sicherung-spaeter", 0) || 0) < 7 * TAG) return null;
+  return h("section", { class: "karte stapel eng sicherung-karte", "data-k": "sicherung-karte" },
+    h("strong", null, trainingsNeu().length + " Trainings liegen nur auf diesem Handy"),
+    h("p", { class: "klein leise" }, "Melde dich an, dann sind sie online gesichert und auf jedem Gerät da. Oder speichere eine Sicherung als Datei."),
+    h("div", { class: "zeile umbruch" }, knopf("Anmelden", () => anmelden(), "sicherung-anmelden", "haupt klein"), knopf("Als Datei", () => { sicherungSpeichern(); render(); }, "sicherung-datei", "zweit klein"),
+      knopf("Später", () => { ls.set("kb-sicherung-spaeter", jetzt()); render(); }, "sicherung-spaeter", "text-knopf klein")));
+}

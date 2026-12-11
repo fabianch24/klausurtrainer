@@ -1155,3 +1155,6 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 
 /* Konfetti bei Rekorden (ab 3.61) */
 .konfetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 9999; }
+
+/* Erinnerung an eine Sicherung (ab 3.63) */
+.sicherung-karte { border-left: 4px solid #d97706; }

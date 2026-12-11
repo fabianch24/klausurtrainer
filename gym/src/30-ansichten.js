@@ -221,6 +221,7 @@ function viewStart() {
       : [knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "haupt breit"), planTeil]),
     leichtKarte(false), // ab 3.55: Vorschlag erst nach der Hauptaktion
     monatKarte(), // ab 3.60
+    sicherungKarte(), // ab 3.63
     erholungKarte(), // ab 3.39: nach der Hauptaktion, vor den Vorlagen
     // ab 3.24: Vorlagen vor „Essen heute“ (Training ist die Hauptsache der Seite); „Neue Vorlage“ als Textknopf
     h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlage-neu", onclick: () => neueVorlage() }, "Neue Vorlage")),
@@ -677,6 +678,7 @@ function viewMehr() {
 function sicherungSpeichern() {
   const blob = new Blob([JSON.stringify(S.db, null, 1)], { type: "application/json" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Sicherung " + new Date().toISOString().slice(0, 10) + ".json" });
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  ls.set("kb-gesichert", jetzt()); // ab 3.63: für die Erinnerung ohne Anmeldung
 }
 function sicherungLaden(datei) {
   if (!datei) return;
