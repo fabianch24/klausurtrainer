@@ -790,3 +790,28 @@ function neueErfolgeTeil(D) {
   return h("div", { class: "neue-erfolge", "data-k": "neue-erfolge" }, n.map((e) => h("div", { class: "zeile neuer-erfolg" }, h("span", { class: "medaille klein-medaille" }, ic(e.icon)),
     h("span", { class: "stapel eng dehn" }, h("strong", null, "Neuer Erfolg: " + e.name), h("span", { class: "klein leise" }, e.text)))));
 }
+
+// Wenig Zeit (ab 3.71, Vorbild: Fitbod lässt die Dauer von 15 bis 90 Minuten wählen). Knopf mit Uhr neben „Starten“: 30, 45 oder 60 Minuten.
+// kurzVorlage streicht erst Sätze bei den hinteren Übungen (bis 2 je Übung), dann hintere Übungen (mindestens 2 bleiben), bis die grobe
+// Dauer (je Satz 45 s plus Pause) passt. Das Training trägt tr.kurz und schlägt keine Planänderungen vor.
+function kurzSek(ue) { return ue.reduce((a, x) => a + (x.saetze || 3) * (45 + pauseVon(x)), 0); }
+function kurzVorlage(v, min) {
+  const ue = v.uebungen.map((x) => ({ ...x, saetze: x.saetze || 3 })), ziel = min * 60;
+  while (kurzSek(ue) > ziel) {
+    let i = ue.length - 1; while (i >= 0 && ue[i].saetze <= 2) i--;
+    if (i >= 0) ue[i].saetze--; else if (ue.length > 2) ue.pop(); else break;
+  }
+  return { ...v, uebungen: ue };
+}
+function kurzStarten(v, min) { S.kurzFuer = null; starteTraining(kurzVorlage(v, min)); if (S.aktiv) { S.aktiv.kurz = min; sichern(); } }
+function kurzKnopf(v) {
+  if (!v || v.mobility || kurzSek(v.uebungen) <= 35 * 60) return null;
+  return h("button", { type: "button", class: "text-knopf hell klein kurz-knopf", "data-k": "kurz-" + v.id, "aria-label": "Wenig Zeit: kürzer trainieren", "aria-expanded": S.kurzFuer === v.id ? "true" : "false",
+    onclick: () => { S.kurzFuer = S.kurzFuer === v.id ? null : v.id; render(); } }, ic("uhr"));
+}
+function kurzWahl(v) {
+  if (!v || S.kurzFuer !== v.id) return null; const voll = kurzSek(v.uebungen) / 60;
+  return h("div", { class: "kurz-wahl", "data-k": "kurz-wahl-" + v.id }, h("span", { class: "klein" }, "Wenig Zeit? Starten mit"),
+    [30, 45, 60].filter((m) => m < voll - 5).map((m) => { const k = kurzVorlage(v, m), n = k.uebungen.reduce((a, x) => a + x.saetze, 0);
+      return h("button", { type: "button", class: "kurz-chip", "data-k": "kurz-" + m + "-" + v.id, onclick: () => kurzStarten(v, m) }, h("strong", null, m + " min"), h("span", { class: "mini" }, k.uebungen.length + " Übungen, " + n + " Sätze")); }));
+}

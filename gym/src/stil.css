@@ -1178,3 +1178,9 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 .neue-erfolge { display: flex; flex-direction: column; gap: 8px; }
 .neuer-erfolg { gap: 12px; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, #f5a623 14%, var(--blatt)); text-align: left; }
 .klein-medaille { width: 44px; height: 44px; flex: none; color: #fff; background: radial-gradient(circle at 30% 25%, #ffe08a, #f5a524 45%, #b45309 100%); box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .35); }
+
+/* Wenig Zeit (ab 3.71) */
+.kurz-knopf { min-height: 34px; min-width: 34px; padding: 4px 8px; }
+.kurz-wahl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.kurz-wahl > .klein { width: 100%; opacity: .9; }
+.kurz-chip { display: flex; flex-direction: column; align-items: flex-start; gap: 0; padding: 6px 12px; border-radius: 12px; border: 0; background: rgba(255, 255, 255, .9); color: #111; font: inherit; cursor: pointer; }

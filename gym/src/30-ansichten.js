@@ -207,7 +207,7 @@ function viewStart() {
     h("div", { class: "zeile" }, h("span", { class: "klein fett leise dehn" }, "Als Nächstes in deinem Plan"),
       h("button", { type: "button", class: "text-knopf hell", "data-k": "plan-ansehen", onclick: () => zeige("meinplan") }, "Ganzer Plan")), h("h2", { class: "gross-titel" }, naechste.name),
     h("p", { class: "klein leise" }, naechste.uebungen.map((x) => uebung(x.u).name).join(" · ")),
-    h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, dauerSchaetzung(naechste)), knopf("Starten", () => starteTraining(naechste), "naechstes-start", "weiss")))
+    h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, dauerSchaetzung(naechste)), kurzKnopf(naechste), knopf("Starten", () => starteTraining(naechste), "naechstes-start", "weiss")), kurzWahl(naechste))
     : h("article", { class: "kachel held farbe-2", "data-k": "plan-cta" }, h("h2", { class: "gross-titel" }, "Dein Trainingsplan"),
       h("p", { class: "leise" }, "Fünf kurze Fragen, dann stellt das Kraftbuch dir Trainingstage mit Übungen, Sätzen und Wiederholungsbereichen zusammen."),
       h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-erstellen", "weiss")));
@@ -254,7 +254,7 @@ function vorlageKachel(v) {
   return h("article", { class: "kachel vorlage farbe-" + farbeVon(v), "data-k": "vorlage-" + v.id },
     h("div", { class: "zeile" }, h("h3", { class: "dehn" }, v.name), h("button", { type: "button", class: "text-knopf hell", "data-k": "vorlage-bearbeiten-" + v.id, onclick: () => zeige("vorlage", { id: v.id }) }, "Bearbeiten")),
     h("p", { class: "klein leise" }, namen.slice(0, 4).join(" · ") + (namen.length > 4 ? " und " + (namen.length - 4) + " mehr" : "")),
-    h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, (tr ? "zuletzt " + datumText(tr.start) : "noch nicht gemacht") + " · " + dauerSchaetzung(v)), knopf("Starten", () => starteTraining(v), "vorlage-start-" + v.id, "klein weiss")));
+    h("div", { class: "zeile" }, h("span", { class: "klein leise dehn" }, (tr ? "zuletzt " + datumText(tr.start) : "noch nicht gemacht") + " · " + dauerSchaetzung(v)), kurzKnopf(v), knopf("Starten", () => starteTraining(v), "vorlage-start-" + v.id, "klein weiss")), kurzWahl(v)); /* ab 3.71 wenig Zeit */
 }
 const farbeVon = (v) => v.farbe || (Array.from(String(v.id)).reduce((a, c) => a + c.charCodeAt(0), 0) % 6) + 1;
 // Dauer grob: je Satz etwa 45 Sekunden Arbeit plus die Pause

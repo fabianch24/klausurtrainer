@@ -731,6 +731,14 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { delete window.__kb.S.db.trainings.er1; window.__kb.render(); });
     await p.click(k('wochenziel'));
     ok(/Ziel 4×/.test(await p.textContent(k('wochenziel'))) && await p.evaluate(() => window.__kb.S.db.einst.wochenziel) === 4 && (await layout(p)).length === 0, breite + ' px: Wochenziel änderbar und gespeichert, Startseite passt ' + JSON.stringify(await layout(p)));
+    // ab 3.71: wenig Zeit
+    const voll = await p.evaluate(() => window.__kb.S.db.vorlagen['start-push'].uebungen.reduce((a, x) => a + (x.saetze || 3), 0));
+    await p.click(k('kurz-start-push')); await p.waitForSelector(k('kurz-30-start-push'));
+    ok((await layout(p)).length === 0, breite + ' px: Auswahl „Wenig Zeit“ passt ' + JSON.stringify(await layout(p)));
+    await p.click(k('kurz-30-start-push')); await p.waitForSelector(k('ok-0-0'));
+    const kurz = await p.evaluate(() => { const A = window.__kb.S.aktiv; return { kurz: A.kurz, n: A.uebungen.reduce((a, x) => a + x.saetze.length, 0), sek: A.uebungen.reduce((a, x) => a + x.saetze.length * (45 + (x.pause || 90)), 0) }; });
+    ok(kurz.kurz === 30 && kurz.n < voll, breite + ' px: 30-Minuten-Fassung mit ' + kurz.n + ' statt ' + voll + ' Sätzen');
+    await p.evaluate(() => { const K = window.__kb; K.S.aktiv = null; K.zeige('training'); });
     // ab 3.54: leichte Woche halbiert die Arbeitssätze, erster Satz etwa 10 Prozent leichter, Plan bleibt unverändert
     const saetzeNormal = await p.evaluate(() => (window.__kb.S.db.vorlagen['start-push'].uebungen[0].saetze || 3));
     await p.evaluate(() => { const E = window.__kb.S.db.einst; E.leicht = { ab: Date.now(), bis: Date.now() + 7 * 864e5 }; window.__kb.render(); });
