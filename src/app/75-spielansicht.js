@@ -130,7 +130,7 @@ function viewErgebnis() {
     E.einstufung ? h("p", { class: "blatt klein einst-ergebnis " + (E.einstufung.ok ? "ok" : "noch"), "data-k": "einstufung-ergebnis" },
       E.einstufung.ok ? (E.einstufung.n ? "Sitzt! " + mehrzahl(E.einstufung.n, "Lektion", "Lektionen") + " aus Vorlesung " + E.einstufung.nr + " sind jetzt abgehakt." : "Sitzt! Vorlesung " + E.einstufung.nr + " war schon geschafft.")
         : mehrzahl(E.einstufung.fehler, "Fehler", "Fehler") + ", da lohnt sich der Lernpfad. Die Lektionen von Vorlesung " + E.einstufung.nr + " bleiben offen.") : null,
-    meldungen(E))),
+    meldungen(E), fehlRueckblick(E, p))),
     h("div", { class: "spiel-fuss" }, h("div", { class: "innen" },
       z && E.key ? knopf("Nächste Lektion", () => { S.ergebnis = null; startePfadLektion(p, z.E, z.l); }, "naechste", "gross breit") : null,
       knopf(z && E.key ? "Zum Lernpfad" : "Weiter", zurPruefung, "fertig", "gross breit " + (z && E.key ? "zweit" : "")))));

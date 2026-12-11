@@ -39,6 +39,17 @@ async function spiele(page, falschBei) { let nr = 0; for (let i = 0; i < 60; i++
     ok(await p.evaluate(() => window.__kt.S.lektion.queue.length) === 6, w + ': Einstufung mit 6 Aufgaben');
     await spiele(p, [0, 1]);
     ok(/bleiben offen/.test(await p.textContent(k('einstufung-ergebnis'))), w + ': mit 2 Fehlern bleiben die Lektionen offen');
+    // ab 6.14: „Saß noch nicht“ mit Lösung und Stern
+    ok(await p.locator(k('fehl-rueck')).count() === 1, w + ': Ergebnis zeigt „Saß noch nicht“');
+    await p.click(k('fehl-rueck') + ' summary');
+    ok(await p.locator(k('fehl-rueck') + ' .fh-eintrag').count() === 2, w + ': beide falschen Aufgaben mit Lösung');
+    ok(/2 Aufgaben saßen noch nicht/.test(await p.textContent(k('fehl-rueck') + ' summary')), w + ': Überschrift zählt richtig');
+    await layout(p, w + ': Ergebnis mit „Saß noch nicht“');
+    const fr = await p.getAttribute(k('fehl-rueck') + ' .merk-knopf', 'data-k');
+    await p.click(k(fr));
+    ok(await p.getAttribute(k(fr), 'aria-pressed') === 'true', w + ': Stern im Ergebnis merkt die Aufgabe');
+    ok(await p.evaluate(() => document.querySelector('[data-k="fehl-rueck"]').open), w + ': Liste bleibt nach dem Stern offen');
+    await p.evaluate(() => localStorage.removeItem('kt-merk'));
     const offen1 = await p.evaluate((z) => window.__kt.S.einheiten[z.mid].find((e) => e.nr === z.nr).lektionen.filter((l) => !window.__kt.S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid]).length, z);
     ok(offen1 >= z.n - 0, w + ': keine Lektion abgehakt');
     // alles richtig: abgehakt

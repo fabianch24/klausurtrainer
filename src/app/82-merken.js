@@ -9,9 +9,9 @@ function merkUmschalten(id) {
   ls.set("kt-merk", m.slice(-MERK_MAX));
   toast(i >= 0 ? "Nicht mehr gemerkt" : "Gemerkt. Du findest sie auf der Prüfungsseite.");
 }
-function merkKnopf(id, neuZeichnen) {
+function merkKnopf(id, neuZeichnen, k) {
   const an = gemerkt(id);
-  return h("button", { class: "text-knopf klein merk-knopf" + (an ? " an" : ""), "data-k": "merken", "aria-pressed": an ? "true" : "false",
+  return h("button", { class: "text-knopf klein merk-knopf" + (an ? " an" : ""), "data-k": k || "merken", "aria-pressed": an ? "true" : "false",
     onclick: () => { merkUmschalten(id); neuZeichnen(); } }, ic("stern"), an ? "Gemerkt" : "Merken");
 }
 function merkIds(p) {
@@ -47,4 +47,27 @@ function viewMerkliste(p) {
         h("button", { class: "text-knopf klein merk-knopf an kein-druck", "data-k": "merk-weg-" + id, onclick: () => { merkUmschalten(id); render(); } }, ic("stern"), "Nicht mehr merken"));
     })) : null,
     fuss()];
+}
+
+// ab 6.14: Im Ergebnis einer Lektion „Saß noch nicht“: die Aufgaben, die in dieser Runde falsch waren, mit Lösung,
+// Stern zum Merken und (wenn die KI an ist) „Erklären“, das den KI-Chat mit Frage und Lösung öffnet.
+function erklaerenLassen(p, id) {
+  const f = fehlerLoesung(id), ohne = (t) => String(t || "").replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim();
+  S.ergebnis = null; geh("ki");
+  kiSenden("Erklär mir kurz und verständlich (höchstens fünf Sätze), warum das die richtige Lösung ist, damit ich es mir für die Klausur " + p.kurz +
+    " merke. Frage: " + ohne(f.frage) + " Lösung: " + ohne(f.loesung) + (f.mehr ? " Hinweis aus dem Stoff: " + ohne(f.mehr) : ""));
+}
+function fehlRueckblick(E, p) {
+  const ids = (E.fehlIds || []).filter((id) => S.items[id]);
+  if (!ids.length) return null;
+  const ki = kiSichtbar();
+  return h("details", { class: "blatt fehl-rueck", "data-k": "fehl-rueck", open: !!E.fehlOffen, ontoggle: (e) => { E.fehlOffen = e.target.open; } },
+    h("summary", null, ic("liste"), h("span", { class: "dehn" }, mehrzahl(ids.length, "Aufgabe saß", "Aufgaben saßen") + " noch nicht"), h("span", { class: "mini leise" }, "mit Lösung")),
+    h("div", { class: "stapel", style: "gap:10px;margin-top:10px" }, ids.slice(0, 8).map((id) => {
+      const f = fehlerLoesung(id);
+      return h("div", { class: "fh-eintrag", "data-k": "fr-" + id }, h("p", { class: "klein fett" }, inline(f.frage)),
+        h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))),
+        h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, merkKnopf(id, render, "fr-merken-" + id),
+          ki ? h("button", { class: "text-knopf klein", "data-k": "fr-erklaeren-" + id, onclick: () => erklaerenLassen(p, id) }, ic("chat"), "Erklären") : null));
+    })));
 }

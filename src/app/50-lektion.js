@@ -62,7 +62,7 @@ function bewerte(stufe) { // 0 nicht gewusst, 1 unsicher, 2 gewusst
   const L = S.lektion, c = akt();
   if (!c || c.typ !== "k" || !c.offen) return;
   L.queue.shift(); c.n++; c.offen = false;
-  if (stufe === 0) c.fehl = true;
+  if (stufe === 0) { c.fehl = true; if (!c.neu && c.id) fehlMerken(L, c.id); }
   // Bei neuen Karten ist „nicht gewusst“ normal und kein Fehler der Lektion.
   if (stufe === 2) { c.ok++; L.fort++; punkte(XP.karte, { k: 1 }); treffer(true); ton("ok"); }
   else { treffer(false, stufe === 0 && !c.neu); ton("klick"); }
@@ -148,11 +148,13 @@ function meldungZuruecknehmen(id) {
   const m = S.prog.meldungen && S.prog.meldungen[id]; if (!m) return;
   S.prog.meldungen[id] = { ...m, weg: true, t: jetzt() }; meldungenSichern(); render();
 }
+function fehlMerken(L, id) { L.fehlIds = L.fehlIds || []; if (!L.fehlIds.includes(id) && S.items[id]) L.fehlIds.push(id); }
 function weiter() {
   const L = S.lektion, fb = L && L.fb;
   if (!fb) return;
   const st = L.queue.shift(); L.fb = null;
   if (fb.ok || st.wdh) L.fort++; else L.queue.push(schritt(st.id, true));
+  if (!fb.ok && st.id) fehlMerken(L, st.id); // ab 6.14: für „Saß noch nicht“ im Ergebnis
   naechster();
 }
 
@@ -198,7 +200,7 @@ function beendeLektion(abbruch) {
   S.lektion = null;
   if (abbruch) return geh("pruefung", { pid: L.pid });
   const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
-  S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key, einstufung: L.einstErgebnis || null };
+  S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key, einstufung: L.einstErgebnis || null, fehlIds: L.fehlIds || [] };
   ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
   wechsel(() => { render(); window.scrollTo(0, 0); });
 }

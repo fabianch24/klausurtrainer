@@ -1287,3 +1287,8 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .merk-knopf.an svg { fill: currentColor; }
 .merk-stern { display: inline-flex; color: var(--gelb); flex-shrink: 0; }
 .merk-stern svg { width: 22px; height: 22px; fill: currentColor; }
+/* ab 6.14: „Saß noch nicht“ im Ergebnis */
+.fehl-rueck { width: 100%; text-align: left; }
+.fehl-rueck summary { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; list-style: none; }
+.fehl-rueck summary::-webkit-details-marker { display: none; }
+.fehl-rueck summary svg { width: 18px; height: 18px; flex-shrink: 0; }
