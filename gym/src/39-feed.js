@@ -291,7 +291,7 @@ function postenDialog(D, zu) {
   const tr = S.db.trainings[D.id]; if (!tr) return null;
   if (!S.nutzer) return [h("h2", null, "Im Feed posten"), h("p", { class: "leise", "data-k": "posten-anmelden" }, "Melde dich mit Google an, dann kannst du dein Training posten."),
     knopf("Mit Google anmelden", anmelden, "posten-zu-mehr", "haupt breit"), knopf("Abbrechen", zu, "posten-zu", "text-knopf breit")];
-  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "posten-datei", onchange: async (e) => {
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "aria-label": "Foto wählen", tabindex: "-1", "data-k": "posten-datei", onchange: async (e) => {
     const f = e.target.files && e.target.files[0]; if (!f) return;
     D.bildLaedt = true; D.fehler = null; render();
     try { D.bild = await bildVerkleinern(f); if (!D.bild) D.fehler = "Das Foto ist zu groß. Nimm ein anderes."; }

@@ -121,7 +121,7 @@ function essenMakrosSetzen(id, m) {
 
 /* Ansichten */
 function essenFotoWahl(D, beschriftung, k) { // verstecktes Dateifeld; auf dem Handy bietet es Kamera oder Fotos an
-  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": k + "-datei", onchange: async (ev) => {
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "aria-label": "Foto wählen", tabindex: "-1", "data-k": k + "-datei", onchange: async (ev) => {
     const f = ev.target.files && ev.target.files[0]; if (!f) return;
     const D2 = D || (S.dialog = { art: "essen", zeit: jetzt() });
     D2.bildLaedt = true; D2.fehler = null; render();

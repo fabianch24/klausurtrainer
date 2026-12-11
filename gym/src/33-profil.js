@@ -72,7 +72,7 @@ function profilSpeichern(name, bild) {
 function profilDialog(D, zu) {
   if (D.name === undefined) D.name = (S.db.einst.profilName || meinName() || "").replace(/^Ich$/, "");
   if (D.bild === undefined) D.bild = meinBild();
-  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "profil-datei", onchange: async (e) => {
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "aria-label": "Foto wählen", tabindex: "-1", "data-k": "profil-datei", onchange: async (e) => {
     const f = e.target.files && e.target.files[0]; if (!f) return;
     e.target.value = "";
     try { D.zu = await zuschnittVorbereiten(f); D.fehler = null; } catch (x) { D.fehler = "Dieses Foto lässt sich nicht öffnen."; }

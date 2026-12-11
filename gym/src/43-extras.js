@@ -455,7 +455,7 @@ function bilderTeil() {
   if (karteAus("bilder")) return null; // ab 3.67 ausblendbar
   const liste = bildListe(), neu = liste[liste.length - 1];
   const vorher = liste.find((e) => e.id === S.bildVorher && e !== neu) || (liste.length > 1 ? liste[0] : null);
-  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "bild-datei", onchange: (ev) => { const f = ev.target.files && ev.target.files[0]; if (f) bildHinzu(f); } });
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "aria-label": "Foto wählen", tabindex: "-1", "data-k": "bild-datei", onchange: (ev) => { const f = ev.target.files && ev.target.files[0]; if (f) bildHinzu(f); } });
   const tage = vorher ? Math.round((neu.datum - vorher.datum) / 864e5) : 0;
   return h("section", { class: "karte stapel", "data-k": "bilder" },
     h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Fortschrittsfotos"), datei,
@@ -490,7 +490,7 @@ function muskelVerlaufTeil() {
   const schnitt = (k) => basis.length ? basis.reduce((s, w) => s + (w.n[k] || 0), 0) / basis.length : 0;
   const anteil = (k) => schnitt(k) / (RICHTWERT[k] || [10, 20])[0];
   const zuWenig = MUSKELN.filter(([k]) => anteil(k) < 0.5).sort((x, y) => anteil(x[0]) - anteil(y[0])).slice(0, 4).map(([, t]) => t);
-  const raster = h("div", { class: "mv-raster", "data-k": "mv-raster", style: "--n:" + wochen.length, role: "table", "aria-label": "Sätze pro Muskel und Woche, letzte 12 Wochen" },
+  const raster = h("div", { class: "mv-raster", "data-k": "mv-raster", style: "--n:" + wochen.length, role: "group", "aria-label": "Sätze pro Muskel und Woche, letzte 12 Wochen" },
     h("span", { class: "mv-kopf" }), wochen.map((w, i) => h("span", { class: "mv-kopf mini leise" }, i % 4 === (wochen.length - 1) % 4 /* ab 3.82: jede 4. Woche, sonst überlappen die Daten */ ? new Date(w.start).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) : "")), h("span", { class: "mv-kopf mini leise" }, "Ø"),
     MUSKELN.map(([k, t]) => [h("button", { type: "button", class: "mv-name klein" + (S.mvWahl === k ? " an" : ""), "data-k": "mv-name-" + k, "aria-expanded": S.mvWahl === k ? "true" : "false", onclick: () => { S.mvWahl = S.mvWahl === k ? null : k; render(); } }, t),
       wochen.map((w, i) => { const z = Math.round((w.n[k] || 0) * 2) / 2; return h("span", { class: "mv-zelle stufe-" + stufeVon(k, z) + (i === wochen.length - 1 ? " jetzt" : ""), title: t + ", Woche ab " + datumText(w.start) + ": " + kgText(z) + " Sätze" }); }),

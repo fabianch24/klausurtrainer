@@ -99,7 +99,7 @@ function kalender() {
     h("div", { class: "zeile" }, h("button", { type: "button", class: "rund klein-rund", "data-k": "kal-zurueck", "aria-label": "Monat davor", onclick: () => { S.kalMonat = versatz - 1; render(); } }, ic("links")),
       h("h2", { class: "dehn mitte", "data-k": "kal-monat" }, monatName),
       h("button", { type: "button", class: "rund klein-rund", "data-k": "kal-vor", "aria-label": "Nächster Monat", disabled: versatz >= 0, onclick: () => { S.kalMonat = Math.min(0, versatz + 1); render(); } }, ic("rechts"))),
-    h("div", { class: "kal-raster", role: "grid", "aria-label": "Trainingstage im " + monatName }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((w) => h("span", { class: "kal-kopf" }, w)), zellen),
+    h("div", { class: "kal-raster", role: "group", "aria-label": "Trainingstage im " + monatName }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((w) => h("span", { class: "kal-kopf" }, w)), zellen),
     h("p", { class: "klein leise mitte", "data-k": "kal-zahl" }, imMonat === 1 ? "1 Trainingstag in diesem Monat" : imMonat + " Trainingstage in diesem Monat"));
 }
 // Muskelkarte (ab 3.17, Fabian: „Trainingsvolumen als Muskel-Heatmap“): Vorder- und Rückseite, Farbe nach Sätzen der letzten 7 Tage im Vergleich zum Richtwert.
