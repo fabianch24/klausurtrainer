@@ -1116,3 +1116,10 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .mv-zelle { height: 16px; border-radius: 4px; }
 .mv-zelle.jetzt { opacity: .55; outline: 1.5px dashed currentColor; outline-offset: -1.5px; }
 .mv-schnitt { text-align: right; font-weight: 600; }
+
+/* Eiweiß-Zähler (ab 3.53) */
+.eiweiss-karte { gap: 14px; align-items: center; }
+.eiweiss-zeile { gap: 6px; align-items: center; }
+.eiweiss-zeile .zahl-eingabe { width: 80px; }
+.eiweiss-zeile .chip { cursor: pointer; background: none; color: var(--blau); font: inherit; font-size: 13px; font-weight: 700; padding: 4px 12px; }
+.ring-zahl b.eiweiss-zahl { font-size: 18px; }

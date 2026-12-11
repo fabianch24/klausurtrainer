@@ -485,3 +485,34 @@ function muskelVerlaufTeil() {
     zuWenig.length ? h("p", { class: "klein", "data-k": "mv-zuwenig" }, h("span", { class: "fett" }, "Kommt zu kurz: "), zuWenig.join(", ") + ". Im Schnitt am weitesten unter dem Richtwert.")
       : h("p", { class: "klein", "data-k": "mv-zuwenig" }, "Alle Muskeln bekommen im Schnitt mindestens die Hälfte des Richtwerts. Gut verteilt."));
 }
+
+// Eiweiß-Zähler (ab 3.53, Ideenliste; Vorbild: MacroFactor, aber nur das eine Makro, das fürs Krafttraining zählt). Im Blatt „Mahlzeit“
+// ein Feld für Gramm Eiweiß mit Schnellknöpfen, gespeichert in e.makros.eiweiss (quelle "hand"). Tagesziel 1,6 g je kg Körpergewicht
+// (Morton 2018: Nutzen flacht ab etwa 1,6 g/kg ab), ohne eingetragenes Gewicht 1,6 × 75 kg. Ring im Essen-Tagebuch, Kurzinfo auf der Trainingsseite.
+function eiweissZiel() { const g = gewichte(), kg = g.length ? g[g.length - 1].kg : 0; return { g: Math.round(1.6 * (kg || 75) / 5) * 5, geschaetzt: !kg }; }
+function eiweissHeute(liste) { return liste.reduce((s, e) => s + (e.makros && e.makros.eiweiss > 0 ? e.makros.eiweiss : 0), 0); }
+function eiweissUebernehmen(e, D) {
+  if (D.eiweiss == null) return; const roh = String(D.eiweiss).trim(), z = Math.round(zahl(roh));
+  if (!roh) { if (e.makros && e.makros.quelle === "hand") { const m = { ...e.makros }; delete m.eiweiss; e.makros = Object.keys(m).filter((k) => k !== "quelle" && k !== "t").length ? m : undefined; if (!e.makros) delete e.makros; } return; }
+  if (z >= 0 && z <= 400) e.makros = { ...(e.makros || {}), eiweiss: z, quelle: (e.makros && e.makros.quelle) || "hand", t: jetzt() };
+}
+function eiweissFeld(D) {
+  const feld = h("input", { class: "zahl-eingabe", inputmode: "numeric", "data-k": "essen-eiweiss", placeholder: "g", "aria-label": "Eiweiß in Gramm", oninput: (e) => { D.eiweiss = e.target.value; } });
+  feld.value = D.eiweiss || "";
+  const plus = (n) => h("button", { type: "button", class: "chip", "data-k": "eiweiss-plus-" + n, onclick: () => { D.eiweiss = String(Math.round(zahl(D.eiweiss || "0") || 0) + n); feld.value = D.eiweiss; } }, "+" + n);
+  return h("div", { class: "stapel eng" }, h("span", { class: "klein leise" }, "Eiweiß (freiwillig)"),
+    h("div", { class: "zeile umbruch eiweiss-zeile" }, feld, h("span", { class: "klein leise" }, "g"), plus(10), plus(20), plus(30)),
+    h("p", { class: "mini leise" }, "Grob reicht: 100 g Hähnchen oder Quark etwa 25 g, 3 Eier etwa 20 g, ein Shake etwa 25 g."));
+}
+function eiweissKurz(liste) { const n = eiweissHeute(liste); return n ? " · " + n + " / " + eiweissZiel().g + " g Eiweiß" : ""; }
+function eiweissKarte(alle) {
+  const heute = new Date(jetzt()); heute.setHours(0, 0, 0, 0);
+  const n = eiweissHeute(alle.filter((e) => e.zeit >= heute.getTime())), ziel = eiweissZiel();
+  const tage = []; for (let i = 6; i >= 1; i--) { const ab = heute.getTime() - i * TAG; tage.push(eiweissHeute(alle.filter((e) => e.zeit >= ab && e.zeit < ab + TAG))); }
+  const mitWert = tage.filter((x) => x > 0), schnitt = mitWert.length ? Math.round(mitWert.reduce((a, b) => a + b, 0) / mitWert.length) : 0;
+  return h("section", { class: "karte zeile eiweiss-karte", "data-k": "eiweiss-karte" },
+    h("div", { class: "ring-box", role: "img", "aria-label": n + " von " + ziel.g + " g Eiweiß heute" }, zielRing(n, ziel.g), h("span", { class: "ring-zahl zahl" }, h("b", { class: "eiweiss-zahl" }, String(n)), "g")),
+    h("div", { class: "stapel eng dehn" }, h("strong", null, "Eiweiß heute: " + n + " von " + ziel.g + " g"),
+      h("span", { class: "klein leise", "data-k": "eiweiss-info" }, n >= ziel.g ? "Ziel erreicht. Mehr bringt für die Muskeln kaum noch etwas." : "Noch " + (ziel.g - n) + " g. " + (ziel.geschaetzt ? "Ziel für 75 kg, trag im Fortschritt dein Gewicht ein." : "Ziel: 1,6 g pro kg Körpergewicht.")),
+      schnitt ? h("span", { class: "mini leise" }, "Schnitt der letzten Tage mit Einträgen: " + schnitt + " g") : null));
+}

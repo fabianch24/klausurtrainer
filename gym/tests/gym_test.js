@@ -525,6 +525,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!(await p.$('[data-k^="essen-makros-"]')), 'Keine Makros, solange keine geschätzt sind');
     await p.evaluate((id) => window.__kb.essenMakrosSetzen(id, { kcal: 650.4, eiweiss: 45, kohlenhydrate: 70, fett: 18 }), e1.id);
     ok(/Geschätzt: 650 kcal · 45 g Eiweiß/.test(await p.textContent(k('essen-makros-' + e1.id))), 'Vorbereitet: gespeicherte Makros erscheinen auf der Karte');
+    // ab 3.53: Eiweiß von Hand, Tagesziel 1,6 g/kg (ohne Gewicht 75 kg → 120 g)
+    await p.click(k('essen-bearbeiten-' + e2.id)); await p.waitForSelector(k('essen-eiweiss')); await p.click(k('eiweiss-plus-20')); await p.click(k('eiweiss-plus-20'));
+    ok((await layout(p)).length === 0, breite + ' px: Eiweißfeld passt ' + JSON.stringify(await layout(p)));
+    await p.click(k('essen-speichern')); await p.waitForFunction((id) => (window.__kb.S.db.essen[id].makros || {}).eiweiss === 40, e2.id);
+    ok(/85 von 120 g/.test(await p.textContent(k('eiweiss-karte'))) && /40 g Eiweiß/.test(await p.textContent(k('essen-makros-' + e2.id))) && !/Geschätzt/.test(await p.textContent(k('essen-makros-' + e2.id))) && (await layout(p)).length === 0,
+      breite + ' px: Eiweiß-Zähler ' + JSON.stringify([await p.textContent(k('eiweiss-karte')), await layout(p)]));
     // Anderes Gerät: Foto fehlt im Browser und kommt aus Firestore
     await p.evaluate((id) => new Promise((ok) => { window.__kb.FOTOS.clear(); const r = indexedDB.open('kb-fotos'); r.onsuccess = () => { const tx = r.result.transaction('fotos', 'readwrite'); tx.objectStore('fotos').delete(id); tx.oncomplete = ok; }; }), e1.id);
     await p.evaluate(() => window.__kb.render()); await p.waitForSelector(k('essen-' + e1.id) + ' img.essen-bild');

@@ -65,6 +65,7 @@ async function essenSpeichern(D) {
   const e = { id, t: jetzt(), zeit, art: ESSEN_ART_NAME[D.art2] ? D.art2 : essenArtZuZeit(zeit) };
   const notiz = String(D.notiz || "").trim().slice(0, 500); if (notiz) e.notiz = notiz;
   if (alt.gepostet) e.gepostet = alt.gepostet; if (alt.makros) e.makros = alt.makros;
+  eiweissUebernehmen(e, D); /* ab 3.53: Eiweiß von Hand */
   const mit = (D.mit || []).filter((m) => m && m.n).slice(0, 6); if (mit.length) e.mit = mit; // ab 3.26: mit wem man gegessen hat
   D.laeuft = true; render();
   if (D.bild) {
@@ -141,7 +142,7 @@ function essenKarte(e) {
     e.foto ? (bild ? h("img", { class: "essen-bild", src: bild, alt: (ESSEN_ART_NAME[e.art] || "Mahlzeit") + " am " + datumText(e.zeit), loading: "lazy", decoding: "async" })
       : h("div", { class: "essen-bild leer-bild klein leise" }, FOTOS.get(e.id) === "fehlt" ? "Foto nicht verfügbar" : "Foto lädt …")) : null,
     h("div", { class: "zeile" }, h("div", { class: "dehn stapel eng" }, h("strong", null, ESSEN_ART_NAME[e.art] || "Mahlzeit"), h("span", { class: "klein leise" }, uhrzeitText(e.zeit) + ((e.mit || []).length ? " · mit " + e.mit.map((m) => m.n).join(", ") : "") + (e.gepostet ? " · im Feed" : ""))),
-      h("button", { type: "button", class: "text-knopf klein", "data-k": "essen-bearbeiten-" + e.id, onclick: () => { S.dialog = { art: "essen", id: e.id, zeit: e.zeit, art2: e.art, notiz: e.notiz || "", bild: e.foto ? bild : null, bildVorher: e.foto ? bild : null }; render(); } }, "Bearbeiten")),
+      h("button", { type: "button", class: "text-knopf klein", "data-k": "essen-bearbeiten-" + e.id, onclick: () => { S.dialog = { art: "essen", id: e.id, zeit: e.zeit, art2: e.art, notiz: e.notiz || "", bild: e.foto ? bild : null, bildVorher: e.foto ? bild : null, eiweiss: e.makros && e.makros.eiweiss != null ? String(e.makros.eiweiss) : "" }; render(); } }, "Bearbeiten")),
     e.notiz ? h("p", { class: "post-text", translate: "no" }, e.notiz) : null,
     makroTeil(e),
     h("div", { class: "zeile umbruch" },
@@ -157,7 +158,7 @@ function essenTeil() {
   return h("section", { class: "neben-zeile", "data-k": "essen-heute" },
     h("button", { type: "button", class: "neben-haupt", "data-k": "essen-tagebuch", onclick: () => zeige("essen") },
       h("span", { class: "stapel eng dehn" }, h("span", { class: "fett" }, "Essen heute"),
-        h("span", { class: "klein leise" }, liste.length ? liste.length + (liste.length === 1 ? " Mahlzeit" : " Mahlzeiten") : "Noch nichts eingetragen")),
+        h("span", { class: "klein leise" }, (liste.length ? liste.length + (liste.length === 1 ? " Mahlzeit" : " Mahlzeiten") : "Noch nichts eingetragen") + eiweissKurz(liste))),
       liste.length ? h("span", { class: "essen-leiste klein-leiste" }, liste.slice(-3).reverse().map((e) => { const b = e.foto ? fotoFuer(e.id) : null;
         return h("span", { class: "essen-mini", "data-k": "essen-mini-" + e.id }, b ? h("img", { src: b, alt: "" }) : h("span", { class: "essen-mini-leer" }, ic("kamera"))); })) : null),
     ...kamera);
@@ -169,6 +170,7 @@ function viewEssen() {
   const tagName = (t) => t === grenze.getTime() ? "Heute" : t === grenze.getTime() - TAG ? "Gestern" : datumText(t, true);
   return [h("header", { class: "kopf" }, h("button", { type: "button", class: "zurueck", "data-k": "zurueck", onclick: () => zurueck("training") }, ic("links"), "Training"),
       h("h1", null, "Essen"), h("p", { class: "leise" }, "Dein Essens-Tagebuch mit Fotos. Posten kannst du einzelne Mahlzeiten für deine Freunde.")),
+    eiweissKarte(alle), /* ab 3.53 */
     h("div", { class: "zeile umbruch" }, ...essenFotoWahl(null, [ic("kamera"), "Mahlzeit fotografieren"], "essen-neu"),
       knopf("Ohne Foto", () => { S.dialog = { art: "essen", zeit: jetzt() }; render(); }, "essen-neu-ohne", "klein text-knopf")),
     !alle.length ? leer("Noch keine Mahlzeiten. Fotografier dein nächstes Essen.") : null,
@@ -189,6 +191,7 @@ function essenDialog(D, zu) {
     h("label", { class: "stapel eng" }, h("span", { class: "klein leise" }, "Wann"), h("input", { type: "datetime-local", class: "suche", "data-k": "essen-zeit", value: zeitWert, max: (() => { const d = new Date(jetzt() + 3600000); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); })(),
       onchange: (e) => { const t = new Date(e.target.value).getTime(); if (Number.isFinite(t)) D.zeit = Math.min(t, jetzt() + 3600000); } })),
     feld,
+    eiweissFeld(D), /* ab 3.53 */
     mitWemTeil(D),
     S.nutzer && !(D.id && S.db.essen[D.id] && S.db.essen[D.id].gepostet) ? h("label", { class: "schalter" }, h("span", { class: "dehn" }, "Auch im Feed posten (nur deine Freunde sehen es)"),
       h("input", { type: "checkbox", "data-k": "essen-posten", checked: !!D.posten, onchange: (e) => { D.posten = e.target.checked; } })) : null,
