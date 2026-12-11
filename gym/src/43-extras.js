@@ -964,7 +964,7 @@ function bestwerteTeil() {
     h("div", { class: "best-kopf mini leise" }, h("span", { class: "dehn" }, "Übung"), h("span", null, "Maximum"), h("span", null, "Bester Satz")),
     zeigen.map((r) => h("button", { type: "button", class: "best-zeile", "data-k": "best-" + r.u, onclick: () => zeige("uebung", { id: r.u }) },
       h("span", { class: "stapel eng dehn" }, h("span", { class: "fett" }, uebung(r.u).name), h("span", { class: "mini leise" }, datumText(r.wann) + " · schwerstes " + kgText(r.kg) + " kg")),
-      h("strong", { class: "zahl" }, kgText(Math.round(r.e1rm * 2) / 2)), h("span", { class: "klein zahl" }, kgText(r.satz.kg) + "×" + r.satz.wdh))),
+      h("strong", { class: "zahl" }, kgText(Math.round(r.e1rm * 2) / 2)), h("span", { class: "klein zahl" }, satzKurz(r.u, r.satz, true)))),
     l.length > 5 && !S.bestAlle ? h("button", { type: "button", class: "text-knopf klein links", "data-k": "best-alle", onclick: () => { S.bestAlle = true; render(); } }, "Alle " + l.length + " zeigen") : null);
 }
 

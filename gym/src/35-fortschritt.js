@@ -203,5 +203,5 @@ function viewFortschritt() {
       h("div", { class: "zeile" }, eingabe, knopf("Eintragen", () => gewichtEintragen(eingabe.value), "gewicht-eintragen", "klein haupt"))),
     masseTeil(), // ab 3.38
     bilderTeil(), // ab 3.51
-    rekorde30.length ? h("section", { class: "karte stapel" }, h("h2", null, "Neue Rekorde"), h("ul", { class: "verlauf-liste" }, rekorde30.slice(0, 8).map(({ tr, x, s }) => h("li", null, h("span", { class: "gold" }, ic("pokal")), " " + uebung(x.u).name + ", " + kgText(s.kg) + " kg × " + s.wdh + ", " + datumText(tr.start))))) : null];
+    rekorde30.length ? h("section", { class: "karte stapel" }, h("h2", null, "Neue Rekorde"), h("ul", { class: "verlauf-liste" }, rekorde30.slice(0, 8).map(({ tr, x, s }) => h("li", null, h("span", { class: "gold" }, ic("pokal")), " " + uebung(x.u).name + ", " + satzKurz(x.u, s).replace(/^([+]?[\d,]+) × /, "$1 kg × ") + ", " + datumText(tr.start))))) : null];
 }
