@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.96 Frage des Tages (11.12.2026):** Karte auf der Startseite mit einer Aussage zum Antippen (wahr/falsch), jeden Tag aus einer anderen Prüfung reihum, auf allen Geräten dieselbe (`tagesfrageId`, `tagesfrageKarte` in `77-extras.js`, Antwort in `kt-tagesfrage`). Richtig gibt 5 XP, danach Urteil und Erklärung; Lernstand unverändert wie bei den Spielen. Test: `tests/tagesfrage_test.js`.
+
 - **5.95 Gemischter Test mit Zeit (11.12.2026):** Für Prüfungen ohne bekanntes Klausurformat (ohne `klausur` in den Daten) lässt sich auf der Teststartseite „Ohne Zeit“, „20 Minuten“ oder „30 Minuten“ wählen (`TEST_ZEITEN`, `testZeitWahl`, gemerkt je Prüfung in `kt-testzeit`). Der Text nennt das bekannte Format aus `p.format`. Entscheidung: keine erfundene Probeklausur für FD1/FW1, solange Aufgabenzahl und Zeit nicht feststehen. Test in `abstand_test.js`.
 
 - **5.94 Klausurnahe Abstände statt FSRS (11.12.2026):** Entscheidung: kein FSRS. Die festen Abstände bleiben (Lernstand auf allen Geräten kompatibel, bis zur Klausur zu wenige Wiederholungen, damit FSRS sich lohnt). Neu: Reicht ein Abstand über den Beginn des Endspurts (Klausurtag minus Puffer) hinaus, wird die Karte oder Aufgabe dort fällig (`klausurGrenze`, `faelligAb` in `20-daten.js`; `karteFaellig`/`frageFaellig` nehmen die id). Im Endspurt gelten die festen Abstände. Erklärt unter „Warum die App so lernt“. Test: `tests/abstand_test.js`.

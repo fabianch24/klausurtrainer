@@ -200,3 +200,34 @@ function karteRueckwaerts(st, d) {
   return x % 3 === 0 ? { begriff } : false;
 }
 if (window.__kt_test) window.__ktKarteRueck = karteRueckwaerts; // nur für Tests (tests/rueck_test.js)
+
+/* Frage des Tages (ab 5.96): eine Aussage pro Tag, wahr oder falsch, direkt auf der Startseite.
+   Jeden Tag aus einer anderen Prüfung (reihum), gleiche Aussage auf allen Geräten am selben Tag.
+   Bringt 5 XP bei richtiger Antwort und zeigt die Erklärung; der Lernstand bleibt wie bei den Spielen unverändert. */
+const TAGESFRAGE_XP = 5;
+function tagesfrageId() {
+  const ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length && !p.ohneKlausur); if (!ps.length) return null;
+  const tag = tagNr(jetzt()), p = ps[tag % ps.length];
+  const ids = ungemeldet(einheitenVon(p).flatMap((E) => E.aussagen || [])).filter((id) => S.items[id] && S.items[id].typ === "a").sort();
+  if (!ids.length) return null;
+  let x = 11; for (const c of p.id + tag) x = (x * 31 + c.charCodeAt(0)) >>> 0;
+  return { p, id: ids[x % ids.length] };
+}
+function tagesfrageAntwort(id, wahr) {
+  const d = S.items[id].d, ok = !!d.wahr === wahr;
+  ls.set("kt-tagesfrage", { tag: heuteKey(), id, wahl: wahr, ok });
+  if (ok) { buche(TAGESFRAGE_XP); questPruefen(); speichern([], false, true); ton("ok"); } else ton("falsch");
+  render();
+}
+function tagesfrageKarte() {
+  const t = tagesfrageId(); if (!t) return null;
+  const d = S.items[t.id].d, st = ls.get("kt-tagesfrage", null), fertig = st && st.tag === heuteKey() && st.id === t.id ? st : null;
+  return h("section", { class: "blatt stapel tagesfrage " + fachKlasse(t.p) + (fertig ? (fertig.ok ? " ok" : " falsch") : ""), "data-k": "tagesfrage" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, "Frage des Tages · " + t.p.kurz),
+      h("span", { class: "marker" + (fertig && fertig.ok ? " gruen" : "") }, fertig ? (fertig.ok ? "+" + TAGESFRAGE_XP + " XP" : "morgen wieder") : "+" + TAGESFRAGE_XP + " XP")),
+    inline(d.text, "div", "tf-text"),
+    fertig ? h("div", { class: "stapel", style: "gap:4px" },
+      h("strong", { class: "klein tf-urteil" }, ic(fertig.ok ? "check" : "x"), (fertig.ok ? "Richtig: " : "Leider nicht: ") + "Die Aussage ist " + (d.wahr ? "wahr." : "falsch.")),
+      d.erklaerung ? inline(d.erklaerung, "p", "klein leise") : null)
+      : h("div", { class: "zwei-knoepfe" }, knopf([ic("check"), "Wahr"], () => tagesfrageAntwort(t.id, true), "tf-wahr", "zweit"), knopf([ic("x"), "Falsch"], () => tagesfrageAntwort(t.id, false), "tf-falsch", "zweit")));
+}

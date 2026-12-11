@@ -164,7 +164,7 @@ function viewStart() {
           h("span", { class: "fett" }, lg.heute + " von " + lg.ziel + " XP heute"),
           h("span", { class: "klein leise" }, [ic("flamme"), " ", mehrzahl(se.serie, "Tag", "Tage") + " Serie", se.joker ? [" · ", ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")] : null]))),
       cta)));
-  out.push(fokusPauseKarte(), heuteDranKarte(), neuKarte()); // ab 5.84 Tagespensum aller Prüfungen; ab 5.76 Neu-Karte nach dem großen Knopf
+  out.push(fokusPauseKarte(), heuteDranKarte(), tagesfrageKarte(), neuKarte()); // ab 5.84 Tagespensum aller Prüfungen; ab 5.76 Neu-Karte nach dem großen Knopf
   // Woche
   const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
   out.push(h("section", { class: "blatt flach" }, h("div", { class: "woche", "data-k": "woche" }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => {
