@@ -734,6 +734,13 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
       return { erst, zweit, dritt, da }; });
     ok(sync.erst >= 2 && !sync.zweit.some((x) => x.startsWith('t-' + new Date(Date.now() - 400 * 86400000).toISOString().slice(0, 7))) && sync.dritt.length === sync.zweit.length + 1 && sync.da, 'Weniger neu laden: unveränderte Monate werden nicht erneut geholt, geänderte schon (' + JSON.stringify(sync) + ')');
     ok(!fehler.length, '3.17: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    // ab 3.106: Verlauf durchsuchen
+    await p.evaluate(() => { const S = window.__kb.S, n = Date.now(); for (let i = 0; i < 40; i++) { const st = n - (i + 2) * 864e5; S.db.trainings['vs' + i] = { id: 'vs' + i, t: st, start: st, ende: st + 36e5, name: i % 2 ? 'Oberkörper' : 'Beine', uebungen: [{ u: i % 2 ? 'bankdruecken' : 'kniebeugen', saetze: [{ kg: 60, wdh: 8, art: 'n', ok: true }] }] }; } window.__kb.zeige('verlauf'); });
+    await p.waitForSelector(k('verlauf-suche'));
+    ok(await p.locator('.verlauf-karte').count() <= 31, 'Verlauf lädt erst 30 Trainings (ab 3.106)');
+    await p.fill(k('verlauf-suche'), 'bankdrücken');
+    { const zt = await p.textContent(k('verlauf-zahl')), nz = +(zt.match(/^(\d+) von/) || [])[1]; ok(nz >= 20 && nz < 40 && await p.locator('.verlauf-karte').count() === nz && (await layout(p)).length === 0, 'Verlauf-Suche nach Übung findet die passenden Trainings ' + zt); }
+    await p.evaluate(() => { const S = window.__kb.S; for (let i = 0; i < 40; i++) delete S.db.trainings['vs' + i]; S.verlaufSuche = ''; });
     await ctx.close();
   }
   {

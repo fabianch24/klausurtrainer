@@ -1252,3 +1252,4 @@ label.knopf { text-align: center; justify-content: center; }
 /* ab 3.105 alle 7 Farben in einer Reihe, auch auf 360 px */
 .farb-wahl { display: grid; grid-template-columns: repeat(7, minmax(0, 40px)); justify-content: space-between; gap: 6px; }
 .farb-wahl button { width: 100%; height: auto; aspect-ratio: 1; min-width: 0; }
+.verlauf-liste { gap: 14px; } /* ab 3.106 */

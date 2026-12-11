@@ -406,16 +406,24 @@ function mitWeg(tr, m) { mitSpeichern(tr, mitListe(tr).filter((x) => x !== m && 
 
 /* Verlauf */
 function viewVerlauf() {
-  const alle = trainingsNeu(); let monat = "";
-  return [h("p", { class: "leise" }, alle.length + (alle.length === 1 ? " Training" : " Trainings") + " insgesamt"),
-    alle.length ? alle.flatMap((tr) => {
-      const m = new Date(tr.start).toLocaleDateString("de-DE", { month: "long", year: "numeric" }), kopf = m !== monat ? h("h2", { class: "monat" }, m) : null; monat = m;
-      const rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
-      return [kopf, h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
+  // ab 3.106 (Fabian hat 130 Trainings aus Strong übernommen): Suche nach Training oder Übung wie in Hevy, Liste lädt beim Scrollen nach (mitMehr)
+  const alle = trainingsNeu(), liste = h("div", { class: "stapel verlauf-liste", "data-k": "verlauf-liste" });
+  const karte = (tr) => { const rek = tr.uebungen.reduce((a, x) => a + x.saetze.filter((s) => s.rekord).length, 0);
+    return h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
         h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), sterneText(tr), h("span", { class: "klein leise" }, datumText(tr.start, true))),
         h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), mitListe(tr).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(mitListe(tr))) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
-        h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + satzKurz(x.u, b)) /* ab 3.84 */ : null); })))];
-    }) : leer("Hier stehen deine Trainings, sobald du eins beendet hast.")];
+        h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + satzKurz(x.u, b)) /* ab 3.84 */ : null); }))); };
+  const fuellen = () => {
+    const q = suchForm(S.verlaufSuche || "").split(" ").filter(Boolean);
+    const treffer = q.length ? alle.filter((tr) => { const t = suchForm(tr.name + " " + tr.uebungen.map((x) => uebung(x.u).name + " " + (uebung(x.u).vn || "")).join(" ")); return q.every((w) => t.includes(w)); }) : alle;
+    const mitKopf = []; let monat = "";
+    for (const tr of treffer) { const m = new Date(tr.start).toLocaleDateString("de-DE", { month: "long", year: "numeric" }); mitKopf.push(m !== monat ? { m, tr } : { tr }); monat = m; }
+    liste.replaceChildren(h("p", { class: "leise", "data-k": "verlauf-zahl" }, q.length ? treffer.length + " von " + alle.length + " Trainings" : alle.length + (alle.length === 1 ? " Training" : " Trainings") + " insgesamt"),
+      ...(treffer.length ? mitMehr(mitKopf, (x) => x.m ? h("div", { class: "stapel" }, h("h2", { class: "monat" }, x.m), karte(x.tr)) : karte(x.tr), 30)
+        : [leer(q.length ? "Kein Training passt zu „" + S.verlaufSuche + "“." : "Hier stehen deine Trainings, sobald du eins beendet hast.")]));
+  };
+  fuellen();
+  return [alle.length > 5 ? h("input", { class: "suche", type: "search", "data-k": "verlauf-suche", placeholder: "Training oder Übung suchen", "aria-label": "Verlauf durchsuchen", value: S.verlaufSuche || "", oninput: (e) => { S.verlaufSuche = e.target.value; fuellen(); } }) : null, liste];
 }
 // Eigenes Training bewerten (ab 3.21, Fabian: „Training bewerten können mit Sternen, also sein eigenes, nachdem man fertig ist“): 1 bis 5 Sterne in tr.sterne.
 // Nochmal auf denselben Stern tippen nimmt die Bewertung zurück.
