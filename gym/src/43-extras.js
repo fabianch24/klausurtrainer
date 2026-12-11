@@ -722,6 +722,18 @@ function sicherungKarte() {
   return h("section", { class: "karte stapel eng sicherung-karte", "data-k": "sicherung-karte" },
     h("strong", null, trainingsNeu().length + " Trainings liegen nur auf diesem Handy"),
     h("p", { class: "klein leise" }, "Melde dich an, dann sind sie online gesichert und auf jedem Gerät da. Oder speichere eine Sicherung als Datei."),
-    h("div", { class: "zeile umbruch" }, knopf("Anmelden", () => anmelden(), "sicherung-anmelden", "haupt klein"), knopf("Als Datei", () => { sicherungSpeichern(); render(); }, "sicherung-datei", "zweit klein"),
+    h("div", { class: "zeile umbruch" }, knopf("Anmelden", () => anmelden(), "sicherung-anmelden", "haupt klein"), knopf("Als Datei", () => { sicherungSpeichern().then(render); }, "sicherung-datei", "zweit klein"),
       knopf("Später", () => { ls.set("kb-sicherung-spaeter", jetzt()); render(); }, "sicherung-spaeter", "text-knopf klein")));
+}
+
+// Fortschrittsfotos in der Sicherungsdatei (ab 3.64): beim Speichern aus IndexedDB gesammelt ({ "bild-YYYY-MM-DD": data:-Adresse }),
+// beim Laden zurück in IndexedDB, wenn dort noch keins liegt. Ohne Fotos bleibt die Datei wie vorher.
+async function koerperBilderSammeln() {
+  const aus = {}; for (const e of bildListe()) { const d = await fotoIdb("get", "koerperbild-" + e.id).catch(() => null); if (d) aus[e.id] = d; }
+  return Object.keys(aus).length ? aus : null;
+}
+function koerperBilderLaden(b) {
+  if (!b || typeof b !== "object") return;
+  for (const [id, d] of Object.entries(b)) if (/^bild-\d{4}-\d\d-\d\d$/.test(id) && typeof d === "string" && d.startsWith("data:image/") && d.length < 2e6)
+    fotoIdb("get", "koerperbild-" + id).then((da) => { if (!da) return fotoIdb("put", "koerperbild-" + id, d).then(() => { FOTOS.delete("koerperbild-" + id); renderLeise(); }); }).catch(() => {});
 }

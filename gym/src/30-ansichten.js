@@ -675,8 +675,9 @@ function viewMehr() {
     knopf(S.neueVersion ? "Version " + S.neueVersion + " laden" : "Nach Update suchen", () => (S.neueVersion ? updateLaden() : updatePruefen("knopf")), "update-knopf", (S.neueVersion ? "haupt" : "zweit") + " breit"),
     h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Exercise data by ", h("a", { href: "https://repdb.co", target: "_blank", rel: "noopener", "data-k": "repdb" }, "RepDB (repdb.co)"))];
 }
-function sicherungSpeichern() {
-  const blob = new Blob([JSON.stringify(S.db, null, 1)], { type: "application/json" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Sicherung " + new Date().toISOString().slice(0, 10) + ".json" });
+async function sicherungSpeichern() {
+  const bilder = await koerperBilderSammeln(); // ab 3.64: Fortschrittsfotos liegen nur im Browser, deshalb mit in die Datei
+  const blob = new Blob([JSON.stringify(bilder ? { ...S.db, koerperbilder: bilder } : S.db, null, 1)], { type: "application/json" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Sicherung " + new Date().toISOString().slice(0, 10) + ".json" });
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   ls.set("kb-gesichert", jetzt()); // ab 3.63: für die Erinnerung ohne Anmeldung
 }
@@ -684,6 +685,7 @@ function sicherungLaden(datei) {
   if (!datei) return;
   datei.text().then((t) => { const d = JSON.parse(t); if (!d || !d.trainings) throw new Error();
     S.db.trainings = mische(S.db.trainings, d.trainings); if (d.essen) { S.db.essen = mische(S.db.essen || {}, d.essen); S.offen.add("essen"); } S.db.vorlagen = mische(S.db.vorlagen, d.vorlagen || {}); S.db.uebungen = mische(S.db.uebungen, d.uebungen || {});
+    S.db.koerper = mische(S.db.koerper || {}, d.koerper || {}); S.db.notizen = mische(S.db.notizen || {}, d.notizen || {}); koerperBilderLaden(d.koerperbilder); // ab 3.64: Körperwerte, Notizen, Fotos
     for (const tr of Object.values(d.trainings)) if (tr && tr.start) S.offen.add("t-" + monatVon(tr.start));
     sichern(); S.hinweis = "Sicherung geladen."; render(); }).catch(() => { S.hinweis = "Diese Datei ist keine Kraftbuch-Sicherung."; render(); });
 }

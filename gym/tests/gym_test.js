@@ -809,6 +809,16 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const [csv] = await Promise.all([p.waitForEvent('download'), p.click(k('export-csv'))]);
     const csvText = fs.readFileSync(await csv.path(), 'utf8');
     ok(/^\ufeffDatum;Uhrzeit;Training/.test(csvText) && /;Bankdrücken;1;Normaler Satz;70;8;;;88,7\r?$/m.test(csvText) && /\.csv$/.test(csv.suggestedFilename()), breite + ' px: Export als Tabelle (CSV mit Semikolon und Dezimalkomma) ' + csvText.split('\n')[1]);
+    // ab 3.64: Sicherung enthält Fortschrittsfotos und Körperwerte, Laden stellt sie wieder her
+    const [sd] = await Promise.all([p.waitForEvent('download'), p.click(k('export'))]);
+    const sj = JSON.parse(fs.readFileSync(await sd.path(), 'utf8')), bildIds = Object.keys(sj.koerperbilder || {});
+    ok(bildIds.length === 1 && /^data:image\/jpeg/.test(sj.koerperbilder[bildIds[0]]) && Object.values(sj.koerper).some((e) => e.masse), breite + ' px: Sicherung mit Foto und Körpermaßen ' + bildIds.join(','));
+    await p.evaluate((id) => new Promise((ok) => { const K = window.__kb; delete K.S.db.koerper[id]; K.FOTOS.clear(); Object.keys(K.S.db.koerper).filter((x) => x.startsWith('mass-')).forEach((x) => delete K.S.db.koerper[x]);
+      const r = indexedDB.open('kb-fotos'); r.onsuccess = () => { const tx = r.result.transaction('fotos', 'readwrite'); tx.objectStore('fotos').delete('koerperbild-' + id); tx.oncomplete = ok; }; }), bildIds[0]);
+    await p.setInputFiles(k('import') + ' input', await sd.path());
+    await p.waitForFunction((id) => !!window.__kb.S.db.koerper[id] && Object.keys(window.__kb.S.db.koerper).some((x) => x.startsWith('mass-')), bildIds[0]);
+    const zurueck = await p.evaluate((id) => new Promise((ok) => setTimeout(() => { const r = indexedDB.open('kb-fotos'); r.onsuccess = () => { const g = r.result.transaction('fotos').objectStore('fotos').get('koerperbild-' + id); g.onsuccess = () => ok(!!g.result); }; }, 300)), bildIds[0]);
+    ok(zurueck, breite + ' px: Sicherung laden stellt Foto und Körpermaße wieder her');
     // ab 3.55: Trainingszeiten als .ics
     await p.click(k('kal-tag-2')); await p.click(k('kal-tag-1')); await p.fill(k('kal-zeit'), '07:30'); await p.dispatchEvent(k('kal-zeit'), 'change');
     const [ics] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);
