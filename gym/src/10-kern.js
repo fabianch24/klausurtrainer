@@ -141,7 +141,13 @@ function bevorzugteVariante(id) { // zuletzt trainierte Variante der Gruppe, son
 }
 const alleUebungen = () => [...Object.values(UEBUNGEN).filter((u) => !verborgeneVariante(u)), ...Object.values(S.db.uebungen).filter((u) => !u.weg), ...Object.values(KATALOG).filter((u) => !u.aus && !verborgeneVariante(u))].map(lokal).sort((a, b) => listenName(a).localeCompare(listenName(b), "de")); // ab 3.28 eine alphabetische Liste
 const lebend = (obj) => Object.values(obj).filter((x) => x && !x.weg);
-const trainingsNeu = () => lebend(S.db.trainings).sort((a, b) => b.start - a.start); // neueste zuerst
+// ab 3.62: zwischengespeichert, solange sich die Trainings nicht ändern (Schlüssel: Objekt, Anzahl, Summe aus t und start). Nicht verändern, nur lesen.
+let trCache = { db: null, key: "", liste: [] };
+function trainingsNeu() { // neueste zuerst
+  const T = S.db.trainings; let n = 0, sum = 0; for (const k in T) { const tr = T[k]; n++; sum += (tr.t || 0) + (tr.start || 0) + (tr.weg ? 1 : 0); }
+  const key = n + ":" + sum; if (trCache.db === T && trCache.key === key) return trCache.liste;
+  trCache = { db: T, key, liste: lebend(T).sort((a, b) => b.start - a.start) }; return trCache.liste;
+}
 
 /* Rechnen. Aufwärmsätze (art "w") zählen nicht für Volumen, Rekorde und Empfehlung. */
 const zaehlt = (s) => s.ok && s.art !== "w" && s.kg >= 0 && s.wdh > 0;
