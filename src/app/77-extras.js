@@ -84,12 +84,14 @@ function recapSprechtext(v) {
 const RECAP_STIMME = {};
 function recapStimmeN(m, nr, v) { const key = m.id + "|" + nr; return (RECAP_STIMME[key] = RECAP_STIMME[key] || { recap: key, t: "" }), (RECAP_STIMME[key].t = v.titel + ".\n" + recapSprechtext(v)), RECAP_STIMME[key]; }
 function recapStimmeKnoepfe(m, nr, v) {
-  if (!v.recap || !(stimmeKannVorlesen() || stimmeApple())) return null;
+  if (!v.recap) return null;
+  if (!(stimmeKannVorlesen() || stimmeApple())) return h("div", { class: "recap-stimme", "data-k": "recap-stimme" }, lueckenKnopf(m, nr));
   const n = recapStimmeN(m, nr, v), an = S.stimme.n === n;
   const minuten = Math.max(1, Math.round(stimmeText(n.t).split(/\s+/).length / 150));
   return h("div", { class: "recap-stimme", "data-k": "recap-stimme" },
     stimmeKannVorlesen() ? h("button", { class: "knopf klein zweit", "data-k": "recap-vorlesen", "aria-pressed": an ? "true" : "false", onclick: () => { stimmeVorlesen(n); recapStimmeZeichnen(); } }, ic(an ? "stopp" : "ton"), an ? "Stopp" : "Vorlesen") : null,
     stimmeApple() ? h("button", { class: "knopf klein zweit", "data-k": "recap-audio", onclick: () => stimmeAudio(n) }, ic("kopfhoerer"), "Als Audio") : null,
+    lueckenKnopf(m, nr), // ab 5.86
     h("span", { class: "mini leise" }, "etwa " + minuten + " Min. zum Anhören"));
 }
 function recapStimmeZeichnen() {
@@ -134,3 +136,21 @@ function reifeMeilenstein(p, reife) {
     setTimeout(() => { toast("Klausurreife " + p.kurz + ": " + stufe + " % erreicht!"); konfetti(); ton("level"); }, 350);
   }
 }
+
+/* Lückentext im Überblick (ab 5.86): Die fett gesetzten Fachbegriffe werden zu Lücken. Antippen deckt einen Begriff auf,
+   „Alle zeigen“ alle. Gilt nur für die gerade offene Vorlesung, nichts wird gespeichert. */
+S.luecken = null; // "<modul>|<nr>", solange der Lückentext an ist
+function lueckenKnopf(m, nr) {
+  const key = m.id + "|" + nr, an = S.luecken === key;
+  return h("button", { class: "knopf klein zweit", "data-k": "luecken", "aria-pressed": an ? "true" : "false", onclick: () => { S.luecken = an ? null : key; render(); } }, ic(an ? "auge" : "stift"), an ? "Lückentext aus" : "Lückentext");
+}
+function lueckenZeile(m, nr) {
+  if (S.luecken !== m.id + "|" + nr) return null;
+  return h("div", { class: "zeile luecken-zeile", style: "gap:8px" }, h("span", { class: "mini leise dehn", style: "flex:1;min-width:0" }, "Tippe auf eine Lücke, um den Begriff zu sehen."),
+    h("button", { class: "knopf klein zweit", "data-k": "luecken-alle", onclick: () => $app.querySelectorAll(".luecken-an .recap-text strong").forEach((x) => x.classList.add("offen")) }, "Alle zeigen"));
+}
+$app.addEventListener("click", (e) => {
+  if (!$app.classList.contains("luecken-an") || (typeof NOTIZ !== "undefined" && NOTIZ.an)) return;
+  const st = e.target.closest && e.target.closest(".recap-text strong"); if (!st) return;
+  st.classList.toggle("offen");
+});
