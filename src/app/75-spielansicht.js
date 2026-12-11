@@ -52,7 +52,7 @@ function zeichneLektion() {
         h("div", { class: "ecke" }, h("span", { class: "mini leiser" }, st.offen ? folieChip(d, true) : "Erst erinnern"), st.ziel > 1 ? h("span", { class: "punkte3", title: st.ok + " von " + st.ziel + " mal gewusst" }, Array.from({ length: st.ziel }, (_, i) => h("i", { class: i < st.ok ? "an" : "" }))) : null),
         inline(st.rueck ? d.hinten : d.vorne, "div", "vorne" + (st.rueck ? " rueck" : "")), st.offen ? h("div", { class: "hinten" }, hinten, fundstelle(d).zusatz ? h("p", { class: "mini leise zusatz" }, fundstelle(d).zusatz + ".") : null) : null));
     if (!st.offen) fussTeile.push(knopf("Aufdecken", aufdecken, "aufdecken", "gross breit"));
-    else fussTeile.push(h("div", { class: "fb-zeile karte-melden" }, meldeKnopf()), h("div", { class: "bewertung" },
+    else fussTeile.push(h("div", { class: "fb-zeile karte-melden" }, meldeKnopf(), merkKnopf(st.id, zeichneLektion)), h("div", { class: "bewertung" },
       knopf(["Nicht gewusst", h("small", null, "1")], () => bewerte(0), "r0", "rot"), knopf(["Unsicher", h("small", null, "2")], () => bewerte(1), "r1", "gelb"), knopf(["Gewusst", h("small", null, "3")], () => bewerte(2), "r2", "gruen")));
   } else if (typ === "f") {
     teile.push(kopf("ziel", d.mehrfach ? "Kreuze alle zutreffenden an" : st.wdh ? "Nochmal" : "Was trifft zu?"));
@@ -93,7 +93,7 @@ function zeichneLektion() {
       h("div", { class: "fb-titel" }, ic(fb.ok ? "check" : "x"), fb.geraten ? "Als geraten gemerkt" : fb.text, fb.ok && fb.xp ? h("span", { class: "marker" }, "+" + fb.xp + " XP") : null),
       loesung, d.erklaerung ? inline(d.erklaerung, "div", "fb-text") : null,
       h("div", { class: "fb-zeile" }, folieChip(d), fb.ok && !st.wdh && !fb.geraten ? h("button", { class: "text-knopf klein", "data-k": "geraten", onclick: geratenMarkieren }, "War geraten") : null,
-        !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null, meldeKnopf())),
+        !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null, meldeKnopf(), merkKnopf(st.id, zeichneLektion))),
       knopf("Weiter", weiter, "weiter", "gross breit " + (fb.ok ? "gruen" : "rot")));
   }
   mitte.replaceChildren(...teile.filter(Boolean)); fussIn.replaceChildren(...fussTeile.filter(Boolean));

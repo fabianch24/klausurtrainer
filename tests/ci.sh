@@ -42,5 +42,6 @@ if [ "$ART" = "voll" ]; then
   node tests/tagesfrage_test.js # Frage des Tages (ab 5.96)
   node tests/einstufung_test.js # Einstufung „Kann ich schon“ (ab 6.02)
   node tests/leiter_test.js # Wissensleiter (ab 6.07)
+  node tests/merken_test.js # Merken und Merkliste (ab 6.12)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

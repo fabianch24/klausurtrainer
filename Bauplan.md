@@ -265,6 +265,7 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.12 Merken (11.12.2026):** In der Rückmeldung und bei aufgedeckten Karten setzt ein Stern-Knopf „Merken“ die Aufgabe auf eine Merkliste (`kt-merk`, nur Browser, höchstens 300). Die Prüfungsseite zeigt dann „Gemerkt · n“ mit einer Übungsrunde aus bis zu 15 gemerkten Aufgaben (`82-merken.js`). Test `merken_test.js`.
 - **6.11 Geschaffte Vorlesungen eingeklappt (11.12.2026):** Ist jede Lektion einer Vorlesung geschafft, zeigt der Lernpfad nur noch ihren Kopf mit einem Knopf „Pfad“ (`einheit-auf-…`, Zustand in `S.offen`), der die Stationen wieder aufklappt. Die Seite wird so mit wachsendem Lernstand kürzer. Test in `einstufung_test.js`.
 - **6.10 Reife-Verlauf (11.12.2026):** Der Klausurplan merkt sich je Tag die Klausurreife (`kt-reife-verlauf`, nur Browser, 120 Tage) und zeigt ab drei Tagen eine kleine Linie mit dem Zuwachs seit dem ersten Tag und einer gestrichelten 75-%-Marke (`reifeMerken`, `reifeVerlauf` in `74-plan.js`). Test in `plan_test.js`.
 

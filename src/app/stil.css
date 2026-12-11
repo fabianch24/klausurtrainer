@@ -1280,3 +1280,10 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .einheit.zu .einheit-kopf { opacity: .85; }
 .einheit-auf { flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .einheit-auf svg { width: 14px; height: 14px; }
+/* ab 6.12: Merken (Stern) und Merkliste */
+.merk-knopf { display: inline-flex; align-items: center; gap: 4px; color: var(--tinte-3); font-weight: 600; }
+.merk-knopf svg { width: 15px; height: 15px; }
+.merk-knopf.an { color: var(--gelb-tief); }
+.merk-knopf.an svg { fill: currentColor; }
+.merk-stern { display: inline-flex; color: var(--gelb); flex-shrink: 0; }
+.merk-stern svg { width: 22px; height: 22px; fill: currentColor; }
