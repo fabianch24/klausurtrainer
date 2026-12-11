@@ -1047,3 +1047,15 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .timer-naechst b { font-weight: 650; }
 .training-kopf .notiz-knopf { align-self: flex-start; margin: 0; padding-left: 0; font-size: 15px; }
 .training-kopf .notiz-knopf .ic { width: 20px; height: 20px; }
+/* ab 3.45: Jahres-Raster */
+.jahres-raster { width: 100%; height: auto; display: block; }
+.jr { fill: var(--blatt-2); }
+.jr.s1 { fill: color-mix(in srgb, var(--blau) 35%, var(--blatt-2)); }
+.jr.s2 { fill: color-mix(in srgb, var(--blau) 65%, var(--blatt-2)); }
+.jr.s3 { fill: var(--blau); }
+.jr-monat { font-size: 8px; fill: var(--leise); }
+.jr-legende { gap: 4px; justify-content: flex-end; }
+.jr-punkt { width: 10px; height: 10px; border-radius: 2px; background: var(--blatt-2); display: inline-block; }
+.jr-punkt.s1 { background: color-mix(in srgb, var(--blau) 35%, var(--blatt-2)); }
+.jr-punkt.s2 { background: color-mix(in srgb, var(--blau) 65%, var(--blatt-2)); }
+.jr-punkt.s3 { background: var(--blau); }

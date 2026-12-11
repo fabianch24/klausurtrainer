@@ -124,6 +124,7 @@ function viewRueckblick() {
       kachel("serie", String(r.serie), r.serie === 1 ? "Woche am Stück" : "Wochen am Stück", "deine längste Serie", 5),
       kachel("typ", ["Frühaufsteher", "Mittagstrainer", "Abendmensch"][r.zeit], "Dein Trainingstyp", "am liebsten " + TAG[r.tag] + "s", 6),
       r.zusammen ? kachel("zusammen", String(r.zusammen), "Zusammen trainiert", "Trainings mit Freund:innen", 2) : null),
+    jahresRaster(j),
     h("section", { class: "karte stapel" }, h("h2", null, "Trainings pro Monat"), h("p", { class: "klein leise" }, "Stärkster Monat: " + MON[r.monat] + " mit " + r.monate[r.monat] + " Trainings."),
       h("div", { class: "rb-monate", role: "img", "aria-label": "Trainings pro Monat" }, r.monate.map((n, i) => h("div", { class: "rb-monat" + (i === r.monat ? " top" : "") }, h("span", { class: "rb-wert zahl" }, n ? String(n) : ""), h("i", { style: "height:" + Math.round((n / maxM) * 100) + "%" }), h("span", { class: "rb-m" }, MON[i].slice(0, 1)))))),
     h("p", { class: "klein leise mitte" }, "Gerechnet nur aus deinen Trainings im Kraftbuch, ohne Mobility. Gewicht mal Wiederholungen ohne Aufwärmsätze.")];
@@ -306,4 +307,17 @@ function trainingsNotizAktiv(A) {
 }
 function trainingsNotizFertig(tr) {
   return h("section", { class: "stapel eng" }, h("h2", null, "Notiz"), trainingsZettel("tr-notiz-fertig", tr.notiz, (v) => { tr.notiz = v.slice(0, 500); tr.t = jetzt(); sichern("t-" + monatVon(tr.start)); }));
+}
+
+// Jahres-Raster (ab 3.45, wie die Beitragsgrafik bei GitHub): jede Woche eine Spalte, Montag oben, Farbe nach Arbeitssätzen des Tages.
+function jahresRaster(jahr) {
+  const proTag = {}; for (const tr of trainingsNeu()) { const d = new Date(tr.start); if (d.getFullYear() !== jahr || tr.mobility) continue; const k = tagSchluessel(d);
+    proTag[k] = (proTag[k] || 0) + tr.uebungen.reduce((a, x) => a + x.saetze.filter(zaehlt).length, 0) + 0.01; }
+  const z = 11, start = new Date(jahr, 0, 1, 12), versatz = (start.getDay() + 6) % 7, tage = Math.round((new Date(jahr + 1, 0, 1, 12) - start) / 864e5), spalten = Math.ceil((tage + versatz) / 7);
+  const svg = svgEl("svg", { viewBox: "0 0 " + (spalten * z + 2) + " " + (7 * z + 14), class: "jahres-raster", role: "img", "aria-label": "Trainingstage " + jahr });
+  for (let i = 0; i < tage; i++) { const d = new Date(start); d.setDate(d.getDate() + i); const p = i + versatz, n = proTag[tagSchluessel(d)] || 0, stufe = !n ? 0 : n < 10 ? 1 : n < 18 ? 2 : 3;
+    svg.append(svgEl("rect", { x: Math.floor(p / 7) * z + 1, y: (p % 7) * z + 1, width: z - 2, height: z - 2, rx: 2, class: "jr s" + stufe }));
+    if (d.getDate() === 1) svg.append(svgEl("text", { x: Math.floor(p / 7) * z + 1, y: 7 * z + 11, class: "jr-monat" }, ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"][d.getMonth()])); }
+  return h("section", { class: "karte stapel", "data-k": "rb-raster" }, h("h2", null, "Dein Jahr in Tagen"), svg,
+    h("div", { class: "zeile klein leise jr-legende" }, "weniger", [0, 1, 2, 3].map((s) => h("i", { class: "jr-punkt s" + s })), "mehr Sätze"));
 }
