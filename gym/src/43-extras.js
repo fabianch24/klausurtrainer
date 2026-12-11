@@ -768,7 +768,7 @@ function muskelUebungen(k) {
 function karteAus(k) { const a = S.db && S.db.einst && S.db.einst.aus; return Array.isArray(a) && a.includes(k); }
 function kartenWahlTeil() {
   const E = S.db.einst, liste = [["woche", "Wochenziel-Ring", "Startseite"], ["erholung", "Erholung der Muskeln", "Startseite"], ["monat", "Monatsrückblick", "Startseite"],
-    ["rueckblick", "Jahresrückblick", "Fortschritt"], ["wochenvergleich", "Woche im Vergleich", "Fortschritt"], ["muskelverlauf", "Muskeln über 12 Wochen", "Fortschritt"],
+    ["rueckblick", "Jahresrückblick", "Fortschritt"], ["wochenvergleich", "Woche im Vergleich", "Fortschritt"], ["muskelverlauf", "Muskeln über 12 Wochen", "Fortschritt"], ["balance", "Balance Drücken/Ziehen", "Fortschritt"],
     ["kraftniveau", "Kraftniveau", "Fortschritt"], ["masse", "Körpermaße", "Fortschritt"], ["bilder", "Fortschrittsfotos", "Fortschritt"], ["rangliste", "Wochen-Rangliste", "Freunde"]];
   return h("section", { class: "karte stapel", "data-k": "karten-wahl" }, h("h2", null, "Karten anzeigen"), h("p", { class: "klein leise" }, "Was du nicht brauchst, blendest du hier aus. Deine Daten bleiben erhalten."),
     liste.map(([k, t, wo]) => h("label", { class: "schalter" }, h("span", { class: "dehn stapel eng" }, h("span", null, t), h("span", { class: "mini leise" }, wo)),
@@ -814,4 +814,23 @@ function kurzWahl(v) {
   return h("div", { class: "kurz-wahl", "data-k": "kurz-wahl-" + v.id }, h("span", { class: "klein" }, "Wenig Zeit? Starten mit"),
     [30, 45, 60].filter((m) => m < voll - 5).map((m) => { const k = kurzVorlage(v, m), n = k.uebungen.reduce((a, x) => a + x.saetze, 0);
       return h("button", { type: "button", class: "kurz-chip", "data-k": "kurz-" + m + "-" + v.id, onclick: () => kurzStarten(v, m) }, h("strong", null, m + " min"), h("span", { class: "mini" }, k.uebungen.length + " Übungen, " + n + " Sätze")); }));
+}
+
+// Balance (ab 3.72, Vorbild: Jefit „Movement Balance“). Arbeitssätze der letzten 4 Wochen nach Hauptmuskeln: Drücken (Brust, vordere
+// Schulter) gegen Ziehen (breiter und oberer Rücken, hintere Schulter), vorderer Oberschenkel gegen Oberschenkelrückseite und Gesäß.
+// Faustregel aus der Trainingspraxis (keine harte Studienlage): mindestens so viel Ziehen wie Drücken, die Beinrückseite nicht vergessen.
+function balanceDaten() {
+  const ab = jetzt() - 28 * TAG, n = {};
+  for (const tr of trainingsNeu()) { if (tr.start < ab) break; if (tr.mobility) continue;
+    for (const x of tr.uebungen) { const z = x.saetze.filter(zaehlt).length; if (!z) continue; for (const k of muskelnVon(x.u).haupt) n[k] = (n[k] || 0) + z; } }
+  const s = (ks) => ks.reduce((a, k) => a + (n[k] || 0), 0);
+  return [{ k: "oben", links: ["Drücken", s(["brust", "sv"])], rechts: ["Ziehen", s(["lat", "oben", "sh"])] }, { k: "beine", links: ["Knie (Quadrizeps)", s(["quad"])], rechts: ["Hüfte (Rückseite, Gesäß)", s(["ham", "po"])] }];
+}
+function balanceTeil() {
+  if (karteAus("balance")) return null; const d = balanceDaten(); if (d.every((z) => z.links[1] + z.rechts[1] < 6)) return null;
+  const zeile = (z) => { const a = z.links[1], b = z.rechts[1], sum = a + b || 1, anteil = Math.round((a / sum) * 100);
+    const urteil = a + b < 6 ? "Zu wenig Sätze für eine Aussage." : z.k === "oben" ? (b >= a * 0.9 ? "Ausgewogen." : "Mehr Drücken als Ziehen. Ein, zwei Zugübungen mehr tun den Schultern gut.") : (b >= a * 0.6 ? "Ausgewogen." : "Die Beinrückseite kommt zu kurz. Zum Beispiel Rumänisches Kreuzheben oder Beinbeuger dazu.");
+    return h("div", { class: "stapel eng balance-zeile", "data-k": "balance-" + z.k }, h("div", { class: "zeile klein" }, h("span", { class: "dehn" }, z.links[0] + " " + a), h("span", null, b + " " + z.rechts[0])),
+      h("div", { class: "balance-balken", role: "img", "aria-label": z.links[0] + " " + a + " Sätze, " + z.rechts[0] + " " + b + " Sätze" }, h("i", { style: "width:" + anteil + "%" })), h("span", { class: "klein leise" }, urteil)); };
+  return h("section", { class: "karte stapel", "data-k": "balance" }, h("h2", null, "Balance"), h("p", { class: "klein leise" }, "Arbeitssätze der letzten 4 Wochen, nur Hauptmuskeln."), d.filter((z) => z.links[1] + z.rechts[1] >= 6).map(zeile));
 }

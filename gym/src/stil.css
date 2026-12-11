@@ -1184,3 +1184,8 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 .kurz-wahl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
 .kurz-wahl > .klein { width: 100%; opacity: .9; }
 .kurz-chip { display: flex; flex-direction: column; align-items: flex-start; gap: 0; padding: 6px 12px; border-radius: 12px; border: 0; background: rgba(255, 255, 255, .9); color: #111; font: inherit; cursor: pointer; }
+
+/* Balance (ab 3.72) */
+.balance-zeile + .balance-zeile { margin-top: 6px; }
+.balance-balken { height: 10px; border-radius: 99px; background: color-mix(in srgb, #1f9d55 70%, var(--blatt)); overflow: hidden; }
+.balance-balken i { display: block; height: 100%; background: var(--blau); border-right: 2px solid var(--blatt); }

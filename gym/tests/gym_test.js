@@ -772,6 +772,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Trainings\s*1(▲|▼|±)/.test(await p.textContent(k('wv-n'))) && /0,5 t/.test(await p.textContent(k('wv-vol'))), breite + ' px: Woche im Vergleich ' + (await p.textContent(k('wochenvergleich'))));
     await p.evaluate(() => { delete window.__kb.S.db.trainings.wv1; window.__kb.render(); });
     ok(await p.locator('[data-k="mv-raster"] .mv-zelle').count() === 14 * 12 && (await p.textContent(k('mv-zuwenig'))).split(',').length === 4 && !/Brust/.test(await p.textContent(k('mv-zuwenig'))) && Number((await p.textContent(k('mv-brust'))).replace(',', '.')) > 0 && (await layout(p)).length === 0, breite + ' px: Muskeln über 12 Wochen ' + JSON.stringify([await p.textContent(k('mv-brust')), await p.textContent(k('mv-zuwenig')), await layout(p)]));
+    await p.evaluate(() => { const K = window.__kb, n = Date.now() - 864e5; K.S.db.trainings.bal1 = { id: 'bal1', t: n, start: n, ende: n + 1000, name: 'X', uebungen: [{ u: 'bankdruecken', saetze: [1, 2, 3, 4, 5, 6].map(() => ({ kg: 50, wdh: 10, art: 'n', ok: true })) }] }; K.render(); });
+    ok(/Drücken \d+/.test(await p.textContent(k('balance-oben'))) && /Mehr Drücken als Ziehen/.test(await p.textContent(k('balance-oben'))) && (await layout(p)).length === 0, breite + ' px: Balance Drücken/Ziehen ' + (await p.textContent(k('balance'))));
+    await p.evaluate(() => { delete window.__kb.S.db.trainings.bal1; window.__kb.render(); });
     await p.click(k('mv-name-brust')); await p.waitForSelector(k('mv-uebungen'));
     ok(/Bankdrücken/.test(await p.textContent(k('mv-uebungen'))) && /trainiert/.test(await p.textContent(k('mv-ue-bankdruecken'))) && (await layout(p)).length === 0, breite + ' px: Übungen für einen Muskel ' + (await p.textContent(k('mv-uebungen'))).slice(0, 120));
     await p.click(k('mv-name-brust'));
