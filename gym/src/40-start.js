@@ -1,5 +1,5 @@
 /* ---------- Start ---------- */
-const VERSION = "3.73.0";
+const VERSION = "3.74.0";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper", "essen", "notizen"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;
@@ -26,7 +26,7 @@ if (!window.__kb_test) {
 }
 document.addEventListener("visibilitychange", () => { wachHalten(); if (document.visibilityState === "visible") { tick(); if (S.nutzer && S.sync !== "laeuft") abgleich(); if (!window.__kb_test) updatePruefen(false); } });
 if (!window.__kb_test) setTimeout(() => updatePruefen(false), 4000);
-window.__kb = { S, FB, wochenRangliste, sprachVerstehen, essenPostVon, fotoDaten, essenMakrosSetzen, FOTOS, abgleich, renderLeise, aussehenSetzen, feedLaden, postVon, bildVerkleinern, gymStand, freundeLaden, gymBefreunden, einladungAusAdresse, render, zeige, rekorde, empfehlung, vorschlag, naechstesGewicht, standardBereich, mische, planErstellen, planRueckmeldung, PLAN_STANDARD, planMuskeln, planKg, planGewicht, planAenderungen, muskelnVon, scheibenFuer, gewichtTrend, arbeitsGewicht, bilder: BILDER }; // für die Tests
+window.__kb = { S, FB, wochenRangliste, sprachVerstehen, importLesen, essenPostVon, fotoDaten, essenMakrosSetzen, FOTOS, abgleich, renderLeise, aussehenSetzen, feedLaden, postVon, bildVerkleinern, gymStand, freundeLaden, gymBefreunden, einladungAusAdresse, render, zeige, rekorde, empfehlung, vorschlag, naechstesGewicht, standardBereich, mische, planErstellen, planRueckmeldung, PLAN_STANDARD, planMuskeln, planKg, planGewicht, planAenderungen, muskelnVon, scheibenFuer, gewichtTrend, arbeitsGewicht, bilder: BILDER }; // für die Tests
 
 // Updates (ab 3.29, Fabian: „wenn es Updates gibt, muss man die App schließen und wieder öffnen, und teilweise kommt selbst dann nicht das neue Update“).
 // Grund: Der Service Worker zeigt die Seite sofort aus dem Speicher und holt die neue erst im Hintergrund, man war also immer ein Öffnen hinterher.

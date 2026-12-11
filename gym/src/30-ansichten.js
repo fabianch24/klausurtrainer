@@ -672,6 +672,7 @@ function viewMehr() {
     h("section", { class: "karte stapel" }, h("h2", null, "Als Tabelle exportieren"), // ab 3.40
       h("p", { class: "klein leise" }, "Alle Sätze als CSV-Datei für Excel, Numbers oder Google Tabellen: Datum, Übung, Gewicht, Wiederholungen, Reserve und geschätztes Maximum."),
       h("div", { class: "zeile" }, knopf("Tabelle speichern", tabelleSpeichern, "export-csv", "klein zweit"))),
+    importTeil(), // ab 3.74
     kalenderTeil(), // ab 3.55
     kartenWahlTeil(), // ab 3.67
     kiTextTeil(), // ab 3.73

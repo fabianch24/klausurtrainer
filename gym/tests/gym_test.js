@@ -848,6 +848,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { window.__kopie = null; navigator.clipboard.writeText = (t) => { window.__kopie = t; return Promise.resolve(); }; });
     await p.click(k('ki-text-kopieren')); await p.waitForFunction(() => !!window.__kopie);
     ok(/letzten 4 Wochen/.test(await p.evaluate(() => window.__kopie)) && /Bankdrücken/.test(await p.evaluate(() => window.__kopie)), breite + ' px: Trainings für eine KI kopiert');
+    // ab 3.74: Import aus Strong und Hevy
+    const strongCsv = 'Date,Workout Name,Duration,Exercise Name,Set Order,Weight,Reps,Distance,Seconds,Notes,Workout Notes,RPE\n2025-03-01 18:00:00,"Push Day",1h 5m,"Bench Press (Barbell)",W,40,10,0,0,,,\n2025-03-01 18:00:00,"Push Day",1h 5m,"Bench Press (Barbell)",1,80,8,0,0,,,8\n2025-03-01 18:00:00,"Push Day",1h 5m,"Weird Thing",1,5,5,0,0,,,\n2025-03-03 18:00:00,"Legs",45m,"Squat (Barbell)",1,100,5,0,0,,,\n';
+    await p.setInputFiles(k('import-csv-datei'), { name: 'strong.csv', mimeType: 'text/csv', buffer: Buffer.from(strongCsv) });
+    await p.waitForFunction(() => Object.values(window.__kb.S.db.trainings).filter((t) => t.importiert === 'strong').length === 2);
+    const imp = await p.evaluate(() => { const S = window.__kb.S, t = Object.values(S.db.trainings).find((x) => x.name === 'Push Day'); return { u: t.uebungen.map((x) => x.u), s: t.uebungen[0].saetze, dauer: (t.ende - t.start) / 60000, eigen: !!S.db.uebungen['eigen-imp-weird-thing'] }; });
+    ok(JSON.stringify(imp.u) === '["bankdruecken","eigen-imp-weird-thing"]' && imp.s[0].art === 'w' && imp.s[1].kg === 80 && imp.s[1].rir === 2 && imp.dauer === 65 && imp.eigen && (await layout(p)).length === 0, breite + ' px: Import aus Strong ' + JSON.stringify(imp));
+    await p.setInputFiles(k('import-csv-datei'), { name: 'strong.csv', mimeType: 'text/csv', buffer: Buffer.from(strongCsv) }); await p.waitForTimeout(300);
+    ok(await p.evaluate(() => Object.values(window.__kb.S.db.trainings).filter((t) => t.importiert === 'strong').length) === 2, breite + ' px: zweimal importieren legt nichts doppelt an');
+    await p.evaluate(() => { const S = window.__kb.S; for (const t of Object.values(S.db.trainings)) if (t.importiert) delete S.db.trainings[t.id]; delete S.db.uebungen['eigen-imp-weird-thing']; window.__kb.render(); });
     // ab 3.55: Trainingszeiten als .ics
     await p.click(k('kal-tag-2')); await p.click(k('kal-tag-1')); await p.fill(k('kal-zeit'), '07:30'); await p.dispatchEvent(k('kal-zeit'), 'change');
     const [ics] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);
