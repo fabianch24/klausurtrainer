@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.05 Fällige anhören (11.12.2026):** Im Klausurplan neben „Wiederholen“ der Knopf „Anhören“: liest bis zu 40 fällige Karten und Aufgaben als „Frage … Antwort …“ vor (`faelligAnhoerenKnopf` in `74-plan.js`). Zählt nicht als Wiederholung. Test in `plan_test.js`.
+
 - **6.04 Zwei neue Stempel (11.12.2026):** „Tiefenfokus“ (4 Fokus-Runden an einem Tag) und „Klausurreif“ (75 % Klausurreife in einer Prüfung) in `STEMPEL` (`40-spiel.js`). Test in `fokus_test.js`.
 
 - **6.03 Klausurtag (11.12.2026):** Am Vortag und am Tag einer Klausur steht ganz oben auf der Startseite eine Karte mit Termin, Format, einem kurzen Rat und den Knöpfen Lernzettel und Fehlerheft; am Tag danach ein „Geschafft!“ (`klausurTagKarte` in `74-plan.js`). Test in `tagesfrage_test.js`.

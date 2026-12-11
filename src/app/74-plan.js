@@ -47,6 +47,7 @@ function planKarte(p) {
   const knoepfe = [];
   if (k.phase === "lernen" && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
   if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length ? " zweit" : "")));
+  if (k.st.faellig && stimmeKannVorlesen()) knoepfe.push(faelligAnhoerenKnopf(p, k.st)); // ab 6.05
   if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
   return h("section", { class: "blatt kplan " + fachKlasse(p), "data-k": "plan" },
     h("div", { class: "kplan-oben" }, reifeRing(k.reife),
@@ -362,3 +363,15 @@ function klausurTagKarte() {
       knopf([ic("buch"), "Lernzettel"], () => geh("lernzettel", { pid: p.id }), "ktag-lernzettel", "klein"),
       b ? knopf([ic("liste"), "Fehlerheft · " + b], () => geh("fehlerheft", { pid: p.id }), "ktag-fehlerheft", "klein zweit") : null));
 }
+
+/* Fällige anhören (ab 6.05): die fälligen Karten und Aufgaben als „Frage … Antwort …“ vorlesen, zum Wiederholen unterwegs.
+   Zählt nicht als Wiederholung; der Lernstand bleibt, bis du sie richtig übst. */
+const FAELLIG_STIMME = {};
+function faelligAnhoerenKnopf(p, st) {
+  const ids = [...st.kFaellig, ...st.fFaellig].slice(0, 40);
+  const n = (FAELLIG_STIMME[p.id] = FAELLIG_STIMME[p.id] || { fehlerheft: "faellig-" + p.id, t: "" });
+  n.t = ["Fällige Wiederholungen " + p.kurz + "."].concat(ids.map((id) => { const f = fehlerLoesung(id); return "Frage: " + f.frage + " … Antwort: " + f.loesung + "."; })).join("\n\n");
+  const an = S.stimme.n === n;
+  return knopf([ic(an ? "stopp" : "kopfhoerer"), an ? "Stopp" : "Anhören"], () => { stimmeVorlesen(n); render(); }, "plan-anhoeren", "klein zweit", { "aria-pressed": an ? "true" : "false" });
+}
+if (window.__kt_test) window.__ktFaelligText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); faelligAnhoerenKnopf(p, standPruefung(p)); return FAELLIG_STIMME[pid].t; };

@@ -119,6 +119,13 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const vs = await p.evaluate(() => [...document.querySelectorAll('.vs-zahl')].map((e) => Number(e.textContent || 0)));
     ok(vs.length === 7 && vs[1] >= 3 && vs[3] >= 2, w + ': Vorschau zeigt morgen 3 und in 3 Tagen 2 Wiederholungen (' + vs.join(',') + ')');
     await layout(p, w + ': Klausurplan mit Vorschau');
+    // 6.05: Fällige anhören (vorspulen, bis die Karten fällig sind)
+    await p.evaluate(() => { window.__zeit = 3 * 86400000; window.__kt.render(); });
+    const ft = await p.evaluate((pid) => window.__ktFaelligText(pid), pid);
+    ok((ft.match(/Frage: /g) || []).length >= 5, w + ': Sprechtext der fälligen Wiederholungen (' + (ft.match(/Frage: /g) || []).length + ' Fragen)');
+    ok(!!(await p.$(k('plan-anhoeren'))) || !(await p.evaluate(() => 'speechSynthesis' in window)), w + ': Knopf „Anhören“ im Klausurplan');
+    await layout(p, w + ': Klausurplan mit „Anhören“');
+    await p.evaluate(() => { window.__zeit = 0; window.__kt.render(); });
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

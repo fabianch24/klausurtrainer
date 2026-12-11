@@ -53,7 +53,7 @@ function stimmeStopp() {
   if (S.stimme.lock) { S.stimme.lock.release().catch(() => {}); S.stimme.lock = null; }
   if (war) kiZeichne(false);
   if (war && war.recap && typeof recapStimmeZeichnen === "function") recapStimmeZeichnen(); // Überblick vorlesen (ab 5.78)
-  if (war && war.fehlerheft && S.ansicht && S.ansicht.name === "fehlerheft") render(); // Fehlerheft anhören (ab 5.93)
+  if (war && war.fehlerheft && S.ansicht && ["fehlerheft", "pruefung"].includes(S.ansicht.name)) render(); // Fehlerheft anhören (ab 5.93), Fällige anhören (ab 6.05)
 }
 function stimmeVorlesen(n) {
   if (!stimmeKannVorlesen()) return;
