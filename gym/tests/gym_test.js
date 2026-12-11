@@ -773,7 +773,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('prog-gzclp'));
     const gz = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).filter((v) => /^GZCLP/.test(v.name)));
     ok(gz.length === 4 && gz.find((v) => v.name === 'GZCLP A1').uebungen.map((x) => x.saetze + 'x' + x.ziel).join() === '5x3,3x10,3x15', breite + ' px: GZCLP legt 4 Vorlagen mit T1 5×3, T2 3×10, T3 3×15 an');
-    await p.evaluate((ids) => { for (const id of ids) delete window.__kb.S.db.vorlagen[id]; window.__kb.render(); }, gz.map((v) => v.id));
+    const gzPlan = await p.evaluate(() => { const P = window.__kb.S.db.plan; return P && !P.weg ? { name: P.name, n: P.tage.length, vorher: P.t } : null; });
+    const hatteKeinenPlan = gzPlan && gzPlan.name === 'GZCLP';
+    if (hatteKeinenPlan) { await p.waitForSelector(k('naechstes')); ok(/GZCLP A1/.test(await p.textContent(k('naechstes'))) && gzPlan.n === 4 && (await layout(p)).length === 0, breite + ' px: Ohne eigenen Plan wird GZCLP der Plan, A1 ist als Nächstes dran'); }
+    else ok(gz.every((v) => !v.plan), breite + ' px: Mit eigenem Plan bleibt der Plan, GZCLP kommt nur zu den Vorlagen');
+    await p.evaluate(([ids, weg]) => { const S = window.__kb.S; for (const id of ids) delete S.db.vorlagen[id]; if (weg) delete S.db.plan; window.__kb.render(); }, [gz.map((v) => v.id), hatteKeinenPlan]);
     // ab 3.71: wenig Zeit
     const voll = await p.evaluate(() => window.__kb.S.db.vorlagen['start-push'].uebungen.reduce((a, x) => a + (x.saetze || 3), 0));
     await p.click(k('kurz-start-push')); await p.waitForSelector(k('kurz-30-start-push'));

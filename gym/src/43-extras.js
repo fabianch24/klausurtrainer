@@ -996,12 +996,17 @@ function programme() {
       { name: "GZCLP B2", uebungen: [v("kreuzheben", 5, 3, 3), v("schulterdruecken", 3, 10, 10), v("kh-rudern", 3, 15, 15)] }] },
   ];
 }
+// ab 3.97: ohne eigenen Plan wird das Programm gleich „Mein Plan“, dann zeigt die Startseite, welcher Tag als Nächstes dran ist (Wechsel A1, B1, A2, B2).
+// Mit eigenem Plan nur die Vorlagen, damit der Plan nicht ungefragt ersetzt wird.
 function programmNehmen(pr) {
-  for (const t of pr.tage) vorlageAnlegen(t);
-  S.bibAuf = false; sichern(); S.hinweis = "„" + pr.name + "“: " + pr.tage.length + " Vorlagen angelegt (" + pr.tage.map((t) => t.name).join(", ") + ")."; render();
+  const alsPlan = !aktiverPlan(), pid = alsPlan ? "plan-" + neueId() : null;
+  const ids = pr.tage.map((t, i) => vorlageAnlegen(t, pid ? { id: pid + "-" + (i + 1), plan: pid } : null));
+  if (alsPlan) S.db.plan = { id: pid, name: pr.name, t: jetzt(), tage: ids, naechster: 0 };
+  S.bibAuf = false; sichern();
+  S.hinweis = "„" + pr.name + "“: " + pr.tage.length + " Vorlagen angelegt" + (alsPlan ? ", als dein Plan. Oben steht, welcher Tag dran ist." : " (" + pr.tage.map((t) => t.name).join(", ") + ")."); render();
 }
-function vorlageAnlegen(b) {
-  const id = neueId(); S.db.vorlagen[id] = { id, name: b.name, t: jetzt(), uebungen: b.uebungen.map((x) => ({ u: x.u, saetze: x.saetze, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis })) };
+function vorlageAnlegen(b, extra) {
+  const id = (extra && extra.id) || neueId(); S.db.vorlagen[id] = { id, name: b.name, ...(extra && extra.plan ? { plan: extra.plan } : {}), t: jetzt(), uebungen: b.uebungen.map((x) => ({ u: x.u, saetze: x.saetze, ziel: x.ziel || standardBereich(x.u).ziel, bis: x.ziel ? x.bis || null : standardBereich(x.u).bis })) };
   return id;
 }
 function bibliothekNehmen(b) {
