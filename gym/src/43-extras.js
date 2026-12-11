@@ -567,13 +567,16 @@ function kalenderText() {
   const fmt = (d) => d.getFullYear() + zwei(d.getMonth() + 1) + zwei(d.getDate()) + "T" + zwei(d.getHours()) + zwei(d.getMinutes()) + "00";
   const stempel = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, ""), P = aktiverPlan();
   const zeilen = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Kraftbuch//DE", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
-  for (const t of W.tage.slice().sort()) {
+  const tageSortiert = W.tage.slice().sort(), planTage = P && P.tage && P.tage.length === tageSortiert.length ? P.tage.map((id) => S.db.vorlagen[id]).filter((v) => v && !v.weg) : [];
+  tageSortiert.forEach((t, ti) => { // ab 3.65: gleich viele Tage wie im Plan → jeder Termin trägt den Namen seines Plantags
+    const vorlage = planTage.length === tageSortiert.length ? planTage[ti] : null;
     const d = new Date(jetzt()); d.setHours(hh, mm, 0, 0); const heute = (d.getDay() + 6) % 7; d.setDate(d.getDate() + ((t - heute + 7) % 7)); if (d.getTime() < jetzt()) d.setDate(d.getDate() + 7);
     const ende = new Date(d.getTime() + dauer * 60000);
     zeilen.push("BEGIN:VEVENT", "UID:kraftbuch-" + t + "-" + W.zeit.replace(":", "") + "@kraftbuch", "DTSTAMP:" + stempel, "DTSTART:" + fmt(d), "DTEND:" + fmt(ende),
-      "RRULE:FREQ=WEEKLY", "SUMMARY:Training" + (P && P.name ? " (" + String(P.name).replace(/[,;\\]/g, " ") + ")" : ""), "DESCRIPTION:Geplant im Kraftbuch",
+      "RRULE:FREQ=WEEKLY", "SUMMARY:" + (vorlage ? "Training: " + String(vorlage.name).replace(/[,;\\\n]/g, " ") : "Training" + (P && P.name ? " (" + String(P.name).replace(/[,;\\]/g, " ") + ")" : "")),
+      "DESCRIPTION:Geplant im Kraftbuch" + (vorlage ? ": " + vorlage.uebungen.map((x) => uebung(x.u).name).join(" · ").replace(/[,;\\\n]/g, " ").slice(0, 300) : ""),
       "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Gleich Training", "TRIGGER:-PT30M", "END:VALARM", "END:VEVENT");
-  }
+  });
   zeilen.push("END:VCALENDAR"); return zeilen.join("\r\n");
 }
 function kalenderSpeichern() {
@@ -591,7 +594,7 @@ function kalenderTeil() {
     h("div", { class: "zeile" }, h("label", { class: "zeile dehn kal-zeit" }, h("span", { class: "klein leise" }, "Uhrzeit"),
       h("input", { type: "time", class: "suche", "data-k": "kal-zeit", value: W.zeit, onchange: (e) => { if (/^\d\d:\d\d$/.test(e.target.value)) kalenderSetzen({ zeit: e.target.value }); } })),
       knopf("In den Kalender", kalenderSpeichern, "kal-speichern", "klein haupt")),
-    h("p", { class: "mini leise" }, "Dauer der Termine: " + kalenderDauer() + " Minuten (Schnitt deiner letzten Trainings). Ändern sich die Zeiten, die alten Termine im Kalender löschen."));
+    h("p", { class: "mini leise" }, "Dauer der Termine: " + kalenderDauer() + " Minuten (Schnitt deiner letzten Trainings)." + (aktiverPlan() ? " Wählst du so viele Tage wie dein Plan hat (" + aktiverPlan().tage.length + "), heißt jeder Termin wie sein Plantag." : "") + " Ändern sich die Zeiten, die alten Termine im Kalender löschen."));
 }
 
 // Sprungleiste im Fortschritt (ab 3.57): Die Seite ist mit allen Karten lang geworden. Chips unter den Kennzahlen springen weich zur Karte.

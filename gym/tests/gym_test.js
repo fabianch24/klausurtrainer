@@ -825,6 +825,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const icsText = fs.readFileSync(await ics.path(), 'utf8');
     ok((icsText.match(/BEGIN:VEVENT/g) || []).length === 3 && /DTSTART:\d{8}T073000/.test(icsText) && /RRULE:FREQ=WEEKLY/.test(icsText) && /TRIGGER:-PT30M/.test(icsText) && JSON.stringify(await p.evaluate(() => window.__kb.S.db.einst.kalender.tage)) === '[0,4,1]' && (await layout(p)).length === 0,
       breite + ' px: Trainingszeiten als Kalenderdatei (Mo, Di, Fr um 7:30) ' + JSON.stringify(await layout(p)));
+    await p.evaluate(() => { window.__kb.S.db.plan = { id: 'pl', t: Date.now(), name: 'PPL', tage: ['start-push', 'start-pull', 'start-beine'] }; });
+    const [ics2] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);
+    const ics2Text = fs.readFileSync(await ics2.path(), 'utf8');
+    ok(/SUMMARY:Training: Push/.test(ics2Text) && /SUMMARY:Training: Beine/.test(ics2Text) && /DESCRIPTION:Geplant im Kraftbuch: Bankdrücken/.test(ics2Text), breite + ' px: Kalendertermine tragen die Plantage ' + (ics2Text.match(/SUMMARY:.*/g) || []).join(' | '));
+    await p.evaluate(() => { window.__kb.S.db.plan = null; });
     const rang = await p.evaluate(() => { const S = window.__kb.S; S.nutzer = { uid: 'ich1' }; S.freunde = { liste: [{ uid: 'f1', name: 'Lea', woche: 2, saetze: 30, t: Date.now() }, { uid: 'f2', name: 'Tom', woche: 5, saetze: 80, t: Date.now() - 20 * 864e5 }], t: Date.now() };
       const el = window.__kb.wochenRangliste(); document.body.append(el); const r = [...el.querySelectorAll('.rang-zeile')].map((z) => z.textContent); el.remove(); S.nutzer = null; S.freunde = null; return r; });
     ok(/^1.*Lea.*30/.test(rang[0]) && rang.some((z) => /Tom.*0/.test(z)) && rang.length === 3, breite + ' px: Wochen-Rangliste (alter Stand zählt 0) ' + JSON.stringify(rang));
