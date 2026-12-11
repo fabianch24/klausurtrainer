@@ -738,6 +738,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const bibV = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).find((v) => v.name === 'Zuhause mit Kurzhanteln'));
     ok(bibV && bibV.uebungen.length === 6 && bibV.uebungen[0].u === 'goblet' && bibV.uebungen[0].ziel > 0, breite + ' px: Fertige Vorlage übernommen');
     await p.evaluate((id) => { delete window.__kb.S.db.vorlagen[id]; window.__kb.render(); }, bibV.id);
+    if (!(await p.$(k('bib-kraft-a')))) await p.click(k('vorlagen-bib'));
+    await p.click(k('bib-kraft-a'));
+    const bib5 = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).find((v) => v.name === 'Kraft 5×5 A'));
+    ok(bib5 && bib5.uebungen.every((x) => x.saetze === 5 && x.ziel === 5), breite + ' px: Vorlage Kraft 5×5 mit 5 Wiederholungen ' + JSON.stringify(bib5 && bib5.uebungen));
+    await p.evaluate((id) => { delete window.__kb.S.db.vorlagen[id]; window.__kb.S.bibAuf = false; window.__kb.render(); }, bib5.id);
     // ab 3.71: wenig Zeit
     const voll = await p.evaluate(() => window.__kb.S.db.vorlagen['start-push'].uebungen.reduce((a, x) => a + (x.saetze || 3), 0));
     await p.click(k('kurz-start-push')); await p.waitForSelector(k('kurz-30-start-push'));
