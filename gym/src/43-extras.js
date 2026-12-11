@@ -1239,3 +1239,13 @@ function vorlagenFarben() {
     m[v.id] = !f.length ? wunsch : f.includes(wunsch) ? wunsch : f[0]; }
   S.farbenCache = { k: schluessel, m }; return m;
 }
+
+// ab 3.104 (Screenshot-Prüfung): nach dem Abhaken lag die Pausenleiste über der Frage „Wie viele Wiederholungen wären noch gegangen?“.
+// Jetzt rückt die Seite so weit hoch, dass die Reserve-Knöpfe über Pausenleiste und Reitern stehen.
+function reserveSichtbar(xi, si) {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const el = document.querySelector('[data-k="reserve-' + xi + '-' + si + '"]'), u = document.querySelector(".unten"); if (!el || !u) return;
+    const frei = u.getBoundingClientRect().top - 12, r = el.getBoundingClientRect();
+    if (r.bottom > frei) window.scrollBy({ top: Math.min(r.bottom - frei, Math.max(0, r.top - 80)), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }));
+}

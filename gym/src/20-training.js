@@ -70,6 +70,7 @@ function satzAbhaken(xi, si) {
   S.rirFrage = s.art !== "w" && S.db.einst.reserve !== false && einheit === "wdh" && uebung(x.u).gruppe !== "Ausdauer" ? { xi, si } : null;
   S.frisch = xi + "-" + si; if (navigator.vibrate) navigator.vibrate(12);
   sichern(); render();
+  if (S.rirFrage) reserveSichtbar(xi, si); // ab 3.104
 }
 function satzDazu(xi) { const x = S.aktiv.uebungen[xi]; x.saetze.push(neuerSatz()); sichern(); render(); }
 function satzWeg(xi, si) { const x = S.aktiv.uebungen[xi]; if (!x || !x.saetze[si]) return; aktivMerken("Satz gelöscht."); /* ab 3.88 Rückgängig */ x.saetze.splice(si, 1); if (!x.saetze.length) S.aktiv.uebungen.splice(xi, 1); if (S.rirFrage && S.rirFrage.xi === xi) S.rirFrage = null; sichern(); render(); }
