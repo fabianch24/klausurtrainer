@@ -279,3 +279,14 @@ function erfolgeTeil() {
       onclick: () => { S.hinweis = e.name + ": " + e.text + (e.an ? " Geschafft!" : " Stand: " + e.wert + " von " + e.ziel + "."); render(); } },
       h("span", { class: "medaille" }, ic(e.icon), e.an ? null : h("i", { style: "--p:" + Math.round((e.wert / e.ziel) * 100) })), h("span", { class: "erfolg-name" }, e.name)))));
 }
+
+// Nächster Satz in der Pausenleiste (ab 3.43, wie Hevy): Während der Pause steht über der Zeit, was als Nächstes kommt, mit dem Vorschlag
+// für Gewicht und Wiederholungen. Reihenfolge: erst die Übung, in der zuletzt abgehakt wurde, sonst der erste offene Satz.
+function naechsterSatz() {
+  const A = S.aktiv; if (!A) return null; const offen = (x) => x.saetze.findIndex((s) => !s.ok);
+  let xi = A.uebungen.findIndex((x) => x.saetze.some((s) => s.ok) && offen(x) >= 0);
+  if (xi < 0) xi = A.uebungen.findIndex((x) => offen(x) >= 0); if (xi < 0) return null;
+  const x = A.uebungen[xi], si = offen(x), v = vorschlag(x, si) || {}, e = standardBereich(x.u).einheit;
+  const wert = e === "wdh" ? (v.kg ? kgText(v.kg) + " kg × " : "") + (v.wdh || "") : (v.wdh || "") + (e === "s" ? " s" : " min");
+  return uebung(x.u).name + (String(wert).trim() ? " · " + wert : "");
+}

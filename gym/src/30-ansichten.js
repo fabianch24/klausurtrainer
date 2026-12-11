@@ -194,7 +194,8 @@ function timerLeiste() {
     h("button", { type: "button", class: "rund", "data-k": "timer-minus", onclick: () => timerPlus(-15), "aria-label": "15 Sekunden weniger" }, "−15"),
     h("div", { class: "dehn mitte" }, h("span", { class: "klein leise" }, "Pause"), h("strong", { class: "zahl gross", "data-k": "timer-zeit" }, "")),
     h("button", { type: "button", class: "rund", "data-k": "timer-plus", onclick: () => timerPlus(15), "aria-label": "15 Sekunden mehr" }, "+15"),
-    h("button", { type: "button", class: "rund text", "data-k": "timer-weg", onclick: () => { stoppeTimer(); render(); } }, "Weiter"));
+    h("button", { type: "button", class: "rund text", "data-k": "timer-weg", onclick: () => { stoppeTimer(); render(); } }, "Weiter"),
+    (() => { const n = naechsterSatz(); return n ? h("span", { class: "timer-naechst", "data-k": "timer-naechst" }, "Als Nächstes: ", h("b", null, n)) : null; })()); // ab 3.43
 }
 
 /* Start: Vorlagen und leeres Training */

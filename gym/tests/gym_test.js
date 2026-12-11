@@ -722,6 +722,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.fill(k('notiz-0'), 'Bank auf Stufe 3');
     ok((await layout(p)).length === 0 && !/Sitzposition/.test(await p.getAttribute(k('notiz-0'), 'placeholder')), breite + ' px: Haftnotiz offen, passt, kein Sitzpositions-Beispiel ' + JSON.stringify(await layout(p)));
     await p.click(k('notiz-0-zu'));
+    await p.click(k('ok-0-0')); await p.waitForSelector(k('timer'));
+    ok(/Als Nächstes: Bankdrücken/.test(await p.textContent(k('timer-naechst'))) && (await layout(p)).length === 0, breite + ' px: Pausenleiste nennt den nächsten Satz ' + (await p.textContent(k('timer-naechst'))));
+    await p.evaluate(() => { window.__kb.S.timer = null; window.__kb.S.rirFrage = null; window.__kb.render(); });
     ok(!(await p.$(k('notiz-0-zettel'))) && await p.evaluate(() => /hat/.test(document.querySelector('[data-k="notiz-0-knopf"]').className)) && await p.evaluate(() => window.__kb.S.db.notizen[window.__kb.S.aktiv.uebungen[0].u].text) === 'Bank auf Stufe 3', breite + ' px: Notiz zugeklappt, bleibt gespeichert, Symbol markiert');
     await p.evaluate(() => { window.__kb.S.aktiv = null; window.__kb.zeige('uebung', { id: 'bankdruecken' }); }); await p.waitForSelector(k('kraftrechner'));
     const rechner = await p.textContent(k('kraftrechner'));
