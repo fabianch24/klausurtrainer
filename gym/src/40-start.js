@@ -1,5 +1,5 @@
 /* ---------- Start ---------- */
-const VERSION = "3.46.1";
+const VERSION = "3.47.0";
 S.db = ls.get("kb-db", null) || leereDb();
 for (const k of ["uebungen", "vorlagen", "trainings", "koerper", "essen", "notizen"]) S.db[k] = S.db[k] || {};
 if (S.db.plan === undefined) S.db.plan = null;

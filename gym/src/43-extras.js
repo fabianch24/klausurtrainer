@@ -347,3 +347,11 @@ function zielTeil(u, r) {
     h("div", { class: "zeile klein" }, h("span", { class: "leise dehn" }, "Start " + kgText(Math.round(start * 2) / 2) + " kg"), h("strong", null, "jetzt " + kgText(Math.round(aktuell * 2) / 2) + " kg")),
     h("p", { class: "klein", "data-k": "ziel-prognose" }, da ? "Geschafft! Zeit für ein neues Ziel." : p.text));
 }
+function zieleUebersicht() { // ab 3.47: alle Ziele im Fortschritt, Antippen öffnet die Übung
+  const ziele = Object.entries(S.db.einst.ziele || {}).filter(([, z]) => z > 0); if (!ziele.length) return null;
+  return h("section", { class: "karte stapel", "data-k": "ziele" }, h("h2", null, "Deine Ziele"),
+    ziele.map(([u, z]) => { const r = rekorde(u), v = verlaufUebung(u), start = v.length ? v[0].e1rm : 0, a = Math.max(0, Math.min(1, z > start ? (r.e1rm - start) / (z - start) : r.e1rm >= z ? 1 : 0));
+      return h("button", { type: "button", class: "ziel-zeile", "data-k": "ziel-" + u, onclick: () => zeige("uebung", { id: u }) },
+        h("div", { class: "zeile" }, h("span", { class: "fett dehn" }, uebung(u).name), h("span", { class: "klein leise zahl" }, kgText(Math.round(r.e1rm * 2) / 2) + " / " + kgText(z) + " kg")),
+        h("div", { class: "ziel-balken klein-balken" + (r.e1rm >= z ? " da" : "") }, h("i", { style: "width:" + Math.round(a * 100) + "%" }))); }));
+}
