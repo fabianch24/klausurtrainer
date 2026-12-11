@@ -797,6 +797,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.getAttribute(k('wahl-z-bankdruecken'), 'aria-pressed') === 'true' && /Hinzufügen \(1\)/.test(await p.textContent(k('wahl-los'))) && await p.locator('[data-k^="wahl-z-"]').count() >= 1 && (await layout(p)).length === 0, breite + ' px: Zuletzt benutzt in der Übungswahl ' + await p.locator('[data-k^="wahl-z-"]').count());
     await p.fill(k('wahl-suche'), 'bank'); ok(await p.locator(k('wahl-zuletzt')).count() === 0, breite + ' px: Zuletzt benutzt verschwindet beim Suchen');
     await p.click(k('dialog-zu'));
+    await p.evaluate(() => window.__kb.zeige('training')); await p.click(k('heute-auf')); await p.waitForSelector(k('heute'));
+    const heuteN = await p.locator('[data-k="heute"] li').count();
+    ok(heuteN >= 3 && heuteN <= 5 && /Richtwert/.test(await p.textContent(k('heute'))) && (await layout(p)).length === 0, breite + ' px: Vorschlag für heute ' + heuteN + ' ' + (await p.textContent(k('heute'))).slice(0, 140));
+    await p.click(k('heute-start'));
+    ok(await p.evaluate(() => window.__kb.S.aktiv && window.__kb.S.aktiv.name === 'Vorschlag für heute' && window.__kb.S.aktiv.uebungen.length >= 3 && window.__kb.S.aktiv.uebungen.every((x) => x.saetze.length >= 2)), breite + ' px: Vorschlag startet ein Training');
+    await p.evaluate(() => { const K = window.__kb; K.S.aktiv = null; K.S.heuteAuf = false; K.zeige('fortschritt'); window.scrollTo(0, 0); });
     ok(/88,5 \/ 100 kg/.test(await p.textContent(k('ziel-bankdruecken'))), breite + ' px: Ziele im Fortschritt ' + (await p.textContent(k('ziele'))));
     ok(/Trag unten dein Körpergewicht ein/.test(await p.textContent(k('kraftniveau'))), breite + ' px: Kraftniveau bittet ohne Körpergewicht um einen Eintrag');
     await p.fill(k('gewicht'), '80'); await p.click(k('gewicht-eintragen')); await p.waitForSelector(k('niveau-bankdruecken'));

@@ -767,7 +767,7 @@ function muskelUebungen(k) {
 // jede zusätzliche Karte abschalten (einst.aus = ["erholung", …], geht auf andere Geräte mit).
 function karteAus(k) { const a = S.db && S.db.einst && S.db.einst.aus; return Array.isArray(a) && a.includes(k); }
 function kartenWahlTeil() {
-  const E = S.db.einst, liste = [["woche", "Wochenziel-Ring", "Startseite"], ["erholung", "Erholung der Muskeln", "Startseite"], ["monat", "Monatsrückblick", "Startseite"],
+  const E = S.db.einst, liste = [["woche", "Wochenziel-Ring", "Startseite"], ["erholung", "Erholung der Muskeln", "Startseite"], ["monat", "Monatsrückblick", "Startseite"], ["heute", "Vorschlag für heute", "Startseite"],
     ["rueckblick", "Jahresrückblick", "Fortschritt"], ["wochenvergleich", "Woche im Vergleich", "Fortschritt"], ["muskelverlauf", "Muskeln über 12 Wochen", "Fortschritt"], ["balance", "Balance Drücken/Ziehen", "Fortschritt"],
     ["kraftniveau", "Kraftniveau", "Fortschritt"], ["bestwerte", "Alle Bestwerte", "Fortschritt"], ["masse", "Körpermaße", "Fortschritt"], ["bilder", "Fortschrittsfotos", "Fortschritt"], ["rangliste", "Wochen-Rangliste", "Freunde"]];
   return h("section", { class: "karte stapel", "data-k": "karten-wahl" }, h("h2", null, "Karten anzeigen"), h("p", { class: "klein leise" }, "Was du nicht brauchst, blendest du hier aus. Deine Daten bleiben erhalten."),
@@ -990,3 +990,40 @@ function zuletztTeil(D, zeileVon) {
 
 // ab 3.78 (Fabian: Startseite ruhiger): von mehreren Hinweiskarten nur die wichtigste zeigen, die nächste kommt nach „Später“ oder Erledigen
 function einHinweis(...karten) { return karten.find(Boolean) || null; }
+
+// ab 3.80 (Vorbild Fitbod): Vorschlag für heute. Nimmt Muskeln, die erholt sind und in den letzten 7 Tagen unter dem Richtwert liegen,
+// und wählt dafür deine meistgenutzten Übungen (sonst Grundübungen aus der Liste), Mehrgelenkübungen zuerst, 3 Sätze je Übung.
+function heuteVorschlag() {
+  const muede = new Set(erholung().filter((e) => e.prozent < 85).map((e) => e.k)), n = saetzeProMuskel(jetzt() - 7 * TAG).n;
+  const muskeln = ["quad", "brust", "lat", "ham", "po", "oben", "ss", "sh", "bizeps", "trizeps", "waden", "bauch"].filter((k) => !muede.has(k) && RICHTWERT[k] && n[k] < RICHTWERT[k][0])
+    .sort((a, b) => n[a] / RICHTWERT[a][0] - n[b] / RICHTWERT[b][0]);
+  if (!muskeln.length) return { muskeln: [], ids: [] };
+  const oft = {}; for (const tr of trainingsNeu().slice(0, 60)) if (!tr.mobility) for (const x of tr.uebungen) oft[x.u] = (oft[x.u] || 0) + 1;
+  const pool = [...new Set([...Object.keys(oft), ...Object.keys(UEBUNGEN)])].filter((id) => { const u = uebung(id), m = muskelnVon(id);
+    return u.name !== "Unbekannte Übung" && !u.selten && !["Dehnen", "Ausdauer"].includes(u.gruppe) && standardBereich(id).einheit === "wdh" && m.haupt.length && !m.haupt.some((k) => muede.has(k)); });
+  const ids = [], gedeckt = {}, je = {};
+  for (let runde = 0; runde < 2 && ids.length < 5; runde++) for (const k of muskeln) {
+    if (ids.length >= 5 || (runde && (gedeckt[k] || 0) >= 2)) continue; if (!runde && gedeckt[k]) continue;
+    const id = pool.filter((i) => !ids.includes(i) && muskelnVon(i).haupt.includes(k)).sort((a, b) => (oft[b] || 0) - (oft[a] || 0) || muskelnVon(b).haupt.length - muskelnVon(a).haupt.length || a.localeCompare(b))[0];
+    if (!id) continue; ids.push(id); je[id] = k; for (const m of muskelnVon(id).haupt) gedeckt[m] = (gedeckt[m] || 0) + 1;
+  }
+  ids.sort((a, b) => muskelnVon(b).haupt.length - muskelnVon(a).haupt.length);
+  return { muskeln: muskeln.filter((k) => gedeckt[k]), ids, je };
+}
+function heuteStarten() {
+  const V = heuteVorschlag(); if (!V.ids.length) return;
+  S.heuteAuf = false;
+  starteTraining({ id: null, name: "Vorschlag für heute", uebungen: V.ids.map((u) => ({ u, saetze: 3, ziel: standardBereich(u).ziel, bis: standardBereich(u).bis, pause: null })) });
+}
+function heuteTeil() {
+  if (S.aktiv || karteAus("heute")) return null;
+  const knopfEl = h("button", { type: "button", class: "text-knopf heute-knopf", "data-k": "heute-auf", "aria-expanded": S.heuteAuf ? "true" : "false", onclick: () => { S.heuteAuf = !S.heuteAuf; render(); } }, ic("funken"), "Vorschlag für heute");
+  if (!S.heuteAuf) return knopfEl;
+  const V = heuteVorschlag();
+  return h("div", { class: "stapel eng" }, knopfEl, h("section", { class: "karte stapel eng heute-karte", "data-k": "heute" },
+    V.ids.length ? [h("p", { class: "klein leise" }, "Erholt und diese Woche noch unter dem Richtwert: " + V.muskeln.map((k) => MUSKEL_NAME[k]).join(", ") + "."),
+      h("ul", { class: "heute-liste" }, V.ids.map((id) => h("li", { class: "zeile", "data-k": "heute-" + id }, daumen(id), h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, uebung(id).name), h("span", { class: "mini leise" }, "3 Sätze · für " + MUSKEL_NAME[V.je[id]])))),
+      ),
+      knopf("Vorschlag starten", heuteStarten, "heute-start", "haupt breit")]
+      : h("p", { class: "klein leise" }, "Alle erholten Muskeln haben diese Woche schon genug Sätze. Gönn dir Pause oder mach Mobility.")));
+}
