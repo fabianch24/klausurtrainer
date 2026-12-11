@@ -164,7 +164,7 @@ function viewStart() {
           h("span", { class: "fett" }, lg.heute + " von " + lg.ziel + " XP heute"),
           h("span", { class: "klein leise" }, [ic("flamme"), " ", mehrzahl(se.serie, "Tag", "Tage") + " Serie", se.joker ? [" · ", ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")] : null]))),
       cta)));
-  out.push(heuteDranKarte(), neuKarte()); // ab 5.84 Tagespensum aller Prüfungen; ab 5.76 Neu-Karte nach dem großen Knopf
+  out.push(fokusPauseKarte(), heuteDranKarte(), neuKarte()); // ab 5.84 Tagespensum aller Prüfungen; ab 5.76 Neu-Karte nach dem großen Knopf
   // Woche
   const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
   out.push(h("section", { class: "blatt flach" }, h("div", { class: "woche", "data-k": "woche" }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => {
@@ -181,7 +181,7 @@ function viewStart() {
   // Prüfungen
   const ps = (S.index.pruefungen || []).slice().sort((x, y) => x.datum.localeCompare(y.datum));
   out.push(h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, "Deine Prüfungen"),
-    h("button", { class: "such-knopf", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen")), h("div", { class: "hefte" }, ps.map((p) => {
+    h("div", { class: "such-gruppe" }, fokusKnopf(), h("button", { class: "such-knopf", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen"))), h("div", { class: "hefte" }, ps.map((p) => {
     const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0;
     const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
     return h("button", { class: "heft " + fachKlasse(p), "data-k": "p-" + p.id, onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } },

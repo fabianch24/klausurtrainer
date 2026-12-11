@@ -36,5 +36,6 @@ if [ "$ART" = "voll" ]; then
   node tests/blitz_test.js # Blitzrunde (ab 5.75)
   node tests/extras_test.js # Neu-Karte, Alles Fällige, Wochenrückblick (ab 5.76)
   node tests/sprint_test.js # Begriffe-Sprint (ab 5.79)
+  node tests/fokus_test.js # Fokus-Runde (ab 5.89)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

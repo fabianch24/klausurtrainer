@@ -6,7 +6,9 @@
      mit einem Knopf, der genau diese Aufgaben übt (zählt normal in den Lernstand).
    - Stoffsuche: findet einen Begriff in allen Karten, Aufgaben, Aussagen und Überblicken aller Prüfungen.
    - Lernkalender (wie die Heatmap in Anki und GitHub): jeder Tag der letzten 26 Wochen als Feld, Farbe nach XP. */
-const PLAN_PUFFER = 4;
+const PLAN_PUFFER = 4; // Standard; ab 5.88 einstellbar (2, 4 oder 7 Tage, nur in diesem Browser)
+const PUFFER_WAHL = [2, 4, 7];
+function planPuffer() { const v = ls.get("kt-puffer", PLAN_PUFFER); return PUFFER_WAHL.includes(v) ? v : PLAN_PUFFER; }
 
 function klausurPlan(p) {
   if (!p || p.ohneKlausur || !p.datum) return null;
@@ -16,13 +18,13 @@ function klausurPlan(p) {
   const heute = tagNr(jetzt());
   let heuteFertig = 0;
   for (const E of einheitenVon(p)) for (const l of E.lektionen) { const e = S.prog.lekt[lektKey(E.mid, E.nr, l.lid)]; if (e && e.t && tagNr(e.t) === heute) heuteFertig++; }
-  const offen = st.lekt - st.lektFertig, lernTage = Math.max(1, tage - PLAN_PUFFER);
+  const offen = st.lekt - st.lektFertig, lernTage = Math.max(1, tage - planPuffer());
   // Pensum bleibt über den Tag gleich: heute Geschafftes zählt zum Tagesziel, nicht zu „weniger übrig“
   const proTag = offen + heuteFertig ? Math.ceil((offen + heuteFertig) / lernTage) : 0;
   const pfad = st.lektFertig / st.lekt, frisch = st.ok ? 1 - Math.min(1, st.faellig / st.ok) : 0;
   // Klausurreife: sicher Gewusstes zählt am meisten, dazu der Lernpfad und dass nichts liegen bleibt
   const reife = Math.round(100 * (0.6 * st.anteil + 0.25 * pfad + 0.15 * frisch));
-  const phase = tage <= PLAN_PUFFER ? "endspurt" : offen === 0 ? "festigen" : "lernen";
+  const phase = tage <= planPuffer() ? "endspurt" : offen === 0 ? "festigen" : "lernen";
   return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
 }
 
@@ -41,7 +43,7 @@ function planKarte(p) {
   const text = k.phase === "endspurt"
     ? (k.tage === 0 ? "Heute ist die Klausur. Viel Erfolg!" : "Jetzt nur noch wiederholen und eine Probeklausur schreiben.")
     : k.phase === "festigen" ? "Jeden Tag die fälligen Wiederholungen, dazu ab und zu ein Test."
-    : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - PLAN_PUFFER === 1 ? "morgen" : PLAN_PUFFER + " Tage vorher") + " durch.";
+    : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - planPuffer() === 1 ? "morgen" : planPuffer() + " Tage vorher") + " durch.";
   const knoepfe = [];
   if (k.phase === "lernen" && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
   if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length ? " zweit" : "")));
@@ -55,6 +57,10 @@ function planKarte(p) {
       Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
       h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
+    k.phase !== "endspurt" ? h("div", { class: "kplan-puffer", role: "group", "aria-label": "Wann der Stoff durch sein soll" },
+      h("span", { class: "mini leise" }, "Durch sein"),
+      PUFFER_WAHL.map((n) => h("button", { class: "chip", "data-k": "puffer-" + n, "aria-pressed": n === planPuffer() ? "true" : "false",
+        onclick: () => { ls.set("kt-puffer", n); render(); } }, n + " Tage vorher"))) : null,
     h("p", { class: "mini leiser" }, "Neue Vorlesungen kommen bis zum Semesterende dazu, dann steigt das Pensum etwas."));
 }
 

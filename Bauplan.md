@@ -265,6 +265,9 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.89 Fokus-Runde (11.12.2026):** Knopf „Fokus 25“ neben „Im Stoff suchen“ startet 25 Minuten Lernzeit (Pomodoro). Eine kleine Uhr unten rechts läuft über alle Seiten und Lektionen mit (`79-fokus.js`, liegt in `#lage`). Am Ende Konfetti und eine Karte mit „5 Min Pause“ oder „Weiter“; geschaffte Runden pro Tag in `kt-fokus-runden` (nur Browser), vorzeitig beendet zählt nicht. Neu-Karte auf Stand 5.89 (Fokus, Lückentext). Test: `tests/fokus_test.js`.
+- **5.88 Puffer einstellbar (11.12.2026):** Im Klausurplan wählbar, ob der Stoff 2, 4 (Standard) oder 7 Tage vor der Klausur durch sein soll (`planPuffer()`, `kt-puffer`, nur Browser). Pensum und Endspurt rechnen damit, auch „Heute dran“.
+
 - **Test 5 stabiler (11.12.2026):** Die Prüfung „Gerät A zeigt die Summe beider Geräte“ wartet bis zu 4 s, bis Anzeige und Online-Stand übereinstimmen (verzögertes Speichern hatte sie gelegentlich scheitern lassen). Nur Test, App unverändert.
 - **11.12.2026 · Version 5.87 (Nachtschicht):** **Lernstand sichern** im Profil: lädt Lernstand, Verlauf, Profil und die Bestwerte dieses Browsers als JSON-Datei herunter (`lernstandSichern` in `77-extras.js`). Einspielen gibt es bewusst nicht. Tests: `extras_test.js`.
 - **11.12.2026 · Version 5.86 (Nachtschicht):** **Lückentext im Überblick**: Knopf „Lückentext“ neben „Vorlesen“; die fett gesetzten Begriffe des Recaps werden zu Lücken (`.luecken-an .recap-text strong`), Antippen deckt einen auf, „Alle zeigen“ alle. Nur für die offene Vorlesung, nichts wird gespeichert, im Notizmodus aus. Tests: `extras_test.js`.

@@ -30,6 +30,11 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const plan = await p.textContent(k('plan'));
     ok(/Klausurreife/.test(plan) && /\d+%/.test(plan) && /Heute 2 von \d+/.test(plan), w + ': Klausurplan zeigt Reife und „Heute 2 von …“ (' + plan.slice(0, 120) + ')');
     ok(!!(await p.$(k('plan-los'))), w + ': Knopf „Pensum starten“');
+    // 5.88: Puffer einstellbar, Pensum pro Tag steigt mit größerem Puffer (oder bleibt gleich)
+    ok(await p.getAttribute(k('puffer-4'), 'aria-pressed') === 'true', w + ': Standard „4 Tage vorher“ gewählt');
+    await p.click(k('puffer-7')); await p.waitForSelector(k('puffer-7') + '[aria-pressed="true"]');
+    ok(/7 Tage vorher durch/.test(await p.textContent(k('plan'))), w + ': nach Wahl „7 Tage vorher“ rechnet der Plan mit 7 Tagen');
+    await p.click(k('puffer-4')); await p.waitForSelector(k('puffer-4') + '[aria-pressed="true"]');
     ok(!!(await p.$(k('baustellen'))) && /Fehlerheft · 5/.test(await p.textContent(k('baustellen'))), w + ': Baustellen mit 5 Aufgaben');
     await layout(p, w + ': Prüfungsseite mit Plan und Baustellen');
     await p.click(k('baustellen-los')); await p.waitForSelector('.spiel.lektion');

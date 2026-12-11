@@ -2,7 +2,7 @@
    - Neu-Karte: zeigt einmal je Neuerungsstand, was dazugekommen ist, mit Knöpfen zum Ausprobieren (localStorage „kt-neu“).
    - Alles Fällige: eine Wiederholung über alle Prüfungen (verschachteltes Üben, „interleaving“), wenn mehr als eine Prüfung Fälliges hat.
    - Wochenrückblick unter Erfolge: diese Woche gegen letzte Woche (XP, Lerntage, Lektionen, Karten, richtige Aufgaben, Trefferquote). */
-const NEU_STAND = "5.80";
+const NEU_STAND = "5.89";
 function neuKarte() {
   if (ls.get("kt-neu", null) === NEU_STAND) return null;
   const p = aktivePruefung(), weg = () => { ls.set("kt-neu", NEU_STAND); render(); };
@@ -15,7 +15,8 @@ function neuKarte() {
     punkt("ziel", "Klausurplan", "Klausurreife in Prozent und dein Pensum pro Tag, auf jeder Prüfungsseite.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
     punkt("blitz", "Blitzrunde und Begriffe-Sprint", "Zwei schnelle Spiele auf jeder Prüfungsseite, mit Bestwert und zwei neuen Stempeln.", p ? los("neu-blitz", () => geh("blitz", { pid: p.id })) : null),
     punkt("lupe", "Im Stoff suchen", "Jeden Begriff in allen Vorlesungen finden.", los("neu-suche", () => geh("suche"))),
-    punkt("ton", "Überblick vorlesen", "Jeder Überblick lässt sich anhören, zum Beispiel im Auto.", null),
+    punkt("uhr", "Fokus-Runde", "25 Minuten am Stück lernen, dann 5 Minuten Pause. Die Uhr läuft auf jeder Seite mit.", los("neu-fokus", () => fokusStart())),
+    punkt("ton", "Überblick vorlesen oder als Lückentext", "Anhören, zum Beispiel im Auto, oder die Schlüsselbegriffe selbst ergänzen.", null),
     punkt("kalender", "Lernkalender, Wochenrückblick, Testverlauf", "Unter Erfolge und beim Test: wie du dich entwickelst.", los("neu-erfolge", () => geh("erfolge"))));
 }
 
