@@ -407,12 +407,12 @@ function wochenRangliste() {
 // „Neu im Kraftbuch“ (ab 3.50): einmalige Karte oben auf der Startseite mit den Neuerungen der Nachtschicht. Weg mit „Verstanden“
 // (einst.neuGesehen, geht auf andere Geräte mit). Wer das Kraftbuch neu anfängt (noch kein Training), sieht sie nicht.
 function neuKarte() {
-  const E = S.db.einst, stand = "3.80"; if (E.neuGesehen === stand || !trainingsNeu().length) return null; /* ab 3.80 neuer Stand */
-  const punkte = [["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["funken", "Vorschlag für heute", "passend zu erholten Muskeln, hier auf der Startseite"],
-    ["kurve", "Kraftrechner, Ziele, alle Bestwerte", "in jeder Übung und im Fortschritt"], ["kamera", "Fortschrittsfotos, Muskeln über 12 Wochen, Balance", "im Fortschritt"],
-    ["uhr", "Wenig Zeit? Kürzere Version jeder Vorlage", "Uhr-Knopf an der Vorlage"], ["plus", "Fertige Vorlagen und Import aus Strong oder Hevy", "Vorlagen › Fertige, Einstellungen"],
-    ["pokal", "Erfolge und Jahresrückblick", "im Profil und im Fortschritt"], ["leute", "Wochen-Rangliste, Training als Bild teilen", "Freunde und nach dem Training"],
-    ["mikro", "Satz per Sprache, Eiweiß-Zähler, Kalender", "im Training, beim Essen, in den Einstellungen"]];
+  const E = S.db.einst, stand = "3.101"; if (E.neuGesehen === stand || !trainingsNeu().length) return null; /* ab 3.101 neuer Stand: das Neue vom 11.12. zuerst */
+  const punkte = [["kamera", "Nährwerte mit KI schätzen", "Foto der Mahlzeit, die KI trägt Kalorien und Eiweiß ein"], ["liste", "Programme GZCLP und Push/Pull/Beine", "Vorlagen › Fertige, mit Tag für Tag im Plan"],
+    ["plus", "Import aus Strong und Hevy", "auch der neue Strong-Export und kopierter Text, in den Einstellungen"], ["funken", "Reserve zählt", "4+ in Reserve macht den nächsten Satz schwerer"],
+    ["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["funken", "Vorschlag für heute", "passend zu erholten Muskeln, hier auf der Startseite"],
+    ["kurve", "Kraftrechner, Ziele, alle Bestwerte", "in jeder Übung und im Fortschritt"], ["uhr", "Wenig Zeit? Kürzere Version jeder Vorlage", "Uhr-Knopf an der Vorlage"],
+    ["pokal", "Erfolge, Jahresrückblick, Rangliste", "im Profil, im Fortschritt und bei Freunden"]];
   return h("section", { class: "karte stapel neu-karte", "data-k": "neu-karte" }, h("div", { class: "zeile" }, h("span", { class: "neu-marke" }, "Neu"), h("h2", { class: "dehn" }, "Neu im Kraftbuch")),
     h("ul", { class: "neu-liste" }, (S.neuAlle ? punkte : punkte.slice(0, 3)).map(([i, t, z]) => h("li", null, h("span", { class: "neu-symbol" }, ic(i)), h("span", { class: "stapel eng" }, h("strong", null, t), h("span", { class: "klein leise" }, z))))),
     S.neuAlle ? null : h("button", { type: "button", class: "text-knopf klein links", "data-k": "neu-alle", onclick: () => { S.neuAlle = true; render(); } }, "Und " + (punkte.length - 3) + " weitere zeigen"), /* ab 3.69 kompakt */

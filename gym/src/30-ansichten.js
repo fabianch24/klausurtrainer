@@ -463,8 +463,11 @@ function anleitungTeil(id) {
 }
 // Variante wählen (ab 3.8): Geräte-Knöpfe, wenn die Übung Varianten hat
 function variantenWahl(u, wahl, k) {
-  const vs = variantenVon(u);
+  // ab 3.101: bei vielen Varianten (Bankdrücken hat 14) erst 6: die gewählte, dann die schon trainierten, dann der Rest; „+ N weitere“ klappt auf
+  const alle = variantenVon(u), gemacht = new Set(trainingsNeu().flatMap((tr) => tr.uebungen.map((x) => x.u)));
+  const vs = alle.length <= 7 || S.varAlle === u.id ? alle : alle.map((v, i) => ({ v, i, p: v.id === u.id ? 0 : gemacht.has(v.id) ? 1 : 2 })).sort((a, b) => a.p - b.p || a.i - b.i).slice(0, 6).sort((a, b) => a.i - b.i).map((x) => x.v);
   return vs.length ? h("div", { class: "chips varianten", role: "group", "aria-label": "Variante", "data-k": k || "varianten" },
+    alle.length > vs.length ? h("button", { type: "button", class: "var-mehr", "data-k": "varianten-mehr", onclick: () => { S.varAlle = u.id; render(); } }, "+ " + (alle.length - vs.length) + " weitere") : null,
     vs.map((v) => h("button", { type: "button", "data-k": "variante-" + v.id, "aria-pressed": v.id === u.id ? "true" : "false", onclick: () => { if (v.id !== u.id) wahl(v.id); } }, v.vt || v.name))) : null;
 }
 // Im Training kompakt (ab 3.17, Fabian: „keine lange Liste während dem Workout, welche Variante man macht“): eine Auswahl statt vieler Knöpfe

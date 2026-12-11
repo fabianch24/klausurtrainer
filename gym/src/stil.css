@@ -1244,3 +1244,4 @@ label.knopf { text-align: center; justify-content: center; }
 .leicht-karte { border-left-color: var(--blau); } /* ab 3.99 gleicher Akzentton */
 /* ab 3.100 Drei-Punkte-Menü der Übung gut sichtbar (war im Dunkeln kaum zu sehen) */
 [data-k^="ue-menue-"] svg { stroke-width: 3.4; width: 24px; height: 24px; }
+.chips.varianten .var-mehr { order: 99; color: var(--blau); } /* ab 3.101 */

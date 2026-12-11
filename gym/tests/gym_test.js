@@ -628,6 +628,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     r = await sucht('unterarmstütz'); ok(r.includes('plank'), 'Deutscher Begriff Unterarmstütz findet Plank');
     r = await sucht('curl'); ok(!r.some((x) => /^(kh-curls|kabelcurls|machine-bicep-curl|close-grip-ez-bar-curl|kabelcurl-einarmig)$/.test(x)), 'Bizepscurl-Varianten stehen nicht einzeln in der Liste');
     await p.fill(k('suche'), 'bizepscurl'); await p.click(k('uebung-lh-curls'));
+    if (await p.$(k('varianten-mehr'))) { ok(await p.locator('[data-k^="variante-"]').count() === 6, 'Viele Varianten: erst 6, „weitere“ klappt auf (ab 3.101)'); await p.click(k('varianten-mehr')); }
     const v = await p.evaluate(() => [...document.querySelectorAll('[data-k^="variante-"]')].map((e) => e.dataset.k.slice(9)));
     ok(['kh-curls', 'kabelcurls', 'machine-bicep-curl', 'close-grip-ez-bar-curl', 'kabelcurl-einarmig', 'ez-bar-curl'].every((x) => v.includes(x)), 'Bizepscurl: alle Varianten zusammen, auch Maschine, SZ eng und Kabel einarmig');
     await p.click(k('variante-ez-bar-curl'));
@@ -745,7 +746,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(!!(await p.$(k('neu-karte'))) && (await layout(p)).length === 0, breite + ' px: Karte „Neu im Kraftbuch“ bei vorhandenen Trainings');
     ok(await p.locator('.neu-liste li').count() === 3, breite + ' px: Neu-Karte zeigt erst 3 Punkte'); await p.click(k('neu-alle')); ok(await p.locator('.neu-liste li').count() === 9, breite + ' px: alle 9 Neuerungen aufklappbar');
     await p.click(k('neu-ok'));
-    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.80', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
+    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.101', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
     ok(!(await p.$(k('erholung'))), breite + ' px: ohne Training in den letzten Tagen keine Erholungs-Karte');
     ok(/7 Trainings liegen nur auf diesem Handy/.test(await p.textContent(k('sicherung-karte'))) && (await layout(p)).length === 0, breite + ' px: Erinnerung an eine Sicherung ohne Anmeldung');
     const [sich] = await Promise.all([p.waitForEvent('download'), p.click(k('sicherung-datei'))]);
