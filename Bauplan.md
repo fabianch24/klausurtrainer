@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.00 Wiederholungs-Vorschau (11.12.2026):** Im Klausurplan eine Reihe mit den Wiederholungen der nächsten 7 Tage (heute inklusive Überfälligem), wie die Vorschau in Anki (`faelligVorschau`, `vorschauZeile` in `74-plan.js`, rechnet mit den klausurnahen Abständen). Test in `plan_test.js`.
+
 - **5.99 Test nach Vorlesung (11.12.2026):** Das Ergebnis eines Tests oder einer Probeklausur zeigt „Nach Vorlesung“: je Vorlesung richtig/gesamt (geraten zählt als nicht sicher), schwächste zuerst, mit „Üben“ für genau die Fehler dieser Vorlesung (`testNachVorlesung` in `77-extras.js`). Test in `abstand_test.js`.
 
 - **5.98 Beste Lernzeit (11.12.2026):** Unter Erfolge nach dem Wochenrückblick: Trefferquote nach Tageszeit (morgens, mittags, nachmittags, abends, nachts) aus dem Verlauf der letzten Lektionen und Tests, mit der besten hervorgehoben (`lernzeitKarte` in `77-extras.js`). Erst ab zwei Tageszeiten mit je 20 Antworten. Test in `extras_test.js`.

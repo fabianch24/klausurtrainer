@@ -57,6 +57,7 @@ function planKarte(p) {
       Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
       h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
+    vorschauZeile(p), // ab 6.00
     k.phase !== "endspurt" ? h("div", { class: "kplan-puffer", role: "group", "aria-label": "Wann der Stoff durch sein soll" },
       h("span", { class: "mini leise" }, "Durch sein"),
       PUFFER_WAHL.map((n) => h("button", { class: "chip", "data-k": "puffer-" + n, "aria-pressed": n === planPuffer() ? "true" : "false",
@@ -318,4 +319,25 @@ function wissenKarte(p) {
       return h("div", { class: "wk-gruppe", style: "flex-grow:" + w.length, role: "list", "aria-label": mehrTeile ? code(mid) : "Vorlesungen" },
         mehrTeile ? h("span", { class: "mini leise wk-teil" }, code(mid)) : null, h("div", { class: "wk-reihe" }, w.map(saeule))); })),
     schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten sicher: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + proz(schwach.st.ok, schwach.st.n) + " %).") : null);
+}
+
+/* Wiederholungs-Vorschau (ab 6.00): wie viele Karten und Aufgaben an den nächsten 7 Tagen fällig werden (wie die Vorschau in Anki).
+   Heute enthält alles Überfällige. Steht im Klausurplan, sobald es überhaupt Wiederholungen gibt. */
+function faelligVorschau(p, tage = 7) {
+  const heute = tagNr(jetzt()), n = Array(tage).fill(0);
+  const zaehle = (tag) => { const i = Math.max(0, tag - heute); if (i < tage) n[i]++; };
+  for (const E of einheitenVon(p)) {
+    for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; if (gelernt(e)) zaehle(faelligAb(e.t, ABSTAND_KARTEN[Math.min(e.s, 6)], id)); }
+    for (const id of ungemeldet([...E.fragen, ...E.aussagen])) { const e = S.prog.fragen[id]; if (frageSicher(e)) zaehle(faelligAb(e.t, ABSTAND_FRAGEN[Math.min(folgeF(e), 5)], id)); }
+  }
+  return n;
+}
+function vorschauZeile(p) {
+  const n = faelligVorschau(p); if (!n.some(Boolean)) return null;
+  const max = Math.max(...n), wt = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], heute = new Date(jetzt()).getDay();
+  return h("div", { class: "vorschau", "data-k": "vorschau", role: "img", "aria-label": "Fällig in den nächsten 7 Tagen: " + n.join(", ") },
+    h("span", { class: "mini leise" }, "Wiederholungen der nächsten 7 Tage"),
+    h("div", { class: "vs-reihe" }, n.map((x, i) => h("div", { class: "vs-tag" + (i === 0 ? " heute" : "") },
+      h("span", { class: "mini vs-zahl" }, x || ""), h("span", { class: "vs-balken" }, h("i", { style: "height:" + (x ? Math.max(8, Math.round((100 * x) / max)) : 0) + "%" })),
+      h("span", { class: "mini leise" }, i === 0 ? "heute" : wt[(heute + i) % 7])))));
 }

@@ -111,6 +111,14 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await layout(p, w + ': Prüfungsseite mit Wissenslandkarte');
     await p.click('.wk-saeule'); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'recap');
     ok(true, w + ': Säule öffnet den Überblick');
+    // 6.00: Wiederholungs-Vorschau
+    await p.evaluate((pid) => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), ka = S.einheiten[pr.module[0]][2].karten;
+      ka.slice(0, 3).forEach((id) => { S.prog.karten[id] = { s: 1, n: 3, f: 0, t: Date.now() }; }); ka.slice(3, 5).forEach((id) => { S.prog.karten[id] = { s: 2, n: 3, f: 0, t: Date.now() }; });
+      window.__kt.geh('pruefung', { pid }); }, pid);
+    await p.waitForSelector(k('vorschau'));
+    const vs = await p.evaluate(() => [...document.querySelectorAll('.vs-zahl')].map((e) => Number(e.textContent || 0)));
+    ok(vs.length === 7 && vs[1] >= 3 && vs[3] >= 2, w + ': Vorschau zeigt morgen 3 und in 3 Tagen 2 Wiederholungen (' + vs.join(',') + ')');
+    await layout(p, w + ': Klausurplan mit Vorschau');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

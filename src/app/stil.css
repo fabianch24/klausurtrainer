@@ -1210,3 +1210,12 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .tnv-wert { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; }
 .tnv-haken { display: grid; place-items: center; width: 34px; color: var(--gruen); }
 .tnv-haken .ic { width: 18px; height: 18px; }
+
+/* 6.00: Wiederholungs-Vorschau */
+.vorschau { display: flex; flex-direction: column; gap: 4px; }
+.vs-reihe { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.vs-tag { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.vs-balken { display: flex; align-items: flex-end; width: 100%; max-width: 34px; height: 34px; }
+.vs-balken i { display: block; width: 100%; border-radius: 4px 4px 2px 2px; background: color-mix(in srgb, var(--fach, var(--blau)) 55%, transparent); }
+.vs-tag.heute .vs-balken i { background: var(--fach, var(--blau)); }
+.vs-zahl { font-variant-numeric: tabular-nums; min-height: 1em; font-weight: 700; }
