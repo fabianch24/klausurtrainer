@@ -37,6 +37,13 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const wr = await p.textContent(k('wochenrueckblick'));
     ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /Lernzeit25 min/.test(wr) && /Fokus-Runden2/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich und Lernzeit (' + wr.replace(/\s+/g, ' ').slice(0, 140) + ')');
     await layout(p, w + ': Erfolge mit Wochenrückblick');
+    // 5.98: Beste Lernzeit (Verlauf mit Morgen- und Abendlektionen)
+    await p.evaluate(() => { const S = window.__kt.S, d = new Date(); d.setHours(9, 0, 0, 0); const m = d.getTime(); d.setHours(20); const a = d.getTime();
+      S.prog.verlauf.unshift({ ts: m, datum: '11.12.2026', p: 'x', titel: 'T', modus: 'lektion', r: 12, n: 24, xp: 0 }, { ts: a, datum: '11.12.2026', p: 'x', titel: 'T', modus: 'lektion', r: 22, n: 25, xp: 0 }); window.__kt.render(); });
+    await p.waitForSelector(k('lernzeit'));
+    ok(/Am besten triffst du abends: 88 %/.test(await p.textContent(k('lernzeit'))), w + ': Beste Lernzeit abends mit 88 % (' + (await p.textContent(k('lernzeit'))).slice(0, 80) + ')');
+    await layout(p, w + ': Erfolge mit bester Lernzeit');
+    await p.evaluate(() => { window.__kt.S.prog.verlauf.splice(0, 2); });
     // Testverlauf
     const tpid = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur), j = Date.now();
       [40, 55, 72, 85].forEach((q, i) => S.prog.verlauf.unshift({ ts: j - (4 - i) * 86400000, datum: new Date(j - (4 - i) * 86400000).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }), p: pr.id, titel: 'Test', modus: 'klausur', r: q, n: 100, g: 0, xp: 10 }));

@@ -231,3 +231,29 @@ function tagesfrageKarte() {
       d.erklaerung ? inline(d.erklaerung, "p", "klein leise") : null)
       : h("div", { class: "zwei-knoepfe" }, knopf([ic("check"), "Wahr"], () => tagesfrageAntwort(t.id, true), "tf-wahr", "zweit"), knopf([ic("x"), "Falsch"], () => tagesfrageAntwort(t.id, false), "tf-falsch", "zweit")));
 }
+
+/* Beste Lernzeit (ab 5.98): Trefferquote nach Tageszeit aus den letzten Lektionen und Tests.
+   Erst sichtbar, wenn mindestens zwei Tageszeiten je 20 Antworten haben. */
+const TAGESZEITEN = [["morgens", 5, 11], ["mittags", 11, 15], ["nachmittags", 15, 18], ["abends", 18, 22], ["nachts", 22, 29]];
+function lernzeitWerte() {
+  const b = TAGESZEITEN.map(([name]) => ({ name, r: 0, n: 0 }));
+  for (const v of S.prog.verlauf || []) {
+    if (!v.n || !v.ts) continue;
+    let std = new Date(v.ts).getHours(); if (std < 5) std += 24;
+    const i = TAGESZEITEN.findIndex(([, von, bis]) => std >= von && std < bis); if (i < 0) continue;
+    b[i].r += v.r || 0; b[i].n += v.n;
+  }
+  return b;
+}
+function lernzeitKarte() {
+  const b = lernzeitWerte(), gut = b.filter((x) => x.n >= 20);
+  if (gut.length < 2) return null;
+  const best = gut.slice().sort((x, y) => y.r / y.n - x.r / x.n)[0];
+  return h("section", { class: "blatt stapel lernzeit-karte", "data-k": "lernzeit" },
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Deine beste Lernzeit"), h("span", { class: "klein leise" }, "Trefferquote")),
+    h("p", { class: "klein", style: "margin:0" }, "Am besten triffst du " + best.name + ": " + proz(best.r, best.n) + " % richtig."),
+    h("div", { class: "bz-zeiten" }, b.map((x) => h("div", { class: "bz-zeit" + (x === best ? " best" : "") + (x.n < 20 ? " wenig" : ""), "data-k": "bz-" + x.name },
+      h("span", { class: "mini" }, x.name), h("span", { class: "bz-spur" }, h("i", { style: "width:" + (x.n ? proz(x.r, x.n) : 0) + "%" })),
+      h("span", { class: "mini leise bz-wert" }, x.n ? proz(x.r, x.n) + " %" : "–")))),
+    h("p", { class: "mini leiser", style: "margin:0" }, "Aus deinen letzten Lektionen und Tests. Blasse Zeilen haben noch wenige Antworten."));
+}

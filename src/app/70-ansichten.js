@@ -451,6 +451,7 @@ function viewErfolge() {
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Letzte 14 Tage"), h("span", { class: "klein leise" }, "XP pro Tag")), chart, achse,
       h("p", { class: "mini leise" }, "Ab " + SERIE_MIN + " XP zählt ein Tag für die Serie. Alle 7 Serientage gibt es einen Joker, der einen verpassten Tag überbrückt (höchstens 2).")),
     wochenRueckblick(), // ab 5.76
+    lernzeitKarte(), // ab 5.98
     lernkalender(), // ab 5.74
     h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Stempelheft"), h("span", { class: "klein leise" }, verdient + " von " + STEMPEL.length)),
       h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map((st) => {

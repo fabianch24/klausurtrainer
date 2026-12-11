@@ -1188,3 +1188,13 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .wk-saeule.gelb .wk-balken i { background: var(--gelb); }
 .wk-saeule.rot .wk-balken i { background: var(--rot); }
 .wk-name { color: var(--tinte-2); font-size: .68rem; font-variant-numeric: tabular-nums; }
+
+/* 5.98: Beste Lernzeit */
+.bz-zeiten { display: grid; gap: 6px; }
+.bz-zeit { display: grid; grid-template-columns: 92px 1fr 44px; align-items: center; gap: 8px; }
+.bz-zeit.wenig { opacity: .45; }
+.bz-spur { height: 10px; border-radius: 999px; background: var(--linie); overflow: hidden; }
+.bz-spur i { display: block; height: 100%; border-radius: 999px; background: var(--blau); }
+.bz-zeit.best .bz-spur i { background: var(--gruen); }
+.bz-zeit.best span:first-child { font-weight: 700; }
+.bz-wert { text-align: right; font-variant-numeric: tabular-nums; }

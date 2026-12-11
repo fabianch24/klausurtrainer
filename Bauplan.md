@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **5.98 Beste Lernzeit (11.12.2026):** Unter Erfolge nach dem Wochenrückblick: Trefferquote nach Tageszeit (morgens, mittags, nachmittags, abends, nachts) aus dem Verlauf der letzten Lektionen und Tests, mit der besten hervorgehoben (`lernzeitKarte` in `77-extras.js`). Erst ab zwei Tageszeiten mit je 20 Antworten. Test in `extras_test.js`.
+
 - **5.97 Wissenslandkarte (11.12.2026):** Auf der Prüfungsseite unter den Baustellen: eine Säule je Vorlesung mit dem sicheren Anteil (rot unter 40 %, gelb bis 75 %, grün), bei mehreren Teilen nach Teil gruppiert (Sb1, Sb2), dazu die schwächste Vorlesung. Antippen öffnet den Überblick (`wissenKarte` in `74-plan.js`). Erst sichtbar, wenn schon etwas sitzt. Die Test-Aktion zeigt eine gewählte Zeitvorgabe. Test in `plan_test.js`.
 
 - **5.96 Frage des Tages (11.12.2026):** Karte auf der Startseite mit einer Aussage zum Antippen (wahr/falsch), jeden Tag aus einer anderen Prüfung reihum, auf allen Geräten dieselbe (`tagesfrageId`, `tagesfrageKarte` in `77-extras.js`, Antwort in `kt-tagesfrage`). Richtig gibt 5 XP, danach Urteil und Erklärung; Lernstand unverändert wie bei den Spielen. Test: `tests/tagesfrage_test.js`.
