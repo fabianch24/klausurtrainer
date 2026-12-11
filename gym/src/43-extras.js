@@ -479,12 +479,12 @@ function muskelVerlaufTeil() {
   const zuWenig = MUSKELN.filter(([k]) => anteil(k) < 0.5).sort((x, y) => anteil(x[0]) - anteil(y[0])).slice(0, 4).map(([, t]) => t);
   const raster = h("div", { class: "mv-raster", "data-k": "mv-raster", style: "--n:" + wochen.length, role: "table", "aria-label": "Sätze pro Muskel und Woche, letzte 12 Wochen" },
     h("span", { class: "mv-kopf" }), wochen.map((w, i) => h("span", { class: "mv-kopf mini leise" }, i % 3 === (wochen.length - 1) % 3 ? new Date(w.start).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) : "")), h("span", { class: "mv-kopf mini leise" }, "Ø"),
-    MUSKELN.map(([k, t]) => [h("span", { class: "mv-name klein" }, t),
+    MUSKELN.map(([k, t]) => [h("button", { type: "button", class: "mv-name klein" + (S.mvWahl === k ? " an" : ""), "data-k": "mv-name-" + k, "aria-expanded": S.mvWahl === k ? "true" : "false", onclick: () => { S.mvWahl = S.mvWahl === k ? null : k; render(); } }, t),
       wochen.map((w, i) => { const z = Math.round((w.n[k] || 0) * 2) / 2; return h("span", { class: "mv-zelle stufe-" + stufeVon(k, z) + (i === wochen.length - 1 ? " jetzt" : ""), title: t + ", Woche ab " + datumText(w.start) + ": " + kgText(z) + " Sätze" }); }),
       h("span", { class: "mv-schnitt klein zahl", "data-k": "mv-" + k }, kgText(Math.round(schnitt(k) * 2) / 2))]));
   return h("section", { class: "karte stapel", "data-k": "muskelverlauf" }, h("h2", null, "Muskeln über 12 Wochen"),
     h("p", { class: "klein leise" }, "Jede Spalte eine Woche, ganz rechts die laufende. Farben wie oben bei der Muskelkarte. Ø = Sätze pro Woche im Schnitt seit deinem ersten Training in diesem Zeitraum, ohne die laufende Woche."),
-    raster,
+    raster, S.mvWahl ? muskelUebungen(S.mvWahl) : h("p", { class: "mini leise" }, "Tippe auf einen Muskel für passende Übungen."),
     zuWenig.length ? h("p", { class: "klein", "data-k": "mv-zuwenig" }, h("span", { class: "fett" }, "Kommt zu kurz: "), zuWenig.join(", ") + ". Im Schnitt am weitesten unter dem Richtwert.")
       : h("p", { class: "klein", "data-k": "mv-zuwenig" }, "Alle Muskeln bekommen im Schnitt mindestens die Hälfte des Richtwerts. Gut verteilt."));
 }
@@ -739,4 +739,15 @@ function koerperBilderLaden(b) {
   if (!b || typeof b !== "object") return;
   for (const [id, d] of Object.entries(b)) if (/^bild-\d{4}-\d\d-\d\d$/.test(id) && typeof d === "string" && d.startsWith("data:image/") && d.length < 2e6)
     fotoIdb("get", "koerperbild-" + id).then((da) => { if (!da) return fotoIdb("put", "koerperbild-" + id, d).then(() => { FOTOS.delete("koerperbild-" + id); renderLeise(); }); }).catch(() => {});
+}
+
+// Übungen für einen Muskel (ab 3.66): unter dem Raster „Muskeln über 12 Wochen“ nach Antippen eines Muskels. Eingebaute und eigene Übungen,
+// bei denen der Muskel Hauptmuskel ist; zuerst die, die du schon machst (nach Häufigkeit), dann die übrigen nach Namen. Höchstens 6.
+function muskelUebungen(k) {
+  const oft = {}; for (const tr of trainingsNeu().slice(0, 60)) for (const x of tr.uebungen) oft[x.u] = (oft[x.u] || 0) + 1;
+  const ids = [...new Set([...Object.keys(UEBUNGEN), ...Object.keys(S.db.uebungen || {}).filter((id) => !S.db.uebungen[id].weg), ...Object.keys(oft)])]
+    .filter((id) => muskelnVon(id).haupt.includes(k)).sort((a, b) => (oft[b] || 0) - (oft[a] || 0) || uebung(a).name.localeCompare(uebung(b).name, "de")).slice(0, 6);
+  return h("div", { class: "stapel eng mv-uebungen", "data-k": "mv-uebungen" }, h("strong", { class: "klein" }, "Übungen für " + MUSKEL_NAME[k]),
+    ids.length ? ids.map((id) => h("button", { type: "button", class: "zeile mv-ue", "data-k": "mv-ue-" + id, onclick: () => zeige("uebung", { id }) },
+      h("span", { class: "dehn" }, uebung(id).name), h("span", { class: "mini leise" }, oft[id] ? oft[id] + "× trainiert" : "neu"), ic("rechts"))) : h("p", { class: "klein leise" }, "Keine passende Übung gefunden."));
 }

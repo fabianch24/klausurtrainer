@@ -1158,3 +1158,10 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 
 /* Erinnerung an eine Sicherung (ab 3.63) */
 .sicherung-karte { border-left: 4px solid #d97706; }
+
+/* Übungen für einen Muskel (ab 3.66) */
+button.mv-name { background: none; border: 0; padding: 0 4px 0 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+button.mv-name.an { color: var(--blau); font-weight: 650; }
+.mv-uebungen { padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); }
+.mv-ue { background: none; border: 0; border-top: 1px solid var(--linie-2); padding: 8px 0; color: inherit; font: inherit; text-align: left; cursor: pointer; gap: 8px; }
+.mv-ue:first-of-type { border-top: 0; }
