@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.01 Neu-Karte auf Stand 6.00 (11.12.2026):** Die Karte „Neu in der App“ erscheint wieder und zeigt die Neuerungen seit 5.89 (Klausurplan mit Vorschau und Kalender, Wissenslandkarte, Frage des Tages, Fokus-Runde, Karten andersherum, Beste Lernzeit).
+
 - **6.00 Wiederholungs-Vorschau (11.12.2026):** Im Klausurplan eine Reihe mit den Wiederholungen der nächsten 7 Tage (heute inklusive Überfälligem), wie die Vorschau in Anki (`faelligVorschau`, `vorschauZeile` in `74-plan.js`, rechnet mit den klausurnahen Abständen). Test in `plan_test.js`.
 
 - **5.99 Test nach Vorlesung (11.12.2026):** Das Ergebnis eines Tests oder einer Probeklausur zeigt „Nach Vorlesung“: je Vorlesung richtig/gesamt (geraten zählt als nicht sicher), schwächste zuerst, mit „Üben“ für genau die Fehler dieser Vorlesung (`testNachVorlesung` in `77-extras.js`). Test in `abstand_test.js`.

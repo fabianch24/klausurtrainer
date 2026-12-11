@@ -2,7 +2,7 @@
    - Neu-Karte: zeigt einmal je Neuerungsstand, was dazugekommen ist, mit Knöpfen zum Ausprobieren (localStorage „kt-neu“).
    - Alles Fällige: eine Wiederholung über alle Prüfungen (verschachteltes Üben, „interleaving“), wenn mehr als eine Prüfung Fälliges hat.
    - Wochenrückblick unter Erfolge: diese Woche gegen letzte Woche (XP, Lerntage, Lektionen, Karten, richtige Aufgaben, Trefferquote). */
-const NEU_STAND = "5.89";
+const NEU_STAND = "6.00";
 function neuKarte() {
   if (ls.get("kt-neu", null) === NEU_STAND) return null;
   const p = aktivePruefung(), weg = () => { ls.set("kt-neu", NEU_STAND); render(); };
@@ -12,12 +12,12 @@ function neuKarte() {
   return h("section", { class: "blatt stapel neu-karte", "data-k": "neu-karte" },
     h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label neu-label" }, ic("stern"), "Neu in der App"),
       h("button", { class: "neu-zu", "data-k": "neu-weg", onclick: weg, "aria-label": "Ausblenden" }, ic("x"))),
-    punkt("ziel", "Klausurplan", "Klausurreife in Prozent und dein Pensum pro Tag, auf jeder Prüfungsseite.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
-    punkt("blitz", "Blitzrunde und Begriffe-Sprint", "Zwei schnelle Spiele auf jeder Prüfungsseite, mit Bestwert und zwei neuen Stempeln.", p ? los("neu-blitz", () => geh("blitz", { pid: p.id })) : null),
-    punkt("lupe", "Im Stoff suchen", "Jeden Begriff in allen Vorlesungen finden.", los("neu-suche", () => geh("suche"))),
+    punkt("ziel", "Klausurplan mit Vorschau und Kalender", "Pensum pro Tag, Wiederholungen der nächsten 7 Tage und alle Lerntermine als Datei für den iPhone-Kalender.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
+    punkt("liste", "Wissenslandkarte", "Auf jeder Prüfungsseite: wie sicher du jede Vorlesung kannst, rot bis grün.", p ? los("neu-wissen", () => geh("pruefung", { pid: p.id })) : null),
+    punkt("stern", "Frage des Tages", "Jeden Tag eine Aussage zum Antippen, hier auf der Startseite. Richtig gibt 5 XP.", null),
     punkt("uhr", "Fokus-Runde", "25 Minuten am Stück lernen, dann 5 Minuten Pause. Die Uhr läuft auf jeder Seite mit.", los("neu-fokus", () => fokusStart())),
-    punkt("ton", "Überblick vorlesen oder als Lückentext", "Anhören, zum Beispiel im Auto, oder die Schlüsselbegriffe selbst ergänzen.", null),
-    punkt("kalender", "Lernkalender, Wochenrückblick, Testverlauf", "Unter Erfolge und beim Test: wie du dich entwickelst.", los("neu-erfolge", () => geh("erfolge"))));
+    punkt("wdh", "Karten andersherum", "Bei Wiederholungen kommt manchmal zuerst die Erklärung. Abschaltbar im Profil.", null),
+    punkt("kalender", "Beste Lernzeit und Wochenrückblick", "Unter Erfolge: wann du am besten triffst und wie die Woche lief.", los("neu-erfolge", () => geh("erfolge"))));
 }
 
 /* Alles Fällige über alle Prüfungen */
