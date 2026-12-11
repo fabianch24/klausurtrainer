@@ -1152,3 +1152,6 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .monat-raster { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .monat-kachel { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); }
 .monat-kachel strong { font-size: 24px; font-weight: 700; line-height: 1.1; }
+
+/* Konfetti bei Rekorden (ab 3.61) */
+.konfetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 9999; }

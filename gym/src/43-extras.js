@@ -693,3 +693,21 @@ function monatKarte() {
     h("p", { class: "klein" }, (vv.n ? (diff > 0 ? diff + " Trainings mehr als im " : diff < 0 ? -diff + " Trainings weniger als im " : "Genauso viele Trainings wie im ") + new Date(v.getFullYear(), v.getMonth() - 1, 1).toLocaleDateString("de-DE", { month: "long" }) + ". " : "")
       + (m.top ? "Am häufigsten: " + uebung(m.top).name + "." : "")));
 }
+
+// Konfetti bei einem Rekord (ab 3.61, Vorbild: Hevy und Duolingo feiern Bestleistungen). Kurzer Regen aus Hantelscheiben-Farben auf einer
+// Leinwand über allem (pointer-events: none), nach 1,6 s weg. Nicht bei „Bewegung reduzieren“.
+function konfetti() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector('[data-k="konfetti"]')) return;
+  const c = document.createElement("canvas"), dpr = Math.min(2, window.devicePixelRatio || 1), W = innerWidth, H = innerHeight;
+  c.className = "konfetti"; c.setAttribute("data-k", "konfetti"); c.setAttribute("aria-hidden", "true"); c.width = W * dpr; c.height = H * dpr; document.body.append(c);
+  const g = c.getContext("2d"); if (!g) return c.remove(); g.scale(dpr, dpr);
+  const farben = ["#e23b3b", "#2f6fed", "#f2b705", "#1f9d55", "#8b5cf6", "#f97316"], teile = Array.from({ length: 90 }, () => ({
+    x: W / 2 + (Math.random() - 0.5) * W * 0.3, y: H * 0.35, vx: (Math.random() - 0.5) * 9, vy: -Math.random() * 10 - 4, r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3,
+    w: 5 + Math.random() * 5, h: 8 + Math.random() * 6, f: farben[Math.floor(Math.random() * farben.length)] }));
+  const start = performance.now();
+  const schritt = (t) => { const p = (t - start) / 1600; g.clearRect(0, 0, W, H); if (p >= 1 || !c.isConnected) return c.remove();
+    g.globalAlpha = p > 0.7 ? (1 - p) / 0.3 : 1;
+    for (const q of teile) { q.vy += 0.35; q.vx *= 0.99; q.x += q.vx; q.y += q.vy; q.r += q.vr; g.save(); g.translate(q.x, q.y); g.rotate(q.r); g.fillStyle = q.f; g.fillRect(-q.w / 2, -q.h / 2, q.w, q.h); g.restore(); }
+    requestAnimationFrame(schritt); };
+  requestAnimationFrame(schritt);
+}

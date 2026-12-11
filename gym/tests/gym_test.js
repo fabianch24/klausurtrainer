@@ -105,6 +105,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.getAttribute(k('kg-0-0'), 'placeholder') === '62,5' && /60 × 8/.test(await p.textContent(k('vorher-0-0'))), 'Vorschlag 62,5 kg, daneben „Vorher 60 × 8“');
     await satz(p, 0, 0, null, '8');
     ok(!!(await p.$(k('rekord-0-0'))) && /Gewicht/.test(await p.textContent(k('rekord-0-0'))), 'Rekord wird sofort gefeiert');
+    ok(!!(await p.$(k('konfetti'))), 'Rekord: Konfetti fliegt (ab 3.61)'); await p.waitForFunction(() => !document.querySelector('[data-k="konfetti"]'), null, { timeout: 4000 }); ok(true, 'Konfetti verschwindet wieder');
     await p.click(k('vorher-0-1'));
     ok(await p.inputValue(k('kg-0-1')) === '60', '„Vorher“ übernimmt die Werte vom letzten Mal');
     await p.click(k('art-0-2')); await p.click(k('satzart-w'));

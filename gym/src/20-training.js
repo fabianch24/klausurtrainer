@@ -58,7 +58,7 @@ function satzAbhaken(xi, si) {
     for (const y of S.aktiv.uebungen) if (y.u === x.u) for (const z of y.saetze) if (z !== s && zaehlt(z)) { r.kg = Math.max(r.kg, z.kg); r.e1rm = Math.max(r.e1rm, e1rm(z.kg, z.wdh)); r.satzVol = Math.max(r.satzVol, z.kg * z.wdh); }
     const hatteDaten = letzteMit(x.u, S.aktiv.id);
     const neu = []; if (s.kg > r.kg) neu.push("Gewicht"); if (e1rm(s.kg, s.wdh) > r.e1rm + 0.01) neu.push("Maximum"); if (s.kg * s.wdh > r.satzVol) neu.push("Volumen");
-    if (neu.length && hatteDaten && s.kg > 0) { s.rekord = neu; ton("rekord"); } else delete s.rekord;
+    if (neu.length && hatteDaten && s.kg > 0) { s.rekord = neu; ton("rekord"); konfetti(); } else delete s.rekord; // ab 3.61 Konfetti
   }
   // Supersatz (ab 3.2): nach jeder Übung außer der letzten der Gruppe direkt weiter, danach die längste Pause der Gruppe
   const alle = S.aktiv.uebungen, gruppe = x.ss ? alle.filter((y) => y.ss === x.ss) : [x], naechste = x.ss ? alle.slice(xi + 1).find((y) => y.ss === x.ss) : null;
