@@ -718,7 +718,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Ziel 3×/.test(await p.textContent(k('wochenziel'))) && /0\/3/.test(await p.textContent(k('woche'))) && await p.locator('.tag-punkt').count() === 7, breite + ' px: Wochenziel-Karte mit Ring und sieben Tagen');
     ok(!!(await p.$(k('neu-karte'))) && (await layout(p)).length === 0, breite + ' px: Karte „Neu im Kraftbuch“ bei vorhandenen Trainings');
     await p.click(k('neu-ok'));
-    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.51', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
+    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.55', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
     ok(!(await p.$(k('erholung'))), breite + ' px: ohne Training in den letzten Tagen keine Erholungs-Karte');
     await p.evaluate(() => { const S = window.__kb.S, n = Date.now(); S.db.trainings.er1 = { id: 'er1', t: n, start: n - 3 * 36e5, ende: n - 2 * 36e5, name: 'Beine', uebungen: [{ u: 'kniebeugen', saetze: [1, 2, 3, 4].map(() => ({ kg: 60, wdh: 8, art: 'n', ok: true })) }] }; window.__kb.render(); });
     ok(!!(await p.$(k('erholt-quad'))) && /noch/.test(await p.textContent(k('erholt-quad'))) && (await layout(p)).length === 0, breite + ' px: Erholung zeigt den vorderen Oberschenkel nach Kniebeugen vor 2 Stunden');

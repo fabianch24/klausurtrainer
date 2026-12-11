@@ -393,9 +393,11 @@ function wochenRangliste() {
 // „Neu im Kraftbuch“ (ab 3.50): einmalige Karte oben auf der Startseite mit den Neuerungen der Nachtschicht. Weg mit „Verstanden“
 // (einst.neuGesehen, geht auf andere Geräte mit). Wer das Kraftbuch neu anfängt (noch kein Training), sieht sie nicht.
 function neuKarte() {
-  const E = S.db.einst, stand = "3.51"; if (E.neuGesehen === stand || !trainingsNeu().length) return null;
-  const punkte = [["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["kurve", "Kraftrechner, Ziele mit Prognose", "in jeder Übung"], ["pokal", "Erfolge und Jahresrückblick", "im Profil und im Fortschritt"],
-    ["leute", "Wochen-Rangliste", "mit deinen Freunden"], ["teilen", "Training als Bild teilen", "nach dem Training"], ["uhr", "Erholung und Wochenziel", "hier auf der Startseite"], ["kamera", "Fortschrittsfotos mit Vorher/Nachher", "im Fortschritt, nur auf deinem Handy"]];
+  const E = S.db.einst, stand = "3.55"; if (E.neuGesehen === stand || !trainingsNeu().length) return null;
+  const punkte = [["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["kurve", "Kraftrechner, Ziele mit Prognose", "in jeder Übung"],
+    ["kamera", "Fortschrittsfotos, Muskeln über 12 Wochen", "im Fortschritt"], ["pokal", "Erfolge und Jahresrückblick", "im Profil und im Fortschritt"],
+    ["leute", "Wochen-Rangliste, Training als Bild teilen", "Freunde und nach dem Training"], ["uhr", "Erholung, Wochenziel, leichte Woche", "hier auf der Startseite"],
+    ["plus", "Eiweiß-Zähler und Trainingszeiten im Kalender", "beim Essen und in den Einstellungen"]];
   return h("section", { class: "karte stapel neu-karte", "data-k": "neu-karte" }, h("div", { class: "zeile" }, h("span", { class: "neu-marke" }, "Neu"), h("h2", { class: "dehn" }, "Neu im Kraftbuch")),
     h("ul", { class: "neu-liste" }, punkte.map(([i, t, z]) => h("li", null, h("span", { class: "neu-symbol" }, ic(i)), h("span", { class: "stapel eng" }, h("strong", null, t), h("span", { class: "klein leise" }, z))))),
     knopf("Verstanden", () => { E.neuGesehen = stand; E.t = jetzt(); sichern(); render(); }, "neu-ok", "zweit breit"));
@@ -535,13 +537,13 @@ function leichtFaellig() {
   const E = S.db.einst, letzt = E.leicht ? E.leicht.ab : 0;
   return serieWochen() >= 6 && jetzt() - letzt > 6 * 7 * TAG && !(E.leichtSpaeter > jetzt() - 14 * TAG) && trainingsNeu().length >= 12;
 }
-function leichtKarte() {
+function leichtKarte(oben) {
   const L = leichteWoche();
-  if (L) { const rest = Math.max(1, Math.ceil((L.bis - jetzt()) / TAG));
+  if (L) { if (!oben) return null; const rest = Math.max(1, Math.ceil((L.bis - jetzt()) / TAG));
     return h("section", { class: "karte zeile leicht-karte", "data-k": "leicht-karte" }, h("span", { class: "neu-symbol" }, ic("uhr")),
       h("div", { class: "stapel eng dehn" }, h("strong", null, "Leichte Woche"), h("span", { class: "klein leise" }, "Noch " + rest + (rest === 1 ? " Tag" : " Tage") + ". Halbe Sätze, etwa 10 Prozent weniger Gewicht.")),
       h("button", { type: "button", class: "text-knopf klein", "data-k": "leicht-ende", onclick: leichtBeenden }, "Beenden")); }
-  if (!leichtFaellig()) return null;
+  if (oben || !leichtFaellig()) return null;
   return h("section", { class: "karte stapel eng leicht-karte", "data-k": "leicht-vorschlag" },
     h("strong", null, serieWochen() + " Wochen am Stück trainiert. Zeit für eine leichte Woche?"),
     h("p", { class: "klein leise" }, "Eine Woche mit halben Sätzen und etwas weniger Gewicht lässt Gelenke und Kopf durchatmen. Danach geht es meist mit mehr Schwung weiter. Viele planen das alle 4 bis 8 Wochen ein."),
