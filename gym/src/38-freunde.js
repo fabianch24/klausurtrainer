@@ -14,7 +14,7 @@ function gymStand() {
   let serie = 0; // Wochen in Folge mit mindestens einem Training; die laufende Woche zählt mit, sobald trainiert wurde
   for (let w = woche.length ? 0 : 1; w < 520; w++) { const von = montag(ab - w * 7 * TAG).setHours(0, 0, 0, 0), bis = montag(ab - (w - 1) * 7 * TAG).setHours(0, 0, 0, 0); if (alle.some((tr) => tr.start >= von && tr.start < bis)) serie++; else break; }
   const l = alle[0], d = l ? new Date(l.start) : null;
-  const rek = alle.filter((tr) => tr.start >= jetzt() - 14 * TAG).flatMap((tr) => tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord && zaehlt(s)).map((s) => ({ u: String(uebung(x.u).name).slice(0, 40), w: kgText(s.kg) + " kg × " + s.wdh })))).slice(0, 5);
+  const rek = alle.filter((tr) => tr.start >= jetzt() - 14 * TAG).flatMap((tr) => tr.uebungen.flatMap((x) => x.saetze.filter((s) => s.rekord && zaehlt(s)).map((s) => ({ u: String(uebung(x.u).name).slice(0, 40), w: satzKurz(x.u, s).replace(/^([+]?[\d,]+) × /, "$1 kg × ") })))).slice(0, 5);
   // Gemeinsame Trainings der letzten 30 Tage (ab 3.12): Freunde sehen, dass man sie eingetragen hat
   const tagVon = (t) => { const x = new Date(t); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
   const zus = alle.filter((tr) => tr.start >= jetzt() - 30 * TAG).flatMap((tr) => mitListe(tr).filter((m) => m.uid).map((m) => ({ u: String(m.uid).slice(0, 40), d: tagVon(tr.start), n: String(tr.name || "Training").slice(0, 40) }))).slice(0, 10);
