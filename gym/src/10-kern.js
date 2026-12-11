@@ -207,6 +207,7 @@ function empfehlungRoh(x, ohne) {
   if (zurueck) return { text: "Letztes Mal weniger als beim Training davor. Bleib bei " + kgText(top) + " kg und versuch die Wiederholungen von davor zu schaffen.", kg: top };
   if (arbeit.every((s) => s.wdh < ziel) && schnitt === 0) { const leichter = naechstesGewicht(top, geraet, -1);
     return { text: "Alle Sätze unter " + ziel + " und am Limit. Heute " + kgText(leichter) + " kg, damit du in den Bereich " + bereich + " kommst.", kg: leichter, wdh: ziel, quelle2: "Refalo u. a. 2023" }; }
+  if (schnitt != null && schnitt >= 3 && arbeit.some((s) => s.wdh < bis)) return { text: "Letztes Mal im Schnitt " + kgText(Math.round(schnitt * 10) / 10) + " Wiederholungen in Reserve, also noch viel Luft. Bleib bei " + kgText(top) + " kg und geh je Satz näher ans Limit (1 bis 2 in Reserve), dann klappt die Steigerung schneller.", kg: top, mehr: true, quelle2: "Refalo u. a. 2023" }; /* ab 3.91 */
   if (bis > ziel && arbeit.every((s) => s.wdh >= ziel)) return { text: "Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr. Wenn alle Sätze " + bis + " haben, geht es hoch.", kg: top, mehr: true };
   return { text: "Ziel noch nicht ganz erreicht. Bleib bei " + kgText(top) + " kg und schaff je Satz eine Wiederholung mehr, bis alle Sätze " + bereich + " haben.", kg: top, mehr: true };
 }

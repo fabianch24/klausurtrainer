@@ -1215,3 +1215,6 @@ label.knopf { text-align: center; justify-content: center; }
 /* ab 3.88 Rückgängig im Hinweis */
 .hinweis.mit-rueck { display: flex; align-items: center; gap: 14px; pointer-events: auto; }
 .rueck-knopf { background: none; border: 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; margin-left: auto; font: inherit; font-weight: 700; padding: 6px 2px; cursor: pointer; flex: none; }
+/* ab 3.91 Reserve: nächster Satz schwerer */
+.satz.hoch .zahl-eingabe[data-k^="kg-"]::placeholder { color: var(--gruen); }
+.hoch-marke { grid-column: 1 / -1; font-size: 12.5px; color: var(--gruen); padding: 0 0 4px 2px; }

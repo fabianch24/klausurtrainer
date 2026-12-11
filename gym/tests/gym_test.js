@@ -79,6 +79,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.isVisible(k('reserve-0-0')), 'Nach dem Haken fragt das Kraftbuch nach der Reserve');
     await p.click(k('rir-0-0-2'));
     ok(!(await p.$(k('reserve-0-0'))) && await p.evaluate(() => window.__kb.S.aktiv.uebungen[0].saetze[0].rir === 2), 'Reserve 2 gespeichert, Frage verschwindet');
+    ok(/1 bis 2 in Reserve/.test(await p.textContent(k('hinweis'))), 'Nach der Reserve sagt ein Hinweis, was sie bewirkt (3.91)');
     ok(!!(await p.$(k('timer'))) && /2:(2\d|30)/.test(await p.textContent(k('timer-zeit'))), 'Nach dem Haken läuft die Pause der Vorlage (2:30)');
     ok(await p.getAttribute(k('kg-0-1'), 'placeholder') === '60' && await p.getAttribute(k('wdh-0-1'), 'placeholder') === '8', 'Nächster Satz schlägt 60 × 8 vor');
     ok(await p.getAttribute(k('kg-0-2'), 'placeholder') === '60', 'Auch der übernächste Satz schlägt 60 kg vor');
@@ -179,6 +180,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
         return [v.kg, v.wdh, v.runter, w.kg, w.runter, K.standardBereich('chest-supported-machine-row').einheit, K.standardBereich('plank').einheit]; });
       ok(r[0] === 90 && r[1] === 8 && r[2] === true && r[3] === 100 && !r[4], 'Satz am Limit unter dem Bereich: nächster Satz 90 kg mit 8 Wiederholungen, sonst gleich (3.26) ' + r);
       ok(r[5] === 'wdh' && r[6] === 's', 'Brustgestütztes Maschinenrudern in Wiederholungen, Plank in Sekunden (3.26)'); }
+    { const r2 = await p.evaluate(() => { const K = window.__kb, x = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 100, wdh: 9, ok: true, rir: 4 }, { }] }, v = K.vorschlag(x, 1);
+        const y = { u: 'bankdruecken', ziel: 8, bis: 12, saetze: [{ kg: 100, wdh: 6, ok: true, rir: 4 }, { }] }, w = K.vorschlag(y, 1); return [v.kg, v.wdh, v.hoch, w.kg, !!w.hoch]; });
+      ok(r2[0] > 100 && r2[1] === 8 && r2[2] === true && r2[3] === 100 && !r2[4], 'Reserve 4+ im Bereich: nächster Satz schwerer, unter dem Bereich nicht (3.91) ' + r2); }
     await p.click(k('ue-menue-1')); await p.click(k('ue-tauschen')); await p.click(k('wahl-hipthrust'));
     ok(/Hip Thrust/.test(await p.textContent(k('ue-1'))), 'Übung getauscht (Rumänisches Kreuzheben gegen Hip Thrust)');
     await p.reload(); await p.waitForSelector(k('ok-0-0'));

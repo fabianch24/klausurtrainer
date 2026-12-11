@@ -1108,3 +1108,12 @@ function trainingMerken(id) {
   const alt = S.db.trainings[id]; if (!alt) return; const kopie = JSON.parse(JSON.stringify(alt));
   rueckMerken("Training gelöscht.", () => { S.db.trainings[id] = { ...kopie, t: jetzt() }; sichern("t-" + monatVon(kopie.start)); zeige("tr", { id }); });
 }
+
+// ab 3.91 (Fabian: „bringt das anklicken von RiR etwas?“): sofortige Rückmeldung, was die Angabe bewirkt
+function reserveHinweis(xi, si, r) {
+  const x = S.aktiv && S.aktiv.uebungen[xi], s = x && x.saetze[si]; if (!s) return null;
+  const ziel = x.ziel || standardBereich(x.u).ziel, weiter = x.saetze.slice(si + 1).some((y) => !y.ok);
+  if (r === 0) return zahl(s.wdh) < ziel && weiter ? "Am Limit und unter dem Bereich: der nächste Satz ist etwas leichter vorgeschlagen." : "Am Limit. Gut für den letzten Satz, sonst lieber 1 bis 2 in Reserve lassen.";
+  if (r >= 4) return zahl(s.wdh) >= ziel && weiter && zahl(s.kg) > 0 ? "Viel Luft: der nächste Satz ist schwerer vorgeschlagen." : "Viel Luft: beim nächsten Mal geht es einen größeren Schritt hoch.";
+  return r <= 2 ? "Genau richtig: 1 bis 2 in Reserve bringt am meisten." : "Noch etwas Luft. Bei 3 im Schnitt geht es beim nächsten Mal schneller hoch.";
+}
