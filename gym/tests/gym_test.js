@@ -789,6 +789,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const sprungTop = await p.evaluate(() => Math.round(document.querySelector('[data-k="fs-kraft"]').getBoundingClientRect().top));
     ok(sprungTop > -20 && sprungTop < 220 && (await layout(p)).length === 0, breite + ' px: Sprungleiste springt zur Kraft-Karte ' + sprungTop);
     await p.evaluate(() => window.scrollTo(0, 0));
+    await p.evaluate(() => { const K = window.__kb, n = Date.now() - 864e5; K.S.db.trainings.bw1 = { id: 'bw1', t: n, start: n, ende: n + 1000, name: 'X', uebungen: [{ u: 'kniebeugen', saetze: [{ kg: 100, wdh: 5, art: 'n', ok: true }] }] }; K.render(); });
+    ok(/Kniebeugen/.test(await p.textContent(k('bestwerte'))) && /116,5/.test(await p.textContent(k('best-kniebeugen'))) && /70×8/.test(await p.textContent(k('best-bankdruecken'))) && (await layout(p)).length === 0, breite + ' px: Alle Bestwerte ' + (await p.textContent(k('bestwerte'))).slice(0, 160));
+    await p.evaluate(() => { delete window.__kb.S.db.trainings.bw1; window.__kb.render(); });
     ok(/88,5 \/ 100 kg/.test(await p.textContent(k('ziel-bankdruecken'))), breite + ' px: Ziele im Fortschritt ' + (await p.textContent(k('ziele'))));
     ok(/Trag unten dein Körpergewicht ein/.test(await p.textContent(k('kraftniveau'))), breite + ' px: Kraftniveau bittet ohne Körpergewicht um einen Eintrag');
     await p.fill(k('gewicht'), '80'); await p.click(k('gewicht-eintragen')); await p.waitForSelector(k('niveau-bankdruecken'));

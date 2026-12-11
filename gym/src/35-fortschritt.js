@@ -193,6 +193,7 @@ function viewFortschritt() {
         return h("button", { type: "button", class: "zeile kraft-zeile", "data-k": "kraft-" + u, onclick: () => zeige("uebung", { id: u }) }, h("span", { class: "dehn stapel eng" }, h("span", { class: "fett" }, uebung(u).name),
           h("span", { class: "klein leise" }, kgText(Math.round(b * 2) / 2) + " kg" + (d ? ", " + (d > 0 ? "+" : "") + kgText(d) + " kg" : ""))), funkel(v.map((p) => p.e1rm), d >= 0 ? "hoch" : "runter")); })) : null,
     zieleUebersicht(), // ab 3.47
+    bestwerteTeil(), // ab 3.76
     kraftNiveauTeil(), // ab 3.37
     h("section", { class: "karte stapel", "data-k": "fs-koerper" }, h("h2", null, "Körpergewicht"),
       letzt ? h("p", { class: "leise", "data-k": "gewicht-trend" }, "Geglättet " + kgText(Math.round(letzt.trend * 10) / 10) + " kg" + (kg.length > 1 ? ", seit " + datumText(kg[0].datum) + " " + (diff >= 0 ? "+" : "") + kgText(diff) + " kg" : ""))

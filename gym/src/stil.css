@@ -1193,3 +1193,9 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 /* Fertige Vorlagen (ab 3.75) */
 .bib-zeile { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--linie-2); padding: 10px 0; color: inherit; font: inherit; cursor: pointer; }
 .bib-zeile .ic { color: var(--blau); flex: none; }
+
+/* Alle Bestwerte (ab 3.76) */
+.best-kopf, .best-zeile { display: grid; grid-template-columns: 1fr 64px 72px; gap: 8px; align-items: center; }
+.best-kopf span:not(.dehn), .best-zeile > :not(.dehn) { text-align: right; }
+.best-zeile { width: 100%; background: none; border: 0; border-top: 1px solid var(--linie-2); padding: 8px 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.best-zeile strong { font-size: 17px; }

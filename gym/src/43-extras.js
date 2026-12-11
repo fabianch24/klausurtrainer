@@ -769,7 +769,7 @@ function karteAus(k) { const a = S.db && S.db.einst && S.db.einst.aus; return Ar
 function kartenWahlTeil() {
   const E = S.db.einst, liste = [["woche", "Wochenziel-Ring", "Startseite"], ["erholung", "Erholung der Muskeln", "Startseite"], ["monat", "Monatsrückblick", "Startseite"],
     ["rueckblick", "Jahresrückblick", "Fortschritt"], ["wochenvergleich", "Woche im Vergleich", "Fortschritt"], ["muskelverlauf", "Muskeln über 12 Wochen", "Fortschritt"], ["balance", "Balance Drücken/Ziehen", "Fortschritt"],
-    ["kraftniveau", "Kraftniveau", "Fortschritt"], ["masse", "Körpermaße", "Fortschritt"], ["bilder", "Fortschrittsfotos", "Fortschritt"], ["rangliste", "Wochen-Rangliste", "Freunde"]];
+    ["kraftniveau", "Kraftniveau", "Fortschritt"], ["bestwerte", "Alle Bestwerte", "Fortschritt"], ["masse", "Körpermaße", "Fortschritt"], ["bilder", "Fortschrittsfotos", "Fortschritt"], ["rangliste", "Wochen-Rangliste", "Freunde"]];
   return h("section", { class: "karte stapel", "data-k": "karten-wahl" }, h("h2", null, "Karten anzeigen"), h("p", { class: "klein leise" }, "Was du nicht brauchst, blendest du hier aus. Deine Daten bleiben erhalten."),
     liste.map(([k, t, wo]) => h("label", { class: "schalter" }, h("span", { class: "dehn stapel eng" }, h("span", null, t), h("span", { class: "mini leise" }, wo)),
       h("input", { type: "checkbox", "data-k": "karte-" + k, checked: !karteAus(k), onchange: (e) => { const a = new Set(E.aus || []); if (e.target.checked) a.delete(k); else a.add(k); E.aus = [...a]; E.t = jetzt(); sichern(); render(); } }))));
@@ -944,4 +944,23 @@ function bibliothekTeil() {
   return h("section", { class: "karte stapel bibliothek", "data-k": "bibliothek" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Fertige Vorlagen"), h("button", { type: "button", class: "text-knopf klein", "data-k": "bib-zu", onclick: () => { S.bibAuf = false; render(); } }, "Schließen")),
     bibliothek().map((b) => h("button", { type: "button", class: "bib-zeile", "data-k": "bib-" + b.id, onclick: () => bibliothekNehmen(b) },
       h("span", { class: "stapel eng dehn" }, h("strong", null, b.name), h("span", { class: "klein leise" }, b.text), h("span", { class: "mini leise" }, b.uebungen.map((x) => uebung(x.u).name).join(" · "))), ic("plus"))));
+}
+
+// Alle Bestwerte (ab 3.76, Vorbild: der Reiter „Records“ in Strong). Im Fortschritt eine Karte mit den Übungen, nach geschätztem Maximum
+// sortiert: Maximum, schwerstes Gewicht, bester Satz und wann das Maximum erreicht wurde. Erst 5, „Alle zeigen“ klappt auf.
+function bestwerteListe() {
+  const b = {};
+  for (const tr of trainingsNeu()) { if (tr.mobility) continue; for (const x of tr.uebungen) { if (standardBereich(x.u).einheit !== "wdh") continue;
+    for (const s of x.saetze) if (zaehlt(s) && s.kg > 0) { const e = e1rm(s.kg, s.wdh), r = b[x.u] || (b[x.u] = { u: x.u, e1rm: 0, kg: 0, satz: null, wann: 0, n: 0 });
+      if (e > r.e1rm) { r.e1rm = e; r.wann = tr.start; } if (s.kg > r.kg) r.kg = s.kg; if (!r.satz || s.kg * s.wdh > r.satz.kg * r.satz.wdh) r.satz = { kg: s.kg, wdh: s.wdh }; } } }
+  return Object.values(b).sort((a, c) => c.e1rm - a.e1rm);
+}
+function bestwerteTeil() {
+  if (karteAus("bestwerte")) return null; const l = bestwerteListe(); if (l.length < 2) return null; const zeigen = S.bestAlle ? l : l.slice(0, 5);
+  return h("section", { class: "karte stapel", "data-k": "bestwerte" }, h("h2", null, "Alle Bestwerte"),
+    h("div", { class: "best-kopf mini leise" }, h("span", { class: "dehn" }, "Übung"), h("span", null, "Maximum"), h("span", null, "Bester Satz")),
+    zeigen.map((r) => h("button", { type: "button", class: "best-zeile", "data-k": "best-" + r.u, onclick: () => zeige("uebung", { id: r.u }) },
+      h("span", { class: "stapel eng dehn" }, h("span", { class: "fett" }, uebung(r.u).name), h("span", { class: "mini leise" }, datumText(r.wann) + " · schwerstes " + kgText(r.kg) + " kg")),
+      h("strong", { class: "zahl" }, kgText(Math.round(r.e1rm * 2) / 2)), h("span", { class: "klein zahl" }, kgText(r.satz.kg) + "×" + r.satz.wdh))),
+    l.length > 5 && !S.bestAlle ? h("button", { type: "button", class: "text-knopf klein links", "data-k": "best-alle", onclick: () => { S.bestAlle = true; render(); } }, "Alle " + l.length + " zeigen") : null);
 }
