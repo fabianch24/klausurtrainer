@@ -5,7 +5,7 @@
 import hashlib, os, sys, zipfile
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DABEI = ["Bauplan.md", "README.md", "index.html", "website.zip", "src", "tests", "fragen", "website", "material", "selbsttests", "netlify", "funktionen", "werkzeug", ".github", ".gitignore", "netlify.toml", "package.json"]
+DABEI = ["Bauplan.md", "Aenderungen.md", "UEBERGABE.md", "CLAUDE.md", "README.md", "index.html", "website.zip", "src", "tests", "fragen", "website", "material", "selbsttests", "netlify", "funktionen", "werkzeug", ".github", ".gitignore", "netlify.toml", "package.json"]
 NICHT = ("__pycache__",)
 
 

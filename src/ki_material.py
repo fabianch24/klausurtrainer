@@ -169,6 +169,8 @@ def kopfkommentar(pfad):
 def projekt():
     stuecke = []
     plan = open(os.path.join(WURZEL, "Bauplan.md"), encoding="utf-8").read()
+    if os.path.isfile(os.path.join(WURZEL, "Aenderungen.md")):  # ab 6.15: Änderungsprotokoll ausgelagert (Tokens sparen)
+        plan += "\n" + open(os.path.join(WURZEL, "Aenderungen.md"), encoding="utf-8").read()
     for n, (titel, text) in enumerate(bauplan_abschnitte(plan), 1):
         for k, teil in enumerate(stuecke_teilen(text), 1):
             stuecke.append({"i": f"bauplan-{n}-{k}", "m": "projekt", "v": 0, "a": "b", "u": titel + (f" (Teil {k})" if k > 1 else ""), "t": teil})
