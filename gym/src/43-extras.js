@@ -392,10 +392,67 @@ function wochenRangliste() {
 // „Neu im Kraftbuch“ (ab 3.50): einmalige Karte oben auf der Startseite mit den Neuerungen der Nachtschicht. Weg mit „Verstanden“
 // (einst.neuGesehen, geht auf andere Geräte mit). Wer das Kraftbuch neu anfängt (noch kein Training), sieht sie nicht.
 function neuKarte() {
-  const E = S.db.einst, stand = "3.50"; if (E.neuGesehen === stand || !trainingsNeu().length) return null;
+  const E = S.db.einst, stand = "3.51"; if (E.neuGesehen === stand || !trainingsNeu().length) return null;
   const punkte = [["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["kurve", "Kraftrechner, Ziele mit Prognose", "in jeder Übung"], ["pokal", "Erfolge und Jahresrückblick", "im Profil und im Fortschritt"],
-    ["leute", "Wochen-Rangliste", "mit deinen Freunden"], ["teilen", "Training als Bild teilen", "nach dem Training"], ["uhr", "Erholung und Wochenziel", "hier auf der Startseite"]];
+    ["leute", "Wochen-Rangliste", "mit deinen Freunden"], ["teilen", "Training als Bild teilen", "nach dem Training"], ["uhr", "Erholung und Wochenziel", "hier auf der Startseite"], ["kamera", "Fortschrittsfotos mit Vorher/Nachher", "im Fortschritt, nur auf deinem Handy"]];
   return h("section", { class: "karte stapel neu-karte", "data-k": "neu-karte" }, h("div", { class: "zeile" }, h("span", { class: "neu-marke" }, "Neu"), h("h2", { class: "dehn" }, "Neu im Kraftbuch")),
     h("ul", { class: "neu-liste" }, punkte.map(([i, t, z]) => h("li", null, h("span", { class: "neu-symbol" }, ic(i)), h("span", { class: "stapel eng" }, h("strong", null, t), h("span", { class: "klein leise" }, z))))),
     knopf("Verstanden", () => { E.neuGesehen = stand; E.t = jetzt(); sichern(); render(); }, "neu-ok", "zweit breit"));
+}
+
+// Fortschrittsfotos (ab 3.51, Ideenliste der Nachtschicht; Vorbild: Fotovergleich in MacroFactor und Hevy). Die Fotos bleiben nur auf diesem
+// Gerät (IndexedDB unter "koerperbild-<id>"), sie gehen nie ins Internet. Synchronisiert wird nur der Eintrag S.db.koerper["bild-YYYY-MM-DD"]
+// = { id, t, datum, bild: true }, damit ein zweites Gerät sagen kann, dass es ein Foto auf dem anderen Gerät gibt. Vergleich: erstes Foto
+// (oder das angetippte) neben dem neuesten, jeweils mit Datum und dem Körpergewicht aus derselben Woche.
+function bildListe() { return lebend(S.db.koerper || {}).filter((e) => e.bild).sort((a, b) => a.datum - b.datum); }
+function koerperBild(id) {
+  const k = "koerperbild-" + id, da = FOTOS.get(k); if (da && da.startsWith("data:")) return da;
+  if (!da) { FOTOS.set(k, "laedt"); fotoIdb("get", k).then((d) => { FOTOS.set(k, d || "fehlt"); renderLeise(); }, () => { FOTOS.set(k, "fehlt"); renderLeise(); }); }
+  return null;
+}
+async function bildHinzu(datei) {
+  S.bildLaedt = true; render();
+  try {
+    const daten = await bildVerkleinern(datei); if (!daten) throw new Error("gross");
+    const d = new Date(); d.setHours(12, 0, 0, 0); const id = "bild-" + tagSchluessel(d);
+    await fotoIdb("put", "koerperbild-" + id, daten); FOTOS.set("koerperbild-" + id, daten);
+    S.db.koerper[id] = { id, t: jetzt(), datum: d.getTime(), bild: true }; S.bildVorher = null; sichern(); S.hinweis = "Foto gespeichert. Es bleibt nur auf diesem Gerät.";
+  } catch (x) { S.hinweis = "Dieses Foto lässt sich nicht speichern. Nimm ein anderes."; }
+  S.bildLaedt = false; render();
+}
+function bildLoeschen(id) {
+  const e = S.db.koerper[id]; if (!e) return;
+  if (S.bildWegFrage !== id) { S.bildWegFrage = id; S.hinweis = "Nochmal tippen zum Löschen. Das Foto ist danach weg."; return render(); }
+  S.bildWegFrage = null;
+  S.db.koerper[id] = { id, t: jetzt(), weg: true }; FOTOS.delete("koerperbild-" + id); fotoIdb("del", "koerperbild-" + id).catch(() => {});
+  if (S.bildVorher === id) S.bildVorher = null; sichern(); S.hinweis = "Foto gelöscht."; render();
+}
+function gewichtUm(datum) {
+  let best = null; for (const g of gewichte()) { const ab = Math.abs(g.datum - datum); if (ab <= 7 * 864e5 && (!best || ab < best.ab)) best = { kg: g.kg, ab }; }
+  return best ? best.kg : null;
+}
+function bildKachel(e, titel) {
+  const src = koerperBild(e.id), kg = gewichtUm(e.datum);
+  return h("figure", { class: "bild-kachel", "data-k": "bild-" + titel.toLowerCase() },
+    src ? h("img", { src, alt: titel + " am " + datumText(e.datum) }) : h("div", { class: "bild-leer klein leise" }, FOTOS.get("koerperbild-" + e.id) === "fehlt" ? "Foto liegt auf einem anderen Gerät" : "Foto lädt …"),
+    h("figcaption", null, h("strong", null, titel), h("span", { class: "klein leise" }, datumText(e.datum) + (kg ? " · " + kgText(kg) + " kg" : ""))));
+}
+function bilderTeil() {
+  const liste = bildListe(), neu = liste[liste.length - 1];
+  const vorher = liste.find((e) => e.id === S.bildVorher && e !== neu) || (liste.length > 1 ? liste[0] : null);
+  const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "bild-datei", onchange: (ev) => { const f = ev.target.files && ev.target.files[0]; if (f) bildHinzu(f); } });
+  const tage = vorher ? Math.round((neu.datum - vorher.datum) / 864e5) : 0;
+  return h("section", { class: "karte stapel", "data-k": "bilder" },
+    h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Fortschrittsfotos"), datei,
+      h("button", { type: "button", class: "text-knopf", "data-k": "bild-neu", disabled: !!S.bildLaedt, onclick: () => datei.click() }, ic("plus"), S.bildLaedt ? "Speichert …" : "Foto")),
+    !liste.length ? h("p", { class: "klein leise" }, "Mach alle zwei bis vier Wochen ein Foto, am besten morgens, im selben Licht und in derselben Pose. Die Fotos bleiben nur auf diesem Handy.") : null,
+    neu && !vorher ? h("div", { class: "bild-vergleich eins" }, bildKachel(neu, "Erstes Foto")) : null,
+    vorher ? h("div", { class: "bild-vergleich" }, bildKachel(vorher, "Vorher"), bildKachel(neu, "Jetzt")) : null,
+    vorher ? h("p", { class: "klein leise", "data-k": "bild-abstand" }, tage + " Tage dazwischen" + (liste.length > 2 ? ". Tippe unten ein Foto an, um es als „Vorher“ zu nehmen." : ".")) : null,
+    liste.length > 1 ? h("div", { class: "bild-streifen" }, liste.map((e) => { const src = koerperBild(e.id);
+      return h("div", { class: "bild-mini" + (vorher && e.id === vorher.id ? " an" : "") },
+        h("button", { type: "button", class: "bild-mini-knopf", "data-k": "bild-wahl-" + e.id, "aria-label": "Foto vom " + datumText(e.datum) + " vergleichen", onclick: () => { S.bildVorher = e.id; render(); } },
+          src ? h("img", { src, alt: "" }) : h("span", { class: "bild-leer" }), h("span", { class: "klein" }, datumText(e.datum))),
+        h("button", { type: "button", class: "bild-weg", "data-k": "bild-weg-" + e.id, "aria-label": "Foto vom " + datumText(e.datum) + " löschen", onclick: () => bildLoeschen(e.id) }, S.bildWegFrage === e.id ? "Weg?" : "×")); })) : null,
+    liste.length === 1 ? h("button", { type: "button", class: "text-knopf klein", "data-k": "bild-weg-" + neu.id, onclick: () => bildLoeschen(neu.id) }, S.bildWegFrage === neu.id ? "Wirklich löschen?" : "Foto löschen") : null);
 }

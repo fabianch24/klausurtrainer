@@ -1094,3 +1094,17 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .neu-liste li { display: flex; align-items: center; gap: 12px; }
 .neu-symbol { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: var(--blau); background: color-mix(in srgb, var(--blau) 12%, var(--blatt)); }
 .neu-symbol .ic { width: 18px; height: 18px; }
+
+/* Fortschrittsfotos (ab 3.51) */
+.bild-vergleich { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.bild-vergleich.eins { grid-template-columns: minmax(0, 220px); }
+.bild-kachel { margin: 0; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.bild-kachel img, .bild-kachel .bild-leer { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; background: rgba(127,127,127,.12); }
+.bild-kachel .bild-leer { display: grid; place-items: center; text-align: center; padding: 8px; box-sizing: border-box; }
+.bild-kachel figcaption { display: flex; flex-direction: column; line-height: 1.25; }
+.bild-streifen { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+.bild-mini { position: relative; flex: 0 0 auto; }
+.bild-mini-knopf { display: flex; flex-direction: column; align-items: center; gap: 2px; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.bild-mini img, .bild-mini .bild-leer { display: block; width: 56px; height: 72px; object-fit: cover; border-radius: 8px; background: rgba(127,127,127,.15); border: 2px solid transparent; }
+.bild-mini.an img, .bild-mini.an .bild-leer { border-color: var(--blau); }
+.bild-weg { position: absolute; top: -4px; right: -4px; min-width: 22px; height: 22px; border-radius: 11px; border: 0; padding: 0 5px; font-size: 13px; line-height: 22px; background: rgba(0,0,0,.65); color: #fff; cursor: pointer; }

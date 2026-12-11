@@ -712,7 +712,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Ziel 3×/.test(await p.textContent(k('wochenziel'))) && /0\/3/.test(await p.textContent(k('woche'))) && await p.locator('.tag-punkt').count() === 7, breite + ' px: Wochenziel-Karte mit Ring und sieben Tagen');
     ok(!!(await p.$(k('neu-karte'))) && (await layout(p)).length === 0, breite + ' px: Karte „Neu im Kraftbuch“ bei vorhandenen Trainings');
     await p.click(k('neu-ok'));
-    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.50', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
+    ok(!(await p.$(k('neu-karte'))) && await p.evaluate(() => window.__kb.S.db.einst.neuGesehen) === '3.51', breite + ' px: „Verstanden“ blendet die Neuigkeiten dauerhaft aus');
     ok(!(await p.$(k('erholung'))), breite + ' px: ohne Training in den letzten Tagen keine Erholungs-Karte');
     await p.evaluate(() => { const S = window.__kb.S, n = Date.now(); S.db.trainings.er1 = { id: 'er1', t: n, start: n - 3 * 36e5, ende: n - 2 * 36e5, name: 'Beine', uebungen: [{ u: 'kniebeugen', saetze: [1, 2, 3, 4].map(() => ({ kg: 60, wdh: 8, art: 'n', ok: true })) }] }; window.__kb.render(); });
     ok(!!(await p.$(k('erholt-quad'))) && /noch/.test(await p.textContent(k('erholt-quad'))) && (await layout(p)).length === 0, breite + ' px: Erholung zeigt den vorderen Oberschenkel nach Kniebeugen vor 2 Stunden');
@@ -752,6 +752,17 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForSelector(k('mass-taille'));
     const masse = await p.evaluate(() => Object.values(window.__kb.S.db.koerper).find((e) => e.masse));
     ok(masse && masse.masse.taille === 84.5 && masse.masse.arm === 36 && /84,5/.test(await p.textContent(k('mass-taille'))) && /Geglättet 80/.test(await p.textContent(k('gewicht-trend'))) && (await layout(p)).length === 0, breite + ' px: Körpermaße gespeichert und angezeigt, Gewicht unverändert ' + JSON.stringify(await layout(p)));
+    // ab 3.51: Fortschrittsfotos nur auf dem Gerät, Vergleich Vorher/Jetzt, Löschen mit zweitem Tippen
+    const png = { name: 'ich.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAQAAAAFCAIAAADtz9qMAAAAEElEQVR4nGM4kWIERwxkcACE0htZfIvpKgAAAABJRU5ErkJggg==', 'base64') };
+    await p.setInputFiles(k('bild-datei'), png); await p.waitForSelector(k('bild-erstes foto') + ' img');
+    await p.evaluate(() => { const kb = window.__kb, S = kb.S, e = Object.values(S.db.koerper).find((x) => x.bild && !x.weg), alt = Date.now() - 30 * 864e5;
+      S.db.koerper['bild-alt'] = { id: 'bild-alt', t: Date.now(), datum: alt, bild: true }; kb.FOTOS.set('koerperbild-bild-alt', kb.FOTOS.get('koerperbild-' + e.id)); kb.render(); });
+    await p.waitForSelector(k('bild-vorher') + ' img');
+    const bildText = await p.textContent(k('bilder'));
+    ok(/30 Tage dazwischen/.test(bildText) && /80 kg/.test(await p.textContent(k('bild-jetzt'))) && !(await p.evaluate(() => JSON.stringify(window.__kb.S.db.koerper))).includes('data:') && (await layout(p)).length === 0, breite + ' px: Fortschrittsfotos Vorher/Jetzt, Bild nicht in den Daten ' + JSON.stringify([bildText, await layout(p)]));
+    await p.click(k('bild-weg-bild-alt')); ok(await p.evaluate(() => !window.__kb.S.db.koerper['bild-alt'].weg), breite + ' px: Foto erst nach zweitem Tippen gelöscht');
+    await p.click(k('bild-weg-bild-alt')); await p.waitForSelector(k('bild-erstes foto'));
+    ok(await p.evaluate(() => !!window.__kb.S.db.koerper['bild-alt'].weg), breite + ' px: Foto gelöscht');
     await p.evaluate(() => window.scrollTo(0, 0));
     await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
     ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && await p.locator('[data-k="rb-raster"] rect').count() >= 365 && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));
