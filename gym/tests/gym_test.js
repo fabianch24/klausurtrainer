@@ -792,6 +792,11 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.evaluate(() => { const K = window.__kb, n = Date.now() - 864e5; K.S.db.trainings.bw1 = { id: 'bw1', t: n, start: n, ende: n + 1000, name: 'X', uebungen: [{ u: 'kniebeugen', saetze: [{ kg: 100, wdh: 5, art: 'n', ok: true }] }] }; K.render(); });
     ok(/Kniebeugen/.test(await p.textContent(k('bestwerte'))) && /116,5/.test(await p.textContent(k('best-kniebeugen'))) && /70×8/.test(await p.textContent(k('best-bankdruecken'))) && (await layout(p)).length === 0, breite + ' px: Alle Bestwerte ' + (await p.textContent(k('bestwerte'))).slice(0, 160));
     await p.evaluate(() => { delete window.__kb.S.db.trainings.bw1; window.__kb.render(); });
+    await p.evaluate(() => { const K = window.__kb; K.S.dialog = { art: 'wahl', fuer: 'training', gew: [] }; K.render(); }); await p.waitForSelector(k('wahl-zuletzt'));
+    await p.click(k('wahl-z-bankdruecken'));
+    ok(await p.getAttribute(k('wahl-z-bankdruecken'), 'aria-pressed') === 'true' && /Hinzufügen \(1\)/.test(await p.textContent(k('wahl-los'))) && await p.locator('[data-k^="wahl-z-"]').count() >= 1 && (await layout(p)).length === 0, breite + ' px: Zuletzt benutzt in der Übungswahl ' + await p.locator('[data-k^="wahl-z-"]').count());
+    await p.fill(k('wahl-suche'), 'bank'); ok(await p.locator(k('wahl-zuletzt')).count() === 0, breite + ' px: Zuletzt benutzt verschwindet beim Suchen');
+    await p.click(k('dialog-zu'));
     ok(/88,5 \/ 100 kg/.test(await p.textContent(k('ziel-bankdruecken'))), breite + ' px: Ziele im Fortschritt ' + (await p.textContent(k('ziele'))));
     ok(/Trag unten dein Körpergewicht ein/.test(await p.textContent(k('kraftniveau'))), breite + ' px: Kraftniveau bittet ohne Körpergewicht um einen Eintrag');
     await p.fill(k('gewicht'), '80'); await p.click(k('gewicht-eintragen')); await p.waitForSelector(k('niveau-bankdruecken'));

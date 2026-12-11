@@ -964,3 +964,26 @@ function bestwerteTeil() {
       h("strong", { class: "zahl" }, kgText(Math.round(r.e1rm * 2) / 2)), h("span", { class: "klein zahl" }, kgText(r.satz.kg) + "×" + r.satz.wdh))),
     l.length > 5 && !S.bestAlle ? h("button", { type: "button", class: "text-knopf klein links", "data-k": "best-alle", onclick: () => { S.bestAlle = true; render(); } }, "Alle " + l.length + " zeigen") : null);
 }
+
+// ab 3.77 (Fabian: wie bei Strong und Hevy): Zuletzt benutzte Übungen oben in der Übungswahl
+function zuletztUebungen(gruppe, n) {
+  const raus = [], gesehen = new Set();
+  for (const tr of trainingsNeu()) {
+    for (const x of tr.uebungen) {
+      const u = uebung(x.u); if (!u || u.name === "Unbekannte Übung") continue;
+      const haupt = u.v && VARIANTEN[u.v] && VARIANTEN[u.v].length > 1 ? uebung(VARIANTEN[u.v][0]) : u;
+      if (gesehen.has(haupt.id) || (gruppe && haupt.gruppe !== gruppe)) continue;
+      gesehen.add(haupt.id); raus.push(haupt);
+      if (raus.length >= (n || 6)) return raus;
+    }
+  }
+  return raus;
+}
+function zuletztTeil(D, zeileVon) {
+  if (suchForm(D.suche || "")) return [];
+  const da = D.einzeln && D.fuer === "tausch" && S.aktiv ? new Set(S.aktiv.uebungen.map((x) => x.u)) : null;
+  const liste = zuletztUebungen(D.gruppe, 6).filter((u) => !da || !da.has(u.id));
+  if (!liste.length) return [];
+  return [h("p", { class: "wahl-titel klein leise fett", "data-k": "wahl-zuletzt" }, "Zuletzt benutzt"), ...liste.map((u) => zeileVon(u, "z-")),
+    h("p", { class: "wahl-titel klein leise fett" }, "Alle Übungen")];
+}
