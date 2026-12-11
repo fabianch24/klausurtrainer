@@ -213,6 +213,7 @@ function viewStart() {
       h("div", null, knopf("Plan erstellen", () => zeige("plan"), "plan-erstellen", "weiss")));
   return [
     h("header", { class: "kopf" }, h("p", { class: "klein fett leise" }, datumText(jetzt(), true)), h("h1", null, "Training")),
+    neuKarte(), // ab 3.50
     wochenKarte(), // ab 3.34 statt der Zeile „Diese Woche …“
     // ab 3.24: Mit Plan ist „Als Nächstes“ die Hauptaktion, ohne Plan das leere Training (vor der Plan-Karte)
     ...(mitPlan ? [planTeil, knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit")]

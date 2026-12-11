@@ -388,3 +388,14 @@ function wochenRangliste() {
       h("span", { class: "stapel eng dehn rang-mitte" }, h("span", { class: "fett", translate: "no" }, x.ich ? "Du" : x.name), h("span", { class: "rang-balken" }, h("i", { style: "width:" + Math.round((x.saetze / max) * 100) + "%" }))),
       h("span", { class: "rang-wert zahl" }, String(x.saetze), h("small", null, x.woche === 1 ? "1 Training" : x.woche + " Trainings")))));
 }
+
+// „Neu im Kraftbuch“ (ab 3.50): einmalige Karte oben auf der Startseite mit den Neuerungen der Nachtschicht. Weg mit „Verstanden“
+// (einst.neuGesehen, geht auf andere Geräte mit). Wer das Kraftbuch neu anfängt (noch kein Training), sieht sie nicht.
+function neuKarte() {
+  const E = S.db.einst, stand = "3.50"; if (E.neuGesehen === stand || !trainingsNeu().length) return null;
+  const punkte = [["notiz", "Notizen als Haftnotiz", "je Übung und fürs ganze Training"], ["kurve", "Kraftrechner, Ziele mit Prognose", "in jeder Übung"], ["pokal", "Erfolge und Jahresrückblick", "im Profil und im Fortschritt"],
+    ["leute", "Wochen-Rangliste", "mit deinen Freunden"], ["teilen", "Training als Bild teilen", "nach dem Training"], ["uhr", "Erholung und Wochenziel", "hier auf der Startseite"]];
+  return h("section", { class: "karte stapel neu-karte", "data-k": "neu-karte" }, h("div", { class: "zeile" }, h("span", { class: "neu-marke" }, "Neu"), h("h2", { class: "dehn" }, "Neu im Kraftbuch")),
+    h("ul", { class: "neu-liste" }, punkte.map(([i, t, z]) => h("li", null, h("span", { class: "neu-symbol" }, ic(i)), h("span", { class: "stapel eng" }, h("strong", null, t), h("span", { class: "klein leise" }, z))))),
+    knopf("Verstanden", () => { E.neuGesehen = stand; E.t = jetzt(); sichern(); render(); }, "neu-ok", "zweit breit"));
+}

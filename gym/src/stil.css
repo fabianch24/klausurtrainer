@@ -1087,3 +1087,10 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .rang-zeile:not(.ich) .rang-balken i { background: color-mix(in srgb, var(--blau) 45%, var(--blatt-2)); }
 .rang-wert { display: flex; flex-direction: column; align-items: flex-end; font-weight: 650; font-size: 17px; min-width: 64px; }
 .rang-wert small { font-size: 11px; color: var(--leise); font-weight: 500; }
+/* ab 3.50: Neu im Kraftbuch */
+.neu-karte { border-color: color-mix(in srgb, var(--blau) 35%, var(--linie)); background: linear-gradient(160deg, color-mix(in srgb, var(--blau) 9%, var(--blatt)), var(--blatt) 60%); }
+.neu-marke { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--auf-blau, #fff); background: var(--blau); border-radius: 999px; padding: 3px 8px; }
+.neu-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.neu-liste li { display: flex; align-items: center; gap: 12px; }
+.neu-symbol { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: var(--blau); background: color-mix(in srgb, var(--blau) 12%, var(--blatt)); }
+.neu-symbol .ic { width: 18px; height: 18px; }
