@@ -1067,3 +1067,9 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .ziel-zeile { display: flex; flex-direction: column; gap: 6px; width: 100%; background: none; border: 0; padding: 8px 0; font: inherit; color: inherit; text-align: left; }
 .ziel-zeile + .ziel-zeile { border-top: 1px solid var(--linie); }
 .ziel-balken.klein-balken { height: 8px; }
+/* ab 3.48: Woche im Vergleich */
+.vergleich-zeile { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-top: 1px solid var(--linie); }
+.vergleich-zeile strong { font-size: 18px; }
+.vergleich-diff { width: 72px; text-align: right; font-weight: 650; }
+.vergleich-diff.plus { color: var(--g-gruen, #1f9d55); }
+.vergleich-diff.minus { color: #c2410c; }

@@ -736,6 +736,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(/Seit 4 Trainings/.test(await p.textContent(k('stagnation'))) && /Bank auf Stufe 3/.test(await p.inputValue(k('notiz-uebung'))), breite + ' px: Stagnation erkannt (4 Trainings ohne neues Maximum), Notiz in der Übung');
     ok(/1\s*87,5 kg/.test(rechner.replace(/\s+/g, ' ')) && /8\s*70 kg/.test(rechner.replace(/\s+/g, ' ')) && (await layout(p)).length === 0, breite + ' px: Kraftrechner rechnet aus dem Maximum (70×8 → 87,5 kg) und passt ' + JSON.stringify(await layout(p)));
     await p.evaluate(() => window.__kb.zeige('fortschritt')); await p.waitForSelector(k('rueckblick-auf'));
+    await p.evaluate(() => { const S = window.__kb.S, n = Date.now() - 60000; S.db.trainings.wv1 = { id: 'wv1', t: n, start: n, ende: n + 1000, name: 'X', uebungen: [{ u: 'bankdruecken', saetze: [{ kg: 50, wdh: 10, art: 'n', ok: true }] }] }; window.__kb.render(); });
+    ok(/Trainings\s*1(▲|▼|±)/.test(await p.textContent(k('wv-n'))) && /0,5 t/.test(await p.textContent(k('wv-vol'))), breite + ' px: Woche im Vergleich ' + (await p.textContent(k('wochenvergleich'))));
+    await p.evaluate(() => { delete window.__kb.S.db.trainings.wv1; window.__kb.render(); });
     ok(/88,5 \/ 100 kg/.test(await p.textContent(k('ziel-bankdruecken'))), breite + ' px: Ziele im Fortschritt ' + (await p.textContent(k('ziele'))));
     ok(/Trag unten dein Körpergewicht ein/.test(await p.textContent(k('kraftniveau'))), breite + ' px: Kraftniveau bittet ohne Körpergewicht um einen Eintrag');
     await p.fill(k('gewicht'), '80'); await p.click(k('gewicht-eintragen')); await p.waitForSelector(k('niveau-bankdruecken'));

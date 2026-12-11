@@ -181,6 +181,7 @@ function viewFortschritt() {
     rueckblickKarte(), // ab 3.35
     alle.length ? null : leer("Sobald du dein erstes Training beendest, siehst du hier deine Woche, deine Muskeln und deine Kraftkurven."),
     kalender(),
+    wochenVergleich(), // ab 3.48
     h("section", { class: "karte stapel" }, h("h2", null, "Arbeitssätze pro Woche"), saeulen(wochenVerlauf(8))),
     h("section", { class: "karte stapel" }, h("h2", null, "Sätze pro Muskel"), h("p", { class: "klein leise" }, "Letzte 7 Tage. Hauptmuskel zählt einen Satz, Hilfsmuskel einen halben. Die Linie markiert 10 Sätze."),
       muskelKarte(n), muskelBalken(n, quellen), h("button", { type: "button", class: "text-knopf links", "data-k": "fs-volumen", onclick: () => zeige("studien", { thema: "volumen" }) }, ic("buch"), "Was Studien zum Trainingsvolumen sagen")),

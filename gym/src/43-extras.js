@@ -355,3 +355,21 @@ function zieleUebersicht() { // ab 3.47: alle Ziele im Fortschritt, Antippen öf
         h("div", { class: "zeile" }, h("span", { class: "fett dehn" }, uebung(u).name), h("span", { class: "klein leise zahl" }, kgText(Math.round(r.e1rm * 2) / 2) + " / " + kgText(z) + " kg")),
         h("div", { class: "ziel-balken klein-balken" + (r.e1rm >= z ? " da" : "") }, h("i", { style: "width:" + Math.round(a * 100) + "%" }))); }));
 }
+
+// Woche im Vergleich (ab 3.48, wie der Wochenbericht bei Strava): diese Woche bis jetzt gegen die letzte Woche bis zum gleichen Zeitpunkt.
+function wochenZahlen(von, bis) {
+  const z = { n: 0, saetze: 0, vol: 0, rek: 0 };
+  for (const tr of trainingsNeu()) { if (tr.start < von || tr.start >= bis || tr.mobility) continue; z.n++;
+    for (const x of tr.uebungen) for (const s of x.saetze) if (zaehlt(s)) { z.saetze++; z.vol += s.kg * s.wdh; if (s.rekord) z.rek++; } }
+  return z;
+}
+function wochenVergleich() {
+  const ab = new Date(montag(jetzt())); ab.setHours(0, 0, 0, 0); const jetztT = jetzt(), w = 7 * 864e5, a = wochenZahlen(ab.getTime(), jetztT + 1), b = wochenZahlen(ab.getTime() - w, jetztT - w + 1);
+  if (!a.n && !b.n) return null;
+  const tag = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"][new Date().getDay()];
+  const zeile = (k, t, x, y, fmt) => { const d = x - y; return h("div", { class: "vergleich-zeile", "data-k": "wv-" + k }, h("span", { class: "leise dehn" }, t), h("strong", { class: "zahl" }, fmt(x)),
+    h("span", { class: "klein vergleich-diff " + (d > 0 ? "plus" : d < 0 ? "minus" : "leise") }, d ? (d > 0 ? "▲ " : "▼ ") + fmt(Math.abs(d)) : "±0")); };
+  const t = (v) => kgText(Math.round(v / 100) / 10) + " t";
+  return h("section", { class: "karte stapel", "data-k": "wochenvergleich" }, h("h2", null, "Woche im Vergleich"), h("p", { class: "klein leise" }, "Diese Woche bis jetzt gegen die letzte Woche bis " + tag + " zur gleichen Uhrzeit."),
+    zeile("n", "Trainings", a.n, b.n, String), zeile("saetze", "Arbeitssätze", a.saetze, b.saetze, String), zeile("vol", "Bewegtes Gewicht", a.vol, b.vol, t), zeile("rek", "Rekorde", a.rek, b.rek, String));
+}
