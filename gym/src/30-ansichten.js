@@ -668,6 +668,7 @@ function viewMehr() {
     h("section", { class: "karte stapel" }, h("h2", null, "Als Tabelle exportieren"), // ab 3.40
       h("p", { class: "klein leise" }, "Alle Sätze als CSV-Datei für Excel, Numbers oder Google Tabellen: Datum, Übung, Gewicht, Wiederholungen, Reserve und geschätztes Maximum."),
       h("div", { class: "zeile" }, knopf("Tabelle speichern", tabelleSpeichern, "export-csv", "klein zweit"))),
+    kalenderTeil(), // ab 3.55
     knopf(S.neueVersion ? "Version " + S.neueVersion + " laden" : "Nach Update suchen", () => (S.neueVersion ? updateLaden() : updatePruefen("knopf")), "update-knopf", (S.neueVersion ? "haupt" : "zweit") + " breit"),
     h("p", { class: "klein leise mitte" }, "Kraftbuch · Version " + VERSION + " · Exercise data by ", h("a", { href: "https://repdb.co", target: "_blank", rel: "noopener", "data-k": "repdb" }, "RepDB (repdb.co)"))];
 }
@@ -859,7 +860,8 @@ function dialog() {
           h("div", { class: "zeile" }, h("span", { class: "fett dehn" }, r.name), r.diff == null ? h("span", { class: "klein leise" }, "Erstes Mal")
             : h("span", { class: "klein fett " + (r.diff > 0 ? "plus" : r.diff < 0 ? "minus" : "leise") }, (r.diff > 0 ? "+" : r.diff < 0 ? "−" : "±") + kgText(Math.abs(r.diff)) + (r.wdh ? " Wiederholungen" : " kg"))),
           r.naechstes ? h("span", { class: "klein" }, r.naechstes) : null,
-          r.stillstand ? h("span", { class: "klein tipp", "data-k": "stillstand-" + i }, "Seit 3 Trainings kein Fortschritt. Tipp: eine leichtere Woche mit etwa 10 % weniger Gewicht, danach wieder steigern, oder ein paar Wochen einen anderen Wiederholungsbereich.") : null))),
+          r.stillstand ? h("span", { class: "klein tipp", "data-k": "stillstand-" + i }, "Seit 3 Trainings kein Fortschritt. Tipp: eine leichtere Woche mit etwa 10 % weniger Gewicht, danach wieder steigern, oder ein paar Wochen einen anderen Wiederholungsbereich.") : null)),
+        trainingRueckmeldung(tr).some((r) => r.stillstand) && !leichteWoche() ? knopf("Leichte Woche starten", leichtStarten, "fertig-leicht", "zweit klein") : null), /* ab 3.54 */
       S.planAend && S.planAend.tr === tr.id ? planAendKarte(D) : null,
       knopf([ic("bild"), "Im Feed posten"], () => { S.dialog = { art: "posten", id: tr.id }; render(); }, "fertig-posten", "zweit breit"),
       knopf([ic("teilen"), "Als Bild teilen"], () => trainingTeilen(tr), "fertig-teilen", "zweit breit"), // ab 3.36

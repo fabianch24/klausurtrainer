@@ -1127,3 +1127,10 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 /* Leichte Woche (ab 3.54) */
 .leicht-karte { gap: 12px; align-items: center; border-left: 4px solid #0ea5a4; }
 .leicht-band { margin: 6px 0 0; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, #0ea5a4 14%, var(--blatt)); color: inherit; }
+
+/* Trainingszeiten im Kalender (ab 3.55) */
+.kal-tage { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.kal-tag { border: 1px solid var(--linie-2); background: none; color: inherit; font: inherit; font-weight: 600; border-radius: 10px; padding: 8px 0; cursor: pointer; }
+.kal-tag[aria-pressed="true"] { background: var(--blau); border-color: var(--blau); color: #fff; }
+.kal-zeit { gap: 10px; align-items: center; }
+.kal-zeit input { max-width: 130px; }

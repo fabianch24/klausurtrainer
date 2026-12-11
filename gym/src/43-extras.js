@@ -549,3 +549,45 @@ function leichtKarte() {
       knopf("Später", () => { const E = S.db.einst; E.leichtSpaeter = jetzt(); E.t = jetzt(); sichern(); render(); }, "leicht-spaeter", "zweit klein")));
 }
 function leichtHinweis(A) { return A && A.leicht ? h("p", { class: "klein leicht-band", "data-k": "leicht-band" }, "Leichte Woche: halbe Sätze, Gewicht etwa 10 Prozent runter. Zählt nicht für die Steigerung.") : null; }
+
+// Trainingszeiten im Kalender (ab 3.55, Ideenliste „Erinnerung“). Eine Web-App kann ohne Server keine verlässlichen Erinnerungen schicken,
+// der Kalender des Handys schon: Tage und Uhrzeit wählen, „In den Kalender“ lädt eine .ics-Datei mit je einem wöchentlichen Termin pro Tag und
+// einer Erinnerung 30 Minuten vorher (iPhone: „Alle hinzufügen“). Ortszeit ohne Zeitzone, Dauer aus dem Schnitt der letzten Trainings (sonst 60 min).
+// Wahl in einst.kalender = { tage: [0..6, Montag = 0], zeit: "18:00" }.
+function kalenderWahl() { const K = S.db.einst.kalender || {}; return { tage: Array.isArray(K.tage) ? K.tage : [0, 2, 4], zeit: /^\d\d:\d\d$/.test(K.zeit || "") ? K.zeit : "18:00" }; }
+function kalenderSetzen(teil) { const E = S.db.einst; E.kalender = { ...kalenderWahl(), ...teil }; E.t = jetzt(); sichern(); render(); }
+function kalenderDauer() {
+  const d = trainingsNeu().slice(0, 10).map((tr) => tr.ende - tr.start).filter((ms) => ms >= 15 * 60000 && ms <= 3 * 3600000);
+  return d.length ? Math.max(30, Math.round(d.reduce((a, b) => a + b, 0) / d.length / 60000 / 5) * 5) : 60;
+}
+function kalenderText() {
+  const W = kalenderWahl(), [hh, mm] = W.zeit.split(":").map(Number), dauer = kalenderDauer(), zwei = (n) => String(n).padStart(2, "0");
+  const fmt = (d) => d.getFullYear() + zwei(d.getMonth() + 1) + zwei(d.getDate()) + "T" + zwei(d.getHours()) + zwei(d.getMinutes()) + "00";
+  const stempel = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, ""), P = aktiverPlan();
+  const zeilen = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Kraftbuch//DE", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+  for (const t of W.tage.slice().sort()) {
+    const d = new Date(jetzt()); d.setHours(hh, mm, 0, 0); const heute = (d.getDay() + 6) % 7; d.setDate(d.getDate() + ((t - heute + 7) % 7)); if (d.getTime() < jetzt()) d.setDate(d.getDate() + 7);
+    const ende = new Date(d.getTime() + dauer * 60000);
+    zeilen.push("BEGIN:VEVENT", "UID:kraftbuch-" + t + "-" + W.zeit.replace(":", "") + "@kraftbuch", "DTSTAMP:" + stempel, "DTSTART:" + fmt(d), "DTEND:" + fmt(ende),
+      "RRULE:FREQ=WEEKLY", "SUMMARY:Training" + (P && P.name ? " (" + String(P.name).replace(/[,;\\]/g, " ") + ")" : ""), "DESCRIPTION:Geplant im Kraftbuch",
+      "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Gleich Training", "TRIGGER:-PT30M", "END:VALARM", "END:VEVENT");
+  }
+  zeilen.push("END:VCALENDAR"); return zeilen.join("\r\n");
+}
+function kalenderSpeichern() {
+  if (!kalenderWahl().tage.length) { S.hinweis = "Wähl mindestens einen Tag."; return render(); }
+  const blob = new Blob([kalenderText()], { type: "text/calendar;charset=utf-8" }), a = h("a", { href: URL.createObjectURL(blob), download: "Kraftbuch-Trainingszeiten.ics" });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  S.hinweis = "Kalenderdatei gespeichert. Öffne sie, um die Termine hinzuzufügen."; render();
+}
+function kalenderTeil() {
+  const W = kalenderWahl();
+  return h("section", { class: "karte stapel", "data-k": "kalender-export" }, h("h2", null, "Trainingszeiten im Kalender"),
+    h("p", { class: "klein leise" }, "Wöchentliche Termine mit Erinnerung 30 Minuten vorher, direkt im Kalender deines Handys. So erinnert dich das Handy, auch wenn das Kraftbuch zu ist."),
+    h("div", { class: "kal-tage", role: "group", "aria-label": "Trainingstage" }, tagKurz().map((t, i) => h("button", { type: "button", class: "kal-tag", "data-k": "kal-tag-" + i, "aria-pressed": W.tage.includes(i) ? "true" : "false",
+      onclick: () => kalenderSetzen({ tage: W.tage.includes(i) ? W.tage.filter((x) => x !== i) : [...W.tage, i] }) }, t))),
+    h("div", { class: "zeile" }, h("label", { class: "zeile dehn kal-zeit" }, h("span", { class: "klein leise" }, "Uhrzeit"),
+      h("input", { type: "time", class: "suche", "data-k": "kal-zeit", value: W.zeit, onchange: (e) => { if (/^\d\d:\d\d$/.test(e.target.value)) kalenderSetzen({ zeit: e.target.value }); } })),
+      knopf("In den Kalender", kalenderSpeichern, "kal-speichern", "klein haupt")),
+    h("p", { class: "mini leise" }, "Dauer der Termine: " + kalenderDauer() + " Minuten (Schnitt deiner letzten Trainings). Ändern sich die Zeiten, die alten Termine im Kalender löschen."));
+}

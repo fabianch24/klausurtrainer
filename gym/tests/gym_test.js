@@ -795,6 +795,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const [csv] = await Promise.all([p.waitForEvent('download'), p.click(k('export-csv'))]);
     const csvText = fs.readFileSync(await csv.path(), 'utf8');
     ok(/^\ufeffDatum;Uhrzeit;Training/.test(csvText) && /;Bankdrücken;1;Normaler Satz;70;8;;;88,7\r?$/m.test(csvText) && /\.csv$/.test(csv.suggestedFilename()), breite + ' px: Export als Tabelle (CSV mit Semikolon und Dezimalkomma) ' + csvText.split('\n')[1]);
+    // ab 3.55: Trainingszeiten als .ics
+    await p.click(k('kal-tag-2')); await p.click(k('kal-tag-1')); await p.fill(k('kal-zeit'), '07:30'); await p.dispatchEvent(k('kal-zeit'), 'change');
+    const [ics] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);
+    const icsText = fs.readFileSync(await ics.path(), 'utf8');
+    ok((icsText.match(/BEGIN:VEVENT/g) || []).length === 3 && /DTSTART:\d{8}T073000/.test(icsText) && /RRULE:FREQ=WEEKLY/.test(icsText) && /TRIGGER:-PT30M/.test(icsText) && JSON.stringify(await p.evaluate(() => window.__kb.S.db.einst.kalender.tage)) === '[0,4,1]' && (await layout(p)).length === 0,
+      breite + ' px: Trainingszeiten als Kalenderdatei (Mo, Di, Fr um 7:30) ' + JSON.stringify(await layout(p)));
     const rang = await p.evaluate(() => { const S = window.__kb.S; S.nutzer = { uid: 'ich1' }; S.freunde = { liste: [{ uid: 'f1', name: 'Lea', woche: 2, saetze: 30, t: Date.now() }, { uid: 'f2', name: 'Tom', woche: 5, saetze: 80, t: Date.now() - 20 * 864e5 }], t: Date.now() };
       const el = window.__kb.wochenRangliste(); document.body.append(el); const r = [...el.querySelectorAll('.rang-zeile')].map((z) => z.textContent); el.remove(); S.nutzer = null; S.freunde = null; return r; });
     ok(/^1.*Lea.*30/.test(rang[0]) && rang.some((z) => /Tom.*0/.test(z)) && rang.length === 3, breite + ' px: Wochen-Rangliste (alter Stand zählt 0) ' + JSON.stringify(rang));
