@@ -373,3 +373,18 @@ function wochenVergleich() {
   return h("section", { class: "karte stapel", "data-k": "wochenvergleich" }, h("h2", null, "Woche im Vergleich"), h("p", { class: "klein leise" }, "Diese Woche bis jetzt gegen die letzte Woche bis " + tag + " zur gleichen Uhrzeit."),
     zeile("n", "Trainings", a.n, b.n, String), zeile("saetze", "Arbeitssätze", a.saetze, b.saetze, String), zeile("vol", "Bewegtes Gewicht", a.vol, b.vol, t), zeile("rek", "Rekorde", a.rek, b.rek, String));
 }
+
+// Wochen-Rangliste unter Freunden (ab 3.49, wie die Bestenliste in Strava-Clubs): aus dem Wochenstand, den jede Person ohnehin teilt
+// (gym/<uid>: woche, saetze, t). Stände von vor diesem Montag zählen als 0. Nur mit mindestens einem Freund, im Reiter Freunde über dem Feed.
+function wochenRangliste() {
+  const freunde = ((S.freunde || {}).liste || []).filter((f) => !f.leer && !f.gesperrt); if (!freunde.length || !S.nutzer) return null;
+  const ab = new Date(montag(jetzt())); ab.setHours(0, 0, 0, 0); const ich = gymStand();
+  const alle = [{ uid: S.nutzer.uid, name: meinName(), woche: ich.woche, saetze: ich.saetze, ich: true }, ...freunde.map((f) => ({ uid: f.uid, name: f.name || "Freund", woche: (f.t || 0) >= ab.getTime() ? f.woche || 0 : 0, saetze: (f.t || 0) >= ab.getTime() ? f.saetze || 0 : 0 }))]
+    .sort((a, b) => b.saetze - a.saetze || b.woche - a.woche || String(a.name).localeCompare(String(b.name)));
+  const max = Math.max(1, ...alle.map((x) => x.saetze));
+  return h("section", { class: "karte stapel rangliste", "data-k": "rangliste" }, h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Diese Woche"), h("span", { class: "klein leise" }, "Arbeitssätze")),
+    alle.slice(0, 8).map((x, i) => h("div", { class: "rang-zeile" + (x.ich ? " ich" : ""), "data-k": "rang-" + (x.ich ? "ich" : i) },
+      h("span", { class: "rang-platz zahl" + (i < 3 && x.saetze ? " p" + (i + 1) : "") }, String(i + 1)), avatarVon(x.name, "", x.uid),
+      h("span", { class: "stapel eng dehn rang-mitte" }, h("span", { class: "fett", translate: "no" }, x.ich ? "Du" : x.name), h("span", { class: "rang-balken" }, h("i", { style: "width:" + Math.round((x.saetze / max) * 100) + "%" }))),
+      h("span", { class: "rang-wert zahl" }, String(x.saetze), h("small", null, x.woche === 1 ? "1 Training" : x.woche + " Trainings")))));
+}

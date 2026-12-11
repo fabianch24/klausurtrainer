@@ -765,6 +765,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const [csv] = await Promise.all([p.waitForEvent('download'), p.click(k('export-csv'))]);
     const csvText = fs.readFileSync(await csv.path(), 'utf8');
     ok(/^\ufeffDatum;Uhrzeit;Training/.test(csvText) && /;Bankdrücken;1;Normaler Satz;70;8;;;88,7\r?$/m.test(csvText) && /\.csv$/.test(csv.suggestedFilename()), breite + ' px: Export als Tabelle (CSV mit Semikolon und Dezimalkomma) ' + csvText.split('\n')[1]);
+    const rang = await p.evaluate(() => { const S = window.__kb.S; S.nutzer = { uid: 'ich1' }; S.freunde = { liste: [{ uid: 'f1', name: 'Lea', woche: 2, saetze: 30, t: Date.now() }, { uid: 'f2', name: 'Tom', woche: 5, saetze: 80, t: Date.now() - 20 * 864e5 }], t: Date.now() };
+      const el = window.__kb.wochenRangliste(); document.body.append(el); const r = [...el.querySelectorAll('.rang-zeile')].map((z) => z.textContent); el.remove(); S.nutzer = null; S.freunde = null; return r; });
+    ok(/^1.*Lea.*30/.test(rang[0]) && rang.some((z) => /Tom.*0/.test(z)) && rang.length === 3, breite + ' px: Wochen-Rangliste (alter Stand zählt 0) ' + JSON.stringify(rang));
     ok(!fehler.length, breite + ' px Nachtschicht: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

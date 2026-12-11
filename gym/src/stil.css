@@ -1073,3 +1073,17 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .vergleich-diff { width: 72px; text-align: right; font-weight: 650; }
 .vergleich-diff.plus { color: var(--g-gruen, #1f9d55); }
 .vergleich-diff.minus { color: #c2410c; }
+/* ab 3.49: Wochen-Rangliste */
+.rang-zeile { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+.rang-zeile.ich .fett { color: var(--blau); }
+.rang-platz { width: 22px; height: 22px; flex: none; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 650; color: var(--leise); background: var(--blatt-2); }
+.rang-platz.p1 { background: linear-gradient(135deg, #fde68a, #f59e0b); color: #5b3a00; }
+.rang-platz.p2 { background: linear-gradient(135deg, #e5e7eb, #9ca3af); color: #1f2937; }
+.rang-platz.p3 { background: linear-gradient(135deg, #fed7aa, #c2410c); color: #fff; }
+.rang-zeile .avatar { width: 32px; height: 32px; flex: none; font-size: 14px; }
+.rang-mitte { min-width: 0; }
+.rang-balken { display: block; height: 6px; border-radius: 3px; background: var(--blatt-2); overflow: hidden; }
+.rang-balken i { display: block; height: 100%; border-radius: 3px; background: var(--blau); }
+.rang-zeile:not(.ich) .rang-balken i { background: color-mix(in srgb, var(--blau) 45%, var(--blatt-2)); }
+.rang-wert { display: flex; flex-direction: column; align-items: flex-end; font-weight: 650; font-size: 17px; min-width: 64px; }
+.rang-wert small { font-size: 11px; color: var(--leise); font-weight: 500; }

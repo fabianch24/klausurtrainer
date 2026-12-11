@@ -279,7 +279,7 @@ function viewFeed() {
   const wahl = h("div", { class: "chips feed-filter", role: "group", "aria-label": "Im Feed zeigen", "data-k": "feed-filter" },
     [["alle", "Alles"], ["training", "Training"], ["essen", "Essen"]].map(([id, name]) => h("button", { type: "button", "data-k": "feed-filter-" + id, "aria-pressed": filter === id ? "true" : "false",
       onclick: () => { if (filter === id) return; S.db.einst.feedFilter = id; sichern(); render(); } }, name)));
-  return [kopf, S.feed && (F0.posts || []).length ? wahl : null,
+  return [kopf, wochenRangliste(), /* ab 3.49 */ S.feed && (F0.posts || []).length ? wahl : null,
     S.feedRegeln === false ? h("p", { class: "karte klein", "data-k": "feed-regeln" }, "Der Feed wird gerade eingerichtet. Sobald er freigeschaltet ist, erscheinen hier die Workouts.") : null,
     F.fehler ? h("p", { class: "klein fehler", "data-k": "feed-fehler" }, "Der Feed lädt gerade nicht. Bist du online? Er versucht es gleich noch einmal.") : null,
     !S.feed ? h("div", { class: "feed-liste" }, [1, 2].map(() => h("div", { class: "post platzhalter", "aria-hidden": "true" }, h("div", { class: "post-kopf" }, h("span", { class: "avatar" }), h("i")), h("div", { class: "platz-bild" })))) : !F.posts.length && S.feedRegeln !== false && !F.fehler ? leer(trainingsNeu()[0] ? "Noch keine Posts. Tippe oben auf Plus und poste dein letztes Training." : "Noch keine Posts von dir oder deinen Freunden.") : null,
