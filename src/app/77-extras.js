@@ -2,7 +2,7 @@
    - Neu-Karte: zeigt einmal je Neuerungsstand, was dazugekommen ist, mit Knöpfen zum Ausprobieren (localStorage „kt-neu“).
    - Alles Fällige: eine Wiederholung über alle Prüfungen (verschachteltes Üben, „interleaving“), wenn mehr als eine Prüfung Fälliges hat.
    - Wochenrückblick unter Erfolge: diese Woche gegen letzte Woche (XP, Lerntage, Lektionen, Karten, richtige Aufgaben, Trefferquote). */
-const NEU_STAND = "6.00";
+const NEU_STAND = "6.08";
 function neuKarte() {
   if (ls.get("kt-neu", null) === NEU_STAND) return null;
   const p = aktivePruefung(), weg = () => { ls.set("kt-neu", NEU_STAND); render(); };
@@ -12,12 +12,12 @@ function neuKarte() {
   return h("section", { class: "blatt stapel neu-karte", "data-k": "neu-karte" },
     h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label neu-label" }, ic("stern"), "Neu in der App"),
       h("button", { class: "neu-zu", "data-k": "neu-weg", onclick: weg, "aria-label": "Ausblenden" }, ic("x"))),
-    punkt("ziel", "Klausurplan mit Vorschau und Kalender", "Pensum pro Tag, Wiederholungen der nächsten 7 Tage und alle Lerntermine als Datei für den iPhone-Kalender.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
-    punkt("liste", "Wissenslandkarte", "Auf jeder Prüfungsseite: wie sicher du jede Vorlesung kannst, rot bis grün.", p ? los("neu-wissen", () => geh("pruefung", { pid: p.id })) : null),
-    punkt("stern", "Frage des Tages", "Jeden Tag eine Aussage zum Antippen, hier auf der Startseite. Richtig gibt 5 XP.", null),
-    punkt("uhr", "Fokus-Runde", "25 Minuten am Stück lernen, dann 5 Minuten Pause. Die Uhr läuft auf jeder Seite mit.", los("neu-fokus", () => fokusStart())),
-    punkt("wdh", "Karten andersherum", "Bei Wiederholungen kommt manchmal zuerst die Erklärung. Abschaltbar im Profil.", null),
-    punkt("kalender", "Beste Lernzeit und Wochenrückblick", "Unter Erfolge: wann du am besten triffst und wie die Woche lief.", los("neu-erfolge", () => geh("erfolge"))));
+    punkt("pokal", "Wissensleiter", "Neues Spiel: 10 Stufen, ein 50:50-Joker. Wie weit kommst du?", p ? los("neu-leiter", () => geh("leiter", { pid: p.id })) : null),
+    punkt("check", "Kann ich schon?", "Im Lernpfad unter jeder Vorlesung: 6 Aufgaben, und bekannter Stoff ist abgehakt.", p ? los("neu-einstufung", () => geh("pruefung", { pid: p.id })) : null),
+    punkt("heft", "Probeklausur auf Papier", "Beim Test: als Bogen zum Ausdrucken, mit Lösungsschlüssel.", p ? los("neu-druck", () => geh("test", { pid: p.id })) : null),
+    punkt("ziel", "Klausurplan, Wissenslandkarte, Vorschau", "Pensum, Wiederholungen der nächsten Tage und Lerntermine für den iPhone-Kalender.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
+    punkt("kopfhoerer", "Anhören", "Fällige Wiederholungen und das Fehlerheft als Frage und Antwort vorlesen lassen.", null),
+    punkt("stern", "Frage des Tages und Fokus-Runde", "Auf der Startseite: jeden Tag eine Aussage, dazu 25 Minuten Fokus mit Uhr.", los("neu-fokus", () => fokusStart())));
 }
 
 /* Alles Fällige über alle Prüfungen */

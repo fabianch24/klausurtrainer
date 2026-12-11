@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.09 Neu-Karte auf Stand 6.08 (11.12.2026):** „Neu in der App“ zeigt jetzt Wissensleiter, „Kann ich schon?“, Probeklausur auf Papier, Klausurplan/Wissenslandkarte/Vorschau, Anhören sowie Frage des Tages und Fokus-Runde.
+
 - **6.08 Probeklausur zum Ausdrucken (11.12.2026):** Auf der Teststartseite „Als Bogen zum Ausdrucken“: Testbogen mit den Aufgaben eines Tests bzw. der Probeklausur, Ankreuzkästchen, Name/Datum, Zeitangabe und auf eigener Druckseite der Lösungsschlüssel mit Fundstelle (`druckStart`, `viewDruck` in `81-leiter.js`, Ansicht „druck“). „Neue Aufgaben“ zieht neu, sonst bleibt die Auswahl. Druck-CSS blendet Knöpfe und Fuß aus. Test in `abstand_test.js`.
 
 - **6.07 Wissensleiter (11.12.2026):** Viertes Spiel auf der Prüfungsseite (zweite Aktionsreihe jetzt mit vier Kacheln, am Handy untereinander): 10 Stufen mit je einer Ankreuzaufgabe mit genau einer richtigen Antwort, die erste falsche beendet den Aufstieg, ein 50:50-Joker. Unter Stufe 5 zählt der Versuch 0, XP gibt es je Stufe. Bestwert in `kt-leiter` und `profil.rek["leiter-<pid>"]`, Stempel „Gipfelstürmer“. Lernstand unverändert (`81-leiter.js`, Ansicht „leiter“). Test: `tests/leiter_test.js`.
