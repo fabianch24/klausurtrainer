@@ -772,7 +772,9 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok((await layout(p)).length === 0, breite + ' px: Programme in der Bibliothek passen ' + JSON.stringify(await layout(p)));
     await p.click(k('prog-gzclp'));
     { const fs = await p.evaluate(() => [...document.querySelectorAll('.kachel.vorlage, .kachel.held[data-k="naechstes"]')].filter((e) => !e.closest('[data-k="mobility"]')).map((e) => (e.className.match(/farbe-(\d)/) || [])[1]));
-      ok(fs.length >= 2 && new Set(fs).size === Math.min(fs.length, 6), breite + ' px: Vorlagen haben verschiedene Farben (ab 3.98) ' + fs.join()); }
+      const leisten = await p.evaluate(() => [...document.querySelectorAll('.kachel.vorlage, .kachel.held')].filter((e) => !e.closest('[data-k="mobility"]')).map((e) => getComputedStyle(e, '::after').backgroundColor));
+      const akzent = await p.evaluate(() => getComputedStyle(document.querySelector('[data-k^="vorlage-bearbeiten-"]')).color);
+      ok(fs.length >= 2 && leisten.every((c) => c === akzent), breite + ' px: alle Vorlagen im Akzentton wie „Bearbeiten“ (ab 3.99) ' + JSON.stringify([...new Set(leisten)]) + ' ' + akzent); }
     const gz = await p.evaluate(() => Object.values(window.__kb.S.db.vorlagen).filter((v) => /^GZCLP/.test(v.name)));
     ok(gz.length === 4 && gz.find((v) => v.name === 'GZCLP A1').uebungen.map((x) => x.saetze + 'x' + x.ziel).join() === '5x3,3x10,3x15', breite + ' px: GZCLP legt 4 Vorlagen mit T1 5×3, T2 3×10, T3 3×15 an');
     const gzPlan = await p.evaluate(() => { const P = window.__kb.S.db.plan; return P && !P.weg ? { name: P.name, n: P.tage.length, vorher: P.t } : null; });

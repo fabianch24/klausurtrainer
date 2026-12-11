@@ -1237,3 +1237,8 @@ label.knopf { text-align: center; justify-content: center; }
 /* ab 3.98 Erfolge mit mehr Luft unter der Überschrift */
 .erfolge-teil { gap: 14px; }
 .erfolge-teil > .text-knopf { align-self: flex-start; }
+/* ab 3.99 (Fabian: „die Farben sind unterschiedlich bei Training“ und „bei der Farbe Blau sind die Farben immer noch unterschiedlich“):
+   alle Vorlagen tragen genau den Akzentton der App (Leiste, Bearbeiten, Uhr, Starten, Navigation), in jeder Farbe und hell wie dunkel, ohne Verlauf */
+.kachel, .kachel[class*="farbe-"] { --f: var(--blau); }
+.kachel::after { background-image: none; }
+.leicht-karte { border-left-color: var(--blau); } /* ab 3.99 gleicher Akzentton */
