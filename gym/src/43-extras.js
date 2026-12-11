@@ -601,9 +601,9 @@ function kalenderTeil() {
     h("p", { class: "klein leise" }, "Wöchentliche Termine mit Erinnerung 30 Minuten vorher, direkt im Kalender deines Handys. So erinnert dich das Handy, auch wenn das Kraftbuch zu ist."),
     h("div", { class: "kal-tage", role: "group", "aria-label": "Trainingstage" }, tagKurz().map((t, i) => h("button", { type: "button", class: "kal-tag", "data-k": "kal-tag-" + i, "aria-pressed": W.tage.includes(i) ? "true" : "false",
       onclick: () => kalenderSetzen({ tage: W.tage.includes(i) ? W.tage.filter((x) => x !== i) : [...W.tage, i] }) }, t))),
-    h("div", { class: "zeile" }, h("label", { class: "zeile dehn kal-zeit" }, h("span", { class: "klein leise" }, "Uhrzeit"),
+    h("div", { class: "stapel eng" } /* ab 3.79: Knopf unter der Uhrzeit, sonst überlappt die 12-Stunden-Anzeige */, h("label", { class: "zeile kal-zeit" }, h("span", { class: "klein leise" }, "Uhrzeit"),
       h("input", { type: "time", class: "suche", "data-k": "kal-zeit", value: W.zeit, onchange: (e) => { if (/^\d\d:\d\d$/.test(e.target.value)) kalenderSetzen({ zeit: e.target.value }); } })),
-      knopf("In den Kalender", kalenderSpeichern, "kal-speichern", "klein haupt")),
+      knopf("In den Kalender", kalenderSpeichern, "kal-speichern", "haupt breit")),
     h("p", { class: "mini leise" }, "Dauer der Termine: " + kalenderDauer() + " Minuten (Schnitt deiner letzten Trainings)." + (aktiverPlan() ? " Wählst du so viele Tage wie dein Plan hat (" + aktiverPlan().tage.length + "), heißt jeder Termin wie sein Plantag." : "") + " Ändern sich die Zeiten, die alten Termine im Kalender löschen."));
 }
 
@@ -824,7 +824,7 @@ function balanceDaten() {
   for (const tr of trainingsNeu()) { if (tr.start < ab) break; if (tr.mobility) continue;
     for (const x of tr.uebungen) { const z = x.saetze.filter(zaehlt).length; if (!z) continue; for (const k of muskelnVon(x.u).haupt) n[k] = (n[k] || 0) + z; } }
   const s = (ks) => ks.reduce((a, k) => a + (n[k] || 0), 0);
-  return [{ k: "oben", links: ["Drücken", s(["brust", "sv"])], rechts: ["Ziehen", s(["lat", "oben", "sh"])] }, { k: "beine", links: ["Knie (Quadrizeps)", s(["quad"])], rechts: ["Hüfte (Rückseite, Gesäß)", s(["ham", "po"])] }];
+  return [{ k: "oben", links: ["Drücken", s(["brust", "sv"])], rechts: ["Ziehen", s(["lat", "oben", "sh"])] }, { k: "beine", links: ["Knie", s(["quad"])], rechts: ["Hüfte", s(["ham", "po"])] }];
 }
 function balanceTeil() {
   if (karteAus("balance")) return null; const d = balanceDaten(); if (d.every((z) => z.links[1] + z.rechts[1] < 6)) return null;
@@ -832,7 +832,7 @@ function balanceTeil() {
     const urteil = a + b < 6 ? "Zu wenig Sätze für eine Aussage." : z.k === "oben" ? (b >= a * 0.9 ? "Ausgewogen." : "Mehr Drücken als Ziehen. Ein, zwei Zugübungen mehr tun den Schultern gut.") : (b >= a * 0.6 ? "Ausgewogen." : "Die Beinrückseite kommt zu kurz. Zum Beispiel Rumänisches Kreuzheben oder Beinbeuger dazu.");
     return h("div", { class: "stapel eng balance-zeile", "data-k": "balance-" + z.k }, h("div", { class: "zeile klein" }, h("span", { class: "dehn" }, z.links[0] + " " + a), h("span", null, b + " " + z.rechts[0])),
       h("div", { class: "balance-balken", role: "img", "aria-label": z.links[0] + " " + a + " Sätze, " + z.rechts[0] + " " + b + " Sätze" }, h("i", { style: "width:" + anteil + "%" })), h("span", { class: "klein leise" }, urteil)); };
-  return h("section", { class: "karte stapel", "data-k": "balance" }, h("h2", null, "Balance"), h("p", { class: "klein leise" }, "Arbeitssätze der letzten 4 Wochen, nur Hauptmuskeln."), d.filter((z) => z.links[1] + z.rechts[1] >= 6).map(zeile));
+  return h("section", { class: "karte stapel", "data-k": "balance" }, h("h2", null, "Balance"), h("p", { class: "klein leise" }, "Arbeitssätze der letzten 4 Wochen, nur Hauptmuskeln. Knie heißt Quadrizeps, Hüfte heißt Beinrückseite und Gesäß."), d.filter((z) => z.links[1] + z.rechts[1] >= 6).map(zeile));
 }
 
 // Training als Text (ab 3.73, Vorbild: Hevy schickt Trainings an ChatGPT und Claude). „Als Text kopieren“ in der Trainingsansicht und in den

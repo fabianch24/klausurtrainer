@@ -121,6 +121,7 @@ a { color: var(--blau); }
 .abstand { margin-top: 8px; }
 .leise { color: var(--leise); }
 .klein { font-size: 14px; }
+.mini { font-size: 12.5px; line-height: 1.4; } /* ab 3.79: war nirgends festgelegt und stand in normaler Größe */
 .fett { font-weight: 650; }
 .gold { color: var(--gold); font-weight: 650; }
 .fehler { color: var(--rot); }
@@ -1133,7 +1134,7 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .kal-tag { border: 1px solid var(--linie-2); background: none; color: inherit; font: inherit; font-weight: 600; border-radius: 10px; padding: 8px 0; cursor: pointer; }
 .kal-tag[aria-pressed="true"] { background: var(--blau); border-color: var(--blau); color: #fff; }
 .kal-zeit { gap: 10px; align-items: center; }
-.kal-zeit input { max-width: 130px; }
+.kal-zeit input { max-width: 180px; min-width: 8.5em; } /* ab 3.79: 12-Stunden-Anzeige passte nicht */
 
 /* Sprungleiste im Fortschritt (ab 3.57) */
 .sprung-leiste { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -1202,3 +1203,6 @@ button.mv-name.an { color: var(--blau); font-weight: 650; }
 /* ab 3.77 Zuletzt benutzt in der Übungswahl */
 .wahl-titel { margin: 10px 4px 2px; text-transform: uppercase; letter-spacing: .04em; font-size: .72rem; }
 .wahl-titel:first-child { margin-top: 2px; }
+
+/* ab 3.79: Datei-Knöpfe (label) mittig wie die anderen Knöpfe */
+label.knopf { text-align: center; justify-content: center; }
