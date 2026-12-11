@@ -341,3 +341,24 @@ function vorschauZeile(p) {
       h("span", { class: "mini vs-zahl" }, x || ""), h("span", { class: "vs-balken" }, h("i", { style: "height:" + (x ? Math.max(8, Math.round((100 * x) / max)) : 0) + "%" })),
       h("span", { class: "mini leise" }, i === 0 ? "heute" : wt[(heute + i) % 7])))));
 }
+
+/* Klausurtag (ab 6.03): am Vortag und am Tag selbst steht ganz oben, was ansteht — Termin, Format, die schwächsten Stellen zum
+   letzten Durchsehen und ein aufmunternder Satz. Danach (bis 2 Tage nach dem Termin) ein Glückwunsch zum Durchhalten. */
+function klausurTagKarte() {
+  const heute = tagNr(jetzt());
+  const ps = (S.index.pruefungen || []).filter((p) => !p.ohneKlausur && p.datum).map((p) => ({ p, n: tagNr(keyZuMs(p.datum)) - heute })).filter((x) => x.n >= -1 && x.n <= 1).sort((a, b) => a.n - b.n);
+  const x = ps.find((y) => y.n >= 0) || ps[0]; if (!x) return null;
+  const { p, n } = x;
+  if (n < 0) return h("section", { class: "blatt stapel ktag vorbei " + fachKlasse(p), "data-k": "klausurtag" },
+    h("span", { class: "label" }, p.kurz + " · geschrieben"), h("strong", null, "Geschafft! Die Klausur liegt hinter dir."), h("span", { class: "klein leise" }, "Gönn dir eine Pause. Alles, was du gelernt hast, bleibt im Lernstand."));
+  const b = baustellen(p).reduce((a, y) => a + y.n, 0);
+  return h("section", { class: "blatt stapel ktag " + fachKlasse(p), "data-k": "klausurtag" },
+    h("span", { class: "label" }, n === 0 ? "Heute ist Klausur" : "Morgen ist Klausur"),
+    h("h2", null, p.titel),
+    p.termin ? h("p", { class: "klein", style: "margin:0" }, ic("kalender"), " ", p.termin) : null,
+    p.format ? h("p", { class: "klein leise", style: "margin:0" }, p.format) : null,
+    h("p", { class: "klein", style: "margin:0" }, n === 0 ? "Du hast dich vorbereitet. Ruhig atmen, Aufgaben einmal ganz lesen, mit dem Leichten anfangen. Viel Erfolg!" : "Heute nur noch locker wiederholen und früh schlafen. Ausgeruht bringt mehr als eine Nachtschicht."),
+    h("div", { class: "aktionen-zeile" },
+      knopf([ic("buch"), "Lernzettel"], () => geh("lernzettel", { pid: p.id }), "ktag-lernzettel", "klein"),
+      b ? knopf([ic("liste"), "Fehlerheft · " + b], () => geh("fehlerheft", { pid: p.id }), "ktag-fehlerheft", "klein zweit") : null));
+}

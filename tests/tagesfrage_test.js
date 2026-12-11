@@ -32,6 +32,16 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(!(await p.$(k('tf-wahr'))), w + ': nach dem Neuladen bleibt sie beantwortet');
     await p.evaluate(() => { window.__zeit = 86400000; window.__kt.render(); });
     ok(!!(await p.$(k('tf-wahr'))), w + ': am nächsten Tag eine neue Frage');
+    // 6.03: Klausurtag (Zeit bis zum Vortag der ersten Klausur vorspulen)
+    const bis = await p.evaluate(() => { const pr = window.__kt.S.index.pruefungen.filter((x) => !x.ohneKlausur).sort((a, b) => a.datum.localeCompare(b.datum))[0]; return Math.round((new Date(pr.datum + 'T12:00:00') - Date.now()) / 86400000); });
+    await p.evaluate((t) => { window.__zeit = (t - 1) * 86400000; window.__kt.geh('start'); }, bis);
+    await p.waitForSelector(k('klausurtag'));
+    ok(/Morgen ist Klausur/.test(await p.textContent(k('klausurtag'))) && !!(await p.$(k('ktag-lernzettel'))), w + ': am Vortag oben „Morgen ist Klausur“ mit Lernzettel');
+    await layout(p, w + ': Startseite am Vortag der Klausur');
+    await p.evaluate((t) => { window.__zeit = t * 86400000; window.__kt.render(); }, bis);
+    ok(/Heute ist Klausur/.test(await p.textContent(k('klausurtag'))), w + ': am Klausurtag „Heute ist Klausur“');
+    await p.evaluate(() => { window.__zeit = 0; window.__kt.render(); });
+    ok(!(await p.$(k('klausurtag'))), w + ': sonst keine Klausurtag-Karte');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

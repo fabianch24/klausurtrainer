@@ -1224,3 +1224,8 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .einst-knopf { display: inline-block; margin-top: 2px; padding: 2px 0; }
 .einst-ergebnis { margin: 0; text-align: center; }
 .einst-ergebnis.ok { box-shadow: inset 0 0 0 2px var(--gruen); }
+
+/* 6.03: Klausurtag */
+.ktag { box-shadow: inset 0 0 0 2px var(--fach); background: color-mix(in srgb, var(--fach) 7%, var(--blatt)); }
+.ktag .ic { width: 15px; height: 15px; vertical-align: -2px; }
+.ktag.vorbei { box-shadow: inset 0 0 0 2px var(--gruen); background: color-mix(in srgb, var(--gruen) 7%, var(--blatt)); }
