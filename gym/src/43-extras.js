@@ -525,7 +525,7 @@ function eiweissFeld(D) {
     h("div", { class: "zeile umbruch eiweiss-zeile" }, feld, h("span", { class: "klein leise" }, "g"), plus(10), plus(20), plus(30)),
     h("p", { class: "mini leise" }, "Grob reicht: 100 g Hähnchen oder Quark etwa 25 g, 3 Eier etwa 20 g, ein Shake etwa 25 g."));
 }
-function eiweissKurz(liste) { const n = eiweissHeute(liste); return n ? " · " + n + " / " + eiweissZiel().g + " g Eiweiß" : ""; }
+function eiweissKurz(liste) { const n = eiweissHeute(liste), k = tagSumme(liste).kcal; return (n ? " · " + n + " / " + eiweissZiel().g + " g Eiweiß" : "") + (k ? " · " + k.toLocaleString("de-DE") + " kcal" : ""); } /* ab 3.105 mit Kalorien */
 function eiweissKarte(alle) {
   const heute = new Date(jetzt()); heute.setHours(0, 0, 0, 0);
   const n = eiweissHeute(alle.filter((e) => e.zeit >= heute.getTime())), ziel = eiweissZiel();
@@ -535,7 +535,8 @@ function eiweissKarte(alle) {
     h("div", { class: "ring-box", role: "img", "aria-label": n + " von " + ziel.g + " g Eiweiß heute" }, zielRing(n, ziel.g), h("span", { class: "ring-zahl zahl" }, h("b", { class: "eiweiss-zahl" }, String(n)), "g")),
     h("div", { class: "stapel eng dehn" }, h("strong", null, "Eiweiß heute: " + n + " von " + ziel.g + " g"),
       h("span", { class: "klein leise", "data-k": "eiweiss-info" }, n >= ziel.g ? "Ziel erreicht. Mehr bringt für die Muskeln kaum noch etwas." : "Noch " + (ziel.g - n) + " g. " + (ziel.geschaetzt ? "Ziel für 75 kg, trag im Fortschritt dein Gewicht ein." : "Ziel: 1,6 g pro kg Körpergewicht.")),
-      schnitt ? h("span", { class: "mini leise" }, "Schnitt der letzten Tage mit Einträgen: " + schnitt + " g") : null));
+      schnitt ? h("span", { class: "mini leise" }, "Schnitt der letzten Tage mit Einträgen: " + schnitt + " g") : null,
+      (() => { const k = tagSumme(alle.filter((e) => e.zeit >= heute.getTime())); return k.kcal ? h("span", { class: "mini leise", "data-k": "kcal-heute" }, "Kalorien heute: " + k.kcal.toLocaleString("de-DE") + " kcal") : null; })())); /* ab 3.105 */
 }
 
 // Leichte Woche (Deload, ab 3.54, Ideenliste). Vorbild: RP Hypertrophy und Juggernaut planen Deloads ein, Strong und Hevy kennen sie nicht.

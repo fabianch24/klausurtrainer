@@ -613,6 +613,7 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const em = await p.evaluate(() => Object.values(window.__kb.S.db.essen).find((e) => e.makros && e.makros.kcal === 700).makros);
     ok(em.eiweiss === 48 && em.kohlenhydrate === 70 && em.fett === 14 && em.quelle === 'ki' && /Hähnchen/.test(await p.evaluate(() => Object.values(window.__kb.S.db.essen).find((e) => e.makros).notiz || '')), 'KI-Makros: geänderte Zahl wird gespeichert, als Schätzung markiert ' + JSON.stringify(em));
     await p.evaluate(() => window.__kb.zeige('essen')); await p.waitForSelector('[data-k^="essen-summe-"]');
+    ok(/Kalorien heute: 700 kcal/.test(await p.textContent(k('eiweiss-karte'))), 'Kalorien heute in der Eiweiß-Karte (ab 3.105)');
     ok(/700 kcal · 48 g Eiweiß · 70 g Kohlenhydrate · 14 g Fett/.test(await p.textContent('[data-k^="essen-summe-"]')) && (await layout(p)).length === 0, 'Tagessumme im Essens-Tagebuch ' + JSON.stringify(await layout(p)));
     ok(!fehler.length, 'KI-Rückmeldung: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
