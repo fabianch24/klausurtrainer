@@ -808,6 +808,15 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const rang = await p.evaluate(() => { const S = window.__kb.S; S.nutzer = { uid: 'ich1' }; S.freunde = { liste: [{ uid: 'f1', name: 'Lea', woche: 2, saetze: 30, t: Date.now() }, { uid: 'f2', name: 'Tom', woche: 5, saetze: 80, t: Date.now() - 20 * 864e5 }], t: Date.now() };
       const el = window.__kb.wochenRangliste(); document.body.append(el); const r = [...el.querySelectorAll('.rang-zeile')].map((z) => z.textContent); el.remove(); S.nutzer = null; S.freunde = null; return r; });
     ok(/^1.*Lea.*30/.test(rang[0]) && rang.some((z) => /Tom.*0/.test(z)) && rang.length === 3, breite + ' px: Wochen-Rangliste (alter Stand zählt 0) ' + JSON.stringify(rang));
+    // ab 3.58: Satz per Sprache (Spracherkennung nachgebaut)
+    const verstanden = await p.evaluate(() => ['80 Kilo 8 Wiederholungen', '82,5 mal 6', '8 Wiederholungen mit 80 Kilo', 'zwölf Wiederholungen', 'zweiundzwanzig komma 5 Kilo zehn mal', 'Hallo'].map((t) => JSON.stringify(window.__kb.sprachVerstehen(t))));
+    ok(JSON.stringify(verstanden) === JSON.stringify(['{"kg":80,"wdh":8}', '{"kg":82.5,"wdh":6}', '{"kg":80,"wdh":8}', '{"kg":null,"wdh":12}', '{"kg":22.5,"wdh":10}', 'null']), breite + ' px: Sprache verstehen ' + JSON.stringify(verstanden));
+    await p.evaluate(() => { const K = window.__kb; K.S.aktiv = null; K.S.dialog = null; const M = function () {}; M.prototype.start = function () { setTimeout(() => this.onresult({ results: [[{ transcript: '77,5 Kilo 9 Wiederholungen' }]] }), 30); }; window.__sprAlt = [window.SpeechRecognition, window.webkitSpeechRecognition]; window.SpeechRecognition = window.webkitSpeechRecognition = M; K.zeige('training'); });
+    await p.click(k('vorlage-start-start-push')); await p.waitForSelector(k('sprach-knopf'));
+    ok((await layout(p)).length === 0, breite + ' px: Knopf „Satz sagen“ passt ' + JSON.stringify(await layout(p)));
+    await p.click(k('sprach-knopf')); await p.waitForFunction(() => window.__kb.S.aktiv.uebungen[0].saetze[0].ok);
+    ok(await p.evaluate(() => { const s = window.__kb.S.aktiv.uebungen[0].saetze[0]; return s.kg === 77.5 && s.wdh === 9; }), breite + ' px: Satz per Sprache eingetragen und abgehakt');
+    await p.evaluate(() => { const K = window.__kb; K.S.aktiv = null; K.S.timer = null; K.S.rirFrage = null; [window.SpeechRecognition, window.webkitSpeechRecognition] = window.__sprAlt; K.zeige('training'); });
     ok(!fehler.length, breite + ' px Nachtschicht: keine Fehler' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

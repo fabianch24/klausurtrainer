@@ -1140,3 +1140,9 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .sprung-leiste::-webkit-scrollbar { display: none; }
 .sprung-chip { flex: none; border: 1px solid var(--linie-2); background: var(--blatt); color: inherit; font: inherit; font-size: 14px; font-weight: 600; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
 [data-k="wochenvergleich"], [data-k="fs-muskeln"], [data-k="fs-kraft"], [data-k="ziele"], [data-k="kraftniveau"], [data-k="fs-koerper"], [data-k="bilder"] { scroll-margin-top: 16px; }
+
+/* Spracheingabe (ab 3.58) */
+.kopf-knoepfe { gap: 14px; align-items: center; }
+.sprach-knopf.an { color: #dc2626; animation: sprach-puls 1.2s ease-in-out infinite; }
+@keyframes sprach-puls { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .sprach-knopf.an { animation: none; } }

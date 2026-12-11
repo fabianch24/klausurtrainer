@@ -600,3 +600,45 @@ function sprungLeiste() {
   return h("nav", { class: "sprung-leiste", "aria-label": "Springen zu" }, ziele.map(([k, t]) => h("button", { type: "button", class: "sprung-chip", "data-k": "sprung-" + k,
     onclick: () => { const el = document.querySelector('[data-k="' + k + '"]'); if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); else { S.hinweis = "Dafür gibt es noch keine Daten."; render(); } } }, t)));
 }
+
+// Sätze per Sprache (ab 3.58, Ideenliste; Vorbild: keine der großen Apps kann das im Browser). Knopf „Satz sagen“ im laufenden Training,
+// nur wenn der Browser Spracherkennung hat (Safari und Chrome: webkitSpeechRecognition). „80 Kilo 8 Wiederholungen“, „82,5 mal 6“,
+// „8 Wiederholungen mit 80 Kilo“ oder nur „12 Wiederholungen“ füllt den nächsten offenen Satz (erste Übung mit offenem Satz) und hakt ihn ab.
+function sprachZahlen(t) {
+  const W = { null: 0, eins: 1, ein: 1, eine: 1, zwei: 2, drei: 3, vier: 4, fünf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, zwölf: 12, dreizehn: 13, vierzehn: 14, fünfzehn: 15, sechzehn: 16, siebzehn: 17, achtzehn: 18, neunzehn: 19, zwanzig: 20, dreißig: 30, vierzig: 40, fünfzig: 50, sechzig: 60, siebzig: 70, achtzig: 80, neunzig: 90, hundert: 100 };
+  const E = ["", "ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"], Z = { zwanzig: 20, dreißig: 30, vierzig: 40, fünfzig: 50, sechzig: 60, siebzig: 70, achtzig: 80, neunzig: 90 };
+  t = t.toLowerCase().replace(/(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)/g, (m, a, b) => String(E.indexOf(a) + Z[b]));
+  return t.replace(/[a-zäöüß]+/g, (w) => (w in W ? String(W[w]) : w)).replace(/(\d+)\s*(komma|,|\.)\s*(\d)/g, "$1.$3").replace(/(\d+)\s*und\s*(\d+)/g, (m, a, b) => (+a < 10 && +b >= 20 ? String(+a + +b) : m));
+}
+function sprachVerstehen(text) {
+  const t = sprachZahlen(text), num = "(\\d+(?:\\.\\d)?)";
+  const kgM = t.match(new RegExp(num + "\\s*(kilo|kg|kilogramm)")), wdhM = t.match(new RegExp(num + "\\s*(wiederholung|wdh|mal\\b|x\\b|×|stück)"));
+  let kg = kgM ? +kgM[1] : null, wdh = wdhM ? +wdhM[1] : null;
+  const zahlen = (t.match(/\d+(?:\.\d)?/g) || []).map(Number);
+  if (kg == null && wdh == null && zahlen.length === 2) { kg = zahlen[0]; wdh = zahlen[1]; }
+  else if (kg == null && wdh != null && zahlen.length === 2 && /mal|x|×/.test(wdhM[2])) { kg = zahlen[0]; wdh = zahlen[1]; }
+  else if (kg != null && wdh == null && zahlen.length === 2) wdh = zahlen.find((z) => z !== kg) || null;
+  if (wdh != null && !(wdh >= 1 && wdh <= 100 && Number.isInteger(wdh))) wdh = null;
+  if (kg != null && !(kg >= 0 && kg <= 500)) kg = null;
+  return wdh == null ? null : { kg, wdh };
+}
+function sprachSatz(text) {
+  const A = S.aktiv; if (!A) return; const v = sprachVerstehen(text);
+  if (!v) { S.hinweis = "Nicht verstanden: „" + text + "“. Sag zum Beispiel „80 Kilo 8 Wiederholungen“."; return render(); }
+  for (let xi = 0; xi < A.uebungen.length; xi++) { const x = A.uebungen[xi], si = x.saetze.findIndex((s) => !s.ok); if (si < 0) continue;
+    const s = x.saetze[si]; s.wdh = v.wdh; if (v.kg != null) s.kg = v.kg;
+    S.hinweis = "Verstanden: " + (v.kg != null ? kgText(v.kg) + " kg × " : "") + v.wdh + " bei " + uebung(x.u).name + ", Satz " + (si + 1) + ".";
+    return satzAbhaken(xi, si); }
+  S.hinweis = "Alle Sätze sind abgehakt. Füge erst einen Satz hinzu."; render();
+}
+function sprachKnopf(A) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!A || !SR) return null;
+  return h("button", { type: "button", class: "text-knopf klein sprach-knopf" + (S.sprachAn ? " an" : ""), "data-k": "sprach-knopf", "aria-label": "Satz per Sprache eintragen", onclick: () => {
+    if (S.sprachAn) return; let r; try { r = new SR(); } catch (x) { S.hinweis = "Spracherkennung ist hier nicht verfügbar."; return render(); }
+    r.lang = "de-DE"; r.interimResults = false; r.maxAlternatives = 3; S.sprachAn = true; render();
+    r.onresult = (e) => { S.sprachAn = false; const alt = [...(e.results[0] || [])].map((a) => a.transcript); sprachSatz(alt.find((a) => sprachVerstehen(a)) || alt[0] || ""); };
+    r.onerror = (e) => { S.sprachAn = false; const f = e && e.error; S.hinweis = f === "not-allowed" ? "Erlaube das Mikrofon in den Einstellungen des Browsers." : f === "service-not-allowed" ? "Spracheingabe geht hier nicht. Auf dem iPhone klappt sie im Safari-Tab, nicht in der App vom Home-Bildschirm." : "Nichts gehört. Versuch es nochmal."; render(); };
+    r.onend = () => { if (S.sprachAn) { S.sprachAn = false; render(); } };
+    r.start(); } }, ic("mikro"), S.sprachAn ? "Hört zu …" : "Satz sagen");
+}
+function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A), sprache = sprachKnopf(A); return [sprache ? h("div", { class: "zeile umbruch kopf-knoepfe" }, notizK, sprache) : notizK, zettel]; }
