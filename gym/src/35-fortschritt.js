@@ -197,6 +197,7 @@ function viewFortschritt() {
       letzt ? h("p", { class: "leise", "data-k": "gewicht-trend" }, "Geglättet " + kgText(Math.round(letzt.trend * 10) / 10) + " kg" + (kg.length > 1 ? ", seit " + datumText(kg[0].datum) + " " + (diff >= 0 ? "+" : "") + kgText(diff) + " kg" : ""))
         : h("p", { class: "klein leise" }, "Trag dein Gewicht ab und zu morgens ein. Die geglättete Linie zeigt den Trend, auch wenn die Waage von Tag zu Tag schwankt."),
       kg.length >= 2 ? gewichtKurve(kg.slice(-60)) : null,
+      gewichtTempoTeil(kg), // ab 3.59
       h("div", { class: "zeile" }, eingabe, knopf("Eintragen", () => gewichtEintragen(eingabe.value), "gewicht-eintragen", "klein haupt"))),
     masseTeil(), // ab 3.38
     bilderTeil(), // ab 3.51

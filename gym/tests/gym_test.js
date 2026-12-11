@@ -783,6 +783,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.click(k('bild-weg-bild-alt')); ok(await p.evaluate(() => !window.__kb.S.db.koerper['bild-alt'].weg), breite + ' px: Foto erst nach zweitem Tippen gelöscht');
     await p.click(k('bild-weg-bild-alt')); await p.waitForSelector(k('bild-erstes foto'));
     ok(await p.evaluate(() => !!window.__kb.S.db.koerper['bild-alt'].weg), breite + ' px: Foto gelöscht');
+    // ab 3.59: Gewichtstempo und Zielgewicht
+    await p.evaluate(() => { const K = window.__kb, S = K.S, T = 864e5, n = Date.now(); for (let i = 1; i <= 8; i++) S.db.koerper['gt' + i] = { id: 'gt' + i, t: n, datum: n - i * 3.5 * T, kg: 80 + i * 0.25 }; K.render(); });
+    ok(/Tempo: −/.test(await p.textContent(k('gewicht-tempo'))), breite + ' px: Gewichtstempo ' + (await p.textContent(k('gewicht-tempo'))));
+    await p.click(k('gewicht-ziel-auf')); await p.fill(k('gewicht-ziel'), '76'); await p.click(k('gewicht-ziel-ok'));
+    ok(/Ziel 76 kg: bei diesem Tempo in etwa \d+ Wochen/.test(await p.textContent(k('gewicht-prognose'))) && await p.evaluate(() => window.__kb.S.db.einst.gewichtZiel) === 76 && (await layout(p)).length === 0, breite + ' px: Zielgewicht mit Prognose ' + (await p.textContent(k('gewicht-prognose'))));
+    await p.evaluate(() => { const K = window.__kb; for (let i = 1; i <= 8; i++) delete K.S.db.koerper['gt' + i]; K.render(); });
     await p.evaluate(() => window.scrollTo(0, 0));
     await p.click(k('rueckblick-auf')); await p.waitForSelector(k('rb-held'));
     ok(/^\D*\d+\s*Trainings/.test((await p.textContent(k('rb-held'))).replace(/^Seit[^0-9]*\d+\.[^0-9]*/, '')) && !!(await p.$(k('rb-liebling'))) && await p.locator('[data-k="rb-raster"] rect').count() >= 365 && (await layout(p)).length === 0, breite + ' px: Jahresrückblick öffnet sich mit Zahlen und passt ' + JSON.stringify(await layout(p)));

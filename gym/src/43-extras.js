@@ -642,3 +642,31 @@ function sprachKnopf(A) {
     r.start(); } }, ic("mikro"), S.sprachAn ? "Hört zu …" : "Satz sagen");
 }
 function kopfKnoepfe(A) { const [notizK, zettel] = trainingsNotizAktiv(A), sprache = sprachKnopf(A); return [sprache ? h("div", { class: "zeile umbruch kopf-knoepfe" }, notizK, sprache) : notizK, zettel]; }
+
+// Gewichtstempo und Zielgewicht (ab 3.59, Vorbild: MacroFactor zeigt das Tempo des geglätteten Gewichts). Tempo = Änderung des Trends über
+// die letzten bis zu 4 Wochen, umgerechnet auf eine Woche (mindestens 14 Tage Abstand). Einordnung nach gängigen Empfehlungen (Helms u. a. 2014:
+// Abnehmen etwa 0,5 bis 1 % des Körpergewichts pro Woche, Aufbau eher langsam, etwa 0,25 bis 0,5 %). Zielgewicht in einst.gewichtZiel.
+function gewichtTempo(kg) {
+  if (kg.length < 3) return null; const letzt = kg[kg.length - 1], ab = letzt.datum - 28 * TAG;
+  const start = kg.find((e) => e.datum >= ab) || kg[0]; const tage = (letzt.datum - start.datum) / TAG; if (tage < 14) return null;
+  return { proWoche: (letzt.trend - start.trend) / tage * 7, jetzt: letzt.trend };
+}
+function gewichtTempoTeil(kg) {
+  const t = gewichtTempo(kg), E = S.db.einst, ziel = E.gewichtZiel > 0 ? E.gewichtZiel : null; if (!t && !ziel) return gewichtZielEingabe(null);
+  const r = t ? Math.round(t.proWoche * 100) / 100 : 0, proz = t ? Math.round((t.proWoche / t.jetzt) * 1000) / 10 : 0;
+  const einordnung = !t ? null : proz <= -1.05 ? "Recht schnell. Um Muskeln zu halten, eher 0,5 bis 1 % pro Woche." : proz <= -0.45 ? "Gutes Tempo zum Abnehmen." : proz < -0.15 ? "Langsam nach unten, gut für Muskelerhalt." : proz <= 0.15 ? "Etwa stabil." : proz <= 0.55 ? "Ruhiger Aufbau, gut für wenig Fett dazu." : "Zügiger Aufbau. Für weniger Fett eher 0,25 bis 0,5 % pro Woche.";
+  let prognose = null;
+  if (ziel && t) { const rest = ziel - t.jetzt;
+    prognose = Math.abs(rest) < 0.3 ? "Ziel " + kgText(ziel) + " kg erreicht." : Math.sign(rest) === Math.sign(t.proWoche) && Math.abs(t.proWoche) >= 0.05
+      ? "Ziel " + kgText(ziel) + " kg: bei diesem Tempo in etwa " + Math.max(1, Math.round(rest / t.proWoche)) + " Wochen." : "Ziel " + kgText(ziel) + " kg: der Trend geht gerade nicht in diese Richtung."; }
+  return h("div", { class: "stapel eng gewicht-tempo", "data-k": "gewicht-tempo" },
+    t ? h("p", { class: "klein" }, h("span", { class: "fett" }, "Tempo: " + (r > 0 ? "+" : r < 0 ? "−" : "±") + kgText(Math.abs(r)) + " kg pro Woche"), " (" + (proz > 0 ? "+" : proz < 0 ? "−" : "±") + kgText(Math.abs(proz)) + " %). " + einordnung) : null,
+    prognose ? h("p", { class: "klein", "data-k": "gewicht-prognose" }, prognose) : null, gewichtZielEingabe(ziel));
+}
+function gewichtZielEingabe(ziel) {
+  if (!S.gewichtZielAuf) return h("button", { type: "button", class: "text-knopf klein links", "data-k": "gewicht-ziel-auf", onclick: () => { S.gewichtZielAuf = true; render(); } }, ziel ? "Zielgewicht ändern" : "Zielgewicht festlegen");
+  const f = h("input", { class: "zahl-eingabe", inputmode: "decimal", "data-k": "gewicht-ziel", placeholder: ziel ? kgText(ziel) : "kg", "aria-label": "Zielgewicht in kg" });
+  const setzen = (w) => { const E = S.db.einst; E.gewichtZiel = w; E.t = jetzt(); S.gewichtZielAuf = false; sichern(); render(); };
+  return h("div", { class: "zeile" }, f, knopf("Speichern", () => { const z = zahl(f.value); if (!(z >= 30 && z <= 250)) { S.hinweis = "Trag ein Ziel zwischen 30 und 250 kg ein."; return render(); } setzen(Math.round(z * 10) / 10); }, "gewicht-ziel-ok", "klein haupt"),
+    ziel ? knopf("Entfernen", () => setzen(null), "gewicht-ziel-weg", "klein text-knopf") : null);
+}
