@@ -182,6 +182,7 @@ function beendeLektion(abbruch) {
     bonus = XP.lektion + (perfekt ? XP.perfekt : 0);
     L.xp += bonus; buche(bonus, perfekt ? { l: 1, p: 1 } : { l: 1 });
     if (L.key) { const alt = S.prog.lekt[L.key]; S.prog.lekt[L.key] = { t: jetzt(), p: Math.max(proz(L.richtig, L.versuche), (alt && alt.p) || 0) }; L.mods.add(lektMid(L.key)); }
+    L.einstErgebnis = einstufungAuswerten(L); // ab 6.02
     const std = new Date(jetzt()).getHours();
     if (std < 8 && !S.profil.abz.frueh) S.profil.abz.frueh = 0; // 0 = verdient, noch nicht gefeiert (siehe unten)
     if (std >= 22 && !S.profil.abz.nacht) S.profil.abz.nacht = 0;
@@ -197,7 +198,7 @@ function beendeLektion(abbruch) {
   S.lektion = null;
   if (abbruch) return geh("pruefung", { pid: L.pid });
   const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
-  S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key };
+  S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key, einstufung: L.einstErgebnis || null };
   ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
   wechsel(() => { render(); window.scrollTo(0, 0); });
 }

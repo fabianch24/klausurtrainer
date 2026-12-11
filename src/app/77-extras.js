@@ -285,3 +285,22 @@ function testNachVorlesung(E) {
       g.fehler.length ? h("button", { class: "knopf klein zweit", "data-k": "tnv-ueben-" + g.mid + "-" + g.nr,
         onclick: () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", unter: (p ? p.kurz + " · " : "") + name(g), schritte: g.fehler.map((id) => schritt(id)) }) }, "Üben") : h("span", { class: "tnv-haken", "aria-label": "alles richtig" }, ic("check")))));
 }
+
+/* Einstufung „Kann ich schon“ (ab 6.02, wie der Einstufungstest bei Duolingo): 6 Aufgaben aus einer Vorlesung.
+   Höchstens ein Fehler: alle offenen Lektionen dieser Vorlesung (ohne Überblick) gelten als geschafft. Antworten zählen normal. */
+const EINSTUFUNG_N = 6;
+function einstufungPool(E) { return ungemeldet([...E.fragen, ...E.aussagen]).filter((id) => S.items[id] && (S.items[id].typ === "f" || S.items[id].typ === "a")); }
+function einstufungMoeglich(E) { return E.lektionen.some((l) => l.typ !== "recap" && !lektFertig(E, l)) && einstufungPool(E).length >= EINSTUFUNG_N; }
+function starteEinstufung(p, E) {
+  const ids = shuffle(einstufungPool(E)).slice(0, EINSTUFUNG_N);
+  starteLektion({ pid: p.id, titel: "Kann ich schon?", art: "einstufung", unter: "Vorlesung " + E.nr, schritte: ids.map((id) => schritt(id)), einstufung: { mid: E.mid, nr: E.nr } });
+}
+function einstufungAuswerten(L) {
+  if (!L.einstufung) return null;
+  const E = (S.einheiten[L.einstufung.mid] || []).find((x) => x.nr === L.einstufung.nr); if (!E) return null;
+  const ok = L.fehler <= 1;
+  let n = 0;
+  if (ok) for (const l of E.lektionen) if (l.typ !== "recap" && !lektFertig(E, l)) { S.prog.lekt[lektKey(E.mid, E.nr, l.lid)] = { t: jetzt(), p: proz(L.richtig, L.versuche), einst: 1 }; n++; }
+  if (n) L.mods.add(E.mid);
+  return { ok, n, nr: E.nr, fehler: L.fehler };
+}

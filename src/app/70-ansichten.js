@@ -266,7 +266,8 @@ function viewPruefung(p) {
   for (const E of S.einheiten[mid]) {
     const se = standEinheit(E);
     const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
-      h("div", { class: "dehn" }, h("h2", null, E.titel), h("span", { class: "sub" }, E.lektionen.length ? se.fertig + " von " + se.lektionen + " Lektionen" + (se.n ? " · " + proz(se.ok, se.n) + " % sicher" : "") + (E.v.auto ? " · automatisch erstellt" : "") : "Noch kein Stoff")),
+      h("div", { class: "dehn" }, h("h2", null, E.titel), h("span", { class: "sub" }, E.lektionen.length ? se.fertig + " von " + se.lektionen + " Lektionen" + (se.n ? " · " + proz(se.ok, se.n) + " % sicher" : "") + (E.v.auto ? " · automatisch erstellt" : "") : "Noch kein Stoff"),
+        einstufungMoeglich(E) ? h("button", { class: "text-knopf mini einst-knopf", "data-k": "einstufen-" + E.mid + "-" + E.nr, onclick: () => starteEinstufung(p, E) }, "Kann ich schon? Kurz testen") : null),
       E.v.recap ? h("button", { class: "recap-knopf", "data-k": "recap-" + E.mid + "-" + E.nr, onclick: () => geh("recap", { pid: p.id, mid: E.mid, nr: E.nr }) }, ic("buch"), "Recap") : null);
     const pfad = h("div", { class: "pfad" }, E.lektionen.map((l, i) => {
       const key = lektKey(E.mid, E.nr, l.lid), fertig = lektFertig(E, l), aktuell = key === nextKey, offen = S.offen.station === key;

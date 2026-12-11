@@ -265,6 +265,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.02 Einstufung „Kann ich schon?“ (11.12.2026):** Im Lernpfad unter jedem Vorlesungstitel mit offenen Lektionen: 6 zufällige Aufgaben dieser Vorlesung. Höchstens ein Fehler hakt alle offenen Lektionen außer dem Überblick ab (`S.prog.lekt[...] = { t, p, einst: 1 }`), sonst bleibt alles offen; die Antworten zählen normal (`starteEinstufung`, `einstufungAuswerten` in `77-extras.js`, Aufruf in `beendeLektion`, Hinweis im Ergebnis). Test: `tests/einstufung_test.js`.
+
 - **6.01 Neu-Karte auf Stand 6.00 (11.12.2026):** Die Karte „Neu in der App“ erscheint wieder und zeigt die Neuerungen seit 5.89 (Klausurplan mit Vorschau und Kalender, Wissenslandkarte, Frage des Tages, Fokus-Runde, Karten andersherum, Beste Lernzeit).
 
 - **6.00 Wiederholungs-Vorschau (11.12.2026):** Im Klausurplan eine Reihe mit den Wiederholungen der nächsten 7 Tage (heute inklusive Überfälligem), wie die Vorschau in Anki (`faelligVorschau`, `vorschauZeile` in `74-plan.js`, rechnet mit den klausurnahen Abständen). Test in `plan_test.js`.
