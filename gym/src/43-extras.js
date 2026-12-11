@@ -1028,3 +1028,19 @@ function heuteTeil() {
       knopf("Vorschlag starten", heuteStarten, "heute-start", "haupt breit")]
       : h("p", { class: "klein leise" }, "Alle erholten Muskeln haben diese Woche schon genug Sätze. Gönn dir Pause oder mach Mobility.")));
 }
+
+// ab 3.83 (wie „nach Häufigkeit“ in Strong): Filter „Gemacht“ in der Übungsliste, deine Übungen nach Anzahl Trainings, Varianten zusammengefasst
+function gemachtZahlen() {
+  const z = {};
+  for (const tr of trainingsNeu()) { const da = new Set();
+    for (const x of tr.uebungen) { if (!x.saetze.some((s) => s.ok)) continue; const u = uebung(x.u); if (u.name === "Unbekannte Übung") continue;
+      const id = u.v && VARIANTEN[u.v] && VARIANTEN[u.v].length > 1 ? VARIANTEN[u.v][0] : u.id; if (da.has(id)) continue; da.add(id);
+      const e = z[id] || (z[id] = { n: 0, zuletzt: 0 }); e.n++; e.zuletzt = Math.max(e.zuletzt, tr.start); } }
+  return z;
+}
+function gemachtTreffer(suche, z) {
+  const ids = Object.keys(z), w = suchForm(suche).split(" ").filter(Boolean);
+  const liste = ids.map(uebung).filter((u) => !w.length || w.every((x) => suchForm(listenName(u) + " " + u.name).includes(x)));
+  return liste.sort((a, b) => z[b.id].n - z[a.id].n || z[b.id].zuletzt - z[a.id].zuletzt);
+}
+function gemachtUnter(e) { return e ? e.n + "× trainiert · zuletzt " + datumText(e.zuletzt) : ""; }

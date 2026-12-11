@@ -797,6 +797,12 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     ok(await p.getAttribute(k('wahl-z-bankdruecken'), 'aria-pressed') === 'true' && /Hinzufügen \(1\)/.test(await p.textContent(k('wahl-los'))) && await p.locator('[data-k^="wahl-z-"]').count() >= 1 && (await layout(p)).length === 0, breite + ' px: Zuletzt benutzt in der Übungswahl ' + await p.locator('[data-k^="wahl-z-"]').count());
     await p.fill(k('wahl-suche'), 'bank'); ok(await p.locator(k('wahl-zuletzt')).count() === 0, breite + ' px: Zuletzt benutzt verschwindet beim Suchen');
     await p.click(k('dialog-zu'));
+    await p.evaluate(() => window.__kb.zeige('uebungen')); await p.click(k('gruppe-Gemacht')); await p.waitForTimeout(200);
+    const gem = await p.locator('[data-k="ue-liste"] .ue-zeile').allTextContents();
+    ok(gem.length >= 1 && gem.every((t) => /× trainiert · zuletzt/.test(t)) && Number(gem[0].match(/(\d+)× trainiert/)[1]) >= Number(gem[gem.length - 1].match(/(\d+)× trainiert/)[1]) && (await layout(p)).length === 0, breite + ' px: Übungen „Gemacht“ nach Häufigkeit ' + gem.slice(0, 2).join(' | '));
+    await p.fill(k('suche'), 'bank'); await p.waitForTimeout(100);
+    ok((await p.locator('[data-k="ue-liste"] .ue-zeile').allTextContents()).every((t) => /bank/i.test(t)), breite + ' px: Suche im Filter „Gemacht“');
+    await p.fill(k('suche'), ''); await p.click(k('gruppe-Alle'));
     await p.evaluate(() => window.__kb.zeige('training')); await p.click(k('heute-auf')); await p.waitForSelector(k('heute'));
     const heuteN = await p.locator('[data-k="heute"] li').count();
     ok(heuteN >= 3 && heuteN <= 5 && /Richtwert/.test(await p.textContent(k('heute'))) && (await layout(p)).length === 0, breite + ' px: Vorschlag für heute ' + heuteN + ' ' + (await p.textContent(k('heute'))).slice(0, 140));
