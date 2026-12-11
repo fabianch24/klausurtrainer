@@ -264,6 +264,7 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 - **Später:** Recap pro Folie (Wunsch, Zukunftsmusik), FD1-Klausurformat im Tutorium klären.
 
 ## Änderungsprotokoll
+- **11.12.2026 · Version 5.85 (Nachtschicht):** **Tastenkürzel**: „?“ öffnet eine Übersicht aller Kürzel (Lektion, Test, Blitzrunde; `zeigeTasten` in `77-extras.js`). **Meilensteine der Klausurreife**: 25, 50, 75 und 90 % je Prüfung werden einmal mit Hinweis und Konfetti gefeiert (localStorage `kt-reife`, beim ersten Öffnen nur gemerkt). Tests: `extras_test.js`.
 - **11.12.2026 · Version 5.84 (Nachtschicht):** **Heute dran** auf der Startseite (unter dem großen Knopf, `heuteDranKarte` in `74-plan.js`): das Tagespensum aller Klausurpläne in der Lernphase, je Prüfung Striche „0/2 · in 63 Tagen“ und „Los“ für die nächste Lektion, Haken, wenn geschafft. Nur ab zwei Prüfungen mit Plan. Tests: `plan_test.js`.
 - **11.12.2026 · Version 5.83 (Nachtschicht):** Prüfungsseite aufgeräumt: Lernzettel, Blitzrunde und Begriffe-Sprint als zweite Reihe Aktionen (wie Wiederholen, Test, Frei üben; mit Bestwert bzw. Bestzeit als Unterzeile) statt umbrechender Knöpfe; „Fehlerheft · N“ als kleiner Knopf im Kopf der Baustellen.
 - **11.12.2026 · Version 5.82 (Nachtschicht):** **Fehlerheft** (Ansicht `fehlerheft`, Knopf in „Deine Baustellen“): alle Baustellen der Prüfung je Vorlesung mit Frage, Lösung und Erklärung zum Durchlesen, „Jetzt üben“ und „Drucken“ (Druckansicht ohne Leisten). Tests: `plan_test.js`.

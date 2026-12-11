@@ -58,6 +58,19 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(sp.n > 0 && !/:::|\(F\d/.test(sp.text) && /Stopp/.test(sp.knopf), w + ': Vorlesen spricht den Überblick ohne Grafikcode und Folienangaben, Knopf zeigt „Stopp“ (' + sp.n + ' Stücke)');
     await p.evaluate(() => window.__fertig());
     ok(/Vorlesen/.test(await p.textContent(k('recap-vorlesen'))), w + ': nach dem Ende steht wieder „Vorlesen“ da');
+    // Tastenkürzel
+    await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.geh('start'); });
+    await p.evaluate(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: '?' })));
+    await p.waitForSelector('.tasten-hilfe');
+    ok((await p.$$('.tasten-hilfe kbd')).length > 8, w + ': „?“ zeigt die Tastenkürzel');
+    const th = await p.evaluate(ueberlauf, '.tasten-hilfe'); ok(!th.length, w + ': Tastenkürzel ohne Überlauf' + (th.length ? ': ' + th.slice(0, 2).join(' | ') : ''));
+    await p.click(k('tasten-ok')); ok(!(await p.$('.tasten-hilfe')), w + ': Schließen');
+    // Meilenstein der Klausurreife: erst merken, dann feiern
+    const ms = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur); localStorage.setItem('kt-reife', '{}'); window.__kt.geh('pruefung', { pid: pr.id });
+      const erst = JSON.parse(localStorage.getItem('kt-reife'))[pr.id]; for (const E of pr.module.flatMap((m) => S.einheiten[m])) for (const l of E.lektionen) S.prog.lekt[E.mid + '|' + E.nr + '|' + l.lid] = { t: Date.now() - 86400000, p: 90 }; window.__kt.render(); return { erst, nach: JSON.parse(localStorage.getItem('kt-reife'))[pr.id] }; });
+    ok(ms.erst === 0 && ms.nach === 25, w + ': Reife wird beim ersten Mal nur gemerkt, danach gefeiert (' + JSON.stringify(ms) + ')');
+    await p.waitForSelector('.toast', { timeout: 3000 });
+    ok(/Klausurreife/.test(await p.textContent('.toast')), w + ': Hinweis zum Meilenstein');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

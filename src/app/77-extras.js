@@ -98,3 +98,39 @@ function recapStimmeZeichnen() {
   const m = S.module[a.mid], E = m && S.einheiten[m.id].find((x) => x.nr === a.nr);
   const neu = E && recapStimmeKnoepfe(m, a.nr, E.v); if (neu) alt.replaceWith(neu);
 }
+
+/* Tastenkürzel (ab 5.85): „?“ zeigt alle Kürzel für Lektion, Test und Spiele (am Computer). */
+function zeigeTasten() {
+  if (document.querySelector(".tasten-hilfe")) return;
+  const vorher = document.activeElement;
+  const zu = () => { el.remove(); document.removeEventListener("keydown", taste, true); if (vorher && vorher.focus) vorher.focus({ preventScroll: true }); };
+  const taste = (e) => { if (e.key === "Escape" || e.key === "Enter" || e.key === "?") { e.preventDefault(); e.stopPropagation(); zu(); } };
+  const zeile = (tasten, was) => h("div", { class: "tasten-zeile" }, h("span", { class: "tasten" }, tasten.map((t) => h("kbd", null, t))), h("span", { class: "klein" }, was));
+  const gruppe = (titel, ...zeilen) => h("div", { class: "stapel", style: "gap:6px" }, h("span", { class: "label" }, titel), zeilen);
+  const ok = h("button", { class: "knopf breit", "data-k": "tasten-ok", onclick: zu }, "Schließen");
+  const el = h("div", { class: "levelup tasten-hilfe", role: "dialog", "aria-modal": "true", "aria-labelledby": "tasten-titel", onclick: (e) => { if (e.target === el) zu(); } },
+    h("div", { class: "levelup-karte stapel", style: "gap:12px;text-align:left" }, h("h2", { id: "tasten-titel" }, "Tastenkürzel"),
+      gruppe("Lektion", zeile(["Leertaste", "Enter"], "Karte aufdecken, Antworten zeigen"), zeile(["1", "2", "3"], "Karte bewerten, Antwort wählen"), zeile(["W", "F"], "Wahr oder falsch"), zeile(["Enter"], "Prüfen und weiter")),
+      gruppe("Test", zeile(["1", "…", "6"], "Antwort wählen"), zeile(["←", "→"], "Vorige oder nächste Aufgabe")),
+      gruppe("Blitzrunde", zeile(["→", "W"], "Wahr"), zeile(["←", "F"], "Falsch")),
+      gruppe("Überall", zeile(["?"], "Diese Hilfe")),
+      ok));
+  document.body.append(el); document.addEventListener("keydown", taste, true);
+  ok.focus({ preventScroll: true });
+}
+document.addEventListener("keydown", (e) => {
+  const t = e.target;
+  if (e.key !== "?" || e.ctrlKey || e.metaKey || e.altKey || (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) || (t && t.isContentEditable)) return;
+  e.preventDefault(); zeigeTasten();
+});
+
+/* Meilensteine der Klausurreife (ab 5.85): 25, 50, 75 und 90 % werden einmal gefeiert. Beim ersten Mal wird nur der Stand gemerkt. */
+const REIFE_STUFEN = [25, 50, 75, 90];
+function reifeMeilenstein(p, reife) {
+  const alle = ls.get("kt-reife", {}) || {}, stufe = REIFE_STUFEN.filter((x) => reife >= x).pop() || 0;
+  if (!(p.id in alle)) { alle[p.id] = stufe; ls.set("kt-reife", alle); return; }
+  if (stufe > alle[p.id]) {
+    alle[p.id] = stufe; ls.set("kt-reife", alle);
+    setTimeout(() => { toast("Klausurreife " + p.kurz + ": " + stufe + " % erreicht!"); konfetti(); ton("level"); }, 350);
+  }
+}

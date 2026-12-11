@@ -35,6 +35,7 @@ function reifeRing(wert) {
 
 function planKarte(p) {
   const k = klausurPlan(p); if (!k) return null;
+  reifeMeilenstein(p, k.reife); // ab 5.85
   const next = naechsteLektion(p);
   const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? "Pensum für heute geschafft" : "Dein Plan bis zur Klausur";
   const text = k.phase === "endspurt"
