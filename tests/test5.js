@@ -419,8 +419,15 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await A.page.click(k('nav-erfolge')); await A.page.waitForSelector(k('level'));
   const reihenPC = await A.page.$$eval('.zahl-kachel', (els) => new Set(els.map((e) => Math.round(e.getBoundingClientRect().top))).size);
   ok(reihenPC === 2, 'Erfolge am PC: 6 Kacheln in 2 Reihen zu je 3, keine allein (' + reihenPC + ' Reihen)');
-  const summe = Object.values(tag).reduce((a, e) => a + e.x, 0);
-  ok((await A.page.textContent(k('xp-heute'))).startsWith(summe + '/'), 'Gerät A zeigt die Summe beider Geräte (' + summe + ' XP)');
+  // Speichern läuft verzögert: bis zu 4 s warten, bis Anzeige und Online-Stand übereinstimmen
+  let summe = 0, xpText = '';
+  for (let i = 0; i < 20; i++) {
+    summe = Object.values(Object.values(cloud['nutzer/' + G1 + '/daten/profil'].tage)[0]).reduce((a, e) => a + e.x, 0);
+    xpText = await A.page.textContent(k('xp-heute'));
+    if (xpText.startsWith(summe + '/')) break;
+    await A.page.waitForTimeout(200);
+  }
+  ok(xpText.startsWith(summe + '/'), 'Gerät A zeigt die Summe beider Geräte (' + summe + ' XP, Anzeige ' + xpText + ')');
   // ================= Freunde und globale Rangliste =================
   // Abmelden räumt auf, anderes Konto startet leer
   await A.page.click(k('nav-profil')); await A.page.click(k('abmelden')); await A.page.waitForSelector(k('anmelden'));

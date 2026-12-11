@@ -264,6 +264,8 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 - **Später:** Recap pro Folie (Wunsch, Zukunftsmusik), FD1-Klausurformat im Tutorium klären.
 
 ## Änderungsprotokoll
+
+- **Test 5 stabiler (11.12.2026):** Die Prüfung „Gerät A zeigt die Summe beider Geräte“ wartet bis zu 4 s, bis Anzeige und Online-Stand übereinstimmen (verzögertes Speichern hatte sie gelegentlich scheitern lassen). Nur Test, App unverändert.
 - **11.12.2026 · Version 5.87 (Nachtschicht):** **Lernstand sichern** im Profil: lädt Lernstand, Verlauf, Profil und die Bestwerte dieses Browsers als JSON-Datei herunter (`lernstandSichern` in `77-extras.js`). Einspielen gibt es bewusst nicht. Tests: `extras_test.js`.
 - **11.12.2026 · Version 5.86 (Nachtschicht):** **Lückentext im Überblick**: Knopf „Lückentext“ neben „Vorlesen“; die fett gesetzten Begriffe des Recaps werden zu Lücken (`.luecken-an .recap-text strong`), Antippen deckt einen auf, „Alle zeigen“ alle. Nur für die offene Vorlesung, nichts wird gespeichert, im Notizmodus aus. Tests: `extras_test.js`.
 - **11.12.2026 · Version 5.85 (Nachtschicht):** **Tastenkürzel**: „?“ öffnet eine Übersicht aller Kürzel (Lektion, Test, Blitzrunde; `zeigeTasten` in `77-extras.js`). **Meilensteine der Klausurreife**: 25, 50, 75 und 90 % je Prüfung werden einmal mit Hinweis und Konfetti gefeiert (localStorage `kt-reife`, beim ersten Öffnen nur gemerkt). Tests: `extras_test.js`.
