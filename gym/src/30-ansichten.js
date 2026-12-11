@@ -409,7 +409,7 @@ function viewVerlauf() {
       return [kopf, h("button", { type: "button", class: "karte verlauf-karte", "data-k": "tr-" + tr.id, onclick: () => zeige("tr", { id: tr.id }) },
         h("div", { class: "zeile" }, h("h3", { class: "dehn" }, tr.name), sterneText(tr), h("span", { class: "klein leise" }, datumText(tr.start, true))),
         h("div", { class: "werte klein leise" }, h("span", null, ic("uhr"), " ", dauerText(tr.ende - tr.start)), h("span", null, ic("hantel"), " ", kgText(volumen(tr)) + " kg"), mitListe(tr).length ? h("span", { "data-k": "mit-" + tr.id }, ic("leute"), " mit " + mitText(mitListe(tr))) : null, rek ? h("span", { class: "gold" }, ic("pokal"), " " + rek) : null),
-        h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + kgText(b.kg) + " × " + b.wdh) : null); })))];
+        h("ul", { class: "uebungsliste" }, tr.uebungen.map((x) => { const b = besterSatz(x); return h("li", null, h("span", { class: "zahl leise" }, x.saetze.length + " ×"), " ", uebung(x.u).name, b ? h("span", { class: "leise" }, " · " + satzKurz(x.u, b)) /* ab 3.84 */ : null); })))];
     }) : leer("Hier stehen deine Trainings, sobald du eins beendet hast.")];
 }
 // Eigenes Training bewerten (ab 3.21, Fabian: „Training bewerten können mit Sternen, also sein eigenes, nachdem man fertig ist“): 1 bis 5 Sterne in tr.sterne.
@@ -564,7 +564,7 @@ function viewUebung() {
       v.length >= 2 ? kurve(v, mass) : leer(v.length ? "Nach dem nächsten Training mit dieser Übung siehst du hier die Kurve." : "Noch keine Sätze mit dieser Übung."),
       h("p", { class: "klein leise" }, "Maximum: geschätztes Höchstgewicht für eine Wiederholung nach der Epley-Formel (Gewicht × (1 + Wiederholungen / 30)).")),
     verlauf.length ? h("section", { class: "karte" }, h("h2", null, "Letzte Trainings"), h("ul", { class: "verlauf-liste" }, verlauf.map((tr) => h("li", null, h("span", { class: "leise klein" }, datumText(tr.start)), " ",
-      tr.uebungen.filter((x) => x.u === u.id).flatMap((x) => x.saetze.filter((s) => s.art !== "w")).map((s) => kgText(s.kg) + "×" + s.wdh).join(", "))))) : null,
+      tr.uebungen.filter((x) => x.u === u.id).flatMap((x) => x.saetze.filter((s) => s.art !== "w")).map((s) => satzKurz(u.id, s, true)).join(", "))))) : null,
     kraftRechner(u, r),
     S.db.uebungen[u.id] ? knopf("Eigene Übung löschen", () => { S.db.uebungen[u.id] = { id: u.id, weg: true, t: jetzt() }; sichern(); zeige("uebungen"); }, "ue-loeschen", "text-knopf rot breit") : null];
 }

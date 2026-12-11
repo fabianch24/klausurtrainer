@@ -1044,3 +1044,12 @@ function gemachtTreffer(suche, z) {
   return liste.sort((a, b) => z[b.id].n - z[a.id].n || z[b.id].zuletzt - z[a.id].zuletzt);
 }
 function gemachtUnter(e) { return e ? e.n + "× trainiert · zuletzt " + datumText(e.zuletzt) : ""; }
+
+// ab 3.84: Satz kurz als Text ohne „0 × 8“ bei Körpergewicht; Sekunden und Minuten mit Einheit
+function satzKurz(uid, s, eng) {
+  const e = standardBereich(uid).einheit, x = eng ? "×" : " × ";
+  if (e === "s") return (s.kg ? kgText(s.kg) + " kg" + x : "") + s.wdh + " s";
+  if (e === "min") return s.wdh + " min";
+  if (!s.kg) return s.wdh + " Wdh.";
+  return (uebung(uid).geraet === "kg" ? "+" : "") + kgText(s.kg) + x + s.wdh;
+}
