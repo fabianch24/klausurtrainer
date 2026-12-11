@@ -6,3 +6,4 @@ Immer auf Deutsch antworten, kurz und einfach. Zuerst [UEBERGABE.md](UEBERGABE.m
 - Nie lesen: index.html, website/, fragen/, netlify/functions/ki/material.mjs und projekt.mjs (gebaut), src/firebase/ (SDK), wissen/*.txt (Bücher, für Suche über die KI-Zentrale).
 - Code: erst `grep -n`, dann Ausschnitte. Inhalte nur in src/inhalt/<modul>/vNN.py ändern.
 - Tests: `bash tests/ci.sh voll` | tail -30; fehlgeschlagene Tests einzeln wiederholen.
+- GitHub-Minuten sparen (Gratis-Kontingent war am 11.12.2026 leer): jeder Push auf main startet einen Lauf von etwa 5 Minuten. Deshalb auf dem Arbeitszweig sammeln und erst am Ende einmal gebündelt auf main bringen, nicht nach jedem kleinen Schritt pushen. Reine .md-Änderungen starten keinen Lauf.

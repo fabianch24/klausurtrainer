@@ -5,7 +5,7 @@
 # Anmeldung bei der Web-App mit dem OIDC-Ausweis dieses Workflows (id-token), ohne gemeinsames Geheimnis.
 # Ab 5.22 holt werkzeug/wissen/drive.mjs außerdem alle Dateien aus Drive › Studium als Text für die KI (wissen/, nur für Fabian).
 name: Neue Vorlesungen
-# Ab 5.63 (Fabian: „Ich habe feste Zeiten, vielleicht kannst du das in GitHub einbauen“): zusätzlich kurze Läufe zu den Vorlesungszeiten
+# Bis 11.12.2026 (jetzt abgeschaltet, siehe schedule) – ab 5.63 (Fabian: „Ich habe feste Zeiten, vielleicht kannst du das in GitHub einbauen“): zusätzlich kurze Läufe zu den Vorlesungszeiten
 # aus dem Stundenplan (Uhrzeit Frankfurt), jeweils 25 Minuten nach Beginn und 45 Minuten nach Ende, kurz nachdem das Google-Skript die Folien
 # aus Moodle geholt hat (10 Minuten nach Beginn, 30 Minuten nach Ende). Kurze Läufe bauen nur neue Vorlesungen; Drive-Wissen, Mitlesen und
 # Lernen laufen in den zwei vollen Läufen am Morgen und am Abend. Ändern sich die Zeiten, hier und in Code.gs (STUNDENPLAN_START) anpassen.
@@ -13,17 +13,17 @@ name: Neue Vorlesungen
 #   Mittwoch 10–12 Sb2 · Donnerstag 10–12 Sb1, 12–14 Literaturdidaktik
 on:
   schedule:
-    - cron: "40 6,19 * * *"
+    # Ab 11.12.2026 (GitHub-Minuten sparen, Fabians OK): nur noch ein voller Lauf am Abend und nur in der Vorlesungszeit
+    # (Weihnachtspause 22.12.–3.1. und Semesterferien ohne Lauf, dann bei Bedarf von Hand starten). Vorher ~25 Läufe pro Woche.
+    - cron: "40 19 1-21 12 *"
       timezone: "Europe/Berlin"
-    - cron: "25 10 * * 1,3,4"
+    - cron: "40 19 4-31 1 *"
       timezone: "Europe/Berlin"
-    - cron: "45 12 * * 1-4"
+    - cron: "40 19 1-20 2 *"
       timezone: "Europe/Berlin"
-    - cron: "45 14 * * 1,4"
+    - cron: "40 19 6-30 4 *"
       timezone: "Europe/Berlin"
-    - cron: "25 8 * * 2"
-      timezone: "Europe/Berlin"
-    - cron: "45 10 * * 2"
+    - cron: "40 19 * 5,6,7,10,11 *"
       timezone: "Europe/Berlin"
   workflow_dispatch:
 concurrency:
@@ -47,7 +47,7 @@ jobs:
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: eac656a9-cb38-4ca3-a80b-2b7acb5c74a2
       GH_TOKEN: ${{ github.token }}
-      SCHNELL: ${{ github.event_name == 'schedule' && github.event.schedule != '40 6,19 * * *' && '1' || '0' }}
+      SCHNELL: '0' # kurze Läufe zu den Vorlesungszeiten gibt es seit 11.12.2026 nicht mehr
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -120,11 +120,18 @@ jobs:
       - name: Etwas Neues?
         id: alles
         run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1' || steps.einfach.outputs.neu == '1' || steps.semester.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
+      - name: Browser aus dem Zwischenspeicher
+        if: steps.alles.outputs.neu == '1'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-1.63.0-chromium
       - name: Werkzeuge für die Prüfungen
         if: steps.alles.outputs.neu == '1'
         run: |
           npm install --no-save --no-audit --no-fund playwright@1.63.0
-          npx playwright install --with-deps chromium
+          npx playwright install chromium
+          npx playwright install-deps chromium
       - name: Bauen und prüfen
         id: pruefen
         if: steps.alles.outputs.neu == '1'
