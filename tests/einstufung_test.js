@@ -53,6 +53,15 @@ async function spiele(page, falschBei) { let nr = 0; for (let i = 0; i < 60; i++
     await p.evaluate((pid) => { window.__kt.S.ergebnis = null; window.__kt.geh('pruefung', { pid }); }, z.pid);
     await p.waitForSelector(k('plan'));
     ok(!(await p.$(k(knopfK))), w + ': danach kein „Kann ich schon?“ mehr bei dieser Vorlesung');
+    // ab 6.11: ganz geschaffte Vorlesung klappt ihren Pfad ein
+    await p.evaluate((z) => { const S = window.__kt.S, E = S.einheiten[z.mid].find((e) => e.nr === z.nr);
+      for (const l of E.lektionen) S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] = S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] || 1; window.__kt.render(); }, z);
+    const aufK = 'einheit-auf-' + z.mid + '-' + z.nr, stK = '[data-k^="st-' + z.mid + '-' + z.nr + '-"]';
+    await p.waitForSelector(k(aufK));
+    ok(!(await p.$(stK)), w + ': geschaffte Vorlesung ist eingeklappt');
+    await layout(p, w + ': Lernpfad mit eingeklappter Vorlesung');
+    await p.click(k(aufK)); await p.waitForSelector(stK);
+    ok(await p.getAttribute(k(aufK), 'aria-expanded') === 'true', w + ': Knopf klappt den Pfad wieder auf');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

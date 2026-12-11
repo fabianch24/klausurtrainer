@@ -1276,3 +1276,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .rv-linie { fill: none; stroke: var(--fach); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .rv-flaeche { fill: color-mix(in srgb, var(--fach) 14%, transparent); stroke: none; }
 .rv-ziel { stroke: var(--linie-2); stroke-width: 1; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+/* ab 6.11: eingeklappte, komplett geschaffte Vorlesung */
+.einheit.zu .einheit-kopf { opacity: .85; }
+.einheit-auf { flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.einheit-auf svg { width: 14px; height: 14px; }

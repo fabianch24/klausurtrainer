@@ -265,6 +265,7 @@ Die Quelle der Wahrheit ist das Repository `fabianch24/klausurtrainer` (main). D
 
 ## Änderungsprotokoll
 
+- **6.11 Geschaffte Vorlesungen eingeklappt (11.12.2026):** Ist jede Lektion einer Vorlesung geschafft, zeigt der Lernpfad nur noch ihren Kopf mit einem Knopf „Pfad“ (`einheit-auf-…`, Zustand in `S.offen`), der die Stationen wieder aufklappt. Die Seite wird so mit wachsendem Lernstand kürzer. Test in `einstufung_test.js`.
 - **6.10 Reife-Verlauf (11.12.2026):** Der Klausurplan merkt sich je Tag die Klausurreife (`kt-reife-verlauf`, nur Browser, 120 Tage) und zeigt ab drei Tagen eine kleine Linie mit dem Zuwachs seit dem ersten Tag und einer gestrichelten 75-%-Marke (`reifeMerken`, `reifeVerlauf` in `74-plan.js`). Test in `plan_test.js`.
 
 - **6.09 Neu-Karte auf Stand 6.08 (11.12.2026):** „Neu in der App“ zeigt jetzt Wissensleiter, „Kann ich schon?“, Probeklausur auf Papier, Klausurplan/Wissenslandkarte/Vorschau, Anhören sowie Frage des Tages und Fokus-Runde.

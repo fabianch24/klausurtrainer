@@ -284,7 +284,11 @@ function viewPruefung(p) {
         knopf(l.typ === "recap" ? "Lesen" : fertig ? "Nochmal üben" : "Los geht's", () => { S.offen = {}; startePfadLektion(p, E, l); }, "los", "breit")));
       return el;
     }));
-    out.push(h("section", { class: "einheit " + fachKlasse(p), "data-k": "einheit-" + mid + "-" + E.nr }, kopfE, E.lektionen.length ? pfad : null));
+    // ab 6.11: komplett geschaffte Vorlesungen klappen ihren Pfad ein (kürzere Seite), ein Knopf klappt ihn wieder auf
+    const ganz = E.lektionen.length > 0 && se.fertig === se.lektionen, eKey = "e-" + E.mid + "-" + E.nr, zu = ganz && !S.offen[eKey];
+    if (ganz) kopfE.append(h("button", { class: "text-knopf mini einheit-auf", "data-k": "einheit-auf-" + E.mid + "-" + E.nr, "aria-expanded": zu ? "false" : "true",
+      onclick: () => { S.offen[eKey] = !S.offen[eKey]; render(); } }, ic(zu ? "pfeil-u" : "chevron-l"), zu ? "Pfad" : "Einklappen"));
+    out.push(h("section", { class: "einheit " + fachKlasse(p) + (zu ? " zu" : ""), "data-k": "einheit-" + mid + "-" + E.nr }, kopfE, E.lektionen.length && !zu ? pfad : null));
   }
   // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
   if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
