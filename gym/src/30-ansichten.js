@@ -220,6 +220,7 @@ function viewStart() {
     ...(mitPlan ? [planTeil, knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit")]
       : [knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "haupt breit"), planTeil]),
     leichtKarte(false), // ab 3.55: Vorschlag erst nach der Hauptaktion
+    monatKarte(), // ab 3.60
     erholungKarte(), // ab 3.39: nach der Hauptaktion, vor den Vorlagen
     // ab 3.24: Vorlagen vor „Essen heute“ (Training ist die Hauptsache der Seite); „Neue Vorlage“ als Textknopf
     h("div", { class: "zeile abstand" }, h("h2", { class: "dehn" }, "Vorlagen"), h("button", { type: "button", class: "text-knopf", "data-k": "vorlage-neu", onclick: () => neueVorlage() }, "Neue Vorlage")),

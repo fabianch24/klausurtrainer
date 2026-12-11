@@ -670,3 +670,26 @@ function gewichtZielEingabe(ziel) {
   return h("div", { class: "zeile" }, f, knopf("Speichern", () => { const z = zahl(f.value); if (!(z >= 30 && z <= 250)) { S.hinweis = "Trag ein Ziel zwischen 30 und 250 kg ein."; return render(); } setzen(Math.round(z * 10) / 10); }, "gewicht-ziel-ok", "klein haupt"),
     ziel ? knopf("Entfernen", () => setzen(null), "gewicht-ziel-weg", "klein text-knopf") : null);
 }
+
+// Monatsrückblick (ab 3.60, Vorbild: Strava und Apple Fitness schicken zum Monatsanfang eine Zusammenfassung). In den ersten 7 Tagen eines Monats
+// eine kleine Karte auf der Startseite: Trainings, Tonnen, Rekorde, häufigste Übung des Vormonats, Vergleich mit dem Monat davor.
+// „Schließen“ merkt sich den Monat (einst.monatGesehen = "YYYY-MM").
+function monatZahlen(jahr, monat) {
+  const von = new Date(jahr, monat, 1).getTime(), bis = new Date(jahr, monat + 1, 1).getTime();
+  const trs = trainingsNeu().filter((tr) => tr.start >= von && tr.start < bis && !tr.mobility), proUe = {}; let rek = 0, tonnen = 0, saetze = 0;
+  for (const tr of trs) { tonnen += volumen(tr) / 1000; for (const x of tr.uebungen) { const z = x.saetze.filter(zaehlt); saetze += z.length; proUe[x.u] = (proUe[x.u] || 0) + z.length; rek += x.saetze.filter((s) => s.rekord).length; } }
+  const top = Object.entries(proUe).sort((a, b) => b[1] - a[1])[0];
+  return { n: trs.length, tonnen, rek, saetze, top: top ? top[0] : null };
+}
+function monatKarte() {
+  const d = new Date(jetzt()); if (d.getDate() > 7) return null;
+  const v = new Date(d.getFullYear(), d.getMonth() - 1, 1), schl = v.getFullYear() + "-" + String(v.getMonth() + 1).padStart(2, "0"), E = S.db.einst;
+  if (E.monatGesehen === schl) return null; const m = monatZahlen(v.getFullYear(), v.getMonth()); if (m.n < 2) return null;
+  const vv = monatZahlen(v.getFullYear(), v.getMonth() - 1), name = v.toLocaleDateString("de-DE", { month: "long" }), diff = m.n - vv.n;
+  const kachel = (k, z, t) => h("div", { class: "monat-kachel", "data-k": "monat-" + k }, h("strong", { class: "zahl" }, z), h("span", { class: "mini leise" }, t));
+  return h("section", { class: "karte stapel monat-karte", "data-k": "monat-karte" },
+    h("div", { class: "zeile" }, h("h2", { class: "dehn" }, "Dein " + name), h("button", { type: "button", class: "text-knopf klein", "data-k": "monat-zu", onclick: () => { E.monatGesehen = schl; E.t = jetzt(); sichern(); render(); } }, "Schließen")),
+    h("div", { class: "monat-raster" }, kachel("n", String(m.n), m.n === 1 ? "Training" : "Trainings"), kachel("t", kgText(Math.round(m.tonnen * 10) / 10), "Tonnen"), kachel("rek", String(m.rek), m.rek === 1 ? "Rekord" : "Rekorde")),
+    h("p", { class: "klein" }, (vv.n ? (diff > 0 ? diff + " Trainings mehr als im " : diff < 0 ? -diff + " Trainings weniger als im " : "Genauso viele Trainings wie im ") + new Date(v.getFullYear(), v.getMonth() - 1, 1).toLocaleDateString("de-DE", { month: "long" }) + ". " : "")
+      + (m.top ? "Am häufigsten: " + uebung(m.top).name + "." : "")));
+}

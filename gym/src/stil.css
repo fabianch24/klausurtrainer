@@ -1146,3 +1146,9 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 .sprach-knopf.an { color: #dc2626; animation: sprach-puls 1.2s ease-in-out infinite; }
 @keyframes sprach-puls { 50% { opacity: .45; } }
 @media (prefers-reduced-motion: reduce) { .sprach-knopf.an { animation: none; } }
+
+/* Monatsrückblick (ab 3.60) */
+.monat-karte { background: linear-gradient(135deg, color-mix(in srgb, var(--blau) 10%, var(--blatt)), var(--blatt)); }
+.monat-raster { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.monat-kachel { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 12px; background: var(--blatt-2); }
+.monat-kachel strong { font-size: 24px; font-weight: 700; line-height: 1.1; }

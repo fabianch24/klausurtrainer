@@ -814,6 +814,14 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     const rang = await p.evaluate(() => { const S = window.__kb.S; S.nutzer = { uid: 'ich1' }; S.freunde = { liste: [{ uid: 'f1', name: 'Lea', woche: 2, saetze: 30, t: Date.now() }, { uid: 'f2', name: 'Tom', woche: 5, saetze: 80, t: Date.now() - 20 * 864e5 }], t: Date.now() };
       const el = window.__kb.wochenRangliste(); document.body.append(el); const r = [...el.querySelectorAll('.rang-zeile')].map((z) => z.textContent); el.remove(); S.nutzer = null; S.freunde = null; return r; });
     ok(/^1.*Lea.*30/.test(rang[0]) && rang.some((z) => /Tom.*0/.test(z)) && rang.length === 3, breite + ' px: Wochen-Rangliste (alter Stand zählt 0) ' + JSON.stringify(rang));
+    // ab 3.60: Monatsrückblick (Uhr auf den 3. des Monats gestellt, Trainings im Vormonat)
+    const monat = await p.evaluate(() => { const K = window.__kb, S = K.S, d = new Date(); d.setDate(3); d.setHours(10); const echt = Date.now, t0 = d.getTime(); Date.now = () => t0;
+      const v = new Date(d.getFullYear(), d.getMonth() - 1, 10).getTime();
+      for (let i = 0; i < 3; i++) S.db.trainings['mo' + i] = { id: 'mo' + i, t: v, start: v + i * 864e5, ende: v + i * 864e5 + 3600e3, name: 'X', uebungen: [{ u: 'kniebeugen', saetze: Array.from({ length: 12 }, () => ({ kg: 100, wdh: 10, art: 'n', ok: true })) }] };
+      S.db.einst.monatGesehen = null; K.zeige('training'); const el = document.querySelector('[data-k="monat-karte"]'), txt = el ? el.textContent : '';
+      Date.now = echt; for (let i = 0; i < 3; i++) delete S.db.trainings['mo' + i]; return txt; });
+    ok(/Dein /.test(monat) && /\d+\s*Trainings/.test(monat) && /Tonnen/.test(monat) && /Kniebeugen/.test(monat), breite + ' px: Monatsrückblick ' + monat);
+    await p.evaluate(() => window.__kb.render());
     // ab 3.58: Satz per Sprache (Spracherkennung nachgebaut)
     const verstanden = await p.evaluate(() => ['80 Kilo 8 Wiederholungen', '82,5 mal 6', '8 Wiederholungen mit 80 Kilo', 'zwölf Wiederholungen', 'zweiundzwanzig komma 5 Kilo zehn mal', 'Hallo'].map((t) => JSON.stringify(window.__kb.sprachVerstehen(t))));
     ok(JSON.stringify(verstanden) === JSON.stringify(['{"kg":80,"wdh":8}', '{"kg":82.5,"wdh":6}', '{"kg":80,"wdh":8}', '{"kg":null,"wdh":12}', '{"kg":22.5,"wdh":10}', 'null']), breite + ' px: Sprache verstehen ' + JSON.stringify(verstanden));
