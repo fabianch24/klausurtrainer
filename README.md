@@ -8,7 +8,7 @@ Live: https://prufungstrainer.netlify.app · Alles Weitere steht in **Bauplan.md
   Die Website startet auch ohne Netz (`sw.js`, erzeugt von `src/website.py`) und holt neue Inhalte, während sie offen ist.
 - `netlify/functions/ki/` KI-Zentrale (Netlify-Funktion): Anmeldung, kostenlose Modelle (Gemini, Groq, Cloudflare, optional Cerebras und Mistral; Claude und ChatGPT über Puter im Browser),
   Suche in den Unterlagen, Gedächtnis-Netz, Erweiterungen in `plugins/`.
-- `netlify/functions/mcp/` Claude-Anschluss (MCP-Server mit OAuth): Claude nutzt die Modelle, die Suche, das Gedächtnis,
+- Claude-Anschluss (MCP-Server, seit 11.12.2026 im Repo fabianch24/ki-zentrale): Claude nutzt die Modelle, die Suche, das Gedächtnis,
   sieht die GitHub-Abläufe und ändert das Repository ohne PC (`repo_stand`, `repo_lesen`, `repo_aendern`).
 - `werkzeug/vorlesung/neu.mjs` Lernpfad-Automatik: neue Vorlesungsfolien aus Google Drive werden Einheiten
   (`.github/workflows/vorlesungen.yml`, alle 6 Stunden).

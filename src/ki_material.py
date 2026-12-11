@@ -131,7 +131,7 @@ def main():
 
 
 PROJEKT_ZIEL = os.path.join(WURZEL, "netlify", "functions", "ki", "projekt.mjs")
-CODE = ["src/app/[0-9][0-9]-*.js", "src/app/stil.css", "src/app/rumpf.html", "src/*.py", "tests/*.js", "tests/*.mjs", "tests/*.sh", "netlify/functions/ki/kern.mjs", "netlify/functions/ki/ki.mjs", "netlify/functions/mcp/*.mjs", "werkzeug/*/*.mjs", "werkzeug/*/*.js", "werkzeug/*/*.gs"]
+CODE = ["src/app/[0-9][0-9]-*.js", "src/app/stil.css", "src/app/rumpf.html", "src/*.py", "tests/*.js", "tests/*.mjs", "tests/*.sh", "netlify/functions/ki/kern.mjs", "netlify/functions/ki/ki.mjs", "werkzeug/*/*.mjs", "werkzeug/*/*.js", "werkzeug/*/*.gs"]
 
 
 def stuecke_teilen(text, max_zeichen=1200):

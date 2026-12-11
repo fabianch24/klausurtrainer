@@ -18,7 +18,6 @@ node tests/mitlesen_test.mjs # Folie für Folie (ab 5.56)
 node tests/einfach_test.mjs # Einfach erklärt (ab 5.71)
 node tests/semester_test.mjs # Semesterüberblick (ab 5.72)
 node tests/lernen_test.mjs # KI lernt aus Fehlern aller Nutzer (ab 5.59)
-node tests/anschluss_test.mjs
 node -e "const h=require('fs').readFileSync('index.html','utf8'); new Function(h.split('<script>')[1].split('</script>')[0]); console.log('App-Skript: Syntax ok')"
 if [ "$ART" = "voll" ]; then
   T=$(mktemp -d); B=$(mktemp -d)
