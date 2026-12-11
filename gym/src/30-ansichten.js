@@ -217,9 +217,8 @@ function viewStart() {
     leichtKarte(true), // ab 3.54: laufende leichte Woche oben
     wochenKarte(), // ab 3.34 statt der Zeile „Diese Woche …“
     // ab 3.24: Mit Plan ist „Als Nächstes“ die Hauptaktion, ohne Plan das leere Training (vor der Plan-Karte)
-    ...(mitPlan ? [planTeil, knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit")]
-      : [knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "haupt breit"), planTeil]),
-    heuteTeil(), // ab 3.80
+    ...(mitPlan ? [planTeil, knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "zweit breit"), heuteTeil()]
+      : [knopf([ic("plus"), "Leeres Training starten"], () => starteTraining(null), "start-leer", "haupt breit"), heuteTeil(), planTeil]), /* ab 3.80 Vorschlag für heute direkt unter dem Start-Knopf */
     einHinweis(leichtKarte(false), monatKarte(), sicherungKarte()), /* ab 3.78: höchstens ein Hinweis (leichte Woche 3.55, Monat 3.60, Sicherung 3.63) */
     erholungKarte(), // ab 3.39: nach der Hauptaktion, vor den Vorlagen
     // ab 3.24: Vorlagen vor „Essen heute“ (Training ist die Hauptsache der Seite); „Neue Vorlage“ als Textknopf

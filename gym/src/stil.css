@@ -1127,6 +1127,7 @@ h2.abschnitt:has(+ .post-raster), h2.abschnitt:has(+ [data-k=raster-leer]) { mar
 
 /* Leichte Woche (ab 3.54) */
 .leicht-karte { gap: 12px; align-items: center; border-left: 4px solid #0ea5a4; }
+.leicht-karte.stapel { align-items: stretch; } /* ab 3.82: Vorschlagskarte sonst mittig eingerückt */
 .leicht-band { margin: 6px 0 0; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, #0ea5a4 14%, var(--blatt)); color: inherit; }
 
 /* Trainingszeiten im Kalender (ab 3.55) */
