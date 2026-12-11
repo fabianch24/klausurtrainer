@@ -822,6 +822,13 @@ async function beenden(p) { await p.click(k('beenden')); await p.click(k('beende
     await p.waitForFunction((id) => !!window.__kb.S.db.koerper[id] && Object.keys(window.__kb.S.db.koerper).some((x) => x.startsWith('mass-')), bildIds[0]);
     const zurueck = await p.evaluate((id) => new Promise((ok) => setTimeout(() => { const r = indexedDB.open('kb-fotos'); r.onsuccess = () => { const g = r.result.transaction('fotos').objectStore('fotos').get('koerperbild-' + id); g.onsuccess = () => ok(!!g.result); }; }, 300)), bildIds[0]);
     ok(zurueck, breite + ' px: Sicherung laden stellt Foto und Körpermaße wieder her');
+    // ab 3.67: Karten ausblenden
+    await p.click(k('karte-woche'));
+    ok(JSON.stringify(await p.evaluate(() => window.__kb.S.db.einst.aus)) === '["woche"]' && (await layout(p)).length === 0, breite + ' px: Karte in den Einstellungen ausgeblendet');
+    await p.evaluate(() => window.__kb.zeige('training')); await p.waitForSelector(k('start-leer'));
+    ok(!(await p.$(k('woche'))), breite + ' px: ausgeblendete Wochenziel-Karte fehlt auf der Startseite');
+    await p.evaluate(() => window.__kb.zeige('mehr')); await p.waitForSelector(k('karte-woche')); await p.click(k('karte-woche'));
+    ok(JSON.stringify(await p.evaluate(() => window.__kb.S.db.einst.aus)) === '[]', breite + ' px: Karte wieder eingeblendet');
     // ab 3.55: Trainingszeiten als .ics
     await p.click(k('kal-tag-2')); await p.click(k('kal-tag-1')); await p.fill(k('kal-zeit'), '07:30'); await p.dispatchEvent(k('kal-zeit'), 'change');
     const [ics] = await Promise.all([p.waitForEvent('download'), p.click(k('kal-speichern'))]);

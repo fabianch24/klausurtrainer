@@ -60,6 +60,7 @@ function zielRing(n, ziel) {
   return svg;
 }
 function wochenKarte() {
+  if (karteAus("woche")) return null; // ab 3.67 ausblendbar
   const { n, tage } = wocheStand(), ziel = wochenziel(), serie = serieWochen(), rest = ziel - n;
   const text = n >= ziel ? (n > ziel ? "Ziel übertroffen. Stark!" : "Wochenziel geschafft. Stark!") : n ? "Noch " + rest + (rest === 1 ? " Training" : " Trainings") + " bis zum Ziel." : "Diese Woche noch kein Training.";
   return h("section", { class: "karte woche-karte", "data-k": "woche" },
@@ -102,6 +103,7 @@ function tonnenVergleich(t) { // anschaulich: Afrikanischer Elefant etwa 6 t, Au
   return "ein guter Anfang";
 }
 function rueckblickKarte() {
+  if (karteAus("rueckblick")) return null; // ab 3.67 ausblendbar
   const j = rueckblickJahr(), r = rueckblickDaten(j); if (!r || r.n < 3) return null;
   return h("button", { type: "button", class: "rueckblick-karte", "data-k": "rueckblick-auf", onclick: () => zeige("rueckblick", { jahr: j }) },
     h("span", { class: "rb-klein" }, "Jahresrückblick"), h("strong", null, "Dein Kraftbuch-Jahr " + j), h("span", { class: "rb-zeile" }, r.n + " Trainings · " + kgText(Math.round(r.tonnen * 10) / 10) + " Tonnen bewegt"), h("span", { class: "rb-pfeil" }, ic("rechts")));
@@ -173,6 +175,7 @@ function niveauStufen(w) {
     : { bankdruecken: [0.5, 0.75, 1, 1.5, 2], kniebeugen: [0.75, 1, 1.5, 2, 2.5], kreuzheben: [1, 1.25, 1.75, 2.5, 3], schulterdruecken: [0.35, 0.55, 0.75, 1, 1.25] };
 }
 function kraftNiveauTeil() {
+  if (karteAus("kraftniveau")) return null; // ab 3.67 ausblendbar
   const E = S.db.einst, w = E.niveau === "w", stufen = niveauStufen(w), namen = ["Anfang", "Einsteiger", "Fortgeschritten", "Stark", "Elite"];
   const kg = gewichte(), koerper = kg.length ? kg[kg.length - 1].kg : 0;
   const zeilen = Object.keys(stufen).map((u) => ({ u, max: rekorde(u).e1rm })).filter((z) => z.max > 0);
@@ -203,6 +206,7 @@ function masseSpeichern(werte) {
   S.masseAuf = false; sichern(); S.hinweis = "Maße für heute gespeichert."; render();
 }
 function masseTeil() {
+  if (karteAus("masse")) return null; // ab 3.67 ausblendbar
   const liste = masseListe(), werte = {}, letzt = {}, erst = {};
   for (const e of liste) for (const [k, v] of Object.entries(e.masse)) { if (!(k in erst)) erst[k] = { v, datum: e.datum }; letzt[k] = { v, datum: e.datum }; }
   const zeilen = masseFelder().filter(([k]) => letzt[k]);
@@ -233,6 +237,7 @@ function erholung() {
     return { k, prozent: Math.min(100, Math.round((weg / dauer) * 100)), rest: Math.max(0, Math.round(dauer - weg)) }; }).filter((e) => e.prozent < 100).sort((a, b) => a.prozent - b.prozent);
 }
 function erholungKarte() {
+  if (karteAus("erholung")) return null; // ab 3.67 ausblendbar
   const liste = erholung(); if (!liste.length) return null;
   const rest = (h) => h >= 30 ? "noch " + kgText(Math.round(h / 12) / 2) + " Tage" : "noch " + h + " h";
   return h("section", { class: "karte stapel eng erholung-karte", "data-k": "erholung" },
@@ -365,6 +370,7 @@ function wochenZahlen(von, bis) {
   return z;
 }
 function wochenVergleich() {
+  if (karteAus("wochenvergleich")) return null; // ab 3.67 ausblendbar
   const ab = new Date(montag(jetzt())); ab.setHours(0, 0, 0, 0); const jetztT = jetzt(), w = 7 * 864e5, a = wochenZahlen(ab.getTime(), jetztT + 1), b = wochenZahlen(ab.getTime() - w, jetztT - w + 1);
   if (!a.n && !b.n) return null;
   const tag = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"][new Date().getDay()];
@@ -378,6 +384,7 @@ function wochenVergleich() {
 // Wochen-Rangliste unter Freunden (ab 3.49, wie die Bestenliste in Strava-Clubs): aus dem Wochenstand, den jede Person ohnehin teilt
 // (gym/<uid>: woche, saetze, t). Stände von vor diesem Montag zählen als 0. Nur mit mindestens einem Freund, im Reiter Freunde über dem Feed.
 function wochenRangliste() {
+  if (karteAus("rangliste")) return null; // ab 3.67 ausblendbar
   const freunde = ((S.freunde || {}).liste || []).filter((f) => !f.leer && !f.gesperrt); if (!freunde.length || !S.nutzer) return null;
   const ab = new Date(montag(jetzt())); ab.setHours(0, 0, 0, 0); const ich = gymStand();
   const alle = [{ uid: S.nutzer.uid, name: meinName(), woche: ich.woche, saetze: ich.saetze, ich: true }, ...freunde.map((f) => ({ uid: f.uid, name: f.name || "Freund", woche: (f.t || 0) >= ab.getTime() ? f.woche || 0 : 0, saetze: (f.t || 0) >= ab.getTime() ? f.saetze || 0 : 0 }))]
@@ -441,6 +448,7 @@ function bildKachel(e, titel) {
     h("figcaption", null, h("strong", null, titel), h("span", { class: "klein leise" }, datumText(e.datum) + (kg ? " · " + kgText(kg) + " kg" : ""))));
 }
 function bilderTeil() {
+  if (karteAus("bilder")) return null; // ab 3.67 ausblendbar
   const liste = bildListe(), neu = liste[liste.length - 1];
   const vorher = liste.find((e) => e.id === S.bildVorher && e !== neu) || (liste.length > 1 ? liste[0] : null);
   const datei = h("input", { type: "file", accept: "image/*", class: "unsichtbar", "data-k": "bild-datei", onchange: (ev) => { const f = ev.target.files && ev.target.files[0]; if (f) bildHinzu(f); } });
@@ -472,6 +480,7 @@ function muskelWochen(anzahl) {
   return wochen;
 }
 function muskelVerlaufTeil() {
+  if (karteAus("muskelverlauf")) return null; // ab 3.67 ausblendbar
   const wochen = muskelWochen(12), aktiv = wochen.filter((w) => w.tr).length; if (aktiv < 3) return null;
   const fertig = wochen.slice(0, -1), erste = fertig.findIndex((w) => w.tr), basis = erste < 0 ? [] : fertig.slice(erste);
   const schnitt = (k) => basis.length ? basis.reduce((s, w) => s + (w.n[k] || 0), 0) / basis.length : 0;
@@ -685,6 +694,7 @@ function monatZahlen(jahr, monat) {
   return { n: trs.length, tonnen, rek, saetze, top: top ? top[0] : null };
 }
 function monatKarte() {
+  if (karteAus("monat")) return null; // ab 3.67 ausblendbar
   const d = new Date(jetzt()); if (d.getDate() > 7) return null;
   const v = new Date(d.getFullYear(), d.getMonth() - 1, 1), schl = v.getFullYear() + "-" + String(v.getMonth() + 1).padStart(2, "0"), E = S.db.einst;
   if (E.monatGesehen === schl) return null; const m = monatZahlen(v.getFullYear(), v.getMonth()); if (m.n < 2) return null;
@@ -750,4 +760,16 @@ function muskelUebungen(k) {
   return h("div", { class: "stapel eng mv-uebungen", "data-k": "mv-uebungen" }, h("strong", { class: "klein" }, "Übungen für " + MUSKEL_NAME[k]),
     ids.length ? ids.map((id) => h("button", { type: "button", class: "zeile mv-ue", "data-k": "mv-ue-" + id, onclick: () => zeige("uebung", { id }) },
       h("span", { class: "dehn" }, uebung(id).name), h("span", { class: "mini leise" }, oft[id] ? oft[id] + "× trainiert" : "neu"), ic("rechts"))) : h("p", { class: "klein leise" }, "Keine passende Übung gefunden."));
+}
+
+// Karten ein- und ausblenden (ab 3.67): Startseite und Fortschritt sind mit der Nachtschicht voll geworden. In den Einstellungen lässt sich
+// jede zusätzliche Karte abschalten (einst.aus = ["erholung", …], geht auf andere Geräte mit).
+function karteAus(k) { const a = S.db && S.db.einst && S.db.einst.aus; return Array.isArray(a) && a.includes(k); }
+function kartenWahlTeil() {
+  const E = S.db.einst, liste = [["woche", "Wochenziel-Ring", "Startseite"], ["erholung", "Erholung der Muskeln", "Startseite"], ["monat", "Monatsrückblick", "Startseite"],
+    ["rueckblick", "Jahresrückblick", "Fortschritt"], ["wochenvergleich", "Woche im Vergleich", "Fortschritt"], ["muskelverlauf", "Muskeln über 12 Wochen", "Fortschritt"],
+    ["kraftniveau", "Kraftniveau", "Fortschritt"], ["masse", "Körpermaße", "Fortschritt"], ["bilder", "Fortschrittsfotos", "Fortschritt"], ["rangliste", "Wochen-Rangliste", "Freunde"]];
+  return h("section", { class: "karte stapel", "data-k": "karten-wahl" }, h("h2", null, "Karten anzeigen"), h("p", { class: "klein leise" }, "Was du nicht brauchst, blendest du hier aus. Deine Daten bleiben erhalten."),
+    liste.map(([k, t, wo]) => h("label", { class: "schalter" }, h("span", { class: "dehn stapel eng" }, h("span", null, t), h("span", { class: "mini leise" }, wo)),
+      h("input", { type: "checkbox", "data-k": "karte-" + k, checked: !karteAus(k), onchange: (e) => { const a = new Set(E.aus || []); if (e.target.checked) a.delete(k); else a.add(k); E.aus = [...a]; E.t = jetzt(); sichern(); render(); } }))));
 }
