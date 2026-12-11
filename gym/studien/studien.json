@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T22:41:34.067Z",
+ "stand": "2026-12-11T00:02:44.291Z",
  "gesucht": "2026-12-08T23:22:12.914Z",
  "eintraege": [
   {
@@ -1137,6 +1137,33 @@
    }
   },
   {
+   "pmid": "42421917",
+   "doi": "10.3389/fnut.2026.1879031",
+   "titel": "Effects of intermittent fasting combined with resistance training on training adaptations: an exploratory multilevel meta-analysis.",
+   "autoren": "Zhang M, Wang S, Wutichat S u. a.",
+   "jahr": 2026,
+   "journal": "Front Nutr",
+   "art": "Metaanalyse",
+   "thema": "ernaehrung",
+   "kern": false,
+   "kurz": "Intervallfasten zusammen mit Krafttraining führt zu ähnlichen Ergebnissen wie Krafttraining ohne Fasten.",
+   "ergebnis": "Die Analyse verglich Intervallfasten kombiniert mit Krafttraining gegenüber reinem Krafttraining. 11 Studien mit 303 Teilnehmenden wurden ausgewertet. Es gab keinen klaren Unterschied bei der Maximalkraft (das höchste Gewicht für genau eine Wiederholung), der Ausdauer der Muskeln, dem Muskelwachstum oder der Schnellkraft.",
+   "praxis": "Du kannst Intervallfasten nutzen, wenn es zu deinem Alltag passt. Es beeinträchtigt deine Fortschritte beim Muskelwachstum und bei der Kraft im Vergleich zum normalen Essen im Schnitt nicht.",
+   "grenzen": "Die derzeitige Datenlage ist noch begrenzt, weshalb weitere gut kontrollierte Studien nötig sind.",
+   "studien": 11,
+   "teilnehmer": 303,
+   "aufgenommen": "2026-12-11",
+   "ki": "gemini-3.6-flash",
+   "pruefer": "gemini-3.5-flash-lite",
+   "fassung": 2,
+   "en": {
+    "kurz": "Intermittent fasting combined with strength training yields similar results to strength training without fasting.",
+    "ergebnis": "The analysis compared intermittent fasting combined with strength training to strength training alone. 11 studies with 303 participants were evaluated. There was no clear difference in maximal strength (the heaviest weight you can lift for one rep), muscle endurance, muscle growth, or power.",
+    "praxis": "You can use intermittent fasting if it fits your daily routine. On average, it does not hurt your progress in muscle growth or strength compared to normal eating.",
+    "grenzen": "The current evidence is still limited, so more well-controlled studies are needed."
+   }
+  },
+  {
    "pmid": "35809162",
    "doi": "10.1007/s40279-022-01716-w",
    "titel": "The Ergogenic Effects of Acute Carbohydrate Feeding on Resistance Exercise Performance: A Systematic Review and Meta-analysis.",
@@ -1520,6 +1547,10 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Teilnehmerzahl mit 0 angegeben, obwohl im Abstract keine Angabe zur Teilnehmerzahl erfolgt; die Zahl ist nicht korrekt."
   },
+  "39953203": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / Tipp, der nicht aus dem Abstract folgt in Praxis ('Wenn du regelmäßig unter Aufsicht Krafttraining machst, kannst du...')"
+  },
   "40028215": {
    "versuche": 3,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter / unerlaubte Begriffe: Verwendung des englischen Fachworts „Hypertrophie“ in der Praxis-Sektion.; Ein Tipp, der nicht aus dem Abstract folgt: Der Satz „Du kannst davon ausgehen, dass du als Frau...“ spricht den Leser direkt an (Du-Form) und formuliert …"
@@ -1548,9 +1579,17 @@
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Verwendung von Statistikbegriffen (SMD) in der Zusammenfassung; Verwendung von englischen Fachwörtern (Squat-Jump) in der Zusammenfassung"
   },
+  "42282453": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Verwendung des englischen Fachworts „Set“ oder hier nicht zutreffend, aber Abkürzungen/Begriffe wie „MaxV“/„SubmaxV“ nicht erklärt, oder das englische Fachwort in der Zusammenfassung „MaxV“ (wurde hier zwar umschrieben, aber im Abstract stehen spezifische Begriffe).; Statistikbegriffe oder …"
+  },
   "42660338": {
    "versuche": 1,
    "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter verwendet: 'Standardabweichungen'; Ein Tipp, der nicht aus dem Abstract folgt oder über ihn hinausgeht bzw. ungenau ist ('für Schnellkraft eher zweimal pro Woche' statt 'low-frequency training (≤2 sessions per week)')"
+  },
+  "42729406": {
+   "versuche": 1,
+   "grund": "Prüfung nicht bestanden: Statistikbegriffe oder englische Fachwörter wie „Signifikanz“ etc. - hier wurden zwar keine verbotenen Begriffe direkt genannt, aber im Praxistipp wird ein Ratschlag gegeben („Du musst keine speziellen Pflanzenstoff-Präparate nehmen...”), der laut Anweisung ein Fehler ist („ein Tipp, der nicht aus …"
   },
   "42924672": {
    "versuche": 1,
@@ -1575,6 +1614,7 @@
   "28040292": "Patienten, Kinder oder Tiere",
   "28366821": "Patienten, Kinder oder Tiere",
   "30192317": "Patienten, Kinder oder Tiere",
+  "30518122": "Patienten, Kinder oder Tiere",
   "31233069": "Patienten, Kinder oder Tiere",
   "31505890": "Patienten, Kinder oder Tiere",
   "32415386": "Patienten, Kinder oder Tiere",
@@ -1588,6 +1628,7 @@
   "34407619": "Patienten, Kinder oder Tiere",
   "34911483": "Patienten, Kinder oder Tiere",
   "34993651": "Patienten, Kinder oder Tiere",
+  "35160137": "KI: Die Arbeit untersucht Menschen mit Schluckstörungen (Oropharyngeale Dysphagie) und ist damit eine medizinische Untersuchung an Patienten.",
   "35248264": "Patienten, Kinder oder Tiere",
   "35273011": "Patienten, Kinder oder Tiere",
   "35411694": "Patienten, Kinder oder Tiere",
@@ -1601,11 +1642,13 @@
   "37196876": "Patienten, Kinder oder Tiere",
   "37254274": "Patienten, Kinder oder Tiere",
   "37400288": "Patienten, Kinder oder Tiere",
+  "37417618": "Patienten, Kinder oder Tiere",
   "37571361": "Patienten, Kinder oder Tiere",
   "37788151": "Patienten, Kinder oder Tiere",
   "37880727": "KI: Die Studie untersucht Patientinnen und Patienten mit Muskel-Skelett-Erkrankungen statt gesunder Erwachsener.",
   "38332806": "Patienten, Kinder oder Tiere",
   "38612975": "Patienten, Kinder oder Tiere",
+  "38970716": "Patienten, Kinder oder Tiere",
   "39368450": "Patienten, Kinder oder Tiere",
   "39567607": "Patienten, Kinder oder Tiere",
   "39572015": "Patienten, Kinder oder Tiere",
@@ -1615,13 +1658,20 @@
   "40456518": "Patienten, Kinder oder Tiere",
   "40469857": "Patienten, Kinder oder Tiere",
   "40493599": "kein Abstract",
+  "40845422": "Patienten, Kinder oder Tiere",
   "40944241": "Patienten, Kinder oder Tiere",
   "40972257": "KI: Die Arbeit untersucht Intensivpatienten auf der Intensivstation unter beatmeten Bedingungen und keine gesunden Erwachsenen.",
+  "41163292": "Patienten, Kinder oder Tiere",
+  "41204079": "Patienten, Kinder oder Tiere",
   "41205420": "Patienten, Kinder oder Tiere",
   "41365305": "Patienten, Kinder oder Tiere",
+  "41525792": "KI: Die Arbeit untersucht auch Jugendliche unter 18 Jahren (ab 15 Jahren).",
+  "41654002": "KI: Die Studie untersucht Personen mit einer Krankheit (Schlafapnoe) und keine gesunden Erwachsenen.",
+  "41663490": "KI: Die Studie untersucht das Rumpftraining bei Rückschlagsportlern für sportartspezifische Leistungen und nicht die allgemeinen Effekte von Krafttraining für …",
   "41877354": "KI: Die Studie untersucht Behandlungen mit Medikamenten gegen Übergewicht oder Adipositas und ist daher nicht für gesundes Krafttraining relevant.",
   "42045298": "KI: Studie untersucht ältere Menschen mit kognitiver Beeinträchtigung, nicht gesunde Erwachsene.",
   "42155970": "Patienten, Kinder oder Tiere",
+  "42484554": "kein Abstract",
   "42698552": "Patienten, Kinder oder Tiere",
   "42904163": "Patienten, Kinder oder Tiere",
   "42906887": "Patienten, Kinder oder Tiere",
@@ -1636,7 +1686,7 @@
   "43128551": "KI: Die Studie untersucht das Ertragen von hohen Fliehkräften bei Kampfpiloten und keine typischen Ziele des Krafttrainings wie Muskelaufbau oder Kraftgewinn."
  },
  "rueckschau": {
-  "tag": "2026-12-10",
-  "start": 440
+  "tag": "2026-12-11",
+  "start": 520
  }
 }
