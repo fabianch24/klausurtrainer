@@ -178,6 +178,62 @@
    "vorne": "Wann steht in der Wortbildung **-heit**, wann **-keit**?",
    "hinten": "Nach einer betonten Silbe steht -heit, nach einer unbetonten -keit.",
    "folie": 23
+  },
+  {
+   "id": "fw1-v7-kz07",
+   "vl": 7,
+   "vorne": "Kopfvererbungsprinzip?",
+   "hinten": "Die morphosyntaktischen Eigenschaften (Wortart, Genus) eines komplexen Wortes werden durch seinen Kopf bestimmt.",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v7-kz08",
+   "vl": 7,
+   "vorne": "Determinativkompositum: Determinans und Determinatum?",
+   "hinten": "Zweites Element = Determinatum (Kopf und Kern), erstes = Determinans, es bestimmt das Determinatum näher (Schul+heft).",
+   "folie": 63
+  },
+  {
+   "id": "fw1-v7-kz09",
+   "vl": 7,
+   "vorne": "Rektionskompositum?",
+   "hinten": "Unterklasse der Determinativkomposita: erstes Glied verhält sich wie Objekt des zweiten (Autofahrer, Mathematiklehrer).",
+   "folie": 64
+  },
+  {
+   "id": "fw1-v7-kz10",
+   "vl": 7,
+   "vorne": "Kopulativkompositum?",
+   "hinten": "Beide Glieder gleichberechtigt (parataktisch): blau-grün, süß-sauer, Strumpfhose.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v7-kz11",
+   "vl": 7,
+   "vorne": "Endozentrisch vs. exozentrisch?",
+   "hinten": "Endozentrisch: Kopf = Kern (Normalfall). Exozentrisch: kernlos (Grünschnabel, Untertasse).",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v7-kz12",
+   "vl": 7,
+   "vorne": "Konversion?",
+   "hinten": "Wortartwechsel ohne Derivationsaffix; Unterart der Derivation ((das) Schreiben, (das) Grün).",
+   "folie": 29
+  },
+  {
+   "id": "fw1-v7-kz13",
+   "vl": 7,
+   "vorne": "Derivation vs. Flexion?",
+   "hinten": "Derivation bildet neue Lemmata (neues Wort), Flexion nur neue Wortformen.",
+   "folie": 16
+  },
+  {
+   "id": "fw1-v7-kz14",
+   "vl": 7,
+   "vorne": "Nenne vier Beschränkungen der Derivation mit Beispiel.",
+   "hinten": "morphologisch (*grün-bar), phonologisch (Berühmtheit/*Berühmtkeit), semantisch (*Gewohne), syntaktisch (*lachbar), lexikalisch/Blockierung (#Stehler).",
+   "folie": 19
   }
  ],
  "fragen": [
@@ -349,6 +405,226 @@
    "mehrfach": true,
    "erklaerung": "Endozentrisch bedeutet Kopf = Kern (*Wildschwein* ist ein Schwein). Exozentrisch bedeutet 'kernlos' (*Grünschnabel* ist kein Schnabel).",
    "folie": 61
+  },
+  {
+   "id": "fw1-v7-fz10",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Wo steht der Kopf bei Derivaten und Komposita im Deutschen?",
+   "antworten": [
+    "Immer am rechten Rand (Kopfparameter: rechts).",
+    "Immer am linken Rand.",
+    "Beim Stamm, nie beim Affix.",
+    "Beim längsten Bestandteil."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 34, 48, 58: Das am weitesten rechts stehende Morphem bestimmt die Wortart (und das Genus). Beispiel: Hausmusik (Femininum) vs. Musikhaus (Neutrum).",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v7-fz11",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist „untragbar“ ein Adjektiv, obwohl das Präfix „un-“ links steht?",
+   "antworten": [
+    "Der Kopf ist das Suffix -bar (rechts); un- bestimmt die Wortart nicht.",
+    "Weil un- immer Adjektive bildet.",
+    "Weil trag ein Adjektivstamm ist.",
+    "Weil Präfixe immer die Wortart bestimmen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 37–39: tragbar ({A}) = trag ({V}) + bar; un- + tragbar. Derivationssuffixe entscheiden über die Wortart, Präfixe nicht unbedingt (ver- steht bei Verb, Nomen und Adjektiv: verlaufen, Verwunderung, verwundbar).",
+   "folie": 39
+  },
+  {
+   "id": "fw1-v7-fz12",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist „Frauchen“ ein Neutrum, obwohl „Frau“ feminin ist?",
+   "antworten": [
+    "Das Suffix -chen ist der Kopf und vererbt sein Genus (Neutrum).",
+    "Weil Verkleinerungen immer zufällig Neutrum sind.",
+    "Weil „Frau“ in Frauchen kein Nomen mehr ist.",
+    "Weil Flexion das Genus ändert."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 47: Suffixe haben nicht nur Wortart-, sondern auch Genusmerkmale. -chen {Neutrum} projiziert sein Genus auf das Derivat (Kopfvererbungsprinzip).",
+   "folie": 47
+  },
+  {
+   "id": "fw1-v7-fz13",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist der Unterschied zwischen Kopf und Kern?",
+   "antworten": [
+    "Der Kopf bestimmt die grammatischen Eigenschaften (Wortart, Genus), der Kern trägt die Grundbedeutung.",
+    "Der Kopf trägt die Bedeutung, der Kern die Grammatik.",
+    "Beide sind immer dasselbe.",
+    "Der Kern steht immer links, der Kopf rechts."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 59–61: Normalfall Kopf = Kern (endozentrisch). Bei kernlosen (exozentrischen) Komposita wie Untertasse, Grünschnabel, Wandervogel ist Kopf ≠ Kern: Untertasse ist keine Art Tasse im Sinne des Kerns.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-v7-fz14",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche der Komposita sind exozentrisch (kernlos)?",
+   "antworten": [
+    "Grünschnabel",
+    "Wandervogel",
+    "Silberfisch",
+    "Hauskatze"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 61: Grünschnabel, Wandervogel, Silberfisch und Untertasse sind kernlos. Eine Hauskatze ist eine Katze (endozentrisch).",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v7-fz15",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was kennzeichnet Possessivkomposita wie „Rotkehlchen“ oder „Dummkopf“?",
+   "antworten": [
+    "Sie sind immer exozentrisch: Das zweite Element ist Kopf, aber nicht Kern.",
+    "Beide Glieder sind gleichberechtigt (parataktisch).",
+    "Das erste Glied verhält sich wie ein Objekt des zweiten.",
+    "Sie entstehen durch Präfigierung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 66. Gleichberechtigt = Kopulativkompositum (F65). Objektartig = Rektionskompositum (F64).",
+   "folie": 66
+  },
+  {
+   "id": "fw1-v7-fz16",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist „*Geverkaufe“ (als Ge-…-e-Nominalisierung) nicht wohlgeformt?",
+   "antworten": [
+    "Ge-…-e verbindet sich nicht mit präfigierten Verben (morphologische Beschränkung).",
+    "Weil verkaufen ein statisches Verb ist.",
+    "Weil -e kein Nominalisierungssuffix ist.",
+    "Weil Verkauf bereits ein Nomen ist."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21: Das Zirkumfix Ge-…-e geht nicht mit Partikelverben oder präfigierten Verben (*Geherumrenne, *Geverkaufe). Auf Folie 22 geht es dagegen um die semantische Beschränkung: nicht mit statischen Verben (*Gewohne, *Gekenne).",
+   "folie": 21
+  },
+  {
+   "id": "fw1-v7-fz17",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche Regel gilt für -heit und -keit?",
+   "antworten": [
+    "Nach betonter Silbe steht -heit, nach unbetonter -keit; nach Schwa-Silbe ist beides möglich.",
+    "-keit steht immer nach Verben.",
+    "-heit bildet nur Adjektive.",
+    "Beide sind frei austauschbar."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 23 (nach Eisenberg 2020): Berühmtheit, Frechheit (betont: -heit); Dankbarkeit, Eitelkeit (unbetont: -keit); Trockenheit/Sicherheit nach Schwa.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v7-fz18",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie ist der Begriff Blockierung (lexikalische Beschränkung) zu verstehen?",
+   "antworten": [
+    "Existiert bereits ein Lemma mit der Bedeutung, ist die Ableitung mit -er blockiert, weil sie redundant wäre (Koch statt #Kocher).",
+    "Ein Affix kann nur einmal pro Wort stehen.",
+    "Ein Wort ist ungrammatisch, weil es phonologisch zu lang ist.",
+    "Ein Stamm darf keine Affixe tragen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 26: Das blockierte Wort kann wohlgeformt sein, ist aber redundant und deshalb nicht im Lexikon (Dieb statt #Stehler).",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v7-fz19",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was sagt der Begriff Produktivität aus?",
+   "antworten": [
+    "Wie wahrscheinlich es ist, dass ein Affix spontan neue Wörter bildet; er ist gradient.",
+    "Ob ein Affix flektiert werden kann.",
+    "Wie viele Silben ein Affix hat.",
+    "Ob ein Wort in der Schriftsprache vorkommt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 27: unproduktiv (-t in Fahrt), gelegentlich (-nis, -tum), produktiv (-ung, -bar, -er; auch chatgpt-bar).",
+   "folie": 27
+  },
+  {
+   "id": "fw1-v7-fz20",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche Aussagen zu Univerbierung und Reduplikation stimmen?",
+   "antworten": [
+    "Aufgrund, anstelle, mithilfe sind aus Präposition und Nomen zusammengewachsen.",
+    "Bei der Univerbierung ist oft unklar, wo der Kopf liegt.",
+    "Hickhack, Mischmasch, Schickimicki zeigen Reduplikation mit phonologischer Variation.",
+    "Reduplikation ist reine Flexion."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folien 67 und 79: Univerbierung = Grammatikalisierungsprozess (Grenzfall der Komposition). Reduplikation = Komposition von Allomorphen mit phonologischer Variation.",
+   "folie": 67
+  },
+  {
+   "id": "fw1-v7-fz21",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Wodurch unterscheidet sich Amalgamierung (Kofferwort) von echter Komposition?",
+   "antworten": [
+    "Teile der Wörter werden verschmolzen oder abgeschnitten (Brunch = breakfast + lunch).",
+    "Es werden zwei vollständige freie Morpheme aneinandergehängt.",
+    "Es wird ein Flexionsaffix ergänzt.",
+    "Es entsteht nur eine neue Wortform."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 78: Brunch, Teuro, Kamelefant; Kontamination: Demokratur. Kurzwörter (Auto, PKW, Schiri, Kripo) sind keine Komposition.",
+   "folie": 78
   }
  ],
  "aussagen": [
@@ -447,6 +723,46 @@
    "wahr": true,
    "erklaerung": "Ein Begriff wie 'Fischfrau' kann je nach Kontext 'Frau eines Fisches', 'Fischverkäuferin' oder 'Sternzeichen Fische' bedeuten.",
    "folie": 76
+  },
+  {
+   "id": "fw1-v7-az11",
+   "vl": 7,
+   "text": "Derivationspräfixe bestimmen die Wortart immer.",
+   "wahr": false,
+   "erklaerung": "Nur Suffixe tun das; ver- steht bei Verben, Nomen und Adjektiven (F34–35).",
+   "folie": 34
+  },
+  {
+   "id": "fw1-v7-az12",
+   "vl": 7,
+   "text": "Flexion bildet neue Wortformen, Komposition ein neues Lemma.",
+   "wahr": true,
+   "erklaerung": "F55.",
+   "folie": 55
+  },
+  {
+   "id": "fw1-v7-az13",
+   "vl": 7,
+   "text": "Rotwein und weinrot haben dieselben grammatischen Eigenschaften.",
+   "wahr": false,
+   "erklaerung": "Rotwein ist Nomen, weinrot Adjektiv (F58).",
+   "folie": 58
+  },
+  {
+   "id": "fw1-v7-az14",
+   "vl": 7,
+   "text": "Das Zirkumfix Ge-…-e bildet auch bei statischen Verben wie „wohnen“ Nomen.",
+   "wahr": false,
+   "erklaerung": "*Gewohne: semantische Beschränkung (F22).",
+   "folie": 22
+  },
+  {
+   "id": "fw1-v7-az15",
+   "vl": 7,
+   "text": "Rotweinglaskiste ist strukturell mehrdeutig.",
+   "wahr": true,
+   "erklaerung": "Kiste für Rotweingläser oder Glaskiste für Rotwein (F70–72).",
+   "folie": 70
   }
  ],
  "reihen": [
