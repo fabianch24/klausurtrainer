@@ -25,7 +25,15 @@ on:
       timezone: "Europe/Berlin"
     - cron: "40 19 * 5,6,7,10,11 *"
       timezone: "Europe/Berlin"
+    # Ab 14.12.2026 (Repos öffentlich, Actions kostenlos): kurzer Abholen-Lauf alle 3 Stunden (nur OLAT, Wächter, neue Vorlesungen, ohne Drive-Wissen und Lernen).
+    # Zusätzlich weckt die KI-Zentrale (Netlify-Funktion abholen-wache) diesen Ablauf mit schnell=true, wenn er über 3 Stunden nicht lief.
+    - cron: "23 */3 * * *"
   workflow_dispatch:
+    inputs:
+      schnell:
+        description: "Kurzer Lauf: nur abholen und neue Vorlesungen, ohne Drive-Wissen und Lernen"
+        required: false
+        default: "false"
 concurrency:
   group: veroeffentlichen
   cancel-in-progress: false
@@ -47,7 +55,7 @@ jobs:
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: eac656a9-cb38-4ca3-a80b-2b7acb5c74a2
       GH_TOKEN: ${{ github.token }}
-      SCHNELL: '0' # kurze Läufe zu den Vorlesungszeiten gibt es seit 11.12.2026 nicht mehr
+      SCHNELL: ${{ ((github.event_name == 'workflow_dispatch' && github.event.inputs.schnell == 'true') || (github.event_name == 'schedule' && github.event.schedule == '23 */3 * * *')) && '1' || '0' }} # ab 14.12.2026 wieder kurze Läufe (nur abholen)
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
