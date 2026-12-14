@@ -1,0 +1,998 @@
+{
+ "saetze": [
+  {
+   "id": "fw1-fe-v201",
+   "typ": "V2",
+   "stufe": 1,
+   "teile": [
+    [
+     "Frau Schulz",
+     "VF"
+    ],
+    [
+     "reist",
+     "LSK"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "ab",
+     "RSK"
+    ]
+   ],
+   "erkl": "Aussagesatz: Genau eine Konstituente („Frau Schulz“) steht im Vorfeld, das finite Verb „reist“ in der linken Satzklammer. Die abgetrennte Partikel „ab“ bildet die rechte Satzklammer, das Nachfeld bleibt leer.",
+   "folie": 50
+  },
+  {
+   "id": "fw1-fe-v202",
+   "typ": "V2",
+   "stufe": 1,
+   "teile": [
+    [
+     "Maria",
+     "VF"
+    ],
+    [
+     "trinkt",
+     "LSK"
+    ],
+    [
+     "gerne",
+     "MF"
+    ],
+    [
+     "Kaffee",
+     "MF"
+    ]
+   ],
+   "erkl": "V2: „Maria“ im Vorfeld, „trinkt“ (finites Verb) in der LSK. Es gibt keinen nicht-finiten Verbteil, deshalb bleiben rechte Satzklammer und Nachfeld leer.",
+   "folie": 41
+  },
+  {
+   "id": "fw1-fe-v203",
+   "typ": "V2",
+   "stufe": 1,
+   "teile": [
+    [
+     "Hans",
+     "VF"
+    ],
+    [
+     "schneidet",
+     "LSK"
+    ],
+    [
+     "seine Fingernägel",
+     "MF"
+    ],
+    [
+     "gerne",
+     "MF"
+    ],
+    [
+     "vor dem Fernseher",
+     "MF"
+    ]
+   ],
+   "erkl": "V2: Vor dem finiten Verb „schneidet“ steht genau eine Konstituente („Hans“). Alles danach bis zur (leeren) rechten Satzklammer gehört zum Mittelfeld.",
+   "folie": 39
+  },
+  {
+   "id": "fw1-fe-v204",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Im Sommer",
+     "VF"
+    ],
+    [
+     "wird",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "reisen",
+     "RSK"
+    ]
+   ],
+   "erkl": "V2 mit Hilfsverb: „wird“ ist das finite Verb (LSK), der Infinitiv „reisen“ steht in der RSK. Im Vorfeld steht hier die Zeitangabe „Im Sommer“ (Topikalisierung), das Subjekt rutscht ins Mittelfeld.",
+   "folie": 44
+  },
+  {
+   "id": "fw1-fe-v205",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Kaffee",
+     "VF"
+    ],
+    [
+     "trinkt",
+     "LSK"
+    ],
+    [
+     "Maria",
+     "MF"
+    ],
+    [
+     "gerne",
+     "MF"
+    ]
+   ],
+   "erkl": "Auch das Objekt kann im Vorfeld stehen. Es steht genau eine Konstituente vor dem finiten Verb: „Kaffee“. Das Subjekt „Maria“ steht im Mittelfeld.",
+   "folie": 41
+  },
+  {
+   "id": "fw1-fe-v206",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Gestern",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "Peter",
+     "MF"
+    ],
+    [
+     "ein Buch",
+     "MF"
+    ],
+    [
+     "gekauft",
+     "RSK"
+    ]
+   ],
+   "erkl": "Perfekt: finites Hilfsverb „hat“ in der LSK, Partizip „gekauft“ in der RSK. Zwischen den Klammern liegt das Mittelfeld.",
+   "folie": 50
+  },
+  {
+   "id": "fw1-fe-v207",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Die Bücher",
+     "VF"
+    ],
+    [
+     "will",
+     "LSK"
+    ],
+    [
+     "der Hans",
+     "MF"
+    ],
+    [
+     "in das Regal",
+     "MF"
+    ],
+    [
+     "stellen",
+     "RSK"
+    ]
+   ],
+   "erkl": "Modalverb: „will“ ist finit (LSK), „stellen“ ist der Infinitiv in der RSK. „Die Bücher“ ist als eine Konstituente im Vorfeld.",
+   "folie": 44
+  },
+  {
+   "id": "fw1-fe-v208",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Der soeben erwärmte Auflauf",
+     "VF"
+    ],
+    [
+     "schmeckt",
+     "LSK"
+    ],
+    [
+     "dem Gast",
+     "MF"
+    ],
+    [
+     "hervorragend",
+     "MF"
+    ]
+   ],
+   "erkl": "Das Vorfeld kann eine beliebig komplexe Konstituente enthalten: „Der soeben erwärmte Auflauf“ ist nur eine Konstituente. Danach folgt das finite Verb.",
+   "folie": 45
+  },
+  {
+   "id": "fw1-fe-v209",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Nach Florenz abreisen",
+     "VF"
+    ],
+    [
+     "wird",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ]
+   ],
+   "erkl": "Auch der nicht-finite Verbteil kann ins Vorfeld wandern („Nach Florenz abreisen“ ist eine Konstituente). Dann bleibt die rechte Satzklammer leer, das finite Verb „wird“ steht an zweiter Stelle.",
+   "folie": 50
+  },
+  {
+   "id": "fw1-fe-v210",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Marianne",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "gestern",
+     "MF"
+    ],
+    [
+     "behauptet",
+     "RSK"
+    ],
+    [
+     "dass Peter ein Buch gekauft hat",
+     "NF"
+    ]
+   ],
+   "erkl": "Komplementsätze stehen meist im Nachfeld, nach der rechten Satzklammer („behauptet“). Im Mittelfeld wären sie markiert (??Marianne hat gestern, dass Peter … gekauft hat, behauptet).",
+   "folie": 55,
+   "ns": {
+    "von": 4,
+    "teile": [
+     [
+      "dass",
+      "LSK"
+     ],
+     [
+      "Peter",
+      "MF"
+     ],
+     [
+      "ein Buch",
+      "MF"
+     ],
+     [
+      "gekauft hat",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: Die Konjunktion „dass“ besetzt die LSK, das finite Verb steht deshalb in der RSK: „gekauft hat“ (Verbletztstellung)."
+   }
+  },
+  {
+   "id": "fw1-fe-v211",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Hans",
+     "VF"
+    ],
+    [
+     "fragt",
+     "LSK"
+    ],
+    [
+     "ob Maria Spanisch lernt",
+     "NF"
+    ]
+   ],
+   "erkl": "Hauptsatz: V2 mit „Hans“ im Vorfeld und „fragt“ in der LSK. Mittelfeld und rechte Satzklammer sind leer, der Nebensatz steht im Nachfeld.",
+   "folie": 63,
+   "ns": {
+    "von": 2,
+    "teile": [
+     [
+      "ob",
+      "LSK"
+     ],
+     [
+      "Maria",
+      "MF"
+     ],
+     [
+      "Spanisch",
+      "MF"
+     ],
+     [
+      "lernt",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „ob“ steht in der LSK, das finite Verb „lernt“ in der RSK."
+   }
+  },
+  {
+   "id": "fw1-fe-v212",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Frau Schulz",
+     "VF"
+    ],
+    [
+     "wird",
+     "LSK"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "gereist sein",
+     "RSK"
+    ]
+   ],
+   "erkl": "Der Verbalkomplex „gereist sein“ steht zusammen in der rechten Satzklammer (so wie „gesehen haben“ in F59). Das finite Verb „wird“ steht in der LSK.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-fe-v101",
+   "typ": "V1",
+   "stufe": 1,
+   "teile": [
+    [
+     "Reist",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "ab",
+     "RSK"
+    ]
+   ],
+   "erkl": "Entscheidungsfrage: Das Vorfeld bleibt leer, das finite Verb steht am Anfang in der linken Satzklammer (V1). Die Partikel „ab“ steht in der RSK.",
+   "folie": 52
+  },
+  {
+   "id": "fw1-fe-v102",
+   "typ": "V1",
+   "stufe": 1,
+   "teile": [
+    [
+     "Lernt",
+     "LSK"
+    ],
+    [
+     "Maria",
+     "MF"
+    ],
+    [
+     "Spanisch",
+     "MF"
+    ]
+   ],
+   "erkl": "V1: leeres Vorfeld, „Lernt“ als finites Verb in der LSK. Alles weitere ist Mittelfeld.",
+   "folie": 63
+  },
+  {
+   "id": "fw1-fe-v103",
+   "typ": "V1",
+   "stufe": 1,
+   "teile": [
+    [
+     "Hat",
+     "LSK"
+    ],
+    [
+     "Peter",
+     "MF"
+    ],
+    [
+     "ein Buch",
+     "MF"
+    ],
+    [
+     "gekauft",
+     "RSK"
+    ]
+   ],
+   "erkl": "V1: „Hat“ (finit) steht in der LSK, das Partizip „gekauft“ in der RSK.",
+   "folie": 52
+  },
+  {
+   "id": "fw1-fe-v104",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Würde",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "abreisen",
+     "RSK"
+    ]
+   ],
+   "erkl": "Entscheidungsfrage mit Hilfsverb: „Würde“ in der LSK, der Infinitiv „abreisen“ in der RSK, das Vorfeld bleibt leer.",
+   "folie": 52
+  },
+  {
+   "id": "fw1-fe-v105",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Muss",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "abreisen",
+     "RSK"
+    ]
+   ],
+   "erkl": "Modalverb als finites Verb in der LSK („Muss“), Infinitiv in der RSK.",
+   "folie": 52
+  },
+  {
+   "id": "fw1-fe-v106",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Hört",
+     "LSK"
+    ],
+    [
+     "mir",
+     "MF"
+    ],
+    [
+     "endlich",
+     "MF"
+    ],
+    [
+     "zu",
+     "RSK"
+    ]
+   ],
+   "erkl": "Imperativ: Verb in der LSK (V1), die abtrennbare Partikel „zu“ steht in der RSK, das Vorfeld bleibt leer.",
+   "folie": 53
+  },
+  {
+   "id": "fw1-fe-v107",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Fahr",
+     "LSK"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "wenn du es dir leisten kannst",
+     "NF"
+    ]
+   ],
+   "erkl": "Imperativ: „Fahr“ in der LSK, Nebensatz im Nachfeld. Die rechte Satzklammer ist leer.",
+   "folie": 53,
+   "ns": {
+    "von": 3,
+    "teile": [
+     [
+      "wenn",
+      "LSK"
+     ],
+     [
+      "du",
+      "MF"
+     ],
+     [
+      "es",
+      "MF"
+     ],
+     [
+      "dir",
+      "MF"
+     ],
+     [
+      "leisten kannst",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „wenn“ in der LSK, das finite Verb am Ende in der RSK („leisten kannst“)."
+   }
+  },
+  {
+   "id": "fw1-fe-v108",
+   "typ": "V1",
+   "stufe": 3,
+   "teile": [
+    [
+     "Pack",
+     "LSK"
+    ],
+    [
+     "die Badehose",
+     "MF"
+    ],
+    [
+     "ein",
+     "RSK"
+    ],
+    [
+     "Du Knilch",
+     "NF"
+    ]
+   ],
+   "erkl": "Imperativ: „Pack“ (LSK), „die Badehose“ im Mittelfeld, die Partikel „ein“ in der RSK. Die Anrede „Du Knilch“ steht im Nachfeld.",
+   "folie": 53
+  },
+  {
+   "id": "fw1-fe-v109",
+   "typ": "V1",
+   "stufe": 3,
+   "teile": [
+    [
+     "Wenn du es dir leisten kannst",
+     "VF"
+    ],
+    [
+     "fahr",
+     "LSK"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ]
+   ],
+   "erkl": "Auch beim Imperativ kann das Vorfeld gefüllt sein: Der Nebensatz „Wenn du es dir leisten kannst“ steht davor. „fahr“ ist das finite Verb in der LSK.",
+   "folie": 54,
+   "ns": {
+    "von": 0,
+    "teile": [
+     [
+      "Wenn",
+      "LSK"
+     ],
+     [
+      "du",
+      "MF"
+     ],
+     [
+      "es",
+      "MF"
+     ],
+     [
+      "dir",
+      "MF"
+     ],
+     [
+      "leisten kannst",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „Wenn“ in der LSK, „leisten kannst“ in der RSK."
+   }
+  },
+  {
+   "id": "fw1-fe-v110",
+   "typ": "V1",
+   "stufe": 3,
+   "teile": [
+    [
+     "Hätte",
+     "LSK"
+    ],
+    [
+     "ich",
+     "MF"
+    ],
+    [
+     "doch nur",
+     "MF"
+    ],
+    [
+     "mehr Geld",
+     "MF"
+    ]
+   ],
+   "erkl": "Wunschsatz mit Verberststellung: „Hätte“ steht in der LSK. Weil dort das finite Verb steht, kann keine Konjunktion (wenn) stehen (komplementäre Distribution, F57–58).",
+   "folie": 58
+  },
+  {
+   "id": "fw1-fe-v111",
+   "typ": "V1",
+   "stufe": 3,
+   "teile": [
+    [
+     "War",
+     "LSK"
+    ],
+    [
+     "das",
+     "MF"
+    ],
+    [
+     "ein schöner Urlaub",
+     "MF"
+    ]
+   ],
+   "erkl": "Ausruf mit Verberststellung (F60): „War“ als finites Verb in der LSK, Vorfeld leer.",
+   "folie": 60
+  },
+  {
+   "id": "fw1-fe-vl01",
+   "typ": "VL",
+   "stufe": 1,
+   "teile": [
+    [
+     "dass",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "reist",
+     "RSK"
+    ]
+   ],
+   "erkl": "Nebensatz: Die Konjunktion „dass“ besetzt die linke Satzklammer. Deshalb steht das finite Verb „reist“ in der rechten Satzklammer (Verbletztstellung).",
+   "folie": 46
+  },
+  {
+   "id": "fw1-fe-vl02",
+   "typ": "VL",
+   "stufe": 1,
+   "teile": [
+    [
+     "ob",
+     "LSK"
+    ],
+    [
+     "Maria",
+     "MF"
+    ],
+    [
+     "Spanisch",
+     "MF"
+    ],
+    [
+     "lernt",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL: „ob“ in der LSK, das finite Verb „lernt“ am Ende in der RSK.",
+   "folie": 63
+  },
+  {
+   "id": "fw1-fe-vl03",
+   "typ": "VL",
+   "stufe": 1,
+   "teile": [
+    [
+     "weil",
+     "LSK"
+    ],
+    [
+     "ich",
+     "MF"
+    ],
+    [
+     "krank",
+     "MF"
+    ],
+    [
+     "war",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL: „weil“ in der LSK, finites Verb „war“ in der RSK. Auch alleinstehende Nebensätze („Weil ich krank war!“) folgen diesem Muster.",
+   "folie": 58
+  },
+  {
+   "id": "fw1-fe-vl04",
+   "typ": "VL",
+   "stufe": 2,
+   "teile": [
+    [
+     "dass",
+     "LSK"
+    ],
+    [
+     "Peter",
+     "MF"
+    ],
+    [
+     "ein Buch",
+     "MF"
+    ],
+    [
+     "gekauft hat",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL: In der RSK steht der ganze Verbalkomplex „gekauft hat“ (Partizip und finites Hilfsverb). Die Konjunktion „dass“ steht in der LSK.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-fe-vl05",
+   "typ": "VL",
+   "stufe": 2,
+   "teile": [
+    [
+     "wenn",
+     "LSK"
+    ],
+    [
+     "er",
+     "MF"
+    ],
+    [
+     "doch nur",
+     "MF"
+    ],
+    [
+     "pünktlich",
+     "MF"
+    ],
+    [
+     "käme",
+     "RSK"
+    ]
+   ],
+   "erkl": "Wunsch-Nebensatz: „wenn“ in der LSK, finites Verb „käme“ in der RSK.",
+   "folie": 58
+  },
+  {
+   "id": "fw1-fe-vl06",
+   "typ": "VL",
+   "stufe": 2,
+   "teile": [
+    [
+     "dass",
+     "LSK"
+    ],
+    [
+     "ich",
+     "MF"
+    ],
+    [
+     "das",
+     "MF"
+    ],
+    [
+     "noch",
+     "MF"
+    ],
+    [
+     "erleben darf",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL: Der Verbalkomplex „erleben darf“ bildet die RSK. Das Vorfeld bleibt leer.",
+   "folie": 58
+  },
+  {
+   "id": "fw1-fe-vl07",
+   "typ": "VL",
+   "stufe": 2,
+   "teile": [
+    [
+     "ob",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "abreisen wird",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL: „ob“ in der LSK, „abreisen wird“ als Verbalkomplex in der RSK.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-fe-vl08",
+   "typ": "VL",
+   "stufe": 3,
+   "teile": [
+    [
+     "wenn",
+     "LSK"
+    ],
+    [
+     "ich",
+     "MF"
+    ],
+    [
+     "doch nur",
+     "MF"
+    ],
+    [
+     "mehr Geld",
+     "MF"
+    ],
+    [
+     "hätte",
+     "RSK"
+    ]
+   ],
+   "erkl": "Mit „wenn“ steht das Verb am Ende (VL). Vergleiche den V1-Wunschsatz „Hätte ich doch nur mehr Geld!“: Konjunktion und finites Verb besetzen nie gemeinsam die LSK (F57–58).",
+   "folie": 58
+  },
+  {
+   "id": "fw1-fe-vl09",
+   "typ": "VL",
+   "stufe": 3,
+   "teile": [
+    [
+     "dass",
+     "LSK"
+    ],
+    [
+     "Frau Schulz",
+     "MF"
+    ],
+    [
+     "im Sommer",
+     "MF"
+    ],
+    [
+     "nach Florenz",
+     "MF"
+    ],
+    [
+     "gereist sein wird",
+     "RSK"
+    ]
+   ],
+   "erkl": "Langer Verbalkomplex in der RSK: „gereist sein wird“ (vgl. „gesehen haben wird“ in F59).",
+   "folie": 59
+  },
+  {
+   "id": "fw1-fe-vl10",
+   "typ": "VL",
+   "stufe": 3,
+   "teile": [
+    [
+     "weil",
+     "LSK"
+    ],
+    [
+     "der Kunde",
+     "MF"
+    ],
+    [
+     "das Bier",
+     "MF"
+    ],
+    [
+     "auf den Tisch",
+     "MF"
+    ],
+    [
+     "gestellt hat",
+     "RSK"
+    ]
+   ],
+   "erkl": "VL mit drei Konstituenten im Mittelfeld; „gestellt hat“ steht gemeinsam in der RSK.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-fe-vl11",
+   "typ": "VL",
+   "stufe": 3,
+   "teile": [
+    [
+     "Immer hübsch",
+     "MF"
+    ],
+    [
+     "die Ohren",
+     "MF"
+    ],
+    [
+     "gespitzt",
+     "RSK"
+    ]
+   ],
+   "erkl": "Ausruf mit Verbendstellung (F60): Es gibt keine Konjunktion, die LSK bleibt leer. Das Partizip „gespitzt“ steht in der RSK.",
+   "folie": 60
+  }
+ ]
+}

@@ -71,7 +71,7 @@ function render() {
   $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
   if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
   // Der Himmel nimmt die Farbe der offenen Prüfung an.
-  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -87,6 +87,7 @@ function render() {
     else if (a.name === "suche") zeige(viewSuche());
     else if (a.name === "blitz" && p) zeige(viewBlitz(p));
     else if (a.name === "leiter" && p) zeige(viewLeiter(p)); // ab 6.07
+    else if (a.name === "felder" && p) zeige(viewFelder(p)); // ab 6.22
     else if (a.name === "druck" && p) zeige(viewDruck(p)); // ab 6.08
     else if (a.name === "sprint" && p) zeige(viewSprint(p));
     else if (a.name === "fehlerheft" && p) zeige(viewFehlerheft(p));
@@ -112,7 +113,7 @@ function zeichneRahmen() {
       h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
   // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
   const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
   $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
@@ -258,7 +259,8 @@ function viewPruefung(p) {
     aktion("buch", "Lernzettel", "alles auf einer Seite", () => geh("lernzettel", { pid: p.id }), "lernzettel"),
     blitzPool(p).length >= 5 ? aktion("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 s wahr oder falsch", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
     sprintPool(p).length >= 5 ? aktion("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Begriffe zuordnen", () => geh("sprint", { pid: p.id }), "sprint-start") : null, // ab 5.79
-    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[p.id] ? "Bestwert Stufe " + leiterRekorde()[p.id] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null)); // ab 6.07
+    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[p.id] ? "Bestwert Stufe " + leiterRekorde()[p.id] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
+    felderSaetze(p).length ? aktion("ziel", "Feldermodell", "V1, V2, VL und Probe", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null)); // ab 6.07
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
   if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>
