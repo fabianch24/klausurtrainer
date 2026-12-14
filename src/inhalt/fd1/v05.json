@@ -100,6 +100,27 @@
    "vorne": "Was fanden Grissmer et al. (2023) zum Leseverstehen?",
    "hinten": "Die Interventionsgruppe erreichte 16 Prozentpunkte höhere Leseverstehensleistungen.",
    "folie": 17
+  },
+  {
+   "id": "fd1-v5-kz10",
+   "vl": 5,
+   "vorne": "Dimensionen der Textverständlichkeit (Sander & Rosebrock)?",
+   "hinten": "Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen, subjektive Zugänglichkeit.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v5-kz11",
+   "vl": 5,
+   "vorne": "Willingham & Lovette?",
+   "hinten": "Textverstehen hängt am meisten vom Vorwissen ab; Strategietrainings ersetzen kein Wissen.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-kz12",
+   "vl": 5,
+   "vorne": "Textverstehen ist Konstruktion?",
+   "hinten": "Leser:innen bauen aktiv Bedeutung auf; Vorwissen/Thema vorab erhöht Verstehen (Bransford & Johnson 1972).",
+   "folie": 8
   }
  ],
  "fragen": [
@@ -282,6 +303,114 @@
    "mehrfach": false,
    "erklaerung": "Auf Folie 20 sind Lesbarkeit der Oberfläche, lokale/globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit gelistet.",
    "folie": 20
+  },
+  {
+   "id": "fd1-v5-fz10",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Dimensionen der Verständlichkeit/Schwierigkeit von Texten nennen Sander & Rosebrock (2016)?",
+   "antworten": [
+    "Lesbarkeit der Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit",
+    "Nur Schriftgröße und Layout",
+    "Nur Wortlänge und Satzlänge",
+    "Nur das Thema"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v5-fz11",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was zeigt das Experiment von Bransford & Johnson (1972) zum Textverstehen?",
+   "antworten": [
+    "Verstehen ist Konstruktion: Wird das Thema vor dem Text genannt, verstehen Leser:innen deutlich mehr (Ø-Score 4,50 gegenüber 2,29 ohne Thema)",
+    "Das Thema danach hilft am meisten",
+    "Alle Gruppen verstehen gleich viel",
+    "Das Thema ist unwichtig"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 8–9: treatment III (Thema vorher) am besten.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v5-fz12",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was ist die Position von Willingham & Lovette (2014)?",
+   "antworten": [
+    "Nur Leseflüssigkeit zählt",
+    "Textverstehen hängt am stärksten vom vorhandenen Wissen ab; Strategietrainings schaffen höchstens Bewusstsein, ersetzen aber kein fehlendes Vorwissen",
+    "Wissen spielt keine Rolle",
+    "Strategietrainings lösen jedes Verstehensproblem"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-fz13",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was besagt die zweite strategietheoretische Erklärung (Konditionalisierung)?",
+   "antworten": [
+    "Strategien sind unwichtig",
+    "Strategiewissen führt automatisch zur Anwendung",
+    "Strategien werden zwar gewusst, aber die situationsangemessene Auswahl und das Zusammenspiel gelingen nicht spontan; es braucht Lernen an Vorbildern (reziprokes Lehren)",
+    "Strategien müssen nicht geübt werden"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-fz14",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was fanden Grissmer et al. (2023) zur Core-Curriculum-Instruktion?",
+   "antworten": [
+    "Nur Daten aus Deutschland",
+    "Nur Mathematikleistungen wurden gemessen",
+    "Eine Längsschnittstudie mit N = 2310 an Core-Knowledge-Schulen in Colorado verglich Leseverstehen mit dem Durchschnitt; Limitationen: Rolle des Elternhauses (Lotterieschulen), Kritik am Wissenskanon, hohe Lehrkraft-Fidelity",
+    "Keine Effekte, keine Kritik"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 17–18.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-fz15",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was gilt zu Lesestrategietrainings?",
+   "antworten": [
+    "Sie wirken nur bei sehr guten Leser:innen",
+    "Es gibt keinerlei Effekte",
+    "In kontrollierten Studien zeigen sich positive Effekte auf das Leseverstehen, doch deutsche Schüler:innen zeigten bei PISA 2018 trotz Strategiewissen Schwächen in der Anwendung",
+    "Sie wirken nur bei Sachtexten"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13 (Suggate 2010; Fukkink/de Glopper 1998; Mayer/Marks 2019).",
+   "folie": 13
   }
  ],
  "aussagen": [
@@ -356,6 +485,22 @@
    "wahr": true,
    "erklaerung": "Folie 20 nennt als sechsten Punkt die 'subjektive Zugänglichkeit'.",
    "folie": 20
+  },
+  {
+   "id": "fd1-v5-az10",
+   "vl": 5,
+   "text": "Das Vorwissen hat kaum Einfluss auf das Textverstehen.",
+   "wahr": false,
+   "erklaerung": "Es hat den stärksten Einfluss (F16).",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-az11",
+   "vl": 5,
+   "text": "Strategietrainings zeigten in kontrollierten Studien positive Effekte.",
+   "wahr": true,
+   "erklaerung": "F13.",
+   "folie": 13
   }
  ],
  "reihen": [

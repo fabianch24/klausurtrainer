@@ -139,3 +139,25 @@ E.F("12", 2, "„Wir haben gestern die Oma aus Hamburg abgeholt.“ Der Satz hat
     ["Semantik", "Phonologie", "Morphologie", "Graphematik", "Phonetik"],
     "Die Semantik untersucht, was Wörter und Sätze bedeuten und wie Mehrdeutigkeiten entstehen.", 56)
 
+
+# --- Ergänzung 14.12.2026: mehr Prüfungsfragen ---
+E.F("z10", 2, 'Wie unterscheidet de Saussure Langue und Parole?', ['Langue: einzelsprachliches Zeichensystem mit Regeln; Parole: individuelles konkretes Sprechen', 'Langue ist das Sprechen, Parole das System', 'Beides sind Dialekte', 'Langue ist Schrift, Parole Laut'], 'Folie 26.', 26)
+E.F("z11", 2, 'Wie viele Sprachen gibt es laut Folie 27 etwa?', ['Keine Einigkeit; meist 4000–5000, Ethnologue listet über 7000', 'Genau 100', 'Etwa 500', 'Ungefähr 20 000'], 'Folie 27.', 27)
+E.F("z12", 3, 'Wann entstehen Konflikte bei der Frage „Sprache oder Dialekt“?', ['Wenn die Kriterien nationale Identität und gegenseitige Verständlichkeit nicht zusammenfallen', 'Wenn es keine Schrift gibt', 'Wenn die Sprecherzahl klein ist', 'Wenn der Dialekt keine Grammatik hat'], 'Folie 28.', 28)
+E.F("z13", 2, 'Welche zwei Grundfragen stellt die generative Linguistik (Chomsky)?', ['Wie ist sprachliches Wissen im Geist repräsentiert, und wie kommt es dort hinein?', 'Wie ändert sich Sprache historisch?', 'Wie wirkt Sprache in der Gesellschaft?', 'Wie übersetzt ein Computer?'], 'Folie 35.', 35)
+E.F("z14", 2, 'Was meint Kreativität in der generativen Linguistik?', ['Die Fähigkeit, unendlich viele neue Sätze zu bilden, bei formalen Grenzen', 'Sprachkunst und Literatur', 'Freies Erfinden von Grammatik', 'Nur Wortneuschöpfung'], 'Folien 36–38.', 36)
+E.F("z15", 2, 'Was meint Systemcharakter der Sprache?', ['Sprache lässt sich als komplexes Regelsystem (Grammatik) mit Subsystemen beschreiben', 'Sprache ist eine Ansammlung von Wörtern', 'Sprache ist zufällig', 'Sprache ist nur Schrift'], 'Folie 39.', 39)
+E.F("z16", 2, 'Was fragt die Lernbarkeit?', ['Wie kann man eine unendliche Sprache lernen? Wohl nicht durch Auswendiglernen aller Sätze', 'Warum Erwachsene Sprachen schlecht lernen', 'Wie viele Wörter ein Kind kennt', 'Wie Schrift gelehrt wird'], 'Folien 40–41.', 41)
+E.F("z17", 2, 'Wofür steht die Pragmalinguistik?', ['Sprache im Dialog und in Situationen; Kommunikation und Sprachverwendung', 'Wortbildung', 'Lautlehre', 'Satzstruktur'], 'Folie 43.', 43)
+E.F("z18", 2, 'Was untersucht die Soziolinguistik?', ['Sprachverwendung je nach sozialer Gruppe; Sprache kodiert gesellschaftliche Unterschiede', 'Spracherwerb beim Kind', 'Lokalisation der Sprache im Gehirn', 'Computermodelle der Sprache'], 'Folie 44.', 44)
+E.F("z19", 2, 'Was untersucht die historische Linguistik?', ['Die Entwicklung der Sprache über die Zeit, z. B. Etymologie', 'Die Verarbeitung im Gehirn', 'Die Sprechhandlung', 'Die Satzstruktur'], 'Folie 45.', 45)
+E.F("z20", 2, 'Welche vier Kernbereiche der Grammatik werden unterschieden (zusätzlich zur Pragmatik)?', ['Phonetik/Phonologie, Morphologie, Syntax, Semantik', 'Graphematik, Rhetorik, Poetik, Stilistik', 'Lexikologie, Etymologie, Soziolinguistik, Pragmatik', 'Phonologie, Syntax, Rhetorik, Poetik'], 'Folie 51: dazu Pragmatik als Sprachverwendung.', 51)
+E.F("z21", 2, 'Womit beschäftigt sich die Morphologie?', ['Mit der Wortstruktur, z. B. Wortbestandteile von „Frühstücksei“', 'Mit Lauten', 'Mit Satzgliedern', 'Mit Bedeutung von Sätzen'], 'Folie 53.', 53)
+E.F("z22", 2, 'Wofür steht die Semantik?', ['Bedeutung von Wörtern und Sätzen, z. B. Mehrdeutigkeiten', 'Wortstellung', 'Sprachverwendung in Situationen', 'Lautbildung'], 'Folie 56.', 56)
+E.K("kz10", 'Langue vs. Parole?', 'Langue: Zeichensystem mit Regeln. Parole: konkretes individuelles Sprechen.', 26)
+E.K("kz11", 'Generative Linguistik: drei Schlagwörter?', 'Kreativität, Systemcharakter, Lernbarkeit.', 36)
+E.K("kz12", 'Kernbereiche der Linguistik?', 'Phonetik/Phonologie, Morphologie, Syntax, Semantik, Pragmatik.', 51)
+E.K("kz13", 'Weitere Herangehensweisen?', 'Pragma-, Sozio-, historische, Psycho-, Neuro-, Computerlinguistik.', 43)
+E.A("az10", 'Die Linguistik beschreibt nur eine Einzelsprache.', False, 'Allgemeine Sprachwissenschaft vergleicht auch Sprachen (F31).', 31)
+E.A("az11", 'Die Pragmatik untersucht die Sprachverwendung.', True, 'Folie 57.', 57)
+E.A("az12", 'Die Zahl der Sprachen weltweit ist unumstritten.', False, 'Keine Einigkeit (F27).', 27)

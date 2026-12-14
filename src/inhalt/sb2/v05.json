@@ -165,6 +165,41 @@
    "vorne": "Handzeichen (F14)",
    "hinten": "Methode, um Zustimmung zu einer Position zu zeigen",
    "folie": 14
+  },
+  {
+   "id": "sb2-v5-kz10",
+   "vl": 5,
+   "vorne": "Lernen vs. Bildung (Hummrich & Kramer 2017)?",
+   "hinten": "Lernen: Wissen und Kompetenzen, messbar. Bildung: Veränderung des Selbst- und Weltverhältnisses, ungewiss.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-kz11",
+   "vl": 5,
+   "vorne": "Humboldt: Kernidee?",
+   "hinten": "Wechselwirkung von Selbst und Welt; Bildung als Selbstzweck; Berliner Universität 1809/10.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-kz12",
+   "vl": 5,
+   "vorne": "Horkheimer zur Bildung?",
+   "hinten": "Hingabe an die Sache, nicht Selbstoptimierung.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-kz13",
+   "vl": 5,
+   "vorne": "Adorno 1971: Kern?",
+   "hinten": "Autonomie als Kraft zur Reflexion, Selbstbestimmung und zum Nicht-Mitmachen.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v5-kz14",
+   "vl": 5,
+   "vorne": "Epistemische Gewalt?",
+   "hinten": "Der Westen setzt sein Wissen als universell und wertet andere Wissensformen ab (dekoloniale Kritik).",
+   "folie": 21
   }
  ],
  "fragen": [
@@ -419,6 +454,168 @@
    "mehrfach": false,
    "erklaerung": "Folien 15 beschreibt Humboldts blinden Fleck; die falschen Antworten sind andere Begriffe aus der Vorlesung.",
    "folie": 15
+  },
+  {
+   "id": "sb2-v5-fz10",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie unterscheiden Hummrich & Kramer (2017) Lernen und Bildung?",
+   "antworten": [
+    "Bildung ist nur Wissensaneignung",
+    "Lernen = Wissensaneignung und Kompetenzaufbau (messbar); Bildung = Veränderung des Selbst- und Weltverhältnisses (ungewiss, nicht vollständig steuerbar)",
+    "Lernen ist ungewiss, Bildung messbar",
+    "Lernen verändert nur das Weltverhältnis"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 9: Ergebnis Lernen: „Ich weiß etwas Neues“; Bildung: „Ich bin anders geworden“.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-fz11",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche drei Merkmale hat Bildung laut Folie 9?",
+   "antworten": [
+    "Individuell, nutzlos, vergänglich",
+    "Nützlich, schnell, standardisiert",
+    "An eine Sache gebunden, in Kontrollprozesse eingebettet, in ihrem Ausgang ungewiss",
+    "Messbar, steuerbar, abschließend"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 9.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-fz12",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was ist die Kernidee Humboldts zur Bildung?",
+   "antworten": [
+    "Bildung ist nur für Eliten gedacht",
+    "Bildung dient der Beschäftigungsfähigkeit",
+    "Bildung ist reine Wissensspeicherung",
+    "Welt- und Selbstverhältnisse verändern sich wechselseitig; Bildung ist Selbstzweck"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11 (Wechselwirkung). Er gründete 1809/10 die Berliner Universität (Einheit von Lehre und Forschung).",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-fz13",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Position steht dem Humboldt’schen Bildungsverständnis gegenüber (Folie 14)?",
+   "antworten": [
+    "Bildung ist unmessbar",
+    "Bildung ist Selbstzweck",
+    "Bildung gehört nur in die Schule",
+    "Bildung muss Beschäftigungsfähigkeit sichern (Bologna-Reform, 1999)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14: Eigenwert (Humboldt) vs. Beschäftigungsfähigkeit (Bologna).",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v5-fz14",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Was bezeichnet die Vorlesung als „blinden Fleck“ Humboldts?",
+   "antworten": [
+    "Humboldt vergaß die Universität",
+    "Das universelle Bildungssubjekt ist europäisch, männlich und bürgerlich gedacht; indigene, orale und kollektive Wissensformen bleiben unsichtbar",
+    "Er schrieb nur über Kinder",
+    "Er lehnte Bildung ab"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15: Bildungstheorie ist nie neutral.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v5-fz15",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Forderung ergibt sich aus Adornos „Erziehung nach Auschwitz“ (1971)?",
+   "antworten": [
+    "Bildung ist unpolitisch",
+    "Bildung muss zu Reflexion, Selbstbestimmung und Nicht-Mitmachen befähigen, nicht zur Anpassung",
+    "Bildung soll auf den Beruf vorbereiten",
+    "Bildung soll Gehorsam üben"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 17: Autonomie im Sinne Kants.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v5-fz16",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was meint Horkheimer mit „sich an die Sache verlieren“?",
+   "antworten": [
+    "Bildung entsteht durch Hingabe und echte Auseinandersetzung mit einer Sache, nicht durch Selbstoptimierung",
+    "Bildung entsteht durch Strafe",
+    "Bildung ist das Auswendiglernen",
+    "Bildung entsteht durch Selbstoptimierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v5-fz17",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was leistet dekoloniale Theorie für die Bildung?",
+   "antworten": [
+    "Sie fordert eine Abschaffung der Schule",
+    "Sie macht sichtbar, wessen Standpunkt als universell gilt, und zeigt die Verwobenheit von Bildungstheorie mit kolonialen Wissensordnungen",
+    "Sie betrifft nur die Hochschule",
+    "Sie ersetzt die Bildungstheorie durch Statistik"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21 (Akbaba & Heinemann, 2023; Lugones, 2010).",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v5-fz18",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Aussage fasst die Folie zu Adressierung, Sozialisation und Differenz zusammen?",
+   "antworten": [
+    "Bildung produziert Differenz, auch wenn sie das nicht will",
+    "Sozialisation findet nur in der Familie statt",
+    "Bildung hebt jede Differenz auf",
+    "Bildung betrifft nur Kognition"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24.",
+   "folie": 24
   }
  ],
  "aussagen": [
@@ -517,6 +714,38 @@
    "wahr": false,
    "erklaerung": "Folie 22 verdeutlicht das Gegenteil – außerschulisches Lernen wird nicht als Bildungskapital gewertet.",
    "folie": 22
+  },
+  {
+   "id": "sb2-v5-az10",
+   "vl": 5,
+   "text": "Bildung ist nach der Vorlesung messbar und vollständig steuerbar.",
+   "wahr": false,
+   "erklaerung": "Bildung ist ungewiss und nicht vollständig steuerbar (F9).",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v5-az11",
+   "vl": 5,
+   "text": "Humboldt sieht Bildung als Selbstzweck.",
+   "wahr": true,
+   "erklaerung": "F11.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v5-az12",
+   "vl": 5,
+   "text": "Bildungstheorien sind immer neutral.",
+   "wahr": false,
+   "erklaerung": "Bildungstheorie trägt die Handschrift ihrer Zeit (F15).",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v5-az13",
+   "vl": 5,
+   "text": "Bildung produziert Differenz, auch wenn sie das nicht will.",
+   "wahr": true,
+   "erklaerung": "F24.",
+   "folie": 24
   }
  ],
  "reihen": [

@@ -136,6 +136,48 @@
    "vorne": "Was meint **produktive Realitätsverarbeitung**?",
    "hinten": "Aktive, dauerhafte und individuelle Auseinandersetzung mit der inneren und äußeren Realität.",
    "folie": "27–29"
+  },
+  {
+   "id": "sb2-v7-kz10",
+   "vl": 7,
+   "vorne": "Durkheim: Sozialisation?",
+   "hinten": "Vergesellschaftung der menschlichen Natur durch Internalisierung von Normen.",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v7-kz11",
+   "vl": 7,
+   "vorne": "Sozialisationsinstanzen: primär/sekundär/tertiär?",
+   "hinten": "Familie / Bildungseinrichtungen / z. B. Freizeit, Medien.",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v7-kz12",
+   "vl": 7,
+   "vorne": "Heimlicher Lehrplan?",
+   "hinten": "Nicht offiziell verankerte Sozialisationseinflüsse der Schule (Regeln, Routinen, Anpassungsstrategien).",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v7-kz13",
+   "vl": 7,
+   "vorne": "Produktive Realitätsverarbeitung?",
+   "hinten": "Aktive, dauerhafte, individuelle Auseinandersetzung mit innerer und äußerer Realität (Hurrelmann & Bauer).",
+   "folie": 29
+  },
+  {
+   "id": "sb2-v7-kz14",
+   "vl": 7,
+   "vorne": "Bandura: Kernaussage?",
+   "hinten": "Lernen am Modell: Aggression wird nachgeahmt; Verhalten kann gelernt, aber nicht gezeigt werden.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v7-kz15",
+   "vl": 7,
+   "vorne": "Dahrendorf: Rollenattribute vs. -verhalten?",
+   "hinten": "Zwei Arten von Ansprüchen an Rollen (Eigenschaften bzw. Verhalten).",
+   "folie": 16
   }
  ],
  "fragen": [
@@ -354,6 +396,204 @@
    "mehrfach": false,
    "erklaerung": "Das Coleman-Boot erklärt den Zusammenhang von Makro-Phänomenen und Mikro-Handlungen von Individuen (F18).",
    "folie": 18
+  },
+  {
+   "id": "sb2-v7-fz10",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie versteht Durkheim Sozialisation?",
+   "antworten": [
+    "Als freie Selbstentfaltung ohne Gesellschaft",
+    "Als Vergesellschaftung der menschlichen Natur durch Internalisierung gesellschaftlicher Normen",
+    "Als Folge von Schulnoten",
+    "Als Ablehnung aller Normen"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 9–11: Er fragte nach sozialer Integration in arbeitsteiligen Industriegesellschaften.",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v7-fz11",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist der homo sociologicus nach Dahrendorf?",
+   "antworten": [
+    "Der Mensch als Träger sozial vorgeformter Rollen am Schnittpunkt von Einzelnem und Gesellschaft",
+    "Ein rein biologisches Wesen",
+    "Ein Tier",
+    "Der Mensch ohne Normen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 15–17: Positionen und Rollen sind nicht an konkrete Individuen gebunden; Ansprüche an Rollen betreffen Rollenverhalten und Rollenattribute.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v7-fz12",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Was stellt das Coleman-Boot (Badewanne) dar?",
+   "antworten": [
+    "Wie gesellschaftliche Phänomene (Makro) über Individualhandlungen (Mikro) mit anderen Phänomenen zusammenhängen: Logik der Situation, der Selektion und der Aggregation",
+    "Die Schulpflicht",
+    "Ein Schiffsmodell",
+    "Die Schulformen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v7-fz13",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was gilt für die Rocky-Experimente von Bandura (1965)?",
+   "antworten": [
+    "Kinder ahmen aggressives Modellverhalten nach; das zeigt Lernen am sozialen Modell, und die Belohnungsankündigung zeigt, dass sie mehr gelernt hatten, als sie spontan zeigten",
+    "Kinder ahmten nie nach",
+    "Es gab keinen Unterschied zwischen den Filmenden",
+    "Nur belohnte Modelle werden gelernt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 21–24: 66 Kinder, drei Filmenden (belohnt, bestraft, keine Konsequenz).",
+   "folie": 22
+  },
+  {
+   "id": "sb2-v7-fz14",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie definieren Hurrelmann & Bauer (2018) soziales Lernen?",
+   "antworten": [
+    "Lernen von Mathematik",
+    "Nur Sprachenlernen",
+    "Lernen im Einzelunterricht",
+    "Aneignung und Verarbeitung von Normen, Erwartungen und Regeln der sozialen und kulturellen Umwelt"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v7-fz15",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Was ist der Paradigmenwechsel in der Sozialisationsforschung?",
+   "antworten": [
+    "Von der Integration des Menschen in die soziale Ordnung hin zur Entwicklung einer autonom handlungsfähigen Persönlichkeit",
+    "Es gab keinen Wechsel",
+    "Von der Persönlichkeit zur Maschine",
+    "Von Freiheit zur Anpassung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v7-fz16",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Annahmen enthält das Modell der produktiven Realitätsverarbeitung?",
+   "antworten": [
+    "Sozialisation endet mit der Schule",
+    "Sozialisation ist ein lebenslanger Prozess; Wechselspiel von inneren Anlagen und äußerer Umwelt; aktive individuelle Aneignung",
+    "Nur die Umwelt zählt",
+    "Der Mensch ist passiv"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 27–30: Individuation und gesellschaftliche Integration sind interdependent.",
+   "folie": 28
+  },
+  {
+   "id": "sb2-v7-fz17",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie werden Instanzen der Sozialisation unterschieden?",
+   "antworten": [
+    "Alle sind gleich",
+    "Primär (Familie), sekundär (Bildungseinrichtungen), tertiär (z. B. Freizeitorganisationen, Medien)",
+    "Primär: Schule; sekundär: Familie",
+    "Nur primär und tertiär"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32.",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v7-fz18",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was kennzeichnet sekundäre Sozialisationsinstanzen?",
+   "antworten": [
+    "Sie sind informell und ungeplant",
+    "Sie sind immer privat",
+    "Sie bestehen nur aus Gleichaltrigen",
+    "Speziell eingerichtete, institutionell verankerte Instanzen mit explizitem Auftrag zur Vermittlung von Wissen, Fähigkeiten und Orientierungen"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 33–34: Kindergarten, Schule, Berufsbildung, Hochschule u. a.",
+   "folie": 33
+  },
+  {
+   "id": "sb2-v7-fz19",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist der heimliche Lehrplan (hidden curriculum)?",
+   "antworten": [
+    "Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen, z. B. soziale Regeln und Routinen",
+    "Der Plan der Schulleitung",
+    "Der offizielle Lehrplan",
+    "Ein geheimer Notenschlüssel"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 37–38: Man lernt auch Unterdrückung von Spontanität und Schülerstrategien für den Schulalltag.",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v7-fz20",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche unintendierten Folgen kann das Leistungsprinzip der Schule haben?",
+   "antworten": [
+    "Motivation orientiert sich an Noten statt an Inhalten; (Miss-)Erfolg beeinflusst Selbstkonzept, Selbstwirksamkeit, Leistungsängstlichkeit und Wohlbefinden",
+    "Keine",
+    "Nur mehr Freizeit",
+    "Nur mehr Kontakt zu den Eltern"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 36 (Haug, 2014).",
+   "folie": 36
   }
  ],
  "aussagen": [
@@ -436,6 +676,38 @@
    "wahr": false,
    "erklaerung": "Das Leistungsprinzip kann unintendierte Einflüsse auf das Selbstkonzept, die Selbstwirksamkeit und das Wohlbefinden haben (F36).",
    "folie": 36
+  },
+  {
+   "id": "sb2-v7-az10",
+   "vl": 7,
+   "text": "Sozialisation ist ein lebenslanger Prozess.",
+   "wahr": true,
+   "erklaerung": "Folie 28.",
+   "folie": 28
+  },
+  {
+   "id": "sb2-v7-az11",
+   "vl": 7,
+   "text": "Sozialisation umfasst nur geplante Einflüsse.",
+   "wahr": false,
+   "erklaerung": "Sie umfasst alle Einflüsse (F41).",
+   "folie": 41
+  },
+  {
+   "id": "sb2-v7-az12",
+   "vl": 7,
+   "text": "Der heimliche Lehrplan steht im offiziellen Lehrplan.",
+   "wahr": false,
+   "erklaerung": "Er steht gerade nicht darin (F37).",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v7-az13",
+   "vl": 7,
+   "text": "Coleman verbindet Makro- und Mikroebene.",
+   "wahr": true,
+   "erklaerung": "Folie 18.",
+   "folie": 18
   }
  ],
  "reihen": [

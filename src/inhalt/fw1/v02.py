@@ -211,3 +211,23 @@ E.R("r01", "Bringe die Prozesse der Lautbildung in die richtige Reihenfolge.",
 E.R("r02", "Ordne die Artikulationsorte von vorn (Lippen) nach hinten (Kehlkopf).",
     ["bilabial", "labiodental", "alveolar", "postalveolar", "palatal", "velar", "uvular", "glottal"],
     "Von den Lippen über Zahndamm und Gaumen bis zur Stimmritze. So ist auch die Konsonantentabelle aufgebaut.", "34–35")
+
+# --- Ergänzung 14.12.2026: mehr Prüfungsfragen ---
+E.F("z10", 2, 'Welche drei Teilbereiche hat die Phonetik?', ['Artikulatorische, akustische und auditive Phonetik', 'Graphematik, Morphologie, Syntax', 'Phonologie, Semantik, Pragmatik', 'Initiation, Phonation, Artikulation'], 'Folien 13–14.', 13)
+E.F("z11", 2, 'Welche Teilbereiche beschreiben die drei Prozesse der Lautbildung?', ['Initiation (Ausatmung), Phonation (Stimmgebung im Larynx), Artikulation (Modifikation im Ansatzrohr)', 'Atmung, Hören, Sprechen', 'Elision, Epenthese, Assimilation', 'Ansatz, Nukleus, Koda'], 'Folie 18.', 18)
+E.F("z12", 2, 'Was ist die Glottis?', ['Die Stimmritze, die Öffnung zwischen den Stimmlippen', 'Der weiche Gaumen', 'Die Zungenspitze', 'Der Kehldeckel'], 'Folie 21.', 21)
+E.F("z13", 2, 'Wodurch unterscheiden sich Vokale und Konsonanten bei der Lautbildung?', ['Bei Vokalen ist das Ansatzrohr offen, bei Konsonanten verengt oder geschlossen', 'Vokale sind immer stimmlos', 'Konsonanten haben keinen Luftstrom', 'Vokale werden nur mit den Lippen gebildet'], 'Folien 23–24.', 23)
+E.F("z14", 2, 'Nach welchen Parametern werden Konsonanten klassifiziert?', ['Artikulationsart, Artikulationsort, Stimmhaftigkeit', 'Vokalhöhe, Lippenrundung, Gespanntheit', 'Länge, Betonung, Tonhöhe', 'Ansatz, Nukleus, Koda'], 'Folien 25, 33.', 33)
+E.F("z15", 2, 'Nach welchen vier Parametern werden Vokale klassifiziert?', ['Vertikale Zungenlage, horizontale Zungenlage, Lippenrundung, gespannt/ungespannt', 'Artikulationsort, -art, Stimmhaftigkeit, Nasalität', 'Betonung, Länge, Ansatz, Koda', 'Frequenz, Lautstärke, Dauer, Tonhöhe'], 'Folie 44.', 44)
+E.F("z16", 2, 'Was bestimmt, ob ein Nasal entsteht?', ['Das gesenkte Velum: die Luft strömt durch die Nase', 'Die Stimmlippen sind geschlossen', 'Die Lippen sind gerundet', 'Der Kehlkopf ist gehoben'], 'Folie 39.', 39)
+E.F("z17", 2, 'Welche Nasale gibt es im Deutschen?', ['[m], [n] und [ŋ]', 'Nur [n]', '[m], [l], [r]', '[b], [d], [g]'], 'Folien 39–40: [ŋ] erscheint nicht am Wortanfang.', 40)
+E.F("z18", 2, 'Was sind Obstruenten, was Sonoranten?', ['Obstruenten: Hemmnis wird überwunden (Plosive, Frikative); Sonoranten: Nasale, Liquide, Vokale', 'Obstruenten sind Vokale, Sonoranten Konsonanten', 'Beide bezeichnen Plosive', 'Obstruenten sind immer stimmhaft'], 'Folie 36.', 36)
+E.F("z19", 2, 'Wie viele Vokale hat das Deutsche (phonetisch gezählt)?', ['Etwa 17 Vokale, obwohl es nur 8 Vokalbuchstaben gibt', 'Genau 8', 'Genau 5', 'Über 40'], 'Folie 43.', 43)
+E.F("z20", 2, 'Warum braucht man das IPA?', ['Buchstaben repräsentieren Laute nur mangelhaft (z. B. Manie vs. Folie), das IPA ist für alle Sprachen einheitlich', 'Weil Lautschrift schneller zu schreiben ist', 'Weil Buchstaben im Deutschen eindeutig sind', 'Weil es nur Vokale beschreibt'], 'Folien 30–31.', 31)
+E.F("z21", 2, 'Wie lautet die Aufgabe der Phonologie im Vergleich zur Phonetik?', ['Phonetik: Bildung und Eigenschaften von Lauten; Phonologie: Wie Laute verstanden werden und bedeutungsunterscheidend wirken', 'Beide untersuchen dasselbe', 'Phonologie misst Schallwellen', 'Phonetik untersucht Bedeutung'], 'Folien 10–11 und F47.', 11)
+E.F("z22", 2, 'Was beschreibt die akustische Phonetik?', ['Die physikalischen Eigenschaften des Schallsignals (z. B. Frequenz, Amplitude)', 'Die Bildung der Laute im Mund', 'Die Wahrnehmung im Ohr', 'Die Bedeutung von Lauten'], 'Folie 14.', 14)
+E.K("kz10", 'Phonetik: drei Teilbereiche?', 'Artikulatorisch, akustisch, auditiv.', 13)
+E.K("kz11", 'Prozesse der Lautbildung?', 'Initiation → Phonation → Artikulation.', 18)
+E.K("kz12", 'Konsonantenparameter?', 'Artikulationsart, Artikulationsort, Stimmhaftigkeit.', 33)
+E.K("kz13", 'Vokalparameter?', 'Zungenhöhe, Zungenlage vorn/hinten, Lippenrundung, gespannt/ungespannt.', 44)
+E.K("kz14", 'Obstruenten vs. Sonoranten?', 'Obstruenten: Plosive, Frikative (Hemmnis). Sonoranten: Nasale, Liquide, Vokale.', 36)

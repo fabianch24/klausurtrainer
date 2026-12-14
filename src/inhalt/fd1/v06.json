@@ -120,6 +120,41 @@
    "vorne": "Was passiert laut Meier (2019), wenn Lehrkräfte die Arbeit mit Antolin kontrollieren?",
    "hinten": "Die Genussorientierung wird von Leistungsorientierung überlagert.",
    "folie": 31
+  },
+  {
+   "id": "fd1-v6-kz10",
+   "vl": 6,
+   "vorne": "Leseanimation vs. Vielleseverfahren?",
+   "hinten": "Leseanimation wirbt fürs Lesen (ohne faktisches Lesen). Vielleseverfahren: viel tatsächliches Lesen mit Begleitung.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-kz11",
+   "vl": 6,
+   "vorne": "Engelskreis des Lesens?",
+   "hinten": "Gute Lesekompetenz führt zu Erfolg, Motivation und mehr Lesen, das die Kompetenz weiter steigert.",
+   "folie": 25
+  },
+  {
+   "id": "fd1-v6-kz12",
+   "vl": 6,
+   "vorne": "SSR?",
+   "hinten": "Sustained Silent Reading: 3 × 20 Min. pro Woche, Buch eigener Wahl, minimale Kontrolle.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v6-kz13",
+   "vl": 6,
+   "vorne": "Lautlesen vs. stilles Lesen bei schwachen Leser:innen?",
+   "hinten": "Lautlesen: deutliche Effekte auf Flüssigkeit und Verstehen; SSR: keine messbaren Effekte.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-kz14",
+   "vl": 6,
+   "vorne": "Ebenen der Lesesozialisation?",
+   "hinten": "Makro: gesellschaftliche Normen. Meso: Familie, Peers, Schule, Klasse, Geschlecht. Mikro: Individuum.",
+   "folie": 13
   }
  ],
  "fragen": [
@@ -338,6 +373,204 @@
    "mehrfach": false,
    "erklaerung": "Wide reading ist ein Grundprinzip von Vielleseverfahren, das auf breiter Lektürevielfalt aufbaut (Folie 29).",
    "folie": 29
+  },
+  {
+   "id": "fd1-v6-fz10",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Ebenen unterscheidet das Modell der Lesesozialisationsinstanzen (F13)?",
+   "antworten": [
+    "Primär, sekundär, tertiär",
+    "Makro (gesellschaftliche Normen), Meso (Familie, Peergroup, Schule, Klasse, Geschlecht), Mikro (Individuum)",
+    "Lokal, regional, national",
+    "Kognitiv, affektiv, motorisch"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 13 und 15.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-fz11",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie hängen Klasse und Lesesozialisation laut Vorlesung zusammen?",
+   "antworten": [
+    "Nur das ökonomische Kapital zählt",
+    "Kinder haben unterschiedliche Chancen, quasi beiläufig kulturelles Kapital zu erwerben und Leser:in zu werden; die Weitergabe inkorporierten kulturellen Kapitals ist laut Bourdieu schwer sichtbar",
+    "Es gibt keinen Zusammenhang",
+    "Klasse wirkt nur auf Mathematikleistungen"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14 (Bourdieu 1979, 1983; Pieper 2019). Vier Kapitalien: ökonomisch, sozial, kulturell, symbolisch.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-fz12",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Geschlechterunterschiede nennt die Vorlesung beim Lesen?",
+   "antworten": [
+    "Nur Jungen lesen",
+    "Unterschiede in Lesequantität und -frequenz, Auswahl der Lesestoffe und eventuell im Lesemodus; sie sind kulturelle Konstruktionen mit Wandel",
+    "Es gibt keine Unterschiede",
+    "Unterschiede sind biologisch festgelegt"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16 (Groeben/Hurrelmann 2004; Methodenkritik beim Lesemodus).",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v6-fz13",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was ist das Problem von Leseanimationsverfahren?",
+   "antworten": [
+    "Sie verbieten Bücher",
+    "Für das Lesen wird geworben, aber nicht faktisch gelesen; eigenständiges Lesen ist voraussetzungsreich, schwache Leser:innen werden nicht erreicht",
+    "Sie sind nur für Sekundarschulen",
+    "Sie sind zu teuer"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 21–22: Ein „schwärmerisch inszenierter Lesezauber“ führt bildungsfernen und schwachen Leser:innen einen Habitus vor, dem sie nicht angehören; naives Verständnis von Lesemotivation.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-fz14",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was beschreibt der „Engelskreis“ des eigenständigen Lesens?",
+   "antworten": [
+    "Einen Lesekreis ohne Wirkung",
+    "Einen Kreis von Büchern",
+    "Einen Stuhlkreis",
+    "Wirkungskette: gute Lesekompetenz, Erfolg, positive Motivation, mehr Lesen, noch bessere Kompetenz (der Teufelskreis umgekehrt)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25 (Erwartungs-Wert-Modell von Möller/Schiefele 2004, F24).",
+   "folie": 25
+  },
+  {
+   "id": "fd1-v6-fz15",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Komponenten zählen im Erwartungs-Wert-Modell zur intrinsischen Lesemotivation?",
+   "antworten": [
+    "Individuelles Interesse (gegenstandsbezogen), tätigkeitsbezogener Wert (Vergnügen)",
+    "Nur Belohnungen",
+    "Nur Zwang",
+    "Nur Noten"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24 und 27.",
+   "folie": 27
+  },
+  {
+   "id": "fd1-v6-fz16",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Prinzipien kennzeichnen Vielleseverfahren?",
+   "antworten": [
+    "Kurze Textmengen",
+    "Nur Lautlesen",
+    "Nur Rechtschreibtraining",
+    "Große Textmengen, Unterstützung durch Begleitung, „wide reading“; z. B. Leseolympiade, Büchertürme, stille Lesezeiten, Antolin"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 29.",
+   "folie": 29
+  },
+  {
+   "id": "fd1-v6-fz17",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was fand Meier (2019) zu Antolin?",
+   "antworten": [
+    "Bei allen Kindern eine deutliche Zunahme",
+    "Keine Studie vorhanden",
+    "Bei 60 % keine Veränderung der intrinsischen Lesemotivation, bei 20 % Rückgang, bei 20 % Zunahme; Genussorientierung wird bei Kontrolle von Leistungsorientierung überlagert",
+    "Bei allen Kindern ein Rückgang"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 31 (7 vierte Klassen).",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-fz18",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie sieht SSR (Sustained Silent Reading) aus?",
+   "antworten": [
+    "Nur gemeinsames Lautlesen",
+    "Freie Lektüre in der Unterrichtszeit, dreimal wöchentlich je 20 Minuten über ein Halbjahr, Buch eigener Wahl, minimale Kontrolle, anregende Buchauswahl",
+    "Nur Vorlesen durch die Lehrkraft",
+    "Täglich 5 Minuten mit Tests"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v6-fz19",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Welche Wirksamkeit zeigen Stille Lesezeiten im Vergleich zu Lautleseverfahren (bei 12–13-jährigen schwachen Leser:innen)?",
+   "antworten": [
+    "Stille Lesezeiten wirken stärker",
+    "Beide wirken gleich",
+    "Stille Lesezeiten: keine messbaren Effekte auf Leseflüssigkeit und Textverstehen; Lautlesen: sehr deutliche Effekte",
+    "Beide ohne Effekt"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 33.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-fz20",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Lesertypen unterscheiden Kelley/Clausen-Grace (2010) im SSR?",
+   "antworten": [
+    "Schnellleser, Langsamleser",
+    "Bücherwürmer, Genre-Leser, Sachtext-Leser, Folgsame Leser, Unmotivierte Leser, Möchtegern-Leser, Überforderte Leser, Als-ob-Leser",
+    "Nur Kinder und Erwachsene",
+    "Nur gute und schlechte Leser"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 34.",
+   "folie": 34
   }
  ],
  "aussagen": [
@@ -420,6 +653,38 @@
    "wahr": true,
    "erklaerung": "Folie 33 belegt die empirischen Erfolge von Lautleseverfahren eindeutig.",
    "folie": 33
+  },
+  {
+   "id": "fd1-v6-az10",
+   "vl": 6,
+   "text": "Leseanimation allein garantiert, dass schwache Leser:innen mehr lesen.",
+   "wahr": false,
+   "erklaerung": "Eigenständiges Lesen ist voraussetzungsreich (F21).",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v6-az11",
+   "vl": 6,
+   "text": "Antolin kann laut Meier (2019) die intrinsische Lesemotivation sinken lassen.",
+   "wahr": true,
+   "erklaerung": "Folie 31.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-az12",
+   "vl": 6,
+   "text": "Lautleseverfahren haben klare empirische Belege für Erfolg.",
+   "wahr": true,
+   "erklaerung": "Folie 33.",
+   "folie": 33
+  },
+  {
+   "id": "fd1-v6-az13",
+   "vl": 6,
+   "text": "Geschlechterunterschiede im Lesen sind unveränderlich.",
+   "wahr": false,
+   "erklaerung": "Historisch wandlungsfähige Konstruktionen (F16).",
+   "folie": 16
   }
  ],
  "reihen": [

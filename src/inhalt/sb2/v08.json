@@ -143,6 +143,41 @@
    "vorne": "Welches Grundproblem der Erziehung betont Merle Hummrich bezüglich sozialer Auslese?",
    "hinten": "Erziehung produziert Differenz, selbst wenn sie dies nicht beabsichtigt, Differenzproduktion",
    "folie": 23
+  },
+  {
+   "id": "sb2-v8-kz10",
+   "vl": 8,
+   "vorne": "Brezinka vs. Mollenhauer/Kron?",
+   "hinten": "Technologie (planmäßige Verhaltensbeeinflussung) vs. Interaktion (Beziehung, Begegnung).",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v8-kz11",
+   "vl": 8,
+   "vorne": "Kants vier Aspekte?",
+   "hinten": "Disziplinierung, Kultivierung, Zivilisierung, Moralisierung.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v8-kz12",
+   "vl": 8,
+   "vorne": "Kants Paradox?",
+   "hinten": "Erziehung braucht Zwang, Ziel ist Freiheit.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v8-kz13",
+   "vl": 8,
+   "vorne": "Helsper: Antinomien?",
+   "hinten": "Nähe–Distanz, Autonomie–Zwang, Einheit–Differenz; nicht auflösbar, nur gestaltbar.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-kz14",
+   "vl": 8,
+   "vorne": "Vaerting?",
+   "hinten": "Erste Pädagogikprofessorin Deutschlands (1923): Geschlechtereigenschaften sind Folge von Herrschaft, nicht Natur.",
+   "folie": 11
   }
  ],
  "fragen": [
@@ -343,6 +378,222 @@
    "mehrfach": false,
    "erklaerung": "Entwicklungen wie Buchdruck, Reformation, Revolution und Nationalstaat machten den Schriftspracherwerb zur Voraussetzung für gesellschaftliche Teilhabe.",
    "folie": 13
+  },
+  {
+   "id": "sb2-v8-fz10",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Wie versteht Brezinka Erziehung?",
+   "antworten": [
+    "Als zufällige Entwicklung",
+    "Als Selbstbildung",
+    "Als Begegnung ohne Einwirkung",
+    "Als Technologie: gezielte Verhaltensbeeinflussung, planmäßige Einwirkung, lehr- und messbar"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 7. Mollenhauer/Kron: Erziehung als Interaktion, Kind als mitgestaltendes Subjekt, nicht vollständig kontrollierbar.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v8-fz11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was ist die Position von Mollenhauer und Kron?",
+   "antworten": [
+    "Erziehung als Interaktion: wechselseitiger Beziehungsprozess, Begegnung statt Einwirkung",
+    "Erziehung als Technologie",
+    "Erziehung ist nicht möglich",
+    "Erziehung ist nur Wissensvermittlung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 7.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v8-fz12",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche vier Aspekte der Erziehung nennt Kant (1803)?",
+   "antworten": [
+    "Disziplinierung, Kultivierung, Zivilisierung, Moralisierung",
+    "Wissen, Können, Wollen, Dürfen",
+    "Fordern, Fördern, Loben, Strafen",
+    "Lernen, Üben, Wiederholen, Prüfen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 14–15.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v8-fz13",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was bedeutet Kants Aspekt der Zivilisierung?",
+   "antworten": [
+    "Entwicklung des vernünftig-sittlichen Menschen",
+    "Anpassung an gesellschaftliche Normen, Teilhabe an Kultur und Gemeinschaft",
+    "Erwerb von Fertigkeiten",
+    "Bezähmung der Rohheit"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15. Disziplinierung = Bezähmung der Rohheit; Kultivierung = Fertigkeiten; Moralisierung = vernünftig-sittlicher Mensch.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v8-fz14",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was ist Kants Grundparadox der Erziehung?",
+   "antworten": [
+    "Es gibt kein Paradox",
+    "Erziehung ist Wissen ohne Ziel",
+    "Erziehung braucht Zwang, aber ihr Ziel ist Freiheit („Wie kultiviere ich die Freiheit bei dem Zwange?“)",
+    "Erziehung ist nur Strafe"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v8-fz15",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Entwicklungen machen Erziehung um 1803 zur gesellschaftlichen Notwendigkeit?",
+   "antworten": [
+    "Buchdruck, Reformation, Nationalstaat, Kolonialismus, Revolution; Schriftspracherwerb wird zur Voraussetzung für Teilhabe",
+    "Die Erfindung des Fernsehens",
+    "Die Digitalisierung",
+    "Nur der Buchdruck"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13.",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v8-fz16",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Was gehört zur Kritik an Kants Erziehungsdenken („Wessen Freiheit?“)?",
+   "antworten": [
+    "Er verlangte Gleichheit aller",
+    "Er lehnte Erziehung ab",
+    "Er schrieb nur über Technik",
+    "Frauen, Kinder und Menschen anderer Kulturen kommen als Subjekte nicht vor (koloniale Logik des „Zivilisierens“)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 17.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v8-fz17",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was meint Vaerting (1923) mit „weibliche“ und „männliche“ Eigenschaften?",
+   "antworten": [
+    "Sie sind unveränderlich",
+    "Sie sind unwichtig",
+    "Sie sind nicht naturgegeben, sondern Eigenschaften der Beherrschten und der Herrschenden; Erziehungssysteme reproduzieren Herrschaftsverhältnisse",
+    "Sie sind angeboren"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11. Vaerting war die erste Pädagogikprofessorin Deutschlands (Jena, 1923).",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v8-fz18",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was sind die Antinomien der Erziehung nach Helsper (2021)?",
+   "antworten": [
+    "Lösbare Probleme",
+    "Widersprüche wie Nähe–Distanz, Autonomie–Zwang, Einheit–Differenz, die sich nicht auflösen, sondern nur gestalten lassen",
+    "Strafen und Belohnungen",
+    "Fehler, die man vermeiden kann"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21: Erziehung ist immer Machtbeziehung.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-fz19",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was bedeutet Adressierung bei Thompson?",
+   "antworten": [
+    "Das Schreiben von Briefen",
+    "Wir werden durch Erziehung als jemand angerufen („Du bist jemand, der lernt / schwierig ist / dazugehört“)",
+    "Die Adresse der Schule",
+    "Das Verteilen von Noten"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 23 (Subjektivation); Erziehung produziert Differenz, auch wenn sie es nicht will.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v8-fz20",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussage zu Bourdieu (1998) passt zur Folie 21?",
+   "antworten": [
+    "Schule wertet nur Leistung",
+    "Schule ist völlig neutral",
+    "Was in der Schule als Bildung gilt, ist nie neutral; sie belohnt, was bestimmte Kinder mitbringen",
+    "Kulturelles Kapital ist unwichtig"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21.",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-fz21",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Befund nennt die INTAKT-Studie (Prengel) auf Folie 3?",
+   "antworten": [
+    "100 % sind verletzend",
+    "5 % der Interaktionen",
+    "Keine Verletzungen",
+    "25 % der pädagogischen Interaktionen sind mit psychischen Verletzungen verbunden"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 3.",
+   "folie": 3
   }
  ],
  "aussagen": [
@@ -425,6 +676,38 @@
    "wahr": false,
    "erklaerung": "Kants Schrift „Über Pädagogik“ stammt aus dem Jahr 1803. 1923 wurde Mathilde Vaerting Professorin in Jena.",
    "folie": "11–13"
+  },
+  {
+   "id": "sb2-v8-az10",
+   "vl": 8,
+   "text": "Erziehung findet nach Helsper immer zwischen Gleichen statt.",
+   "wahr": false,
+   "erklaerung": "Sie ist immer Machtbeziehung (F21).",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v8-az11",
+   "vl": 8,
+   "text": "Kant verlangt, den Menschen durch Erziehung zur Moralisierung zu führen.",
+   "wahr": true,
+   "erklaerung": "F14–15.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v8-az12",
+   "vl": 8,
+   "text": "Erziehung produziert Differenz, auch wenn sie das nicht will.",
+   "wahr": true,
+   "erklaerung": "F23.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v8-az13",
+   "vl": 8,
+   "text": "Nach Mollenhauer ist Erziehung vollständig kontrollierbar.",
+   "wahr": false,
+   "erklaerung": "Sie ist nicht vollständig kontrollierbar (F7).",
+   "folie": 7
   }
  ],
  "reihen": [
