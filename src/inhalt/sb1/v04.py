@@ -3,6 +3,13 @@ from hilfe import einheit
 E = einheit("sb1", 4)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Wartezeit** nach Fragen: weniger als 3 Sekunden ist üblich, mehr bringt bessere Beteiligung und Antworten (F18–20).
+- Die **drei Sichtweisen auf Lernen** unterscheiden: Black Box (klassisch/operant), Piaget (Aufbau), Wygotski (im Austausch) (F24–56).
+- **Piaget**: Assimilation und Akkomodation, kognitive Umstrukturierung an Beispielen erkennen (F28–35).
+- **Wygotski**: Zone der proximalen Entwicklung, Internalisation, **Scaffolding** und **Fading** (F40–47).
+- Die **vier Prinzipien** konstruktivistischer Lerntheorien für den Unterricht (F49–54).
+
 ### Abruf braucht Zeit
 - Die typische **Wartezeit** nach Lehrerfragen beträgt meistens **weniger als 3 Sekunden** (F18).
 - Längere Wartezeit (Cazden, 2001; F20): **mehr Beteiligung**, **bessere Antworten**, **komplexere Lehrerfragen**, **mehr Flexibilität** im Unterricht. Die Kinder brauchen Zeit, um zu verarbeiten und an Vorwissen anzuknüpfen.

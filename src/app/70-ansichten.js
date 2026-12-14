@@ -79,7 +79,7 @@ function render() {
   else {
     const a = S.ansicht || {}, p = a.pid && pruefung(a.pid);
     if (a.name === "pruefung" && p) zeige(viewPruefung(p));
-    else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr));
+    else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr, a.danach));
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
@@ -264,6 +264,9 @@ function viewPruefung(p) {
   if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>
     h("button", { "data-k": "tab-" + m.id, "aria-pressed": m.id === mid ? "true" : "false", onclick: () => { ls.set("kt-mid", m.id); S.offen = {}; render(); } },
       h("span", null, teilName(m, true)), m.code ? h("small", null, m.code) : null))));
+  out.push(h("div", { class: "pfad-opt" },
+    h("label", null, h("span", null, "Zusammenfassung vor den Fragen lesen"), schalter(vorlesenAn(), () => { setzeOpt({ vorlesen: !vorlesenAn() }); }, "opt-vorlesen", "Zusammenfassung vor den Fragen lesen")),
+    h("label", null, h("span", null, "Karteikarten im Lernpfad zeigen"), schalter(kartenAn(), () => { S.opt.karten = !kartenAn(); einheitenNeuBauen(); setzeOpt({}); }, "opt-karten", "Karteikarten im Lernpfad zeigen"))));
   const next = naechsteLektion(p, mid), nextKey = next && next.E.mid === mid ? lektKey(next.E.mid, next.E.nr, next.l.lid) : null;
   // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
   const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
@@ -372,19 +375,20 @@ function folienKnoepfe(v) {
     target: "_blank", rel: "noopener", title: d.name, "data-k": "folien-pdf-" + i }, ic("heft"),
     v.pdf.length > 1 ? "Folien: " + d.name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, "") : "Offizielle Folien (PDF)")));
 }
-function viewRecap(p, m, nr) {
+function viewRecap(p, m, nr, danach) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
   const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(v.mitlesen && v.mitlesen.length && S.opt.mitlesen);
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
-    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel)),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
+      danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
     folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : lueckenZeile(m, nr), folienweise ? null : einfachBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
-    knopf(gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E), "gelesen", "gross breit"),
+    knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
 }
 

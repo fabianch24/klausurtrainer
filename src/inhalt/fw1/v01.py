@@ -4,6 +4,12 @@ E = einheit("fw1", 1)
 # Entfallene IDs (nicht neu vergeben): fw1-v1-r01
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Sprache** definieren, Langue und Parole (de Saussure) unterscheiden, „Sprache oder Dialekt?“ diskutieren (F23–28).
+- **Linguistik** als Wissenschaft der natürlichen menschlichen Sprache; **generative Linguistik** (Kreativität, Systemcharakter, Lernbarkeit) (F31–43).
+- Weitere Herangehensweisen: Pragma-, Sozio-, historische, Psycho-, Neuro- und Computerlinguistik kurz zuordnen (F43–48).
+- Die **Kernbereiche**: Phonetik/Phonologie, Morphologie, Syntax, Semantik, Pragmatik (F51).
+
 ### Was ist Sprache?
 - **Sprache** ist nach Bußmann (2008) ein Mittel zum Ausdruck und Austausch von Gedanken und zum Weitergeben von Wissen. Sie beruht auf kognitiven Prozessen, ist gesellschaftlich bedingt und verändert sich historisch (F23).
 - Das Wort „Sprache“ meint je nach Satz etwas anderes, zum Beispiel Einzelsprache (Fremdsprache), Sprachstil (Sprache Goethes) oder ein künstliches Zeichensystem (Programmiersprache) (F24–25).

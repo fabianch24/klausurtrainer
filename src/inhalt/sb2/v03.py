@@ -3,6 +3,12 @@ from hilfe import einheit
 E = einheit("sb2", 3)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- Die **drei Erklärungsfaktoren** für unterschiedliche Bildungssysteme: sozio-ökonomische Faktoren, politische Akteure, Institutionen (F4–5).
+- **Sozio-ökonomisch**: Demographie, Wagners Gesetz, technologischer Wandel (Routinisierbarkeit), Frauenerwerbstätigkeit, Henne-Ei-Problem (F8–31).
+- **Politische Akteure**: Parteiendifferenztheorie, öffentliche Meinung und Salienz, Lehrergewerkschaften, Kirchen, internationale Organisationen (F39–52).
+- **Institutionen**: Mehrebenensysteme, Korporatismus, Pfadabhängigkeit, Wahlsysteme (F48–60).
+
 ### Warum unterscheiden sich Bildungssysteme?
 :::matrix Beispiel Deutschland und Schweden (F4)
  | Deutschland | Schweden

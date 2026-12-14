@@ -4,6 +4,10 @@ E = einheit("sb1", 1)
 # Entfallene IDs (nicht neu vergeben): sb1-v1-k05, sb1-v1-k06, sb1-v1-k07, sb1-v1-k08, sb1-v1-k09, sb1-v1-k10, sb1-v1-k11, sb1-v1-k12, sb1-v1-a01, sb1-v1-a02, sb1-v1-a03, sb1-v1-a06, sb1-v1-a07, sb1-v1-03, sb1-v1-04, sb1-v1-02
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- Die vier Bereiche der Bildungswissenschaften nach KMK (2004) nennen und die Definition wiedererkennen.
+- Das Berufsbild der Lehrkraft als „Fachleute für das Lernen“ (2001) beschreiben.
+
 ### Lehrkräfte als „Fachleute für das Lernen“
 - Kernaufgaben: **Planung, Organisation und Reflexion** von Lehr- und Lernprozessen sowie ihre **individuelle Bewertung** und **systematische Evaluation** (Gemeinsame Erklärung KMK und Gewerkschaften, 2001; F12).
 - Nötig sind fachwissenschaftliche, pädagogisch-didaktische und soziologisch-psychologische Kompetenzen sowie **kommunikative und soziale Fähigkeiten** (F12).

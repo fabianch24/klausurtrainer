@@ -3,6 +3,13 @@ from hilfe import einheit
 E = einheit("sb1", 3)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Lernen** definieren (überdauernde Änderung im Verhaltenspotenzial durch Erfahrung) und von Reifung, Fluktuation und Degeneration abgrenzen (F11).
+- **Gedächtnisformen** (episodisch, semantisch, prozedural) an Beispielen erkennen (F15).
+- **Mehr-Speicher-Modell**: Sensorisches Register, Arbeitsgedächtnis, Langzeitgedächtnis nach Zeit, Kapazität und Fokus unterscheiden (F20–36).
+- **Cognitive Load** (Sweller): was die Belastung steuert, reduziert und verstärkt (F27).
+- **Aktive Informationsverarbeitung**: Aufmerksamkeit, Lernstrategien (Wiederholen, Organisieren, Elaborieren) bewerten, **Metakognition** (Planung, Überwachung, Bewertung, Regulation) (F39–53).
+
 ### Was ist Lernen?
 - Lernen ist ein Prozess, bei dem es zu **überdauernden Änderungen im Verhaltenspotenzial als Folge von Erfahrungen** kommt (Hasselhorn & Gold, 2022, S. 35; F11).
 - Abgrenzen von **Fluktuation** (kurzfristige Schwankung) und von **Reifung oder Degeneration** (nicht durch Erfahrung). Das Gelernte muss nicht immer im Verhalten sichtbar sein (F11).

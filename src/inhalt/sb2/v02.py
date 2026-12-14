@@ -3,6 +3,14 @@ from hilfe import einheit
 E = einheit("sb2", 2)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Bildungssystem** definieren (Gefüge aller Bildungsinstitutionen eines Staates, Mehrebenensystem) (F7).
+- Die **drei Dimensionen** des Vergleichs: Enrollment, Bildungsausgaben, Bildungsorganisation (Governance) (F8, F54).
+- **Bildungsexpansion**: Primar im 19., Sekundar im 20. Jh., Hochschulen in der 2. Hälfte des 20. Jh.; Tertiarisierung; duale Ausbildung (F18).
+- **Bildungsausgaben**: öffentlich vs. privat, wo private Ausgaben anfallen (F20–29).
+- **Governance**: Tracking (je früher, desto größer der Einfluss des Elternhauses), Dezentralisierung, Föderalismus, Schulautonomie, Privatisierung (F31–46).
+- **Deutschland im Vergleich**: sehr frühes Tracking, Bildungsföderalismus (F47–53).
+
 ### Was ist ein Bildungssystem?
 - Das **Gefüge aller Bildungsinstitutionen in einem Staat**: frühkindliche Bildung, Primar- und Sekundarschulen, Hochschulen und Fachhochschulen, berufliche Bildung, Weiter- und Erwachsenenbildung (F7).
 - In **Mehrebenensystemen** ist das komplexer: Hat Deutschland ein Bildungssystem oder 16? (F7)

@@ -3,6 +3,13 @@ from hilfe import einheit
 E = einheit("fw1", 2)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Phonetik vs. Phonologie** unterscheiden; **Minimalpaare**; die Teilbereiche artikulatorisch, akustisch, auditiv (F9–14).
+- **Lautbildung**: Initiation, Phonation, Artikulation; Glottis, Ansatzrohr; Vokale vs. Konsonanten; **IPA** (F17–30).
+- **Konsonanten** klassifizieren nach Artikulationsart, Artikulationsort und Stimmhaftigkeit (F33–39).
+- **Vokale**: etwa 17 im Deutschen, Zungenhöhe und -lage, Lippenrundung, gespannt/ungespannt (F43–45).
+- **Phon vs. Phonem** (F47).
+
 ### Phonetik und Phonologie
 :::vergleich Zwei Blicke auf Laute (F10)
 # Phonetik

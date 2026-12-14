@@ -3,6 +3,12 @@ from hilfe import einheit
 E = einheit("fd1", 3)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Basale Leseprozesse**: Dual Cascaded Route Model, Sichtwortschatz, Graphem-Phonem-Korrespondenz (F4–5).
+- **Probleme auf der basalen Ebene**: phonologische Bewusstheit, Wortabruf, Buchstabenerkennung, silbisches Lesen (F7).
+- **Blicksteuerung** schwacher Leser: kleine Sakkaden, häufige Fixationen und Regressionen (F12–13).
+- **Diagnose und Förderung** auf der basalen Ebene (F15–23).
+
 ### Modelle basaler Leseprozesse
 - **Dual Cascaded Route Model** (Coltheart et al., 2001): Wörter werden über den **Sichtwortschatz** direkt erkannt oder über die **Graphem-Phonem-Korrespondenz (GPK)** erlesen. Beteiligt sind unter anderem Sehfähigkeit, Buchstabenerkennung, phonologische Bewusstheit (z. B. Silbenerkennen), Wortabrufgeschwindigkeit und Wortschatz (F4).
 

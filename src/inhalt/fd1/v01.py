@@ -4,6 +4,10 @@ E = einheit("fd1", 1)
 # Entfallene IDs (nicht neu vergeben): fd1-v1-k06, fd1-v1-a04
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- Die **Grundkonzeptionen** der Lese- und Literaturdidaktik und ihre Herkunft (preußische Reformen, Volksschullehrerausbildung, Hiecke/Wackernagel) kennen (F6–7).
+- Wissen, dass Lesen und Leseerwerb nicht nur von Psycholog:innen erforscht werden, sondern ein didaktisches Feld sind (F7).
+
 ### Grundkonzeptionen der Lese- und Literaturdidaktik
 :::vergleich Vier Konfliktlinien der Gegenwart (F6)
 # gegenstandsorientiert

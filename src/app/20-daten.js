@@ -30,7 +30,7 @@ const ungemeldet = (ids) => ids.filter((id) => !gemeldet(id));
 function leerProfil() { return { tage: {}, ziel: 60, zielT: 0, abz: {}, rek: {} }; }
 const GID = (() => { let g = ls.get("kt-gid", null); if (!g) { g = Math.random().toString(36).slice(2, 8); ls.set("kt-gid", g); } return g; })();
 const S = {
-  index: null, module: {}, items: {}, einheiten: {},
+  index: null, module: {}, items: {}, einheiten: {}, vorgelesen: new Set(),
   prog: leer(), profil: leerProfil(), herkunft: {},
   speicher: "laedt", speicherFehler: null, store: null, cloud: null, nutzer: null, anmeldung: null, anmeldeFehler: null,
   ansicht: ls.get("kt-ansicht5", { name: "start" }), lektion: null, klausur: null, ergebnis: null,
@@ -56,6 +56,11 @@ async function laden() {
     S.einheiten[m.id] = m.vorlesungen.map((v) => baueEinheit(m, v));
   }
 }
+// ab 6.21 (Fabian lernt schlecht mit Karteikarten): Karten sind im Lernpfad aus, bis man sie einblendet; vor den Fragen steht der Überblick.
+// In den Tests gilt der alte Zustand (Karten an, kein Vorlesen), solange nichts gewählt ist.
+const kartenAn = () => (S.opt.karten === undefined ? !!window.__kt_test : !!S.opt.karten);
+const vorlesenAn = () => (S.opt.vorlesen === undefined ? !window.__kt_test : !!S.opt.vorlesen);
+function einheitenNeuBauen() { for (const id of Object.keys(S.einheiten)) { const m = S.module[id]; if (m) S.einheiten[id] = m.vorlesungen.map((v) => baueEinheit(m, v)); } }
 
 // Neue Inhalte, während die App offen ist: Die Lernpfad-Automatik ergänzt Vorlesungen jederzeit, und am Handy bleibt die App oft
 // tagelang offen. Kommt man nach mindestens 20 Minuten zurück, holt die App die Übersicht neu (fragen/index.json, Kennungen „app“
@@ -86,7 +91,7 @@ function baueEinheit(m, v) {
   const von = (feld) => m[feld].filter((x) => x.vl === v.nr).map((x) => x.id);
   const ks = von("karten"), fs = von("fragen"), as = [...von("aussagen"), ...von("reihen")];
   const reihe = (teile, kz, typ, name) => teile.map((ids, i) => ({ lid: kz + (i + 1), typ, titel: name + (teile.length > 1 ? " " + (i + 1) : ""), ids }));
-  const K = reihe(stuecke(ks, 6, 3), "k", "karten", "Karten");
+  const K = kartenAn() ? reihe(stuecke(ks, 6, 3), "k", "karten", "Karten") : [];
   const F = reihe(stuecke(fs, 6, 3), "f", "fragen", "Anwenden");
   const A = reihe(stuecke(as, 8, 4), "a", "wf", "Wahr oder falsch");
   const L = [];
@@ -110,7 +115,7 @@ function bisText(datum) {
 }
 function standEinheit(E) {
   let ok = 0;
-  const ka = ungemeldet(E.karten), fr = ungemeldet([...E.fragen, ...E.aussagen]), n = ka.length + fr.length;
+  const ka = kartenAn() ? ungemeldet(E.karten) : [], fr = ungemeldet([...E.fragen, ...E.aussagen]), n = ka.length + fr.length;
   for (const id of ka) if (gelernt(S.prog.karten[id])) ok++;
   for (const id of fr) if (frageSicher(S.prog.fragen[id])) ok++;
   const fertig = E.lektionen.filter((l) => lektFertig(E, l)).length;
@@ -119,7 +124,7 @@ function standEinheit(E) {
 function standPruefung(p) {
   const st = { kFaellig: [], fOffen: [], fFaellig: [], kGelernt: 0, kGesamt: 0, fSicher: 0, fGesamt: 0, lekt: 0, lektFertig: 0 };
   for (const E of einheitenVon(p)) {
-    for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e, id)) st.kFaellig.push(id); } }
+    for (const id of (kartenAn() ? ungemeldet(E.karten) : [])) { const e = S.prog.karten[id]; st.kGesamt++; if (gelernt(e)) { st.kGelernt++; if (karteFaellig(e, id)) st.kFaellig.push(id); } }
     for (const id of ungemeldet([...E.fragen, ...E.aussagen])) {
       const e = S.prog.fragen[id]; st.fGesamt++;
       if (frageSicher(e)) { st.fSicher++; if (frageFaellig(e, id)) st.fFaellig.push(id); } else if (frageOffen(e)) st.fOffen.push(id);

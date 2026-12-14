@@ -3,6 +3,11 @@ from hilfe import einheit
 E = einheit("fd1", 2)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Lesekompetenz** definieren: Kompetenz im Umgang mit schriftsprachlichen Texten (F3).
+- Die **vier Typen von Modellen** der Lesekompetenz unterscheiden: Phasen, Teilleistungen, Warum-Modelle, Niveaus; Wiener Lese-Längsschnittstudie (F5–12).
+- **Warum Diagnostik?**: Leseprobleme werden übersehen; IGLU-Befunde (F15–17).
+
 ### Lesekompetenz
 - **Kompetenz** (Weinert, 2001, S. 26): kognitive Fähigkeiten und Fertigkeiten, variable Probleme zu lösen, plus die motivationalen, volitionalen und sozialen Bereitschaften, sie verantwortungsvoll einzusetzen.
 - **Lesekompetenz** heißt dann: Probleme lösen, **deren Gestalt schriftsprachliche Texte sind** (F3).
