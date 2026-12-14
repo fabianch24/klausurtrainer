@@ -1,0 +1,298 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 10
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 12.01. – 18.01. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 19.01. – 25.01. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+ Hinweis zur Anmeldung für Teilnahmenachweis und Klausur in Goethe Campus:
+ Teilnahmenachweis: 11.01.2027– 31.01.2027
+ Klausur: 11.01.2027 – 31.01.2027
+
+ Teil (I) – Präsenzaufgaben
+
+ Überblick Zeitplan:
+ Orga: 10 min
+ PA01: 25 min
+ PA02: 30 min
+ PA02: 25 min
+
+1) Vollständige Induktion I
+ In der letzten Übung haben Sie nachfolgende Aussage mit einem inhaltlich-anschaulichen Beweis gezeigt. Heute
+ geht es um den formalen Beweis mit vollständiger Induktion.
+
+ Die Summe der ersten n ungeraden natürlichen Zahlen ≥ 1 ergibt immer eine Quadratzahl.
+
+ a) Schreiben Sie kurz nochmal zwei Beispiele auf für
+ - die ersten 3 ungeraden Zahlen
+ - und die ersten 5 ungeraden Zahlen.
+ b) Betrachten Sie folgenden Beweis mit vollständiger Induktion zur Summe der ungeraden natürlichen
+ Zahlen. Übersetzen Sie jede Zeile von der symbolisch-formalen Darstellung in die symbolisch-sprachliche
+ Darstellung. Machen Sie sich dabei bewusst, warum und wie die einzelnen Schritte durchgeführt werden.
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Symbolisch-formale Darstellung Symbolisch-sprachliche Darstellung
+
+Aussage: Die Variable 𝑛 in der Aussage steht für eine
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡: (beliebige) Zahl aus der Menge der natürlichen
+ Zahlen, die größer oder gleich 1 ist.
+
+ !
+
+ 2 (2𝑖 − 1) = 𝑛%
+ "#$
+
+Beispiel: 𝑛 = 3
+linke Seite:
+ &
+
+ 2(2𝑖 − 1) = (2 ⋅ 1 − 1) + (2 ⋅ 2 − 1)
+ "#$
+ + (2 ⋅ 3 − 1)
+ = 1 + 3 + 5 = 9
+
+rechte Seite:
+ 3% = 9
+Induktionsanfang:
+Betrachte n=1:
+
+ Linke Seite:
+ $
+
+ 2 (2𝑖 − 1) = (2 ⋅ 1 − 1) = (2 − 1)
+ "#$
+ = 1
+
+ Rechte Seite: 1% = 1
+Induktionsvoraussetzung: Man nimmt an, dass für ein beliebiges n aus den
+ natürlichen Zahlen die Aussage gilt.
+Nehme an, dass für ein 𝑛 ∈ ℕ gilt:
+ !
+
+ 2 (2𝑖 − 1) = 𝑛%
+ "#$
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Zu zeigen:
+ !'$
+
+ 2 (2𝑖 − 1) = (𝑛 + 1)²
+ "#$
+
+Induktionsschluss:
+!'$ !
+
+2 (2𝑖 − 1) = >2 (2𝑖 − 1) ? + (2 (𝑛 + 1)
+"#$ "#$
+ − 1)
+
+ !"
+ = 𝑛2 + (2 (𝑛 + 1) − 1)
+
+ = 𝑛% + (2𝑛 + 2 − 1)
+
+= 𝑛% + 2𝑛 + 1 Klammern werden bei Addition weggelassen,
+ Subtraktion von 2-1 durchgeführt
+= (𝑛 + 1)²
+
+q.e.d.
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Vollständige Induktion II
+ Zeigen Sie die Gültigkeit folgender Aussage zur Teilbarkeit mittels vollständiger Induktion.
+
+ Aussage:
+
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡:
+ 𝑛& + 2𝑛 ist durch 3 teilbar
+
+ Vollständige Induktion II
+
+ Aussage:
+
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡:
+ 𝑛& + 2𝑛 ist durch 3 teilbar
+
+ Beispiel: (Das Beispiel darf nicht gleich dem Induktionsanfang sein)
+
+ Induktionsanfang:
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Induktionsvoraussetzung:
+Man nehme an, dass für ein 𝑛 ∈ ℕ ≥ 1 𝑔𝑖𝑙𝑡:
+𝑛& + 2𝑛 ist durch 3 teilbar
+
+Zu zeigen:
+
+Induktionsschluss:
+
+ 5
+
+## F6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Direkter Beweis
+ Beschäftigen Sie sich mit folgender Aussage:
+
+ Das Produkt einer beliebigen geraden und einer beliebigen ungeraden Zahl aus den natürlichen Zahlen ist
+ immer gerade.
+
+ Beweisen Sie die Aussage formal-deduktiv mit einem direkten Beweis (keine Vollständige Induktion!).
+ Überlegen Sie dazu, wie sich ungerade bzw. gerade Zahlen formal darstellen lassen.
+
+Nehmen Sie dafür unter anderem folgende Voraussetzungen an:
+ I. Das Produkt von zwei natürlichen Zahlen ist immer eine natürliche Zahl.
+ II. Die Summe von zwei natürlichen Zahlen ist immer eine natürliche Zahl.
+
+ Formal-deduktives Beweisen
+
+ Aussage:
+
+ Voraussetzungen:
+
+ Zu zeigen:
+
+ Beweis:
+
+ 6
+
+## F7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) – Hausaufgaben
+1) Feedbackaufgabe
+Vollständige Induktion
+Beweisen Sie die Gültigkeit folgender Aussage.
+
+ Aussage:
+
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡:
+ )
+
+ 2 (4i − 1) = 2n% + 𝑛
+ *#$
+
+ Vollständige Induktion
+
+ Aussage:
+
+ Beispiel:
+
+ Induktionsanfang:
+
+ Induktionsvoraussetzung:
+
+ 7
+
+## F8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Zu zeigen:
+
+Induktionsschluss:
+
+ 8
+
+## F9
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Zusatzaufgaben
+Diese Aufgaben sind freiwillig und müssen nicht bearbeitet werden! Sie finden die Lösungen auf OLAT!
+1) Vollständige Induktion
+ Üben Sie die Vollständige Induktion mit folgenden Aussagen.
+
+ (i) Aussage:
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡: 𝑛& − 𝑛 ist durch 6 teilbar
+
+ (ii) Aussage:
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 2 𝑔𝑖𝑙𝑡:
+ )
+
+ 2 i = 0,5 ⋅ 𝑛 ⋅ (𝑛 + 1) − 1
+ *#%
+
+ Vollständige Induktion i)
+
+ Aussage:
+
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 1 𝑔𝑖𝑙𝑡:
+ 𝑛& − 𝑛 ist durch 6 teilbar
+
+ Beispiel:
+
+ Induktionsanfang:
+
+ Induktionsvoraussetzung:
+
+ 9
+
+## F10
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Zu zeigen:
+
+Induktionsschluss:
+
+ 10
+
+## F11
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Vollständige Induktion ii)
+
+ Aussage:
+ 𝐹ü𝑟 𝑎𝑙𝑙𝑒 𝑛 ∈ ℕ 𝑚𝑖𝑡 𝑛 ≥ 2 𝑔𝑖𝑙𝑡:
+ )
+
+ 2 i = 0,5 ⋅ 𝑛 ⋅ (𝑛 + 1) − 1
+ *#%
+
+Beispiel:
+
+Induktionsanfang:
+
+Induktionsvoraussetzung:
+
+Zu zeigen:
+
+Induktionsschluss:
+
+ 11

@@ -1,0 +1,492 @@
+{
+ "meta": {
+  "nr": 10,
+  "titel": "Argumentieren, Begründen, Beweisen 1",
+  "datum": "2026-12-14",
+  "datei": "G1 Arithmetik/Vorlesungen/Vorlesung 10/G1-A_WiSe26-27_V10_Argumentieren_Begruenden_Beweisen_stud.pdf",
+  "folien": 51,
+  "erstellt": "2026-12-14",
+  "modelle": {
+   "erstellt": "gemini-flash-latest",
+   "geprueft": "cloudflare/gpt-oss-120b",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0,
+  "uebungsstil": true
+ },
+ "recap": "### Bildungsstandards und Begriffsklärung\nArgumentieren, Begründen und Beweisen sind in den **Bildungsstandards** sowohl bei der prozessbezogenen Kompetenz **mathematisches Argumentieren** als auch im Inhaltsbereich **Muster und Strukturen** verankert (F5–6). **Begründen** fungiert als übergeordneter Begriff für das Darlegen von Ursachen und Zusammenhängen (F10). **Mathematisches Argumentieren** verbindet mathematische Aussagen zu logischen Ketten, während **Beweisen** die Allgemeingültigkeit einer Aussage über Deduktion aus Grundaussagen ableitet (F10).\n\n:::baum Kontinuum des Begründens (F10-11)\nBegründen\n  Alltagsbezogenes Argumentieren :: Kontextgebunden, folgt nicht zwingend Konventionen\n  Argumentieren mit mathematischen Mitteln :: Einbezug mathematischer Mittel, z. B. Beispiele\n  Logisches Argumentieren mit mathematischen Mitteln :: Streng logisch, sprachlich oder handelnd\n  Formal-deduktives Beweisen :: Deduktiv, formal-symbolische Sprache\n:::\n\n### Darstellungsformen und E-I-S-Prinzip\nNach **Jerome Bruner** existieren verschiedene Darstellungsebenen (**Register**): **enaktiv** (handelnd), **ikonisch** (bildlich) sowie **symbolisch-sprachlich** und **symbolisch-formal** (F14–15). Für ein tiefes Verständnis ist die Vernetzung aller Ebenen nötig. Den Wechsel zwischen zwei verschiedenen Ebenen bezeichnet man als **intermodalen Transfer**, den Wechsel innerhalb derselben Ebene als **intramodalen Transfer** (F15).\n\n:::matrix Transferarten nach Bruner (F15)\n | Gleiche Ebene | Verschiedene Ebenen\nTransfer | intramodaler Transfer | intermodaler Transfer\nBeispiel | Plättchen umsortieren | Bild zu Term 2n+1\n:::\n\n### Beweistypen nach Wittmann und Müller\nEs werden drei wesentliche **Beweistypen** unterschieden (F25):\n- **Experimentelles Beweisen**: Prüfung anhand konkreter Einzelfälle ohne Garantie auf Allgemeingültigkeit (F25, F28).\n- **Inhaltlich-anschauliches Beweisen** an **generischen Beispielen** (**präformales Beweisen**): An einem konkreten, anschaulichen Beispiel wird das allgemeine Prinzip für eine ganze Klasse erkennbar (F25, F29–31).\n- **Formal-deduktives Beweisen**: Schrittweise logische Folgerung aus bekannten Sätzen oder Definitionen in formaler Symbolsprache (F25, F26).\n\n:::vergleich Begründungsformen nach Schulstufen (F48-49, F55)\n# Primarstufe\n- Spezielles Beispiel (experimentell)\n- Generisches Beispiel\n- Generisches Bild\n# Sekundarstufe I\n- Allgemeines Bild (Übergang zu formal)\n- Algebraisierung\n- Vollständige Induktion\n:::\n\n### Arithmetische Beweisbeispiele\nGerade Zahlen lassen sich als $2 \\cdot m$ bzw. Rechtecke der Breite 2 darstellen, ungerade Zahlen als $2 \\cdot y - 1$ bzw. Rechtecke mit Nase (F18–20, F29). Auch **figurierte Zahlen** wie **Dreieckszahlen** dienen zur inhaltlich-anschaulichen Herleitung der **Gaußschen Summenformel** $\\frac{n \\cdot (n+1)}{2}$ durch Verdopplung und Zusammensetzen zu einem Rechteck der Form $n \\cdot (n+1)$ (F39–41).",
+ "karten": [
+  {
+   "id": "g1-v10-k01",
+   "vl": 10,
+   "vorne": "Was ist der Oberbegriff für Argumentieren und Beweisen nach Brunner?",
+   "hinten": "Die Darlegung von Ursachen und Zusammenhängen für das Zutreffen einer Aussage: Begründen.",
+   "folie": 10,
+   "paar": [
+    "Begründen",
+    "Oberbegriff für Argumentieren und Beweisen"
+   ]
+  },
+  {
+   "id": "g1-v10-k02",
+   "vl": 10,
+   "vorne": "Was bedeutet mathematisches Argumentieren?",
+   "hinten": "Das Verbinden mathematischer Aussagen zu logischen Argumentationsketten: mathematisches Argumentieren.",
+   "folie": 10,
+   "paar": [
+    "Mathematisches Argumentieren",
+    "Aussagen zu logischen Ketten verbinden"
+   ]
+  },
+  {
+   "id": "g1-v10-k03",
+   "vl": 10,
+   "vorne": "Was kennzeichnet das Beweisen in der Mathematik?",
+   "hinten": "Das deduktive Ableiten einer Aussage aus Grundaussagen zur Sicherung der Allgemeingültigkeit: Beweisen.",
+   "folie": 10,
+   "paar": [
+    "Beweisen",
+    "Deduktives Zeigen der Allgemeingültigkeit"
+   ]
+  },
+  {
+   "id": "g1-v10-k04",
+   "vl": 10,
+   "vorne": "Was ist experimentelles Beweisen nach Wittmann und Müller?",
+   "hinten": "Das Prüfen einer Behauptung an Beispielen ohne Allgemeingültigkeit: experimentelles Beweisen.",
+   "folie": 25,
+   "paar": [
+    "Experimentelles Beweisen",
+    "Prüfen an Beispielen ohne Allgemeingültigkeit"
+   ]
+  },
+  {
+   "id": "g1-v10-k05",
+   "vl": 10,
+   "vorne": "Was versteht man unter inhaltlich-anschaulichem Beweisen?",
+   "hinten": "Das intuitive Erkennen der Allgemeingültigkeit an einem konkreten Fall: inhaltlich-anschauliches Beweisen an generischen Beispielen (präformales Beweisen).",
+   "folie": 25,
+   "paar": [
+    "Inhaltlich-anschauliches Beweisen",
+    "Erkennen der Allgemeingültigkeit am generischen Beispiel"
+   ]
+  },
+  {
+   "id": "g1-v10-k06",
+   "vl": 10,
+   "vorne": "Was kennzeichnet formal-deduktives Beweisen?",
+   "hinten": "Das schrittweise logische Folgern aus bekannten Sätzen oder Definitionen: formal-deduktives Beweisen.",
+   "folie": 25,
+   "paar": [
+    "Formal-deduktives Beweisen",
+    "Schrittweises logisches Folgern aus Sätzen"
+   ]
+  },
+  {
+   "id": "g1-v10-k07",
+   "vl": 10,
+   "vorne": "Was ist intermodaler Transfer nach Bruner?",
+   "hinten": "Der Wechsel der Darstellung zwischen verschiedenen Ebenen: intermodaler Transfer.",
+   "folie": 15,
+   "paar": [
+    "Intermodaler Transfer",
+    "Wechsel zwischen verschiedenen Darstellungsebenen"
+   ]
+  },
+  {
+   "id": "g1-v10-k08",
+   "vl": 10,
+   "vorne": "Was ist intramodaler Transfer nach Bruner?",
+   "hinten": "Der Wechsel oder die Umstrukturierung innerhalb derselben Ebene: intramodaler Transfer.",
+   "folie": 15,
+   "paar": [
+    "Intramodaler Transfer",
+    "Wechsel innerhalb derselben Darstellungsebene"
+   ]
+  },
+  {
+   "id": "g1-v10-k09",
+   "vl": 10,
+   "vorne": "Welche vier Darstellungsebenen umfasst das E-I-S-Prinzip?",
+   "hinten": "Enaktiv, ikonisch, symbolisch-sprachlich und symbolisch-formal: E-I-S-Prinzip.",
+   "folie": "14–15"
+  },
+  {
+   "id": "g1-v10-k10",
+   "vl": 10,
+   "vorne": "Wie lautet die symbolisch-formale Definition einer geraden Zahl?",
+   "hinten": "Eine Zahl n mit n = 2 · m für eine natürliche Zahl m: gerade Zahl.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v10-k11",
+   "vl": 10,
+   "vorne": "Wie lautet der allgemeine Term für eine ungerade Zahl nach den Folien?",
+   "hinten": "Der Term x = 2 · y - 1 für eine natürliche Zahl y: ungerade Zahl.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v10-k12",
+   "vl": 10,
+   "vorne": "Was sind figurierte Zahlen?",
+   "hinten": "Zahlen, die figürlich als Punktmuster dargestellt werden: figurierte Zahlen.",
+   "folie": 39,
+   "paar": [
+    "Figurierte Zahlen",
+    "Figürlich dargestellte Punktmuster"
+   ]
+  },
+  {
+   "id": "g1-v10-k13",
+   "vl": 10,
+   "vorne": "Wie lautet die Summenformel für die ersten n geraden natürlichen Zahlen (ohne 0)?",
+   "hinten": "Die Formel n · (n + 1): Summe der ersten n geraden Zahlen.",
+   "folie": 32
+  },
+  {
+   "id": "g1-v10-k14",
+   "vl": 10,
+   "vorne": "Wie lautet die Gaußsche Summenformel für die ersten n natürlichen Zahlen?",
+   "hinten": "Der Bruch (n · (n + 1)) / 2: Gaußsche Summenformel.",
+   "folie": "41–42"
+  },
+  {
+   "id": "g1-v10-k15",
+   "vl": 10,
+   "vorne": "Welche drei Schritte umfasst das operative Prinzip?",
+   "hinten": "Untersuchung von Objekten, Anwendung von Operationen und Beobachtung von Resultaten: operatives Prinzip.",
+   "folie": 13
+  },
+  {
+   "id": "g1-v10-k16",
+   "vl": 10,
+   "vorne": "Welche Begründungsformen gehören nach Meyer und Prediger zur Primarstufe?",
+   "hinten": "Spezielles Beispiel, generisches Beispiel und generisches Bild: Begründungsformen der Primarstufe.",
+   "folie": 49
+  },
+  {
+   "id": "g1-v10-k17",
+   "vl": 10,
+   "vorne": "Ist die Zahl 0 nach den Vorlesungsfolien eine gerade Zahl?",
+   "hinten": "Ja, denn 0 lässt sich als 2 · 0 darstellen: gerade Zahl 0.",
+   "folie": 20
+  }
+ ],
+ "fragen": [
+  {
+   "id": "g1-v10-f01",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Auf welchem Niveau des Kontinuums von Brunner (2014) befindet sich eine Schülerin, die eine Aussage anhand von drei konkreten Zahlenbeispielen überprüft und daraus auf die Gültigkeit schließt?",
+   "antworten": [
+    "Argumentieren mit mathematischen Mitteln",
+    "Logisches Argumentieren mit mathematischen Mitteln",
+    "Formal-deduktives Beweisen",
+    "Alltagsbezogenes Argumentieren"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Prüfen an Beispielen unter Nutzung mathematischer Mittel ohne zwingend logisches Schließen entspricht dem Argumentieren mit mathematischen Mitteln. Logisches Argumentieren erfordert ein streng logisches Vorgehen (z. B. am generischen Beispiel).",
+   "folie": 11
+  },
+  {
+   "id": "g1-v10-f02",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "In Klasse 4 untersuchen Kinder ANNA-Zahlen. Tim rechnet 5225 - 2552 = 2673 und stellt fest: 2673 = 3 · 891. Er behauptet: 'Das Ergebnis ist immer ein Vielfaches von 891, weil es bei mir geklappt hat.' Welcher Beweistyp nach Wittmann und Müller liegt hier vor?",
+   "antworten": [
+    "Experimentelles Beweisen",
+    "Inhaltlich-anschauliches Beweisen",
+    "Formal-deduktives Beweisen",
+    "Präformales Beweisen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Tim prüft die Aussage lediglich an einem konkreten Rechenbeispiel, ohne die allgemeine Struktur zu begründen; dies ist experimentelles Beweisen. Inhaltlich-anschauliches Beweisen würde den allgemeinen Zusammenhang an der Struktur aufzeigen.",
+   "folie": 25
+  },
+  {
+   "id": "g1-v10-f03",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Lehrerin Sarah lässt Schüler Jan zwei Reihen von Plättchen auf dem Tisch zu Zweierpaaren zusammenschieben, um zu prüfen, ob die Zahl 14 gerade ist. Anschließend zeichnet Jan die Punkte in sein Heft. Welcher Wechsel liegt beim Übergang vom Legen zum Zeichnen vor?",
+   "antworten": [
+    "Intermodaler Transfer",
+    "Intramodaler Transfer",
+    "Formal-deduktiver Beweis",
+    "Operatives Prinzip"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Wechsel vom Legen (enaktiv) zum Zeichnen (ikonisch) erfolgt zwischen zwei unterschiedlichen Darstellungsebenen und ist somit ein intermodaler Transfer. Ein intramodaler Transfer fände innerhalb derselben Ebene statt.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v10-f04",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Darstellungsebene nach Jerome Bruner liegt vor, wenn eine Schülerin das Ergebnis einer Zahlenmauer mit Worten als 'die Summe aus der Mitte verdoppelt sich' erklärt?",
+   "antworten": [
+    "Symbolisch-sprachliche Darstellungsebene",
+    "Symbolisch-formale Darstellungsebene",
+    "Ikonische Darstellungsebene",
+    "Enaktive Darstellungsebene"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut Bruner umfasst das symbolische Register sowohl die sprachliche Mitteilung (symbolisch-sprachlich) als auch mathematische Symbole (symbolisch-formal).",
+   "folie": "14–15"
+  },
+  {
+   "id": "g1-v10-f05",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Schülerin Mia soll begründen, warum die Summe zweier ungerader Zahlen stets gerade ist. Sie zeichnet zwei Rechtecke mit je einem hervorstehenden Plättchen ('Nase') und zeigt, dass sich diese beiden 'Nasen' lückenlos zu einem neuen Zweierblock ergänzen. Wie ist Mias Vorgehen fachdidaktisch einzuordnen?",
+   "antworten": [
+    "Inhaltlich-anschauliches Beweisen an einem generischen Beispiel",
+    "Experimentelles Beweisen durch Probieren",
+    "Formal-deduktives Beweisen mit Variablen",
+    "Alltagsbezogenes Argumentieren ohne mathematische Mittel"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Mia nutzt die ikonische Struktur der 'Rechtecke mit Nase', an der das allgemeine Bildungsgesetz der ungeraden Zahlen und deren Verknüpfung erkennbar wird; das ist inhaltlich-anschauliches Beweisen.",
+   "folie": "29–30"
+  },
+  {
+   "id": "g1-v10-f06",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Schüler berechnet die Summe der ersten 6 geraden natürlichen Zahlen (ohne 0) mit der Formel n · (n + 1). Welches Rechenergebnis erhält er korrekt?",
+   "antworten": [
+    "42",
+    "36",
+    "21",
+    "48"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Mit n = 6 lautet die Formel n · (n + 1) = 6 · 7 = 42. Die Kontrollsumme 2 + 4 + 6 + 8 + 10 + 12 ergibt ebenfalls 42. (36 wäre n², 21 wäre die Dreieckszahl ohne Verdopplung).",
+   "folie": "32–33"
+  },
+  {
+   "id": "g1-v10-f07",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Bei der Gaußschen Summenformel werden zwei identische Punkt-Treppen für n = 5 zusammengefügt. Welche Form und welche Maße hat die neu entstandene Gesamtfigur?",
+   "antworten": [
+    "Ein Rechteck mit den Seitenlängen 5 und 6",
+    "Ein Quadrat mit der Seitenlänge 5",
+    "Ein Rechteck mit den Seitenlängen 5 und 5",
+    "Ein Quadrat mit der Seitenlänge 6"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Durch das spiegelbildliche Ineinanderfügen zweier Dreieckszahlen der Stufe n entsteht ein Rechteck mit den Seiten n und n + 1, bei n = 5 also 5 und 6.",
+   "folie": "40–41"
+  },
+  {
+   "id": "g1-v10-f08",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Fabian möchte die Summe der Zahlen von 1 bis 20 mit der Gaußschen Summenformel (n · (n + 1)) / 2 berechnen. Welcher Rechenschritt führt zum richtigen Ergebnis?",
+   "antworten": [
+    "(20 · 21) / 2 = 210",
+    "(20 · 20) / 2 = 200",
+    "(19 · 20) / 2 = 190",
+    "20 · 21 = 420"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Gaußsche Summenformel lautet n · (n + 1) / 2. Für n = 20 ist dies (20 · 21) / 2 = 420 / 2 = 210.",
+   "folie": "37–38"
+  },
+  {
+   "id": "g1-v10-f09",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Zuordnung von Begründungsformen zu Schulstufen nach Meyer und Prediger (2009) ist korrekt?",
+   "antworten": [
+    "Generisches Bild gehört zur Primarstufe, Algebraisierung zur Sekundarstufe I",
+    "Generisches Beispiel gehört zur Sekundarstufe I, allgemeines Bild zur Primarstufe",
+    "Algebraisierung gehört zur Primarstufe, vollständige Induktion zur Sekundarstufe I",
+    "Spezielles Beispiel gehört zur Sekundarstufe I, generisches Bild zur Primarstufe"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Laut Meyer und Prediger (F49, F55) zählen spezielles Beispiel, generisches Beispiel und generisches Bild zur Primarstufe; allgemeines Bild, Algebraisierung und vollständige Induktion zur Sekundarstufe I.",
+   "folie": 49
+  },
+  {
+   "id": "g1-v10-f10",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Schüler verändert ein Plättchenmuster im Zehnerfeld, indem er Plättchen von einer vollen Zeile in eine unvollständige verschiebt, um Paare zu bilden. Wie wird dieser Vorgang innerhalb derselben Darstellungsebene bezeichnet?",
+   "antworten": [
+    "Intramodaler Transfer",
+    "Intermodaler Transfer",
+    "Generischer Transfer",
+    "Formal-deduktiver Schluss"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Umsortieren von Plättchen verbleibt auf der enaktiven bzw. ikonischen Ebene und ist somit ein intramodaler Transfer (Wechsel innerhalb der Ebene).",
+   "folie": "15–19"
+  },
+  {
+   "id": "g1-v10-f11",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welches Problem weist das experimentelle Beweisen laut den Vorlesungsfolien prinzipiell auf?",
+   "antworten": [
+    "Es kann nicht ausgeschlossen werden, dass ein Gegenbeispiel existiert.",
+    "Es nutzt keine konkreten Zahlenbeispiele zur Veranschaulichung.",
+    "Es ist nur in der gymnasialen Oberstufe mathematisch zulässig.",
+    "Es erfordert zwingend den Einsatz von algebraischen Variablen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Da es unendlich viele natürliche Zahlen gibt, kann man durch bloßes Ausprobieren von Beispielen nie ausschließen, dass nicht doch ein Gegenbeispiel existiert (F28).",
+   "folie": 28
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "g1-v10-a01",
+   "vl": 10,
+   "text": "Beweisen ist der Oberbegriff für Begründen und mathematisches Argumentieren.",
+   "wahr": false,
+   "erklaerung": "Begründen ist der Oberbegriff des Argumentierens und Beweisens.",
+   "folie": 10
+  },
+  {
+   "id": "g1-v10-a02",
+   "vl": 10,
+   "text": "Ein erfolgreicher Beweis zeigt die Allgemeingültigkeit einer Aussage auf einem definierten Bereich.",
+   "wahr": true,
+   "erklaerung": "Beweisen zielt definitionsgemäß auf das Zeigen der Allgemeingültigkeit ab.",
+   "folie": 10
+  },
+  {
+   "id": "g1-v10-a03",
+   "vl": 10,
+   "text": "Experimentelles Beweisen liefert absolute Gewissheit über die Allgemeingültigkeit einer mathematischen Aussage.",
+   "wahr": false,
+   "erklaerung": "Experimentelles Beweisen prüft nur Beispiele und bietet keine Gewissheit über die Allgemeingültigkeit.",
+   "folie": "25–28"
+  },
+  {
+   "id": "g1-v10-a04",
+   "vl": 10,
+   "text": "Beim inhaltlich-anschaulichen Beweisen an generischen Beispielen wird die Allgemeingültigkeit an einem konkreten Fall intuitiv erkennbar.",
+   "wahr": true,
+   "erklaerung": "Das generische Beispiel repräsentiert beispielhaft die Struktur einer ganzen Klasse.",
+   "folie": 25
+  },
+  {
+   "id": "g1-v10-a05",
+   "vl": 10,
+   "text": "Den Wechsel zwischen zwei verschiedenen Darstellungsebenen nennt man intramodalen Transfer.",
+   "wahr": false,
+   "erklaerung": "Den Wechsel zwischen verschiedenen Ebenen nennt man intermodalen Transfer; intramodaler Transfer findet innerhalb derselben Ebene statt.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v10-a06",
+   "vl": 10,
+   "text": "Nach den Bildungsstandards existiert eine feste Hierarchie zwischen den verschiedenen Darstellungsebenen.",
+   "wahr": false,
+   "erklaerung": "Laut Folie 15 gibt es keine Hierarchie der Ebenen; ein tiefes Verständnis erfordert deren Vernetzung.",
+   "folie": 15
+  },
+  {
+   "id": "g1-v10-a07",
+   "vl": 10,
+   "text": "Die Zahl 0 ist nach den Folien eine gerade Zahl, weil gilt: 0 = 2 · 0.",
+   "wahr": true,
+   "erklaerung": "Eine Zahl ist gerade, wenn sie den Teiler 2 besitzt; dies trifft auf 0 zu.",
+   "folie": 20
+  },
+  {
+   "id": "g1-v10-a08",
+   "vl": 10,
+   "text": "Figurierte Zahlen sind Zahlen, die figürlich als Punktmuster dargestellt werden.",
+   "wahr": true,
+   "erklaerung": "Dreiecks- und Quadratzahlen sind klassische Beispiele für figurierte Zahlen.",
+   "folie": 39
+  },
+  {
+   "id": "g1-v10-a09",
+   "vl": 10,
+   "text": "Inhaltlich-anschauliche Beweise spielen in der Grundschule keine Rolle und sind der Sekundarstufe vorbehalten.",
+   "wahr": false,
+   "erklaerung": "Inhaltlich-anschauliche Beweise sind zentral für die Grundschule.",
+   "folie": 50
+  },
+  {
+   "id": "g1-v10-a10",
+   "vl": 10,
+   "text": "Ungerade Zahlen lassen sich allgemein als 2 · y - 1 für natürliche Zahlen y darstellen.",
+   "wahr": true,
+   "erklaerung": "Dies ist die in den Vorlesungsfolien explizit angegebene formale Darstellung.",
+   "folie": "20–26"
+  },
+  {
+   "id": "g1-v10-a11",
+   "vl": 10,
+   "text": "Das Produkt von zwei beliebigen natürlichen Zahlen ist immer eine natürliche Zahl.",
+   "wahr": true,
+   "erklaerung": "Diese Aussage wird auf Folie 23 als Hilfssatz für das Beweisen genannt.",
+   "folie": 23
+  }
+ ],
+ "reihen": [
+  {
+   "id": "g1-v10-r01",
+   "vl": 10,
+   "frage": "Bringe die Stufen des Kontinuums des Begründens nach Brunner (2014) in die richtige Reihenfolge (von links nach rechts):",
+   "schritte": [
+    "Alltagsbezogenes Argumentieren",
+    "Argumentieren mit mathematischen Mitteln",
+    "Logisches Argumentieren mit mathematischen Mitteln",
+    "Formal-deduktives Beweisen"
+   ],
+   "erklaerung": "Das Kontinuum nach Brunner (2014) verläuft vom alltagsbezogenen Argumentieren über das Argumentieren mit mathematischen Mitteln und das logische Argumentieren bis zum formal-deduktiven Beweisen.",
+   "folie": 11
+  },
+  {
+   "id": "g1-v10-r02",
+   "vl": 10,
+   "frage": "Bringe die drei Schritte des operativen Prinzips nach Wittmann in die korrekte Abfolge:",
+   "schritte": [
+    "Untersuchung von Objekten: Eigenschaften und Konstruktion",
+    "Anwendung von möglichen Operationen: Experimentieren",
+    "Beobachtung von Resultaten: Was passiert, wenn…?"
+   ],
+   "erklaerung": "Das operative Prinzip verläuft methodisch von der Untersuchung der Objekte über die Operationen/das Experimentieren bis zur Beobachtung der Resultate.",
+   "folie": 13
+  }
+ ]
+}

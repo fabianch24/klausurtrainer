@@ -1,0 +1,141 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 08
+ Teil (II) – Hausaufgaben
+Selbstkontrollaufgabe
+1) Schriftliche Division
+ Ömer und Hannah lösen folgende Divisionsaufgabe:
+
+ Die Sparkasse stiftet 9422€ für die Einrichtung von Medienecken in sieben Grundschulen. Wie viel Geld erhält
+ jede Schule?
+
+ Bearbeiten Sie folgende Fragestellungen:
+
+ a) Wie geht Ömer bei der Bearbeitung der Divisionsaufgabe vor, wie Hannah?
+ b) Rechnen Sie die Aufgabe 13144:8 nach den zwei Vorgehensweisen der Kinder.
+ c) Welche Vorteile bietet Hannahs Variante, welche Schwierigkeiten birgt sie?
+
+ Ömer Hannah
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösung:
+a)
+
+Ömer rechnet schrittweise und spaltet vom Rest immer wieder „glatte“ Vielfache des Divisors ab. Hannah
+hingegen rechnet die Aufgabe nach dem schriftlichen „Normalverfahren“.
+
+b)
+
+13144:8 = 1643
+
+c)
+
+ Vorteile Schwierigkeiten
+
+ Schnelles Rechnen, Algorithmus kann immer wieder
+ Hohe Abstraktion nötig
+ repliziert werden („Schema F“)
+ Keine Additionsfehler (Anlehnung an
+ Stellenwertfehler möglich
+ halbschriftliches Verfahren)
+ Loslösung von inhaltlichem Verständnis &
+ Übersicht für jeden Stellenwert
+ Zahlensinn, reine Manipulation auf Ziffernebene
+
+ … …
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Selbstkontrollaufgabe
+2) Klecksaufgaben
+Klecksaufgaben lassen sich bei allen vier Rechenoperationen gut zur Vertiefung und Differenzierung einsetzen.
+a) Lösen Sie alle Klecksaufgaben. Notieren Sie auch die Überträge.
+b) Was können die Kinder beim Bearbeiten von diesen Klecksaufgaben lernen - welche mathematischen
+ Zusammenhänge können die Kinder beim Bearbeiten der Aufgaben erkunden?
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösung:
+ a)
+
+ Je nachdem, welches Verfahren bei der schriftlichen Subtraktion verwendet wird, müssen die entsprechenden
+ Überträge passend notiert werden!
+
+ a) a)
+
+ 4
+
+## F5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 32571 : 7 = 4653 83502 : 9 = 9278
+ - 28 - 81
+ _____ -------
+ 45 25
+ - 42 - 18
+ _____ -------
+ 37 70
+ - 35 - 63
+ _____ ---------
+ 21 72
+ - 21 - 72
+ _____ --------
+ 0 0
+
+ 334 373
+ + 634 + 245
+ _____ _____
+ 968 618
+
+ 753 693
+ - 289 - 268
+ _____ _____
+ 464 425
+
+ 2346*7 = 16422 232*371= 86072
+ _______________
+ 69600
+ 16240
+ 232
+ 11
+
+ _______________
+ 86072
+
+b)
+Die Kinder setzen sich mit den schriftlichen Verfahren auseinander, insbesondere mit Überträgen.
+
+• Einüben des kleinen Einmaleins und des kleinen Einspluseins, da man diese Aufgaben parat haben muss,
+ um die Leerstellen zu füllen. (Beispielsweise bei der ersten Multiplikationsaufgabe muss man überlegen,
+ welche Multiplikation mit 7 an der Einerstelle eine 2 ergibt.)
+• Explizite Auseinandersetzung mit Stellenwerten (Beispielsweise bei der ersten Multiplikationsaufgabe
+ muss man überlegen, welche Multiplikation mit 7 an der Einerstelle eine 2 ergibt.)
+• Explizite Auseinandersetzung mit dem Lösungsalgorithmus.
+ Verfahren auf anderem Wege erkunden: Im Ausfüllen auf Widerstände stoßen, Überträge einfügen, um zur
+ Lösung zu kommen.
+• Explizite Auseinandersetzung mit dem Bündeln und Entbündeln
+• Problemlösen: Welche Leerstelle kann ich wie und wann bearbeiten wie gehe ich vor?
+ Rückwärtsrechnen: gängige Strategie muss hier angewandt werden.
+
+ 5

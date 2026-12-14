@@ -1,0 +1,410 @@
+{
+ "meta": {
+  "nr": 9,
+  "titel": "Topologisches Feldermodell",
+  "datum": "14.12.2026",
+  "datei": "FW1 Sprachwissenschaft/Vorlesungen/Vorlesung 09/EV9_syntaxII.pdf",
+  "folien": 69,
+  "erstellt": "2026-12-14",
+  "modelle": {
+   "erstellt": "cloudflare/gpt-oss-120b",
+   "geprueft": "cloudflare/gpt-oss-120b",
+   "zweit": "gemini-3.5-flash-lite"
+  },
+  "entfernt": 5
+ },
+ "recap": "### 1. Valenz und qualitative Valenz\n- **Valenz**: Eigenschaft einer Konstituente, weitere Konstituenten zu binden (F13).\n- **Qualitative Valenz** berücksichtigt Kasus und thematische Rollen (F14-16).\n\n### 2. Konstituenten und ihre Funktionen\n- Arbeitsdefinition: kohärente Wortgruppe mit syntaktischer Funktion (F26).\n- Beispiele: Subjekt, Prädikat, Objekt, Attribut, Adverbial (F27-29).\n\n### 3. Satzarten\n- Haupt- und Nebensätze, ihre Merkmale (F31-33).\n- Nebensatz: abhängiger Satz, kann nicht allein stehen (F32).\n\n### 4. Das topologische Feldermodell\n- Unterteilung in Vorfeld, linke Satzklammer (LSK), Mittelfeld, rechte Satzklammer (RSK), Nachfeld (F49-51).\n- Verbzweitstellung (V2) im deutschen Hauptsatz (F40).\n\n### 5. Verbpositionen\n- **Finites Verb** = linke Satzklammer, **nicht-finites Verb** = rechte Satzklammer (F45).\n- Varianten: V1 (Entscheidungs-/Imperativfrage), V2, Verbendstellung (F46-47).\n\n:::vergleich Topologische Felder (F49–50)\n# Vorfeld\n- Position vor der linken Satzklammer\n# Mittelfeld\n- Zwischen linker und rechter Satzklammer\n# Nachfeld\n- Nach der rechten Satzklammer, häufig Nebensätze\n:::\n\n:::baum Satzklammer (F45)\nLinke Satzklammer :: finites Verb\nRechte Satzklammer :: nicht-finites Verb, Partikel\n:::",
+ "karten": [
+  {
+   "id": "fw1-v9-k01",
+   "vl": 9,
+   "vorne": "Was versteht man unter Valenz?",
+   "hinten": "Eigenschaft einer Konstituente, weitere Konstituenten zu binden – Valenz",
+   "folie": 13,
+   "paar": [
+    "Valenz",
+    "Eigenschaft einer Konstituente, weitere Konstituenten zu binden"
+   ]
+  },
+  {
+   "id": "fw1-v9-k02",
+   "vl": 9,
+   "vorne": "Wie heißt die linke Satzklammer?",
+   "hinten": "Finites Verb – linke Satzklammer",
+   "folie": 45,
+   "paar": [
+    "linke Satzklammer",
+    "Finites Verb"
+   ]
+  },
+  {
+   "id": "fw1-v9-k03",
+   "vl": 9,
+   "vorne": "Was bezeichnet das Vorfeld im topologischen Feldermodell?",
+   "hinten": "Bereich vor der linken Satzklammer – Vorfeld",
+   "folie": 49,
+   "paar": [
+    "Vorfeld",
+    "Bereich vor der linken Satzklammer"
+   ]
+  },
+  {
+   "id": "fw1-v9-k04",
+   "vl": 9,
+   "vorne": "Welche syntaktische Funktion hat *die Schubkarre* im Satz „Rita schiebt die Schubkarre“?",
+   "hinten": "Objekt – Objekt",
+   "folie": 27,
+   "paar": [
+    "Objekt",
+    "Satzglied, das vom Verb als Ergänzung verlangt wird"
+   ]
+  },
+  {
+   "id": "fw1-v9-k05",
+   "vl": 9,
+   "vorne": "Nenne ein Beispiel für ein nullwertiges Verb.",
+   "hinten": "schneien – nullwertiges Verb",
+   "folie": 13,
+   "paar": [
+    "nullwertiges Verb",
+    "Verb ohne obligatorisches Subjekt, z. B. schneien"
+   ]
+  },
+  {
+   "id": "fw1-v9-k06",
+   "vl": 9,
+   "vorne": "Welcher Begriff beschreibt eine kohärente Wortgruppe mit syntaktischer Funktion?",
+   "hinten": "Konstituente",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v9-k07",
+   "vl": 9,
+   "vorne": "Wie nennt man die rechte Satzklammer?",
+   "hinten": "Nicht-finites Verb-Teil (z. B. Infinitiv, Partizip) – rechte Satzklammer",
+   "folie": 45
+  },
+  {
+   "id": "fw1-v9-k08",
+   "vl": 9,
+   "vorne": "Welcher Kasus wird vom Verb *reparieren* gefordert?",
+   "hinten": "Akkusativ",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v9-k09",
+   "vl": 9,
+   "vorne": "Welches Verb hat keine obligatorischen Argumente?",
+   "hinten": "schneien",
+   "folie": 13
+  },
+  {
+   "id": "fw1-v9-k10",
+   "vl": 9,
+   "vorne": "Wie heißt die Satzart, die als abhängiger Satz nicht allein stehen kann?",
+   "hinten": "Nebensatz",
+   "folie": 32
+  },
+  {
+   "id": "fw1-v9-k11",
+   "vl": 9,
+   "vorne": "Was bedeutet *Verbzweitstellung* (V2) im Deutschen?",
+   "hinten": "Genau eine Konstituente steht vor dem finiten Verb – V2",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-k12",
+   "vl": 9,
+   "vorne": "Wie nennt man die Position des finiten Verbs im Nebensatz?",
+   "hinten": "Verbendstellung – Verbendstellung",
+   "folie": 46
+  },
+  {
+   "id": "fw1-v9-k13",
+   "vl": 9,
+   "vorne": "Welcher Satz ist ein Beispiel für eine Entscheidungsfrage?",
+   "hinten": "Würde Frau S. im Sommer nach F. abreisen? – Entscheidungsfrage",
+   "folie": 52
+  },
+  {
+   "id": "fw1-v9-k14",
+   "vl": 9,
+   "vorne": "Wie heißt die Struktur, in der ein Satzbaum mit NP und VP dargestellt wird?",
+   "hinten": "Strukturbaum – Strukturbaum",
+   "folie": 37
+  },
+  {
+   "id": "fw1-v9-k15",
+   "vl": 9,
+   "vorne": "Welcher Begriff bezeichnet die Verteilung von Konjunktion und finitem Verb?",
+   "hinten": "Komplementäre Distribution – komplementäre Distribution",
+   "folie": 57
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fw1-v9-f01",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welches Verb verlangt ein Akkusativobjekt?",
+   "antworten": [
+    "reparieren",
+    "gefallen",
+    "gedenken",
+    "schlafen",
+    "sein"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "„reparieren“ verlangt Subjekt und Akkusativobjekt (F19). Die anderen Verben verlangen Dativ, Genitiv bzw. kein Objekt.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v9-f02",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welcher Teil des Satzes ist im Deutschen typischerweise im Vorfeld?",
+   "antworten": [
+    "eine beliebig komplexe Konstituente",
+    "das finite Verb",
+    "der Nebensatz",
+    "die rechte Satzklammer"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Hauptsatz steht genau eine (beliebig komplexe) Konstituente vor dem finiten Verb (V2, F40).",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-f03",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Satz ist ein korrektes Beispiel für die Verbendstellung?",
+   "antworten": [
+    "Hans fragt, ob Maria Spanisch lernt.",
+    "Lernt Maria Spanisch?",
+    "Maria lernt Spanisch.",
+    "Würde Frau S. abreisen?"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Nebensatz steht das Verb am Ende (Vfinal, F46). Die anderen Sätze zeigen V2 bzw. V1.",
+   "folie": 46
+  },
+  {
+   "id": "fw1-v9-f04",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Anna möchte den Kuchen essen. Welcher Satz ist nach dem topologischen Feldermodell korrekt, wenn das Vorfeld mit *den Kuchen* gefüllt wird?",
+   "antworten": [
+    "Den Kuchen will Anna essen.",
+    "Anna will den Kuchen essen.",
+    "Will Anna den Kuchen essen.",
+    "Anna den Kuchen will essen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Durch Topikalisierung wird *den Kuchen* ins Vorfeld gestellt, danach folgt LSK (finites Verb) und restliche Felder (F65).",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v9-f05",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welcher Satz entspricht der Drach’schen Regel der Topikalisierung, wenn die Konstituente *Morgen* vorangestellt wird?",
+   "antworten": [
+    "Morgen fährt Maria nach Berlin.",
+    "Fährt Maria morgen nach Berlin.",
+    "Maria fährt morgen nach Berlin.",
+    "Maria nach Berlin fährt morgen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Schritt 2 der Drach’schen Regeln: Vorfeld-Besetzung durch eine Konstituente, danach LSK (F65).",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v9-f06",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welcher Satz ist ein korrektes Beispiel für eine Entscheidungsfrage im Deutschen?",
+   "antworten": [
+    "Würde Frau S. im Sommer nach Florenz abreisen?",
+    "Frau S. würde im Sommer nach Florenz abreisen.",
+    "Frau S. im Sommer nach Florenz abreisen würde?",
+    "Würde im Sommer Frau S. nach Florenz abreisen?"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Entscheidungsfragen haben leeres Vorfeld und Verb an erster Stelle (V1, F52).",
+   "folie": 52
+  },
+  {
+   "id": "fw1-v9-f07",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Satz zeigt die korrekte Verbzweitstellung (V2) im deutschen Hauptsatz?",
+   "antworten": [
+    "Maria trinkt gerne Kaffee.",
+    "Maria gerne trinkt Kaffee.",
+    "Gerne Kaffee trinkt Maria.",
+    "Kaffee trinkt Maria gerne."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Nur eine Konstituente (hier *Maria*) steht vor dem finiten Verb, danach folgt das Verb (V2, F40).",
+   "folie": 41
+  },
+  {
+   "id": "fw1-v9-f08",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Wie heißt das Feld, das nach der rechten Satzklammer liegt?",
+   "antworten": [
+    "Nachfeld",
+    "Vorfeld",
+    "Mittelfeld",
+    "Linke Satzklammer"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Nachfeld folgt der rechten Satzklammer (F49).",
+   "folie": 49
+  },
+  {
+   "id": "fw1-v9-f09",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welcher Satz ist semantisch unakzeptabel, weil die thematische Rolle nicht passt, obwohl der Kasus korrekt ist?",
+   "antworten": [
+    "Der Bauer gefällt dem Traktor.",
+    "Der Traktor gefällt dem Bauern.",
+    "Der Bauer gedenkt des alten Traktors.",
+    "Der Traktor repariert den Bauern."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "„gefallen“ verlangt Dativ, aber das Subjekt muss etwas Ästhetisches sein; hier fehlt die passende thematische Rolle (F23).",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v9-f10",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welches Verb hat die höchste Valenz (dreiwertig)?",
+   "antworten": [
+    "schenken",
+    "schlafen",
+    "schneien",
+    "reparieren"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "„schenken“ verlangt Subjekt, direktes und indirektes Objekt (F13).",
+   "folie": 13
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-v9-a01",
+   "vl": 9,
+   "text": "Im Deutschen steht das finite Verb immer am Satzende.",
+   "wahr": false,
+   "erklaerung": "Im Hauptsatz steht das finite Verb in der linken Satzklammer (V2), nur im Nebensatz am Ende (Vfinal). (F40, F46)",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-a02",
+   "vl": 9,
+   "text": "Das Vorfeld kann mehrere Konstituenten gleichzeitig enthalten.",
+   "wahr": false,
+   "erklaerung": "Im deutschen Hauptsatz ist das Vorfeld auf genau eine (beliebig komplexe) Konstituente beschränkt (V2). (F40)",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-a03",
+   "vl": 9,
+   "text": "Das Verb *gefallen* verlangt ein Dativobjekt.",
+   "wahr": true,
+   "erklaerung": "Kasus-Regel: *gefallen* regiert Dativ (F19).",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v9-a04",
+   "vl": 9,
+   "text": "Ein nullwertiges Verb hat immer ein expletives Subjekt.",
+   "wahr": true,
+   "erklaerung": "Bei *schneien* wird das Subjekt durch das expletive „es“ besetzt (F13).",
+   "folie": 13
+  },
+  {
+   "id": "fw1-v9-a05",
+   "vl": 9,
+   "text": "Im Imperativ kann das Vorfeld gefüllt sein, muss aber nie leer sein.",
+   "wahr": true,
+   "erklaerung": "Imperativsätze haben meist leeres Vorfeld, können aber ein gefülltes Vorfeld haben (F53-54).",
+   "folie": 53
+  },
+  {
+   "id": "fw1-v9-a06",
+   "vl": 9,
+   "text": "Nebensätze haben immer das finite Verb in der linken Satzklammer.",
+   "wahr": false,
+   "erklaerung": "Im Nebensatz steht das finite Verb in der rechten Satzklammer (Verbendstellung). (F46)",
+   "folie": 46
+  },
+  {
+   "id": "fw1-v9-a07",
+   "vl": 9,
+   "text": "Die linke Satzklammer besteht ausschließlich aus dem finiten Verb.",
+   "wahr": true,
+   "erklaerung": "Im deutschen Hauptsatz ist die linke Satzklammer das finite Verb (F45).",
+   "folie": 45
+  },
+  {
+   "id": "fw1-v9-a08",
+   "vl": 9,
+   "text": "Die thematischen Rollen bestimmen ausschließlich die Wortstellung.",
+   "wahr": false,
+   "erklaerung": "Thematische Rollen bestimmen semantische Eigenschaften, nicht die reine Wortstellung (F22).",
+   "folie": 22
+  },
+  {
+   "id": "fw1-v9-a09",
+   "vl": 9,
+   "text": "Im topologischen Modell bilden Vorfeld und Mittelfeld zusammen die linke Satzklammer.",
+   "wahr": false,
+   "erklaerung": "Die linke Satzklammer ist nur das finite Verb; Vorfeld steht davor, Mittelfeld dazwischen (F49).",
+   "folie": 49
+  },
+  {
+   "id": "fw1-v9-a10",
+   "vl": 9,
+   "text": "Entscheidungsfragen haben ein leeres Vorfeld und das finite Verb steht an Satzanfang.",
+   "wahr": true,
+   "erklaerung": "Typisch für Entscheidungs-/Imperativfragen: V1, leeres Vorfeld (F52).",
+   "folie": 52
+  }
+ ],
+ "reihen": []
+}

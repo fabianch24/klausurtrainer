@@ -1,0 +1,922 @@
+## F1
+Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr
+
+ Grundlagen der Arithmetik & Diagnose
+
+ V10: Argumentieren, Begründen und Beweisen 1
+ Modul L1M-G1-Teil A, WiSe 2026-27
+
+14. Dezember 2026
+
+## F2
+Überblick über Veranstaltungsinhalte im WiSe 2026-27
+ G1-A Grundlagen der Arithmetik & Diagnose Klausur: 22.02.2027, 10-12 Uhr
+ Woche Vorlesungsthemen
+ 1 12.10.2026 V01 Begrüßung und Organisation
+ 2 19.10.2026 V02 Ziele, Funktionen und Rahmenvorgaben des Mathematikunterrichts
+ 3 26.10.2026 V03 Natürliche Zahlen und Zahlaspekte
+ 4 02.11.2026 V04 Zählen und Vorerfahrungen von Kindern
+ 5 09.11.2026 V05 Zahl- und Stellenwertsysteme
+
+ Schwerpunkt
+ Arithmetik
+ 6 16.11.2026 V06 Grundrechenarten: Addition und Subtraktion
+ 7 23.11.2026 V07 Grundrechenarten: Multiplikation und Division
+ 8 30.11.2026 V08 Halbschriftliches Rechnen
+ 9 07.12.2026 V09 Schriftliches Rechnen
+ 10 14.12.2026 V10 Argumentieren, Begründen, Beweisen I
+ 11 11.01.2027 V11 Argumentieren, Begründen, Beweisen II
+ 12 18.01.2027 V12 Diagnose
+
+ Heterogenität
+
+ Schwerpunkt
+ Diagnose &
+ 13 25.01.2027 V13 Umgang mit Heterogenität & Didaktisches Material
+ 14 01.02.2027 V14 (Produktives) Üben im Mathematikunterricht
+ 15 08.02.2027 V15 Rückschau und Fragen zur Vorbereitung auf die Klausur (Knorr und
+ Leoci)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 2
+
+## F3
+Überblick
+
+ • Argumentieren, Begründen, Beweisen
+ • Allgemeine Zahlen darstellen
+ • Beweistypen nach Wittmann und Müller
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 3
+
+## F4
+Überblick
+
+ • Argumentieren, Begründen, Beweisen
+ • Allgemeine Zahlen darstellen
+ • Beweistypen nach Wittmann und Müller
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 4
+
+## F5
+Argumentieren, Begründen, Beweisen – Bildungsstandards
+
+ Kompetenzen zum Argumentieren, Begründen und Beweisen finde Sie insbesondere in dem Bereich Muster und Strukturen einerseits und dem
+ mathematischen Argumentieren andererseits.
+
+ (HMKB, o.J., S. 17)
+ (KMK, 2022, S. 10)
+
+ „Argumentieren
+ Mathematisches Argumentieren umfasst das Formulieren von Fragen und Vermutungen, das Erklären von Beziehungen und
+ Gesetzmäßigkeiten sowie das Beschreiben von Lösungswegen und das Begründen von Zusammenhängen.
+ Die Lernenden überprüfen mathematische Aussagen auf ihre Korrektheit und vollziehen Lösungswege nach. Dabei wägen sie Vor- und
+ Nachteile von Lösungswegen ab.“ (HMKB, o.J., S. 12f)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 5
+
+## F6
+Verankerung in den Bildungsstandards
+
+ Kompetenzen zum Argumentieren, Begründen und Beweisen:
+ Bereich Muster und Strukturen & Prozesskompetenz mathematisches Argumentieren
+
+ (KMK, 2022, S. 15-16)
+
+ (HMKB, o.J., S. 18)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 6
+
+## F7
+Muster und Strukturen – ein übergreifendes Thema der Mathematik und im Kc*
+ *Kerncurriculum Mathematik
+ für die Primarstufe, Hessen
+
+ (HMKB, o.J., S. 14)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 7
+
+## F8
+Mathematik als Wissenschaft der Muster
+
+ „Dass in der Mathematik gewisse Beziehungen allgemein gelten und dass man dies beweisen
+ kann, macht das Wesen dieser Wissenschaft aus. Beweise sind das ‚Herz der Mathematik‘ […].
+ Damit Kinder verstehen, was Mathematik ist, muss man ihnen möglichst früh den Begriff des
+ ‚Musters‘ und die Idee, Muster begründen zu können, nahebringen. Es muss daher alles daran
+ gesetzt werden, um die Darstellungsformen, die auf den betreffenden Stufen angemessen sind, für
+ Beweise zu nutzen.“ (Wittmann, 2014, S. 227)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 8
+
+## F9
+Mathematik als Wissenschaft der Muster
+
+ Argumentieren
+ • hinterfragen mathematische Aussagen und prüfen diese auf Korrektheit, Beispielaufgabe: Zahlenmauer
+ • stellen Vermutungen zu mathematischen Zusammenhängen auf, 9
+ Zielstein
+ • formulieren Begründungen und vollziehen Begründungen anderer nach
+ 6 3
+
+ 4 2 1
+ Muster, Strukturen und funktionaler Zusammenhang
+ • verstehen und nutzen Strukturen in arithmetischen und geometrischen Darstellungen Vertausche die Zahlen in der untersten Reihe
+ (z. B. in Zahldarstellungen, Anschauungsmitteln) und beobachte, was mit dem Zielstein passiert.
+ • erkennen und beschreiben Strukturen in geometrischen und arithmetischen Mustern Wann ist er am größten? Woran liegt das?
+ (z. B. Zahlenfolgen, Pentominos) und nutzen diese in mathematischen Kontexten
+ (z. B. Verschlüsselungen),
+ • erkennen, stellen Gleichheit von mathematischen Ausdrücken dar und nutzen diese
+ (z. B. Zahlen durch verschiedene Terme ausdrücken, Terme vergleichen). Bearbeiten Sie die Aufgabe.
+ (KMK, 2022) •Welchen mathematischen Zusammenhang
+ entdecken Sie?
+ •Wie können Sie diesen begründen?
+ Versuchen Sie, die Begründung mit Ihnen
+ bekannten Variablen darzustellen.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 9
+
+## F10
+Begriffsklärung Argumentieren – Begründen – Beweisen
+
+ • mathematische Aktivität (prozessbezogene Kompetenz), aber keine spezifisch
+ Mathematisches mathematische Tätigkeit
+ Argumentieren • spezifische Form des Begründens
+ • beinhaltet das Verbinden mathematischer Aussagen
+ zu logischen Argumentationsketten sowie das
+ kritische Bewerten verschiedener Formen mathematischer Argumentationen
+ • Bemühen, alle relevanten Faktoren einzubeziehen
+ • Meist mit dem Ziel, andere oder sich selbst von etwas zu überzeugen
+
+ • Prozess, in dem eine neue Aussage aus anderen bereits bestehenden und als
+ wahr angenommenen Grundaussagen (Axiome, Sätze, Prämissen) unter
+ Beweisen Verwendung anerkannter logischer Schlussregeln folgt (Deduktion)
+ • Ein erfolgreicher Beweis zeigt die Allgemeingültigkeit einer Aussage (auf einem
+ definierten Bereich)
+ • kann auf unterschiedliche Niveaustufen erfolgen (präformal, formal)
+
+ • Oberbegriff des Argumentierens und Beweisens
+ • Darlegung von Ursachen und Zusammenhängen für das Zutreffen einer
+ Begründen Aussage
+ • Aussagen können unter Rückgriff auf andere, bereits als zutreffend
+ angenommen Aussagen, begründet werden (Brunner, 2014)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 10
+
+## F11
+Argumentieren und Beweisen als Kontinuum
+
+ • alltagsbezogenes Argumentieren:
+ kontextgebunden, Annahme oder Ablehnung eines Standpunktes; verschiedene Arten,
+ nicht zwingend mathematischen Konventionen folgend
+ • Argumentieren mit mathematischen Mitteln:
+ zwingender Einbezug mathematischer Mittel, nicht notwendig auch logisches Schließen; Argumentieren an Beispielen
+ • Logisches Argumentieren mit mathematischen Mitteln:
+ streng logisches Vorgehen, mathematische Mittel nicht zwingend formaler Art: sprachlich, handelnd, Skizze zeichnend
+ • Formal-deduktives Beweisen:
+ deduktive Vorgehensweisen, formal korrekte Argumente, formal-symbolische Sprache
+
+ (Brunner, 2014, S. 31)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 11
+
+## F12
+ANNA-Zahlen
+
+ ANNA-Zahlen: a > n (keine 0 auf der Tausenderstelle)
+ 3223 5445 8668 9009 2112 7227 …
+ ... und ihre Partnerzahlen NAAN-Zahlen:
+ 2332 4554 …
+
+ 3223 5445 8668 9009 2112 7227 …
+ Finden Sie ANNA-Zahlen und ihre Partnerzahlen.
+ 1. Subtrahieren Sie immer die kleinere von der größeren Zahl!
+ 2. Dokumentieren Sie Ihre gefundenen Ergebnisse im Padlet!
+ 3. Beschreiben Sie Ihre Beobachtung und versuchen Sie eine Erklärung dafür zu finden.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 12
+
+## F13
+ANNA-Zahlen … und was andere Studierenden entdeckten
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 13
+
+## F14
+ANNA-Zahlen … Vermutungen aufgreifen & ordnen
+
+ • Ergebnisse sortieren
+ • Vermutungen überprüfen, neue aufstellen
+ • Begründungen finden
+ • Einer & Tausender: +1
+ • Zehner & Hunderter: -1
+ • kleinstes Ergebnis: 891
+
+ • Ergebnisse kommen öfter vor
+
+ • Ergebnisse sind Vielfache von 891
+ • Vielfaches von 891 hängt von der
+ Differenz der Ziffern ab
+ → Faktor, mit dem 891
+ multipliziert wird
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27
+
+## F15
+ANNA-Zahlen … Begründungen finden mit ANNA-Zahlen an der Stellenwerttafel
+
+ T 103 H 102 Z 101 E 100 Was verändert sich von einer zur
+ Tausender Hunderter Zehner Einer
+ anderen Partnerzahl?
+
+ Studentische Beschreibung:
+ 1000 – 100 – 10 + 1 = 891
+
+ Wichtige Lernvoraussetzung für den
+ Einsatz der Stellenwerttafel:
+ Ein Plättchen ändert seinen Wert,
+ wenn man es in der Stellenwerttafel
+ verschiebt.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 15
+
+## F16
+ANNA-Zahlen … Begründungen finden an Beispielen und in algebraischer Form
+
+ Beweis in algebraischer Form:
+
+ Das Ergebnis ist also immer 891
+ multipliziert mit der
+ positiven Differenz der beiden Ziffern.
+ Dies gilt für alle Ziffern a und n aus den
+ natürlichen Zahlen.
+ Rückgriff auf die
+ Rechengesetze
+ Fertig  oder q.e.d. oder g.d.g. ☺
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 16
+
+## F17
+ANNA-Zahlen … Entdeckungen von Lernenden
+
+ ersumme?
+
+ (Schüler*innenabgaben,
+ Fachwerkstatt Mathematik, Digitale Drehtür)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 17
+
+## F18
+ANNA-Zahlen … Entdeckungen von Lernenden
+
+ (Schüler*innenabgaben,
+ Fachwerkstatt Mathematik, Digitale Drehtür)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 18
+
+## F19
+Die Rolle verschiedener Darstellungsformen beim Begründen und Beweisen
+
+ „Für den Mathematikunterricht sind nichtsymbolische Darstellungen mathematischer
+ Objekte unverzichtbar, da sie eine leicht zugängliche „Quasi-Realität“ verkörpern.
+ Muster werden gewissermaßen ‚sichtbar‘, wenn zu ihrer Beschreibung
+ Darstellungsmittel wie Plättchen, die Zahlengerade, die Stellentafel, Rechnungen
+ mit Zahlen oder Konstruktionen geometrischer Figuren benutzt werden.“ (Wittmann, 2014, S. 227)
+
+ Operatives Prinzip:
+ • Untersuchung von Objekten: Eigenschaften und Konstruktion
+ • Anwendung von möglichen Operationen: Experimentieren
+ • Beobachtung von Resultaten: Was passiert, wenn…?
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 19
+
+## F20
+E-I-S-Prinzip: Darstellungsebenen
+ (Synonym: „Register“) für mathematische Begriffe
+
+ Nach Jerome Bruner (1974):
+
+ Teil der haptisch erfahrbaren Wirklichkeit,
+ Darstellung durch das eigene Handeln
+
+ Teil des visuell Erfassbaren,
+ Darstellung durch Bilder
+
+ Teil des konventionellen Zeichen- und Regelsystem,
+ Darstellung durch a) sprachliche Mitteilung „sieben und fünf“
+ oder in b) formalen Zeichen +
+
+14. Dezember 2026 20
+
+## F21
+Darstellungswechsel
+
+ • keine Hierarchie der Ebenen
+ • Tieferes Verständnis nur durch
+ Verbindung aller Ebenen
+
+ Enaktiv Ikonisch • Wechsel nicht nur zwischen den
+ Ebenen, sondern auch innerhalb
+
+ (handelnd) (bildlich) notwendig zum vollständigen
+ Verständnis
+
+ mathematischer
+ Begriff Den Wechsel zwischen
+ verschiedenen Ebenen nennt
+ man intermodaler Transfer
+
+ Symbolisch- Symbolisch- Den Wechsel innerhalb der
+ Ebene nennt man intramodaler
+ sprachlich Transfer
+ formal
+
+ https://pikas.dzlm.de/schumas/arithmetik-12/modul-3/mini-module/33-darstellungsvernetzung
+
+14. Dezember 2026 21
+
+## F22
+Darstellungen & Darstellungswechsel beim Argumentieren, Begründen & Beweisen
+
+ • Alle vier Darstellungsebenen eignen sich zum Argumentieren, Begründen und Beweisen
+ • Grundschule: Beweise eher weniger auf der (algebraischen) symbolisch-formalen
+ Darstellungsebene
+ • Mit Variablen lassen sich sehr einfach beliebige Zahlen(-gruppen) darstellen, wenn man die
+ algebraische Sprache beherrscht. Dies ist auf den anderen Darstellungsebenen schwieriger
+ • Z.B.: x² ist eindeutig eine Quadratzahl, die bestimmte Eigenschaften besitzt
+ • Ikonisch: ist ein Beispiel für eine Quadratzahl, was man aber erst
+ nach Umsortierung erkennt:
+
+ Will man eine Aussage über alle bzw. beliebige Quadratzahlen treffen,
+ behilft man sich meist mit Pünktchen, die die beliebige Ausdehnung
+ andeuten sollen:
+ meist ist dann eine sprachlich-symbolische Erläuterung ergänzend notwendig
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 22
+
+## F23
+Überblick
+
+ • Argumentieren, Begründen, Beweisen
+ • Allgemeine Zahlen darstellen
+ • Beweistypen nach Wittmann und Müller
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 23
+
+## F24
+Zahlen allgemein darstellen: Wie sieht eine gerade Zahl aus?
+
+ Eine gerade Zahl lässt sich symbolisch-formal darstellen als
+ Symbolisch-
+ 2 ⋅ 𝑛, ∀𝑛 ∈ ℕ0 formal
+
+ → man kann eine bestimme Anzahl von 2er Päckchen packen, um die gerade Zahl darzustellen
+
+ 2⋅1 2⋅2 2⋅3 2⋅6
+
+ Ikonisch
+
+ → lassen sich als 2er Reihen darstellen (formal: … besitzt den Teiler 2)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 24
+
+## F25
+Gerade und ungerade Zahlen enaktiv mit Rechenschiffchen
+
+ Intramodaler Transfer: Gerade
+ → umsortieren, konkrete Zahlen
+ Handlung ausführen
+
+ Ungerade
+ Zahlen
+ … hinterlassen beim Teilen
+ durch 2 den Rest 1
+
+ Egal wie viele volle Rechenschiffchen vorher hinzukommen, ob eine Zahl gerade oder ungerade ist,
+ entscheidet nur die letzte Spalte mit Plättchen.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 25
+
+## F26
+Gerade und ungerade Zahlen formal
+
+ Eine beliebige natürliche Zahl n heißt gerade, wenn sie durch 2 teilbar ist.
+ Anders formuliert: eine natürliche Zahl n ist genau dann gerade, wenn sie den Teiler 2 besitzt.
+ Eine natürliche Zahl n besitzt den Teiler 2 genau dann, wenn es eine natürliche Zahl 𝑚 gibt, so dass gilt:
+ 𝑛 = 2 ⋅ 𝑚.
+ Damit ist auch die Null eine gerade Zahl, nämlich 0 = 2 ⋅ 0
+
+ Eine natürliche Zahl x heißt ungerade, wenn sie nicht durch 2 teilbar ist.
+ Anders formuliert: eine ungerade Zahl besitzt nicht den Teiler 2.
+ Allgemein lässt sich eine ungerade natürliche Zahl x darstellen mit dem Term
+ x = 2 ⋅ 𝑦 − 1, für alle y aus den natürlichen Zahlen
+ Eine weitere Eigenschaft der ungeraden Zahlen wird bei der Anordnung im Rechenschiffchen betont:
+ Wenn man eine ungerade natürliche Zahl durch 2 teilt, dann bleibt immer ein Rest 1.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 26
+
+## F27
+Wie sieht allgemein eine ungerade Zahl aus?
+
+ ungerade Zahlen
+
+ 2 ⋅ 1-1 2 ⋅ 2-1 2 ⋅ 3 -1 2 ⋅ 6 -1 𝑢𝑠𝑤.
+
+ allgemein: 2 ⋅ 𝑦 − 1 ist eine ungerade Zahl
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 27
+
+## F28
+Abfolge gerade und ungerader Zahlen enaktiv
+
+ In der Folge der natürlichen Zahlen wechseln sich gerade und ungerade Zahlen ab.
+ Betrachtet man eine beliebige natürliche Zahl und ihren Nachfolger, dann ist immer eine
+ davon gerade und die anderen ungerade.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 28
+
+## F29
+Weitere Aussagen über natürliche Zahlen…
+
+ … die uns im Nachfolgenden das Beweisen erleichtern werden:
+
+ • Das Produkt von zwei natürlichen Zahlen ist immer eine natürliche Zahl.
+ • Die Summe von zwei natürlichen Zahlen ist immer eine natürliche Zahl.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 29
+
+## F30
+Überblick
+
+ • Argumentieren, Begründen, Beweisen
+ • Allgemeine Zahlen darstellen
+ • Beweistypen nach Wittmann und Müller
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 30
+
+## F31
+Beweistypen nach Wittmann und Müller (1988)
+
+ Experimentelles Beweisen
+ • Die Gültigkeit einer Behauptung wird anhand von Beispielen geprüft;
+ keine Gewissheit über Allgemeingültigkeit
+
+ Inhaltlich-anschauliches Beweisen an generischen Beispielen (präformales Beweisen)
+ • Aus konkret anschaulichen Beispielen wird intuitiv erkennbar, dass sie auf eine ganze Klasse
+ von Beispielen anwendbar sind.
+
+ Formal-deduktives Beweisen
+ • Eine Behauptung wird in Schritt für Schritt logisch aus als bekannt vorausgesetzten Sätzen oder
+ Definitionen gefolgert.
+
+ (Wittmann & Müller, 1988; Brunner, 2014)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 31
+
+## F32
+Formal-deduktiver Beweis
+
+ Der Beweis zu den ANNA-Zahlen war ein formal-deduktiver direkter Beweis.
+ Diesen Typus machen wir schwerpunktmäßig nächste Vorlesung.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 32
+
+## F33
+Beispiel: Beweisaufgabe in der Grundschule
+
+ (Das Zahlenbuch 4, S. 118)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 33
+
+## F34
+Experimentelles Beweisen
+
+ (Das Zahlenbuch 4, S. 118)
+ a) 2+4=6 24+12=36 100+2=102
+ b) 3+5=8 15+25=40 13+17=30
+ c) 2+3=5 12+13=25 21+40=61
+
+ Problem: Hier kann nicht ausgeschlossen werden, dass nicht ein Beispiel existiert, bei welchem die Aussage nicht gültig ist. Dazu
+ müsste man alle Beispiele betrachten, also auf der Menge der natürlichen Zahlen unendlich viele, was unmöglich ist.
+
+ Dennoch: auch allgemeine Begründungen sind abzuleiten, wenn man z.B.eine ikonische Darstellung hinzunimmt:
+
+ umsortieren Sowohl 2 als auch 4 lassen sich als 2er Päckchenanordnen, also geht
+ das auch, wenn man die Mengen 2 und 4 zusammenfasst (also 2 und 4
+ addiert).
+ 2 und 4
+
+ In der Auseinandersetzung mit diesem konkreten Beispiel ist schon die allgemeine Beweisidee
+ latent (d.h. ‚unter der Oberfläche‘) versteckt, nämlich die Anordnung in 2er Päckchen.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 34
+
+## F35
+Inhaltlich-anschauliches Beweisen
+
+ (Das Zahlenbuch 4, S. 118)
+
+ Gerade Zahlen lassen sich 2 Reihen mit Ungerade Zahlen lassen sich 2 Reihen mit
+ jeweils gleich vielen Plättchen darstellen jeweils gleich vielen Plättchen und einem
+ zusätzlichen Plättchen darstellen
+
+ Noch allgemeiner ist dann eine gerade Zahl immer Eine ungerade Zahl ist immer als
+ als Rechteck (der Breite 2) darstellbar Rechteck (der Breite 2) mit „Nase“ darstellbar
+
+ drei beliebig große drei beliebig große
+ gerade Zahlen ungerade Zahlen
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 35
+
+## F36
+Inhaltlich-anschauliches Beweisen
+
+ (Das Zahlenbuch 4, S. 118)
+ Mit der Idee der Rechtecke als beliebige Zahlen mit bestimmten Eigenschaften lassen sich die Aussagen inhaltlich-anschaulich
+ beweisen:
+
+ a) Die Summe zweier gerade Zahlen ist immer gerade
+ entspricht
+
+ → Legt man zwei Rechtecke (gerade Zahlen) der gleichen Breite aneinander, so entsteht immer wieder ein Rechteck (gerade Zahl).
+ Man könnte also die Rechtecke Rot und Orange ersetzen durch das Rechteck Blau, welches genauso hoch ist und die Länge von
+ Rot und Orange zusammen hat. Dieses Vorgehen ist immer möglich, egal wie lang die Rechtecke sind.
+
+ b) Die Summe zweier ungerader Zahlen ist immer gerade
+
+ entspricht
+ → Legt man zwei Rechtecke mit Nasen (ungerade) nebeneinander, so passen sich lückenfrei ineinander, da die Nasen gleich groß
+ sind (nämlich +1 bzw. -1). Es entsteht somit wieder ein Rechteck ohne Nase, also eine gerade Zahl.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 36
+
+## F37
+Inhaltlich-anschauliches Beweisen
+
+ (Das Zahlenbuch 4, S. 118)
+ c) Die Summe einer gerade und einer ungeraden Zahl ist immer ungerade
+
+ entspricht
+
+ → Legt man ein Rechteck (gerade Zahl) und ein Rechteck mit Nase (ungerade Zahl) aneinander, so bleibt immer am Ende die Nase
+ übrig, egal wie lang die Ausgangsfiguren sind. Das Ergebnis lässt sich also nicht als Rechteck, sondern als Rechteck mit Nase
+ (ungerade Zahl) darstellen.
+
+ Neben der Rechteckdarstellung wären auch Plättchen möglich gewesen; hier wird die beliebige Größe der (un)geraden Zahl meist durch
+ Pünktchen angedeutet:
+ Wichtig ist, dass aus der Darstellung die
+ … … für den Beweis zentralen Eigenschaften
+ Teilbarkeit durch 2 ohne Rest
+ Beliebige gerade Beliebige ungerade (vollständige 2er Reihen) oder mit Rest 1
+ Zahl (>4) Zahl (>5) (vollständige 2er Reihen und 1 Plättchen
+ extra) hervorgehen
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 37
+
+## F38
+Verknüpfung der Beweistypen
+
+ Wir wollen zeigen, dass eine Aussage für alle natürlichen Zahlen n gilt.
+
+ Die Summe der ersten n geraden natürlichen Zahlen (ohne 0)
+ lässt sich abgekürzt berechnen mit 𝑛 ⋅ (𝑛 + 1).
+
+ Wir betrachten diese Aussage nun erst experimentell, dann beweisen wir sie inhaltlich-anschaulich
+ und in der nächsten Vorlesung formal-deduktiv mit der vollständigen Induktion.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 38
+
+## F39
+Die Summe der ersten n geraden
+ natürlichen Zahlen (ohne 0)
+ Experimenteller „Beweis“ lässt sich abgekürzt berechnen mit
+ 𝑛 ⋅ (𝑛 + 1).
+
+ Beispiel 1: n=3
+ Das heißt: Die Summe der ersten 3 geraden natürlichen Zahlen (ohne 0) lässt sich abgekürzt berechnen mit 3⋅ 3 + 1
+ Ausprobieren:
+ Summe der ersten 3 geraden Zahlen: 2 + 4 + 6 = 12
+ Und 3 ⋅ 3 + 1 =3 ⋅ 4= 12
+ → Für das Beispiel n=3 stimmt die Aussage.
+
+ Beispiel 2: n=4
+ Das heißt: Die Summe der ersten 4 geraden natürlichen Zahlen (ohne 0) lässt sich abgekürzt berechnen mit 4 ⋅ 4 + 1
+ Ausprobieren:
+ Summe der ersten 4 geraden Zahlen: 2 + 4 + 6 + 8 = 20
+ Und 4 ⋅ 4 + 1 =4 ⋅ 5= 20.
+ → Für das Beispiel n=4 stimmt die Aussage.
+
+ Beispiel 3: n=10
+ Das heißt: Die Summe der ersten 10 geraden natürlichen Zahlen (ohne 0)
+ lässt sich abgekürzt berechnen mit 10⋅ 10 + 1
+ Ausprobieren:
+ Summe der ersten 10 geraden Zahlen: 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20 = 110
+ Und 10 ⋅ 10 + 1 = 10 ⋅ 11 = 110
+ → Für das Beispiel n=10 stimmt die Aussage auch.
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 39
+
+## F40
+Die Summe der ersten n geraden natürlichen Zahlen (ohne 0)
+ lässt sich abgekürzt berechnen mit
+ Inhaltlich-anschaulicher Beweis 𝑛 ⋅ (𝑛 + 1).
+
+ Wir gehen erstmal von Beispielen aus 3
+
+ n=3
+ umsortieren
+ 4
+
+ 2 4 6
+ Hinzukommen der
+ 5 4. gerade Zahl
+ d.h. n=4
+ 4
+
+ usw. 6 Hinzukommen der
+ 5. gerade Zahl
+ d.h. n=5 5
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 40
+
+## F41
+Die Summe der ersten n geraden natürlichen Zahlen (ohne 0)
+ lässt sich abgekürzt berechnen mit
+ Inhaltlich-anschaulicher Beweis 𝑛 ⋅ (𝑛 + 1).
+
+ Zur Summe hinzukommende gerade Zahlen lassen sich als
+ …
+ „Winkel“ andocken (hier grau), so dass eine rechteckige Fläche
+ entsteht (räumlich-simultane Grundvorstellung der Multiplikation).
+ Dabei wird auf die Eigenschaft der geraden Zahlen zurück
+ gegriffen:
+ Eine natürliche Zahl n ist gerade, besitzt also den Teiler 2 genau
+ n
+ dann, wenn es eine natürliche Zahl 𝑚 gibt, so dass gilt:
+ 𝑛 = 2⋅𝑚 =m+m
+ Beispiel: 4 = 2 + 2, 6 = 3 + 3 usw.
+
+ 4
+ Es lässt sich also immer ein solcher Winkel bilden, da die jeweils
+ nächste gerade Zahl um zwei Punkte größer ist, die sich an den
+ Winkel anlegen lassen.
+
+ 4
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 41
+
+## F42
+Die Summe der ersten n geraden natürlichen Zahlen (ohne 0)
+ lässt sich abgekürzt berechnen mit
+ Inhaltlich-anschaulicher Beweis 𝑛 ⋅ (𝑛 + 1).
+
+ Die Größe des letzten Summanden bestimmt also die Größe des Rechteckfelds.
+ Im Beispiel unten ist dies die 4. gerade Zahl, also 8.
+ Betrachtet man die flächige Darstellung, so wird der Punkt in der Ecke unten rechts sowohl bei der
+ Länge als auch bei der Breite berücksichtigt:
+
+ 4 ⋅ (4 + 1)
+ Diese Zerlegung ist auf alle anderen geraden Zahlen übertragbar.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 42
+
+## F43
+Beispiel 2
+
+ Die Gaußsche Summenformel
+
+ Addieren Sie alle Zahlen von 1 bis 100. Finden Sie ein geschicktes Vorgehen.
+
+ Dem Mathematiker Carl Friedrich Gauß wird zugeschrieben, als Schüler folgendes Vorgehen
+ gefunden zu haben:
+
+ 1 + 2 + 3 + 4 + 5 + … + 96 + 97 + 98 + 99 + 100
+ 100 + 99 + 98 + 97 + 96 + … + 5 + 4 + 3 + 2 + 1
+ …
+ =101 + 101+ 101 + 101 + 101 + …+ 101+ 101 + 101+ 101 + 101
+ 100 Summanden
+ Das Ergebnis ist also 100·101
+ Damit sind alle Zahlen doppelt erfasst. Wir müssen noch durch zwei teilen.
+ 100·101
+ Die Summe über die ersten 100 natürlichen Zahlen lässt sich also berechnen mit
+ 2
+ Die Frage ist: geht das auch für beliebig viele natürliche Zahlen?
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 43
+
+## F44
+Experimenteller „Beweis“ (Beispiele)
+
+ Beispiel n=2 1+2=3
+
+ 2 ⋅ (2 + 1) 6
+ = =3
+ 2 2
+
+ Beispiel n=3 1+2+3=6
+
+ 3 ⋅ (3 + 1) 12
+ = =6
+ 2 2
+
+ Beispiel n=4 1 + 2 + 3 + 4 = 10
+
+ 4 ⋅ (4 + 1) 20
+ = = 10
+ 2 2
+
+ Beispiel n=5 1 + 2 + 3 + 4 + 5 = 15
+
+ 5 ⋅ (5 + 1) 30
+ = = 15
+ 2 2
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 44
+
+## F45
+Inhaltlich-anschaulicher Beweis
+
+ Für den Beweis greifen wir auf eine Darstellung als Punktmuster (sogenannte
+ ‚Plättchenmathematik‘ mit historischem Ursprung) zurück:
+ Summen über die Folge der natürlichen Zahlen lassen sich in Form solcher Treppen oder Dreiecke
+ anordnen. Man spricht hier auch von Dreieckszahlen. Allgemein nennt man solche figürlich
+ dargestellten Zahlen figurierte Zahlen.
+
+ 1+2+3 1+2+3+4
+ 1+2
+ 1
+
+ Sie kennen bereits andere figurierte Zahlen → z.B. die Quadratzahlen 1, 4, 9, 16, … die sich als
+ Plättchenmenge in Quadraten anordnen lassen
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 45
+
+## F46
+Inhaltlich-anschaulicher Beweis
+
+ Summiert man also die ersten 5 natürlichen Zahlen auf, lässt sich auch eine Dreieckszahl dazu
+ darstellen. Wir verwenden nun einen Trick und stellen diese Summe 2mal dar, wobei die zweite
+ Darstellung gespiegelt ist.
+
+ 5
+
+ 5
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 46
+
+## F47
+Inhaltlich-anschaulicher Beweis
+
+ Die beiden Dreieckszahlen lassen sich nun wie abgebildet aneinandersetzen. Dann lässt sich die
+ Gesamtsumme alle Punkte (grau und blau) sehr leicht multiplikativ bestimmen durch 5 ⋅ 6 = 30
+ 1 + 2 + 3 + 4 + 5 = 15
+ 5 · 6 geteilt durch 2 ist auch 15.
+ 5(5+1)
+ 5 Für n=5 ist die Summe also 2
+
+ Wir schließen auf den Nachfolger: Für die nächste Zahl
+ kommen rechts und oben eine Reihe dazu.
+ Es bleibt eine rechteckige Anordnung der Form n(n+1).
+ +1 5 Der Zusammenhang lässt sich also für alle n
+ verallgemeinern.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 47
+
+## F48
+„Begründung“ mit speziellem Beispiel
+
+ experimentell
+
+ Es gilt:
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 48
+
+## F49
+Begründung mit generischem Beispiel
+
+ Es gilt: inhaltlich-anschaulich
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 49
+
+## F50
+Begründung mit generischem Bild
+
+ Es gilt:
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+
+ inhaltlich-anschaulich
+
+ (Meyer & Prediger, 2009)
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 50
+
+## F51
+Begründung mit allgemeinem Bild
+
+ Es gilt:
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+ inhaltlich-anschaulich
+ (Übergang zu formal)
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 51
+
+## F52
+Begründung mit Algebraisierung
+
+ Es gilt:
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+
+ formal-deduktiv
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 52
+
+## F53
+Begründung mit vollständiger Induktion
+
+ Es gilt:
+ 𝑛
+ 1 + 2 + 3 + ⋯ + 𝑛 = ⋅ (𝑛 + 1) für alle natürlichen Zahlen 𝑛.
+ 2
+
+ formal-deduktiv
+
+ Hier geht es am
+ 11.01. weiter!
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 53
+
+## F54
+Vielfältige Begründungsformen
+
+ „Begründung“ mit speziellem Beispiel
+
+ Begründung mit generischem Beispiel
+
+ Begründung mit generischem Bild
+
+ Begründung mit allgemeinem Bild
+
+ Begründung mit Algebraisierung
+
+ Begründung mit vollständiger Induktion
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 54
+
+## F55
+Vielfältige Begründungsformen
+
+ „Begründung“ mit speziellem Beispiel
+
+ Begründung mit generischem Beispiel
+
+ Begründung mit generischem Bild Primarstufe
+
+ Begründung mit allgemeinem Bild
+
+ Sekundarstufe I
+ Begründung mit Algebraisierung
+
+ Begründung mit vollständiger Induktion
+
+ (Meyer & Prediger, 2009)
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 55
+
+## F56
+Take Home Messages
+
+ Argumentieren und Beweisen bilden ein Kontinuum des Begründens: vom alltagsbezogenen
+ Argumentieren bis zum formal-deduktiven Beweisen (Brunner, 2014)
+ Die Allgemeingültigkeit von Aussagen prüfen ist eine Aktivität im Herzen der Mathematik
+ Dabei können verschiedene Beweistypen verwendet werden
+ • Experimentelles Beweisen
+ • Inhaltlich-anschauliche Beweise, welche zentral für die Grundschule sind
+ • Deduktiv-formale Beweise (direkter Beweis, vollständige Induktion)
+ eher in der weiterführenden Schule
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 56
+
+## F57
+Literatur
+
+ • Wittmann, E. C. & Müller, N. (1988). Wann ist ein Beweis ein Beweis? In P. Bender (Hrsg.), Mathematikdidaktik – Theorie und Praxis.
+ Festschrift für Heinrich Winter (S. 237-258). Cornelsen.
+ • Kuntze, S. (2013). Vielfältige Darstellungen nutzen im Mathematikunterricht. In J. Sprenger et al. (Hrsg.) Mathematik lernen,
+ darstellen, deuten, verstehen. Springer.
+ • Müller, G. N., Steinbring, H. & Wittmann, E. Ch. (2004). Arithmetik als Prozess. Kallmeyer.
+ • Wittmann, E. Ch. (2014). Operative Beweise in der Schul- und Elementarmathematik. mathematica midcatica, 37, S.213-232.
+ http://www.mathematica-didactica.com/altejahrgaenge/md_2014/md_2014_Wittmann_Operative_Beweise.pdf
+ • Bezold, A. (2010). Mathematisches Argumentieren in der Grundschule fördern. Sinus Grundschule. http://www.sinus-an-
+ grundschulen.de/fileadmin/uploads/Material_aus_SGS/Handreichung_Mathe_Bezold.pdf
+ • Winter, H. (o.J.). Fundamentale Ideen in der Grundschule. https://grundschule.bildung-
+ rp.de/fileadmin/user_upload/grundschule.bildung-rp.de/Downloads/Mathemathik/Winter_Inhalte_math_Lernens.pdf
+ • Wittmann, E. Ch. & Müller, G. N. (2020). Handbuch produktiver Rechenübungen. Band II: Halbschriftliches und schriftliches
+ Rechnen. Klett Kallmeyer.
+ • Brunner, E. (2014). Mathematisches Argumentieren, Begründen und Beweisen. Springer. Kapitel 2.5.3
+ • Meyer, M. & Prediger, S. (2009). Warum? Argumentieren, Begründen, Beweisen. Praxis der Mathematik in der Schule, 51(30), 1–7.
+
+14. Dezember 2026 Prof.in Dr. Anna-Marietha Vogler Modul L1M-G1-A, WiSe 2026-27 57
