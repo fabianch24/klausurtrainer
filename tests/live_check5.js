@@ -31,7 +31,7 @@ async function seite(b, opts) {
   await p.waitForTimeout(3500); // Vorladen läuft im Leerlauf
   ok(extern.length === 0, 'Ohne Handy-Kennung keine Anfragen an andere Server vor der Anmeldung (' + [...new Set(extern)].join(', ') + ')');
   const h = antwort.headers();
-  ok(h['x-frame-options'] === 'DENY' && h['x-content-type-options'] === 'nosniff', 'Sicherheits-Header aktiv');
+  ok(/frame-ancestors 'self' https:\/\/fabians-ki-zentrale\.netlify\.app/.test(h['content-security-policy'] || '') && h['x-content-type-options'] === 'nosniff', 'Sicherheits-Header aktiv');
   const dateien = await p.evaluate(async () => {
     const pfade = ['index.html', 'fragen/index.json', 'fragen/fw1-spr.json', 'cloud.json', 'manifest.webmanifest', 'sw.js', 'icon-192.png', 'firebase/12.19.0/firebase-app.js', 'firebase/12.19.0/firebase-auth.js', 'firebase/12.19.0/firebase-firestore.js',
       'Bauplan.md', 'ARBEITSSTAND.md', 'src/daten.py', 'src/app/70-ansichten.js', 'src/inhalt/fw1/v01.py', 'src/cloud.json', 'src/firestore.rules', 'firestore.rules', 'src/firebase/firebase-app.js', 'firebase/firebase-app.js',

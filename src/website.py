@@ -17,7 +17,7 @@ FIREBASE_LIZENZ = f"/* Firebase JavaScript SDK {FIREBASE_VERSION}, Copyright Goo
 HEADERS = """/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'self' https://fabians-ki-zentrale.netlify.app
   Permissions-Policy: camera=(), microphone=(self), geolocation=()
 /index.html
   Cache-Control: no-cache
