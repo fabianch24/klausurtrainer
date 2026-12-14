@@ -147,6 +147,41 @@
    "vorne": "Für welche Lernendengruppe ist die Direkte Instruktion nach empirischen Befunden besonders geeignet?",
    "hinten": "Für Schülerinnen und Schüler mit geringen Vorkenntnissen oder Lernschwierigkeiten. Lernende mit geringen Vorkenntnissen",
    "folie": 46
+  },
+  {
+   "id": "sb1-v9-kz10",
+   "vl": 9,
+   "vorne": "Direkte Instruktion: vier Phasen?",
+   "hinten": "Einführung, Darbietung, Gruppenübung mit Feedback, individuelle Übung.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v9-kz11",
+   "vl": 9,
+   "vorne": "IRE-Schema?",
+   "hinten": "Initiation–Response–Evaluation (Mehan, 1979), typisch für eng geführte Unterrichtsgespräche.",
+   "folie": 32
+  },
+  {
+   "id": "sb1-v9-kz12",
+   "vl": 9,
+   "vorne": "Doktor-Fox-Effekt?",
+   "hinten": "Charisma/Enthusiasmus verzerrt die Beurteilung der Kompetenz einer Lehrperson (Naftulin et al., 1973).",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v9-kz13",
+   "vl": 9,
+   "vorne": "Dialogisches Unterrichtsgespräch?",
+   "hinten": "Geteilte Verantwortung, Lehrkraft nicht bewertend, partizipativ (accountable talk).",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v9-kz14",
+   "vl": 9,
+   "vorne": "Advance Organizer?",
+   "hinten": "Vorstrukturierung, die die Aufmerksamkeit auf das Wesentliche lenkt (Ausubel, 1960).",
+   "folie": 17
   }
  ],
  "fragen": [
@@ -377,6 +412,240 @@
    "mehrfach": false,
    "erklaerung": "Die Befragung zeigt, dass Frontalunterricht über alle Schularten hinweg den höchsten Prozentanteil am Gesamtunterricht einnimmt.",
    "folie": 9
+  },
+  {
+   "id": "sb1-v9-fz10",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was sind Unterrichtsmethoden laut Wiechmann & Wildhirt (2016)?",
+   "antworten": [
+    "Übergeordnete Muster zur Planung und Umsetzung längerer, in sich geschlossener Unterrichtssequenzen",
+    "Einzelne Aufgabenstellungen",
+    "Die Benotung",
+    "Die Sitzordnung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 7. Methoden umfassen Handlungsmuster von Lehrkräften (Meyer, 2003).",
+   "folie": 7
+  },
+  {
+   "id": "sb1-v9-fz11",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Gibt es die „richtige“ Methode?",
+   "antworten": [
+    "Nein; jede Methode hat Vor- und Nachteile, mit verschiedenen Methoden lassen sich verschiedene Ziele erreichen, Methodenvielfalt ist das Zauberwort",
+    "Ja, die Gruppenarbeit",
+    "Ja, die direkte Instruktion",
+    "Ja, der Vortrag"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 11–12.",
+   "folie": 12
+  },
+  {
+   "id": "sb1-v9-fz12",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Welche lehrkraftgesteuerten Methoden behandelt die Sitzung?",
+   "antworten": [
+    "Vortrag, fragend-entwickelndes Gespräch, dialogische Gesprächsführung, direkte Instruktion",
+    "Projektarbeit, Stationenlernen, Freiarbeit",
+    "Rollenspiel und Planspiel",
+    "Nur Gruppenarbeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 3 und 13.",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v9-fz13",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Worauf ist beim Vortrag besonders zu achten?",
+   "antworten": [
+    "Keine Visualisierung verwenden",
+    "Möglichst viel in kurzer Zeit",
+    "Aufmerksamkeit auf das Wesentliche lenken (z. B. Advance Organizer) und die Kapazitätsgrenzen des Arbeitsgedächtnisses beachten",
+    "Abwechslung vermeiden"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 17 (Ausubel, 1960).",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v9-fz14",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche vier Schritte nennt das Darbietungsmodell im Frontalunterricht?",
+   "antworten": [
+    "Hören, Sehen, Sprechen, Schreiben",
+    "Darbieten, konstruktives Durcharbeiten, übendes Wiederholen, problemorientiertes Anwenden",
+    "Planen, Durchführen, Auswerten, Benoten",
+    "Einführen, Ablenken, Prüfen, Loben"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18 (Kunter & Trautwein, 2026).",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v9-fz15",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was zeigte die Studie von Naftulin, Ware und Donnelly (1973) zum Doktor-Fox-Effekt?",
+   "antworten": [
+    "Charismatische Vorträge werden kritisch bewertet",
+    "Ein Schauspieler hielt einen inhaltlich sinnlosen, aber charismatischen Vortrag, und Expert:innen beurteilten ihn sehr positiv",
+    "Die Zuhörer erkannten den Unsinn sofort",
+    "Der Vortragende war ein echter Experte"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 20–21: Oberflächenmerkmale (Enthusiasmus, Charisma) verzerren die Wahrnehmung von Kompetenz.",
+   "folie": 20
+  },
+  {
+   "id": "sb1-v9-fz16",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Erklärungsansätze für den Doktor-Fox-Effekt nennt die Vorlesung?",
+   "antworten": [
+    "Gedächtnisverlust",
+    "Emotionale Ansteckung und „Verführung“ (positive Ausstrahlung führt zu mehr zugeschriebener Kompetenz)",
+    "Gruppenzwang und Strafe",
+    "Reine Zufallsschwankung"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 22.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v9-fz17",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was kennzeichnet das fragend-entwickelnde Gespräch?",
+   "antworten": [
+    "Es gibt keine Lehrkraftsteuerung",
+    "Die Lernenden arbeiten völlig selbstständig",
+    "Die Lehrkraft hält nur einen Monolog",
+    "Die Lehrkraft stellt ein Problem vor und versucht im gemeinsamen Gespräch, die Lösung zu entwickeln; es ist die häufigste Methode in den meisten Fächern (sokratischer Dialog)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 27 (Wagenschein, 1968).",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v9-fz18",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Probleme hat das fragend-entwickelnde Gespräch?",
+   "antworten": [
+    "Es ist leicht und unproblematisch",
+    "Es erlaubt keine Fragen",
+    "Es ist zu offen für alle",
+    "Anspruchsvoll ohne feste Struktur, oft nur scheinbare Offenheit, eng geführtes IRE-Schema, teils geringe Partizipation und fehlerfeindliche Kultur"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32 (Mehan, 1979; Pauli, 2006, 2010).",
+   "folie": 32
+  },
+  {
+   "id": "sb1-v9-fz19",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wofür steht das IRE-Schema?",
+   "antworten": [
+    "Interesse – Recherche – Erfahrung",
+    "Instruktion – Reaktion – Ergänzung",
+    "Information – Reflexion – Ergebnis",
+    "Initiation – Response – Evaluation"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32.",
+   "folie": 32
+  },
+  {
+   "id": "sb1-v9-fz20",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Merkmale haben dialogische Unterrichtsgespräche?",
+   "antworten": [
+    "Nur die Lehrkraft spricht",
+    "Die Lehrkraft bewertet jede Antwort",
+    "Geteilte Verantwortung für die Gesprächsgestaltung, Lehrkraft tritt aus der bewertenden Funktion zurück, partizipatives Verhalten, Fachsprache und fachspezifische Denkweisen",
+    "Es gibt keine Ziele"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 37 (accountable talk, dialogic teaching).",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v9-fz21",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was sind die vier Phasen der direkten Instruktion?",
+   "antworten": [
+    "Hören, Notieren, Abgeben, Vergessen",
+    "Darbieten, Prüfen, Benoten, Loben",
+    "Einführung, Darbietung, Übungsphase in der Gruppe, individuelle Übungsphase",
+    "Planen, Spielen, Erkunden, Präsentieren"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 42 (Rosenshine & Stevens, 1986).",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v9-fz22",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Für wen und was eignet sich die direkte Instruktion besonders?",
+   "antworten": [
+    "Für Lernende mit geringen Vorkenntnissen oder Lernschwierigkeiten und für hoch strukturierte, in Teilbereiche gliederbare Inhalte",
+    "Nur für Projektarbeit",
+    "Nur für offene Inhalte",
+    "Nur für Hochbegabte"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 46: gut erforscht, positive Lernerfolge.",
+   "folie": 46
   }
  ],
  "aussagen": [
@@ -459,6 +728,38 @@
    "wahr": true,
    "erklaerung": "Empirische Befunde zeigen die besondere Eignung der Direkten Instruktion für klar strukturierte Lerninhalte.",
    "folie": 46
+  },
+  {
+   "id": "sb1-v9-az10",
+   "vl": 9,
+   "text": "Es gibt eine beste Unterrichtsmethode für alle Ziele.",
+   "wahr": false,
+   "erklaerung": "Methodenvielfalt ist das Ziel (F12).",
+   "folie": 12
+  },
+  {
+   "id": "sb1-v9-az11",
+   "vl": 9,
+   "text": "Die direkte Instruktion eignet sich für Lernende mit geringem Vorwissen.",
+   "wahr": true,
+   "erklaerung": "Folie 46.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v9-az12",
+   "vl": 9,
+   "text": "Das fragend-entwickelnde Gespräch ist die häufigste Methode in den meisten Fächern.",
+   "wahr": true,
+   "erklaerung": "Folie 27.",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v9-az13",
+   "vl": 9,
+   "text": "Der Doktor-Fox-Effekt zeigt, dass Charisma die Kompetenzbeurteilung verzerren kann.",
+   "wahr": true,
+   "erklaerung": "Folie 21.",
+   "folie": 21
   }
  ],
  "reihen": [

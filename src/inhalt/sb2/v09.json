@@ -143,6 +143,48 @@
    "vorne": "Was unterscheidet direkte von indirekter institutioneller Diskriminierung?",
    "hinten": "Direkte diskriminiert durch unterschiedliche Behandlung je nach Gruppe; indirekte durch gleiche Behandlung von Ungleichen bei neutralen Regeln. Institutionelle Diskriminierung.",
    "folie": 44
+  },
+  {
+   "id": "sb2-v9-kz10",
+   "vl": 9,
+   "vorne": "Ascribed vs. achieved?",
+   "hinten": "Zugeschrieben (Geschlecht, Klasse der Eltern) vs. erworben (Bildungsniveau, Beruf).",
+   "folie": 6
+  },
+  {
+   "id": "sb2-v9-kz11",
+   "vl": 9,
+   "vorne": "Boudon: primärer vs. sekundärer Effekt?",
+   "hinten": "Primär: Leistungsunterschiede (kultureller Hintergrund). Sekundär: andere Bildungsentscheidungen bei gleicher Leistung (Kosten/Erträge).",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v9-kz12",
+   "vl": 9,
+   "vorne": "Bourdieus drei Formen kulturellen Kapitals?",
+   "hinten": "Inkorporiert (Bildung, Habitus), objektiviert (Bücher, Kunst), institutionalisiert (Titel, Zertifikate).",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v9-kz13",
+   "vl": 9,
+   "vorne": "Self-fulfilling prophecy in der Schule?",
+   "hinten": "Erwartung der Lehrkraft → Verhalten → Leistung entspricht der Erwartung (Rosenthal & Jacobson).",
+   "folie": 38
+  },
+  {
+   "id": "sb2-v9-kz14",
+   "vl": 9,
+   "vorne": "Vier Formen der Diskriminierung (Gomolla & Radtke)?",
+   "hinten": "Indirekte individuelle (unintendiert), direkte individuelle, indirekte institutionelle, direkte institutionelle.",
+   "folie": 42
+  },
+  {
+   "id": "sb2-v9-kz15",
+   "vl": 9,
+   "vorne": "Kohn: Wertvorstellungen?",
+   "hinten": "Selbstbestimmtheit vs. Konformität, abhängig von Bildung und beruflicher Position der Eltern.",
+   "folie": 23
   }
  ],
  "fragen": [
@@ -361,6 +403,258 @@
    "mehrfach": false,
    "erklaerung": "In Frankfurt am Main hatten 2024 in der Altersgruppe der 0- bis 2-Jährigen genau 75,0 % einen Migrationshintergrund (F17).",
    "folie": 17
+  },
+  {
+   "id": "sb2-v9-fz10",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Was versteht man nach Solga et al. (2009) unter sozialer Ungleichheit?",
+   "antworten": [
+    "Jeder Unterschied zwischen zwei Personen",
+    "Unterschiede im persönlichen Geschmack",
+    "Unterschiede, die nur durch Leistung entstehen",
+    "Ungleicher Zugang von Zugehörigen sozialer Kategorien zu sozialen Positionen, die systematisch mit Vor- oder Nachteilen verbunden sind"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v9-fz11",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was ist der Unterschied zwischen Determinanten und Dimensionen sozialer Ungleichheit?",
+   "antworten": [
+    "Beide bezeichnen dasselbe",
+    "Determinanten gibt es nur im Bildungssystem",
+    "Determinanten sind Folgen, Dimensionen sind Ursachen",
+    "Determinanten definieren die Zugehörigkeit zu sozialen Kategorien (Input), Dimensionen sind die Vor- und Nachteile (Output)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 6 und 7: Input z. B. Geschlecht, Klasse der Eltern, Einwanderungsgeschichte; Output z. B. Kompetenzniveau, Bildungsübergänge, Abschlüsse.",
+   "folie": 6
+  },
+  {
+   "id": "sb2-v9-fz12",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Wie wird der sozioökonomische Status der Eltern meist definiert?",
+   "antworten": [
+    "Durch Bildung, berufliche Stellung und Einkommen",
+    "Durch Alter und Geschlecht",
+    "Nur durch die Wohnlage",
+    "Durch die Anzahl der Geschwister"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 10: Multidimensionales Bündel von Eigenschaften.",
+   "folie": 10
+  },
+  {
+   "id": "sb2-v9-fz13",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was beschreibt Kohn (1969) in seiner Theorie der schichtspezifischen Sozialisation?",
+   "antworten": [
+    "Bildung und berufliche Position der Eltern prägen Wertvorstellungen (Selbstbestimmtheit vs. Konformität), diese prägen Erziehungsstile und damit schulische Leistungen",
+    "Nur das Einkommen bestimmt die Schulleistung",
+    "Eltern geben ausschließlich genetische Anlagen weiter",
+    "Schulleistungen bestimmen den Beruf der Eltern"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 22–24: Der Status wird (unbewusst) „vererbt“; es entsteht ein zirkelförmiger Verlauf und Reproduktion sozialer Ungleichheit.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v9-fz14",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche drei Formen kulturellen Kapitals unterscheidet Bourdieu (1983)?",
+   "antworten": [
+    "Formales, informelles und nonformales Kapital",
+    "Ökonomisches, soziales und symbolisches Kapital",
+    "Primäres, sekundäres und tertiäres Kapital",
+    "Inkorporiertes, objektiviertes und institutionalisiertes kulturelles Kapital"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25: Kapitalsorten sind ökonomisches, kulturelles, soziales Kapital; das kulturelle teilt sich in drei Formen.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v9-fz15",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was verbindet laut Bourdieu Klassenlage und Lebensstil?",
+   "antworten": [
+    "Die Gesetzgebung",
+    "Der Habitus als Vermittlungsinstanz",
+    "Das Einkommen allein",
+    "Die Schulnote"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 26: Menge und Zusammensetzung des Kapitals → Position im sozialen Raum → Lebensstil; dazwischen der Habitus.",
+   "folie": 26
+  },
+  {
+   "id": "sb2-v9-fz16",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Was ist mit dem „Mittelschicht-Bias“ der Schule nach Bourdieu (1977) gemeint?",
+   "antworten": [
+    "Die Schule vermittelt kulturelles Kapital gleichmäßig an alle",
+    "Es gibt keinen Zusammenhang zur sozialen Herkunft",
+    "Die Schule bevorzugt Kinder aus Armut",
+    "Die Schule setzt kulturelles Kapital voraus und belohnt es, obwohl sie es nicht vermittelt; das verfestigt bestehende Ungleichheit"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 29: „The educational system demands of everyone alike that they have what it does not give.“",
+   "folie": 29
+  },
+  {
+   "id": "sb2-v9-fz17",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was bezeichnet bei Boudon (1974) der primäre Effekt der sozialen Herkunft?",
+   "antworten": [
+    "Der Einfluss des Geschlechts auf die Studienfachwahl",
+    "Die Wirkung von Lehrererwartungen",
+    "Unterschiedliche Bildungsentscheidungen bei gleicher Leistung",
+    "Unterschiedliche Verteilung der schulischen Leistung nach sozialer Schicht, verursacht durch Unterschiede im kulturellen Hintergrund"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 31. Der sekundäre Effekt (F32) sind unterschiedliche Bildungsentscheidungen selbst bei gleicher Leistung, begründet durch wahrgenommene Erträge und Kosten.",
+   "folie": 31
+  },
+  {
+   "id": "sb2-v9-fz18",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Zwei Kinder haben identische Noten. Die Eltern des einen entscheiden sich trotzdem seltener fürs Gymnasium. Welchen Effekt beschreibt das?",
+   "antworten": [
+    "Den primären Herkunftseffekt nach Boudon",
+    "Den sekundären Herkunftseffekt nach Boudon",
+    "Direkte institutionelle Diskriminierung",
+    "Inkorporiertes kulturelles Kapital"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32: Unterschiede in Bildungsentscheidungen bei gleicher Leistung.",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v9-fz19",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was zeigte das Experiment von Rosenthal und Jacobson (1966)?",
+   "antworten": [
+    "Es gab keinen Unterschied zwischen den Gruppen",
+    "Schüler:innen, bei denen Lehrkräfte fiktiv einen Leistungsschub erwarteten, hatten einen größeren IQ-Zuwachs (12,2 vs. 8,4)",
+    "Zufällig ausgewählte Schüler:innen verbesserten sich nicht",
+    "Die Lehrkräfte bemerkten die Manipulation sofort"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 36–38: Selbsterfüllende Prophezeiung: Erwartung → Verhalten der Lehrkraft → Leistung.",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v9-fz20",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wie unterscheiden sich direkte und indirekte institutionelle Diskriminierung (Gomolla & Radtke, 2009)?",
+   "antworten": [
+    "Es gibt keinen Unterschied",
+    "Direkt: durch einzelne Lehrkräfte; indirekt: durch Gesetze",
+    "Direkt: nur bei Geschlecht; indirekt: nur bei Herkunft",
+    "Direkt: Verfahren behandeln Gruppen unterschiedlich. Indirekt: Gleiche Normen führen trotzdem zu Nachteilen für bestimmte Gruppen"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 42–45: Das Baum-Beispiel (alle sollen auf den Baum klettern) zeigt indirekte Diskriminierung.",
+   "folie": 44
+  },
+  {
+   "id": "sb2-v9-fz21",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was kennzeichnet individuelle Diskriminierung laut Vorlesung?",
+   "antworten": [
+    "Sie betrifft nur Leistung",
+    "Sie ist rechtlich immer erlaubt",
+    "Sie geht nur von Institutionen aus",
+    "Ungleichbehandlung aufgrund askriptiver Merkmale durch einzelne Personen; sie muss nicht beabsichtigt sein"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 43: z. B. Lehrererwartungseffekte, meist unabsichtlich.",
+   "folie": 43
+  },
+  {
+   "id": "sb2-v9-fz22",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was ist ein Stereotyp laut Pendry (2014)?",
+   "antworten": [
+    "Eine Form der Notengebung",
+    "Ein statistischer Mittelwert",
+    "Eine bewusste Beleidigung",
+    "Eine kognitive Struktur mit Wissen, Überzeugungen und Erwartungen über eine soziale Gruppe"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 40: Stereotype können Wahrnehmung beeinflussen und automatisch, unbewusst wirken.",
+   "folie": 40
+  },
+  {
+   "id": "sb2-v9-fz23",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wie ist Einwanderungsgeschichte laut Statistischem Bundesamt definiert?",
+   "antworten": [
+    "Nur die eigene Einwanderung nach 1990",
+    "Selbst oder beide Elternteile sind seit 1950 in das heutige Gebiet Deutschlands eingewandert",
+    "Nur ein Elternteil ist im Ausland geboren",
+    "Die Staatsangehörigkeit ist nicht deutsch"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16.",
+   "folie": 16
   }
  ],
  "aussagen": [
@@ -443,6 +737,46 @@
    "wahr": true,
    "erklaerung": "Die Mikroebene betrifft das Handeln einzelner Individuen wie Eltern, Schülerinnen, Schüler und Lehrkräfte (F49).",
    "folie": 49
+  },
+  {
+   "id": "sb2-v9-az10",
+   "vl": 9,
+   "text": "Beim sekundären Herkunftseffekt unterscheiden sich schon die Leistungen.",
+   "wahr": false,
+   "erklaerung": "Das ist der primäre Effekt; der sekundäre betrifft Entscheidungen bei gleicher Leistung (F31–32).",
+   "folie": 32
+  },
+  {
+   "id": "sb2-v9-az11",
+   "vl": 9,
+   "text": "Kulturelles Kapital wird laut Bourdieu oft unbewusst in der Familie weitergegeben.",
+   "wahr": true,
+   "erklaerung": "F28.",
+   "folie": 28
+  },
+  {
+   "id": "sb2-v9-az12",
+   "vl": 9,
+   "text": "Individuelle Diskriminierung geschieht immer mit Absicht.",
+   "wahr": false,
+   "erklaerung": "Sie muss nicht beabsichtigt sein (F43).",
+   "folie": 43
+  },
+  {
+   "id": "sb2-v9-az13",
+   "vl": 9,
+   "text": "Der Habitus vermittelt zwischen Klassenlage und Lebensstil.",
+   "wahr": true,
+   "erklaerung": "F26.",
+   "folie": 26
+  },
+  {
+   "id": "sb2-v9-az14",
+   "vl": 9,
+   "text": "Bildungsungleichheit ist ein Spezialfall sozialer Ungleichheit.",
+   "wahr": true,
+   "erklaerung": "F3, F7.",
+   "folie": 7
   }
  ],
  "reihen": [

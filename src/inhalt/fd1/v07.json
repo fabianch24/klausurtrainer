@@ -152,6 +152,41 @@
    "vorne": "Was meint **Resonanzverlangen** bei Rosa (2018)?",
    "hinten": "Das Verlangen nach emotionaler Resonanz. Freudenberg (2014) knüpft daran an.",
    "folie": 12
+  },
+  {
+   "id": "fd1-v7-kz10",
+   "vl": 7,
+   "vorne": "Spinners zehn Aspekte (Kurzliste)?",
+   "hinten": "Hören; Sinneswahrnehmung; Vorstellungsbildung; ungewohnte Sprache; subjektive Beteiligung; psychologisches Erkunden; Gesprächskultur; Fiktion und Wirklichkeit; symbolische Bedeutungen; Schreiben nach Mustern.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-kz11",
+   "vl": 7,
+   "vorne": "Alteritätserfahrung?",
+   "hinten": "Begegnung mit Ungewohntem im Text (z. B. überraschende Perspektive); zusammen mit Anknüpfungspunkten an eigene Erfahrung wichtig für die Textauswahl.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v7-kz12",
+   "vl": 7,
+   "vorne": "Literarisches Gespräch?",
+   "hinten": "Austausch über Leseeindrücke mit Begründungen; Deutungsspielraum, Suchbewegung; selbst ein Ziel (Spinner).",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v7-kz13",
+   "vl": 7,
+   "vorne": "Welche Verfahren fördern Vorstellungsbildung?",
+   "hinten": "Weiterschreiben, Malen, szenisches Spielen, Vorlesen im Sitzkreis, Antizipationen, Bilderbücher.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-kz14",
+   "vl": 7,
+   "vorne": "Psychologisches Erkunden: Methoden?",
+   "hinten": "Innerer Monolog, Tagebuch einer Figur, szenisches Spiel, Gespräch über Handlungsmotive.",
+   "folie": 8
   }
  ],
  "fragen": [
@@ -388,6 +423,258 @@
    "mehrfach": false,
    "erklaerung": "Der Aspekt beschreibt dialogische, reflektierende Gespräche (F6).",
    "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz10",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welcher Aspekt literarischen Lernens steht bei Spinner (2007) an erster Stelle?",
+   "antworten": [
+    "Literarisches Lernen schließt das Hören ein",
+    "Erschließen symbolischer Bedeutungen",
+    "Schreiben nach literarischen Mustern",
+    "Psychologisches Erkunden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Spinner (2007), Aspekt 1: Hören ist Voraussetzung für den Zugang zur geschriebenen Literatur; literarisches Lernen beginnt lange vor dem Lesenlernen (Vorlesen, Hörbücher, Spielfilme).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz11",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist unvorbereitetes Laut-Lesen einzelner Kinder in der Klasse laut Spinner wenig hilfreich?",
+   "antworten": [
+    "Weil es das Schreiben verhindert",
+    "Weil es zu leise ist",
+    "Weil Kinder nicht laut lesen dürfen",
+    "Lesefehler, Stocken oder zu schnelles Lesen stören das Hören; Vorlesen sollte vorbereitet sein"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Spinner (2007), Aspekt 1.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz12",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was meint „Literarisches Verstehen hat mit Sinneswahrnehmung zu tun“?",
+   "antworten": [
+    "Das Auswendiglernen von Jahreszahlen",
+    "Das Messen der Lesegeschwindigkeit",
+    "Die sinnliche Erfahrung von Sprache, vor allem Klang und Rhythmus (z. B. Reime, Metrum, Lautmalerei, ausdrucksstarkes Vortragen)",
+    "Das Zählen von Silben"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 2: Man soll sich aber vor trockener Analyse hüten, die das erlebende Wahrnehmen behindert.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz13",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie lässt sich Vorstellungsbildung nach Spinner unterstützen?",
+   "antworten": [
+    "Durch reine Textanalyse",
+    "Durch Notengebung",
+    "Durch Auswendiglernen",
+    "Durch produktionsorientierte Verfahren: Weiterschreiben, Malen zu Texten, szenisches Spielen, Vorlesen im Sitzkreis, Antizipationen und Bilderbücher"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 3: Der Text soll in seiner Anschaulichkeit ernst genommen werden, nicht nur eine Autorintention herausgearbeitet werden.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz14",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was gehört zum Aspekt „ungewohnte Sprache“?",
+   "antworten": [
+    "Nur Standardsprache verwenden",
+    "Nur Sachtexte lesen",
+    "Sich auch auf Sprache einzulassen, die vom gewohnten Gebrauch abweicht, z. B. Nonsens-Verse, Wortverdrehungen, Wiederholungen und Parallelismen",
+    "Sprache vermeiden, die nicht alltäglich ist"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 4: Beispiele Preußler (Hörbe) und Nilsson (Hej, Milena). Wiederholungen sind in der Literatur Stilmittel (Lypp: Wiederholungen, Parallelismen, Oppositionen als elementare Strukturen).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-fz15",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie ist subjektive Beteiligung als Aspekt gemeint?",
+   "antworten": [
+    "Die eigene Meinung nie äußern",
+    "Nur eigene Erlebnisse erzählen",
+    "Texte nur zu bewerten",
+    "Als Wechselspiel von persönlichem Angesprochensein und aufmerksamer Lektüre, nicht als beliebiges Erzählen eigener Erlebnisse"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 5: Hilfreich sind Lieblingsstellen, Lesetagebücher und Textauswahl mit Anknüpfungspunkten und Alteritätserfahrung.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v7-fz16",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist ein Lesetagebuch laut Spinner?",
+   "antworten": [
+    "Ein Stundenplan",
+    "Ein Wörterbuch",
+    "Ein Heft, in dem Kinder Leseeindrücke festhalten, Textstellen abschreiben, persönlich werten und eigene Kapitel schreiben",
+    "Ein Notenheft der Lehrkraft"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 5 (vgl. Bertschi-Kaufmann 2006).",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v7-fz17",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was bedeutet psychologisches Erkunden?",
+   "antworten": [
+    "Die Intelligenz der Figuren messen",
+    "Innere Regungen, Wünsche und Beziehungen der Figuren nachvollziehen (Empathie), auch ambivalente Gefühle; z. B. innerer Monolog, Figurentagebuch, szenisches Spiel",
+    "Die Biografie des Autors kennen",
+    "Nur äußere Handlung beschreiben"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 6: Kinder achten zunächst vor allem auf das äußere Geschehen; Unterricht soll zur inneren Handlung führen.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v7-fz18",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was kennzeichnet das literarische Gespräch (Aspekt 7)?",
+   "antworten": [
+    "Nur die Lehrkraft deutet",
+    "Die Beteiligten teilen Leseeindrücke, werden ernst genommen, akzeptieren unterschiedliche Deutungen; Konjunktiv II und Suchbewegung statt Ergebnisorientierung",
+    "Das Gespräch dient nur der Notenvergabe",
+    "Es gibt immer eine richtige Deutung"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 7: Das Gespräch ist selbst Zieldimension (Kretschmer 2004: Auslegbarkeit).",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v7-fz19",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was gehört zum Aspekt „Nachdenken über Fiktion und Wirklichkeit“?",
+   "antworten": [
+    "Literarische Texte verweisen nicht direkt auf die Wirklichkeit; Kinder lernen, Fiktion und Wirklichkeitsaussage zu unterscheiden und Wirklichkeitsbezüge (z. B. Zeitkolorit) zu erkennen",
+    "Literatur muss immer wahr sein",
+    "Phantastische Welten sind verboten",
+    "Fiktion ist immer erlogen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 8: Beispiel Boie (Der kleine Ritter Trenk), Gattungen wie Märchen, Fabel, Sage.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v7-fz20",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist beim Erschließen symbolischer Bedeutungen wichtig?",
+   "antworten": [
+    "Symbole sind nur in Gedichten möglich",
+    "Kinder dürfen nicht über Symbole sprechen",
+    "Symbolische Bedeutungen immer im Textzusammenhang erschließen, z. B. über die Bedeutung eines Gegenstands oder Ortes für eine Figur; Leitmotive",
+    "Symbole haben in jedem Text dieselbe Bedeutung"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 9: Beispiel Thor (Ein rotes Herz, ein blauer Schmetterling). Kinder verstehen literarische Texte noch sehr wörtlich.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-fz21",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was bewirkt Schreiben nach literarischen Mustern (Aspekt 10)?",
+   "antworten": [
+    "Es ist nur Rechtschreibtraining",
+    "Imitierendes Schreiben macht mit literarischen Formen vertraut; implizites Lernen ist mindestens so wichtig wie explizite Analyse",
+    "Es verhindert Kreativität",
+    "Es ersetzt das Lesen"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aspekt 10: Verbindung von Lesen und Schreiben, literarische Formen vom Unsinnsgedicht bis zum inneren Monolog.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-fz22",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Worin sieht Spinner den Unterschied zwischen Lesemotivation und literarischem Lernen?",
+   "antworten": [
+    "Beides ist dasselbe",
+    "Lesemotivation ist wichtiger",
+    "Literarisches Lernen meint den Erwerb literaturbezogener Kompetenzen, nicht nur das Wecken von Lesefreude",
+    "Literarisches Lernen betrifft nur Erwachsene"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Einleitung: Lesemotivation ist nötig, aber noch kein literarisches Lernen. Der Diskurs reagiert auf die Dominanz des pragmatisch orientierten Begriffs der Lesekompetenz.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v7-fz23",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Wie unterscheidet sich literarisches Lesen laut Spinner vom informationsermittelnden Lesen?",
+   "antworten": [
+    "Es gibt keinen Unterschied",
+    "Sachtexte sind schwerer",
+    "Aufgaben zu literarischen Texten ähneln in Tests oft Sachtext-Aufgaben und werden literarästhetischen Aspekten kaum gerecht; literarisches Lesen braucht eigene Kompetenzen",
+    "Literarische Texte werden nie gehört"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Einleitung.",
+   "folie": 5
   }
  ],
  "aussagen": [
@@ -486,6 +773,46 @@
    "wahr": false,
    "erklaerung": "Sie meint dialogische, mündliche Auseinandersetzung (F6).",
    "folie": 6
+  },
+  {
+   "id": "fd1-v7-az10",
+   "vl": 7,
+   "text": "Literarisches Lernen beginnt erst mit dem Lesenlernen.",
+   "wahr": false,
+   "erklaerung": "Es beginnt lange davor (Hören, Vorlesen).",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-az11",
+   "vl": 7,
+   "text": "Symbole haben in jedem Text dieselbe Bedeutung.",
+   "wahr": false,
+   "erklaerung": "Sie sind im Textzusammenhang zu erschließen.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-az12",
+   "vl": 7,
+   "text": "Spinner betont, dass subjektive Beteiligung allein genügt.",
+   "wahr": false,
+   "erklaerung": "Erst das Wechselspiel mit aufmerksamer Lektüre macht literarisches Lernen aus.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v7-az13",
+   "vl": 7,
+   "text": "Das literarische Gespräch akzeptiert, dass nicht immer ein einheitliches Urteil erreicht wird.",
+   "wahr": true,
+   "erklaerung": "Aspekt 7.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v7-az14",
+   "vl": 7,
+   "text": "Imitierendes Schreiben ist ein Weg zu literarischem Lernen.",
+   "wahr": true,
+   "erklaerung": "Aspekt 10.",
+   "folie": 10
   }
  ],
  "reihen": [],

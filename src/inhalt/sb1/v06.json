@@ -153,6 +153,41 @@
    "vorne": "Welchen Leistungsvorsprung haben Kinder mit SPF an allgemeinen Schulen gegenüber Kindern an Förderschulen?",
    "hinten": "Etwa 0,5 bis 1 Schuljahr.",
    "folie": 42
+  },
+  {
+   "id": "sb1-v6-kz10",
+   "vl": 6,
+   "vorne": "Inklusionsquote 2022?",
+   "hinten": "3,3 % (Förderquote 7,5 %, Exklusionsquote 4,2 %).",
+   "folie": 28
+  },
+  {
+   "id": "sb1-v6-kz11",
+   "vl": 6,
+   "vorne": "Drei Ansätze nach Heinzel (2008)?",
+   "hinten": "Kompensatorisch, integrativ, inklusiv.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v6-kz12",
+   "vl": 6,
+   "vorne": "Integration vs. Inklusion (Hinz)?",
+   "hinten": "Integration: einzelne Kinder eingliedern (Zwei-Gruppen). Inklusion: System für alle Kinder.",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v6-kz13",
+   "vl": 6,
+   "vorne": "WHO: bio-psycho-sozialer Behinderungsbegriff?",
+   "hinten": "Mehrdimensional, aus der Interaktion von Mensch und Umwelt (Impairment, Activity, Participation).",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v6-kz14",
+   "vl": 6,
+   "vorne": "Wirkt Inklusion negativ auf Kinder ohne Förderbedarf?",
+   "hinten": "Nein, schwach positiv (d = 0,12), Metaanalyse Szumski et al. 2017.",
+   "folie": 40
   }
  ],
  "fragen": [
@@ -383,6 +418,310 @@
    "mehrfach": false,
    "erklaerung": "Der Förderschwerpunkt Lernen stellt mit ca. 40 % den höchsten Anteil aller sonderpädagogischen Förderschwerpunkte dar (F18).",
    "folie": 18
+  },
+  {
+   "id": "sb1-v6-fz10",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Ereignisse lösten die Inklusionsdebatte in Deutschland aus?",
+   "antworten": [
+    "Salamanca-Erklärung (1994), UN-Behindertenrechtskonvention (2006), Ratifizierung durch den Bundestag (2009)",
+    "Das Grundgesetz von 1949 allein",
+    "Der Bologna-Prozess",
+    "Die PISA-Studie 2000 allein",
+    "Die Einführung der Schulpflicht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 10: Folgen sind Aktionspläne, geänderte Schulgesetze und der Ressourcenvorbehalt.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v6-fz11",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was bedeutet der Organisations- und Ressourcenvorbehalt?",
+   "antworten": [
+    "Personelle, räumliche und sächliche Möglichkeiten der Schule werden bei inklusiver Beschulung berücksichtigt",
+    "Eltern entscheiden allein",
+    "Lehrkräfte dürfen Kinder ablehnen",
+    "Jede Schule muss alle Kinder aufnehmen, egal wie",
+    "Förderschulen werden sofort geschlossen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 10 und 35: In Hessen ist der Ressourcenvorbehalt im Gesetz verankert.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v6-fz12",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was beschreibt Prengels egalitäre Differenz?",
+   "antworten": [
+    "Gleichheit und Differenz bedingen sich wechselseitig; Gleichheit ohne Differenz wäre Gleichschaltung, Differenz ohne Gleichheit Hierarchie",
+    "Unterschiede sind unwichtig",
+    "Alle Kinder müssen gleich behandelt werden",
+    "Nur Leistung zählt",
+    "Differenz und Gleichheit schließen sich aus"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 12 (Prengel, 2019).",
+   "folie": 12
+  },
+  {
+   "id": "sb1-v6-fz13",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Argumentationslinien für Inklusion nennt die Vorlesung?",
+   "antworten": [
+    "Nur menschenrechtsorientiert",
+    "Religiös und militärisch",
+    "Menschenrechtsorientiert, pädagogisch-psychologisch, demokratieorientiert und bildungsökonomisch",
+    "Rein juristisch",
+    "Nur bildungsökonomisch"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v6-fz14",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche drei Grundbegriffe unterscheidet die WHO beim Behinderungsbegriff?",
+   "antworten": [
+    "Intelligenz, Motivation, Sprache",
+    "Lernen, Sehen, Hören",
+    "Impairment (Schädigung), Activity (Aufgabenbewältigung) und Participation (Teilhabe)",
+    "Schule, Familie, Beruf",
+    "Diagnose, Therapie, Prognose"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13. Bio-psycho-sozial: Behinderung entsteht aus der Interaktion von Mensch und Umwelt (WHO, 2001).",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v6-fz15",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "An welchem Aspekt setzt Inklusion laut Folie 13 an?",
+   "antworten": [
+    "Nur an der Leistung",
+    "Am sozialen Aspekt: Minimierung sozialer Diskriminierung, Maximierung gesellschaftlicher Teilhabe",
+    "Nur an der Schädigung",
+    "Nur am Förderbedarf",
+    "Am rein medizinischen Aspekt"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13.",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v6-fz16",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welcher Förderschwerpunkt hat den höchsten Anteil (ca. 40 %)?",
+   "antworten": [
+    "Hören",
+    "Sprache",
+    "Lernen",
+    "Geistige Entwicklung",
+    "Sehen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15. Es gibt außerdem einen Zusammenhang zwischen sozioökonomischem Status und der Attestierung (Sturm, 2024).",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v6-fz17",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was meint das Etikettierungs-Ressourcen-Dilemma?",
+   "antworten": [
+    "Ressourcen gibt es nur bei Klassifikation, was Druck auf Schulen erhöht, Kinder zu klassifizieren, im Widerspruch zur egalitären Differenz",
+    "Förderbedarf wird nie festgestellt",
+    "Etiketten sparen Geld",
+    "Zu viele Ressourcen führen zu Faulheit",
+    "Schulen lehnen Ressourcen ab"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v6-fz18",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Ansätze unterscheidet Heinzel (2008)?",
+   "antworten": [
+    "Primäre, sekundäre und tertiäre Ansätze",
+    "Integrative und separative Ansätze",
+    "Behavioristische, kognitive und humanistische Ansätze",
+    "Äußere, innere und mittlere Ansätze",
+    "Kompensatorische, integrative und inklusive Ansätze"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 21–24.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v6-fz19",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was kennzeichnet kompensatorische Ansätze?",
+   "antworten": [
+    "Abschaffung aller Hilfen",
+    "Heterogenität als Ausgangspunkt des Lernens",
+    "Bezug auf mehrere Heterogenitätsdimensionen",
+    "Gleichheit wird betont, Orientierung am Leistungsprinzip, Ziel Chancengleichheit; Kritik: Separation und mangelnde Anerkennung von Heterogenität",
+    "Keine Kritik"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 22 (Beispiel Deutsch als Zweitsprache).",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v6-fz20",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welcher Ansatz bezieht sich auf mehrere Heterogenitätsdimensionen?",
+   "antworten": [
+    "Keiner",
+    "Inklusive Ansätze (z. B. Pädagogik der Vielfalt)",
+    "Integrative Ansätze",
+    "Kompensatorische Ansätze",
+    "Nur die Integrationspädagogik"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 23–24: Integrative Ansätze beziehen sich auf einzelne Dimensionen.",
+   "folie": 24
+  },
+  {
+   "id": "sb1-v6-fz21",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie unterscheiden sich Integration und Inklusion nach Hinz (2002)?",
+   "antworten": [
+    "Beides ist dasselbe",
+    "Integration: systemorientiert; Inklusion: individuumsorientiert",
+    "Inklusion betrifft nur Sprache",
+    "Integration: individuumsorientiert, Zwei-Gruppen-Theorie; Inklusion: systemorientiert, Leben und Lernen aller Kinder in der allgemeinen Schule",
+    "Integration betrifft nur Förderschulen"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25.",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v6-fz22",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie hoch war 2022 die Inklusionsquote in Deutschland, wie hoch die Förderquote?",
+   "antworten": [
+    "Inklusionsquote 7,5 %, Förderquote 3,3 %",
+    "Inklusionsquote 3,3 %, Förderquote 7,5 % (Exklusionsquote 4,2 %)",
+    "Beide 10 %",
+    "Förderquote 1 %",
+    "Inklusionsquote 50 %"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 28: Inklusionsquote = SuS mit SPF im inklusiven Setting; Exklusionsquote = an Förderschulen.",
+   "folie": 28
+  },
+  {
+   "id": "sb1-v6-fz23",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie beschreibt die Vorlesung die Umsetzung von Inklusion in Hessen?",
+   "antworten": [
+    "Vollständig flächendeckend",
+    "Kein einheitliches Gesamtkonzept, Fokus auf sonderpädagogischem Förderbedarf, eher Schwerpunktschulen als flächendeckende Umsetzung",
+    "Nur Gymnasien setzen Inklusion um",
+    "Förderschulen sind abgeschafft",
+    "Es gibt kein Gesetz"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 34–35.",
+   "folie": 34
+  },
+  {
+   "id": "sb1-v6-fz24",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was zeigt die Metaanalyse von Szumski et al. (2017) zu Kindern ohne Förderbedarf?",
+   "antworten": [
+    "Deutlich negative Effekte",
+    "Deutlich positive Effekte (d = 1,0)",
+    "Nur negative Effekte in Mathematik",
+    "Kein negativer Einfluss; ein schwach positiver Effekt (d = 0,12)",
+    "Keine Studien vorhanden"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 40: 47 Studien, N = 4.733.985.",
+   "folie": 40
+  },
+  {
+   "id": "sb1-v6-fz25",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was ist für den inklusiven Unterricht laut Folie 36 zentral?",
+   "antworten": [
+    "Die Tiefenstrukturen des Regelunterrichts gelten weiter; Methodenvielfalt; Einstellung und Selbstwirksamkeit der Lehrkräfte sind bedeutsam",
+    "Nur Frontalunterricht",
+    "Verzicht auf Differenzierung",
+    "Nur Einzelunterricht",
+    "Ein völlig anderes Unterrichtskonzept"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 36.",
+   "folie": 36
   }
  ],
  "aussagen": [
@@ -465,6 +804,46 @@
    "wahr": false,
    "erklaerung": "Studien von Spörer (2015, 2017) zeigen, dass sich Kinder mit und ohne SPF bezüglich ihres sozialen und akademischen Selbstkonzepts an allgemeinen Schulen nicht unterscheiden (F42).",
    "folie": 42
+  },
+  {
+   "id": "sb1-v6-az10",
+   "vl": 6,
+   "text": "Inklusive Ansätze beziehen sich auf mehrere Heterogenitätsdimensionen.",
+   "wahr": true,
+   "erklaerung": "Folie 24.",
+   "folie": 24
+  },
+  {
+   "id": "sb1-v6-az11",
+   "vl": 6,
+   "text": "Die UN-Behindertenrechtskonvention wurde 2009 vom Bundestag ratifiziert.",
+   "wahr": true,
+   "erklaerung": "Folie 10.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v6-az12",
+   "vl": 6,
+   "text": "Inklusiver Unterricht senkt nachweislich die Leistung der Kinder ohne Förderbedarf.",
+   "wahr": false,
+   "erklaerung": "Metaanalyse: kein negativer Effekt (F40).",
+   "folie": 40
+  },
+  {
+   "id": "sb1-v6-az13",
+   "vl": 6,
+   "text": "Der Förderschwerpunkt Lernen hat den höchsten Anteil.",
+   "wahr": true,
+   "erklaerung": "Etwa 40 % (F15).",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v6-az14",
+   "vl": 6,
+   "text": "Kompensatorische Ansätze erkennen Heterogenität besonders gut an.",
+   "wahr": false,
+   "erklaerung": "Kritik: mangelnde Anerkennung von Heterogenität (F22).",
+   "folie": 22
   }
  ],
  "reihen": [

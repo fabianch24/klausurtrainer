@@ -120,6 +120,41 @@
    "vorne": "Welche Paragraphen des Hessischen Schulgesetzes regeln das Recht auf Bildung und den Bildungsauftrag?",
    "hinten": "§ 1 (Recht auf schulische Bildung) und § 2 (Bildungs- und Erziehungsauftrag der Schule).",
    "folie": 17
+  },
+  {
+   "id": "sb2-v6-kz10",
+   "vl": 6,
+   "vorne": "Beutelsbacher Konsens: drei Grundsätze?",
+   "hinten": "Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung.",
+   "folie": 42
+  },
+  {
+   "id": "sb2-v6-kz11",
+   "vl": 6,
+   "vorne": "Milgram 1963: Ergebnis?",
+   "hinten": "26 von 40 gingen bis 450 V; hoher Gehorsam gegenüber Autorität.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v6-kz12",
+   "vl": 6,
+   "vorne": "Fends Schulfunktionen?",
+   "hinten": "Enkulturation, Qualifikation, Allokation, Integration/Legitimation.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v6-kz13",
+   "vl": 6,
+   "vorne": "Top-down vs. bottom-up (Werteerziehung)?",
+   "hinten": "Top-down: Werte vermitteln, dann moralisches Handeln. Bottom-up: Verhalten entsteht aus Bedürfnissen, Emotionen, Kompetenzen, Situation.",
+   "folie": 35
+  },
+  {
+   "id": "sb2-v6-kz14",
+   "vl": 6,
+   "vorne": "Sozialisation vs. Erziehung?",
+   "hinten": "Sozialisation: alle Einflüsse, auch ungeplante. Erziehung: gezielte, bewusste Einflüsse.",
+   "folie": 44
   }
  ],
  "fragen": [
@@ -338,6 +373,222 @@
    "mehrfach": false,
    "erklaerung": "Demokratie ist keine Selbstverständlichkeit ('Demokraten fallen nicht vom Himmel'); sie muss auf allen drei Ebenen durch entsprechende Kompetenzen getragen werden (F7, F26).",
    "folie": "7–26"
+  },
+  {
+   "id": "sb2-v6-fz10",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche drei Dimensionen der Demokratie nennt die Vorlesung?",
+   "antworten": [
+    "Legislative, Exekutive, Judikative",
+    "Herrschaftsform, Gesellschaftsform und Lebensform",
+    "Partei, Wahl, Parlament",
+    "Familie, Schule, Beruf"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 (Himmelmann, 2007).",
+   "folie": 4
+  },
+  {
+   "id": "sb2-v6-fz11",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was ist nach Weinert (2002) Kompetenz?",
+   "antworten": [
+    "Zusammenspiel von Wissen, Können und Dispositionen/Orientierungen zur Bewältigung variabler Situationen und Aufgaben",
+    "Reines Faktenwissen",
+    "Nur praktisches Können ohne Wissen",
+    "Angeborene Begabung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 6 und 7: Demokratische Kompetenzen sind die zur Aufrechterhaltung der Demokratie nötigen Kompetenzen (Schmid & Watermann, 2016).",
+   "folie": 6
+  },
+  {
+   "id": "sb2-v6-fz12",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie viele der 40 Versuchspersonen gingen bei Milgram (1963) bis zum höchsten Schock (450 V)?",
+   "antworten": [
+    "26",
+    "40",
+    "1",
+    "12"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11: Die Mehrheit erwies sich als gehorsam; ähnliche Ergebnisse auch bei deutlichen Schreien des „Schülers“.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v6-fz13",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was zeigte die Replikation von Burger (2009)?",
+   "antworten": [
+    "Die Ergebnisse widersprachen Milgram vollständig",
+    "Es gab nur Frauen als Teilnehmerinnen",
+    "Auch heute zeigen Menschen ähnlichen Gehorsam (Abbruch aus ethischen Gründen bei 150 Volt)",
+    "Niemand folgte der Autorität"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 12.",
+   "folie": 12
+  },
+  {
+   "id": "sb2-v6-fz14",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was wurde 1989 von der UN verabschiedet und trat 1992 in Deutschland in Kraft?",
+   "antworten": [
+    "Die Salamanca-Erklärung",
+    "Die UN-Kinderrechtskonvention („Übereinkommen über die Rechte des Kindes“)",
+    "Die UN-Behindertenrechtskonvention",
+    "Das Grundgesetz"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15. Artikel 28: Recht auf Bildung, Artikel 29: Bildungsziele.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v6-fz15",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Funktionen der Schule nennt Fend (2008)?",
+   "antworten": [
+    "Sozialisation, Selektion, Strafe",
+    "Lehren, Lernen, Prüfen",
+    "Planung, Kontrolle, Bewertung",
+    "Enkulturation, Qualifikation, Allokation, Integration und Legitimation"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 23.",
+   "folie": 23
+  },
+  {
+   "id": "sb2-v6-fz16",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie definiert Brezinka Erziehung im Kern?",
+   "antworten": [
+    "Als Selbstbildung ohne Einfluss anderer",
+    "Als Genetik",
+    "Als Schulnoten",
+    "Als gezielte Einflussnahme, die bei den Educanden bestimmte Fähigkeiten, Kenntnisse und Einstellungen bewirken will"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21; Folie 44: Sozialisation umfasst alle auch ungeplanten und unbewussten Einflüsse, Erziehung gezielte und bewusste.",
+   "folie": 44
+  },
+  {
+   "id": "sb2-v6-fz17",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was zeigt das Experiment von Darley & Batson (1973)?",
+   "antworten": [
+    "Es gab keinen Unterschied zwischen den Studierenden",
+    "Der Zeitdruck beeinflusste die Hilfsbereitschaft stark; das Thema (barmherziger Samariter) und die Religiosität hatten keinen Effekt",
+    "Religiosität erhöhte die Hilfsbereitschaft",
+    "Das Thema Samariter erhöhte die Hilfsbereitschaft stark"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 37: Die Situation prägt das Verhalten; abstrakte Werte hängen nur mäßig mit konkretem Verhalten zusammen (F36).",
+   "folie": 37
+  },
+  {
+   "id": "sb2-v6-fz18",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was kritisiert die Bottom-up-Perspektive an der traditionellen Werteerziehung?",
+   "antworten": [
+    "Der Zusammenhang zwischen abstrakten Werten und konkretem Verhalten ist nur mäßig; Verhalten entsteht auch aus Emotionen, Situation und Dispositionen",
+    "Nur Bestrafung hilft",
+    "Werteerziehung funktioniert immer",
+    "Werte sind unwichtig"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 35–40 (Wahl, 2015).",
+   "folie": 36
+  },
+  {
+   "id": "sb2-v6-fz19",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Leitgedanken enthält der Beutelsbacher Konsens (Wehling, 1977)?",
+   "antworten": [
+    "Überwältigungsverbot, Kontroversitätsgebot und Schülerorientierung",
+    "Wissen, Können, Wollen",
+    "Neutralität, Strenge, Belohnung",
+    "Lob, Tadel, Note"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 42.",
+   "folie": 42
+  },
+  {
+   "id": "sb2-v6-fz20",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie fördert die Schule demokratische Dispositionen und Orientierungen laut Edelstein (2007)?",
+   "antworten": [
+    "Gar nicht",
+    "Nur durch Politikunterricht",
+    "Durch Gelegenheiten zur Partizipation, zur Übernahme von Verantwortung und zur Mitarbeit im Gemeinwesen",
+    "Nur durch Prüfungen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 30: Wissen: Politikunterricht und gesellschaftskundliche Fächer; Können: Schulkultur, Gestaltung des Schullebens.",
+   "folie": 30
+  },
+  {
+   "id": "sb2-v6-fz21",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wo ist der Auftrag zur Vermittlung demokratischer Kompetenzen gesetzlich verankert?",
+   "antworten": [
+    "Nur im Strafgesetzbuch",
+    "Nur in der Verfassung der Eltern",
+    "Er ist nirgends verankert",
+    "Im Schulgesetz (Hessisches Schulgesetz § 1 Recht auf Bildung, § 2 Bildungs- und Erziehungsauftrag)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 17–18.",
+   "folie": 17
   }
  ],
  "aussagen": [
@@ -436,6 +687,38 @@
    "wahr": false,
    "erklaerung": "Wahl kritisiert die Top-down-Perspektive, da abstrakte Werte Verhalten nur mäßig beeinflussen; er präferiert den Bottom-up-Ansatz zur Persönlichkeitsförderung.",
    "folie": "35–39"
+  },
+  {
+   "id": "sb2-v6-az10",
+   "vl": 6,
+   "text": "Niemand wird als Demokrat geboren.",
+   "wahr": true,
+   "erklaerung": "Folie 26 (Himmelmann, 2007).",
+   "folie": 26
+  },
+  {
+   "id": "sb2-v6-az11",
+   "vl": 6,
+   "text": "Der Zusammenhang zwischen abstrakten Werten und konkretem Verhalten ist sehr stark.",
+   "wahr": false,
+   "erklaerung": "Nur mäßig (F36).",
+   "folie": 36
+  },
+  {
+   "id": "sb2-v6-az12",
+   "vl": 6,
+   "text": "Das Kontroversitätsgebot verlangt, dass kontroverse Themen auch im Unterricht kontrovers erscheinen.",
+   "wahr": true,
+   "erklaerung": "Folie 42.",
+   "folie": 42
+  },
+  {
+   "id": "sb2-v6-az13",
+   "vl": 6,
+   "text": "Demokratie ist ausschließlich eine Herrschaftsform.",
+   "wahr": false,
+   "erklaerung": "Auch Gesellschafts- und Lebensform (F4, F45).",
+   "folie": 45
   }
  ],
  "reihen": [

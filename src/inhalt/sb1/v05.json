@@ -174,6 +174,41 @@
    "vorne": "Was fanden Tetzlaff et al. (2025) über Lernende mit geringeren kognitiven Voraussetzungen?",
    "hinten": "Sie profitieren von einem höheren Grad an Strukturierung.",
    "folie": 48
+  },
+  {
+   "id": "sb1-v5-kz10",
+   "vl": 5,
+   "vorne": "Äußere vs. innere Differenzierung?",
+   "hinten": "Äußere: durch administrative Vorgaben (Schulformen, Fördermaßnahmen). Innere: innerhalb der Klasse (quantitativ, qualitativ, methodisch).",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v5-kz11",
+   "vl": 5,
+   "vorne": "Wichtige Lernvoraussetzungen (kognitiv, sprachlich, motivational)?",
+   "hinten": "Kognitiv: Arbeitsgedächtnis, Vorwissen, Metakognition, Intelligenz. Sprachlich: Lesekompetenz, Wortschatz, Bildungssprache. Motivational: Interesse, Selbstkonzept, Ziele.",
+   "folie": 39
+  },
+  {
+   "id": "sb1-v5-kz12",
+   "vl": 5,
+   "vorne": "Intrinsisch vs. extrinsisch?",
+   "hinten": "Intrinsisch: Handlung selbst ist Belohnung. Extrinsisch: externe Belohnung oder Folgen.",
+   "folie": 29
+  },
+  {
+   "id": "sb1-v5-kz13",
+   "vl": 5,
+   "vorne": "ATI-Forschung?",
+   "hinten": "Aptitude-Treatment-Interaction: Die Wirkung des Unterrichts hängt von den Voraussetzungen der Lernenden ab (Cronbach & Snow, 1977).",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-kz14",
+   "vl": 5,
+   "vorne": "Wer entwickelte 1905 den ersten modernen Intelligenztest?",
+   "hinten": "Binet und Simon, im Auftrag des französischen Unterrichtsministeriums.",
+   "folie": 11
   }
  ],
  "fragen": [
@@ -404,6 +439,272 @@
    "mehrfach": false,
    "erklaerung": "Äußere Differenzierung erfolgt durch administrative Vorgaben oder strukturelle Bedingungen, wie Differenzierung nach Schulformen, Fördermaßnahmen oder Neigungsdifferenzierung (Folie 46).",
    "folie": 46
+  },
+  {
+   "id": "sb1-v5-fz10",
+   "vl": 5,
+   "stufe": 1,
+   "frage": "Welche kognitiven Lernvoraussetzungen nennt die Vorlesung?",
+   "antworten": [
+    "Nur Intelligenz",
+    "Sprachliche Kompetenz und Wortschatz",
+    "Arbeitsgedächtniskapazität und Verarbeitungsgeschwindigkeit, Vorwissen, metakognitives Wissen, generelle Problemlösefähigkeit (Intelligenz)",
+    "Motivation, Interesse und Selbstkonzept",
+    "Klassengröße und Unterrichtsmedien"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 9.",
+   "folie": 9
+  },
+  {
+   "id": "sb1-v5-fz11",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie definiert Wechsler (1964) Intelligenz?",
+   "antworten": [
+    "Als Summe der Schulnoten",
+    "Als angeborenes, unveränderliches Wissen",
+    "Als Fähigkeit, möglichst schnell zu lesen",
+    "Als zusammengesetzte oder globale Fähigkeit, zweckvoll zu handeln, vernünftig zu denken und sich wirkungsvoll mit der Umgebung auseinanderzusetzen",
+    "Als reine Gedächtnisleistung"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 10.",
+   "folie": 10
+  },
+  {
+   "id": "sb1-v5-fz12",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Warum ist die Bildungssprache für manche Kinder eine Hürde?",
+   "antworten": [
+    "Weil sie keine Fachwörter enthält",
+    "Weil sie nur in Mathematik vorkommt",
+    "Weil sie nur im Ausland gesprochen wird",
+    "Weil sie immer mündlich ist",
+    "Sie hat Fachwortschatz, fächerübergreifenden Wortschatz mit Komposita, komplexe Verben und spezifische Strukturen und trifft auf Kinder mit niedriger Sprachkompetenz, Mehrsprachigkeit oder aus bildungsfernen Familien"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 22.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v5-fz13",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche drei Rollen von Sprache im Unterricht nennt die Vorlesung?",
+   "antworten": [
+    "Lehrplan, Schulbuch und Zeugnis",
+    "Individuelle Lernvoraussetzung, Lernziel (Fachsprache, Redemittel) und Lernmedium",
+    "Nur Lernmedium",
+    "Lernziel, Pause und Medium",
+    "Prüfungsform, Hausaufgabe und Notengebung"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v5-fz14",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie ist Motivation nach Schiefele (2009) bestimmt?",
+   "antworten": [
+    "Als Verhaltensbereitschaft, die Zielrichtung, Ausdauer und Intensität des Verhaltens beeinflusst",
+    "Als angeborener Charakterzug",
+    "Als Folge von Noten",
+    "Als Intelligenzquotient",
+    "Als reines Interesse"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 26. Es gibt nicht eine Motivation, sondern mehrere Facetten; niemand ist ohne Motivation.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v5-fz15",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was gehört zur überdauernden Motivation (motivationale Orientierungen)?",
+   "antworten": [
+    "Das Wetter am Schultag",
+    "Eine Belohnung am Stundenende",
+    "Neugier in der aktuellen Stunde",
+    "Die momentane Anstrengungsbereitschaft",
+    "Individuelles Interesse, Fähigkeitsselbstkonzept und Zielorientierungen"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 28 und 34: Aktuelle Motivation ist situativ, überdauernde Orientierungen sind relativ stabile Unterschiede.",
+   "folie": 34
+  },
+  {
+   "id": "sb1-v5-fz16",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was bedeutet intrinsische Motivation?",
+   "antworten": [
+    "Die Handlung wird von der Lehrkraft erzwungen",
+    "Die Gründe für die Handlung liegen in der Handlung selbst, die Handlung ist die Belohnung",
+    "Die Handlung geschieht ohne jede Absicht",
+    "Die Handlung wird wegen externer Belohnung ausgeführt",
+    "Die Handlung soll Strafe vermeiden"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 29–30: Extrinsisch = Gründe außerhalb der Handlung (externe Belohnung oder Folgen).",
+   "folie": 29
+  },
+  {
+   "id": "sb1-v5-fz17",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Was zeigt das Kontinuum der extrinsischen Motivation (Ryan & Deci, 2000)?",
+   "antworten": [
+    "Autonomie spielt keine Rolle",
+    "Extrinsische Motivation ist immer schädlich",
+    "Intrinsische Motivation gibt es nicht",
+    "Extrinsische Motivation ist nicht immer ungünstig; sie kann autonom werden",
+    "Es gibt nur zwei starre Formen"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 31 („Autonome Motivation“).",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v5-fz18",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was fördert die aktuelle Motivation im Unterricht?",
+   "antworten": [
+    "Ausschließlich Strafen",
+    "Ständige Kontrolle",
+    "Autonomieerleben, Kompetenzerleben, soziale Eingebundenheit, Interessantheit, Bedeutsamkeit und Nützlichkeit",
+    "Möglichst wenig Beteiligung",
+    "Nur Hausaufgaben"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32.",
+   "folie": 32
+  },
+  {
+   "id": "sb1-v5-fz19",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was ist das Fähigkeitsselbstkonzept?",
+   "antworten": [
+    "Die tatsächlich gemessene Intelligenz",
+    "Die Meinung der Lehrkraft über die Klasse",
+    "Kognitive Repräsentationen über die eigenen Fähigkeiten, mit Facetten je nach Fach (z. B. sprachlich vs. mathematisch-naturwissenschaftlich)",
+    "Die Note im Zeugnis",
+    "Das Vorwissen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 37 (Dresel & Lämmle, 2017).",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v5-fz20",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was folgt für Schüler:innen mit hohem Fachinteresse laut Vorlesung?",
+   "antworten": [
+    "Kein Unterschied zu anderen",
+    "Nur kurzfristige Effekte",
+    "Weniger Ausdauer",
+    "Schlechtere Noten",
+    "Bessere Noten und Testleistungen, tiefere Verarbeitungsstrategien und anspruchsvollere Kurswahlen"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 36.",
+   "folie": 36
+  },
+  {
+   "id": "sb1-v5-fz21",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was meint quantitative Differenzierung?",
+   "antworten": [
+    "Unterschiede in den Methoden",
+    "Unterschiede nach Schulformen",
+    "Unterschiede im Aufgabenumfang, „nach oben offen“",
+    "Unterschiede in der Schwierigkeit",
+    "Unterschiede in der Sitzordnung"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 47. Qualitativ = nach Schwierigkeit/Komplexität; methodisch = z. B. Sozialformen und Medien.",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v5-fz22",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Was besagt die Aptitude-Treatment-Interaction-Forschung (Cronbach & Snow, 1977)?",
+   "antworten": [
+    "Nur Intelligenz entscheidet",
+    "Die Methode ist egal, nur die Schule zählt",
+    "Jede Methode wirkt bei allen gleich",
+    "Unterricht ist nicht für alle Lernenden gleich wirksam; die Wirkung hängt von den individuellen Voraussetzungen ab",
+    "Unterricht hat keinen Einfluss"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 48; Folie 49 führt zur Adaptivität von Unterricht.",
+   "folie": 48
+  },
+  {
+   "id": "sb1-v5-fz23",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Wie unterscheiden sich Makro- und Mikroadaptivität?",
+   "antworten": [
+    "Makro: Maßnahmen auf Klassenebene (Gruppierungen, Curriculum, Sozialformen). Mikro: laufende Anpassung in der Interaktion",
+    "Kein Unterschied",
+    "Makro: laufende Anpassung; Mikro: Schulform",
+    "Makro: Eltern; Mikro: Lehrkräfte",
+    "Makro: nur Hausaufgaben; Mikro: nur Noten"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 50.",
+   "folie": 50
   }
  ],
  "aussagen": [
@@ -502,6 +803,46 @@
    "wahr": false,
    "erklaerung": "Dieser Zusammenhang wird im Verlauf der Schullaufbahn geringer, da Vorwissen und Motivation an Bedeutung gewinnen.",
    "folie": 11
+  },
+  {
+   "id": "sb1-v5-az10",
+   "vl": 5,
+   "text": "Kaum ein Merkmal hängt so eng mit Schulleistung zusammen wie Intelligenz.",
+   "wahr": true,
+   "erklaerung": "Folie 11.",
+   "folie": 11
+  },
+  {
+   "id": "sb1-v5-az11",
+   "vl": 5,
+   "text": "Niemand ist ohne Motivation.",
+   "wahr": true,
+   "erklaerung": "Folie 26: Es gibt unterschiedliche Facetten.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v5-az12",
+   "vl": 5,
+   "text": "Extrinsische Motivation ist immer ungünstig.",
+   "wahr": false,
+   "erklaerung": "Siehe Kontinuum nach Ryan und Deci (F31).",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v5-az13",
+   "vl": 5,
+   "text": "Adaptiver Unterricht erfordert flexiblen Umgang mit Schüler:innenbedarfen und Reflexion.",
+   "wahr": true,
+   "erklaerung": "Folie 51 (Parson et al., 2018).",
+   "folie": 51
+  },
+  {
+   "id": "sb1-v5-az14",
+   "vl": 5,
+   "text": "Bildungssprache ist die Alltagssprache der Pausen.",
+   "wahr": false,
+   "erklaerung": "Sie ist die Sprache der Schule mit Fachwortschatz und spezifischen Strukturen (F22).",
+   "folie": 22
   }
  ],
  "reihen": [

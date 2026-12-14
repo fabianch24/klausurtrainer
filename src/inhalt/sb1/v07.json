@@ -179,6 +179,48 @@
    "vorne": "Was ist das **COMP-Programm** (Classroom Organization Management Program)?",
    "hinten": "Mehrtägige Workshops, in denen Lehrkräfte ihre Klassenführung professionalisieren.",
    "folie": "53–55"
+  },
+  {
+   "id": "sb1-v7-kz10",
+   "vl": 7,
+   "vorne": "Klassenführung nach Helmke?",
+   "hinten": "Alle Handlungen und Strategien, die Ordnungsstrukturen herstellen und aufrechterhalten, um Lernzeit zu maximieren.",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v7-kz11",
+   "vl": 7,
+   "vorne": "Regel vs. Routine?",
+   "hinten": "Regel: konkrete Verhaltensanforderung/Vereinbarung. Routine: wiederkehrende Verhaltensweise in bestimmten Situationen.",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v7-kz12",
+   "vl": 7,
+   "vorne": "Kounins Merkmale (Stichworte)?",
+   "hinten": "Allgegenwärtigkeit/Überlappung, Reibungslosigkeit/Schwung, Gruppenmobilisierung, Abwechslung/Herausforderung (Disziplinierung).",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v7-kz13",
+   "vl": 7,
+   "vorne": "Time on Task?",
+   "hinten": "Zeit, in der Lernende sich aktiv mit dem Lernstoff beschäftigen; wichtigster Prädiktor des Lernerfolgs.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v7-kz14",
+   "vl": 7,
+   "vorne": "Beiläufige vs. direkte Intervention?",
+   "hinten": "Beiläufig: nonverbal, Präsenz. Direkt: knappe verbale Reaktion. Reaktion darf nicht mehr stören als die Störung.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-kz15",
+   "vl": 7,
+   "vorne": "PAUER-Haus?",
+   "hinten": "Modell der Klassenführung: Präsenz, Aktivierung, Unterrichtsfluss, Empathie, Regeln (Kiel et al., 2013).",
+   "folie": 48
   }
  ],
  "fragen": [
@@ -409,6 +451,291 @@
    "mehrfach": false,
    "erklaerung": "COMP wird auf den Folien 53-55 beschrieben. Die anderen Programme gehören nicht zum Thema Klassenführung.",
    "folie": "53–55"
+  },
+  {
+   "id": "sb1-v7-fz10",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welche drei Komponenten der Klassenführung zeigt das Modell der Vorlesung?",
+   "antworten": [
+    "Regeln, Medien, Methoden",
+    "Etablierung einer Interaktionsordnung, Steuerung des Unterrichtsflusses, Bearbeitung von Konflikten",
+    "Planung, Durchführung, Bewertung",
+    "Disziplin, Strafe, Belohnung",
+    "Lob, Tadel, Noten"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v7-fz11",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Warum ist Time on Task zentral?",
+   "antworten": [
+    "Weil sie nichts mit Lernerfolg zu tun hat",
+    "Weil sie die Pausenlänge beschreibt",
+    "Die Zeit, in der Lernende sich mit dem Lernstoff beschäftigen, ist der wichtigste Prädiktor für Lernerfolg, und sie unterscheidet sich stark zwischen Klassen und Lehrkräften",
+    "Weil sie nur die Anwesenheitszeit misst",
+    "Weil sie nur für Hausaufgaben gilt"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16.",
+   "folie": 16
+  },
+  {
+   "id": "sb1-v7-fz12",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Merkmale effektiver Klassenführung nennt Kounin?",
+   "antworten": [
+    "Hausaufgaben und Klassenarbeiten",
+    "Nur Disziplinierung",
+    "Allgegenwärtigkeit und Überlappung, Reibungslosigkeit und Schwung, Gruppenmobilisierung, Abwechslung und Herausforderung (sowie Disziplinierung)",
+    "Strenge, Lautstärke, Strafen",
+    "Sitzordnung und Materialien"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 21. Disziplinierung erwies sich in Folgestudien als weniger relevant.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v7-fz13",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was versteht man unter „Withitness“?",
+   "antworten": [
+    "Die Anzahl der Regeln",
+    "Eine Form der Bestrafung",
+    "Allgegenwärtigkeit: die Lehrkraft hat „Augen im Hinterkopf“ und bemerkt, was in der Klasse geschieht",
+    "Die Fähigkeit, laut zu sprechen",
+    "Ein Zeitplan für Pausen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 22. Überlappung = sich um mehrere Bereiche gleichzeitig kümmern.",
+   "folie": 22
+  },
+  {
+   "id": "sb1-v7-fz14",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was bedeutet Gruppenmobilisierung?",
+   "antworten": [
+    "Nur einzelne Schüler:innen werden aufgerufen",
+    "Die Lerngruppe als Ganzes bleibt im Fokus, alle sind aktiviert und erhalten Aufmerksamkeit (z. B. Spannung vor dem Aufrufen)",
+    "Die Klasse wird in Gruppen geteilt und allein gelassen",
+    "Es wird nur Einzelarbeit gemacht",
+    "Die Lehrkraft spricht nur mit den Leistungsstarken"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25.",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v7-fz15",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was war Kounins zentrale Erkenntnis für den Umgang mit Störungen?",
+   "antworten": [
+    "Prävention und proaktive Steuerung sind wichtiger als die Reaktion auf Störungen",
+    "Strenge Reaktionen sind am wichtigsten",
+    "Störungen sollten ignoriert werden",
+    "Störungen lassen sich nicht vermeiden",
+    "Nur Bestrafung wirkt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 27.",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v7-fz16",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was beschreiben Interaktionsordnungen?",
+   "antworten": [
+    "Die Noten",
+    "Die Sitzordnung",
+    "Interaktionen zwischen Lernenden, Gegenstand und Lehrperson, die nach bestimmten Regeln ablaufen und den Rahmen für erwünschtes Verhalten bieten",
+    "Den Stundenplan",
+    "Die Schulordnung der Behörde"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 30.",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v7-fz17",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Funktion haben Advance Organizers bei der Strukturierung?",
+   "antworten": [
+    "Sie ersetzen Regeln",
+    "Sie sind Belohnungen",
+    "Sie geben eine Vorausschau auf den Ablauf des Unterrichts (Handlungsprogramm)",
+    "Sie lösen Konflikte",
+    "Sie bewerten die Schüler:innen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 37.",
+   "folie": 37
+  },
+  {
+   "id": "sb1-v7-fz18",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Maßnahme dient der Aufmerksamkeitslenkung?",
+   "antworten": [
+    "Zuerst den Namen nennen, dann die Frage",
+    "Nie Fragen stellen",
+    "Fragen an die ganze Klasse stellen und Namen erst nach der Frage nennen",
+    "Nur Freiwillige aufrufen",
+    "Immer dieselbe Person aufrufen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 38.",
+   "folie": 38
+  },
+  {
+   "id": "sb1-v7-fz19",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Was gilt als Grundsatz bei der Reaktion auf Störungen (Wettstein & Scherzinger, 2018)?",
+   "antworten": [
+    "Störungen immer ignorieren",
+    "Eine Reaktion der Lehrperson sollte nie mehr stören als die Störung selbst",
+    "Erst am Stundenende reagieren",
+    "Die ganze Klasse bestrafen",
+    "Jede Störung öffentlich bestrafen"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 42: beiläufige Intervention (nonverbal, Präsenz) vor direkter, knapper Intervention.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v7-fz20",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie definiert Lohmann (2007) Unterrichtsstörungen?",
+   "antworten": [
+    "Nur Verspätungen",
+    "Nur lautes Verhalten",
+    "Ereignisse, die den Lehr-Lern-Prozess beeinträchtigen, unterbrechen oder unmöglich machen",
+    "Nur Konflikte unter Lehrkräften",
+    "Nur Regelverstöße beim Essen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 39.",
+   "folie": 39
+  },
+  {
+   "id": "sb1-v7-fz21",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Was sind sekundäre Handlungsvektoren?",
+   "antworten": [
+    "Hausaufgaben",
+    "Das geplante Handlungsprogramm der Lehrkraft",
+    "Pausenaktivitäten der Lehrkraft",
+    "Eigene Aktivitäten der Schüler:innen, die vom von der Lehrkraft geplanten Handlungsprogramm abweichen",
+    "Gruppenarbeit nach Plan"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 41: Der primäre Vektor ist das von der Lehrkraft geplante gemeinsame Programm.",
+   "folie": 41
+  },
+  {
+   "id": "sb1-v7-fz22",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was gilt für Konflikte im Unterricht?",
+   "antworten": [
+    "Es treffen unterschiedliche Werte und Interessen aufeinander; man tritt aus dem Interaktionsfluss heraus und löst sie außerhalb des Unterrichts",
+    "Konflikte sind ein Zeichen schlechter Schüler:innen",
+    "Konflikte gehören nicht zur Klassenführung",
+    "Konflikte werden vor der ganzen Klasse ausgetragen",
+    "Konflikte lösen sich immer von allein"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 45.",
+   "folie": 45
+  },
+  {
+   "id": "sb1-v7-fz23",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was ist die Grundidee des COMP-Programms?",
+   "antworten": [
+    "Ein Strafsystem",
+    "Mehrtägige Workshops für Lehrkräfte mit Theorie, Techniken und Übungen; sieben Kernthemen (Raum, Regeln, Bewertung, Schülerverhalten …)",
+    "Ein Test für Kinder",
+    "Ein Schulbuch",
+    "Eine Software für Noten"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 53–55: Positive Effekte: Lehrkräfte fühlen sich sicherer, setzen mehr Strategien ein, Klassen zeigen mehr Motivation.",
+   "folie": 53
+  },
+  {
+   "id": "sb1-v7-fz24",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussage zu Forschungsbefunden zur Klassenführung stimmt?",
+   "antworten": [
+    "Ihre Bedeutung für den Lernerfolg ist in Metaanalysen eindeutig bestätigt",
+    "Sie wirkt nur in der Oberstufe",
+    "Es gibt keine Metaanalysen",
+    "Sie hat keinen Einfluss auf Lernerfolg",
+    "Sie wirkt nur auf Verhalten, nicht auf Leistung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 49 (u. a. Hattie, 2023; Seidel & Shavelson, 2007).",
+   "folie": 49
   }
  ],
  "aussagen": [
@@ -507,6 +834,46 @@
    "wahr": true,
    "erklaerung": "Hinweis auf Folie 21, dass Disziplinierung in Folgestudien weniger relevant war.",
    "folie": 21
+  },
+  {
+   "id": "sb1-v7-az10",
+   "vl": 7,
+   "text": "Prävention ist wichtiger als Reaktion auf Störungen.",
+   "wahr": true,
+   "erklaerung": "Folie 27.",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v7-az11",
+   "vl": 7,
+   "text": "Klassenführung dient dazu, Lernzeit zu maximieren.",
+   "wahr": true,
+   "erklaerung": "Folie 17.",
+   "folie": 17
+  },
+  {
+   "id": "sb1-v7-az12",
+   "vl": 7,
+   "text": "Kounin hielt Disziplinierung für das wichtigste Merkmal.",
+   "wahr": false,
+   "erklaerung": "In Folgestudien erwies sie sich als weniger relevant (F21).",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v7-az13",
+   "vl": 7,
+   "text": "Die Lehrkraft-Schüler:innen-Beziehung ist asymmetrisch, die Lehrkraft trägt besondere Verantwortung.",
+   "wahr": true,
+   "erklaerung": "Folie 46.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v7-az14",
+   "vl": 7,
+   "text": "Tokenpläne sind Systeme, in denen Punkte gesammelt und später gegen Belohnungen getauscht werden.",
+   "wahr": true,
+   "erklaerung": "Folie 44.",
+   "folie": 44
   }
  ],
  "reihen": [
