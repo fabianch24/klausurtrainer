@@ -1,0 +1,99 @@
+## F1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Übung 09
+
+ Die Präsenzaufgaben werden in den Übungsgruppen vom 15.12. – 11.01. bearbeitet.
+ Die Hausaufgaben werden in der Woche vom 12.01. – 18.01. abgegeben, jeweils genau eine Woche nach
+ Besuch der eigenen Übungsgruppe.
+
+ Teil (I) – Präsenzaufgaben
+
+1) Ungerade Zahlen darstellen
+
+ Die Summe der ersten n ungeraden natürlichen Zahlen ergibt immer eine Quadratzahl.
+
+ a) Veranschaulichen Sie sich diese Aussage, indem Sie Beispiele mit Plättchen darstellen:
+ 1+3=
+ 1+3+5=
+ 1+3+5+7=
+ Legen Sie die Summanden mit Plättchen und ordnen Sie diese anschließend so an, dass man auf einen
+ Blick die Quadratzahl erkennen kann.
+ b) Begründen Sie, warum die Aussage für beliebige n gilt – also egal, wie viele ungerade Summanden
+ folgen.
+ c) Suchen Sie sich eine beliebige ungerade Zahl x aus und prüfen Sie mit dieser die Aussage durch eine
+ geschickte Anordnung der Plättchen:
+
+ (2𝑘 + 1) ist für alle k aus ℕ0 eine ungerade Zahl x.
+
+ i) Welchen Wert hat für Ihr Beispiel 𝑘?
+ ii) Wofür steht 2𝑘 allgemein?
+ iii) Können Sie Ihr gewähltes x (aus Aufgabe 1) auch über (2𝑖 − 1) erzeugen?
+ iv) Welchen Wert muss i für Ihr Beispiel annehmen?
+
+ 1
+
+## F2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Aussagen zur Teilbarkeit untersuchen
+ Untersuchen Sie folgende Aussage:
+
+ Die Summe von drei aufeinanderfolgenden natürlichen Zahlen ist immer durch 3 teilbar.
+
+ a) Überprüfen Sie die Aussage experimentell symbolisch, indem Sie einige Beispiele rechnen.
+ b) Arbeiten Sie mit den digitalen Plättchen (in der PPT-Datei). Legen Sie zunächst Ihre Beispiele.
+ Finden Sie Strukturen in einer geschickten Anordnung, um die Teilbarkeit durch 3 zu begründen?
+ Erstellen Sie eine ikonische Darstellung, die zeigt, dass die Aussage für drei beliebige
+ aufeinanderfolgende natürliche Zahlen gültig ist.
+
+ Zusatzaufgabe für Schnelle und Interessierte: Versuchen Sie nun diese Aussage symbolisch mithilfe
+ einer allgemeinen Darstellung nachzuweisen. Bezeichnen Sie die erste Zahl mit x.
+
+ 2
+
+## F3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Teil (II) - Hausaufgaben
+Selbstkontrollaufgabe
+1) Experimenteller und Inhaltlich-Anschaulicher Beweis
+ Beschäftigen Sie sich mit folgender Aussage:
+
+ Das Produkt einer beliebigen geraden und einer beliebigen ungeraden Zahl aus den natürlichen Zahlen ist
+ immer gerade.
+
+ a) Beweisen Sie diese Aussage experimentell, indem Sie mehrere Beispiele rechnen. Versuchen Sie an
+ einem Beispiel allgemeiner zu zeigen, weshalb die Aussage gilt.
+ b) Zeigen Sie die Gültigkeit dieser Aussage inhaltlich-anschaulich an Punktemustern. Nutzen Sie dafür erst
+ konkrete Beispiele (zum Beispiel 4 ⋅ 3) und zeigen Sie den oben beschriebenen Zusammenhang zum
+ Beispiel durch geschickte Anordnung und/oder Umstrukturierung der Punkte. Verallgemeinern Sie dann
+ Ihre Begründung, indem Sie ikonisch beliebige gerade und ungerade Zahlen andeuten.
+
+ 3
+
+## F4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Feedbackaufgabe
+2) ABC-Zahlen
+ Sie haben in der Vorlesung die ANNA-Zahlen kennengelernt. Untersuchen Sie nun die ABC-Zahlen.
+
+ a) Wählen Sie drei verschiedene Ziffern und bilden Sie die größtmögliche Zahl und die kleinstmögliche
+ Zahl aus diesen Ziffern. Ziehen Sie die kleinere Zahl von der größeren ab. Es darf auch die Null an erster
+ Stelle stehen. (Beispiel: Ziffern 6, 2, 7 —> kleinstmögliche Zahl: 267, größtmögliche Zahl: 762)
+ Probieren Sie mindestens drei verschiedene Beispiele aus. Was fällt Ihnen bezüglich der Ergebnisse auf?
+ Nennen Sie mindestens drei Auffälligkeiten.
+
+ b) Finden Sie die ABC-Zahlen für das größtmögliche natürliche Ergebnis und das kleinstmögliche
+ natürliche Ergebnis. Erläutern Sie, wie die Ergebnisse jeweils entstehen.
+
+ 4

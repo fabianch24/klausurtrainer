@@ -1792,6 +1792,20 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-14T10:44"
+  },
+  "1nWgw90U2gAF7TUuR4A9BeI1UsGDxh1vY": {
+   "name": "09. Übung – Aufgabenblatt.pdf",
+   "ort": "G1 Arithmetik/Übungen/Übung 09",
+   "ergebnis": "material",
+   "nr": 9,
+   "neu": true,
+   "dateien": [
+    "material/g1ueb-v09.k.txt"
+   ],
+   "grund": "Aufgabenblatt 9 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-14T17:35"
   }
  }
 }
