@@ -143,6 +143,62 @@
    "vorne": "Welche Bedeutung hat **Autonomieunterstützung** als Maßnahme konstruktiver Unterstützung?",
    "hinten": "Einräumen von Wahlmöglichkeiten und Ermutigung zu selbstreguliertem Handeln. Autonomieunterstützung",
    "folie": 74
+  },
+  {
+   "id": "sb1-v8-kz10",
+   "vl": 8,
+   "vorne": "Drei Tiefenmerkmale des Unterrichts?",
+   "hinten": "Klassenführung, kognitive Aktivierung, konstruktive Unterstützung.",
+   "folie": 23
+  },
+  {
+   "id": "sb1-v8-kz11",
+   "vl": 8,
+   "vorne": "Learning by Doing oder Learning by Thinking?",
+   "hinten": "Entscheidend ist das Denken (mentale Aktivität), nicht bloßes Tun.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v8-kz12",
+   "vl": 8,
+   "vorne": "Drei Aspekte der Autonomieunterstützung?",
+   "hinten": "Wahlmöglichkeiten, Perspektive der Lernenden anerkennen, selbstreguliertes Lernen ermutigen (auch Regeln erklären, Peer-Beziehungen).",
+   "folie": 74
+  },
+  {
+   "id": "sb1-v8-kz13",
+   "vl": 8,
+   "vorne": "Einfaches vs. elaboriertes Feedback?",
+   "hinten": "Einfach: richtig/falsch bzw. Lösung nennen (geringe Effekte). Elaboriert: Hinweise zum Lösungsweg und Verständnis (positive Effekte).",
+   "folie": 72
+  },
+  {
+   "id": "sb1-v8-kz14",
+   "vl": 8,
+   "vorne": "Scaffolding: zwei Strategiegruppen?",
+   "hinten": "Diagnostische (Fragen, Dokumente einsehen) und instruktionale (Rückmelden, Hinweise geben, Instruieren).",
+   "folie": 59
+  },
+  {
+   "id": "sb1-v8-kz15",
+   "vl": 8,
+   "vorne": "Fehlerfeindliche vs. fehlerfreundliche Kultur?",
+   "hinten": "Feindlich: Fehler als Defizit, ignoriert oder sofort korrigiert. Freundlich: Lerngelegenheit, Denkprozesse verstehen, anknüpfen.",
+   "folie": 69
+  },
+  {
+   "id": "sb1-v8-kz16",
+   "vl": 8,
+   "vorne": "Fachdidaktisches Dreieck: drei Ecken?",
+   "hinten": "Inhalte/Aufgaben, Schülerkognitionen, Vermittlung/Instruktion.",
+   "folie": 40
+  },
+  {
+   "id": "sb1-v8-kz17",
+   "vl": 8,
+   "vorne": "Drei Fallen bei kognitiver Aktivierung?",
+   "hinten": "Mentale ≠ Verhaltensaktivität; Stoffschwierigkeit ≠ kognitive Prozesse; Aktivieren und Üben gehören zusammen.",
+   "folie": 41
   }
  ],
  "fragen": [
@@ -373,6 +429,272 @@
    "mehrfach": false,
    "erklaerung": "Oberflächenmerkmale umfassen Organisations- und Sozialformen, Tiefenmerkmale die eigentlichen Lehr-Lernprozesse wie kognitive Aktivierung (F21).",
    "folie": 21
+  },
+  {
+   "id": "sb1-v8-fz10",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Was versteht man unter dem Potenzial zur kognitiven Aktivierung?",
+   "antworten": [
+    "Die Zahl der Aufgaben pro Stunde",
+    "Die Schwierigkeit des Stoffes allein",
+    "Die Lautstärke der Schüler:innen im Unterricht",
+    "Die Beliebtheit der Lehrkraft",
+    "Den Anforderungsgehalt des Unterrichts zur mentalen Auseinandersetzung mit dem Lerngegenstand"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 27: Kognitive Aktivierung ist ein Prozess auf Seiten der Lernenden, das Potenzial ist der Anforderungsgehalt des Unterrichts. Ziel: langfristig abrufbare, vernetzte Wissensstrukturen.",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v8-fz11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aufgabe hat das höchste Potenzial zur kognitiven Aktivierung?",
+   "antworten": [
+    "Eine Aufgabe, die nur Rechenverfahren stur wiederholen lässt",
+    "Eine Aufgabe mit nur Ja/Nein-Antworten",
+    "Eine Aufgabe mit reinem Abschreiben aus dem Buch",
+    "Eine Aufgabe, die rein auswendig gelernte Fakten abfragt",
+    "Eine Aufgabe, bei der Lernende ihre Lösung auf mehreren Wegen finden und begründen sollen"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 29: Aufgaben mit mehreren Lösungswegen, Begründungen, Transfer auf neue Kontexte, Beispiele oder Erklärungen generieren.",
+   "folie": 29
+  },
+  {
+   "id": "sb1-v8-fz12",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was meinen Aufgabenselektion und Aufgabenimplementation?",
+   "antworten": [
+    "Selektion: Noten vergeben; Implementation: Hausaufgaben stellen",
+    "Selektion: Gruppenbildung; Implementation: Pausengestaltung",
+    "Selektion: welche Aufgaben gestellt werden; Implementation: wie die Lehrkraft die Bearbeitung begleitet",
+    "Beides bezeichnet die Auswahl des Schulbuchs",
+    "Selektion: Auswahl der Schüler:innen; Implementation: Bewertung der Aufgaben"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 30: Kognitive Aktivierung zeigt sich schon bei der Auswahl (komplexe Aufgaben, Anknüpfen an Vorwissen) und in der Begleitung (z. B. Gespräche, die Lösungsvorschläge prüfen lassen).",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v8-fz14",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussage zur „Stoffschwierigkeit“ im Verhältnis zur kognitiven Aktivierung stimmt?",
+   "antworten": [
+    "Kognitive Aktivierung ist auf jedem Fähigkeitsniveau möglich und hängt vom Vorwissen der Lernenden ab",
+    "Kognitive Aktivierung ist nur ab der Sekundarstufe möglich",
+    "Kognitive Aktivierung beschreibt die Schwierigkeit des Inhalts",
+    "Nur schwere Inhalte können kognitiv aktivieren",
+    "Einfache Inhalte können nie kognitiv aktivieren"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 44: Kognitive Aktivierung beschreibt Lernprozesse, nicht die Stoffschwierigkeit.",
+   "folie": 44
+  },
+  {
+   "id": "sb1-v8-fz15",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Wann entlastet vorhandenes Vorwissen beim Lernen laut Folie 47 das Arbeitsgedächtnis?",
+   "antworten": [
+    "Wenn es nur in Gruppen abgefragt wird",
+    "Vorwissen spielt für das Arbeitsgedächtnis keine Rolle",
+    "Wenn es ständig neu erklärt wird",
+    "Wenn es leicht abrufbar ist, bleibt Kapazität für anspruchsvolle Denkprozesse frei",
+    "Vorwissen belastet das Arbeitsgedächtnis immer"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 47: Anspruchsvolle Denkprozesse fallen leichter, je mehr bereichsspezifisches Vorwissen verfügbar ist; deshalb braucht es Übungszeit und Aufbau prozeduralen Wissens (Aktivieren und Üben).",
+   "folie": 47
+  },
+  {
+   "id": "sb1-v8-fz16",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was fasst der Begriff „konstruktive Unterstützung“ zusammen?",
+   "antworten": [
+    "Die Menge der Hausaufgaben",
+    "Das Ausmaß, in dem Lehrende bei Verständnisschwierigkeiten helfen und Lernprozesse begleiten (methodisch-didaktisch und emotional-motivational)",
+    "Die Anwesenheitskontrolle",
+    "Die Zahl der Klassenarbeiten",
+    "Das Ausmaß der Disziplin im Klassenzimmer"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 56 (Kunter & Trautwein, 2026). Klassenführung ist ein anderes Tiefenmerkmal (F23).",
+   "folie": 56
+  },
+  {
+   "id": "sb1-v8-fz17",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Verhaltensweise gehört zu Sensitivität und Responsivität in Bezug auf die Lernprozesse?",
+   "antworten": [
+    "Fehler direkt übergehen",
+    "Aufgaben und Impulse bei Schwierigkeiten anpassen und ein angemessenes Tempo wählen",
+    "Das Lerntempo unabhängig vom Verständnis konstant halten",
+    "Nur Leistungsstarke aufrufen",
+    "Schwierigkeiten ignorieren, um Zeit zu sparen"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 57: Aufmerksamkeit für individuelle Verständnisschwierigkeiten, Tempo, Anpassung von Aufgaben, konstruktiver Umgang mit Fehlern, lernbezogenes Feedback.",
+   "folie": 57
+  },
+  {
+   "id": "sb1-v8-fz18",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was ist eine instruktionale Scaffolding-Strategie?",
+   "antworten": [
+    "Tipps und Anregungen geben, die bei der Lösung helfen, ohne die komplette Lösung vorzugeben",
+    "Schriftliche Dokumente der Lernenden einsehen",
+    "Die komplette Lösung vorgeben",
+    "Die Lernenden allein arbeiten lassen",
+    "Fragen stellen, die Einblicke in Denkweisen geben"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 59: Diagnostische Strategien (Fragen, Dokumente einsehen) vs. instruktionale Strategien (Rückmelden, Hinweise geben, Instruieren). Grundlage ist die Zone der proximalen Entwicklung (Vygotsky).",
+   "folie": 59
+  },
+  {
+   "id": "sb1-v8-fz19",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was zeigt die Metaanalyse von Cornelius-White (2007)?",
+   "antworten": [
+    "Nur die Fachkenntnis zählt",
+    "Empathie, Wärme, Authentizität und Schülerorientierung der Lehrkraft hängen positiv mit Mitarbeit, Motivation und Leistungen zusammen",
+    "Nur Drop-out hängt mit der Beziehung zusammen",
+    "Strenge Lehrkräfte erzielen bessere Noten",
+    "Die Beziehung zur Lehrkraft hat keinen Einfluss"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 60 und 77: 119 Studien, N = 355.325. Ein positiver Zusammenhang besteht auch zu Noten und Motivation.",
+   "folie": 60
+  },
+  {
+   "id": "sb1-v8-fz20",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Form des Feedbacks hat meist geringe Effekte auf das Lernen?",
+   "antworten": [
+    "Elaboriertes Feedback mit Hinweisen zum Lösungsansatz",
+    "Feedback mit Hinweisen zum Verständnis",
+    "Feedback mit weiteren Informationen zur Aufgabe",
+    "Einfache Rückmeldung, ob eine Lösung richtig oder falsch ist oder wie die richtige Lösung lautet",
+    "Feedback, das nicht zu komplex ist"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 72 (Lipowsky, 2015): einfache Rückmeldungen (knowledge of results/correct results) wirken wenig; elaborierte wirken positiv, wenn nicht zu komplex.",
+   "folie": 72
+  },
+  {
+   "id": "sb1-v8-fz21",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was definieren Oser, Hascher und Spychiger (1999) als „Fehler“?",
+   "antworten": [
+    "Jede mündliche Äußerung",
+    "Verstöße gegen die Schulordnung",
+    "Ausschließlich Rechtschreibfehler",
+    "Schüler:innenäußerungen, die nicht den Erwartungen, Normen oder feststellbaren Sachlagen entsprechen",
+    "Nur Rechenfehler"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 65. Fehler gelten als natürlicher Bestandteil des Lernens (Helmke, 2012).",
+   "folie": 65
+  },
+  {
+   "id": "sb1-v8-fz22",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was kennzeichnet eine fehlerfreundliche Unterrichtskultur?",
+   "antworten": [
+    "Fehler werden ignoriert",
+    "Es wird vermieden, dass Fehler auftreten",
+    "Schüler:innen mit Fehlern werden übergangen",
+    "Fehler werden sofort korrigiert, ohne nachzufragen",
+    "Fehler werden als Lerngelegenheiten genutzt, um Denkprozesse zu verstehen, und die Lehrkraft knüpft an das Gesagte an"
+   ],
+   "richtig": [
+    4
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 69 (Oser & Spychiger, 2005) im Gegensatz zur fehlerfeindlichen Kultur.",
+   "folie": 69
+  },
+  {
+   "id": "sb1-v8-fz23",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche theoretischen Bezüge hat konstruktive Unterstützung laut Vorlesung?",
+   "antworten": [
+    "Nur die Psychoanalyse",
+    "Ausschließlich die Gestaltpsychologie",
+    "Sozial-konstruktivistische Lerntheorie, Selbstbestimmungstheorie der Motivation und kognitive Lerntheorien (z. B. Selbstregulation)",
+    "Ausschließlich der Behaviorismus",
+    "Keine, sie ist rein erfahrungsbasiert"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 75.",
+   "folie": 75
+  },
+  {
+   "id": "sb1-v8-fz24",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussage über das Verhältnis von Verhaltens- und kognitiver Aktivität ist richtig?",
+   "antworten": [
+    "Hohe Verhaltensaktivität kann zu mentaler Überforderung des Arbeitsgedächtnisses führen und garantiert kein Lernen",
+    "Nur Verhaltensaktivität zählt für den Lernerfolg",
+    "Beide sind laut Mayer (2004) gleichbedeutend",
+    "Kognitive Aktivität ohne Verhaltensaktivität ist unmöglich",
+    "Verhaltensaktivität führt immer zu kognitiver Aktivität"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 42, 48, 52: Learning by Doing reicht nicht, es geht um Learning by Thinking (Kirschner et al., 2006; Mayer, 2004).",
+   "folie": 42
   }
  ],
  "aussagen": [
@@ -454,6 +776,54 @@
    "text": "Autonomieunterstützung beinhaltet unter anderem das Bereitstellen von Wahlmöglichkeiten und die Erklärung von Regeln.",
    "wahr": true,
    "erklaerung": "Wahlmöglichkeiten und Ko-Konstruktion von Regeln sind zentrale Elemente der Autonomieunterstützung (F74).",
+   "folie": 74
+  },
+  {
+   "id": "sb1-v8-az10",
+   "vl": 8,
+   "text": "Kognitive Aktivierung ist nur bei schwierigen Inhalten möglich.",
+   "wahr": false,
+   "erklaerung": "Sie ist auf jedem Fähigkeitsniveau möglich (F44).",
+   "folie": 44
+  },
+  {
+   "id": "sb1-v8-az11",
+   "vl": 8,
+   "text": "Kognitive Aktivierung ist im deutschen Unterricht eher niedrig ausgeprägt.",
+   "wahr": true,
+   "erklaerung": "F52 (Klieme et al., 2001; Bohl et al., 2012).",
+   "folie": 52
+  },
+  {
+   "id": "sb1-v8-az12",
+   "vl": 8,
+   "text": "Elaboriertes Feedback geht über die Nennung der richtigen Antwort hinaus.",
+   "wahr": true,
+   "erklaerung": "F72.",
+   "folie": 72
+  },
+  {
+   "id": "sb1-v8-az13",
+   "vl": 8,
+   "text": "Schüler:innen in positiver Beziehung zur Lehrkraft zeigen bessere Lernergebnisse und Noten.",
+   "wahr": true,
+   "erklaerung": "F77 (Cornelius-White, 2007).",
+   "folie": 77
+  },
+  {
+   "id": "sb1-v8-az14",
+   "vl": 8,
+   "text": "Im Bermuda-Dreieck der Fehlerkorrektur wird der Fehler ausführlich analysiert.",
+   "wahr": false,
+   "erklaerung": "Die Lehrkraft geht nach einem Fehler schnell weiter und ruft andere auf (F68).",
+   "folie": 68
+  },
+  {
+   "id": "sb1-v8-az15",
+   "vl": 8,
+   "text": "Autonomieunterstützung beinhaltet Wahlmöglichkeiten und die Ko-Konstruktion von Regeln.",
+   "wahr": true,
+   "erklaerung": "F74.",
    "folie": 74
   }
  ],
