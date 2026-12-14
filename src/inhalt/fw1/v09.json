@@ -139,6 +139,41 @@
    "vorne": "Welcher Begriff bezeichnet die Verteilung von Konjunktion und finitem Verb?",
    "hinten": "Komplementäre Distribution – komplementäre Distribution",
    "folie": 57
+  },
+  {
+   "id": "fw1-v9-kz10",
+   "vl": 9,
+   "vorne": "Qualitative Valenz?",
+   "hinten": "Das Verb legt Kasus und thematische Rolle der Argumente fest.",
+   "folie": 14
+  },
+  {
+   "id": "fw1-v9-kz11",
+   "vl": 9,
+   "vorne": "Kasusrektion: reparieren, gefallen, gedenken?",
+   "hinten": "Akkusativ, Dativ, Genitiv.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v9-kz12",
+   "vl": 9,
+   "vorne": "Topologische Felder?",
+   "hinten": "Vorfeld – LSK – Mittelfeld – RSK – Nachfeld.",
+   "folie": 49
+  },
+  {
+   "id": "fw1-v9-kz13",
+   "vl": 9,
+   "vorne": "V1, V2, Vend?",
+   "hinten": "V1: Entscheidungsfrage/Imperativ; V2: Deklarativsatz; Vend: Nebensatz.",
+   "folie": 63
+  },
+  {
+   "id": "fw1-v9-kz14",
+   "vl": 9,
+   "vorne": "Drach’sche Regeln?",
+   "hinten": "Ausgehend von der Nebensatzstellung: Finitumvoranstellung, dann Vorfeldbesetzung.",
+   "folie": 65
   }
  ],
  "fragen": [
@@ -322,6 +357,330 @@
    "mehrfach": false,
    "erklaerung": "„schenken“ verlangt Subjekt, direktes und indirektes Objekt (F13).",
    "folie": 13
+  },
+  {
+   "id": "fw1-v9-fz10",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was bedeutet qualitative Valenz?",
+   "antworten": [
+    "Die Länge des Satzes",
+    "Die Zahl der Silben im Verb",
+    "Das Verb bestimmt nicht nur die Zahl, sondern auch Kasus und thematische Rolle seiner Argumente",
+    "Die Wortart der Argumente allein"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 14–15: Auch wenn alle Leerstellen besetzt sind, ist der Satz nicht automatisch grammatisch.",
+   "folie": 14
+  },
+  {
+   "id": "fw1-v9-fz11",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welchen Kasus verlangen reparieren, gefallen und gedenken (neben dem Nominativsubjekt)?",
+   "antworten": [
+    "reparieren: Akkusativ; gefallen: Dativ; gedenken: Genitiv",
+    "reparieren: Genitiv; gefallen: Genitiv; gedenken: Dativ",
+    "Alle drei verlangen Akkusativ",
+    "reparieren: Dativ; gefallen: Akkusativ; gedenken: Genitiv"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 19.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v9-fz12",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Warum ist „Der Traktor repariert den Bauern“ nur merkwürdig (???), „Der Traktor repariert dem Bauern“ aber ungrammatisch (*)?",
+   "antworten": [
+    "Der Kasus stimmt im ersten Satz, nur die thematische Rolle passt semantisch nicht; im zweiten ist der Kasus falsch",
+    "Beide verletzen nur die thematische Rolle",
+    "Beide verletzen den Kasus",
+    "Der erste ist ungrammatisch, weil die Wortstellung falsch ist"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 18, 23: Kasusverletzungen sind ungrammatisch, Abweichungen von thematischen Rollen oft nur semantisch merkwürdig.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v9-fz13",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was fordern thematische Rollen am Beispiel „reparieren“?",
+   "antworten": [
+    "Das Objekt sollte etwas Reparierbares (künstlicher Gegenstand) sein",
+    "Das Subjekt muss ein Tier sein",
+    "Das Objekt muss im Genitiv stehen",
+    "Das Verb muss im Passiv stehen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 22.",
+   "folie": 22
+  },
+  {
+   "id": "fw1-v9-fz14",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was gilt für Konstituenten laut Arbeitsdefinition?",
+   "antworten": [
+    "Kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter sind Konstituenten",
+    "Nur Phrasen mit mindestens drei Wörtern",
+    "Nur Wortgruppen mit Verb",
+    "Nur Sätze"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 10, 26.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-v9-fz15",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was ist ein Nebensatz?",
+   "antworten": [
+    "Ein kurzer Hauptsatz",
+    "Ein abhängiger Satz, der nicht allein stehen kann",
+    "Ein Satz mit Fragezeichen",
+    "Ein Satz ohne Subjekt"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32: auch Nebensätze können von Nebensätzen abhängen.",
+   "folie": 32
+  },
+  {
+   "id": "fw1-v9-fz16",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was ist Parataxe, was Hypotaxe?",
+   "antworten": [
+    "Beides sind Satzklammern",
+    "Parataxe: Nebensatz; Hypotaxe: Hauptsätze",
+    "Parataxe: gleichberechtigte Hauptsätze; Hypotaxe: Über-/Unterordnung mit Nebensatz",
+    "Beides sind Wortarten"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 33: asyndetisch = ohne, syndetisch = mit Konjunktion.",
+   "folie": 33
+  },
+  {
+   "id": "fw1-v9-fz17",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was gilt für das finite Verb im Deklarativsatz?",
+   "antworten": [
+    "Es steht immer am Satzanfang",
+    "Genau eine Konstituente steht vor dem finiten Verb (V2)",
+    "Zwei Konstituenten stehen davor",
+    "Es steht immer am Satzende"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 40.",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-fz18",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was besagt die Satzklammer?",
+   "antworten": [
+    "Die Bestandteile des Verbalkomplexes umschließen den Satz: linke und rechte Satzklammer",
+    "Das Verb steht immer in der Mitte",
+    "Satzzeichen am Satzanfang und -ende",
+    "Zwei Hauptsätze verbunden durch Komma"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 45.",
+   "folie": 45
+  },
+  {
+   "id": "fw1-v9-fz19",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche drei Felder liegen außerhalb und innerhalb der Satzklammern?",
+   "antworten": [
+    "Anfangsfeld, Endfeld, Seitenfeld",
+    "Subjektfeld, Objektfeld, Verbfeld",
+    "Vorfeld, Verbfeld, Nachfeld",
+    "Vorfeld (vor LSK), Mittelfeld (zwischen LSK und RSK), Nachfeld (nach RSK)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 49.",
+   "folie": 49
+  },
+  {
+   "id": "fw1-v9-fz20",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was steht im Hauptsatz-Deklarativsatz in der linken und rechten Satzklammer?",
+   "antworten": [
+    "LSK: Subjekt; RSK: Objekt",
+    "LSK: Konjunktion; RSK: Subjekt",
+    "LSK: Objekt; RSK: Adverb",
+    "LSK: finites Verb; RSK: nicht-finiter Teil des Verbalkomplexes (z. B. Infinitiv, Partizip, Partikel)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 61.",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v9-fz21",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wo steht das finite Verb in der Entscheidungsfrage?",
+   "antworten": [
+    "Am Satzanfang in der LSK (V1), das Vorfeld bleibt leer",
+    "In der RSK",
+    "Am Satzende",
+    "An zweiter Stelle"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 52: Beispiel „Würde Frau Schulz …?“",
+   "folie": 52
+  },
+  {
+   "id": "fw1-v9-fz22",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Wo steht das Verb im Imperativ?",
+   "antworten": [
+    "Es gibt kein Verb",
+    "Immer an zweiter Stelle",
+    "Am Satzende",
+    "In der LSK, das Vorfeld ist meist leer (V1)"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 53; das Vorfeld kann aber gefüllt sein: [Wenn du es dir leisten kannst], fahr nach Florenz!",
+   "folie": 53
+  },
+  {
+   "id": "fw1-v9-fz23",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Was besetzt in Nebensätzen die linke Satzklammer?",
+   "antworten": [
+    "Das finite Verb",
+    "Nichts",
+    "Das Subjekt",
+    "Die einleitende Konjunktion (dass, weil, ob, wenn); das finite Verb steht in der RSK"
+   ],
+   "richtig": [
+    3
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 57–59: Finites Verb und Konjunktion sind komplementär distribuiert; *dass hat Peter …",
+   "folie": 57
+  },
+  {
+   "id": "fw1-v9-fz24",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was füllt oft das Nachfeld?",
+   "antworten": [
+    "Das Subjekt",
+    "Der Artikel",
+    "Komplement- und Relativsätze",
+    "Das finite Verb"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 55: im Mittelfeld sind sie markiert (??).",
+   "folie": 55
+  },
+  {
+   "id": "fw1-v9-fz25",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Wie leiten die Drach’schen Regeln Verbzweit- und Verberststellung ab?",
+   "antworten": [
+    "Aus der Nebensatzstellung (Verbend): Finitumvoranstellung in die LSK (V1), dann Voranstellung einer Konstituente ins Vorfeld (V2)",
+    "Aus der Verbzweitstellung durch Weglassen",
+    "Durch Tilgung des Subjekts",
+    "Es gibt keine Herleitung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 64–65.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-v9-fz26",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Verbstellung zeigt „Hans fragt, ob Maria Spanisch lernt.“ im Nebensatz?",
+   "antworten": [
+    "Verbzweitstellung",
+    "Keine feste Stellung",
+    "Verbendstellung",
+    "Verberststellung"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 63.",
+   "folie": 63
+  },
+  {
+   "id": "fw1-v9-fz27",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Satzglieder sind in „Rita schiebt die Schubkarre“ Subjekt, Prädikat, Objekt?",
+   "antworten": [
+    "Rita: Subjekt; schiebt: Prädikat; die Schubkarre: Objekt",
+    "schiebt: Attribut",
+    "die Schubkarre: Subjekt",
+    "Rita: Objekt; schiebt: Subjekt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 27.",
+   "folie": 27
   }
  ],
  "aussagen": [
@@ -403,6 +762,46 @@
    "text": "Entscheidungsfragen haben ein leeres Vorfeld und das finite Verb steht an Satzanfang.",
    "wahr": true,
    "erklaerung": "Typisch für Entscheidungs-/Imperativfragen: V1, leeres Vorfeld (F52).",
+   "folie": 52
+  },
+  {
+   "id": "fw1-v9-az10",
+   "vl": 9,
+   "text": "Im Deklarativsatz stehen zwei Konstituenten vor dem finiten Verb.",
+   "wahr": false,
+   "erklaerung": "Genau eine (F40).",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v9-az11",
+   "vl": 9,
+   "text": "In Nebensätzen steht das finite Verb in der rechten Satzklammer.",
+   "wahr": true,
+   "erklaerung": "Folie 59.",
+   "folie": 59
+  },
+  {
+   "id": "fw1-v9-az12",
+   "vl": 9,
+   "text": "Verb und einleitende Konjunktion stehen im Nebensatz gleichzeitig in der LSK.",
+   "wahr": false,
+   "erklaerung": "Komplementär distribuiert (F57).",
+   "folie": 57
+  },
+  {
+   "id": "fw1-v9-az13",
+   "vl": 9,
+   "text": "Eine thematische Rolle bestimmt, welche Art Argument ein Verb semantisch erwartet.",
+   "wahr": true,
+   "erklaerung": "Folie 22.",
+   "folie": 22
+  },
+  {
+   "id": "fw1-v9-az14",
+   "vl": 9,
+   "text": "Die Entscheidungsfrage hat Verberststellung.",
+   "wahr": true,
+   "erklaerung": "Folie 52.",
    "folie": 52
   }
  ],
