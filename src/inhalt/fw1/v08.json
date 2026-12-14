@@ -143,6 +143,55 @@
    "vorne": "Was ist eine Ambiguität in der Syntax?",
    "hinten": "Eine syntaktische Mehrdeutigkeit mit verschiedenen Konstituentenstrukturen.",
    "folie": 39
+  },
+  {
+   "id": "fw1-v8-k16",
+   "vl": 8,
+   "vorne": "Was ist die Ersetzungsprobe?",
+   "hinten": "Lässt sich eine Wortfolge ohne Grammatikalitätsverlust durch ein Einzelwort ersetzen, spricht das für Konstituentenstatus.",
+   "folie": 28
+  },
+  {
+   "id": "fw1-v8-k17",
+   "vl": 8,
+   "vorne": "Nenne die sieben Konstituententests.",
+   "hinten": "Ersetzung, Pronominalisierung, Weglassen, Fragen, Koordination, Verschieben, Topikalisieren.",
+   "folie": 27
+  },
+  {
+   "id": "fw1-v8-k18",
+   "vl": 8,
+   "vorne": "Was ist Valenz?",
+   "hinten": "Das obligatorische Binden anderer Konstituenten (Mitspieler); der Begriff stammt aus der Chemie. Besonders deutlich am Verb.",
+   "folie": 56
+  },
+  {
+   "id": "fw1-v8-k19",
+   "vl": 8,
+   "vorne": "Wertigkeit: schlafen, reparieren, schenken, schneien?",
+   "hinten": "einwertig, zweiwertig, dreiwertig, nullwertig (nur expletives „es“).",
+   "folie": 57
+  },
+  {
+   "id": "fw1-v8-k20",
+   "vl": 8,
+   "vorne": "Argument oder Modifikator: Was ist obligatorisch?",
+   "hinten": "Argumente sind obligatorisch; Modifikatoren (Attribute, Adverbiale) sind weglassbar.",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v8-k21",
+   "vl": 8,
+   "vorne": "Was ist der Kopf einer Phrase?",
+   "hinten": "Das Element, das seine Eigenschaften auf die Phrase projiziert (Nomen → Nominalphrase, Verb → Verbalphrase …).",
+   "folie": 45
+  },
+  {
+   "id": "fw1-v8-k22",
+   "vl": 8,
+   "vorne": "Was ist IC-Analyse?",
+   "hinten": "Immediate constituent analysis = Konstituentenanalyse, beruht auf den Konstituententests.",
+   "folie": 25
   }
  ],
  "fragen": [
@@ -297,6 +346,265 @@
    "mehrfach": false,
    "erklaerung": "Daslement, das eine Valenz fordert, heißt Regens, das abhängige Element Dependens (F60).",
    "folie": 60
+  },
+  {
+   "id": "fw1-v8-f09",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Was ist eine Konstituente (Arbeitsdefinition der Vorlesung)?",
+   "antworten": [
+    "Eine kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter sind Konstituenten.",
+    "Ausschließlich ein Satzglied mit mindestens zwei Wörtern.",
+    "Jede beliebige Folge von Wörtern, die im Satz nebeneinander steht.",
+    "Nur das finite Verb mit seinen Ergänzungen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25: Konstituente = kohärente Wortgruppe mit syntaktischer Funktion/Bedeutung. Einzelwörter und der ganze Satz sind ebenfalls Konstituenten (F24). Nicht jede Wortfolge ist eine Konstituente.",
+   "folie": 25
+  },
+  {
+   "id": "fw1-v8-f10",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Tests zählt die Vorlesung zu den Konstituententests?",
+   "antworten": [
+    "Ersetzungsprobe",
+    "Frageprobe",
+    "Koordinationstest",
+    "Reimprobe"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 27 nennt Ersetzung, Pronominalisierung, Weglassen, Fragen, Koordination, Verschieben und Topikalisieren. Eine Reimprobe gibt es nicht.",
+   "folie": 27
+  },
+  {
+   "id": "fw1-v8-f11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Der Satz „Die Vase steht auf dem Tisch und sieht gut aus.“ zeigt, dass „steht auf dem Tisch“ und „sieht gut aus“ Konstituenten sind. Welcher Test?",
+   "antworten": [
+    "Koordinationstest",
+    "Weglassprobe",
+    "Topikalisierung",
+    "Pronominalisierung durch „sie“"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 34: Was koordiniert (mit „und“) werden kann, ist eine Konstituente. Beide Verbalphrasen sind gleichrangig verbunden.",
+   "folie": 34
+  },
+  {
+   "id": "fw1-v8-f12",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was prüft die Topikalisierung, und warum klappt sie im Deutschen?",
+   "antworten": [
+    "Sie stellt eine Konstituente ins Vorfeld vor das finite Verb; das geht wegen der V2-Stellung im Hauptsatz.",
+    "Sie ersetzt eine Konstituente durch ein Pronomen; das geht wegen der Kasusflexion.",
+    "Sie lässt eine Konstituente weg; das geht wegen der Ellipse.",
+    "Sie erfragt eine Konstituente; das geht wegen der W-Wörter."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 36: Topikalisierung ist eine besondere Umstellung. Die Konstituente wandert vor das finite Verb im Hauptsatz und besetzt das Vorfeld. Voraussetzung ist die V2-Stellung (Verb an zweiter Stelle).",
+   "folie": 36
+  },
+  {
+   "id": "fw1-v8-f13",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Warum ist die Weglassprobe nicht immer zuverlässig?",
+   "antworten": [
+    "Es können mehrere nebeneinander stehende Konstituenten gleichzeitig getilgt werden, sodass das Ergebnis täuscht.",
+    "Weil Weglassen nur bei Nomen möglich ist.",
+    "Weil Ellipsen im Deutschen grundsätzlich ungrammatisch sind.",
+    "Weil man damit nur Wörter, nie Wortgruppen testen kann."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 32: Man kann mehr als eine Konstituente zugleich tilgen, wenn sie beieinander stehen („… und Anne schenkt ? Manu ein Buch“). Dann ist nicht klar, was genau die Konstituente war.",
+   "folie": 32
+  },
+  {
+   "id": "fw1-v8-f14",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "„Der Mörder hat den Koch mit dem Messer getötet.“ Welche Aussagen stimmen?",
+   "antworten": [
+    "Der Satz ist ambig: Das Messer kann Tötungsinstrument oder Besitz des Kochs sein.",
+    "In beiden Lesarten bildet „den Koch mit dem Messer“ dieselbe Konstituente.",
+    "Die Verschiebeprobe („Den Koch mit dem Messer hat der Mörder getötet“) stützt die Lesart, in der „mit dem Messer“ zum Koch gehört.",
+    "Die Pronominalisierung „… hat ihn mit dem Messer getötet“ stützt die Lesart, in der „den Koch“ allein eine Konstituente ist."
+   ],
+   "richtig": [
+    0,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folien 39–40: Je nach Lesart ergeben sich verschiedene Konstituentenstrukturen. Gehört das Messer zum Koch, ist „den Koch mit dem Messer“ eine Konstituente (verschiebbar, erfragbar). Ist es Instrument, ist nur „den Koch“ eine Konstituente („ihn“).",
+   "folie": 40
+  },
+  {
+   "id": "fw1-v8-f15",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Nach welchem Kriterium werden Konstituenten in der Vorlesung klassifiziert (Nominalphrase, Verbalphrase …)?",
+   "antworten": [
+    "Nach der Wortart des Kopfes und der Distribution, also wo die Konstituente im Satz stehen kann.",
+    "Nach der Länge in Silben.",
+    "Nach der Position in der Wortbildung (Derivation, Komposition).",
+    "Nach dem Alter des Wortes im Sprachwandel."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 44–45: Klassifikationskriterium sind Wortarten und ihre Distribution. Konstituenten, die wie ein Nomen verteilt sind, heißen Nominalphrase mit dem Nomen als Kopf. Der Kopf projiziert seine Eigenschaften auf die Phrase.",
+   "folie": 44
+  },
+  {
+   "id": "fw1-v8-f16",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Phrasenkategorie hat „auf dem Dachboden der Villa“?",
+   "antworten": [
+    "Präpositionalphrase",
+    "Nominalphrase",
+    "Verbalphrase",
+    "Adverbphrase"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 50: Konstituenten wie „zur Miete“, „in Berlin“, „auf dem Dachboden der Villa“ enthalten eine Präposition, die einen Kasus fordert. Daher Präpositionalphrase.",
+   "folie": 50
+  },
+  {
+   "id": "fw1-v8-f17",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "„Peter gibt Anna das Buch für seine Kinder.“ Welche Zuordnung stimmt?",
+   "antworten": [
+    "Anna = Dativobjekt, das Buch = Akkusativobjekt",
+    "Anna = Akkusativobjekt, das Buch = Dativobjekt",
+    "für seine Kinder = Subjekt",
+    "gibt = Nominalphrase"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 53: Peter = Subjekt (NP), gibt = Prädikat (VP), Anna = Dativobjekt/indirektes Objekt (NP), das Buch = Akkusativobjekt/direktes Objekt (NP), für seine Kinder = Präpositionalobjekt (PP). Kategorie und Funktion korrelieren, sind aber nicht dasselbe (F52).",
+   "folie": 53
+  },
+  {
+   "id": "fw1-v8-f18",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Wie viele Mitspieler (Stellen) fordert ein nullwertiges Verb wie „schneien“?",
+   "antworten": [
+    "Keine echte Ergänzung; die Subjektstelle wird nur durch das expletive „es“ gefüllt.",
+    "Genau ein Subjekt mit Bedeutung.",
+    "Subjekt und Akkusativobjekt.",
+    "Subjekt, Dativ- und Akkusativobjekt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 57: schlafen einwertig, reparieren zweiwertig, schenken dreiwertig, schneien nullwertig. Das „es“ ist ein Pseudoaktant.",
+   "folie": 57
+  },
+  {
+   "id": "fw1-v8-f19",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Beispiele zeigen, dass auch Nicht-Verben Valenz haben?",
+   "antworten": [
+    "*Peter ist auf. – Peter ist auf dem Berg (Präposition)",
+    "*Peter ist ähnlich. – Peter ist seinem Vater ähnlich (Adjektiv)",
+    "?Peter ist Neffe. – Peter ist Herberts Neffe (Relationsnomen)",
+    "Der Hund bellt laut (Adverb)"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folien 58–59: Präpositionen, manche Adjektive und Relationsnomen (Neffe, Bruder, Onkel) eröffnen Leerstellen. Das Adverb im vierten Beispiel ist nur ein Modifikator.",
+   "folie": 58
+  },
+  {
+   "id": "fw1-v8-f20",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was unterscheidet Argumente von Modifikatoren?",
+   "antworten": [
+    "Argumente müssen obligatorisch ausgedrückt werden, Modifikatoren (Attribute, Adverbiale) nicht.",
+    "Argumente sind immer Adjektive, Modifikatoren immer Nomen.",
+    "Modifikatoren sind obligatorisch, Argumente freiwillig.",
+    "Es gibt keinen Unterschied, beide Begriffe sind Synonyme."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 61: Obligatorische Konstituenten heißen Argumente. Modifikatoren (Attribute im nominalen, Adverbiale im verbalen Bereich) sind nicht nötig; Adjektivattribute können theoretisch unendlich oft auftreten.",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v8-f21",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Warum ist „*Peter öffnet eine Tür ein Fenster.“ ungrammatisch?",
+   "antworten": [
+    "„öffnen“ ist zweiwertig; für ein drittes Objekt gibt es keine Valenzstelle.",
+    "Weil „Tür“ und „Fenster“ Femininum und Neutrum sind.",
+    "Weil das Verb im Satz an dritter Stelle steht.",
+    "Weil Akkusativobjekte nie zusammen auftreten dürfen, auch nicht koordiniert."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 67: Ein Verb bindet nur so viele Ergänzungen, wie seine Valenz fordert. Mit „und“ (Koordination) wäre „eine Tür und ein Fenster“ dagegen eine Konstituente.",
+   "folie": 67
+  },
+  {
+   "id": "fw1-v8-f22",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Welche Aussagen zum Regens und Dependens treffen zu?",
+   "antworten": [
+    "In „Er hilft ihm“ ist das Verb Regens mit zwei Dependentia.",
+    "Das Regens fordert die Valenz, das Dependens ist abhängig.",
+    "Das Dependens ist immer das Verb.",
+    "Ein Regens kann nur ein Verb sein."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 60: Das Element, das Valenz fordert, ist Regens; abhängige Elemente sind Dependentia. Regens können auch Präpositionen, Adjektive und Nomen sein (F58–59).",
+   "folie": 60
   }
  ],
  "aussagen": [
@@ -379,6 +687,46 @@
    "wahr": false,
    "erklaerung": "Der Kopf projiziert seine eigenen Eigenschaften auf die gesamte Phrase (F45).",
    "folie": 45
+  },
+  {
+   "id": "fw1-v8-a11",
+   "vl": 8,
+   "text": "Alle Konstituenten sind Satzglieder.",
+   "wahr": false,
+   "erklaerung": "Konstituenten werden oft, aber nicht immer mit Satzgliedern gleichgesetzt; auch Einzelwörter und Zwischenstufen („dem Nachbarn“) sind Konstituenten (F24).",
+   "folie": 24
+  },
+  {
+   "id": "fw1-v8-a12",
+   "vl": 8,
+   "text": "Was sich erfragen lässt, hat Konstituentenstatus.",
+   "wahr": true,
+   "erklaerung": "Frageprobe, F33.",
+   "folie": 33
+  },
+  {
+   "id": "fw1-v8-a13",
+   "vl": 8,
+   "text": "Der Satz ist die größte Einheit, die man mit den Regeln der Syntax bilden kann.",
+   "wahr": true,
+   "erklaerung": "F15 (nach Gallmann 2005).",
+   "folie": 15
+  },
+  {
+   "id": "fw1-v8-a14",
+   "vl": 8,
+   "text": "Kategorie (z. B. Nominalphrase) und syntaktische Funktion (z. B. Subjekt) sind dasselbe.",
+   "wahr": false,
+   "erklaerung": "Sie korrelieren, sind aber nicht gleichzusetzen (F52). Eine NP kann Subjekt oder Objekt sein.",
+   "folie": 52
+  },
+  {
+   "id": "fw1-v8-a15",
+   "vl": 8,
+   "text": "Das Wort „es“ bei „Es schneit“ ist ein echtes Argument mit eigener Bedeutung.",
+   "wahr": false,
+   "erklaerung": "Es ist ein expletives „es“ (Pseudoaktant); „schneien“ ist nullwertig (F57).",
+   "folie": 57
   }
  ],
  "reihen": []

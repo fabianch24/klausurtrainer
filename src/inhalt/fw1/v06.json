@@ -194,6 +194,83 @@
    "vorne": "Was ist ein **Pluraletantum**?",
    "hinten": "Nomen, das ausschließlich im Plural existiert (z. B. Eltern, Kosten, Ferien).",
    "folie": 57
+  },
+  {
+   "id": "fw1-v6-kz22",
+   "vl": 6,
+   "vorne": "Morphologie: Hauptgebiete?",
+   "hinten": "Wortbildung (neue Lemmata: Komposition, Derivation) und Flexion (neue Wortformen).",
+   "folie": 9
+  },
+  {
+   "id": "fw1-v6-kz23",
+   "vl": 6,
+   "vorne": "Flexion in einem Satz?",
+   "hinten": "Bildung von Wortformen aus einem Stamm; kategorieerhaltend (keine neue Bedeutung, keine neue Wortart).",
+   "folie": 48
+  },
+  {
+   "id": "fw1-v6-kz24",
+   "vl": 6,
+   "vorne": "Deklination vs. Konjugation?",
+   "hinten": "Deklination = Nominalflexion (Kasus, Numerus, Genus); Konjugation = Verbalflexion (Person, Numerus, Tempus, Modus, Genus verbi).",
+   "folie": 53
+  },
+  {
+   "id": "fw1-v6-kz25",
+   "vl": 6,
+   "vorne": "Kategorien der Verbalflexion?",
+   "hinten": "Person, Numerus, Tempus (synthetisch nur Präsens/Präteritum), Modus, Genus verbi (Passiv nur periphrastisch).",
+   "folie": 60
+  },
+  {
+   "id": "fw1-v6-kz26",
+   "vl": 6,
+   "vorne": "Starke vs. schwache Verben?",
+   "hinten": "Schwach: Präteritum mit -te (arbeitete). Stark: Vokalwechsel aus eigener Kraft (singen – sang – gesungen).",
+   "folie": 61
+  },
+  {
+   "id": "fw1-v6-kz27",
+   "vl": 6,
+   "vorne": "Finit vs. infinit?",
+   "hinten": "Finit: Person, Numerus, Modus markiert. Infinit: Infinitiv, Partizip I/II.",
+   "folie": 62
+  },
+  {
+   "id": "fw1-v6-kz28",
+   "vl": 6,
+   "vorne": "Fugenelement?",
+   "hinten": "Morph in Komposita zwischen Gliedern (Bauer+n+hof), meist Lauterleichterung, Grenzfall der Morphologie.",
+   "folie": 42
+  },
+  {
+   "id": "fw1-v6-kz29",
+   "vl": 6,
+   "vorne": "Frei vs. gebunden?",
+   "hinten": "Frei: als Wortform allein möglich (Haus, auf). Gebunden: nur mit anderen Morphemen (Affixe, viele Stämme).",
+   "folie": 31
+  },
+  {
+   "id": "fw1-v6-kz30",
+   "vl": 6,
+   "vorne": "Flexionsklasse?",
+   "hinten": "Gruppe von Wörtern mit demselben Flexionsparadigma (Staat, Mann, Hund …).",
+   "folie": 54
+  },
+  {
+   "id": "fw1-v6-kz31",
+   "vl": 6,
+   "vorne": "Zirkumfix?",
+   "hinten": "Umfix, das den Stamm umschließt: ge-spiel-t.",
+   "folie": 39
+  },
+  {
+   "id": "fw1-v6-kz32",
+   "vl": 6,
+   "vorne": "Suppletion?",
+   "hinten": "Wechsel des Stammes selbst: bin – ist – war; gut – besser.",
+   "folie": 37
   }
  ],
  "fragen": [
@@ -383,6 +460,280 @@
    "mehrfach": true,
    "erklaerung": "Folie 65 nutzt genau diese vier Kriterien zur systematischen Wortartenunterscheidung.",
    "folie": 65
+  },
+  {
+   "id": "fw1-v6-fz10",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Wie viele verschiedene Morpheme stecken in „schreibst“, und wie viele Silben hat das Wort?",
+   "antworten": [
+    "2 Morpheme (schreib + st), 1 Silbe",
+    "1 Morphem, 1 Silbe",
+    "2 Morpheme, 2 Silben",
+    "1 Morphem, 2 Silben"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18: Silben- und Morphemgrenzen fallen nicht zusammen. schreibst = 1 Silbe, 2 Morpheme; Rabe = 2 Silben (Ra.be), 1 Morphem. Morpheme sind keine Silben.",
+   "folie": 18
+  },
+  {
+   "id": "fw1-v6-fz11",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie definiert Wurzel (1984) das Morphem im Kern?",
+   "antworten": [
+    "Als kleinste, in ihren Vorkommen formal einheitlich identifizierbare Folge von Segmenten, der (wenigstens) eine Bedeutung/Funktion zugeordnet ist.",
+    "Als jedes Wort mit mindestens zwei Silben.",
+    "Als die kleinste Einheit ohne Bedeutung.",
+    "Als ein Satzglied."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20: Diese Definition löst Probleme der Alltagsdefinition (hat „dass“ Bedeutung? hat -en in bauen Bedeutung?). Morpheme sind wie Phoneme abstrakte Einheiten (F21).",
+   "folie": 20
+  },
+  {
+   "id": "fw1-v6-fz12",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was ist der Unterschied zwischen Morph, Morphem und Allomorph?",
+   "antworten": [
+    "Morph = konkrete Einheit; Morphem = abstrakte Einheit; Allomorphe = Realisierungsvarianten eines Morphems.",
+    "Morph = abstrakt; Morphem = konkret; Allomorph = Wortart.",
+    "Alle drei sind Synonyme.",
+    "Allomorphe sind Morpheme verschiedener Sprachen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 21–22: Zwei Morphe mit derselben Bedeutung = Allomorphie (z. B. Plural -e, -er). Ein Morph mit mehreren Bedeutungen = Polysemie/Homonymie (Bank, Kiefer).",
+   "folie": 22
+  },
+  {
+   "id": "fw1-v6-fz13",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wie nennt man das Pluralallomorph bei „Kabel“ (Plural: Kabel)?",
+   "antworten": [
+    "Nullallomorph {∅}",
+    "Umlaut",
+    "Fugenelement",
+    "Es gibt keinen Plural."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24: Auch wenn kein Segment erscheint, ist ein Nullallomorph eine von mehreren Varianten des Plurals. Singularetantum (Mehl) haben dagegen gar keinen Plural.",
+   "folie": 24
+  },
+  {
+   "id": "fw1-v6-fz14",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Inhalts- oder Funktionsmorphem? Ordne zu.",
+   "antworten": [
+    "{Haus}, {rot} und {gestern} sind Inhaltsmorpheme",
+    "{-en} (Infinitiv) und das „es“ in „es regnet“ sind Funktionsmorpheme",
+    "{un-} (Negation) und {-bar} sind Funktionsmorpheme ohne Bedeutung",
+    "{-heit} ist ein Inhaltsmorphem mit lexikalischer Bedeutung"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folien 28–29: Inhaltsmorpheme haben Bedeutung oder verändern die Bedeutung anderer (un-, -bar, -ei gehören dazu). Funktionsmorpheme haben nur grammatische Funktion (-en Infinitiv, es, -heit/-keit, bestimmte Flexionsendungen).",
+   "folie": 29
+  },
+  {
+   "id": "fw1-v6-fz15",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche der folgenden Morpheme sind gebunden?",
+   "antworten": [
+    "ver-",
+    "-lich",
+    "les- (in lesen)",
+    "Haus"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 32: Affixe (Präfixe/Suffixe) und viele Stämme sind gebunden. Haus ist ein freies Morphem.",
+   "folie": 32
+  },
+  {
+   "id": "fw1-v6-fz16",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was sind Konfixe und unikale Morpheme?",
+   "antworten": [
+    "Sonderfälle von Stämmen: Konfixe (sonder-, mega-, bio-) und unikale Morpheme (Schorn-, zimper-) kommen nicht als einfache Wortform vor.",
+    "Flexionsendungen für den Plural.",
+    "Fugenelemente in Komposita.",
+    "Zirkumfixe wie ge-…-t."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 36: Stammmorpheme kommen in der Regel als einfache Wortformen vor; Konfixe und unikale Morpheme sind die Ausnahme.",
+   "folie": 36
+  },
+  {
+   "id": "fw1-v6-fz17",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "„finden – fand – gefunden“ und „gut – besser – best“: Was zeigen die Beispiele?",
+   "antworten": [
+    "Ablaut (drei Stämme) beziehungsweise Suppletion; als Wurzel gilt per Konvention find- bzw. der Positiv gut.",
+    "Fugenelemente.",
+    "Zirkumfixe.",
+    "Nullallomorphe."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 37: Ablaut und Suppletion (bin – ist – war – gewesen) erschweren die Frage nach dem Grundmorphem. Konvention bei Verben: Form der 2. Person Plural Indikativ Präsens (findet → find-), bei Adjektiven der Positiv.",
+   "folie": 37
+  },
+  {
+   "id": "fw1-v6-fz18",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Wodurch unterscheiden sich Flexionsmorpheme von Derivationsmorphemen?",
+   "antworten": [
+    "Flexionsmorpheme ändern weder Bedeutung noch Wortart, werden syntaktisch verlangt (Kongruenz) und stehen am Wortrand nach den Derivationsmorphemen.",
+    "Flexionsmorpheme ändern immer die Wortart.",
+    "Flexionsmorpheme stehen immer vor dem Stamm.",
+    "Flexionsmorpheme gibt es nur bei Nomen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 38–41: Derivationsmorpheme ändern Bedeutung und/oder Wortart. Beispiele Flexion: schreib-st, aufgib-t.",
+   "folie": 41
+  },
+  {
+   "id": "fw1-v6-fz19",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was trifft auf Fugenelemente zu (Bauer+n+hof, Leben+s+lust)?",
+   "antworten": [
+    "Sie werden meist aus phonologischen Gründen (Lauterleichterung) eingefügt, ihre Funktion ist nicht erkennbar.",
+    "Sie markieren immer den Plural des ersten Gliedes.",
+    "Sie markieren immer den Genitiv.",
+    "Sie sind Derivationssuffixe."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 42–43: Oft hält man sie für Genitiv/Plural, das ist aber nicht der Fall (Flaschenhals: semantisch Singular; Hühnerei). Einige Affixe verlangen ein s (Gesundheitsreform, Wohnungsschlüssel).",
+   "folie": 43
+  },
+  {
+   "id": "fw1-v6-fz20",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was bedeutet Synkretismus in der Nominalflexion?",
+   "antworten": [
+    "Formenzusammenfall: Verschiedene Kasus-Numerus-Kombinationen haben dieselbe Form; kein Paradigma ist voll spezifiziert.",
+    "Eine Form hat mehrere Bedeutungen in verschiedenen Sprachen.",
+    "Das Nomen hat kein Genus.",
+    "Der Plural wird nur durch Umlaut gebildet."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 55: Feminina flektieren im Singular nicht; nur schwache Maskulina (Bär) sind im Akkusativ Singular flektiert.",
+   "folie": 55
+  },
+  {
+   "id": "fw1-v6-fz21",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Nomen, die nur im Plural vorkommen (Eltern, Leute, Ferien, Anden), heißen …",
+   "antworten": [
+    "Pluraletantum",
+    "Singularetantum",
+    "Kollektivum ohne Plural",
+    "Nullallomorphe"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 57. Singularetantum: Mehl, Sand, Reis, Hass, Liebe (Massennomen/Abstrakta).",
+   "folie": 57
+  },
+  {
+   "id": "fw1-v6-fz22",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "In „ein schneller Junge“ vs. „der schnelle Junge“ unterscheidet sich die Adjektivendung. Wovon hängt das ab?",
+   "antworten": [
+    "Von der Bestimmtheit des Artikels (Kongruenz nach Kasus, Numerus, Genus).",
+    "Vom Alter des Jungen.",
+    "Von der Satzlänge.",
+    "Von der Wortart des Verbs."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 58: Adjektive und Artikel flektieren nach Kasus, Numerus und Genus; die Adjektivflexion variiert mit dem Artikel (ein schnell-er / der schnell-e).",
+   "folie": 58
+  },
+  {
+   "id": "fw1-v6-fz23",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Verbformen sind im Deutschen finit?",
+   "antworten": [
+    "du sing-st",
+    "er arbeit-et-e",
+    "Peter hat gearbeitet (nur „gearbeitet“)",
+    "er wollte singen (nur „singen“)"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 62: Finite Formen markieren Person, Numerus und Modus. Infinitiv und Partizip II sind infinit.",
+   "folie": 62
+  },
+  {
+   "id": "fw1-v6-fz24",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Aussage zu „Flexion und Wortarten“ stimmt?",
+   "antworten": [
+    "Flektierbar sind Verben (konjugierbar) sowie Nomen, Adjektive, Artikel, Pronomen (deklinierbar); unflektierbar sind Präpositionen, Konjunktionen, Adverbien, Partikeln, Interjektionen.",
+    "Präpositionen flektieren nach dem Kasus.",
+    "Adverbien flektieren nach dem Tempus.",
+    "Alle Wörter sind flektierbar."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 65. Elemente mit identischen Flexionseigenschaften bilden Wortarten (F66).",
+   "folie": 65
   }
  ],
  "aussagen": [
@@ -481,6 +832,54 @@
    "wahr": true,
    "erklaerung": "Diese Wortarten weisen im Deutschen keinerlei Flexionsformen auf.",
    "folie": 65
+  },
+  {
+   "id": "fw1-v6-az11",
+   "vl": 6,
+   "text": "Morpheme sind kleinste Einheiten ohne Bedeutung.",
+   "wahr": false,
+   "erklaerung": "Morpheme tragen (wenigstens) eine Bedeutung/Funktion; Phoneme sind die bedeutungsunterscheidenden Einheiten ohne eigene Bedeutung.",
+   "folie": 20
+  },
+  {
+   "id": "fw1-v6-az12",
+   "vl": 6,
+   "text": "Ein Morphem kann mehrere Allomorphe haben.",
+   "wahr": true,
+   "erklaerung": "Zum Beispiel Plural -e, -er, -n, -s, Umlaut, ∅ (F21–23).",
+   "folie": 21
+  },
+  {
+   "id": "fw1-v6-az13",
+   "vl": 6,
+   "text": "Flexion bildet neue Lemmata.",
+   "wahr": false,
+   "erklaerung": "Flexion bildet Wortformen, Wortbildung bildet Lemmata (F9).",
+   "folie": 9
+  },
+  {
+   "id": "fw1-v6-az14",
+   "vl": 6,
+   "text": "Feminina flektieren im Deutschen im Singular nicht (am Nomen).",
+   "wahr": true,
+   "erklaerung": "F55.",
+   "folie": 55
+  },
+  {
+   "id": "fw1-v6-az15",
+   "vl": 6,
+   "text": "Präsens und Perfekt werden im Deutschen synthetisch gebildet.",
+   "wahr": false,
+   "erklaerung": "Nur Präsens und Präteritum sind synthetisch (F60).",
+   "folie": 60
+  },
+  {
+   "id": "fw1-v6-az16",
+   "vl": 6,
+   "text": "Wörter lassen sich anhand ihrer Flexionskategorien Wortarten zuordnen.",
+   "wahr": true,
+   "erklaerung": "F51, F66.",
+   "folie": 51
   }
  ],
  "reihen": []
