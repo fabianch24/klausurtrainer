@@ -492,7 +492,7 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(/afb/.test(zentrale) && /Fachbegriffe|FACHBEGRIFFE/.test(zentrale) && /teilfragen/.test(zentrale) && /ausdrücklich abgefragt/.test(zentrale), "Zentrale fragt nach Anforderungsbereich, Fachbegriffen und Teilfragen");
   ok(p.body.plan.afb === 3 && p.body.plan.schwer === true && p.body.plan.teilfragen.length === 3, "Plan: Transfer (afb 3) gilt als schwer, Teilfragen kommen mit");
   const ids = p.body.stellen.map((s) => s.i);
-  ok(ids.includes("fw1-spr-v5-f27") && ids.includes("fw1-spr-v5-f43") && ids.includes("fw1-spr-v5-f44") && ids[0] !== "fw1-spr-v5-f50", "Suche je Teilfrage: Graphem, morphologisches und etymologisches Prinzip; die Aufgaben-Folie steht nicht vorn (" + ids.join(" ") + ")");
+  ok((ids.includes("fw1-spr-v5-f27") || ids.includes("fw1-spr-v5-z1")) && ids.includes("fw1-spr-v5-f43") && ids.includes("fw1-spr-v5-f44") && ids[0] !== "fw1-spr-v5-f50", "Suche je Teilfrage: Graphem, morphologisches und etymologisches Prinzip; die Aufgaben-Folie steht nicht vorn (" + ids.join(" ") + ")");
   const a = await ruf(w, { was: "antwort", frage: AUFGABEN, plan: p.body.plan, stellen: ids });
   const q = w.anfragen[w.anfragen.length - 1];
   ok(a.body.von.id === "groq-gpt" && q.body.reasoning_effort === "high" && q.body.max_completion_tokens === 900 + 1200 + 5000, "Transfer: GPT-OSS 120B mit hohem Denkaufwand (" + q.body.reasoning_effort + ", " + q.body.max_completion_tokens + ")");

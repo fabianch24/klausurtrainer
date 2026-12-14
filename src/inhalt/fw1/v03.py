@@ -3,6 +3,11 @@ from hilfe import einheit
 E = einheit("fw1", 3)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Phon, Phonem, Allophon** unterscheiden; Schreibweise [ ] und / /; Minimalpaar als Test; kontextuelle vs. freie Allophonie, z. B. Ich-/Ach-Laut (F16–26).
+- **Phonologische Prozesse**: Elision, Epenthese, Assimilation (regressiv/progressiv), Dissimilation, Metathese (F32–42).
+- **Auslautverhärtung**: stimmhafte Obstruenten werden am Silbenende stimmlos; zugrundeliegendes Phonem bestimmen (Hund – Hunde) (F44–46).
+
 ### Phon, Phonem, Allophon
 - Ein **Phonem** ist kein Laut, sondern eine abstrakte Einheit: eine **Klasse von Phonen mit derselben Funktion** (F20).
 - **Test**: Gibt es ein **Minimalpaar** (Dichter – Richter, Wald – Wand), sind die beiden Laute Phoneme. Die Aussprachen von „China“ ändern die Bedeutung nicht, also sind es keine verschiedenen Phoneme (F21).

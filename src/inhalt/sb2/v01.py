@@ -4,6 +4,10 @@ E = einheit("sb2", 1)
 # Entfallene IDs (nicht neu vergeben): sb2-v1-k10, sb2-v1-k11, sb2-v1-k12, sb2-v1-k13, sb2-v1-a04, sb2-v1-a05, sb2-v1-a06, sb2-v1-04, sb2-v1-06, sb2-v1-07
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- Die **vier Kompetenzbereiche** der KMK-Standards für die Lehrerbildung (2004) nennen: Unterrichten, Erziehen, Beurteilen, Innovieren, mit insgesamt 11 Kompetenzen (F7–9).
+- Konkrete Beispiele aus dem Schulalltag dem richtigen Kompetenzbereich zuordnen.
+
 ### Bildungswissenschaften und KMK-Standards
 - Bildungswissenschaften befassen sich mit **Bildungs- und Erziehungsprozessen, Bildungssystemen und deren Rahmenbedingungen** (KMK, 2004, S. 4). Beteiligt sind Erziehungswissenschaft, Pädagogische Psychologie sowie Soziologie und Politikwissenschaft (F7).
 - Die KMK formuliert **vier Kompetenzbereiche mit insgesamt 11 Kompetenzen**: Unterrichten, Erziehen, Beurteilen, Innovieren (F8).

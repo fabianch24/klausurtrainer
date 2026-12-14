@@ -39,8 +39,11 @@ function starteLektion(cfg) { // cfg: { pid, titel, art, schritte, key?, danach?
   S.ergebnis = null; ls.set("kt-pid", cfg.pid); bildlaufMerken(); S.bildlaufAus = true; // ab 5.56: nach der Lektion zurück an dieselbe Stelle im Pfad
   wechsel(() => { render(); window.scrollTo(0, 0); });
 }
-function startePfadLektion(p, E, l) {
+function startePfadLektion(p, E, l, ohneLesen) {
   if (l.typ === "recap") return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr });
+  // ab 6.21: Zuerst die Zusammenfassung der Vorlesung lesen (einmal je Vorlesung und Sitzung), dann die Fragen.
+  const vk = E.mid + "|" + E.nr;
+  if (!ohneLesen && E.v.recap && vorlesenAn() && l.typ !== "karten" && !S.vorgelesen.has(vk)) { S.vorgelesen.add(vk); return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr, danach: l.lid }); }
   starteLektion({ pid: p.id, titel: l.titel, art: l.typ, schritte: lektionSchritte(l), key: lektKey(E.mid, E.nr, l.lid), unter: "Vorlesung " + E.nr + " · " + E.titel });
 }
 const akt = () => (S.lektion ? S.lektion.queue[0] : null);
@@ -210,13 +213,15 @@ function sammleStempel() {
   for (const id of ["frueh", "nacht"]) if (S.profil.abz[id] === 0) { S.profil.abz[id] = jetzt(); neu.push(STEMPEL.find((x) => x.id === id)); }
   return [...neu, ...pruefeStempel(false)];
 }
-function recapGelesen(p, E) {
+function recapGelesen(p, E, danach) {
   const key = lektKey(E.mid, E.nr, "ue");
   if (!S.prog.lekt[key]) {
     S.prog.lekt[key] = { t: jetzt(), p: 100 };
     buche(XP.recap); questPruefen(); pruefeStempel(false);
     speichern([E.mid], false, true); toast("+" + XP.recap + " XP · Überblick gelesen");
   }
+  const l = danach && E.lektionen.find((x) => x.lid === danach);
+  if (l) return startePfadLektion(p, E, l, true);
   geh("pruefung", { pid: p.id });
 }
 

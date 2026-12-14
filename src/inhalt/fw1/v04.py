@@ -3,6 +3,13 @@ from hilfe import einheit
 E = einheit("fw1", 4)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Silbenaufbau**: Ansatz, Nukleus, Koda; Nukleus + Koda = Reim (F12–23).
+- **Regeln**: komplexe Koda → einfacher Nukleus; Ausnahme koronale Obstruenten; Ansatzmaximierung; Sonoritätsabfolgebeschränkung und -hierarchie; Affrikaten (F28–42).
+- **Ambisyllabizität** (Silbengelenk, z. B. Kippe) (F45–46).
+- **Andere Sprachen**: Hawaiianisch und Japanisch (Moren), Vokalharmonie im Türkischen (F48–51).
+- Silbenstrukturen und mögliche/unmögliche Wörter **selbst bestimmen** können (Übungsaufgaben F55).
+
 ### Die Silbe
 - Die Silbe gilt als **kleinste suprasegmentale Sprecheinheit**. Prosodische Struktur bildet Domänen für Regeln: Auslautverhärtung in Mund `[mʊnt]`, aber Mun.des `[mʊndəs]` (F12–13).
 - Jede Silbe hat mindestens einen **Nukleus** (Silbenkern, meist ein Vokal): Be.a `[beː.a]` (F13).

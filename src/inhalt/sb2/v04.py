@@ -3,6 +3,11 @@ from hilfe import einheit
 E = einheit("sb2", 4)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Bildung als Allheilmittel?**: individuelle und gesellschaftliche Ziele, Zielkonflikte, kein perfektes Bildungssystem (F7–13).
+- **Bildungs- und Sozialpolitik**: komplementär vs. substituierend; liberale, konservative, sozialdemokratische Wohlfahrtsstaaten; De-Kommodifizierung und Stratifizierung (F16–26).
+- **Varieties of Capitalism**: liberale vs. koordinierte Marktwirtschaften; generelle vs. spezifische Qualifikation; institutionelle Komplementaritäten (F39–51).
+
 ### Bildung als Allheilmittel?
 - Bildung wirkt vielfach positiv (F7): **individuell** höhere Löhne (Mincer, 1958), bessere Arbeitsbedingungen und geringere Arbeitslosigkeit (duale Ausbildung → geringe Jugendarbeitslosigkeit, Breen, 2005), mehr politische Partizipation (Mettler, 2002), sozialer Aufstieg, höhere Lebenserwartung. **Gesellschaftlich** mehr Wachstum (Barro, 2001), Zusammenhalt (Green et al., 2006), stabilere Demokratien.
 - Aber es gibt **immer Zielkonflikte**:

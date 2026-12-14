@@ -1271,3 +1271,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .fehl-rueck summary { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; list-style: none; }
 .fehl-rueck summary::-webkit-details-marker { display: none; }
 .fehl-rueck summary svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+/* ab 6.21: Schalter im Lernpfad (Zusammenfassung vor den Fragen, Karteikarten) */
+.pfad-opt { display: grid; gap: 8px; margin: 6px 0 10px; padding: 10px 12px; border: 1px solid var(--linie-2); border-radius: 12px; background: var(--blatt-2); }
+.pfad-opt label { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .92rem; }

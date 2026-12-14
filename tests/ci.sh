@@ -42,5 +42,6 @@ if [ "$ART" = "voll" ]; then
   node tests/einstufung_test.js # Einstufung „Kann ich schon“ (ab 6.02)
   node tests/leiter_test.js # Wissensleiter (ab 6.07)
   node tests/merken_test.js # Merken und Merkliste (ab 6.12)
+  node tests/lesen_test.js # Zusammenfassung vor den Fragen, Karten ausblendbar (ab 6.21)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

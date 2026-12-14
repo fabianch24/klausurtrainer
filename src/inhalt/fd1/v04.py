@@ -3,6 +3,13 @@ from hilfe import einheit
 E = einheit("fd1", 4)
 
 E.recap("""
+### Klausurrelevant: Das musst du können
+- **Leseflüssigkeit** besteht aus Geschwindigkeit, Genauigkeit (bis ca. 5 Verlesungen auf 100 Wörter) und Prosodie (F3).
+- Warum sie fürs **Verstehen** zählt: Wortüberlegenheitseffekt, Sichtwortschatz (F6–17).
+- **Diagnose**: standardisiert (Lesequotient, 100 = Durchschnitt) vs. informell (Lautleseprotokoll) (F10–14).
+- **Förderung**: Wiederholtes Lesen, Modell, Kontrolle und Korrektur; Lautlesetandem (F17–20).
+- **Lesbarkeit** von Texten: Wortlänge, Satzlänge, Wortfrequenz, LIX; Texte auswählen, vereinfachen, vorentlasten (F21–28).
+
 ### Was Leseflüssigkeit ausmacht
 :::dreieck Drei Dimensionen der Leseflüssigkeit nach Rasinski (2004) (F3–5)
 Geschwindigkeit
