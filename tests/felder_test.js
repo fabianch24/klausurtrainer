@@ -1,0 +1,88 @@
+// Feldermodell-Trainer (ab 6.22): Zuordnen mit Rückmeldung, Nebensatz-Runde, Probeaufgabe mit drei Sätzen, Auswertung.
+// Aufruf: node tests/felder_test.js (Testseite auf Port 8770, siehe tests/start.sh)
+const { chromium } = require('playwright');
+const { ueberlauf } = require('./layout');
+const URL = process.env.KT_URL || 'http://localhost:8770/';
+let fehlerZahl = 0;
+const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
+const k = (x) => `[data-k="${x}"]`;
+const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!r.length, was + ' ohne Überlauf' + (r.length ? ': ' + r.slice(0, 3).join(' | ') : '')); };
+// Alle Bausteine der aktuellen Teilaufgabe richtig (oder, mit falsch=true, alle ins Mittelfeld) ablegen
+async function ordne(p, falsch) {
+  for (let n = 0; n < 30; n++) {
+    const chip = await p.$('[data-k="felder-pool"] .ft-chip'); if (!chip) break;
+    const f = falsch ? 'MF' : await chip.getAttribute('data-r');
+    await chip.click(); await p.click(k('ffeld-los-' + f));
+  }
+}
+(async () => {
+  const b = await chromium.launch();
+  for (const breite of [360, 1280]) {
+    const w = breite + ' px';
+    const ctx = await b.newContext({ viewport: { width: breite, height: 900 }, deviceScaleFactor: 1 });
+    await ctx.addInitScript(() => { window.__kt_test = true; });
+    const p = await ctx.newPage(), fehler = [];
+    p.on('pageerror', (e) => fehler.push(e.message));
+    await p.goto(URL); await p.waitForSelector(k('tagesfrage'));
+    const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => (x.module || []).includes('fw1-spr')).id);
+    await p.evaluate((id) => window.__kt.geh('pruefung', { pid: id }), pid);
+    await p.waitForSelector(k('felder-start'));
+    ok(true, w + ': Knopf „Feldermodell-Trainer“ auf der Prüfungsseite');
+    await p.click(k('felder-start')); await p.waitForSelector(k('felder-V2'));
+    ok(!!(await p.$(k('felder-V1'))) && !!(await p.$(k('felder-VL'))) && !!(await p.$(k('felder-probe'))), w + ': V2, V1, VL und Probeaufgabe zur Wahl');
+    await layout(p, w + ': Startseite');
+    // Training V2: erster Satz, ein Fehlgriff, dann richtig
+    await p.click(k('felder-V2')); await p.waitForSelector(k('felder-tafel'));
+    ok((await p.$$('[data-k="felder-tafel"] .ft-feld')).length === 5, w + ': fünf Felder');
+    await layout(p, w + ': Satz');
+    const erstes = await p.$('[data-k="felder-pool"] .ft-chip'); const richtig = await erstes.getAttribute('data-r');
+    const falsch = richtig === 'NF' ? 'VF' : 'NF';
+    await erstes.click(); await p.click(k('ffeld-los-' + falsch));
+    ok(!!(await p.$(k('felder-meldung'))), w + ': falsches Feld gibt einen Hinweis');
+    await layout(p, w + ': Hinweis');
+    await p.click(k('ffeld-los-' + richtig));
+    ok(!(await p.$(k('felder-meldung'))), w + ': richtiges Feld nimmt den Baustein auf');
+    await ordne(p);
+    await p.waitForSelector(k('felder-loesung'));
+    ok(/Geschafft, mit 1 Fehlgriff/.test(await p.textContent(k('felder-loesung'))), w + ': Lösung mit Erklärung und einem Fehlgriff');
+    await layout(p, w + ': Erklärung');
+    // Alle V2-Sätze (mit Nebensatz-Runden) durchspielen
+    const gesamt = await p.evaluate(() => window.__kt.S.module['fw1-spr'].felder.filter((x) => x.typ === 'V2').length);
+    for (let n = 0; n < 40; n++) {
+      if (await p.$(k('felder-ende'))) break;
+      await p.click(k('felder-weiter')); 
+      if (await p.$(k('felder-ende'))) break;
+      await p.waitForSelector(k('felder-pool')); await ordne(p); await p.waitForSelector(k('felder-loesung'));
+    }
+    await p.waitForSelector(k('felder-ende'));
+    const t = await p.textContent(k('felder-ende'));
+    ok(new RegExp('von ' + gesamt + ' Sätzen fehlerfrei').test(t), w + ': Ergebnis „von ' + gesamt + ' Sätzen fehlerfrei“ (' + t.replace(/\s+/g, ' ').slice(0, 60) + ')');
+    await layout(p, w + ': Ergebnis');
+    // Probeaufgabe
+    await p.click(k('felder-andere')); await p.waitForSelector(k('felder-probe'));
+    await p.click(k('felder-probe')); await p.waitForSelector(k('felder-tafel'));
+    ok(/Probeaufgabe · Satz 1 von 3/.test(await p.textContent(k('felder-satz'))), w + ': Probeaufgabe mit drei Sätzen');
+    for (let n = 0; n < 12; n++) {
+      await ordne(p, false);
+      if (!(await p.$(k('felder-weiter')))) break;
+      await p.click(k('felder-weiter'));
+      if (await p.$(k('felder-ende'))) break;
+    }
+    await p.waitForSelector(k('felder-ende'));
+    const te = (await p.textContent(k('felder-ende'))).replace(/\s+/g, ' ');
+    const m = te.match(/(\d+) von (\d+) Zuordnungen richtig/);
+    ok(m && m[1] === m[2], w + ': Probeaufgabe richtig gelöst: ' + (m ? m[0] : te.slice(0, 80)));
+    await layout(p, w + ': Auswertung der Probeaufgabe');
+    // Probeaufgabe mit allem im Mittelfeld: Fehler werden rot markiert
+    await p.click(k('felder-nochmal')); await p.waitForSelector(k('felder-tafel'));
+    for (let n = 0; n < 12; n++) { await ordne(p, true); if (!(await p.$(k('felder-weiter')))) break; await p.click(k('felder-weiter')); if (await p.$(k('felder-ende'))) break; }
+    await p.waitForSelector(k('felder-ende'));
+    ok((await p.$$('.ft-chip.falsch')).length > 0, w + ': falsch gesetzte Bausteine sind markiert');
+    await layout(p, w + ': Auswertung mit Fehlern');
+    ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
+    await ctx.close();
+  }
+  await b.close();
+  console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Feldermodell-Trainer: alles ok');
+  process.exit(fehlerZahl ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(1); });

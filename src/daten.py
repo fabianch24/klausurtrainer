@@ -108,6 +108,12 @@ def modul(kz):
         if nr in vls:
             jm = json.load(open(pfad, encoding="utf-8"))
             vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
+    # Feldermodell-Trainer (ab 6.22, nur FW1): Sätze mit ihren topologischen Feldern, src/inhalt/<kz>/felder.json
+    pf = os.path.join(ordner, "felder.json")
+    if os.path.exists(pf):
+        jf = json.load(open(pf, encoding="utf-8"))
+        m["felder"] = [{**x, "teile": [[ausschreiben(t), f] for t, f in x["teile"]], "erkl": ausschreiben(x["erkl"]),
+                        **({"ns": {**x["ns"], "teile": [[ausschreiben(t), f] for t, f in x["ns"]["teile"]], "erkl": ausschreiben(x["ns"]["erkl"])}} if x.get("ns") else {})} for x in jf["saetze"]]
     # Semesterüberblick (ab 5.72, werkzeug/vorlesung/semester.mjs): ein Überblick über das ganze Fach
     pfad = os.path.join(ordner, "semester.json")
     if os.path.exists(pfad):

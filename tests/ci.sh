@@ -43,5 +43,6 @@ if [ "$ART" = "voll" ]; then
   node tests/leiter_test.js # Wissensleiter (ab 6.07)
   node tests/merken_test.js # Merken und Merkliste (ab 6.12)
   node tests/lesen_test.js # Zusammenfassung vor den Fragen, Karten ausblendbar (ab 6.21)
+  node tests/felder_test.js # Feldermodell-Trainer (ab 6.22)
 fi
 echo "Alle Prüfungen bestanden ($ART)."
