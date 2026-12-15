@@ -1806,6 +1806,22 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-14T17:35"
+  },
+  "1iqHLQWUxK0aJKE4gkvdmUrcN-fWPCK-o": {
+   "name": "BWA_KindheitJugend_FINAL.pdf",
+   "ort": "BW-A Sb2/Vorlesungen",
+   "ergebnis": "einheit",
+   "nr": 10,
+   "titel": "Kindheit und Jugend",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb2/v10.json",
+    "material/sb2-v10.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-15T10:16"
   }
  }
 }

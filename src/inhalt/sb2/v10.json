@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "nr": 10,
+  "titel": "Kindheit und Jugend",
+  "datum": "",
+  "datei": "BW-A Sb2/Vorlesungen/BWA_KindheitJugend_FINAL.pdf",
+  "folien": 30,
+  "erstellt": "2026-12-15",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "groq/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Kindheit als soziale Konstruktion\nKindheit ist keine universelle biologische Tatsache, sondern **sozial hergestellt** und von Zeit, Ort, Klasse, Geschlecht sowie Migration abhängig (F7, F8). Historisch entwickelte sich der Begriff nach Philippe Ariès erst mit Schulpflicht und bürgerlicher Familie im Übergang zur Moderne, während deMause Kindheit als Fortschrittsgeschichte beschreibt (F7). Im 19. und 20. Jahrhundert wurde Kindheit durch zwei Hauptprozesse geformt (F9):\n- **Scholarisierung**: Schule agiert als strukturierende Instanz mit Leistungsnormen und Selektionslogik.\n- **Familialisierung**: Aufwachsen verlagert sich primär in die Kleinfamilie, Eltern tragen die Verantwortung.\n\n:::vergleich Historische Perspektiven (F7)\n# Philippe Ariès (1960)\n- Kindheit existierte im Mittelalter nicht als eigene Lebensphase\n- Kulturell 'erfunden' durch Schulpflicht & Familie\n- Zunehmende Kontrolle durch Institutionen\n# Lloyd deMause (1974)\n- Fortschrittsgeschichte\n- Entwicklung von Vernachlässigung zu Empathie\n- Kritik: Eurozentrisches Denken\n:::\n\n### Jugend, Moratorium und Identität\nJugend gilt als historisch variable und gesellschaftlich konstruierte Lebensphase (F11). Nach **Siegfried Bernfeld** zeichnet sie sich durch Unruhe, Verwirrung, aber auch Energie und Freiraum aus (F12). **Erik H. Erikson** konzeptualisiert die Adoleszenz als **Moratorium**: ein gesellschaftlich gebilligter Aufschub der vollen Verantwortung zum Erproben verschiedener Identitäten (F13).\n\n:::kette Stufenmodell der Adoleszenz nach Erikson (F13)\nSchulalter :: Kompetenz vs. Minderwertigkeit\n-> Übergang zur Jugend\nAdoleszenz :: Identität vs. Identitätsdiffusion (Moratorium)\n-> Übergang zum Erwachsensein\nFrühes Erwachsensein :: Intimität vs. Isolierung\n:::\n\n### Generationsbeziehungen und Generationsverhältnisse\nNach Helsper et al. unterscheidet man zwei Ebenen von Generation (F17):\n- **Generationsbeziehungen**: Mikrosoziale Ebene (naturwüchsig in der Familie, professionalisiert in der Schule).\n- **Generationsverhältnisse**: Makrosoziale Lagerung einer Generation im Verhältnis zur Gesellschaft.\n\nProtestformen wie HipHop in den 1990ern oder GenZ-Aktivismus in den 2020ern spiegeln brüchig erlebte Generationsverhältnisse wider (F17, F21). Nach **Oevermann** ist Jugendprotest und Rebellion entwicklungsnotwendig und **funktional** für die Individuation (F18, F21).\n\n:::vergleich Vergleich von Jugendprotesten (F17)\n# HipHop (1990er)\n- Peer-Kultur der Ausgegrenzten (Straße/Musik)\n- Reaktion auf Rassismus, Armut & Nichtanerkennung\n- Ausgelagert aus der Schule\n# GenZ regelt (2020er)\n- Uni-Streiks & digitaler Aktivismus\n- Reaktion auf Klimakrise, Prekariat & Nicht-Repräsentation\n- Protest als kollektives Moratorium\n:::\n\n### Ungleichheit, Institutionen und Antinomien\nInstitutionen wie Schulen stehen vor **pädagogischen Antinomien** (unauflösbaren Spannungen wie Autonomie vs. Heteronomie oder Nähe vs. Distanz) (F24). Pädagogische Professionalität bedeutet das reflektierte Austarieren dieser Spannungen (F26). Das Fehlen relevanter Lebenswelten im Lehrplan (z.B. Diskussion um Haftbefehl im Unterricht) verweist nach Miranda Fricker auf **Epistemic Injustice** (epistemische Ungerechtigkeit) (F25).",
+ "karten": [
+  {
+   "id": "sb2-v10-k01",
+   "vl": 10,
+   "vorne": "Was bedeutet **Scholarisierung** der Kindheit?",
+   "hinten": "Die Durchstrukturierung des Aufwachsens durch die Schule und deren Normen. Scholarisierung",
+   "folie": 9,
+   "paar": [
+    "Scholarisierung",
+    "Durchstrukturierung des Aufwachsens durch die Schule"
+   ]
+  },
+  {
+   "id": "sb2-v10-k02",
+   "vl": 10,
+   "vorne": "Was bedeutet **Familialisierung** der Kindheit?",
+   "hinten": "Das Aufwachsen vorwiegend in der Kleinfamilie und die Verantwortlichmachung der Eltern. Familialisierung",
+   "folie": 9,
+   "paar": [
+    "Familialisierung",
+    "Verlagerung des Aufwachsens in die verantwortliche Kleinfamilie"
+   ]
+  },
+  {
+   "id": "sb2-v10-k03",
+   "vl": 10,
+   "vorne": "Was meint die **Custodialfunktion** von Schule?",
+   "hinten": "Die Beaufsichtigungs- und Versorgungsfunktion über den reinen Unterricht hinaus. Custodialfunktion",
+   "folie": 9,
+   "paar": [
+    "Custodialfunktion",
+    "Beaufsichtigung und soziale Fürsorge durch die Schule"
+   ]
+  },
+  {
+   "id": "sb2-v10-k04",
+   "vl": 10,
+   "vorne": "Was versteht Erikson unter dem **Moratorium der Adoleszenz**?",
+   "hinten": "Ein gesellschaftlich gebilligter Aufschub der vollen Verantwortung zur Identitätserprobung. Moratorium",
+   "folie": 13,
+   "paar": [
+    "Moratorium",
+    "Gesellschaftlicher Aufschub der vollen Verantwortung"
+   ]
+  },
+  {
+   "id": "sb2-v10-k05",
+   "vl": 10,
+   "vorne": "Was bezeichnet der Begriff **Möglichkeitsraum**?",
+   "hinten": "Das Zusammenwirken erfahrener gesellschaftlicher Anordnungen und individueller Biografie. Möglichkeitsraum",
+   "folie": 14,
+   "paar": [
+    "Möglichkeitsraum",
+    "Zusammenwirken gesellschaftlicher Anordnungen und Biografie"
+   ]
+  },
+  {
+   "id": "sb2-v10-k06",
+   "vl": 10,
+   "vorne": "Was definiert **Generationsbeziehungen** nach Helsper?",
+   "hinten": "Interaktionale Beziehungen zwischen Generationen in Familie oder Schule. Generationsbeziehungen",
+   "folie": 17,
+   "paar": [
+    "Generationsbeziehungen",
+    "Interaktionen zwischen den Generationen in Familie/Schule"
+   ]
+  },
+  {
+   "id": "sb2-v10-k07",
+   "vl": 10,
+   "vorne": "Was definiert **Generationsverhältnisse** nach Helsper?",
+   "hinten": "Die gesellschaftliche und politische Lagerung einer Generation im Kollektiv. Generationsverhältnisse",
+   "folie": 17,
+   "paar": [
+    "Generationsverhältnisse",
+    "Gesellschaftliche und politische Lagerung einer Generation"
+   ]
+  },
+  {
+   "id": "sb2-v10-k08",
+   "vl": 10,
+   "vorne": "Was bezeichnet **Epistemic Injustice** nach Miranda Fricker?",
+   "hinten": "Die Abwertung und Nicht-Anerkennung des Wissens und der Erfahrung bestimmter Gruppen. Epistemic Injustice",
+   "folie": 25,
+   "paar": [
+    "Epistemic Injustice",
+    "Erkenntnismäßige Benachteiligung und Abwertung von Erfahrung"
+   ]
+  },
+  {
+   "id": "sb2-v10-k09",
+   "vl": 10,
+   "vorne": "Was bedeuten **pädagogische Antinomien** nach Helsper und Hummrich?",
+   "hinten": "Unauflösbare Grundspannungen schulischen und pädagogischen Handelns. Pädagogische Antinomien",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v10-k10",
+   "vl": 10,
+   "vorne": "Welche Rolle spielen **Peers** (Gleichaltrige) im Jugendalter?",
+   "hinten": "Sie sind eine unersetzliche Sozialisationsinstanz zur Erprobung von Gleichheit. Peer-Beziehungen",
+   "folie": 19
+  },
+  {
+   "id": "sb2-v10-k11",
+   "vl": 10,
+   "vorne": "Welche Kernthese vertrat **Philippe Ariès** zur Geschichte der Kindheit?",
+   "hinten": "Kindheit existierte im Mittelalter nicht und wurde erst in der Moderne 'erfunden'. Kulturelle Konstruktion der Kindheit",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v10-k12",
+   "vl": 10,
+   "vorne": "Welche Sichtweise prägte **Lloyd deMause** bezüglich der Geschichte der Kindheit?",
+   "hinten": "Kindheit als Fortschrittsgeschichte von grausamer Vernachlässigung zu Empathie. Fortschrittserzählung der Kindheit",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v10-k13",
+   "vl": 10,
+   "vorne": "Welche Haltung vertritt **Karl Mannheim** in seiner Generationentheorie?",
+   "hinten": "Gemeinsame prägende gesellschaftliche Erfahrungen begründen eine Generationslagerung. Generationentheorie",
+   "folie": 21
+  },
+  {
+   "id": "sb2-v10-k14",
+   "vl": 10,
+   "vorne": "Wie beurteilt **Oevermann** die Rebellion von Jugendlichen?",
+   "hinten": "Rebellion ist nicht pathologisch, sondern eine funktional notwendige Aufgabe der Adoleszenz. Funktionalität der Rebellion",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v10-k15",
+   "vl": 10,
+   "vorne": "Wieviel Prozent der Jugendlichen haben laut Shell-Jugendstudie 2024 Angst vor dem Klimawandel?",
+   "hinten": "81 Prozent der befragten Jugendlichen. 81 %",
+   "folie": 2
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb2-v10-f01",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welcher Prozess beschreibt laut den Vorlesungsfolien die Ausweitung schulischer Auslese- und Leistungsmuster auf die Kindheit im 19. und 20. Jahrhundert?",
+   "antworten": [
+    "Scholarisierung",
+    "Familialisierung",
+    "Individuation",
+    "Moratorium"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Scholarisierung bezeichnet das Erstarken der Schule als strukturierende Instanz mit eigenen Selektionslogiken. Familialisierung bezeichnet dagegen den Rückzug ins Kleinfamilienmuster.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v10-f02",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Nach welchem Theoretiker existierte Kindheit im Mittelalter noch nicht als eigenständige Lebensphase?",
+   "antworten": [
+    "Philippe Ariès",
+    "Lloyd deMause",
+    "Siegfried Bernfeld",
+    "Karl Mannheim"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Philippe Ariès stellte 1960 die These auf, dass Kindheit erst in der Neuzeit kulturell erfunden wurde. deMause sieht es als Fortschrittsgeschichte, Bernfeld befasste sich mit Jugend.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v10-f03",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Wie unterscheiden Helsper et al. zwischen 'Generationsbeziehungen' und 'Generationsverhältnissen'?",
+   "antworten": [
+    "Generationsbeziehungen betreffen konkrete Interaktionen (z. B. Familie/Schule), Generationsverhältnisse betreffen die gesellschaftliche Lagerung einer Altersgruppe.",
+    "Generationsbeziehungen beschreiben politische Konflikte, während Generationsverhältnisse rein familiäre Bindungen umfassen.",
+    "Generationsbeziehungen betreffen ausschließlich Gleichaltrige (Peers), während Generationsverhältnisse das Lehrkräfte-Schüler-Verhältnis beschreiben.",
+    "Generationsbeziehungen sind gesetzlich verankert, während Generationsverhältnisse zufällige Kontakte beschreiben."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Generationsbeziehungen beziehen sich auf die Mikroebene von Interaktionen in Schule oder Familie, wohingegen Generationsverhältnisse die makrosoziale Verortung einer Generation betreffen.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v10-f04",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Warum bezeichnet Oevermann jugendliche Rebellion als 'funktional'?",
+   "antworten": [
+    "Weil Konflikt und Abgrenzung notwendige Voraussetzungen für die Individuation und Selbstfindung darstellen.",
+    "Weil Rebellion der Schule hilft, störende Jugendliche frühzeitig zu selektieren.",
+    "Weil Jugendliche dadurch lernen, sich den gesellschaftlichen Leistungsnormen anzupassen.",
+    "Weil Rebellion ein pathologisches Symptom unzureichender Erziehung darstellt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Oevermann betont, dass Rebellion keine Fehlentwicklung ist, sondern eine entwicklungsnotwendige Funktion zur Ablösung und Profilierung besitzt.",
+   "folie": "18–21"
+  },
+  {
+   "id": "sb2-v10-f05",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Die 15-jährige Sarah schwänzt gelegentlich den Unterricht, um sich mit ihrer Jugendgruppe politisch für Umweltschutz einzusetzen. Die Schulleitung reagiert primär mit Verweisen und Hausverboten. Welcher Konflikt im Generationsverhältnis zeigt sich hier?",
+   "antworten": [
+    "Die Institution beantwortet ein adoleszentes Moratorium mit Kriminalisierung und Aufrechterhaltung der institutionellen Logik.",
+    "Die Schule unterstützt Sarahs Ablösungsprozess optimal durch Förderung von Autonomie.",
+    "Sarah leidet unter fehlenden Peer-Beziehungen und sucht Anschluss bei Erwachsenen.",
+    "Es handelt sich um eine gelungene Scholarisierung ohne Anzeichen von Spannungsfeldern."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Fall illustriert das in den Folien beschriebene Phänomen, dass Bildungsinstitutionen auf jugendlichen Protest oft mit disziplinarischen Mitteln reagieren, statt ihn als Moratorium aufzugreifen.",
+   "folie": "21–22"
+  },
+  {
+   "id": "sb2-v10-f06",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Grundschullehrer möchte Liedtexte des Rapper Haftbefehl im Unterricht analysieren, um die Lebenswelt marginalisierter Schüler aufzugreifen. Kolleginnen lehnen dies als 'unzivilisiert' ab. Welcher Begriff nach Miranda Fricker beschreibt diese Ablehnung?",
+   "antworten": [
+    "Epistemic Injustice",
+    "Adoleszentes Moratorium",
+    "Scholarisierung",
+    "Custodialfunktion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Epistemic Injustice (epistemische Ungerechtigkeit) liegt vor, wenn den Erfahrungen und Perspektiven bestimmter marginalisierter Gruppen die Bildungswürdigkeit abgesprochen wird.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v10-f07",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft fordert von Schülerinnen und Schülern Selbstständigkeit beim Erarbeiten eines Projekts, greift jedoch sofort streng ein, sobald eigene Wege gewählt werden. Welche Antinomie nach Helsper/Hummrich zeigt sich hier?",
+   "antworten": [
+    "Autonomie vs. Heteronomie",
+    "Nähe vs. Distanz",
+    "Homogenisierung vs. Differenzierung",
+    "Allgemeinbildung vs. Brauchbarkeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Spannungsfeld zwischen der Aufforderung zur Selbstbestimmung (Autonomie) und der gleichzeitigen Fremdbestimmung (Heteronomie) beschreibt genau diese Antinomie.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v10-f08",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Jugendlichen-Zentrum bietet Kindern aus einem sozial benachteiligten Stadtteil Räume für Musikprojekte ohne Notendruck. Welcher Aspekt von Möglichkeitsräumen wird hier angesprochen?",
+   "antworten": [
+    "Erfahrung von Anerkennung, Zugehörigkeit und Empowerment außerhalb selektiver Leistungsnormen.",
+    "Durchsetzung der schaffenden Scholarisierung im Freizeitbereich.",
+    "Herstellung absoluter Homogenisierung durch institutionelle Vorgaben.",
+    "Einschränkung der Spielräume durch gesetzliche Auflagen des Schulgesetzes."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Möglichkeitsräume werden bespielt durch Positiverfahrungen wie Anerkennung, Respekt und Zugehörigkeit, was Spielräume eröffnet.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v10-f09",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Aussage trifft auf die Entwicklungsstufe 'Adoleszenz' in Eriksons Modell zu?",
+   "antworten": [
+    "Die zentrale Entwicklungsaufgabe besteht im Austarieren von Identität versus Identitätsdiffusion.",
+    "Die zentrale Entwicklungsaufgabe ist der Erwerb von Urvertrauen.",
+    "Sie findet im Kleinkindalter statt und bereitet auf das Schulalter vor.",
+    "Sie ist frei von jeglichen psychosozialen Krisen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "In Eriksons Stufenmodell gehört zur Adoleszenz die Krise Identität vs. Identitätsdiffusion (Moratorium).",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v10-f10",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Laut Shell-Jugendstudie 2024: Wie viel Prozent der Jugendlichen sorgen sich stark um ihre wirtschaftliche Zukunft?",
+   "antworten": [
+    "57 %",
+    "81 %",
+    "40 %",
+    "25 %"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf den Folien wird angegeben: 81 % haben Angst vor dem Klimawandel, 57 % sorgen sich um die wirtschaftliche Zukunft und 40 % fühlen sich politisch nicht vertreten.",
+   "folie": "2–6"
+  },
+  {
+   "id": "sb2-v10-f11",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was zeichnet pädagogische Professionalität nach dem Modell des 'reflektierten Austarierens' aus?",
+   "antworten": [
+    "Das Erkenne und Ausbalancieren unauflösbarer Antinomien anstelle des Suchens nach einer perfekten Standardlösung.",
+    "Das strikte Befolgen von Vorgaben des Kultusministeriums ohne Abweichung.",
+    "Das Auflösen aller Widersprüche durch wissenschaftlich bewiesene Unterrichtsmethoden.",
+    "Das Vermeiden jeglicher Disziplinierungsmaßnahmen im Schulalltag."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Pädagogische Antinomien sind nicht auflösbar. Professionalität zeigt sich im reflektierten Handeln innerhalb dieser Spannungsfelder.",
+   "folie": "24–26"
+  },
+  {
+   "id": "sb2-v10-f12",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Zwei Jugendliche entwickeln in einer Clique eigene Kleidungsstile und Jugendsprache, um sich bewusst von den Eltern abzugrenzen. Welches Phänomen der Peer-Beziehungen liegt vor?",
+   "antworten": [
+    "Individuation und Abgrenzung gegenüber den Normen der älteren Generation.",
+    "Scholarisierung des Freizeitverhaltens.",
+    "Epistemic Injustice im familiären Rahmen.",
+    "Versagen der Erziehungspartnerschaft."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Peers ermöglichen Jugendlichen Formen der Abgrenzung und der Individuation durch eigene Stile und Verhaltensweisen.",
+   "folie": 19
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v10-a01",
+   "vl": 10,
+   "text": "Philippe Ariès verstand die Geschichte der Kindheit als eine kontinuierliche Fortschrittserzählung von Misshandlung hin zu Empathie.",
+   "wahr": false,
+   "erklaerung": "Dies war die Position von Lloyd deMause (1974). Ariès argumentierte, dass Kindheit im Mittelalter gar nicht existierte und erst kulturell erfunden wurde.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v10-a02",
+   "vl": 10,
+   "text": "Nach Vera King bedeutet das Bereitstellen eines adoleszenten Möglichkeitsraums, die Selbstfindungsprozesse Jugendlicher zu unterstützen und das Neue zu erdulden.",
+   "wahr": true,
+   "erklaerung": "Vera King definiert Fürsorge für die nachwachsende Generation genau als Erdulden und Unterstützen von Ablösungsprozessen.",
+   "folie": 18
+  },
+  {
+   "id": "sb2-v10-a03",
+   "vl": 10,
+   "text": "Das Moratorium bezeichnet nach Erikson die finale Phase des Erwachsenseins, in der Ich-Integrität erreicht wird.",
+   "wahr": false,
+   "erklaerung": "Das Moratorium ist der gesellschaftlich gebilligte Aufschub der vollen Verantwortung in der Adoleszenz (Jugendphase).",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v10-a04",
+   "vl": 10,
+   "text": "Pädagogische Antinomien lassen sich durch eine fundierte wissenschaftliche Ausbildung vollständig auflösen.",
+   "wahr": false,
+   "erklaerung": "Antinomien sind unauflösbare Grundspannungen schulischen Handelns, die nicht gelöst, sondern nur reflektiert austariert werden können.",
+   "folie": "24–26"
+  },
+  {
+   "id": "sb2-v10-a05",
+   "vl": 10,
+   "text": "Die Exklusion marginalisierter Erfahrungswelten aus dem Schulcurriculum kann als Epistemic Injustice analysiert werden.",
+   "wahr": true,
+   "erklaerung": "Wenn Erfahrungen und Stimmen bestimmter Gruppen pauschal als nicht wissenswert gelten, handelt es sich um epistemische Ungerechtigkeit.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v10-a06",
+   "vl": 10,
+   "text": "Familialisierung beschreibt das Phänomen, dass Schulen die alleinige Verantwortung für die Kinderbetreuung übernehmen.",
+   "wahr": false,
+   "erklaerung": "Familialisierung bezeichnet das Aufwachsen vorwiegend in der Kleinfamilie und das In-die-Pflicht-Nehmen der Eltern.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v10-a07",
+   "vl": 10,
+   "text": "Siegfried Bernfeld betonte, dass Jugend sowohl von Verwirrung als auch von Energie und Offenheit für Ideen geprägt ist.",
+   "wahr": true,
+   "erklaerung": "Bernfeld fasste Jugend als Phase der Unruhe und Entwicklung auf, die zugleich Raum für Selbstentfaltung fordert.",
+   "folie": 12
+  },
+  {
+   "id": "sb2-v10-a08",
+   "vl": 10,
+   "text": "Gleichaltrige (Peers) gelten in der Erziehungswissenschaft als verzichtbar, da die primäre Sozialisation in der Familie stattfindet.",
+   "wahr": false,
+   "erklaerung": "Peers sind laut Hummrich & Kramer unverzichtbar für die Entwicklung von Gleichheit, Wechselseitigkeit und Solidarität.",
+   "folie": 19
+  },
+  {
+   "id": "sb2-v10-a09",
+   "vl": 10,
+   "text": "Karl Mannheims Generationentheorie besagt, dass prägende historische Erfahrungen gemeinsame Generationslagerungen schaffen.",
+   "wahr": true,
+   "erklaerung": "Mannheim beschreibt, wie kollektive Kindheits- und Jugenderfahrungen (z. B. Krisen) eine Generation prägen.",
+   "folie": "21–22"
+  },
+  {
+   "id": "sb2-v10-a10",
+   "vl": 10,
+   "text": "Schulabsentismus ist laut Vorlesung stets auf rein individuelles Versagen des einzelnen Schülers zurückzuführen.",
+   "wahr": false,
+   "erklaerung": "Schulabsentismus verweist oft auf eine fehlende Passung zwischen den Anforderungen der Institution und den Belastungen der Lebenswelt.",
+   "folie": 27
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb2-v10-r01",
+   "vl": 10,
+   "frage": "In welcher Reihenfolge verläuft der Prozess professionellen pädagogischen Handelns beim Umgang mit Antinomien?",
+   "schritte": [
+    "Situation erkennen",
+    "Antinomie benennen",
+    "Reflektiert austarieren",
+    "Handeln & reflektieren"
+   ],
+   "erklaerung": "Dieser vierstufige Ablauf beschreibt die pädagogische Professionalität im Umgange mit Antinomien nach Helsper sowie Hummrich & Kramer.",
+   "folie": 26
+  }
+ ]
+}
