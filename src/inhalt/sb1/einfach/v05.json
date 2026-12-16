@@ -1,128 +1,164 @@
 {
- "quelle": "b3dc5e4aa13ae259",
+ "quelle": "cbeca5c8b666249a",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Kognitive Voraussetzungen",
-   "kurz": "Kinder unterscheiden sich in ihren kognitiven Fähigkeiten wie dem Denken und der Speicherfähigkeit des Gehirns. Zu Schulbeginn hängt der Lernerfolg stark von der allgemeinen Intelligenz ab. Später wird das Vorwissen in einem Thema immer wichtiger und kann geringere Intelligenz ausgleichen.",
-   "beispiel": "Ein Kind mit schwächerer allgemeiner Intelligenz kennt sich bei Fußball regelfest aus und versteht einen Text über ein Fußballspiel daher besser als ein intelligenteres Kind ohne Vorwissen.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Dieser Abschnitt fasst zusammen, welche Fähigkeiten, sprachlichen Merkmale und Beweggründe die Schulkinder zum Lernen mitbringen. Es geht darum zu verstehen, wie Kinder sich beim Denken unterscheiden und wie Lehrkräfte den Unterricht darauf anpassen können. Das ist wichtig, um jedes Kind im Schulalltag fair und passend zu fördern.",
+   "beispiel": "Eine Lehrkraft plant eine Mahestunde und überlegt vorab, welche Kinder extra Hilfestellungen beim Rechnen brauchen und welche Kinder schnellere Zusatzaufgaben bekommen.",
    "begriffe": [
     {
-     "begriff": "Arbeitsgedächtniskapazität",
-     "einfach": "Die Menge an Informationen, die das Gehirn gleichzeitig kurzfristig speichern und verarbeiten kann."
+     "begriff": "Kognitive Voraussetzungen",
+     "einfach": "Das sind die gedanklichen Fähigkeiten eines Kindes, wie zum Beispiel die Speicherfähigkeit des Gedächtnisses oder das Vorwissen."
     },
     {
-     "begriff": "Verarbeitungsgeschwindigkeit",
-     "einfach": "Das Tempo, mit dem das Gehirn Informationen aufnehmen und verarbeiten kann."
+     "begriff": "Bildungssprache",
+     "einfach": "Das ist die förmliche Sprache der Schule mit Fachbegriffen und schwierigen Satzbausteinen."
     },
     {
-     "begriff": "Vorwissen",
-     "einfach": "Das Wissen, das eine Person zu einem bestimmten Thema bereits mitbringt."
+     "begriff": "Motivation",
+     "einfach": "Das ist die psychologische Verhaltensbereitschaft, die bestimmt, wie ausdauernd und intensiv jemand lernt."
     },
     {
-     "begriff": "metakognitivem Wissen",
-     "einfach": "Das Wissen über das eigene Denken und die Kenntnis von passenden Lernstrategien."
+     "begriff": "Differenzierung",
+     "einfach": "Das meint das gezielte Anpassen von Aufgaben und Unterrichtsbedingungen an die Unterschiede der Kinder."
     },
     {
-     "begriff": "Intelligenz",
-     "einfach": "Die allgemeine Fähigkeit, zweckvoll zu handeln, vernünftig zu denken und Probleme zu lösen."
+     "begriff": "Adaptivität",
+     "einfach": "Das ist das flexible Anpassen des Unterrichtsangebots an die individuellen Lernbedürfnisse."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "Sprachliche Voraussetzungen",
-   "kurz": "Die Sprache ist im Unterricht extrem wichtig, weil über sie gelernt wird und sie gleichzeitig ein Lernziel ist. In der Schule wird Bildungssprache genutzt, die viele Fachwörter und schwere Satzstrukturen enthält. Für Kinder mit wenig Sprachübung oder anderer Herkunftssprache ist das eine große Hürde.",
-   "beispiel": "Im Sachunterricht sagt die Lehrkraft nicht 'Das Ding wird schmutzig', sondern 'Der Gegenstand verunreinigt', was für manche Kinder schwer verständlich ist.",
+   "titel": "Kognitive Voraussetzungen",
+   "kurz": "Schülerinnen und Schüler unterscheiden sich in ihren gedanklichen Fähigkeiten wie dem Arbeitsgedächtnis oder dem Vorwissen. Intelligenz beschreibt die allgemeine Fähigkeit, vernünftig zu denken und Probleme zu lösen, was vor allem zu Schulbeginn wichtig ist. Später wird das Vorwissen im jeweiligen Thema immer bedeutender und kann Unterschiede in der Intelligenz ausgleichen.",
+   "beispiel": "Ein Kind mit eher niedrigem Intelligenzwert kennt sich bereits bestens mit Schiffen aus und kann deshalb im Sachunterricht trotzdem sofort erklären, warum ein Eisenschiff schwimmt.",
    "begriffe": [
     {
-     "begriff": "individuelle Lernvoraussetzung",
-     "einfach": "Der persönliche Sprachstand und das Wissensnetz, das ein Kind in den Unterricht mitbringt."
+     "begriff": "Arbeitsgedächtniskapazität",
+     "einfach": "Das ist die Menge an Informationen, die ein Mensch kurzzeitig im Kopf behalten und verarbeiten kann."
     },
     {
-     "begriff": "Lernziel",
-     "einfach": "Das sprachliche Können und die Fachwörter, die die Kinder im Unterricht neu lernen sollen."
+     "begriff": "Verarbeitungsgeschwindigkeit",
+     "einfach": "Das ist das Tempo, mit dem das Gehirn Informationen aufnimmt und verarbeitet."
     },
     {
-     "begriff": "Lernmedium",
-     "einfach": "Die Rolle der Sprache als Werkzeug, mit dem Lerninhalte im Unterricht vermittelt werden."
+     "begriff": "Vorwissen",
+     "einfach": "Das ist das Wissen zu einem bestimmten Thema, das ein Kind bereits vor dem Unterricht mitbringt."
     },
     {
-     "begriff": "Bildungssprache",
-     "einfach": "Die förmliche Sprache der Schule mit Fachbegriffen und komplexen Grammatikstrukturen."
+     "begriff": "Intelligenz",
+     "einfach": "Das ist die allgemeine Fähigkeit eines Menschen, zweckvoll zu handeln, vernünftig zu denken und intellektuelle Probleme zu lösen."
+    },
+    {
+     "begriff": "bereichsspezifisches Vorwissen",
+     "einfach": "Das ist ein ganz gezieltes Wissen in einem abgegrenzten Wissensgebiet oder Schulfach."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Motivationale Voraussetzungen",
-   "kurz": "Motivation ist die Bereitschaft, Energie und Ausdauer in ein Ziel zu stecken. Es gibt die Motivation im aktuellen Moment und feste Einstellungen, die lange anhalten. Die Schule möchte sowohl die momentane Freude am Lernen als auch dauerhafte Interessen stärken.",
-   "beispiel": "Ein Kind liest im Unterricht aufmerksam mit, weil es sich heute spontan für ein Buch begeistert oder grundsätzlich ein großer Fan von Geschichten ist.",
+   "titel": "Sprachliche Voraussetzungen",
+   "kurz": "Sprache ist im Unterricht extrem wichtig, weil sie gleichzeitig die Voraussetzung zum Verstehen, das Lernziel und das Mittel zur Vermittlung ist. In der Schule wird oft die sogenannte Bildungssprache verwendet, die viele Fachwörter und lange zusammengesetzte Begriffe nutzt. Für Kinder mit wenig Sprachübung oder einer anderen Herkunftssprache kann diese Schulsprache eine große Hürde sein.",
+   "beispiel": "Eine Aufgabe im Buch lautet 'Untersuche die Zusammensetzung', was ein Kind aus einer bildungsfernen Familie schwerer versteht als den Satz 'Schau genau hin, woraus es besteht'.",
    "begriffe": [
     {
-     "begriff": "aktuelle Motivation",
-     "einfach": "Der Zustand der Anstrengungsbereitschaft und Neugier in einem ganz bestimmten Moment."
+     "begriff": "individuelle Lernvoraussetzung",
+     "einfach": "Das bezeichnet die persönlichen Fähigkeiten wie den Sprachstand, die ein Kind zu Beginn des Lernens mitbringt."
     },
     {
-     "begriff": "überdauernde Motivation",
-     "einfach": "Eine langfristige und stabile Einstellung einer Person gegenüber dem Lernen und bestimmten Themen."
+     "begriff": "Lernziel",
+     "einfach": "Das ist das Können oder Wissen, das die Schülerinnen und Schüler im Unterricht erwerben sollen."
     },
     {
-     "begriff": "Individuelles Interesse",
-     "einfach": "Die dauerhafte persönliche Wertschätzung für ein bestimmtes Thema oder Fach."
+     "begriff": "Lernmedium",
+     "einfach": "Das ist das Mittel, hier die Sprache, über das Inhalte im Unterricht vermittelt werden."
     },
     {
-     "begriff": "Fähigkeitsselbstkonzept",
-     "einfach": "Einschätzungen und Überzeugungen einer Person über die eigenen schulischen Fähigkeiten."
-    },
-    {
-     "begriff": "Zielorientierungen",
-     "einfach": "Die Maßstäbe, nach denen eine Person ihr Lernen ausrichtet, etwa um Dinge wirklich zu verstehen oder besser als andere zu sein."
+     "begriff": "Bildungssprache",
+     "einfach": "Das ist die anspruchsvolle Sprache der Schule, die durch Fachwörter und komplexe Grammatik gekennzeichnet ist."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Formen der Differenzierung",
-   "kurz": "Da Kinder unterschiedlich lernen, muss der Unterricht an diese Unterschiede angepasst werden. Bei der äußeren Differenzierung entscheidet die Schulorganisation über die Gruppen oder Schulen. Bei der inneren Differenzierung passt die Lehrkraft Aufgaben, Hilfen oder Zeit direkt in der eigenen Klasse an.",
-   "beispiel": "Die Lehrkraft gibt Kindern, die schneller rechnen, zusätzlich knifflige Aufgaben oder lässt sie mit Anschauungsmaterialien arbeiten.",
+   "titel": "Motivationale Voraussetzungen",
+   "kurz": "Motivation bestimmt, wie aktiv, zielgerichtet und ausdauernd sich ein Kind am Unterricht beteiligt. Es gibt die momentane Lernbereitschaft in einer bestimmten Situation und dauerhafte Einstellungen zum Lernen. Zu den dauerhaften Einstellungen gehören persönliche Interessen, das Selbstbild der eigenen Fähigkeiten und eigene Ziele.",
+   "beispiel": "Ein Kind beteiligt sich spontan meldend am Sachunterricht, weil das Thema Dinosaurier sein dauerhaftes Hobby und persönliches Interesse trifft.",
    "begriffe": [
     {
-     "begriff": "äußere Differenzierung",
-     "einfach": "Die Aufteilung von Schülern durch Schulformen, Kurse oder Förderangebote außerhalb des normalen Klassenunterrichts."
+     "begriff": "aktuelle Motivation",
+     "einfach": "Das ist die momentane Anstrengungsbereitschaft und Neugier in einer konkreten Lernsituation."
     },
     {
-     "begriff": "innere Differenzierung",
-     "einfach": "Die Anpassung von Lernangeboten an verschiedene Schülervoraussetzungen innerhalb derselben Schulklasse."
+     "begriff": "überdauernde Motivation",
+     "einfach": "Das sind zeitlich stabile Einstellungen einer Person zum Lernen und zu Schulfächern."
+    },
+    {
+     "begriff": "Individuelles Interesse",
+     "einfach": "Das ist die dauerhafte persönliche Wertschätzung für ein bestimmtes Themenfeld."
+    },
+    {
+     "begriff": "Fähigkeitsselbstkonzept",
+     "einfach": "Das ist die eigene gedankliche Einschätzung darüber, was man selbst gut oder schlecht kann."
+    },
+    {
+     "begriff": "Zielorientierungen",
+     "einfach": "Das sind die persönlichen Maßstäbe dafür, ob man etwas wirklich verstehen möchte oder nur besser sein will als andere."
     }
    ]
   },
   {
    "id": "u5",
+   "titel": "Formen der Differenzierung",
+   "kurz": "Kinder in einer Schulklasse lernen unterschiedlich schnell und gut, worauf Lehrkräfte mit Differenzierung reagieren müssen. Man unterscheidet feste schulische Vorgaben von der laufenden Anpassung direkt in der Klasse. In der Klasse selbst kann man Aufgaben zum Beispiel nach der Menge, der Schwierigkeit, der Hilfestellung oder der Bearbeitungszeit anpassen.",
+   "beispiel": "Schnellere Kinder bekommen in Mathematik die Aufgabe, so viele Zusatzaufgaben wie möglich zu erfinden, während langsamere Kinder eine feste Zeitvorgabe nutzen.",
+   "begriffe": [
+    {
+     "begriff": "äußere Differenzierung",
+     "einfach": "Das ist die Einteilung von Schülern durch feste Schulformen, Arbeitsgemeinschaften oder getrennte Förderkurse."
+    },
+    {
+     "begriff": "innere Differenzierung",
+     "einfach": "Das ist die gelenkete Anpassung von Aufgaben und Hilfen direkt innerhalb einer gemeinsamen Unterrichtsstunde."
+    },
+    {
+     "begriff": "Quantitative Differenzierung",
+     "einfach": "Das ist die Anpassung des Unterrichts über den reinen Umfang der zu bearbeitenden Aufgaben."
+    },
+    {
+     "begriff": "Qualitative Differenzierung",
+     "einfach": "Das ist das Anpassen der Aufgaben nach ihrem Schwierigkeits- und Komplexitätsgrad."
+    }
+   ]
+  },
+  {
+   "id": "u6",
    "titel": "Adaptivität von Unterricht",
-   "kurz": "Nicht jede Unterrichtsmethode hilft allen Schülern gleich gut. Kinder mit weniger Vorwissen brauchen klare Vorgaben und genaue Anleitungen durch die Lehrkraft. Adaptiver Unterricht bedeutet, dass die Lehrkraft sowohl den Unterrichtsplan als auch spontane Erklärungen genau auf die Bedürfnisse der Kinder abstimmt.",
-   "beispiel": "Wenn ein Kind bei einer Aufgabe stecken bleibt, gibt die Lehrkraft einen gezielten Tipp als Denkanstoß, anstatt direkt die Lösung zu verraten.",
+   "kurz": "Ein und derselbe Unterricht wirkt nicht bei allen Kindern gleich gut, weil sich ihre Lernvoraussetzungen unterscheiden. Kinder mit schwächeren Voraussetzungen brauchen klare Regeln und direkte Führung, während stärkere Kinder freier lernen können. Adaptiver Unterricht passt deshalb sowohl die Unterrichtsplanung als auch spontane Hilfen im Gespräch an die Kinder an.",
+   "beispiel": "Wenn ein Kind bei einer Aufgabe stockt, greift die Lehrkraft im Gespräch spontan ein und gibt einen schrittweisen Denkimpuls als Hilfestellung.",
    "begriffe": [
     {
      "begriff": "Aptitude-Treatment-Interaction (ATI)",
-     "einfach": "Das Forschungsfeld, das untersucht, wie persönliche Schülermerkmale und verschiedene Unterrichtsmethoden zusammenwirken."
+     "einfach": "Das beschreibt das Phänomen, dass Lernmethoden je nach den persönlichen Voraussetzungen der Schüler unterschiedlich gut wirken."
     },
     {
      "begriff": "Adaptiver Unterricht",
-     "einfach": "Ein Unterricht, der gezielt an die unterschiedlichen Lernbedürfnisse der Schülerinnen und Schüler angepasst wird."
+     "einfach": "Das ist ein Unterricht, der sich kontinuierlich an die unterschiedlichen Voraussetzungen der Lernenden anpasst."
     },
     {
      "begriff": "Makroebene",
-     "einfach": "Die längerfristige Planung von Unterrichtsmethoden, Gruppen und Aufgaben im Voraus."
+     "einfach": "Das umfasst die vorausschauende Planung des Unterrichts, wie die Wahl von Methoden oder Arbeitsgruppen."
     },
     {
      "begriff": "Mikroebene",
-     "einfach": "Die spontane Anpassung von Hilfestellungen und Erklärungen direkt während des Unterrichtsgesprächs."
+     "einfach": "Das meint die direkte und spontane Anpassung im Unterrichtsgespräch durch Hilfestellungen und Rückmeldungen."
     }
    ]
   }

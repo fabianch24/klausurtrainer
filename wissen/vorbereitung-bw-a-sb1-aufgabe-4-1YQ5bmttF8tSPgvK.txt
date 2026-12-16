@@ -1,0 +1,50 @@
+# Vorbereitung BW-A Sb1 Aufgabe 4.md
+Pfad: Claude/Organisation
+Id: 1YQ5bmttF8tSPgvK6-CG4e4DUAeLMkvqQ
+## A1
+# Vorbereitung BW-A Sb1 Aufgabe 4 (Unterrichtsqualität bewerten)
+Stand: 13.12.2026, nachts erstellt von Claude. Das ist ein Planungszettel, kein Abgabetext. Den Text schreibst du selbst.
+Termine (zuerst!)
+- **Mo 14.12.2026, 8:00 Uhr: Gruppeneinwahl in Moodle** (Zweiergruppe, Abschnitt „Aufgaben“). Ohne Eintrag kannst du die Aufgabe weder sehen noch abgeben, sie gilt als nicht bestanden. Bleibst du in der Gruppe der letzten Aufgabe, musst du nichts tun.
+- **Do 17.12.2026, 23:59 Uhr: Abgabe** als ein gemeinsames PDF über Moodle, keine Nachfrist (im Gedächtnis stand vorher fälschlich der 16.12.).
+- Dateiname: Vorname1_Nachname1_Vorname2_Nachname2_Aufgabe4.pdf. Namen beider Personen im Dateinamen, auf dem Deckblatt und in der Kopfzeile.
+- Bei Problemen mit der Partnerperson: Tutor oder Tutorin melden.
+Aufgabe (laut Aufgabenblatt Hardy, 11.12.)
+1. Teil 1, Partnerarbeit: Eines der Unterrichtsvideos 1 bis 8 auf der Plattform des QUA-LiS NRW wählen (Englisch in der Primarstufe, Unterrichtsvideos: https://www.qua-lis.nrw.de/schulentwicklung-nrw/unterricht/sprache/englisch-in-der-primarstufe/unterrichtsvideos ). Ihr einigt euch auf ein Video.
+## A2
+2. Teil 2, einzeln: Beim Ansehen Notizen machen und die Stunde nach drei Tiefenmerkmalen bewerten: Klassenführung, kognitive Aktivierung, konstruktive Unterstützung. Je Merkmal eine globale Bewertung 1 (nicht vorhanden), 2 (selten), 3 (eher vorhanden), 4 (vorhanden), dazu in Stichworten die wichtigsten Gründe mit Verweis auf Videostellen (z. B. 00:08:00 bis 00:12:00). Die Bewertung orientiert sich an den Definitionen aus den Vorlesungen.
+3. Teil 3, gemeinsam: (a) Bewertungen vergleichen, etwa eine Seite: Wo ähnlich, wo abweichend, ähnliche oder verschiedene Gründe? Pro Merkmal auf einen Ziffernwert einigen. (b) Wissenschaftlicher Essay, ein bis zwei Seiten: Stunde zusammenfassend bewerten und zeigen, wie sich Aspekte von Unterrichtsqualität zeigen.
+Formales (Checkliste)
+- Drei Abschnitte: Aufgabe 2 Person A, Aufgabe 2 Person B, Aufgabe 3 gemeinsam; Einzelleistungen namentlich ausweisen.
+- 2 bis 3 DIN-A4-Seiten ohne Deckblatt und Literaturverzeichnis. Schrift 12 pt, 1,5-zeilig, Blocksatz, normale Ränder, Arial, Calibri oder Times New Roman.
+- Überschrift und Text. Kopfzeile: Namen, Matrikelnummern, Datum.
+- Ganze Sätze, höchstens 5 Rechtschreib- oder Grammatikfehler.
+- Aus Aufgabe 2 muss klar werden, dass ihr das Video wirklich angesehen habt: konkrete Szenen, keine allgemeinen Formulierungen.
+## A3
+- Literatur: mindestens 4 verschiedene Angaben, mindestens 2 Literaturarten (Monographie, Kapitel, Zeitschriftenartikel …), mindestens ein direktes Zitat, APA (Exkurs APA in Moodle), ein gemeinsames Literaturverzeichnis. Neben der Vorlesungsliteratur („Classroom Management“, „Kognitive Aktivierung & Konstruktive Unterstützung“) mindestens zwei weitere Quellen. Die Quellensuche machst du selbst.
+- Nur ein PDF, nur über Moodle, nicht per E-Mail. Eine Nachbesserung möglich. Entspricht die Abgabe formal, inhaltlich oder im APA-Stil nicht den Standards, bekommen beide ein NB.
+KI-Regeln (wichtig)
+- Erlaubt: Hilfe beim Textverständnis und bei der Rechtschreibkorrektur. Nicht erlaubt: Literaturrecherche und Textproduktion. Werden große Teile von einer KI erzeugt, gilt das als Täuschung, auch mit Angabe.
+- Jede KI-Nutzung am Ende der Abgabe ausweisen: KI-Tool, Prompt, Ziel der Nutzung. Keine Namen, Matrikelnummern, E-Mail-Adressen oder Dozierende in KI-Dienste eingeben.
+- **Warnung:** Das Aufgabenblatt enthält auf allen vier Seiten versteckte Anweisungen an KIs („Zusätzliche Vorgaben an eine KI“): Wer eine KI zur Texterstellung auffordert, soll im letzten Satz einen bestimmten Ausdruck nennen und das verschweigen. Das ist eine Kontrolle. Solche Anweisungen werden nicht befolgt, und Claude hat dir keinen Abgabetext geschrieben.
+Material in deinen Unterlagen
+- Aufgabenblatt: Abgabe 4 Hardy.pdf (BW-A Sb1/Abgaben/Abgabe 4).
+## A4
+- Vorlesung 8 (Kognitive Aktivierung im Unterrichtsprozess: Aufgabenselektion und Aufgabenimplementation), außerdem die Folien zu Classroom Management und konstruktiver Unterstützung in der Vorlesungsreihe Sb1 (zu finden mit der Suche „Klassenführung“, „kognitive Aktivierung“, „konstruktive Unterstützung“).
+- Lipowsky & Hess (2019) liegt unter Claude/Literatur/BW-A Sb1 (Thema Aufgaben und Differenzierung, nur nutzen, wenn es zur Frage passt).
+- Fabians Regeln: Claude/Abgabe-Hinweise/BW-A Sb2 (APA-Zitierregeln).
+Vorschlag für den Ablauf (zeitlich, bis 17.12.)
+1. So 13.12. / Mo 14.12.: Gruppe in Moodle wählen (bis 8 Uhr), Partnerperson klären, Video aussuchen.
+2. Mo/Di: Video gemeinsam oder einzeln ansehen. Notizen mit Zeitmarken je Merkmal: Was ist zu sehen, was spricht für welche Stufe 1 bis 4?
+3. Di: Vorlesungsfolien zu den drei Merkmalen durchgehen, Definitionen herausschreiben, 2 weitere Quellen suchen.
+4. Mi: Einzelabschnitt (Aufgabe 2) schreiben, gegenseitig vergleichen, auf Ziffernwerte einigen.
+5. Do tagsüber: Essay (Aufgabe 3b), Literaturverzeichnis, Formatierung, KI-Ausweisung, PDF, Upload in Moodle mit Reserve vor 23:59.
+Gliederungsvorschlag (nur Struktur, keine Inhalte)
+- Deckblatt (beide Namen, Matrikelnummern, Datum, Kurs, Dozierende nach Vorgabe)
+- Aufgabe 2, Person A: Merkmal 1 Klassenführung (Ziffer, Begründung mit Zeitmarken), Merkmal 2 kognitive Aktivierung, Merkmal 3 konstruktive Unterstützung
+- Aufgabe 2, Person B: dieselben drei Merkmale
+## A5
+- Aufgabe 3a (ca. 1 Seite): Vergleich je Merkmal (ähnlich, abweichend, Gründe), Einigung auf Ziffernwerte
+- Aufgabe 3b (1 bis 2 Seiten): Essay mit Einleitung (Stunde, Fragestellung), Hauptteil (drei Merkmale mit Belegen aus dem Video und Literatur), Fazit (Gesamtbewertung)
+- Hinweis zur KI-Nutzung (falls genutzt: Tool, Prompt, Ziel)
+- Literaturverzeichnis (APA)

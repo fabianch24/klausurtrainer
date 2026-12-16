@@ -1,65 +1,57 @@
 {
- "quelle": "1d21073de1a4b083",
+ "quelle": "466b769b6ed8e16c",
  "art": 2,
- "erstellt": "2026-12-10",
- "modell": "cloudflare/gpt-oss-120b",
+ "erstellt": "2026-12-16",
+ "modell": "gemini-flash-latest",
  "zweit": "gemini-3.5-flash-lite",
- "entfernt": 0,
- "worum": "In diesem Fach geht es um die Grundlagen der Arithmetik für das Grundschullehramt. Es werden Zahlbereiche, Zahlaspekte und deren Entwicklung, Zählprinzipien, das Stellenwertsystem sowie die Grundoperationen Addition, Subtraktion, Multiplikation und Division behandelt. Zusätzlich werden didaktische Prinzipien, verschiedene Darstellungsformen und Strategien für das (halb)schriftliche Rechnen vermittelt.",
- "faden": "Zuerst wird das didaktische Gerüst erklärt: welche Lernperspektiven und Prinzipien im Mathematikunterricht wichtig sind. Darauf aufbauend lernen wir die mathematischen Konzepte – von den natürlichen Zahlen und ihren Axiomen über die sieben Zahlaspekte bis hin zu den mentalen Repräsentationen. Das Zählen und die Entwicklung des Zahlbegriffs bilden die Brücke zu den Stellenwertsystemen, die das schriftliche Rechnen ermöglichen. Anschließend werden die Grundoperationen Addition und Subtraktion mit ihren Grundvorstellungen und Rechengesetzen eingeführt, gefolgt von Multiplikation und Division samt ihrer jeweiligen Vorstellungen. Schließlich werden die Strategien des halbschriftlichen und schriftlichen Rechnens sowie deren algorithmische Umsetzung behandelt, wobei jedes Thema auf den vorherigen Inhalten aufbaut.",
+ "entfernt": 1,
+ "worum": "In diesem Fach geht es darum, wie Kinder in der Grundschule grundlegende mathematische Vorstellungen und Fähigkeiten im Bereich der Zahlen und des Rechnens entwickeln. Man erforscht, wie mathematische Erkenntnisprozesse ablaufen und mit welchen didaktischen Prinzipien Lehrkräfte diesen Aufbau unterstützen können. Dazu gehören die Grundlagen des Zählens, der Aufbau unseres Stellenwertsystems, das Verständnis der vier Grundrechenarten sowie verschiedene Rechenverfahren. Zudem wird betrachtet, wie Kinder schon früh lernen, über mathematische Zusammenhänge nachzudenken, Muster zu erkennen und ihre Überlegungen nachvollziehbar zu begründen.",
+ "faden": "Zuerst klärt das Fach die übergeordneten Ziele, Lerntheorien und didaktischen Prinzipien des Mathematikunterrichts. Darauf aufbauend wird untersucht, was natürliche Zahlen eigentlich sind, wie Kinder schon vor der Schule Mengen wahrnehmen und wie sich das exakte Zählen schrittweise entwickelt. Dieses Zahlenverständnis mündet in das Verständnis unseres Dezimalsystems und die Erkenntnis, wie Zahlen nach festen Bündelungsregeln aufgebaut und aufgeschrieben werden. Mit diesem Rüstzeug werden die vier Grundrechenarten Addition, Subtraktion, Multiplikation und Division mit ihren verschiedenen Grundvorstellungen und Rechengesetzen erarbeitet. Aus diesen Grundvorstellungen erwachsen flexible Lösungswege im halbschriftlichen Rechnen, die schließlich schrittweise zu festen schriftlichen Rechenverfahren zusammengefasst werden. Am Ende schließt sich der Kreis, indem das Erkennen arithmetischer Muster und das strukturierte Begründen und Beweisen dieser Gesetzmäßigkeiten auf allen Stufen betrachtet werden.",
  "themen": [
   {
-   "titel": "Mathematikdidaktik und Lernprinzipien",
-   "erklaerung": "Die Mathematikdidaktik erforscht, wie Mathematik gelernt und gelehrt wird und beschäftigt sich mit Voraussetzungen, Zielen und Rahmenbedingungen. Dabei gibt es drei Sichtweisen: die abbildende (behavioristische) Sicht, die Wissen von Lehrenden auf Lernende überträgt; die konstruktivistische Sicht, bei der Lernende Wissen aktiv konstruieren und Fehler als normale Entwicklungsstufen sehen; und die interaktionsbasierte Sicht, in der mathematische Bedeutungen gemeinsam ausgehandelt werden. Grundvorstellungen sind präskriptive Kategorien, die beschreiben, was im Unterricht gelernt werden soll, während individuelle Vorstellungen die tatsächlichen, oft fehlerhaften, mentalen Bilder der Kinder darstellen. Die Grunderfahrungen nach Winter unterscheiden Anwendungsorientierung (Mathematik als Werkzeug), Strukturorientierung (Muster und Strukturen) und Problemorientierung (Problemlösefähigkeiten). Bildungsstandards (KMK 2022) fordern prozessbezogene Kompetenzen wie Problemlösen, Kommunizieren, Argumentieren, Darstellen, Modellieren und den Umgang mit mathematischen Objekten. Inhaltsbezogene Leitideen umfassen Zahl und Operation, Größen und Messen, Raum und Form, Daten und Zufall, Muster, Strukturen und funktionale Zusammenhänge. Didaktische Prinzipien unterstützen das Lernen: das operative Prinzip verlangt reversible, kompositionsfähige und assoziative Operationen; das E‑I‑S‑Prinzip von Bruner unterscheidet enaktive, ikonische und symbolische Darstellungen; das Spiralprinzip wiederholt Inhalte auf steigenden Niveaus, um tieferes Verständnis zu sichern.",
-   "beispiel": "Im Unterricht erklärt die Lehrkraft das Prinzip der Assoziativität, indem sie zeigt, dass (2+3)+4 und 2+(3+4) beide 9 ergeben, und lässt die Kinder das selbst nachprüfen.",
+   "titel": "Didaktische Grundlagen und Leitideen des Mathematikunterrichts",
+   "erklaerung": "Die Mathematikdidaktik untersucht, wie mathematisches Lernen und Lehren auf allen Altersstufen gelingt. Dabei existieren verschiedene lerntheoretische Perspektiven: Die abbildende oder behavioristische Sichtweise sieht Wissen als bloße Übertragung von Lehrenden auf passive Kinder, wobei Fehler vermieden werden sollen. Die konstruktivistische Sichtweise geht hingegen davon aus, dass Kinder Wissen in Eigentätigkeit aktiv konstruieren, indem sie neue Erfahrungen an bestehende Denkmuster anpassen oder diese bei Widerständen verändern. Nach der interaktionsbasierten Sichtweise entstehen mathematische Bedeutungen im gemeinsamen Aushandeln mit anderen. Heinrich Winter formulierte drei grundlegende Grunderfahrungen, die Schülerinnen und Schüler machen sollen: Anwendungsorientierung, Strukturorientierung und Problemorientierung. Die KMK-Bildungsstandards strukturieren den Unterricht in prozessbezogene Kompetenzen wie das Kommunizieren oder Argumentieren und in inhaltsbezogene Leitideen wie Zahl und Operation. Zu den zentralen Unterrichtsprinzipien gehört das operative Prinzip, das verlangt, dass Handlungen an Objekten umkehrbar und miteinander verknüpfbar sein müssen. Nach dem E-I-S-Prinzip von Bruner erfolgt Lernen auf den drei Darstellungsebenen handelnd, bildlich und symbolisch. Das Spiralprinzip besagt schließlich, dass fundamentale mathematische Ideen über die Schuljahre hinweg auf immer höherem Niveau wiederholt aufgegriffen werden.",
+   "beispiel": "Eine Lehrerin lässt Kinder eine Sachaufgabe erst mit Plättchen nachspielen, zeichnet dazu ein passendes Punktebild an die Tafel und lässt die Kinder erst danach die fertige Plusaufgabe ins Heft schreiben.",
    "begriffe": [
     {
      "begriff": "Mathematikdidaktik",
-     "einfach": "Forschung zum Lehren und Lernen von Mathematik"
-    },
-    {
-     "begriff": "Abbildende Sicht",
-     "einfach": "Wissen wird vom Lehrer auf die Schüler übertragen"
+     "einfach": "Die Wissenschaft, die das Lehren und Lernen von Mathematik mit all seinen Voraussetzungen und Prozessen erforscht."
     },
     {
      "begriff": "Konstruktivistische Sicht",
-     "einfach": "Kinder bauen Wissen selbst aktiv auf"
+     "einfach": "Eine Lerntheorie, nach der Lernende ihr Wissen durch eigene Aktivität und das Anpassen von Denkmustern selbst aufbauen."
     },
     {
-     "begriff": "Interaktionsbasierte Sicht",
-     "einfach": "Mathematische Bedeutungen entstehen im Austausch"
+     "begriff": "Assimilation",
+     "einfach": "Das Einordnen neuer Sinneswahrnehmungen oder Aufgaben in bereits vorhandene gedankliche Schemata."
+    },
+    {
+     "begriff": "Akkommodation",
+     "einfach": "Das Umbauen oder Erweitern vorhandener gedanklicher Schemata, wenn eine neue Situation nicht hineinpasst."
     },
     {
      "begriff": "Grundvorstellungen",
-     "einfach": "Vorgaben, was im Unterricht gelernt werden soll"
+     "einfach": "Inhaltliche Standarddeutungen eines mathematischen Konzepts, die beschreiben, was die Kinder idealtypisch lernen sollen."
     },
     {
      "begriff": "Individuelle Vorstellungen",
-     "einfach": "Tatsächliche, oft fehlerhafte, Vorstellungen der Kinder"
+     "einfach": "Die tatsächlichen, manchmal noch fehlerhaften oder unvollständigen Vorstellungen, die ein bestimmtes Kind im Kopf hat."
     },
     {
-     "begriff": "Anwendungsorientierung",
-     "einfach": "Mathematik als Werkzeug für den Alltag"
-    },
-    {
-     "begriff": "Strukturorientierung",
-     "einfach": "Mathematik als Wissenschaft von Mustern"
-    },
-    {
-     "begriff": "Problemorientierung",
-     "einfach": "Förderung von Problemlösefähigkeiten"
+     "begriff": "Grunderfahrungen nach Winter",
+     "einfach": "Drei wesentliche Erfahrungen im Unterricht, nämlich Mathematik als Alltagswerkzeug, als Wissenschaft der Muster und als Problemlösen zu erleben."
     },
     {
      "begriff": "Operatives Prinzip",
-     "einfach": "Operationen müssen umkehrbar, kombinierbar und assoziativ sein"
+     "einfach": "Ein Unterrichtsprinzip, bei dem mathematische Operationen durch gezielte, umkehrbare Handlungen an Objekten erfahrbar gemacht werden."
     },
     {
-     "begriff": "E‑I‑S‑Prinzip",
-     "einfach": "Enaktiv, ikonisch, symbolisch – drei Darstellungsweisen"
+     "begriff": "E-I-S-Prinzip",
+     "einfach": "Das didaktische Prinzip von Bruner, mathematische Inhalte handelnd, bildlich und mit Symbolen darzustellen."
     },
     {
      "begriff": "Spiralprinzip",
-     "einfach": "Wiederholung von Inhalten auf steigenden Schwierigkeitsstufen"
+     "einfach": "Ein Lehrprinzip, bei dem zentrale Ideen auf immer anspruchsvolleren Stufen wiederkehrend vertieft werden."
     }
    ],
    "vorlesungen": [
@@ -67,53 +59,49 @@
    ]
   },
   {
-   "titel": "Zahlbereiche, Peano‑Axiome und Zahlaspekte",
-   "erklaerung": "Der Grundbaustein der Arithmetik sind die natürlichen Zahlen, die in diesem Modul die Null mit einschließen (Notation ℕ₀). Sie gehören zu einer Hierarchie von Zahlbereichen: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, wobei ℤ ganze Zahlen (inklusive negativer), ℚ rationale Zahlen (Brüche) und ℝ reelle Zahlen (alle Dezimalzahlen) sind. Die Peano‑Axiome von Giuseppe Peano bilden das Fundament: 0 ist eine natürliche Zahl, jede Zahl hat genau einen Nachfolger, 0 ist kein Nachfolger, verschiedene Zahlen haben verschiedene Nachfolger und das Prinzip der vollständigen Induktion erlaubt den Beweis von Aussagen für alle natürlichen Zahlen. Die Menge ℕ ist abzählbar unendlich. Sieben Zahlaspekte beschreiben, wie Zahlen verwendet werden: Kardinalzahl (Wie viele?), Ordinalzahl (Ordnungs‑ und Zählzahl – welche Position?, Zählen), Maßzahl (Wie groß?), Operator (Wie oft?), Rechenzahl (algebraisch – Rechengesetze, algorithmisch – schriftliches Rechnen), Kodierungsaspekt (Bezeichnen wie Postleitzahlen) und relationaler Zahlaspekt (Räumliche Lage). Zusätzlich gibt es den geometrischen Aspekt (Formen) und narrativen Aspekt (symbolische Bedeutungen). Das Triple‑Code‑Modell von Dehaene erklärt, dass Zahlen mental in drei Formen vorkommen: als analoge Größe (Schätzung), als verbale/phonologische Form (gesprochene Zahlwörter) und als visuell‑arabische Form (Ziffern). Diese drei Codes interagieren, und Kinder bilden oft einen mentalen Zahlenstrahl von links nach rechts.",
-   "beispiel": "Ein Kind erkennt, dass die Ziffer „5“ sowohl als Symbol auf dem Blatt, als gesprochenes Wort „fünf“ und als ungefähr größere Menge im Vergleich zu „3“ verarbeitet wird.",
+   "titel": "Natürliche Zahlen, Zahlaspekte und mentale Zahlenrepräsentation",
+   "erklaerung": "Die Menge der natürlichen Zahlen beginnt in diesem Modul mit der Null und wird mathematisch durch die Peano-Axiome definiert. Zu diesen Axiomen gehört unter anderem, dass jede Zahl genau einen eindeutigen Nachfolger besitzt und die Null kein Nachfolger einer Zahl ist. Aus diesen Grundsätzen folgt auch das Beweisverfahren der vollständigen Induktion sowie die Tatsache, dass die Menge abzählbar unendlich ist. Im Alltag und in der Grundschule begegnen uns Zahlen in unterschiedlichen Bedeutungen, die man als Zahlaspekte bezeichnet. Bei vier Aspekten werden Zahlen inhaltlich gedeutet: als Kardinalzahl für Mengen, als Ordinalzahl für Rangplätze oder beim Zählen, als Maßzahl bei Größen sowie als Operator für die Vielfachheit einer Handlung. Drei Aspekte nutzen Zahlen ohne inhaltliche Deutung: als algebraische oder algorithmische Rechenzahl, als Kodierung wie bei Telefonnummern oder im relationalen Zahlaspekt zur Beschreibung räumlicher Lagen. Die Entwicklung des Zahlbegriffs nach Scherer und Moser-Opitz durchläuft drei Ebenen, beginnend bei einfachen Basisfertigkeiten über das exakte Anzahlkonzept bis hin zum Verständnis von Mengenrelationen. Wie Zahlen im Gehirn verarbeitet werden, erklärt das Triple-Code-Modell von Dehaene über drei miteinander verknüpfte Formen: die analoge Größenrepräsentation, die verbal-phonologische Zahlenform und die visuell-arabische Ziffernform.",
+   "beispiel": "Wenn ein Kind sagt, dass es bei einem Wettlauf 3 Medaillen gewonnen hat und auf dem 1. Platz gelandet ist, verwendet es die Zahl 3 als Kardinalzahl und die Zahl 1 als Ordinalzahl.",
    "begriffe": [
     {
-     "begriff": "Peano‑Axiome",
-     "einfach": "Grundregeln, die die natürlichen Zahlen definieren"
-    },
-    {
-     "begriff": "Vollständige Induktion",
-     "einfach": "Beweismethode, die für alle natürlichen Zahlen gilt"
-    },
-    {
-     "begriff": "Abzählbar unendlich",
-     "einfach": "Die Menge ℕ hat unendlich viele Elemente, aber man kann sie aufzählen"
+     "begriff": "Peano-Axiome",
+     "einfach": "Fünf mathematische Grundsätze, die den Aufbau der natürlichen Zahlen und ihrer Nachfolger streng logisch festlegen."
     },
     {
      "begriff": "Kardinalzahlaspekt",
-     "einfach": "Frage nach der Mengegröße – Wie viele?"
+     "einfach": "Die Bedeutung einer Zahl als Antwort auf die Frage, wie viele Elemente eine Menge umfasst."
     },
     {
      "begriff": "Ordinalzahlaspekt",
-     "einfach": "Frage nach der Reihenfolge – Welche Position?"
+     "einfach": "Die Bedeutung einer Zahl als Rangplatz in einer geordneten Reihe oder als Zählzahl während des Zählens."
     },
     {
      "begriff": "Maßzahlaspekt",
-     "einfach": "Zahl als Maß – Wie lang, wie teuer?"
+     "einfach": "Die Funktion einer Zahl, die Größe oder Länge bezüglich einer bestimmten Maßeinheit anzugeben."
     },
     {
      "begriff": "Operatoraspekt",
-     "einfach": "Zahl als Häufigkeit – Wie oft?"
+     "einfach": "Die Verwendung einer Zahl zur Beschreibung, wie oft eine bestimmte Handlung wiederholt wird."
     },
     {
      "begriff": "Rechenzahlaspekt",
-     "einfach": "Zahl beim Rechnen – algebraisch und algorithmisch"
+     "einfach": "Die Rolle einer Zahl als bloßes Rechenobjekt nach festen algebraischen Regeln oder beim Ziffernrechnen."
     },
     {
      "begriff": "Kodierungsaspekt",
-     "einfach": "Zahl als Bezeichnung – z. B. Postleitzahl"
+     "einfach": "Die Nutzung von Zahlen als reine Kennzeichen zur Unterscheidung, etwa bei Buslinien oder Postleitzahlen."
     },
     {
      "begriff": "Relationaler Zahlaspekt",
-     "einfach": "Zahl als räumliche Lage – 18 liegt vor 20"
+     "einfach": "Die Beschreibung von Lagebeziehungen zwischen Zahlen auf einer räumlichen Linie oder Skala."
     },
     {
-     "begriff": "Triple‑Code‑Modell",
-     "einfach": "Drei mentale Darstellungen von Zahlen: analog, verbal, visuell‑arabisch"
+     "begriff": "Triple-Code-Modell",
+     "einfach": "Ein Modell von Dehaene, wonach Zahlen im Kopf als Mengengröße, als gesprochenes Wort und als arabische Ziffer verarbeitet werden."
+    },
+    {
+     "begriff": "mentaler Zahlenstrahl",
+     "einfach": "Eine verinnerlichte räumliche Vorstellung, bei der Zahlen im Kopf meist von links nach rechts größer werden."
     }
    ],
    "vorlesungen": [
@@ -121,49 +109,41 @@
    ]
   },
   {
-   "titel": "Zählen, Zählprinzipien und Zahlbegriffserwerb",
-   "erklaerung": "Zählen beginnt bereits mit der simultanen Anzahlerfassung (Subitizing), bei der kleine Mengen (3‑5 Objekte) sofort erkannt werden, ohne zu zählen. Bei größeren Mengen können Kinder quasi‑simultan zählen, indem sie Strukturen erkennen und Teilmengen bilden. Das Zählen beruht auf zwei Prinzipien‑gruppen: How‑to‑count‑Prinzipien (Eindeutigkeitsprinzip – jedes Objekt wird einmal gezählt, stabile Ordnung – feste Reihenfolge, Kardinalzahlprinzip – Ergebnis gibt die Menge an) und What‑to‑count‑Prinzipien (Abstraktionsprinzip – nur relevante Objekte zählen, Irrelevanz der Anordnung – Reihenfolge spielt keine Rolle). Mathematisch ist Zählen eine bijektive Abbildung zwischen einer Menge und einem geordneten Anfangsabschnitt der natürlichen Zahlen ohne Null. Der Zahlbegriff entwickelt sich in drei Ebenen: Basisfertigkeiten (Unterscheiden kleiner Anzahlen, räumlicher Vergleich), Anzahlkonzept (Zahlwörter repräsentieren Mengen, Zählprinzipien verstehen) und Mengenrelationen (Arithmetisches Verständnis, Zerlegbarkeit, Differenzen). Eine ganzheitliche Einführung (Zahlenraum bis 10 oder 20 als Ganzes) unterstützt das aktive Entdecken von Teil‑Ganzes‑Beziehungen, dem Vergleich von Zahlen und ihrer Positionierung. Die Fuson‑Stufen der Zahlwortreihe beschreiben, wie flexibel Kinder die Reihe weiterzählen können – von starrer bis zu vollständig reversibler Reihenfolge.",
-   "beispiel": "Ein Kind sieht sechs Würfel in einer Gruppe, erkennt sofort die Gruppe von fünf Würfeln und ergänzt den fehlenden Würfel, um die Menge auf sechs zu bringen, ohne jeden Würfel einzeln zu zählen.",
+   "titel": "Vorerfahrungen, Mengenerfassung und Zählentwicklung",
+   "erklaerung": "Noch bevor Kinder exakt zählen können, sind sie in der Lage, Mengen zu erfassen. Bei ungeordneten Mengen von bis zu drei bis fünf Elementen geschieht dies auf einen Blick über die simultane Anzahlerfassung. Bei größeren Mengen ab sechs Objekten gelingt die Bestimmung ohne Zählen nur über die quasi-simultane Anzahlerfassung, indem das Kind geordnete Teilmengen wie bei einem Würfelbild erkennt. Das exakte Zählen lernen Kinder über festgelegte Zählprinzipien. Diese gliedern sich in How-to-count-Prinzipien wie das Eindeutigkeitsprinzip, das Prinzip der stabilen Ordnung und das Kardinalzahlprinzip sowie in What-to-count-Prinzipien wie das Abstraktionsprinzip und die Irrelevanz der Anordnung. Mathematisch gesehen stellt Zählen eine bijektive Abbildung dar, bei der jedem gezählten Element genau ein Wort der Zahlwortreihe zugeordnet wird. Karen Fuson beschreibt die Entwicklung der Zahlwortreihe in fünf Stufen, die von einem ungeteilten Aufsagen wie ein Gedicht bis hin zu einer vollständig umkehrbaren Reihe reichen, bei der vorwärts und rückwärts gezählt werden kann. Für den Schulanfang hat sich eine ganzheitliche Einführung des Zahlenraums bis 10 oder 20 bewährt. Zentral für tragfähige Zahlbeziehungen sind dabei das Teil-Ganzes-Konzept, das Vergleichen von Anzahlen und das räumliche Positionieren von Zahlen.",
+   "beispiel": "Ein Kind sieht eine Fünf auf einem Spielwürfel und weiß sofort ohne Abzählen, dass es fünf Augen sind, weil es die Punkte in Viererblock und Mittelpunkt zerlegt.",
    "begriffe": [
     {
      "begriff": "Simultane Anzahlerfassung",
-     "einfach": "Sofortiges Erkennen kleiner Mengen"
+     "einfach": "Das schlagartige Erfassen von bis zu vier oder fünf ungeordneten Gegenständen auf einen einzigen Blick."
     },
     {
-     "begriff": "Quasi‑simultane Anzahlerfassung",
-     "einfach": "Erkennen größerer Mengen durch Struktur"
+     "begriff": "Quasi-simultane Anzahlerfassung",
+     "einfach": "Das schnelle Erkennen größerer Mengen ab sechs Objekten durch das Entdecken vertrauter Strukturen und Teilmengen."
     },
     {
-     "begriff": "How‑to‑count‑Prinzipien",
-     "einfach": "Regeln, wie man beim Zählen vorgeht"
+     "begriff": "How-to-count-Prinzipien",
+     "einfach": "Drei Grundregeln des Zählens, die genau festlegen, wie der Zählvorgang technisch ausgeführt werden muss."
     },
     {
-     "begriff": "What‑to‑count‑Prinzipien",
-     "einfach": "Regeln, was beim Zählen gezählt werden darf"
+     "begriff": "What-to-count-Prinzipien",
+     "einfach": "Zwei Zählregeln, die bestimmen, welche Gegenstände gezählt werden dürfen und dass ihre Anordnung keine Rolle spielt."
     },
     {
-     "begriff": "Bijektive Abbildung",
-     "einfach": "Eindeutige Zuordnung zwischen Menge und Zahlenfolge"
+     "begriff": "Kardinalzahlprinzip",
+     "einfach": "Die Erkenntnis, dass das zuletzt genannte Zahlwort beim Zählen gleichzeitig die Gesamtzahl aller Elemente angibt."
     },
     {
-     "begriff": "Ganzheitliche Einführung",
-     "einfach": "Zahlenraum bis 10/20 wird als ganze Einheit gelehrt"
+     "begriff": "bijektive Abbildung",
+     "einfach": "Eine mathematische Zuordnung zwischen zwei Mengen, bei der jedem Element der einen Menge genau ein Element der anderen entspricht."
     },
     {
-     "begriff": "Teil‑Ganzes‑Konzept",
-     "einfach": "Verständnis, dass Zahlen aus Teilen bestehen"
+     "begriff": "Zahlwortreihe nach Fuson",
+     "einfach": "Ein Entwicklungsmodell in fünf Niveaus, das beschreibt, wie Kinder die Reihe der Zahlwörter immer flexibler beherrschen."
     },
     {
-     "begriff": "Zahlwortreihe (Fuson)",
-     "einfach": "Stufen, wie flexibel Kinder Zahlen aufzählen können"
-    },
-    {
-     "begriff": "Basisfertigkeiten",
-     "einfach": "Erste Stufe der Zahlbegriffsentwicklung"
-    },
-    {
-     "begriff": "Anzahlkonzept",
-     "einfach": "Zweite Stufe – Zahlen repräsentieren Mengen"
+     "begriff": "Teil-Ganzes-Konzept",
+     "einfach": "Das grundlegende Verständnis, dass eine Gesamtzahl aus verschiedenen Teilmengen zusammengesetzt und in diese zerlegt werden kann."
     }
    ],
    "vorlesungen": [
@@ -171,49 +151,41 @@
    ]
   },
   {
-   "titel": "Stellenwertsysteme und Zahlumwandlungen",
-   "erklaerung": "Historisch gab es verschiedene Zahl- und Stellenwertsysteme. Das ägyptische System nutzte Hieroglyphen und Bündelungen zu Zehnern, jedoch ohne Stellenwertprinzip. Das babylonische Sexagesimalsystem arbeitet mit Basis 60 und entstand aus dem Zählen von Fingergliedern. Die römische Zahlschrift verwendet eine positionsunabhängige 5‑ und 2‑Bündelung, hat keine Null und erschwert schriftliche Rechnungen. Das heutige Dezimalsystem basiert auf dem Stellenwertprinzip: Jede Ziffer steht für eine bestimmte Potenz von 10, und die Null kennzeichnet leere Stellen. Nicht‑dezimalen Systeme benötigen genau g Ziffern (0‑g‑1) für die Basis g; für g > 10 werden Buchstaben wie A, B, … als Ziffern verwendet (Hexadezimalsystem). Zur Umrechnung von Dezimal in eine andere Basis gibt es drei Verfahren: den Greedy‑Algorithmus (größtmögliche Potenzen von g ziehen), das Divisionsrestverfahren (fortlaufende Division, Reste bilden die Ziffern) und das Horner‑Schema (zurückführen in Dezimal). Die Inversion im Deutschen („fünfundzwanzig“) führt häufig zu Schreib‑ und Lesefehlern bei Kindern.",
-   "beispiel": "Um die Dezimalzahl 125 in das Binärsystem (Basis 2) zu wandeln, teilt man wiederholt durch 2 und notiert die Reste: 125 ÷ 2 = 62 R 1, 62 ÷ 2 = 31 R 0 … → 1111101₂.",
+   "titel": "Stellenwertsysteme und Zahlaufbau",
+   "erklaerung": "In der Geschichte der Menschheit entstanden ganz unterschiedliche Zahl- und Stellenwertsysteme. Das ägyptische System nutzte einfache Bildzeichen mit reiner Bündelung zu Zehnern ohne feste Positionen. Die Babylonier schufen das Sexagesimalsystem zur Basis 60 mit Keilschriftzeichen, das historisch auf dem Zählen von zwölf Fingergliedern basierte. Die römische Zahlschrift arbeitete mit einer abwechselnden Fünfer- und Zweierbündelung, besaß keine Null und erschwerte das schriftliche Rechnen erheblich. Unser heutiges Dezimalsystem basiert auf dem Stellenwertprinzip mit der Basis 10. Jede Ziffer vereint dabei den Anzahlaspekt der gebildeten Bündel mit dem Stellenwert, der sich aus der Position der Ziffer ergibt. Eine leere Stelle wird durch das Symbol Null gekennzeichnet. Eine didaktische Hürde stellt die Zahlwortinversion im Deutschen dar, da Zehner und Einer beim Sprechen verdreht werden. Mathematisch lässt sich jede Zahl auch in nicht-dekadischen Stellenwertsystemen darstellen. Zur Umrechnung einer Zahl aus dem Dezimalsystem in eine andere Basis werden der Greedy-Algorithmus oder das Divisionsrestverfahren genutzt, während das Horner-Schema eine effiziente Rückrechnung ins Dezimalsystem erlaubt.",
+   "beispiel": "Wenn ein Erstklässler die gesprochene Zahl 'vierundzwanzig' als 42 aufschreibt, stolpert er über die deutsche Zahlwortinversion, die den Einer vor dem Zehner nennt.",
    "begriffe": [
     {
-     "begriff": "Ägyptisches Zahlsystem",
-     "einfach": "Zahlenschrift ohne Stellenwert, nur Bündelungen"
+     "begriff": "Stellenwertprinzip",
+     "einfach": "Ein Prinzip der Zahldarstellung, bei dem der tatsächliche Wert einer Ziffer von ihrem genauen Platz in der Zahl abhängt."
+    },
+    {
+     "begriff": "Anzahlaspekt",
+     "einfach": "Die Bedeutung einer Ziffer, die anzeigt, wie viele Bündel einer bestimmten Stufe vorhanden sind."
     },
     {
      "begriff": "Sexagesimalsystem",
-     "einfach": "Stellenwertsystem zur Basis 60"
+     "einfach": "Ein historisches babylonisches Stellenwertsystem, das als Grundzahl die Basis 60 verwendet."
     },
     {
-     "begriff": "Römische Zahlschrift",
-     "einfach": "Positionsunabhängige Schreibweise ohne Null"
+     "begriff": "Inversion im Deutschen",
+     "einfach": "Die sprachliche Besonderheit im Deutschen, bei zweistelligen Zahlen zuerst den Einer und dann den Zehner zu sprechen."
     },
     {
-     "begriff": "Dezimalsystem",
-     "einfach": "Stellenwertsystem zur Basis 10 mit Null"
+     "begriff": "Nicht-dekadische Stellenwertsysteme",
+     "einfach": "Zahlensysteme, die statt der Zehn eine andere Zahl wie die Zwei oder Sechzehn als Bündelungsbasis nutzen."
     },
     {
-     "begriff": "Stellenwertprinzip",
-     "einfach": "Jede Stelle hat einen unterschiedlichen Wert (10⁰, 10¹, 10² …)"
-    },
-    {
-     "begriff": "Basis g",
-     "einfach": "Allgemeine Zahlensystembasis, z. B. 2, 8, 16"
-    },
-    {
-     "begriff": "Hexadezimalsystem",
-     "einfach": "Basis 16, Ziffern 0‑9 und A‑F"
-    },
-    {
-     "begriff": "Greedy‑Algorithmus",
-     "einfach": "Umwandlung, indem die größte Potenz von g gezogen wird"
+     "begriff": "Greedy-Algorithmus",
+     "einfach": "Ein Rechenverfahren von links nach rechts, das schrittweise die größtmögliche Potenz der Basis von einer Zahl abzieht."
     },
     {
      "begriff": "Divisionsrestverfahren",
-     "einfach": "Umwandlung durch wiederholte Division, Reste bilden die Ziffern"
+     "einfach": "Eine Methode von rechts nach links, bei der fortgesetzt durch die Basis geteilt wird und die Reste die neuen Ziffern bilden."
     },
     {
-     "begriff": "Horner‑Schema",
-     "einfach": "Effizientes Verfahren, um eine Zahl aus einer anderen Basis zurückzurechnen"
+     "begriff": "Horner-Schema",
+     "einfach": "Ein geschicktes Rechenschema, um Zahlen aus fremden Stellenwertsystemen schnell wieder ins Zehnersystem umzuwandeln."
     }
    ],
    "vorlesungen": [
@@ -221,57 +193,41 @@
    ]
   },
   {
-   "titel": "Addition und Subtraktion – Grundvorstellungen und Rechengesetze",
-   "erklaerung": "Bruner unterscheidet drei Darstellungsmodi: enaktiv (Handeln mit Materialien), ikonisch (Bilder) und symbolisch (Sprache und Formeln). Der Wechsel innerhalb einer Ebene heißt intramodaler Transfer, zwischen den Ebenen intermodaler Transfer. Grundvorstellungen (präskriptive Kategorien) geben vor, wie die Operationen verstanden werden sollen, während individuelle Vorstellungen die tatsächlichen mentalen Bilder der Kinder darstellen. Für Addition und Subtraktion gibt es zwei Dimensionen: Situationsdynamik (dynamisch = Vorgang über die Zeit, statisch = Zustand) und Mengenbeziehungen (Vereinigung/Teil‑Ganzes vs. Vergleich). So kann Addition als dynamische Mengenvereinigung (etwas hinzufügen) oder als statischer Vergleich (Ausgleichen) gesehen werden. Die Rechengesetze gelten nur für die Addition: das Kommutativgesetz (a + b = b + a) und das Assoziativgesetz (a + b + c = a + (b + c)). Für die Subtraktion gibt es kein solches Gesetz. Um vom reinen Zählen zu abstrahieren, nutzen Kinder Ableitungsstrategien wie Tauschaufgaben (Kommutativität), Verdoppeln, Kraft der 5, Nachbaraufgaben oder Analogieaufgaben. Beim Zehnerübergang wird das „Auffüllen zur 10“ als Bündelung im Stellenwertsystem eingesetzt.",
-   "beispiel": "Bei 7 + 5 nutzt ein Kind die Kraft‑der‑5‑Strategie: 7 + 5 = (7 + 3) + 2 = 10 + 2 = 12.",
+   "titel": "Addition, Subtraktion und Darstellungsvernetzung",
+   "erklaerung": "Das Erarbeiten von Rechenoperationen baut auf der Vernetzung verschiedener Darstellungsebenen nach Bruner auf. Dabei wird zwischen enaktivem Handeln, ikonischen Bildern sowie symbolisch-sprachlichen Texten und symbolisch-formalen Termen gewechselt. Einen Wechsel innerhalb derselben Ebene nennt man intramodalen Transfer, während der Wechsel zwischen verschiedenen Ebenen als intermodaler Transfer bezeichnet wird. Ein echtes Operationsverständnis bedeutet, dass Kinder Rechenzeichen mit verinnerlichten Handlungen und Grundvorstellungen verknüpfen. Bei Addition und Subtraktion unterscheidet man die Situationsdynamik in dynamische Handlungen und statische Zustände sowie die Art der Beziehung in Mengenvereinigung und Mengenvergleich. So kann eine Addition das Hinzufügen, Vereinigen, Ausgleichen oder Vergleichen bedeuten, während eine Subtraktion als Abziehen, Teil-Ganzes-Zerlegung, Ergänzen oder Unterschied verstanden wird. Für die Addition gelten das Kommutativ- und das Assoziativgesetz, die bei der Subtraktion nicht anwendbar sind. Um das zählende Rechnen zu überwinden, erlernen Kinder strukturierte Ableitungsstrategien wie Tauschaufgaben, Verdoppeln, die Kraft der Fünf, Nachbaraufgaben oder Analogieaufgaben. Der Zehnerübergang wird über schrittweises Rechnen, gegensinniges Verändern oder Hilfsaufgaben gemeistert und entspricht mathematisch einem Bündelungsvorgang.",
+   "beispiel": "Ein Kind rechnet die Aufgabe 3 + 8, indem es die Tauschaufgabe 8 + 3 nutzt und dann schrittweise 8 + 2 = 10 und 10 + 1 = 11 rechnet.",
    "begriffe": [
     {
-     "begriff": "Enaktiv",
-     "einfach": "Lernen durch Handeln mit Materialien"
+     "begriff": "intramodaler Transfer",
+     "einfach": "Das Übertragen einer mathematischen Information von einer Darstellung in eine andere innerhalb derselben Ebene."
     },
     {
-     "begriff": "Ikonisch",
-     "einfach": "Lernen durch bildliche Darstellungen"
-    },
-    {
-     "begriff": "Symbolisch",
-     "einfach": "Lernen mit Sprache und Formeln"
-    },
-    {
-     "begriff": "Intramodaler Transfer",
-     "einfach": "Wechsel innerhalb einer Darstellungsform"
-    },
-    {
-     "begriff": "Intermodaler Transfer",
-     "einfach": "Wechsel zwischen Darstellungsformen"
-    },
-    {
-     "begriff": "Grundvorstellungen",
-     "einfach": "Vorgeschriebene, ideale Vorstellungen von Operationen"
+     "begriff": "intermodaler Transfer",
+     "einfach": "Der Wechsel einer mathematischen Darstellung über die Grenzen zweier verschiedener Darstellungsebenen hinweg."
     },
     {
      "begriff": "Operationsverständnis",
-     "einfach": "Verknüpfung von Handlung und mentalem Nachdenken"
+     "einfach": "Die Fähigkeit, Rechenoperationen gedanklich mit passenden Alltagshandlungen, Bildern und Grundvorstellungen zu verknüpfen."
     },
     {
-     "begriff": "Kommutativgesetz (Addition)",
-     "einfach": "a + b = b + a"
+     "begriff": "Kommutativgesetz",
+     "einfach": "Das mathematische Vertauschungsgesetz, wonach sich das Ergebnis bei vertauschten Zahlen bei Plus oder Mal nicht ändert."
     },
     {
-     "begriff": "Assoziativgesetz (Addition)",
-     "einfach": "a + (b + c) = (a + b) + c"
+     "begriff": "Assoziativgesetz",
+     "einfach": "Das mathematische Verbindungsgesetz, das besagt, dass die Klammerung bei reinen Plus- oder Malrechnungen beliebig ist."
     },
     {
-     "begriff": "Tauschaufgabe",
-     "einfach": "Umstellung der Summanden dank Kommutativität"
+     "begriff": "Ableitungsstrategien",
+     "einfach": "Strukturierte Rechenwege, bei denen ein unbekanntes Ergebnis aus bereits bekannten Grundaufgaben hergeleitet wird."
     },
     {
-     "begriff": "Kraft der 5",
-     "einfach": "Zerlegung einer Zahl in 5 + Rest"
+     "begriff": "Kraft der Fünf",
+     "einfach": "Eine Rechenstrategie, bei der die Zahl Fünf als geschickte Zwischenstation zum Rechnen genutzt wird."
     },
     {
      "begriff": "Zehnerübergang",
-     "einfach": "Auffüllen zur nächsten Zehnerstelle"
+     "einfach": "Das Überschreiten der Zehnergrenze bei einer Rechnung, was im Stellenwertsystem das Bündeln zu einem Zehner erfordert."
     }
    ],
    "vorlesungen": [
@@ -279,53 +235,41 @@
    ]
   },
   {
-   "titel": "Multiplikation und Division – Vorstellungen und Rechengesetze",
-   "erklaerung": "Für die Multiplikation gibt es vier Grundvorstellungen: zeitlich‑sukzessive (Wiederholung einer Handlung), räumlich‑simultane (gleichzeitige Anordnung gleicher Mengen), kombinatorische (Alle möglichen Kombinationen zweier Mengen) und als wiederholte Addition. Die Division wird als Aufteilen (Gleichverteilung) und Verteilen (Verteilen von Einheiten) beschrieben. Die bekannten Rechengesetze gelten auch für die Multiplikation: das Kommutativgesetz (a·b = b·a), das Assoziativgesetz (a·b·c = (a·b)·c) und das Distributivgesetz (a·(b + c) = a·b + a·c). Für die Subtraktion gibt es keine entsprechenden Gesetze. Weiterhin werden Skalierung (Vergrößerung um einen Faktor), multiplikativer Vergleich (dreimal so hoch) und Proportionalität (Verhältnisse bleiben konstant) unterschieden. Das Einmaleins wird heute ganzheitlich eingeführt, wobei die Reihen 1er, 2er, 5er und 10er besonders betont werden. Strategien wie Nachbaraufgabe, Verdoppeln/Halbieren oder Umkehraufgabe erleichtern das Kopfrechnen. Bei der Division wird häufig die Umkehraufgabe (Multiplikation) genutzt, um das Ergebnis zu prüfen.",
-   "beispiel": "Um 8 ÷ 4 zu lösen, denkt das Kind an die Umkehraufgabe 4·? = 8 und findet, dass 4·2 = 8, also ist 8 ÷ 4 = 2.",
+   "titel": "Multiplikation und Division",
+   "erklaerung": "Die Multiplikation und die Division bauen auf eigenständigen Grundvorstellungen auf. Bei der Multiplikation unterscheidet man die zeitlich-sukzessive Vorstellung als wiederholte Handlung, die räumlich-simultane Anordnung in Rastern sowie die kombinatorische Vorstellung aller Paarbildungen als kartesisches Produkt. Weitere Vorstellungen sind die Skalierung, der multiplikative Vergleich und die Proportionalität. Ein didaktischer Nachteil der Multiplikation als reine wiederholte Addition ist, dass die Kommutativität unklar bleibt und Multiplikation nicht als eigenständige Operation erscheint. Bei der Division unterscheidet man grundlegend zwischen dem Aufteilen in Portionen gegebener Größe und dem Verteilen auf eine feste Anzahl von Empfängern. Für die Multiplikation gelten das Kommutativ-, das Assoziativ- und in Verbindung mit der Addition das Distributivgesetz. Dass Multiplizieren immer vergrößert und Dividieren immer verkleinert, gilt nur für natürliche Zahlen größer null, nicht aber für rationale Zahlen. Im Unterricht wird das Einmaleins heute ganzheitlich eingeführt, wobei Kernaufgaben wie die Einer-, Zweier-, Fünfer- und Zehnerreihe sowie Quadratzahlen als Anker dienen. Unbekannte Aufgaben werden über Strategien wie Nachbaraufgaben, Tauschaufgaben, Verdoppeln oder gegensinniges Verändern abgeleitet.",
+   "beispiel": "Ein Kind teilt 12 Bonbons gerecht an 3 Kinder aus, indem es reihum jedem ein Bonbon gibt; das entspricht der Grundvorstellung des Verteilens.",
    "begriffe": [
     {
-     "begriff": "Zeitlich‑sukzessive Vorstellung",
-     "einfach": "Multiplikation als wiederholte Handlung"
+     "begriff": "Zeitlich-sukzessive Vorstellung",
+     "einfach": "Die Deutung der Multiplikation als eine bestimmte Handlung, die zeitlich hintereinander mehrfach wiederholt wird."
     },
     {
-     "begriff": "Räumlich‑simultane Vorstellung",
-     "einfach": "Multiplikation als gleichzeitige Anordnung"
+     "begriff": "Räumlich-simultane Vorstellung",
+     "einfach": "Das Verständnis der Multiplikation als gleichzeitig sichtbare, geordnete Punkte- oder Rechteckanordnung."
     },
     {
      "begriff": "Kombinatorische Vorstellung",
-     "einfach": "Alle möglichen Paare zweier Mengen"
+     "einfach": "Das Auffassen der Multiplikation als Gesamtzahl aller Kombinationsmöglichkeiten zweier Mengen."
     },
     {
-     "begriff": "Assoziativgesetz (Multiplikation)",
-     "einfach": "a·b·c = (a·b)·c"
+     "begriff": "Kartesisches Produkt",
+     "einfach": "Die mathematische Menge aller geordneten Paare, die man aus zwei Mengen bilden kann."
+    },
+    {
+     "begriff": "Aufteilen",
+     "einfach": "Eine Grundvorstellung des Teilens, bei der ermittelt wird, wie viele vorgegebene Portionen gebildet werden können."
+    },
+    {
+     "begriff": "Verteilen",
+     "einfach": "Eine Grundvorstellung des Teilens, bei der eine Gesamtmenge gleichmäßig auf eine bekannte Anzahl von Empfängern aufgeteilt wird."
     },
     {
      "begriff": "Distributivgesetz",
-     "einfach": "a·(b + c) = a·b + a·c"
+     "einfach": "Das Verteilungsgesetz, nach dem man eine Summe mit einer Zahl multipliziert, indem man jeden Summanden einzeln malnimmt."
     },
     {
-     "begriff": "Skalierung",
-     "einfach": "Vergrößerung einer Größe um einen Faktor"
-    },
-    {
-     "begriff": "Multiplikativer Vergleich",
-     "einfach": "„dreimal so groß wie“"
-    },
-    {
-     "begriff": "Proportionalität",
-     "einfach": "Verhältnisse bleiben gleich"
-    },
-    {
-     "begriff": "Einmaleins‑Reihen",
-     "einfach": "Grundlegende Multiplikationstabellen (1er, 2er, 5er, 10er)"
-    },
-    {
-     "begriff": "Nachbaraufgabe (Multiplikation)",
-     "einfach": "Ausnutzung benachbarter Zahlen, z. B. 4·8 = 5·8 − 8"
-    },
-    {
-     "begriff": "Umkehraufgabe (Division)",
-     "einfach": "Multiplikation nutzen, um Division zu prüfen"
+     "begriff": "Kernaufgaben",
+     "einfach": "Leicht einprägsame Grundaufgaben des Einmaleins, von denen aus schwierigere Rechnungen abgeleitet werden können."
     }
    ],
    "vorlesungen": [
@@ -333,49 +277,41 @@
    ]
   },
   {
-   "titel": "Halbschriftliches Rechnen – Strategien und Notation",
-   "erklaerung": "Halbschriftliches Rechnen (auch gestütztes Kopfrechnen) kombiniert das Kopfrechnen mit Notizen von Zwischenschritten, wobei mit ganzen Zahlen (Zahlenrechnen) statt Ziffern (Ziffernrechnen) gearbeitet wird. Drei Hauptstrategien werden unterschieden: Schrittweises Rechnen (Zerlegung einer Zahl in Teilaufgaben), stellenweises Rechnen (Zerlegung nach Stellenwerten und getrennte Berechnung) und Ableiten. Ableiten teilt sich in Vereinfachen (Ersetzen durch gleichwertige Aufgabe, kein Zurückrechnen nötig) und Hilfsaufgabe (Lösen einer ähnlichen, leichteren Aufgabe, Ergebnis muss zurückgerechnet werden). Für die Notation gibt es die Gleichungsschreibweise (universell, aber aufwändig) und den Rechenstrich bzw. leeren Zahlenstrahl (plastisch, gut für schrittweises Rechnen). Empirische Befunde von Selter (2000) zeigen, dass Grundschulkinder bei einfachen Additionen und Subtraktionen hauptsächlich schrittweise und stellenweise Strategien nutzen, während Ableiten selten vorkommt. Bei der Aufgabe 701 − 698 wählen Kinder zunächst Kopfrechnen, später jedoch häufig das schriftliche Verfahren, obwohl das Ergebnis leicht im Kopf zu finden wäre.",
-   "beispiel": "Für 84 − 27 zerlegt ein Kind die 27 in 20 + 7, rechnet 84 − 20 = 64 und dann 64 − 7 = 57, notiert die Zwischenschritte aber nicht jede Ziffer separat.",
+   "titel": "Halbschriftliche Rechenstrategien und Notationsformen",
+   "erklaerung": "Das halbschriftliche Rechnen wird auch als gestütztes Kopfrechnen bezeichnet, da Zwischenschritte oder Teilergebnisse schriftlich festgehalten werden. Es unterscheidet sich vom schriftlichen Rechnen dadurch, dass flexibel mit ganzen Zahlen statt mit einzelnen Ziffern operiert wird. Zudem sind die Lösungswege und Notationsformen nicht starr vorgeschrieben. In der Fachdidaktik werden drei Hauptstrategien unterschieden: schrittweises Rechnen, stellenweises Rechnen sowie das Ableiten. Das Ableiten teilt sich wiederum auf in das Vereinfachen, bei dem die Aufgabe durch eine gleichwertige Ersatzaufgabe ersetzt wird und kein Zurückrechnen nötig ist, und die Hilfsaufgabe, bei der eine leichtere Aufgabe gelöst und das Zwischenergebnis danach korrigiert wird. Für das Festhalten der Rechenwege gibt es verschiedene Notationsformen. Die Gleichungsschreibweise kann zwar für alle Operationen genutzt werden, bedeutet aber einen hohen Schreibaufwand und spiegelt kindliche Denkwege oft nicht wider. Der Rechenstrich oder leere Zahlenstrahl stellt Lösungswege sehr anschaulich dar, eignet sich jedoch nur für das schrittweise Rechnen. Eine empirische Studie von Christoph Selter zeigte, dass Kinder vor allem schrittweise oder stellenweise rechnen und selten ableiten. Zudem wechseln Kinder nach der Einführung schriftlicher Verfahren selbst bei Aufgaben wie 701 - 698 massenhaft zum schriftlichen Rechnen, anstatt die Aufgabe im Kopf oder durch Ergänzen zu lösen.",
+   "beispiel": "Um 45 + 28 zu rechnen, zerlegt ein Kind die 28 und rechnet zuerst 45 + 20 = 65 und danach 65 + 8 = 73 auf einem Rechenstrich auf.",
    "begriffe": [
     {
      "begriff": "Halbschriftliches Rechnen",
-     "einfach": "Kopfrechnen mit Notizen von Zwischenschritten"
+     "einfach": "Ein flexibles Rechnen mit ganzen Zahlen, bei dem Zwischenschritte zur Entlastung des Gedächtnisses notiert werden."
     },
     {
      "begriff": "Schrittweises Rechnen",
-     "einfach": "Zerlegung einer Aufgabe in Teilaufgaben"
+     "einfach": "Eine halbschriftliche Strategie, bei der eine der beiden Zahlen in handliche Teilschritte zerlegt wird."
     },
     {
      "begriff": "Stellenweises Rechnen",
-     "einfach": "Zerlegung nach Zehner‑ und Einerstellen"
+     "einfach": "Ein Rechenweg, bei dem beide Zahlen nach ihren Hundertern, Zehnern und Einern getrennt verrechnet werden."
     },
     {
      "begriff": "Ableiten",
-     "einfach": "Strategie, die auf einer verwandten, leichteren Aufgabe basiert"
+     "einfach": "Das geschickte Lösen einer Rechnung durch Ausnutzen bekannter mathematischer Beziehungen."
     },
     {
      "begriff": "Vereinfachen",
-     "einfach": "Ersetzen durch gleichwertige Aufgabe ohne Rückrechnen"
+     "einfach": "Das Umwandeln einer Aufgabe in eine gleichwertige Ersatzaufgabe, ohne dass am Ende etwas zurückgerechnet werden muss."
     },
     {
      "begriff": "Hilfsaufgabe",
-     "einfach": "Lösen einer ähnlichen Aufgabe und späteres Rückrechnen"
-    },
-    {
-     "begriff": "Gleichungsschreibweise",
-     "einfach": "Standardisierte Notation für alle Rechenarten"
+     "einfach": "Das Rechnen mit einer leicht veränderten Nachbarzahl, deren Abweichung am Ende wieder korrigiert werden muss."
     },
     {
      "begriff": "Rechenstrich / leerer Zahlenstrahl",
-     "einfach": "Visuelle Darstellung von Zwischenschritten"
+     "einfach": "Eine offene Linie ohne feste Skalierung, auf der Sprünge und Zwischenergebnisse beim schrittweisen Rechnen skizziert werden."
     },
     {
-     "begriff": "Selter‑Studie (2000)",
-     "einfach": "Untersuchung, wie Kinder Rechenstrategien wählen"
-    },
-    {
-     "begriff": "Ergänzen (Subtraktion)",
-     "einfach": "Strategie, bei der man zur nächsten Zehnerzahl auffüllt"
+     "begriff": "Gleichungsschreibweise",
+     "einfach": "Das schrittweise Festhalten von Rechenwegen in Form von mathematischen Gleichungszeilen."
     }
    ],
    "vorlesungen": [
@@ -383,144 +319,187 @@
    ]
   },
   {
-   "titel": "Schriftliches Rechnen – Algorithmen und Verfahren",
-   "erklaerung": "Ein Algorithmus ist ein klar strukturierter, endlicher Ablauf von Schritten, der von einer Ausgangssituation sicher zum Ziel führt. Beim schriftlichen Rechnen wird auf der symbolischen Ebene mit Ziffern und Stellenwerten gearbeitet, nicht mehr mit ganzen Zahlen. Das Normalverfahren ist ein festgelegtes, standardisiertes Verfahren, das bei allen Schülerinnen und Schülern gleich ist und hohe Zuverlässigkeit bietet. Die Einführung erfolgt aktiv‑entdeckend (Winter): zuerst eine herausfordernde Situation, dann Materialarbeit, sukzessive Abstraktion und schließlich das Bündeln zum Normalverfahren. Die Fortschreitende Schematisierung (Treffers) verfeinert individuelle Wege schrittweise bis zum Algorithmus. Bei der Subtraktion gibt es verschiedene Sprechweisen (Abziehen vs. Ergänzen) und Techniken zur Übertragsbehandlung: Entbündeln, Erweitern und Auffüllen. Das schriftliche Divisionsverfahren durchläuft vier Stufen: konkretes Material (Verteilen), sukzessive Verteilung (schrittweises Abziehen), Verteilung maximaler Einheiten (stellenweise Bestimmung) und schließlich das Normalverfahren mit der Aufteil‑Sprechweise („passt in“). Während des Lernens wird der Stellenwertübertrag (z. B. beim Zehnerübergang) als Bündelung erklärt.",
-   "beispiel": "Beim schriftlichen Subtrahieren von 704 − 289 nutzt ein Kind zuerst das Entbündeln (9 → 10, 0 → 10), dann das Auffüllen, um die Subtraktion ohne negative Ziffern durchzuführen.",
+   "titel": "Schriftliche Rechenverfahren und fortschreitende Schematisierung",
+   "erklaerung": "Schriftliche Rechenverfahren basieren im Gegensatz zu den flexiblen halbschriftlichen Wegen auf festen Standardalgorithmen. Ein Algorithmus ist ein schrittweiser Handlungsplan aus endlich vielen Schritten, der zuverlässig und fehlerarm von einer Ausgangslage zur Lösung führt. Beim schriftlichen Rechnen operiert man nicht mehr mit Zahlganzen, sondern nach festen Regeln mit Ziffern auf einzelnen Stellenwerten. Didaktisch sollen diese Verfahren nicht dressiert, sondern verständnisorientiert aufgebaut werden. Dies geschieht durch aktiv-entdeckendes Lernen nach Winter und das Konzept der fortschreitenden Schematisierung nach Treffers. Dabei werden eigene Lösungswege schrittweise über Zwischenstufen zum Normalverfahren verkürzt. Bei der schriftlichen Subtraktion unterscheidet man die Sprechweisen Abziehen und Ergänzen sowie die Techniken Entbündeln, Erweitern und Auffüllen. Beim Entbündeln wird eine Zehnereinheit aufgelöst, beim Erweitern werden beide Zahlen um denselben Wert vergrößert. Bei der schriftlichen Division vollzieht sich ein Wechsel: Während der Einstieg meist über konkretes Material im Verteilen erfolgt, nutzt das schriftliche Normalverfahren die Sprechweise des Aufteilens, bei der gefragt wird, wie oft eine Zahl in eine andere hineinpasst.",
+   "beispiel": "Beim schriftlichen Subtrahieren wandelt ein Kind einen Zehner in zehn Einer um, um genügend Einer zum Abziehen zu haben, was dem Verfahren des Entbündelns entspricht.",
    "begriffe": [
     {
      "begriff": "Algorithmus",
-     "einfach": "Fester Ablauf von Schritten, der ein Ergebnis liefert"
-    },
-    {
-     "begriff": "Schriftliches Rechnen",
-     "einfach": "Rechnen mit Ziffern und festgelegten Verfahren"
-    },
-    {
-     "begriff": "Normalverfahren",
-     "einfach": "Standardisiertes, algorithmisches Rechenverfahren"
-    },
-    {
-     "begriff": "Aktiv‑entdeckendes Lernen",
-     "einfach": "Schüler entdecken Regeln selbst, bevor sie formalisiert werden"
+     "einfach": "Ein klar festgelegter, schrittweiser Rechenplan aus endlich vielen Aktionen zur Lösung einer bestimmten Aufgabenklasse."
     },
     {
      "begriff": "Fortschreitende Schematisierung",
-     "einfach": "Allmähliche Vereinfachung individueller Lösungswege"
+     "einfach": "Ein didaktisches Prinzip nach Treffers, bei dem kindliche Lösungswege schrittweise zum Standardverfahren verdichtet werden."
     },
     {
-     "begriff": "Subtraktionsverfahren (Entbündeln, Erweitern, Auffüllen)",
-     "einfach": "Verschiedene Techniken zum Umgang mit Überträgen"
+     "begriff": "Aktiv-entdeckendes Lernen",
+     "einfach": "Ein Lernansatz nach Winter, bei dem Kinder neue Rechenwege in herausfordernden Situationen eigenständig erkunden."
     },
     {
-     "begriff": "Sprechweise (Abziehen, Ergänzen)",
-     "einfach": "Unterschiedliche sprachliche Herangehensweise beim Subtrahieren"
+     "begriff": "Abziehen",
+     "einfach": "Eine Sprechweise bei der Subtraktion, bei der man schrittweise den unteren Wert vom oberen Wert wegnimmt."
     },
     {
-     "begriff": "Stellenwertübertrag",
-     "einfach": "Bündelung von Zehnern beim Zehnerübergang"
+     "begriff": "Ergänzen",
+     "einfach": "Eine Sprechweise bei der Subtraktion, bei der man bestimmt, wie viel von der kleineren zur größeren Zahl fehlt."
     },
     {
-     "begriff": "Division – Normalverfahren",
-     "einfach": "Algorithmisches Vorgehen beim Teilen"
+     "begriff": "Entbündeln",
+     "einfach": "Eine Technik beim Subtraktionsübertrag, bei der ein höherer Stellenwert aufgelöst und der niedrigeren Stelle zugeschlagen wird."
     },
     {
-     "begriff": "Aufteil‑Sprechweise",
-     "einfach": "Frage „Wie oft passt die Zahl in…?“ beim Dividieren"
+     "begriff": "Erweitern",
+     "einfach": "Eine Technik beim Subtraktionsübertrag, bei der Minuend und Subtrahend um denselben Wert vergrößert werden."
+    },
+    {
+     "begriff": "Auffüllen",
+     "einfach": "Ein Subtraktionsverfahren, bei dem vom Subtrahenden aus stellenweise bis zum Minuenden schrittweise aufgefüllt wird."
     }
    ],
    "vorlesungen": [
     9
    ]
+  },
+  {
+   "titel": "Argumentieren, Begründen und mathematisches Beweisen",
+   "erklaerung": "Mathematisches Argumentieren, Begründen und Beweisen sind sowohl in den Bildungsstandards als prozessbezogene Kompetenz als auch in der Leitidee Muster und Strukturen fest verankert. Begründen fungiert als umfassender Oberbegriff für das Aufzeigen von Ursachen und Zusammenhängen. Das mathematische Argumentieren verbindet Aussagen zu logischen Ketten, während das Beweisen die Allgemeingültigkeit einer Behauptung durch schrittweise Deduktion aus bekannten Grundaussagen ableitet. Nach Wittmann und Müller existieren verschiedene Beweistypen: Das experimentelle Beweisen prüft Aussagen nur an Einzelfällen, ohne allgemeine Gültigkeit zu garantieren. Beim inhaltlich-anschaulichen oder präformalen Beweisen wird die Gesetzmäßigkeit an einem generischen Beispiel so dargestellt, dass das allgemeine Prinzip für eine ganze Klasse erkennbar wird. Das formal-deduktive Beweisen nutzt dagegen die strenge formale Symbolsprache. In der Primarstufe stehen generische Beispiele und Bilder im Vordergrund, während in höheren Klassen die Algebraisierung und die vollständige Induktion greifen. Ein typisches Anwendungsfeld sind figurierte Zahlen wie Dreieckszahlen, an denen sich etwa die Gaußsche Summenformel inhaltlich-anschaulich durch das Verdoppeln und Zusammenfügen zu einem Rechteck herleiten lässt.",
+   "beispiel": "Ein Grundschulkind zeigt anhand eines Musters aus Plättchen, dass zwei ungerade Zahlen zusammen immer eine gerade Zahl ergeben, weil sich die beiden einzelnen überstehenden Nasen zu einem Paar verbinden.",
+   "begriffe": [
+    {
+     "begriff": "Mathematisches Argumentieren",
+     "einfach": "Das Verknüpfen mathematischer Aussagen zu logisch nachvollziehbaren Begründungsketten."
+    },
+    {
+     "begriff": "Beweisen",
+     "einfach": "Der lückenlose Nachweis der Allgemeingültigkeit einer mathematischen Aussage ausgehend von Grundannahmen."
+    },
+    {
+     "begriff": "Experimentelles Beweisen",
+     "einfach": "Das bloße Überprüfen einer mathematischen Vermutung an einzelnen Zahlenbeispielen ohne Allgemeingültigkeit."
+    },
+    {
+     "begriff": "Inhaltlich-anschauliches Beweisen",
+     "einfach": "Das Begründen einer mathematischen Gesetzmäßigkeit an einem konkreten Beispiel, an dem das allgemeine Prinzip sichtbar wird."
+    },
+    {
+     "begriff": "Generisches Beispiel",
+     "einfach": "Ein konkretes Zahlen- oder Bildbeispiel, das stellvertretend für alle Fälle einer ganzen Aufgabenklasse steht."
+    },
+    {
+     "begriff": "Formal-deduktives Beweisen",
+     "einfach": "Das streng logische Herleiten einer mathematischen Aussage mithilfe formaler algebraischer Symbole."
+    },
+    {
+     "begriff": "Figurierte Zahlen",
+     "einfach": "Zahlen, die sich durch regelmäßige geometrische Punktmuster wie Dreiecke oder Rechtecke veranschaulichen lassen."
+    },
+    {
+     "begriff": "Gaußsche Summenformel",
+     "einfach": "Eine mathematische Formel zur schnellen Berechnung der Summe aller aufeinanderfolgenden natürlichen Zahlen von 1 bis n."
+    },
+    {
+     "begriff": "Vollständige Induktion",
+     "einfach": "Ein mathematisches Beweisverfahren, das die Gültigkeit einer Aussage für alle Zahlen über Induktionsanfang und Induktionsschluss beweist."
+    }
+   ],
+   "vorlesungen": [
+    1,
+    10
+   ]
   }
  ],
  "merken": [
   {
-   "text": "Mathematikdidaktik untersucht, wie Mathematik gelernt und gelehrt wird.",
+   "text": "Das Modul L1M-G1 besteht aus den beiden Teildisziplinen Arithmetik & Diagnose im Wintersemester und Geometrie im Sommersemester.",
+   "v": 1
+  },
+  {
+   "text": "Die vollständige Induktion beweist eine Aussage für alle natürlichen Zahlen über den Induktionsanfang, die Induktionsvoraussetzung und den Induktionsschluss.",
+   "v": 1
+  },
+  {
+   "text": "Nach Piaget vollzieht sich Lernen konstruktivistisch über die Prozesse der Assimilation und Akkommodation.",
    "v": 2
   },
   {
-   "text": "Das operative Prinzip verlangt, dass Rechenoperationen umkehrbar, kombinierbar und assoziativ sind.",
+   "text": "Heinrich Winter formulierte die drei Grunderfahrungen Anwendungsorientierung, Strukturorientierung und Problemorientierung für den Mathematikunterricht.",
    "v": 2
   },
   {
-   "text": "Das E‑I‑S‑Prinzip unterscheidet enaktive, ikonische und symbolische Darstellungsweisen.",
+   "text": "Das E-I-S-Prinzip von Bruner beschreibt die drei Darstellungsebenen enaktiv, ikonisch und symbolisch.",
    "v": 2
   },
   {
-   "text": "Natürliche Zahlen ℕ₀ umfassen die Null und bilden die Basis aller weiteren Zahlbereiche.",
+   "text": "Grundvorstellungen sind präskriptive Kategorien für das, was gelernt werden soll, während individuelle Vorstellungen deskriptiv die tatsächlichen Denkmuster der Kinder erfassen.",
+   "v": 2
+  },
+  {
+   "text": "Die natürlichen Zahlen werden über die fünf Peano-Axiome axiomatisch begründet und schließen in diesem Modul die Null mit ein.",
    "v": 3
   },
   {
-   "text": "Die Peano‑Axiome definieren die natürlichen Zahlen und ermöglichen die vollständige Induktion.",
+   "text": "Man unterscheidet sieben Zahlaspekte, wobei Kardinal-, Ordinal-, Maßzahl- und Operatoraspekt inhaltlich interpretiert werden, Rechenzahl-, Kodierungs- und relationaler Zahlaspekt hingegen nicht.",
    "v": 3
   },
   {
-   "text": "Kardinal‑, Ordinal‑, Maß‑, Operator‑, Rechen‑, Kodierungs‑ und relationale Zahlaspekte beschreiben unterschiedliche Verwendungsweisen von Zahlen.",
+   "text": "Das Triple-Code-Modell nach Dehaene unterscheidet die analoge Größe, die verbal-phonologische Wortform und die visuell-arabische Ziffernform.",
    "v": 3
   },
   {
-   "text": "Das Triple‑Code‑Modell besteht aus analoger, verbal‑phonologischer und visuell‑arabischer Zahlenrepräsentation.",
-   "v": 3
-  },
-  {
-   "text": "Simultane Anzahlerfassung (Subitizing) ermöglicht das sofortige Erkennen kleiner Mengen.",
+   "text": "Simultane Anzahlerfassung funktioniert auf einen Blick bis zu fünf Elementen, während Mengen ab sechs Objekten nur über quasi-simultane Strukturen schnell erfasst werden können.",
    "v": 4
   },
   {
-   "text": "Zählen ist eine bijektive Abbildung zwischen einer Menge und einem Anfangsabschnitt der natürlichen Zahlen.",
+   "text": "Zählen basiert auf den How-to-count-Prinzipien und den What-to-count-Prinzipien und stellt mathematisch eine bijektive Abbildung dar.",
    "v": 4
   },
   {
-   "text": "Die Zahlwortreihe nach Fuson hat fünf Stufen von starr bis vollständig reversibel.",
+   "text": "Die Zahlwortreihe entwickelt sich nach Fuson in fünf Niveaus vom ungeteilten Aufsagen bis hin zur flexiblen und vollständig reversiblen Reihe.",
    "v": 4
   },
   {
-   "text": "Im Dezimalsystem bestimmt das Stellenwertprinzip den Wert jeder Ziffer anhand ihrer Position.",
+   "text": "Im Dezimalsystem verbindet jede Ziffer den Anzahlaspekt mit dem Stellenwert ihrer Position, während eine Null leere Stellen kennzeichnet.",
    "v": 5
   },
   {
-   "text": "Zur Umwandlung in andere Basen gibt es den Greedy‑Algorithmus, das Divisionsrestverfahren und das Horner‑Schema.",
+   "text": "Das babylonische Sexagesimalsystem nutzt die Basis 60, während die römische Zahlschrift auf einer alternierenden Fünfer- und Zweierbündelung ohne Null beruht.",
    "v": 5
   },
   {
-   "text": "Addition ist kommutativ und assoziativ, Subtraktion nicht.",
+   "text": "Der Wechsel innerhalb einer Darstellungsebene heißt intramodaler Transfer, während der Wechsel zwischen zwei verschiedenen Ebenen als intermodaler Transfer bezeichnet wird.",
    "v": 6
   },
   {
-   "text": "Ableitungsstrategien wie Tauschaufgabe, Verdoppeln und Kraft der 5 erleichtern das Kopfrechnen.",
-   "v": 6
-  },
-  {
-   "text": "Multiplikation ist kommutativ, assoziativ und distributiv; Division nutzt häufig die Umkehraufgabe.",
+   "text": "Die Multiplikation stützt sich auf zeitlich-sukzessive, räumlich-simultane sowie kombinatorische Grundvorstellungen.",
    "v": 7
   },
   {
-   "text": "Skalierung, multiplikativer Vergleich und Proportionalität sind weiterführende Vorstellungen der Multiplikation.",
+   "text": "Bei der Division wird grundlegend zwischen dem Aufteilen in bekannte Gruppengrößen und dem Verteilen auf eine bekannte Empfängerzahl unterschieden.",
    "v": 7
   },
   {
-   "text": "Halbschriftliches Rechnen kombiniert Kopfrechnen mit notierten Zwischenschritten und nutzt Schritt‑, Stellen‑ und Ableitungsstrategien.",
+   "text": "Das halbschriftliche Rechnen nutzt flexible Zahlenstrategien wie schrittweises Rechnen, stellenweises Rechnen oder das Ableiten über Vereinfachen und Hilfsaufgaben.",
    "v": 8
   },
   {
-   "text": "Kinder wählen bei einfachen Aufgaben häufig schrittweises oder stellenweises Rechnen, Ableiten ist selten.",
+   "text": "Die Studie von Selter (2000) belegt, dass Kinder nach der Einführung schriftlicher Verfahren selbst Aufgaben wie 701 - 698 kaum noch im Kopf oder durch Ergänzen lösen.",
    "v": 8
   },
   {
-   "text": "Ein Algorithmus ist ein eindeutiger, endlicher Ablauf von Schritten, der ein Ziel sicher erreicht.",
+   "text": "Ein Algorithmus beim schriftlichen Rechnen ist ein schrittweiser Plan zur ziffernweisen Lösung, der über fortschreitende Schematisierung aufgebaut werden soll.",
    "v": 9
   },
   {
-   "text": "Das Normalverfahren ist das standardisierte schriftliche Rechenverfahren, das durch aktiv‑entdeckendes Lernen eingeführt wird.",
+   "text": "Bei der schriftlichen Subtraktion stehen die Sprechweisen Abziehen und Ergänzen den Übertragstechniken Entbündeln, Erweitern und Auffüllen gegenüber.",
    "v": 9
   },
   {
-   "text": "Bei der schriftlichen Subtraktion gibt es die Sprechweisen Abziehen und Ergänzen sowie die Techniken Entbündeln, Erweitern und Auffüllen.",
-   "v": 9
+   "text": "Wittmann und Müller unterscheiden experimentelles, inhaltlich-anschauliches an generischen Beispielen und formal-deduktives Beweisen.",
+   "v": 10
   },
   {
-   "text": "Der Stellenwertübertrag beim Zehnerübergang ist eine Bündelung, die im schriftlichen Rechnen zentral ist.",
-   "v": 9
+   "text": "Die Gaußsche Summenformel lässt sich inhaltlich-anschaulich über die Verdopplung von Dreieckszahlen zu Rechtecken begründen.",
+   "v": 10
   }
  ]
 }

@@ -1,0 +1,447 @@
+{
+ "quelle": "b3c00b3421bbb3ef",
+ "art": 2,
+ "folien": 57,
+ "erstellt": "2026-12-16",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "V10: Argumentieren, Begründen und Beweisen 1",
+   "punkte": [
+    "Vorlesung V10 im Modul L1M-G1-Teil A an der Uni (WiSe 2026-27).",
+    "Dozierende: Prof.in Dr. Anna-Marietha Vogler, Lena Leoci & Lukas Knorr."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Überblick Veranstaltungsinhalte",
+   "punkte": [
+    "Übersicht des Vorlesungsplans im Wintersemester 2026-27.",
+    "Klausurtermin: 22.02.2027 von 10-12 Uhr."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 4,
+   "titel": "Überblick",
+   "punkte": [
+    "Themen: **Argumentieren, Begründen, Beweisen**, **Allgemeine Zahlen darstellen** sowie **Beweistypen nach Wittmann und Müller**."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Argumentieren, Begründen, Beweisen – Bildungsstandards",
+   "punkte": [
+    "Verortung in den Bereichen **Muster und Strukturen** sowie **mathematisches Argumentieren**.",
+    "Mathematisches **Argumentieren** umfasst Fragen/Vermutungen formulieren, Erklären, Lösungswege beschreiben und Zusammenhänge begründen.",
+    "Lernende überprüfen Aussagen und wägen Vor- und Nachteile von Lösungswegen ab."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Verankerung in den Bildungsstandards",
+   "punkte": [
+    "Kompetenzen im Bereich **Muster und Strukturen** und **Prozesskompetenz mathematisches Argumentieren** (KMK 2022, HMKB)."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Muster und Strukturen im Kerncurriculum",
+   "punkte": [
+    "**Muster und Strukturen** als übergreifendes Thema der Mathematik im hessischen Kerncurriculum Primarstufe (KC)."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Mathematik als Wissenschaft der Muster",
+   "punkte": [
+    "Beweise als 'Herz der Mathematik' (Wittmann, 2014).",
+    "Frühzeitiges Nahebringen des Begriffs des **Musters** und der Idee des Begründens.",
+    "Nutzung von darstellungsadäquaten Formen für Beweise auf der jeweiligen Stufe."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Mathematik als Wissenschaft der Muster – Beispiel",
+   "punkte": [
+    "Beispielaufgabe **Zahlenmauer**: Zusammenhänge entdecken, begründen und mit Variablen darstellen.",
+    "Argumentieren: Aussagen hinterfragen, Vermutungen aufstellen, Begründungen formulieren.",
+    "Muster/Strukturen: Strukturen in arithmetischen Darstellungen nutzen und Gleichheit von Ausdrücken erkennen."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Begriffsklärung: Argumentieren – Begründen – Beweisen",
+   "punkte": [
+    "**Mathematisches Argumentieren**: Prozessbezogene Kompetenz zum Verbinden von Aussagen zu logischen Argumentationsketten, um zu überzeugen.",
+    "**Beweisen**: Deduktiver Prozess, in dem eine Aussage formal/präformal mittels logischer Schlussregeln aus Axiomen/Prämissen abgeleitet wird.",
+    "**Begründen**: Oberbegriff; Darlegen von Ursachen und Zusammenhängen unter Rückgriff auf als zutreffend angenommene Aussagen."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "Argumentieren und Beweisen als Kontinuum",
+   "punkte": [
+    "**Alltagsbezogenes Argumentieren**: kontextgebunden, nicht zwingend mathematischen Konventionen folgend.",
+    "**Argumentieren mit mathematischen Mitteln**: Einbezug math. Mittel, z. B. an Beispielen.",
+    "**Logisches Argumentieren mit math. Mitteln**: streng logisch (sprachlich, handelnd, Skizze).",
+    "**Formal-deduktives Beweisen**: deduktiv, formal-symbolische Sprache."
+   ]
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "ANNA-Zahlen",
+   "punkte": [
+    "Definition von **ANNA-Zahlen** ($a > n$) und ihren Partnerzahlen (**NAAN-Zahlen**).",
+    "Arbeitsauftrag: Subtraktion der kleineren von der größeren Zahl, Dokumentation und Erklärungsversuch."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "ANNA-Zahlen – Entdeckungen der Studierenden",
+   "punkte": [
+    "Sammlung von Entdeckungen und Ergebnissen der Studierenden zu den ANNA-Zahlen."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "ANNA-Zahlen – Vermutungen aufgreifen & ordnen",
+   "punkte": [
+    "Sortieren der Ergebnisse und Überprüfen/Aufstellen von Vermutungen.",
+    "Beobachtungen: Kleinstes Ergebnis ist 891; Ergebnisse sind **Vielfache von 891**.",
+    "Der Faktor von 891 hängt von der Zifferndifferenz ab."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "ANNA-Zahlen – Begründung an der Stellenwerttafel",
+   "punkte": [
+    "Begründung über Veränderungen an der **Stellenwerttafel**: $1000 - 100 - 10 + 1 = 891$.",
+    "Lernvoraussetzung: Ein Plättchen ändert seinen Wert beim Verschieben in der Stellenwerttafel."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "ANNA-Zahlen – Beweis in algebraischer Form",
+   "punkte": [
+    "**Beweis in algebraischer Form** durch Anwendung der Rechengesetze.",
+    "Ergebnis ist immer 891 multipliziert mit der positiven Differenz der Ziffern $a$ und $n$."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 18,
+   "titel": "ANNA-Zahlen – Schülerarbeiten",
+   "punkte": [
+    "Beispiele für Schüler*innenabgaben aus der Fachwerkstatt Mathematik / Digitalen Drehtür."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Rolle verschiedener Darstellungsformen",
+   "punkte": [
+    "Nichtsymbolische Darstellungen machen Muster als 'Quasi-Realität' sichtbar (Wittmann, 2014).",
+    "**Operatives Prinzip**: Untersuchung von Objekten, Anwendung von Operationen (Experimentieren) und Beobachtung von Resultaten."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "E-I-S-Prinzip (Darstellungsebenen)",
+   "punkte": [
+    "**Enaktiv**: haptisch/handelnd.",
+    "**Ikonisch**: visuell/bildlich.",
+    "**Symbolisch**: Sprachlich oder mit formalen Zeichen."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Darstellungswechsel",
+   "punkte": [
+    "Verbindung aller Ebenen ist notwendig für tiefes Verständnis.",
+    "**Intermodaler Transfer**: Wechsel zwischen den Ebenen.",
+    "**Intramodaler Transfer**: Wechsel innerhalb einer Ebene."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Darstellungsebenen beim Argumentieren und Beweisen",
+   "punkte": [
+    "Alle vier Ebenen eignen sich zum Begründen; in der Grundschule selten die algebraisch symbolisch-formale Ebene.",
+    "Variablen erlauben einfaches Verallgemeinern ($x^2$ als **Quadratzahl**).",
+    "Ikonische Darstellungen nutzen oft Pünktchen für beliebige Ausdehnungen und benötigen oft ergänzende Sprache."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Darstellung einer geraden Zahl",
+   "punkte": [
+    "Ikonisch: Darstellung als 2er-Päckchen bzw. 2er-Reihen (Teiler 2)."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Gerade und ungerade Zahlen im Rechenschiffchen",
+   "punkte": [
+    "Enaktive Darstellung mittels Rechenschiffchen.",
+    "**Ungerade Zahlen** hinterlassen beim Teilen durch 2 den Rest 1.",
+    "Die letzte Spalte entscheidet, ob eine Zahl gerade oder ungerade ist."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Gerade und ungerade Zahlen – Formale Definition",
+   "punkte": [
+    "Eine Zahl $n$ ist **gerade**, wenn sie den Teiler 2 besitzt ($n = 2 \\cdot m$); 0 ist gerade ($0 = 2 \\cdot 0$).",
+    "Eine Zahl $x$ ist **ungerade**, wenn sie nicht durch 2 teilbar ist ($x = 2 \\cdot y - 1$).",
+    "Teilen einer ungeraden Zahl durch 2 ergibt immer den **Rest 1**."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Allgemeine Form einer ungeraden Zahl",
+   "punkte": [
+    "Ikonische und formale Beispiele für ungerade Zahlen."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Abfolge gerader und ungerader Zahlen",
+   "punkte": [
+    "In der Folge der natürlichen Zahlen wechseln sich gerade und ungerade Zahlen stets ab.",
+    "Von Zahl und Nachfolger ist genau eine gerade und die andere ungerade."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Weitere Aussagen über natürliche Zahlen",
+   "punkte": [
+    "Produkt zweier natürlicher Zahlen ist immer eine natürliche Zahl.",
+    "Summe zweier natürlicher Zahlen ist immer eine natürliche Zahl."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Überblick",
+   "punkte": []
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Beweistypen nach Wittmann und Müller (1988)",
+   "punkte": [
+    "**Experimentelles Beweisen**: Gültigkeit wird anhand von Beispielen geprüft; keine Gewissheit über Allgemeingültigkeit.",
+    "**Inhaltlich-anschauliches Beweisen** an generischen Beispielen (präformales Beweisen): Intuitiv erkennbar, dass konkrete Beispiele auf eine ganze Klasse anwendbar sind.",
+    "**Formal-deduktives Beweisen**: Schritt für Schritt logisches Folgern einer Behauptung aus bekannten Sätzen oder Definitionen."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Formal-deduktiver Beweis",
+   "punkte": [
+    "Der Beweis zu den ANNA-Zahlen war ein **formal-deduktiver direkter Beweis**.",
+    "Dieser Typus wird schwerpunktmäßig in der nächsten Vorlesung behandelt."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Beispiel: Beweisaufgabe in der Grundschule",
+   "punkte": [
+    "Beispiel für eine Beweisaufgabe aus *Das Zahlenbuch 4*, S. 118."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Experimentelles Beweisen",
+   "punkte": [
+    "Prüfen von Beispielen lässt nicht ausschließen, dass Gegenbeispiele existieren; unendlich viele natürliche Zahlen müssten betrachten werden.",
+    "Allgemeine Begründungen lassen sich durch ikonische Darstellungen (z. B. Anordnung in 2er Päckchen) ableiten.",
+    "In der Auseinandersetzung mit dem konkreten Beispiel ist die allgemeine Beweisidee bereits latent versteckt."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Inhaltlich-anschauliches Beweisen – Plättchendarstellung",
+   "punkte": [
+    "Gerade Zahlen lassen sich in 2 Reihen mit gleich vielen Plättchen als Rechteck der Breite 2 darstellen.",
+    "Ungerade Zahlen werden als 2 Reihen mit gleich vielen Plättchen und einem zusätzlichen Plättchen („Nase“) dargestellt."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Inhaltlich-anschauliches Beweisen – Summen",
+   "punkte": [
+    "a) Summe zweier gerader Zahlen ist gerade: Anlegen zweier Rechtecke ergibt wieder ein Rechteck gleicher Breite.",
+    "b) Summe zweier ungerader Zahlen ist gerade: Die Nasen passen lückenfrei ineinander und bilden ein Rechteck ohne Nase."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Inhaltlich-anschauliches Beweisen – Gerade und Ungerade",
+   "punkte": [
+    "c) Summe aus gerader und ungerader Zahl ist ungerade: Anlegen von Rechteck und Rechteck mit Nase lässt stets die Nase übrig.",
+    "Zentrale Eigenschaften für den Beweis: **Teilbarkeit durch 2 ohne Rest** (vollständige 2er Reihen) oder mit Rest 1."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Verknüpfung der Beweistypen",
+   "punkte": [
+    "Aussage: Die Summe der ersten $n$ geraden natürlichen Zahlen (ohne 0) lässt sich mit $n \\cdot (n + 1)$ berechnen.",
+    "Betrachtung erst experimentell, dann inhaltlich-anschaulich und später formal-deduktiv mit **vollständiger Induktion**."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Experimenteller „Beweis“ der Summenformel",
+   "punkte": [
+    "Beispiel $n=3$: $2+4+6 = 12$ und $3 \\cdot 4 = 12$.",
+    "Beispiel $n=4$: $2+4+6+8 = 20$ und $4 \\cdot 5 = 20$.",
+    "Beispiel $n=10$: Summe ist $110$ und $10 \\cdot 11 = 110$."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Inhaltlich-anschaulicher Beweis der Summenformel",
+   "punkte": [
+    "Zur Summe hinzukommende gerade Zahlen werden als „Winkel“ an ein Punktefeld angedockt; es entsteht ein Rechteck.",
+    "Basiert auf der Eigenschaft: $n$ ist gerade, wenn $n = 2 \\cdot m = m + m$ gilt.",
+    "Größe des Rechtecks wird durch die letzte gerade Zahl bestimmt: Zerlegung in $n \\cdot (n + 1)$ ist auf alle geraden Zahlen übertragbar."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Inhaltlich-anschaulicher Beweis (1)",
+   "punkte": [
+    "Summe der ersten n geraden natürlichen Zahlen (ohne 0) lässt sich abgekürzt mit **𝑛 ⋅ (𝑛 + 1)** berechnen.",
+    "Hinzukommende gerade Zahlen lassen sich als „Winkel“ andocken, sodass eine rechteckige Fläche entsteht (**räumlich-simultane Grundvorstellung der Multiplikation**).",
+    "Rückgriff auf Eigenschaft gerader Zahlen: **𝑛 = 2⋅𝑚 = m+m** (z. B. 4 = 2 + 2, 6 = 3 + 3).",
+    "Winkelbildung immer möglich, da die nächste gerade Zahl um zwei Punkte größer ist."
+   ]
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Inhaltlich-anschaulicher Beweis (2)",
+   "punkte": [
+    "Größe des letzten Summanden bestimmt die Größe des Rechteckfelds (im Beispiel 4. gerade Zahl, also 8).",
+    "Der Punkt in der Ecke unten rechts wird flächig sowohl bei Länge als auch Breite berücksichtigt: **4 ⋅ (4 + 1)**.",
+    "Diese Zerlegung ist auf alle anderen geraden Zahlen übertragbar."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Beispiel 2: Gaußsche Summenformel",
+   "punkte": [
+    "Aufgabe: Summe aller Zahlen von 1 bis 100 berechnen.",
+    "Gaußsches Vorgehen: Paarweise Summation $(1+100, 2+99, \\dots)$ ergibt 100 mal 101.",
+    "Da alle Zahlen doppelt erfasst wurden, wird durch 2 geteilt: $\\frac{100 \\cdot 101}{2}$."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Experimenteller „Beweis“ der Gaußschen Summenformel",
+   "punkte": []
+  },
+  {
+   "von": 45,
+   "bis": 46,
+   "titel": "Inhaltlich-anschaulicher Beweis der Gaußschen Formel",
+   "punkte": [
+    "Darstellung als Punktmuster (**figurtierte Zahlen**, z. B. **Dreieckszahlen**).",
+    "Zwei identische Dreieckszahlen (eine gespiegelt) werden zu einem Rechteck zusammengesetzt."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Inhaltlich-anschaulicher Beweis (Dreieckszahlen)",
+   "punkte": [
+    "Zwei Dreieckszahlen aneinandergesetzt ergeben Gesamtsumme der Punkte multiplikativ durch **5 ⋅ 6 = 30**.",
+    "1 + 2 + 3 + 4 + 5 = 15; entsprechend ist 5 · 6 geteilt durch 2 gleich 15 (für n=5 ist Summe **n(n+1)/2**).",
+    "Schluss auf Nachfolger: Für die nächste Zahl kommen rechts und oben eine Reihe dazu; es bleibt rechteckige Anordnung der Form **n(n+1)**.",
+    "Der Zusammenhang lässt sich somit für alle n verallgemeinern."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 53,
+   "titel": "Niveaustufen von Begründungen (Meyer & Prediger, 2009)",
+   "punkte": [
+    "„Begründung“ mit speziellem Beispiel (experimentell).",
+    "Begründung mit generischem Beispiel oder generischem/allgemeinem Bild (inhaltlich-anschaulich).",
+    "Begründung mit Algebraisierung und **vollständiger Induktion** (formal-deduktiv)."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 55,
+   "titel": "Vielfältige Begründungsformen im Schulverlauf",
+   "punkte": [
+    "Beispiele und generische Bilder verorten sich vor allem in der **Primarstufe**.",
+    "Allgemeine Bilder, Algebraisierung und vollständige Induktion gehören in die **Sekundarstufe I**."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Take Home Messages",
+   "punkte": [
+    "Argumentieren und Beweisen bilden ein Kontinuum des Begründens vom Alltagsbezug bis zum formal-deduktiven Beweis.",
+    "Experimentelle und inhaltlich-anschauliche Beweise sind zentral für die Grundschule.",
+    "Deduktiv-formale Beweise werden eher in der weiterführenden Schule genutzt."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Literatur",
+   "punkte": [
+    "Literaturangaben u. a. zu Wittmann & Müller, Brunner, Kuntze sowie Meyer & Prediger."
+   ]
+  }
+ ]
+}

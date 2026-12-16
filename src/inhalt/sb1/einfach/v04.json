@@ -1,72 +1,36 @@
 {
- "quelle": "fb8026bcbf92d8f9",
+ "quelle": "2587680df2875294",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
- "entfernt": 3,
+ "entfernt": 5,
  "abschnitte": [
   {
-   "id": "u2",
-   "titel": "Drei Sichtweisen auf Lernen",
-   "kurz": "Es gibt unterschiedliche Sichtweisen darauf, wie Menschen lernen. Während eine Theorie nur das von außen sichtbare Verhalten untersucht, betrachten andere Theorien das Lernen als aktiven Verstehensprozess. Dabei wird Wissen entweder von jedem Menschen ganz individuell im eigenen Kopf oder gemeinsam im Austausch mit anderen aufgebaut.",
-   "beispiel": "Ein Kind freut sich über ein Lob der Lehrkraft für eine richtige Antwort und meldet sich deshalb in der nächsten Stunde erneut.",
+   "id": "u1",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Dieser Abschnitt fasst zentrale Grundlagen des Lernens für angehende Lehrkräfte zusammen. Er zeigt auf, dass man Kindern nach Fragen ausreichend Zeit zum Nachdenken geben muss und dass verschiedene Lerntheorien erklären, wie Wissen entsteht. Das ist wichtig, um eigenen Unterricht gezielt zu planen und Lernprozesse von Grundschulkindern zu verstehen.",
+   "beispiel": "Eine Lehrerin gibt den Kindern nach einer Frage gezielt Zeit zum Nachdenken, anstatt sofort jemanden dranzunehmen.",
    "begriffe": [
-    {
-     "begriff": "Behaviorismus",
-     "einfach": "Eine Lerntheorie, die sich ausschließlich auf das beobachtbare Verhalten konzentriert und innere Denkprozesse ignoriert."
-    },
-    {
-     "begriff": "Black Box",
-     "einfach": "Die Vorstellung aus dem Behaviorismus, dass das menschliche Gehirn und seine inneren Denkprozesse von außen nicht einsehbar sind."
-    },
-    {
-     "begriff": "Kognitiver Konstruktivismus",
-     "einfach": "Eine von Piaget geprägte Theorie, die Lernen als individuellen, eigenständigen Aufbau von Wissensstrukturen im Kopf versteht."
-    },
-    {
-     "begriff": "Soziokonstruktivismus",
-     "einfach": "Eine auf Wygotski zurückgehende Theorie, nach der Lernen vor allem durch soziale Interaktion und Austausch mit anderen stattfindet."
-    }
-   ]
-  },
-  {
-   "id": "u4",
-   "titel": "Wygotski: Lernen im Austausch",
-   "kurz": "Wygotski betont, dass Lernen vor allem im gemeinsamen Tun und Austausch mit anderen geschieht. Kinder können Aufgaben, die alleine noch zu schwer sind, mit der passenden Hilfestellung einer Lehrperson oder von Mitschülern erfolgreich lösen. Diese gezielte Unterstützung wird schrittweise verringert, sobald das Kind die Aufgabe immer selbstständiger beherrscht.",
-   "beispiel": "Eine Lehrkraft gibt einem Kind beim Lösen einer schwierigen Matheaufgabe schrittweise Hinweise und zieht sich zurück, sobald das Kind den Rechenweg verstanden hat.",
-   "begriffe": [
-    {
-     "begriff": "Internalisation",
-     "einfach": "Die Verinnerlichung von Denkweisen und Werkzeugen aus der sozialen Interaktion in das eigene, individuelle Denken."
-    },
-    {
-     "begriff": "Zone der proximalen Entwicklung",
-     "einfach": "Der Bereich zwischen dem, was ein Kind alleine kann, und dem, was es mit optimaler Unterstützung schafft."
-    },
     {
      "begriff": "Scaffolding",
-     "einfach": "Ein unterstützendes Lerngerüst aus gezielten Hilfen und Strukturierungen, das Lernenden bei Aufgaben hilft."
+     "einfach": "Eine abgestimmte Unterstützung, die Kindern bei einer noch zu schweren Aufgabe hilft."
     },
     {
      "begriff": "Fading",
-     "einfach": "Das schrittweise Zurücknehmen und Ausblenden von Unterstützungshilfen mit zunehmender Selbstständigkeit des Kindes."
-    },
-    {
-     "begriff": "Adaptive Lernunterstützung",
-     "einfach": "Eine genau auf den aktuellen Bedarf des Kindes angepasste Hilfe auf emotionaler, prozeduraler oder inhaltlicher Ebene."
+     "einfach": "Das schrittweise Ausblenden und Zurücknehmen von Lernhilfe mit zunehmender Selbstständigkeit."
     }
    ]
   },
   {
-   "id": "u5",
+   "id": "u6",
    "titel": "Vier Prinzipien für den Unterricht (Folie 49–54)",
-   "kurz": "Für einen wirksamen Unterricht gibt es vier zentrale Grundsätze aus der Lerntheorie. Lernende bauen Wissen stets aktiv auf Grundlage ihrer Vorerfahrungen auf und steuern ihren Lernaufwand selbst. Zudem fördern lebensnahe Aufgabenstellungen sowie das gemeinsame Arbeiten im Klassenraum das Verstehen.",
-   "beispiel": "Schülerinnen und Schüler testen in Gruppen anhand eines schwimmenden Spielzeugschiffs, warum Gegenstände im Wasser nicht untergehen.",
+   "kurz": "Für den Unterricht ergeben sich vier zentrale Lernprinzipien aus dem Konstruktivismus. Wissen wird von Kindern aktiv auf der Grundlage ihres Vorwissens aufgebaut und durch soziale Interaktion gemeinsam geformt. Zudem lernen Kinder selbstgesteuert und werden besonders durch echte, lebensnahe Problemstellungen motiviert.",
+   "beispiel": "Schülerinnen und Schüler überlegen gemeinsam in der Gruppe, warum ein schweres Schiff aus Eisen im Wasser nicht untergeht.",
    "begriffe": [
     {
      "begriff": "Präkonzepte",
-     "einfach": "Bereits vor dem Unterricht vorhandene, Alltagsvorstellungen und Alltagserfahrungen von Kindern zu einem Thema."
+     "einfach": "Vorab vorhandene Alltagsgedanken und Wissenskonzepte, mit denen Kinder neue Informationen deuten."
     }
    ]
   }

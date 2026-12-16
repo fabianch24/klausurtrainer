@@ -1,0 +1,1699 @@
+# Anders Staiger 2019.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 11FmJMdd1MhuODzwWS_FXPa4gE_RBiGFz
+## S1
+Petra Anders / Michael Staiger u. a.
+
+Einführung
+in die Filmdidaktik
+Kino, Fernsehen, Video, Internet
+## S2
+Petra Anders / Michael Staiger /
+Christian Albrecht / Manfred Rüsel /
+Claudia Vorst
+
+Einführung
+in die Filmdidaktik
+Kino, Fernsehen, Video, Internet
+
+Mit zahlreichen Abbildungen
+
+J. B. Metzler Verlag
+## S3
+Die Autorinnen und Autoren
+Petra Anders ist Professorin für Deutschunterricht und seine Didaktik in der
+Primarstufe an der Humboldt-Universität zu Berlin.
+Michael Staiger ist Professor für Neuere deutsche Literatur und ihre Didaktik
+an der Universität zu Köln.
+Christian Albrecht ist Wissenschaftlicher Mitarbeiter am Lehrstuhl für Didaktik
+der deutschen Sprache und Literatur an der Universität Erlangen-Nürnberg.
+Manfred Rüsel ist Lehrer an einem Gymnasium in Aachen und bundesweit als
+Film- und Medienpädagoge tätig.
+Claudia Vorst ist Professorin für deutsche Literatur und ihre Didaktik an der
+Pädagogischen Hochschule Schwäbisch Gmünd.
+
+ISBN 978-3-476-04764-9
+ISBN 978-3-476-04765-6 (eBook)
+https://doi.org/10.1007/978-3-476-04765-6
+
+Die Deutsche Nationalbibliothek verzeichnet diese Publikation in der Deutschen
+Nationalbibliograﬁe; detaillierte bibliograﬁsche Daten sind im Internet über
+http://dnb.d-nb.de abrufbar.
+
+J. B. Metzler
+© Springer-Verlag GmbH Deutschland, ein Teil von Springer Nature 2019
+
+Das Werk einschließlich aller seiner Teile ist urheberrechtlich geschützt. Jede Ver-
+wertung, die nicht ausdrücklich vom Urheberrechtsgesetz zugelassen ist, bedarf
+der vorherigen Zustimmung des Verlags. Das gilt insbesondere für Vervielfälti-
+gungen, Bearbeitungen, Übersetzungen, Mikroverﬁlmungen und die Einspei-
+cherung und Verarbeitung in elektronischen Systemen.
+Die Wiedergabe von allgemein beschreibenden Bezeichnungen, Marken, Unter-
+nehmensnamen etc. in diesem Werk bedeutet nicht, dass diese frei durch jeder-
+mann benutzt werden dürfen. Die Berechtigung zur Benutzung unterliegt, auch
+ohne gesonderten Hinweis hierzu, den Regeln des Markenrechts. Die Rechte des
+jeweiligen Zeicheninhabers sind zu beachten.
+Der Verlag, die Autoren und die Herausgeber gehen davon aus, dass die Angaben
+und Informationen in diesem Werk zum Zeitpunkt der Veröffentlichung voll-
+ständig und korrekt sind. Weder der Verlag noch die Autoren oder die Heraus-
+geber übernehmen, ausdrücklich oder implizit, Gewähr für den Inhalt des
+Werkes, etwaige Fehler oder Äußerungen. Der Verlag bleibt im Hinblick auf geo-
+graﬁsche Zuordnungen und Gebietsbezeichnungen in veröffentlichten Karten und
+Institutionsadressen neutral.
+
+Einbandgestaltung: Finken & Bumiller, Stuttgart (Foto: AdobeStock.com)
+
+J. B. Metzler ist ein Imprint der eingetragenen Gesellschaft
+Springer-Verlag GmbH, DE und ist ein Teil von Springer Nature
+Die Anschrift der Gesellschaft ist: Heidelberger Platz 3, 14197 Berlin, Germany
+## S4
+Inhaltsverzeichnis
+
+Vorwort ................................................................................ VII
+
+I Filmdidaktische Grundlagen ............................................. 1
+1 Film in der kulturellen Praxis
+ (Petra Anders / Michael Staiger) ........................................ 3
+1.1 Kulturelles Handlungsfeld Film ......................................... 3
+1.2 Filmrezeption durch Kinder und Jugendliche ...................... 9
+2 Film in der Schule
+ (Petra Anders) ............................................................... 21
+2.1 Konzepte, Standards und Curricula ................................... 21
+2.2 Filmvorführungen in der Schulklasse ................................. 31
+3 Filmdidaktische Ansatzpunkte
+ (Michael Staiger) ............................................................ 35
+3.1 Zieldimensionen von Filmunterricht .................................. 35
+3.2 Filmdidaktische Konzeptionen .......................................... 39
+3.3 Verfahren im Umgang mit Filmen ...................................... 41
+3.4 Planung von Filmunterricht .............................................. 44
+
+II Fiktionale Genres ............................................................ 47
+4 Kinderspielﬁlm
+ (Michael Staiger) ............................................................ 49
+4.1 Deﬁnition des Kinderﬁlms ............................................... 49
+4.2 Qualitätskriterien für Kinderﬁlme ...................................... 52
+4.3 Grundbegriffe der Filmanalyse .......................................... 53
+4.4 Kinderﬁlmanalyse am Beispiel von Antboy ......................... 56
+4.5 Filmdidaktische Überlegungen .......................................... 60
+4.6 Unterrichtspraktische Vorschläge zu Antboy ....................... 62
+5 Märchenanimationsﬁlm
+ (Christian Albrecht) ........................................................ 65
+5.1 Merkmale und Geschichte des Genres ................................ 65
+5.2 Technik und Ästhetik des Animationsﬁlms ......................... 69
+5.3 Märchenﬁlmanalyse am Beispiel von
+ Die Eiskönigin – Völlig unverfroren ................................ 71
+5.4 Filmdidaktische Überlegungen ......................................... 75
+5.5 Unterrichtspraktische Vorschläge zu
+ Die Eiskönigin – Völlig unverfroren ................................ 78
+6 Literaturverﬁlmung
+ (Michael Staiger) ............................................................ 81
+6.1 Medienwechsel vom Buch zum Film .................................. 81
+6.2 Medienvergleich von Roman und Film
+ am Beispiel Tschick ........................................................ 84
+
+ III
+## S5
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+1.2 | Filmrezeption durch Kinder und Jugendliche
+1.2.1 | Formen und Häufigkeit der Film- und Fernseh-
+ nutzung
+Filmnutzung in der Freizeit: Die Einführung neuer Medientechniken geht
+immer mit einer veränderten Mediennutzung einher. Dies lässt sich bei-
+spielsweise an der Entwicklung des Kinopublikums in den vergangenen
+drei Jahrzehnten ablesen: Während zu Beginn der 1990er-Jahre noch
+mehr als drei Viertel der Kinokarten an Zuschauer unter 30 Jahren ver-
+kauft wurden, liegt der Anteil dieser Altersgruppe heute bei etwa der
+Hälfte; gleichzeitig verdoppelte sich die Anzahl der über 60-jährigen Zu-
+schauer (vgl. hierzu die jährlichen Statistiken in Der Kinobesucher der
+Filmförderanstalt FFA). Das hat zum einen mit der soziodemographischen
+Entwicklung insgesamt zu tun, steht zum anderen vermutlich aber auch
+im Zusammenhang mit dem ständig wachsenden Filmangebot im Inter-
+net.
+ Im Rahmen der Mediennutzung von Kindern sind die Veränderungen Fernsehen als
+in den vergangenen Jahren nicht so grundlegend. Hier spielt nach wie vor wichtigstes
+das klassische, lineare Fernsehen die wichtigste Rolle. Studien zur Medi- Medium für Kinder
+ennutzung von Kindern (z. B. KIM-Studie, s. Kap. 19.2.8) belegen regel-
+mäßig den hohen Stellenwert des Fernsehens insbesondere für Grund-
+schulkinder: Laut der Kinder-Medien-Studie 2018 sehen über 90 Prozent
+der 6- bis 13-Jährigen fast jeden Tag bzw. mehrmals pro Woche Filme
+oder Serien im linearen Fernsehen, also zu dem Zeitpunkt, an dem die
+Sendung ausgestrahlt wird. Die wichtigsten Fernsehsender für Grund-
+schulkinder sind der öffentlich-rechtliche Kinderkanal KiKA und der Pri-
+vatsender SuperRTL, außerdem Nickelodeon und der Disney Channel.
+Beliebte Formate sind Animations- und Realserien, aber auch Wissens-
+sendungen. Die meisten Kinder ﬁnden sich in der Zeit von ca. 18 bis 21
+Uhr vor dem Fernsehgerät ein, ihr favorisierter Wochentag zum Fernse-
+hen ist der Sonntag (vgl. Feierabend/Scolari 2018, S. 166 f.).
+ Mit Beginn der Pubertät verschiebt sich die Medienpräferenz hin zum
+Smartphone und zum Computer. Das hat Konsequenzen für die Film-
+rezeption von Jugendlichen: Die Nutzungsdauer des linearen Fernse-
+hens nimmt deutlich ab, während wesentlich mehr Zeit im Internet ver-
+bracht wird. Diese Online-Zeit wird jedoch nicht zuletzt dazu genutzt,
+um Filme oder Serien anzusehen: Laut der JIM-Studie 2018 sind über 80
+Prozent der Jugendlichen mehrmals pro Woche auf einer Online-Video-
+plattform wie YouTube unterwegs, nutzen Streaming-Anbieter wie Netﬂix
+und Amazon Prime Video oder greifen auf die Filmangebote der Media-
+theken der Fernsehsender zu (vgl. Feierabend u. a. 2018, S. 46).
+ Spätestens ab dem zwölften Lebensjahr wechseln im Vergleich zur
+kindlichen Filmnnutzung auch die Genrepräferenzen: Populär sind nun
+vor allem Sitcoms und Comedy-Formate, Animationsserien, Casting-
+Shows sowie Soaps. Der beliebteste Fernsehsender ist laut JIM-Studie
+2018 dann mit großem Abstand und konstant seit vielen Jahren ProSieben
+(vgl. Feierabend u. a. 2018, S. 45).
+
+ 9
+## S6
+1
+ Film in der kulturellen Praxis
+
+ Neue Nutzungsformen: In Bezug auf die Filmrezeption besteht laut
+ Claudia Wegener (2015, S. 67 ff.) ein Zusammenhang zwischen der Wahl
+ der Inhalte und den Modi der Nutzung. Das lineare Fernsehen wird von
+ Jugendlichen in erster Linie für beiläuﬁge Unterhaltung benutzt (›an-
+ schalten um abzuschalten‹), während auf dem PC-Bildschirm oder dem
+ Tablet gezielt eine bestimmte Sendung oder ein bewusst ausgewählter
+ Film angesehen wird. Das Smartphone wiederum dient vor allem als
+ Kommunikationsmedium, die Filmrezeption beschränkt sich hier auf we-
+ nige kurze Clips zwischendurch (›mal ein Video‹), insbesondere auf You-
+ Tube.
+ Die verschiedenen Nutzungsarten der Filmrezeption werden von Ju-
+ gendlichen inzwischen häuﬁg in Form des »Second Screening« (ebd.,
+ S. 68) miteinander kombiniert, entweder additiv (z. B. ein Fußballspiel im
+ linearen Fernsehen plus zusätzliche Informationen, Kameraperspektiven
+ usw. über eine App auf dem Tablet) oder ungerichtet (unterschiedliche,
+ nicht zusammenhängende Inhalte auf verschiedenen Geräten). Unter-
+ stützt wird diese Nutzungsform durch die Medientechnik: Auf dem iPad
+ kann man sich beispielsweise einen Film in einem kleinen Fenster anse-
+ hen und nebenbei im Internet surfen oder Nachrichten im Messenger
+ schreiben. Bemerkenswert ist, dass trotz der veränderten Nutzungsbedin-
+ gungen viele jugendliche Zuschauer das Kino nach wie vor als besonde-
+ ren und herausragenden Ort des Filmerlebens schätzen (vgl. ebd., S. 69).
+ Neben medienspeziﬁschen entstehen auch neue formatspeziﬁsche
+ Nutzungsformen. Musste der Zuschauer im linearen Fernsehen etwa auf
+ den Ausstrahlungszeitpunkt einer jeweils neuen Episode seiner Lieblings-
+ serie bis zum nächsten Tag oder sogar eine ganze Woche lang warten,
+ werden heute viele Serien von den Streaming-Anbietern und Mediathe-
+ ken staffelweise zur Verfügung gestellt. Jugendlichen ermöglicht ein sol-
+ ches Angebot das sogenannte Binge Watching, also das Schauen mehre-
+ rer Serienepisoden oder einer ganzen Staffel am Stück. Auch wenn der
+ Abb. 1.2: Begriff ›binge‹ (engl. für ›Gelage‹) eindeutig negativ konnotiert ist, ent-
+Einblendung eines spricht dies laut Daniela Schlütz (2018, S. 21) unter Jugendlichen einer
+Links zur nächsten gängigen Rezeptionssituation von Serien, vergleichbar mit dem ausdau-
+ Serienepisode am ernden Lesen eines Romans.
+ Ende von P ePPa Ein Binge Watching-Effekt ist durchaus schon bei Kindern im Vor- und
+ W utz (S10 E01) Grundschulbereich zu beobachten. Die hier rezipierten Formate sind
+bei Amazon Prime zwar in der Regel sehr kurz und in sich abgeschlossen (z. B. Peppa Wutz,
+ Video Paw Patrol oder Heidi), die Streaming-Anbieter und Videoportale för-
+ dern jedoch gezielt eine serielle Nutzung die-
+ ser Kurzformate durch eine Verlinkung der
+ nächsten Episode im Abspann (s. Abb. 1.2).
+ Außerdem werden teilweise Aufforderungen
+ eingeblendet, denselben Film noch einmal
+ anzusehen. Die für die Mediensozialisation
+ wichtigen familiären oder peergestützten
+ Phasen der Anschlusskommunikation ﬁnden
+ in einer solchen als Endlosschleife konzipier-
+ ten Filmrezeption leider kaum einen Platz.
+
+ 10
+## S7
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+1.2.2 | Filmwahrnehmung, Filmverstehen und Filmerleben
+
+Dass man das Lesen schriftlicher Texte lernen muss, stellt niemand in
+Frage. Denn allein die Dekodierung von Buchstabenfolgen bedarf eines
+Wissens darüber, was diese Zeichen zu bedeuten haben. Man könnte nun
+annehmen, das sei bei einem Film grundlegend anders: Aufgrund seiner
+fotograﬁschen Bilder und der Wiedergabe von realistisch klingenden Ge-
+räuschen und Tönen müsste sich doch eigentlich die Wahrnehmung eines
+Films von der Wahrnehmung der Realität nicht sonderlich unterscheiden.
+Doch stimmt es wirklich, dass man Filme sehen – im Gegensatz zum
+Lesen von Schrifttexten – nicht lernen muss?
+ Filmverstehen als Kulturtechnik: Der Kognitionspsychologe Stephan
+Schwan und die Filmwissenschaftlerin Sermin Ildirar haben sich mit die-
+ser Frage auseinandergesetzt. In einer Feldstudie konnten sie empirisch
+nachweisen, dass Erwachsene, die zum ersten Mal in ihrem Leben einen
+Film sehen (Bewohner einer weit abgelegenen Bergregion in der Türkei),
+auf einer basalen Ebene durchaus einer einfachen Filmhandlung folgen
+können (vgl. Ildirar/Schwan 2015; Schwan 2015). Sie erkennen in mehre-
+ren aufeinanderfolgenden Einstellungen z. B. gleiche Personen, Objekte
+und Orte wieder. Sobald die ﬁlmische Gestaltung jedoch etwas komplexer
+wird und auf gängige ﬁlmische Konventionen zurückgreift – z. B. räum-
+lich (ein Haus wird zuerst von innen, dann von außen gezeigt) oder zeit-
+lich (ein Zeitsprung zwischen zwei Einstellungen) –, kommen die Pro-
+banden schnell an ihre (Verstehens-)Grenze. Damit ist empirisch belegt,
+dass Filme eben nicht ausschließlich auf Grundlage unserer natürlichen
+Wahrnehmung erschlossen werden können, sondern dass das Filmver-
+stehen eine Kulturtechnik darstellt, die man erwerben muss.
+ Erwerb von Filmlesefähigkeit: Eine grundlegende Voraussetzung für
+das Filmverstehen ist die Fähigkeit zur Entschlüsselung der ﬁlmischen
+audiovisuellen Codes. Patricia M. Greenﬁeld (1987, S. 10) bezeichnet
+diese als »television literacy« bzw. »ﬁlm literacy« (in der deutschen Fas-
+sung ihres Buches übersetzt mit »Film-Lesefähigkeit«, ebd.). Hierzu ge-
+hört neben der basalen Wahrnehmung von visuellen und auditiven Ele-
+menten sowie ihres wechselseitigen Bezugs zueinander insbesondere ein
+Verständnis für ﬁlmische Erzähl- und Gestaltungstechniken wie z. B. der
+Filmmontage. Während die ﬁlmunerfahrenen Probanden der Studie von
+Ildirar und Schwan (s. o.) hiermit offenbar große Probleme hatten, nimmt
+ein ﬁlmerfahrener erwachsener Zuschauer die zahlreichen Filmschnitte,
+die den konventionellen Prinzipien der Filmmontage (›unsichtbarer
+Schnitt‹) folgen, gar nicht mehr bewusst wahr. Ein Beispiel hierfür ist das
+ständige Hin- und Herschneiden zwischen den sprechenden Figuren in
+einer Dialogsequenz (Schuss-Gegenschuss-Prinzip).
+ Gerhild Nieding und Ute Ritterfeld (2008, S. 348 ff.) berichten von Stu- Erwerb von
+dien aus der Medienpsychologie, die zeigen, dass sich das Wissen über Filmlesefähigkeit
+Schnittkonventionen und Montageprinzipien in der Kindheit schrittweise
+entwickelt und zwischen dem vierten und zehnten Lebensjahr deutlich
+zunimmt. So brauchen bereits achtjährige Kinder länger, einen regelkon-
+formen Schnitt zu erkennen als einen nicht-konformen Schnitt. Das be-
+deutet, dass sie in ihrer Filmrezeption unbewusst bereits Schnittkonven-
+
+ 11
+## S8
+1
+ Film in der kulturellen Praxis
+
+ tionen berücksichtigen. Komplexere Montagesequenzen, in denen die
+ Chronologie der Ereignisse aufgehoben wird (z. B. Rückblenden oder Pa-
+ rallelmontagen), werden von Zehnjährigen wesentlich besser nachvoll-
+ zogen als von Sechsjährigen. Außerdem konnte gezeigt werden, dass
+ während der Filmrezeption die Beanspruchung des visuell-räumlichen
+ Arbeitsgedächtnisses beim Auftreten von Filmschnitten umso höher aus-
+ fällt, je komplexer die Montageprinzipien sind (vgl. ebd., S. 350). Diese
+ Studienergebnisse belegen somit die Annahme, dass die Filmlesefähigkeit
+ im Kindesalter schrittweise zunimmt.
+
+Zur Vertiefung Verständnis von Filmmontagetechniken
+ Kinder verstehen zuerst Techniken, die vergleichsweise geringere kogni-
+ tive Anforderungen stellen (vgl. Ohler/Nieding 2012, S. 710; Nieding/
+ Ritterfeld 2008, S. 349). Solche Editierregeln 1. Ordnung entsprechen am
+ ehesten der natürlichen Wahrnehmung, ein Beispiel: Bei einem Schnitt
+ von einer Totalen (z. B. Überblick über ein Zimmer) zu einer Großein-
+ stellung (z. B. Kopf einer Figur) müssen die Kinder verstehen, dass die
+ gezeigten Objekte dabei nicht näherkommen, sondern ihre Position im
+ ﬁlmischen Raum beibehalten. Editierregeln 2. Ordnung ﬁnden sich bei
+ zeitlich-räumlichen Übergängen, z. B. bei Dialogszenen. Um solche Mon-
+ tagetechniken zu verstehen, muss mental ein räumliches Schema der ge-
+ zeigten Szene aufgebaut werden. Noch schwerer sind Editierregeln 3. Ord-
+ nung zu verstehen, da sie sich auf die Kontinuität von Ereignisfolgen be-
+ ziehen. Bei einer Parallelmontage z. B. muss das Kind erkennen, dass die
+ abwechselnd gezeigten Ereignisse gleichzeitig stattﬁnden (vgl. ebd.).
+
+ Aktives oder passives Verstehen: Ein gängiges Vorurteil in Bezug auf die
+ Filmrezeption von Kindern ist, dass es sich hierbei um ein passives Ver-
+ halten handele (vgl. Nieding/Ritterfeld 2008, S. 352). Diese Position geht
+ davon aus, dass z. B. eine hohe Schnittfrequenz oder die Spezialeffekte
+ eines Films die Aufmerksamkeit des Kindes bereits weitgehend binden,
+ sodass der Inhalt des Films nicht richtig verstanden wird. Demgegenüber
+ konstatiert das Modell des aktiven Sehverhaltens, dass ein Kind seine
+ Aufmerksamkeit selbst steuern kann und diese immer dann erhöht, wenn
+ es relevante Informationen zu erkennen glaubt. Die empirische Überprü-
+ fung dieser Modelle an siebenjährigen Kindern sprechen eindeutig gegen
+ die Hypothese des passiven Sehverhaltens: Es konnte gezeigt werden,
+ dass formale ﬁlmische Mittel nicht genuin die Aufmerksamkeit der Kin-
+ der bestimmen, sondern vielmehr »in ihrer Korrespondenz zu Struktur-
+ elementen der erzählten Geschichte« (ebd., S. 354). Wenn an einer Stelle
+ im Film besondere ﬁlmische Mittel zum Einsatz kommen, so wird das
+ von Kindern als ›Marker‹ wahrgenommen, dass hier besonders relevante
+ Inhalte vermittelt werden. Das heißt, dass Kindern das Zusammenwir-
+ ken von Form und Inhalt durchaus bewusst ist. Neben formalen Merk-
+ malen bestimmen darüber hinaus das Interesse für den Inhalt und das
+ inhaltsbezogene Vorwissen die Aufmerksamkeit bei der Filmrezeption
+ (vgl. ebd.).
+
+ 12
+## S9
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+ Flache oder tiefe Verarbeitung: Ein weiteres, weit verbreitetes Vorurteil
+lautet, ein Film würde von Kindern aufgrund seiner Bildhaftigkeit ober-
+ﬂächlicher verstanden als ein schriftlicher Text. Empirisch konnte auch
+dies nicht belegt werden, im Gegenteil: Beentjes und van der Voort prä-
+sentierten Kindern einen Film und einen in Bezug auf die Inhalte ver-
+gleichbaren schriftlichen Text (vgl. Ohler/Nieding 2012, S. 715). Die
+Selbstauskunft der Kinder ergab zwar eine – gefühlt – geringere mentale
+Anstrengung beim Film im Vergleich zum Text, die parallel durchgeführte
+empirische Erfassung zeigte jedoch, dass die mentale Anstrengung im
+Umgang mit dem schriftlichen Text tatsächlich niedriger ausﬁel. Während
+direkt nach der Rezeption die im Film und im schriftlichen Text enthalte-
+nen Informationen von den Kindern gleich gut wiedergegeben werden
+konnten, wurden zwei Wochen später vom Film sogar mehr Informatio-
+nen erinnert und mehr relevante Schlussfolgerungen gezogen. Das be-
+deutet, dass ein Film nicht weniger tief verarbeitet wird als ein vergleich-
+barer schriftlicher Text.
+ Emotionales Filmerleben: Neben dem kognitiven Verstehen bildet das
+emotionale Erleben eine zentrale Ebene der Filmrezeption. Audiovisuelle
+Texte stellen zum einen in ihren erzählten Geschichten und Figuren auf
+vielfältige Weise Emotionen dar, zum anderen erzeugen sie beim Zu-
+schauer zahlreiche affektive Reaktionen (vgl. Bartsch u. a. 2007, S. 9).
+Hierbei lenken die eingesetzten ﬁlmischen Mittel die Art und Weise, wie
+der Rezipient eine Szene oder eine Figur wahrnimmt: Beispielsweise kön-
+nen über Einstellungsgrößen Nähe oder Distanz zu einer Figur (vgl. Ad-
+ler/Schwab 2018, S. 36) und über Filmmusik die Gefühle einer Figur oder
+eine Gesamtstimmung vermittelt werden (vgl. Uhrig 2015, S. 49). Darüber
+hinaus spielen für den Zuschauer emotionale Erwartungen bereits vor der
+Rezeption eine entscheidende Rolle, insbesondere bei der Auswahl eines
+bestimmten Films oder eines Filmgenres. Diese Erwartungen prägen da-
+nach die Verarbeitung des Gesehenen und führen zu einer bestimmten
+Rezeptionshaltung: Wer einen Krimi auswählt, erwartet Spannung, bei
+einem Horrorﬁlm besteht der Reiz in der Angstlust usw.
+ Horst Schäfer (2014, S. 105) konstatiert, dass Kinder im Rahmen der
+Filmrezeption eine besonders hohe Bereitschaft zum emotionalen Mit-
+erleben und zur Identiﬁkation besitzen: »Das Spektrum des altersspeziﬁ-
+schen Rezeptionsvermögens reicht vom ›totalen‹ Erleben bei den Vor-
+schulkindern bis zur emotionalen Distanzierung bei den älteren Kindern«
+(ebd.). Die speziﬁsche Erlebnisqualität eines Films hängt u. a. ab von der
+Nachvollziehbarkeit der Handlung, von der Dramaturgie der Erzählung
+und dem Identiﬁkationspotenzial der Figuren. Dabei bevorzugen sowohl
+Kinder als auch Jugendliche positiv gezeichnete Protagonisten, die ihre
+Gefühle ehrlich zeigen (vgl. ebd.; Götz 2014).
+ Welche Art von Filmerleben Kinder und Jugendliche bevorzugen, zeigt Wunsch nach Spaß
+eine Studie mit 7- bis 17-Jährigen von Claudia Wegener und Arne Brücks und Spannung
+(2010, S. 44): Über 95 Prozent der Heranwachsenden wünschen sich
+Filme, die Spaß machen, die sie zum Lachen bringen und die spannend
+sind. Nur ein Viertel der befragten Kinder und Jugendlichen wollen durch
+Filme zum Nachdenken oder Träumen angeregt werden und weniger als
+20 Prozent wünschen sich beim Filmsehen Gefühle wie Mitleid oder Trau-
+
+ 13
+## S10
+1
+ Film in der kulturellen Praxis
+
+ rigkeit. Ein Drittel der Probanden gruseln sich gerne bei der Filmrezep-
+ tion, ängstigen sollen die Filme sie jedoch nicht. Diese Zahlen verdeutli-
+ chen, welche Rolle dem schulischen Filmunterricht zukommt: Einerseits
+ sollte gerade der Unterricht die Kinder und Jugendlichen mit Filmen kon-
+ frontieren, die zum Nachdenken einladen und eine Differenzerfahrung
+ zum freizeitlichen Filmerleben schaffen. Anderseits sollte der Unterricht
+ an die Rezeptionsgewohnheiten und -vorlieben der Lernenden anknüp-
+ fen, also durchaus auch lustige, spannende oder gruselige Filme als Un-
+ terrichtsgegenstände anbieten, um den Umgang mit solchen Filmen zu
+ vertiefen und diese mit den schulischen Lern- und Kompetenzbereichen
+ zu verbinden.
+
+ 1.2.3 | Altersgerechte Filmauswahl
+Kein Phasenmodell Die Kompetenzen zum Filmverstehen und die Qualität des Filmerlebens
+ eines Kindes sind nicht nur abhängig von der Häuﬁgkeit der individuellen
+ Häuﬁgkeit der Filmnutzung, sondern sie sind vor allem auch entwick-
+ lungsbedingt (vgl. Tatsch 2010, S. 145). Da die individuellen Entwick-
+ lungsverläufe von Kindern sehr unterschiedlich sein können, kann es
+ kein allgemein gültiges Phasenmodell der altersspeziﬁschen Fähigkeiten
+ im Hinblick auf die Filmrezeption geben. Allerdings ist es möglich und
+ sinnvoll, Eckpunkte zu formulieren, an denen sich eine pädagogische
+ Altersempfehlung für Filme sowie die Filmauswahl für den Unterricht
+ orientieren kann. Das Kinder- und Jugendﬁlmzentrum in Deutschland
+ (KJF) hat hierzu im Jahr 2011 ein überaus hilfreiches Kriterienraster vor-
+ gelegt, das auf Erkenntnissen der Wahrnehmungspsychologie, der Medi-
+ ensozialisation und der Entwicklungspsychologie basiert (s. Kasten).
+
+ Zur Vertiefung Kriterienraster für pädagogische Altersempfehlungen bei Kinoﬁlmen
+ für Kinder (KJF 2011, leicht gekürzt)
+
+ Kinder 4 bis 5 Jahre
+ Fähigkeiten
+ ■ (ab etwa 4) eigenes Denken und Handeln und das der Mitmenschen
+ wird verstanden
+ ■ einzelne fremde Personen werden physisch unterschieden
+ ■ Konzentration auf eine (die eigene) Handlungsperspektive (egozen-
+ trische Sichtweise)
+ ■ (ab etwa 5) zielgerichtetes Handeln wird verstanden, subjektives Ver-
+ ständnis sozialer Beziehungen wird entwickelt
+ ■ Erschließung einzelner Elemente der Filmhandlung (nicht kontext-
+ bezogen, sondern eher assoziativ)
+ ■ emotionales Filmerleben steht im Mittelpunkt (fast ausschließlich ori-
+ entiert an den Figuren)
+ Formale Kriterien
+ ■ kurze Filmgeschichten bis max. 30 Minuten, in sich abgeschlossen
+ ■ einfacher Aufbau der Geschichte, klare Formen
+ ■ episodische Erzählweise (kurze Handlungsstränge, keine dramati-
+ schen Zuspitzungen)
+
+ 14
+## S11
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+■ chronologische Erzählweise mit linearen Handlungsabläufen ohne
+ Nebenhandlungen und zeitliche oder örtliche Sprünge
+■ verständliche Sprache, keine bedrohlichen Tonexperimente oder emo-
+ tional belastende Musikuntermalung
+■ begrenzte Anzahl und damit eine überschaubare Anordnung von
+ Filmﬁguren
+■ Spannungsaufbau und -abbau, der leicht nachvollziehbar ist
+■ Filmende mit harmonischem oder positivem Ausgang (›Happy End‹)
+■ alle Genres, insbesondere Märchen und Tierﬁlme
+Inhaltliche Kriterien
+■ Tiergeschichten, die Spaß machen und zur unmittelbaren Identiﬁka-
+ tion einladen
+■ kleine Helden erkunden ihre Umwelt, nehmen ihr Schicksal schon
+ selbst in die Hand und wachsen anhand von solchen Erfolgsmomen-
+ ten über sich hinaus
+■ Einbettung der Filmﬁguren in familiäre Bezüge
+■ gute Unterhaltung mit positiven Erlebnissen und Gefühlen
+■ Abenteuerreisen aus einer vertrauten Umgebung heraus, die später
+ wieder in eine vertraute Gemeinschaft zurückführen
+■ Aufgreifen und kindgerechte Beantwortung von einfachen Wissens-
+ fragen
+Grundschulkinder 6 bis 7 Jahre
+Fähigkeiten
+■ (ab etwa 7) Verständnis für die Relativität einzelner Handlungsper-
+ spektiven
+■ Unterscheidung zwischen Realität und Fantasie (erste distanzierte Be-
+ trachtung)
+■ Entwicklung eigener Schutzmechanismen (Augen oder Ohren zuhal-
+ ten), um sich vor unangenehmen Filminhalten zu schützen; Familie
+ als Schutzraum
+Formale Kriterien
+■ längere und vielschichtigere Geschichten, aber noch unter der Spiel-
+ ﬁlmlänge von 90 Minuten
+■ nicht allzu spannende, abwechslungsreiche Inszenierung mit genü-
+ gend Entspannungsmomenten
+■ epische und episodische Erzählweisen, keine übermäßig dramati-
+ schen Zuspitzungen, Handlungsebenen müssen deutlich erkennbar
+ sein
+■ Filmgeschichten mit nachvollziehbarem Abschluss, möglichst auch
+ noch in Form eines Happy Ends
+■ vom Gefühl her nachvollziehbare Zeichnung und Darstellung der Fi-
+ guren
+■ unterhaltsame und abwechslungsreiche Präsentation von Informatio-
+ nen, aber keine Informationsﬂut
+■ alle Genres, die auf nachvollziehbare Weise Bezug auf die Erlebnis-
+ und Alltagswelt von Kindern dieser Altersgruppe nehmen
+Inhaltliche Kriterien
+■ Alltagsgeschichten mit Bezug zur kindlichen Lebenswelt (auch durch
+ den Schuleintritt sich verändernde Familienbilder, neue Themen wie
+ Schule und Freundschaft jenseits der häuslichen Umgebung)
+
+ 15
+## S12
+1
+ Film in der kulturellen Praxis
+
+ ■ Rollenbilder und -angebote für Jungen und Mädchen, auch die Rollen
+ der Erwachsenen dürfen bereits vorsichtig hinterfragt werden
+ ■ Abenteuer- und Fantasy-Geschichten
+ ■ Überlieferung traditioneller und moderner Kinderliteratur (etwa Mär-
+ chen)
+ ■ Wissenswertes auch schon außerhalb des normalen Alltagsgeschehens
+ Schulkinder 8 bis 9 Jahre
+ Fähigkeiten
+ ■ klares Erkennen von Motiven und Handlungsintentionen der einzel-
+ nen Filmﬁguren
+ ■ (ab etwa 9) Interesse auch für die ﬁlmischen Gestaltungsmittel, erste
+ Genrekenntnisse
+ ■ dramaturgische Mittel der Spannungssteigerung werden als solche
+ erkannt
+ ■ Entstehung erster Ansätze zur Interpretation eines Films, wobei das
+ abstrahierende Denken noch nicht voll ausgebildet ist
+ Formale Kriterien
+ ■ Geschichten in normaler Spielﬁlmlänge, aber nicht wesentlich darü-
+ ber hinaus
+ ■ gute Identiﬁkationsmöglichkeiten mit den Figuren
+ ■ temporeiche Erzählweise mit deutlichen Spannungskurven
+ ■ anspruchsvolle Handlungsabläufe, auch mit mehreren Figuren
+ ■ Wechsel von Erzählperspektiven und Zeitebenen
+ ■ nachvollziehbarer Humor, aber keine Ironie und erst recht kein Sar-
+ kasmus
+ ■ nachvollziehbarer Ausgang von Geschichten, auch offene Enden
+ ■ unterhaltsame und abwechslungsreiche Präsentation von Sachinfor-
+ mationen
+ ■ alle Genres, die Bezug auf die Erlebnis- und Alltagswelt von Kindern
+ dieser Altersgruppe nehmen
+ Inhaltliche Kriterien
+ ■ Alltagsgeschichten aller Art, in denen Empathie mit den Figuren mög-
+ lich oder sogar erforderlich ist
+ ■ Freundschafts-, Schul-, Fantasy-, Abenteuer-, Science Fiction-, Tier-
+ Geschichten
+ ■ Themen des sozialen Miteinanders und über die Funktion von Ge-
+ meinschaften
+ ■ Informationen zu Wissensgebieten und aktuellen Ereignissen zur Er-
+ weiterung persönlicher Erfahrungen
+ Schulkinder 10 bis 12 Jahre
+ Fähigkeiten
+ ■ voll entwickelte Fähigkeit zur distanzierten Wahrnehmung und ratio-
+ nalen Verarbeitung
+ ■ Parallelen zwischen der eigenen Welterfahrung und der ﬁlmischen
+ Darstellung werden gezogen, unterschiedliche Standpunkte erkannt
+ und miteinander in Beziehung gesetzt
+ ■ Reﬂexion von Filmwelten und Filmklischees
+ ■ Unterscheidung zwischen Realität und Fiktion erfolgt schon so prä-
+ zise, dass auch erste Formen der Angst-Lust positiv verarbeitet wer-
+ den können
+
+16
+## S13
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+■ Orientierung an sozialen Normen und Werten, Handeln von ﬁktiona-
+ len Personen wird an diesen Normen gemessen und verglichen, mora-
+ lische Urteile entwickelt
+Formale Kriterien
+■ Geschichten können normale Spielﬁlmlänge überschreiten
+■ Identiﬁkationsﬁguren dürfen Ecken und Kanten haben
+■ komplex angelegte Handlungsabläufe, die herausfordern
+■ Inszenierungen, die ästhetisch besonders ausgereift sind
+■ Zusatzebenen möglich wie leichte Ironie, Kritik, gesellschaftliche, so-
+ ziale und politische Hintergründe
+■ herausfordernde Spannungsbögen, die beispielsweise über die Form
+ der Parallelmontage oder des schnellen Schnitts hinausweisen
+■ Informationsaufbereitung und -veranschaulichung von gesellschaft-
+ lich wichtigen Sachthemen
+■ alle Genres, auch wenn sie nur in indirekter Weise Bezug auf die Er-
+ lebnis- und Alltagswelt von Kindern dieser Altersgruppe nehmen
+Inhaltliche Kriterien
+■ Filmﬁguren, die sich deutlich von den Erwachsenen abgrenzen
+■ Konﬂiktproblematisierung und Möglichkeiten der Konﬂiktbewältigung
+■ erste Liebesbeziehungen und Bewährungsproben
+■ Abschluss der Kindheit und erste Schwierigkeiten des Erwachsenwer-
+ dens, die aber zur positiven Identiﬁkation einladen sollten
+■ soziales Zusammenleben und kulturelle Besonderheiten
+Schulkinder 13 bis 14 Jahre
+Fähigkeiten
+■ Gesamthandlung eines Kinospielﬁlms wird nachvollzogen, auch län-
+ gere Spannungsmomente werden ausgehalten
+■ Realität und Fiktion werden klar voneinander getrennt, der Film als
+ Medieninszenierung erkannt und die Botschaften eines Films klar
+ dechiffriert
+■ endgültiger Abschluss der Kindheit in der Pubertät, Einstellung neuer
+ Erwartungshaltungen, Herausforderungen und neuer Sensibilitäten,
+ etwa in Bezug auf die Umsetzung eines Filmstoffes und auf Vorbilder
+Formale Kriterien
+■ Geschichten aller Art ohne zeitliche und formale Beschränkungen
+■ positive, aber auch negative Identiﬁkationsﬁguren, insofern sie zur
+ kritischen Auseinandersetzung mit eigenen Verhaltensweisen beitra-
+ gen können
+■ verschachtelte Handlungsabläufe mit komplexeren Montageformen
+■ Inszenierungen, die zur Auseinandersetzung über das Verhältnis von
+ Inhalt und Form anregen
+■ Zusatzebenen wie Ironie und Satire, handfeste Kritik, umfassende
+ gesellschaftliche, soziale und politische Hintergründe
+■ Filme, die klassische Erwartungshaltungen an einen Spannungsbogen
+ nicht voll erfüllen
+■ wichtige Sachthemen aus dem Bereich von Politik, Gesellschaft und
+ der Geschichte
+■ keine Einschränkung in den Genres, insofern sie den Belangen des
+ Jugendschutzes gerecht werden
+
+ 17
+## S14
+1
+ Film in der kulturellen Praxis
+
+ Inhaltliche Kriterien
+ ■ Filmﬁguren, die mit der Welt der Erwachsenen offen in Konﬂikt geraten
+ ■ Alternativen im Umgang mit Problemen und Konﬂikten (etwa De-Es-
+ kalation von Gewalt, Hass und Intoleranz)
+ ■ Unterscheidung zwischen Realität und Fiktion, Auseinandersetzung
+ Mischformen der ﬁlmischen Herangehensweise
+ ■ Auseinandersetzung mit den Eltern und mit ihren Traditionen
+ ■ Liebesbeziehungen und Rollenmuster (sexuelle Identität)
+ ■ handfeste Schwierigkeiten des Erwachsenwerdens (Coming of Age-
+ Themen)
+ ■ Begegnung und Auseinandersetzung mit fremden Kulturen
+
+ Literatur
+ Abraham, Ulf/Sowa, Hubert: Bild und Text im Unterricht. Seelze 2016.
+ Adler, Dorothea/Schwab, Frank: »Fernsehen: durch die Augen direkt in den Bauch.
+ Wie Medienbilder Emotionen erzeugen«. In: tv diskurs 22/1 (2018), S. 32–37.
+ Arbeitskreis Filmbildung (2015): Filmbildung – Kompetenzorientiertes Konzept,
+ https://lkm.lernnetz.de/index.php/filmbildung.html (7.2.2019).
+ Bartsch, Anne/Eder, Jens/Fahlenbrach, Kathrin: »Einleitung: Emotionsdarstellung
+ und Emotionsvermittlung durch audiovisuelle Medien«. In: Dies. (Hg.): Audio-
+ visuelle Emotionen. Emotionsdarstellung und Emotionsvermittlung durch
+ audiovisuelle Medienangebote. Köln 2007, S. 8–38.
+ Blue Ocean Entertainment AG u. a.: Kinder-Medien-Studie 2018. Berichtsband,
+ https://kinder-medien-studie.de/wp-content/uploads/2018/08/KMS2018_
+ Berichtsband_v2.pdf (7.2.2019).
+ Castells, Manuel: Der Aufstieg der Netzwerkgesellschaft. Wiesbaden 2017.
+ Debray, Régis: Jenseits der Bilder. Eine Bildbetrachtung im Abendland. Roden-
+ bach 1999.
+ Feierabend, Sabine/Rathgeb, Thomas/Reutter, Theresa: JIM 2018 – Jugend, Infor-
+ mation, Medien. Basisuntersuchung zum Medienumgang 12- bis 19-Jähriger in
+ Deutschland (2018), https://www.mpfs.de/fileadmin/files/Studien/JIM/2018/
+ Studie/JIM_2018_Gesamt.pdf (7.2.2019).
+ Feierabend, Sabine/Scolari, Julia: »Was Kinder sehen. Eine Analyse der Fernseh-
+ nutzung Drei- bis 13-Jähriger 2017«. In: Media Perspektiven 4 (2018), S. 163–
+ 175.
+ Fleischer, Sandra/Grebe, Claudia: »Entwicklungsaufgaben und kritische Lebens-
+ ereignisse«. In: Angela Tillmann/Sandra Fleischer/Kai-Uwe Hugger (Hg.):
+ Handbuch Kinder und Medien. Wiesbaden 2014, S. 153–162.
+ Frederking, Volker/Krommer, Axel/Maiwald, Klaus: Mediendidaktik Deutsch. Ber-
+ lin 2018.
+ Götz, Maya: »Was Kinder und Jugendliche im Alltag und beim Fernsehen fühlen.
+ Standardisierte Befragung in Deutschland und 16 weiteren Ländern«. In: Tele-
+ vIZIon 27/2 (2014), S. 59–63.
+ Greenﬁeld, Patricia M. (Hg.): Kinder und neue Medien. Die Wirkung von Fernse-
+ hen, Videospielen und Computern. München 1987.
+ Grimm, Petra/Rhein, Stefanie/Clausen-Muradian, Elisabeth/Koch, Elisabeth/Eise-
+ mann, Christoph: Gewalt im Web 2.0. Der Umgang Jugendlicher mit gewalt-
+ haltigen Inhalten und CyberMobbing sowie die rechtliche Einordnung der Pro-
+ blematik. Berlin 2008, https://www.nlm.de/fileadmin/dateien/pdf/Band_23.
+ pdf (7.2.2019).
+ Ildirar, Sermin/Schwan, Stephan: »First-time viewers’ comprehension of ﬁlms:
+ Bridging shot transitions«. In: British Journal of Psychology 106/1 (2015),
+ S. 133–151.
+
+18
+## S15
+1.2
+ Filmrezeption durch Kinder und Jugendliche
+
+Jenkins, Henry: Confronting the challenges of participatory culture. Cambridge
+ MA 2006, https://www.macfound.org/media/article_pdfs/JENKINS_WHITE_
+ PAPER.PDF (7.2.2019).
+Jenkins, Henry: Transmedia Storytelling 101 (2007), http://henryjenkins.org/
+ 2007/03/transmedia_storytelling_101.html (7.2.2019).
+Kepser, Matthis: Film im Kontext schulischer Bildung. Herausforderungen, Poten-
+ ziale und Perspektiven. Vortrag im Filmmuseum Potsdam 2015, https://
+ bildungsserver.berlin-brandenburg.de/fileadmin/bbb/themen/Medien
+ bildung/filmbildung/Tagungsdoku_Klappe/Klappe_1/Vortragskript_Prof._
+ Matthis_Kepser.pdf (7.2.2019).
+Kepser, Matthis unter Mitarbeit von Finja Wünsch: Teilkommentierte Fachbiblio-
+ graphie Film- und Fernsehdidaktik im Schulfach Deutsch. Bremen 2016, http://
+ elib.suub.uni-bremen.de/edocs/00105670-1.pdf (7.2.2019).
+KJF: Pädagogische Altersempfehlung für Kinderﬁlme. Eine Expertise des Kinder-
+ und Jugendﬁlmzentrums in Deutschland (2011), http://www.kjf.de/tl_files/
+ downloads/Expertise_Altersempfehlung.pdf (7.2.2019).
+Klant, Michael/Spielmann, Raphael: Grundkurs Film 1: Kino, Fernsehen, Video-
+ kunst. Braunschweig 2008.
+Merlin, Dieter: »Kriegsbilder als Schreibanlass«. In: Petra Anders/Petra Wieler
+ (Hg.): Literalität und Partizipation. Tübingen 2018, S. 139–152.
+Nieding, Gerhild/Ritterfeld, Ute: »Mediennutzung, Medienwirkung und Medien-
+ kompetenz bei Kindern und Jugendlichen«. In: Franz Petermann/Wolfgang
+ Schneider (Hg.): Angewandte Entwicklungspsychologie. Göttingen 2008,
+ S. 331–388.
+Niesyto, Horst: »Kritische Anmerkungen zu Theorien der Mediennutzung und
+ Mediensozialisation«. In: Dagmar Hoffmann/Lothar Mikos (Hg.): Medien-
+ sozialisationstheorien. Neue Modelle und Ansätze in der Diskussion. Wiesba-
+ den 22010, S. 47–66.
+Ohler, Peter/Nieding, Gerhild: »Medien und Entwicklung«. In: Wolfgang Schnei-
+ der/Ulman Lindenberger (Hg.): Entwicklungspsychologie 72012, S. 705–719.
+Schäfer, Horst: »Filmsprache und Filmanalyse in der Medienpädagogik«. In: Medi-
+ enwelten – Zeitschrift für Medienpädagogik 3 (2014), S. 92–118, DOI:
+ 10.13141/zfm.2014-3.60.
+Schaumburg, Heike/Prasse, Doreen: Medien und Schule. München 2019.
+Schlütz, Daniela: »Binging Quality-TV. Nutzung und Rezeption ﬁktionaler Quali-
+ tätsserien«. In: Der Deutschunterricht 70/6 (2018), S. 18–25.
+Schwan, Stephan: Muss man Filme sehen lernen? Vortrag bei den Science Notes
+ im Tübinger Schlachthaus am 7.5.2015, https://www.youtube.com/watch?v=
+ rS4RhVZcS5I (7.2.2019).
+Söller-Eckert, Claudia: »Transmediales Erzählen«. In: Matías Martínez (Hg.):
+ Erzählen. Ein interdisziplinäres Handbuch. Stuttgart 2017, S. 108–110.
+Stalder, Felix: Kultur der Digitalität. Berlin 2017.
+Tatsch, Isabell: »Filmwahrnehmung und Filmerleben von Kindern«. In: Petra Jos-
+ ting/Klaus Maiwald (Hg.): Verﬁlmte Kinderliteratur. Gattungen, Produktion,
+ Distribution, Rezeption und Modelle für den Deutschunterricht. München 2010,
+ S. 143–153.
+Uhrig, Meike: Darstellung, Rezeption und Wirkung von Emotionen im Film. Eine
+ interdisziplinäre Studie. Wiesbaden 2015.
+Wegener, Claudia/Brücks, Arne: »Genre, Themen, Emotionen. Eine Studie zum
+ Filmerleben von Kindern und Jugendlichen«. In: Kinder- und Jugendﬁlm Kor-
+ respondenz 31/121 (2010), S. 43–46.
+Wegener, Claudia: »Vom Kino zum Social-Cinema. Bewegtbildnutzung im Wan-
+ del«. In: Anja Hartung-Griemberg/Thomas Ballhausen/Christine Trültzsch-
+ Wijnen/Alessandro Barberi/Katharina Kaiser-Müller (Hg.): Filmbildung im
+ Wandel. Wien 2015, S. 65–77.
+
+ 19
+## S16
+1
+ Film in der kulturellen Praxis
+
+ Wulff, Hans Jürgen: »Film«. In: Lexikon der Filmbegriffe, 28.12.2014, http://
+ filmlexikon.uni-kiel.de/index.php?action=lexikon&tag=det&id=159
+ (7.2.2019).
+
+ Petra Anders / Michael Staiger
+
+20
+## S17
+2
+
+2 Film in der Schule
+2.1 Konzepte, Standards und Curricula
+2.2 Filmvorführungen in der Schulklasse
+
+2.1 | Konzepte, Standards und Curricula
+2.1.1 | Vom Gegenstand zum Handlungsfeld
+
+Die schulische Filmbildung lässt sich als eine konzeptionelle Entwicklung
+vom Gegenstand Film hin zum kulturellen Handlungsfeld Film charakte-
+risieren. In Deutschland sind seit 2008 verschiedene Konzepte entstan-
+den, die für den schulischen Einsatz von Filmen Empfehlungscharakter
+haben. Sie sind nicht verbindlich, tragen aber zu einer systematischen
+Filmvermittlung bei, die Abraham/Kepser (2009, S. 173 ff.) als wün-
+schenswerte Rahmenbedingungen für die Didaktik des Spielﬁlms formu-
+liert haben.
+ Rahmenbedingungen einer systematischen Filmvermittlung:
+ ■ Bereitschaft der Lehrkräfte, Filme in den Regelunterricht zu integrieren
+
+ ■ Auseinandersetzung nicht nur mit dem Film, sondern mit dem ge-
+
+ samten Handlungsfeld Film
+ ■ entsprechende Spiralcurricula, die den Film fokussieren
+
+ ■ integrative Auseinandersetzung mit dem Film, d. h.
+
+ – Unterrichtsfächer arbeiten zum Lerngegenstand Film zusammen
+ – zum Film wird nicht nur literarisches und mediales, sondern auch
+ sprachliches Lernen angeregt
+ – alle Großgattungen (Dramatik, Epik, Lyrik) sind in Bezug auf Film
+ zu berücksichtigen, z. B. ﬁlmische Adaptionen von Dramentexten,
+ Kinderromanen oder Gedichtﬁlmen.
+ ■ Unterrichtsmaterialien, die Lehrkräfte methodisch-didaktisch und
+
+ Schülerinnen und Schüler inhaltlich-methodisch unterstützen
+ ■ ein auch produktions- und handlungsorientierter Umgang mit Film
+
+ ■ verbindliche Leistungskontrollen, die erreichte Filmkompetenzen
+ überprüfen
+
+Kompetenzorientiertes Filmbildungskonzept: Das für die Filmdidaktik Film als narratives
+grundlegende Papier Filmbildung – Kompetenzorientiertes Konzept für die Leitmedium
+Schule wurde vom Arbeitskreis Filmbildung der Länderkonferenz Medi-
+enBildung und Vertretern der Vision Kino sowie des Bundesverbandes
+Jugend und Film im Jahre 2009 entwickelt und 2015 nach Beratung mit
+weiteren Fachleuten überarbeitet (vgl. Arbeitskreis Filmbildung 2015,
+S. 2). Die Konzeptentwickler argumentieren, dass Film das narrative Leit-
+medium für Kinder und Jugendliche sei (vgl. ebd., S. 3); das Konzept
+sehe daher vor, dass Schülerinnen und Schüler in einem Spiralcurriculum
+von der Primarstufe bis zur weiterführenden Schule bzw. dem Abiturjahr-
+gang entsprechende Kompetenzen für das sogenannte Handlungsfeld
+
+J. B. Metzler © Springer-Verlag GmbH Deutschland, ein Teil von Springer Nature, 2019
+P. Anders / M. Staiger u. a., Einführung in die Filmdidaktik, 21
+https://doi.org/10.1007/978-3-476-04765-6_2
+## S18
+2
+ Film in der Schule
+
+ Filmproduktion
+ und Präsentation
+ - Produktionsplanung
+ - Filmproduktion
+ - Bild und Tonbearbeitung
+ - Präsentation
+ Filmanalyse Filmnutzung
+ - Filmästhetik - Gebrauch
+ - Filmsprache und Gestaltung - Wirkung und Einfluss
+ - Filmgeschichte und -theorie - Geschmacks- und Urteilsbildung
+
+ Film in der
+ Abb. 2.1: Mediengesellschaft
+ - Film als Wirtschaftsfaktor
+ Kompetenz-
+ - Politische Funktion, gesellschaftliche
+bereiche und ihre und kulturelle Wirkung
+ - Rechtliche Rahmenbedingungen,
+ Inhalte für das Jugendschutz
+ Handlungsfeld
+Film (vgl. Arbeits-
+kreis Filmbildung Kulturelles Handlungsfeld Film
+
+ 2015, S. 5)
+
+ Film (s. Abb. 2.1) erwerben sollten. Im Konzept selbst ist kein Curricu-
+ lum ausformuliert, wohl aber sind die jeweiligen Kompetenzerwartungen
+ nach Klasse 4, 10 und 12 angegeben. Schulische Filmbildung orientiert
+ sich nach diesem Konzept an der kulturellen Praxis, d. h. der Art und
+ Weise, wie Film in der Gesellschaft genutzt und analysiert, produziert
+ und präsentiert, distribuiert und verwertet wird (vgl. die Kompetenz-
+ bereiche und ihre Inhalte in Abb. 2.1).
+ Kritik: Zwar geht das Konzept (Arbeitskreis Filmbildung 2015, S. 3)
+ von einem »umfassenden Filmbegriff« aus, der »alle möglichen Formen
+ des Bewegtbildes« einschließt. Die Kompetenzerwartungen sollen sich
+ jedoch grundlegend auf den Spiel- und Dokumentarﬁlm als »Urform des
+ audiovisuellen Erzählens« beziehen.
+ Diese Engführung ist aus drei Gründen problematisch:
+ ■ Erstens bezieht sich das Handlungsfeld dann in erster Linie auf Kino-
+
+ produktionen, obwohl Heranwachsende aber Bewegtbilder jeglicher
+ Art über das Fernsehen sowie Streaming- und Online-Portale rezipie-
+ ren und in ganz unterschiedlicher Qualität sowie nach diversen ﬁlmi-
+ schen Vorbildern produzieren (vgl. Senatsverwaltung für Bildung, Ju-
+ gend und Wissenschaft 2016, S. 3).
+ ■ Außerdem ist der Dokumentarﬁlm noch nicht lange genug für die
+
+ Schulfächer didaktisch erschlossen, um im Unterricht angemessen be-
+ handelt zu werden; für den Deutschunterricht liegen durch Kamme-
+ rer/Kepser erst seit 2014 Überlegungen zu einer Didaktik des Doku-
+ mentarﬁlms für die schulische Arbeit vor. Darin ﬁndet sich auch ein
+ eigenes Curriculum für den Dokumentarﬁlm, das an das Filmbil-
+ dungskonzept des Arbeitskreises Filmbildung direkt anknüpft.
+ ■ Drittens erscheint diese Einschränkung nicht nötig, da die im Filmbil-
+
+ dungskonzept formulierten Kompetenzen auch auf andere ﬁlmische
+ Genres und Formate übertragbar sind, wie diese Einführung in Teil II
+ zeigt.
+
+ 22
+## S19
+2.1
+ Konzepte, Standards und Curricula
+
+Kapitel dieses Lehrbuchs Bezüge zum kulturellen Handlungsfeld Film
+4 Kinderspielfilm ■ Filmanalyse: Narration/Dramaturgie, Genre
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+5 Märchenanimationsfilm ■ Filmanalyse: Genre, Filmästhetik
+ ■ Film in der Mediengesellschaft: Medienverbund
+ ■ Produktion und Präsentation: Filmproduktion
+6 Literaturverfilmung ■ Filmanalyse: Filmsprache und Gestaltung
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+ ■ Film in der Mediengesellschaft: Film als Wirt-
+ schaftsfaktor
+7 Filmklassiker ■ Filmanalyse: Filmästhetik, Filmgeschichte
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+8 Horrorfilm ■ Filmanalyse: Filmsprache und -gestaltung,
+ Filmwirkung, Filmgeschichte
+ ■ Film in der Mediengesellschaft: Rechtliche
+ Rahmenbedingungen, Jugendmedienschutz
+9 Dokumentarfilm ■ Filmnutzung: Wirkung und Einfluss
+ ■ Film in der Mediengesellschaft: Politische Funk-
+ tion, gesellschaftliche und kulturelle Wirkung
+10 Kindernachrichten ■ Filmnutzung: Wirkung und Einfluss
+ ■ Film in der Mediengesellschaft: Politische Funk-
+ tion, gesellschaftliche und kulturelle Wirkung
+11 Castingshow ■ Filmanalyse: Filmsprache/Filmgestaltung
+ ■ Film in der Mediengesellschaft: Geschmacks- und
+ Urteilsbildung/Unterscheidung von Fiktion und
+ Wirklichkeit
+12 Jugendserie ■ Filmanalyse: Narration/Dramaturgie
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+13 Sitcom ■ Filmanalyse: Narration/Dramaturgie
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+ ■ Film in der Mediengesellschaft: Film als Wirt-
+ schaftsfaktor
+14 Kinderserie ■ Filmanalyse: Filmästhetik
+ ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+15 Gedichtfilm und ■ Filmanalyse: Filmästhetik
+ Poetry Clip ■ Filmproduktion und Präsentation: Produktion
+16 Kurzstummfilm ■ Filmanalyse: Filmgeschichte/Filmästhetik
+ ■ Produktion und Präsentation: Filmproduktion
+17 Werbespot ■ Filmnutzung: Gebrauch/Wirkung und Einfluss
+ ■ Filmanalyse: Filmsprache und Gestaltung/Film-
+ kontexte
+18 Erklärvideo ■ Filmnutzung: Wirkung und Einfluss Tab. 2.1:
+ ■ Film in der Mediengesellschaft: Politische Funk- Schwerpunkte der
+ tion, gesellschaftliche und kulturelle Wirkung, Film filmdidaktischen
+ als Wirtschaftsfaktor Themenfelder in
+ ■ Produktion und Präsentation: Filmproduktion Kap. 4–18
+
+ 23
+## S20
+2
+ Film in der Schule
+
+ Neben dem kompetenzorientierten Filmbildungskonzept, dem auch
+ diese Einführung in die Filmdidaktik folgt, gibt es folgende weitere Film-
+ curricula und konzeptuelle Ansätze, die das obige Konzept vorbereitet
+ haben bzw. inhaltlich-methodisch ﬂankieren und ergänzen:
+ Freiburger Filmcurriculum: Eine interdisziplinäre Projektgruppe ent-
+ wickelte ein »fächerübergreifendes Kompetenzmodell für die zukünftige
+ Filmbildung an Schulen« (Fuchs u. a. 2008, S. 84) und lenkte das Augen-
+ merk auf den Film als Gesamtkunstwerk mit visuellen, auditiven und
+ narrativen Elementen. Dieses Gesamtcurriculum von der Primar- bis zur
+ Kursstufe verknüpft dementsprechend die Fächer Kunst, Musik und
+ Deutsch in Bezug auf den Lerngegenstand Film. Die drei Fächer sollen je-
+ weils korrespondierende Kompetenzen an bestimmten Inhalten fördern.
+
+Zur Vertiefung Filmunterricht in der Grundschule
+ Im Freiburger Filmcurriculum sollen Kinder bis zum Ende der zweiten
+ Klasse z. B. zum Animationsﬁlm die folgenden Kompetenzen erwerben
+ (vgl. Fuchs u. a. 2008, S. 85):
+ ■ »einfache Fragen zur Handlung und zu den Figuren eines Films beant-
+ worten« (vermittelt im Fach Deutsch),
+ ■ »Zusammenhänge von Filmbildern und musikalischen Ereignissen er-
+ kennen und beschreiben« (vermittelt im Fach Musik),
+ ■ »Zusammenhänge zwischen optischen Spielzeugen und Animations-
+ ﬁlmen erkennen und beschreiben« (vermittelt im Fach Kunst).
+ Ein integrativer Aspekt ist an diesem Beispiel, dass Schülerinnen und
+ Schüler unterscheiden können, welche Informationen auf der Bildebene
+ und auf der Tonebene eines Films vermittelt werden.
+
+ Zur Stärke des Freiburger Filmcurriculums gehört u. a., dass den Lehr-
+ kräften nicht nur Kompetenzerwartungen, sondern auch dazu passende
+ Verfahren (z. B. zu den obigen Kompetenzen »Filmsequenzen mit und
+ ohne Ton ansehen«) und Fachbegriffe (z. B. Figur, Kamera, Filmmusik)
+ an die Hand gegeben werden.
+ Als Schwächen dieser Konzeption kristallisieren sich heraus:
+ ■ Die Passgenauigkeit der Kompetenzen ist nicht immer ersichtlich (im
+
+ obigen Beispiel vermittelt das Fach Kunst ﬁlmgeschichtliche anstatt
+ bildanalytische Kompetenzen).
+ ■ Film wird als Gesamtkunstwerk synästhetisch wahrgenommen und
+
+ die Dimensionen auditiv, visuell, narrativ sollten immer integrativ,
+ und nicht separat, im Unterricht aufgegriffen werden (vgl. Kepser
+ 2010, S. 15).
+ ■ Die Fächer Kunst und Musik werden oft alternierend im Schuljahr un-
+
+ terrichtet, zudem ist eine Kooperation mit anderen Fachlehrkräften die
+ Voraussetzung für dieses Konzept (dazu hilfreich: Film-Klassenbuch,
+ vgl. Kepser 2015).
+
+ Sprachen- und kulturübergreifende Filmbildung: Statt einer fächerüber-
+ greifenden Filmbildung sieht dieses Modell (Blell u. a. 2016) einen fächer-
+
+ 24
+## S21
+2.1
+ Konzepte, Standards und Curricula
+
+verbindenden Ansatz vor, sodass die Fächer in Bezug auf die Filmvermitt-
+lung aufeinander aufbauen und Doppelungen (z. B. in jedem Fach immer
+wieder neu mit den Grundlagen der Filmanalyse zu beginnen) vermei-
+den. Diese Konzeption hilft bei der Entwicklung schulinterner Curricula
+zur fächerintegrativen Filmbildung von der Primarstufe bis zum Ende der
+Sekundarstufe II. Hier sind nicht Musik und Kunst, sondern die Fremd-
+sprachen (Englisch, Französisch, Spanisch) mit dem Fach Deutsch ver-
+knüpft, da in der Fremdsprachendidaktik Film oft eingesetzt wird und
+diesem Medium eine besondere Rolle der Sprach- und Kulturvermittlung
+zukommt. Ein Verdienst dieses Filmbildungskonzepts ist die Modellie-
+rung des sprachlichen Handelns zum Film in einem eigenen Kom-
+petenzbereich »Filmbezogen sprachlich handeln«. Film wird dadurch
+konzeptionell im Sprach- und Schreibunterricht verankert (vgl. Kepser/
+Abraham 2016, S. 215).
+ Ein Nachteil dieses Ansatzes könnte darin liegen, dass in Deutschland Kritik
+das Erlernen einer Fremdsprache nicht bundesweit zum Anfangsunter-
+richt gehört. Der Kern der Filmbildung verlagert sich daher in die weiter-
+führende Schule. Wie im Freiburger Filmcurriculum sind auch in diesem
+Modell weitere urteilsbildende Fächer (Politik, Geschichte, Philosophie)
+nicht mitgedacht, die hier gemeinte Filmbildung betrifft schwerpunkt-
+mäßig den analytischen und produktiven Umgang mit ﬁlmästhetischen
+Mitteln. Auch wenn der Film in der Mediengesellschaft reﬂektiert wird
+(vgl. Kompetenzbereich »Film kontextualisieren« in diesem Modell), spie-
+len explizit medienethische oder gesellschaftspolitische Fragen rund um
+das Medium Film eine eher nachgeordnete Rolle.
+
+ Die Rolle der Fächer bei der Filmbildung Zur Vertiefung
+ In allen Konzepten, Standards und Curricula spielt das Fach Deutsch
+ eine bedeutsame oder gar zentrale Rolle für die Filmbildung. Grundsätz-
+ lich können aber alle Fächer auf Basis entsprechender Anknüpfungen an
+ die jeweiligen fachlichen Anforderungen das Handlungsfeld Film zum
+ Lerngegenstand machen.
+ Eine mögliche (aber auch kontrovers diskutierbare) Zuordnung ﬁndet
+ sich in einem Orientierungsrahmen für Berlin/Brandenburg (Senatsver-
+ waltung für Bildung, Jugend und Wissenschaft 2016, S. 4):
+ ■ Leitfunktion: Fach Deutsch, Fächer mit künstlerischem Gegenstands-
+ bereich wie Kunst, Musik und Theater
+ ■ Fremdsprachenunterricht: Film als Medium interkulturellen Lernens
+ ■ Gesellschaftswissenschaftliche Fächer: historische und gesellschafts-
+ politische Fragestellungen zum Film
+ ■ Mathematik und naturwissenschaftliche Fächern: Film zur Ver-
+ anschaulichung
+ ■ Ethik, Religions- und lebensweltlicher Unterricht: Film zur Bearbei-
+ tung ethischer und religiöser Fragestellungen
+
+Kino als Kunst: Der seit 2006 in Deutschland populär gewordene Ansatz
+des Franzosen Alain Bergala – selbst Filmschaffender, Filmkritiker und
+Berater für die Filmbildung in Frankreich – stellt den Prozess des Filme-
+
+ 25
+## S22
+2
+ Film in der Schule
+
+ machens und der Filmwahrnehmung ins Zentrum seiner theoretischen
+ und schulpraktischen Überlegungen. Heranwachsende sollen u. a. dazu
+ befähigt werden, ästhetische Entscheidungen des Filmemachers (z. B. an-
+ hand der Arbeit mit Filmausschnitten, Fragmenten) nachzuvollziehen
+ und sich selbst durch das Filmerleben persönlich zu entwickeln. Dieser
+ ganzheitliche Filmbildungsansatz zu anspruchsvollen Filmen vermag
+ es, möglicherweise »erhebliche Verschiebungen persönlicher Weltsich-
+ ten« (Merlin 2014, S. 415) auszulösen (vgl. hierzu ausführlich Henzler
+ 2013).
+ Während die oben genannten Konzepte vor allem auf Möglichkeiten
+ der festen Verankerung des Films und seines Handlungsfeldes im Unter-
+ richt abzielen, richtet Bergala aus seiner Perspektive als Filmschaffender
+ und -kritiker das Augenmerk auf die mit Film hervorgerufenen Wahr-
+ nehmungs- und Persönlichkeitsentwicklungen der kindlichen oder ju-
+ gendlichen Zuschauenden. Dieser Ansatz ﬁndet sich in dem internationa-
+ len Filmbildungsprojekt »Cinema en curs« wieder (s. S. 135): Das u. a. in
+ Deutschland, Spanien und Südamerika laufende Dokumentarﬁlmprojekt
+ setzt nach intensiver Analyse von Filmfragmenten der Filmgeschichte auf
+ die ästhetische Erkundung der eigenen Lebenswelt durch Schülerinnen
+ und Schüler. Auch das empirisch begleitete Projekt Film – A language
+ without borders (UK/D/DK) betont die Persönlichkeitsbildung und macht
+ ausgewählte Europäische Kinder- und Jugendﬁlme zum »common third«
+ (gemeinsames Drittes, vgl. Lihme 1988) im Unterricht: Die schreibende,
+ sprechende und gestaltende Auseinandersetzung mit den Filmen trägt zur
+ Selbst- und Fremdwahrnehmung und zum gemeinsamen Umgang mit
+ schwierigen Themen wie Flucht oder Unterdrückung bei.
+ Fachspezifische und allgemeine Filmdidaktik: Kepser forderte 2010
+ (S. 32) für die schulische Filmbildung einerseits eine fachspeziﬁsche For-
+ schung zum Film in der Fachdidaktik und eine übergreifende, allgemeine
+ Filmdidaktik. In Ansätzen ist diese Forderung inzwischen verwirklicht:
+ Normative Konzepte zur schulischen Filmbildung, die aber nur teilweise
+ empirisch unterfüttert sind, liegen vor und gehen mit dem Ansatz des
+ Handlungsfeldes Film über eine bloße Gegenstandsorientierung hinaus.
+ Sie dienen als Grundlage für weitere Standardisierungen und Ausdifferen-
+ zierungen (s. Kap. 3.2) und eröffnen Forschungsmöglichkeiten, vor allem
+ für übergreifende ﬁlmdidaktische Fragestellungen. Eine neue Herausfor-
+ derung scheint die Integration der ﬁlmdidaktischen Forschung in die
+ Forschung zu Digitalisierungsprozessen und zum Lehren und Lernen mit
+ digitalen Medien zu sein.
+
+ 2.1.2 | Das inklusive Handlungsfeld Film
+
+ Die ﬁlmische Produktion und Rezeption in der kulturellen Praxis trägt
+ inklusive Züge und zeigt deutlich, dass Kultur von Vielfalt proﬁtiert:
+ Teilhabemöglichkeiten: Mehrsprachige Filme, Filme mit Untertiteln in
+ den Herkunftssprachen der Zuschauerinnen und Zuschauer, darunter
+ auch gebärdensprachübersetzte Filme, Filme in Gebärdensprache, Audio-
+ deskriptionen (vgl. Abraham/Kepser 2012), Unterstützungstechnologien
+
+26
+## S23
+2.1
+ Konzepte, Standards und Curricula
+
+wie die GRETA-App (Audiodeskriptionen und Untertitel im Kino über das
+Smartphone), barrierefreie Zugänge am Lernort Kino, international aus-
+gerichtete und teilweise simultan übersetzte Filmfestivals sowie vielfäl-
+tige ﬁlmische Identiﬁkationsﬁguren ermöglichen für alle Zielgruppen
+größtmögliche Teilhabe. Dass Vielfalt Reichtum bedeutet, kann gerade
+anhand des Handlungsfeldes Film inhaltlich aufgezeigt und methodisch
+aufgegriffen werden (z. B. eigene Untertitel erstellen, mehrsprachige
+Kurzﬁlme selbst drehen) und eine Wertschätzung diverser kultureller
+und sprachlicher Ressourcen im Klassenraum signalisieren.
+ Filme als alternativer Textzugang: Aus deutschdidaktischer und son-
+derpädagogischer Perspektive (vgl. Bosse 2016; Anders 2016; Anders/
+Riegert 2018) kommt dem Lerngegenstand Film eine besondere Rolle als
+alternativer (Thäle/Riegert 2014) oder entlastender (Riegert 2016) Text-
+zugang zu. Schülerinnen und Schüler, für die Schrifttexte eine Barriere
+für den Zugang zu (welt-)literarischen Stoffen darstellen, haben durch die
+Rezeption und Produktion von Filmen die Möglichkeit, sich unabhängig
+von ihrer Lesekompetenz am Diskurs über Themen zu beteiligen. Riegert
+(2015, S. 375) macht jedoch darauf aufmerksam, dass literarische Bil-
+dungsprozesse zwar durch andere Erzählmedien wie Filme angestoßen
+werden können, diese aber medienspeziﬁsche Erfahrungsmöglichkeiten
+eröffnen. Bisher didaktisch-methodisch noch wenig erschlossen ist die
+Frage, wie (auch) im inklusiven Unterricht möglichst alle Lernenden me-
+dienspeziﬁsch mit Film umgehen, z. B. ﬁlmanalytische Kompetenzen
+aufbauen und Filmerleben versprachlichen. Denn auch wenn Filme nied-
+rigschwellige Medien zur Themenerschließung sind, bleibt die Erschlie-
+ßung eines Films als audiovisuellem Text kognitiv anspruchsvoll
+(s. Kap. 1.2.2).
+ Mit Scaﬀolding zur Fachsprache Film: Fachsprachlich über Filme spre- Film im DaF-
+chen und schreiben zu können, ist für den Filmunterricht höchst rele- Unterricht
+vant. Hahn/Schöler entwickelten 2013 ein vom DaF-Unterricht der Mittel-
+stufe ausgehendes Konzept, um Schülerinnen und Schülern fachsprach-
+liche Beschreibungsmittel näherzubringen. Der Rahmenlehrplan »Deutsch
+als Fremdsprache« für das Auslandsschulwesen (Zentralstelle für das
+Auslandsschulwesen 2009) bietet eine gute Grundlage dafür: Der Film ist
+durchgängig als Bildungsmedium verankert und im Bereich Hör-Seh-Ver-
+stehen sind bereits ﬁlmanalytische Kompetenzen vorgesehen (vgl. Hahn/
+Schöler 2013, S. 595 f.). Die DaF-Lernenden benötigten aber »ein be-
+stimmtes sprachliches Instrumentarium bei der Filmarbeit« (ebd., S. 596).
+Diese Spracharbeit sei im Mikro- und Makro-Scaffolding vor und während
+des Unterrichts umsetzbar (ebd., S. 589) und auch auf andere Fächer und
+Zielgruppen adaptierbar (ebd., S. 584). Die zahlreichen Vorschläge der
+Autorinnen (u. a. gemeinsamer Aufbau eines mehrsprachigen Filmglos-
+sars, Synonymbildung zu fachsprachlichen Begriffen, sprachpraktische
+Arbeit mit Filmvokabularen) bauen Wortschatz zum Handlungsfeld Film
+auf und ergänzen das Modell zur sprachen- und kulturübergreifenden
+Filmbildung (s. o.).
+
+ 27
+## S24
+2
+ Film in der Schule
+
+ Abb. 2.2:
+ Aufbau der
+Fachsprache zum
+ Handlungsfeld
+ Film (Hahn/
+ Schöler 2013,
+ S. 612)
+
+ Zur Vertiefung Lernen mit Filmen
+ Godwin C. Chu und Wilbur Schramm haben bereits 1967 zahlreiche Stu-
+ dien über das Lernen mit Spiel- und Instruktionsﬁlmen referiert, die zei-
+ gen, dass ein didaktisch gut vorbereiteter Filmeinsatz (z. B. Filmgesprä-
+ che, wiederholtes Zeigen des Films, Filmsichtung in Intervallen statt in
+ der Gesamtlänge, Übungsaufgaben zu Filmen, inhaltliche Zusammen-
+ fassung nach der Filmsichtung) einen Lernzuwachs bedeutet (vgl. Chu/
+ Schramm 1967, S. 34).
+
+ 2.1.3 | Film in Bildungsstandards und Lehrplänen
+
+ Medienbildung und Filmbildung: Die Schule ist neben der Familie und der
+ Peer-Group eine wichtige Instanz der Mediensozialisation. Deshalb ist
+ dort laut Beschluss der Kultusministerkonferenz (KMK 2012b) eine
+ »grundlegende, umfassende und systematische Medienbildung« (S. 4) er-
+ forderlich, die sich als »dauerhafter, pädagogisch strukturierter und be-
+ gleiteter Prozess der konstruktiven und kritischen Auseinandersetzung
+ mit der Medienwelt« (S. 3) versteht. Medienkompetenz wird von der KMK
+ neben Lesen, Rechnen und Schreiben als »eine weitere wichtige Kultur-
+
+ 28
+## S25
+2.1
+ Konzepte, Standards und Curricula
+
+technik« (ebd., S. 9) bezeichnet. Die Filmbildung spielt in diesem Zu-
+sammenhang insbesondere im Rahmen der kulturellen Bildung eine
+wichtige Rolle:
+»In der Begegnung mit dem Medium Film, seiner Sprache und seiner Wirkung
+wird die Sinneswahrnehmung geschult, die ästhetische Sensibilität gefördert, die
+Geschmacks- und Urteilsbildung unterstützt und die individuelle Ausdrucksfähig-
+keit erweitert.« (KMK 2012b, S. 5)
+
+KMK-Bildungsstandards: Während sich in den ersten Fassungen der na- Enger Text- und
+tionalen Bildungsstandards der Kultusministerkonferenz für das Fach Literaturbegriﬀ
+Deutsch aus dem Jahr 2003 noch ein relativ enger Textbegriff ﬁndet, der
+sich ausschließlich auf schriftliche Texte bezieht, ist in den Standards für
+die Allgemeine Hochschulreife aus dem Jahr 2012 von »Texten unter-
+schiedlicher medialer Form« (KMK 2012a, S. 24) und mehrfach explizit
+von »Film« und »audiovisueller Präsentationsform« die Rede. Diese Neue-
+rung spiegelt sich jedoch noch nicht in den noch aus dem Jahr 2004
+stammenden Bildungsstandards für die Primarstufe. Der Film ﬁndet in
+diesen Standardbeschreibungen überhaupt keine Erwähnung. Im Kom-
+petenzbereich »Lesen – mit Texten und Medien umgehen« soll Kindern
+lediglich vermittelt werden, dass sie sich »ihrem Alter entsprechend in
+der Medienwelt orientieren, d. h. in Druckmedien, in elektronischen Me-
+dien sowie in Massenmedien« (KMK 2004, S. 9). Zum gedruckten literari-
+schen Text tritt der Hörtext (vgl. ebd., S. 11), aber nicht der audiovisuelle
+Text. Umso wünschenswerter im Sinne der Filmbildung wären daher ge-
+rade für die Grundschule ergänzende bildungspolitische Initiativen und
+Beschlüsse sowie länderspeziﬁsche Rahmenlehrpläne, die den Film auch
+für die Primarstufe explizit als Lerngegenstand benennen.
+ Lehrpläne der Bundesländer: Die in den neueren Beschlüssen der Kul-
+tusministerkonferenz festzustellende Erweiterung des Textbegriffs und
+die Anerkennung des Bildungspotenzials des Film spiegelt sich seit gerau-
+mer Zeit auch in den Lehrplänen der Bundesländer wider: In aktuellen
+Lehrplanrevisionen ﬁndet sich für das Fach Deutsch z. B. eine durch-
+gehende Verankerung des Films als Textgrundlage neben Schrifttexten
+von der Grundschule bis zum Gymnasium (LehrplanPLUS in Bayern, seit
+2014) oder in den Sekundarstufen (Bildungsplan 2016 in Baden-Württem-
+berg).
+ In Berlin-Brandenburg ergänzt ein eigener Orientierungs- und Hand-
+lungsrahmen für die Filmbildung seit 2016 den geltenden Rahmenlehr-
+plan für die Jahrgangsstufen 1–10 und bietet Lehrkräften unterschiedli-
+cher Fächer Anknüpfungsmöglichkeiten zur Zusammenarbeit zum Lern-
+gegenstand Film. Die für den Unterricht umzusetzenden Standards sind
+bis zum Ende der Grundschulzeit und der Sekundarstufe I ausgewiesen.
+Die zentrale Kompetenz lautet: Mit Film (gestaltend) handeln. Sie speist
+sich aus den Kompetenzbereichen Filme lesen, Filme machen, Film kon-
+textualisieren. Diese verbindliche Konzeption setzt sich explizit von der
+oben genannten Engführung des kompetenzorientierten Konzepts zur
+Filmbildung auf den Spiel- und Dokumentarﬁlm als »Urform audiovisuel-
+len Erzählens« ab:
+
+ 29
+## S26
+2
+ Film in der Schule
+
+ »Der Bildungs- und Lerngegenstand ›Film‹ im oben beschriebenen Sinne deﬁniert
+ sich folglich nicht allein durch die Filmwerke, den Spiel- und Dokumentarﬁlm,
+ das bewegte Bild in all seinen Formen und den Prozess ihrer Entstehung, sondern
+ gleichermaßen durch die vielfältigen Bezüge zwischen Film und Gesellschaft so-
+ wie durch den Umgang der Heranwachsenden damit.« (Senatsverwaltung für Bil-
+ dung, Jugend und Wissenschaft, 2016, S. 3)
+
+ Der Orientierungs- und Handlungsrahmen versteht Film als kulturelles
+ Handlungsfeld mit vier Dimensionen (künstlerisch, individuell, [inter-]
+ kulturell, gesellschaftlich), in denen Schülerinnen und Schüler sowohl
+ analytisch und reﬂektierend als auch praktisch mit Film umgehen. Diese
+ Art schulischer Filmbildung soll den Heranwachsenden helfen, schu-
+ lische und außerschulische Lebenswelten zu verknüpfen und das Me-
+ dium Film so zu nutzen, »dass es die eigene Entwicklung und die private
+ und beruﬂiche Zukunft bereichert, nicht schädigt« (ebd., S. 5).
+ Individuelle Künstlerische (Inter-)Kulturelle Gesellschaftliche
+ Tab. 2.2:
+ Dimension Dimension Dimension Dimension
+ Kulturelles Hand-
+ lungsfeld Film im Filmvorlieben; Gattung; Genre; Kulturorte; Meinungsbildung;
+ Stars/Idole; Rol- Narration; Bild-/ kulturelle Selbst- Wertebildung;
+Orientierungs- und
+ len-/Lebensmodel- Ton- Gestaltung; verständigung; Schlüsselthemen;
+Handlungsrahmen le; Erweiterung von Produktion; Main- Geschichtskultur; Fiktion-Realität;
+für die Filmbildung Weltwissen; ästhe- stream-Arthouse; interkulturelle Produktionsbedin-
+ in Berlin-Branden- tisches Erleben; Filmemacher; Film- Begegnung; gungen; rechtliche
+ burg (Senats- kulturelle und geschichte; ästheti- Intertextualität; Vorgaben
+ verwaltung 2016, interkulturelle sche Urteilsbildung Symbolsysteme;
+ Bildung Kommunikation
+ S. 12)
+
+ Bildung in der digitalen Welt: Mit der Verabschiedung dieser KMK-Strate-
+ gie im Jahr 2016 verständigten sich die Bundesländer auf einen verbind-
+ lichen Rahmen für Bildungsprozesse in einer durch Digitalisierung ge-
+ prägten Welt. Der Kompetenzrahmen erweitert die bisherigen Konzepte
+ zur Medienbildung und wird die Grundlage für die künftige Überarbei-
+ tung von Bildungs-, Lehr- und Rahmenplänen der Unterrichtsfächer
+ durch die Länder sein (vgl. KMK 2016, S. 15). Der Film zählt in dieser
+ Konzeption als Bildungsmedium (ebd., S. 31). Die formulierten Ziele zur
+ zukünftigen technischen und infrastrukturellen Ausstattung der Schulen
+ betrifft die Filmbildung ebenfalls: Durch Breitband-Anbindung soll z. B.
+ der »Download großer Datenvolumina (Filme, Videos usw.)« ermöglicht
+ werden. Das ländereigene Institut für Film und Bild in Wissenschaft und
+ Unterricht (FWU) soll die neuen Anforderungen an eine bundesweite
+ Bildungsmedieninfrastruktur unterstützen. Der Einsatz von Filmen für
+ Lehrkräfte und der Zugang zu Filmen für Schülerinnen und Schüler
+ könnte durch die bereits vorhandene Ausstattung (interaktive White-
+ boards) sowie zusätzliche, internetbasierte Open Educational Resources
+ erheblich erleichtert werden. Da die Strategie keine fachdidaktischen
+ Aussagen über den Umgang mit einem vielfältigeren Filmangebot macht,
+ ist es für die Lehrkräfte umso wichtiger, ﬁlm- und mediendidaktische
+ Konzeptionen sowie deren didaktisch-methodische Implikationen zu ken-
+ nen, um einer neuen Quantität an verfügbaren Medien auch mit Quali-
+ tät hinsichtlich der Film- und Medienbildung zu begegnen und die kon-
+
+ 30
+## S27
+2.2
+ Filmvorführungen in der Schulklasse
+
+zeptionell erarbeitete Orientierung am Handlungsfeld Film (s. Kap. 2.1.1)
+nicht für eine neue Gegenstandsorientierung aufzugeben.
+
+2.2 | Filmvorführungen in der Schulklasse
+Neues Urheberrecht: Während es laut KMK-Strategie zur Bildung in der
+digitalen Welt (s. Kap. 2.1.3) und im privaten Bereich immer leichter
+wird, Filme über Streaming-Anbieter zu beziehen, gibt es gegenwärtig für
+die Filmvorführung in der Schule besondere rechtliche Rahmenbedingun-
+gen. So gilt seit 1. März 2018 (bis vorerst 2022) in Deutschland ein neues
+Urhebergesetz, das eine Wissenschafts- und Bildungsschranke vorsieht.
+Damit ist nun gesetzlich geregelt, dass bis zu 15 Prozent eines Films
+oder eines anderen audiovisuellen Textes ohne eine Lizenz oder sonstige
+Genehmigung im Unterricht vorgeführt sowie zu Lehrzwecken gespei-
+chert und auf Online-Lernplattformen hochgeladen dürfen (vgl. Film +
+Schule NRW 2018, S. 4). Dasselbe gilt für Kurzﬁlme, die kürzer als fünf
+Minuten sind. Allerdings dürfen solche Filmausschnitte bzw. Kurzﬁlme
+nur dem jeweiligen Klassenverband zugänglich sein und das Filmmate-
+rial muss aus legaler Quelle stammen sowie ohne Überwindung eines
+Kopierschutzes erstellt worden sein. Ausgenommen von dieser Regelung
+sind Filme, die explizit als Lehrﬁlme ausgewiesen sind. Die Rechtein-
+haber erhalten in diesem Zusammenhang über Verwertungsgesellschaf-
+ten eine Vergütung, doch hierum muss sich die Lehrkraft nicht selbst
+kümmern.
+ Private und öﬀentliche Vorführung: In Bezug auf die Vorführung eines
+Langﬁlms im Unterricht gestaltet sich die Rechtslage schwieriger. So kann
+auch nach der jüngsten Urheberrechtsnovelle leider keine eindeutige und
+rechtssichere Aussage darüber getroffen werden, ob es zulässig ist, einen
+Film über eine privat erworbene Kopie (z. B. eine Kauf-DVD) im Klas-
+senzimmer in Gänze zu zeigen. Das liegt daran, dass laut Urheberrecht
+eine Vorführung im privaten Bereich gestattet ist, in der Öffentlichkeit
+hingegen nicht. Ob der Klassenverband als ein öffentlicher oder ein pri-
+vater Bereich zu gelten hat, wird unterschiedlich interpretiert, ein höchst-
+richterliches Urteil wurde zu dieser Frage bislang nicht gefällt. Eine Bro-
+schüre von Film+Schule NRW beantwortet die Frage folgendermaßen:
+
+»Nach überwiegender Rechtsauffassung ist der Unterricht im Klassenverband von
+Schulen nicht öffentlich, mit der Filmvorführung wird dort also nicht in ein Ver-
+botsrecht des Urhebers (nach §§ 15, 19 Abs. 4 UrhG) eingegriffen. Soweit Film-
+kopien legal privat erworben wurden, darf eine Lehrkraft sie deshalb im Klassen-
+unterricht zeigen.« (Film+Schule NRW 2018, S. 3)
+
+Allerdings ist eine Vorführung vor Schülerinnen und Schülern aus mehre-
+ren Klassen, bei Schulfesten oder Schulveranstaltungen deﬁnitiv nicht
+gestattet. Laut Institut für Film und Bild in Wissenschaft und Unterricht
+(FWU 2012) folgen die meisten Kultusministerien bzw. Schulverwaltun-
+gen dieser Rechtsauffassung, darüber hinaus hat sich das Bundesministe-
+rium der Justiz in entsprechender Weise geäußert.
+
+ 31
+## S28
+2
+ Film in der Schule
+
+ Filme, die in kommunalen oder kirchlichen Medienzentren verfügbar
+ sind, kommen mit einer sogenannten V+Ö-Lizenz, die auch eine öffent-
+ liche Vorführung erlaubt. Das Angebot der Medienzentren umfasst neben
+ DVDs zur Ausleihe auch zunehmend Filme zur schulischen Nutzung per
+ Download oder Stream über entsprechende Schulﬁlmserver bzw. Bil-
+ dungsclouds. Darüber hinaus können im Unterricht Schulfernsehsen-
+ dungen (z. B. ARD-alpha oder Planet Schule) gezeigt, Open Educational
+ Resources (OER) im Internet genutzt oder Kinobesuche organisiert wer-
+ den, z. B. im Rahmen der SchulKinoWochen von Vision Kino (s. Kap. 19).
+ Teilweise öffnen auch kommerzielle Streaming-Anbieter ihr Angebot
+ für die unterrichtliche Nutzung. So stellt beispielsweise Netﬂix aus-
+ gewählte Eigenproduktionen zur Verfügung, größtenteils Dokumentatio-
+ nen, aber auch Serien und andere Formate (vgl. hierzu Netﬂix Interna-
+ tional 2018). Insgesamt ist dieses Angebot jedoch nur bedingt ﬁlmdidak-
+ tisch wertvoll. Schließlich gibt es inzwischen auch Video-on-Demand-An-
+ gebote von Bibliotheken. So bietet das Portal ﬁlmfriend.de über 500 Filme
+ an, darunter zahlreiche Kinder- und Jugendﬁlme, allerdings ebenfalls
+ ausschließlich für private, nicht-kommerzielle Vorführungen.
+
+Zur Vertiefung Arbeitsteilige Filmvorführung
+ Mehrere Schülerinnen und Schüler sehen im Klassenraum verschiedene
+ Filmausschnitte aus einem oder mehreren Filmen an und tauschen sich
+ über das Gesehene im Unterricht aus. Die Lernenden rezipieren indivi-
+ duell mit (selbst mitgebrachten) Kopfhörern, die an sogenannte Audio-
+ Klinkensplitter gesteckt werden, sodass pro Abspielgerät fünf Personen
+ angeschlossen werden können und alle parallel arbeiten, ohne dass es im
+ Raum zu laut wird.
+
+ Literatur
+ Abraham, Ulf/Kepser, Matthis: Literaturdidaktik Deutsch. Eine Einführung. Berlin
+ 32009.
+
+ Abraham, Ulf/Kepser, Matthis: »Filme beschreiben im Deutschunterricht – Audio-
+ deskription und Untertitel für Hörgeschädigte«. In: Ingelore Oomen-Welke/
+ Michael Staiger: Bilder in Medien, Kunst, Literatur, Sprache, Didaktik. Freiburg
+ 2012, S. 95–117.
+ Anders, Petra: »Medien als Perspektive für Inklusion? Überlegungen zum gemein-
+ samen Unterricht im Fach Deutsch«. In: Oliver Musenberg/Judith Riegert:
+ Didaktik und Differenz. Bad Heilbrunn 2016, S. 122–133.
+ Anders, Petra/Riegert, Judith (Hg.): Inklusiv unterrichten: Textzugänge. Themen-
+ heft von »Deutsch 5–10«, H. 55 (2018).
+ Arbeitskreis Filmbildung: Filmbildung – Kompetenzorientiertes Konzept (2015),
+ https://lkm.lernnetz.de/index.php/filmbildung.html (2.1.2019).
+ Bergala, Alain: Kino als Kunst. Filmvermittlung an der Schule und anderswo.
+ Marburg 2006.
+ Blell, Gabriele/Kepser, Matthis/Grünewald, Andreas/Surkamp, Carola: »Film in
+ den Fächern Deutsch, Englisch, Französisch, Spanisch. Ein Modell zur sprach-
+ und kulturübergreifenden Filmbildung«. In: Dies. (Hg.): Film in den Fächern
+ sprachlicher Bildung. Baltmannsweiler 2016, S. 11–61.
+ Bosse, Ingo: »Filmbildung als Aufgabe einer sich entwickelnden inklusiven (Lite-
+
+ 32
+## S29
+2.2
+ Filmvorführungen in der Schulklasse
+
+ ratur-)Didaktik – eine Standortbestimmung«. In: Daniela A. Frickel/Andre
+ Kagelmann (Hg.): Der inklusive Blick. Frankfurt a. M. 2016, S. 193–212.
+Chu, Godwin C./Schramm, Wilbur: Learning from television. What the research
+ says. Washington, D. C. 1967
+Film+Schule NRW: Was darf ich in der Filmbildung? Antworten auf häuﬁg
+ gestellte rechtliche Fragen zur Arbeit mit Filmen und anderen Medien in der
+ Schule. Bearbeitungsstand: 12.4.2018. Bearbeiter des Textes: Philipp Kiersch,
+ Institut für Medienrecht, Universität zu Köln, http://www.filmundschule.nrw.
+ de/filer/canonical/1524218610/123433/ (22.12.2018).
+Fuchs, Mechtild/Klant, Michael/Pfeiffer, Joachim/Staiger, Michael/Spielmann,
+ Raphael: »Freiburger Filmcurriculum. Ein Modell des Forschungsprojekts
+ ›Integrative Filmdidaktik‹«. In: Der Deutschunterricht 60/3 (2008), S. 84–90.
+FWU – Institut für Film und Bild in Wissenschaft und Unterricht: Urheberrecht-
+ licher Öffentlichkeitsbegriff und Schule (2012), https://www.fwu.de/wp-
+ content/uploads/2012/03/Oeffentlichkeit_und_Schule.pdf (19.12.2018).
+Grimm, Petra/Rhein, Stefanie/Clausen-Muradian, Elisabeth/Koch, Elisabeth/Eise-
+ mann, Christoph: Gewalt im Web 2.0. Der Umgang Jugendlicher mit gewalt-
+ haltigen Inhalten und Cyber Mobbing sowie die rechtliche Einordnung der Pro-
+ blematik. Berlin 2008, https://www.nlm.de/fileadmin/dateien/pdf/Band_23.
+ pdf (2.1.2019).
+Hahn, Natalia/Schöler, Marianne: »Mit Scaffolding zur Fachsprache ›Film‹ im
+ DaF-Unterricht«. In: Info DaF 40/6 (2013), S. 584–621.
+Henzler, Bettina: Filmästhetik und Vermittlung: Zum Ansatz von Alain Bergala:
+ Kontexte, Theorie und Praxis. Marburg 2013.
+Kammerer, Ingo/Kepser, Matthis (Hg.): Dokumentarﬁlm im Deutschunterricht.
+ Baltmannsweiler 2014.
+Kepser, Matthis/Abraham, Ulf: Literaturdidaktik Deutsch. Eine Einführung. Berlin
+ 42016.
+
+Kepser, Matthis: »Film im Kontext schulischer Bildung. Herausforderungen,
+ Potenziale und Perspektiven«. Vortrag im Filmmuseum Potsdam (2015),
+ https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/themen/
+ Medienbildung/Unterricht/filmbildung/Tagungsdoku_Klappe/Klappe_1/
+ Vortragskript_Prof._Matthis_Kepser.pdf (27.12.2018).
+Kepser, Matthis: »Zum Stand der schulischen Filmbildung in Theorie und Praxis«.
+ In: Ders. (Hg.): Fächer der schulischen Filmbildung. Deutsch, Englisch,
+ Geschichte u. a. München 2010, S. 7–35.
+Kepser, Matthis: »Spannender Vorspann: Reﬂexion des Filmvorspanns im
+ Deutschunterricht mit Hilfe des Computers«. In: Volker Frederking/Matthis
+ Kepser/Matthias Rath: Log in! Kreativer Deutschunterricht und Neue Medien.
+ München 2008, S. 101–139.
+KMK: Strategie Bildung in der digitalen Welt (2016), https://www.kmk.org/
+ themen/bildung-in-der-digitalen-welt/strategie-bildung-in-der-digitalen-welt.
+ html (2.1.2019).
+KMK: Bildungsstandards im Fach Deutsch für die Allgemeine Hochschulreife
+ (Beschluss der Kultusministerkonferenz vom 18.10.2012) (2012a), https://
+ www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2012/2012_10_18-
+ Bildungsstandards-Deutsch-Abi.pdf (2.1.2019).
+KMK: Medienbildung in der Schule (Beschluss der Kultusministerkonferenz vom
+ 8.3.2012) (2012b), https://www.kmk.org/fileadmin/Dateien/veroeffent
+ lichungen_beschluesse/2012/2012_03_08_Medienbildung.pdf (2.1.2019).
+KMK: Bildungsstandards im Fach Deutsch für den Primarbereich (Beschluss der
+ Kultusministerkonferenz vom 15.10.2004) (2004), https://www.kmk.org/
+ fileadmin/veroeffentlichungen_beschluesse/2004/2004_10_15-Bildungs
+ standards-Deutsch-Primar.pdf (2.1.2019).
+Lihme, Benny: Socialpædagogikken for børn og unge: et debatoplæg med særligt
+ henblik pa døgninstitutionen. Holte 1988.
+
+ 33
+## S30
+2
+ Film in der Schule
+
+ Merlin, Dieter: »Rezension zu: Henzler, Bettina (2013): Filmästhetik und Vermitt-
+ lung. Zum Ansatz von Alain Bergala: Kontexte, Theorie und Praxis«. In: MEDI-
+ ENwissenschaft. Rezensionen, Reviews. 4 (2014), S. 414–416, http://archiv.ub.
+ uni-marburg.de/ep/0002/article/view/3308/3183 (2.1.2019).
+ Netﬂix International: Genehmigung zur Vorführung zu Bildungszwecken (2018),
+ https://help.netflix.com/de/node/57695 (2.1.2019).
+ Riegert, Judith: »Serielle Erzählungen im inklusiven Deutschunterricht«. In: Petra
+ Anders/Michael Staiger (Hg.): Serialität in Literatur und Medien. Bd. 1. Balt-
+ mannsweiler 2016, S. 28–41.
+ Riegert, Judith: »Zur Frage der Anschaulichkeit im inklusiven Literaturunter-
+ richt«. In: Sonderpädagogische Förderung heute 4 (2015), S. 370–381.
+ Senatsverwaltung für Bildung, Jugend und Wissenschaft (Hg.): Orientierungs-
+ und Handlungsrahmen Filmbildung (2016), https://www.berlin.de/sen/
+ bildung/unterricht/faecher-rahmenlehrplaene/faecheruebergreifende-themen/
+ filmbildung/ (2.1.2019).
+ Thäle, Angelika/Riegert, Judith: »Literarisches Lernen im inklusiven Deutsch-
+ unterricht. Zur Bedeutung von Textzugängen«. In: Johannes Hennies/Michael
+ Ritter (Hg.): Deutschunterricht in der Inklusion. Stuttgart 2014, S. 195–208.
+ Zentralstelle für das Auslandsschulwesen (Hg.): Rahmenplan Deutsch als Fremd-
+ sprache für das Auslandsschulwesen. Autorenteam: Bausch, Karl-Richard u. a.
+ Köln 2009 (Bundesverwaltungsamt), https://www.auslandsschulwesen.de/
+ Webs/ZfA/DE/Deutsch-lernen/DaF-Rahmenplan/daf-rahmenplan_node.html
+ (2.1.2019).
+
+ Petra Anders
+
+34
+## S31
+3
+
+3 Filmdidaktische Ansatzpunkte
+3.1 Zieldimensionen von Filmunterricht
+3.2 Filmdidaktische Konzeptionen
+3.3 Verfahren im Umgang mit Filmen
+3.4 Planung von Filmunterricht
+
+3.1 | Zieldimensionen von Filmunterricht
+Der Film und andere audiovisuelle Medien haben inzwischen Buch und
+Schrift als narrative und kulturelle Leitmedien abgelöst (vgl. Maiwald
+2013, S. 222; s. Kap. 1). Deshalb sollte es eigentlich gar nicht mehr not-
+wendig sein, den Film abermals als Unterrichtsgegenstand für den
+Deutschunterricht zu legitimieren. Denn inzwischen gibt es neben grund-
+legenden Positionsbestimmungen zur Filmdidaktik mehrere ausgearbei-
+tete Ansätze und Konzeptionen (s. Kap. 3.2), Vorschläge für Filmcurricula
+und Filmbildungsstandards (s. Kap. 2.1.3), Handreichungen und Unter-
+richtsmaterialien für Lehrkräfte sowie zahlreiche Schulbuchkapitel und
+sogar ganze Schulbücher für den Filmunterricht (vgl. Staiger 2016, S. 236
+und die Fachbibliographie Kepser 2016). Nicht zuletzt sehen mittlerweile
+die Lehr- und Bildungspläne fast aller Bundesländer für das Fach
+Deutsch eine mehr oder weniger verbindliche Auseinandersetzung mit
+dem Medium Film vor (Kepser/Abraham 2016, S. 209).
+ Zwischen Anspruch und Wirklichkeit: Trotz dieses »Quantensprungs« Schulpraxis
+(ebd., S. 210) der Filmdidaktik in den letzten 15 Jahren scheint das Me- und Film
+dium Film in der Schulpraxis noch immer nicht richtig angekommen zu
+sein. Das lassen zumindest die wenigen vorliegenden empirischen Be-
+funde vermuten: Laut Volker Frederking (2016, S. 376) beispielsweise be-
+stätigen weniger als neun Prozent der in einer Studie befragten Schüle-
+rinnen und Schüler (9./10. Klasse), dass sie sich im Deutschunterricht
+ﬁktionale Filme oder Ausschnitte daraus ansehen, fast 40 Prozent geben
+an, dies geschehe überhaupt nicht. Bei nicht-ﬁktionalen Genres sind es
+sogar fast 70 Prozent. Auf das Desinteresse der Schülerinnen und Schülern
+kann man dies nicht zurückführen: In einer 2006 durchgeführten Studie
+zum Filmwissen von Abiturienten und Abiturientinnen belegt Kepser
+(2008, S. 46), dass diese überaus interessiert daran wären, Spielﬁlme in-
+haltlich, formal und historisch zu untersuchen. Entsprechende empirische
+Erhebungen zum Filmeinsatz im Grundschulbereich stehen noch aus.
+ Filmdidaktische Qualifikation: Ein Grund dafür, dass im Fach Deutsch
+immer noch zu selten Filmunterricht stattﬁndet, liegt sicherlich darin,
+dass zahlreiche Lehrkräfte wenige oder gar keine Erfahrungen im Um-
+gang mit Film im Unterricht mitbringen. Das ist nicht zuletzt dem Aufbau
+der Lehramtsstudiengänge geschuldet: Dort ist eine ﬁlmdidaktische
+Qualiﬁzierung für angehende Deutschlehrerinnen und Deutschlehrer bis
+heute nicht verpﬂichtend. Ob Filme und andere audiovisuelle Texte im
+Germanistikstudium eine Rolle spielen, hängt letztlich von der »medialen
+
+J. B. Metzler © Springer-Verlag GmbH Deutschland, ein Teil von Springer Nature, 2019
+P. Anders / M. Staiger u. a., Einführung in die Filmdidaktik, 35
+https://doi.org/10.1007/978-3-476-04765-6_3
+## S32
+3
+ Filmdidaktische Ansatzpunkte
+
+ Breite des Fachverständnisses« (Stuck 2006, S. 114) der Dozierenden ab,
+ die jedoch mehrheitlich Filme nicht als Teil des literarischen Kanons be-
+ trachten (vgl. ebd., S. 115). Dabei ist es in der Deutschdidaktik inzwi-
+ schen Konsens, davon auszugehen, dass Literatur in verschiedenen me-
+ dialen Formen existiert – eben nicht nur schriftlich in einem Buch, son-
+ dern z. B. auch als Bild-Ton-Kombination in einem Film.
+ Film im Alltag und in der Schule: Als weiteres Argument gegen den
+ Filmeinsatz im Unterricht wird von Lehrkräften immer wieder vor-
+ gebracht, dass Kinder aus ihrer Freizeit bereits vielfältige Filmerfahrun-
+ gen mitbringen und die Schule eher Differenzerfahrungen (z. B. anhand
+ von Bilderbüchern oder Kinder- bzw. Jugendromanen) eröffnen sollte.
+ Natürlich kann und soll das Medium Film den Umgang mit schriftlicher
+ Literatur im Unterricht nicht ersetzen. Doch gerade weil audiovisuelle
+ Texte im alltäglichen Medienhandeln von Kindern und Jugendlichen –
+ und den hiermit verbundenen Prozessen der Individuation, Sozialisation
+ und Enkulturation (vgl. Kepser/Abraham 2016, S. 19 ff.) – einen so hohen
+ Stellenwert besitzen, ist ein reﬂektierter Umgang mit ihnen umso bedeu-
+ tender.
+ Darüber hinaus besitzt der Film im Medienverbund mittlerweile oft-
+ mals nicht mehr einen Sekundärstatus (z. B. als Literaturverﬁlmung),
+ sondern bildet vielmehr dessen Ausgangspunkt (zu einem Film entsteht
+ z. B. ein Comic, ein Hörbuch und ein Roman). Deshalb kann das weite
+ Spektrum von literarästhetischen Erfahrungsmöglichkeiten von Medien-
+ verbünden (vgl. Kruse 2014, S. 4) im Deutschunterricht für das literari-
+ sche und mediale Lernen nur dann fruchtbar gemacht werden, wenn dort
+ auch eine Reﬂexion ﬁlmischer Ästhetik stattﬁndet.
+ Medienkom- Kindeswohl: Für den Grundschulbereich gehen die Überlegungen teil-
+petenz-Förderung weise in die Richtung, Kinder vor unliebsamen Bildern aus Filmen be-
+ von Anfang an schützen zu wollen. Aufgrund welcher Vorerfahrung und mit welcher
+ Wirkung Kinder Filme verarbeiten, ist in der Tat individuell sehr unter-
+ schiedlich (s. Kap. 1.2.2). Deshalb sollten diese Befürchtungen von Lehr-
+ kräften – und Eltern – unbedingt ernstgenommen werden, sollten aber
+ nicht dazu führen, sich grundsätzlich gegen Film als Unterrichtsgegen-
+ stand zu entscheiden. Denn: Die Förderung der Medienkompetenz von
+ Anfang an muss ein gemeinsames Ziel in der Lehrkräftebildung und in
+ der Schulpraxis sein (vgl. KMK 2012, S. 6 f.). Entscheidend für den Nut-
+ zen und Erfolg von Filmunterricht ist eine pädagogisch und didaktisch
+ begründete Filmauswahl, die sich nicht einfach am unscharfen Kriterium
+ der ›Altersgerechtheit‹ orientieren kann, sondern unbedingt die indivi-
+ duellen medialen Vorerfahrungen und Kompetenzen der Kinder in der
+ konkreten Klasse berücksichtigen muss (s. Kap. 1.2.3).
+ Filmlesefähigkeit: Versteht man audiovisuelle Texte als eine mediale
+ Form von Literatur, dann erwächst daraus für den Deutschunterricht zum
+ einen die Aufgabe, Kindern und Jugendlichen »Filmlesefähigkeit« zu ver-
+ mitteln (s. Kap. 1.2.2). Dieser Begriff stellt – so Maiwald (2013, S. 231) –
+ einen Notbehelf dar, weil Filme freilich nur im übertragenen Sinne »gele-
+ sen« werden. Hier wird er im Sinne von Rezeptionsfähigkeit verstanden,
+ also der Fähigkeit, einen Text als Leser/in, Hörer/in und/oder Betrachter/
+ in wahrzunehmen und zu erschließen.
+
+ 36
+## S33
+3.1
+ Zieldimensionen von Filmunterricht
+
+ Maiwald (ebd.) differenziert Filmlesefähigkeit im Hinblick auf fol-
+gende Aspekte:
+ ■ Dekodierung des ﬁlmischen Textes: medienspeziﬁsche Darstellungs- Filme lesen lernen
+ codes (z. B. Musik und Geräusche, Lichtregie, Schnitt und Montage)
+ und ihr Zusammenspiel als bedeutungsgenerierend wahrnehmen,
+ ebenso medienübergreifende narrative Kategorien (z. B. Figuren,
+ Haupt- und Nebenhandlung, Symbole)
+ ■ Auseinandersetzung mit ﬁktionalen Wirklichkeitsmodellen: Reali-
+
+ tätsbezug, Problemhaltigkeit, Sinnpotenzial eines Films erschließen
+ ■ Realisierung intertextueller und transmedialer Zusammenhänge:
+
+ implizite und explizite Bezüge und Verweise auf andere Texte und
+ Medien erkennen
+ ■ Kontextualisieren eines audiovisuellen Textes: Entstehungszeit, Pro-
+
+ grammumgebung, Genrezugehörigkeit, Einordnung in ﬁlmgeschicht-
+ liche Epochen oder in das Gesamtwerk einer Regisseurin oder eines
+ Regisseurs wahrnehmen
+
+Maiwald betont, dass Filmlesefähigkeit »keine bloße Zergliederung ﬁlm-
+sprachlicher Elemente und Strukturen« (ebd., S. 233) meint, sondern im-
+mer emotionale Aspekte des Filmerlebens miteinschließt. Spielen Emo-
+tionen und Wahrnehmungen keine Rolle, dann läuft die Filmanalyse
+längerfristig Gefahr, im Deutschunterricht das gleiche Schicksal zu erlei-
+den wie die dort oftmals unbeliebte Gedichtanalyse.
+ Kulturelle Handlungsfähigkeit: Zum anderen sollte der Umgang mit
+Filmen Schülerinnen und Schüler dazu befähigen, am kulturellen Hand-
+lungsfeld Film teilhaben zu können (s. Kap. 1).
+ Dazu gehört (vgl. Maiwald 2013, S. 233, erweitert in Bezug auf Groe-
+ben 2002):
+ ■ Medienwissen über Fernsehen, Kino und Internet als kulturelle und Teilhabe am Hand-
+ kommerzielle Institutionen lungsfeld Film
+ ■ an eigenen Bedürfnissen und Interessen ausgerichtete, gezielte Me-
+
+ diennutzung in unterschiedlichen Rezeptionssituationen (z. B. zu
+ Hause, im Kino, unterwegs im Bus)
+ ■ medienbezogene Genussfähigkeit und emotionales Erleben (z. B.
+ Angstlust, Spannung, Mitleid)
+ ■ medienbezogene Kritikfähigkeit, u. a. durch Nutzung relevanter In-
+
+ formationsquellen und Diskurse (z. B. Filmlexika im Internet, Film-
+ rezensionen)
+ ■ Partizipation durch aktive Nutzung von Medien als Rezipient und
+
+ Produzent (z. B. von Kommentaren in sozialen Medien oder Produk-
+ tion eines YouTube-Clips)
+ ■ Anschlusskommunikation als kommunikative Verarbeitung von Film-
+
+ erleben in der Peer-Group, in der Familie oder in der Klasse
+
+Filmunterricht leistet somit nicht nur einen wichtigen Beitrag zum Er-
+werb und zur Förderung von Medienkompetenzen allgemein (vgl. Groe-
+ben 2002), sondern ist auch ein elementarer Teil der kulturellen Bildung
+(vgl. KMK 2012, S. 5).
+
+ 37
+## S34
+3
+ Filmdidaktische Ansatzpunkte
+
+ Filmintegration in den Unterricht: In Bezug auf das Fach Deutsch
+ denkt man in Bezug auf das Medium Film zuallererst an den Kompetenz-
+ bereich »Lesen – mit Texten und Medien umgehen«. Ulf Abraham hat in
+ seinem Buch Filme im Deutschunterricht (2016) überzeugend dargelegt,
+ dass Filme nicht ausschließlich für diesen Lernbereich relevant sind, son-
+ dern dass alle Kompetenzbereiche des Deutschunterrichts von ihnen
+ proﬁtieren können. Wie das konkret aussehen kann, veranschaulichen
+ die folgenden Beispiele (vgl. Abraham 2016, S. 71 f.; Staiger 2016, S. 248;
+ für weitere Beispiele s. Kap. 3.3):
+Film in den Kom- ■ Im Bereich Sprechen und Zuhören kann die Handlung von Filmen
+
+petenzbereichen und Fernsehsendungen nacherzählt werden; in einem Filmgespräch
+ besteht Gelegenheit zum Austausch unterschiedlicher Beobachtungen
+ und Eindrücke (Anschlusskommunikation). Screenshots und Filmaus-
+ schnitte werden zur Grundlage einer gemeinsamen Analyse oder sie
+ werden mit einer neuen Synchronisation, einer Erzählstimme im
+ Voice-Over, einer Audiodeskription für blinde Menschen oder einem
+ Audiokommentar versehen.
+ ■ Im Bereich Schreiben eröffnet sich ein großes Spektrum an möglichen
+
+ Aufgaben: das Verfassen von ›Texten für Filme‹ (Exposé, Treatment,
+ Drehbuch, Storyboard), von ›Texten zu Filmen‹ (Figurenbiographie
+ oder -charakteristik) oder von ›Texten über Filme‹ (Filmrezension, TV-
+ Programmankündigung, DVD-Werbetext), darüber hinaus das Schrei-
+ ben von Essays oder Erörterungen über kontroverse Themen eines
+ Films oder einer Fernsehsendung.
+ ■ Im Bereich Sprache und Sprachgebrauch untersuchen können Fra-
+
+ gen der Synchronisation und Untertitelung eines Films thematisiert
+ werden. Filmdialoge, Diskussionen in Fernseh-Talkshows oder Gesprä-
+ che in Reality-TV-Formaten sind sehr gut geeignet für gesprächsana-
+ lytische Untersuchungen, so wie es sich insgesamt anbietet, den
+ Sprachgebrauch in verschiedenen Fernsehformaten zu vergleichen.
+ ■ Zum Bereich Lesen – mit Texten und Medien umgehen zählt neben
+
+ der Lektüre und Analyse von schriftlichen Texten für, zu und über
+ Filme (s. o.) der rezeptions- und produktionsorientierte Umgang mit
+ audiovisuellen Texten: Erzählweisen, Figurenkonstellationen oder
+ Zeitebenen analysieren, Verﬁlmung mit Vorlage oder Original mit Re-
+ make vergleichen, Rollenspiele inszenieren, einen eigenen Film dre-
+ hen.
+
+ Die Beispiele zeigen, dass es sich bei Filmen und anderen audiovisuellen
+ Texten nicht um zusätzliche Unterrichtsgegenstände neben Sprache und
+ Literatur handelt, die dem Deutschunterricht nun auch noch ›aufgebür-
+ det‹ werden sollen. Vielmehr kann der Umgang mit audiovisuellen Texten
+ zur Förderung und zum Erwerb zahlreicher sprachlicher und literarischer
+ Kompetenzen beitragen, die in den Bildungsstandards für das Fach
+ Deutsch festgelegt sind. Ob und in welchem Umfang dies geschieht, ent-
+ scheidet die Lehrkraft, da im Rahmen eines kompetenzorientierten Unter-
+ richts die Unterrichtsinhalte in der Regel nicht mehr zwingend vorgege-
+ ben sind.
+
+ 38

@@ -1,0 +1,1434 @@
+# Kunter & Trautwein (2026) – Psychologie des Unterrichts, Kapitel 4 (S. 88-121).pdf
+Pfad: BW-A Sb1/Abgaben/Abgabe 4
+Id: 1ZGtBBB06K0ZhbUSgZeooGu2GLYHIJS7s
+## S1
+Lehr-Lernprozesse im Unterricht 4
+
+ 4.1 Ein Blick auf die Tiefenmerkmale
+
+ Dieses Kapitel beschäftigt sich mit den Tiefenmerkmalen des
+ Unterrichts, d.h. mit den eigentlichen Lehr-Lernprozessen, die
+ im Unterricht stattfinden. Es geht um den Austausch (die Inter-
+ aktionen) zwischen Lernenden und Lehrenden und um die Be-
+ schäftigung der Lernenden mit dem Lerninhalt. Wie wir in Kapi-
+ tel 3 dargestellt haben, werden diese Lehr-Lernprozesse auch
+ Tiefenmerkmale genannt, weil sie den Kern des Unterrichtsge-
+ schehens beschreiben. Es sind diese Tiefenmerkmale, die die
+ Qualität von Unterricht ausmachen. Lehrkräfte können die Ler-
+ nenden mehr oder weniger gut anleiten, fördern oder unterstüt-
+ zen, die Lernenden können sich entweder oberflächlich oder
+ tiefgründig mit einer Aufgabe beschäftigen – und es sind diese
+ Prozessmerkmale, die entscheiden, ob Unterricht seine Ziele er-
+ reicht. Es ist empirisch vielfach belegt (Hattie, 2023), dass die
+ Tiefenmerkmale des Unterrichts das Lernen und die Entwicklung
+ von Schüler:innen deutlich stärker beeinflussen als die organisa-
+ torischen Gestaltungsmerkmale, die wir im folgenden Kapitel 5
+ behandeln werden.
+ Tiefenmerkmale Was aber sind die Tiefenmerkmale, die den Lernerfolg und die
+ Entwicklung der Schülerinnen und Schüler am besten unterstüt-
+ zen? Die empirische Forschungsliteratur hat zahlreiche Interak-
+ tionsmerkmale identifiziert, die in Zusammenhang mit Lerner-
+ folgen stehen (Hattie, 2023; Seidel & Shavelson, 2007) und viele
+ praktisch orientierte Bücher zeigen auf, wie qualitätvoller Unter-
+ richt gelingen kann (z. B. Helmke, 2022; Meyer, 2024). In diesem
+ Buch können und wollen wir keine vollständige Anleitung zur
+ Unterrichtsplanung und -gestaltung geben. Stattdessen ist es
+ uns ein Anliegen, Ihnen Grundprinzipien des qualitätvollen Un-
+ terrichts näher zu bringen. Dabei nutzen wir ein Ordnungssys-
+ tem, das gut geeignet ist, um einen theoretisch fundierten Blick
+ auf Unterrichtsabläufe zu werfen, ohne dabei allzu sehr ins Detail
+ zu gehen (siehe Tabelle 1). Der von uns gewählte theoretische
+ Ansatz geht auf Arbeiten des Unterrichtsforschers Eckhard Klie-
+ me zurück und unterscheidet drei grundlegende Dimensionen
+ der Unterrichtsqualität, nämlich (1) das Klassenmanagement,
+ (2) die kognitive Aktivierung und (3) die konstruktive Unterstüt-
+ zung (Klieme, 2006; Klieme & Rakoczy, 2008; Praetorius et al.,
+ 2018). Eine sehr ähnliche Systematisierung, die besonders im
+
+88
+## S2
+4.1 Ein Blick auf die Tiefenmerkmale
+
+englischsprachigen Raum verbreitet ist und ebenfalls drei inhalt-
+lich vergleichbare Interaktions-Dimensionen unterscheidet, wur-
+de von den Psycholog:innen Bridget Hamre und Robert Pianta
+vorgelegt (siehe z. B. Hamre et al., 2013). In vielen empirischen
+Studien hat sich herausgestellt, dass Lehrkräfte sich deutlich da-
+rin unterscheiden, wie gut sie diese Dimensionen umsetzen, und
+dass alle drei Dimensionen wichtig sind, um Lernende in ihrer
+kognitiven und motivationalen Entwicklung zu unterstützen
+(Klieme, 2006; Kunter et al., 2013; Kunter & Voss, 2011; Lipows-
+ky et al., 2009; Praetorius et al., 2018). In den nächsten Abschnit-
+ten werden die drei Dimensionen weiter erläutert, Klassenmana-
+gement in Abschnitt 4.2, Kognitive Aktivierung in Abschnitt 4.3
+und Konstruktive Unterstützung in Abschnitt 4.4.
+
+ Dimension Erklärung Beispiele
+ Klassenmanagement Wie gut gelingt es, den Unterricht • Frühe Einführung von Regeln und
+ so zu steuern, dass möglichst Routinen
+ wenige Störungen auftreten, alle • Den Unterrichtsfluss im Blick
+ Lernenden beim Lernen beteiligt haben
+ sind und Unterrichtszeit somit • Konstruktive Konfliktbearbeitung
+ effektiv genutzt werden kann?
+ (weiteres siehe Abschnitt 4.2)
+ Potenzial zur Zu welchem Grad werden die • Aufgaben, die an das Vorwissen
+ kognitiven Aktivierung Lernenden angeregt, sich aktiv mit anknüpfen
+ dem Lernstoff auseinanderzuset- • Aufgaben, die Problemlösungen
+ zen und dabei über zentrale erfordern
+ Konzepte und Inhalte nachzuden- • Die Denkprozesse erklären lassen
+ ken? • Übungsaufgaben, bei denen man
+ nachdenken muss
+
+ (weiteres siehe Abschnitt 4.3)
+ Konstruktive Auf welche Weise hilft die Lehrkraft • Konstruktives Feedback
+ Unterstützung den Lernenden, wenn Verständnis- • Konstruktiver Umgang mit
+ probleme auftreten, und wie sehr Fehlern
+ ist die Interaktion zwischen • Autonomieunterstützung
+ Lehrkräften und Lernenden durch • Humor angemessen einsetzen
+ Wertschätzung und Respekt
+ geprägt? (weiteres siehe Abschnitt 4.4)
+Tabelle 1 | Dimensionen von Tiefenmerkmalen der Unterrichtsqualität
+
+ 89
+## S3
+Lehr-Lernprozesse im Unterricht 4
+
+ 4.2 Klassenmanagement
+
+ Stellen Sie sich vor, Sie haben in einer Fortbildung eine schöne
+ neue Methode der Gruppenarbeit kennengelernt und wollen sie
+ in Ihrer nächsten Stunde in der 7b ausprobieren. Sie haben alle
+ Materialien bereit und wollen gerade mit der Einführung begin-
+ nen – doch: ein Teil der Klasse hört Ihnen nicht zu, zwei Schüle-
+ rinnen kramen in ihren Taschen, im hinteren Teil werden noch
+ Sammelkarten ausgetauscht, und ständig geht die Tür auf, weil
+ jemand zu spät kommt. Was ist das Problem? Was hier nicht
+ funktioniert, ist das Klassenmanagement.
+ Klassenmanagement (auch Klassenführung oder Classroom
+ Management genannt) beschreibt Handlungen und Strategien, die
+ Ordnungsstrukturen im Klassenzimmer herstellen und aufrechter-
+ halten, um die Lernzeit zu maximieren (Helmke, 2012; Thiel &
+ Ophardt, 2022). Effektives Klassenmanagement ist ein ganz ent-
+ scheidender Aspekt von Unterrichtsqualität. Durch viele Studien ist
+ belegt, dass die time on task, also die Zeit, die den Lernenden
+ wirklich für die Beschäftigung mit den Lernstoffen zur Verfügung
+ steht, einer der wichtigsten Faktoren ist, die die Lernerfolge von
+ Schülerinnen und Schülern beeinflussen (Hattie, 2023). Doch wer
+ einmal vor einer Klasse gestanden hat, weiß, wie viel Zeit im Un-
+ terricht oft für Dinge verwendet wird, die nichts mit dem Lernstoff
+ zu tun haben. Dies ist kein Wunder, denn in einer Schulklasse
+ treffen verschiedene Personen mit oft unterschiedlichen Zielen
+ aufeinander (vgl. Abbildung 6 in Kapitel 3) – und nicht immer
+ steht das konzentrierte Lernen ganz oben auf der Agenda der
+ Schüler:innen. Es ist eine der wichtigsten Aufgaben von Lehrkräf-
+ ten, die Gruppe der Lernenden so zu steuern, dass Lernen für alle
+ möglich wird. Stellen wir uns Unterricht aus der Perspektive der
+ Informationsverarbeitung vor, so ist klar: Im Grunde geht es darum,
+ das Arbeitsgedächtnis der Schüler:innen zu entlasten und den An-
+ teil aufgabenirrelevanter Reize (also beispielsweise Lärm, ablen-
+ kende Informationen) so gut wie möglich zu minimieren, um kon-
+ zentriertes Lernen möglich zu machen. Damit möglichst alle Kinder
+ in der Klasse dem Unterricht aktiv folgen und die zur Verfügung
+ stehende Zeit im Unterricht optimal genutzt wird, ist es notwendig,
+ Unterricht gut zu strukturieren, Regelsysteme zu etablieren und das
+ Verhalten der Lernenden auf die Lernziele auszurichten – und dies
+ geschieht durch Strategien des Klassenmanagements.
+
+90
+## S4
+4.2 Klassenmanagement
+
+ Dass gutes Klassenmanagement ganz zentral für das Lernen
+von Schüler:innen ist, ist durch eine Vielzahl an Einzelstudien
+und Metaanalysen aufgezeigt worden (Gaastra et al., 2016; Hat-
+tie, 2023; Korpershoek et al., in press). Doch was bedeutet Klas-
+senmanagement eigentlich? Die psychologische Forschung hat
+im Laufe der Zeit viele Erkenntnisse gewonnen, worauf Lehrkräf-
+te eigentlich achten müssen, um die Lernzeit ihrer Schüler:innen
+so effektiv wie möglich nutzen zu können. Die behavioristische
+Forschung mit ihren Studien zum Lernen durch Konsequenzen
+hat schon früh wichtige Hinweise dazu geliefert, wie man das
+Verhalten einzelner Schüler:innen durch „Belohnung“ oder „Be-
+strafung“ steuern kann (Kim et al., 2022). Erfolgreiches Klassen-
+management erfordert jedoch mehr als den konsequenten Um-
+gang mit einzelnen Schüler:innen. Wichtig ist es, die Interaktionen
+der Gesamtklasse in den Blick zu nehmen. Schon in den 1970er
+Jahren wies der Psychologe Jacob S. Kounin darauf hin, dass ein
+reines Reagieren auf individuelles Schülerverhalten nicht aus-
+reicht, um Klassen angemessen zu führen (Kounin, 1976). Statt-
+dessen zeigte er in umfangreichen Studien, wie wichtig es ist,
+dass Lehrkräfte konstruktiv agieren (Syring & Gold, 2025) und
+bereits vorwegnehmen, in welchen Situationen möglicherweise
+Ablenkungen und Störungen entstehen. Die Psychologin Carol
+M. Evertson wies in den 1980er Jahren darauf hin, dass gutes
+Klassenmanagement ein hohes Maß an vorausplanendem Han-
+deln (Syring & Gold, 2025) seitens der Lehrkraft erfordert. Sie
+machte klar, wie wichtig es ist, klare Regeln und Routinen mit der
+Klasse zu erarbeiten. Durch viele Studien und Trainingsprogram-
+me zeigte sie, dass es notwendig ist, nicht nur ad hoc zu reagie-
+ren, sondern sowohl in der Schuljahresplanung als auch der je-
+weils konkreten Stundenplanung stets zu reflektieren, welche
+Regeln wann wie eingeführt werden und wie mit Regelverstößen
+umzugehen ist.
+ Interessanterweise stammte bis in die 2010er Jahre der Groß-
+teil der Forschung zum Klassenmanagement aus dem anglo-
+amerikanischen Raum, während es in den deutschsprachigen
+Ländern weder in der Forschung noch im Lehramtsstudium eine
+Rolle spielte, was dazu führte, dass gerade das Klassenmanage-
+ment von Lehrkräften zu Beginn ihrer beruflichen Karriere als
+besonders schwierige Aufgabe genannt wurde (Haag & Streber,
+2020; Leier-Hansen, 2024; Ophardt & Thiel, 2013). In den letzten
+
+ 91
+## S5
+Lehr-Lernprozesse im Unterricht 4
+
+ 15 Jahren hat dieses wichtige Thema aber vermehrt Aufmerksam-
+ keit in deutschsprachigen Publikationen gefunden und ist zuneh-
+ mend in der Lehrkräftebildung verankert (Eichhorn, 2024; Kiel et
+ al., 2013; Ophardt & Thiel, 2013; Ophardt & Thiel, 2022; Toman,
+ 2017). Wir können an dieser Stelle nicht ausführlich auf prakti-
+ sche Umsetzungen eingehen, wollen aber die Lektüre dieser hilf-
+ reichen Anleitungen ausdrücklich empfehlen. Ein Beispiel dafür,
+ wie Strategien der Klassenführung erfolgreich im Rahmen von
+ Lehrerfortbildungen vermittelt werden können, ist im Exkurs auf
+ Seite 98 dargestellt. Ein sehr spannender Ansatz, der sicher in
+ Zukunft noch an Bedeutung gewinnen wird, ist die Einübung von
+ Klassenmanagement-Fähigkeiten über Virtual Reality-Simulatio-
+ nen (z.B. Huang et al., 2025)
+
+ 4.2.1 Wie kann effektives Klassenmanagement im
+ Unterricht umgesetzt werden?
+ Wie wir gesehen haben, umfasst Klassenmanagement viele un-
+ terschiedliche Facetten. Die beiden Bildungsforscherinnen Feli-
+ citas Thiel und Diemut Ophardt haben auf Basis ihrer umfang-
+ reichen Forschung zum Thema eine Systematik vorgelegt, die
+ hilfreich ist, um aufzuzeigen, auf welche Bereiche eine Lehrkraft
+ achten sollte (Ophardt & Thiel, 2022; s.a. Ophardt & Thiel, 2013;
+ Thiel, 2016; Thiel & Ophardt, 2022). Wie in Abbildung 9 zu sehen
+ ist, gibt es drei zentrale Ansatzpunkte für effektives Klassenma-
+ nagement, nämlich die Etablierung einer Interaktionsordnung,
+ die Steuerung der Unterrichtsinteraktion und die Bearbeitung
+ von Konflikten. Wir werden im Folgenden kurz erläutern, was das
+ praktisch bedeutet. Dies möchten wir anhand eines Bildes tun:
+ Stellen Sie sich doch einmal eine Bergtour mit vielen unterschied-
+ lichen Personen vor, die sich nicht gut in der Gegend auskennen
+ und unterschiedlich viel Wandererfahrung haben – und Sie leiten
+ diese Tour! Eine Unterrichtsstunde kann man gut mit einer sol-
+ chen Tour vergleichen: In einer Unterrichtsstunde treffen 20–
+ 30 Individuen zusammen, jedes mit seinen eigenen Zielen und
+ Gedanken. Ihre Aufgabe als Lehrkraft während des Unterrichts
+ ist es, diese unterschiedlichen Menschen auf einen Weg zu den
+ von Ihnen festgelegten Lernzielen mitzunehmen und dafür zu
+ sorgen, dass möglichst wenige Lernende den Weg verlassen
+
+92
+## S6
+4.2 Klassenmanagement
+
+oder – noch schlimmer – andere davon abhalten, den Weg zu
+gehen. Wie kann das gelingen?
+
+Abbildung 9 | Elemente des Klassenmanagements nach Thiel & Ophardt, (2022,
+S. 26), mit eigenen Anpassungen
+
+Vorausplanend handeln: Etablierung einer Interaktionsordnung
+Jede Person mit Wandererfahrung wird Ihnen bestätigen: Die Vor-
+bereitung ist das A und O einer gelungenen Tour. Um gut ans Ziel
+zu kommen, müssen Sie sich und die Beteiligten über den kom-
+menden Weg informieren, und Sie brauchen eine passende Aus-
+rüstung. Auch eine Unterrichtsstunde erfordert Vorbereitung, und
+zwar nicht nur im Hinblick auf die fachlichen Lernziele und Me-
+thoden, sondern auch beim Klassenmanagement. Es geht darum,
+einen Rahmen zu schaffen, der aufzeigt, welche Verhaltensweisen
+im Unterricht angemessen und erwünscht sind, und welche nicht.
+Es liegt in Ihrer Verantwortung als Lehrkraft, Ihrer Klasse deutlich
+zu machen, welches Verhalten von ihr erwartet wird. Je klarer dies
+für die Schüler:innen ist, desto mehr sind sie auch in der Lage,
+sich danach zu richten (Patall et al., 2024). Thiel und Ophardt
+(2022) nennen dies die Etablierung einer Interaktionsordnung. Etablierung einer
+ Der Aufbau einer solchen Interaktionsordnung fängt in der Interaktions-
+ersten Minute mit einer neuen Klasse an – nein, eigentlich schon ordnung
+davor! Gute Klassenmanager:innen sind gut vorbereitet und ha-
+ben, schon bevor sie auf ihre neue Klasse treffen, geplant, welche
+Regeln und Routinen sie aufbauen wollen und welche Werte, also Regeln und
+Normen, ihnen für den Umgang miteinander wichtig sind (Marza- Routinen
+
+ 93
+## S7
+Lehr-Lernprozesse im Unterricht 4
+
+ no et al., 2005; Thiel & Ophardt, 2022). Es wird empfohlen, eine
+ nicht zu große Menge an klaren Regeln, das heißt Vorschriften für
+ konkrete Verhaltensweisen, festzulegen (z. B. „Wir akzeptieren das
+ Eigentum anderer.“) und diese Regeln mit der Klasse zu bespre-
+ chen sowie für alle sichtbar zu machen (z. B. durch Poster) und
+ vor allem auch, das Regeleinhalten mit positiven und Regelverstö-
+ ße mit negativen Folgen zu belegen (Alter & Haydon, 2017). Rou-
+ tinen beziehen sich auf das Einüben bestimmter Verhaltensweisen
+ in spezifischen Situationen, z. B. zum Stundenbeginn, bei Beginn
+ von Gruppenarbeit und ähnlichem. Auch hier wird empfohlen,
+ diese Prozeduren explizit mit den Kindern oder Jugendlichen
+ durchzusprechen und sie immer wieder zu betonen. Wiederkeh-
+ Rituale rende Rituale (z. B. ein festgelegter Gruß zu Beginn der Stunde
+ oder Abschied) schaffen Orientierung und Gemeinschaft und mar-
+ kieren bestimmte Unterrichtsabschnitte.
+ Wichtig ist, dass diese Interaktionsordnung so früh wie mög-
+ lich etabliert wird. Die Forschung hat gezeigt, dass die ersten
+ Tage, nachdem eine Lehrkraft eine neue Klasse übernimmt, ent-
+ scheidend dafür sind, wie die Zusammenarbeit zukünftig verlau-
+ fen wird (Emmer et al., 1980; Marzano et al., 2005). Hilfreich ist
+ es, gleich zu Beginn Regeln, Routinen und Rituale mit der Klasse
+ durchzusprechen, sich zu versichern, dass sie verstanden wor-
+ den sind, und diese dann speziell am Anfang mit großer Konse-
+ quenz umzusetzen.
+ Neben der Etablierung einer generellen Interaktionsordnung
+ gehört es auch zum guten Klassenmanagement, jede einzelne
+ Unterrichtsstunde so zu planen und vorzubereiten, dass eine
+ klare, gut nachvollziehbare Struktur für die Lernenden ersichtlich
+ ist. Sinnvoll ist es, die Lernziele und geplanten Aktivitäten den
+ Schüler:innen darzulegen, sodass diese in jeder Phase der Unter-
+ richtsstunde verstehen, welches Verhalten und welche Aktivitäten
+ von ihnen erwartet werden. Hilfreich können hierbei sogenannte
+ Advance Organizer sein (siehe Seite 134 in Kapitel 5).
+
+ Konstruktiv agieren: Steuerung des Unterrichtsflusses
+ Sie haben also die Wanderung mit der Gruppe vorbereitet und
+ wollen nun gemeinsam losgehen. Bei der Wanderung würden Sie
+ den Teilnehmenden vermutlich zunächst einmal auf einer Karte
+ zeigen, wo es überhaupt hingehen soll und welche Aufgabe wer
+ übernehmen wird. In der Fachsprache der Unterrichtsforschung
+
+94
+## S8
+4.2 Klassenmanagement
+
+nennt man eine solche Vorausschau Strukturierung (Patall et al., Strukturierung
+2024) oder Handlungsprogramm (Thiel & Ophardt, 2022). Eine
+solche Vorstrukturierung kann verbal oder mit Visualisierungen
+erfolgen. Wenn dann alle starten, gilt es zu schauen, dass noch
+alle Schüler:innen mental dabei sind und bei Bedarf einzugreifen.
+Kounin (1976) prägte dafür den Begriff der „Allgegenwärtigkeit“
+(withitness), was bedeutet, dass eine Lehrkraft die sprichwörtli-
+chen „Augen im Hinterkopf“ und stets den Überblick darüber
+haben sollte, was gerade überall im Klassenzimmer geschieht.
+Diese Allgegenwärtigkeit sollte gekoppelt sein mit der Fähigkeit,
+sich um mehrere Bereiche im Unterricht gleichzeitig kümmern
+zu können, also der Fähigkeit zur Überlappung. Beides kann man
+auch unter dem Begriff „Monitoring“ fassen. Monitoring
+ Der Unterrichtsfluss – oder in unserem Bild die Wanderung –
+wird unterbrochen, wenn einzelne Personen nicht mehr mitma-
+chen wollen oder wenn sie anfangen, andere zu stören. Genauso
+wie ein guter Tourguide eine Wandergruppe immer wieder moti-
+viert und darauf achtet, dass niemand zu sehr zurückfällt, müs-
+sen Sie als Lehrkraft schauen, dass Sie alle Kinder der Klasse Alle Kinder der
+aktivieren und die Aufmerksamkeit zusammenhalten. Dies kann Klasse aktivieren
+zum Beispiel gelingen, in dem Sie
+• Fragen an die ganze Klasse stellen, damit alle sich angespro-
+ chen fühlen,
+• beim Aufrufen einzelner Schüler:innen den Namen erst nach
+ der Frage nennen, damit alle aufmerksam bleiben,
+• bei Hausaufgabenbesprechungen nicht nach der Sitzordnung
+ vorgehen, sondern zufällig aufrufen,
+• für Ergebnispräsentationen einzelne Schüler:innen zufällig
+ durch Karten, Apps oder Losverfahren auswählen
+• bei manchen Fragen die ganze Klasse gleichzeitig antworten
+ lassen, z. B. durch gemeinsames Wiederholen eines Begriffs
+ oder Abstimmungen mit Handzeichen
+• sich im Raum bewegen, um Präsenz überall zu zeigen,
+• gezielt Blickkontakt aufnehmen und non-verbale Hinweise
+ geben.
+
+Störungen durch einzelne Schüler:innen kommen im Unterricht
+immer wieder vor. Verstößt ein Schüler oder eine Schülerin gegen
+die Regeln oder stört Routinen, ist es notwendig, darauf zu re-
+agieren. Grundsätzlich ist zu beachten, dass unerwünschte Ver-
+
+ 95
+## S9
+Lehr-Lernprozesse im Unterricht 4
+
+ haltensweisen reduziert werden können, indem negative Konse-
+ quenzen, also Bestrafungen, gesetzt oder Privilegien entzogen
+ werden. Gleichzeitig ist es notwendig, erwünschte Verhaltenswei-
+ sen durch positive Konsequenzen aufzubauen. Wichtig ist, dass
+ diese Konsequenzen von den Schüler:innen als fair und ange-
+ messen wahrgenommen werden. Disziplinäre Maßnahmen, die
+ sich in der Praxis als wirkungsvoll erwiesen haben, sind:
+ • unmittelbare verbale Reaktionen der Lehrkraft (z. B. Lob oder
+ Tadel)
+ • Tokenpläne (d.h. Systeme, in denen die Schüler:innen Punkte
+ o. ä. sammeln können, die ihnen zuerkannt oder abgezogen
+ werden, und die später in echte Belohnungen oder Privilegien
+ umgetauscht werden können)
+ • direkte negative Konsequenzen (z. B. durch Umsetzen der
+ Kinder, Ausschluss aus dem Unterricht, Zusatzaufgaben)
+ • Einbeziehung der Familie (z. B. Eltern informieren, mit den
+ Eltern einen Plan zur Verbesserung des Verhaltens abstim-
+ men).
+
+ Konflikte „Notfälle“ erkennen: Konflikte bearbeiten
+ Stellen Sie sich vor, auf Ihrer Wanderung beginnen zwei Gruppen-
+ mitglieder heftig miteinander zu streiten, oder ein Wanderer stellt
+ plötzlich Ihre Führungsrolle grundsätzlich in Frage und möchte
+ nicht mehr mitkommen. In diesen Situationen treffen fundamen-
+ tal unterschiedliche Interessen oder Werte der Interaktions-
+ teilnehmer:innen aufeinander und die bisher funktionierende
+ Gruppenordnung wird außer Kraft gestellt (Thiel & Ophardt,
+ 2022). Solche Konflikte, die mehr sind als Störungen des Hand-
+ lungsflusses, erfordern es, aus der laufenden Kommunikation
+ auszusteigen und den Konflikt zu besprechen (Ophardt & Thiel,
+ 2013; Thiel & Ophardt, 2022). Wichtig bei der Bearbeitung von
+ Konflikten ist dabei zunächst eine klare Benennung des Problems,
+ die das unerwünschte Verhalten und seine Effekte beschreibt („Si-
+ nan, du hast Laras Aufgabenheft bekritzelt, und jetzt ist sie wütend
+ und euer Streit stört die ganze Klasse.“). Nach der Benennung ist
+ eine Konfliktlösung notwendig, das heißt, die Entwicklung, Diskus-
+ sion und Umsetzung von Verhaltensweisen, die die Perspektiven
+ aller Konfliktpartner:innen berücksichtigen. In vielen Fällen wird
+ es sinnvoll sein, die Konfliktlösung nicht direkt im Unterricht vor-
+ zunehmen, sondern lieber ein Gespräch außerhalb des Unter-
+
+96
+## S10
+4.2 Klassenmanagement
+
+richts zu vereinbaren. Im Praxisbuch von Ophardt und Thiel
+(2013) finden Sie hilfreiche Hinweise, wie Konflikte zwischen
+Schüler:innen konstruktiv gelöst werden können und was Sie als
+Lehrkraft dabei beachten sollten. Handelt es sich bei dem Konflikt
+nicht um ein Problem zwischen Schüler:innen, sondern um ein
+immer wiederkehrendes Problem zwischen Ihnen und einem ein-
+zelnen Schüler oder einer einzelnen Schülerin, sollten Sie überle-
+gen, jemanden aus Ihrem Kollegium oder Ihre Ausbilder:innen als
+vermittelnde Person hinzuzuziehen.
+
+Beziehungsgestaltung: Die Grundlage für alles ist ein Beziehungs-
+konstruktives „Arbeitsbündnis“ gestaltung
+Gutes Klassenmanagement funktioniert nur, wenn Lehrkräfte
+und Schüler:innen respektvoll miteinander umgehen. Grundlage
+für gelingendes Klassenmanagement ist daher ein konstruktives
+Arbeitsbündnis (Ophardt & Thiel, 2022). Wir werden auf Aspekte
+der Beziehungsgestaltung in Abschnitt 4.4 noch genauer einge-
+hen. Gleichzeitig ist jedoch zu beachten, dass die Interaktion
+zwischen Lernenden und Lehrenden naturgemäß immer eine
+gewisse Asymmetrie beinhaltet: Die Lehrkraft hat die besondere
+Aufgabe, ihre Klasse anzuleiten und ist letztendlich für das Wohl-
+ergehen der ihr anvertrauten Kinder und Jugendliche verantwort-
+lich. Um diese Autorität in der Interaktion zu vermitteln, emp-
+fiehlt es sich, die Beziehung zu den Schüler:innen nach zwei
+Prinzipien zu gestalten, nämlich Dominanz und Kooperation
+(Marzano et al., 2003; Wubbels et al., 2014). Dominanz bedeutet
+die Verkörperung der Führungsverantwortung, indem die Lehr-
+kraft zum Beispiel ihre Erwartungen an die Schüler:innen klar
+formuliert und sie auch einfordert, Durchsetzungsvermögen
+zeigt und Selbstbewusstsein auch durch Körpersprache und
+Stimme vermittelt. Gleichzeitig sollte eine Lehrkraft auch Koope-
+rationsbereitschaft vermitteln, indem sie sich flexibel auf die
+Klassensituation einstellt, Interesse an den Schüler:innen zeigt,
+positive Verhaltensweisen anerkennt und auch gelegentlich bei
+kleinen „Vergehen“ ein Auge zudrückt (wenn ansonsten konse-
+quent auf Störungen reagiert wird).
+
+ 97
+## S11
+Lehr-Lernprozesse im Unterricht 4
+
+ KODEK: Eine Fortbildung zur Förderung des
+ Klassenmanagements
+
+ Das KODEK-Training ist ein wissenschaftlich entwickeltes Fort-
+ bildungsprogramm zur Förderung professioneller Kompetenz
+ für das Klassenmanagement. Es wurde von Ophardt, Piwowar
+ und Thiel an der Freien Universität Berlin konzipiert und in zwei
+ Studien sowohl an Lehrkräften als auch an Referendar:innen
+ evaluiert. Das Training basiert auf einem dreidimensionalen
+ theoretischen Ansatz, welcher Klassenmanagement anhand
+ der Subdimensionen „Management des Schülerverhaltens“,
+ „Management der Instruktion“ und „Management der Lehrer-
+ Schüler-Beziehung“ operationalisiert.
+ In Form von drei aufeinander aufbauenden, jeweils rund
+ 8-stündigen Modulen sollen die Teilnehmer:innen ihr Reper-
+ toire an Handlungsstrategien erweitern, um ihren Unterricht
+ effizienter zu steuern, Unterrichtstörungen vorzubeugen, die
+ Klasse kontinuierlich zu aktivieren und somit die Lernzeit für
+ alle Schüler:innen zu maximieren (Ophardt et al., 2017).
+
+ Modul 1: Reflexion des Klassenmanagements und alternative
+ Strategien (Analyse problematischer Unterrichtssituationen
+ mit Hilfe von Videofällen, Präsentationen und Reflexionsauf-
+ gaben)
+ Modul 2: Erprobung und Training neuer Strategien (Anwendung
+ neuer Strategien in Microteaching-Szenarien und Rollenspie-
+ len zur Störungsintervention.)
+ Modul 3: Transfer in die Praxis (Analyse eigener Unterrichtsein-
+ heiten in Videozirkel für nachhaltige Veränderung)
+
+ Die Wirksamkeit der Intervention wurde mithilfe von Studien
+ im quasi-experimentellen Prä-Post-Design evaluiert. Zur Mes-
+ sung der Effekte wurden die Lehrkräfte nach dem Training
+ befragt, sie bearbeiteten einen Wissenstests, und der Unter-
+ richt der Klassen wurde sowohl von geschulten Beobachter:
+ innen als auch durch Befragungen der unterrichteten Klassen
+ bewertet. Insgesamt wurden zehn Dimensionen des Klassen-
+ managements untersucht:
+ (1) Störungsausmaß (Umfang, Intensität und Häufigkeit von
+ Störungen)
+
+98
+## S12
+4.2 Klassenmanagement
+
+ (2) Regeln (Regelsystem, auf welches Bezug genommen wer-
+ den kann)
+ (3) Störungsintervention (wann und wie wird interveniert?)
+ (4) Monitoring (Überblick über die Gesamtklasse)
+ (5) Umgang mit Konflikten unter Schüler:innen (faire und
+ kon­struktive Lösungsansätze)
+ (6) Arbeitsbündnis mit den Schüler:innen (Lehrer:innen-
+ Schüler:innen-Beziehung, Klassenklima)
+ (7) Zeitmanagement (Planung, Strukturierung)
+ (8) Prozeduren (feste Abläufe)
+ (9) Gruppenmobilisierung (Beteiligung von allen Schüler:innen)
+(10) Klarheit des Handlungsprogramms (Unterrichtsstunde
+ sowie einzelne Aufgaben sind klar strukturiert)
+
+Die Ergebnisse zeigten sowohl bei bereits länger praktizieren-
+den Lehrkräften als auch bei Lehrkräften im Vorbereitungs-
+dienst eine hohe Akzeptanz des Trainings und deutliche Wis-
+senszuwächse in allen Bereichen des Klassenmanagements.
+In der Studie mit Lehrkräften verbesserten die am Training
+teilnehmenden Lehrkräfte darüber hinaus ihr Klassenmana-
+gementverhalten deutlich, und zwar sowohl aus Sicht der
+Beobachtenden als auch aus Sicht der Schüler:innen, und
+auch die Beteiligung der Schüler:innen nahm nachweislich zu.
+In der Studie mit Lehrkräften im Vorbereitungsdienst zeigten
+sich aus Beobachtersicht Verhaltensverbesserungen, aber
+nicht aus Schülersicht. Die Studien verdeutlichen, dass das
+KODEK-Training für berufstätige Lehrkräfte besonders wirk-
+sam ist. Bei Lehrkräften in der Ausbildung zeigten sich weni-
+ger starke Effekte, was auf unterschiedliche Lernbedarfe in
+den Ausbildungsphasen hinweist. Insgesamt sind diese Er-
+gebnisse ein beeindruckendes Beispiel, wie durch ein wissen-
+schaftlich fundiertes und abwechslungsreiches Fortbildungs-
+konzept selbst erfahrene Lehrkräfte zu deutlich besseren
+Klassenmanager:innen werden können.
+
+Mehr Informationen über KODEK finden Sie unter
+https://www.ewi-psy.fu-berlin.de/erziehungswissenschaft/
+arbeitsbereiche/schulentwicklungsforschung/forschung/
+abgelaufeneprojekte/kodek/index.html oder in Ophardt et al.,
+2017)
+
+ 99
+## S13
+Lehr-Lernprozesse im Unterricht 4
+
+ 4.2.2 Aber ich möchte meinen Schüler:innen doch
+ möglichst viel Freiraum geben!
+ Beschleicht Sie vielleicht beim Lesen zum Klassenmanagement ein
+ leichtes Unbehagen? Haben Sie das Gefühl, dass Sie gar nicht so
+ ‚autoritär‘ auftreten, sondern Ihren Schüler:innen doch auch Frei-
+ raum geben und ihre Selbständigkeit fördern wollen? Dann sind
+ Sie in guter Gesellschaft (vgl. Uibu & Kikas, 2014). Einerseits ist
+ den meisten Lehrkräften klar, dass es notwendig ist, eine gewisse
+ Ordnung im Klassenzimmer zu etablieren, um gemeinsames Ar-
+ beiten überhaupt möglich zu machen. Andererseits widerstrebt es
+ vielen Lehrkräften, als autoritäre Ordnungshüter aufzutreten und
+ Kinder und Jugendliche durch Reglementierungen zu sehr einzu-
+ schränken; sie ziehen es vor, Schüler:innen in ihrer autonomen
+ Entwicklung zu unterstützen und dabei möglichst wenig auf Maß-
+ regelegungen und Strafen zu setzen.
+ An dieser Stelle ist es hilfreich, zwischen autoritärem, permis-
+ sivem und autoritativem Verhalten zu unterscheiden (Uibu & Ki-
+ kas, 2014). Autoritäre Lehrkräfte steuern das Verhalten der Klasse
+ durch persönliche Dominanz, Bestrafungen und ein strenges
+ Reglement, permissive Lehrkräfte verfahren nach dem Motto
+ „Laissez-faire“ und überlassen den Lernenden sehr viel Freiraum
+ und Entscheidungsmöglichkeiten, ohne einzugreifen. Autoritative
+ Lehrkräfte dagegen nehmen ihre Führungsrolle bewusst ein, be-
+ rücksichtigen aber gleichzeitig die Bedürfnisse der Schüler:innen.
+ Dies geschieht, wie oben dargestellt, zum einen durch Transpa-
+ renz und Konsistenz sowie das Einbeziehen der Schüler:innen
+ beim Etablieren von Regeln und Routinen. Zum anderen räumt
+ auch das vorausschauende Handeln und Steuern der Gruppenin-
+ teraktion allen Lernenden einen aktiven Part bei der Gestaltung
+ der Klasseninteraktionen ein.
+ Die psychologische Forschung zum Klassenmanagement ist
+ in dieser Beziehung recht klar: Sowohl übermäßig kontrollieren-
+ des Verhalten (autoritäres Verhalten) als auch fehlende Struktur
+ (permissives Verhalten) tun den Lernenden nicht gut (Jang et al.,
+ 2010; Patall et al., 2024). An den Lernenden orientiertes Klassen-
+ management dagegen, das auf einer konstruktiven Beziehung
+ und klarer Strukturierung fußt, fördert nicht nur das fachliche
+ Lernen in der Klasse, sondern wirkt sich auch positiv auf Motiva-
+ tion, Engagement und Verhalten der Kinder aus (Hattie, 2023;
+
+100
+## S14
+4.3 Potenzial zur kognitiven Aktivierung
+
+Patall et al., 2024). Darüber hinaus hat effektives Klassenmana-
+gement auch eine entlastende Funktion für Sie als Lehrkraft: Lehr-
+kräfte, die sich sicher im Klassenmanagement fühlen, zeigen
+weniger Stress oder Burnout, und Trainings in Klassenführung
+können sogar besser Stress reduzieren als herkömmliche Stress-
+bewältigungs-Trainings (Dicke et al., 2015). Wir können Sie also
+nur ermuntern: Machen Sie es sich und Ihren Schüler:innen leicht
+und arbeiten Sie an Ihren Klassenmanagement-Fähigkeiten!
+
+4.3 Potenzial zur kognitiven Aktivierung
+
+Stellen Sie sich vor, Sie wollen immer noch Ihre schöne neue
+Methode der Gruppenarbeit in der 7b ausprobieren. Da Sie be-
+reits zu Beginn des Schuljahrs Regeln für den Stundenanfang und
+die Verteilung in Gruppen etabliert und die Klasse dies gut ver-
+standen hat, gelingt es Ihnen schnell, mit der Aufgabe zu begin-
+nen, und die Schüler:innen arbeiten fleißig an den Übungsaufga-
+ben, die sie sich mit wechselnden Rollen stellen und auch
+korrigieren. Als Sie nach Abschluss der Unterrichtseinheit einen
+Test durchführen und diesen korrigieren, sind Sie überrascht: Die
+Schüler:innen weisen erhebliche Wissenslücken auf, können die
+Inhalte kaum in eigenen Worten wiedergeben, und als Sie fragen,
+wer vielleicht ein passendes Alltagsbeispiel liefern kann, herrscht
+großes Schweigen. Was ist passiert? Wahrscheinlich ist es Ihnen
+nicht gelungen, Ihre Klasse in ausreichendem Maße kognitiv zu
+aktivieren.
+ Die Dimension der kognitiven Aktivierung beschreibt einen Kognitive
+Unterricht, der den Lernenden ermöglicht, sich aktiv, anspruchs- Aktivierung
+voll und vertieft mit dem Lerngegenstand auseinanderzusetzen,
+um langfristig abrufbar und gut vernetzte Wissensstrukturen auf-
+zubauen (Herbert et al., 2024; Praetorius et al., 2024). Wir haben
+in Kapitel 2 Lernen als einen aktiven Prozess kennengelernt, bei
+dem die Lernenden ihre Aufmerksamkeit auf das Lernmaterial
+richten, neue Informationen mit bereits vorhandenem Wissen
+abgleichen, aktiv Probleme lösen, und somit ihre Wissensstruk-
+turen ausbauen und erweitern. Eine solche Art zu lernen erfordert
+eine aktive Auseinandersetzung mit den Lerninhalten. In der Lehr-
+Lernforschung ist man sich einig, dass ein solches higher order
+thinking der zentrale Schlüssel ist, um langfristig eine gut vernetz-
+
+ 101
+## S15
+Lehr-Lernprozesse im Unterricht 4
+
+ te und transferfähige Wissensstruktur aufzubauen: Je stärker Ler-
+ nende sich mental aktiv mit dem Lerngegenstand auseinander-
+ setzen, umso besser werden Konzepte verstanden und umso
+ nachhaltiger wird das Lernen (Renkl, 2024; Reusser & Pauli,
+ 2024). Unterricht, der solche tiefgehenden Lernprozesse ermög-
+ licht, wird als kognitiv aktivierend bezeichnet (Klieme, 2024; Prae-
+ torius et al., 2024; Reusser & Pauli, 2024).
+ Die empirische Unterrichtsforschung zeigt, dass das kognitive
+ Anregungsniveau des Unterrichts in vielen Fällen nicht sehr hoch
+ ausfällt. Die in Abschnitt 3.2.3 dargestellte internationale Video-
+ studie der OECD demonstrierte dies erst kürzlich für den Mathe-
+ matikunterricht: In vielen der untersuchten Länder waren etwa die
+ behandelten mathematischen Inhalte wenig anspruchsvoll, und
+ die Schüler:innen wurden nur wenig kognitiv gefordert (OECD,
+ 2020). Diese Tendenz zu einem geringen kognitiven Aktivierungs-
+ potenzial findet sich auch in anderen Studien und auch in anderen
+ Fächern und in anderen Ländern (Praetorius et al., 2024).
+ Wie wir in Kapitel 2 und 3 dargestellt haben, ist erfolgreiches
+ Lernen ein aktiver Prozess, der letztendlich nur von der lernen-
+ den Person selbst gesteuert werden kann. Lehrkräfte können
+ somit ihre Schüler:innen nicht dazu zwingen, ein bestimmtes
+ Ausmaß an Anstrengung, Interesse oder Aufmerksamkeit einem
+ Lerngegenstand zuzuwenden. Sie können jedoch mehr oder we-
+ niger anspruchsvolle Lernangebote machen und auch mit den
+ Schüler:innen während des Unterrichts auf mehr oder weniger
+ anregende Art interagieren. Wie das im Unterricht konkret aus-
+ sehen könnte, betrachten wir im Folgenden.
+
+ 4.3.1 Wie kann kognitive Aktivierung im
+ Unterricht erreicht werden?
+ Kognitive Aktivierung kann man sich als ein didaktisches Leit-
+ prinzip vorstellen (Klieme, 2024; Reusser & Pauli, 2024). Es be-
+ schreibt den Anspruch, Lernende dazu zu bringen, sich vertieft
+ und fokussiert mit einem Inhalt auseinanderzusetzen. Somit
+ kann kognitive Aktivierung einerseits durch die Wahl bestimmter
+ Aufgaben oder Themen und andererseits durch die Gestaltung
+ der Interaktionen im Unterricht, also der Umsetzung dieser Auf-
+ gaben, verwirklicht werden.
+
+102
+## S16
+4.3 Potenzial zur kognitiven Aktivierung
+
+ Aufgaben können stark in ihrem kognitiven Anregungsgehalt
+variieren. Eine Aufgabe, die durch Anwendung eines bereits vor-
+handenen Routineschemas erfolgreich bearbeitet werden kann,
+erfordert weniger mentale Auseinandersetzung als eine Aufgabe,
+bei der neue Lösungswege gefunden oder Inhalte neu verknüpft
+werden müssen. Betrachten Sie einmal Übung 11: Dort finden
+Sie unterschiedliche Aufgabenstellungen zu zwei Unterrichtsthe-
+men. Welche dieser Aufgaben halten Sie für stärker kognitiv ak-
+tivierend und welche für weniger kognitiv aktivierend?
+
+Übung 11 – Welche Aufgaben sind kognitiv aktivierend?
+
+ Nachfolgend werden anhand von zwei Themen verschiede-
+ ne Aufgabenstellungen präsentiert. Schätzen Sie das Poten-
+ zial zur kognitiven Aktivierung ein.
+ Sachunterricht Grundschule – Thema „Tiere: Merkmale
+ und Lebensräume“:
+
+ Aufgabenstellung Potenzial zur
+ kognitiven Aktivierung
+ 1. Schreibe fünf Säugetiere auf.  hoch  niedrig
+ 2. Wie unterscheidet sich ein Löwe von einem Wolf?  hoch  niedrig
+ 3. Beschreibe einen Tag aus Sicht einer Ameise!  hoch  niedrig
+ 4. Lies, welche Merkmale Insekten haben, und lerne die Liste auswendig.  hoch  niedrig
+
+ Englischunterricht: Present Perfect
+
+ Aufgabenstellung Potenzial zur
+ kognitiven Aktivierung
+ 5. Setze die richtige Form des Present Perfect ein  hoch  niedrig
+ 6. Schreibe fünf Sätze im Present Perfect über dich.  hoch  niedrig
+ 7. Sortiere die Wörter zu einem richtigen Satz:  hoch  niedrig
+ has / never / pizza / eaten / she
+ 8. Die folgenden Sätze benutzen alle Present Perfect, doch sie haben  hoch  niedrig
+ Fehler. Korrigiere die Fehler und erkläre, warum das falsch ist.
+
+ 103
+## S17
+Lehr-Lernprozesse im Unterricht 4
+
+ Wenig kognitiv aktivierende Aufgaben sind zum Beispiel das
+ Auswendiglernen von Fakten, Übungsaufgaben, die nach dem
+ immer gleichen Schema gelöst werden können, oder Aufgaben-
+ stellungen, die man durch bereits bekanntes Wissen einfach
+Aufgabenstellungen beantworten kann. Aufgabenstellungen mit hohem Potenzial zur
+ kognitiven Aktivierung können sein (siehe Widmer et al., 2024):
+ • Aufgaben, die an das Vorwissen der Lernenden anknüpfen
+ (z. B. Brainstorming, Generierung von Vermutungen)
+ • Aufgaben, die Vernetzungen zwischen bestehenden Wissens-
+ strukturen oder mit neuem Wissen anregen (z. B. eigene Bei-
+ spiele überlegen, Erstellen von Visualisierungen)
+ • Aufgaben, bei denen Problemlösungen gefunden werden
+ müssen
+ • Aufgaben, die Transfer erfordern
+ • Aufgaben, in denen die Lernenden ihre Denkprozesse erklären
+ oder Lösungen begründen müssen
+ • Aufgaben, deren Lösung nicht direkt ersichtlich ist, sondern
+ eigene Lösungsansätze entwickelt werden sollen oder Aufga-
+ ben mit mehreren Lösungswegen
+ • Aufgaben, die anregen, über das eigene Denken nachzuden-
+ ken (z. B. Erklären, was man Neues gelernt hat, Unklarheiten
+ benennen)
+
+ Wie man sieht, gibt es also Aufgabenstellungen, die per se mehr
+ oder weniger anspruchsvoll sind. Doch die Wahl einer kognitiv
+ potenziell aktivierenden Aufgabe muss noch nicht automatisch
+ dazu führen, dass wirklich mental hochwertige Prozesse bei den
+ Lernenden initiiert werden. Die Unterrichtsforschung hat ge-
+ zeigt, dass Lehrkräfte gar nicht so selten herausfordernde
+ Aufgaben stellen, also durchaus ein Angebot zur vertieften Aus-
+ einandersetzung machen (Leuders, 2024; OECD, 2020). Aller-
+ dings kommt es auch häufig vor, dass das Potenzial solcher
+ Aufgaben nicht eingelöst wird, weil zum Beispiel die Lehrkräfte
+ bei ihren Erklärungen oder im Unterrichtsgespräch bereits
+ Lösungsschritte vorgeben oder die Lernenden auch ohne viel
+ Nachdenken zu Lösungen kommen können (Leuders, 2024). Es
+ kommt also nicht nur auf die Aufgabenstellung, sondern auch
+ darauf an, wie die Lernenden dann bei der Bearbeitung der Auf-
+ gabe begleitet werden, also auf die so genannte Aufgabenimple-
+ mentation.
+
+104
+## S18
+4.3 Potenzial zur kognitiven Aktivierung
+
+ Bei der kognitiv aktivierenden Aufgabenimplementation geht Aufgaben-
+es darum, die Lernenden dabei zu begleiten, sich engagiert und implementation
+aktiv mit dem Lernstoff auseinanderzusetzen. In Kapitel 2 haben
+wir im Abschnitt zu den soziokonstruktivistischen Lerntheorien
+gelernt, dass die Interaktion mit anderen großes Potenzial birgt,
+tiefere Verarbeitungsprozesse auszulösen, da bisher etabliertes
+Wissen hinterfragt und diskutiert werden kann. Nehmen wir ein-
+mal an, in der eingangs geschilderten Szene mit der 7b bestand
+der Auftrag an die Schüler:innen darin, sich gegenseitig Gram-
+matikaufgaben aus dem Buch zu stellen und diese anhand eines
+Lösungsschlüssels aus dem Buch zu korrigieren. Dies hat ver-
+mutlich nur wenig kognitive Aktivität erfordert, und die Inhalte
+sind somit nicht besonders fest im Gedächtnis verankert und
+wurden vor allem nur wenig elaboriert. Nehmen wir aber alterna-
+tiv an, die Schüler:innen hätten keinen Lösungsschlüssel zur
+Verfügung gehabt und mussten jeweils selbst entscheiden, ob
+eine Lösung richtig ist oder nicht. Möglicherweise standen un-
+terschiedliche Meinungen einander gegenüber und die Kinder
+mussten sich gegenseitig erklären, warum sie eine Lösung für
+richtig oder falsch hielten. Auf diese Art können tiefer gehende
+Lernprozesse ausgelöst werden.
+ Bei der Aufgabenimplementation geht es also darum, tiefere
+Verarbeitungsprozesse durch den Diskurs zwischen den Lernen-
+den oder den Lernenden und der Lehrperson auszulösen. Hier
+kommt Ihnen als Lehrkraft eine besonders wichtige Rolle zu,
+denn Ihre Aufgabe ist es, die Gedanken der Schüler:innen in die
+„richtige“ (= lernwirksame) Richtung zu lenken, also die kogniti-
+ve Aktivität der Lernenden zu fokussieren (Leuders, 2024). Aber
+wie kann eine solche kognitiv aktivierende Begleitung aussehen?
+Es gibt dafür viele Möglichkeiten, doch wir möchten Ihnen drei
+Umsetzungsmöglichkeiten besonders ans Herz legen (Fauth &
+Leuders, 2022).
+
+1. Diagnostische Fragen stellen und rückmelden
+Hier geht es darum, dass Sie die Verstehensprozesse der Lernen-
+den begleiten und die Lernenden bei Bedarf auf wesentliche As-
+pekte der Aufgabe hinweisen. Besonders wichtig sind Fragen, die
+gezielt Fehlvorstellungen der Lernenden adressieren, damit sie
+wissen, an welchen Stellen möglicherweise Verständnisprobleme
+auftreten könnten.
+
+ 105
+## S19
+Lehr-Lernprozesse im Unterricht 4
+
+ 2. Selbsterklärungen einfordern
+ Hier geht es darum, dass die Lernenden selbst ihre Denkprozes-
+ se erklären sollen, denn dieser Prozess regt eine vertiefte Verar-
+ beitung an. So können Sie beispielsweise Lernende bitten, die
+ Gültigkeit ihrer Lösungsvorschläge selbst zu überprüfen oder
+ ihre eigenen Lösungen oder Ansichten zu begründen.
+
+ 3. Mit den Vorstellungen der Lernenden arbeiten
+ Wenn unsere bestehenden Vorstellungen herausgefordert wer-
+ den, setzen wir uns oft genauer mit dem Sachverhalt auseinan-
+ der. Mit dieser Art kognitiven Konflikts können Sie im Unterricht
+ arbeiten: Sie können bewusst mit Fehlvorstellungen der Lernen-
+ den arbeiten und sie aufgreifen und die Lernenden mögliche
+ Widersprüche selbst erkennen lassen. Sie können auch Meinun-
+ gen oder Lösungsansätze diskutieren lassen.
+
+ Deutlich wird, dass kognitive Aktivierung sehr stark an die Lern-
+ inhalte gebunden ist. Es erfordert tiefes fachliches und fach-
+ didaktisches Wissen, um zu erkennen, ob eine Aufgabe motivie-
+ rend und anspruchsvoll oder banal für eine bestimmte
+ Schülergruppe ist. So müssen Lehrkräfte zum Beispiel recht
+ genau den Vorwissensstand jedes einzelnen Kindes in der Klas-
+ se kennen und auch wissen, welche Fehler oder Missverständ-
+ nisse typischerweise bei einem bestimmten Sachverhalt auftre-
+ ten. Fordert man Schüler:innen auf, eigene Lösungswege zu
+ produzieren, muss eine Lehrkraft auch in der Lage sein, diese
+ Lösungswege nachvollziehen und bewerten zu können. Und na-
+ türlich kann kognitive Aktivierung je nach Fach sehr unterschied-
+ lich aussehen. Im Mathematikunterricht ist die Aufgabenaus-
+ wahl durch die Lehrkraft sehr entscheidend dafür, wie gut die
+ kognitive Aktivierung bei der Bearbeitung der Aufgaben gelingt;
+ warum die Lehrkraft (oder das Schulbuch) bestimmte Aufgaben
+ präsentiert, wird dagegen selten diskutiert. Ganz anders im Ge-
+ schichtsunterricht: Kognitiv aktivierender Geschichtsunterricht
+ setzt häufig gerade an den historischen Dokumenten an. Kogni-
+ tive Aktivierung könnte zum Beispiel entstehen durch die Dis-
+ kussion von Fragen wie: Hat man es mit einer historischen Quel-
+ le oder einer Darstellung zu tun, wie „entsteht“ Geschichte und
+ wie kommt es, dass unterschiedliche Zeitzeugen ganz unter-
+ schiedliche „Geschichten“ erzählen?
+
+106
+## S20
+4.3 Potenzial zur kognitiven Aktivierung
+
+ Es lassen sich somit kaum allgemeine, fachunabhängige „Re-
+zepte“ für die kognitive Aktivierung formulieren, und jede Lehr-
+kraft muss – auf der Basis des Stands der Wissenschaft – für ihr
+Fach und ihre Klasse selbst entscheiden, welches Lehrangebot
+sie machen wird. Die oben genannten Punkte können eine Richt-
+linie sein, die dann je nach Inhalt in konkrete Unterrichtsgestal-
+tungen münden können.
+
+Kognitive Aktivierung konkret
+
+ Kognitive Aktivierung bedeutet, die Bereitschaft der Lernen-
+ den zu wecken, sich aktiv mit dem Lerngegenstand auseinan-
+ der zu setzen, selbstständig Verbindungen zu bereits bekann-
+ tem Wissen herzustellen und gedankliche Umstrukturierungen
+ vorzunehmen. Je nach Thema kann dies durch unterschiedli-
+ che Vorgehensweisen erreicht werden. Überlegen Sie doch
+ einmal für die im Folgenden skizzierten Situationen, wie Sie
+ diese möglichst kognitiv aktivierend gestalten könnten. Über-
+ legen Sie es ruhig auch einmal für die Situationen, die für Sie
+ aufgrund Ihrer Ausbildung nicht so vertraut sind: Dies ist eine
+ gute Übung, die nämlich auch für Sie kognitiv aktivierend sein
+ sollte.
+
+ 107
+## S21
+Lehr-Lernprozesse im Unterricht 4
+
+ Übung 12 – Kognitive Aktivierung
+
+ Nachfolgend sind drei verschiedene Situationen aufgeführt.
+ Wie sähe jeweils eine Unterrichtsstunde aus, die ein hohes
+ Potenzial für kognitive Aktivierung aufweist?
+
+ Situation A Situation B Situation C
+ Sie sollen in der Sie unterrichten in Im Grundkurs
+ 6. Klasse in einer der Grundschule. Biologie (12. Klasse)
+ Hauptschule das Thema in der ist das Thema
+ Thema „Brüche“ nächsten Deutsch- Energiehaushalt,
+ einführen. stunde sind und Sie wollen sich
+ Gegenstandsbe- mit der Regulation
+ schreibungen. Die der Körpertempera-
+ Schüler:innen sollen tur beschäftigen.
+ lernen, solche Texte
+ selbständig zu
+ verfassen und dabei
+ verständlich und
+ sachgerecht zu
+ schreiben.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 4.3.2 Achtung: Was kognitive Aktivierung nicht
+ bedeutet
+ Die kognitive Aktivierung ist ein wichtiger Leitgedanke für quali-
+ tätvollen Unterricht. Es ist eine anspruchsvolle, aber immens
+ wichtige Aufgabe für Sie als Lehrkraft, Ihre Schüler:innen immer
+
+108
+## S22
+4.3 Potenzial zur kognitiven Aktivierung
+
+wieder und auf geeignete Weise dazu zu bringen, sich vertieft mit
+dem Lerngegenstand auseinanderzusetzen. Um die kognitive
+Aktivierung ranken sich jedoch auch einige Missverständnisse,
+wie wir in unseren Lehrveranstaltungen für Lehramtsstudierende
+gelegentlich feststellen. Drei Punkte wollen wir festhalten:
+
+1. Es geht um kognitive Aktivität, nicht ums Tun!
+Mit kognitiver Aktivierung ist die Anregung von Denkprozessen
+gemeint und nicht allgemein die Aktivität in der Klasse (Mayer,
+2004). Denkprozesse kann man nicht sehen, und es ist durchaus
+vorstellbar, dass jemand, der ganz still auf seinem Stuhl sitzt,
+gerade hochkomplexe Gedankengänge durchläuft, also innerlich
+hoch aktiv, aber äußerlich passiv ist. Andersherum könnte man
+sich Unterrichtssituationen vorstellen, in dem die Klasse äußer-
+lich sehr aktiv ist, aber nur wenige tiefgehende Denkprozesse
+ausgelöst werden. Das kann zum Beispiel im naturwissenschaft-
+lichen Unterricht sein, wenn Schüler:innen selbst Experimente
+durchführen, aber die einzelnen Schritte und Interpretationen der
+Ergebnisse so klar vorgegeben sind, dass sie gar nicht viel nach-
+denken müssen.
+
+2. Kognitive Aktivierung bezieht sich auf die Art der Denkprozesse,
+ aber nicht die Schwierigkeit des Lerngegenstandes!
+Kognitive Aktivierung bezieht sich auf eine bestimmte Art der
+Lernprozesse, nämlich die Verbindung von vorher Bekanntem
+mit Neuem, das Verknüpfen von bisher Unverbundenem und das
+Generieren neuer Ideen. Diese Art zu denken kann in allen Alters-
+und Fähigkeitsstufen stattfinden. In dem oben genannten Bei-
+spiel A in der Tabelle wird das deutlich: Das Thema Brüche ist
+mathematisch gesehen kein besonders anspruchsvoller Inhalt.
+Doch weil es für die Schüler:innen ein neues Thema ist und sie
+noch über wenig mathematisches Vorwissen verfügen, kann das
+Lernen dieses Themas eine besondere mentale Anstrengung er-
+fordern.
+
+3. Kein Lernen ohne Üben
+Bei aller Betonung der Wichtigkeit kognitiv aktivierender Elemente
+im Unterricht darf nicht vergessen werden, dass Lernende auch
+die Gelegenheit haben müssen, neu gelernte Inhalte zu verfestigen
+und zu üben. Stellen Sie sich vor, Sie wollen mit einer Gruppe von
+
+ 109
+## S23
+Lehr-Lernprozesse im Unterricht 4
+
+ Zehntklässlern im Geografie-Unterricht über die Notwendigkeit
+ von Entwicklungshilfe diskutieren und haben hierzu eine Materi-
+ alsammlung vorbereitet. Wenn die Jugendlichen mit den Tabellen
+ nur mühsam arbeiten können und sie sich wichtige Grundbegriffe
+ erst wieder in Erinnerung rufen müssen, wird eine kognitiv anre-
+ gende Diskussion, bei der die Klasse ein eigenes Meinungsbild
+ entwickelt, kaum möglich sein. Aus kognitionspsychologischer
+ Sicht ist es unbestritten, dass anspruchsvolle Denkprozesse wie
+ Analysieren oder Problemlösen umso leichter fallen, je mehr be-
+ reichsspezifisches Vorwissen bereits verfügbar ist. Je stärker die
+ entsprechenden Kompetenzen bereits automatisiert sind, bezie-
+ hungsweise je leichter das benötigte Vorwissen abrufbar ist, desto
+ stärker wird das Arbeitsgedächtnis entlastet (siehe Kapitel 2) und
+ desto mehr Kapazität steht für die Bearbeitung einer komplexen
+ Aufgabe zur Verfügung. Qualitätvoller Unterricht muss also den
+ Lernenden auch die Möglichkeit geben, das neu Erlernte zu ver-
+ festigen und zu automatisieren, sodass das Arbeitsgedächtnis
+ entlastet wird. Ein leicht nachvollziehbares Beispiel ist das Lesen:
+ Wenn eine Schülerin einen Text Buchstabe für Buchstabe entziffern
+ muss, wird sie Schwierigkeiten haben, den Inhalt des Textes zu
+ verstehen, weil das Arbeitsgedächtnis mit den Dekodierprozessen
+ beschäftigt ist. Je automatisierter der Leseprozess, desto mehr
+ Kapazität ist vorhanden, um sich inhaltlich mit dem Text zu be-
+ schäftigen. Auch in allen anderen Fächern müssen Kernkompeten-
+ zen und Kerninhalte so leicht abrufbar gespeichert werden, dass
+ der Rückgriff darauf das Arbeitsgedächtnis kaum belastet. Es geht
+ also beim qualitätvollen Unterrichten auch darum, dafür zu sor-
+ gen, dass Wissenselemente dauerhaft im Langzeitgedächtnis ge-
+ speichert werden und gut abrufbar sind. Somit gehören zum qua-
+ litätvollen Unterricht auch Übungs- und Verfestigungsaufgaben
+ (Leuders, 2024). Neben Übungsphasen während des Unterrichts
+ (siehe hierzu beispielsweise den Abschnitt zur Direkten Instrukti-
+ on im nächsten Kapitel) können Hausaufgaben ein gutes Mittel
+ zur Übung und Automatisierung sein. Es kommt also beim kogni-
+ tiven Anregungsniveau auf das richtige Maß an: Ein Unterricht, in
+ dem die Schüler:innen ausschließlich Übungsaufgaben bearbei-
+ ten, ist genauso ungünstig wie ein Unterricht, in dem ausschließ-
+ lich Problemlösungen diskutiert werden.
+
+110
+## S24
+4.4 Konstruktive Unterstützung
+
+4.4 Konstruktive Unterstützung
+
+Stellen Sie sich vor, Sie haben in Ihrer 7b eine gute Ordnungs-
+struktur etabliert, den Schüler:innen eine mental anregende Auf-
+gabe gegeben, und diese fangen auch direkt an, in Gruppen zu
+arbeiten. Aber nach einer Weile merken Sie, dass einige Kinder
+keine Lust mehr haben oder teilweise die Aufgabe nicht zu Ende
+bringen können. Was ist das Problem? Möglicherweise benötigen
+manche Lernende mehr konstruktive Unterstützung. Konstruktive
+ Konstruktive Unterstützung beschreibt, wie gut eine Lehrkraft Unterstützung
+die Lernprozesse ihrer Schüler:innen begleitet und ob Hilfestel-
+lungen gegeben werden, wenn sie nötig sind. Während die Di-
+mension der kognitiven Aktivierung vor allem die Interaktion
+zwischen den Lernenden und dem Lernstoff beschreibt, geht es
+bei der konstruktiven Unterstützung um die Art der Interaktio-
+nen, die zwischen Lernenden und Lehrenden bestehen.
+ Die Beziehung zwischen Lehrkräften und Schüler:innen und
+die Unterstützung, die Lehrkräfte ihren Schüler:innen bieten, ist
+ein ganz wichtiges Tiefenmerkmal des Unterrichts. Zahlreiche
+Studien zeigen, dass sich Lehrkräfte darin unterscheiden, wie gut
+sie ihre Lernenden unterstützen, und sie zeigen auch, dass
+Schüler:innen, die in einer positiven Beziehung mit ihrer Lehr-
+kraft stehen, nicht nur besser lernen und bessere Noten aufwei-
+sen (Cornelius-White, 2007; Emslander et al., 2025). Gute Unter-
+stützung durch die Lehrkraft geht auch mit höherer Motivation,
+mehr Selbstwirksamkeit, höherem Wohlbefinden, weniger Ver-
+haltensproblemen und insgesamt höherem schulischen Engage-
+ment einher (Di Lisio et al., 2025; Emslander et al., 2025; Lei et al.,
+2023; Roorda et al., 2017). Gerade Kinder, die eher ungünstige
+individuelle Voraussetzungen mitbringen, profitieren teilweise
+besonders stark von guter Unterstützung durch ihre Lehrkräfte
+(Di Lisio et al., 2025).
+ Diese hohe Bedeutung der Unterstützung durch die Lehrkraft
+ist aus theoretischer Sicht sehr gut begründbar. In Kapitel 2 ha-
+ben wir die soziokonstruktivistischen Lerntheorien kennenge-
+lernt, die beschreiben, dass Lernen immer im sozialen Austausch
+stattfindet, und dass gerade die Interaktion mit anderen, die be-
+reits etwas weiter in dem Lernbereich sind, förderlich dafür ist,
+dass man seine eigene Kompetenz erweitert. Wir haben auch den
+Begriff des Scaffolding kennengelernt – konstruktive Unterstüt-
+
+ 111
+## S25
+Lehr-Lernprozesse im Unterricht 4
+
+ zung ist in diesem Sinne nichts anderes als genau dieses Gerüst-
+ bauen. Auch die in Kapitel 2 vorgestellte Selbstbestimmungsthe-
+ orie hebt hervor, dass das Gefühl der sozialen Eingebundenheit
+ ein wichtiger Faktor für Lernen und gelingende Entwicklung ist
+ (Ryan & Deci, 2020). Weiterhin ist aus der Entwicklungspsycho-
+ logie bekannt, dass Kinder feste und sichere Bindungen zu wich-
+ tigen Bezugspersonen benötigen, aus der heraus sie die Welt und
+ Unbekanntes erkunden – die Beziehung zu einer Lehrkraft kann
+ einen solchen sicheren Hafen darstellen (Davis, 2003; Di Lisio et
+ al., 2025).
+
+ Die Hilfestellungen, die Lehrkräfte ihren Schüler:innen geben
+ können, sind vielfältig. Wir benutzen bewusst den Ausdruck der
+ konstruktiven Unterstützung, um zu verdeutlichen, dass damit
+ solche Formen der Hilfe gemeint sind, die letzten Endes dazu
+ führen, die Lernenden als selbständige Personen zu stärken und
+ eigenständiges Lernen zu fördern. Dabei lassen sich generell
+ zwei Aspekte der Unterstützung unterscheiden (Klieme, 2019;
+ Kunter & Voss, 2011; Sliwka et al., 2022):
+ • Unterstützung in methodisch-didaktischer Hinsicht
+ Hier geht es darum, Lernende in ihren kognitiven Prozessen
+ zu begleiten. Das bedeutet, Verständnisschwierigkeiten der
+ Lernenden zu erkennen und ihnen auf eine solche Art Hilfe-
+ stellungen zu geben, die ihnen ein selbständiges und vertief-
+ tes Lernen ermöglicht.
+ • Unterstützung auf emotional-motivationaler Ebene
+ Hier geht es darum, jenseits von Lerninhalten die Beziehung
+ zu Schüler:innen auf eine angenehme, freundliche und ver-
+ trauensvolle Art zu gestalten, sodass diese als autonome Per-
+ sonen geschützt und gefördert werden.
+
+ 4.4.1 Wie kann konstruktive Unterstützung im
+ Unterricht umgesetzt werden?
+ Ähnlich wie für den Bereich der kognitiven Aktivierung ist es nicht
+ möglich, Techniken oder Strategien zu nennen, die eine optima-
+ le Unterstützung in allen Situationen ermöglichen. Es hilft Ihnen
+ vermutlich nur wenig, wenn man Ihnen sagen würde: „Sei einfach
+ empathisch/geduldig/aufmerksam!“. Dennoch lassen sich auf
+
+112
+## S26
+4.4 Konstruktive Unterstützung
+
+Basis von empirischen Befunden und Praxiserfahrungen einige
+Anregungen geben, wie konstruktive Unterstützung im Unter-
+richt konkret umgesetzt werden kann. Im Folgenden diskutieren
+wir einige ausgewählte Vorgehensweisen (siehe Tabelle 2).
+
+ Aspekt Mögliche Verhaltensweisen
+ Methodisch-didaktische • Konstruktives Feedback geben
+ Unterstützung • Konstruktiver Umgang mit
+ Fehlern
+ Emotional-motivationale • Autonomieunterstützung im
+ Unterstützung Unterricht
+ • Humor angemessen einsetzen
+Tabelle 2 | Aspekte konstruktiver Unterstützung
+
+Feedback: Rückmeldungen an die Lernenden sind ein entschei- Feedback
+dender Bestandteil jeglichen Unterrichtsgeschehens. Lehrkräfte
+geben ihrer Klasse immer wieder Feedback, entweder der ganzen
+Gruppe oder einzelnen Schüler:innen. Die psychologische For-
+schung weiß mittlerweile recht genau, welche Formen von Feed-
+back konstruktiv wirken. So ist zunächst festzuhalten, dass Feed-
+back per se einer der wichtigsten Faktoren ist, der die Lernerfolge
+von Schüler:innen unterstützt (Hattie, 2023; Hattie & Timperley,
+2007). Lernende brauchen Rückmeldungen darüber, ob sie etwas
+korrekt verstanden haben und ob ihre Lösungsansätze richtig
+sind. Allerdings ist zwischen verschiedenen Formen des Feed-
+backs zu unterscheiden. So gibt es einfache Formen des Feed-
+backs, bei dem Lehrkräfte lediglich mitteilen, ob eine Antwort
+richtig oder falsch ist, oder elaborierte Formen des Feedbacks, in
+denen zusätzlich Hilfestellungen gegeben werden, zum Beispiel
+in Form von Lösungsstrategien oder zusätzlichen Informationen.
+In vielen Fällen ist das elaborierte Feedback dem einfachen Feed-
+back überlegen (s. Hattie, 2023).
+ Vor dem Hintergrund der konstruktiven Unterstützung ist zu
+fragen, welche Art von Feedback selbstständige Lern- und Ent-
+wicklungsprozesse unterstützt. Eine sehr nützliche Systematik
+wurde von den Psycholog:innen John Hattie und Helen Timperley
+vorgelegt (siehe Abbildung 10).
+
+ 113
+## S27
+Lehr-Lernprozesse im Unterricht 4
+
+ Abbildung 10 | Dimensionen des Feedbacks (nach Hattie & Timperley, 2007;
+ vereinfachte Fassung)
+
+ Ihre Analyse von mehr als hundert Studien ergab, dass Feedback
+ dann hilfreich für die Lernenden ist, wenn es drei Aspekte beant-
+ wortet, nämlich (1) die Frage nach den Zielen einer Lernsituation
+ („Wo gehe ich hin?“), (2) die Frage nach dem aktuellen Zustand
+ und möglichen Diskrepanzen zur Zielvorstellung („Wo stehe ich
+ jetzt?“) und (3) Hilfestellungen zum Erreichen des Lernziels
+ („Wie komme ich dahin?“). Feedback kann sich dabei auf ver-
+ schiedene Bereiche beziehen; diese Bereiche können mehr oder
+ weniger hilfreiche Informationen beinhalten. Häufig bezieht sich
+ Feedback direkt auf das Ergebnis einer Aufgabe, indem also den
+ Lernenden mitgeteilt wird, ob eine Antwort richtig oder falsch ist.
+ Seltener beziehen Lehrende den Prozess der Aufgabenlösung mit
+ ein, indem sie also beispielsweise erläutern, wie mögliche Lö-
+ sungswege aussehen könnten. Ebenfalls selten kommt es vor,
+ dass Lehrkräfte den Lernenden Hilfestellungen dazu geben, wie
+ die Lernenden zukünftig selbstständig lernen und Aufgaben lö-
+ sen können (Selbstregulation). Sehr häufig dagegen beziehen sich
+ Rückmeldungen darauf, wie ein Schüler oder eine Schülerin von
+ den Lehrenden als Person erlebt wird (Selbst). Antworten wie „gut
+
+114
+## S28
+4.4 Konstruktive Unterstützung
+
+gemacht“, „da hast du dich aber angestrengt“ oder „du bist ja
+ein richtiges Mathe-Genie“ fallen in diese Kategorie. Allerdings
+zeigt die Forschung, dass diese Form des Feedbacks oft zwiespäl-
+tig ist. Sie kann die Aufmerksamkeit von der eigentlichen Aufga-
+be ablenken und sie kann kränken, wenn negative Bewertungen
+über die Person gegeben werden. Es ist empfehlenswert, sich
+beim Feedback stärker auf die anderen drei Bereiche (Aufgabe,
+Prozess und Selbstregulation) zu konzentrieren und zu versu-
+chen, möglichst informationshaltige Rückmeldungen zu geben.
+Feedback über die Person selbst sollte man, wenn überhaupt,
+konstruktiv formulieren, das heißt, es sollten eher positive als
+negative und vor allem veränderbare Aspekte angesprochen wer-
+den. Das Praxisbuch zu Feedback im Unterricht von Wilkening
+(2016) gibt weitere Hinweise zur Gestaltung.
+
+Umgang mit Fehlern: In jeder Unterrichtsstunde kommt es vor,
+dass jemand einen Fehler macht oder eine falsche Antwort gibt.
+Als Lehrkraft können Sie nun auf unterschiedliche Arten auf sol-
+che Fehler reagieren, und dies kann unterschiedliche Prozesse
+auslösen. Es kann zum Beispiel sein, dass die Situation für
+diesen einen Schüler sehr unangenehm ist, da alle anderen
+Mitschüler:innen sehen, dass er den Lernstoff noch nicht richtig
+verstanden hat, und er wird sich möglicherweise zurückziehen
+und weniger motiviert sein. Es kann aber auch sein, dass genau
+dieser Fehler der Ausgangspunkt für einen tiefergehenden Lern-
+prozess ist, und zwar nicht nur für den betroffenen Schüler, son-
+dern idealerweise für die ganze Klasse.
+ Die pädagogisch-psychologische Forschung hat sich ausgie-
+big mit dem Umgang mit Fehlern im Unterricht beschäftigt. Be-
+fragungen und Beobachtungsstudien zeigten, dass sich Lehrkräf-
+te zum Teil sehr deutlich darin unterscheiden, wie sie mit
+Fehlern – das heißt also Antworten, die nicht den pädagogischen
+Erwartungen entsprechen und/oder faktisch falsch sind – umge-
+hen (Hascher & Mori, 2024; Oser & Spychiger, 2005; Soncini et
+al., 2022; Tulis, 2013). Dabei kann man einen fehlerfeindlichen Fehlerfeindlicher
+und einen fehlerfreundlichen Umgang unterscheiden. und fehlerfreund­
+ Bei einem fehlerfeindlichen Vorgehen werden Fehler als Defi- licher Umgang
+zite und etwas Negatives aufgefasst. Folgende Verhaltensweisen
+sind typisch für einen solchen fehlerfeindlichen Unterricht:
+• Schüler:innen nach einem Fehler bloßstellen,
+
+ 115
+## S29
+Lehr-Lernprozesse im Unterricht 4
+
+ • den Fehler kommentarlos korrigieren,
+ • Fehler ignorieren und direkt an ein anderes Kind weitergeben,
+ • negatives personenbezogenes Feedback,
+ • als Lehrkraft selbst Fehler vermeiden oder vertuschen.
+
+ Bei einem fehlerfreundlichen Unterricht werden Fehler nicht als
+ Probleme, sondern als willkommene Lerngelegenheiten verstan-
+ den. Folgende Verhaltensweisen sind typisch für einen fehler-
+ freundlichen Unterricht:
+ • einen Fehler nutzen, um sich in die Denkprozesse der Lernen-
+ den hineinzuversetzen,
+ • das Gesagte nutzen, um neue Erklärungen zu geben,
+ • mehrere mögliche Antworten gemeinsam diskutieren,
+ • aufgaben- oder prozessorientiertes Feedback,
+ • Fehler als Lernchance thematisieren („Fehler der Woche“),
+ • als Lehrkraft selbst offen mit eigenen Fehlern umgehen und
+ Lernbereitschaft zeigen.
+
+ Was denken Sie, welche Art des Umgangs ist am lernförderlichs-
+ ten? Nach allem, was wir bisher über Lernen und Motivation er-
+ fahren haben, wird es Sie nicht überraschen, dass Schüler:innen
+ besser und tiefergehender lernen sowie motivierter sind, und es
+ ihnen besser geht, wenn ihre Lehrkräfte einen fehlerfreundlichen
+ Umgang im Unterricht pflegen (Fischer & Freund, 2023; Steuer
+ et al., 2025; Soncini et al., 2022; Tulis et al., 2017). Somit kann
+ der Umgang mit Fehlern ein wichtiger Bestandteil konstruktiver
+ Unterstützung sein. Es gilt, Fehler konstruktiv zu nutzen und den
+ Lernenden deutlich zu machen, dass Fehler nicht zu vermeiden,
+ sondern sogar erwünscht sind.
+
+ Autonomieunterstützung im Unterricht: Ein zentrales Bedürfnis
+ aller Menschen ist das nach Autonomie, das sich auf das Erleben
+ von Selbstbestimmung und freiwilligem Engagement bezieht,
+ und die Erfüllung dieses Bedürfnisses ist ein wichtiger Faktor für
+ gelungene menschliche Entwicklung (Ryan & Deci, 2020). Als
+ Lehrkraft können Sie die Autonomie Ihrer Schüler:innen fördern,
+ wenn Sie ihnen bedeutsame Wahlmöglichkeiten eröffnen, ihre
+ Perspektiven anerkennen und ihnen ein Gefühl von Kontrolle über
+ ihr eigenes Lernen vermitteln (Reeve & Cheon, 2021). Dies steht
+ im Gegensatz zu kontrollierendem Lehrkraftverhalten, das durch
+
+116
+## S30
+4.4 Konstruktive Unterstützung
+
+Druck, rigide Vorgaben und extrinsische Belohnungen oder Be-
+strafungen gekennzeichnet ist. Während Autonomieunterstüt-
+zung die selbstbestimmte Motivation und das tiefere Lernen för-
+dert, kann übermäßige Kontrolle dazu führen, dass sich Lernende
+fremdbestimmt und demotiviert fühlen (Reeve & Cheon, 2021).
+ Autonomieunterstützende Lehrkräfte zeigen bestimmte Ver-
+haltensweisen, die den Lernenden ein Gefühl von Selbstbestim-
+mung ermöglichen (Cheon et al., 2020):
+• Bereitstellung von Wahlmöglichkeiten: Lehrkräfte geben den
+ Schüler:innen Handlungsspielräume, indem sie etwa verschiede-
+ ne Methoden zur Bearbeitung von Aufgaben sowie unterschiedli-
+ che Themen zur Auswahl stellen oder die Lernenden selbst wählen
+ lassen, wann eine Aufgabe erledigt sein soll. Wichtig ist dabei, dass
+ die Wahlmöglichkeiten für die Lernenden als sinnvoll erachtet wer-
+ den und nicht überfordernd wirken (Wilde et al., 2018).
+• Anerkennung der Perspektive der Lernenden: Lehrkräfte zei-
+ gen Empathie für die Gefühle, Interessen und Herausforde-
+ rungen ihrer Schüler:innen. Sie nehmen deren Emotionen
+ ernst und gehen flexibel auf Schwierigkeiten ein.
+• Erklärung von Regeln und Anforderungen: Statt bloß Anwei-
+ sungen zu erteilen, erklären autonomieunterstützende Lehr-
+ kräfte die Hintergründe von Regeln oder Aufgaben und geben
+ rationale Begründungen. Dadurch verstehen die Schüler:innen
+ den Sinn hinter Anforderungen und sind eher bereit, sich da-
+ rauf einzulassen (Jang et al., 2010).
+• Ermutigung zur Eigenverantwortung: Autonomieunterstüt-
+ zung beinhaltet, den Lernenden zuzutrauen, eigenständige
+ Entscheidungen zu treffen, anstatt sie stark zu lenken oder zu
+ kontrollieren. Mit dem Freiraum erhöht sich auch die Wahr-
+ scheinlichkeit, Fehler zu machen. Eine konstruktive Fehlerkul-
+ tur, die Fehler als Lerngelegenheiten versteht, kann somit
+ auch autonomieunterstützend wirken.
+• Bereitstellung einer unterstützenden Lernumgebung: Autono-
+ mieunterstützende Lehrkräfte schaffen eine Atmosphäre, in
+ der die Lernenden sich sicher fühlen, eigene Ideen einzubrin-
+ gen, Fragen zu stellen und Probleme offen zu diskutieren.
+
+Zahlreiche Studien belegen die positiven Effekte von Autonomie-
+unterstützung im Unterricht. So fanden Reeve et al. (2004), dass
+Schüler:innen in einem autonomieunterstützenden Klima eine
+
+ 117
+## S31
+Lehr-Lernprozesse im Unterricht 4
+
+ höhere intrinsische Motivation und ein stärkeres Engagement
+ zeigten. Eine Metaanalyse von Su & Reeve (2011) bestätigte, dass
+ autonomieunterstützende Lehrstrategien mit besseren Lernleis-
+ tungen, höherem Wohlbefinden und einer positiven Einstellung
+ zum Fach einhergehen.
+
+ Humor angemessen einsetzen. Humor kann die Lernatmosphä-
+ re verbessern, die Motivation in der Klasse steigern und das Er-
+ innern von Lerninhalten erleichtern (Banas et al., 2011; Bieg &
+ Dresel, 2018). Entscheidend ist jedoch die Art des eingesetzten
+ Humors. Während unterstützender und inhaltlich passender Hu-
+ mor positive Effekte hat, kann herabsetzender Humor das Klas-
+ senklima verschlechtern.
+ Abbildung 11 zeigt Beispiele für unterschiedliche Arten Hu-
+ mor (Bieg & Dresel, 2018).
+ • Humor ohne Unterrichtsbezug: Dies können lustige Ge-
+ schichten oder Witze sein, die aber nichts mit dem Inhalt des
+ Unterrichts zu tun haben
+
+ Abbildung 11 | Humor
+
+118
+## S32
+4.4 Konstruktive Unterstützung
+
+• Humor mit Bezug zum Lerngegenstand: Hier werden Inhalte
+ des Unterrichts auf lustige Weise behandelt.
+• Selbstabwertender Humor: über eigene Fehler lachen, sich
+ über sich selbst lustig machen
+• Aggressiver Humor: Humor auf Kosten anderer
+
+Eine Metaanalyse von Banas et al. (2011) zeigt, dass humorvolle
+Lehrkräfte als kompetenter und sympathischer wahrgenommen
+werden. Und Humor wirkt sich auch auf die Schüler:innen aus:
+Er kann soziale Beziehungen und das Klassenmanagement ver-
+bessern, Motivation und Aufmerksamkeit steigern und tieferge-
+hende Lernprozesse bewirken (Bieg & Dresel, 2018; Robinson et
+al., 2024). Dies gilt allerdings nur die ersten drei Humor-Formen
+in Abbildung 11. Aggressiver oder unpassender Humor kann das
+Lernklima verschlechtern und negative Gefühle bei den Lernen-
+den auslösen (Bieg & Dresel, 2018; Robinson et al., 2024).
+
+4.4.2 Unterstützung kommt nicht nur von
+ der Lehrkraft!
+Wir haben in den vergangenen Abschnitten bereits intensiv dar-
+über gesprochen, wie Lehrkräfte das Verhalten von Schüler:innen
+lenken und deren Lernaktivitäten gezielt unterstützen können –
+also über die Interaktionen zwischen Lehrenden und Lernenden.
+Im Abschnitt zur kognitiven Aktivierung ging es zudem darum,
+wie Sie als Lehrkraft eine vertiefte Auseinandersetzung mit den
+Lerninhalten anregen können. Hier stand die Interaktion der Ler-
+nenden mit dem Lernstoff im Mittelpunkt. Wie das Beispiel mit
+Frau Zander eingangs gezeigt hat, gibt es jedoch noch eine wei-
+tere Art von Interaktionen: die Interaktionen der Schüler:innen
+untereinander. Wie gehen sie miteinander um? Unterstützen sie
+sich gegenseitig oder herrscht eher Konkurrenz? Welche Bezie-
+hungen, Freundschaften oder Konflikte bestehen? Welcher Um-
+gangston prägt das Miteinander? Die Unterrichtsforschung fasst
+solche Fragen unter Begriffen wie „Sozialklima“, „Klassenklima“
+oder „Peer-Beziehungen“ zusammen.
+ Diese Beziehungen und Interaktionen im Klassenzimmer
+können das Lernen und die Entwicklung von Kindern und Ju-
+gendlichen erheblich beeinflussen. Peer-Beziehungen bieten
+
+ 119
+## S33
+Lehr-Lernprozesse im Unterricht 4
+
+ dabei unterschiedliche Ressourcen (Zander et al., 2017): Zum
+ einen stellen sie eine affektive Ressource dar, indem sie emoti-
+ onale Sicherheit und soziale Unterstützung bieten – von gegen-
+ seitigem Vertrauen bis hin zu engen Freundschaften oder, im
+ negativen Fall, bis hin zu Ausgrenzung oder Mobbing. Zum an-
+ deren haben sie kognitives Potenzial: Wenn Lernende sich ge-
+ genseitig helfen, einander Inhalte erklären oder gemeinsam
+ Perspektiven diskutieren, entstehen wichtige Lerngelegenheiten.
+ Im Sinne soziokonstruktivistischer Lerntheorien (vgl. Kapitel 2)
+ können Mitschüler:innen damit eine zentrale Rolle bei der indi-
+ viduellen Lernentwicklung übernehmen – sie helfen, neue Denk-
+ weisen zu erschließen und Lernende in ihre „Zone der proxima-
+ len Entwicklung“ zu bringen.
+ Auch wenn sich nicht alle Schüler:innen in einer Klasse auto-
+ matisch gut verstehen, können Sie als Lehrkraft gezielt dazu
+ beitragen, positive Peer-Beziehungen zu fördern. Das beginnt
+ beim Klassenmanagement: Klare Regeln, verlässliche Routinen
+ und gemeinsame Rituale unterstützen ein respektvolles Mitein-
+ ander und beugen Konflikten vor. Außerdem können Sie mit
+ Ihrem eigenen Beziehungsangebot – wie unter Punkt 4.4.1 be-
+ schrieben – ein wichtiges Vorbild für wertschätzenden, respekt-
+ vollen Umgang sein. Darüber hinaus lassen sich Peer-Beziehun-
+ gen ganz konkret durch Unterricht gestalten (vgl. Zander et al.,
+ 2017): etwa durch gezielte Gruppenbildung, konsequentes Ein-
+ schreiten bei Mobbing sowie durch die Gestaltung positiver Ge-
+ meinschaftserlebnisse. Besonders wirkungsvoll sind Methoden
+ des kooperativen Lernens, die im Kapitel 5 vorgestellt werden.
+ Es gibt zahlreiche weitere Strategien, mit denen sich soziale
+ Kompetenzen und das Gemeinschaftsgefühl fördern lassen.
+ Praktische Anregungen hierzu bieten unter anderem Klippert
+ (2019), Petillon (2017), Strohmeier (2021) und Thomas et al.
+ (2025).
+
+ 4.5 Zusammenspiel zwischen Klassenmanagement,
+ kognitiver Aktivierung und Unterstützung
+ Die in diesem Kapitel beschriebenen Tiefenmerkmale sind
+ grundlegende Prozesse und Prinzipien, die qualitätvollen Unter-
+ richt ausmachen. Sie lassen sich mit psychologischen Theorien
+
+120
+## S34
+4.5 Klassenmanagement, kognitiver Aktivierung und Unterstützung
+
+über Lernen, menschliche Entwicklung und Motivation gut be-
+gründen, entsprechen also pädagogisch-psychologischen Ziel-
+vorstellungen, ganz im Sinne eines „guten“ Unterrichts. In em-
+pirischen Studien lassen sich für alle drei Merkmalsbereiche
+positive Wirkungen auf das Lernen und die Entwicklung der
+unterrichteten Schüler:innen im Sinne eines „effektiven“ Unter-
+richts nachweisen (z. B. Blömeke et al., 2022; Fauth et al., 2014;
+Kunter et al., 2013; siehe aber auch Praetorius et al., 2018).
+Dabei zeigen diese Studien, dass die drei Dimensionen unter-
+schiedliche Wirkungen entfalten: Während meist das Klassen-
+management und die kognitive Aktivierung einen direkten posi-
+tiven Einfluss auf das fachliche Lernen hatten (Fauth et al., 2019;
+Fauth et al., 2014; Keller et al., 2017; Kunter et al., 2013), war
+konstruktive Unterstützung besonders relevant für die Motivati-
+onsentwicklung der Lernenden (Fauth et al., 2019; Fauth et al.,
+2014; Kunter et al., 2013) und wirkt sich wohl eher indirekt auf
+das fachliche Lernen aus.
+ Wie Sie sicherlich schon bemerkt haben, betreffen die drei
+Qualitätsdimensionen zwar unterschiedliche Aspekte von Unter-
+richt, sie hängen aber dennoch zusammen. So gilt ein effektives
+Klassenmanagement oft als eine notwendige Bedingung, um
+überhaupt tiefergehende Lernprozesse im Sinne der kognitiven
+Aktivierung anregen zu können (s. Hattie, 2023; Seite 194). Ef-
+fektives Klassenmanagement dagegen funktioniert nur auf Basis
+einer konstruktiven Beziehung zwischen Lehrperson und den
+Lernenden, und genau die dafür notwendige Beziehungsarbeit
+ist Teil der Dimension konstruktive Unterstützung. Es macht also
+Sinn, sich qualitätvollen Unterricht als solchen vorzustellen, der
+alle drei Qualitätsdimensionen in hohem Maße umsetzt.
+ Eine wichtige Bemerkung zum Schluss: Die drei von uns be-
+schriebenen Tiefenmerkmale sind eine sparsame Beschreibung
+der psychologisch relevanten Lehr-Lern-Prozesse im Unterricht,
+und man kann sich viele weitere Merkmale von qualitätvollem
+Unterricht vorstellen, wie zum Beispiel die Qualität in Bezug auf
+fachliche Inhalte, die Qualität der Übungsaufgaben oder die im
+Unterricht vorgenommenen Bewertungsprozesse (Praetorius et
+al., 2020). Wir haben uns in diesem Buch auf diese drei Merk-
+malsbereiche beschränkt, weil sie sich sehr gut mit zentralen
+Theorien der Psychologie begründen lassen und in der Unter-
+richtsforschung empirisch sehr gut bewährt haben.
+
+ 121

@@ -1,6 +1,6 @@
-# Zwischenstandliste_Korrektur_Aufgabe 3_Überarbeitet.pdf
-Pfad: BW-A Sb1/Abgaben/Abgabe 3
-Id: 1cyMHcA6WjUi16w4i6BeWYwdPspISkFs9
+# Zwischenstandsliste (Stand 11.12.2026).pdf
+Pfad: Claude/Abgabe-Hinweise/BW-A Sb1
+Id: 143GaE9XQM9ExhsF9jAtfZfXp9AqmAfx5
 ## S1
 Matrikelnummer 1 2 3 4 5 Gesamt
 
@@ -24,7 +24,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
  8773001 Beissert WiSe 25/26 4
 
- 9100408 TN anerkannt 4
+ 9100408 PA Anrechnung 4
 
  8986368 PA Anrechnung 4
 
@@ -32,15 +32,13 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
  8834287 Hartig SoSe 26 4
 
- 9042476 TN anerkannt 4
+ 9042476 PA Anrechnung 4
 
  8236287 Hardy WiSe 23/24 4
 
- 5060508 benötigt keinen TN
-
  8778402 Beissert WiSe 25/26 4
 
- 9028092 TN anerkannt 4
+ 9028092 PA Anrechnung 4
 
  8760247 Frey WiSe 25/26 4
 
@@ -60,10 +58,10 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
  8551496 0
 
- 9049264 ok ok ok 3
-
  1
 ## S2
+9049264 ok ok ok 3
+
 8999557 ok ok ok 3
 
 9038420 ok ok ok 3
@@ -118,14 +116,14 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9031111 ok ok ok 3
 
+ 2
+## S3
 8980478 ok ok ok 3
 
 9041086 ok ok ok 3
 
 8897749 ok ok ok 3
 
- 2
-## S3
 9042900 ok ok ok 3
 
 9041482 ok ok ok 3
@@ -216,7 +214,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9053207 ok ok nb 2
 
-8795829 ok ok nb 2
+8795829 ok ok ok 3
 
 9026296 ok ok ok 3
 
@@ -232,12 +230,12 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9058794 ok ok ok 3
 
+ 4
+## S5
 8771908 ok ok ok 3
 
 8969040 ok ok ok 3
 
- 4
-## S5
 9036075 ok ok ok 3
 
 9033751 ok ok ok 3
@@ -290,6 +288,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8978398 ok ok ok 3
 
+ 5
+## S6
 8963288 ok ok ok 3
 
 9048605 ok ok 2
@@ -298,8 +298,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9042450 ok ok ok 3
 
- 5
-## S6
 9027561 ok ok ok 3
 
 9045042 ok ok ok 3
@@ -348,6 +346,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9042984 ok ok ok 3
 
+ 6
+## S7
 9027897 ok ok ok 3
 
 8962348 ok ok ok 3
@@ -360,8 +360,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9030734 ok ok ok 3
 
- 6
-## S7
 9036497 ok ok ok 3
 
 8984786 ok ok ok 3
@@ -406,6 +404,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9042997 ok ok ok 3
 
+ 7
+## S8
 8572262 0
 
 9036921 nb ok ok 2
@@ -422,8 +422,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9028948 ok ok ok 3
 
- 7
-## S8
 8741631 ok ok ok 3
 
 9005532 ok ok ok 3
@@ -444,7 +442,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9048845 nb ok ok 2
 
-4344959 ok ok nb 2
+4344959 ok ok ok 3
 
 9027011 ok ok ok 3
 
@@ -464,6 +462,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8921349 ok ok ok 3
 
+ 8
+## S9
 9035557 ok ok ok 3
 
 9077847 ok ok ok 3
@@ -484,8 +484,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8537757 ok ok ok 3
 
- 8
-## S9
 9030929 ok ok ok 3
 
 9102473 ok ok ok 3
@@ -522,6 +520,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9030846 ok ok ok 3
 
+ 9
+## S10
 9016376 ok ok ok 3
 
 9027392 ok ok ok 3
@@ -546,8 +546,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9057531 nb nb 0
 
- 9
-## S10
 9039469 ok ok ok 3
 
 9030705 ok ok ok 3
@@ -580,6 +578,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8976998 ok ok ok 3
 
+ 10
+## S11
 9060449 ok ok ok 3
 
 8883045 ok ok ok 3
@@ -608,8 +608,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8996361 ok ok ok 3
 
- 10
-## S11
 9031830 ok ok ok 3
 
 9039724 ok ok ok 3
@@ -638,6 +636,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9034662 ok ok ok 3
 
+ 11
+## S12
 8964540 ok ok ok 3
 
 8967046 ok ok ok 3
@@ -670,8 +670,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9039047 ok ok ok 3
 
- 11
-## S12
 9032358 ok ok ok 3
 
 8987547 ok ok ok 3
@@ -696,6 +694,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8795171 0
 
+ 12
+## S13
 9050446 ok ok ok 3
 
 9023703 ok ok ok 3
@@ -732,8 +732,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9034365 ok ok ok 3
 
- 12
-## S13
 9043907 ok ok ok 3
 
 9032176 ok ok ok 3
@@ -754,6 +752,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9091656 ok ok ok 3
 
+ 13
+## S14
 9028810 ok ok ok 3
 
 8926357 ok ok ok 3
@@ -794,8 +794,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9046755 ok ok ok 3
 
- 13
-## S14
 9029510 ok ok ok 3
 
 9028232 ok ok ok 3
@@ -812,6 +810,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8974978 ok ok ok 3
 
+ 14
+## S15
 9028162 ok ok ok 3
 
 9031281 ok ok ok 3
@@ -856,8 +856,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9025794 ok ok ok 3
 
- 14
-## S15
 8768397 ok ok ok 3
 
 8532512 ok ok ok 3
@@ -870,7 +868,9 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8979551 ok ok ok 3
 
-9095261 ok nb 1
+ 15
+## S16
+9095261 ok ok 2
 
 9034617 ok ok ok 3
 
@@ -918,8 +918,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9059340 ok ok ok 3
 
- 15
-## S16
 9039414 ok ok ok 3
 
 9050714 ok ok ok 3
@@ -928,6 +926,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9027152 ok ok ok 3
 
+ 16
+## S17
 9032824 ok ok ok 3
 
 9031421 ok ok ok 3
@@ -980,12 +980,12 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9038149 ok ok ok 3
 
- 16
-## S17
 8650849 ok ok ok 3
 
 9038657 ok ok ok 3
 
+ 17
+## S18
 8982597 ok ok ok 3
 
 9042773 ok ok ok 3
@@ -1042,8 +1042,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9027602 ok ok ok 3
 
- 17
-## S18
+ 18
+## S19
 9043473 ok ok ok 3
 
 8915766 ok ok ok 3
@@ -1084,7 +1084,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9033454 ok ok ok 3
 
-8557 034 ok ok nb 2
+8557 034 ok ok ok 3
 
 8299244 ok ok ok 3
 
@@ -1100,12 +1100,12 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8980858 ok ok ok 3
 
+ 19
+## S20
 9045899 ok ok ok 3
 
 9031348 ok ok ok 3
 
- 18
-## S19
 8986847 ok ok ok 3
 
 8429973 ok ok ok 3
@@ -1158,6 +1158,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9036963 ok ok ok 3
 
+ 20
+## S21
 9052383 ok ok ok 3
 
 7421318 0
@@ -1166,8 +1168,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9051513 ok ok nb 2
 
- 19
-## S20
 9037944 ok ok ok 3
 
 8906603 ok ok ok 3
@@ -1188,7 +1188,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9028456 nb ok ok 2
 
-9045787 ok ok 2
+9045787 ok ok ok 3
 
 8775571 ok ok ok 3
 
@@ -1216,6 +1216,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9026902 0
 
+ 21
+## S22
 8761695 ok ok ok 3
 
 9038925 ok ok nb 2
@@ -1228,8 +1230,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9027912 ok ok ok 3
 
- 20
-## S21
 8806279 ok ok ok 3
 
 9044566 ok ok ok 3
@@ -1274,6 +1274,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9030891 ok ok ok 3
 
+ 22
+## S23
 9073696 ok ok ok 3
 
 9031603 ok ok ok 3
@@ -1290,8 +1292,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9070161 ok ok ok 3
 
- 21
-## S22
 8911544 ok ok ok 3
 
 9050590 ok ok ok 3
@@ -1332,6 +1332,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9033300 ok ok ok 3
 
+ 23
+## S24
 9035049 ok ok ok 3
 
 8046703 ok ok ok 3
@@ -1352,8 +1354,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8989851 ok ok ok 3
 
- 22
-## S23
 9100185 ok ok ok 3
 
 7267934 ok ok ok 3
@@ -1390,6 +1390,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9059580 ok ok ok 3
 
+ 24
+## S25
 8994916 ok ok ok 3
 
 8985303 ok nb ok 2
@@ -1414,8 +1416,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9038897 ok ok ok 3
 
- 23
-## S24
 9039120 ok ok ok 3
 
 9041792 ok ok ok 3
@@ -1448,6 +1448,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9033058 ok ok 2
 
+ 25
+## S26
 9046250 ok ok ok 3
 
 9018859 ok ok ok 3
@@ -1476,8 +1478,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8984067 ok ok ok 3
 
- 24
-## S25
 8929949 ok ok ok 3
 
 9028191 ok ok ok 3
@@ -1506,6 +1506,8 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8537546 ok ok ok 3
 
+ 26
+## S27
 9037791 ok ok ok 3
 
 9037861 ok ok ok 3
@@ -1538,8 +1540,6 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8798961 ok ok ok 3
 
- 25
-## S26
 9046825 ok ok ok 3
 
 9049954 ok ok ok 3
@@ -1564,8 +1564,10 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8979618 ok ok ok 3
 
+ 27
+## S28
 9030578 ok ok ok 3
 
 9028414 ok ok ok 3
 
- 26
+ 28

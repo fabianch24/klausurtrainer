@@ -1,0 +1,539 @@
+{
+ "quelle": "e9b0d530b4112df7",
+ "art": 2,
+ "folien": 69,
+ "erstellt": "2026-12-16",
+ "modell": "gemini-3.6-flash",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Einführung in die Sprachwissenschaft",
+   "punkte": [
+    "Sitzung 9: Syntax II"
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 3,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick über Rückblick, Qualitative Valenz, Konstituenten/Satzarten, Topologisches Feldermodell und Ausblick."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Was bisher geschah",
+   "punkte": [
+    "Rückblick auf Sprachbegriff, Phonetik/Phonologie, Graphematik, Morphologie und Syntax.",
+    "Themen der Syntax: Konstituententests, Wortarten, Distribution, Phrasen und **Valenz**."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "Heute",
+   "punkte": [
+    "Inhalte: **Qualitative Valenz** (Kasus und thematische Rollen) sowie das **topologische Feldermodell** des Deutschen.",
+    "Literaturhinweise auf Dürscheid (2012) und Busch & Stenschke (2018)."
+   ]
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Aufgaben: Konstituenten",
+   "punkte": [
+    "Anwendungsbeispiele zur Überprüfung unterstrichener Wortfolgen."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Übungen: Ungrammatikalität",
+   "punkte": []
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Aufgaben: Lösungen",
+   "punkte": [
+    "Ergebnisse der Konstituententests (Umstellung, Ersatz, Frage) für die Beispielsätze."
+   ]
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Übungen: Konstituenten und Phrasen",
+   "punkte": [
+    "Ermittlung aller Konstituenten und Phrasen in Beispielsätzen.",
+    "Wichtige Regel: Der gesamte Satz, Einzelwörter und Objekte zum Verb bilden stets Konstituenten."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Übungen (Konstituenten)",
+   "punkte": [
+    "Wichtig: Der ganze Satz und alle Einzelwörter sind immer **Konstituenten**.",
+    "Alle Objekte zum Verb bilden auch immer eine **Konstituente** (z. B. *Neuigkeiten über die Nachbarschaft* zu *weiß*)."
+   ]
+  },
+  {
+   "von": 11,
+   "bis": 12,
+   "titel": "Gliederung: Qualitative Valenz",
+   "punkte": [
+    "Fokus auf den Abschnitt Qualitative Valenz (Valenz, Kasus, Thematische Rollen)."
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Valenz",
+   "punkte": [
+    "**Valenz**: Eigenschaft einer Konstituente (besonders Verb), Mitspieler an sich zu binden.",
+    "Einteilung: **intransitiv** (einwertig), **transitiv** (zweiwertig), **ditransitiv** (dreiwertig) und **nullwertig** (expletives „es“).",
+    "Rein quantitative Erfassung über die Zahl der Leerstellen."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 15,
+   "titel": "Qualitative Valenz",
+   "punkte": [
+    "Besetzte Leerstellen garantieren noch keine Grammatikalität.",
+    "Beispiele mit zweistelligen Verben (*reparieren*, *gefallen*, *gedenken*) zeigen Einschränkungen bei der Argumentwahl."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "Valenz: Gründe",
+   "punkte": [
+    "Zwei Gründe für qualitative Anforderungen: **Kasus** und **thematische Rollen**."
+   ]
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Gliederung: Kasus",
+   "punkte": []
+  },
+  {
+   "von": 18,
+   "bis": 19,
+   "titel": "Kasus",
+   "punkte": [
+    "Verben fordern spezifische Kasus: *reparieren* fordert **Akkusativobjekt**, *gefallen* **Dativobjekt**, *gedenken* **Genitivobjekt**.",
+    "Fazit: Neben der Leerstellenanzahl muss auch der Kasus stimmen."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Gliederung: Thematische Rollen",
+   "punkte": [
+    "Fokus auf das Unterthema Thematische Rollen."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Thematische Rollen",
+   "punkte": [
+    "Sätze können trotz korrektem Kasus semantisch fehlerhaft sein.",
+    "Verben regieren semantische Eigenschaften ihrer Argumente.",
+    "**Thematische Rollen** sind semantisch definiert."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Thematische Rollen",
+   "punkte": [
+    "Das Verb regiert nicht nur Anzahl und Kasus der **Argumente**, sondern auch semantische Eigenschaften.",
+    "Beispiele: *reparieren* (künstlicher Gegenstand als Objekt, Subjekt muss reparieren können), *gedenken* (Subjekt mit mentalen Zuständen), *gefallen* (Objekt zu ästhetischen Urteilen fähig).",
+    "In diesen Fällen führen die Konstituenten **thematische Rollen** aus, die semantisch definiert sind."
+   ]
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Qualitative Valenz: Kasus vs. Rollen",
+   "punkte": [
+    "Kasusverletzungen führen zu Ungrammatikalität.",
+    "Abweichungen bei thematischen Rollen führen zu semantischer Inakzeptabilität (Notation **#**), folgen aber syntaktischen Regeln."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 25,
+   "titel": "Gliederung: Konstituenten/Satzarten",
+   "punkte": [
+    "Fokus auf das Kapitel Konstituenten und Satzarten."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Konstituenten: Arbeitsdefinition",
+   "punkte": [
+    "**Konstituente**: kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung.",
+    "Syntaktische Funktionen: **Subjekt**, **Prädikat**, **Objekt**, **Adverb(iale Bestimmung)**, **Attribut**."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Klassifikation nach syntaktischer Funktion",
+   "punkte": [
+    "Analyse von Beispiel-Sätzen zur Bestimmung von Subjekt, Prädikat, Objekt, Attribut und Adverb."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Klassifikation nach syntaktischer Funktion",
+   "punkte": [
+    "Beispiel: *Der Bund der Steuerzahler veröffentlicht sein Schwarzbuch.*",
+    "*der Bund der Steuerzahler* = **Subjekt**, *der Steuerzahler* = **Attribut**.",
+    "*veröffentlicht* = **Prädikat**, *sein Schwarzbuch* = **Objekt**."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "Klassifikation nach syntaktischer Funktion",
+   "punkte": [
+    "Beispiel: *Der hier kaum bekannte Mann aus London hustet wegen eines Virusinfekts.*",
+    "*der hier kaum bekannte Mann aus London* = **Subjekt**, *hier kaum bekannte* = **Attribut**, *aus London* = **Attribut**.",
+    "*hier* = **Adverb**, *kaum* = **Adverb**.",
+    "*hustet wegen eines Virusinfekts* = **Prädikat**, *wegen eines Virusinfekts* = **Adverb**."
+   ]
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Gliederung: Zwischenstand",
+   "punkte": []
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Satzarten",
+   "punkte": [
+    "Syntaktische Funktionen können als (Neben-)Satz ausgedrückt werden:",
+    "**Subjektsatz**: Dass Kim gewonnen hat, freut mich.",
+    "**Objektsatz**: Dass Luca abgesagt hat, bedaure ich.",
+    "**Adverbialsatz**: Wenn Toni Witze erzählt... / **Attributsatz**: Die Frage, ob Mika... !"
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Nebensatz",
+   "punkte": [
+    "**Nebensatz**: Abhängiger Satz, der nicht alleine stehen kann (nur **Hauptsätze** können alleine stehen).",
+    "Nebensatz kann von anderem Nebensatz abhängig sein.",
+    "Der jeweils nächsthöhere Satz ist der **Matrixsatz**."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Verhältnis von NS und HS",
+   "punkte": [
+    "Gleichberechtigte Hauptsätze bilden eine **Parataxe** (asyndetisch = ohne Konjunktion, syndetisch = mit Konjunktion).",
+    "Abhängige Nebensätze sind **Hypotaxen**."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Interim Zusammenfassung",
+   "punkte": [
+    "Bisherige Themen: Wortfolgen, Konstituenten, syntaktische Rollen/Funktionen, Valenz und Satzarten.",
+    "Nächstes Thema: Das **topologische Feldermodell**."
+   ]
+  },
+  {
+   "von": 35,
+   "bis": 36,
+   "titel": "Gliederung",
+   "punkte": []
+  },
+  {
+   "von": 37,
+   "bis": 38,
+   "titel": "Position des finiten Verbs",
+   "punkte": [
+    "Sätze lassen sich in Strukturbäumen aus Konstituenten/Phrasen abbilden."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 40,
+   "titel": "Position des finiten Verbs im Deklarativsatz",
+   "punkte": [
+    "Beobachtung im deutschen Hauptsatz (**Deklarativsatz** / Aussagesatz).",
+    "Im Deklarativsatz geht genau eine Konstituente dem **finiten Verb** (**Finitum**) voran."
+   ]
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "Mögliche und unmögliche Wortabfolgen",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Gliederung",
+   "punkte": [
+    "Fokussierung auf Die Satzklammer im topologischen Feldermodell."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Position des (finiten) Verbs - Satzklammer",
+   "punkte": [
+    "Teile des **Verbalkomplexes** können im unabhängigen Satz diskontinuierlich auftreten.",
+    "Zwischen dem finiten Verb und den nicht-finiten Teilen (Präfixe, infinite Verbformen) können andere Konstituenten stehen.",
+    "Beispiele für Wortstellungsvarianten bei getrenntem Verbalkomplex."
+   ]
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "Position des (finiten) Verbs - Satzklammer",
+   "punkte": [
+    "Beispielsätze (21) und (22a-g) zur Stellung des **finiten Verbs** und der **Satzklammer** im Deutschen."
+   ]
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Satzklammer und Verbzweitstellung",
+   "punkte": [
+    "Verbalkomplex bildet eine **Satzklammer** aus **linker Satzklammer** (finites Verb) und **rechter Satzklammer** (restlicher Verbalkomplex).",
+    "Im Aussagesatz steht genau eine Konstituente im **Vorfeld** vor der linken Satzklammer.",
+    "Führt zur **Verbzweitstellung** (**V2**)."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Andere Stellungen",
+   "punkte": [
+    "Im Nebensatz steht das Verb am Ende.",
+    "In (Entscheidungs-)Fragesätzen steht das Verb am Anfang."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "V2 vs. Vfinal",
+   "punkte": [
+    "Deutsch hat eine gemischte Verbstellung (Verbzweit- vs. Verbendstellung).",
+    "Für viele syntaktische Tests werden im Deutschen Nebensätze herangezogen."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "Gliederung",
+   "punkte": [
+    "Fokussierung auf Die Felder im topologischen Feldermodell."
+   ]
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Topologische Felder",
+   "punkte": [
+    "**Vorfeld**: vor der linken Satzklammer (LSK).",
+    "**Nachfeld**: nach der rechten Satzklammer (RSK).",
+    "**Mittelfeld**: zwischen LSK und RSK.",
+    "LSK = finites Verb; RSK = Infinitiv, Partizip, abtrennbare Partikeln."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Topologische Felder",
+   "punkte": [
+    "Tabelle zum **topologischen Feldermodell** mit den Feldern **Vorfeld**, **LSK** (Linke Satzklammer), **Mittelfeld**, **RSK** (Rechte Satzklammer) und **Nachfeld**."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Füllung der Felder nach Satztypen",
+   "punkte": [
+    "Bei Deklarativsätzen ist das Vorfeld immer gefüllt.",
+    "In anderen Satztypen (Frage, Befehl, Nebensatz, Ausruf) sind die Felder unterschiedlich gefüllt."
+   ]
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "Entscheidungsfragen",
+   "punkte": [
+    "Leeres Vorfeld.",
+    "Finites Verb in der linken Satzklammer → **Verberststellung** (**V1**).",
+    "RSK enthält ggf. den nicht-finiten Teil des Verbalkomplexes."
+   ]
+  },
+  {
+   "von": 53,
+   "bis": 54,
+   "titel": "Imperativ",
+   "punkte": [
+    "Vorfeld meistens leer, kann aber gefüllt sein.",
+    "Verb im Imperativ in der LSK (**V1**).",
+    "RSK nimmt nicht-finite Teile wie abtrennbare Verbpartikeln auf."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Das Nachfeld",
+   "punkte": [
+    "Nachfeld wird oft durch Komplement- und Relativsätze gefüllt.",
+    "Im Mittelfeld sind solche Sätze markiert."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "Eingebettete Sätze",
+   "punkte": [
+    "Das Feldermodell kann auf den kompletten Satz sowie auf eingebettete Sätze angewendet werden."
+   ]
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Konjunktionen und Nebensätze",
+   "punkte": [
+    "Finites Verb und nebensatzeinleitende Konjunktion (dass, weil, ob) stehen in komplementärer Distribution.",
+    "Die Konjunktion besetzt die LSK, wodurch das finite Verb in der RSK steht.",
+    "Nebensätze können in bestimmten Kontexten alleine auftreten."
+   ]
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Nebensätze",
+   "punkte": [
+    "Selbstständige **Nebensätze**: **Konjunktion** besetzt die **LSK**, das **finite Verb** steht in der **RSK** (z. B. „Dass ich das noch erleben darf!“).",
+    "**Komplementäre Distribution** von **Konjunktion** und **Finitum** (z. B. „Wenn ich... hätte!“ vs. „Hätte ich...!“)."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Eingebettete Sätze im Feldermodell",
+   "punkte": [
+    "LSK ist durch Konjunktion oder finites Verb besetzt (nicht beides).",
+    "Einleitende Konjunktion in LSK bewirkt finites Verb in RSK → **Verbletztstellung**.",
+    "In der RSK kann ein ganzer Verbalkomplex stehen."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Ausrufe",
+   "punkte": [
+    "Exklamationen nutzen Verberst-, Verbzweit- und Verbendstellung.",
+    "Ausrufe können auch syntaktisch isoliert sein (z. B. 'Heidewitzka!')."
+   ]
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "Zusammenfassung Topologisches Feldermodell",
+   "punkte": [
+    "**LSK**: Finites Verb oder Konjunktion",
+    "**RSK**: Nicht-finiter Teil des Verbs oder finites Verb (in Nebensätzen)",
+    "**Vorfeld**: In Deklarativsätzen eine beliebig komplexe Konstituente",
+    "**Mittelfeld**: Verschiedene Konstituenten; **Nachfeld**: Vor allem Nebensätze"
+   ]
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick und Ausblick"
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Verschiedene Stellungen",
+   "punkte": [
+    "Unterscheidung in **Verbendstellung**, **Verberststellung** und **Verbzweitstellung**",
+    "Frage nach Ableitbarkeit aus einem Grundmuster oder gleichberechtigtem Nebeneinander"
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Drach’sche Regeln",
+   "punkte": [
+    "Idee von Drach (1937): Satzkonstruktionen auf wenige strukturelle Beziehungen zurückführen",
+    "Beziehungen: **Topikalisierung** (Vorfeld–Mittelfeld) und **Finitumvoranstellung** (zwischen Satzklammern)",
+    "Annahme: **Verbendstellung** liegt allen Strukturen zugrunde"
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Drach’sche Regeln: Schrittfolge",
+   "punkte": [
+    "Zugrundeliegend: Nebensatzstellung (**Verbendstellung**)",
+    "1. Schritt: **Finitumvoranstellung** in die LSK (für Entscheidungsfragen, Imperative)",
+    "2. Schritt: **Topikalisierung** (Voranstellung einer Konstituente ins Vorfeld)"
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Gliederung",
+   "punkte": [
+    "Überblick/Ausblick"
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Überblick Syntax",
+   "punkte": [
+    "Konstituententests, syntaktische Funktionen und Phrase-Typen (**NP**, **VP**, **AP**, **PP**)",
+    "**Rektion**, **quantitative Valenz** und **qualitative Valenz**",
+    "**Kasus**, **thematische Rollen**, topologisches Modell und **Drach’sche Regeln**"
+   ]
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Ausblick",
+   "punkte": [
+    "Nächste Sitzung behandelt die **Semantik**",
+    "Zeit für Fragen und Wiederholung zu **Morphologie** und **Syntax**"
+   ]
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Übungen",
+   "punkte": [
+    "Übungsaufgaben zur Analyse von **Kasus** in Beispielsätzen",
+    "Analyse von Sätzen im topologischen Modell und Bestimmung der zugrundeliegenden Wortfolge nach Drach"
+   ]
+  }
+ ]
+}

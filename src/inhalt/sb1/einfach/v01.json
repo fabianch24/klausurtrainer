@@ -1,24 +1,52 @@
 {
- "quelle": "3c6fc042238c4312",
+ "quelle": "7a512f6a6b950bc1",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
- "entfernt": 1,
+ "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Dieses Thema gibt dir einen ersten Überblick darüber, was du für dein weiteres Studium können musst. Du lernst das grundlegende Berufsbild von Lehrkräften kennen sowie die vier großen Bereiche der Bildungswissenschaften, also den wissenschaftlichen Disziplinen rund um Bildungs- und Erziehungsprozesse. Das hilft dir zu verstehen, welche Rolle du als spätere Lehrkraft einnimmst.",
+   "beispiel": "Im Studium lernst du, welche Aufgaben auf dich zukommen und nach welchen Vorgaben der Kultusministerkonferenz deine Ausbildung aufgebaut ist.",
+   "begriffe": [
+    {
+     "begriff": "Bildungswissenschaften",
+     "einfach": "Das sind die wissenschaftlichen Disziplinen, die sich mit Erziehung, Lernen und dem Schulsystem befassen."
+    }
+   ]
+  },
+  {
+   "id": "u2",
    "titel": "Lehrkräfte als „Fachleute für das Lernen“",
-   "kurz": "Lehrkräfte arbeiten als Fachleute für das Lernen von Kindern. Zu ihren Hauptaufgaben gehören die Planung, Organisation und die Reflexion, also das gezielte Nachdenken über den eigenen Unterricht. Ebenso gehören die Bewertung einzelner Schulkinder und die Evaluation, also die überprüfende Auswertung von Lernprozessen, dazu. Dies ist wichtig, damit Unterricht gezielt gestaltet und fair bewertet werden kann.",
-   "beispiel": "Eine Grundschullehrerin plant eine Unterrichtsstunde zum Lesen, teilt die Kinder in passende Gruppen ein und überprüft am Ende der Woche systematisch, welche Fortschritte erzielt wurden.",
+   "kurz": "Lehrkräfte sind Experten für das Lernen und haben vielfältige Aufgaben im Schulalltag. Sie müssen ihren Unterricht sorgfältig planen, im Klassenzimmer organisieren und im Nachhinein reflektieren, also kritisch überdenken. Für diesen Beruf reichen rein fachliche Kenntnisse nicht aus, weshalb auch pädagogische, psychologische und soziale Kompetenzen nötig sind.",
+   "beispiel": "Eine Lehrerin plant eine Mathematikstunde, führt sie durch, schätzt die Leistung der Kinder einzeln ein und überlegt nach dem Unterricht, was sie beim nächsten Mal besser machen kann.",
    "begriffe": [
     {
      "begriff": "Reflexion",
-     "einfach": "Das gezielte Nachdenken über den eigenen Unterricht und das eigene Handeln als Lehrkraft."
+     "einfach": "Das bedeutet, das eigene Handeln im Unterricht nachträglich genau zu überdenken und zu analysieren."
     },
     {
      "begriff": "Evaluation",
-     "einfach": "Die systematische Auswertung und Überprüfung von Lehr- und Lernprozessen."
+     "einfach": "Damit ist die systematische Untersuchung und Bewertung von Unterrichtsprozessen gemeint."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Was sind Bildungswissenschaften?",
+   "kurz": "Die Bildungswissenschaften untersuchen alles, was mit Lernen, Erziehung und Schule zu tun hat. Sie blicken dabei nicht nur auf die einzelnen Lernprozesse, sondern auch auf das gesamte Bildungssystem und seine Bedingungen. An der Universität gehören dazu Fächer wie Erziehungswissenschaft, Psychologie und Soziologie.",
+   "beispiel": "Forscher untersuchen, unter welchen gesellschaftlichen Bedingungen und mit welchen Methoden Grundschulkinder am besten Lesen lernen.",
+   "begriffe": [
+    {
+     "begriff": "Bildungssysteme",
+     "einfach": "Das sind die staatlichen Einrichtungen und Regeln, die festlegen, wie Bildung und Schule organisiert sind."
+    },
+    {
+     "begriff": "Bildungs- und Erziehungsprozesse",
+     "einfach": "Damit werden die Abläufe bezeichnet, durch die Menschen Wissen erwerben und in ihrer Entwicklung begleitet werden."
     }
    ]
   }

@@ -1,0 +1,868 @@
+# Magirius et al 2024 cut.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1qbL3jyn0moc9JCIsTB-eYtqey8-5puGl
+## S1
+Inhalt
+Vorwort . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+
+1 Einleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.1 Zielstellung des Bandes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.2 Einordnung in die Lern- bzw. Kompetenzbereiche des Deutschunterrichts 12
+1.3 Ästhetische Gegenstände . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+1.4 Schlussfolgerungen für Gespräche im Literaturunterricht . . . . . . . . . . . . . 22
+1.5 Zum Abschluss: Drei Thesen zu Unterrichtsgesprächen über Literatur . . . 24
+
+2 Vorliegende Konzepte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2.1 Einführung in das Kapitel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2.2 Das Vorlesegespräch und das Sehgespräch . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+ 2.2.1 Theoretische Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+ 2.2.2 Rolle der Lehrkraft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+ 2.2.3 Praktische Umsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+ 2.2.4 Problematisierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+ 2.2.5 Zum Weiterlesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+2.3 „Literarische Gespräche“ der Frankfurter Arbeitsgruppe um Valentin
+ Merkelbach . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+ 2.3.1 Theoretische Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+ 2.3.2 Rolle der Lehrkraft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+ 2.3.3 Praktische Umsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+ 2.3.4 Problematisierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+ 2.3.5 Zum Weiterlesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+2.4 Das Heidelberger Modell des literarischen Unterrichtsgesprächs . . . . . . . . 42
+ 2.4.1 Theoretische Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+ 2.4.2 Rolle der Lehrkraft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+ 2.4.3 Praktische Umsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+ 2.4.4 Problematisierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+ 2.4.5 Zum Weiterlesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+2.5 Das Forschende Literaturgespräch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+ 2.5.1 Theoretische Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+ 2.5.2 Rolle der Lehrkraft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+ 2.5.3 Praktische Umsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+ 2.5.4 Problematisierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+ 2.5.5 Zum Weiterlesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+2.6 Das Lernunterstützende Literaturgespräch . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+ 2.6.1 Theoretische Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+ 2.6.2 Rolle der Lehrkraft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+## S2
+6 Inhalt
+
+ 2.6.3 Praktische Umsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+ 2.6.4 Problematisierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+ 2.6.5 Zum Weiterlesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+2.7 Weitere Positionen und Konzepte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+
+3 Anwendungsbeispiele . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+3.1 Einleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+3.2 Anwendungsbeispiel für ein Vorlesegespräch . . . . . . . . . . . . . . . . . . . . . . . 65
+ 3.2.1 Hinführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+ 3.2.2 Textbeschreibung – Das Gold des Hasen . . . . . . . . . . . . . . . . . . . . . . . 66
+ 3.2.3 Was müssen die Lehrpersonen tun? . . . . . . . . . . . . . . . . . . . . . . . . . . 70
+ 3.2.4 Was müssen die Lernenden mitbringen? . . . . . . . . . . . . . . . . . . . . . . 72
+ 3.2.5 Vorgehen – kurz gefasst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+ 3.2.6 Geeignete Texte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73
+3.3 Anwendungsbeispiel für ein literarisches Gespräch nach dem
+ Heidelberger Modell . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+ 3.3.1 Hinführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+ 3.3.2 Textbeschreibung – Eine kaiserliche Botschaft . . . . . . . . . . . . . . . . . . . 74
+ 3.3.3 Was müssen die Lehrpersonen tun? . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+ 3.3.4 Was müssen die Lernenden mitbringen? . . . . . . . . . . . . . . . . . . . . . . 78
+ 3.3.5 Vorgehen – kurz gefasst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 79
+ 3.3.6 Geeignete Texte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 79
+3.4 Anwendungsbeispiel für ein Forschendes Literaturgespräch . . . . . . . . . . . 80
+ 3.4.1 Hinführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80
+ 3.4.2 Textbeschreibung – Der Löwe, der Fuchs und der Esel . . . . . . . . . . . . . 81
+ 3.4.3 Was müssen die Lehrpersonen tun? . . . . . . . . . . . . . . . . . . . . . . . . . . 84
+ 3.4.4 Was müssen die Lernenden mitbringen? . . . . . . . . . . . . . . . . . . . . . . 85
+ 3.4.5 Vorgehen – kurz gefasst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 85
+ 3.4.6 Geeignete Texte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 86
+3.5 Anwendungsbeispiele für Lernunterstützende Literaturgespräche . . . . . . 86
+ 3.5.1 Hinführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 86
+ 3.5.2 Textbeschreibung – Die Nacht, in der ich fliegen konnte . . . . . . . . . . . . 88
+ 3.5.3 Was müssen die Lehrpersonen tun? . . . . . . . . . . . . . . . . . . . . . . . . . . 92
+ 3.5.4 Textbeschreibung – Ausgestochen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+ 3.5.5 Was müssen die Lehrpersonen tun? . . . . . . . . . . . . . . . . . . . . . . . . . . 98
+ 3.5.6 Was müssen die Lernenden mitbringen? . . . . . . . . . . . . . . . . . . . . . . 100
+ 3.5.7 Vorgehen – kurz gefasst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
+ 3.5.8 Geeignete Texte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101
+## S3
+Inhalt 7
+
+4 Empirische Forschung zu Unterrichtsgesprächen über Literatur . . . . . . . . 103
+4.1 Einleitung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103
+4.2 Rekonstruktive Studien: Gesprächs- und Lernprozesse im Blick . . . . . . . . . 106
+ 4.2.1 Rekonstruktive Studien: Objekt- und Gegenstandsbereiche,
+ Erkenntnisziele und Erkenntnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . 106
+ 4.2.2 Beispiel: „Vertextungsverfahren“ in Unterrichtsgesprächen über
+ Literatur (Heller 2021a; 2021b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 109
+ 4.2.3 Ausblick auf eine eigene Forschungsarbeit:
+ „Vertextungsverfahren“ in einer Vorlesesituation im
+ Anfangsunterricht auffinden und typisieren . . . . . . . . . . . . . . . . . . . 111
+4.3 Kategorisierende Erforschung von Unterrichtsgesprächen . . . . . . . . . . . . . 114
+ 4.3.1 Kategorisierende Studien: Objekt- und Gegenstandsbereiche,
+ Erkenntnisziele und Erkenntnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . 114
+ 4.3.2 Beispiel: Umgang mit Leer- und Unbestimmtheitsstellen von
+ Schüler:innen im Anfangsunterricht (Rist 2022) . . . . . . . . . . . . . . . . 118
+ 4.3.3 Ausblick auf eine eigene Forschungsarbeit: Umgang mit
+ Unbestimmtheit in Bilderbuch-Gesprächen in der Sekundarstufe . 121
+4.4 Quantitative Forschung auf Ebene des Gesamtgesprächs . . . . . . . . . . . . . . 123
+ 4.4.1 Quantitative Studien: Objekt- und Gegenstandsbereiche,
+ Erkenntnisziele und Erkenntnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . 123
+ 4.4.2 Beispiel: ÄSKIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 129
+ 4.4.3 Ausblick auf eine eigene Forschungsarbeit: Prüfung von
+ Unterschieden zwischen von Lehrer:innen und von
+ Studierenden geleiteten Gesprächen . . . . . . . . . . . . . . . . . . . . . . . . . 131
+
+Literatur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135
+## S4
+38 Vorliegende Konzepte
+
+tung initiiert (vgl. z. B. Fuhrmann & Merklinger 2015, Jooß 2019, Wieler 2023) und wie
+Gesprächsformen nach dem didaktisch unerwünschten IRE-Schema vermieden wer-
+den können (vgl. Lingnau & Preußer 2021). Allerdings liegen den Publikationen zu-
+meist Einzelfallbeispiele mit erfahrenen oder geschulten Gesprächsleiter:innen, also
+Best-Practice-Beispiele, zugrunde, deren Übertragbarkeit auf andere Vorlesesituationen
+fraglich ist. Kruse (2016, 116) kommt infolge ihrer Beobachtungsstudie im Anfangsun-
+terricht zu dem Schluss, dass aus literaturdidaktischer Perspektive (auch) das gesprächs-
+förmige Handeln von Grundschullehrkräften beim Vorlesen als „dringend verbesse-
+rungsbedürftig“ einzuschätzen ist.
+
+2.2.5 Zum Weiterlesen
+Lingnau, Beate & Preußer, Ulrike. (Hg.) (2023). Anschluss- und Begleitkommunikation zu
+ literarischen Texten, SLLD-B Sprachlich-literarisches Lernen und Deutschdidaktik.
+ Bd. 10. doi: 10.46586/SLLD.263.
+Dieser Band versammelt – insbesondere in den ersten beiden Teilen, die sich auf die
+Vor- und Grundschule beziehen – verschiedene für die Praxis anregende Forschungs-
+beiträge zum Vorlesegespräch, welche die Herausforderungen und Potenziale des Vor-
+lesegesprächs auf der Grundlage empirischer Fallstudien veranschaulichen.
+
+2.3 „Literarische Gespräche“ der Frankfurter Arbeitsgruppe
+ um Valentin Merkelbach
+„Literarische Gespräche“ (Christ et al. 1995) sind – in der Weise, wie sie von der Frank-
+furter Arbeitsgruppe um Valentin Merkelbach zu Beginn der 1990er‑Jahre entwickelt
+wurden – dem „freien Austausch von Leseerfahrungen“ (ebd., 9) verpflichtet und ver-
+folgen neben auf Literaturverstehen bezogenen Zielen auch solche der Demokratie-
+erziehung (vgl. ebd.).
+ In einem literarischen Gespräch sollen zuvorderst die Erfahrungen der Teilneh-
+mer:innen mit einem literarischen Text thematisiert werden; das Gespräch hat gegen-
+über den Themenwünschen und Erörterungsbedürfnissen seiner Teilnehmer:innen
+demgemäß offen zu sein. Die Vermittlung literarischen Wissens zielt es hingegen ex-
+plizit nicht an (vgl. ebd.).
+ Das Verfahren stellt damit einen Gegenentwurf zum gelenkten „lernzielorientier-
+ten Interpretationsgespräch“ dar, in dem es laut der Frankfurter Arbeitsgruppe darum
+gehe, eine von der Lehrperson vorbereitete Textinterpretation nur nachzuvollziehen
+(Merkelbach 1995b, 135). In einem literarischen Gespräch ist die Lehrperson der Zu-
+rückhaltung verpflichtet – im Generellen und im Besonderen im Hinblick auf eigene
+interpretative Beiträge (vgl. ebd.). So soll verhindert werden, dass Schüler:innen in eine
+Verstehensrichtung gelenkt und/oder in ihren eigenen Verstehensansätzen einge-
+schränkt werden.
+## S5
+„Literarische Gespräche“ der Frankfurter Arbeitsgruppe um Valentin Merkelbach 39
+
+2.3.1 Theoretische Grundlagen
+Entstanden ist das Konzept im Rahmen eines universitären Kolloquiums „mit LehrerIn-
+nen zusammen, die (…) ein Aufbaustudium im Fach Deutsch absolvierten“ (Christ et al.
+1995, 10). Statt also ein Konzept innerhalb der universitären Literaturdidaktik zu entwi-
+ckeln und an Schulen zu propagieren, hat eine aus Forscher:innen und Lehrer:innen
+bestehende Gruppe das Verfahren gemeinsam hervorgerbacht. In Kolloquiumssitzun-
+gen wurden die Rahmungen des kommunikativen Handelns vereinbart und den skiz-
+zierten Prinzipien entsprechend literarische Gespräche geführt. Diese Gespräche wur-
+den gemeinsam geplant und nach deren Durchführung in der Gruppe reflektiert.
+ Bei der Genese des Konzepts wurde viel Wert auf Gleichberechtigung gelegt. Das
+Konzept beruht auf Vereinbarungen der Gruppe, nicht auf Vorgaben eines Mitglieds.
+Entsprechend nennt Merkelbach die sogenannte „Gesprächserziehung“ (Merkelbach
+1995a, 20) als einen bedeutenden theoretischen Bezugspunkt des Konzepts; deren zen-
+trales Ziel sei die Förderung von Demokratiefähigkeit (vgl. Christ et al. 1995, 9). Prägend
+erscheinen zwei Arbeiten: Rössners Untersuchung von vier Unterrichtsgesprächen zu
+literarischen Texten (1967) sowie Ritz-Fröhlichs Untersuchung mehrerer Unterrichtsge-
+spräche in der Grundschule (1977). Gemäß dem Zeitgeist der 60er‑ und 70er‑Jahre sind
+bereits die Studien dem Ideal der Schüler:innenorientierung verpflichtet; darüber
+hinaus bezieht sich Merkelbach v. a. auf Erkenntnisaspekte der Studien, die die Forde-
+rung der Arbeitsgruppe nach einer zurückhaltenden Rolle der Lehrer:innen stützen.
+Merkelbach kommt angesichts der genannten Arbeiten zu dem Schluss, dass man in
+einem schüler:innenorientierten sowie thematisch offenen „Miteinander-Sprechen
+über Literatur“ in der Schule weit kommen kann – insbesondere mit „gesprächserziehe-
+risch sensiblen und informierten LehrerInnen“ (ebd., 23).
+ Die theoretischen Bezüge, die Merkelbach (1995a) im Weiteren darlegt, sind vielfäl-
+tig. Nicht für alle dieser Bezüge ist für uns erkennbar, wie sie das von der Arbeitsgruppe
+entworfene Gesprächskonzept beeinflussten. Die argumentative Herleitung dessen,
+was im genannten Band als Konzept präsentiert wird, beginnt mit einer Kritik an der
+literaturwissenschaftlichen Interpretationspraxis, die als „ausschließlich schriftliche
+Kommunikation unter Fachleuten“ (ebd., 17) markiert ist. Dadurch bekomme die
+unmittelbare subjektive „Betroffenheit“ (ebd., 16) der Interpret:innen nicht den Raum,
+den sie benötige. Dies gelte nicht zuletzt für die Ausbildung von Literaturstudierenden:
+„Auch im germanistischen Pro- und Hauptseminar lernen Studierende Interpretieren
+als einsamen, über Sekundärliteratur vermittelten Lese-Akt“ kennen, das, was nicht vor-
+komme, sei der „unmittelbare Ausdruck und Austausch von Leseerfahrungen“ (ebd.,
+16). Mit dem Konzept des „literarischen Gesprächs“ wende er sich, so Merkelbach,
+bewusst gegen diese Schwäche des Literaturstudiums – in der Hoffnung, dass die
+„rezeptionsästhetisch und didaktisch interessierte Literaturwissenschaft an dem bishe-
+rigen Ausbildungsbetrieb etwas ändern wird.“ (Ebd., 17)
+ Zur Begründung des vorgeschlagenen Gesprächsverfahrens werden Arbeiten he-
+rangezogen, die in der – damals noch recht jungen – empirischen Rezeptionsforschung
+verortet sind (u. a. Frank & Stephan 1979, Hurrelmann 1987). Nach unserem Eindruck
+werden deren Erkenntnisse durchaus tendenziös bewertet, um als Stütze der Konzep-
+## S6
+40 Vorliegende Konzepte
+
+tion Verwendung zu finden; z. B., wenn behauptet wird, dass die erste Gesprächsphase
+nach Frank & Stephan (1979) – nämlich die „freie Aussprache“, der laut den Autoren die
+Phase der vertieften Textarbeit zu folgen habe – „die entscheidende produktive Phase
+des Interpretierens“ (Merkelbach 1995a, 32) sei, an der „die Lehrkraft moderierend, in-
+formierend und mitinterpretierend teilnimmt, und zwar insgesamt möglichst zurück-
+haltend, um den SchülerInnen den nötigen Spielraum für eine gemeinsame Sinnkons-
+tituierung zu lassen“ (ebd.).
+
+2.3.2 Rolle der Lehrkraft
+Im Band von Christ et al. (1995), in dem das Verfahren begründet wird, finden sich neben
+insgesamt sechs „Einzelanalysen“ (ebd., 5) literarischer Gespräche auch Beiträge, die
+„Folgerungen“ (ebd., 6) enthalten. Doch an keiner Stelle wird eine Zusammenführung
+der konzeptionellen Überlegungen zu einer umfassenden Darstellung des Gesamtkon-
+zepts vorgenommen. Genauso findet sich an keiner Stelle ein Abschnitt, in dem im
+Sinne einer Handlungsfolge beschrieben ist, wie eine Lehrperson ein literarisches Ge-
+spräch vorzubereiten und zu führen hat. Merkelbach (1995b) beginnt die Analyse eines
+Gesprächs zu Nachts schlafen die Ratten doch von Borchert allerdings damit, eine zentrale
+Frage des Kolloquiums zu benennen und deren Beantwortung darzulegen:
+
+ Kann unter den Bedingungen von Schule aus dem gelenkten, lernzielorientierten Inter-
+ pretationsgespräch ein tendenziell offenes werden? Wie müssen LehrerInnen sich verhal-
+ ten, wenn sie nicht mehr eine vorher erarbeitete Textinterpretation nur nachvollziehen
+ lassen, sondern die Verständigung der SchülerInnen über ihre Leseerfahrungen leiten
+ wollen? (Ebd., 135)
+
+Auf der Basis eigener Unterrichtserfahrungen sowie gesprächstheoretischer Erkennt-
+nisse habe man vereinbart, dass sich die Lehrperson in Gesprächen zu literarischen
+Texten auf Moderationstätigkeiten zu begrenzen und sich mit eigenen interpretativen
+Beiträgen zurückzuhalten habe; sie habe darüber hinaus auch abwegig erscheinende
+Interpretationsansätze zuzulassen. Sollte sie „Struktur- und Kontextwissen“ (ebd.) ver-
+mitteln müssen, sei dies deutlich zu markieren – damit dieses nicht als Interpreta-
+tionsansatz missverstanden werde.
+ Damit ist die Rolle der Lehrer:innen umrissen. Eine Struktur bzw. Phasenabfolge
+für literarische Gespräche wird hingegen nicht vorgegeben. Tatsächlich ist den Ana-
+lysen zu entnehmen, dass die meisten untersuchten Gespräche mit einem offenen Im-
+puls beginnen (z. B. „Fangt doch mal irgendwo an“ [Fischer 1995, 179]) und die Bear-
+beitung von Aufgaben an die Gespräche anschließt (z. B. das Spielen einer Szene aus
+dem literarischen Text [vgl. ebd., 187]).
+ In den meisten der im Band zusammengeführten Gesprächsanalysen wird die
+„Gesprächsrolle“ (Fuchs 1995, 81) der Lehrperson herausgearbeitet und in einem eige-
+nen Abschnitt dargestellt. Positiv wird von Seiten der Forscher:innen hervorgehoben,
+wenn „ein deutliches Bemühen, das in Gang befindliche Gespräch der SchülerInnen zu
+fördern“ erkennbar ist, statt „die eigene Textinterpretation durchzusetzen“ (Merkelbach
+1995b, 141), oder wenn die Lehrperson sich „wesentlich auf das Moderieren des Ge-
+## S7
+„Literarische Gespräche“ der Frankfurter Arbeitsgruppe um Valentin Merkelbach 41
+
+sprächs“ beschränke und sich als „Expertin für Literatur und als Mitinterpretin“ (ebd.,
+143) zurückhalte. Weniger wertschätzend wird kommentiert, dass eine Lehrperson
+eigene Beiträge „massiv“ (Fischer 1995, 199) äußere und im Hinblick auf die Schü-
+ler:innen anerkennend bemerkt, dass dies „den Gesprächsverlauf nicht zu sehr beein-
+flußt“ (ebd.) habe.
+ Es lässt sich zusammenfassen: Der Lehrperson kommt in der skizzierten Konzep-
+tion die Aufgabe der Moderation zu. Sie hält sich mit eigenen Interpretationsansätzen
+weitestgehend, mit Kontextinformationen weitgehend zurück. Die genannte Rolle
+wird vom Kollektiv der Forscher:innen im folgenden Sinne als Übergangsverhalten
+konstruiert:
+
+ Ziel eines solchen Gesprächskonzepts ist […], daß die Lehrperson allmählich als gleichbe-
+ rechtigte Mitinterpretin akzeptiert wird, deren Beiträge zwar ernst, aber keineswegs dog-
+ matisch genommen werden […]. (Merkelbach 1995b, 135)
+
+2.3.3 Praktische Umsetzung
+Wie bereits skizziert wurde, wird für literarische Gespräche weder ein Muster noch eine
+Phasenabfolge vorgeschlagen. Bereits deutlich geworden sein dürfte, dass ein solches
+Gespräch thematisch schüler:innenorientiert sein sollte und der Lehrperson möglichst
+wenige Redeanteile zukommen.4
+
+2.3.4 Problematisierung
+Sowohl das Modell als auch die Gesprächsanalysen durch das Forscher:innenteam
+wurden in der Disziplin deutlich kritisiert (vgl. z. B. Ivo 1996, Paefgen 1996, Wieler
+1998). Die Kritik entzündete sich v. a. an der zurückhaltenden Position der Lehrenden.
+Wieler (1998) bemerkt diesbezüglich:
+
+ Den institutionellen Zwängen und strategischen Verzerrungen des Gesprächs im Litera-
+ turunterricht können LehrerInnen offenbar am besten dann entgehen, wenn sie ‚mög-
+ lichst gar nicht mehr‘ mit den Schülern reden. (Ebd., 29)
+
+In der Reanalyse eines Gesprächs zu Nachts schlafen die Ratten doch, das Fischer (1995)
+zum erwähnten Band beiträgt, zeigt Wieler die Folgen eines solchen Handelns ein-
+drücklich. Ohne über verstehensrelevante Kontextinformationen zu verfügen, verortet
+ein Schüler die Handlung der (im zweiten Weltkrieg situierten) Kurzgeschichte in der
+„Zeit von Rittern“ (Fischer 1995, 183) – und dies „von der Lehrerin weitgehend unge-
+hindert“ (Wieler 1998, 30). Ein solches Handeln habe, so Wieler, mit privaten Literatur-
+gesprächen von Erwachsenen mit Kindern, an denen man sich offenbar orientiere,
+nichts zu tun (vgl. ebd.).
+ Wir sehen es als verdienstvolle Tätigkeit der beteiligten Forscher:innen und Leh-
+rer:innen an, ein solchermaßen schüler:innenorientiertes wie in seinem Anspruch de-
+mokratieförderliches Verfahren entwickelt sowie analytisch betrachtet zu haben. Kri-
+
+4 Es zeigt sich auch in den von der Arbeitsgruppe vorbereiteten Gesprächen, dass das nicht immer verwirklicht werden
+ kann.
+## S8
+42 Vorliegende Konzepte
+
+tisch möchten wir anmerken, dass weder die Zielsetzungen noch das Handeln der
+Lehrpersonen bei der Vorbereitung und Durchführung literarischer Gespräche so dar-
+gelegt sind, dass sie von Interessierten eindeutig nachvollzogen werden können. Dies
+mag damit zusammenhängen, dass die Forschenden sich einerseits der Idee einer
+Einsozialisation in diese Form des Gesprächs im Studium verpflichtet sahen (vgl.
+Merkelbach 1995a, 16), andererseits bewusst kein Handeln vorgeben, sondern Hand-
+lungsoptionen aufzeigen wollten.
+
+2.3.5 Zum Weiterlesen
+Christ, Hannelore, Fischer, Eva, Fuchs, Claudia, Merkelbach, Valentin & Reuschling, Gi-
+ sela (Hg.) (1995). „Ja aber es kann doch sein…“ In der Schule literarische Gespräche führen.
+ Frankfurt am Main u. a.: Peter Lang.
+In dem Band versammelt die Arbeitsgruppe nach einer Einleitung insgesamt sechs
+Einzelfallanalysen. Aus diesen leiten die Mitglieder Folgerungen für den Literaturun-
+terricht ab, die in sechs Beiträgen entfaltet werden.
+
+2.4 Das Heidelberger Modell des literarischen
+ Unterrichtsgesprächs
+Das Heidelberger Modell bezeichnet einen wirkmächtigen Ansatz der literaturdidakt-
+ischen Gesprächsforschung, der an der Pädagogischen Hochschule Heidelberg entwi-
+ckelt worden ist. Neben der „Ausdifferenzierung der von Hurrelmann und Ivo an-
+gebahnten hermeneutischen Begründung des Literarischen Unterrichtsgesprächs“
+(Mayer 2017, 46) liefert der Ansatz kommunikations- und sozialisationstheoretische Be-
+gründungen für eine Gesprächshaltung, die sich am Ideal der „freien Geselligkeit“
+(Härle 2004b, 148) orientiert. Bei einem solchen Gespräch begegnen sich alle Teilneh-
+mer:innen auf Augenhöhe. Ein literarisches Gespräch nach dem Heidelberger Modell
+zielt nicht auf die „Erarbeitung einer fixierten oder fixierbaren Interpretation“, sondern
+auf einen der Dialogizität und der Unerschöpflichkeit von Literatur gemäßen Umgang,
+der „Suchbewegungen des Verstehensprozesses einbezieht und die Irritationen und
+Brüche des Verstehens und Nicht-Verstehens […] berücksichtigt“ (ebd., 149). Hierzu ist
+erforderlich, dass „alle [am Gespräch] Beteiligten zu Partizipanten werden“ (Härle &
+Steinbrenner 2003, 15), wozu auch gehört, dass sich die Gesprächsleitung mit „[i]ndivi-
+duelle[n] authentischen Beiträge[n]“ (Härle 2014, 117) einbringt.
+
+2.4.1 Theoretische Grundlagen
+Die mit dem Heidelberger Modell assoziierten Positionen werden mit dem Anspruch
+vertreten, dass ein dieserart gestaltetes literarisches Gespräch nicht nur „eine methodi-
+sche Variante neben anderen“, sondern vielmehr „didaktisch notwendig[…]“ ist (Mayer
+2017, 46). Dieser Anspruch wird mit Bezugnahme auf verschiedene Theorien begrün-
+det und durch rekonstruktiv-empirische Arbeiten (vgl. Heizmann 2018, Mayer 2017,
+## S9
+Das Heidelberger Modell des literarischen Unterrichtsgesprächs 43
+
+Wiprächtiger-Geppert 2009) elaboriert. Im Folgenden stehen die literaturtheoretischen
+Begründungen im Fokus.5
+ Eine besonders zentrale Rolle kommt der Literaturtheorie Franks (1987) zu, der
+„die tiefe innere Verwandtschaft von [Schleiermachers, Erg. d. Aut.] Hermeneutik und
+Dekonstruktivismus vor allem bezüglich der Würdigung des Textes als lebendigem
+[sic] Organismus“ betont (Härle & Steinbrenner 2003, 3). Ausgehend von einem Litera-
+turbegriff der Romantik, nach dem Dichtung „verzehrende Sehnsucht und ewiges
+Streben“ ist (ebd., 2), wird auch das Verstehen literarischer Texte im Heidelberger Mo-
+dell als „ewiges und unendliches Streben“ (ebd.) aufgefasst. Dies steht konträr zu einer
+interpretatorischen Absicht, einen einzelnen, objektiven Textsinn – beispielsweise die
+zu entschlüsselnde Intention des Autors bzw. der Autorin – fixieren zu wollen, und ist
+in diesem Aspekt kompatibel mit Derridas Dekonstruktivismus und den von ihm be-
+schriebenen stets gleitenden Bedeutungen literarischer Texte.
+ Mit einem solchen Verstehensprozess ziele man weniger darauf ab, richtiges von
+falschem Verstehen zu unterscheiden. Stattdessen heißt „[b]esser verstehen […] hier in
+erster Linie[,] anders und reicher im Sinne von differenzierter [zu] verstehen“ (ebd., 4).
+Dazu ist es nötig, „Grenzen des Vertrauten“ zu überschreiten (ebd.). Dieses Über-
+schreiten wird wiederum mit Bezug auf Manfred Frank durch den Begriff der Divina-
+tion – via Aktualisierung Schleiermachers Hermeneutik – erläutert und von Härle und
+Steinbrenner (2003, 5) als diametral entgegengesetzt zu „argumentative[n] Sachaussa-
+gen“ oder „Schema-Abgleich[en]“ gedacht. Ein Überschreiten der Grenzen des Ver-
+trauten bedeutet jedoch explizit nicht, in ein grenzenloses Deuten abzugleiten. Härle
+und Steinbrenner wenden sich schließlich nicht nur gegen (starken) Intentionalismus,
+sondern auch gegen einen „wildgewordenen Subjektivismus“, der lediglich in der „lau-
+warmen Plörre des Beliebigen“ (ebd., 10) badet und/oder Erstverstehen verabsolutiert.
+ Laut Steinbrenner und Wiprächtiger-Geppert (2010, 2) lässt sich „literarisches
+Verstehen" als „gesprächsförmiger Prozess“ beschreiben, wenn man die genannten
+Literaturtheorien wie beschrieben miteinander verbindet. Deshalb liegt es nahe, solche
+Prozesse in einem Gespräch zu vollziehen. Dabei handle es sich nicht um ein Ge-
+spräch „über Literatur“, sondern „mit Literatur“ (Härle & Steinbrenner 2003, 17), das in
+„Irritationen, Differenzen und Nicht-Verstehen“ münden kann (Mayer 2017, 47). Einer-
+seits führen die Äußerungen der Gesprächsteilnehmer:innen zur Überschreitung der
+je eigenen Grenzen und folglich zur Divination in obigem Sinne. Andererseits gren-
+zen sie gemeinsam mit dem Text auch Deutungsspielräume ein. Idealerweise realisie-
+ren sich dadurch im Gespräch verschiedene Balancen, unter anderem zwischen einer
+„Disziplin des Textbezugs“ und einer Disziplin, die aus der „Achtsamkeit“ gegenüber
+den Gesprächsteilnehmer:innen und ihrer Interaktion untereinander „erwächst“ (Ivo
+1994, 262 f., für weitere Balancen vgl. auch Mayer 2017, 45).
+
+5 Lesesoziologisch und psychoanalytisch fundierte Bezüge auf „erfolgreiche [...] familiäre Lesesozialisation“ findet man bei
+ Härle (2004a, 112). Andernorts behauptet er (2004b, 143) mit Blick auf ein Gespräch mit Studierenden, „dass das gelin-
+ gende literarische Gruppengespräch offenbar die frühkindliche Gesprächssituation (nachvollziehend und kompensato-
+ risch) zu re-aktivieren in der Lage ist, wobei die Gruppe selbst eine mütterliche Funktion einnimmt, in der das Sprechen
+ und Hören bzw. Gehörtwerden archaische Sehnsüchte befriedigt.“
+## S10
+44 Vorliegende Konzepte
+
+2.4.2 Rolle der Lehrkraft
+Die Rolle der Lehrkraft in literarischen Gesprächen wird unter anderem mit dem „sys-
+temischen gesprächspädagogischen Bezugsrahmen das Vier-Faktoren-Modell der
+Themenzentrierten Interaktion (TZI)“ beschrieben (Härle & Steinbrenner 2003, 19).
+Auch hier ist eine Balance angestrebt – in diesem Fall zwischen 1) den einzelnen Indi-
+viduen, 2) der gesamten Gesprächsgruppe, 3) dem Verstehen des literarischen Textes
+sowie 4) den „institutionellen Rahmenbedingungen“ (ebd.). Wie wird diese Balance
+gewährleistet? Die Person, welche die Gesprächsleitung übernimmt, ist typischerweise
+die Lehrkraft. Sie sorgt für eine wertschätzende Atmosphäre, in der auch Schweigen
+und Rückzug erlaubt sind. Ferner beteiligt sie sich am Gespräch mit „authentischen
+Beiträgen“ (ebd). „Authentisch“ heißt, dass Verstehen, Nicht-Verstehen, Irritation, In-
+teresse, offene Fragen, Affiziertheit etc. in wahrhaftiger Weise kundgetan werden. Die
+Äußerungen resultieren also aus der tatsächlichen Wirkung des literarischen Textes
+(vgl. Härle 2014, 45). In ihrer Authentizität ist die leitende Person Vorbild für alle Ge-
+sprächsteilnehmer:innen. Diese Rolle wird mit Bezug auf die Theorie der TZI als parti-
+zipierende Leitung bezeichnet (vgl. Härle & Steinbrenner 2003, 20).
+ Die Schule ist selten ein Ort freier Geselligkeit – das ist den Forschenden bewusst,
+die das Heidelberger Modell entworfen haben. Die Lehrkraft ist in der Praxis nicht auf
+Augenhöhe mit den Lernenden. Die Gleichwertigkeit aller Gesprächsteilnehmer:innen
+wird demgemäß „als Ziel entworfen, nicht als Bedingung vorausgesetzt, muss aber
+doch als generativer Kern bereits der unerfahrensten Gruppe zugesprochen werden“
+(ebd.). Die institutionellen Rahmenbedingungen sollten ebenso wie die individuellen
+und geteilten (institutionellen) Vorprägungen im Gespräch für den Verstehensprozess
+fruchtbar werden, anstatt sie zu leugnen oder zu übergehen (vgl. Mayer 2017, 50). Die
+Aufgaben der Lehrkraft sind demnach äußerst anspruchsvoll. Sie trägt die „Verantwor-
+tung für den Lernweg und die Lernperspektiven“ (Härle 2014, 49). Ferner gestaltet sie
+den Gesprächsverlauf auch durch „gesprächsfördernde und gesprächsorganisierende
+Impulse“ (Steinbrenner & Wiprächtiger-Geppert 2010, 7). Ihre Funktion ist nicht die
+Mitteilung oder Überprüfung einer richtigen Interpretation: „[Die Lehrkraft] ist nicht
+Anwalt der Interpretation, sondern des Verstehensprozesses“ (Härle 2014, 51).
+
+2.4.3 Praktische Umsetzung
+Obwohl sich durchaus zentrale Schritte der Vorbereitung und der Durchführung
+benennen lassen (s. Kap. 3.3.5), liefert das Heidelberger Modell keinen Algorithmus,
+den man einfach abarbeiten könnte; kein Rezept, das gelingende Gespräche garan-
+tieren würde. Das Modell „steht vielmehr für eine bestimmte Haltung […] den Schü-
+ler:innen, dem Text und dem Gespräch gegenüber“ (Steinbrenner & Wiprächtiger-
+Geppert 2009, 6).
+ Diese Haltung müsse zu der obigen theoretischen Position passen, um die anvi-
+sierten Ziele zu erreichen, und sich schon in der Textauswahl durch die Lehrkraft zei-
+gen. Der Text und mögliche Verstehenspotenziale sollten reizvoll für alle Beteiligten
+des Gesprächs sein – auch für die Lehrkraft (vgl. ebd., 7). Als besonders vorteilhaft ha-
+ben sich „Gedichte und kurze Prosa-Texte“ erwiesen, die durch irreduzible Ambiguitä-
+## S11
+Das Heidelberger Modell des literarischen Unterrichtsgesprächs 45
+
+ten gemeinsame, unabschließbare Suchbewegungen anregen, ohne den Text bloß als
+Anlass für Gespräche über die „von ihm angesprochenen Themen“ zu gebrauchen
+(vgl. ebd.).
+ Zur Vorbereitung des Gesprächs können insbesondere in der Primarstufe Vor-
+übungen nötig sein, die von Ohlsen (2014) im Überblick dargestellt werden. Die Vor-
+übungen stärken die Gesprächskompetenzen der Lernenden und stimmen auf die
+„Offenheit des Literarischen Unterrichtsgesprächs“ ein (ebd., 338). Beispielsweise bie-
+tet sich eine „Übung zum aufeinander Eingehen“ in Kleingruppen an, bei der Ler-
+nende die Aussagen ihrer Mitschüler:innen „wiederholen und mit der eigenen Aus-
+sage […] verknüpfen“ (ebd.). Ein „Bilddiktat“, bei dem die Lernenden zu einem Text ein
+Bild malen und diese Bilder anschließend verglichen werden, soll zur Einsicht verhel-
+fen, dass ein Text auf jede:n Lesende:n anders wirkt (ebd.).
+ Das Gespräch findet üblicherweise im Stuhlkreis statt und beginnt mit einem
+Einstieg, in dem „der Rahmen und die Regeln auf einer Metaebene“ (Steinbrenner &
+ Wiprächtiger-Geppert 2009, 7) durch die Lehrkraft expliziert werden. Darüber hinaus
+sorgt die Lehrkraft für eine ruhige und einer möglichst freien Geselligkeit zuträglichen
+Atmosphäre.6 Die einzelnen Phasen des Gesprächs stellen Heizmann (2018) sowie
+Steinbrenner und Wiprächtiger-Geppert (2009, 11) ausführlich dar und sind in Kapitel
+3.3.5 dieses Bandes zu finden. Im Zentrum steht ein offenes Gespräch, in dem „ein
+möglichst freier Dialog“ geführt wird – „mit Bezugnahmen auf den Text und auf eigene
+Erfahrungen“ (ebd., 8). Der Abschluss sollte nach etwa 30 Minuten erfolgen, um den
+Rahmen einer Schulstunde nicht zu sprengen (vgl. Steinbrenner & Wiprächtiger-
+Geppert 2009, 7). Das Gespräch darf jedoch nicht abrupt oder vorschnell beendet wer-
+den. Um es von einer lehrer:innenzentrierten Unterrichtstunde abzugrenzen, sollte auf
+ein Melden und Aufrufen verzichtet werden. Das kann bei Gesprächen mit vielen Teil-
+nehmer:innen schwierig sein. Ferner erschweren große Gesprächsgruppen das Auf-
+einander-Eingehen. Heizmann (vgl. 2018, 64) hält für Klassengespräche in der Primar-
+stufe am Melden fest und schlägt vor, das Rederecht mit minimalinvasiven Gesten zu
+erteilen. Es kann auch von Vorteil sein, nur einen kleinen Teil der Lernenden in einen
+inneren Stuhlkreis zu bitten. In einem von Härle (2014, 117) geleiteten literarischen Ge-
+spräch an der Hochschule nahmen nur sieben von insgesamt 28 Studierenden des Se-
+minars teil, während die anderen das Gespräch von außen beobachteten. Nach dem
+literarischen Gespräch können die Beobachter:innen auf einer Metaebene zur Reflexion
+der Geschehnisse beitragen. Eine solche Aufteilung eignet sich insbesondere dann,
+wenn die Spezifika des literarischen Gesprächs nach dem Heidelberger Modell und der
+damit verbundene Verstehensprozess selbst zum Thema werden sollen. Dieses Vor-
+gehen ist insbesondere für die Ausbildung von Lehrkräften sinnvoll.
+
+6 Heizmann (2018, 63) empfiehlt, die Lernenden – in seinem Fall ebenfalls Schüler:innen der Primarstufe – mit der Be-
+ schreibung des Gesprächs als „Spurensuche“ und „Entdeckungsreise“ auf eine Tätigkeit als „Textforscher[:innen]“ einzu-
+ stimmen.
+## S12
+46 Vorliegende Konzepte
+
+2.4.4 Problematisierung
+Die eben erfolgten Erläuterungen zur Praxis des literarischen Gesprächs nach dem Hei-
+delberger Modell verweisen bereits auf Schwierigkeiten und Grenzen. So ist es nicht
+nur für Noviz:innen der partizipierenden Leitung äußerst herausfordernd bis kaum
+möglich, die institutionellen Gegebenheiten für den Verstehensprozess wie oben be-
+schrieben zu nutzen. Ferner sind viele Lernende durch den bisher von ihnen erlebten
+Literaturunterricht in einer Weise geprägt, die ein plötzliches Umstellen auf eine freie
+und zwanglose Kommunikationssituation massiv erschwert. Wenn man dieser Prä-
+gung wie Ohlsen (2014, 340) entgegenarbeitet, indem man den Lernenden vermittelt,
+dass „ihre Meinung genauso richtig und wichtig ist“ wie die der anderen Mitschü-
+ler:innen, wird eventuell über das eigentliche Ziel des Verfahrens hinausgeschossen.
+Gewiss ist allen Gesprächsteilnehmer:innen Wertschätzung entgegenzubringen – ers-
+tens aus zwischenmenschlichen Gründen, zweitens weil eine auf den ersten Blick ab-
+wegige Deutung den gemeinsamen Verstehensprozess anregen kann. Wenn jedoch alle
+Äußerungen gleich richtig sind, wird das Problematisieren von Überinterpretationen
+erschwert und das Falsifizieren von mit dem Text unvereinbaren Bedeutungszuschrei-
+bungen unterbunden. Dann kippt die Balance zwischen Text- und Schülerorientierung
+zu Ungunsten der oben genannten „Disziplin des Textbezugs“ (Ivo 1994, 262 f.).
+ Diese Gefahr wird in den theoretischen Begründungen und praktischen Hinwei-
+sen mitgedacht. Beispielsweise empfehlen Steinbrenner und Wiprächtiger-Geppert
+(2010, 8) „Impulse vorzubereiten, die eher auf den Text und seine genauere Wahrneh-
+mung zielen“. Härle und Steinbrenner (2003) unterscheiden zwischen „Gesprächsan-
+teilen“ und „Lehranteilen“, wobei erstere manchmal textanalytische Defizite aufdecken,
+die dann vornehmlich mit Letzteren behoben werden können. Dennoch erscheint uns
+die vom Text wegführende Imbalance im Konzept der partizipierenden Leitung in Kom-
+bination mit der „gewissen Wärme“ (Frank 1987, 92) angelegt, die Härle (vgl. auch
+2004b, 149) für literarische Gespräche als geboten erachtet. In dieser Situation würden
+Leiter:innen, die geäußerte Deutungen falsifizieren, wohl aus der Rolle fallen. Die ande-
+ren Gesprächsteilnehmer:innen verfügen jedoch häufig nicht über die nötigen textana-
+lytischen Fähigkeiten.7 Dieses Problem verschärft sich, wenn man wie Härle (2014, 61)
+das Einfordern von Textbelegen durch die Lehrkraft als „sachlich sinnlos und pädago-
+gisch kontraproduktiv“ beschreibt und betont, dass „sanktionsfrei[es] [Z]u[…]lassen“
+jeglicher „Äußerungen“ eine „[u]nverzichtbare Voraussetzung" für jedes literarische
+Gespräch wäre.
+ Ein verkürztes Verständnis der Rolle von Lehrpersonen, nach dem sie sich aus-
+schließlich mit abstinenter Moderation und authentischen Beiträgen am Gespräch be-
+
+7 Wiprächtiger-Geppert (2009, 279) betont, dass es gerade „Förder- und vermutlich auch Hauptschüler[n]“ nicht aus-
+ schließlich an den kognitiven Voraussetzungen mangelt, um textangemessen mit literarischen Texten umzugehen, son-
+ dern „institutionelle Faktoren hier eine Rolle spielen“. Wenn „beispielsweise“ Unterricht lediglich auf die „Nacherzäh-
+ lung“ literarischer Texte zielt, kann „die Idee einer symbolischen oder allegorischen Textinterpretation […] nur selten
+ realisier[t]“ werden (ebd.). In solchen Kontexten verändert sich auch die Rolle der Lehrpersonen. Diese sind in verstärktem
+ Maße gefordert, „Weltwissen ein[zu]bringen […], das für einen Zugang zum Text wichtig ist, wenn die Schülerinnen und
+ Schüler nicht darüber verfügen. Dazu gehört auch, dass sie entsprechende Fragen beantworten und korrigierend eingrei-
+ fen, wenn einzelne Schülerinnen oder Schüler Annahmen zum Weltwissen oder zum Text einbringen, die irreführend sind
+ oder sich eindeutig zu weit außerhalb des Textdeutungsrahmens bewegen.“ (Ebd., 285)
+## S13
+Das Forschende Literaturgespräch 47
+
+teiligen, beobachten wir darüber hinaus bei Studierenden in der ersten Ausbildungs-
+phase, wenn sie das Heidelberger Modell ausprobieren. Aus dem Bestreben heraus,
+für keinen Moment in den Modus des fragend-entwickelnden Unterrichtsgesprächs
+zu verfallen, ziehen sie eine Beliebigkeit des Verstehens vor, die oft weit hinter den
+Potenzialen des literarischen Textes zurückbleibt. Das Nicht-Verstehen wird dann
+nicht nur in den Verstehensprozess integriert, sondern bis zum Ende der Beschäfti-
+gung mit dem literarischen Text dem Verstehen gleichgestellt.
+
+2.4.5 Zum Weiterlesen
+Heizmann, Felix, Mayer, Johannes, Steinbrenner, Marcus (Hg.) (2020). Das Literarische Un-
+ terrichtsgespräch. Didaktische Reflexionen und empirische Rekonstruktionen. Baltmanns-
+ weiler: Schneider.
+Der Band versammelt konzeptionelle und empirische Beiträge zu Literarischen Unter-
+richtsgesprächen, die nicht (alle) auf das Heidelberger Modell beschränkt sind, jedoch
+zu dessen Weiterentwicklung beitragen.
+
+Heizmann, Felix (2023). Sprachbildung und literarisches Lernen in der Grundschule am
+ Beispiel von Textgesprächen. Eine Spurensuche. In Beate Lingnau & Ulrike Preußer
+ (Hg.), Sprachliches und literarisches Lernen in verschiedenen Gesprächsformen, SLLD(B)
+ 10, 56–78. https://omp.ub.rub.de/index.php/SLLD/catalog/view/263/240/1314
+In diesem Beitrag werden analog zu Heizmann (2018, 56) anhand von Literarischen
+Gesprächen in der Grundschule „alters- und entwicklungsspezifischen Denk-, Hand-
+lungs- und Sprachmuster […] rekonstruier[t] und [...] typisier[t]“.
+
+2.5 Das Forschende Literaturgespräch
+Das Konzept des „Forschende(n) Literaturgespräch(s)“ wurde von Hans Lösener ge-
+meinsam mit Ulrike Siebauer (2016) begründet. Lösener widmete sich in der Folge mit
+mehreren Kolleg:innen der Weiterentwicklung des Konzepts (vgl. Frank & Lösener
+2020, Lösener 2022, Lösener & Vellusig i. E.). Dem Konzept liegen zwei miteinander
+verbundene Überzeugungen zugrunde: Zum einen bedarf es einer Fragehaltung der
+Leser:innen gegenüber einem literarischen Text, um diesem einen Sinn zuweisen zu
+können; zum anderen ist ein solcher Sinn zwischen Text und Leser:innen anzusiedeln.
+ Demgemäß modellieren Lösener und Siebauer (2016, 187) Literaturverstehen
+einerseits als subjektiven Akt der Leser:innen. Für ein angemessenes Verstehen literari-
+scher Texte müsse andererseits die im Text auffindbare (und somit objektiv vorliegende)
+„wirksame Sinntätigkeit“ (ebd., 189) des Texts in den Blick der Leser:innen geraten.
+Forschende Literaturgespräche zielen darauf, eine Entwicklung von einer „primären
+subjektiven Texterfahrung“ hin zu deren „Präzisierung“ (ebd., 193) durch genauere
+Textwahrnehmung zu ermöglichen (vgl. auch Lösener & Vellusig i. E.).
+## S14
+52 Vorliegende Konzepte
+
+gen und -hypothesen im Fokus der Schüler:innen liegen. Auf der anderen Seite bedarf
+es der Fähigkeit zur didaktischen Analyse der Deutbarkeit bestimmter literarischer
+Texte im Rahmen ihrer literarischen Spielregeln (u. a. gattungsbezogen, vgl. Löse-
+ner & Vellusig i. E.). Den Fragen, die Schüler:innen anhand der Textbegegnung formu-
+lieren, kommt im Rahmen eines solchen Vorgehens eine große Bedeutung zu. Wie
+Schüler:innen mit Beeinträchtigungen in inklusiven Unterrichtssettings dabei unter-
+stützt werden können, solche zu formulieren und zu erörtern, ist u. W. bislang nicht
+modelliert worden.
+
+2.5.5 Zum Weiterlesen
+Frank, Jessika & Lösener, Hans (2020). Staunen als Methode. Zur Funktion der Frage in
+ forschenden Literaturgesprächen. In Ricarda Freudenberg und Marie Lessing-Sattari
+ (Hg.), Zur Rolle von Irritation und Staunen im Rahmen literarästhetischer Erfahrung.
+ Theoretische Perspektiven, empiriebasierte Beobachtungen und praktische Implikationen,
+ 71–90. Berlin: Peter Lang.
+Die Autorin und der Autor entfalten im Beitrag am Beispiel eines Gesprächs in einer
+Grundschulklasse die Ziele und den Verlauf eines Forschenden Literaturgesprächs.
+
+Lösener, Hans & Vellusig, Robert (i. E.) (2024). Literarische Erfahrung. Stuttgart: Reclam.
+ erscheint im Herbst 2024. (Manuskriptfassung, Zugriff im Mai 2024).
+Im Abschnitt zu Gesprächen im Literaturunterricht werden – ausgehend von der weit
+verbreiteten Überzeugung, dass es „im Gespräch über Literatur kein ‚Richtig‘ und kein
+‚Falsch‘“ (ebd.) geben dürfe – Prinzipien des Lehrer:innenhandelns in den einzelnen
+Phasen eines Forschenden Literaturgesprächs vorgestellt. Darüber hinaus werden
+unterschiedliche Fragequalitäten an Beispielen erörtert.
+
+2.6 Das Lernunterstützende Literaturgespräch
+Die Forschungsgruppe Magirius, Scherf und Steinmetz (2021; 2022; 2023a; 2023b;
+2024) entwickelte das Lernunterstützende Literaturgespräch durch Anwendung von
+Resultaten der Aufgabenforschung (Köster 2003, Winkler 2011, Heins 2017, Steinmetz
+2020, Zabka 2015; 2020) auf Unterrichtsmitschnitte. Das Konzept bezieht sich auf Ple-
+numsgespräche, die auf ein gemeinsames Nachdenken über den literarischen Gegen-
+stand und auf das Überwinden von Verstehenshürden abzielen.
+ Lernunterstützende Gespräche fungieren stärker als Lernmedium und sind weni-
+ger als Lernform aufzufassen (s. Kapitel 1.2). Grundlegend ist die Idee, dass Gespräche
+im Literaturunterricht dann zu einem Besser-Verstehen der Texte führen, wenn – mit
+Zabka (2015, 174) gesprochen – der Ansatz verfolgt wird, „gemeinsam Fehl- und Überin-
+terpretationen zu falsifizieren und den Bereich plausibler Deutungen positiv abzuste-
+cken“. Die Forschungsgruppe betont, dass dies einer Erkundung der Unabschließbar-
+keit literarischer Sinnbildung nicht im Wege stehe (vgl. Magirius, Scherf &Steinmetz
+2024 ). Darüber hinaus seien Lernunterstützende Gespräche nicht mit Fehlformen des
+## S15
+Das Lernunterstützende Literaturgespräch 53
+
+fragend-entwickelnden Unterrichtsgesprächs zu verwechseln, bei denen „eine Reduk-
+tion von Textkomplexität“, eine „Entproblematisierung von Textproblemen“, eine „Ver-
+eindeutigung von literarischer Polyvalenz“ oder eine „Beschneidung individueller
+Verstehenswege“ erfolgt (Magirius, Scherf & Steinmetz 2021, 2).
+
+2.6.1 Theoretische Grundlagen
+Literarische Texte stellen an ihre Leser:innen Verstehensanforderungen. Aus der Auf-
+gabenforschung ist bekannt, dass die Gefahr einer „wilde[n] Komplexitätsreduktion“
+(Köster & Lindauer 2008, 153) besteht, wenn Leser:innen diesen Anforderungen nicht
+gewachsen sind. Eine solche Reduktion liegt vor, wenn die Texte bei der Deutung auf
+eine Weise vereinfacht werden, die sich mit dem jeweiligen (mehrdeutigen) literari-
+schen Gegenstand kaum vereinbaren lässt. Was ist darunter zu verstehen?
+ Anhand von empirischen Unterrichtsdaten, die im Rahmen der GeföLit-Studien
+(Harwart & Scherf 2018, Harwart, Sander & Scherf 2020) zur Erforschung von Quali-
+tätsdimensionen gesprächsförmigen Literaturunterrichts entstanden, beobachteten
+Magirius, Scherf und Steinmetz (2021, 2022, 2023a, 2024), dass Schüler:innen der Se-
+kundarstufe I häufig Zusatzgeschichten erfinden, um kohärente mentale Modelle der
+Texte bzw. der Textwelt herzustellen. Wenn sie dabei zu ihrer Lesart im Widerspruch
+stehende Textelemente ignorieren oder die zu verstehende Geschichte überdecken,
+gehen sie zwar kreativ über den Text hinaus. Sie bleiben aber letztlich hinter dessen
+Verstehenspotenzialen zurück (vgl. dazu auch Kreft 1977, 378, Zabka 2004b, Frank &
+Lösener 2020). Die jeweiligen Verstehenshürden des Textes werden in diesen Fällen
+nicht überwunden, sondern eingeebnet. Die Grenze zum textfernen Spekulieren oder
+Missverstehen des Textes wird dann oftmals überschritten.
+ Die Forschungsgruppe möchte dazu anregen, einer typischen Problemsituation
+des Literaturunterrichts (vgl. Heins 2018, 35) aus dem Weg zu gehen, bei der Plenums-
+gespräche in textfernes „Spekulieren“ abdriften und dort verbleiben. Das ist insbeson-
+dere in Unterrichtsphasen kontraproduktiv, die dem gemeinsamen Prüfen und Be-
+gründen von Deutungsweisen dienen. Für diese Unterrichtsphasen empfehlen
+Magirius, Scherf und Steinmetz (2021) das Verfolgen sogenannter klärungswürdiger
+Fragen, die man an literarische Texte stellen kann. Ob eine Frage klärungswürdig ist,
+hängt von drei Kriterien ab: 1) Überprüfbarkeit, 2) Strittigkeit und 3) Klärungsbedarf.
+ Das wichtigste Kriterium ist die Überprüfbarkeit: Wenn keine Überprüfbarkeit
+vorliegt, kann die Frage nicht klärungswürdig sein. Magirius, Scherf und Steinmetz
+(2021) sprechen genau dann von Überprüfbarkeit, wenn die Möglichkeit besteht,
+potenzielle Antworten anhand des Textes zu stützen, anzufechten oder gar eindeutig
+zu verifizieren oder zu widerlegen. Überprüfbarkeit ist damit eine Eigenschaft von
+Antworten auf eine Frage. Beispielsweise könnte man in Bezug auf Goethes Erlkönig
+fragen, was sich vor dem Ritt ereignete, oder wo sich im Text nicht genannte Figuren –
+Mutter, etwaige Geschwister etc. – während der Handlung aufhalten. Die Antworten
+auf diese Fragen sind nicht überprüfbar (vgl. ebd., 4). Ob der Knabe den Ritt überlebt,
+lässt sich dagegen anhand des Textes überprüfen. Eine darauf gerichtete Frage erfüllt
+folglich das Kriterium der Überprüfbarkeit.
+## S16
+54 Vorliegende Konzepte
+
+ Mit diesem Kriterium soll sichergestellt werden, dass der Text nicht nur Anlass,
+sondern Gegenstand des Gesprächs ist, und auf diese Weise etwas über ihn gelernt
+werden kann. Das Kriterium der Überprüfbarkeit verlangt nicht, dass Antworten auf
+Fragen mithilfe des jeweiligen literarischen Textes eindeutig zu beantworten sind. Ge-
+rade bei literarischen Texten wird oftmals nur eingeschränkte Überprüfbarkeit vorlie-
+gen. Dann dienen Elemente des Textes als Indizien, die eine bestimmte Hypothese
+stützen können. Mit Blick auf den Erlkönig ließe sich fragen, ob der Erlkönig real ist.
+Einige Indizien, wie zum Beispiel der Umstand, dass der Vater ihn nicht sieht, spre-
+chen gegen eine Bejahung dieser Frage. Dennoch kann man sie nicht eindeutig vernei-
+nen. Auch in einem solchen Fall eingeschränkter Überprüfbarkeit gilt das Kriterium
+der Überprüfbarkeit als erfüllt.
+ Das zweite Kriterium lautet Strittigkeit. Eine Frage erfüllt genau dann das Krite-
+rium der Strittigkeit, wenn sie konkurrierende Antworten zulässt, „die sich nicht als
+eindeutig richtig oder eindeutig falsch qualifizieren lassen“ (ebd., 2). Zwei oder meh-
+rere Antworten können voneinander abweichen und im Gespräch in einen interpreta-
+tiven Wettstreit zueinander treten. Das kann zum Beispiel passieren, wenn zwei Inter-
+pret:innen unterschiedliche Bereiche des Weltwissens mit dem Text in Verbindung
+bringen, oder wenn sie verschiedene Textelemente zur Beantwortung der Fragen zu
+Rate ziehen. Bezogen auf den Erlkönig wäre folgende Frage strittig: Warum sieht nur
+der Knabe den Erlkönig? (Vgl. ebd., 3) Diese Frage kann man auf verschiedene Weisen
+beantworten. Erscheint der Erlkönig nur dem Knaben, weil er, wie der letzte Vers na-
+helegt, Vorbote des Todes ist? Oder sieht nur das Kind den Erlkönig, weil es im Fieber
+halluziniert? Besitzt nur das Kind die Empfindsamkeit, „die numinosen Mächte des
+Waldes“ (ebd.) wahrzunehmen – all diese Begründungen sind denkbar, auch wenn sie
+sich in ihrer Textangemessenheit unterscheiden.
+ Um strittige und überprüfbare Fragen zu beantworten, muss man oft zwischen
+den Zeilen lesen. Dabei ist es erforderlich, „die literalen Bedeutungspotenziale des Tex-
+tes“ (ebd., 3) zu überschreiten und Deutungsarbeit zu leisten. Eine Frage, die sowohl
+das Kriterium der Überprüfbarkeit als auch das der Strittigkeit erfüllt, ist klärungswür-
+dig. Da die Strittigkeit einer Frage aus der irreduziblen Ambiguität des Textes resul-
+tiert, ist mit Klären nicht gemeint, eine letztgültige Antwort zu finden, da es eine sol-
+che ja per Definition nicht gibt. Ein Gespräch kann dennoch zu einem Verstehensfort-
+schritt bzw. zu einem Besser-Verstehen führen. Dies kann auch bedeuten, dass den
+Gesprächsteilnehmer:innen die Mehrdeutigkeit eines Textes oder einer Textstelle erst
+im Prozess der vertiefenden Auseinandersetzung mit dem literarischen Gegenstand
+gewahr wird.
+ Da die bisherigen zwei Kriterien im Wesentlichen von der Beschaffenheit des lite-
+rarischen Gegenstandes abhängen, wird ein drittes Kriterium benötigt, dass die Ler-
+nenden in den Blick nimmt – Klärungsbedarf. Eine textbezogene Frage erfüllt genau
+dann das Kriterium des Klärungsbedarfs, wenn der Drang, diese zu klären, von den
+Schüler:innen ausgeht oder die Klärung der Frage für das Textverständnis der Schü-
+ler:innen unerlässlich ist. Neben den Fragen, die von den Schüler:innen gestellt wer-
+den, gibt es also zusätzlich (möglicherweise unstrittige) Fragen, die zwar von den Ler-
+## S17
+Das Lernunterstützende Literaturgespräch 55
+
+nenden nicht formuliert werden, deren Beantwortung aus Sicht der Lehrkraft aber
+wesentlich ist, um ein grundlegenden Verständnis zu sichern. Ein solches (oftmals
+eindeutig behebbares) Informationsdefizit auf Seiten der Lernenden verweist also
+ebenfalls auf Klärungsbedarf. Wenn eine Frage das Kriterium der Überprüfbarkeit
+und das des Klärungsbedarfs erfüllt, ist sie klärungswürdig.
+ Die Klärungswürdigkeit einer textbezogenen Frage resultiert aus den genannten
+Kriterien wie folgt: Eine Frage ist dann und nur dann klärungswürdig, wenn sie 1) über-
+prüfbar und klärungsbedürftig ist oder, wenn sie 2) überprüfbar und strittig ist oder,
+wenn sie 3) alle drei Kriterien erfüllt. Diese drei Fälle sind in folgendem Diagramm
+eingezeichnet.
+
+Abbildung 2: Drei Varianten der Klärungswürdigkeit
+
+Magirius, Scherf und Steinmetz (2023b) stellen nicht in Abrede, dass auch Fragen, die
+nicht überprüfbar sind, zu einer fruchtbaren Beschäftigung mit dem Text beitragen
+können. Solche Fragen stehen jedoch nicht im Fokus Lernunterstützender Gespräche –
+selbst wenn sie strittig und klärungsbedürftig sind (Schnittmenge X). Das sind z. B.
+Fragen über Umstände, die in einem Text nicht angedeutet werden – im bemühten
+Beispiel des Erlkönigs z. B. die Frage nach der Mutter des Knaben oder auch, was nach
+der Ankunft am Hof passiert. Zwar können etwaige Antworten gewiss kreativ sein – zu
+einer elaborierten Deutung des Textes tragen sie recht wenig bei (vgl. Magirius,
+Scherf & Steinmetz 2021, 5).
+ Da die Mehrdeutigkeit literarischer Texte eine spezifische Verstehensherausforde-
+rung darstellt und folglich einen genuin ästhetischen Lesemodus erfordert (s. Kap. 1.3
+und 1.4), kommt strittigen Fragen eine besondere Rolle zu: „Ein Verstehen, das auf die
+Bewältigung dieser literaturspezifischen Herausforderungen zielt“, wird von Magi-
+rius, Scherf und Steinmetz (2024, 6; vgl. auch 2023a und 2023b) „High-Level-Compre-
+## S18
+56 Vorliegende Konzepte
+
+hension (HLC)“ genannt. In Abbildung 2 umfasst das die Fälle 2 und 3. Das heißt aus-
+drücklich nicht, dass das Verstehen der literalen Textbedeutung und damit unstrittiger
+Sachverhalte zu vermeiden sei. Ein solches Verstehen, genannt „Low-Level-Compre-
+hension (LLC)“ (ebd.), ist stattdessen die Voraussetzung dafür, die Literarität des Ge-
+genstandes zu erkunden. Schließlich heißt besser lesen können „sich darüber klar zu
+werden, was alles unstrittig über einen Text festzustellen ist“ und wo der Text Deu-
+tungsspielräume eröffnet (Matuschek 2013, 21, vgl. auch Magirius, Scherf & Steinmetz
+2021, 2 f.).
+
+2.6.2 Rolle der Lehrkraft
+In Lernunterstützenden Gesprächen im eben erläuterten Sinne nehmen Lehrkräfte
+ihre Rolle als Expert:innen wahr und wirken auf das Gespräch inhaltlich ein. In Anleh-
+nung an die Aufgabenforschung kann man zwischen der Vorbereitung des Gesprächs –
+entspricht „task as plan“ (Winkler 2018, 27) – und der Leitung des Gesprächs durch die
+Lehrkraft – entspricht „task in process“ (ebd.) – unterscheiden.
+ Bei der Vorbereitung des Gesprächs dient eine didaktische Analyse des literari-
+schen Textes der Identifikation von Fragen, die sich – vom Gegenstand ausgehend –
+als klärungswürdig erweisen. Zusätzlich muss der Klärungsbedarf der Schüler:innen
+antizipiert werden. Darüber hinaus ist anzunehmen, dass die Lehrkraft mit zielgerich-
+teten Impulsen auch während des Gesprächsprozesses Verstehensunterstützung
+(Support i. S. von Steinmetz 2020) zu leisten hat, um einer Überforderung der Schü-
+ler:innen bei der Erörterung klärungswürdiger Fragen entgegenzuwirken. Steinmetz
+(ebd.) systematisiert für Aufgaben verschiedene Supportarten, die sich auch auf Ge-
+spräche übertragen lassen. Supportimpulse der Lehrkraft können wie „eine Art Gelän-
+der […] direkt am literarischen Gegenstand befestigt“ (ebd., 108) sein – wie zum Bei-
+spiel Hinweise auf wichtige Stellen im Text sowie Formulierungen von Sinnhypothe-
+sen oder Problemstellungen, die im Weiteren von den Schüler:innen zu prüfen bzw.
+zu bearbeiten sind. Es kann sich aber auch Impulse der Lehrkraft handeln, „die erst auf
+den Text gebracht“ werden müssen (ebd.), wie inhaltsbezogene Unterstützungen
+(„Weltwissen, Fakten-, Konzeptwissen“) sowie Hilfestellungen, die „Verfahren, Tech-
+niken und Strategien der Texterschließung“ (ebd., 105) oder auch die Spielregeln litera-
+rischer Kommunikation (vgl. Kämper-van den Boogaart & Pieper 2008) betreffen (vgl.
+Magirius, Scherf & Steinmetz 2023b, 16 ff.).
+ Die Aufgabe der Lehrkraft während des Gesprächs ist es zunächst, klärungswür-
+dige Fragen im Gespräch zu fokussieren. Gehen die klärungswürdigen Fragen nicht
+von den Schüler:innen aus, muss die Lehrperson versuchen, auf klärungswürdige Fra-
+gen hinzuleiten, bestenfalls indem sie z. B. durch Verweis auf auffällige Verstehens-
+hürden, Irritationsstellen oder Leerstellen bei den Schüler:innen kognitive Konflikte
+auslöst. Dabei hat sie ihre Impulse am Verstehensstand und -fortschritt der Lernenden
+adaptiv auszurichten. Dieses Handeln erlaubt es, ausgehend von kognitiven Konflik-
+ten ein gemeinsames Nachdenken und ein Zusammentragen von Textbeobachtungen
+zu initiieren.
+## S19
+Das Lernunterstützende Literaturgespräch 57
+
+ Gerade am Anfang des Gesprächs ist es sinnvoll, auf der Basis von klärungswürdi-
+gen Fragen ein Panorama von Lesarten einzuholen. Von diesen können dann im Ver-
+lauf des Gesprächs jene falsifiziert werden, die nicht mit dem Text vereinbar sind. Es
+wäre kontraproduktiv für das Textverstehen, wenn im gesamten Gespräch jede belie-
+bige Äußerung der Lernenden unabhängig von ihrer Passung zum Text Bestärkung
+erfährt. Stattdessen sollte die Lehrkraft selektiv Äußerungen bestärken und so zielfüh-
+rende Verstehenswege als verfolgenswert markieren. Dabei ist das „Ermöglichen von
+Diskussion […] ein unverzichtbarer Baustein“ im Gespräch über Literatur (Magirius,
+Scherf & Steinmetz 2021, 17). Insbesondere wenn strittige Fragen zur Debatte stehen,
+sollten die Lernenden die Möglichkeit bekommen, auf die jeweiligen Deutungsvor-
+schläge ihrer Mitschüler:innen Bezug zu nehmen.
+
+2.6.3 Praktische Umsetzung
+Die bisherigen Publikationen zu Lernunterstützenden Gesprächen gehen der Frage
+nach, welche Rolle die Lehrkraft in Unterrichtsgesprächen über Literatur idealerweise
+einnehmen sollte. Deshalb sind die Ableitungen zur praktischen Umsetzung auf diese
+soeben beschriebene Rolle bezogen. Bei der Vorbereitung eines Lernunterstützenden
+Literaturgesprächs steht die Identifikation klärungswürdiger Fragen durch die Lehr-
+kraft im Zentrum (vgl. Magirius, Scherf & Steinmetz 2023b, 19). Um diese dann wäh-
+rend des Gesprächs innerhalb der Lerngruppe beantworten zu können, unterstützt die
+Lehrkraft die Schüler:innen durch adaptive Impulse. Darüber hinaus regt sie zur ge-
+nauen Textwahrnehmung und zur Bezugnahme auf frühere Äußerungen an (vgl.
+ebd.). Letzteres dient dazu, den Schüler:innen Raum zur Diskussion zu eröffnen (vgl.
+ebd.). Was die Lehrperson vor und während des Gesprächs darüber hinaus zu berück-
+sichtigen hat, wird im vorliegenden Band in Kapitel 3.5 anhand von zwei konkreten
+literarischen Texten vertieft und präzisiert.
+
+2.6.4 Problematisierung
+Die Forschungsgruppe geht davon aus, dass die Anwendung ihrer Konzepte bei der
+Vorbereitung und Durchführung von Plenumsgesprächen der fachlichen Qualität
+(Hesse & Winkler 2022) von Literaturunterricht zuträglich ist. Der Fokus auf inhaltlich
+eingreifende Lenkung und auf Gegenstandsanalysen der Lehrkräfte, die dem Gespräch
+vorgelagert sind, könnte allerdings Textauseinandersetzungen im Unterricht beför-
+dern, die kontraintentional nahe am fragend-entwickelnden Unterrichtsgespräch mit
+den in Kap. 2.1 erwähnten Engführungen und Nebenwirkungen sind. Eventuell wird so
+ein Literaturunterricht befördert, bei dem die Schüler:innen trotz der Lenkung auf irre-
+duzible Ambiguitäten und damit verbundene strittige Fragen lediglich versuchen, die
+eine „richtige“ Deutung der Lehrkraft zu erraten.
+ Die Aufgabenforschung zeigt, dass Aufgaben mit Supportelementen dem Kom-
+petenz- und Autonomieerleben der Lernenden nicht abträglich sind. Ob diese Resul-
+tate auf Gespräche bzw. Gesprächsimpulse übertragen werden können und sich Ler-
+nende nicht am „Gängelband“ (Spinner 1992, 310) geführt fühlen, muss sich erst
+durch Unterrichtswirkungsforschung mit generalisierbaren Befunden erweisen. Fer-
+## S20
+58 Vorliegende Konzepte
+
+ner ist herauszufinden, ob die kognitive Ausrichtung Lernunterstützender Gespräche
+für Schüler:innen mit kognitionsbezogenem sonderpädagogischen Förderbedarf ge-
+eignet ist. Mit Wiprächtiger-Geppert (2009) ist davon auszugehen, dass in diesen Fäl-
+len Verstehensunterstützung durch die Lehrkraft eine zentrale Rolle spielt. Generell
+muss mit empirischer Forschung geprüft werden, ob die Modellierung des Textverste-
+hens mittels kognitionswissenschaftlicher Theorieimporte jenen „Problemsituatio-
+nen“ des Literaturunterrichts Vorschub leistet, die eine verstehensförderliche „sub-
+jektive Verstrickung im Prozess der Textbegegnung“ und „subjektive Anknüpfungs-
+punkte“ (Heins 2018, 36) vermissen lassen.
+ In der praktischen Anwendung der Konzepte sollte zudem bedacht werden, dass
+Fragen, die auf den ersten Blick zu einem Besser-Verstehen des Gegenstandes kaum
+beitragen können, in der dynamischen Gesprächssituation zu wertvollen Assoziatio-
+nen anregen können. Wie Akteur:innen der Praxis wissen, sind literarische Verste-
+hensprozesse nur eingeschränkt planbar. Dies gilt umso mehr für Gespräche über lite-
+rarisches Verstehen. Deshalb sind auch Fragen, die nicht den Anschein erwecken,
+klärungswürdig zu sein, nicht vorschnell zu verwerfen.
+
+2.6.5 Zum Weiterlesen
+Magirius, Marco, Scherf, Daniel, Steinmetz, Michael. (eingereicht): Lernunterstützende
+ Gespräche im Literaturunterricht – zu drei Varianten der Klärungswürdigkeit. In
+ Florian Hesse & Iris Winkler. (Hg.), Empirische Unterrichtsforschung in der Literatur-
+ didaktik – Perspektiven im Dialog, SLLD-B.
+In diesem Beitrag analysieren die Autoren eine Unterrichtsstunde anhand der ver-
+schiedenen Varianten von Klärungswürdigkeit – s. Abbildung 1 in Kap. 2.6.1.
+
+Magirius, Marco, Scherf, Daniel, Steinmetz, Michael (2024). Mehrdeutigkeit im Literatur-
+ gespräch gelingend bearbeiten. Literaturdidaktische Rahmungen, konzeptionelle
+ Ideen. Leseräume, 10, 1–19.
+Die Autoren zeigen in diesem Beitrag anhand „einer Fallstudie […], welche Formen
+lenkenden Gesprächshandelns eine gelingende Begegnung mit literarischer Mehrdeu-
+tigkeit ermöglichen – und welche Formen einer gelingenden Begegnung eher abträg-
+lich sind“ (ebd., 1).
+
+2.7 Weitere Positionen und Konzepte
+Mit den von uns skizzierten Konzepten (siehe Kap. 2.2 bis 2.6) konzentrieren wir uns
+auf eine Auswahl literaturdidaktischer Ansätze, welche den Diskurs zu literarischen
+Gesprächen in der Disziplin (siehe Kap. 2.1) exemplarisch abbilden soll. Die Auswahl
+ließe sich um weitere Positionen und Konzepte ergänzen – insbesondere, wenn man
+in Anschlag bringt, dass nicht nur in der deutschsprachigen Literaturdidaktik über Un-
+terrichtsgespräche zu Literatur publiziert wird.

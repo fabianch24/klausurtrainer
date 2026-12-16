@@ -1,5 +1,5 @@
-# Schilling-Sandvoß – Mit Musik die Sinne erfahren (zu VL 3).pdf
-Pfad: Claude/Literatur/Ästhetische Bildung
+# Schilling-Sandvoß – Mit Musik die Sinne erfahren (zu Vorlesung 3).pdf
+Pfad: Ästhetische Bildung/Vorlesungen/Vorlesung 03
 Id: 1YOX4NrqYo3oz0VQTd3-LeOew3q-euQ5H
 ## S1
 Vorbemerkung: Das Manuskript entspricht dem Wortlaut der Originalveröffentlichung,

@@ -1,0 +1,1677 @@
+# Fritsche et al. 2006 cut.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 1JwK2KN23upAQ6vvOLE-2_7WE3Y-8Kp_U
+## S1
+2 Konzeptionierung und Durchführung des Projekts zur eM-
+
+pirischen Erforschung der Wirkungen von Literaturunter-
+richtsmethoden
+
+2.1 Vorbereitung
+
+Wie schwierig in der Fachdidaktik allein schon die Erarbeitung
+eines Untersuchungsplans für empirische Forschung ist, zeigte
+sich darin, dass trotz gründlicher Vorbereitung und intensiver Be-
+ratung ein entsprechender Einzelantrag an die Deutsche For
+schungsgemeinschaft (DFG) zweimal abgelehnt wurde.
+Erfolgreich war schließlich der Antrag, ein Unterrichtsfor-
+schungsprojekt im Rahmen des DFG-Schwerpunktprogramm®
+„Lesesozialisation in der Mediengesellschaft“ durchzuführen. Aus
+arbeitstechnischen und vor allem finanziellen Gründen musste aller-
+dings der Umfang der geplanten Untersuchung stark eingeschränkt
+werden. Dies betraf zum einen die Anzahl der in das Projekt einbe-
+zogenen Schulklassen, LehrerInnen und Unterrichtsbesuche, ZUM
+anderen - und das war wesentlich — die vorgesehene „Methodentr!-
+angulation“, also die Verbindung quantitativer und qualitativer For-
+schungsmethoden, die bei dem begrenzten Umfang nicht mehr
+möglich war. Vor die Entscheidung gestellt, zunächst entweder ein©
+quantitative oder eine Qualitative Untersuchung durchzuführen, fiel
+die Wahl auf erstere, weil eine qualitative Untersuchung wohl eher
+
+noch später In kleinerem Maßstab (etwa in Form von Dissertationen)
+durchführbar erschien.
+
+War zunächst vorgesehen
+Untersuchung der
+einzubeziehen, so muss
+
+mindestens 30 Schulklassen in die
+Wirkung von Unterrichtsmethoden
+Be te diese Zahl also nun auf nur 20 (plus
+3, um mögliche Ausfälle während der Durchführungszeit ZU
+kompensieren) reduziert werden. Diese Reduktion erwies sich
+allerdings bei der Durchführung als ausgesprochen sinnvoll,
+weil während der mehrjährigen Vorbereitungszeit die Schü-
+lerzahl in Sachsen-Anhalt, wo das Projekt durchgeführt wurde,
+Aurückgegangen war, sodass insgesamt viel weniger
+Üblichernen Verfügung standen als ursprünglich angenommel
+
+se en quantitative Untersuchungen nur M
+12
+
+arbeit
+## S2
+cherweise arbeiten quantitative Untersuchungen nur mit Frage-
+bögen und/oder Tests, die an die Beteiligten versandt, dann zu-
+rückgeschickt und ausgewertet werden. Im Falle des geplanten
+Projekts ging es jedoch darum, in den Unterricht einzugreifen
+und diesen Unterricht zumindest sporadisch auch zu beobach-
+ten. Das machte es nötig, sich auf Schulen in einer Stadt (hier:
+Halle an der Saale) zu beschränken. Wegen der gegenüber dem
+Jahr 1999, als das Projekt erstmals geplant wurde, im Jahr
+2002, als es realiter begonnen wurde, deutlich reduzierten An-
+zahl von Schulklassen bedeutete es nun, dass fast die Hälfte
+aller in der Stadt vorhandenen 5. Klassen in die Forschung ein-
+bezogen werden mussten. Und es bedeutete damit zugleich,
+dass fast die Hälfte der in Halle in 5. Klassen Deutschunterricht
+erteilende Lehrerinnen” überzeugt werden mussten, sich an dem
+Unterrichtsprojekt zu beteiligen.
+
+2.2 Forschungsfragen und Zielsetzung
+
+Um die oben genannten Positionen, die in dem prinzipiellen Streit
+vertreten wurden, empirisch auf ihre Triftigkeit hin zu prüfen,
+wurden zwei Hypothesen formuliert, die in 5. bzw. 6. Klassen
+geprüft werden sollten:
+
+Hypothese 1:
+
+a) „Produktive“ Verfahren fördern das Verständnis von Texten;
+„analytische“ Verfahren fördern das Verständnis von Texten.
+
+b) Durch „produktive“ Verfahren wird das Verständnis der behan-
+delten Texte mehr gefördert als durch analytischen Umgang mit
+den Texten.
+
+? Es kann hier die weibliche Form gebraucht werden, weil tatsächlich alle be-
+teiligten Lehrkräfte Frauen waren. Dagegen handelt es sich, wenn hier von
+„Schülern“ gesprochen wird, sowohl um männliche als auch um weibliche
+Personen.
+
+13
+## S3
+Hypothese 2:
+
+vati er e-
+Durch „produktive“ Verfahren wird die eu Ener?
+höht, und die Schüler und Schülerinnen erwerben A unterricht
+Einstellung zum Lesen, zur Literatur und zum Literatu
+als durch analytischen Umgang mit den Texten.
+
+Ihte Ziel des
+Während die erste Hypothese sich auf das althergebrachte 2" för-
+Literaturunterrichts bezieht, nämlich das Deatwertäne seit
+dern, betrifft die zweite Hypothese einen Komplex, ee Litera-
+geraumer Zeit als Aufgabe des weiterführenden Lese- örderung“
+turunterrichts erkannt und mit dem Begriff der „Lesetö tivation
+bezeichnet worden ist; hier geht es also um die Lesemo
+
+1994,
+und die Einstellung zum Literaturunterricht (Hurrelmann
+Rosebrock 2003).
+
+Wegen der bekannten Motivati
+
+‚rschiede
+ons- und Kompetenzuntersc
+zwischen M
+
+sschwa-
+ädchen und Jungen sowie lesestarken und loss
+chen Schülern sollten beide Hypothesen im Hinblick " Tungeih
+gruppen differenziert werden: Profitieren Mädchen oder en dem
+leseschwache oder lesestarke Schüler besonders stark \ chied-
+einen oder anderen methodischen Vorgehen? Gibt es unters
+
+’ Igende
+liche Effekte bei den Teilgruppen? Es wurden deshalb folg
+Erkundungsfragen gestellt:
+
+Erkundungsfrage 1: Unter“
+Gibt es eine Wechselwirkung von Geschlecht und
+richtsmethode?
+
+Erkundungsfrage 2:
+Gibt es eine Wech
+
+. nter-
+selwirkung von Leseleistung und U
+richtsmethode?
+
+. >n der
+Um die Leseleistung zu ermitteln und damit die Teilgruppen.
+Lesestarken und Leseschw
+len Schülern zu Beginn de
+bzw. Textverstehenstest durchgeführt (gewonnen aus
+4/5, Mietzel&Willenberg 1996).
+
+1 al-
+» me je bei &
+achen bilden zu können, wurd
+
+in Lese“
+" Durchführungsphase (8- Be HST
+
+14
+## S4
+Das Ziel des Vorhabens bestand demnach darin, Effekte der Lite-
+raturunterrichtsmethoden auf a) Lernergebnisse und b) Einstellun-
+gen der Schüler zu untersuchen. Als Zeitraum wurde aus
+pragmatischen Gründen ein Jahr festgelegt, da das gesamte Pro-
+jekt bloß zwei Jahre umfassen konnte. Bei der Untersuchung ging
+es nur um eine quantitative Erhebung und Auswertung möglicher
+Methodeneffekte. Welches die Ursachen dafür sind, welche ande-
+ren Wirkungen über die erfassten hinaus sich ergeben, wie die
+Methoden bei einzelnen SchülerInnen wirken, welche Rolle ande-
+re interagierende Faktoren und Instanzen dabei spielen (neue Me-
+dien, Peergroup, Familie, Sozialstatus, Selbstwerterleben usw.)
+diese und weitere wichtige Fragen, auch nach möglichen unter-
+schiedlichen Wirkungen verschiedener hier pauschal zusammen-
+gefasster „produktiver“ Verfahren, könnten, wie gesagt, nur in
+späteren qualitativen Untersuchungen (mit detaillierter Unter-
+richtsbeobachtung sowie Interviews) erforscht werden. Für solche
+qualitative Untersuchungen sollte die quantitative Studie insofern
+eine Voraussetzung bilden, als durch sie nicht nur die generelle
+Frage beantwortet werden dürfte, ob es überhaupt Methodeneffeck-
+te gibt, sondern auch, in welcher Teilgruppe SchülerInnen zu fin-
+den sein könnten, bei denen — wegen größtmöglicher Differenz —
+eine qualitative Untersuchung besonderen Erfolg verspräche (
+te Informanten“, Merkens 1997).
+
+„BU-
+## S5
+z ie bei
+2.3 Forschungsprogramm, dessen Veränderungen sow
+der Durchführung gemachte Erfahrungen
+
+: un: >i Phasen:
+Die gesamte Untersuchung gliederte sich in drei Pha
+
+1. Halbjahr:
+
+Vorbereitung
+
+(1.9.02 -31.1.03) |
+
+a) Erstellung und Erpro-
+bung der Fragebögen
+und Lesetests,
+
+b) Auswahl der Lehr-
+kräfte und Klassen,
+
+©) Schulung der Lehr-
+kräfte,
+
+d) Durchführung des
+Lesetests und der Fra-
+gebogenerhebung
+
+lau |
+
+Die Vorberei tungsphase
+wenngleich die Mühen, d
+
+1.
+
+2. und 3. Halbjahr:
+
+Durchführung
+
+(1.2.03 - 1.1.04)
+
+a) Unterrichtsbeobach-
+tung (zufällig ausge-
+wählte
+Literaturstunden),
+
+b) Durchführung von
+Verständnistests nach
+den Unterrichtseinhei-
+ten,
+
+€) Auswertung der
+Verständnistests
+
+—_——_
+
+EN ee
+
+Il.
+
+4. Halbjahr:
+swertung
+
+er -30.11.04)
+
+a) Durchführung a
+abschließenden Fr
+gebogenerhebunee
+
+b) Auswertung det
+gebogenerhebung, «
+
+c) Vergleich der Erg
+nisse der a
+hungs- un!
+Verglichsklssen
+
+d) Abschlussbericht}
+Publikation der E
+
+FE ssehen,
+(1.) verlief weitgehend wie ie
+er zeitliche Aufwand und die
+
+für nötl-
+
+} . Be -den die -
+8© Energie wesentlich größer waren als gedacht: Es wur
+
+schon vor der Proj
+wahl, Festlegung d
+
+schen Vorbereitungen
+getroffen, es wurden di
+°S wurden die Unters
+Ständnis, Fragebogen z
+wickelt und in einigen
+teilnahmen, erprobt sow
+
+Onsphase in den Unte
+und es wurden die
+tet (zur Detailvorber.
+Suchungs- als auch
+Artefaktgefahren be
+
+Lehrkräft
+
+uchungsinstrumente
+
+16
+
+aus”
+i ichen (Textaus
+ektphase begonnenen - inhaltlichen (
+er Unterrichtsverfahren u. ä. \ ‚verfah
+(einschließlich Genehmigungs ominie
+© Schulklassen und Lehrkräfte n
+
+:satori-
+organisa
+
+) und org ven)
+
+rt,
+
+cEVet-
+(Test zum Lesev®
+
+- ent-
+u Einstellungen usw.) gefunden BE one
+Klassen, die nicht an der Untersu‘ enti-
+ie unmittelbar vor Beginn der ee
+rsuchungs- und Vergleichsklassen en nhefelz
+e in einem allgemeinen Sinn “ m
+eitung S. u.), und zwar sowohl in a sollten
+
+in den Vergleichsklassen. ee i
+
+i der Untersuchung vermieden werden,
+
+ter-
+
+die
+## S6
+dadurch entstehen können, dass die einen Lehrkräfte ihren Unter-
+richt motiviert und überzeugt durchführen, die anderen nur
+pflichtgemäß: „Versuchsleitereffekt“.
+
+Die Aufteilung der Lehrerinnen auf die beiden Methoden gestalte-
+te sich relativ unproblematisch, da sie sich überraschenderweise
+von selbst in etwa je zur Hälfte für die eine bzw. die andere Me-
+thode entschieden, nachdem die Methoden umrissen worden wa-
+ren. Dadurch dürfte gewährleistet worden sein, dass der Unterricht
+nach beiden Methoden durch engagierte und von der Methode
+überzeugte Lehrerinnen durchgeführt wurde.
+
+Die Durchführungsphase (11.) erwies sich demgegenüber als prob-
+lematisch; hier ergaben sich verschiedene Veränderungen:
+
+Erstellen von Unterrichtskonzepten und Lehrerfortbildung
+Geplant war, die Lehrkräfte in der Vorbereitungsphase grundsätz-
+lich über die einzusetzenden Methoden zu informieren und ihnen
+dann nur die jeweils zu behandelnden Texte zu nennen, also ge-
+wissermaßen die beiden Konzepte „produktive Verfahren“ und
+„analytische Verfahren“ grob zu operationalisieren und dann auf
+ausgewählte Texte anwenden zu lassen. Diese Form von Kon-
+zeptoperationalisierung reichte jedoch bei weitem nicht aus. Viel-
+mehr erwies es sich als nötig, während der Interventionsphase
+sowohl für die Untersuchungs- als auch für die Kontrollklassen
+detaillierte Unterrichtsentwürfe (bis hin zu — freilich unverbindli-
+chen — Zeitangaben für einzelne Unterrichtsphasen und
+aufgaben) zu erstellen und diese nicht nur in schriftlicher Form
+den Lehrerinnen zu geben, sondern sie auch noch jeweils ausführ-
+lich mündlich zu erläutern. Anderenfalls wäre der Unterricht in
+den Klassen überhaupt nicht mehr vergleichbar gewesen und hätte
+wohl auch nicht immer den Methoden entsprochen, das heißt, das
+Ziel des Methodenvergleichs wäre nicht erreichbar gewesen. Es
+zeigte sich dabei, dass die Lehrerinnen in dieser Klassenstufe nicht
+gewohnt waren, reinen Literaturunterricht zu geben, sondern dass
+sie diesen üblicherweise mit anderen Bereichen des Deutschunter-
+richts (Aufsatz, Grammatik usw.) verbinden. Außerdem bereitete
+
+17
+## S7
+es ihnen natürlich Mühe, analytische und produktive Methoden
+weitgehend zu isolieren, da sie sie normalerweise mehr oder we-
+niger stark kombinieren. Trotz der intensiven Vorarbeit und Vol-
+bereitung wurde in einigen Klassen hin und wieder solche
+Methodenverbindung dann praktiziert, wenn dies nicht nur der
+Gewohnheit der Lehrerin, sondern auch ihrer Überzeugung vom
+pädagogisch Richtigen entsprach, da natürlich das Wohl der Schü-
+ler grundsätzlich Vorrang vor wissenschaftlichen Zielen hat. .
+Anders als geplant mussten also detaillierte Unterrichtsentwürfe
+erstellt werden. Dabei kam es uns nicht auf Originalität der Auf“
+gaben an, sondern um der ökologischen Validität des Projekts wil-
+len sollten gerade gängige Aufgaben gestellt werden, wie sie 1M
+Unterricht sonst auch vorkommen. Vor jeder Unterrichtseinheit
+musste dann ein Treffen mit allen Lehrerinnen durchgeführt wel”
+den, das den Charakter einer Fortbildungsveranstaltung annahm
+und auch als solche vom Schulamt anerkannt wurde’. Die Erarbei-
+fung und Vermittlung der Unterrichtskonzepte war somit die erste
+große Aufgabe in der Phase der Durchführung.
+
+Unterrichtsbesuche i
+
+Ein weiteres Problem ergab sich bei den vorgesehenen Hospitatl0“
+nen, die den Zweck hatten festzustellen, in welcher Weise die Un-
+terrichtskonzepte realisiert und vor allem ob die Methoden in der
+gewünschten Weise angewendet wurden. Obwohl genügend stU”
+dentische Hilfskräfte für diese Unterrichtsbesuche zur Verfügung
+standen, gab es erhebliche Probleme, weil häufig Stunden umge“
+legt wurden, ausfielen oder vertreten wurden oder der Literaturun-
+terricht aus anderen Gründen nicht stattfinden konnte.
+Erkrankungen von Lehrerinnen und schulinterne Änderungen €T-
+schwerten die Hospitationen in einem vorher nicht vorausgesche-
+nen Umfang. Zwar wurden de facto dann doch fast alle Klassen in
+
+re EHE
+Lehrkräfte in Sachsen-Anhalt sind verpflichtet, pro Schuljahr 8 Stunden Fort-
+bildung nachzuweisen. Diese Verpflichtung konnte sowohl im Schuljahr
+2002/2003 als auch im Schuljahr 2003/2004 durch die Teilnahme an den zwel-
+stündigen Vor- und Nachbereitungstreffen vollständig erfüllt werden.
+
+18
+## S8
+jeder Unterrichtseinheit mindestens einmal besucht, aber diese
+Hospitationen hatten notwendigerweise eher den Charakter von
+Stippvisiten als den einer verlässlichen Unterrichtskontrolle oder
+gar -beobachtung. Eine solche ist bei einer quantitativen Untersu-
+chung, an der über 20 Schulklassen teilnehmen, offenbar illuso-
+risch, es sei denn, man betreibt einen Aufwand, der sowohl
+finanziell als wohl auch pädagogisch fragwürdig wäre. Dennoch
+wurden die fokussierten Beobachtungen protokolliert, in eine
+standardisierte Form gebracht und bei der weiteren Unterrichts-
+planung berücksichtigt.
+
+Eine besondere Schwierigkeit entstand dadurch, dass sich die
+Durchführungsphase aus pädagogischen Erwägungen heraus über
+den Schuljahreswechsel (von der 5. zur 6. Klasse) erstreckte. We-
+gen Wegzug und Nichtversetzung war die Zahl der an der Unter-
+suchung teilnehmenden Sechstklässler geringer als die der
+Fünftklässler. Zu diesem Zeitpunkt wurden auch mehrere Lehre-
+rinnen aus der Förderstufe in die Grundschule versetzt, was aller-
+dings in einem Fall bei einer am Projekt beteiligten Lehrerin
+verhindert werden konnte.
+
+Insgesamt erwies sich das Vorhaben, in über zwanzig Parallelklas-
+sen nicht nur den Literaturunterricht zu erfassen, sondern ihn in-
+haltlich und methodisch zu bestimmen, als immens schwierig und
+konnte nur durch die Hilfsbereitschaft des Schulamts, vor allem
+aber durch großes Entgegenkommen und Engagement der
+beteiligten Lehrerinnen und durch unzählige Gespräche, Telefo-
+nate und informelle Treffen der Projektmitarbeiterinnen mit den
+Lehrkräften realisiert werden.
+
+19
+## S9
+Feststellung des Textverständnisses und der Lernerfolge
+
+Von den zahlreichen Funktionen, die das Lesen überhaupt und
+insbesondere das Lesen im Literaturunterricht hat (vgl. Graf
+2004), konzentrierte sich die Untersuchung, wie beschrieben, NC-
+ben der Einstellung zum Lesen, die durch Fragebögen ermittelt
+wurde, auf das Textverständnis im engeren Sinn, d. h. — ähnlich
+wie in der PISA-Untersuchung — auf die „Leseleistung“.' Hier traf
+sie auf zwei Probleme, ein grundsätzliches und ein praktisches.
+Grundsätzlich lässt sich im Sinne der Rezeptionsästhetik und des
+Konstruktivismus (s. 0.) einwenden, dass sich poetische Texte
+durch Vieldeutigkeit auszeichnen, sodass es gar nicht möglich ist,
+zwischen richtigem und falschem, zwischen gutem und weniger
+gutem, ja im Extrem nicht einmal zwischen vorhandenem und
+nicht vorhandenem Textverständnis zu unterscheiden. Praktisch
+stellte sich das Problem, auf welche Weise das Textverständnis
+ermittelt, ja „gemessen“ werden kann, wobei sich hinter diesem
+praktischen Problem wiederum ein grundsätzliches verbirgt, näm-
+lich der Schluss von beobachtbarem Verhalten auf geistige Fähig-
+keiten, von „Operation“ auf „Kompetenz“ (Hoppe 1972), mithin
+das Problem der Validität.
+
+Zum ersten Problem: Es ist zu unterscheiden zwischen einem
+sprachlichen (lexikalisch-semantischen) Textverständnis, das sich
+aufinhaltliche Aussagen bezieht, und einem darüber hinausgehen-
+den literarischen Verständnis, das sich auf übertragene und/oder
+formal vermittelte Bedeutungen bezieht. Ersteres ist weitgehend
+ausreichend bei „einfachen“ Geschichten, wie sie im Literaturun-
+terricht der 5. und 6. Klasse gelesen werden; selbstverständlich ist
+auch hier schon oft eine Berücksichtigung formaler Codierung
+(etwa: Fabel, Märchen) und stilistischer Mittel (etwa: Ironie) zum
+Verständnis nötig. Sinnvoll aber ist sicherlich die Unterscheidung
+von verständnisfördernden kognitiven Aktivitäten und bloßen
+DE ESSENER
+
+* Zum Unterschied von
+
+„Lescleistung“ und einem weiter gefassten Begriff von
+„Lesekompetenz“
+
+scko 3 der Lesen als „kulturelle Praxis“ versteht und deshalb auch
+motivationale, emotionale und interaktive (Fähigkeit zur „Anschlusskommuni-
+kation“) Faktoren umfasst, vgl. Hurrelmann 2003
+
+20
+## S10
+„Konkretionen“, wie sie Stückrath (1987) vorgenommen hat,
+wenn er dazu auffordert, zunächst einmal festzustellen, über was
+an einem Text Konsens besteht, ehe man nach weitergehenden,
+tieferen Bedeutungen fragt. Durch diese Unterscheidung ist es
+möglich, bei literarischen Texten Stufen des Textverständnisses
+festzulegen und dann die „Verstehenstiefe“ (Lange&Willenberg
+1988°) bzw. das „Niveau der Textverarbeitung“ (PISA 2000) zu
+ermitteln. Das Problem, dass literarische Texte mehrdeutig sind
+und unterschiedliche „Konkretionen“ bzw. „Lesarten“ erlauben,
+kann also vorab durch die Auswahl der zu behandelnden Texte
+eingeschränkt werden. Ausgewählt wurden deshalb eher traditio-
+nell strukturierte Erzähltexte (umgangssprachlich: „Geschichten“),
+bei denen zunächst einmal Figurenkonstellationen und Hand-
+lungsmotive verstanden werden müssen. Indem die Untersuchung
+sich darauf konzentrierte, schloss sie sich Aufgaben an, wie sie
+auch in üblichen Lesetests verwendet werden oder in früheren
+Untersuchungen über die Entwicklung des Textverständnisses (Z.
+B. Küppers 1980) verwendet wurden. Die Untersuchung blieb
+damit auch unterrichtsnah, weil Fragen nach dem Inhalt auch im
+Literaturunterricht zumindest unterer Klassenstufen traditionell
+dominieren, wobei sich der Unterricht der Entwicklung der Inter-
+pretationsfähigkeit anpasst (Spinner 1987).
+
+Zum zweiten Problem: In mündlichen Prüfungen und in Klassen-
+arbeiten wird immer wieder ermittelt und beurteilt, ob und wie gut
+Schüler einen Text verstanden haben. Dies geschicht in aller Regel
+durch frei formulierte Antworten auf offene Fragen, durch „In-
+haltsangaben“ oder gar in Form von themengebundenen Aufsätzen
+
+z Lange&Willenberg unterscheiden drei Stufen des Verständnisses von Erzäh-
+lungen: a) Erfassen der Figuren, ihrer Handlungen und der Beziehungen zwi-
+schen den Figuren, b) Verstehen der Ziele/Gründe, c) Erkennen der
+Erzählperspektive, Vornehmen von Wertungen. Vgl. auch Groeben (1982), der
+die Forschungen zum Textverstehen dahingehend zusammenfasst, dass vier
+Teilfähigkeiten unterschieden werden können: a) Kenntnis von Wortbedeutun-
+gen, b) Schlussfolgerungen innerhalb des Lesens qua Sinnverstehens, c) Nach-
+vollzug der Textstruktur und -gliederung, d) Identifizierung der Intention etc.
+des Textes bzw. Autors.
+
+21
+## S11
+. 2. x as Prob-
+(z.B. „Interpretation“). Dabei stellt sich jedoch zunächst das
+
+Iem der Validität: Wird tatsächlich das Textverständnis nn
+oder nicht vielmehr die Fähigkeit, sich mündlich bzw. schri a
+auszudrücken? Des Weiteren fragt es sich, ob die Auswertung ist
+Antworten durch nur eine Lehrkraft zuverlässig und An
+weil die Äußerungen der Schüler Ja interpretiert werden = ig“
+um sie auf das zu beziehen, was als „richtiges eRwarstall 0
+festgelegt ist. Im Forschungsprojekt wurde dieses ... ehe
+durch vermieden, dass nur geschlossene Fragen mit Mehr er
+wahlantworten (Multiple-Choice) gestellt wurden. Bei diesen we
+ausdrücklich nicht die „Tichtige“ Antwort gesucht, sondern die
+„wahrscheinlichste“ („best answer“), und das ist diejenige,
+Experten bzw. kompetente erwachsene Leser spontan präferierei
+Die Erstellung dieser Multiple-Choice-Tests erwies sich als nik
+sentlich aufwändiger als erwartet: Zu jeder Unterrichtseinh
+
+. . era en as im
+musste mindestens ein Test erstellt werden, mithilfe dessen d
+Unterricht gewonnene ode
+
+die unterrichtliche Behandlung durchführen zu können. Die ir
+richtsentwürfe erlaubten allerdings nicht, das Textverstän En
+zweimal zu überprüfen, einmal vor dem bzw. ohne den a t
+und einmal danach: Wäre derselbe Test schon vor dem ae
+eingesetzt worden, so hätte sich der nachfolgende en
+zwangsläufig auf diesen Test bezogen und wäre zu einer Art ne
+ning im Hinblick auf die Testfragen verkommen; außerdem hä “
+ein solches Verfahren den Unterricht in ein Experiment verwan
+delt und damit die ö > Validität der Untersuchung une
+lässig beeinträchtigt. Um die Leistungen des Unterrichts Ne
+insbesondere eben der Unterrichtsmethoden zu ermitteln, rn
+der Unterricht ohne Kenntnis des Tests durchgeführt, ja es re
+dessen Kenntnis ausdrücklich verhindert werden. Das hatte en
+dings zur Folge, dass die erste Teilhypothese (1a) nicht geprü
+
+° Zur Problematik der Multiple-Choice-Aufgaben vgl. Fritzsche (2004)
+22
+## S12
+werden konnte; darüber, wie das Textverständnis ohne Unterricht
+gewesen wäre, kann die Untersuchung keine Auskunft geben, da
+ja auch keine weitere Kontrollgruppe (ohne Unterricht) vorhanden
+war.
+
+Obwohl bei den Testaufgaben auf eine an und für sich notwendi-
+ge, aber aus Zeitgründen nicht durchführbare Differenzierung von
+Anforderungsbereichen und Schwierigkeitsstufen (vgl. PISA-
+Untersuchung) verzichtet wurde und die Aufgaben sich weitge-
+hend auf den Inhalt der Texte bezogen und dabei meistens dem
+Textverlauf folgten, erforderte die Erarbeitung dieser Tests be-
+trächtliche Zeit, da die einzelnen Items von Experten im Hinblick
+darauf beurteilt werden mussten, ob sie wichtige Aspekte des
+Textverständnisses abbilden. Außerdem sollte der Test im Ganzen
+zunächst in ein bis zwei Klassen, die nicht in das Projekt invol-
+viert waren, ausprobiert werden. Diese Erprobung war aus Zeit-
+gründen jedoch schließlich nicht immer möglich, sodass die Tests
+cher den Charakter informeller schulischer Leistungskontrollen
+annahmen. Aus pragmatischen Gründen mussten sie überdies von
+den Lehrkräften selbst durchgeführt werden; Beobachtungen zeig-
+ten allerdings, dass sich die durchführenden Lehrerinnen sehr ge-
+nau an die ihnen hierfür gegebenen Anweisungen hielten und
+deshalb Durchführungsobjektivität weitgehend gewährleistet wor-
+den sein dürfte. Die Tests sowie die Lösungen wurden den Lehr-
+kräften in getrennten verschlossenen Umschlägen bei den
+Vorbereitungstreffen mit der Bitte gegeben, die Testaufgaben erst
+nach dem Unterricht und die Lösungen erst nach der Testdurch-
+führung zur Kenntnis zu nehmen. Durch das Erste sollte, wie
+schon gesagt, vermieden werden, dass der Unterricht auf die Tests
+hin durchgeführt würde und womöglich die Aufgaben schon im
+Unterricht besprochen würden, durch das Zweite, dass den Schü-
+lern irgendwelche Hilfen gegeben würden. Zwar konnte nicht im-
+mer kontrolliert werden, ob die Lehrkräfte dieser Bitte gefolgt
+sind, doch gibt es auch keine Hinweise, dass dem nicht so war.
+Nach der Testdurchführung, die in den einzelnen Klassen natür-
+lich je nach Unterrichtsgegebenheiten zu ganz unterschiedlichen
+
+23
+## S13
+L
+
+Zeitpunkten er
+bekannt gegeb
+Lehrerinnen ni
+ler verwendet,
+sprünglich
+
+folgte, wurden den
+en, aber die
+cht eingesch
+
+on zwar
+Schülern die net
+einzelnen Testbögen Dur Schü-
+en und etwa zur ee die ur-
+sondern dem Projektteam übermittelt. Tests, also
+vorgesehene doppelte Nutzung = Lernkontrolle
+schulintern im Sinne einer beurteilungsrelevante urde also ver-
+und schulextern zu wissenschaftlichen Zwecken, u ließen: Eine
+zichtet, da sich beide Aufgaben nicht ngenen Unter-
+Lernkontrolle Muss sich konkret auf den ale gerade die
+richt beziehen, der wissenschaftliche Test sollte nderen Worten:
+Wirksamkeit dieses Unterrichts feststellen. Mit an Leistung ein-
+Es kann nicht mit demselben Instrument sowohl au rmittelt wer“
+zelner Schüler als auch die Leistung des rn müssen
+den; Leistungskontrolle und Unterrichtsevalua er
+Ctrennt werden. ändnis wurde in €
+Di Problematik der Ermittlung von a onentlich
+Diskussion um die Ergebnisse der PISA-Untersuc chungsprojekts
+deutlicher, als dies zu Beginn der Planung des De und de-
+&ewesen war. Die Erstellung der auf die AL wurde deshalb
+is bezogenen Multiple-Choice-Tests
+ep: einmal ei-
+Nicht vorgesehen war, am Ende der eh en dies ge
+abhängigen Lesetest durchzuführen;
+schah deshalb ;
+
+Beginn
+auch nicht. Für den HST 4/5, der zu
+eingesetzt wurde, gj
+
+desselben Tests hä
+
+= amauter Einsatz
+
+©, gibt es kein Pendant’, und ein .: zu un-
+älte vermutlich wegen ehälianeen Tel der Aue
+Zuverlässigen Ergebnissen geführt. Außerdem ist Se zur Erfas-
+den Beginn des 5. Schuljahrs konzipiert ist, es €. Schuljahrs. De
+Sung von Leistung N in der zweiten Hälfte des 6. Bot age darüber
+ser Verzicht bedeutet freilich auch, dass keine nehangezeitraum
+Möglich ist, oh Ss über den gesamten Untersuchu
+! Der in der Har
+Mit dem HST
+und siebte Kl
+Stand nicht zu
+
+rn und
+srwendete u
+seangslagenuntersuchung Keen für sechste
+5 wohl kompatible „Hamburger Schulleistung:
+assen“ (SL-1
+
+“ziert und
+icht publizier
+IAM 6/7) war zu diesem Zeitpunkt nicht p
+Ir Verfügung,
+
+24
+## S14
+hinweg generelle Veränderungen der Lese- bzw. Textverstehens-
+fähigkeiten in den einen oder anderen Klassen gab.
+
+Die Schlussphase (I11.) musste um drei Monate verlängert werden
+(was wegen noch vorhandener Hilfskraftmittel möglich war), da
+die Fragebogenuntersuchung in einigen Klassen erst im Laufe des
+Frühjahrs durchgeführt werden konnte und die Fragebögen nur
+sehr zögerlich eingingen. Deshalb konnte mit der Auswertung erst
+zwei Monate später als geplant begonnen werden. Zusätzlich zu
+dem Fragebogen für die Schüler, der der Prüfung der 2. Hypothese
+diente, wurden auch alle Lehrerinnen schriftlich nach ihren Erfah-
+rungen und ihrer Einschätzung gefragt. Im Übrigen verlief diese
+Phase in der geplanten Weise. In diese Zeit fiel auch noch ein letz-
+tes Treffen mit den Lehrerinnen (Juli 2004), das dem Rückblick,
+dem Erfahrungsaustausch und vor allem der Vermittlung erster
+Ergebnisse der wissenschaftlichen Untersuchung diente.
+
+2.4 Literatur
+
+Abraham, U.: Lesarten — Schreibarten. Stuttgart 1994
+
+Adl-Amini, B./Schulze, T./Terhart, E. (Hrsg.): Unterrichtsmethode in Theorie
+und Forschung. Bilanz und Perspektiven. Studien zur Schulpädagogik und
+Didaktik, Bd. 8. Weinheim u. Basel 1993
+
+Bartlett, F.: Remembering: A Study in Experimental and Social Psychology.
+Cambridge 1932
+
+Beisbart, O. u.a. (Hrsg.): Leseförderung und Leseerziehung. Donauwörth 1993
+
+Bennett, N.: Unterrichtsstil und Schülerleistung. Stuttgart 1979
+
+Blankertz, H.: Theorien und Modelle der Didaktik. (9. neub. und erw. Aufl.; 1.
+Aufl. 1996) München 1975
+
+Bormann, A. v.: Text und Diskurs — Bildung und Kompetenz. Das Beispiel
+Kafka-Interpretation. In: Witte u.a. (Hrsg.): Deutschunterricht zwischen
+Kompetenzerwerb und Persönlichkeitsbildung. Baltmannsweiler 2000
+
+Bremerich-Vos, A.: Über den deutschdidaktischen Zaun hinaus? Anmerkungen
+zu einem kognitionspsychologischen Beitrag zum Lehren und Lernen des
+Textverstehens. In: Diskussion Deutsch 130 (1993), S. 164-178
+
+Bremerich-Vos, A. (2002): Empirisches Arbeiten in der Deutschdidaktik. In:
+Kammler, C. & Knapp, W. (Hrsg.): Empirische Unterrichtsforschung.
+Baltmannsweiler 2002
+
+25
+## S15
+3 Daten der quantitativen Untersuchung - Übersicht
+
+3.1 Stichprobe
+
+Für die Untersuchung wurden aus pragmatischen Gründen nur
+Klassen der Stadt Halle ausgewählt. Es handelt sich daher um
+keine repräsentative Stichprobe. Die Auswahl der Klassen beruh-
+te auf der Bereitschaft der unterrichtenden Lehrerinnen zur Mit-
+arbeit. Alle Lehrerinnen können somit als engagiert gelten.
+Begonnen wurde mit 23 Klassen, davon 11 analytisch arbeitend
+und 12 handlungs- und produktionsorientiert (im Folgenden kurz:
+produktiv). Es unterrichteten 17 Lehrerinnen, davon 6 produktiv,
+5 analytisch und 6 Lehrerinnen unterrichteten beide Methoden.
+Während der Erhebungszeit wurde eine Klasse geteilt, eine Leh-
+rerin mit zwei Klassen fiel aus der Untersuchung heraus und wei-
+tere zwei Lehrerinnen (vier Klassen) gingen an die Grundschule
+zurück. Diese vier Klassen konnten jedoch weiter an der Untersu-
+chung teilnehmen, da sich die neuen Lehrerinnen zur Mitarbeit
+bereit erklärten. Eine Übersicht der Klassen und Lehrkräfte für
+die gesamte Projektlaufzeit enthält der Anhang (Tab.1).
+
+Zu Beginn der Untersuchung nahmen 413 (1. Fragebogenerhe-
+bung) Schüler aus 23 Klassen teil. Wie viele Schüler aus den
+Klassen keine Erlaubnis zur Teilnahme erhielten, ist nicht be-
+kannt. Die Anzahl der Schüler schwankt zwischen den einzelnen
+Unterrichtseinheiten und nimmt generell zum Ende der Durch-
+führungsphase hin stark ab. Gründe dafür waren hauptsächlich
+Nichtversetzung nach der 5. Klasse sowie Wegzug der Schüler.
+Die Schwankungen zwischen den Unterrichtseinheiten sind auf
+Krankheit einzelner Schüler zurückzuführen. Von 312 Schülern x
+liegen Fragebogendaten aus beiden Erhebungszeiträumen sowie
+Testergebnisse vor (Tab. 2). In der Untersuchung waren nahezu
+gleich viele Jungen wie Mädchen vertreten. Innerhalb des einen
+Jahres glich sich das Geschlechterverhältnis noch stärker an, da
+mehr Jungen als Mädchen aus der Untersuchung heraus fielen.
+
+29
+## S16
+Die untersuchten Schüler waren zwischen 10 und 15 Jahre e
+wobei über die Hälfte zum ersten Erhebungszeitpunkt I1 Ja
+
+(53%) und zum zweiten Erhebungszeitpunkt 12 Jahre (58%) alt
+war.
+
+3.2 Lehrerinnen
+
+Die unterrichtenden Lehrerinnen waren mittleren Alters, die Hälf-
+te gehörte zur Gruppe der 41-50 Jährigen. Es gab keine größeren
+Unterschiede zwischen den Methoden. Wie oben schon erwähnt,
+können die teilnehmenden Lehrerinnen als recht engagiert gelten.
+So stimmt auch eine deutliche Mehrheit der Aussage „Deutschun-
+terricht macht mir mehr Spaß als Mühe.“ zu.
+
+Als wichtigste Ziele ihres Literaturunterrichts nennen die Lehre
+rinnen Informationsentnahme aus Texten, Lesefertigkeit verbes-
+sern, zum privaten Lesen hinführen sowie Lesefreude vermitteln.
+Allerdings werden alle im Fragebogen genannten Ziele als sehr
+wichtig oder wichtig eingeschätzt. Auch hier gibt es keine sıgni-
+fikanten Unterschiede zwischen den rein produktiv und rein and-
+lytisch unterrichtenden Lehrerinnen.
+
+3.3 Erhebungsinstrumente
+Als Erhebungsinstrumente wurden verwendet:
+
+1)
+
+ı
+der Hamburger Schulleistungstest für 4. und 5. Klassen
+2)
+
+ein Schülerfragebogen jeweils zu Beginn und Ende der
+
+Untersuchungsphase
+
+3) ein kurzer Lehrerfragebogen zu Beginn der Untersuchung
+
+4) zwei Fragebögen zur Evaluation der Unterrichtseinheiten
+durch die Lehrerinnen
+
+5) Multiple-Choice-Tests zu den 6 Unterrichtseinheiten
+
+I) Der Hamburger Schulleistungstest für 4. und 5. Klassen (HST)
+Für die Untersuchung wurde ausschließlich der Teil „Lesevet
+ständnis“ des HST verwendet. Zu Beginn der Durchführungspha“
+
+———
+
+: Mietzel/Willenberg 1996
+30
+## S17
+se wurde dieser Leseverständnistest bei allen Schülern durchge-
+führt. Auf der Basis der Testergebnisse wurden die Schüler drei
+Leistungsgruppen (schwach, mittel, stark) zugeordnet.
+
+2) Der Schülerfragebogen (siehe Anhang)
+
+Der Schülerfragebogen diente hauptsächlich der Erhebung von So-
+zialdaten, von Angaben zum Leseverhalten und von Einstellungen
+zum Lesen und zum Literaturunterricht. Zum zweiten Erhebungs-
+zeitpunkt wurden Items zum aktuellen Lesen, zum Unterricht im
+Forschungsprojekt und zu Einstellungen gegenüber der Schule er-
+gänzt.
+
+3) Der Lehrerfragebogen (siehe Anhang)
+
+Der Lehrerfragebogen diente hauptsächlich der Erfassung von
+Sozialangaben, der unterrichteten Fächerkombination sowie der
+Erfahrung mit verschiedenen Unterrichtsmethoden.
+
+4) Fragebögen zur Evaluation der Unterrichtseinheiten (siehe
+Anhang)
+
+Nach je drei Unterrichtseinheiten (Ende 2. Halbjahr 5. Klasse und
+Ende 1. Halbjahr 6. Klasse) wurde von den Lehrerinnen ein Kurz-
+fragebogen zur Beurteilung der Unterrichtskonzepte, der behan-
+delten Texte und der Leseverständnistests ausgefüllt.
+
+5) Acht Multiple-Choice-Tests nach den Unterrichtseinheiten bzw.
+nach einzelnen Geschichten innerhalb der Unterrichtseinheiten
+
+l. Unterrichtseinheit „Mädchen — Jungen“: Gina Ruck-Pauquet:
+Um fünf an der Brücke, Lisa-Marie Blum: Das Tigerauge; 2. Un-
+terrichtseinheit „Spannende Geschichten“: Theodor Fontane: Ge-
+fährliches Spiel, Enid Blyton: Wo ist die Schwarze Sieben; 3.
+Unterrichtseinheit „Schelmengeschichten“; 4. Unterrichtseinheit
+„Tiere in unterschiedlichen Textgenres“, 5. Unterrichtseinheit
+„Insel der blauen Delphine“, 6. Unterrichtseinheit „Fabeln/ Rei-
+neke Fuchs“.
+
+31
+## S18
+Anfangs wurden die Tests für einzelne Texte entwickelt und ee
+mittelbar im Anschluss an die Behandlung der Texte nn e
+(Unterrichtseinheiten | und 2). In der dritten Unterrichtsein! ”
+wurden kürzere Texte behandelt, zu denen die Einzeltests 27
+kurz ausgefallen wären. So wurden die Fragen zu den einzelnen
+Texten zu einem Test zusammengefasst und am Ende der Unter-
+richtseinheit bearbeitet. Dieses Verfahren wurde bei den übrigen
+Unterrichtseinheiten beibehalten. Der Nachteil dieses Vorgehens
+liegt in höheren Ausfallraten, da Schüler, die bei der Behandlung
+eines Textes gefehlt haben, aus der Auswertung herausfielen.
+
+4 Ergebnisse der empirischen Untersuchung
+
+Zur Erfassung des Leseverständnisses vor Beginn der Durchfüh-
+rungsphase wurde der entsprechende Teil des Hamburger Schulleis-
+tungstests für 4. und 5. Klassen bei allen Schülern durchgeführt. So
+konnte gewährleistet werden, dass Unterschiede in den Testergeb-
+nissen zwischen den Methoden nicht auf bereits bestehende Unter-
+schiede im Leseverständnis zurückzuführen sind. Zwischen den
+beiden Teilstichproben (produktiv, analytisch) bestehen vor Beginn
+der Intervention keine signifikanten Unterschiede hinsichtlich des
+Leseverständnisses. Zudem diente der Test der Einteilung in Leis-
+
+tungsgruppen für den Vergleich lesestarker und leseschwacher
+Schüler.
+
+4.1 Hypothese 1: Leseverständnis
+
+Durch „produktive“
+
+Verfahren wird das Verständnis der behandelten
+Texte mehr geförde:
+
+rt als durch analytischen Umgang mit den Texten.
+
+Zur Prüfung dieser Hypothese wurden die Mittelwerte der einzelnen
+Tests und der insgesamt erreichten Punkte für die einzelnen Metho-
+den und Untergruppen verglichen. In den 8 durchgeführten Tests
+konnte in keinem Fall ein signifikant” besseres Abschneiden der
+—
+
+° Alle hier berichteten signifik
+
+. %-
+anten Ergebnisse sind mindestens auf dem 5%
+Niveau signifikant.
+
+32
+## S19
+produktiv unterrichteten Klassen festgestellt werden. Wie in Dia-
+gramm 1 zu sehen ist, liegen die standardisierten Mittelwerte’ der
+produktiven Klassen in allen Tests unterhalb des Stichprobenmittel-
+wertes 0. Für drei Tests (Schwarze Sieben, Gefährliches Spiel, Ti-
+gerauge) und insgesamt über alle Tests waren die Unterschiede zwi-
+schen den Methoden signifikant" (d = 0,61)* Die produktiven Me-
+thoden haben in unserer Untersuchung das Leseverständnis nicht
+stärker gefördert als die analytischen Verfahren. Diese Hypothese
+kann somit als falsifiziert gelten.
+
+Diagramm 1: Testmittelwerte nach Unterrichtsmethode
+
+Gesamtpunktzahl z u ——— Methode
+ER Produktiv
+6.UE Fabeln z a Ü Anatytisch
+5.UE Insel z BE
+{7 4.UE Tiere z r
+©
+2
+‘8 3.UE Schelmenz
+D
+S [Erz]
+> 2.UE Gefährl. Spielz ee]
+2.UE Schwarze? z u
+1.UE Tigerauge z u
+1.UE um5z I)
+
+ı \ \ ı
+-0,4000 -0,2000 0,0000 0,2000 0,4000
+z-Werte
+
+° Zur besseren Vergleichbarkeit wurden die Werte z-standardisiert. Für z-
+standardisierte Verteilungen gilt ein Mittelwert von 0 und eine Standardabwei-
+chung von |.
+* Aus forschungslogischen Gründen wurde zweiseitig getestet, auch wenn die
+Hypothese einseitig formuliert ist.
+° Während die Signifikanzprüfung lediglich anzeigt, ob Unterschiede zwischen
+zwei Gruppen zufällig vorkommen, zeigt die Effektgröße d, ob diese Unter-
+schiede auch praktisch bedeutsam sind, vgl. auch Bortz/ Döring (1998). For-
+schungsmethoden und Evaluation. Berlin: Springer, S. 564 ff.
+
+33
+## S20
+Erkundungsfrage l:
+Gibt es eine
+
+ichtsme-
+Wechselwirkung von Geschlecht und Unterric
+thode?
+Erkundungsfrage 23 j terrichts-
+Gibt es eine Wechselwirkung von Leseleistung und Un
+methode?
+
+DE analysen
+Zur Klärung der Erkundungsfragen wurden Varianz
+durchgeführ
+
+ischen
+t. Es treten keinerlei Interaktionseffekte Men ode
+er Methode und dem Geschlecht der - fördern
+Nesgruppe auf. Das bedeutet, beide a schwache
+sowohl Jungen als auch Mädchen sowie starke 2 ; nifikan-
+Leser gleichermaßen, Erwartungsgemäß gibt es Se “Schüler
+ten Effekt der Leistungsgruppe, d.h. en ee
+schneiden in den Tests signifikant schlechter ab als le
+Schüler,
+
+unterrichtet
+ihrer Leistu
+
+Diagramm 2: Testmittelwerte nach Geschlecht
+
+Geschlecht
+Gesamtpunktzahr Bes 7} männlich
+Bazzzn Ü weiblich _
+6.UE Fabalır u RE Ze
+
+SE Insar, u
+c 4.UE Tiere I]
+o
+R Ce]
+8 3UE Schelmerr- Fe)
+5 BrEza
+Ber: Gefährt, Spigt Fe
+
+2.UE Schwarzer d
+N.UE Tiger En:
+TUE um 5- u —
+L I '
+-0,1000 0,0000 0,1000
+2-Werte
+
+34
+## S21
+In unserer Untersuchung ergab sich nur für einen Test ein signifi-
+kanter Unterschied zwischen Mädchen und Jungen und zwar für
+die Unterrichtseinheit „Insel der blauen Delphine“. In den ande-
+ren Unterrichtseinheiten schneiden mal die Mädchen und mal die
+Jungen besser ab (siche Diagramm 2). Insgesamt geschen erziel-
+ten die Mädchen bessere Ergebnisse, die Unterschiede in der Ge-
+samtpunktzahl sind jedoch nicht signifikant.
+
+4.2 Hypothese 2: Lesemotivation
+
+Durch „produktive“ Verfahren wird die Lesemotivation eher erhöht, und
+die Schüler und Schülerinnen erwerben eine positivere Einstellung zum
+Lesen, zur Literatur und zum Literaturunterricht als durch analytischen
+Umgang mit den Texten.
+
+Zum Prüfen dieser Hypothese wurden zwei Items ausgewählt, für
+die Teilhypothese 2a) „positive Wirkung auf das Lesen“ das Item
+„Ich lese gar nicht gern — sehr gern“ und für die Teilhypothese
+2b) „positive Wirkung auf die Einstellung zum Literaturunter-
+richt“ das Item „Macht dir der Literaturunterricht Spaß?“. Beide
+Items wurden mittels Fragebogen jeweils vor und nach der Inter-
+vention erhoben.
+
+Für beide Items wurden zuerst Mittelwertvergleiche durchge-
+führt. Für das Item Lesefreude ergaben sich keine signifikanten
+Unterschiede zwischen den Messzeitpunkten, die Freude am Lite-
+raturunterricht ließ allerdings signifikant nach. Für den zweiten
+Erhebungszeitpunkt wurden zudem Varianzanalysen durchge-
+führt. Es gibt keinen Interaktionseffekt zwischen Geschlecht und
+Unterrichtsmethode, allerdings gibt es einen deutlichen Hauptef-
+fekt des Geschlechts — die Mädchen unserer Stichprobe gaben
+signifikant häufiger an, gern zu lesen und zwar unabhängig von
+der unterrichteten Methode.
+
+35
+## S22
+Diagram
+m 3: Lesefr
+e E
+ude Mittelwerte vor und nach der Intervention
+
+re
+EI Ich lese ... Anfang
+D Ich lese ... Ende
+
+3-1
+| | 1=garnicht gern,
+2=nicht so gern,
+3=gern,
+x 4=sehr gern
+7
+E
+927
+E
+=
+1-4
+o-.
+
+männlich
+weibl
+Geschlecht iblich
+
+Während sich :
+
+bungszei Sich im Laufe ’
+
+., 5 eitpunkten di des einen Jahres zwise 1
+
+SIe bei den ungen en esefreude bei den a ni a
+Uck. Signifikant sind jedoch nur die Unter
+
+Schiede zwi
+Wise
+Punkt, schen den Geschl
+echtern zum zweiten Erhebungszeit-
+
+Für di
+© Leseg
+schwäc gruppe N :
+ächere Schüler a 6S einen signifikanten Effekt. d.h.
+N weniger gern als lesestarke Schüler
+
+Urunterricht ]ä i
+„“erricht lässt über das Jahr sowohl bei
+
+den U as au
+Nterricht . ch bei de
+i - n Ju idi ä
+"sgesamt noch positive nach, wobei die Mädchen
+Iver bewerten
+
+36
+## S23
+Die Varianzanalyse ergab einen signifikanten Gruppeneffekt
+schwächere Schüler bewerten den Literaturunterricht schlechter
+als lesestarke Schüler. Es gibt keinen signifikanten Haupteffekt
+der Methode und keinen Haupteffekt des Geschlechts, d.h. keine
+der Methoden fördert die Freude am Literaturunterricht in stärke-
+rem Maße als die andere. Ebenso hat das Geschlecht keinen all-
+gemeinen Einfluss auf die Bewertung des Unterrichts. Es gibt
+jedoch einen Interaktionseffekt zwischen Geschlecht und Metho-
+de. Die Mädchen der analytisch unterrichteten Klassen bewerten
+ihren Unterricht etwas positiver als die produktiv unterrichteten
+Mädchen und deutlich besser als die analytisch unterrichteten
+Jungen, während es in den produktiv unterrichteten Klassen nur
+minimale Unterschiede zwischen den Geschlechtern gibt.
+
+Zusammenfassend lässt sich sagen, dass beide Teilhypothesen -
+produktive Verfahren stärken die Lesefreude und produktive Ver-
+fahren fördern die Freude am Literaturunterricht — in ihrer gene-
+rellen Aussage als falsifiziert gelten können.
+
+4.3 Beliebtheit der Unterrichtseinheiten
+
+Im zweiten Schülerfragebogen wurde auch nach der beliebtesten
+bzw. der unbeliebtesten Unterrichtseinheit gefragt. Insgesamt
+kann festgestellt werden, dass sich die Schüler der einzelnen Me-
+thoden in der Einschätzung der beliebtesten Unterrichtseinheit
+nicht unterscheiden (siche Diagramm 4).
+
+37
+## S24
+Diagramm
+
+ch
+Ilen? (na
+4: Welche der 6 UE hat dir am besten gefa
+
+Methode)
+
+50% Er
+
+40% —
+
+30% 4
+
+Prozent
+
+20% —
+
+10% 4
+
+0%-
+
+Die Unterrichts
+
+Methode
+I Produktiv
+OD Analytisch
+
+« &
+< < % % ® % %
+£ “. % Z Y
+“ % 2 ©, 0 %
+% ”, % ©
+” % %
+%
+%
+einheit 5
+
+e bei-
+no war in
+„Insel der blauen Delphine“ wa
+en Methoden die belieh
+
+deutlicher als
+» Chelmengese
+nheit gewähj,
+
+Einheit wäre
+
+zeigt. Am
+Klassen die
+
+beid
+hichten«
+
+araus je
+die a
+wenigsten gefa
+Unterrichtgeinh
+
+teste, bei
+en analytisch un
+
+wurde
+
+ch
+
+en noC
+
+den produktiven a einheit
+
+terrichteten. Unterric hie
+am seltensten als be
+
+ichts-
+e terric
+doch zu schließen, diese Un
+Wenigsten belie
+
+B > ramm
+bte ist falsch, wie Diag
+
+iven
+duktive
+len hat den Schülern der PT der ana
+eit 6 „Fabeln“, den Schülerı
+
+38
+## S25
+Iytischen Klassen die Unterrichtseinheit 5 „Insel der blauen Del-
+phine“. Unterrichtseinheit 3 „Schelmengeschichten“ folgt für
+beide Methoden an dritter Stelle.
+
+Dieses Ergebnis weist darauf hin, dass die Unterrichtseinheit 5
+stark polarisiert: Sie wird von insgesamt 37,6 % der Schüler zur
+beliebtesten, von 28,9 % zur unbeliebtesten Unterrichtseinheit
+erklärt.
+
+Diagramm 5: Welche UE hat dir gar nicht gefallen? (nach Methode)
+40%
+
+Methode
+EI Produktiv
+Ü Analytisch
+
+30% —og
+Fr
+<
+N 20% =
+N 20%
+ri
+[1%
+
+10% 1 N
+
+0% — l
+
+% &% % % % %
+7 © Si S 5 5 ” S
+U; % 2 % zZ >
+& 2 % © & %,
+0%, 9% %, ® %
+2, 7 %
+7)
+%
+%
+
+Betrachtet man die Bewertung der Unterrichtseinheiten nach Ge-
+schlecht (Diagramm 6), so ist es interessant zu schen, dass die
+Einheit „Insel der blauen Delphine“ bei Jungen wie Mädchen
+
+39
+## S26
+deutlich a b este d est diese I
+al belie a n en s
+en war. | WE
+sts zu dieser j
+
+schnitten die Mäd
+
+rend es bei allen a a
+ei. an il besser ab als di 3 in
+en - schlechtere Fr Tests keine er etiede
+heit seinheit kann jedo ... der Jungen bei dieser Unter“
+zurückgeführt we " offenbar nicht auf Ieinde | it
+tden. Zudem gaben ee ak sun
+E
+
+ger an, di
+se U rich seinhei
+ese te nicht zu ı 108 i
+"N ht sen (vgl &
+
+Diagram
+m 6:
+eschlecht Welche der 6 UE
+hat dir am besten gefallen? (nach
+
+40% A 1 oe Sn
+Geschlecht
+
+E männlich
+DI weiblich
+
+40
+## S27
+Die größten Unterschiede in der Bewertung der Unterrichtsein-
+heiten gibt es für die Einheit Mädchen/Jungen, die erwartungs-
+gemäß von den Jungen seltener als beliebteste und deutlich häu-
+figer als unbeliebteste Einheit gewählt wurde. Die Unterrichts-
+einheiten „Fabeln“, bei den Jungen deutlich beliebter als bei den
+Mädchen, sowie „Insel der blauen Delphine“ wirken stark polari-
+sierend, während die Unterrichtseinheit „Tiere“ weder besonders
+beliebt noch unbeliebt bei Mädchen und Jungen war.
+
+Diagramm 7: Welche UE hat dir gar nicht gefallen? (nach
+Geschlecht)
+
+40%
+Geschlecht
+EI männlich
+DI weiblich
+30% ı
+PR
+c
+N 20% H
+N 20%
+2
+[.%
+10% 1 u
+0% - U
+“8 8 US %&
+24 Sa Io 7, S S,
+% % % Du %
+%y, , 57 © %
+% % 8,
+7 v ”
+%
+%
+## S28
+4.4 Einstellungen zur
+
+Zum zweiten Erhebun
+um zusätzliche Items
+
+Schule und zum ee ar
+8Szeitpunkt wurde der a ei-
+zur Schule und zum a ek BGE
+Weitert, Entsprechend den Forschungshypothesen un Pa!
+dungsfragen wurden die Mittelwerte für die Methoden,
+
+fungsgruppen Sowie für das Geschlecht verglichen. .n Schülern
+Zunächst kann festgestellt werden, dass es zwischen ur signi-
+der analytisch bzw. produktiv unterrichteten Klassen ag
+fikanten Unterschiede im Antwortverhalten gibt. og Freunde
+mäß ist es den Schülern sehr wichtig, in der Schule die wichtig
+zu treffen. In der Schule viel zu lernen, ist den Br: so
+bis sehr wichtig. Die Lehrer sind den Schülern nt muss“,
+wichtig. Die Aussage, „Ich gehe in die Schule, weil aa
+trifft für die meisten Schüler eher nicht zu. Für den ur Schü-
+terricht wünscht sich eine Mehrheit Texte, wie sie von re
+lern auch zu Hause gelesen werden, da die meisten die er Mit-
+richt behandelten Texte privat eher nicht lesen würden. „über re-
+telwert für das Item „Ich möchte im Unterricht nicht ee des
+den, wie und was ich zu Hause lese“ bewegt sich in der ni
+
+>lwertes, es findet also gleichermaßen Zusti
+
+»rschiede
+a eistungsgruppen gibt es kaum tre-
+wortung der Items, lediglich bei zwei len
+ten signifik: 'schiede auf. Demnach ist es den Freunde
+"ngSgruppe wichtiger, in der Schule die e(d=
+zu treffen als den Schülern der schwachen Leistungsgrupp ssage
+0,33)°, Letztere stimmten auch insgesamt häufiger der Aus‘
+
+sg.“ ZU
+„me BE ss.
+»Mir ist nichts Wichtig; ich gehe in die Schule, weil ich mu
+(d=.0,39),
+
+SS ODUORBER: den sich Jungen
+Ahnlich wie bei den Leistungsgruppen unterscheiden u etwas
+und Mädchen bei zwei Items Signifikant. Mädchen ist es
+
+PR m
+Siehe zur Effektgröße dauch Fußnote 4
+
+42
+## S29
+stärkerem Maße wichtig, in der Schule viel zu lernen als Jungen.
+Allerdings zeigen die Jungen mit einem Mittelwert kleiner 2 im-
+mer noch deutliche Zustimmung zu diesem Item. Was die Texte
+im Literaturunterricht betrifft, so wünschen sich mehr Mädchen
+als Jungen im Unterricht Texte aus der Freizeitlektüre zu verwen-
+den. Allerdings sind auch diese Unterschiede von geringer prakti-
+scher Bedeutsamkeit (f26a_e: d=0,26; f26e_e: d=-0,29).
+
+4.5 Einschätzung der Methoden durch die Schüler
+
+Jeweils vor sowie nach der Intervention wurden die Schüler nach
+ihrer Einschätzung einzelner Unterrichtsmethoden, z.B. Vorlesen
+von Texten, Malen zu Texten, Schriftliches Beantworten von
+Fragen zum Text, gefragt. Dabei handelte es sich sowohl um ana-
+Iytische wie auch um produktive Methoden. Ein Vorher-Nachher-
+Vergleich ergab Veränderungen vor allem für die Items „Vorle-
+sen von Texten“, welches die analytisch unterrichteten Schüler
+nach einem Jahr weniger mochten, sowie „Gespräche über den
+Sinn des Textes“ und „Gespräche über Personen und deren Ver-
+haltensweisen“, die jeweils nach einem Jahr von den produktiv
+unterrichteten Schülern schlechter eingeschätzt wurden.
+
+Die Frage nach der liebsten Arbeitsform der Schüler ergab, dass
+die Mehrheit am liebsten zu zweit arbeitet (vgl. Diagramm 8).
+Dies gilt für beide Methoden (produktiv 44 %, analytisch 43 %).
+In einer Gruppe arbeiten 40 Prozent der Schüler mit analytischem
+Unterricht und etwa 36 Prozent der Schüler mit produktivem Un-
+terricht am liebsten. Deutlich weniger Schüler bevorzugen die
+Arbeit allein, wobei der Anteil der produktiv unterrichteten Schü-
+ler mit rund 17 Prozent am geringsten ist.
+
+43
+## S30
+Diagramm 8: Arbeitsform Schüler nach Methode
+
+Prozent
+
+50% T
+
+PD I N
+
+40% —
+
+30% —
+
+20% —
+
+10%
+
+0%-
+
+allein i
+Ark zu zweit in einer Gruppe
+. du gern allein oder lieber
+usammen mit anderen?
+
+AA
+
+Methode
+I Produktiv
+D Analytisch
+## S31
+5 Diskussion der Ergebnisse
+
+In mehrfacher Hinsicht sind die teilweise erwartungswidrigen
+Ergebnisse einzuschränken und infrage zu stellen:
+
+Ökologische Validität: Es fragt sich, wie authentisch der im Pro-
+jekt durchgeführte Unterricht schließlich tatsächlich war. Ohne
+Zweifel schränkten die Vorgaben, die um der Vergleichbarkeit
+des Unterrichts willen in den vielen Klassen nötig waren, die
+Handlungsmöglichkeiten der Lehrerinnen ein und verhinderten
+eine explizite „Schülerorientierung“. Freilich betreffen diese Ein-
+schränkungen beide Methoden, und es fragt sich natürlich auch,
+wie schülerorientiert authentischer Unterricht sonst ist. Schwerer
+wiegt wohl der Einwand, dass üblicherweise im Unterricht beide
+Methoden verbunden werden, wie dies ja auch in den fachdidak-
+tischen Konzepten immer wieder empfohlen wird. Zwar geschah
+diese Verbindung zwangsläufig auch in dem im Projekt durchge-
+führten Unterricht an einigen Stellen, aber dies entsprach gerade
+nicht der Projektkonzeption, sondern war den schulischen Um-
+ständen geschuldet.
+
+Operationalisierung der Unterrichtsmethoden: Eng mit der Frage
+der Authentizität des Unterrichts und dessen ökologischer Validi-
+tät hängt die Frage zusammen, ob die Konzepte „handlungs- und
+produktionsorientierter Literaturunterricht“ einerseits und „analy-
+tischer Literaturunterricht“ andererseits angemessen operationali-
+siert, d. h. in Unterrichtsentwürfe umgesetzt wurden. Es kann
+darüber hinausgehend sogar gefragt werden, ob diese Operationa-
+lisierung überhaupt möglich ist angesichts der Unterschiede, die
+innerhalb der Methoden bestehen. So werden, wo auch immer
+von handlungs- und produktionsorientiertem Literaturunterricht
+die Rede ist (etwa bei Haas&Menzel&Spinner 1994), die einzel-
+nen Verfahren in Gruppen wie „Textproduktive Verfahren“, „Szeni-
+sche Gestaltungen“, „Visuelle Gestaltungen“ und „Akustische Gestal-
+tungen“ sortiert. Mit anderen Worten: Es könnte durchaus sein,
+dass einzelne Verfahren anderen einzelnen Verfahren überlegen
+sind. Dies kann bei einer Zusammenfassung dieser Verfahren zu
+
+45
+## S32
+einem Konzept „Methode A“ vs. „Methode B“, wie es im Projekt
+geschehen ist, nicht festgestellt werden. .
+
+Operationalisierung der Lesekompetenz: Zweifellos erfasste die-
+se Untersuchung, indem sie sich auf die Textverstehensleistung
+konzentrierte, nicht diejenigen Aspekte von Lesekompetenz, die
+emotionale Textverarbeitung und Fähigkeit zur Anschlusskom-
+munikation betreffen (vgl. Hurrelmann 2002a), geschweige denn
+ein so komplexes Konstrukt wie „literarische Bildung“. Ob die
+
+eine oder andere Unterrichtsmethode hier förderlicher wäre,
+bleibt offen.
+
+Textauswahl: Es wur
+
+;eßlich
+h \ den die Unterrichtsmethoden ausschließlic
+auf — zumeist kürzer
+
+ı © = epische Texte angewandt. Welche Wir-
+kungen sie z. B. bei der Behandlung von Iyrischen Texten haben,
+wurde nicht untersucht. Auch hier also trifn, der Einwand zu, man
+könne die Ergebnisse der Untersuchung nicht verallgemeinern.
+Auswahl der Alters- bzw. Klassenstufe: Dasselbe gilt für die Be-
+schränkung auf die Klassenstufe 5/6, Denkbar wäre, dass etwa IN
+der schwierigen Pubertätszeit (Kl. 7/8) analytische Verfahren
+nicht über-, sondern tatsächlich unterlegen wären.
+
+Affinität von Unterricht und Tests: Als Instrument zur Ermittlung
+
+besten Antwort gibt, d. h. die Antworten wurden weder gewich-
+tet, noch wurden Begründungen für die getroffene Wahl verlangt.
+Dass damit auch die Textverstehensleistung nur unzureichen
+
+erfasst wird, liegt auf der Hand. Schwerer wiegt, dass dieses In-
+strument nur kognitive Leistungen ermittelt und damit mögli-
+cherweise der analytischen Unterrichtsmethode affin ist. Aller
+dings wird von Vertretern des handlungs- und produktionsorien“
+tierten Unterrichts behauptet, dieser fördere nicht nur die emo”
+nale Verarbeitung der Texte und stärke die Lesemotivation, SON
+dern er sorge auch für besser,
+
+bka
+es Textverständnis (vel. auch Za
+1995). Extverständnis (vg
+## S33
+Kontrollgruppe: Offen bleibt die Frage, wie die Schüler die Texte
+verstanden hätten, wenn gar kein Unterricht stattgefunden hätte.
+Entweder hätten dazu Textverständniskontrollen zusätzlich vor
+der unterrichtlichen Behandlung durchgeführt werden müssen
+(Pre-Post-Test-Design), oder es wäre eine weitere Kontrollgruppe
+nötig gewesen. Beide Möglichkeiten erschienen aus praktischen
+Gründen nicht durchführbar.
+
+Versuchsleitereffekt: Bei Interventionsstudien wie der vorliegen-
+den wird häufig bezweifelt, ob nicht Verzerrungen dadurch ent-
+standen sind, dass die einen Lehrkräfte engagiert und kompetent,
+die anderen womöglich nur pflichtgemäß und mit weniger Ver-
+ständnis den Unterricht durchgeführt haben. Diese Fehlerquelle
+konnte hier aber dadurch vermieden werden, dass die beteiligten
+Lehrerinnen freiwillig die eine oder andere Unterrichtsmethode
+wählten und alle dieselbe Möglichkeit hatten sich zu informieren
+und fortzubilden. Freilich wurde von dieser Möglichkeit nicht
+überall gleicher Gebrauch gemacht, das heißt, bei den regelmäßi-
+gen Vorbereitungstreffen fehlten einige Lehrerinnen aus unter-
+schiedlichen Gründen. Eine systematische Verzerrung dürfte sich
+dadurch jedoch nicht ergeben haben, da das Fehlen beide Metho-
+den betraf und teilweise auch durch individuelle Beratungen
+kompensiert werden konnte.
+
+Novitätseffekt. Der Novitätseffekt, der dadurch entsteht, dass
+„neue Besen gut kehren“, ihre Wirkung aber bei zunehmender
+Gewöhnung nachlässt, kommt hier wohl kaum in Betracht. Neu
+hätten allenfalls die handlungs- und produktionsorientierten Me-
+thoden sein können, allerdings zeigte die Befragung der Lehre-
+rinnen, dass diese Verfahren in den meisten Klassen schon be-
+kannt waren, teilweise auch aus der Grundschule.
+
+47
+## S34
+6 Anwendungsperspektiven
+
+und denkbare Folgeuntersuchungen on sches
+Will man aus der Untersuchung Konsequenzen für te
+Handeln ziehen, so würde sie dazu ermutigen, „analytische ah
+thoden“ nicht durch „produktive“ zu ersetzen, sondern das un
+toire „analytischer“ Methoden zu verbreitern und kompetent Mr
+zusetzen. Die vorliegende Untersuchung kann nichts Be -
+sagen, ob die im Unterricht übliche Verbindung der Met pr ai
+(bzw. Methodenbündel) effektiver und ökonomischer wäre als
+kognitiv-analytisches Vorgehen allein. dent-
+Die Durchführung der Untersuchung erwies sich als außeror‘ n
+lich aufwändig und schwierig. Dringend erforderlich re
+Nachfolgeuntersuchungen mit qualitativen Methoden und u nr
+noch stärkerem Einbezug der LehrerInnen (nach dem KT
+hung), wobei auch andere BER
+längere Zeiträume in Betracht zu ziehen sind. Außerdem pr
+eine Differenzierung nach einzelnen Uhieriähiver
+fragend-entwickelndes Unterrichtsgespräch, „literarisches we
+spräch“, schriftliches Arbeiten, szenisches Darstellen usw.) Be
+voll sein. Angesichts der Zwar vorausgesehenen, im Projekt naht
+offen zutage getretenen Schwierigkeit, authentischen en
+zu untersuchen, dürften die in der vorliegenden Untersuch
+
+inert
+t “ | . allgemeinel
+erzielten Ergebnisse deshalb nicht vorschnell verallgen
+
+werden.
+
+7 Zusammenfassung -schied-
+Mit einer empirischen Untersuchung der Leistungen untersc Un-
+licher Methoden im Literaturunterricht und des durch Er nd.
+terricht erzielten „Outputs“ betritt man in Deutschland Neu u
+Insbesondere die in den letzten Jahrzehnten diskutierte A
+Ye von „analytischen“ und »„Produktiv-gestaltenden“ Unterric
+
+Ä 2 h | Ma ze unter-
+verfahren war bisher nicht einer empirischen Überprüfung
+70gen worden.
+
+Mit dem gewähl
+
+on »rsuchung
+ten Vorgehen (eine quantitative Untersuc
+auf der 5./6, Kl
+
+0
+TE 5 man Zeitranm von |
+assenstufe in Halle/S. über einen Zeitraum
+
+48
+## S35
+Monaten hinweg) und den verwendeten Instrumenten wurde er-
+mittelt:
+
+Durch „produktive“ Verfahren wird das Verständnis der behan-
+delten Texte nicht mehr gefördert als durch analytischen Umgang
+mit den Texten — dies ist sicherlich das interessanteste Ergebnis
+der Untersuchung. Es widerspricht einigen Annahmen, die in den
+letzten Jahrzehnten in der fachdidaktischen Literatur geäußert
+wurden und bestätigt den Verdacht, dass diese Annahmen auf
+cher subjektiven und nicht verallgemeinerbaren Erfahrungen be-
+ruhen. Verstärkt wird dieses Ergebnis noch dadurch, dass die ge-
+genteilige Annahme, nämlich „analytische“ Verfahren seien für
+das Textverstehen erfolgreicher, sich in einigen Tests klar bestä-
+tigte.
+
+Überraschen mag auch, dass es so gut wie keine Unterschiede
+zwischen Mädchen und Jungen gab — weder sprechen Mädchen,
+noch sprechen Jungen besser auf „produktive“ Verfahren an. Da-
+gegen war zu erwarten, dass leseschwächere SchülerInnen bei
+den Textverständnistests auch schlechter abschneiden würden;
+dies bestätigte sich. Wiederum gab es hier keinen deutlichen Un-
+terschied zwischen Mädchen und Jungen.
+
+Verblüffend ist schließlich das Ergebnis, das die Fragen zur Lese-
+freude und zur Akzeptanz des Literaturunterrichts erbrachten:
+Hier sorgen die Unterrichtsmethoden in dieser Klassenstufe of-
+fenbar nicht für einen Unterschied. Das widerspricht eindeutig
+der Erwartung, dass insbesondere „spielerische“, „produktive“
+Verfahren die Lust an Literatur und am Literaturunterricht stär-
+ken würden. Und umgekehrt widerlegt es die Befürchtung, ein
+aufs Kognitive orientierter „analytischer“ Umgang schädige in
+jedem Fall die Motivation. Ein interessantes Nebenergebnis be-
+trifft hier den Unterschied von Mädchen und Jungen: Mädchen
+der analytisch unterrichteten Klassen bewerten ihren Unterricht
+positiver als ihre männlichen Klassenkameraden. Eher erwar-
+tungsgemäß bewerten schwächere Schüler ihren Literaturunter-
+richt insgesamt signifikant schlechter.
+
+Aus der Untersuchung sind zwei Konsequenzen zu ziehen:
+
+49
+## S36
+1. Konsequenzen im Hinblick auf den Unterricht:
+
+PRRRRT; ersetzt
+„Analytische Methoden“ sollten nicht durch „produkuve sollten
+werden, sondern zur Förderung des | exiverständn® und allen-
+analytische Erschließungsmethoden gezielt eingesetz endigkeit,
+falls verbessert werden; dies betrifft vor allem die Rare Ver-
+konkrete und genaue Aufgaben zu stellen. Ob een einem
+bindung dieses Vorgehens mit gestalterischen re
+bloß analytischen Vorgehen überlegen ist, bleibt nn en:
+2. Konsequenzen im Hinblick auf didaktische | ekriptiven,
+Eine quantitative Untersuchung hat ihre Stärke im De enig über
+Ihre Schwäche aber im Explanativen — sie sagt zu lerlich sin
+Ursachen der erhobenen Befunde. Dringend rap unter
+deshalb Untersuchungen mit qualitativen Methoden | auch der
+stärkerem Einbezug der im Unterricht a hi enzierung
+Schülerinnen und Schüler. Außerdem dürfte eine a elndes
+nach einzelnen Unterrichtsverfahren (etwa a Ar-
+Unterrichtsgespräch, „literarisches Gespräch“, schri sichts der
+beiten, Szenisches Darstellen usw.) sinnvoll sein. Be dürften
+Schwierigkeit, authentischen Unterricht zu untersuchen,
+
+icht vol“
+_ j , : >shalb nicht
+
+die in der Untersuchung erzielten Ergebnisse deshal
+
+schnell verallgemeinert werden.
+
+50

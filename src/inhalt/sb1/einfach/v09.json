@@ -1,100 +1,104 @@
 {
- "quelle": "81fe01340f5e90fc",
+ "quelle": "35b4445996d3c3b6",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Grundlagen der Unterrichtsgestaltung",
-   "kurz": "In diesem Abschnitt geht es darum, wie Unterricht grundlegend aufgebaut ist und was Unterrichtsmethoden sind. Nach einem bekannten Modell unterscheidet man zwischen von außen sichtbaren Eigenschaften und den tatsächlichen Vorgängen des Lernens im Kopf. Es gibt keine einzelne beste Methode, weshalb Lehrkräfte je nach Thema und Ziel unterschiedliche Arbeitsformen abwechseln sollten.",
-   "beispiel": "Eine Lehrkraft nutzt am Montag Einzelarbeit mit dem Schulbuch und am Dienstag ein Experiment in Gruppen, damit die Kinder das Thema auf verschiedene Weise verstehen.",
+   "kurz": "In diesem Abschnitt geht es darum, wie Unterricht aufgebaut ist und wie Methoden eingesetzt werden. Unterricht hat sichtbare äußerliche Formen und unsichtbare Lernprozesse im Kopf. Es ist wichtig, verschiedene Methoden passend zum Thema zu nutzen, da es keine einzelne beste Methode gibt.",
+   "beispiel": "Eine Lehrkraft wechselt im Matheunterricht zwischen Gruppenarbeit und Einzelarbeit ab, damit die Kinder das Thema optimal verstehen.",
    "begriffe": [
     {
      "begriff": "Oberflächenmerkmale",
-     "einfach": "Sichtbare Strukturen des Unterrichts wie die gewählten Arbeitsformen, Methoden oder benutzte Medien."
+     "einfach": "Sichtbare Strukturen des Unterrichts wie Organisationsformen, Methoden, Sozialformen oder Medien."
     },
     {
      "begriff": "Tiefenmerkmale",
-     "einfach": "Die nicht direkt sichtbaren Prozesse des Denkens und Verstehens beim Lernen."
+     "einfach": "Nicht direkt sichtbare Lehr-Lernprozesse und die geistige Aktivierung der Schülerinnen und Schüler."
     },
     {
      "begriff": "Unterrichtsmethoden",
-     "einfach": "Übergeordnete Muster zur Planung und Durchführung längerer Einheiten im Unterricht."
+     "einfach": "Übergeordnete Muster zur Planung und Umsetzung längerer Unterrichtseinheiten."
     },
     {
      "begriff": "Methodenvielfalt",
-     "einfach": "Der gezielte Einsatz verschiedener Unterrichtsmethoden angepasst an das jeweilige Ziel und die Situation."
-    }
-   ]
-  },
-  {
-   "id": "u2",
-   "titel": "Der Vortrag",
-   "kurz": "Der Vortrag ist eine Unterrichtsform, bei der die Lehrkraft allen Kindern gleichzeitig ein bestimmtes Thema erklärt. Das ist wichtig, um komplexe Inhalte verständlich aufzubereiten und Wissen geordnet zu vermitteln. Damit das Gehirn nicht überfordert wird, muss der Vortrag gut strukturiert sein und Schritt für Schritt verarbeitet werden.",
-   "beispiel": "Die Lehrkraft zeigt zu Beginn einer Stunde eine kurze Übersichtskarte des Tages an der Tafel, bevor sie eine Sage aus dem Lesebuch frei erzählt.",
-   "begriffe": [
-    {
-     "begriff": "Vortrag",
-     "einfach": "Eine Form des darbietenden Unterrichts, bei der Inhalte vor allen Lernenden gleichzeitig präsentiert werden."
-    },
-    {
-     "begriff": "Advance Organizer",
-     "einfach": "Eine visuelle oder strukturelle Orientierungshilfe vor einem Vortrag zur besseren Einordnung der Inhalte."
+     "einfach": "Der gezielte Einsatz unterschiedlicher Unterrichtsmethoden je nach Lernziel und Situation."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Der Doktor-Fox-Effekt",
-   "kurz": "Dieser Abschnitt erklärt ein Phänomen, bei dem das Auftreten einer Lehrkraft die Wahrnehmung ihrer Fachkompetenz positiv täuscht. Personen werden als fachlich besser eingeschätzt, wenn sie sehr begeistert, schwungvoll und mit viel Körpersprache sprechen. Das zu wissen ist wichtig, um die eigene Wirkung und die tatsächliche Wissensvermittlung zu unterscheiden.",
-   "beispiel": "Ein Vortragender erzählt mit Witz, schwungvoller Gestik und großer Begeisterung eine Erfindung, obwohl der inhaltliche Text frei erfunden ist, und das Publikum bewertet ihn dennoch als Fachmann.",
+   "titel": "Der Vortrag",
+   "kurz": "Dieser Abschnitt erklärt den Vortrag als eine Form des Unterrichts, bei der die Lehrkraft allen Kindern gleichzeitig etwas erklärt. Dabei muss darauf geachtet werden, das Gedächtnis der Schülerinnen und Schüler nicht zu überfordern. Das hilft dabei, neue Informationen dauerhaft im Gehirn zu speichern.",
+   "beispiel": "Die Lehrkraft zeigt zu Beginn eines Vortrags über Tiere eine übersichtliche Skizze, an der sich die Kinder orientieren können.",
    "begriffe": [
     {
-     "begriff": "Doktor-Fox-Effekt",
-     "einfach": "Ein Phänomen, bei dem eine Lehrkraft durch mitreißendes Verhalten als kompetenter wahrgenommen wird, als sie inhaltlich ist."
+     "begriff": "Vortrag",
+     "einfach": "Eine typische Form des darbietenden Unterrichts zur Präsentation von Inhalten an alle Lernenden gleichzeitig."
     },
     {
-     "begriff": "Emotionale Ansteckung",
-     "einfach": "Die Übertragung von gezeigten Gefühlen der Lehrkraft auf die Stimmung und Motivation der Lernenden."
-    },
-    {
-     "begriff": "Verführung",
-     "einfach": "Die Täuschung über die echte Fachkompetenz durch ein besonders positives und gewinnendes Auftreten."
+     "begriff": "Advance Organizer",
+     "einfach": "Eine visuelle oder strukturelle Orientierungshilfe, die vor einem Vortrag die wesentlichen Aspekte verdeutlicht."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Fragend-entwickelndes Gespräch & Dialogische Gesprächsführung",
-   "kurz": "Hier werden zwei verschiedene Arten verglichen, wie Lehrkräfte mit der Klasse Gespräche führen. Beim klassischen fragend-entwickelnden Gespräch führt die Lehrkraft Schritt für Schritt durch Fragen zu einer Lösung, was oft zu starren Abläufen führt. Bei der dialogischen Gesprächsführung besprechen die Kinder Themen gleichberechtigter untereinander und nutzen gezielt Fachsprache.",
-   "beispiel": "Statt ständig zu bewerten, fordert die Lehrkraft die Kinder auf, die Erklärung einer Mitschülerin mit eigenen Worten zu begründen.",
+   "titel": "Der Doktor-Fox-Effekt",
+   "kurz": "Hier wird beschrieben, dass das Auftreten einer Lehrkraft die Wahrnehmung ihrer Fachkompetenz stark beeinflussen kann. Wenn jemand sehr begeistert und mitreißend spricht, wirkt diese Person oft kompetenter als sie tatsächlich ist. Das ist wichtig zu wissen, weil reine Begeisterung nicht automatisch zu langfristigem Lernerfolg führt.",
+   "beispiel": "Ein Schauspieler hält einen Vortrag mit erfundenen Fakten, wirkt aber so schwungvoll, dass das Publikum ihn für einen echten Experten hält.",
    "begriffe": [
     {
-     "begriff": "fragend-entwickelndes Gespräch",
-     "einfach": "Ein Unterrichtsgespräch, bei dem die Lehrkraft durch gezielte Fragen Schritt für Schritt zu einem Wunschergebnis lenkt."
+     "begriff": "Doktor-Fox-Effekt",
+     "einfach": "Ein Phänomen, bei dem eine Lehrkraft wegen äußerer Merkmale wie Enthusiasmus oder Charisma als kompetenter eingeschätzt wird, als sie ist."
     },
     {
-     "begriff": "IRE-Schema",
-     "einfach": "Ein enges Gesprächsmuster aus Frage der Lehrkraft (Initiation), Antwort (Response) und Bewertung (Evaluation)."
+     "begriff": "Emotionale Ansteckung",
+     "einfach": "Die Übertragung von positiven Gefühlen der Lehrkraft auf die Lernenden zur Steigerung der Motivation."
     },
     {
-     "begriff": "dialogische Gesprächsführung",
-     "einfach": "Ein Unterrichtsgespräch, bei dem Lehrkraft und Kinder gemeinsam Verantwortung für das Gespräch übernehmen und fachlich diskutieren."
+     "begriff": "„Verführung“",
+     "einfach": "Ein Erklärungsansatz, bei dem eine positive Ausstrahlung der Lehrkraft höhere Kompetenz vortäuscht."
+    },
+    {
+     "begriff": "Non-Verbale Botschaften als Marker",
+     "einfach": "Körpersprache wie Mimik und Gestik, die das Zuhören erleichtert und Inhalte unterstreicht."
     }
    ]
   },
   {
    "id": "u5",
+   "titel": "Fragend-entwickelndes Gespräch & Dialogische Gesprächsführung",
+   "kurz": "Dieser Abschnitt vergleicht zwei Arten von Unterrichtsgesprächen. Beim fragend-entwickelnden Gespräch führt die Lehrkraft die Kinder durch Fragen zu einem festen Ziel, was oft starr sein kann. Die dialogische Gesprächsführung setzt hingegen darauf, dass Kinder aktiv mitreden, gemeinsam nachdenken und Verantwortung für das Gespräch übernehmen.",
+   "beispiel": "Statt nur richtige Antworten abzufragen, lässt die Lehrkraft die Kinder in Zweierpaaren miteinander über eine Lösung diskutieren.",
+   "begriffe": [
+    {
+     "begriff": "fragend-entwickelndes Gespräch",
+     "einfach": "Eine Unterrichtsform, bei der die Lehrkraft als Moderatorin durch Fragen Schritt für Schritt eine Lösung erarbeitet."
+    },
+    {
+     "begriff": "IRE-Schema",
+     "einfach": "Eine enge Gesprächsabfolge aus Frage der Lehrkraft (Initiation), Antwort des Schülers (Response) und Bewertung (Evaluation)."
+    },
+    {
+     "begriff": "dialogische Gesprächsführung",
+     "einfach": "Ein anspruchsvolles Unterrichtsgespräch mit geteilter Verantwortung, bei dem die Lehrkraft weniger bewertet und die Lernenden fachlich miteinander diskutieren."
+    }
+   ]
+  },
+  {
+   "id": "u6",
    "titel": "Direkte Instruktion",
-   "kurz": "Die Direkte Instruktion ist eine Schritt-für-Schritt-Methode, die von der Lehrkraft stark angeleitet wird und auf klare Lernziele setzt. Sie verläuft von einer kurzen Wiederholung über die Erklärung der Lehrkraft bis hin zu Übungen in der Gruppe und allein. Dies hilft besonders Kindern mit Lernschwierigkeiten, gut strukturierte Aufgaben schrittweise zu verstehen.",
-   "beispiel": "Die Lehrkraft wiederholt kurz das Erweitern von Brüchen, macht eine neue Aufgabe an der Tafel vor, lässt dann Paare gemeinsam üben und gibt schließlich Einzelaufgaben mit Rückmeldung.",
+   "kurz": "Hier geht es um eine Methode, bei der Lerninhalte in ganz klaren Schritten erklärt und eingeübt werden. Die Lehrkraft leitet das Lernen stark an, gibt direktes Feedback und lässt die Kinder intensiv üben. Das hilft besonders Kindern mit Startschwierigkeiten oder bei stark strukturierten Themen.",
+   "beispiel": "Die Lehrkraft zeigt Schritt für Schritt eine Rechenmethode an der Tafel, übt sie mit der Klasse gemeinsam und lässt die Kinder danach selbstständig Aufgaben lösen.",
    "begriffe": [
     {
      "begriff": "Direkte Instruktion",
-     "einfach": "Eine geleitete Unterrichtsmethode in vier festen Phasen mit hohem Übungsanteil und direktem Feedback."
+     "einfach": "Eine lehrkraftgeleitete Unterrichtsmethode, die auf dem Informationsverarbeitungsansatz basiert und in vier festen Phasen verläuft."
     }
    ]
   }

@@ -1,6 +1,6 @@
-# Aufgabe 4 Hardy.pdf
+# Aufgabe 4.pdf
 Pfad: BW-A Sb1/Abgaben/Abgabe 4
-Id: 18au3zyBwwG3ThedKg_NpnemDqHCq5u82
+Id: 1Ex10yQBnkjnRh9MlDAlPneVBbJzjP4lF
 ## S1
 11. Dezember
 
@@ -13,7 +13,8 @@ https://www.qua-lis.nrw.de/schulentwicklung-nrw/unterricht/sprache/englisch-in-d
 primarstufe/unterrichtsvideos
 
 Aufgabenteil 2 - individuell: Machen Sie sich beim Betrachten der Videoausschnitte Notizen
-und bewerten Sie den gesehenen Unterricht nach folgenden Tiefenmerkmalen:
+von maximal einer Seite und bewerten Sie den gesehenen Unterricht nach folgenden
+Tiefenmerkmalen:
 
 • Klassenführung
 • kognitive Aktivierung
@@ -22,8 +23,8 @@ und bewerten Sie den gesehenen Unterricht nach folgenden Tiefenmerkmalen:
 Orientieren Sie sich an deren definitorischen Beschreibungen des jeweiligen Merkmals.
 Vergeben Sie für jedes der drei Tiefenmerkmalen jeweils eine globale Bewertung von 1 (nicht
 vorhanden), 2 (selten), 3 (eher vorhanden) oder 4 (vorhanden). Notieren Sie zu jeder Bewertung
-in Stichworten Ihre wichtigsten Gründe für diese Bewertung und verweisen Sie auf bestimmte
-Teile des Videos (z. B. 00:08:00–00:12:00).
+Ihre wichtigsten Gründe für diese Bewertung und verweisen Sie auf bestimmte Teile des Videos
+(z. B. 00:08:00–00:12:00).
 
 Aufgabenteil 3 - Partnerarbeit:
 
@@ -54,11 +55,13 @@ Abgabe
 Ihre Abgabe soll drei Aufgabenteile enthalten (Aufgabe 2 Person A, Aufgabe 2 Person B,
 Aufgabe 3 gemeinsam). Aus Ihren Abgaben zu Aufgabe 2 muss ersichtlich werden, dass Sie
 sich mit dem Video beschäftigt haben; allgemeine Formulierungen reichen ausdrücklich nicht.
-Alle Abschnitte sollten in ganzen Sätzen beantwortet werden. In allen Abschnitten muss korrekt
-zitiert werden. Verfassen Sie nur ein Literaturverzeichnis für das gesamte Dokument.
+In allen Abschnitten muss korrekt zitiert werden (Video und Literaturangaben). Alle Abschnitte
+sollten in ganzen Sätzen beantwortet werden. Verfassen Sie nur ein Literaturverzeichnis für das
+gesamte Dokument.
 
 Formales
- • Umfang zwei bis drei DIN A4-Seiten (exkl. Deckblatt & Literaturverzeichnis)
+
+ • Umfang drei bis fünf DIN A4-Seiten (exkl. Deckblatt & Literaturverzeichnis)
  • Schriftgröße 12, Zeilenabstand 1,5-zeilig, Blocksatz, normale Seitenränder
  • Standardschriften wie Arial, Calibri oder Times New Roman
  • Text enthält: Überschrift und Text

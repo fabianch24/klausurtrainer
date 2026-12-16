@@ -1,0 +1,855 @@
+# Bay et al. 2024.pdf
+Pfad: Claude/Literatur/FD1 Literaturdidaktik
+Id: 17Ddd8FOOOJrN0V_oh8JqlYa3vt12KO5g
+## S1
+311
+
+Dezenter Support für eigenständiges Lesen. Empiri-
+sche Überprüfung eines Passepartout-Aufgabensets
+für erzählende Literatur
+Wolfgang Bay, Friedemann Holder, Maribel Maier
+
+Die historische Verortung einer „lesedidaktischen Zeitenwende” (Gailber-
+ger/Sappok 2021: 4) wird für gewöhnlich mit dem Jahr 2000 und dem so-
+genannten PISA-Schock verbunden: Das Beben, welches das allenfalls mä-
+ßige Abschneiden deutscher Schüler:innen in der ersten der großen inter-
+nationalen Vergleichsstudien in der Community ausgelöst hatte, zog eine
+grundlegende Neuorientierung der Disziplin nach sich, eine Aufwertung
+des Stellenwertes der Deutschdidaktik und eine umfassende Diskussion
+darüber, was unter dem (didaktischen) Konstrukt Lesen zu verstehen sei.
+Bei der Nachzeichnung der lese- und literaturdidaktischen Tektogenese
+darf jedoch ein kleines Vorbeben nicht außer Acht gelassen werden, war es
+doch richtungsweisend für die Veränderungen nach PISA. 1997 initiierte
+die Deutsche Forschungsgesellschaft das Schwerpunktprogramm „Leseso-
+zialisation in der Mediengesellschaft”, in dem unter anderem dem Prozess
+der Lese-Enkulturation transdisziplinär nachgegangen werden sollte (Gro-
+eben 1998: vii). Ein weiteres Ziel identifizierte Hartmut Eggert in der Be-
+schreibung und Modellierung praxisrelevanten Wissens:
+ Ich denke, dass angesichts der Beschleunigung der Technologieum-
+ brüche und der damit evident gewordenen Historizität von Wissen
+ eine erhebliche Verunsicherung über die erforderlichen Kompeten-
+ zen zur kulturellen Teilhabe besteht und dass von den Experten er-
+ wartet wird, dass sie ein Beratungswissen für planvoll Handelnde
+ im Sozialisationsprozess bereitstellen, d.h. am Ende sollte die
+ Grundlagenforschung der Einzelprojekte zusammengeführt werden
+ zu theoretischen Aussagen in praktischer Absicht. (Eggert/Groeben
+ 1998: 248)
+Eine dieser theoretischen Aussagen manifestiert sich in praktischer Ab-
+sicht in dem Mehrebenenmodell des Lesens von Cornelia Rosebrock und
+Daniel Nix (2017), das eine didaktische Perspektive auf Lesekompetenz er-
+öffnet. Es wurde in dem Schwerpunktprogramm Lesesozialisation in der
+
+© Der/die Autor(en), exklusiv lizenziert an Springer-Verlag GmbH, DE, ein Teil von Springer Nature 2024
+M. -O. Carl et al. (Hrsg.), Literarische Texte lesen – Texte literarisch lesen,
+https://doi.org/10.1007/978-3-662-67816-9_18
+## S2
+312
+
+Mediengesellschaft entwickelt und spiegelt die Erkenntnisse des Pro-
+gramms wie auch die Diskussionen nach PISA wider. Die kognitive Dimen-
+sion des Lesens erhält in ihm verstärkt Beachtung, indem die mentalen
+Operationen beschrieben werden, die Lesende zum Dechiffrieren und Ver-
+stehen des Textes benötigen. Diese Modellierung basiert auf kognitions-
+psychologischen Konstruktbeschreibungen (vgl. bspw. Lenhard 2019). Da-
+her liegt es nahe, dass auch die Frage, wie Schüler:innen beim Verstehen
+von Texten unterstützt werden können, aus kognitionspsychologischer
+Perspektive beantwortet wird: Es ist notwendig, Lesestrategien explizit zu
+lehren, die Schüler:innen zu instruieren und sie Trainingsprogramme
+durchlaufen zu lassen, die die Teilkomponenten des Textverstehens iso-
+liert trainieren (vgl. Rosebrock 2012: 8; Gold et al. 2006). Diese Isolation
+stellt die Lesedidaktik inzwischen in Frage, allen voran Cornelia Rosebrock
+(2022). Dabei bezweifelt sie nicht, dass Üben und Trainieren notwendig
+wären, sondern hat vielmehr Bedenken, dass das eigenständige Lesen und
+die Enkulturation der jungen Lesenden angesichts der vielen zu erledigen-
+den verstehensunterstützenden Tasks aus dem Blick geraten. Ziel kann
+also nicht sein, dass Schüler:innen lediglich die mentalen Operationen des
+Verstehens von Texten beherrschen; Ziel muss vielmehr sein, dass sie in
+ihrem autonomen Lesen unterstützt werden bzw. es ihnen überhaupt er-
+möglicht wird. Die alte Leitfrage, wie Schüler:innen beim Verstehen von
+Texten unterstützt werden können, muss aus der Sicht der aktuellen lese-
+didaktischen Forschung daher reformuliert werden: Wie ist Unterstützung
+möglich, ohne Schüler:innen beim Lesen zu stören?
+Zu dieser Frage wird im Folgenden eine Idee vorgestellt, ein dezenter Sup-
+port zur Unterstützung von Textverstehen und literarischem Lernen, der
+eingebettet ist in ein eigenständiges Lese-Setting. Er zielt auf die Klassen 3
+und 4.
+Zunächst wird das Strategie-Training vorgestellt (2.), dann die For-
+schungsfragen, die sich auf das Training beziehen (3.). Es folgt ein Bericht
+zur Pilotierung (4.) und zu seiner empirischen Validierung (Wirksamkeit)
+(5.). Der Auftakt besteht aus einem Aufriss der Probleme, mit denen sich
+Leseförderprogramme konfrontiert sehen (1.), um davon ausgehend das
+Programm zu begründen.
+## S3
+313
+
+1. Leseverstehensförderung aktuell – zwei Problemfelder
+In den Programmen, die zur Unterstützung des Leseverstehens entstehen,
+lassen sich (mindestens) zwei Problemfelder ablesen. Eines scheint die
+hohe Abstraktheit sowie die metakognitive Zielgerichtetheit der Strategie-
+programme zu sein. Kelley und Clausen-Grace (2006; 2010) beispielsweise
+schlagen in ihren Publikationen vor, junge Leser:innen im Strategieaufbau
+zu unterstützen, indem sie zu einer Metareflexion des eigenen Leseprozes-
+ses anleiten, beispielsweise über die Beurteilung, welche Lesestrategien
+aus einem gegebenen Strategie-Set bereits genutzt werden und welche
+mehr genutzt werden sollten. Auch in der deutschsprachigen Diskussion
+folgen die Autor:innen der Annahme, dass metakognitives Wissen über Le-
+sestrategien für die Lesekompetenz entscheidend wäre (vgl. Streblow
+2004) und bilden dies in ihren Konzeptionen ab (vgl. Schilcher/Wild 2019;
+Philipp 2015). Die eigentliche mentale Operation, die für das Verstehen
+entscheidend ist, steht somit nicht im Zentrum der Betrachtung.
+Mittlerweile existieren Anhaltspunkte dafür, dass derartige Strategie-
+Schulungen nicht zielführend sind. Konzeptionelles und metakognitives
+Wissen in Bezug auf Lesestrategien sind noch kein Indikator für ein gutes
+Leseverständnis. PISA 2018 belegt dies empirisch: Während deutsche Ju-
+gendliche im Bereich Lesestrategiewissen zu den leistungsstärksten gehö-
+ren, schneiden sie beim Leseverständnis nur leicht überdurchschnittlich
+ab (vgl. Reiss et al. 2019). Grundsätzlich muss also die Frage gestellt wer-
+den, wie strategisches und vor allem prozedurales Wissen sinnvoll imple-
+mentiert werden kann.
+Das zweite zentrale Problem der Leseunterstützungsbemühungen schließt
+an die o.g. Schwierigkeiten an. Es betrifft die eingeschränkte Eigenständig-
+keit, die den Lesenden zugebilligt wird. Viele Programme stehen in ihrer
+gängelnden Art dem eigenständigen Lesen entgegen. Auch geläufige Di-
+daktisierungsformen und Unterrichtsempfehlungen seien oft so gestaltet,
+„dass immersives Lesen mit ihnen in der Regel aktiv verhindert wird”, so
+Rosebrock (2022: 11). Dabei ist der Stellenwert des eigenständigen Lesens
+in der gegenwärtigen Lesedidaktik hoch (vgl. ebd.: 10). Es ist ein Konsens
+der Lesedidaktik, dass sich der literarische Lesemodus durch Eigenstän-
+digkeit auszeichnet (vgl. Kelley/Clausen-Grace 2010; Rieckmann 2015).
+Allerdings stellt sich die Frage, wie sich das eigenständige Lesen mit stra-
+tegieorientierter Unterstützung verbinden lässt. Kelley und Clausen-Grace
+## S4
+314
+
+(2010) machen mit ihrer R5-Methode einen Vorschlag, der auf metakogni-
+tives Wissen zielt. Mit dem Dezenten Support wird ein anderer Fokus ge-
+setzt. Das Leseförderprogramm zielt darauf ab, Verstehensprozesse, die
+für die Rezeption literarischer narrativer Texte unabdingbar sind, zu mo-
+dellieren und in Tasks abzubilden, so dass Schüler:innen diese mentalen
+Operationen durchführen und einüben.
+
+2. Aufgabenbasiertes Strategietraining Dezenter Support
+Das vorliegende Projekt will den in Kapitel 1 dargestellten Problemen mit
+einem innovativen Strategie-Training begegnen, bei dem Grundschüler:in-
+nen Aufgaben im Rahmen von selbständigen Lesezeiten bearbeiten. Diese
+Aufgaben sind so gestaltet, dass sie „fokussierenden textsyntaktischen
+Support” (Steinmetz 2020: 108) liefern und die jungen Leser:innen auf re-
+levante narrative Strukturen hinweisen. Ziel ist es, diese narrativen Super-
+strukturen bei ihnen mental zu verankern und so die Bildung von Makro-
+strukturen und die Konstruktion von Inferenzen zu unterstützen (vgl.
+Kintsch/van Dijk 1983; van Dijk 1980). Beides sind für das Leseverstehen
+zentrale hierarchiehohe Prozesse (vgl. Lenhard 2019: 15 ff.). Mit dem De-
+zenten Support wird also nicht auf metakognitives Wissen wie bei Kelley
+und Clausen-Grace (2010) abgezielt, sondern auf eine Strategie, die die
+hierarchiehohen Prozesse und damit neben der Konstruktion des Situati-
+onsmodells auch die des Kontextmodells unterstützt. Dass die in dem Pro-
+gramm angebotenen Tasks bei systematischer Einübung bei Schüler:innen
+auch über den konkreten Text hinaus für elaborierte Verstehensoperatio-
+nen und somit bessere Verstehensleistungen sorgen, zeigen bereits Studien
+aus dem englischsprachigen Raum, die in den frühen 1980er Jahren
+durchgeführt wurden (vgl. Beck/Omanson/McKeown 1982; Singer/Don-
+lan 1982).
+Die Aufgabenkonstruktion beruht auf theoretischen Einsichten in textlin-
+guistische und narratologische Eigenschaften von Erzähltexten, die als
+kleinste gemeinsame Nenner solcher Texte gelten können.
+## S5
+315
+
+Vorüberlegungen zum Plot
+Was einen Text distinktiv in seiner narrativen Qualität erkenntlich macht,
+ist auf der Ebene der Tiefenstruktur die Handlung, die – durch ein:e Er-
+zähler:in aus den chaotischen Geschehenselementen ausgewählt, geordnet
+und präsentiert – dem Text seine narrative Struktur verleiht. Auf der
+Grundlage formalistischer und strukturalistischer Erkenntnisse (Greimas
+1971; Lotman 1972; Propp 1975) entwirft Tatjana Jesch (2009) ein hand-
+lungsbasiertes Geschichtenschema, das insofern hochintegrativ ist, als es
+sowohl kognitions- und handlungspsychologische Erkenntnisse (Christ-
+mann 2018; van Dijk 1980; Zwaan/Langston/Graesser 1995) wie auch nar-
+ratologische vereint und zudem den Ansprüchen wissenschaftlicher Ein-
+fachheit genügt (zur Genese und Überlegenheit des Modells vgl. Bay 2022:
+34–39).
+Wie in Abbildung 1 dargestellt, besteht eine Geschichte nach Jesch sche-
+matisch gesehen aus verschiedenen Elementen: Auf eine handlungsauslö-
+sende Anfangssituation reagieren die (Haupt-)Figuren mit einem Hand-
+lungsziel, dem die Handlung der (Haupt-)Figuren folgt. Auf dem Weg hin
+zu dem Ziel erfahren die (Haupt-)Figuren Hilfe bzw. Widerstand durch
+Handlungen von Nebenfigur(en) bzw. Effekte von Wirkungsfaktoren. Dies
+führt zu einer Endsituation, in der die (Haupt-)Figuren das Handlungsziel
+erreichen oder nicht erreichen. Die Elemente sind entlang eines Zeitstrahls
+geordnet. Die chronologische Darstellung findet sich jedoch selten auch so
+konkretisiert in der medialen Präsentation der Geschichte wieder, sondern
+stellt das Ergebnis eines leser:innenseitigen Rekonstruktionsprozesses dar
+(vgl. Bay 2022: 35 f.; Jesch 2009: 81 f.).
+## S6
+316
+
+Abb. 1: Geschichtenschema nach Jesch (2009, S. 81). Eigene Darstellung.
+
+Das Geschichtenschema lässt sich am Beispiel von Kiste (Wirbe-
+leit/Heidschötter 2014), der Lektüre unseres Leseförderungsprogramms,
+veranschaulichen. Die Comic-Serie erzählt von den Abenteuern des Jun-
+gen Mattis und seinem besten Freund Kiste, einer verzauberten Werkzeug-
+kiste, die Mattis eines Tages vor seiner Tür findet. Anfangs entsteht die
+schwierige Situation, dass Mattis’ Eltern beim Anblick von Kiste erstarren;
+Kiste hat stets diese Wirkung auf Erwachsene. Daraufhin möchte Mattis
+seine Eltern wieder „aufwecken”. Dieses implizite Handlungsziel struktu-
+riert den weiteren Verlauf der Geschichte. Gemeinsam mit Kiste muss Mat-
+tis einige Hindernisse überwinden (er muss herausfinden, was es mit dem
+Erstarren seiner Eltern auf sich hat und welche Gegenmittel es gibt). Dabei
+stößt er auf Schwierigkeiten (schlechtes Wetter, Dunkelheit), aber er er-
+fährt auch Unterstützung (durch Kiste und durch einen Zauberer). Schließ-
+lich gelingt es Mattis, seine Eltern wieder aufzuwecken, womit er sein Ziel
+erreicht.
+## S7
+317
+
+Vorüberlegungen zur Perspektive
+Ein weitere wichtige Verstehensdimension bei der Rezeption narrativer
+Texte ist die Perspektive. In der Literaturwissenschaft wird dieses Phäno-
+men klassischerweise über die Analyse der Erzähl(er:innen-)perspektive
+adressiert. Diese wird von Wolf Schmid definiert „als der von inneren und
+äußeren Faktoren gebildete Komplex von Bedingungen für das Erfassen
+und Darstellen eines Geschehens”. Die Analyse der Perspektiven ermög-
+licht es u.a. darzustellen, wie aus einem fiktiven Geschehen eine Ge-
+schichte, eine Erzählung und ihre Präsentation wird. (Schmid 2014: 121)
+Lesepsychologische Befunde machen jedoch deutlich, dass Lesende nicht
+nur gegebene Informationen verarbeiten, sondern vielmehr zu vorliegen-
+den Texten „zusätzliche Texte” herstellen (Grzesik 2005: 223), um zu ei-
+nem Textverständnis zu gelangen. Dass dies auch für Perspektivverstehen
+gilt, lässt sich aus der Studie von Black, Turner und Bower (1979) ableiten,
+die untersuchen, wie sich Perspektivwechsel auf die Rezeption auswirken
+und feststellen, dass Lesende durchaus in der Lage sind, nicht-gegebene
+Perspektiven zu rekonstruieren, wenn Texte dies verlangen. Außerdem
+entwickeln Leser:innen eigene Perspektiven auf das dargestellte Gesche-
+hen (vgl. Nünning/Nünning 2000). Besonders deutlich zeigt sich das im
+Perspektiv-Parameter der Ideologie (vgl. Schmid 2014: 123): Rezipieren-
+den ist (mit dem Alter zunehmend) klar, dass Handlungen und Ereignisse
+von unterschiedlichen Figuren unterschiedlich bewertet werden, auch
+wenn diese Bewertungen in Schrift und Bild nicht expliziert werden. Sie
+werden entsprechend rekonstruiert. Außerdem bilden sich Rezipierende
+selbst ein Urteil über Handlungen und Ereignisse; sie ergreifen sozusagen
+Partei.
+Eine didaktische Modellierung, die dies berücksichtigt, liegt mit dem Mo-
+dell der Perspektivübernahmekompetenz von Rietz (2017) vor. In dem the-
+oriebasierten literaturdidaktischen Modell integriert er sowohl die Ebene
+der Konstruktion der narrativen Welt durch den Erzähler/die Erzählerin
+(seine/ihre Perspektive auf die Welt und die Perspektivdarstellung der Fi-
+guren) als auch die Ebene der Rezipient:innen, bei denen sich – abhängig
+von ihrem Entwicklungsstand – Perspektivübernahmen, Perspektivkoor-
+dination und Perspektivkonstruktion beobachten lassen.
+## S8
+318
+
+Rietz geht es neben den Perspektiven, die Figuren innerhalb der erzählten
+Welt (explizit oder implizit) hervorbringen, auch um Perspektiven, die Le-
+ser*innen auf die erzählte Welt und ihre Handlung entwickeln (vgl. ebd.
+2017: 91). Dass sie Handlungsweisen und Handlungsziele von Figuren be-
+urteilen und an diese lebensweltlichen Maßstäbe anlegen, muss bei der Be-
+schreibung des Rezeptionsprozesses narrativer Texte berücksichtigt wer-
+den.
+Perspektivübernahme, Perspektivrekonstruktion und die Entwicklung ei-
+gener ideologischer Perspektiven lassen sich an der Lektüre der Kiste-
+Bände nachvollziehen. Das fiktive Geschehen der Bände wird u.a. dadurch
+zu einer Serie von Geschichten, dass es der Figur von Mattis folgt. Indem
+seine Handlungsziele laufend implizit oder explizit thematisiert werden,
+wird seine Perspektive stark gemacht und von Lesenden unwillkürlich
+übernommen (Perspektivübernahme). Um die Geschichten jedoch um-
+fänglich zu verstehen, ist es auch erforderlich, Perspektiven von Nebenfi-
+guren zu rekonstruieren, die nicht explizit gegeben sind, etwa weil sie dort
+abwesend sind, wo die Geschichte spielt. Das ist zum Beispiel im zweiten
+Kiste-Band der Fall, wo das Eintreffen der Großeltern erwartet wird, wäh-
+rend Kistes Bauprojekt aus dem Ruder läuft (Perspektivrekonstruktion).
+Zugleich entwickeln Lesende wertende Perspektiven – über die Grenze der
+Diegese hinweg. Sie beurteilen beispielsweise Mattis’ Bauprojekt auf sub-
+jektive Weise (Entwicklung eigener ideologischer Perspektiven).
+
+Passepartout-Aufgabenset
+Aus diesen Vorüberlegungen zu Handlungsstruktur und Perspektive ergibt
+sich das folgende Passepartout-Aufgaben-Set:
+ (1) Beschreibe die (schwierige) Situation, in die die Figur am Anfang
+ der Geschichte gerät.
+ (2) Benenne das Ziel, dem die Figuren (z.B. aufgrund der schwierigen
+ Situation in dem Abschnitt nachgehen.
+ (3) Bekommt die Figur Hilfe, ihr Ziel zu erreichen? Versucht jemand
+ oder etwas, sie daran zu hindern?
+ (4) Kann die Figur ihr Ziel erreichen?
+ (5) Beschreibe, wie andere das Ziel beurteilen. Ist es ein gutes Ziel?
+ Wie beurteilst du es?
+## S9
+319
+
+Die Aufgaben 1 bis 4 beziehen sich auf die Plot-Struktur, Aufgabe 5 auf Per-
+spektive. Beide Konzepte sind wichtige Komponenten der Superstruktur
+narrativer Texte. Indem die Aufgaben zentrale Elemente von Erzähltexten
+fokussieren, weisen sie auf die verallgemeinerbare Handlungsstruktur nar-
+rativer Texte und auf die Perspektiven-Abhängigkeit von Geschichten lau-
+fend hin. Dieser Zugang, so die Hypothese, sorgt dafür, dass die Aufgaben
+in einem positiven Spannungsverhältnis zwischen Kompetenzorientierung
+(Beherrschung des Schemas) und Gegenstandsorientierung (schematische
+Strukturierung der Geschichten) sowie zwischen Instruktivismus (den
+Aufgaben inhärente Konzepte) und Konstruktivismus (die Anwendung der
+Konzepte) angesiedelt sind (vgl. Steinmetz 2020: 122 –124, 236 f.). Zudem
+fordern sie von den Schüler:innen makrostrategische Operationen (vgl.
+van Dijk 1980) und ermöglichen so die Einübung der mentalen Prozesse
+„Selegieren und Bündeln relevanter Informationen”, „Inferieren impliziter
+Informationen” und „Paraphrasieren rekonstruierter Informationen” (vgl.
+Bay 2022; Leopold 2009; Richter/Schnotz 2018).
+Die Formulierungen der Aufgaben wurden für das Leseförderprogramm
+Dezenter Support an die einzelnen Episoden der Kiste-Reihe angepasst. Zu
+Band 1, Abschnitt 2 lautet die Aufgabe folgendermaßen: „Beschreibe die
+schwierige Situation, in die Mattis durch Kiste gerät.” Zu Band 4, Abschnitt
+3 heißt es: „Beschreibe die Situation, in der sich Mattis und Kiste befinden.
+Zu welchem Problem führt sie?”
+Die einzelnen Bände der Kiste-Reihe beinhalten mehrere Episoden, in de-
+nen sich die Protagonisten Ziele setzen, die dann bearbeitet und erreicht
+oder nicht erreicht (und unterschiedlich beurteilt) werden. An diesem
+Schema orientierten sich die Aufgaben zu den einzelnen Episoden, so dass
+die durch die Aufgaben programmierte Fokussierung von allen Schüler:in-
+nen mehrfach durchlaufen wurde. Die wiederholte Bearbeitung bildete die
+Grundlage für das implizite Erlernen dieser (narrativen) Leseverstehens-
+strategien.
+## S10
+320
+
+Unterrichtssetting
+Die im vorliegenden Rahmen entwickelte Unterrichtseinheit zur empiri-
+schen Überprüfung des aufgabenbasierten Strategietrainings umfasste
+acht Unterrichtsstunden. In den ersten beiden Stunden erlernten die Schü-
+ler:innen die Aufgabenbearbeitung und erhielten eine Einführung in die
+Comic-Serie Kiste. In den darauffolgenden sechs Unterrichtsstunden lasen
+sie selbstständig in eigenem Tempo und selbstgewählter Reihenfolge die
+Bücher der Kiste-Serie und bearbeiteten dazu das Aufgabenset in einem
+Logbuch. Wie in Abbildung 2 dargestellt, nutzte die Lehrkraft den Beginn
+der jeweiligen Doppelstunden, um etwaige Schwierigkeiten mit der Aufga-
+benbearbeitung zu besprechen und die Strategieanwendung zu modellie-
+ren. Anschließend lasen die Schüler:innen ca. 50 Minuten eigenständig
+und beschäftigten sich mit den Tasks in ihren Logbüchern. Die darauffol-
+gende Phase der Partner:innengespräche (ca. 10 Minuten) bot den Schü-
+ler:innen die Gelegenheit, das Gelesene zu evaluieren, über die Logbuch-
+aufgaben zu sprechen und von dem eigenständig Erlesenen zu berichten.
+In der abschließenden Plenumsphase wurde an die Peer-Gespräche und
+die Aufgabenbearbeitung angeknüpft. Die Lehrkraft fragte nach Schwierig-
+keiten, um diese zu Beginn der nächsten Stunde erneut aufgreifen zu kön-
+nen, sodass im Sinne des cognitive apprenticeship (vgl. Col-
+lins/Brown/Newman 1988) eine korrekte Aufgabenbearbeitung und Stra-
+tegieanwendung gewährleistet war.
+## S11
+321
+
+Abb. 2: Struktur der Unterrichtsphasen. Eigene Darstellung.
+
+Das besagte Aufgaben-Set wurde den unterschiedlichen Kiste-Bänden an-
+gepasst und in zwei vierten Klassen (N=50 Schüler:innen) in einer ersten
+Pilotierung getestet.
+
+3. Fragestellung und methodisches Vorgehen
+Die theoretisch hergeleiteten Passepartout-Aufgaben sollten hinsichtlich
+ihrer grundsätzlichen Wirkung und Praktikabilität empirisch evaluiert
+werden. Untersuchungsleitend war dabei folgende Frage:
+Welche Wirkung zeigt sich bei Verstehensprozessen von Schüler:innen, die
+die Aufgaben mehrfach an seriellen Bild-Text-Narrationen durchlaufen
+haben? Sind struktur-abhängige (Re-)Konstruktionen erkennbar?
+## S12
+322
+
+Um diese Frage zu beantworten und gleichzeitig den im internationalen
+lesedidaktischen Diskurs herrschenden methodologischen Konzepten zu
+folgen, die eine bestmögliche Implemtationswahrscheinlichkeit fokussie-
+ren, war für die Pilotierung der Design-based-research-Ansatz leitend. Bei
+diesem Ansatz, der auf Ann Brown (1992) zurückgeht, generiert die Inter-
+aktion zwischen theoretischer Fundierung von Unterrichtskonzepten und
+-methoden, deren praktischer Umsetzung durch Lernende und Lehrende
+und einer systematischen wissenschaftlichen Evaluation Erkenntnisse
+über wirksame und praktikable Interventionen (vgl. Philipp/Souvignier
+2016: 12 f.). In einem iterativen Prozess werden die Maßnahmen im Feld
+nach und nach optimiert, ohne ihr theoretisches Grundgerüst zu verlassen.
+Gleichzeitig erwerben die Lehrpersonen über rezeptartige Vorgaben kon-
+zeptionelles und strategisches Wissen, das wiederum der Überwindung der
+Untiefe zwischen Theorie und Praxis dienen kann. Neben der Optimierung
+der Unterrichtsmaßnahmen aber spielen die Erkenntnisse zurück in die
+Theoriebildung, was als enormer Vorteil der Methode angesehen werden
+kann (vgl. Hußmann et al. 2013: 32 f.).
+In dem konkreten Fall führten wir zwei Iterationen mit zwei vierten Klas-
+sen aus Grundschulen im Raum Südbaden durch. Die Schüler:innen wur-
+den von Studierenden unterrichtet, wobei zwei Studentinnen Klasse A und
+eine Studentin Klasse B unterrichteten. Ziel war dabei, einerseits for-
+schungsökonomisch zu handeln und die Hürden für die teilnehmenden
+Schulen möglichst gering zu halten, andererseits aber durch eine realisti-
+sche Zahl an Lehrpersonen die Praktikabilität für den regulären Deutsch-
+unterricht zu gewährleisten. Die Studentinnen waren Teilnehmerinnen ei-
+nes Seminars, dass sich mit der Unterstützung von Schüler:innen beim
+Verstehen literarischer Texte beschäftigte. Der Dezente Support war Ge-
+genstand einer zweistündigen Sitzung. Zusätzlich waren die Studentinnen
+bei der Vorbereitung der Unterrichtsmaterialien und der Konkretisierung
+der Aufgaben beteiligt.
+## S13
+323
+
+Erhebung der Adhärenz
+Ob die Schüler:innen auch die Operationen durchführen (können), die das
+Programm implementieren möchte, ist eine für die Konzeption, die Wir-
+kungsbeschreibung sowie die Implementationstauglichkeit des Pro-
+gramms zentrale Frage. In der vorliegenden Studie wurden zur Analyse der
+Adhärenz die schriftlichen Daten der Schüler:innen aus den Logbüchern
+(vgl. Kuckartz/Rädiker 2022; Carl/Holder 2020) ausgewertet.
+
+Erhebung der Transfereffekte auf das Verstehen narrativer Texte
+Die Bewertung der Wirksamkeit und der Effizienz gelten in der evaluativen
+Beforschung von unterrichtspraktischen Programmen als zentrale Größen
+(Mittag/Hager 2000: 112). Zu ihrer Ermittlung diente ein Test, der auf die
+unmittelbare Wiedergabe einer kurzen Bild-Text-Narration abzielte. In der
+Forschung zum Verstehen narrativer Texte gilt ein solcher Retell-Test als
+probates Mittel, um die Rekonstruktion von Textbedeutung durch die Re-
+zipient:innen sowie deren Erinnerungsleistung zu erheben (vgl. Barnhart
+1990; Wilson et al. 2007). Durch ein quantifizierendes Rating der Retell-
+Leistungen und einen Vergleich zwischen den Messzeitpunkten konnten
+zumindest explorativ Rückschlüsse auf Zusammenhänge zwischen dem
+Durchlaufen des Dezenten Supports und der Verstehensleistung der Schü-
+ler:innen gezogen werden.
+
+Abb. 3: Design der Pre-Post-Erhebungen. Eigene Darstellung.
+
+Wie in Abbildung 3 dargestellt, fanden die Retell-Tests vor und nach der
+Intervention statt. Die eingesetzten Texte unterschieden sich von Pre- zu
+Posttest (verschiedene Episoden aus Böse Jungs von Aaron Blabey). Ins-
+gesamt 33 Proband:innen nahmen an beiden Erhebungen teil. Die Retell-
+Leistungen wurden von drei unabhängigen Ratern bewertet. Das Rating-
+## S14
+324
+
+Instrument wurde aus den Erkenntnissen zur mentalen Repräsentation
+narrativer Texte von Zwaan und Radvansky hergeleitet. In ihrem Event-
+Indexing-Modell spielen fünf Größen eine Rolle: time, space, causation, in-
+tentionality und protagonists (vgl. ebd. 1998: 167–177). Auf dem Hinter-
+grund einer Analyse der Test-Texte wurde für die Recall-Daten ein Erwar-
+tungshorizont entworfen. Bei „time“ und „space“ wurden auch implizite
+Thematisierungen bepunktet. Der Annahme folgend, dass es Handlungen
+dieser Art nur in perspektivierter Form gibt (keine Geschichte ohne Per-
+spektive, vgl. Schmid 2014), wurde bei den Pre- und Post-Tests zudem die
+Dimension der Perspektive berücksichtigt. Hier wurden drei Aspekte un-
+terschieden: die Berücksichtigung gegebener Perspektiven, die Koordina-
+tion gegebener Perspektiven und die Rekonstruktion nicht gegebener Per-
+spektiven.
+Die abhängigen und unabhängigen Mittelwertsvergleiche der Ratings von
+Recalltests dienten als Anhaltspunkte für die Wirksamkeit des Dezenten
+Supports.
+
+4. Ergebnisse
+Adhärenz – Ergebnisse zum Plot
+Haben die Aufgaben zu den angepeilten Aktivitäten und damit zu den er-
+warteten Ergebnissen geführt? Das lässt sich anhand der Logbucheinträge
+beantworten, die zeigen, dass dies im Großen und Ganzen der Fall ist. Das
+ganze Spektrum der Schüler:innen hat durch die Bearbeitung der Aufga-
+ben an den Superstrukturen der gegebenen Handlungen gearbeitet. Das
+gilt besonders für die einfach strukturierten Bände (z.B. Bd. 1):
+ Aufgabe: Beschreibe die schwierige Situation, in die
+ Mattis durch Kiste gerät.
+ Datum 1: Fenja
+ Mattis seine Eltern haben Kiste gesehen und sind in
+ Schockschlaf gefallen.
+ Datum 2: Laurenz
+ Mattis Eltern ersarten
+## S15
+325
+
+ Aufgabe: Benenne das Ziel, dem Mattis und Kiste auf-
+ grund der schwierigen Situation in diesem Abschnitt
+ nachgehen.
+ Datum 3: Fenja
+ Mattis und Kiste wollen Mattis seine Eltern wider we-
+ ken.
+ Datum 4: Laurenz
+ Mattis Alter auß der Schsare zur ent losen.
+
+ Aufgabe: Bekommen Mattis und Kiste Hilfe, das Ziel zu
+ erreichen? Wodurch werden die beiden an ihrem Vorhaben
+ gehindert?
+ Datum 5: Fenja
+ Als Mattis und Kiste Herr Bartelstrunk wegen dem grünen
+ Pulfer fragen wollten ist er eine Schlange und Mattis
+ und Kiste müssen einen neuen Zaberstag schnitzen da der
+ alte kaputt ist.
+ Datum 6: Laurenz
+ Sie bekommen ihlfe von einem Zauberrer bloß er kann das
+ Plver nicht herstelen in dem Schlangen körper.
+
+ Aufgabe: Können Mattis und Kiste ihr Ziel erreichen?
+ Datum 7: Fenja
+ Ja, Kiste und Mattis können ihr Ziel erreichen.
+ Datum 8: Laurenz
+ Ja sie konnen ir Ziel erreichen.
+
+Es wird sichtbar, dass die Probandinnen tatsächlich das tun, was die Auf-
+gaben intendieren, nämlich die Superstruktur und damit das Verhältnis
+zwischen Situation, Intention, Aktion und Resultat aufzubauen. Das gilt
+sowohl für die gute bis durchschnittliche Leserin Fenja, als auch für den
+eher schwachen Leser Laurenz. Die Beispiele sind für einen Großteil der
+Logbuchdaten repräsentativ.
+Von den Aufgaben zu den Bänden, die komplexer strukturiert sind, etwa
+weil es gleichzeitig um unterschiedliche Zielsetzungen geht, können die
+schwächeren
+Leser:innen allerdings weniger oder nicht mehr profitieren (z.B. Bd. 4).
+Dies zeigten die Daten 10, 12, 14 und 16 im Kontrast zu 9, 11, 13 und 15.
+## S16
+326
+
+ Aufgabe: Beschreibe die Situation, in der sich Mattis
+ und Kiste am Anfang der Geschichte befinden?
+ Datum 9: Fenja
+ Kiste möchte Schule spielen und auch mal in die Schule
+ gehen und Mattis hat keine Lust.
+ Datum 10: Laurenz
+ Kist will umbedinkt schule spiln
+
+ Aufgabe: Benenne die Ziele, die Kiste (Seiten 9-10) und
+ Mattis (Seiten 13-16) am Anfang dieses Bandes haben.
+ Wie hängen die Ziele der beiden zusammen?
+ Datum 11: Fenja
+ Mattis möchte den Wettbewerb gewinnen und Kiste möchte
+ in die Schule. Und jetzt nimt Mattis Kiste als seine
+ erfindung.
+ Datum 12: Laurenz
+ Nein
+
+ Aufgabe: Können sich Mattis und Kiste gegenseitig hel-
+ fen? Versucht jemand sie zu hindern, ihre Ziele zu er-
+ reichen?
+ Datum 13: Fenja
+ Kiste kann Mattis helfen den Wettbewerb zu gewinnen und
+ Mattis kann Kiste helfen in die Schule zu gehen und ni-
+ mand kann sie daran hindern.
+ Datum 14: Laurenz
+ Nein
+
+ Aufgabe: Erreichen Mattis und Kiste ihre Ziele?
+ Datum 15: Fenja
+ Ja. Mattis und Kiste erreichen ihr zihl.
+ Datum 16: Laurenz
+ Ja
+
+Die Daten 10, 12, 14 und 16 machen deutlich, dass die Strukturierungshilfe
+der Aufgaben bei Laurenz nicht mehr ausreicht, um eine umfassende Su-
+perstruktur aufzubauen. Das gilt für ungefähr 5% der Proband:innen. Bei
+allen übrigen ist zu beobachten, dass sie die Aufgaben zum Plot-Verstehen
+sinnvoll bearbeiten konnten.
+
+Ergebnisse zur Perspektive
+Im Folgenden soll ein Blick auf die rekonstruierten Aktivitäten des Per-
+spektivverstehens geworfen werden, wie sie sich bei der Bearbeitung der
+## S17
+327
+
+Perspektiv- und Bewertungsaufgaben im Logbuch zeigen. Erfreulicher-
+weise lässt sich auch in Bezug auf diese Verstehensdimension feststellen,
+dass die Aufgaben im Großen und Ganzen tatsächlich zu den intendierten
+Verstehensaktivitäten geführt haben. Die Schüler:innen setzen sich mit
+nicht gegeben bzw. nicht explizit präsentierten Figurenperspektiven ausei-
+nander und konstruieren diese mithilfe ihres Kontext- und Erfahrungswis-
+sens. Im folgenden Beispiel wird Bezug genommen auf die Handlung in
+Band 2 (Episode 2), als Mattis und Kiste in Abwesenheit der Großeltern
+einen Aussichtsturm bauen und aufgrund eines aufziehenden Sturms
+plötzlich in Gefahr schweben. Sie wollen schnellstmöglich von ihrem Turm
+herunter. Die Aufgabe zur Beurteilung dieses Handlungsziels bezieht sich
+auf diesen Sachverhalt.
+ Aufgabe: Beschreibe, wie Mattis Großeltern das Ziel be-
+ urteilen würden. Begründe deine Meinung.
+ Datum 17: Andrea
+ Sie würden das Ziel gut beurteilen denn sie wollen ers-
+ tens kein ärger von Mattis eltern bekommen und sie wol-
+ len ja noch schöne Ferien mit Mattis verbringen.
+ Datum 18: Moritz
+ Die Großeltern finden es nicht so gut, weil Mattis fast
+ vom Turm hinunter geweht worden ist.
+Moritz kommt zu einer anderen Einschätzung, wie die Großeltern reagie-
+ren würden, als Andrea, da sich seine Perspektivrekonstruktion auf die Ge-
+samtsituation (dass Mattis in Gefahr schwebt) und nicht spezifisch auf
+Mattis Handlungsziel (von dem Turm herunter zu gelangen) bezieht. Die-
+ses Phänomen ließ sich häufig beobachten. Es ist bei passendem Begrün-
+dungszusammenhang nicht als misslungene Perspektivübernahme zu deu-
+ten. In Andreas Antwort wird darüber hinaus sichtbar, dass verschiedene
+Figurenperspektive sinnvoll in Bezug zueinander gesetzt werden (z.B. die
+Perspektive der Eltern und mit der der Großeltern).
+Auch die gelungene Koordination von Figuren- und Rezipient:innen-Per-
+spektive lässt sich in unseren Daten rekonstruieren (Datum 19 und 20).
+Die folgenden Beispiele beziehen sich auf die Handlung in Band 4. Nadja
+ist Mattis ehemalige Nachhilfelehrerin, die den Wettbewerb organisiert, an
+dem Mattis mit Kiste teilnehmen will. Die Aufgabe fokussiert den Abgleich
+von Figurenperspektiven mit der Perspektive der Schüler:innen fokussiert
+## S18
+328
+
+Datum 19 und 20 zeigen, wie Schüler:innen die Koordination unterschied-
+licher Perspektiven bewältigen. Es gibt allerdings auch wenige Fälle, die
+gezeigt haben, dass über unsere Aufgaben nicht immer bei allen Schülerin-
+nen und Schülern Prozesse des Perspektivverstehens erfolgreich unter-
+stützt werden konnten. Das wird am Beispiel von Eriks Antwort (Datum
+21) zu dieser Aufgabe deutlich.
+ Aufgabe: Beschreibe, wie Nadja Tiemann, Mattis Nach-
+ hilfe, die Ziele der beiden beurteilen würde. Sind es
+ gute Ziele? Wie beurteilst du sie?
+ Datum 19: Felix
+ Ich finde sie gut aber Nadja sicher nicht.
+ Datum 20: Lena
+ Nadja würde es blöd finden. Ich finde Mattis ziel gut
+ doch Kistes Ziel zu gefährlich.
+ Datum 21: Erik
+ Ja es geht so mit denn Ziele
+
+Die Logbuchdaten dokumentieren, dass die Proband:innen im Wesentli-
+chen das getan haben, was in den Aufgaben intendiert war. Die Aufgaben
+fördern tatsächlich das Verstehen der Bereiche, die anvisiert wurden.
+
+Ergebnisse zu den Transfereffekten und zur Wirksamkeit
+Das zentrale Ziel der Analyse der quantitativen Daten war die Untersu-
+chung der gerichteten Veränderungshypothese (Die Schüler:innen verbes-
+sern nach der Intervention ihre Verstehensleistung).
+Bereits die visuelle Darstellung (Abb. 4) der Mittelwerte lässt eine deutli-
+che positive Veränderung der Verstehensleistungen der 39 Schüler:innen
+erkennen.
+Eine inferenzstatistische Analyse für derart intendierte Gruppenuntersu-
+chungen mit Messwiederholung im nicht-randomisierten Prä-Post-Design
+mit nicht-intervallskalierten, aber mindestens ordinalskalierten abhängi-
+gen Variablen empfiehlt als nicht-parametrisches Verfahren ein Wilcoxon-
+Vorzeichen-Rang-Test (vgl. McCrum-Gardner 2008; Sawilowsky 2007).
+## S19
+329
+
+Die Verteilung der Differenzen war gemäß visueller Inspektion des Histo-
+gramms symmetrisch. Es zeigte sich eine statistisch signifikante Steige-
+rung der Verstehensleistung (Rating-Werte) (Mdn = 1.00) vom Messzeit-
+punkt vor der Teilnahme an dem Programm Dezenter Support (Mdn =
+2.00) zum Messzeitpunkt nach der Teilnahme (Mdn = 4.00), z = 3,85, p <
+.001, r = .67. Die Effektstärke ist mit 𝜂 2 = .45 als stark zu interpretieren
+(Cohen 1988).
+
+Abb. 4: Mittelwertvergleich der Ratingergebnisse von Pre- und Postest. N = 39 Viertkläss-
+ler:innen. Eigene Darstellung.
+
+Bei aller Vorsicht, die bei einer Pilotierung geboten ist, kann man davon
+ausgehen, dass der Dezente Support ein probates Mittel ist, Schüler:innen
+beim Verstehen narrativer Texte zu unterstützen, ohne sie beim Lesen
+nachhaltig zu stören.
+
+5. Diskussion
+Mit all den folgenden Betrachtungen sind Limitationen der Studie verbun-
+den: Es handelt sich um eine Pilotierung mit einer entsprechend kleinen
+Teilnehmer:innenzahl, in der die Testverfahren noch evaluiert und ent-
+sprechend angepasst werden mussten. Zudem stellt keine der Untersu-
+chungsmethoden ein standardisiertes Verfahren dar. Trotzdem bietet die
+## S20
+330
+
+Datenanalyse aufgrund ihrer Reichhaltigkeit und triangulierenden Aus-
+richtung eine gute Grundlage, einige Erkenntnisse zur Diskussion zu stel-
+len.
+Aus den oben dargestellten Ergebnissen lässt sich ablesen, dass ein nicht
+geringer Anteil an Erstlerser:innen bei der Konstruktion von Makrostruk-
+turen und somit beim Verstehen narrativer Texte Support benötigt. Die
+taskbasierte Vermittlung von Makrostrategien durch die Abbildung von
+Superstrukturen genügt dabei den meisten jungen Leser:innen und zeich-
+net sich dabei durch eine hohe Effizienz aus – eine hohe Effektstärke bei
+einer kurzen Intervention lässt dies zumindest vermuten. Gleichzeitig be-
+deuten diese Ergebnisse, dass der Instruktivismus, der der Lesestrategie-
+vermittlung anhaftet, für die reine Verstehensförderung nicht zwingend
+notwendig ist.
+Deutlich wird aus den qualitativen wie quantitativen Daten aber auch, dass
+der Dezente Support – wie alle gängigen Programme der Leseverstehens-
+förderung auch – keine Passepartout-Lösung bieten kann. Weder bei sehr
+schwachen noch bei starken Leserinnen und Lesern der Stichprobe zeigt
+der Dezente Support eine signifikante Wirkung: Für die schwächeren Le-
+ser:innen wäre ein Förderfokus auf hierarchieniederer Ebene angezeigt;
+die stärkeren Schüler:innen benötigen in diesem Bereich schlichtweg keine
+Förderung. Dennoch unterstreichen die Daten, dass eine Unterstützung
+auf Ebene der Superstruktur und der davon abhängigen makrostrategi-
+schen Prozesse in das Portfolio des Leseverstehenssupports in deutsch-
+sprachigen Klassenzimmern aufgenommen werden muss. Bereits das Stra-
+tegieprogramm Geschichten verstehen von Bay (2022) mit über 500
+Sechstklässlerinnen und Sechstklässlern deutete darauf hin.
+Wie soll Lese-Instruktion aussehen? Soll sie Lernende mit einem Strategie-
+Inventar ausrüsten – oder sollten durch spezifische Aufgabenstellungen
+Verstehensroutinen implizit vermittelt werden? Lesestrategien werden im
+deutschsprachigen Diskurs der Lesedidaktik häufig als Lernstrategien auf-
+gefasst (Philipp 2015). Entsprechend wird Lesen als eine zielorientierte Tä-
+tigkeit verstanden. Da Leseoperationen in diesem Verständnis laufend auf
+die mit dem Lesen verbundenen Ziele abgestimmt werden müssen, kommt
+der Metareflexion als Teilaktivität des Lesens eine große Bedeutung zu. Für
+das literarische Lesen ist diese Konzeption allerdings nicht zutreffend, weil
+## S21
+331
+
+hier nur vage Ziele vorliegen und die Ziel-Strategie-Abstimmungsarbeit
+den Akt des Lesens unterbrechen würde. Der Fokus der Unterstützung
+müsste auf den für das Verstehen notwendigen mentalen Operationen lie-
+gen und die konkreten Lesegegenstände in den Blick nehmen, wie das beim
+Dezenten Support der Fall ist.
+Steinmetz fordert, bei der Aufgabenkonstruktion das Spannungsverhältnis
+zwischen Kompetenz- und Gegenstandsorientierung sowie zwischen Kon-
+struktivismus und Instruktivismus zu berücksichtigen (vgl. Steinmetz
+2020: 122 –124, 236 f.). Die vorliegende Studie unterstützt dieses Plädoyer.
+Bereits die Ergebnisse der Pilotierung machen deutlich, dass neben dem
+Support durch explizite Strategievermittlung mitsamt metakognitivem
+Wissen (vgl. Schilcher/Wild 2019; Kelley/Grace 2010) Programme gestellt
+werden müssten, die Verstehensprozesse von Schülerinnen und Schülern
+durch die Initiierung, Modellierung und Einübung relevanter mentaler
+Operationen dezent unterstützen. Es ist eine offene Frage, ob es sich bei
+einem solchen Ansatz überhaupt um ein Strategietraining (sensu Philipp
+2015; Schilcher/Wild 2019) handelt oder um eine aufgabenbasierte Ein-
+übung literarischer Lesehandlungen.
+
+Literaturverzeichnis
+Primärliteratur
+Blabey, Aaron (2016): Böse Jungs. Baumhaus. Band 1. Köln: Bastei Lübbe.
+Wirbeleit, Patrick/Heidschötter, Uwe (2014): Kiste. Berlin: Reprodukt.
+Wirbeleit, Patrick/Heidschötter, Uwe (2014): Kiste – Fluchtmücken und Wetter-
+ zauber. Berlin: Reprodukt.
+Wirbeleit, Patrick/Heidschötter, Uwe (2015): Kiste – kein Unsinn. Berlin: Repro-
+ dukt.
+Wirbeleit, Patrick/Heidschötter, Uwe (2016): Kiste – Roboteralarm. Berlin: Repro-
+ dukt.
+Wirbeleit, Patrick/Heidschötter, Uwe (2020): Kiste – Mathemagie. Berlin: Kibitz.
+Wirbeleit, Patrick/Heidschötter, Uwe (2021): Mattis und Kiste – Abenteuer im Fe-
+ rienlager. Blindlach: Loewe.
+
+Forschungsliteratur
+Barnhart, June E. (1990): Differences in story retelling behaviors and their relation
+ to reading comprehension in second graders. In: National Reading Con-
+ ference Yearbook 39, S. 257–266.
+## S22
+332
+
+Bay, Wolfgang (2022): Geschichten verstehen. Theoretische Herleitung, unter-
+ richtspraktische Implementation und empirische Evaluation eines Le-
+ sestrategiesets für narrative Texte. Bochum: SLLD-B.
+Beck, Isabel L./Omanson, Richard C./McKeown, Margaret G. (1982): An instruc-
+ tional redesign of reading lessons: Effects on comprehension. In: Reading
+ Research Quarterly 17, H. 4, S. 462–481.
+Black, John B./Turner, Terrence J./Bower, Gordon H. (1979): Point of view in nar-
+ rative comprehension, memory, and production. In: Journal of verbal learn-
+ ing and verbal behavior 18, H. 2, S. 187–198.
+Brown, Ann L. (1992): Design Experiments: Theoretical and Methodological Chal-
+ lenges in Creating Complex Interventions in Classroom Settings. In: Jour-
+ nal of the Learning Sciences 2, H. 2, S. 141–178.
+Carl, Mark-Oliver/Holder, Friedemann (2020): Qualitative Inhaltsanalyse in der
+ literaturdidaktischen Rezeptionsforschung: über die Herausforderung, Ver-
+ stehensprozesse zu verstehen. In: Forum Qualitative Sozialforschung 21, H.
+ 1. https://dx.doi.org/10.17169/fqs-21.1.3428. (Abrufdatum: 10.05.2023)
+Cohen, Jacob (1988): Statistical power analysis for the behavioral sciences. Zweite
+ Auflage. Hillsdale, NJ: Erlbaum.
+Collins, Allan/Brown, John S./Newman, Susan E. (1991): Cognitive apprentice-
+ ship: Making thinking visible. American educator 15, H. 3, S. 6–11.
+Eggert, Hartmut/Groeben, Norbert (1998): Ausblick: Forschungsdesiderata. In:
+ Groeben, Norbert (Hrsg.), Lesesozialisation in der Mediengesellschaft. Ein
+ Schwerpunktprogramm. Tübingen: Niemeyer, S. 248–262.
+Gailberger, Steffen/Sappok, Christopher (2021): Weiterführende Grundlagenfor-
+ schung in der empirischen Leseforschung und Lesedidaktik. Einführung in
+ den Band. In: Gailberger, Steffen/Sappok, Christopher (Hrsg.), Weiterfüh-
+ rende Grundlagenforschung in der empirischen Leseforschung und Lesedi-
+ daktik. Theorie – Empirie – Didaktik. Bochum: SLLD-B.
+ https://omp.ub.rub.de/index.php/SLLD/catalog/view/189/167/1096 (Ab-
+ rufdatum: 10.05.2023)
+Gold, Andreas/Mokhlesgerami, Judith/Rühl, Katja, Sourignier, Elmar/Schreb-
+ lowski, Stephanie (2006): Wir werden Textdetektive: Arbeitsheft. Vanden-
+ hoeck & Ruprecht.
+Greimas, Algirdas Julien (1971): Strukturale Semantik. Braunschweig: Vieweg.
+Grzesik, Jürgen (2005): Texte verstehen lernen. Neurobiologie und Psychologie
+ der Entwicklung von Lesekompetenzen durch den Erwerb von textverste-
+ henden Operationen. Berlin: Waxmann.
+Groeben, Norbert (Hrsg.) (1998): Lesesozialisation in der Mediengesellschaft. Ein
+ Schwerpunktprogramm. Tübingen: Niemeyer
+Holder, Friedemann/Bay, Wolfgang (2022): Comic-Serien lesen. In: Die Grund-
+ schulzeitschrift 36, H. 333, S. 37–39.
+Hußmann, Stephan/Thiele, Jörg/Hinz, Renate/Prediger, Susanne/Ralle, Bernd
+ (2013): Gegenstandsorientierte Unterrichtsdesigns entwickeln und erfor-
+ schen. In: Komorek, Michael/Prediger, Susanne (Hrsg.), Der lange Weg
+ zum Unterrichtsdesign. Zur Begründung Umsetzung fachdidaktischer For-
+ schungs- und Entwicklungsprogramme. Münster, S. 25–42.
+## S23
+333
+
+Jesch, Tatjana (2009): Textverstehen. In: Garbe, Christine/Holle, Karl/Jesch,
+ Tatjana (Hrsg.), Texte lesen: Lesekompetenz – Textverstehen – Lesedidak-
+ tik – Lesesozialisation. Paderborn: Schöningh, S. 39–102.
+Kelley, Michelle/Clausen‐Grace, Nicki (2006): R5: The sustained silent reading
+ makeover that transformed readers. In: The Reading Teacher 60, H. 2, S.
+ 148–156.
+Kelley, Michelle/Clausen-Grace, Nicki (2010): R5. A sustained silent reading make-
+ over that works. In: Hiebert, Elfrieda H./Reutzel, D. Ray (Hrsg.), Revisiting
+ silent reading: New directions for teachers and researchers. Newark: IRA,
+ S. 168–180.
+Kuckartz, Udo/Rädiker, Stefan (2022): Datenaufbereitung und Datenbereinigung
+ in der qualitativen Sozialforschung. In: Baur, Nina/Blasius, Jörg (Hrsg.),
+ Handbuch Methoden der empirischen Sozialforschung. Wiesbaden: Sprin-
+ ger Fachmedien Wiesbaden, S. 501–516.
+Lenhard, Wolfgang (2019): Leseverständnis und Lesekompetenz. Grundlagen –
+ Diagnostik – Förderung. 2., überarb. Auflage. Kohlhammer.
+Leopold, Claudia (2009): Lernstrategien und Textverstehen. Berlin: Waxmann
+ Verlag.
+Lotman, Jurij Michajlovič (1972): Die Struktur literarischer Texte. München: Fink.
+McCrum-Gardner, Evie (2008): Which is the correct statistical test to use? In: Brit-
+ ish Journal of Oral and Maxillofacial Surgery 46, H. 1, S. 38–41.
+Mittag, Waldemar/Hager, Willi (2000): Ein Rahmenkonzept zur Evaluation psy-
+ chologischer Interventionsmaßnahmen. In: Dies. (Hrsg.), Evaluation psy-
+ chologischer Interventionsmaßnahmen. Standards und Kriterien. Bern:
+ Huber, S. 102–128.
+Nünning, Vera/Nünning, Ansgar (2000): Multiperspektivisches Erzählen aus nar-
+ ratologischer Sicht: Erzähltheoretische Grundlagen und Kategorien zur
+ Analyse der Perspektivenstruktur narrativer Texte. In: Dies. (Hrsg.), Multi-
+ perspektivisches Erzählen: zur Theorie und Geschichte der Perspektiven-
+ struktur im englischen Roman des 18. bis 20. Jahrhunderts. Trier: WVT, S.
+ 39–77.
+Philipp, Maik (2015): Lesestrategien: Bedeutung, Formen und Vermittlung. Wein-
+ heim, Basel: Beltz Juventa.
+Philipp, Maik/Souvignier, Elmar (Hrsg.) (2016): Implementation von Leseförder-
+ maßnahmen. Perspektiven auf Gelingensbedingungen und Hindernisse.
+ Münster [u.a.]: Waxmann.
+Propp, Vladimir (1975): Morphologie des Märchens. Frankfurt: Suhrkamp.
+Reiss, Kristina/Weis, Mirjam/Klieme, Eckhard/Köller, Olaf (Hrsg.) (2019): PISA
+ 2018: Grundbildung im internationalen Vergleich. Münster: Waxmann.
+Richter, Tobias/Schnotz, Wolfgang (2018): Textverstehen. In: Handwörterbuch
+ Pädagogische Psychologie 5, S. 826–837.
+Rieckmann, Carola (2015): Eigenständiges Lesen. Baltmannsweiler: Schneider Ho-
+ hengehren.
+Rietz, Florian (2017): Perspektivübernahmekompetenz. Ein literaturdidaktisches
+ Modell. Baltmannsweiler: Schneider Verlag.
+## S24
+334
+
+Rosebrock, Cornelia (2012): Was ist Lesekompetenz, und wie kann sie gefördert
+ werden. In: Leseforum. H. 3. https://www.forumlecture.ch/myUpload-
+ Data/files/2012_3_Rosebrock.pdf. (Abrufdatum: 10.05.2023)
+Rosebrock, Cornelia (2022): Lesen: Kultur und Kompetenz. In: Die Grundschul-
+ zeitschrift 36, H. 333, S. 6–12.
+Rosebrock, Cornelia/Nix, Daniel (2017): Grundlagen der Lesedidaktik und der sys-
+ tematischen schulischen Leseförderung. 8. überarbeitete und erweiterte
+ Auflage. Baltmannsweiler: Schneider Hohengehren.
+Sawilowsky, Shlomo S. (2007): Wilcoxon Signed Ranks Test. In: Salkind, Neil
+ (Hrsg.), Encyclopedia of Measurement and Statistics. Thousand Oaks Cali-
+ fornia: SAGE, S. 1051–1053.
+Schilcher, Anita/Wild, Johannes (2019): Lesestrategien vermitteln mit Geduld und
+ Fingerspitzengefühl. In: Grundschule 51, H. 4, S. 24–27.
+Schmid, Wolf (2014): Elemente der Narratologie. Berlin/New York: De Gruyter.
+Singer, Harry/Donlan, Dan (1982): Active comprehension: Problem-solving
+ schema with question generation for comprehension of complex short sto-
+ ries. In: Reading Research Quarterly 17, Heft 2, S. 166–186.
+Steinmetz, Michael (2020): Verstehenssupport im Literaturunterricht. Theoreti-
+ sche und empirische Fundierung einer literaturdidaktischen Aufgabenori-
+ entierung. Wiesbaden: Springer.
+Streblow, Lilian (2004): Zur Förderung der Lesekompetenz. In: Schiefele, Ul-
+ rich/Artelt, Ursula/Schneider, Wolfgang/Stanat, Petra (Hrsg.), Struktur,
+ Entwicklung und Förderung von Lesekompetenz: Vertiefende Analysen im
+ Rahmen von PISA 2000. Wiesbaden: VS, S. 275–306.
+van Dijk, Teun (1980): Textwissenschaft: Eine interdisziplinäre Einführung. Ber-
+ lin: De Gruyter.
+van Dijk, Teun/Kintsch, Walter (1983): Strategies of discourse comprehension.
+ New York: Academic Press.
+Wilson, Pat G./Martens, Prisca/Arya, Poonam/Jin, Lijun (2007): The anatomy of
+ retelling ratings: What these ratings do (and don't) reveal about readers' un-
+ derstandings of texts. In: Rowe, Deborah. W./Jiménez Robert T./Compton,
+ Donald L./Dickinson, David K./Kim, Youb/Leander, Kevin M./Risko, Vic-
+ toria J. (Hrsg.), 56th yearbook of the National Reading Conference. Oak-
+ creek, WI: National Reading Conference, S. 362–376.
+Zwaan, Rolf A./Langston, Mark C./Graesser, Arthur (1995): The construction of
+ situation models in narrative comprehension: An event-indexing model. In:
+ Psychological science 6, H. 5, S. 292–297.
+Zwaan, Rolf A./Radvansky, Gabriel A. (1998): Situation Models in Language Com-
+ prehension and Memory. In: Psychological Bulletin, H. 123, S. 162–185.

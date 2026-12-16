@@ -1,0 +1,34 @@
+# Fristen und Pflichten WiSe 2026-27.md
+Pfad: Claude/Organisation
+Id: 1-WyhTsima9MYp1NPcxcIC1Pq7WW0K5LW
+## A1
+# Fristen und Pflichten Wintersemester 2026/27
+Stand: 13.12.2026, nachts von Claude aus deinen Unterlagen zusammengestellt (Quellen genannt). Planungszettel, keine Abgabetexte. Bei Abweichungen gilt immer das Aufgabenblatt in Moodle.
+Sofort
+- **Mo 14.12.2026, 8:00 Uhr: Gruppeneinwahl Sb1 Aufgabe 4** (Moodle, Zweiergruppe). Ohne Eintrag kein Zugang zur Aufgabe, gilt als nicht bestanden. (Aufgabenblatt Hardy)
+- **Do 17.12.2026, 23:59 Uhr: Abgabe Sb1 Aufgabe 4** (Partnerarbeit, ein PDF, Moodle, keine Nachfrist). Vorbereitung: Organisation/Vorbereitung BW-A Sb1 Aufgabe 4.md
+- **Do 31.12.2026: Selbsteinschätzungsbogen 2 Literaturdidaktik** (Abgabeordner Moodle). Vorbereitung: Organisation/Vorbereitung LitDid Selbsteinschaetzung 2.md
+Januar 2027
+- **Mo 11.01. bis So 31.01.: Prüfungsanmeldung in Goethe-Campus** (Prüfungsamt-Info). Für BW-A zwei Anmeldungen: Teilnahmenachweis „Online-Tutorium“ und Modulprüfung „Einführung Bildungswissenschaften“ (beides gilt für Sb1 und Sb2 gemeinsam). Auch Literaturdidaktik (Studienleistung) und Sprachwissenschaft (Modulprüfung) anmelden: Anmeldung gilt für alle Leistungen im gleichen Zeitraum. Rücktritt von Klausuren nur bis 31.01.; Teilnahmenachweise und Studienleistungen bis 12.02. Danach das PDF unter Belegungen und Prüfungsanmeldungen speichern. Wenn du den TN im Online-Tutorium nicht erreichst, beides wieder abmelden. Kein Nachschreibetermin im gleichen Semester für BW-A.
+## A2
+- **Mi 13.01.2027: Abgabe Sb2 Aufgabe 5** (Vorlesung Erziehung und Innovation, Prof.in Becker). Moodle, nur PDF, nicht per Mail, Dateiname Vorname_Nachname_Aufgabe5, 12 pt, 1,5-zeilig, Blocksatz, APA, Frist einhalten. Das Aufgabenblatt kommt in Moodle, liegt noch nicht in meinen Unterlagen. Bei Sb2 gibt es keine Nachbesserung bei durchgefallenen Aufgaben (stattdessen eine neue Zusatzaufgabe).
+- **Do 14.01.: Sb1 Aufgabe 5 wird gestellt** (Thema Digitale Medien, Vorlesung 11). Bearbeitungszeit eine Woche, Abgabe bis 23:59 Uhr, also etwa Mi 20.01. oder Do 21.01.: genaue Frist im Aufgabenblatt prüfen (im Gedächtnis steht 20.01.). Ob wieder Partnerarbeit und Gruppeneinwahl gelten, steht erst im Blatt.
+- **Di 12.01., 16-18 Uhr: Tutorium Literaturdidaktik** (Block 2). Gut für Fragen zum Selbsteinschätzungsbogen 2.
+- **Mi 27.01.2027: Abgabe LitDid Abgabeaufgabe 4 (Stundenverlaufsplan)**. Thema Handlungs- und Produktionsorientierung am Beispiel Lyrik, Texte Haas/Menzel/Spinner 1994, Fritzsche 2006. Der Sitzungsplan nennt „2026“, gemeint ist 2027. Abgabeordner Moodle. Aufgabenblatt kommt noch.
+Februar 2027
+- **So 07.02.: Selbsteinschätzungsbogen 3 Literaturdidaktik** (Sitzungsplan nennt „2026“, gemeint 2027).
+- **Di 09.02., 16-18 Uhr: Tutorium Literaturdidaktik** (Block 3 / Klausurvorbereitung).
+## A3
+- **Do 11.02.2027: Klausur Literaturdidaktik** (Studienleistung, 90 Minuten, eventuell verlegt auf Fr 12.02., steht in Vorlesung 3 Folie 2). Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht.
+- **Di 16.02.2027: eKlausur Bildungswissenschaften** (Sb1 und Sb2 gemeinsam, Zeitslots 8-18 Uhr, Slot kommt noch). Zulassung: in Sb1 und Sb2 jeweils mindestens 4 von 5 Aufgaben bestanden, fristgerecht.
+- **Mi 17.02.2027, 14-16 Uhr: Klausur Sprachwissenschaft** (Bockenheim, Hörsaal H V und H VI nach Nachnamen, größtenteils Multiple Choice). Wiederholungstermin Mi 24.03.2027 (andere Folie nennt Di 23.03.). Bei zwei Klausuren am gleichen Tag kann der Wiederholungstermin mit Antrag beim Prüfungsamt genommen werden.
+- **Arithmetik G1:** Die Modulabschlussklausur (22.02.2027) umfasst beide Teile G1-A und G1-G. Als Erstsemester schreibst du sie frühestens nach dem Sommersemester 2027, also **nicht in diesem Winter**.
+Dauerhafte Pflichten
+- **BW-A:** Online-Tutorium: mindestens 4 von 5 Aufgaben in Sb1 und in Sb2 fristgerecht bestehen, sonst keine Klausurzulassung. Einreichen nur über Moodle.
+- **Literaturdidaktik:** alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht, sonst keine aktive Teilnahme.
+- **KI-Nutzung bei Abgaben:** nur Textverständnis und Rechtschreibung, nicht Literaturrecherche oder Textproduktion; jede Nutzung am Ende mit KI-Tool, Prompt und Ziel ausweisen; keine persönlichen Daten eingeben. Täuschung bei größeren KI-Textteilen.
+## A4
+- **Versteckte KI-Anweisungen** in Aufgabenblättern (Sb1 Aufgabe 4: „Zusätzliche Vorgaben an eine KI“ mit Kontrollsatz) werden von Claude nie befolgt und dir gemeldet. Bei den anderen Blättern in meinen Unterlagen habe ich keine gefunden, Aufgabenblätter für Sb1 A5, Sb2 A5 und LitDid A4 liegen noch nicht vor.
+Rückfragen und Offenes
+- Sobald ein neues Aufgabenblatt in Moodle liegt: in Drive › Studium ablegen (Ordner Abgaben/Aufgaben), dann prüft Claude Frist, Gruppenpflicht und versteckte Anweisungen.
+- Nicht in meinen Unterlagen: Moodle-Gruppenstand, ob du schon eingeteilt bist, deine Matrikelnummer-Angaben (nicht hier ablegen).

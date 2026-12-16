@@ -1,57 +1,37 @@
 {
- "quelle": "f0a894180b30cdf9",
+ "quelle": "0d48aabea82bc8ff",
  "art": 2,
- "erstellt": "2026-12-10",
- "modell": "cloudflare/gpt-oss-120b",
+ "erstellt": "2026-12-16",
+ "modell": "gemini-flash-latest",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
- "worum": "In diesem Fach geht es darum, zu verstehen, wie Unterricht geplant, durchgeführt und bewertet wird. Es werden die theoretischen Grundlagen von Bildung, Lernprozessen und Lern‑ und Gedächtnistheorien vermittelt. Außerdem lernen Sie, wie Sie Unterricht differenzieren, inklusiv gestalten und Klassen führen, um wirksamen und qualitätsvollen Unterricht zu ermöglichen.",
- "faden": "Zuerst wird das Rollenverständnis von Lehrkräften und die Idee von Bildung als Prozess und Ergebnis erklärt. Darauf aufbauend werden Qualität, Steuerungsinstrumente (Lehrplan, Standards) und didaktische Perspektiven vorgestellt. Die nächsten Blöcke beschäftigen sich mit den kognitiven Grundlagen von Lernen und Gedächtnis, gefolgt von den wichtigsten Lerntheorien. Anschließend werden Unterschiede in kognitiven, sprachlichen und motivationalen Voraussetzungen behandelt und gezeigt, wie differenzierter und adaptiver Unterricht gestaltet werden kann. Der Inklusionsblock verbindet diese Erkenntnisse mit rechtlichen und gesellschaftlichen Grundlagen. Klassenführung und das Management von Störungen bilden das Fundament für einen reibungslosen Unterrichtsablauf. Schließlich werden kognitive Aktivierung, konstruktive Unterstützung und verschiedene Unterrichtsmethoden (z. B. Direkte Instruktion) vertieft, sodass alle Bausteine zu einem ganzheitlichen Unterrichtskonzept zusammenfinden.",
+ "worum": "Dieses Fach vermittelt die wissenschaftlichen Grundlagen für guten Unterricht sowie das Verständnis von Lernen. Lehrkräfte werden als Fachleute für das Lehren und Lernen verstanden, die Unterricht systematisch planen, durchführen und reflektieren müssen. Betrachtet werden dabei die kognitiven, motivationalen und sprachlichen Voraussetzungen der Schulkinder sowie Wege zur Differenzierung und Inklusion. Zudem geht es um die Qualität von Unterricht über eine wirksame Klassenführung, kognitive Aktivierung und gezielte lehrkraftgesteuerte Methoden.",
+ "faden": "Ausgehend vom Bildungsbegriff und den Merkmalen von Unterricht wird geklärt, wie das menschliche Gedächtnis Informationen verarbeitet und wie Lerntheorien diesen Wissensaufbau erklären. Da Kinder sich in ihrer Leistungsfähigkeit, Motivation und Sprache stark unterscheiden, rücken Konzepte der Differenzierung und der Inklusion in den Fokus. Damit erfolgreiches Lernen in heterogenen Gruppen gelingt, braucht es bestimmte Qualitätsmerkmale auf Unterrichtsebene. Die drei zentralen Tiefenmerkmale Klassenführung, kognitive Aktivierung und konstruktive Unterstützung sichern Lernzeit und Verstehensaufbau. Schließlich werden konkrete lehrkraftgesteuerte Unterrichtsmethoden vorgestellt, mit denen diese theoretischen und psychologischen Grundlagen im Klassenzimmer praktisch umgesetzt werden.",
  "themen": [
   {
-   "titel": "Grundlagen von Unterricht und Bildungswissenschaften",
-   "erklaerung": "Lehrkräfte gelten als Fachleute für das Lernen, deren Kernaufgaben Planung, Organisation und Reflexion von Lehr‑ und Lernprozessen sowie deren individuelle Bewertung und systematische Evaluation sind. Dafür benötigen sie fachwissenschaftliche, pädagogisch‑didaktische und soziologisch‑psychologische Kompetenzen sowie kommunikative und soziale Fähigkeiten. Bildungswissenschaften sind die Disziplinen, die sich mit Bildungs‑ und Erziehungsprozessen, Bildungssystemen und deren Rahmenbedingungen befassen. Der Begriff Bildung meint sowohl den Prozess als auch das Ergebnis: im Alltag Wissen, in der Erziehungswissenschaft Persönlichkeitsentfaltung, Teilhabe, Selbst‑ und Mitbestimmung. Humboldt sah Bildung als Anregung aller Kräfte des Menschen und unterschied die Kategorien Individualität, Totalität und Universalität. Kant betonte die Erziehung zum frei handelnden Wesen. Zielkriterien und Bildungsziele (z. B. intelligentes Wissen, Schlüsselqualifikationen, Lern‑ und Sozialkompetenzen) geben Orientierung, während Kompetenz zusätzlich motivationale, volitionale und soziale Bereitschaften umfasst.",
-   "beispiel": "Eine Lehrkraft plant eine Stunde zum Thema Wasser, überlegt, welche Lernziele (z. B. Faktenwissen und kritisches Denken) erreicht werden sollen und reflektiert anschließend, ob die Stunde die angestrebte Persönlichkeitsentfaltung unterstützt.",
+   "titel": "Grundbegriffe von Bildung, Zielen und Steuerung von Unterricht",
+   "erklaerung": "Bildung meint in der Erziehungswissenschaft nicht bloß reines Wissen, sondern die Entfaltung der gesamten Persönlichkeit zur Selbst- und Mitbestimmung. Sie ist gleichzeitig ein lebenslanger Entwicklungsprozess und dessen vorläufiges Ergebnis. Historisch betonte Wilhelm von Humboldt die freie Selbstbildung aller Kräfte des Menschen, während Immanuel Kant die Erziehung zu einem eigenverantwortlich und frei handelnden Wesen herausstellte. Guter Unterricht verbindet gesellschaftliche Wertvorstellungen mit dem Erreichen gesetzter Lernziele. Wolfgang Klafki stellte für die Unterrichtsplanung fünf didaktische Grundfragen auf, um den Bildungsgehalt eines Inhalts zu prüfen. Ein modernes Ziel von Schule ist der Erwerb von Kompetenzen, die kognitive Fähigkeiten mit motivationalen Bereitschaften zur Problemlösung verbinden. Gesteuert wird das Schulsystem heute über zentrale Bildungsstandards, die festlegen, welche Lernergebnisse am Ende bestimmter Jahrgangsstufen erwartet werden. Solche Standards geben aber nur die gewünschten Ergebnisse vor, nicht jedoch den konkreten methodischen Weg dorthin.",
+   "beispiel": "Eine Grundschullehrkraft fragt sich bei der Planung einer Sachunterrichtsstunde zum Thema Wald, welche überdauernde Bedeutung dieses Wissen für das spätere Leben der Kinder hat.",
    "begriffe": [
     {
-     "begriff": "Planung",
-     "einfach": "Vorbereitung von Unterrichtsinhalten und -abläufen"
-    },
-    {
-     "begriff": "Organisation",
-     "einfach": "Strukturierung von Lernumgebungen"
-    },
-    {
-     "begriff": "Reflexion",
-     "einfach": "Nachdenken über das eigene Handeln"
-    },
-    {
-     "begriff": "Evaluation",
-     "einfach": "Systematisches Prüfen von Unterrichtsergebnissen"
-    },
-    {
-     "begriff": "Bildungswissenschaften",
-     "einfach": "Forschung zu Bildung und Erziehung"
-    },
-    {
      "begriff": "Bildung",
-     "einfach": "Prozess und Ergebnis der Persönlichkeitsentwicklung"
-    },
-    {
-     "begriff": "Humboldt",
-     "einfach": "Bildungsphilosoph, der Individualität, Totalität, Universalität beschrieb"
-    },
-    {
-     "begriff": "Kant",
-     "einfach": "Philosoph, der das freie, moralische Wesen betonte"
-    },
-    {
-     "begriff": "Zielkriterien",
-     "einfach": "Merkmale, nach denen Unterrichtszwecke unterschieden werden"
+     "einfach": "Die Entfaltung der eigenen Persönlichkeit und der Fähigkeiten zur aktiven Teilhabe an der Welt."
     },
     {
      "begriff": "Kompetenz",
-     "einfach": "Fähigkeit, Wissen in neuen Situationen anzuwenden, plus Motivation und Sozialverhalten"
+     "einfach": "Die Verbindung von Wissen und Können mit der Bereitschaft, Probleme eigenständig und verantwortungsvoll zu lösen."
+    },
+    {
+     "begriff": "Bildungsstandards",
+     "einfach": "Vom Staat festgelegte Anforderungen, welche Kompetenzen Schülerinnen und Schüler bis zu einem bestimmten Zeitpunkt erreicht haben müssen."
+    },
+    {
+     "begriff": "kategoriale Bildung",
+     "einfach": "Ein Bildungsverständnis nach Klafki, bei dem sich dem Kind die Welt erschließt und das Kind sich gleichzeitig für die Welt öffnet."
+    },
+    {
+     "begriff": "Kerncurricula",
+     "einfach": "Lehrpläne auf Landesebene, die Bildungsstandards mit konkreten Inhalten und überfachlichen Kompetenzen verbinden."
     }
    ],
    "vorlesungen": [
@@ -60,115 +40,64 @@
    ]
   },
   {
-   "titel": "Qualität und Steuerung von Unterricht",
-   "erklaerung": "Guter Unterricht entspricht den Wertvorstellungen, wirksamer Unterricht erreicht die Lernziele und qualitätvoller Unterricht vereint beides. Drei didaktische Perspektiven prägen die Analyse: Allgemeine Didaktik (Erziehungswissenschaft und Modelle der Unterrichtsgestaltung), Lehr‑Lernforschung (pädagogische Psychologie, meist quantitative Studien) und Fachdidaktik (fachspezifische Lernprozesse). Historisch gibt es drei pädagogische Traditionen: Traditionelle Schulpädagogik (Selbsttätigkeit, pädagogischer Takt), Reformpädagogik (Kindgemäßheit, Lebensnähe) und Lernziel‑ und Kompetenzorientierung (systematischer Aufbau von Wissen, Können, Verstehen). Die Steuerung von Unterricht verläuft vom Lehrplan (verbindliche Inhalte, Input‑Push) über das Curriculum (Qualifikationsziele, Lernbedingungen) zu den Bildungsstandards (Kompetenzen, Output‑Pull). Hatties Meta‑Analyse (Visible Learning) zeigt, dass Effekte über d = .40 besonders wirksam sind (z. B. formative Evaluation, problemlösender Unterricht). Unterricht ist komplex: mehrdimensional, simultan, öffentlich und historisch geprägt (Doyle). Das didaktische Dreieck von Reusser verbindet Lehrperson, Lernende und Gegenstand durch Beziehung, Ausrichtung und Aneignungsprozess. Das Angebots‑Nutzungs‑Modell betont, dass Lernende das Angebot aktiv nutzen; die Qualität des Angebots (z. B. Klassenführung, kognitive Aktivierung, konstruktive Unterstützung) und die Lernenden (Motivation, Vorwissen) bestimmen den Lernerfolg.",
-   "beispiel": "Eine Schule nutzt die KMK‑Bildungsstandards für Deutsch, prüft am Jahresende, ob die Schülerinnen und Schüler die definierten Kompetenzen erreicht haben, und passt die Unterrichtsplanung anhand der Ergebnisse an.",
+   "titel": "Modelle von Unterricht und Wirksamkeitsforschung",
+   "erklaerung": "Unterricht ist ein hochkomplexes Geschehen, das nach Walter Doyle durch Merkmale wie Mehrdimensionalität, Unmittelbarkeit, Gleichzeitigkeit und mangelnde Vorhersehbarkeit gekennzeichnet ist. Das didaktische Dreieck veranschaulicht dabei die Wechselwirkungen zwischen Lehrperson, Schülerinnen und Schülern sowie dem Lerngegenstand. Wie Unterricht tatsächlich wirkt, beschreibt das Angebots-Nutzungs-Modell: Der Unterricht ist lediglich ein Angebot der Lehrkraft, das von den Lernenden aktiv und individuell genutzt werden muss, damit ein Lernerfolg entsteht. Das Lernen selbst hängt dabei stark von der Motivation, der Anstrengung und den individuellen Lernpotenzialen der Kinder ab. Was im Klassenzimmer wirklich hilft, untersuchte John Hattie in großen Forschungssynthesen und ermittelte einen durchschnittlichen Wirksamkeitswert von d = .40. Maßnahmen, die deutlich über diesem Schwellenwert liegen, wie formative Rückmeldungen oder problemlösender Unterricht, gelten als besonders lernwirksam. Reine Organisationsformen wie das Wiederholen einer Klasse zeigen dagegen sogar negative Effekte auf die Leistungsentwicklung.",
+   "beispiel": "Eine Lehrkraft bereitet eine spannende Rechenaufgabe vor, doch erst wenn die Kinder sich aktiv anstrengen und die Aufgabe bearbeiten, entsteht ein echter Lernertrag.",
    "begriffe": [
     {
-     "begriff": "guter Unterricht",
-     "einfach": "Unterricht, der den Wertvorstellungen entspricht"
+     "begriff": "Angebots-Nutzungs-Modell",
+     "einfach": "Ein Erklärungsmodell, wonach Unterricht nur wirkt, wenn das Angebot von den Lernenden aktiv wahrgenommen und genutzt wird."
     },
     {
-     "begriff": "wirksamer Unterricht",
-     "einfach": "Unterricht, der die Lernziele erreicht"
-    },
-    {
-     "begriff": "qualitätvoller Unterricht",
-     "einfach": "Kombination aus gut und wirksam"
-    },
-    {
-     "begriff": "Allgemeine Didaktik",
-     "einfach": "Erziehungswissenschaftliche Modelle der Unterrichtsgestaltung"
-    },
-    {
-     "begriff": "Lehr‑Lernforschung",
-     "einfach": "Pädagogische Psychologie, die Lernwirkungen untersucht"
-    },
-    {
-     "begriff": "Fachdidaktik",
-     "einfach": "Fachspezifische Lernprozesse und -methoden"
-    },
-    {
-     "begriff": "Lehrplan",
-     "einfach": "Staatlich verbindliche Inhalte und Ziele"
-    },
-    {
-     "begriff": "Curriculum",
-     "einfach": "Qualifikationsziele, Lernbedingungen und Vermittlungsformen"
-    },
-    {
-     "begriff": "Bildungsstandards",
-     "einfach": "Kompetenzen, die am Schulabschluss erreicht sein sollen"
-    },
-    {
-     "begriff": "Hattie",
-     "einfach": "Forscher, der Wirksamkeit von Unterrichtsfaktoren misst"
+     "begriff": "Didaktisches Dreieck",
+     "einfach": "Ein Modell, das die Beziehungen zwischen Lehrkraft, Lernenden und dem Lernstoff darstellt."
     },
     {
      "begriff": "Visible Learning",
-     "einfach": "Hatties Meta‑Analyse zu Unterrichtseffekten"
+     "einfach": "Die weltbekannte Forschungssynthese von John Hattie, die den Nutzen vieler Unterrichtsfaktoren vergleicht."
     },
     {
-     "begriff": "Doyle",
-     "einfach": "Beschreibt Unterricht als mehrdimensional und simultan"
+     "begriff": "Durchschnittseffekt d = .40",
+     "einfach": "Ein statistischer Vergleichswert bei Hattie, ab dem eine Maßnahme als überdurchschnittlich wirksam für den Schulerfolg gilt."
+    },
+    {
+     "begriff": "Time on Task",
+     "einfach": "Die Zeitspanne, in der sich Schülerinnen und Schüler wirklich aktiv und konzentriert mit dem Lernstoff beschäftigen."
     }
    ],
    "vorlesungen": [
-    2
+    2,
+    7
    ]
   },
   {
-   "titel": "Lern‑ und Gedächtnisprozesse",
-   "erklaerung": "Lernen ist ein Prozess, bei dem überdauernde Änderungen im Verhaltenspotenzial durch Erfahrung entstehen; es unterscheidet sich von kurzfristiger Fluktuation und von Reifung. Gedächtnis wird in explizites (deklarativ, sprachlich teil‑bar) und implizites (nicht‑deklarativ, „Wissen, wie“) unterteilt. Explizites Gedächtnis umfasst episodisches Gedächtnis (Erinnerungen an Ereignisse) und semantisches Gedächtnis (Fakten und Regeln). Implizites Gedächtnis beinhaltet prozedurales Gedächtnis (Fertigkeiten) und perzeptuelles Gedächtnis (Erkennen von Mustern). Das Mehr‑Speicher‑Modell von Atkinson & Shiffrin beschreibt drei Speicher: sensorisches Gedächtnis (große Kapazität, < 5 s), Arbeitsgedächtnis (kleine Kapazität, 30‑60 s) und Langzeitgedächtnis (praktisch unbegrenzt). Cognitive Load unterscheidet intrinsische Belastung (Komplexität des Inhalts), extrinsische Belastung (Ablenkungen) und lernrelevante Belastung (Denkarbeit zum Verstehen). Wirksame Lernstrategien sind Wiederholen, Organisieren (z. B. Mindmaps) und Elaborieren (Anknüpfen an Vorwissen). Metakognition bedeutet, das eigene Lernen zu planen, zu überwachen, zu bewerten und zu regulieren; sie kann vermittelt werden. Abruf wird gefördert, wenn Lernende häufig und in variablen Kontexten an das Wissen herangeführt werden.",
-   "beispiel": "Ein Schüler lernt die chemische Formel H₂O, wiederholt sie, ordnet sie in einer Mindmap den anderen Stoffen zu und erklärt sie anschließend einem Klassenkameraden, um das Abrufen zu festigen.",
+   "titel": "Kognitive Informationsverarbeitung und Gedächtnis",
+   "erklaerung": "Lernen bezeichnet aus psychologischer Sicht eine überdauernde Veränderung des Verhaltenspotenzials, die auf eigenen Erfahrungen beruht. Dieser Prozess muss von reinen Reifungsvorgängen oder kurzzeitigen Leistungsschwankungen abgegrenzt werden. Nach dem Mehr-Speicher-Modell von Atkinson und Shiffrin treffen Sinneseindrücke zuerst im sensorischen Register ein, das riesige Datenmengen für Sekundenbruchteile festhält. Erst durch bewusste Aufmerksamkeit gelangen ausgewählte Informationen in das Arbeitsgedächtnis, das in Zeit und Kapazität stark beschränkt ist. Durch aktive Denkprozesse werden die Informationen schließlich in das Langzeitgedächtnis überführt, welches praktisch unbegrenzt aufnahmefähig ist. Dort unterscheidet man das explizite Gedächtnis für Fakten oder Erlebnisse vom impliziten Gedächtnis für automatisierte Abläufe. Die Cognitive Load Theory von John Sweller mahnt an, die Belastung des Arbeitsgedächtnisses im Unterricht gezielt zu steuern. Während überflüssige Ablenkungen strikt reduziert werden müssen, soll echte lernrelevante Denkarbeit gefördert werden.",
+   "beispiel": "Ein Kind behält eine Telefonnummer kurz im Kopf, um sie einzutippen, vergisst sie aber sofort wieder, wenn es abgelenkt wird und die Ziffern nicht im Langzeitgedächtnis verankert wurden.",
    "begriffe": [
     {
-     "begriff": "Lernen",
-     "einfach": "Dauerhafte Veränderung des Verhaltenspotenzials durch Erfahrung"
-    },
-    {
-     "begriff": "Gedächtnis",
-     "einfach": "Speicher für erlebte Informationen"
-    },
-    {
-     "begriff": "explizites Gedächtnis",
-     "einfach": "Wissen, das sprachlich ausgedrückt werden kann"
-    },
-    {
-     "begriff": "implizites Gedächtnis",
-     "einfach": "Wissen, das sich in Handlungen zeigt"
-    },
-    {
-     "begriff": "episodisch",
-     "einfach": "Erinnerungen an persönliche Erlebnisse"
-    },
-    {
-     "begriff": "semantisch",
-     "einfach": "Fakten und Regeln ohne Kontext"
-    },
-    {
-     "begriff": "prozedural",
-     "einfach": "Fertigkeiten und Routinen"
-    },
-    {
-     "begriff": "perzeptuell",
-     "einfach": "Erkennen von Mustern"
-    },
-    {
-     "begriff": "Mehr‑Speicher‑Modell",
-     "einfach": "Theorie mit sensorischem, Arbeits‑ und Langzeitgedächtnis"
-    },
-    {
-     "begriff": "sensorisches Gedächtnis",
-     "einfach": "Kurzfristiger Speicher für Sinnesreize"
-    },
-    {
      "begriff": "Arbeitsgedächtnis",
-     "einfach": "Kurzzeitiger Speicher für aktive Verarbeitung"
+     "einfach": "Der mentale Speicher, der wenige Informationen für kurze Zeit gleichzeitig aktiv verarbeiten kann."
+    },
+    {
+     "begriff": "Sensorisches Register",
+     "einfach": "Der allererste Speicher, der Sinnesreize für wenige Sekunden sehr detailgetreu festhält."
     },
     {
      "begriff": "Langzeitgedächtnis",
-     "einfach": "Langfristiger Speicher für Wissen"
+     "einfach": "Der dauerhafte Wissensspeicher des Gehirns mit nahezu unbegrenzter Kapazität."
+    },
+    {
+     "begriff": "Cognitive Load",
+     "einfach": "Die geistige Belastung, die das Arbeitsgedächtnis bei einer Aufgabe aushalten muss."
+    },
+    {
+     "begriff": "Metakognition",
+     "einfach": "Das Wissen über das eigene Denken und die Fähigkeit, eigene Lernprozesse zu planen und zu überwachen."
+    },
+    {
+     "begriff": "Elaborieren",
+     "einfach": "Eine effektive Lernstrategie, bei der neuer Lernstoff tiefgründig mit bereits vorhandenem Wissen verknüpft wird."
     }
    ],
    "vorlesungen": [
@@ -176,57 +105,33 @@
    ]
   },
   {
-   "titel": "Lerntheorien und Lernprinzipien",
-   "erklaerung": "Behaviorismus betrachtet Lernen nur als beobachtbares Verhalten; klassische Konditionierung (Pawlow) verbindet einen Reiz mit einer Reaktion, operante Konditionierung (Skinner) nutzt Verstärkung und Bestrafung. Der kognitive Konstruktivismus (Piaget) sieht Lernen als individuellen Aufbau von Wissen durch Assimilation (Einordnen neuer Infos in bestehende Schemata), Akkommodation (Anpassen bestehender Schemata) und Äquilibration (Ausgleichen beider Prozesse). Der soziokonstruktivistische Ansatz (Wygotski) betont das Lernen im sozialen Austausch; zentrale Begriffe sind die Zone der proximalen Entwicklung (Bereich, den ein Kind mit Hilfe erreichen kann) und Scaffolding (temporäre Unterstützung). Adaptive Lernunterstützung unterscheidet emotionale, prozedurale und inhaltliche Hilfen. Vier Prinzipien für guten Unterricht lauten: aktiver Wissensaufbau (Vorwissen aktivieren), soziale Interaktion (gemeinsames Erarbeiten), Selbststeuerung (Lernende entscheiden über Aufwand) und authentische, herausfordernde Probleme (Motivation durch reale Aufgaben).",
-   "beispiel": "In einer Mathematikstunde arbeitet ein Kind mit einem Partner an einer kniffligen Aufgabe; die Lehrkraft gibt gezielte Hinweise (Scaffolding), sodass das Kind die Lösung in seiner ZPD erreichen kann.",
+   "titel": "Lerntheorien und adaptive Lernunterstützung",
+   "erklaerung": "Die Erziehungswissenschaft unterscheidet drei große theoretische Perspektiven darauf, wie Lernprozesse ablaufen. Der frühe Behaviorismus blendet innere Vorgänge aus und sieht Lernen als eine Verhaltensänderung durch Reize, Reaktionen sowie Verstärkung oder Bestrafung an. Jean Piaget begründete den kognitiven Konstruktivismus und zeigte, dass Kinder ihr Wissen aktiv in eigenen geistigen Schemata konstruieren. Passen neue Eindrücke nicht in das vorhandene Schema, entsteht ein Ungleichgewicht, das durch eine kognitive Umstrukturierung gelöst wird. Lew Wygotski betonte im Soziokonstruktivismus dagegen, dass Lernen grundlegend in der sozialen Interaktion und im sprachlichen Austausch mit anderen stattfindet. Nach Wygotski gelingt Lernen am besten in der Zone der proximalen Entwicklung, also in dem Bereich, den ein Kind mit passender Hilfe gerade so bewältigen kann. Diese gezielte Unterstützung nennt man Scaffolding, welches schrittweise abgebaut wird, sobald das Kind selbstständiger wird. Zudem zeigt die Forschung, dass Lehrkräfte nach Fragen oft weniger als drei Sekunden warten, obwohl längere Wartezeiten zu deutlich besseren Schülerantworten führen.",
+   "beispiel": "Eine Lehrerin hilft einem Kind beim Lesen eines schwierigen Wortes zunächst durch Silbenbögen und zieht diese Lesehilfe nach und nach zurück.",
    "begriffe": [
     {
-     "begriff": "Behaviorismus",
-     "einfach": "Theorie, die nur beobachtbares Verhalten erklärt"
-    },
-    {
-     "begriff": "klassisch",
-     "einfach": "Konditionierung, bei der ein Reiz mit einer Reaktion verknüpft wird"
-    },
-    {
-     "begriff": "operant",
-     "einfach": "Konditionierung, bei der Verstärkung das Verhalten stärkt"
-    },
-    {
-     "begriff": "Kognitiver Konstruktivismus",
-     "einfach": "Lernen als individueller Aufbau von Wissen"
-    },
-    {
-     "begriff": "Piaget",
-     "einfach": "Entwicklungspsychologe, der Assimilation, Akkommodation und Äquilibration beschrieb"
-    },
-    {
      "begriff": "Assimilation",
-     "einfach": "Neues wird in bestehende Schemata eingepasst"
+     "einfach": "Das Einfügen neuer Erfahrungen in bereits bestehende Denkmuster oder Vorstellungen."
     },
     {
      "begriff": "Akkommodation",
-     "einfach": "Bestehende Schemata werden an neue Erfahrungen angepasst"
-    },
-    {
-     "begriff": "Äquilibration",
-     "einfach": "Ausbalancieren von Assimilation und Akkommodation"
-    },
-    {
-     "begriff": "Soziokonstruktivismus",
-     "einfach": "Lernen erfolgt im sozialen Austausch"
-    },
-    {
-     "begriff": "Wygotski",
-     "einfach": "Theoretiker, der die Zone der proximalen Entwicklung entwickelte"
+     "einfach": "Die Anpassung und Veränderung vorhandener Denkmuster, wenn neue Erfahrungen den bisherigen Vorstellungen widersprechen."
     },
     {
      "begriff": "Zone der proximalen Entwicklung",
-     "einfach": "Aufgabenbereich, den ein Kind mit Unterstützung bewältigen kann"
+     "einfach": "Der Entwicklungsbereich, in dem ein Kind eine Aufgabe noch nicht alleine, aber mit geschickter Hilfe erfolgreich lösen kann."
     },
     {
      "begriff": "Scaffolding",
-     "einfach": "Temporäre Unterstützung, die später zurückgezogen wird"
+     "einfach": "Ein zeitweiliges didaktisches Unterstützungsgerüst der Lehrkraft, das das Kind Schritt für Schritt zum Lernerfolg führt."
+    },
+    {
+     "begriff": "Fading",
+     "einfach": "Das schrittweise Zurücknehmen von Hilfestellungen durch die Lehrkraft, wenn das Kind sicherer wird."
+    },
+    {
+     "begriff": "Präkonzepte",
+     "einfach": "Alltägliche Vorstellungen, die Kinder bereits vor dem Unterricht über Phänomene der Welt im Kopf haben."
     }
    ],
    "vorlesungen": [
@@ -234,116 +139,59 @@
    ]
   },
   {
-   "titel": "Differenzierung und adaptiver Unterricht",
-   "erklaerung": "Schüler*innen unterscheiden sich in kognitiven Voraussetzungen (Arbeitsgedächtniskapazität, Verarbeitungsgeschwindigkeit, Vorwissen, Metakognition, Intelligenz), sprachlichen Voraussetzungen (Bildungssprache, Fachwortschatz) und motivationalen Voraussetzungen (aktuelle Motivation, überdauernde Motivation, individuelles Interesse, Fähigkeitsselbstkonzept, Zielorientierungen). Differenzierung kann äußerlich (z. B. Schulformen, Fördermaßnahmen) oder innerlich (innerhalb einer Klasse) erfolgen. Formen der inneren Differenzierung sind quantitative (Aufgabenumfang), qualitative (Schwierigkeitsgrad), methodische (Methodeneinsatz), mediale (Abstraktionsgrad von Materialien) und zeitliche (Bearbeitungszeit). Die ATI‑Forschung (Aptitude‑Treatment‑Interaction) zeigt, dass Lernende mit geringeren kognitiven Voraussetzungen von stärker strukturierten Angeboten profitieren. Adaptiver Unterricht passt das Angebot sowohl auf Makro‑ (Planung, Gruppierung) als auch Mikro‑Ebene (interaktive Anpassungen, Scaffolding) an, um jedem Lernenden gerecht zu werden.",
-   "beispiel": "Eine Lehrkraft gibt einer heterogenen Klasse ein Arbeitsblatt mit drei Schwierigkeitsstufen; die stärkeren Schülerinnen bearbeiten die Zusatzaufgaben, während die anderen mehr Unterstützung erhalten.",
+   "titel": "Differenzielles Lernpotenzial und Heterogenität",
+   "erklaerung": "Kinder bringen sehr unterschiedliche persönliche Voraussetzungen in den Unterricht ein. Zu den kognitiven Merkmalen gehören die Kapazität des Arbeitsgedächtnisses, das Denktempo, die Intelligenz und vor allem das Vorwissen. Frühes Vorwissen kann dabei im Verlauf der Schulzeit sogar Unterschiede in der allgemeinen Intelligenz ausgleichen. Neben den kognitiven Faktoren beeinflussen sprachliche Fähigkeiten den Schulerfolg massiv, da Unterricht stets auf Bildungssprache aufbaut. Diese formelle Schulsprache mit komplexen Wörtern und Satzstrukturen stellt oft eine Benachteiligung für sprachschwache Kinder dar. Zudem spielt die Motivation eine zentrale Rolle, wobei zwischen kurzzeitiger Anstrengungsbereitschaft und überdauernden Interessen oder dem Vertrauen in eigene Fähigkeiten unterschieden wird. Die sogenannte ATI-Forschung belegt, dass eine bestimmte Unterrichtsform nicht für alle Kinder gleich gut funktioniert. Lernende mit geringeren Voraussetzungen brauchen stark strukturierte Hilfen, während stärkere Kinder von offenen Lernangeboten profitieren. Um diesen Unterschieden gerecht zu werden, müssen Lehrkräfte Aufgaben quantitativ oder qualitativ differenzieren.",
+   "beispiel": "Im Mathematikunterricht erhalten rechenschwächere Kinder strukturierte Anschauungsmaterialien, während andere Kinder bereits frei an vertiefenden Knobelaufgaben arbeiten.",
    "begriffe": [
     {
-     "begriff": "kognitive Voraussetzungen",
-     "einfach": "Eigenschaften wie Arbeitsgedächtniskapazität und Vorwissen"
-    },
-    {
-     "begriff": "Arbeitsgedächtniskapazität",
-     "einfach": "Wie viel Information gleichzeitig verarbeitet werden kann"
-    },
-    {
-     "begriff": "Verarbeitungsgeschwindigkeit",
-     "einfach": "Wie schnell Informationen verarbeitet werden"
-    },
-    {
-     "begriff": "Vorwissen",
-     "einfach": "Bereits vorhandenes Wissen, das neues Lernen unterstützt"
-    },
-    {
-     "begriff": "Metakognitives Wissen",
-     "einfach": "Wissen über eigene Lernstrategien"
-    },
-    {
-     "begriff": "Intelligenz",
-     "einfach": "Globale Fähigkeit, vernünftig zu denken und zu handeln"
-    },
-    {
-     "begriff": "Sprachliche Voraussetzungen",
-     "einfach": "Fähigkeit, die Bildungssprache zu verstehen und zu nutzen"
-    },
-    {
      "begriff": "Bildungssprache",
-     "einfach": "Fachspezifischer Wortschatz und komplexe Grammatik der Schule"
+     "einfach": "Die anspruchsvolle, formelle Sprache der Schule und Schulbücher, die sich deutlich von der Alltagssprache unterscheidet."
     },
     {
-     "begriff": "Motivation",
-     "einfach": "Bereitschaft, sich für ein Lernziel zu engagieren"
+     "begriff": "Fähigkeitsselbstkonzept",
+     "einfach": "Die persönliche Einschätzung und Überzeugung einer Schülerin oder eines Schülers über die eigenen schulischen Fähigkeiten."
     },
     {
-     "begriff": "aktuelle Motivation",
-     "einfach": "Motivation in einem konkreten Moment"
+     "begriff": "Aptitude-Treatment-Interaction (ATI)",
+     "einfach": "Der wissenschaftliche Befund, dass die Wirkung einer Lehrmethode stark von den individuellen Voraussetzungen der Lernenden abhängt."
     },
     {
-     "begriff": "überdauernde Motivation",
-     "einfach": "Stabilere motivationalen Orientierungen"
+     "begriff": "Innere Differenzierung",
+     "einfach": "Die gezielte Anpassung von Aufgaben, Hilfen und Methoden an die unterschiedlichen Lernenden innerhalb einer gemeinsamen Schulklasse."
     },
     {
-     "begriff": "Individuelles Interesse",
-     "einfach": "Langfristige Wertschätzung eines Themenbereichs"
+     "begriff": "Qualitative Differenzierung",
+     "einfach": "Das Anbieten von Aufgaben mit unterschiedlichen Schwierigkeits- und Anforderungsstufen für verschiedene Kinder."
     }
    ],
    "vorlesungen": [
-    5,
-    6
+    5
    ]
   },
   {
-   "titel": "Inklusion und Förderbedarf",
-   "erklaerung": "Inklusion bedeutet, dass alle Menschen unabhängig von Merkmalen wie Geschlecht, Herkunft oder Behinderung gleichberechtigt an Bildung teilhaben können; die UN‑Behindertenrechtskonvention (UN‑BRK) verankert dieses Recht in Deutschland. Integration richtet sich auf die Eingliederung einzelner Kinder, während Inklusion das gesamte Schulsystem für Heterogenität öffnet. Der bio‑psycho‑soziale Behinderungsbegriff (WHO) unterscheidet Impairment (Funktions‑ oder Strukturschädigung), Activity (Einschränkung bei Aufgaben) und Participation (Teilhabe). Sonderpädagogischer Förderbedarf liegt vor, wenn ein Kind ohne spezielle Hilfe nicht ausreichend gefördert werden kann; am häufigsten betrifft er das Lernfeld. Die egalitäre Differenz betont, dass Gleichheit und Unterschiedlichkeit gleichzeitig nötig sind. Empirische Befunde zeigen, dass Kinder mit Förderbedarf in inklusiven Klassen Lernvorsprung erzielen und dass inklusiver Unterricht keinen Nachteil für Kinder ohne Förderbedarf darstellt. Förderquote, Exklusionsquote und Inklusionsquote geben Auskunft über die Verteilung von Förder- und Exklusionsmaßnahmen.",
-   "beispiel": "In einer Grundschulklasse unterstützt ein Sonderpädagoge ein Kind mit Lernbehinderung beim Lesen, während alle anderen Kinder gemeinsam an einem Buchprojekt arbeiten.",
+   "titel": "Inklusion und sonderpädagogische Förderung",
+   "erklaerung": "Inklusion ist ein gesellschaftliches Leitbild, das allen Menschen eine gleichberechtigte Teilhabe an Bildung garantiert. Gesetzliche Grundlage hierfür ist die UN-Behindertenrechtskonvention, die Deutschland ratifiziert hat. Während die frühere Integration einzelne Kinder mit speziellem Förderbedarf nachträglich in ein bestehendes System einpassen wollte, gestaltet Inklusion die Schule von vornherein so um, dass sie der Vielfalt aller Kinder gerecht wird. Die Weltgesundheitsorganisation beschreibt Behinderung in einem bio-psycho-sozialen Modell aus dem Zusammenspiel von körperlicher Schädigung, individueller Aktivität und gesellschaftlicher Teilhabe. Ein sonderpädagogischer Förderbedarf wird festgestellt, wenn allgemeine Hilfen an Regelschulen nicht mehr ausreichen, wobei der Bereich Lernen am häufigsten vorkommt. Das Schulsystem gerät hierbei in das Etikettierungs-Ressourcen-Dilemma, da zusätzliche Gelder und Förderstunden oft erst dann bewilligt werden, wenn ein Kind offiziell als förderbedürftig abgestempelt wurde. Wissenschaftliche Studien belegen jedoch eindeutig, dass Kinder mit Förderbedarf in inklusiven Klassen deutlich höhere Lernzuwächse erzielen, ohne dass die Mitschüler ohne Förderbedarf Nachteile erleiden.",
+   "beispiel": "Ein Junge mit diagnostiziertem Förderbedarf im Lernen besucht die reguläre Grundschulklasse seines Wohnorts und wird dort gemeinsam mit allen anderen Kindern unterrichtet.",
    "begriffe": [
     {
      "begriff": "Inklusion",
-     "einfach": "Gesellschaftliche Teilhabe aller Menschen ohne Ausgrenzung"
+     "einfach": "Ein pädagogischer Ansatz, bei dem jedes Kind von Anfang an gleichberechtigt am Unterricht teilnehmen kann und die Schule sich an die Vielfalt anpasst."
     },
     {
-     "begriff": "Integration",
-     "einfach": "Einzelne Kinder werden in die Regelschule eingegliedert"
+     "begriff": "UN-Behindertenrechtskonvention",
+     "einfach": "Ein völkerrechtlicher Vertrag, der das Recht von Menschen mit Behinderungen auf diskriminierungsfreie und inklusive Bildung festschreibt."
     },
     {
-     "begriff": "UN‑BRK",
-     "einfach": "UN‑Behindertenrechtskonvention, die inklusives Recht festlegt"
+     "begriff": "Etikettierungs-Ressourcen-Dilemma",
+     "einfach": "Der Widerspruch, dass Schulen Fördergelder erst erhalten, wenn ein Kind durch eine offizielle Diagnose als beeinträchtigt gekennzeichnet wird."
     },
     {
-     "begriff": "egalitäre Differenz",
-     "einfach": "Gleichheit und Unterschiedlichkeit bedingen einander"
-    },
-    {
-     "begriff": "Impairment",
-     "einfach": "Schädigung von Funktionen oder Strukturen"
-    },
-    {
-     "begriff": "Activity",
-     "einfach": "Einschränkung bei der Bewältigung von Aufgaben"
-    },
-    {
-     "begriff": "Participation",
-     "einfach": "Teilhabe am gesellschaftlichen Leben"
+     "begriff": "Egalitäre Differenz",
+     "einfach": "Ein pädagogisches Konzept von Annedore Prengel, nach dem alle Kinder absolut gleichwertig sind, aber in ihrer Verschiedenheit anerkannt werden müssen."
     },
     {
      "begriff": "Sonderpädagogischer Förderbedarf",
-     "einfach": "Zusätzlicher Unterstützungsbedarf in der Regelschule"
-    },
-    {
-     "begriff": "Lernvorsprung",
-     "einfach": "Bessere Leistungen von geförderten Kindern im inklusiven Unterricht"
-    },
-    {
-     "begriff": "Förderquote",
-     "einfach": "Anteil der Schülerinnen und Schüler mit Förderbedarf"
-    },
-    {
-     "begriff": "Exklusionsquote",
-     "einfach": "Anteil der Schülerinnen und Schüler, die eine Förderschule besuchen"
-    },
-    {
-     "begriff": "Inklusionsquote",
-     "einfach": "Anteil der Schülerinnen und Schüler, die inklusiv unterrichtet werden"
+     "einfach": "Ein amtlich festgestellter Unterstützungsbedarf für Kinder, die in allgemeinen Schulen besondere pädagogische Hilfen benötigen."
     }
    ],
    "vorlesungen": [
@@ -351,173 +199,64 @@
    ]
   },
   {
-   "titel": "Klassenführung und Störungsmanagement",
-   "erklaerung": "Klassenführung (Classroom Management) hat das Ziel, Lernzeit zu maximieren und Störungen zu minimieren. Kounins Merkmale beschreiben professionelle Unterrichtssteuerung: Withitness (Aufmerksamkeit für alle Schüler), Reibungslosigkeit (fließender Unterricht), Gruppenmobilisierung (aktive Einbindung aller) und Abwechslung/Herausforderung (Vielfalt und kognitive Forderung). Interaktionsordnungen umfassen Regeln (konkrete Verhaltensanforderungen) und Routinen (wiederkehrende Abläufe). Der primäre Handlungsvektor bezieht sich auf die geplante Unterrichtsaktivität, der sekundäre Vektor auf konkurrierende Schüleraktivitäten. Interventionen können beiläufig, direkt‑knapp oder ausdrücklich sein; sie sollen Störungen schnell und möglichst unauffällig beenden. Das COMP‑Programm (Classroom Organization Management Program) unterstützt Lehrkräfte mit sieben Kernthemen (Organisation, Regeln, Bewertung, Konsequenzen, Planung, Engagement‑Strategien, Jahresbeginn) und verbessert Sicherheit, Motivation und Einsatz von Klassenführungsstrategien. Time on Task, also die tatsächlich genutzte Lernzeit, ist ein zentraler Prädiktor für Lernerfolg.",
-   "beispiel": "Eine Lehrkraft bemerkt, dass ein Schüler leise mit dem Handy spielt, gibt ein kurzes, non‑verbales Zeichen (beiläufige Intervention) und lenkt die Aufmerksamkeit wieder auf die Aufgabe.",
+   "titel": "Tiefenmerkmale von Unterrichtsqualität",
+   "erklaerung": "In der Unterrichtsforschung wird zwischen leicht sichtbaren Oberflächenmerkmalen wie Methoden oder Sozialformen und den entscheidenden Tiefenmerkmalen unterschieden. Die Tiefenmerkmale beschreiben die tatsächliche Qualität der Lehr-Lern-Interaktion und gliedern sich in drei Hauptbereiche: Klassenführung, kognitive Aktivierung und konstruktive Unterstützung. Eine wirksame Klassenführung nach Jacob Kounin zeichnet sich dadurch aus, dass die Lehrkraft präsent wirkt, den Unterrichtsfluss aufrechterhält und die gesamte Lerngruppe mobilisiert. Ein flüssiger Unterrichtsablauf sichert die aktive Lernzeit und verringert das Entstehen von Unterrichtsstörungen von vornherein. Kognitive Aktivierung bedeutet, Aufgaben und Fragen so zu gestalten, dass Kinder vertieft nachdenken, Zusammenhänge erkennen und ihr Wissen umstrukturieren müssen. Dies darf nicht mit bloßer körperlicher Betriebsamkeit verwechselt werden, denn auch stilles Nachdenken kann hochgradig kognitiv aktivierend sein. Die konstruktive Unterstützung wiederum umfasst eine verlässliche emotionale Hilfestellung sowie ein lernförderliches Feedback, das detaillierte Hinweise zur Problemlösung bietet statt nur richtig oder falsch zu sagen.",
+   "beispiel": "Eine Lehrerin greift bei einer Unruhe in der Klasse beiläufig ein, ohne ihren Erklärungsfluss zu unterbrechen, und stellt anschließend eine Frage, die die Kinder zum Vergleichen zweier Lösungswege anregt.",
    "begriffe": [
     {
+     "begriff": "Tiefenmerkmale",
+     "einfach": "Die grundlegenden, nicht sofort sichtbaren Qualitätsdimensionen von Unterricht, die für den echten Lernerfolg entscheidend sind."
+    },
+    {
      "begriff": "Klassenführung",
-     "einfach": "Steuerung des Unterrichtsablaufs und Umgang mit Störungen"
+     "einfach": "Das Handeln der Lehrkraft zur Gestaltung des Unterrichtsflusses, zur Nutzung der Lernzeit und zur Vermeidung von Störungen."
     },
     {
-     "begriff": "Classroom Management",
-     "einfach": "Englischer Begriff für Klassenführung"
+     "begriff": "Kognitive Aktivierung",
+     "einfach": "Unterrichtsangebote, die Lernende zu intensiver eigener Denkarbeit und vertieftem Verstehen anregen."
     },
     {
-     "begriff": "Kounins Merkmale",
-     "einfach": "Charakteristika erfolgreicher Klassenführung"
+     "begriff": "Konstruktive Unterstützung",
+     "einfach": "Die fachliche und emotionale Hilfestellung der Lehrkraft, um Kindern verständnisvoll durch Lernschwierigkeiten zu helfen."
     },
     {
-     "begriff": "Withitness",
-     "einfach": "Aufmerksamkeit für das Geschehen aller Lernenden"
+     "begriff": "Allgegenwärtigkeit",
+     "einfach": "Ein Merkmal nach Kounin, bei dem die Lehrkraft den Lernenden vermittelt, dass sie jederzeit über alles im Raum Bescheid weiß."
     },
     {
      "begriff": "Reibungslosigkeit",
-     "einfach": "Fließender Unterricht ohne Unterbrechungen"
-    },
-    {
-     "begriff": "Gruppenmobilisierung",
-     "einfach": "Aktive Einbindung der gesamten Lerngruppe"
-    },
-    {
-     "begriff": "Regeln",
-     "einfach": "Klare Verhaltensanforderungen"
-    },
-    {
-     "begriff": "Routinen",
-     "einfach": "Wiederkehrende Abläufe im Unterricht"
-    },
-    {
-     "begriff": "Primärer Vektor",
-     "einfach": "Fokus auf die geplante Lernaktivität"
-    },
-    {
-     "begriff": "Sekundärer Vektor",
-     "einfach": "Fokus auf konkurrierende Schüleraktivitäten"
-    },
-    {
-     "begriff": "Intervention",
-     "einfach": "Maßnahme gegen eine Störung"
-    },
-    {
-     "begriff": "beiläufige Intervention",
-     "einfach": "Kurz, non‑verbal, wenig störend"
+     "einfach": "Ein Unterrichtsverlauf ohne unnötige Pausen, Verzögerungen oder thematische Brüche."
     }
    ],
    "vorlesungen": [
-    7
-   ]
-  },
-  {
-   "titel": "Kognitive Aktivierung und konstruktive Unterstützung",
-   "erklaerung": "Unterricht lässt sich in Oberflächenmerkmale (z. B. Organisationsformen, Methoden) und Tiefenmerkmale (Klassenführung, kognitive Aktivierung, konstruktive Unterstützung) unterteilen. Kognitive Aktivierung bedeutet, dass Lernende aktiv, vertieft und reflektierend über den Lernstoff nachdenken; das Potenzial zur kognitiven Aktivierung beschreibt, wie anspruchsvoll das Unterrichtsangebot ist. Aufgaben sollten komplex sein, an Vorwissen anknüpfen und Vernetzung fordern. Konstruktive Unterstützung umfasst methodisch‑didaktische und emotional‑motivationale Hilfen, die Lernenden beim Verstehen helfen. Scaffolding bietet Unterstützung in der ZPD, während Feedback, besonders elaboriertes Feedback (Hinweise zu Lösungswegen), das Lernen fördert. Lernstrategien wie Organisieren und Elaborieren unterstützen die kognitive Aktivierung, Metakognition stärkt die Selbstregulation, und gezielte Abruf‑Übungen sichern das Langzeitgedächtnis.",
-   "beispiel": "Nach einer Lektüre gibt die Lehrkraft eine Aufgabe, die die Schülerinnen dazu auffordert, das Gelesene mit eigenen Erfahrungen zu verknüpfen, und gibt anschließend ein elaboriertes Feedback, das weitere Denkanstöße liefert.",
-   "begriffe": [
-    {
-     "begriff": "kognitive Aktivierung",
-     "einfach": "Aktive, vertiefte geistige Auseinandersetzung mit dem Lernstoff"
-    },
-    {
-     "begriff": "Potenzial zur kognitiven Aktivierung",
-     "einfach": "Anforderungsgehalt einer Aufgabe"
-    },
-    {
-     "begriff": "Aufgabenimplementation",
-     "einfach": "Begleitung der Aufgabenbearbeitung im Unterricht"
-    },
-    {
-     "begriff": "Scaffolding",
-     "einfach": "Temporäre Unterstützung innerhalb der ZPD"
-    },
-    {
-     "begriff": "Feedback",
-     "einfach": "Rückmeldung zum Lernprozess"
-    },
-    {
-     "begriff": "elaboriertes Feedback",
-     "einfach": "Feedback mit Hinweisen zu Lösungswegen und Verständnis"
-    },
-    {
-     "begriff": "Lernstrategien",
-     "einfach": "Methoden zum Verarbeiten und Speichern von Informationen"
-    },
-    {
-     "begriff": "Metakognition",
-     "einfach": "Planen, Überwachen und Bewerten des eigenen Lernens"
-    },
-    {
-     "begriff": "Abruf",
-     "einfach": "Wiederholung von Wissen aus dem Langzeitgedächtnis"
-    },
-    {
-     "begriff": "intrinsisch",
-     "einfach": "Belastung, die aus der Inhaltskomplexität entsteht"
-    },
-    {
-     "begriff": "extrinsisch",
-     "einfach": "Belastung durch Ablenkungen oder irrelevante Informationen"
-    },
-    {
-     "begriff": "lernrelevant",
-     "einfach": "Belastung, die zum Verstehen beiträgt"
-    }
-   ],
-   "vorlesungen": [
+    7,
     8
    ]
   },
   {
-   "titel": "Lehrkraftgesteuerte Methoden",
-   "erklaerung": "Unterrichtsmethoden sind übergeordnete Muster, die längere Unterrichtssequenzen strukturieren und unterschiedliche Sozialformen nutzen. Oberflächenmerkmale (Organisationsformen, Methoden, Medien) und Tiefenmerkmale (kognitive Aktivierung, Klassenführung) bestimmen die Wirksamkeit. Der Vortrag ist ein Frontalformat, das klare Struktur, Visualisierungen und ggf. einen Advance Organizer (Vorschau‑Struktur) nutzt, um das Arbeitsgedächtnis zu entlasten. Der Doktor‑Fox‑Effekt beschreibt, dass ein charismatischer Auftritt die wahrgenommene Kompetenz überbewerten kann. Fragend‑entwickelnde Gespräche (sokratischer Dialog) fördern das Denken, während dialogische Gesprächsführung (accountable talk) die Verantwortung für das Gespräch auf alle Lernenden verteilt. Direkte Instruktion (nach Rosenshine) folgt vier Phasen: Einführung, Darbietung, Gruppen‑Übung und individuelle Übung; sie betont klare Lernziele, strukturiertes Üben und sofortiges Feedback.",
-   "beispiel": "Eine Lehrkraft führt ein neues Mathethema mit einer kurzen Einführung ein, präsentiert das Konzept, lässt die Klasse in Partnerarbeit üben und gibt anschließend individuelles Feedback, um Fehler sofort zu korrigieren.",
+   "titel": "Lehrkraftgesteuerte Unterrichtsmethoden",
+   "erklaerung": "Unterrichtsmethoden sind geplante Vorgehensweisen zur Gestaltung von längeren Lehr-Lern-Sequenzen. Keine Methode ist per se überlegen, entscheidend ist eine situationsbezogene Methodenvielfalt im Schulalltag. Beim Lehrervortrag werden kompakte Inhalte an die ganze Klasse vermittelt, was durch strukturierende Vorabübersichten wie den Advance Organizer erleichtert wird. Allerdings kann hierbei der Doktor-Fox-Effekt auftreten, bei dem ein charismatisches Auftreten der Lehrkraft über inhaltliche Schwächen hinwegtäuscht. Das fragend-entwickelnde Gespräch verleitet oft zum engen IRE-Schema aus Lehrerfrage, Schülerantwort und Lehrerbewertung, weshalb heute eine offenere dialogische Gesprächsführung angestrebt wird. Die Direkte Instruktion nach Rosenshine und Stevens ist ein hochwirksames, klar strukturiertes Unterrichtsmodell, das auf der gezielten Steuerung von Informationsverarbeitung basiert. Sie verläuft systematisch in vier Phasen von der kurzen Wiederholung über die Darbietung neuer Lerninhalte bis hin zum geführten Gruppenüben und der abschließenden individuellen Übungsphase.",
+   "beispiel": "Ein Lehrer führt ein neues Rechenverfahren schrittweise an der Tafel vor, übt es gemeinsam mit der Klasse an Beispielen ein und lässt die Kinder danach selbstständig im Arbeitsheft üben.",
    "begriffe": [
     {
-     "begriff": "Unterrichtsmethoden",
-     "einfach": "Muster, nach denen Unterricht geplant und durchgeführt wird"
-    },
-    {
-     "begriff": "Oberflächenmerkmale",
-     "einfach": "Sichtbare Elemente wie Methoden und Medien"
-    },
-    {
-     "begriff": "Tiefenmerkmale",
-     "einfach": "Lehr‑Lernprozesse wie Aktivierung und Unterstützung"
-    },
-    {
-     "begriff": "Vortrag",
-     "einfach": "Frontalunterricht, bei dem Inhalte allen gleichzeitig präsentiert werden"
+     "begriff": "Direkte Instruktion",
+     "einfach": "Eine klar strukturierte Lehrmethode, die neue Inhalte schrittweise einführt und durch angeleitetes sowie selbstständiges Üben festigt."
     },
     {
      "begriff": "Advance Organizer",
-     "einfach": "Vorschau‑Struktur, die das neue Thema einordnet"
+     "einfach": "Eine visualisierte Übersicht oder Einführung, die den Lernenden vorab die Struktur des kommenden Themas verdeutlicht."
     },
     {
-     "begriff": "Doktor‑Fox‑Effekt",
-     "einfach": "Wahrnehmungsverzerrung, bei der Charisma als Kompetenz missinterpretiert wird"
+     "begriff": "Doktor-Fox-Effekt",
+     "einfach": "Das Phänomen, dass ein mitreißender und ausdrucksstarker Präsentationsstil dazu führt, dass die Kompetenz der Lehrkraft überschätzt wird."
     },
     {
-     "begriff": "fragend‑entwickelndes Gespräch",
-     "einfach": "Sokratischer Dialog, bei dem die Lehrkraft Fragen stellt"
+     "begriff": "IRE-Schema",
+     "einfach": "Ein enges Unterrichtsmuster aus Lehrerfrage, kurzer Schülerantwort und abschließender Bewertung durch die Lehrkraft."
     },
     {
-     "begriff": "dialogische Gesprächsführung",
-     "einfach": "Gemeinsame Verantwortung für das Gespräch, Fokus auf Fachsprache"
-    },
-    {
-     "begriff": "Direkte Instruktion",
-     "einfach": "Lehrmethode mit klaren Phasen und strukturiertem Üben"
-    },
-    {
-     "begriff": "Einführungsphase",
-     "einfach": "Zusammenfassung und Wiederholung zu Beginn"
-    },
-    {
-     "begriff": "Darbietungsphase",
-     "einfach": "Präsentation neuer Inhalte"
-    },
-    {
-     "begriff": "Gruppen‑Übungsphase",
-     "einfach": "Gemeinsames Üben mit direktem Feedback"
+     "begriff": "Dialogische Gesprächsführung",
+     "einfach": "Ein offenes Unterrichtsgespräch, bei dem Kinder gemeinsam über Inhalte nachdenken und die Lehrkraft nicht jede Äußerung sofort bewertet."
     }
    ],
    "vorlesungen": [
@@ -527,104 +266,100 @@
  ],
  "merken": [
   {
-   "text": "Lehrkräfte sind Fachleute für das Lernen und übernehmen Planung, Organisation, Reflexion und Evaluation.",
+   "text": "Lehrkräfte sind Fachleute für das Lernen, deren Kernaufgaben in der Planung, Organisation, Reflexion sowie der individuellen Bewertung und Evaluation von Unterricht liegen.",
    "v": 1
   },
   {
-   "text": "Bildungswissenschaften untersuchen Bildungs‑ und Erziehungsprozesse, Bildungssysteme und ihre Rahmenbedingungen.",
+   "text": "Bildungswissenschaften umfassen alle Disziplinen, die sich wissenschaftlich mit Bildungs- und Erziehungsprozessen, Bildungssystemen und ihren Rahmenbedingungen befassen.",
    "v": 1
   },
   {
-   "text": "Bildung ist gleichzeitig ein Prozess und ein Ergebnis, das Persönlichkeitsentfaltung und Teilhabe beinhaltet.",
+   "text": "Nach Humboldt ist Bildung ein nie abgeschlossener Selbstbildungsprozess aller Kräfte des Menschen zur Entfaltung einer selbstbestimmten Persönlichkeit.",
    "v": 2
   },
   {
-   "text": "Guter Unterricht entspricht Wertvorstellungen, wirksamer Unterricht erreicht Lernziele, Qualität vereint beides.",
+   "text": "Kompetenz nach Weinert umfasst kognitive Problemlösefähigkeiten sowie die motivationalen und sozialen Bereitschaften, diese Lösungen erfolgreich zu nutzen.",
    "v": 2
   },
   {
-   "text": "Die drei didaktischen Perspektiven sind Allgemeine Didaktik, Lehr‑Lernforschung und Fachdidaktik.",
+   "text": "Bildungsstandards legen fest, welche Kompetenzen Schülerinnen und Schüler zu bestimmten Zeitpunkten erwerben müssen, schreiben aber keine Unterrichtsmethoden vor.",
    "v": 2
   },
   {
-   "text": "Lehrplan, Curriculum und Bildungsstandards bilden eine Kette von Input‑Push zu Output‑Pull.",
+   "text": "Unterricht ist nach dem Angebots-Nutzungs-Modell ein Angebot, das erst über die aktive mentale Nutzung durch die Lernenden zu Lernerfolgen führt.",
    "v": 2
   },
   {
-   "text": "Effekte über d = .40 gelten nach Hattie als besonders stark für Lernwirksamkeit.",
-   "v": 2
-  },
-  {
-   "text": "Lernen bedeutet überdauernde Änderungen im Verhaltenspotenzial durch Erfahrung.",
+   "text": "Lernen ist eine überdauernde Veränderung des Verhaltenspotenzials aufgrund von individuellen Erfahrungen und grenzt sich von biologischer Reifung ab.",
    "v": 3
   },
   {
-   "text": "Explizites Gedächtnis ist deklarativ und lässt sich sprachlich ausdrücken; implizites Gedächtnis ist prozedural und perzeptuell.",
+   "text": "Das Arbeitsgedächtnis ist im Vergleich zum unbegrenzten Langzeitgedächtnis stark in seiner Kapazität, Verarbeitungsdauer und im Fokus begrenzt.",
    "v": 3
   },
   {
-   "text": "Das Mehr‑Speicher‑Modell unterscheidet sensorisches Gedächtnis, Arbeitsgedächtnis und Langzeitgedächtnis.",
+   "text": "Metakognitives Wissen über eigene Lernstrategien kann gezielt im Unterricht vermittelt und trainiert werden.",
    "v": 3
   },
   {
-   "text": "Cognitive Load lässt sich in intrinsische, extrinsische und lernrelevante Belastungen unterteilen.",
-   "v": 3
-  },
-  {
-   "text": "Metakognition umfasst Planung, Überwachung, Bewertung und Regulation des eigenen Lernens.",
-   "v": 3
-  },
-  {
-   "text": "Behaviorismus erklärt Lernen über klassische und operante Konditionierung.",
+   "text": "Eine Verlängerung der Wartezeit nach Lehrerfragen auf über drei Sekunden führt zu mehr Schülerbeteiligung und qualitativ besseren Antworten.",
    "v": 4
   },
   {
-   "text": "Piaget beschreibt Lernprozesse durch Assimilation, Akkommodation und Äquilibration.",
+   "text": "Nach Piaget entwickeln sich kognitive Schemata durch das Wechselspiel aus Assimilation, Akkommodation und dem Streben nach Gleichgewicht.",
    "v": 4
   },
   {
-   "text": "Wygotski betont die Zone der proximalen Entwicklung und das Scaffolding als temporäre Unterstützung.",
+   "text": "Wygotskis Zone der proximalen Entwicklung beschreibt Aufgaben, die ein Kind mit adaptiver Hilfe erfolgreich meistern kann.",
    "v": 4
   },
   {
-   "text": "Vier Prinzipien für guten Unterricht: aktiver Wissensaufbau, soziale Interaktion, Selbststeuerung, authentische Probleme.",
-   "v": 4
-  },
-  {
-   "text": "Kinder unterscheiden sich in kognitiven, sprachlichen und motivationalen Voraussetzungen, die differenziert werden müssen.",
+   "text": "Bereichsspezifisches Vorwissen gewinnt im Verlauf der Schullaufbahn an Bedeutung und kann Unterschiede in der allgemeinen Intelligenz kompensieren.",
    "v": 5
   },
   {
-   "text": "Quantitative, qualitative, methodische, mediale und zeitliche Differenzierung passen Aufgaben an Lernende an.",
+   "text": "Die anspruchsvolle Bildungssprache der Schule stellt eine zentrale Hürde für Kinder mit geringen sprachlichen Voraussetzungen oder aus bildungsfernen Elternhäusern dar.",
    "v": 5
   },
   {
-   "text": "ATI‑Forschung zeigt, dass Lernende mit geringeren kognitiven Voraussetzungen von stärker strukturierten Angeboten profitieren.",
-   "v": 5
-  },
-  {
-   "text": "Inklusion basiert auf der UN‑Behindertenrechtskonvention und verlangt gleichberechtigte Teilhabe aller Schüler.",
+   "text": "Die UN-Behindertenrechtskonvention verankert das völkerrechtliche Recht auf ein inklusives Bildungssystem ohne Diskriminierung.",
    "v": 6
   },
   {
-   "text": "Der bio‑psycho‑soziale Behinderungsbegriff unterscheidet Impairment, Activity und Participation.",
+   "text": "Das Etikettierungs-Ressourcen-Dilemma besagt, dass Schulen zusätzliche Hilfsmittel meist erst erhalten, wenn Schülerinnen und Schülern ein offizielles Defizit bescheinigt wird.",
    "v": 6
   },
   {
-   "text": "Kounins Merkmale (Withitness, Reibungslosigkeit, Gruppenmobilisierung, Abwechslung) kennzeichnen professionelle Klassenführung.",
+   "text": "Kinder mit sonderpädagogischem Förderbedarf erzielen in inklusiven Klassen höhere Lernfortschritte, ohne dass die Leistungen von Kindern ohne Förderbedarf darunter leiden.",
+   "v": 6
+  },
+  {
+   "text": "Eine wirksame Klassenführung zielt darauf ab, die aktive Lernzeit im Unterricht zu maximieren und Störungen vorausschauend zu minimieren.",
    "v": 7
   },
   {
-   "text": "Primärer Vektor fokussiert die geplante Lernaktivität, sekundärer Vektor konkurrierende Schüleraktivitäten.",
+   "text": "Reaktionen auf Unterrichtsstörungen sollten stets so dezent gewählt werden, dass sie den Unterricht nie mehr stören als die Störung selbst.",
    "v": 7
   },
   {
-   "text": "Beiläufige Interventionen sind kurze, kaum störende Maßnahmen gegen Störungen.",
-   "v": 7
+   "text": "Unterrichtsqualität wird vor allem durch die Tiefenmerkmale Klassenführung, kognitive Aktivierung und konstruktive Unterstützung bestimmt.",
+   "v": 8
   },
   {
-   "text": "Time on Task ist ein zentraler Prädiktor für Lernerfolg.",
-   "v": 7
+   "text": "Kognitive Aktivierung regt die Lernenden zu tiefem Nachdenken an und darf nicht mit bloßer äußerer Beschäftigung oder Basteln verwechselt werden.",
+   "v": 8
+  },
+  {
+   "text": "Detaillierte, elaborierte Rückmeldungen zur Lösungsfindung sind für den Lernzuwachs wesentlich wirksamer als reine Richtig-Falsch-Rückmeldungen.",
+   "v": 8
+  },
+  {
+   "text": "Der Doktor-Fox-Effekt beschreibt die Täuschung, dass Lehrkräfte allein aufgrund ihres dynamischen und charismatischen Auftretens für fachlich besonders kompetent gehalten werden.",
+   "v": 9
+  },
+  {
+   "text": "Die Direkte Instruktion gliedert den Lernprozess systematisch in Einführung, Darbietung, angeleitetes Üben in der Gruppe und eigenständiges individuelles Üben.",
+   "v": 9
   }
  ]
 }

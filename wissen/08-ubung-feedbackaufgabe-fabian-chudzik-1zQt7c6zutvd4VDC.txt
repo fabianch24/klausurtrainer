@@ -1,0 +1,58 @@
+# 08. Übung – Feedbackaufgabe (Fabian Chudzik).docx
+Pfad: G1 Arithmetik/Übungen/Übung 08
+Id: 1zQt7c6zutvd4VDCRQrjG0yvluz-R3GJs
+## A1
+L1M-G1-A · Übung 08 · Feedbackaufgabe 3
+Aufgabe 3 – Multiplikation mit den Neper-Streifen
+a) Welche Ziffern ergeben E, Z, H, T und ZT?
+In jedem Feld des Gitters steht ein Produkt aus zwei Ziffern. Oben links steht seine Zehnerziffer, unten rechts seine Einerziffer. Die Ziffern in einem schrägen Streifen gehören zur selben Stelle und werden addiert.
+Stelle
+Ziffern im Streifen
+Woher sie kommen
+Summe
+E
+8
+4 · 7 = 28
+8
+Z
+6 + 2 + 1
+4 · 4 = 16, 4 · 7 = 28, 3 · 7 = 21
+9
+H
+1 + 2 + 2 + 2
+4 · 4 = 16, 3 · 4 = 12, 3 · 7 = 21, 6 · 7 = 42
+7
+T
+1 + 4 + 4
+3 · 4 = 12, 6 · 4 = 24, 6 · 7 = 42
+9
+ZT
+2
+6 · 4 = 24
+2
+634 · 47 = 29 798
+b) Rechnen mit dem Neper-Streifen
+24 · 7 = 168
+E ist 8. Z ist 4 + 2 = 6. H ist 1.
+724 · 27 = 19 548
+E ist 8. Z ist 8 + 2 + 4 = 14, also schreibe ich 4 und übertrage 1 in den Hunderter-Streifen. H ist 0 + 4 + 1 + 9 = 14 und mit dem Übertrag 15, also schreibe ich 5 und übertrage 1. T ist 0 + 4 + 4 = 8 und mit dem Übertrag 9. ZT ist 1.
+Anders als bei 634 · 47 entstehen hier Überträge. Sie kommen aber erst beim Addieren der Streifen vor, nicht beim Multiplizieren.
+Nur für dich (nicht Teil der Lösung): Probe ohne Gitter, 724 · 27 = 700 · 27 + 24 · 27 = 18 900 + 648 = 19 548. Die kleinen roten Einsen im Bild sind die Überträge.
+c) Rechenmeister und Maria im Vergleich
+## A2
+Maria rechnet mit dem Normalverfahren der schriftlichen Multiplikation. Sie rechnet zuerst 634 · 4 = 2 536 und schreibt das Ergebnis eine Stelle nach links versetzt, weil die 4 für 4 Zehner steht. Dann rechnet sie 634 · 7 = 4 438. Am Ende addiert sie beide Teilergebnisse und erhält 29 798.
+Gemeinsamkeiten
+1. Beide zerlegen 47 in 4 Zehner und 7 Einer und multiplizieren 634 mit beiden Teilen. Beide Wege beruhen also auf dem Distributivgesetz, 634 · 47 = 634 · 40 + 634 · 7.
+2. Beide kommen mit dem kleinen Einmaleins aus. Gerechnet wird immer nur Ziffer mal Ziffer.
+3. Beide achten genau auf die Stellenwerte und addieren am Ende stellenweise. Maria schreibt dafür stellengerecht untereinander, bei den Rechenmeistern sorgen die schrägen Streifen dafür. Beide erhalten 29 798.
+4. In den Zeilen des Gitters stecken Marias Teilergebnisse. In der Zeile der 4 stehen 24, 12 und 16, das ergibt zusammengesetzt 2 536. In der Zeile der 7 stehen 42, 21 und 28, das ergibt 4 438.
+Unterschiede
+1. Die Rechenmeister schreiben jedes Teilprodukt vollständig mit beiden Ziffern auf. Beim Multiplizieren gibt es deshalb keinen Übertrag. Maria muss sich Überträge merken, zum Beispiel bei 634 · 7. 4 mal 7 gleich 28, schreibe 8, merke 2. 3 mal 7 gleich 21, plus 2 gleich 23, schreibe 3, merke 2.
+## A3
+2. Maria addiert zwei mehrstellige Zahlen. Die Rechenmeister addieren viele einzelne Ziffern entlang der Streifen. Der Stellenwert ergibt sich bei ihnen aus der Lage des Streifens und nicht aus dem Versetzen einer Zeile.
+3. Bei Maria ist die Reihenfolge fest. Sie muss von rechts nach links rechnen, weil jeder Übertrag in die nächste Stelle wandert. Im Gitter kann man die Felder in beliebiger Reihenfolge füllen, weil jedes Feld für sich steht.
+4. Das Gitter muss vorher gezeichnet werden und braucht mehr Platz. Marias Verfahren ist kürzer. Dafür muss sie die Überträge im Kopf behalten, was nach meiner Einschätzung leichter zu Fehlern führt.
+Was auffällt
+Die Rechenmeister trennen das Multiplizieren und das Addieren vollständig. Maria verbindet beides in einem Schritt. Ich schließe daraus, dass das Gitter übersichtlicher ist und weniger Fehler beim Übertrag zulässt. Marias Weg ist dafür schneller.
+Nur für dich (nicht Teil der Lösung): Begriffe nach Vorlesung 09 „Schriftliche Rechenverfahren“ (07.12.2026), Folien 56 bis 59 (Normalverfahren, Distributivgesetz, gemerkte Überträge). Die Neper-Streifen kommen in den Folien nicht vor, die Beschreibung stützt sich nur auf das Aufgabenblatt. Alle Ergebnisse habe ich nachgerechnet. Die Selbstkontrollaufgaben 1 und 2 sind nicht enthalten, weil du sie mit der Lösungsskizze selbst kontrollierst.
+Dieser Text ist eine Musterlösung zum Vergleichen. Er wurde mit dem KI-Assistenten Claude (Anthropic) erstellt.

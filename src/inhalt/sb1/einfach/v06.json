@@ -1,88 +1,84 @@
 {
- "quelle": "b5e92b49a6177f44",
+ "quelle": "1c576289bc992c8c",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
- "entfernt": 2,
+ "entfernt": 3,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Grundlagen der Inklusion",
-   "kurz": "Inklusion bezeichnet das Ziel einer Gesellschaft, in der alle Menschen unabhängig von persönlichen Eigenschaften gleichberechtigt zusammenleben und lernen können. Dies ist besonders wichtig, damit kein Kind vom gemeinsamen Schulunterricht ausgeschlossen wird. Das Recht auf eine solche gemeinsame Bildung ist in Deutschland seit dem Jahr 2009 durch die UN-Behindertenrechtskonvention gesetzlich verankert, die Verträge für die Rechte von Menschen mit Behinderungen festlegt. Während bei der älteren Integration einzelne Kinder nachträglich angepasst werden, verändert die Inklusion die Schule so, dass sie von Anfang an für alle passt.",
-   "beispiel": "Anstatt ein Kind im Rollstuhl an eine Spezialschule zu schicken, passt die Grundschule ihre Räume und den Unterricht so an, dass das Kind ganz normal am Unterricht teilnehmen kann.",
+   "kurz": "Inklusion bezeichnet das Recht aller Menschen auf gleichberechtigte Teilhabe an der Gesellschaft. Seit der Unterzeichnung der UN-Behindertenrechtskonvention ist inklusive Bildung gesetzlich verankert. Der Ansatz unterscheidet sich vom älteren Integrationsbegriff dadurch, dass das Schulsystem an alle Kinder angepasst wird und nicht das einzelne Kind an das System.",
+   "beispiel": "Anstatt ein Kind mit Förderbedarf in einer Regelklasse mit Sonderplänen einzugliedern, gestaltet die Schule den Unterricht von Grund auf so, dass alle Kinder gemeinsam lernen können.",
    "begriffe": [
-    {
-     "begriff": "soziologischer Begriff",
-     "einfach": "Ein Fachbegriff, der das Zusammenleben und die Strukturen von Menschen in einer Gesellschaft beschreibt."
-    },
     {
      "begriff": "UN-Behindertenrechtskonvention",
-     "einfach": "Ein internationaler Vertrag, der die Rechte von Menschen mit Behinderungen schützt und festlegt."
+     "einfach": "Ein internationaler Vertrag, der Menschen mit Behinderungen das Recht auf volle Teilhabe und inklusive Bildung garantiert."
     },
     {
-     "begriff": "Integration nach Hinz (2002)",
-     "einfach": "Ein Ansatz, bei dem einzelne Kinder mit Förderbedarf in eine bestehende Gruppe eingegliedert werden."
-    },
-    {
-     "begriff": "Inklusion nach Hinz (2002)",
-     "einfach": "Ein Ansatz, bei dem das Schulsystem so gestaltet ist, dass alle Kinder von Anfang an gemeinsam lernen."
-    }
-   ]
-  },
-  {
-   "id": "u4",
-   "titel": "Behinderung, Förderbedarf und Differenz",
-   "kurz": "Der Begriff der Behinderung wird heute bio-psycho-sozial verstanden, also als Wechselwirkung zwischen einer körperlichen Beeinträchtigung und den Hürden in der Umwelt. Das Prinzip der egalitären Differenz beschreibt dabei, dass alle Menschen zwar gleichwertig sind, sich aber in ihren Eigenschaften unterscheiden dürfen. Ein sonderpädagogischer Förderbedarf wird festgestellt, wenn Kinder ohne spezielle Unterstützung in der Schule nicht ausreichend lernen können. Dies führt zum Etikettierungs-Ressourcen-Dilemma, weil ein Kind erst offiziell als beeinträchtigt eingestuft werden muss, um zusätzliche Hilfe zu bekommen.",
-   "beispiel": "Ein Kind mit einer Sehschwäche erhält erst dann ein spezielles Lesegerät von der Schule, wenn durch ein Gutachten offiziell eine Beeinträchtigung festgestellt wurde.",
-   "begriffe": [
-    {
-     "begriff": "Egalitäre Differenz",
-     "einfach": "Ein pädagogisches Konzept, das besagt, dass alle Kinder gleichwertig sind und zugleich unterschiedlich sein dürfen."
-    },
-    {
-     "begriff": "WHO",
-     "einfach": "Die Weltgesundheitsorganisation, eine weltweite Behörde für Gesundheitsthemen."
-    },
-    {
-     "begriff": "bio-psycho-sozialer Behinderungsbegriff",
-     "einfach": "Ein Verständnis von Behinderung als Ergebnis des Zusammenspiels von körperlichen Faktoren und den Barrieren der Umwelt."
-    },
-    {
-     "begriff": "Sonderpädagogischer Förderbedarf",
-     "einfach": "Der offizielle Hilfebedarf für Kinder, die in der allgemeinen Schule ohne zusätzliche Unterstützung nicht ausreichend gefördert werden können."
-    },
-    {
-     "begriff": "Etikettierungs-Ressourcen-Dilemma",
-     "einfach": "Der Zielkonflikt, dass Kinder für zusätzliche Geld- und Sachmittel erst eine Diagnose oder ein negatives Etikett erhalten müssen."
+     "begriff": "soziologischer Begriff",
+     "einfach": "Ein Fachwort zur Beschreibung von Phänomenen des gesellschaftlichen Zusammenlebens."
     }
    ]
   },
   {
    "id": "u5",
-   "titel": "Effekte inklusiver Beschulung",
-   "kurz": "Wissenschaftliche Untersuchungen zeigen deutliche Vorteile von inklusivem Unterricht für die Schulkinder. Kinder mit Förderbedarf erzielen an allgemeinen Schulen bessere Lernfortschritte als an speziellen Förderschulen. Gleichzeitig hat der gemeinsame Unterricht keine negativen Auswirkungen auf Kinder ohne Förderbedarf. Studien belegen bei diesen Kindern sogar leicht positive Effekte auf die eigenen schulischen Leistungen.",
-   "beispiel": "Ein Kind mit Lernschwierigkeiten macht in einer normalen Grundschulklasse größere Fortschritte im Lesen als in einer Förderschulleistungsgruppe.",
+   "titel": "Behinderung, Förderbedarf und Differenz",
+   "kurz": "Behinderung entsteht nach der WHO aus der Wechselwirkung zwischen individuellen Beeinträchtigungen und gesellschaftlichen Barrieren. Ein sonderpädagogischer Förderbedarf wird festgestellt, wenn Regelschulen ohne Unterstützung nicht ausreichen. Dabei entsteht das Problem, dass Förderung oft erst nach einer zuweisenden Diagnose möglich ist.",
+   "beispiel": "Ein Kind im Rollstuhl ist erst dann behindert, wenn das Schulgebäude keine Rampen hat und es am Raumwechsel gehindert wird.",
    "begriffe": [
     {
-     "begriff": "sonderpädagogischem Förderbedarf",
-     "einfach": "Ein staatlich anerkannter Bedarf an spezieller Unterstützung im schulischen Lernen."
+     "begriff": "Egalitäre Differenz",
+     "einfach": "Das pädagogische Prinzip, dass Gleichwertigkeit und Verschiedenheit von Menschen sich gegenseitig ergänzen."
+    },
+    {
+     "begriff": "Impairment",
+     "einfach": "Die körperliche, geistige oder psychische Schädigung von Strukturen oder Funktionen eines Menschen."
+    },
+    {
+     "begriff": "Activity",
+     "einfach": "Die Fähigkeit zur Ausführung einer Aufgabe oder Handlung durch ein Individuum."
+    },
+    {
+     "begriff": "Participation",
+     "einfach": "Das Einbezogensein einer Person in ein Lebensfeld oder das gesellschaftliche Leben."
+    },
+    {
+     "begriff": "bio-psycho-sozial",
+     "einfach": "Ein Modell, das Behinderung als Zusammenspiel aus biologischen, psychischen und sozialen Faktoren versteht."
     }
    ]
   },
   {
    "id": "u6",
+   "titel": "Effekte inklusiver Beschulung",
+   "kurz": "Wissenschaftliche Untersuchungen zeigen klare Vorteile inklusiver Beschulung auf. Kinder mit Förderbedarf erbringen an allgemeinen Schulen bessere Lernleistungen als an Förderschulen. Gleichzeitig lernen Kinder ohne Förderbedarf in inklusiven Klassen genauso gut oder sogar geringfügig besser.",
+   "beispiel": "Ein Kind mit Lernschwierigkeiten macht in einer Regelklasse schnellere Fortschritte beim Lesen als ein vergleichbares Kind an einer Förderschule.",
+   "begriffe": [
+    {
+     "begriff": "sonderpädagogischem Förderbedarf",
+     "einfach": "Der offizielle Anspruch eines Kindes auf sonderpädagogische Hilfe bei schweren Beeinträchtigungen des Lernens oder Entwickelns."
+    }
+   ]
+  },
+  {
+   "id": "u7",
    "titel": "Weitere Folieninhalte",
-   "kurz": "Schulen nutzen verschiedene Wege, um mit der Unterschiedlichkeit der Schulkinder umzugehen. Bei der äußeren Differenzierung werden Kinder in verschiedene Schulformen oder Klassen aufgeteilt, wie beim mehrgliedrigen Schulsystem. Die innere Differenzierung passt dagegen die Methoden und Aufgaben innerhalb derselben Klasse an die einzelnen Kinder an. Pädagogische Ansätze reichen dabei von ausgleichender Hilfe bis hin zu vollständiger Inklusion.",
-   "beispiel": "Bei der inneren Differenzierung bearbeitet die Klasse dasselbe Thema, aber ein Kind liest einen kürzeren Text mit Bildern und ein anderes Kind einen längeren Text.",
+   "kurz": "Der Unterricht kann auf verschiedene Arten an Heterogenität angepasst werden. Äußere Differenzierung teilt Gruppen auf, während innere Differenzierung innerhalb derselben Klasse stattfindet. Die Pädagogik nutzt dazu unterschiedliche Ansätze, um mit der Vielfalt umzugehen.",
+   "beispiel": "Die Lehrkraft bietet für die gleiche Aufgabe drei verschiedene Arbeitsblätter mit unterschiedlichen Schwierigkeitsgraden im selben Raum an.",
    "begriffe": [
     {
      "begriff": "Äußere Differenzierung",
-     "einfach": "Die Aufteilung von Schulkindern auf verschiedene Schulformen, Klassen oder Förderschulen."
+     "einfach": "Die Aufteilung von Schülerinnen und Schülern in verschiedene Klassen, Schulformen oder Leistungsgruppen."
     },
     {
      "begriff": "Innere Differenzierung",
-     "einfach": "Die Anpassung von Lernangeboten und Methoden innerhalb einer gemeinsamen Klasse."
+     "einfach": "Die individuelle Förderung und Anpassung von Lernangeboten innerhalb einer gemeinsamen Lerngruppe."
+    },
+    {
+     "begriff": "Ansätze nach Heinzel (2008)",
+     "einfach": "Die Unterscheidung pädagogischer Konzepte in ausgleichende, eingliedernde und vielfaltsorientierte Modelle."
     }
    ]
   }

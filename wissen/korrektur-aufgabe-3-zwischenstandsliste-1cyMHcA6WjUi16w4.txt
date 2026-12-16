@@ -1,6 +1,6 @@
-# Zwischenstandliste_Korrektur_Aufgabe 3.pdf
+# Korrektur Aufgabe 3 (Zwischenstandsliste).pdf
 Pfad: BW-A Sb1/Abgaben/Abgabe 3
-Id: 1swWMRaQOUjzX_74MS14r3XBWaJqEA1gW
+Id: 1cyMHcA6WjUi16w4i6BeWYwdPspISkFs9
 ## S1
 Matrikelnummer 1 2 3 4 5 Gesamt
 
@@ -70,7 +70,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9031757 ok ok ok 3
 
-9033511 ok ok nb 2
+9033511 ok ok ok 3
 
 9036301 ok ok ok 3
 
@@ -156,7 +156,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9042520 ok ok ok 3
 
-8981545 ok ok nb 2
+8981545 ok ok ok 3
 
 9046982 ok ok ok 3
 
@@ -252,7 +252,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8982159 ok ok ok 3
 
-9081992 ok ok nb 2
+9081992 ok ok ok 3
 
 8769969 ok ok 2
 
@@ -300,7 +300,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
  5
 ## S6
-9027561 ok nb ok 2
+9027561 ok ok ok 3
 
 9045042 ok ok ok 3
 
@@ -354,7 +354,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9044524 ok ok ok 3
 
-9048957 ok ok nb 2
+9048957 ok ok ok 3
 
 9050631 ok ok ok 3
 
@@ -390,7 +390,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9028328 ok ok ok 3
 
-9027743 ok ok nb 2
+9027743 ok ok ok 3
 
 9060829 ok ok ok 3
 
@@ -494,7 +494,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9047989 ok ok ok 3
 
-9026452 ok ok nb 2
+9026452 ok ok ok 3
 
 9042843 ok ok ok 3
 
@@ -550,7 +550,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 ## S10
 9039469 ok ok ok 3
 
-9030705 ok ok nb 2
+9030705 ok ok ok 3
 
 9037845 ok ok ok 3
 
@@ -716,7 +716,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9006498 nb 0
 
-9017360 nb ok nb 1
+9017360 nb ok ok 2
 
 9031463 ok ok ok 3
 
@@ -930,7 +930,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9032824 ok ok ok 3
 
-9031421 ok ok nb 2
+9031421 ok ok ok 3
 
 8831369 ok ok ok 3
 
@@ -1090,7 +1090,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8975269 ok ok ok 3
 
-9031137 ok ok nb 2
+9031137 ok ok ok 3
 
 9028344 ok ok ok 3
 
@@ -1196,7 +1196,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9061321 ok ok nb 2
 
-9060522 ok ok nb 2
+9060522 ok ok ok 3
 
 9026829 ok ok ok 3
 
@@ -1246,7 +1246,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9034183 ok ok ok 3
 
-8974808 ok ok nb 2
+8974808 ok ok ok 3
 
 9037915 ok ok ok 3
 
@@ -1350,7 +1350,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 8890779 ok ok ok 3
 
-8989851 ok ok nb 2
+8989851 ok ok ok 3
 
  22
 ## S23
@@ -1502,7 +1502,7 @@ Matrikelnummer 1 2 3 4 5 Gesamt
 
 9027363 ok ok ok 3
 
-903639 ok ok ok 3
+9036369 ok ok ok 3
 
 8537546 ok ok ok 3
 

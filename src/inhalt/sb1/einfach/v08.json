@@ -1,84 +1,100 @@
 {
- "quelle": "bbc0b8bafcf6e432",
+ "quelle": "a839ec49ea04f1ee",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-16",
  "modell": "gemini-3.6-flash",
  "zweit": "cloudflare/gpt-oss-120b",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Tiefenmerkmale des Unterrichts",
-   "kurz": "Unterricht lässt sich in äußere Merkmale und innere Lehr-Lernprozesse unterteilen. Die inneren Prozesse nennt man Tiefenmerkmale. Dazu gehören eine gute Unterrichtssteuerung, das Anregen zum Nachdenken und Hilfestellungen bei Problemen. Diese Eigenschaften sorgen dafür, dass Kinder effektiv und nachhaltig lernen.",
-   "beispiel": "Eine Lehrkraft sorgt für Ruhe im Raum und gibt den Kindern eine Aufgabe, bei der sie eigenständig einen Lösungsweg begründen müssen.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In diesem Abschnitt geht es darum, worauf du bei der Beurteilung von Unterricht achten musst. Es wird zwischen sichtbaren Formen und den eigentlichen Denkprozessen beim Lernen unterschieden. Das ist wichtig, um zu verstehen, wie Kinder im Unterricht wirklich erfolgreich lernen.",
+   "beispiel": "Eine Lehrkraft achtet darauf, ob die Kinder nur ruhig dasitzen oder ob sie inhaltlich intensiv über eine Matheaufgabe nachdenken.",
    "begriffe": [
     {
-     "begriff": "Oberflächenmerkmale",
-     "einfach": "Sichtbare äußere Formen des Unterrichts wie die Sitzordnung, die gewählten Methoden oder genutzte Medien."
-    },
-    {
-     "begriff": "Tiefenmerkmale",
-     "einfach": "Versteckte Qualitäten der eigentlichen Lehr-Lernprozesse, wie die gedankliche Einbindung der Kinder."
-    },
-    {
-     "begriff": "Klassenführung",
-     "einfach": "Die vorausschauende Unterrichtssteuerung der Lehrkraft zur Vermeidung von Störungen und effizienten Zeitnutzung."
+     "begriff": "Oberflächen- und Tiefenmerkmale",
+     "einfach": "Oberflächenmerkmale sind sichtbare Formen des Unterrichts wie Gruppenarbeit, während Tiefenmerkmale die eigentlichen Lehr-Lernprozesse beschreiben."
     },
     {
      "begriff": "Kognitive Aktivierung",
-     "einfach": "Das gezielte Anregen der Schülerinnen und Schüler zur tiefen gedanklichen Auseinandersetzung mit dem Lernstoff."
+     "einfach": "Das Anregen der Schülerinnen und Schüler zur aktiven, vertieften geistigen Auseinandersetzung mit dem Lernstoff."
     },
     {
-     "begriff": "Konstruktive Unterstützung",
-     "einfach": "Die didaktische und freundliche Hilfestellung der Lehrkraft, wenn bei Kindern Verständnisprobleme auftreten."
+     "begriff": "Scaffolding",
+     "einfach": "Eine gezielte Unterstützung für Lernende, die genau an ihren aktuellen Verstandnisstand angepasst ist."
+    },
+    {
+     "begriff": "Feedback",
+     "einfach": "Eine Rückmeldung an die Lernenden über ihren Leistungs- und Arbeitsstand."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "Kognitive Aktivierung",
-   "kurz": "Hier geht es um das tiefere Nachdenken der Kinder während des Lernens. Lehrkräfte wählen Aufgaben aus, die zum Verknüpfen von Wissen anregen und Vorwissen hinterfragen. Wichtig ist, dass bloßes Handeln nicht automatisch bedeutet, dass die Kinder auch gedanklich aktiv sind. Auch schwere Aufgaben führen nicht automatisch zu tiefem Nachdenken.",
-   "beispiel": "Die Schülerinnen und Schüler sollen erklären, warum sich der Flächeninhalt eines Kreises vervierfacht, wenn man den Radius verdoppelt.",
+   "titel": "Tiefenmerkmale des Unterrichts",
+   "kurz": "Unterricht hat äußere Formen und innere Lernprozesse. Die äußeren Formen wie Gruppen- oder Frontalunterricht nennt man Oberflächenmerkmale. Die inneren Prozesse wie Unterrichtssteuerung, Denkanregung und Hilfe bei Problemen nennt man Tiefenmerkmale.",
+   "beispiel": "Dass Schüler in Partnerarbeit zusammensitzen, ist ein Oberflächenmerkmal; ob sie dabei angeregt über das Thema nachdenken, gehört zu den Tiefenmerkmalen.",
    "begriffe": [
     {
-     "begriff": "Potenzial zur kognitiven Aktivierung",
-     "einfach": "Der gedankliche Anforderungsgehalt, den eine Aufgabenstellung den Lernenden bietet."
+     "begriff": "Oberflächenmerkmale",
+     "einfach": "Äußere Rahmenbedingungen und Methoden des Unterrichts wie Organisationsformen, Sozialformen oder eingesetzte Medien."
     },
     {
-     "begriff": "Aufgabenselektion",
-     "einfach": "Die gezielte Auswahl von komplexen Aufgaben, die zum Vernetzen und Nachdenken anregen."
+     "begriff": "Tiefenmerkmale",
+     "einfach": "Qualitätsmerkmale der eigentlichen Lehr-Lernprozesse, zu denen Klassenführung, kognitive Aktivierung und konstruktive Unterstützung gehören."
     },
     {
-     "begriff": "Aufgabenimplementation",
-     "einfach": "Die Begleitung der Aufgabenbearbeitung im Unterricht durch das Erklären und Vergleichen verschiedener Lösungswege."
+     "begriff": "Klassenführung",
+     "einfach": "Die Steuerung des Unterrichts durch die Lehrkraft zur Vermeidung von Störungen und zur effektiven Zeitnutzung."
+    },
+    {
+     "begriff": "Konstruktive Unterstützung",
+     "einfach": "Die fachliche und emotionale Hilfestellung der Lehrkraft bei Verständnisproblemen der Schülerinnen und Schüler."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Scaffolding und Feedback",
-   "kurz": "Lehrkräfte unterstützen Kinder Schritt für Schritt genau auf dem Niveau, das sie noch nicht alleine bewältigen können. Dazu beobachten sie den Lernstand und geben gezielte Hinweise oder Erklärungen. Rückmeldungen helfen vor allem dann, wenn sie den Lösungsweg erklären und nicht nur sagen, ob etwas richtig oder falsch war.",
-   "beispiel": "Ein Kind kommt bei einer Rechenaufgabe nicht weiter, und die Lehrkraft gibt einen kleinen Hinweis auf den nächsten Rechenschritt, anstatt das Ergebnis zu verraten.",
+   "titel": "Kognitive Aktivierung",
+   "kurz": "Kognitive Aktivierung bedeutet, dass Kinder zum tiefen Nachdenken gebracht werden. Wichtig ist dabei, dass reines Mitmachen oder Basteln noch kein Garant für echte Denkarbeit ist. Gute Aufgaben regen dazu an, eigenes Vorwissen zu nutzen und neue Lösungen zu begründen.",
+   "beispiel": "Statt nur Vorlagen auszuschneiden, erklären die Kinder der Klasse, warum bestimmtes Essen gesund ist und wie sie darauf gekommen sind.",
    "begriffe": [
     {
-     "begriff": "Scaffolding",
-     "einfach": "Eine gezielte, vorübergehende Baugerüst-Unterstützung für Lernende bei schwierigen Aufgaben."
+     "begriff": "Potenzial zur kognitiven Aktivierung",
+     "einfach": "Der Anforderungsgehalt von Aufgaben und Unterrichtsmaterialien, der mentales Nachdenken erfordert."
     },
     {
+     "begriff": "Aufgabenselektion",
+     "einfach": "Die Auswahl komplexer Aufgaben durch die Lehrkraft, die an das Vorwissen anknüpfen und Vernetzung fordern."
+    },
+    {
+     "begriff": "Aufgabenimplementation",
+     "einfach": "Die Begleitung der Aufgabenbearbeitung im Unterricht, etwa durch das Besprechen verschiedener Lösungswege."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Scaffolding und Feedback",
+   "kurz": "Hier geht es um die gezielte Hilfe beim Lernen und wie Rückmeldungen gegeben werden. Die Lehrkraft unterstützt das Kind genau auf der Entwicklungsstufe, auf der es Hilfe braucht. Zudem lernt das Kind mehr, wenn Rückmeldungen Erklärungen enthalten und nicht nur aus 'Richtig' oder 'Falsch' bestehen.",
+   "beispiel": "Einem Kind wird bei einem Rechtschreibfehler nicht nur gesagt, dass es falsch ist, sondern ein Hinweis zur richtigen Regel gegeben.",
+   "begriffe": [
+    {
      "begriff": "Zone der proximalen Entwicklung",
-     "einfach": "Der Bereich zwischen dem, was ein Kind alleine kann, und dem, was es mit Hilfe schafft."
+     "einfach": "Der Entwicklungsbereich, in dem ein Kind eine Aufgabe noch nicht alleine, aber mit passender Hilfe lösen kann."
     },
     {
      "begriff": "Diagnostische Strategien",
-     "einfach": "Methoden wie Nachfragen oder Durchsehen von Arbeitsblättern, um den Wissensstand der Kinder zu erkennen."
+     "einfach": "Methoden wie Nachfragen oder Durchsehen von Aufgaben, um den Lernstand des Kindes einzuschätzen."
     },
     {
      "begriff": "Instruktionale Strategien",
-     "einfach": "Konkrete Hilfestellungen wie Vormachen, Erklären oder Hinweise geben."
+     "einfach": "Direkte Hilfeleistungen wie Erklären, Vormachen oder Hinweise geben während des Lernens."
     },
     {
-     "begriff": "Elaborierte Rückmeldungen",
-     "einfach": "Ausführliches Feedback, das verständliche Erklärungen und Denkimpulse zur richtigen Lösung enthält."
+     "begriff": "elaborierte Rückmeldungen",
+     "einfach": "Ausführliches Feedback, das Lösungsansätze und Verständnisgrundlagen erklärt, anstatt nur Richtig oder Falsch zu melden."
     }
    ]
   }
