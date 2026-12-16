@@ -1,4 +1,448 @@
-{"sb1-v5-f07":["Die „Sprache der Schule“ mit Fachwortschatz, Komposita, komplexen Verben und spezifischen grammatikalischen Strukturen.","Die informelle Umgangssprache, welche Grundschulkinder im schulischen Alltag völlig frei untereinander sprechen.","Ein standardisiertes sprachliches Testverfahren zur genauen Messung individueller Intelligenzunterschiede.","Die ausschließliche Nutzung von verschiedenen Fremdsprachen im modernen multilingualen Fachunterricht.","Ein spezielles Förderprogramm zur konsequenten Unterdrückung von lokalen Dialekten an deutschen Grundschulen."],
-"sb1-v5-fz14":["Als Verhaltensbereitschaft, die Zielrichtung, Ausdauer und Intensität des Verhaltens beeinflusst","Als ein völlig angeborener und unveränderlicher Charakterzug des menschlichen Individuums","Als direkte und unvermeidbare psychologische Folge von schulischen Noten und Bewertungen","Als stabiler Intelligenzquotient, der das gesamte Lernverhalten langfristig bestimmt","Als reines und unbeeinflussbares Interesse an bestimmten schulischen Inhalten"],
-"sb1-v5-fz23":["Makro: Maßnahmen auf Klassenebene (Gruppierungen, Curriculum, Sozialformen). Mikro: laufende Anpassung in der Interaktion","Makro beschreibt die langfristige institutionelle Schulform, während Mikro die reine Klassenebene regelt","Makro umfasst ausschließlich die Einbindung der Eltern, während Mikro die Handlungen der Lehrkräfte meint","Makro bezieht sich nur auf die Organisation von Hausaufgaben, Mikro hingegen ausschließlich auf die Notenvergabe","Es gibt konzeptionell keinen nennenswerten Unterschied zwischen diesen beiden adaptiven Maßnahmen"],
-"sb1-v6-fz11":["Personelle, räumliche und sächliche Möglichkeiten der Schule werden bei inklusiver Beschulung berücksichtigt","Die sächlichen und personellen Möglichkeiten spielen bei der Zuweisung und Beschulung keine rechtliche Rolle","Sämtliche vorhandenen Förderschulen im gesamten Bundesland werden im Zuge dessen sofort vollständig geschlossen","Jeder einzelne Standort muss uneingeschränkt alle Kinder aufnehmen, unabhängig von den personellen Kapazitäten","Die erziehungsberechtigten Eltern entscheiden hierbei allein über die personelle und räumliche Ausstattung"]}
+{
+"sb1-v5-f07": [
+"Die „Sprache der Schule“ mit Fachwortschatz, Komposita, komplexen Verben und spezifischen grammatikalischen Strukturen.",
+"Die informelle Umgangssprache, welche Grundschulkinder im schulischen Alltag völlig frei untereinander sprechen.",
+"Ein standardisiertes sprachliches Testverfahren zur genauen Messung individueller Intelligenzunterschiede.",
+"Die ausschließliche Nutzung von verschiedenen Fremdsprachen im modernen multilingualen Fachunterricht.",
+"Ein spezielles Förderprogramm zur konsequenten Unterdrückung von lokalen Dialekten an deutschen Grundschulen."
+],
+"sb1-v5-fz14": [
+"Als Verhaltensbereitschaft, die Zielrichtung, Ausdauer und Intensität des Verhaltens beeinflusst",
+"Als ein völlig angeborener und unveränderlicher Charakterzug des menschlichen Individuums",
+"Als direkte und unvermeidbare psychologische Folge von schulischen Noten und Bewertungen",
+"Als stabiler Intelligenzquotient, der das gesamte Lernverhalten langfristig bestimmt",
+"Als reines und unbeeinflussbares Interesse an bestimmten schulischen Inhalten"
+],
+"sb1-v5-fz23": [
+"Makro: Maßnahmen auf Klassenebene (Gruppierungen, Curriculum, Sozialformen). Mikro: laufende Anpassung in der Interaktion",
+"Makro beschreibt die langfristige institutionelle Schulform, während Mikro die reine Klassenebene regelt",
+"Makro umfasst ausschließlich die Einbindung der Eltern, während Mikro die Handlungen der Lehrkräfte meint",
+"Makro bezieht sich nur auf die Organisation von Hausaufgaben, Mikro hingegen ausschließlich auf die Notenvergabe",
+"Es gibt konzeptionell keinen nennenswerten Unterschied zwischen diesen beiden adaptiven Maßnahmen"
+],
+"sb1-v6-fz11": [
+"Personelle, räumliche und sächliche Möglichkeiten der Schule werden bei inklusiver Beschulung berücksichtigt",
+"Die sächlichen und personellen Möglichkeiten spielen bei der Zuweisung und Beschulung keine rechtliche Rolle",
+"Sämtliche vorhandenen Förderschulen im gesamten Bundesland werden im Zuge dessen sofort vollständig geschlossen",
+"Jeder einzelne Standort muss uneingeschränkt alle Kinder aufnehmen, unabhängig von den personellen Kapazitäten",
+"Die erziehungsberechtigten Eltern entscheiden hierbei allein über die personelle und räumliche Ausstattung"
+],
+"sb1-v6-fz12": [
+"Gleichheit und Differenz bedingen sich wechselseitig; Gleichheit ohne Differenz wäre Gleichschaltung, Differenz ohne Gleichheit Hierarchie",
+"Die strikte Trennung von fachlicher Leistung und sozialer Herkunft zur Gewährleistung von Chancengleichheit bei allen schulischen Selektionsprozessen.",
+"Die Anerkennung individueller Lernvoraussetzungen bei gleichzeitiger Verpflichtung aller Schülerinnen und Schüler auf einen einheitlichen Bildungsstandard.",
+"Die Überwindung traditioneller Leistungshierarchien durch die vollständige Abschaffung jeglicher Ziffernnoten und kompetenzorientierter Rückmeldungen.",
+"Die systematische Angleichung der Lernmethoden an den individuellen Entwicklungsstand zur Vermeidung jeglicher leistungsmotivationaler Diskrepanzen."
+],
+"sb1-v6-fz17": [
+"Ressourcen gibt es nur bei Klassifikation, was Druck auf Schulen erhöht, Kinder zu klassifizieren, im Widerspruch zur egalitären Differenz",
+"Die Herausforderung, dass individuelle Fördermaßnahmen trotz ausreichender finanzieller Ausstattung aufgrund fehlender personeller Kapazitäten scheitern.",
+"Die Schwierigkeit, dass die Zuweisung zusätzlicher Sachmittel häufig an bürokratischen Hürden scheitert und somit die Unterrichtsentwicklung blockiert.",
+"Das Problem, dass offene Unterrichtsformen zwar mehr Partizipation ermöglichen, aber gleichzeitig den Verwaltungsaufwand für die Lehrkräfte massiv erhöhen.",
+"Die Erkenntnis, dass Lehrkräfte Schülerinnen und Schüler nach Leistung etikettieren und Ressourcen deshalb stets gleichmäßig auf alle Kinder verteilt werden."
+],
+"sb1-v6-fz25": [
+"Die Tiefenstrukturen des Regelunterrichts gelten weiter; Methodenvielfalt; Einstellung und Selbstwirksamkeit der Lehrkräfte sind bedeutsam",
+"Die vollständige Auflösung traditioneller Fächerstrukturen zugunsten eines projektorientierten und phänomenologischen Epochenunterrichts im Klassenverband.",
+"Die konsequente Ausrichtung des Lernprozesses an den individuellen Interessen der Lernenden durch die dauerhafte Arbeit an frei wählbaren Wochenplänen.",
+"Die systematische Vermeidung leistungsorientierter Vergleiche durch die Implementierung eines rein kooperativen und jahrgangsübergreifenden Lernsettings.",
+"Die ausschließliche Fokussierung auf digitale Lernumgebungen zur Gewährleistung eines maximal individualisierten und selbstgesteuerten Kompetenzerwerbs."
+],
+"sb1-v7-f01": [
+"Alle Handlungen und Strategien, die Ordnungsstrukturen im Klassenzimmer herstellen und erhalten, um Lernzeit zu maximieren.",
+"Die systematische Evaluation des Lernfortschritts durch formative Diagnoseinstrumente zur passgenauen Weiterentwicklung der unterrichtlichen Sequenzen.",
+"Die zielgerichtete Moderation von gruppenbasierten Arbeitsprozessen zur Förderung der kooperativen Problemlösungskompetenz bei den Lernenden.",
+"Die kontinuierliche Reflexion des eigenen erzieherischen Handelns zur Etablierung einer wertschätzenden und fehlerakzeptierenden Kommunikationskultur.",
+"Die methodisch-didaktische Aufbereitung komplexer Fachinhalte zur Reduktion kognitiver Überlastungen während der Aneignungsphase im Plenum."
+],
+"sb1-v7-fz22": [
+"Es treffen unterschiedliche Werte und Interessen aufeinander; man tritt aus dem Interaktionsfluss heraus und löst sie außerhalb des Unterrichts",
+"Sie resultieren stets aus organisatorischen Mängeln der Lehrkraft bei der Vorbereitung und müssen durch sofortige disziplinarische Maßregeln sanktioniert werden.",
+"Sie stellen einen gravierenden Verstoß gegen die schulischen Verhaltensnormen dar und erfordern zwingend die Einbeziehung der schulischen Leitungsebene.",
+"Sie sind ein untrügliches Indiz für eine mangelhafte Beziehungsgestaltung zwischen der Lehrperson und der jeweiligen Lerngruppe im Unterrichtsverlauf.",
+"Sie beeinträchtigen den Lernprozess so nachhaltig, dass sie durch präventive Strukturierung der Lernumgebung unter allen Umständen ausgeschlossen werden müssen."
+],
+"sb1-v6-f02": [
+"Unterteilung in eine obligatorische Säule für Kerncurricula und eine fakultative Säule zur Interessensbildung.",
+"Fokus auf die äußere Differenzierung von Schülern in homogenen Leistungsgruppen nach Bedarf.",
+"Gleichsetzung von Inklusion mit der Schaffung separater Förderschulen für bestimmte Lerngruppen.",
+"Ausschließlich finanzielle Unterstützung von Schulen durch den Bund ohne curriculare Vorgaben.",
+"Verzicht auf jegliche Leistungsbewertungen zugunsten reiner sozialer Kompetenzentwicklungen."
+],
+"sb1-v6-fz10": [
+"Salamanca-Erklärung (1994), UN-Behindertenrechtskonvention (2006), Ratifizierung durch den Bundestag (2009)",
+"PISA-Studie (2000), Einführung des G8-Abiturs (2001), Bologna-Prozess im Schulsystem (2003)",
+"Kultusministerkonferenz (1999), Einführung von Lernstandserhebungen (2004), PISA-E (2005)",
+"Deutscher Bildungsbericht (2002), Schulgesetzänderung in Hessen (2005), KMK-Beschluss (2008)",
+"Einführung der Ganztagsschulen (2003), Zentralabitur (2006), Inklusionsgesetz (2010)"
+],
+"sb1-v7-f04": [
+"Regeln sind konkrete Verhaltensanforderungen, Routinen wiederkehrende Verhaltensmuster.",
+"Regeln sind freiwillige Vereinbarungen, Routinen sind gesetzlich vorgeschriebene Normen.",
+"Regeln gelten nur für Lehrkräfte, Routinen werden ausschließlich von Schülern ausgeführt.",
+"Regeln beschreiben abstrakte Werte, Routinen sind einmalige Aktionen im Unterricht.",
+"Regeln sind zeitlich befristet, Routinen dauern ein ganzes Schuljahr lang an."
+],
+"sb1-v7-f12": [
+"Classroom Organization Management Program (COMP)",
+"Teacher Effectiveness and Method Training",
+"Classroom Management and Guidance System",
+"Effective Teaching and Learning Program",
+"Teacher Organization and Control Model"
+],
+"sb1-v7-fz15": [
+"Prävention und proaktive Steuerung sind wichtiger als die Reaktion auf Störungen",
+"Konsequentes Bestrafen von Fehlverhalten ist der Schlüssel zu einem ruhigen Klassenzimmer",
+"Ignorieren von Unterrichtsstörungen verhindert die Eskalation zwischen Lehrkraft und Schüler",
+"Sanktionen müssen sofort und ohne Vorwarnung für die gesamte Lerngruppe ausgesprochen werden",
+"Klare Regeln und harte Strafen sind effektiver als eine gute Vorbereitung des Unterrichts"
+],
+"sb1-v7-fz24": [
+"Ihre Bedeutung für den Lernerfolg ist in Metaanalysen eindeutig bestätigt",
+"Sie zeigt keinen nennenswerten Einfluss auf den langfristigen Lernerfolg von Schülern",
+"Der Zusammenhang mit dem Lernerfolg ist wissenschaftlich bisher kaum untersucht worden",
+"Metaanalysen belegen einen negativen Effekt von Strukturierung auf die Lernleistung",
+"Gute Klassenführung wirkt sich ausschließlich auf das Sozialverhalten, nicht auf Noten aus"
+],
+"sb1-v8-f06": [
+"Weil kognitive Aktivierung von den individuellen Voraussetzungen der Lernenden wie Vorwissen abhängt.",
+"Weil die Aufgaben meistens zu leicht sind, um überhaupt eine kognitive Anstrengung zu erfordern.",
+"Weil Schüler grundsätzlich keine Lust auf komplexe Aufgabenstellungen im Fachunterricht haben.",
+"Weil der Lehrer während der Bearbeitungsphase immer sofort die vollständige Lösung verrät.",
+"Weil eine hohe Lärmbelastung im Klassenraum die Konzentration der Schüler stark beeinträchtigt."
+],
+"sb1-v8-f07": [
+"Nach einer falschen Schülerantwort übergeht die Lehrkraft das Kind und ruft sofort ein anderes auf.",
+"Die Lehrkraft erklärt den Lösungsweg an der Tafel noch einmal ausführlich für alle Kinder.",
+"Ein Schüler bekommt so lange Zusatzaufgaben, bis die richtige Antwort fehlerfrei gelingt.",
+"Die Lehrkraft lobt die falsche Antwort versehentlich, wodurch Verwirrung im Plenum entsteht.",
+"Der fehlerhafte Beitrag wird ignoriert und die Klasse arbeitet still im Lehrbuch weiter."
+],
+"sb1-v8-f09": [
+"Gut abrufbares Vorwissen entlastet das Arbeitsgedächtnis und macht Kapazität für andere Prozesse frei.",
+"Ein großes Vorwissen blockiert das Arbeitsgedächtnis und verhindert logisches Neulernen völlig.",
+"Arbeitsgedächtnis und Vorwissen arbeiten unabhängig voneinander und beeinflussen sich nie.",
+"Geringes Vorwissen vergrößert die Kapazität des Arbeitsgedächtnisses für komplexe Aufgaben.",
+"Das Arbeitsgedächtnis speichert dauerhaft alle Fakten, sodass Vorwissen irrelevant wird."
+],
+"sb1-v8-f12": [
+"Oberflächenmerkmale sind äußere Formen (Sichtebene), Tiefenmerkmale betreffen die Lehr-Lernprozesse.",
+"Oberflächenmerkmale sind unsichtbare Denkprozesse, Tiefenmerkmale beschreiben die Sitzordnung.",
+"Oberflächenmerkmale betreffen die innere Motivation, Tiefenmerkmale die äußere Schulraumgestaltung.",
+"Oberflächenmerkmale sind irrelevant für den Unterricht, Tiefenmerkmale erfassen nur die Noten.",
+"Oberflächenmerkmale zeigen die Unterrichtsqualität, Tiefenmerkmale sind rein äußerlicher Natur."
+],
+"sb1-v8-fz14": [
+"Kognitive Aktivierung ist auf jedem Fähigkeitsniveau möglich und hängt vom Vorwissen der Lernenden ab",
+"Kognitive Aktivierung gelingt nur bei extrem schwierigen Aufgaben für hochbegabte Schülerinnen",
+"Ein einfacher Schwierigkeitsgrad garantiert automatisch eine hohe kognitive Aktivierung im Kurs",
+"Stoffschwierigkeit und kognitive Aktivierung beschreiben exakt denselben didaktischen Sachverhalt",
+"Nur in der Sekundarstufe II ist kognitive Aktivierung durch entsprechende Stoffauswahl möglich"
+],
+"sb1-v8-fz18": [
+"Tipps und Anregungen geben, die bei der Lösung helfen, ohne die komplette Lösung vorzugeben",
+"Eine Methode zur schnellen Leistungsmessung am Ende einer Unterrichtsstunde ohne Feedback",
+"Das vollständige Übernehmen der Bearbeitung durch die Lehrkraft bei auftretenden Problemen",
+"Ein striktes Regelwerk zur Aufrechterhaltung der Disziplin während Gruppenarbeitsphasen",
+"Das Ignorieren von Fehlern, um die Motivation der Lernenden nicht negativ zu beeinträchtigen"
+],
+"sb1-v8-fz24": [
+"Hohe Verhaltensaktivität kann zu mentaler Überforderung des Arbeitsgedächtnisses führen und garantiert kein Lernen",
+"Mentale Aktivität entsteht automatisch immer dann, wenn Schülerinnen und Schüler sich viel bewegen",
+"Verhaltenstätigkeit ist ein verlässlicher Indikator für tiefe kognitive Verarbeitungsprozesse",
+"Kognitive Aktivierung erfordert zwingend eine laute und aktive Beteiligung aller Lernenden",
+"Wer im Unterricht ruhig sitzt und zuhört, zeigt niemals kognitive Aktivität beim Lernen"
+],
+"sb1-v8-f10": [
+"Sensitivität/Responsivität bezüglich Lernprozessen und Beziehungsqualität",
+"Disziplinierung und strikte Einhaltung der Regeln",
+"Medieneinsatz und visuelle Veranschaulichung",
+"Leistungskontrolle und Benotungstransparenz",
+"Hausaufgabenbetreuung und Fehleranalyse"
+],
+"sb1-v9-f05": [
+"IRE-Schema (Initiation-Response-Evaluation)",
+"Kohärenz-Modell (Zusammenhang-Analyse-Reflexion)",
+"Feedback-Schleife (Eingabe-Ausgabe-Kontrolle)",
+"Lernspirale (Erkundung-Vertiefung-Integration)",
+"Kommunikationszyklus (Signal-Antwort-Interpretation)"
+],
+"sb1-v9-f07": [
+"Er sollte aus der rein bewertenden Funktion zurücktreten und Verantwortlichkeit teilen.",
+"Er muss die Lernziele streng kontrollieren und die Antworten bewerten.",
+"Er sollte das Gespräch dominieren und die Schüler*innen führen.",
+"Er muss die Diskussion auf reine Fakten beschränken und keine Meinungen zulassen.",
+"Er sollte nur geschlossene Fragen stellen, um klare Ergebnisse zu erhalten."
+],
+"sb1-v9-f08": [
+"Einführung (Zusammenfassung und Wiederholung bereits gelernter Inhalte)",
+"Planung (Auswahl von Materialien und Zeitrahmen)",
+"Präsentation (Vorstellung neuer Konzepte vor der Klasse)",
+"Übung (Anwendung des Gelernten in Einzelaufgaben)",
+"Kontrolle (Überprüfung des Lernfortschritts durch Tests)"
+],
+"sb1-v9-fz10": [
+"Übergeordnete Muster zur Planung und Umsetzung längerer, in sich geschlossener Unterrichtssequenzen",
+"Einzelne Aktivitäten, die spontan im Unterricht eingesetzt werden, ohne langfristige Struktur.",
+"Kurzfristige Tricks, die nur für einzelne Stunden genutzt werden, um Aufmerksamkeit zu gewinnen.",
+"Ad-hoc-Ideen, die nicht geplant sind und zufällig im Unterricht auftauchen."
+],
+"sb1-v9-fz11": [
+"Nein; jede Methode hat Vor- und Nachteile, mit verschiedenen Methoden lassen sich verschiedene Ziele erreichen, Methodenvielfalt ist das Zauberwort",
+"Ja, es gibt eine universell beste Methode, die in jedem Kontext optimal funktioniert.",
+"Eine einzige Methode ist immer die effektivste, wenn sie konsequent angewendet wird.",
+"Die richtige Methode ist festgelegt und sollte nicht variiert werden, um Konsistenz zu gewährleisten."
+],
+"sb1-v9-fz12": [
+"Vortrag, fragend-entwickelndes Gespräch, dialogische Gesprächsführung, direkte Instruktion",
+"Gruppenarbeit, Projektbasiertes Lernen, Flipped Classroom, Lernstationen",
+"Selbststudium, Lernsoftware, Peer-Teaching, Lernspiele",
+"Fallstudien, Exkursionen, Rollenspiele, Lernjournale"
+],
+"sb1-v9-fz22": [
+"Für Lernende mit geringen Vorkenntnissen oder Lernschwierigkeiten und für hoch strukturierte, in Teilbereiche gliederbare Inhalte",
+"Für hochbegabte Lernende, die komplexe, offene Fragestellungen bevorzugen, und für fächerübergreifende Projekte.",
+"Für Lernende, die bereits Expertenwissen besitzen und nur vertiefende Diskussionen benötigen.",
+"Für sehr motivierte Schüler*innen, die eigenständig ohne Struktur lernen können."
+],
+"sb2-v2-z10": [
+"Enrollment (Bildungsexpansion), Bildungsausgaben, Bildungsorganisation (Governance)",
+"Lehrpläne, Prüfungsformate, Schulgröße",
+"Schülerzahlen, Lehrerqualifikation, Klassengröße",
+"Unterrichtszeit, Lernmaterialien, Schulfinanzierung"
+],
+"sb2-v2-z11": [
+"Primarschulen expandierten vor allem im 19. Jh., Sekundarschulen im 20. Jh., Hochschulen in der 2. Hälfte des 20. Jh.",
+"Alle Bildungsebenen wuchsen gleichzeitig im 18. Jahrhundert, ohne Unterschiede nach Schulart.",
+"Die Hochschulen expandierten zuerst, gefolgt von den Primar- und Sekundarschulen im 19. Jahrhundert.",
+"Die Sekundarschulen waren die ersten, die im 17. Jahrhundert stark zunahmen, bevor Grundschulen entstanden."
+],
+"sb2-v2-z12": [
+"Die USA (G.I. Bill) und ähnlich Nordeuropa; Kontinentaleuropa wie Deutschland expandierte relativ spät",
+"Japan und Südkorea, weil sie früh massive staatliche Investitionen tätigten, während Europa zurückblieb.",
+"Brasilien und Indien, die bereits im 19. Jahrhundert die meisten Hochschulplätze schufen.",
+"Australien und Neuseeland, die die frühesten Universitäten Europas übertrafen."
+],
+"sb2-v2-z13": [
+"Ausgaben allein sagen wenig aus; höhere Ausgaben bedeuten nicht automatisch bessere Bildung",
+"Hohe Ausgaben garantieren automatisch bessere Noten und höhere Abschlussquoten.",
+"Wenn ein Land wenig ausgibt, bedeutet das immer, dass das Bildungssystem ineffizient ist.",
+"Niedrige Ausgaben führen zwangsläufig zu schlechterer Lehrqualität und weniger Lernfortschritt."
+],
+"sb2-v2-z14": [
+"Liberale Wohlfahrtsstaaten: Bildung > Sozialpolitik; konservative: Bildung < Sozialpolitik; sozialdemokratische: beides hoch",
+"Liberale Staaten investieren weniger in Bildung als in Sozialpolitik, während konservative mehr in Bildung stecken.",
+"Sozialdemokratische Länder setzen Bildung und Sozialpolitik gleichwertig, aber mit geringem Budget.",
+"Konservative Wohlfahrtsstaaten priorisieren Bildung über Sozialpolitik, während liberale das Gegenteil tun."
+],
+"sb2-v2-z15": [
+"Die Zuordnung von Schüler:innen zu unterschiedlichen Bildungsgängen (nach Leistung o. a.), mit unterschiedlichen Schulen und Curricula",
+"Ein einheitliches Schulsystem, in dem alle Schüler*innen denselben Lehrplan ohne Differenzierung erhalten.",
+"Ein Modell, bei dem Schüler*innen nach ihrem Alter in gleiche Klassen eingeteilt werden, unabhängig von Leistungen.",
+"Ein Ansatz, bei dem alle Lernenden dieselben Prüfungen schreiben, ohne unterschiedliche Lernwege."
+],
+"sb2-v2-z16": [
+"Je früher getrackt wird, desto größer ist der Einfluss des Elternhauses und desto beständiger die Bildungsungleichheit",
+"Früheres Tracking verbessert die Chancengleichheit, da Leistungsunterschiede früh berücksichtigt werden.",
+"Frühes Tracking hat keinen Einfluss auf Bildungsungleichheit, weil es nur administrative Zwecke erfüllt.",
+"Der Zeitpunkt des Trackings ist irrelevant, da alle Schüler*innen am Ende denselben Bildungsweg gehen."
+],
+"sb2-v2-z17": [
+"Die Bereitstellung von Bildung durch den privaten statt den öffentlichen Sektor (z. B. Studiengebühren, private Schulen und Hochschulen)",
+"Privatisierung bedeutet, dass der Staat alle Bildungsangebote kostenlos anbietet und keine privaten Anbieter zulässt.",
+"Privatisierung ist die Abschaffung aller Studiengebühren und die vollständige Finanzierung durch Steuern.",
+"Privatisierung bezeichnet die vollständige Öffnung des Bildungsmarktes für internationale Unternehmen ohne staatliche Aufsicht."
+],
+"sb2-v2-z19": [
+"Dezentralisierung: Macht geht auf untere Ebenen; Föderalismus: verfassungsrechtlich verankerte Dezentralisierung zu Regionen; Schulautonomie: Selbststeuerung der Schulen",
+"Dezentralisierung: Zentralgewalt stärken; Föderalismus: strikter Einheitsstaat ohne Regionen; Schulautonomie: vollständige Fremdsteuerung der Schulen",
+"Dezentralisierung: Macht bleibt zentral; Föderalismus: zentralistischer Staatsaufbau; Schulautonomie: staatliche Lehrplanvorgabe für alle Fächer",
+"Dezentralisierung: Aufgabenverlagerung nach oben; Föderalismus: rein administrative Gliederung; Schulautonomie: finanzielle Abhängigkeit der Schule"
+],
+"sb2-v2-z20": [
+"Steuerung und Regelung (von frz. gouverner, lat. gubernare); in Abgrenzung oder Ergänzung zum Regieren",
+"Hierarchische Durchsetzung und Kontrolle (von lat. imperare); in strikter Opposition zum parlamentarischen Regierungssystem",
+"Ausschließliche Gesetzgebung und Exekutivgewalt; losgelöst von jeglichen institutionellen Verflechtungen",
+"Bürokratische Verwaltung und Aktenführung; ausschließlich im historischen Kontext des Absolutismus verortet"
+],
+"sb2-v2-z21": [
+"Quasi-universell für Primar- und Sekundarschulen (Schulpflicht); tertiär traditionell berufliche Bildung, Verschiebung zur Akademisierung, international im Mittelfeld",
+"Streng freiwillig für alle Bildungsstufen; tertiär ausschließlich akademisch geprägt ohne Praxiselemente, international absolute Spitze",
+"Selektiv für Primar- und Sekundarschulen ohne Pflicht; tertiär rein duale Ausbildung ohne Hochschulen, international ganz am Ende",
+"Ausschließlich privatfinanziert im Elementarbereich; tertiär stark schrumpfend zugunsten des Arbeitsmarktes, international unplatziert"
+],
+"sb2-v3-z10": [
+"Sozio-ökonomische Faktoren, politische Akteure und Institutionen",
+"Kulturelle Werte, private Haushalte und internationale Medien",
+"Demografische Muster, lokale Vereine und religiöse Verbände",
+"Geografische Lagen, industrielle Märkte und private Stiftungen"
+],
+"sb2-v3-z11": [
+"Über die Anzahl der Schüler:innen (demand) und der Erwerbstätigen (supply)",
+"Über das verfügbare Budget (revenue) und die politische Stabilität (control)",
+"Über die regionale Verteilung (space) und den technologischen Standard (tools)",
+"Über die institutionelle Dichte (firm) und die globale Vernetzung (trade)"
+],
+"sb2-v3-z12": [
+"Wirtschaftlicher Wohlstand erhöht die Regierungskapazität (Steuern) und damit die Bildungsausgaben",
+"Demografisches Wachstum senkt den Bedarf an staatlicher Infrastruktur und verringert automatisch die Bildungsausgaben",
+"Technologischer Fortschritt beschleunigt die Digitalisierung und ersetzt traditionelle Investitionen im Schulwesen",
+"Globaler Handel verringert die staatlichen Steuereinnahmen und limitiert dadurch jegliche öffentliche Bildungsinvestition"
+],
+"sb2-v3-z13": [
+"Beide: Wachstum ermöglicht Bildung, und Bildung fördert Wachstum (Mincer: Bildung → Einkommen; Barro: mehr Bildung → mehr Wachstum)",
+"Keines von beiden: Wirtschaftswachstum und Bildung verlaufen völlig unabhängig voneinander ohne jegliche Korrelation",
+"Nur Wachstum: Wirtschaftswachstum bedingt Bildung, aber Bildung hat keinerlei messbaren Rückkopplungseffekt",
+"Nur Bildung: Bildung erzeugt zwar Einkommen, wird jedoch selbst niemals durch wirtschaftlichen Wohlstand beeinflusst"
+],
+"sb2-v3-z14": [
+"Effizienz: Mobilere Firmen führen zu Steuerwettbewerb, Staaten senken Ausgaben. Kompensation: Unsicherheit führt zu Nachfrage nach Ausgleich, Staaten erhöhen Ausgaben",
+"Effizienz: Globalisierung stoppt Steuerwettbewerb, Staaten erhöhen Ausgaben. Kompensation: Wohlstand führt zu Sparzwängen",
+"Effizienz: Feste Märkte verhindern Kapitalflucht, Staaten stagnieren. Kompensation: Sicherheit senkt den Bedarf an Ausgleich",
+"Effizienz: Höhere Steuern durch mobile Firmen, Staaten expandieren. Kompensation: Risiko führt zu Kürzungen im Sozialstaat"
+],
+"sb2-v3-z16": [
+"Frauen profitieren als Lernende (heute oft Umkehrung der früheren Ungleichheit) und als Mütter (Nachfrage nach frühkindlicher Bildung)",
+"Männer dominieren als Lernende in allen Fächern und als Väter bei der Nachfrage nach schulischer Bildung",
+"Frauen stagnieren als Lernende im MINT-Bereich und haben keinerlei Einfluss auf die frühkindliche Nachfrage",
+"Eltern steuern die Bildungskarrieren primär über das Einkommen der Väter und die traditionelle Rollenverteilung"
+],
+"sb2-v3-z17": [
+"Parteien haben unterschiedliche Ideologien und Wählerschaften und machen deshalb unterschiedliche (Bildungs-)Politik",
+"Wirtschaftliche Interessenverbände bestimmen unabhängig von Wahlen die langfristigen Leitlinien der Bildungspolitik",
+"Bürokratische Verwaltungen agieren völlig losgelöst von parlamentarischen Mehrheiten und Parteiprogrammen",
+"Demografische Mehrheiten erzwingen konsensuale Reformen jenseits politischer Richtungsentscheidungen"
+],
+"sb2-v3-z18": [
+"Höhere Ausgaben für frühkindliche Bildung, späteres Tracking und mehr Gesamtschulen, mehr finanzielle Unterstützung und geringere Studiengebühren",
+"Geringere Ausgaben für den Elementarbereich, früheres Tracking und mehr Eliteschulen, weniger Stipendien",
+"Privatisierung der frühkindlichen Bildung, Ausbau von Gymnasien und Selektion, steigende Studiengebühren",
+"Gleichbleibende Budgets für Schulen, selektives Schulsystem ohne Gesamtschulen und hohe private Zuzahlungen"
+],
+"sb2-v3-z19": [
+"Weil Regierung, Gewerkschaften und Arbeitgeber kooperieren: Arbeitgeber verpflichten sich zur Ausbildung, Gewerkschaften verzichten auf hohe Lohnforderungen, der Staat reguliert und standardisiert",
+"Weil dort ausschließlich marktwirtschaftliche Mechanismen ohne staatliche Eingriffe oder kollektive Absprachen gelten",
+"Weil multinationale Konzerne die alleinige Kontrolle über die berufliche Qualifikation und Zertifizierung ausüben",
+"Weil der zentralistische Einheitsstaat alle Bildungswege direkt vorgibt und Verbände keinerlei Mitsitz haben"
+],
+"sb2-v3-z20": [
+"Soft Power durch Benchmarking und Best Practice, etwa über Bildungsberichte und PISA; oft mit Fokus auf ökonomischen Nutzen (Humankapital)",
+"Harte Gesetze durch supranationale Verordnungen und direkte Finanzhilfen; mit Fokus auf nationale Souveränität",
+"Rechtliche Sanktionen bei Nichterfüllung globaler Lehrpläne; primär ausgerichtet auf ideologische Gleichmachung",
+"Finanzielle Unterstützung für Krisenstaaten ohne Bedingungen; ausschließlich fokussiert auf kulturelle Identität"
+],
+"sb2-v3-z21": [
+"Bestehende Institutionen begrenzen den Handlungsspielraum; eingeschlagene Pfade sind schwer zu wechseln (positive Feedback-Effekte)",
+"Neue Reformen setzen sich sofort und ohne Widerstände durch; historische Strukturen spielen keine Rolle mehr",
+"Politische Akteure wechseln institutionelle Rahmenbedingungen flexibel je nach aktueller Kassenlage",
+"Wandel erfolgt stets sprunghaft und revolutionär, da alte Pfade keinerlei bindende Wirkung entfalten"
+],
+"sb2-v3-z22": [
+"Im Mittelalter Hauptanbieter von Bildung (Dom- und Klosterschulen); Protestanten hatten Interesse an Expansion (Bibelstudium); im 19. Jh. wollte der Staat mehr Einfluss",
+"In der Antike Hauptträger der Volksschulen; Monarchen stoppten jegliche Expansion; im 20. Jh. privates Monopol",
+"Im Mittelalter fernab jeglicher Bildungsinstitutionen; Aufklärung schuf Klosterschulen; Staat zog sich völlig zurück",
+"Ausschließlich weltliche Ausrichtung im Mittelalter; Reformatoren lehnten Bibelstudium ab; Kirchen verloren Einfluss"
+],
+"sb2-v4-z10": [
+"Höhere Löhne, geringere Arbeitslosigkeit, mehr politische Partizipation, sozialer Aufstieg, höhere Lebenserwartung",
+"Geringeres Einkommen, höhere Kriminalitätsraten, sinkende politische Teilhabe, sozialer Abstieg, früheres Versterben",
+"Stagnierende Löhne, vermehrte Langzeitarbeitslosigkeit, mangelnde Urteilskraft, starre Klassenstrukturen, kürzere Lebenszeit",
+"Geringere Aufstiegschancen, verminderte Steuerkraft, totale Politikverdrosserei, fehlende Mobilität, schlechte Gesundheit"
+],
+"sb2-v4-z11": [
+"Niedrige Jugendarbeitslosigkeit und Lohnungleichheit, aber höhere Bildungs- und Geschlechterungleichheit und Anfälligkeit für Deindustrialisierung",
+"Hohe Jugendarbeitslosigkeit und große Lohnungleichheit, aber niedrigere Bildungsungleichheit und Stabilität",
+"Geringe Bildungsungleichheit und absolute Geschlechtergerechtigkeit, dafür massive Jugendarbeitslosigkeit",
+"Keinerlei Zielkonflikte erkennbar: perfekte Verteilungsgerechtigkeit bei minimalen ökonomischen Risiken"
+],
+"sb2-v4-z12": [
+"Es gibt keins; Bildung hat viele positive Effekte, aber immer Zielkonflikte",
+"Es existiert stets; Bildung garantiert immer Wohlstand ohne echte Konflikte.",
+"Das optimale Modell existiert; Bildung erzeugt nur ökonomischen Nutzen.",
+"Es gibt ein klares Ziel; Bildung löst alle gesellschaftlichen Probleme."
+],
+"sb2-v4-z14": [
+"Sie zielen darauf, menschliche Fähigkeiten zu schaffen, zu erhalten und zu mobilisieren; Bildungspolitik ist ein Kernbestandteil des modernen Wohlfahrtsstaats",
+"Sie konzentrieren sich rein auf monetäre Transfers und steuern den Konsum.",
+"Sie blockieren die Entfaltung des Marktes und senken staatliche Einnahmen.",
+"Sie privatisieren das gesamte Schulsystem und privatisieren alle Risiken."
+],
+"sb2-v4-z15": [
+"Sozialdemokratisch (Skandinavien), liberal (angelsächsische Länder), konservativ (Kontinentaleuropa)",
+"Zentralistisch (Osteuropa), freier Markt (Asien), korporatistisch (Südeuropa)",
+"Sozialistisch (Osteuropa), marktorientiert (Amerika), statisch (Afrika)",
+"Diktatorisch (Südeuropa), kapitalistisch (Asien), egalitär (Skandinavien)"
+],
+"sb2-v4-z16": [
+"Wie leicht Individuen einen sozial akzeptierten Lebensstandard unabhängig vom Markt erreichen können",
+"Wie stark Unternehmen von staatlichen Subventionen und Steuern abhängen",
+"Wie schnell Bürger eine Arbeitsstelle im globalen Wettbewerb finden",
+"Wie hoch die privaten Ersparnisse für den Fall der Arbeitslosigkeit sind"
+],
+"sb2-v4-z17": [
+"Es gibt koordinierte (z. B. Deutschland) und liberale (z. B. USA) Marktwirtschaften; keine ist grundsätzlich besser",
+"Es gibt nur liberale Systeme; koordinierte Modelle gelten als veraltet",
+"Alle Marktwirtschaften streben nach derselben institutionellen Struktur",
+"Liberale Ökonomien sind grundsätzlich effizienter als koordinierte"
+],
+"sb2-v4-z19": [
+"Starke Gewerkschaften und Arbeitgeberverbände, Lohnverhandlung oberhalb der Unternehmensebene, Mitbestimmung, Kündigungsschutz",
+"Schwache Gewerkschaften, individuelle Verträge und absolute Arbeitgebermacht",
+"Dezentrale Verträge, fehlender Kündigungsschutz und flexible Löhne",
+"Staatliche Lohnfestsetzung, keinerlei Mitbestimmung und freies Unternehmertum"
+],
+"sb2-v4-z21": [
+"Hohe soziale Sicherung (Dekommodifizierung) macht spezifische Investitionen weniger riskant; niedrige Sicherung setzt Anreize für generelle Skills",
+"Geringe Steuern zwingen Individuen dazu, sofort in spezifische Skills zu gehen",
+"Hohe Flexibilität auf dem Arbeitsmarkt belohnt den Erwerb von Spezialwissen",
+"Vollständige Marktfreiheit motiviert Bürger zu langfristigen Investitionen"
+],
+"sb2-v4-z22": [
+"Das Funktionieren einer Institution beeinflusst das Funktionieren der anderen; Institutionen verstärken sich gegenseitig",
+"Einzelne Institutionen arbeiten völlig unabhängig und ohne jeglichen Bezug",
+"Staatliche Gesetze ersetzen gänzlich die Notwendigkeit von Märkten",
+"Kulturelle Normen schwächen die ökonomische Effizienz von Betrieben"
+],
+"sb2-v5-f01": [
+"Veränderung des Selbst‑ und Wissens‑ und Kompetenzaufbaus, Ergebnis: Ich bin anders geworden",
+"Ansammlung von Faktenwissen, Ergebnis: Ich kann mehr auswendig",
+"Steigerung der Noten, Ergebnis: Ich habe den Test bestanden",
+"Anpassung an den Arbeitsmarkt, Ergebnis: Ich funktioniere gut"
+],
+"sb2-v5-f03": [
+"Lernen ist messbar und führt zu neuem Wissen; Bildung verändert das Selbst und ist ungewiss",
+"Lernen ist rein emotional, während Bildung streng objektiv bleibt",
+"Lernen bleibt immer planlos, während Bildung absolut steuerbar ist",
+"Lernen betrifft nur Erwachsene, während Bildung rein für Kinder gilt"
+],
+"sb2-v5-f04": [
+"Er sieht Bildung nicht als Selbstoptimierung, sondern als Auseinandersetzung mit der Sache",
+"Er fordert eine stärkere Effizienzsteigerung durch digitale Tools",
+"Er sieht den Menschen als reines Produkt ökonomischer Prozesse an",
+"Er befürwortet die totale Vermarktung aller geistigen Fähigkeiten"
+],
+"sb2-v5-f06": [
+"Dekoloniale Theorie kritisiert die epistemische Gewalt, die westliche Wissensformen privilegiert",
+"Weil die Musikindustrie solche Kunstformen strikt vom Unterricht trennt",
+"Weil der Lehrplan keinerlei musikalische Praxis im Unterricht vorsieht",
+"Weil die Texte meist zu komplex für den normalen Schulalltag sind"
+],
+"sb2-v5-f08": [
+"Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar macht",
+"Körperliche Zwangsausübung durch staatliche Behörden im Klassenzimmer",
+"Staatliche Zensur von Schulbüchern in totalitären Regierungssystemen",
+"Offene Diskriminierung von Schülern aufgrund ihrer sozialen Herkunft"
+],
+"sb2-v5-f09": [
+"Humboldt sieht Bildung als Selbstzweck und Wechselwirkung; Adorno betont Bildung zur kritischen Reflexion und zum Widerstand",
+"Humboldt fordert ökonomischen Nutzen; Adorno will totale Anpassung",
+"Humboldt sieht Bildung als Pflicht; Adorno lehnt jede Schule ab",
+"Humboldt will staatliche Kontrolle; Adorno fordert rein technische Skills"
+],
+"sb2-v5-f10": [
+"Ob das Lernen zu einer Veränderung des Selbst führt (Bildung) oder nur zu Faktenwissen (Lernen)",
+"Ob die Noten im Fach Chemie sich durch das Üben deutlich verbessern",
+"Ob der Lehrer die Formeln verständlich an der Tafel erklärt hat",
+"Ob der Test in der nächsten Woche bestanden werden kann"
+]
+}
