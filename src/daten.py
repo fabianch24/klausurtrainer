@@ -12,6 +12,7 @@ REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 # Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
 FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
 sys.path.insert(0, os.path.join(HIER, "inhalt"))
+LAENGE = json.load(open(os.path.join(HIER, "inhalt", "laenge.json"), encoding="utf-8")) if os.path.exists(os.path.join(HIER, "inhalt", "laenge.json")) else {}
 
 
 def lade(pfad, name):
@@ -205,6 +206,8 @@ def pruefen(m, alle_ids):
             if not folie_ok(x["folie"], folien[x["vl"]]):
                 fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
     for f in m["fragen"]:
+        neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
+        if neu and len(neu) == len(f["antworten"]) and neu[0] == f["antworten"][0] and f["richtig"] == [0]: f["antworten"] = neu
         i, a = f["id"], f["antworten"]
         if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
         if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")

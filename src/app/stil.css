@@ -1304,3 +1304,11 @@ button.ft-chip { cursor: pointer; }
   .ft-feld { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
   .ft-inhalt { flex-direction: column; align-items: stretch; }
 }
+
+/* Feinschliff fürs iPhone (6.23): kein Zoom beim Tippen in Felder, kein Doppeltipp-Zoom, kein graues Aufblitzen, ruhiges Scrollen */
+@supports (-webkit-touch-callout: none) {
+  input, textarea, select { font-size: max(16px, 1em); }
+}
+button, a, [role="button"], .opt, .station, label, summary { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+html { overscroll-behavior-y: none; }
+button, .opt { -webkit-touch-callout: none; }
