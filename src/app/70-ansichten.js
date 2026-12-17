@@ -254,12 +254,17 @@ function viewPruefung(p) {
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
   out.push(planKarte(p), baustellenKarte(p), merkKarte(p), wissenKarte(p)); // ab 5.74, Merkliste ab 6.12, Wissenslandkarte ab 5.97
   // ab 5.83: Lernzettel und die Spiele als zweite Reihe Aktionen (vorher Knöpfe, die am Handy umbrachen)
-  const rb = blitzRekorde()[p.id], rs = sprintRekorde()[p.id];
+  const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)];
+  if (ms.length > 1) { // Spiele getrennt nach Teil (Sb1, Sb2) oder beide
+    const wahl = spielTeil(p);
+    out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
+      h("button", { "data-k": "spielteil-" + (id || "beide"), "aria-pressed": id === wahl ? "true" : "false", onclick: () => { setzeSpielTeil(p, id); render(); } }, h("span", null, name)))));
+  }
   out.push(h("section", { class: "aktionen zweite vier " + fachKlasse(p) },
     aktion("buch", "Lernzettel", "alles auf einer Seite", () => geh("lernzettel", { pid: p.id }), "lernzettel"),
     blitzPool(p).length >= 5 ? aktion("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 s wahr oder falsch", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
     sprintPool(p).length >= 5 ? aktion("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Begriffe zuordnen", () => geh("sprint", { pid: p.id }), "sprint-start") : null, // ab 5.79
-    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[p.id] ? "Bestwert Stufe " + leiterRekorde()[p.id] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
+    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[spielKey(p)] ? "Bestwert Stufe " + leiterRekorde()[spielKey(p)] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
     felderSaetze(p).length ? aktion("ziel", "Feldermodell", "V1, V2, VL und Probe", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null)); // ab 6.07
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
