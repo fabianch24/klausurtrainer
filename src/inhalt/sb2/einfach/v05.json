@@ -1,60 +1,84 @@
 {
- "quelle": "8d293f8082b5e5cf",
+ "quelle": "9761bf01ca52985e",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-17",
  "modell": "cloudflare/gpt-oss-120b",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Lernen und Bildung (Hummrich & Kramer, 2017)",
-   "kurz": "Lernen heißt, dass man neues Wissen oder Fähigkeiten erwirbt, die man messen und prüfen kann; das Ergebnis ist: Ich weiß etwas Neues. Bildung bedeutet, dass sich das Verhältnis zum eigenen Selbst und zur Welt verändert, ohne dass man das Ergebnis genau steuern kann; das Ergebnis ist: Ich bin anders geworden. Der Unterschied ist wichtig, weil wir in der Schule nicht nur Fakten vermitteln, sondern auch Persönlichkeitsentwicklung fördern. Der Vergleich auf Folie 9 zeigt, dass Lernen messbar ist, Bildung aber ungewiss bleibt.",
-   "beispiel": "Im Chemieunterricht erklärt Erik, warum Kohlensäure keine echte Säure ist und zeigt damit, dass er etwas weiß; ob er sich dabei auch verändert hat, bleibt offen.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In diesem Teil musst du die Unterschiede zwischen Lernen und Bildung kennen, weil sie verschiedene Ziele haben. Du sollst Humboldt verstehen, der Bildung als wechselseitige Beziehung zwischen Mensch und Welt sieht und sie nicht als Mittel zum Zweck ansieht. Die kritische Theorie von Adorno und Horkheimer fordert, dass Bildung zur Reflexion befähigt und nicht nur zur Selbstoptimierung dient. Schließlich geht es um die dekoloniale Kritik, die fragt, wessen Wissen als Bildung gilt, und um die Rolle der Schule bei der Produktion von Differenz in einer Migrationsgesellschaft.",
+   "beispiel": "Ein Schüler lernt im Matheunterricht, wie man Brüche addiert, aber er verändert sich erst, wenn er durch das Fach lernt, kritisch über Ungerechtigkeit in der Gesellschaft nachzudenken.",
    "begriffe": [
     {
-     "begriff": "Lernen",
-     "einfach": "Wissensaneignung und Aufbau von Kompetenzen, die messbar und überprüfbar sind."
+     "begriff": "Lernen vs. Bildung",
+     "einfach": "Lernen ist das Anhäufen von Wissen, Bildung ist die Veränderung des Selbst im Verhältnis zur Welt."
     },
     {
-     "begriff": "Bildung",
-     "einfach": "Veränderung des Selbst‑ und Weltverhältnisses, die nicht vollständig steuerbar ist."
+     "begriff": "Humboldt",
+     "einfach": "Ein Bildungstheoretiker, der Bildung als wechselseitige Beziehung zwischen Mensch und Welt beschreibt."
     },
     {
-     "begriff": "Kompetenzaufbau",
-     "einfach": "Entwicklung von Fähigkeiten, die man in konkreten Situationen anwenden kann."
+     "begriff": "Kritische Theorie",
+     "einfach": "Ein Ansatz von Adorno und Horkheimer, der Bildung als reflexiven und nicht‑optimierenden Prozess sieht."
     },
     {
-     "begriff": "Selbst‑ und Weltverhältnis",
-     "einfach": "Wie man sich selbst und die äußere Welt versteht und einordnet."
+     "begriff": "Dekoloniale Kritik",
+     "einfach": "Eine Perspektive, die hinterfragt, welche Wissensformen als Bildung anerkannt werden und welche ausgeschlossen bleiben."
+    },
+    {
+     "begriff": "Schule, Sozialisation und Differenz",
+     "einfach": "Der Prozess, durch den Kinder zu Schüler*innen werden und dabei Unterschiede erzeugt werden, besonders in einer Gesellschaft mit vielen Herkunftskulturen."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "Humboldt",
-   "kurz": "Nach Humboldt ist Bildung eine Wechselwirkung zwischen dem Menschen und der Welt, also ein wechselseitiges Gestalten. Sie ist kein Mittel zum Zweck, sondern ein Selbstzweck, das heißt, Bildung hat einen eigenen Wert, unabhängig von äußeren Zielen. Diese Sicht ist wichtig, weil sie Bildung als eigenständige, sinnvolle Tätigkeit begreift. Sie legt den Grundstein für die Idee, dass Lernen und Leben miteinander verbunden sind.",
-   "beispiel": "Ein Schüler erforscht im Biologie‑Projekt die Pflanzen in seinem Garten und lernt dabei sowohl über die Natur als auch über seine eigene Neugier.",
+   "titel": "Lernen und Bildung (Hummrich & Kramer, 2017)",
+   "kurz": "Lernen bedeutet, neues Wissen zu erwerben und Kompetenzen aufzubauen, das lässt sich messen und prüfen. Bildung bedeutet, dass sich das Verhältnis zum Selbst und zur Welt verändert, das ist ungewiss und nicht vollständig steuerbar. Im Chemieunterricht kann ein Schüler zeigen, dass er etwas weiß, aber ob er sich dabei verändert hat, bleibt offen. Kinderzeichnungen können zeigen, wie sich das Selbst‑ und Weltverhältnis durch Bildung verändert.",
+   "beispiel": "Erik kann im Chemieunterricht erklären, warum Kohlensäure keine echte Säure ist – das ist Lernen; ob er dadurch seine Sicht auf die Natur ändert, ist Bildung.",
    "begriffe": [
     {
-     "begriff": "Wechselwirkung",
-     "einfach": "Gegenseitiges Beeinflussen von Mensch und Welt."
-    },
-    {
-     "begriff": "Selbstzweck",
-     "einfach": "Etwas, das einen eigenen Wert hat und nicht nur als Mittel zu etwas anderem dient."
+     "begriff": "Lernen",
+     "einfach": "Wissensaneignung und Aufbau von Kompetenzen, die messbar sind."
     },
     {
      "begriff": "Bildung",
-     "einfach": "Veränderung des Selbst‑ und Weltverhältnisses, die nicht vollständig steuerbar ist."
+     "einfach": "Veränderung des Selbst‑ und Weltverhältnisses, die nicht vollständig vorhersehbar ist."
+    },
+    {
+     "begriff": "Kompetenzaufbau",
+     "einfach": "Der Prozess, Fähigkeiten und Fertigkeiten zu entwickeln."
+    },
+    {
+     "begriff": "Selbst‑ und Weltverhältnis",
+     "einfach": "Wie man sich selbst und die Welt um sich herum versteht und einordnet."
     }
    ]
   },
   {
    "id": "u3",
+   "titel": "Humboldt",
+   "kurz": "Humboldt sieht Bildung als Wechselwirkung zwischen dem Menschen und der Welt, also ein gegenseitiges Beeinflussen. Bildung ist dabei kein Mittel zum Zweck, sondern ein Selbstzweck, das heißt, sie hat einen eigenen Wert, unabhängig von praktischen Nutzen.",
+   "beispiel": "Ein Schüler lernt nicht nur Fakten, sondern entwickelt durch das Studium der Biologie ein neues Verhältnis zur Natur, das ihn selbst verändert.",
+   "begriffe": [
+    {
+     "begriff": "Wechselwirkung",
+     "einfach": "Das wechselseitige Beeinflussen von Mensch und Welt."
+    },
+    {
+     "begriff": "Selbstzweck",
+     "einfach": "Ein Ziel, das keinen anderen Zweck mehr braucht, weil es an sich wertvoll ist."
+    }
+   ]
+  },
+  {
+   "id": "u4",
    "titel": "Kritische Theorie",
-   "kurz": "Die kritische Theorie fordert, dass Bildung zur Reflexion befähigt, also zum kritischen Nachdenken über das eigene Handeln. Adorno betont das Nicht‑Mitmachen, also die Möglichkeit, sich nicht blind anzupassen. Horkheimer kritisiert eine Bildung, die nur auf Selbstoptimierung abzielt, und sieht Bildung als transformativen Prozess, also als tiefgreifende Auseinandersetzung mit der Sache. Diese Perspektiven zeigen, dass Bildung mehr sein soll als reine Wissensvermittlung.",
-   "beispiel": "Eine Schülerin hinterfragt im Geschichtsunterricht die Darstellung eines Kolonialereignisses und entscheidet, nicht alles zu akzeptieren, was ihr erzählt wird.",
+   "kurz": "Die kritische Theorie fordert, dass Bildung zur Reflexion befähigt, also zum kritischen Nachdenken über sich und die Gesellschaft. Adorno betont das Nicht‑Mitmachen, also die Möglichkeit, nicht einfach zu folgen. Horkheimer kritisiert Bildung, die nur auf Selbstoptimierung abzielt, und fordert einen transformativen Prozess, bei dem man sich mit der Sache wirklich auseinandersetzt.",
+   "beispiel": "Ein Schüler lernt, warum bestimmte gesellschaftliche Regeln ungerecht sind, und kann entscheiden, nicht mehr stillschweigend zu akzeptieren.",
    "begriffe": [
     {
      "begriff": "Reflexion",
@@ -62,63 +86,63 @@
     },
     {
      "begriff": "Nicht‑Mitmachen",
-     "einfach": "Die Fähigkeit, sich nicht automatisch anzupassen, sondern eigene Entscheidungen zu treffen."
+     "einfach": "Die Möglichkeit, sich nicht einfach an bestehende Strukturen anzupassen."
     },
     {
      "begriff": "Selbstoptimierung",
-     "einfach": "Streben, die eigene Person nur für persönliche Vorteile zu verbessern."
+     "einfach": "Der Fokus darauf, sich selbst nur für bessere Leistungen zu verbessern."
     },
     {
-     "begriff": "Transformativer Prozess",
-     "einfach": "Ein tiefgreifender Wandel, der durch Auseinandersetzung mit einer Sache entsteht."
-    }
-   ]
-  },
-  {
-   "id": "u4",
-   "titel": "Bildungsideal und dekoloniale Kritik",
-   "kurz": "Das klassische Bildungsideal geht von einem universellen Subjekt aus, das historisch europäisch, männlich und bürgerlich war. Koloniale Wissensordnungen ordnen Sprachen und Kulturen hierarchisch und machen indigene Wissensformen unsichtbar. Die dekoloniale Theorie spricht von epistemischer Gewalt, weil westliche Wissensordnungen andere Wissensformen verdrängen. Sie fragt, wessen Wissen als Bildung gilt, und macht damit die Machtverhältnisse im Bildungsbereich sichtbar.",
-   "beispiel": "In einem Geschichtsunterricht wird nur die Sicht europäischer Entdecker behandelt, während die Perspektive der indigenen Bevölkerung fehlt.",
-   "begriffe": [
-    {
-     "begriff": "Bildungsideal",
-     "einfach": "Ein theoretisches Modell von Bildung, das ein universelles, aber historisch europäisch‑männliches Subjekt annimmt."
-    },
-    {
-     "begriff": "Koloniale Wissensordnungen",
-     "einfach": "Systeme, die Sprachen und Kulturen hierarchisch ordnen und nicht‑westliche Wissensformen ausblenden."
-    },
-    {
-     "begriff": "Epistemische Gewalt",
-     "einfach": "Gewalt, die entsteht, wenn ein Wissenssystem andere Wissensformen verdrängt."
-    },
-    {
-     "begriff": "Dekoloniale Theorie",
-     "einfach": "Ein Ansatz, der die Geschichte und Folgen kolonialer Wissensordnungen kritisch hinterfragt."
+     "begriff": "transformativer Prozess",
+     "einfach": "Ein Bildungsweg, der durch intensive Auseinandersetzung mit Inhalten tiefgreifende Veränderungen bewirkt."
     }
    ]
   },
   {
    "id": "u5",
+   "titel": "Bildungsideal und dekoloniale Kritik",
+   "kurz": "Das klassische Bildungsideal geht von einem universellen Subjekt aus, das historisch europäisch, männlich und bürgerlich war. Koloniale Wissensordnungen ordnen Sprachen und Kulturen hierarchisch und machen indigene Wissensformen unsichtbar. Die dekoloniale Theorie spricht von epistemischer Gewalt, weil westliche Wissensformen andere verdrängen und fragt, wessen Wissen als Bildung gilt.",
+   "beispiel": "In einem Geschichtsunterricht wird nur die Sichtweise europäischer Entdecker behandelt, während das Wissen der indigenen Bevölkerung nicht erwähnt wird.",
+   "begriffe": [
+    {
+     "begriff": "Bildungsideal",
+     "einfach": "Ein historisch geprägtes Bild von einem universellen, meist europäischen, männlichen Lernenden."
+    },
+    {
+     "begriff": "Koloniale Wissensordnungen",
+     "einfach": "Systeme, die bestimmte Sprachen und Kulturen höher bewerten und andere unsichtbar machen."
+    },
+    {
+     "begriff": "Epistemische Gewalt",
+     "einfach": "Die Durchsetzung einer Wissensform, die andere Wissensformen verdrängt."
+    },
+    {
+     "begriff": "dekoloniale Theorie",
+     "einfach": "Ein Ansatz, der die Machtverhältnisse in Wissensproduktion hinterfragt und andere Wissensformen sichtbar machen will."
+    }
+   ]
+  },
+  {
+   "id": "u6",
    "titel": "Schule, Sozialisation und Differenz",
-   "kurz": "Schulische Sozialisation beschreibt, wie Kinder durch die Schule zu bestimmten Bildungssubjekten werden. In Migrationsgesellschaften treffen unterschiedliche Biographien und Sprachen aufeinander, und es entsteht die Frage, wessen Biographie als normal gilt. Das Beispiel der Hoover High School zeigt, dass Lernprozesse außerhalb der Schule oft nicht als Bildungskapital anerkannt werden. Bildung produziert damit Differenz, weil sie bestimmte Lebensweisen sichtbar macht und andere unsichtbar lässt.",
-   "beispiel": "Schüler*innen aus Zentralamerika haben auf dem Feld gearbeitet und dort viel gelernt, doch diese Erfahrungen werden in der Schule nicht als Bildungsleistung gewertet.",
+   "kurz": "Schulische Sozialisation beschreibt, wie Kinder durch die Schule zu Schüler*innen und zu bestimmten Bildungssubjekten werden. In einer Migrationsgesellschaft treffen unterschiedliche Biographien und Sprachen aufeinander, und nicht alle gelten als normal oder bildsam. Bildung produziert dabei Differenz, weil sie bestimmte Biographien privilegiert und andere unsichtbar lässt. Das Bildungskapital, das außerhalb der Schule erworben wird, wird oft nicht anerkannt.",
+   "beispiel": "Schüler*innen aus Zentralamerika lernen in ihrer Familie handwerkliche Fähigkeiten, doch diese werden in der Schule nicht als Bildung anerkannt.",
    "begriffe": [
     {
      "begriff": "Schulische Sozialisation",
-     "einfach": "Der Prozess, durch den Kinder zu Schülerinnen und Schülern und zu bestimmten Bildungssubjekten werden."
-    },
-    {
-     "begriff": "Bildungskapital",
-     "einfach": "Wissen und Fähigkeiten, die als wertvoll für die schulische Bildung anerkannt werden."
-    },
-    {
-     "begriff": "Differenz",
-     "einfach": "Unterschiede, die durch Bildung entstehen, weil bestimmte Wissensformen privilegiert werden."
+     "einfach": "Der Prozess, durch den Kinder zu Schülerinnen und Schülern werden."
     },
     {
      "begriff": "Migrationsgesellschaft",
-     "einfach": "Eine Gesellschaft, in der Menschen mit unterschiedlichen Herkunftsländern und Sprachen zusammenleben."
+     "einfach": "Eine Gesellschaft, in der Menschen mit unterschiedlichen Herkunftsgeschichten zusammenleben."
+    },
+    {
+     "begriff": "Differenz",
+     "einfach": "Unterschiede, die durch Bildung entstehen, weil nicht alle Lernwege gleichwertig behandelt werden."
+    },
+    {
+     "begriff": "Bildungskapital",
+     "einfach": "Wissen und Fähigkeiten, die außerhalb der formalen Schule erworben werden."
     }
    ]
   }

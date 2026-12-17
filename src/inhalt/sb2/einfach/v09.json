@@ -1,68 +1,92 @@
 {
- "quelle": "58d45cd66e7706a3",
+ "quelle": "672e2252cfc549e0",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-flash-latest",
+ "erstellt": "2026-12-17",
+ "modell": "cloudflare/gpt-oss-120b",
  "zweit": "gemini-3.5-flash-lite",
- "entfernt": 0,
+ "entfernt": 1,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Soziale Ungleichheit und Bildungsungleichheit",
-   "kurz": "In der Gesellschaft teilen Menschen bestimmte Merkmale, wie das Geschlecht oder den Beruf. Wenn Personen wegen dieser Gruppenmerkmale schlechtere oder bessere Chancen auf wichtige Dinge wie Bildung haben, spricht man von sozialer Ungleichheit. Man unterscheidet dabei Merkmale, die Menschen mitbringen, von den Vorteilen oder Nachteilen, die daraus im Leben entstehen.",
-   "beispiel": "Zwei Kinder haben Eltern mit ganz unterschiedlichen Berufen, weshalb sie in der Schule ungleiche Startchancen und Noten bekommen können.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Du musst die Begriffe Soziale Ungleichheit und Bildungsungleichheit definieren und verstehen, dass sie von sozialen Kategorien abhängen. Außerdem musst du die familiären Einflussfaktoren nach Kohn, Bourdieu und Boudon kennen. Und schließlich brauchst du das Wissen über schulische Einflussfaktoren wie den Lehrererwartungseffekt und die indirekte institutionelle Diskriminierung. All das erklärt, warum Kinder aus unterschiedlichen Hintergründen unterschiedliche Bildungschancen haben.",
+   "beispiel": "Ein Kind aus einer Arbeiterfamilie bekommt von der Lehrkraft weniger positive Rückmeldungen, weil die Lehrkraft aufgrund von Stereotypen geringere Erwartungen hat.",
    "begriffe": [
     {
-     "begriff": "Soziale Kategorie",
-     "einfach": "Eine Gruppe von Menschen, die ein gemeinsam geteiltes Merkmal hat, das ihr Verhalten zueinander beeinflusst."
+     "begriff": "Soziale Ungleichheit",
+     "einfach": "Ungleicher Zugang zu gesellschaftlichen Positionen, der zu Vor- oder Nachteilen im Leben führt."
     },
     {
-     "begriff": "Soziale Ungleichheit",
-     "einfach": "Der ungleiche Zugang zu gesellschaftlichen Positionen, der zu besseren oder schlechteren Lebensbedingungen führt."
+     "begriff": "Bildungsungleichheit",
+     "einfach": "Spezielle Form der sozialen Ungleichheit, die sich im Unterschied von Bildungschancen und -ergebnissen zeigt."
+    },
+    {
+     "begriff": "Familiäre Einflussfaktoren",
+     "einfach": "Einflüsse aus der Familie, die die schulischen Leistungen und Bildungsmöglichkeiten eines Kindes prägen."
+    },
+    {
+     "begriff": "Lehrererwartungseffekt",
+     "einfach": "Die Erwartungen von Lehrkräften beeinflussen das tatsächliche Leistungsniveau der Schüler*innen."
+    },
+    {
+     "begriff": "indirekte institutionelle Diskriminierung",
+     "einfach": "Neutral erscheinende Regeln führen für benachteiligte Gruppen zu Nachteilen, weil sie nicht die gleichen Voraussetzungen haben."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "Familiäre Einflussfaktoren",
-   "kurz": "Das Elternhaus beeinflusst den Bildungsweg von Kindern auf verschiedene Weisen. Eltern vermitteln ihren Kindern je nach Schicht unterschiedliche Werte sowie Wissen und Verhaltensweisen, die in der Schule oft unausgesprochen vorausgesetzt werden. Außerdem fällen Familien bei Bildungsentscheidungen unterschiedliche Urteile über den Nutzen und die Kosten von Abschlüssen, selbst wenn die Kinder die gleichen Schulnoten haben.",
-   "beispiel": "Ein Kind lernt zu Hause durch viele Bücher bereits eine sehr gehobene Sprache, wodurch es sich in der Grundschule mühelos ausdrückt und vom Lehrer bessere Noten erhält.",
+   "titel": "Soziale Ungleichheit und Bildungsungleichheit",
+   "kurz": "Soziale Kategorien sind Gruppen von Menschen, die ein gemeinsames, sozial relevantes Merkmal teilen, zum Beispiel Geschlecht oder Herkunft. Soziale Ungleichheit entsteht, wenn Mitglieder dieser Kategorien ungleichen Zugang zu Positionen und damit zu Vor- oder Nachteilen haben. Das Grundschema unterscheidet zwischen Determinanten (Input), also den Merkmalen, und Dimensionen (Output), also den daraus resultierenden Vor- und Nachteilen. Bildungsungleichheit ist ein spezieller Fall, bei dem die Output‑Dimensionen Bildungs‑ und Leistungsunterschiede sind.",
+   "beispiel": "Weibliche Schülerinnen erhalten im Mathematikunterricht seltener Lob, weil das Geschlecht als soziale Kategorie stereotypisiert wird.",
    "begriffe": [
     {
-     "begriff": "Mittelschicht-Bias",
-     "einfach": "Die Erwartung der Schule, dass alle Kinder bereits Wissen und Verhaltensweisen aus der Mittelschicht mitbringen, ohne dass die Schule diese selbst beibringt."
+     "begriff": "Soziale Kategorie",
+     "einfach": "Eine Gruppe von Personen, die ein gemeinsames, sozial relevantes Merkmal haben."
     },
     {
-     "begriff": "primären Herkunftseffekt",
-     "einfach": "Der Unterschied in den schulischen Leistungen von Kindern, der durch ihre soziale Schicht und ihren kulturellen Hintergrund entsteht."
+     "begriff": "Soziale Ungleichheit",
+     "einfach": "Ungleicher Zugang zu sozialen Positionen, der zu unterschiedlichen Lebensbedingungen führt."
     },
     {
-     "begriff": "sekundären Herkunftseffekt",
-     "einfach": "Die unterschiedliche Wahl von Bildungswegen nach Schicht, selbst wenn die Kinder dieselbe Leistung zeigen, weil Kosten und Nutzen anders abgewogen werden."
+     "begriff": "Determinanten",
+     "einfach": "Merkmale (Input), die bestimmen, zu welcher sozialen Kategorie jemand gehört."
     },
     {
-     "begriff": "Inkorporiertes Kapital",
-     "einfach": "Verinnerlichte Fähigkeiten, Wissen, gute Umgangsformen und die persönliche Sprechweise eines Menschen."
+     "begriff": "Dimensionen",
+     "einfach": "Die daraus entstehenden Vor‑ und Nachteile (Output) wie Bildung, Gesundheit oder Einkommen."
     },
     {
-     "begriff": "Objektiviertes Kapital",
-     "einfach": "Kulturelle Gegenstände im Besitz von Personen, wie beispielsweise Bücher oder Kunstwerke."
+     "begriff": "Bildungsungleichheit",
+     "einfach": "Unterschiede im Bildungserfolg, die aus sozialen Ungleichheiten resultieren."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Schulische Einflussfaktoren und Diskriminierung",
-   "kurz": "Auch Lehrkräfte und feste Schulregeln können zu Ungleichheiten führen. Lehrkräfte haben oft unbewusste Vorstellungen über bestimmte Gruppen, die ihr Verhalten beeinflussen und die Leistung der Schülerinnen und Schüler verändern. Zudem können eigentlich neutral gemeinte Regeln in Institutionen dazu führen, dass manche Kinder benachteiligt werden.",
-   "beispiel": "Eine Lehrerin glaubt unbewusst, dass Mädchen in Mathe schwächer sind, fördert sie deshalb weniger, und am Ende schreiben die Mädchen tatsächlich schlechtere Noten.",
+   "titel": "Familiäre Einflussfaktoren",
+   "kurz": "Melvin Kohn zeigt, dass Eltern Werte und Erziehungsstile weitergeben, die zur sozialen Schicht passen und damit die Schulleistungen ihrer Kinder beeinflussen. Pierre Bourdieu erklärt, dass kulturelles Kapital – in inkorporierter, objektivierter und institutionalisiert‑Form – in Familien weitergegeben wird und die Schule dieses Kapital voraussetzt (Mittelschicht‑Bias). Raymond Boudon unterscheidet zwischen dem primären Herkunftseffekt (Leistungen variieren nach Herkunft) und dem sekundären Herkunftseffekt (Entscheidungen variieren trotz gleicher Leistung). Zusammen erklären sie, wie familiäre Bedingungen Bildungsungleichheiten reproduzieren.",
+   "beispiel": "Kinder, deren Eltern regelmäßig Bücher lesen (inkorporiertes kulturelles Kapital), haben im Unterricht leichter Zugang zu Fachsprache und erhalten bessere Noten.",
    "begriffe": [
     {
-     "begriff": "Lehrererwartungseffekt",
-     "einfach": "Das Phänomen, dass Erwartungen von Lehrkräften deren Verhalten leiten und so die tatsächliche Leistung der Kinder unbewusst beeinflussen."
+     "begriff": "Melvin Kohn",
+     "einfach": "Forscher, der zeigte, dass schichtspezifische Werte die Erziehungsstile und damit Schulleistungen prägen."
     },
     {
-     "begriff": "Indirekte institutionelle Diskriminierung",
-     "einfach": "Die Benachteiligung bestimmter Gruppen durch scheinbar neutrale Regeln, weil ungleiche Personen alle gleich behandelt werden."
+     "begriff": "Pierre Bourdieu",
+     "einfach": "Soziologe, der das Konzept des kulturellen Kapitals und den Mittelschicht‑Bias der Schule entwickelte."
+    },
+    {
+     "begriff": "kulturelles Kapital",
+     "einfach": "Wissen, Fertigkeiten und kulturelle Güter, die in Familien weitergegeben werden und in der Schule wichtig sind."
+    },
+    {
+     "begriff": "primärer Herkunftseffekt",
+     "einfach": "Unterschiede in schulischen Leistungen, die bereits durch die soziale Herkunft entstehen."
+    },
+    {
+     "begriff": "sekundärer Herkunftseffekt",
+     "einfach": "Unterschiede in Bildungsentscheidungen, die trotz gleicher Leistungen aufgrund von Kosten‑Nutzen‑Abwägungen entstehen."
     }
    ]
   }

@@ -1,92 +1,144 @@
 {
- "quelle": "5e0ee3f106039f78",
+ "quelle": "f6a39169615e926e",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "cloudflare/gpt-oss-120b",
  "zweit": "gemini-3.5-flash-lite",
- "entfernt": 1,
+ "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Alltagsverständnis und Grundpositionen der Erziehung",
-   "kurz": "Erziehung bedeutet, Kinder aufzuziehen und ihnen Werte, Normen und Fertigkeiten zu vermitteln, also das Weitergeben von gesellschaftlich wichtigen Regeln. Die Erziehungswissenschaft unterscheidet zwei Grundpositionen, das sind grundsätzliche Sichtweisen, die das Fachsystematisch analysiert. Die erste Grundposition nach Wolfgang Brezinka sieht Erziehung als Technologie, also als geplante und messbare Verhaltensbeeinflussung durch Erziehende. Die zweite Grundposition nach Mollenhauer und Kron versteht Erziehung als Interaktion, also als wechselseitigen Beziehungsprozess, bei dem das Kind aktiv mitgestaltet.",
-   "beispiel": "In einer Grundschulklasse lehrt die Lehrkraft nach Brezinka mit klaren Lernzielen und Tests, während nach Mollenhauer ein Lernkreis entsteht, in dem die Kinder gemeinsam entscheiden, was sie lernen wollen.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In diesem Teil geht es um das, was du für die Klausur wissen musst. Du lernst die wichtigsten Sichtweisen auf Erziehung, Kants Idee vom Zwangespann zwischen Freiheit und Kontrolle, die Vorstellung von Erziehung als Machtverhältnis und warum manche wichtige Denkerinnen oft vergessen werden. Jede dieser Ideen hilft zu verstehen, wie Erziehung in Theorie und Praxis funktioniert. Ohne dieses Wissen fehlt das Fundament für weitere Themen.",
+   "beispiel": "Stell dir vor, du planst einen Klassenraum, in dem du sowohl Regeln setzen (Zwang) als auch die Selbstständigkeit der Kinder fördern willst – das ist das Kernparadox, das Kant beschreibt.",
    "begriffe": [
     {
-     "begriff": "Erziehung",
-     "einfach": "Aufziehen von Kindern und Weitergeben von Werten, Normen und Fertigkeiten"
+     "begriff": "Grundpositionen der Erziehung",
+     "einfach": "die grundlegenden Sichtweisen, wie Erziehung verstanden werden kann"
     },
     {
-     "begriff": "Grundpositionen",
-     "einfach": "Zwei grundlegende Sichtweisen, wie Erziehung verstanden werden kann"
+     "begriff": "Kants Erziehungsdenken",
+     "einfach": "Immanuel Kant's Vorstellung davon, wie Erziehung Freiheit durch Zwang ermöglichen soll"
     },
     {
-     "begriff": "Technologie",
-     "einfach": "Planmäßige und messbare Vorgehensweise zur Verhaltensbeeinflussung"
+     "begriff": "Erziehung als Machtbeziehung",
+     "einfach": "die Idee, dass Erziehung immer ein Ungleichgewicht zwischen Lehrenden und Lernenden beinhaltet"
     },
     {
-     "begriff": "Interaktion",
-     "einfach": "Wechselseitiger Beziehungsprozess zwischen Erziehenden und Kind"
+     "begriff": "kritische Perspektiven",
+     "einfach": "Ansichten, die bestehende Machtstrukturen in der Erziehung hinterfragen"
     },
     {
-     "begriff": "Messbarkeit",
-     "einfach": "Möglichkeit, Erziehungsresultate zu prüfen und zu bewerten"
+     "begriff": "vergessene Denkerinnen",
+     "einfach": "wichtige weibliche Pädagoginnen, die in vielen Lehrbüchern kaum erwähnt werden"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Alltagsverständnis und Grundpositionen der Erziehung",
+   "kurz": "Hier wird erklärt, was Menschen im Alltag unter Erziehung verstehen und welche beiden Hauptansätze die Wissenschaft unterscheidet. Der eine Ansatz (Wolfgang Brezinka) sieht Erziehung als geplante Technik, bei der Lehrende gezielt Verhalten ändern. Der andere Ansatz (Mollenhauer / Kron) versteht Erziehung als wechselseitige Begegnung, bei der das Kind aktiv mitgestaltet. Die Unterscheidung zeigt, dass Erziehung nicht nur einseitige Steuerung sein muss.",
+   "beispiel": "Wenn ein Lehrer im Fach Mathematik jede Stunde exakt nach einem Lehrplan arbeitet, nutzt er Brezinkas Technologie‑Ansatz; wenn er stattdessen mit den Schülern gemeinsam Probleme löst und deren Ideen einbezieht, folgt er Mollenhauers Interaktions‑Ansatz.",
+   "begriffe": [
+    {
+     "begriff": "Wolfgang Brezinka",
+     "einfach": "Pädagoge, der Erziehung als gezielte, messbare Technik beschreibt"
+    },
+    {
+     "begriff": "Mollenhauer / Kron",
+     "einfach": "Pädagogen, die Erziehung als gegenseitigen Beziehungsprozess sehen"
+    },
+    {
+     "begriff": "Erziehung als Technologie",
+     "einfach": "Planmäßige Einflussnahme durch Lehrende, um bestimmte Ziele zu erreichen"
+    },
+    {
+     "begriff": "Erziehung als Interaktion",
+     "einfach": "Begegnung, bei der Kind und Lehrende gemeinsam Lernprozesse gestalten"
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Immanuel Kants Erziehungsdenken und das Grundparadox",
-   "kurz": "Immanuel Kant sah Erziehung als Reaktion auf große gesellschaftliche Veränderungen wie Buchdruck und Nationalstaat, also als Antwort auf neue Anforderungen. Er teilte Erziehung in vier Aspekte: Disziplinierung (Rohheit zähmen), Kultivierung (Fertigkeiten und Wissen erwerben), Zivilisierung (Anpassung an gesellschaftliche Normen) und Moralisierung (Entwicklung von Vernunft und Moral). Das Grundparadox lautet, dass Erziehung Freiheit kultivieren soll, obwohl sie Zwang braucht, also dass Freiheit durch Beschränkung gefördert werden soll. Kant schloss Frauen, Kinder und nicht‑westliche Menschen aus, also betrachtete er sie als unmündig oder unzivilisiert.",
-   "beispiel": "Ein Lehrer verlangt, dass die Klasse leise sitzt (Zwang), um später eigenständiges Denken (Freiheit) zu ermöglichen.",
+   "titel": "Kritische Perspektiven und vergessene Denkerinnen",
+   "kurz": "Dieser Abschnitt macht deutlich, dass die Geschichte der Pädagogik nicht nur von Männern, sondern auch von bedeutenden Frauen geprägt ist, die oft übersehen werden. Mathilde Vaerting betont, dass Eigenschaften wie „männlich“ oder „weiblich“ nicht natürlich, sondern Resultate von Herrschaft sind. Die INTAKT‑Studie zeigt, dass ein Viertel aller pädagogischen Interaktionen psychische Verletzungen mit sich bringen kann, was die Notwendigkeit kritischer Reflexion unterstreicht. Das Wissen um diese vergessenen Denkerinnen erweitert das Bild von Erziehung als Macht‑ und Befreiungsprozess.",
+   "beispiel": "Eine Lehrerin, die erkennt, dass ihre strenge Klassenführung bestimmte Schüler*innen ausschließt, kann ihr Handeln nach Vaertings Hinweis auf Herrschaftsmuster überdenken.",
    "begriffe": [
     {
-     "begriff": "Disziplinierung",
-     "einfach": "Rohes Verhalten zähmen, um weitere Lernschritte zu ermöglichen"
+     "begriff": "Mathilde Vaerting",
+     "einfach": "erste deutsche Pädagogikprofessorin, die Erziehung mit Herrschaft verknüpft"
     },
     {
-     "begriff": "Kultivierung",
-     "einfach": "Erwerb von Fertigkeiten, Wissen und Können"
+     "begriff": "Helene Lange",
+     "einfach": "Pädagogin, die sich für Mädchenbildung einsetzte"
     },
     {
-     "begriff": "Zivilisierung",
-     "einfach": "Anpassung an gesellschaftliche Normen und Teilhabe an Kultur"
+     "begriff": "Alice Salomon",
+     "einfach": "Pionierin der Sozialarbeit und Frauenbildung"
     },
     {
-     "begriff": "Moralisierung",
-     "einfach": "Entwicklung von vernünftigen und sittlichen Urteilen"
+     "begriff": "Jane Addams",
+     "einfach": "Gründerin der Settlement‑Bewegung, die soziale Erziehung förderte"
     },
     {
-     "begriff": "Grundparadox",
-     "einfach": "Widerspruch, dass Freiheit durch Zwang gefördert werden soll"
+     "begriff": "Mary Richmond",
+     "einfach": "Entwicklerin der Fallarbeit in der Sozialarbeit"
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Erziehung als Machtbeziehung und Differenzproduktion",
-   "kurz": "Erziehung ist immer eine Machtbeziehung, also kein Austausch zwischen Gleichgestellten, weil immer ein Erziehende‑Rolle und ein Lernende‑Rolle existieren. Helsper beschreibt Antinomien wie Nähe‑Distanz oder Autonomie‑Zwang, die nicht gelöst, sondern gestaltet werden müssen. Bourdieu erklärt kulturelles Kapital, also das Wissen und die Ressourcen, die in der Schule belohnt werden und bestimmte Kinder begünstigen. Thompson spricht von Adressierung, das heißt, Erziehung nennt Kinder als lernend, schwierig oder zugehörig. Hummrich betont, dass Erziehung Differenz produziert, also Unterschiede schafft, auch wenn das nicht beabsichtigt ist.",
-   "beispiel": "In einer Klasse erhalten Kinder aus bildungsnahen Familien häufiger Lob, während andere seltener anerkannt werden, was ihre Lernchancen beeinflusst.",
+   "titel": "Immanuel Kants Erziehungsdenken und das Grundparadox",
+   "kurz": "Im vierten Teil geht es um Immanuel Kants Sicht auf Erziehung und sein zentrales Paradox. Kant sah Erziehung als Reaktion auf große gesellschaftliche Veränderungen wie Buchdruck und Nationalstaaten. Er teilte Erziehung in vier Bereiche: Disziplinierung, Kultivierung, Zivilisierung und Moralisierung. Das Grundparadox lautet, dass Erziehung Freiheit schaffen soll, aber dafür Zwang nötig ist, und Kant schloss dabei viele Menschen von dieser Freiheit aus.",
+   "beispiel": "Ein Kindergarten, der Kindern erst Regeln beibringt (Disziplinierung) und dann das Lesen lernt (Kultivierung), versucht, Kants vier Schritte praktisch umzusetzen.",
    "begriffe": [
     {
-     "begriff": "Antinomien",
-     "einfach": "Widersprüchliche Paare wie Nähe und Distanz, die gleichzeitig bestehen"
+     "begriff": "Kant",
+     "einfach": "philosophischer Denker, der 1803 das Werk ‚Über Pädagogik‘ schrieb"
+    },
+    {
+     "begriff": "Grundparadox",
+     "einfach": "Widerspruch, dass Erziehung Freiheit verlangt, aber dafür Zwang braucht"
+    },
+    {
+     "begriff": "Disziplinierung",
+     "einfach": "Erste Stufe, bei der rohe Verhaltensweisen gezähmt werden"
+    },
+    {
+     "begriff": "Kultivierung",
+     "einfach": "Erwerb von Fähigkeiten wie Lesen, Schreiben und Rechnen"
+    },
+    {
+     "begriff": "Zivilisierung",
+     "einfach": "Anpassung an gesellschaftliche Normen und kulturelle Teilhabe"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Erziehung als Machtbeziehung und Differenzproduktion",
+   "kurz": "Der letzte Abschnitt behandelt Erziehung als Macht‑ und Differenz‑Prozess. Helsper beschreibt unvermeidbare Gegensätze wie Nähe‑Distanz oder Autonomie‑Zwang, die gestaltet, aber nicht gelöst werden können. Bourdieu erklärt, dass das, was in der Schule als Bildung gilt, kulturelles Kapital ist und nicht neutral wirkt. Thompson spricht von Adressierung, also davon, wie Lernende durch Erziehung benannt und positioniert werden. Hummrich betont, dass Erziehung immer Differenzen erzeugt, auch wenn das nicht beabsichtigt ist.",
+   "beispiel": "Wenn ein Lehrer in einer Klasse nur Kinder mit lautem Akzent fördert, nutzt er unbewusst kulturelles Kapital und erzeugt damit Ungleichheiten.",
+   "begriffe": [
+    {
+     "begriff": "Werner Helsper",
+     "einfach": "Forscher, der die unauflösbaren Gegensätze (Antinomien) in Erziehung beschreibt"
+    },
+    {
+     "begriff": "Pierre Bourdieu",
+     "einfach": "Soziologe, der das Konzept des kulturellen Kapitals in der Schule einführt"
     },
     {
      "begriff": "kulturelles Kapital",
-     "einfach": "Wissen und Ressourcen, die in der Schule als wertvoll gelten"
+     "einfach": "Wissen, Fähigkeiten und kulturelle Gewohnheiten, die in Bildungssystemen belohnt werden"
+    },
+    {
+     "begriff": "Christiane Thompson",
+     "einfach": "Wissenschaftlerin, die Erziehung als Adressierung von Subjekten versteht"
     },
     {
      "begriff": "Adressierung",
-     "einfach": "Wie Erziehung Menschen nennt und welche Rolle ihnen zuschreibt"
-    },
-    {
-     "begriff": "Differenzproduktion",
-     "einfach": "Erzeugung von Unterschieden zwischen Lernenden durch Erziehungsprozesse"
-    },
-    {
-     "begriff": "Machtbeziehung",
-     "einfach": "Verhältnis, in dem eine Seite mehr Einfluss hat als die andere"
+     "einfach": "die Art, wie Erziehung Menschen bestimmte Rollen zuschreibt"
     }
    ]
   }

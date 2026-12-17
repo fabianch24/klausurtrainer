@@ -1822,6 +1822,54 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-15T10:16"
+  },
+  "1zKHU9nviCl4mFehkDYkqFYTDDabnYeQ3": {
+   "name": "10 Unterrichtsgestaltung II - Schueler- u. Aufgabenorientierte Methoden.pdf",
+   "ort": "BW-A Sb1/Vorlesungen/Vorlesung 10",
+   "ergebnis": "keine-vorlesung",
+   "grund": "Dateiname: Aufgabe oder Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T00:04"
+  },
+  "1Pch0EzUjmm-LuszvfFwxKuy0h68RgiQD": {
+   "name": "7. Tut_Syntax_Konstituente Valenz.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 07",
+   "ergebnis": "schon-da",
+   "grund": "Tutorium 7 ist schon im KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T00:05"
+  },
+  "1aecfsyD7BxPPjSc1cCdPzhgXKjZaFZOh": {
+   "name": "8. Tut_syntax_2 topologisches feldermodell proto.pdf",
+   "ort": "FW1 Sprachwissenschaft/Tutorien/Tutorium 08",
+   "ergebnis": "tutorium",
+   "nr": 8,
+   "dateien": [
+    "material/fw1tut-v08.k.txt"
+   ],
+   "neu": true,
+   "grund": "Tutorium 8 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T00:05"
+  },
+  "1UIop2Cg0TgRP95oJqSsfYJMfa_x97ASP": {
+   "name": "10 Unterrichtsgestaltung II_WiSe 2026_27.pdf",
+   "ort": "BW-A Sb1/Vorlesungen/Vorlesung 10",
+   "ergebnis": "einheit",
+   "nr": 10,
+   "titel": "Schüler:innenorientierte Methoden",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/sb1/v10.json",
+    "material/sb1-v10.k.txt"
+   ],
+   "grund": "16 Karten, 12 Fragen, 11 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T09:48"
   }
  }
 }

@@ -1,68 +1,116 @@
 {
- "quelle": "64d0c6a6b8838a21",
+ "quelle": "ec4b1435b0f6d7a0",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.6-flash",
+ "erstellt": "2026-12-17",
+ "modell": "gemini-flash-latest",
  "zweit": "cloudflare/gpt-oss-120b",
- "entfernt": 2,
+ "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Was ist ein Bildungssystem?",
-   "kurz": "Ein Bildungssystem umfasst alle Einrichtungen für Lernen und Ausbildung in einem Staat. Dazu gehören Kindergärten, Grundschulen, weiterführende Schulen und Universitäten. Es ist wichtig zu verstehen, wie diese Teile zusammenhängen und wer darin Entscheidungen trifft. In Staaten mit verschiedenen politischen Ebenen ist der Aufbau oft sehr komplex.",
-   "beispiel": "Ein Kind besucht zuerst den Kindergarten, wechselt dann in die Grundschule und geht später auf eine weiterführende Schule.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Dieser Abschnitt fasst die grundlegenden Themen zusammen, mit denen Bildungssysteme wissenschaftlich beschrieben und verglichen werden. Dazu gehören die genaue Definition eines Bildungssystems sowie die drei zentralen Vergleichsbereiche: die Bildungsbeteiligung, die Ausgaben und die Steuerung. Zudem werden historische Entwicklungen wie der Ausbau der Schulen und die Besonderheiten Deutschlands im internationalen Vergleich festgehalten.",
+   "beispiel": "Um Schulen weltweit zu vergleichen, schaut man sich an, wer überhaupt zur Schule geht, wie viel Geld für Gebäude und Lehrkräfte bereitsteht und wer die Regeln festlegt.",
    "begriffe": [
     {
      "begriff": "Bildungssystem",
-     "einfach": "Das Gefüge aller Bildungsinstitutionen wie Schulen und Hochschulen innerhalb eines Staates."
+     "einfach": "Das gesamte Netzwerk aller Einrichtungen für das Lernen in einem Staat, von der Kita bis zur Hochschule."
     },
     {
-     "begriff": "Mehrebenensystem",
-     "einfach": "Ein politisches System, in dem Entscheidungen auf mehreren Ebenen wie dem Gesamtstaat und den Bundesländern getroffen werden."
+     "begriff": "Governance",
+     "einfach": "Die Steuerung und Organisation von Bildungseinrichtungen durch Regeln, Gesetze und Verantwortlichkeiten."
+    },
+    {
+     "begriff": "Bildungsexpansion",
+     "einfach": "Die historische Entwicklung, dass über Jahrzehnte immer mehr Menschen immer länger und höherwertig ausgebildet werden."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "1. Enrollment: Bildungsexpansion",
-   "kurz": "Über die Jahrzehnte haben immer mehr Menschen weltweit höhere Bildungsabschlüsse erworben. Diesen Trend nennt man Bildungsexpansion, was das Wachstum von Bildungschancen bedeutet. Gleichzeitig verändert sich der Arbeitsmarkt hin zu einer Wissensgesellschaft, in der Berufe vor allem geistige Arbeit erfordern. In einigen Ländern wie Deutschland spielt neben der Hochschule auch die duale Ausbildung in Betrieb und Schule eine wichtige Rolle.",
-   "beispiel": "Vor vielen Jahrzehnten beendeten die meisten Menschen ihre Ausbildung nach der Volksschule, während heute immer mehr Jugendliche an einer Universität studieren.",
+   "titel": "Was ist ein Bildungssystem?",
+   "kurz": "Ein Bildungssystem umfasst das gesamte Gefüge aller Bildungsinstitutionen innerhalb eines Staates, also Kindergärten, Schulen, Hochschulen und Ausbildungsstätten. In einem Mehrebenensystem, bei dem Macht auf verschiedene politische Ebenen wie Bund und Bundesländer aufgeteilt ist, ist die Struktur besonders vielschichtig. Um solche Systeme zu vergleichen, nutzt man vor allem drei Dimensionen: die Teilhabe am Unterricht, die Finanzierung und die Organisationsform.",
+   "beispiel": "Weil in Deutschland die 16 Bundesländer für die Schulen zuständig sind, gibt es im Grunde 16 verschiedene Systeme mit eigenen Lehrplänen unter einem gemeinsamen Dach.",
    "begriffe": [
     {
+     "begriff": "Mehrebenensystem",
+     "einfach": "Ein politischer Aufbau, bei dem Entscheidungen auf verschiedenen Stufen getroffen werden, zum Beispiel vom Staat, von Bundesländern und von Gemeinden."
+    },
+    {
      "begriff": "Enrollment",
-     "einfach": "Die Zahl oder Quote der Personen, die in eine Bildungseinrichtung eingeschrieben sind."
+     "einfach": "Die Quote oder Zahl der angemeldeten Lernenden an Schulen und Universitäten."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "1. Enrollment: Bildungsexpansion",
+   "kurz": "Weltweit wuchs die Bildungsbeteiligung schrittweise an, sodass heute viel mehr Menschen höhere Bildungsabschlüsse besitzen als früher. Erst bauten die Staaten im 19. Jahrhundert die Grundschulen aus, im 20. Jahrhundert die weiterführenden Schulen und schließlich die Universitäten. Gleichzeitig wandelte sich der Arbeitsmarkt hin zu Dienstleistungen und Wissen, wobei Deutschland erst spät die Hochschulen öffnete und stark auf die betrieblich-schulische Ausbildung setzt.",
+   "beispiel": "Früher arbeiteten Jugendliche oft direkt nach der Volksschule in einer Fabrik, während heute eine mehrjährige Berufsausbildung oder ein Studium der Normalfall sind.",
+   "begriffe": [
+    {
+     "begriff": "Tertiarisierung",
+     "einfach": "Die Verschiebung von Arbeitsplätzen aus der Industrie hin zum Dienstleistungssektor sowie das Wachstum der höheren Bildung an Universitäten."
     },
     {
-     "begriff": "Bildungsexpansion",
-     "einfach": "Die historische Entwicklung, dass immer mehr Menschen immer höhere Bildungsabschlüsse machen."
-    },
-    {
-     "begriff": "Duale Ausbildung",
-     "einfach": "Eine Berufsausbildung, die kombiniert im Betrieb und in der Berufsschule stattfindet."
+     "begriff": "duale Ausbildung",
+     "einfach": "Ein Ausbildungsweg, bei dem Fachkräfte gleichzeitig in einem Betrieb praktisch arbeiten und in der Berufsschule theoretisches Wissen lernen."
     }
    ]
   },
   {
    "id": "u4",
+   "titel": "2. Bildungsausgaben",
+   "kurz": "Staaten finanzieren ihr Bildungswesen mit öffentlichen Geldern, während Familien und Unternehmen private Mittel beisteuern. Ausgabendaten lassen sich zwar leicht messen, doch mehr Geld führt nicht automatisch zu besseren Lernerfolgen an den Schulen. Fast überall auf der Welt zahlt der Staat den Großteil der Bildungskosten, gibt aber gleichzeitig noch viel größere Summen für Renten aus.",
+   "beispiel": "Eine Gemeinde baut ein modernes Schulgebäude aus Steuergeldern, während Eltern die Hefte und Stifte für ihre Kinder selbst kaufen müssen.",
+   "begriffe": [
+    {
+     "begriff": "Bildungsausgaben",
+     "einfach": "Das gesamte Geld, das vom Staat oder von Privatpersonen für Schulen, Unis und Kitas ausgegeben wird."
+    },
+    {
+     "begriff": "Wohlfahrtsstaat",
+     "einfach": "Ein Staat, der sich durch Gesetze und Gelder um die soziale Sicherheit und das Wohlergehen seiner Bürgerinnen und Bürger kümmert."
+    }
+   ]
+  },
+  {
+   "id": "u5",
    "titel": "3. Governance: Wie wird Bildung gesteuert?",
-   "kurz": "Governance bezeichnet die Steuerung und Organisation des gesamten Bildungssystems. Dazu gehört das Tracking, also die Einteilung von Schulkindern auf verschiedene Schulformen nach ihrer Leistung. Ebenso gehört dazu die Privatisierung, bei der private Anbieter Schulen betreiben. Je früher Kinder auf getrennte Schulen verteilt werden, desto stärker hängt der Schulerfolg vom Elternhaus ab.",
-   "beispiel": "Schülerinnen und Schüler werden nach der Grundschule auf unterschiedliche Schulformen wie Gymnasium oder Gesamtschule verteilt.",
+   "kurz": "Die Steuerung von Bildung entscheidet darüber, nach welchen Regeln Schulen arbeiten und wer die Macht über Entscheidungen hat. Ein zentraler Punkt ist das Tracking, also die Aufteilung der Kinder auf unterschiedliche Schulformen nach ihrer Leistung. Je früher diese Trennung stattfindet, desto stärker bestimmt die Herkunft der Familie den späteren Schulerfolg, was die soziale Ungleichheit verfestigt.",
+   "beispiel": "Nach der vierten Klasse wechseln einige Kinder auf ein Gymnasium und andere auf eine Haupt- oder Realschule, wodurch sie früh getrennt werden.",
    "begriffe": [
     {
      "begriff": "Tracking",
-     "einfach": "Die Zuordnung von Schülerinnen und Schülern zu unterschiedlichen Bildungsgängen oder Schulformen nach ihrer Leistung."
-    },
-    {
-     "begriff": "Privatisierung",
-     "einfach": "Die Bereitstellung und Finanzierung von Bildung durch private Organisationen statt durch den Staat."
-    },
-    {
-     "begriff": "Schulautonomie",
-     "einfach": "Die Freiheit einer einzelnen Schule, eigene Entscheidungen selbstständig zu treffen."
+     "einfach": "Die Einteilung von Schülerinnen und Schülern in verschiedene Bildungsgänge anhand ihrer schulischen Noten oder Leistungen."
     },
     {
      "begriff": "Föderalismus",
-     "einfach": "Die in der Verfassung verankerte Verteilung von Aufgaben und Macht an regionale Teilstaaten."
+     "einfach": "Eine staatliche Ordnung, in der einzelne Regionen oder Bundesländer eigene Rechte haben und wichtige Aufgaben wie die Schulpolitik selbst bestimmen."
+    },
+    {
+     "begriff": "Schulautonomie",
+     "einfach": "Das Recht einer einzelnen Schule, eigene Entscheidungen vor Ort selbstständig zu treffen."
+    },
+    {
+     "begriff": "Privatisierung",
+     "einfach": "Die Übertragung von Aufgaben oder Einrichtungen weg vom Staat hin zu privaten Trägern oder Unternehmen."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Deutschland im Vergleich (Folie 47–53)",
+   "kurz": "In Deutschland gilt für Primar- und Sekundarschulen eine Schulpflicht, weshalb fast alle Kinder diese Schulen besuchen, während die Hochschulquote im Mittelfeld liegt. Die Finanzierung erfolgt fast ausschließlich durch den Staat, fällt im internationalen Vergleich aber eher gering aus. Typisch für Deutschland sind die Bildungshoheit der einzelnen Bundesländer und die sehr frühe Trennung der Kinder nach der Grundschulzeit.",
+   "beispiel": "Weil Bildung in Deutschland Sache der Bundesländer ist, schreibt ein Grundschulkind in Bayern oft ganz andere Prüfungen als ein Grundschulkind in Hessen.",
+   "begriffe": [
+    {
+     "begriff": "Bildungsföderalismus",
+     "einfach": "Die Regelung in Deutschland, nach der jedes Bundesland selbst über seine Schulgesetze und Lehrpläne bestimmt."
+    },
+    {
+     "begriff": "freier Trägerschaft",
+     "einfach": "Die Leitung einer Schule durch nicht-staatliche Organisationen wie Kirchen, Vereine oder private Träger."
     }
    ]
   }

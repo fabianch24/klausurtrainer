@@ -1,104 +1,156 @@
 {
- "quelle": "8314fa134f8c20f4",
+ "quelle": "ea1701f11a89a5b8",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.5-flash",
- "zweit": "cloudflare/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "cloudflare/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Warum unterscheiden sich Bildungssysteme?",
-   "kurz": "Verschiedene Länder haben ganz unterschiedlich aufgebaute Bildungssysteme. Deutschland schickt Kinder zum Beispiel schon mit zehn Jahren auf verschiedene Schulformen, während Schweden das erst mit 16 Jahren tut. Welches System ein Land hat, liegt an wirtschaftlichen Entwicklungen, beteiligten Gruppen und bestehenden Regeln.",
-   "beispiel": "Während in Schweden traditionell die Hälfte aller Kinder eine Kita besucht, waren es in Deutschland früher nur etwa zehn Prozent.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In der Klausur musst du die drei Erklärungsfaktoren für Bildungssysteme kennen: sozio‑ökonomische Faktoren (Einflüsse wie Wohlstand und Demographie), politische Akteure (z. B. Parteien, Lehrergewerkschaften, Kirchen) und Institutionen (z. B. Wahlsysteme, Mehrebenensysteme). Diese Faktoren bestimmen, warum Bildungssysteme in verschiedenen Ländern unterschiedlich aussehen. Sie helfen zu verstehen, welche Kräfte Bildungspolitik prägen.",
+   "beispiel": "Ein Land mit hoher Wirtschaftskraft und einem proportional‑repräsentativen Wahlsystem investiert mehr in Schulen als ein Land mit geringem Wohlstand und Mehrheitswahl.",
    "begriffe": [
     {
-     "begriff": "Tracking",
-     "einfach": "Das Aufteilen von Schülerinnen und Schülern auf verschiedene Schulformen nach Leistung."
+     "begriff": "sozio‑ökonomische Faktoren",
+     "einfach": "Einflüsse aus Wirtschaft und Gesellschaft, zum Beispiel Wohlstand und Bevölkerungsstruktur."
     },
     {
-     "begriff": "Akademisierung",
-     "einfach": "Der Trend, dass immer mehr Menschen an einer Hochschule studieren statt eine Lehre zu machen."
+     "begriff": "politische Akteure",
+     "einfach": "Personen oder Gruppen, die Bildungspolitik gestalten, etwa Parteien oder Gewerkschaften."
+    },
+    {
+     "begriff": "Institutionen",
+     "einfach": "Regeln und Strukturen, die das politische Handeln leiten, zum Beispiel das Wahlsystem."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "1. Sozio-ökonomische Faktoren",
-   "kurz": "Wirtschaft und Gesellschaft beeinflussen, wie viel Geld für Schulen da ist und was Kinder lernen müssen. Ein reicher Staat kann mehr Steuern einnehmen und dadurch mehr Geld für Bildung ausgeben. Gleichzeitig verändert Technik die Arbeitswelt, weshalb zum Beispiel immer mehr Frauen erwerbstätig sind und Kinderbetreuung brauchen.",
-   "beispiel": "Weil der Staat durch eine gute Wirtschaft hohe Steuereinnahmen hat, kann er neue Kitas bauen und mehr Lehrkräfte einstellen.",
+   "titel": "Warum unterscheiden sich Bildungssysteme?",
+   "kurz": "Bildungssysteme unterscheiden sich, weil Länder verschiedene historische und aktuelle Bedingungen haben. Das Beispiel Deutschland und Schweden zeigt Unterschiede bei Kita‑Nutzung, frühem oder spätem Tracking (Frühzeitige oder späte Aufteilung nach Schulformen), dualer bzw. schulischer Berufsbildung, Akademisierung und Bildungsausgaben. Die drei Gruppen von Erklärungen – sozio‑ökonomische Faktoren, politische Akteure und Institutionen – fassen die wichtigsten Einflussgrößen zusammen.",
+   "beispiel": "In Schweden gehen mehr Kinder in die Kita und das Schultrennen (Tracking) erfolgt erst mit 16 Jahren, während in Deutschland nur wenige Kinder Kita‑Besuch haben und das Tracking bereits mit 10 Jahren beginnt.",
    "begriffe": [
     {
-     "begriff": "Wagner's law",
-     "einfach": "Die Theorie, dass höherer Wohlstand zu mehr staatlichen Einnahmen und somit zu höheren Bildungsausgaben führt."
+     "begriff": "Demographie",
+     "einfach": "Analyse von Alter, Geburten, Geschlecht und Migration der Bevölkerung."
     },
     {
-     "begriff": "Henne-Ei-Problem",
-     "einfach": "Die Schwierigkeit herauszufinden, ob Wohlstand mehr Bildung erzeugt oder Bildung zu mehr Wohlstand führt."
+     "begriff": "Tracking",
+     "einfach": "Frühe oder späte Aufteilung von Schülerinnen und Schülern in verschiedene Schultypen."
     },
     {
-     "begriff": "Effizienztheorie",
-     "einfach": "Die Annahme, dass Staaten im internationalen Wettbewerb Ausgaben wie Bildungsgelder senken, um Unternehmen anzulocken."
+     "begriff": "duales Ausbildungssystem",
+     "einfach": "Kombination von betrieblicher Ausbildung und schulischer Bildung."
     },
     {
-     "begriff": "Kompensationstheorie",
-     "einfach": "Die Annahme, dass Staaten Bildungsausgaben erhöhen, um der Bevölkerung Schutz vor weltweiten Unsicherheiten zu bieten."
+     "begriff": "Akademisierung",
+     "einfach": "Früher und stärkeres Angebot von Hochschulbildung."
+    },
+    {
+     "begriff": "Bildungsausgaben",
+     "einfach": "Geld, das ein Staat für Schulen, Kitas und Hochschulen ausgibt."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "2. Politische Akteure",
-   "kurz": "Politische Gruppen entscheiden mit, wie Bildung organisiert wird. Linke Parteien möchten oft spätere Schulaufteilungen und kostenfreie Bildung, während Gewerkschaften oder Kirchen eigene Interessen vertreten. Auch internationale Organisationen nehmen Einfluss, indem sie Länder miteinander vergleichen.",
-   "beispiel": "Eine linke Regierung beschließt, Kitas gebührenfrei zu machen und mehr Gesamtschulen einzurichten.",
+   "titel": "1. Sozio-ökonomische Faktoren",
+   "kurz": "Sozio‑ökonomische Faktoren umfassen Demographie (Zahl der Schülerinnen und Schüler und Erwerbstätigen), wirtschaftlichen Wohlstand (Wagner's law: Mehr Wohlstand → höhere Staatseinnahmen → mehr Geld für Bildung) und technologischen Wandel (Industrialisierung, De‑Industrialisierung, Digitalisierung). Das Henne‑Ei‑Problem beschreibt, dass Bildung und Wirtschaft sich gegenseitig beeinflussen, sodass die Kausalität schwer zu bestimmen ist. Globalisierung kann über die Effizienztheorie (Staat senkt Ausgaben) oder die Kompensationstheorie (Staat erhöht Ausgaben) wirken, und die steigende Frauenerwerbstätigkeit verändert Bildungsnachfrage und -angebot.",
+   "beispiel": "Durch die zunehmende Digitalisierung benötigen Unternehmen mehr Fachkräfte mit IT‑Kenntnissen, sodass Schulen verstärkt Programmierkurse anbieten.",
    "begriffe": [
     {
-     "begriff": "Parteiendifferenztheorie",
-     "einfach": "Die Idee, dass unterschiedliche politische Parteien wegen ihrer Überzeugungen auch eine unterschiedliche Politik machen."
+     "begriff": "Demographie",
+     "einfach": "Direkter Einfluss über die Zahl der Lernenden und indirekter über politische Einstellungen."
     },
     {
-     "begriff": "Salienz",
-     "einfach": "Die Wichtigkeit oder Aufmerksamkeit, die ein bestimmtes Thema in der Öffentlichkeit gerade hat."
+     "begriff": "Wagner's law",
+     "einfach": "Theorie, dass reicheres Land mehr Steuern erhebt und deshalb mehr für Bildung ausgibt."
     },
     {
-     "begriff": "Soft Power",
-     "einfach": "Einflussnahme ohne Gesetze oder Zwang, zum Beispiel nur durch Empfehlungen und Vergleiche."
+     "begriff": "Henne‑Ei‑Problem",
+     "einfach": "Schwierigkeit zu entscheiden, ob Bildung das Wachstum verursacht oder umgekehrt."
+    },
+    {
+     "begriff": "Routinisierbarkeit",
+     "einfach": "Wie stark Arbeitsaufgaben automatisierbar sind; sinkt bei mittleren Qualifikationen."
+    },
+    {
+     "begriff": "Globalisierung",
+     "einfach": "Weltweite Verflechtung von Wirtschaft, Kultur und Politik, die Bildungsbedarfe ändert."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "3. Institutionen: die „Spielregeln“ der Politik",
-   "kurz": "Die festen Regeln eines Landes bestimmen, wie schnell sich Schulsysteme verändern können. Wenn Macht aufgeteilt ist, entstehen oft regionale Unterschiede und Verhandlungen dauern länger. Zudem behält ein Staat alte Traditionen oft bei, weil Veränderungen mühsam sind.",
-   "beispiel": "In Deutschland regeln die einzelnen Bundesländer ihre Schulen selbst, weshalb sich die Schulsysteme zwischen Bayern und Berlin unterscheiden.",
+   "titel": "2. Politische Akteure",
+   "kurz": "Politische Akteure bestimmen die Bildungspolitik durch unterschiedliche Interessen. Die Parteiendifferenztheorie sagt, dass linke Parteien mehr Geld für frühkindliche Bildung, späteres Tracking und geringere Studiengebühren wollen, während rechte Parteien andere Schwerpunkte setzen. Öffentliche Meinung kann indirekt über Parteien (Repräsentation) oder direkt über Responsivität wirken, abhängig von der Salienz (Wichtigkeit) des Themas. Lehrergewerkschaften, Kirchen und internationale Organisationen (z. B. OECD, UNESCO) beeinflussen ebenfalls Reformen und Finanzierungen.",
+   "beispiel": "Eine linke Partei führt höhere Kita‑Gebühren für wohlhabende Familien ein, um mehr Mittel für benachteiligte Kinder zu erhalten.",
    "begriffe": [
     {
-     "begriff": "Mehrebenensysteme",
-     "einfach": "Politisches System, bei dem Vertretungen auf verschiedenen Stufen wie Bund und Bundesländern gemeinsam entscheiden."
+     "begriff": "Parteiendifferenztheorie",
+     "einfach": "Erklärung, dass Parteien wegen unterschiedlicher Ideologien unterschiedliche Bildungsziele verfolgen."
     },
     {
-     "begriff": "Korporatismus",
-     "einfach": "Die Zusammenarbeit von Staat, Arbeitgeberverbänden und Gewerkschaften bei der politischen Steuerung."
+     "begriff": "öffentliche Meinung",
+     "einfach": "Einstellungen der Bevölkerung, die Politiker beeinflussen können."
     },
     {
-     "begriff": "Pfadabhängigkeit",
-     "einfach": "Das Phänomen, dass einmal getroffene Entscheidungen nur sehr schwer wieder verändert werden können."
+     "begriff": "Salienz",
+     "einfach": "Wie wichtig ein Thema für die Bevölkerung wahrgenommen wird."
+    },
+    {
+     "begriff": "Lehrergewerkschaften",
+     "einfach": "Vertreter der Lehrkräfte, die über Gehälter und Schulformen mitentscheiden."
+    },
+    {
+     "begriff": "internationale Organisationen",
+     "einfach": "Globale Institutionen wie OECD oder UNESCO, die Bildungsstandards vergleichen und Empfehlungen geben."
     }
    ]
   },
   {
    "id": "u5",
-   "titel": "Weitere Folieninhalte",
-   "kurz": "Die Zusammensetzung der Bevölkerung und Arbeitsmarktregeln prägen Schulen stark. Die Demographie zeigt auf, wie viele Kinder überhaupt in die Schule gehen werden. Der Korporatismus wiederum regelt, wie Betrieb und Staat bei einer Ausbildung zusammenarbeiten.",
-   "beispiel": "Wenn in einer Stadt immer weniger Kinder geboren werden, müssen dort in den Folgejahren Grundschulen geschlossen werden.",
+   "titel": "3. Institutionen: die „Spielregeln“ der Politik",
+   "kurz": "Institutionen sind die „Spielregeln“ der Bildungspolitik. Mehrebenensysteme verteilen Zuständigkeiten auf nationale, regionale und supranationale Ebenen und erzeugen mehr Ungleichheit und Wettbewerb. Korporatismus bedeutet, dass Staat, Gewerkschaften und Arbeitgeber zusammen Entscheidungen treffen – das erklärt die duale Ausbildung. Pfadabhängigkeit beschreibt, dass einmal etablierte Institutionen schwer zu ändern sind, weil sie positive Rückkopplungen erzeugen. Das Wahlsystem (Verhältniswahl oder Mehrheitswahl) beeinflusst, ob ein Mehrparteiensystem mit Koalitionen oder ein Zweiparteiensystem entsteht.",
+   "beispiel": "In einem Land mit Korporatismus verpflichten Unternehmen die Ausbildung von Lehrlingen, während die Gewerkschaften auf höhere Löhne verzichten und der Staat die Prüfungen standardisiert.",
    "begriffe": [
     {
-     "begriff": "Demographie",
-     "einfach": "Die wissenschaftliche Untersuchung der Entwicklung und Struktur einer Bevölkerung."
+     "begriff": "Mehrebenensysteme",
+     "einfach": "Verteilung von Zuständigkeiten auf verschiedene Regierungsebenen (national, regional, supranational)."
     },
     {
      "begriff": "Korporatismus",
-     "einfach": "Das Zusammenwirken von Regierung, Gewerkschaften und Arbeitgebern zur gemeinsamen Ausbildungssteuerung."
+     "einfach": "Kooperative Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften bei politischen Entscheidungen."
+    },
+    {
+     "begriff": "Pfadabhängigkeit",
+     "einfach": "Einmal getroffene institutionelle Entscheidungen erschweren spätere Änderungen."
+    },
+    {
+     "begriff": "Wahlsysteme",
+     "einfach": "Regeln, nach denen Stimmen in Sitze umgewandelt werden, z. B. Verhältniswahl oder Mehrheitswahl."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Zusätzliche Folien vertiefen die Bedeutung von Demographie (Altersstruktur, Geburten, Migration) und Korporatismus (gemeinsame Steuerung von Ausbildung durch Staat, Arbeitgeber und Gewerkschaften). Demographische Veränderungen beeinflussen die Zahl der Lernenden und die politische Stimmung. Korporatismus erklärt, warum die duale Ausbildung nur in Ländern mit enger Zusammenarbeit dieser drei Akteure existiert.",
+   "beispiel": "Ein Land mit starkem Bevölkerungsrückgang hat weniger Schülerinnen und Schüler, was zu kleineren Klassen und veränderten Finanzierungsbedarfen führt.",
+   "begriffe": [
+    {
+     "begriff": "Demographie",
+     "einfach": "Studium von Bevölkerungsentwicklung, z. B. Alter, Geburtenrate, Migration."
+    },
+    {
+     "begriff": "Korporatismus",
+     "einfach": "System, in dem Staat, Arbeitgeber und Gewerkschaften gemeinsam Politik gestalten, besonders im Ausbildungsbereich."
+    },
+    {
+     "begriff": "duale Ausbildung",
+     "einfach": "Kombination aus betrieblicher Ausbildung und schulischer Bildung, typisch für korporatistische Systeme."
     }
    ]
   }

@@ -1,0 +1,348 @@
+## F1
+Syntax II
+Tutorium „Einsemestrige Einführung in die Sprachwissenschaft“
+Sommersemester 2026
+
+## F2
+Fragen?
+
+## F3
+Wiederholung
+
+• Was ist eine Konstituente?
+• Handelt es sich bei der unterstrichenen Wortfolge um eine
+ Konstituente?
+Sie hat ein Geschenk für ihre Mutter gekauft.
+• Was ist Valenz?
+• Welche (quantitative) Valenz haben die folgenden Verben:
+ beschenken, lachen, stürmen, vorstellen.
+
+## F4
+Nicht alle Tests funktionieren immer, aber
+
+ Konstituententests mindestens drei müssen bestanden werden
+
+ Ersetzungsprobe • was ersetzet werden kann mit einer anderen Konstituente > Konstituente
+
+ Pronominalisierungstest • Was mit einem Pronomen ersetzt werden kann >Konstituente
+
+ Weglassprobe/Tilgungstest • Was weggelassen werden kann > Konstituente
+
+ Frageprobe • Was erfragt werden kann mit einem Fragepronomen > Konstituente
+
+ Koordinationstest • Was mit einem gleichwertigen Element koordiniert (und-Konjunktion) werden kann
+
+Verschiebeprobe (Permutation) • Was im Satz verschoben werden kann > Konstituente
+
+ (Topikalisierung) • Was im Satz and die erste Stelle im Satz verschoben werden kann > Konstituente
+ 4
+
+## F5
+Konstituente
+
+• Syntaktische Gliederungseinheit
+• Ist eine kohärente Wortgruppe mit Bedeutung oder syntaktischer Funktion
+• Kann aus einzelnen Wörtern oder mehreren zusammenhängenden bestehen
+• Jedes einzelne Wort auch immer eine Konstituente und jeder Satz eine
+ komplexe Konsitutente
+
+Wie lassen sich Konstituenten ermitteln?
+Mithilfe von Konstituententests!
+
+ 5
+
+## F6
+Konstituentenklassifikation
+• Wortarten und Distributionen von Konstituenten sollten bestimmt werden, um
+ Abfolgeregularitäten festhalten zu können.
+• Fragen zur Analyse:
+ • Was für ein Element ist X?
+ • Welche Aufgabe hat X im Satz?
+• Jedes Wort in einem Satz hat eine Wortart/morphosyntaktische Kategorie, die die
+ Phrase bestimmen kann, in der das Wort vorkommt
+• > Wörter projizieren ihre Eigenschaften auf eine Phrase und bilden den Kopf
+ (Nomen > Nominalphrase, Adverben > AdvPhrase)
+• Was problemlos austauschbar ist, besitzt dieselbe Distribution > lässt sich
+ desselben Phrasentyps zuordnen
+• Konstituenten haben Satzgliedfunktionen (Subjekt, Prädikat, Adverb…) [und andere
+ syntaktische Rollen (Argument, Modifikator…)]
+ 6
+
+## F7
+Konstituentenklassifikation - Phrasen
+
+ 7
+
+## F8
+Konstituentenklassifikation -
+ Satzgliedfunktionen
+
+ 8
+
+## F9
+Schlüsselbegriffe
+• Valenz
+ • Fähigkeit, Konstituenten (auch: Argumente) einzufordern/an sich zu binden, um einen
+ grammatischen Satz bilden zu können. Können transitiv (2), intransitiv (1), ditransitiv(3)
+ und nullwertig sein(nur ein Expletivum)
+• Regens
+ • Element, das eine Valenz, bzw. bestimmte Konstituenten/Ergänzungen fordert
+• Dependens
+ • Erfordertes, bzw. abhängiges Element, das sich nach den Anforderungen des Regens
+ richtet.
+• Argument
+ • Obligatorische Konstituente; Dependens; wenn sie ausgelassen werden, wird der Satz
+ ungrammatisch, ist ergänzend
+• Modifikator
+ • Fakultative Konstituente; können ausgelassen werden, wobei der Satz weiterhin
+ grammatisch bleibt; dienen der näheren Beschreibung. Es können theoretisch unendlich
+ wiederholt werden (sind iterierbar). Als Satzglieder: Adverbiale (beschreiben Verb näher,
+ VP Ebene) und Attribute (beschreiben Nomen näher, NP-Ebene) 9
+
+## F10
+Aufgaben
+ Aufgabe
+1. Wie viele Argumente benötigen die jeweiligen Verben? - schlafen,
+ verheimlichen, vorstellen, unterstützen. Fallen Ihnen noch weitere
+ Beispiele ein?
+2. Welche Wörter oder Wortarten erfordern wie Verben noch
+ bestimmte Ergänzungen? Nennen Sie Beispiele.
+3. Bestimmen Sie die Modifikatoren in den folgenden Sätzen:
+ 1. Tom streicht das Haus seiner besten Freundin rot.
+ 2. Es schneit in der Nacht.
+ 3. Sie besuchen gerne die Universität Frankfurts.
+
+ 10
+
+## F11
+Aufgaben
+ Aufgabe
+1. Wie viele Argumente benötigen die jeweiligen Verben? - schlafen,
+ verheimlichen, vorstellen, unterstützen. Fallen Ihnen noch weitere Beispiele
+ ein?
+ • Intransitiv: schlafen
+ • Transitiv: unterstützen, verheimlichen
+ • Ditransitiv: vorstellen
+2. Welche Wörter oder Wortarten erfordern wie Verben noch bestimmte
+ Ergänzungen? Nennen Sie Beispiele.
+ • Bspw. Präpositionen, Relationsnomen (Neffe, Onkel… > nur möglich als bspw. ‚Er ist
+ Toms Bruder‘; ‚er ist mein Bruder‘
+3. Bestimmen Sie die Modifikatoren in den folgenden Sätzen:
+ 1. Tom streicht das Haus seiner besten Freundin rot.
+ 2. Es schneit in der Nacht.
+ 3. Sie besuchen gerne die Universität Frankfurts.
+ 11
+
+## F12
+Zusammenfassung
+• Die Syntax beschreibt ein Regelsystem, aus dem wir aus kleineren Einheiten
+ grammatische Sätze einer Sprache ableiten können
+• Konstituenten sind Wortgruppen in Sätzen, die sich über Konstituententests
+ bestimmen lassen.
+• Konstituenten lassen sich auf unterschiedliche Weise klassifizieren – in
+ verschiedene Kategorien (Nominalphrase, Verbalphrase… die Wortart projiziert
+ den Kopf), Satzglieder (Subjekte, Prädikate…) einteilen.
+• Valenz beschreibt die Fähigkeit, Konstituenten an sich zu binden. Verben
+ können intransitiv, transitiv, ditransitiv, nullwertig sein.
+• Argumente sind erforderte Konstituenten, Modifikatoren (Attribute, Adverbien)
+ sind dagegen immer auslassbar.
+ 12
+
+## F13
+Syntax: Sitzung 2
+
+ 13
+
+## F14
+Lernziele
+Nach dieser Sitzung könnt ihr:
+• Erkennen, dass und wie neben der quantitativen Valenz auch die
+ Grammatikalität und die Akzeptabilität eines Satzes beeinflussen.
+• Die Felder des topologischen Feldermodells benennen.
+• Sätze ins topologische Feldermodell einfügen.
+• Die Drach‘schen Regeln erläutern und die beiden Prozesse
+ aufzählen und aufzeichnen, die für die Ableitung anderer
+ Satzstrukturen relevant sind.
+
+ 14
+
+## F15
+Aufgabe
+• Was fällt Ihnen auf, wenn Sie sich die folgenden Sätze anschauen?
+1. Sie kocht die Nudeln in dem Topf.
+2. Sie kocht der Nudeln in des Topfs.
+3. Sie kocht den Topf in den Nudeln.
+
+ 15
+
+## F16
+Quantitative Valenz Qualitative Valenz
+• Wie viele Konstituenten werden • Welche Eigenschaften/Qualitäten
+ benötigt, damit der Satz müssen die Konstituenten
+ grammatisch ist? erfüllen, damit der Satz
+Bspw. bei Verben: grammatisch ist?
+ intransitiv (einwertig) • Welchen Kasus nehmen sie an?
+ Transitiv (zweiwertig) • Welche thematischen Rollen?
+ Ditransitiv (dreiwertig) • Argument muss semantisch zum
+ nullwertig Regens passen
+ Hängt von den Rektionsanforderung des Regens ab
+ Rektion: Rektion ist die Fähigkeit von Wörtern, die Form
+ von Wörtern bzw. Wortgruppen zu bestimmen 16
+
+## F17
+Sätze
+• Definieren Sie den Unterschied zwischen:
+1. Hauptsatz und Nebensatz und Matrixsatz
+2. Parataxe und Hypotaxe
+Nutzen Sie den folgenden Satz als Hilfe.
+Sie kennt den Mann, der sie gestern, als sie von der Party kam, heim
+gefahren hat.
+
+ 17
+
+## F18
+Sätze
+Hauptsatz: unabhängiger Satz, kann alleine stehen wie ‚Sie kennt den Mann.‘
+Nebensatz: kann nicht alleine stehen, hängt von einem anderen Satz (dem
+Matrixsatz) ab
+Matrixsatz: Satzteil, der einem anderen Satz syntaktisch höher geordnet ist.
+Kann Haupt- oder Nebensatz sein. Im unteren Beispiel ist ‚Sie kennt den
+Mann‘ der Matrixsatz für ‚der sie gestern heim gefahren hat‘. ‚Der sie gestern
+heim gefahren hat‘ ist aber zugleich selbst ein Matrixsatz, denn in ihn ist ‚als
+sie gestern von der Party kam‘ eingebettet.
+Sie kennt den Mann, der sie gestern, als sie von der Party kam, heim
+gefahren hat.
+
+ 18
+
+## F19
+Sätze
+Parataxe: Reihung von Hauptsätzen. Sind gleichberechtigt und
+nebeneinander angeordnet.
+Hypotaxe: Satzgebilde, das auch Nebensätze und damit
+Abhängigkeitsverhältnisse enthält, wie in: ‚Sie kennt den Mann, der sie
+gestern, als sie von der Party kam, heim gefahren hat.‘
+
+ 19
+
+## F20
+Konstituentenklassifikation
+
+Ganze Nebensätze können syntaktische Funktionen
+übernehmen und auch Satzglieder in Matrixsätzen stellen
+ 20
+
+## F21
+Sätze
+
+1. Sie kennt den Mann, der sie gestern, als sie von der Party kam,
+ heim gefahren hat.
+2. Mich nervt, dass er mich versetzt hat.
+
+ 21
+
+## F22
+Sätze
+1. Sie kennt den Mann, der sie gestern, als sie von der Party kam,
+ heim gefahren hat.
+ • ‚der sie gestern heim gefahren hat‘ > Attributivsatz
+ • ‚als sie gestern von der Party kam‘ > Adverbialsatz
+2. Mich nervt, dass er mich versetzt hat.
+ • ‚dass er mich versetzt hat‘ > Subjektsatz
+
+ 22
+
+## F23
+Topologisches Feldermodell
+
+(Deutsche und niederländische) Sätze lassen sich mithilfe des
+topologischen Feldermodells analysieren. Zeichnen Sie die einzelnen
+Felder ein und benennen Sie ihre Aufgaben, bzw. welche Elemente
+oder Regeln ihnen zugeordnet sind.
+
+ 23
+
+## F24
+Vorfeld linke Mittelfeld rechte Nachfeld
+ Satzklammer Satzklammer
+Nur eine - Im Alle anderen - Infinites Verb Meist nur
+Konstituente Deklarativsatz, Konstituenten, die oder verbale Nebensätz
+Im Imperativsatz, weder verbal noch Teile (bspw. e oder
+Hauptsatz: Fragesatz: Konjunktionen sind, auch Partikel) Adverbiale
+immer Finites Verb können hier in freier - Nebensatz:
+besetzt. - Im Nebensatz: Wortstellung stehen Finites Verb hier
+In anderen Subordinierend (es gibt aber auch statt in RSK
+Satzarten e Konjunktion bestimme - Verbalkomplex
+auch leer, Nur eine Präferenzen der
+außer sie Konstituente Reihenfolge).
+beginnen mit
+einem Das topologische Feldermodell ist nur für das Deutsche (und
+Pronomen Niederländische) ausgelegt.
+(Relativsatz Bei manchen Sätzen stößt es auch auf seine Grenzen > nicht perfekt
+bspw.) 24
+
+## F25
+Aufgabe
+• Fügen Sie die folgenden Sätze ins topologische Feldermodell ein:
+1. Tim hat sie gefragt, ob sie ein Geschenk besorgen kann.
+2. Schließ die Tür!
+
+• Welche Verbstellungen gibt es im Deutschen?
+
+ 25
+
+## F26
+Drach‘sche Regeln
+
+• Was ist nach Drach die zugrundeliegende Struktur für alle anderen
+ Sätze?
+
+• Wie heißen die Prozesse, aus denen alle anderen Strukturen sich
+ ableiten lassen?
+
+ 26
+
+## F27
+Aufgabe
+Machen Sie aus dem folgenden Nebensatz einen Hauptsatz.
+ (dass) die Maus den Käse findet.
+Zeichnen Sie ihn dafür ins topologische Feldermodell ein und
+führen Sie die Schritte vereinzelt durch.
+
+ 27
+
+## F28
+Aufgabe
+• Fügen Sie die folgenden Sätze ins topologische Feldermodell ein:
+1. Eva kommt nach, sobald sie ihre Arbeit erledigt hat.
+2. Er hat ein Urteil bekommen, das sehr hart ausfällt.
+3. Ich wartete ab, sie ins Kino einzuladen.
+
+• Warum sind diese Sätze nicht grammatisch?
+1. Er glaubte, dass sagst du das Treffen ab.
+2. Ich dem Freund schenkte ein Buch.
+
+ 28
+
+## F29
+Zusammenfassung
+• Neben einer quantitativen Valenz besitzen regierende Wörter auch eine
+ qualitative Valenz – sie bestimmen über den Kasus der Argumente oder über
+ ihre thematische Rolle.
+• Das topologische Feldermodell erlaubt die Analyse von Sätzen. Es zentriert
+ die Satzklammer und besteht aus den folgenden Feldern: Vorfeld, linke
+ Satzklammer, Mittelfeld, rechte Satzklammer, Nachfeld
+• Drach stellt als Annahme auf, dass der Nebensatz die zugrundeliegende
+ Struktur für alle anderen Sätze ist.
+• Um andere Satzstrukturen zu bilden, werden zwei Prozesse durchgeführt –
+ zuerst die Finitumvoranstellung, bei der das finite Verb aus der rechten in die
+ linke Satzklammer verschoben wird, und die Topikalisierung, bei der eine
+ Konstituente aus dem Mittelfeld ins Vorfeld gezogen wird.
+ 29
+
+## F30
+Danke fürs Kommen und
+schönes Wochenende!
+Nach den Ferien: Semantik
+
+ 30
