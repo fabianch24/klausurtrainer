@@ -1,13 +1,13 @@
 {
- "quelle": "430d21f04f38bf8c",
+ "quelle": "4dc8d4d041783e4c",
  "art": 1,
- "erstellt": "2026-12-11",
- "modell": "gemini-3.6-flash",
+ "erstellt": "2026-12-17",
+ "modell": "gemini-3.6-flash + claude-sonnet-5-5",
  "zweit": "groq/gpt-oss-120b",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Phonetik und Phonologie",
    "kurz": "Die Phonetik untersucht die körperlichen und physikalischen Eigenschaften von Sprachlauten. Die Phonologie erforscht dagegen, wie Laute im Sprachsystem Bedeutungen unterscheiden. Laute selbst haben zwar keine eigene Bedeutung, aber sie können den Sinn von Wörtern verändern. Dies lässt sich mithilfe von Minimalpaaren zeigen, also Wörtern, die sich nur in einem einzigen Laut unterscheiden.",
    "beispiel": "Die Wörter 'Wand' und 'Wald' unterscheiden sich nur durch die Laute [n] und [l], wodurch zwei völlig verschiedene Bedeutungen entstehen.",
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Wie ein Laut entsteht",
    "kurz": "Beim Sprechen laufen drei Prozesse nacheinander ab: Die Ausatmung erzeugt einen Luftstrom, der Kehlkopf bildet den Grundton und der Mund- oder Nasenraum formt den Laut. Man unterscheidet Vokale, bei denen die Luft frei ausströmt, von Konsonanten mit einer Verengung oder einem Verschluss. Das Internationale Phonetische Alphabet IPA nutzt eckige Klammern, um jeden Laut eindeutig aufzuschreiben.",
    "beispiel": "Das Wort 'Rad' endet geschrieben auf den Buchstaben 'd', wird phonetisch im IPA aber mit dem Laut [t] am Ende geschrieben.",
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "id": "u3",
+   "id": "u4",
    "titel": "Konsonanten",
    "kurz": "Konsonanten werden nach drei Merkmalen eingeteilt: wo sie entstehen, wie sie gebildet werden und ob die Stimmlippen vibrieren. Obstruenten erzeugen ein Geräusch durch eine Behinderung der Luft, während Sonoranten wie Nasale einen Klang haben. Bei stimmhaften Lauten vibrieren die Stimmlippen, bei stimmlosen tun sie das nicht.",
    "beispiel": "Wenn man sich an den Kehlkopf fasst, spürt man beim Laut [z] in 'See' ein Brummen, während der Laut [s] in 'City' ohne Brummen stimmlos bleibt.",
@@ -67,7 +67,7 @@
    ]
   },
   {
-   "id": "u4",
+   "id": "u5",
    "titel": "Vokale",
    "kurz": "Das Deutsche besitzt 17 verschiedene Vokale und mehrere Diphthonge, also Doppelvokale. Vokale unterscheiden sich durch die Position der Zunge, die Rundung der Lippen und die Muskelspannung. Im Vokaltrapez werden diese Vokale nach ihrer Höhe und Lage im Mundraum eingeordnet.",
    "beispiel": "Beim gesprochenen Unterschied zwischen 'Miete' mit langem, gespanntem Vokal und 'Mitte' mit kurzem, ungespanntem Vokal zeigt sich die Wirkung der Muskelspannung.",
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "id": "u5",
+   "id": "u6",
    "titel": "Phon und Phonem",
    "kurz": "Ein Phon ist ein einzelner, messbarer Laut aus der gesprochenen Sprache und wird in eckigen Klammern geschrieben. Ein Phonem ist eine abstrakte Einheit im Sprachsystem, die Bedeutungen unterscheiden kann und in Schrägstrichen steht. Mehrere leicht unterschiedlich ausgesprochene Phone können zu demselben Phonem gehören.",
    "beispiel": "Das Phonem /k/ wird im Wort 'Kuh' als normales [k] gesprochen, im Wort 'Kiel' dagegen als behauchtes [kʰ].",
@@ -99,7 +99,7 @@
    ]
   },
   {
-   "id": "u6",
+   "id": "u7",
    "titel": "Weitere Folieninhalte",
    "kurz": "Bei der Lautbildung trifft ein aktiver Artikulator auf einen passiven Artikulator. Aktive Artikulatoren sind bewegliche Körperteile wie die Zunge oder die Unterlippe. Passive Artikulatoren sind unbewegliche Stellen im Mundraum, wie etwa die Zähne oder der harte Gaumen.",
    "beispiel": "Beim Sprechen des Lautes [t] bewegt sich die Zungenspitze als aktiver Artikulator gegen den Zahndamm hinter den oberen Schneidezähnen als passiven Artikulator.",

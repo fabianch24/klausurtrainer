@@ -1,13 +1,13 @@
 {
- "quelle": "2f331f4875602015",
+ "quelle": "8d748b042e8e7f37",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "groq/gpt-oss-120b + claude-sonnet-5-5",
  "zweit": "gemini-3.5-flash-lite",
- "entfernt": 1,
+ "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Übersicht der Sitzung",
    "kurz": "In Sitzung 5 schließen wir den Themenblock Lesekompetenz ab. Dabei geht es um das Textverstehen von Sachtexten und um die Textverständlichkeit. Das ist wichtig, weil wir damit verstehen, wie Schülerinnen und Schüler Informationen aus Texten aufnehmen können.",
    "beispiel": "Eine Klasse liest einen kurzen Sachtext über den Wasserkreislauf und diskutiert anschließend, was sie daraus gelernt haben.",
@@ -32,85 +32,77 @@
   },
   {
    "id": "u3",
-   "titel": "Erklärungsansätze für Verstehensschwierigkeiten",
-   "kurz": "Es gibt verschiedene Erklärungen, warum Schülerinnen und Schüler trotz guter Lesestrategien nicht gut verstehen. Der strategietheoretische Ansatz 1 spricht von einem Motivationstal beim ersten Einsatz neuer Strategien. Der strategietheoretische Ansatz 2 warnt, dass oft nur deklaratives Wissen vermittelt wird und die Anwendung Vorbilder wie reziprokes Lehren braucht. Der wissensorientierte Ansatz betont, dass Vorwissen entscheidend ist und ein Core Curriculum nötig ist, um dieses Wissen systematisch aufzubauen.",
-   "beispiel": "Nach einer Strategie‑Einheit zum Vorhersagen von Inhalten nutzen die Kinder die Strategie kaum, weil sie nie gesehen haben, wie eine Lehrkraft das konkret anwendet.",
+   "titel": "Textverstehen als aktive Konstruktion",
+   "kurz": "Textverstehen ist keine Kopie des Textes im Kopf, sondern wird aktiv aufgebaut. Dabei hilft Vorwissen. Ein Experiment zeigte: Wer das Thema vor dem Lesen kannte, verstand den Text fast doppelt so gut. Wer das Thema erst danach erfuhr, hatte kaum einen Vorteil.",
+   "beispiel": "Du liest einen verwirrenden Text über das Wäschewaschen. Mit dem Titel „Wäsche waschen“ vorher ergibt er Sinn. Erst am Ende erfahren hilft kaum.",
    "begriffe": [
     {
-     "begriff": "Strategietheoretisch 1 (Miller/Seyer 1994)",
-     "einfach": "Erklärung, dass neue Lesestrategien zunächst zu einem Motivationstal führen."
+     "begriff": "Konstruktionsprozess",
+     "einfach": "Verstehen wird vom Leser aktiv aufgebaut, nicht einfach aufgenommen."
     },
     {
-     "begriff": "Motivationstal",
-     "einfach": "Ein kurzer Rückgang der Lernmotivation, wenn etwas Neues ausprobiert wird."
-    },
-    {
-     "begriff": "Strategietheoretisch 2 (Konditionalisierung)",
-     "einfach": "Erklärung, dass oft nur deklaratives Wissen vermittelt wird und Vorbilder nötig sind."
-    },
-    {
-     "begriff": "deklaratives Wissen",
-     "einfach": "Wissen, das man beschreiben kann, aber noch nicht automatisch anwendet."
-    },
-    {
-     "begriff": "reziprokes Lehren",
-     "einfach": "Lernmethode, bei der Lernende und Lehrende sich gegenseitig das Vorgehen zeigen."
+     "begriff": "Vorwissen",
+     "einfach": "Das, was ein Leser schon über ein Thema weiß."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Befunde und Kritik am Core-Curriculum-Ansatz",
-   "kurz": "Eine Längsschnittstudie von Grissmer et al. (2023) zeigte, dass Schülerinnen und Schüler an Core Knowledge charter schools deutlich bessere Leseverstehensleistungen erzielen. Kritisiert werden jedoch der enge Wissenskanon, die Rolle von lottery schools (Elternhaus), Mobilitätshürden und die hohe Lehrkraft‑Fidelity, die für die Umsetzung nötig ist.",
-   "beispiel": "An einer Grundschule, die das Core Curriculum nutzt, erreichen die Kinder im Vergleich zu anderen Schulen höhere Werte im Leseverständnistest.",
+   "titel": "Erklärungsansätze für Verstehensschwierigkeiten",
+   "kurz": "Warum verstehen Kinder Texte trotz Strategiewissen oft nicht? Es gibt zwei Erklärungsrichtungen. Die strategietheoretische sagt, Strategien sind oft nur gelernt, aber nicht situationsgerecht anwendbar. Die wissenstheoretische sagt, ohne Vorwissen helfen Strategien wenig, deshalb braucht man ein Core Curriculum, also gezielten Wissensaufbau.",
+   "beispiel": "Ein Kind kann die Strategie „Überschriften nutzen“ aufsagen. Bei einem Text über Vulkane fehlt ihm aber jedes Wissen, also bringt die Strategie wenig.",
    "begriffe": [
     {
-     "begriff": "Core Knowledge charter schools",
-     "einfach": "Schulen, die ein festgelegtes Wissensprogramm (Core Curriculum) umsetzen."
+     "begriff": "Konditionalisierung",
+     "einfach": "Wissen, wann und wo man eine Strategie einsetzt."
     },
     {
-     "begriff": "Leseverstehensleistungen",
-     "einfach": "Die Ergebnisse, die zeigen, wie gut Texte verstanden wurden."
+     "begriff": "deklaratives Wissen",
+     "einfach": "Wissen, das man nur benennen kann, ohne es anzuwenden."
     },
     {
-     "begriff": "lottery schools",
-     "einfach": "Schulen, deren Schülerinnen und Schüler aus unterschiedlichen sozialen Hintergründen kommen."
+     "begriff": "reziprokes Lehren",
+     "einfach": "Lehrmethode, bei der Lehrkraft und Kinder abwechselnd Strategien vormachen."
     },
     {
-     "begriff": "Lehrkraft-Fidelity",
-     "einfach": "Die Genauigkeit, mit der Lehrkräfte das vorgesehene Konzept umsetzen."
-    },
-    {
-     "begriff": "Mobilitätshürden",
-     "einfach": "Schwierigkeiten, die durch häufige Schulwechsel oder Umzüge entstehen."
+     "begriff": "Core Curriculum",
+     "einfach": "Ein festgelegter Wissenskanon, der gezielt Vorwissen aufbauen soll."
     }
    ]
   },
   {
    "id": "u5",
-   "titel": "Dimensionen der Textverständlichkeit",
-   "kurz": "Nach Sander & Rosebrock (2016) bestimmen sechs Dimensionen die Textverständlichkeit: die Lesbarkeit der Oberfläche, die lokale und globale Kohärenz, das Erkennen von Superstrukturen, die Interpretation von Darstellungsintentionen und die subjektive Zugänglichkeit. Diese Faktoren zeigen, dass Verständlichkeit mehr ist als nur einfache Lesbarkeit.",
-   "beispiel": "Ein Text über das Wetter ist leicht zu lesen, aber wenn die Absätze keine klare Reihenfolge haben, fehlt die globale Kohärenz und die Schülerinnen und Schüler verstehen ihn schlechter.",
+   "titel": "Befunde und Kritik am Core-Curriculum-Ansatz",
+   "kurz": "Eine Langzeitstudie an Schulen mit Core Knowledge zeigte bessere Leseleistungen. Es gibt aber Kritik: Wer legt den Wissenskanon fest, und waren die Familien der Kinder schon besonders? Außerdem muss die Lehrkraft das Konzept genau umsetzen.",
+   "beispiel": "Wenn nur Kinder aufgenommen werden, deren Eltern sich besonders kümmern, kann der Erfolg auch am Elternhaus liegen und nicht am Konzept.",
    "begriffe": [
     {
-     "begriff": "Lesbarkeit der sprachlichen Oberfläche",
-     "einfach": "Wie einfach die Wörter und Sätze zu lesen sind."
-    },
+     "begriff": "Wissenskanon",
+     "einfach": "Die festgelegte Auswahl von Wissen, das alle lernen sollen."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Dimensionen der Textverständlichkeit",
+   "kurz": "Ob ein Text leicht oder schwer zu verstehen ist, hängt von sechs Dingen ab. Dazu zählen die sprachliche Oberfläche, wie gut man Zusammenhänge im Satz und im ganzen Text herstellt, die Textform, die Absicht des Textes und wie gut der Text zu dem Leser passt.",
+   "beispiel": "Ein Text kann kurze Sätze haben und trotzdem schwer sein, weil er Ironie enthält und man die Absicht des Autors deuten muss.",
+   "begriffe": [
     {
      "begriff": "lokale Kohärenz",
-     "einfach": "Der Zusammenhang zwischen unmittelbar benachbarten Sätzen."
+     "einfach": "Zusammenhang zwischen benachbarten Sätzen."
     },
     {
      "begriff": "globale Kohärenz",
-     "einfach": "Der übergeordnete Zusammenhang über den gesamten Text hinweg."
+     "einfach": "Zusammenhang im ganzen Text."
     },
     {
-     "begriff": "Superstrukturen",
-     "einfach": "Übergeordnete Textstrukturen wie Einleitung, Hauptteil und Schluss."
+     "begriff": "Superstruktur",
+     "einfach": "Typische Gesamtform eines Textes, zum Beispiel Bericht oder Erzählung."
     },
     {
-     "begriff": "Darstellungsintentionen",
-     "einfach": "Die Absicht, die der Autor mit dem Text verfolgt."
+     "begriff": "subjektive Zugänglichkeit",
+     "einfach": "Wie gut ein Text zu den Interessen und dem Wissen des Lesers passt."
     }
    ]
   }

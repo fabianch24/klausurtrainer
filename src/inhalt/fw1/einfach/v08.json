@@ -1,0 +1,114 @@
+{
+ "quelle": "b9b109a8abb14a85",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Allgemeines zur Syntax",
+   "kurz": "Syntax ist die Lehre vom Satzbau. Sie beschreibt die Regeln, nach denen aus kleinen Einheiten richtige Sätze entstehen. Ein Satz ist die größte Einheit, die man mit diesen Regeln bilden kann.",
+   "beispiel": "„Der Hund bellt“ ist ein richtiger Satz. „Bellt Hund der“ verstößt gegen die Regeln der Syntax.",
+   "begriffe": [
+    {
+     "begriff": "Syntax",
+     "einfach": "Die Lehre vom Aufbau von Sätzen."
+    },
+    {
+     "begriff": "Satz",
+     "einfach": "Eine grammatisch abgeschlossene Einheit, die größte, die man mit Syntaxregeln bilden kann."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Hierarchische Struktur und Konstituenten",
+   "kurz": "Ein Satz ist nicht nur eine Reihe von Wörtern, sondern hat eine Hierarchie. Wörter bilden Gruppen, die zusammengehören. Solche Gruppen nennt man Konstituenten. Mit Tests kann man herausfinden, ob eine Wortgruppe eine Konstituente ist: Man ersetzt sie, verschiebt sie, erfragt sie oder verbindet sie mit „und“.",
+   "beispiel": "Im Satz „Der kleine Hund schläft im Korb“ lässt sich „der kleine Hund“ durch „er“ ersetzen. Also ist es eine Konstituente.",
+   "begriffe": [
+    {
+     "begriff": "Konstituente",
+     "einfach": "Eine zusammengehörende Wortgruppe mit syntaktischer Funktion."
+    },
+    {
+     "begriff": "Ersetzungstest",
+     "einfach": "Man ersetzt eine Wortgruppe durch ein einzelnes Wort, etwa ein Pronomen."
+    },
+    {
+     "begriff": "Topikalisierung",
+     "einfach": "Man verschiebt eine Wortgruppe ins Vorfeld vor das finite Verb."
+    },
+    {
+     "begriff": "Koordination",
+     "einfach": "Man verbindet Wortgruppen mit „und“."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Phrasen und Köpfe",
+   "kurz": "Jede Wortgruppe hat einen Kopf, der ihre Eigenschaften bestimmt. Je nach Wortart des Kopfes heißt die Gruppe Nominalphrase, Verbalphrase, Adjektivphrase, Adverbphrase oder Präpositionalphrase. Auch die Distribution, also wo ein Wort im Satz auftreten kann, hilft bei der Einordnung.",
+   "beispiel": "„Die grüne Ente“ ist eine Nominalphrase, weil „Ente“ ein Nomen ist. „In Berlin“ ist eine Präpositionalphrase.",
+   "begriffe": [
+    {
+     "begriff": "Phrase",
+     "einfach": "Eine Wortgruppe um einen Kopf."
+    },
+    {
+     "begriff": "Kopf",
+     "einfach": "Das Wort, das die Eigenschaften der Phrase bestimmt."
+    },
+    {
+     "begriff": "Distribution",
+     "einfach": "Die Verteilung: an welchen Stellen im Satz ein Wort oder eine Phrase stehen kann."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Valenz, Regens und Dependens",
+   "kurz": "Valenz beschreibt, wie viele Ergänzungen ein Verb braucht. Das Element, das etwas fordert, heißt Regens, das geforderte Dependens. Manche Verben brauchen keine, eine, zwei oder drei Ergänzungen.",
+   "beispiel": "„Schneien“ braucht nur ein leeres „es“. „Schlafen“ braucht ein Subjekt. „Reparieren“ braucht Subjekt und Objekt. „Schenken“ braucht Subjekt, direktes und indirektes Objekt.",
+   "begriffe": [
+    {
+     "begriff": "Valenz",
+     "einfach": "Die Eigenschaft eines Wortes, andere Satzteile zu fordern."
+    },
+    {
+     "begriff": "Regens",
+     "einfach": "Das Element, das etwas fordert."
+    },
+    {
+     "begriff": "Dependens",
+     "einfach": "Das Element, das gefordert wird und abhängt."
+    },
+    {
+     "begriff": "transitiv",
+     "einfach": "Ein Verb mit Subjekt und Objekt."
+    },
+    {
+     "begriff": "ditransitiv",
+     "einfach": "Ein Verb mit Subjekt, direktem und indirektem Objekt."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Argumente vs. Modifikatoren",
+   "kurz": "Argumente sind Ergänzungen, die ein Verb verlangt. Modifikatoren sind freiwillige Angaben, die man beliebig oft hinzufügen kann, zum Beispiel Attribute und Adverbiale.",
+   "beispiel": "„Anna schenkt Tom ein Buch“: „Tom“ und „ein Buch“ sind Argumente. „Gestern, im Park, bei Regen“ sind Modifikatoren.",
+   "begriffe": [
+    {
+     "begriff": "Argument",
+     "einfach": "Eine geforderte Ergänzung des Verbs."
+    },
+    {
+     "begriff": "Modifikator",
+     "einfach": "Eine freiwillige Angabe, die beliebig oft hinzukommen kann."
+    }
+   ]
+  }
+ ]
+}

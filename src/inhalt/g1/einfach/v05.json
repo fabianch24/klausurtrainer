@@ -1,0 +1,62 @@
+{
+ "quelle": "056ff722d6c15d9c",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Historische Zahl- und Stellenwertsysteme",
+   "kurz": "Früher benutzten Menschen verschiedene Zahlsysteme. Die Ägypter bündelten in Zehnern, hatten aber keinen Stellenwert. Die Babylonier hatten ein Stellenwertsystem zur Basis sechzig. Die Römer hatten keine Null, was schriftliches Rechnen schwer macht.",
+   "beispiel": "Ein römisches XXIV ist schwer zu addieren. Mit unseren Stellen funktioniert schriftliches Rechnen viel leichter.",
+   "begriffe": [
+    {
+     "begriff": "Stellenwertsystem",
+     "einfach": "Der Wert einer Ziffer hängt von ihrer Stelle in der Zahl ab."
+    },
+    {
+     "begriff": "Sexagesimalsystem",
+     "einfach": "Das Stellenwertsystem der Babylonier mit der Basis sechzig."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Das Dezimalsystem",
+   "kurz": "Unser Dezimalsystem schreibt Bündelungen als Ziffernfolge. Jede Ziffer sagt, wie viele Bündel es gibt, und die Stelle sagt, welche Bündelgröße es ist. Gesprochen nutzen wir das System aber nicht, denn wir nennen die Bündelungseinheiten ausdrücklich. Im Deutschen spricht man die Einer vor den Zehnern, was Kinder oft verwirrt.",
+   "beispiel": "Bei „fünfundzwanzig“ hört man zuerst die fünf, schreibt aber zuerst die 2. Deshalb vertauschen Kinder oft die Ziffern.",
+   "begriffe": [
+    {
+     "begriff": "Stellenwertprinzip",
+     "einfach": "Die Stelle einer Ziffer bestimmt ihren Wert."
+    },
+    {
+     "begriff": "Bündelung",
+     "einfach": "Mehrere Einheiten werden zu einer größeren Einheit zusammengefasst."
+    },
+    {
+     "begriff": "Inversion",
+     "einfach": "Im Deutschen werden die Einer vor den Zehnern gesprochen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Nicht-dekadische Stellenwertsysteme & Umrechnung",
+   "kurz": "Ein Stellenwertsystem mit Basis g braucht g verschiedene Ziffern. Bei Basen größer als zehn braucht man Buchstaben als Ziffern, wie im Hexadezimalsystem.",
+   "beispiel": "Im Hexadezimalsystem steht A für zehn und F für fünfzehn.",
+   "begriffe": [
+    {
+     "begriff": "Basis",
+     "einfach": "Die Zahl, nach der gebündelt wird, im Dezimalsystem zehn."
+    },
+    {
+     "begriff": "Hexadezimalsystem",
+     "einfach": "Ein Stellenwertsystem mit der Basis sechzehn."
+    }
+   ]
+  }
+ ]
+}

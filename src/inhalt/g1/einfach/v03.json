@@ -1,0 +1,98 @@
+{
+ "quelle": "4506b4468ab23f39",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Zahlbereiche und Peano-Axiome",
+   "kurz": "Die natürlichen Zahlen werden durch die Peano-Axiome festgelegt. Jede Zahl hat genau einen Nachfolger, die Null ist kein Nachfolger, und verschiedene Zahlen haben verschiedene Nachfolger. Das Induktionsprinzip sagt: Gilt etwas für null und folgt es von n auf n+1, so gilt es für alle natürlichen Zahlen. In diesem Modul gehört die Null zu den natürlichen Zahlen.",
+   "beispiel": "Wie eine Treppe: Du kommst auf die unterste Stufe, und von jeder Stufe kommst du auf die nächste. Dann erreichst du jede Stufe.",
+   "begriffe": [
+    {
+     "begriff": "Peano-Axiome",
+     "einfach": "Fünf Grundregeln, die die natürlichen Zahlen festlegen."
+    },
+    {
+     "begriff": "Nachfolger",
+     "einfach": "Die nächste Zahl, also x plus 1."
+    },
+    {
+     "begriff": "abzählbar unendlich",
+     "einfach": "Es gibt unendlich viele Zahlen, aber man kann sie der Reihe nach durchzählen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Zahlaspekte im Überblick",
+   "kurz": "Zahlen können ganz verschiedene Bedeutungen haben, die man Zahlaspekte nennt. Der Kardinalzahlaspekt sagt, wie viele es sind. Der Ordinalzahlaspekt sagt, an welcher Stelle etwas steht. Der Maßzahlaspekt gibt eine Größe an. Der Operatoraspekt sagt, wie oft etwas geschieht. Dazu kommen Rechenzahl, Kodierung und relationaler Aspekt.",
+   "beispiel": "„Drei Äpfel“ ist kardinal. „Der Dritte im Rennen“ ist ordinal. „Drei Meter“ ist ein Maß. „Dreimal klatschen“ ist ein Operator. Eine Telefonnummer ist nur ein Code.",
+   "begriffe": [
+    {
+     "begriff": "Kardinalzahlaspekt",
+     "einfach": "Antwort auf „Wie viele?“."
+    },
+    {
+     "begriff": "Ordinalzahlaspekt",
+     "einfach": "Stelle in einer Reihe, Ordnungszahl oder Zählzahl."
+    },
+    {
+     "begriff": "Maßzahlaspekt",
+     "einfach": "Zahl als Maß mit einer Einheit."
+    },
+    {
+     "begriff": "Operatoraspekt",
+     "einfach": "Zahl als Vielfachheit einer Handlung."
+    },
+    {
+     "begriff": "Kodierungsaspekt",
+     "einfach": "Zahl als reines Erkennungszeichen, zum Beispiel Postleitzahl."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Entwicklungsmodell des Zahlbegriffs",
+   "kurz": "Kinder bauen ihren Zahlbegriff in drei Ebenen auf. Zuerst unterscheiden sie kleine Mengen und sagen Zahlwörter auf. Dann verstehen sie, dass Zahlwörter Mengen bedeuten. Zuletzt sehen sie Zahlen als zerlegbar und ihre Beziehungen zueinander.",
+   "beispiel": "Ein Vorschulkind sagt „eins, zwei, drei“ auf. Später versteht es, dass „drei“ drei Gegenstände bedeutet. Noch später sieht es: Drei ist eins und zwei.",
+   "begriffe": [
+    {
+     "begriff": "Basisfertigkeiten",
+     "einfach": "Ebene I: kleine Anzahlen unterscheiden, Zahlwortreihe aufsagen."
+    },
+    {
+     "begriff": "Anzahlkonzept",
+     "einfach": "Ebene II: Zahlwörter stehen für Mengen."
+    },
+    {
+     "begriff": "Teil-Ganzes-Konzept",
+     "einfach": "Eine Anzahl lässt sich in Teile zerlegen."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Triple-Code-Modell nach Dehaene (1992)",
+   "kurz": "Nach Dehaene hat unser Gehirn drei Wege, Zahlen darzustellen: als ungefähre Größe, als gesprochenes Zahlwort und als geschriebene Ziffer. Alle drei arbeiten zusammen. Außerdem stellen wir uns Zahlen auf einem mentalen Zahlenstrahl vor.",
+   "beispiel": "Du hörst „sechs“, siehst die Ziffer 6 und weißt ungefähr, wie groß sechs ist. Das sind die drei Formen.",
+   "begriffe": [
+    {
+     "begriff": "Triple-Code-Modell",
+     "einfach": "Modell von Dehaene mit drei Darstellungsformen für Zahlen."
+    },
+    {
+     "begriff": "analoge Größenrepräsentation",
+     "einfach": "Ungefähre Vorstellung der Größe einer Zahl."
+    },
+    {
+     "begriff": "mentaler Zahlenstrahl",
+     "einfach": "Innere Vorstellung von Zahlen auf einer Linie, die von links nach rechts ansteigt."
+    }
+   ]
+  }
+ ]
+}

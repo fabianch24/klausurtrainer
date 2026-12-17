@@ -1,44 +1,68 @@
 {
- "quelle": "80fedc0df3fc2d7a",
+ "quelle": "215a37e8d36b28c7",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
- "zweit": "gemini-3.5-flash-lite",
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Lesekompetenz",
-   "kurz": "Kompetenz bedeutet, dass jemand kognitive Fähigkeiten und Fertigkeiten hat, um variable Probleme zu lösen, und zusätzlich die Motivation, den Willen und die sozialen Fähigkeiten, diese Lösungen verantwortungsbewusst anzuwenden. Lesekompetenz ist diese Art von Problemlösen, wenn die Probleme in schriftsprachlichen Texten auftreten. Das ist wichtig, weil Lesen nicht nur das Entziffern von Buchstaben ist, sondern ein aktives Verstehen und Handeln mit Texten erfordert.",
-   "beispiel": "Ein Kind liest ein Märchen und kann danach die Handlung zusammenfassen und die Moral des Textes erklären.",
+   "kurz": "Kompetenz bedeutet, dass jemand Probleme lösen kann und auch bereit ist, das verantwortungsvoll zu tun. Lesekompetenz ist dann die Fähigkeit, Probleme zu lösen, bei denen ein geschriebener Text im Mittelpunkt steht. Es geht also nicht nur um Können, sondern auch um Motivation und Bereitschaft.",
+   "beispiel": "Ein Kind muss aus einem Aushang herauslesen, wann der Elternabend ist. Dafür braucht es das Können, aber auch die Lust, den Text anzuschauen.",
    "begriffe": [
     {
      "begriff": "Kompetenz",
-     "einfach": "Kognitive Fähigkeiten und Fertigkeiten plus Motivation, Willen und soziale Bereitschaft, Probleme zu lösen"
+     "einfach": "Fähigkeiten und Fertigkeiten, Probleme zu lösen, plus die Bereitschaft, sie verantwortungsvoll einzusetzen (nach Weinert)."
     },
     {
      "begriff": "Lesekompetenz",
-     "einfach": "Problemlösen, wenn die Probleme in schriftsprachlichen Texten vorkommen"
+     "einfach": "Die Fähigkeit, Probleme zu lösen, deren Gestalt schriftsprachliche Texte sind."
     }
    ]
   },
   {
    "id": "u3",
+   "titel": "Vier Typen von Modellen",
+   "kurz": "Es gibt vier Arten von Modellen, die das Lesen beschreiben. Das Erwerbsmodell zeigt Phasen, das Prozessmodell die Teilleistungen, das Erziehungsmodell fragt nach dem Warum, das Messmodell zeigt Niveaus. Jedes Modell ist für etwas anderes nützlich, zum Beispiel für Förderung, Diagnose oder Bildungsmonitoring.",
+   "beispiel": "Eine Lehrkraft will wissen, in welcher Phase ein Kind steht: Dafür nimmt sie ein Erwerbsmodell. Will sie herausfinden, welche Teilleistung hakt, nimmt sie ein Prozessmodell.",
+   "begriffe": [
+    {
+     "begriff": "Erwerbsmodell",
+     "einfach": "Beschreibt idealtypische Phasen, in denen Lesen gelernt wird."
+    },
+    {
+     "begriff": "Prozessmodell",
+     "einfach": "Beschreibt alle Teilleistungen beim Lesen und wie sie zusammenwirken."
+    },
+    {
+     "begriff": "Erziehungsmodell",
+     "einfach": "Fragt, warum und unter welchen Bedingungen jemand Lesekompetenz erwirbt oder nicht."
+    },
+    {
+     "begriff": "Messmodell",
+     "einfach": "Unterscheidet Teilleistungen und Niveaus statistisch und vergleicht mit Durchschnitten."
+    },
+    {
+     "begriff": "Wiener Lese-Längsschnittstudie",
+     "einfach": "Studie, auf der das Phasenmodell von Klicpera und anderen beruht."
+    }
+   ]
+  },
+  {
+   "id": "u4",
    "titel": "Warum Diagnostik?",
-   "kurz": "Diagnostik ist nötig, weil leistungsstarke Schülerinnen und Schüler oft übersehen werden und Kinder mit Risikofaktoren häufig nicht erkannt werden; nur durch genaue Diagnose kann gezielte Förderung erfolgen. Die IGLU‑Studie zeigt, dass ein Viertel der Viertklässler nicht ausreichend gut liest und dass der Anteil sehr guter Leser*innen rückläufig ist. Diese Zahlen verdeutlichen, dass systematisches Erfassen von Lesefähigkeiten zentral für Unterricht und Bildungspolitik ist.",
-   "beispiel": "Durch einen kurzen Lesetest erkennt die Lehrkraft, dass ein Schüler Schwierigkeiten beim flüssigen Vorlesen hat, und kann gezielte Fördermaßnahmen einleiten.",
+   "kurz": "Diagnostik heißt, genau hinzuschauen, wie gut Kinder lesen. Ohne sie werden Kinder mit Leseproblemen leicht übersehen, aber auch starke Leser. Diagnostik ist die wichtigste Voraussetzung dafür, dass man gezielt fördern kann. Die Studie IGLU zeigt, dass ein Viertel der Viertklässler nicht gut genug liest.",
+   "beispiel": "Ein stilles Kind in der dritten Klasse liest nie vor. Erst ein kurzer Lesetest zeigt, dass es Wörter nur mühsam entziffert.",
    "begriffe": [
     {
      "begriff": "Diagnostik",
-     "einfach": "Systematisches Erfassen von Lernständen, um Förderung zu planen"
+     "einfach": "Systematisches Feststellen, wie gut ein Kind liest und wo Schwierigkeiten liegen."
     },
     {
      "begriff": "IGLU",
-     "einfach": "Studie, die Lesefähigkeiten von Viertklässlern in Deutschland misst"
-    },
-    {
-     "begriff": "Risikofaktoren",
-     "einfach": "Merkmale, die die Wahrscheinlichkeit von Leseschwierigkeiten erhöhen"
+     "einfach": "Große Vergleichsstudie zur Lesekompetenz von Kindern am Ende der Grundschule."
     }
    ]
   }

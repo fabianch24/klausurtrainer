@@ -1,65 +1,85 @@
 {
- "quelle": "93ea28e33a1f3e86",
+ "quelle": "b4c0606ed520b4ba",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "groq/gpt-oss-120b + claude-sonnet-5-5",
  "zweit": "gemini-3.5-flash-lite",
- "entfernt": 2,
+ "entfernt": 0,
  "abschnitte": [
   {
    "id": "u2",
-   "titel": "Freudenberg und Stolperkompetenz (Folie 12)",
-   "kurz": "Der Kompetenzdiskurs will, dass Schülerinnen und Schüler klare Fähigkeiten und Orientierung im Umgang mit Literatur bekommen. Freudenberg stellt dagegen die Stolperkompetenz vor, die darauf abzielt, dass Lernende bewusst irritiert werden, um kritisches Denken zu fördern. Dabei geht es um die Bereitschaft, sich von gewohnten Sichtweisen zu lösen.",
-   "beispiel": "Eine Lehrkraft lässt die Klasse ein überraschendes Ende eines Märchens diskutieren, um die Schüler zu irritieren und zum Nachdenken zu bringen.",
+   "titel": "Einführung",
+   "kurz": "Literarisches Lernen heißt, nicht nur Texte zu verstehen, sondern auch mit ihnen zu fühlen, sich etwas vorzustellen und darüber zu sprechen. Spinner nennt zehn Aspekte, vom Hören über Vorstellungsbilder bis zum Schreiben nach literarischen Mustern.",
+   "beispiel": "Beim Vorlesen eines Märchens malt ein Kind sich den Wald im Kopf aus. Das ist Vorstellungsbildung, einer der zehn Aspekte.",
    "begriffe": [
     {
-     "begriff": "Kompetenzdiskurs",
-     "einfach": "Diskussion, die darauf abzielt, konkrete Fähigkeiten im Literaturunterricht zu vermitteln"
+     "begriff": "Vorstellungsbildung",
+     "einfach": "Man macht sich beim Hören oder Lesen innere Bilder."
     },
     {
-     "begriff": "Stolperkompetenz",
-     "einfach": "Fähigkeit, sich von Irritationen leiten zu lassen und kritisch zu denken"
+     "begriff": "subjektive Beteiligung",
+     "einfach": "Man fühlt sich persönlich vom Text angesprochen."
     },
     {
-     "begriff": "Irritationsbereitschaft",
-     "einfach": "Die Bereitschaft, sich von ungewöhnlichen oder störenden Elementen im Text herausfordern zu lassen"
-    },
-    {
-     "begriff": "deviationsästhetische Kunstverständnisse",
-     "einfach": "Kunstauffassungen, die Abweichungen von Gewohntem als ästhetisch wertvoll ansehen"
+     "begriff": "literarisches Lernen",
+     "einfach": "Der Aufbau von Fähigkeiten im Umgang mit literarischen Texten, nach Spinner mit zehn Aspekten."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Diagnostisches Verfahren: Fiktionsverstehen (Folie 10)",
-   "kurz": "Das diagnostische Verfahren Fiktionsverstehen prüft, ob Schülerinnen und Schüler erkennen können, was erfunden ist. Es nutzt vier Fragearten: intradiagetisch (innerhalb der Geschichte), extradiagetisch (außerhalb der Geschichte), paratextuell (bezogen auf das Buch selbst) und Prototyp‑Fragen (allgemeine Fragen zu wahren und erfundenen Geschichten).",
-   "beispiel": "Die Lehrkraft fragt: „Hat Mias Papa die Geschichte erfunden?“ und lässt die Kinder erklären, woran sie das gemerkt haben.",
+   "titel": "Freudenberg und Stolperkompetenz (Folie 12)",
+   "kurz": "Im Kompetenzdiskurs geht es darum, was Kinder können sollen. Freudenberg setzt dem die Stolperkompetenz entgegen: Wichtig ist auch, sich von einem Text irritieren zu lassen und darauf neugierig zu reagieren.",
+   "beispiel": "Ein Gedicht benutzt ein ungewöhnliches Wort. Das Kind stolpert, fragt nach und entdeckt dadurch etwas Neues am Text.",
    "begriffe": [
     {
-     "begriff": "intradiagetisch",
-     "einfach": "Fragen, die sich auf das Geschehen innerhalb der Geschichte beziehen"
+     "begriff": "Kompetenzdiskurs",
+     "einfach": "Der Blick darauf, welche Fähigkeiten Lernende erwerben sollen."
     },
     {
-     "begriff": "extradiagetisch",
-     "einfach": "Fragen, die das Erzählen außerhalb der eigentlichen Geschichte thematisieren"
+     "begriff": "Stolperkompetenz",
+     "einfach": "Die Bereitschaft, sich von Texten irritieren zu lassen und daraus zu lernen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Diagnostisches Verfahren: Fiktionsverstehen (Folie 10)",
+   "kurz": "Fiktionsverstehen heißt zu verstehen, dass eine Geschichte erfunden sein kann. Um das bei Kindern zu prüfen, stellt man Fragen: ob eine Figur die Geschichte erfunden hat, ob die ganze Geschichte erfunden ist und woran man das erkennt. Auch das Buch von außen kann Hinweise geben.",
+   "beispiel": "Man fragt ein Kind: „Kann man schon am Buchumschlag merken, ob die Geschichte erfunden ist?“ Seine Antwort zeigt, ob es Fiktion erkennt.",
+   "begriffe": [
+    {
+     "begriff": "Fiktionsverstehen",
+     "einfach": "Wissen, dass Geschichten erfunden sein können und woran man das erkennt."
+    },
+    {
+     "begriff": "intradiegetisch",
+     "einfach": "Bezieht sich auf die Welt innerhalb der Geschichte."
+    },
+    {
+     "begriff": "extradiegetisch",
+     "einfach": "Bezieht sich auf die Geschichte von außen betrachtet."
     },
     {
      "begriff": "paratextuell",
-     "einfach": "Fragen, die das Buch, den Einband oder andere äußere Merkmale betreffen"
-    },
-    {
-     "begriff": "Prototyp‑Fragen",
-     "einfach": "Allgemeine Fragen, die helfen zu unterscheiden, ob eine Erzählung wahr oder erfunden ist"
-    },
-    {
-     "begriff": "Fiktionsverstehen",
-     "einfach": "Die Fähigkeit, zwischen erfundenen und realen Inhalten zu unterscheiden"
+     "einfach": "Bezieht sich auf äußere Hinweise wie Umschlag oder Titel."
     }
    ]
   },
   {
    "id": "u5",
+   "titel": "Anwendung im Unterricht (Folie 11)",
+   "kurz": "Wie man die zehn Aspekte im Unterricht nutzt, zeigt ein Beispiel mit der Ballade „Herr von Ribbeck“ von Fontane. An diesem Gedicht lassen sich die Aspekte konkret üben und erkennen.",
+   "beispiel": "Die Klasse hört die Ballade, malt die Birnbaumszene und spricht darüber, warum der Gutsherr so handelt.",
+   "begriffe": [
+    {
+     "begriff": "Ballade",
+     "einfach": "Ein erzählendes Gedicht."
+    }
+   ]
+  },
+  {
+   "id": "u6",
    "titel": "Weitere Folieninhalte",
    "kurz": "Ein informelles Verfahren nach König (2020) diagnostiziert das Fiktionsverstehen, indem es zu jeder Wahrnehmungsart konkrete Fragen stellt. Intradiagetische Fragen prüfen, ob die Geschichte im Text erfunden ist, extradiagetische Fragen beziehen das Erzählen selbst ein, paratextuelle Fragen nutzen das Buch als Hinweis und Prototyp‑Fragen vergleichen erfundene mit wahren Erzählungen.",
    "beispiel": "Ein Kind wird gefragt: „Kann man das schon merken, wenn man das Buch in die Hand nimmt?“ und erklärt, welche Hinweise es dafür gibt, dass es sich um Fiktion handelt.",

@@ -1,13 +1,13 @@
 {
- "quelle": "0d178f74c5c66f6f",
+ "quelle": "a16144fe5d77e2a1",
  "art": 1,
- "erstellt": "2026-12-11",
- "modell": "groq/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "groq/gpt-oss-120b + claude-sonnet-5-5",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Sprache und Schrift",
    "kurz": "In der Graphematik geht es um die Regeln, die sich in einer Sprachgemeinschaft für das Schreiben entwickeln. Orthographie ist das von Behörden festgelegte „richtige“ Schreiben. Die Dependenz‑Hypothese sagt, dass die Schrift die Lautsprache abbildet. Autonomie und Interdependenz zeigen, dass Schrift eigene Regeln hat, aber trotzdem von der gesprochenen Sprache beeinflusst wird.",
    "beispiel": "Ein Kind lernt, das Wort „Haus“ zu schreiben, obwohl es das gesprochene Wort schon kennt.",
@@ -35,7 +35,7 @@
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Schriftsysteme",
    "kurz": "Schriftsysteme können Zeichen für Bedeutungen (logographisch) oder für Laute (phonographisch) benutzen. Bei phonographischen Systemen gibt es Silbenschriften wie das japanische Kana und Alphabetschriften wie das lateinische Alphabet. Flache Alphabetschriften haben einen engen Laut‑Buchstaben‑Zusammenhang, tiefe Systeme nicht. So entstehen Unterschiede zwischen Schreibweise und Aussprache.",
    "beispiel": "Im Deutschen schreibt man „Boot“ mit <oo>, obwohl das <oo> nicht wie ein einzelner Laut klingt.",
@@ -63,7 +63,7 @@
    ]
   },
   {
-   "id": "u3",
+   "id": "u4",
    "titel": "Graph, Graphem, Allograph",
    "kurz": "Ein Graph ist das konkrete Zeichen, zum Beispiel der Buchstabe a. Das Graphem ist die kleinste bedeutungsunterscheidende Einheit der Schrift, also <a> oder <sch>. Allographen sind verschiedene Schreibvarianten desselben Graphems, zum Beispiel <ü> und <ue>. Die Beziehung zwischen Phonem und Graphem ist nicht immer eindeutig.",
    "beispiel": "Die Wörter „kippen“ und „wippen“ unterscheiden sich nur im Graphem <k> vs <w>.",
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "id": "u4",
+   "id": "u5",
    "titel": "Vokallänge in der Schrift",
    "kurz": "Deutsch hat mehr Vokallaut‑Unterschiede als Vokalbuchstaben, deshalb wird die Länge meist durch den Kontext angezeigt. Schärfung (Kurzvokal) wird durch Doppelkonsonanten wie <ck> markiert, Dehnung (Langvokal) durch Vokalverdopplung oder Dehnungs‑h/e. Ein quantitätsbasierter Ansatz sagt, dass ein einzelner nachfolgender Konsonant einen langen Vokal bedeutet, mehrere Konsonanten einen kurzen. Der silbenbasierte Ansatz erklärt das gleiche über das Silbengelenk.",
    "beispiel": "Das Wort „Boot“ hat ein Dehnungs‑<oo> und wird lang ausgesprochen, während „Bett“ mit Doppel‑<tt> kurz ist.",
@@ -119,7 +119,7 @@
    ]
   },
   {
-   "id": "u5",
+   "id": "u6",
    "titel": "Schreibprinzipien (Folie 41–46)",
    "kurz": "Schreibprinzipien beschreiben, warum Wörter so geschrieben werden. Das phonographische Prinzip will die Lautung abbilden, das morphologische Prinzip gleiche Wortformen gleich schreiben, das etymologische Prinzip die Herkunft sichtbar machen, das ästhetische Prinzip ein einheitliches Aussehen sichern und das syntaktische Prinzip Wortart und Satzfunktion zeigen. Oft stehen diese Prinzipien im Konflikt.",
    "beispiel": "Man schreibt „Kinder“ mit <er> weil das morphologische Prinzip die Wortfamilie Kind‑Kinder zusammenhält, obwohl das <er> nicht lautlich zu <i> passt.",

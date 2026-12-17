@@ -1,0 +1,198 @@
+{
+ "quelle": "b5d4267d46242048",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "1. Valenz und qualitative Valenz",
+   "kurz": "Valenz heißt, dass ein Wort andere Satzteile bindet. Die qualitative Valenz fragt zusätzlich nach dem richtigen Kasus und den passenden Rollen der Ergänzungen.",
+   "beispiel": "„Der Bauer repariert den Traktor“ passt. Wenn man „dem Traktor“ sagt, stimmt der Kasus nicht.",
+   "begriffe": [
+    {
+     "begriff": "Valenz",
+     "einfach": "Die Eigenschaft eines Wortes, weitere Satzteile zu binden."
+    },
+    {
+     "begriff": "qualitative Valenz",
+     "einfach": "Valenz mit Blick auf Kasus und thematische Rollen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "2. Konstituenten und ihre Funktionen",
+   "kurz": "Eine Konstituente ist eine Wortgruppe, die zusammengehört und eine Funktion im Satz hat. Man unterscheidet Subjekt, Prädikat, Objekt, Attribut und Adverbial.",
+   "beispiel": "Im Satz „Der Hund frisst den Knochen“ ist „der Hund“ das Subjekt, „frisst“ das Prädikat und „den Knochen“ das Objekt.",
+   "begriffe": [
+    {
+     "begriff": "Subjekt",
+     "einfach": "Der Satzteil, über den etwas ausgesagt wird."
+    },
+    {
+     "begriff": "Prädikat",
+     "einfach": "Der Satzteil mit dem Verb."
+    },
+    {
+     "begriff": "Objekt",
+     "einfach": "Eine vom Verb geforderte Ergänzung."
+    },
+    {
+     "begriff": "Attribut",
+     "einfach": "Ein Zusatz zu einem Nomen."
+    },
+    {
+     "begriff": "Adverbial",
+     "einfach": "Eine Angabe zu Zeit, Ort oder Art und Weise."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "3. Satzarten",
+   "kurz": "Es gibt Haupt- und Nebensätze. Ein Nebensatz hängt von einem anderen Satz ab und kann in der Regel nicht allein stehen. Nebensätze können Subjekt, Objekt, Adverbial oder Attribut ersetzen.",
+   "beispiel": "„Dass Kim gewonnen hat, freut mich.“ Der Nebensatz ist hier das Subjekt.",
+   "begriffe": [
+    {
+     "begriff": "Hauptsatz",
+     "einfach": "Ein Satz, der allein stehen kann."
+    },
+    {
+     "begriff": "Nebensatz",
+     "einfach": "Ein abhängiger Satz."
+    },
+    {
+     "begriff": "Subjektsatz",
+     "einfach": "Ein Nebensatz in der Rolle des Subjekts."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "4. Das topologische Feldermodell",
+   "kurz": "Das topologische Feldermodell teilt den deutschen Satz in Felder ein: Vorfeld, linke Satzklammer, Mittelfeld, rechte Satzklammer und Nachfeld. Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+   "beispiel": "In „Im Sommer reist Frau Schulz nach Florenz ab“ steht „Im Sommer“ im Vorfeld, „reist“ links und „ab“ rechts in der Satzklammer.",
+   "begriffe": [
+    {
+     "begriff": "Vorfeld",
+     "einfach": "Der Platz vor der linken Satzklammer."
+    },
+    {
+     "begriff": "Mittelfeld",
+     "einfach": "Der Platz zwischen den beiden Satzklammern."
+    },
+    {
+     "begriff": "Nachfeld",
+     "einfach": "Der Platz nach der rechten Satzklammer."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "5. Verbpositionen",
+   "kurz": "Das finite Verb steht in der linken Satzklammer, nicht-finite Teile in der rechten. Es gibt drei Verbstellungen: V1 am Anfang, V2 an zweiter Stelle und Verbendstellung.",
+   "beispiel": "Fragen mit „Ja oder nein“ beginnen mit dem Verb (V1). Aussagesätze haben V2. Im Nebensatz steht das Verb am Ende.",
+   "begriffe": [
+    {
+     "begriff": "V1",
+     "einfach": "Das finite Verb steht an erster Stelle."
+    },
+    {
+     "begriff": "V2",
+     "einfach": "Das finite Verb steht an zweiter Stelle."
+    },
+    {
+     "begriff": "Verbendstellung",
+     "einfach": "Das finite Verb steht am Ende des Satzes."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "titel": "Kasus und thematische Rollen (Folie 18–22)",
+   "kurz": "Das Verb legt nicht nur den Kasus der Ergänzungen fest, sondern auch deren Rollen. Manche Sätze sind trotz richtigem Kasus schlecht, weil die Rollen nicht passen.",
+   "beispiel": "„Der Traktor gedenkt des Bauern“ hat den richtigen Genitiv, klingt aber falsch, weil ein Traktor nichts denken kann.",
+   "begriffe": [
+    {
+     "begriff": "thematische Rolle",
+     "einfach": "Die inhaltliche Rolle, die ein Satzteil im Geschehen spielt."
+    },
+    {
+     "begriff": "Kasus",
+     "einfach": "Die grammatische Form eines Nomens, zum Beispiel Akkusativ oder Dativ."
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "titel": "Nebensatzarten (Folie 31)",
+   "kurz": "Sätze mit Nebensätzen: Subjektsätze stehen für das Subjekt, Objektsätze für das Objekt, Adverbialsätze für Angaben und Attributsätze für Zusätze zu Nomen.",
+   "beispiel": "„Wenn Toni Witze erzählt, lache ich“ ist ein Adverbialsatz.",
+   "begriffe": [
+    {
+     "begriff": "Objektsatz",
+     "einfach": "Ein Nebensatz in der Rolle des Objekts."
+    },
+    {
+     "begriff": "Adverbialsatz",
+     "einfach": "Ein Nebensatz in der Rolle einer Angabe."
+    },
+    {
+     "begriff": "Attributsatz",
+     "einfach": "Ein Nebensatz als Zusatz zu einem Nomen."
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "titel": "Satzklammer und Verbstellung (Folie 43–47)",
+   "kurz": "Im deutschen Hauptsatz können Teile des Verbs auseinandergerissen werden, dazwischen stehen andere Satzteile. Das finite Verb steht vorn, der Rest hinten. Deutsch hat gemischte Verbstellung: im Hauptsatz V2, im Nebensatz Verbend.",
+   "beispiel": "„Frau Schulz reist im Sommer nach Florenz ab“: „reist“ und „ab“ gehören zusammen und sind getrennt.",
+   "begriffe": [
+    {
+     "begriff": "Satzklammer",
+     "einfach": "Das finite Verb vorn und der Rest des Verbs hinten umklammern den Satz."
+    },
+    {
+     "begriff": "diskontinuierlich",
+     "einfach": "Getrennt, nicht zusammenhängend."
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "titel": "Felder in anderen Satztypen (Folie 51–60)",
+   "kurz": "Im Aussagesatz ist das Vorfeld immer gefüllt. In anderen Satztypen sind die Felder anders besetzt. Nebensätze lassen sich ebenfalls mit dem Feldermodell analysieren. Die Konjunktion steht in der linken Satzklammer, das finite Verb in der rechten. Beides zusammen kommt nicht vor.",
+   "beispiel": "„Dass ich das noch erleben darf!“ hat „dass“ links. „Hätte ich doch nur mehr Geld!“ hat das Verb links und keine Konjunktion.",
+   "begriffe": [
+    {
+     "begriff": "komplementäre Distribution",
+     "einfach": "Zwei Elemente schließen sich am selben Platz gegenseitig aus."
+    },
+    {
+     "begriff": "Ausruf",
+     "einfach": "Ein Satz, der Gefühl ausdrückt, oft mit besonderer Verbstellung."
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "titel": "Drach’sche Regeln (Folie 64)",
+   "kurz": "Drach sagte, dass sich viele Satztypen auf wenige Beziehungen zurückführen lassen: Satzglieder wandern ins Vorfeld (Topikalisierung), und das finite Verb wird nach vorn gestellt (Finitumvoranstellung). Daraus folgt, dass Verbendstellung allen Strukturen zugrunde liegt.",
+   "beispiel": "Aus dem Nebensatz „dass Frau Schulz abreist“ entsteht der Hauptsatz „Frau Schulz reist ab“, indem das Verb nach vorn rückt.",
+   "begriffe": [
+    {
+     "begriff": "Topikalisierung",
+     "einfach": "Ein Satzglied wird ins Vorfeld gestellt."
+    },
+    {
+     "begriff": "Finitumvoranstellung",
+     "einfach": "Das finite Verb wird nach vorn in die linke Satzklammer gestellt."
+    }
+   ]
+  }
+ ]
+}

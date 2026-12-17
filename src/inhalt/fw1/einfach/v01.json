@@ -1,13 +1,13 @@
 {
- "quelle": "0383a4958f0a5955",
+ "quelle": "4fdfb058f6338b04",
  "art": 1,
- "erstellt": "2026-12-11",
- "modell": "gemini-3.6-flash",
+ "erstellt": "2026-12-17",
+ "modell": "gemini-3.6-flash + claude-sonnet-5-5",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Was ist Sprache?",
    "kurz": "Sprache hilft Menschen dabei, Gedanken auszutauschen und Wissen weiterzugeben. Der Begriff hat verschiedene Bedeutungen, wie etwa eine konkrete Fremdsprache oder den persönlichen Sprachstil einer Person. Sprachwissenschaftler unterscheiden zudem zwischen den biologischen Grundlagen, dem abstrakten Regelsystem und dem tatsächlichen Sprechen. Ob ein gesprochener Dialekt als eigene Sprache gilt, hängt oft auch von der Politik ab.",
    "beispiel": "Wenn jemand sagt, dass er eine Fremdsprache lernt, meint er ein ganzes System aus Zeichen und Regeln. Sagt dieselbe Person nach einem Schreck, dass es ihr die Sprache verschlagen hat, meint sie ihr aktuelles, konkretes Sprechen.",
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Was macht die Linguistik?",
    "kurz": "Die Linguistik ist die Wissenschaft von der menschlichen Sprache und versucht zu erklären, wie Sprachstrukturen im Kopf funktionieren. Dabei geht es darum, warum wir unendlich viele neue Sätze bilden können und wie Kinder in wenigen Jahren ein ganzes Regelwerk lernen. Neben der reinen Grammatik erforschen andere Bereiche auch, wo Sprache im Gehirn sitzt oder wie Sprache in der Gesellschaft genutzt wird.",
    "beispiel": "Ein Kind hört zu Hause nie eine fertige Liste aller existierenden Sätze, kann aber trotzdem im Alter von vier Jahren mühelos ganz neue Sätze bilden, weil es das zugrundeliegende Regelsystem verstanden hat.",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "id": "u3",
+   "id": "u4",
    "titel": "Die Kernbereiche",
    "kurz": "Die Grammatik teilt sich in verschiedene Kernbereiche auf, die Sprache von den kleinsten Lauten bis hin zur Bedeutung untersuchen. Manche Fachbereiche schauen auf die Lautbildung oder den Aufbau von Wörtern, während andere den Satzbau analysieren. Wieder andere Bereiche beschäftigen sich damit, was Wörter bedeuten und wie Aussagen in der Alltagskommunikation verstanden werden.",
    "beispiel": "Wenn jemand am Esstisch fragt, ob man ihm die Butter geben kann, versteht der Empfänger das nicht als Frage nach seinen Muskelkräften, sondern als höfliche Bitte, die Butter zu reichen.",

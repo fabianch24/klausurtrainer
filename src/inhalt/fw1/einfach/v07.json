@@ -1,0 +1,94 @@
+{
+ "quelle": "7d45c70999c258a3",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Wortbildung und Derivation",
+   "kurz": "Die Wortbildung teilt sich in Komposition und Derivation. Bei der Derivation entstehen neue Wörter durch Affixe. Bei der Konversion wechselt ein Wort die Wortart ohne Affix. Nicht jedes Affix passt zu jedem Wort. Es gibt Einschränkungen durch Wortart, Betonung und bereits vorhandene Wörter.",
+   "beispiel": "Aus „treffen“ wird „das Treffen“ ohne zusätzliche Endung. Das ist Konversion. „Kocher“ klingt schief, weil es schon „Koch“ gibt.",
+   "begriffe": [
+    {
+     "begriff": "Lemma",
+     "einfach": "Ein Wort als Eintrag im Wörterbuch."
+    },
+    {
+     "begriff": "Konversion",
+     "einfach": "Wortartwechsel ohne Affix, zum Beispiel treffen und das Treffen."
+    },
+    {
+     "begriff": "Blockierung",
+     "einfach": "Eine Bildung ist nicht möglich, weil schon ein Wort mit derselben Bedeutung existiert."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Köpfe und Hierarchie der Wortstruktur",
+   "kurz": "Bei zusammengesetzten und abgeleiteten Wörtern bestimmt ein Teil, der Kopf, die Eigenschaften des ganzen Wortes. Im Deutschen steht der Kopf immer rechts. Er gibt dem Wort Wortart und Genus.",
+   "beispiel": "In „Frauchen“ bestimmt das Suffix „-chen“, dass das Wort sächlich ist, obwohl „Frau“ weiblich ist.",
+   "begriffe": [
+    {
+     "begriff": "Kopf",
+     "einfach": "Der Teil eines Wortes, der Wortart und Genus bestimmt."
+    },
+    {
+     "begriff": "Right-Hand-Head-Rule",
+     "einfach": "Im Deutschen steht der Kopf bei Wortbildungen rechts."
+    },
+    {
+     "begriff": "Kopfvererbung",
+     "einfach": "Die Eigenschaften des Kopfes gehen auf das ganze Wort über."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Kompositionstypen und Semantik",
+   "kurz": "Zusammensetzungen gibt es in mehreren Typen. Bei der Determinativkomposition bestimmt das erste Wort das zweite näher. Bei der Kopulativkomposition sind beide gleichwertig. Eine Possessivkomposition hat keinen Kern und verweist auf etwas Äußeres.",
+   "beispiel": "Ein Wildschwein ist ein Schwein, deshalb endozentrisch. Ein Grünschnabel ist kein Schnabel, deshalb exozentrisch.",
+   "begriffe": [
+    {
+     "begriff": "Determinativkompositum",
+     "einfach": "Das erste Glied bestimmt das zweite näher, zum Beispiel Schulheft."
+    },
+    {
+     "begriff": "Kopulativkompositum",
+     "einfach": "Beide Glieder sind gleichberechtigt, zum Beispiel süß-sauer."
+    },
+    {
+     "begriff": "endozentrisch",
+     "einfach": "Das Ganze ist eine Unterart des Kopfes."
+    },
+    {
+     "begriff": "exozentrisch",
+     "einfach": "Das Ganze hat keinen Kern und verweist auf etwas anderes, zum Beispiel Grünschnabel."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Dazu kommen weitere Punkte. Affixe sind unterschiedlich produktiv. Kofferwörter entstehen durch Verschmelzen zweier Wörter. Kurzwörter zählen nicht als Komposition. Bei der Reduplikation wird ein Wort verdoppelt, manchmal mit einem anderen Laut.",
+   "beispiel": "„Brunch“ ist aus „Breakfast“ und „Lunch“ gemischt. „Hickhack“ ist eine Reduplikation mit Lautwechsel.",
+   "begriffe": [
+    {
+     "begriff": "Produktivität",
+     "einfach": "Wie häufig ein Affix zur Bildung neuer Wörter genutzt wird."
+    },
+    {
+     "begriff": "Kofferwort",
+     "einfach": "Ein Wort aus Teilen zweier anderer Wörter."
+    },
+    {
+     "begriff": "Reduplikation",
+     "einfach": "Verdopplung eines Wortes, oft mit Lautvariation, zum Beispiel Hickhack."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "quelle": "294c0622580596b7",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Überblick der Grundvorstellungen",
+   "kurz": "Es gibt mehrere Grundvorstellungen zur Multiplikation. Zeitlich-sukzessiv heißt: Dieselbe Menge wird nacheinander wiederholt. Räumlich-simultan heißt: Gleiche Mengen liegen gleichzeitig nebeneinander. Kombinatorisch heißt: Man bildet alle möglichen Paare zweier Mengen. Bei der Division unterscheidet man Aufteilen und Verteilen.",
+   "beispiel": "Drei Tüten mit je vier Bonbons nebeneinander sind räumlich-simultan. Drei Hosen und vier Pullover ergeben kombinatorisch zwölf Outfits.",
+   "begriffe": [
+    {
+     "begriff": "zeitlich-sukzessiv",
+     "einfach": "Wiederholung in einer zeitlichen Abfolge."
+    },
+    {
+     "begriff": "räumlich-simultan",
+     "einfach": "Gleiche Mengen sind gleichzeitig angeordnet."
+    },
+    {
+     "begriff": "kombinatorisch",
+     "einfach": "Alle möglichen Kombinationen zweier Mengen."
+    },
+    {
+     "begriff": "Aufteilen",
+     "einfach": "Man fragt, wie oft eine Menge in eine andere passt."
+    },
+    {
+     "begriff": "Verteilen",
+     "einfach": "Man verteilt eine Menge gleichmäßig auf eine bestimmte Anzahl."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Didaktische Vor- und Nachteile",
+   "kurz": "Multiplikation als wiederholte Addition ist anschaulich und hat Alltagsbezug. Sie hat aber Nachteile: Man erkennt nicht von selbst, dass man die Faktoren vertauschen darf, und die Multiplikation wirkt nur wie eine Abkürzung.",
+   "beispiel": "Vier mal drei als dreimal drei plus drei plus drei, aber drei mal vier als viermal vier plus vier plus vier. Dass beides gleich viel ergibt, sieht man nicht gleich.",
+   "begriffe": [
+    {
+     "begriff": "wiederholte Addition",
+     "einfach": "Multiplikation als mehrfaches Addieren desselben Summanden."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Weitere Grundvorstellungen sind Skalierung, multiplikativer Vergleich und Proportionalität. Multiplikation macht nicht immer größer, bei Zahlen unter eins macht sie kleiner. Rechenstrategien sind Nachbaraufgabe, Tauschaufgabe, Verdoppeln und Halbieren sowie gegensinniges Verändern. Das kleine Einmaleins führt man heute ganzheitlich ein und beginnt mit Kernaufgaben. Bei der Division helfen Umkehraufgaben.",
+   "beispiel": "Für drei mal acht kann man vier mal acht rechnen und acht abziehen. Für achtundvierzig geteilt durch acht denkt man: Sechs mal acht ist achtundvierzig.",
+   "begriffe": [
+    {
+     "begriff": "Kernaufgaben",
+     "einfach": "Wichtige Grundaufgaben des Einmaleins, zum Beispiel die Fünferreihe."
+    },
+    {
+     "begriff": "Umkehraufgabe",
+     "einfach": "Die Rechnung rückwärts, zum Beispiel Multiplikation für eine Division."
+    },
+    {
+     "begriff": "Proportionalität",
+     "einfach": "Zwei Größen verändern sich im gleichen Verhältnis."
+    }
+   ]
+  }
+ ]
+}

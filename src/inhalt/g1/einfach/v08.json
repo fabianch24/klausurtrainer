@@ -1,0 +1,66 @@
+{
+ "quelle": "63dcecd1c1d3c17a",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Hauptstrategien des halbschriftlichen Rechnens",
+   "kurz": "Halbschriftliches Rechnen heißt, Zwischenschritte aufzuschreiben, ohne ein festes Verfahren zu benutzen. Man rechnet mit ganzen Zahlen statt mit einzelnen Ziffern. Es gibt drei Hauptstrategien: schrittweise, stellenweise und ableiten. Beim Ableiten kann man vereinfachen oder eine Hilfsaufgabe lösen. Bei der Hilfsaufgabe muss man am Ende korrigieren.",
+   "beispiel": "Bei 98 plus 45 rechnet man 100 plus 45 und zieht zwei ab. Das ist eine Hilfsaufgabe mit Zurückrechnen.",
+   "begriffe": [
+    {
+     "begriff": "halbschriftliches Rechnen",
+     "einfach": "Rechnen mit notierten Zwischenschritten ohne feste Vorgabe."
+    },
+    {
+     "begriff": "schrittweises Rechnen",
+     "einfach": "Eine Zahl wird in Teilschritte zerlegt."
+    },
+    {
+     "begriff": "stellenweises Rechnen",
+     "einfach": "Beide Zahlen werden nach ihren Stellen zerlegt und die Stellen einzeln verrechnet."
+    },
+    {
+     "begriff": "Vereinfachen",
+     "einfach": "Man ersetzt die Aufgabe durch eine gleichwertige, leichtere. Man muss nichts zurückrechnen."
+    },
+    {
+     "begriff": "Hilfsaufgabe",
+     "einfach": "Man löst eine ähnliche leichtere Aufgabe und korrigiert das Ergebnis danach."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Notationsformen und deren Vor- und Nachteile",
+   "kurz": "Für das Aufschreiben gibt es verschiedene Formen, zum Beispiel Rechenstrich und Tabelle. Jede Form hat Vor- und Nachteile.",
+   "beispiel": "Ein Rechenstrich zeigt die Schritte anschaulich. Eine Tabelle ordnet die Stellen übersichtlich.",
+   "begriffe": [
+    {
+     "begriff": "Notationsform",
+     "einfach": "Die Art, wie Rechenschritte aufgeschrieben werden."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Empirische Befunde (Studie von Selter, 2000)",
+   "kurz": "Die Studie von Selter zeigt: Kinder rechnen bei Addition und Subtraktion meist schrittweise oder stellenweise. Ableiten kommt kaum vor. Nach der Einführung der schriftlichen Verfahren rechneten viele Kinder auch einfache Aufgaben schriftlich, obwohl sie im Kopf leichter gewesen wären.",
+   "beispiel": "Für 701 minus 698 wäre Ergänzen am einfachsten. Trotzdem rechnet ein Kind nach dem schriftlichen Verfahren aufwendig mit Stellen.",
+   "begriffe": [
+    {
+     "begriff": "Ergänzen",
+     "einfach": "Subtraktion durch Ergänzen vom kleineren zum größeren Wert."
+    },
+    {
+     "begriff": "schriftliches Verfahren",
+     "einfach": "Festes Rechenverfahren stellenweise mit Ziffern."
+    }
+   ]
+  }
+ ]
+}

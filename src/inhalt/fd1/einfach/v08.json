@@ -1,0 +1,134 @@
+{
+ "quelle": "9c10dafa1bca626e",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Was ist KJL? (Ewers 2012, Folie 4)",
+   "kurz": "KJL ist kein eigenes Genre, sondern ein Sammelbegriff. Nach Ewers gibt es drei Sichtweisen: Faktische KJL ist, was Kinder wirklich lesen. Intentionale KJL ist, was man für sie für geeignet hält. Originäre KJL ist, was eigens für sie geschrieben und über spezialisierte Verlage verbreitet wird.",
+   "beispiel": "Ein Kind liest einen Erwachsenenkrimi: Das ist faktische KJL. Ein Buch aus dem Kinderbuchverlag, extra für Kinder geschrieben, ist originäre KJL.",
+   "begriffe": [
+    {
+     "begriff": "faktische KJL",
+     "einfach": "Alles, was Kinder und Jugendliche tatsächlich lesen."
+    },
+    {
+     "begriff": "intentionale KJL",
+     "einfach": "Texte, die man für Kinder und Jugendliche für geeignet hält."
+    },
+    {
+     "begriff": "originäre KJL",
+     "einfach": "Texte, die gezielt für Kinder und Jugendliche geschrieben und vermarktet werden."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Geschichte der KJL (Folie 5)",
+   "kurz": "Kinderliteratur hat eine lange Geschichte. Es begann mit Kinderliedern und Fabeln, dann kamen Aufklärung und Romantik mit den Brüdern Grimm. Später entstanden viele Genres, mit Kästner und Lindgren eine realistische Kinderliteratur, ab den 1970ern kritische Bücher. Heute gibt es oft Serien, die in Medienverbünden erscheinen.",
+   "beispiel": "Eine Buchreihe erscheint auch als Hörspiel, Film und Spiel. Das ist ein Medienverbund.",
+   "begriffe": [
+    {
+     "begriff": "Serialisierung",
+     "einfach": "Dieselbe Geschichte erscheint in Fortsetzungen und Reihen."
+    },
+    {
+     "begriff": "Medienverbund",
+     "einfach": "Dasselbe Thema wird in mehreren Medien zugleich angeboten."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Symbolsystem KJL (Ewers 2012, Folie 8)",
+   "kurz": "KJL hat typische Merkmale: Sie nutzt oft mehrere Ausdrucksformen zugleich, mischt Genres und greift Themen auf, die Kinder in ihrer Entwicklung beschäftigen. Häufig gibt es Wiederholungen und Gegensätze im Aufbau.",
+   "beispiel": "Ein Bilderbuch kombiniert Märchen, Sachinformation und Bilder. Es greift die Angst vor der Dunkelheit auf, die viele Kinder kennen.",
+   "begriffe": [
+    {
+     "begriff": "multimodal",
+     "einfach": "Mehrere Zeichenarten zugleich, zum Beispiel Text und Bild."
+    },
+    {
+     "begriff": "hybridisierte Genres",
+     "einfach": "Gemischte Genres in einem Werk."
+    },
+    {
+     "begriff": "Entwicklungsaufgaben",
+     "einfach": "Aufgaben, die Kinder in einem Alter bewältigen müssen."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Bilderbuch: Dimensionen nach Staiger (2014, Folie 9)",
+   "kurz": "Ein Bilderbuch kann man aus sieben Blickwinkeln betrachten, zum Beispiel nach Umfeld, Umschlag und Zusatztexten, Wörtern, Bildern, Schrift, dem Zusammenspiel der Zeichen und der Erzählweise. Staiger hat diese Dimensionen zusammengestellt.",
+   "beispiel": "Bei einem Bilderbuch fragt man nicht nur, was erzählt wird, sondern auch, wie Schrift und Bilder zusammenwirken.",
+   "begriffe": [
+    {
+     "begriff": "paratextuell",
+     "einfach": "Alles rund um den Haupttext, zum Beispiel Titel und Klappentext."
+    },
+    {
+     "begriff": "piktorial",
+     "einfach": "Das Bildliche, also die Illustrationen."
+    },
+    {
+     "begriff": "intermodal",
+     "einfach": "Das Zusammenspiel von Text und Bild."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Text-Bild-Relationen (Folie 11 bis Folie 16)",
+   "kurz": "In einem Bilderbuch stehen Text und Bild in einer bestimmten Beziehung. Sie können sich gleichen (symmetrisch), ergänzen (komplementär), erweitern, laufen als Gegenstimmen nebeneinander (kontrapunktisch) oder widersprechen sich (kontradiktorisch).",
+   "beispiel": "Der Text sagt „Das Wetter war schön“, das Bild zeigt aber Regen. So entsteht ein Widerspruch.",
+   "begriffe": [
+    {
+     "begriff": "symmetrisch",
+     "einfach": "Text und Bild sagen dasselbe."
+    },
+    {
+     "begriff": "komplementär",
+     "einfach": "Text und Bild ergänzen sich."
+    },
+    {
+     "begriff": "kontrapunktisch",
+     "einfach": "Text und Bild stehen im Gegensatz zueinander."
+    },
+    {
+     "begriff": "kontradiktorisch",
+     "einfach": "Text und Bild widersprechen sich."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "titel": "Handlungssystem KJL (Folie 20)",
+   "kurz": "Das Handlungssystem fragt, wer die KJL macht, wie sie verbreitet wird und wie Kinder sie nutzen. Dazu gehören Autorinnen, Verlage und das Lesen in Freizeit und Schule. Rosebrock unterscheidet drei Aufgaben von KJL im Unterricht: etwas lernen, Kunst erleben und Lust zum Lesen wecken.",
+   "beispiel": "Eine Lehrerin liest ein Gedicht vor, damit die Kinder dessen Klang genießen. Das ist die ästhetisch-didaktische Funktion.",
+   "begriffe": [
+    {
+     "begriff": "Handlungssystem",
+     "einfach": "Alle Beteiligten und Vorgänge um die KJL: Schreiben, Verbreiten, Lesen."
+    },
+    {
+     "begriff": "thematisch-didaktisch",
+     "einfach": "Die KJL dient dazu, ein Thema zu behandeln."
+    },
+    {
+     "begriff": "ästhetisch-didaktisch",
+     "einfach": "Die KJL dient dazu, Literatur als Kunst zu erleben."
+    },
+    {
+     "begriff": "leseanimatorisch-didaktisch",
+     "einfach": "Die KJL dient dazu, Lust aufs Lesen zu machen."
+    }
+   ]
+  }
+ ]
+}
