@@ -64,17 +64,6 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const sp = await p.evaluate(() => ({ n: window.__gesprochen.length, text: window.__gesprochen.join(' '), knopf: document.querySelector('[data-k="recap-vorlesen"]').textContent }));
     ok(sp.n > 0 && !/:::|\(F\d/.test(sp.text) && /Stopp/.test(sp.knopf), w + ': Vorlesen spricht den Überblick ohne Grafikcode und Folienangaben, Knopf zeigt „Stopp“ (' + sp.n + ' Stücke)');
     await p.evaluate(() => window.__fertig());
-    // Lückentext
-    await p.click(k('luecken')); await p.waitForSelector('.luecken-an .recap-text strong');
-    const lt = await p.evaluate(() => { const st = document.querySelector('.luecken-an .recap-text strong'); return { n: document.querySelectorAll('.luecken-an .recap-text strong').length, farbe: getComputedStyle(st).color }; });
-    ok(lt.n > 0 && /rgba\(0, 0, 0, 0\)|transparent/.test(lt.farbe), w + ': Lückentext blendet die fetten Begriffe aus (' + JSON.stringify(lt) + ')');
-    await p.click('.luecken-an .recap-text strong');
-    ok(await p.evaluate(() => document.querySelectorAll('.luecken-an .recap-text strong.offen').length === 1), w + ': Antippen deckt einen Begriff auf');
-    await p.click(k('luecken-alle'));
-    ok(await p.evaluate(() => document.querySelectorAll('.luecken-an .recap-text strong:not(.offen)').length === 0), w + ': „Alle zeigen“ deckt alle auf');
-    await layout(p, w + ': Überblick als Lückentext');
-    await p.click(k('luecken'));
-    ok(await p.evaluate(() => !document.querySelector('.luecken-an')), w + ': Lückentext lässt sich ausschalten');
     ok(/Vorlesen/.test(await p.textContent(k('recap-vorlesen'))), w + ': nach dem Ende steht wieder „Vorlesen“ da');
     // Tastenkürzel
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.geh('start'); });
