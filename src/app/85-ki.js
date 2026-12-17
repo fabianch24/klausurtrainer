@@ -394,7 +394,7 @@ function kiVorschlaege() {
   if (z && z.next) { const wo = teilName(S.module[z.next.E.mid], true) === z.p.kurz ? z.p.kurz : z.p.kurz + ", " + teilName(S.module[z.next.E.mid], true); aus.push("Frag mich ab: " + wo + ", Vorlesung " + z.next.E.nr); }
   aus.push("Was soll ich heute lernen?");
   if (z && z.next) aus.push("Erkläre mir „" + z.next.E.titel + "“ einfach.");
-  if ((S.ki.status || {}).werkstatt) aus.push("Auftrag: Im KI-Chat soll man Antworten vorlesen lassen können.");
+  // Keine Aufträge als Vorschlag (ab 6.23): Vorlesen gibt es seit 5.30 unter jeder Antwort.
   return aus;
 }
 function kiNachrichten() {
