@@ -1,6 +1,6 @@
 document.documentElement.lang = document.documentElement.lang || "de"; // für Silbentrennung (hyphens: auto)
 /* ---------- Start ---------- */
-window.__kt = { S, render, veraltet: () => { letzterAbgleich = 0; }, profil: () => profilVeroeffentlichen(), kiBereichFuer, grafikAusText, blitzPool, spielKey, pruefung, planNummern }; // nur für Tests
+window.__kt = { S, render, veraltet: () => { letzterAbgleich = 0; }, profil: () => profilVeroeffentlichen(), kiBereichFuer, grafikAusText, blitzPool, spielKey, pruefung, planNummern, planSucheRoh }; // nur für Tests
 // Layout-Prüfung (tests/layout_qa.js): jede Aufgabe und jede Seite einzeln zeigen. Nur aktiv, wenn der Test window.__kt_test setzt.
 if (window.__kt_test) Object.assign(window.__kt, {
   geh,
