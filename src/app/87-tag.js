@@ -192,8 +192,8 @@ function planFilter(l, ordner, n) {
   return (l || []).filter((t) => t && t.url && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && new RegExp("^0?" + n + "\\.").test(t.name))
     .sort((a, b) => a.name.localeCompare(b.name, "de", { numeric: true }));
 }
-function planNummern(ue, nr) { // gesuchte Nummern in Reihenfolge: die eigene, dann frühere (Übung: das letzte Blatt, Vorlesung: bis zu drei zurück)
-  const l = [nr]; for (let k = nr - 1; k >= Math.max(1, nr - (ue ? 1 : 3)); k--) l.push(k); return l;
+function planNummern(ue, nr) { // gesuchte Nummern in Reihenfolge: die eigene; nur bei Übungen zusätzlich das letzte Blatt davor. Vorlesungen nie mit älteren Folien auffüllen (ab 6.24, Fabian: „bei der aktuellen Woche sind alte Vorlesungen, das darf nicht mehr passieren“)
+  const l = [nr]; if (ue && nr > 1) l.push(nr - 1); return l;
 }
 function planWaehlen(o, listen) { // erste Nummer mit Treffern
   const nums = planNummern(o.ue, o.nr);
