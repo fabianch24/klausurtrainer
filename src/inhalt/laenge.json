@@ -71,7 +71,7 @@
 ],
 "sb1-v6-fz10": [
 "Salamanca-Erklärung (1994), UN-Behindertenrechtskonvention (2006), Ratifizierung durch den Bundestag (2009)",
-"PISA-Studie (2000), Einführung des G8-Abiturs (2001), Bologna-Prozess im Schulsystem (2003)",
+"PISA-Studie (2000), Einführung des G8-Abiturs (2001), Bologna-Prozess im Schulsystem (2003), Föderalismusreform (2006)",
 "Kultusministerkonferenz (1999), Einführung von Lernstandserhebungen (2004), PISA-E (2005)",
 "Deutscher Bildungsbericht (2002), Schulgesetzänderung in Hessen (2005), KMK-Beschluss (2008)",
 "Einführung der Ganztagsschulen (2003), Zentralabitur (2006), Inklusionsgesetz (2010)"
@@ -148,14 +148,14 @@
 ],
 "sb1-v8-fz24": [
 "Hohe Verhaltensaktivität kann zu mentaler Überforderung des Arbeitsgedächtnisses führen und garantiert kein Lernen",
-"Mentale Aktivität entsteht automatisch immer dann, wenn Schülerinnen und Schüler sich viel bewegen",
+"Mentale Aktivität entsteht automatisch immer dann, wenn Schülerinnen und Schüler sich viel bewegen und aktiv beteiligen",
 "Verhaltenstätigkeit ist ein verlässlicher Indikator für tiefe kognitive Verarbeitungsprozesse",
 "Kognitive Aktivierung erfordert zwingend eine laute und aktive Beteiligung aller Lernenden",
 "Wer im Unterricht ruhig sitzt und zuhört, zeigt niemals kognitive Aktivität beim Lernen"
 ],
 "sb1-v8-f10": [
 "Sensitivität/Responsivität bezüglich Lernprozessen und Beziehungsqualität",
-"Disziplinierung und strikte Einhaltung der Regeln",
+"Disziplinierung und strikte Einhaltung der Regeln im gesamten Unterricht und in Pausen",
 "Medieneinsatz und visuelle Veranschaulichung",
 "Leistungskontrolle und Benotungstransparenz",
 "Hausaufgabenbetreuung und Fehleranalyse"
@@ -177,7 +177,7 @@
 "sb1-v9-f08": [
 "Einführung (Zusammenfassung und Wiederholung bereits gelernter Inhalte)",
 "Planung (Auswahl von Materialien und Zeitrahmen)",
-"Präsentation (Vorstellung neuer Konzepte vor der Klasse)",
+"Präsentation (Vorstellung neuer Konzepte durch die Lehrkraft vor der gesamten Klasse)",
 "Übung (Anwendung des Gelernten in Einzelaufgaben)",
 "Kontrolle (Überprüfung des Lernfortschritts durch Tests)"
 ],
@@ -191,17 +191,17 @@
 "Nein; jede Methode hat Vor- und Nachteile, mit verschiedenen Methoden lassen sich verschiedene Ziele erreichen, Methodenvielfalt ist das Zauberwort",
 "Ja, es gibt eine universell beste Methode, die in jedem Kontext optimal funktioniert.",
 "Eine einzige Methode ist immer die effektivste, wenn sie konsequent angewendet wird.",
-"Die richtige Methode ist festgelegt und sollte nicht variiert werden, um Konsistenz zu gewährleisten."
+"Die richtige Methode ist für alle Fächer festgelegt und sollte nicht variiert werden, um Konsistenz zu gewährleisten und die Lernenden nicht zu verunsichern."
 ],
 "sb1-v9-fz12": [
 "Vortrag, fragend-entwickelndes Gespräch, dialogische Gesprächsführung, direkte Instruktion",
-"Gruppenarbeit, Projektbasiertes Lernen, Flipped Classroom, Lernstationen",
+"Gruppenarbeit, Projektbasiertes Lernen, Flipped Classroom, Lernstationen und Planspiele der Lernenden",
 "Selbststudium, Lernsoftware, Peer-Teaching, Lernspiele",
 "Fallstudien, Exkursionen, Rollenspiele, Lernjournale"
 ],
 "sb1-v9-fz22": [
 "Für Lernende mit geringen Vorkenntnissen oder Lernschwierigkeiten und für hoch strukturierte, in Teilbereiche gliederbare Inhalte",
-"Für hochbegabte Lernende, die komplexe, offene Fragestellungen bevorzugen, und für fächerübergreifende Projekte.",
+"Für hochbegabte Lernende, die komplexe, offene Fragestellungen bevorzugen, und für fächerübergreifende Projekte mit freier Themenwahl und wenig Anleitung.",
 "Für Lernende, die bereits Expertenwissen besitzen und nur vertiefende Diskussionen benötigen.",
 "Für sehr motivierte Schüler*innen, die eigenständig ohne Struktur lernen können."
 ],
@@ -209,7 +209,7 @@
 "Enrollment (Bildungsexpansion), Bildungsausgaben, Bildungsorganisation (Governance)",
 "Lehrpläne, Prüfungsformate, Schulgröße",
 "Schülerzahlen, Lehrerqualifikation, Klassengröße",
-"Unterrichtszeit, Lernmaterialien, Schulfinanzierung"
+"Unterrichtszeit pro Fach, Lernmaterialien und Schulbücher, Schulfinanzierung durch Länder"
 ],
 "sb2-v2-z11": [
 "Primarschulen expandierten vor allem im 19. Jh., Sekundarschulen im 20. Jh., Hochschulen in der 2. Hälfte des 20. Jh.",
@@ -238,7 +238,7 @@
 "sb2-v2-z15": [
 "Die Zuordnung von Schüler:innen zu unterschiedlichen Bildungsgängen (nach Leistung o. a.), mit unterschiedlichen Schulen und Curricula",
 "Ein einheitliches Schulsystem, in dem alle Schüler*innen denselben Lehrplan ohne Differenzierung erhalten.",
-"Ein Modell, bei dem Schüler*innen nach ihrem Alter in gleiche Klassen eingeteilt werden, unabhängig von Leistungen.",
+"Ein Modell, bei dem Schüler*innen nach ihrem Alter in gleiche Klassen eingeteilt werden, unabhängig von Leistungen und Herkunft und ohne Wechsel der Schulform.",
 "Ein Ansatz, bei dem alle Lernenden dieselben Prüfungen schreiben, ohne unterschiedliche Lernwege."
 ],
 "sb2-v2-z16": [
@@ -267,7 +267,7 @@
 ],
 "sb2-v2-z21": [
 "Quasi-universell für Primar- und Sekundarschulen (Schulpflicht); tertiär traditionell berufliche Bildung, Verschiebung zur Akademisierung, international im Mittelfeld",
-"Streng freiwillig für alle Bildungsstufen; tertiär ausschließlich akademisch geprägt ohne Praxiselemente, international absolute Spitze",
+"Streng freiwillig für alle Bildungsstufen; tertiär ausschließlich akademisch geprägt ohne Praxiselemente, international weltweit absolute Spitze bei allen Quoten und Abschlüssen",
 "Selektiv für Primar- und Sekundarschulen ohne Pflicht; tertiär rein duale Ausbildung ohne Hochschulen, international ganz am Ende",
 "Ausschließlich privatfinanziert im Elementarbereich; tertiär stark schrumpfend zugunsten des Arbeitsmarktes, international unplatziert"
 ],
@@ -305,7 +305,7 @@
 "Frauen profitieren als Lernende (heute oft Umkehrung der früheren Ungleichheit) und als Mütter (Nachfrage nach frühkindlicher Bildung)",
 "Männer dominieren als Lernende in allen Fächern und als Väter bei der Nachfrage nach schulischer Bildung",
 "Frauen stagnieren als Lernende im MINT-Bereich und haben keinerlei Einfluss auf die frühkindliche Nachfrage",
-"Eltern steuern die Bildungskarrieren primär über das Einkommen der Väter und die traditionelle Rollenverteilung"
+"Eltern steuern die Bildungskarrieren primär über das Einkommen der Väter und die traditionelle Rollenverteilung der Geschlechter in der Familie"
 ],
 "sb2-v3-z17": [
 "Parteien haben unterschiedliche Ideologien und Wählerschaften und machen deshalb unterschiedliche (Bildungs-)Politik",
@@ -317,23 +317,23 @@
 "Höhere Ausgaben für frühkindliche Bildung, späteres Tracking und mehr Gesamtschulen, mehr finanzielle Unterstützung und geringere Studiengebühren",
 "Geringere Ausgaben für den Elementarbereich, früheres Tracking und mehr Eliteschulen, weniger Stipendien",
 "Privatisierung der frühkindlichen Bildung, Ausbau von Gymnasien und Selektion, steigende Studiengebühren",
-"Gleichbleibende Budgets für Schulen, selektives Schulsystem ohne Gesamtschulen und hohe private Zuzahlungen"
+"Gleichbleibende Budgets für Schulen, selektives Schulsystem ohne Gesamtschulen und hohe private Zuzahlungen der Eltern für Schulen und Hochschulen insgesamt"
 ],
 "sb2-v3-z19": [
 "Weil Regierung, Gewerkschaften und Arbeitgeber kooperieren: Arbeitgeber verpflichten sich zur Ausbildung, Gewerkschaften verzichten auf hohe Lohnforderungen, der Staat reguliert und standardisiert",
-"Weil dort ausschließlich marktwirtschaftliche Mechanismen ohne staatliche Eingriffe oder kollektive Absprachen gelten",
+"Weil dort ausschließlich marktwirtschaftliche Mechanismen ohne staatliche Eingriffe oder kollektive Absprachen gelten und Betriebe Ausbildung nur nach kurzfristigem Gewinn anbieten, während Gewerkschaften keine Rolle spielen",
 "Weil multinationale Konzerne die alleinige Kontrolle über die berufliche Qualifikation und Zertifizierung ausüben",
 "Weil der zentralistische Einheitsstaat alle Bildungswege direkt vorgibt und Verbände keinerlei Mitsprache haben"
 ],
 "sb2-v3-z20": [
 "Soft Power durch Benchmarking und Best Practice, etwa über Bildungsberichte und PISA; oft mit Fokus auf ökonomischen Nutzen (Humankapital)",
 "Harte Gesetze durch supranationale Verordnungen und direkte Finanzhilfen; mit Fokus auf nationale Souveränität",
-"Rechtliche Sanktionen bei Nichterfüllung globaler Lehrpläne; primär ausgerichtet auf ideologische Gleichmachung",
+"Rechtliche Sanktionen bei Nichterfüllung globaler Lehrpläne; primär ausgerichtet auf ideologische Gleichmachung und Vereinheitlichung der nationalen Bildungssysteme",
 "Finanzielle Unterstützung für Krisenstaaten ohne Bedingungen; ausschließlich fokussiert auf kulturelle Identität"
 ],
 "sb2-v3-z21": [
 "Bestehende Institutionen begrenzen den Handlungsspielraum; eingeschlagene Pfade sind schwer zu wechseln (positive Feedback-Effekte)",
-"Neue Reformen setzen sich sofort und ohne Widerstände durch; historische Strukturen spielen keine Rolle mehr",
+"Neue Reformen setzen sich sofort und ohne Widerstände durch; historische Strukturen spielen keine Rolle mehr, da Institutionen jederzeit frei wählbar sind",
 "Politische Akteure wechseln institutionelle Rahmenbedingungen flexibel je nach aktueller Kassenlage",
 "Wandel erfolgt stets sprunghaft und revolutionär, da alte Pfade keinerlei bindende Wirkung entfalten"
 ],
@@ -341,7 +341,7 @@
 "Im Mittelalter Hauptanbieter von Bildung (Dom- und Klosterschulen); Protestanten hatten Interesse an Expansion (Bibelstudium); im 19. Jh. wollte der Staat mehr Einfluss",
 "In der Antike Hauptträger der Volksschulen; Monarchen stoppten jegliche Expansion; im 20. Jh. privates Monopol",
 "Im Mittelalter fernab jeglicher Bildungsinstitutionen; Aufklärung schuf Klosterschulen; Staat zog sich völlig zurück",
-"Ausschließlich weltliche Ausrichtung im Mittelalter; Reformatoren lehnten Bibelstudium ab; Kirchen verloren Einfluss"
+"Ausschließlich weltliche Ausrichtung im Mittelalter; Reformatoren lehnten Bibelstudium ab; Kirchen verloren Einfluss, weil der Staat im 19. Jahrhundert Bildung vollständig den Gemeinden überließ"
 ],
 "sb2-v4-z10": [
 "Höhere Löhne, geringere Arbeitslosigkeit, mehr politische Partizipation, sozialer Aufstieg, höhere Lebenserwartung",
@@ -352,7 +352,7 @@
 "sb2-v4-z11": [
 "Niedrige Jugendarbeitslosigkeit und Lohnungleichheit, aber höhere Bildungs- und Geschlechterungleichheit und Anfälligkeit für Deindustrialisierung",
 "Hohe Jugendarbeitslosigkeit und große Lohnungleichheit, aber niedrigere Bildungsungleichheit und Stabilität",
-"Geringe Bildungsungleichheit und absolute Geschlechtergerechtigkeit, dafür massive Jugendarbeitslosigkeit",
+"Geringe Bildungsungleichheit und absolute Geschlechtergerechtigkeit, dafür massive Jugendarbeitslosigkeit und hohe Staatsausgaben für Betriebe und berufliche Schulen",
 "Keinerlei Zielkonflikte erkennbar: perfekte Verteilungsgerechtigkeit bei minimalen ökonomischen Risiken"
 ],
 "sb2-v4-z12": [
@@ -363,13 +363,13 @@
 ],
 "sb2-v4-z14": [
 "Sie zielen darauf, menschliche Fähigkeiten zu schaffen, zu erhalten und zu mobilisieren; Bildungspolitik ist ein Kernbestandteil des modernen Wohlfahrtsstaats",
-"Sie konzentrieren sich rein auf monetäre Transfers und steuern den Konsum.",
+"Sie konzentrieren sich rein auf monetäre Transfers und steuern den Konsum der Haushalte; Bildungspolitik spielt im modernen Wohlfahrtsstaat keine nennenswerte Rolle mehr",
 "Sie blockieren die Entfaltung des Marktes und senken staatliche Einnahmen.",
 "Sie privatisieren das gesamte Schulsystem und privatisieren alle Risiken."
 ],
 "sb2-v4-z15": [
 "Sozialdemokratisch (Skandinavien), liberal (angelsächsische Länder), konservativ (Kontinentaleuropa)",
-"Zentralistisch (Osteuropa), freier Markt (Asien), korporatistisch (Südeuropa)",
+"Zentralistisch (Osteuropa), freier Markt (Asien), korporatistisch (Südeuropa), geordnet nach dem Einkommen der Staaten",
 "Sozialistisch (Osteuropa), marktorientiert (Amerika), statisch (Afrika)",
 "Diktatorisch (Südeuropa), kapitalistisch (Asien), egalitär (Skandinavien)"
 ],
@@ -377,35 +377,35 @@
 "Wie leicht Individuen einen sozial akzeptierten Lebensstandard unabhängig vom Markt erreichen können",
 "Wie stark Unternehmen von staatlichen Subventionen und Steuern abhängen",
 "Wie schnell Bürger eine Arbeitsstelle im globalen Wettbewerb finden",
-"Wie hoch die privaten Ersparnisse für den Fall der Arbeitslosigkeit sind"
+"Wie hoch die privaten Ersparnisse für den Fall von Arbeitslosigkeit oder Krankheit sind und wie lange sie reichen"
 ],
 "sb2-v4-z17": [
 "Es gibt koordinierte (z. B. Deutschland) und liberale (z. B. USA) Marktwirtschaften; keine ist grundsätzlich besser",
 "Es gibt nur liberale Systeme; koordinierte Modelle gelten als veraltet",
-"Alle Marktwirtschaften streben nach derselben institutionellen Struktur",
+"Alle Marktwirtschaften streben nach derselben institutionellen Struktur, weil sich langfristig nur das liberale Modell durchsetzt",
 "Liberale Ökonomien sind grundsätzlich effizienter als koordinierte"
 ],
 "sb2-v4-z19": [
 "Starke Gewerkschaften und Arbeitgeberverbände, Lohnverhandlung oberhalb der Unternehmensebene, Mitbestimmung, Kündigungsschutz",
-"Schwache Gewerkschaften, individuelle Verträge und absolute Arbeitgebermacht",
+"Schwache Gewerkschaften, individuelle Verträge, absolute Arbeitgebermacht und Lohnverhandlungen allein auf der Ebene einzelner Betriebe",
 "Dezentrale Verträge, fehlender Kündigungsschutz und flexible Löhne",
 "Staatliche Lohnfestsetzung, schwache Mitbestimmung und freie Kündigung"
 ],
 "sb2-v4-z21": [
 "Hohe soziale Sicherung (Dekommodifizierung) macht spezifische Investitionen weniger riskant; niedrige Sicherung setzt Anreize für generelle Skills",
 "Geringe Steuern zwingen Individuen dazu, sofort in spezifische Skills zu gehen",
-"Hohe Flexibilität auf dem Arbeitsmarkt belohnt den Erwerb von Spezialwissen",
+"Hohe Flexibilität auf dem Arbeitsmarkt belohnt den Erwerb von Spezialwissen, weil Beschäftigte bei Entlassung durch hohe Sicherung ohnehin aufgefangen werden",
 "Vollständige Marktfreiheit motiviert Bürger zu langfristigen Investitionen"
 ],
 "sb2-v4-z22": [
 "Das Funktionieren einer Institution beeinflusst das Funktionieren der anderen; Institutionen verstärken sich gegenseitig",
-"Einzelne Institutionen arbeiten völlig unabhängig und ohne jeglichen Bezug",
+"Einzelne Institutionen arbeiten völlig unabhängig und ohne jeglichen Bezug zueinander, sodass Reformen immer isoliert wirken",
 "Staatliche Gesetze ersetzen gänzlich die Notwendigkeit von Märkten",
 "Kulturelle Normen schwächen die ökonomische Effizienz von Betrieben"
 ],
 "sb2-v5-f01": [
 "Veränderung des Selbst‑ und Wissens‑ und Kompetenzaufbaus, Ergebnis: Ich bin anders geworden",
-"Ansammlung von Faktenwissen, Ergebnis: Ich kann mehr auswendig",
+"Ansammlung von Faktenwissen, Ergebnis: Ich kann mehr auswendig und bin in Tests sicherer",
 "Steigerung der Noten, Ergebnis: Ich habe den Test bestanden",
 "Anpassung an den Arbeitsmarkt, Ergebnis: Ich funktioniere gut"
 ],
@@ -413,35 +413,35 @@
 "Lernen ist messbar und führt zu neuem Wissen; Bildung verändert das Selbst und ist ungewiss",
 "Lernen ist rein emotional, während Bildung streng objektiv bleibt",
 "Lernen bleibt immer planlos, während Bildung absolut steuerbar ist",
-"Lernen betrifft nur Erwachsene, während Bildung rein für Kinder gilt"
+"Lernen betrifft nur Erwachsene im Beruf, während Bildung rein für Kinder und Jugendliche gilt"
 ],
 "sb2-v5-f04": [
 "Er sieht Bildung nicht als Selbstoptimierung, sondern als Auseinandersetzung mit der Sache",
 "Er fordert eine stärkere Effizienzsteigerung durch digitale Tools",
-"Er sieht den Menschen als reines Produkt ökonomischer Prozesse an",
+"Er sieht den Menschen als reines Produkt ökonomischer Prozesse und Bildung als bloße Anpassung daran",
 "Er befürwortet die totale Vermarktung aller geistigen Fähigkeiten"
 ],
 "sb2-v5-f06": [
 "Dekoloniale Theorie kritisiert die epistemische Gewalt, die westliche Wissensformen privilegiert",
-"Weil die Musikindustrie solche Kunstformen strikt vom Unterricht trennt",
+"Weil die Musikindustrie solche Kunstformen strikt vom Unterricht trennt und Schulen regelmäßig Lizenzen verweigert",
 "Weil der Lehrplan keinerlei musikalische Praxis im Unterricht vorsieht",
 "Weil die Texte meist zu komplex für den normalen Schulalltag sind"
 ],
 "sb2-v5-f08": [
 "Durchsetzung westlicher Wissensordnungen, die andere Wissensformen unsichtbar macht",
-"Körperliche Zwangsausübung durch staatliche Behörden im Klassenzimmer",
+"Körperliche Zwangsausübung durch staatliche Behörden im Klassenzimmer und auf dem Schulhof",
 "Staatliche Zensur von Schulbüchern in totalitären Regierungssystemen",
 "Offene Diskriminierung von Schülern aufgrund ihrer sozialen Herkunft"
 ],
 "sb2-v5-f09": [
 "Humboldt sieht Bildung als Selbstzweck und Wechselwirkung; Adorno betont Bildung zur kritischen Reflexion und zum Widerstand",
-"Humboldt fordert ökonomischen Nutzen; Adorno will totale Anpassung",
+"Humboldt fordert ökonomischen Nutzen und Anpassung an den Markt; Adorno will totale Anpassung der Bildung an Wirtschaft und Gesellschaft",
 "Humboldt sieht Bildung als Pflicht; Adorno lehnt jede Schule ab",
 "Humboldt will staatliche Kontrolle; Adorno fordert rein technische Skills"
 ],
 "sb2-v5-f10": [
 "Ob das Lernen zu einer Veränderung des Selbst führt (Bildung) oder nur zu Faktenwissen (Lernen)",
-"Ob die Noten im Fach Chemie sich durch das Üben deutlich verbessern",
+"Ob die Noten im Fach Chemie sich durch regelmäßiges Üben und Wiederholen der Formeln deutlich verbessern",
 "Ob der Lehrer die Formeln verständlich an der Tafel erklärt hat",
 "Ob der Test in der nächsten Woche bestanden werden kann"
 ],
@@ -483,32 +483,32 @@
 ],
 "sb2-v6-f03": [
 "Die Vermittlung grundlegender politischer Bildung zur Stärkung der sozialen Identität und Herrschaftsform",
-"Die Selektion von Schülerinnen und Schülern für unterschiedliche Schulformen",
+"Die Selektion von Schülerinnen und Schülern für unterschiedliche Schulformen und Bildungswege nach ihrer Leistung",
 "Die Bereitstellung berufsqualifizierender Abschlüsse für den Arbeitsmarkt",
 "Die Auslese von Leistungsträgern zur Besetzung hoher beruflicher Positionen"
 ],
 "sb2-v6-f04": [
 "Sozialisation umfasst sämtliche – auch ungeplante und unbewusste – Einflüsse auf die Persönlichkeitsentwicklung.",
 "Erziehung beschreibt ausschließlich unbewusste Prozesse der Enkulturation",
-"Sozialisation ist ein intentionaler und institutionell kontrollierter Prozess",
+"Sozialisation ist ein intentionaler und institutionell kontrollierter Prozess, der ausschließlich in der Schule stattfindet",
 "Erziehung findet ausschließlich im Erwachsenenalter ohne Institutionen statt"
 ],
 "sb2-v6-f06": [
 "Er führt einen regelmäßigen Klassenrat ein, in dem die Kinder Konflikte selbstständig und gewaltfrei verhandeln.",
-"Er verordnet einen autoritären Erziehungsstil zur sofortigen Disziplinierung",
+"Er verordnet einen autoritären Erziehungsstil zur sofortigen Disziplinierung und bestraft jeden Streit mit Nachsitzen",
 "Er delegiert sämtliche erzieherischen Konflikte direkt an die Schulleitung",
 "Er setzt ausschließlich auf lehrerzentrierte Wissensvermittlung von Normen"
 ],
 "sb2-v6-f12": [
 "Weil Demokratie als Herrschafts-, Gesellschafts- und Lebensform nicht von selbst besteht, sondern aktiver Kompetenzen bedarf.",
-"Weil bürokratische Verwaltungsstrukturen jegliche Bürgerpartizipation ersetzen",
+"Weil bürokratische Verwaltungsstrukturen jegliche Bürgerpartizipation ersetzen und die Demokratie dadurch von selbst stabil bleibt",
 "Da wirtschaftliches Wachstum automatisch stabile politische Systeme erzeugt",
 "Weil autokratische Regimestrukturen stabiler auf Krisen reagieren können"
 ],
 "sb2-v6-fz11": [
 "Zusammenspiel von Wissen, Können und Dispositionen/Orientierungen zur Bewältigung variabler Situationen und Aufgaben",
 "Die bloße Reproduktion auswendig gelernten Faktenwissens in Prüfungen",
-"Ein angeborenes und unveränderliches intellektuelles Potenzial des Menschen",
+"Ein angeborenes und unveränderliches intellektuelles Potenzial des Menschen, das sich durch Lernen nicht beeinflussen lässt",
 "Die rein kognitive Intelligenz gemessen an standardisierten IQ-Tests"
 ],
 "sb2-v6-fz19": [
@@ -519,19 +519,19 @@
 ],
 "sb2-v7-f06": [
 "Kinder, die das bestrafte Modell sahen, zeigten spontan deutlich weniger Nachahmungshandlungen als die Gruppen mit belohntem oder unbestraftem Modell.",
-"Alle Kinder zeigten unabhängig von der Modellkonsequenz exakt gleich viel Aggression",
+"Alle Kinder zeigten unabhängig von der Modellkonsequenz exakt gleich viel Aggression, sowohl in den Gruppen mit angekündigter Belohnung als auch in den Gruppen ohne jeden Anreiz",
 "Kinder in der Bestrafungsgruppe imitierten das Modell am häufigsten von allen",
 "Die Ankündigung von Belohnung hatte keinerlei Einfluss auf das Nachahmungsverhalten"
 ],
 "sb2-v7-f08": [
 "Als Internalisierung gesellschaftlicher Normen zur Vergesellschaftung der menschlichen Natur.",
 "Als rein biologischen Reifungsprozess des Zentralnervensystems",
-"Als individuelle Selbstverwirklichung jenseits aller Kollektivnormen",
+"Als individuelle Selbstverwirklichung jenseits aller Kollektivnormen und gesellschaftlicher Erwartungen",
 "Als ökonomische Rationalisierung von Lernprozessen im Unterricht"
 ],
 "sb2-v7-f09": [
 "Der Einklang von persönlicher Individuation und gesellschaftlicher Integration durch Entwicklungsaufgaben.",
-"Die rein kognitive Akkommodation logischer Denkstrukturen nach Piaget",
+"Die rein kognitive Akkommodation logischer Denkstrukturen nach Piaget ohne soziale Einflüsse oder Aufgaben der Umwelt",
 "Die biologische Reifung primärer physiologischer Grundbedürfnisse",
 "Die institutionelle Selektion durch das duale Ausbildungssystem"
 ],
@@ -622,7 +622,7 @@
 "fw1-v3-z17": [
 "Frei: Varianten sind unabhängig vom Kontext austauschbar (z. B. Zungen-r/Zäpfchen-r); kontextuell: Variante hängt von der Umgebung ab (Ich-/Ach-Laut)",
 "Frei: Varianten unterscheiden Bedeutungen (z. B. Dichter/Richter); kontextuell: Varianten unterscheiden keine",
-"Frei: Variante hängt von der Umgebung ab (Ich-/Ach-Laut); kontextuell: beliebig austauschbar (Zungen-r/Zäpfchen-r)",
+"Frei: Die Variante hängt von der lautlichen Umgebung ab (Ich-/Ach-Laut); kontextuell: Varianten sind unabhängig vom Kontext beliebig austauschbar (Zungen-r/Zäpfchen-r)",
 "Es gibt keinen Unterschied: beide Begriffe bezeichnen Varianten, die in jedem Kontext frei austauschbar sind"
 ],
 "fw1-v4-z20": [
@@ -635,7 +635,7 @@
 "Flektierbar sind Verben (konjugierbar) sowie Nomen, Adjektive, Artikel, Pronomen (deklinierbar); unflektierbar sind Präpositionen, Konjunktionen, Adverbien, Partikeln, Interjektionen.",
 "Flektierbar sind nur Verben und Nomen; Adjektive, Artikel und Pronomen sind wie Präpositionen unflektierbar.",
 "Präpositionen flektieren nach dem Kasus und Adverbien nach dem Tempus; unflektierbar sind nur Konjunktionen.",
-"Alle Wortarten sind flektierbar; unflektierbare Wörter gibt es im Deutschen nur bei Interjektionen und Fremdwörtern."
+"Alle Wortarten sind flektierbar; unflektierbare Wörter gibt es im Deutschen nur bei Interjektionen und Fremdwörtern, da Präpositionen und Konjunktionen ebenfalls nach Kasus oder Tempus angepasst werden."
 ],
 "fw1-v2-z21": [
 "Phonetik: Bildung und Eigenschaften von Lauten; Phonologie: Wie Laute verstanden werden und bedeutungsunterscheidend wirken",
@@ -645,7 +645,7 @@
 ],
 "fw1-v6-fz16": [
 "Sonderfälle von Stämmen: Konfixe (sonder-, mega-, bio-) und unikale Morpheme (Schorn-, zimper-) kommen nicht als einfache Wortform vor.",
-"Flexionsendungen für den Plural, die an Nomen treten (-en, -er, -s) und kein eigenes Wortstamm-Merkmal tragen.",
+"Flexionsendungen für den Plural, die an Nomen treten (-en, -er, -s) und selbst kein eigenes Wortstamm-Merkmal tragen, aber das Genus markieren.",
 "Fugenelemente in Komposita, die zwischen zwei Wörtern stehen (-s-, -es-, -n-) und keine eigene Bedeutung tragen.",
 "Zirkumfixe wie ge-…-t, die einen Stamm gleichzeitig vorn und hinten umschließen und Partizipien bilden."
 ],
@@ -687,7 +687,7 @@
 ],
 "fw1-v4-z21": [
 "Ein Konsonant gehört gleichzeitig zur Koda der ersten und zum Ansatz der zweiten Silbe (Silbengelenk, z. B. /p/ in Kippe)",
-"Eine Geminate wie im Italienischen, die zu zwei Silben gehört und doppelt gesprochen wird (Silbengelenk)",
+"Eine Geminate wie im Italienischen, die zu zwei Silben gehört und dort jeweils doppelt gesprochen wird (Silbengelenk, z. B. /t/ in Mitte)",
 "Ein Wort ohne Vokal, in dem ein Konsonant gleichzeitig als Silbenkern und als Silbenrand dient",
 "Ein Vokal gehört gleichzeitig zum Nukleus der ersten und der zweiten Silbe (Silbengelenk)"
 ],
@@ -699,7 +699,7 @@
 ],
 "fw1-v6-fz11": [
 "Als kleinste, in ihren Vorkommen formal einheitlich identifizierbare Folge von Segmenten, der (wenigstens) eine Bedeutung/Funktion zugeordnet ist.",
-"Als jedes Wort, das aus mindestens zwei Silben besteht und eine eigenständige Bedeutung im Satz trägt.",
+"Als jedes Wort, das aus mindestens zwei Silben besteht, eine eigenständige Bedeutung im Satz trägt und im Satz frei verschiebbar ist, ohne dass sich der Satzbau ändert.",
 "Als kleinste Einheit, die ausschließlich eine grammatische Funktion hat, aber keine eigene Bedeutung besitzen darf.",
 "Als Satzglied, das im Satz eine bestimmte syntaktische Funktion erfüllt und selbst eine Wortgruppe sein kann."
 ],
@@ -711,7 +711,7 @@
 ],
 "fw1-v6-fz18": [
 "Flexionsmorpheme ändern weder Bedeutung noch Wortart, werden syntaktisch verlangt (Kongruenz) und stehen am Wortrand nach den Derivationsmorphemen.",
-"Flexionsmorpheme ändern immer die Wortart und die Bedeutung; sie stehen vor dem Stamm und sind frei wählbar.",
+"Flexionsmorpheme ändern immer die Wortart und die Bedeutung; sie stehen vor dem Stamm, sind frei wählbar und werden nie syntaktisch verlangt oder von anderen Wörtern regiert.",
 "Flexionsmorpheme stehen immer vor dem Stamm und werden vor Derivationsmorphemen angefügt; sie bilden neue Wörter.",
 "Flexionsmorpheme gibt es nur bei Nomen und Adjektiven; Verben werden ausschließlich durch Derivation verändert."
 ],
@@ -737,7 +737,7 @@
 "Aus der Nebensatzstellung (Verbend): Finitumvoranstellung in die LSK (V1), dann Voranstellung einer Konstituente ins Vorfeld (V2)",
 "Aus der Verbzweitstellung durch Weglassen des Vorfeldes: V1 entsteht aus V2, Nebensätze aus V1",
 "Durch Tilgung des Subjekts im Vorfeld: V1 entsteht, wenn das Subjekt aus dem Satz fällt, V2 sonst",
-"Es gibt keine Herleitung: die Stellungsvarianten sind beliebig und stehen in keiner Beziehung zueinander"
+"Es gibt keine Herleitung: die Stellungsvarianten sind beliebig, stehen in keiner Beziehung zueinander und müssen einzeln auswendig gelernt werden."
 ],
 "fw1-v2-z11": [
 "Initiation (Ausatmung), Phonation (Stimmgebung im Larynx), Artikulation (Modifikation im Ansatzrohr)",
@@ -748,7 +748,7 @@
 "fw1-v3-z10": [
 "Phon: kleinste im Sprachschall unterscheidbare Einheit; Phonem: kleinste bedeutungsunterscheidende Einheit (abstrakte Klasse von Phonen)",
 "Phon ist abstrakt, Phonem ein konkreter Laut; Phon ist bedeutungsunterscheidend, Phonem nicht",
-"Beide sind identisch: Phon und Phonem bezeichnen jeweils die kleinste Einheit des Sprachschalls",
+"Beide sind identisch: Phon und Phonem bezeichnen jeweils die kleinste Einheit des Sprachschalls, die sich in allen Sprachen gleich verhält",
 "Phon ist ein Buchstabe der Schrift, Phonem ein Wort der gesprochenen Sprache mit eigener Bedeutung"
 ],
 "fw1-v7-fz17": [
@@ -783,7 +783,7 @@
 ],
 "fw1-v6-fz22": [
 "Von der Bestimmtheit des Artikels (Kongruenz nach Kasus, Numerus, Genus).",
-"Vom Alter des Jungen und von der Länge des Satzes",
+"Vom Alter des Jungen, von der Länge des restlichen Satzes und vom Sprechtempo",
 "Von der Satzlänge und der Betonung des Adjektivs im Satz",
 "Von der Wortart des Verbs und der Tempusform im Satz"
 ],
@@ -809,7 +809,7 @@
 "Kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter sind Konstituenten",
 "Nur Phrasen mit mindestens drei Wörtern; Einzelwörter sind keine Konstituenten",
 "Nur Wortgruppen mit einem Verb; Einzelwörter sind keine Konstituenten",
-"Nur vollständige Sätze mit Subjekt und Prädikat; Wortgruppen sind keine Konstituenten"
+"Nur vollständige Sätze mit Subjekt und Prädikat; Wortgruppen und Einzelwörter sind im Deutschen keine Konstituenten."
 ],
 "fw1-v5-z33": [
 "Weil andere Prinzipien entgegenstehen und Schrift konservativ ist, während sich Sprache wandelt",
@@ -821,7 +821,7 @@
 "Graphematik: Schriftsystem mit spontan entstandenen Regularitäten; Orthographie: durch Institutionen normiertes „richtiges Schreiben“ in amtlichen Regelwerken",
 "Beides bezeichnet dasselbe: das normierte richtige Schreiben nach den amtlichen Regeln",
 "Orthographie beschreibt Laute einer Sprache, Graphematik beschreibt Wörter und deren Bedeutung",
-"Graphematik ist die Lehre vom Handschreiben; Orthographie ist die Lehre vom Druckbild der Schrift"
+"Graphematik ist die Lehre vom Handschreiben und der Schreibmotorik; Orthographie ist die Lehre vom Druckbild der Schrift und der Gestaltung von Schriftarten in Büchern"
 ],
 "fw1-v2-z20": [
 "Buchstaben repräsentieren Laute nur mangelhaft (z. B. Manie vs. Folie), das IPA ist für alle Sprachen einheitlich",
@@ -832,7 +832,7 @@
 "fw1-v5-z14": [
 "Logogramme repräsentieren Konzepte ohne Bezug zur Lautebene; Phonogramme (Silben- und Alphabetschriften) beziehen sich auf die Lautung",
 "Logogramme stehen für Laute, Phonogramme für ganze Wörter; beide sind Silbenschriften",
-"Beides sind Alphabetschriften, die sich nur durch die Zahl der Zeichen voneinander unterscheiden",
+"Beides sind Alphabetschriften, die sich nur durch die Zahl der verwendeten Zeichen und durch die Schreibrichtung voneinander unterscheiden",
 "Logogramme gibt es nur im Chinesischen; Phonogramme nur im lateinischen Alphabet"
 ],
 "fw1-v1-z21": [
@@ -843,7 +843,7 @@
 ],
 "fw1-v1-z18": [
 "Sprachverwendung je nach sozialer Gruppe; Sprache kodiert gesellschaftliche Unterschiede",
-"Den Spracherwerb beim Kind; Sprache entwickelt sich in festen Phasen",
+"Den Spracherwerb beim Kind; Sprache entwickelt sich in festen, altersabhängigen Phasen der Reifung",
 "Die Lokalisation der Sprache im Gehirn; Sprache ist an Areale gebunden",
 "Computermodelle der Sprache; Sprache wird mit Algorithmen beschrieben"
 ],
@@ -879,7 +879,7 @@
 ],
 "fw1-v5-z16": [
 "Flach: enger Bezug Laut–Buchstabe (z. B. Türkisch, Finnisch); tief: unregelmäßiger Bezug (z. B. Französisch, Englisch)",
-"Flach sind Silbenschriften, tief sind Bilderschriften; das Deutsche ist ein tiefes System",
+"Flach sind Silbenschriften, tief sind Bilderschriften; das Deutsche ist ein tiefes System mit sehr unregelmäßigem Bezug",
 "Flach: viele Buchstaben, tief: wenige Buchstaben (z. B. Türkisch gegenüber Englisch)",
 "Flach: unregelmäßiger Bezug Laut–Buchstabe; tief: enger Bezug (z. B. Finnisch, Türkisch)"
 ],
@@ -921,7 +921,7 @@
 ],
 "fw1-v8-f18": [
 "Keine echte Ergänzung; die Subjektstelle wird nur durch das expletive „es“ gefüllt.",
-"Genau ein Subjekt mit Bedeutung, das als Mitspieler im Satz auftritt.",
+"Genau ein Subjekt mit voller Bedeutung, das als einziger Mitspieler im Satz auftritt und Agens ist.",
 "Ein Subjekt und ein Akkusativobjekt, die beide Bedeutung tragen.",
 "Ein Subjekt, ein Dativ- und ein Akkusativobjekt mit voller Bedeutung."
 ],
@@ -951,7 +951,7 @@
 ],
 "fw1-v6-fz19": [
 "Sie werden meist aus phonologischen Gründen (Lauterleichterung) eingefügt, ihre Funktion ist nicht erkennbar.",
-"Sie markieren immer den Plural des ersten Gliedes und haben stets eine erkennbare Funktion.",
+"Sie markieren immer den Plural des ersten Gliedes und haben in jedem Kompositum stets eine klar erkennbare Funktion.",
 "Sie markieren immer den Genitiv des ersten Gliedes und sind daher Flexionsendungen.",
 "Sie sind Derivationssuffixe, die aus Nomen neue Wörter einer anderen Wortart bilden."
 ],
@@ -964,7 +964,7 @@
 "fw1-v1-z15": [
 "Sprache lässt sich als komplexes Regelsystem (Grammatik) mit Subsystemen beschreiben",
 "Sprache ist eine bloße Ansammlung von Wörtern ohne feste Regeln",
-"Sprache ist zufällig und lässt sich nicht als Regelsystem beschreiben",
+"Sprache ist zufällig und lässt sich daher nicht als geordnetes Regelsystem mit Teilbereichen beschreiben",
 "Sprache ist nur Schrift und besteht aus Zeichen ohne Subsysteme"
 ],
 "fw1-v4-z13": [
@@ -987,7 +987,7 @@
 ],
 "fw1-v7-fz18": [
 "Existiert bereits ein Lemma mit der Bedeutung, ist die Ableitung mit -er blockiert, weil sie redundant wäre (Koch statt #Kocher).",
-"Ein Affix kann nur einmal pro Wort stehen; wiederholte Ableitung ist blockiert (#Kocherer).",
+"Ein Affix kann grundsätzlich nur einmal pro Wort stehen; wiederholte Ableitung mit demselben Suffix ist daher blockiert (#Kocherer, #Lehrererin).",
 "Ein Wort ist ungrammatisch, weil es phonologisch zu lang ist (#Kochereiermacher).",
 "Ein Stamm darf keine Affixe tragen, weil er bereits eine Bedeutung hat (#Kocher)."
 ],
@@ -1005,7 +1005,7 @@
 ],
 "fw1-v2-z18": [
 "Obstruenten: Hemmnis wird überwunden (Plosive, Frikative); Sonoranten: Nasale, Liquide, Vokale",
-"Obstruenten: Vokale und Nasale; Sonoranten: Plosive und Frikative ohne Hemmnis",
+"Obstruenten: Vokale und Nasale ohne jedes Hemmnis; Sonoranten: Plosive und Frikative mit starkem Hemmnis",
 "Beide bezeichnen Plosive, die sich nur in der Stimmhaftigkeit unterscheiden",
 "Obstruenten sind immer stimmhaft, Sonoranten immer stimmlos und nasal"
 ],
@@ -1029,7 +1029,7 @@
 ],
 "fw1-v6-fz20": [
 "Formenzusammenfall: Verschiedene Kasus-Numerus-Kombinationen haben dieselbe Form; kein Paradigma ist voll spezifiziert.",
-"Eine Form hat mehrere Bedeutungen in verschiedenen Sprachen; Paradigmen sind voll spezifiziert.",
+"Eine Form hat mehrere Bedeutungen in verschiedenen Sprachen; Paradigmen sind in jeder Kasus-Numerus-Kombination voll spezifiziert.",
 "Das Nomen hat kein Genus; verschiedene Kasus-Numerus-Kombinationen sind eindeutig markiert.",
 "Der Plural wird nur durch Umlaut gebildet; Kasus werden an Nomen nie markiert."
 ],
@@ -1049,12 +1049,12 @@
 "Der Kasus stimmt im ersten Satz, nur die thematische Rolle passt semantisch nicht; im zweiten ist der Kasus falsch",
 "Beide verletzen nur die thematische Rolle; der Kasus ist in beiden Sätzen richtig",
 "Beide verletzen den Kasus; die thematische Rolle des Objekts ist in beiden stimmig",
-"Der erste ist ungrammatisch, weil die Wortstellung falsch ist; der zweite nur merkwürdig"
+"Der erste Satz ist ungrammatisch, weil die Wortstellung falsch ist; der zweite ist nur merkwürdig, weil die Rolle unpassend wirkt."
 ],
 "fw1-v8-f13": [
 "Es können mehrere nebeneinander stehende Konstituenten gleichzeitig getilgt werden, sodass das Ergebnis täuscht.",
 "Weil Weglassen nur bei Nomen möglich ist, nicht bei Verben und Adjektiven.",
-"Weil Ellipsen im Deutschen grundsätzlich ungrammatisch sind und das Ergebnis täuscht.",
+"Weil Ellipsen im Deutschen grundsätzlich ungrammatisch sind, sodass jedes Weglassen den Satz unverständlich macht und das Ergebnis täuscht.",
 "Weil man damit nur einzelne Wörter, nie aber Wortgruppen testen kann."
 ],
 "fw1-v9-fz27": [
@@ -1066,7 +1066,7 @@
 "fw1-v6-fz12": [
 "Morph = konkrete Einheit; Morphem = abstrakte Einheit; Allomorphe = Realisierungsvarianten eines Morphems.",
 "Morph = abstrakte Einheit; Morphem = konkrete Einheit; Allomorph = Wortart.",
-"Alle drei sind Synonyme für die kleinste bedeutungstragende Einheit einer Sprache.",
+"Alle drei sind Synonyme für die kleinste bedeutungstragende Einheit einer Sprache und werden unterschiedslos verwendet.",
 "Allomorphe sind Morpheme verschiedener Sprachen, die dieselbe Bedeutung tragen."
 ],
 "fw1-v1-z22": [
@@ -1191,19 +1191,19 @@
 ],
 "fw1-v7-fz21": [
 "Teile der Wörter werden verschmolzen oder abgeschnitten (Brunch = breakfast + lunch).",
-"Es werden zwei vollständige freie Morpheme unverändert aneinandergehängt.",
+"Bei der Amalgamierung werden zwei vollständige freie Morpheme unverändert aneinandergehängt, bei der Komposition wird gekürzt.",
 "Es wird ein Flexionsaffix an einen Stamm angefügt.",
 "Es entsteht lediglich eine neue Wortform desselben Wortes."
 ],
 "fw1-v8-f02": [
 "Weil es ein relativ grober Test ist, da sich viele Konstituententypen prinzipiell nicht pronominalisieren lassen.",
 "Weil Pronomen im Deutschen grundsätzlich nicht im Vorfeld stehen dürfen.",
-"Weil durch eine Pronominalisierung die Grammatikalität jedes Satzes zerstört wird.",
+"Weil durch eine Pronominalisierung die Grammatikalität jedes Satzes zerstört wird und das Ergebnis immer ungrammatisch ist.",
 "Weil Pronominalisierung ausschließlich bei Verben angewendet werden kann."
 ],
 "fw1-v2-z14": [
 "Artikulationsart, Artikulationsort, Stimmhaftigkeit",
-"Vokalhöhe, Lippenrundung und Gespanntheit",
+"Vokalhöhe, Lippenrundung und Zungenstellung beim Sprechen",
 "Länge, Betonung und Tonhöhe der Laute",
 "Ansatz, Nukleus und Koda der Silbe"
 ],
@@ -1229,7 +1229,7 @@
 ],
 "fw1-v8-f12": [
 "Sie stellt eine Konstituente ins Vorfeld vor das finite Verb; das geht wegen der V2-Stellung im Hauptsatz.",
-"Sie ersetzt eine Konstituente durch ein Pronomen; das klappt wegen der Kasusflexion.",
+"Sie ersetzt eine Konstituente durch ein Pronomen; das klappt im Deutschen wegen der reichen Kasusflexion und der Genusmarkierung.",
 "Sie lässt eine Konstituente weg; das klappt wegen der Ellipse im Deutschen.",
 "Sie erfragt eine Konstituente; das klappt wegen der W-Wörter im Deutschen."
 ],
@@ -1266,30 +1266,30 @@
 "fd1-v6-fz15": [
 "Individuelles Interesse (gegenstandsbezogen), tätigkeitsbezogener Wert (Vergnügen)",
 "Belohnungen und Noten für gutes Lesen, extern gesteuert",
-"Zwang und Kontrolle durch Eltern und Lehrkräfte, extern gesteuert",
+"Zwang und Kontrolle durch Eltern und Lehrkräfte, extern gesteuert und ohne eigenes Interesse",
 "Soziale Anerkennung durch Mitschüler:innen, extern gesteuert"
 ],
 "fd1-v7-fz19": [
 "Literarische Texte verweisen nicht direkt auf die Wirklichkeit; Kinder lernen, Fiktion und Wirklichkeitsaussage zu unterscheiden und Wirklichkeitsbezüge (z. B. Zeitkolorit) zu erkennen",
 "Literarische Texte bilden die Wirklichkeit unmittelbar ab; Kinder lernen, Fiktion und Realität gleichzusetzen und Wahrheit zu prüfen",
-"Phantastische Welten gehören nicht in den Unterricht; Kinder lernen, nur realistische Texte zu verstehen und Fiktionssignale zu meiden",
+"Phantastische Welten gehören nicht in den Unterricht; Kinder lernen, nur realistische Texte zu verstehen, Fiktionssignale zu meiden und Wirklichkeitsbezüge im Text strikt zu bevorzugen",
 "Fiktion ist im Kern Lüge; Kinder lernen, erfundene Inhalte als falsch zu erkennen und Wirklichkeitsbezüge im Text auszublenden"
 ],
 "fd1-v5-fz10": [
 "Lesbarkeit der Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit",
-"Schriftgröße, Layout, Zeilenabstand, Textlänge, Abbildungen und Seitenzahl der Lesetexte",
+"Schriftgröße, Layout, Zeilenabstand, Textlänge, Abbildungen und Seitenzahl der Lesetexte sowie Papierqualität, Druckfarbe und Einbandgestaltung",
 "Wortlänge, Satzlänge, Silbenzahl, Wortfrequenz und Zahl der Fremdwörter im Text",
 "Thema, Textsorte, Autorschaft, Erscheinungsjahr, Verlag und Preis des Lesetextes"
 ],
 "sb2-v8-fz15": [
 "Buchdruck, Reformation, Nationalstaat, Kolonialismus, Revolution; Schriftspracherwerb wird zur Voraussetzung für Teilhabe",
 "Die Erfindung des Fernsehens, der Rundfunk, der Film, das Telefon und das Internet",
-"Die Digitalisierung, Computer, Smartphones, soziale Medien und künstliche Intelligenz",
+"Die Digitalisierung, Computer, Smartphones, soziale Medien und künstliche Intelligenz sowie die weltweite Vernetzung aller Schulen",
 "Nur der Buchdruck; Reformation, Nationalstaat und Revolution spielten keine Rolle"
 ],
 "fd1-v5-fz11": [
 "Verstehen ist Konstruktion: Wird das Thema vor dem Text genannt, verstehen Leser:innen deutlich mehr (Ø-Score 4,50 gegenüber 2,29 ohne Thema)",
-"Das Thema danach hilft am meisten: Wird es erst nach dem Text genannt, verstehen Leser:innen deutlich mehr",
+"Das Thema danach hilft am meisten: Wird es erst nach dem Text genannt, verstehen Leser:innen deutlich mehr als bei Nennung vor dem Lesen des Textes",
 "Alle Gruppen verstehen gleich viel: Das Thema vor oder nach dem Text hat keinen Einfluss auf das Verstehen",
 "Das Thema ist unwichtig: Entscheidend sind allein Lesetempo und Wortschatz der Leser:innen beim Verstehen"
 ],
@@ -1314,7 +1314,7 @@
 "sb2-v9-fz13": [
 "Bildung und berufliche Position der Eltern prägen Wertvorstellungen (Selbstbestimmtheit vs. Konformität), diese prägen Erziehungsstile und damit schulische Leistungen",
 "Nur das Einkommen der Eltern bestimmt die Schulleistung, unabhängig von Werten und Erziehungsstilen",
-"Eltern geben ausschließlich genetische Anlagen weiter, Erziehungsstile spielen für die Schulleistung keine Rolle",
+"Eltern geben ausschließlich genetische Anlagen weiter, Erziehungsstile und Wertvorstellungen spielen für die Schulleistung der Kinder keine Rolle, auch nicht über den Beruf",
 "Schulleistungen der Kinder bestimmen den Beruf der Eltern, die darauf ihre Wertvorstellungen ausrichten"
 ],
 "g1-v2-f06": [
@@ -1325,14 +1325,14 @@
 ],
 "sb2-v8-fz11": [
 "Erziehung als Interaktion: wechselseitiger Beziehungsprozess, Begegnung statt Einwirkung",
-"Erziehung als Technologie: planbare Einwirkung auf das Kind mit festem Ziel",
+"Erziehung als Technologie: planbare Einwirkung auf das Kind mit festem Ziel und messbarer Kontrolle des Ergebnisses",
 "Erziehung ist nicht möglich, weil jeder Mensch sich selbst bildet",
 "Erziehung ist nur Wissensvermittlung durch die Lehrkraft in der Schule"
 ],
 "g1-v5-f05": [
 "Für 5.000 existiert kein Buchstabe V mit Überstrich im Standard-Repertoire; größere Einheiten erfordern eigene Regeln/Zeichen bzw. Tausender werden mit M notiert (MMM...).",
 "Es dürfen niemals mehr als zwei gleiche Zeichen unmittelbar nebeneinander stehen; M darf nur einmal vorkommen.",
-"Subtraktionsstellungen wie XC sind in der römischen Zahlschrift generell unzulässig und müssen additiv geschrieben werden.",
+"Subtraktionsstellungen wie XC sind in der römischen Zahlschrift generell unzulässig und müssen additiv geschrieben werden, weil sonst Mehrdeutigkeiten entstehen und die Lesbarkeit leidet.",
 "Die Einer müssen vor den Tausendern notiert werden; die Zeichen stehen dort in aufsteigender Folge der Werte."
 ],
 "g1-v5-f07": [
@@ -1349,32 +1349,32 @@
 ],
 "g1-v5-f12": [
 "Weil die einzelnen Zeichen weitgehend positionsunabhängig ihren Wert transportieren und keine feste Stellenwertstruktur mit Null vorliegt.",
-"Weil römische Zahlen nur ungerade Basen verwenden, die Stellen deshalb nicht untereinander stehen können.",
+"Weil römische Zahlen nur ungerade Basen verwenden, die Stellen deshalb nicht untereinander stehen können und Überträge ausgeschlossen sind.",
 "Weil bei römischen Zahlen das Horner-Schema verpflichtend ist und die Reihenfolge der Stellen vorgibt.",
 "Weil römische Zahlen nur additiv und niemals subtraktiv genutzt werden dürfen, was Überträge verhindert."
 ],
 "g1-v8-f06": [
 "Weil der Rechenstrich eine fortlaufende Handlungsrichtung abbildet und getrennte Teilergebnisse auf verschiedenen Stellenwerten dort nicht sinnvoll dargestellt werden können.",
-"Weil am Rechenstrich prinzipiell keine negativen Zwischenergebnisse notiert werden dürfen und Teilschritte sich nicht ordnen lassen.",
+"Weil am Rechenstrich prinzipiell keine negativen Zwischenergebnisse notiert werden dürfen und sich Teilschritte auf verschiedenen Stellenwerten nicht ordnen lassen, ohne den Strich zu verlassen.",
 "Weil der Rechenstrich ausschließlich für die Multiplikation und Division entwickelt wurde und Addition dort nicht darstellbar ist.",
 "Weil beim stellenweisen Rechnen zu viele Pfeile gezeichnet werden müssten und die Übersichtlichkeit der Darstellung verloren ginge."
 ],
 "g1-v5-f09": [
 "Der Greedy-Algorithmus arbeitet von links nach rechts (von den größten Bündeln her), während das Divisionsrestverfahren von den Einern her (von rechts nach links) arbeitet.",
-"Der Greedy-Algorithmus nutzt Division mit Rest, während das Divisionsrestverfahren Potenzen der Basis nacheinander abzieht.",
+"Der Greedy-Algorithmus nutzt Division mit Rest, während das Divisionsrestverfahren Potenzen der Basis nacheinander abzieht und dabei immer mit der größten Potenz beginnt, die noch in die Zahl passt.",
 "Der Greedy-Algorithmus funktioniert nur für Stellenwertsysteme mit einer Basis g größer als 10, das andere dagegen immer.",
 "Das Divisionsrestverfahren ist nur für das Dreiersystem anwendbar, der Greedy-Algorithmus dagegen für alle Systeme."
 ],
 "g1-v8-f07": [
 "Kinder sollen Grundaufgaben gedächtnismäßig beherrschen, Umkehrungen sicher ableiten und Aufgaben auf analoge Aufgaben im Zahlenraum bis zur Million übertragen.",
-"Kinder sollen alle dreistelligen Additionsaufgaben ausschließlich schriftlich im Kopf berechnen und Zwischenschritte nicht notieren.",
+"Kinder sollen alle dreistelligen Additionsaufgaben ausschließlich schriftlich im Kopf berechnen und Zwischenschritte weder notieren noch halbschriftlich festhalten dürfen.",
 "Kinder sollen das Auswendiglernen von Aufgaben vollständig durch halbschriftliche Notizen ersetzen und Kopfrechnen vermeiden.",
 "Kinder sollen das schriftliche Rechnen beherrschen und auf halbschriftliche Strategien verzichten, Kopfrechnen entfällt."
 ],
 "g1-v8-f09": [
 "Beim Zahlenrechnen wird mit Ganzen Zahlen unter Nutzung von Rechengesetzen operiert, während beim Ziffernrechnen nach Algorithmen ziffernweise gerechnet wird.",
 "Zahlenrechnen bezeichnet das Rechnen mit Taschenrechnern, Ziffernrechnen das Rechnen mit Papier und Stift.",
-"Zahlenrechnen ist ein anderes Wort für schriftliches Rechnen, Ziffernrechnen steht dagegen für das Kopfrechnen.",
+"Zahlenrechnen ist ein anderes Wort für schriftliches Rechnen, Ziffernrechnen steht dagegen für das Kopfrechnen ohne Aufschreiben und ohne Hilfsmittel jeder Art im Unterricht.",
 "Zahlenrechnen erlaubt nur das Addieren, Ziffernrechnen umfasst dagegen alle vier Grundrechenarten und Brüche."
 ],
 "sb2-v9-f04": [
@@ -1441,7 +1441,7 @@
 "fd1-v7-f08": [
 "Er vernachlässigt die Entwicklung von Irritationsbereitschaft",
 "Er legt zu viel Wert auf Lesegeschwindigkeit",
-"Er fokussiert ausschließlich auf digitale Medien",
+"Er fokussiert ausschließlich auf digitale Medien und Bildschirmtexte",
 "Er ignoriert die grammatischen Grundlagen"
 ],
 "g1-v9-f06": [
@@ -1510,5 +1510,239 @@
 "Sie führt jeden Morgen einen verpflichtenden mündlichen Erzählkreis im Plenum durch und bewertet die Beiträge.",
 "Sie verbietet Ko-Konstruktion unter Peers, um Einzelleistungen objektiv bewerten zu können.",
 "Sie bewertet ausschließlich das fertige Endprodukt und verzichtet auf jede Unterstützung des Schreibprozesses."
+],
+"fw1-v3-z14": [
+"Ein Phonem kann mehreren Phonen entsprechen",
+"Ein Phon entspricht genau mehreren Phonemen gleichzeitig",
+"Phone sind bedeutungsunterscheidend",
+"Es gibt kein Phonem /ç/"
+],
+"sb1-v1-06": [
+"Disziplinen, die sich mit Bildungs- und Erziehungsprozessen, Bildungssystemen und deren Rahmenbedingungen befassen",
+"Die Fachdidaktiken aller Unterrichtsfächer, die sich mit dem Lehren der Fachinhalte und der Auswahl geeigneter Methoden befassen",
+"Die Psychologie des Lernens und der Entwicklung, die sich mit Kindern und Jugendlichen befasst",
+"Disziplinen, die Lehrpläne und Bildungsstandards für die einzelnen Länder festlegen",
+"Die praktische Ausbildung, in der Lehrkräfte das Unterrichten in der Schule einüben"
+],
+"sb1-v2-04": [
+"Die motivationale und volitionale Bereitschaft, die Lösung in neuen Situationen zu nutzen",
+"Die kognitive Fähigkeit, das Problem des Nachrechnens im Kopf überhaupt zu verstehen und zu lösen",
+"Das anschlussfähige Wissen über das Verfahren der schriftlichen Addition",
+"Die soziale Kompetenz, mit anderen Kindern am Flohmarkt zu verhandeln",
+"Die fachliche Fertigkeit, Zahlen richtig untereinander zu schreiben"
+],
+"sb1-v2-09": [
+"Fast alles wirkt positiv. Interessant ist erst ein Effekt über d = .40, und Hausaufgaben liegen darunter.",
+"Hausaufgaben haben bei Hattie (2015) einen negativen Effekt auf die Schulleistung.",
+"Hattie (2015) hat nur Hochschulen untersucht und sagt über Schulen nichts aus.",
+"Bei Hattie gelten erst Effekte ab d = 1.00 als bedeutsam, alles darunter wirkt demnach gar nicht auf die Leistung.",
+"Hattie bewertet Maßnahmen nach Wertvorstellungen und nicht nach ihrer Wirkung."
+],
+"sb1-v5-f06": [
+"Der Zusammenhang wird immer geringer, weil Faktoren wie Vorwissen und Motivation an Bedeutung gewinnen.",
+"Der Zusammenhang nimmt kontinuierlich zu, da der Abstraktionsgrad der Fächer steigt.",
+"Der Zusammenhang bleibt über die gesamte Schullaufbahn hinweg exakt konstant.",
+"Der Zusammenhang kehrt sich ins Gegenteil um, sodass Intelligenz die Schulleistungen im späteren Verlauf eher hemmt.",
+"Der Zusammenhang hängt ausschließlich von der Schulform ab und nicht von der Schulstufe."
+],
+"sb1-v8-f03": [
+"Diagnostische Strategie: Schriftliche Dokumente einsehen",
+"Instruktionale Strategie: Instruieren durch eine neue Erklärung",
+"Instruktionale Strategie: Modellieren",
+"Instruktionale Strategie: Rückmelden",
+"Diagnostische Strategie: Autonomieunterstützung"
+],
+"sb1-v9-f11": [
+"Naftulin, Ware und Donnelly",
+"Rosenshine und Stevens",
+"Kunter und Trautwein",
+"Wiechmann, Wildhirt und Götz",
+"Götz und Lohrmann"
+],
+"fd1-v2-10": [
+"Probleme lösen, deren Gestalt schriftsprachliche Texte sind, samt der Bereitschaft dazu",
+"Möglichst viele Wörter pro Minute fehlerfrei und gut betont vorlesen können, auch ohne Textverständnis",
+"Die Regeln der Rechtschreibung kennen und beim Schreiben sicher anwenden",
+"Literarische Texte nach festen Kriterien der Fachwissenschaft deuten"
+],
+"fd1-v5-f01": [
+"Die Gruppe 'topic before' erzielte signifikant höhere Verstehensscores als 'no topic' oder 'topic after'.",
+"Die Gruppe 'topic after' erzielte den höchsten Durchschnittsscore aller drei Gruppen.",
+"Das Nennen des Titels nach dem Lesen führte zu einer Verdopplung des Verstehensscores gegenüber der Kontrollgruppe.",
+"Zwischen den verschiedenen Treatments zeigten sich keinerlei messbare Unterschiede."
+],
+"fd1-v6-f03": [
+"Die Genussorientierung wird durch die lehrerseitige Kontrolle von Leistungsorientierung überlagert.",
+"Die intrinsische Lesemotivation steigt bei ausnahmslos allen Kindern signifikant und dauerhaft an, auch bei strenger Kontrolle.",
+"Die Leseflüssigkeit verbessert sich nachweislich stärker als durch Lautleseverfahren.",
+"Das lesebezogene Selbstkonzept wandelt sich umgehend in eine reine Kausalattribution."
+],
+"fd1-v6-f08": [
+"Gegenstandsbezogen und tätigkeitsbezogen",
+"Sozialbezogen und notenbezogen in der Klasse",
+"Kulturbezogen und habitusbezogen",
+"Prozessbezogen und subjektbezogen"
+],
+"fd1-v6-f11": [
+"Leseanimation wirbt für das Lesen, während bei Vielleseverfahren tatsächlich große Textmengen gelesen werden.",
+"Leseanimation nutzt nur digitale Medien, Vielleseverfahren nur gedruckte Bücher.",
+"Leseanimation richtet sich nur an Sekundarstufen, Vielleseverfahren nur an Vorschulkinder im letzten Kindergartenjahr.",
+"Leseanimation erhöht immer die Leseflüssigkeit, Vielleseverfahren senken sie."
+],
+"fd1-v7-f03": [
+"Intradiagetisch fragt, was Figuren glauben; extradiagetisch fragt, was Leser glauben.",
+"Intradiagetisch fragt nach dem Buchcover und dem Klappentext; extradiagetisch nach dem Autor.",
+"Beide fragen nur nach der Handlung.",
+"Beide beziehen sich ausschließlich auf Paratext."
+],
+"fd1-v7-fz10": [
+"Literarisches Lernen schließt das Hören ein",
+"Erschließen symbolischer Bedeutungen",
+"Schreiben nach literarischen Mustern und Vorbildern",
+"Psychologisches Erkunden"
+],
+"fd1-v8-f04": [
+"Kästner und Lindgren stehen für realistische KJL und autonome Kindheit",
+"Die Brüder Grimm stehen für die kritische KJL der 1970er",
+"Serialisierung in Medienverbünden begann in der Aufklärung durch Kinderzeitschriften",
+"Kinderlieder gibt es erst seit dem 19. Jahrhundert"
+],
+"fd1-v9-f06": [
+"Zwei Untersuchungsleiter spielen einen geskripteten Vorfall nach, den das Kind anschließend der hinzugeholten Lehrkraft erzählt.",
+"Das Kind liest eine Bildgeschichte vor und beantwortet dazu Fragen der Lehrkraft, die das Leseverstehen anschließend mit einem Punktesystem bewertet.",
+"Die Lehrkraft erzählt eine Geschichte unvollständig, die das Kind schriftlich fortsetzen muss.",
+"Zwei Kinder spielen eine Szene im Rollenspiel nach und bewerten sich gegenseitig."
+],
+"fd1-v9-f07": [
+"Weil Zielkonflikte der Lehrkraft zwischen institutioneller Leistungssituation und personalen Mitteilungsbedürfnissen bestehen.",
+"Weil Grundschulkinder im Unterricht generell noch keine mündlichen Geschichten erzählen können und dafür zu wenig Wortschatz besitzen.",
+"Weil dadurch das schriftliche Erzählen systematisch verschlechtert und gehemmt wird.",
+"Weil Erzählkreise ausschließlich im Vorschulalter und Kindergarten sinnvoll eingesetzt werden dürfen."
+],
+"sb2-v2-11": [
+"Sie kann wie Tracking Schülerinnen und Schüler nach dem Hintergrund der Eltern trennen.",
+"Privatschulen nehmen vor allem Kinder aus benachteiligten Familien auf und gleichen so Unterschiede aus.",
+"Private Anbieter senken die öffentlichen Bildungsausgaben auf null.",
+"Privatschulen sind in den meisten Ländern gesetzlich verboten."
+],
+"sb2-v3-02": [
+"Sozio-ökonomische Faktoren, politische Akteure, Institutionen",
+"Demographie, Globalisierung, Frauenerwerbstätigkeit und Rohstoffvorkommen",
+"Parteien, Kirchen, internationale Organisationen",
+"Enrollment, Bildungsausgaben, Governance"
+],
+"sb2-v4-01": [
+"Es gibt keins: Es gibt immer Zielkonflikte, und die Ziele zu wählen ist eine normative Frage.",
+"Es ist das skandinavische System, weil es Bildung und Sozialpolitik eng miteinander verbindet und Zielkonflikte löst.",
+"Es ist erreichbar, wenn ein Land genug Geld für Bildung ausgibt.",
+"Die Wissenschaft kann eindeutig bestimmen, welches System optimal ist."
+],
+"sb2-v5-f13": [
+"Dekoloniale Kritik an der Definition von Bildung, die schulisches Lernen privilegiert",
+"Kritik von Humboldt, weil Lernen außerhalb der Universität unwichtig und nicht bildend ist",
+"Adorno‑Kritik, weil es keine Reflexion über Auschwitz gibt",
+"Horkheimer‑Kritik, weil es keine Arbeit an der Sache gibt"
+],
+"sb2-v6-f07": [
+"Der Befund von Wahl (2015), dass zwischen abstrakten Werten und konkretem Verhalten nur ein mäßiger Zusammenhang besteht.",
+"Das Milgram-Experiment, das beweist, dass Kinder grundsätzlich keinen Respekt vor Regeln haben und Werte daher nie lernen können.",
+"Fends Allokationsfunktion, die besagt, dass Moral nur durch Noten erzeugt werden kann.",
+"Artikel 28 der UN-Kinderrechtskonvention, der festlegt, dass Ethikunterricht freiwillig sein muss."
+],
+"sb2-v6-f08": [
+"Schule hat den gesetzlichen Auftrag, Kinder zur Wahrnehmung staatsbürgerlicher Verantwortung und demokratischer Gestaltung zu befähigen.",
+"Schulhofregeln sind laut Gesetz Reine Ermessenssache der Schulleitung und dürfen nicht diskutiert werden.",
+"Partizipation ist erst ab der Sekundarstufe II gesetzlich vorgesehen.",
+"Das Hessische Schulgesetz verpflichtet Schulen ausschließlich zu fachlichem Unterricht in Deutsch und Mathematik, ohne jeglichen Erziehungsauftrag."
+],
+"sb2-v8-f05": [
+"Sie behauptet, Erziehungssysteme reproduzieren Herrschaftsverhältnisse, wenn sie diese nicht aktiv unterbrechen.",
+"Sie meint, dass Erziehung als Interaktion stets frei von Machtbeziehungen abläuft.",
+"Sie fordert, dass Disziplinierung durch technologiebasierte Beeinflussung der Lernenden mit digitalen Mitteln ersetzt werden muss.",
+"Sie zeigt auf, dass weibliche Eigenschaften biologisch festgelegt und naturgegeben sind."
+],
+"sb2-v8-f09": [
+"Die Einbettung von Erziehung in gesellschaftliche Macht- und Marktverhältnisse.",
+"Die erfolgreiche Moralisierung im Kantsichen Sinne.",
+"Die vollständige Messbarkeit des Unterrichtserfolgs nach Brezinka.",
+"Die Neutralität pädagogischer Institutionen gegenüber der gesellschaftlichen Außenwelt."
+],
+"sb2-v9-f01": [
+"Die Zugehörigkeit zu einer sozialen Kategorie wie dem Geschlecht oder der sozialen Herkunft.",
+"Das Erreichen eines bestimmten Bildungsabschlusses oder ein hohes Einkommen im späteren Erwerbsleben.",
+"Der Gesundheitszustand einer Person im Verlaufe ihres Erwerbslebens.",
+"Die Arbeitslosenquote von Absolventinnen und Absolventen der Grundschule."
+],
+"sb2-v9-f11": [
+"Zugeschriebene Merkmale wie das Geschlecht sind vorgegeben, während erworbene Merkmale wie der Beruf im Lebenslauf erlangt werden.",
+"Zugeschriebene Merkmale betreffen die schulischen Noten, erworbene Merkmale die familiäre Herkunft.",
+"Zugeschriebene Merkmale verändern sich stetig im Lebenslauf, erworbene Merkmale bleiben das ganze Leben lang unverändert und festgelegt.",
+"Zugeschriebene Merkmale bilden die Dimensionen der Ungleichheit, erworbene Merkmale die Ursachen."
+],
+"sb2-v10-f04": [
+"Weil Konflikt und Abgrenzung notwendige Voraussetzungen für die Individuation und Selbstfindung darstellen.",
+"Weil Rebellion der Schule hilft, störende Jugendliche frühzeitig zu selektieren.",
+"Weil Jugendliche dadurch lernen, sich den gesellschaftlichen Leistungsnormen und den Erwartungen der Erwachsenen anzupassen.",
+"Weil Rebellion ein pathologisches Symptom unzureichender Erziehung darstellt."
+],
+"g1-v1-f04": [
+"Selbstkorrekturaufgaben werden mithilfe auf OLAT bereitgestellter Lösungsskizzen kontrolliert, Feedbackaufgaben werden vom Tutoriumsteam kommentiert.",
+"Selbstkorrekturaufgaben werden im Tutorium vorgeführt, Feedbackaufgaben werden online eingereicht.",
+"Selbstkorrekturaufgaben fließen in die Klausurnote ein, Feedbackaufgaben dienen nur dem Teilnahmenachweis in den Tutorien und werden nie kommentiert oder bewertet.",
+"Selbstkorrekturaufgaben werden von Partnern korrigiert, Feedbackaufgaben von den Professorinnen."
+],
+"g1-v5-f01": [
+"(336)₇ mit den Reste-Schritten Rest 6, Rest 3, Rest 3 (von unten nach oben gelesen: 336).",
+"(633)₇, da die Reste von oben nach unten aufgeschrieben werden und der zuerst berechnete Rest ganz vorne steht.",
+"(2232)₇, da dies die Umrechnung ins 4er-System ist.",
+"(346)₇, da 174 : 7 = 24 Rest 6 und 24 : 7 = 4 Rest 0 ergibt."
+],
+"g1-v8-f01": [
+"Hilfsaufgabe, da zuerst eine einfachere Aufgabe ($534 - 200$) gelöst und am Ende der Ausgleich ($+ 2$) zurückgerechnet wurde.",
+"Vereinfachen, da die Zahl 198 auf 200 gerundet wurde und die Aufgabe somit in einem Schritt gelöst ist, sodass am Ende kein Ausgleich nötig war.",
+"Stellenweises Rechnen, da die Hunderter- und Einerstellen getrennt voneinander verrechnet wurden.",
+"Ergänzen, da vom Subtrahenden 198 schrittweise bis zum Minuenden 534 hochgezählt wurde."
+],
+"g1-v8-f02": [
+"Vereinfachen durch gegensinniges Verändern (Halbieren und Verdoppeln der Faktoren), da keine Korrektur am Ende nötig ist.",
+"Hilfsaufgabe, da der erste Faktor halbiert wurde und das Ergebnis am Ende noch verdoppelt werden muss.",
+"Schrittweises Rechnen, da die Aufgabe in zwei Teilmultiplikationen zerlegt und die Teilergebnisse anschließend addiert wurden.",
+"Stellenweises Rechnen, da die Zehner und Einer getrennt multipliziert wurden."
+],
+"g1-v8-f03": [
+"Stellenweises Rechnen / Stellenwerte extra, da beide Zahlen in ihre Hunderter, Zehner und Einer zerlegt und getrennt verrechnet werden.",
+"Schrittweises Rechnen, da Lukas vom Hunderter ausgehend schrittweise die Subtraktion durchführt.",
+"Mischform, da Hunderter stellenweise und Einer schrittweise verrechnet und am Ende alle Zwischenergebnisse zu einem Ergebnis zusammengeführt werden.",
+"Hilfsaufgabe, da negative Zwischenergebnisse als Korrekturwerte genutzt werden."
+],
+"g1-v8-f11": [
+"Es fördert die Wahrnehmung von Zahlen als Ganzes und dient als verständnisbasierte Vorbereitung auf schriftliche Verfahren.",
+"Es weist bei allen Kindern ohne Unterricht eine höhere Erfolgsquote als das schriftliche Rechnen auf und braucht keine weitere Übung.",
+"Es entlastet Lehrkräfte vollständig, da keine Fehlvorstellungen auftreten können.",
+"Es gibt feste, normierte Rechenwege vor, die Strenge und Sicherheit vermitteln."
+],
+"g1-v8-f12": [
+"Bei der Nachbaraufgabe wird der Minuend oder Subtrahend um $\\pm 1$ verändert, beim Auf-/Abrunden auf den nächsten Zehner.",
+"Bei der Nachbaraufgabe wird das Ergebnis verdoppelt, beim Auf-/Abrunden halbiert.",
+"Die Nachbaraufgabe gehört zum Vereinfachen, während Auf-/Abrunden eine Hilfsaufgabe darstellt und immer einen Ausgleich benötigt.",
+"Nachbaraufgaben gibt es nur bei der Multiplikation, Auf-/Abrunden nur bei der Subtraktion."
+],
+"g1-v9-f08": [
+"Entlastung des Arbeitsgedächtnisses durch schematische Einzelschritte",
+"Förderung des flexiblen Rechnens mit Zahlganzen",
+"Automatische Vermeidung von Fehlern in der Größenordnung des Ergebnisses",
+"Ständige Stärkung des inhaltlichen Zahlverständnisses"
+],
+"g1-v9-f09": [
+"Das Entbündeln über mehrere Zwischennullen hinweg ist kompliziert und fehleranfällig.",
+"Das Gesetz der Konstanz der Differenz wird verletzt.",
+"Das Verfahren erfordert zwingend die Anwendung der Plus-Sprechweise bei allen Aufgaben dieser Art",
+"Es müssen zwei Subtrahenden gleichzeitig verarbeitet werden."
+],
+"g1-v9-f10": [
+"Halbschriftliche Strategien operieren mit Zahlganzen, schriftliche Verfahren mit Ziffern bzw. Stellenwerten.",
+"Halbschriftliche Strategien führen immer schneller zur Lösung als schriftliche Verfahren und sind daher vorzuziehen.",
+"Schriftliche Verfahren erlauben eine individuelle Wahl der Notationsform.",
+"Halbschriftliche Strategien sind streng standardisierte Algorithmen."
 ]
 }
