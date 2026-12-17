@@ -1,116 +1,104 @@
 {
- "quelle": "271ead2ef4cb9867",
+ "quelle": "20ec171e23afbfe7",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
- "zweit": "gemini-3.5-flash-lite",
- "entfernt": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
  "abschnitte": [
   {
    "id": "u2",
-   "titel": "Warum Flüssigkeit fürs Verstehen zählt",
-   "kurz": "Flüssiges Lesen hilft beim Textverstehen, weil erfahrene Leser Wörter als Ganzes erkennen (Wortüberlegenheitseffekt). Dafür braucht man einen großen Sichtwortschatz (Wörter, die sofort erkannt werden) und einen breiten Wortschatz. Auch morphosyntaktische Sprachkenntnisse (Wissen über Wortformen und Satzbau) unterstützen das Verstehen.",
-   "beispiel": "Tom kann das Wort „Schule“ sofort lesen, obwohl die Buchstaben vertauscht sind, weil er das Wort als Ganzes kennt.",
+   "titel": "Was Leseflüssigkeit ausmacht",
+   "kurz": "Leseflüssigkeit hat drei Seiten: Man liest schnell genug, macht wenig Fehler und betont beim lauten Lesen sinnvoll. Gute Leser erfüllen alle drei zugleich. Das ist ein Zeichen dafür, dass das Erkennen der Wörter automatisch läuft.",
+   "beispiel": "Ein Kind liest einen Satz sehr schnell, stolpert aber ständig über Wörter und liest ohne Betonung. Es ist schnell, aber noch nicht flüssig.",
    "begriffe": [
     {
-     "begriff": "Wortüberlegenheitseffekt",
-     "einfach": "Der Vorteil, Wörter als Ganzes zu erkennen statt Buchstabe für Buchstabe"
+     "begriff": "Geschwindigkeit",
+     "einfach": "Wie schnell man liest, flüssig ab über 100 Wörtern pro Minute."
     },
     {
-     "begriff": "Sichtwortschatz",
-     "einfach": "Wörter, die man sofort ohne Nachzudenken lesen kann"
+     "begriff": "Genauigkeit",
+     "einfach": "Wie fehlerfrei man liest, weniger als 5 Verlesungen auf 100 Wörter."
     },
     {
-     "begriff": "Wortschatz",
-     "einfach": "Alle Wörter, die man kennt"
-    },
-    {
-     "begriff": "morphosyntaktische Sprachkenntnisse",
-     "einfach": "Wissen über Wortformen und wie Sätze aufgebaut sind"
+     "begriff": "Prosodie",
+     "einfach": "Sinngebende Betonung beim lauten Lesen."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Diagnose",
-   "kurz": "Leseflüssigkeit kann mit standardisierten Tests wie dem Salzburger Lese‑Screening (SLS) oder informell durch ein Lautleseprotokoll gemessen werden. Der SLS gibt einen Lesequotienten, der angibt, wie gut ein Kind im Vergleich zum Durchschnitt liest. Beim Lautleseprotokoll wird das Vorlesen aufgezeichnet und nach Rasinski ausgewertet.",
-   "beispiel": "Lauri aus der vierten Klasse liest in 3 Minuten 50 Wörter richtig und erhält den Lesequotienten 103, was durchschnittlich ist.",
+   "titel": "Warum Flüssigkeit fürs Verstehen zählt",
+   "kurz": "Geübte Leser lesen nicht Buchstabe für Buchstabe, sondern erkennen ganze Wörter. Das nennt man Wortüberlegenheitseffekt. Deshalb kann man sogar Texte mit vertauschten Buchstaben noch lesen. Dafür braucht man einen großen Sichtwortschatz und genug Wortschatz.",
+   "beispiel": "Ein Wort wie „Schule“ erkennst du sofort. Ein neues Fremdwort musst du dagegen langsam erlesen.",
    "begriffe": [
     {
-     "begriff": "Salzburger Lese‑Screening",
-     "einfach": "Ein standardisierter Test, der Lesegeschwindigkeit und Genauigkeit misst"
+     "begriff": "Wortüberlegenheitseffekt",
+     "einfach": "Ganze Wörter werden leichter erkannt als einzelne Buchstaben."
     },
     {
-     "begriff": "Lesequotient",
-     "einfach": "Eine Zahl, die den Lesestand im Vergleich zum Durchschnitt angibt"
-    },
-    {
-     "begriff": "Lautleseprotokoll",
-     "einfach": "Eine Aufzeichnung des Vorlesens, die später ausgewertet wird"
-    },
-    {
-     "begriff": "standardisiert",
-     "einfach": "Ein Verfahren, das überall gleich abläuft"
-    },
-    {
-     "begriff": "informell",
-     "einfach": "Ein lockeres Verfahren, das nicht streng nach Testvorgaben läuft"
+     "begriff": "Sichtwortschatz",
+     "einfach": "Wörter, die man auf einen Blick erkennt."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Förderung",
-   "kurz": "Zur Förderung von Leseflüssigkeit gibt es das Vielleseverfahren (viel stilles Lesen) und das Lautleseverfahren (lautes, wiederholtes Lesen). Studien zeigen, dass Lautleseverfahren wirksamer sind, weil sie Wiederholung, Modellieren, Kontrolle und Korrektur enthalten. Ein Lautlesetandem verbindet einen Tutor (Trainer) mit einem Lernenden (Sportler) zum gemeinsamen Lesen.",
-   "beispiel": "Frau Müller lässt Max zusammen mit einer älteren Schülerin das gleiche Textstück laut lesen und korrigiert dabei sofort Fehler.",
+   "titel": "Diagnose",
+   "kurz": "Man kann Leseflüssigkeit auf zwei Arten feststellen. Standardisierte Tests wie das Salzburger Lese-Screening geben einen Wert, der zeigt, ob ein Kind über oder unter dem Durchschnitt liegt. Informell kann man ein Kind laut lesen lassen und Fehler und Betonung in einem Protokoll festhalten.",
+   "beispiel": "Lauri liest in drei Minuten viele Sätze und erreicht den Wert 103. Das ist durchschnittlich, denn 100 ist der Durchschnitt.",
    "begriffe": [
     {
-     "begriff": "Vielleseverfahren",
-     "einfach": "Viele stille Leseeinheiten, z. B. sustained silent reading"
+     "begriff": "Lesequotient",
+     "einfach": "Ein Wert im Test, bei dem 100 dem Durchschnitt entspricht."
     },
     {
-     "begriff": "Lautleseverfahren",
-     "einfach": "Lautes Lesen mit Wiederholung und Korrektur"
+     "begriff": "Salzburger Lese-Screening",
+     "einfach": "Ein standardisierter Test zur Lesegeschwindigkeit."
     },
     {
-     "begriff": "Wiederholung",
-     "einfach": "Den Text mehrmals laut lesen"
-    },
-    {
-     "begriff": "Modell",
-     "einfach": "Ein Vorbild, das das richtige Lesen vormacht"
-    },
-    {
-     "begriff": "Lautlesetandem",
-     "einfach": "Ein Partner‑Lesen, bei dem ein Tutor mit einem Lernenden zusammen liest"
+     "begriff": "Lautleseprotokoll",
+     "einfach": "Eine Mitschrift, in der man beim lauten Lesen Fehler und Betonung festhält."
     }
    ]
   },
   {
    "id": "u5",
+   "titel": "Förderung",
+   "kurz": "Schwache Leser profitieren wenig davon, einfach viel leise zu lesen. Besser wirkt lautes Lesen mit Wiederholung, einem Vorbild und Rückmeldung. Eine Form ist das Lautlesetandem, bei dem ein Kind als Trainer mit einem anderen Kind liest.",
+   "beispiel": "Zwei Kinder lesen denselben kurzen Text mehrmals im Tandem. Das stärkere liest vor, das schwächere liest mit und bekommt Korrekturen.",
+   "begriffe": [
+    {
+     "begriff": "Vielleseverfahren",
+     "einfach": "Verfahren, bei denen Kinder viel selbst lesen, zum Beispiel leises Dauerlesen."
+    },
+    {
+     "begriff": "Lautleseverfahren",
+     "einfach": "Verfahren, bei denen laut und wiederholt gelesen wird, mit Vorbild und Korrektur."
+    },
+    {
+     "begriff": "Lautlesetandem",
+     "einfach": "Ein Kind als Trainer liest gemeinsam mit einem Kind als Sportler laut."
+    }
+   ]
+  },
+  {
+   "id": "u6",
    "titel": "Lesbarkeit",
-   "kurz": "Lesbarkeit beschreibt, wie leicht ein Text zu lesen ist, basierend auf sprachlichen Oberflächenmerkmalen wie Wortlänge, Satzlänge und lexikalischer Frequenz (wie oft Wörter vorkommen). Der LIX‑Index misst Wort‑ und Satzlänge. Kürzere Wörter und Sätze sowie häufige Wörter erhöhen die Lesbarkeit, was besonders in heterogenen Klassen wichtig ist.",
-   "beispiel": "Ein Text mit kurzen Sätzen und häufigen Wörtern wird von allen Schülerinnen und Schülern leichter flüssig gelesen.",
+   "kurz": "Lesbarkeit beschreibt, wie schwer oder leicht ein Text von seiner Oberfläche her zu lesen ist. Lange Wörter, lange Sätze und seltene Wörter machen das Lesen schwerer. Für gemischte Klassen kann man Texte gezielt auswählen, vereinfachen oder schwierige Wörter vorher erklären.",
+   "beispiel": "Ein Sachtext über Wale ist voller langer Wörter. Die Lehrerin erklärt vorab drei schwierige Wörter und kürzt zwei sehr lange Sätze.",
    "begriffe": [
     {
      "begriff": "Lesbarkeit",
-     "einfach": "Ein Maß dafür, wie einfach ein Text zu lesen ist"
-    },
-    {
-     "begriff": "Wortlänge",
-     "einfach": "Wie viele Buchstaben ein Wort hat"
-    },
-    {
-     "begriff": "Satzlänge",
-     "einfach": "Wie viele Wörter ein Satz enthält"
-    },
-    {
-     "begriff": "lexikalische Frequenz",
-     "einfach": "Wie oft ein Wort im Alltag vorkommt"
+     "einfach": "Wie leicht ein Text von Wortlänge, Satzlänge und Worthäufigkeit her lesbar ist."
     },
     {
      "begriff": "LIX",
-     "einfach": "Ein Index, der Wort‑ und Satzlänge kombiniert, um die Lesbarkeit zu bestimmen"
+     "einfach": "Ein Index, der aus Wort- und Satzlänge die Lesbarkeit berechnet."
+    },
+    {
+     "begriff": "lexikalische Frequenz",
+     "einfach": "Wie häufig ein Wort in der Sprache vorkommt."
     }
    ]
   }

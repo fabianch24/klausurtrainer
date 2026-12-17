@@ -1,0 +1,86 @@
+{
+ "quelle": "8d5ecc0357ba7ad6",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Kindheit als soziale Konstruktion",
+   "kurz": "Kindheit ist nicht einfach da, sondern wird von der Gesellschaft hergestellt und hängt von Zeit, Ort, Klasse und Geschlecht ab. Nach Ariès entstand Kindheit als eigene Phase erst mit der Schulpflicht und der bürgerlichen Familie. DeMause sieht sie dagegen als Fortschrittsgeschichte. Zwei große Prozesse prägten sie: Schule wurde wichtiger, und Kinder wuchsen vor allem in der Kleinfamilie auf.",
+   "beispiel": "Früher arbeiteten Kinder oft schon früh mit. Heute gehen sie zur Schule und werden vor allem von der Familie versorgt. Das zeigt, dass Kindheit sich verändert.",
+   "begriffe": [
+    {
+     "begriff": "soziale Konstruktion",
+     "einfach": "Etwas ist nicht natürlich vorgegeben, sondern wird von der Gesellschaft hergestellt."
+    },
+    {
+     "begriff": "Scholarisierung",
+     "einfach": "Die Schule bestimmt das Aufwachsen immer stärker."
+    },
+    {
+     "begriff": "Familialisierung",
+     "einfach": "Kinder wachsen vor allem in der Kleinfamilie auf, die Eltern sind verantwortlich."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Jugend, Moratorium und Identität",
+   "kurz": "Jugend ist keine feste, natürliche Phase, sondern wird von der Gesellschaft geprägt und ändert sich mit der Zeit. Bernfeld beschreibt sie als Zeit von Unruhe und Verwirrung, aber auch von Energie und Freiraum. Erikson sieht die Jugend als Moratorium: eine Zeit, in der man noch nicht die volle Verantwortung trägt und verschiedene Identitäten ausprobieren darf.",
+   "beispiel": "Eine Jugendliche probiert verschiedene Freundeskreise und Stile aus, ohne sich festzulegen. Das ist im Sinn von Erikson ein Moratorium.",
+   "begriffe": [
+    {
+     "begriff": "Moratorium",
+     "einfach": "Ein gesellschaftlich erlaubter Aufschub der vollen Verantwortung, um Identitäten auszuprobieren."
+    },
+    {
+     "begriff": "Adoleszenz",
+     "einfach": "Die Lebensphase des Übergangs von der Kindheit zum Erwachsensein."
+    },
+    {
+     "begriff": "Identitätsdiffusion",
+     "einfach": "Unsicherheit darüber, wer man ist."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Generationsbeziehungen und Generationsverhältnisse",
+   "kurz": "Man unterscheidet zwei Ebenen von Generationen. Generationsbeziehungen sind die persönlichen Beziehungen, zum Beispiel in der Familie oder zwischen Lehrkraft und Klasse. Generationsverhältnisse beschreiben die Lage einer ganzen Generation in der Gesellschaft. Jugendprotest gilt nach Oevermann als wichtig für die Entwicklung der eigenen Persönlichkeit.",
+   "beispiel": "Zwei Geschwister streiten mit den Eltern: Das ist Generationsbeziehung. Streiks für Klimaschutz zeigen dagegen ein Verhältnis zwischen Generationen und Gesellschaft.",
+   "begriffe": [
+    {
+     "begriff": "Generationsbeziehungen",
+     "einfach": "Persönliche Beziehungen zwischen Generationen, etwa in Familie und Schule."
+    },
+    {
+     "begriff": "Generationsverhältnisse",
+     "einfach": "Die Lage einer ganzen Generation im Verhältnis zur Gesellschaft."
+    },
+    {
+     "begriff": "Individuation",
+     "einfach": "Der Prozess, in dem man zu einer eigenständigen Person wird."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Ungleichheit, Institutionen und Antinomien",
+   "kurz": "Schulen stehen vor Spannungen, die sich nicht endgültig auflösen lassen, zum Beispiel zwischen Nähe und Distanz. Das nennt man pädagogische Antinomien. Gute Professionalität heißt, diese Spannungen bewusst auszubalancieren. Wenn die Lebenswelt der Jugendlichen im Unterricht gar nicht vorkommt, spricht man mit Fricker von epistemischer Ungerechtigkeit.",
+   "beispiel": "Eine Lehrkraft will den Schülern nahe sein, muss aber auch Abstand halten, um fair zu bewerten. Sie wägt beides immer neu ab.",
+   "begriffe": [
+    {
+     "begriff": "Antinomie",
+     "einfach": "Ein Gegensatz, der sich nicht auflösen lässt, zum Beispiel Nähe und Distanz."
+    },
+    {
+     "begriff": "Epistemic Injustice",
+     "einfach": "Ungerechtigkeit, wenn das Wissen und die Erfahrungen bestimmter Gruppen nicht ernst genommen werden."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "quelle": "093350632ed8287f",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Anzahlbestimmung ohne Zählen",
+   "kurz": "Kleine Mengen erkennt man auf einen Blick, ohne zu zählen. Das nennt man simultane Anzahlerfassung. Bei etwas größeren Mengen erkennt man Strukturen oder Teilmengen. Das ist die quasi-simultane Anzahlerfassung und eine gute Grundlage für Rechenstrategien ohne Zählen.",
+   "beispiel": "Beim Würfel erkennst du „fünf“ sofort am Muster, ohne Augen zu zählen.",
+   "begriffe": [
+    {
+     "begriff": "simultane Anzahlerfassung",
+     "einfach": "Eine kleine Menge auf einen Blick erfassen, ohne zu zählen."
+    },
+    {
+     "begriff": "quasi-simultane Anzahlerfassung",
+     "einfach": "Eine größere Menge über Strukturen und Teilmengen erfassen, ohne einzeln zu zählen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Zählprinzipien und mathematisches Fundament",
+   "kurz": "Beim Zählen gibt es Prinzipien. Wie man zählt: jeder Gegenstand bekommt genau ein Zahlwort, die Zahlwörter haben eine feste Reihenfolge, und das letzte Zahlwort nennt die Anzahl. Was man zählt: man kann alles Mögliche zählen, und die Anordnung ist egal. Mathematisch ist Zählen eine bijektive Zuordnung.",
+   "beispiel": "Ein Kind zählt Bälle und zeigt dabei auf jeden einmal. Das letzte Zahlwort „fünf“ sagt: Es sind fünf Bälle.",
+   "begriffe": [
+    {
+     "begriff": "Eindeutigkeitsprinzip",
+     "einfach": "Jedem Gegenstand wird genau ein Zahlwort zugeordnet."
+    },
+    {
+     "begriff": "Prinzip der stabilen Ordnung",
+     "einfach": "Die Zahlwörter haben immer dieselbe Reihenfolge."
+    },
+    {
+     "begriff": "Kardinalzahlprinzip",
+     "einfach": "Das letzte genannte Zahlwort gibt die Anzahl an."
+    },
+    {
+     "begriff": "bijektiv",
+     "einfach": "Jedes Element wird genau einem anderen zugeordnet, ohne Rest und ohne Doppelungen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Zahlbegriffserwerb im Anfangsunterricht",
+   "kurz": "Im Anfangsunterricht wird der Zahlenraum heute meist als Ganzes eingeführt, also nicht Zahl für Zahl. Das erlaubt differenzierten und entdeckenden Unterricht. Wichtig sind drei Dinge: Teil-Ganzes verstehen, Anzahlen vergleichen und Zahlen auf dem Zahlenstrahl positionieren.",
+   "beispiel": "Statt jede Woche eine neue Zahl zu lernen, arbeitet die Klasse von Beginn an im Zahlenraum bis 20 und entdeckt Zusammenhänge.",
+   "begriffe": [
+    {
+     "begriff": "ganzheitliche Einführung",
+     "einfach": "Der Zahlenraum wird von Anfang an als Ganzes behandelt."
+    },
+    {
+     "begriff": "Zahlen positionieren",
+     "einfach": "Zahlen an die richtige Stelle zum Beispiel am Zahlenstrahl setzen."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Kinder lernen die Zahlwortreihe in Stufen. Zuerst ist sie wie ein Gedicht, das man aufsagt. Später kann man an jeder Stelle einsteigen, weiterzählen und zuletzt vorwärts und rückwärts zählen. Mathematisch ordnet eine Funktion jedem Element genau ein anderes zu. Sie kann injektiv, surjektiv oder bijektiv sein.",
+   "beispiel": "Ein Kind, das nur von eins an zählen kann, ist noch auf der unflexiblen Stufe. Es kann bei sieben noch nicht einfach weiterzählen.",
+   "begriffe": [
+    {
+     "begriff": "injektiv",
+     "einfach": "Verschiedene Elemente haben verschiedene Bilder."
+    },
+    {
+     "begriff": "surjektiv",
+     "einfach": "Jedes Element der Zielmenge wird mindestens einmal getroffen."
+    },
+    {
+     "begriff": "bijektiv",
+     "einfach": "Injektiv und surjektiv zugleich."
+    },
+    {
+     "begriff": "Zahlwortreihe",
+     "einfach": "Die feste Folge der Zahlwörter eins, zwei, drei und so weiter."
+    }
+   ]
+  }
+ ]
+}

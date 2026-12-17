@@ -1,0 +1,62 @@
+{
+ "quelle": "24e218724dfc61ca",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Überblick und Studienaufbau",
+   "kurz": "Das Modul G1 besteht aus zwei Teilen: Arithmetik und Diagnose im Wintersemester, Geometrie im Sommersemester. Wer das Modul besteht, darf danach alle weiteren Mathematikmodule im Grundschullehramt belegen.",
+   "beispiel": "Wer G1 nicht besteht, kann später keine weiteren Mathematikmodule belegen. Deshalb ist es wichtig.",
+   "begriffe": [
+    {
+     "begriff": "G1-A",
+     "einfach": "Der Teil des Moduls für Arithmetik und Diagnose im Wintersemester."
+    },
+    {
+     "begriff": "G1-G",
+     "einfach": "Der Teil des Moduls für Geometrie im Sommersemester."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Rahmung und Organisation der Übungen",
+   "kurz": "In der Übung gibt es Regeln für Anwesenheit und Hausaufgaben. Hausaufgaben werden entweder selbst korrigiert oder bekommen Feedback. Aufgaben werden jeden Montag ab 12 Uhr auf OLAT freigeschaltet.",
+   "beispiel": "Eine Hausaufgabe als Feedbackaufgabe wird von den Tutoren kommentiert. Eine Selbstkorrekturaufgabe prüfst du anhand einer Lösung selbst.",
+   "begriffe": [
+    {
+     "begriff": "Selbstkorrekturaufgabe",
+     "einfach": "Eine Aufgabe, die du mit einer Lösung selbst prüfst."
+    },
+    {
+     "begriff": "Feedbackaufgabe",
+     "einfach": "Eine Aufgabe, zu der du eine Rückmeldung bekommst."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Übersicht der inhaltlichen Schwerpunkte",
+   "kurz": "Die Vorlesung hat zwei große Schwerpunkte: Arithmetik und Diagnose mit Heterogenität. Zum Argumentieren gehört das Beweisen durch vollständige Induktion: Man zeigt die Aussage für die erste Zahl, nimmt an, dass sie für n gilt, und zeigt dann, dass sie auch für n+1 gilt.",
+   "beispiel": "Man will zeigen, dass eine Aussage für alle Zahlen gilt. Wie beim Dominospiel: Der erste Stein fällt, und jeder Stein stößt den nächsten um.",
+   "begriffe": [
+    {
+     "begriff": "Induktionsanfang",
+     "einfach": "Man prüft die Aussage für die erste Zahl."
+    },
+    {
+     "begriff": "Induktionsvoraussetzung",
+     "einfach": "Man nimmt an, dass die Aussage für n gilt."
+    },
+    {
+     "begriff": "Induktionsschluss",
+     "einfach": "Man zeigt, dass die Aussage dann auch für n+1 gilt."
+    }
+   ]
+  }
+ ]
+}

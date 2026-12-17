@@ -1,0 +1,90 @@
+{
+ "quelle": "18749dea40723929",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Halbschriftliches vs. Schriftliches Rechnen und Studienbefunde",
+   "kurz": "Beim halbschriftlichen Rechnen nutzt man Zahlen als Ganzes und passt die Strategie flexibel an. Die Studie von Selter zeigt: Nach der Einführung der schriftlichen Verfahren rechnen Kinder selbst sehr einfache Aufgaben wie 701 minus 698 meist schriftlich.",
+   "beispiel": "Ein Kind rechnet 701 minus 698 mit dem schriftlichen Verfahren, obwohl man sofort sieht, dass der Unterschied drei beträgt.",
+   "begriffe": [
+    {
+     "begriff": "Normalverfahren",
+     "einfach": "Das festgelegte schriftliche Standardverfahren."
+    },
+    {
+     "begriff": "flexibles Rechnen",
+     "einfach": "Die Rechenstrategie wird der jeweiligen Aufgabe angepasst."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Algorithmus als fundamentale Idee",
+   "kurz": "Ein Algorithmus ist ein genauer Plan aus endlich vielen klaren Schritten, der sicher zum Ziel führt. Schriftliches Rechnen ist solch ein Algorithmus. Man rechnet dabei mit einzelnen Ziffern und ihren Stellenwerten statt mit ganzen Zahlen.",
+   "beispiel": "Wie ein Kochrezept: Wenn man alle Schritte genau befolgt, kommt immer das richtige Ergebnis heraus.",
+   "begriffe": [
+    {
+     "begriff": "Algorithmus",
+     "einfach": "Ein genauer Plan aus endlich vielen klaren Schritten, der sicher zum Ziel führt."
+    },
+    {
+     "begriff": "Ziffernrechnen",
+     "einfach": "Rechnen stellenweise mit einzelnen Ziffern."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Didaktische Prinzipien der Einführung",
+   "kurz": "Schriftliche Verfahren sollen mit Verständnis eingeführt werden. Dazu gibt es das aktiv-entdeckende Lernen nach Winter und die fortschreitende Schematisierung nach Treffers. Dabei entwickeln Kinder erst eigene Wege, die schrittweise zum Normalverfahren zugespitzt werden.",
+   "beispiel": "Kinder rechnen erst mit eigenen Zwischenschritten, dann mit kürzeren Notationen und am Ende mit dem Normalverfahren.",
+   "begriffe": [
+    {
+     "begriff": "aktiv-entdeckendes Lernen",
+     "einfach": "Kinder entdecken Zusammenhänge selbst, in Phasen von der herausfordernden Situation bis zum Bündeln."
+    },
+    {
+     "begriff": "fortschreitende Schematisierung",
+     "einfach": "Eigene Wege werden Schritt für Schritt zum Normalverfahren zugespitzt."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Gegenüberstellung der Subtraktionsverfahren",
+   "kurz": "Bei der schriftlichen Subtraktion unterscheidet man die Sprechweise, nämlich Abziehen oder Ergänzen, und die Technik für den Übertrag.",
+   "beispiel": "Beim Abziehen sagt man „neun minus fünf“. Beim Ergänzen sagt man „fünf plus wie viel ist neun?“.",
+   "begriffe": [
+    {
+     "begriff": "Abziehen",
+     "einfach": "Man nimmt den Subtrahenden weg."
+    },
+    {
+     "begriff": "Ergänzen",
+     "einfach": "Man fragt, was zum Subtrahenden fehlt, um den Minuenden zu erreichen."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Grundvorstellungen der Division",
+   "kurz": "Bei der schriftlichen Division spricht man im Normalverfahren in der Vorstellung des Aufteilens: Wie oft passt die Zahl hinein? Eingeführt wird Division aber meist über das Verteilen an Personen.",
+   "beispiel": "Zwölf Kekse werden auf drei Kinder verteilt, das ist Verteilen. Wie oft passen drei Kekse in zwölf, das ist Aufteilen.",
+   "begriffe": [
+    {
+     "begriff": "Aufteilen",
+     "einfach": "Man fragt, wie oft eine Zahl in eine andere passt."
+    },
+    {
+     "begriff": "Verteilen",
+     "einfach": "Man verteilt eine Menge gleichmäßig an Personen."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "quelle": "28cd4d0f7d19f836",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Gegenstand und Teilgebiete der Morphologie",
+   "kurz": "Die Morphologie untersucht, wie Wörter aufgebaut sind. Sie hat zwei Hauptgebiete. Die Wortbildung erzeugt neue Wörter, entweder durch Zusammensetzen (Komposition) oder durch Ableiten mit Vor- und Nachsilben (Derivation). Die Flexion bildet verschiedene Formen desselben Wortes.",
+   "beispiel": "„Lehrstück“ entsteht durch Komposition aus „Lehre“ und „Stück“. „Unglaublich“ entsteht durch Derivation. „Haus – Hauses“ ist Flexion.",
+   "begriffe": [
+    {
+     "begriff": "Wortbildung",
+     "einfach": "Bildung neuer Wörter durch Komposition oder Derivation."
+    },
+    {
+     "begriff": "Komposition",
+     "einfach": "Zusammensetzen von Wörtern, zum Beispiel Lehr plus Stück."
+    },
+    {
+     "begriff": "Derivation",
+     "einfach": "Ableiten neuer Wörter mit Affixen wie un- oder -bar."
+    },
+    {
+     "begriff": "Flexion",
+     "einfach": "Bildung von Wortformen desselben Wortes, zum Beispiel Haus und Hauses."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Morphem, Morph und Allomorph",
+   "kurz": "Ein Morphem ist die kleinste Einheit mit einer Bedeutung oder grammatischen Funktion. Das Morph ist die tatsächlich gesprochene oder geschriebene Form. Wenn dasselbe Morphem in verschiedenen Formen auftritt, nennt man diese Allomorphe. Manchmal gibt es gar keine sichtbare Form, dann spricht man von einem Nullallomorph.",
+   "beispiel": "Der Plural von „Kabel“ ist wieder „Kabel“. Das Pluralmorphem hat hier keine hörbare Form, es ist ein Nullallomorph.",
+   "begriffe": [
+    {
+     "begriff": "Morphem",
+     "einfach": "Kleinste Einheit mit Bedeutung oder grammatischer Funktion."
+    },
+    {
+     "begriff": "Morph",
+     "einfach": "Die konkrete lautliche oder geschriebene Form eines Morphems."
+    },
+    {
+     "begriff": "Allomorph",
+     "einfach": "Eine von mehreren Varianten desselben Morphems."
+    },
+    {
+     "begriff": "Nullallomorph",
+     "einfach": "Ein Morphem, das keine sichtbare oder hörbare Form hat."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Klassifikation der Morpheme",
+   "kurz": "Morpheme kann man auf drei Arten einteilen: nach Bedeutung (Inhalt oder Funktion), nach Selbständigkeit (frei oder gebunden) und nach ihrer Rolle im Wort (Stamm, Ableitung, Beugung, Fuge). Freie Morpheme können allein stehen, gebundene nicht.",
+   "beispiel": "„Haus“ kann allein stehen, es ist ein freies Morphem. „-bar“ in „essbar“ kommt nur gebunden vor.",
+   "begriffe": [
+    {
+     "begriff": "Inhaltsmorphem",
+     "einfach": "Hat eine eigene Bedeutung."
+    },
+    {
+     "begriff": "Funktionsmorphem",
+     "einfach": "Hat nur eine grammatische Funktion."
+    },
+    {
+     "begriff": "freies Morphem",
+     "einfach": "Kann allein als Wortform stehen."
+    },
+    {
+     "begriff": "gebundenes Morphem",
+     "einfach": "Kommt nur zusammen mit anderen Morphemen vor, zum Beispiel Affixe."
+    },
+    {
+     "begriff": "Fugenelement",
+     "einfach": "Ein Element zwischen zwei Teilen eines zusammengesetzten Wortes."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Flexion: Nominal- und Verbalflexion",
+   "kurz": "Flexion verändert weder Wortart noch Grundbedeutung des Wortes. Sie bildet nur verschiedene Formen, die zusammen das Flexionsparadigma ergeben. Nomen werden dekliniert, Verben konjugiert. Drückt eine Endung mehrere Merkmale zugleich aus, nennt man das Fusion.",
+   "beispiel": "Die Endung „-st“ in „du singst“ zeigt gleichzeitig zweite Person, Singular, Indikativ und Präsens. Das ist Fusion.",
+   "begriffe": [
+    {
+     "begriff": "Flexionsparadigma",
+     "einfach": "Alle Formen eines Wortes."
+    },
+    {
+     "begriff": "Deklination",
+     "einfach": "Beugung von Nomen und Begleitern nach Kasus und Numerus."
+    },
+    {
+     "begriff": "Konjugation",
+     "einfach": "Beugung von Verben, zum Beispiel nach Person, Numerus und Tempus."
+    },
+    {
+     "begriff": "Fusion",
+     "einfach": "Eine Endung drückt mehrere grammatische Merkmale auf einmal aus."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Dieser Abschnitt sammelt weitere wichtige Punkte. Wie viele Wörter ein Satz hat, hängt von der Definition ab. Manche Stämme ändern sich durch Ablaut oder Suppletion. Es gibt Wörter, die nur im Singular oder nur im Plural vorkommen. Verben sind finit oder infinit, und manche Wortarten lassen sich gar nicht beugen.",
+   "beispiel": "„Mehl“ gibt es nur im Singular. „Eltern“ gibt es nur im Plural.",
+   "begriffe": [
+    {
+     "begriff": "Ablaut",
+     "einfach": "Vokalwechsel im Wortstamm, zum Beispiel finde, fand, gefunden."
+    },
+    {
+     "begriff": "Suppletion",
+     "einfach": "Verschiedene Wortstämme für dieselbe Wortform, zum Beispiel gut und besser."
+    },
+    {
+     "begriff": "Singularetantum",
+     "einfach": "Ein Nomen, das nur im Singular vorkommt."
+    },
+    {
+     "begriff": "Pluraletantum",
+     "einfach": "Ein Nomen, das nur im Plural vorkommt."
+    },
+    {
+     "begriff": "finit",
+     "einfach": "Eine Verbform, die Person, Numerus und Modus anzeigt."
+    }
+   ]
+  }
+ ]
+}

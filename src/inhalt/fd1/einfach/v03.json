@@ -1,48 +1,96 @@
 {
- "quelle": "d1343f5407895b6c",
+ "quelle": "8fd79bcd9c9ad1a6",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.6-flash",
- "zweit": "groq/gpt-oss-120b",
- "entfernt": 2,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Modelle basaler Leseprozesse",
-   "kurz": "Beim grundlegenden Lesen verarbeiten wir Wörter auf zwei Wegen: Entweder erkennen wir sie sofort als Ganzes oder wir übersetzen Buchstaben einzeln in Laute. Das Verstehen von Texten gelingt nur, wenn man geschriebene Wörter entziffern kann und gleichzeitig die gesprochene Sprache versteht. Diese Modelle sind wichtig, um zu begreifen, welche Teilfähigkeiten beim Leseenlernen zusammenwirken.",
-   "beispiel": "Ein Kind erkennt das Wort 'Mama' sofort auf einen Blick, muss das unbekannte Wort 'Umi' aber Buchstabe für Buchstabe in Laute übersetzen.",
+   "kurz": "Hier geht es darum, wie das Erkennen einzelner Wörter beim Lesen funktioniert. Das Dual Cascaded Route Model sagt: Wörter erkennt man entweder direkt aus dem Gedächtnis (Sichtwortschatz) oder indem man Buchstaben in Laute umwandelt. Die Simple View of Reading sagt, dass Leseverstehen aus Erlesen von Wörtern und Hörverstehen entsteht.",
+   "beispiel": "Das Wort „Mama“ erkennt ein Kind sofort als Ganzes. Bei dem Wort „Schneeflockenzauber“ muss es Buchstabe für Buchstabe in Laute umsetzen.",
    "begriffe": [
     {
      "begriff": "Sichtwortschatz",
-     "einfach": "Die Gesamtheit aller Wörter, die man beim Lesen sofort auf einen Blick wiedererkennen kann."
+     "einfach": "Wörter, die man auf einen Blick als Ganzes erkennt."
     },
     {
-     "begriff": "Graphem-Phonem-Korrespondenz (GPK)",
-     "einfach": "Die feste Zuordnung von geschriebenen Buchstaben zu ihren passenden gesprochenen Lauten."
+     "begriff": "Graphem-Phonem-Korrespondenz",
+     "einfach": "Die Zuordnung von Buchstaben zu Lauten."
     },
     {
-     "begriff": "Decodierfähigkeit",
-     "einfach": "Die Fähigkeit, geschriebene Buchstaben und Wörter Schritt für Schritt zu entziffern."
+     "begriff": "Dual Cascaded Route Model",
+     "einfach": "Modell, nach dem man Wörter über den Sichtwortschatz oder über Laute erkennt."
     },
     {
-     "begriff": "Hörverstehen",
-     "einfach": "Das Verstehen von Inhalten, die man über die gesprochene Sprache hört."
+     "begriff": "Simple View of Reading",
+     "einfach": "Modell von Gough und Tunmer: Leseverstehen entsteht aus Decodieren und Hörverstehen."
     }
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Probleme auf der basalen Ebene (Folie 7)",
-   "kurz": "Auf der grundlegenden Leseebene können verschiedene Schwierigkeiten auftreten, die das Lesen stark hemmen. Manche Kinder verwechseln Buchstaben, haben Probleme mit der Lautzuordnung oder können Wörter nicht schnell aus dem Gedächtnis abrufen. Es ist wichtig, diese Probleme zu kennen, um Leseanfängern gezielt an der richtigen Stelle zu helfen.",
-   "beispiel": "Ein Kind verwechselt beim Lesen dauernd die ähnlich aussehenden Buchstaben b und d und liest deshalb Wörter falsch.",
+   "kurz": "Auf der Ebene einzelner Wörter können mehrere Dinge schiefgehen. Manchen Kindern fällt es schwer, Laute zu unterscheiden. Andere finden Wörter langsam wieder, erkennen Buchstaben schlecht oder bauen nur schwer einen Sichtwortschatz auf.",
+   "beispiel": "Ein Kind soll „Ofen“ in Silben klatschen und merkt nicht, wo die Silbe endet. Das kann auf mangelnde phonologische Bewusstheit hinweisen.",
    "begriffe": [
     {
      "begriff": "phonologische Bewusstheit",
-     "einfach": "Die Fähigkeit, die sprachlichen Laute und Silben in gesprochenen Wörtern zu erkennen und zu unterscheiden."
+     "einfach": "Die Fähigkeit, Laute und Silben der Sprache zu erkennen und zu unterscheiden."
     },
     {
      "begriff": "Wortabruf",
-     "einfach": "Das schnelle Abrufen von Wörtern und ihren Bedeutungen aus dem eigenen Gedächtnis."
+     "einfach": "Wie schnell man ein bekanntes Wort aus dem Gedächtnis holt."
+    },
+    {
+     "begriff": "silbisches Lesen",
+     "einfach": "Wörter in Silben gegliedert lesen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Blicksteuerung",
+   "kurz": "Beim Lesen springen die Augen von Punkt zu Punkt. Anfänger machen kleine Sprünge, halten oft an und springen oft zurück. Mit der Zeit werden die Augenbewegungen ruhiger und effektiver. Flüssige Leser machen das automatisch.",
+   "beispiel": "Ein Erstklässler fährt beim Lesen mit dem Finger Buchstabe für Buchstabe entlang und springt oft zurück. Eine Erwachsene gleitet dagegen schnell über die Zeile.",
+   "begriffe": [
+    {
+     "begriff": "Sakkade",
+     "einfach": "Ein Sprung des Auges von einer Stelle im Text zur nächsten."
+    },
+    {
+     "begriff": "Fixation",
+     "einfach": "Ein kurzer Halt des Auges, in dem es Text aufnimmt."
+    },
+    {
+     "begriff": "Regression",
+     "einfach": "Ein Rücksprung des Auges zu schon gelesenem Text."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Diagnose und Förderung",
+   "kurz": "Um zu erkennen, wo ein Kind Hilfe braucht, gibt es Tests für die basale Ebene. Passend dazu gibt es Förderverfahren, die gezielt Laute, Buchstaben oder Silben trainieren. Welches Verfahren passt, hängt davon ab, welche Teilleistung schwach ist.",
+   "beispiel": "Zeigt ein Test, dass ein Kind Buchstaben und Laute schlecht verbindet, kann man das Programm Lautarium einsetzen. Hat es Probleme mit Silben, passt PotsBlitz.",
+   "begriffe": [
+    {
+     "begriff": "ZLT-II",
+     "einfach": "Ein Testverfahren mit mehreren Untertests für basale Leseleistungen."
+    },
+    {
+     "begriff": "Würzburger Sprachtraining",
+     "einfach": "Förderprogramm für die phonologische Bewusstheit."
+    },
+    {
+     "begriff": "Lautarium",
+     "einfach": "Förderprogramm für Buchstabenerkennung und Graphem-Phonem-Korrespondenz."
+    },
+    {
+     "begriff": "PotsBlitz",
+     "einfach": "Förderverfahren für das Silbenlesen."
     }
    ]
   }

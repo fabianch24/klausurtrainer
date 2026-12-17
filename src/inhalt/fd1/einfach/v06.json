@@ -1,144 +1,96 @@
 {
- "quelle": "33410f265a08661d",
+ "quelle": "763fa12d666ed803",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "groq/gpt-oss-120b",
- "zweit": "gemini-3.5-flash-lite",
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
-   "titel": "Begriffsklärungen und Sozialisation",
-   "kurz": "Beim Lesen gibt es drei Arten von Sozialisation: Mediensozialisation (wie Medien das Lesen beeinflussen), literarische Sozialisation (wie Literatur das Lesen prägt) und Lesesozialisation (wie das eigentliche Lesen erlernt wird). Diese Prozesse wirken auf drei Ebenen: Makro‑Ebene (Gesellschaftsnormen), Meso‑Ebene (Familie, Freund*innen, Schule, Klasse, Geschlecht) und Mikro‑Ebene (das einzelne Kind).",
-   "beispiel": "Ein Kind bekommt von der Fernsehsendung ein Buch empfohlen (Mediensozialisation) und von den Eltern ein Lesebuch zum Vorlesen (Meso‑Ebene).",
-   "begriffe": [
-    {
-     "begriff": "Mediensozialisation",
-     "einfach": "Einfluss von Medien auf das Lesen"
-    },
-    {
-     "begriff": "literarische Sozialisation",
-     "einfach": "Einfluss von Literatur auf das Lesen"
-    },
-    {
-     "begriff": "Lesesozialisation",
-     "einfach": "Erlernen des eigentlichen Lesens"
-    },
-    {
-     "begriff": "Makro‑Ebene",
-     "einfach": "Gesellschaftliche Normen, die das Lesen betreffen"
-    }
-   ]
-  },
-  {
    "id": "u2",
-   "titel": "Klassenspezifische und geschlechtsspezifische Aspekte",
-   "kurz": "Nach Bourdieu gibt es vier Formen von Kapital: ökonomisches, soziales, kulturelles und symbolisches Kapital. Das kulturelle Kapital wird oft unbewusst als Habitus weitergegeben und bestimmt, wer leicht zum*zur Leser*in wird. Außerdem zeigen sich geschlechtsspezifische Unterschiede in der Menge, Auswahl und Art des Lesens.",
-   "beispiel": "In einer Klasse lesen Mädchen im Durchschnitt mehr Bücher als Jungen und wählen andere Themen aus.",
+   "titel": "Begriffsklärungen und Sozialisation",
+   "kurz": "Sozialisation bedeutet, wie man in die Welt des Lesens hineinwächst. Man unterscheidet Mediensozialisation, literarische Sozialisation und Lesesozialisation. Beeinflusst wird man auf drei Ebenen: von der Gesellschaft, vom Umfeld wie Familie und Schule und von der Person selbst.",
+   "beispiel": "Ein Kind, dem zu Hause täglich vorgelesen wird und dessen Freunde gerne lesen, wächst leichter in das Lesen hinein.",
    "begriffe": [
     {
-     "begriff": "ökonomisches Kapital",
-     "einfach": "Geld und materielle Ressourcen"
+     "begriff": "Makro-Ebene",
+     "einfach": "Gesellschaftliche Normen."
     },
     {
-     "begriff": "soziales Kapital",
-     "einfach": "Beziehungen und Netzwerke"
+     "begriff": "Meso-Ebene",
+     "einfach": "Das nähere Umfeld, etwa Familie, Peers, Schule, Klasse, Geschlecht."
     },
     {
-     "begriff": "kulturelles Kapital",
-     "einfach": "Wissen, Bildung und kulturelle Kompetenzen"
-    },
-    {
-     "begriff": "symbolisches Kapital",
-     "einfach": "Anerkennung und Prestige"
-    },
-    {
-     "begriff": "Habitus",
-     "einfach": "Unbewusste Verhaltensweisen, die aus dem kulturellen Kapital entstehen"
+     "begriff": "Mikro-Ebene",
+     "einfach": "Das Individuum selbst."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Lesemotivation und Erwartungs-Wert-Modell",
-   "kurz": "Das Erwartungs‑Wert‑Modell von Möller/Schiefele erklärt Lesemotivation durch kognitive (z. B. Lesefähigkeit), motivationale (z. B. Interesse) und Umwelt‑Faktoren (z. B. Lehrer*innen‑Einfluss). Der Engelskreis zeigt, dass Selbstkonzept, Lesenwollen, Viellesen und Lesekönnen sich gegenseitig verstärken.",
-   "beispiel": "Ein Schüler, der sich als gute*r Leser*in sieht, will mehr lesen, liest viel und wird dadurch noch besser.",
+   "titel": "Klassenspezifische und geschlechtsspezifische Aspekte",
+   "kurz": "Ob Kinder lesen, hängt auch von der sozialen Herkunft ab. Nach Bourdieu gibt es vier Arten von Kapital: ökonomisches, soziales, kulturelles und symbolisches. Kulturelles Kapital wird in der Familie weitergegeben und prägt den Habitus. Außerdem unterscheiden sich Jungen und Mädchen beim Lesen.",
+   "beispiel": "In einer Familie mit vielen Büchern wird Lesen selbstverständlich. Das Kind übernimmt diese Haltung, ohne dass jemand sie erklärt.",
    "begriffe": [
     {
-     "begriff": "Erwartungs‑Wert‑Modell",
-     "einfach": "Theorie, die erklärt, warum etwas motiviert ist"
+     "begriff": "Habitus",
+     "einfach": "Die verinnerlichte Haltung und Gewohnheit, die man in der Familie mitbekommt."
     },
     {
-     "begriff": "kognitive Faktoren",
-     "einfach": "Denken und Wissen, das beim Lesen hilft"
-    },
-    {
-     "begriff": "motivationale Faktoren",
-     "einfach": "Interesse und Lust am Lesen"
-    },
-    {
-     "begriff": "Umweltfaktoren",
-     "einfach": "Einflüsse aus dem Umfeld, z. B. Lehrkraft"
-    },
-    {
-     "begriff": "Engelskreis",
-     "einfach": "Kreislauf, in dem Selbstbild, Lesenwollen, Viellesen und Können sich stärken"
+     "begriff": "kulturelles Kapital",
+     "einfach": "Bildung, Wissen und Gewohnheiten, die man von zu Hause mitbringt."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "Leseanimation und Vielleseverfahren",
-   "kurz": "Leseanimationsverfahren sollen das Lesen attraktiv machen, führen aber nicht automatisch zum tatsächlichen Lesen und können ein zu einfaches Bild von Motivation erzeugen. Vielleseverfahren wie SSR (Sustained Silent Reading) bieten freie Lektüre mit wenig Kontrolle, zeigen aber bei schwächeren 12‑ bis 13‑Jährigen keine messbaren Verbesserungen der Leseflüssigkeit im Vergleich zu lautem Vorlesen.",
-   "beispiel": "Eine Klasse richtet eine Bücher‑Ecke ein (Animation), aber die Kinder lesen dort nur selten selbst, weil keine feste Lesezeit vorgesehen ist.",
+   "titel": "Lesemotivation und Erwartungs-Wert-Modell",
+   "kurz": "Lesemotivation bestimmt, ob man gern liest. Das Erwartungs-Wert-Modell unterscheidet innere Motivation, bei der das Lesen selbst Freude macht, und äußere Motivation durch Noten oder Anerkennung. Der Engelskreis zeigt: Wer sich für einen guten Leser hält, liest mehr und wird dadurch besser.",
+   "beispiel": "Ein Kind liest gern Pferdegeschichten, weil sie ihm gefallen. Das ist intrinsisch. Ein anderes liest nur für eine gute Note. Das ist extrinsisch.",
    "begriffe": [
     {
-     "begriff": "Leseanimationsverfahren",
-     "einfach": "Aktionen, die zum Lesen anregen, aber nicht das Lesen selbst umfassen"
+     "begriff": "intrinsische Motivation",
+     "einfach": "Man liest, weil Thema oder Tätigkeit selbst Freude machen."
     },
     {
-     "begriff": "Vielleseverfahren",
-     "einfach": "Methoden, bei denen viele Kinder gleichzeitig lesen"
+     "begriff": "extrinsische Motivation",
+     "einfach": "Man liest wegen Belohnung, Noten oder Druck."
     },
     {
-     "begriff": "SSR",
-     "einfach": "Sustained Silent Reading – stille Lesezeit im Unterricht"
-    },
-    {
-     "begriff": "Lautleseverfahren",
-     "einfach": "Methode, bei der laut vorgelesen wird"
-    },
-    {
-     "begriff": "Leseflüssigkeit",
-     "einfach": "Wie flüssig und schnell ein Text gelesen wird"
+     "begriff": "Engelskreis",
+     "einfach": "Ein positiver Kreislauf aus Selbstbild, Lesenwollen, Viellesen und Lesenkönnen."
     }
    ]
   },
   {
    "id": "u5",
-   "titel": "Weitere Folieninhalte",
-   "kurz": "Die ANTOLIN‑Studie zeigte, dass bei 60 % der vierten Klassen die intrinsische Lesemotivation unverändert blieb, bei 20 % sank und bei 20 % stieg; Kontrolle durch Lehrkräfte kann Genussmotivation überlagern. Die Typologie des Leseverhaltens im SSR unterscheidet u. a. Bücherwürmer, Genre‑Leser, Sachtext‑Leser und Unmotivierte Leser, was hilft, unterschiedliche Lesebedürfnisse zu erkennen. Außerdem gibt es ein idealtypisches Modell der Lesebiografie nach Graf (2004), das den Lebenslauf des Lesens skizziert.",
-   "beispiel": "In einer Klasse werden nach dem SSR einige Kinder zu begeisterten Bücherwürmern, andere zu unmotivierten Leser*innen, was die Lehrkraft zur gezielten Förderung anregt.",
+   "titel": "Leseanimation und Vielleseverfahren",
+   "kurz": "Leseanimation will für das Lesen begeistern, enthält aber nicht unbedingt echtes Lesen. Bei Vielleseverfahren wie leisem Dauerlesen liest man frei und wird kaum kontrolliert. Bei schwachen Lesern zeigte sich dadurch kein messbarer Vorteil bei der Flüssigkeit.",
+   "beispiel": "Ein Lesenachmittag mit Verkleiden macht Spaß, aber vielleicht liest dabei kaum ein Kind wirklich.",
    "begriffe": [
     {
-     "begriff": "ANTOLIN‑Studie",
-     "einfach": "Untersuchung zu Lesemotivation mit dem Programm ANTOLIN"
+     "begriff": "Leseanimation",
+     "einfach": "Aktionen, die Lust aufs Lesen machen sollen, ohne dass viel gelesen wird."
     },
     {
-     "begriff": "Typologie des Leseverhaltens",
-     "einfach": "Einteilung von Leser*innen in verschiedene Typen"
+     "begriff": "SSR",
+     "einfach": "Sustained Silent Reading: leises Dauerlesen mit freier Buchwahl."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "In einer Studie zu Antolin blieb bei den meisten Kindern die innere Lesemotivation gleich, bei manchen sank sie, bei manchen stieg sie. Beim leisen Dauerlesen gibt es verschiedene Lesertypen, zum Beispiel Bücherwürmer oder Als-ob-Leser, die nur so tun, als würden sie lesen.",
+   "beispiel": "Ein Als-ob-Leser blättert im Buch, schaut aber nur aus dem Fenster. Die Lehrkraft merkt es nicht sofort.",
+   "begriffe": [
+    {
+     "begriff": "Antolin",
+     "einfach": "Ein Programm, bei dem Kinder nach dem Lesen Fragen zu Büchern beantworten."
     },
     {
-     "begriff": "Bücherwürmer",
-     "einfach": "Kinder, die sehr viel und gern lesen"
-    },
-    {
-     "begriff": "Genre‑Leser",
-     "einfach": "Kinder, die bevorzugt bestimmte Bucharten lesen"
-    },
-    {
-     "begriff": "Unmotivierte Leser",
-     "einfach": "Kinder, die wenig Interesse am Lesen zeigen"
+     "begriff": "Als-ob-Leser",
+     "einfach": "Ein Lesertyp, der beim leisen Lesen nur so tut, als würde er lesen."
     }
    ]
   }

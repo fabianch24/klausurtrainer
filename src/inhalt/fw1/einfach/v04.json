@@ -1,0 +1,90 @@
+{
+ "quelle": "19f16e7bfe9f271d",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Die Silbe",
+   "kurz": "Eine Silbe ist die kleinste Einheit beim Sprechen, die größer ist als ein einzelner Laut. Jede Silbe hat einen Kern, meist einen Vokal. Davor kann ein Anfangsrand stehen, danach ein Endrand. Kern und Endrand zusammen heißen Reim. Deshalb reimen sich Saum, Raum und Baum.",
+   "beispiel": "Im Wort „Rumpf“ ist das [ʊ] der Kern, [ʁ] der Anfangsrand und [m pf] der Endrand.",
+   "begriffe": [
+    {
+     "begriff": "Nukleus",
+     "einfach": "Der Silbenkern, meist ein Vokal."
+    },
+    {
+     "begriff": "Ansatz",
+     "einfach": "Der Anfangsrand der Silbe, auch Onset genannt."
+    },
+    {
+     "begriff": "Koda",
+     "einfach": "Der Endrand der Silbe."
+    },
+    {
+     "begriff": "Reim",
+     "einfach": "Nukleus und Koda zusammen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Regeln für die Silbe",
+   "kurz": "Für Silben gelten Regeln. Ist der Endrand lang, ist der Kern kurz. Ist der Kern lang, ist der Endrand kurz oder fehlt. Der Anfangsrand soll möglichst voll sein. Außerdem steigt die Klangfülle (Sonorität) vom Rand zum Kern an und fällt danach wieder ab.",
+   "beispiel": "„Hanf“ hat einen langen Endrand und deshalb einen kurzen Vokal. „Ma-tro-se“ wird so getrennt, weil [tʁ] gemeinsam den Anfangsrand der zweiten Silbe füllen.",
+   "begriffe": [
+    {
+     "begriff": "Ansatzmaximierung",
+     "einfach": "Man legt möglichst viele Laute in den Anfangsrand der folgenden Silbe."
+    },
+    {
+     "begriff": "Sonoritätshierarchie",
+     "einfach": "Rangfolge von wenig klangvoll (Plosive) bis sehr klangvoll (Vokale)."
+    },
+    {
+     "begriff": "Affrikate",
+     "einfach": "Eine Verbindung aus Plosiv und Frikativ, zum Beispiel [pf] oder [ts]."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Ambisyllabizität",
+   "kurz": "Manche Konsonanten gehören gleichzeitig zu zwei Silben. Das nennt man Ambisyllabizität. Man sieht es in „Kippe“, wo das [p] zum Ende der ersten und zum Anfang der zweiten Silbe gehört. Betonte Silben müssen mindestens zwei Plätze im Reim besetzen.",
+   "beispiel": "In „Kippe“ gehört das [p] zu beiden Silben. In „Kiepe“ mit langem [iː] ist das nicht nötig.",
+   "begriffe": [
+    {
+     "begriff": "Ambisyllabizität",
+     "einfach": "Ein Konsonant gehört zugleich zu zwei benachbarten Silben."
+    },
+    {
+     "begriff": "Silbengelenk",
+     "einfach": "Der Konsonant, der zwei Silben verbindet."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Andere Sprachen",
+   "kurz": "Andere Sprachen gehen mit Silben anders um. Hawaiianisch und Japanisch haben fast keinen Endrand, deshalb werden Vokale eingefügt. Japanisch zählt Moren statt Silben. Im Türkischen passen sich Endungen den Vokalen im Wort an.",
+   "beispiel": "Aus dem englischen „Starbucks“ wird im Japanischen „sutābakkusu“, weil dort Vokale eingeschoben werden.",
+   "begriffe": [
+    {
+     "begriff": "Epenthese",
+     "einfach": "Das Einfügen eines zusätzlichen Lautes, hier eines Vokals."
+    },
+    {
+     "begriff": "More",
+     "einfach": "Eine Zähleinheit, die kürzer ist als eine Silbe; im Japanischen zählt man sie statt Silben."
+    },
+    {
+     "begriff": "Vokalharmonie",
+     "einfach": "Die Vokale einer Endung richten sich nach den Vokalen im Wort."
+    }
+   ]
+  }
+ ]
+}

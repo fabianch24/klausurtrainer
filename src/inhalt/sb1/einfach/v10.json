@@ -1,0 +1,122 @@
+{
+ "quelle": "df468f5e56b3cfda",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Schüler:innenorientierte Unterrichtsmethoden im Überblick",
+   "kurz": "Unterrichtsmethoden sind größere Muster, mit denen man mehrere Stunden planen kann. Schülerorientierte Methoden geben den Lernenden mehr Verantwortung. Die wichtigsten sind kooperatives Lernen, individualisierende Methoden und entdeckendes Lernen.",
+   "beispiel": "Statt dass die Lehrerin dauernd erklärt, planen die Kinder in einer Gruppe selbst, wie sie ein Problem lösen.",
+   "begriffe": [
+    {
+     "begriff": "Unterrichtsmethode",
+     "einfach": "Ein übergeordnetes Muster zur Planung und Durchführung einer längeren Unterrichtssequenz."
+    },
+    {
+     "begriff": "expositorisch",
+     "einfach": "Der Stoff wird von der Lehrkraft dargeboten."
+    },
+    {
+     "begriff": "entdeckend",
+     "einfach": "Die Lernenden finden Zusammenhänge selbst heraus."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "Gruppenarbeit versus Kooperatives Lernen",
+   "kurz": "Gruppenarbeit heißt nur, dass Kinder in kleinen Gruppen arbeiten. Kooperatives Lernen hat dagegen klare Strukturen, Rollen und Verantwortlichkeiten. Einfache Gruppenarbeit scheitert oft, weil einzelne Kinder nichts tun oder sich auf andere verlassen.",
+   "beispiel": "In einer Gruppe schreibt nur ein Kind, die anderen schauen zu. Das ist ein Trittbrettfahrer-Effekt.",
+   "begriffe": [
+    {
+     "begriff": "Gruppenarbeit",
+     "einfach": "Eine Sozialform, bei der Kinder in Kleingruppen arbeiten, ohne feste Struktur."
+    },
+    {
+     "begriff": "kooperatives Lernen",
+     "einfach": "Zusammenarbeit mit klaren Strukturen, Rollen und Verantwortlichkeiten."
+    },
+    {
+     "begriff": "Trittbrettfahrer-Effekt",
+     "einfach": "Einzelne ruhen sich auf der Arbeit der anderen aus."
+    },
+    {
+     "begriff": "soziales Faulenzen",
+     "einfach": "Man strengt sich in der Gruppe weniger an als allein."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Kernelemente kooperativer Unterrichtsmethoden",
+   "kurz": "Kooperatives Lernen funktioniert, wenn fünf Dinge zusammenkommen: eine echte Gruppenaufgabe, positive Interdependenz, individuelle Verantwortlichkeit, direkte Interaktion und Reflexion. Dazu gehört auch, soziale Fähigkeiten vorher einzuüben. Geeignet sind Aufgaben, bei denen das Ergebnis nur gemeinsam entsteht.",
+   "beispiel": "Jedes Kind bekommt einen Teil der Information. Nur wenn alle ihren Teil erklären, kann die Gruppe die Aufgabe lösen. So ist jeder wichtig.",
+   "begriffe": [
+    {
+     "begriff": "positive Interdependenz",
+     "einfach": "Der Erfolg jedes Einzelnen hängt vom Erfolg der Gruppe ab."
+    },
+    {
+     "begriff": "individuelle Verantwortlichkeit",
+     "einfach": "Jeder Beitrag ist sichtbar und messbar."
+    },
+    {
+     "begriff": "konjunktive Aufgabe",
+     "einfach": "Das Gesamtergebnis entsteht erst durch die Beiträge aller."
+    },
+    {
+     "begriff": "disjunktive Aufgabe",
+     "einfach": "Eine einzige Person könnte die Aufgabe lösen, deshalb ungeeignet."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Formate des kooperativen Lernens",
+   "kurz": "Es gibt bekannte Formate des kooperativen Lernens. Beim Gruppenpuzzle werden die Kinder erst in Expertengruppen Fachleute für einen Teil und erklären ihn dann in der Stammgruppe. Gruppenrallye und Gruppenturnier verbinden Gruppenarbeit mit Tests oder Wettkämpfen. Bei der konstruktiven Kontroverse tauschen Kinder Standpunkte aus. Im Lautlesetandem lesen zwei Kinder in festen Rollen.",
+   "beispiel": "Im Gruppenpuzzle wird Mia Expertin für den Wal und erklärt ihn später in ihrer Stammgruppe den anderen.",
+   "begriffe": [
+    {
+     "begriff": "Gruppenpuzzle",
+     "einfach": "Kinder werden in Expertengruppen Fachleute und lehren ihr Wissen dann in der Stammgruppe."
+    },
+    {
+     "begriff": "konstruktive Kontroverse",
+     "einfach": "Kinder vertreten Standpunkte, wechseln die Position und erarbeiten eine gemeinsame Sicht."
+    },
+    {
+     "begriff": "Lautlesetandem",
+     "einfach": "Zwei Kinder lesen laut in den Rollen Trainer und Sportler."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Individualisierende Ansätze: Offenheit, Struktur und Wirksamkeit",
+   "kurz": "Individualisierende Ansätze wollen den Unterricht an das einzelne Kind anpassen. Unterricht kann sich organisatorisch, methodisch, inhaltlich und sozial öffnen. Beim entdeckenden Lernen gibt es Phasen von der Konfrontation mit einem Problem über die Entdeckung bis zur Präsentation. Studien zeigen: Offener Unterricht ohne Anleitung bringt wenig. Kinder brauchen Unterstützung und klare Struktur.",
+   "beispiel": "Eine Lehrerin lässt Kinder frei experimentieren, gibt aber Hilfen und Rückmeldung. So lernen sie mehr, als wenn sie nur beschäftigt sind.",
+   "begriffe": [
+    {
+     "begriff": "Öffnungsstufen",
+     "einfach": "Vier Stufen der Öffnung von Unterricht: organisatorisch, methodisch, inhaltlich, sozial."
+    },
+    {
+     "begriff": "entdeckendes Lernen",
+     "einfach": "Lernen durch eigenes Entdecken, in Phasen von Konfrontation, Entdeckung und Präsentation."
+    },
+    {
+     "begriff": "adaptiver Unterricht",
+     "einfach": "Unterricht, der sich an die Lernvoraussetzungen der Kinder anpasst."
+    },
+    {
+     "begriff": "Scaffolding",
+     "einfach": "Vorübergehende Unterstützung, die dem Lernenden hilft."
+    }
+   ]
+  }
+ ]
+}

@@ -1,52 +1,52 @@
 {
- "quelle": "2f6be1e8f80ba5be",
+ "quelle": "2644da1f6e321545",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.6-flash",
- "zweit": "groq/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Grundkonzeptionen der Lese- und Literaturdidaktik",
-   "kurz": "In der Lese- und Literaturdidaktik, also der Wissenschaft vom Lehren und Lernen von Lesen und Literatur, gibt es vier verschiedene Hauptrichtungen. Diese Strömungen legen jeweils den Schwerpunkt auf das Buch selbst, die Fähigkeiten der Kinder, gesellschaftliche Machtfragen oder praktische Unterrichtsmethoden. Es ist wichtig diese Richtungen zu kennen, weil sie bestimmen, wie Unterricht geplant und begründet wird.",
-   "beispiel": "Eine Lehrkraft wählt ein bestimmtes Buch aus, weil es ein berühmter Klassiker ist, während eine andere Lehrkraft das Buch nur nutzt, um gezielt die Lesefähigkeit der Kinder zu verbessern.",
+   "kurz": "Hier geht es darum, aus welchen Blickwinkeln man den Deutschunterricht rund ums Lesen betrachten kann. Es gibt vier Richtungen, die sich heute in der Fachwelt streiten oder ergänzen. Das hilft dir, Texte und Unterrichtsideen später einzuordnen.",
+   "beispiel": "Eine Lehrerin plant Unterricht zu einem Bilderbuch. Sie kann vom Buch selbst ausgehen (gegenstandsorientiert) oder davon, was die Kinder am Ende können sollen (kompetenzorientiert).",
    "begriffe": [
     {
      "begriff": "gegenstandsorientiert",
-     "einfach": "Bei diesem Ansatz geht der Unterricht direkt vom ausgewählten Text oder Medium aus."
+     "einfach": "Man plant den Unterricht vom Text oder Medium her."
     },
     {
      "begriff": "kompetenzorientiert",
-     "einfach": "Bei diesem Ansatz stehen die Fähigkeiten und Fertigkeiten der Schülerinnen und Schüler im Mittelpunkt."
+     "einfach": "Man plant den Unterricht davon ausgehend, was Kinder können sollen."
     },
     {
      "begriff": "machtkritisch",
-     "einfach": "Dies bezeichnet eine Haltung in der Deutschdidaktik, die gesellschaftliche Herrschafts- und Machtstrukturen im Unterricht hinterfragt."
+     "einfach": "Man fragt kritisch, wer im Unterricht und in der Literatur Macht hat und wer nicht."
     },
     {
      "begriff": "pragmatisch",
-     "einfach": "Dieser Ansatz konzentriert sich ganz praktisch auf die konkreten Unterrichtsmethoden und die Vermittlung."
+     "einfach": "Man legt den Schwerpunkt auf Methoden und darauf, wie man den Stoff vermittelt."
     }
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Woher das kommt (Folie 7)",
-   "kurz": "Der heutige Deutschunterricht ist durch viele verschiedene historische Einflüsse entstanden. Zum Beispiel entwickelte sich der Unterricht an Gymnasien im Rahmen der preußischen Reformen, während Volksschullehrkräfte lange Zeit ganz anders ausgebildet wurden. Zudem erforschten zu Beginn vor allem Psychologinnen und Psychologen, wie Kinder lesen lernen.",
-   "beispiel": "An höheren Schulen wurde früher vor allem Sprach- und Literaturwissenschaft unterrichtet, während das eigentliche Lesen- und Schreibenlernen der jüngeren Kinder lange Zeit vor allem von der Psychologie untersucht wurde.",
+   "kurz": "Dieser Abschnitt erklärt, woher die Lese- und Literaturdidaktik kommt. Sie entstand im Zusammenhang mit den preußischen Reformen, später gab es Streit zwischen Hiecke und Wackernagel. Die Ausbildung der Volksschullehrer folgte lange einer eigenen, seminaristischen Tradition. Das Lesenlernen erforschten lange nur Psychologinnen und Psychologen.",
+   "beispiel": "Man kann sich das wie zwei Wege vorstellen: Gymnasiallehrer lernten an der Universität, Volksschullehrer in Seminaren. Beide Wege führten zu unterschiedlichen Ideen vom Unterricht.",
    "begriffe": [
     {
-     "begriff": "preußischen Reformen",
-     "einfach": "Das waren historische Reformen im Staat Preußen, in deren Zeit die Germanistik und der Deutschunterricht an Gymnasien entstanden."
+     "begriff": "preußische Reformen",
+     "einfach": "Staatliche Erneuerungen in Preußen, in deren Zusammenhang Germanistik und muttersprachlicher Unterricht entstanden."
     },
     {
-     "begriff": "Hiecke / Wackernagel",
-     "einfach": "Dies bezeichnet eine historische Auseinandersetzung in den 1840er Jahren über die Gestaltung des Deutschunterrichts."
+     "begriff": "Hiecke und Wackernagel",
+     "einfach": "Zwei Fachleute, deren Streit in den 1840er-Jahren die Debatte über den Literaturunterricht prägte."
     },
     {
-     "begriff": "seminaristischen",
-     "einfach": "Dies beschreibt eine traditionelle Form der Lehrerausbildung an eigenen Lehrerseminaren außerhalb der Universität."
+     "begriff": "seminaristische Tradition",
+     "einfach": "Die frühere Ausbildung von Volksschullehrern an Seminaren statt an Universitäten."
     }
    ]
   }

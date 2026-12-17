@@ -1,13 +1,13 @@
 {
- "quelle": "b6a01bcc97d756cf",
+ "quelle": "602735194da140e1",
  "art": 1,
- "erstellt": "2026-12-11",
- "modell": "gemini-3.6-flash",
+ "erstellt": "2026-12-17",
+ "modell": "gemini-3.6-flash + claude-sonnet-5-5",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u1",
+   "id": "u2",
    "titel": "Aufgabenfeld der Mathematikdidaktik",
    "kurz": "Die Mathematikdidaktik ist die Wissenschaft, die erforscht, wie Menschen Mathematik lernen und lehren. Sie schaut genau darauf, wie mathematisches Denken und Verstehen bei Personen aller Altersstufen entsteht. Das ist wichtig, um den Unterricht gezielt zu verbessern und Lernende gut zu unterstützen.",
    "beispiel": "Ein Forscher beobachtet Erstklässler beim Zählen von Legosteinen, um zu verstehen, welche Denkwege die Kinder nutzen und wo Fehler entstehen.",
@@ -19,7 +19,7 @@
    ]
   },
   {
-   "id": "u2",
+   "id": "u3",
    "titel": "Lerntheoretische Perspektiven",
    "kurz": "Es gibt verschiedene Sichten darauf, wie Menschen Mathematik lernen. In der abbildenden Sicht wird Wissen einfach erklärt und nachgemacht. Die konstruktivistische Sicht besagt, dass Lernende ihr Wissen selbst aktiv aufbauen, indem sie neue Dinge an ihr Vorwissen anpassen oder ihr Denken verändern. In der interaktionsbasierten Sicht entsteht Bedeutung im gemeinsamen Austausch mit anderen.",
    "beispiel": "Ein Kind denkt zuerst, dass Rabatt immer 40 % beträgt, wenn man zwei Pullover kauft, merkt aber im Gespräch mit anderen, dass das falsch ist, und passt seine Denkmuster an.",
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "id": "u3",
+   "id": "u4",
    "titel": "Grunderfahrungen nach Winter (1996)",
    "kurz": "Mathematikunterricht soll Kindern drei grundlegende Erfahrungen ermöglichen. Die Anwendungsorientierung zeigt Mathematik als Hilfe im Alltag. Die Strukturorientierung stellt Muster und Regeln in den Vordergrund, und die Problemorientierung schult das Lösen kniffliger Aufgaben durch kluge Vorgehensweisen.",
    "beispiel": "Beim Rückwärtsarbeiten berechnen Kinder schrittweise, wie viele Taler ein Mann zu Beginn hatte, nachdem er dreimal die Hälfte und eine feste Summe abgegeben hat.",
@@ -63,7 +63,7 @@
    ]
   },
   {
-   "id": "u4",
+   "id": "u5",
    "titel": "Bildungsstandards und Kompetenzen (KMK 2022)",
    "kurz": "Die offiziellen Bildungsstandards legen fest, welche Fähigkeiten Kinder im Unterricht entwickeln sollen. Man unterscheidet zwischen prozessbezogenen Kompetenzen, also wie man mit Mathematik umgeht, und inhaltsbezogenen Leitideen, also den Fachinhalten. Beide Bereiche hängen eng zusammen und bilden die Basis für erfolgreiches Lernen.",
    "beispiel": "Ein Kind liest eine Sachaufgabe über Tiere, übersetzt sie in eine Plusaufgabe, rechnet sie aus und erklärt dem Sitznachbarn seinen Lösungsweg.",
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "id": "u5",
+   "id": "u6",
    "titel": "Didaktische Prinzipien",
    "kurz": "Didaktische Prinzipien bieten Orientierung für die Gestaltung des Unterrichts. Das Operative Prinzip fordert das eigenständige Handeln mit Gegenständen. Das E-I-S-Prinzip beschreibt drei Stufen der Darstellung von Mathematik: handelnd, bildlich und symbolisch. Beim Spiralprinzip werden wichtige Grundideen im Laufe der Schuljahre immer wieder auf höherem Niveau aufgegriffen.",
    "beispiel": "Eine Lehrkraft lässt die Kinder die Zahl Vier zuerst mit Holzklötzen bauen, dann als Zeichnung malen und schließlich als Ziffer 4 aufschreiben.",

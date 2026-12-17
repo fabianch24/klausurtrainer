@@ -1,0 +1,82 @@
+{
+ "quelle": "2ec14b22feb96c4e",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "Bildungsstandards und Begriffsklärung",
+   "kurz": "Argumentieren, Begründen und Beweisen gehören in den Bildungsstandards zum mathematischen Argumentieren und zum Inhaltsbereich Muster und Strukturen. Begründen ist der Oberbegriff. Argumentieren heißt, Aussagen zu logischen Ketten zu verbinden. Beweisen heißt, die Allgemeingültigkeit einer Aussage aus Grundaussagen abzuleiten.",
+   "beispiel": "Ein Kind sagt: „Die Summe zweier gerader Zahlen ist gerade, weil man bei beiden Zahlen immer Paare bilden kann.“ Das ist ein Begründen.",
+   "begriffe": [
+    {
+     "begriff": "Begründen",
+     "einfach": "Oberbegriff für das Darlegen von Ursachen und Zusammenhängen."
+    },
+    {
+     "begriff": "Argumentieren",
+     "einfach": "Mathematische Aussagen zu logischen Ketten verbinden."
+    },
+    {
+     "begriff": "Beweisen",
+     "einfach": "Zeigen, dass eine Aussage immer gilt, indem man sie aus Grundaussagen ableitet."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Darstellungsformen und E-I-S-Prinzip",
+   "kurz": "Mathematik kann man handelnd, bildlich, sprachlich oder formal darstellen. Je besser Kinder zwischen diesen Ebenen wechseln, desto tiefer verstehen sie. Man nennt diese Ebenen Register.",
+   "beispiel": "Ein Kind beweist mit Plättchen und schreibt die Idee danach in Worten auf. Das ist ein Wechsel der Ebene.",
+   "begriffe": [
+    {
+     "begriff": "Register",
+     "einfach": "Darstellungsebenen wie enaktiv, ikonisch, symbolisch."
+    },
+    {
+     "begriff": "intermodaler Transfer",
+     "einfach": "Wechsel zwischen verschiedenen Darstellungsebenen."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Beweistypen nach Wittmann und Müller",
+   "kurz": "Man unterscheidet drei Beweistypen. Beim experimentellen Beweisen prüft man Einzelfälle, das garantiert aber keine Allgemeingültigkeit. Beim inhaltlich-anschaulichen Beweisen zeigt ein verallgemeinerbares Beispiel das Prinzip für alle Fälle. Beim formal-deduktiven Beweisen folgert man logisch in Symbolsprache.",
+   "beispiel": "Man prüft, dass zwei gerade Zahlen Summe gerade ergeben, an vielen Beispielen. Das ist experimentell. Ein Punktefeld, das für jede Zahl gilt, ist ein generisches Beispiel.",
+   "begriffe": [
+    {
+     "begriff": "experimentelles Beweisen",
+     "einfach": "Prüfen von Einzelfällen ohne Garantie für alle Fälle."
+    },
+    {
+     "begriff": "generisches Beispiel",
+     "einfach": "Ein Beispiel, an dem das allgemeine Prinzip für eine ganze Klasse sichtbar wird."
+    },
+    {
+     "begriff": "formal-deduktives Beweisen",
+     "einfach": "Schrittweises logisches Folgern in Formelsprache."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Arithmetische Beweisbeispiele",
+   "kurz": "Gerade Zahlen kann man als Rechteck mit Breite zwei zeichnen, ungerade Zahlen als Rechteck mit einer Nase. Auch Dreieckszahlen helfen: Man legt zwei gleiche Dreiecke zu einem Rechteck zusammen und leitet so die Gaußsche Summenformel anschaulich her.",
+   "beispiel": "Die Punkte 1+2+3+4 bilden ein Dreieck. Zwei solche Dreiecke ergeben ein Rechteck aus vier mal fünf Punkten. Die Summe ist die Hälfte davon.",
+   "begriffe": [
+    {
+     "begriff": "figurierte Zahlen",
+     "einfach": "Zahlen, die man als Punktmuster legt, zum Beispiel Dreieckszahlen."
+    },
+    {
+     "begriff": "Gaußsche Summenformel",
+     "einfach": "Die Summe der Zahlen von eins bis n ist n mal (n plus 1) geteilt durch zwei."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "quelle": "4be9f15d9b139f9a",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "zweit": "von Hand gegen Überblick geprüft",
+ "entfernt": 0,
+ "abschnitte": [
+  {
+   "id": "u2",
+   "titel": "E-I-S-Prinzip und Darstellungsvernetzung",
+   "kurz": "Nach Bruner kann man mathematische Begriffe auf drei Ebenen darstellen: durch Handeln mit Material (enaktiv), durch Bilder (ikonisch) und durch Sprache und Zeichen (symbolisch). Je besser Kinder zwischen diesen Ebenen wechseln, desto tiefer verstehen sie. Wechsel innerhalb einer Ebene und zwischen Ebenen haben eigene Namen.",
+   "beispiel": "Ein Kind schiebt Plättchen (enaktiv), zeichnet sie (ikonisch) und schreibt 3 + 2 = 5 (symbolisch). Zeichnen statt Plättchen ist ein Ebenenwechsel.",
+   "begriffe": [
+    {
+     "begriff": "enaktiv",
+     "einfach": "Durch Handeln mit konkreten Gegenständen."
+    },
+    {
+     "begriff": "ikonisch",
+     "einfach": "Durch Bilder und Zeichnungen."
+    },
+    {
+     "begriff": "symbolisch",
+     "einfach": "Durch Sprache oder mathematische Zeichen wie Ziffern und Gleichungen."
+    },
+    {
+     "begriff": "intermodaler Transfer",
+     "einfach": "Wechsel zwischen verschiedenen Darstellungsebenen."
+    },
+    {
+     "begriff": "intramodaler Transfer",
+     "einfach": "Wechsel innerhalb derselben Darstellungsebene."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Grundvorstellungen und Operationsverständnis",
+   "kurz": "Grundvorstellungen sind die Standardbilder, die Kinder zu einem mathematischen Inhalt aufbauen sollen. Sie verbinden Mathematik und Alltag. Individuelle Vorstellungen sind das, was Kinder tatsächlich im Kopf haben. Das können auch ungeeignete Bilder sein. Ein gutes Operationsverständnis entsteht vor allem durch Nachdenken über das Handeln.",
+   "beispiel": "Die Grundvorstellung zur Subtraktion ist zum Beispiel „Wegnehmen“. Ein Kind könnte aber nur denken: „Minus heißt kleiner“. Das ist seine individuelle Vorstellung.",
+   "begriffe": [
+    {
+     "begriff": "Grundvorstellung",
+     "einfach": "Das Standardbild, das Lernende zu einem mathematischen Inhalt aufbauen sollen."
+    },
+    {
+     "begriff": "individuelle Vorstellung",
+     "einfach": "Das mentale Bild, das ein Kind tatsächlich hat."
+    },
+    {
+     "begriff": "Operationsverständnis",
+     "einfach": "Verstehen, was eine Rechenoperation inhaltlich bedeutet."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Grundvorstellungen der Addition und Subtraktion",
+   "kurz": "Addition und Subtraktion werden unterschieden nach zwei Dingen: ob die Situation sich verändert (dynamisch) oder ein Zustand beschrieben wird (statisch), und ob Mengen vereinigt oder verglichen werden.",
+   "beispiel": "„Anna hat drei Äpfel und bekommt zwei dazu“ ist dynamisch. „Im Korb liegen drei rote und zwei grüne Äpfel“ ist statisch.",
+   "begriffe": [
+    {
+     "begriff": "dynamisch",
+     "einfach": "Es gibt einen Ablauf über die Zeit."
+    },
+    {
+     "begriff": "statisch",
+     "einfach": "Ein Zustand wird beschrieben, es passiert nichts mehr."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Rechengesetze und Ableitungsstrategien",
+   "kurz": "Für die Addition gelten Kommutativgesetz und Assoziativgesetz, für die Subtraktion nicht. Kinder sollen vom Zählen wegkommen und Ableitungsstrategien nutzen, zum Beispiel Tauschaufgabe, Verdoppeln, Kraft der Fünf, Nachbaraufgabe und Analogieaufgabe. Beim Zehnerübergang füllt man zum Beispiel erst zur Zehn auf.",
+   "beispiel": "Statt 6 plus 7 zu zählen, denkt das Kind: sechs plus sechs ist zwölf, dazu noch eins, also dreizehn.",
+   "begriffe": [
+    {
+     "begriff": "Kommutativgesetz",
+     "einfach": "Beim Addieren darf man die Summanden vertauschen."
+    },
+    {
+     "begriff": "Assoziativgesetz",
+     "einfach": "Beim Addieren darf man beliebig zusammenfassen."
+    },
+    {
+     "begriff": "Tauschaufgabe",
+     "einfach": "Die Aufgabe mit vertauschten Summanden."
+    },
+    {
+     "begriff": "Nachbaraufgabe",
+     "einfach": "Eine benachbarte, leichtere Aufgabe, aus der man die Lösung ableitet."
+    },
+    {
+     "begriff": "Analogieaufgabe",
+     "einfach": "Eine ähnliche Aufgabe mit gleicher Struktur, zum Beispiel 2 plus 3 und 12 plus 3."
+    }
+   ]
+  }
+ ]
+}
