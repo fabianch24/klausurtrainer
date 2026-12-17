@@ -1,92 +1,108 @@
 {
- "quelle": "aaee8b4a4ae16e7e",
+ "quelle": "6797b893a706ad7a",
  "art": 1,
- "erstellt": "2026-12-10",
+ "erstellt": "2026-12-17",
  "modell": "cloudflare/gpt-oss-120b",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "Bildung als Allheilmittel?",
-   "kurz": "Bildung bringt sowohl für einzelne Menschen (höhere Löhne, bessere Jobs, länger leben) als auch für die Gesellschaft (Wachstum, Zusammenhalt, stabile Demokratie) viele Vorteile. Gleichzeitig entstehen Zielkonflikte: Das, was in einem Bereich gut ist, kann in einem anderen nachteilig wirken, zum Beispiel stärkt die duale Ausbildung die Beschäftigung, erhöht aber die Bildungs‑ und Geschlechterungleichheit. Niedrige Studiengebühren senken Schulden, verringern aber die Finanzierung der Hochschulen. Es gibt also kein perfektes Bildungssystem; die Frage, was man maximieren will, ist eine politische Wertfrage.",
-   "beispiel": "Ein Land macht die Studiengebühren kostenlos, dadurch können mehr Studierende ein Studium aufnehmen, aber die Universitäten müssen wegen fehlender Einnahmen ihre Ausstattung reduzieren.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In diesem Teil geht es um die drei großen Themen, die für die Klausur wichtig sind: Erstens, ob Bildung alles heilen kann, also das Bild von Bildung als Allheilmittel, das aber Zielkonflikte hat und kein perfektes System gibt; zweitens, wie Bildungspolitik mit der Sozialpolitik zusammenhängt, also ob sie sich ergänzen (komplementär) oder ersetzen (substituierend) und welche Wohlfahrtsstaat‑Modelle es gibt; drittens, wie Bildung in verschiedene Formen des Kapitalismus (Varieties of Capitalism) passt, also koordinierte und liberale Marktwirtschaften mit unterschiedlichen Qualifikationsformen. Diese Punkte sind wichtig, weil sie zeigen, dass Bildung immer im Kontext anderer gesellschaftlicher Systeme zu verstehen ist.",
+   "beispiel": "Ein Land mit starker dualer Ausbildung (z. B. Deutschland) hat niedrige Jugendarbeitslosigkeit, aber gleichzeitig höhere Geschlechterungleichheit, während ein Land mit niedrigen Studiengebühren mehr Chancengleichheit, aber weniger Mittel für Hochschulen hat.",
    "begriffe": [
     {
-     "begriff": "Bildung",
-     "einfach": "Erwerb von Wissen, Fähigkeiten und Kompetenzen, meist in Schule, Ausbildung oder Hochschule."
+     "begriff": "Bildung als Allheilmittel?",
+     "einfach": "die Annahme, dass Bildung allein alle gesellschaftlichen Probleme lösen kann"
     },
     {
-     "begriff": "Zielkonflikt",
-     "einfach": "Gegensätzliches Wirken von zwei Zielen, sodass die Verbesserung des einen das andere verschlechtert."
+     "begriff": "Bildungs- und Sozialpolitik",
+     "einfach": "die Wechselwirkung zwischen Bildungssystemen und dem Wohlfahrtsstaat"
     },
     {
-     "begriff": "duale Ausbildung",
-     "einfach": "Kombination aus betrieblicher Praxis und schulischer Ausbildung, wie in Deutschland üblich."
-    },
-    {
-     "begriff": "Studiengebühren",
-     "einfach": "Geld, das Studierende für ein Hochschulstudium zahlen müssen."
-    },
-    {
-     "begriff": "normative Frage",
-     "einfach": "Eine Frage nach dem, was man wünscht oder für richtig hält, nicht nach reinen Fakten."
+     "begriff": "Varieties of Capitalism",
+     "einfach": "verschiedene Ausprägungen von Marktwirtschaften, z. B. koordiniert oder liberal"
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "Bildungspolitik und Sozialpolitik",
-   "kurz": "Bildungspolitik und Sozialpolitik sind eng miteinander verbunden und können sich ergänzen (wie in Skandinavien) oder ersetzen (wie in angelsächsischen Ländern, wo Bildung stärker als Sozialleistung wirkt). Im industriellen Zeitalter ging es um kompensierende Sozialpolitik für alte Risiken, im postindustriellen Zeitalter um Sozialinvestitionen, also das Fördern von Fähigkeiten. Esping‑Andersen unterscheidet drei Wohlfahrtsstaat‑Typen – sozialdemokratisch, liberal und konservativ – anhand von De‑Kommodifizierung (wie leicht man ohne Markt leben kann) und Stratifizierung (wie stark der Staat Ungleichheit erzeugt).",
-   "beispiel": "In Schweden zahlen hohe Steuern, um sowohl ein starkes Bildungssystem als auch ein umfassendes Sozialsystem zu finanzieren, was die komplementäre Beziehung zeigt.",
+   "titel": "Bildung als Allheilmittel?",
+   "kurz": "Hier wird erklärt, dass Bildung viele positive Wirkungen hat: für einzelne Menschen bessere Einkommen, Arbeitsbedingungen, Gesundheit und politisches Engagement, und für ganze Länder mehr Wirtschaftswachstum, Zusammenhalt und stabile Demokratien. Gleichzeitig gibt es immer Zielkonflikte, also Situationen, in denen ein Vorteil einen anderen Nachteil mit sich bringt, zum Beispiel zwischen niedrigen Studiengebühren und ausreichender Finanzierung von Hochschulen. Das Fazit ist, dass es kein perfektes Bildungssystem gibt und welche Ziele man verfolgt, ist eine normative (wertbezogene) Frage, nicht nur eine wissenschaftliche.",
+   "beispiel": "Ein Land senkt die Studiengebühren, wodurch weniger Studierende Schulden haben, aber die Universitäten weniger Geld für Forschung erhalten, was die Qualität der Lehre beeinträchtigen kann.",
    "begriffe": [
     {
-     "begriff": "Bildungspolitik",
-     "einfach": "Politische Entscheidungen, die das Bildungssystem gestalten, z. B. Lehrpläne oder Finanzierung."
+     "begriff": "individuelle Effekte",
+     "einfach": "Vorteile, die einzelne Personen durch Bildung erhalten, z. B. höheres Einkommen"
     },
     {
-     "begriff": "Sozialpolitik",
-     "einfach": "Politische Maßnahmen, die soziale Sicherheit und Wohlfahrt sichern, etwa Renten oder Arbeitslosengeld."
+     "begriff": "gesellschaftliche Effekte",
+     "einfach": "Vorteile, die die gesamte Gesellschaft durch Bildung erfährt, z. B. Wirtschaftswachstum"
     },
     {
-     "begriff": "komplementär",
-     "einfach": "Zusammenwirken, bei dem beide Systeme sich gegenseitig unterstützen."
+     "begriff": "Zielkonflikte",
+     "einfach": "Situationen, in denen das Erreichen eines Ziels gleichzeitig ein anderes Ziel erschwert"
     },
     {
-     "begriff": "substituierend",
-     "einfach": "Ein System kann das andere ersetzen oder übernehmen."
-    },
-    {
-     "begriff": "De‑Kommodifizierung",
-     "einfach": "Grad, in dem Menschen ohne Marktteilnahme ein akzeptiertes Lebensniveau erreichen können."
+     "begriff": "normative Frage",
+     "einfach": "eine Frage, die Werte und Ziele betrifft, nicht nur Fakten"
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "Bildung und Kapitalismus (Varieties of Capitalism)",
-   "kurz": "Kapitalismus hat verschiedene Ausprägungen: koordinierte Marktwirtschaften (z. B. Deutschland) setzen auf Kooperation, duale Ausbildung und spezifische Fähigkeiten, während liberale Marktwirtschaften (z. B. USA) auf Marktlogik, allgemeine Fähigkeiten und flexible Arbeitsverhältnisse setzen. Institutionelle Komplementaritäten bedeuten, dass Institutionen sich gegenseitig stärken, sodass einzelne Reformen schwer umzusetzen sind. Keine Spielart ist per se besser; jede hat komparative Vorteile, etwa inkrementelle Innovation in koordinierten Systemen und radikale Innovation in liberalen Systemen. Spezifische Skills lohnen sich besonders, wenn die soziale Sicherung hoch ist und das Risiko gering bleibt.",
-   "beispiel": "Ein deutscher Auszubildender lernt einen spezialisierten Beruf und hat dank starker Kündigungsschutzes und Sozialleistungen wenig Angst vor Arbeitslosigkeit, während ein US‑Arbeiter meist allgemeine Fähigkeiten erwirbt und leicht entlassen werden kann.",
+   "titel": "Bildungspolitik und Sozialpolitik",
+   "kurz": "Dieser Abschnitt zeigt, dass Bildungssysteme nicht isoliert, sondern zusammen mit dem Wohlfahrtsstaat betrachtet werden müssen. In manchen Ländern (z. B. Skandinavien) ergänzen Bildung und Sozialpolitik einander (komplementär), während in anderen (z. B. angelsächsische Länder) Bildung eher die Sozialpolitik ersetzt (substituierend). Die Wohlfahrtsstaat‑Typen von Esping‑Andersen werden anhand von De‑Kommodifizierung (wie leicht man ohne Markt einen Lebensstandard erreichen kann) und Stratifizierung (wie der Staat Ungleichheit erzeugt) unterschieden.",
+   "beispiel": "In Schweden wird ein hoher Bildungsanteil genutzt, um soziale Sicherheit zu stärken, während in den USA eher Sozialleistungen reduziert werden, weil das Bildungssystem als Hauptmotor für soziale Mobilität gilt.",
    "begriffe": [
     {
-     "begriff": "Varieties of Capitalism",
-     "einfach": "Theorie, die verschiedene Formen des Kapitalismus anhand ihrer Institutionen unterscheidet."
+     "begriff": "komplementär",
+     "einfach": "Bildung und Sozialpolitik unterstützen sich gegenseitig"
     },
     {
-     "begriff": "koordinierte Marktwirtschaft",
-     "einfach": "Kapitalismus, der stark auf Kooperation zwischen Unternehmen, Gewerkschaften und Staat setzt."
+     "begriff": "substituierend",
+     "einfach": "Bildung ersetzt oder reduziert die Notwendigkeit von Sozialpolitik"
     },
     {
-     "begriff": "liberale Marktwirtschaft",
-     "einfach": "Kapitalismus, der vor allem Marktmechanismen und flexible Arbeitsverhältnisse betont."
+     "begriff": "De‑Kommodifizierung",
+     "einfach": "wie einfach es für Menschen ist, ohne Arbeitsmarkt einen akzeptierten Lebensstandard zu haben"
     },
     {
-     "begriff": "institutionelle Komplementaritäten",
-     "einfach": "Wechselseitige Verstärkung von Institutionen, sodass sie zusammen funktionieren."
+     "begriff": "Stratifizierung",
+     "einfach": "wie der Staat durch Politik soziale Ungleichheiten erzeugt oder verstärkt"
+    },
+    {
+     "begriff": "Sozialinvestitionen",
+     "einfach": "politische Maßnahmen, die in Bildung und Fähigkeiten investieren, um langfristige soziale Risiken zu mindern"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Bildung und Kapitalismus (Varieties of Capitalism)",
+   "kurz": "Hier wird erklärt, dass es verschiedene Ausprägungen des Kapitalismus gibt: koordinierte Marktwirtschaften (z. B. Deutschland) setzen auf Kooperation, duale Ausbildung und spezifische (berufsspezifische) Fähigkeiten, während liberale Marktwirtschaften (z. B. USA) auf Marktlogik, akademische Bildung und generelle (breite) Fähigkeiten setzen. Institutionelle Komplementaritäten bedeuten, dass die einzelnen Institutionen (Bildung, Arbeitsmarkt, Finanzsystem) sich gegenseitig verstärken, sodass Reformen schwer umzusetzen sind. Keine Spielart ist grundsätzlich besser; jede hat komparative Vorteile, also Stärken, die in ihrem jeweiligen Kontext nützlich sind.",
+   "beispiel": "In Deutschland erhalten Auszubildende eine duale Lehre, die von Unternehmen und Gewerkschaften gemeinsam organisiert wird, während in den USA junge Menschen oft direkt im Unternehmen lernen und weniger staatlich regulierte Ausbildungswege haben.",
+   "begriffe": [
+    {
+     "begriff": "Koordiniert",
+     "einfach": "eine Wirtschaftsform, die auf Zusammenarbeit zwischen Unternehmen, Gewerkschaften und Staat setzt"
+    },
+    {
+     "begriff": "Liberal",
+     "einfach": "eine Wirtschaftsform, die vor allem Marktmechanismen und flexible Arbeitsverhältnisse betont"
     },
     {
      "begriff": "spezifische Skills",
-     "einfach": "Berufsspezifische Fertigkeiten, die vor allem in der dualen Ausbildung erworben werden."
+     "einfach": "berufsspezifische Fertigkeiten, die in einer dualen Ausbildung erworben werden"
+    },
+    {
+     "begriff": "generelle Skills",
+     "einfach": "breite, übertragbare Fähigkeiten, die vor allem durch akademische Bildung entstehen"
+    },
+    {
+     "begriff": "institutionelle Komplementaritäten",
+     "einfach": "das gegenseitige Verstärken von Institutionen, sodass sie zusammen ein bestimmtes Wirtschaftssystem stützen"
     }
    ]
   }

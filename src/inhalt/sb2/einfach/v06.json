@@ -1,92 +1,148 @@
 {
- "quelle": "776c29585c5c7983",
+ "quelle": "120953e1f5761a12",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.6-flash",
- "zweit": "cloudflare/gpt-oss-120b",
- "entfernt": 1,
+ "erstellt": "2026-12-17",
+ "modell": "cloudflare/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
+ "entfernt": 0,
  "abschnitte": [
   {
-   "id": "u2",
-   "titel": "2. Erziehungs- und Bildungsauftrag der Schule",
-   "kurz": "Hier geht es um den gesetzlichen und gesellschaftlichen Auftrag, den Schulen erfüllen müssen. Internationale Verträge wie die UN-Kinderrechtskonvention und Gesetze wie das Hessische Schulgesetz legen fest, dass Kinder ein Recht auf Bildung haben und zu verantwortungsvollen Menschen erzogen werden müssen. Der Soziologe Fend beschreibt zudem, dass Schule wichtige Aufgaben für die Gesellschaft übernimmt, wie etwa das Vermitteln von Berufswissen oder das Vergeben von Abschlüssen. Das Verstehen dieser Aufgaben hilft zu begreifen, warum Schule genau so aufgebaut ist.",
-   "beispiel": "Wenn eine Grundschule ein Zeugnis ausstellt, mit dem ein Kind auf eine weiterführende Schule wechselt, erfüllt sie die Selektions- und Zuordnungsfunktion, die in der Fachsprache Allokation genannt wird.",
+   "id": "u1",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "In diesem Teil geht es um die Grundlagen, die du für die Klausur brauchst: Demokratie (eine Herrschafts‑, Gesellschafts‑ und Lebensform, die Freiheit, Menschenrechte und Teilhabe verbindet), Demokratiekompetenz (Wissen, Können und Einstellungen, die nötig sind, um Demokratie zu erhalten), der Erziehungs‑ und Bildungsauftrag der Schule (gesetzlich festgelegte Ziele, die aus der UN‑Kinderrechtskonvention und dem Hessischen Schulgesetz stammen), der Beutelsbacher Konsens (drei Leitprinzipien für politischen Unterricht) und die Werteerziehung (wie Werte vermittelt werden, entweder von oben nach unten oder von unten nach oben). Diese Themen sind wichtig, weil sie zeigen, wie Schule Demokratie lehrt und welche rechtlichen Grundlagen dabei gelten.",
+   "beispiel": "Im Klassenrat diskutieren die Schülerinnen und Schüler, wie sie die Pausengestaltung demokratisch entscheiden – dabei wird Demokratiekompetenz praktisch geübt.",
    "begriffe": [
     {
-     "begriff": "UN-Kinderrechtskonvention",
-     "einfach": "Ein internationaler Vertrag, der Kindern grundlegende Rechte auf Bildung und eine persönliche Entfaltung zusichert."
+     "begriff": "Demokratie",
+     "einfach": "eine Form von Herrschaft, Gesellschaft und Lebensweise, die auf Freiheit, Menschenrechten und Teilhabe beruht"
     },
     {
-     "begriff": "Enkulturation",
-     "einfach": "Die Funktion von Schule, Kindern die grundlegende Kultur, Sprache und Werte einer Gesellschaft beizubringen."
+     "begriff": "Demokratiekompetenz",
+     "einfach": "das Zusammenspiel von Wissen, Können und Einstellungen, das nötig ist, Demokratie zu erhalten"
     },
     {
-     "begriff": "Qualifikation",
-     "einfach": "Die Funktion von Schule, Wissen und Fähigkeiten zu vermitteln, die für das spätere Berufsleben wichtig sind."
+     "begriff": "Erziehungs‑ und Bildungsauftrag",
+     "einfach": "die gesetzlichen Aufgaben der Schule, die aus der UN‑Kinderrechtskonvention und dem Hessischen Schulgesetz resultieren"
     },
     {
-     "begriff": "Allokation",
-     "einfach": "Die Vergabe von Schulabschlüssen und Berechtigungen durch Leistungsmessung, um Schüler unterschiedlichen Positionen in der Gesellschaft zuzuweisen."
+     "begriff": "Beutelsbacher Konsens",
+     "einfach": "drei Prinzipien (Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung) für politischen Unterricht"
     },
     {
-     "begriff": "Integration und Legitimation",
-     "einfach": "Die Funktion von Schule, den gesellschaftlichen Zusammenhalt zu stärken und das politische System von den Schülern anerkennen zu lassen."
+     "begriff": "Werteerziehung",
+     "einfach": "die Vermittlung von moralischen Grundsätzen, entweder von oben nach unten (Top‑down) oder von unten nach oben (Bottom‑up)"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "titel": "1. Demokratie und Demokratiekompetenz",
+   "kurz": "Hier wird Demokratie genauer erklärt: sie hat drei Dimensionen (Herrschaftsform mit Menschenrechten und Wahlen, Gesellschaftsform mit Pluralismus und friedlicher Konfliktlösung, Lebensform mit Fairness und Solidarität). Der mündige Bürger (eine Person, die demokratische Regeln kennt, gesellschaftliche Zusammenhänge versteht und bereit ist zu kooperieren) wird beschrieben. Kompetenz (nach Weinert) bedeutet, dass Wissen, Können und Dispositionen zusammenwirken, um Situationen zu bewältigen. Das Milgram‑Experiment (ein Versuch, bei dem Personen trotz Warnungen elektrische Schocks verabreichen) zeigt, wie leicht Menschen Autoritäten gehorchen, was demokratische Bildung nötig macht.",
+   "beispiel": "Eine Schülerin erklärt im Sozialkundeunterricht, warum Wahlen wichtig sind, und nutzt ihr Wissen, um im Klassenrat fair zu entscheiden.",
+   "begriffe": [
+    {
+     "begriff": "Demokratie",
+     "einfach": "eine Herrschafts‑, Gesellschafts‑ und Lebensform, die Menschenrechte, Wahlen und Toleranz beinhaltet"
+    },
+    {
+     "begriff": "mündiger Bürger",
+     "einfach": "jemand, der die Regeln des Rechtsstaats kennt, gesellschaftliche Zusammenhänge versteht und demokratisch handelt"
+    },
+    {
+     "begriff": "Kompetenz (nach Weinert)",
+     "einfach": "das Zusammenspiel von Wissen, Können und Einstellungen, um Aufgaben zu lösen"
+    },
+    {
+     "begriff": "Milgram‑Experiment",
+     "einfach": "ein psychologischer Versuch, der zeigte, dass viele Menschen bereit sind, Autoritäten zu gehorchen, selbst wenn das schädlich ist"
+    },
+    {
+     "begriff": "Dimensionen der Demokratie (nach Himmelmann)",
+     "einfach": "die drei Bereiche Herrschaftsform, Gesellschaftsform und Lebensform, die Demokratie ausmachen"
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "3. Erwerb von demokratischen Kompetenzen & Beutelsbacher Konsens",
-   "kurz": "Dieser Abschnitt erklärt, wie Grundschulkinder im Alltag lernen, sich demokratisch zu verhalten. Die Kultusministerkonferenz fordert, dass Demokratie als durchgängige Aufgabe im gesamten Schulleben verankert sein muss und nicht nur in einem einzigen Fach unterrichtet wird. Wissen erwerben Kinder im Unterricht, richtiges Handeln und Werthaltungen lernen sie jedoch vor allem durch eine gelebte Schulkultur mit echten Mitbestimmungsrechten. Der Beutelsbacher Konsens schützt die Schüler dabei vor politischer Beeinflussung durch die Lehrkräfte.",
-   "beispiel": "In einem wöchentlichen Klassenrat besprechen die Kinder eigenständig Konflikte der Hofpause und stimmen gemeinsam über faire Lösungen ab.",
+   "titel": "2. Erziehungs- und Bildungsauftrag der Schule",
+   "kurz": "Dieser Abschnitt behandelt den Auftrag der Schule: Die UN‑Kinderrechtskonvention (ein internationales Abkommen, das das Recht auf Bildung und Bildungsziele wie Menschenrechte und Toleranz festlegt) und das Hessische Schulgesetz (§ 1 Recht auf schulische Bildung, § 2 Bildungs‑ und Erziehungsauftrag) geben den rechtlichen Rahmen. Erziehung (nach Brezinka, gezielte Einflussnahme zur Persönlichkeitsentwicklung) sowie die vier Funktionen der Schule nach Fend (Enkulturation – kulturelle Teilhabe, Qualifikation – berufliche Fähigkeiten, Allokation – Positionierung im Schulsystem, Integration & Legitimation – soziale Identität und Akzeptanz von Herrschaft) werden erklärt.",
+   "beispiel": "Durch ein Projekt über verschiedene Kulturen lernen die Schülerinnen und Schüler nicht nur Fakten, sondern auch, wie sie als Teil einer vielfältigen Gesellschaft zusammenleben können.",
    "begriffe": [
     {
-     "begriff": "Querschnittsaufgabe",
-     "einfach": "Eine Aufgabe, die nicht isoliert behandelt werden darf, sondern alle Schulfächer und den gesamten Schulalltag betrifft."
+     "begriff": "UN‑Kinderrechtskonvention",
+     "einfach": "ein internationales Abkommen, das das Recht auf Bildung und Ziele wie Menschenrechte und Toleranz festlegt"
     },
     {
-     "begriff": "Beutelsbacher Konsens",
-     "einfach": "Drei Richtlinien aus dem Jahr 1977 für den Politikunterricht, die Schüler vor Manipulation schützen und das Darstellen unterschiedlicher Meinungen vorschreiben."
+     "begriff": "§ 1 und § 2 Hessisches Schulgesetz",
+     "einfach": "gesetzliche Bestimmungen, die das Recht auf Bildung und den Bildungs‑ und Erziehungsauftrag der Schule regeln"
     },
     {
-     "begriff": "Überwältigungsverbot",
-     "einfach": "Die Regel, dass Lehrkräfte Schülern nicht ihre eigene politische Meinung aufdrängen oder sie unerlaubt beeinflussen dürfen."
+     "begriff": "Erziehung (nach Brezinka)",
+     "einfach": "gezielte, wertbasierte Einflussnahme, um bestimmte Persönlichkeitsmerkmale zu fördern"
     },
     {
-     "begriff": "Kontroversitätsgebot",
-     "einfach": "Die Vorgabe, dass Themen, die in der Gesellschaft unterschiedlich gesehen werden, auch im Unterricht mit verschiedenen Blickwinkeln dargestellt werden müssen."
+     "begriff": "Enkulturation",
+     "einfach": "die kulturelle Teilhabe und Weitergabe von Kultur durch die Schule"
     },
     {
-     "begriff": "Schülerorientierung",
-     "einfach": "Das Prinzip, Schüler so zu fördern, dass sie ihre eigenen Interessen in politischen Fragen erkennen und eigenständig vertreten können."
+     "begriff": "Qualifikation",
+     "einfach": "die Vermittlung von berufsrelevanten Fähigkeiten und Fertigkeiten"
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "4. Werteerziehung (Top-down vs. Bottom-up) und Sozialisation",
-   "kurz": "Hier wird verglichen, wie Werte und Moral am besten an Kinder weitergegeben werden können. Der klassische Top-down-Ansatz dachte, dass das bloße Auswendiglernen von abstrakten Werten automatisch zu gutem Verhalten führt, was Experimente jedoch widerlegt haben. Der moderne Bottom-up-Ansatz stellt fest, dass konkrete Situationen, Gefühle und die allgemeine Persönlichkeitsentwicklung viel entscheidender für moralisches Handeln sind. Zudem wird erklärt, dass Sozialisation die gesamte Persönlichkeitsentwicklung umfasst, zu der auch unbewusste Einflüsse gehören.",
-   "beispiel": "Ein Schüler hilft einem gestürzten Mitschüler auf dem Schulhof nicht, weil er vorher Definitionen von Hilfsbereitschaft gelernt hat, sondern weil er gelernt hat, Mitgefühl zu empfinden und spontan zu handeln.",
+   "titel": "3. Erwerb von demokratischen Kompetenzen & Beutelsbacher Konsens",
+   "kurz": "Hier geht es um den Erwerb demokratischer Kompetenzen in der Schule. Die Kultusministerkonferenz (KMK) sieht Demokratie als Querschnittsaufgabe (ein Ziel, das in allen Bereichen der Schule verankert werden muss). Demokratisches Lernen findet im Fachunterricht (Wissen), in der Schulkultur (Können, z. B. Klassenrat) und durch Partizipationsmöglichkeiten (Dispositionen, also Einstellungen und Motivation). Der Beutelsbacher Konsens liefert drei Prinzipien: Überwältigungsverbot (keine Zwangsmeinung), Kontroversitätsgebot (kontroverse Themen müssen kontrovers behandelt werden) und Schülerorientierung (Schüler*innen sollen eigene Interessen analysieren können).",
+   "beispiel": "Im Klassenrat dürfen die Schülerinnen und Schüler Vorschläge einbringen, darüber diskutieren und gemeinsam entscheiden – das stärkt ihr demokratisches Handeln.",
    "begriffe": [
     {
-     "begriff": "Top-down-Perspektive",
-     "einfach": "Ein Erziehungsansatz, der annimmt, dass die Vorgabe von allgemeinen Regeln und Werten direkt zu moralischem Handeln führt."
+     "begriff": "Querschnittsaufgabe",
+     "einfach": "ein Ziel, das in allen Bereichen und Fächern der Schule umgesetzt werden soll"
     },
     {
-     "begriff": "Bottom-up-Perspektive",
-     "einfach": "Ein Erziehungsansatz, der bei den Gefühlen, Bedürfnissen und Alltagserfahrungen des Kindes ansetzt, um moralisches Verhalten zu entwickeln."
+     "begriff": "Schulkultur",
+     "einfach": "die gelebten Werte, Regeln und Praktiken an einer Schule, die demokratisches Handeln ermöglichen"
+    },
+    {
+     "begriff": "Klassenrat",
+     "einfach": "eine regelmäßige Versammlung der Klasse, in der gemeinsam Entscheidungen getroffen werden"
+    },
+    {
+     "begriff": "Beutelsbacher Konsens",
+     "einfach": "drei Leitprinzipien für politischen Unterricht: Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung"
+    },
+    {
+     "begriff": "Überwältigungsverbot",
+     "einfach": "Verbot, Schülerinnen und Schüler mit einseitigen Meinungen zu überrumpeln"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "4. Werteerziehung (Top-down vs. Bottom-up) und Sozialisation",
+   "kurz": "Der letzte Abschnitt behandelt die Werteerziehung. Die Top‑down‑Perspektive (von oben nach unten) geht davon aus, dass das Vermitteln abstrakter Werte automatisch zu moralischem Handeln führt, was Studien (z. B. Darley & Batson) zeigen, dass Situationen stärker wirken als Werte. Die Bottom‑up‑Perspektive (von unten nach oben) legt den Fokus auf Grundbedürfnisse, Emotionen, Selbst‑ und Sozialkompetenzen, um moralisches Verhalten zu ermöglichen. Außerdem werden die Begriffe Sozialisation (alle Einflüsse, bewusst oder unbewusst, auf die Persönlichkeitsentwicklung), Erziehung (gezielte, bewusste Einflussnahme) und Bildung (normatives Ziel, gebildet zu sein) unterschieden.",
+   "beispiel": "Statt nur Regeln zu erklären, arbeitet die Lehrkraft mit den Kindern an empathischen Rollenspielen, damit sie lernen, anderen zu helfen, wenn sie in Not sind.",
+   "begriffe": [
+    {
+     "begriff": "Top‑down‑Perspektive",
+     "einfach": "Ansatz, bei dem Werte von Lehrenden nach unten vermittelt werden, in der Annahme, dass das Verhalten automatisch folgt"
+    },
+    {
+     "begriff": "Bottom‑up‑Perspektive",
+     "einfach": "Ansatz, der Grundbedürfnisse, Emotionen und Kompetenzen stärkt, um moralisches Handeln zu ermöglichen"
     },
     {
      "begriff": "Sozialisation",
-     "einfach": "Der gesamte Prozess, durch den sich die Persönlichkeit eines Menschen im Austausch mit der Umwelt und durch unbewusste Einflüsse entwickelt."
+     "einfach": "alle Einflüsse, bewusst oder unbewusst, die die Persönlichkeitsentwicklung prägen"
     },
     {
      "begriff": "Erziehung",
-     "einfach": "Das gezielte und bewusste Einwirken von Erwachsenen auf Kinder, um bestimmte positive Eigenschaften und Haltungen zu fördern."
+     "einfach": "gezielte, bewusste Einflussnahme, um bestimmte Werte oder Fähigkeiten zu vermitteln"
     },
     {
      "begriff": "Bildung",
-     "einfach": "Das übergeordnete Ziel des gesamten Lern- und Entwicklungsprozesses, einen mündigen und gebildeten Zustand zu erreichen."
+     "einfach": "das normative Ziel, gebildet zu sein, also ein umfassendes Verständnis und kritische Haltung zu entwickeln"
     }
    ]
   }

@@ -1,116 +1,176 @@
 {
- "quelle": "c523f14e88bc2deb",
+ "quelle": "83a515dfcc0d6d5d",
  "art": 1,
- "erstellt": "2026-12-10",
- "modell": "gemini-3.5-flash",
- "zweit": "cloudflare/gpt-oss-120b",
+ "erstellt": "2026-12-17",
+ "modell": "cloudflare/gpt-oss-120b",
+ "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
  "abschnitte": [
   {
    "id": "u1",
-   "titel": "1. Grundidee und klassische Definition",
-   "kurz": "In diesem Abschnitt geht es darum, wie sich der Mensch als Einzelwesen in Verbindung mit seiner Umwelt verändert. Jedes Individuum besitzt eine Persönlichkeit, also ein einmaliges Muster aus Eigenschaften, Wissen und Gefühlen. Sozialisation beschreibt dabei das Zusammenspiel von inneren Anlagen und äußeren Einflüssen. Der Soziologe Émile Durkheim betonte, dass der Mensch gesellschaftliche Regeln verinnerlichen muss, um in einer Gemeinschaft leben zu können.",
-   "beispiel": "Ein Kind lernt zu Hause und in der Schule, dass man sich meldet, wenn man etwas sagen möchte. Indem es diese Regel verinnerlicht, passt es sich an das Zusammenleben in der Gruppe an.",
+   "titel": "Klausurrelevant: Das musst du können",
+   "kurz": "Sozialisation ist die Entwicklung der Persönlichkeit durch den Umgang mit der Umwelt, wobei gesellschaftliche Normen verinnerlicht werden. Wichtige Theorien sind der Homo sociologicus, das Coleman‑Boot, das soziale Lernen nach Bandura und der ökosystemische Ansatz. Hurrelmann & Bauer beschreiben die produktive Realitätsverarbeitung als ständige Auseinandersetzung mit innerer und äußerer Realität. In der Schule wirkt zusätzlich ein heimlicher Lehrplan, der unbewusste Sozialisationseffekte hat.",
+   "beispiel": "Ein Kind lernt im Klassenraum, dass es sich melden muss, bevor es spricht – das ist ein Teil des heimlichen Lehrplans.",
    "begriffe": [
     {
-     "begriff": "Persönlichkeit",
-     "einfach": "Die individuelle und einmalige Struktur aus körperlichen sowie psychischen Merkmalen, Wissen, Motiven und Gefühlen eines Menschen."
-    },
-    {
-     "begriff": "Persönlichkeitsentwicklung",
-     "einfach": "Die Veränderung wesentlicher Elemente der persönlichen Merkmalsstruktur im Laufe des Lebens."
-    },
-    {
-     "begriff": "Internalisierung",
-     "einfach": "Das Verinnerlichen von gesellschaftlichen Normen und Verhaltensregeln."
-    },
-    {
-     "begriff": "Erziehung",
-     "einfach": "Gezielte und bewusste Einflüsse von Erzieherinnen oder Erziehern von außen auf einen Menschen."
-    },
-    {
      "begriff": "Sozialisation",
-     "einfach": "Alle Einflüsse auf die Persönlichkeitsentwicklung im ständigen Wechselspiel zwischen innerer Anlage und äußerer Umwelt."
+     "einfach": "Der Prozess, bei dem Menschen durch ihre Umwelt Persönlichkeitsmerkmale und gesellschaftliche Normen übernehmen."
+    },
+    {
+     "begriff": "Homo sociologicus",
+     "einfach": "Die Vorstellung, dass Menschen Träger vorgeformter sozialer Rollen sind."
+    },
+    {
+     "begriff": "soziales Lernen",
+     "einfach": "Lernen durch Beobachtung und Nachahmung von anderen Personen."
+    },
+    {
+     "begriff": "Produktive Realitätsverarbeitung",
+     "einfach": "Aktive Auseinandersetzung mit der eigenen inneren und der äußeren Umwelt, um die Persönlichkeit zu entwickeln."
+    },
+    {
+     "begriff": "heimlicher Lehrplan",
+     "einfach": "Ungeplante, aber wirkende Lerninhalte, die in der Schule soziale Regeln und Routinen vermitteln."
     }
    ]
   },
   {
    "id": "u2",
-   "titel": "2. Soziologische und psychologische Theorien",
-   "kurz": "Hier werden verschiedene Theorien vorgestellt, die erklären, wie Gesellschaft und Individuum zusammenhängen. Soziologische Theorien schauen von außen auf die Gesellschaft, während psychologische Theorien das einzelne Individuum betrachten. Der Ansatz des Homo sociologicus beschreibt den Menschen als Träger vorgeformter Rollen. Zudem zeigt das Experiment von Albert Bandura zum sozialen Lernen, dass Kinder Verhalten von Vorbildern beobachten und nachahmen.",
-   "beispiel": "Eine Person übernimmt im Beruf die Rolle einer Lehrkraft und verhält sich so, wie es die Erwartungen an diesen Beruf vorgeben. Wenn Kinder sehen, dass ein Erwachsener für ein bestimmtes Verhalten belohnt wird, ahmen sie dieses Verhalten im Spiel nach.",
+   "titel": "1. Grundidee und klassische Definition",
+   "kurz": "Persönlichkeit ist die einzigartige Kombination aus körperlichen und psychischen Merkmalen, Wissen, Gefühlen usw. Persönlichkeitsentwicklung meint die Veränderung dieser Merkmale im Leben. Durkheim sah Sozialisation als Verinnerlichung gesellschaftlicher Normen, wodurch das Individuum gesellschaftsfähig wird. Erziehung, Bildung und Sozialisation unterscheiden sich nach Ziel (bewusste Einflussnahme, Eigenständigkeit, Wechselspiel von Innen‑ und Außen‑Einflüssen).",
+   "beispiel": "Ein Lehrer erklärt einem Schüler die Regeln des Klassenraums (Erziehung), der Schüler lernt selbstständig zu lesen (Bildung) und nimmt dabei sowohl die Regeln als auch seine eigenen Interessen wahr (Sozialisation).",
    "begriffe": [
     {
-     "begriff": "Homo sociologicus (Dahrendorf)",
-     "einfach": "Das theoretische Konzept vom Menschen als Träger sozial vorgeformter Rollen."
+     "begriff": "Persönlichkeit",
+     "einfach": "Die individuelle und einmalige Gesamtheit von körperlichen und psychischen Merkmalen einer Person."
     },
     {
-     "begriff": "soziale Position",
-     "einfach": "Der spezifische Ort einer Person innerhalb eines Gefüges sozialer Beziehungen."
+     "begriff": "Persönlichkeitsentwicklung",
+     "einfach": "Die Veränderung wichtiger Elemente der Persönlichkeit im Laufe des Lebens."
     },
     {
-     "begriff": "soziale Rolle",
-     "einfach": "Die Gesamtheit der gesellschaftlichen Erwartungen an das Verhalten und Aussehen von Personen auf einer bestimmten Position."
+     "begriff": "Internalisierung",
+     "einfach": "Das Verinnerlichen von gesellschaftlichen Normen und Werten."
     },
     {
-     "begriff": "Das Coleman-Boot",
-     "einfach": "Ein Modell zur Erklärung von Zusammenhängen zwischen gesellschaftlichen Phänomenen auf der Makro-Ebene und dem Handeln von Individuen auf der Mikro-Ebene."
+     "begriff": "Erziehung",
+     "einfach": "Gezielte, bewusste Einflüsse von außen durch Erziehende."
     },
     {
-     "begriff": "Soziales Lernen (Bandura)",
-     "einfach": "Das Aneignen von Verhalten durch das Beobachten und Nachahmen von Vorbildern."
+     "begriff": "Bildung",
+     "einfach": "Der Erwerb von Eigenständigkeit und Selbstbestimmung, vor allem durch innere Prozesse."
     }
    ]
   },
   {
    "id": "u3",
-   "titel": "3. Modell der produktiven Realitätsverarbeitung (Hurrelmann & Bauer)",
-   "kurz": "Dieser Abschnitt erklärt das Modell von Hurrelmann und Bauer, das Sozialisation als lebenslangen Prozess begreift. Der Mensch verarbeitet dauerhaft und aktiv seine innere Realität, wie den eigenen Körper und die Psyche, sowie seine äußere Umwelt. Das Ziel dieser Verarbeitung ist es, die eigene persönliche Entwicklung mit den Anforderungen der Gesellschaft zu verbinden. Nur so kann eine stabile Ich-Identität entstehen.",
-   "beispiel": "Ein Jugendlicher bemerkt seine eigenen Interessen und Neigungen (innere Realität) und versucht, einen passenden Beruf zu finden, der auch von der Gesellschaft gefordert und geschätzt wird (äußere Realität).",
+   "titel": "2. Soziologische und psychologische Theorien",
+   "kurz": "Soziologische Theorien starten beim gesellschaftlichen System, psychologische beim Individuum. Dahrendorf beschreibt den Menschen als Homo sociologicus mit sozialen Positionen (Ort im Beziehungsfeld) und Rollen (Ansprüche der Gesellschaft). Das Coleman‑Boot verbindet makro‑ (Gesellschaft) und mikro‑ (Individuum) Ebene über Situation, Selektion und Aggregation. Banduras Bobo‑Doll‑Experiment zeigt, dass Kinder Verhalten von Modellen übernehmen, besonders wenn das Modell belohnt wird.",
+   "beispiel": "Kinder beobachten, wie ein Klassenkamerad für höfliches Verhalten gelobt wird und imitieren dieses Verhalten dann selbst.",
    "begriffe": [
     {
-     "begriff": "innere Realität",
-     "einfach": "Die individuellen körperlichen und psychischen Anlagen sowie Dispositionen eines Menschen."
+     "begriff": "Homo sociologicus",
+     "einfach": "Der Mensch als Träger von vorgeformten sozialen Rollen."
     },
     {
-     "begriff": "äußere Realität",
-     "einfach": "Die Gegebenheiten der sozialen und materiellen Umwelt, die auf einen Menschen einwirken."
+     "begriff": "soziale Position",
+     "einfach": "Der Platz, den jemand im Netzwerk sozialer Beziehungen einnimmt."
     },
     {
-     "begriff": "Individuation",
-     "einfach": "Der Aufbau einer einmaligen persönlichen Existenz und eigenen Persönlichkeit."
+     "begriff": "soziale Rolle",
+     "einfach": "Die von der Gesellschaft an eine Position geknüpfte Erwartung an Verhalten und Eigenschaften."
     },
     {
-     "begriff": "gesellschaftliche Integration",
-     "einfach": "Das Anpassen an und Eingliedern in die Werte und Normen der sozialen Umwelt."
+     "begriff": "Coleman‑Boot",
+     "einfach": "Ein Modell, das erklärt, wie gesellschaftliche Phänomene (Makro) und individuelles Handeln (Mikro) zusammenhängen."
+    },
+    {
+     "begriff": "soziales Lernen",
+     "einfach": "Lernen durch Beobachtung und Nachahmung von anderen, besonders wenn das beobachtete Verhalten belohnt wird."
     }
    ]
   },
   {
    "id": "u4",
-   "titel": "4. Schule als Sozialisationskontext",
-   "kurz": "Schule ist ein zentraler Ort, an dem Sozialisation stattfindet. Neben der Familie gehört die Schule zu den sekundären Instanzen, die einen offiziellen Bildungsauftrag erfüllen. Allerdings lernen Schülerinnen und Schüler dort nicht nur den Unterrichtsstoff. Über den heimlichen Lehrplan aneignen sie sich ungeschriebene Regeln an, wie das Warten auf Rückmeldungen oder Strategien zur Anpassung im Unterricht.",
-   "beispiel": "Ein Schüler meldet sich im Unterricht und wartet geduldig, bis er aufgerufen wird, obwohl das nicht als eigenes Schulfach im Stundenplan steht.",
+   "titel": "3. Modell der produktiven Realitätsverarbeitung (Hurrelmann & Bauer)",
+   "kurz": "Nach Hurrelmann & Bauer ist Sozialisation ein lebenslanger Prozess, bei dem innere Realität (Körper, Psyche, Anlagen) und äußere Realität (soziale und physische Umwelt) zusammenwirken. Ziel ist die Balance zwischen Individuation (Eigenständigkeit) und gesellschaftlicher Integration (Anpassung), um die Ich‑Identität zu sichern.",
+   "beispiel": "Ein Jugendlicher entscheidet, welchen Sport er in seiner Freizeit ausübt (Individuation) und gleichzeitig nimmt er an den schulischen Sportunterricht teil (Integration).",
    "begriffe": [
     {
-     "begriff": "heimlicher Lehrplan",
-     "einfach": "Unbeabsichtigte Sozialisationseinflüsse in der Schule, wie das Erlernen von sozialen Regeln, Routinen und Anpassungsstrategien."
+     "begriff": "innere Realität",
+     "einfach": "Die körperlichen und psychischen Anlagen einer Person."
+    },
+    {
+     "begriff": "äußere Realität",
+     "einfach": "Die soziale und physische Umwelt, in der eine Person lebt."
+    },
+    {
+     "begriff": "Individuation",
+     "einfach": "Der Prozess, in dem eine Person ihre eigene Identität und Eigenständigkeit entwickelt."
+    },
+    {
+     "begriff": "gesellschaftliche Integration",
+     "einfach": "Der Vorgang, bei dem sich eine Person in die bestehenden sozialen Strukturen einfügt."
+    },
+    {
+     "begriff": "Ich‑Identität",
+     "einfach": "Das stabile Selbstbild einer Person, das aus der Balance von Individuation und Integration entsteht."
     }
    ]
   },
   {
    "id": "u5",
-   "titel": "Weitere Folieninhalte",
-   "kurz": "In diesem Abschnitt werden ergänzende Ansätze zur Sozialisation und die Auswirkung von Bewertungssystemen beschrieben. Der ökosystemische Ansatz von Bronfenbrenner betrachtet die Umwelt in verschiedenen verschachtelten Systemen. Zudem prägt das Leistungsprinzip in Schulen nicht nur die Zuweisung von Lebenschancen, sondern beeinträchtigt oft auch das Wohlbefinden. Noten können dazu führen, dass der Fokus von den Inhalten auf das bloße Erreichen von Erfolgen verschoben wird.",
-   "beispiel": "Ein Kind lernt nur für eine Klassenarbeit, um eine gute Note zu bekommen, verliert dabei aber das eigentliche Interesse am Thema des Unterrichts.",
+   "titel": "4. Schule als Sozialisationskontext",
+   "kurz": "Sozialisation findet in verschiedenen Instanzen statt: primäre (Familie), sekundäre (Bildungs‑ und Erziehungsinstitutionen wie Schule) und tertiäre (Freizeitorganisationen, Medien). In der Schule gibt es neben dem offiziellen Lehrplan einen heimlichen Lehrplan, der unbewusste soziale Regeln vermittelt. Das Leistungsprinzip regelt, wer welche Qualifikationen erhält und kann unbeabsichtigt das Selbstkonzept der Schüler beeinflussen.",
+   "beispiel": "Ein Schüler lernt, dass pünktliches Erscheinen zur Stunde wichtig ist – das ist ein Teil des heimlichen Lehrplans und gleichzeitig ein Aspekt des Leistungsprinzips.",
    "begriffe": [
     {
-     "begriff": "Ökosystemischer Ansatz",
-     "einfach": "Ein Modell von Bronfenbrenner, das die menschliche Entwicklung im Kontext verschachtelter Umweltstrukturen betrachtet."
+     "begriff": "primäre Instanzen",
+     "einfach": "Frühkindliche Sozialisationsorte, vor allem die Familie."
+    },
+    {
+     "begriff": "sekundäre Instanzen",
+     "einfach": "Institutionen wie Kindergärten und Schulen, die gezielt erziehen und bilden."
+    },
+    {
+     "begriff": "tertiäre Instanzen",
+     "einfach": "Freizeitangebote und Medien, die ebenfalls soziale Einflüsse ausüben."
+    },
+    {
+     "begriff": "heimlicher Lehrplan",
+     "einfach": "Ungeplante Lerninhalte, die soziale Regeln und Routinen vermitteln."
     },
     {
      "begriff": "Leistungsprinzip",
-     "einfach": "Das Prinzip der Verteilung von Positionen und Bewertungen anhand von gezeigten Leistungen, was Qualifikations- und Allokationsfunktionen erfüllt."
+     "einfach": "Ein System, das Qualifikationen verteilt und dabei die Motivation und das Selbstkonzept der Lernenden beeinflussen kann."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "titel": "Weitere Folieninhalte",
+   "kurz": "Der ökologische Ansatz von Bronfenbrenner (Ökosystemischer Ansatz) zeigt, wie verschiedene Umweltebenen (Familie, Schule, Gesellschaft) die Entwicklung beeinflussen. Das Leistungsprinzip in Schulen hat neben der Qualifikations‑ und Allokationsfunktion unbeabsichtigte Folgen: Schülerinnen und Schüler können das Interesse am Lerninhalt verlieren und ihr Selbstwirksamkeitserleben wird stark von Noten abhängig.",
+   "beispiel": "Ein Kind arbeitet nur für gute Noten und verliert das Interesse daran, das Fach wirklich zu verstehen.",
+   "begriffe": [
+    {
+     "begriff": "Ökosystemischer Ansatz",
+     "einfach": "Ein Modell, das die Wechselwirkungen zwischen verschiedenen Umweltebenen und der individuellen Entwicklung erklärt."
+    },
+    {
+     "begriff": "Leistungsprinzip",
+     "einfach": "Ein System, das schulische Leistungen nutzt, um Qualifikationen zu verteilen und Schüler zu platzieren."
+    },
+    {
+     "begriff": "Qualifikationsfunktion",
+     "einfach": "Der Teil des Leistungsprinzips, der bestimmt, welche Fähigkeiten und Abschlüsse jemand erwirbt."
+    },
+    {
+     "begriff": "Allokationsfunktion",
+     "einfach": "Der Teil des Leistungsprinzips, der entscheidet, wer welche schulischen bzw. beruflichen Plätze bekommt."
+    },
+    {
+     "begriff": "Selbstwirksamkeit",
+     "einfach": "Der Glaube einer Person, dass sie durch eigenes Handeln Ziele erreichen kann."
     }
    ]
   }
