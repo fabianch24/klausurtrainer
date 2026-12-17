@@ -108,7 +108,7 @@ async function kiStatusLaden(erzwingen) {
   else if (!erzwingen && s && jetzt() - s.t < 6 * 3600000) return;
   try {
     const j = await kiRuf({ was: "status" }), vorher = kiSichtbar();
-    S.ki.status = { erlaubt: !!j.erlaubt, stufe: j.stufe || null, modi: j.modi || [], stimmen: j.stimmen || [], modelle: j.modelle || [], werkstatt: !!j.werkstatt, allgemein: !!j.allgemein, github: !!j.github, erweiterungen: j.erweiterungen || [], t: jetzt(), uid: S.uid };
+    S.ki.status = { erlaubt: !!j.erlaubt, stufe: j.stufe || null, modi: j.modi || [], stimmen: j.stimmen || [], modelle: j.modelle || [], werkstatt: false /* Aufträge im Chat aus (6.30) */, allgemein: !!j.allgemein, github: !!j.github, erweiterungen: j.erweiterungen || [], t: jetzt(), uid: S.uid };
     ls.set("kt-ki-status", S.ki.status);
     if (vorher !== kiSichtbar() || (S.ansicht || {}).name === "ki") renderWennRuhig();
   } catch (e) { /* Zentrale nicht erreichbar (zum Beispiel in einer lokalen Kopie): Es bleibt beim letzten Stand. */ }
