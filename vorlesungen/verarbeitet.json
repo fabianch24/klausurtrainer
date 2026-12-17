@@ -1870,6 +1870,85 @@
    "stufe": 2,
    "versuche": 0,
    "zeit": "2026-12-17T09:48"
+  },
+  "1T5TLVWErS2Tsblr9M9Dcho5gN9IxqX9V": {
+   "name": "WiSe_26-27_Geometrie_Rep_A_Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "kein-lernpfad",
+   "grund": "keine Nummer im Dateinamen",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:06"
+  },
+  "1Km2Lz01uiviAlseR279XNlTgInbx5_Yi": {
+   "name": "WiSe_26-27_Geometrie_Rep_B_Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "kein-lernpfad",
+   "grund": "keine Nummer im Dateinamen",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:06"
+  },
+  "1RNlu1I24tEWNLiiEUHO_RHabiiKCtpD1": {
+   "name": "WiSe_26-27_Geometrie_Rep_C_Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "kein-lernpfad",
+   "grund": "keine Nummer im Dateinamen",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:06"
+  },
+  "1ApAxYfJp_-QDluiGmSucVeGOdJIWM44L": {
+   "name": "WiSe_26-27_Geometrie_Rep_D_Lösungsskizze.pdf",
+   "ort": "G1 Arithmetik/Übungen",
+   "ergebnis": "kein-lernpfad",
+   "grund": "keine Nummer im Dateinamen",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:06"
+  },
+  "1Y48v-UTWDYW3RiesbDXUuBGSh89n8A_D": {
+   "name": "Folien zur Sitzung 10 (2).pdf",
+   "ort": "FD1 Literaturdidaktik/Vorlesungen/Vorlesung 10",
+   "ergebnis": "einheit",
+   "nr": 10,
+   "titel": "Vielfalt und Diversität",
+   "neu": true,
+   "dateien": [
+    "src/inhalt/fd1/v10.json",
+    "material/fd1-v10.k.txt"
+   ],
+   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen, 1 Fristen · 0 beim Prüfen entfernt",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:13"
+  },
+  "1lhWs8FkH9JRd8BiGyjVLHaKCfPiolEBu": {
+   "name": "WiSe_26-27_Geometrie_Rep_A.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "keine-vorlesung",
+   "grund": "zu kurz (4 Seiten)",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:14"
+  },
+  "1WbQexH_ZAYjE6vhyHoqHzjOCI-y9eArS": {
+   "name": "WiSe_26-27_Geometrie_Rep_B.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "keine-vorlesung",
+   "grund": "zu kurz (3 Seiten)",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:14"
+  },
+  "1GX-8uVGbjUTO0AJyQMV0HUYKbj2-FE0r": {
+   "name": "WiSe_26-27_Geometrie_Rep_C.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen",
+   "ergebnis": "keine-vorlesung",
+   "grund": "zu kurz (3 Seiten)",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-17T13:15"
   }
  }
 }

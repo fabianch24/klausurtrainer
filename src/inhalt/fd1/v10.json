@@ -1,0 +1,473 @@
+{
+ "meta": {
+  "nr": 10,
+  "titel": "Vielfalt und Diversität",
+  "datum": "17. Dezember 2026",
+  "datei": "FD1 Literaturdidaktik/Vorlesungen/Vorlesung 10/Folien zur Sitzung 10 (2).pdf",
+  "folien": 19,
+  "erstellt": "2026-12-17",
+  "modelle": {
+   "erstellt": "gemini-3.6-flash",
+   "geprueft": "gemini-3.6-flash",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Geschichte des Kampfes für kulturelle Teilhabe und Repräsentation\nDer Kampf um kulturelle Teilhabe erstreckt sich von Arbeiterbildungsvereinen und der Frauenrechtsbewegung im 19./frühen 20. Jahrhundert über die Bürgerrechtsbewegung („affirmative action“) und Versuche zur Schulsystemreform (1969ff.) bis hin zum „Klassikersturz“ der 1968er-Bewegung (F4). Im 21. Jahrhundert prägen das bildungspolitische Inklusionsparadigma (UN-Behindertenrechtskonvention 2006, in Deutschland seit 2009 in Kraft) sowie dekonstruktive und postkoloniale Kulturkritiken („wokeness“, „critical whiteness“) den Diskurs (F4).\n\n### Intersektionale Kritik der Marginalisierung\nDie intersektionale Perspektive nach Crenshaw (1989) sowie Degele und Winker (2010) analysiert die Überschneidung verschiedener Diskriminierungs- und Machtkategorien (F5):\n- **race** (Rasse / ethnische Herkunft)\n- **class** (soziale Herkunft / Klasse)\n- **body** (Körper / Behinderung / Gesundheit)\n- **gender** (Geschlecht)\n\n:::baum Intersektionale Kategorien (F5)\nMarginalisierungskritik\n  race :: ethnische Herkunft und Rassismuserfahrungen\n  class :: soziokultureller und sozioökonomischer Status\n  body :: körperliche und geistige Voraussetzungen / Gesundheit\n  gender :: Geschlechtsidentität und geschlechtsbezogene Orientierung\n:::\n\n### Machtkritische Perspektiven auf Kinder- und Jugendliteratur\nNach Schulze (2023) richtet sich die Kritik an Kinder- und Jugendliteratur (KJL) auf zwei Hauptprobleme (F6–F8):\n1. **Nicht-Repräsentation**: Unsichtbarkeit von Armut, Lebenswelten der Arbeiterklasse, Behinderungen, chronischen Krankheiten, Neurodivergenz und nicht-cis-heterosexuellen Lebensweisen (F7).\n2. **Abwertende/stereotypen Repräsentationen**: Geschlechterstereotype Darstellungen weiblicher Figuren, Kulturalisierung, Individualisierung und Moralisierung von Armut sowie Exotisierung nicht-weißer Figuren (F8).\n\n:::vergleich Machtkritik an KJL nach Schulze 2023 (F7–F8)\n# Nicht-Repräsentation\n- Unsichtbarkeit der Arbeiterklasse und Armut\n- Unsichtbarkeit von Neurodivergenz & Krankheiten\n- Fehlen nicht-cis-heterosexueller Lebensweisen\n# Stereotype Repräsentation\n- Geschlechterstereotype Darstellungen\n- Exotisierung nicht-weißer Figuren\n- Moralisierung / Individualisierung von Armut\n:::\n\n### Literaturdidaktische Ansätze & Kritisches Lesen\nIn der Literaturdidaktik stehen sich zwei Ansätze gegenüber (F9–F12):\n- Diskriminierende Literatur canceln/aussortieren und bessere Beispiele suchen.\n- Schüler:innen zum kritischen Umgang mit problematischen Texten befähigen.\n\nDas Modell zum **kritischen Lesen mit und gegen Texte** (nach Sander 2024, S. 187) beschreibt ein Beziehungsdreieck zwischen **Leser:in**, **Text** und **gesellschaftlichen Lebenswelten**, die jeweils im Verhältnis des Lesens „mit“ oder „gegen“ zueinander stehen (F13).\n\n### Das Inklusions-Trilemma nach Boger\nDas Inklusions-Trilemma nach Mai-Anh Boger (2016) beschreibt drei Spannungsfelder für kulturelle Agency in diversen Lerngruppen (F15–F17):\n- **Anerkennung von Differenz**\n- **Universalisierung von Gleichheit**\n- **Dekonstruktion von Differenzkategorien**\n\n:::baum Inklusions-Trilemma nach Boger 2016 (F15)\nInklusions-Trilemma\n  Anerkennung von Differenz :: Wahrnehmung und Wertschätzung spezifischer Bedürfnisse\n  Universalisierung von Gleichheit :: Gleiche Rechte und Zugänge für alle Personen\n  Dekonstruktion von Differenzkategorien :: Hinterfragen und Auflösen von Kategorisierungen\n:::",
+ "karten": [
+  {
+   "id": "fd1-v10-k01",
+   "vl": 10,
+   "vorne": "Welche vier Kategorien umfasst das Schema der intersektionalen Kritik nach Crenshaw sowie Degele/Winker?",
+   "hinten": "Es handelt sich um race, class, body und gender. Intersektionale Diskriminierungskategorien.",
+   "folie": 5,
+   "paar": [
+    "Intersektionale Kategorien",
+    "race, class, body, gender"
+   ]
+  },
+  {
+   "id": "fd1-v10-k02",
+   "vl": 10,
+   "vorne": "Was bewirkte der sogenannte „Klassikersturz“ der 1968er-Bewegung laut den Vorlesungsfolien?",
+   "hinten": "Er führte zum Streben nach weniger einseitig bildungsbürgerlich geprägten kulturellen Lerngegenständen. Hinwendung zur Populärkultur.",
+   "folie": 4,
+   "paar": [
+    "Klassikersturz (1968er)",
+    "Abkehr von rein bildungsbürgerlichen Lerngegenständen"
+   ]
+  },
+  {
+   "id": "fd1-v10-k03",
+   "vl": 10,
+   "vorne": "Wann trat die UN-Behindertenrechtskonvention in Deutschland rechtsgültig in Kraft?",
+   "hinten": "Im Jahr 2009 (verabschiedet 2006). UN-Behindertenrechtskonvention.",
+   "folie": 4,
+   "paar": [
+    "UN-Behindertenrechtskonvention in D",
+    "Rechtsgültig seit 2009"
+   ]
+  },
+  {
+   "id": "fd1-v10-k04",
+   "vl": 10,
+   "vorne": "Welche drei Verhältnisse bilden die Eckpunkte des Inklusions-Trilemmas nach Mai-Anh Boger (2016)?",
+   "hinten": "Dekonstruktion von Differenzkategorien, Anerkennung von Differenz und Universalisierung von Gleichheit. Inklusions-Trilemma.",
+   "folie": 15,
+   "paar": [
+    "Inklusions-Trilemma (Boger)",
+    "Dekonstruktion, Anerkennung von Differenz, Universalisierung von Gleichheit"
+   ]
+  },
+  {
+   "id": "fd1-v10-k05",
+   "vl": 10,
+   "vorne": "Welche Hauptaspekte werden an der Nicht-Repräsentation benachteiligter Gruppen in KJL-Fiktionen nach Schulze (2023) kritisiert?",
+   "hinten": "Vor allem die Unsichtbarkeit von Armut/Arbeiterklasse sowie von Behinderungen, Neurodivergenz und nicht-cis-heterosexuellen Lebensweisen. Nicht-Repräsentation.",
+   "folie": 7,
+   "paar": [
+    "Nicht-Repräsentation in KJL",
+    "Unsichtbarkeit von Armut, Behinderung, Neurodivergenz"
+   ]
+  },
+  {
+   "id": "fd1-v10-k06",
+   "vl": 10,
+   "vorne": "Welche drei Formen der Verzerrung werden bezüglich Armut in der Kinder- und Jugendliteratur nach Schulze (2023) kritisiert?",
+   "hinten": "Kulturalisierung, Individualisierung und Moralisierung von Armut. Problematische Armutsdarstellung.",
+   "folie": 8,
+   "paar": [
+    "Kritik an Armutsdarstellung",
+    "Kulturalisierung, Individualisierung und Moralisierung"
+   ]
+  },
+  {
+   "id": "fd1-v10-k07",
+   "vl": 10,
+   "vorne": "Welche drei Instanzen stehen im Modell des kritischen Lesens nach Sander (2024) miteinander in Beziehung?",
+   "hinten": "Leser:in, Text und Gesellschaftliche Lebenswelten. Kritisches Lesen.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v10-k08",
+   "vl": 10,
+   "vorne": "Welche zwei grundlegenden Ansätze stehen sich in der Literaturdidaktik beim Umgang mit diskriminierender Literatur gegenüber?",
+   "hinten": "Diskriminierende Literatur canceln und bessere Beispiele suchen vs. Schüler:innen zum kritischen Umgang befaehigen. Literaturdidaktische Ansätze.",
+   "folie": "9–12"
+  },
+  {
+   "id": "fd1-v10-k09",
+   "vl": 10,
+   "vorne": "In welchem Jahrzehnt verortet die Vorlesung das Aufkommen von Begriffen wie „wokeness“, „cancel culture“ und „critical whiteness“?",
+   "hinten": "In den 2010er Jahren. Neue Welle der Kulturkritik.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-k10",
+   "vl": 10,
+   "vorne": "Welche Aspekte kennzeichnen die Vielfalt in Grundschul-Deutsch-Lerngruppen?",
+   "hinten": "Sprachen/kulturelle Prägungen, körperliche/geistige Lernvoraussetzungen, Geschlechter/geschlechtsbezogene Orientierungen sowie sozioökonomischer Status. Heterogenitätsdimensionen.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v10-k11",
+   "vl": 10,
+   "vorne": "Was versteht man unter der Exotisierung nicht-weißer Figuren in der Kinder- und Jugendliteratur?",
+   "hinten": "Eine stereotype Darstellung, die nicht-weiße Figuren als fremdartig oder besonders herausstellt. Exotisierung.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v10-k12",
+   "vl": 10,
+   "vorne": "Auf welches Jahr datiert die Entstehung der intersektionalen Kritik durch Kimberlé Crenshaw laut den Folien?",
+   "hinten": "Auf das Jahr 1989. Intersektionalitätstheorie.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v10-k13",
+   "vl": 10,
+   "vorne": "Was zeichnet sozialdemokratische Bildungspolitik ab 1969 laut den historischen Hintergründen aus?",
+   "hinten": "Versuche, das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln. Bildungssystemreform.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-k14",
+   "vl": 10,
+   "vorne": "Welche Rechte wurden im 19. und frühen 20. Jahrhundert durch Sufragetten erkämpft?",
+   "hinten": "Frauenrechte auf Bildung. Sufragettenbewegung.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-k15",
+   "vl": 10,
+   "vorne": "Was schließt das kritische Lesen nach Sander (2024) neben dem Lesen „mit“ dem Text explizit ein?",
+   "hinten": "Das Lesen „gegen“ den Text und gegen gesellschaftliche Lebenswelten. Kritisches Lesen mit und gegen Texte.",
+   "folie": 13
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fd1-v10-f01",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welche vier Diskriminierungskategorien bildet das Intersektionalitäts-Diagramm nach Crenshaw (1989) bzw. Degele/Winker (2010)?",
+   "antworten": [
+    "race, class, body, gender",
+    "race, gender, age, religion",
+    "class, body, nation, language",
+    "gender, race, status, handicap"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Auf Folie 5 zeigt das Venn-Diagramm exakt die vier englischen Begriffe race, class, body und gender.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v10-f02",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Wann wurde die UN-Behindertenrechtskonvention verabschiedet und seit wann ist sie in Deutschland rechtsgültig?",
+   "antworten": [
+    "Verabschiedet 2006, rechtsgültig in Deutschland seit 2009.",
+    "Verabschiedet 2000, rechtsgültig in Deutschland seit 2005.",
+    "Verabschiedet 2009, rechtsgültig in Deutschland seit 2012.",
+    "Verabschiedet 1989, rechtsgültig in Deutschland seit 2006."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 gibt explizit an: „UN-Behindertenrechtskonvention (2006, in D rechtsgültig seit 2009)“.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-f03",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welches bildungspolitische Ziel verfolgten die sozialdemokratischen Reformversuche in Deutschland ab 1969 laut den Folien?",
+   "antworten": [
+    "Das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln.",
+    "Die Einführung von rein Leistungsorientierten DEI-Maßnahmen im Grundschulbereich.",
+    "Die vollständige Entkopplung von Sprachförderung und Regelschulunterricht.",
+    "Die Durchsetzung der UN-Behindertenrechtskonvention im tertiären Bildungsbereich."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 nennt für 1969ff. „Sozialdemokratische Versuche, das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln“.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-f04",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche zwei Hauptkritikpunkte bringt Schulze (2023) bezüglich Kinder- und Jugendliteratur vor?",
+   "antworten": [
+    "Kritik an der Nicht-Repräsentation benachteiligter Gruppen sowie Kritik an abwertenden/stereotypen Repräsentationen.",
+    "Kritik an der mangelnden sprachlichen Komplexität sowie Kritik am Fehlen klassischer Bildungskanone.",
+    "Kritik am Fehlen illustrierter Kinderbücher sowie Kritik an übermäßig langen Textstrukturen.",
+    "Kritik an der Verdrängung von Sachbüchern sowie Kritik an der Überrepräsentation digitaler Medien."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 6–8 gliedert Schulzes Kritik exakt in die Nicht-Repräsentation benachteiligter Gruppen und abwertende/stereotype Repräsentationen.",
+   "folie": "6–8"
+  },
+  {
+   "id": "fd1-v10-f05",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was versteht Schulze (2023) unter der Kritik an der Darstellung von Armut in der Kinder- und Jugendliteratur?",
+   "antworten": [
+    "Dass Armut kulturalisiert, individualisiert und moralisiert dargestellt wird.",
+    "Dass Armut ausschließlich in historischen Romanen thematisiert wird.",
+    "Dass arme Figuren stets als überlegen und makellos gezeichnet werden.",
+    "Dass Armut aus der KJL vollständig gestrichen wurde und nicht mehr vorkommt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 8 nennt konkret die „Kulturalisierung, Individualisierung und Moralisierung von Armut“ als Kritikpunkt.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v10-f06",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Lehrerin Frau Weber liest mit ihrer 4. Klasse ein Kinderbuch. Sie bemerkt, dass die Armut einer Figur als deren persönliches Verschulden und fauler Charakter dargestellt wird. Welcher Kritikpunkt nach Schulze (2023) trifft hier zu?",
+   "antworten": [
+    "Individualisierung und Moralisierung von Armut.",
+    "Exotisierung nicht-weißer Figuren.",
+    "Unsichtbarkeit von Neurodivergenz.",
+    "Dekonstruktion von Differenzkategorien."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Zuschreibung von Armut auf persönliches Versagen/Charakter entspricht der Individualisierung und Moralisierung von Armut (F8).",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v10-f07",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Herr Becker möchte im Unterricht ein Buch behandeln, das rassistische Begriffe enthält. Anstatt das Buch aus dem Lehrplan zu streichen, erarbeitet er mit den Kindern, warum diese Begriffe verletzend sind und wie der Text gesellschaftliche Vorurteile spiegelt. Welchen didaktischen Ansatz verfolgt er?",
+   "antworten": [
+    "Schüler:innen zum kritischen Umgang mit problematischen Texten befähigen.",
+    "Diskriminierende Literatur canceln und bessere Beispiele suchen.",
+    "Universalisierung von Gleichheit durch Ausblendung der Begriffe.",
+    "Klassikersturz zur Abschaffung kanonischer Werke."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Herr Becker wählt den Ansatz, Schüler:innen zum kritischen Umgang mit problematischen Texten zu befähigen (F9–F12), anstatt das Werk zu canceln.",
+   "folie": "9–12"
+  },
+  {
+   "id": "fd1-v10-f08",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "In einer Grundschulklasse wird ein Buch gelesen, in dem Menschen mit einer Körperbehinderung gar nicht vorkommen. Welcher Aspekt der Kritik nach Schulze (2023) liegt hier vor?",
+   "antworten": [
+    "Nicht-Repräsentation und Unsichtbarkeit von Behinderungen.",
+    "Stereotype Überrepräsentation von Behinderungen.",
+    "Kulturalisierung von körperlicher Beeinträchtigung.",
+    "Dekonstruktion körperlicher Differenzkategorien."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Fehlen/Nicht-Vorkommen von Menschen mit Behinderung fällt unter die Nicht-Repräsentation bzw. Unsichtbarkeit von Behinderungen (F7).",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v10-f09",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft versucht im Literaturunterricht, alle Kinder absolut gleich zu behandeln und individuelle Herkünfte zu ignorieren. Gleichzeitig möchte sie aber kulturspezifische Erfahrungen wertschätzen. Welcher Zielkonflikt zeigt sich hier gemäß Boger (2016)?",
+   "antworten": [
+    "Spannungsfeld des Inklusions-Trilemmas zwischen Universalisierung von Gleichheit und Anerkennung von Differenz.",
+    "Spannungsfeld zwischen Klassikersturz und Populärkultur.",
+    "Konflikt zwischen Exotisierung und Dekonstruktion von Armut.",
+    "Widerspruch zwischen affirmative action und Rassismuskritik."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Inklusions-Trilemma nach Boger (F15) beschreibt den unvermeidbaren Zielkonflikt zwischen der Universalisierung von Gleichheit und der Anerkennung von Differenz.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-f10",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Was bedeutete der Begriff „Klassikersturz“ im Kontext der 1968er-Bewegung?",
+   "antworten": [
+    "Das Streben nach weniger einseitig bildungsbürgerlich geprägten Lerngegenständen und die Hinwendung zur Populärkultur.",
+    "Die gesetzliche Abschaffung von Märchenlesungen im Grundschulunterricht.",
+    "Das Verbot deutscher Klassiker an allen amerikanischen Hochschulen.",
+    "Die ausschließliche Lektüre von Schulbüchern ohne literarischen Wert."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 beschreibt den Klassikersturz als Streben nach weniger einseitig bildungsbürgerlichen Lerngegenständen und Hinwendung zu Populärkultur.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-f11",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche drei Beziehungsachsen verlaufen im Dreiecksschema zum kritischen Lesen nach Sander (2024)?",
+   "antworten": [
+    "Beziehungen zwischen Leser:in, Text und Gesellschaftlichen Lebenswelten (jeweils mit/gegen).",
+    "Beziehungen zwischen Autor:in, Verlag und Leser:in.",
+    "Beziehungen zwischen Schule, Elternhaus und Schulbuchverlag.",
+    "Beziehungen zwischen Sprache, Grammatik und Orthographie."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Modell auf Folie 13 zeigt ein Dreieck mit den Ecken Leser:in, Text und Gesellschaftliche Lebenswelten, verbunden durch Pfeile mit „mit“ und „gegen“.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v10-f12",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was zeichnet die „neue Welle“ der Kulturkritik in den 2010er Jahren aus?",
+   "antworten": [
+    "Dekonstruktiv und postkolonial geprägte Kritik sowie Forderung nach gerechter Repräsentation.",
+    "Die Rückkehr zu rein bildungsbürgerlichen Lerngegenständen und Kanonpflege.",
+    "Der Ausschluss populärkultureller Medien aus dem Deutschunterricht.",
+    "Die Beschränkung der Kritik auf rein grammatikalische Strukturen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 nennt für die 2010er Jahre eine neue Welle (dekonstruktiv und postkolonial geprägter) Kulturkritik („wokeness“, „cancel culture“, „critical whiteness“).",
+   "folie": 4
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v10-a01",
+   "vl": 10,
+   "text": "Das Inklusions-Trilemma nach Mai-Anh Boger (2016) besteht aus den Eckpunkten Dekonstruktion von Differenzkategorien, Anerkennung von Differenz und Universalisierung von Gleichheit.",
+   "wahr": true,
+   "erklaerung": "Diese drei Pole bilden exakt das Inklusions-Trilemma auf Folie 15.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-a02",
+   "vl": 10,
+   "text": "Die UN-Behindertenrechtskonvention wurde im Jahr 2006 verabschiedet und ist seit 2009 in Deutschland rechtsgültig.",
+   "wahr": true,
+   "erklaerung": "Diese Angaben stehen genau so auf Folie 4.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-a03",
+   "vl": 10,
+   "text": "Nach Schulze (2023) betrifft die Nicht-Repräsentation in der Kinder- und Jugendliteratur vor allem die Lebenswelten des gehobenen Bildungsbürgertums.",
+   "wahr": false,
+   "erklaerung": "Die Nicht-Repräsentation betrifft vor allem Armut und Lebenswelten der Arbeiterklasse sowie Behinderungen und Neurodivergenz (F7).",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v10-a04",
+   "vl": 10,
+   "text": "Beim kritischen Lesen nach Sander (2024) liest man ausschließlich „mit“ dem Text und übernimmt stets dessen Perspektive.",
+   "wahr": false,
+   "erklaerung": "Das Modell beinhaltet explizit das Lesen „mit“ UND „gegen“ Texte sowie gegen gesellschaftliche Lebenswelten (F13).",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v10-a05",
+   "vl": 10,
+   "text": "Die Entstehung der intersektionalen Kritik geht unter anderem auf Kimberlé Crenshaw (1989) zurück.",
+   "wahr": true,
+   "erklaerung": "Folie 5 nennt Crenshaw 1989 als Referenz für die intersektionale Kritik.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v10-a06",
+   "vl": 10,
+   "text": "Der „Klassikersturz“ der 1968er-Bewegung forderte eine verstärkte Ausrichtung auf rein bildungsbürgerliche Literatur.",
+   "wahr": false,
+   "erklaerung": "Er strebte nach WENIGER einseitig bildungsbürgerlich geprägten Gegenständen und einer Hinwendung zur Populärkultur (F4).",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-a07",
+   "vl": 10,
+   "text": "Schulze (2023) kritisiert an KJL unter anderem die Exotisierung nicht-weißer Figuren.",
+   "wahr": true,
+   "erklaerung": "Folie 8 führt die Exotisierung nicht-weißer Figuren explizit als Kritikpunkt an abwertenden/stereotypen Repräsentationen auf.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v10-a08",
+   "vl": 10,
+   "text": "In Deutsch-Lerngruppen der Grundschule findet sich Vielfalt unter anderem im Hinblick auf den sozioökonomischen Status.",
+   "wahr": true,
+   "erklaerung": "Folie 16 listet den sozioökonomischen Status als eine der Dimensionen von Vielfalt auf.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v10-a09",
+   "vl": 10,
+   "text": "Das Inklusions-Trilemma nach Boger besagt, dass alle drei Ziele (Anerkennung, Universalisierung, Dekonstruktion) jederzeit problemlos gleichzeitig erreicht werden können.",
+   "wahr": false,
+   "erklaerung": "Ein Trilemma bezeichnet ein Spannungsverhältnis bzw. einen Zielkonflikt zwischen den drei Polen, die nicht gleichzeitig konfliktfrei erfüllt werden können (F15).",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-a10",
+   "vl": 10,
+   "text": "Die Arbeiterbildungsvereine und Sufragetten kämpften im 19. und frühen 20. Jahrhundert für Frauenrechte auf Bildung.",
+   "wahr": true,
+   "erklaerung": "Dies wird auf Folie 4 als historischer Ausgangspunkt des Kampfes für Teilhabe genannt.",
+   "folie": 4
+  }
+ ],
+ "reihen": [
+  {
+   "id": "fd1-v10-r01",
+   "vl": 10,
+   "frage": "In welcher chronologischen Reihenfolge entwickelten sich die historischen Etappen des Kampfes für kulturelle Teilhabe?",
+   "schritte": [
+    "Arbeiterbildungsvereine und Sufragetten-Kampf im 19./frühen 20. Jh.",
+    "Bürgerrechtsbewegung in US und sozialdemokratische Bildungssystemreformen (1969ff.)",
+    "1968er-Bewegung mit „Klassikersturz“ und Hinwendung zur Populärkultur",
+    "UN-Behindertenrechtskonvention (2006/2009) im 21. Jh.",
+    "Neue Welle dekonstruktiver/postkolonialer Kulturkritik in den 2010ern"
+   ],
+   "erklaerung": "Diese Reihenfolge bildet die historische Chronologie auf Folie 4 exakt ab.",
+   "folie": 4
+  }
+ ],
+ "fristen": [
+  {
+   "id": "fd1-v10-t01",
+   "vl": 10,
+   "was": "Selbsteinschätzungsbogen zum zweiten Block ausfüllen und auf Moodle hochladen",
+   "datum": "2026-12-31",
+   "folie": 2
+  }
+ ]
+}
