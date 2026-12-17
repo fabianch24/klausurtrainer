@@ -1,0 +1,515 @@
+{
+ "meta": {
+  "nr": 10,
+  "titel": "Schüler:innenorientierte Methoden",
+  "datum": "",
+  "datei": "BW-A Sb1/Vorlesungen/Vorlesung 10/10 Unterrichtsgestaltung II_WiSe 2026_27.pdf",
+  "folien": 73,
+  "erstellt": "2026-12-17",
+  "modelle": {
+   "erstellt": "gemini-flash-latest",
+   "geprueft": "gemini-flash-latest",
+   "zweit": "cloudflare/gpt-oss-120b"
+  },
+  "entfernt": 0
+ },
+ "recap": "### Schüler:innenorientierte Unterrichtsmethoden im Überblick\nUnterrichtsmethoden stellen übergeordnete Muster zur Planung und Umsetzung längerer, in sich geschlossener Unterrichtssequenzen dar (F6). Schüler:innenorientierte Methoden verorten sich im Kontinuum von Vermittlungsstil (expositorisch bis entdeckend) und Unterrichtssteuerung hin zu einer stärkeren Schülerlenkung (F7–10). Zu den zentralen Ansätzen zählen das **kooperative Lernen**, **individualisierende Methoden** sowie das **entdeckende Lernen** (F10).\n\n### Gruppenarbeit versus Kooperatives Lernen\nWährend einfache **Gruppenarbeit** lediglich eine Sozialform beschreibt, bei der Lernende in Kleingruppen arbeiten, ohne dass Aufgabenstruktur oder Interaktionsformen vorgegeben sind, basiert **kooperatives Lernen** auf klaren Strukturen, Rollenverteilungen und verbindlichen Verantwortlichkeiten (F15). Reine Gruppenarbeiten scheitern häufig an Dysfunktionalitäten wie dem *Trittbrettfahrer-Effekt*, *sozialem Faulenzen*, dem *Gimpel-Effekt*, dem *Status-Effekt* oder schlichten *Koordinationsschwierigkeiten* (F14).\n\n:::vergleich Kooperation vs. Gruppenarbeit (F14–15)\n# Gruppenarbeit\n- Sozialform ohne feste Vorgaben\n- Häufig Trittbrettfahren oder soziales Faulenzen\n- Geringe Verbindlichkeit für Einzelne\n# Kooperatives Lernen\n- Verbindliche Rollen und klare Struktur\n- Positive Interdependenz und individuelle Verantwortlichkeit\n- Begleitete Interaktion und Reflexion\n:::\n\n### Kernelemente kooperativer Unterrichtsmethoden\nDamit kooperative Methoden wirksam werden, bedarf es fünf zentraler Faktoren auf der Grundlage echter Gruppenaufgaben (F17–28):\n- **Echte Gruppenaufgaben**: Geeignet sind *additive* und vor allem *konjunktive Aufgaben* (Gesamtergebnis entsteht erst gemeinsam); *disjunktive Aufgaben* sind ungeeignet, da sie durch eine einzige Person lösbar sind (F18).\n- **Faktor 1: Positive Interdependenz**: Das Erreichen der eigenen Ziele ist an den Erfolg der Gruppenmitglieder gekoppelt („Seilschaft-Metapher“) (F19–21). Sie wird erzeugt durch gemeinsame Ziel-, Belohnungs-, Ressourcen-, Rollen-, Aufgabeninterdependenz oder Intergruppen-Wettbewerb (F23).\n- **Faktor 2: Individuelle Verantwortlichkeit**: Individuelle Beiträge sind sichtbar und messbar (z. B. durch Teilleistungen, Beobachtung oder individuelle Tests) (F24–25).\n- **Faktor 3: Direkte Interaktion**: Reziproker Diskurs, Feedback und Reglementierung (F26).\n- **Faktor 4: Interpersonale Fähigkeiten**: Vorherige explizite Einübung sozialer Kompetenzen (F27).\n- **Faktor 5: Reflexionsphasen**: Gezielte Prozessbewertung im Gruppen- oder Klassenrahmen (F28).\n\n### Formate des kooperativen Lernens\nBekannte Formate systematisieren Zusammenarbeit gezielt:\n- **Gruppenpuzzle** (Aronson et al., 1978): Arbeit in Stamm- und Expertengruppen mit anschließender individueller Wissensprüfung (F30).\n- **Gruppenrallye** & **Gruppenturnier** (Slavin / DeVries & Slavin): Gemeinsames Erarbeiten, gefolgt von individuellen Tests oder homogen besetzten Wettkämpfen (F30, F33–34).\n- **Konstruktive Kontroverse** (Johnson & Johnson, 2000): Argumentation, anschließender Positionswechsel und Standpunkterarbeitung (F31).\n- **Reziprokes Lehren & Lernen** sowie **Peer-tutorielles Lernen / Lautlesetandem**: Rollenbasierte Tandems („Trainer“ / „Sportler“) fördern Leseflüssigkeit und Textverstehen (F32, F35–36).\n\n:::kette Phasen beim Gruppenturnier (F33–34)\n1. Wissensaneignung :: Einzelarbeit, wechselseitiges Abfragen und Vertiefen in Stammgruppen\n-> Wechsel in Wettkampfgruppen\n2. Wettkampf :: Homogene Tische; Rollen: Spielleiter, Prüfling, Protokollant\n-> Rückkehr zur Stammgruppe\n3. Auswertung :: Addition der Punkte zum Gruppenergebnis, Siegerehrung\n-> Metakognition\n4. Reflektion :: Eigene Erfahrungen, Lernprozess und Probleme analysieren\n:::\n\n### Individualisierende Ansätze: Offenheit, Struktur und Wirksamkeit\nIndividualisierende Ansätze streben Selbstbestimmung und Passung an (F42). Bohl und Kucharz (2010) systematisieren vier hierarchische Öffnungsstufen: organisatorisch, methodisch, inhaltlich und sozial (F46). Das **entdeckende Lernen** strukturiert Probleme (Lücken-, Widerspruchs- oder Komplexitätsprobleme nach Aebli) in die Phasen *Konfrontation*, *Entdeckung* und *Präsentation* (F49–50). **Adaptiver Unterricht** verknüpft Makro- (Unterrichtsplanung, Aufgabenpools) und Mikroebene (situative Unterstützung, Lerncoaching) (F53–55).\nEmpirische Studien zeigen deutlich: Reine Öffnung ohne Anleitung führt kaum zu Leistungszuwächsen. Lernen erfordert *Scaffolding*, klare Strukturierung und Vermeidung bloßen Verhaltenshandelns („Doing ≠ Learning!“) (F62–66).\n\n:::matrix Dimensionen individualisierender Ansätze (F43)\n | Pädagogischer Fokus | Lenkung durch Lehrkraft | Grad der Selbstständigkeit\nOffener Unterricht | Selbstbestimmung & Eigenverantwortung | Gering | Hoch\nDifferenzierter Unterricht | Leistungsheterogenität berücksichtigen | Hoch | Mittel\nAdaptiver Unterricht | Anpassung an aktuellen Lernstand | Sehr hoch (dynamisch) | Variabel\n:::",
+ "karten": [
+  {
+   "id": "sb1-v10-k01",
+   "vl": 10,
+   "vorne": "Was versteht man unter einer **Unterrichtsmethode** nach Wiechmann & Wildhirt (2016)?",
+   "hinten": "Übergeordnete Muster zur Planung und Umsetzung geschlossener Unterrichtssequenzen.",
+   "folie": 6,
+   "paar": [
+    "Unterrichtsmethode",
+    "Übergeordnetes Muster zur Planung längerer Unterrichtssequenzen"
+   ]
+  },
+  {
+   "id": "sb1-v10-k02",
+   "vl": 10,
+   "vorne": "Was unterscheidet **kooperatives Lernen** von reiner **Gruppenarbeit**?",
+   "hinten": "Klare Strukturen, verteilte Rollen und verbindliche Verantwortlichkeiten beim kooperativen Lernen.",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v10-k03",
+   "vl": 10,
+   "vorne": "Was bedeutet **positive Interdependenz** beim kooperativen Lernen?",
+   "hinten": "Ziele sind kompatibel; der Einzelne erreicht sein Ziel nur, wenn alle anderen es auch erreichen.",
+   "folie": "19–20",
+   "paar": [
+    "Positive Interdependenz",
+    "Zielerreichung ist an den gemeinsamen Erfolg aller Gruppenmitglieder gekoppelt"
+   ]
+  },
+  {
+   "id": "sb1-v10-k04",
+   "vl": 10,
+   "vorne": "Was bedeutet **negative Interdependenz**?",
+   "hinten": "Eigener Erfolg geht auf Kosten der Ziele anderer Gruppenmitglieder (Wettbewerbsprinzip).",
+   "folie": "19–21",
+   "paar": [
+    "Negative Interdependenz",
+    "Erfolg einer Person bedeutet den Misserfolg der anderen"
+   ]
+  },
+  {
+   "id": "sb1-v10-k05",
+   "vl": 10,
+   "vorne": "Was kennzeichnet **disjunktive Aufgaben** bei Gruppenarbeiten?",
+   "hinten": "Die Gesamtaufgabe kann durch den Beitrag eines einzelnen Mitglieds allein gelöst werden.",
+   "folie": 18,
+   "paar": [
+    "Disjunktive Aufgaben",
+    "Aufgaben, die durch den Beitrag eines einzelnen Gruppenmitglieds lösbar sind"
+   ]
+  },
+  {
+   "id": "sb1-v10-k06",
+   "vl": 10,
+   "vorne": "Was zeichnet **konjunktive Aufgaben** aus?",
+   "hinten": "Das Gruppenergebnis entsteht erst aus der Gesamtheit aller einzelnen Beiträge.",
+   "folie": 18,
+   "paar": [
+    "Konjunktive Aufgaben",
+    "Gruppenergebnis ergibt sich erst aus dem Gesamten aller Einzelbeiträge"
+   ]
+  },
+  {
+   "id": "sb1-v10-k07",
+   "vl": 10,
+   "vorne": "Was bezeichnet der **Trittbrettfahrer-Effekt** bei Gruppenarbeiten?",
+   "hinten": "Gruppenmitglieder reduzieren ihren Beitrag, weil sie denken, ihre Leistung spiele keine Rolle.",
+   "folie": 14,
+   "paar": [
+    "Trittbrettfahrer-Effekt",
+    "Rückzug, weil der eigene Beitrag als irrelevant für das Ergebnis wahrgenommen wird"
+   ]
+  },
+  {
+   "id": "sb1-v10-k08",
+   "vl": 10,
+   "vorne": "Was bezeichnet der **Gimpel-Effekt**?",
+   "hinten": "Gruppenmitglieder reduzieren ihre Anstrengung, um nicht von anderen ausgenutzt zu werden.",
+   "folie": 14,
+   "paar": [
+    "Gimpel-Effekt",
+    "Leistungszurückhaltung, um nicht von fauleren Gruppenmitgliedern ausgenutzt zu werden"
+   ]
+  },
+  {
+   "id": "sb1-v10-k09",
+   "vl": 10,
+   "vorne": "Was beschreibt der **Status-Effekt** in Gruppenarbeiten?",
+   "hinten": "Leistungsstärkeren Personen wird automatisch die größte Kompetenz und Führung zugeschrieben.",
+   "folie": 14
+  },
+  {
+   "id": "sb1-v10-k10",
+   "vl": 10,
+   "vorne": "Wie lässt sich **individuelle Verantwortlichkeit** beim kooperativen Lernen sichern?",
+   "hinten": "Leistungen sichtbar machen, z. B. durch Teilleistungen, individuelle Tests oder Beobachtung.",
+   "folie": "24–25"
+  },
+  {
+   "id": "sb1-v10-k11",
+   "vl": 10,
+   "vorne": "Welche Phasen umfasst das **entdeckende Lernen** nach Bruner (1961)?",
+   "hinten": "Konfrontation, Entdeckung (Exploration) und Präsentation.",
+   "folie": 49
+  },
+  {
+   "id": "sb1-v10-k12",
+   "vl": 10,
+   "vorne": "Welche vier **Stufen der Öffnung** unterscheiden Bohl und Kucharz (2010)?",
+   "hinten": "Organisatorische, methodische, inhaltliche und soziale Öffnung.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v10-k13",
+   "vl": 10,
+   "vorne": "Was ist ein **Widerspruchsproblem** nach Aebli (1981)?",
+   "hinten": "Ein Phänomen, das den bisherigen Erwartungen der Lernenden widerspricht.",
+   "folie": 50,
+   "paar": [
+    "Widerspruchsproblem",
+    "Problemsituation mit einem Phänomen, das den Vorannahmen widerspricht"
+   ]
+  },
+  {
+   "id": "sb1-v10-k14",
+   "vl": 10,
+   "vorne": "Was ist ein **Lückenproblem** nach Aebli (1981)?",
+   "hinten": "Ein Problem, das eine ablaufbezogene Struktur vervollständigen soll.",
+   "folie": 50,
+   "paar": [
+    "Lückenproblem",
+    "Problemsituation mit einer zu erschließenden Ablaufstruktur"
+   ]
+  },
+  {
+   "id": "sb1-v10-k15",
+   "vl": 10,
+   "vorne": "Wie unterscheiden sich **Makroebene** und **Mikroebene** im adaptiven Unterricht?",
+   "hinten": "Planerische Vorstrukturierung (Aufgabenpool) versus situative Unterstützung und Scaffolding.",
+   "folie": "53–55"
+  },
+  {
+   "id": "sb1-v10-k16",
+   "vl": 10,
+   "vorne": "Was besagt die Formel **Doing ≠ Learning** für individualisierenden Unterricht?",
+   "hinten": "Bloße Handlungsaktivität führt nicht automatisch zu kognitiver Auseinandersetzung.",
+   "folie": 66
+  }
+ ],
+ "fragen": [
+  {
+   "id": "sb1-v10-f01",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Lehrerin Frau Meier teilt ihre dritte Klasse für eine Sachunterrichtsaufgabe in Vierergruppen ein. Lukas denkt sich: „Die Gruppe macht das schon, auf meinen Beitrag kommt es ohnehin nicht an“, und lehnt sich zurück. Welches Problem von Gruppenarbeit zeigt sich hier?",
+   "antworten": [
+    "Trittbrettfahrer-Effekt",
+    "Gimpel-Effekt",
+    "Status-Effekt",
+    "Soziales Faulenzen",
+    "Koordinationsschwierigkeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der Trittbrettfahrer-Effekt tritt auf, wenn ein Gruppenmitglied glaubt, der eigene Beitrag spiele für das Gesamtergebnis keine Rolle mehr. Soziales Faulenzen meint hingegen das Untertauchen in der Gruppe, weil die individuelle Anstrengung nicht bemerkt wird.",
+   "folie": 14
+  },
+  {
+   "id": "sb1-v10-f02",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "In einer Gruppenarbeit merkt Schülerin Anna, dass zwei Mitschüler überhaupt nichts zur Aufgabe beitragen. Sie beschließt: „Ich mache jetzt auch nichts mehr, ich bin doch nicht die Dumme, die für alle die Arbeit macht!“ Welcher Effekt liegt vor?",
+   "antworten": [
+    "Gimpel-Effekt",
+    "Status-Effekt",
+    "Trittbrettfahrer-Effekt",
+    "Soziales Faulenzen",
+    "Negative Interdependenz"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Gimpel-Effekt verringert jemand den eigenen Einsatz aus dem Gefühl heraus, nicht von den anderen Gruppenmitgliedern ausgenutzt werden zu wollen. Trittbrettfahren hingegen beschreibt das bewusste Sich-Verlassen auf die Arbeit anderer.",
+   "folie": 14
+  },
+  {
+   "id": "sb1-v10-f03",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Warum gelten rein disjunktive Aufgabenstellungen als ungeeignet für kooperative Lernformen?",
+   "antworten": [
+    "Weil die Gesamtaufgabe bereits durch den Beitrag eines einzigen Mitglieds gelöst werden kann.",
+    "Weil die Teilbeiträge der Gruppenmitglieder rechnerisch aufsummiert werden müssen.",
+    "Weil das Gruppenergebnis zwingend erst aus dem Zusammenspiel aller Beiträge entsteht.",
+    "Weil bei ihnen keine individuelle Leistungsprüfung im Anschluss möglich ist.",
+    "Weil sie prinzipiell nur im Klassenplenum unter direkter Anleitung bearbeitet werden dürfen."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Disjunktive Aufgaben erlauben es einer einzigen kompetenten Person, die Aufgabe allein zu lösen, wodurch die übrigen Gruppenmitglieder passiv bleiben können. Konjunktive Aufgaben hingegen erfordern zwingend das Zusammenwirken aller.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v10-f04",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Herr Becker verteilt für eine Gruppenarbeit zu Getreidearten je Gruppe vier verschiedene Infotexte. Jedes Kind erhält genau einen Text, der für die Gesamtaufgabe unentbehrlich ist. Durch welchen Mechanismus stellt Herr Becker hier positive Interdependenz her?",
+   "antworten": [
+    "Ressourcen",
+    "Gruppenidentität",
+    "Zielinterdependenz",
+    "Wettbewerb mit anderen Gruppen",
+    "Gruppenbelohnung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Indem jedes Mitglied nur einen Teil der nötigen Informationen bzw. Materialien besitzt und gegenseitiges Aushelfen zwingend ist, wird positive Interdependenz über Ressourcen erzeugt.",
+   "folie": 23
+  },
+  {
+   "id": "sb1-v10-f05",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was unterscheidet das Gruppenturnier (DeVries & Slavin, 1978) von der Gruppenrallye (Slavin, 1994)?",
+   "antworten": [
+    "Beim Gruppenturnier treten Lernende an homogenen Wettkampftischen gegeneinander an, während bei der Gruppenrallye ein individueller Wissenstest im Anschluss geschrieben wird.",
+    "Beim Gruppenturnier gibt es Experten- und Stammgruppen, bei der Gruppenrallye gibt es nur Partnerarbeit.",
+    "Die Gruppenrallye verlangt zwingend einen Rollenwechsel nach jedem Lesedurchgang, das Gruppenturnier nicht.",
+    "Beim Gruppenturnier erfolgt keine Auswertung der Teampunkte, sondern ausschließlich eine Einzelbewertung.",
+    "Die Gruppenrallye basiert auf negativer Interdependenz, das Gruppenturnier ausschließlich auf individueller Arbeit."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Gruppenturnier nutzt Wettkampftische mit homogenem Leistungsstand, bei denen Schüler aus verschiedenen Teams gegeneinander antreten; die Gruppenrallye schließt hingegen mit einem individuellen schriftlichen Test für alle ab.",
+   "folie": 30
+  },
+  {
+   "id": "sb1-v10-f06",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Frau Klein teilt die Klasse in Paare ein: Ein lesestärkeres Kind fungiert als „Trainer“, ein leseschwächeres als „Sportler“. Beide lesen synchron, korrigieren Lesefehler und tauschen später die Rollen. Welches Format kooperativen Lernens wird hier praktiziert?",
+   "antworten": [
+    "Peer-tutorielles Lernen (Lautlesetandem)",
+    "Konstruktive Kontroverse",
+    "Gruppenpuzzle",
+    "Gruppenrallye",
+    "Reziprokes Lehren und Lernen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Lautlesetandem ist eine Ausprägung des peer-tutoriellen Lernens in heterogenen Zweierteams mit den Rollen Trainer und Sportler.",
+   "folie": 32
+  },
+  {
+   "id": "sb1-v10-f07",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "In einer Unterrichtseinheit dürfen die Grundschulkinder frei entscheiden, in welcher Reihenfolge, mit welchem Partner und an welchem Ort im Klassenzimmer sie ihre Mathekartei bearbeiten. Die Aufgaben und Lernmaterialien sind jedoch starr vorgegeben. Welche Stufe der Öffnung nach Bohl & Kucharz (2010) ist hier realisiert?",
+   "antworten": [
+    "Organisatorische Öffnung",
+    "Methodische Öffnung",
+    "Inhaltliche Öffnung",
+    "Soziale Öffnung",
+    "Didaktische Öffnung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Wahl von Zeit, Raum, Sozialform und Reihenfolge fällt unter die organisatorische Öffnung (Stufe 1). Methodische Öffnung (Stufe 2) läge erst vor, wenn auch Lernwege und Materialien frei wählbar wären.",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v10-f08",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Zu Beginn einer Sachunterrichtseinheit lässt Herr Franke eine massive Eisenkugel und ein Holzbrettchen ins Wasser fallen. Danach zeigt er den Kindern ein Schiff aus Stahl und stellt die Frage: „Warum schwimmt ein riesiges Schiff aus Eisen, obwohl Eisen doch untergeht?“ Welche Problemsituation nach Aebli (1981) liegt vor?",
+   "antworten": [
+    "Widerspruchsproblem",
+    "Lückenproblem",
+    "Komplexitätsproblem",
+    "Disjunktives Problem",
+    "Organisatorisches Problem"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aebli beschreibt Phänomene, die den Erwartungen der Lernenden direkt widersprechen (wie das Schwimmen eines schweren Eisenschiffs), als Widerspruchsprobleme.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v10-f09",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welches Ergebnis zeigen bildungswissenschaftliche Studien zu reinen offenen Unterrichtsmethoden bezüglich Leistung und Motivation (z. B. Hattie, 2009; Giaconia & Hedges, 1982)?",
+   "antworten": [
+    "Sie zeigen eine positive Wirkung mittlerer Ausprägung auf Motivation, jedoch nur geringe Effekte auf die tatsächliche Leistung.",
+    "Sie führen zu extrem hohen Leistungszuwächsen bei gleichzeitig starkem Einbruch der Lernmotivation.",
+    "Sie bewirken weder auf kognitiver noch auf motivationaler Ebene messbare Veränderungen.",
+    "Sie erweisen sich konventionellem Unterricht in der Leistungsentwicklung durchweg als statistisch weit überlegen.",
+    "Sie verbessern ausschließlich komplexe Problemlösefähigkeiten, schaden aber dem Erwerb von Grundfertigkeiten drastisch."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Offene Methoden zeigen oft positive motivationale Effekte mittlerer Stärke, weisen jedoch nur geringe Wirkungen auf schulische Leistungen auf, wenn klare Strukturierung fehlt.",
+   "folie": 62
+  },
+  {
+   "id": "sb1-v10-f10",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Wie wird der Begriff „Adaptiver Unterricht“ nach Kunter & Trautwein (2026) bzw. Dumont (2019) im Hinblick auf Lenkung und Fokus charakterisiert?",
+   "antworten": [
+    "Der pädagogische Fokus liegt auf der dynamischen Anpassung an den aktuellen Lernstand bei sehr hoher lehrkraftseitiger Steuerung.",
+    "Der pädagogische Fokus liegt auf maximaler Selbstbestimmung bei vollständig fehlender Steuerung durch die Lehrkraft.",
+    "Der Fokus liegt primär auf der Interessenorientierung der Lernenden bei paritätischer Steuerung zwischen Lehrkraft und Kind.",
+    "Der Fokus liegt auf einheitlichen Lernzeitmodellen bei mittlerer Lenkung und geringer Selbstständigkeit.",
+    "Der pädagogische Fokus liegt auf freier Themenwahl bei rein organisatorischer Begleitung durch die Lehrkraft."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Adaptiver Unterricht passt das Angebot fortlaufend dynamisch an den diagnostizierten Lernstand an und erfordert eine sehr hohe (dynamische) Steuerung durch die Lehrperson.",
+   "folie": 43
+  },
+  {
+   "id": "sb1-v10-f11",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Im Sachunterricht basteln die Schülerinnen und Schüler aufwändige Papierhüte, während das eigentliche Thema „Wetter und Wasserkreislauf“ lautet. Die Lehrkraft stellt fest, dass inhaltlich kaum etwas gelernt wurde. Welcher didaktische Grundsatz aus der Kritik individualisierender Methoden trifft diesen Befund?",
+   "antworten": [
+    "Doing ≠ Learning: Handlungen ohne direkten Stoffbezug lenken von mentaler Aktivität ab.",
+    "Positive Interdependenz: Das Fehlen von Gruppenbelohnungen verhindert das Textverstehen.",
+    "Negative Interdependenz: Konkurrenz unter den Kindern führt zu mangelnder Sorgfalt.",
+    "Status-Effekt: Leistungsstarke Kinder haben die Aufgabenverteilung dominiert.",
+    "Gimpel-Effekt: Kinder verweigern die Bastelaufgabe aus Angst vor Benachteiligung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Unter „Doing ≠ Learning“ wird beschrieben, dass reine Verhaltensaktivität nicht mit mental-kognitiver Aktivierung gleichzusetzen ist und sachfremde Tätigkeiten vom Lernstoff ablenken.",
+   "folie": 66
+  },
+  {
+   "id": "sb1-v10-f12",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welche Erfinder bzw. Autoren werden dem Modell des Gruppenpuzzles (Jigsaw Classroom) zugeordnet?",
+   "antworten": [
+    "Aronson et al. (1978)",
+    "Slavin (1994)",
+    "Johnson & Johnson (2000)",
+    "Bruner (1961)",
+    "Aebli (1981)"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Gruppenpuzzle wurde von Aronson et al. (1978) entwickelt; Slavin entwickelte u. a. die Gruppenrallye und Johnson & Johnson die Konstruktive Kontroverse.",
+   "folie": 30
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v10-a01",
+   "vl": 10,
+   "text": "Gruppenarbeit und kooperatives Lernen bezeichnen in der Didaktik exakt denselben methodischen Ansatz.",
+   "wahr": false,
+   "erklaerung": "Gruppenarbeit ist lediglich eine Sozialform ohne feste Vorgaben zu Interaktion und Rollen; kooperatives Lernen beruht auf klaren Strukturen, Rollen und Verantwortlichkeiten.",
+   "folie": 15
+  },
+  {
+   "id": "sb1-v10-a02",
+   "vl": 10,
+   "text": "Bei additiven Aufgabenstellungen ergibt sich das Gruppenergebnis aus der Summe der einzelnen Beiträge aller Mitglieder.",
+   "wahr": true,
+   "erklaerung": "Additive Aufgaben summieren die Einzelleistungen aller Gruppenmitglieder auf und sind daher als echte Gruppenaufgaben geeignet.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v10-a03",
+   "vl": 10,
+   "text": "Die 'Seilschaft-Metapher' verdeutlicht das Prinzip der negativen Interdependenz.",
+   "wahr": false,
+   "erklaerung": "Die Seilschaft-Metapher veranschaulicht die positive Interdependenz: Der Einzelne erreicht den Gipfel nur, wenn es allen anderen auch gelingt.",
+   "folie": 20
+  },
+  {
+   "id": "sb1-v10-a04",
+   "vl": 10,
+   "text": "Positive Interdependenz kann unter anderem durch das gezielte Zuteilen unvollständiger Materialien (Ressourcen) geschaffen werden.",
+   "wahr": true,
+   "erklaerung": "Wenn jedes Gruppenmitglied nur Teilinformationen oder Teilmaterialien besitzt, sind alle zur Zusammenarbeit gezwungen.",
+   "folie": 23
+  },
+  {
+   "id": "sb1-v10-a05",
+   "vl": 10,
+   "text": "Kooperatives Lernen eignet sich laut empirischer Bildungsforschung ausdrücklich nicht für heterogene oder inklusive Lerngruppen.",
+   "wahr": false,
+   "erklaerung": "Empirische Studien (z. B. Büttner et al., 2012; Adl-Amini, 2022) belegen, dass gerade kooperative Tandems wie Peer Tutoring von Heterogenität profitieren.",
+   "folie": 38
+  },
+  {
+   "id": "sb1-v10-a06",
+   "vl": 10,
+   "text": "Beim Verfahren der Konstruktiven Kontroverse erarbeiten Zweierteams innerhalb einer Vierergruppe zunächst Pro- und Kontra-Argumente und wechseln danach die Positionen.",
+   "wahr": true,
+   "erklaerung": "Nach dem ersten Vortrag wechseln die Paare bewusst ihre Position, um danach einen gemeinsamen Standpunkt zu formulieren.",
+   "folie": 31
+  },
+  {
+   "id": "sb1-v10-a07",
+   "vl": 10,
+   "text": "Auf Stufe 3 der hierarchischen Öffnung nach Bohl & Kucharz (2010) sind lediglich Sozialform und Raum frei wählbar.",
+   "wahr": false,
+   "erklaerung": "Sozialform und Raum gehören zur Stufe 1 (Organisatorische Öffnung); Stufe 3 bezeichnet die inhaltliche Öffnung (Lerninhalte und Gegenstände wählbar).",
+   "folie": 46
+  },
+  {
+   "id": "sb1-v10-a08",
+   "vl": 10,
+   "text": "Entdeckendes Lernen führt nachweislich per se stets zu besseren Lernerfolgen als konventioneller Unterricht.",
+   "wahr": false,
+   "erklaerung": "Befunde (z. B. Mayer, 2004; Kirschner et al., 2006) zeigen, dass ungeführtes entdeckendes Lernen per se keine besseren Erfolge erzielt als konventioneller Unterricht.",
+   "folie": 62
+  },
+  {
+   "id": "sb1-v10-a09",
+   "vl": 10,
+   "text": "In der Unterrichtsstudie von Hardy et al. (2006) zeigte die Gruppe mit hoher Strukturierung und lehrkraftseitiger Unterstützung bessere Leistungen als jene mit geringer Strukturierung.",
+   "wahr": true,
+   "erklaerung": "Die Studie belegt, dass konstruktivistische Lernumgebungen bei hohem Scaffolding und strukturierender Begleitung signifikant wirksamer sind.",
+   "folie": "63–64"
+  },
+  {
+   "id": "sb1-v10-a10",
+   "vl": 10,
+   "text": "Individualisierender Unterricht setzt im Sinne der Reformpädagogik auf ein Laissez-Faire-Prinzip ohne intervenierende Steuerung der Lehrperson.",
+   "wahr": false,
+   "erklaerung": "Individualisierender Unterricht ist kein Laissez-Faire; die Lehrkraft agiert aktiv als strukturierender Moderator und bietet lernbegleitendes Scaffolding an.",
+   "folie": 65
+  },
+  {
+   "id": "sb1-v10-a11",
+   "vl": 10,
+   "text": "Der Begriff 'Wochenplan' bezeichnet einen schriftlich fixierten Plan über Pflicht-, Wahlpflicht- und Zusatzarbeiten für einen festgelegten Zeitraum.",
+   "wahr": true,
+   "erklaerung": "Genau so wird der Wochenplan definiert: schriftlich fixierte Aufgaben aus verschiedenen Lernbereichen, aufgeteilt in Pflicht- und Wahlanteile.",
+   "folie": 58
+  }
+ ],
+ "reihen": [
+  {
+   "id": "sb1-v10-r01",
+   "vl": 10,
+   "frage": "In welcher Reihenfolge laufen die vier Hauptphasen eines Gruppenturniers (DeVries & Slavin) nach dem Vorlesungsbeispiel ab?",
+   "schritte": [
+    "Aneignung des Wissens in Stammgruppen",
+    "Wettkampf an gemischten Wettkampftischen mit festen Rollen",
+    "Auswertung und Punkteaddition in der Stammgruppe samt Siegerehrung",
+    "Reflektion über Lernerfahrungen, Motivation und Probleme"
+   ],
+   "erklaerung": "Zuerst eignen sich die Schüler den Stoff in der Stammgruppe an, treten dann an Wettkampftischen gegeneinander an, kehren zur Punkteauswertung in die Stammgruppe zurück und reflektieren abschließend die Methode.",
+   "folie": "33–34"
+  },
+  {
+   "id": "sb1-v10-r02",
+   "vl": 10,
+   "frage": "Bringe die hierarchischen Stufen der Öffnung von Unterricht nach Bohl & Kucharz (2010) in die richtige Reihenfolge (von der niedrigsten zur anspruchsvollsten Stufe):",
+   "schritte": [
+    "Organisatorische Öffnung (Zeit, Raum, Sozialform, Reihenfolge wählbar)",
+    "Methodische Öffnung (Lernweg und Materialien wählbar)",
+    "Inhaltliche Öffnung (Lerninhalte und Gegenstände wählbar)",
+    "Soziale Öffnung (partizipative Unterrichtsgestaltung)"
+   ],
+   "erklaerung": "Das Stufenmodell baut hierarchisch auf: 1) Organisatorisch, 2) Methodisch, 3) Inhaltlich und 4) Sozial.",
+   "folie": 46
+  }
+ ]
+}
