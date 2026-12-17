@@ -1,37 +1,57 @@
 {
- "quelle": "8e815e2b5a164af2",
+ "quelle": "3f200205b49e7ef8",
  "art": 2,
- "erstellt": "2026-12-16",
+ "erstellt": "2026-12-17",
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
- "worum": "In der Sprachwissenschaft (Linguistik) untersuchen wir die kognitiven und gesellschaftlichen Grundlagen der menschlichen Sprache. Der Kurs gibt Erstsemestlern einen fundierten Überblick über das Fach, seine Methoden und Kernbereiche. Wir wandern schrittweise von den kleinsten Bausteinen (Laute und Schrift) über Wörter und Sätze bis hin zur Bedeutung und Sprachverwendung. Ziel ist es zu verstehen, wie das regelngeleitete Sprachsystem im Kopf aufgebaut ist und wie wir es im Alltag nutzen.",
- "faden": "Das Studium beginnt bei den kleinsten Einheiten: In Phonetik und Phonologie betrachten wir Sprachlaute und deren Systematik im Wort. Die Graphematik verknüpft diese Lautebene mit den geschriebenen Buchstaben. Darauf aufbauend erforscht die Morphologie, wie aus einzelnen Bausteinen ganze Wörter gebildet und flektiert werden. Schließlich nimmt die Syntax den Bau komplexer Sätze unter die Lupe und sortiert deren Bestandteile im topologischen Feldermodell.",
+ "worum": "Dieses Fach bietet eine fundierte Einführung in die wissenschaftliche Erforschung der menschlichen Sprache. Man lernt die grundlegenden Regelsysteme von der kleinsten Bausteineinheit bis hin zur komplexen Satzstruktur kennen. Dabei untersucht man Sprachlaute, Rechtschreibstrukturen, Wortbildungsprozesse und die Syntax des Deutschen. Ergänzend erfährt man, wie Sprache im Gehirn verarbeitet, im Alltag genutzt und historisch verändert wird.",
+ "faden": "Das Studium beginnt bei den kleinsten physikalischen Sprachlauten (Phonetik) und deren funktionaler Ordnung im Sprachsystem (Phonologie). Daraus baut die Graphematik auf, die erklärt, wie Lautstrukturen in Schriftsysteme übertragen werden. Anschließend widmet sich die Morphologie der Zusammensetzung von Wörtern aus kleineren Bedeutungseinheiten und deren Beugung. Auf der nächsthöheren Ebene behandelt die Syntax die Kombination von Wörtern zu Phrasen und vollständigen Sätzen. Den Abschluss bildet das topologische Feldermodell, das die genaue Anordnung der Satzglieder im deutschen Haupt- und Nebensatz systematisiert.",
  "themen": [
   {
-   "titel": "Grundlagen der Linguistik",
-   "erklaerung": "Die Linguistik ist die Wissenschaft von der natürlichen menschlichen Sprache. Nach de Saussure unterscheidet man das theoretische Sprachsystem, also die Regel- und Zeichenstruktur (Langue), vom konkreten Sprechakt einer Person (Parole) sowie der allgemeinen Sprachfähigkeit (Faculté de langage). Die generative Linguistik fragt gezielt nach den unbewussten Regeln im Geist (Sprachkompetenz). Eine vollständige Theorie muss drei Eigenschaften erklären: Erstens die Kreativität, da Sprecher unendlich viele neue Sätze bilden können. Zweitens den Systemcharakter, weil Sprache nach festen Regeln funktioniert. Drittens die Lernbarkeit, da Kinder das Regelsystem mühelos in wenigen Jahren erwerben. Verschiedene Teilbereiche beleuchten Sprache aus unterschiedlichen Blickwinkeln: Die Pragmalinguistik untersucht Sprachhandeln, die Soziolinguistik den sozialen Kontext, die Historische Linguistik den Laut- und Wortwandel, die Psycholinguistik den Spracherwerb und die Neurolinguistik die Verbeitung im Gehirn anhand von Störungen wie Aphasien. Die Kernbereiche reichen von Lauten bis hin zu komplexe Sätzen.",
-   "beispiel": "Wenn wir das neue Wort 'simsen' bilden und sofort richtigerweise 'du simst' sagen, nutzen wir unser implizites Sprachwissen.",
+   "titel": "Grundlagen der Linguistik und Sprachbegriff",
+   "erklaerung": "Die Linguistik ist die wissenschaftliche Erforschung der natürlichen menschlichen Sprache inklusive der Gebärdensprachen. Nach Ferdinand de Saussure unterscheidet man drei Ebenen: den angeborenen Sprachinstinkt, das abstrakte Regelwerk einer Einzelsprache und das konkrete Sprechen einer Person. Die allgemeine Sprachwissenschaft befasst sich mit Regeln und Mustern, die allen Sprachen gemein sind. Die generative Linguistik fragt gezielt, wie sprachliches Wissen im Geist repräsentiert ist und wie Kinder ein so komplexes System in wenigen Jahren erlernen. Jede Sprachtheorie muss drei zentrale Eigenschaften erklären: Kreativität, Systemcharakter und Lernbarkeit. Kreativität bedeutet, dass Menschen mit endlichen Mitteln unendlich viele neue Sätze bilden können. Der Systemcharakter verweist darauf, dass Sprache ein striktes Regelsystem bildet, welches von Sprechern unbewusst angewendet wird. Neben der Grammatik betrachten Nachbardisziplinen Sprache aus verschiedenen Blickwinkeln: Die Pragmalinguistik untersucht Sprachhandeln, die Soziolinguistik den Sprachgebrauch in sozialen Gruppen, die historische Linguistik den Laut- und Sprachwandel, die Psycholinguistik den Spracherwerb und die Neurolinguistik die neuronale Verarbeitung im Gehirn.",
+   "beispiel": "Ein Kind hört in seinen ersten Lebensjahren nie alle möglichen Sätze einer Sprache, kann aber trotzdem spontan völlig neue Sätze wie „Der blaue Bär fliegt zum Mond“ bilden.",
    "begriffe": [
     {
+     "begriff": "Linguistik",
+     "einfach": "Die Wissenschaft, die den Aufbau und Gebrauch der natürlichen menschlichen Sprache untersucht."
+    },
+    {
+     "begriff": "generative Linguistik",
+     "einfach": "Eine Sprachtheorie, die fragt, wie Sprachwissen im menschlichen Geist repräsentiert ist und erworben wird."
+    },
+    {
      "begriff": "Langue",
-     "einfach": "Das abstrakte System einer Einzelsprache mit seinen Zeichen und Regeln."
+     "einfach": "Das abstrakte Sprachsystem einer Einzelsprache mit all seinen Zeichen und Regeln."
     },
     {
      "begriff": "Parole",
-     "einfach": "Das konkrete Sprechen einer Person in einer konkreten Situation."
+     "einfach": "Der konkrete Sprechakt oder die individuelle Äußerung einer Person in einer Situation."
     },
     {
      "begriff": "Faculté de langage",
-     "einfach": "Die angeborene menschliche Fähigkeit, Sprache zu erlernen und zu nutzen."
+     "einfach": "Die biologisch angeborene menschliche Sprachfähigkeit."
     },
     {
-     "begriff": "Generative Linguistik",
-     "einfach": "Ein Sprachansatz, der untersucht, wie Sprachwissen im Geiste repräsentiert ist."
+     "begriff": "Pragmalinguistik",
+     "einfach": "Die Wissenschaft, die untersucht, was Menschen mit ihren Sprachhandlungen im Kontext bewirken."
     },
     {
-     "begriff": "Sprachkompetenz",
-     "einfach": "Das unbewusste, implizite Regelwissen der Sprecher über ihre Sprache."
+     "begriff": "Soziolinguistik",
+     "einfach": "Die Wissenschaft vom Sprachgebrauch in Abhängigkeit von sozialen Gruppen und Kontexten."
+    },
+    {
+     "begriff": "Historische Linguistik",
+     "einfach": "Die Teildisziplin, die den historischen Sprachwandel und die Herkunft von Wörtern erforscht."
+    },
+    {
+     "begriff": "Psycholinguistik",
+     "einfach": "Die Wissenschaft von den kognitiven Prozessen des Sprachverstehens und Spracherwerbs."
+    },
+    {
+     "begriff": "Neurolinguistik",
+     "einfach": "Die Wissenschaft, die die Verarbeitung von Sprache im menschlichen Gehirn untersucht."
     }
    ],
    "vorlesungen": [
@@ -39,29 +59,49 @@
    ]
   },
   {
-   "titel": "Phonetik",
-   "erklaerung": "Die Phonetik untersucht als eher naturwissenschaftliche Disziplin die physikalischen und körperlichen Eigenschaften der Sprachlaute. Sie unterteilt sich in drei Bereiche: artikulatorisch (Lautbildung im Körper), akustisch (Eigenschaften des Schalls) und auditiv (Wahrnehmung über das Ohr). Ein Laut entsteht durch Initiation (Luftstrom durch Ausatmen), Phonation (Stimmerzeugung durch Schwingungen der Stimmlippen an der Stimmritze, der Glottis) und Artikulation (Formung im Ansatzrohr oberhalb des Kehlkopfs). Das Internationales Phonetische Alphabet (IPA) nutzt eckige Klammern, um Laute eindeutig aufzuschreiben. Konsonanten entstehen durch eine Verengung oder einen Verschluss im Ansatzrohr und werden nach drei Merkmalen eingeteilt: Artikulationsort (wo verengt wird, z. B. bilabial an den Lippen oder alveolar am Zahndamm), Artikulationsart (wie die Luft behindert wird) und Stimmhaftigkeit (ob die Stimmlippen schwingen). Obstruenten behindern den Luftstrom stark, dazu gehören Plosive (Verschlusslaute) und Frikative (Reibelaute). Sonoranten wie Nasale oder Laterale sind rein klanghaft. Vokale entstehen bei offenem Ansatzrohr und werden über Zungenhöhe, Zungenlage, Lippenrundung und Gespanntheit bestimmt.",
-   "beispiel": "Beim Laut [p] in 'Post' schließen wir kurz beide Lippen (bilabialer Plosiv) ohne Schwingung der Stimmbänder.",
+   "titel": "Phonetik: Die Physik der Laute",
+   "erklaerung": "Die Phonetik untersucht die konkreten, messbaren physikalischen und körperlichen Eigenschaften menschlicher Sprachlaute. Sie unterteilt sich in drei Teilbereiche: die artikulatorische Phonetik (Lauterzeugung im Körper), die akustische Phonetik (Schallwellen) und die auditive Phonetik (Wahrnehmung im Ohr). Die Entstehung eines Lautes verläuft in drei Schritten: Initiation (Erzeugung des Luftstroms beim Ausatmen), Phonation (Erzeugung eines Grundtons durch die Stimmlippen in der Stimmritze) und Artikulation (Formung des Lautes im Ansatzrohr oberhalb des Kehlkopfs). Bewegliche Organe wie die Zunge heißen aktive Artikulatoren, unbewegliche wie die Zähne passive Artikulatoren. Man unterscheidet grundsätzlich Vokale, bei denen die Luft ungehindert ausströmt, von Konsonanten, bei denen Verengungen oder Verschlüsse gebildet werden. Konsonanten werden nach drei Parametern klassifiziert: Artikulationsort, Artikulationsart und Stimmhaftigkeit. Je nach Behinderung des Luftstroms unterscheidet man Geräuschlaute wie Plosive und Frikative von klangreichen Sonoranten wie Nasalen, Lateralen und Vibranten. Stimmhaftigkeit bedeutet, dass die Stimmlippen während der Lautbildung vibrieren. Zur exakten Darstellung von Lauten verwendet man das Internationales Phonetisches Alphabet, das Laute stets in eckige Klammern setzt.",
+   "beispiel": "Beim Aussprechen des Lautes [f] wird die untere Lippe an die oberen Schneidezähne gelegt, sodass ein Reibelaut ohne Stimmbandvibration entsteht.",
    "begriffe": [
     {
+     "begriff": "Phonetik",
+     "einfach": "Die Naturwissenschaft von den physikalischen und physiologischen Eigenschaften der Sprachlaute."
+    },
+    {
+     "begriff": "Initiation",
+     "einfach": "Die Erzeugung eines Luftstroms als Grundlage der Lautbildung."
+    },
+    {
+     "begriff": "Phonation",
+     "einfach": "Die Stimmgebung durch die Schwingung der Stimmlippen im Kehlkopf."
+    },
+    {
+     "begriff": "Artikulation",
+     "einfach": "Die Formung des Sprachschalls zu bestimmten Lauten im Mund- und Nasenraum."
+    },
+    {
      "begriff": "Glottis",
-     "einfach": "Die Stimmritze als Öffnung zwischen den Stimmlippen im Kehlkopf."
+     "einfach": "Die Stimmritze beziehungsweise die Öffnung zwischen den Stimmlippen im Kehlkopf."
     },
     {
      "begriff": "Ansatzrohr",
-     "einfach": "Der gesamte Luftweg oberhalb des Kehlkopfs inklusive Mund- und Nasenraum."
+     "einfach": "Der gesamte Hohlraum oberhalb des Kehlkopfs inklusive Mund- und Nasenraum."
     },
     {
      "begriff": "IPA",
-     "einfach": "Ein internationales Alphabet zur eindeutigen Notation von Sprachlauten in eckigen Klammern."
+     "einfach": "Ein internationales länderspezifisch unabhängiges Alphabet zur exakten phonetischen Transkription von Lauten."
     },
     {
      "begriff": "Obstruenten",
-     "einfach": "Laute wie Plosive und Frikative, bei deren Bildung Hemmnisse Geräusche erzeugen."
+     "einfach": "Konsonanten, bei denen der Luftstrom stark behindert wird und dadurch ein Geräusch entsteht."
     },
     {
      "begriff": "Sonoranten",
-     "einfach": "Klanghafte Laute wie Nasale und Vokale, die ohne Verengungsgeräusche gebildet werden."
+     "einfach": "Stimmhafte Konsonanten ohne Luftstau, die primär einen Klang erzeugen."
+    },
+    {
+     "begriff": "Phon",
+     "einfach": "Die kleinste im Sprachschall unterscheidbare physikalische Lauteinheit."
     }
    ],
    "vorlesungen": [
@@ -69,29 +109,49 @@
    ]
   },
   {
-   "titel": "Phonologie I",
-   "erklaerung": "Während die Phonetik konkrete Laute misst, betrachtet die Phonologie als geisteswissenschaftliche Disziplin die Funktion der Laute im Sprachsystem. Das Phon ist die kleinste im Schall unterscheidbare Einheit [ ] und das Phonem die kleinste bedeutungsunterscheidende Einheit / /. Mit einem Minimalpaar (zwei Wörter, die sich nur in einem einzigen Laut an derselben Stelle unterscheiden) testet man, ob Laute Phoneme sind. Unterscheiden sie keine Bedeutung, nennt man die Varianten Allophone. Kontextuelle Allophone sind komplementär verteilt: Wo der eine Laut steht, darf der andere nicht stehen (wie der Ich-Laut und Ach-Laut im Deutschen). Ein Phonem kann also als unterschiedliche Phone realisiert werden. Die Phonologie untersucht auch Prozesse bei der Lautverkettung: Elision ist der Wegfall von Lauten, Epenthese das Hinzufügen. Bei der Assimilation gleicht sich ein Laut dem Nachbarn an; dies geschieht regressiv (nach vorne gerichtet) oder progressiv (nach hinten gerichtet). Bei der Auslautverhärtung werden stimmhafte Obstruenten am Silbenende stimmlos gesprochen, weshalb man 'Hund' am Ende wie mit 't' spricht.",
-   "beispiel": "Die Wörter 'Wand' und 'Wald' bilden ein Minimalpaar und beweisen, dass /n/ und /l/ eigene Phoneme sind.",
+   "titel": "Phonologie I: Das Sprachsystem der Laute",
+   "erklaerung": "Im Gegensatz zur Phonetik untersucht die Phonologie die funktionale Rolle der Laute im abstrakten System einer Einzelsprache. Laute haben selbst keine eigene Bedeutung, können aber Bedeutungen voneinander unterscheiden. Ob zwei Laute bedeutungsunterscheidend sind, ermittelt man mit einem Minimalpaar: Zwei Wörter, die sich nur in einem einzigen Laut an derselben Position unterscheiden. Ist das der Fall, handelt es sich um Phoneme, die kleinste bedeutungsunterscheidende Einheit, welche in Schrägstriche gesetzt wird. Ein Phonem stellt eine funktionale Klasse verschiedener konkreter Phone dar. Varianten eines Phonems, die keine Bedeutungsveränderung bewirken, heißen Allophone. Stehen zwei Allophone nie an derselben Stelle im Wort, spricht man von komplementärer Verteilung, wie beim Ich-Laut und Ach-Laut im Deutschen. Phonologische Prozesse beschreiben systematische Lautveränderungen in der Sprache. Dazu zählen der Wegfall von Lauten, das Einfügen von Lauten sowie die Angleichung von Lauten an ihre Nachbarschaft. Ein zentraler Prozess im Deutschen ist die Auslautverhärtung, bei der stimmhafte Obstruenten am Silbenende ausnahmslos stimmlos ausgesprochen werden.",
+   "beispiel": "Die Wörter „Wand“ und „Wald“ bilden ein Minimalpaar, da sich nur die Laute [n] und [l] unterscheiden und dies eine neue Bedeutung erzeugt.",
    "begriffe": [
     {
+     "begriff": "Phonologie",
+     "einfach": "Die geisteswissenschaftliche Teildisziplin, die die Funktion von Lauten im Sprachsystem erforscht."
+    },
+    {
      "begriff": "Phonem",
-     "einfach": "Die kleinste bedeutungsunterscheidende Einheit einer Sprache in Schrägstrichen."
+     "einfach": "Die kleinste bedeutungsunterscheidende Einheit im System einer Sprache."
     },
     {
      "begriff": "Minimalpaar",
-     "einfach": "Zwei Wörter mit unterschiedlicher Bedeutung, die sich in genau einem Laut unterscheiden."
+     "einfach": "Zwei Wörter mit unterschiedlicher Bedeutung, die sich in genau einem Laut an derselben Stelle unterscheiden."
     },
     {
      "begriff": "Allophon",
-     "einfach": "Eine Aussprachevariante eines Phonems, die keine Bedeutung verändert."
+     "einfach": "Eine Aussprachevariante eines Phonems, die keine Bedeutungsänderung hervorruft."
+    },
+    {
+     "begriff": "Elision",
+     "einfach": "Der phonologische Prozess des Wegfalls eines oder mehrerer Laute."
+    },
+    {
+     "begriff": "Epenthese",
+     "einfach": "Der phonologische Prozess des Einfügens eines zusätzlichen Lautes in ein Wort."
     },
     {
      "begriff": "Assimilation",
-     "einfach": "Die Angleichung eines Lautes an die Eigenschaften eines benachbarten Lautes."
+     "einfach": "Die lautliche Angleichung eines Lautes an einen benachbarten Laut."
+    },
+    {
+     "begriff": "Dissimilation",
+     "einfach": "Der Prozess, durch den benachbarte ähnliche Laute unähnlicher gemacht werden."
+    },
+    {
+     "begriff": "Metathese",
+     "einfach": "Die Umstellung oder der Platztausch von Lauten innerhalb eines Wortes."
     },
     {
      "begriff": "Auslautverhärtung",
-     "einfach": "Der Prozess, dass stimmhafte Laute am Silbenende stimmlos gesprochen werden."
+     "einfach": "Der Prozess, bei dem stimmhafte Obstruenten am Ende einer Silbe stimmlos werden."
     }
    ],
    "vorlesungen": [
@@ -100,29 +160,49 @@
    ]
   },
   {
-   "titel": "Phonologie II: Die Silbe",
-   "erklaerung": "Die Silbe ist die kleinste suprasegmentale Sprecheinheit und dient als Rahmen für Regeln wie die Auslautverhärtung. Sie baut sich aus drei Teilen auf: Der Ansatz (Onset) bildet den Anfangsrand, der Nukleus den obligatorischen Silbenkern (meist ein Vokal) und die Koda den Endrand. Nukleus und Koda bilden zusammen den Reim. Nach Silbenregeln erfordert eine komplexe Koda einen einfachen Nukleus; eine Ausnahme bilden koronale Obstruenten [s, t]. Nach dem Prinzip der Ansatzmaximierung werden Konsonanten bevorzugt dem Ansatz der Folgesilbe zugeschlagen. Die Sonoritätsabfolgebeschränkung verlangt, dass die Klangfülle (Sonorität) zum Nukleus hin ansteigt und zur Koda hin abfällt. Betonte Silben müssen im Deutschen zwei Reimpositionen füllen. Bei der Ambisyllabizität (Silbengelenk) gehört ein Konsonant nach Kurzvokal gleichzeitig zur Koda der ersten und zum Ansatz der zweiten Silbe. Andere Sprachen weisen Abweichungen auf: Das Hawaiianische besitzt keine Kodas, während das Türkische Vokalharmonie zeigt.",
-   "beispiel": "Im Wort 'Kippe' bildet das [p] ein Silbengelenk, weil es beide Silben miteinander verbindet.",
+   "titel": "Phonologie II: Silbenstruktur und Prosodie",
+   "erklaerung": "Die Silbe ist die kleinste übergeordnete Sprecheinheit der Phonologie. Jede Silbe besteht aus festen Bausteinen: dem meist durch einen Vokal gebildeten Silbenkern, dem vorangehenden Anfangsrand und dem nachfolgenden Endrand. Silbenkern und Endrand bilden zusammen den Silbenreim. Die Sonoritätshierarchie regelt die Abfolge der Laute: Die Schallfülle muss von den Rändern der Silbe zum Silbenkern hin ansteigen und danach wieder abfallen. Reicht die Kapazität im Silbenkern nicht aus oder liegt ein ungespannter Kurzvokal vor, gelten strikte Regeln für die Komplexität des Endrands. Eine Besonderheit des Deutschen ist das Silbengelenk, auch Ambisyllabizität genannt. Dabei gehört ein Konsonant nach einem Kurzvokal phonologisch gleichzeitig zum Endrand der ersten und zum Anfangsrand der zweiten Silbe. Andere Sprachen weisen ganz eigene silbische Muster auf. Das Hawaiianische erlaubt beispielsweise prinzipfältig keine Konsonanten am Silbenende. Das Japanische wiederum misst Sprachrhythmus nicht primär in Silben, sondern in Moren als Gewichtseinheiten. Das Türkische nutzt das Prinzip der Vokalharmonie, bei dem sich nachfolgende Vokale an die Merkmale des vorangehenden Vokals anpassen.",
+   "beispiel": "Im Wort „Kippe“ bildet das [p] ein Silbengelenk, weil es die erste kurze Silbe schließt und die zweite beginnt.",
    "begriffe": [
     {
      "begriff": "Nukleus",
-     "einfach": "Der zwingend notwendige Kern einer Silbe, meist ein Vokal."
+     "einfach": "Der obligatorische Silbenkern, der meist aus einem Vokal oder sonoranten Laut besteht."
+    },
+    {
+     "begriff": "Ansatz",
+     "einfach": "Der am Anfang einer Silbe stehende Konsonant oder die Konsonantenverbindung."
+    },
+    {
+     "begriff": "Koda",
+     "einfach": "Der auf den Silbenkern folgende Konsonantenkomplex am Ende einer Silbe."
     },
     {
      "begriff": "Reim",
-     "einfach": "Die strukturelle Einheit einer Silbe, die aus Nukleus und Koda besteht."
+     "einfach": "Die strukturelle Einheit einer Silbe, die aus Silbenkern und Endrand besteht."
     },
     {
      "begriff": "Ansatzmaximierung",
-     "einfach": "Die Regel, nach der Konsonanten möglichst in den Anfang einer neuen Silbe gestellt werden."
+     "einfach": "Das Prinzip, Konsonanten bei der Silbentrennung bevorzugt dem Anfangsrand der Folgesilbe zuzuordnen."
     },
     {
      "begriff": "Sonoritätshierarchie",
-     "einfach": "Die Rangfolge von Lauten nach ihrer Klangfülle von Plosiven bis Vokalen."
+     "einfach": "Die Rangordnung von Lauten nach ihrer Wohlklang- und Schallfülle."
+    },
+    {
+     "begriff": "Sonoritätsabfolgebeschränkung",
+     "einfach": "Die Regel, dass die Schallfülle innerhalb einer Silbe zum Kern hin zu- und zum Ende hin abnehmen muss."
     },
     {
      "begriff": "Ambisyllabizität",
-     "einfach": "Das Phänomen, dass ein Konsonant als Silbengelenk zwei Silben zugleich angehört."
+     "einfach": "Das Phänomen, dass ein Konsonant gleichzeitig zwei angrenzenden Silben angehört."
+    },
+    {
+     "begriff": "More",
+     "einfach": "Eine phonologische Zeiteinheit zur Messung des Silbengewichts."
+    },
+    {
+     "begriff": "Vokalharmonie",
+     "einfach": "Ein phonologisches Prinzip, bei dem sich Vokale innerhalb eines Wortes in ihren Merkmalen angleichen."
     }
    ],
    "vorlesungen": [
@@ -130,29 +210,49 @@
    ]
   },
   {
-   "titel": "Graphematik",
-   "erklaerung": "Die Graphematik erforscht die Regularitäten des Schriftsystems, während die Orthographie die amtlich normierte Rechtschreibung festlegt. Das Verhältnis von Laut und Schrift erklären drei Hypothesen: Dependenz (Schrift ist sekundär), Autonomie (Schrift besitzt eigene Regeln) und Interdependenz (beide beeinflussen sich wechselseitig). Man unterscheidet logographische Schriftsysteme (Zeichen stehen für Begriffe) von phonographischen Schriftsystemen (Zeichen beziehen sich auf Laute). Das Graphem ist die kleinste bedeutungsunterscheidende Einheiten der Schrift < > und kann aus mehreren Buchstaben (Graphen) bestehen. Allographe sind deren Varianten. Da das Deutsche mehr Vokale als Vokalbuchstaben hat, nutzt die Schrift Prinzipien zur Vokallänge: Schärfung (Doppelkonsonanten bei Kurzvokal) und Dehnung (Dehnungs-h oder Verdopplung). Zudem wirken Schreibprinzipien: Das phonographische (Lautbezug), das morphologische (Schemakonstanz für verwandte Wörter) sowie das syntaktische (Großschreibung von Nomen).",
-   "beispiel": "Durch das morphologische Prinzip schreiben wir 'Kind' mit 'd', um die Verwandschaft zu 'Kinder' optisch zu wahren.",
+   "titel": "Graphematik: Das System der Schrift",
+   "erklaerung": "Die Graphematik untersucht die Systematik und die internen Regeln geschriebener Sprache. Davon unterscheidet man die Orthographie als von Institutionen festgelegte, verbindliche Norm des richtigen Schreibens. Zur Frage des Verhältnisses von Laut und Schrift gibt es drei Hypothesen: Die Dependenzhypothese sieht Schrift nur als sekundäres Abbild des Gesprochenen, die Autonomiehypothese betont eigenständige Schriftsystemregeln, und die Interdependenzhypothese geht von einer Wechselwirkung aus. Man unterscheidet logographische Schriftsysteme mit zeichenbasierten Konzepten von phonographischen Systemen mit Lautbezug. Phonographische Alphabetschriften können flach sein, wenn Schreibweise und Lautung weitgehend übereinstimmen, oder tief, wenn historische Lautveränderungen nicht nachgeholt wurden. Parallel zur Phonologie bildet das Graphem die kleinste bedeutungsunterscheidende Einheit der Schrift, nachweisbar durch Minimalpaare wie in den Wörtern Haus und Maus. Einzelne Buchstabenbelegungen heißen Graphe. Schriftliche Vokallängen werden im Deutschen durch Schärfung (Doppelkonsonanten nach Kurzvokalen) oder Dehnung (z. B. Dehnungs-h) angezeigt. Das Schreiben folgt zudem Prinzipien wie der morphologischen Schemakonstanz oder der syntaktischen Großschreibung von Nomen.",
+   "beispiel": "Dass wir „Kind“ mit „d“ am Ende schreiben, obwohl wir [t] sprechen, liegt am morphologischen Prinzip, da die Verwandtschaft zu „Kinder“ sichtbar bleiben soll.",
    "begriffe": [
     {
-     "begriff": "Graphem",
-     "einfach": "Die kleinste bedeutungsunterscheidende Einheit eines Schriftsystems in spitzen Klammern."
+     "begriff": "Graphematik",
+     "einfach": "Die wissenschaftliche Erforschung der Strukturen und Regularitäten von Schriftsystemen."
     },
     {
      "begriff": "Orthographie",
-     "einfach": "Die von staatlichen Stellen festgesetzte Norm zur korrekten Rechtschreibung."
+     "einfach": "Die amtlich festgelegte Normierung der Rechtschreibung einer Sprache."
     },
     {
-     "begriff": "Schemakonstanz",
-     "einfach": "Das morphologische Schreibprinzip, stammverwandte Wörter im Wortbild gleich zu halten."
+     "begriff": "Graph",
+     "einfach": "Das konkrete physische beziehungsweise visuelle Schriftzeichen auf der Buchstabenebene."
     },
     {
-     "begriff": "Schärfung",
-     "einfach": "Die Kennzeichnung eines kurzen Vokals durch nachfolgende Konsonantenverdopplung."
+     "begriff": "Graphem",
+     "einfach": "Die kleinste bedeutungsunterscheidende Einheit eines Schriftsystems, notiert in spitzen Klammern."
     },
     {
      "begriff": "Allograph",
-     "einfach": "Eine formale Variante eines Graphems, wie Groß- und Kleinbuchstaben."
+     "einfach": "Eine formale Ausprägungsvariante eines Graphems, wie Groß- und Kleinschreibung."
+    },
+    {
+     "begriff": "Schärfung",
+     "einfach": "Die orthographische Kennzeichnung eines kurzen Vokals durch nachfolgende Doppelkonsonanz."
+    },
+    {
+     "begriff": "Dehnung",
+     "einfach": "Die schriftliche Markierung der Vokallänge durch Zusätze wie das Dehnungs-h oder Vokalverdopplung."
+    },
+    {
+     "begriff": "phonographisch",
+     "einfach": "Ein Schriftsystem, dessen Zeichen sich direkt auf die gesprochene Lautung beziehen."
+    },
+    {
+     "begriff": "logographisch",
+     "einfach": "Ein Schriftsystem, dessen Zeichen ganze Begriffe oder Konzepte anstelle von Lauten repräsentieren."
+    },
+    {
+     "begriff": "Schemakonstanz",
+     "einfach": "Das morphologische Prinzip, stammverwandte Wörter trotz unterschiedlicher Aussprache gleich zu schreiben."
     }
    ],
    "vorlesungen": [
@@ -160,29 +260,49 @@
    ]
   },
   {
-   "titel": "Morphologie I: Grundlagen und Flexion",
-   "erklaerung": "Die Morphologie untersucht die innere Struktur von Wörtern. Ein Morphem ist die kleinste bedeutungstragende oder funktionale Einheit der Sprache { }, während das Morph deren konkrete Ausprägung ist. Allomorphe sind Varianten eines Morphems; fehlt ein Lautsegment trotz grammatischer Funktion, spricht man von einem Nullallomorph. Morpheme klassifiziert man nach Inhalts- und Funktionsmorphemen, nach Selbständigkeit in freie und gebundene Morpheme sowie nach ihrer Rolle (Stamm, Derivation, Flexion, Fugen). Die Flexion (Wortformbildung) passt Wörter syntaktisch an und ist kategorieerhaltend. Bei Nomina, Begleitern und Adjektiven heißt dies Deklination (Flexion nach Kasus, Numerus, Genus). Bei Verben spricht man von Konjugation (Flexion nach Person, Numerus, Tempus, Modus, Genus verbi). Werden verschiedene Grammatikmerkmale in einer einzigen Endung verschmolzen, nennt man das Fusion.",
-   "beispiel": "In der Verbform 'gehst' drückt die Endung '-st' durch Fusion gleichzeitig Person (2.), Numerus (Singular) und Tempus (Präsens) aus.",
+   "titel": "Morphologie I: Wörter und Morpheme",
+   "erklaerung": "Die Morphologie ist die Lehre von Aufbau, Struktur und innerer Bildung der Wörter. Ein Morphem ist die kleinste bedeutungstragende oder funktionale Einheit einer Sprache und wird in geschwungenen Klammern notiert. Die konkrete Realisierung eines Morphems im Wort nennt man Morph. Treten für ein Morphem verschiedene Ausprägungsvarianten auf, spricht man von Allomorphen. Ein Fehlen eines lautlichen Segments trotz grammatischer Funktion heißt Nullallomorph. Nach ihrem semantischen Gehalt trennt man Inhaltsmorpheme mit eigenständiger Bedeutung von Funktionsmorphemen mit rein grammatischer Aufgabe. Hinsichtlich der Selbständigkeit unterscheidet man freie Morpheme, die alleine als Wortform stehen können, von gebundenen Morphemen, die nur in Verbindung mit anderen Einheiten auftreten. Morphologische Prozesse gliedern sich prinzipiell in Flexion und Wortbildung. Die Flexion ist kategorieerhaltend; sie erzeugt lediglich neue Wortformen eines bestehenden Wortes innerhalb eines Flexionsparadigmas. Bei Hauptwörtern und Adjektiven spricht man von Deklination (Beugung nach Kasus, Numerus und Genus), bei Verben von Konjugation (Beugung nach Person, Numerus, Tempus, Modus und Genus verbi). Werden mehrere Merkmale durch eine einzige Endung ausgedrückt, liegt Fusion vor.",
+   "beispiel": "Das Wort „tanztest“ enthält die Morpheme {tanz} (Bedeutung), {te} (Vergangenheit) und {st} (2. Person Singular).",
    "begriffe": [
     {
+     "begriff": "Morphologie",
+     "einfach": "Die wissenschaftliche Lehre vom inneren Aufbau und der Struktur der Wörter."
+    },
+    {
      "begriff": "Morphem",
-     "einfach": "Die kleinste bedeutungstragende oder funktionale Einheit des Sprachsystems."
+     "einfach": "Die kleinste bedeutungstragende oder funktionstragende Einheit einer Sprache."
+    },
+    {
+     "begriff": "Morph",
+     "einfach": "Die konkrete lautliche oder schriftliche Realisierung eines Morphems."
     },
     {
      "begriff": "Nullallomorph",
-     "einfach": "Ein nicht hörbares oder geschriebenes Morphem, das dennoch eine grammatische Funktion erfüllt."
+     "einfach": "Ein nicht lautlich realisiertes Morphem, das dennoch eine grammatische Funktion erfüllt."
+    },
+    {
+     "begriff": "Inhaltsmorphem",
+     "einfach": "Ein Morphem mit eigenständiger lexikalischer Bedeutung."
+    },
+    {
+     "begriff": "Funktionsmorphem",
+     "einfach": "Ein Morphem, das primär grammatische Beziehungen im Satz ausdrückt."
     },
     {
      "begriff": "Flexion",
-     "einfach": "Die Abwandlung von Wörtern zur Anzeige von grammatischen Merkmalen ohne Wortartwechsel."
+     "einfach": "Die Abwandlung einer Wortform nach grammatischen Kategorien ohne Änderung der Wortart."
     },
     {
      "begriff": "Deklination",
-     "einfach": "Die Flexion von Substantiven, Adjektiven und Pronomen nach Kasus, Numerus und Genus."
+     "einfach": "Die Flexion von Substantiven, Adjektiven, Artikeln und Pronomen nach Kasus, Numerus und Genus."
+    },
+    {
+     "begriff": "Konjugation",
+     "einfach": "Die Flexion von Verben nach Person, Numerus, Tempus, Modus und Genus verbi."
     },
     {
      "begriff": "Fusion",
-     "einfach": "Das Verschmelzen mehrerer grammatischer Eigenschaften in einem einzigen Flexionsmarker."
+     "einfach": "Verschmelzung mehrerer grammatischer Merkmale in einem einzigen Flexionsmarker."
     }
    ],
    "vorlesungen": [
@@ -190,29 +310,49 @@
    ]
   },
   {
-   "titel": "Morphologie II: Wortbildung",
-   "erklaerung": "Die Wortbildung erzeugt neue Wörter (Lemmata) durch Komposition oder Derivation. Derivation nutzt Affixe zur Bildung neuer Lexikoneinträge, etwa Deverbativa aus Verben oder Deadjektiva aus Adjektiven. Erfolgt der Wortartwechsel ohne Affix, spricht man von Konversion. In der deutschen Wortbildung gilt die Right-Hand-Head-Rule: Der rechte Teil bildet den Kopf des Wortes und vererbt seine Eigenschaften (Wortart, Genus) auf das gesamte Wort (Kopfvererbungsprinzip und Projektion). Die Komposition verbindet freie Morpheme. Endozentrische Komposita enthalten ihren Bedeutungskern im Wort selbst. Man unterscheidet Determinativkomposita (erstes Glied bestimmt das zweite näher), Rektionskomposita (erstes Glied ist Objekt des zweiten) und Kopulativkomposita (beide Teile gleichrangig). Exozentrische Possessivkomposita besitzen ihren semantischen Kern außerhalb der Verbindung.",
-   "beispiel": "Beim Kompositum 'Haustür' bestimmt das erste Wort das zweite näher; die Tür ist der Kopf des Gesamtworts.",
+   "titel": "Morphologie II: Prozesse der Wortbildung",
+   "erklaerung": "Im Gegensatz zur Flexion erzeugt die Wortbildung neue eigenständige Wörter und Grundbegriffe (Lemmata). Die beiden Haupttypen der Wortbildung sind Komposition und Derivation. Bei der Komposition werden mehrere lexikalische Morpheme zu einem neuen Wort zusammengefügt. Bei der Derivation entstehen neue Wörter durch das Anfügen von Affixen an Stammmorpheme. Die Konversion wiederum wechselt die Wortart eines Stammes ohne sichtbares Affix. Die Kombination von Affixen unterliegt strengen Beschränkungen: Suffixe verlangen bestimmte Wortarten des Stammes wie Deverbativa von Verben oder Deadjektiva von Adjektiven. Die innere Struktur eines Wortes ist hierarchisch geordnet. Nach der Right-Hand-Head-Rule steht der grammatische Kopf im Deutschen immer rechts. Dieser vererbt seine grammatischen Eigenschaften wie Genus und Wortart über das Kopfvererbungsprinzip auf das gesamte Wortprodukt. Man unterscheidet endozentrische Komposita, bei denen das Gesamtwort eine Unterart des Rechten Elements bildet, von exozentrischen Komposita, deren Bedeutung außerhalb der Teilwörter liegt. Eine Sonderform bildet die Rektionskomposition, bei der das erste Wortglied als syntaktisches Objekt des zweiten fungiert.",
+   "beispiel": "Bei „Holztisch“ bestimmt das rechte Wort „Tisch“ als Kopf das männliche Genus und die Grundbedeutung, während „Holz“ das Material näher bestimmt.",
    "begriffe": [
     {
+     "begriff": "Wortbildung",
+     "einfach": "Das morphologische Verfahren zur Erzeugung neuer Wörter aus bestehenden Sprachbausteinen."
+    },
+    {
+     "begriff": "Komposition",
+     "einfach": "Die Wortbildungsmethode durch Verschmelzung mehrerer lexikalischer Stammbausteine."
+    },
+    {
      "begriff": "Derivation",
-     "einfach": "Die Ableitung eines neuen Lexems mithilfe von Affixen oder durch Konversion."
-    },
-    {
-     "begriff": "Right-Hand-Head-Rule",
-     "einfach": "Die Regel, dass das rechts stehende Element den grammatischen Kopf eines komplexen Wortes bildet."
-    },
-    {
-     "begriff": "Determinativkompositum",
-     "einfach": "Zusammengesetztes Wort, bei dem das erste Element den Kopf im zweiten Element näher bestimmt."
+     "einfach": "Die Bildung neuer Wörter durch das Hinzufügen von Ableitungssuffixen oder -präfixen."
     },
     {
      "begriff": "Konversion",
-     "einfach": "Der Wortartwechsel eines Wortes ohne den Einsatz von Ableitungssuffixen."
+     "einfach": "Der Wortartwechsel eines Wortstammes ohne den Einsatz eines Ableitungsaffixes."
     },
     {
-     "begriff": "Exozentrisch",
-     "einfach": "Wortbildungsprodukte, deren semantisches Zentrum außerhalb der eigentlichen Komponenten liegt."
+     "begriff": "Deverbativa",
+     "einfach": "Wortbildungsprodukte, die direkt aus einem Verb abgeleitet worden sind."
+    },
+    {
+     "begriff": "Deadjektiva",
+     "einfach": "Wortbildungsprodukte, die direkt aus einem Adjektiv abgeleitet worden sind."
+    },
+    {
+     "begriff": "Right-Hand-Head-Rule",
+     "einfach": "Die Regel, dass das am weitesten rechts stehende Element den grammatischen Kopf eines Wortes bildet."
+    },
+    {
+     "begriff": "Kopfvererbungsprinzip",
+     "einfach": "Die Übertragung der grammatischen Merkmale des Kopfes auf das gesamte komplexe Wort."
+    },
+    {
+     "begriff": "Determinativkomposition",
+     "einfach": "Ein Zusammenschluss, bei dem das Erstglied das Zweitglied inhaltlich näher bestimmt."
+    },
+    {
+     "begriff": "Rektionskomposition",
+     "einfach": "Ein Kompositum, bei dem der erste Bestandteil das Objekt des verblen zweiten Bestandteils bildet."
     }
    ],
    "vorlesungen": [
@@ -220,29 +360,49 @@
    ]
   },
   {
-   "titel": "Syntax I: Satzbau und Valenz",
-   "erklaerung": "Die Syntax ist das Regelsystem zur Bildung wohlgeformter Sätze aus kleineren Einheiten. Sätze bestehen aus Konstituenten (zusammengehörigen Wortgruppen), die sich durch Tests wie Pronominalisierung, Verschiebeprobe oder Koordination nachweisen lassen. Jede Phrase besitzt einen syntaktischen Kopf, der die Eigenschaften der Phrase bestimmt und ihre Verteilung (Distribution) im Satz steuert. Man teilt Phrasen nach ihrem Kopf ein (z. B. Nominal- oder Verbalphrase). Die Valenz beschreibt das Vermögen des Verbs (als Regens), bestimmte Leerstellen für Argumente (Dependens) im Satz einzufordern. Je nach Anzahl unterscheidet man nullwertige bis dreiwertige Verben. Während Argumente als Ergänzungen obligatorisch sind, stellen Modifikatoren (Angaben) optionale Zusatzinformationen dar, die beliebig hinzugefügt werden können.",
-   "beispiel": "Das Verb 'schenken' ist dreiwertig: Es verlangt ein Subjekt, ein direktes Objekt und ein indirektes Objekt.",
+   "titel": "Syntax I: Satzstruktur, Phrasen und Valenz",
+   "erklaerung": "Die Syntax ist die Lehre vom Satzbau und der korrekten Anordnung von Wörtern zu grammatischen Einheiten. Ein Satz ist keine ungeordnete Wortkette, sondern besitzt eine hierarchische Struktur aus einzelnen Bausteinen, den Konstituenten. Um zu testen, welche Wörter zusammen eine Konstituente bilden, nutzt man Konstituententests: den Ersetzungstest, den Topikalisierungstest vor das finite Verb oder den Fragetest. Jede eigenständige Konstituente enthält einen Kern, den syntaktischen Kopf. Dieser projiziert seine Wortarteneigenschaften auf die gesamte Phrase. So entsteht um ein Nomen eine Nominalphrase, um ein Verb eine Verbalphrase oder um eine Präposition eine Präpositionalphrase. Das Verb nimmt eine zentrale Rolle im Satzbau ein und bestimmt die Satzstruktur über seine Valenz. Die Valenz bezeichnet die Eigenschaft eines Wortes, eine bestimmte Anzahl von Leerstellen im Satz für andere Konstituenten zu fordern. Das fordernde Wort nennt man Regens, das abhängige Element Dependens. Man unterscheidet obligatorische Argumente, die vom Verb strikt verlangt werden, von optionalen Modifikatoren wie Adverbialen oder Attributen, die theoretisch beliebig hinzugefügt werden können.",
+   "beispiel": "Im Satz „Der Hund bellt laut“ fordert das einwertige Verb „bellt“ genau ein Argument als Subjekt, während „laut“ ein optionaler Modifikator ist.",
    "begriffe": [
     {
+     "begriff": "Syntax",
+     "einfach": "Das wissenschaftliche Regelsystem zur Bildung und Kombination von Wörtern zu wohlgeformten Sätzen."
+    },
+    {
      "begriff": "Konstituente",
-     "einfach": "Eine als Einheit zusammengehörende Wortgruppe innerhalb eines Satzes."
+     "einfach": "Eine als zusammengehörig nachgewiesene Wortgruppe mit einer syntaktischen Funktion im Satz."
+    },
+    {
+     "begriff": "Phrase",
+     "einfach": "Eine syntaktische Einflusseinheit, die von einem zentralen Kopf determiniert wird."
+    },
+    {
+     "begriff": "Distribution",
+     "einfach": "Das Vorkommen und die zulässige Verteilung von sprachlichen Einheiten in syntaktischen Umgebungen."
     },
     {
      "begriff": "Valenz",
-     "einfach": "Die Fähigkeit eines Wortes, andere Satzglieder strukturell an sich zu binden."
+     "einfach": "Die Fähigkeit eines Wortes, Ergänzungen an sich zu binden und Leerstellen im Satz zu öffnen."
     },
     {
      "begriff": "Regens",
-     "einfach": "Das steuernde Wort im Satz, das andere Elemente abhängend einfordert."
+     "einfach": "Das syntaktisch übergeordnete Wort, das Form und Kasus abhängiger Wörter festlegt."
     },
     {
-     "begriff": "Argument",
-     "einfach": "Eine grammatisch notwendige Ergänzung, die vom Regens gefordert wird."
+     "begriff": "Dependens",
+     "einfach": "Das von einem Regens syntaktisch abhängige Element im Satz."
     },
     {
-     "begriff": "Modifikator",
-     "einfach": "Eine freiwillige Angabe im Satz, die weggelassen oder ergänzt werden kann."
+     "begriff": "Argumente",
+     "einfach": "Ergänzungen im Satz, die vom Valenzraster eines Verbs zwingend gefordert werden."
+    },
+    {
+     "begriff": "Modifikatoren",
+     "einfach": "Freie und optionale Angaben oder Attribute, die dem Satz beliebig beigefügt werden können."
+    },
+    {
+     "begriff": "Topikalisierung",
+     "einfach": "Der Test, bei dem eine Wortgruppe an die erste Stelle vor das finite Verb geschoben wird."
     }
    ],
    "vorlesungen": [
@@ -250,100 +410,127 @@
    ]
   },
   {
-   "titel": "Syntax II: Feldermodell und Verbpositionen",
-   "erklaerung": "Neben der einfachen Valenz legt die qualitative Valenz fest, welche Kasus und thematischen Rollen die verlangten Argumente besetzen. Die Syntax untersucht ferner die Funktionen von Satzgliedern (Subjekt, Prädikat, Objekt, Adverbial und Attribut) sowie die Strukturen von Haupt- und Nebensätzen. Um den Bau deutscher Sätze zu beschreiben, nutzt man das topologische Feldermodell. Es unterteilt den Satz in fünf Bereiche: Vorfeld, linke Satzklammer, Mittelfeld, rechte Satzklammer und Nachfeld. Im deutschen Aussagesatz steht das finite Verb in der linken Satzklammer (Verbzweitstellung oder V2). Nicht-finite Verbformen oder Verbpartikeln besetzen die rechte Satzklammer. Das Vorfeld nimmt genau eine Konstituente vor dem finiten Verb auf. In Nebensätzen wandert das finite Verb an die rechte Satzklammer (Verbendstellung), während Entscheidungsfragen mit dem finiten Verb im Erststellungsverfahren (V1) beginnen.",
-   "beispiel": "Im Satz 'Gestern hat er ein Buch gelesen' steht 'hat' in der linken und 'gelesen' in der rechten Satzklammer.",
+   "titel": "Syntax II: Das topologische Feldermodell",
+   "erklaerung": "Neben der reinen Anzahl an Argumenten bestimmt die qualitative Valenz eines Verbs auch den verlangten Kasus sowie die zugewiesenen semantischen Rollen. Das topologische Feldermodell beschreibt die Abfolge und Positionierung der Satzglieder im deutschen Haupt- und Nebensatz. Ein deutscher Hauptsatz ist durch die sogenannte Satzklammer strukturiert: Die linke Satzklammer enthält das finite Verb, die rechte Satzklammer nimmt infinites Verbmaterial oder abgetrennte Verbzusätze auf. Zusammen teilen die Klammern den Satz in drei Abschnitte: das Vorfeld vor der linken Satzklammer, das Mittelfeld zwischen den Klammern und das Nachfeld hinter der rechten Satzklammer. Im Aussagesatz steht genau eine Konstituente im Vorfeld, was als Verbzweitstellung bezeichnet wird. Steht das finite Verb ganz am Anfang wie bei Entscheidungsfragen, spricht man von Verberststellung. Nebensätze weisen typischerweise eine Verbendstellung auf: Hier besetzt die einleitende Konjunktion die linke Satzklammer, während das verbale Element in der rechten Satzklammer am Ende des Satzes steht. Die Drach’schen Regeln zeigen, dass sich verschiedene Satztypen auf diese grundlegende Verbendstruktur zurückführen lassen.",
+   "beispiel": "Im Satz „Gestern hat Maria ein Buch gekauft“ steht „Gestern“ im Vorfeld, „hat“ in der linken Satzklammer, „Maria ein Buch“ im Mittelfeld und „gekauft“ in der rechten Satzklammer.",
    "begriffe": [
     {
+     "begriff": "qualitative Valenz",
+     "einfach": "Die Vorgabe eines Verbs bezüglich des Kasus und der semantischen Rollen seiner Ergänzungen."
+    },
+    {
      "begriff": "Vorfeld",
-     "einfach": "Der Bereich im topologischen Feldermodell, der genau vor dem finiten Verb steht."
+     "einfach": "Der Satzbereich im Feldermodell, der direkt vor dem finiten Verb steht."
     },
     {
-     "begriff": "Linke Satzklammer",
-     "einfach": "Die Position im Feldermodell, in der im Hauptsatz das finite Verb steht."
-    },
-    {
-     "begriff": "Rechte Satzklammer",
-     "einfach": "Die Position für nicht-finite Verbbestandteile oder das finite Verb im Nebensatz."
+     "begriff": "linke Satzklammer",
+     "einfach": "Die Position im Feldermodell, die im Hauptsatz vom finiten Verb besetzt wird."
     },
     {
      "begriff": "Mittelfeld",
-     "einfach": "Der Satzbereich, der von den beiden Satzklammern eingerahmt wird."
+     "einfach": "Der Bereich im Feldermodell, der zwischen der linken und rechten Satzklammer liegt."
+    },
+    {
+     "begriff": "rechte Satzklammer",
+     "einfach": "Die Position im Feldermodell für infinitives Verbmaterial, Partikeln oder das finite Verb im Nebensatz."
+    },
+    {
+     "begriff": "Nachfeld",
+     "einfach": "Der Satzbereich hinter der rechten Satzklammer, der häufig für ausgeklammerte Nebensätze genutzt wird."
     },
     {
      "begriff": "Verbzweitstellung",
-     "einfach": "Die typische Satzstruktur im deutschen Hauptsatz, bei der das finite Verb an Stelle zwei steht."
+     "einfach": "Die typische Verbstellung im deutschen Hauptaussagesatz mit dem finiten Verb an zweiter Stelle."
+    },
+    {
+     "begriff": "Verbendstellung",
+     "einfach": "Die typische Verbstellung in deutschen Nebensätzen, bei der das finite Verb am Satzende steht."
+    },
+    {
+     "begriff": "Verberststellung",
+     "einfach": "Die Verbstellung in Fragesätzen oder Imperativen mit dem finiten Verb an erster Stelle."
+    },
+    {
+     "begriff": "komplementäre Distribution",
+     "einfach": "Das gegenseitige Ausschließen zweier Elemente an derselben syntaktischen Position."
     }
    ],
    "vorlesungen": [
-    8,
     9
    ]
   }
  ],
  "merken": [
   {
-   "text": "Sprache ist ein unbewusstes Regelsystem im Kopf, das unendlich viele neue Sätze ermöglicht.",
+   "text": "Sprache ist ein Regel- und Zeichensystem, das auf kognitiven Prozessen beruht und sich historisch verändert.",
    "v": 1
   },
   {
-   "text": "Phonetik untersucht die physikalische Lautbildung, während Phonologie die bedeutungsunterscheidende Funktion von Lauten analysiert.",
+   "text": "Die generative Linguistik erklärt, dass Kinder Regeln erlernen und damit unendlich viele neue Sätze bilden können.",
+   "v": 1
+  },
+  {
+   "text": "Phonetik untersucht die physikalischen Eigenschaft von Lauten, während Phonologie deren Funktion im Sprachsystem analysiert.",
    "v": 2
   },
   {
-   "text": "Ein Minimalpaar beweist, dass zwei Laute Verschiedenheit in den Wortbedeutungen bewirken.",
+   "text": "Phone stehen in eckigen Klammern, Phoneme in Schrägstrichen und Grapheme in spitzen Klammern.",
+   "v": 2
+  },
+  {
+   "text": "Ein Minimalpaar weist nach, dass zwei Laute bedeutungsunterscheidende Phoneme einer Sprache sind.",
    "v": 3
   },
   {
-   "text": "Auslautverhärtung führt dazu, dass stimmhafte Obstruenten am Silbenende stimmlos gesprochen werden.",
+   "text": "Bei der Auslautverhärtung werden stimmhafte Obstruenten am Silbenende ausnahmslos stimmlos ausgesprochen.",
    "v": 3
   },
   {
-   "text": "Eine deutsche Silbe setzt sich aus den Bestandteilen Ansatz, Nukleus und Koda zusammen.",
+   "text": "Eine Silbe besteht strukturell aus Ansatz, Nukleus und Koda, wobei Nukleus und Koda zusammen den Reim bilden.",
    "v": 4
   },
   {
-   "text": "Die Sonorität eines Lautes steigt innerhalb der Silbe zum Kern hin an und fällt ab.",
+   "text": "Die Sonoritätshierarchie regelt, dass die Schallfülle innerhalb einer Silbe zum Nukleus hin zu- und zur Koda hin abnimmt.",
    "v": 4
   },
   {
-   "text": "Grapheme sind die kleinsten bedeutungsunterscheidenden Einheiten unseres Schriftsystems.",
+   "text": "Graphematik beschreibt die systematischen Regeln des Schriftsystems, Orthographie dagegen die verbindliche Schreibnorm.",
    "v": 5
   },
   {
-   "text": "Das morphologische Schreibprinzip sorgt für die Erhaltung desselben Stammbildes verwandter Wörter.",
+   "text": "Das morphologische Prinzip sorgt durch Schemakonstanz dafür, dass verwandte Wörter trotz verschiedener Lautung ähnlich geschrieben werden.",
    "v": 5
   },
   {
-   "text": "Ein Morphem bildet die kleinste bedeutungstragende oder funktionale Baueinheit einer Sprache.",
+   "text": "Ein Morphem ist die kleinste bedeutungstragende oder funktionstragende Einheit der Sprache.",
    "v": 6
   },
   {
-   "text": "Die Deklination flektiert Nomen und Adjektive, während die Konjugation Verben anpasst.",
+   "text": "Flexion erzeugt verschiedene Wortformen eines Lemma ohne Wortartwechsel, während Wortbildung neue Lemmata bildet.",
    "v": 6
   },
   {
-   "text": "Im Deutschen bestimmt das rechts stehende Element als Kopf die Grammatik des Gesamtworts.",
+   "text": "Nach der Right-Hand-Head-Rule steht der grammatische Kopf einer Wortbildung im Deutschen stets auf der rechten Seite.",
    "v": 7
   },
   {
-   "text": "Komposita verknüpfen Wörter, während Derivationen mithilfe von Affixen neue Wörter ableiten.",
+   "text": "Endozentrische Komposita enthalten ihren Bedeutungs- und Grammatikkern im Kopf, exozentrische Komposita sind kernlos.",
    "v": 7
   },
   {
-   "text": "Konstituententests zeigen, welche Wörter im Satz als zusammenhängende Einheiten agieren.",
+   "text": "Konstituenten sind kohärente Wortgruppen, die durch Tests wie Ersetzung, Topikalisierung oder Verschiebung nachgewiesen werden.",
    "v": 8
   },
   {
-   "text": "Die Valenz bestimmt, wie viele Ergänzungen ein Verb zwingend an sich bindet.",
+   "text": "Die Valenz des Verbs bestimmt als Regens, wie viele und welche Argumente im Satz stehen müssen.",
    "v": 8
   },
   {
-   "text": "Das topologische Feldermodell strukturiert deutsche Sätze über Vorfeld, Satzklammern und Mittelfeld.",
+   "text": "Im deutschen Hauptsatz bildet das Verb eine Satzklammer aus linker und rechter Satzklammer.",
    "v": 9
   },
   {
-   "text": "Im deutschen Hauptsatz steht das finite Verb in der linken Satzklammer an zweiter Stelle.",
+   "text": "Deutsche Hauptsätze weisen Verbzweitstellung auf, während abhängige Nebensätze typischerweise die Verbendstellung nutzen.",
    "v": 9
   }
  ]

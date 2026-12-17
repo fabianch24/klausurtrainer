@@ -1,0 +1,74 @@
+{
+ "quelle": "4e3bbfb78ebee2ed",
+ "art": 1,
+ "erstellt": "2026-12-17",
+ "modell": "gemini-3.6-flash",
+ "zweit": "cloudflare/gpt-oss-120b",
+ "entfernt": 1,
+ "abschnitte": [
+  {
+   "id": "u1",
+   "titel": "Geschichte des Kampfes für kulturelle Teilhabe und Repräsentation",
+   "kurz": "In diesem Abschnitt geht es darum, wie historisch um das Recht auf gesellschaftliche Mitsprache und Bildung gekämpft wurde. Früher hatten viele Gruppen wie Arbeiter oder Frauen kaum Zugang zu Kultur und Bildung. Das ist wichtig zu wissen, weil Inklusion, also der gleichberechtigte Zugang für alle Menschen, erst durch diese langen Kämpfe zum gesetzlichen Standard wurde.",
+   "beispiel": "Im 19. Jahrhundert gründeten Arbeiter eigene Vereine, um gemeinsam Lesen zu lernen und sich weiterzubilden.",
+   "begriffe": [
+    {
+     "begriff": "affirmative action",
+     "einfach": "Das bezeichnet gezielte Maßnahmen zur Förderung von Gruppen, die in der Gesellschaft benachteiligt werden."
+    },
+    {
+     "begriff": "Inklusionsparadigma",
+     "einfach": "Das ist das Grundprinzip, dass alle Menschen von Anfang an gleichberechtigt an der Gesellschaft teilhaben sollen."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "titel": "Machtkritische Perspektiven auf Kinder- und Jugendliteratur",
+   "kurz": "Hier wird beschrieben, dass viele Kinderbücher bestimmte Lebensrealitäten gar nicht zeigen oder voller Vorurteile sind. Beispielsweise fehlen oft arme Menschen oder Menschen mit Behinderungen vollständig. Für Lehrkräfte ist das wichtig, um Schulbücher kritisch auszuwählen und Klischees im Unterricht aufzudecken.",
+   "beispiel": "In einer Geschichte werden weibliche Figuren nur als ängstlich dargestellt und nicht-weiße Figuren werden als seltsam oder fremdartig beschrieben.",
+   "begriffe": [
+    {
+     "begriff": "Nicht-Repräsentation",
+     "einfach": "Das bedeutet, dass bestimmte gesellschaftliche Gruppen in Geschichten gar nicht vorkommen und somit unsichtbar gemacht werden."
+    },
+    {
+     "begriff": "Exotisierung",
+     "einfach": "Das ist die klischeehafte Darstellung von fremd wirkenden Menschen als übertrieben außergewöhnlich oder andersartig."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "titel": "Literaturdidaktische Ansätze & Kritisches Lesen",
+   "kurz": "In diesem Abschnitt werden zwei Methoden zum Umgang mit problematischen Büchern im Unterricht verglichen. Entweder man schließt solche Texte komplett aus oder man bringt den Kindern bei, diese kritisch zu hinterfragen. Das Ziel ist es, dass Schülerinnen und Schüler lernen, Texte nicht einfach unhinterfragt zu glauben.",
+   "beispiel": "Anstatt ein altes Buch mit veralteten Begriffen zu verbieten, liest die Klasse die Stelle gemeinsam und bespricht, warum diese Wörter heute verletztend sind.",
+   "begriffe": [
+    {
+     "begriff": "kritischen Lesen mit und gegen Texte",
+     "einfach": "Das ist eine Methode, bei der man den Inhalt eines Textes liest und gleichzeitig gesellschaftliche Ungerechtigkeiten im Text hinterfragt."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "titel": "Das Inklusions-Trilemma nach Boger",
+   "kurz": "Das Inklusions-Trilemma beschreibt drei pädagogische Ziele, die im Unterricht gleichzeitig wirken, aber oft im Konflikt zueinander stehen. Lehrkräfte wollen Unterschiede wahrnehmen, alle gleich behandeln und gleichzeitig starres Schubladendenken auflösen. Das ist wichtig zu verstehen, weil inklusiver Unterricht ein ständiges Abwägen dieser Ziele erfordert.",
+   "beispiel": "Eine Lehrkraft gibt einem Kind mit Sehsituation größeres Papier (Anerkennung von Differenz), gibt ihm aber dieselbe Schulnote wie allen anderen (Universalisierung von Gleichheit).",
+   "begriffe": [
+    {
+     "begriff": "Anerkennung von Differenz",
+     "einfach": "Das bedeutet, die individuellen Besonderheiten und Bedürfnisse von einzelnen Personen wahrzunehmen und wertzuschätzen."
+    },
+    {
+     "begriff": "Universalisierung von Gleichheit",
+     "einfach": "Das bedeutet, allen Menschen dieselben Rechte, Pflichten und Zugänge zu gewähren."
+    },
+    {
+     "begriff": "Dekonstruktion von Differenzkategorien",
+     "einfach": "Das beschreibt das bewusste Hinterfragen und Auflösen von starren gesellschaftlichen Einteilungen und Schubladen."
+    }
+   ]
+  }
+ ]
+}

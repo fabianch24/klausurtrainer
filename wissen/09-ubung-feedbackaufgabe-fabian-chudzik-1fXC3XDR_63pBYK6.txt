@@ -1,0 +1,67 @@
+# 09. Übung – Feedbackaufgabe (Fabian Chudzik).docx
+Pfad: G1 Arithmetik/Übungen/Übung 09
+Id: 1fXC3XDR_63pBYK6IUbMPKJ6z-dhh1Z3a
+## A1
+L1M-G1-A · Übung 09 · Feedbackaufgabe 2
+Aufgabe 2 – ABC-Zahlen
+a) Beispiele und Auffälligkeiten
+Ich wähle jeweils drei verschiedene Ziffern, bilde daraus die größte und die kleinste Zahl und ziehe die kleinere von der größeren ab.
+Ziffern
+größte Zahl
+kleinste Zahl
+Differenz
+6, 2, 7
+762
+267
+762 − 267 = 495
+8, 1, 4
+841
+148
+841 − 148 = 693
+9, 5, 1
+951
+159
+951 − 159 = 792
+5, 3, 0
+530
+035
+530 − 35 = 495
+Was mir an den Ergebnissen auffällt
+1. Die Zehnerziffer des Ergebnisses ist immer 9.
+2. Hunderterziffer und Einerziffer ergeben zusammen immer 9, zum Beispiel 4 + 5 bei 495 und 6 + 3 bei 693.
+3. Die mittlere Ziffer spielt keine Rolle. Es kommt nur auf den Abstand zwischen der größten und der kleinsten Ziffer an. Bei 7 und 2 ist der Abstand 5, bei 5 und 0 auch. Deshalb kommt beide Male 495 heraus.
+4. Alle Ergebnisse sind Vielfache von 99. 495 = 5 · 99, 693 = 7 · 99 und 792 = 8 · 99. Der Faktor ist genau der Abstand zwischen größter und kleinster Ziffer. Das erinnert an die ANNA-Zahlen aus der Vorlesung, wo das Ergebnis immer ein Vielfaches von 891 war.
+Warum das so ist
+Die größte Zahl hat die größte Ziffer vorne und die kleinste hinten. Bei der kleinsten Zahl ist es umgekehrt. Die mittlere Ziffer bleibt an derselben Stelle. Ich rechne das schriftlich in der Stellenwerttafel am Beispiel 762 − 267.
+H
+Z
+E
+762
+7
+6
+2
+− 267
+2
+6
+7
+Ergebnis
+4
+9
+5
+## A2
+Bei den Einern geht 2 − 7 nicht. Ich entbündle einen Zehner und rechne 12 − 7 = 5. Bei den Zehnern stehen jetzt nur noch 5, und 5 − 6 geht wieder nicht. Ich entbündle einen Hunderter und rechne 15 − 6 = 9. Bei den Hundertern bleiben 6 − 2 = 4.
+Das passiert bei jeder ABC-Zahl so. Weil oben bei den Einern die kleinste Ziffer steht, muss man dort immer entbündeln. Bei den Zehnern steht oben und unten dieselbe Ziffer. Nach dem Entbündeln fehlt oben eins, also muss man wieder entbündeln und erhält 10 − 1 = 9. Daher kommt die 9 in der Mitte. Bei den Hundertern steht der Abstand der beiden äußeren Ziffern minus 1, bei den Einern 10 minus der Abstand. Zusammen sind das immer 9.
+Mit dem Stellenwert geschrieben sieht es so aus. Die größte Ziffer heißt a, die mittlere b und die kleinste c.
+(100a + 10b + c) − (100c + 10b + a) = 100a − a + c − 100c = 99a − 99c = 99 · (a − c)
+Die Zehner heben sich weg. Übrig bleibt 99 mal den Abstand der äußeren Ziffern.
+Nur für dich (nicht Teil der Lösung): 4 Beispiele statt 3, damit das Paar 762 und 530 (beide 495) die Auffälligkeit 3 zeigt. Bei 035 steht die Null vorne, das ist laut Blatt erlaubt. Auffälligkeit 2 kann man auch so sagen: Die Quersumme ist immer 18. Alle Rechnungen habe ich nachgerechnet.
+b) Größtmögliches und kleinstmögliches Ergebnis
+Weil das Ergebnis immer 99 · (a − c) ist, muss ich nur den Abstand zwischen größter und kleinster Ziffer betrachten.
+Größtmögliches Ergebnis
+## A3
+Der Abstand ist am größten, wenn die größte Ziffer 9 und die kleinste 0 ist. Die mittlere Ziffer ist egal. Mit den Ziffern 9, 8 und 0 rechne ich 980 − 089 = 891. Das ist 9 · 99. Mit 9, 4 und 0 kommt genauso 940 − 049 = 891 heraus.
+Kleinstmögliches Ergebnis
+Der Abstand soll so klein wie möglich sein. Weil die drei Ziffern verschieden sein müssen, liegt die mittlere Ziffer zwischen den beiden anderen. Der Abstand von größter und kleinster Ziffer ist deshalb mindestens 2. Mit den Ziffern 2, 1 und 0 rechne ich 210 − 012 = 198. Das ist 2 · 99. Mit 5, 4 und 3 kommt genauso 543 − 345 = 198 heraus.
+Alle möglichen Ergebnisse liegen also zwischen 198 und 891. Es sind 198, 297, 396, 495, 594, 693, 792 und 891.
+Nur für dich (nicht Teil der Lösung): Wären gleiche Ziffern erlaubt, käme bei Abstand 1 auch 99 heraus (zum Beispiel 211 − 112) und bei gleichen Ziffern 0. Das schließt die Aufgabe mit „drei verschiedene Ziffern“ aus. Begriffe und Vorgehen nach Vorlesung 10 „Argumentieren, Begründen, Beweisen“ (14.12.2026), Folien 12 bis 16 (ANNA-Zahlen, Begründung an der Stellenwerttafel und in algebraischer Form). Abgabedatum geschätzt: Das Blatt nennt die Woche 12.01. bis 18.01., ich habe Di 12.01.2027 eingetragen. Bitte prüfen, falls deine Gruppe nach den Ferien erst später dran ist. Die Selbstkontrollaufgabe 1 ist nicht enthalten.
+Dieser Text ist eine Musterlösung zum Vergleichen. Er wurde mit dem KI-Assistenten Claude (Anthropic) erstellt.

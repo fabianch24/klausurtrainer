@@ -1,45 +1,41 @@
 {
- "quelle": "3ae1387cb1ca3a0f",
+ "quelle": "9ba83029eb96cea3",
  "art": 2,
- "erstellt": "2026-12-16",
+ "erstellt": "2026-12-17",
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
- "worum": "Dieses Fach beschäftigt sich damit, wie Grundschulkinder das Lesen erlernen, Texte verstehen und den Umgang mit Literatur sowie Medien entwickeln. Es verbindet theoretische Modelle mit konkreten Diagnosemethoden und Förderverfahren für den Deutschunterricht. Dabei werden sowol basale Fertigkeiten wie die Worterkennung als auch motivationale, soziale und literarästhetische Aspekte beleuchtet. Ziel ist es, angehende Lehrkräfte darauf vorzubereiten, Kinder individuell beim Schriftspracherwerb und der literarischen Bildung zu unterstützen.",
- "faden": "Das Fach beginnt mit den historischen und theoretischen Grundlagen der Fachdidaktik sowie den Modellvorstellungen von Lesekompetenz. Anschließend liegt der Fokus auf den grundlegenden, basalen Leseprozessen und der Leseflüssigkeit, die als Basis für das spätere Verstehen dienen. Daran anknüpfend wird untersucht, wie komplexe Sachtexte durch aktive Konstruktion verstanden werden und welche Rolle Vorwissen sowie Lesestrategien spielen. Danach weitet sich der Blick auf die Lesesozialisation, die Lesemotivation und die Einflüsse des sozialen Umfelds. Schließlich werden das literarische Lernen an Kinder- und Jugendliteratur – inklusive Bild-Text-Beziehungen – sowie die Entwicklung der mündlichen und schriftlichen Erzählkompetenz behandelt.",
+ "worum": "Dieses Fach beschäftigt sich damit, wie Grundschulkinder das Lesen erlernen, Texte verstehen und den Umgang mit Literatur sowie Medien entwickeln. Es verbindet psychologische Erkentnisse über basale Lesefertigkeiten mit literaturdidaktischen Modellen und motivationalen Grundlagen. Zudem werden Diagnostik, gezielte Förderverfahren und der Umgang mit Diversität im Deutschunterricht behandelt.",
+ "faden": "Das Fach gliedert sich von den theoretischen Grundlagen der Lese- und Literaturdidaktik hin zu konkreten Teilprozessen des Lesens. Nach einem historischen Überblick werden Modelle der Lesekompetenz vorgestellt, die als Basis für Diagnostik und Erziehung dienen. Darauf aufbauend werden basale Prozesse wie die Worterkennung, die Entwicklung von Leseflüssigkeit und das Verständnis von Sachtexten betrachtet. Über Fragen der Lesesozialisation und Lesemotivation schlägt die Vorlesung die Brücke zum literarischen Lernen, der Kinder- und Jugendliteratur sowie der Erzählkompetenz. Abschließend wird die gesellschaftliche und kulturelle Vielfalt im Unterricht thematisiert.",
  "themen": [
   {
    "titel": "Grundlagen und Modelle der Lesekompetenz",
-   "erklaerung": "Die Lese- und Literaturdidaktik hat sich historisch aus unterschiedlichen Traditionen wie den preußischen Reformen, der Debatte zwischen Hiecke und Wackernagel sowie der Volksschullehrerausbildung entwickelt. Heute gibt es vier zentrale Grundkonzeptionen: gegenstandsorientiert, kompetenzorientiert, machtkritisch und pragmatisch. Lesekompetenz wird als die Fähigkeit verstanden, mithilfe kognitiver, motivationaler und sozialer Bereitschaften variable Probleme auf der Grundlage schriftsprachlicher Texte zu lösen. Zur Beschreibung dieser Kompetenz existieren vier Modelltypen: Erwerbsmodelle beschreiben idealtypische Phasen vom präliteralen über den alphabetischen und orthographischen bis zum integrierten Lesen. Prozessmodelle stellen das Zusammenwirken kognitiver Teilleistungen dar, während Erziehungsmodelle wie das Mehrebenenmodell von Rosebrock und Nix die soziale Ebene, die Subjektebene und die Prozessebene verknüpfen. Messmodelle schließlich erfassen statistisch unterscheidbare Niveaus für Diagnosen und Bildungsmonitoring. Die Wissenschaft zeigt auf, dass regelmäßige Diagnostik notwendig ist, da Leseprobleme sonst leicht übersehen werden. Befunde der IGLU-Studie verdeutlichen diesen Bedarf, da ein erheblicher Teil der Viertklässler nicht ausreichend gut lesen kann.",
-   "beispiel": "Eine Lehrerin nutzt das Mehrebenenmodell, um zu verstehen, warum ein Kind Texte nicht versteht: Sie prüft nicht nur das Erkennen der Wörter auf der Prozessebene, sondern berücksichtigt auch die Motivation des Kindes auf der Subjektebene und die Unterstützung durch die Familie auf der sozialen Ebene.",
+   "erklaerung": "Die Lese- und Literaturdidaktik entwickelte sich aus historischen Strömungen wie den preußischen Reformen und einer seminaristischen Volksschullehrerausbildung. Lesen ist ein didaktisches Feld und umfasst vier Gegenwartskonfliktlinien: Gegenstandsorientierung, Kompetenzorientierung, machtkritische und pragmatische Ansätze. Lesekompetenz wird als Fähigkeit verstanden, schriftsprachliche Probleme kognitiv und motivational zu lösen. Zur Beschreibung existieren vier Modelltypen: Erwerbsmodelle, Prozessmodelle, Erziehungsmodelle und Messmodelle. Ein bekanntes Erwerbsmodell ist das Entwicklungsmodell von Klicpera et al., welches vom präliteralen Lesen über die alphabetische und orthographische Phase bis zur integrierten Phase führt. Das Mehrebenenmodell von Rosebrock und Nix teilt den Leseakt in eine soziale Ebene, eine Subjektebene und eine Prozessebene ein. Diagnostik ist essenziell, da Leseprobleme sonst unerkannt bleiben. Befunde wie IGLU zeigen, dass etwa ein Viertel der Viertklässler nicht ausreichend gut liest.",
+   "beispiel": "Ein Kind in der alphabetischen Phase liest ein Wort Buchstabe für Buchstabe mühsam lautierend vor, anstatt es als Ganzes auf einen Blick zu erkennen.",
    "begriffe": [
     {
      "begriff": "Lesekompetenz",
-     "einfach": "Die Fähigkeit, gedruckte Texte zu verstehen und zu nutzen, um eigene Ziele zu erreichen und Probleme zu lösen."
+     "einfach": "Die Fähigkeit und Bereitschaft, schriftsprachliche Texte erfolgreich zu verstehen und zu nutzen."
     },
     {
      "begriff": "Erwerbsmodell",
-     "einfach": "Ein Modell, das den Leselernprozess in typische Phasen oder Entwicklungsstufen unterteilt."
+     "einfach": "Ein Modell, das den Leselernprozess in typische Phasen unterteilt."
     },
     {
      "begriff": "Prozessmodell",
-     "einfach": "Ein Modell, das alle im Gehirn ablaufenden Teilleistungen beim Lesen und deren Zusammenwirken beschreibt."
+     "einfach": "Ein Modell, das alle gedanklichen Teilleistungen beim Lesen beschreibt."
     },
     {
      "begriff": "Erziehungsmodell",
-     "einfach": "Ein Modell, das erklärt, unter welchen persönlichen und sozialen Bedingungen jemand Lesekompetenz erwirbt."
+     "einfach": "Ein Modell, das die persönlichen und sozialen Bedingungen des Leselernens erklärt."
     },
     {
      "begriff": "Messmodell",
-     "einfach": "Ein statistisches Modell zur Messung von Leseleistungen, das den Vergleich mit Durchschnittswerten ermöglicht."
+     "einfach": "Ein statistisches Modell zur Feststellung von Leistungsniveaus und Vergleichswerten."
     },
     {
      "begriff": "Mehrebenenmodell der Lesekompetenz",
-     "einfach": "Ein Erziehungsmodell, das den Leseakt auf Prozess-, Subjekt- und sozialer Ebene beschreibt."
-    },
-    {
-     "begriff": "IGLU",
-     "einfach": "Eine internationale Grundschul-Lese-Untersuchung, die regelmäßig das Lesevermögen von Viertklässlern misst."
+     "einfach": "Ein Modell von Rosebrock und Nix, das Prozesse, Subjekt und soziales Umfeld verbindet."
     }
    ],
    "vorlesungen": [
@@ -48,41 +44,33 @@
    ]
   },
   {
-   "titel": "Basales Lesen und Blicksteuerung",
-   "erklaerung": "Das basale Lesen umfasst die grundlegenden kognitiven Vorgaenge beim Erlesen von Wörtern. Das Dual Cascaded Route Model erklärt, dass Wörter entweder direkt über den Sichtwortschatz als bekanntes Schriftbild oder indirekt über die Graphem-Phonem-Korrespondenz, also das Übersetzen von Buchstaben in Laute, erlesen werden. Nach dem Simple View of Reading entsteht Leseverstehen aus dem Zusammenspiel von Decodierfähigkeit und Hörverstehen. Schwierigkeiten auf dieser Ebene zeigen sich etwa durch eine schwache phonologische Bewusstheit, bei der das Erkennen von Sprachstrukturen wie Silben schwerfällt, oder durch Probleme beim schnellen Wortabruf und silbischen Lesen. Bei Leseanfängern und schwachen Lesern zeigt sich eine typische Blicksteuerung: Die Augen machen nur kleine Sakkaden, verweilen in häufigen Fixationen lange auf einzelnen Buchstaben und führen viele Regressionen durch, springen also im Text zurück. Flussige Leser führen diese Augenbewegungen unbewusst und schneller aus. Zur Feststellung von Förderbedarfen auf der basalen Ebene dienen Diagnoseverfahren wie der ZLT-II, der TEPHOBE-R oder AiDe-L in KOMPASS. Zur Förderung eignen sich evidenzbasierte Programme wie das Würzburger Sprachtraining für die phonologische Bewusstheit, Lautarium für Buchstabenerkennung und Graphem-Phonem-Korrespondenz oder PotsBlitz für das Silbenlesen.",
-   "beispiel": "Ein Zweitklässler stockt bei jedem Buchstaben des Wortes 'Blume' und blickt mehrfach im Wort zurück; die Lehrkraft setzt ein Silbentraining wie PotsBlitz ein, damit er die Silben 'Blu-' und '-me' als Ganze erkennt.",
+   "titel": "Basale Leseprozesse und ihre Diagnostik",
+   "erklaerung": "Basale Leseprozesse betreffen das Erkennen und Entschlüsseln von einzelnen Wörtern. Das Dual Cascaded Route Model erklärt, dass Wörter entweder direkt über den Sichtwortschatz oder indirekt über die Graphem-Phonem-Korrespondenz, also die Zuordnung von Buchstaben zu Lauten, erlesen werden. Ein weiteres Modell ist die Simple View of Reading, die Leseverstehen aus Decodierfähigkeit und Hörverstehen zusammensetzt. Probleme entstehen häufig durch eine schwache phonologische Bewusstheit, das ist die Einsicht in die Lautstruktur der Sprache, oder durch langsamen Wortabruf. Bei schwachen Lesenden unterscheidet sich die Blicksteuerung: Sie machen kleine Sakkaden, also kurze Augensprünge, sowie viele Fixationen, also Blickeinstellungen, und Regressionen, was Rücksprünge im Text bedeutet. Zur Diagnose dienen Verfahren wie der ZLT-II oder TEPHOBE-R. Zur wirksamen Förderung werden Lautarium, PotsBlitz oder das Würzburger Sprachtraining eingesetzt.",
+   "beispiel": "Beim Lesen springt das Auge eines Kindes mehrfach im Wort zurück, weil es die Buchstaben-Laut-Zuordnung nicht auf Anhieb abrufen kann.",
    "begriffe": [
     {
      "begriff": "Dual Cascaded Route Model",
-     "einfach": "Ein Modell, das erklärt, dass man Wörter entweder direkt über ein inneres Wortlexikon oder Buchstabe für Buchstabe erliest."
+     "einfach": "Ein Modell, das das Lesen über einen direkten Sichtweg und einen indirekten Lautweg erklärt."
     },
     {
      "begriff": "Sichtwortschatz",
-     "einfach": "Die Gesamtheit der gedruckten Wörter, die ein Leser auf einen Blick ohne Buchstabieren sofort erkennt."
+     "einfach": "Die Gesamtheit der Wörter, die beim Lesen sofort auf einen Blick erkannt werden."
     },
     {
      "begriff": "Graphem-Phonem-Korrespondenz (GPK)",
-     "einfach": "Die Zuordnung von geschriebenen Buchstaben (Graphemen) zu den passenden Lauten (Phonemen)."
-    },
-    {
-     "begriff": "Simple View of Reading",
-     "einfach": "Ein Modell, das Leseverstehen vereinfacht als Produkt aus der Fähigkeit Wörter zu decodieren und dem Hörverstehen erklärt."
+     "einfach": "Die genaue Regel für die Zuordnung von geschriebenen Buchstaben zu gesprochenen Lauten."
     },
     {
      "begriff": "phonologische Bewusstheit",
-     "einfach": "Die Einsicht in die Lautstruktur der Sprache, wie das Erkennen von Reimen, Silben oder Einzellauten."
+     "einfach": "Die Fähigkeit, die lautlichen Einheiten der Sprache wie Silben oder Anlaute zu erkennen."
     },
     {
      "begriff": "Sakkaden",
-     "einfach": "Die schnellen, sprunghaften Augenbewegungen von einem Fixationspunkt zum nächsten beim Lesen."
-    },
-    {
-     "begriff": "Fixationen",
-     "einfach": "Die kurzen Stopps der Augen auf einem Wort oder Buchstabenteil, bei denen Information aufgenommen wird."
+     "einfach": "Die schnellen Ruckbewegungen der Augen beim Zeilenlesen."
     },
     {
      "begriff": "Regressionen",
-     "einfach": "Das rückwärtsgerichtete Ausführen von Augenbewegungen im Text, um bereits überflogene Stellen erneut zu lesen."
+     "einfach": "Die rückwärtsgerichteten Blicke im Text beim Lesen."
     }
    ],
    "vorlesungen": [
@@ -90,113 +78,64 @@
    ]
   },
   {
-   "titel": "Leseflüssigkeit und Lesbarkeit",
-   "erklaerung": "Leseflüssigkeit ist eine wichtige Brücke zwischen basaler Worterkennung und dem eigentlichen Textverstehen. Sie setzt sich aus den drei Dimensionen Lesegeschwindigkeit, Lesegenauigkeit mit maximal fünf Verlesungen pro 100 Wörter und Prosodie, also der sinngebenden Betonung, zusammen. Flüssiges Lesen wird stark durch den Wortüberlegenheitseffekt begünstigt, bei dem bekannte Wörter durch ein eingeprägtes Schriftbild als Ganzes verarbeitet werden. Fehlt die Flüssigkeit, wird der Arbeitsspeicher blockiert, sodass kaum Kapazität für das Inhaltsverständnis bleibt. Die Messung kann standardisiert über Screens wie das Salzburger Lese-Screening zur Ermittlung eines Lesequotienten erfolgen oder informell über ein Lautleseprotokoll. Für das Training sind Vielleseverfahren wie freies stilles Lesen bei schwächeren Lesenden kaum wirksam, während Lautleseverfahren deutliche Effekte zeigen. Lautleseverfahren basieren auf dem Prinzip von Wiederholung, Vorbild, Kontrolle und Korrektur, wie es etwa beim Lautlesetandem angewendet wird. Zudem spielt die Lesbarkeit von Texten eine Rolle, die durch Oberflächenmerkmale wie Wortlänge, Satzlänge und lexikalische Frequenz bestimmt wird. Formeln wie der Lesbarkeitsindex LIX helfen dabei, Texte einzuschätzen und für den Unterricht gezielt zu vereinfachen oder lexikalisch vorentlasten.",
-   "beispiel": "Zwei Kinder lesen im Lautlesetandem gemeinsam einen Text laut vor: Der stärkere 'Trainer' liest mit, korrigiert sanft Verlesungen des 'Sportlers' und gibt das passende Lesetempo vor.",
+   "titel": "Leseflüssigkeit und Textverständlichkeit",
+   "erklaerung": "Leseflüssigkeit setzt sich nach Rasinski aus den drei Dimensionen Geschwindigkeit, Genauigkeit und Prosodie, was die sinngebende Betonung meint, zusammen. Sie bildet eine wichtige Brücke zum Verstehen, da durch den Wortüberlegenheitseffekt Wörter als Einheiten verarbeitet werden und kognitive Ressourcen frei werden. Diagnostisch unterscheidet man standardisierte Screenings wie das Salzburger Lese-Screening vom informellen Lautleseprotokoll. Zur Förderung sind Vielleseverfahren bei schwachen Lesenden kaum wirksam, weshalb Lautleseverfahren wie das Lautlesetandem bevorzugt werden. Das Verstehen von Sachtexten ist ein aktiver Konstruktionsprozess, der stark vom Vorwissen abhängt. Zur Erläuterung von Schwierigkeiten stehen sich strategietheoretische Ansätze und wissenstheoretische Konzepte wie das Core Curriculum gegenüber. Die Textverständlichkeit hängt zudem von Oberflächenmerkmalen wie der Wortlänge ab, die durch den LIX, den Lesbarkeitsindex, gemessen werden können.",
+   "beispiel": "Zwei Kinder lesen im Lautlesetandem gemeinsam laut einen Text, wobei der Stärkere als Tutor korrigierend unterstützt.",
    "begriffe": [
     {
-     "begriff": "Leseflüssigkeit",
-     "einfach": "Das mühelose, ausreichend schnelle, genaue und betont vorgetragene Lesen eines Textes."
-    },
-    {
      "begriff": "Prosodie",
-     "einfach": "Die Sprachmelodie, Rhythmus und Betonung beim laut Vorlesen eines Textes."
+     "einfach": "Die sprachliche Betonung, Rhythmus und Satzmelodie beim Vorlesen."
     },
     {
      "begriff": "Wortüberlegenheitseffekt",
-     "einfach": "Das Phänomen, dass Einzelbuchstaben schneller erkannt werden, wenn sie in einem bekannten Wort stehen."
-    },
-    {
-     "begriff": "Lautleseprotokoll",
-     "einfach": "Ein informelles Diagnoseverfahren, bei dem Verlesungen und Tempo während des laut Vorlesens mitnotiert werden."
+     "einfach": "Das Phänomen, dass bekannte Wörter als Ganzes schneller erkannt werden als einzelne Buchstaben."
     },
     {
      "begriff": "Lautlesetandem",
-     "einfach": "Eine Fördermethode, bei der ein stärkerer und ein schwächerer Schüler gemeinsam synchron denselben Text laut lesen."
-    },
-    {
-     "begriff": "Lesbarkeit",
-     "einfach": "Die sprachliche Schwierigkeit eines Textes, gemessen an Wortlänge, Satzbau und Wortschatz."
-    },
-    {
-     "begriff": "LIX",
-     "einfach": "Ein Lesbarkeitsindex, der die Komplexität eines Textes anhand der Satzlänge und dem Anteil langer Wörter errechnet."
-    }
-   ],
-   "vorlesungen": [
-    4
-   ]
-  },
-  {
-   "titel": "Textverstehen und Textverständlichkeit",
-   "erklaerung": "Textverstehen ist kein passives Aufnehmen, sondern ein aktiver Konstruktionsprozess im Kopf der Lesenden. Das Experiment von Bransford und Johnson zeigt eindrücklich, dass die Aktivierung von Vorwissen vor dem Lesen – etwa durch ein Thema oder eine Überschrift – das Textverstehen nahezu verdoppelt. Um Verstehensschwierigkeiten zu erklären, existieren zwei theoretische Ansätze. Der strategietheoretische Ansatz geht davon aus, dass kognitive und metakognitive Lesestrategien trainiert werden müssen; allerdings kann die Leistung bei der ersten Nutzung durch ein Motivationstal abfallen oder nur starres deklaratives Wissen erzeugen, wenn Vorbilder wie beim reziproken Lehren fehlen. Der wissenstheoretische Ansatz nach Willingham und Lovette betont dagegen, dass Strategien das fehlende Sachwissen nicht ersetzen können. Dieser Ansatz fordert ein Core Curriculum zum systematischen Wissensaufbau, wenngleich empirische Studien an Core-Knowledge-Schulen auch methodisch kritisiert werden. Neben dem Leser bestimmt die Textverständlichkeit den Erfolg. Nach Sander und Rosebrock hängt diese von sechs Faktoren ab: der Lesbarkeit der Oberfläche, den Anforderungen an die lokale Kohärenz zwischen einzelnen Sätzen, der globalen Kohärenz für das Gesamtverständnis, den Superstrukturen als Textgattungsmuster, den Darstellungsintentionen des Autors sowie der subjektiven Zugänglichkeit für das Kind.",
-   "beispiel": "Vor dem Lesen eines Sachtextes über Wüstentiere betrachtet die Klasse Fotos von Kamelem und bespricht deren Eigenschaften, damit das Vorwissen aktiviert wird und die Sätze im Text besser verknüpft werden können.",
-   "begriffe": [
-    {
-     "begriff": "Konstruktionsprozess",
-     "einfach": "Der meint, dass der Leser den Sinn eines Textes durch die aktive Verknüpfung von Textaussagen mit eigenem Vorwissen erst im Kopf aufbaut."
-    },
-    {
-     "begriff": "Motivationstal",
-     "einfach": "Ein vorübergehender Rückgang der Leseleistung, der auftritt, wenn eine neue Lesestrategie noch ungewohnt ist und Anstrengung kostet."
-    },
-    {
-     "begriff": "reziprokes Lehren",
-     "einfach": "Eine Unterrichtsmethode, bei der Lehrkraft und Kinder wechselseitig in Kleingruppen die Rolle des Gesprächsführers bei der Anwendung von Lesestrategien übernehmen."
+     "einfach": "Ein Förderverfahren, bei dem ein stärkerer und ein schwächerer Schüler gemeinsam laut lesen."
     },
     {
      "begriff": "Core Curriculum",
-     "einfach": "Ein fest gelegter Lehrplan, der gezielt ein grundlegendes Sach- und Orientierungswissen über Schuljahre hinweg kumulativ aufbaut."
+     "einfach": "Ein Lehrplanansatz, der auf den gezielten Aufbau von festem Vorwissen setzt."
     },
     {
-     "begriff": "lokale Kohärenz",
-     "einfach": "Der inhaltliche Zusammenhang und die sinnvolle Verknüpfung zwischen aufeinanderfolgenden Wörtern und Sätzen."
-    },
-    {
-     "begriff": "globale Kohärenz",
-     "einfach": "Das Erfassen des roten Fadens und des Gesamtzusammenhangs über den gesamten Text hinweg."
-    },
-    {
-     "begriff": "Superstrukturen",
-     "einfach": "Das typische Gliederungsschema oder der gedankliche Aufbau einer bestimmten Textgattung, wie etwa bei Märchen oder Berichten."
+     "begriff": "LIX",
+     "einfach": "Ein Messwert zur Berechnung der sprachlichen Schwierigkeit eines Textes."
     }
    ],
    "vorlesungen": [
+    4,
     5
    ]
   },
   {
    "titel": "Lesesozialisation und Lesemotivation",
-   "erklaerung": "Die Entwicklung zum Leser vollzieht sich in Sozialisationsprozessen, die in Mediensozialisation, literarische Sozialisation und Lesesozialisation unterteilt werden. Diese Prozesse wirken auf der Makro-Ebene der Gesellschaft, der Meso-Ebene von Familie, Peergroup und Schule sowie der Mikro-Ebene des Individuums. Nach Pierre Bourdieu prägt das in der Familie erstandene kulturelle Kapital als inkorporierter Habitus die Chancen beim Leseerwerb; herkunftsbedingte Unterschiede werden dadurch oft verschleiert. Zudem existieren geschlechtsspezifische Unterschiede bei Lesemenge und Stoffauswahl. Für das Lesen selbst ist die Lesemotivation entscheidend, welche sich im Erwartungs-Wert-Modell nach Möller und Schiefele in intrinsische und extrinsische Motivation gliedert. Der sogenannte Engelskreis beschreibt, wie ein positives Selbstkonzept, Lesenwollen, vieles Lesen und gutes Lesenkönnen einander gegenseitig verstärken. Reine Leseanimationsverfahren werben zwar für Bücher, beinhalten aber selbst kein Lesen und bergen das Risiko eines naiven Motivationsverständnisses. Vielleseverfahren wie Sustained Silent Reading bieten freie Lektüre, zeigen aber bei schwachen Lesenden kaum Effekte auf die Leseflüssigkeit. Untersuchungen zu Programmen wie ANTOLIN zeigen zudem, dass extrinsische Kontrollen die intrinsische Genussorientierung überlagern können.",
-   "beispiel": "Ein Junge liest zu Hause viel, weil seine Eltern abends regelmäßig vorlesen; durch diese Vorbilder und positive Rückmeldungen entwickelt er aus eigener Motivation ein hohes Selbstkonzept als Leser.",
+   "erklaerung": "Die Aneignung des Lesens erfolgt im Rahmen der Sozialisation, die auf der Makro-Ebene der Gesellschaft, der Meso-Ebene von Familie und Schule sowie der Mikro-Ebene des Individuums stattfindet. Nach Pierre Bourdieu prägen ungleiche Kapitalformen und der Habitus, also das gelernte Verhaltensmuster einer Person, den beiläufigen Erwerb von Lesepraktiken. Die Lesemotivation wird im Erwartungs-Wert-Modell erklärt und kann intrinsisch, das heißt aus eigenem Interesse, oder extrinsisch, also durch äußere Anreize, sein. Der Engelskreis beschreibt dabei die positive Wechselwirkung zwischen Lesekönnen, Leselust und Lesehäufigkeit. Leseanimationsverfahren werben nur für das Lesen, während Vielleseverfahren wie SSR, also freie stille Lesezeit, selbstständiges Lesen beinhalten. Studien wie zu Antolin zeigen jedoch, dass äußere Kontrolle die intrinsische Motivation überlagern kann.",
+   "beispiel": "Ein Kind liest zu Hause viele Bücher, weil seine Eltern ihm täglich vorlesen und eine große Hausbibliothek vorhanden ist.",
    "begriffe": [
     {
      "begriff": "Lesesozialisation",
-     "einfach": "Der Prozess, durch den ein Mensch in einer Kultur die Faehigkeiten, Werte und Gewohnheiten rund um das Lesen erwirbt."
+     "einfach": "Der langfristige Prozess der Einstellungs- und Verhaltensbildung gegenüber dem Lesen."
     },
     {
      "begriff": "Habitus",
-     "einfach": "Die durch soziale Prägung erworbenen Denk-, Handlungs- und Wahrnehmungsmuster eines Menschen nach Bourdieu."
+     "einfach": "Das durch soziale Herkunft geprägte Gesamterscheinungs- und Verhaltensmuster eines Menschen."
     },
     {
      "begriff": "Erwartungs-Wert-Modell",
-     "einfach": "Ein Modell, das Motivation aus der Erwartung, eine Aufgabe zu schaffen, und dem zugeschriebenen Wert dieser Aufgabe erklärt."
+     "einfach": "Ein Modell, das Motivation aus Erfolgserwartung und persönlichem Wert einer Aufgabe erklärt."
     },
     {
      "begriff": "Engelskreis",
-     "einfach": "Ein positiver Verstärkungskreislauf, bei dem hohe Motivation zu mehr Lesen und dadurch zu besserer Leseleistung führt."
+     "einfach": "Der sich selbst verstärkende Kreislauf aus Motivation, vielm Lesen und besserer Leseleistung."
     },
     {
-     "begriff": "intrinsische Lesemotivation",
-     "einfach": "Der Antrieb zu lesen, der aus eigenem Interesse an der Sache oder Freude am Lesen selbst entsteht."
+     "begriff": "Leseanimation",
+     "einfach": "Aktionen, die zum Lesen anregen sollen, ohne dass zwingend selbst gelesen wird."
     },
     {
-     "begriff": "Leseanimationsverfahren",
-     "einfach": "Aktionen oder Methoden, die Lust aufs Lesen machen sollen, ohne dass dabei direkt ein Text gelesen wird."
-    },
-    {
-     "begriff": "Sustained Silent Reading (SSR)",
-     "einfach": "Eine Unterrichtszeit, in der alle Kinder über einen festen Zeitraum hinweg ungestört für sich einen selbst gewählten Text still lesen."
+     "begriff": "SSR",
+     "einfach": "Eine Unterrichtszeit, in der Kinder ungestört eine selbst gewählte Lektüre leise lesen."
     }
    ],
    "vorlesungen": [
@@ -205,36 +144,28 @@
   },
   {
    "titel": "Literarisches Lernen und Kinderliteratur",
-   "erklaerung": "Literarisches Lernen geht über rein verständnisorientiertes Lesen hinaus und umfasst nach Spinner zehn zentrale Aspekte, darunter das Ausbilden von Vorstellungsvermögen, das Erkennen symbolischer Bedeutungen und die subjektive Beteiligung. Im Gegensatz zu einem reinen Können im Kompetenzdiskurs betont das Konzept der Stolperkompetenz nach Freudenberg die Bereitschaft, sich von ungewohnter Sprache irritieren zu lassen. Zur Überprüfung der Fähigkeit, Erfundenes zu verstehen, dient die Diagnostik des Fiktionsverstehens. Hierbei werden intradiegetische Ebene, extradiegetische Ebene, paratextuelle Merkmale und Prototypen von Geschichten abgefragt. Das Arbeitsfeld der Kinder- und Jugendliteratur wird nach Ewers in faktische, intentionale und originäre KJL eingeteilt. Als Symbolsystem ist KJL häufig multimodal aufgebaut, etwa in Bilderbüchern durch ein Zusammenspiel von Bild und Text. Nach Staiger existieren verschiedene Dimensionen von Bilderbüchern, wobei die Text-Bild-Relationen symmetrisch, komplementär, erweiternd, kontrapunktisch oder kontradiktorisch sein können. Im Handlungssystem der KJL nach Rosebrock erfüllt die Literatur thematisch-didaktische, ästhetisch-didaktische und leseanimatorisch-didaktische Funktionen.",
-   "beispiel": "Beim Betrachten eines Bilderbuchs bemerken die Kinder, dass der Text ein friedliches Fest beschreibt, das Bild aber ein herannahendes Unwetter zeigt; durch diese kontrapunktische Text-Bild-Relation erleben sie literarisches Lernen.",
+   "erklaerung": "Literarisches Lernen geht über das reine Textverstehen hinaus und beinhaltet nach Spinner zehn Aspekte, wie das Erschließen symbolischer Bedeutungen oder die Vorstellungsbildung. Im Gegensatz zum reinen Kompetenzdiskurs fordert das Konzept der Stolperkompetenz die Bereitschaft zur Irritation durch Literatur. Zur Diagnose des Fiktionsverstehens werden intradiegetische, extradiegetische und paratextuelle Fragen genutzt, um das Verständnis erfundener Welten zu prüfen. Die Kinder- und Jugendliteratur (KJL) unterscheidet sich in faktische, intentionale und originäre KJL. Als Symbolsystem ist KJL oft multimodal und nutzt hybridisierte Genres. Speziell beim Bilderbuch spielen nach Staiger verschiedene Text-Bild-Relationen eine Rolle, etwa symmetrische, komplementäre, kontrapunktische oder kontradiktorische Verhältnisse, bei denen Text und Bild gegensätzliche Informationen transportieren.",
+   "beispiel": "Im Bilderbuch steht im Text 'Ein ruhiger Tag', während das Bild ein völlig verwüstetes Zimmer zeigt.",
    "begriffe": [
     {
      "begriff": "Literarisches Lernen",
-     "einfach": "Der Prozess, bei dem Kinder Fähigkeiten erwerben, um literarische und künstlerische Texte in ihrer Besonderheit zu verstehen."
+     "einfach": "Der Erwerb von Fähigkeiten zur Erschließung und zum Genuss literarischer Kunstwerke."
     },
     {
      "begriff": "Stolperkompetenz",
-     "einfach": "Die Fähigkeit und Bereitschaft, sich durch unerwartete oder ungewöhnliche Stellen in Texten irritieren zu lassen."
+     "einfach": "Die Fähigkeit, sich durch unerwartete oder Fremde Elemente in Texten verunsichern zu lassen."
     },
     {
      "begriff": "Fiktionsverstehen",
-     "einfach": "Das Erkennen und Unterscheiden zwischen erfundenen, fiktionalen Welten und der tatsächlichen Wirklichkeit."
+     "einfach": "Das Erkennen des Unterschieds zwischen erfundenen Geschichten und der realen Wirklichkeit."
     },
     {
      "begriff": "originäre KJL",
-     "einfach": "Literatur, die von Autoren speziell für Kinder und Jugendliche geschrieben und in entsprechenden Verlagen veröffentlicht wurde."
+     "einfach": "Literatur, die speziell für Kinder verfasst und von entsprechenden Verlagen publiziert wurde."
     },
     {
-     "begriff": "multimodal",
-     "einfach": "Die Kombination verschiedener Darstellungsformen wie Sprache, Bild und Typografie in einem Medium."
-    },
-    {
-     "begriff": "Text-Bild-Relationen",
-     "einfach": "Das spezifische Verhältnis und Wechselspiel zwischen der geschriebenen Sprache und den Illustrationen in einem Buch."
-    },
-    {
-     "begriff": "kontrapunktisch",
-     "einfach": "Eine Beziehung zwischen Text und Bild, bei der beide Medien gegensätzliche oder widersprüchliche Aussagen transportieren."
+     "begriff": "Text-Bild-Relation",
+     "einfach": "Das spezifische Zusammenspiel und Verhältnis zwischen geschriebenem Text und Illustration."
     }
    ],
    "vorlesungen": [
@@ -243,67 +174,52 @@
    ]
   },
   {
-   "titel": "Erzählkompetenz und ihre Entwicklung",
-   "erklaerung": "Das Erzählen lässt sich nach Ehlich in einen alltagssprachlichen Sinn wie Berichten oder Erklären und einen fachsprachlichen Sinn unterscheiden. Im engeren Sinn erfordert eine Erzählung ein erzählwürdiges Ereignis mit einer Komplikation, einem Planbruch oder einer Pointe. Die mündliche Erzählkompetenz entwickelt sich von formelhaften Äußerungen im Vorschulalter über chronologisch gereihte Geschichten zu Beginn der Grundschule bis hin zu adressatenorientierten Erzählungen mit klarer Exposition und Höhepunkt am Ende der Grundschulzeit. Bei der schriftlichen Erzählkompetenz unterscheiden Boueke und Augst vier Stufen: Die isoliert-enumerative Stufe zeigt unverbundene Einzelelemente in Ich-Form. Die linear-sequenzielle Stufe reiht Ereignisse chronologisch mit viel 'und dann' aneinander. Die kontrastiv-diskontinuierliche Stufe weist einen klaren Planbruch auf. Die evaluativ-involvierende Stufe schließlich nutzt Rahmen, Szenen, Präteritum und Dialoge zur adressatengerechten Gestaltung. Diagnostisch lässt sich die Erzählfähigkeit mit Instrumenten wie DOBINE anhand geskripteter Interaktionen beobachten. Im Unterricht erweisen sich klassische Erzählkreise oft wegen des Rollenkonflikts der Lehrkraft als wenig förderlich, weshalb prozessorientierte Peer-Förderungen und das Erforschen von Schreibkriterien bevorzugt werden sollten.",
-   "beispiel": "Ein Viertklässler überarbeitet seine Geschichte und ersetzt Aneinanderreihungen wie 'und dann' durch Dialoge in der Vergangensheitsform, womit er die evaluativ-involvierende Stufe der schriftlichen Erzählkompetenz zeigt.",
+   "titel": "Erzählkompetenz und Diversität",
+   "erklaerung": "Erzählen im fachsprachlichen Sinn nach Ehlich ist die Wiedergabe eines erzählwürdigen Ereignisses mit Komplikation oder Planbruch. Die mündliche Erzählkompetenz entwickelt sich von unstrukturierten Äußerungen im Vorschulalter hin zu adressatenorientierten Geschichten am Ende der Grundschulzeit. Die schriftliche Erzählkompetenz verläuft nach Boueke und Augst über vier Stufen: isoliert-enumerativ, linear-sequenziell, kontrastiv-diskontinuierlich und evaluativ-involvierend. Zur Diagnose dient beispielsweise das Videoinstrument DOBINE. Zudem erfordert heterogener Unterricht eine intersektionale Perspektive auf Machtkategorien wie race, class, body und gender. Machtkritik an KJL bemängelt Nicht-Repräsentation und stereotype Darstellungen. Das Inklusions-Trilemma nach Boger zeigt die Spannungen zwischen der Anerkennung von Differenz, der Universalisierung von Gleichheit und der Dekonstruktion von Differenzkategorien auf.",
+   "beispiel": "Ein Kind schreibt eine Geschichte, die auf Stufe 4 eingestuft wird, weil sie eine Pointe, wörtliche Rede und klare Einleitungen enthält.",
    "begriffe": [
     {
-     "begriff": "Erzählung",
-     "einfach": "Die sprachliche Darstellung eines zurückliegenden oder erdachten Ereignisses, das durch eine besondere Komplikation gekennzeichnet ist."
-    },
-    {
-     "begriff": "Planbruch",
-     "einfach": "Ein unerwartetes Ereignis oder Hindernis im Handlungsverlauf einer Geschichte, das vom ursprünglichen Vorhaben abweicht."
-    },
-    {
-     "begriff": "isoliert-enumerative Stufe",
-     "einfach": "Die erste Entwicklungsstufe des Schreibens, bei der Ereignisse ohne Zusammenhang und ohne Höhepunkte aufgezählt werden."
-    },
-    {
-     "begriff": "linear-sequenzielle Stufe",
-     "einfach": "Eine Stufe der Schreibentwicklung, bei der Geschehnisse zeitlich nacheinander mit einfachen Bindewörtern aneinandergeweht werden."
-    },
-    {
-     "begriff": "evaluativ-involvierende Stufe",
-     "einfach": "Die ausgereifte Stufe des Erzählens mit lebendiger Ausgestaltung, Dialogen, Pointe und klarer Zuhörerorientierung."
+     "begriff": "Erzählkompetenz",
+     "einfach": "Die Fähigkeit, eigene oder erfundene Ereignisse strukturiert und verständlich darzustellen."
     },
     {
      "begriff": "DOBINE",
-     "einfach": "Ein beobachtendes Diagnoseinstrument zur Einschätzung der kindlichen Interaktions- und Erzählentwicklung."
+     "einfach": "Ein videobasiertes Beobachtungsinstrument zur Feststellung der kindlichen Erzählentwicklung."
+    },
+    {
+     "begriff": "Intersektionalität",
+     "einfach": "Die Überschneidung und Überlagerung verschiedener Formen von gesellschaftlicher Diskriminierung."
+    },
+    {
+     "begriff": "Nicht-Repräsentation",
+     "einfach": "Das Fehlen bestimmter gesellschaftlicher Gruppen oder Lebensrealitäten in den Medien."
+    },
+    {
+     "begriff": "Inklusions-Trilemma",
+     "einfach": "Das Spannungsverhältnis zwischen der Gleichbehandlung, der Berücksichtigung von Unterschieden und deren Auflösung."
     }
    ],
    "vorlesungen": [
-    9
+    9,
+    10
    ]
   }
  ],
  "merken": [
   {
-   "text": "Germanistik und muttersprachlicher Unterricht an Gymnasien entstanden im Kontext der preußischen Reformen als Reaktion auf die Französische Revolution.",
-   "v": 1
-  },
-  {
-   "text": "Lesekompetenz bezeichnet die kognitiven, motivationalen und sozialen Fähigkeiten, variable Probleme zu lösen, deren Gestalt schriftsprachliche Texte sind.",
+   "text": "Lesekompetenz umfasst kognitive Fähigkeiten zur Lösung schriftsprachlicher Probleme sowie die Bereitschaft, diese verantwortungsvoll einzusetzen.",
    "v": 2
   },
   {
-   "text": "Laut der IGLU-Studie liest etwa ein Viertel der Viertklässler nicht ausreichend gut.",
+   "text": "Ein Viertel der Viertklässler verfügt nach IGLU-Befunden über keine ausreichend gefestigte Lesekompetenz.",
    "v": 2
   },
   {
-   "text": "Das Erwerbsmodell nach Klicpera gliedert den Leseerwerb in präliterale, alphabetische, orthographische und integrierte Phase.",
-   "v": 2
-  },
-  {
-   "text": "Das Dual Cascaded Route Model erklärt das Erlesen von Wörtern entweder über den direkten Sichtwortschatz oder über die indirekte Graphem-Phonem-Korrespondenz.",
+   "text": "Beim basalen Lesen werden Wörter entweder direkt über den Sichtwortschatz oder indirekt über die Graphem-Phonem-Korrespondenz erlesen.",
    "v": 3
   },
   {
-   "text": "Im Simple View of Reading wird Leseverstehen aus dem Zusammenspiel von Decodierfähigkeit und Hörverstehen erklärt.",
-   "v": 3
-  },
-  {
-   "text": "Leseanfänger zeigen eine Blicksteuerung mit kleinen Sakkaden sowie häufigen Fixationen und Regressionen.",
+   "text": "Schwache Leser zeigen bei der Blicksteuerung kleine Sakkaden sowie häufige Fixationen und Regressionen.",
    "v": 3
   },
   {
@@ -311,64 +227,44 @@
    "v": 4
   },
   {
-   "text": "Flüssiges Lesen verlangt eine Genauigkeit von weniger als fünf Verlesungen auf 100 Wörter.",
+   "text": "Zur Förderung der Leseflüssigkeit bei schwachen Lesenden sind Lautleseverfahren wie Lautlesetandems deutlich wirksamer als reine Vielleseverfahren.",
    "v": 4
   },
   {
-   "text": "Für die Steigerung der Leseflüssigkeit schwächerer Leser sind Lautleseverfahren deutlich wirksamer als reine Vielleseverfahren.",
-   "v": 4
-  },
-  {
-   "text": "Textverstehen ist ein aktiver Konstruktionsprozess im Geist des Lesers.",
+   "text": "Ein vor dem Lesen aktiviertes Thema verdoppelt nahezu den Verstehenswert beim Textverstehen.",
    "v": 5
   },
   {
-   "text": "Die Aktivierung von Vorwissen vor dem Lesen verdoppelt nahezu den Verstehenswert eines Textes.",
-   "v": 5
-  },
-  {
-   "text": "Die Erklärungsansätze für Verstehensschwierigkeiten unterscheiden sich in eine strategietheoretische und eine wissenstheoretische Ausrichtung.",
-   "v": 5
-  },
-  {
-   "text": "Nach Sander und Rosebrock wird die Textverständlichkeit unter anderem durch Lesbarkeit, lokale Kohärenz und globale Kohärenz bestimmt.",
-   "v": 5
-  },
-  {
-   "text": "Instanzen der Sozialisation wirken auf der Makro-Ebene der Gesellschaft, der Meso-Ebene von Familie und Schule sowie der Mikro-Ebene des Individuums.",
+   "text": "Die Sozialisation beim Lesen vollzieht sich auf der gesellschaftlichen Makro-Ebene, der institutionalisierten Meso-Ebene und der individuellen Mikro-Ebene.",
    "v": 6
   },
   {
-   "text": "Der inkorporierte Habitus nach Bourdieu führt zu ungleichen Startchancen beim beiläufigen Leseerwerb.",
+   "text": "Nach Bourdieu bestimmt der familiär weitergegebene Habitus den beiläufigen Erwerb von kulturellem Kapital und Lesegewohnheiten.",
    "v": 6
   },
   {
-   "text": "Der Engelskreis beschreibt das positive Zusammenspiel aus Leseselbstkonzept, Lesenwollen, Viellesen und Lesenkönnen.",
-   "v": 6
-  },
-  {
-   "text": "Literarisches Lernen nach Spinner umfasst zehn spezifische Aspekte wie Vorstellungsbildung und das Erschließen symbolischer Bedeutungen.",
+   "text": "Literarisches Lernen nach Spinner geht über Sachverstehen hinaus und fordert Vorstellungsbildung sowie das Erschließen symbolischer Bedeutungen.",
    "v": 7
   },
   {
-   "text": "Das Konzept der Stolperkompetenz nach Freudenberg stellt die Bereitschaft zur Irritation durch ungewohnte Sprache in den Vordergrund.",
+   "text": "Stolperkompetenz betont im Unterschied zum Leistungskonzept die Bereitschaft zur Irritation durch ungewohnte Literatur.",
    "v": 7
   },
   {
-   "text": "Nach Ewers unterscheidet man zwischen faktischer, intentionaler und originärer Kinder- und Jugendliteratur.",
+   "text": "Text-Bild-Relationen in Bilderbüchern reichen von symmetrischer Ergänzung bis hin zu kontradiktorischen Widersprüchen.",
    "v": 8
   },
   {
-   "text": "Die Text-Bild-Relationen in Bilderbüchern reichen von symmetrisch über erweiternd bis hin zu kontrapunktisch oder kontradiktorisch.",
-   "v": 8
-  },
-  {
-   "text": "Eine Erzählung im fachsprachlichen Sinn erfordert ein erzählwürdiges Ereignis mit einer Komplikation oder einem Planbruch.",
+   "text": "Erzählen im fachlichen Sinne erfordert die Wiedergabe eines erzählwürdigen Ereignisses mit einer Komplikation oder einem Planbruch.",
    "v": 9
   },
   {
-   "text": "Die schriftliche Erzählkompetenz entwickelt sich nach Boueke und Augst über vier Stufen von isoliert-enumerativ bis evaluativ-involvierend.",
+   "text": "Die schriftliche Erzählkompetenz entwickelt sich über vier Stufen von isoliert-enumerativen bis hin zu evaluativ-involvierenden Texten.",
    "v": 9
+  },
+  {
+   "text": "Das Inklusions-Trilemma nach Boger beschreibt das Spannungsfeld zwischen Anerkennung, Universalisierung und Dekonstruktion von Differenz.",
+   "v": 10
   }
  ]
 }
