@@ -85,10 +85,10 @@
 ],
 "sb1-v7-f12": [
 "Classroom Organization Management Program (COMP)",
-"Teacher Effectiveness and Method Training",
-"Classroom Management and Guidance System",
-"Effective Teaching and Learning Program",
-"Teacher Organization and Control Model"
+"Positive Behavioral Interventions and Supports (PBIS)",
+"Teacher Effectiveness Training (TET)",
+"Classroom Assessment Scoring System (CLASS)",
+"Good Behavior Game (GBG) for Classrooms"
 ],
 "sb1-v7-fz15": [
 "Prävention und proaktive Steuerung sind wichtiger als die Reaktion auf Störungen",
@@ -162,10 +162,10 @@
 ],
 "sb1-v9-f05": [
 "IRE-Schema (Initiation-Response-Evaluation)",
-"Kohärenz-Modell (Zusammenhang-Analyse-Reflexion)",
-"Feedback-Schleife (Eingabe-Ausgabe-Kontrolle)",
-"Lernspirale (Erkundung-Vertiefung-Integration)",
-"Kommunikationszyklus (Signal-Antwort-Interpretation)"
+"Think-Pair-Share (Denken-Austauschen-Vorstellen)",
+"Advance Organizer (Überblick-Vertiefung-Zusammenfassung)",
+"Brainstorming (Sammeln-Ordnen-Bewerten)",
+"Lernzirkel-Dreischritt (Auswählen-Bearbeiten-Kontrollieren)"
 ],
 "sb1-v9-f07": [
 "Er sollte aus der rein bewertenden Funktion zurücktreten und Verantwortlichkeit teilen.",
@@ -261,7 +261,7 @@
 ],
 "sb2-v2-z20": [
 "Steuerung und Regelung (von frz. gouverner, lat. gubernare); in Abgrenzung oder Ergänzung zum Regieren",
-"Hierarchische Durchsetzung und Kontrolle (von lat. imperare); in strikter Opposition zum parlamentarischen Regierungssystem",
+"Hierarchische Durchsetzung und Kontrolle von oben; in strikter Opposition zum parlamentarischen Regierungssystem",
 "Ausschließliche Gesetzgebung und Exekutivgewalt; losgelöst von jeglichen institutionellen Verflechtungen",
 "Bürokratische Verwaltung und Aktenführung; ausschließlich im historischen Kontext des Absolutismus verortet"
 ],
@@ -279,9 +279,9 @@
 ],
 "sb2-v3-z11": [
 "Über die Anzahl der Schüler:innen (demand) und der Erwerbstätigen (supply)",
-"Über das verfügbare Budget (revenue) und die politische Stabilität (control)",
-"Über die regionale Verteilung (space) und den technologischen Standard (tools)",
-"Über die institutionelle Dichte (firm) und die globale Vernetzung (trade)"
+"Über die Höhe der Steuereinnahmen und die Stabilität der Regierung",
+"Über die regionale Verteilung der Schulen und den Standard der Lehrmittel",
+"Über die Dichte der Institutionen und die globale Vernetzung der Märkte"
 ],
 "sb2-v3-z12": [
 "Wirtschaftlicher Wohlstand erhöht die Regierungskapazität (Steuern) und damit die Bildungsausgaben",
@@ -297,9 +297,9 @@
 ],
 "sb2-v3-z14": [
 "Effizienz: Mobilere Firmen führen zu Steuerwettbewerb, Staaten senken Ausgaben. Kompensation: Unsicherheit führt zu Nachfrage nach Ausgleich, Staaten erhöhen Ausgaben",
-"Effizienz: Globalisierung stoppt Steuerwettbewerb, Staaten erhöhen Ausgaben. Kompensation: Wohlstand führt zu Sparzwängen",
+"Effizienz: Mobilere Firmen führen zu höheren Steuern, Staaten erhöhen Ausgaben. Kompensation: Unsicherheit mindert die Nachfrage nach Ausgleich, Staaten senken Ausgaben",
 "Effizienz: Feste Märkte verhindern Kapitalflucht, Staaten stagnieren. Kompensation: Sicherheit senkt den Bedarf an Ausgleich",
-"Effizienz: Höhere Steuern durch mobile Firmen, Staaten expandieren. Kompensation: Risiko führt zu Kürzungen im Sozialstaat"
+"Effizienz: Mobilere Firmen meiden den Steuerwettbewerb, Staaten erhöhen Ausgaben. Kompensation: Sicherheit führt zu Nachfrage nach Ausgleich, Staaten senken Ausgaben"
 ],
 "sb2-v3-z16": [
 "Frauen profitieren als Lernende (heute oft Umkehrung der früheren Ungleichheit) und als Mütter (Nachfrage nach frühkindlicher Bildung)",
@@ -323,7 +323,7 @@
 "Weil Regierung, Gewerkschaften und Arbeitgeber kooperieren: Arbeitgeber verpflichten sich zur Ausbildung, Gewerkschaften verzichten auf hohe Lohnforderungen, der Staat reguliert und standardisiert",
 "Weil dort ausschließlich marktwirtschaftliche Mechanismen ohne staatliche Eingriffe oder kollektive Absprachen gelten",
 "Weil multinationale Konzerne die alleinige Kontrolle über die berufliche Qualifikation und Zertifizierung ausüben",
-"Weil der zentralistische Einheitsstaat alle Bildungswege direkt vorgibt und Verbände keinerlei Mitsitz haben"
+"Weil der zentralistische Einheitsstaat alle Bildungswege direkt vorgibt und Verbände keinerlei Mitsprache haben"
 ],
 "sb2-v3-z20": [
 "Soft Power durch Benchmarking und Best Practice, etwa über Bildungsberichte und PISA; oft mit Fokus auf ökonomischen Nutzen (Humankapital)",
@@ -389,7 +389,7 @@
 "Starke Gewerkschaften und Arbeitgeberverbände, Lohnverhandlung oberhalb der Unternehmensebene, Mitbestimmung, Kündigungsschutz",
 "Schwache Gewerkschaften, individuelle Verträge und absolute Arbeitgebermacht",
 "Dezentrale Verträge, fehlender Kündigungsschutz und flexible Löhne",
-"Staatliche Lohnfestsetzung, keinerlei Mitbestimmung und freies Unternehmertum"
+"Staatliche Lohnfestsetzung, schwache Mitbestimmung und freie Kündigung"
 ],
 "sb2-v4-z21": [
 "Hohe soziale Sicherung (Dekommodifizierung) macht spezifische Investitionen weniger riskant; niedrige Sicherung setzt Anreize für generelle Skills",
@@ -461,7 +461,7 @@
 "Koordiniert: geduldiges Kapital (Hausbanken), Stakeholder capitalism. Liberal: Kapitalmärkte, Streubesitz, Shareholder capitalism",
 "Koordiniert: Risikokapital und Venture Capital. Liberal: langfristige Bankkredite und staatliche Bürgschaften.",
 "Koordiniert: aggressive Übernahmen und Shareholder Value. Liberal: genossenschaftliche Institute und Gemeinwohl.",
-"Koordiniert: unregulierte Schattenbanken und Börsenhandel. Liberal: paritätische Mitbestimmung und Stiftungsfonds."
+"Koordiniert: Börsenfinanzierung, Streubesitz, Shareholder capitalism. Liberal: Hausbanken, geduldiges Kapital, Stakeholder capitalism"
 ],
 "sb2-v5-f14": [
 "Wessen Bildung – das europäische, männliche, bürgerliche Subjekt",
@@ -582,5 +582,933 @@
 "Disziplinierung, Kultivierung, Zivilisierung, Religion",
 "Disziplinierung, Kultivierung, Zivilisierung, Politik",
 "Disziplinierung, Kultivierung, Zivilisierung, Ökonomie"
+],
+"fw1-v5-z21": [
+"5: <f> <l> <ä> <ch> <e>",
+"6: <f> <l> <ä> <c> <h> <e>",
+"4: <fl> <ä> <ch> <e>",
+"3: <fl> <äch> <e>"
+],
+"fw1-v5-z22": [
+"4: <sch> <i> <e> <f>",
+"5: <s> <c> <h> <i> <e> <f>",
+"5: <s> <ch> <i> <e> <f>",
+"3: <sch> <ie> <f>"
+],
+"fw1-v6-fz17": [
+"Ablaut (drei Stämme) beziehungsweise Suppletion; als Wurzel gilt per Konvention find- bzw. der Positiv gut.",
+"Fugenelemente, die in Komposita zwischen den Wortbestandteilen stehen; als Wurzel gilt das erste Glied.",
+"Zirkumfixe, bei denen ein Wortstamm von zwei Affixen gleichzeitig umschlossen wird; Wurzel ist immer der Stamm.",
+"Nullallomorphe, bei denen die Flexion unmarkiert bleibt; als Wurzel gilt jeweils die erste Wortform."
+],
+"fw1-v1-z17": [
+"Sprache im Dialog und in Situationen; Kommunikation und Sprachverwendung",
+"Die Lehre vom Satzbau und von der Anordnung der Wörter; Satzglieder und Satzstrukturen",
+"Die Lehre von Wortbildung und Flexion; Aufbau von Wörtern und deren Bestandteilen",
+"Die Lehre von den Lauten der Sprache; Lautbildung und Lautwahrnehmung"
+],
+"fw1-v3-z21": [
+"Veränderung zur Unähnlichkeit zwischen Lauten, z. B. historisch lat. -alis/-aris",
+"Angleichung benachbarter Laute aneinander, z. B. Assimilation von /n/ vor /p/ zu [m] in „Anpfiff“",
+"Umstellung der Reihenfolge von Lauten im Wort, z. B. „Spaghetti“ zu „Pasketti“ in Kinderaussprache",
+"Tilgung eines Lautes, z. B. der Schwa-Ausfall in „haben“ zu [haːbm̩]"
+],
+"fw1-v4-z23": [
+"Eine prosodische Einheit gleicher Länge, die im Japanischen statt der Silbe als kleinste Einheit gilt",
+"Ein Phonem, das im Japanischen als kleinste bedeutungsunterscheidende Einheit der Sprache gilt",
+"Ein komplexer silbischer Ansatz mit mehreren Konsonanten vor dem Silbenkern im Japanischen",
+"Ein Buchstabe der japanischen Silbenschrift, der als kleinste Einheit der Schrift gilt"
+],
+"fw1-v3-z17": [
+"Frei: Varianten sind unabhängig vom Kontext austauschbar (z. B. Zungen-r/Zäpfchen-r); kontextuell: Variante hängt von der Umgebung ab (Ich-/Ach-Laut)",
+"Frei: Varianten unterscheiden Bedeutungen (z. B. Dichter/Richter); kontextuell: Varianten unterscheiden keine",
+"Frei: Variante hängt von der Umgebung ab (Ich-/Ach-Laut); kontextuell: beliebig austauschbar (Zungen-r/Zäpfchen-r)",
+"Es gibt keinen Unterschied: beide Begriffe bezeichnen Varianten, die in jedem Kontext frei austauschbar sind"
+],
+"fw1-v4-z20": [
+"Eine Verbindung aus Plosiv und homorganem Frikativ, die wie ein Laut behandelt wird (z. B. [pf], [ts])",
+"Eine Verbindung aus Nasal und homorganem Plosiv, die als Doppellaut behandelt wird (z. B. [mb], [nd])",
+"Ein Doppelvokal aus zwei verschiedenen Vokalen, der als ein Laut behandelt wird (z. B. [aɪ], [aʊ])",
+"Eine Verbindung aus Frikativ und Vibrant, die wie ein einzelner Laut behandelt wird (z. B. [ʃr], [fr])"
+],
+"fw1-v6-fz24": [
+"Flektierbar sind Verben (konjugierbar) sowie Nomen, Adjektive, Artikel, Pronomen (deklinierbar); unflektierbar sind Präpositionen, Konjunktionen, Adverbien, Partikeln, Interjektionen.",
+"Flektierbar sind nur Verben und Nomen; Adjektive, Artikel und Pronomen sind wie Präpositionen unflektierbar.",
+"Präpositionen flektieren nach dem Kasus und Adverbien nach dem Tempus; unflektierbar sind nur Konjunktionen.",
+"Alle Wortarten sind flektierbar; unflektierbare Wörter gibt es im Deutschen nur bei Interjektionen und Fremdwörtern."
+],
+"fw1-v2-z21": [
+"Phonetik: Bildung und Eigenschaften von Lauten; Phonologie: Wie Laute verstanden werden und bedeutungsunterscheidend wirken",
+"Beide untersuchen dasselbe: die Bildung von Lauten; die Phonologie beschreibt zusätzlich ihre Wirkung beim Hörer",
+"Phonologie misst Schallwellen mit technischen Geräten; Phonetik untersucht die bedeutungsunterscheidende Funktion",
+"Phonetik untersucht Bedeutung von Wörtern und Sätzen; Phonologie beschreibt die Bildung der Laute im Mund"
+],
+"fw1-v6-fz16": [
+"Sonderfälle von Stämmen: Konfixe (sonder-, mega-, bio-) und unikale Morpheme (Schorn-, zimper-) kommen nicht als einfache Wortform vor.",
+"Flexionsendungen für den Plural, die an Nomen treten (-en, -er, -s) und kein eigenes Wortstamm-Merkmal tragen.",
+"Fugenelemente in Komposita, die zwischen zwei Wörtern stehen (-s-, -es-, -n-) und keine eigene Bedeutung tragen.",
+"Zirkumfixe wie ge-…-t, die einen Stamm gleichzeitig vorn und hinten umschließen und Partizipien bilden."
+],
+"fw1-v5-z25": [
+"Doppelkonsonanz (Schreibgeminate) markiert den vorangehenden Vokal als kurz/ungespannt, z. B. Kittel, Halle",
+"Doppelvokal markiert den vorangehenden Vokal als lang/gespannt, z. B. Saal, Boot, Beet",
+"Ein <h> nach dem Vokal markiert die Länge des Vokals und wird nicht gesprochen, z. B. Bahn, Sohn",
+"Großschreibung der Nomen markiert den Wortkern und stellt die Satzgrenze schriftlich dar, z. B. Kittel, Halle"
+],
+"fw1-v2-z19": [
+"Etwa 17 Vokale, obwohl es nur 8 Vokalbuchstaben gibt",
+"Genau 8 Vokale, passend zu den Buchstaben a, e, i, o, u, ä, ö, ü",
+"Genau 5 Vokale, passend zu den Buchstaben a, e, i, o und u",
+"Über 40 Vokale, weil jede Lautlänge einen eigenen Vokal ergibt"
+],
+"fw1-v3-z19": [
+"Einfügung von Stütz-Konsonanten oder -Vokalen, z. B. der glottale Plosiv in [ʔuːtə]",
+"Tilgung von Lauten, z. B. der Schwa-Ausfall in unbetonten Silben wie [haːbm̩] für „haben“",
+"Angleichung von Lauten, bei der ein Laut einem Nachbarlaut ähnlicher wird, z. B. [m] vor [p]",
+"Umstellung von Lauten im Wort, z. B. „Spaghetti“ zu „Pasketti“ in der Kindersprache"
+],
+"fw1-v1-z11": [
+"Keine Einigkeit; meist 4000–5000, Ethnologue listet über 7000",
+"Einigkeit: genau 100, laut Ethnologue exakt erfasst",
+"Keine Einigkeit; meist um 500, Ethnologue listet etwa 800",
+"Einigkeit: ungefähr 20 000, laut Ethnologue unstrittig"
+],
+"fw1-v5-z18": [
+"Wie Phon und Phonem: Graph = Buchstabe, Graphem = kleinste bedeutungsunterscheidende Einheit der Schrift",
+"Wie Phon und Phonem: Graph = Wort, Graphem = kleinste bedeutungstragende Einheit der Sprache",
+"Graph = Laut einer Sprache, Graphem = Wort der Schrift mit eigener Bedeutung; sie sind stets verschieden",
+"Beide sind identisch: Graph und Graphem bezeichnen jeweils genau einen Buchstaben ohne Unterschied"
+],
+"fw1-v3-z22": [
+"Lautumstellung innerhalb eines Wortes (z. B. Roland – Orlando, brennen – engl. burn)",
+"Hinzufügen eines Lautes innerhalb eines Wortes (z. B. Stütz-Vokal oder -Konsonant im Silbenauslaut)",
+"Tilgung eines Lautes am Wortende (z. B. Schwa-Ausfall in der Endsilbe wie bei „haben“)",
+"Wechsel der Betonung innerhalb eines Wortes (z. B. Haupt- und Nebenakzent vertauscht)"
+],
+"fw1-v4-z21": [
+"Ein Konsonant gehört gleichzeitig zur Koda der ersten und zum Ansatz der zweiten Silbe (Silbengelenk, z. B. /p/ in Kippe)",
+"Eine Geminate wie im Italienischen, die zu zwei Silben gehört und doppelt gesprochen wird (Silbengelenk)",
+"Ein Wort ohne Vokal, in dem ein Konsonant gleichzeitig als Silbenkern und als Silbenrand dient",
+"Ein Vokal gehört gleichzeitig zum Nukleus der ersten und der zweiten Silbe (Silbengelenk)"
+],
+"fw1-v5-z26": [
+"Folgt nur ein Konsonant, wird der betonte Vokal lang gesprochen; bei mehreren (auch Geminate) kurz",
+"Sie zeigt an, dass die Silbe betont ist; mehr Konsonanten bedeuten stärkere Betonung des Vokals",
+"Sie kennzeichnet Fremdwörter; folgt nur ein Konsonant, handelt es sich um ein entlehntes Wort",
+"Sie markiert Wortgrenzen; bei mehreren Konsonanten liegt eine Morphemgrenze zwischen den Konsonanten"
+],
+"fw1-v6-fz11": [
+"Als kleinste, in ihren Vorkommen formal einheitlich identifizierbare Folge von Segmenten, der (wenigstens) eine Bedeutung/Funktion zugeordnet ist.",
+"Als jedes Wort, das aus mindestens zwei Silben besteht und eine eigenständige Bedeutung im Satz trägt.",
+"Als kleinste Einheit, die ausschließlich eine grammatische Funktion hat, aber keine eigene Bedeutung besitzen darf.",
+"Als Satzglied, das im Satz eine bestimmte syntaktische Funktion erfüllt und selbst eine Wortgruppe sein kann."
+],
+"fw1-v3-z13": [
+"Objektiv verschiedene Phone (aspiriert/nicht aspiriert), die zum selben Phonem gehören",
+"Zwei verschiedene Phoneme, weil sich die Aussprache von [k] und [kʰ] bedeutungsunterscheidend auswirkt",
+"Eine Elision, bei der ein Laut vor dem Vokal im schnellen Sprechen ausfällt und nicht mehr hörbar ist",
+"Eine Assimilation, bei der sich [k] an den folgenden Vokal im Artikulationsort angleicht und aspiriert wird"
+],
+"fw1-v6-fz18": [
+"Flexionsmorpheme ändern weder Bedeutung noch Wortart, werden syntaktisch verlangt (Kongruenz) und stehen am Wortrand nach den Derivationsmorphemen.",
+"Flexionsmorpheme ändern immer die Wortart und die Bedeutung; sie stehen vor dem Stamm und sind frei wählbar.",
+"Flexionsmorpheme stehen immer vor dem Stamm und werden vor Derivationsmorphemen angefügt; sie bilden neue Wörter.",
+"Flexionsmorpheme gibt es nur bei Nomen und Adjektiven; Verben werden ausschließlich durch Derivation verändert."
+],
+"fw1-v5-z31": [
+"Bei Entlehnungen aus Prestigesprachen wird die Originalschreibung übernommen (Philosophie, Phänotyp)",
+"Schreib, wie du sprichst: Jeder Laut wird durch genau einen Buchstaben wiedergegeben, auch bei Fremdwörtern",
+"Gleiche Wörter und Wortstämme werden gleich geschrieben, auch wenn sie unterschiedlich ausgesprochen werden",
+"Großschreibung der Nomen und Satzanfänge zeigt die Wortart an und erleichtert das Lesen von Texten"
+],
+"fw1-v3-z20": [
+"Angleichung eines Lautes an seine Umgebung, vor allem im Artikulationsort",
+"Einfügung eines Lautes zur Erleichterung der Aussprache, vor allem im Silbenauslaut",
+"Tilgung eines Lautes in schneller Rede, vor allem im Wortinneren bei unbetonten Silben",
+"Umstellung zweier Laute innerhalb eines Wortes, vor allem bei Liquiden und Nasalen"
+],
+"fw1-v3-z25": [
+"Das /s/ ist hier zugrundeliegend stimmlos; Auslautverhärtung ist nicht im Spiel",
+"Es gilt Auslautverhärtung, die das /s/ in der Flexionsform [nɛsə] wieder stimmhaft macht",
+"Es liegt Elision vor, bei der das stimmhafte /z/ im Wortinneren ausgefallen ist",
+"Es liegt Epenthese vor, durch die ein Stützvokal vor dem /s/ eingefügt wurde"
+],
+"fw1-v9-fz25": [
+"Aus der Nebensatzstellung (Verbend): Finitumvoranstellung in die LSK (V1), dann Voranstellung einer Konstituente ins Vorfeld (V2)",
+"Aus der Verbzweitstellung durch Weglassen des Vorfeldes: V1 entsteht aus V2, Nebensätze aus V1",
+"Durch Tilgung des Subjekts im Vorfeld: V1 entsteht, wenn das Subjekt aus dem Satz fällt, V2 sonst",
+"Es gibt keine Herleitung: die Stellungsvarianten sind beliebig und stehen in keiner Beziehung zueinander"
+],
+"fw1-v2-z11": [
+"Initiation (Ausatmung), Phonation (Stimmgebung im Larynx), Artikulation (Modifikation im Ansatzrohr)",
+"Atmung, Hören, Sprechen (Respiration, Perzeption, Produktion von Lauten im Ansatzrohr)",
+"Elision, Epenthese, Assimilation (Tilgung, Einfügung und Angleichung von Lauten im Sprechfluss)",
+"Ansatz, Nukleus, Koda (die drei Bestandteile der Silbe bei der Lautbildung im Larynx)"
+],
+"fw1-v3-z10": [
+"Phon: kleinste im Sprachschall unterscheidbare Einheit; Phonem: kleinste bedeutungsunterscheidende Einheit (abstrakte Klasse von Phonen)",
+"Phon ist abstrakt, Phonem ein konkreter Laut; Phon ist bedeutungsunterscheidend, Phonem nicht",
+"Beide sind identisch: Phon und Phonem bezeichnen jeweils die kleinste Einheit des Sprachschalls",
+"Phon ist ein Buchstabe der Schrift, Phonem ein Wort der gesprochenen Sprache mit eigener Bedeutung"
+],
+"fw1-v7-fz17": [
+"Nach betonter Silbe steht -heit, nach unbetonter -keit; nach Schwa-Silbe ist beides möglich.",
+"-keit steht immer nach Verben, -heit nach Nomen; die Betonung der vorangehenden Silbe spielt keine Rolle.",
+"-heit bildet nur Adjektive, -keit nur Nomen; beide hängen nicht von der Betonung des Wortstamms ab.",
+"Beide sind frei austauschbar: Betonung und Auslaut des Stammes haben keinen Einfluss auf die Wahl."
+],
+"fw1-v9-fz21": [
+"Am Satzanfang in der LSK (V1), das Vorfeld bleibt leer",
+"In der RSK am Satzende (VL), das Vorfeld bleibt leer",
+"Am Satzende nach dem Nachfeld, das Vorfeld bleibt besetzt",
+"An zweiter Stelle in der LSK (V2), das Vorfeld ist besetzt"
+],
+"fw1-v2-z12": [
+"Die Stimmritze, die Öffnung zwischen den Stimmlippen",
+"Das Zäpfchen, der hintere Rand des weichen Gaumens",
+"Der Kehldeckel, die Klappe über dem Kehlkopfeingang",
+"Die Zungenwurzel, der hintere Teil der Zunge"
+],
+"fw1-v4-z19": [
+"Sonorant–Obstruent (z. B. Berg, Bank, Sumpf)",
+"Plosiv–Liquid (z. B. Brot, Platz, Klee)",
+"Plosiv–Nasal (z. B. Atem, Wagner, Rhythmus)",
+"Obstruent–Obstruent (z. B. Axt, Obst, Pech)"
+],
+"fw1-v5-z29": [
+"Morphologisches Prinzip (Schemakonstanz) trotz Auslautverhärtung",
+"Phonologisches Prinzip: Wörter werden nur nach der Aussprache geschrieben",
+"Ästhetisches Prinzip: Wörter werden nach dem optischen Eindruck gewählt",
+"Syntaktisches Prinzip: Schreibung folgt der Stellung im Satz"
+],
+"fw1-v6-fz22": [
+"Von der Bestimmtheit des Artikels (Kongruenz nach Kasus, Numerus, Genus).",
+"Vom Alter des Jungen und von der Länge des Satzes",
+"Von der Satzlänge und der Betonung des Adjektivs im Satz",
+"Von der Wortart des Verbs und der Tempusform im Satz"
+],
+"fw1-v4-z24": [
+"Die Pluralendung passt sich dem Stammvokal an (dal–dallar, diş–dişler)",
+"Alle Vokale einer Sprache klingen gleich; die Endung bleibt immer unverändert",
+"Es gibt im Türkischen nur einen Vokal, der in allen Silben verwendet wird",
+"Die Pluralendung ist immer -lar, unabhängig vom Vokal des Stammes"
+],
+"fw1-v5-z17": [
+"Die Schrift wurde normiert und blieb konstant, während spätere Lautwandelprozesse nicht mehr abgebildet wurden",
+"Die Sprecher haben die alte Schrift vergessen und die Schreibung ständig neu der Aussprache angepasst",
+"Die Buchstaben wurden vermehrt, sodass jeder Laut mehrere Zeichen erhielt",
+"Dialekte wurden in die Schrift ergänzt, sodass Schreibung und Lautung auseinanderliefen"
+],
+"fw1-v2-z22": [
+"Die physikalischen Eigenschaften des Schallsignals (z. B. Frequenz, Amplitude)",
+"Die Bildung der Laute im Mund, vor allem Artikulationsort und Artikulationsart",
+"Die Wahrnehmung der Laute im Ohr und die Verarbeitung im Gehirn der Hörer",
+"Die Bedeutung von Lauten und ihre Funktion für die Unterscheidung von Wörtern"
+],
+"fw1-v9-fz14": [
+"Kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter sind Konstituenten",
+"Nur Phrasen mit mindestens drei Wörtern; Einzelwörter sind keine Konstituenten",
+"Nur Wortgruppen mit einem Verb; Einzelwörter sind keine Konstituenten",
+"Nur vollständige Sätze mit Subjekt und Prädikat; Wortgruppen sind keine Konstituenten"
+],
+"fw1-v5-z33": [
+"Weil andere Prinzipien entgegenstehen und Schrift konservativ ist, während sich Sprache wandelt",
+"Weil das Deutsche zu viele verschiedene Laute hat und die Buchstaben dafür nicht ausreichen",
+"Weil Buchstaben zu klein sind und Leser sie bei schneller Lektüre nicht eindeutig erkennen",
+"Weil Wörter zu lang sind und deshalb nicht jeder Laut einzeln geschrieben werden kann"
+],
+"fw1-v5-z10": [
+"Graphematik: Schriftsystem mit spontan entstandenen Regularitäten; Orthographie: durch Institutionen normiertes „richtiges Schreiben“ in amtlichen Regelwerken",
+"Beides bezeichnet dasselbe: das normierte richtige Schreiben nach den amtlichen Regeln",
+"Orthographie beschreibt Laute einer Sprache, Graphematik beschreibt Wörter und deren Bedeutung",
+"Graphematik ist die Lehre vom Handschreiben; Orthographie ist die Lehre vom Druckbild der Schrift"
+],
+"fw1-v2-z20": [
+"Buchstaben repräsentieren Laute nur mangelhaft (z. B. Manie vs. Folie), das IPA ist für alle Sprachen einheitlich",
+"Weil Lautschrift schneller zu schreiben ist als Buchstabenschrift und für alle Sprachen gleich lautet",
+"Weil Buchstaben im Deutschen eindeutig sind, das IPA aber für alle anderen Sprachen notwendig ist",
+"Weil das IPA nur Vokale beschreibt, die in den Buchstaben der Alphabetschriften fehlen"
+],
+"fw1-v5-z14": [
+"Logogramme repräsentieren Konzepte ohne Bezug zur Lautebene; Phonogramme (Silben- und Alphabetschriften) beziehen sich auf die Lautung",
+"Logogramme stehen für Laute, Phonogramme für ganze Wörter; beide sind Silbenschriften",
+"Beides sind Alphabetschriften, die sich nur durch die Zahl der Zeichen voneinander unterscheiden",
+"Logogramme gibt es nur im Chinesischen; Phonogramme nur im lateinischen Alphabet"
+],
+"fw1-v1-z21": [
+"Mit der Wortstruktur, z. B. Wortbestandteile von „Frühstücksei“",
+"Mit den Lauten einer Sprache, z. B. Lautbestandteile von „Frühstücksei“",
+"Mit den Satzgliedern, z. B. Satzbestandteile von „Frühstücksei“",
+"Mit der Bedeutung von Sätzen, z. B. Satzbedeutung bei „Frühstücksei“"
+],
+"fw1-v1-z18": [
+"Sprachverwendung je nach sozialer Gruppe; Sprache kodiert gesellschaftliche Unterschiede",
+"Den Spracherwerb beim Kind; Sprache entwickelt sich in festen Phasen",
+"Die Lokalisation der Sprache im Gehirn; Sprache ist an Areale gebunden",
+"Computermodelle der Sprache; Sprache wird mit Algorithmen beschrieben"
+],
+"fw1-v1-z12": [
+"Wenn die Kriterien nationale Identität und gegenseitige Verständlichkeit nicht zusammenfallen",
+"Wenn eine Varietät keine Schrift besitzt, die Sprecher keine einheitliche Norm haben",
+"Wenn die Sprecherzahl klein ist und die Varietät nur in einer Region gesprochen wird",
+"Wenn der Dialekt keine Grammatik besitzt und sich vom Standard unterscheidet"
+],
+"fw1-v5-z23": [
+"Verschiedene Realisierungsvarianten eines Graphems ohne Bedeutungsunterschied, z. B. <draußen> – <draussen>",
+"Buchstaben mit unterschiedlicher Bedeutung, die verschiedene Wörter unterscheiden, z. B. <Rad> – <Rat>",
+"Fremdwörter, die in der Schrift in einer fremden Form geschrieben werden, z. B. <Computer>",
+"Zwei Wörter mit gleicher Aussprache, aber verschiedener Bedeutung, z. B. <Meer> – <mehr>"
+],
+"fw1-v1-z14": [
+"Die Fähigkeit, unendlich viele neue Sätze zu bilden, bei formalen Grenzen",
+"Sprachkunst und Literatur: Die Fähigkeit, Texte mit Stilmitteln zu gestalten",
+"Freies Erfinden von Grammatik: Sprecher bilden Regeln ohne formale Grenzen",
+"Nur Wortneuschöpfung: Die Fähigkeit, neue Wörter zu bilden, nicht neue Sätze"
+],
+"fw1-v3-z23": [
+"Stimmhafte Obstruenten werden am Silbenrand stimmlos ausgesprochen (Hund [hʊnt])",
+"Stimmlose Obstruenten werden am Silbenrand stimmhaft ausgesprochen (Rad [ʁaːd])",
+"Lange Vokale werden am Silbenrand gekürzt ausgesprochen (Hund [hʊnt] als [hʊn])",
+"Obstruenten werden am Silbenrand getilgt und nicht mehr gesprochen (Hund [hʊn])"
+],
+"fw1-v4-z17": [
+"Sie steigt zum Nukleus (Silbengipfel) an und fällt zum Silbenende hin ab",
+"Sie ist konstant und bleibt von Ansatz bis Koda gleich hoch",
+"Sie fällt zum Nukleus hin ab und steigt zum Silbenende hin an",
+"Sie ist im Ansatz am höchsten und fällt zum Nukleus hin kontinuierlich ab"
+],
+"fw1-v5-z16": [
+"Flach: enger Bezug Laut–Buchstabe (z. B. Türkisch, Finnisch); tief: unregelmäßiger Bezug (z. B. Französisch, Englisch)",
+"Flach sind Silbenschriften, tief sind Bilderschriften; das Deutsche ist ein tiefes System",
+"Flach: viele Buchstaben, tief: wenige Buchstaben (z. B. Türkisch gegenüber Englisch)",
+"Flach: unregelmäßiger Bezug Laut–Buchstabe; tief: enger Bezug (z. B. Finnisch, Türkisch)"
+],
+"fw1-v7-f02": [
+"*-bar verbindet sich typischerweise mit Verben, weshalb Adjektivbildungen wie '*grün-bar' nicht wohlgeformt sind.",
+"*-bar darf nur nach unbetonten Silben stehen, weshalb Bildungen wie '*lesbar' nicht möglich sind.",
+"*-bar verbindet sich ausschließlich mit Nomen, weshalb Bildungen wie '*essbar' nicht wohlgeformt sind.",
+"*-bar ist im Deutschen völlig unproduktiv, weshalb neue Bildungen wie 'streambar' ausgeschlossen sind."
+],
+"fw1-v5-z12": [
+"Großschreibung von Nomen und Satzanfängen (hat keine Entsprechung in der Lautung)",
+"Die Aussprache von Dialekten, die in der Schrift nicht wiedergegeben wird",
+"Der Plural mit -en, der in Lautung und Schrift gleich markiert wird",
+"Die Betonung auf der ersten Silbe, die in der Schrift sichtbar ist"
+],
+"fw1-v5-z30": [
+"Verschiedene Vorkommen eines Wortes (Wortformen) sollen gleich geschrieben werden",
+"Jedes Wort hat genau einen Laut, der in allen Wortformen gleich geschrieben wird",
+"Wörter werden grundsätzlich getrennt geschrieben, damit ihre Form erhalten bleibt",
+"Fremdwörter werden eingedeutscht, damit ihre Schreibung konstant bleibt"
+],
+"fw1-v9-fz18": [
+"Die Bestandteile des Verbalkomplexes umschließen den Satz: linke und rechte Satzklammer",
+"Das finite Verb steht immer in der Mitte des Satzes, vor und hinter ihm stehen die Felder",
+"Satzzeichen am Satzanfang und Satzende umschließen den Satz und grenzen ihn vom Text ab",
+"Zwei Hauptsätze, die durch ein Komma verbunden und gemeinsam umschlossen werden"
+],
+"fw1-v3-z24": [
+"Im Plural steht /d/ im Silbenansatz und bleibt stimmhaft; im Auslaut wird es verhärtet",
+"Weil /t/ zugrunde liegt und im Plural zwischen Vokalen stimmhaft wird",
+"Weil der Plural ein anderes Wort ist und ein eigenes Phonem /d/ besitzt",
+"Weil im Plural Auslautverhärtung wirkt und /d/ deshalb in allen Formen stimmlos ist"
+],
+"fw1-v4-z15": [
+"Silben sollen einen Ansatz haben, Konsonanten werden bevorzugt der folgenden Silbe zugeschlagen",
+"Silben sollen möglichst viele Kodas haben, Konsonanten werden der vorigen Silbe zugeschlagen",
+"Der Nukleus soll maximal viele Segmente umfassen, Konsonanten gehören zum Silbenkern",
+"Jedes Wort hat zwei Ansätze, Konsonanten werden gleichmäßig auf beide verteilt"
+],
+"fw1-v8-f18": [
+"Keine echte Ergänzung; die Subjektstelle wird nur durch das expletive „es“ gefüllt.",
+"Genau ein Subjekt mit Bedeutung, das als Mitspieler im Satz auftritt.",
+"Ein Subjekt und ein Akkusativobjekt, die beide Bedeutung tragen.",
+"Ein Subjekt, ein Dativ- und ein Akkusativobjekt mit voller Bedeutung."
+],
+"fw1-v3-z16": [
+"[x] erscheint nach hinteren Vokalen, [ç] nach vorderen Vokalen und Konsonanten; nie gleichzeitig",
+"[x] erscheint nach vorderen Vokalen, [ç] nach hinteren Vokalen und Konsonanten; nie gleichzeitig",
+"Beide erscheinen im gleichen Kontext und stehen in freier Variation zueinander",
+"[ç] steht nur am Wortanfang, [x] steht nur am Wortende; beide sind unabhängig"
+],
+"fw1-v4-z18": [
+"Im Ansatz steigt die Sonorität nicht zum Nukleus an (Plosiv–Nasal)",
+"Der Ansatz enthält zu viele Konsonanten für eine einzelne Silbe",
+"Der Nukleus ist ein Konsonant, was im Deutschen nie erlaubt ist",
+"Es enthält Affrikaten, die im Ansatz nicht erlaubt sind"
+],
+"fw1-v1-z19": [
+"Die Entwicklung der Sprache über die Zeit, z. B. Etymologie",
+"Die Verarbeitung der Sprache im Gehirn, z. B. Aphasien und Spracherwerb",
+"Die Sprechhandlung in der Situation, z. B. Sprechakte und Implikaturen",
+"Die Satzstruktur einer Sprache, z. B. Konstituenten und Satzglieder"
+],
+"fw1-v1-z10": [
+"Langue: einzelsprachliches Zeichensystem mit Regeln; Parole: individuelles konkretes Sprechen",
+"Langue ist das konkrete Sprechen, Parole das Zeichensystem mit allen seinen Regeln",
+"Beides sind Dialekte einer Einzelsprache mit unterschiedlicher Reichweite",
+"Langue ist die Schrift der Sprache, Parole der Laut in der gesprochenen Form"
+],
+"fw1-v6-fz19": [
+"Sie werden meist aus phonologischen Gründen (Lauterleichterung) eingefügt, ihre Funktion ist nicht erkennbar.",
+"Sie markieren immer den Plural des ersten Gliedes und haben stets eine erkennbare Funktion.",
+"Sie markieren immer den Genitiv des ersten Gliedes und sind daher Flexionsendungen.",
+"Sie sind Derivationssuffixe, die aus Nomen neue Wörter einer anderen Wortart bilden."
+],
+"fw1-v1-z16": [
+"Wie kann man eine unendliche Sprache lernen? Wohl nicht durch Auswendiglernen aller Sätze",
+"Warum Erwachsene Sprachen schlechter lernen als Kinder; nur durch Auswendiglernen",
+"Wie viele Wörter ein Kind kennt und wie viele Sätze es auswendig lernen kann",
+"Wie Schrift in der Schule gelehrt wird und wie lange das Lernen dauert"
+],
+"fw1-v1-z15": [
+"Sprache lässt sich als komplexes Regelsystem (Grammatik) mit Subsystemen beschreiben",
+"Sprache ist eine bloße Ansammlung von Wörtern ohne feste Regeln",
+"Sprache ist zufällig und lässt sich nicht als Regelsystem beschreiben",
+"Sprache ist nur Schrift und besteht aus Zeichen ohne Subsysteme"
+],
+"fw1-v4-z13": [
+"Sie verlangen einen einfachen Nukleus (ungespannten Kurzvokal)",
+"Sie verlangen einen Langvokal als Nukleus (gespannter Vokal)",
+"Sie verlangen einen Diphthong als Nukleus (zwei Vokale)",
+"Der Nukleus ist beliebig, die Länge des Vokals spielt keine Rolle"
+],
+"fw1-v1-z13": [
+"Wie ist sprachliches Wissen im Geist repräsentiert, und wie kommt es dort hinein?",
+"Wie ändert sich Sprache über die Zeit, und wie verläuft der Sprachwandel in Gesellschaften?",
+"Wie wirkt Sprache in der Gesellschaft, und wie unterscheiden sich soziale Gruppen?",
+"Wie übersetzt ein Computer Sprache, und wie wird sie maschinell verarbeitet?"
+],
+"fw1-v3-z12": [
+"Minimalpaare (z. B. Dichter – Richter, Wald – Wand)",
+"Silbenzählung in Wörtern wie Dichter und Richter",
+"Lautstärkemessung bei Wörtern wie Wald und Wand",
+"Schreibvergleich von Wörtern wie Dichter und Richter"
+],
+"fw1-v7-fz18": [
+"Existiert bereits ein Lemma mit der Bedeutung, ist die Ableitung mit -er blockiert, weil sie redundant wäre (Koch statt #Kocher).",
+"Ein Affix kann nur einmal pro Wort stehen; wiederholte Ableitung ist blockiert (#Kocherer).",
+"Ein Wort ist ungrammatisch, weil es phonologisch zu lang ist (#Kochereiermacher).",
+"Ein Stamm darf keine Affixe tragen, weil er bereits eine Bedeutung hat (#Kocher)."
+],
+"fw1-v7-fz16": [
+"Ge-…-e verbindet sich nicht mit präfigierten Verben (morphologische Beschränkung).",
+"Weil verkaufen ein statisches Verb ist, das keine Ge-…-e-Bildung erlaubt.",
+"Weil -e kein Nominalisierungssuffix ist, sondern eine Pluralendung der Nomen.",
+"Weil Verkauf bereits ein Nomen ist und deshalb nicht noch einmal gebildet wird."
+],
+"fw1-v9-fz13": [
+"Das Objekt sollte etwas Reparierbares (künstlicher Gegenstand) sein",
+"Das Subjekt sollte ein Lebewesen sein, das Objekt im Genitiv stehen",
+"Das Objekt muss im Genitiv stehen, weil das Verb diesen Kasus verlangt",
+"Das Verb muss im Passiv stehen, damit das Objekt Agens ist"
+],
+"fw1-v2-z18": [
+"Obstruenten: Hemmnis wird überwunden (Plosive, Frikative); Sonoranten: Nasale, Liquide, Vokale",
+"Obstruenten: Vokale und Nasale; Sonoranten: Plosive und Frikative ohne Hemmnis",
+"Beide bezeichnen Plosive, die sich nur in der Stimmhaftigkeit unterscheiden",
+"Obstruenten sind immer stimmhaft, Sonoranten immer stimmlos und nasal"
+],
+"fw1-v5-z11": [
+"Schrift ist ein sekundäres System, das von der Lautsprache abhängt (Primat des Mündlichen)",
+"Schrift ist ein eigenständiges System, das völlig unabhängig von der Lautsprache ist",
+"Lautsprache hängt von der Schrift ab, die als primäres System gilt",
+"Beide Systeme sind identisch und bilden eine gemeinsame Einheit"
+],
+"fw1-v5-z13": [
+"Gegenseitige Abhängigkeit, bei synchroner Dominanz der gesprochenen Sprachform",
+"Die Schrift dominiert die gesprochene Sprache auch synchron und bestimmt die Aussprache",
+"Es besteht keinerlei Beziehung zwischen den beiden Sprachformen im Alltag",
+"Nur die Schrift beeinflusst die Lautung, nie umgekehrt die Lautung die Schrift"
+],
+"fw1-v7-fz19": [
+"Wie wahrscheinlich es ist, dass ein Affix spontan neue Wörter bildet; er ist gradient.",
+"Ob ein Affix flektiert werden kann; er ist ein festes Merkmal des Wortes.",
+"Wie viele Silben ein Affix hat; die Zahl bestimmt die Bildung neuer Wörter.",
+"Ob ein Wort in der Schriftsprache vorkommt; er ist ein festes Merkmal."
+],
+"fw1-v6-fz20": [
+"Formenzusammenfall: Verschiedene Kasus-Numerus-Kombinationen haben dieselbe Form; kein Paradigma ist voll spezifiziert.",
+"Eine Form hat mehrere Bedeutungen in verschiedenen Sprachen; Paradigmen sind voll spezifiziert.",
+"Das Nomen hat kein Genus; verschiedene Kasus-Numerus-Kombinationen sind eindeutig markiert.",
+"Der Plural wird nur durch Umlaut gebildet; Kasus werden an Nomen nie markiert."
+],
+"fw1-v7-fz13": [
+"Der Kopf bestimmt die grammatischen Eigenschaften (Wortart, Genus), der Kern trägt die Grundbedeutung.",
+"Der Kopf trägt die Grundbedeutung, der Kern bestimmt die grammatischen Eigenschaften (Wortart, Genus).",
+"Beide sind immer dasselbe: das letzte Glied eines Wortes mit der Grundbedeutung und der Wortart.",
+"Der Kern steht immer links, der Kopf immer rechts; beide haben dieselben Eigenschaften."
+],
+"fw1-v2-z13": [
+"Bei Vokalen ist das Ansatzrohr offen, bei Konsonanten verengt oder geschlossen",
+"Bei Vokalen ist das Ansatzrohr verengt, bei Konsonanten offen und ohne Hemmnis",
+"Vokale sind immer stimmlos, Konsonanten immer stimmhaft und mit Luftstrom",
+"Vokale werden nur mit den Lippen gebildet, Konsonanten nur im Kehlkopf"
+],
+"fw1-v9-fz12": [
+"Der Kasus stimmt im ersten Satz, nur die thematische Rolle passt semantisch nicht; im zweiten ist der Kasus falsch",
+"Beide verletzen nur die thematische Rolle; der Kasus ist in beiden Sätzen richtig",
+"Beide verletzen den Kasus; die thematische Rolle des Objekts ist in beiden stimmig",
+"Der erste ist ungrammatisch, weil die Wortstellung falsch ist; der zweite nur merkwürdig"
+],
+"fw1-v8-f13": [
+"Es können mehrere nebeneinander stehende Konstituenten gleichzeitig getilgt werden, sodass das Ergebnis täuscht.",
+"Weil Weglassen nur bei Nomen möglich ist, nicht bei Verben und Adjektiven.",
+"Weil Ellipsen im Deutschen grundsätzlich ungrammatisch sind und das Ergebnis täuscht.",
+"Weil man damit nur einzelne Wörter, nie aber Wortgruppen testen kann."
+],
+"fw1-v9-fz27": [
+"Rita: Subjekt; schiebt: Prädikat; die Schubkarre: Objekt",
+"Rita: Subjekt; schiebt: Attribut; die Schubkarre: Objekt",
+"Rita: Prädikat; schiebt: Subjekt; die Schubkarre: Objekt",
+"Rita: Objekt; schiebt: Subjekt; die Schubkarre: Subjekt"
+],
+"fw1-v6-fz12": [
+"Morph = konkrete Einheit; Morphem = abstrakte Einheit; Allomorphe = Realisierungsvarianten eines Morphems.",
+"Morph = abstrakte Einheit; Morphem = konkrete Einheit; Allomorph = Wortart.",
+"Alle drei sind Synonyme für die kleinste bedeutungstragende Einheit einer Sprache.",
+"Allomorphe sind Morpheme verschiedener Sprachen, die dieselbe Bedeutung tragen."
+],
+"fw1-v1-z22": [
+"Bedeutung von Wörtern und Sätzen, z. B. Mehrdeutigkeiten",
+"Wortstellung und Satzstrukturen, z. B. Satzgliedfolge im Deutschen",
+"Sprachverwendung in Situationen, z. B. Sprechakte und Höflichkeit",
+"Lautbildung und Lautwahrnehmung, z. B. Artikulation von Vokalen"
+],
+"fw1-v4-z14": [
+"Koronale Obstruenten ([s], [t]) dürfen zusätzlich im Reim stehen",
+"Alle Plosive dürfen zusätzlich im Reim stehen, auch labiale und velare",
+"Nur Nasale dürfen zusätzlich im Reim stehen, z. B. [m] oder [n]",
+"Es gibt keine Ausnahme: Der Reim darf nie mehr als zwei Konsonanten tragen"
+],
+"fw1-v3-z15": [
+"Verschiedene Realisierungen eines Phonems, die keine Bedeutung unterscheiden",
+"Verschiedene Phoneme mit gleicher Bedeutung, die in allen Kontexten austauschbar sind",
+"Zwei Wörter mit gleichem Klang und verschiedener Bedeutung (Homophone)",
+"Silben mit gleichem Nukleus und verschiedenem Ansatz, die sich reimen"
+],
+"fw1-v7-fz11": [
+"Der Kopf ist das Suffix -bar (rechts); un- bestimmt die Wortart nicht.",
+"Weil un- immer Adjektive bildet; der Kopf ist das Präfix am linken Rand.",
+"Weil trag ein Adjektivstamm ist und un- daran nichts ändert.",
+"Weil Präfixe immer die Wortart bestimmen; un- ist hier der Kopf."
+],
+"fw1-v7-fz10": [
+"Immer am rechten Rand (Kopfparameter: rechts).",
+"Immer am linken Rand (Kopfparameter: links).",
+"Beim Stamm, nie beim Affix; unabhängig von der Position.",
+"Beim längsten Bestandteil, unabhängig von der Stellung."
+],
+"fw1-v6-fz10": [
+"2 Morpheme (schreib + st), 1 Silbe",
+"1 Morphem (schreibst), 1 Silbe",
+"2 Morpheme (schreib + st), 2 Silben",
+"1 Morphem (schreibst), 2 Silben"
+],
+"fw1-v8-f09": [
+"Eine kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter sind Konstituenten.",
+"Ausschließlich ein Satzglied mit mindestens zwei Wörtern; Einzelwörter sind keine Konstituenten.",
+"Jede beliebige Folge von Wörtern, die im Satz nebeneinander steht; auch ohne Funktion.",
+"Nur das finite Verb mit seinen Ergänzungen; alle anderen Wortgruppen sind keine Konstituenten."
+],
+"fw1-v8-f20": [
+"Argumente müssen obligatorisch ausgedrückt werden, Modifikatoren (Attribute, Adverbiale) nicht.",
+"Argumente sind immer Adjektive, Modifikatoren immer Nomen; beide sind obligatorisch.",
+"Modifikatoren sind obligatorisch, Argumente (Subjekt, Objekte) sind freiwillig und können fehlen.",
+"Es gibt keinen Unterschied, Argumente und Modifikatoren sind Synonyme für Attribute."
+],
+"fw1-v2-z15": [
+"Vertikale Zungenlage, horizontale Zungenlage, Lippenrundung, gespannt/ungespannt",
+"Artikulationsort, Artikulationsart, Stimmhaftigkeit und Nasalität (wie bei Konsonanten)",
+"Betonung, Länge, Ansatz und Koda (die Parameter der Silbenstruktur)",
+"Frequenz, Lautstärke, Dauer und Tonhöhe (die akustischen Parameter)"
+],
+"fw1-v5-z28": [
+"Vokalverdoppelung kommt nur bei <aa>, <ee>, <oo> vor",
+"Weil diese Vokale nie lang sind und keine Dehnung brauchen",
+"Weil diese Vokale immer ungespannt sind und gekürzt werden",
+"Weil sie nur in Fremdwörtern vorkommen und dort kurz sind"
+],
+"fw1-v4-z10": [
+"Ansatz (Onset) und Reim, der Reim aus Nukleus und Koda",
+"Anlaut, Auslaut und Inlaut, wobei der Inlaut den Kern bildet",
+"Kopf, Rumpf und Fuß, wobei der Rumpf den Silbenkern trägt",
+"Onset, Nukleus und Koda als drei gleichrangige Teile ohne Reim"
+],
+"fw1-v9-f02": [
+"eine beliebig komplexe Konstituente",
+"Das finite Verb in der linken Satzklammer",
+"Eine Konstituente aus der rechten Satzklammer",
+"Der gesamte Verbalkomplex des Satzes"
+],
+"fw1-v9-f03": [
+"Hans fragt, ob Maria Spanisch lernt.",
+"Hans fragt: Lernt Maria Spanisch?",
+"Hans sagt, Maria lernt jetzt Spanisch.",
+"Würde Frau S. doch bald abreisen?"
+],
+"fw1-v2-z16": [
+"Das gesenkte Velum: die Luft strömt durch die Nase",
+"Die geschlossenen Stimmlippen: der Luftstrom wird gestoppt",
+"Die gerundeten Lippen: die Luft strömt durch den Mund",
+"Der gehobene Kehlkopf: die Luft wird im Rachen gestaut"
+],
+"fw1-v5-z20": [
+"<sch>, <ch>, <qu> und <ß>",
+"<tz>, <ng>, <pf> und <ck>",
+"<st>, <sp>, <sch> und <x>",
+"<eu>, <au>, <ei> und <ie>"
+],
+"fw1-v8-f15": [
+"Nach der Wortart des Kopfes und der Distribution, also wo die Konstituente im Satz stehen kann.",
+"Nach der Länge in Silben und der Zahl der Wörter, die die Konstituente enthält.",
+"Nach der Position in der Wortbildung, also ob sie durch Derivation oder Komposition entstanden ist.",
+"Nach dem Alter des Wortes im Sprachwandel und seiner Herkunft aus anderen Sprachen."
+],
+"fw1-v5-z24": [
+"Über 20 Vokalphoneme, aber nur 8 Vokalbuchstaben",
+"8 Vokalphoneme, aber über 20 Vokalbuchstaben",
+"Genau 5 Vokalphoneme und genau 5 Vokalbuchstaben",
+"12 Vokalphoneme und genau 12 Vokalbuchstaben"
+],
+"fw1-v3-z18": [
+"Tilgung von Segmenten (Synkope, Apokope)",
+"Einfügung von Segmenten (Epenthese)",
+"Umstellung von Segmenten (Metathese)",
+"Angleichung von Segmenten (Assimilation)"
+],
+"fw1-v2-z10": [
+"Artikulatorische, akustische und auditive Phonetik",
+"Graphematische, morphologische und syntaktische Phonetik",
+"Phonologische, semantische und pragmatische Phonetik",
+"Initiative, phonatorische und artikulatorische Phonetik"
+],
+"fw1-v3-z11": [
+"Phoneme in Schrägstrichen /b/, Phone in eckigen Klammern [b]",
+"Phoneme in eckigen Klammern [b], Phone in Schrägstrichen /b/",
+"Beide in spitzen Klammern <b>, wie Grapheme",
+"Beide in runden Klammern (b), wie Einschübe"
+],
+"fw1-v7-fz21": [
+"Teile der Wörter werden verschmolzen oder abgeschnitten (Brunch = breakfast + lunch).",
+"Es werden zwei vollständige freie Morpheme unverändert aneinandergehängt.",
+"Es wird ein Flexionsaffix an einen Stamm angefügt.",
+"Es entsteht lediglich eine neue Wortform desselben Wortes."
+],
+"fw1-v8-f02": [
+"Weil es ein relativ grober Test ist, da sich viele Konstituententypen prinzipiell nicht pronominalisieren lassen.",
+"Weil Pronomen im Deutschen grundsätzlich nicht im Vorfeld stehen dürfen.",
+"Weil durch eine Pronominalisierung die Grammatikalität jedes Satzes zerstört wird.",
+"Weil Pronominalisierung ausschließlich bei Verben angewendet werden kann."
+],
+"fw1-v2-z14": [
+"Artikulationsart, Artikulationsort, Stimmhaftigkeit",
+"Vokalhöhe, Lippenrundung und Gespanntheit",
+"Länge, Betonung und Tonhöhe der Laute",
+"Ansatz, Nukleus und Koda der Silbe"
+],
+"fw1-v3-08": [
+"`/g/`, weil nur die Auslautverhärtung aus stimmhaft stimmlos macht.",
+"`/k/`, weil man am Wortende `[k]` hört.",
+"`/g/`, weil das Wort mit g geschrieben wird.",
+"`/k/`, weil `[k]` zwischen Vokalen stimmhaft wird.",
+"`/x/`, weil der Laut velar ist und am Wortende nur [k] hörbar bleibt."
+],
+"fw1-v7-fz15": [
+"Sie sind immer exozentrisch: Das zweite Element ist Kopf, aber nicht Kern.",
+"Beide Glieder sind gleichberechtigt (parataktisch) und stehen nebeneinander.",
+"Das erste Glied verhält sich wie ein Objekt des zweiten Gliedes.",
+"Sie entstehen durch Präfigierung eines Verbs oder Adjektivs."
+],
+"fw1-v1-07": [
+"Man muss das Regelsystem lernen, weil sich unendlich viele Sätze nicht merken lassen.",
+"Man muss jeden Satz einmal gehört haben, um ihn bilden zu können.",
+"Sehr lange Sätze gehören nicht mehr zur Sprache und sind keine Sätze.",
+"Sprache folgt keinen Regeln, sondern entsteht nur durch Zufall im Gespräch.",
+"Nur Erwachsene können so lange Sätze verstehen, Kinder lernen sie erst später."
+],
+"fw1-v8-f12": [
+"Sie stellt eine Konstituente ins Vorfeld vor das finite Verb; das geht wegen der V2-Stellung im Hauptsatz.",
+"Sie ersetzt eine Konstituente durch ein Pronomen; das klappt wegen der Kasusflexion.",
+"Sie lässt eine Konstituente weg; das klappt wegen der Ellipse im Deutschen.",
+"Sie erfragt eine Konstituente; das klappt wegen der W-Wörter im Deutschen."
+],
+"fw1-v7-fz12": [
+"Das Suffix -chen ist der Kopf und vererbt sein Genus (Neutrum).",
+"Weil Verkleinerungsformen immer zufällig ein Neutrum bilden.",
+"Weil „Frau“ in „Frauchen“ kein Nomen mehr ist, sondern ein Affix.",
+"Weil die Flexion das Genus ändert und das Neutrum die Grundform ist."
+],
+"fw1-v7-f03": [
+"Weil es bereits ein etabliertes Lemma ('Dieb') mit derselben Bedeutung gibt.",
+"Weil das Suffix '-er' keine Agensnominalisierung erlaubt, sondern nur Orte bezeichnet.",
+"Weil phonologische Beschränkungen die Verknüpfung von Stamm und Suffix verhindern.",
+"Weil es sich um ein exozentrisches Kompositum handelt, das nicht im Lexikon steht."
+],
+"fw1-v7-f07": [
+"Beide Bestandteile sind gleichberechtigt und nebeneinandergeordnet (parataktisch).",
+"Das erste Element ordnet sich dem zweiten semantisch unter (Determinativkompositum).",
+"Es ist grundsätzlich kernlos und verweist auf eine dritte, nicht genannte Entität.",
+"Es entsteht durch ein Zirkumfix, das Stamm und Suffix umschließt."
+],
+"fw1-v5-z15": [
+"Eine Silbenschrift (Liberia)",
+"Eine Alphabetschrift (Liberia)",
+"Eine Bilderschrift (Liberia)",
+"Eine Konsonantenschrift (Liberia)"
+],
+"fw1-v4-11": [
+"Vokalharmonie: Die Pluralendung richtet sich nach dem Vokal des Stamms.",
+"Auslautverhärtung: Die Endung wird am Wortende stimmlos gesprochen.",
+"Epenthese: In den Plural wird ein Stützvokal eingefügt, der sich anpasst.",
+"Freie Allophonie: -lar und -ler sind beliebig austauschbar."
+],
+"fd1-v6-fz15": [
+"Individuelles Interesse (gegenstandsbezogen), tätigkeitsbezogener Wert (Vergnügen)",
+"Belohnungen und Noten für gutes Lesen, extern gesteuert",
+"Zwang und Kontrolle durch Eltern und Lehrkräfte, extern gesteuert",
+"Soziale Anerkennung durch Mitschüler:innen, extern gesteuert"
+],
+"fd1-v7-fz19": [
+"Literarische Texte verweisen nicht direkt auf die Wirklichkeit; Kinder lernen, Fiktion und Wirklichkeitsaussage zu unterscheiden und Wirklichkeitsbezüge (z. B. Zeitkolorit) zu erkennen",
+"Literarische Texte bilden die Wirklichkeit unmittelbar ab; Kinder lernen, Fiktion und Realität gleichzusetzen und Wahrheit zu prüfen",
+"Phantastische Welten gehören nicht in den Unterricht; Kinder lernen, nur realistische Texte zu verstehen und Fiktionssignale zu meiden",
+"Fiktion ist im Kern Lüge; Kinder lernen, erfundene Inhalte als falsch zu erkennen und Wirklichkeitsbezüge im Text auszublenden"
+],
+"fd1-v5-fz10": [
+"Lesbarkeit der Oberfläche, lokale Kohärenz, globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit",
+"Schriftgröße, Layout, Zeilenabstand, Textlänge, Abbildungen und Seitenzahl der Lesetexte",
+"Wortlänge, Satzlänge, Silbenzahl, Wortfrequenz und Zahl der Fremdwörter im Text",
+"Thema, Textsorte, Autorschaft, Erscheinungsjahr, Verlag und Preis des Lesetextes"
+],
+"sb2-v8-fz15": [
+"Buchdruck, Reformation, Nationalstaat, Kolonialismus, Revolution; Schriftspracherwerb wird zur Voraussetzung für Teilhabe",
+"Die Erfindung des Fernsehens, der Rundfunk, der Film, das Telefon und das Internet",
+"Die Digitalisierung, Computer, Smartphones, soziale Medien und künstliche Intelligenz",
+"Nur der Buchdruck; Reformation, Nationalstaat und Revolution spielten keine Rolle"
+],
+"fd1-v5-fz11": [
+"Verstehen ist Konstruktion: Wird das Thema vor dem Text genannt, verstehen Leser:innen deutlich mehr (Ø-Score 4,50 gegenüber 2,29 ohne Thema)",
+"Das Thema danach hilft am meisten: Wird es erst nach dem Text genannt, verstehen Leser:innen deutlich mehr",
+"Alle Gruppen verstehen gleich viel: Das Thema vor oder nach dem Text hat keinen Einfluss auf das Verstehen",
+"Das Thema ist unwichtig: Entscheidend sind allein Lesetempo und Wortschatz der Leser:innen beim Verstehen"
+],
+"sb2-v7-fz19": [
+"Schulische Sozialisationseinflüsse, die nicht im offiziellen Lehrplan stehen, z. B. soziale Regeln und Routinen",
+"Der offizielle Lehrplan der Schule, der von der Schulleitung festgelegt und veröffentlicht wird, z. B. Fächer",
+"Der geheime Plan der Schulleitung für Personalentscheidungen und Budgetfragen, der nicht veröffentlicht wird",
+"Ein verdeckter Notenschlüssel, nach dem Lehrkräfte Leistungen bewerten, ohne ihn den Schülern zu nennen"
+],
+"sb2-v7-fz11": [
+"Der Mensch als Träger sozial vorgeformter Rollen am Schnittpunkt von Einzelnem und Gesellschaft",
+"Ein rein biologisches Wesen, dessen Verhalten allein durch Instinkte und Triebe bestimmt wird",
+"Ein autonomes Individuum, das völlig ohne gesellschaftliche Normen und Rollenerwartungen handelt",
+"Der Mensch als reines Nutzenmaximierer, der nur eigene ökonomische Interessen verfolgt"
+],
+"sb2-v7-fz15": [
+"Von der Integration des Menschen in die soziale Ordnung hin zur Entwicklung einer autonom handlungsfähigen Persönlichkeit",
+"Es gab keinen Wechsel: Die Forschung blieb bei der Integration des Menschen in die soziale Ordnung",
+"Von der Persönlichkeit zur Maschine: Sozialisation wird als technischer Prozess der Programmierung gesehen",
+"Von der Freiheit zur Anpassung: Heute steht die Einordnung des Menschen in die Gesellschaft im Mittelpunkt"
+],
+"sb2-v9-fz13": [
+"Bildung und berufliche Position der Eltern prägen Wertvorstellungen (Selbstbestimmtheit vs. Konformität), diese prägen Erziehungsstile und damit schulische Leistungen",
+"Nur das Einkommen der Eltern bestimmt die Schulleistung, unabhängig von Werten und Erziehungsstilen",
+"Eltern geben ausschließlich genetische Anlagen weiter, Erziehungsstile spielen für die Schulleistung keine Rolle",
+"Schulleistungen der Kinder bestimmen den Beruf der Eltern, die darauf ihre Wertvorstellungen ausrichten"
+],
+"g1-v2-f06": [
+"Muster, Strukturen, funktionaler Zusammenhang",
+"Größen und Messen (Längen, Flächen, Gewichte)",
+"Daten, Häufigkeit und Wahrscheinlichkeit (Zufall)",
+"Raum und Form (Geometrie, Körper, Abbildungen)"
+],
+"sb2-v8-fz11": [
+"Erziehung als Interaktion: wechselseitiger Beziehungsprozess, Begegnung statt Einwirkung",
+"Erziehung als Technologie: planbare Einwirkung auf das Kind mit festem Ziel",
+"Erziehung ist nicht möglich, weil jeder Mensch sich selbst bildet",
+"Erziehung ist nur Wissensvermittlung durch die Lehrkraft in der Schule"
+],
+"g1-v5-f05": [
+"Für 5.000 existiert kein Buchstabe V mit Überstrich im Standard-Repertoire; größere Einheiten erfordern eigene Regeln/Zeichen bzw. Tausender werden mit M notiert (MMM...).",
+"Es dürfen niemals mehr als zwei gleiche Zeichen unmittelbar nebeneinander stehen; M darf nur einmal vorkommen.",
+"Subtraktionsstellungen wie XC sind in der römischen Zahlschrift generell unzulässig und müssen additiv geschrieben werden.",
+"Die Einer müssen vor den Tausendern notiert werden; die Zeichen stehen dort in aufsteigender Folge der Werte."
+],
+"g1-v5-f07": [
+"Unsicherheit wegen der Sprechweise deutscher Zahlen (Inversion), Rechts-Links-Schwäche oder mangelndes Stellenwertverständnis.",
+"Das Kind hat das Zehnersystem mit dem Sexagesimalsystem verwechselt und deshalb falsch gebündelt.",
+"Das Kind hat den Greedy-Algorithmus fehlerhaft angewendet und Bündelungen in der falschen Reihenfolge gebildet.",
+"Das Kind hat den Zahlenwert mit dem Anzahlaspekt vertauscht und die Stellenwerte dadurch umgekehrt."
+],
+"sb2-v10-f12": [
+"Individuation und Abgrenzung gegenüber den Normen der älteren Generation.",
+"Scholarisierung des Freizeitverhaltens durch schulische Strukturen und Leistungsdruck.",
+"Epistemic Injustice im familiären Rahmen durch Missachtung des Wissens der Jugendlichen.",
+"Versagen der Erziehungspartnerschaft zwischen Eltern, Schule und Jugendhilfe."
+],
+"g1-v5-f12": [
+"Weil die einzelnen Zeichen weitgehend positionsunabhängig ihren Wert transportieren und keine feste Stellenwertstruktur mit Null vorliegt.",
+"Weil römische Zahlen nur ungerade Basen verwenden, die Stellen deshalb nicht untereinander stehen können.",
+"Weil bei römischen Zahlen das Horner-Schema verpflichtend ist und die Reihenfolge der Stellen vorgibt.",
+"Weil römische Zahlen nur additiv und niemals subtraktiv genutzt werden dürfen, was Überträge verhindert."
+],
+"g1-v8-f06": [
+"Weil der Rechenstrich eine fortlaufende Handlungsrichtung abbildet und getrennte Teilergebnisse auf verschiedenen Stellenwerten dort nicht sinnvoll dargestellt werden können.",
+"Weil am Rechenstrich prinzipiell keine negativen Zwischenergebnisse notiert werden dürfen und Teilschritte sich nicht ordnen lassen.",
+"Weil der Rechenstrich ausschließlich für die Multiplikation und Division entwickelt wurde und Addition dort nicht darstellbar ist.",
+"Weil beim stellenweisen Rechnen zu viele Pfeile gezeichnet werden müssten und die Übersichtlichkeit der Darstellung verloren ginge."
+],
+"g1-v5-f09": [
+"Der Greedy-Algorithmus arbeitet von links nach rechts (von den größten Bündeln her), während das Divisionsrestverfahren von den Einern her (von rechts nach links) arbeitet.",
+"Der Greedy-Algorithmus nutzt Division mit Rest, während das Divisionsrestverfahren Potenzen der Basis nacheinander abzieht.",
+"Der Greedy-Algorithmus funktioniert nur für Stellenwertsysteme mit einer Basis g größer als 10, das andere dagegen immer.",
+"Das Divisionsrestverfahren ist nur für das Dreiersystem anwendbar, der Greedy-Algorithmus dagegen für alle Systeme."
+],
+"g1-v8-f07": [
+"Kinder sollen Grundaufgaben gedächtnismäßig beherrschen, Umkehrungen sicher ableiten und Aufgaben auf analoge Aufgaben im Zahlenraum bis zur Million übertragen.",
+"Kinder sollen alle dreistelligen Additionsaufgaben ausschließlich schriftlich im Kopf berechnen und Zwischenschritte nicht notieren.",
+"Kinder sollen das Auswendiglernen von Aufgaben vollständig durch halbschriftliche Notizen ersetzen und Kopfrechnen vermeiden.",
+"Kinder sollen das schriftliche Rechnen beherrschen und auf halbschriftliche Strategien verzichten, Kopfrechnen entfällt."
+],
+"g1-v8-f09": [
+"Beim Zahlenrechnen wird mit Ganzen Zahlen unter Nutzung von Rechengesetzen operiert, während beim Ziffernrechnen nach Algorithmen ziffernweise gerechnet wird.",
+"Zahlenrechnen bezeichnet das Rechnen mit Taschenrechnern, Ziffernrechnen das Rechnen mit Papier und Stift.",
+"Zahlenrechnen ist ein anderes Wort für schriftliches Rechnen, Ziffernrechnen steht dagegen für das Kopfrechnen.",
+"Zahlenrechnen erlaubt nur das Addieren, Ziffernrechnen umfasst dagegen alle vier Grundrechenarten und Brüche."
+],
+"sb2-v9-f04": [
+"Personengebundene Fertigkeiten, Verhaltens- und Sprechweisen, die in einem zeitintensiven Verinnerlichungsprozess erworben werden.",
+"Materieller Besitz von Büchern, Kunstgegenständen, Instrumenten oder wissenschaftlichen Geräten im Eigentum einer Person.",
+"Formal anerkannte Bildungs- und Studienabschlüsse, Zertifikate und Titel einer Person, die institutionell bestätigt sind.",
+"Finanzielle Mittel und Ersparnisse einer Familie, die sie gezielt für die Bildung der Kinder investiert."
+],
+"g1-v9-f05": [
+"Das Handlungsergebnis ist am Ende auf der Legetafel nicht direkt als eigenständige Plättchenmenge ablesbar.",
+"Es erfordert die Anwendung des Assoziativgesetzes, das mit dem Material nicht darstellbar ist.",
+"Zehnerstangen dürfen bei diesem Verfahren nicht umgebündelt werden, daher bleibt der Rest unklar.",
+"Das Verfahren lässt sich nicht auf der symbolischen Ebene darstellen, deshalb entsteht kein Rechenweg."
+],
+"g1-v1-f09": [
+"V12: Diagnose (Fehleranalyse und Standortbestimmung)",
+"V03: Peano-Axiome und Zahlbereiche (Axiomatik der natürlichen Zahlen)",
+"V05: Historische Zahlsysteme (Bündelung und Stellenwert)",
+"V11: Vollständige Induktion (Beweisverfahren für natürliche Zahlen)"
+],
+"fw1-v2-11": [
+"Die Stimmlippen im Kehlkopf erzeugen den Grundton.",
+"Durch Ausatmen entsteht ein Luftstrom aus der Lunge.",
+"Mund- und Nasenraum formen den Sprachlaut im Ansatzrohr.",
+"Das Ohr nimmt den Schall auf und leitet ihn weiter.",
+"Die Zunge bildet im Mundraum einen Verschluss."
+],
+"fd1-v7-f13": [
+"Sie fördert dialogische Auseinandersetzung mit literarischen Texten",
+"Sie ist ausschließlich schriftlich und lässt Mündliches außen vor",
+"Sie betont Monologe der Lehrkraft statt Austausch der Kinder",
+"Sie vermeidet Diskussionen über Fiktion und fragt nur Inhalte ab"
+],
+"g1-v4-f11": [
+"Es widerspricht aktuellen Erkenntnissen zum konstruktivistischen Lernen und erschwert das Erkennen von Zahlbeziehungen.",
+"Es führt zu einer Überforderung leistungsschwacher Kinder und verlangt das Erfassen großer Mengen schon im ersten Schulmonat.",
+"Es verlangt die simultane Erfassung von Mengen über 100 und setzt dafür zwingend Anschauungsmaterial voraus.",
+"Es setzt zwingend den Gebrauch digitaler Medien voraus und verhindert damit das Zählen mit den Fingern."
+],
+"sb2-v9-fz12": [
+"Durch Bildung, berufliche Stellung und Einkommen",
+"Durch Alter, Geschlecht und Staatsangehörigkeit der Eltern",
+"Nur durch die Wohnlage und die Größe der Wohnung",
+"Durch Zahl der Geschwister, Familienstand und Religion"
+],
+"sb2-v10-f05": [
+"Die Institution beantwortet ein adoleszentes Moratorium mit Kriminalisierung und Aufrechterhaltung der institutionellen Logik.",
+"Die Schule unterstützt Sarahs Ablösungsprozess optimal, indem sie ihre Autonomie und ihr politisches Engagement fördert.",
+"Sarah leidet unter fehlenden Peer-Beziehungen und sucht deshalb Anschluss bei Erwachsenen, was die Schule bestraft.",
+"Es handelt sich um eine gelungene Scholarisierung der Freizeit ohne Anzeichen von Spannungen zwischen den Generationen."
+],
+"g1-v7-f12": [
+"Es zerlegt große Faktoren in überschaubare Teilprodukte gemäß dem Distributivgesetz.",
+"Es nutzt das Kommutativgesetz, um die Faktoren zu tauschen und große Zahlen zu vertauschen.",
+"Es wandelt die Multiplikation in eine Subtraktion großer Zahlen um und vereinfacht so die Rechnung.",
+"Es zeigt die Assoziativität der Division und teilt große Faktoren in gleiche Summanden."
+],
+"fd1-v7-f12": [
+"Schreiben nach literarischen Mustern",
+"Mathematisches Logiktraining mit Texten",
+"Physikalische Experimente zu Texten",
+"Grammatikübungen zu literarischen Texten"
+],
+"fd1-v7-f08": [
+"Er vernachlässigt die Entwicklung von Irritationsbereitschaft",
+"Er legt zu viel Wert auf Lesegeschwindigkeit",
+"Er fokussiert ausschließlich auf digitale Medien",
+"Er ignoriert die grammatischen Grundlagen"
+],
+"g1-v9-f06": [
+"Nach der Einführung schriftlicher Verfahren rechnete die Mehrheit der Kinder die Aufgabe schriftlich.",
+"Die meisten Kinder nutzten spontan die halbschriftliche Strategie des Ergänzens und rechneten die Aufgabe im Kopf.",
+"Fast alle Kinder lösten die Aufgabe fehlerfrei im Kopf, schriftlich rechnete nur eine kleine Minderheit.",
+"Die Kinder verweigerten die Lösung, weil sie die Aufgabe wegen der kleinen Differenz für zu leicht hielten."
+],
+"sb1-v2-14": [
+"Lernziel- und Kompetenzorientierung",
+"Reformpädagogik (Kind und Erfahrung)",
+"Traditionelle Schulpädagogik (Stoff und Autorität)",
+"Jenaplan-Pädagogik (Gruppen und Wochenplan)",
+"Humboldtsches Bildungsideal (Selbstbildung)"
+],
+"g1-v2-f03": [
+"Das E-I-S-Prinzip (Auswahl grundlegender Darstellungsweisen)",
+"Das Prinzip der durchgängigen Sprachbildung (Fachsprache)",
+"Die reine Akkommodation nach Piaget (Anpassung)",
+"Das Prinzip des formal-operativen Denkens (Abstraktion)"
+],
+"sb2-v10-f08": [
+"Erfahrung von Anerkennung, Zugehörigkeit und Empowerment außerhalb selektiver Leistungsnormen.",
+"Durchsetzung der Scholarisierung im Freizeitbereich durch schulische Leistungsnormen.",
+"Herstellung von Homogenität durch institutionelle Vorgaben und verbindliche Ziele.",
+"Einschränkung der Spielräume durch gesetzliche Auflagen des Schulgesetzes."
+],
+"sb2-v3-z15": [
+"Ökonomisch, sozial-kulturell und politisch",
+"Technologisch, ökologisch und demografisch",
+"Regional, historisch und religiös-kulturell",
+"Militärisch, juristisch und wirtschaftlich"
+],
+"g1-v4-f10": [
+"Kinder mit explizitem Fingerzähltraining verbesserten sich im Nachtest deutlich stärker als die Kontrollgruppe.",
+"Das Fingerzählen führte nach dem Training zu einer deutlichen Verschlechterung der Rechenleistung der Kinder.",
+"Die Kontrollgruppe schnitt im Nachtest deutlich besser ab als die Gruppe mit Fingerzähltraining.",
+"Zwischen Trainings- und Kontrollgruppe konnte im Nachtest kein Unterschied festgestellt werden."
+],
+"sb2-v10-f09": [
+"Die zentrale Entwicklungsaufgabe besteht im Austarieren von Identität versus Identitätsdiffusion.",
+"Die zentrale Entwicklungsaufgabe besteht im Erwerb von Urvertrauen gegenüber Misstrauen.",
+"Sie findet im Kleinkindalter statt und bereitet auf das Schulalter und den Beruf vor.",
+"Sie verläuft ohne psychosoziale Krisen, da die Identität bereits in der Kindheit feststeht."
+],
+"sb2-v10-f11": [
+"Das Erkenne und Ausbalancieren unauflösbarer Antinomien anstelle des Suchens nach einer perfekten Standardlösung.",
+"Das strikte Befolgen der Vorgaben des Kultusministeriums ohne jede Abweichung im Alltag.",
+"Das Auflösen aller Widersprüche durch wissenschaftlich bewiesene Unterrichtsmethoden und Standards.",
+"Das Vermeiden jeglicher Disziplinierung und jeder Bewertung im Schulalltag der Kinder."
+],
+"g1-v1-f02": [
+"Teilnahmenachweise in den Übungen zu G1-G und G1-A sowie das Bestehen der Modulabschlussklausur",
+"Das Bestehen zweier getrennter Teilklausuren in G1-A und in G1-G sowie die regelmäßige Anwesenheit",
+"Eine bestandene Klausur in G1-A und ein abgegebenes Portfolio in G1-G sowie alle Hausaufgaben",
+"Die Anwesenheit in allen Vorlesungen sowie eine bestandene mündliche Modulprüfung im Prüfungszeitraum"
+],
+"g1-v2-f10": [
+"Fehler sind als normale Etappen und Konstruktionen auf dem Weg zur richtigen Vorstellung zu verstehen.",
+"Fehler müssen durch sofortige Kleinschrittigkeit im Unterricht vermieden werden, damit sich nichts Falsches festsetzt.",
+"Fehler beweisen, dass die Schülerin oder der Schüler im Unterricht nicht aufmerksam zugehört hat.",
+"Fehler entstehen nur, wenn die Lehrkraft falsche Abbildungen oder Erklärungen vermittelt hat."
+],
+"fd1-v9-f08": [
+"Sie nutzt Peers für Tutoring und Ko-Konstruktion und unterstützt das Schreiben prozess- und ressourcenorientiert.",
+"Sie führt jeden Morgen einen verpflichtenden mündlichen Erzählkreis im Plenum durch und bewertet die Beiträge.",
+"Sie verbietet Ko-Konstruktion unter Peers, um Einzelleistungen objektiv bewerten zu können.",
+"Sie bewertet ausschließlich das fertige Endprodukt und verzichtet auf jede Unterstützung des Schreibprozesses."
 ]
 }
