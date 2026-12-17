@@ -1,0 +1,567 @@
+{
+ "quelle": "98eac7cc53011c37",
+ "art": 2,
+ "folien": 73,
+ "erstellt": "2026-12-17",
+ "modell": "claude-sonnet-5-5",
+ "teile": [
+  {
+   "von": 1,
+   "bis": 1,
+   "titel": "Titel",
+   "punkte": [
+    "Einführung in Unterricht, Diagnostik und Beratung: Schüler:innenorientierte Methoden."
+   ]
+  },
+  {
+   "von": 2,
+   "bis": 2,
+   "titel": "Gliederung",
+   "punkte": [
+    "Sechs Themen von Grundlagen von Unterricht bis Diagnostik."
+   ]
+  },
+  {
+   "von": 3,
+   "bis": 3,
+   "titel": "Übersicht heutige Sitzung",
+   "punkte": [
+    "Unterrichtsgestaltung: 5.1 **Lehrkraftgesteuerte Methoden**, 5.2 **Schüler:innenorientierte Methoden**, 5.3 **Individualisierende Ansätze**."
+   ]
+  },
+  {
+   "von": 4,
+   "bis": 4,
+   "titel": "Literatur",
+   "punkte": [
+    "Kapitel 5.1 und 5.2 in Kunter und Trautwein (2026), Psychologie des Unterrichts."
+   ]
+  },
+  {
+   "von": 5,
+   "bis": 5,
+   "titel": "5.2 Schüler:innenorientierte Methoden",
+   "punkte": []
+  },
+  {
+   "von": 6,
+   "bis": 6,
+   "titel": "Was ist eine „Methode“?",
+   "punkte": [
+    "**Unterrichtsmethoden** sind übergeordnete Muster für Planung und Umsetzung längerer, in sich geschlossener Unterrichtssequenzen.",
+    "Sie umfassen Handlungsmuster von Lehrkräften und verwenden unterschiedliche Sozialformen."
+   ]
+  },
+  {
+   "von": 7,
+   "bis": 7,
+   "titel": "Übersicht: Unterrichtsmethoden",
+   "punkte": [
+    "**Frontalunterricht**: Vortrag, Direkte Instruktion, Fragend-entwickelndes Gespräch."
+   ]
+  },
+  {
+   "von": 8,
+   "bis": 8,
+   "titel": "Übersicht: Unterrichtsmethoden (Fortsetzung)",
+   "punkte": []
+  },
+  {
+   "von": 9,
+   "bis": 9,
+   "titel": "Schüler:innenorientierte Methoden",
+   "punkte": [
+    "Dazu zählen **Kooperatives Lernen**, **Individualisierende Methoden** und **Entdeckendes Lernen**."
+   ]
+  },
+  {
+   "von": 10,
+   "bis": 10,
+   "titel": "Übersicht: Unterrichtsmethoden (Fortsetzung)",
+   "punkte": []
+  },
+  {
+   "von": 11,
+   "bis": 11,
+   "titel": "5.2.1 Kooperative Methoden",
+   "punkte": []
+  },
+  {
+   "von": 12,
+   "bis": 12,
+   "titel": "Gruppenarbeit als gängige Methode",
+   "punkte": [
+    "Leitfragen: Was halten Sie von Gruppenarbeit? Was macht eine gute Gruppenarbeit aus?"
+   ]
+  },
+  {
+   "von": 13,
+   "bis": 13,
+   "titel": "Das Potenzial von Gruppenarbeit",
+   "punkte": [
+    "**Motivationale Prozesse**: Gruppensituation mit Gleichaltrigen, soziale Eingebundenheit, Gruppenbelohnung und Wettbewerb.",
+    "**Kognitive Prozesse**: Auslösen kognitiver Konflikte, Interaktion und Diskurs mit anderen."
+   ]
+  },
+  {
+   "von": 14,
+   "bis": 14,
+   "titel": "Typische Probleme bei Gruppenarbeiten",
+   "punkte": [
+    "Effekte: **Koordinationsschwierigkeiten**, **Trittbrettfahrer-Effekt**, **Soziales Faulenzen**."
+   ]
+  },
+  {
+   "von": 15,
+   "bis": 15,
+   "titel": "Unterschied Gruppenarbeit und kooperatives Lernen",
+   "punkte": [
+    "**Gruppenarbeit**: Sozialform mit Kleingruppen, Aufgabenstellung und Interaktion sind nicht festgelegt.",
+    "**Kooperatives Lernen**: Format der Zusammenarbeit zwischen Lernenden."
+   ]
+  },
+  {
+   "von": 16,
+   "bis": 16,
+   "titel": "5.2.2 Kernelemente kooperativer Unterrichtsmethoden",
+   "punkte": []
+  },
+  {
+   "von": 17,
+   "bis": 17,
+   "titel": "Kernelemente kooperativer Unterrichtsmethoden",
+   "punkte": [
+    "Grundlage: **echte Gruppenaufgaben**.",
+    "Faktoren: **Positive Interdependenz**, **Individuelle Verantwortlichkeit**, **Direkte Interaktion**, **Interpersonale Fähigkeiten**, **Reflexionsphasen**."
+   ]
+  },
+  {
+   "von": 18,
+   "bis": 18,
+   "titel": "Grundlage: echte Gruppenaufgaben",
+   "punkte": [
+    "Aufgabe mit Teilkomponenten, die einzelne Gruppenmitglieder übernehmen können.",
+    "Gut geeignet: **Additive Aufgaben** und **Konjunktive Aufgaben**."
+   ]
+  },
+  {
+   "von": 19,
+   "bis": 19,
+   "titel": "Faktor 1: Interdependenz",
+   "punkte": [
+    "Ziele von Person A sind nur in Abhängigkeit davon zu erreichen, wie sich Person B verhält.",
+    "Zwei Arten: **Positive** und **Negative Interdependenz**."
+   ]
+  },
+  {
+   "von": 20,
+   "bis": 20,
+   "titel": "Positive Interdependenz",
+   "punkte": [
+    "Ziele von Person A und B sind kompatibel.",
+    "**Seilschaft-Metapher**: Der Einzelne erreicht den Gipfel nur, wenn es allen anderen auch gelingt."
+   ]
+  },
+  {
+   "von": 21,
+   "bis": 21,
+   "titel": "Negative Interdependenz",
+   "punkte": [
+    "Ziele von Person A lassen sich nur auf Kosten der Ziele von Person B erreichen.",
+    "**100-Meter Sprint-Metapher**: Erfolg des einen bedeutet den Misserfolg der anderen."
+   ]
+  },
+  {
+   "von": 22,
+   "bis": 22,
+   "titel": "Beispiel Interdependenz",
+   "punkte": []
+  },
+  {
+   "von": 23,
+   "bis": 23,
+   "titel": "Wie kann positive Interdependenz hergestellt werden?",
+   "punkte": [
+    "Zum Beispiel durch **Zielinterdependenz** und **Gruppenbelohnung**."
+   ]
+  },
+  {
+   "von": 24,
+   "bis": 24,
+   "titel": "Faktor 2: Individuelle Verantwortlichkeit",
+   "punkte": [
+    "Der Beitrag jeder Person zählt, keiner kann sich entziehen.",
+    "Die individuellen Leistungen sind erkennbar."
+   ]
+  },
+  {
+   "von": 25,
+   "bis": 25,
+   "titel": "Wie kann individuelle Verantwortlichkeit hergestellt werden?",
+   "punkte": [
+    "Transparente Kommunikation der Erwartungen, Aufteilung in Teilaufgaben und Zusammenführung, individuelle Leistungstests."
+   ]
+  },
+  {
+   "von": 26,
+   "bis": 26,
+   "titel": "Faktor 3: Direkte Interaktion",
+   "punkte": [
+    "Kooperatives Lernen basiert auf direkter Interaktion und Diskurs.",
+    "Rollenverteilung und Wechsel von Rollen unterstützen die Umsetzung."
+   ]
+  },
+  {
+   "von": 27,
+   "bis": 27,
+   "titel": "Faktor 4: Interpersonale Fähigkeiten",
+   "punkte": [
+    "Kooperatives Lernen fordert und fördert soziale Kompetenzen.",
+    "Soziale Fähigkeiten vor der Umsetzung üben."
+   ]
+  },
+  {
+   "von": 28,
+   "bis": 28,
+   "titel": "Faktor 5: Reflexion und Prozessbewertung",
+   "punkte": [
+    "Reflexion der Kooperation zunächst innerhalb der Gruppe, gegebenenfalls im Klassenverband.",
+    "Leitfragen oder Feedbackbögen."
+   ]
+  },
+  {
+   "von": 29,
+   "bis": 29,
+   "titel": "5.2.3 Formate kooperativer Lernmethoden",
+   "punkte": []
+  },
+  {
+   "von": 30,
+   "bis": 30,
+   "titel": "Beispiele für kooperative Lernformen",
+   "punkte": [
+    "**Gruppenpuzzle** (Aronson et al., 1978): Stammgruppe, Expertengruppen, individuelle Wissensprüfung.",
+    "**Gruppenrallye** (Slavin, 1994)."
+   ]
+  },
+  {
+   "von": 31,
+   "bis": 31,
+   "titel": "Beispiele für kooperative Lernformen (Forts.)",
+   "punkte": [
+    "**Konstruktive Kontroverse** (Johnson & Johnson, 2000): Vierer-Gruppen, Pro- und Kontra-Argumente."
+   ]
+  },
+  {
+   "von": 32,
+   "bis": 32,
+   "titel": "Reziprokes Lehren und Lernen",
+   "punkte": [
+    "Palincsar, Brown und Martin (1987): Kleingruppen mit rotierenden Rollen.",
+    "Strategien beim Lesen von Texten: Vorhersagen, Erläutern, Hinterfragen, Zusammenfassen."
+   ]
+  },
+  {
+   "von": 33,
+   "bis": 33,
+   "titel": "Beispiel: Gruppenturnier",
+   "punkte": [
+    "Phasen: Aneignung des Wissens in Stammgruppen, Wettkampf, Auswertung, Reflexion.",
+    "Punkte der Teammitglieder werden zu einem Gruppenergebnis addiert."
+   ]
+  },
+  {
+   "von": 34,
+   "bis": 34,
+   "titel": "Beispiel: Gruppenturnier",
+   "punkte": []
+  },
+  {
+   "von": 35,
+   "bis": 35,
+   "titel": "Beispiel: Peer-tutorielles Lernen",
+   "punkte": [
+    "Abwechselndes Arbeiten (reziprokes Tutoring) mit verteilten Rollen, heterogene Zusammensetzung der Paare."
+   ]
+  },
+  {
+   "von": 36,
+   "bis": 36,
+   "titel": "Beispiel: Lesetandem",
+   "punkte": [
+    "Methode zur Übung der Leseflüssigkeit mit den Rollen **Trainer:in** und **Sportler:in**."
+   ]
+  },
+  {
+   "von": 37,
+   "bis": 37,
+   "titel": "Effektivität des kooperativen Lernens",
+   "punkte": [
+    "Gut erforscht, positive Effekte auf Fachwissen, Einstellungen und Motivation, wenn angemessen umgesetzt."
+   ]
+  },
+  {
+   "von": 38,
+   "bis": 38,
+   "titel": "Kooperatives Lernen und heterogene Voraussetzungen",
+   "punkte": [
+    "Eignet sich auch sehr gut für inklusive Settings, etwa Peer Tutoring."
+   ]
+  },
+  {
+   "von": 39,
+   "bis": 39,
+   "titel": "Wirksamkeit von Methoden recherchieren",
+   "punkte": [
+    "Gute Übersicht im Clearinghouse Unterricht der TU München."
+   ]
+  },
+  {
+   "von": 40,
+   "bis": 40,
+   "titel": "Forschung zum kooperativen Lernen",
+   "punkte": []
+  },
+  {
+   "von": 41,
+   "bis": 41,
+   "titel": "5.3 Ansätze der Individualisierung von Unterricht",
+   "punkte": []
+  },
+  {
+   "von": 42,
+   "bis": 42,
+   "titel": "Grundannahmen der individualisierenden Methoden",
+   "punkte": [
+    "Ein hoher Grad an Selbstbestimmung unterstützt Motivation und Auseinandersetzung mit Lerninhalten.",
+    "Reformpädagogische Grundlagen: Selbsttätigkeit der Lernenden."
+   ]
+  },
+  {
+   "von": 43,
+   "bis": 43,
+   "titel": "Begriffliche Unterscheidungen",
+   "punkte": []
+  },
+  {
+   "von": 44,
+   "bis": 44,
+   "titel": "5.3.1 Offener Unterricht",
+   "punkte": []
+  },
+  {
+   "von": 45,
+   "bis": 45,
+   "titel": "Offener Unterricht",
+   "punkte": [
+    "Sammelbegriff für Methoden nach den Prinzipien Selbstbestimmung, Schüler:innen- und Aufgabenorientierung.",
+    "Unterrichtsmodell nach reformpädagogischen Prinzipien (Montessori, Freinet, Dewey)."
+   ]
+  },
+  {
+   "von": 46,
+   "bis": 46,
+   "titel": "Hierarchische Stufen der Öffnung",
+   "punkte": [
+    "**Organisatorische**, **Methodische**, **Inhaltliche** und **Soziale Öffnung** (Bohl & Kucharz, 2010)."
+   ]
+  },
+  {
+   "von": 47,
+   "bis": 47,
+   "titel": "Beispiel für offenen Unterricht auf Stufe 4",
+   "punkte": [
+    "Filmausschnitt aus „Ich lerne was ich will“, freier Unterricht in der Grundschule."
+   ]
+  },
+  {
+   "von": 48,
+   "bis": 48,
+   "titel": "5.3.2 Entdeckendes Lernen",
+   "punkte": []
+  },
+  {
+   "von": 49,
+   "bis": 49,
+   "titel": "Entdeckendes Lernen (Discovery Learning)",
+   "punkte": [
+    "Typischerweise drei Phasen: **Konfrontation**, **Entdeckung (Exploration)**, Präsentation.",
+    "Besonders häufig im naturwissenschaftlichen Unterricht."
+   ]
+  },
+  {
+   "von": 50,
+   "bis": 50,
+   "titel": "Problemsituationen nach Aebli (1981)",
+   "punkte": [
+    "**Lückenprobleme**, **Widerspruchsprobleme** und **Komplexitätsprobleme**."
+   ]
+  },
+  {
+   "von": 51,
+   "bis": 51,
+   "titel": "Videobeispiel: Forschendes Lernen im Physikunterricht",
+   "punkte": []
+  },
+  {
+   "von": 52,
+   "bis": 52,
+   "titel": "5.3.3 Adaptiver Unterricht",
+   "punkte": []
+  },
+  {
+   "von": 53,
+   "bis": 53,
+   "titel": "Umsetzungsprinzipien des Adaptiven Unterrichts",
+   "punkte": [
+    "Adaptivität auf der **Makroebene** und der **Mikroebene** (Corno, 2008).",
+    "Umsetzung zum Beispiel mit differenziertem Aufgabenpool und formativer Diagnostik."
+   ]
+  },
+  {
+   "von": 54,
+   "bis": 54,
+   "titel": "Adaptive Lernunterstützung",
+   "punkte": [
+    "Umsetzungsvarianten: punktuelle Hilfestellungen, Förderung von Lernkompetenzen, Lerncoaching."
+   ]
+  },
+  {
+   "von": 55,
+   "bis": 55,
+   "titel": "Vorteile des Adaptiven Unterrichts",
+   "punkte": [
+    "Verknüpfung von Makro- und Mikroebene, Fokus auf individuelles Lernen in der Klassengemeinschaft.",
+    "Hoher Grad der Steuerung durch die Lehrkraft."
+   ]
+  },
+  {
+   "von": 56,
+   "bis": 56,
+   "titel": "5.3.4 Weitere individualisierende Unterrichtsmethoden",
+   "punkte": []
+  },
+  {
+   "von": 57,
+   "bis": 57,
+   "titel": "Stationenarbeit",
+   "punkte": []
+  },
+  {
+   "von": 58,
+   "bis": 58,
+   "titel": "Wochenplan",
+   "punkte": [
+    "Schriftlich fixierter Plan über einen festgelegten Zeitraum mit Aufgaben aus verschiedenen Lernbereichen.",
+    "Aufgaben: Pflicht-, Wahlpflicht- und Zusatzarbeiten."
+   ]
+  },
+  {
+   "von": 59,
+   "bis": 59,
+   "titel": "Freiarbeit",
+   "punkte": [
+    "Kinder wählen aus einem Angebot von Lernmöglichkeiten frei Aktivitäten aus und folgen ihren Lernbedürfnissen.",
+    "Freie Arbeit ist ein Leitbegriff der Reformpädagogik."
+   ]
+  },
+  {
+   "von": 60,
+   "bis": 60,
+   "titel": "Beispiele: Jenaplanschule",
+   "punkte": []
+  },
+  {
+   "von": 61,
+   "bis": 61,
+   "titel": "5.4 Forschungsbefunde zur Individualisierung",
+   "punkte": []
+  },
+  {
+   "von": 62,
+   "bis": 62,
+   "titel": "Effekte individualisierender Unterrichtsansätze",
+   "punkte": [
+    "Offene Unterrichtsmethoden zeigen oft nicht die gewünschten Effekte.",
+    "Positive Wirkung auf motivationale Dimensionen, geringe Wirkung auf Leistung."
+   ]
+  },
+  {
+   "von": 63,
+   "bis": 63,
+   "titel": "Unterrichtsexperiment mit zwei Ausprägungen",
+   "punkte": [
+    "Vergleich von **geringer Strukturierung** und **hoher Strukturierung**."
+   ]
+  },
+  {
+   "von": 64,
+   "bis": 64,
+   "titel": "Ergebnisse der Unterrichtsstudie",
+   "punkte": [
+    "Hardy et al. (2006)."
+   ]
+  },
+  {
+   "von": 65,
+   "bis": 65,
+   "titel": "Fehlannahmen bei individualisierenden Unterrichtsansätzen",
+   "punkte": [
+    "KEIN Laissez-Faire!",
+    "Lehrperson als Moderator:in, unterstützt und strukturiert Lernprozesse.",
+    "Lernbegleitende Unterstützung und **Scaffolding** nötig."
+   ]
+  },
+  {
+   "von": 66,
+   "bis": 66,
+   "titel": "Wichtige Aspekte bei individualisierenden Methoden",
+   "punkte": [
+    "**Strukturierung**: Lernende brauchen Anleitung bei Auswahl und Durchführung der Lernaktivitäten.",
+    "Zu viel Angebot kann Überforderung sein, Feedback über Lernerfolg muss gegeben werden."
+   ]
+  },
+  {
+   "von": 67,
+   "bis": 67,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 68,
+   "bis": 68,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 69,
+   "bis": 69,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 70,
+   "bis": 70,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 71,
+   "bis": 71,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 72,
+   "bis": 72,
+   "titel": "Literaturverzeichnis",
+   "punkte": []
+  },
+  {
+   "von": 73,
+   "bis": 73,
+   "titel": "Vielen Dank für Ihre Aufmerksamkeit!",
+   "punkte": []
+  }
+ ]
+}
