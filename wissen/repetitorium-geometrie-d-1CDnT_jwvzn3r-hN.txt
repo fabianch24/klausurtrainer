@@ -1,0 +1,87 @@
+# Repetitorium Geometrie D.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1CDnT_jwvzn3r-hNBXsP8g1xhXert0Jp7
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitoriumsblatt D
+ L1M-G1-Geometrie
+ zum Thema: Größen & Messen, Modellieren und Sachrechnen
+
+1) Größenangaben notieren
+Hier sehen Sie einen Auszug aus dem Zahlenbuch Klasse 3, S. 41.
+ a) Bearbeiten Sie die nachfolgenden Schulbuchaufgaben.
+
+ b) Zu jeder Größe bestehen mehrere Möglichkeiten, deren Wert über eine Größenangabe
+ anzugeben. Grundsätzlich sind drei Varianten gebräuchlich. Welche? Geben Sie jeweils ein
+ Beispiel an zu der im Bild mit dem roten Strich gekennzeichneten Länge.
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Schätzen der Fläche von Deutschland
+ a) Versuchen Sie, die Fläche von Deutschland durch geschicktes Vergleichen mit geometrischen
+ Figuren zu schätzen. Notieren Sie Ihren Lösungsweg.
+ Nutzen Sie hierzu die Deutschlandkarte auf der nächsten Seite.
+ b) Recherchieren Sie nun den Flächeninhalt im Internet. War Ihre Schätzung gut?
+ c) Welche Kompetenzen (prozessbezogen und inhaltsbezogen) werden bei dieser Aufgabe
+ gefördert? Begründen Sie konkret unter Berücksichtigung der Bildungsstandards.
+ d) Flächen zu schätzen ist besonders schwierig. Auch das Ausbilden von
+ Stützpunktvorstellungen ist nicht so einfach. Welche Stützpunktvorstellungen fallen Ihnen ein
+ zu 1 cm2, 1 m2, 1 km2?
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+https://upload.wikimedia.org/wikipedia/commons/8/80/Deutschland_politisch_bunt.png
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Funktionen des Sachrechnens
+Welcher Funktion des Sachrechnens kann nachfolgende Aufgabe aus einem Schulbuch Klasse 7 zu
+Beginn eines Kapitels zur Einführung linearer Funktionen schwerpunktmäßig zugeordnet werden?
+Begründen Sie Ihre Antwort und erläutern Sie auch, weshalb Sie sich gegen die anderen beiden
+Funktionen entschieden haben.
+
+ 4
+## S5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+4) Büchereibesuch
+ Phillip geht jeden Montag- und Donnerstagnachmittag in die
+ Bücherei und leiht sich jedes Mal einen großen Stapel Bücher aus,
+ denn Lesen ist seine Lieblingsbeschäftigung. Stolz behauptet er: „In
+ einem Jahr habe ich alle Kinderbücher aus der Bücherei
+ durchgelesen!“
+
+ Was meinst du dazu? Wie viele Kinderbücher gibt es in der
+ Bücherei? Schafft Phillip es, sie alle in einem Jahr zu lesen?
+
+ (Entnommen aus: Maaß (2009). Mathematikunterricht weiter entwickeln.)
+
+ a) Bearbeiten Sie die Büchereiaufgabe.
+ b) Handelt es sich bei dieser Aufgabe um eine Fermi-Aufgabe? Begründen Sie.
+ c) Welche Kompetenzen (prozessbezogen und inhaltsbezogen) werden bei dieser Aufgabe
+ gefördert? Begründen Sie konkret unter Berücksichtigung der Bildungsstandards.
+ d) Geben Sie das von Ihnen genutzte reale Modell an und ordnen Sie die einzelnen Phasen
+ Ihrer Bearbeitung den Schritten im Modellierungskreislauf (Verstehen,
+ Vereinfachen/Strukturieren, Mathematisieren, Mathematisch arbeiten, Interpretieren,
+ Validieren, Erklären/Darlegen) zu.
+ e) Wie unterscheiden sich die Modellierungskreisläufe von Blum und Leiss (2005) und
+ Hußmann und Prediger (2017)?
+
+ 5

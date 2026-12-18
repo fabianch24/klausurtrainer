@@ -1,0 +1,211 @@
+# Repetitorium Geometrie B – Lösungsskizze.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1Km2Lz01uiviAlseR279XNlTgInbx5_Yi
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitorium B
+ Geometrie
+
+ zu den Themen: Ebene Geometrie & geometrisches Beweisen
+
+ 1) Haus der Vierecke
+ Treffen die Eigenschaften auf die ebenen Figuren zu?
+ Kreuzen Sie Zutreffendes an.
+
+ Quadrat Rechteck Raute Parallelogramm Drache sym. Trapez
+ Parallele Seiten x x x x x (nur zwei)
+ Mittellinien stehen
+ senkrecht x x x
+ aufeinander
+ Spiegelachse x (nur
+ x x
+ durch Diagonale eine)
+ 2 Paar gleich x (alle x (alle x x x
+ nur 1 Paar
+ große Winkel gleich) gleich) (gegenüber) (gegenüber) (nebeneinander)
+ 4 gleichlange nur x
+ nur gegenüber- nur
+ Seiten x gegenüber- x liegende benachbarte
+ (nur beide
+ liegende Schenkel)
+ kann
+ ausschließlich
+ x x
+ rechte Winkel
+ haben
+
+2) Innenwinkelsumme Dreieck
+ a) Wie kann die Innenwinkelsumme des Dreiecks im Mathematikunterricht der Grundschule
+ erforscht werden? Nennen Sie zwei explizite Beispiele für experimentelle Beweise.
+ b) Beweisen Sie den folgenden Satz deduktiv: Die Innenwinkelsumme im Dreieck beträgt 180°.
+
+Lösungsskizze:
+
+ a) Mögliche Ansätze:
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b)
+
+zu zeigen: Die Innenwinkelsumme im Dreieck beträgt 180°.
+
+α + β + γ = 180°
+
+Voraussetzungen:
+
+ • Die Gerade g ist parallel zu AB.
+ • Es gilt der Wechselwinkelsatz.
+ • Es gilt α‘ + β‘ + γ = 180° (gestreckter Winkel)
+
+Beweis:
+
+α und α' sind Wechselwinkel, ebenso β und β‘, also gilt α = α' und
+β = β‘
+
+Damit gilt: α + β + γ = 180°
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Satz des Thales
+Zeichnen Sie unter Berücksichtigung des Satzes von Thales Dreiecke mit den folgenden Maßen.
+Nehmen Sie an, dass c die Hypotenuse ist und der rechte Winkel damit in γ liegt.
+
+ a) b=6 cm, c=7 cm
+ b) b=3 cm, c=4,5 cm
+ c) c=5 cm, b= 4 cm
+ d) b=4 cm, a=3 cm
+
+Lösungsskizze:
+
+Satz des Thales: Jeder Umfangswinkel über einem Kreisdurchmesser ist ein rechter Winkel.
+
+ a) b=6 cm, c=7 cm
+
+ b) b=3 cm, c=4,5 cm
+
+ 4
+## S5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c) c=5 cm, b=4 cm
+
+d) b=4cm, a=3cm
+
+ 5
+## S6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+4) Geometrisches Beweisen
+
+a) Beweisen Sie mit Hilfe von kongruenten Dreiecken (Kongruenzsätze), dass in jeder Raute die
+ Diagonalen zueinander senkrecht sind. Nutzen Sie dazu die Voraussetzung, dass in einer
+ Raute alle vier Seiten gleich lang sind.
+
+b) Ein Parallelogramm ist ein Viereck, in dem die gegenüberliegenden Seiten parallel sind.
+ Beweisen Sie, dass die gegenüberliegenden Seiten auch gleich lang sind.
+ Hinweis: Nutzen Sie kongruente Dreiecke für den Beweis.
+
+ 6
+## S7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösungsskizze
+
+ a) zu zeigen: Die Diagonalen d1 und d2 sind senkrecht zueinander.
+
+ Voraussetzung: alle Seiten a der Raute sind gleich lang
+
+ Beweis:
+
+ Betrachte die beiden Dreiecke ABD und BCD:
+
+ Die Strecke AB entspricht der Strecke BC = a
+
+ Die Strecke CD entspricht der Strecke DA = a
+
+ Beide Dreiecke besitzen die Seite d1
+
+ => Die Dreiecke besitzen gleichlange Seiten.
+ Durch den Kongruenzsatz SSS lässt sich also folgern,
+ dass beide Dreiecke kongruent zueinander sind.
+
+ Betrachte die Dreiecke 𝐴𝐵𝑀 und AMD:
+
+ Die Strecke AB entspricht der Strecke DA = a
+
+ Beide Dreiecke besitzen die gleiche Seite AM
+
+ Da das Dreieck ABD gleichschenklig ist, gilt α = β
+
+ => Die Dreiecke besitzen zwei gleichlange Seiten und
+ einen gleichgroßen Winkel.
+
+ Durch den Kongruenzsatz SWS lässt sich also folgern,
+ dass beide Dreiecke kongruent zueinander sind.
+
+ Da die Dreiecke ABM und AMD kongruent zueinander sind,
+ sind auch die beiden Winkel m1 und m2 gleich groß.
+
+ Daher: m1+m2 = 2m
+
+ 2m = 180° (gestreckter Winkel)
+
+ daraus folgt: m = 90°
+
+ Damit gilt, dass die Diagonalen d1 und d2 senkrecht
+ zueinanderstehen.
+
+ 7
+## S8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ b)
+
+zu zeigen: In einem Parallelogramm sind die gegenüberliegenden Seiten gleich lang.
+
+Voraussetzung: Die gegenüberliegenden Winkel im Parallelogramm sind gleich groß.
+
+Beweis:
+
+Die Diagonale teilt das Parallelogramm in zwei Dreiecke ABD
+und BCD mit der gemeinsamen Seite d.
+
+Da die gegenüberliegenden Seiten parallel sind, kann für die
+grünen Winkel der Wechselwinkelsatz angewendet werden, sie
+sind also gleich groß.
+Gleiches gilt für die angrenzenden, gelb markierten Winkel.
+
+Die Dreiecke ABD und BCD besitzen also zwei gleich große
+Winkel und eine gleichlange Seite.
+
+Damit kann der Kongruenzsatz WSW angewendet werden. Die beiden Dreiecke ABD und BCD sind
+somit kongruent zueinander.
+
+Es gilt daher: Die gegenüberliegenden Seiten AB und CD sowie AD und BC sind jeweils gleichlang.
+
+ 8

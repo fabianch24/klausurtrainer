@@ -1,0 +1,344 @@
+# Repetitorium Geometrie A – Lösungsskizze.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1T5TLVWErS2Tsblr9M9Dcho5gN9IxqX9V
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitorium A
+ Geometrie
+
+ zu den Themen: Konstruktion, Kongruenz & Winkelbeziehungen
+
+1) Kongruenzsätze im Dreieck
+
+Welche Dreiecke lassen sich eindeutig konstruieren? Begründe Sie jeweils ihre Entscheidung durch
+die Durchführung der Konstruktion.
+
+ a) SSS
+ b) SWS
+ c) SSW
+ d) SWW
+ e) WSW
+ f) WWW
+
+Lösungsskizze:
+
+ a) SSS: eindeutig
+ b) SWS: eindeutig
+ c) SSW: kommt drauf an
+ Zwei Dreiecke, die in zwei Seitenlängen und in jenem Winkel übereinstimmen, der der
+ längeren Seite gegenüberliegt, sind kongruent. Hierbei wird die Einschränkung gegenüber
+ einem nicht allgemein existierenden SSW-Satz durch eine entsprechende Schreibweise oder
+ Kennzeichnung (etwa SsW, Ssw oder SSWg) zum Ausdruck gebracht.
+ d) SWW: kommt drauf an
+ die Konstruktion ist nur dann möglich, wenn der dritte Winkel zuerst über die
+ Innenwinkelsumme berechnet wird. Wenn man dann das Dreieck konstruiert, so nutzt man
+ allerdings eigentlich den Kongruenzsatz WSW. Dementsprechend gilt SWW nicht als
+ Kongruenzsatz im Dreieck.
+ e) WSW: eindeutig
+ f) WWW: nicht eindeutig
+ Stimmen zwei Dreiecke in zwei oder allen drei Innenwinkeln überein, so sind sie nicht
+ notwendigerweise kongruent. Sie sind jedoch ähnlich.
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+2) Konstruktion von Vierecken
+
+Konstruieren Sie (sofern möglich) Vierecke aus den gegebenen Größen. Ist eine (eindeutige)
+ ̅ ) und Diagonale f (𝐵𝐷
+Konstruktion möglich? Warum (nicht)? Gehen Sie von Diagonale e (𝐴𝐶 ̅ ) aus.
+
+ a) Allgemeines Viereck: a=4cm, b=5cm, c=4cm, e=7cm und f=6cm
+ b) Rechteck: e=8cm, α=27° (Sei e die Diagonale von A nach C)
+ c) Quadrat: e=8cm und α=90°
+ d) Sym. Trapez: a=8cm, b=4cm, c=5cm und β=60°
+ e) Parallelogramm: a=8cm, β=125° und e=10cm
+ f) Raute: α =38°, ha=6cm
+ g) Drache: e=8cm, f=9cm, β=72°
+
+Lösungsskizze:
+
+a)
+ 1. Strecke a=4cm abtragen
+ 2. Bei B einstechen mit Radius b=5cm
+ 3. Bei A einstechen mit Radius e=7cm → Weil
+ Diagonale e verbindet A mit C →Schnittpunkt mit
+ Kreisbogen aus 2. →Punkt C (weil Strecke b & e zu
+ C führen)
+ 4. Punkt C einstechen mit Radius c=4cm
+ 5. Punkt B einstechen mit Radius f=6cm
+ →Schnittpunkt mit Kreisbogen aus 4.
+ →Punkt D (weil Strecke c & f zu D führen)
+ 6. Viereck komplettieren
+
+ →Eindeutige Konstruktion möglich
+
+b) Rechteck
+ Konstruktion ist nicht möglich, denn α = 27° → im Rechteck alle Winkel 90°
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c) Quadrat
+
+1. e=8cm abtragen (verbindet A und C)
+2. Mittelsenkreche zu e konstruieren,
+Idee: Diagonale f steht senkrecht auf e & verbindet B
+und D
+3. Länge von f muss noch abgetragen werden: durch
+Mittelsenkrechte konstruiert
+→ in M einstechen und Radius zu A abtragen & Kreis
+ziehen
+→ Schnittpunkte mit Mittelsenkrechte ergeben B und
+D
+4. Quadrat komplettieren
+
+ → Eindeutige Konstruktion möglich
+
+d) symmetrisches Trapez
+d. h. α=β , b=d
+
+1. a abtragen
+2. β messen & b abtragen → B
+3. α messen & d abtragen → D
+4. Eigentlich nur noch B & D verbinden ABER c=4cm & NICHT wie vorgegeben 5cm
+
+→ Deshalb Konstruktion nicht möglich
+
+e) Parallelogramm
+
+ 1. Grundlinie ziehen und Strecke a mit Zirkel darauf abtragen
+ 2. Bei B β abmessen
+ 3. Bei A einstechen mit Radius 10cm für e
+ Schnittpunkt Winkel und Kreisbogen ergibt Punkt C
+ Im Parallelogramm gegenüberliegende Seiten gleichlang, also d=b und c=a
+ 4. C einstechen und Kreis mit Radius 8cm ziehen
+ 5. Strecke b im Zirkel einstellen
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 6. Bei A einstechen und Strecke abtragen
+ Schnittpunkt von Kreisbogen von C und von A ergibt Punkt D
+
+  eindeutig konstruierbar
+
+f) Raute
+1. Grundlinie ziehen und α=38° abmessen
+2. Parallele zu Grundlinie konstruieren (= 2mal eine Senkrechte konstruieren)
+ -beliebiger Punkt auf Grundlinie einstechen & Kreis mit beliebigem Radius ziehen
+  2 Punkte auf Grundlinie
+ -von diesen 2 Punkten Senkrechte konstruieren
+ -6cm (Höhe a, die vorgegeben ist) auf der Senkrechten abtragen
+ -dort wo die 6 cm Abstand sind einstechen und wieder Kreis mit beliebigem Radius ziehen  2
+ Punkte auf Senkrechte
+ -von diesen 2 Punkten Senkrechte konstruieren
+  Parallele zu Grundlinie
+  Schnittpunkt Parallele und Winkel α  Punkt D
+ 3. Strecke von A zu D mit Zirkel abtragen (bei Raute sind alle Seiten gleich lang)
+ 4. Bei A einstechen und Kreisbogen auf Grundlinie ziehen  Punkt B
+ 5. Von Punkt B oder D Kreisbogen auf Parallele ziehen  Punkt C
+
+  eindeutig konstruierbar
+
+ 4
+## S5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+g) Drache
+ 1. Linie ziehen und f (Diagonale, die B und D verbindet) mit Zirkel abtragen  Punkt D
+ 2. Mittelsenkrechte zu f konstruieren (bei B und D einstechen)
+ 3. Radius 4cm mit Zirkel abmessen (Hälfte von e= 8cm →Abstand der Parallelen jeweils zu f) &
+ im Schnittpunkt der Mittelsenkrechten mit f einstechen und Kreis ziehen
+ 4. Kreis mit beliebigem Radius um Punkte bei 4cm Abstand ziehen
+ → jeweils links und rechts 2 Punkte auf Mittelsenkrechten zu f
+ 5. bei den 2 Punkten jeweils einstechen und Mittelsenkrechte auf beiden Seiten konstruieren
+ →2 Parallelen zu f im Abstand 4 cm
+
+ 6. bei B zwei mal 36° abmessen (72° durch 2 geteilt)
+ →Schnittpunkte mit Parallelen ergeben Punkte A und C
+
+ →eindeutig konstruierbar
+
+ 5
+## S6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Winkelbeziehungen
+ a) In welcher Beziehung stehen die Winkel zueinander? Tragen Sie in die Tabelle
+ Zutreffendes ein.
+
+ Winkel… α β γ δ ε ζ η θ
+
+ ist Stufenwinkel zu… 𝜀 𝜁 𝜂 𝜃 𝛼 𝛽 𝛾 𝛿
+
+ ist Wechselwinkel zu … 𝜂 𝜃 𝜀 𝜁 𝛾 𝛿 𝛼 𝛽
+
+ ist Scheitelwinkel zu… 𝛾 𝛿 𝛼 𝛽 η 𝜃 𝜀 𝜁
+
+ 𝛽; 𝛼; 𝛽; 𝛼; 𝜃, ε; ε;
+ ist Nebenwinkel zu… 𝜃, 𝜁
+ 𝛿 𝛾 𝛿 𝛾 𝜁 η η
+
+ b) Bestimmen Sie α. In der zweiten Abbildung wählen Sie γ = 2 β.
+
+ Zuerst für das obere Dreieck
+ unter Verwendung der
+ Innenwinkelsumme:
+ 180˚-90˚-50˚ = 40˚, dann
+ anschließend für das große
+ Dreieck 180˚-42˚-40˚=98˚.
+
+ Zuerst Innenwinkel vom
+ oberen kleinen Dreieck
+ berechnen; nach
+ Voraussetzung dann
+ γ = 2β, d.h.
+ β = γ : 2 = 86˚ : 2 = 43˚
+ α = 180˚ – β – γ = 51˚
+
+ 6
+## S7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c) Bestimmen Sie die genannten Winkel. Sei f || g und h || i.
+
+d) Bestimmen Sie die gefärbten Winkel. Sei β=55° und γ=75°.
+
+ 7
+## S8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+4) Kongruenzabbildungen in der Ebene
+ Definieren Sie die folgenden Begriffe und skizzieren Sie (wenn möglich) passende Beispiele.
+
+a) Punktspiegelung
+b) Achsenspiegelung
+c) Drehung (Rotation)
+d) Verschiebung (Translation)
+e) Gleitspiegelung (Schubspiegelung)
+f) Was besagt der drei Spiegelungssatz?
+
+ a) Punktspiegelung: Durch die Verkettung von zwei Spiegelungen an senkrecht aufeinander
+ stehenden Achsen wird ein kongruentes Bild der ursprünglichen Figur erzeugt. Alternativ kann
+ eine Punktspiegelung durch eine Drehung um 180° erzeugt werden.
+
+ b) Achsenspiegelung: Durch Spiegelung an einer Achse wird ein kongruentes Bild der
+ ursprünglichen Figur erzeugt.
+
+ c) Drehung (Rotation): durch Drehung um bestimmten Winkel wird ein kongruentes Bild der
+ ursprünglichen Figur erzeugt. Konventionell wird gegen den Uhrzeigersinn gedreht.
+
+ 8
+## S9
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+d) Verschiebung: Figur wird durch bestimmten Verschiebungsvektor in eine Richtung
+ verschoben.
+ ODER
+ Es werden 2 Achsenspiegelungen an parallelen Geraden vorgenommen.
+
+e) Schubspiegelung: Ausführung von Verschiebung und Achsenspiegelung.
+ Hintereinander ODER es werden 2 Achsenspiegelungen an parallelen Geraden vorgenommen
+ und dann an einer Achse parallel zum Verschiebungsvektor gespiegelt.
+
+f) Der drei Spiegelungssatz besagt, dass jede Kongruenzabbildung sich durch maximal 3
+ Spiegelungen ersetzen lässt.
+
+ 9
+## S10
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 5) Besondere Linien im Dreieck und besondere Kreise am Dreieck
+ a) Konstruieren (oder zeichnen) Sie ein Dreieck mit a=6 cm, b=8 cm und c=11,5 cm.
+ i) Konstruieren Sie die Seitenhalbierenden. Wo treffen sich diese?
+ ii) Konstruieren Sie die Höhen. Wo treffen sich diese?
+
+ b) Aus einer dreieckigen Metallplatte mit den Seitenlängen a = 130 cm, b = 80 cm und c =
+ 110 cm soll ein Kreis ausgefräst werden. Sein Abstand vom Rand soll an jeder Stelle
+ mindestens 10 cm groß sein.
+ Wie groß kann der Kreis höchstens werden?
+
+ c) Was eint alle Punkte der Winkelhalbierenden?
+ d) Was eint alle Punkt der Mittelsenkrechten?
+
+a) i) Seitenhalbierende konstruieren
+
+ 1. beliebiger Radius (größer als die Hälfte der Strecke) und bei Punkt A und B Kreis ziehen (wie
+ bei Konstruktion der Mittelsenkrechten)
+ 2. Nur den Mittelpunkt der jeweiligen Seite markieren & mit der je gegenüberliegenden Ecke
+ verbinden (also von Strecke c zu C usw.)
+ ! liegen immer IM Dreieck, ihr Schnittpunkt ist der Schwerpunkt des Dreiecks (und damit kann
+ der Schnittpunkt auch gar nicht außerhalb liegen)
+
+ 10
+## S11
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ii) Höhen konstruieren
+ 1. bei einem Punkt einstechen
+ 2. Radius größer einstellen als bis zur
+ gegenüberliegenden Seite
+ → 2 Striche auf gegenüberliegende Seite mit
+ Zirkel ziehen (z.B. bei B auf Seite b)
+ 3. Mit gleichem Radius bei den Strichen einstechen
+ und Kreise ziehen
+ → Schnittpunkte der Kreisbögen, die mir die
+ Lage der Höhe anzeigen
+ 4. Höhe eintragen, d.h. Punkt mit
+ gegenüberliegender Seite im rechten Winkel
+ verbinden
+ ! Höhen und Höhenschnittpunkt können
+ außerhalb des Dreiecks liegen
+ → Seiten ggfs. mittels Linie verlängern
+ → Das mit allen Punkten wiederholen
+
+b)
+Dreieckige Metallplatte und Kreis ausfräsen
+Idee: Der Inkreismittelpunkt ist von allen Seiten gleich weit entfernt
+→ Misst man den Radius des Inkreises und zieht 1cm (bei Maßstab 1cm =10cm) ab (geforderter
+Rand), erhält man den maximalen Radius des auszufräsenden Kreises
+
+ - Schnittpunkt der Winkelhalbierenden ist Mittelpunkt des Inkreises
+
+Winkelhalbierende konstruieren:
+
+ 1. Bei einer Ecke (Punkt A, B, C) einstechen, beliebigen Radius einstellen und einen Kreis
+ ziehen (bzw. Striche auf den Seiten, die am Punkt anliegen)
+ 2. Mit gleichem Radius von den erzeugten Punkten jeweils Kreise ziehen
+ → Schnittpunkte
+ 3. Schnittpunkt mit Ecke verbinden und über die Seiten und den Punkt hinaus zeichnen
+
+ → Das mit allen Punkten wiederholen
+
+c)
+alle Punkte der Winkelhalbierenden ist der Mittelpunkt es Inkreises
+alle Punkte der Winkelhalbierenden ist der Mittelpunkt es Umkreises
+
+ 11

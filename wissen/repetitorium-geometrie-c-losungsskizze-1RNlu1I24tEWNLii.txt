@@ -1,0 +1,148 @@
+# Repetitorium Geometrie C – Lösungsskizze.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1RNlu1I24tEWNLiiEUHO_RHabiiKCtpD1
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitoriumsblatt C
+ L1M-G1-Geometrie
+ zum Thema: Projektionen & Räumliche Geometrie
+
+1) Würfelgebäude
+ Zeichnen Sie das abgebildete Würfelgebäude in
+
+ →
+ folgenden Projektionsvarianten:
+ a) Kavalierprojektion (𝛼 = 45°; 𝑞 = 0,5)
+ b) Militärprojektion (𝛼 = 120°; 𝑞 = 1) 4 2
+ c) Dreitafelprojektion → ←
+ 1 1
+ Skizzieren Sie das abgebildete Würfelgebäude jeweils
+ aus allen vier Perspektiven (siehe Pfeile, „von vorne“,
+
+ →
+ „von rechts“, „von hinten“ & „von links“ → nicht
+ „von oben“ & „von unten“).
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Lösungsskizze:
+
+ a) Sie finden zu jeder Perspektive jeweils zwei Bilder. Bei einem sind nicht sichtbare Kanten
+ nicht gekennzeichnet. Beim anderen sind diese gestrichelt. Eigentlich müssen die nicht
+ sichtbaren Kanten gestrichelt werden. Zur besseren Übersichtlichkeit wurden hier auch
+ Darstellungen ohne aufgenommen.
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b) Es gelten dieselben Anmerkungen wie in a).
+
+ 4
+## S5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 5
+## S6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c)
+
+ 6
+## S7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 7
+## S8
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ 2) Räumliche Geometrie
+a) Maja spielt mit ihren Bauklötzen.
+ Hier sehen Sie eine Dreitafelprojektion von einem Gebäude aus Bauklötzen.
+ Zeichnen Sie das Gebäude in Kavalierperspektive. Die Projektion ist maßstabsgetreu,
+ orientieren Sie sich am Karopapier (1 Kästchen entspricht 0,5 cm), um die exakten Maße
+ abzulesen. Stellen Sie die Tiefen unter dem Winkel =45° gegen die zugehörige Breite und mit
+ dem Verkürzungsfaktor q=0,5 dar.
+
+Lösungsskizze
+
+ 8
+## S9
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b) Platonische Körper
+Handelt es sich bei einem der in a) verwendeten Bauklötze um einen
+platonischen Körper?
+Wenn ja warum? Beziehen Sie sich auf die Merkmale von platonischen Körpern.
+
+ Ja, Würfel (= regulärer Polyeder)
+ Ein konvexer Polyeder heißt regulär, wenn alle Begrenzungsflächen zueinander kongruente,
+ regelmäßige Vielecke sind und in jeder Ecke gleich viele Flächen
+ zusammenstoßen, sodass auch die Eckenfiguren kongruent sind.
+
+c) Geometrische Körper
+Benennen Sie die anderen Bauklötze, die Maja gefunden hat, so genau wie möglich!
+
+ Kugel Pyramide mit quadratischer
+ Kreiskegel Grundfläche
+
+ Prisma mit sechseckiger
+ Grundfläche
+
+ Quader
+
+ Dreiecksprisma/Prisma mit
+ Kreiszylinder
+ gleichseitigem Dreieck als GF
+
+ 9
+## S10
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+d) Körper und Körpernetzte
+
+ Kreuzen Sie an: Handelt es sich bei den folgenden Figuren um ein Körpernetz?
+ Begründen Sie eventuell, warum es sich nicht um ein Körpernetz handelt.
+
+ ☒ kein Körpernetz ☐ Körpernetz ☐ kein Körpernetz ☒ Körpernetz
+ Begründung: Begründung:
+ Obwohl hier 6 Seitenflächen abgebildet sind,
+ passt die Seitenlänge an 2 Flächen nicht. Bei
+ einem Quader können nicht alle Seiten identisch
+ sein.
+
+ ☐ kein Körpernetz ☒ Körpernetz ☒ kein Körpernetz ☐ Körpernetz
+ Begründung: Begründung:
+ Obwohl hier 6 Quadrat abgebildet sind handelt
+ es sich nicht um ein Würfelnetz, da die
+ Anordnung der Quadrate keinen geschlossenen
+ Körper ergibt.
+
+ 10

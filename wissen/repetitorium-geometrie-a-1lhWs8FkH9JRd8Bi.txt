@@ -1,0 +1,103 @@
+# Repetitorium Geometrie A.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1lhWs8FkH9JRd8BiGyjVLHaKCfPiolEBu
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitorium A
+ Geometrie
+
+ zu den Themen: Konstruktion, Kongruenz & Winkelbeziehungen
+
+1) Kongruenzsätze im Dreieck
+
+Welche Dreiecke lassen sich eindeutig konstruieren? Begründe Sie jeweils ihre Entscheidung durch
+die Durchführung der Konstruktion.
+
+ a) SSS
+ b) SWS
+ c) SSW
+ d) SWW
+ e) WSW
+ f) WWW
+
+2) Konstruktion von Vierecken
+
+Konstruieren Sie (sofern möglich) Vierecke aus den gegebenen Größen. Ist eine (eindeutige)
+ #### ) und Diagonale f (𝐵𝐷
+Konstruktion möglich? Warum (nicht)? Gehen Sie von Diagonale e (𝐴𝐶 ####) aus.
+
+ a) Allgemeines Viereck: a=4cm, b=5cm, c=4cm, e=7cm und f=6cm
+ b) Rechteck: e=8cm, α=27° (Sei e die Diagonale von A nach C)
+ c) Quadrat: e=8cm und α=90°
+ d) Sym. Trapez: a=8cm, b=4cm, c=5cm und β=60°
+ e) Parallelogramm: a=8cm, β=125° und e=10cm
+ f) Raute: α =38°, ha=6cm
+ g) Drache: e=8cm, f=9cm, β=72°
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Winkelbeziehungen
+ a) In welcher Beziehung stehen die Winkel zueinander? Tragen Sie in die Tabelle
+ Zutreffendes ein.
+
+ Winkel… α β γ δ ε ζ η θ
+
+ ist Stufenwinkel zu…
+
+ ist Wechselwinkel zu …
+
+ ist Scheitelwinkel zu…
+
+ ist Nebenwinkel zu…
+
+ b) Bestimmen Sie α. In der zweiten Abbildung wählen Sie γ = 2 β.
+
+ .
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+c) Bestimmen Sie die genannten Winkel. Sei f || g und h || i.
+
+d) Bestimmen Sie die gefärbten Winkel. Sei β=55° und γ=75°.
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+4) Kongruenzabbildungen in der Ebene
+ Definieren Sie die folgenden Begriffe und skizzieren Sie (wenn möglich) passende Beispiele.
+
+a) Punktspiegelung
+b) Achsenspiegelung
+c) Drehung (Rotation)
+d) Verschiebung (Translation)
+e) Gleitspiegelung (Schubspiegelung)
+f) Was besagt der drei Spiegelungssatz?
+
+ 5) Besondere Linien im Dreieck und besondere Kreise am Dreieck
+ a) Konstruieren (oder zeichnen) Sie ein Dreieck mit a=6 cm, b=8 cm und c=11,5 cm.
+ i) Konstruieren Sie die Seitenhalbierenden. Wo treffen sich diese?
+ ii) Konstruieren Sie die Höhen. Wo treffen sich diese?
+
+ b) Aus einer dreieckigen Metallplatte mit den Seitenlängen a = 130 cm, b = 80 cm und c =
+ 110 cm soll ein Kreis ausgefräst werden. Sein Abstand vom Rand soll an jeder Stelle
+ mindestens 10 cm groß sein.
+ Wie groß kann der Kreis höchstens werden?
+
+ c) Was eint alle Punkte der Winkelhalbierenden?
+ d) Was eint alle Punkt der Mittelsenkrechten?
+
+ 4

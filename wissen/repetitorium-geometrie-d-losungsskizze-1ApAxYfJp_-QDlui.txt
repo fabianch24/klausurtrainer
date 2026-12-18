@@ -1,0 +1,247 @@
+# Repetitorium Geometrie D – Lösungsskizze.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1ApAxYfJp_-QDluiGmSucVeGOdJIWM44L
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitoriumsblatt D
+ L1M-G1-Geometrie
+ zum Thema: Größen & Messen, Modellieren und Sachrechnen
+
+1) Größenangaben notieren
+Hier sehen Sie einen Auszug aus dem Zahlenbuch Klasse 3, S. 41.
+ a) Bearbeiten Sie die nachfolgenden Schulbuchaufgaben.
+
+ b) Zu jeder Größe bestehen mehrere Möglichkeiten, deren Wert über eine Größenangabe
+ anzugeben. Grundsätzlich sind drei Varianten gebräuchlich. Welche? Geben Sie jeweils ein
+ Beispiel an zu der im Bild mit dem roten Strich gekennzeichneten Länge.
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+Aufgabe 1)
+
+ a) 1a) 15 min,
+ 1b) 4 min
+ 2)
+ 1 km 100 m 10 m 1m
+ Lisa 1 2 5 0
+ Moritz 4 5 0
+ Marie 1 0 4 5
+ Ahmed 2 0 7 5
+ Ralf 6 3 6
+ Jacob 2 1 0 0
+ Ayse 1 1 5 0
+ Jutta 8 2 1
+ Antonia 1 1 1 0
+ Lorenz 9 5 0
+
+ b) Möglichkeiten der Notation: -> Verfeinern/Vergröbern der Maßeinheiten
+ i. Mit der kleineren Maßeinheit: 12 cm oder 120 mm
+ ii. mit zwei Maßeinheiten: 1 dm 2 cm
+ iii. mit der größeren Maßeinheit als Kommaschreibweise: 1,2 dm oder 0,12 m
+
+2) Schätzen der Fläche von Deutschland
+ a) Versuchen Sie, die Fläche von Deutschland durch geschicktes Vergleichen mit geometrischen
+ Figuren zu schätzen. Notieren Sie Ihren Lösungsweg.
+ Nutzen Sie hierzu die Deutschlandkarte auf der nächsten Seite.
+ b) Recherchieren Sie nun den Flächeninhalt im Internet. War Ihre Schätzung gut?
+ c) Welche Kompetenzen (prozessbezogen und inhaltsbezogen) werden bei dieser Aufgabe
+ gefördert? Begründen Sie konkret unter Berücksichtigung der Bildungsstandards.
+ d) Flächen zu schätzen ist besonders schwierig. Auch das Ausbilden von
+ Stützpunktvorstellungen ist nicht so einfach. Welche Stützpunktvorstellungen fallen Ihnen ein
+ zu 1 cm2, 1 m2, 1 km2?
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ https://upload.wikimedia.org/wikipedia/commons/8/80/Deutschland_politisch_bunt.png
+
+Aufgabe 2)
+ a) Hier wurde der Flächeninhalt ganz grob mit einem Rechteck abgeschätzt.
+ Deutschland ist ca. 800km hoch und 500km breit:
+ 500 𝑘𝑚 ⋅ 800 𝑘𝑚 = 400.000𝑘𝑚!
+
+ 3
+## S4
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+b) 357.578,17 km2
+ relativ nah geschätzt
+c) Inhaltsbezogene Kompetenzen:
+ • Raum und Form: Flächeninhalte vergleichen und messen
+ • Größen und Messen:
+ o Größenvorstellungen besitzen
+ o Mit Größen in Sachsituationen umgehen
+ • Zahl und Operation
+ o Rechenoperation (Multiplikation) beherrschen, Lösung durch
+ Überschlagsrechnen
+ o In Kontexten rechnen
+
+ Prozessbezogene Kompetenzen:
+ • Mathematisch modellieren (Darstellung der Lebenswirklichkeit relevante
+ Informationen entnehmen, Sachproblem im Sprache der Mathematik
+ übersetzen/lösen/auf Ausgangssituation beziehen)
+ • Mathematisch darstellen (geeignete Darstellungen entwickeln und nutzen)
+ • Nur wenn die Aufgabenstellung es explizit fordert: (Mathematisch kommunizieren
+ (eigene Lösungswege beschrieben, math. Fachbegriffe und Zeichen sachgerecht
+ verwenden))
+
+d) 1cm² à 4 Kästchen auf dem Karopapier
+ 1m² à eine halbe Tafel oder Küchentisch
+ 1km² à kleine Städte
+
+ 4
+## S5
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Funktionen des Sachrechnens
+Welcher Funktion des Sachrechnens kann nachfolgende Aufgabe aus einem Schulbuch Klasse 7 zu
+Beginn eines Kapitels zur Einführung linearer Funktionen schwerpunktmäßig zugeordnet werden?
+Begründen Sie Ihre Antwort und erläutern Sie auch, weshalb Sie sich gegen die anderen beiden
+Funktionen entschieden haben.
+
+Aufgabe 3)
+
+Zuordnung: Sachrechnen als Lernprinzip, weil daran die Einführung linearer Funktionen motiviert
+wird. D.h. die Sachsituation ist hier Ausgangspunkt für den Erwerb neuen mathematischen Wissens
+und steht exemplarisch für alle Situationen, die sich mit linearen Funktionen lösen lassen.
+
+Es ist nicht Sachrechnen als Lernstoff, weil das Wissen über die Größen Euro und Cent in Klasse 7
+bereits vorliegt, keine Daten gewonnen werden müssen, nichts gemessen wird, kein Stützpunktwissen
+aufgebaut wird, keine Daten dargestellt oder verarbeitet werden müssen.
+
+Es ist nicht Sachrechnen als Lernziel, weil die Aufgabe nicht der Umwelterschließung der Kinder
+dient. Die Angebote sind fiktiv und wenig relevant für die direkte Lebenswelt der Lernenden, das
+mathematische Modell dient nicht dazu die Umwelt besser zu verstehen, Sachkunde spielt hier keine
+Rolle, der Kontext Kopierer wäre beliebig austauschbar.
+
+4) Büchereibesuch
+ Phillip geht jeden Montag- und Donnerstagnachmittag in die
+ Bücherei und leiht sich jedes Mal einen großen Stapel Bücher aus,
+ denn Lesen ist seine Lieblingsbeschäftigung. Stolz behauptet er: „In
+ einem Jahr habe ich alle Kinderbücher aus der Bücherei
+ durchgelesen!“
+
+ Was meinst du dazu? Wie viele Kinderbücher gibt es in der
+ Bücherei? Schafft Phillip es, sie alle in einem Jahr zu lesen?
+
+ (Entnommen aus: Maaß (2009). Mathematikunterricht weiter entwickeln.)
+
+ a) Bearbeiten Sie die Büchereiaufgabe.
+ b) Handelt es sich bei dieser Aufgabe um eine Fermi-Aufgabe? Begründen Sie.
+ c) Welche Kompetenzen (prozessbezogen und inhaltsbezogen) werden bei dieser Aufgabe
+ gefördert? Begründen Sie konkret unter Berücksichtigung der Bildungsstandards.
+
+ 5
+## S6
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ d) Geben Sie das von Ihnen genutzte reale Modell an und ordnen Sie die einzelnen Phasen
+ Ihrer Bearbeitung den Schritten im Modellierungskreislauf (Verstehen,
+ Vereinfachen/Strukturieren, Mathematisieren, Mathematisch arbeiten, Interpretieren,
+ Validieren, Erklären/Darlegen) zu.
+ e) Wie unterscheiden sich die Modellierungskreisläufe von Blum und Leiss (2005) und
+ Hußmann und Prediger (2017)?
+
+Aufgabe 4)
+ a) & d)
+ Beispielhafte Lösung:
+ (Der Übergang ist nicht immer leicht voneinander zu trennen, oft besteht ein fließender
+ Übergang)
+
+ Verstehen Was ist in der Aufgabe gefragt?
+ Wie kann ich hier vorgehen?
+
+ Vereinfachen Strukturieren Wie viele Bücher gibt es in einer Bücherei? Gilt das für alle
+ Büchereien? Wie dick ist ein Buch? Kann man eine
+ "Durchschnitts-Dicke" angeben?
+ Wie viele Bücher kann man am Tag/ in der Woche lesen?
+ …
+ Reales Modell 1 Kinderbuch ist 1 cm dick, ein Bücherregal ist 2m breit
+ und hat 4 Etagen
+ In der Bücherei stehen 5 Regale mit Kinderbüchern
+ In einer Woche kann man ca. 6 Bücher lesen
+ Ein Jahr hat 52 Wochen
+ Mathematisieren Bücher pro Regalbrett: 200 𝑐𝑚 dividiert durch 1 cm
+ Bücher pro Regal: Ergebnis multipliziert mit 4.
+ Bücher in Bibliothek: Ergebnis multipliziert mit 5
+
+ Anzahl Bücher lesbar pro Jahr: 52 multipliziert mit 6
+
+ Größenvergleich Anzahl Bücher in Bibliothek und Bücher
+ lesbar pro Jahr
+ Mathematisch Arbeiten 2 𝑚 = 200 𝑐𝑚
+ 200 𝑐𝑚 ∶ 1 𝑐𝑚 = 200
+ 200 ⋅ 4 = 800 Bücher auf einem Regal
+ 800 ⋅ 5 = 4000 Bücher in der Bibliothek
+
+ 52 ⋅ 6 = 312 Bücher lesbar im Jahr
+
+ 4000 > 312
+
+ Interpretieren In der Bibliothek stehen mit 4000 Büchern viel mehr, als
+ man in einem Jahr lesen könnte bei 6 Büchern pro Woche.
+ Validieren 4000 klingt zwar sehr viel, aber wir gehen ja auch von sehr
+ dünnen Büchern aus. Man müsste nochmal mit dickeren
+ Büchern überlegen und vielleicht einen Mittelwert nehmen.
+
+ 6
+## S7
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Prof.in Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Darlegen/ Erklären Phillip kann in einem Jahr nicht alle Bücher lesen, weil ….
+ b) Es ist eine Fermi-Aufgabe, weil sie zunächst unlösbar scheint, fehlende Informationen
+ recherchiert oder geschätzt werden müssen, es keine richtige oder falsche Lösung gibt,
+ starker Bezug zur Realität besteht, Selbstständigkeit gefördert wird, v.a. prozess- aber auch
+ inhaltsbezogene Kompetenzen gefördert werden, differenzierte Lösungswege sind möglich.
+
+ c) Vor allem werden hier die prozessbezogenen Kompetenzen gefördert:
+ • Probleme mathematisch lösen: Lösungsideen zu Aufgaben entwickeln, zu denen
+ bislang keine Lösungsroutinen bekannt sind, eigene Strategien müssen gefunden
+ werden auf dem individuellen Bearbeitungsweg, dabei sollte die Vorgehensweise
+ auch kritisch überdacht und ggf. angepasst werden
+ • Mathematisch modellieren: Lösen eines Sachproblems mit Hilfe der Mathematik,
+ das einen Bezug zur Realität der Schüler*innen aufweist und eine Auseinandersetzung
+ mit dem Kontext erfordert, Sachprobleme in die Sprache der Mathematik übersetzen,
+ math. Lösung in Bezug auf die Ausgangssituation prüfen und interpretieren ->
+ Modellierungskreislauf!
+ • Mathematisch argumentieren: Fragen stellen und Vermutungen aufstellen,
+ Zusammenhänge erklären, Aussagen überprüfen und Vor- und Nachteile von
+ Lösungswegen abwägen
+
+ Inhaltsbezogen:
+ • Zahl & Operation
+ (vor allem beim mathematischen Arbeiten, Operationsverständnis, sicheres
+ Anwenden der Grundrechenarten, bei Sachaufgaben Rechenoperationen anwenden
+ und Beziehungen zwischen der Sache und den einzelnen Lösungsschritten
+ nachvollziehen)
+ • Größen & Messen
+ (vor allem um passendes reales Modell aufzustellen, Größenvorstellung /
+ sachadäquat Größen schätzen / Stützpunktwissen, Größenangaben sicher in andere
+ Einheiten umrechnen)
+
+e)
+
+Verknüpfung mit dem Modellieren: Während Blum/Leiß den Weg der Transformation (Reale Welt
+und Mathematik) beschreiben, fragen Hußmann und Prediger: Welche Grundvorstellungen brauchen
+Lernende überhaupt, um von Schritt 2 zu Schritt 3 (Mathematisieren) zu gelangen. Die
+Grundvorstellungen werden explizit im Modell dargestellt.
+
+ 7

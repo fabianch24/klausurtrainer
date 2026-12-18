@@ -1,5 +1,5 @@
 # Kunter & Trautwein (2026) – Psychologie des Unterrichts, Kapitel 4 (S. 88-121).pdf
-Pfad: BW-A Sb1/Abgaben/Abgabe 4
+Pfad: Claude/Literatur/BW-A Sb1
 Id: 1ZGtBBB06K0ZhbUSgZeooGu2GLYHIJS7s
 ## S1
 Lehr-Lernprozesse im Unterricht 4

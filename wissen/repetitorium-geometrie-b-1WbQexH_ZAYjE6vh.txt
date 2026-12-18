@@ -1,0 +1,70 @@
+# Repetitorium Geometrie B.pdf
+Pfad: G1 Arithmetik/Geometrie-Repetitorium
+Id: 1WbQexH_ZAYjE6vhyHoqHzjOCI-y9eArS
+## S1
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+ Repetitorium B
+ Geometrie
+
+ zu den Themen: Ebene Geometrie & geometrisches Beweisen
+
+ 1) Haus der Vierecke
+ Treffen die Eigenschaften auf die ebenen Figuren zu?
+ Kreuzen Sie Zutreffendes an.
+
+ sym.
+ Quadrat Rechteck Raute Parallelogramm Drache
+ Trapez
+ Parallele Seiten
+
+ Mittellinien stehen senkrecht
+ aufeinander
+ Spiegelachse durch
+ Diagonale
+ 2 Paar gleich große Winkel
+
+ 4 gleichlange Seiten
+
+ kann ausschließlich rechte
+ Winkel haben
+
+2) Innenwinkelsumme Dreieck
+ a) Wie kann die Innenwinkelsumme des Dreiecks im Mathematikunterricht der Grundschule
+ erforscht werden? Nennen Sie zwei explizite Beispiele für experimentelle Beweise.
+ b) Beweisen Sie den folgenden Satz deduktiv: Die Innenwinkelsumme im Dreieck beträgt 180°.
+
+ 1
+## S2
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+3) Satz des Thales
+Zeichnen Sie unter Berücksichtigung des Satzes von Thales Dreiecke mit den folgenden Maßen.
+Nehmen Sie an, dass c die Hypotenuse ist und der rechte Winkel damit in γ liegt.
+
+ a) b=6 cm, c=7 cm
+ b) b=3 cm, c=4,5 cm
+ c) c=5 cm, b= 4 cm
+ d) b=4 cm, a=3 cm
+
+ 2
+## S3
+Goethe-Universität Frankfurt - Institut für Didaktik der Mathematik und der Informatik (IDMI)
+ Modul L1M-G1: Grundlagen der Arithmetik und Geometrie und deren Didaktik
+ Professorin Dr. A-M. Vogler, L. Leoci, L. Knorr
+
+4) Geometrisches Beweisen
+
+a) Beweisen Sie mit Hilfe von kongruenten Dreiecken (Kongruenzsätze), dass in jeder Raute die
+ Diagonalen zueinander senkrecht sind. Nutzen Sie dazu die Voraussetzung, dass in einer
+ Raute alle vier Seiten gleich lang sind.
+
+b) Ein Parallelogramm ist ein Viereck, in dem die gegenüberliegenden Seiten parallel sind.
+ Beweisen Sie, dass die gegenüberliegenden Seiten auch gleich lang sind.
+ Hinweis: Nutzen Sie kongruente Dreiecke für den Beweis.
+
+ 3
