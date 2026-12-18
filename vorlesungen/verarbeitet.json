@@ -1747,51 +1747,51 @@
    "zeit": "2026-12-14T10:37"
   },
   "1e_h0lK_8AWhEyTcqpMcxccw_GjSy_w8m": {
-   "name": "EV9_syntaxII.pdf",
+   "name": "09. Vorlesung – Syntax II.pdf",
    "ort": "FW1 Sprachwissenschaft/Vorlesungen/Vorlesung 09",
    "ergebnis": "einheit",
    "nr": 9,
    "titel": "Topologisches Feldermodell",
-   "neu": true,
    "dateien": [
     "src/inhalt/fw1/v09.json",
     "material/fw1-v09.k.txt"
    ],
-   "grund": "15 Karten, 10 Fragen, 10 Aussagen, 0 Reihenfolgen · 5 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-14T10:39"
+   "zeit": "2026-12-18T22:14"
   },
   "1-bTsBK-U5CLNOiycn58F20dPkawe6O05": {
-   "name": "G1-A_WiSe26-27_V10_Argumentieren_Begruenden_Beweisen_stud.pdf",
+   "name": "10. Vorlesung – Argumentieren, Begründen, Beweisen (Studierendenfassung).pdf",
    "ort": "G1 Arithmetik/Vorlesungen/Vorlesung 10",
    "ergebnis": "einheit",
    "nr": 10,
    "titel": "Argumentieren, Begründen, Beweisen 1",
-   "neu": true,
    "dateien": [
     "src/inhalt/g1/v10.json",
     "material/g1-v10.k.txt"
    ],
-   "grund": "17 Karten, 11 Fragen, 11 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
-   "stufe": 2,
-   "versuche": 0,
-   "zeit": "2026-12-14T10:44"
-  },
-  "1vOGBB_LMAMNhwAG5pemRbwb5cezu8grY": {
-   "name": "G1-A_WiSe26-27_V10_Argumentieren_Begruenden_Beweisen-online.pdf",
-   "ort": "G1 Arithmetik/Vorlesungen/Vorlesung 10",
-   "ergebnis": "schon-da",
-   "nr": 10,
    "neu": true,
    "aufgefrischt": true,
-   "dateien": [
-    "material/g1-v10.k.txt"
-   ],
    "grund": "neue Fassung von Vorlesung 10 ins KI-Material",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-14T10:44"
+   "zeit": "2026-12-18T22:14"
+  },
+  "1vOGBB_LMAMNhwAG5pemRbwb5cezu8grY": {
+   "name": "10. Vorlesung – Argumentieren, Begründen, Beweisen.pdf",
+   "ort": "G1 Arithmetik/Vorlesungen/Vorlesung 10",
+   "ergebnis": "schon-da",
+   "nr": 10,
+   "dateien": [
+    "material/g1-v10.k.txt"
+   ],
+   "neu": true,
+   "aufgefrischt": true,
+   "grund": "neue Fassung von Vorlesung 10 ins KI-Material",
+   "stufe": 2,
+   "versuche": 0,
+   "zeit": "2026-12-18T22:14"
   },
   "1nWgw90U2gAF7TUuR4A9BeI1UsGDxh1vY": {
    "name": "09. Übung – Aufgabenblatt.pdf",
@@ -1808,20 +1808,19 @@
    "zeit": "2026-12-14T17:35"
   },
   "1iqHLQWUxK0aJKE4gkvdmUrcN-fWPCK-o": {
-   "name": "BWA_KindheitJugend_FINAL.pdf",
-   "ort": "BW-A Sb2/Vorlesungen",
+   "name": "10. Vorlesung – Kindheit und Jugend.pdf",
+   "ort": "BW-A Sb2/Vorlesungen/Vorlesung 10",
    "ergebnis": "einheit",
    "nr": 10,
    "titel": "Kindheit und Jugend",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb2/v10.json",
     "material/sb2-v10.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-15T10:16"
+   "zeit": "2026-12-18T22:15"
   },
   "1zKHU9nviCl4mFehkDYkqFYTDDabnYeQ3": {
    "name": "10 Unterrichtsgestaltung II - Schueler- u. Aufgabenorientierte Methoden.pdf",
@@ -1856,20 +1855,19 @@
    "zeit": "2026-12-17T00:05"
   },
   "1UIop2Cg0TgRP95oJqSsfYJMfa_x97ASP": {
-   "name": "10 Unterrichtsgestaltung II_WiSe 2026_27.pdf",
+   "name": "10. Vorlesung – Unterrichtsgestaltung II, Schülerorientierte Methoden (17.12.2026).pdf",
    "ort": "BW-A Sb1/Vorlesungen/Vorlesung 10",
    "ergebnis": "einheit",
    "nr": 10,
    "titel": "Schüler:innenorientierte Methoden",
-   "neu": true,
    "dateien": [
     "src/inhalt/sb1/v10.json",
     "material/sb1-v10.k.txt"
    ],
-   "grund": "16 Karten, 12 Fragen, 11 Aussagen, 2 Reihenfolgen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-17T09:48"
+   "zeit": "2026-12-18T22:15"
   },
   "1T5TLVWErS2Tsblr9M9Dcho5gN9IxqX9V": {
    "name": "WiSe_26-27_Geometrie_Rep_A_Lösungsskizze.pdf",
@@ -1908,20 +1906,19 @@
    "zeit": "2026-12-17T13:06"
   },
   "1Y48v-UTWDYW3RiesbDXUuBGSh89n8A_D": {
-   "name": "Folien zur Sitzung 10 (2).pdf",
+   "name": "10. Vorlesung – Vielfalt in der Literatur und in Klassenzimmern (17.12.2026).pdf",
    "ort": "FD1 Literaturdidaktik/Vorlesungen/Vorlesung 10",
    "ergebnis": "einheit",
    "nr": 10,
    "titel": "Vielfalt und Diversität",
-   "neu": true,
    "dateien": [
     "src/inhalt/fd1/v10.json",
     "material/fd1-v10.k.txt"
    ],
-   "grund": "15 Karten, 12 Fragen, 10 Aussagen, 1 Reihenfolgen, 1 Fristen · 0 beim Prüfen entfernt",
+   "grund": "unverändert",
    "stufe": 2,
    "versuche": 0,
-   "zeit": "2026-12-17T13:13"
+   "zeit": "2026-12-18T22:15"
   },
   "1lhWs8FkH9JRd8BiGyjVLHaKCfPiolEBu": {
    "name": "WiSe_26-27_Geometrie_Rep_A.pdf",
