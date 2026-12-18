@@ -5,9 +5,9 @@ var claudeOhneOrdnen_ = claude_;
 claude_ = function (d) { return d && d.was === 'claude-ordnen' ? claudeOrdnen_(d) : claudeOhneOrdnen_(d); };
 
 /* claude-ordnen (18.12.2026, Fabian: Drive vom Handy aufräumen, auch Dateien, die der Drive-Connector nicht anfassen darf)
-   {was: "claude-ordnen", schritte: [{von, nach} | {ordner}], probe?} -> {ok, probe, ergebnisse: [{nr, status, text}]}
+   {was: "claude-ordnen", schritte: [{von, nach} | {ordner} | {weg}], probe?} -> {ok, probe, ergebnisse: [{nr, status, text}]}
    von/nach: Pfade unter Dokumente/Claude, nach mit neuem Namen (verschieben und umbenennen in einem). Fehlende Zielordner werden angelegt.
-   Nichts wird gelöscht oder überschrieben: fehlt die Quelle oder gibt es das Ziel schon, wird der Schritt übersprungen. probe: nur prüfen. */
+   weg: in den Papierkorb (30 Tage wiederherstellbar). Sonst wird nichts gelöscht oder überschrieben: fehlt die Quelle oder gibt es das Ziel schon, wird der Schritt übersprungen. probe: nur prüfen. */
 function claudeOrdnen_(d) {
   var schritte = Array.isArray(d.schritte) ? d.schritte.slice(0, 50) : [], probe = d.probe === true, aus = [];
   if (!schritte.length) return { ok: false, fehler: 'schritte fehlt' };
@@ -25,7 +25,12 @@ function claudeOrdnen_(d) {
     schritte.forEach(function (s, i) {
       var r = { nr: i + 1 };
       try {
-        if (s && s.ordner) {
+        if (s && s.weg) { // in den Papierkorb (Fabian 18.12.2026: löschen erlaubt); Drive hebt es 30 Tage auf
+          var w = claudeTeile_(s.weg), y = finde(w);
+          r.text = 'Papierkorb ' + w.join('/');
+          if (!w.length) throw new Error('weg leer');
+          if (!y) r.status = 'fehlt'; else if (probe) r.status = 'wuerde'; else { y.setTrashed(true); r.status = 'ok'; }
+        } else if (s && s.ordner) {
           var t = claudeTeile_(s.ordner);
           if (!t.length) throw new Error('ordner leer');
           r.text = 'Ordner ' + t.join('/');
