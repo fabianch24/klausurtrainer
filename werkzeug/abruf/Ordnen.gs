@@ -1,8 +1,6 @@
-// Zusatzdatei im Google-Skript „Studium-Abruf“ (18.12.2026): als eigene Datei „Ordnen“ neben Code.gs anlegen, Code.gs bleibt unverändert.
-// Hängt sich vor claude_ (Code.gs) und beantwortet {was: "claude-ordnen"}; alles andere geht wie bisher an claude_.
+// Zusatzdatei im Google-Skript „Studium-Abruf“ (18.12.2026, Datei „Ordnen“ neben Code.gs, live seit Version 19).
+// Aufgerufen aus claude_ in Code.gs (Zeile: if (d.was === 'claude-ordnen') return claudeOrdnen_(d);).
 // Gleiche Anmeldung wie die übrige Claude-Ablage (Fabians Firebase-Ausweis, geprüft in tag_). Nur innerhalb von Dokumente/Claude.
-var claudeOhneOrdnen_ = claude_;
-claude_ = function (d) { return d && d.was === 'claude-ordnen' ? claudeOrdnen_(d) : claudeOhneOrdnen_(d); };
 
 /* claude-ordnen (18.12.2026, Fabian: Drive vom Handy aufräumen, auch Dateien, die der Drive-Connector nicht anfassen darf)
    {was: "claude-ordnen", schritte: [{von, nach} | {ordner} | {weg}], probe?} -> {ok, probe, ergebnisse: [{nr, status, text}]}

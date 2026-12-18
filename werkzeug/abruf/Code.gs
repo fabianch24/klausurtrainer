@@ -918,6 +918,7 @@ var CLAUDE_TEXT = /\.(md|txt|json|csv|tsv|gs|js|mjs|html|css|ya?ml|xml|log|ini)$
 var DOCX_TYP = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 function claude_(d) {
   try {
+    if (d.was === 'claude-ordnen') return claudeOrdnen_(d); // ab 18.12.2026, Funktion in Ordnen.gs
     var teile = claudeTeile_(d.pfad);
     if (d.was === 'claude-liste') {
       var o = claudeOrdner_(teile), aus = [], it = o.getFolders();
