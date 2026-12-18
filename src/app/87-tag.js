@@ -185,8 +185,8 @@ function planSucheRoh(q) { // eine Drive-Suche, gemerkt im Browser; gleiche lauf
   S.tag.suchen = S.tag.suchen || {};
   if (!S.tag.suchen[q]) S.tag.suchen[q] = brueckeRuf({ was: "suche", q }).then((j) => { const l = j.treffer || [], c2 = ls.get("kt-plansuche", {});
     for (const k of Object.keys(c2)) if (jetzt() - c2[k].t > PLAN_SUCHE_MS) delete c2[k];
-    c2[q] = { t: jetzt(), l }; ls.set("kt-plansuche", c2); return l; }).finally(() => { delete S.tag.suchen[q]; });
-  return { gemerkt: x && jetzt() - x.t < PLAN_SUCHE_MS ? x.l : null, frisch: S.tag.suchen[q] };
+    c2[q] = { t: l.length ? jetzt() : jetzt() - PLAN_SUCHE_MS + 120000, l }; ls.set("kt-plansuche", c2); return l; }).finally(() => { delete S.tag.suchen[q]; });
+  return { gemerkt: x && x.l && x.l.length && jetzt() - x.t < PLAN_SUCHE_MS ? x.l : null, frisch: S.tag.suchen[q] }; // ab 6.30: ein leeres Ergebnis wird nie als „gemerkt“ gezeigt (neue Folien tauchten sonst bis zu 12 Stunden nicht auf)
 }
 function planFilter(l, ordner, n) {
   return (l || []).filter((t) => t && t.url && (t.pfad === ordner || String(t.pfad).startsWith(ordner + " › ")) && new RegExp("^0?" + n + "\\.").test(t.name))

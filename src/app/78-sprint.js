@@ -8,7 +8,7 @@ S.sprint = null; // { pid, runden: [[ids]], runde, rechts, l, weg, daneben, fehl
 let sprintUhr = null;
 function sprintPool(p) {
   const alle = [], gelernt = [];
-  for (const E of einheitenVon(p)) {
+  for (const E of spielEinheiten(p)) {
     const ids = ungemeldet(E.karten).filter((id) => { const d = S.items[id] && S.items[id].d; return d && d.paar && d.paar[0] && d.paar[1]; });
     alle.push(...ids);
     if (E.lektionen.some((l) => lektFertig(E, l))) gelernt.push(...ids);
@@ -22,7 +22,7 @@ function sprintStart(p) {
   const pool = sprintPool(p), runden = [];
   for (let i = 0; i < SPRINT_RUNDEN && pool.length - i * SPRINT_PAARE >= 3; i++) runden.push(pool.slice(i * SPRINT_PAARE, (i + 1) * SPRINT_PAARE));
   if (!runden.length) return;
-  S.sprint = { pid: p.id, runden, runde: 0, rechts: shuffle(runden[0]), l: null, weg: [], daneben: null, fehler: 0, start: jetzt(), vorbei: false, rekordAlt: sprintRekorde()[p.id] || 0, falsch: [] };
+  S.sprint = { pid: p.id, key: spielKey(p), runden, runde: 0, rechts: shuffle(runden[0]), l: null, weg: [], daneben: null, fehler: 0, start: jetzt(), vorbei: false, rekordAlt: sprintRekorde()[spielKey(p)] || 0, falsch: [] };
   geh("sprint", { pid: p.id });
   clearInterval(sprintUhr);
   sprintUhr = setInterval(() => {
@@ -53,8 +53,8 @@ function sprintEnde() {
   T.vorbei = true; T.ende = jetzt();
   T.zeit = T.ende - T.start + T.fehler * SPRINT_STRAFE * 1000;
   const rek = sprintRekorde();
-  T.rekord = !rek[T.pid] || T.zeit < rek[T.pid];
-  if (T.rekord) { rek[T.pid] = T.zeit; ls.set("kt-sprint", rek); }
+  T.rekord = !rek[T.key] || T.zeit < rek[T.key];
+  if (T.rekord) { rek[T.key] = T.zeit; ls.set("kt-sprint", rek); }
   T.xp = 5 * T.runden.length;
   buche(T.xp, { z: lernSekunden(T.ende - T.start, 10) }); questPruefen(); T.stempel = sammleStempel(); speichern([], false, true);
   ton(T.rekord ? "level" : "fertig"); if (T.rekord && T.rekordAlt) konfetti();
@@ -80,7 +80,7 @@ function viewSprint(p) {
     h("p", { class: "mini leise", style: "text-align:center" }, "Jeder Fehlgriff kostet " + SPRINT_STRAFE + " Sekunden.")];
 }
 function viewSprintStart(p) {
-  const pool = sprintPool(p), rek = sprintRekorde()[p.id];
+  const pool = sprintPool(p), rek = sprintRekorde()[spielKey(p)];
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "blatt stapel blitz-start " + fachKlasse(p) },
       h("div", { class: "blitz-logo sprint-logo" }, ic("paare")), h("h1", null, "Begriffe-Sprint"),

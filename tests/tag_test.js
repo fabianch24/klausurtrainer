@@ -73,6 +73,8 @@ const DATEN = {
     await p.click('[data-k="plan-offen-zu"]'); ok(await p.locator('[data-k="plan-offen"]').count() === 0, 'Folien-Feld schließt');
     // ab 6.24: nie ältere Vorlesungen als „aktuell“ zeigen (Fabian, 17.12.): Vorlesungen suchen nur die eigene Nummer, Übungen zusätzlich das letzte Blatt
     ok(await p.evaluate(() => (({ planNummern: f }) => JSON.stringify(f(false, 10)) === '[10]' && JSON.stringify(f(true, 7)) === '[7,6]' && JSON.stringify(f(true, 1)) === '[1]')(window.__kt)), 'Stundenplan: Vorlesung 10 sucht nur Folien 10, keine älteren (6.24)');
+    // ab 6.30: ein gemerktes leeres Ergebnis wird nicht gezeigt, ein gemerktes mit Treffern schon
+    ok(await p.evaluate(() => { localStorage.setItem('kt-plansuche', JSON.stringify({ '98. Vorlesung': { t: Date.now(), l: [] }, '97. Vorlesung': { t: Date.now(), l: [{ name: 'x' }] } })); const r = window.__kt.planSucheRoh('98. Vorlesung'), r2 = window.__kt.planSucheRoh('97. Vorlesung'); r.frisch.catch(() => {}); r2.frisch.catch(() => {}); return r.gemerkt === null && Array.isArray(r2.gemerkt); }), 'Stundenplan: leeres Suchergebnis wird nicht gemerkt gezeigt (6.30)');
     await p.click('[data-k="plan-raster-g1-ue-' + morgen + '"]').catch(() => {}); await p.waitForTimeout(300);
     if (await p.locator('[data-k="plan-offen-dateien"]').count()) ok(/01\. Übung – Aufgabenblatt[\s\S]*01\. Übung – Lösungsskizze/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && !/Fremd/.test(await p.textContent('[data-k="plan-offen-dateien"]')) && anfragen.some((a) => a.was === 'suche' && a.q === '01. Übung'), 'Mathe-Übung antippen zeigt die Blätter ihrer Nummer aus dem Übungsordner');
     else ok(false, 'Mathe-Übung antippen zeigt die Übungsblätter');

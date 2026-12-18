@@ -336,10 +336,22 @@ function eingang_(tage) {
 function suche_(q) {
   q = String(q).replace(/['"\\]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
   if (q.length < 2) return [];
-  var ordner = studiumOrdner_(), aus = [], it = DriveApp.searchFiles("(title contains '" + q + "' or fullText contains '" + q + "') and trashed = false"), n = 0;
-  while (it.hasNext() && aus.length < 20 && n++ < 200) {
+  // ab 6.30: Suche nach „NN. Vorlesung“ / „NN. Übung“ (Stundenplan der App) nur im Titel: schnell, und die Volltextsuche füllte die 200 Treffer
+  // mit fremden Dateien, sodass neue Folien fehlten oder die Antwort lange dauerte. Neue Ordner, die noch nicht im Zwischenspeicher stehen,
+  // werden über die Elternkette gefunden (bis vier Ebenen).
+  var nurTitel = /^\d{1,2}\.\s*(Vorlesung|Übung)$/i.test(q);
+  var ordner = studiumOrdner_(), aus = [], n = 0, grenze = nurTitel ? 400 : 200;
+  var it = DriveApp.searchFiles(nurTitel ? "title contains '" + q + "' and trashed = false" : "(title contains '" + q + "' or fullText contains '" + q + "') and trashed = false");
+  var pfadVon = function (o, tiefe) {
+    if (ordner[o.getId()] != null) return ordner[o.getId()];
+    if (tiefe >= 4) return null;
+    var pp = o.getParents();
+    while (pp.hasNext()) { var oben = pfadVon(pp.next(), tiefe + 1); if (oben != null) return oben + ' › ' + o.getName(); }
+    return null;
+  };
+  while (it.hasNext() && aus.length < 20 && n++ < grenze) {
     var f = it.next(), p = f.getParents();
-    while (p.hasNext()) { var o = p.next(); if (ordner[o.getId()] != null) { aus.push({ name: f.getName(), pfad: ordner[o.getId()], url: f.getUrl(), zeit: f.getLastUpdated().toISOString() }); break; } }
+    while (p.hasNext()) { var pf = pfadVon(p.next(), 0); if (pf != null) { aus.push({ name: f.getName(), pfad: pf, url: f.getUrl(), zeit: f.getLastUpdated().toISOString() }); break; } }
   }
   return aus;
 }
