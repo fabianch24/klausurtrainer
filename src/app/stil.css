@@ -1320,3 +1320,10 @@ button, .opt { -webkit-touch-callout: none; }
   .einheit-kopf .dehn { flex: 1 1 0; min-width: 9rem; }
   .einheit-kopf .recap-knopf { margin-left: calc(1.6ch + 12px); }
 }
+
+/* Lektüre zur nächsten Sitzung (6.32) */
+.lz-lektuere { margin-top: 10px; }
+.lz-lekt-text { background: var(--blatt); border-radius: 10px; padding: 8px 10px; }
+.lz-lekt-text > summary { cursor: pointer; font-weight: 700; }
+.lz-lekt-text > * + * { margin-top: 8px; }
+.lz-lekt-text ul { padding-left: 1.1em; display: flex; flex-direction: column; gap: 4px; }

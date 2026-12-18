@@ -39,6 +39,13 @@ function vorbereiten() {
     await p.evaluate((n) => window.__kt.geh('recap', { pid: 'fd1', mid: 'fd1-lit', nr: n }), nr);
     await p.waitForSelector('[data-k="einfach"]');
     ok(/Einfach erklärt/.test(await p.textContent('[data-k="einfach"]')) && await p.evaluate(() => document.querySelector('[data-k="einfach"]').open), name + ': Einfach erklärt offen im Überblick der Vorlesung');
+    // Lektüre zur nächsten Sitzung (ab 6.32): echte Zusammenfassungen, Vorlesung 6 (Spinner und Freudenberg)
+    await p.evaluate(() => window.__kt.geh('recap', { pid: 'fd1', mid: 'fd1-lit', nr: 6 }));
+    await p.waitForSelector('[data-k="lektuere"]');
+    const lk = await p.evaluate(() => ({ offen: document.querySelector('[data-k="lektuere"]').open, n: document.querySelectorAll('[data-k="lektuere-text"]').length, text: document.querySelector('[data-k="lektuere"]').textContent, funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }));
+    ok(lk.offen && lk.n === 2 && /Spinner/.test(lk.text) && /Freudenberg/.test(lk.text), name + ': Lektüre-Zusammenfassung zeigt beide Texte von Vorlesung 6');
+    ok(!lk.funde.length && lk.quer <= 0, name + ': Lektüre ohne Überlauf' + (lk.funde.length ? ': ' + lk.funde.slice(0, 3).join(' | ') : ''));
+    if (OUT) await p.screenshot({ path: OUT + '/lektuere-' + name + '-' + thema + '.png', fullPage: true });
     ok(!seitenfehler.length, name + ': keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }

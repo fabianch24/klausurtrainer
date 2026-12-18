@@ -1,0 +1,139 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Förderung des Textverstehens durch Strategien",
+   "quelle": "Gold, Andreas: Lesen kann man lernen. Wie man die Lesekompetenz fördern kann. 3. Aufl. Göttingen: Vandenhoeck & Ruprecht, 2018",
+   "seiten": "S. 89–99 und 114–116",
+   "kern": "Textverstehen baut auf flüssigem Lesen auf und verlangt höhere Prozesse wie Vorwissen nutzen und Schlüsse ziehen. Lesestrategien lassen sich mit Trainingsprogrammen vermitteln.",
+   "abschnitte": [
+    {
+     "titel": "Höhere Leseprozesse",
+     "punkte": [
+      "Voraussetzung ist sicheres Erkennen der Wörter.",
+      "Textverstehen verlangt **Vorwissen aktivieren**, **Schlussfolgerungen ziehen** und globale Zusammenhänge erkennen."
+     ]
+    },
+    {
+     "titel": "Arten von Lesestrategien",
+     "punkte": [
+      "**Kognitive Strategien**: organisieren, elaborieren, wiederholen.",
+      "**Metakognitive Strategien**: planen, überwachen, regulieren.",
+      "**Stützstrategien** helfen indirekt."
+     ]
+    },
+    {
+     "titel": "Diagnose",
+     "punkte": [
+      "Formelle Tests wie **ELFE II** oder **FLVT 5–6** messen das Textverstehen.",
+      "Lernverlaufsmessungen zeigen die Entwicklung."
+     ]
+    },
+    {
+     "titel": "Strategietraining",
+     "punkte": [
+      "Typischer Ablauf: erklären, vormachen (modellieren), angeleitet üben, selbstständig üben.",
+      "**Reziprokes Lehren** (Palincsar & Brown, 1984): Vier Strategien werden in Rollen geübt."
+     ]
+    },
+    {
+     "titel": "Programme",
+     "punkte": [
+      "**Wir werden Textdetektive** vermittelt sieben Lesestrategien; **Wir werden Lesedetektive** ist eine einfachere Version für schwächere Kinder.",
+      "**Käpt’n Carlo** (Spörer et al., 2016) arbeitet mit reziprokem Lesen an Sachtexten."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Textverstehen",
+     "einfach": "Inhalt und Aussage eines Textes erfassen."
+    },
+    {
+     "begriff": "Kognitive Strategien",
+     "einfach": "Wege, Textinhalt direkt zu verarbeiten."
+    },
+    {
+     "begriff": "Metakognitive Strategien",
+     "einfach": "Das eigene Verstehen planen und kontrollieren."
+    },
+    {
+     "begriff": "Organisierende Strategien",
+     "einfach": "Informationen verdichten, z. B. zusammenfassen."
+    },
+    {
+     "begriff": "Elaborierende Strategien",
+     "einfach": "Informationen mit Vorwissen verknüpfen."
+    },
+    {
+     "begriff": "Reziprokes Lehren",
+     "einfach": "Gemeinsames Lesen in festen Rollen mit vier Strategien."
+    }
+   ],
+   "merke": "Lesestrategien (kognitiv und metakognitiv) kann man gezielt trainieren, etwa mit Textdetektiven oder reziprokem Lehren.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Ausgewertet bis etwa Abschnitt 17 von 32; Teile des Textes fehlen."
+  },
+  {
+   "titel": "Can Reading Comprehension Be Taught?",
+   "quelle": "Willingham, Daniel/Lovette, Gail: Can Reading Comprehension Be Taught? In: Teachers College Record, 2014",
+   "seiten": "",
+   "kern": "Die Autoren argumentieren, dass Lesestrategien keine allgemeine Lesefähigkeit aufbauen. Man lernt sie schnell; wichtiger sind Hintergrundwissen und Wortschatz.",
+   "abschnitte": [
+    {
+     "titel": "Wo Verstehen scheitert",
+     "punkte": [
+      "Sicheres Dekodieren reicht nicht, wenn der Wortschatz fehlt.",
+      "Kinder prüfen ihr Verstehen oft zu wenig und bilden zu wenig **Inferenzen**, obwohl Autoren vieles nicht ausschreiben."
+     ]
+    },
+    {
+     "titel": "Rolle der Strategien",
+     "punkte": [
+      "Strategien geben Denkanstöße, etwa: Was will der Text sagen? Sie funktionieren eher wie eine Bauanleitung als wie Sporttraining."
+     ]
+    },
+    {
+     "titel": "Grenzen des Trainings",
+     "punkte": [
+      "Strategien sind schnell gelernt; langes Üben bringt keinen Zusatznutzen."
+     ]
+    },
+    {
+     "titel": "Folgen für die Schule",
+     "punkte": [
+      "Kurzes, ausdrückliches Zeigen der Strategien genügt.",
+      "Die Zeit sollte lieber in **Hintergrundwissen** und Wortschatz fließen."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Dekodierung",
+     "einfach": "Buchstaben zu Wörtern entschlüsseln."
+    },
+    {
+     "begriff": "Inferenz",
+     "einfach": "Schlussfolgerung aus dem Text."
+    },
+    {
+     "begriff": "Lesestrategien",
+     "einfach": "Denkhilfen beim Lesen."
+    },
+    {
+     "begriff": "Hintergrundwissen",
+     "einfach": "Vorwissen über ein Thema."
+    },
+    {
+     "begriff": "Wortschatz",
+     "einfach": "Vorrat an bekannten Wörtern."
+    }
+   ],
+   "merke": "Dagegen zu Gold: Strategietraining ist nützlich, aber schnell erledigt; wirklichen Fortschritt bringt vor allem Wissen.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Englischer Text, sinngemäß übersetzt."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Entwicklungsmodell des Lesens",
+   "quelle": "Klicpera, Schabmann & Gasteiger-Klicpera: Legasthenie – LRS. Modelle, Diagnose, Therapie und Förderung. 3. Aufl. Basel: Reinhardt, 2010",
+   "seiten": "S. 28–33",
+   "kern": "Der Text beschreibt, wie Kinder lesen und rechtschreiben lernen. Im Mittelpunkt steht das Kompetenzentwicklungsmodell: Es verbindet die Voraussetzungen des Kindes mit dem Leseunterricht.",
+   "abschnitte": [
+    {
+     "titel": "Vorläuferfertigkeiten",
+     "punkte": [
+      "**Buchstabenkenntnis** und **phonologische Bewusstheit** beeinflussen den Start stark; die Buchstabenkenntnis zu Schulbeginn ist international sehr unterschiedlich."
+     ]
+    },
+    {
+     "titel": "Klassische Phasenmodelle",
+     "punkte": [
+      "**Ehri**: eine präalphabetische und drei alphabetische Phasen.",
+      "**Frith**: logographische, alphabetische und orthographische Phase."
+     ]
+    },
+    {
+     "titel": "Kompetenzentwicklungsmodell",
+     "punkte": [
+      "Es orientiert sich an erwerbbaren Kompetenzen statt an starren Phasen.",
+      "Es berücksichtigt individuelle Voraussetzungen und die **Instruktion**, also den Unterricht."
+     ]
+    },
+    {
+     "titel": "Wörter erkennen",
+     "punkte": [
+      "Geübte Leser greifen direkt auf das **mentale Lexikon** zu; unbekannte Wörter werden über **phonologische Rekodierung** erlesen.",
+      "Beim **partiell lexikalischen Lesen** nutzt man größere Buchstabengruppen und wird schneller."
+     ]
+    },
+    {
+     "titel": "Rolle des Unterrichts im Deutschen",
+     "punkte": [
+      "Lautorientierter Unterricht ermöglicht früh das Erlesen auch von **Pseudowörtern**.",
+      "Eine logographische Phase ist im Deutschen meist kurz oder kaum zu beobachten."
+     ]
+    },
+    {
+     "titel": "Rechtschreibentwicklung",
+     "punkte": [
+      "Schreibanfänge zeigen sich schon vor der Schule: Vorschulkinder unterscheiden Schriftzeichen von Zeichnungen."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Phonologische Bewusstheit",
+     "einfach": "Laute in gesprochener Sprache erkennen und unterscheiden können."
+    },
+    {
+     "begriff": "Phonologische Rekodierung",
+     "einfach": "Ein Wort erlesen, indem man Buchstaben in Laute übersetzt und zusammenzieht."
+    },
+    {
+     "begriff": "Mentales Lexikon",
+     "einfach": "Der innere Wortspeicher, in dem bekannte Wörter als Ganzes gespeichert sind."
+    },
+    {
+     "begriff": "Instruktion",
+     "einfach": "Der Unterricht und die gezielte Förderung."
+    },
+    {
+     "begriff": "Logographisches Lesen",
+     "einfach": "Wörter an Bild, Farbe oder Form erkennen statt an den Buchstaben."
+    },
+    {
+     "begriff": "Pseudowörter",
+     "einfach": "Erfundene Wörter ohne Bedeutung, die man nur durch Erlesen lesen kann."
+    },
+    {
+     "begriff": "Präalphabetische Phase",
+     "einfach": "Vorstufe, in der Kinder noch keine Buchstaben-Laut-Zuordnung nutzen."
+    }
+   ],
+   "merke": "Leseentwicklung verläuft eher fließend als in starren Phasen; wie Kinder lesen lernen, hängt stark vom Erstleseunterricht und von der phonologischen Rekodierung ab.",
+   "modell": "gemini-3.5-flash-lite"
+  },
+  {
+   "titel": "Prozessmodell des Lesens",
+   "quelle": "Lenhard, Wolfgang/Lenhard, Alexandra: Leseverständnis und Lesekompetenz. 2. Aufl. Stuttgart: Kohlhammer, 2019",
+   "seiten": "S. 14–22",
+   "kern": "Lesen ist ein komplexer, interaktiver Prozess: Viele Teilprozesse von der Worterkennung bis zum Textverstehen greifen ineinander. Das Kapitel unterscheidet hierarchieniedere und hierarchiehohe Prozesse.",
+   "abschnitte": [
+    {
+     "titel": "Grundlagen und Modelle",
+     "punkte": [
+      "Für das Leseverständnis müssen viele Teilprozesse zusammenwirken, bis ein geistiges Abbild des Textes entsteht.",
+      "Die **Theorie der verbalen Effizienz** betont die Worterkennung, der **Simple View of Reading** das Hörverstehen."
+     ]
+    },
+    {
+     "titel": "Hierarchieniedere Prozesse",
+     "punkte": [
+      "Unterste Ebene: Buchstaben entschlüsseln und Buchstaben mit Lauten verbinden (**Graphem-Phonem-Zuordnung**).",
+      "Mit Übung greifen Leser auf die **Zwei-Wege-Theorie** zurück: direkte und indirekte Route."
+     ]
+    },
+    {
+     "titel": "Satz und Zusammenhang",
+     "punkte": [
+      "Wörter werden über die Syntax zu Sätzen verbunden (**Parsing**).",
+      "**Kohäsionsmittel** wie Konjunktionen oder Pronomen verknüpfen Sätze."
+     ]
+    },
+    {
+     "titel": "Hierarchiehohe Prozesse",
+     "punkte": [
+      "Sie verarbeiten längere Texteinheiten auf höherem Abstraktionsniveau.",
+      "Das **Construction-Integration-Modell** beschreibt, wie eine einheitliche Bedeutung entsteht."
+     ]
+    },
+    {
+     "titel": "Vorwissen und Integration",
+     "punkte": [
+      "Wissen ist in **semantischen Netzen** organisiert.",
+      "In der Integrationsphase werden Widersprüche beseitigt und ein **Situationsmodell** gebildet."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Graphem",
+     "einfach": "Buchstabe oder Buchstabengruppe als Schriftzeichen."
+    },
+    {
+     "begriff": "Phonem",
+     "einfach": "Laut der gesprochenen Sprache."
+    },
+    {
+     "begriff": "Parsing",
+     "einfach": "Die Satzstruktur (Grammatik) beim Lesen erfassen."
+    },
+    {
+     "begriff": "Kohäsionsmittel",
+     "einfach": "Sprachliche Bindeglieder wie Pronomen oder Konjunktionen."
+    },
+    {
+     "begriff": "Inferenz",
+     "einfach": "Schlussfolgerung, die über das direkt Gesagte hinausgeht."
+    },
+    {
+     "begriff": "Situationsmodell",
+     "einfach": "Das geistige Bild von dem, wovon der Text handelt."
+    }
+   ],
+   "merke": "Lesen ist kein strenger Ablauf, sondern ein paralleles Zusammenspiel von basalen Lesefertigkeiten und höheren Verstehensprozessen unter Nutzung von Vorwissen.",
+   "modell": "gemini-3.5-flash-lite"
+  },
+  {
+   "titel": "Erziehungsmodell des Lesens (Mehrebenenmodell)",
+   "quelle": "Rosebrock, Cornelia/Nix, Daniel: Grundlagen der Lesedidaktik und der systematischen schulischen Leseförderung (Kapitel „Ein Modell von Lesekompetenz aus didaktischer Perspektive“)",
+   "seiten": "",
+   "kern": "Rosebrock und Nix beschreiben Lesekompetenz in einem Mehrebenenmodell. Lesen ist danach ein kognitiver Prozess, aber auch von der lesenden Person und vom sozialen Umfeld abhängig. Leseförderung muss alle drei Ebenen im Blick haben.",
+   "abschnitte": [
+    {
+     "titel": "Warum ein Modell?",
+     "punkte": [
+      "Systematische Leseförderung braucht einen theoretischen Begriff von Lesekompetenz.",
+      "Der **PISA**-Begriff von Lesekompetenz greift für didaktische Zwecke zu kurz."
+     ]
+    },
+    {
+     "titel": "Aufbau des Modells",
+     "punkte": [
+      "Das **Mehrebenenmodell** verbindet drei Ebenen: Prozessebene, Subjektebene und soziale Ebene."
+     ]
+    },
+    {
+     "titel": "Prozessebene",
+     "punkte": [
+      "Lesen ist ein konstruktiver Vorgang mit fünf Anforderungen: Worterkennung, **lokale Kohärenz**, **globale Kohärenz**, **Superstrukturen** und Darstellungsstrategien."
+     ]
+    },
+    {
+     "titel": "Subjektebene",
+     "punkte": [
+      "Wichtig sind Beteiligung und Emotion, das **lesebezogene Selbstkonzept** und die **Selbstregulation**, besonders beim Lesen am Bildschirm."
+     ]
+    },
+    {
+     "titel": "Soziale Ebene",
+     "punkte": [
+      "Lesegewohnheiten entstehen durch soziale Teilhabe und **Anschlusskommunikation**; die Lesesozialisation beginnt mit dem Vorlesen in der Familie."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Lesekompetenz",
+     "einfach": "Fähigkeit, Texte zu verstehen, zu nutzen und sich mit ihnen auseinanderzusetzen."
+    },
+    {
+     "begriff": "Lokale Kohärenz",
+     "einfach": "Zusammenhang zwischen benachbarten Sätzen."
+    },
+    {
+     "begriff": "Globale Kohärenz",
+     "einfach": "Zusammenhang des ganzen Textes, sein Thema."
+    },
+    {
+     "begriff": "Superstrukturen",
+     "einfach": "Wissen über den typischen Aufbau von Textsorten."
+    },
+    {
+     "begriff": "Lesebezogenes Selbstkonzept",
+     "einfach": "Was jemand von den eigenen Leseleistungen glaubt."
+    },
+    {
+     "begriff": "Selbstregulation",
+     "einfach": "Den eigenen Leseprozess steuern und kontrollieren."
+    }
+   ],
+   "merke": "Lesekompetenz besteht aus dem Leseprozess, der lesenden Person und dem sozialen Kontext; alle drei Ebenen greifen im Unterricht ineinander.",
+   "modell": "gemini-3.5-flash-lite"
+  }
+ ]
+}

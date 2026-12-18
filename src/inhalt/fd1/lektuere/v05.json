@@ -1,0 +1,141 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Lese- und literarische Sozialisation",
+   "quelle": "Pieper, Irene (2019): Lese- und literarische Sozialisation. In: Kämper-van den Boogaart/Spinner (Hrsg.): Lese- und Literaturunterricht, Bd. 1. Baltmannsweiler: Schneider",
+   "seiten": "S. 105–121 und 139f.",
+   "kern": "Der Text erklärt, wie Kinder und Jugendliche zu Lesern werden: in Phasen und durch Instanzen wie Familie, Schule und Gleichaltrige. Soziale Herkunft spielt eine große Rolle.",
+   "abschnitte": [
+    {
+     "titel": "Frühe Phasenmodelle",
+     "punkte": [
+      "Das **Märchenalter** nach Charlotte Bühler koppelt Reifung an Lektürestufen."
+     ]
+    },
+    {
+     "titel": "Soziologischer Blick",
+     "punkte": [
+      "In den 1960er/70er-Jahren rückten schichtspezifische Bildungschancen und die **Lesepraxis** in den Blick."
+     ]
+    },
+    {
+     "titel": "Idealtypischer Verlauf",
+     "punkte": [
+      "Werner Graf beschreibt Stufen von der **primären literarischen Sozialisation** bis zur **literarischen Pubertät**.",
+      "Garbe et al. unterscheiden drei **Plateaus** von der Emergenz bis zur diskursiven Literarität."
+     ]
+    },
+    {
+     "titel": "Instanzen der Sozialisation",
+     "punkte": [
+      "**Familie**, **Schule** und **Peers** prägen die Lesesozialisation."
+     ]
+    },
+    {
+     "titel": "Rolle der Herkunft",
+     "punkte": [
+      "Nach Hurrelmann und Bourdieu (**kulturelles Kapital**, **Habitus**) beeinflusst die soziale Schicht die Bildungschancen stark.",
+      "Später wird Lesen weitgehend selbstständig; Hurrelmann spricht von **Selbstsozialisation**; wichtig bleibt die **Anschlusskommunikation**."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Märchenalter",
+     "einfach": "Nach Bühler Phase etwa zwischen 4 und 8 Jahren."
+    },
+    {
+     "begriff": "Primäre literarische Sozialisation",
+     "einfach": "Früheste Begegnung mit Literatur, vor allem durch Vorlesen in der Familie."
+    },
+    {
+     "begriff": "Literarische Pubertät",
+     "einfach": "Jugendphase mit „Leseknick“ und neuen Interessen."
+    },
+    {
+     "begriff": "Kulturelles Kapital",
+     "einfach": "Bildungsgüter und Wissen nach Bourdieu."
+    },
+    {
+     "begriff": "Habitus",
+     "einfach": "Durch Herkunft geprägte Haltungen und Gewohnheiten."
+    },
+    {
+     "begriff": "Selbstsozialisation",
+     "einfach": "Lesen und Literaturerwerb weitgehend ohne Vermittler."
+    }
+   ],
+   "merke": "Lesen entwickelt sich nicht nur durch Reifung, sondern vor allem durch Familie, Schule, Medien und soziale Herkunft.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Nur die ersten Kapitel der angegebenen Seiten wurden ausgewertet (etwa Abschnitt 28 von 59); die Seiten 139f. fehlen eventuell."
+  },
+  {
+   "titel": "Lesemotivation: Leseanimation und Vielleseverfahren",
+   "quelle": "Rosebrock, Cornelia/Scherf, Daniel (2019): Lesedidaktik? Literaturdidaktik? Ein Dutzend Antworten für Einsteiger. Baltmannsweiler: Schneider Hohengehren",
+   "seiten": "S. 65–76",
+   "kern": "Leseanimation kann Motivation wecken, reicht aber für schwächere Leser nicht. Vielleseverfahren erhöhen die Lesemenge, bringen aber wenig für Kompetenz und Motivation.",
+   "abschnitte": [
+    {
+     "titel": "Leseanimation",
+     "punkte": [
+      "Beispiele: **Lesenacht**, Bücherkisten, Literaturzeitungen.",
+      "Kritik: In der Forschung geht es meist ums Sachtextverstehen statt um Literatur."
+     ]
+    },
+    {
+     "titel": "Erwartungs-Wert-Modell",
+     "punkte": [
+      "Motivation entsteht aus **Erwartung** (Ich kann das) und **Wert** (Es macht Spaß oder nützt).",
+      "Negative Erfahrungen fördern ein Gefühl der Unzulänglichkeit, positive die Selbstwirksamkeit."
+     ]
+    },
+    {
+     "titel": "Vielleseverfahren",
+     "punkte": [
+      "Beispiele: **Antolin**, Leseolympiaden. Erfolg wird an Menge und Punkten gemessen.",
+      "Studien (Rosebrock et al. 2010) zeigen kaum Verbesserung bei Leseflüssigkeit oder Motivation."
+     ]
+    },
+    {
+     "titel": "Lesertypen",
+     "punkte": [
+      "**Bücherwürmer** (hoch motiviert), **Genre-Leser** (lesen gern Serien), **unmotivierte** Leser, die gezielte Unterstützung brauchen."
+     ]
+    },
+    {
+     "titel": "Aufgaben der Lehrkraft",
+     "punkte": [
+      "Das Engagement beim Lesen beobachten, metakognitive Strategien fördern, Freizeitlektüre begleiten und Leseerfahrungen austauschen."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Leseanimation",
+     "einfach": "Aktionen, die Lust aufs Lesen machen."
+    },
+    {
+     "begriff": "Erwartungs-Wert-Modell",
+     "einfach": "Motivation = Erfolgserwartung plus Wert der Tätigkeit."
+    },
+    {
+     "begriff": "Selbstkonzept",
+     "einfach": "Wie gut man sich selbst als Leser einschätzt."
+    },
+    {
+     "begriff": "Vielleseverfahren",
+     "einfach": "Programme, bei denen Kinder viel lesen und Punkte sammeln."
+    },
+    {
+     "begriff": "Metakognition",
+     "einfach": "Über das eigene Lesen nachdenken und es prüfen."
+    }
+   ],
+   "merke": "Lesemotivation braucht mehr als Aktionen und Punktelisten: Leseschwächere brauchen zusätzlich gezielte, begleitete Förderung.",
+   "modell": "gpt-oss-120b"
+  }
+ ]
+}

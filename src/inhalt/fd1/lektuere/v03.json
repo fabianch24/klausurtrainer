@@ -1,0 +1,89 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Förderung der Leseflüssigkeit",
+   "quelle": "Gold, Andreas: Lesen kann man lernen. Wie man die Lesekompetenz fördern kann. 3. Aufl. Göttingen: Vandenhoeck & Ruprecht, 2018",
+   "seiten": "S. 67–88",
+   "kern": "Leseflüssigkeit ist die Brücke zwischen Worterkennung und Textverstehen. Gold zeigt, wie man sie diagnostiziert und fördert. Ergebnis: Gezielte Lautleseverfahren helfen schwachen Lesern mehr als reines Viellesen.",
+   "abschnitte": [
+    {
+     "titel": "Definition",
+     "punkte": [
+      "Leseflüssigkeit heißt: **fehlerfrei**, **automatisiert**, **schnell** und angemessen **betont und segmentiert** lesen."
+     ]
+    },
+    {
+     "titel": "Richtwerte",
+     "punkte": [
+      "Als Mindesttempo für flüssiges Lesen gelten 100 Wörter pro Minute (**WPM**).",
+      "Es gibt drei Niveaus: **Unabhängigkeitsniveau** (über 100 WPM, über 95 % korrekt), Instruktionsniveau und **Frustrationsniveau** (unter 40 WPM oder über 20 % Fehler)."
+     ]
+    },
+    {
+     "titel": "Diagnostik",
+     "punkte": [
+      "Formelle Verfahren sind normierte Tests wie **WLLP-R**, **SLS 2–9** oder **ELFE II**.",
+      "Informelle Verfahren wie **Lautleseprotokolle** zeigen schnell den Förderbedarf."
+     ]
+    },
+    {
+     "titel": "Vielleseverfahren",
+     "punkte": [
+      "Stilles, ungesteuertes Lesen soll den Sichtwortschatz erweitern.",
+      "Leseschwache Kinder profitieren ohne Anleitung kaum davon."
+     ]
+    },
+    {
+     "titel": "Lautleseverfahren",
+     "punkte": [
+      "Sie arbeiten mit Lenkung, Kontrolle und Korrektur und mit wiederholtem Lesen.",
+      "Das **Reihumlesen** gilt als unwirksam (keine Wiederholung, sozialer Druck)."
+     ]
+    },
+    {
+     "titel": "Lautlesetandems",
+     "punkte": [
+      "Beim **Paired Reading** üben ein stärkeres und ein schwächeres Kind gemeinsam.",
+      "**Scaffolding**: Der „Lese-Trainer“ hilft dem „Lese-Sportler“ und baut die Hilfe nach und nach ab."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Leseflüssigkeit",
+     "einfach": "Schnell, fehlerfrei und betont lesen können."
+    },
+    {
+     "begriff": "WPM",
+     "einfach": "Wörter pro Minute, Maß für das Lesetempo."
+    },
+    {
+     "begriff": "Frustrationsniveau",
+     "einfach": "Lesen ist überfordernd: unter 40 WPM oder über 20 % Fehler."
+    },
+    {
+     "begriff": "Formelle Verfahren",
+     "einfach": "Genormte, standardisierte Tests."
+    },
+    {
+     "begriff": "Vielleseverfahren",
+     "einfach": "Viel und still lesen, um Wortschatz und Routine aufzubauen."
+    },
+    {
+     "begriff": "Lautleseverfahren",
+     "einfach": "Gelenktes, wiederholtes lautes Lesen."
+    },
+    {
+     "begriff": "Scaffolding",
+     "einfach": "Hilfe geben und schrittweise wieder zurücknehmen."
+    }
+   ],
+   "merke": "Leseflüssigkeit trägt das Textverstehen; schwache Leser brauchen begleitetes, wiederholtes Lautlesen statt ungestützten Viellesens.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Ausgewertet bis etwa Abschnitt 16 von 22; die letzten Seiten fehlen eventuell."
+  }
+ ]
+}
