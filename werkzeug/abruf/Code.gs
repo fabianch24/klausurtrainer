@@ -538,6 +538,19 @@ function abgaben_() {
     // Ohne Moodle (und ohne letzten Stand) weiß niemand, ob es schon abgegeben ist: dann „unklar“ statt überfällig (ab 5.40)
     liste.push({ id: f.id, titel: f.titel, fach: f.fach, faellig: f.faellig, quelle: f.quelle || '', eigen: true, bereit: bereit, unsicher: !!hinweis && !moodleStand && MOODLE_FAECHER.indexOf(f.fach) >= 0 });
   });
+  // Doppelte zusammenführen: gleiches Fach, gleicher Tag und beide Selbsteinschätzungsbogen (Titel einmal mit Nummer, einmal ohne,
+  // z. B. Moodle und Folienfrist). Moodle-Eintrag bleibt; Haken (erledigt) wandert mit.
+  var tagVon = function (x) { return String(x.faellig || '').slice(0, 10); };
+  liste = liste.filter(function (x, i) {
+    if (!/selbsteinsch/i.test(x.titel)) return true;
+    return !liste.some(function (y, j) {
+      if (j === i || y.fach !== x.fach || tagVon(y) !== tagVon(x) || !/selbsteinsch/i.test(y.titel)) return false;
+      var xm = !x.eigen, ym = !y.eigen;
+      if (xm !== ym) { if (xm) return false; if (erledigt[x.id] && !erledigt[y.id]) erledigt[y.id] = erledigt[x.id]; return true; }
+      if (j < i) { if (erledigt[x.id] && !erledigt[y.id]) erledigt[y.id] = erledigt[x.id]; return true; }
+      return false;
+    });
+  });
   var mathe = matheUebung_(new Date());
   if (mathe) liste.push(mathe);
   var von = jetzt - 30 * 864e5;
