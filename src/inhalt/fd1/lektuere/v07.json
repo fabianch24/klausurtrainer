@@ -56,6 +56,15 @@
      "punkte": [
       "Zwei Erzählmodelle: **Abenteuermodell** und **Adoleszenzmodell** (Sinnsuche, widersprüchliche Figuren)."
      ]
+    },
+    {
+     "titel": "Themen und Unterricht",
+     "punkte": [
+      "Realistische Jugendliteratur greift Liebe, Freundschaft, Generationenkonflikte sowie Krankheit, sexuelle Vielfalt und Interkulturalität auf.",
+      "Sie passt zur Lebenswelt und kann zum Lesen motivieren; Schülerinnen und Schüler sollen bei der Textauswahl mitreden.",
+      "Jugendliteratur steckt im Medienverbund, den der Unterricht einbeziehen soll.",
+      "Für Jugendlyrik nimmt man oft Song- oder Raptexte; Jugendtheater ist im Deutschunterricht kaum etabliert."
+     ]
     }
    ],
    "begriffe": [
@@ -89,8 +98,7 @@
     }
    ],
    "merke": "KJL ist mehr als Freizeitlektüre: Sie verbindet Leseförderung, literarische Sozialisation und ästhetische Bildung mit Themen aus der Lebenswelt.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Ausgewertet bis etwa Abschnitt 12 von 16; das Ende (Ausblick) fehlt eventuell."
+   "modell": "gemini-3.5-flash-lite"
   }
  ]
 }
