@@ -507,8 +507,8 @@ function aufgabenblaetter_() {
   return aus;
 }
 // Mathe-Übung (Arithmetik), ab 5.25 nach Fabians Angabe: jede Woche ein neues Blatt, eine Woche Zeit, am Dienstag in der Übung
-// in Präsenz zeigen, nichts hochladen. Zeigt immer den nächsten Dienstag der Vorlesungszeit (bis 12.02.2027), ohne die Woche zwischen den Feiertagen.
-var MATHE_BIS = '2027-02-09', MATHE_FREI = ['2026-12-29'];
+// in Präsenz zeigen, nichts hochladen. Zeigt immer den nächsten Dienstag der Vorlesungszeit (bis 12.02.2027), ohne 22.12. (Fabian: kein Mathe) und 29.12.
+var MATHE_BIS = '2027-02-09', MATHE_FREI = ['2026-12-22', '2026-12-29'];
 function matheUebung_(heute) {
   var s = Utilities.formatDate(heute, Session.getScriptTimeZone(), 'yyyy-MM-dd'), t = s.split('-').map(Number), d = new Date(Date.UTC(t[0], t[1] - 1, t[2]));
   d.setUTCDate(d.getUTCDate() + (9 - d.getUTCDay()) % 7);
