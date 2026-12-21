@@ -277,6 +277,10 @@ function viewPruefung(p) {
   // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
   const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
   if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil-u"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
+  // Sprung zu jeder Vorlesung (die Seite ist mit zehn Vorlesungen viele Bildschirme lang)
+  const zuEinheit = (nr) => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); };
+  if (S.einheiten[mid].length > 3) out.push(h("div", { class: "vl-sprung", role: "group", "aria-label": "Zur Vorlesung springen" }, h("span", { class: "mini leise" }, "Vorlesung"),
+    S.einheiten[mid].filter((E) => E.lektionen.length).map((E) => h("button", { class: "chip", "data-k": "spring-" + E.nr, "aria-label": "Zu Vorlesung " + E.nr + ": " + E.titel, onclick: () => zuEinheit(E.nr) }, E.nr))));
   for (const E of S.einheiten[mid]) {
     const se = standEinheit(E);
     const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),

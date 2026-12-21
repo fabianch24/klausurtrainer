@@ -1119,6 +1119,9 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 /* 5.88: Puffer vor der Klausur einstellbar */
 .kplan-puffer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .kplan-puffer .chip { min-height: 36px; padding: 6px 12px; font-size: .78rem; }
+.vl-sprung { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.vl-sprung .chip { min-width: 40px; min-height: 36px; padding: 6px 8px; }
+.einheit { scroll-margin-top: 72px; }
 
 /* 5.89: Fokus-Runde */
 .such-gruppe { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
