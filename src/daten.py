@@ -216,7 +216,8 @@ def pruefen(m, alle_ids):
                 fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
     for f in m["fragen"]:
         neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
-        if neu and len(neu) == len(f["antworten"]) and neu[0] == f["antworten"][0] and f["richtig"] == [0]: f["antworten"] = neu
+        if neu and len(neu) == len(f["antworten"]) and len(f["richtig"]) == 1 and neu[0] == f["antworten"][f["richtig"][0]]:
+            r = f["richtig"][0]; f["antworten"] = neu[1:r + 1] + neu[:1] + neu[r + 1:]
         i, a = f["id"], f["antworten"]
         if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
         if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")
@@ -228,7 +229,7 @@ def pruefen(m, alle_ids):
         if fmt.get("einfach") and f["mehrfach"]: hinweise.append(i + ": mehrere richtige Antworten")
         if not f["mehrfach"]:
             L = [len(x) for x in a]
-            if L[0] == max(L) and sorted(L)[-2] * 1.25 < L[0]: hinweise.append(i + ": richtige Antwort ist deutlich die längste")
+            if len(f["richtig"]) == 1 and L[f["richtig"][0]] == max(L) and sorted(L)[-2] * 1.25 < max(L): hinweise.append(i + ": richtige Antwort ist deutlich die längste")
     for k in m["karten"]:
         if not k["vorne"].strip() or not str(k["hinten"]).strip(): fehler.append(k["id"] + ": leere Karte")
     for r in m["reihen"]:

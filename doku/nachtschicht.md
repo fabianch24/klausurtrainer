@@ -4,7 +4,7 @@ Ausgangsstand: 6.33 (Zweig ba2izt, enthält Pull-to-refresh), `tests/ci.sh voll`
 
 ## Aufgaben nach Nutzen
 - [ ] A Rundgang iPhone-Größe: Fehler sammeln (Teil-Schalter bei Bildungswissenschaften bricht um, „Durch sein“-Knöpfe zu klein, Prüfungsseite 18 Bildschirme lang)
-- [ ] B 133 Fragen, bei denen die richtige Antwort klar die längste ist: falsche Antworten angleichen (`src/inhalt/laenge.json`)
+- [x] B 133 Fragen, bei denen die richtige Antwort klar die längste war: falsche Antworten angeglichen (`src/inhalt/laenge.json`), jetzt 0
 - [ ] C Blindtest: Gratis-Modell beantwortet alle Fragen nur mit den Folien, Abweichungen prüfen
 - [ ] D Sprachwissenschaft: Probeklausur wie laut Fabian (drei Sätze Feldermodell + Ankreuzen)
 - [ ] E Prüfungsseite kürzer: nur aktuelle Vorlesung aufgeklappt
