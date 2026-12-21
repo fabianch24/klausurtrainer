@@ -719,7 +719,7 @@
   {
    "id": "fw1-v9-a05",
    "vl": 9,
-   "text": "Im Imperativ kann das Vorfeld gefüllt sein, muss aber nie leer sein.",
+   "text": "Im Imperativsatz ist das Vorfeld meist leer, es kann aber auch gefüllt sein.",
    "wahr": true,
    "erklaerung": "Imperativsätze haben meist leeres Vorfeld, können aber ein gefülltes Vorfeld haben (F53-54).",
    "folie": 53
@@ -735,7 +735,7 @@
   {
    "id": "fw1-v9-a07",
    "vl": 9,
-   "text": "Die linke Satzklammer besteht ausschließlich aus dem finiten Verb.",
+   "text": "Im deutschen Deklarativ-Hauptsatz besetzt das finite Verb die linke Satzklammer.",
    "wahr": true,
    "erklaerung": "Im deutschen Hauptsatz ist die linke Satzklammer das finite Verb (F45).",
    "folie": 45
