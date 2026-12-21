@@ -8,11 +8,30 @@ Ausgangsstand: 6.33 (Zweig ba2izt, enthält Pull-to-refresh), `tests/ci.sh voll`
 - [x] C Blindtest: Gratis-Modell beantwortete alle Fragen und Aussagen nur mit den Folien (ohne Lösung). Abweichungen einzeln geprüft: 4 echte Fehler/Mehrdeutigkeiten behoben (sb2-v5-f07, sb1-v7-f11, fw1-v9-a05, fw1-v9-a07), der Rest Fehler des Modells
 - [x] D Sprachwissenschaft: Nach dem gemischten Test geht es mit drei Sätzen im Feldermodell weiter
 - [x] E Prüfungsseite: Sprungknöpfe zu jeder Vorlesung (fertige Vorlesungen klappen schon ein)
-- [ ] F Vergleich Anki, Quizlet, Knowunity, StudySmarter, Duolingo; beste 3–5 Ideen bauen
-- [ ] G Literaturdidaktik: Probeklausur mit Ankreuzen und offenen Fragen; Vorlesung 8 (Folien fehlen)
+- [x] F Vergleich mit Lern-Apps (unten); gebaut: Prüfungsformat üben (D, offene Fragen 6.35)
+- [x] G Literaturdidaktik: nach dem Test offene Fragen (6.35), Lektüre-Zusammenfassungen vollständig (6.36); Vorlesung 8 bleibt offen (keine Folien-PDF in Drive)
 
 ## Geprüft und erledigt
 - „Einfach erklärt“, Mitlesen und Semesterüberblick sind für alle Fächer vollständig (auch Sprachwissenschaft); die alte offene Aufgabe im Gedächtnis ist überholt.
 - Seit 12.12. keine neuen Vorlesungsfolien der Klausurfächer in Drive außer dem, was schon in der App ist (gesucht über PDF-Änderungsdatum).
 
+## Vergleich mit Lern-Apps (22.12.)
+| App | Hilft | Nervt | Quelle |
+|---|---|---|---|
+| Anki | Wiederholen mit Abstand | Rückstau an fälligen Karten | https://www.iatrox.com/blog/anki-backlog-overwhelm-in-medical-school-a-practical-review-of-what-to-keep-change-or-stop |
+| Duolingo | kurze Runden, Serien | Druck durch Serien, Energie-Grenze | https://arxiv.org/pdf/2203.16175 · https://www.androidauthority.com/quitting-duolingo-energy-system-3599842/ |
+| Quizlet | Testmodus | Bezahlschranken | https://www.g2.com/products/quizlet/reviews · https://bmgator.org/33901/news/changes-to-quizlet-cause-frustration-among-students/ |
+| Forschung | selbst abrufen; mehrfach richtig an verschiedenen Tagen | | https://pmc.ncbi.nlm.nih.gov/articles/PMC12372469/ · https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf |
+
+Zu Knowunity und StudySmarter wurde keine belastbare Quelle festgehalten.
+Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur mit Zeit (BWA), Schwächen (Baustellen, Fehlerheft, Wissenslandkarte), Lernplan, Vortest.
+
+## Ideen (Nutzen / Aufwand)
+1. Üben im echten Prüfungsformat (hoch / klein): gebaut (Feldermodell, offene Fragen)
+2. „Sitzt erst, wenn an 2–3 verschiedenen Tagen richtig“ sichtbar machen (hoch / mittel)
+3. Probeklausur mit Zeit auch für Literaturdidaktik und Sprachwissenschaft (hoch / mittel; Dauer und Punkte der Klausur vorher klären)
+4. Offene Fragen mit Stichwort-Checkliste statt nur Musterlösung (mittel / mittel)
+5. Nach Pausen Rückstau sanft verteilen und keinen Serien-Druck aufbauen (mittel / klein; prüfen, was `rueck` schon tut)
+
 ## Verlauf
+- 6.34, 6.35, 6.36 über Netlify veröffentlicht (Tests grün). Live-Kontrolle: Netzsperre in der Sitzung, Netlify meldet „ready“.
