@@ -256,7 +256,7 @@ function viewPruefung(p) {
   const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)];
   if (ms.length > 1) { // Spiele getrennt nach Teil (Sb1, Sb2) oder beide
     const wahl = spielTeil(p);
-    out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
+    out.push(h("div", { class: "segment teile3", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
       h("button", { "data-k": "spielteil-" + (id || "beide"), "aria-pressed": id === wahl ? "true" : "false", onclick: () => { setzeSpielTeil(p, id); render(); } }, h("span", null, name)))));
   }
   out.push(h("section", { class: "aktionen zweite vier " + fachKlasse(p) },
