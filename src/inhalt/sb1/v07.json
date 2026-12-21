@@ -418,11 +418,11 @@
    "id": "sb1-v7-f11",
    "vl": 7,
    "stufe": 3,
-   "frage": "Lena beobachtet, dass nach einer kurzen Erklärung mehrere Schüler gleichzeitig anfangen zu schreiben, obwohl sie nicht gefragt wurden. Welche Kounin-Komponente fehlt hier vermutlich?",
+   "frage": "Lehrerin Lena erklärt einem Kind an dessen Platz eine Aufgabe. Gleichzeitig gibt sie zwei tuschelnden Kindern mit Blick und Geste zu verstehen, dass sie weiterarbeiten sollen, ohne die Erklärung zu unterbrechen. Welches Merkmal nach Kounin zeigt sie vor allem?",
    "antworten": [
     "Überlappung",
-    "Allgegenwart",
     "Reibungslosigkeit",
+    "Schwung",
     "Abwechslung und Herausforderung",
     "Gruppenmobilisierung"
    ],
@@ -430,7 +430,7 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Überlappung (F22) bedeutet, mehrere Bereiche gleichzeitig im Blick zu haben. Ohne sie erkennt die Lehrkraft das gleichzeitige Schreiben nicht. Allgegenwart ist das generelle Bewusstsein, die anderen Merkmale passen nicht.",
+   "erklaerung": "Überlappung ist die Fähigkeit, sich um mehrere Bereiche gleichzeitig zu kümmern (Folie 22). Reibungslosigkeit und Schwung betreffen den Unterrichtsfluss, Gruppenmobilisierung die Aufmerksamkeit der ganzen Gruppe.",
    "folie": 22
   },
   {
