@@ -1,0 +1,1473 @@
+# FOLIEN
+## F1
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Einführung in die Sprachwissenschaft
+
+ Viktor Köhlich
+ koehlich@em.uni-frankfurt.de
+ Sitzung 7: Morphologie II
+
+ 25.11.2027/30.11.2027
+
+ 1 / 84
+
+## F2
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 2 / 84
+
+## F3
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 3 / 84
+
+## F4
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Klausur
+
+ Klausur: Mittwoch, 17.02.2027, 14-16 ct, Hörsäle H V
+ und H VI im Hörsaaltrakt Bockenheim
+ Nachholklausur: Dienstag, 23.03.2027, 10-12 ct, IG411
+ (IG Farben, Westend)
+
+ 4 / 84
+
+## F5
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Was bisher geschah
+
+ Artikulatorische Phonetik
+ Phonologie
+ Graphematik
+ Morphologie
+ Was Sie jetzt wissen sollten:
+ Phon, Phonem, Allophon, Graph, Graphem, Allograph,
+ Morphem, Allomorph
+ Phonologische Prozesse, Silbe
+ Sprache und Schrift
+ Morpheme, Morphemklassifikation, Flexion
+
+ 5 / 84
+
+## F6
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Wiederholung
+
+ Wie stellt man Morpheme dar?
+ Wie lautet das Pluralallomorph bei den Nomen Tempel
+ und Salz?
+ Was ist Flexion?
+ Nach welchen Kategorien flektieren Nomen, Verben und
+ Adjektive im Deutschen?
+
+ 6 / 84
+
+## F7
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Flexion und Wortarten
+ flektierbar vs. unflektierbar
+ unflektierbar: Adverbien (hier, gestern...), Interjektionen
+ (ach, autsch, ups), Konjunktionen (und, oder, dass, weil,
+ wenn, obwohl), Partikeln (nur, ja, doch, je),
+ Präpositionen (auf, von unter)
+ flektierbar: Rest
+ konjugierbar (nach Tempus flektierbar) vs. deklinierbar
+ (nach Kasus flektierbar)
+ Verben sind konjugierbar
+ deklinierbar: Rest
+ mit festem Genus vs. nach Genus flektierbar
+ mit festem Genus: Nomen
+ nach Genus flektierbar: Rest
+ komparierbar vs. nicht komparierbar
+ Adjektive sind komparierbar, Pronomen nicht
+ 7 / 84
+
+## F8
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Flexion und Wortarten
+
+ Genus Kasus Numerus Tempus Komparation
+ geh 6 6 4 4 6
+ Kraft 6 4 4 6 6
+ alt 4 4 4 6 4
+ mit 6 6 6 6 6
+ der 4 4 4 6 6
+ find 6 6 4 4 6
+
+ 8 / 84
+
+## F9
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Aufgaben
+
+ Segmentieren Sie die folgenden Lemmata und
+ klassifizieren Sie die enthaltenen Morpheme nach den
+ Kategorien Basis-, Wortbildungs- und Flexionsmorphem:
+ Rührei; Eimer; Mogelei; essbar; gegessene; Rechner
+
+ 9 / 84
+
+## F10
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Aufgaben
+ Rührei: Rühr+Ei (Basis: gebundener Infinitivstamm +
+ Basis: freies Nomen)
+ Eimer: Basis: freies Nomen
+ Mogelei: Mogel+ei (Basis: gebundener Infinitivstamm +
+ Wortbildung: gebundenes nominales
+ Wortbildungsmorphem mit Inhalt)
+ essbar: ess+bar (Basis gebundener Infinitivstamm +
+ Wortbildung: gebundenes adjektivisches
+ Wortbildungsmorphem mit Inhalt)
+ gegessene: ge(g)-ess-en-e (Wortbildung: Zirkumfix (ge-
+ -en) + Basis: gebundener Infinitivstamm + Flexion:
+ Adjektivendung)
+ Rechner: Rechn+er (Basis: gebundener Infinitivstamm +
+ Wortbildung: gebundenes nominales Inhaltsmorphem
+ (handelnde Person/Tätigkeit ausführenden Gegenstand))
+ 10 / 84
+
+## F11
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Heute:
+
+ Morphologie Teil II
+ Derivation
+ Komposition
+ Kopfbegriff
+ Grundlage dieser Sitzung:
+ Busch & Stenschke (2018): Germanistische Linguistik:
+ eine Einführung. Narr Francke Attempto (Kap. 5 und 6)
+ Meibauer et al. (2015): Einführung in die germanistische
+ Linguistik. Stuttgart: Metzler (Kap. 2)
+
+ 11 / 84
+
+## F12
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 12 / 84
+
+## F13
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 13 / 84
+
+## F14
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Teilgebiete der Morphologie
+
+ Morphologie
+
+ Wortbildung Flexion
+
+ Haus - Hauses
+ Komposition Derivation
+ gehen - gingst
+ Lehr+stück un+glaub+lich
+ heiser - heiserer
+ Wasser+eis schein+bar
+
+ grau+blau Plan+ung
+
+ 14 / 84
+
+## F15
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Teilgebiete der Morphologie
+ Morphologie
+
+ Wortbildung Flexion
+
+ Komposition Derivation
+
+ un+glaub+lich
+
+ schein+bar
+
+ Plan+ung
+ Was unterscheidet Derivation von Komposition und Flexion?
+ 15 / 84
+
+## F16
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivation
+
+ Wir haben bereits gesehen, dass Derivationsmorpheme
+ neue Wörter bilden.
+ Derivation: Bildung neuer Lexikoneinträge (auch:
+ Lemmata, vgl. Begriff Lexeme als Inhaltsmorpheme)
+ durch Affixe, möglicherweise mit Änderung der Wortart
+ des Stamms
+ Unterschied zu Flexion: neues Wort, nicht neue Wortform!
+ Unterschied zur Komposition: Beteiligung von
+ gebundenen, nicht-lexikalischen Morphemen
+
+ 16 / 84
+
+## F17
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivation
+
+ 1 Mit Wortartänderung
+ 1 Gesetz - gesetzlich
+ 2 Zweifel - zweifelhaft
+ 3 zerstören - Zerstörung
+ 2 Ohne Wortartänderung
+ 1 kaufen - verkaufen
+ 2 Busch - Gebüsch
+ 3 Frau - Frauchen
+
+ 17 / 84
+
+## F18
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Derivationsaffixe sind nicht beliebig mit Stämmen
+ kombinierbar.
+ Es gelten unter anderem morphologische, phonologische,
+ semantische und syntaktische Beschränkungen!
+
+ *grün-bar, *heiter-ung, *such-lich, *zer-Wald,
+ *gestern-schaft
+ Warum sind diese Wörter nicht wohlgeformt?
+
+ 18 / 84
+
+## F19
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Derivationsaffixe sind nicht beliebig mit Stämmen
+ kombinierbar.
+ Morphologische Beschränkung:
+ -bar verbindet sich in der Regel mit Verben. Die
+ entstehenden Adjektive sind also Deverbativa.
+ verwertbar, brauchbar, auffindbar, zahlbar...
+ -heit/-keit verbindet sich mit adjektivischen Stämmen
+ (diese Wörter sind also Deadjektiva). Es entstehen
+ Nomen.
+ Offenheit, Stummheit, Schönheit, Gewandheit, ...
+ Sauberkeit, Verwertbarkeit, Zählbarkeit, Väterlichkeit, ...
+
+ 19 / 84
+
+## F20
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Dazu auch: Beschränkung nach Herkunft (nativer vs.
+ fremder Stamm)
+ akzeptabel, profitabel, rentabel
+ *annehmabel, *verwertabel
+ Ist dieses Bildungsmuster produktiv? Kennen Sie weitere
+ Wörter mit -abel?
+
+ 20 / 84
+
+## F21
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Beschränkung nach morphologischer Beschaffenheit der
+ Basis
+ Zirkumfix Ge- -e nicht mit Partikelverben oder
+ präfigierten Verben!
+ Gerenne, Gehupe, Gesinge
+ *Geherumrenne, *Geanhupe, *Geverkaufe, *Gevergesse
+ Herumgerenne, Angehupe, *Vergekaufe, *Vergegesse
+
+ 21 / 84
+
+## F22
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Beschränkung nach semantischen Eigenschaften der Basis
+ Ge- -e nicht mit statischen Verben!
+ Gerenne, Gehupe, Gesinge
+ Aber: *Gewisse, *Gekenne, *Geheiße, *Gewohne
+ Warum kann man mit wissen, kennen, heißen, wohnen
+ keine Ge- -e-Nominalisierung bilden?
+ Welche Bedeutung hat Ge- -e überhaupt?
+
+ 22 / 84
+
+## F23
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+ Beschränkung nach phonologischer Beschaffenheit der
+ Basis
+ Dankbarkeit - *Dankbarheit; Ewigkeit, Gelehrsamkeit
+ *Berühmtkeit - Berühmtheit; Grobheit, Klugheit,
+ Frechheit
+ Trockenheit, Sicherheit, Eitelkeit, Sauberkeit
+ Welche phonologische Eigenschaft ist hier
+ ausschlaggebend??
+ Nach betonter Silbe steht heit. Nach unbetonter Silbe
+ steht keit, nach schwa-Silbe kann beides stehen (nach
+ Eisenberg (2020): Grundriss der Deutschen Grammatik:
+ Das Wort, Stuttgart: Metzler).
+
+ 23 / 84
+
+## F24
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Beschränkung nach syntaktischen Eigenschaften der Basis
+ -bar meist mit transitiven Verben, also Verben mit Objekt
+ (aber es gibt Ausnahmen)
+ spürbar, erkennbar, vorstellbar (transitiv)
+ *lachbar, *schlafbar, *hustbar (intransitiv)
+ aber: brennbar, ?träumbar
+
+ 24 / 84
+
+## F25
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+ Pragmatische Beschränkung:
+ Nominalisierungssuffix -er (Agens- und
+ Instrumentnominalisierung)
+ Personen: Lehrer, Denker, Raucher, Gewinner, Liebhaber,
+ Fahrer, Käufer
+ Instrumente: Schalter, Entsafter, Kocher, Mixer,
+ Scheibenwischer...
+ Wie ist folgendes Muster zu erklären?
+ #Sager (aber: Jasager), #Aufsteher (aber:
+ Frühaufsteher), #Händer (aber: Linkshänder)
+ Die mit dem -er-Nomen bezeichnete Person muss
+ eindeutig bestimmbar sein. Das heißt, sie muss die
+ Tätigkeit, die durch das zugrundeliegende Prädikat
+ bezeichnet wird, entweder habituell oder im
+ Sprechmoment ausführen (Lüdeling 2000).
+ 25 / 84
+
+## F26
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Derivationsaffixe
+
+ Lexikalische Beschränkung: Blockierung
+ kaufen - Käufer; fahren - Fahrer; kochen - #Kocher (als
+ Personenbezeichnung); stehlen - #Stehler
+ Sondern: Koch, Dieb
+ Wenn es bereits ein Lemma gibt, das die durch
+ -er-Suffigierung erzeugte Bedeutung hat, ist die
+ -er-Suffigierung blockiert. Das blockierte Wort kann
+ durchaus wohlgeformt sein - es ist lediglich redundant und
+ deswegen nicht im Lexikon.
+
+ 26 / 84
+
+## F27
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Produktivität
+
+ Produktivität beschreibt, wie wahrscheinlich es ist, dass
+ bestimmte Affixe spontan neue Wortformen bilden
+ können (d.h. wie produktiv sie sind).
+ Produktivität ist ein gradienter Begriff:
+ unproduktiv: Nominalisierungssuffix -t in Fahr+t; -er in
+ Alt+er
+ gelegentlich produktiv: -nis, -tum in Verhält+nis,
+ Alter+tum
+ produktiv: -ung (Sitzung, Lesung),
+ -bar (zählbar, wählbar),
+ -er (Leser, Wähler)
+ Vergleiche die produktive Bildung: chatgpt-bar
+
+ 27 / 84
+
+## F28
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 28 / 84
+
+## F29
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Konversion
+
+ Es gibt ein weiteres Wortbildungsmuster, bei dem
+ scheinbar keine Affixe verwendet werden:
+ Produktiv bei der Bildung von Nomen aus Verben: (das)
+ Treffen, Rennen, Schreiben, Lesen, ...
+ Ebenso von Nomen aus Adjektiven: (das) Grün, Schöne
+ → Konversion - Änderung der Wortart ohne
+ Derivationsaffix, damit ist Konversion eine Unterart der
+ Derivation.
+ Im Englischen sehr produktiv bei der Verbbildung
+
+ 29 / 84
+
+## F30
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Konversion
+
+ 30 / 84
+
+## F31
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Denkübung
+
+ Überlegen Sie sich Wörter, die durch Derivation
+ entstanden sind und zwar mindestens jeweils eins mit
+ Suffix, Präfix sowie durch Konversion.
+
+ 31 / 84
+
+## F32
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 32 / 84
+
+## F33
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Was entscheidet über Wortart: Stamm/Basis oder
+ Derivationsaffix?
+ ver-: verlaufen, vergessen, Verwunderung, verwundbar
+ un-: Unglück, unauffindbar, Unheiliger
+ -ei: Pendelei, Betrügerei
+ -schaft: Sippschaft, Freundschaft, Vaterschaft,
+ Belegschaft
+ -lich: täglich, gelblich, freundlich, wohnlich
+
+ 33 / 84
+
+## F34
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Offenbar immer das am weitesten rechts stehende
+ Morphem!
+ Derivationssuffixe entscheiden also immer über die
+ Wortart, Derivationspräfixe nicht unbedingt!!
+
+ -ei bildet Nomen: Pendelei, Betrügerei
+ -schaft ebenso: Sippschaft, Freundschaft, Vaterschaft,
+ Belegschaft
+ -lich bildet Adjektive: täglich, gelblich, freundlich,
+ wohnlich, fraglich
+
+ 34 / 84
+
+## F35
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Beispiel
+
+ ver - ist nicht auf eine bestimmte Wortart spezialisiert.
+ verlaufen - Verb
+ Verwunderung - Nomen
+ verwundbar - Adjektiv
+
+ 35 / 84
+
+## F36
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Derivation Schritt für Schritt
+ Ausgangspunkt: untragbar
+
+ 1 Zerlegung in Morpheme: un + trag + bar
+ 2 Kombinationsregeln:
+ V+bar; N+bar /; A+bar /
+ un+V / ; un+N ; un+A 
+ 3 trag ist ein verbaler Stamm, also:
+ ; un+trag /
+ trag+bar
+ 4 + un+tragbar  ; untrag+bar /
+ 36 / 84
+
+## F37
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Derivation als Baumdiagramm
+ untragbar
+
+ 1. Schritt
+ tragbar
+ {A}
+ trag bar
+ {V} {A}
+
+ 37 / 84
+
+## F38
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Derivation als Baumdiagramm
+ untragbar
+
+ 2. Schritt
+ untragbar Wer bestimmt die Wortart?
+ {A}
+
+ tragbar
+ un {A}
+ {A/N}
+ trag bar
+ {V} {A}
+
+ 38 / 84
+
+## F39
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Wer bestimmt die Wortart? → Das am weitesten rechts
+ stehende Morphem. Dieses nennt man daher den Kopf!
+ Der Kopf projiziert seine Merkmale und selegiert seine
+ Komplemente.
+
+ untragbar
+ {A}
+
+ tragbar
+ un {A}
+ {A/N}
+ trag bar
+ {V} {A}
+
+ 39 / 84
+
+## F40
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch ein Beispiel:
+ Was ist der Kopf?
+ zählbar
+ {A}
+ zähl bar
+ {V} {A}
+
+ 40 / 84
+
+## F41
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch ein Beispiel:
+ Was ist der Kopf?
+ zählbar
+ {A}
+ zähl bar
+ {V} {A}
+ Das Adjektivmorphem -bar! Dadurch ist das Derivat ein
+ Adjektiv.
+
+ 41 / 84
+
+## F42
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch ein Beispiel:
+ Was ist der Kopf?
+ Zählbarkeit
+ {N}
+
+ zählbar
+ {A} keit
+ {N}
+ zähl bar
+ {V} {A}
+
+ 42 / 84
+
+## F43
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch ein Beispiel:
+ Was ist der Kopf?
+ Zählbarkeit
+ {N}
+
+ zählbar
+ {A} keit
+ {N}
+ zähl bar
+ {V} {A}
+ Das Nomenmorphem -keit! Dadurch ist das Derivat ein
+ Nomen.
+
+ 43 / 84
+
+## F44
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Es stellt sich die Frage: wieso sollten diese Derivationssuffixe
+ Wortartmerkmale haben?
+ zählbar
+ {A}
+ zähl bar
+ {V} {A}
+
+ 44 / 84
+
+## F45
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Es stellt sich die Frage: wieso sollten diese Derivationssuffixe
+ Wortartmerkmale haben?
+ zählbar
+ {A}
+ zähl bar
+ {V} {A}
+ Weil sie die Wortart des komplexen Wortes bestimmen!
+ Zumindest tun dies Suffixe.
+
+ 45 / 84
+
+## F46
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch mehr Merkmale
+
+ Frauchen
+
+ Frau chen
+ Welches Morphem ist der Kopf?
+
+ 46 / 84
+
+## F47
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Hierarchie der Wortstruktur
+
+ Noch mehr Merkmale: Genusmerkmale
+
+ Das Morphem -chen. Dieses vererbt sein Genus an das
+ nominale Derivat! D.h. Suffixe haben nicht nur Wortarten-,
+ sondern auch Genusmerkmale.
+
+ Frauchen
+ {Neutrum}
+
+ Frau chen
+ {Fem} {Neutrum}
+
+ 47 / 84
+
+## F48
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Take-home-message
+
+ Kopf: Als Kopf wird der Teil eines Wortbildungsproduktes
+ bezeichnet, der die grammatischen Eigenschaften des
+ komplexen Wortes bestimmt.
+ Projektion: Projektion ist der Name für das
+ Wortbildungsprodukt. Die Eigenschaften des Kopfes
+ werden auf das Ganze projiziert.
+ Kopfvererbungsprinzip: Die morphosyntaktischen
+ Eigenschaften des Wortes werden durch seinen Kopf
+ bestimmt.
+ Kopfparameter: Im Deutschen ist der Kopf (bei
+ Wortbildungen) immer rechts (Die sog.
+ Right-Hand-Head-Rule).
+
+ 48 / 84
+
+## F49
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Interim Zusammenfassung
+
+ Bisher: Allgemeines zur Morphologie, Morphembegriff,
+ -klassifikation, Allomorphie, Flexion, Wortarten
+ Derivation (insb.: Hierarchie der Wortstruktur)
+ Kopfbegriff! (Wichtig für so vieles in der Linguistik..)
+ Jetzt: Komposition
+ Aufgabe: Machen Sie sich zu zweit/zu dritt Gedanken, ob
+ es offene Fragen gibt!
+ Können Sie sich unter diesen Begriffen etwas vorstellen?
+ Morphem, Allomorph, Flexion, Flexionsparadigma,
+ Flexionsklassen, Kopf, Derivation
+
+ 49 / 84
+
+## F50
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 50 / 84
+
+## F51
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 51 / 84
+
+## F52
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Komposition
+
+ Morphologie
+
+ Wortbildung Flexion
+
+ Komposition Derivation
+
+ Lehr+stück
+
+ Wasser+eis
+
+ grau+blau
+
+ 52 / 84
+
+## F53
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Komposition
+
+ Bunde+s+präsident; Rück+tritt; Wander+vogel;
+ Mit+bewohner; Groß+meister
+ riesen+groß; hell+gelb;
+ staub+saugen; leer+laufen; dreh+bohren
+ immer+fort; nötig+en+falls
+
+ 53 / 84
+
+## F54
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Wortmonster - Monsterworte
+
+ Donaudampfschiffahrtsgesellschaftskapitän
+ (1 Wort)
+ Le capitaine de la compagnie des voyages en bateau à
+ vapeur du Danube (13 Wörter)
+
+ Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz
+ ≈ Gesetz zur Übertragung der Aufgaben betreffs
+ Überwachung der Etikettierung des Fleischs vom Rind
+
+ 54 / 84
+
+## F55
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Komposition
+
+ Komposition = Wortbildung durch Kombination von
+ lexikalischen /(meist) freien Morphemen
+
+ Unterschied zur Flexion?
+ Es handelt sich bei der Komposition um einen
+ Wortbildungsprozess (Flexion ist Wortformbildung!)
+ Bei der Flexion entsteht eine neue Wortform, bei der
+ Komposition ein neues, komplexes Lemma.
+
+ 55 / 84
+
+## F56
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Komposition
+
+ Komposition = Wortbildung durch Kombination von
+ lexikalischen /(meist) freien Morphemen
+
+ Unterschied zur Derivation?
+ keine Beteiligung von Affixen
+
+ Gemeinsamkeit mit Derivation:
+ Es entsteht ein neues Lemma!
+
+ 56 / 84
+
+## F57
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Komposition
+
+ Bedeutung und grammatische Eigenschaften ändern sich bei
+ Umkehrung der Reihenfolge.
+
+ Hausmusik - Musikhaus
+ Lehnsessel - Sessellehne
+ Rotwein - weinrot
+
+ 57 / 84
+
+## F58
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Kopf
+
+ Wo steht der Kopf?
+
+ Wie bei der Derivation rechts (im Deutschen)!
+ Rotwein: Nomen
+ weinrot: Adjektiv
+ Musikhaus: Neutrum
+ Hausmusik: Femininum
+
+ 58 / 84
+
+## F59
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Kopf und Kern
+
+ Begriffsklärung
+ Der Kopf bestimmt die grammatischen Eigenschaften der
+ Projektion (in diesem Fall: des Kompositums), also
+ Wortart und Genus.
+
+ Der Kern trägt die Grundbedeutung des Kompositums.
+
+ 59 / 84
+
+## F60
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Kopf und Kern
+
+ Begriffsklärung
+ Der Kopf bestimmt die grammatischen Eigenschaften der
+ Projektion (in diesem Fall: des Kompositums), also
+ Wortart etc.
+ Wildschwein = A+N; Nomen; Neutrum
+ Der Kern projiziert die semantischen Eigenschaften des
+ Kompositums.
+ Wildschwein ≈ ‘wildes Schwein’, eine Art Schwein
+
+ 60 / 84
+
+## F61
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Kopf und Kern
+
+ Es gibt keine ‘kopflosen’ Komposita, aber ‘kernlose’:
+
+ Untertasse(Nomen, fem) 6= Tasse(Nomen, fem)
+ Grünschnabel(Nomen, mask) 6= Schnabel(Nomen, mask)
+ Wandervogel(Nomen, mask) 6= Vogel(Nomen, mask)
+ Mein Liebling: Silberfisch
+
+ ‘Kernlose’ Komposita werden exozentrisch genannt.
+ Der Normalfall ist Kopf = Kern; in dem Fall sind
+ Komposita endozentrisch.
+
+ 61 / 84
+
+## F62
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 62 / 84
+
+## F63
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Determinativkomposita
+
+ Wir unterscheiden verschiedene Kompositumstypen.
+ Determinativkomposita sind der klassische Fall. Sie
+ bestehen aus (mindestens) zwei Formen einfacher oder
+ abgeleiteter Stämme.
+ Das zweite Element ist Kern und Kopf (Determinatum).
+ Das erste Element ist Determinans, es bestimmt das
+ Determinatum näher.
+ Beispiele: Computer+programm, Schul+heft, Edel+gas,
+ Falsch+geld
+
+ 63 / 84
+
+## F64
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Rektionskomposita
+
+ Rektionskomposita: Das erste Kompositionsglied
+ verhält sich wie ein syntaktisches Objekt des zweiten
+ Kompositionsglieds; die semantische Relation ist daher
+ festgelegt.
+ Rektionskomposita bilden eine Unterklasse der
+ Determinativkomposita.
+ Beispiele: Autofahrer (fahren(Auto)(x)),
+ Wetterbeobachter (beobachten(Wetter)(x)),
+ Mathematiklehrer (lehren(Mathematik)(x))
+
+ 64 / 84
+
+## F65
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Kopulativkomposita
+
+ Kopulativkomposita bestehen aus (mindestens) zwei
+ Formen einfacher oder abgeleiteter Stämme.
+ Dabei sind beide Bestandteile gleichberechtigt, sie sind
+ nebengeordnet → Parataktisches Kompositum
+ Glieder des Kompositums bezeichnet verschiedene Seiten
+ der Projektion.
+ Beispiele: blau-grün, süß-sauer, Strumpf-hose, nord-ost,
+ Österreich-Ungarn, Meyer-Landrut, nass-kalt
+
+ 65 / 84
+
+## F66
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Possessivkomposita
+
+ Possessivkomposita bestehen aus (mindestens) zwei
+ Formen einfacher oder abgeleiteter Stämme.
+ Sie sind immer exozentrisch; das zweite Element ist Kopf
+ aber nicht Kern.
+ Beispiele: Rot+kehlchen, Milch+gesicht, Dumm+kopf
+
+ 66 / 84
+
+## F67
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Univerbierung
+
+ Die sog. Univerbierung stellt einen Grenzfall der
+ Komposition.
+
+ Präposition und Nomen, die im Text häufig zusammen
+ auftauchen, wachsen in einem
+ Grammatikalisierungsprozess zusammen.
+ Beispiele: aufgrund, anstelle, mithilfe, zugunsten, infrage
+ vgl. mit: auf Grund, an Stelle, mit Hilfe, zu Gunsten, in
+ Frage
+ Hier kann das Produkt der Wortbildung andere
+ Eigenschaften als seine Teile haben.
+ Unklar: Wo ist der Kopf???
+
+ 67 / 84
+
+## F68
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Übungen
+
+ Überlegen Sie für die folgenden Wörter, welche Rolle die
+ beiden Bestandteile innehaben:
+ rotweiß
+ Universitätslehrer
+ Hauskatze
+
+ 68 / 84
+
+## F69
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 69 / 84
+
+## F70
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Strukturbäume
+
+ Bei Komposita können Ambiguitäten (Zweideutigkeiten)
+ entstehen.
+ Rotweinglaskiste = Kiste für Rotweingläser
+ Rotweinglaskiste = Glaskiste für Rotwein
+
+ 70 / 84
+
+## F71
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Strukturbäume
+
+ Rotweinglaskiste = Kiste für Rotweingläser
+
+ Rotweinglaskiste
+
+ Rotweinglas Kiste
+
+ Rotwein Glas
+
+ rot Wein
+
+ 71 / 84
+
+## F72
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Strukturbäume
+
+ Rotweinglaskiste = Glaskiste für Rotwein
+
+ Rotweinglaskiste
+
+ Rotwein Glaskiste
+
+ rot Wein Glas Kiste
+
+ 72 / 84
+
+## F73
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 73 / 84
+
+## F74
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Semantik der Komposition
+ Ein Schweineschnitzel ist ein Schnitzel vom Schwein
+ - was ist ein Jägerschnitzel?
+ Anders: Welches semantische Verhältnis besteht zwischen
+ Determinans und Determinatum?
+ Bedeutung wird häufig kontextuell festgelegt!
+ Z.B. ‘Gold’ in
+ Goldkette
+ Goldwaage
+ Goldesel
+ Goldhändler
+ Goldstandard
+ Goldpreis
+ 74 / 84
+
+## F75
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Semantik der Komposition
+
+ Welches semantische Verhältnis besteht zwischen ‘Gold’
+ und dem Determinatum?
+ Goldkette = Kette aus Gold
+ Goldwaage = Waage zum Wiegen von Gold
+ Goldesel = Esel, der Gold produziert
+ Goldhändler = Händler, der mit Gold handelt
+ Goldstandard = Währungsstandard, unter dem der
+ Geldwert als Wert einer feststehenden Menge von
+ Feingold definiert wird (Wikipedia)
+ Goldpreis = Preis, der für eine best. Menge Gold
+ martküblich ist
+
+ 75 / 84
+
+## F76
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Semantik der Komposition
+
+ Komposition drückt “eine Verbindung im Allgemeinen
+ aus”(Willmanns 1896, zitiert in Eisenberg 2020).
+ Fischfrau (nach Heringer 1984, zitiert in Eisenberg 2020)
+
+ Frau eines Fisches
+ Frau, die Fisch verkauft
+ Frau, die im Sternzeichen Fische geboren ist
+ Frau, die mir gestern erzählt hat, dass sie niemals Fisch
+ essen würde, heute aber beim Fischessen beobachtet
+ wurde...
+ Bedeutung wird häufig kontextuell festgelegt!
+
+ 76 / 84
+
+## F77
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 77 / 84
+
+## F78
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Sonderfälle
+
+ Amalgamierung (auch: Kofferwort/Portmanteau): Brunch
+ (breakfast + lunch), Teuro (teuer + Euro), Tomoffel
+ (Tomate+ Kartoffel), Kamelefant (Kamel + Elefant)
+ Blending : Amtsschimmelpilz (Amtsschimmel +
+ Schimmelpilz), Bilanzknecht (Bilanz + Landsknecht)
+ Kontamination: Demokratur, verschlimmbessern
+ keine Komposition aber: Kurzwörter: Auto, Rad, PKW
+ (= Akronym)
+ Multisegmentale Kurzwörter: Schiri, Vokuhila, Kirmess
+
+ 78 / 84
+
+## F79
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Reduplikation
+
+ Reduplikation als Komposition von Allomorphen mit
+ phonologischer Variation
+ Hickhack > hacken
+ Mischmasch > mischen
+ Schickimicki > schick
+
+ 79 / 84
+
+## F80
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ 1 Rückblick
+ 2 Derivation
+ Reine Derivation
+ Konversion
+ 3 Köpfe
+ 4 Komposition
+ Allgemeines
+ Kompositionstypen
+ Strukturbäume
+ Semantik der Komposition
+ Sonderfälle
+ 5 Ausblick
+
+ 80 / 84
+
+## F81
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Was Sie von heute mitnehmen sollten
+
+ Begriffe: Flexion, Derivation, Komposition
+ Verschiedene Aufgaben der Morphologie
+ Arten der Wortbildung
+ Strukturbäume + Kopf
+
+ 81 / 84
+
+## F82
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Rückblick: Aufgabe
+
+ Zurück zu unserem Eingangsbeispiel: Wie viele Wörter
+ enthält der folgende Satz?
+
+ (1) Fliegt die Fliege oder flog die Fliege zu den Fliegen?
+
+ 82 / 84
+
+## F83
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Ausblick
+
+ Wir gehen über zur Satzebene und beschäftigen uns mit
+ der Syntax.
+ Bei der Syntax sind die Kenntnisse aus der Morphologie
+ sehr wichtig, also wiederholen Sie dieses Thema gut!
+ Bearbeiten Sie die folgenden Aufgaben.
+
+ 83 / 84
+
+## F84
+Rückblick Derivation Köpfe Komposition Ausblick
+
+ Aufgaben
+
+ Um welche Wortbildungsarten handelt es sich bei den
+ folgenden Beispielen: Geschirrspüler,
+ Geschirrspülmaschine, Leasing, verfassungswidrig,
+ Privatisierung, Brunch, HSV, (das) Schreiben, (das)
+ Hoch, filtern, unhöflich, Gerede, verrechnen, Kripo
+ Überlegen Sie sich weitere Komposita mit
+ Zweideutigkeiten!
+ In welche Bestandteile lassen sich die folgenden Wörter
+ zerteilen und wo ist jeweils der Kopf: Verkaufskandidat,
+ Umweltfreundlichkeitsgegner, umdenkbar
+
+ 84 / 84
+
+
+# AUFGABEN ZU PRUEFEN (+ = als richtig markiert)
+[fw1-v7-a01] F16 WAHR: Die Derivation unterscheidet sich von der Flexion dadurch, dass sie ein neues Lemma und nicht nur eine neue Wortform bildet. | Derivation ist Wortbildung (neues Lemma), Flexion ist Wortformbildung.
+
+[fw1-v7-a02] F34–35 FALSCH: Derivationspräfixe entscheiden im Deutschen immer über die Wortart des entstehenden Wortes. | Im Deutschen entscheiden Derivationssuffixe (die rechts stehen) über die Wortart, Präfixe (wie 'ver-') nicht unbedingt.
+
+[fw1-v7-a03] F23 WAHR: Das Suffix '-heit' steht nach betonter Silbe, während '-keit' nach unbetonter Silbe steht. | Dies ist die phonologische Beschränkung für die Verteilung von '-heit' und '-keit'.
+
+[fw1-v7-a04] F25 FALSCH: Das Wort '#Jasager' ist im Deutschen pragmatisch nicht wohlgeformt und blockiert. | Das Wort '#Sager' ist pragmatisch auffällig, aber Bezeichnungen wie 'Jasager' oder 'Frühaufsteher' sind wohlgeformt, da die Eigenschaft habituell ist.
+
+[fw1-v7-a05] F29 FALSCH: Die Konversion ist eine Unterart der Komposition, da zwei Stammmorpheme kombiniert werden. | Konversion ist eine Unterart der Derivation (Wortartänderung ohne Derivationsaffix).
+
+[fw1-v7-a06] F48 WAHR: Die 'Right-Hand-Head-Rule' besagt, dass der Kopf bei Wortbildungen im Deutschen rechts steht. | Der Kopfparameter im Deutschen besagt, dass der Kopf immer das am weitesten rechts stehende Morphem ist.
+
+[fw1-v7-a07] F47 WAHR: Derivationssuffixe können neben Wortartmerkmalen auch Genusmerkmale vererben. | Das Diminutivsuffix '-chen' vererbt beispielsweise das Genus Neutrum auf das Derivat 'Frauchen'.
+
+[fw1-v7-a08] F61 FALSCH: Bei einem exozentrischen Kompositum ist der Kopf gleichzeitig der Kern. | Bei exozentrischen Komposita fällt der Kopf nicht mit dem Kern zusammen ('kernlose' Komposita).
+
+[fw1-v7-a09] F64 WAHR: Rektionskomposita sind eine Unterklasse der Determinativkomposita. | Rektionskomposita bilden eine spezielle Untergruppe der Determinativkomposita, bei der das 1. Glied Objekt des 2. Glieds ist.
+
+[fw1-v7-a10] F65 FALSCH: Das Kompositum 'süß-sauer' ist ein Beispiel für ein Possessivkompositum. | 'süß-sauer' ist ein Kopulativkompositum mit zwei parataktischen (gleichberechtigten) Gliedern.
+
+[fw1-v7-a11] F67 WAHR: Bei der Univerbierung wachsen Präposition und Nomen im Laufe eines Grammatikalisierungsprozesses zusammen. | Beispiele wie 'aufgrund' oder 'mithilfe' zeigen diesen Prozess der Univerbierung.
+
+[fw1-v7-a12] F76 WAHR: Die Semantik von Komposita drückt eine allgemeine Verbindung aus und wird häufig kontextuell festgelegt. | Ein Begriff wie 'Fischfrau' kann je nach Kontext 'Frau eines Fisches', 'Fischverkäuferin' oder 'Sternzeichen Fische' bedeuten.
+
+[fw1-v7-az11] F34 FALSCH: Derivationspräfixe bestimmen die Wortart immer. | Nur Suffixe tun das; ver- steht bei Verben, Nomen und Adjektiven (Folie 34–35).
+
+[fw1-v7-az12] F55 WAHR: Flexion bildet neue Wortformen, Komposition ein neues Lemma. | Folie 55.
+
+[fw1-v7-az13] F58 FALSCH: Rotwein und weinrot haben dieselben grammatischen Eigenschaften. | Rotwein ist Nomen, weinrot Adjektiv (Folie 58).
+
+[fw1-v7-az14] F22 FALSCH: Das Zirkumfix Ge-…-e bildet auch bei statischen Verben wie „wohnen“ Nomen. | *Gewohne: semantische Beschränkung (Folie 22).
+
+[fw1-v7-az15] F70 WAHR: Rotweinglaskiste ist strukturell mehrdeutig. | Kiste für Rotweingläser oder Glaskiste für Rotwein (Folie 70–72).
+
+[fw1-v7-k01] F16 Was ist **Derivation**? => Die Bildung neuer Lexikoneinträge (Lemmata) mit Affixen.
+
+[fw1-v7-k03] F29 Was ist **Konversion**? => Änderung der Wortart ohne Verwendung eines Derivationsaffixes.
+
+[fw1-v7-k02] F16 Was unterscheidet Derivation von Flexion? => Derivation bildet ein neues Wort (Lemma), Flexion eine neue Wortform.
+
+[fw1-v7-k04] F19 Was ist ein **Deverbativum**? => Ein Wort, das von einem Verb abgeleitet ist.
+
+[fw1-v7-k05] F19 Was ist ein **Deadjektivum**? => Ein Wort, das von einem Adjektiv abgeleitet ist.
+
+[fw1-v7-k08] F48 Was ist der **Kopf** eines Wortbildungsprodukts? => Der Teil, der die grammatischen Eigenschaften des ganzen Wortes bestimmt.
+
+[fw1-v7-k11] F59 Was ist der **Kern** eines Kompositums? => Der Träger der Grundbedeutung.
+
+[fw1-v7-k10] F48 Was ist die **Projektion** eines Wortbildungsprodukts? => Das gesamte Wortbildungsprodukt, auf das die Merkmale des Kopfes übertragen werden.
+
+[fw1-v7-k12] F61 Was ist ein **endozentrisches** Kompositum? => Kopf und Kern fallen zusammen (zum Beispiel Wildschwein).
+
+[fw1-v7-k13] F61 Was ist ein **exozentrisches** Kompositum? => Ein Kompositum ohne Kern (zum Beispiel Grünschnabel).
+
+[fw1-v7-k14] F63 Was ist ein **Determinativkompositum**? => Zweites Element ist Kopf/Kern (Determinatum), erstes bestimmt näher (Determinans).
+
+[fw1-v7-k15] F64 Was ist ein **Rektionskompositum**? => Erstes Glied verhält sich wie ein Objekt des zweiten Glieds.
+
+[fw1-v7-k16] F65 Was ist ein **Kopulativkompositum**? => Beide Bestandteile sind gleichberechtigt/nebengeordnet.
+
+[fw1-v7-k17] F66 Was ist ein **Possessivkompositum**? => Ein Kompositum, das immer exozentrisch ist (zum Beispiel Dummkopf).
+
+[fw1-v7-k18] F67 Was ist **Univerbierung**? => Zusammenwachsen von Präposition und Nomen (z. B. aufgrund).
+
+[fw1-v7-k19] F78 Was ist eine **Amalgamierung** (Kofferwort)? => Verschmelzung zweier Wörter (z. B. Brunch, Teuro).
+
+[fw1-v7-k20] F79 Was ist **Reduplikation**? => Komposition von Allomorphen mit phonologischer Variation (z. B. Hickhack).
+
+[fw1-v7-k09] F48 Was besagt die **Right-Hand-Head-Rule**? => Im Deutschen steht der Kopf einer Wortbildung immer rechts.
+
+[fw1-v7-k07] F26 Was ist **lexikalische Blockierung**? => Ein bereits vorhandenes Lemma verhindert eine neue morphologische Ableitung desselben Inhalts.
+
+[fw1-v7-k06] F23 Wann steht in der Wortbildung **-heit**, wann **-keit**? => Nach einer betonten Silbe steht -heit, nach einer unbetonten -keit.
+
+[fw1-v7-kz07] F48 Kopfvererbungsprinzip? => Die morphosyntaktischen Eigenschaften (Wortart, Genus) eines komplexen Wortes werden durch seinen Kopf bestimmt.
+
+[fw1-v7-kz08] F63 Determinativkompositum: Determinans und Determinatum? => Zweites Element = Determinatum (Kopf und Kern), erstes = Determinans, es bestimmt das Determinatum näher (Schul+heft).
+
+[fw1-v7-kz09] F64 Rektionskompositum? => Unterklasse der Determinativkomposita: erstes Glied verhält sich wie Objekt des zweiten (Autofahrer, Mathematiklehrer).
+
+[fw1-v7-kz10] F65 Kopulativkompositum? => Beide Glieder gleichberechtigt (parataktisch): blau-grün, süß-sauer, Strumpfhose.
+
+[fw1-v7-kz11] F61 Endozentrisch vs. exozentrisch? => Endozentrisch: Kopf = Kern (Normalfall). Exozentrisch: kernlos (Grünschnabel, Untertasse).
+
+[fw1-v7-kz12] F29 Konversion? => Wortartwechsel ohne Derivationsaffix; Unterart der Derivation ((das) Schreiben, (das) Grün).
+
+[fw1-v7-kz13] F16 Derivation vs. Flexion? => Derivation bildet neue Lemmata (neues Wort), Flexion nur neue Wortformen.
+
+[fw1-v7-kz14] F19 Nenne vier Beschränkungen der Derivation mit Beispiel. => morphologisch (*grün-bar), phonologisch (Berühmtheit/*Berühmtkeit), semantisch (*Gewohne), syntaktisch (*lachbar), lexikalisch/Blockierung (#Stehler).

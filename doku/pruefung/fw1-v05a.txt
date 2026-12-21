@@ -1,0 +1,497 @@
+# FOLIEN
+## F1
+Einführung in die Sprachwissenschaft
+Viktor Köhlich
+koehlich@em.uni-frankfurt.de
+Sitzung 5: Graphematik
+09.11.2026/11.11.2026
+## F2
+1 Rückblick
+2 Graphematik und Orthographie
+3 Schriftsysteme
+4 Graph und Graphem
+Grapheme
+Allographen
+Vokale
+5 Schreibprinzipien
+6 Ausblick
+## F4
+Was bisher geschah
+Artikulatorische Phonetik
+Phonologie
+Was Sie jetzt wissen sollten:
+Grundsätzliches zur Artikulation von Sprachlauten, IPA
+Phon, Phonem, Allophon
+Phonologische Prozesse
+Silbe und Sonorität
+## F5
+Wiederholung
+Aus welchen Bestandteilen besteht eine Silbe?
+Was ist die Sonoritätshierarchie und welchem Zweck dient
+sie?
+## F6
+Aufgabe I
+Stellen Sie die Silbenstruktur für die folgenden Wörter
+dar: Bus, Beet, Bett, grau, Anfang
+## F7
+Silbenaufgaben
+Bus; Beet
+σ
+Ansatz Reim
+b Nukleus Koda
+u s
+σ
+Ansatz Reim
+b Nukleus Koda
+e : t 7 / 50
+## F8
+Silbenaufgaben
+Bett; grau
+σ
+Ansatz Reim
+b Nukleus Koda
+E t
+σ
+Ansatz Reim
+g K Nukleus Koda
+a u 8 / 50
+## F9
+Silbenaufgaben
+Anfang
+σ σ
+Ansatz Reim Ansatz Reim
+? Nukleus Koda f Nukleus Koda
+a n a N
+## F10
+Aufgabe II
+Geben Sie für die folgenden Wörter an, ob es sich hierbei
+um mögliche Wörter des Deutschen handeln könnte und
+wenn ja/nein, warum (nicht): Tumpf, Bmakf, Pfimp,
+Fpim, Kanl
+Möglich: Tumpf, Pfimp
+Unmöglich: *Bmakf, *Fpim, *Kanl
+Warum?
+Die Sonoritätshierarchie muss beachtet werden!
+## F11
+Heute:
+Sprache und Schrift
+Graphematik
+Grundlage dieser Sitzung: Kapitel 3 (Graphematik) in:
+Pittner, Karin (2025): Einführung in die germanistische
+Linguistik. Bielefeld: WBF. 3. Auflage (S. 51-64)
+## F13
+Graphematik vs Orthographie
+Graphematik: Schriftsystem mit eigenen, sich spontan
+innerhalb einer Sprachgemeinschaft herausgebildeten
+Regularitäten
+Orthographie: “richtiges Schreiben”; durch Institution
+normierte Schrift, in amtlichen Regelwerken festgelegt
+## F14
+Dependenzhypothese
+Abhängigkeit von der Lautsprache
+Schrift ist ein sekundäres System, das auf Lautsprache
+basiert. (‘Primat des Mündlichen’)
+Es gibt viele Sprachgemeinschaften ohne eigene Schrift.
+Man kann kompetenter Sprecher einer Sprache sein, ohne
+ihre Schrift zu beherrschen.
+Meist gibt es enge Bezüge zwischen Lautsprache und
+Schrift, die Schrift dient also der Abbildung der
+Lautsprache.
+Umgekehrt kann man nicht kompetenter Schreiber einer
+Sprache sein, ohne die anderen Komponenten der Sprache
+(inkl. Phonologie) zu beherrschen.
+## F15
+Autonomie der Graphematik
+Schrift entwickelt eigene Gesetzmäßigkeiten, unabhängig
+von der Lautsprache:
+Beispiele:
+1. Großschreibung von Satzanfängen oder Nomen im
+Deutschen
+2. Akronyme (Abkürzungen): Hier richtet sich die
+Aussprache oft nach der Schrift (Buchstabennamen)
+ARD, ZDF, C&A ...
+## F16
+Interdependenz
+Gegenseitige Abhängigkeit von Laut- und Schriftsprache:
+“synchrone Dominanz der gesprochenen über die
+geschriebene Sprachform” (Glück 2010: 299)
+## F18
+Schriftsysteme
+Quelle: Wikipedia: https://de.wikipedia.org/wiki/Keilschrift
+## F19
+Logographisch vs phonographisch
+Logogramme: Konzepte werden durch Bilder
+repräsentiert.
+Kein Bezug zur Lautebene
+Bsp.: Hieroglyphen
+Chinesische/japanische Schriftzeichen: 一、二、三、
+四、五
+Ergänzend auch in unserer Schrift genutzt: & + @ ×
+Phonogramme: Bezug zur Lautung: Silbenschriften
+(z.B. Vai), Alphabetschriften
+## F20
+Silbenschrift (Beispiel aus dem Vai)
+Vai (Niger-Kongo; Liberia)
+Quelle: Wikipedia: https://de.wikipedia.org/wiki/Vai-Schrift 20 / 50
+## F21
+Silbenschrift (Japanisch)
+## F22
+Alphabetschriften
+Alphabet- oder Segmentschriften
+Beispiele: phönizisch (“Mutter” der Alphabetschriften),
+griechisch, kyrillisch, lateinisch, hebräisch, arabisch,
+georgisch, mongolisch ...
+Enger Bezug zwischen Laut und Buchstabe
+## F23
+Alphabetschriften: flache vs tiefe Systeme
+Flache Systeme: sehr enger Bezug zwischen Laut und
+Buchstabe
+Beispiele: Türkisch, Finnisch, Georgisch ...
+Tiefe Systeme: unregelmäßige Beziehung zwischen Laut
+und Buchstabe
+Beispiele: Französisch, Englisch
+## F24
+Alphabetschriften: flache vs tiefe Systeme
+Systeme, die heutzutage als “tief” gelten, waren früher
+“flache” Systeme.
+Die Normierung der Schrift über Dialektgrenzen hinweg
+sorgt dafür, dass nur bestimmte Dialekte zum Standard
+erhoben und dialektale Unterschiede nivelliert werden.
+Norm gilt für lange Zeiträume, sodass spätere
+Lautwandelprozesse nicht in die Schrift übernommen
+werden.
+⇒ Diskrepanz zwischen Lautung und Schreibung.
+## F27
+Graph und Graphem
+In der Graphematik findet sich ein paralleles Verhältnis,
+das wir in der Phonologie/Phonetik zwischen Phon und
+Phonem gesehen haben.
+Im Prinzip entspricht ein Graph einem Buchstaben.
+Buchstabe: a, f, p, x, ...
+Was ist dann ein Graphem?
+Phonem: /a/, /f/, /S/, /x/, /p/, –, ...
+Graphem: <a>, <f>, <sch>, <ch>, <p>, <x>, ...
+Hinweis: Einzellaute werden z.T. auch durch Digraphe
+(<ch>) oder Trigraphe (<sch>) dargestellt.
+## F28
+Graphem
+Grapheme sind die schriftliche Entsprechung zu
+Phonemen.
+Sie werden in spitzen Klammern dargestellt.
+So wie Phoneme die kleinste bedeutungsunterscheidende
+Einheit der Lautsprache sind, sind Grapheme also die
+kleinsten bedeutungsunterscheidenden Einheiten
+der Schriftsprache.
+Wie können wir dies nachweisen?
+Auch hier gibt es Minimalpaare!
+<kippen> – <wippen>
+<kippen> – <kappen>
+<kippen> – <kippel>
+## F29
+Graphem und Phonem
+Komplexe Beziehung zwischen Phonem und Graphem:
+/a:/ <a> Wal, <aa> Saal, <ah> kahl
+/a/ <a> matt
+/e:/ <e> Met, <ee> Beet, <eh> Wehr
+/@/ <e> Matte
+/E/ <e> Bett, <ä> Wässerchen
+/I/ <i> Mitte, <ie> Viertel
+/i:/ <i> Kino, <ie> vier, <ieh> sieh, <ih> ihr
+/O/ <o> Post
+/o:/ <o> rot, <oo> Boot, <oh> Sohle
+/ø/ <ö> böse, <öh> Möhre
+/oe/ <ö> Böschung
+...
+## F31
+Allographen
+Nicht in jedem Fall führt der Austausch von
+Graphen/Buchstaben zu einer neuen Bedeutung:
+<kühl> – <kuehl>
+<draußen> – <draussen> – <drauszen>
+Diese orthographisch zweifelhaften Schreibweisen sind in
+manchen Kontexten durchaus angebracht (z.B.
+Kreuzworträtsel). Es handelt sich um verschiedene
+Realisierungsvarianten eines Graphems.
+Analog nennt man sie Allographen.
+Auch die Großbuchstaben (Majuskeln) werden als
+Allographen aufgefasst. Großbuchstaben sind kontextuell
+vorhersagbar (erster Buchstabe von Satzanfang und
+Nomen) und müssen daher nicht extra gelistet werden
+(vorausgesetzt die Zuordnung von Groß- zu
+Kleinbuchstabe (Minuskel) ist bekannt).
+## F32
+Grapheme des Deutschen
+<a> <b> <c> <d> <e> <f> <g> <h> <i> <j> <k>
+<l> <m> <n> <o> <p> <r> <s> <t> <u> <v> <w>
+<x> <y> <z> <ä> <ö> <ü> <ß> <qu> <ch> <sch>
+(<c>, <y> nur in Fremdwörtern; <x> sehr selten)
+## F34
+Vokalschreibung
+Es gibt (wenn man die Diphthonge mitzählt) über 20
+Vokalphoneme, aber nur 8 Vokalbuchstaben.
+Eine lautliche Unterscheidung, die nur mangelhaft in der
+Schriftsprache abgebildet ist, ist die Vokalgespanntheit.
+Die Unterscheidung zwischen Kurz- und Langvokal wird
+in der deutschen Schrift nicht (nur) über den Vokal
+selbst, sondern über den Kontext erzielt. Ggf. werden
+Langvokale durch Dehnungzeichen markiert und
+Kurzvokale durch Doppelkonsonanz.
+## F35
+Schärfung – Doppelkonsonanz
+Schärfungsschreibung, Schreibgeminaten
+markieren den vorangehenden Vokal als kurz/ungespannt.
+Für fast alle Konsonanten:
+<p> Koppel, <b> Ebbe, <m> Flamme, <t> Kittel,
+<d> verheddern, <n> Wanne, <s> lassen, <l> Halle,
+<r> Karre, <f> Waffel, <g> Egge (ein landschaftliches
+Bodenbearbeitungsgerät)
+Ausnahmen:
+<h> *Ehhe
+<ch> *Bechcher
+<sch> *waschschen
+<*kk> → <ck>
+<*zz> → <tz> aber siehe: Pizza, Skizze
+## F36
+Quantitätsbasierter Ansatz
+Doppelkonsonanzschreibung markiert vorangehenden
+betonten Vokal. Folgt nur ein Konsonant auf den Vokal,
+wird dieser lang gesprochen; folgen mehrere Konsonanten
+(oder eben eine konsonantische Schreibgeminate), wird
+der Vokal kurz gesprochen.
+Ausnahmen:
+Lehn- / Fremdwörter: Job, Chip, Gag ... [dZOp, tSIp, gEk]
+Funktionswörter: ab, mit, das ...
+## F37
+Silbenbasierter Ansatz
+Doppelkonsonanzschreibung markiert ambisilbische (zwei
+Silben) Konsonanten, und damit die Position der Vokale
+(und Folgekonsonanten) in der Silbenstruktur.
+[kIpe] – <kippe>
+Wir erinnern uns: Der Konsonant [p] ist Silbengelenk
+beim Wort Kippe. Er ist ambisilbisch (beiden Silben
+zugeordnet), also gleichzeitig
+1. Ansatz der zweiten Silbe (Prinzip der
+Ansatzmaximierung) und
+2. Koda der ersten Silbe (Reim einer betonten Silbe darf
+nicht nur durch Kurzvokal besetzt sein)
+## F38
+Dehnung
+Neben der Schärfung von Vokalen gibt es die Dehnung.
+Diese kann ebenfalls durch verschiedene graphematische
+Möglichkeiten realisiert werden.
+Vokalverdoppelung
+<aa> Saat, Waage, Paar, Aal
+<ee> Beet, Fee, Allee, Meer, Schnee
+<oo> Boot, Moor, doof, Zoo
+<*ii>,<*uu>,<*ää>,<*öö>,<*üü>
+Dehnungszeichen
+<h> Naht, Reh, ihr, Mohn, Kuhle, Möhre, kühl,
+<e> Sieb, Lied, hier
+<eh> Vieh, stiehlt
+## F39
+Übungen
+Zerlegen Sie folgende Wörter in ihre Grapheme: Baum,
+Esel, schief, Fläche, Häschen
+<b> <a> <u> <m>
+<e> <s> <e> <l>
+<sch> <i> <e> <f>
+<f> <l> <ä> <ch> <e>
+<h> <ä> <s> <ch> <e> <n>
+## F41
+Schreibprinzipien
+Schrift entspricht den Eigenschaften der Lautsprache in
+unterschiedlicher Weise.
+Das Wesen der Alphabetschrift ist, dass die Schrift die
+Lautung anzeigt (phonographisches Prinzip).
+Diesem Prinzip stehen allerdings andere Prinzipien
+entgegen, was ggf. zu Konflikten führt:
+Verwandte Wörter sollen möglichst ähnlich geschrieben
+werden (morphologisches Prinzip).
+Wenn möglich, soll die Wortherkunft erkennbar bleiben
+(etymologisches Prinzip).
+Das System soll trotz dieser konfligierenden Prinzipien
+insgesamt möglichst einheitlich bleiben (ästhetisches
+Prinzip).
+## F42
+Phonologische Schreibung
+Idealfall der Alphabetschrift: 1:1 Beziehung zwischen
+Lautung und Schreibung.
+“Schreib wie Du sprichst!”
+Dieses Ideal wird allerdings nie erreicht, weil andere
+Prinzipien dem entgegenstehen.
+Normproblem: Schrift ist meist konservativ, sie fixiert
+Gedanken etc. unter Umständen für Jahrhunderte. Diese
+Gedanken sollen lesbar bleiben. Sprachwandel im Bereich
+der Phonologie wird nicht auf Schrift übertragen →
+Diskrepanzen zwischen Lautung und Schrift.
+## F43
+Morphologisches Prinzip
+Das morphologische Prinzip hat das Ziel die
+verschiedenen Vorkommen eines Wortes gleich zu
+schreiben (“Schemakonstanz”).
+Dies führt zu unterschiedlichen Schreibweisen durch
+Auslautverhärtung: Kind - Kinder
+[kInt] ∼ [kInd5]
+<*kint> ∼ <*kinda>
+<kind> ∼ <kinder>
+Im Mittelhochdeutschen wurde die Auslautverhärtung
+noch in der Schrift repräsentiert: Z.B. wurde Tag als
+<tac> verschriftlicht, aber Tage als <tage>.
+## F44
+Etymologisches Prinzip
+Bei Entlehnungen aus bestimmten Prestigefremdsprachen
+wird die Schreibung des Originals übernommen.
+Philosophie, Phänotyp, Kalligraphie ...
+Je länger, je häufiger ein Wort benutzt wird, desto stärker
+wird die Schreibung angepasst.
+In anderen Fällen völlige Anpassung: engl. cakes → dt.
+Keks
+Etymologisches Prinzip führt zu vielen Zweifelsfällen.
+## F45
+Ästhetisches Prinzip
+Dasselbe gilt für das ästhetische Prinzip, eine Triebfeder
+für Rechtschreibreformen.
+Viele Zweifelsfälle und Konflikte:
+Kalligraphie, Phonologie ... ∼ ? Kalligrafie, *Fonologie
+aber: Fotografie, Telefon ∼ Photographie, Telephon
+Mischformen innerhalb eines Wortes werden vermieden.
+?
+Photografie, ? Fotographie
+Andere ästhetische Schreibnormen:
+Vor der letzten Rechtschreibreform wurde Schifffahrtneu
+mit nur zwei aufeinander folgenden <f> geschrieben:
+Schiffahrtalt
+## F46
+Weitere Prinzipien
+Weiterhin soll die Schrift Bezug auf Wortarten und
+Funktionen von Wörtern im Satz nehmen (syntaktisches
+Prinzip).
+Großschreibung kennzeichnet Substantive und das erste
+Wort im Satz.
+Ebenso: Zusammen- und Getrenntschreibung:
+Dieses Wort wird zusammengeschrieben.
+Hier wird auf einmal getrennt geschrieben.
+Schließlich werden im Deutschen auch Anredepronomina
+(Sie, Ihnen, ...) großgeschrieben (pragmatisches Prinzip).
+## F48
+Was Sie bis hierhin gelernt haben sollten
+Begriffe: Phon, Phonem, Allophon, Graphem, Allograph
+Darstellung: Phone in eckigen, Grapheme in spitzen
+Klammern, Phoneme in Schrägstrichen
+IPA (zumindest passives Verstehen)
+verschiedene Realisierung von Konsonanten und Vokalen,
+phonologische Prozesse, Silbe, Sonorität
+Verhältnis Sprache und Schrift
+Weiterhin: Schreibprinzipien
+## F49
+Ausblick
+Als nächstes beschäftigen wir uns in zwei Sitzungen mit
+der Morphologie (Wörter und Wortbildung).
+Wiederholen Sie die bisherigen Themen.
+Bearbeiten Sie die folgenden Aufgaben.
+## F50
+Aufgaben
+Wie viel Grapheme hat das Wort Woche?
+Welches Prinzip ist dafür verantwortlich, dass Hemd nicht
+*Hemt geschrieben wird?
+Im Englischen ist der Plural von party parties und nicht
+*partys. Im Deutschen ist der Plural Partys. Überlegen
+Sie, welche Prinzipien heranzuziehen sind bei der
+Übertragung des englischen Wortes und seines Plurals ins
+Deutsche.
+
+
+# AUFGABEN ZU PRUEFEN (+ = als richtig markiert)
+[fw1-v5-a01] F28 FALSCH: Das Graphem ist die kleinste bedeutungstragende Einheit der Schrift. | Aufgabe vom alten Klausurbogen. Grapheme sind bedeutungsunterscheidend, nicht bedeutungstragend.
+
+[fw1-v5-a02] F27, 32 WAHR: Das Wort „Asche“ hat bei fünf Buchstaben nur drei Grapheme. | Aufgabe vom alten Klausurbogen: `<a>` `<sch>` `<e>`. `<sch>` ist ein Graphem aus drei Buchstaben (eigene Lösung nach Folie 27, Folie 32).
+
+[fw1-v5-a03] F13 FALSCH: Orthographie bezeichnet die Regularitäten, die sich in einer Sprachgemeinschaft spontan herausgebildet haben. | Das ist die Graphematik. Orthographie ist die amtlich normierte Schreibung.
+
+[fw1-v5-a04] F14 WAHR: Man kann kompetenter Sprecher einer Sprache sein, ohne ihre Schrift zu beherrschen. | Das stützt die Dependenzhypothese: Schrift ist sekundär.
+
+[fw1-v5-a05] F15 WAHR: Die Aussprache von Akronymen wie ARD zeigt die Autonomie der Schrift. | Hier richtet sich die Aussprache nach den Buchstabennamen.
+
+[fw1-v5-a06] F23 FALSCH: Englisch und Französisch haben flache Schriftsysteme. | Sie gelten als tief: Laut und Buchstabe hängen unregelmäßig zusammen. Flach sind z. B. Türkisch und Finnisch.
+
+[fw1-v5-a07] F31 WAHR: Großbuchstaben werden als Allographen der Kleinbuchstaben aufgefasst. | Sie sind kontextuell vorhersagbar (Satzanfang, Nomen).
+
+[fw1-v5-a08] F31 FALSCH: `<draußen>` und `<draussen>` sind ein Minimalpaar. | Die Bedeutung ändert sich nicht. Es sind Allographen.
+
+[fw1-v5-a09] F34 FALSCH: Das Deutsche hat genauso viele Vokalbuchstaben wie Vokalphoneme. | Über 20 Vokalphonemen stehen nur 8 Vokalbuchstaben gegenüber.
+
+[fw1-v5-a10] F35 WAHR: Doppelkonsonanz in „Waffel“ markiert den vorangehenden Vokal als kurz. | Das ist Schärfungsschreibung.
+
+[fw1-v5-a11] F38 FALSCH: Das `<h>` in „Naht“ ist ein Schärfungszeichen. | Es ist ein Dehnungszeichen: Es markiert den Langvokal.
+
+[fw1-v5-a12] F45 WAHR: Vor der Rechtschreibreform schrieb man „Schiffahrt“ mit nur zwei `<f>`. | Das war eine ästhetische Schreibnorm. Heute: Schifffahrt.
+
+[fw1-v5-a13] F44 FALSCH: Dass „Philosophie“ mit `<ph>` geschrieben wird, folgt dem morphologischen Prinzip. | Die Schreibung des Originals bleibt erhalten: etymologisches Prinzip.
+
+[fw1-v5-az10] F13 WAHR: Die Orthographie ist amtlich normiert, die Graphematik hat sich spontan herausgebildet. | Folie 13.
+
+[fw1-v5-az11] F48 FALSCH: Grapheme stehen in Schrägstrichen. | Grapheme in spitzen Klammern, Phoneme in Schrägstrichen (Folie 48).
+
+[fw1-v5-az12] F34 FALSCH: Das Deutsche hat mehr Vokalbuchstaben als Vokalphoneme. | Über 20 Vokalphoneme, nur 8 Vokalbuchstaben (Folie 34).
+
+[fw1-v5-az13] F32 WAHR: <ch> ist im Deutschen ein einzelnes Graphem. | Folie 32.
+
+[fw1-v5-az14] F20 FALSCH: Die Vai-Schrift ist eine Alphabetschrift. | Sie ist eine Silbenschrift (Folie 20).
+
+[fw1-v5-k11] F28 Was ist ein **Graphem**? => Die kleinste bedeutungsunterscheidende Einheit der Schrift, die schriftliche Entsprechung zum Phonem, in spitzen Klammern: `<sch>`.
+
+[fw1-v5-k13] F31 Was sind **Allographen**? => Realisierungsvarianten eines Graphems, die die Bedeutung nicht ändern: `<kühl>` – `<kuehl>`, auch Groß- und Kleinbuchstaben.
+
+[fw1-v5-k01] F13 Was untersucht die **Graphematik**? => Das Schriftsystem mit seinen spontan entstandenen Regularitäten.
+
+[fw1-v5-k02] F13 Was ist **Orthographie**? => Die institutionell normierte Schreibung in amtlichen Regelwerken.
+
+[fw1-v5-k06] F19 Was ist ein **Logogramm**? => Ein Zeichen für ein Konzept, ohne Bezug zur Lautung (zum Beispiel &, @, chinesisch 三).
+
+[fw1-v5-k07] F19 Was ist ein **Phonogramm**? => Ein Zeichen mit Bezug zur Lautung (Silben- und Alphabetschriften).
+
+[fw1-v5-k08] F23 Was ist ein **flaches** Schriftsystem? => Laut und Buchstabe entsprechen sich sehr eng (Türkisch, Finnisch).
+
+[fw1-v5-k09] F23 Was ist ein **tiefes** Schriftsystem? => Laut und Buchstabe entsprechen sich unregelmäßig (Englisch, Französisch).
+
+[fw1-v5-k10] F24 Warum werden flache Schriftsysteme mit der Zeit tief? => Die Norm gilt über lange Zeiträume, späterer Lautwandel wird nicht in die Schrift übernommen. Außerdem wird nur ein Dialekt zum Standard.
+
+[fw1-v5-k03] F14 Was besagt die **Dependenzhypothese**? => Schrift ist ein sekundäres System, das auf der Lautsprache beruht (Primat des Mündlichen).
+
+[fw1-v5-k04] F15 Woran zeigt sich die **Autonomie** der Schrift? => An eigenen Regeln, z. B. Großschreibung von Satzanfängen und Nomen oder Akronymen wie ARD, die man nach den Buchstabennamen ausspricht.
+
+[fw1-v5-k05] F16 Was meint **Interdependenz** von Laut und Schrift? => Gegenseitige Abhängigkeit, mit synchroner Dominanz der gesprochenen Sprache (Glück, 2010).
+
+[fw1-v5-k16] F35 Was ist **Schärfungsschreibung**? => Doppelkonsonanz (Schreibgeminate) markiert den vorangehenden Vokal als kurz: Koppel, Flamme. Statt *kk steht `<ck>`, statt *zz `<tz>`.
+
+[fw1-v5-k17] F38 Wie wird **Dehnung** geschrieben? => Durch Vokalverdopplung (Saat, Beet, Boot) oder Dehnungszeichen: `<h>` (Naht), `<e>` (Lied), `<eh>` (Vieh).
+
+[fw1-v5-k18] F36–37 Was unterscheidet den quantitätsbasierten vom silbenbasierten Ansatz? => Quantitätsbasiert: Doppelkonsonanz zeigt den Kurzvokal (mehrere Konsonanten folgen). Silbenbasiert: Sie zeigt einen ambisilbischen Konsonanten (Silbengelenk).
+
+[fw1-v5-k19] F43 Was besagt das **morphologische** Prinzip der Rechtschreibung? => Verwandte Formen werden gleich geschrieben: Kind wegen Kinder.
+
+[fw1-v5-k20] F44 Was besagt das **etymologische** Prinzip der Rechtschreibung? => Die Herkunft eines Wortes bleibt sichtbar: Philosophie.
+
+[fw1-v5-k21] F45 Was besagt das **ästhetische** Prinzip der Rechtschreibung? => Das System bleibt einheitlich, ohne Mischformen: nicht *Fotographie.
+
+[fw1-v5-k22] F46 Was besagen das **syntaktische** und das **pragmatische** Prinzip der Rechtschreibung? => Syntaktisch: Nomen und Satzanfang groß, Zusammen- und Getrenntschreibung. Pragmatisch: Anredepronomen wie Sie groß.
+
+[fw1-v5-k12] F28 Wie weist man Grapheme nach? => Mit Minimalpaaren: `<kippen>` – `<wippen>`, `<kippen>` – `<kappen>`.
+
+[fw1-v5-k14] F32 Welche Mehrbuchstaben-Grapheme hat das Deutsche? => `<qu>`, `<ch>`, `<sch>`. Dazu `<c>` und `<y>` nur in Fremdwörtern.
+
+[fw1-v5-k15] F34 Wie viele Vokalphoneme und Vokalbuchstaben hat das Deutsche? => Über 20 Vokalphoneme (mit Diphthongen), aber nur 8 Vokalbuchstaben.
+
+[fw1-v5-k23] F43 Wie schrieb man Tag im Mittelhochdeutschen? => `<tac>`, aber Tage als `<tage>`: Die Auslautverhärtung stand noch in der Schrift. Heute gilt das morphologische Prinzip.
+
+[fw1-v5-kz10] F15 Dependenzhypothese vs. Autonomie? => Dependenz: Schrift sekundär zur Lautsprache. Autonomie: Schrift hat eigene Gesetze (Großschreibung, Akronyme).
+
+[fw1-v5-kz11] F19 Logogramm vs. Phonogramm? => Logogramm: Bild/Konzept, kein Lautbezug. Phonogramm: Bezug zur Lautung (Silben-, Alphabetschrift).
+
+[fw1-v5-kz12] F23 Flaches vs. tiefes System? => Flach: Türkisch, Finnisch. Tief: Französisch, Englisch.
+
+[fw1-v5-kz13] F35 Schärfung vs. Dehnung? => Schärfung: Doppelkonsonant = kurzer Vokal. Dehnung: <aa/ee/oo>, <h>, <ie> = langer Vokal.
+
+[fw1-v5-kz14] F41 Schreibprinzipien (Überblick)? => Phonographisch, morphologisch (Schemakonstanz), etymologisch, ästhetisch, syntaktisch, pragmatisch.
+
+[fw1-v5-kz15] F31 Graphem vs. Allograph? => Graphem: bedeutungsunterscheidend (<k> – <w>). Allograph: Variante ohne Bedeutungsunterschied (<ß> – <ss>).

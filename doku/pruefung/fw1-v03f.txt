@@ -1,0 +1,596 @@
+# FOLIEN
+## F1
+Einführung in die Sprachwissenschaft
+Viktor Köhlich
+koehlich@em.uni-frankfurt.de
+Sitzung 3 (Phonologie
+26.10.2026/28.10.2026
+## F2
+1 Rückblick
+2 Phonem und Phon
+3 Allophonie
+4 Phonologische Prozesse
+Elision
+Epenthese
+Assimilation/Dissimilation
+Metathese
+Auslautverhärtung
+5 Ausblick
+## F4
+Was bisher geschah
+Artikulatorische Phonetik
+Klassifikation von Lauten / Lautinventar
+Was Sie jetzt wissen sollten:
+Grundsätzliches zur Artikulation von Sprachlauten
+IPA
+Parameter für die Klassifikation von Konsonanten und
+Vokalen
+## F5
+Wiederholung
+Nach welchen Parametern unterscheidet man
+Konsonanten- und Vokalqualitäten?
+Was ist das IPA?
+Worin besteht der Unterschied zwischen Obstruenten und
+Sonoranten?
+Nennen Sie ein Wort mit einem bilabialen Plosiv!
+Nennen Sie ein Wort mit einem velaren Nasal!
+## F6
+Aufgaben
+a. Paxt@l
+b. gKy:n
+c. gYl@
+d. madrIt
+e. vant
+f. b@le:k
+g. f5Pu:5zax5
+h. Pal5laI
+i. “
+mu:zika:lIS
+## F7
+Aufgaben
+a. Achtel
+b. grün
+c. Gülle
+d. Madrid
+e. Wand
+f. Beleg
+g. Verursacher
+h. allerlei
+i. musikalisch
+## F8
+Aufgaben
+Überlegen Sie anhand des Vokalinventars des Deutschen wie
+das Phänomen Umlaut erfasst werden kann. Welche
+gemeinsamen artikulatorischen Eigenschaften haben die von
+Umlaut betroffenen Vokale [a,u:,o:,U,O] sowie die Umlaute
+[E,y,ø,Y,œ]?
+(1) a. Huhn – Hühner
+b. Holz – Hölzer
+c. Krahn – Krähne
+d. Mutter – Mütter
+e. hohl – Höhle
+Warum gibt es keine entsprechende Alternation für die Vokale
+[e], [i] und [I]?
+## F9
+Vokaltrapez
+## F10
+Aufgaben
+Alle Umlaute sind gerundet bei vorderer Zungenlage. Die
+Vokale [e], [i] und [I:] werden schon vorne artikuliert.
+Daher kann hier keine weitere Umlautbildung stattfinden.
+## F11
+Heute:
+Phon vs. Phonem
+Phonologische Prozesse
+Basierend auf: Drügh (2012)
+## F13
+Phonetik und Phonologie
+Wir haben gelernt, dass sich die Phonetik mit dem
+Entstehen, der Bildung von Lauten beschäftigt.
+Die Phonologie beschäftigt sich damit, wie Laute
+verstanden werden und welche lautunterscheidenden
+Mechanismen es gibt.
+Entscheidend sind die Begriffe Phon und Phonem.
+## F14
+Phon vs Phonem
+Für Einzellaute treffen wir die folgende Unterscheidung:
+Phon = kleinste im Sprachschall (Lautkontinuum)
+unterscheidbare Einheit
+Phonem = kleinste bedeutungsunterscheidende Einheit
+der Sprache
+Das Phonem entspricht meist dem Phon.
+Aber warum brauchen wir dann diesen terminologischen
+Unterschied?
+## F15
+Phon vs Phonem
+Teilweise gibt es eben doch Unterschiede!
+Objektiv unterschiedliche Phone:
+Kuh: [k]; Kiel: [kh ] - aspiriertes (behauchtes) [k]
+gerolltes Zungenspitzen-r: [r]; gerolltes Zäpfchen-r: [K]
+Stella: [t]; Teller: [th ]
+## F16
+Phonem vs. Phon
+Weiterhin kann ein Phonem mehreren Phonen
+entsprechen:
+/ç/ - [ç, x, X, S, kh ]
+China
+Macht
+Kuchen
+China (idiolektale / dialektale Variante)
+China (idiolektale / dialektale Variante)
+## F17
+Phonem und Phon
+Ebenfalls können einem Phon mehrere Phoneme
+zugrundeliegen:
+[k] - /k, g, ç/
+Sack
+Prag
+China
+## F18
+Segmente
+Bei diesen Einheiten handelt es sich um sog. Segmente.
+Der Sprachstrom kann als Kette von Lauten verstanden
+werden. Die Einzellaute entsprechen den Kettengliedern
+und werden daher auch ‘Segmente’ genannt. Für die
+Phonologie sind zunächst diejenigen Segmente von
+Interesse, die distinktiv (d.h. bedeutungsunterscheidend)
+verwendet werden, damit die Phoneme.
+## F19
+Notationskonventionen
+Phoneme werden in Schrägstrichen notiert: /b/
+Phone (Allophone) werden in eckigen Klammern notiert:
+[b]
+## F20
+Phonem
+D.h. Phoneme, z.B. /b/, sind keine Laute (keine Phone),
+sie sind abstrakte Beschreibungseinheiten.
+Jedem Phonem entspricht eine Klasse von Realisierungen.
+Damit ist das Phonem bedeutungsunterscheidend.
+Anders gesagt: Ein Phonem ist eine Klasse von
+Phonen mit derselben Funktion.
+## F21
+Phonem
+Wie kann getestet werden, ob ein Laut ein Phonem ist?
+Durch Minimalpaare!
+Da das Phonem bedeutungsunterscheidend ist, führt eine
+Änderung des Phonems zu einer anderen Bedeutung.
+Vgl. Dichter - Richter, Wald - Wand, ab - an
+Diese Wörter unterscheiden sich in jeweils einem Laut
+(Phon), diese Laute sind damit jeweils Phoneme.
+Dies ist wiederum nicht der Fall bei dem dialektalen
+Unterschied in der Aussprache von China, Chemie, etc..
+Warum?
+Hier findet keine Bedeutungsveränderung statt.
+## F23
+Allophonie
+Wie bereits angedeutet, können manche Phoneme
+verschiedenen Phonen entsprechen
+Ein typisches Beispiel ist die Alternation des
+Ich-Ach-Lauts im Deutschen
+Wovon hängt diese Alternation ab?
+(2) [x]
+a. Loch
+b. Bach
+c. Kuchen
+(3) [ç]
+a. Löcher
+b. Bäche
+c. Küche
+## F25
+Allophonie
+Der Unterschied in der Aussprache, der jeweiligen
+Realisierung des Phonems, hängt von der Position des
+vorangehenden Vokals ab.
+Es gilt: [x] - Loch, Bach, Buch, auch → nach hinteren
+Vokalen
+Und: [ç] - Löcher, Bäche, Bücher, China, Milch, echt... →
+in allen anderen Kontexten
+Die Phone [ç] und [x] sind (im Standarddeutschen)
+komplementär distribuiert. Was bedeutet dies?
+In der Umgebung, in der [x] steht, kann [ç] nicht
+vorkommen und anders rum.
+Somit: [*lOç, *baç, *bu:ç, *by:x5, *xi:na:]
+Dieses Phänomen der komplementären Realisierung wird
+Allophonie genannt, die verschiedenen
+Realisierungsvarianten Allophone.
+## F26
+Allophone
+Diese komplementäre Distribution kann man sich in etwa
+wie das Verhältnis von Peter Parker und Spider Man
+vorstellen: Nur eine Variante kann zur gleichen Zeit da
+sein.
+Man unterscheidet weiterhin freie und
+kombinatorische/kontextuelle Allophone.
+Freie Allophone sind z.b. dialektalen Unterschieden
+geschuldet, kontextuelle Allophone nicht.
+## F27
+Allophonie
+Ein Beispiel aus der Graphematik:
+Das Graphem <a> hat die Realisierungsvarianten
+→ A, a, A, a, A, a, A, a, A, a, ...
+Die Allographe sind kontextuell lizensiert:
+Am Satzanfang und am Anfang eines Nomens: ‘A’, sonst
+‘a’
+*BanAne, *apfel, *Rudi assauer
+## F28
+Allophonie
+Welche Allophone hat das Deutsche also z.B.?
+...
+Dass Allophonie im Deutschen systematisch ist, sieht man
+auch daran, dass sie auch bei Fantasiewörtern auftritt.
+Welche Aussprache würden Sie Wörtern wie kach, knech
+oder luch zuweisen?
+## F29
+Konsonanten
+## F30
+Vokale
+## F32
+Phonologische Prozesse
+Die Phonologie beschäftigt sich weiterhin mit Prozessen,
+die an der (verschiedenartigen) Realisierung von Lauten
+beteiligt sind. Eine Auswahl:
+Elision: Tilgung von Segmenten (Synkope, Apokope)
+Epenthese: Hinzufügung von Segmenten
+Assimilation und Dissimilation: kontextuell lizensierte
+Veränderung von Segmenten
+Metathese: Umstellung von Segmenten
+Neutralisierung: Kontrastaufhebung (wichtig:
+Auslautverhärtung)
+## F34
+Elision
+Bei der Tilgung von Segmenten fallen bestimmte Laute in
+der Aussprache weg.
+Dieser Prozess wird u.a. von Parametern wie
+Sprechtempo, rhythmischer Gliederung und segmenteller
+Umgebung beeinflusst.
+Man unterscheidet zwei Unterarten der Elision abhängig
+davon, wo im Wort sie auftritt:
+Synkope: Ausfall von Elementen im Wortinneren →
+typisch ist die Schwa-Tilgung vor Nasal [ge:n] (für
+‘gehen’)
+Apokope: Ausfall am Wortende → [nIç] (für ‘nicht’)
+## F36
+Epenthese
+Die Epenthese bezeichnet die Einfügung von
+Stützkonsonanten oder -vokalen zur Lauterleichterung.
+Regelmäßig ist der Einschub des glottaler Plosivs im
+Ansatz von vokalanlautenden Wörtern sowie zwischen
+zwei Vokalen:
+[Pu:t@], [Pauto] ...
+“ ist die Plosivepenthese zwischen
+Ebenso typisch
+Nasal-Frikativ-Sequenzen
+/fYnf/ → [fYmpf]
+/hans/ → [hants]
+## F38
+Assimilation
+Assimilation bezeichnet die Angleichung eines Lautes an
+Laute in seiner Umgebung, vor allem in Hinblick auf
+Artikulationsort (teilweise in Hinblick auf
+Stimmhaftigkeit).
+Wir unterscheiden abhängig davon, welches Element die
+Richtung der Angleichung bestimmt:
+Regressive Assimilation → Angleichung des
+vorangehenden an den folgenden Laut
+[fYmpf] (für 5), [baNk]
+Progressive Assimilation → Angleichung des folgenden
+an den vorangehenden Laut (häufig bei /en/)
+[le:bm, re:gN, pakN]
+## F39
+Assimilation
+Bei der vorher gesehenen Ich-Ach-Laut-Alternation
+handelt es sich auch um Assimilation:
+x - Loch, Bach, Kuchen...
+ç - Löcher, Bäche, Bücher, China, echt, Milch...
+Aber: *o:ç, *Oç, *u:ç, *Uç, *a:ç, *aç
+*i:x, *Ix, *yx, *Yx, *e:x, *E:x, *Ex, *øx, *œx
+Nach hinteren Vokalen wird der palatale Frikativ /ç/
+zum velaren Frikativ [x]; der Frikativ wird also nach
+hinteren Vokalen weiter hinten artikuliert.
+Er assimiliert an den vorangehenden Laut, ein Fall
+progressiver Assimilation.
+## F40
+Dissimilation
+Bei der Dissimilation hingegen wird etwas hinzugefügt
+oder verändert.
+Häufig historisch: lat. -alis / aris -Alternation: navis -
+navalis; sol - solaris
+Ein typisches Beispiel für Dissimilation tritt bei der
+Reduplikation auf, so auch im Deutschen:
+wischiwaschi, Krimskrams, Mischmasch, krikelkrakel
+*wischiwischi, *kramskrams, *mischmisch, *krakelkrakel
+Schickimicki, Techtelmechtel, Kuddelmuddel
+*Schickischicki, *Techteltechtel, *Kuddelkuddel
+## F42
+Metathese
+Metathese bezeichnet eine Lautumstellung innerhalb eines
+Wortes.
+Diese kann sich sprachübergreifend zeigen, z.B. bei
+Eigennamen: Roland – Orlando – Ronaldo
+brennen – engl. burn
+s. ebenso Krokodil – span. cocodril
+Metathese ist häufig in der Kindersprache zu beobachten
+und tritt auch bei Legasthenie auf:
+‘Ulrike’ wird realisiert als [u:Kilk@]
+‘Salagne’ für ‘Lasagne’
+## F44
+Auslautverhärtung
+Ein wichtiges Phänomen im Deutschen ist die sog.
+Auslautverhärtung, eine Unterart der Neutralisierung.
+Am Silbenrand werden stimmhafte Obstruenten
+(Plosive, Frikative) stimmlos ausgesprochen.
+Dies führt zu einer Diskrepanz zwischen lautlicher und
+schriftlicher Repräsentation!
+Beispiele: Hund: [hUnt], stimmlose Aussprache des
+alveolaren Plosivs wie in bunt: [bUnt]
+Maus: [maUs]
+doof: [do:f]
+Weg: [ve:k]
+## F45
+Auslautverhärtung
+Aber vergleiche z.B. Hund - Hunde [hUnt - hUnd@]
+Maus - Mäuse: [maUs - mOYz@]
+doof - doofe: [do:f - do:v@]
+Aber: nass - Nässe : [nas - nEs@]
+Grund: Innerhalb eines Wortes bleibt die Stimmhaftigkeit
+bestehen, wenn der Konsonant als Beginn der nächsten
+Silbe fungiert.
+Allerdings eben nicht an Silbenrändern, und damit
+genauso wenig an Worträndern:
+Bündniss - [bYntnIs]
+D.h. stimmhafte Obstruenten gibt es nur im Silbenansatz!
+## F46
+Auslautverhärtung
+Frage: Was ist also das zugrundeliegende Phonem beim
+finalen Laut des Wortes ‘Hund’ ? /d/ oder /t/?
+Das zugrundeliegende Phonem ist /d/!
+Denn der phonologische Prozess der Auslautverhärtung
+führt dazu, dass in bestimmten Kontexten ein
+stimmhafter Obstruent stimmlos ausgesprochen wird.
+Entsprechend ist der stimmhafte Obstruent
+zugrundeliegend. Im (Standard-)Deutschen gibt es keinen
+Prozess, der aus einem stimmlosen einen stimmhaften
+Obstruenten macht!
+Zusammengefasst: Im Wort ‘Hund’ sind [d] und [t]
+Allophone zu dem Phonem /d/.
+## F48
+Was Sie bis jetzt gelernt haben sollten
+Die Unterschiede zwischen Phonetik und Phonologie
+Artikulation
+IPA
+Phon, Phonem, Allophon
+Phonologische Prozesse
+## F49
+Ausblick
+Als nächstes beschäftigen wir uns mit der Silbe sowie dem
+Phänomen der Sonorität.
+Bearbeiten Sie die folgenden Aufgaben.
+## F50
+Aufgabe
+Welche Allophone finden sich in dem Paar Hase - Häschen
+(Diminutivform)? Was ist das zugrundeliegende Phonem?
+Woraus entsteht diese Allophonie?
+Wie ist es bei dem Paar Maus - Mäuse?
+## F51
+Klausuraufgabe
+Die Artikulation welcher Laute geht mit einer Vibration
+der Stimmlippen einher?
+Vokale
+Stimmhafte Frikative
+Stimmlose Frikative
+Stimmlose Plosive
+Stimmhafte Plosive
+
+
+# AUFGABEN ZU PRUEFEN (+ = als richtig markiert)
+[fw1-v3-01] F51 Die Artikulation welcher Laute geht mit einer Vibration der Stimmlippen einher?
+  + Vokale
+  + Stimmhafte Frikative
+  + Stimmhafte Plosive
+  - Stimmlose Frikative
+  - Stimmlose Plosive
+  Erkl: Diese Aufgabe steht als Klausurbeispiel auf der Folie, ohne Lösung. Die Lösung folgt aus Vorlesung 2: Stimmhaft heißt, dass die Stimmlippen vibrieren, und Vokale sind immer stimmhaft.
+
+[fw1-v3-02] F44–46 Vergleiche den Spitznamen „Hansi“ `[hanzi]` mit dem Vornamen „Hans“ `[hans]`. Welche Aussagen treffen zu?
+  + `[s]` ist stimmlos, `[z]` ist stimmhaft.
+  + Das `[s]` in „Hans“ entsteht durch Auslautverhärtung.
+  + `[s]` und `[z]` sind hier Allophone eines zugrundeliegenden `/z/`.
+  - `[s]` und `[z]` sind hier Allophone eines zugrundeliegenden `/s/`.
+  - `[s]` und `[z]` sind glottale Plosive.
+  - `[z]` hat sich im Artikulationsort an das folgende `[i]` angeglichen.
+  Erkl: Aufgabe nach einem alten Klausurbogen. Begründung wie bei Hund und Maus – Mäuse: Am Silbenende wird der stimmhafte Frikativ stimmlos, zugrunde liegt die stimmhafte Variante (eigene Schlussfolgerung aus Folie 44–46).
+
+[fw1-v3-03] F23–26 „Loch“ `[lɔx]` und „Löcher“ `[lœçɐ]`: Welche Aussagen treffen zu?
+  + `[x]` und `[ç]` sind Allophone eines Phonems.
+  + `[x]` steht, weil ein hinterer Vokal vorangeht.
+  + Die beiden Laute sind komplementär verteilt.
+  - `[x]` und `[ç]` bilden hier ein Minimalpaar.
+  - Es handelt sich um freie Allophone.
+  - `[ç]` steht nur nach hinteren Vokalen.
+  Erkl: Der Frikativ richtet sich nach dem vorangehenden Vokal. Die Varianten schließen sich gegenseitig aus, also sind es kontextuelle Allophone.
+
+[fw1-v3-04] F36–38 Jemand spricht „fünf“ als `[fʏmpf]`. Welche Prozesse zeigen sich hier?
+  + Epenthese: Ein `[p]` wird eingefügt.
+  + Regressive Assimilation: Der Nasal gleicht sich dem folgenden Laut an.
+  - Metathese: Zwei Laute tauschen den Platz.
+  - Apokope: Ein Laut fällt am Wortende weg.
+  - Auslautverhärtung: Ein Laut wird stimmlos.
+  Erkl: Zwischen Nasal und Frikativ wird ein Plosiv eingeschoben. Außerdem wird aus `/n/` ein bilabiales `[m]`.
+
+[fw1-v3-05] F34 In schneller Rede wird „gehen“ zu `[geːn]`. Wie heißt dieser Prozess?
+  + Synkope
+  - Apokope
+  - Epenthese
+  - Metathese
+  - Assimilation
+  Erkl: Das Schwa im Wortinneren fällt weg. Die Apokope tilgt dagegen am Wortende.
+
+[fw1-v3-06] F38 „leben“ wird oft `[leːbm̩]` gesprochen. Was ist mit dem Nasal passiert?
+  + Er hat sich dem vorangehenden `[b]` angeglichen (progressive Assimilation).
+  - Er hat sich dem folgenden Laut angeglichen (regressive Assimilation).
+  - Er wurde eingefügt (Epenthese).
+  - Er hat mit dem `[b]` den Platz getauscht (Metathese).
+  - Er wurde stimmlos (Auslautverhärtung).
+  Erkl: Das `/n/` wird nach dem bilabialen `[b]` selbst bilabial. Die Angleichung geht vom vorangehenden Laut aus.
+
+[fw1-v3-07] F44–45 In welchen Wörtern wirkt die Auslautverhärtung?
+  + Weg
+  + Hund
+  + doof
+  - Hunde
+  - Nässe
+  - Mäuse
+  Erkl: Weg `[veːk]`, Hund `[hʊnt]`, doof `[doːf]`. In Hunde und Mäuse steht der Laut im Silbenansatz und bleibt stimmhaft. Nässe hat ohnehin einen stimmlosen Frikativ.
+
+[fw1-v3-08] F46 „Weg“ wird `[veːk]` gesprochen, „Wege“ `[veːgə]`. Welches Phonem liegt dem letzten Laut von „Weg“ zugrunde?
+  + `/g/`, weil nur die Auslautverhärtung aus stimmhaft stimmlos macht.
+  - `/k/`, weil man am Wortende `[k]` hört.
+  - `/g/`, weil das Wort mit g geschrieben wird.
+  - `/k/`, weil `[k]` zwischen Vokalen stimmhaft wird.
+  - `/x/`, weil der Laut velar ist und am Wortende nur [k] hörbar bleibt.
+  Erkl: Zugrunde liegt die stimmhafte Variante. Die Schreibung ist kein Argument, und einen Prozess, der stimmlos zu stimmhaft macht, gibt es im Deutschen nicht.
+
+[fw1-v3-09] F21 Wie prüft man, ob `[n]` und `[l]` im Deutschen zwei Phoneme sind?
+  + Man sucht ein Minimalpaar wie Wand – Wald.
+  - Man misst, ob sie akustisch verschieden sind.
+  - Man prüft, ob sie verschieden geschrieben werden.
+  - Man prüft, ob sie nie in derselben Umgebung stehen.
+  - Man zählt, wie häufig sie vorkommen.
+  Erkl: Entscheidend ist die Bedeutungsunterscheidung. Laute, die nie in derselben Umgebung stehen, wären dagegen Allophone.
+
+[fw1-v3-10] F34–42 Welche Beispiele zeigen eine Metathese?
+  + Roland – Orlando
+  + brennen – engl. burn
+  + „Salagne“ für Lasagne
+  - wischiwaschi
+  - `[nɪç]` für nicht
+  - `[hants]` für Hans
+  Erkl: Bei der Metathese werden Laute umgestellt. Wischiwaschi ist Dissimilation, `[nɪç]` Apokope und `[hants]` Epenthese.
+
+[fw1-v3-11] F40 Es heißt Mischmasch, Krimskrams und wischiwaschi, aber nicht *Mischmisch. Wie heißt dieses Phänomen?
+  + Dissimilation
+  - Assimilation
+  - Metathese
+  - Elision
+  - Neutralisierung
+  Erkl: Bei der Verdopplung wird der Vokal verändert, damit sich die Teile unterscheiden.
+
+[fw1-v3-12] F50 (Lösung in V4, F7) „Maus“ `[maʊs]` und „Mäuse“ `[mɔʏzə]`: Welche Aussagen treffen zu?
+  + Zugrunde liegt das Phonem `/z/`.
+  + Das `[s]` in „Maus“ steht am Silbenrand.
+  + In „Mäuse“ steht der Frikativ im Silbenansatz.
+  - Zugrunde liegt `/s/`, das zwischen Vokalen stimmhaft wird.
+  - `[s]` und `[z]` sind hier freie Allophone.
+  Erkl: Die Lösung steht im Rückblick von Vorlesung 4: Zugrunde liegt jeweils `/z/`, das `[s]` entsteht durch Auslautverhärtung am Silbenrand.
+
+[fw1-v3-z10] F14 Was ist der Unterschied zwischen Phon und Phonem?
+  + Phon: kleinste im Sprachschall unterscheidbare Einheit; Phonem: kleinste bedeutungsunterscheidende Einheit (abstrakte Klasse von Phonen)
+  - Phon ist abstrakt, Phonem ein konkreter Laut; Phon ist bedeutungsunterscheidend, Phonem nicht
+  - Beide sind identisch: Phon und Phonem bezeichnen jeweils die kleinste Einheit des Sprachschalls, die sich in allen Sprachen gleich verhält
+  - Phon ist ein Buchstabe der Schrift, Phonem ein Wort der gesprochenen Sprache mit eigener Bedeutung
+  Erkl: Folien 14, 20.
+
+[fw1-v3-z11] F19 Wie werden Phoneme und Phone notiert?
+  + Phoneme in Schrägstrichen /b/, Phone in eckigen Klammern [b]
+  - Phoneme in eckigen Klammern [b], Phone in Schrägstrichen /b/
+  - Beide in spitzen Klammern <b>, wie Grapheme
+  - Beide in runden Klammern (b), wie Einschübe
+  Erkl: Folie 19.
+
+[fw1-v3-z12] F21 Welches Verfahren zeigt, ob ein Laut ein Phonem ist?
+  + Minimalpaare (z. B. Dichter – Richter, Wald – Wand)
+  - Silbenzählung in Wörtern wie Dichter und Richter
+  - Lautstärkemessung bei Wörtern wie Wald und Wand
+  - Schreibvergleich von Wörtern wie Dichter und Richter
+  Erkl: Folie 21: Der Austausch eines Phonems ändert die Bedeutung.
+
+[fw1-v3-z13] F15 Was zeigt das Beispiel Kuh [k] – Kiel [kʰ]?
+  + Objektiv verschiedene Phone (aspiriert/nicht aspiriert), die zum selben Phonem gehören
+  - Zwei verschiedene Phoneme, weil sich die Aussprache von [k] und [kʰ] bedeutungsunterscheidend auswirkt
+  - Eine Elision, bei der ein Laut vor dem Vokal im schnellen Sprechen ausfällt und nicht mehr hörbar ist
+  - Eine Assimilation, bei der sich [k] an den folgenden Vokal im Artikulationsort angleicht und aspiriert wird
+  Erkl: Folie 15.
+
+[fw1-v3-z14] F16 Was zeigt /ç/ – [ç, x, χ, ʃ, kʰ] (China, Macht, Kuchen)?
+  + Ein Phonem kann mehreren Phonen entsprechen
+  - Ein Phon entspricht genau mehreren Phonemen gleichzeitig
+  - Phone sind bedeutungsunterscheidend
+  - Es gibt kein Phonem /ç/
+  Erkl: Folie 16; umgekehrt kann [k] mehreren Phonemen zugrunde liegen (Sack, Prag, China; Folie 17).
+
+[fw1-v3-z15] F23 Was sind Allophone?
+  + Verschiedene Realisierungen eines Phonems, die keine Bedeutung unterscheiden
+  - Verschiedene Phoneme mit gleicher Bedeutung, die in allen Kontexten austauschbar sind
+  - Zwei Wörter mit gleichem Klang und verschiedener Bedeutung (Homophone)
+  - Silben mit gleichem Nukleus und verschiedenem Ansatz, die sich reimen
+  Erkl: Folie 23.
+
+[fw1-v3-z16] F25 Was bedeutet komplementäre Distribution beim Ich- und Ach-Laut?
+  + [x] erscheint nach hinteren Vokalen, [ç] nach vorderen Vokalen und Konsonanten; nie gleichzeitig
+  - [x] erscheint nach vorderen Vokalen, [ç] nach hinteren Vokalen und Konsonanten; nie gleichzeitig
+  - Beide erscheinen im gleichen Kontext und stehen in freier Variation zueinander
+  - [ç] steht nur am Wortanfang, [x] steht nur am Wortende; beide sind unabhängig
+  Erkl: Folien 25–26 (Spider-Man-Vergleich).
+
+[fw1-v3-z17] F26 Was ist der Unterschied zwischen freier und kontextueller (kombinatorischer) Allophonie?
+  + Frei: Varianten sind unabhängig vom Kontext austauschbar (z. B. Zungen-r/Zäpfchen-r); kontextuell: Variante hängt von der Umgebung ab (Ich-/Ach-Laut)
+  - Frei: Varianten unterscheiden Bedeutungen (z. B. Dichter/Richter); kontextuell: Varianten unterscheiden keine
+  - Frei: Die Variante hängt von der lautlichen Umgebung ab (Ich-/Ach-Laut); kontextuell: Varianten sind unabhängig vom Kontext beliebig austauschbar (Zungen-r/Zäpfchen-r)
+  - Es gibt keinen Unterschied: beide Begriffe bezeichnen Varianten, die in jedem Kontext frei austauschbar sind
+  Erkl: Folien 15, 26.
+
+[fw1-v3-z18] F34 Was ist Elision?
+  + Tilgung von Segmenten (Synkope, Apokope)
+  - Einfügung von Segmenten (Epenthese)
+  - Umstellung von Segmenten (Metathese)
+  - Angleichung von Segmenten (Assimilation)
+  Erkl: Folien 32, 34.
+
+[fw1-v3-z19] F36 Was ist Epenthese?
+  + Einfügung von Stütz-Konsonanten oder -Vokalen, z. B. der glottale Plosiv in [ʔuːtə]
+  - Tilgung von Lauten, z. B. der Schwa-Ausfall in unbetonten Silben wie [haːbm̩] für „haben“
+  - Angleichung von Lauten, bei der ein Laut einem Nachbarlaut ähnlicher wird, z. B. [m] vor [p]
+  - Umstellung von Lauten im Wort, z. B. „Spaghetti“ zu „Pasketti“ in der Kindersprache
+  Erkl: Folie 36.
+
+[fw1-v3-z20] F38 Was ist Assimilation?
+  + Angleichung eines Lautes an seine Umgebung, vor allem im Artikulationsort
+  - Einfügung eines Lautes zur Erleichterung der Aussprache, vor allem im Silbenauslaut
+  - Tilgung eines Lautes in schneller Rede, vor allem im Wortinneren bei unbetonten Silben
+  - Umstellung zweier Laute innerhalb eines Wortes, vor allem bei Liquiden und Nasalen
+  Erkl: Folie 38: Richtung: progressiv oder regressiv.
+
+[fw1-v3-z21] F40 Was ist Dissimilation?
+  + Veränderung zur Unähnlichkeit zwischen Lauten, z. B. historisch lat. -alis/-aris
+  - Angleichung benachbarter Laute aneinander, z. B. Assimilation von /n/ vor /p/ zu [m] in „Anpfiff“
+  - Umstellung der Reihenfolge von Lauten im Wort, z. B. „Spaghetti“ zu „Pasketti“ in Kinderaussprache
+  - Tilgung eines Lautes, z. B. der Schwa-Ausfall in „haben“ zu [haːbm̩]
+  Erkl: Folie 40.
+
+[fw1-v3-z22] F42 Was ist Metathese?
+  + Lautumstellung innerhalb eines Wortes (z. B. Roland – Orlando, brennen – engl. burn)
+  - Hinzufügen eines Lautes innerhalb eines Wortes (z. B. Stütz-Vokal oder -Konsonant im Silbenauslaut)
+  - Tilgung eines Lautes am Wortende (z. B. Schwa-Ausfall in der Endsilbe wie bei „haben“)
+  - Wechsel der Betonung innerhalb eines Wortes (z. B. Haupt- und Nebenakzent vertauscht)
+  Erkl: Folie 42.
+
+[fw1-v3-z23] F44 Was ist Auslautverhärtung?
+  + Stimmhafte Obstruenten werden am Silbenrand stimmlos ausgesprochen (Hund [hʊnt])
+  - Stimmlose Obstruenten werden am Silbenrand stimmhaft ausgesprochen (Rad [ʁaːd])
+  - Lange Vokale werden am Silbenrand gekürzt ausgesprochen (Hund [hʊnt] als [hʊn])
+  - Obstruenten werden am Silbenrand getilgt und nicht mehr gesprochen (Hund [hʊn])
+  Erkl: Folie 44: eine Unterart der Neutralisierung.
+
+[fw1-v3-z24] F46 Warum bleibt in „Hund – Hunde“ [hʊnt – hʊndə] das zugrundeliegende Phonem /d/?
+  + Im Plural steht /d/ im Silbenansatz und bleibt stimmhaft; im Auslaut wird es verhärtet
+  - Weil /t/ zugrunde liegt und im Plural zwischen Vokalen stimmhaft wird
+  - Weil der Plural ein anderes Wort ist und ein eigenes Phonem /d/ besitzt
+  - Weil im Plural Auslautverhärtung wirkt und /d/ deshalb in allen Formen stimmlos ist
+  Erkl: Folien 45–46.
+
+[fw1-v3-z25] F45 Warum wird „nass – Nässe“ [nas – nɛsə] nicht stimmhaft?
+  + Das /s/ ist hier zugrundeliegend stimmlos; Auslautverhärtung ist nicht im Spiel
+  - Es gilt Auslautverhärtung, die das /s/ in der Flexionsform [nɛsə] wieder stimmhaft macht
+  - Es liegt Elision vor, bei der das stimmhafte /z/ im Wortinneren ausgefallen ist
+  - Es liegt Epenthese vor, durch die ein Stützvokal vor dem /s/ eingefügt wurde
+  Erkl: Folie 45: Maus – Mäuse dagegen [maʊs – mɔʏzə].

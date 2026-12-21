@@ -1,0 +1,604 @@
+# FOLIEN
+## F1
+Einführung in die Sprachwissenschaft
+Viktor Köhlich
+koehlich@em.uni-frankfurt.de
+Sitzung 4: Phonologie II
+02.11.2026/04.11.2026
+## F2
+1 Rückblick
+2 Silbe
+Allgemein
+Anwendung
+Regeln
+3 Fragen der Phonologie
+Sonorität
+Komplexität
+4 Weiteres
+Ambisyllabizität
+Andere Sprachen
+5 Ausblick
+## F4
+Was bisher geschah
+Artikulatorische Phonetik
+Unterschied Phon - Phonem
+Phonologische Prozesse
+## F5
+Phon und Phonem
+Worin besteht der Unterschied zwischen Phon und
+Phonem? Wie werden beide Konzepte im Schriftbild
+dargestellt?
+Was sind Allophone? Nennen Sie ein Beispiel für freie und
+kontextuelle Allophonie im Deutschen!
+## F6
+Aufgabe
+Welche Allophone finden sich in dem Paar Hase - Häschen
+(Diminutivform)? Was ist das zugrundeliegende Phonem?
+Woraus entsteht diese Allophonie?
+Wie ist es bei dem Paar Maus - Mäuse?
+## F7
+Lösung
+Das zugrundeliegende Phonem ist jeweils /z/.
+Das Phon [s] in Maus und Häschen kommt jeweils durch
+Auslautverhärtung zustande.
+Hierbei ist wichtig zu verstehen, dass das
+zugrundeliegende Phonem jeweils die stimmhafte Variante
+ist.
+Denn die Auslautverhärtung ist der relevante
+phonologische Prozess, der aus stimmhaften Obstruenten
+stimmlose macht, und zwar am Silbenrand.
+## F8
+Klausuraufgabe
+Die Artikulation welcher Laute geht mit einer Vibration
+der Stimmlippen einher?
+Vokale
+Stimmhafte Frikative
+Stimmlose Frikative
+Stimmlose Plosive
+Stimmhafte Plosive
+## F9
+Heute:
+Silbe
+Fragen der Phonologie
+Basierend auf: Drügh (2012)
+## F12
+Suprasegmentalia / Prosodie
+Wir haben gelernt, dass es stimmhafte Obstruenten nur
+im Silbenansatz gibt. Die Auslautverhärtung findet dafür
+am Silbenende statt.
+Mund - (des) Mundes - Mund(art) [mUnt - mUnd@s -
+mUnt]
+Hier bildet die prosodische Struktur (Betonung) Domänen
+für phonologische Beschränkungen oder Regeln. Sie muss
+daher Teil der phonologischen Repräsentation sein.
+Aber was ist eigentlich die Silbe?
+## F13
+Die Silbe
+Die Silbe wird üblicherweise als die kleinste
+suprasegmentale Sprecheinheit definiert (aber s.u.).
+Eine Silbe besteht mindestens aus einem Silbenkern, auch
+Nukleus genannt - i.d.R ein Vokal.
+Die zweiten Silben in Bea [be:.a] und Theo [te:.o]
+bestehen nur aus einem vokalischen Nukleus.
+## F14
+Die Silbe
+In den allermeisten Fällen haben Silben auch einen
+Ansatz (auch: Onset/Kopf/Anfangsrand), dieser kann
+auch komplex sein.
+Jedes Wort hat mindestens einen Ansatz! aber, Uhr,
+schlank, Pflicht [Pa:.b5, Pu:5, SlaNk, pflIçt]
+“
+Schließlich haben viele Silben einen Endrand, die Koda,
+welche auch komplex sein kann.
+Tag, Rumpf, Quark [ta:k, KUmpf, kvaKk]
+Nukleus und Koda bilden den Reim.
+## F15
+Konstituenten der Silbe
+σ
+Ansatz Nukleus Koda
+## F16
+Silbenstruktur
+Aus: Busch/Stenschke (2018)
+## F17
+Konstituenten der Silbe
+Dies führt dazu, dass sich viele Wörter reimen.
+Saum, Raum, Baum, kaum, Flaum
+Rind, Kind, Wind, geschwind
+Dies zeigt eine wichtige Abhängigkeit von Nukleus und
+Koda (nicht aber von Ansatz und Nukleus) - mehr dazu
+gleich.
+## F18
+Konstituenten der Silbe
+σ
+Ansatz Reim
+Nukleus Koda
+σ (Sigma) als Repräsentation der Silbe
+## F20
+Konstituenten der Silbe
+Bahn – Bann
+σ
+Ansatz Reim
+b Nukleus Koda
+a : n
+σ
+Ansatz Reim
+b Nukleus Koda
+a n 20 / 55
+## F21
+Konstituenten der Silbe
+lau; Kuh
+σ
+Ansatz Reim
+l Nukleus Koda
+a u
+“
+σ
+Ansatz Reim
+k Nukleus Koda
+u : 21 / 55
+## F22
+Konstituenten der Silbe
+Buch; Bucht
+σ
+Ansatz Reim
+b Nukleus Koda
+u : x
+σ
+Ansatz Reim
+b Nukleus Koda
+U x t 22 / 55
+## F23
+Komplexe Koda
+σ
+Ansatz Reim
+h Nukleus Koda
+a n f
+σ
+Ansatz Reim
+K Nukleus Koda
+U m pf
+## F24
+Übungen
+Segmentieren Sie die Silbenstruktur für die
+Wörter/Wortteile Ruf, rauf, raff
+## F25
+Übungen
+σ
+Ansatz Reim
+K Nukleus Koda
+u : f
+σ
+Ansatz Reim
+K Nukleus Koda
+a u f
+“
+## F26
+Übungen
+σ
+Ansatz Reim
+K Nukleus Koda
+a f
+## F28
+Komplexe Koda
+Silben mit komplexer Koda verlangen einen einfachen
+Nukleus (ungespannter Kurzvokal)!
+Silben mit komplexem Nukleus verlangen keine oder
+maximal eine einfache Koda!
+*σ *σ
+Ansatz Reim Ansatz Reim
+h Nukleus Koda K Nukleus Koda
+a : n f u : m pf
+## F29
+Komplexe Koda
+*σ *σ
+Ansatz Reim Ansatz Reim
+h Nukleus Koda K Nukleus Koda
+a : n f u : m pf
+Ausnahme: koronale Obstruenten ([s,t]) dürfen im Reim von
+überkomplexen Silben stehen: Mond [mo:nt], Haupt [haUpt],
+Jagd [ja:kt], Obst [Po:pst];
+gilt oft für flektierte Wörter: (des) Arzts [Pa:Ktsts]; (du)
+steigst [StaIkst]
+## F30
+Silbenstruktur
+Silben sollen einen Ansatz haben, das Prinzip der
+Ansatzmaximierung:
+Glottalverschluss im Deutschen (beachten)
+Liaison im Frz. (l’ami)
+Assimilation/Resyllabifizierung: ve:k - ve:.g@, *ve:g.@
+Ebenso werden komplexe Ansätze gegenüber Szenarien
+mit einfacher Koda + einfachem Ansatz oft bevorzugt:
+Matrose: ma.tKo:.z@, *mat.Ko:.z@
+Die einzige Ausnahme, die einzigen Fälle von ansatzlosen
+Silben, wären die zweiten Silben bei Eigennamen wie Bea
+und Theo.
+## F33
+Sonoritätsabfolgebeschränkung
+Eine weitere Frage, mit der sich die Phonologie
+beschäftigt, ist die Generalisierung über Segmentabfolgen
+in der Silbe.
+Der Nukleus ist das sonorste (das schwingendste)
+Element, daher nennt man ihn auch Silbengipfel; zu den
+Silbenrändern fällt die Sonorität ab.
+Anders gesagt: Zunahme der Sonorität von den
+Silbenrändern Richtung Nukleus.
+Der Nukleus enthält meist einen Vokal, die Silbenränder
+(Ansatz und Koda) sind mit Konsonanten besetzt.
+## F34
+Sonoritätshierarchie
+Vokale  Liquide  Nasale  Frikative  Plosive
+Die sog. Sonoritätshierarchie gibt an, welche Laute am
+sonorsten sind.
+Somit lassen sich Vorhersagen über mögliche und
+unmögliche Silben im Deutschen treffen.
+## F36
+Komplexe Ansätze
+Erlaubte komplexe Ansätze:
+Obstruent-Sonorant (zunehmende Sonorität Richtung
+Nukleus): Blau, Brief, Plastik, Prunk, dringend, Traum,
+Glanz, grau, Klatsch, Flasche, frisch, Pflaume, Pfund,
+schmollen, Schnuller, schlau, Strumpf,
+Plosiv + Nasal selten: kn - knapp, Knatsch; gn - gnädig
+(bei Fremdwörtern: pn - Pneu)
+Aber nicht erlaubt sind *dl, *tl
+Ebensowenig zeigt das Deutsche Kombinationen von
+dorsalem Frikativ + Sonorant: *sn, *sl, *sm, *fn, *fm
+(aber engl. Smartphone; Snack)
+## F37
+Komplexe Ansätze
+Kombinationen von Obstruenten:
+Plosiv-Frikativ (zunehmende Sonorität Richtung Nukleus;
+unproblematisch)
+pf - Pfau; ps - Psychologie; (pS - Pschorr);
+ts - Zunder, Zuber;
+kf - Qual; ks - Xaver; (dZ - Dschungel)
+alle anderen Plosiv-Frikativ-Abfolgen mit stimmhaften
+Obstruenten sind nicht attestiert
+Frikativ-Plosiv: abnehmende Sonorität Richtung Nukleus,
+daher eigentlich nicht erlaubt; nur mit [s/S]) möglich
+sk - Skat, Skelett; st - Stil;
+Sp - Spiel; St - Steuer; (Sk - Schkeuditz)
+## F38
+Komplexe Kodas
+Bei den erlaubten komplexen Kodas ist es eben anders
+rum:
+Sonorant - Obstruent unproblematisch: stark, derb,
+Alk, Berg, Alb, Bank, Lump, Sumpf, Ralf, Wurf, Hanf,
+Mönch, Bank, halb
+Hier auch: Liquid - Nasal: Wurm, Halm, Film, Harn
+D.h. → In der Koda: Liquid vor Nasal vor Obstruent. Stl.
+koronale Obstruenten beliebig.
+## F39
+Komplexe Kodas
+Ebenso unproblematisch in der Koda ist die Abfolge
+Frikativ-Plosiv
+ft - Haft; xt - acht; st - Ast, Mist;
+ks - Max;
+Aber im Deutschen i.d.R. nicht *fk, *sk - (aber engl. disk, ask,
+deutsch: grotesk)
+sowie *fp, *sp - (aber engl. wasp, crisp) und *Sp,*Sk
+Weiterhin erscheinen dorsale Frikative nicht in komplexer Koda
+nach Plosiv (vgl. franz. autre [o:tK] andere(r)‘)
+’
+## F40
+Affrikaten
+Vokale  Liquide  Nasale  Frikative  Plosive
+Einige Plosiv-Frikativ-Kombinationen sind erlaubt: ps -
+Raps; pS - hübsch.
+Ebenso: [pf, ts, tS] (Topf, Hatz, Matsch...). Diese
+Plosiv-Frikativ-Kombinationen bezeichnet man auch als
+Affrikaten.
+Affrikaten (Singular: die Afrikate) sind homorgan (mit
+demselben Artikulator) gebildete Plosiv-Frikativ-Abfolgen.
+Sie können sowohl im Silbenansatz, als auch in der Koda
+vorkommen.
+In der Koda würden sie die
+Sonoritätsabfolgebeschränkung verletzen! →
+entsprechend werden Affrikaten in manchen Darstellungen
+als ein Segment gewertet (umstritten!!)
+## F41
+Konsonanten
+## F42
+Anwendung
+Warum gibt es Silben wie [.amt.] und [.alm.], aber nicht
+[.atm.] und [.haml.]?
+[.amt.] und [.alm.] entsprechen der
+Sonoritätsabfolgebeschränkung, [.atm.] und [.aml.] nicht.
+Die Sonorität müsste abnehmen.
+Vokale  Liquide  Nasale  Frikative  Plosive
+## F45
+Ambilsyllabizität
+Manchmal ist es schwer, die Silbengrenze festzustellen.
+Vergleiche: Kippe - [kIp@]; Kiepe - [ki:p@]
+## F46
+Ambilsyllabizität
+Sprecherintuition: /p/ in Kippe ist gleichzeitig Koda der
+ersten und Ansatz der zweiten Silbe. Aber Achtung: es
+handelt sich nicht um eine Geminate wie in ital. città
+Stadt‘.
+’
+/p/ ist hier ein Silbengelenk, da es Auswirkung auf zwei
+Silben hat.
+Daraus kann gefolgert werden: Betonte Silben müssen
+mindestens zwei Reimpositionen besetzen: Langvokal oder
+Kurzvokal mit Koda.
+Außerdem: Silbengrenzen müssen nicht unbedingt
+zwischen Segmentgrenzen stehen!
+## F48
+Hawaiianisch
+In vielen Sprachen ist die Struktur der Silbe massiv
+beschränkt.
+Manche Sprachen erlauben keine Koda, z.B. das
+Hawaiianische:
+engl. ticket → haw.: kikiki
+market → makeke
+## F49
+Japanisch
+Das Japanische erlaubt (bis auf die Ausnahme /n/ sowie
+Konsonantenverdoppelung (= Gemination)) keine Kodas.
+Das führt zu regelmäßigen KV, V oder KVV-Silben.
+Dadurch kommt es zu kreativen Anpassungen von
+Fremdwörtern, z.B. Starbucks → jap. sutābakkusu
+Oft wird der Vokal /u/ eingefügt, um eine konsonantische
+Koda zu vermeiden und ein neues Segment (eine neue
+Silbe, aber s. u.) einzubauen.
+Wie nennt sich dieser Prozess?
+Dabei handelt es sich um eine Epenthese, die Einfügung
+eines Stützvokals!
+## F50
+Japanisch
+Weiterhin interessant: Für das Japanische (und andere
+Sprachen) wird statt der Silbe die Mora als kleinste
+prosodische Einheit herangezogen.
+Die Idee (aus der Musik) ist, dass jede Mora gleich lang
+ist. Es gibt keine komplexen und einfachen Moren (oder:
+Morae).
+Gespannte Vokale und konsonantische Geminaten werden
+damit aufgebrochen.
+Vgl. jap. kekkon Hochzeit’, 2 Silben, aber 4 Moren:
+’
+ke-k-ko-n
+## F51
+Vokalharmonie
+Manche Sprachen, z.B. das Türkische, zeigen sog.
+Vokalharmonie. Dies ist eine Domäne für phonologische
+Prozesse.
+Dies sieht man u.a. bei der Pluralbildung.
+Vgl. tür. /dal/ - /dallar/ Zweig’ - ,Zweige‘
+’
+Aber /diS/ - /diSler/ Zahn’ - ,Zähne‘
+’
+Die Pluralendung /lar/ erscheint nach hinteren Vokalen,
+die Pluralendung /ler/ nach vorderen Vokalen.
+## F53
+Was Sie bis jetzt gelernt haben sollten
+Die Unterschiede zwischen Phonetik und Phonologie
+Klassifikation von Lauten un IPA
+Phon, Phonem, Allophon
+Phonologische Prozesse
+Die Silbe
+Regeln der Sonorität
+## F54
+Ausblick
+Als nächstes beschäftigen wir uns mit dem Thema
+Sprache und Schrift.
+Wiederholen Sie die Themen Phonetik und Phonologie
+am besten zusammen.
+Bearbeiten Sie die folgenden Aufgaben.
+## F55
+Aufgabe
+Stellen Sie die Silbenstruktur für die folgenden Wörter
+dar: Bus, Beet, Bett, grau, Anfang
+Geben Sie für die folgenden Fantasiewörter an, ob es sich
+hierbei um mögliche Wörter des Deutschen handeln
+könnte und wenn ja/nein, warum (nicht): Tumpf, Bmakf,
+Pfimp, Fpim, Kanl
+
+
+# AUFGABEN ZU PRUEFEN (+ = als richtig markiert)
+[fw1-v4-01] F14, 28, 34 Kreuzen Sie alle Aussagen an, die für die Silbenstruktur des Wortes „Film“ `[fɪlm]` zutreffen.
+  + Der Nukleus enthält einen Kurzvokal.
+  + Der Silbenreim enthält den Vokal im Nukleus und eine doppelt besetzte Koda.
+  + Die Sonorität der Laute `[l]` und `[m]` in der Koda ist höher als die des Frikativs im Ansatz.
+  - Das Wort ist zweisilbig.
+  - Der Ansatz enthält den Konsonanten `[f]` und den Vokal.
+  - Der Silbenreim enthält vier Einzellaute (Phone).
+  Erkl: Aufgabe von einem alten Klausurbogen, gelöst nach den Folien: einsilbig, Ansatz `[f]`, Reim `[ɪlm]` (drei Laute) mit Kurzvokal und komplexer Koda. Liquide und Nasale sind sonorer als Frikative.
+
+[fw1-v4-02] F55 (Lösung in V5, F10) Welche Fantasiewörter könnten mögliche Wörter des Deutschen sein?
+  + Tumpf
+  + Pfimp
+  - Bmakf
+  - Fpim
+  - Kanl
+  Erkl: Tumpf und Pfimp halten die Sonoritätsabfolge ein. *Bmakf und *Fpim haben unmögliche Ansätze, *Kanl eine Koda, in der die Sonorität wieder steigt.
+
+[fw1-v4-03] F42 Warum gibt es Silben wie `[amt]` und `[alm]`, aber nicht `[atm]` und `[aml]`?
+  + In der Koda muss die Sonorität vom Nukleus weg abnehmen, bei `[tm]` und `[ml]` stiege sie wieder.
+  - In der Koda dürfen höchstens zwei Konsonanten stehen, ganz egal in welcher Reihenfolge.
+  - Nach einem ungespannten Kurzvokal darf in der Koda grundsätzlich kein Nasal stehen.
+  - `[t]` und `[m]` werden am selben Artikulationsort gebildet und schließen sich deshalb aus.
+  - Durch die Auslautverhärtung würde `[m]` am Silbenende stimmlos und kaum hörbar.
+  Erkl: Vokale > Liquide > Nasale > Frikative > Plosive. In der Koda muss die Sonorität abnehmen: `[m]` vor `[t]` geht, `[t]` vor `[m]` nicht.
+
+[fw1-v4-04] F45–46 Vergleichen Sie „Kippe“ `[kɪpə]` und „Kiepe“ `[kiːpə]`. Welche Aussagen treffen zu?
+  + In „Kippe“ ist `[p]` ein Silbengelenk.
+  + In „Kippe“ gehört `[p]` zugleich zur Koda der ersten und zum Ansatz der zweiten Silbe.
+  - In „Kippe“ wird `[p]` doppelt artikuliert, wie in ital. città.
+  - In „Kiepe“ ist `[p]` ebenfalls ambisyllabisch.
+  - Silbengrenzen liegen immer genau zwischen zwei Segmenten.
+  Erkl: Die betonte erste Silbe von Kippe braucht neben dem Kurzvokal eine Koda, deshalb gehört `[p]` zu beiden Silben. In Kiepe füllt der Langvokal den Reim (eigene Schlussfolgerung aus Folie 46).
+
+[fw1-v4-05] F30 Warum wird „Matrose“ als `[ma.tʁoː.zə]` und nicht als `[mat.ʁoː.zə]` silbifiziert?
+  + Ansatzmaximierung: Ein komplexer Ansatz wird einfacher Koda plus einfachem Ansatz vorgezogen.
+  - Sonorität: `[t]` darf im Deutschen grundsätzlich nicht in der Koda einer betonten Silbe stehen.
+  - Auslautverhärtung: `[t]` am Silbenende würde stimmhaft werden und das Wort verändern.
+  - Ambisyllabizität: `[t]` ist ein Silbengelenk und gehört deshalb allein zur zweiten Silbe.
+  Erkl: Das ist das Beispiel der Vorlesung für die Ansatzmaximierung. `[t]` darf sehr wohl in der Koda stehen (Mond, Haft).
+
+[fw1-v4-06] F28–29 Welche Aussagen zu „Hanf“ `[hanf]`, „Rumpf“ `[ʁʊmpf]` und „Mond“ `[moːnt]` treffen zu?
+  + „Hanf“ hat eine komplexe Koda und deshalb einen Kurzvokal.
+  + „Mond“ ist eine erlaubte Ausnahme, weil `[t]` ein koronaler Obstruent ist.
+  - „Rumpf“ verstößt gegen die Silbenregeln, weil die Koda drei Laute hat.
+  - *`[haːnf]` wäre ebenfalls ein mögliches Wort des Deutschen.
+  - Silben mit Langvokal haben im Deutschen nie eine Koda.
+  Erkl: Komplexe Koda verlangt einen Kurzvokal (Hanf, Rumpf). Nach Langvokal ist höchstens eine einfache Koda erlaubt, plus koronale Obstruenten wie in Mond.
+
+[fw1-v4-07] F36–37 Welche Konsonantenfolgen sind im Deutschen als komplexer Ansatz erlaubt?
+  + `[bl]` wie in Blau
+  + `[ʃt]` wie in Steuer
+  + `[kn]` wie in knapp
+  - `[tl]`
+  - `[sn]`
+  - `[fn]`
+  Erkl: Obstruent + Sonorant ist der Normalfall, Plosiv + Nasal selten, Frikativ + Plosiv nur mit `[s]`/`[ʃ]`. *tl, *sn und *fn gibt es nicht.
+
+[fw1-v4-08] F40 Welche Aussagen zu Affrikaten treffen zu?
+  + Sie sind homorgan gebildete Plosiv-Frikativ-Abfolgen wie `[pf]` oder `[ts]`.
+  + Sie können im Ansatz und in der Koda vorkommen.
+  + In der Koda würden sie eigentlich die Sonoritätsabfolge verletzen.
+  - Sie bestehen aus Frikativ und Plosiv in dieser Reihenfolge.
+  - Dass sie ein einziges Segment sind, ist in der Forschung unumstritten.
+  Erkl: Erst Plosiv, dann Frikativ, am selben Ort gebildet. Weil sie in der Koda die Sonoritätsabfolge verletzen würden, werten manche sie als ein Segment, das ist umstritten.
+
+[fw1-v4-09] F49 Im Japanischen wird „Starbucks“ zu sutābakkusu. Welche Aussagen treffen zu?
+  + Die eingefügten Vokale vermeiden konsonantische Kodas.
+  + Das Einfügen eines Stützvokals ist eine Epenthese.
+  - Das Japanische erlaubt beliebig komplexe Kodas.
+  - Es handelt sich um Vokalharmonie.
+  - Es handelt sich um eine Metathese.
+  Erkl: Japanisch erlaubt außer `/n/` und Geminaten keine Kodas, deshalb wird oft `/u/` eingefügt. Das Einfügen eines Lauts ist eine Epenthese.
+
+[fw1-v4-10] F50 Wie viele Silben und wie viele Moren hat das japanische Wort kekkon?
+  + 2 Silben, 4 Moren
+  - 4 Silben, 2 Moren
+  - 2 Silben, 2 Moren
+  - 3 Silben, 4 Moren
+  Erkl: ke-k-ko-n: Jede Mora ist gleich lang. Geminaten und Kodas zählen als eigene Moren.
+
+[fw1-v4-11] F51 Türkisch: dal – dallar (Zweig – Zweige), diş – dişler (Zahn – Zähne). Was zeigt sich hier?
+  + Vokalharmonie: Die Pluralendung richtet sich nach dem Vokal des Stamms.
+  - Auslautverhärtung: Die Endung wird am Wortende stimmlos gesprochen.
+  - Epenthese: In den Plural wird ein Stützvokal eingefügt, der sich anpasst.
+  - Freie Allophonie: -lar und -ler sind beliebig austauschbar.
+  Erkl: Nach hinteren Vokalen steht -lar, nach vorderen -ler. Die Varianten sind nicht frei austauschbar.
+
+[fw1-v4-12] F14, 17 Saum, Raum und Baum reimen sich. Welche Teile der Silbe stimmen dabei überein?
+  + Nukleus und Koda
+  - Ansatz und Nukleus
+  - Nur der Ansatz
+  - Nur die Koda
+  Erkl: Nukleus und Koda bilden den Reim. Der Ansatz kann wechseln.
+
+[fw1-v4-13] F13–14, 30, 33 Welche Aussagen über die Silbe treffen zu?
+  + Jede Silbe hat mindestens einen Nukleus.
+  + Nukleus und Koda bilden zusammen den Reim.
+  - Jede Silbe hat eine Koda.
+  - Der Ansatz ist das sonorste Element der Silbe.
+  - Silben ohne Ansatz sind im Deutschen der Normalfall.
+  Erkl: Pflicht ist nur der Nukleus, er ist auch der Silbengipfel. Ansatzlose Silben gibt es im Deutschen fast nur in Namen wie Bea und Theo.
+
+[fw1-v4-z10] F18 Aus welchen Konstituenten besteht eine Silbe?
+  + Ansatz (Onset) und Reim, der Reim aus Nukleus und Koda
+  - Anlaut, Auslaut und Inlaut, wobei der Inlaut den Kern bildet
+  - Kopf, Rumpf und Fuß, wobei der Rumpf den Silbenkern trägt
+  - Onset, Nukleus und Koda als drei gleichrangige Teile ohne Reim
+  Erkl: Folien 14–18: Der Nukleus ist obligatorisch, Ansatz und Koda sind optional bzw. meist vorhanden.
+
+[fw1-v4-z11] F13 Welche Silbenbestandteile sind in „Bea“ [beː.a] in der zweiten Silbe vorhanden?
+  + Nur ein vokalischer Nukleus
+  - Ansatz und Nukleus
+  - Nur eine Koda
+  - Ansatz, Nukleus und Koda
+  Erkl: Folie 13: Jede Silbe hat mindestens einen Nukleus (i. d. R. ein Vokal).
+
+[fw1-v4-z12] F17 Warum reimen sich Saum, Raum, Baum, kaum?
+  + Nukleus und Koda (also der Reim) stimmen überein
+  - Der Ansatz stimmt überein
+  - Alle haben dieselbe Koda, aber verschiedene Nuklei
+  - Sie haben dieselbe Silbenzahl, aber keine Gemeinsamkeit
+  Erkl: Folie 17: Nukleus und Koda sind voneinander abhängig, Ansatz und Nukleus nicht.
+
+[fw1-v4-z13] F28 Was gilt für Silben mit komplexer Koda (z. B. „Hanf“, „Rumpf“)?
+  + Sie verlangen einen einfachen Nukleus (ungespannten Kurzvokal)
+  - Sie verlangen einen Langvokal als Nukleus (gespannter Vokal)
+  - Sie verlangen einen Diphthong als Nukleus (zwei Vokale)
+  - Der Nukleus ist beliebig, die Länge des Vokals spielt keine Rolle
+  Erkl: Folie 28; *[haːnf] und *[ruːmpf] gibt es nicht.
+
+[fw1-v4-z14] F29 Welche Ausnahme gilt für „überkomplexe“ Silben wie Mond [moːnt] oder Obst?
+  + Koronale Obstruenten ([s], [t]) dürfen zusätzlich im Reim stehen
+  - Alle Plosive dürfen zusätzlich im Reim stehen, auch labiale und velare
+  - Nur Nasale dürfen zusätzlich im Reim stehen, z. B. [m] oder [n]
+  - Es gibt keine Ausnahme: Der Reim darf nie mehr als zwei Konsonanten tragen
+  Erkl: Folie 29; gilt oft für flektierte Wörter wie (des) Arzts.
+
+[fw1-v4-z15] F30 Was besagt das Prinzip der Ansatzmaximierung?
+  + Silben sollen einen Ansatz haben, Konsonanten werden bevorzugt der folgenden Silbe zugeschlagen
+  - Silben sollen möglichst viele Kodas haben, Konsonanten werden der vorigen Silbe zugeschlagen
+  - Der Nukleus soll maximal viele Segmente umfassen, Konsonanten gehören zum Silbenkern
+  - Jedes Wort hat zwei Ansätze, Konsonanten werden gleichmäßig auf beide verteilt
+  Erkl: Folie 30: z. B. [veː.gə] statt *[veːg.ə]; Glottalverschluss im Deutschen, Liaison im Französischen.
+
+[fw1-v4-z16] F34 Was ist die Sonoritätshierarchie (von sonor nach wenig sonor)?
+  + Vokale > Liquide > Nasale > Frikative > Plosive
+  - Plosive > Frikative > Nasale > Liquide > Vokale
+  - Vokale > Plosive > Nasale > Frikative > Liquide
+  - Nasale > Vokale > Liquide > Plosive > Frikative
+  Erkl: Folie 34.
+
+[fw1-v4-z17] F33 Wie verläuft die Sonorität in der Silbe?
+  + Sie steigt zum Nukleus (Silbengipfel) an und fällt zum Silbenende hin ab
+  - Sie ist konstant und bleibt von Ansatz bis Koda gleich hoch
+  - Sie fällt zum Nukleus hin ab und steigt zum Silbenende hin an
+  - Sie ist im Ansatz am höchsten und fällt zum Nukleus hin kontinuierlich ab
+  Erkl: Folie 33: Sonoritätsabfolgebeschränkung.
+
+[fw1-v4-z18] F36 Warum ist [.bmakf.] kein mögliches Wort des Deutschen?
+  + Im Ansatz steigt die Sonorität nicht zum Nukleus an (Plosiv–Nasal)
+  - Der Ansatz enthält zu viele Konsonanten für eine einzelne Silbe
+  - Der Nukleus ist ein Konsonant, was im Deutschen nie erlaubt ist
+  - Es enthält Affrikaten, die im Ansatz nicht erlaubt sind
+  Erkl: Folie 36 und Aufgabe Folie 55: Erlaubt sind Obstruent–Sonorant-Ansätze wie Blau, Brief.
+
+[fw1-v4-z19] F38 Welche Abfolge ist in der Koda unproblematisch?
+  + Sonorant–Obstruent (z. B. Berg, Bank, Sumpf)
+  - Plosiv–Liquid (z. B. Brot, Platz, Klee)
+  - Plosiv–Nasal (z. B. Atem, Wagner, Rhythmus)
+  - Obstruent–Obstruent (z. B. Axt, Obst, Pech)
+  Erkl: Folie 38: In der Koda läuft die Sonorität umgekehrt wie im Ansatz.
+
+[fw1-v4-z20] F40 Was ist eine Affrikate?
+  + Eine Verbindung aus Plosiv und homorganem Frikativ, die wie ein Laut behandelt wird (z. B. [pf], [ts])
+  - Eine Verbindung aus Nasal und homorganem Plosiv, die als Doppellaut behandelt wird (z. B. [mb], [nd])
+  - Ein Doppelvokal aus zwei verschiedenen Vokalen, der als ein Laut behandelt wird (z. B. [aɪ], [aʊ])
+  - Eine Verbindung aus Frikativ und Vibrant, die wie ein einzelner Laut behandelt wird (z. B. [ʃr], [fr])
+  Erkl: Folie 40.
+
+[fw1-v4-z21] F46 Was ist Ambisyllabizität?
+  + Ein Konsonant gehört gleichzeitig zur Koda der ersten und zum Ansatz der zweiten Silbe (Silbengelenk, z. B. /p/ in Kippe)
+  - Eine Geminate wie im Italienischen, die zu zwei Silben gehört und dort jeweils doppelt gesprochen wird (Silbengelenk, z. B. /t/ in Mitte)
+  - Ein Wort ohne Vokal, in dem ein Konsonant gleichzeitig als Silbenkern und als Silbenrand dient
+  - Ein Vokal gehört gleichzeitig zum Nukleus der ersten und der zweiten Silbe (Silbengelenk)
+  Erkl: Folie 46: nicht zu verwechseln mit der Geminate in ital. città.
+
+[fw1-v4-z22] F48 Was fällt an der Silbenstruktur des Hawaiianischen auf?
+  + Es erlaubt keine Koda (ticket → kikiki)
+  - Es erlaubt nur Kodas
+  - Es hat keine Vokale
+  - Es erlaubt beliebig komplexe Ansätze
+  Erkl: Folie 48.
+
+[fw1-v4-z23] F50 Was ist eine Mora?
+  + Eine prosodische Einheit gleicher Länge, die im Japanischen statt der Silbe als kleinste Einheit gilt
+  - Ein Phonem, das im Japanischen als kleinste bedeutungsunterscheidende Einheit der Sprache gilt
+  - Ein komplexer silbischer Ansatz mit mehreren Konsonanten vor dem Silbenkern im Japanischen
+  - Ein Buchstabe der japanischen Silbenschrift, der als kleinste Einheit der Schrift gilt
+  Erkl: Folie 50: Gespannte Vokale und Koda-Konsonanten zählen je eine Mora.
+
+[fw1-v4-z24] F51 Was ist die Vokalharmonie im Türkischen?
+  + Die Pluralendung passt sich dem Stammvokal an (dal–dallar, diş–dişler)
+  - Alle Vokale einer Sprache klingen gleich; die Endung bleibt immer unverändert
+  - Es gibt im Türkischen nur einen Vokal, der in allen Silben verwendet wird
+  - Die Pluralendung ist immer -lar, unabhängig vom Vokal des Stammes
+  Erkl: Folie 51: Domäne für phonologische Prozesse.
