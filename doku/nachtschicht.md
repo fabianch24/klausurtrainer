@@ -5,7 +5,7 @@ Ausgangsstand: 6.33 (Zweig ba2izt, enthält Pull-to-refresh), `tests/ci.sh voll`
 ## Aufgaben nach Nutzen
 - [ ] A Rundgang iPhone-Größe: Fehler sammeln (Teil-Schalter bei Bildungswissenschaften bricht um, „Durch sein“-Knöpfe zu klein, Prüfungsseite 18 Bildschirme lang)
 - [x] B 133 Fragen, bei denen die richtige Antwort klar die längste war: falsche Antworten angeglichen (`src/inhalt/laenge.json`), jetzt 0
-- [ ] C Blindtest: Gratis-Modell beantwortet alle Fragen nur mit den Folien, Abweichungen prüfen
+- [x] C Blindtest: Gratis-Modell beantwortete alle Fragen und Aussagen nur mit den Folien (ohne Lösung). Abweichungen einzeln geprüft: 4 echte Fehler/Mehrdeutigkeiten behoben (sb2-v5-f07, sb1-v7-f11, fw1-v9-a05, fw1-v9-a07), der Rest Fehler des Modells
 - [ ] D Sprachwissenschaft: Probeklausur wie laut Fabian (drei Sätze Feldermodell + Ankreuzen)
 - [ ] E Prüfungsseite kürzer: nur aktuelle Vorlesung aufgeklappt
 - [ ] F Vergleich Anki, Quizlet, Knowunity, StudySmarter, Duolingo; beste 3–5 Ideen bauen
