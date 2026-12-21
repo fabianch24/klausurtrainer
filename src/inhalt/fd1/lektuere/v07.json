@@ -1,0 +1,96 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Kinder- und Jugendliteratur",
+   "quelle": "Standke, Jan (2022): Kinder- und Jugendliteratur. In: von Brand/Sosna/Riecke-Baulecke (Hrsg.): Basiswissen Lehrerbildung: Deutsch unterrichten. Stuttgart: Klett",
+   "seiten": "S. 125–140",
+   "kern": "Kinder- und Jugendliteratur (KJL) umfasst die für Heranwachsende gedachten oder von ihnen gelesenen Medien. Sie dient im Deutschunterricht der Leseförderung, der Identitätsbildung und der medienästhetischen Bildung.",
+   "abschnitte": [
+    {
+     "titel": "Bedeutung und Geschichte",
+     "punkte": [
+      "Seit den 1970er-Jahren hat KJL einen festen Platz im Deutschunterricht.",
+      "Durch **Altersentgrenzung** lesen auch Erwachsene Kinder- und Jugendbücher."
+     ]
+    },
+    {
+     "titel": "Begriff",
+     "punkte": [
+      "KJL ist keine eigene Gattung, sondern eine **adressatenspezifische Korpusbezeichnung**.",
+      "Ewers unterscheidet drei Ebenen: faktische, intendierte und **originäre KJL**.",
+      "Kinderliteratur (bis etwa 12 Jahre) und Jugendliteratur (bis etwa 18 Jahre)."
+     ]
+    },
+    {
+     "titel": "Das System KJL",
+     "punkte": [
+      "Man versteht KJL als **Symbolsystem** (Texte, Medien) und **Handlungssystem** (Autoren, Verlage, Preise, Vermittlung durch Schule)."
+     ]
+    },
+    {
+     "titel": "Medien und Medienverbund",
+     "punkte": [
+      "KJL gibt es visuell, auditiv, audiovisuell und digital.",
+      "Im **Medienverbund** erscheint dieselbe Geschichte in mehreren Medien; **serielles Erzählen** nimmt zu."
+     ]
+    },
+    {
+     "titel": "Didaktische Funktionen",
+     "punkte": [
+      "Nach Rosebrock: **thematische Funktion**, medienästhetische Bildung, Leseförderung.",
+      "KJL unterstützt Identitätsfindung, Fremdverstehen und Lesemotivation."
+     ]
+    },
+    {
+     "titel": "In der Grundschule",
+     "punkte": [
+      "Wichtige Genres: Bilderbuch, **Kinderroman**, Kinderlyrik.",
+      "KJL hilft im inklusiven Unterricht, mit Heterogenität umzugehen."
+     ]
+    },
+    {
+     "titel": "Jugendliteratur",
+     "punkte": [
+      "Zwei Erzählmodelle: **Abenteuermodell** und **Adoleszenzmodell** (Sinnsuche, widersprüchliche Figuren)."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "KJL",
+     "einfach": "Für Kinder und Jugendliche geschriebene oder von ihnen genutzte Literatur."
+    },
+    {
+     "begriff": "Altersentgrenzung",
+     "einfach": "Alle Altersgruppen lesen dieselben Bücher (z. B. Harry Potter)."
+    },
+    {
+     "begriff": "Symbolsystem",
+     "einfach": "Gesamtheit der Texte, Medien und Regeln."
+    },
+    {
+     "begriff": "Handlungssystem",
+     "einfach": "Produktion, Vertrieb, Vermittlung und Bewertung von KJL."
+    },
+    {
+     "begriff": "Medienverbund",
+     "einfach": "Eine Geschichte in mehreren Medien."
+    },
+    {
+     "begriff": "Thematische Funktion",
+     "einfach": "KJL bietet Lebensthemen wie Freundschaft oder Identität."
+    },
+    {
+     "begriff": "Adoleszenzmodell",
+     "einfach": "Erzählform über die Zeit des Erwachsenwerdens mit innerer Suche."
+    }
+   ],
+   "merke": "KJL ist mehr als Freizeitlektüre: Sie verbindet Leseförderung, literarische Sozialisation und ästhetische Bildung mit Themen aus der Lebenswelt.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Ausgewertet bis etwa Abschnitt 12 von 16; das Ende (Ausblick) fehlt eventuell."
+  }
+ ]
+}

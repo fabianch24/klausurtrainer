@@ -1,0 +1,78 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Dezenter Support für eigenständiges Lesen",
+   "quelle": "Bay, Wolfgang/Holder, Friedemann/Maier, Maribel (2024): Dezenter Support für eigenständiges Lesen. Empirische Überprüfung eines Passepartout-Aufgabensets für erzählende Literatur. In: Carl/Jörgens/Schulze (Hrsg.): Literarische Texte lesen – Texte literarisch lesen. Festschrift für Cornelia Rosebrock. Heidelberg: Metzler",
+   "seiten": "S. 308–332",
+   "kern": "Die Autorinnen und Autoren stellen Aufgaben vor, die beim eigenständigen Lesen literarischer Texte unaufdringlich helfen, ohne das Eintauchen in die Geschichte zu stören. Eine Pilotstudie mit Viertklässlern zeigt gute Effekte.",
+   "abschnitte": [
+    {
+     "titel": "Ausgangslage",
+     "punkte": [
+      "Strategieprogramme sind oft zu abstrakt und stören das **immersive Lesen**.",
+      "Gesucht wird ein dezenter Support."
+     ]
+    },
+    {
+     "titel": "Das Passepartout-Aufgabenset",
+     "punkte": [
+      "Fünf wiederkehrende Aufgaben zu Handlung und Perspektive (**Superstruktur**).",
+      "Grundlage ist das Geschichtenschema nach Jesch."
+     ]
+    },
+    {
+     "titel": "Unterricht",
+     "punkte": [
+      "Eine Einheit von acht Stunden mit der Comic-Reihe „Kiste“: Einzellesen, Logbucheinträge und Partnergespräche."
+     ]
+    },
+    {
+     "titel": "Studie",
+     "punkte": [
+      "Pilotierung in zwei vierten Klassen (N = 50) im **Design-based Research**.",
+      "Erhoben wurden die Bearbeitung der Logbücher (**Adhärenz**) und **Retell-Tests** vor und nach der Einheit."
+     ]
+    },
+    {
+     "titel": "Ergebnisse und Fazit",
+     "punkte": [
+      "Etwa 95 % der Kinder bearbeiteten die Aufgaben sinnvoll; das Verstehen verbesserte sich deutlich (signifikant).",
+      "Der Support ist keine Lösung für sehr schwache oder sehr starke Leser."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Dezenter Support",
+     "einfach": "Unaufdringliche Lesehilfe."
+    },
+    {
+     "begriff": "Passepartout-Aufgaben",
+     "einfach": "Immer gleiche Aufgaben, die zu jedem erzählenden Text passen."
+    },
+    {
+     "begriff": "Superstruktur",
+     "einfach": "Übergeordneter Aufbau einer Geschichte."
+    },
+    {
+     "begriff": "Immersives Lesen",
+     "einfach": "In die Geschichte eintauchen."
+    },
+    {
+     "begriff": "Design-based Research",
+     "einfach": "Forschung, die Unterricht und Theorie verbindet."
+    },
+    {
+     "begriff": "Retell-Test",
+     "einfach": "Wiedergabe einer gelesenen Geschichte als Verstehenstest."
+    }
+   ],
+   "merke": "Passende Aufgaben zur Handlungsstruktur verbessern das eigenständige Verstehen von Viertklässlern, ohne den Lesefluss zu stören.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Ausgewertet bis etwa Abschnitt 21 von 24; das Ende fehlt eventuell."
+  }
+ ]
+}

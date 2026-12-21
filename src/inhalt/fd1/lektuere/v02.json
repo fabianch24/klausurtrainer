@@ -1,0 +1,136 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Prävention von Leseschwierigkeiten",
+   "quelle": "Fischer, Ute/Gasteiger-Klicpera, Barbara: Prävention von Leseschwierigkeiten. Diagnose und Förderung im Anfangsunterricht. In: Didaktik Deutsch (35), 2013, S. 63–81",
+   "seiten": "S. 63–81",
+   "kern": "Der Text zeigt, wie man Leseschwierigkeiten im Anfangsunterricht früh erkennt und ihnen vorbeugt. Dazu stellen die Autorinnen den Frühe-Lesefähigkeiten-Test (FLT) vor.",
+   "abschnitte": [
+    {
+     "titel": "Theoretische Grundlage",
+     "punkte": [
+      "Lesen besteht aus **phonologischer Rekodierung** und **Textverstehen**.",
+      "Das **Kompetenzentwicklungsmodell** unterscheidet die präalphabetische und die alphabetische Phase."
+     ]
+    },
+    {
+     "titel": "Typische Schwierigkeiten",
+     "punkte": [
+      "Schwache Leser kennen weniger Buchstaben und bleiben beim **logographischen Lesen** hängen.",
+      "Probleme beim **Synthetisieren** und ein langsames Lesetempo erschweren den Aufbau des **mentalen Lexikons**."
+     ]
+    },
+    {
+     "titel": "Der FLT",
+     "punkte": [
+      "Der **Frühe-Lesefähigkeiten-Test** prüft zu zwei Zeitpunkten wichtige Teilfertigkeiten.",
+      "Vier Untertests: Buchstabenkenntnis, bekannte Wörter, unbekannte Wörter, **Pseudowörter**."
+     ]
+    },
+    {
+     "titel": "Lesekategorien und Gütekriterien",
+     "punkte": [
+      "Mit Lesekategorien wird protokolliert, wie ein Kind liest (z. B. silbisch erlesen, Wort sofort erkennen).",
+      "Der Test gilt als zuverlässig (**Reliabilität**) und gültig (**Validität**)."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Phonologische Bewusstheit",
+     "einfach": "Die Lautstruktur gesprochener Sprache erkennen."
+    },
+    {
+     "begriff": "Graphem-Phonem-Korrespondenz",
+     "einfach": "Zuordnung von Buchstaben zu Lauten."
+    },
+    {
+     "begriff": "Logographisches Lesen",
+     "einfach": "Wörter an optischen Merkmalen wiedererkennen."
+    },
+    {
+     "begriff": "Synthetisieren",
+     "einfach": "Einzelne Laute zu einem Wort verbinden."
+    },
+    {
+     "begriff": "Pseudowörter",
+     "einfach": "Sinnlose, aber lesbare Wörter, die man nur lautierend lesen kann."
+    },
+    {
+     "begriff": "Mentales Lexikon",
+     "einfach": "Innerer Wortspeicher für Bedeutung, Klang und Schriftbild."
+    }
+   ],
+   "merke": "Mit einer frühen, systematischen Diagnose wie dem FLT lassen sich Leseschwierigkeiten rechtzeitig erkennen und gezielt fördern, bevor eine „Abwärtsspirale“ entsteht.",
+   "modell": "gemini-3.5-flash-lite",
+   "teil": "Der Text wurde nur bis etwa Abschnitt 15 von 22 ausgewertet (Ende fehlt)."
+  },
+  {
+   "titel": "Leseverständnis: Worterkennung und Simple View of Reading",
+   "quelle": "Lenhard, Wolfgang/Richter, Tobias: Leseverständnis. Kognitive Komponenten und Prozesse. In: dies. (Hrsg.): Diagnose und Förderung des Lesens im digitalen Kontext. Göttingen: Hogrefe, 2024, Unterkapitel 1.1",
+   "seiten": "S. 2–4",
+   "kern": "Wörter werden auf zwei Wegen erkannt: direkt und ganz oder Buchstabe für Buchstabe. Der Simple View of Reading erklärt Leseverstehen als Zusammenspiel von Dekodieren und Sprachverstehen.",
+   "abschnitte": [
+    {
+     "titel": "Lexikalische Prozesse (direkte Route)",
+     "punkte": [
+      "Ein bekanntes Wort wird sofort als Ganzes erkannt; Bedeutung und Aussprache stehen sofort bereit.",
+      "Das entspricht dem **Dual Route Cascaded Model** (Coltheart et al., 2001)."
+     ]
+    },
+    {
+     "titel": "Sublexikalische Prozesse (indirekte Route)",
+     "punkte": [
+      "Unbekannte Wörter werden über die Zuordnung von Buchstaben zu Lauten entschlüsselt (**phonologische Rekodierung**).",
+      "Das kostet Arbeitsgedächtnis, ist fehleranfälliger und langsamer."
+     ]
+    },
+    {
+     "titel": "Entwicklung beim Kind",
+     "punkte": [
+      "Anfangs dominiert die indirekte Route, weil das Wortgedächtnis noch klein ist.",
+      "Mit Übung wird die direkte Route automatisiert."
+     ]
+    },
+    {
+     "titel": "Simple View of Reading",
+     "punkte": [
+      "Leseverstehen = **Dekodieren × Sprachverstehen** (Gough & Tunmer, 1986).",
+      "Ein Komponentenmodell ergänzt einen **Geschwindigkeitsfaktor** (Joshi & Aaron, 2000)."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Lexikalische Prozesse",
+     "einfach": "Wörter als Ganzes erkennen."
+    },
+    {
+     "begriff": "Sublexikalische Prozesse",
+     "einfach": "Wörter Stück für Stück entschlüsseln."
+    },
+    {
+     "begriff": "Direkte Route",
+     "einfach": "Schneller Weg über das gespeicherte Wort."
+    },
+    {
+     "begriff": "Indirekte Route",
+     "einfach": "Langsamerer Weg über Buchstaben und Laute."
+    },
+    {
+     "begriff": "Simple View of Reading",
+     "einfach": "Leseverstehen entsteht aus Dekodieren und Sprachverstehen."
+    },
+    {
+     "begriff": "Geschwindigkeitsfaktor",
+     "einfach": "Wie schnell ein Kind Wörter dekodiert."
+    }
+   ],
+   "merke": "Gutes Leseverstehen braucht schnelle Worterkennung und das Verstehen der gesprochenen Sprache; fehlt eines von beiden, bricht es ein.",
+   "modell": "gpt-oss-120b"
+  }
+ ]
+}

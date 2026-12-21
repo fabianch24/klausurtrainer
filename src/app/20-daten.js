@@ -107,6 +107,11 @@ const lektFertig = (E, l) => !!S.prog.lekt[lektKey(E.mid, E.nr, l.lid)];
 const pruefung = (pid) => (S.index.pruefungen || []).find((p) => p.id === pid);
 const modsVon = (p) => (p.module || []).map((id) => S.module[id]).filter(Boolean);
 const einheitenVon = (p) => modsVon(p).flatMap((m) => S.einheiten[m.id]);
+// Spiele (Blitzrunde, Begriffe-Sprint, Wissensleiter): bei Prüfungen mit zwei Teilen (Bildungswissenschaften) getrennt wählbar. "" = beide.
+const spielTeil = (p) => { const t = (ls.get("kt-spielteil", {}) || {})[p.id]; return t && (p.module || []).includes(t) && (p.module || []).length > 1 ? t : ""; };
+const setzeSpielTeil = (p, t) => { const o = { ...(ls.get("kt-spielteil", {}) || {}) }; if (t) o[p.id] = t; else delete o[p.id]; ls.set("kt-spielteil", o); };
+const spielKey = (p) => p.id + (spielTeil(p) ? "~" + spielTeil(p) : "");
+const spielEinheiten = (p) => { const t = spielTeil(p); return t ? (S.einheiten[t] || []) : einheitenVon(p); };
 // Teil einer Prüfung (BW-A: Sb1, Sb2) immer ausgeschrieben, das Kürzel nur dahinter
 const teilName = (m, ohneCode) => (m.teil ? m.teil + (m.code && !ohneCode ? " (" + m.code + ")" : "") : m.kurz);
 function bisText(datum) {

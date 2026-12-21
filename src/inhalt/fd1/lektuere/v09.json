@@ -1,0 +1,127 @@
+{
+ "art": 3,
+ "erstellt": "2026-12-18",
+ "hinweis": "KI-Zusammenfassung zum einmaligen Durchlesen, ungeprüft. Die Literatur selbst bleibt maßgeblich.",
+ "texte": [
+  {
+   "titel": "Diversität im Kinderbuch (Einleitung)",
+   "quelle": "Schulze, Erika (2023): „Einleitung.“ In: Diversität im Kinderbuch. Wie Vielfalt (nicht) vermittelt wird. Stuttgart: Kohlhammer",
+   "seiten": "S. 7–12",
+   "kern": "Kinderbücher prägen mit, wie Kinder die Welt sehen. Der Band fragt, wie Kinderliteratur und verwandte Medien Vielfalt zeigen oder Ungleichheit wiederholen.",
+   "abschnitte": [
+    {
+     "titel": "Bedeutung von Kinderbüchern",
+     "punkte": [
+      "Bücher sind wichtige Begleiter im Alltag (Vorlesen, Selbstlesen) und vermitteln neben Sprache auch **Normen und Werte**.",
+      "Nach der miniKIM-Studie haben etwa 70 % der 2- bis 5-Jährigen täglich Kontakt zu Büchern."
+     ]
+    },
+    {
+     "titel": "Diversität im Inhalt",
+     "punkte": [
+      "Bücher können gesellschaftliche Ungleichheiten **reproduzieren** (Stereotype, Auslassungen) oder **aufbrechen**.",
+      "Auch Illustrationen spielen eine große Rolle."
+     ]
+    },
+    {
+     "titel": "Dimensionen und Schwerpunkte",
+     "punkte": [
+      "Der Band behandelt **race, class, gender, body, language** (u. a. Migration, Rassismus, Armut, Familienbilder, Behinderung, Mehrsprachigkeit).",
+      "Beiträge kommen aus Pädagogik, Soziologie, Sprach- und Medienwissenschaft."
+     ]
+    },
+    {
+     "titel": "Folgen für die Pädagogik",
+     "punkte": [
+      "Bücher können als „Miterzieher“ Teilhabe fördern (**Diversity Education**).",
+      "Der Band liefert Kriterien für eine rassismus- und geschlechterkritische Buchauswahl."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Diversität",
+     "einfach": "Vielfalt von Menschen und Lebenslagen."
+    },
+    {
+     "begriff": "Heteronormativität",
+     "einfach": "Annahme, dass heterosexuelle Lebensweisen die Norm sind."
+    },
+    {
+     "begriff": "Intersektionalität",
+     "einfach": "Überschneidung mehrerer Diskriminierungsformen."
+    },
+    {
+     "begriff": "Diversity Education",
+     "einfach": "Bildung, die Vielfalt fördert und Teilhabe ermöglicht."
+    },
+    {
+     "begriff": "Reproduzieren",
+     "einfach": "Bestehende Ungleichheit im Buch wiederholen."
+    }
+   ],
+   "merke": "Kinderbücher können Stereotype festigen oder neue Perspektiven öffnen; Lehrkräfte sollten Bücher bewusst auswählen.",
+   "modell": "gpt-oss-120b"
+  },
+  {
+   "titel": "Diversitätsorientierte Deutschdidaktik",
+   "quelle": "Dannecker, Wiebke: „Diversitätsorientierte Deutschdidaktik.“ In: kinderundjugendmedien.de, o. J.",
+   "seiten": "",
+   "kern": "Eine diversitätsorientierte Deutschdidaktik schätzt Vielfalt wert und denkt kritisch über Unterschiede und Machtverhältnisse nach. Sie bezieht Kinder- und Jugendmedien ein.",
+   "abschnitte": [
+    {
+     "titel": "Begriff und Ziele",
+     "punkte": [
+      "**Diversitätsorientierung** heißt: Vielfalt wertschätzen und **Differenzkategorien** kritisch reflektieren.",
+      "Lehrkräfte werden für Unterrichtskommunikation und Materialauswahl sensibilisiert."
+     ]
+    },
+    {
+     "titel": "Intersektionalität und Agency",
+     "punkte": [
+      "**Intersektionalität** beschreibt, wie sich Ungleichheitsdimensionen überkreuzen.",
+      "Ziel: **Agency** (Handlungsmacht) der Lernenden und machtkritische Reflexion."
+     ]
+    },
+    {
+     "titel": "Forschungsstand",
+     "punkte": [
+      "Bezug auf Diversity Studies sowie Gender-, Behinderten- (Disability Studies) und postkoloniale Forschung.",
+      "Verknüpft werden Struktur-, Symbol- und Subjektebene."
+     ]
+    },
+    {
+     "titel": "Kinder- und Jugendmedien",
+     "punkte": [
+      "Aktuelle Kinderliteratur zeigt neue Abweichungserzählungen.",
+      "Ziel ist reflexiv-kulturelle Teilhabe aller Lernenden."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "begriff": "Diversitätsorientierung",
+     "einfach": "Vielfalt wertschätzen und Unterschiede kritisch betrachten."
+    },
+    {
+     "begriff": "Intersektionalität",
+     "einfach": "Zusammenwirken verschiedener Ungleichheiten."
+    },
+    {
+     "begriff": "Agency",
+     "einfach": "Handlungsmacht und Selbstbestimmung."
+    },
+    {
+     "begriff": "Disability Studies",
+     "einfach": "Forschung, die Behinderung als gesellschaftlich geprägt versteht."
+    },
+    {
+     "begriff": "Empowerment",
+     "einfach": "Stärkung gegen Ausgrenzung."
+    }
+   ],
+   "merke": "Diversitätsorientierter Deutschunterricht verbindet fachliches Lernen mit Machtkritik und stärkt die Handlungsmacht aller Kinder.",
+   "modell": "gemini-3.5-flash-lite"
+  }
+ ]
+}

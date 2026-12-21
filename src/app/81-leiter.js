@@ -7,7 +7,7 @@ const LEITER_STUFEN = 10, LEITER_SICHER = 5;
 S.leiter = null; // { pid, ids, stufe, wahl, joker, weg, vorbei, ergebnis, rekordAlt, rekord, xp, stempel, fehler }
 function leiterPool(p) {
   const alle = [], gelernt = [];
-  for (const E of einheitenVon(p)) {
+  for (const E of spielEinheiten(p)) {
     const ids = ungemeldet(E.fragen).filter((id) => { const x = S.items[id]; return x && x.typ === "f" && !x.d.mehrfach && x.d.richtig.length === 1 && x.d.antworten.length >= 3; });
     alle.push(...ids);
     if (E.lektionen.some((l) => lektFertig(E, l))) gelernt.push(...ids);
@@ -17,7 +17,7 @@ function leiterPool(p) {
 const leiterRekorde = () => { const r = { ...(ls.get("kt-leiter", {}) || {}) }; for (const [k, v] of Object.entries(S.profil.rek || {})) if (k.startsWith("leiter-")) r[k.slice(7)] = Math.max(r[k.slice(7)] || 0, v || 0); return r; };
 function leiterStart(p) {
   const ids = leiterPool(p).slice(0, LEITER_STUFEN); if (ids.length < LEITER_STUFEN) return;
-  S.leiter = { pid: p.id, ids, order: ids.map((id) => shuffle(S.items[id].d.antworten.map((_, i) => i))), stufe: 0, wahl: null, joker: true, weg: [], vorbei: false, rekordAlt: leiterRekorde()[p.id] || 0, start: jetzt() };
+  S.leiter = { pid: p.id, key: spielKey(p), ids, order: ids.map((id) => shuffle(S.items[id].d.antworten.map((_, i) => i))), stufe: 0, wahl: null, joker: true, weg: [], vorbei: false, rekordAlt: leiterRekorde()[spielKey(p)] || 0, start: jetzt() };
   geh("leiter", { pid: p.id });
 }
 function leiterJoker() {
@@ -40,8 +40,8 @@ function leiterEnde(geschafft) {
   const T = S.leiter; if (!T || T.vorbei) return;
   T.vorbei = true; T.geschafft = geschafft;
   T.ergebnis = geschafft ? LEITER_STUFEN : T.stufe >= LEITER_SICHER ? T.stufe : 0; // unter der Sicherung zählt der Versuch nicht
-  const rek = leiterRekorde(); T.rekord = T.ergebnis > (rek[T.pid] || 0);
-  if (T.rekord) { rek[T.pid] = T.ergebnis; ls.set("kt-leiter", rek); S.profil.rek["leiter-" + T.pid] = T.ergebnis; }
+  const rek = leiterRekorde(); T.rekord = T.ergebnis > (rek[T.key] || 0);
+  if (T.rekord) { rek[T.key] = T.ergebnis; ls.set("kt-leiter", rek); S.profil.rek["leiter-" + T.key] = T.ergebnis; }
   T.xp = T.stufe;
   buche(0, { z: lernSekunden(jetzt() - T.start, 15) });
   buche(T.xp); questPruefen(); T.stempel = sammleStempel(); speichern([], false, true);
@@ -70,7 +70,7 @@ function viewLeiter(p) {
     h("p", { class: "mini leise", style: "text-align:center" }, "Eine falsche Antwort beendet den Aufstieg. Erst ab Stufe " + LEITER_SICHER + " zählt er für den Bestwert.")];
 }
 function viewLeiterStart(p) {
-  const n = leiterPool(p).length, rek = leiterRekorde()[p.id] || 0;
+  const n = leiterPool(p).length, rek = leiterRekorde()[spielKey(p)] || 0;
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "blatt stapel blitz-start " + fachKlasse(p) },
       h("div", { class: "blitz-logo" }, ic("pokal")), h("h1", null, "Wissensleiter"),

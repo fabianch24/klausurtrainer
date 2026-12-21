@@ -12,6 +12,7 @@ REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 # Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
 FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
 sys.path.insert(0, os.path.join(HIER, "inhalt"))
+LAENGE = json.load(open(os.path.join(HIER, "inhalt", "laenge.json"), encoding="utf-8")) if os.path.exists(os.path.join(HIER, "inhalt", "laenge.json")) else {}
 
 
 def lade(pfad, name):
@@ -130,6 +131,15 @@ def modul(kz):
             je = json.load(open(pfad, encoding="utf-8"))
             vls[nr]["einfach"] = [{"titel": ausschreiben(a["titel"]), "kurz": ausschreiben(a["kurz"]), **({"beispiel": ausschreiben(a["beispiel"])} if a.get("beispiel") else {}),
                                    "begriffe": [{"begriff": ausschreiben(b["begriff"]), "einfach": ausschreiben(b["einfach"])} for b in a.get("begriffe", [])]} for a in je.get("abschnitte", [])]
+    # Lektüre zur nächsten Sitzung (ab 6.32): KI-Zusammenfassung der Pflichtliteratur, die am Ende der Folien steht (src/inhalt/<kz>/lektuere/vNN.json)
+    for pfad in sorted(glob.glob(os.path.join(ordner, "lektuere", "v[0-9][0-9].json"))):
+        nr = int(os.path.basename(pfad)[1:3])
+        if nr in vls:
+            je = json.load(open(pfad, encoding="utf-8")); a = ausschreiben
+            vls[nr]["lektuere"] = [{"titel": a(t["titel"]), "quelle": a(t["quelle"]), "seiten": t.get("seiten", ""), "kern": a(t["kern"]),
+                                    "abschnitte": [{"titel": a(x["titel"]), "punkte": [a(q) for q in x["punkte"]]} for x in t["abschnitte"]],
+                                    "begriffe": [{"begriff": a(b["begriff"]), "einfach": a(b["einfach"])} for b in t.get("begriffe", [])], "merke": a(t["merke"]),
+                                    **({"teil": t["teil"]} if t.get("teil") else {})} for t in je.get("texte", [])]
     for nr, liste in (FOLIEN.get(kz) or {}).items():
         if str(nr).isdigit() and int(nr) in vls:
             vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in liste if d.get("id")]
@@ -205,6 +215,8 @@ def pruefen(m, alle_ids):
             if not folie_ok(x["folie"], folien[x["vl"]]):
                 fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
     for f in m["fragen"]:
+        neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
+        if neu and len(neu) == len(f["antworten"]) and neu[0] == f["antworten"][0] and f["richtig"] == [0]: f["antworten"] = neu
         i, a = f["id"], f["antworten"]
         if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
         if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")

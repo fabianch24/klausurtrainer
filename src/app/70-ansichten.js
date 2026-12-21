@@ -99,7 +99,6 @@ function render() {
     else if (a.name === "tag" && tagSichtbar()) zeige(viewTag());
     else zeige(viewStart());
   }
-  { const a = S.ansicht || {}; $app.classList.toggle("luecken-an", !S.lektion && !S.klausur && !S.ergebnis && a.name === "recap" && !S.opt.mitlesen && S.luecken === a.mid + "|" + a.nr); } // Lückentext (ab 5.86)
   zeichneRahmen();
   if (S.levelUp && !S.klausur) zeigeLevelUp(); // nie mitten in Lektion (oben schon zurück) oder Test
   if (fokus) { const el = $app.querySelector('[data-k="' + fokus + '"]'); if (el) el.focus({ preventScroll: true }); }
@@ -254,12 +253,17 @@ function viewPruefung(p) {
     aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
   out.push(planKarte(p), baustellenKarte(p), merkKarte(p), wissenKarte(p)); // ab 5.74, Merkliste ab 6.12, Wissenslandkarte ab 5.97
   // ab 5.83: Lernzettel und die Spiele als zweite Reihe Aktionen (vorher Knöpfe, die am Handy umbrachen)
-  const rb = blitzRekorde()[p.id], rs = sprintRekorde()[p.id];
+  const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)];
+  if (ms.length > 1) { // Spiele getrennt nach Teil (Sb1, Sb2) oder beide
+    const wahl = spielTeil(p);
+    out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
+      h("button", { "data-k": "spielteil-" + (id || "beide"), "aria-pressed": id === wahl ? "true" : "false", onclick: () => { setzeSpielTeil(p, id); render(); } }, h("span", null, name)))));
+  }
   out.push(h("section", { class: "aktionen zweite vier " + fachKlasse(p) },
     aktion("buch", "Lernzettel", "alles auf einer Seite", () => geh("lernzettel", { pid: p.id }), "lernzettel"),
     blitzPool(p).length >= 5 ? aktion("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 s wahr oder falsch", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
     sprintPool(p).length >= 5 ? aktion("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Begriffe zuordnen", () => geh("sprint", { pid: p.id }), "sprint-start") : null, // ab 5.79
-    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[p.id] ? "Bestwert Stufe " + leiterRekorde()[p.id] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
+    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[spielKey(p)] ? "Bestwert Stufe " + leiterRekorde()[spielKey(p)] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
     felderSaetze(p).length ? aktion("ziel", "Feldermodell", "V1, V2, VL und Probe", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null)); // ab 6.07
   // Lernpfad
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
@@ -388,7 +392,7 @@ function viewRecap(p, m, nr, danach) {
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : lueckenZeile(m, nr), folienweise ? null : einfachBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
+    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

@@ -9,7 +9,7 @@ S.blitz = null; // { pid, pool, idx, punkte, richtig, falsch, folge, ende, fehle
 let blitzUhr = null;
 function blitzPool(p) {
   const alle = [], gelernt = [];
-  for (const E of einheitenVon(p)) {
+  for (const E of spielEinheiten(p)) {
     const ids = ungemeldet(E.aussagen).filter((id) => S.items[id] && S.items[id].typ === "a");
     alle.push(...ids);
     if (E.lektionen.some((l) => lektFertig(E, l))) gelernt.push(...ids);
@@ -20,7 +20,7 @@ function blitzPool(p) {
 const blitzRekorde = () => { const r = { ...(ls.get("kt-blitz", {}) || {}) }; for (const [k, v] of Object.entries(S.profil.rek || {})) if (k.startsWith("blitz-")) r[k.slice(6)] = Math.max(r[k.slice(6)] || 0, v || 0); return r; };
 function blitzStart(p) {
   const pool = blitzPool(p); if (!pool.length) return;
-  S.blitz = { pid: p.id, pool, idx: 0, punkte: 0, richtig: 0, falsch: 0, folge: 0, ende: jetzt() + BLITZ_S * 1000, fehler: [], vorbei: false, fb: null, rekordAlt: blitzRekorde()[p.id] || 0 };
+  S.blitz = { pid: p.id, key: spielKey(p), pool, idx: 0, punkte: 0, richtig: 0, falsch: 0, folge: 0, ende: jetzt() + BLITZ_S * 1000, fehler: [], vorbei: false, fb: null, rekordAlt: blitzRekorde()[spielKey(p)] || 0 };
   geh("blitz", { pid: p.id });
   blitzTakt();
 }
@@ -53,8 +53,8 @@ function blitzEnde() {
   clearInterval(blitzUhr);
   B.vorbei = true;
   const rek = blitzRekorde();
-  B.rekord = B.punkte > (rek[B.pid] || 0);
-  if (B.rekord) { rek[B.pid] = B.punkte; ls.set("kt-blitz", rek); S.profil.rek["blitz-" + B.pid] = B.punkte; }
+  B.rekord = B.punkte > (rek[B.key] || 0);
+  if (B.rekord) { rek[B.key] = B.punkte; ls.set("kt-blitz", rek); S.profil.rek["blitz-" + B.key] = B.punkte; }
   B.xp = Math.min(BLITZ_XP_MAX, B.richtig);
   buche(0, { z: BLITZ_S });
   buche(B.xp); questPruefen(); B.stempel = sammleStempel(); speichern([], false, true);
@@ -83,7 +83,7 @@ function viewBlitz(p) {
     h("p", { class: "mini leise", style: "text-align:center" }, "Falsch kostet " + BLITZ_STRAFE + " Sekunden. Ab 5 Richtigen in Folge zählt jede Antwort doppelt.")];
 }
 function viewBlitzStart(p) {
-  const pool = blitzPool(p), rek = blitzRekorde()[p.id] || 0;
+  const pool = blitzPool(p), rek = blitzRekorde()[spielKey(p)] || 0;
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "blatt stapel blitz-start " + fachKlasse(p) },
       h("div", { class: "blitz-logo" }, ic("blitz")), h("h1", null, "Blitzrunde"),

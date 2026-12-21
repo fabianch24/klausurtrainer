@@ -108,7 +108,7 @@ async function kiStatusLaden(erzwingen) {
   else if (!erzwingen && s && jetzt() - s.t < 6 * 3600000) return;
   try {
     const j = await kiRuf({ was: "status" }), vorher = kiSichtbar();
-    S.ki.status = { erlaubt: !!j.erlaubt, stufe: j.stufe || null, modi: j.modi || [], stimmen: j.stimmen || [], modelle: j.modelle || [], werkstatt: !!j.werkstatt, allgemein: !!j.allgemein, github: !!j.github, erweiterungen: j.erweiterungen || [], t: jetzt(), uid: S.uid };
+    S.ki.status = { erlaubt: !!j.erlaubt, stufe: j.stufe || null, modi: j.modi || [], stimmen: j.stimmen || [], modelle: j.modelle || [], werkstatt: false /* Aufträge im Chat aus (6.30) */, allgemein: !!j.allgemein, github: !!j.github, erweiterungen: j.erweiterungen || [], t: jetzt(), uid: S.uid };
     ls.set("kt-ki-status", S.ki.status);
     if (vorher !== kiSichtbar() || (S.ansicht || {}).name === "ki") renderWennRuhig();
   } catch (e) { /* Zentrale nicht erreichbar (zum Beispiel in einer lokalen Kopie): Es bleibt beim letzten Stand. */ }
@@ -394,7 +394,7 @@ function kiVorschlaege() {
   if (z && z.next) { const wo = teilName(S.module[z.next.E.mid], true) === z.p.kurz ? z.p.kurz : z.p.kurz + ", " + teilName(S.module[z.next.E.mid], true); aus.push("Frag mich ab: " + wo + ", Vorlesung " + z.next.E.nr); }
   aus.push("Was soll ich heute lernen?");
   if (z && z.next) aus.push("Erkläre mir „" + z.next.E.titel + "“ einfach.");
-  if ((S.ki.status || {}).werkstatt) aus.push("Auftrag: Im KI-Chat soll man Antworten vorlesen lassen können.");
+  // Keine Aufträge als Vorschlag (ab 6.23): Vorlesen gibt es seit 5.30 unter jeder Antwort.
   return aus;
 }
 function kiNachrichten() {

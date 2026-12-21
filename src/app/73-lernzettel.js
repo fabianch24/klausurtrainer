@@ -14,6 +14,19 @@ function einfachBlock(v, offen) {
       a.beispiel ? h("p", { class: "lz-beispiel" }, h("strong", null, "Beispiel (zur Veranschaulichung, nicht aus den Folien): "), a.beispiel) : null,
       a.begriffe.length ? h("dl", null, a.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null))));
 }
+// Lektüre zur nächsten Sitzung (ab 6.32): KI-Zusammenfassung der Pflichtliteratur vom Ende der Folien, zum einmaligen Durchlesen.
+function lektuereBlock(v, offen) {
+  if (!(v.lektuere && v.lektuere.length)) return null;
+  return h("details", { class: "lz-einfach lz-lektuere", open: !!offen, "data-k": "lektuere" }, h("summary", null, "Lektüre bis zur nächsten Sitzung (" + v.lektuere.length + " " + (v.lektuere.length === 1 ? "Text" : "Texte") + ", KI-Zusammenfassung)"),
+    h("p", { class: "mini leiser" }, "Von der KI zusammengefasst, nicht geprüft. Zum einmaligen Durchlesen; der Originaltext bleibt maßgeblich."),
+    h("div", { class: "lz-einfachliste" }, v.lektuere.map((t) => h("details", { class: "lz-lekt-text", open: !!offen, "data-k": "lektuere-text" }, h("summary", null, t.titel),
+      h("p", { class: "mini leiser" }, t.quelle + (t.seiten ? " (" + t.seiten + ")" : "")),
+      inline(t.kern, "p"),
+      t.abschnitte.map((a) => h("section", { class: "lz-einfach-teil" }, h("h3", null, a.titel), h("ul", null, a.punkte.map((q) => inline(q, "li"))))),
+      t.begriffe.length ? h("dl", null, t.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null,
+      h("p", { class: "lz-beispiel" }, h("strong", null, "Zum Mitnehmen: "), t.merke),
+      t.teil ? h("p", { class: "mini leiser" }, t.teil) : null))));
+}
 // Lange Internetadressen sprengen schmale Bildschirme und sind für den Lernzettel nur Beiwerk: es bleibt der Name der Seite.
 const lzText = (t) => String(t || "").replace(/https?:\/\/[^\s)]+/g, (u) => "Link (" + u.replace(/^https?:\/\/(www\.)?/, "").split(/[\/?#]/)[0] + ")");
 function lernzettelBegriffe(karten) {
@@ -88,7 +101,7 @@ function viewLernzettel(p) {
     einzeln.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
       h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr + (v.datum ? " · " + v.datum : "")),
       h("h2", { class: "lz-titel" }, v.titel),
-      einfachBlock(v, false), md(lzText(folienAusschreiben(v.recap))), lernzettelBegriffe(karten), lernzettelFolien(v),
+      einfachBlock(v, false), lektuereBlock(v, false), md(lzText(folienAusschreiben(v.recap))), lernzettelBegriffe(karten), lernzettelFolien(v),
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
   if (luecken.length) einzeln.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
