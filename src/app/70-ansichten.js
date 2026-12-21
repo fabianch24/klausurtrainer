@@ -442,7 +442,8 @@ function viewTestStart(p) {
       h("ul", { class: "klein leise", style: "margin:0;padding-left:1.1rem" },
         h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
-        h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."))),
+        h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."),
+        !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null)),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
     n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08
