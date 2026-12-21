@@ -243,7 +243,7 @@ function doPost(e) {
   try {
     var d = JSON.parse((e && e.postData && e.postData.contents) || '{}'), tok = String(d.token || ''), ok;
     if (d.was === 'moodle-stand' || d.was === 'moodle-zugang') aus = moodleZugang_(d); // Moodle-Zugang erneuern (ab 5.65 der OLAT-Abruf auf GitHub, der Studium-Helfer ist seit 05.12.2026 entfernt)
-    else if (aussteller_(tok) === FIREBASE_ISS) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
+    else if (/^https:\/\/securetoken\.google\.com\//.test(aussteller_(tok))) aus = tag_(d, tok); // „Mein Tag“ aus der App (Firebase-Ausweis)
     else if ((ok = githubToken_(tok)) !== true) aus = { ok: false, fehler: 'anmeldung', grund: ok };
     else if (d.was === 'olat-ablegen') aus = olatAblegen_(d); // OLAT-Abruf auf GitHub (ab 5.65, werkzeug/olat/abruf.mjs)
     else if (d.was === 'olat-meldung') aus = olatMeldung_(d);
@@ -293,7 +293,8 @@ function aussteller_(jwt) { try { return String(JSON.parse(text_(String(jwt).spl
    Mails nur lesend über den Gmail-Dienst (gmail.readonly) und nur Absender, Betreff, Zeit; nichts wird als gelesen markiert.
    Dateien: neu aus Moodle und OLAT und Suche in Drive › Studium (Name und Inhalt). Rechte: siehe appsscript.json.
    Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar (siehe abgaben_). */
-var FIREBASE_PROJEKT = 'prufungstrainer', FIREBASE_ISS = 'https://securetoken.google.com/prufungstrainer';
+// Erlaubt: Klausurtrainer (prufungstrainer) und, seit 21.12.2026, die KI-Zentrale mit eigenem Projekt (ki-zentrale-e6dc0).
+var FIREBASE_PROJEKTE = ['prufungstrainer', 'ki-zentrale-e6dc0'];
 var FIREBASE_JWKS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
 // true oder ein kurzer Grund. besitzer: E-Mail des Kontos, unter dem das Skript läuft.
 function firebaseToken_(jwt, besitzer) {
@@ -301,7 +302,7 @@ function firebaseToken_(jwt, besitzer) {
   if (t.length !== 3) return 'form';
   var kopf = JSON.parse(text_(t[0])), inhalt = JSON.parse(text_(t[1])), jetzt = Date.now() / 1000;
   if (kopf.alg !== 'RS256') return 'alg';
-  if (inhalt.iss !== FIREBASE_ISS || inhalt.aud !== FIREBASE_PROJEKT) return 'iss';
+  if (FIREBASE_PROJEKTE.indexOf(inhalt.aud) < 0 || inhalt.iss !== 'https://securetoken.google.com/' + inhalt.aud) return 'iss';
   if (!(inhalt.exp > jetzt) || !(inhalt.iat < jetzt + 300) || !inhalt.sub) return 'zeit';
   if (inhalt.email_verified !== true || !besitzer || String(inhalt.email || '').toLowerCase() !== String(besitzer).toLowerCase()) return 'person';
   if (typeof BigInt === 'undefined') return 'bigint';
