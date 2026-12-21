@@ -83,7 +83,7 @@ function render() {
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
-    else if (a.name === "offen" && p && kiSichtbar()) zeige(viewOffen(p));
+    else if (a.name === "offen" && p) zeige(viewOffen(p));
     else if (a.name === "suche") zeige(viewSuche());
     else if (a.name === "blitz" && p) zeige(viewBlitz(p));
     else if (a.name === "leiter" && p) zeige(viewLeiter(p)); // ab 6.07
@@ -306,9 +306,9 @@ function viewPruefung(p) {
   }
   // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
   if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
-    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand."),
-    // Offene Fragen (ab 5.52): selbst formulieren, die KI vergleicht mit Karteikarte und Folien
-    offenPool(p).length ? knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit") : null));
+    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand.")));
+  // Offene Fragen (ab 5.52): selbst formulieren; mit Anmeldung prüft die KI, sonst vergleicht man selbst (ab 6.35)
+  if (offenPool(p).length) out.push(h("div", { class: "stapel" }, knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit")));
   out.push(infoBox(p));
   return out;
 }
@@ -447,7 +447,8 @@ function viewTestStart(p) {
         h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
         h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."),
-        !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null)),
+        !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null,
+        offenNachTest(p) ? h("li", { "data-k": "test-offen-hinweis" }, "Die Klausur hat vermutlich auch offene Fragen: danach geht es mit solchen weiter.") : null)),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
     n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08

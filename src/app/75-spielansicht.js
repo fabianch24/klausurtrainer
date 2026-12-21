@@ -181,6 +181,7 @@ function viewKlausurErgebnis() {
       h("div", { class: "kacheln" }, kachel("gelb", "XP", "blitz", "+" + E.xp), kachel("gruen", "Treffer", "ziel", quote + " %"), kachel("blau", "Zeit", "uhr", fmtZeit(E.dauer))),
       meldungen(E)),
     !p.klausur && felderSaetze(p).length ? knopf([ic("ziel"), "Teil 2: drei Sätze im Feldermodell"], () => felderStart(p, "probe"), "teil-felder", "gross breit") : null, // wie in der Klausur
+    offenNachTest(p) ? knopf([ic("stift"), "Teil 2: offene Fragen"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "teil-offen", "gross breit") : null,
     falsche.length ? knopf("Fehler jetzt üben · " + falsche.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: falsche.slice(0, 20).map((it) => schritt(it.id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
     knopf("Zur Prüfungsseite", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
     falscheMerkenKnopf(falsche.map((it) => it.id)), // ab 6.15

@@ -27,6 +27,15 @@ async function offenPruefen() {
   } catch (e) { o.fehler = (e && e.meldung) || "Die KI ist gerade nicht erreichbar."; }
   o.laeuft = false; render();
 }
+// Ohne KI-Zugang (ab 6.35): selbst mit der Musterlösung vergleichen und einschätzen. Der Lernstand bleibt unberührt.
+function offenSelbst(p, urteil) {
+  const o = S.offeneFragen; if (!o || !o.id) return;
+  o.n++; if (urteil === "voll") o.voll++;
+  o.zuletzt = [...o.zuletzt.filter((x) => x !== o.id), o.id].slice(-15);
+  offenNeu(p); render(); window.scrollTo(0, 0);
+}
+// Prüfungen, deren Format offene Fragen nennt (Literaturdidaktik): nach dem Test dorthin
+const offenNachTest = (p) => !p.klausur && /offene Fragen/.test(p.format || "") && offenPool(p).length > 0;
 function offenListe(titel, punkte, k, cls) {
   return punkte && punkte.length ? h("div", { class: "stapel", style: "gap:2px", "data-k": k }, h("span", { class: "klein fett " + (cls || "") }, titel),
     h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, punkte.map((x) => h("li", null, umbrechbar(x))))) : null;
@@ -36,8 +45,8 @@ function viewOffen(p) {
   const o = S.offeneFragen, it = o.id && S.items[o.id];
   const kopf = [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Offene Fragen"),
-      h("p", { class: "klein leise" }, "Antworte in eigenen Worten. Die KI vergleicht mit der Karteikarte und den Folien und sagt dir, was fehlt."),
-      o.n ? h("span", { class: "mini leise", "data-k": "offen-stand" }, mehrzahl(o.n, "Antwort", "Antworten") + " geprüft, davon " + o.voll + " vollständig") : null)];
+      h("p", { class: "klein leise" }, kiSichtbar() ? "Antworte in eigenen Worten. Die KI vergleicht mit der Karteikarte und den Folien und sagt dir, was fehlt." : "Antworte in eigenen Worten, dann vergleiche mit der Musterlösung. Mit Anmeldung prüft zusätzlich die KI."),
+      o.n ? h("span", { class: "mini leise", "data-k": "offen-stand" }, mehrzahl(o.n, "Antwort", "Antworten") + (kiSichtbar() ? " geprüft, davon " : " eingeschätzt, davon ") + o.voll + " vollständig") : null)];
   if (!it) return [...kopf, h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keine passenden Karteikarten."))];
   const d = it.d, E = (S.einheiten[modulVon(o.id)] || []).find((x) => x.karten.includes(o.id)), e = o.erg, u = e && (OFFEN_URTEIL[e.urteil] || OFFEN_URTEIL.unklar);
   const mitStil = (el, stil) => { el.style.cssText = stil; return el; }, fs = fundstelle(d);
@@ -48,9 +57,19 @@ function viewOffen(p) {
       disabled: o.laeuft || !!e, oninput: (ev) => { o.antwort = ev.target.value; } }, o.antwort),
     o.fehler ? h("p", { class: "fehler klein", "data-k": "offen-fehler", role: "status" }, o.fehler) : null,
     e ? null : h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
-      knopf(o.laeuft ? "Prüft …" : "Antwort prüfen", () => offenPruefen(), "offen-pruefen", "", { disabled: o.laeuft }),
+      kiSichtbar() ? knopf(o.laeuft ? "Prüft …" : "Antwort prüfen", () => offenPruefen(), "offen-pruefen", "", { disabled: o.laeuft })
+        : knopf("Musterlösung zeigen", () => { o.erg = { selbst: true }; render(); }, "offen-zeigen"),
       knopf("Andere Frage", () => { offenNeu(p); render(); }, "offen-andere", "zweit", { disabled: o.laeuft })));
   if (!e) return [...kopf, frage];
+  if (e.selbst) return [...kopf, frage, h("section", { class: "blatt stapel", "data-k": "offen-ergebnis" },
+    h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, "Musterlösung (Karteikarte)"),
+      Array.isArray(d.hinten) ? h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, d.hinten.map((x) => inline(x, "li"))) : mitStil(inline(d.hinten, "p", "klein"), "margin:0"),
+      h("span", { class: "mini leise" }, fs.haupt + (fs.zusatz ? " · " + fs.zusatz : ""))),
+    h("span", { class: "klein" }, "Wie gut war deine Antwort?"),
+    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
+      knopf("Alles drin", () => offenSelbst(p, "voll"), "offen-selbst-voll", "gruen"),
+      knopf("Teilweise", () => offenSelbst(p, "teilweise"), "offen-selbst-teil", "zweit"),
+      knopf("Noch nicht", () => offenSelbst(p, "nein"), "offen-selbst-nein", "zweit")))];
   const ergebnis = h("section", { class: "blatt stapel", "data-k": "offen-ergebnis", role: "status" },
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("span", { class: "marker " + u[1], "data-k": "offen-urteil" }, u[0]),
       e.von && e.von.name ? h("span", { class: "mini leiser" }, "geprüft von " + e.von.name) : null),
