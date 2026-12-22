@@ -25,6 +25,8 @@ HEADERS = """/*
   Cache-Control: no-cache
 /firebase/*
   Cache-Control: public, max-age=31536000, immutable
+/pdfjs/*
+  Cache-Control: public, max-age=31536000, immutable
 /sw.js
   Cache-Control: no-cache
 """
@@ -40,7 +42,7 @@ const ausSpeicher = (r) => caches.match(r, { ignoreSearch: true }).then((x) => x
 self.addEventListener("fetch", (e) => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== "GET" || u.origin !== location.origin || u.pathname.startsWith("/.netlify/") || u.pathname.startsWith("/__/")) return;
-  if (u.pathname.startsWith("/firebase/") || /[.](png|woff2)$/.test(u.pathname)) { e.respondWith(caches.match(r).then((x) => x || fetch(r).then((a) => merke(r, a)))); return; }
+  if (u.pathname.startsWith("/firebase/") || u.pathname.startsWith("/pdfjs/") || /[.](png|woff2)$/.test(u.pathname)) { e.respondWith(caches.match(r).then((x) => x || fetch(r).then((a) => merke(r, a)))); return; }
   const netz = fetch(r).then((a) => merke(r, a));
   e.waitUntil(netz.catch(() => null));
   const frist = new Promise((ok) => setTimeout(ok, 6000)).then(() => ausSpeicher(r));
@@ -73,6 +75,9 @@ def firebase_kopieren():
             fh.write(s)
 
 
+PDFJS_VERSION = "4.10.38"  # pdf.js (Apache 2.0), legacy-Bau; muss zu PDFJS_VERSION in app/71-folienbild.js passen
+
+
 def main():
     quelle = open(os.path.join(WURZEL, "index.html"), encoding="utf-8").read()
     quelle = re.sub(r'<meta name="claude:[^>]*>\n?', "", quelle)
@@ -103,6 +108,8 @@ def main():
     for f in SYMBOLE:
         shutil.copy(os.path.join(HIER, "icons", f), os.path.join(ZIEL, f))
     firebase_kopieren()
+    assert f'PDFJS_VERSION = "{PDFJS_VERSION}"' in open(os.path.join(HIER, "app", "71-folienbild.js"), encoding="utf-8").read(), "pdf.js-Version verschieden"
+    shutil.copytree(os.path.join(HIER, "pdfjs"), os.path.join(ZIEL, "pdfjs", PDFJS_VERSION))
     with open(os.path.join(ZIEL, "manifest.webmanifest"), "w", encoding="utf-8") as fh:
         json.dump(MANIFEST, fh, ensure_ascii=False, indent=1)
     cloud = os.path.join(HIER, "cloud.json")

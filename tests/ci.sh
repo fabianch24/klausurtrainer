@@ -26,6 +26,7 @@ if [ "$ART" = "voll" ]; then
   node tests/layout_qa.js "$B"
   node tests/ki_layout.js "$B"
   node tests/tag_test.js "$B"
+  node tests/folienbild_test.js "$B" # Originalfolien bei „Folie für Folie“ (ab 6.48)
   node tests/lernzettel_test.js "$B" # Lernzettel, Semesterüberblick, Einfach erklärt (ab 5.68)
   node tests/offen_test.js "$B" # Offene Fragen üben (ab 5.52)
   node tests/bewegung_test.js "$B" # Bildschirmwechsel, Himmel und Auftritt (ab 5.33)

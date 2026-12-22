@@ -4,6 +4,9 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **6.50 Originalfolien zum Mitschreiben (22.12.2026):** „Folie für Folie“ zeigt nur noch die echten Seiten der PDF, Notizen gehören zur jeweiligen Folie und bleiben bei neuen Fassungen erhalten. Neuere Fassungen aus Drive lädt die App nach. Neue Vorlesungen erscheinen auf der Fachseite, sobald das PDF in Drive liegt. Der nachgeschriebene Folientext ist aus der App (auch vom Lernzettel).
+- **6.49 Zwischen Vorlesungen blättern (22.12.2026):** In Überblick und „Folie für Folie“ führen Knöpfe zur vorigen und nächsten Vorlesung. Folien ohne eigenen Eintrag (Bilder) erscheinen mit Originalfolie auch.
+- **6.48 Originalfolien bei „Folie für Folie“ (22.12.2026):** Zu jedem Eintrag steht die echte Folie aus der Vorlesungs-PDF, antippen vergrößert; die Stichpunkte darunter entfallen dann. Nur mit Fabians Anmeldung: Die PDF kommt über das Google-Skript aus Drive, wird auf dem Gerät gemerkt und steht weder in der Website noch im Repo. Mit Folien gibt es eigene Notizen.
 - **6.47 Drei offene Fragen Literaturdidaktik (22.12.2026):** zu Diagnostik (Vorlesung 2) und Kinderliteratur (Vorlesung 8), je mit Folie.
 - **6.46 Neun Fragen Literaturdidaktik (22.12.2026):** fünf zur Erzählkompetenz (Vorlesung 9), vier zu Vielfalt (Vorlesung 10), je mit Folie. Zwei Tippfehler in BWA-Mitlesen.
 - **6.45 Vier Fragen Literaturdidaktik Vorlesung 2 (22.12.2026):** Entwicklungsmodell, Prozess- und Erziehungsmodelle, Diagnostik; je mit Folie.
