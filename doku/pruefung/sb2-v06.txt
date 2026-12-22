@@ -1,0 +1,748 @@
+# VORLESUNGSFOLIEN
+## F1
+BW-A, Sb2: Einführung in Erziehung sowie Innovation
+
+ Politische Bildung
+
+ Prof. Dr. Birgit Becker
+
+ Vorlesung im WS 2026/27
+
+## F2
+Gliederung
+
+1. Demokratie und Demokratiekompetenz
+2. Erziehungs- und Bildungsauftrag der Schule
+3. Der Erwerb von demokratischen Kompetenzen in der Schule
+4. Der Beutelsbacher Konsens
+5. Politische Sozialisation und Fazit
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F3
+Gliederung
+
+1. Demokratie und Demokratiekompetenz
+ a. Demokratie, der mündige Bürger, demokratische Kompetenzen
+ b. Warum ist demokratische Bildung so wichtig?
+2. Erziehungs- und Bildungsauftrag der Schule
+3. Der Erwerb von demokratischen Kompetenzen in der Schule
+4. Politische Sozialisation und Fazit
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F4
+Was ist Demokratie?
+
+ Herrschaftsform Gesellschaftsform
+ • Menschenrechte • Pluralismus
+ • Rechtsstaat • Soziale Differenzierung
+ • Wahlen/Volkssouveränität • Friedliche Konfliktregelung
+ • Parlamentarismus/Parteienwettbewerb • Offenheit
+ • Gewaltenteilung • Zivilgesellschaft
+
+ Lebensform
+ • Fairness
+ • Toleranz
+ • Vielfalt der Lebensstile
+ • Chancengerechtigkeit
+ • Solidarität
+
+ Quelle: Himmelmann, 2007, modifizierte Darstellung
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F5
+Der mündige Bürger
+
+Der „mündige Bürger“ zeichnet sich aus durch…
+ • Erwerb von Kenntnissen über die Grundregeln eines demokratisch verfassten
+ Rechtsstaats,
+ • Begreifen und Verstehen gesellschaftlicher Zusammenhänge,
+ • Verständnis und Anerkennung der Werte und Normen der freiheitlich-
+ demokratischen Grundordnung,
+ • Achtung der Menschenwürde,
+ • Kooperationsfähigkeit,
+ • Kompromissbereitschaft und aktive Toleranz,
+ • Eintreten für die Gleichberechtigung der Geschlechter,
+ • politische Handlungskompetenz und allgemeine Sozialkompetenz,
+ • Bereitschaft, nicht nur interessengeleitet, sondern demokratisch zu handeln
+
+ Quelle: Abendschön, 2007
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F6
+Definition: Kompetenz
+
+Kompetenz nach Weinert (2002) (vgl. BW-A/Sb1-Vorlesung):
+ Kompetenz als Zusammenspiel von…
+
+ Wissen /
+ Kenntnisse
+
+ Dispositionen /
+ Können /
+ Orientie-
+ Fähigkeiten
+ rungen
+
+ … zur Bewältigung von variablen Situationen / Aufgaben
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F7
+Demokratische Kompetenzen
+
+Demokratische Kompetenzen (Schmid & Watermann, 2016, S. 3):
+• Aufgabe: Aufrechterhaltung der Demokratie (als Herrschafts-, Gesellschafts-
+ und Lebensform)
+• Demokratische Kompetenzen = die dafür notwendigen Kompetenzen
+
+ Wissen
+
+ Dispositionen Können
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F8
+Handlungskompetenz
+
+ Quelle: Roth, 1971, zitiert nach Seel & Hanke, 2015, S. 22
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F9
+Experiment von Milgram (1963)
+
+• Experimentalaufbau: Vpn (40 männliche Personen zw. 20 und 50 Jahren) sollten an einem
+ „Lernexperiment“ teilnehmen, wobei die Wirkung von Strafe auf den Lernerfolg untersucht
+ werden sollte. Der Vpn wurde (scheinbar zufällig) die Rolle des „Lehrers“ zugewiesen,
+ während der „Schüler“ (ein Schauspieler) im Nebenraum an einen „elektrischen Stuhl“
+ angeschlossen wurde
+• Der „Lehrer“ sollte nun bei falschen Antworten einen elektrischen
+ Schock verabreichen (mit zunehmender Intensität): 15 Volt – 450 Volt
+• „Probe-Schock“ mit 45 Volt für jede Vpn
+• Es wurden natürlich keine echten Elektroschocks verabreicht, die Vpn
+ glaubte dies aber!
+• Bei 300 V: heftiges Klopfen an die Wand, ab 300 Volt: keine Reaktion
+ mehr vom „Schüler“
+• Bei Nachfragen/Protest: Aufforderung vom Versuchsleiter,
+ weiterzumachen Quelle: Wikipedia
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F10
+Experiment von Milgram (1963)
+
+Abhängige Variable: maximale verabreichter elektr. Schock (Volt-Zahl)
+
+ Quelle: http://www.spring.org.uk/images/shock_generator.jpg
+
+ 15-60 75-120 135-180 195-240 245-300 315-360 375-420 450
+ Slight Moderate Strong Very Strong Intense Extreme Danger: XXX
+ Shock Shock Shock Shock Shock Intensity Severe
+ Shock Shock
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F11
+Experiment von Milgram (1963)
+
+Ergebnisse: Anzahl der Personen (n=40), die bis zum jew. Volt-Level elektr.
+Schocks verabreicht haben
+ 15- 75- 135- 195- 255- 315- 375- 450V
+ 60V 120V 180V 240V 300V 360V 420V
+ 0 0 0 0 5 8 1 26
+ Quelle: Milgram, 1963, S. 376
+
+Varianten:
+Deutliche Schreie des „Schülers“, Bitte um Abbruch
+→ ähnliches Ergebnis
+ Quelle: https://www.youtube.com/watch?v=mOUEC5YXV8U
+
+Mehr Infos zum Experiment: https://www.youtube.com/watch?v=-YO5HP-eHBo
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F12
+Replikation heute (Burger, 2009)
+
+• Replikation des Milgram-Experiments im Jahr 2006 (ähnliche Maschine
+ wie im Milgram-Experiment mit Beschriftung 15 – 450 Volts; allerdings
+ Abbruch des Experiments bei 150 Volt; Probestromstoß mit 15 Volt)
+
+ Video zur dieser
+ Replikation:
+ https://www.youtube.com
+ /watch?v=JnYUl6wlBF4
+
+ Quelle: Burger, 2009, S. 8
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F13
+Der mündige Bürger (nochmal!)
+
+Der „mündige Bürger“ zeichnet sich aus durch…
+ • Erwerb von Kenntnissen über die Grundregeln eines demokratisch verfassten
+ Rechtsstaats,
+ • Begreifen und Verstehen gesellschaftlicher Zusammenhänge,
+ • Verständnis und Anerkennung der Werte und Normen der freiheitlich-
+ demokratischen Grundordnung,
+ • Achtung der Menschenwürde,
+ • Kooperationsfähigkeit,
+ • Kompromissbereitschaft und aktive Toleranz,
+ • Eintreten für die Gleichberechtigung der Geschlechter,
+ • politische Handlungskompetenz und allgemeine Sozialkompetenz,
+ • Bereitschaft, nicht nur interessengeleitet, sondern demokratisch zu handeln
+
+ Quelle: Abendschön, 2007
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F14
+Gliederung
+
+1. Demokratie und Demokratiekompetenz
+2. Erziehungs- und Bildungsauftrag der Schule
+ a. UN-Kinderrechtskonvention und Hessisches Schulgesetz
+ b. Gesellschaftliche Funktionen des Bildungssystems
+3. Der Erwerb von demokratischen Kompetenzen in der Schule
+4. Politische Sozialisation und Fazit
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F15
+UN-Kinderrechtskonvention
+
+Die UN-Kinderrechtskonvention „Übereinkommen
+über die Rechte des Kindes“
+ • 1989 von der Generalversammlung der Vereinten
+ Nationen verabschiedet
+ • in Deutschland 1992 in Kraft getreten Quelle: http://www.kinderrechtskonvention.info/
+
+ • beinhaltet u.a.
+
+ Recht auf
+ Bildungsziele
+ Bildung
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F16
+UN-Kinderrechtskonvention
+
+ • Recht auf Bildung (Artikel 28)
+ → u.a. Maßnahmen bzgl. Schulpflicht und Zugang zu Bildung; Förderung des
+ regelmäßigen Schulbesuchs
+
+ • Bildungsziele (Artikel 29)
+ → u.a. Entfaltung der individuellen Fähigkeiten; Achtung vor den
+ Menschenrechten und Grundfreiheiten; Achtung anderer Kulturen;
+ verantwortungsbewusstes Leben in einer freien Gesellschaft im Geiste der
+ Verständigung, des Friedens, der Toleranz und der Gleichberechtigung der
+ Geschlechter; Achtung vor der natürlichen Umwelt
+
+ UN-Kinderrechtskonvention Artikel 28+29 durchlesen!
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F17
+Verankerung im Schulgesetz
+
+Recht auf Bildung
+Bildungs- und Erziehungsauftrag der Schule
+→ Umfasst auch die Vermittlung von demokratischen Kompetenzen
+
+ § Gesetzlich verankert → Schulgesetz
+  Hessisches Schulgesetz:
+ § 1 Recht auf schulische Bildung
+ § 2 Bildungs- und Erziehungsauftrag der Schule
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F18
+Hessisches Schulgesetz
+in der Fassung der Bekanntmachung vom 31. März 2023, zuletzt geändert am 28. März 2023
+
+§ 2: Bildungs- und Erziehungsauftrag der Schule
+
+(2) Die Schulen sollen die Schülerinnen und Schüler befähigen, in Anerkennung
+der Wertordnung des Grundgesetzes und der Verfassung des Landes Hessen
+
+1. die Grundrechte für sich und andere wirksam werden zu lassen, eigene
+ Rechte zu wahren und die Rechte anderer auch gegen sich selbst gelten zu
+ lassen,
+2. staatsbürgerliche Verantwortung zu übernehmen und sowohl durch
+ individuelles Handeln als auch durch die Wahrnehmung gemeinsamer
+ Interessen mit anderen zur demokratischen Gestaltung des Staates und einer
+ gerechten und freien Gesellschaft beizutragen,
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F19
+Hessisches Schulgesetz
+in der Fassung der Bekanntmachung vom 31. März 2023, zuletzt geändert am 28. März 2023
+
+3. die christlichen und humanistischen Traditionen zu erfahren, nach ethischen
+ Grundsätzen zu handeln und religiöse und kulturelle Werte zu achten,
+4. die Beziehungen zu anderen Menschen nach den Grundsätzen der Achtung
+ und Toleranz, der Gerechtigkeit und der Solidarität zu gestalten,
+5. die Gleichberechtigung von Mann und Frau auch über die Anerkennung der
+ Leistungen der Frauen in Geschichte, Wissenschaft, Kultur und Gesellschaft
+ zu erfahren,
+6. andere Kulturen in ihren Leistungen kennen zu lernen und zu verstehen,
+7. Menschen anderer Herkunft, Religion und Weltanschauung vorurteilsfrei zu
+ begegnen und somit zum friedlichen Zusammenleben verschiedener Kulturen
+ beizutragen sowie für die Gleichheit und das Lebensrecht aller Menschen
+ einzutreten,
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F20
+Hessisches Schulgesetz
+in der Fassung der Bekanntmachung vom 31. März 2023, zuletzt geändert am 28. März 2023
+
+8. die Auswirkungen des eigenen und gesellschaftlichen Handelns auf die
+ natürlichen Lebensgrundlagen zu erkennen und die Notwendigkeit
+ einzusehen, diese Lebensgrundlagen für die folgenden Generationen zu
+ erhalten, um der gemeinsamen Verantwortung dafür gerecht werden zu
+ können,
+9. ihr zukünftiges privates und öffentliches Leben sowie durch Maßnahmen der
+ Berufsorientierung ihr berufliches Leben auszufüllen, bei fortschreitender
+ Veränderung wachsende Anforderungen zu bewältigen und die Freizeit
+ sinnvoll zu nutzen.
+
+ Hessisches Schulgesetz § 1+2 durchlesen!
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F21
+Erziehungs- und Bildungsauftrag der Schule
+
+Definition von Erziehung nach Brezinka:
+
+ „Die Wirkung, die der Erzieher im Educanden hervorbringen will, ist
+ eine bestimmte Verfassung der Persönlichkeit. Er will dazu beitragen,
+ daß der Educand bestimmte Fähigkeiten, Fertigkeiten, Kenntnisse,
+ Einstellungen, Haltungen, Gesinnungen oder Überzeugungen erwirbt
+ oder beibehält. (…) Die Wirkung, die der Erzieher im Educanden
+ erreichen will, wird von ihm als wertvoll beurteilt. (…) Als Maßstab
+ dient dabei die Wertordnung der jeweiligen Erzieher und ihrer
+ Auftraggeber“
+
+ (Brezinka, 1978, zitiert nach Koller, 2009, S. 49ff., eigene Hervorhebung)
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F22
+Zusammenhänge gesellschaftlicher Teilsysteme
+
+ Quelle: Fend, 2008, S. 36, basierend auf Grimm, 1987
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F23
+Zusammenhang von Schule und Gesellschaft nach Fend (2008)
+
+Funktionen der Schule nach
+Fend (2008):
+
+1. Enkulturation / kulturelle
+ Reproduktion
+2. Qualifikation
+3. Allokation
+4. Integration und
+ Legitimation
+
+ Quelle: Fend, 2008, S. 51
+ BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F24
+Zusammenhang von Schule und Gesellschaft nach Fend (2008)
+
+ Quelle: Fend, 2008, S. 54
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F25
+Gliederung
+
+1. Demokratie und Demokratiekompetenz
+2. Erziehungs- und Bildungsauftrag der Schule
+3. Der Erwerb von demokratischen Kompetenzen in der Schule
+ a. Demokratiepädagogik
+ b. Werteerziehung: Top-down vs. bottom-up
+4. Politische Sozialisation und Fazit
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F26
+Demokratie ist keine Selbstverständlichkeit
+
+ „Niemand wird als Demokrat geboren!“
+
+ „Demokraten fallen nicht einfach vom Himmel!“
+
+ Grafik KI-generiert (gemini)
+vgl. Himmelmann, 2007
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F27
+Politische Bildung und Erziehung
+
+Auszug aus dem Beschluss der Kultusministerkonferenz „Demokratie als Ziel,
+Gegenstand und Praxis historisch-politischer Bildung und Erziehung in der
+Schule“ (KMK, 2018):
+„Ziel der Schule ist es daher, das erforderliche Wissen zu vermitteln, Werthaltungen
+und Teilhabe zu fördern sowie zur Übernahme von Verantwortung und Engagement in
+Staat und Gesellschaft zu ermutigen und zu befähigen. Es ist ihre Aufgabe,
+entsprechende Lerngelegenheiten in unterrichtlichen und außerunterrichtlichen
+Handlungs-und Anforderungssituationen zu organisieren. Die gelebte Demokratie
+muss ein grundlegendes Qualitätsmerkmal unserer Schulen sein. Aus diesen
+Zusammenhängen ergibt sich eine demokratische Schul- und Unterrichtsentwicklung
+als Querschnittsaufgabe“
+(KMK, 2018, S. 4, eigene Hervorhebung)
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F28
+Politische Bildung und Erziehung
+
+ Grafik KI-generiert (gemini)
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F29
+Politische Bildung und Erziehung
+
+„In einer Schule als Ort gelebter Demokratie werden die Würde des jeweils anderen
+großgeschrieben, Toleranz und Respekt gegenüber anderen Menschen und Meinungen geübt,
+Zivilcourage gestärkt, demokratische Verfahren und Regeln eingehalten und Konflikte
+gewaltfrei gelöst. Junge Menschen lernen dort, mit Kontroversen, Gegensätzen und Risiken,
+mit Unvollkommenheiten, unvollständigen und vorläufigen Wissensständen und Urteilen
+umzugehen. Die Vermittlung belastbaren Wissens und Könnens schließt die Fähigkeit mit ein,
+sich selbst und andere in Frage zu stellen sowie Sprache und Kommunikation im Hinblick auf
+ihre expliziten und impliziten Aussagen zu reflektieren. Das Einüben vielfältiger Formen
+demokratischer Debatte und demokratischen Handelns ermöglicht schließlich auch die
+Fähigkeit zum Perspektivwechsel, die Wahrnehmung von und das Verständnis für
+Minderheitenpositionen sowie den gewaltfreien Umgang mit Konflikten“
+(KMK, 2018, S. 4, eigene Hervorhebung)
+ BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F30
+Förderung demokratischer Kompetenzen in der Schule
+
+Lerngelegenheiten und Kontexte zum Erwerb demokratischer Kompetenzen bieten:
+ Bereich Lerngelegenheiten
+ Wissen / Politikunterricht / gesellschaftskundliche Fächer, aber auch andere
+ Kenntnisse Fächer, die gesellschaftspolitisch relevante Themen behandeln
+
+ Können / Schulkultur, Gestaltung des Schullebens, Kooperationen,
+ Fertigkeiten Unterrichtsgestaltung
+ Dispositionen / → Gelegenheiten zur Partizipation, zur Übernahme von
+ Orientierungen Verantwortung, zur Mitarbeit im Gemeinwesen
+ → Gelegenheit zum Erwerb von Selbst- und Sozialkompetenzen
+ (z.B. Eigenverantwortlichkeit, Kooperations- und
+ Kompromissfähigkeit)
+ Quelle: Edelstein, 2007, S. 11, eigene Modifikationen und Erweiterungen
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F31
+Erleben von Demokratie in der Schule
+
+ Schulkultur
+
+ Erleben von Demokratie
+
+ Erwerb von demokratischen Kompetenzen
+
+ Quelle: Weinert, 2000, S. 12, eigene modifizierte Darstellung
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F32
+Erleben von Demokratie in der Schule
+
+ Grafik KI-generiert (gemini)
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F33
+Quelle: Gugel, 2010, S. 367
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F34
+Erwerb demokratischer Kompetenzen: Top-down vs. bottom-up?
+
+ Was ist der beste Weg zur Vermittlung
+ demokratischer Kompetenzen?
+
+ → Kritik an der klassischen
+ „Werteerziehung“
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F35
+Traditionelle Werteerziehung: Top-down-Perspektive
+
+ Ziel: gutes Leben und Zusammenleben
+
+ Werteerziehung
+
+ Internalisierte Werte
+
+ Moral, Normen
+
+ Top-down-
+ Perspektive Besseres moralisches Handeln als Beitrag zu…
+
+Quelle: Wahl, 2015, S. 7
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F36
+Exkurs: Werte und Verhalten
+
+• Nur mäßiger Zusammenhang zwischen abstrakten Werten und Einstellungen
+ mit dem konkreten Verhalten
+• Viele Bewertungen (selbst wichtige!) erfolgen unbewusst und ziehen
+ entsprechende Verhaltensreaktionen nach sich
+• Große Rolle von raschen, unbewusst-spontanen Emotionen und Intuitionen
+ für das konkrete Verhalten
+• Richtung des Zusammenhangs? Nachträgliche Rationalisierungen
+• Rolle der konkreten Situation
+
+ Quelle: Wahl, 2015, Kapitel 4
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F37
+Experiment von Darley & Batson, 1973
+
+ • Teilnehmende: 40 Theologie-Studierende
+ • Treatment: Thema des Vortrags (barmherziger Samariter vs. anderes Thema); Zeitdruck
+ (niedrig, mittel, hoch)
+ • Abhängige Variable: Hilfsbereitschaft für einen Hilfsbedürftigen (Skala: 0-5)
+ 4
+
+ 3,5
+
+ Durchschnittliche 3
+
+ Hilfsbereitschaft 2,5
+
+ 2
+ Samariter
+ 1,5
+ Anderes Thema
+ 1
+
+ 0,5
+
+ 0
+ Kein Effekt:
+Quelle: Darley & Batson, 1973, S. 105, niedrig mittel hoch Religiosität der
+ modifizierte Darstellung Teilnehmenden
+ Zeitdruck
+ BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F38
+Bottom-up-Perspektive
+
+ Bottom-up-
+ Perspektive Ziel: gutes Leben und Zusammenleben
+
+ Rationalisierungen (moralisches) Verhalten
+
+ Verinnerlichte Werte Verhaltensmotivation
+
+ • Grundbedürfnisse und
+ Grundemotionen Äußere
+ • Kompetenzen Psyche
+ Situation
+ • Gelernte Kultur, verinnerlichte
+ Werte
+
+Quelle: Wahl, 2015, S. 136, vereinfachte Darstellung
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F39
+Was fördert moralisches Verhalten?
+
+ Ziele:
+ Ziel: gutes Leben und Zusammenleben
+
+ (moralisches) Verhalten
+
+ Zwischen-
+ Emotionale Grundstimmung,
+ ziele:
+ Tugenden, Werte Verhaltensdispositionen,
+ Kompetenzen
+
+ Mittel: Persönlichkeitsentwicklung
+ Werteerziehung
+ (Kompetenz- und
+ (z.B. Ethikunterricht)
+ Verhaltensförderung)
+
+Quelle: Wahl, 2015, S. 143 Traditionell Aktuell
+ BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F40
+Was fördert moralisches Verhalten?
+
+ Individuelle Grundstimmung,
+ Verhaltensdispositionen und Kompetenzen
+ (für Sicherheit, Gesundheit, Wohlergehen,
+ Entwicklung, Autonomie)
+
+ Soziale Verhaltensdispositionen und
+ Kompetenzen
+ (für förderlichen Umgang mit anderen)
+
+ Quelle: Wahl, 2015, S. 149f.
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F41
+Literaturempfehlung für Interessierte
+
+ Wahl, K. (2015). Wie kommt die Moral in den
+ Kopf? Von der Werteerziehung zur
+ Persönlichkeitsförderung. Springer Spektrum.
+ https://doi.org/ 10.1007/978-3-642-55407-0
+
+ → Das Buch ist als elektronische Ressource in
+ der Uni-Bibliothek vorhanden
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F42
+Beutelsbacher Konsens
+
+Beutelsbacher Konsens (Wehling, 1977, S. 179f): in den 1970er formulierte
+Leitgedanken
+ • Überwältigungsverbot: keine „Überrumpelung“
+ • Kontroversitätsgebot: „Was in Wissenschaft und Politik kontrovers ist, muss
+ auch im Unterricht kontrovers erscheinen.“
+ • Schülerorientierung: „Der Schüler muss in die Lage versetzt werden, eine
+ politische Situation und seine eigene Interessenlage zu analysieren, sowie
+ nach Mitteln und Wegen zu suchen, die vorgefundene politische Lage im
+ Sinne seiner Interessen zu beeinflussen.“
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F43
+Gliederung
+
+1. Demokratie und Demokratiekompetenz
+2. Erziehungs- und Bildungsauftrag der Schule
+3. Der Erwerb von demokratischen Kompetenzen in der Schule
+4. Politische Sozialisation und Fazit
+ a. Politische Bildung, Erziehung und Sozialisation
+ b. Fazit
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F44
+Erziehung, Bildung, Sozialisation
+
+ Sozialisation
+ Alle Einflüsse auf die Die politische Sozialisation
+ Persönlichkeits- umfasst auch ungeplante
+ entwicklung und unbewusste Einflüsse!
+
+ Bildung Erziehung
+ „Gebildet sein“ als Gezielte und bewusste
+ normative Zielsetzung des Einflüsse auf die Per-
+ Sozialisationsprozesses sönlichkeitsentwicklung
+
+ Quelle: Hurrelmann & Bauer, 2018, S. 15f.
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F45
+Fazit
+
+• Demokratie ist mehr als eine Herrschaftsform
+• Demokratie und mündige Bürger:innen sind keine Selbstverständlichkeit!
+• Der Erziehungs- und Bildungsauftrag von Schulen umfasst auch explizit die
+ Vermittlung von demokratischen Kompetenzen
+• Dies ist eine Gesamt- und Querschnittsaufgabe für Schulen
+• Demokratie muss im (Schul-)Alltag erlebt werden (→ Schulkultur)
+• Eine ganzheitliche Persönlichkeitsentwicklung sollte angestrebt werden
+• Besonders relevant: Selbst- und Sozialkompetenzen
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F46
+Literatur
+
+Abendschön, S. (2007). Demokratische Werte und Normen. In J. W. van Deth, S. Abendschön, J. Rathke & M. Vollmar (Hrsg.), Kinder
+ und Politik. Politische Einstellungen von jungen Kindern im ersten Grundschuljahr (S. 161-203). VS Verlag für
+ Sozialwissenschaften. https://doi.org/10.1007/978-3-531-90587-7_5
+Burger, J. M. (2009). Replicating Milgram: Would people still obey today? American Psychologist, 64(1), 1-11.
+ https://doi.org/10.1037/a0010932
+Darley, J. M. & Batson, C. D. (1973). "From Jerusalem to Jericho": A study of situational and dispositional variables in helping behavior.
+ Journal of Personality and Social Psychology, 27(1), 100-108. https://doi.org/10.1037/h0034449
+Edelstein, W. (2007). Demokratie als Praxis und Demokratie als Wert – Überlegungen zu einer demokratiepädagogisch aktiven Schule.
+ In Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM) (Hrsg.), Demokratie erfahrbar machen –
+ demokratiepädagogische Beratung in der Schule (S. 7-17). LISUM.
+Fend, H. (2008). Neue Theorie der Schule. Einführung in das Verstehen von Bildungssystemen (2. Aufl.). VS Verlag für
+ Sozialwissenschaften. https://doi.org/10.1007/978-3-531-91788-7
+Gugel, G. (2010). Handbuch Gewaltprävention II. Für die Sekundarstufe und die Arbeit mit Jugendlichen. Grundlagen - Lernfelder -
+ Handlungsmöglichkeiten. Institut für Friedenspädagogik Tübingen e.V.
+Himmelmann, G. (2007). Demokratie-Lernen – Eine Aufgabe moderner Schulen. In Landesinstitut für Schule und Medien Berlin-
+ Brandenburg (LISUM) (Hrsg.), Demokratie erfahrbar machen – demokratiepädagogische Beratung in der Schule (S. 18-30).
+ LISUM.
+Hurrelmann, K. & Bauer, U. (2018). Einführung in die Sozialisationstheorie. Das Modell der produktiven Realitätsverarbeitung (12. Aufl.).
+ Beltz.
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F47
+Literatur
+
+Koller, H.-C. (2009). Grundbegriffe, Theorien und Methoden der Erziehungswissenschaft. Eine Einführung (4. Aufl.). Kohlhammer.
+Kultusministerkonferenz (11. Oktober 2018). Demokratie als Ziel, Gegenstand und Praxis historisch-politischer Bildung und Erziehung in
+ der Schule. Beschluss der Kultusministerkonferenz vom 06.03.2009 i.d.F. vom 11.10.2018. https://www.kmk.org/fileadmin/Dateien/
+ veroeffentlichungen_beschluesse/2009/2009_03_06-Staerkung_Demokratieerziehung.pdf
+Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378.
+ https://doi.org/10.1037/h0040525
+Schmid, C. & Watermann, R. (2016). Demokratische Bildung. In R. Tippelt & B. Schmidt-Hertha (Hrsg.), Handbuch Bildungsforschung
+ (S. 1-21). Springer. https://doi.org/10.1007/978-3-531-20002-6_50-1
+Seel, N. M. & Hanke, U. (2015). Erziehungswissenschaft. Lehrbuch für Bachelor-, Master- und Lehramtsstudierende. Springer VS.
+ https://doi.org/10.1007/978-3-642-55206-9
+Wahl, K. (2015). Wie kommt die Moral in den Kopf? Von der Werteerziehung zur Persönlichkeitsförderung. Springer Spektrum.
+ https://doi.org/10.1007/978-3-642-55407-0
+Wehling, H.-G. (1977). Konsens à la Beutelsbach? Nachlese zu einem Expertengespräch. In S. Schiele & H. Schneider (Hrsg.), Das
+ Konsensproblem in der politischen Bildung. Anmerkungen und Argumente (S. 173-184). Klett-Verlag.
+Weinert, F. E. (29. Februar 2000). Lehren und Lernen für die Zukunft – Ansprüche an das Lernen in der Schule.
+ http://docplayer.org/25932020-Lehren-und-lernen-fuer-die-zukunft-ansprueche-an-das-lernen-in-der-schule.html
+Weinert, F. E. (2002). Vergleichende Leistungsmessung in Schulen - eine umstrittene Selbstverständlichkeit. In F. E. Weinert (Hrsg.),
+ Leistungsmessungen in Schulen (2. Aufl., S. 17-32). Beltz.
+
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+## F48
+Pflichtliteratur
+
+Grundlagentexte zum Thema Politische Bildung und Demokratie:
+Engartner, T. (2010). Didaktik des Ökonomie- und Politikunterrichts. Ferdinand Schöningh.
+→ darin: Kapitel 2.2 Politische Bildung in Zeiten gesellschaftlicher Differenzierung (S. 38-45).
+
+Schmid, C. & Watermann, R. (2016). Demokratische Bildung. In R. Tippelt & B. Schmidt-Hertha
+ (Hrsg.), Handbuch Bildungsforschung (S. 1-21). Springer. https://doi.org/10.1007/978-3-531-
+ 20002-6_50-1
+→ darin: Abschnitt 1 und 2 (S. 1-4)
+
+Zudem noch:
+UN-Kinderrechtskonvention → Artikel 28 und 29
+Hessisches Schulgesetz → § 1 und § 2
+
+Diese Textabschnitte sind in Moodle vorhanden!
+BW-A/Sb2: Einführung in Erziehung sowie Innovation - Dozentin: Becker
+
+
+# KARTEIKARTEN (Frage | Musterlösung)
+1. Was versteht Brezinka (1978) unter Erziehung? | Das Handeln, durch das Erzieher im Educanden eine von ihnen als wertvoll beurteilte Persönlichkeitsverfassung hervorbringen wollen.
+2. Aus welchen drei Komponenten setzt sich der Kompetenzbegriff nach Weinert (2002) zusammen? | Wissen/Kenntnisse, Können/Fähigkeiten und Dispositionen/Orientierungen.
+3. Wie unterscheiden Hurrelmann und Bauer (2018) Erziehung von Sozialisation? | Erziehung umfasst gezielte, bewusste Einflüsse. Sozialisation umfasst alle Einflüsse auf die Persönlichkeit, auch unbewusste und ungeplante.
+4. Welche drei Dimensionen von Demokratie unterscheidet Himmelmann (2007)? | Herrschaftsform, Gesellschaftsform und Lebensform.
+5. Welche vier gesellschaftlichen Funktionen der Schule nennt Fend (2008)? | Enkulturation, Qualifikation, Allokation sowie Integration und Legitimation.
+6. Was fordert das Überwältigungsverbot im Beutelsbacher Konsens? | Schülerinnen und Schüler dürfen nicht im Sinne erwünschter Meinungen überrumpelt oder indoktriniert werden.
+7. Was besagt das Kontroversitätsgebot nach dem Beutelsbacher Konsens? | Was in Wissenschaft und Politik kontrovers ist, muss auch im Unterricht kontrovers erscheinen.
+8. Was fordert das Prinzip der Schülerorientierung im Beutelsbacher Konsens? | Schülerinnen und Schüler müssen befähigt werden, eine politische Situation und ihre eigene Interessenlage zu analysieren.
+9. Welcher schulische Bereich fördert laut Edelstein (2007) primär Dispositionen und Können? | Schulkultur, Gestaltung des Schullebens, Kooperationen und Partizipationsangebote.
+10. Welche Rolle spielt die Schulkultur beim Erwerb demokratischer Kompetenzen nach Weinert (2000)? | Die Schulkultur ermöglicht das Erleben von Demokratie, welches wiederum zum Erwerb demokratischer Kompetenzen führt.
+11. Was kritisiert Wahl (2015) an der traditionellen Werteerziehung (Top-down)? | Es gibt nur einen mäßigen Zusammenhang zwischen abstrakten Werten und konkretem Handeln.
+12. Was zeigte das Experiment von Darley & Batson (1973) zur Hilfsbereitschaft? | Konkreter Zeitdruck hatte einen starken Einfluss auf das Helfen, während das Vortragsthema oder die Religiosität keinen wesentlichen Effekt zeigten.
+13. Wann wurde die Kinderrechtskonvention der Vereinten Nationen (UN) verabschiedet, und wann trat sie in Deutschland in Kraft? | 1989 von der UN-Generalversammlung verabschiedet, 1992 in Deutschland in Kraft getreten.
+14. Welcher Artikel der UN-Kinderrechtskonvention regelt die Bildungsziele? | Artikel 29 (Artikel 28 regelt das Recht auf Bildung).
+15. Welche Paragraphen des Hessischen Schulgesetzes regeln das Recht auf Bildung und den Bildungsauftrag? | § 1 (Recht auf schulische Bildung) und § 2 (Bildungs- und Erziehungsauftrag der Schule).
+16. Beutelsbacher Konsens: drei Grundsätze? | Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung.
+17. Milgram 1963: Ergebnis? | 26 von 40 gingen bis 450 V; hoher Gehorsam gegenüber Autorität.
+18. Fends Schulfunktionen? | Enkulturation, Qualifikation, Allokation, Integration/Legitimation.
+19. Top-down vs. bottom-up (Werteerziehung)? | Top-down: Werte vermitteln, dann moralisches Handeln. Bottom-up: Verhalten entsteht aus Bedürfnissen, Emotionen, Kompetenzen, Situation.
+20. Sozialisation vs. Erziehung? | Sozialisation: alle Einflüsse, auch ungeplante. Erziehung: gezielte, bewusste Einflüsse.
