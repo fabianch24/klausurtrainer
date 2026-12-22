@@ -12,7 +12,6 @@ function vorbereiten() {
              { titel: 'Texte verstehen', erklaerung: lang.repeat(2), begriffe: [], vorlesungen: [] }],
     merken: [{ text: 'Lesen ist mehr als Buchstaben erkennen.', v: v.nr }, { text: 'Verstehen braucht Vorwissen.' }] };
   v.einfach = [{ titel: 'Abschnitt eins', kurz: lang, beispiel: 'Ein Beispiel aus der Schule.', begriffe: [{ begriff: 'Lesen', einfach: 'Schrift in Sinn verwandeln.' }] }];
-  v.mitlesen = [{ von: 3, bis: 3, titel: 'Gliederung', punkte: ['Heute: Lesen'] }, { von: 4, bis: 4, titel: 'Aufgabe', punkte: ['Klausuraufgabe: Was ist Lesen?'] }, { von: 5, bis: 5, titel: 'Literatur', punkte: ['Buch X'] }];
   return v.nr;
 }
 (async () => {
@@ -29,9 +28,6 @@ function vorbereiten() {
     ok(await p.evaluate(() => !document.querySelector('[data-k="lz-alle"]').open), name + ': Einzelheiten zugeklappt, wenn es einen Semesterüberblick gibt');
     await p.click('[data-k="lz-alle"] > summary');
     ok(await p.locator('[data-k^="lz-fd1-lit-"]').count() >= 1, name + ': Vorlesung für Vorlesung steht darunter');
-    await p.evaluate(() => document.querySelectorAll('.lz-folien').forEach((d) => { d.open = true; }));
-    const chips = await p.evaluate(() => [...document.querySelectorAll('.lz-chip')].map((c) => c.className.replace('lz-chip ', '')));
-    ok(chips.includes('belegt') && chips.filter((c) => c === 'orga').length >= 2, name + ': Klausuraufgabe belegt, Organisation und Literatur als Einschätzung (' + chips.join(',') + ')');
     ok(await p.locator('.lz-einfach').count() >= 1, name + ': Einfach erklärt auf dem Lernzettel');
     const r = await p.evaluate(() => ({ funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }));
     ok(!r.funde.length && r.quer <= 0, name + ': Layout ohne Überlauf' + (r.funde.length ? ': ' + r.funde.slice(0, 3).join(' | ') : ''));

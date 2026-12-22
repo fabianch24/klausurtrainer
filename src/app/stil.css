@@ -446,8 +446,6 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .lz-begriffe dl { margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; }
 .lz-begriff dt { font-weight: 700; }
 .lz-begriff dd { margin: 0; }
-.lz-folien summary { cursor: pointer; font-weight: 700; color: var(--fach); }
-.lz-folienliste { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
 .lz-einfach { background: var(--blatt-2); border-radius: 12px; padding: 10px 12px; }
 .lz-einfach summary { cursor: pointer; font-weight: 700; color: var(--fach); }
 .lz-einfachliste { display: flex; flex-direction: column; gap: 14px; margin-top: 10px; }
@@ -458,9 +456,6 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .lz-thema { display: flex; flex-direction: column; gap: 6px; padding-top: 10px; border-top: 1px solid var(--linie); }
 .lz-thema h3 { font-size: 1.05rem; color: var(--fach); }
 .lz-alle > summary { cursor: pointer; font-weight: 700; padding: 12px 4px; }
-.lz-chip { align-self: flex-start; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--blatt-2); color: var(--tinte-2); }
-.lz-chip.belegt { background: var(--fach); color: #fff; }
-.lz-chip.wichtig { font-weight: 700; }
 @media print { #himmel, #kopf, #tabs, #lage, .zurueck, .lz-kopf button, .lz-verz { display: none !important; } .lz-vl { break-inside: avoid-page; } }
 .md ul, .md ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .md li { min-width: 0; }
@@ -951,7 +946,6 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 .folie-bild { margin-top: 8px; width: 100%; border: 1px solid var(--linie); border-radius: 10px; overflow: hidden; background: #fff; }
 .folie-bild img { display: block; width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; }
 .folie-bild img:not([src]) { visibility: hidden; }
-.folienbild-leiste { gap: 6px; align-items: flex-start; }
 .recap-nachbarn { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; }
 .recap-nachbarn button:disabled { opacity: 0.4; }
 .folie-gross { position: fixed; inset: 0; z-index: 90; background: rgba(0, 0, 0, 0.92); overflow: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 12px; cursor: zoom-out; }
