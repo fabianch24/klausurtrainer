@@ -16,12 +16,12 @@ async function ausweis() {
   if (!u) throw new Error("abgemeldet");
   return u.getIdToken();
 }
-async function brueckeRuf(daten) {
+async function brueckeRuf(daten, frist) {
   let r;
   try {
     const token = await ausweis();
     // Als einfache Anfrage (Text) ohne eigene Kopfzeilen: So antwortet die Web-App von Google ohne Vorabprüfung des Browsers.
-    r = await fetch(BRUECKE, { method: "POST", body: JSON.stringify({ ...daten, token }), signal: AbortSignal.timeout(40000) });
+    r = await fetch(BRUECKE, { method: "POST", body: JSON.stringify({ ...daten, token }), signal: AbortSignal.timeout(frist || 40000) });
   } catch (e) { throw { meldung: e && e.message === "abgemeldet" ? "Bitte melde dich neu an." : "Keine Verbindung zu Google. Bist du online?" }; }
   let j = null;
   try { j = await r.json(); } catch (e) {}

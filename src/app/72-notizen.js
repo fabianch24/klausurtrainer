@@ -47,7 +47,9 @@ function notizFlaeche(mid, nr, inhalt, art) {
   };
   const male = () => { if (!breite) return; ctx.clearRect(0, 0, breite, hoehe); for (const s of striche) strich(s); if (aktiv && aktiv.s) strich(aktiv.s); };
   const groesse = () => {
-    const r = flaeche.getBoundingClientRect(), dpr = window.devicePixelRatio || 1; if (!r.width) return;
+    const r = flaeche.getBoundingClientRect(); if (!r.width || !r.height) return;
+    // ab 6.48: sehr hohe Blätter (mit Folienbildern) sprengen sonst die Grenze für Zeichenflächen (iPhone: rund 16 Millionen Punkte)
+    const dpr = Math.min(window.devicePixelRatio || 1, Math.sqrt(16e6 / (r.width * r.height)), 32000 / r.height);
     breite = r.width; hoehe = r.height;
     canvas.width = Math.round(breite * dpr); canvas.height = Math.round(hoehe * dpr);
     canvas.style.width = breite + "px"; canvas.style.height = hoehe + "px";

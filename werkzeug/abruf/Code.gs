@@ -321,7 +321,14 @@ function tag_(d, tok) {
   if (d.was === 'frist-weg') return fristWeg_(d);
   if (d.was === 'stundenplan') return stundenplanSetzen_(d);
   if (d.was === 'suche') { var tr = teil(function () { return suche_(String(d.q || '')); }); return tr.fehler ? { ok: false, fehler: 'intern', grund: tr.fehler } : { ok: true, treffer: tr }; }
+  if (d.was === 'folien-pdf') return folienPdf_(String(d.id || '')); // Originalfolien bei „Folie für Folie“ (ab 6.48)
   return { ok: false, fehler: 'was' };
+}
+function folienPdf_(id) { // nur PDFs, nur mit Fabians Anmeldung (tag_)
+  var f; try { f = DriveApp.getFileById(id); } catch (e) { return { ok: false, fehler: 'unbekannt' }; }
+  if (f.getMimeType() !== MimeType.PDF || f.isTrashed()) return { ok: false, fehler: 'unbekannt' };
+  if (f.getSize() > 30 * 1024 * 1024) return { ok: false, fehler: 'zu-gross' };
+  return { ok: true, name: f.getName(), daten: Utilities.base64Encode(f.getBlob().getBytes()) };
 }
 // Termine und Mails zeigt „Mein Tag“ ab 5.40 nicht mehr (Fabian: dort steht ohnehin nichts), dafür den Stundenplan (unten).
 // Neu aus Moodle und OLAT (ab 05.12.2026 ohne Eingang): zuletzt vom Abruf abgelegte Dateien (neuGemerkt_), neueste zuerst

@@ -108,6 +108,7 @@ def modul(kz):
         nr = int(os.path.basename(pfad)[1:3])
         if nr in vls:
             jm = json.load(open(pfad, encoding="utf-8"))
+            vls[nr]["folienzahl"] = jm.get("folien", 0)  # ab 6.48: Seitenzahl für die Originalfolien
             vls[nr]["mitlesen"] = [{"von": t["von"], "bis": t["bis"], "titel": ausschreiben(t["titel"]), "punkte": [ausschreiben(x) for x in t.get("punkte", [])]} for t in jm.get("teile", [])]
     # Feldermodell-Trainer (ab 6.22, nur FW1): Sätze mit ihren topologischen Feldern, src/inhalt/<kz>/felder.json
     pf = os.path.join(ordner, "felder.json")

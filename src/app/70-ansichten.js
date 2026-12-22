@@ -372,8 +372,10 @@ function infoBox(p) {
 /* ---------- Recap ---------- */
 // Folie für Folie (ab 5.56, Fabians Wunsch „der Vorlesung in der App folgen“): jede Folie mit Text, Titel und Stichpunkte
 function mitlesenBlatt(p, v) {
+  const z = folienBildAn(v) ? folienStand(v) : null, bilder = z && z.status === "da" ? z : null; // ab 6.48: Originalfolien aus Drive
   return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t) => h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
     h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
+    bilder ? folieBild(bilder, t.bis) : null,
     t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null,
     h("div", { class: "folie-schreibraum", "aria-hidden": "true" }))));  // ab 5.62 (Fabian: „mehr Platz zum Schreiben bei Folie für Folie“): liniertes Feld unter jeder Folie
 }
@@ -390,13 +392,17 @@ function viewRecap(p, m, nr, danach) {
   if (!v || !v.recap) return viewPruefung(p);
   const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(v.mitlesen && v.mitlesen.length && S.opt.mitlesen);
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
+  // Notizen liegen als Zeichnung über dem Blatt: mit Folienbildern ist es höher, deshalb eigene Notizen (ab 6.48)
+  const notizArt = folienweise ? (folienBildAn(v) ? "folie-bild" : "folie") : "";
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), notizLeiste(m.id, nr, folienweise ? "folie" : ""), notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), folienweise ? "folie" : ""),
+    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), folienweise ? folienBildLeiste(v) : null, notizLeiste(m.id, nr, notizArt),
+    notizArt === "folie-bild" && notizStriche(notizKey(m.id, nr, "folie")).length ? h("p", { class: "mini leise" }, "Deine früheren Notizen siehst du, wenn du die Originalfolien ausblendest.") : null,
+    notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), notizArt),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

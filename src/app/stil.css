@@ -948,6 +948,12 @@ body.im-spiel #himmel i { opacity: calc(var(--aurora-staerke) * .6); animation-p
 }
 /* Folie für Folie (ab 5.56) */
 .mitlesen { display: flex; flex-direction: column; gap: 14px; }
+.folie-bild { margin-top: 8px; width: 100%; border: 1px solid var(--linie); border-radius: 10px; overflow: hidden; background: #fff; }
+.folie-bild img { display: block; width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; }
+.folie-bild img:not([src]) { visibility: hidden; }
+.folienbild-leiste { gap: 6px; align-items: flex-start; }
+.folie-gross { position: fixed; inset: 0; z-index: 90; background: rgba(0, 0, 0, 0.92); overflow: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 12px; cursor: zoom-out; }
+.folie-gross img { max-width: 100%; max-height: calc(100% - 60px); object-fit: contain; background: #fff; }
 .folie-eintrag + .folie-eintrag { border-top: 1px solid var(--linie); padding-top: 12px; }
 .folie-kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .folie-nr { font-size: 13px; font-weight: 700; opacity: .7; white-space: nowrap; }
