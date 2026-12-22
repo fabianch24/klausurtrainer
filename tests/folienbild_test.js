@@ -37,7 +37,9 @@ const k = (x) => '[data-k="' + x + '"]';
     [['pointerdown', 20, 20, 1], ['pointermove', 80, 60, 1], ['pointerup', 80, 60, 0]].forEach(([t, x, y, b]) => c.dispatchEvent(new PointerEvent(t, { pointerId: 3, pointerType: 'pen', clientX: r.left + x, clientY: r.top + y, buttons: b, button: 0 }))); });
   const notizen = () => p.evaluate(() => Object.keys(localStorage).filter((x) => x.startsWith('kt-notiz|fw1-spr|1|s')));
   const vorher = await notizen();
-  ok(vorher.length === 1 && await p.evaluate(() => document.querySelectorAll('[data-k="notiz-canvas"]')[1].width > 0 && !document.querySelectorAll('[data-k="notiz-canvas"]')[0].width), 'Stift schreibt auf Folie 2, andere Zeichenflächen bleiben leer');
+  // Die Seite kann gerade neu gezeichnet worden sein: auf die Zeichenfläche warten
+  const gemalt = await p.waitForFunction(() => { const c = document.querySelectorAll('[data-k="notiz-canvas"]'); return c[1] && c[1].width > 0 && !c[0].width; }, null, { timeout: 10000 }).then(() => true, () => false);
+  ok(vorher.length === 1 && gemalt, 'Stift schreibt auf Folie 2, andere Zeichenflächen bleiben leer (' + vorher.length + ' Notiz, gezeichnet: ' + gemalt + ')');
   const n = anfragen.length;
   await p.reload(); await p.waitForSelector('[data-k="weiter"], .md, ' + k('mitlesen')); await anmelden(); await recap(); await p.waitForSelector(k('folie-bild-1') + '[src]', { timeout: 20000 });
   ok(anfragen.length === n, 'PDF bleibt auf dem Gerät gespeichert (keine zweite Anfrage)');
