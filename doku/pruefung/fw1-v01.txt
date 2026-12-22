@@ -1,0 +1,565 @@
+# FOLIEN
+## F1
+Einführung in die Sprachwissenschaft
+Viktor Köhlich / Yvonne Portele
+koehlich@em.uni-frankfurt.de /
+portele@lingua.uni-frankfurt.de
+Sitzung 1
+12.10.2026/14.10.2026
+## F2
+1 Allgemeines
+2 Sprache
+3 Linguistik als Disziplin
+Allgemein
+Generative Linguistik
+Weitere Herangehensweisen
+Linguistische Kernbereiche
+4 Ausblick
+## F4
+Unsere Daten
+Viktor Köhlich
+Institut für Linguistik, Johann Wolfgang
+Goethe-Universität
+koehlich@em.uni-frankfurt.de
+IG 4.312
+Sprechstunde: Mittwoch 16:00-17:00 Uhr (bitte über
+Olat eintragen)
+## F5
+Unsere Daten
+Yvonne Portele
+Institut für Linguistik, Johann Wolfgang
+Goethe-Universität
+portele@lingua.uni-frankfurt.de
+IG 4.318
+offene Sprechstunde: Mittwoch 11:00-12:00 Uhr
+## F6
+Herzlich Willkommen!
+Räume und Zeiten
+Sie befinden sich in der einsemestrigen Einführung in
+die Sprachwissenschaft. Dieser Kurs ist geöffnet für
+Studierende im Lehramt Germanistik ab PO 2023 sowie
+im Bachelor Germanistik ab PO 2025.
+Vorlesungstermine:
+Montag 10-12 Uhr: Hörsaaltrakt (Bockenheim) H12
+Montag 12-14 Uhr: Hörsaaltrakt (Bockenheim) H12
+Mittwoch 08-10 Uhr: Hörsaaltrakt (Bockenheim) H III
+Umfang der Veranstaltung: 1 Semester
+Leistungsnachweis: Anwesenheit (Teilnahmenachweis),
+Klausur am Ende des Semesters (Studienleistung oder
+Modulprüfung)
+## F7
+Tutorium
+Für Studierende im Bachelor Germanistik wird ein
+verpflichtendes Tutorium angeboten.
+Tutorium: Donnerstag 10-12 in SH 2.106 (Westend)
+Bitte beachten: Das Tutorium startet in Semesterwoche 2.
+## F8
+Zielsetzung
+Diese Veranstaltung verfolgt die folgenden Ziele
+Überblick über die zentralen Teildisziplinen in der
+Sprachwissenschaft
+Erlernen der Fachsprache, in der sprachliche Phänomene
+zu beschreiben sind
+Erlernen von Methoden zur Analyse von linguistischen
+Phänomenen und deren Anwendung
+Überprüfung der eigenen Überzeugungen, was Sprache,
+was Muttersprache ist
+Größtenteils auf Basis des Deutschen
+## F9
+Stellung dieser Veranstaltung im Studium
+Grundlage (Basismodul) für weiterführende Kurse in
+der (germanistischen) Linguistik
+der Didaktik der Deutschen Sprache
+der allgemeinen Sprachwissenschaft
+## F10
+Mit wem habe ich es zu tun?
+Studiengang
+Lehramt Deutsch
+BA Germanistik
+Studienziel / Fachsemester
+Lehramt Primarstufe (L1): Kurzfach / Langfach
+L 2, L3, L5
+Wirtschaftspädagogik
+Muttersprachen
+Deutsch
+andere?
+## F11
+Vorläufiger Ablauf
+Datum Thema
+12.10./15.10. Organisation/Einführung
+19.10./21.10.. Sprachlaute: Phonetik
+26.10./28.10. Sprachlaute: Phonologie
+02.11./04.11. Sprachlaute: Phonologie
+09.11./11.11. Graphematik
+16.11./18.11.. Worte: Morphologie
+23.11./25.11. Worte: Morphologie
+30.11./02.12. Satz: Syntax
+07.12./09.12. Satz: Syntax
+14.12./16.12. Wiederholung/Puffer
+## F12
+Vorläufiger Ablauf
+Datum Thema
+11.01./13.01.2027 Bedeutung: Semantik
+18.01./20.01. Bedeutung: Semantik
+25.01./27.01. Sprachgebrauch: Pragmatik
+01.02./03.02. Puffer/Übungen
+08.02./10.02. Klausurvorbereitung
+## F13
+Ablauf
+Vermittlung des nötigen Wissens in der Vorlesung
+Folien auf Olat (Unbedingt Kurs beitreten!)
+Kleinere Hausaufgaben zur Anwendung und
+Nachbereitung
+Jede Sitzung beinhaltet eine Wiederholung.
+Schriftliche Klausur (größtenteils multiple choice) am
+Ende des Semesters
+## F14
+Klausur
+Die Klausur findet statt am Mittwoch, 17.02.2027, von
+14-16 Uhr.
+im Hörsaaltrakt (Bockenheim) H V + H VI (Verteilung
+nach Nachnamen).
+Die Wiederholungsklausur findet am Mittwoch,
+24.03.2027, in IG 1.741b (IG Farben, Campus Westend)
+statt.
+Bei mehr als einer Klausur an einem Tag kann der
+Wiederholungstermin in eine der Klausuren
+wahrgenommen werden. Hierzu ist ein Antrag ans
+Prüfungsamt erforderlich.
+## F15
+Spielregeln
+Bitte schicken Sie wenn möglich keine Mails, z.B. bei
+Fehlzeiten etc.
+Für Fragen stehe ich nach der Sitzung sowie in meiner
+Sprechstunde zur Verfügung.
+Bitte tragen Sie sich im entsprechenden Olat-Kurs ein.
+Seien Sie aufmerksam im Kurs und arbeiten Sie mit!
+Zögern Sie nicht, Fragen zu stellen.
+## F16
+Hilfestellungen
+Die Universität bietet zahlreiche Hilfestellungen für
+verschiedene Bedürfnisse an.
+Zögern Sie nicht, Gebrauch von diesen Angeboten zu
+machen!
+S. Foliensatz des Büros für Chancengerechtigkeit.
+## F17
+Nachteilsausgleich
+Können Sie an der schriftlichen Klausur aus bestimmten
+Gründen nicht oder nur eingeschränkt teilnehmen, können
+Sie beim Prüfungsamt einen Antrag auf
+Nachteilsausgleich stellen.
+Sprechen Sie unbedingt frühzeitig mit Ihrem Prüfungsamt!
+## F18
+Fragen
+Fragen?
+## F19
+Einführende Literatur / Lexika
+Busch, A. & Stenschke, O. (2018): Germanistische
+Linguistik. Vierte Auflage. Tübingen: Narr
+Bußmann, H. (2008): Lexikon der Sprachwissenschaft.
+Stuttgart: Kröner
+Drügh et al. (2012): Germanistik: Sprachwissenschaft -
+Literaturwissenschaft - Schlüsselkompetenzen. Stuttgart:
+Metzler
+Glück, H. (2010): Metzler-Lexikon Sprache. Stuttgart:
+Metzler
+Meibauer et al. (2015): Einführung in die germanistische
+Linguistik. 3. Auflage. Stuttgart: Metzler
+Pittner, K. (2025): Einführung in die germanistische
+Linguistik. 3. Auflage. Tübingen: Narr Francke Attempto
+## F20
+Folien
+Die in diesem Kurs verwendeten Folien basieren auf
+Material von Gerrit Kentner.
+## F22
+Was ist Sprache?
+## F23
+Was ist Sprache?
+Sprache. Auf kognitiven Prozessen basierendes,
+gesellschaftlich bedingtes, historischer Entwicklung
+unterworfenes Mittel zum Ausdruck bzw. Austausch von
+Gedanken, Vorstellungen, Erkenntnissen und Informationen
+sowie zur Fixierung und Tradierung von Erfahrung und Wissen.
+H. Bußmann, 2008, Lexikon der Sprachwissenschaft
+## F24
+Was ist Sprache?
+Verwendung des Begriffs / Bedeutungsvarianten
+‘läuft bei Dir’ ist eine Redewendung aus der
+Jugendsprache.
+Er hat seine Sprache durch einen Unfall verloren.
+Es hat ihr glatt die Sprache verschlagen.
+Die Sprache unterscheidet den Menschen vom Tier.
+Er hat versucht, sie mit der Sprache der Blumen zu
+umgarnen.
+Sie hat in der Schule Französisch als Fremdsprache
+gewählt.
+Carla kann zwei Programmiersprachen.
+Die Sprache Goethes war prägend für eine ganze Epoche
+der deutschen Literatur.
+## F25
+Was ist Sprache?
+Verwendung des Begriffs / Bedeutungsvarianten
+Jugendsprache → soziologischer Aspekt
+Sprache durch Unfall verloren → neurophysiologische
+Grundlage
+Sprache verschlagen → Emotion, aktuelle
+Kommunikationssituation
+Mensch vs. Tier → genetische Veranlagung
+Sprache der Blumen → metaphorische Verwendung des
+Begriffs / Zeichensystem
+Fremdsprache → Einzelsprache/ Nationalsprache
+Programmiersprache → künstliches Zeichensystem zur
+Informationsverarbeitung
+Die Sprache Goethes → Sprachstil, ästhetischer Aspekt
+## F26
+Was ist Sprache?
+Ferdinand de Saussure unterscheidet
+Langue: einzelsprachlich ausgeprägtes System von
+Zeichen und Kombinationsregeln (Grammatik)
+Parole: “Rede”, “Sprechen”. Individuelle Tätigkeit,
+konkreter Sprechvorgang
+Faculté de langage: genetisch vorgegebene, auf
+neurophysiologischen Prozessen beruhende Fähigkeit des
+Menschen, kognitive und kommunikative Prozesse mittels
+Sprache zu steuern
+## F27
+Was ist Sprache?
+Wieviele Sprachen (i.S.v. natürliche Einzelsprache mit
+eigenem Lexikon, eigener Grammatik) gibt es?
+keine Einigkeit: Es wird meistens eine Zahl zwischen
+4000 und 5000 genannt, www.ethnologue.com listet
+7170 Sprachen auf (darunter tote Sprachen)
+Tendenz abnehmend: Viele Sprachen sind akut vom
+Aussterben bedroht
+Dokumentation (unerforschter) “neuer” Sprachen
+(Amazonasbecken, Zentralafrika, Neuguinea)
+## F28
+Was ist Sprache?
+Sprache oder Dialekt:
+Konflikte treten auf, wenn die Kriterien der nationalen
+Identität und der gegenseitigen Verständlichkeit nicht
+zusammenfallen (politische, historische, ethnische,
+religiöse oder andere Faktoren; z.B. Chinesisch wird als
+eine einzige Sprache betrachtet, obwohl es mehrere
+hundert Dialekte in China gibt, die gegenseitig mehr
+oder weniger unverständlich sind).
+## F31
+Was ist/ macht die Linguistik/Sprachwissenschaft?
+Untersuchungsgegenstand ist die natürliche menschliche
+Sprache.
+Die allgemeine Sprachwissenschaft beschränkt sich nicht
+nur auf die Beschreibung einer Einzelsprache, sondern hat
+den Anspruch, Phänomene in allen Sprachen zu erklären
+(Deutsch, Englisch, mexikanische Gebärdensprache,
+Yoruba, Japanisch, Alemannisch, Baskisch, Akan usw.).
+Wie sieht die Grammatik einer Einzelsprache aus?
+Welche Theorie macht die besten Vorhersagen für die
+Klasse aller natürlichen Sprachen?
+Was unterscheidet einzelne Sprachen, was haben sie
+gemeinsam?
+## F32
+Was ist/macht die Linguistik/Sprachwissenschaft?
+Naturwissenschaft oder Geisteswissenschaft? in jedem
+Fall: Humanwissenschaft.
+Unterschiedliche Herangehensweisen an Sprache
+An den Universitäten häufig bei den
+Geisteswissenschaften anzutreffen.
+Aber Sprache hat durchaus eine naturwissenschaftliche
+Komponente: Formulieren und Überprüfen falsifizierbarer
+Hypothesen, systematische Erhebung und Interpretation
+von Daten
+Geisteswissenschaftliche Herangehensweisen:
+Beschreibung sprachlicher Phänomene (nicht immer mit
+Erklärungsanspruch); Funktion der Sprache in der Kultur
+/ im gesellschaftlichen Kontext; etc.
+## F33
+Was ist/macht die Sprachwissenschaft?
+Es gibt sehr unterschiedliche Herangehensweisen an diesen
+Untersuchungsgegenstand, d.h. sehr unterschiedliche
+Strömungen.
+Generative Sprachwissenschaft (eng verknüpft mit
+Psychologie, Kognitionswissenschaft)
+Sprache im Rahmen der Kommunikationswissenschaft
+Soziolinguisitik
+Historische Linguistik
+Angewandte Linguistik
+...
+## F35
+Generative Linguistik
+Generative Sprachwissenschaft (Noam Chomsky, etc.)
+Zwei wesentliche Fragen: Wie ist unser sprachliches Wissen im
+Gehirn / Geist repräsentiert und wie kommt es da hinein?
+Es geht also um (spezifische) mentale Repräsentationen und
+um deren Erwerb.
+Antworten auf diese Fragen müssen folgenden Eigenschaften
+der menschlichen Sprache gerecht werden:
+Kreativität
+Systemcharakter
+Lernbarkeit
+## F36
+Generative Linguistik
+Kreativität: Wir haben die Fähigkeit, eine beliebige
+(unendliche) Anzahl von Sätzen auszudrücken.
+SprecherInnen sind kreativ. Der Kreativität sind aber
+formale Grenzen gesetzt. LinguistInnen wollen diese
+Grenzen abstecken.
+Wie weit geht sprachliche Kreativität? Was heißt das für
+den menschlichen Geist?
+Systemcharakter
+Lernbarkeit
+## F37
+Kreativität
+(1) a. Maria hat einen Apfel gegessen.
+b. Maria hat 5487 Äpfel gegessen.
+c. Maria hat x Äpfel gegessen (x ∈ {0 : ∞})
+(2) Ilona glaubt, dass Heiner weiß, dass Rudi gesagt hat,
+dass Ulla sich erkundigt hat, ob Maria denkt, dass Paul
+darum bitten sollte, dass Dieter fragen möge, ob Karlo
+überzeugt ist, dass... (usw.)
+(3) Der Hund, der die Maus, die die Katze [...] essen
+wollte, verjagte, sehnte sich nach seinem Frauchen.
+## F38
+Kreativität
+Wir haben die Fähigkeit, neue Wörter zu erfinden oder alte
+Wörter mit neuen Bedeutungen zu belegen.
+simsen, darthvadern, chatgpten
+kirschgrün
+Aber es gibt Grenzen der Kreativität:
+Unaussprechlich: Präsens von Der Dirigent hat die Oper
+uraufgeführt.
+## F39
+Systemcharakter
+Generative Sprachwissenschaft
+Kreativität
+Systemcharakter: Sprache kann als ein komplexes
+Regelsystem beschrieben werden (→ Grammatik). Die
+Grammatik unterscheidet verschiedene Subsysteme, die
+ebenfalls eigenen Regeln unterliegen. LinguistInnen
+verstehen den Terminus ‘Grammatik’ nicht so sehr als in
+Buchform gegossene Auflistung von Regeln, sondern als
+implizites Wissen, das SprecherInnen einer Sprache von
+ihrer Sprache haben - die Sprachkompetenz. Linguisten
+wollen dieses regelhafte Wissen erforschen - es geht also
+wieder um den menschlichen Geist.
+Lernbarkeit
+## F40
+Lernbarkeit
+Generative Sprachwissenschaft
+Kreativität
+Systemcharakter
+Lernbarkeit: Sprache muss gelernt werden und kann als
+Muttersprache mehr oder weniger mühelos gelernt
+werden; diese Mühelosigkeit vermissen wir oft beim
+Fremdspracherwerb. Wie kann es sein, dass kleine Kinder
+ein so hochkomplexes System wie ihre Muttersprache
+innerhalb der ersten 3-5 Lebensjahre erlernen?
+→ Sprachwissenschaft im Rahmen der
+Kognitionswissenschaft
+## F41
+Lernbarkeit
+Kreativität
+Systemcharakter
+Lernbarkeit: Kann der menschliche Geist die Unendlichkeit
+beherrschen?
+Wie kann man eine Sprache lernen, wenn diese unendlich
+viele Sätze hervorbringen kann?
+Wohl nicht, indem sich Sprachlernende alle Sätze merken,
+die in ihrer Umgebung vorkommen (und bei Bedarf
+verwenden) - das wäre kaum mit obigen Daten zur
+sprachlichen Kreativität vereinbar.
+Es gilt, das System hinter den Sätzen zu erlernen (die
+Grammatik).
+Übung: Prompten Sie eine KI, Ihnen einen Satz zu
+kreieren, der noch nie gesagt wurde.
+## F43
+Weitere Herangehensweisen an Sprache
+Sprachwissenschaft als Teil der
+Kommunikationswissenschaft → Pragmalinguistik,
+linguistische Pragmatik
+Sprache gibt es nur im Dialog.
+Wie vermitteln SprecherInnen in konkreten Situationen
+ihre Informationen?
+Was erreichen Menschen wie mit Sprache (befehlen,
+überzeugen, entschuldigen, danken, um etw. bitten...)?
+Welche Funktion haben sprachliche Strukturen in der
+Kommunikation?
+Interaktion verbaler und non-verbaler Kommunikation
+(Mimik, Gestik, Blickverhalten, Proxemik)
+Mit Sprache Handlungen vollziehen (‘How to do things
+with words.’, Rogers Searle)
+## F44
+Weitere Herangehensweisen an Sprache
+Sprache und Gesellschaft → Soziolinguistik.
+Sprache wird je nach sozialer Gruppe unterschiedlich
+verwendet.
+Sprache kodiert gesellschaftliche Unterschiede.
+Welche gesellschaftlichen Normen gelten bzgl. Sprache?
+(4) Los, mach schon!
+(5) Ich möchte Sie dringend bitten, die Sache zeitnah
+zu erledigen.
+Wer spricht welche Sprache wie und wann mit wem unter
+welchen sozialen Umständen und mit welchen Absichten
+und Konsequenzen?
+## F45
+Weitere Herangehensweisen an Sprache
+Historische Linguistik
+Nachzeichnen der Entwicklung der Sprache:
+Sprache verändert sich mit der Zeit.
+Wo kommen die Wörter her? → Etymologie
+bsp.: Grasmücke - ein grau geschmückter Vogel
+Lautwandel:
+mhd.: tumb, zimber, lamp, wambes
+nhd.: dumm, Zimmer, Lamm, Wams
+Inwieweit kann in verwandten Sprachen ein gemeinsames
+Sprachsystem (das einer gemeinsamen Ursprache?)
+nachgewiesen werden, und wie lassen sich die heutigen
+Differenzen daraus ableiten?
+## F46
+Weitere Herangehensweisen an Sprache
+Psycholinguistik
+Erwerb und Verarbeitung der Sprache:
+In welchen Schritten vollzieht sich der Spracherwerb
+beim Kind / bei Zweitsprachlernenden?
+dada  Ich will mitspielen!
+Was sagen uns Versprecher über die mentale
+Verarbeitung von Sprache?
+Reden ist Schweigen, Silber ist Gold!
+In welchen Schritten wird Sprache produziert,
+verstanden?
+Vom physikalischen Ereignis (Schallstrom) zur
+Bedeutung und andersherum
+## F47
+Weitere Herangehensweisen an Sprache
+Neurolinguistik (auch Teil der Kognitionswissenschaft)
+Lokalisation der Sprache im Gehirn / Sprachverlust:
+Welche Hirnareale sind bei sprachlichen Aufgaben aktiv?
+Was sagen aphasische Sprachstörungen über das
+Sprachsystem aus?
+Anwendungsbereiche: Klinische Linguistik,
+Patholinguistik, Logopädie
+## F48
+Weitere Herangehensweisen an Sprache
+Computerlinguistik
+Welche Aspekte der Sprache sind computationell
+modellierbar?
+Kann man einer Maschine Sprache beibringen? Was ist
+dafür nötig?
+Wie kann ein Computer übersetzen?
+Wie kann ein Computer eine Zusammenfassung einer
+Geschichte schreiben?
+Anwendungsbereich: Grammatik- und
+Rechtschreibprüfung, ChatGPT, Dialogsysteme,
+Durchforsten großer Sprachkorpora...
+## F49
+Was ist/macht die Sprachwissenschaft?
+Die Sprachwissenschaft hat vielfältige Beziehungen zu anderen
+akademischen Disziplinen:
+Philosophie
+Mathematik (formale Logik)
+Biologie (Anthropologie)
+Psychologie (Kognitionswissenschaft)
+Medizin (Patholinguistik, Neurolinguistik)
+Jura (Sprache und Recht)
+Physik (Akkustik, Psychoakustik - Beziehung zur
+Phonetik)
+Informatik
+Soziologie
+Literaturwissenschaft
+...
+## F51
+Kernbereiche
+Alle linguistischen (Sub-)Disziplinen brauchen einen
+gemeinsamen Beschreibungsapparat, der es erlaubt,
+sprachliche Phänomene zu analysieren. Die linguistischen
+Kernbereiche, auch Kernbereiche der Grammatik:
+Phonetik und Phonologie (Lautsystem)
+Morphologie (Wortstruktur)
+Syntax (Satzstruktur)
+Semantik (Bedeutung)
+Pragmatik (Sprachverwendung, Sprache und Handeln)
+## F52
+Phonetik und Phonologie
+Phonetik und Phonologie (Sprachlaute)
+Wie werden Laute realisiert?
+Die Lautfolge ‘glak’ könnte ein mögliches Wort des
+Deutschen sein, ‘bmakf’ wohl kaum.
+SprecherInnen des Deutschen wissen das - aber worauf
+gründet sich dieses Wissen?
+Wieso werden bestimmte Laute bei schnellem Sprechen
+verschluckt oder verändert? Wie sprechen Sie das Wort
+‘packen’ aus?
+Aufgabe an die Phonologie: Beschreibung des
+Lautinventars der Sprachen. Welche Lautkombinationen
+sind möglich und welche Prinzipien bestimmen die
+Kombinationsmöglichkeiten (Phonotaktik)? Wie sieht die
+Silbenstruktur aus? [...]
+## F53
+Morphologie
+Morphologie (Wortstruktur)
+Aus welchen Wortbestandteilen besteht
+‘Frühstücksei’ ?
+Blau-beere, Stachel-beere, Erd-beere, Him(?)-beere
+Paradigmen:
+laufen - lief - gelaufen
+raufen - *rief/ raufte - *geraufen/ gerauft
+Dankbar+keit; *Dankbar+heit - *Dumm+keit;
+Dumm+heit
+Aufgabe an die Morphologie: Beschreibung der
+Wortbildungsmöglichkeiten und -prozesse.
+## F54
+Syntax
+Syntax (Satzstruktur)
+Wörter stehen nicht allein, sondern typischerweise im
+Satz; viele Kombinationen sind möglich - aber nicht alle:
+(6) a. Der Hans will die Bücher in das Regal stellen.
+b. Die Bücher will der Hans in das Regal stellen.
+c. *Die Bücher wollen der Hans in das Regal stellen.
+d. In das Regal stellen will der Hans die Bücher.
+e. Die Bücher in das Regal stellen will der Hans.
+f. *Das Regal will der Hans die Bücher in stellen.
+g. *Der Hans die Bücher will in das Regal stellen.
+Aufgabe an die Syntax: Beschreibung aller erlaubten/
+grammatischen Satzstrukturen.
+## F55
+Syntax
+Ebenso: Warum steht das Verb im Deutschen an
+verschiedenen Stellen im Satz?
+(7) a. Ich kaufe Brot.
+b. Kaufst du Brot?
+c. Ich weiß, dass er Brot kauft.
+## F56
+Semantik
+Semantik (Bedeutung)
+Was bedeuten Wörter und Sätze? Wie erklären sich
+Mehrdeutigkeiten?
+Da läuft etwas Graues - ein Elefant. → ein grauer Elefant
+Da läuft etwas Großes - ein Elefant. 9 ein großer Elefant
+Wir haben gestern die Oma aus Hamburg abgeholt.
+Alle Kinder sind nicht gekommen.
+?Colorless green ideas sleep furiously.
+Schlaf endlich ein! - *Heiß endlich Paul!
+## F57
+Pragmatik
+Pragmatik (Sprachverwendung)
+How to do things with words
+situationsgebundene Verwendung von Wörtern und
+Sätzen.
+Aufforderung als Frage: “Kannst Du mir die Butter
+geben?”
+Sprache und Weltwissen
+Auch die Nummer 50 muss unter den Hammer.
+Sprechakte: “Hiermit beende ich die erste Sitzung.”
+## F59
+Ausblick
+Versuchen Sie im Campuskataolog Zugriff auf das
+folgende Buch zu erhalten.
+Busch, A., Stenschke, O. (2018). Germanistische
+Linguistik. Vierte Auflage. Tübingen: Narr.
+Diese Folien basieren auf Einheit 1.
+Für die Phonetik (und Phonologie) ist Einheit 3 relevant.
+
+
+# ZUSAMMENFASSUNG
+[u2] Was ist Sprache?: Sprache hilft Menschen dabei, Gedanken auszutauschen und Wissen weiterzugeben. Der Begriff hat verschiedene Bedeutungen, wie etwa eine konkrete Fremdsprache oder den persönlichen Sprachstil einer Person. Sprachwissenschaftler unterscheiden zudem zwischen den biologischen Grundlagen, dem abstrakten Regelsystem und dem tatsächlichen Sprechen. Ob ein gesprochener Dialekt als eigene Sprache gilt, hängt oft auch von der Politik ab. Beispiel: Wenn jemand sagt, dass er eine Fremdsprache lernt, meint er ein ganzes System aus Zeichen und Regeln. Sagt dieselbe Person nach einem Schreck, dass es ihr die Sprache verschlagen hat, meint sie ihr aktuelles, konkretes Sprechen. Langue = Das abstrakte System einer Einzelsprache mit all seinen Regeln und Zeichen.. Parole = Das konkrete Sprechen einer Person in einer bestimmten Situation.. Faculté de langage = Die biologisch angeborene Fähigkeit des Menschen, Sprache zu erwerben und zu nutzen..
+[u3] Was macht die Linguistik?: Die Linguistik ist die Wissenschaft von der menschlichen Sprache und versucht zu erklären, wie Sprachstrukturen im Kopf funktionieren. Dabei geht es darum, warum wir unendlich viele neue Sätze bilden können und wie Kinder in wenigen Jahren ein ganzes Regelwerk lernen. Neben der reinen Grammatik erforschen andere Bereiche auch, wo Sprache im Gehirn sitzt oder wie Sprache in der Gesellschaft genutzt wird. Beispiel: Ein Kind hört zu Hause nie eine fertige Liste aller existierenden Sätze, kann aber trotzdem im Alter von vier Jahren mühelos ganz neue Sätze bilden, weil es das zugrundeliegende Regelsystem verstanden hat. Generative Linguistik = Eine Sprachwissenschaft, die erforscht, wie sprachliches Wissen im menschlichen Geist repräsentiert ist und erworben wird.. Sprachkompetenz = Das unbewusste, im Kopf gespeicherte Regelwissen, das Sprecher über ihre Sprache besitzen.. Pragmalinguistik = Eine Wissenschaft, die untersucht, wie Menschen Sprache in konkreten Situationen nutzen, um Handlungen wie Bitten oder Befehlen auszuführen.. Soziolinguistik = Ein Teilbereich der Sprachwissenschaft, der den Sprachgebrauch in verschiedenen gesellschaftlichen Gruppen erforscht.. Neurolinguistik = Eine Disziplin, die untersucht, an welchen Orten im Gehirn Sprachverarbeitung stattfindet..
+[u4] Die Kernbereiche: Die Grammatik teilt sich in verschiedene Kernbereiche auf, die Sprache von den kleinsten Lauten bis hin zur Bedeutung untersuchen. Manche Fachbereiche schauen auf die Lautbildung oder den Aufbau von Wörtern, während andere den Satzbau analysieren. Wieder andere Bereiche beschäftigen sich damit, was Wörter bedeuten und wie Aussagen in der Alltagskommunikation verstanden werden. Beispiel: Wenn jemand am Esstisch fragt, ob man ihm die Butter geben kann, versteht der Empfänger das nicht als Frage nach seinen Muskelkräften, sondern als höfliche Bitte, die Butter zu reichen. Phonetik und Phonologie = Die Kernbereiche der Sprachwissenschaft, die sich mit den menschlichen Sprachlauten und deren erlaubten Kombinationen beschäftigen.. Morphologie = Die Lehre von der Struktur und dem inneren Aufbau von Wörtern.. Syntax = Der Bereich der Grammatik, der die Regeln für den korrekten Satzbau und die Wortstellung untersucht.. Semantik = Die Wissenschaft, die sich mit der festen Bedeutung von Wörtern und Sätzen befasst.. Pragmatik = Die Erforschung der Sprachverwendung und der Bedeutung von Äußerungen im jeweiligen Kontext..

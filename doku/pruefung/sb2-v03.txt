@@ -1,0 +1,467 @@
+# FOLIEN
+## F1
+BW-A/Sb2: Einführung in Erziehung sowie Innovation
+Bildung und Bildungspolitik:
+Warum unterscheiden sich
+Bildungssysteme?
+Prof. Dr. Julian Garritzmann
+Vorlesung
+12. Oktober 2026
+## F2
+Zusammenfassung der letzten Sitzung
+- Was sind Bildungssysteme?
+- „Gefüge aller Bildungsinstitutionen in einem Staat“
+- Was sind die relevanten Dimensionen von Bildungssystemen?
+- Fokus auf 3 Dimensionen: Enrollment, Ausgaben, Governance
+- Wie unterscheiden sich Bildungssysteme über Länder...?
+- ...und wie haben sie sich historisch entwickelt?
+## F3
+Überblick
+Warum unterscheiden sich Bildungssysteme? – Bildung und Bildungspolitik im
+Spannungsverhältnis zwischen verschiedenen Interessen
+## F4
+Traditionell wenige Kinder in Kitas (ca. Traditionell viele Kinder in Kitas (ca. 50%)
+10%), aber steigend (heute ca. 35%)
+Sehr frühes Tracking (10 Jahre) Sehr spätes Tracking (16 Jahre)
+Starkes duales Ausbildungssystem Schulische Berufsbildung
+Relativ späte Akademisierung Relativ frühe & starke Akademisierung
+Relativ geringe Bildungsausgaben Relativ hohe Bildungsausgaben
+Relativ geringe private Bildungsausgaben Relativ geringe private Bildungsausgaben
+Warum?
+## F5
+Überblick
+Warum unterscheiden sich Bildungssysteme? – Bildung und Bildungspolitik im
+Spannungsverhältnis zwischen verschiedenen Interessen
+Welche Faktoren und Akteure beeinflussen Bildungssysteme?
+Ziel der Vorlesung: breiter Überblick über zahlreiche wichtige Faktoren:
+1) Sozio-ökonomische Faktoren
+2) Politische Akteure
+3) Institutionen
+Relevanz?
+à Wer beeinflusst Bildungspolitik? (Wie) Reform & Innovation möglich? Warum
+wird (manchmal) nicht gemacht, was „wissenschaftlich sinnvoll“ ist?
+## F6
+Theorie-Gruppe 1:
+Sozio-ökonomische Faktoren
+## F7
+1) Sozio-ökonomische Faktoren
+- Demographie
+- Wirtschaftlicher Wohlstand
+- Technologischer Wandel (Industrialisierung, Deindustrialisierung,
+Automatisierung & Digitalisierung)
+- Globalisierung
+- Frauenerwerbstätigkeit
+## F8
+1.1) Demographie
+Def.: démos („Volk, Gruppe, Bevölkerung“) + graphé („Schrift, Beschreibung“)
+= Analyse von Bevölkerungsentwicklung, z.B.:
+- Altersstruktur & Geburtenzahlen
+- Geschlecht
+- Geographische Verteilung
+- Migration (Ein- und Auswanderung)
+- ...
+Warum relevant für Bildung?
+à direkte Effekte: Anzahl der Schüler*innen („demand“); Anzahl von
+Erwerbstätigen („supply“), etc.
+à indirekte Effekte: Veränderung politischer Einstellungen, etc.
+## F9
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Quelle: https://www.demografie-portal.de/SharedDocs/Bilder/Informieren/ZahlenFakten/Bevoelkerung_Altersstruktur_Ereignisse.png?__blob=poster&amp;v=13
+## F10
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Quelle: United States Census Bureau. (n. D.). From Pyramid to Pillar: A Century of Change.
+https://www.census.gov/content/dam/Census/library/stories/2018/03/graying-america-pyramid-pillar.jpg
+## F11
+Quelle: The Economist. (n.D.) From Tree to Kite. http://media.economist.com/sites/default/files/cf_images/20070728/CFB719.gif
+## F12
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Quelle: https://www.berlin-institut.org/online-handbuchdemografie/bevoelkerungsdynamik/auswirkungen/entwicklung-von-urbanisierung.html
+## F13
+1.2) Wirtschaftlicher Wohlstand
+- „Wagner‘s law“
+- Wagner, A. (1876) Allgemeine und theoretische Volkswirtschaftslehre. Erster Theil: Grundlegung. Winter.
+- Ähnlich: Wilensky, H. L. (1975). The Welfare State and Equality: Structural and Ideological Roots of
+Public Expenditures. University of California Press.
+- Wirtschaftlicher Wohlstand à höhere Regierungskapazität (z.B. über
+Steuern) à z.B. höhere Bildungsausgaben
+- These: Gewisses Niveau an Staatskapazität notwendig für öffentliche
+Bereitstellung von Bildung
+- Beispiele: frühe USA; Preußen; Entwicklungspfade in
+„Entwicklungsländern“; ...
+## F14
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Quelle: Busemeyer, M. R. (2015). Bildungspolitik im internationalen Vergleich (S. 41). UTB.
+## F15
+Quelle: Huebler, F. (03.08.2008). GDP per capita and years of education. https://huebler.blogspot.com/2008/08/wealth.html
+## F16
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Kaur, H., Baharom, A. H. & Shah Habibullah, M. (2014).
+Linkages between education expenditure and economic
+growth: Evidence from ‚CHINDIA‘. Journal of Business
+Management and Economics, 5(5), 109-119.
+## F17
+Also:
+Wirtschaftliches Wachstum à Bildung
+... aber gleichzeitig:
+Bildung à wirtschaftliches Wachstum
+- Jacob Mincer (1981): „Einkommensgleichung“: Bildung à Einkommen
+ln Einkommen = ln Einkommen0 + b1*Bildung + b2*Erfahrung + b3*Erfahrung 2
+- Robert Barro (2001) & „endogene Wachstumstheorie“: Länder mit mehr
+Bildung à mehr Wachstum
+Quellen: Mincer, J. (1981). Human capital and economic growth (NBER Working Paper 0803).
+National Bureau of Economic Research. https://doi.org/10.3386/0803
+12. Oktober 2026 BW-A/Sb2 – Prof. Garritzmann Barro, R. (2001). Human capital and growth. American Economic Review, 91(2), 12-17.
+## F18
+Quelle: OECD. (2020). Bildung auf einen Blick. OECD Publishing.
+## F19
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Canals, C. (19.05.2017). Education and economic growth. https://www.caixabankresearch.com/en/education-and-economic-growth
+## F20
+Bildquelle: https://unternehmensdemokraten.de/2016/10/24/das-henne-ei-problem-des-wandels/
+Paul Holland (1986): „The fundamental problem of causal inference“:
+Wir können nicht Yt(u) und Yc(u) bei derselben Untersuchungseinheit beobachten
+Holland, P. (1986). Statistics and Causal Inference. Journal of the American Statistical Association, 81, 945-960.
+## F21
+1.3) Technologischer Wandel
+- Industrialisierung: zunehmende Bedeutung von Industrie(produktion),
+Entwicklung von Agrar- zu Industriegesellschaft
+- Deindustrialisierung: abnehmende Bedeutung von Industrie(produktion),
+Entwicklung von Industrie- zu Dienstleistungs-/Wissensgesellschaft
+Warum relevant für Bildung?
+à direkte Effekte: veränderte Anforderungen an Bildung & Skills von
+Arbeitern (zunächst Sekundarschulen, dann berufliche +
+akademische Bildung)
+à indirekte Effekte: Parteienlandschaft & Gewerkschaften
+## F22
+Industrialisierung
+Quelle: https://www.thinglink.com/scene/492425660225028098
+## F23
+Deindustrialisierung
+Anteil Arbeiter*innen in Industrie 1991-2019 (an Gesamtbeschäftigung)
+## F24
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+https://ourworldindata.org/grapher/share-employment-agriculture-industry-services?facet=none&country=~DEU
+## F25
+Quelle: https://images.theconversation.com/files/116996/original/image-20160331-28436-popfkm.jpg?ixlib=rb-1.1.0&rect=0%2C523%2C4600%2C2231&q=45&auto=format&w=1356&h=668&fit=crop
+Genereller: Technologischer Wandel, Automatisierung & Digitalisierung
+Ähnlich wie (De-)Industrialisierung: Verändert Bildungsbedarfe
+1. These: Technologischer Wandel vernichtet Jobs, ersetzt Menschen
+## F26
+Genereller: Technologischer Wandel, Automatisierung & Digitalisierung
+Ähnlich wie (De-)Industrialisierung: Verändert Bildungsbedarfe
+1. These: Technologischer Wandel vernichtet Jobs, ersetzt Menschen
+2. These: Effekte von technologischem Wandel variieren über Bildung
+(„skill biased technological change“):
+- a) ältere Lit.: Niedrigqualifizierte vs. Hochqualifizierte
+- b) neuere Lit.: hängt von „Routinisierbarkeit“ ab à “decline of the middle“ (Goos,
+M. & Manning, A. (2007). Lousy and lovely jobs: The rising polarization of work in Britain. The Review of
+Economics and Statistics, 89(1), 118-133.)
+## F27
+1.4) Globalisierung
+- Drei Dimensionen:
+- Ökonomisch: Handel, Finanzen, Migration
+- Sozial-kulturell: Transfer von Kulturgütern (z.B. Hollywood, Netflix)
+- Politisch: Verschiebung von Macht (z.B. EU)
+Warum relevant für Bildung?
+- „Effizienztheorie“ (Kurzer 1991; Scharpf 1991):
+Globalisierung àFirmen mobiler à Steuerwettbewerb à
+Staaten müssen (Bildungs-)Ausgaben senken
+Kurzer, P. (1991). Unemployment in Open Economies: The Impact of Trade, Finance, and European Integration. Comparative Political Studies, 24(1). 3-30.
+Scharpf, F.W. (1991). Crisis and Choice in European Social Democracy. Cornell University Press.
+- „Kompensationstheorie“ (Cameron 1978; Katzenstein 1985):
+Globalisierung à Unsicherheit bei Bevölkerung à Nachfrage
+nach Kompensation à Staaten erhöhen (Bildungs-)Ausgaben
+Cameron, D. R. (1978). The Expansion of the Public Economy: A Comparative Analysis. American Political Science Review, 72(4), 1243-61.
+Katzenstein, P. J. (1985). Small States in World Markets: Industrial Policy in Europe. Cornell University Press.
+## F28
+Quelle: Our World in Data. (n. D.). Migration, financial integration and trade openness, world, 1880-1996. https://ourworldindata.org/uploads/2018/10/broadberry-migration.png
+## F30
+Globalisierung – Handel
+Wert exportierter Güter als Anteil am BIP
+Quelle: https://ourworldindata.org/trade-and-globalization
+## F31
+1.5) Frauenerwerbstätigkeit
+- In traditionellen Gesellschaften: Geschlechter-spezifische Aufteilung von
+Erwerbsarbeit & Familienarbeit
+- Frauenerwerbstätigkeit steigt insb. seit 60ern (aber große
+Länderunterschiede)
+## F32
+Frauenerwerbstätigkeit 1960-2022, (% der 15+jährigen weiblichen Bevölkerung)
+Source: https://ourworldindata.org/female-labor-supply (last access: 21.11.2024)
+## F33
+1.5) Frauenerwerbstätigkeit
+- Eng verbunden mit Bildungsexpansion: Frauen können profitieren als
+- Lernende à heute sogar Umkehrung der früheren Geschlechter-
+Bildungsungleichheit
+- Mütter (früher: „male breadwinner model“) à insb. frühkindliche
+Bildung („dual earner, dual care Model“)
+- Arbeitnehmerinnen (öffentlicher Sektor, Service-Economy)
+à aber: empirisch viel Variation über Länder & Zeit
+## F34
+12. Oktober 2026
+BW-A/Sb2 – Prof. Garritzmann
+Quelle: Busemeyer, M. R. (2015). Bildungspolitik im internationalen Vergleich (S. 43). UTB.
+## F35
+Zwischenfazit: Sozio-ökonomische Faktoren
+- Zahlreiche sozio-ökonomische Faktoren prägen Bildung, Bildungssysteme
+& Bildungspolitik, u.a.:
+- Demographie
+- Wirtschaftlicher Wohlstand
+- (De)Industrialisierung
+- Technologischer Wandel
+- Globalisierung
+- Frauenerwerbstätigkeit
+à Komplexe kausale Zusammenhänge zwischen diesen Faktoren („Henne &
+Ei“)
+## F36
+Theorie-Gruppe 2:
+Politische Akteure
+## F37
+2) Politische Akteure
+- Parteien & öffentliche Meinung
+- Organisierte Interessen
+- Kirchen
+- Internationale Organisationen
+## F38
+2.1) Parteien
+„Ask me my three main priorities
+for Government,
+and I tell you:
+Education, education,
+and education“
+Quelle: https://upload.wikimedia.org/wikipedia/commons/b/b6/Tony_Blair_crop.jpg
+## F39
+2.1) Parteien
+Parteiendifferenztheorie: Parteien haben unterschiedliche Ideologien &
+unterschiedliche Wählerschaften à unterschiedliche (Bildungs)politik
+Hibbs, Douglas A. (1977). Political parties and macroeconomic policy, American political science review, 71(4) 1467–1487.
+Aber wie? Konkurrierende Thesen:
+- Linke Parteien => höhere Bildungsausgaben, da Bildung zu
+Chancengleichheit & sozialem Aufstieg beitragen kann
+- Rechte Parteien => höhere Bildungsausgaben, da besonders ihre
+traditionelle Klientel profitiert
+- Neuere Studien => Parteieneffekt variieren über Bildungsbereiche & Zeit
+## F40
+Welche Effekte haben linke Parteien auf Bildungssysteme?
+- Frühkindliche Bildung:
+- höhere Ausgaben im internat. Vergleich (Bonoli & Reber 2010) & im
+Bundesländervergleich (Busemeyer & Seitzl 2018)
+- höhere Kita-Gebühren für reichere Eltern in deut. Kommunen (Goerres & Tepe 2013)
+- Schulen:
+- späteres Tracking, mehr Gesamtschulen (Österman 2017)
+- mehr schulische Berufsbildung (Busemeyer 2015)
+- Hochschulen:
+- mehr finanzielle Unterstützung für Studierende, vor allem aus einkommens-
+schwächeren Familien (Garritzmann 2016)
+- geringere Studiengebühren (Garritzmann 2016)
+- höhere Bildungsausgaben auf regionaler Ebene (Garritzmann, Röth & Kleider 2021)
+## F41
+Quellen dazu:
+Bonoli, G., & Reber, F. (2010) The Political Economy of Childcare in OECD Countries. European Journal of
+Political Research, 49, 97-118.
+Busemeyer, M.R., & Seitzl, L. (2017) The Partisan Politics of Early Childhood Education in the German
+Länder. Journal of Public Policy, 38(2), 243-274.
+Goerres, A., & Tepe, M. (2014) Für die Kleinen ist uns nichts zu teuer? Kindergartengebühren und ihre
+Determinanten in Deutschlands 95 bevölkerungsreichsten Städten zwischen 2007 und 2010. der
+moderne staat, 6(1), 169-190.
+Österman, M. (2017) Education, Stratification and Reform: Educational Institutions in Comparative
+Perspective. Uppsala University.
+Busemeyer, M. R. (2015). Skills and Inequality. Partisan Politics and the Political Economy of Education
+Reform in Western Welfare States. Cambridge University Press.
+Garritzmann, J. L. (2016). The Political Economy of Higher Education Finance. The Politics of Tuition Fees
+and Subsidies in OECD Countries, 1945-2015. Palgrave Macmillan.
+Garritzmann, J. L., Röth, L., & Kleider, H. (2021) Policy-Making in Multilevel Systems: Ideology, Authority,
+and Education. Comparative Political Studies, 54(12), 2155-2190.
+## F42
+Aber: Zunehmende Komplexität à Mehrdimensionaler Parteienwettbewerb
+## F43
+Öffentliche Meinung
+Demokratie nimmt an: Öffentliche Meinung beeinflusst Policies
+- Indirekt (z.B. durch Parteien) => Repräsentation
+- Direkt => Responsivität
+Welche Bildungspolitik wollen die Bürgerinnen & Bürger?
+Beeinflusst öffentliche Meinung Policies?
+à hängt ab von Salienz (= „Wichtigkeit“ des Themas)
+Culpepper, P. (2011) Quiet Politics. Corporate Control in Europe and Japan. Cambridge University Press.
+Busemeyer, M.R., Garritzmann, J.L., & Neimanns, E. (2020) A Loud But Noisy Signal? Public Opinion and
+Education Reform in Western Europe. Cambridge University Press.
+## F44
+Quelle: Busemeyer, M. R., Garritzmann, J. L., Neimanns, E. & Nezi, R. (2018). Investing in education in Europe: Evidence from a new survey of public
+opinion. Journal of European Social Policy, 28(1), 34-54.
+## F46
+Quelle: eigene Darstellung, unveröffentlicht
+## F47
+2.2) Organisierte Interessen
+Arbeitgeberverbände = Interessenvertretung der Arbeitgeber
+Gewerkschaften = Interessenvertretung der Arbeitnehmer*innen
+## F48
+Warum relevant für Bildung?
+à beeinflusst Bildungssysteme, insb. Ausbildung
+à duale Ausbildungssysteme nur in Ländern, wo Regierungen, Gewerkschaften
+& Arbeitgeber kooperieren („Korporatismus“)
+à Arbeitgeber verpflichten sich zur Ausbildung
+à Gewerkschaften verzichten auf hohe Lohnforderungen
+à Staat verzichtet auf „Bildungsmonopol“à reguliert & standardisiert
+Quelle: Busemeyer, M. R. & Trampusch, C. (2012). The Comparative Political Economy of Collective Skill Formation. In M.
+12. Oktober 2026 BW-A/Sb2 – Prof. Garritzmann Busemeyer & C. Trampusch (Hrsg). The Political Economy of Collective Skill Formation (S. 3-38). Oxford University Press.
+## F49
+Lehrergewerkschaften
+- In vielen Ländern ursprünglich mehrere Gewerkschaften mit unterschiedlichen
+Interessen (Sektoren, Religion, Geschlecht, Ideologie, etc.)
+- Heute teilweise eine Lehrergewerkschaft (FIN, MEX), teilweise mehrere
+à für Gesamt-/Gemeinschaftsschulen
+à für ähnlichere Gehälter
+à eher linken Parteien nah
+à für mehrgliedriges Schulsystem
+à für Stafflung von Lehrerbesoldung
+à eher Mitte-rechts Parteien nah
+- Lehrgewerkschaften mächtiger, wenn mehr „Veto-Punkte“ (Moe, T. & Wiborg, S. (2016). The
+Comparative Politics of Education. Cambridge University Press.)
+## F50
+2.3) Kirchen
+- Mittelalter: Kirchen der Haupt“anbieter“ von Bildung
+- Dom- & Klosterschulen à dezentral organisiert
+- Erste Hochschulen stark kirchlich geprägt
+- Insbesondere Protestanten Interesse an Bildungsexpansion (Bibelstudium)
+- 19. Jhd.: Staaten streben mehr Einfluss auf Bildung an
+- Staat-Kirche Konflikte (Lipset, S.M. & Rokkan, S. (1967) Party Systems and Voter Alignments:
+Cross-National Perspectives. The Free Press.)
+- Bildung als Hilfsmittel zur Staatenbildung (Max Weber; Andy Green)
+- Schulpflicht & Zentralisierung früher in Ländern mit „Nationalkirchen“ (z.B.
+Preußen, Skandinavien)
+- Zentralisierung entweder durch Liberale & Sozialdemokraten (z.B. BEL, FRA,
+SWE) oder durch Faschisten (JPN, ITA, GER, AUT) (Ansell, B.W. & Lindvall, J. (2013)
+The Political Origins of Primary Education Systems. American Political Science Review, 107(3), 34-54.)
+## F51
+2.4) Internationale Organisationen
+„The fight for education
+is too important
+to be left solely to the educators.“
+Key speaker bei der ersten OECD Konferenz zu Bildung
+(zitiert in: Ydesen, C. (2019) The OECD‘s Historical Rise in Education (S. 1). Palgrave Macmillan.)
+## F52
+2.4) Internationale Organisationen
+Wer?
+- OECD (Organisation für wirtschaftliche Zusammenarbeit & Entwicklung)
+-> Bildungsberichte („Bildung auf einen Blick“)
+-> PISA-Studien (Kompetenzmessung) -> „PISA-Schock“
+- UNESCO
+- Weltbank
+- EU Kommission
+Wie?
+- Soft Power (z.B. „best practice“ Beispiele, “benchmarking“)
+- Diffusion / Policy learning
+à oft Fokus auf ökonomischen Nutzen („Humankapital“)
+## F53
+Theorie-Gruppe 3:
+Institutionen
+## F54
+3) Institutionen
+=> „Spielregeln“ der Politik à strukturieren Verhalten und politische
+Dynamiken
+- Mehrebenensysteme (Governance) (s.o.)
+- Korporatismus (s.o.)
+- Pfadabhängigkeiten
+- Wahlsysteme
+## F55
+3.1) Mehrebenensysteme (Governance)
+= Zuständigkeiten können über nationale, supranationale & subnationale
+Ebenen verteilt sein
+- Dezentralisierung à mehr regionale Varianz
+à mehr Bildungsungleichheit
+à mehr Wettbewerb
+à weniger Standardisierung
+à Koordinationsprobleme
+à Siehe auch erste Vorlesung
+## F56
+3.2) Korporatismus
+= ein System von Interessen-Repräsentation
+-> Zusammenarbeit von Regierung, Gewerkschaften &
+Arbeitgeberverbänden zur koordinierten & kooperativen Steuerung in
+Wirtschaftsfragen (Siaroff; Schmitter; Lehmbruch)
+Warum relevant für Bildung?
+à enorme Auswirkungen auf Bildungssysteme
+à duale Ausbildungssysteme nur in korporatistischen Systemen
+à Gewerkschaften verzichten auf hohe Lohnforderungen
+à Arbeitgeber verpflichten sich zur Ausbildung
+à Regierung / Staat reguliert & standardisiert Prüfungen
+## F57
+3.3) Pfadabhängigkeiten
+- Grundidee: bestehende Institutionen begrenzen den Handlungsspielraum
+von Akteuren
+- Beispiel:
+## F59
+3.3) Pfadabhängigkeiten
+- Grundidee: bestehende Institutionen begrenzen den Handlungsspielraum
+von Akteuren
+- Eingeschlagene Pfade sind schwierig zu wechseln
+à positive Feedback-Effekte
+à Pfadabhängigkeiten (Paul Pierson; Theda Skocpol)
+à z.B. durch öffentliche Meinung oder Interessengruppen
+- Beispiele im Bereich Bildung:
+- Studiengebühren
+- Mehrgliedriges Schulsystem (à Lehrergewerkschaften; Eltern; ...)
+- Bildungsausgaben
+## F60
+3.4) Wahlsysteme (Iversen, T. & Soskice, D. (2006) Electoral Institutions and the Politics of Coalitions.
+American Political Science Review, 100(2), 165-181.)
+Verhältniswahl vs. Mehrheitswahl
+Mehrparteiensystem Zweiparteiensystem
+Koalitionsregierungen Einparteienregierung
+## F61
+Zwischenfazit Institutionen
+- Zahlreiche Institutionen prägen Bildungspolitik & Bildungssysteme
+- Mehrebenensysteme (Governance)
+- Pfadabhängigkeiten
+- Korporatismus
+- Wahlsysteme
+- Institutionen & politische Akteure interagieren -> komplexes
+Zusammenspiel
+## F62
+Zusammenfassung: Bildung im Spannungsverhältnis divergierender
+Interessen
+Bildungssysteme & Bildungspolitik werden von zahlreichen Faktoren
+beeinflusst
+- sozio-ökonomische Faktoren
+- Politische Akteure
+- Institutionen
+- Weitere Faktoren z.B. Ereignisse (Kriege, PISA-Studien,
+Naturkatastrophen, etc.), Patronage/Klientelismus, race inequality,
+school boards, ...
+Zum Beispiel zurückkehrend: Warum haben Deutschland & Schweden
+unterschiedliche Bildungssystem?
+## F64
+Pflichtliteratur zum Thema:
+Busemeyer, M. R. (2015). Bildungspolitik im internationalen Vergleich. UTB. (à insb. S. 40-55)
+Busemeyer, M. R. & Garritzmann, J. L. (2019). Bildungspolitik und der Sozialinvestitionsstaat. In H.
+Obinger & M.G. Schmidt (Hrsg.) Handbuch Sozialpolitik (S. 783-805). Springer.
+Schmidt, M. G. (2002). Warum Mittelmaß? Deutschlands Bildungsausgaben im internationalen
+Vergleich. Politische Vierteljahresschrift, 43(1), 3-19.
+Weiterführende Literatur:
+Ansell, B. W. (2008). University Challenges. Explaining Institutional Change in Higher Education. World Politics, 60(2),189-230.
+Ansell, B. W. & Lindvall, J. (2013). The Political Origins of Primary Education Systems. American Political Science Review, 107(3),
+505-522.
+Garritzmann, J. L. (2017). The Partisan Politics of Higher Education. PS: Political Science & Politics, 50(2), 413-417.
+Green, A. (2013). Education and State Formation: Europe, East Asia and the USA. Palgrave.
+Iversen, T. & Stephens, J. D. (2008). Partisan Politics, the Welfare State, and Three Worlds of Human Capital Formation.
+Comparative Political Studies, 41(4), 600-637.
+Soysal, Y. N., & Strang, D. (1989). Construction of the First Mass Education Systems in Nineteenth-Century Europe. Sociology of
+Education, 62(4), 277-288.
+Thelen, K. (2004). How Institutions Evolve. The Political Economy of Skills in Germany, Britain, the United States, and Japan.
+Cambridge University Press.
+
+
+# ZUSAMMENFASSUNG
+[u1] Klausurrelevant: Das musst du können: In der Klausur musst du die drei Erklärungsfaktoren für Bildungssysteme kennen: sozio‑ökonomische Faktoren (Einflüsse wie Wohlstand und Demographie), politische Akteure (z. B. Parteien, Lehrergewerkschaften, Kirchen) und Institutionen (z. B. Wahlsysteme, Mehrebenensysteme). Diese Faktoren bestimmen, warum Bildungssysteme in verschiedenen Ländern unterschiedlich aussehen. Sie helfen zu verstehen, welche Kräfte Bildungspolitik prägen. Beispiel: Ein Land mit hoher Wirtschaftskraft und einem proportional‑repräsentativen Wahlsystem investiert mehr in Schulen als ein Land mit geringem Wohlstand und Mehrheitswahl. sozio‑ökonomische Faktoren = Einflüsse aus Wirtschaft und Gesellschaft, zum Beispiel Wohlstand und Bevölkerungsstruktur.. politische Akteure = Personen oder Gruppen, die Bildungspolitik gestalten, etwa Parteien oder Gewerkschaften.. Institutionen = Regeln und Strukturen, die das politische Handeln leiten, zum Beispiel das Wahlsystem..
+[u2] Warum unterscheiden sich Bildungssysteme?: Bildungssysteme unterscheiden sich, weil Länder verschiedene historische und aktuelle Bedingungen haben. Das Beispiel Deutschland und Schweden zeigt Unterschiede bei Kita‑Nutzung, frühem oder spätem Tracking (Frühzeitige oder späte Aufteilung nach Schulformen), dualer bzw. schulischer Berufsbildung, Akademisierung und Bildungsausgaben. Die drei Gruppen von Erklärungen – sozio‑ökonomische Faktoren, politische Akteure und Institutionen – fassen die wichtigsten Einflussgrößen zusammen. Beispiel: In Schweden gehen mehr Kinder in die Kita und das Schultrennen (Tracking) erfolgt erst mit 16 Jahren, während in Deutschland nur wenige Kinder Kita‑Besuch haben und das Tracking bereits mit 10 Jahren beginnt. Demographie = Analyse von Alter, Geburten, Geschlecht und Migration der Bevölkerung.. Tracking = Frühe oder späte Aufteilung von Schülerinnen und Schülern in verschiedene Schultypen.. duales Ausbildungssystem = Kombination von betrieblicher Ausbildung und schulischer Bildung.. Akademisierung = Früher und stärkeres Angebot von Hochschulbildung.. Bildungsausgaben = Geld, das ein Staat für Schulen, Kitas und Hochschulen ausgibt..
+[u3] 1. Sozio-ökonomische Faktoren: Sozio‑ökonomische Faktoren umfassen Demographie (Zahl der Schülerinnen und Schüler und Erwerbstätigen), wirtschaftlichen Wohlstand (Wagner's law: Mehr Wohlstand → höhere Staatseinnahmen → mehr Geld für Bildung) und technologischen Wandel (Industrialisierung, De‑Industrialisierung, Digitalisierung). Das Henne‑Ei‑Problem beschreibt, dass Bildung und Wirtschaft sich gegenseitig beeinflussen, sodass die Kausalität schwer zu bestimmen ist. Globalisierung kann über die Effizienztheorie (Staat senkt Ausgaben) oder die Kompensationstheorie (Staat erhöht Ausgaben) wirken, und die steigende Frauenerwerbstätigkeit verändert Bildungsnachfrage und -angebot. Beispiel: Durch die zunehmende Digitalisierung benötigen Unternehmen mehr Fachkräfte mit IT‑Kenntnissen, sodass Schulen verstärkt Programmierkurse anbieten. Demographie = Direkter Einfluss über die Zahl der Lernenden und indirekter über politische Einstellungen.. Wagner's law = Theorie, dass reicheres Land mehr Steuern erhebt und deshalb mehr für Bildung ausgibt.. Henne‑Ei‑Problem = Schwierigkeit zu entscheiden, ob Bildung das Wachstum verursacht oder umgekehrt.. Routinisierbarkeit = Wie stark Arbeitsaufgaben automatisierbar sind; sinkt bei mittleren Qualifikationen.. Globalisierung = Weltweite Verflechtung von Wirtschaft, Kultur und Politik, die Bildungsbedarfe ändert..
+[u4] 2. Politische Akteure: Politische Akteure bestimmen die Bildungspolitik durch unterschiedliche Interessen. Die Parteiendifferenztheorie sagt, dass linke Parteien mehr Geld für frühkindliche Bildung, späteres Tracking und geringere Studiengebühren wollen, während rechte Parteien andere Schwerpunkte setzen. Öffentliche Meinung kann indirekt über Parteien (Repräsentation) oder direkt über Responsivität wirken, abhängig von der Salienz (Wichtigkeit) des Themas. Lehrergewerkschaften, Kirchen und internationale Organisationen (z. B. OECD, UNESCO) beeinflussen ebenfalls Reformen und Finanzierungen. Beispiel: Eine linke Partei führt höhere Kita‑Gebühren für wohlhabende Familien ein, um mehr Mittel für benachteiligte Kinder zu erhalten. Parteiendifferenztheorie = Erklärung, dass Parteien wegen unterschiedlicher Ideologien unterschiedliche Bildungsziele verfolgen.. öffentliche Meinung = Einstellungen der Bevölkerung, die Politiker beeinflussen können.. Salienz = Wie wichtig ein Thema für die Bevölkerung wahrgenommen wird.. Lehrergewerkschaften = Vertreter der Lehrkräfte, die über Gehälter und Schulformen mitentscheiden.. internationale Organisationen = Globale Institutionen wie OECD oder UNESCO, die Bildungsstandards vergleichen und Empfehlungen geben..
+[u5] 3. Institutionen: die „Spielregeln“ der Politik: Institutionen sind die „Spielregeln“ der Bildungspolitik. Mehrebenensysteme verteilen Zuständigkeiten auf nationale, regionale und supranationale Ebenen und erzeugen mehr Ungleichheit und Wettbewerb. Korporatismus bedeutet, dass Staat, Gewerkschaften und Arbeitgeber zusammen Entscheidungen treffen – das erklärt die duale Ausbildung. Pfadabhängigkeit beschreibt, dass einmal etablierte Institutionen schwer zu ändern sind, weil sie positive Rückkopplungen erzeugen. Das Wahlsystem (Verhältniswahl oder Mehrheitswahl) beeinflusst, ob ein Mehrparteiensystem mit Koalitionen oder ein Zweiparteiensystem entsteht. Beispiel: In einem Land mit Korporatismus verpflichten Unternehmen die Ausbildung von Lehrlingen, während die Gewerkschaften auf höhere Löhne verzichten und der Staat die Prüfungen standardisiert. Mehrebenensysteme = Verteilung von Zuständigkeiten auf verschiedene Regierungsebenen (national, regional, supranational).. Korporatismus = Kooperative Zusammenarbeit von Staat, Arbeitgebern und Gewerkschaften bei politischen Entscheidungen.. Pfadabhängigkeit = Einmal getroffene institutionelle Entscheidungen erschweren spätere Änderungen.. Wahlsysteme = Regeln, nach denen Stimmen in Sitze umgewandelt werden, z. B. Verhältniswahl oder Mehrheitswahl..
+[u6] Weitere Folieninhalte: Zusätzliche Folien vertiefen die Bedeutung von Demographie (Altersstruktur, Geburten, Migration) und Korporatismus (gemeinsame Steuerung von Ausbildung durch Staat, Arbeitgeber und Gewerkschaften). Demographische Veränderungen beeinflussen die Zahl der Lernenden und die politische Stimmung. Korporatismus erklärt, warum die duale Ausbildung nur in Ländern mit enger Zusammenarbeit dieser drei Akteure existiert. Beispiel: Ein Land mit starkem Bevölkerungsrückgang hat weniger Schülerinnen und Schüler, was zu kleineren Klassen und veränderten Finanzierungsbedarfen führt. Demographie = Studium von Bevölkerungsentwicklung, z. B. Alter, Geburtenrate, Migration.. Korporatismus = System, in dem Staat, Arbeitgeber und Gewerkschaften gemeinsam Politik gestalten, besonders im Ausbildungsbereich.. duale Ausbildung = Kombination aus betrieblicher Ausbildung und schulischer Bildung, typisch für korporatistische Systeme..

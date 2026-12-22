@@ -1,0 +1,1145 @@
+# FOLIEN
+## F1
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Einführung in die Sprachwissenschaft
+
+ Viktor Köhlich
+ koehlich@em.uni-frankfurt.de
+ Sitzung 8: Syntax I
+
+ 07.12.2026/09.12.2026
+
+ 1 / 67
+
+## F2
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 2 / 67
+
+## F3
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 3 / 67
+
+## F4
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Was bisher geschah
+ Allgemeines zum Sprachbegriff / Einordnung der
+ Sprachwissenschaft als akademische Disziplin
+ Phonetik / Phonologie
+ Artikulatorische Phonetik
+ Allophonie, Phonologische Prozesse, Silbe
+ Graphematik
+ Morphologie
+ Wortbegriff, Morphembegriff
+ Flexion
+ Wortbildung: Derivation und Komposition, Hierarchie
+ der Wortstruktur
+ Konzept des Kopfes → auch heute relevant
+ Heute: Syntax
+ 4 / 67
+
+## F5
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wiederholung
+
+ Wie unterscheiden sich Flexion, Derivation und
+ Komposition?
+ Wo steht der Kopf bei Komposita und Derivativa im
+ Deutschen? Welche Relevanz hat er?
+ Wie stelle ich Morpheme, Phoneme und Grapheme dar?
+ Wie viele Wörter enthält der folgende Satz?
+
+ (1) Fliegt die Fliege oder flog die Fliege zu den Fliegen?
+
+ 5 / 67
+
+## F6
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Hausaufgaben
+
+ Um welche Wortbildungsarten handelt es sich bei den
+ folgenden Beispielen?
+ Geschirrspüler, Geschirrspülmaschine, Leasing,
+ verfassungswidrig, Privatisierung, Brunch, HSV, (das)
+ Schreiben, (das) Hoch, filtern, unhöflich, Gerede,
+ verrechnen, Kripo
+
+ 6 / 67
+
+## F7
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Aufgaben
+ Geschirrspüler: 1. Derivation (spülen + -er), 2.
+ Rektionskompositum
+ Geschirrspülmaschine: Determinativkompositum (Geschirr
+ ist Determinans, Spülmaschine ist Determinatum), man
+ könnte noch argumentieren, dass Spülmaschine ebenfalls
+ ein Kompositum ist
+ Leasing: Nominales Derivat mit Suffix -ing (von engl. to
+ lease)
+ verfassungswidrig: adjektivisches Kompositum, widrig als
+ freies Inhaltsmorphem (wobei eher ungebräuchlich als
+ freies Morphem)
+ Privatisierung: Deadjektivisches Nominalderivat,
+ -(is)ierung als gebundenes Inhaltsmorphem
+ 7 / 67
+
+## F8
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Aufgaben
+
+ Brunch: Portmanteau, breakfast + lunch
+ HSV: Akronym → Hamburger Sportverein
+ (das) Schreiben: Konversion (Derivation ohne Suffix) vom
+ Verb schreiben
+ (das) Hoch: Konversion (Derivation ohne Suffix) vom
+ Adjektiv hoch
+ filtern: Wird auch als Konversion gewertet von Nomen
+ Filter zum Verb, denn -n ist ein Flexionssuffix (Infinitiv)
+
+ 8 / 67
+
+## F9
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Aufgaben
+
+ Gerede: Nominale Derivation mit Zirkumfix Ge-e vom
+ nicht-statischen Verb reden
+ verrechnen: Derivation mit Präfix ver- vom Verb rechnen
+ ohne Änderung der Wortart
+ Kripo: Multisegmentales Kurzwort, Kriminal + Polizei
+
+ 9 / 67
+
+## F10
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Hausaufgaben
+
+ Überlegen Sie sich weitere Komposita mit
+ Zweideutigkeiten!
+ In welche Bestandteile lassen sich die folgenden Wörter
+ zerteilen und wo ist jeweils der Kopf: Verkaufskandidat,
+ Umweltfreundlichkeitsgegner, umdenkbar
+ Der Kopf ist immer rechts!!
+ Verkauf+s+kandidat, Umweltfreundlichkeit+s+Gegner -
+ umweltfreundlich + keit - umwelt+freundlich,
+ umdenk+bar NICHT um+denkbar
+
+ 10 / 67
+
+## F11
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Heute:
+
+ Syntax Teil I
+ Hierarchie
+ Konstituenten und Konstituententests
+ Valenz
+ Grundlage dieser Sitzung:
+ Busch & Stenschke (2018): Germanistische Linguistik:
+ eine Einführung. Narr Francke Attempto (Kap. 7, 8)
+ Meibauer et al. (2015): Einführung in die germanistische
+ Linguistik. Stuttgart: Metzler (Kap. 4)
+
+ 11 / 67
+
+## F12
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 12 / 67
+
+## F13
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 13 / 67
+
+## F14
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wörter und Sätze
+ Nachdem wir Laute zu Morphemen und Morpheme zu
+ Wörtern zusammengesetzt haben, können wir nun Wörter
+ zu Sätzen zusammenfügen.
+ Wir haben gesehen: Morpheme sind listenförmig
+ gespeicherte Einheiten und lassen sich zu komplexen
+ Wörtern zusammenfügen.
+ Sätze sind nicht listenförmig gespeichert.
+ Stattdessen haben wir sprachspezifisches Regelwissen
+ über den Satzbau, das es uns erlaubt, aus einer limitierten
+ Morphemmenge eine potentiell unlimitierte Menge von
+ Sätzen zu generieren.
+ Das ist Syntax: Ein System von Regeln, aus dem wir aus
+ einem Grundinventar kleinerer Einheiten wohlgeformte,
+ und eben nur wohlgeformte Sätze, einer Sprache ableiten
+ können (adaptiert aus Busch/Stenschke 2018, S. 124).
+ 14 / 67
+
+## F15
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wörter und Sätze
+ Aber was ist überhaupt ein Satz?
+ Minimal besteht ein Satz aus einem (finiten) Verb, dem
+ Prädikat, sowie allen Satzgliedern, die das Prädikat
+ fordert.
+ Verben brauchen im Deutschen immer ein Subjekt.
+ Verben wie schlagen brauchen daneben zwingend ein
+ (Akkusativ-) Objekt.
+ Der Satz ist eine abgeschlossene Einheit und die größte
+ Einheit, die man mit den Regeln der Syntax bilden kann
+ (nach Gallmann 2005).
+ Es müssen aber nicht nur alle Bestandteile vorhanden
+ sein. Diese können nur in bestimmten Reihenfolgen
+ auftreten.
+ 15 / 67
+
+## F16
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 16 / 67
+
+## F17
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortabfolge
+
+ (2) a. Manu trinkt gerne Kaffee.
+ b. *Manu gerne trinkt Kaffee.
+ c. *Manu Kaffee trinkt gerne.
+ d. *Gerne Kaffee Manu trinkt.
+ e. Kaffee trinkt Manu gerne.
+ f. ?Kaffee trinkt gerne Manu.
+ g. Gerne trinkt Manu Kaffee.
+ h. ?Gerne Kaffee trinkt Manu.
+
+ 17 / 67
+
+## F18
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortabfolge und Bedeutung
+ Oft beeinflusst die Wortreihenfolge die Bedeutung:
+
+ (3) a. Kim beobachtet Luca und Alex.
+ b. Luca beobachtet Kim und Alex.
+ c. Luca und Kim beobachtet Alex.
+
+ aber nicht immer...
+
+ (4) a. Der Lehrer hat die Schülerin gelobt.
+ b. Die Schülerin hat der Lehrer gelobt.
+
+ Wie gesagt: Nicht jede beliebige Reihenfolge führt zu
+ grammatikalischen Sätzen:
+
+ (5) *hat Schülerin gelobt Lehrer der die.
+ 18 / 67
+
+## F19
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Syntaktischer Status
+ Mehrere Einzelwörtern kann ein- und derselbe
+ syntaktische Status/dieselbe syntaktische Funktion
+ zugeschrieben werden.
+ Aber: Gleichartige Wortabfolgen haben nicht unbedingt
+ denselben syntaktischen Status/dieselbe syntaktische
+ Funktion.
+
+ (6) a. Kim liebt Alex und Manu.
+ b. Kim liebt *Alex und Manu liebt Eike.
+ (7) a. Alex glaubt, dass Manu zugunsten von Kim nie
+ etwas unternommen hätte.
+ b. Alex glaubt, dass Manu ? zugunsten von Kim nie
+ etwas unternommen worden wäre.
+
+ 19 / 67
+
+## F20
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Syntaktischer Status
+
+ Von welchem Status sprechen wir überhaupt?
+
+ (8) Kim liebt Alex und Manu.
+
+ Subjekt: Kim
+ Prädikat: liebt
+ (Akkusativ-) Objekt: Alex und Manu
+
+ 20 / 67
+
+## F21
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Syntax
+
+ Aufgaben an die Syntax:
+ Welche Bestandteile sind nötig, um einen Satz zu
+ bilden? Welche Funktion haben diese?
+ Welche Reihenfolge ist erlaubt, welche nicht?
+ Herangehensweise: Welche Struktur liegt den
+ grammatischen Sätzen zugrunde?
+ Es gibt unzählige Syntax- (Grammatik-??) Theorien, die
+ sich mit diesen Fragen auseinandersetzen, aber die
+ Herangehensweise ist in der Regel gleich.
+
+ 21 / 67
+
+## F22
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 22 / 67
+
+## F23
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 23 / 67
+
+## F24
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Komplexität
+ Wie erwähnt, besteht der Satz nicht nur aus einer Folge
+ von Wörtern. Vielmehr lassen sich Einzelwörter in höhere
+ Einheiten gruppieren.
+
+ (9) Regina, die gestern dem Nachbarn, der im Hinterhof
+ des Hauses, welches in der Grünstraße steht, hilflos
+ wartete, geholfen hat, ist Vorsitzende des
+ Schützenvereins.
+
+ Die relevanten Einheiten nennen sich Konstituenten (oft
+ aber nicht immer gleichgesetzt mit Satzglieder ).
+ Wichtig: Alle Einzelwörter in einem Satz sind jeweils
+ Konstituenten und der ganze Satz ist eine komplexe
+ Konstituente.
+ Aber: Einiges dazwischen (z.B. dem + Nachbarn) hat
+ eben auch Konstituentenstatus. 24 / 67
+
+## F25
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Konstituenten
+
+ Arbeitsdefinition: Eine Konstituente ist eine kohärente
+ Wortgruppe mit syntaktischer Funktion und/oder
+ Bedeutung. Einzelwörter sind ebenfalls Konstituenten.
+ Die Analyse, was eine Konstituente ist, nennt sich
+ Konstituentenanalyse oder IC-Analyse (immediate
+ constituent analysis).
+ Diese Analyse basiert auf sog. Konstituententests.
+
+ 25 / 67
+
+## F26
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 26 / 67
+
+## F27
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Konstituententests
+
+ Wichtiger Disclaimer: Es existieren verschiedene Tests, die
+ nicht immer alle gleich gut anwendbar sind.
+ Ersetzung, Pronominalisierung, Weglassen, Fragen,
+ Koordination, Verschieben, Topikalisieren
+
+ 27 / 67
+
+## F28
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Ersetzungsprobe
+
+ Die Ersetzungsprobe/Ersatzprobe (Substitution) testet,
+ ob eine Folge von Einzelwörtern ohne
+ Grammatikalitätsverlust durch ein Einzelwort ersetzt
+ werden kann. Wenn ja, spricht dies für
+ Konstituentenstatus.
+ Die langen Winterabende
+ Winterabende versetzen mich in Melancholie
+ Alle
+
+ 28 / 67
+
+## F29
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Pronominalisierung
+ Eine Untergruppe der Ersetzungsprobe ist der
+ Pronominalisierungstest.
+ Was sich pronominalisieren (= durch ein Pronomen
+ ersetzen) lässt, ist eine Konstituente.
+
+ (10) a. Hannes und Wiebke wohnen in Neukölln. −− >
+ Sie wohnen in Neukölln.
+ b. Hannes und Wiebke wohnen in Neukölln. −− >
+ Sie wohnen dort.
+ c. Heutzutage sind viele Studierende sehr fleißig.
+ Frühere Generationen waren das nicht.
+ d. Justus glaubt, dass Lotta gewinnt. −− > Justus
+ glaubt es.
+ e. Hans wartet auf den Bus. −− > Hans wartet
+ darauf.
+ 29 / 67
+
+## F30
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Pronominalisierung
+
+ Problem: Ein relativ grober Test, da sich viele
+ Konstituententypen prinzipiell nicht pronominalisieren
+ lassen.
+ Frage: Was ist überhaupt ein Pronomen?
+ Personalpronomen: Hannes und Wiebke → Sie
+ Determinativpronomen: sehr fleißig → das
+ Adverbialpronomen / Pronominaladverb: auf X → darauf
+
+ 30 / 67
+
+## F31
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Weglassprobe
+
+ In geeigneten Konstruktionen können Konstituenten
+ weggelassen werden (sog. Ellipse): Die Weglassprobe
+
+ (11) a. Hans liebt scharfes Essen und Anne hasst
+ scharfes Essen.
+ b. Lucia arbeitet in Rom und Alex wohnt in Rom.
+
+ 31 / 67
+
+## F32
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Weglassprobe
+
+ Achtung: Die Weglassprobe führt nicht immer zu
+ glaubwürdigen Ergebnissen, denn es ist möglich, mehr als
+ eine Konstituente gleichzeitig zu tilgen, wenn sie
+ beieinander stehen:
+
+ (12) Hans verkauft Manu ein Buch
+ und Anne schenkt ? Manu ein Buch.
+
+ 32 / 67
+
+## F33
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Frageprobe
+
+ Konstituentenstatus hat, wonach gefragt werden kann:
+ Die Frageprobe
+
+ (13) a. Wer kommt zu Besuch? – Kims Onkel.
+ b. Wann fahren wir nach Berlin? – Im Juli.
+ c. Was für Popcorn isst Du gern? – Sehr salziges.
+ d. Warum isst Du diesen Stinkekäse? – Weil er mir
+ schmeckt.
+ e. Was hat Peter gestern gemacht? – Laternen für
+ den Umzug gebastelt.
+
+ 33 / 67
+
+## F34
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Koordinationstest
+
+ Was koordiniert werden kann, ist eine Konstituente: Der
+ Koordinationstest
+
+ (14) a. Die Vase [steht auf dem Tisch] und [sieht gut
+ aus].
+ b. Einige Studierende stellen [sehr kluge] und
+ [keineswegs triviale] Fragen.
+ c. [Mein Mitbewohner] und [sein lustiger Schwager]
+ kommen morgen zu Besuch.
+
+ 34 / 67
+
+## F35
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Verschiebeprobe
+
+ Konstituentenstatus hat, was umgestellt/verschoben
+ werden kann: Die Verschiebeprobe (sog. Permutation)
+
+ (15) a. Er hat den Sekt, den Du haben wolltest, nicht
+ bekommen.
+ b. Er hat den Sekt nicht bekommen, den Du haben
+ wolltest.
+
+ 35 / 67
+
+## F36
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Topikalisierung
+ Eine besondere Art der Umstellung ist die
+ Topikalisierung.
+ Dadurch wandert eine Konstituente vor das finite Verb im
+ Hauptsatz und besetzt das Vorfeld (s. nächste Sitzung).
+ Möglich im Deutschen durch V2-Stellung im Hauptsatz.
+
+ (16) a. [Lothar aus Freiburg] hat seiner Mutter Kaffee
+ mit Milch zubereitet.
+ b. [Kaffee mit Milch] hat Lothar aus Freiburg seiner
+ Mutter zubereitet.
+ c. [Seiner Mutter] hat Lothar aus Freiburg Kaffee
+ mit Milch zubereitet.
+ d. [Kaffee mit Milch zubereitet] hat Lothar aus
+ Freiburg seiner Mutter.
+ 36 / 67
+
+## F37
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Anwendungsbeispiel
+
+ (17) Regina, die gestern dem Nachbarn, der im Hinterhof
+ des Hauses, welches in der Grünstraße steht, hilflos
+ wartete, geholfen hat, ist Vorsitzende des
+ Schützenvereins.
+
+ Welche Konstituenten können Sie hier identifizieren?
+ ... mithilfe welcher Tests?
+
+ 37 / 67
+
+## F38
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 38 / 67
+
+## F39
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Ambiguitäten
+
+ Mehr noch als in der Morphologie kommt es in der
+ Syntax zu Ambiguitäten (Mehrdeutigkeiten).
+
+ (18) Der Mörder hat den Koch mit dem Messer getötet.
+
+ Dieser Satz hat (mindestens) zwei Lesarten. Welche?
+ 1. Messer als Tötungsinstrument
+ 2. Messer gehört zum Koch
+ → Je nach Lesart ergeben sich unterschiedliche
+ Konstituentenstrukturen.
+
+ 39 / 67
+
+## F40
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Ambiguitäten
+
+ (19) Der Mörder hat den Koch mit dem Messer getötet.
+
+ Konstituententests tragen zur Auflösung solcher
+ Ambiguitäten bei.
+
+ (20) Der Mörder hat [ihn] getötet – Der Mörder hat [ihn]
+ mit dem Messer getötet.
+ (21) Wen hat der Mörder getötet? [Den Koch] – [Den
+ Koch mit dem Messer]
+ (22) Den Koch mit dem Messer hat der Mörder getötet. –
+ Den Koch hat der Mörder mit dem Messer getötet.
+
+ 40 / 67
+
+## F41
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Anwendung
+
+ Welche Mehrdeutigkeiten können Sie in folgendem
+ Beispiel erkennen und wie können diese aufgelöst werden?
+
+ (23) Er hat den Mann mit dem Fernglas gesehen.
+
+ 41 / 67
+
+## F42
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 42 / 67
+
+## F43
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Konstituentenklassifikation
+
+ Durch die IC-Analyse (immediate constituent analysis)
+ können wir hierarchische Struktur ermitteln, sie sagt uns
+ aber wenig über Abfolgeregularitäten.
+ Nicht nur Wörter unterliegen Abfolgebeschränkungen,
+ sondern auch komplexe Konstituenten:
+
+ (24) a. Die grüne Ente – hat geschlafen.
+ b. *Hat geschlafen – die grüne Ente.
+
+ 43 / 67
+
+## F44
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Konstituentenklassifikation
+
+ Um Abfolgeregularitäten beschreiben zu können, sollten
+ die ermittelten Konstituenten zunächst klassifiziert
+ werden.
+ Klassifikationskriterium: Wortarten und ihre
+ Distribution.
+ Mit anderen Worten: Die Distribution (=
+ Verteilung/Verwendung) bestimmter Konstituenten im
+ Satz ist ein weiteres Kriterium für Wortartenstatus.
+
+ 44 / 67
+
+## F45
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Konstituentenklassifikation
+ Wir stellen uns die folgenden Fragen:
+ Was für ein Element ist X?
+ Welche Aufgabe hat X im Satz?
+ Wir bestimmen zunächst Wortarten im Satz (wobei es gar
+ nicht so leicht ist eine einheitliche Wortartenklassifikation
+ zu finden).
+ Z.B. Ente ist ein Nomen.
+ Die komplette Konstituente die grüne Ente, die wie das
+ Nomen Ente distribuiert ist, ist eine sog. Nominalphrase
+ mit Ente als Kopf.
+ Wir erinnern uns: Köpfe projizieren ihre Eigenschaften.
+ Jede Konstituente enthält also einen Kopf. Dieser
+ projiziert eine Phrase, welche die Eigenschaften der
+ jeweiligen Wortart des Kopfes enthält.
+ 45 / 67
+
+## F46
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortarten und Phrasen
+ Die Haustiere
+ Die langen Winterabende
+ Kinder
+ *Empfindlich erfreuen mich.
+ *Telefonieren
+ *Gestern
+ *Auf der Mauer
+
+ {Die Haustiere, Kinder, die langen Winterabende} haben
+ dieselbe Distribution.
+ Wortart der primitivsten Konstituente: Nomen.
+ Konstituenten mit derselben Distribution wie Nomen:
+ Nominalphrase.
+
+ 46 / 67
+
+## F47
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortarten und Phrasen
+ telefonieren.
+ gehen ins Schwimmbad.
+ erfreuen mich.
+ Kinder helfen den Erwachsenen.
+ *wegen des Streiks.
+ *außerordentlich.
+ *grün.
+
+ {telefonieren, gehen ins Schwimmbad, erfreuen mich, helfen
+ den Erwachsenen} haben dieselbe Distribution.
+ Wortart der primitivsten Konstituente: Verb.
+ Konstituenten mit derselben Distribution wie Verben:
+ Verbalphrase (im Prinzip alles, was vom Verb abhängig ist!).
+
+ 47 / 67
+
+## F48
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortarten und Phrasen
+
+ empfindlich.
+ seiner Frau treu.
+ Peter ist außerordentlich schlau.
+ *helfen den Erwachsenen.
+ *wegen des Streiks.
+ *gestern.
+
+ {empfindlich, außerordentlich schlau, seiner Frau treu} haben
+ dieselbe Distribution.
+ Wortart der primitivsten Konstituente: Adjektiv.
+ Konstituenten mit derselben Distribution wie Adjektive:
+ Adjektivphrase.
+
+ 48 / 67
+
+## F49
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortarten und Phrasen
+
+ schnell.
+ plötzlich.
+ Peter rennt jeden Tag.
+ *Kuchen essen.
+ *die Katze.
+ *schnelles.
+
+ {schnell, plötzlich, jeden Tag} haben dieselbe Distribution.
+ Wortart der primitivsten Konstituente: Adverb.
+ Konstituenten mit derselben Distribution wie Adverbien:
+ Adverbphrase.
+
+ 49 / 67
+
+## F50
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Wortarten und Phrasen
+ zur Miete.
+ in Berlin.
+ Peter wohnt auf dem Dachboden der Villa.
+ *helfen den Erwachsenen.
+ *wegen des Streiks.
+ *gestern.
+
+ {zur Miete, in Berlin, auf dem Dachboden der Villa} haben
+ dieselbe Distribution.
+ All diesen komplexen Konstituenten ist gemein, dass sie eine
+ Präposition enthalten. Diese Präposition fordert unter
+ anderem einen bestimmten Kasus. Wir sprechen deswegen von
+ Präpositionalphrasen.
+
+ 50 / 67
+
+## F51
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Darstellung
+
+ Syntaktische Zusammenhänge lassen sich ebenfalls in
+ Strukturbäumen darstellen. Geht man davon aus, dass Verb
+ immer das wichtigste Element im Satz ist, bildet es den Kopf
+ eines Satzes. Entsprechend projiziert es seine Eigenschaften
+ auf die gesamte Verbalphrase (VP).
+
+ (25) VP
+
+ N V
+ Ute rennt
+
+ 51 / 67
+
+## F52
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Rollen von Konstituenten
+
+ Wir können ermitteln, welche Funktion eine Konstituente,
+ einfach wie komplex, im Satz ausführt.
+ Dabei ist wichtig zu verstehen, dass die (syntaktische)
+ Kategorie und die Funktion korrelieren, aber nicht
+ gleichzusetzen sind.
+
+ (26) Peter gibt Anna das Buch für seine Kinder.
+
+ 52 / 67
+
+## F53
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Rollen von Konstituenten
+
+ (27) Peter gibt Anna das Buch für seine Kinder.
+
+ Nominalphrase → Subjekt: Peter
+ Verbalphrase → Prädikat: gibt
+ Nominalphrase → Dativobjekt (indirektes Objekt): Anna
+ Nominalphrase → Akkusativobjekt (direktes Objekt): das
+ Buch
+ Präpositionalphrase → Präpositionalobjekt (indirektes
+ Objekt): für seine Kinder
+
+ 53 / 67
+
+## F54
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Zwischenaufgabe
+
+ Ermitteln Sie in den folgenden Sätzen: Alle
+ Konstituenten, die syntaktische Funktion dieser
+ Konstituenten, ihre Phrasenkategorie.
+
+ (28) Wir haben schon viele Bücher der Staatsbibliothek
+ geschenkt.
+ (29) Wir haben schon viele Bücher der Staatsbibliothek
+ gelesen.
+
+ 54 / 67
+
+## F55
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 55 / 67
+
+## F56
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Valenz
+
+ Einige Konstituenten binden zwangsläufig weitere
+ Konstituenten an sich und formen mit diesen eine
+ komplexe Konstituente. Sie brauchen also andere
+ Konstituenten (quasi Mitspieler ), um im Satz
+ grammatikalisch richtig verwendet werden zu können.
+ Besonders deutlich wird dies bei Verben.
+
+ (30) a. Er gibt Anna das Buch.
+ b. *Er gibt.
+ c. *Er gibt Anna.
+
+ Dieses obligatorische Binden anderer Konstituenten nennt
+ sich Valenz, ein Begriff aus der Chemie.
+
+ 56 / 67
+
+## F57
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Valenz
+
+ Valenz wird besonders deutlich am Verb.
+ schlafen (intransitiv, einwertig) fordert ein Subjekt.
+ reparieren (transitiv, zweiwertig) fordert Subjekt und
+ Objekt.
+ schenken (ditransitiv, dreiwertig) fordert Subj., direktes
+ Obj. und indirektes Obj.
+ schneien (nullwertig), Subjektstelle wird durch expletives
+ “es” (auch Pseudoaktant) besetzt.
+
+ 57 / 67
+
+## F58
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Valenz
+ Aber auch andere Wortarten/Phrasen haben eine
+ bestimmte Valenz.
+ Präpositionen sowie manche Adjektive und sogar Nomen
+ fordern Ergänzungen bzw. eröffnen Leerstellen:
+ Präpositionen:
+ *Peter ist auf. – Peter ist auf dem Berg
+ *Peter geht in. – Peter geht in die Schule
+ Adjektive:
+ *Peter ist ähnlich. – Peter ist seinem Vater ähnlich.
+ (obligatorische Ergänzung)
+ Peter ist treu. – Peter ist seiner Freundin treu.
+ (fakultative Ergänzung)
+ Ebenso obligatorisch: des Wartens überdrüssig, des
+ Deutschen mächtig, interessiert an Kunst
+ 58 / 67
+
+## F59
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Nomen
+
+ Nomen (sog. Relationsnomen):
+ ?
+ Peter ist Neffe (Bruder, Onkel...). – Peter ist Herberts
+ Neffe.
+ ?
+ Peter ist Fahrer. – Peter ist Fahrer des roten Fiats /
+ Porschefahrer (Rektionskompositum!).
+
+ 59 / 67
+
+## F60
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Regens und Dependens
+
+ Dasjenige Element, das eine Valenz fordert, wird als
+ Regens (regierendes Element) bezeichnet.
+ Ein abhängiges Element wird als Dependens bezeichnet.
+ In Er hilft ihm ist das Verb Regens und hat zwei
+ Dependentia.
+
+ 60 / 67
+
+## F61
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Argumente und Modifikatoren
+ Konstituenten, die obligatorisch ausgedrückt werden
+ müssen, nennt man in verschiedenen Grammatiktheorien
+ Argumente.
+ Solche, auf die das nicht zutrifft, nennt man
+ Modifikatoren, auf der Satzgliedebene sind dies eben
+ Attribute im nominalen, Adverbiale im verbalen
+ Bereich.
+ Adjektive sind klassische Modifikatoren innerhalb einer
+ Nominalphrase (also Attribute). Sie sind nicht nötig,
+ damit die Nominalphrase grammatikalisch ist.
+ Entsprechend können (theoretisch) unendlich viele
+ Adjektiv-Attribute in einer Nominalphrase auftreten.
+ Ich habe einen (großen, weißen, treuen, ....) Hund.
+ Argumente aber sind notwendig - und zwar genau so
+ viele, wie das Regens fordert.
+ 61 / 67
+
+## F62
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ 1 Rückblick
+ 2 Allgemeines
+ Sätze
+ Wortabfolgen
+ 3 Hierarchische Struktur
+ Konstituenten
+ Konstituententests
+ Ambiguitäten
+ 4 Klassifikation von Konstituenten
+ 5 Valenz
+ 6 Ausblick
+
+ 62 / 67
+
+## F63
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Was Sie mitnehmen sollten
+
+ Begriffe: Konstituente, Phrase, Kopf
+ Aufgaben der Syntax
+ Syntaktische Funktionen
+ Konstituenten und Konstituententests
+ Valenzbegriff
+
+ 63 / 67
+
+## F64
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Ausblick
+
+ Wir bleiben bei der Syntax und gehen zum topologischen
+ Feldermodell.
+ Wiederholen Sie die heutige Sitzung gut.
+ Bearbeiten sie die folgenden Aufgaben.
+
+ 64 / 67
+
+## F65
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Übungen
+
+ Handelt es sich bei den unterstrichenen Wortfolgen um
+ Konstituenten? Welche Konstituententests sprechen
+ dafür?
+
+ (31) a. Charlotte schreibt komische Bücher.
+ b. Rufus empfiehlt spannende Filme.
+ c. Der Rinnstein an der Hansaallee muss dringend
+ erneuert werden.
+ d. Peter vermutet seine Frau habe eine Affäre.
+
+ 65 / 67
+
+## F66
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Übungen
+
+ Ermitteln Sie alle Konstituenten sowie Phrasen in den
+ folgenden Sätzen:
+
+ (32) a. Meine Oma weiß Neuigkeiten über die
+ Nachbarschaft.
+ b. Der soeben erwärmte Auflauf schmeckt dem
+ Gast hervorragend.
+ c. Rita hat ihrer Freundin ein Armband geschenkt.
+
+ 66 / 67
+
+## F67
+Rückblick Allgemeines Hierarchische Struktur Klassifikation von Konstituenten Valenz Ausblick
+
+ Übungen
+
+ Warum sind die folgenden Sätze ungrammatikalisch?
+
+ (33) a. *Otto kennt.
+ b. *Anna stellt auf den Tisch.
+ c. *Peter öffnet eine Tür ein Fenster.
+ d. *Oskar ist überdrüssig.
+ e. *Susi ist Enkelin.
+ f. *Handelt sich um ein Problem.
+
+ 67 / 67
+
+
+# ZUSAMMENFASSUNG
+[u2] Allgemeines zur Syntax: Syntax ist die Lehre vom Satzbau. Sie beschreibt die Regeln, nach denen aus kleinen Einheiten richtige Sätze entstehen. Ein Satz ist die größte Einheit, die man mit diesen Regeln bilden kann. Beispiel: „Der Hund bellt“ ist ein richtiger Satz. „Bellt Hund der“ verstößt gegen die Regeln der Syntax. Syntax = Die Lehre vom Aufbau von Sätzen.. Satz = Eine grammatisch abgeschlossene Einheit, die größte, die man mit Syntaxregeln bilden kann..
+[u3] Hierarchische Struktur und Konstituenten: Ein Satz ist nicht nur eine Reihe von Wörtern, sondern hat eine Hierarchie. Wörter bilden Gruppen, die zusammengehören. Solche Gruppen nennt man Konstituenten. Mit Tests kann man herausfinden, ob eine Wortgruppe eine Konstituente ist: Man ersetzt sie, verschiebt sie, erfragt sie oder verbindet sie mit „und“. Beispiel: Im Satz „Der kleine Hund schläft im Korb“ lässt sich „der kleine Hund“ durch „er“ ersetzen. Also ist es eine Konstituente. Konstituente = Eine zusammengehörende Wortgruppe mit syntaktischer Funktion.. Ersetzungstest = Man ersetzt eine Wortgruppe durch ein einzelnes Wort, etwa ein Pronomen.. Topikalisierung = Man verschiebt eine Wortgruppe ins Vorfeld vor das finite Verb.. Koordination = Man verbindet Wortgruppen mit „und“..
+[u4] Phrasen und Köpfe: Jede Wortgruppe hat einen Kopf, der ihre Eigenschaften bestimmt. Je nach Wortart des Kopfes heißt die Gruppe Nominalphrase, Verbalphrase, Adjektivphrase, Adverbphrase oder Präpositionalphrase. Auch die Distribution, also wo ein Wort im Satz auftreten kann, hilft bei der Einordnung. Beispiel: „Die grüne Ente“ ist eine Nominalphrase, weil „Ente“ ein Nomen ist. „In Berlin“ ist eine Präpositionalphrase. Phrase = Eine Wortgruppe um einen Kopf.. Kopf = Das Wort, das die Eigenschaften der Phrase bestimmt.. Distribution = Die Verteilung: an welchen Stellen im Satz ein Wort oder eine Phrase stehen kann..
+[u5] Valenz, Regens und Dependens: Valenz beschreibt, wie viele Ergänzungen ein Verb braucht. Das Element, das etwas fordert, heißt Regens, das geforderte Dependens. Manche Verben brauchen keine, eine, zwei oder drei Ergänzungen. Beispiel: „Schneien“ braucht nur ein leeres „es“. „Schlafen“ braucht ein Subjekt. „Reparieren“ braucht Subjekt und Objekt. „Schenken“ braucht Subjekt, direktes und indirektes Objekt. Valenz = Die Eigenschaft eines Wortes, andere Satzteile zu fordern.. Regens = Das Element, das etwas fordert.. Dependens = Das Element, das gefordert wird und abhängt.. transitiv = Ein Verb mit Subjekt und Objekt.. ditransitiv = Ein Verb mit Subjekt, direktem und indirektem Objekt..
+[u6] Argumente vs. Modifikatoren: Argumente sind Ergänzungen, die ein Verb verlangt. Modifikatoren sind freiwillige Angaben, die man beliebig oft hinzufügen kann, zum Beispiel Attribute und Adverbiale. Beispiel: „Anna schenkt Tom ein Buch“: „Tom“ und „ein Buch“ sind Argumente. „Gestern, im Park, bei Regen“ sind Modifikatoren. Argument = Eine geforderte Ergänzung des Verbs.. Modifikator = Eine freiwillige Angabe, die beliebig oft hinzukommen kann..
