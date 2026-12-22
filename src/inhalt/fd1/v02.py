@@ -124,7 +124,7 @@ E.F("10", 2, "Was bedeutet Lesekompetenz, wenn man Weinerts Kompetenzbegriff zug
      "Literarische Texte nach festen Kriterien der Fachwissenschaft deuten"],
     "Weinerts Kompetenz umfasst kognitive Fähigkeiten und motivationale, volitionale und soziale Bereitschaften. Lesen ist dann Problemlösen an Texten.", 3)
 E.F("11", 2, "Welches Entwicklungsmodell des Leseerwerbs stellt die Vorlesung vor und worauf stützt es sich?",
-    ["Klicpera et al. (2010), gestützt auf die Wiener Lese-Längsschnittstudie", "Lenhard (2019), gestützt auf Daten der IGLU-Studie", "Rosebrock und Nix (2025), gestützt auf Lehrpläne", "Weinert (2001), gestützt auf Interviews mit Kindern"],
+    ["Klicpera et al. (2010), gestützt auf die Wiener Lese-Längsschnittstudie", "Lenhard (2019), gestützt auf die Daten der IGLU-Vergleichsstudie", "Rosebrock und Nix (2025), gestützt auf die Lehrpläne der Grundschule", "Weinert (2001), gestützt auf Interviews mit Kindern"],
     "Das Modell von Klicpera et al. beschreibt Phasen vom präliteralen Stadium bis zum vollautomatisierten Lesen; Grundlage ist die Wiener Lese-Längsschnittstudie der 1990er Jahre.", 7)
 E.F("12", 2, "Wozu dienen Prozessmodelle des Lesens nach der Vorlesung besonders?",
     ["Als Grundlage für diagnostisch gültige Messverfahren", "Als Grundlage für politische Entscheidungen über Schulen", "Als grobe Orientierung, in welchem Jahr was gelehrt wird", "Als Beschreibung der familiären Lesesozialisation"],

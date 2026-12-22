@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **6.46 Neun Fragen Literaturdidaktik (22.12.2026):** fünf zur Erzählkompetenz (Vorlesung 9), vier zu Vielfalt (Vorlesung 10), je mit Folie. Zwei Tippfehler in BWA-Mitlesen.
 - **6.45 Vier Fragen Literaturdidaktik Vorlesung 2 (22.12.2026):** Entwicklungsmodell, Prozess- und Erziehungsmodelle, Diagnostik; je mit Folie.
 - **6.44 Lautschrift in Sprachwissenschaft lesbar (22.12.2026):** In „Mitlesen“ V2 bis V5 stand die Lautschrift wie aus dem PDF herausgelesen („[hUnt]“, „[nIç]“, „[S,Z]“). Jetzt richtige IPA-Zeichen („[hʊnt]“, „[nɪç]“, „[ʃ,ʒ]“).
 - **6.43 Zehn Fragen Literaturdidaktik, ein Folienfehler (22.12.2026):** Je fünf neue Fragen zu Vorlesung 3 und 4. In „Mitlesen“ V4 stand wie auf der Folie „über 100 Wörter pro Sekunde“; richtig ist pro Minute (jetzt mit Hinweis).

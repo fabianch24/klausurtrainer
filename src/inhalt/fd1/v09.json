@@ -383,6 +383,96 @@
    "mehrfach": false,
    "erklaerung": "Was erzählwürdig ist, wird begrifflich durch Komplikation, Planbruch, ungewöhnliche Ereignisse oder den „point of a story“ bestimmt (F4).",
    "folie": 4
+  },
+  {
+   "id": "fd1-v9-f13",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Für welches Alter ist das Beobachtungsinstrument DOBINE laut Vorlesung einsetzbar?",
+   "antworten": [
+    "Von 4 bis 7 Jahren, also bis in die 2. Klasse",
+    "Von 2 bis 4 Jahren, also vor der Kita-Zeit",
+    "Von 8 bis 10 Jahren, also in Klasse 3 und 4",
+    "Von 10 bis 12 Jahren, also nach Klasse 4"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "DOBINE ist für 4- bis 7-Jährige gedacht, also bis in die 2. Klasse.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-f14",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Nach welchen Kategorien wird die videografierte Erzählung bei DOBINE analysiert?",
+   "antworten": [
+    "Globalstrukturell, globalsemantisch und globalformal",
+    "Lautlich, rechtschriftlich und grammatisch",
+    "Flüssig, genau und betont vorgelesen",
+    "Sachlich, sprachlich und äußerlich bewertet"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Analyse erfolgt entlang globalstruktureller, globalsemantischer und globalformaler Kategorien.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-f15",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Unter welcher Bedingung erweitert das Schreiben die Gestaltungsmittel beim Erzählen stark?",
+   "antworten": [
+    "Wenn die schriftsprachliche Produktionskompetenz dafür vorliegt",
+    "Wenn die Kinder vorher im Erzählkreis viel gesprochen haben",
+    "Wenn die Geschichte sofort benotet und abgegeben wird",
+    "Wenn die Kinder ausschließlich wahre Erlebnisse aufschreiben"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Schriftliche Texte sind veränderbar und überarbeitbar; das hilft stark, sobald die Schreibfähigkeit dafür da ist.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v9-f16",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Vater fragt beim Erzählen nach, ergänzt und hilft so seiner Tochter, ihr Erlebnis gemeinsam mit ihm zu erzählen. Wie nennt die Vorlesung diese Unterstützung?",
+   "antworten": [
+    "Scaffolding auf dem Weg zur Ko-Konstruktion",
+    "Monitoring auf dem Weg zur Outcome-Steuerung",
+    "Modellieren auf dem Weg zum lauten Denken",
+    "Lautieren auf dem Weg zur Automatisierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Im Familienkreis und in Kindergärten stützt Scaffolding die mündliche Erlebniserzählung, bis gemeinsam erzählt wird (Ko-Konstruktion).",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v9-f17",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Jonas reiht in seiner Geschichte Ereignisse mit „und dann“ aneinander; ein Planbruch lässt sich nur ahnen, eine Pointe fehlt. Welche Stufe nach Boueke und Augst passt?",
+   "antworten": [
+    "Stufe 2: chronologische Reihe mit ahnbarem Planbruch",
+    "Stufe 1: einzelne Elemente ganz ohne Planbruch",
+    "Stufe 3: klarer Planbruch mit teilweiser Einleitung",
+    "Stufe 4: Rahmen, Szenen und eine klare Pointe"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Stufe 2 ist die linear-sequenzielle Reihe: viele „und dann“, der Planbruch ist nur zu ahnen, keine Pointe.",
+   "folie": 10
   }
  ],
  "aussagen": [
