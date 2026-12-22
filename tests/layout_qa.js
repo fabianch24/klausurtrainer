@@ -34,6 +34,7 @@ function allesPruefen() {
   kt.geh('start'); kt.levelUp(23); pruef('Level-Fenster'); const lu = q('[data-k="levelup-ok"]'); if (lu) lu.click();
   // Jede Aufgabe
   for (const [id, it] of Object.entries(S.items)) {
+    if (it.typ === 'o') continue; // offene Übungsfragen (ab 6.37) sind keine Lektionsaufgaben; geprüft in offen_test.js
     zaehler.aufgaben++;
     kt.zeigeAufgabe(id); const wo = id + ' (' + it.typ + ')';
     if (it.typ === 'k') { pruef(wo + ' vorne'); const a = q('[data-k="aufdecken"]'); if (a) { a.click(); pruef(wo + ' hinten'); } }

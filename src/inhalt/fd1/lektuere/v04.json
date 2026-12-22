@@ -44,6 +44,35 @@
       "**Wir werden Textdetektive** vermittelt sieben Lesestrategien; **Wir werden Lesedetektive** ist eine einfachere Version für schwächere Kinder.",
       "**Käpt’n Carlo** (Spörer et al., 2016) arbeitet mit reziprokem Lesen an Sachtexten."
      ]
+    },
+    {
+     "titel": "Weitere Programme",
+     "punkte": [
+      "Käpt’n Carlo: die Lehrperson macht vier Strategien durch lautes Denken vor, dazu Lerntagebücher.",
+      "Lesen im Leseteam: vier Strategien in Kleingruppen (Klassen 3/4) mit vorgeschaltetem „Blitzlesen“; bei Leseschwachen geringere Effekte.",
+      "Burg Adlerstein: Klassen 4–6, Selbstregulationszyklus in sieben Stufen, 30–35 Stunden.",
+      "TRAIL: Tandemlesen plus Strategien, mit genauen Anweisungen für Lehrpersonen.",
+      "conText: Computerprogramm zum Üben des Zusammenfassens; erfasst Syntax kaum, ungeeignet bei Rechtschreibschwäche.",
+      "Lesen macht stark: Konzept aus Schleswig-Holstein für Klasse 1–8 mit Diagnose, Material und Fortbildung."
+     ]
+    },
+    {
+     "titel": "Wirksamkeit von Strategietrainings",
+     "punkte": [
+      "Strategietrainings sind im Allgemeinen wirksam.",
+      "Besonders wirksam: kooperatives Lernen, explizite Vermittlung, Vormachen.",
+      "Programme, die Lehrpersonen nicht für machbar halten, werden schlecht umgesetzt.",
+      "Auch basale Fertigkeiten wie das Worterkennen müssen gefördert werden."
+     ]
+    },
+    {
+     "titel": "Textsorten- und Textstrukturwissen",
+     "punkte": [
+      "Wissen über Textsorten und ihren Aufbau erleichtert das Verstehen.",
+      "Sachtexte: darstellende Lehrtexte, argumentierende Texte und Instruktionstexte.",
+      "Literarische Texte: Fiktionalität und Deutungsoffenheit.",
+      "Förderprogramme nur dafür gibt es nicht, Übungen dazu wirken aber (vor allem bei Sachtexten)."
+     ]
     }
    ],
    "begriffe": [
@@ -73,8 +102,7 @@
     }
    ],
    "merke": "Lesestrategien (kognitiv und metakognitiv) kann man gezielt trainieren, etwa mit Textdetektiven oder reziprokem Lehren.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Ausgewertet bis etwa Abschnitt 17 von 32; Teile des Textes fehlen."
+   "modell": "gemini-3.5-flash-lite"
   },
   {
    "titel": "Can Reading Comprehension Be Taught?",

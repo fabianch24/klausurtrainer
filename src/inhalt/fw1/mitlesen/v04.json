@@ -92,7 +92,7 @@
    "titel": "Suprasegmentalia / Prosodie",
    "punkte": [
     "Stimmhafte Obstruenten nur im **Silbenansatz**; **Auslautverhärtung** am Silbenende",
-    "Beispiel: Mund – (des) Mundes – Mund(art) [mUnt – mUnd@s – mUnt]",
+    "Beispiel: Mund – (des) Mundes – Mund(art) [mʊnt – mʊndəs – mʊnt]",
     "Prosodische Struktur (Betonung) bildet **Domänen** für phonologische Beschränkungen",
     "Frage: Was ist die **Silbe**?"
    ]
@@ -104,7 +104,7 @@
    "punkte": [
     "Kleinste **suprasegmentale Sprecheinheit** (vgl. s.u.)",
     "Besteht mindestens aus einem **Silbenkern** (Nukleus), i.d.R. **Vokal**",
-    "Beispiele: Bea [be:.a] und Theo [te:.o] – nur vokalischer Nukleus"
+    "Beispiele: Bea [beː.a] und Theo [teː.o] – nur vokalischer Nukleus"
    ]
   },
   {
@@ -190,8 +190,8 @@
    "punkte": [
     "**Komplexe Koda**: *σ* *σ*",
     "**Ansatz Reim** – **Nukleus Koda**: a : n f u : m pf",
-    "Ausnahme: **koronale Obstruenten** ([s,t]) dürfen im **Reim** von **überkomplexen Silben** stehen: **Mond** [mo:nt], **Haupt** [haUpt], **Jagd** [ja:kt], **Obst** [Po:pst]",
-    "gilt oft für flektierte Wörter: (des) **Arzts** [Pa:Ktsts]; (du) **steigst** [StaIkst]"
+    "Ausnahme: **koronale Obstruenten** ([s,t]) dürfen im **Reim** von **überkomplexen Silben** stehen: **Mond** [moːnt], **Haupt** [haʊpt], **Jagd** [jaːkt], **Obst** [ʔoːpst]",
+    "gilt oft für flektierte Wörter: (des) **Arzts** [ʔaːʁtsts]; (du) **steigst** [ʃtaɪkst]"
    ]
   },
   {
@@ -241,7 +241,7 @@
    "punkte": [
     "**Plosiv‑Frikativ** (zunehmende Sonorität) erlaubt: pf‑Pfau, ps‑Psychologie, ts‑Zunder, kf‑Qual, ks‑Xaver, dZ‑Dschungel.",
     "Andere Plosiv‑Frikativ‑Abfolgen mit stimmhaften Obstruenten nicht attestiert.",
-    "**Frikativ‑Plosiv** (abnehmende Sonorität) nur mit [s/S] erlaubt: sk‑Skat, st‑Stil, Sp‑Spiel, St‑Steuer, Sk‑Schkeuditz."
+    "**Frikativ‑Plosiv** (abnehmende Sonorität) nur mit [s/ʃ] erlaubt: sk‑Skat, st‑Stil, Sp‑Spiel, St‑Steuer, Sk‑Schkeuditz."
    ]
   },
   {
@@ -295,7 +295,7 @@
    "bis": 45,
    "titel": "Ambisyllabität",
    "punkte": [
-    "Silbengrenze kann schwer festzustellen, Beispiel: Kippe – [kIp@]; Kiepe – [ki:p@]."
+    "Silbengrenze kann schwer festzustellen, Beispiel: Kippe – [kɪpə]; Kiepe – [kiːpə]."
    ]
   },
   {
@@ -344,7 +344,7 @@
    "titel": "Vokalharmonie",
    "punkte": [
     "Türkisch zeigt **Vokalharmonie**, wichtig für phonologische Prozesse.",
-    "Beispiel Plural: /dal/ → /dallar/ (nach hinteren Vokalen) vs. /diS/ → /diSler/ (nach vorderen Vokalen).",
+    "Beispiel Plural: /dal/ → /dallar/ (nach hinteren Vokalen) vs. /dɪʃ/ → /dɪʃlɐ/ (nach vorderen Vokalen).",
     "Endung **‑lar** nach hinteren Vokalen, **‑ler** nach vorderen Vokalen."
    ]
   },

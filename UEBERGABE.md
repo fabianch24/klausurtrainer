@@ -1,4 +1,4 @@
-# Übergabe Klausurtrainer (Stand 11.12.2026)
+# Übergabe Klausurtrainer (Stand 22.12.2026)
 
 Diese Datei sichert das Wissen aus dem alten Claude-Projekt „Assistent“. Die eigentliche Anleitung bleibt Bauplan.md (nur abschnittsweise lesen); das Änderungsprotokoll steht in Aenderungen.md (neue Einträge oben).
 
@@ -17,8 +17,11 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
-- Main bis 6.15 (u. a. Klausurplan, Fehlerheft, Blitzrunde, Lückentext, Fokus-Runde, Eselsbrücke, Kalenderdatei, Wissensleiter, Druck-Probeklausur, Merkliste, „Saß noch nicht“). Bericht mit Ideenliste: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
-- Offen: iPhone/WebKit-Rundgang auch für den Klausurtrainer (Prüfstrecke liegt im Kraftbuch-Repo, Branch claude/project-thread-50ndmz, tests/iphone/).
+- **Live: 6.47 (22.12.2026), Zweig `claude/project-thread-h21thr`, NICHT auf main.** Neue Arbeit und jeder Deploy müssen davon ausgehen, sonst geht Live-Stand verloren (vorher `git log origin/main` auf Neueres prüfen). Nach main nur per Squash (Branch-Verlauf enthält große Prüfdateien). Fabian hat noch nicht entschieden, ob nach main.
+- Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.47): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
+- Offen: FD1 Vorlesung 8 (keine Folien-PDF in Drive); Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.47 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
+- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
+- Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Regeln für alle Projekte (Kurzfassung)
 - Deutsch, kurz und einfach, Abkürzungen ausschreiben. Volle Entscheidungsfreiheit: umsetzen, hinterher berichten (Änderungen + Ideenliste). Fragen nur bei großen Folgen, Blockern oder Kosten.

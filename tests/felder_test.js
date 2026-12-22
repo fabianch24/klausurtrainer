@@ -79,6 +79,13 @@ async function ordne(p, falsch) {
     await p.waitForSelector(k('felder-ende'));
     ok((await p.$$('.ft-chip.falsch')).length > 0, w + ': falsch gesetzte Bausteine sind markiert');
     await layout(p, w + ': Auswertung mit Fehlern');
+    // Gemischter Test führt zu Teil 2 (drei Sätze), wie in der Klausur
+    await p.evaluate((id) => window.__kt.geh('test', { pid: id }), pid);
+    await p.waitForSelector(k('test-start'));
+    ok(!!(await p.$(k('test-felder-hinweis'))), w + ': Hinweis auf drei Sätze im Feldermodell');
+    await p.click(k('test-start')); await p.click(k('k-abgeben')); await p.click(k('k-abgeben-ja'));
+    await p.click(k('teil-felder')); await p.waitForSelector(k('felder-tafel'));
+    ok(true, w + ': nach dem Test geht es mit dem Feldermodell weiter');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

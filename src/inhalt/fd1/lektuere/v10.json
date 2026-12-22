@@ -42,6 +42,15 @@
       "Etwa 95 % der Kinder bearbeiteten die Aufgaben sinnvoll; das Verstehen verbesserte sich deutlich (signifikant).",
       "Der Support ist keine Lösung für sehr schwache oder sehr starke Leser."
      ]
+    },
+    {
+     "titel": "Fazit und offene Fragen",
+     "punkte": [
+      "Unterstützung soll auf die mentalen Operationen beim Lesen zielen und am konkreten Text ansetzen.",
+      "Aufgaben müssen zwischen Kompetenz- und Gegenstandsorientierung vermitteln.",
+      "Verstehensprozesse sollen durch Vormachen und Üben gestützt werden.",
+      "Offen bleibt, ob das ein Strategietraining ist oder eine Einübung literarischer Lesehandlungen."
+     ]
     }
    ],
    "begriffe": [
@@ -71,8 +80,7 @@
     }
    ],
    "merke": "Passende Aufgaben zur Handlungsstruktur verbessern das eigenständige Verstehen von Viertklässlern, ohne den Lesefluss zu stören.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Ausgewertet bis etwa Abschnitt 21 von 24; das Ende fehlt eventuell."
+   "modell": "gemini-3.5-flash-lite"
   }
  ]
 }

@@ -128,3 +128,18 @@ E.F("09", 3, "Tom kann Buchstaben sicher zuordnen, liest Wörter aber noch stock
 E.F("10", 2, "Welches Problem gehört laut Vorlesung zur basalen Leseebene?",
     ["Langsamer Wortabruf", "Fehlende Lesemotivation", "Superstrukturen nicht erkennen", "Keine Gespräche über Bücher zu Hause"],
     "Basale Probleme betreffen Wortabruf, Buchstaben, GPK, Silben und Sichtwortschatz. Motivation, Superstrukturen und Anschlusskommunikation gehören zu anderen Ebenen.", 7)
+E.F("11", 2, "Nach dem Dual Cascaded Route Model gibt es zwei Wege zum Wort. Was braucht man vor allem für den direkten Weg?",
+    ["Einen Sichtwortschatz gespeicherter Wörter", "Das Erlesen Laut für Laut über die GPK", "Das Verstehen des ganzen Satzes", "Ein Gespräch über den gelesenen Text"],
+    "Bekannte Wörter werden direkt aus dem Sichtwortschatz erkannt, unbekannte über Graphem-Phonem-Zuordnung erlesen.", 4)
+E.F("12", 2, "Welche Rechnung beschreibt das Simple View of Reading (Gough & Tunmer, 1986)?",
+    ["Leseverstehen = Hörverstehen + Decodierfähigkeit", "Leseverstehen = Motivation + Sichtwortschatz", "Leseverstehen = Blicksteuerung + Lesemenge", "Leseverstehen = Wortschatz + Textsortenwissen"],
+    "Nach der Vorlesung setzt sich Leseverstehen aus Hörverstehen und Decodierfähigkeit zusammen.", 5)
+E.F("13", 2, "Wie verändert sich laut der Tabelle von Rayner et al. (2006) die Fixationsdauer von der 1. Klasse bis zum Erwachsenenalter?",
+    ["Sie sinkt von etwa 355 auf etwa 233 Millisekunden", "Sie steigt von etwa 233 auf etwa 355 Millisekunden", "Sie bleibt in allen Klassen gleich bei 300 Millisekunden", "Sie sinkt von etwa 191 auf etwa 94 Millisekunden"],
+    "Die Fixationsdauer sinkt von 355 auf 233 ms. 191 und 94 sind die Fixationen pro 100 Wörter.", 12)
+E.F("14", 3, "Welches Konstrukt prüft der Untertest „Pseudowörter nachsprechen“ im ZLT-II?",
+    ["Phonologisches Rekodieren", "Lokale und globale Kohärenz", "Wortabrufgeschwindigkeit", "Silbenerkennung beim Trennen"],
+    "PWN prüft phonologisches Rekodieren. Die Wortabrufgeschwindigkeit prüft das schnelle Benennen, die Silbenerkennung die mündliche Silbentrennung.", 15)
+E.F("15", 2, "Welche Förderung nennt die Vorlesung für Buchstabenerkennung und Graphem-Phonem-Korrespondenz?",
+    ["Lautarium", "PotsBlitz", "Würzburger Sprachtraining", "Lesetandems"],
+    "Lautarium trainiert Buchstaben und GPK, PotsBlitz das Silbenlesen, das Würzburger Training die phonologische Bewusstheit.", 19)

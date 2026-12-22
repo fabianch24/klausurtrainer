@@ -40,6 +40,48 @@
       "Nach Hurrelmann und Bourdieu (**kulturelles Kapital**, **Habitus**) beeinflusst die soziale Schicht die Bildungschancen stark.",
       "Später wird Lesen weitgehend selbstständig; Hurrelmann spricht von **Selbstsozialisation**; wichtig bleibt die **Anschlusskommunikation**."
      ]
+    },
+    {
+     "titel": "Geschlecht",
+     "punkte": [
+      "Mädchen lesen lieber und in Leistungsstudien besser.",
+      "Fünf Achsen der Differenz (Philipp/Garbe 2007): Häufigkeit, Lesestoffe, Lesemodus, Anschlusskommunikation, Lesefreude und -kompetenz.",
+      "Jungen eher Sachbücher und Computerspiele, Mädchen eher fiktionale Texte."
+     ]
+    },
+    {
+     "titel": "Familie nach Alter",
+     "punkte": [
+      "Familie ist die erste Sozialisationsinstanz; Leseklima hängt mit der Schicht zusammen.",
+      "Frühe Kindheit: Vorlesen und Bilderbuch-Routinen fördern Spracherwerb und phonologische Bewusstheit.",
+      "Grundschule: Lesefreude in der Krise des Schriftspracherwerbs bewahren, Eltern als Gesprächspartner.",
+      "Jugend: Ablösung und Selbstsozialisation, das Buch verliert Lesezeit; Gymnasiasten und Mädchen lesen häufiger."
+     ]
+    },
+    {
+     "titel": "Schule",
+     "punkte": [
+      "Zwei Aufgaben in Spannung: Lesekompetenz als Teil der Persönlichkeit fördern und zugleich leistungsgerecht auslesen.",
+      "In der Grundschule noch relativ harmonisch, später mehr Spannung.",
+      "Die Lesemotivation sinkt schon zwischen Klasse 2 und 4 deutlich (Richter/Plath); IGLU zeigt Rückgang der Lesekompetenz.",
+      "Kinder aus schwächeren Familien haben häufiger Probleme mit Bildungssprache."
+     ]
+    },
+    {
+     "titel": "Ziele und Methoden",
+     "punkte": [
+      "Zielsystem nach Christmann und Rosebrock: Persönlichkeit, Kompetenzen und Selbstkonzept, Inhalte.",
+      "Methoden: Textanalyse und Interpretation, handlungs- und produktionsorientierter Unterricht, Leseunterricht.",
+      "In der Praxis dominieren traditionelle Verfahren (z. B. Gattermeier 1999)."
+     ]
+    },
+    {
+     "titel": "Peers",
+     "punkte": [
+      "Gleichaltrige werden als informelle Instanz wichtiger.",
+      "Sie bieten Freiräume, Probehandeln und Identitätsentwürfe; das Gespräch über Gelesenes fördert die Lesemotivation.",
+      "Mädchen sprechen mehr über Lektüre."
+     ]
     }
    ],
    "begriffe": [
@@ -69,8 +111,7 @@
     }
    ],
    "merke": "Lesen entwickelt sich nicht nur durch Reifung, sondern vor allem durch Familie, Schule, Medien und soziale Herkunft.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Nur die ersten Kapitel der angegebenen Seiten wurden ausgewertet (etwa Abschnitt 28 von 59); die Seiten 139f. fehlen eventuell."
+   "modell": "gemini-3.5-flash-lite"
   },
   {
    "titel": "Lesemotivation: Leseanimation und Vielleseverfahren",

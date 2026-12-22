@@ -5,7 +5,7 @@
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
  "entfernt": 0,
- "worum": "Dieses Fach beschäftigt sich damit, wie Grundschulkinder das Lesen erlernen, Texte verstehen und den Umgang mit Literatur sowie Medien entwickeln. Es verbindet psychologische Erkentnisse über basale Lesefertigkeiten mit literaturdidaktischen Modellen und motivationalen Grundlagen. Zudem werden Diagnostik, gezielte Förderverfahren und der Umgang mit Diversität im Deutschunterricht behandelt.",
+ "worum": "Dieses Fach beschäftigt sich damit, wie Grundschulkinder das Lesen erlernen, Texte verstehen und den Umgang mit Literatur sowie Medien entwickeln. Es verbindet psychologische Erkenntnisse über basale Lesefertigkeiten mit literaturdidaktischen Modellen und motivationalen Grundlagen. Zudem werden Diagnostik, gezielte Förderverfahren und der Umgang mit Diversität im Deutschunterricht behandelt.",
  "faden": "Das Fach gliedert sich von den theoretischen Grundlagen der Lese- und Literaturdidaktik hin zu konkreten Teilprozessen des Lesens. Nach einem historischen Überblick werden Modelle der Lesekompetenz vorgestellt, die als Basis für Diagnostik und Erziehung dienen. Darauf aufbauend werden basale Prozesse wie die Worterkennung, die Entwicklung von Leseflüssigkeit und das Verständnis von Sachtexten betrachtet. Über Fragen der Lesesozialisation und Lesemotivation schlägt die Vorlesung die Brücke zum literarischen Lernen, der Kinder- und Jugendliteratur sowie der Erzählkompetenz. Abschließend wird die gesellschaftliche und kulturelle Vielfalt im Unterricht thematisiert.",
  "themen": [
   {
@@ -127,7 +127,7 @@
     },
     {
      "begriff": "Engelskreis",
-     "einfach": "Der sich selbst verstärkende Kreislauf aus Motivation, vielm Lesen und besserer Leseleistung."
+     "einfach": "Der sich selbst verstärkende Kreislauf aus Motivation, vielem Lesen und besserer Leseleistung."
     },
     {
      "begriff": "Leseanimation",
@@ -153,7 +153,7 @@
     },
     {
      "begriff": "Stolperkompetenz",
-     "einfach": "Die Fähigkeit, sich durch unerwartete oder Fremde Elemente in Texten verunsichern zu lassen."
+     "einfach": "Die Fähigkeit, sich durch unerwartete oder fremde Elemente in Texten verunsichern zu lassen."
     },
     {
      "begriff": "Fiktionsverstehen",

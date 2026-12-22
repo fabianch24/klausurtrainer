@@ -83,7 +83,7 @@ function render() {
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
-    else if (a.name === "offen" && p && kiSichtbar()) zeige(viewOffen(p));
+    else if (a.name === "offen" && p) zeige(viewOffen(p));
     else if (a.name === "suche") zeige(viewSuche());
     else if (a.name === "blitz" && p) zeige(viewBlitz(p));
     else if (a.name === "leiter" && p) zeige(viewLeiter(p)); // ab 6.07
@@ -256,7 +256,7 @@ function viewPruefung(p) {
   const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)];
   if (ms.length > 1) { // Spiele getrennt nach Teil (Sb1, Sb2) oder beide
     const wahl = spielTeil(p);
-    out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
+    out.push(h("div", { class: "segment teile3", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
       h("button", { "data-k": "spielteil-" + (id || "beide"), "aria-pressed": id === wahl ? "true" : "false", onclick: () => { setzeSpielTeil(p, id); render(); } }, h("span", null, name)))));
   }
   out.push(h("section", { class: "aktionen zweite vier " + fachKlasse(p) },
@@ -277,6 +277,10 @@ function viewPruefung(p) {
   // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
   const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
   if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil-u"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
+  // Sprung zu jeder Vorlesung (die Seite ist mit zehn Vorlesungen viele Bildschirme lang)
+  const zuEinheit = (nr) => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); };
+  if (S.einheiten[mid].length > 3) out.push(h("div", { class: "vl-sprung", role: "group", "aria-label": "Zur Vorlesung springen" }, h("span", { class: "mini leise" }, "Vorlesung"),
+    S.einheiten[mid].filter((E) => E.lektionen.length).map((E) => h("button", { class: "chip", "data-k": "spring-" + E.nr, "aria-label": "Zu Vorlesung " + E.nr + ": " + E.titel, onclick: () => zuEinheit(E.nr) }, E.nr))));
   for (const E of S.einheiten[mid]) {
     const se = standEinheit(E);
     const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
@@ -302,9 +306,9 @@ function viewPruefung(p) {
   }
   // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
   if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
-    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand."),
-    // Offene Fragen (ab 5.52): selbst formulieren, die KI vergleicht mit Karteikarte und Folien
-    offenPool(p).length ? knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit") : null));
+    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand.")));
+  // Offene Fragen (ab 5.52): selbst formulieren; mit Anmeldung prüft die KI, sonst vergleicht man selbst (ab 6.35)
+  if (offenPool(p).length) out.push(h("div", { class: "stapel" }, knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit")));
   out.push(infoBox(p));
   return out;
 }
@@ -442,7 +446,9 @@ function viewTestStart(p) {
       h("ul", { class: "klein leise", style: "margin:0;padding-left:1.1rem" },
         h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
-        h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."))),
+        h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."),
+        !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null,
+        offenNachTest(p) ? h("li", { "data-k": "test-offen-hinweis" }, "Die Klausur hat vermutlich auch offene Fragen: danach geht es mit solchen weiter.") : null)),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
     n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08

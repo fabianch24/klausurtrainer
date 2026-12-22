@@ -1,0 +1,211 @@
+{
+ "hinweis": "Offene Übungsfragen zum Vergleichen und Erklären, Musterpunkte aus den Folien (ab 6.37). Entwurf Gratis-KI, gegen die Folien geprüft.",
+ "fragen": [
+  {
+   "id": "fd1-v1-o01",
+   "vl": 1,
+   "folie": 6,
+   "vorne": "Welche Konfliktlinien prägen die Lese- und Literaturdidaktik heute? Erkläre, worum es zwischen ihnen geht.",
+   "hinten": [
+    "gegenstandsorientierte Literatur- und Mediendidaktik",
+    "kompetenzorientierte Lese-, Literatur- und Mediendidaktik",
+    "machtkritische Deutschdidaktik",
+    "methoden- und vermittlungsorientierte Pragmatiker"
+   ]
+  },
+  {
+   "id": "fd1-v2-o02",
+   "vl": 2,
+   "folie": 5,
+   "vorne": "Vergleiche Erwerbs-, Prozess-, Erziehungs- und Messmodelle: Was leistet jeder Modelltyp?",
+   "hinten": [
+    "Erwerbsmodelle: idealtypischer Verlauf der Phasen beim Erwerb",
+    "Prozessmodelle: welche geistigen Leistungen nötig sind und wie sie zusammenwirken",
+    "Erziehungsmodelle: warum und unter welchen Bedingungen jemand die Kompetenz (nicht) erwirbt",
+    "Messmodelle: Teilleistungen und Niveaus statistisch unterscheiden und vergleichbar machen"
+   ]
+  },
+  {
+   "id": "fd1-v3-o03",
+   "vl": 3,
+   "folie": 13,
+   "vorne": "Woran erkennt man beim Lesen Anfängerinnen und Anfänger im Vergleich zu geübten Lesenden?",
+   "hinten": [
+    "kleine Sakkaden (Blicksprünge)",
+    "häufige Fixationen",
+    "häufige Regressionen (Rücksprünge)",
+    "Orientierung am einzelnen Buchstaben, Mühe beim Zusammenlauten",
+    "geübte Lesende: die Prozesse laufen unbewusst ab"
+   ]
+  },
+  {
+   "id": "fd1-v4-o04",
+   "vl": 4,
+   "folie": 18,
+   "vorne": "Warum fördern Lautleseverfahren die Leseflüssigkeit besser als Vielleseverfahren?",
+   "hinten": [
+    "Vielleseverfahren haben kaum Effekte auf die Flüssigkeit beim schwächeren Drittel",
+    "Lautleseverfahren sind deutlich wirksamer",
+    "Merkmale: Wiederholung",
+    "Modell (Vorbild)",
+    "Kontrolle und Korrektur"
+   ]
+  },
+  {
+   "id": "fd1-v5-o05",
+   "vl": 5,
+   "folie": 15,
+   "vorne": "Manche Kinder kennen Lesestrategien, wenden sie aber nicht an. Wie erklärt die Vorlesung das, und was hilft?",
+   "hinten": [
+    "viel deklaratives Wissen, aber keine dauerhafte, wirksame Anwendung",
+    "Auswahl und Zusammenspiel der Strategien gelingen nicht von selbst",
+    "es braucht Lernen an Vorbildern",
+    "zum Beispiel reziprokes Lehren"
+   ]
+  },
+  {
+   "id": "fd1-v5-o06",
+   "vl": 5,
+   "folie": 3,
+   "vorne": "Warum verstehen manche Kinder Texte nicht, obwohl sie flüssig lesen? Nenne die zwei Förderansätze der Vorlesung.",
+   "hinten": [
+    "Textverstehen ist eine Konstruktion der Lesenden",
+    "Ansatz 1: Lesestrategien vermitteln",
+    "Ansatz 2: (zurück zur) Wissensvermittlung, „core curriculum“"
+   ]
+  },
+  {
+   "id": "fd1-v6-o07",
+   "vl": 6,
+   "folie": 33,
+   "vorne": "Vergleiche stille Lesezeiten und Lautleseverfahren bei 12- bis 13-jährigen schwachen Lesenden.",
+   "hinten": [
+    "stille Lesezeiten: keine messbaren Effekte auf Flüssigkeit, Motivation und Verstehen",
+    "Belege für Vielleseverfahren sind uneindeutig",
+    "Lautleseverfahren: sehr deutliche Effekte auf Flüssigkeit und Verstehen",
+    "dafür klare Belege"
+   ]
+  },
+  {
+   "id": "fd1-v6-o08",
+   "vl": 6,
+   "folie": 31,
+   "vorne": "Was zeigte die Studie von Meier (2019) zu ANTOLIN und wie wird das gedeutet?",
+   "hinten": [
+    "7 vierte Klassen, Effekt auf die intrinsische Lesemotivation",
+    "60 % keine Veränderung, 20 % Rückgang, 20 % Zunahme",
+    "Deutung: Leistungsorientierung überlagert die Genussorientierung, vor allem bei Kontrolle durch die Lehrkraft"
+   ]
+  },
+  {
+   "id": "fd1-v7-o09",
+   "vl": 7,
+   "folie": 10,
+   "vorne": "Wie kann man mit König (2020) das Fiktionsverstehen eines Kindes herausfinden?",
+   "hinten": [
+    "informelles Gespräch mit gezielten Fragen",
+    "intradiegetisch: Ist in der Geschichte etwas erfunden?",
+    "extradiegetisch: Ist die Geschichte selbst erfunden?",
+    "paratextuell: Merkt man es schon am Buch, von wem stammt die Geschichte?",
+    "nach wahren Geschichten fragen (Prototypen faktualer Erzählungen)"
+   ]
+  },
+  {
+   "id": "fd1-v7-o10",
+   "vl": 7,
+   "folie": 12,
+   "vorne": "Vergleiche Spinners zehn Aspekte mit Freudenbergs „Stolperkompetenz“.",
+   "hinten": [
+    "Spinner (2007): zehn Aspekte literarischen Lernens, Brücke zwischen zwei Orientierungen",
+    "Freudenberg (2014) wendet sich gegen das Kompetenzparadigma",
+    "Literatur soll irritieren können",
+    "Kinder sollen Irritationsbereitschaft ausbilden"
+   ]
+  },
+  {
+   "id": "fd1-v9-o11",
+   "vl": 9,
+   "folie": 13,
+   "vorne": "Wie ist das Diagnoseinstrument DOBINE aufgebaut?",
+   "hinten": [
+    "für 4 bis 7 Jahre",
+    "zwei Testende stellen vor dem Kind einen von sechs festgelegten Vorfällen nach (videografiert)",
+    "danach erzählt das Kind der hinzugeholten Lehrkraft, was passiert ist",
+    "Auswertung: globalstrukturell, globalsemantisch, globalformal"
+   ]
+  },
+  {
+   "id": "fd1-v9-o12",
+   "vl": 9,
+   "folie": 12,
+   "vorne": "Welche Faktoren unterstützen den Erwerb von Erzählkompetenz?",
+   "hinten": [
+    "mündlich: Unterstützung in Familie, Bekanntenkreis und Kindergarten (Scaffolding, Ko-Konstruktion)",
+    "Fantasieerzählungen orientieren sich an gehörten und gelesenen Geschichten",
+    "Gespräche darüber unter Gleichaltrigen",
+    "schriftlich: mehr Gestaltungsmittel, wenn die Schreibfähigkeit da ist; Texte sind überarbeitbar"
+   ]
+  },
+  {
+   "id": "fd1-v10-o13",
+   "vl": 10,
+   "folie": 8,
+   "vorne": "Was kritisiert Schulze (2023) an der Darstellung in der Kinder- und Jugendliteratur?",
+   "hinten": [
+    "benachteiligte Gruppen kommen nicht vor, vor allem Armut und Arbeiterklasse",
+    "auch Behinderung, chronische Krankheit, Neurodivergenz, nicht-cis-heterosexuelle Lebensweisen",
+    "stereotype Darstellung weiblicher Figuren",
+    "Armut wird kulturalisiert, individualisiert und moralisiert",
+    "nicht-weiße Figuren werden exotisiert"
+   ]
+  },
+  {
+   "id": "fd1-v10-o14",
+   "vl": 10,
+   "folie": 15,
+   "vorne": "Was sind die drei Ziele im Inklusions-Trilemma nach Boger (2016)?",
+   "hinten": [
+    "Anerkennung von Differenz",
+    "Dekonstruktion von Differenzkategorien",
+    "Universalisierung von Gleichheit"
+   ]
+  },
+  {
+   "id": "fd1-v2-o15",
+   "vl": 2,
+   "folie": 15,
+   "vorne": "Wozu braucht es laut Vorlesung pädagogische Diagnostik beim Lesen?",
+   "hinten": [
+    "Leistungsstarke werden häufig übersehen und zu wenig gefördert",
+    "Kinder mit Risikofaktoren werden häufig nicht erkannt und gefördert",
+    "Diagnostik ist Voraussetzung für passende Förderung",
+    "auch für Lernprozessbegleitung und Unterrichtsgestaltung"
+   ]
+  },
+  {
+   "id": "fd1-v8-o16",
+   "vl": 8,
+   "folie": 4,
+   "vorne": "Unterscheide faktische, intentionale und originäre Kinder- und Jugendliteratur (Ewers 2012).",
+   "hinten": [
+    "faktisch: was Kinder und Jugendliche tatsächlich lesen",
+    "intentional: was für sie als geeignet gilt",
+    "originär: von KJL-Autorinnen und -Autoren für sie geschrieben, in spezialisierten Verlagen",
+    "KJL ist kein Genre"
+   ]
+  },
+  {
+   "id": "fd1-v8-o17",
+   "vl": 8,
+   "folie": 11,
+   "vorne": "Welche Typen von Text-Bild-Beziehungen kann ein Bilderbuch haben?",
+   "hinten": [
+    "symmetrisch",
+    "komplementär",
+    "erweiternd",
+    "kontrapunktisch",
+    "kontradiktorisch beziehungsweise sylleptisch"
+   ]
+  }
+ ]
+}

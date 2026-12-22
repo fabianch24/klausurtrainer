@@ -361,6 +361,78 @@
    "mehrfach": false,
    "erklaerung": "Folie 4 nennt für die 2010er Jahre eine neue Welle (dekonstruktiv und postkolonial geprägter) Kulturkritik („wokeness“, „cancel culture“, „critical whiteness“).",
    "folie": 4
+  },
+  {
+   "id": "fd1-v10-f13",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche drei Ecken nennt das Inklusions-Trilemma nach Mai-Anh Boger (2016)?",
+   "antworten": [
+    "Anerkennung von Differenz, Universalisierung von Gleichheit, Dekonstruktion von Kategorien",
+    "Diagnose von Differenz, Förderung von Leistung, Bewertung von Fortschritt",
+    "Integration in Klassen, Trennung nach Niveau, Förderung in Kleingruppen",
+    "Repräsentation in Büchern, Kanon der Klassiker, Lesen in der Freizeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Das Trilemma spannt sich zwischen Anerkennung von Differenz, Universalisierung von Gleichheit und Dekonstruktion von Differenzkategorien auf.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-f14",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Wofür kämpften die Arbeiterbildungsvereine und die Suffragetten im 19. und frühen 20. Jahrhundert?",
+   "antworten": [
+    "Für Rechte auf Bildung, bei den Suffragetten für Frauen",
+    "Für die Abschaffung der Schulpflicht in Europa",
+    "Für die Rückkehr zum bildungsbürgerlichen Kanon",
+    "Für getrennte Schulen nach Herkunft und Geschlecht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beide stehen am Anfang der Geschichte des Kampfes um kulturelle Teilhabe und Repräsentation.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-f15",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welches Ziel hatte der Kampf der schwarzen Bürgerrechtsbewegung um das US-Bildungssystem?",
+   "antworten": [
+    "Die Desegregation des Bildungssystems, später auch „affirmative action“",
+    "Die Einführung getrennter Lehrpläne für verschiedene Gruppen",
+    "Die Streichung aller literarischen Texte aus dem Unterricht",
+    "Die Privatisierung der Schulen nach dem Wahlprinzip"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Ziel war die Aufhebung der Rassentrennung im Bildungssystem; anschließend folgte „affirmative action“.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-f16",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Gruppen oder Lebenswelten sind laut Vorlesung (Schulze 2023) in Kinder- und Jugendliteratur vor allem unsichtbar?",
+   "antworten": [
+    "Armut und Arbeiterklasse, auch Behinderung und nicht-heterosexuelle Lebensweisen",
+    "Tiere, Fabelwesen und erfundene Welten, wie sie die Fantasy-Literatur zeigt",
+    "Lehrkräfte, Schulalltag und typische Unterrichtssituationen aus dem Leben der Kinder",
+    "Familien mit Eigenheim sowie Kinder mit vielen Hobbys und eigenem Zimmer"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Vor allem Armut und die Lebenswelten der Arbeiterklasse, außerdem Behinderungen, chronische Krankheiten, Neurodivergenz und nicht-cis-heterosexuelle Lebensweisen.",
+   "folie": 7
   }
  ],
  "aussagen": [

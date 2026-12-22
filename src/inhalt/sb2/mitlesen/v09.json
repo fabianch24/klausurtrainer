@@ -57,7 +57,7 @@
    "titel": "Bildungsungleichheit",
    "punkte": [
     "Determinanten (Input): Geschlecht, Klasse der Eltern, Einwanderungsgeschichte",
-    "Dimensionen (Output): **Bildung-Outcomes** wie Kompetenzniveau (Mathe, Lesen), Bildungsübergänge, Noten, Abschlüsse",
+    "Dimensionen (Output): **Bildungs-Outcomes** wie Kompetenzniveau (Mathe, Lesen), Bildungsübergänge, Noten, Abschlüsse",
     "Familiäre und schulische Einflussfaktoren reproduzieren Bildungsungleichheit"
    ]
   },

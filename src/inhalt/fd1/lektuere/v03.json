@@ -49,6 +49,30 @@
       "Beim **Paired Reading** üben ein stärkeres und ein schwächeres Kind gemeinsam.",
       "**Scaffolding**: Der „Lese-Trainer“ hilft dem „Lese-Sportler“ und baut die Hilfe nach und nach ab."
      ]
+    },
+    {
+     "titel": "Lese-Sportler",
+     "punkte": [
+      "Lese-Trainer und Lese-Sportler lesen gemeinsam auf ein Zeichen hin.",
+      "Bei Fehlern lobt und korrigiert der Trainer innerhalb von vier Sekunden, dann Neustart am Satzanfang.",
+      "Wer sicher ist, gibt ein Signal und liest allein weiter.",
+      "Jeder Text wird mindestens viermal fehlerfrei gelesen (Stempel der Lehrperson)."
+     ]
+    },
+    {
+     "titel": "Wirksamkeit",
+     "punkte": [
+      "Peer-Tutoring mit wiederholtem Lautlesen verbessert Leseflüssigkeit und Sichtwortschatz.",
+      "Frankfurter Studien (Gold & Rosebrock 2017), über 500 Sechstklässler: deutliche Verbesserung mit Transfer aufs Textverstehen.",
+      "Bei Drittklässlern waren die Effekte geringer; 30 % fanden das Training langweilig, 20 % zu schwierig (zu wenig angepasst)."
+     ]
+    },
+    {
+     "titel": "Kombinierte Verfahren",
+     "punkte": [
+      "„Lese-Sportler“ (Kawohl 2015) verbindet Lese-Sprints mit Tandems und reziprokem Lesen (Zusammenfassen, Vorhersagen, Klären).",
+      "Müller et al. (2013) verbinden Leseflüssigkeit, Strategien und silbenbasiertes Worttraining in 25 Sitzungen."
+     ]
     }
    ],
    "begriffe": [
@@ -82,8 +106,7 @@
     }
    ],
    "merke": "Leseflüssigkeit trägt das Textverstehen; schwache Leser brauchen begleitetes, wiederholtes Lautlesen statt ungestützten Viellesens.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Ausgewertet bis etwa Abschnitt 16 von 22; die letzten Seiten fehlen eventuell."
+   "modell": "gemini-3.5-flash-lite"
   }
  ]
 }

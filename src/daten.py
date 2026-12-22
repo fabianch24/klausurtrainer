@@ -7,7 +7,7 @@ import glob, hashlib, importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
-STAND = "2026-11-13"
+STAND = "2026-12-22"  # Datum unten in der App; bei neuen Inhalten von Hand hochsetzen
 REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 # Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
 FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
@@ -115,6 +115,10 @@ def modul(kz):
         jf = json.load(open(pf, encoding="utf-8"))
         m["felder"] = [{**x, "teile": [[ausschreiben(t), f] for t, f in x["teile"]], "erkl": ausschreiben(x["erkl"]),
                         **({"ns": {**x["ns"], "teile": [[ausschreiben(t), f] for t, f in x["ns"]["teile"]], "erkl": ausschreiben(x["ns"]["erkl"])}} if x.get("ns") else {})} for x in jf["saetze"]]
+    # Offene Übungsfragen (ab 6.37): src/inhalt/<kz>/offen.json, nur für „Offene Fragen üben“ (kein Teil des Lernpfads)
+    po = os.path.join(ordner, "offen.json")
+    if os.path.exists(po):
+        m["offen"] = [{**x, "vorne": ausschreiben(x["vorne"]), "hinten": [ausschreiben(t) for t in x["hinten"]]} for x in json.load(open(po, encoding="utf-8"))["fragen"]]
     # Semesterüberblick (ab 5.72, werkzeug/vorlesung/semester.mjs): ein Überblick über das ganze Fach
     pfad = os.path.join(ordner, "semester.json")
     if os.path.exists(pfad):
@@ -206,8 +210,8 @@ def pruefen(m, alle_ids):
     fehler, hinweise = [], []
     folien = {v["nr"]: v.get("folien", 999) for v in m["vorlesungen"]}
     fmt = m.get("format", {})
-    for art in ("fragen", "karten", "aussagen", "reihen"):
-        for x in m[art]:
+    for art in ("fragen", "karten", "aussagen", "reihen", "offen"):
+        for x in m.get(art, []):
             i = x["id"]
             if i in alle_ids:
                 fehler.append("doppelte ID " + i)
@@ -216,7 +220,8 @@ def pruefen(m, alle_ids):
                 fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
     for f in m["fragen"]:
         neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
-        if neu and len(neu) == len(f["antworten"]) and neu[0] == f["antworten"][0] and f["richtig"] == [0]: f["antworten"] = neu
+        if neu and len(neu) == len(f["antworten"]) and len(f["richtig"]) == 1 and neu[0] == f["antworten"][f["richtig"][0]]:
+            r = f["richtig"][0]; f["antworten"] = neu[1:r + 1] + neu[:1] + neu[r + 1:]
         i, a = f["id"], f["antworten"]
         if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
         if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")
@@ -228,7 +233,7 @@ def pruefen(m, alle_ids):
         if fmt.get("einfach") and f["mehrfach"]: hinweise.append(i + ": mehrere richtige Antworten")
         if not f["mehrfach"]:
             L = [len(x) for x in a]
-            if L[0] == max(L) and sorted(L)[-2] * 1.25 < L[0]: hinweise.append(i + ": richtige Antwort ist deutlich die längste")
+            if len(f["richtig"]) == 1 and L[f["richtig"][0]] == max(L) and sorted(L)[-2] * 1.25 < max(L): hinweise.append(i + ": richtige Antwort ist deutlich die längste")
     for k in m["karten"]:
         if not k["vorne"].strip() or not str(k["hinten"]).strip(): fehler.append(k["id"] + ": leere Karte")
     for r in m["reihen"]:

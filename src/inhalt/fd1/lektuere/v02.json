@@ -36,6 +36,29 @@
       "Mit Lesekategorien wird protokolliert, wie ein Kind liest (z. B. silbisch erlesen, Wort sofort erkennen).",
       "Der Test gilt als zuverlässig (**Reliabilität**) und gültig (**Validität**)."
      ]
+    },
+    {
+     "titel": "Gütekriterien und erste Werte",
+     "punkte": [
+      "Der FLT misst frühes Lesen zuverlässig (Gesamtreliabilität .926); er wurde 2006–2007 an 163 Kindern aus acht ersten Klassen normiert.",
+      "Zusammenhang mit dem Lesetest SLRT vier Monate später: .65 bis .73.",
+      "Nach der 10. Schulwoche lesen Kinder bekannte Wörter im Schnitt in 7–11 s, nach der 15. Woche in etwa 3–5 s."
+     ]
+    },
+    {
+     "titel": "Von der Diagnose zur Förderung",
+     "punkte": [
+      "Die Förderung ist an die Diagnose gebunden, individuell und differenziert, mit Blick auf Entwicklung, Schriftspracherwerb und Strategien.",
+      "Material: fünf Fördereinheiten als Stationenarbeit, z. B. Buchstabenkenntnis (Station 1), silbisches Lesen (Station 3), Lesetempo und Verstehen (Stationen 4/5).",
+      "Beispiel „Max“: Das alphabetische Prinzip ist noch nicht sicher; er übt Buchstaben und alphabetisches Lesen (Stationen 1 und 2).",
+      "Hohes Lesetempo kann schaden, weil es Fehler verdeckt."
+     ]
+    },
+    {
+     "titel": "Fazit",
+     "punkte": [
+      "Frühe, systematische Diagnose und Förderung beugen dauerhaften Leseschwächen vor; schwache Leserinnen und Leser verbessern sich durch gezielte Unterstützung."
+     ]
     }
    ],
    "begriffe": [
@@ -65,8 +88,7 @@
     }
    ],
    "merke": "Mit einer frühen, systematischen Diagnose wie dem FLT lassen sich Leseschwierigkeiten rechtzeitig erkennen und gezielt fördern, bevor eine „Abwärtsspirale“ entsteht.",
-   "modell": "gemini-3.5-flash-lite",
-   "teil": "Der Text wurde nur bis etwa Abschnitt 15 von 22 ausgewertet (Ende fehlt)."
+   "modell": "gemini-3.5-flash-lite"
   },
   {
    "titel": "Leseverständnis: Worterkennung und Simple View of Reading",

@@ -29,7 +29,8 @@ function vorbereiten() {
     await p.click('[data-k="offen-start"]'); await p.waitForSelector('[data-k="offen-frage"]');
     const karte = await p.evaluate(() => { const o = window.__kt.S.offeneFragen, d = window.__kt.S.items[o.id].d; const ohne = (x) => String(x).replace(/\*\*|\*|`/g, '');
       return { id: o.id, vorne: d.vorne, hinten: Array.isArray(d.hinten) ? d.hinten.join('; ') : d.hinten, vl: d.vl, vorneText: ohne(d.vorne), hintenText: ohne(Array.isArray(d.hinten) ? d.hinten[0] : d.hinten) }; });
-    ok(/fd1-/.test(karte.id) && karte.hinten.length >= 40 && (await p.textContent('[data-k="offen-frage"]')).replace(/­|​/g, '').includes(karte.vorneText), name + ': Frage aus den Karteikarten der Prüfung, mit langer Antwort');
+    ok(/fd1-/.test(karte.id) && karte.hinten.length >= 40 && (await p.textContent('[data-k="offen-frage"]')).replace(/­|​/g, '').includes(karte.vorneText), name + ': Frage aus Karteikarten oder Übungsfragen der Prüfung, mit langer Antwort');
+    ok(await p.evaluate(() => { const S = window.__kt.S, o = Object.values(S.items).filter((x) => x.typ === 'o'); return o.length >= 10 && o.every((x) => x.mid === 'fd1-lit' && x.d.folie > 0 && x.d.hinten.length >= 3); }), name + ': Übungsfragen zum Erklären sind geladen (mit Folie und Stichpunkten)');
     await p.click('[data-k="offen-pruefen"]');
     ok(/Schreib zuerst eine Antwort/.test(await p.textContent('[data-k="offen-fehler"]')) && await p.evaluate(() => window.__rufe.length) === 0, name + ': ohne Antwort keine Anfrage');
     await p.fill('[data-k="offen-antwort"]', 'Ein Lernziel sagt, was die Kinder am Ende können sollen.');
@@ -55,7 +56,15 @@ function vorbereiten() {
     await p.click('[data-k="offen-nochmal"]');
     ok(!(await p.isDisabled('[data-k="offen-antwort"]')) && await p.locator('[data-k="offen-ergebnis"]').count() === 0, name + ': „Nochmal antworten“ öffnet das Feld wieder');
     await p.evaluate(() => { window.__kt.S.ki.status = null; window.__kt.geh('pruefung', { pid: 'fd1' }); });
-    ok(await p.locator('[data-k="offen-start"]').count() === 0, name + ': ohne KI-Zugang kein Knopf');
+    await p.click('[data-k="offen-start"]'); await p.waitForSelector('[data-k="offen-zeigen"]');
+    ok(await p.locator('[data-k="offen-pruefen"]').count() === 0, name + ': ohne KI-Zugang selbst vergleichen statt KI');
+    await p.fill('[data-k="offen-antwort"]', 'Selbst'); await p.click('[data-k="offen-zeigen"]'); await p.waitForSelector('[data-k="offen-muster"]');
+    await p.click('[data-k="offen-selbst-voll"]'); await p.waitForSelector('[data-k="offen-zeigen"]');
+    ok(/1 Antwort eingeschätzt, davon 1 vollständig/.test(await p.textContent('[data-k="offen-stand"]')), name + ': Selbsteinschätzung wird gezählt');
+    await p.evaluate(() => window.__kt.geh('test', { pid: 'fd1' })); await p.waitForSelector('[data-k="test-offen-hinweis"]');
+    await p.click('[data-k="test-start"]'); await p.click('[data-k="k-abgeben"]'); await p.click('[data-k="k-abgeben-ja"]');
+    await p.click('[data-k="teil-offen"]'); await p.waitForSelector('[data-k="offen-frage"]');
+    ok(true, name + ': nach dem Literaturdidaktik-Test geht es mit offenen Fragen weiter');
     ok(!seitenfehler.length, name + ': keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }
