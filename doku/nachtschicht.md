@@ -44,3 +44,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 - Neue Runde: „Einfach erklärt“ Bildungswissenschaften und Lektüre-Zahlen (Fischer, Gold) gegengeprüft: keine Fehler gefunden.
 - 6.41: 12 Tippfehler im Semesterüberblick.
 - 6.42: 10 Fragen zu Bildungswissenschaften 1, Vorlesung 10 (Folien 14–58).
+- 6.43: je 5 Fragen zu Literaturdidaktik V3 und V4; „Wörter pro Sekunde“ (Folienfehler) in Mitlesen V4 berichtigt.

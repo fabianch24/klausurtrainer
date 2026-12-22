@@ -121,3 +121,18 @@ E.F("10", 3, "In einer Klasse lesen manche Kinder auf dem Niveau der 1., andere 
      "Nur Texte ohne unbekannte Wörter verwenden",
      "Leseschwache Kinder vom Lesen längerer Texte befreien"],
     "Passende Texte sind flüssig lesbar, bieten aber hinreichend neuen Input: auswählen oder generieren, vereinfachen, lexikalisch vorentlasten.", "28–31")
+E.F("11", 2, "Welche drei Dimensionen machen Leseflüssigkeit nach Rasinski (2004) aus?",
+    ["Geschwindigkeit, Genauigkeit und Prosodie", "Motivation, Verstehen und Anschlussgespräch", "Wortschatz, Weltwissen und Textsorte", "Blicksteuerung, Vorwissen und Selbstbild"],
+    "Flüssiges Lesen ist schnell, genau und sinngebend betont.", 5)
+E.F("12", 1, "Welches standardisierte Verfahren nennt die Vorlesung zur Diagnose der Leseflüssigkeit?",
+    ["Salzburger Lese-Screening (SLS)", "Lautleseprotokoll nach Rasinski", "Würzburger Sprachtraining", "Lesbarkeitsindex LIX"],
+    "Das SLS ist ein standardisierter Test, das Lautleseprotokoll ein informelles Verfahren.", 10)
+E.F("13", 3, "Wovon hängt der Erwerb der Leseflüssigkeit laut Vorlesung ab, wenn keine basalen Probleme vorliegen?",
+    ["Vom Sichtwortschatz, größeren Sakkaden und Sprachkenntnissen", "Allein von der Zahl der gelesenen Bücher zu Hause", "Vor allem vom Weltwissen zum Thema des Textes", "Von der Fähigkeit, Buchstaben einzeln zu benennen"],
+    "Genannt werden größerer Sichtwortschatz, worterkennendes Lesen mit größeren Sakkaden und gefestigte Sprachkenntnisse, abhängig auch von der Lesemenge.", 17)
+E.F("14", 2, "Welches gehört nicht zu den Lautleseverfahren, die die Vorlesung nennt?",
+    ["Stille Lesezeiten", "Chorisches Lesen", "Lesetheater", "Tandemlesen"],
+    "Lautleseverfahren sind wiederholtes Lesen, chorisches Lesen, Lesetheater und Tandemlesen. Stille Lesezeiten sind ein Vielleseverfahren.", 19)
+E.F("15", 1, "Welche Merkmale gehören laut Vorlesung zur Lesbarkeit eines Textes?",
+    ["Typografie, Wort- und Satzlänge, Häufigkeit der Wörter", "Thema, Gattung und Beliebtheit bei den Kindern", "Vorwissen, Motivation und Lesestrategien", "Reim, Erzählperspektive und Figurenzahl"],
+    "Lesbarkeit beschreibt sprachliche Oberflächenmerkmale wie Typografie, Wortlänge, Satzlänge und lexikalische Frequenz.", 21)
