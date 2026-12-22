@@ -387,6 +387,16 @@ function folienKnoepfe(v) {
     target: "_blank", rel: "noopener", title: d.name, "data-k": "folien-pdf-" + i }, ic("heft"),
     v.pdf.length > 1 ? "Folien: " + d.name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, "") : "Offizielle Folien (PDF)")));
 }
+// Ab 6.49 (Fabian: „mit einem knopf von der einen vorlesung in die andere … ohne die seite zu verlassen“): vorige und nächste Vorlesung.
+// Überblick oder Folie für Folie bleibt, weil die Wahl in S.opt liegt.
+function recapNachbarn(p, m, nr, ort) {
+  const alle = S.einheiten[m.id].filter((x) => x.v && x.v.recap).map((x) => x.nr).sort((a, b) => a - b), i = alle.indexOf(nr);
+  if (alle.length < 2 || i < 0) return null;
+  const k = (ziel, text, name) => h("button", { type: "button", class: "knopf klein zweit", "data-k": "recap-" + name + ort, disabled: ziel == null ? "disabled" : null,
+    onclick: () => geh("recap", { pid: p.id, mid: m.id, nr: ziel }) }, text);
+  return h("nav", { class: "recap-nachbarn", "aria-label": "Andere Vorlesung" },
+    k(alle[i - 1], alle[i - 1] == null ? "‹ Zurück" : "‹ Vorlesung " + alle[i - 1], "vorige"), k(alle[i + 1], alle[i + 1] == null ? "Weiter ›" : "Vorlesung " + alle[i + 1] + " ›", "naechste"));
+}
 function viewRecap(p, m, nr, danach) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
@@ -397,6 +407,7 @@ function viewRecap(p, m, nr, danach) {
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
+    recapNachbarn(p, m, nr, ""),
     v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
@@ -404,6 +415,7 @@ function viewRecap(p, m, nr, danach) {
     notizArt === "folie-bild" && notizStriche(notizKey(m.id, nr, "folie")).length ? h("p", { class: "mini leise" }, "Deine früheren Notizen siehst du, wenn du die Originalfolien ausblendest.") : null,
     notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), notizArt),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
+    recapNachbarn(p, m, nr, "-unten"),
     knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
 }

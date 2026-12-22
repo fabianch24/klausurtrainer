@@ -17,7 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
-- **Live: 6.48 (22.12.2026 abends), Zweig `claude/project-thread-4d6t2s`** (baut auf main auf, noch nicht nach main). Vor jedem Deploy von diesem Stand ausgehen.
+- **Live: 6.49 (22.12.2026 abends), Zweig `claude/project-thread-4d6t2s`** (baut auf main auf, noch nicht nach main). Vor jedem Deploy von diesem Stand ausgehen.
 - 6.48 Originalfolien bei „Folie für Folie“: PDF kommt nur mit Fabians Anmeldung über das Google-Skript (`folien-pdf`, Version 24), wird nie in Website oder Repo gelegt. Am iPhone noch ungeprüft.
 - Das Repo ist öffentlich; Fabian (22.12.): bleibt so, die Folien sind ohnehin öffentlich verfügbar.
 - Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.47): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
