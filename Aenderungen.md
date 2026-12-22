@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **6.38 Mehr Sätze mit Nachfeld (22.12.2026):** Drei neue Sätze im Feldermodell-Trainer (Komplement-, Relativ- und weil-Satz im Nachfeld, nach Vorlesung 9, Folie 55/57).
 - **6.37 Klausurnahe offene Fragen (22.12.2026):** Unter „Offene Fragen“ in Literaturdidaktik kommt nun etwa jede zweite Frage aus 14 neuen Übungsfragen zum Erklären und Vergleichen (`src/inhalt/fd1/offen.json`), mit Stichpunkten als Musterlösung und Folienangabe. Entwurf von einer Gratis-KI, gegen die Folien geprüft. Sie zählen nicht zum Lernpfad und ändern keinen Lernstand.
 - **6.36 Lektüre-Zusammenfassungen vollständig (22.12.2026):** Bei Fischer, Gold (Leseflüssigkeit, Textverstehen), Pieper, Standke und Bay fehlte das Ende; die fehlenden Teile sind aus den Texten im Drive ergänzt (Gratis-KI, nicht Wort für Wort gegengelesen).
 - **6.35 Offene Fragen auch ohne Anmeldung (22.12.2026):** „Offene Fragen üben“ steht jetzt immer auf der Prüfungsseite; ohne KI-Zugang vergleicht man selbst mit der Musterlösung und schätzt sich ein (Lernstand bleibt unberührt). Nach dem gemischten Test in Literaturdidaktik (Format laut Lernplan: Ankreuzen und offene Fragen) geht es mit offenen Fragen weiter.

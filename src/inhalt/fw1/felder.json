@@ -993,6 +993,133 @@
    ],
    "erkl": "Ausruf mit Verbendstellung (F60): Es gibt keine Konjunktion, die LSK bleibt leer. Das Partizip „gespitzt“ steht in der RSK.",
    "folie": 60
+  },
+  {
+   "id": "fw1-fe-v213",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Frau Schulz",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "gehofft",
+     "RSK"
+    ],
+    [
+     "dass sie im Sommer verreisen kann",
+     "NF"
+    ]
+   ],
+   "erkl": "Aussagesatz mit Komplementsatz: „Frau Schulz“ steht im Vorfeld, „hat“ in der LSK, „gehofft“ in der RSK. Der dass-Satz steht im Nachfeld.",
+   "folie": 55,
+   "ns": {
+    "von": 3,
+    "teile": [
+     [
+      "dass",
+      "LSK"
+     ],
+     [
+      "sie",
+      "MF"
+     ],
+     [
+      "im Sommer",
+      "MF"
+     ],
+     [
+      "verreisen kann",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „dass“ besetzt die LSK, die Verben stehen am Ende in der RSK."
+   }
+  },
+  {
+   "id": "fw1-fe-v214",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Peter",
+     "VF"
+    ],
+    [
+     "wird",
+     "LSK"
+    ],
+    [
+     "morgen",
+     "MF"
+    ],
+    [
+     "das Buch",
+     "MF"
+    ],
+    [
+     "lesen",
+     "RSK"
+    ],
+    [
+     "das Maria ihm geschenkt hat",
+     "NF"
+    ]
+   ],
+   "erkl": "Der Relativsatz gehört zu „das Buch“, steht aber nach der rechten Satzklammer („lesen“) im Nachfeld. Relativsätze füllen oft das Nachfeld.",
+   "folie": 55
+  },
+  {
+   "id": "fw1-fe-v215",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Der Hans",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "sich",
+     "MF"
+    ],
+    [
+     "gefreut",
+     "RSK"
+    ],
+    [
+     "weil die Bücher angekommen sind",
+     "NF"
+    ]
+   ],
+   "erkl": "Der weil-Satz steht nach der rechten Satzklammer („gefreut“) im Nachfeld.",
+   "folie": 55,
+   "ns": {
+    "von": 4,
+    "teile": [
+     [
+      "weil",
+      "LSK"
+     ],
+     [
+      "die Bücher",
+      "MF"
+     ],
+     [
+      "angekommen sind",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „weil“ besetzt die LSK, das finite Verb steht in der RSK (Verbletzt)."
+   }
   }
  ]
 }
