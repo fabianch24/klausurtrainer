@@ -38,3 +38,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 - Nicht live geprüft: Inhalt und Bedienung von 6.34–6.36 auf prufungstrainer.netlify.app (Seite in der Sitzung gesperrt, keine Freigabe nachts). Geprüft sind nur Tests lokal und der Netlify-Status „ready“. Bitte am Handy ansehen.
 - Karteikarten aller Klausurfächer mit den Folien abgeglichen (Gratis-KI, grob; FD1 V7 zusätzlich selbst gelesen): keine echten Fehler.
 - Zusammenfassungen („Einfach erklärt“) Literatur- und Sprachdidaktik mit den Folien abgeglichen (Gratis-KI, grob; FW1 V9 selbst gelesen): keine echten Fehler.
+- 6.37: 14 offene Fragen zum Erklären/Vergleichen für Literaturdidaktik (Idee: Prüfungsformat üben).

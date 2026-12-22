@@ -115,6 +115,10 @@ def modul(kz):
         jf = json.load(open(pf, encoding="utf-8"))
         m["felder"] = [{**x, "teile": [[ausschreiben(t), f] for t, f in x["teile"]], "erkl": ausschreiben(x["erkl"]),
                         **({"ns": {**x["ns"], "teile": [[ausschreiben(t), f] for t, f in x["ns"]["teile"]], "erkl": ausschreiben(x["ns"]["erkl"])}} if x.get("ns") else {})} for x in jf["saetze"]]
+    # Offene Übungsfragen (ab 6.37): src/inhalt/<kz>/offen.json, nur für „Offene Fragen üben“ (kein Teil des Lernpfads)
+    po = os.path.join(ordner, "offen.json")
+    if os.path.exists(po):
+        m["offen"] = [{**x, "vorne": ausschreiben(x["vorne"]), "hinten": [ausschreiben(t) for t in x["hinten"]]} for x in json.load(open(po, encoding="utf-8"))["fragen"]]
     # Semesterüberblick (ab 5.72, werkzeug/vorlesung/semester.mjs): ein Überblick über das ganze Fach
     pfad = os.path.join(ordner, "semester.json")
     if os.path.exists(pfad):
@@ -206,8 +210,8 @@ def pruefen(m, alle_ids):
     fehler, hinweise = [], []
     folien = {v["nr"]: v.get("folien", 999) for v in m["vorlesungen"]}
     fmt = m.get("format", {})
-    for art in ("fragen", "karten", "aussagen", "reihen"):
-        for x in m[art]:
+    for art in ("fragen", "karten", "aussagen", "reihen", "offen"):
+        for x in m.get(art, []):
             i = x["id"]
             if i in alle_ids:
                 fehler.append("doppelte ID " + i)

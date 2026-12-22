@@ -6,10 +6,12 @@
 S.offeneFragen = null; // { pid, id, antwort, laeuft, erg, fehler, n, voll, zuletzt }
 const OFFEN_URTEIL = { voll: ["Vollständig", "gruen"], teilweise: ["Teilweise", "gelb"], falsch: ["Noch nicht richtig", "rot"], unklar: ["Nicht sicher bewertet", "leer"] };
 const offenMuster = (d) => (Array.isArray(d.hinten) ? d.hinten.join("; ") : String(d.hinten || ""));
-const offenPool = (p) => modsVon(p).flatMap((m) => (S.einheiten[m.id] || []).flatMap((E) => E.karten)).filter((id) => S.items[id] && offenMuster(S.items[id].d).length >= 40);
+const offenPool = (p) => modsVon(p).flatMap((m) => [...(m.offen || []).map((d) => d.id), ...(S.einheiten[m.id] || []).flatMap((E) => E.karten)]).filter((id) => S.items[id] && offenMuster(S.items[id].d).length >= 40);
 function offenNeu(p) {
   const alt = S.offeneFragen && S.offeneFragen.pid === p.id ? S.offeneFragen : { pid: p.id, n: 0, voll: 0, zuletzt: [] };
-  const pool = offenPool(p), frisch = pool.filter((id) => !alt.zuletzt.includes(id) && id !== alt.id), wahl = frisch.length ? frisch : pool;
+  // ab 6.37: jede zweite Frage ist eine zum Erklären oder Vergleichen (offen.json), falls es welche gibt
+  const pool = offenPool(p), neu = pool.filter((id) => !alt.zuletzt.includes(id) && id !== alt.id), klausurnah = neu.filter((id) => S.items[id].typ === "o");
+  const frisch = klausurnah.length && Math.random() < 0.5 ? klausurnah : neu, wahl = frisch.length ? frisch : pool;
   S.offeneFragen = { ...alt, id: wahl.length ? wahl[Math.floor(Math.random() * wahl.length)] : null, antwort: "", laeuft: false, erg: null, fehler: null };
 }
 async function offenPruefen() {
@@ -45,10 +47,10 @@ function viewOffen(p) {
   const o = S.offeneFragen, it = o.id && S.items[o.id];
   const kopf = [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Offene Fragen"),
-      h("p", { class: "klein leise" }, kiSichtbar() ? "Antworte in eigenen Worten. Die KI vergleicht mit der Karteikarte und den Folien und sagt dir, was fehlt." : "Antworte in eigenen Worten, dann vergleiche mit der Musterlösung. Mit Anmeldung prüft zusätzlich die KI."),
+      h("p", { class: "klein leise" }, kiSichtbar() ? "Antworte in eigenen Worten. Die KI vergleicht mit der Musterlösung und den Folien und sagt dir, was fehlt." : "Antworte in eigenen Worten, dann vergleiche mit der Musterlösung. Mit Anmeldung prüft zusätzlich die KI."),
       o.n ? h("span", { class: "mini leise", "data-k": "offen-stand" }, mehrzahl(o.n, "Antwort", "Antworten") + (kiSichtbar() ? " geprüft, davon " : " eingeschätzt, davon ") + o.voll + " vollständig") : null)];
-  if (!it) return [...kopf, h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keine passenden Karteikarten."))];
-  const d = it.d, E = (S.einheiten[modulVon(o.id)] || []).find((x) => x.karten.includes(o.id)), e = o.erg, u = e && (OFFEN_URTEIL[e.urteil] || OFFEN_URTEIL.unklar);
+  if (!it) return [...kopf, h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keine passenden Fragen."))];
+  const d = it.d, E = (S.einheiten[modulVon(o.id)] || []).find((x) => x.karten.includes(o.id) || (it.typ === "o" && x.nr === d.vl)), e = o.erg, u = e && (OFFEN_URTEIL[e.urteil] || OFFEN_URTEIL.unklar);
   const mitStil = (el, stil) => { el.style.cssText = stil; return el; }, fs = fundstelle(d);
   const frage = h("section", { class: "blatt stapel " + fachKlasse(p), "data-k": "offen-frage" },
     E ? h("span", { class: "mini leise" }, "Vorlesung " + E.nr + " · " + E.titel) : null,
@@ -62,7 +64,7 @@ function viewOffen(p) {
       knopf("Andere Frage", () => { offenNeu(p); render(); }, "offen-andere", "zweit", { disabled: o.laeuft })));
   if (!e) return [...kopf, frage];
   if (e.selbst) return [...kopf, frage, h("section", { class: "blatt stapel", "data-k": "offen-ergebnis" },
-    h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, "Musterlösung (Karteikarte)"),
+    h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, it.typ === "o" ? "Musterlösung (Stichpunkte aus den Folien)" : "Musterlösung (Karteikarte)"),
       Array.isArray(d.hinten) ? h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, d.hinten.map((x) => inline(x, "li"))) : mitStil(inline(d.hinten, "p", "klein"), "margin:0"),
       h("span", { class: "mini leise" }, fs.haupt + (fs.zusatz ? " · " + fs.zusatz : ""))),
     h("span", { class: "klein" }, "Wie gut war deine Antwort?"),
@@ -77,7 +79,7 @@ function viewOffen(p) {
     offenListe("Es fehlt", e.fehlt, "offen-fehlt"),
     offenListe("Stimmt so nicht", e.falsch, "offen-falsch", "fehler"),
     e.tipp ? h("p", { class: "klein", "data-k": "offen-tipp" }, h("span", { class: "fett" }, "Tipp: "), umbrechbar(e.tipp)) : null,
-    h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, "Musterlösung (Karteikarte)"),
+    h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, it.typ === "o" ? "Musterlösung (Stichpunkte aus den Folien)" : "Musterlösung (Karteikarte)"),
       Array.isArray(d.hinten) ? h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, d.hinten.map((x) => inline(x, "li"))) : mitStil(inline(d.hinten, "p", "klein"), "margin:0"),
       h("span", { class: "mini leise" }, fs.haupt + (fs.zusatz ? " · " + fs.zusatz : ""))),
     h("p", { class: "mini leise" }, "Die Bewertung kommt von einem kostenlosen KI-Modell. Im Zweifel gilt, was auf den Folien steht."),

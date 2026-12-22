@@ -39,7 +39,7 @@ const S = {
 };
 
 /* ---------- Daten laden ---------- */
-const TYPEN = [["fragen", "f"], ["karten", "k"], ["aussagen", "a"], ["reihen", "r"]];
+const TYPEN = [["fragen", "f"], ["karten", "k"], ["aussagen", "a"], ["reihen", "r"], ["offen", "o"]];
 async function laden() {
   const r = await fetch("fragen/index.json", { cache: "no-store" });
   if (!r.ok) throw new Error("index");
