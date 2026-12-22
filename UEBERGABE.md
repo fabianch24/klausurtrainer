@@ -18,10 +18,10 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 
 ## Stand
 - **Live: 6.49 (22.12.2026 abends), Zweig `claude/project-thread-4d6t2s`** (baut auf main auf, noch nicht nach main). Vor jedem Deploy von diesem Stand ausgehen.
-- 6.48 Originalfolien bei „Folie für Folie“: PDF kommt nur mit Fabians Anmeldung über das Google-Skript (`folien-pdf`, Version 24), wird nie in Website oder Repo gelegt. Am iPhone noch ungeprüft.
+- 6.48 Originalfolien bei „Folie für Folie“: PDF kommt nur mit Fabians Anmeldung über das Google-Skript (`folien-pdf`, Version 24), wird nie in Website oder Repo gelegt. Am 22.12. geprüft: alle 49 Vorlesungen zeigen Folien (sb2 V1–4 und fw1 V1–5 haben eine andere PDF-Fassung, Zuordnung nach Text). Am iPhone noch ungeprüft.
 - Das Repo ist öffentlich; Fabian (22.12.): bleibt so, die Folien sind ohnehin öffentlich verfügbar.
 - Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.47): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
-- Offen: FD1 Vorlesung 8 (keine Folien-PDF in Drive); Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.47 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
+- Offen: Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.47 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
 - Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
