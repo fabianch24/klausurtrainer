@@ -17,7 +17,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     p.on('pageerror', (e) => fehler.push(e.message));
     await p.goto(URL); await p.waitForSelector(k('weiter'));
     const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => !x.ohneKlausur).id);
-    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid);
+    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid, reiter: 'ueben' }), pid);
     await p.waitForSelector(k('sprint-start'));
     await layout(p, w + ': Prüfungsseite mit drei Knöpfen');
     await p.click(k('sprint-start')); await p.waitForSelector(k('sprint-los'));

@@ -1,0 +1,46 @@
+/* Farbthema der App (ab 7.0). NUR hier stehen Farben: Wer das Aussehen wechseln will (z. B. auf einen anderen Entwurf), tauscht diese Datei
+   und in src/bauen.py die Schriften. Hell nach Geminis Entwurf 1 (Creme, Tannengrün, Honig), dunkel mit den Farben aus Entwurf 2 (Tafelblau).
+   @hell und @dunkel macht bauen.py zu echten Regeln: dunkel gilt automatisch nach dem Gerät oder fest nach der Einstellung (data-theme).
+   Namen von früher: --blau ist die Hauptfarbe der App (hell Tannengrün, dunkel Minze), --gelb der Honigton.
+   --fach / --fach-hell: Schrift, Symbole und zarte Flächen eines Fachs · --fach-flaeche: große Farbfläche mit heller Schrift. */
+@hell {
+  --papier: #FBF7F0; --blatt: #FFFFFF; --blatt-2: #F3ECE0;
+  --tinte: #222B26; --tinte-2: #4C564F; --tinte-3: #636D66;
+  --linie: #EBE4D9; --linie-2: #DAD2C5;
+  --blau: #244D3D; --blau-tief: #18362B; --blau-hell: #E5EFEA; --auf-blau: #FFFFFF;
+  --rot: #B93A4C; --rot-tief: #8E2433; --rot-hell: #FAE8EA; --auf-rot: #FFFFFF;
+  --gruen: #217346; --gruen-tief: #164C2F; --gruen-hell: #E5F3EC; --auf-gruen: #FFFFFF;
+  --gelb: #E9B44C; --gelb-tief: #8A5A0C; --gelb-hell: #FCF3DF; --auf-gelb: #2E2206;
+  --orange: #BF5A26; --orange-hell: #FDECE3;
+  --gold-1: #F4B950; --gold-2: #E79A48; --auf-gold: #231B0C;
+  --holz: #F2D3A0; --radierer: #F29BB2; --metall: #B9C2D3;
+  --fach: var(--blau); --fach-tief: var(--blau-tief); --fach-hell: var(--blau-hell); --fach-flaeche: #244D3D; --fach-flaeche-2: #1A3A2E;
+  --schatten: 0 1px 2px rgba(34, 43, 38, .04), 0 6px 20px rgba(34, 43, 38, .05);
+  --schatten-hoch: 0 18px 50px rgba(24, 40, 33, .22);
+  --abdunkeln: rgba(34, 43, 38, .34);
+}
+@hell .fach-bwa { --fach: #2A5A47; --fach-tief: #1B3D30; --fach-hell: #E5EFEA; --fach-flaeche: #275644; --fach-flaeche-2: #1B3D30; }
+@hell .fach-fd1 { --fach: #A03B50; --fach-tief: #6F2838; --fach-hell: #FAE8EA; --fach-flaeche: #96384C; --fach-flaeche-2: #6A2635; }
+@hell .fach-fw1 { --fach: #3D5B80; --fach-tief: #2B415C; --fach-hell: #E7EEF5; --fach-flaeche: #3D5B80; --fach-flaeche-2: #283E58; }
+@hell .fach-g1 { --fach: #84560F; --fach-tief: #5E3C08; --fach-hell: #FCF3DF; --fach-flaeche: #7D5212; --fach-flaeche-2: #573808; }
+@dunkel {
+  --papier: #15202A; --blatt: #1E2D3A; --blatt-2: #283B4A;
+  --tinte: #F4F1EA; --tinte-2: #C6D0D8; --tinte-3: #A9B8C2;
+  --linie: #2B3E4D; --linie-2: #3D5466;
+  --blau: #6EE7B7; --blau-tief: #46C796; --blau-hell: #1F4140; --auf-blau: #0D231B;
+  --rot: #FB8495; --rot-tief: #E9566D; --rot-hell: #422834; --auf-rot: #2C070F;
+  --gruen: #63D9A6; --gruen-tief: #8AE8C0; --gruen-hell: #1E403D; --auf-gruen: #0B2419;
+  --gelb: #FDD85A; --gelb-tief: #F6CE55; --gelb-hell: #3B3823; --auf-gelb: #251D02;
+  --orange: #F9A571; --orange-hell: #402F28;
+  --gold-1: #FDDC6B; --gold-2: #F4C24E; --auf-gold: #251D02;
+  --holz: #D9B982; --radierer: #E58AA2; --metall: #7E8A9C;
+  --fach: var(--blau); --fach-tief: var(--blau-tief); --fach-hell: var(--blau-hell); --fach-flaeche: #24584A; --fach-flaeche-2: #1B4339;
+  --schatten: 0 1px 2px rgba(0, 0, 0, .14), 0 8px 24px rgba(0, 0, 0, .14);
+  --schatten-hoch: 0 20px 60px rgba(0, 0, 0, .5);
+  --abdunkeln: rgba(6, 11, 16, .58);
+  color-scheme: dark;
+}
+@dunkel .fach-bwa { --fach: #6EE7B7; --fach-tief: #46C796; --fach-hell: #1F4140; --fach-flaeche: #24584A; --fach-flaeche-2: #1B4339; }
+@dunkel .fach-fd1 { --fach: #FB9AA9; --fach-tief: #E9788A; --fach-hell: #412D39; --fach-flaeche: #7C3548; --fach-flaeche-2: #592634; }
+@dunkel .fach-fw1 { --fach: #8AD6FB; --fach-tief: #58B8E6; --fach-hell: #213F52; --fach-flaeche: #305577; --fach-flaeche-2: #233F59; }
+@dunkel .fach-g1 { --fach: #FDD85A; --fach-tief: #E3BC3C; --fach-hell: #3B3823; --fach-flaeche: #6B4F16; --fach-flaeche-2: #4D380D; }

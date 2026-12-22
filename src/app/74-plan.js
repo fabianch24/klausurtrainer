@@ -65,9 +65,7 @@ function planKarte(p) {
       h("span", { class: "mini leise" }, "Durch sein"),
       PUFFER_WAHL.map((n) => h("button", { class: "chip", "data-k": "puffer-" + n, "aria-pressed": n === planPuffer() ? "true" : "false",
         onclick: () => { ls.set("kt-puffer", n); render(); } }, n + " Tage vorher"))) : null,
-    h("div", { class: "zeile kplan-fuss", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" },
-      h("p", { class: "mini leiser", style: "margin:0;flex:1;min-width:180px" }, "Neue Vorlesungen kommen bis zum Semesterende dazu, dann steigt das Pensum etwas."),
-      h("button", { class: "text-knopf klein kplan-kal", "data-k": "plan-kalender", onclick: () => planKalender(p) }, ic("kalender"), "In den Kalender")));
+    h("button", { class: "text-knopf klein kplan-kal", "data-k": "plan-kalender", onclick: () => planKalender(p) }, ic("kalender"), "In den Kalender"));
 }
 
 /* Lernplan als Kalenderdatei (ab 5.92): Klausurtermin, tägliche Lernzeit bis zum Puffer und die Endspurt-Tage als .ics.
@@ -124,8 +122,7 @@ function baustellenKarte(p) {
     h("div", { class: "stapel", style: "gap:8px" }, b.slice(0, 3).map((x) => h("div", { class: "baustelle" },
       h("span", { class: "nr" }, pad(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
       h("span", { class: "marker leer" }, x.n)))),
-    knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"),
-    h("p", { class: "mini leise" }, "Zuletzt falsch oder geraten beantwortet und oft vergessene Karten, am meisten oben."));
+    knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"));
 }
 
 /* Stoffsuche */
@@ -188,9 +185,8 @@ function viewSuche() {
           t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · Vorlesung " + t.vl, schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
   });
   return [
-    zurueck("Start", () => geh("start")),
-    h("section", { class: "stapel", style: "gap:10px" }, h("h1", null, "Im Stoff suchen"),
-      h("p", { class: "klein leise" }, "Durchsucht Karten, Aufgaben, Aussagen und Überblicke aller Vorlesungen."),
+    zurueck("Fächer", () => geh("faecher")),
+    h("section", { class: "stapel", style: "gap:10px" }, h("h1", null, "Suchen"),
       feld,
       ps.length > 1 ? h("div", { class: "chips", role: "group", "aria-label": "Prüfung" },
         [null, ...ps].map((p) => h("button", { class: "chip", "data-k": "such-p-" + (p ? p.id : "alle"), "aria-pressed": (Q.pid || null) === (p ? p.id : null) ? "true" : "false", onclick: () => { Q.pid = p ? p.id : null; Q.offen = null; render(); } }, p ? p.kurz : "Alle"))) : null),
@@ -279,27 +275,6 @@ function viewFehlerheft(p) {
     fuss()];
 }
 
-/* Heute dran (ab 5.84): das Tagespensum aller Klausurpläne auf der Startseite, jede Prüfung mit „Los“ für ihre nächste Lektion.
-   Steht nur da, wenn mindestens zwei Prüfungen einen Plan in der Lernphase haben (sonst reicht der große Knopf). */
-function heuteDranKarte() {
-  const ps = (S.index.pruefungen || []).filter((p) => modsVon(p).length);
-  const plaene = ps.map((p) => ({ p, k: klausurPlan(p) })).filter((x) => x.k && x.k.phase === "lernen");
-  if (plaene.length < 2) return null;
-  const offen = plaene.filter((x) => !x.k.geschafft).length;
-  return h("section", { class: "blatt stapel heute-dran", "data-k": "heute-dran" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Heute dran"),
-      h("span", { class: "klein leise" }, offen ? "laut Klausurplan" : "alles geschafft")),
-    plaene.sort((a, b) => a.k.tage - b.k.tage).map(({ p, k }) => {
-      const next = naechsteLektion(p);
-      return h("div", { class: "hd-zeile " + fachKlasse(p) + (k.geschafft ? " fertig" : "") },
-        h("span", { class: "hd-farbe", "aria-hidden": "true" }),
-        h("div", { class: "dehn stapel", style: "gap:3px;min-width:0;flex:1" }, h("span", { class: "klein fett" }, p.kurz),
-          h("div", { class: "kplan-heute" }, Array.from({ length: Math.min(k.proTag, 8) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
-            h("span", { class: "mini leise" }, Math.min(k.heuteFertig, k.proTag) + "/" + k.proTag + " · " + bisText(p.datum)))),
-        k.geschafft ? h("span", { class: "hd-haken", "aria-label": "geschafft" }, ic("check"))
-          : next ? h("button", { class: "knopf klein", "data-k": "hd-los-" + p.id, onclick: () => startePfadLektion(p, next.E, next.l) }, "Los") : null);
-    }));
-}
 if (window.__kt_test) window.__ktFhText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); return fehlerheftSprechtext(p, baustellen(p)); }; // nur für Tests
 
 /* Wissenslandkarte (ab 5.97): wie sicher du jede Vorlesung kannst, als Säulen nebeneinander. Rot unter 40 %, gelb bis 75 %, grün darüber.
@@ -314,7 +289,7 @@ function wissenKarte(p) {
   const schwach = werte.filter((x) => x.st.anteil < 1).sort((a, b) => a.st.anteil - b.st.anteil)[0];
   const saeule = ({ E, st }) => h("button", { class: "wk-saeule " + stufe(st.anteil), role: "listitem", "data-k": "wk-" + E.mid + "-" + E.nr,
     title: "Vorlesung " + E.nr + ": " + E.titel + " · " + proz(st.ok, st.n) + " % sicher", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + "Vorlesung " + E.nr + ", " + proz(st.ok, st.n) + " Prozent sicher",
-    onclick: () => E.v && E.v.recap ? geh("recap", { pid: p.id, mid: E.mid, nr: E.nr }) : null },
+    onclick: () => geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }) },
     h("span", { class: "wk-balken" }, h("i", { style: "height:" + Math.max(4, Math.round(st.anteil * 100)) + "%" })), h("span", { class: "mini wk-name" }, String(E.nr)));
   return h("section", { class: "blatt stapel wissen-karte " + fachKlasse(p), "data-k": "wissen" },
     h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Wissenslandkarte"), h("span", { class: "klein leise" }, "sicher je Vorlesung")),

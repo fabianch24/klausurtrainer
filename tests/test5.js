@@ -156,7 +156,16 @@ async function lektion(page, falschBei = []) { // spielt eine Lektion zu Ende; f
 const stand = (page) => page.evaluate(() => { const S = window.__kt.S; return { prog: S.prog, profil: S.profil, speicher: S.speicher }; });
 const zeitreise = async (page, tage) => { await page.evaluate((ms) => sessionStorage.setItem('__zeit', String(ms)), tage * TAG); await page.reload(); await page.waitForSelector(k('nav-start')); await page.waitForTimeout(400); };
 const breit = async (page, name) => { const b = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]); ok(b[0] <= b[1], 'kein Querscrollen: ' + name + ' (' + b.join('/') + ')'); };
-const oeffne = async (page, st) => { await page.click(k(st)); await page.click(k('los')); };
+// Ab 7.0: Eine Lektion steht auf der Seite ihrer Vorlesung (Fächer → Fach → Vorlesung → Lektion)
+const oeffne = async (page, st) => {
+  const [, mid, nr] = /^st-(.+)-(\d+)-\w+$/.exec(st);
+  await page.evaluate(([mid, nr]) => window.__kt.geh('vorlesung', { pid: window.__kt.S.index.pruefungen.find((x) => x.module.includes(mid)).id, mid, nr }), [mid, Number(nr)]);
+  await page.click(k(st));
+};
+const zumFach = async (page, pid, reiter) => { await page.click(k('nav-faecher')); await page.click(k('p-' + pid)); await page.waitForSelector('.pkopf'); if (reiter) await page.click(k('fr-' + reiter)); };
+const zuFreunden = async (page) => { await page.click(k('nav-erfolge')); await page.click(k('nav-freunde')); };
+const zumProfil = async (page) => { await page.click(k('nav-erfolge')); await page.click(k('nav-profil')); };
+const imMenue = async (page, mehr, punkt) => { await page.click(k(mehr)); await page.click(k(punkt)); };
 const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(ueberlauf); ok(!r.length, 'Kein Text ragt heraus: ' + name + (r.length ? ' (' + r.slice(0, 5).join(' | ') + ')' : '')); };
 
 (async () => {
@@ -170,17 +179,21 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await breit(page, 'Start');
   ok(await page.locator(k('name-karte')).count() === 1, 'Startseite fragt nach dem Namen');
   await page.fill(k('name-eingabe'), 'Fabi'); await page.click(k('name-los')); await page.waitForTimeout(250);
-  ok((await page.textContent('.heute h1')).includes('Fabi') && await page.locator(k('name-karte')).count() === 0, 'Die Figur spricht mit Namen an');
-  await page.click(k('nav-freunde')); await page.waitForTimeout(150);
+  ok((await page.textContent('.kopf-titel')).includes('Fabi') && await page.locator(k('name-karte')).count() === 0, 'Die Begrüßung nennt den Namen');
+  await zuFreunden(page); await page.waitForTimeout(150);
   ok((await page.textContent('#app')).includes('prufungstrainer.netlify.app'), 'Freunde in der Claude-App: Hinweis auf die Website');
   await breit(page, 'Freunde (Claude)');
-  await page.click(k('nav-start'));
-  await page.click(k('p-fw1')); await page.waitForSelector('.einheit');
+  await zumFach(page, 'fw1'); await page.waitForSelector('.einheit');
   // Zahl der Einheiten aus den gebauten Lerndaten: Die Lernpfad-Automatik fügt neue Vorlesungen hinzu.
   const fw1Einheiten = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'fragen', 'fw1-spr.json'), 'utf8')).vorlesungen.length;
   ok(fw1Einheiten >= 5 && await page.locator('.einheit').count() === fw1Einheiten, 'FW1: alle ' + fw1Einheiten + ' Einheiten im Lernpfad');
-  ok(await page.locator('.station.aktuell').count() === 1 && await page.locator('.start-fahne').count() === 1, 'Genau eine Station ist als nächste markiert');
-  await breit(page, 'Prüfungsseite');
+  ok(await page.locator('.weg-zeile.aktuell').count() === 1, 'Genau eine Vorlesung ist als nächste markiert');
+  await page.click(k('vl-fw1-spr-1')); await page.waitForSelector('.vkopf');
+  ok(await page.locator('.station.aktuell').count() === 1 && await page.locator('.start-fahne').count() === 1, 'Genau eine Lektion ist als nächste markiert');
+  await breit(page, 'Vorlesung');
+  await page.click(k('zurueck')); await page.waitForSelector('.pkopf');
+  await breit(page, 'Fachseite');
+  await page.click(k('fr-ueben')); await breit(page, 'Üben'); await page.click(k('fr-plan')); await breit(page, 'Plan');
   // Recap mit Grafiken
   await oeffne(page, 'st-fw1-spr-1-ue'); await page.waitForSelector('.md');
   ok(await page.locator('figure.grafik').count() >= 3, 'Recap V1 zeigt Grafiken (' + await page.locator('figure.grafik').count() + ')');
@@ -207,10 +220,10 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await page.screenshot({ path: OUT + '/t-notiz-tablet.png' }); await page.setViewportSize(vorherGroesse);
   await page.click(k('notiz-an'));
   // Zurück-Geste des Systems (ab 5.62): Verlauf zurück drückt den Zurück-Knopf der App
-  await page.evaluate(() => history.back()); await page.waitForSelector('.einheit');
-  ok(!(await page.$('.md')), 'Zurück-Geste (Verlauf zurück) führt vom Recap zum Lernpfad statt aus der App');
+  await page.evaluate(() => history.back()); await page.waitForSelector('.vkopf');
+  ok(!(await page.$('.md')), 'Zurück-Geste (Verlauf zurück) führt vom Recap zur Vorlesung statt aus der App');
   await oeffne(page, 'st-fw1-spr-1-ue'); await page.waitForSelector('.md');
-  await page.click(k('gelesen')); await page.waitForSelector('.einheit');
+  await page.click(k('gelesen')); await page.waitForSelector('.vkopf');
   ok((await page.textContent(k('xp-heute'))).startsWith('5/'), 'Recap gelesen: +5 XP');
   // Vokaltrapez wie Folie 45: 11 Punkte auf den Linien, 15 farbige Stellen für die 17 deutschen Vokale, 13 graue IPA-Vokale
   const vt = await page.evaluate(() => {
@@ -256,19 +269,19 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(fr.length === 6 && fr.filter(([, e]) => e.l === 1).length === 4, 'Fragen-Lektion: 6 Fragen, davon 4 sicher (1 falsch, 1 geraten)');
   ok(arten.filter((a) => a === 'f').length === 5, 'Die falsche Frage kam am Ende noch einmal');
   ok(!(await page.textContent(k('ergebnis'))).includes('Perfekt'), 'Mit Fehler keine perfekte Lektion');
-  await page.click(k('fertig')); await page.waitForSelector('.einheit');
+  await page.click(k('fertig')); await page.waitForSelector('.vkopf');
   // Wahr/Falsch und Reihenfolge
   await oeffne(page, 'st-fw1-spr-1-a1'); await page.waitForSelector('.wf-karte');
   await breit(page, 'Wahr/Falsch');
   await page.keyboard.press(await page.locator(k('wahr') + '[data-r="1"]').count() ? '1' : '2');
   ok(await page.locator('.spiel-fuss.ok').count() === 1, 'Tasten 1/2 beantworten Wahr/Falsch');
-  await lektion(page); await page.click(k('fertig')); await page.waitForSelector('.einheit');
+  await lektion(page); await page.click(k('fertig')); await page.waitForSelector('.vkopf');
   await oeffne(page, 'st-fw1-spr-2-a2');
   arten = await lektion(page);
   ok(arten.includes('r') && arten.includes('a'), 'Lektion mit Aussagen und Reihenfolge läuft durch (' + arten.join('') + ')');
-  await page.click(k('fertig')); await page.waitForSelector('.einheit');
+  await page.click(k('fertig')); await page.waitForSelector('.vkopf');
   // Abschluss
-  await oeffne(page, 'st-fw1-spr-1-x'); await lektion(page); await page.click(k('fertig')); await page.waitForSelector('.einheit');
+  await oeffne(page, 'st-fw1-spr-1-x'); await lektion(page); await page.click(k('fertig')); await page.waitForSelector('.vkopf');
   st = await stand(page);
   const xp1 = Object.values(st.profil.tage)[0]; const xpHeute = Object.values(xp1).reduce((a, e) => a + e.x, 0);
   ok(xpHeute >= 100 && Object.keys(st.profil.abz).length >= 2, 'Tag 1: ' + xpHeute + ' XP, Stempel: ' + Object.keys(st.profil.abz).join(', '));
@@ -279,12 +292,16 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(!!store['data/users/u1/profil'] && !!store['data/users/u1/fortschritt-fw1-spr'] && !!store['data/users/u1/verlauf'], 'Konto: profil, fortschritt und verlauf gespeichert');
   ok(Object.keys(store['data/users/u1/fortschritt-fw1-spr'].lekt).length >= 5, 'Konto: Lernpfad-Stand gespeichert');
   // Erfolge und Profil
-  await page.click(k('nav-erfolge')); await page.waitForSelector(k('stempel'));
+  await page.click(k('nav-erfolge')); await page.waitForSelector(k('level')); await breit(page, 'Ich'); await ohneUeberlauf(page, 'Ich (Handy)');
+  await page.click(k('statistik')); await page.waitForSelector('.zahl-kachel');
   const reihenHandy = await page.$$eval('.zahl-kachel', (els) => new Set(els.map((e) => Math.round(e.getBoundingClientRect().top))).size);
-  ok(reihenHandy === 3, 'Erfolge am Handy: 6 Kacheln in 3 Reihen zu je 2 (' + reihenHandy + ' Reihen)');
+  ok(reihenHandy <= 2, 'Statistik am Handy: Kacheln in höchstens 2 Reihen (' + reihenHandy + ')');
+  await breit(page, 'Statistik'); await ohneUeberlauf(page, 'Statistik (Handy)'); await page.click(k('blatt-zu')); await page.waitForSelector('.unten', { state: 'detached' });
+  await page.click(k('stempel-alle')); await page.waitForSelector(k('stempel'));
   ok(await page.locator('.stempel-feld:not(.zu)').count() >= 2, 'Erfolge: verdiente Stempel sichtbar');
-  await breit(page, 'Erfolge'); await ohneUeberlauf(page, 'Erfolge (Handy)'); await page.screenshot({ path: OUT + '/t-4-erfolge.png', fullPage: true });
-  await page.click(k('nav-profil')); await page.click(k('ziel-30')); await page.waitForTimeout(400);
+  await breit(page, 'Erfolge'); await ohneUeberlauf(page, 'Erfolge (Handy)'); await page.screenshot({ path: OUT + '/t-4-erfolge.png' });
+  await page.click(k('blatt-zu')); await page.waitForSelector('.unten', { state: 'detached' });
+  await zumProfil(page); await page.click(k('ziel-30')); await page.waitForTimeout(400);
   ok((await page.evaluate(() => window.__store['data/users/u1/profil'].ziel)) === 30, 'Tagesziel geändert und im Konto gespeichert');
   ok(await page.locator(k('thema-dunkel')).count() === 0, 'In Claude gibt es keinen eigenen Hell/Dunkel-Schalter');
   await ohneUeberlauf(page, 'Profil (Handy)');
@@ -297,7 +314,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   // Zeitreise: am nächsten Tag ist etwas fällig, Serie läuft weiter
   await zeitreise(page, 1);
   await page.click(k('nav-start')); await page.waitForSelector(k('wdh-start'));
-  ok((await page.textContent(k('wdh-start'))).includes('fällig'), 'Tag 2: Wiederholen wird angeboten');
+  ok(/Wiederholen\s*\d+/.test(await page.textContent(k('wdh-start'))), 'Tag 2: Wiederholen wird angeboten');
   ok((await page.textContent(k('serie'))).trim() === '1' && await page.locator(k('serie') + '.aus').count() === 1, 'Tag 2: Serie 1, heute noch offen');
   await page.click(k('wdh-start')); arten = await lektion(page);
   ok(arten.filter((a) => a === 'k').length >= 6, 'Wiederholen: fällige Karten kommen je einmal dran');
@@ -309,7 +326,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   await zeitreise(page, 4);
   ok((await page.textContent(k('serie'))).trim() === '0', 'Nach zwei verpassten Tagen ohne Joker: Serie 0');
   // Gemischter Test FW1
-  await page.click(k('nav-start')); await page.click(k('p-fw1')); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('.k-punkte');
+  await zumFach(page, 'fw1', 'ueben'); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('.k-punkte');
   ok(await page.locator('.k-punkte button').count() === 20 && await page.locator('#timer').count() === 0, 'FW1-Test: 20 Aufgaben ohne Zeitvorgabe');
   for (let i = 0; i < 20; i++) {
     if (i % 4 !== 3) for (const o of await page.locator('.opt[data-r="1"]').all()) await o.click(); else await page.locator('.opt:not([data-r="1"])').first().click();
@@ -329,10 +346,11 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kt-merk') || '[]').length) === 6, '„Fehler merken“ setzt 6 Aufgaben auf die Merkliste');
   ok(await page.getAttribute('.rev-eintrag .merk-knopf', 'aria-pressed') === 'true', 'Stern in der Auswertung zeigt „Gemerkt“');
   await breit(page, 'Auswertung mit gemerkten Fehlern');
-  await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.einheit');
+  await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.pkopf');
   ok(true, '„Fehler jetzt üben“ startet und lässt sich abbrechen');
   // Lernpaket für ChatGPT (ab 5.28): eine Datei mit Anleitung, unsicheren Fragen und allen Lektionen
-  await page.click(k('infos')); // das Lernpaket steht ab 5.29 unter „Infos zur Prüfung“
+  await imMenue(page, 'fach-mehr', 'infos'); await page.waitForSelector('.unten'); await breit(page, 'Infos zur Prüfung'); await page.click(k('blatt-zu')); await page.waitForSelector('.unten', { state: 'detached' });
+  await page.click(k('fach-mehr')); // das Lernpaket steht ab 7.0 im Menü des Fachs
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click(k('lernpaket'))]);
   const lp = require('fs').readFileSync(await dl.path(), 'utf8');
   ok(dl.suggestedFilename() === 'Lernpaket Sprachwissenschaft.md' && /^# Lernpaket /.test(lp) && /Frag mich immer nur eine Sache/.test(lp) && /## Noch unsicher/.test(lp) && /### Übungsfragen/.test(lp) && /Lösung: [a-f]/.test(lp) && !/:::/.test(lp),
@@ -359,7 +377,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
     'Vorlesen: Text ohne Markdown und Quellen, kurze Stücke, Korrektur-Schutz (' + JSON.stringify(sv) + ')');
   // Zurücksetzen: Lernstand weg, XP bleiben
   const xpVor = (await stand(page)).profil.tage;
-  await page.click(k('reset')); await page.click(k('reset-ja')); await page.waitForTimeout(400);
+  await imMenue(page, 'fach-mehr', 'reset'); await page.click(k('reset-ja')); await page.waitForTimeout(400);
   st = await stand(page);
   ok(!Object.keys(st.prog.karten).length && !Object.keys(st.prog.lekt).length && Object.keys(st.profil.tage).length === Object.keys(xpVor).length, 'Zurücksetzen löscht Karten und Lernpfad, XP und Tage bleiben');
   ok(levelUps.every((x, i) => !i || x > levelUps[i - 1]), 'Jedes Level wurde höchstens einmal gefeiert (' + levelUps.join(', ') + ')');
@@ -369,10 +387,10 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ({ ctx, page } = await geraet(browser, PC, false));
   await page.goto(OHNE); await page.waitForSelector(k('weiter'));
   ok(await page.locator(k('anmelden')).count() === 0, 'Ohne cloud.json keine Anmeldung');
-  await page.click(k('p-bwa')); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('#timer');
+  await zumFach(page, 'bwa', 'ueben'); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('#timer');
   ok(/^\d\d:\d\d$/.test(await page.textContent('#timer')), 'Probeklausur BW-A läuft mit Uhr');
   await page.keyboard.press('1'); ok(await page.locator('.opt.gew').count() === 1, 'Zifferntaste wählt eine Antwort');
-  await page.click(k('k-pause')); await page.click(k('zurueck')); await page.waitForSelector(k('test-weiter'));
+  await page.click(k('k-pause')); await page.click(k('nav-start')); await page.waitForSelector(k('test-weiter'));
   ok(true, 'Pausierter Test erscheint auf der Startseite');
   await page.click(k('test-weiter')); await page.click(k('k-abgeben')); await page.click(k('k-abgeben-ja')); await page.waitForSelector(k('ergebnis')); await popupWeg(page);
   ok((await page.textContent(k('ergebnis'))).includes('richtig'), 'Probeklausur abgegeben und ausgewertet');
@@ -382,28 +400,28 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   // ================= 3) Website mit Google-Anmeldung (Firebase nachgebaut), zwei Geräte =================
   const A = await geraet(browser, PC, false);
   await A.page.goto(MIT); await A.page.waitForSelector(k('anmelden'));
-  await A.page.click(k('p-fw1')); await oeffne(A.page, 'st-fw1-spr-2-k1'); await lektion(A.page); await A.page.click(k('fertig'));
+  await oeffne(A.page, 'st-fw1-spr-2-k1'); await lektion(A.page); await A.page.click(k('fertig'));
   const xpA = Object.values(Object.values((await stand(A.page)).profil.tage)[0])[0].x;
-  await A.page.click(k('nav-profil')); await A.page.click(k('anmelden')); await A.page.waitForSelector(k('abmelden')); await A.page.waitForTimeout(400);
+  await zumProfil(A.page); await A.page.click(k('anmelden')); await A.page.waitForSelector(k('abmelden')); await A.page.waitForTimeout(400);
   ok(!!cloud['nutzer/' + G1 + '/daten/profil'] && !!cloud['nutzer/' + G1 + '/daten/fortschritt-fw1-spr'], 'Gerät A: Stand von vor der Anmeldung wurde online übernommen (profil und fortschritt)');
   const B = await geraet(browser, HANDY, false);
   await B.page.goto(MIT); await B.page.waitForSelector(k('anmelden'));
   await B.page.click(k('anmelden')); await B.page.waitForSelector(k('serie') + ':not(.aus)');
   ok((await B.page.textContent(k('xp-heute'))).startsWith(xpA + '/'), 'Gerät B sieht nach der Anmeldung XP und Serie von A (' + xpA + ' XP)');
-  await B.page.click(k('p-fw1')); await B.page.waitForSelector(k('st-fw1-spr-2-k1') + '.fertig');
+  await zumFach(B.page, 'fw1'); await B.page.click(k('vl-fw1-spr-2')); await B.page.waitForSelector(k('st-fw1-spr-2-k1') + '.fertig');
   ok(true, 'Gerät B sieht die erledigte Lektion im Lernpfad');
   await oeffne(B.page, 'st-fw1-spr-2-k2'); await lektion(B.page); await B.page.click(k('fertig')); await B.page.waitForTimeout(500);
   // A ist noch offen und weiß nichts von B. Vor dem Speichern muss A den Online-Stand holen.
   await A.page.evaluate(() => window.__kt.veraltet());
-  await A.page.click(k('nav-start')); await A.page.click(k('p-fw1')); await oeffne(A.page, 'st-fw1-spr-2-f1'); await lektion(A.page); await A.page.click(k('fertig')); await A.page.waitForTimeout(800);
+  await A.page.click(k('nav-start')); await oeffne(A.page, 'st-fw1-spr-2-f1'); await lektion(A.page); await A.page.click(k('fertig')); await A.page.waitForTimeout(800);
   const fs = cloud['nutzer/' + G1 + '/daten/fortschritt-fw1-spr'], pr = cloud['nutzer/' + G1 + '/daten/profil'];
   ok(!!fs.lekt['fw1-spr|2|k1'] && !!fs.lekt['fw1-spr|2|k2'] && !!fs.lekt['fw1-spr|2|f1'], 'Kein Überschreiben: Lektionen von A und B stehen beide online');
   ok(Object.keys(fs.karten).length === 12, 'Karten beider Geräte online (12)');
   const tag = Object.values(pr.tage)[0];
   ok(Object.keys(tag).length === 2, 'XP pro Gerät getrennt gespeichert und zusammengezählt (' + Object.values(tag).map((e) => e.x).join(' + ') + ')');
-  await A.page.click(k('nav-erfolge')); await A.page.waitForSelector(k('level'));
+  await A.page.click(k('nav-erfolge')); await A.page.waitForSelector(k('level')); await A.page.click(k('statistik')); await A.page.waitForSelector('.zahl-kachel');
   const reihenPC = await A.page.$$eval('.zahl-kachel', (els) => new Set(els.map((e) => Math.round(e.getBoundingClientRect().top))).size);
-  ok(reihenPC === 2, 'Erfolge am PC: 6 Kacheln in 2 Reihen zu je 3, keine allein (' + reihenPC + ' Reihen)');
+  ok(reihenPC === 1, 'Statistik am PC: Kacheln in einer Reihe (' + reihenPC + ')'); await A.page.click(k('blatt-zu')); await A.page.waitForSelector('.unten', { state: 'detached' });
   // Speichern läuft verzögert: bis zu 4 s warten, bis Anzeige und Online-Stand übereinstimmen
   let summe = 0, xpText = '';
   for (let i = 0; i < 20; i++) {
@@ -415,24 +433,24 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(xpText.startsWith(summe + '/'), 'Gerät A zeigt die Summe beider Geräte (' + summe + ' XP, Anzeige ' + xpText + ')');
   // ================= Freunde und globale Rangliste =================
   // Abmelden räumt auf, anderes Konto startet leer
-  await A.page.click(k('nav-profil')); await A.page.click(k('abmelden')); await A.page.waitForSelector(k('anmelden'));
+  await zumProfil(A.page); await A.page.click(k('abmelden')); await A.page.waitForSelector(k('anmelden'));
   ok((await A.page.textContent(k('xp-heute'))).startsWith('0/'), 'Nach dem Abmelden ist der Browser leer');
   await A.page.evaluate((u) => { window.__naechster = { uid: u, displayName: 'Test Zwei' }; }, G2);
   await A.page.click(k('anmelden')); await A.page.waitForSelector(k('abmelden')); await A.page.waitForTimeout(300);
   ok((await A.page.textContent(k('xp-heute'))).startsWith('0/') && !Object.keys(cloud).some((p) => p.startsWith('nutzer/' + G2 + '/daten/fortschritt')), 'Zweites Konto startet leer, nichts vermischt');
   ok(!!cloud['profile/' + G2] && cloud['profile/' + G2].name === 'Test' && cloud['profile/' + G2].xp === 0, 'Ohne eigenen Namen steht der Vorname aus Google in der Rangliste');
   // B (Konto G1) gibt sich den Namen Lea. Das öffentliche Profil ist ohne Zutun an.
-  await B.page.click(k('nav-profil')); await B.page.fill(k('profil-name'), 'Lea'); await B.page.click(k('profil-name-los')); await B.page.waitForTimeout(700);
+  await zumProfil(B.page); await B.page.fill(k('profil-name'), 'Lea'); await B.page.click(k('profil-name-los')); await B.page.waitForTimeout(700);
   const pLea = cloud['profile/' + G1];
   ok(!!pLea && pLea.name === 'Lea' && pLea.xp > 0 && pLea.level >= 1 && pLea.pr && pLea.pr.fw1 >= 0, 'Öffentliches Profil standardmäßig online: Name, XP, Level, Fortschritt (' + (pLea && pLea.xp) + ' XP)');
   ok(!!pLea && Object.keys(pLea).every((x) => PROFIL_FELDER.includes(x)) && Object.keys(pLea.tage || {}).length <= 7, 'Profil enthält nur freigegebene Felder (' + Object.keys(pLea || {}).join(', ') + ')');
   await B.page.click(k('nav-start'));
   ok(await B.page.locator(k('sicht-hinweis')).count() === 1, 'Startseite sagt einmal, dass der Fortschritt sichtbar ist');
-  await B.page.click(k('nav-freunde')); await B.page.waitForSelector(k('rangliste'));
+  await zuFreunden(B.page); await B.page.waitForSelector(k('rangliste'));
   await B.page.click(k('hinweis-ok')); await B.page.waitForTimeout(200);
   ok(await B.page.locator(k('sicht-hinweis')).count() === 0, '„Verstanden“ blendet den Hinweis aus');
   ok(await B.page.locator(k('keine-freunde')).count() === 1, 'Ohne Freund:innen: Hinweis auf Plus und Einladungslink');
-  await B.page.click(k('freunde-neu'));
+  await imMenue(B.page, 'freunde-mehr', 'freunde-neu');
   ok(await B.page.waitForSelector('.toast:has-text("Aktualisiert")', { timeout: 5000 }).then(() => true, () => false), 'Aktualisieren gibt eine Rückmeldung');
   // Weitere Konten direkt in der Datenbank: Mara und ein sehr langer Name. Kim war noch im alten System mit Freundescodes.
   const heute = await B.page.evaluate(() => { const d = new Date(Date.now() + (window.__zeit || 0)); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); });
@@ -452,7 +470,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(kimP.fr.LEACODE234.weg === 1 && kimP.codeSeit > 0 && kimP.name === 'Kim', 'Übernahme ist vermerkt und läuft nicht doppelt, Name bleibt');
   ok(!!cloud['profile/' + G4] && cloud['profile/' + G4].name === 'Kim' && cloud['profile/' + G4].xp === 30 && kimP.privat === false, 'Sichtbar ist Standard: Kim (am 12.11. automatisch privat gestellt) steht wieder mit Namen und XP in der Rangliste');
   // Lea sieht Kim sofort, ohne etwas zu bestätigen
-  await B.page.click(k('freunde-neu')); await B.page.waitForSelector(k('zeile-' + G4));
+  await imMenue(B.page, 'freunde-mehr', 'freunde-neu'); await B.page.waitForSelector(k('zeile-' + G4));
   ok(await B.page.locator(k('keine-freunde')).count() === 0, 'Gegenseitig ohne Bestätigung: Lea sieht Kim bei den Freund:innen');
   // Globale Rangliste
   await B.page.click(k('reiter-alle')); await B.page.waitForSelector(k('podest'));
@@ -473,18 +491,19 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(!!cloud['freundschaften/' + G1 + '_' + G3], 'Plus in „Alle“ fügt Mara sofort hinzu');
   await B.page.fill(k('suche'), ''); await B.page.click(k('reiter-freunde')); await B.page.waitForSelector(k('zeile-' + G3));
   await B.page.click(k('rang-' + G3));
-  ok(await B.page.locator(k('entfernen-' + G3)).count() === 1 && (await B.page.textContent(k('zeile-' + G3))).includes('Folien-Fuchs'), 'Zeile aufklappen zeigt Titel und „Entfernen“');
-  await B.page.click(k('entfernen-' + G3)); await B.page.click(k('entfernen-ja-' + G3)); await B.page.waitForTimeout(300);
+  await B.page.click(k('rz-mehr-' + G3));
+  ok(await B.page.locator(k('entfernen-' + G3)).count() === 1 && (await B.page.textContent(k('zeile-' + G3))).includes('Folien-Fuchs'), 'Zeile aufklappen zeigt den Titel, das Menü „Entfernen“');
+  await B.page.click(k('entfernen-' + G3)); await B.page.waitForTimeout(300);
   ok(!cloud['freundschaften/' + G1 + '_' + G3] && await B.page.locator(k('zeile-' + G3)).count() === 0, 'Entfernen löscht die Freundschaft');
   // Privat: Profil weg, auch nach weiterem Speichern. Kim sieht nur „privat gestellt“.
-  await B.page.click(k('sichtbar')); await B.page.waitForTimeout(600);
+  await imMenue(B.page, 'freunde-mehr', 'sichtbar'); await B.page.waitForTimeout(600);
   ok(!cloud['profile/' + G1], 'Privat: öffentliches Profil gelöscht');
   await B.page.evaluate(() => window.__kt.profil()); await B.page.waitForTimeout(300);
   ok(!cloud['profile/' + G1], 'Privat bleibt privat, auch beim nächsten Speichern');
-  await C.page.click(k('nav-freunde')); await C.page.waitForSelector(k('rangliste'));
-  await C.page.click(k('freunde-neu')); await C.page.waitForSelector(k('freunde-privat'));
+  await zuFreunden(C.page); await C.page.waitForSelector(k('rangliste'));
+  await imMenue(C.page, 'freunde-mehr', 'freunde-neu'); await C.page.waitForSelector(k('freunde-privat'));
   ok(await C.page.locator(k('zeile-' + G1)).count() === 0, 'Kim sieht Lea nicht mehr, nur „privat gestellt“');
-  await B.page.click(k('sichtbar')); await B.page.waitForTimeout(600);
+  await imMenue(B.page, 'freunde-mehr', 'sichtbar'); await B.page.waitForTimeout(600);
   ok(!!cloud['profile/' + G1], 'Wieder sichtbar: Profil wieder da');
   // Einladungslink: Test (Konto G2) öffnet Leas Link und nimmt an
   await A.page.goto(MIT + '#freund-' + G1); await A.page.waitForSelector(k('einladung-ja'));
@@ -494,16 +513,17 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   ok(!(await A.page.evaluate(() => location.hash)), 'Der Link verschwindet danach aus der Adresszeile');
   await A.page.screenshot({ path: OUT + '/t-8-freunde-pc.png', fullPage: true });
   await breit(A.page, 'Freunde (PC)'); await ohneUeberlauf(A.page, 'Freunde (PC)');
-  await B.page.click(k('freunde-neu')); await B.page.waitForSelector(k('zeile-' + G2));
+  await imMenue(B.page, 'freunde-mehr', 'freunde-neu'); await B.page.waitForSelector(k('zeile-' + G2));
   ok(true, 'Lea sieht Test ohne Bestätigung');
   ok(!regelVerstoesse.length, 'Keine Zugriffe gegen die Firestore-Regeln (' + regelVerstoesse.join(', ') + ')');
   await C.ctx.close();
-  await A.page.click(k('nav-profil')); await A.page.waitForSelector(k('thema-dunkel'));
+  await zumProfil(A.page); await A.page.waitForSelector(k('thema-dunkel'));
   ok(await A.page.locator(k('thema-dunkel')).count() === 1, 'Auf der Website gibt es den Hell/Dunkel-Schalter');
-  await A.page.click(k('thema-dunkel')); ok((await A.page.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'Schalter „Tafel“ stellt auf dunkel');
+  await A.page.click(k('thema-dunkel')); ok((await A.page.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'Schalter „Dunkel“ stellt auf dunkel');
   await A.page.click(k('nav-start')); await A.page.screenshot({ path: OUT + '/t-6-dunkel-pc.png', fullPage: true });
   // Neue Inhalte, während die App offen ist: neue Lerndaten still nachladen, neue App-Version lädt die Seite neu
   const index = async (aendern) => A.page.route('**/fragen/index.json*', async (route) => { try { const r = await route.fetch(); const j = await r.json(); aendern(j); await route.fulfill({ response: r, json: j }); } catch (e) {} });
+  await zumProfil(A.page); // dort steht unten der Stand
   await index((j) => { j.stand = '2099-01-01'; j.daten = 'neu'; });
   await A.page.evaluate(() => { window.__vorher = 1; return window.__kt.aufNeues(); });
   ok(await A.page.waitForFunction(() => document.body.textContent.includes('Stand 01.01.2099'), null, { timeout: 5000 }).then(() => true).catch(() => false)

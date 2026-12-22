@@ -59,10 +59,8 @@ function viewLernzettel(p) {
   const luecken = [], verz = [];
   for (const { m, vls } of teile) for (const { v } of vls) { if (v.recap) verz.push([m, v]); else luecken.push([m, v]); }
   out.push(h("article", { class: "blatt lz-kopf " + fachKlasse(p) },
-    h("p", { class: "klein" }, "Alles zu diesem Fach auf einer Seite: die Überblicke aller Vorlesungen in der Reihenfolge der Vorlesung, mit Folienangaben, dazu alle Begriffe. Der Inhalt stammt aus deinen Vorlesungsunterlagen."),
-    h("p", { class: "mini leise" }, "Zur Klausurrelevanz: Als belegt gilt nur, was auf den Folien selbst als Klausuraufgabe steht. Marken mit „Einschätzung“ sind meine Vermutung nach Titel und Art der Folie, keine Aussage der Lehrenden. Ohne Marke bleibt Fachinhalt, den du kennen solltest."),
     h("p", { class: "klein" }, h("strong", null, "Klausur: "), (p.termin || "kein Termin") + (p.format ? " · " + p.format : "")),
-    (p.details || []).length ? h("ul", { class: "klein" }, p.details.map((t) => h("li", null, t))) : null,
+    (p.details || []).length ? h("details", { class: "klein" }, h("summary", { class: "fett" }, "Mehr zur Klausur"), h("ul", { class: "punkte", style: "margin-top:8px" }, p.details.map((t) => h("li", null, t)))) : null,
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, knopf([ic("heft"), "Drucken oder als PDF"], lernzettelDrucken, "lz-druck", "klein zweit"))));
   const hatSemester = teile.some((t) => t.m.semester);
   for (const { m } of teile) { const b = semesterBlock(m, p, teile.length > 1); if (b) out.push(b); }

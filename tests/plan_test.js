@@ -25,7 +25,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
       for (let i = 0; i < 120; i += (i % 3) + 1) { const d = new Date(jetzt - i * 86400000), key = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); S.profil.tage[key] = { test: { x: (i * 17) % 90 + 5 } }; }
       return pr.id;
     });
-    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid);
+    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid, reiter: 'plan' }), pid);
     await p.waitForSelector(k('plan'));
     const plan = await p.textContent(k('plan'));
     ok(/Klausurreife/.test(plan) && /\d+%/.test(plan) && /Heute 2 von \d+/.test(plan), w + ': Klausurplan zeigt Reife und „Heute 2 von …“ (' + plan.slice(0, 120) + ')');
@@ -67,23 +67,22 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(await p.evaluate(() => window.__kt.S.lektion.queue.length === 5), w + ': „Jetzt üben“ aus dem Fehlerheft');
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.render(); });
     // Endspurt: 2 Tage vor der Klausur
-    await p.evaluate((pid) => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === pid); window.__zeit = new Date(pr.datum + 'T09:00:00').getTime() - 2 * 86400000 - Date.now(); window.__kt.geh('pruefung', { pid }); }, pid);
+    await p.evaluate((pid) => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === pid); window.__zeit = new Date(pr.datum + 'T09:00:00').getTime() - 2 * 86400000 - Date.now(); window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('plan'));
     ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
     await p.evaluate(() => { window.__zeit = 0; });
-    // Heute dran auf der Startseite (mehrere Prüfungen mit Plan)
-    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute-dran'));
-    const hd = await p.evaluate(() => ({ zeilen: document.querySelectorAll('.hd-zeile').length, los: document.querySelectorAll('[data-k^="hd-los-"]').length, fertig: document.querySelectorAll('.hd-zeile.fertig').length }));
-    ok(hd.zeilen >= 2 && hd.los + hd.fertig === hd.zeilen, w + ': „Heute dran“ mit einer Zeile je Prüfung (' + JSON.stringify(hd) + ')');
-    await layout(p, w + ': Startseite mit „Heute dran“');
-    if (hd.los) { await p.click('[data-k^="hd-los-"]'); await p.waitForFunction(() => window.__kt.S.lektion || (window.__kt.S.ansicht || {}).name === 'recap'); ok(true, w + ': „Los“ startet die nächste Lektion'); await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.geh('start'); }); }
+    // Heute dran: steht ab 7.0 bei jedem Fach (vorher eigene Karte auf der Startseite)
+    await p.evaluate(() => window.__kt.geh('faecher')); await p.waitForSelector('[data-k^="p-"]');
+    const hd = await p.evaluate(() => [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.textContent));
+    ok(hd.length >= 2 && hd.every((t) => /Heute (geschafft|\d+ von \d+)|fällig/.test(t)), w + ': Fächer zeigen, was heute dran ist (' + JSON.stringify(hd) + ')');
+    await layout(p, w + ': Fächer');
     // Lernkalender
-    await p.evaluate(() => window.__kt.geh('erfolge')); await p.waitForSelector(k('lernkalender'));
+    await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('statistik')); await p.waitForSelector(k('lernkalender'));
     const lk = await p.evaluate(() => ({ felder: document.querySelectorAll('.lk-gitter .lk-tag').length, voll: document.querySelectorAll('.lk-gitter .lk-tag.s1, .lk-gitter .lk-tag.s2, .lk-gitter .lk-tag.s3, .lk-gitter .lk-tag.s4').length, heute: document.querySelectorAll('.lk-gitter .lk-tag.heute').length }));
     ok(lk.felder === 182 && lk.voll > 30 && lk.heute === 1, w + ': Lernkalender mit 26 Wochen, gefüllten Tagen und heute markiert (' + JSON.stringify(lk) + ')');
-    await layout(p, w + ': Erfolge mit Lernkalender');
+    await layout(p, w + ': Statistik mit Lernkalender');
     // Stoffsuche
-    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('suche'));
+    await p.evaluate(() => window.__kt.geh('faecher')); await p.waitForSelector(k('suche'));
     await p.click(k('suche')); await p.waitForSelector(k('such-feld'));
     await layout(p, w + ': Suche leer mit Vorschlägen');
     await p.fill(k('such-feld'), 'leseflüssigkeit');
@@ -104,17 +103,17 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     // 5.97: Wissenslandkarte
     await p.evaluate((pid) => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), es = S.einheiten[pr.module[0]];
       es[0].karten.slice(0, 8).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; }); es[1].karten.slice(0, 2).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; });
-      window.__kt.geh('pruefung', { pid }); }, pid);
+      window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('wissen'));
     const wk = await p.evaluate(() => ({ n: document.querySelectorAll('.wk-saeule').length, voll: [...document.querySelectorAll('.wk-balken i')].filter((i) => parseInt(i.style.height) > 4).length, txt: document.querySelector('[data-k="wissen"]').textContent }));
     ok(wk.n >= 2 && wk.voll >= 2 && /Am wenigsten sicher: Vorlesung/.test(wk.txt), w + ': Wissenslandkarte mit Säulen je Vorlesung (' + JSON.stringify({ n: wk.n, voll: wk.voll }) + ')');
     await layout(p, w + ': Prüfungsseite mit Wissenslandkarte');
-    await p.click('.wk-saeule'); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'recap');
-    ok(true, w + ': Säule öffnet den Überblick');
+    await p.click('.wk-saeule'); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'vorlesung');
+    ok(true, w + ': Säule öffnet die Vorlesung');
     // 6.00: Wiederholungs-Vorschau
     await p.evaluate((pid) => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), ka = S.einheiten[pr.module[0]][2].karten;
       ka.slice(0, 3).forEach((id) => { S.prog.karten[id] = { s: 1, n: 3, f: 0, t: Date.now() }; }); ka.slice(3, 5).forEach((id) => { S.prog.karten[id] = { s: 2, n: 3, f: 0, t: Date.now() }; });
-      window.__kt.geh('pruefung', { pid }); }, pid);
+      window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('vorschau'));
     const vs = await p.evaluate(() => [...document.querySelectorAll('.vs-zahl')].map((e) => Number(e.textContent || 0)));
     ok(vs.length === 7 && vs[1] >= 3 && vs[3] >= 2, w + ': Vorschau zeigt morgen 3 und in 3 Tagen 2 Wiederholungen (' + vs.join(',') + ')');

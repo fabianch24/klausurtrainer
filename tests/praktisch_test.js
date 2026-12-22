@@ -27,7 +27,7 @@ const passt = (p) => p.evaluate(() => document.documentElement.scrollWidth <= in
     ok(!nach.fb && !nach.stand && nach.gew === 0, breite + ' px: „Verklickt“ nimmt die Antwort zurück, die Frage steht neu da (' + JSON.stringify(nach) + ')');
     await p.click('.opt:not([data-r="1"])'); await p.click(k('pruefen')); await p.waitForSelector(k('fb'));
     ok(!(await p.$(k('verklickt'))), breite + ' px: „Verklickt“ geht nur einmal je Aufgabe');
-    await p.click(k('melden')); await p.waitForSelector(k('melden-falsch'));
+    await p.click(k('l-mehr')); await p.click(k('melden')); await p.waitForSelector(k('melden-falsch'));
     ok(await passt(p), breite + ' px: Auswahl „Was stimmt nicht?“ passt in die Breite');
     await p.click(k('melden-falsch'));
     await p.waitForFunction(() => !document.querySelector('[data-k="melden-falsch"]'));
@@ -38,15 +38,15 @@ const passt = (p) => p.evaluate(() => document.documentElement.scrollWidth <= in
     ok(raus === true, breite + ' px: gemeldete Aufgabe kommt in ihrer Lektion nicht mehr dran');
     const pr = await p.evaluate((id) => { const S = window.__kt.S, pq = S.index.pruefungen.find((x) => (x.module || []).includes(S.items[id].mid)); const st = window.__kt.standPruefung(pq); return !st.fOffen.includes(id) && !st.fFaellig.includes(id); }, id);
     ok(pr, breite + ' px: gemeldete Aufgabe zählt nicht als offen oder fällig');
-    // Karteikarte: Melden steht über der Bewertung
+    // Karteikarte: Melden steht im Menü
     const karte = await p.evaluate(() => Object.entries(window.__kt.S.items).find(([, x]) => x.typ === 'k')[0]);
     await p.evaluate((id) => window.__kt.zeigeAufgabe(id), karte); await p.waitForSelector(k('aufdecken')); await p.click(k('aufdecken'));
-    ok(!!(await p.$('.karte-melden ' + k('melden'))) && !!(await p.$(k('r2'))) && await passt(p), breite + ' px: Karteikarte hat „Melden“ über der Bewertung');
+    ok(!!(await p.$(k('l-mehr'))) && !!(await p.$(k('r2'))) && await passt(p), breite + ' px: Karteikarte mit Menü und Bewertung');
     // Profil: Liste und Zurücknehmen
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.ergebnis = null; window.__kt.geh('profil'); });
     await p.waitForSelector(k('meldungen'));
-    ok(/Gemeldete Aufgaben · 1/.test(await p.textContent(k('meldungen'))), breite + ' px: Profil zeigt „Gemeldete Aufgaben · 1“');
-    await p.click(k('meldungen')); await p.waitForSelector(k('meldung-weg-' + id));
+    ok(/Gemeldete Aufgaben\s*1/.test(await p.textContent(k('meldungen'))), breite + ' px: Profil zeigt „Gemeldete Aufgaben · 1“');
+    await p.click(k('meldungen')); await p.click(k('mehr-meldung-' + id)); await p.waitForSelector(k('meldung-weg-' + id));
     ok(await passt(p), breite + ' px: Liste der Meldungen passt in die Breite');
     await p.click(k('meldung-weg-' + id));
     await p.waitForFunction(() => !document.querySelector('[data-k="meldungen"]'));

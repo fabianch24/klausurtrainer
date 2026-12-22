@@ -15,8 +15,9 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await ctx.addInitScript(() => { window.__kt_test = true; });
     const p = await ctx.newPage(), fehler = [];
     p.on('pageerror', (e) => fehler.push(e.message));
-    await p.goto(URL); await p.waitForSelector(k('tagesfrage'));
+    await p.goto(URL); await p.waitForSelector(k('tagesfrage-auf'));
     await layout(p, w + ': Startseite mit Frage des Tages');
+    await p.click(k('tagesfrage-auf')); await p.waitForSelector(k('tagesfrage')); await layout(p, w + ': Frage des Tages im Blatt');
     const vorher = await p.evaluate(() => ({ prog: JSON.stringify(window.__kt.S.prog.fragen), xp: Object.values(window.__kt.S.profil.tage).reduce((a, t) => a + Object.values(t).reduce((b, e) => b + (e.x || 0), 0), 0) }));
     // die richtige Antwort aus den Daten (nur im Test)
     const loesung = await p.evaluate(() => { const t = document.querySelector('[data-k="tagesfrage"] .tf-text').textContent.trim(); const it = Object.values(window.__kt.S.items).find((x) => x.typ === 'a' && x.d.text.replace(/[*_`]/g, '').trim().startsWith(t.slice(0, 30))); return it ? !!it.d.wahr : null; });
@@ -28,10 +29,10 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(nach.prog === vorher.prog, w + ': Lernstand unverändert');
     ok(new RegExp(richtig ? 'Richtig' : 'Leider nicht').test(await p.textContent(k('tagesfrage'))), w + ': Urteil mit Erklärung');
     await layout(p, w + ': Frage des Tages beantwortet');
-    await p.reload(); await p.waitForSelector(k('tagesfrage'));
-    ok(!(await p.$(k('tf-wahr'))), w + ': nach dem Neuladen bleibt sie beantwortet');
+    await p.reload(); await p.waitForSelector(k('weiter'));
+    ok(!(await p.$(k('tagesfrage-auf'))), w + ': nach dem Neuladen bleibt sie beantwortet');
     await p.evaluate(() => { window.__zeit = 86400000; window.__kt.render(); });
-    ok(!!(await p.$(k('tf-wahr'))), w + ': am nächsten Tag eine neue Frage');
+    ok(!!(await p.$(k('tagesfrage-auf'))), w + ': am nächsten Tag eine neue Frage');
     // 6.03: Klausurtag (Zeit bis zum Vortag der ersten Klausur vorspulen)
     const bis = await p.evaluate(() => { const pr = window.__kt.S.index.pruefungen.filter((x) => !x.ohneKlausur).sort((a, b) => a.datum.localeCompare(b.datum))[0]; return Math.round((new Date(pr.datum + 'T12:00:00') - Date.now()) / 86400000); });
     await p.evaluate((t) => { window.__zeit = (t - 1) * 86400000; window.__kt.geh('start'); }, bis);

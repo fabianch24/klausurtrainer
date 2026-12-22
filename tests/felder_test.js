@@ -23,9 +23,9 @@ async function ordne(p, falsch) {
     await ctx.addInitScript(() => { window.__kt_test = true; });
     const p = await ctx.newPage(), fehler = [];
     p.on('pageerror', (e) => fehler.push(e.message));
-    await p.goto(URL); await p.waitForSelector(k('tagesfrage'));
+    await p.goto(URL); await p.waitForSelector(k('weiter'));
     const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => (x.module || []).includes('fw1-spr')).id);
-    await p.evaluate((id) => window.__kt.geh('pruefung', { pid: id }), pid);
+    await p.evaluate((id) => window.__kt.geh('pruefung', { pid: id, reiter: 'ueben' }), pid);
     await p.waitForSelector(k('felder-start'));
     ok(true, w + ': Knopf „Feldermodell-Trainer“ auf der Prüfungsseite');
     await p.click(k('felder-start')); await p.waitForSelector(k('felder-V2'));
@@ -80,7 +80,7 @@ async function ordne(p, falsch) {
     ok((await p.$$('.ft-chip.falsch')).length > 0, w + ': falsch gesetzte Bausteine sind markiert');
     await layout(p, w + ': Auswertung mit Fehlern');
     // Gemischter Test führt zu Teil 2 (drei Sätze), wie in der Klausur
-    await p.evaluate((id) => window.__kt.geh('test', { pid: id }), pid);
+    await p.evaluate((id) => window.__kt.geh('test', { pid: id, reiter: 'ueben' }), pid);
     await p.waitForSelector(k('test-start'));
     ok(!!(await p.$(k('test-felder-hinweis'))), w + ': Hinweis auf drei Sätze im Feldermodell');
     await p.click(k('test-start')); await p.click(k('k-abgeben')); await p.click(k('k-abgeben-ja'));

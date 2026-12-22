@@ -25,7 +25,7 @@ function vorbereiten() {
     await ctx.addInitScript(() => { window.__kt_test = true; });
     await p.goto(URL); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
     await p.evaluate(vorbereiten);
-    await p.evaluate(() => window.__kt.geh('pruefung', { pid: 'fd1' }));
+    await p.evaluate(() => window.__kt.geh('pruefung', { pid: 'fd1', reiter: 'ueben' }));
     await p.click('[data-k="offen-start"]'); await p.waitForSelector('[data-k="offen-frage"]');
     const karte = await p.evaluate(() => { const o = window.__kt.S.offeneFragen, d = window.__kt.S.items[o.id].d; const ohne = (x) => String(x).replace(/\*\*|\*|`/g, '');
       return { id: o.id, vorne: d.vorne, hinten: Array.isArray(d.hinten) ? d.hinten.join('; ') : d.hinten, vl: d.vl, vorneText: ohne(d.vorne), hintenText: ohne(Array.isArray(d.hinten) ? d.hinten[0] : d.hinten) }; });
@@ -55,7 +55,7 @@ function vorbereiten() {
     ok(/Vollständig/.test(await p.textContent('[data-k="offen-urteil"]')) && /2 Antworten geprüft, davon 1 vollständig/.test(await p.textContent('[data-k="offen-stand"]')), name + ': zweiter Versuch, vollständig gezählt');
     await p.click('[data-k="offen-nochmal"]');
     ok(!(await p.isDisabled('[data-k="offen-antwort"]')) && await p.locator('[data-k="offen-ergebnis"]').count() === 0, name + ': „Nochmal antworten“ öffnet das Feld wieder');
-    await p.evaluate(() => { window.__kt.S.ki.status = null; window.__kt.geh('pruefung', { pid: 'fd1' }); });
+    await p.evaluate(() => { window.__kt.S.ki.status = null; window.__kt.geh('pruefung', { pid: 'fd1', reiter: 'ueben' }); });
     await p.click('[data-k="offen-start"]'); await p.waitForSelector('[data-k="offen-zeigen"]');
     ok(await p.locator('[data-k="offen-pruefen"]').count() === 0, name + ': ohne KI-Zugang selbst vergleichen statt KI');
     await p.fill('[data-k="offen-antwort"]', 'Selbst'); await p.click('[data-k="offen-zeigen"]'); await p.waitForSelector('[data-k="offen-muster"]');

@@ -428,11 +428,9 @@ function kiZeichne(unten) {
 }
 function viewKi() {
   const st = S.ki.status || {}, modi = ["auto", ...(st.modi || [])].filter((m) => KI_MODI[m]), bereiche = kiBereiche();
-  const kopf = h("section", { class: "stapel ki-kopf" },
-    h("div", { class: "zeile", style: "flex-wrap:nowrap" }, h("h1", { class: "dehn" }, "KI-Chat"), h("span", { class: "marker" }, "Beta"),
-      h("button", { class: "ki-rund", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
-      h("button", { class: "ki-rund", type: "button", "data-k": "ki-extras", "aria-label": "Einstellungen", title: "Einstellungen", "aria-expanded": S.ki.extras ? "true" : "false", onclick: () => { S.ki.extras = !S.ki.extras; render(); } }, ic("liste")),
-      h("button", { class: "ki-rund", type: "button", "data-k": "ki-info", "aria-label": "Modelle und Verbindung", title: "Modelle und Verbindung", "aria-expanded": S.ki.info ? "true" : "false", onclick: () => { S.ki.info = !S.ki.info; render(); } }, ic("info"))),
+  const kopf = [h("button", { class: "rund kopf-mehr", type: "button", "data-k": "ki-neu", "aria-label": "Neuer Chat", title: "Neuer Chat", hidden: !kiListe().length || !!S.ki.laeuft, onclick: kiNeu }, ic("plus")),
+    mehrKnopf("ki-mehr", null, () => [{ t: "Einstellungen", ic: "regler", an: undefined, k: "ki-extras", los: () => { S.ki.extras = !S.ki.extras; render(); window.scrollTo(0, 0); } },
+      { t: "Modelle und Verbindung", ic: "info", k: "ki-info", los: () => { S.ki.info = !S.ki.info; render(); window.scrollTo(0, 0); } }], "kopf-mehr"),
     S.ki.extras ? h("section", { class: "blatt stapel klein", "data-k": "ki-extras-box" },
       bereiche.length > 2 ? [h("p", { class: "mini leise" }, "Worum geht es?"), h("div", { class: "segment ki-modi", role: "group", "aria-label": "Bereich" }, bereiche.map(([b, t]) =>
         h("button", { type: "button", "data-k": "ki-bereich-" + b, "aria-pressed": S.ki.bwahl === b ? "true" : "false", disabled: !!S.ki.laeuft, onclick: () => { S.ki.bwahl = b; ls.set("kt-ki-bwahl", b); render(); } }, t)))] : null,
@@ -440,7 +438,7 @@ function viewKi() {
         h("button", { type: "button", "data-k": "ki-modus-" + m, "aria-pressed": S.ki.mwahl === m ? "true" : "false", title: KI_MODI[m][1], onclick: () => { S.ki.mwahl = m; ls.set("kt-ki-mwahl", m); render(); } }, KI_MODI[m][0])))] : null,
       puterWahl(),
       st.allgemein ? h("div", { class: "zeile ki-zeile" }, h("p", { class: "mini leise dehn" }, "Websuche immer an (sonst nur bei aktuellen Themen)"),
-        h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche")) : null) : null);
+        h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche")) : null) : null];
   if (!S.nutzer) return [kopf, h("section", { class: "blatt leise" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, um den KI-Chat zu nutzen.")];
   let info = null;
   if (S.ki.info) {

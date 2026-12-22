@@ -26,23 +26,24 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
       S.profil.tage[new Date(j - 7 * 86400000).toISOString().slice(0, 10)] = { t: { x: 40, l: 2, k: 10, f: 5 } };
       window.__kt.geh('start');
     });
-    await p.waitForSelector(k('alles-faellig'));
-    ok(/6/.test(await p.textContent(k('alles-faellig'))), w + ': Knopf „Alles Fällige mischen“ mit 6');
+    await p.click(k('start-mehr')); await p.waitForSelector(k('alles-faellig'));
+    ok(/6/.test(await p.textContent(k('alles-faellig'))), w + ': Menüpunkt „Alles Fällige mischen“ mit 6');
     await layout(p, w + ': Startseite mit „Alles Fällige“');
     await p.click(k('alles-faellig')); await p.waitForSelector('.spiel.lektion');
     const L = await p.evaluate(() => { const S = window.__kt.S; return { n: S.lektion.queue.length, mods: [...new Set(S.lektion.queue.map((x) => S.items[x.id].mid))].length }; });
     ok(L.n === 6 && L.mods === 2, w + ': Lektion mischt beide Prüfungen (' + JSON.stringify(L) + ')');
     await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.profil.tage[new Date().toISOString().slice(0, 10)] = { t: { x: 25, l: 1, k: 4, f: 3, z: 1500 } }; localStorage.setItem('kt-fokus-runden', JSON.stringify({ [new Date().toISOString().slice(0, 10)]: 2 })); window.__kt.geh('erfolge'); });
+    await p.click(k('statistik'));
     await p.waitForSelector(k('wochenrueckblick'));
     const wr = await p.textContent(k('wochenrueckblick'));
     ok(/Diese Woche/.test(wr) && /Lektionen/.test(wr) && /Lernzeit25 min/.test(wr) && /Fokus-Runden2/.test(wr) && /[▲▼=]/.test(wr), w + ': Wochenrückblick mit Vergleich und Lernzeit (' + wr.replace(/\s+/g, ' ').slice(0, 140) + ')');
-    await layout(p, w + ': Erfolge mit Wochenrückblick');
+    await layout(p, w + ': Statistik mit Wochenrückblick');
     // 5.98: Beste Lernzeit (Verlauf mit Morgen- und Abendlektionen)
     await p.evaluate(() => { const S = window.__kt.S, d = new Date(); d.setHours(9, 0, 0, 0); const m = d.getTime(); d.setHours(20); const a = d.getTime();
       S.prog.verlauf.unshift({ ts: m, datum: '11.12.2026', p: 'x', titel: 'T', modus: 'lektion', r: 12, n: 24, xp: 0 }, { ts: a, datum: '11.12.2026', p: 'x', titel: 'T', modus: 'lektion', r: 22, n: 25, xp: 0 }); window.__kt.render(); });
     await p.waitForSelector(k('lernzeit'));
     ok(/Am besten triffst du abends: 88 %/.test(await p.textContent(k('lernzeit'))), w + ': Beste Lernzeit abends mit 88 % (' + (await p.textContent(k('lernzeit'))).slice(0, 80) + ')');
-    await layout(p, w + ': Erfolge mit bester Lernzeit');
+    await layout(p, w + ': Statistik mit bester Lernzeit');
     await p.evaluate(() => { window.__kt.S.prog.verlauf.splice(0, 2); });
     // Testverlauf
     const tpid = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur), j = Date.now();
@@ -73,7 +74,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const th = await p.evaluate(ueberlauf, '.tasten-hilfe'); ok(!th.length, w + ': Tastenkürzel ohne Überlauf' + (th.length ? ': ' + th.slice(0, 2).join(' | ') : ''));
     await p.click(k('tasten-ok')); ok(!(await p.$('.tasten-hilfe')), w + ': Schließen');
     // Meilenstein der Klausurreife: erst merken, dann feiern
-    const ms = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur); localStorage.setItem('kt-reife', '{}'); window.__kt.geh('pruefung', { pid: pr.id });
+    const ms = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur); localStorage.setItem('kt-reife', '{}'); window.__kt.geh('pruefung', { pid: pr.id, reiter: 'plan' });
       const erst = JSON.parse(localStorage.getItem('kt-reife'))[pr.id]; for (const E of pr.module.flatMap((m) => S.einheiten[m])) for (const l of E.lektionen) S.prog.lekt[E.mid + '|' + E.nr + '|' + l.lid] = { t: Date.now() - 86400000, p: 90 }; window.__kt.render(); return { erst, nach: JSON.parse(localStorage.getItem('kt-reife'))[pr.id] }; });
     ok(ms.erst === 0 && ms.nach === 25, w + ': Reife wird beim ersten Mal nur gemerkt, danach gefeiert (' + JSON.stringify(ms) + ')');
     await p.waitForSelector('.toast', { timeout: 3000 });

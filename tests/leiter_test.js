@@ -19,7 +19,7 @@ async function richtig(p) { const s = await stufe(p); await p.click('.leiter-opt
     p.on('pageerror', (e) => fehler.push(e.message));
     await p.goto(URL); await p.waitForSelector(k('weiter'));
     const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => x.id === 'bwa').id);
-    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid);
+    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid, reiter: 'ueben' }), pid);
     await p.waitForSelector(k('leiter-start'));
     await layout(p, w + ': Prüfungsseite mit vier Spielen');
     await p.click(k('leiter-start')); await p.waitForSelector(k('leiter-los'));

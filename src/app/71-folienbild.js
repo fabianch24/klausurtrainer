@@ -159,14 +159,14 @@ function folienNeueSuchen(p) {
 function folienNeueKarte(p) {
   if (!tagSichtbar()) return null;
   folienNeueSuchen(p);
-  const n = folienNeu(), liste = [];
+  const n = folienNeu(), neue = [];
   for (const m of modsVon(p)) for (const key of Object.keys(n)) {
     const [mid, nr] = key.split("|");
-    if (mid === m.id && !(S.einheiten[m.id] || []).some((E) => E.nr === Number(nr) && E.v && E.v.pdf && E.v.pdf.length)) liste.push({ m, nr: Number(nr) });
+    if (mid === m.id && !(S.einheiten[m.id] || []).some((E) => E.nr === Number(nr) && E.v && E.v.pdf && E.v.pdf.length)) neue.push({ m, nr: Number(nr) });
   }
-  if (!liste.length) return null;
-  return h("section", { class: "blatt stapel " + fachKlasse(p), "data-k": "folien-neu" }, h("strong", null, "Neue Folien zum Mitschreiben"),
-    liste.sort((a, b) => a.nr - b.nr).map(({ m, nr }) => knopf([ic("heft"), (modsVon(p).length > 1 ? m.kurz + " · " : "") + "Vorlesung " + nr], () => geh("folien", { pid: p.id, mid: m.id, nr }), "folien-neu-" + m.id + "-" + nr, "breit")));
+  if (!neue.length) return null;
+  return h("div", { class: fachKlasse(p), "data-k": "folien-neu" }, liste(neue.sort((a, b) => a.nr - b.nr).map(({ m, nr }) =>
+    zeile({ ic: "heft", farbe: "gold", t: (modsVon(p).length > 1 ? m.kurz + " · " : "") + "Vorlesung " + nr, sub: "Neue Folien zum Mitschreiben", k: "folien-neu-" + m.id + "-" + nr, los: () => geh("folien", { pid: p.id, mid: m.id, nr }) }))));
 }
 function viewFolien(p, m, nr) {
   const E = (S.einheiten[m.id] || []).find((x) => x.nr === nr), pdf = (E && E.v && E.v.pdf && E.v.pdf.length && E.v.pdf) || folienNeu()[m.id + "|" + nr];

@@ -201,7 +201,7 @@ function beendeLektion(abbruch) {
   const stempel = sammleStempel();
   speichern([...L.mods], L.versuche > 0, true);
   S.lektion = null;
-  if (abbruch) return geh("pruefung", { pid: L.pid });
+  if (abbruch) return nachLektion(L.pid);
   const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
   S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key, einstufung: L.einstErgebnis || null, fehlIds: L.fehlIds || [] };
   ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
@@ -222,7 +222,14 @@ function recapGelesen(p, E, danach) {
   }
   const l = danach && E.lektionen.find((x) => x.lid === danach);
   if (l) return startePfadLektion(p, E, l, true);
-  geh("pruefung", { pid: p.id });
+  geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr });
+}
+// Nach einer Lektion zurück dorthin, wo sie gestartet wurde (ab 7.0)
+function nachLektion(pid) {
+  const a = S.ansicht || {};
+  if (a.name === "recap") return geh("vorlesung", { pid: a.pid, mid: a.mid, nr: a.nr });
+  if (["start", "faecher", "vorlesung", "pruefung"].includes(a.name)) return geh(a.name, { ...a, name: undefined });
+  geh("pruefung", { pid });
 }
 
 /* ---------- Test unter Klausurbedingungen ---------- */

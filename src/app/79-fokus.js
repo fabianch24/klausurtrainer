@@ -53,13 +53,6 @@ function fokusPauseKarte() {
       knopf(PAUSE_MIN + " Min Pause", () => { S.fokusPause = false; fokusStart("pause"); }, "fokus-pause", "klein"),
       knopf("Weiter", () => { S.fokusPause = false; fokusStart(); }, "fokus-weiter", "klein zweit")));
 }
-// Knopf neben „Im Stoff suchen“
-function fokusKnopf() {
-  if (fokusStand()) return null;
-  const n = fokusRundenHeute();
-  return h("button", { class: "such-knopf", "data-k": "fokus-start", onclick: () => fokusStart(), title: FOKUS_MIN + " Minuten am Stück lernen" },
-    ic("uhr"), "Fokus " + FOKUS_MIN + (n ? " · " + n + "×" : ""));
-}
 document.addEventListener("visibilitychange", () => { if (!document.hidden) fokusTick(); });
 setTimeout(fokusTick, 1200); // nach dem ersten Zeichnen der App
 if (window.__kt_test) window.__ktFokus = { fokusTick, fokusRundenHeute }; // nur für Tests (tests/fokus_test.js)
