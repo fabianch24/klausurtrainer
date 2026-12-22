@@ -240,7 +240,7 @@ function rangZeile(e, rang) {
       : knopf([ic("freunde"), "Als Freund:in hinzufügen"], () => befreunden(e.id, e.name), "befreunden-" + e.id, "klein")) : null;
   const menueE = [freund ? { t: "Als Freund:in entfernen", ic: "muell", rot: true, k: "entfernen-" + e.id, los: async () => { await entfreunden(e.id); if (!freundUids().has(e.id)) toast(e.name + " entfernt", { t: "Rückgängig", los: () => befreunden(e.id, e.name) }); } } : { t: "Als Freund:in hinzufügen", ic: "plus", k: "befreunden-m-" + e.id, los: () => befreunden(e.id, e.name) }];
   const el = h("div", { class: "rz" + (e.ich ? " ich" : "") + (offen ? " offen" : ""), "data-k": e.ich ? "zeile-ich" : "zeile-" + e.id },
-    kopf, fortschrittBalken(e.pr), details,
+    kopf, offen ? fortschrittBalken(e.pr) : null, offen ? legende() : null, details,
     !e.ich && S.gem.ansicht === "alle" && !offen ? h("button", { class: "rz-plus" + (freund ? " ist" : ""), "data-k": (freund ? "ist-freund-" : "plus-") + e.id, "aria-label": freund ? e.name + " ist schon befreundet" : e.name + " hinzufügen", disabled: freund ? true : null, onclick: () => befreunden(e.id, e.name) }, ic(freund ? "check" : "plus")) : !e.ich && freund ? mehrKnopf("rz-mehr-" + e.id, e.name, menueE) : null);
   return e.ich ? el : halten(el, e.name, menueE);
 }
@@ -295,7 +295,6 @@ function viewFreunde() {
       f.addEventListener("input", () => { g.suche = f.value; const pos = f.selectionStart; render(); const neu = $app.querySelector('[data-k="suche"]'); if (neu) { neu.focus(); try { neu.setSelectionRange(pos, pos); } catch (e) {} } }); return f; })() : null,
     g.fehler ? h("p", { class: "klein fehler", "data-k": "gem-fehler" }, g.fehler === "permission-denied" ? "Die Rangliste ist noch nicht freigeschaltet (Firebase-Regeln fehlen)." : "Laden hat nicht geklappt (" + g.fehler + ").") : null,
     eintraege.length >= 3 && !g.suche ? podest(eintraege) : null,
-    legende(),
     h("div", { class: "rangliste", "data-k": "rangliste" }, eintraege.map((e, i) => rangZeile(e, i + 1))),
     g.ansicht === "freunde" && !anzahlFreunde ? h("p", { class: "klein leise", "data-k": "keine-freunde" }, "Noch keine Freund:innen. Tippe bei „Alle“ auf das Plus, oder schick über die drei Punkte deinen Einladungslink.") : null,
     g.ansicht === "freunde" && privatFreunde() ? h("p", { class: "mini leise", "data-k": "freunde-privat" }, mehrzahl(privatFreunde(), "Freund:in hat", "Freund:innen haben") + " den Fortschritt privat gestellt.") : null,

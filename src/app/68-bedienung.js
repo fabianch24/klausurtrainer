@@ -42,7 +42,7 @@ function menue(ort, titel, eintraege, quelle) { // ort: Element oder { x, y }
   schicht(true); if (BLATT) BLATT.el.inert = true;
   const erster = karte.querySelector(".menue-punkt:not(:disabled)"); if (erster) erster.focus({ preventScroll: true });
 }
-const mehrKnopf = (k, titel, eintraege, cls) => h("button", { type: "button", class: "mehr " + (cls || ""), "data-k": k, "aria-label": "Mehr" + (titel ? ": " + titel : ""), title: "Mehr", "aria-haspopup": "menu", "aria-expanded": "false",
+const mehrKnopf = (k, titel, eintraege, cls) => h("button", { type: "button", class: "dreipunkt " + (cls || ""), "data-k": k, "aria-label": "Mehr" + (titel ? ": " + titel : ""), title: "Mehr", "aria-haspopup": "menu", "aria-expanded": "false",
   onclick: (ev) => { ev.stopPropagation(); menue(ev.currentTarget, titel, eintraege); } }, ic("punkte"));
 
 // Langes Drücken: Finger bleibt liegen, das Telefon brummt kurz (wo es das kann), das Menü geht auf. Rechte Maustaste am PC macht dasselbe.
@@ -51,11 +51,11 @@ function halten(el, titel, eintraege) { HALTEN.set(el, { titel, eintraege }); el
 (() => {
   let uhr = null, x0 = 0, y0 = 0, el = null, schlucken = false;
   const ab = () => { clearTimeout(uhr); uhr = null; if (el) el.classList.remove("druck"); el = null; };
-  const auf = (ziel, x, y) => { const d = HALTEN.get(ziel); if (!d) return; brumm(12); const m = ziel.querySelector(".mehr"); menue(m || { x, y }, d.titel, d.eintraege, ziel); };
+  const auf = (ziel, x, y) => { const d = HALTEN.get(ziel); if (!d) return; brumm(12); const m = ziel.querySelector(".dreipunkt"); menue(m || { x, y }, d.titel, d.eintraege, ziel); };
   document.addEventListener("pointerdown", (ev) => {
     schlucken = false; ab();
     if (ev.button || ev.pointerType === "mouse" || !ev.target.closest) return;
-    const ziel = ev.target.closest("[data-halten]"); if (!ziel || ev.target.closest(".mehr, input, a")) return;
+    const ziel = ev.target.closest("[data-halten]"); if (!ziel || ev.target.closest(".dreipunkt, input, a")) return;
     el = ziel; x0 = ev.clientX; y0 = ev.clientY; ziel.classList.add("druck");
     uhr = setTimeout(() => { const z = el; ab(); schlucken = true; auf(z, x0, y0); }, LANG_MS);
   }, { passive: true });

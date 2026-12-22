@@ -51,7 +51,7 @@ self.addEventListener("fetch", (e) => {
 """
 MANIFEST = {
     "name": "Fabians Klausurtrainer", "short_name": "Klausurtrainer", "lang": "de", "start_url": "./", "scope": "./",
-    "display": "standalone", "background_color": "#F3F4F9", "theme_color": "#0071E3",
+    "display": "standalone", "background_color": "#FBF7F0", "theme_color": "#244D3D",
     "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
               {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}],
 }
@@ -87,8 +87,8 @@ def main():
     html = ("<!doctype html>\n<html lang=\"de\">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n"
             "<meta name=\"robots\" content=\"noindex, nofollow\">\n"
-            "<meta name=\"theme-color\" content=\"#F3F4F9\" media=\"(prefers-color-scheme: light)\">\n"
-            "<meta name=\"theme-color\" content=\"#070B1C\" media=\"(prefers-color-scheme: dark)\">\n"
+            "<meta name=\"theme-color\" content=\"#FBF7F0\" media=\"(prefers-color-scheme: light)\">\n"
+            "<meta name=\"theme-color\" content=\"#15202A\" media=\"(prefers-color-scheme: dark)\">\n"
             "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n<meta name=\"mobile-web-app-capable\" content=\"yes\">\n"
             "<meta name=\"apple-mobile-web-app-title\" content=\"Klausurtrainer\">\n"
             "<link rel=\"manifest\" href=\"manifest.webmanifest\">\n<link rel=\"icon\" href=\"favicon-64.png\" type=\"image/png\">\n"

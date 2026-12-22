@@ -30,10 +30,10 @@ async function spiele(page, falschBei) { let nr = 0; for (let i = 0; i < 60; i++
     await p.goto(URL); await p.waitForSelector(k('weiter'));
     const z = await p.evaluate(() => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => !x.ohneKlausur && x.module.length === 1), es = S.einheiten[pr.module[0]];
       const E = es.find((e) => e.lektionen.filter((l) => l.typ !== 'recap').length >= 2 && [...e.fragen, ...e.aussagen].length >= 6);
-      window.__kt.geh('pruefung', { pid: pr.id }); return { pid: pr.id, mid: E.mid, nr: E.nr, n: E.lektionen.filter((l) => l.typ !== 'recap').length }; });
+      window.__kt.geh('vorlesung', { pid: pr.id, mid: E.mid, nr: E.nr }); return { pid: pr.id, mid: E.mid, nr: E.nr, n: E.lektionen.filter((l) => l.typ !== 'recap').length }; });
     const knopfK = 'einstufen-' + z.mid + '-' + z.nr;
-    await p.waitForSelector(k(knopfK));
-    await layout(p, w + ': Lernpfad mit „Kann ich schon?“');
+    await p.click(k('vl-mehr')); await p.waitForSelector(k(knopfK));
+    await layout(p, w + ': Vorlesung mit „Kann ich schon?“');
     // zwei Fehler: nichts wird abgehakt
     await p.click(k(knopfK)); await p.waitForSelector('.spiel.lektion');
     ok(await p.evaluate(() => window.__kt.S.lektion.queue.length) === 6, w + ': Einstufung mit 6 Aufgaben');
@@ -53,26 +53,23 @@ async function spiele(page, falschBei) { let nr = 0; for (let i = 0; i < 60; i++
     const offen1 = await p.evaluate((z) => window.__kt.S.einheiten[z.mid].find((e) => e.nr === z.nr).lektionen.filter((l) => !window.__kt.S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid]).length, z);
     ok(offen1 >= z.n - 0, w + ': keine Lektion abgehakt');
     // alles richtig: abgehakt
-    await p.evaluate((pid) => { window.__kt.S.ergebnis = null; window.__kt.geh('pruefung', { pid }); }, z.pid);
-    await p.waitForSelector(k(knopfK)); await p.click(k(knopfK)); await p.waitForSelector('.spiel.lektion');
+    await p.evaluate((z) => { window.__kt.S.ergebnis = null; window.__kt.geh('vorlesung', { pid: z.pid, mid: z.mid, nr: z.nr }); }, z);
+    await p.click(k('vl-mehr')); await p.waitForSelector(k(knopfK)); await p.click(k(knopfK)); await p.waitForSelector('.spiel.lektion');
     await spiele(p, []);
     const txt = await p.textContent(k('einstufung-ergebnis'));
     ok(/Sitzt! \d+ Lektion/.test(txt), w + ': ohne Fehler „Sitzt!“ mit abgehakten Lektionen (' + txt + ')');
     await layout(p, w + ': Ergebnis der Einstufung');
     const rest = await p.evaluate((z) => window.__kt.S.einheiten[z.mid].find((e) => e.nr === z.nr).lektionen.filter((l) => l.typ !== 'recap' && !window.__kt.S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid]).length, z);
     ok(rest === 0, w + ': alle Lektionen außer dem Überblick sind geschafft');
-    await p.evaluate((pid) => { window.__kt.S.ergebnis = null; window.__kt.geh('pruefung', { pid }); }, z.pid);
-    await p.waitForSelector(k('plan'));
+    await p.evaluate((z) => { window.__kt.S.ergebnis = null; window.__kt.geh('vorlesung', { pid: z.pid, mid: z.mid, nr: z.nr }); }, z);
+    await p.click(k('vl-mehr')); await p.waitForSelector('.menue');
     ok(!(await p.$(k(knopfK))), w + ': danach kein „Kann ich schon?“ mehr bei dieser Vorlesung');
-    // ab 6.11: ganz geschaffte Vorlesung klappt ihren Pfad ein
+    await p.keyboard.press('Escape');
+    // ganz geschaffte Vorlesung trägt auf der Fachseite einen Haken im Ring
     await p.evaluate((z) => { const S = window.__kt.S, E = S.einheiten[z.mid].find((e) => e.nr === z.nr);
-      for (const l of E.lektionen) S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] = S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] || 1; window.__kt.render(); }, z);
-    const aufK = 'einheit-auf-' + z.mid + '-' + z.nr, stK = '[data-k^="st-' + z.mid + '-' + z.nr + '-"]';
-    await p.waitForSelector(k(aufK));
-    ok(!(await p.$(stK)), w + ': geschaffte Vorlesung ist eingeklappt');
-    await layout(p, w + ': Lernpfad mit eingeklappter Vorlesung');
-    await p.click(k(aufK)); await p.waitForSelector(stK);
-    ok(await p.getAttribute(k(aufK), 'aria-expanded') === 'true', w + ': Knopf klappt den Pfad wieder auf');
+      for (const l of E.lektionen) S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] = S.prog.lekt[z.mid + '|' + z.nr + '|' + l.lid] || 1; window.__kt.geh('pruefung', { pid: z.pid, reiter: 'vl' }); }, z);
+    ok(await p.locator(k('einheit-' + z.mid + '-' + z.nr) + ' .ring.voll').count() === 1, w + ': geschaffte Vorlesung mit Haken');
+    await layout(p, w + ': Fachseite mit geschaffter Vorlesung');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

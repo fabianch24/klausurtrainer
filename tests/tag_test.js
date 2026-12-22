@@ -85,38 +85,40 @@ const DATEN = {
     await p.evaluate(() => { window.__kt.S.tag.offen = null; window.__kt.render(); });
     // Abgaben
     ok(await p.evaluate(() => !!(document.querySelector('[data-k="tag-abgaben"]').compareDocumentPosition(document.querySelector('[data-k="tag-stundenplan"]')) & 4)), 'Abgaben stehen in Mein Tag ganz oben');
-    ok(await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 3 && /3 offen/.test(await p.textContent('[data-k="tag-abgaben"] h2')) && /Erledigt \(2\)/.test(await p.textContent('[data-k="abg-erledigt"]')), 'Abgaben: 3 offen, 2 erledigt eingeklappt');
+    ok(await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 3 && /Erledigt \(2\)/.test(await p.textContent('[data-k="abg-erledigt"]')), 'Abgaben: 3 offen, 2 erledigt eingeklappt');
     ok(/ueber/.test(await p.getAttribute('[data-k="abg-f-fd1-a3"]', 'class')) && /seit gestern überfällig/.test(await p.textContent('[data-k="abg-f-fd1-a3"]')), 'Abgaben: überfällig markiert');
-    ok(/in 2 Tagen · abgeben ab Morgen/.test(await p.textContent('[data-k="abg-m101"]')) && /23:59 Uhr/.test(await p.textContent('[data-k="abg-m101"]')) && (await p.getAttribute('[data-k="abg-m101"] a', 'href')).startsWith('https://moodle.test/'), 'Abgaben: Fälligkeit mit Uhrzeit, Freischaltung und Link zu Moodle');
+    ok(/in 2 Tagen · abgeben ab Morgen/.test(await p.textContent('[data-k="abg-m101"]')) && /23:59 Uhr/.test(await p.textContent('[data-k="abg-m101"]')), 'Abgaben: Fälligkeit mit Uhrzeit und Freischaltung');
+    await p.click('[data-k="abg-m101-mehr"]'); ok(await p.locator('[data-k="abg-m101-m-url"]').count() === 1 && await p.locator('[data-k="abg-m101-weg"]').count() === 0, 'Abgaben: Menü mit „In Moodle öffnen“, Moodle-Aufgaben nicht löschbar'); await p.keyboard.press('Escape'); await p.waitForFunction(() => !document.querySelector('.menue-grund'));
     ok(await p.isDisabled('[data-k="abg-m102-haken"]'), 'Abgaben: in Moodle Abgegebenes lässt sich nicht abwählen');
     await p.click('[data-k="abg-m101"] label'); await p.waitForFunction(() => /erledigt/.test(document.querySelector('[data-k="abg-m101"]').className) && !document.querySelector('[data-k="abg-m101-haken"]').disabled);
     const hak = anfragen.find((a) => a.was === 'abhaken');
-    ok(hak && hak.id === 'm101' && hak.erledigt === true && /Erledigt \(3\)/.test(await p.textContent('[data-k="abg-erledigt"]')) && /2 offen/.test(await p.textContent('[data-k="tag-abgaben"] h2')), 'Abhaken: Antippen hakt ab, die Abgabe wandert zu „Erledigt“');
-    await p.click('[data-k="abg-neu"]'); await p.fill('[data-k="abg-was"]', ' Übungsblatt 5 ');
+    ok(hak && hak.id === 'm101' && hak.erledigt === true && /Erledigt \(3\)/.test(await p.textContent('[data-k="abg-erledigt"]')) && await p.locator('[data-k="tag-abgaben"] > div > .abgabe').count() === 2, 'Abhaken: Antippen hakt ab, die Abgabe wandert zu „Erledigt“');
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="abg-neu"]'); await p.fill('[data-k="abg-was"]', ' Übungsblatt 5 ');
     await p.click('[data-k="abg-eintragen"]'); await p.waitForSelector('[data-k="abg-e9"]');
     const fr = anfragen.find((a) => a.was === 'frist');
     ok(fr && fr.fach === 'G1 Arithmetik' && /^\d{4}-\d\d-\d\d$/.test(fr.datum) && /Eingetragen/.test(await p.textContent('[data-k="abg-meldung"]')) && /Arithmetik/.test(await p.textContent('[data-k="abg-e9"]')), 'Eigene Frist eintragen');
-    await p.click('[data-k="abg-erledigt"]'); await p.click('[data-k="abg-e0-weg"]'); await p.waitForFunction(() => !document.querySelector('[data-k="abg-e0"]'));
+    await p.click('[data-k="abg-erledigt"]'); await p.click('[data-k="abg-e0-mehr"]'); await p.click('[data-k="abg-e0-weg"]'); await p.waitForFunction(() => !document.querySelector('[data-k="abg-e0"]'));
     ok(anfragen.some((a) => a.was === 'frist-weg' && a.id === 'e0') && await p.locator('[data-k="abg-m102-weg"]').count() === 0, 'Erledigte eigene Frist lässt sich aus der Liste nehmen, Moodle-Aufgaben nicht');
     ok(anfragen.every((a) => a.token === 'test-ausweis'), 'Jede Anfrage trägt den Ausweis');
     // Stundenplan bearbeiten (ab 5.40)
-    await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-ort-0"]', 'SKW, Raum SKW B');
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-ort-0"]', 'SKW, Raum SKW B');
     await p.click('[data-k="plan-neu"]'); await p.fill('[data-k="plan-kurz-3"]', ' Lerngruppe '); await p.selectOption('[data-k="plan-tag-3"]', '3');
     await p.fill('[data-k="plan-von-3"]', '16:00'); await p.fill('[data-k="plan-bis-3"]', '17:30');
     await p.click('[data-k="plan-speichern"]'); await p.waitForSelector('[data-k="plan-meldung"]');
     const sp = anfragen.find((a) => a.was === 'stundenplan');
     ok(sp && sp.eintraege.length === 4 && sp.eintraege[0].ort === 'SKW, Raum SKW B' && sp.eintraege[3].kurz.trim() === 'Lerngruppe' && sp.eintraege[3].tag === 3 && sp.eintraege[3].von === '16:00'
       && sp.eintraege[3].termine.length >= 1 && sp.eintraege[3].termine.every((k) => new Date(k + 'T12:00:00').getDay() === 3) && /gespeichert/.test(await p.textContent('[data-k="plan-meldung"]')) && await p.locator('[data-k="plan-editor"]').count() === 0, 'Stundenplan: ändern, Veranstaltung hinzufügen, speichern');
-    await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-bis-0"]', '09:00'); await p.click('[data-k="plan-speichern"]');
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="plan-bearbeiten"]'); await p.fill('[data-k="plan-bis-0"]', '09:00'); await p.click('[data-k="plan-speichern"]');
     ok(/Beginn vor Ende/.test(await p.textContent('[data-k="plan-meldung"]')) && anfragen.filter((a) => a.was === 'stundenplan').length === 1, 'Stundenplan: Ende vor Beginn wird nicht gespeichert');
     await p.click('[data-k="plan-abbrechen"]');
     ok(await p.locator('[data-k="plan-editor"]').count() === 0 && /SKW B/.test(await p.textContent('[data-k="tag-stundenplan"]')), 'Stundenplan: Abbrechen verwirft, Gespeichertes bleibt');
-    await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="tag-suche-auf"]'); await p.fill('[data-k="tag-q"]', 'Sitzung'); await p.click('[data-k="tag-suchen"]'); await p.waitForSelector('[data-k="tag-suche"] a');
     ok(/Folien zur Sitzung 05/.test(await p.textContent('[data-k="tag-suche"]')), 'Suche in Drive zeigt Treffer mit Pfad');
+    await p.click('[data-k="blatt-zu"]'); await p.waitForSelector('.unten', { state: 'detached' });
     await p.evaluate(() => { window.__kt_ausweis = 'falsch'; });
     await p.click('[data-k="abg-e1-haken"]'); await p.waitForSelector('[data-k="abg-meldung"].fehler');
     ok(!(await p.isChecked('[data-k="abg-e1-haken"]')) && /eigenes Konto/.test(await p.textContent('[data-k="abg-meldung"]')), 'Abhaken abgewiesen: Haken geht zurück, mit Hinweis');
-    await p.click('[data-k="tag-neu"]'); await p.waitForSelector('[data-k="tag-fehler"]');
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="tag-neu"]'); await p.waitForSelector('[data-k="tag-fehler"]');
     ok(/eigenes Konto/.test(await p.textContent('[data-k="tag-fehler"]')) && await p.locator('[data-k="tag-stundenplan"] .tag-zeile').count() >= 2, 'Abgewiesen: Hinweis, letzter Stand bleibt sichtbar');
     // Moodle nicht verbunden (ab 5.40): eigene Moodle-Fristen ohne Stand gelten als unklar, nicht als überfällig
     await p.evaluate(() => { const S = window.__kt.S; S.tag.daten = { ...S.tag.daten, abgaben: { hinweis: 'Moodle: Zugang abgelaufen, bitte Moodle neu verbinden', liste: [{ id: 'f-sb2-a3', titel: 'Aufgabe 3', fach: 'BW-A Sb2', faellig: new Date(Date.now() - 864e5).toISOString().slice(0, 10), eigen: true, erledigt: false, unsicher: true }] } }; window.__kt.geh('tag'); });
@@ -128,14 +130,14 @@ const DATEN = {
       { id: 'sb1-v1-b', fach: 'BW-A Sb1', vl: 1, folie: '29', was: 'Aufgabe 3', datum: d10 },
       { id: 'g1-v1-c', fach: 'G1 Arithmetik', vl: 1, folie: '5', was: 'Altes Blatt', datum: '2020-01-02' }]; }, [key(tag(4, 12, 0)), key(tag(10, 12, 0)), key(tag(0, 12, 0))]);
     const fertig = () => p.waitForFunction(() => !window.__kt.S.tag.laedt && !window.__kt.S.tag.folienLaeuft);
-    await p.click('[data-k="tag-neu"]'); await fertig();
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="tag-neu"]'); await fertig();
     const folienFr = () => anfragen.filter((a) => a.was === 'frist' && /Vorlesung/.test(a.titel)), ti = folienFr().map((a) => a.titel);
     ok(folienFr().length === 2 && ti.includes('Folie 13 (Vorlesung 7), bis 12 Uhr: Abgabeaufgaben: Lernziel hochladen') && ti.includes('Selbsteinschätzungsbogen 2 hochladen (Vorlesung 5, Folie 20)')
       && folienFr().every((a) => a.fach === 'FD1 Literaturdidaktik') && folienFr()[0].datum === key(tag(4, 12, 0))
       && /Von den Folien eingetragen/.test(await p.textContent('[data-k="abg-meldung"]')) && /Vorlesung 5, Folie 20/.test(await p.textContent('[data-k="tag-abgaben"]')),
       'Folien-Frist: einmal eingetragen, mit Vorlesung und Folie (vorn, wo sonst eine falsche Nummer entstünde); andere Nummer am Nachbartag zählt nicht als doppelt (' + ti.join(' | ') + ')');
     ok(!anfragen.some((a) => a.was === 'frist' && /Aufgabe 3|Altes Blatt/.test(a.titel)), 'Folien-Frist: gleiche Nummer im Fach (auch an anderem Tag) und Vergangenes nicht');
-    await p.click('[data-k="tag-neu"]'); await fertig();
+    await p.click('[data-k="tag-mehr"]'); await p.click('[data-k="tag-neu"]'); await fertig();
     ok(folienFr().length === 2, 'Folien-Frist: beim nächsten Laden nicht noch einmal');
     // Klausuren (ab 5.51): zwei Wochen vorher in Mein Tag ganz oben und auf der Startkarte, spätere und Fächer ohne Klausur nicht
     await p.evaluate(([d9, d20, d3]) => { const S = window.__kt.S; S.index.pruefungen = S.index.pruefungen.map((x) => ({ ...x, datum: x.ohneKlausur ? d3 : x.id === 'fd1' ? d9 : d20 })); window.__kt.geh('tag'); },

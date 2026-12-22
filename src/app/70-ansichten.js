@@ -451,7 +451,7 @@ function viewRecap(p, m, nr, danach) {
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
     folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), notizLeiste(m.id, nr, folienweise ? "s" : ""),
     folienweise ? folienBlatt(p, m.id, nr, v) : notizFlaeche(m.id, nr, h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), ""),
-    v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
+    v.datei ? h("p", { class: "mini leiser", style: "overflow-wrap:anywhere" }, ["Quelle: " + v.datei.split("/").pop().replace(/_/g, "_\u200b"), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     recapNachbarn(p, m, nr, "-unten"),
     knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];

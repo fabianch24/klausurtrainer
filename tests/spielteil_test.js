@@ -8,7 +8,7 @@ const k = (x) => `[data-k="${x}"]`;
   await ctx.addInitScript(() => { window.__kt_test = true; });
   const p = await ctx.newPage(), fehler = []; p.on('pageerror', (e) => fehler.push(e.message));
   await p.goto(URL); await p.waitForSelector(k('weiter'));
-  await p.evaluate(() => window.__kt.geh('pruefung', { pid: 'bwa' }));
+  await p.evaluate(() => window.__kt.geh('pruefung', { pid: 'bwa', reiter: 'ueben' }));
   await p.waitForSelector(k('spielteil-beide'));
   const pool = () => p.evaluate(() => { const K = window.__kt; return { b: K.blitzPool(K.pruefung('bwa')), key: K.spielKey(K.pruefung('bwa')) }; });
   const mod = (id) => p.evaluate((id) => window.__kt.S.items && null, id);

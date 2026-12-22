@@ -16,14 +16,15 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     const p = await ctx.newPage(), fehler = [];
     p.on('pageerror', (e) => fehler.push(e.message));
     await p.goto(URL); await p.waitForSelector(k('weiter'));
-    await p.waitForSelector(k('fokus-start'));
-    await layout(p, w + ': Startseite mit Fokus-Knopf');
+    await p.click(k('start-mehr')); await p.waitForSelector(k('fokus-start'));
+    await layout(p, w + ': Startseite mit Fokus im Menü');
     await p.click(k('fokus-start')); await p.waitForSelector(k('fokus-uhr'));
     ok(/Fokus (25:00|24:5\d)/.test(await p.textContent(k('fokus-uhr'))), w + ': Uhr zeigt 25 Minuten (' + await p.textContent(k('fokus-uhr')) + ')');
-    ok(!(await p.$(k('fokus-start'))), w + ': Knopf verschwindet, solange die Runde läuft');
+    await p.click(k('start-mehr'));
+    ok(!(await p.$(k('fokus-start'))), w + ': Menüpunkt fehlt, solange die Runde läuft'); await p.keyboard.press('Escape');
     // Uhr bleibt beim Seitenwechsel und in einer Lektion
     const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => !x.ohneKlausur).id);
-    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid); await p.waitForSelector(k('plan'));
+    await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid); await p.waitForSelector('.pkopf');
     ok(!!(await p.$(k('fokus-uhr'))), w + ': Uhr läuft auf der Prüfungsseite weiter');
     const box = await p.$eval(k('fokus-uhr'), (e) => { const r = e.getBoundingClientRect(); return { r: r.right, b: r.bottom, w: innerWidth, h: innerHeight }; });
     ok(box.r <= box.w && box.b <= box.h, w + ': Uhr liegt ganz im Bild (' + JSON.stringify(box) + ')');
@@ -37,13 +38,14 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(/Pause 0?5:00|Pause 04:5\d/.test(await p.textContent(k('fokus-uhr'))), w + ': Pause läuft 5 Minuten');
     await p.evaluate(() => { window.__zeit = 32 * 60000; window.__ktFokus.fokusTick(); });
     await p.waitForFunction(() => !document.querySelector('[data-k="fokus-uhr"]'));
+    await p.click(k('start-mehr')); await p.waitForSelector(k('fokus-start'));
     ok(/Fokus 25 · 1×/.test(await p.textContent(k('fokus-start'))), w + ': nach der Pause zeigt der Knopf die Runden des Tages');
     // vorzeitig beenden zählt nicht
     await p.click(k('fokus-start')); await p.waitForSelector(k('fokus-stopp'));
-    await p.click(k('fokus-stopp')); await p.waitForSelector(k('fokus-start'));
+    await p.click(k('fokus-stopp')); await p.waitForFunction(() => !document.querySelector('[data-k="fokus-uhr"]'));
     ok(!(await p.$(k('fokus-fertig'))) && await p.evaluate(() => window.__ktFokus.fokusRundenHeute() === 1), w + ': vorzeitig beendet zählt nicht als Runde');
     // 6.04: Stempel „Tiefenfokus“ zeigt den Stand
-    await p.evaluate(() => window.__kt.geh('erfolge')); await p.waitForSelector('[data-k="stempel"]');
+    await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('stempel-alle')); await p.waitForSelector('[data-k="stempel"]');
     ok(/Tiefenfokus1 \/ 4/.test((await p.textContent('[data-k="stempel"]')).replace(/\s+/g, '')) || /Tiefenfokus\s*1 \/ 4/.test(await p.textContent('[data-k="stempel"]')), w + ': Stempel „Tiefenfokus“ mit 1 / 4');
     ok(/Klausurreif/.test(await p.textContent('[data-k="stempel"]')), w + ': Stempel „Klausurreif“ ist dabei');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));

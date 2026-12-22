@@ -20,14 +20,16 @@ function allesPruefen() {
   S.profil.name = 'Maximilian-Alexander'; S.profil.ziel = 150;
   for (let i = 0; i < 400; i++) { const d = new Date(heute); d.setDate(d.getDate() - i); S.profil.tage[key(d)] = { qa: { x: i ? 160 : 1234, k: 40, f: 20, l: 3, p: 1, e: i % 30 ? 0 : 1 } }; }
   S.profil.lvG = 999; // kein Glückwunsch zwischendurch
-  const seiten = [['start'], ['erfolge'], ['profil'], ['freunde']];
-  for (const p of S.index.pruefungen) seiten.push(['pruefung', { pid: p.id }], ['ueben', { pid: p.id }], ['test', { pid: p.id }]);
+  const seiten = [['start'], ['faecher'], ['erfolge'], ['profil'], ['freunde']];
+  for (const p of S.index.pruefungen) seiten.push(['pruefung', { pid: p.id, reiter: 'vl' }], ['pruefung', { pid: p.id, reiter: 'ueben' }], ['pruefung', { pid: p.id, reiter: 'plan' }], ['ueben', { pid: p.id }], ['test', { pid: p.id }]);
   for (const [name, extra] of seiten) { kt.geh(name, extra); zaehler.seiten++; pruef(name + (extra ? ' ' + extra.pid : '')); }
   // Infos und Datenschutz aufgeklappt
   kt.geh('profil'); qa('details').forEach((d) => { d.open = true; }); pruef('profil (aufgeklappt)');
-  for (const p of S.index.pruefungen) { kt.geh('pruefung', { pid: p.id }); qa('details').forEach((d) => { d.open = true; }); pruef('pruefung ' + p.id + ' (aufgeklappt)'); }
+  // Menüs und Blätter (ab 7.0)
+  for (const [name, extra, k] of [['start', null, 'start-mehr'], ['erfolge', null, 'stempel-alle'], ['erfolge', null, 'statistik'], ['pruefung', { pid: 'bwa' }, 'fach-mehr']]) { kt.geh(name, extra); const el = q('[data-k="' + k + '"]'); el.click(); pruef(name + ' mit ' + k); }
   // Zusammenfassungen
   for (const p of S.index.pruefungen) for (const mid of p.module || []) for (const v of S.module[mid].vorlesungen) {
+    if (S.einheiten[mid].some((E) => E.nr === v.nr)) { kt.geh('vorlesung', { pid: p.id, mid, nr: v.nr }); zaehler.seiten++; pruef('Vorlesung ' + mid + ' V' + v.nr); }
     kt.geh('recap', { pid: p.id, mid, nr: v.nr }); zaehler.seiten++; pruef('Zusammenfassung ' + mid + ' V' + v.nr);
   }
   // Glückwunsch-Fenster
@@ -58,11 +60,11 @@ function allesPruefen() {
   return { funde, zaehler };
 }
 (async () => {
-  const browser = await chromium.launch();
   let summe = 0;
-  for (const thema of ['light', 'dark']) for (const [breite, opts] of BREITEN) {
-    if (thema === 'dark' && breite === '1280') continue; // Farben ändern das Layout nicht, Handy dunkel reicht als Stichprobe
-    const ctx = await browser.newContext({ ...opts, colorScheme: thema });
+  // Alle Größen gleichzeitig, jede in einem eigenen Browser (sonst gut sechs Minuten)
+  await Promise.all(['light', 'dark'].flatMap((thema) => BREITEN.map(async ([breite, opts]) => {
+    if (thema === 'dark' && breite === '1280') return; // Farben ändern das Layout nicht, Handy dunkel reicht als Stichprobe
+    const browser = await chromium.launch(), ctx = await browser.newContext({ ...opts, colorScheme: thema });
     await ctx.addInitScript(() => { window.__kt_test = true; });
     const page = await ctx.newPage(), fehler = [];
     page.on('pageerror', (e) => fehler.push('pageerror: ' + e.message));
@@ -77,9 +79,8 @@ function allesPruefen() {
     console.log(`${breite} px ${thema}: ${zaehler.seiten} Seiten, ${zaehler.aufgaben} Aufgaben, ${zaehler.zustaende} Zustände geprüft · ${alle.length ? alle.length + ' Funde' : 'alles sauber'}`);
     for (const f of alle.slice(0, 40)) console.log('   ' + f);
     if (alle.length > 40) console.log('   … und ' + (alle.length - 40) + ' weitere');
-    await ctx.close();
-  }
-  await browser.close();
+    await browser.close();
+  })));
   console.log(summe ? '\nLayout-Funde: ' + summe : '\nLayout: keine Funde.');
   process.exit(summe ? 1 : 0);
 })().catch((e) => { console.error('ABBRUCH', e.message.split('\n').slice(0, 4).join('\n')); process.exit(2); });

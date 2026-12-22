@@ -23,7 +23,8 @@ function vorbereiten() {
     await p.goto(URL); await p.waitForSelector('[data-k="weiter"]'); await einbauen(p);
     const nr = await p.evaluate(vorbereiten);
     await p.evaluate(() => window.__kt.geh('pruefung', { pid: 'fd1' }));
-    await p.click('[data-k="lernzettel"]'); await p.waitForSelector('[data-k^="semester-"]');
+    await p.click('[data-k="fach-mehr"]');
+    await p.click('[data-k="fm-lernzettel"]'); await p.waitForSelector('[data-k^="semester-"]');
     ok(await p.locator('[data-k^="thema-"]').count() === 2 && /Worum geht es\?/.test(await p.textContent('[data-k^="semester-"]')) && /Das solltest du am Ende wissen/.test(await p.textContent('[data-k^="semester-"]')), name + ': Semesterüberblick mit Themen und Kernaussagen');
     ok(await p.evaluate(() => !document.querySelector('[data-k="lz-alle"]').open), name + ': Einzelheiten zugeklappt, wenn es einen Semesterüberblick gibt');
     await p.click('[data-k="lz-alle"] > summary');

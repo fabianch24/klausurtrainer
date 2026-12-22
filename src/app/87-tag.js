@@ -435,8 +435,7 @@ function klausurenTeil() {
     h("div", { class: "stapel", style: "gap:8px" }, ks.map((p) => h("div", { class: "abgabe" + fachFarbe(p.code), "data-k": "klausur-" + p.id },
       h("div", { class: "dehn stapel", style: "gap:1px;min-width:0;overflow-wrap:anywhere" },
         h("span", { class: "fett" }, umbrechbar(p.titel)),
-        h("span", { class: "mini leise" }, umbrechbar(p.termin || tagName(p.datum))),
-        p.format ? h("span", { class: "mini leise" }, umbrechbar(p.format)) : null,
+        h("span", { class: "mini leise" }, tagName(p.datum) + (/verlegt/.test(p.termin || "") ? " (Termin noch offen)" : "")),
         h("span", { class: "klein" + (klausurTage(p) <= 3 ? " fett" : " leise") }, klausurWann(p))),
       h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": "klausur-" + p.id + "-lernen", onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } }, "Lernen")))));
 }

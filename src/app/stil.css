@@ -506,7 +506,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .segment.ki-modi button { padding-inline: 4px; min-width: 0; }
 @media (max-width: 380px) { .segment.ki-modi button { font-size: .8rem; } } /* 360 px: „Gründlich“ passt auch ausgewählt (fett) */
 .ki-liste { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.ki-frage { align-self: flex-end; max-width: 85%; min-width: 0; padding: 10px 14px; border-radius: 18px 18px 4px 18px; background: var(--blau); color: var(--auf-blau); white-space: pre-wrap; overflow-wrap: break-word; }
+.ki-frage { align-self: flex-end; max-width: 85%; min-width: 0; padding: 10px 13px; font-size: .96rem; hyphens: auto; -webkit-hyphens: auto; border-radius: 18px 18px 4px 18px; background: var(--blau); color: var(--auf-blau); white-space: pre-wrap; overflow-wrap: break-word; }
 .ki-antwort { padding: 14px 16px; }
 .ki-antwort .md h2:first-child { margin-top: 0; }
 .ki-hinweis { margin-top: 10px; padding: 8px 12px; border-radius: 12px; background: var(--gelb-hell); border: 2px solid var(--gelb-tief); font-size: .88rem; }
@@ -640,9 +640,9 @@ select.eingabe { appearance: auto; }
 .levelup { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 
 /* Federnde Knöpfe: schnell hinein, mit leichtem Nachschwingen zurück */
-.knopf, .opt, .spiel-karte, .lesen-karte, .ki-vorschlag, .tab, .rund, .mehr {
+.knopf, .opt, .spiel-karte, .lesen-karte, .ki-vorschlag, .tab, .rund, .dreipunkt {
   transition: transform .55s var(--feder), box-shadow .25s ease, background-color .2s ease, color .2s ease, filter .15s ease; }
-.knopf:active:not(:disabled), .opt:active:not(:disabled), .spiel-karte:active, .lesen-karte:active, .ki-vorschlag:active, .tab:active, .rund:active, .mehr:active {
+.knopf:active:not(:disabled), .opt:active:not(:disabled), .spiel-karte:active, .lesen-karte:active, .ki-vorschlag:active, .tab:active, .rund:active, .dreipunkt:active {
   transform: scale(.95); transition-duration: .12s; }
 
 /* Auftritt: Beim Öffnen eines Bildschirms (ohne View Transitions) und beim Start tauchen die Bausteine nacheinander auf.
@@ -1067,6 +1067,7 @@ strong, b, .fett { font-weight: 700; }
 .kopfzeile { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 34px; }
 .text-knopf { color: var(--blau); font-weight: 700; }
 .klein { font-size: .86rem; }
+.mono { font-family: inherit; }
 
 /* Kopf */
 #kopf { view-transition-name: kopf; border: 0; padding-block: 10px 8px; background: color-mix(in srgb, var(--papier) 86%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
@@ -1083,12 +1084,12 @@ strong, b, .fett { font-weight: 700; }
 .stand-pille .xp { color: var(--tinte-3); font-weight: 600; padding-left: 2px; }
 @media (max-width: 999px) { .unterseite .stand-pille { display: none; } }
 @media (max-width: 380px) { .kopf-titel { font-size: 1.4rem; } }
-.rund, .mehr { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 0; background: none; color: var(--tinte-2); }
-.rund .ic, .mehr .ic { width: 22px; height: 22px; }
+.rund, .dreipunkt { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 0; background: none; color: var(--tinte-2); }
+.rund .ic, .dreipunkt .ic { width: 22px; height: 22px; }
 .rund { background: var(--blatt-2); color: var(--tinte); }
-#kopf .mehr, #kopf .rund { background: var(--blatt); border: 1px solid var(--linie); box-shadow: var(--schatten); color: var(--tinte); }
+#kopf .dreipunkt, #kopf .rund { background: var(--blatt); border: 1px solid var(--linie); box-shadow: var(--schatten); color: var(--tinte); }
 .rund[hidden] { display: none; }
-.mehr:hover, .mehr[aria-expanded="true"] { background: var(--blatt-2); color: var(--tinte); }
+.dreipunkt:hover, .dreipunkt[aria-expanded="true"] { background: var(--blatt-2); color: var(--tinte); }
 
 /* Reiter: fest am unteren Rand, am PC links */
 #tabs { background: color-mix(in srgb, var(--blatt) 94%, transparent); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-top: 1px solid var(--linie); padding: 6px max(8px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); view-transition-name: tabs; }
@@ -1263,9 +1264,11 @@ button.zl-knopf:hover:not(:disabled), .liste > .station:hover { background: colo
 .abgabe.ueber { background: var(--rot-hell); } .abgabe.erledigt { background: var(--blatt-2); } .abgabe > .dehn { flex: 1; }
 .tag-titel .ic { color: var(--blau); }
 .rz { border-radius: 18px; } .rz-kopf .rang, .rz-xp b { font-family: var(--font-titel); font-weight: 600; }
-.rz > .mehr { position: absolute; right: 6px; bottom: 4px; }
+.rz { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 6px; padding: 10px 8px 10px 10px; } .rz > :is(.pbalken, .pb-legende, .rz-details) { grid-column: 1 / -1; }
+.rz-kopf { grid-template-columns: 1.7rem 38px minmax(0, 1fr) auto; } .rz.ich, .rz.offen:not(:has(> .dreipunkt)) { padding-right: 14px; } .rz.ich .rz-kopf { grid-column: 1 / -1; }
+.rz > .dreipunkt, .rz-plus { position: static; grid-column: 2; grid-row: 1; } .rangliste .rz:has(.rz-plus) .pbalken { padding-right: 0; }
 .kplan { background: var(--blatt); border-color: var(--linie); }
-.fh-oben { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .fh-oben .mehr { margin: -8px -8px -8px 0; }
+.fh-oben { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .fh-oben .dreipunkt { margin: -8px -8px -8px 0; }
 .eingabe { border-radius: 14px; min-height: 46px; background: var(--blatt); }
 
 /* Kontextmenü */
