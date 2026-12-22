@@ -1,23 +1,12 @@
 /* ---------- Kleine Extras (ab 5.76) ----------
-   - Neu-Karte: zeigt einmal je Neuerungsstand, was dazugekommen ist, mit Knöpfen zum Ausprobieren (localStorage „kt-neu“).
+   - Neu-Karte: ein kurzer Hinweis je Neuerungsstand, bis man ihn schließt (localStorage „kt-neu“).
    - Alles Fällige: eine Wiederholung über alle Prüfungen (verschachteltes Üben, „interleaving“), wenn mehr als eine Prüfung Fälliges hat.
    - Wochenrückblick unter Erfolge: diese Woche gegen letzte Woche (XP, Lerntage, Lektionen, Karten, richtige Aufgaben, Trefferquote). */
-const NEU_STAND = "6.08";
+const NEU_STAND = "7.0";
 function neuKarte() {
   if (ls.get("kt-neu", null) === NEU_STAND) return null;
-  const p = aktivePruefung(), weg = () => { ls.set("kt-neu", NEU_STAND); render(); };
-  const punkt = (icon, titel, text, aktion) => h("div", { class: "neu-punkt" }, h("span", { class: "neu-ic" }, ic(icon)),
-    h("div", { class: "stapel dehn", style: "gap:1px;min-width:0" }, h("strong", { class: "klein" }, titel), h("span", { class: "mini leise" }, text)), aktion || null);
-  const los = (k, onclick) => h("button", { class: "neu-los", "data-k": k, onclick: () => { ls.set("kt-neu", NEU_STAND); onclick(); }, "aria-label": "Ausprobieren" }, ic("pfeil-r"));
-  return h("section", { class: "blatt stapel neu-karte", "data-k": "neu-karte" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label neu-label" }, ic("stern"), "Neu in der App"),
-      h("button", { class: "neu-zu", "data-k": "neu-weg", onclick: weg, "aria-label": "Ausblenden" }, ic("x"))),
-    punkt("pokal", "Wissensleiter", "Neues Spiel: 10 Stufen, ein 50:50-Joker. Wie weit kommst du?", p ? los("neu-leiter", () => geh("leiter", { pid: p.id })) : null),
-    punkt("check", "Kann ich schon?", "Im Lernpfad unter jeder Vorlesung: 6 Aufgaben, und bekannter Stoff ist abgehakt.", p ? los("neu-einstufung", () => geh("pruefung", { pid: p.id })) : null),
-    punkt("heft", "Probeklausur auf Papier", "Beim Test: als Bogen zum Ausdrucken, mit Lösungsschlüssel.", p ? los("neu-druck", () => geh("test", { pid: p.id })) : null),
-    punkt("ziel", "Klausurplan, Wissenslandkarte, Vorschau", "Pensum, Wiederholungen der nächsten Tage und Lerntermine für den iPhone-Kalender.", p ? los("neu-plan", () => geh("pruefung", { pid: p.id })) : null),
-    punkt("kopfhoerer", "Anhören", "Fällige Wiederholungen und das Fehlerheft als Frage und Antwort vorlesen lassen.", null),
-    punkt("stern", "Frage des Tages und Fokus-Runde", "Auf der Startseite: jeden Tag eine Aussage, dazu 25 Minuten Fokus mit Uhr.", los("neu-fokus", () => fokusStart())));
+  return h("div", { class: "streifen", "data-k": "neu-karte" }, h("span", { class: "dehn" }, h("strong", null, "Neu: "), "Halte ein Fach oder eine Vorlesung gedrückt oder tippe auf die drei Punkte."),
+    h("button", { type: "button", class: "rund", "data-k": "neu-weg", "aria-label": "Ausblenden", onclick: () => { ls.set("kt-neu", NEU_STAND); render(); } }, ic("x")));
 }
 
 /* Alles Fällige über alle Prüfungen */
@@ -149,13 +138,6 @@ function lernstandSichern() {
   document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
   toast("Lernstand gespeichert");
 }
-function lernstandKarte() {
-  const n = Object.keys(S.prog.fragen).length + Object.keys(S.prog.karten).length;
-  return h("section", { class: "blatt stapel", "data-k": "lernstand", style: "gap:8px" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Lernstand sichern"), h("span", { class: "klein leise" }, mehrzahl(n, "Eintrag", "Einträge"))),
-    h("p", { class: "klein leise", style: "margin:0" }, "Lädt deinen Lernstand, Verlauf, XP, Stempel und Bestwerte als Datei herunter. Gut vor der Klausurphase als Sicherung."),
-    knopf([ic("pfeil-u"), "Als Datei sichern"], lernstandSichern, "lernstand-sichern", "klein zweit"));
-}
 
 /* Karten andersherum (ab 5.90): Bei Wiederholungen zeigt etwa jede dritte geeignete Karte zuerst die Erklärung,
    du erinnerst den Begriff. Geeignet sind kurze Begriffe und Begriffsfragen („Was ist **Phonotaktik**?“) mit genau
@@ -204,7 +186,7 @@ function tagesfrageKarte() {
   const t = tagesfrageId(); if (!t) return null;
   const d = S.items[t.id].d, st = ls.get("kt-tagesfrage", null), fertig = st && st.tag === heuteKey() && st.id === t.id ? st : null;
   return h("section", { class: "blatt stapel tagesfrage " + fachKlasse(t.p) + (fertig ? (fertig.ok ? " ok" : " falsch") : ""), "data-k": "tagesfrage" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, "Frage des Tages · " + t.p.kurz),
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, t.p.kurz),
       h("span", { class: "marker" + (fertig && fertig.ok ? " gruen" : "") }, fertig ? (fertig.ok ? "+" + TAGESFRAGE_XP + " XP" : "morgen wieder") : "+" + TAGESFRAGE_XP + " XP")),
     inline(d.text, "div", "tf-text"),
     fertig ? h("div", { class: "stapel", style: "gap:4px" },

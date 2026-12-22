@@ -1,19 +1,20 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
 // Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
-const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "tag", "recap", "lernzettel", "suche"]);
+const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "faecher", "pruefung", "vorlesung", "tag", "recap", "lernzettel", "suche"]);
 const ansichtKey = (a) => JSON.stringify(a || {});
 const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
   const vorher = S.ansicht || {};
+  menueZu(); blattZu(true);
   if (!S.lektion && !S.ergebnis && !S.bildlaufAus) bildlaufMerken(); // während und nach einer Lektion gilt der Stand vom Start der Lektion
   S.bildlaufAus = false;
-  S.ansicht = { name, ...(extra || {}) }; ls.set("kt-ansicht5", S.ansicht);
+  S.ansicht = { ...(extra || {}), name }; ls.set("kt-ansicht5", S.ansicht);
   S.ergebnis = null; S.offen = {};
   // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.
-  const kachel = (pid) => () => pid && $app.querySelector('[data-k="p-' + pid + '"]'), kopf = () => $app.querySelector(".pkopf");
-  const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
-    : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
+  const kachel = (pid) => () => { const k = pid && $app.querySelector('[data-k="p-' + pid + '"]'); return k && k.closest(".fach-karte"); }, kopf = () => $app.querySelector(".pkopf");
+  const held = name === "pruefung" && vorher.name === "faecher" ? { alt: kachel(S.ansicht.pid), neu: kopf }
+    : vorher.name === "pruefung" && name === "faecher" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
   const ziel = BILDLAUF_ZURUECK.has(name) ? BILDLAUF[ansichtKey(S.ansicht)] || 0 : 0;
   wechsel(() => { render(); window.scrollTo(0, ziel); zurueckFalleSetzen(); }, held);
 }
@@ -21,14 +22,15 @@ function geh(name, extra) {
 // Auf Seiten mit Zurück-Knopf liegt ein Eintrag im Browser-Verlauf. Die Zurück-Geste des Systems (Safari-Wischen, Android-Zurück) drückt dann den
 // Zurück-Knopf der App, statt die Seite zu verlassen. Als App vom Home-Bildschirm (dort gibt es keine Geste) wischt man vom linken Rand nach rechts.
 let zurueckFalle = false;
-function zurueckFalleSetzen() { if (!zurueckFalle && document.querySelector("[data-k=zurueck]")) { try { history.pushState({ kt: 1 }, ""); zurueckFalle = true; } catch (e) {} } }
-window.addEventListener("popstate", () => { if (!zurueckFalle) return; zurueckFalle = false; const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); setTimeout(zurueckFalleSetzen, 80); });
+function zurueckFalleSetzen(immer) { if (!zurueckFalle && (immer || document.querySelector("[data-k=zurueck]"))) { try { history.pushState({ kt: 1 }, ""); zurueckFalle = true; } catch (e) {} } }
+window.addEventListener("popstate", () => { if (!zurueckFalle) return; zurueckFalle = false; zurueckEins(); setTimeout(() => zurueckFalleSetzen(), 80); });
+function zurueckEins() { if (MENUE) return menueZu(true); if (BLATT) return blattZu(); const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); }
 (() => {
   const app = (window.navigator && navigator.standalone) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
   let x0 = null, y0 = 0, t0 = 0;
   document.addEventListener("touchstart", (e) => { const t = e.touches[0]; x0 = app && e.touches.length === 1 && t.clientX < 28 ? t.clientX : null; y0 = t.clientY; t0 = Date.now(); }, { passive: true });
   document.addEventListener("touchend", (e) => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = Math.abs(t.clientY - y0); x0 = null;
-    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) { const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); } }, { passive: true });
+    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) zurueckEins(); }, { passive: true });
 })();
 // Bildschirmwechsel (ab 5.33): Mit View Transitions gleitet der neue Bildschirm herein und held (alt, neu) verwandelt
 // ein Element ins andere. Ohne View Transitions tauchen die Bausteine nacheinander auf (.auftritt in stil.css).
@@ -71,7 +73,7 @@ function render() {
   $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
   if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
   // Der Himmel nimmt die Farbe der offenen Prüfung an.
-  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "vorlesung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -79,6 +81,8 @@ function render() {
   else {
     const a = S.ansicht || {}, p = a.pid && pruefung(a.pid);
     if (a.name === "pruefung" && p) zeige(viewPruefung(p));
+    else if (a.name === "vorlesung" && p && S.einheiten[a.mid]) zeige(viewVorlesung(p, a.mid, a.nr));
+    else if (a.name === "faecher") zeige(viewFaecher());
     else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr, a.danach));
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
@@ -99,105 +103,156 @@ function render() {
     else if (a.name === "tag" && tagSichtbar()) zeige(viewTag());
     else zeige(viewStart());
   }
-  zeichneRahmen();
+  zeichneRahmen(); blattFuellen();
   if (S.levelUp && !S.klausur) zeigeLevelUp(); // nie mitten in Lektion (oben schon zurück) oder Test
-  if (fokus) { const el = $app.querySelector('[data-k="' + fokus + '"]'); if (el) el.focus({ preventScroll: true }); }
+  if (fokus && !MENUE && !BLATT) { const el = document.querySelector('[data-k="' + fokus + '"]'); if (el) el.focus({ preventScroll: true }); }
 }
+// Kopf und Reiter (ab 7.0): Hauptseiten haben einen großen Titel, Unterseiten wie in iOS links „Zurück“ und rechts die drei Punkte.
+// Beides legen die Seiten als erste Bausteine an (zurueck(), mehrKnopf(… "kopf-mehr")), hier wandern sie in die Kopfleiste.
+const HAUPTSEITEN = { start: () => (jetztStunde() < 5 ? "Gute Nacht" : jetztStunde() < 11 ? "Guten Morgen" : jetztStunde() < 18 ? "Hallo" : "Guten Abend") + (meinName() ? ", " + meinName().split(/\s+/)[0] : ""), faecher: () => "Deine Fächer", tag: () => "Mein Tag", ki: () => "KI-Chat", erfolge: () => "Ich" };
+const jetztStunde = () => new Date(jetzt()).getHours();
 function zeichneRahmen() {
-  const se = serieStand(), lg = lage(), a = (S.ansicht || {}).name;
+  const se = serieStand(), lg = lage(), a = (S.ansicht || {}).name || "start", haupt = HAUPTSEITEN[a];
+  const zur = $app.querySelector(":scope > .zurueck"), mehr = [...$app.querySelectorAll(":scope > .kopf-mehr")];
+  document.body.classList.toggle("unterseite", !haupt);
+  document.body.dataset.seite = a;
   $kopf.replaceChildren(h("div", { class: "innen" },
-    h("button", { class: "marke", "data-k": "marke", onclick: () => geh("start"), "aria-label": "Zur Startseite" }, logo(), h("span", null, "Klausurtrainer")),
+    haupt ? h("h1", { class: "kopf-titel" }, haupt()) : zur || h("button", { class: "zurueck", onclick: () => geh("start") }, ic("chevron-l"), "Start"),
     h("div", { class: "status" },
-      h("button", { class: "pille serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
-      h("button", { class: "pille xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, ic("blitz"), lg.heute + "/" + lg.ziel))));
-  // ab 5.66: „Mein Tag“ als eigener Reiter (Fabian: „Mein Tag als eigenen Reiter für mich“), nur wo Mein Tag sichtbar ist
+      h("div", { class: "stand-pille" + (lg.heute >= lg.ziel ? " voll" : ""), style: "--anteil:" + Math.round(100 * Math.min(1, lg.ziel ? lg.heute / lg.ziel : 0)) + "%" },
+        h("button", { class: "serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
+        h("button", { class: "xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, lg.heute + "/" + lg.ziel)),
+      mehr)));
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "buch", ["start", "pruefung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])], meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null, ["erfolge", "Erfolge", "pokal", ["erfolge"]], ["freunde", "Freunde", "freunde", ["freunde"]], ["profil", "Profil", "person", ["profil"]]].filter(Boolean);
+  const reiter = [["start", "Lernen", "hut", ["start"]],
+    ["faecher", "Fächer", "buch", ["faecher", "pruefung", "vorlesung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
+    meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null,
+    ["erfolge", "Ich", "person", ["erfolge", "freunde", "profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
-  const aktiv = (reiter.find(([, , , namen]) => namen.includes(a || "start")) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
-  $tabs.replaceChildren(h("div", { class: "innen" + (reiter.length > 4 ? " fuenf" : "") + (reiter.length > 5 ? " sechs" : ""), style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) =>
-    h("button", { class: "tab" + (gewechselt && ziel === aktiv && !S.ergebnis ? " neu" : ""), "data-k": "nav-" + ziel, "aria-current": namen.includes(a || "start") && !S.ergebnis ? "page" : null, onclick: () => geh(ziel) },
-      namen.includes(a || "start") && !S.ergebnis ? h("span", { class: "tab-pille", "aria-hidden": "true" }) : null, ic(icon), text))));
+  const aktiv = (reiter.find(([, , , namen]) => namen.includes(a)) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
+  $tabs.replaceChildren(h("div", { class: "innen", style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) => { const an = namen.includes(a) && !S.ergebnis;
+    return h("button", { class: "tab" + (gewechselt && ziel === aktiv && !S.ergebnis ? " neu" : ""), "data-k": "nav-" + ziel, "aria-current": an ? "page" : null, onclick: () => (an && a === ziel ? window.scrollTo({ top: 0, behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth" }) : geh(ziel)) },
+      an ? h("span", { class: "tab-pille", "aria-hidden": "true" }) : null, ic(icon), h("span", null, text)); })));
 }
 const fachKlasse = (p) => "fach-" + p.id;
+const FACH_ICON = { bwa: "hut", fd1: "buch", fw1: "chat", g1: "rechner" };
+const fachIcon = (p) => FACH_ICON[p.id] || "heft";
 // Verständliche Namen: Abkürzungen wie FD1 oder FW1 erscheinen nie allein, nur neben dem ausgeschriebenen Namen.
 const pruefName = (p) => p.kurz;
-function ring(wert, ziel, gross) {
-  const r = 26, u = 2 * Math.PI * r, anteil = Math.min(1, ziel ? wert / ziel : 0);
-  return h("div", { class: "ring" + (anteil >= 1 ? " voll" : ""), "data-k": "ziel-ring", role: "img", "aria-label": wert + " von " + ziel + " XP" },
-    s("svg", { viewBox: "0 0 64 64" }, s("circle", { class: "spur", cx: 32, cy: 32, r }), s("circle", { class: "wert", cx: 32, cy: 32, r, "stroke-dasharray": u.toFixed(1), "stroke-dashoffset": (u * (1 - anteil)).toFixed(1) })),
-    h("div", { class: "mitte" }, anteil >= 1 ? ic("check") : wert));
+// Ring um eine Zahl oder ein Häkchen (Vorlesungen, Tagesziel)
+function ring(anteil, mitte, cls) {
+  const r = 27, u = 2 * Math.PI * r, w = Math.max(0, Math.min(1, anteil || 0));
+  return h("span", { class: "ring " + (cls || "") + (w >= 1 ? " voll" : ""), "aria-hidden": "true" },
+    s("svg", { viewBox: "0 0 60 60" }, s("circle", { class: "spur", cx: 30, cy: 30, r }), w > 0 ? s("circle", { class: "wert", cx: 30, cy: 30, r, "stroke-dasharray": u.toFixed(1), "stroke-dashoffset": (u * (1 - w)).toFixed(1) }) : null),
+    h("span", { class: "mitte" }, mitte));
 }
 const leiste = (anteil, cls) => { const el = h("div", { class: "leiste " + (cls || "") }, h("i")); el.firstChild.style.width = Math.round(Math.min(1, anteil) * 100) + "%"; return el; };
 
-/* ---------- Start ---------- */
+/* ---------- Lernen (Startseite): was jetzt dran ist und der Lernweg des Fachs, sonst nichts ---------- */
 function ziel() { // Was als Nächstes dran ist: [Prüfung, Art, Lektion]
   const p = aktivePruefung(); if (!p) return null;
   const st = standPruefung(p), next = naechsteLektion(p, ls.get("kt-mid", null));
   return { p, st, next };
 }
 function starteWiederholen(p) { starteLektion({ pid: p.id, titel: "Wiederholen", art: "wdh", schritte: wiederholSchritte(p), unter: p.kurz }); }
-function viewStart() {
-  const out = [], z = ziel(), lg = lage(), se = serieStand(), a = aktiveKlausur();
-  if (a) out.push(h("div", { class: "blatt banner" },
-    h("div", { class: "dehn stapel", style: "flex:1 1 200px;gap:2px" }, h("strong", null, "Angefangener Test"), h("span", { class: "klein leise" }, pruefung(a.pid).kurz + " · Aufgabe " + (a.idx + 1) + " von " + a.items.length)),
-    knopf("Fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "klein"),
-    knopf("Verwerfen", () => { ls.del("kt-aktiv"); render(); }, "test-weg", "klein zweit")));
-  const neu = lg.xp === 0, geschafft = lg.heute >= lg.ziel;
-  const kopfzeile = mitName(neu ? "Los geht's!" : geschafft ? "Tagesziel geschafft!" : se.heuteOk ? "Läuft bei dir." : se.serie > 0 ? "Halte deine Serie!" : "Bereit für heute?");
-  const unterzeile = neu ? "Starte mit einer kurzen Lektion." : geschafft ? "Alles ab jetzt ist Bonus." : se.heuteOk ? "Noch " + (lg.ziel - lg.heute) + " XP bis zum Tagesziel." : se.serie > 0 ? "Eine Lektion reicht." : "Kurz anfangen ist besser als lange planen.";
-  const cta = [];
-  out.push(klausurTagKarte()); // ab 6.03: Vortag und Klausurtag ganz oben
-  out.push(nameKarte(), sichtHinweis()); // ab 5.70 (Fabian): Mein Tag nur im eigenen Reiter, nicht mehr beim Lernen
-  if (z) {
-    const { p, st, next } = z;
-    if (st.faellig > 0) cta.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig + " fällig")], () => starteWiederholen(p), "wdh-start", "gross breit"));
-    if (next) cta.push(h("div", { class: "stapel", style: "gap:5px" },
-      knopf(st.faellig > 0 ? "Weiter im Lernpfad" : neu ? "Erste Lektion starten" : "Weiterlernen", () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", "gross breit " + (st.faellig > 0 ? "zweit" : "")),
-      h("span", { class: "mini leise", style: "text-align:center" }, p.kurz + " · Vorlesung " + next.E.nr + ": " + next.E.titel + " · " + next.l.titel)));
-    if (!st.faellig && !next) cta.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gross breit"));
-    const af = allesFaellig(); // ab 5.76: Fälliges aus mehreren Prüfungen gemischt
-    if (af.je.length > 1) cta.push(knopf([ic("wdh"), "Alles Fällige mischen", h("span", { class: "marker" }, af.n)], () => starteAllesFaellig(p.id), "alles-faellig", "breit zweit"));
-  }
-  out.push(h("section", { class: "blatt heute" },
-    figur(geschafft ? "jubel" : !se.heuteOk && se.serie > 0 ? "mut" : "froh"),
-    h("div", { class: "stapel", style: "gap:4px" }, h("h1", null, kopfzeile), h("p", { class: "leise" }, unterzeile)),
-    h("div", { class: "unten" },
-      h("div", { class: "zielzeile" }, ring(lg.heute, lg.ziel),
-        h("div", { class: "stapel dehn", style: "gap:2px" },
-          h("span", { class: "fett" }, lg.heute + " von " + lg.ziel + " XP heute"),
-          h("span", { class: "klein leise" }, [ic("flamme"), " ", mehrzahl(se.serie, "Tag", "Tage") + " Serie", se.joker ? [" · ", ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")] : null]))),
-      cta)));
-  out.push(fokusPauseKarte(), heuteDranKarte(), tagesfrageKarte(), neuKarte()); // ab 5.84 Tagespensum aller Prüfungen; ab 5.76 Neu-Karte nach dem großen Knopf
-  // Woche
-  const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt);
-  out.push(h("section", { class: "blatt flach" }, h("div", { class: "woche", "data-k": "woche" }, ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => {
-    const d = tagDanach(montag, i), ok = se.ok.has(d), eis = !!se.eis[d];
-    return h("div", { class: "wtag" + (ok ? " ok" : eis ? " eis" : "") + (d === heute ? " heute" : ""), title: ok ? tagSumme(d) + " XP" : eis ? "Joker eingesetzt" : "" }, h("div", { class: "punkt" }, ok ? ic("flamme") : eis ? ic("schnee") : null), name);
-  }))));
-  // Tagesaufgabe
-  const q = questHeute();
-  out.push(h("section", { class: "blatt flach quest" + (q.fertig ? " fertig" : ""), "data-k": "quest" },
-    h("div", { class: "ic-box" }, ic(q.fertig ? "check" : q.icon)),
-    h("div", { class: "stapel dehn", style: "gap:5px;flex:1" },
-      h("div", { class: "zeile", style: "justify-content:space-between;gap:6px" }, h("span", { class: "fett" }, "Tagesaufgabe: " + q.text), h("span", { class: "marker" + (q.fertig ? " gruen" : "") }, q.fertig ? "erledigt" : "+" + XP.quest + " XP")),
-      leiste(q.wert / q.ziel, q.fertig ? "gruen" : ""))));
-  // Prüfungen
-  const ps = (S.index.pruefungen || []).slice().sort((x, y) => x.datum.localeCompare(y.datum));
-  out.push(h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("span", { class: "label" }, "Deine Prüfungen"),
-    h("div", { class: "such-gruppe" }, fokusKnopf(), h("button", { class: "such-knopf", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen"))), h("div", { class: "hefte" }, ps.map((p) => {
-    const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0;
-    const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit" });
-    return h("button", { class: "heft " + fachKlasse(p), "data-k": "p-" + p.id, onclick: () => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id }); } },
-      h("div", { class: "etikett" }, h("span", { class: "name" }, p.titel + (p.code ? " (" + p.code + ")" : "")), h("div", { class: "zeile2" }, p.ohneKlausur ? h("span", null, "ohne Klausur") : [h("span", null, d), h("span", { class: "fett" }, bisText(p.datum))])),
-      h("div", { class: "fuss" }, hat ? [leiste(st.anteil), proz(st.ok, st.n) + " %", st.faellig ? h("span", { class: "marker" }, st.faellig + " fällig") : null] : "Noch kein Stoff"));
-  }))));
-  if (S.cloud && !S.nutzer) out.push(kontoBox());
-  out.push(fuss());
-  return out;
+const zumFach = (p, reiter) => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id, ...(reiter ? { reiter } : {}) }); };
+const weiterImFach = (p) => { const n = naechsteLektion(p, ls.get("kt-mid", null)); if (n) { ls.set("kt-pid", p.id); ls.set("kt-mid", n.E.mid); startePfadLektion(p, n.E, n.l); } };
+const lerntFaecher = () => (S.index.pruefungen || []).filter((p) => modsVon(p).length && standPruefung(p).lekt > 0);
+function fachMenue(p) { // Drei Punkte oder langes Drücken auf einem Fach
+  const st = standPruefung(p), next = naechsteLektion(p, ls.get("kt-mid", null));
+  return [next ? { t: "Weiterlernen", ic: "pfeil-r", k: "fm-weiter", los: () => weiterImFach(p) } : null,
+    st.faellig ? { t: "Wiederholen", sub: st.faellig + " fällig", ic: "wdh", k: "fm-wdh", los: () => starteWiederholen(p) } : null,
+    { t: "Lernzettel", ic: "buch", k: "fm-lernzettel", los: () => geh("lernzettel", { pid: p.id }) },
+    st.fGesamt ? { t: p.klausur ? "Probeklausur" : "Test", ic: "medaille", k: "fm-test", los: () => geh("test", { pid: p.id }) } : null, "-",
+    { t: "Üben und Spiele", ic: "ziel", k: "fm-ueben", los: () => zumFach(p, "ueben") }, { t: "Plan", ic: "kalender", k: "fm-plan", los: () => zumFach(p, "plan") }];
 }
+function viewStart() {
+  const out = [], z = ziel(), a = aktiveKlausur(), af = allesFaellig();
+  out.push(mehrKnopf("start-mehr", null, () => [
+    { t: "Im Stoff suchen", ic: "lupe", k: "suche", los: () => geh("suche") },
+    fokusStand() ? null : { t: "Fokus " + FOKUS_MIN + (fokusRundenHeute() ? " · " + fokusRundenHeute() + "×" : ""), sub: FOKUS_MIN + " Minuten am Stück lernen", ic: "uhr", k: "fokus-start", los: () => fokusStart() },
+    af.je.length > 1 ? { t: "Alles Fällige mischen", sub: af.n + " aus " + af.je.length + " Fächern", ic: "wdh", k: "alles-faellig", los: () => starteAllesFaellig(z && z.p.id) } : null], "kopf-mehr"));
+  if (a) out.push(h("div", { class: "streifen" }, h("span", { class: "dehn" }, h("strong", null, "Angefangener Test"), h("small", null, pruefung(a.pid).kurz + " · Aufgabe " + (a.idx + 1) + " von " + a.items.length)),
+    knopf("Fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "klein"),
+    mehrKnopf("test-mehr", "Angefangener Test", [{ t: "Verwerfen", ic: "muell", rot: true, k: "test-weg", los: () => { ls.del("kt-aktiv"); render(); toast("Test verworfen", { t: "Rückgängig", los: () => { ls.set("kt-aktiv", a); render(); } }); } }])));
+  out.push(klausurTagKarte()); // ab 6.03: Vortag und Klausurtag ganz oben
+  out.push(nameKarte(), sichtHinweis(), fokusPauseKarte());
+  if (S.speicherFehler) out.push(h("p", { class: "klein fehler" }, "Speichern online hat nicht geklappt (" + S.speicherFehler + "). Dein Stand bleibt in diesem Browser."));
+  if (z) out.push(heldKarte(z));
+  out.push(neuKarte(), tagesfrageZeile());
+  const rechts = [z && z.next ? lernweg(z) : null, S.cloud && !S.nutzer ? kontoBox() : null].filter(Boolean);
+  const kopf = out.shift(); // die drei Punkte wandern in die Kopfleiste
+  return [kopf, h("div", { class: "spalten" + (rechts.length ? "" : " eine") }, h("div", { class: "spalte" }, out), rechts.length ? h("div", { class: "spalte" }, rechts) : null)]; // am PC nebeneinander
+}
+function heldKarte({ p, st, next }) {
+  const faecher = lerntFaecher(), tage = p.ohneKlausur ? null : tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
+  const knoepfe = [];
+  if (st.faellig > 0) knoepfe.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig)], () => starteWiederholen(p), "wdh-start", "gold gross breit"));
+  if (next) knoepfe.push(knopf([knoepfe.length ? "Weiter im Lernweg" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", knoepfe.length ? "durchsichtig breit" : "gold gross breit"));
+  if (!knoepfe.length) knoepfe.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gold gross breit"));
+  const karte = h("section", { class: "held " + fachKlasse(p), "data-k": "held" },
+    h("h2", null, p.kurz),
+    h("div", { class: "held-oben" }, h("p", { class: "dehn" }, next ? ["Vorlesung " + next.E.nr, h("br"), next.l.titel] : st.faellig ? "Nur noch wiederholen" : "Alles geschafft"),
+      heldBild(), tage != null && tage >= 0 ? h("div", { class: "held-tage" }, h("strong", null, tage === 0 ? "heute" : tage), tage === 0 ? "Klausur" : tage === 1 ? "Tag" : "Tage") : null),
+    h("div", { class: "held-knoepfe" }, knoepfe),
+    faecher.length > 1 ? h("button", { type: "button", class: "held-wechsel", "data-k": "fach-wechseln", "aria-haspopup": "menu", onclick: (ev) => menue(ev.currentTarget, "Was lernst du gerade?", faecher.map((f) => ({ t: f.kurz, an: f.id === p.id, k: "wechsel-" + f.id, los: () => { ls.set("kt-pid", f.id); render(); } }))) }, "Fach wechseln") : null);
+  return halten(karte, p.kurz, () => fachMenue(p));
+}
+// Zeichnung aus Geminis Entwurf: Heft mit Trieb
+const heldBild = () => s("svg", { class: "held-bild", viewBox: "0 0 100 100", "aria-hidden": "true" },
+  s("rect", { x: 20, y: 34, width: 52, height: 46, rx: 9, fill: "#FBF7F0" }), s("rect", { x: 20, y: 34, width: 10, height: 46, rx: 5, fill: "#E6AE3F" }),
+  s("path", { d: "M38 49h24M38 59h19", stroke: "#C8C1B4", "stroke-width": 3.5, "stroke-linecap": "round" }), s("path", { d: "M38 69h14", stroke: "#DF7A47", "stroke-width": 3.5, "stroke-linecap": "round" }),
+  s("path", { d: "M62 34C62 21 71 14 82 14C82 26 74 34 62 34Z", fill: "#75B58B" }), s("path", { d: "M62 34C62 24 55 18 46 18C46 28 53 34 62 34Z", fill: "#A3D3B3" }));
+function tagesfrageZeile() { // Frage des Tages als eine Zeile, die Frage selbst im Blatt; beantwortet verschwindet sie bis morgen
+  const t = tagesfrageId(); if (!t) return null;
+  const st = ls.get("kt-tagesfrage", null); if (st && st.tag === heuteKey() && st.id === t.id) return null;
+  return liste(zeile({ ic: "stern", farbe: "gold", t: "Frage des Tages", wert: "+" + TAGESFRAGE_XP + " XP", k: "tagesfrage-auf", los: () => blattAuf({ titel: "Frage des Tages", k: "tagesfrage-blatt", inhalt: () => tagesfrageKarte() }) }));
+}
+// Lernweg: höchstens vier Vorlesungen rund um die nächste, der Rest steht auf der Fachseite
+function lernweg({ p, next }) {
+  const alle = S.einheiten[next.E.mid].filter((E) => E.lektionen.length), i = Math.max(0, alle.findIndex((E) => E.nr === next.E.nr)), ab = Math.max(0, Math.min(i - 1, alle.length - 4));
+  return h("section", { class: "abschnitt " + fachKlasse(p) },
+    kopfzeile("Dein Lernweg", h("button", { type: "button", class: "text-knopf klein", "data-k": "lernweg-alle", onclick: () => { ls.set("kt-mid", next.E.mid); zumFach(p, "vl"); } }, "Alle " + alle.length)),
+    h("div", { class: "weg" }, alle.slice(ab, ab + 4).map((E) => vorlesungZeile(p, E, E.nr === next.E.nr))));
+}
+function vorlesungMenue(p, E) {
+  const ue = { pid: p.id, mid: E.mid, nr: E.nr }, next = E.lektionen.find((l) => !lektFertig(E, l)), pdf = E.v.pdf && E.v.pdf.length && tagSichtbar();
+  return [next ? { t: "Weiterlernen", sub: next.titel, ic: "pfeil-r", k: "vm-weiter", los: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, next); } } : null,
+    E.v.recap ? { t: "Zusammenfassung", ic: "buch", k: "vm-recap", los: () => { S.opt.mitlesen = false; ls.set("kt-opt", S.opt); geh("recap", ue); } } : null,
+    pdf || (E.v.mitlesen && E.v.mitlesen.length) ? { t: "Folien", ic: "heft", k: "vm-folien", los: () => { S.opt.mitlesen = true; ls.set("kt-opt", S.opt); geh("recap", ue); } } : null, "-",
+    einstufungMoeglich(E) ? { t: "Kann ich schon", sub: "Kurz testen und abhaken", ic: "check", k: "einstufen-" + E.mid + "-" + E.nr, los: () => starteEinstufung(p, E) } : null,
+    kiSichtbar() ? { t: "Mit der KI üben", ic: "chat", k: "vm-ki", los: () => kiUeben(p, E.mid, E.nr) } : null];
+}
+function vorlesungZeile(p, E, aktuell) {
+  const se = standEinheit(E), leer = !E.lektionen.length, fertig = !leer && se.fertig === se.lektionen;
+  const el = h("div", { class: "einheit weg-zeile" + (aktuell ? " aktuell" : "") + (fertig ? " fertig" : ""), "data-k": "einheit-" + E.mid + "-" + E.nr },
+    h("button", { type: "button", class: "weg-knopf", "data-k": "vl-" + E.mid + "-" + E.nr, onclick: () => { ls.set("kt-pid", p.id); geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }); } },
+      ring(leer ? 0 : se.fertig / se.lektionen, fertig ? ic("check") : E.nr),
+      h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? proz(se.ok, se.n) + " % sicher" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
+    leer ? null : mehrKnopf("vlm-" + E.mid + "-" + E.nr, "Vorlesung " + E.nr, () => vorlesungMenue(p, E)));
+  return leer ? el : halten(el, "Vorlesung " + E.nr, () => vorlesungMenue(p, E));
+}
+
+/* ---------- Fächer ---------- */
+function viewFaecher() {
+  const ps = (S.index.pruefungen || []).slice().sort((x, y) => (x.ohneKlausur ? 1 : 0) - (y.ohneKlausur ? 1 : 0) || x.datum.localeCompare(y.datum));
+  return [h("button", { type: "button", class: "suchfeld", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen"),
+    h("div", { class: "faecher" }, ps.map((p) => {
+      const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, plan = hat && klausurPlan(p), pensum = plan && plan.phase === "lernen" ? plan : null;
+      const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { day: "numeric", month: "long" });
+      const el = h("div", { class: "fach-karte " + fachKlasse(p) },
+        h("button", { type: "button", class: "fach-knopf", "data-k": "p-" + p.id, onclick: () => zumFach(p) },
+          h("span", { class: "fach-ic" }, ic(fachIcon(p))),
+          h("span", { class: "zl-mitte" }, h("span", { class: "fach-name" }, p.kurz), h("span", { class: "zl-sub" }, p.ohneKlausur ? "ohne Klausur" : "Klausur " + d),
+            hat ? leiste(st.anteil, "fach") : h("span", { class: "zl-sub" }, "Noch kein Stoff"),
+            hat && (pensum || st.faellig) ? h("span", { class: "fach-heute", "data-k": "heute-" + p.id }, pensum ? h("span", null, pensum.geschafft ? "Heute geschafft" : "Heute " + Math.min(pensum.heuteFertig, pensum.proTag) + " von " + pensum.proTag) : null, st.faellig ? h("span", null, st.faellig + " fällig") : null) : null)),
+        hat ? h("div", { class: "fach-rechts" }, h("span", { class: "fach-proz" }, proz(st.ok, st.n) + " %"), mehrKnopf("fach-mehr-" + p.id, p.kurz, () => fachMenue(p))) : null);
+      return hat ? halten(el, p.kurz, () => fachMenue(p)) : el;
+    }))];
+}
+
 function fuss() {
-  const text = { konto: "Gespeichert in deinem Claude-Konto.", google: "Online gespeichert, auf allen Geräten mit deiner Anmeldung gleich.", laedt: "Lernstand wird geladen …", browser: IN_CLAUDE || !S.cloud ? "Gespeichert in diesem Browser." : "Ohne Anmeldung nur in diesem Browser gespeichert." }[S.speicher] || "";
+  const text = { konto: "Gespeichert in deinem Claude-Konto.", google: "Online gespeichert.", laedt: "Lernstand wird geladen …", browser: IN_CLAUDE || !S.cloud ? "Gespeichert in diesem Browser." : "Ohne Anmeldung nur in diesem Browser gespeichert." }[S.speicher] || "";
   return h("div", { class: "fuss-info" }, h("span", null, text),
     S.speicherFehler ? h("span", { class: "fehler" }, "Speichern online hat nicht geklappt (" + S.speicherFehler + "). Dein Stand bleibt in diesem Browser.") : null,
     h("span", null, "Stand " + S.index.stand.split("-").reverse().join(".")));
@@ -227,90 +282,90 @@ function kontoBox() {
     inApp, fehler);
 }
 
-/* ---------- Prüfungsseite mit Lernpfad ---------- */
+/* ---------- Ein Fach: Vorlesungen, Üben, Plan ---------- */
 const LEKT_ICON = { recap: "buch", karten: "karten", fragen: "ziel", wf: "wf", abschluss: "pokal" };
 const lektText = (l) => ({
-  recap: "Das Wichtigste der Vorlesung auf einen Blick.",
-  karten: mehrzahl(l.ids.length, "Karte", "Karten") + ". Erst erinnern, dann aufdecken.",
-  fragen: mehrzahl(l.ids.length, "Aufgabe", "Aufgaben") + " mit Fallbeispielen und Abgrenzungen.",
-  wf: mehrzahl(l.ids.length, "Aussage", "Aussagen") + ". Stimmt das oder nicht?",
-  abschluss: "Bis zu 10 gemischte Aufgaben aus dieser Vorlesung.",
+  recap: "Das Wichtigste auf einen Blick",
+  karten: mehrzahl(l.ids.length, "Karte", "Karten"),
+  fragen: mehrzahl(l.ids.length, "Aufgabe", "Aufgaben"),
+  wf: mehrzahl(l.ids.length, "Aussage", "Aussagen"),
+  abschluss: "Bis zu 10 gemischte Aufgaben",
 })[l.typ];
-const VERSATZ = [0, 46, 72, 46, 0, -46, -72, -46];
+const lernSchalter = () => [ // Einstellungen zum Lernweg, in den Menüs von Fach und Vorlesung
+  { t: "Zusammenfassung zuerst", sub: "Vor den Fragen lesen", an: vorlesenAn(), k: "opt-vorlesen", los: () => { setzeOpt({ vorlesen: !vorlesenAn() }); } },
+  { t: "Karteikarten zeigen", an: kartenAn(), k: "opt-karten", los: () => { S.opt.karten = !kartenAn(); einheitenNeuBauen(); setzeOpt({}); } }];
+const FACH_REITER = [["vl", "Vorlesungen"], ["ueben", "Üben"], ["plan", "Plan"]];
 function viewPruefung(p) {
-  const out = [], ms = modsVon(p), st = standPruefung(p);
-  out.push(zurueck("Start", () => geh("start")));
-  const kopf = h("section", { class: "pkopf " + fachKlasse(p) },
-    h("div", { class: "titelzeile" }, h("div", { class: "stapel", style: "gap:2px;flex:1 1 auto" }, h("span", { class: "label" }, (p.code || p.kurz) + " · " + p.art), h("h1", null, p.titel)),
-      h("span", { class: "marker leer" }, ic("kalender"), p.ohneKlausur ? "ohne Klausur" : bisText(p.datum))),
-    st.n ? h("div", { class: "zeile", style: "gap:10px;flex-wrap:nowrap" }, h("div", { class: "dehn" }, leiste(st.anteil, "fach")), h("span", { class: "klein leise", style: "white-space:nowrap" }, st.ok + " von " + st.n + " sicher")) : null);
-  out.push(kopf);
-  if (!ms.length || !st.lekt) { out.push(h("div", { class: "blatt" }, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff."))); out.push(infoBox(p)); return out; }
-  const aktion = (icon, titel, sub, onclick, k, mehr) => h("button", { class: "aktion " + ((mehr && mehr.cls) || ""), "data-k": k, onclick, disabled: mehr && mehr.aus }, ic(icon), h("strong", null, titel), h("span", { class: "mini leise" }, sub));
-  out.push(h("section", { class: "aktionen " + fachKlasse(p) },
-    aktion("wdh", "Wiederholen", st.faellig ? st.faellig + " fällig" : "nichts fällig", () => starteWiederholen(p), "wdh", { cls: st.faellig ? "dringend" : "", aus: !st.faellig }),
-    aktion("medaille", p.klausur ? "Probeklausur" : "Test", p.klausur ? "wie in der Klausur" : "20 gemischte Aufgaben" + (testZeitWahl(p) ? " · " + testZeitWahl(p) + " Min." : ""), () => geh("test", { pid: p.id }), "test", { aus: !st.fGesamt }),
-    aktion("stift", "Frei üben", "selbst auswählen", () => geh("ueben", { pid: p.id }), "ueben")));
-  out.push(planKarte(p), baustellenKarte(p), merkKarte(p), wissenKarte(p)); // ab 5.74, Merkliste ab 6.12, Wissenslandkarte ab 5.97
-  // ab 5.83: Lernzettel und die Spiele als zweite Reihe Aktionen (vorher Knöpfe, die am Handy umbrachen)
-  const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)];
-  if (ms.length > 1) { // Spiele getrennt nach Teil (Sb1, Sb2) oder beide
-    const wahl = spielTeil(p);
-    out.push(h("div", { class: "segment teile3", role: "group", "aria-label": "Teil für die Spiele" }, [["", "Beide Teile"], ...ms.map((m) => [m.id, teilName(m, true)])].map(([id, name]) =>
-      h("button", { "data-k": "spielteil-" + (id || "beide"), "aria-pressed": id === wahl ? "true" : "false", onclick: () => { setzeSpielTeil(p, id); render(); } }, h("span", null, name)))));
-  }
-  out.push(h("section", { class: "aktionen zweite vier " + fachKlasse(p) },
-    aktion("buch", "Lernzettel", "alles auf einer Seite", () => geh("lernzettel", { pid: p.id }), "lernzettel"),
-    blitzPool(p).length >= 5 ? aktion("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 s wahr oder falsch", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
-    sprintPool(p).length >= 5 ? aktion("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Begriffe zuordnen", () => geh("sprint", { pid: p.id }), "sprint-start") : null, // ab 5.79
-    leiterPool(p).length >= LEITER_STUFEN ? aktion("pokal", "Wissensleiter", leiterRekorde()[spielKey(p)] ? "Bestwert Stufe " + leiterRekorde()[spielKey(p)] : "10 Stufen, ein Joker", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
-    felderSaetze(p).length ? aktion("ziel", "Feldermodell", "V1, V2, VL und Probe", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null)); // ab 6.07
-  // Lernpfad
-  let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
-  if (ms.length > 1) out.push(h("div", { class: "segment raster teile", role: "group", "aria-label": "Teil" }, ms.map((m) =>
-    h("button", { "data-k": "tab-" + m.id, "aria-pressed": m.id === mid ? "true" : "false", onclick: () => { ls.set("kt-mid", m.id); S.offen = {}; render(); } },
-      h("span", null, teilName(m, true)), m.code ? h("small", null, m.code) : null))));
-  out.push(h("div", { class: "pfad-opt" },
-    h("label", null, h("span", null, "Zusammenfassung vor den Fragen lesen"), schalter(vorlesenAn(), () => { setzeOpt({ vorlesen: !vorlesenAn() }); }, "opt-vorlesen", "Zusammenfassung vor den Fragen lesen")),
-    h("label", null, h("span", null, "Karteikarten im Lernpfad zeigen"), schalter(kartenAn(), () => { S.opt.karten = !kartenAn(); einheitenNeuBauen(); setzeOpt({}); }, "opt-karten", "Karteikarten im Lernpfad zeigen"))));
-  const next = naechsteLektion(p, mid), nextKey = next && next.E.mid === mid ? lektKey(next.E.mid, next.E.nr, next.l.lid) : null;
-  // Ab 5.56 (Fabian: zu viel Scrollen bis zur letzten Vorlesung): Sprung zur neuesten Vorlesung mit Stoff
-  const neueste = [...S.einheiten[mid]].reverse().find((E) => E.lektionen.length);
-  if (neueste && S.einheiten[mid].length > 2) out.push(knopf([ic("pfeil-u"), "Zur neuesten Vorlesung (" + neueste.nr + ")"], () => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + neueste.nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); }, "zur-neuesten", "klein zweit breit"));
-  // Sprung zu jeder Vorlesung (die Seite ist mit zehn Vorlesungen viele Bildschirme lang)
-  const zuEinheit = (nr) => { const el = $app.querySelector('[data-k="einheit-' + mid + '-' + nr + '"]'); if (el) el.scrollIntoView({ behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth", block: "start" }); };
-  if (S.einheiten[mid].length > 3) out.push(h("div", { class: "vl-sprung", role: "group", "aria-label": "Zur Vorlesung springen" }, h("span", { class: "mini leise" }, "Vorlesung"),
-    S.einheiten[mid].filter((E) => E.lektionen.length).map((E) => h("button", { class: "chip", "data-k": "spring-" + E.nr, "aria-label": "Zu Vorlesung " + E.nr + ": " + E.titel, onclick: () => zuEinheit(E.nr) }, E.nr))));
-  for (const E of S.einheiten[mid]) {
-    const se = standEinheit(E);
-    const kopfE = h("div", { class: "einheit-kopf" }, h("span", { class: "nr" }, pad(E.nr)),
-      h("div", { class: "dehn" }, h("h2", null, E.titel), h("span", { class: "sub" }, E.lektionen.length ? se.fertig + " von " + se.lektionen + " Lektionen" + (se.n ? " · " + proz(se.ok, se.n) + " % sicher" : "") + (E.v.auto ? " · automatisch erstellt" : "") : "Noch kein Stoff"),
-        einstufungMoeglich(E) ? h("button", { class: "text-knopf mini einst-knopf", "data-k": "einstufen-" + E.mid + "-" + E.nr, onclick: () => starteEinstufung(p, E) }, "Kann ich schon? Kurz testen") : null),
-      E.v.recap ? h("button", { class: "recap-knopf", "data-k": "recap-" + E.mid + "-" + E.nr, onclick: () => geh("recap", { pid: p.id, mid: E.mid, nr: E.nr }) }, ic("buch"), "Recap") : null);
-    const pfad = h("div", { class: "pfad" }, E.lektionen.map((l, i) => {
-      const key = lektKey(E.mid, E.nr, l.lid), fertig = lektFertig(E, l), aktuell = key === nextKey, offen = S.offen.station === key;
-      const el = h("div", { class: "station-wrap", style: "--dx:" + (offen ? 0 : VERSATZ[(i + (E.nr % 2 ? 4 : 0)) % VERSATZ.length]) + "px" },
-        h("button", { class: "station " + (fertig ? "fertig" : aktuell ? "offen aktuell" : "offen"), "data-k": "st-" + E.mid + "-" + E.nr + "-" + l.lid, "aria-expanded": offen ? "true" : "false", "aria-label": l.titel + (fertig ? ", geschafft" : ""),
-          onclick: () => { S.offen.station = offen ? null : key; render(); } },
-          aktuell && !offen ? h("span", { class: "start-fahne" }, "START") : null, ic(fertig ? "check" : LEKT_ICON[l.typ])),
-        h("span", { class: "station-name" }, l.titel));
-      if (offen) el.append(h("div", { class: "station-karte" }, h("h3", null, l.titel), h("p", { class: "klein" }, lektText(l)),
-        knopf(l.typ === "recap" ? "Lesen" : fertig ? "Nochmal üben" : "Los geht's", () => { S.offen = {}; startePfadLektion(p, E, l); }, "los", "breit")));
-      return el;
-    }));
-    // ab 6.11: komplett geschaffte Vorlesungen klappen ihren Pfad ein (kürzere Seite), ein Knopf klappt ihn wieder auf
-    const ganz = E.lektionen.length > 0 && se.fertig === se.lektionen, eKey = "e-" + E.mid + "-" + E.nr, zu = ganz && !S.offen[eKey];
-    if (ganz) kopfE.append(h("button", { class: "text-knopf mini einheit-auf", "data-k": "einheit-auf-" + E.mid + "-" + E.nr, "aria-expanded": zu ? "false" : "true",
-      onclick: () => { S.offen[eKey] = !S.offen[eKey]; render(); } }, ic(zu ? "pfeil-u" : "chevron-l"), zu ? "Pfad" : "Einklappen"));
-    out.push(h("section", { class: "einheit " + fachKlasse(p) + (zu ? " zu" : ""), "data-k": "einheit-" + mid + "-" + E.nr }, kopfE, E.lektionen.length && !zu ? pfad : null));
-  }
-  // Üben mit der KI (ab 5.29): fragt zuerst, was zuletzt falsch war; das Lernpaket für ChatGPT steht jetzt unter „Infos zur Prüfung“
-  if (kiSichtbar()) out.push(h("div", { class: "stapel" }, knopf([ic("chat"), "Mit der KI üben"], () => kiUeben(p, ms.length > 1 ? mid : null), "ki-ueben", "breit"),
-    h("p", { class: "mini leise" }, "Die KI fragt zuerst, was du zuletzt falsch hattest, und zählt es in deinen Lernstand.")));
-  // Offene Fragen (ab 5.52): selbst formulieren; mit Anmeldung prüft die KI, sonst vergleicht man selbst (ab 6.35)
-  if (offenPool(p).length) out.push(h("div", { class: "stapel" }, knopf([ic("stift"), "Offene Fragen üben"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "offen-start", "zweit breit")));
-  out.push(infoBox(p));
+  const ms = modsVon(p), st = standPruefung(p), hat = ms.length && st.lekt;
+  S.fachReiter = S.fachReiter || {};
+  const reiter = (S.ansicht && S.ansicht.name === "pruefung" && S.ansicht.reiter) || S.fachReiter[p.id] || "vl"; S.fachReiter[p.id] = reiter;
+  const out = [zurueck("Fächer", () => geh("faecher"))];
+  out.push(mehrKnopf("fach-mehr", p.kurz, () => [
+    hat ? { t: "Lernzettel", ic: "buch", k: "fm-lernzettel", los: () => geh("lernzettel", { pid: p.id }) } : null,
+    { t: "Infos zur Prüfung", ic: "info", k: "infos", los: () => infoBlatt(p) },
+    hat && !p.ohneKlausur ? { t: "Lernplan in den Kalender", ic: "kalender", k: "plan-kalender", los: () => planKalender(p) } : null, "-",
+    hat ? lernSchalter() : null, "-",
+    hat ? [{ t: "Lernpaket für ChatGPT", ic: "teilen", k: "lernpaket", los: () => lernpaketTeilen(p) }, { t: "Karten für Anki", ic: "karten", k: "anki-export", los: () => ankiTeilen(p) }, "-", // ab 6.06
+      { t: "Lernstand zurücksetzen", ic: "muell", rot: true, k: "reset", los: () => resetBlatt(p) }] : null], "kopf-mehr"));
+  out.push(h("section", { class: "pkopf " + fachKlasse(p) }, h("span", { class: "fach-ic" }, ic(fachIcon(p))),
+    h("div", { class: "dehn" }, h("h1", null, p.titel), h("p", { class: "klein leise" }, [p.ohneKlausur ? "ohne Klausur" : "Klausur " + bisText(p.datum), st.n ? proz(st.ok, st.n) + " % sicher" : null].filter(Boolean).join(" · ")))));
+  if (!hat) return [...out, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff.")];
+  out.push(h("div", { class: "segment voll", role: "tablist", "aria-label": "Bereich" }, FACH_REITER.map(([id, name]) => h("button", { type: "button", role: "tab", "data-k": "fr-" + id, "aria-selected": id === reiter ? "true" : "false", "aria-pressed": id === reiter ? "true" : "false",
+    onclick: () => { S.fachReiter[p.id] = id; S.ansicht = { ...S.ansicht, reiter: id }; ls.set("kt-ansicht5", S.ansicht); render(); } }, name))));
+  if (reiter === "vl") out.push(fachVorlesungen(p, ms)); else if (reiter === "ueben") out.push(fachUeben(p, ms, st)); else out.push(fachPlan(p));
   return out;
+}
+const teilWahl = (ms, mid, los, k, beide) => ms.length < 2 ? null : h("div", { class: "chips teilwahl", role: "group", "aria-label": "Teil" }, (beide ? [["", "Beide Teile"]] : []).concat(ms.map((m) => [m.id, teilName(m, true)])).map(([id, name]) =>
+  h("button", { type: "button", class: "chip", "data-k": k + (id || "beide"), "aria-pressed": id === mid ? "true" : "false", onclick: () => los(id) }, name)));
+function fachVorlesungen(p, ms) {
+  let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
+  const next = naechsteLektion(p, mid), dran = next && next.E.mid === mid ? next.E.nr : null;
+  return [teilWahl(ms, mid, (id) => { ls.set("kt-mid", id); render(); }, "tab-"),
+    h("div", { class: "weg " + fachKlasse(p) }, S.einheiten[mid].map((E) => vorlesungZeile(p, E, E.nr === dran)))];
+}
+function fachUeben(p, ms, st) {
+  const rb = blitzRekorde()[spielKey(p)], rs = sprintRekorde()[spielKey(p)], rl = leiterRekorde()[spielKey(p)];
+  const spiel = (icon, titel, sub, los, k) => h("button", { type: "button", class: "spiel-karte", "data-k": k, onclick: los }, ic(icon), h("strong", null, titel), h("small", null, sub));
+  const spiele = [
+    blitzPool(p).length >= 5 ? spiel("blitz", "Blitzrunde", rb ? "Bestwert " + rb : "60 Sekunden", () => geh("blitz", { pid: p.id }), "blitz-start") : null, // ab 5.75
+    sprintPool(p).length >= 5 ? spiel("paare", "Begriffe-Sprint", rs ? "Bestzeit " + sprintZeitText(rs) : "Paare finden", () => geh("sprint", { pid: p.id }), "sprint-start") : null, // ab 5.79
+    leiterPool(p).length >= LEITER_STUFEN ? spiel("pokal", "Wissensleiter", rl ? "Bestwert Stufe " + rl : "10 Stufen", () => geh("leiter", { pid: p.id }), "leiter-start") : null,
+    felderSaetze(p).length ? spiel("regler", "Feldermodell", "Sätze zerlegen", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null].filter(Boolean);
+  const ids = merkIds(p), b = baustellen(p).reduce((a, x) => a + x.n, 0), mid = ls.get("kt-mid", null);
+  return [h("div", { class: fachKlasse(p) }, liste(
+      zeile({ ic: "wdh", t: "Wiederholen", sub: st.faellig ? null : "Gerade nichts fällig", wert: st.faellig ? h("span", { class: "marker" }, st.faellig) : null, k: "wdh", aus: !st.faellig, los: () => starteWiederholen(p) }),
+      zeile({ ic: "medaille", t: p.klausur ? "Probeklausur" : "Test", sub: p.klausur ? "Wie in der Klausur" : "20 gemischte Aufgaben" + (testZeitWahl(p) ? " · " + testZeitWahl(p) + " Min." : ""), k: "test", aus: !st.fGesamt, los: () => geh("test", { pid: p.id }) }),
+      offenPool(p).length ? zeile({ ic: "stift", t: "Offene Fragen", sub: "Selbst formulieren", k: "offen-start", los: () => { S.offeneFragen = null; geh("offen", { pid: p.id }); } }) : null, // ab 5.52, ohne Anmeldung ab 6.35
+      kiSichtbar() ? zeile({ ic: "chat", t: "Mit der KI üben", k: "ki-ueben", los: () => kiUeben(p, ms.length > 1 && ms.some((m) => m.id === mid) ? mid : null) }) : null, // ab 5.29
+      zeile({ ic: "regler", t: "Frei üben", sub: "Selbst auswählen", k: "ueben", los: () => geh("ueben", { pid: p.id }) }))),
+    spiele.length ? h("section", { class: "abschnitt " + fachKlasse(p) }, kopfzeile("Spiele"), teilWahl(ms, spielTeil(p), (id) => { setzeSpielTeil(p, id); render(); }, "spielteil-", true), h("div", { class: "spiele" }, spiele)) : null,
+    ids.length || b ? h("section", { class: "abschnitt " + fachKlasse(p) }, kopfzeile("Deine Sammlung"), liste(
+      b ? zeile({ ic: "liste", t: "Fehlerheft", wert: b, k: "fehlerheft", los: () => geh("fehlerheft", { pid: p.id }) }) : null,
+      ids.length ? zeile({ ic: "stern", t: "Gemerkt", wert: ids.length, k: "merkliste", los: () => geh("merkliste", { pid: p.id }) }) : null)) : null];
+}
+function fachPlan(p) { return [planKarte(p) || (p.ohneKlausur ? h("p", { class: "leise" }, "Ohne Klausur gibt es keinen Plan. Lern einfach im Lernweg weiter.") : null), baustellenKarte(p), wissenKarte(p)]; } // ab 5.74, Wissenslandkarte ab 5.97
+
+/* ---------- Eine Vorlesung: erst lesen, dann üben (ab 7.0, vorher stand der ganze Weg auf der Fachseite) ---------- */
+function viewVorlesung(p, mid, nr) {
+  const E = (S.einheiten[mid] || []).find((x) => x.nr === nr); if (!E) return viewPruefung(p);
+  const se = standEinheit(E), ms = modsVon(p), m = S.module[mid], next = E.lektionen.find((l) => l.typ !== "recap" && !lektFertig(E, l)), ue = E.lektionen.find((l) => l.typ === "recap");
+  const lesen = (folien) => { S.opt.mitlesen = folien; ls.set("kt-opt", S.opt); geh("recap", { pid: p.id, mid, nr }); };
+  const folien = (E.v.mitlesen && E.v.mitlesen.length) || folienBildAn(E.v);
+  const alle = S.einheiten[mid].filter((x) => x.lektionen.length).map((x) => x.nr), i = alle.indexOf(nr);
+  const nachbar = (n, text, k) => n == null ? h("span") : h("button", { type: "button", class: "text-knopf klein", "data-k": k, onclick: () => geh("vorlesung", { pid: p.id, mid, nr: n }) }, text);
+  return [zurueck(p.kurz, () => { ls.set("kt-mid", mid); geh("pruefung", { pid: p.id }); }),
+    mehrKnopf("vl-mehr", "Vorlesung " + nr, () => [vorlesungMenue(p, E), "-", lernSchalter()], "kopf-mehr"),
+    h("section", { class: "vkopf " + fachKlasse(p) }, h("span", { class: "label" }, "Vorlesung " + nr + (ms.length > 1 && m.code ? " · " + m.code : "")), h("h1", null, E.titel),
+      E.lektionen.length ? h("div", { class: "vkopf-stand" }, leiste(se.fertig / se.lektionen, "fach"), h("span", { class: "klein leise" }, se.fertig + "/" + se.lektionen)) : null),
+    E.v.recap || folien ? h("div", { class: "lesen " + fachKlasse(p) },
+      E.v.recap ? h("button", { type: "button", class: "lesen-karte station " + (ue && lektFertig(E, ue) ? "fertig" : "offen"), "data-k": ue ? "st-" + mid + "-" + nr + "-" + ue.lid : "recap-" + mid + "-" + nr, onclick: () => lesen(false) }, ic("buch"), h("strong", null, "Zusammenfassung"), ue && lektFertig(E, ue) ? ic("check", "haken") : null) : null,
+      folien ? h("button", { type: "button", class: "lesen-karte", "data-k": "vl-folien", onclick: () => lesen(true) }, ic("heft"), h("strong", null, "Folien")) : null) : null,
+    h("section", { class: "abschnitt einheit " + fachKlasse(p) }, kopfzeile("Üben"),
+      E.lektionen.length ? h("div", { class: "liste" }, E.lektionen.filter((l) => l.typ !== "recap").map((l) => { const fertig = lektFertig(E, l), dran = l === next;
+        return h("button", { type: "button", class: "station " + (fertig ? "fertig" : dran ? "offen aktuell" : "offen"), "data-k": "st-" + mid + "-" + nr + "-" + l.lid, "aria-label": l.titel + (fertig ? ", geschafft" : ""), onclick: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, l); } },
+          h("span", { class: "zl-ic" }, ic(fertig ? "check" : LEKT_ICON[l.typ])), h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, l.titel), h("span", { class: "zl-sub" }, lektText(l))),
+          dran ? h("span", { class: "start-fahne" }, "Start") : ic("chevron-r", "zl-pfeil")); })) : h("p", { class: "leise" }, "Noch kein Stoff.")),
+    alle.length > 1 ? h("nav", { class: "vl-nachbarn", "aria-label": "Andere Vorlesung" }, nachbar(alle[i - 1], "‹ Vorlesung " + alle[i - 1], "vl-vorige"), nachbar(alle[i + 1], "Vorlesung " + alle[i + 1] + " ›", "vl-naechste")) : null];
 }
 // Lernpaket für ChatGPT (ab 5.28, Fabian lernt am liebsten mit ChatGPT): alles aus den Lektionen dieser Prüfung als eine Markdown-Datei,
 // immer auf dem neuesten Stand, mit Anleitung für den Lernpartner und den zuletzt falsch oder geraten beantworteten Fragen zuerst.
@@ -354,19 +409,12 @@ async function lernpaketTeilen(p) {
   document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
   toast("Lernpaket gespeichert");
 }
-function infoBox(p) {
-  const fragt = S.offen.reset === p.id;
-  return h("details", { class: "blatt", open: S.offen.infos || fragt, ontoggle: (ev) => { S.offen.infos = ev.target.open; } },
-    h("summary", { "data-k": "infos" }, ic("info"), "Infos zur Prüfung"),
-    h("div", { class: "stapel klein" },
-      h("p", null, h("strong", null, "Termin: "), p.termin), h("p", null, h("strong", null, "Format: "), p.format),
-      h("ul", null, (p.details || []).map((t) => h("li", null, t))),
-      modsVon(p).length ? h("button", { class: "text-knopf", type: "button", "data-k": "lernpaket", onclick: () => lernpaketTeilen(p) }, "Lernpaket für ChatGPT herunterladen") : null,
-      modsVon(p).length ? h("button", { class: "text-knopf", type: "button", "data-k": "anki-export", onclick: () => ankiTeilen(p) }, "Karten und Aufgaben für Anki herunterladen") : null, // ab 6.06
-      modsVon(p).length ? (fragt
-        ? h("div", { class: "nachfrage" }, h("strong", null, "Lernstand für " + p.kurz + " wirklich löschen?"), h("span", { class: "leise" }, "Karten, Aufgaben und Lernpfad dieser Prüfung fangen von vorn an. XP, Serie und Stempel bleiben."),
-            h("div", { class: "zeile" }, knopf("Ja, zurücksetzen", () => { S.offen.reset = null; zuruecksetzen(p); }, "reset-ja", "klein rot"), knopf("Abbrechen", () => { S.offen.reset = null; render(); }, "reset-nein", "klein zweit")))
-        : h("div", null, h("button", { class: "text-knopf fehler", "data-k": "reset", onclick: () => { S.offen.reset = p.id; S.offen.infos = true; render(); } }, "Lernstand dieser Prüfung zurücksetzen"))) : null));
+function infoBlatt(p) {
+  blattAuf({ titel: "Infos zur Prüfung", k: "infos-blatt", inhalt: () => [h("p", null, h("strong", null, "Termin: "), p.termin), h("p", null, h("strong", null, "Format: "), p.format), h("ul", { class: "punkte klein" }, (p.details || []).map((t) => h("li", null, t)))] });
+}
+function resetBlatt(p) { // löscht auf allen Geräten, lässt sich nicht rückgängig machen: deshalb nachfragen
+  blattAuf({ titel: "Lernstand zurücksetzen?", k: "reset-blatt", inhalt: () => [h("p", null, "Karten, Aufgaben und Lernweg von " + p.kurz + " fangen von vorn an. XP, Serie und Stempel bleiben."),
+    knopf("Ja, zurücksetzen", () => { blattZu(); zuruecksetzen(p); }, "reset-ja", "rot breit"), knopf("Abbrechen", () => blattZu(), "reset-nein", "zweit breit")] });
 }
 
 /* ---------- Recap ---------- */
@@ -407,7 +455,7 @@ function viewRecap(p, m, nr, danach) {
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
   // Notizen liegen als Zeichnung über dem Blatt: mit Folienbildern ist es höher, deshalb eigene Notizen (ab 6.48)
   const notizArt = folienweise ? (folienBildAn(v) ? "folie-bild" : "folie") : "";
-  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+  return [zurueck("Vorlesung " + nr, () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     recapNachbarn(p, m, nr, ""),
@@ -478,85 +526,90 @@ function viewTestStart(p) {
 
 /* ---------- Erfolge ---------- */
 function stempelBild(st, klein) { return h("div", { class: "stempel " + (st.farbe || "") + (klein ? " klein" : ""), style: "--dreh:" + (((st.id.length * 7 + st.ziel) % 15) - 7) + "deg" }, ic(st.icon)); }
+function stempelFeld(st) {
+  const hat = !!S.profil.abz[st.id], wert = Math.min(st.ziel, st.wert());
+  return h("div", { class: "stempel-feld" + (hat ? "" : " zu"), title: st.text }, stempelBild(st), h("span", null, st.name), h("span", { class: "mini", style: "font-weight:400" }, hat ? st.text : st.ziel > 1 ? wert + " / " + st.ziel : st.text));
+}
+// Ich (ab 7.0): Level, Woche, die nächsten Stempel; alles Weitere hinter Zeilen (Blätter), Einstellungen hinter dem Zahnrad
 function viewErfolge() {
-  const lg = lage(), lv = levelVon(lg.xp), se = serieStand();
-  const kGelernt = Object.values(S.prog.karten).filter(gelernt).length, fSicher = Object.values(S.prog.fragen).filter(frageSicher).length;
-  const kachel = (icon, wert, text, farbe) => h("div", { class: "zahl-kachel" }, h("span", { class: "wert" }, h("span", { style: "color:var(--" + farbe + ");display:inline-flex" }, ic(icon)), wert), h("span", { class: "klein leise" }, text));
-  // Verlauf der letzten 14 Tage
-  const N = 14, heute = heuteKey(), tage = Array.from({ length: N }, (_, i) => tagDanach(heute, i - N + 1)), werte = tage.map((d) => tagSumme(d)), max = Math.max(lg.ziel, ...werte, 1) * 1.12;
-  const chart = h("div", { class: "wochenchart", style: "--n:" + N, role: "group", "aria-label": "XP der letzten 14 Tage. Heute " + lg.heute + " XP, Tagesziel " + lg.ziel + " XP." },
-    h("div", { class: "ziellinie", style: "bottom:" + ((lg.ziel / max) * 100).toFixed(1) + "%" }, h("span", null, "Ziel " + lg.ziel)),
-    tage.map((d, i) => { const hProz = ((werte[i] / max) * 100).toFixed(1), b = h("i"); b.style.height = hProz + "%";
-      return h("button", { class: "saeule" + (d === heute ? " heute" : ""), style: "--h:" + hProz + "%", "aria-label": d.split("-").reverse().slice(0, 2).join(".") + ": " + werte[i] + " XP" }, b, h("span", { class: "tip" }, werte[i] + " XP")); }));
-  const achse = h("div", { class: "chart-achse", style: "--n:" + N, "aria-hidden": "true" }, tage.map((d, i) => h("span", null, i % 2 === (N - 1) % 2 ? d.slice(8) + "." : "")));
+  const lg = lage(), lv = levelVon(lg.xp), se = serieStand(), q = questHeute();
   const verdient = STEMPEL.filter((x) => S.profil.abz[x.id]).length;
+  const heute = heuteKey(), wt = (new Date(jetzt()).getDay() + 6) % 7, montag = tagDanach(heute, -wt), tage = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((name, i) => ({ name, d: tagDanach(montag, i) })), max = Math.max(lg.ziel, ...tage.map((t) => tagSumme(t.d)), 1);
+  // drei Stempel: zuletzt verdiente zuerst, dann die, die am nächsten dran sind
+  const nah = STEMPEL.filter((x) => !S.profil.abz[x.id]).sort((a, b) => b.wert() / b.ziel - a.wert() / a.ziel), hat = STEMPEL.filter((x) => S.profil.abz[x.id]).sort((a, b) => (Number(S.profil.abz[b.id]) || 0) - (Number(S.profil.abz[a.id]) || 0));
+  const drei = [...hat.slice(0, 1), ...nah].concat(hat.slice(1)).slice(0, 3);
   return [
+    h("button", { type: "button", class: "rund kopf-mehr", "data-k": "nav-profil", "aria-label": "Einstellungen", title: "Einstellungen", onclick: () => geh("profil") }, ic("regler")),
     h("section", { class: "blatt level-karte" }, h("div", { class: "level-nr", "data-k": "level" }, lv.level),
-      h("div", { class: "stapel dehn", style: "gap:5px;flex:1" }, h("span", { class: "label" }, "Level " + lv.level), h("h1", null, lv.titel), leiste(lv.rest / lv.need), h("span", { class: "mini leise" }, lv.rest + " von " + lv.need + " XP bis Level " + (lv.level + 1)))),
-    h("section", { class: "zahlen" },
-      kachel("flamme", se.serie, mehrzahl(se.serie, "Tag", "Tage").split(" ")[1] + " Serie", "orange"), kachel("krone", se.laengste, "längste Serie", "gelb-tief"),
-      kachel("schnee", se.joker, "Joker", "blau"), kachel("blitz", lg.xp, "XP gesamt", "gelb-tief"),
-      kachel("karten", kGelernt, "Karten gelernt", "blau"), kachel("ziel", fSicher, "Aufgaben sicher", "gruen")),
-    h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Letzte 14 Tage"), h("span", { class: "klein leise" }, "XP pro Tag")), chart, achse,
-      h("p", { class: "mini leise" }, "Ab " + SERIE_MIN + " XP zählt ein Tag für die Serie. Alle 7 Serientage gibt es einen Joker, der einen verpassten Tag überbrückt (höchstens 2).")),
+      h("div", { class: "stapel dehn", style: "gap:6px;flex:1" }, h("h2", null, lv.titel), leiste(lv.rest / lv.need), h("span", { class: "mini leise" }, "Noch " + (lv.need - lv.rest) + " XP bis Level " + (lv.level + 1)))),
+    h("section", { class: "blatt stapel" },
+      h("div", { class: "serie-zeile" }, h("span", { class: "serie-zahl" }, ic("flamme"), h("strong", null, mehrzahl(se.serie, "Tag", "Tage")), h("span", { class: "klein leise" }, "Serie")),
+        se.joker ? h("span", { class: "klein leise", title: "Ein Joker überbrückt einen verpassten Tag." }, ic("schnee"), " " + mehrzahl(se.joker, "Joker", "Joker")) : null, h("span", { class: "klein leise" }, "Heute " + lg.heute + " von " + lg.ziel + " XP")),
+      h("div", { class: "wochen-balken", "data-k": "woche", role: "group", "aria-label": "XP diese Woche" }, tage.map(({ name, d }) => { const xp = tagSumme(d), eis = !!se.eis[d];
+        return h("div", { class: "wb" + (d === heute ? " heute" : "") + (xp >= lg.ziel ? " voll" : ""), title: eis ? "Joker eingesetzt" : xp + " XP" }, h("span", { class: "wb-zahl" }, eis ? ic("schnee") : xp || ""), h("span", { class: "wb-spur" }, h("i", { style: "height:" + (xp ? Math.max(8, Math.round((100 * xp) / max)) : 0) + "%" })), h("span", { class: "wb-tag" }, name)); })),
+      h("div", { class: "quest" + (q.fertig ? " fertig" : ""), "data-k": "quest" }, h("span", { class: "zl-ic " + (q.fertig ? "gruen" : "gold") }, ic(q.fertig ? "check" : q.icon)), h("span", { class: "zl-mitte" }, h("span", { class: "zl-sub" }, "Tagesaufgabe"), h("span", { class: "zl-titel" }, q.text)), h("span", { class: "zl-wert" }, q.fertig ? "erledigt" : "+" + XP.quest + " XP"))),
+    h("section", { class: "abschnitt" }, kopfzeile("Stempel", h("button", { type: "button", class: "text-knopf klein", "data-k": "stempel-alle", onclick: () => blattAuf({ titel: "Stempelheft · " + verdient + " von " + STEMPEL.length, k: "stempel-blatt", cls: "hoch", inhalt: () => h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map(stempelFeld)) }) }, "Alle ansehen")),
+      h("div", { class: "blatt stempel-drei" }, drei.map(stempelFeld))),
+    liste(zeile({ ic: "freunde", t: "Freunde", k: "nav-freunde", los: () => geh("freunde") }),
+      zeile({ ic: "liste", t: "Statistik", k: "statistik", los: () => blattAuf({ titel: "Statistik", k: "statistik-blatt", cls: "hoch", inhalt: statistik }) }))];
+}
+function statistik() {
+  const lg = lage(), se = serieStand(), kGelernt = Object.values(S.prog.karten).filter(gelernt).length, fSicher = Object.values(S.prog.fragen).filter(frageSicher).length;
+  const kachel = (wert, text) => h("div", { class: "zahl-kachel" }, h("span", { class: "wert" }, wert), h("span", { class: "klein leise" }, text));
+  return [h("section", { class: "zahlen" }, kachel(fSicher, "Aufgaben sicher"), kartenAn() || kGelernt ? kachel(kGelernt, "Karten gelernt") : null, kachel(se.laengste, "längste Serie"), kachel(lg.xp, "XP gesamt")),
     wochenRueckblick(), // ab 5.76
     lernzeitKarte(), // ab 5.98
     lernkalender(), // ab 5.74
-    h("section", { class: "blatt stapel" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Stempelheft"), h("span", { class: "klein leise" }, verdient + " von " + STEMPEL.length)),
-      h("div", { class: "stempel-raster", "data-k": "stempel" }, STEMPEL.map((st) => {
-        const hat = !!S.profil.abz[st.id], wert = Math.min(st.ziel, st.wert());
-        return h("div", { class: "stempel-feld" + (hat ? "" : " zu"), title: st.text }, stempelBild(st), h("span", null, st.name), h("span", { class: "mini", style: "font-weight:400" }, hat ? st.text : st.ziel > 1 ? wert + " / " + st.ziel : st.text));
-      }))),
-    S.prog.verlauf.length ? h("section", { class: "blatt stapel" }, h("h2", null, "Zuletzt gelernt"), h("div", { class: "stapel klein", style: "gap:6px" }, S.prog.verlauf.slice(0, 8).map((v) => {
+    S.prog.verlauf.length ? h("section", { class: "stapel" }, h("h2", null, "Zuletzt gelernt"), h("div", { class: "stapel klein", style: "gap:8px" }, S.prog.verlauf.slice(0, 8).map((v) => {
       const p = pruefung(v.p);
-      return h("div", { class: "zeile", style: "gap:8px;flex-wrap:nowrap" }, h("span", { class: "mono leiser" }, v.datum.slice(0, 6)), h("span", { class: "dehn" }, (p ? p.kurz + " · " : "") + v.titel), h("span", { class: "leise", style: "white-space:nowrap" }, v.r + "/" + v.n), v.xp ? h("span", { class: "marker" }, "+" + v.xp) : null);
-    }))) : null,
-    fuss()];
+      return h("div", { class: "zeile", style: "gap:8px;flex-wrap:nowrap" }, h("span", { class: "leiser", style: "white-space:nowrap" }, v.datum.slice(0, 6)), h("span", { class: "dehn" }, (p ? p.kurz + " · " : "") + v.titel), h("span", { class: "leise", style: "white-space:nowrap" }, v.r + "/" + v.n));
+    }))) : null];
 }
 
-/* ---------- Profil ---------- */
+/* ---------- Einstellungen ---------- */
 function schalter(an, onclick, k, name) { return h("button", { class: "schalter", role: "switch", "aria-checked": an ? "true" : "false", "aria-label": name, "data-k": k, onclick }); }
 // Gemeldete Aufgaben (ab 5.38): was gemeldet ist, mit Grund, Zurücknehmen bringt die Aufgabe zurück
+const meldungenOffen = () => Object.entries(S.prog.meldungen || {}).filter(([, m]) => m && !m.weg).sort((a, b) => (b[1].t || 0) - (a[1].t || 0));
 function meldungenListe() {
-  const offen = Object.entries(S.prog.meldungen || {}).filter(([, m]) => m && !m.weg).sort((a, b) => (b[1].t || 0) - (a[1].t || 0));
-  if (!offen.length) return null;
-  return h("details", { class: "blatt" }, h("summary", { "data-k": "meldungen" }, ic("info"), "Gemeldete Aufgaben · " + offen.length),
-    h("p", { class: "klein leise" }, "Diese Aufgaben kommen nicht mehr dran, bis Claude sie korrigiert hat."),
-    h("ul", { class: "melde-liste" }, offen.map(([id, m]) => { const it = S.items[id], d = it && it.d;
-      return h("li", { class: "melde-eintrag" }, h("div", { class: "dehn stapel", style: "gap:2px" }, h("span", { class: "klein" }, d ? inline(d.frage || d.text || d.vorne) : (m.x || id)),
-        h("span", { class: "mini leise" }, (MELDE_GRUND[m.g] || m.g) + " · " + new Date(m.t).toLocaleDateString("de-DE"))),
-        knopf("Zurücknehmen", () => meldungZuruecknehmen(id), "meldung-weg-" + id, "klein zweit")); })));
+  const offen = meldungenOffen(); if (!offen.length) return null;
+  return [h("p", { class: "klein leise" }, "Diese Aufgaben kommen nicht mehr dran, bis Claude sie korrigiert hat."),
+    h("div", { class: "liste" }, offen.map(([id, m]) => { const it = S.items[id], d = it && it.d;
+      return zeile({ t: d ? inline(d.frage || d.text || d.vorne) : (m.x || id), sub: (MELDE_GRUND[m.g] || m.g) + " · " + new Date(m.t).toLocaleDateString("de-DE"), k: "meldung-" + id, mehr: ["Meldung", [{ t: "Meldung zurücknehmen", ic: "rueck", k: "meldung-weg-" + id, los: () => meldungZuruecknehmen(id) }]] }); }))];
 }
 function viewProfil() {
-  const zeile = (titel, text, ctrl) => h("div", { class: "einstellung" }, h("div", { class: "dehn stapel", style: "gap:1px" }, h("span", { class: "fett" }, titel), text ? h("span", { class: "klein leise" }, text) : null), ctrl);
-  const aktuell = ZIELE.find((z) => z[0] === S.profil.ziel) || ZIELE[1];
-  return [
-    h("section", { class: "stapel" }, h("h1", null, "Profil")),
-    h("section", { class: "blatt stapel" }, h("h2", null, "Dein Name"),
-      h("div", { class: "eingabe-zeile" }, nameEingabe("profil-name"), knopf("Speichern", () => setzeName(($app.querySelector('[data-k="profil-name"]') || {}).value), "profil-name-los", "klein")),
-      h("p", { class: "klein leise" }, "So spricht dich die Figur an. Freund:innen sehen ihn, wenn du teilst.")),
-    S.cloud ? kontoBox() : h("div", { class: "blatt flach klein leise" }, IN_CLAUDE ? "Dein Lernstand liegt in deinem Claude-Konto." : "Dein Lernstand liegt in diesem Browser."),
-    h("section", { class: "blatt stapel" }, h("h2", null, "Tagesziel"),
-      h("div", { class: "segment raster", role: "group", "aria-label": "Tagesziel" }, ZIELE.map(([n, name]) => h("button", { "data-k": "ziel-" + n, "aria-pressed": S.profil.ziel === n ? "true" : "false", onclick: () => setzeZiel(n) }, name + " · " + n))),
-      h("p", { class: "klein leise" }, aktuell[0] + " XP am Tag, das sind etwa " + aktuell[2] + ". Für die Serie reichen schon " + SERIE_MIN + " XP.")),
-    h("section", { class: "blatt" },
-      zeile("Töne", "Kurze Klänge bei richtig, falsch und am Ende.", schalter(S.opt.toene, () => setzeOpt({ toene: !S.opt.toene }), "opt-toene", "Töne")),
-      zeile("Karten auch andersherum", "Bei Wiederholungen zeigt etwa jede dritte Karte zuerst die Erklärung, du nennst den Begriff.", schalter(S.opt.rueck !== false, () => setzeOpt({ rueck: S.opt.rueck === false }), "opt-rueck", "Karten auch andersherum")),
-      zeile("Erst überlegen", "Antworten bleiben verdeckt, bis du selbst nachgedacht hast.", schalter(S.opt.denken, () => setzeOpt({ denken: !S.opt.denken }), "opt-denken", "Erst überlegen")),
-      IN_CLAUDE ? null : zeile("Aussehen", null, h("div", { class: "segment", role: "group", "aria-label": "Aussehen" }, [["system", "Auto"], ["hell", "Heft"], ["dunkel", "Tafel"]].map(([v, t]) => h("button", { "data-k": "thema-" + v, "aria-pressed": S.opt.thema === v ? "true" : "false", onclick: () => setzeOpt({ thema: v }) }, t))))),
-    meldungenListe(),
-    h("details", { class: "blatt" }, h("summary", { "data-k": "warum" }, ic("lampe"), "Warum die App so lernt"),
-      h("ul", { class: "klein" },
+  const aktuell = ZIELE.find((z) => z[0] === S.profil.ziel) || ZIELE[1], offen = meldungenOffen().length;
+  const an = (t, sub, wert, los, k) => zeile({ t, sub, rechts: schalter(wert, los, k, t) });
+  const seite = (ic, t, k, inhalt, wert) => zeile({ ic, t, k, wert, los: () => blattAuf({ titel: t, k: k + "-blatt", inhalt }) });
+  return [zurueck("Ich", () => geh("erfolge")),
+    h("h1", null, "Einstellungen"),
+    h("section", { class: "blatt stapel" }, h("label", { class: "stapel", style: "gap:6px" }, h("span", { class: "fett" }, "Dein Name"),
+      h("div", { class: "eingabe-zeile" }, nameEingabe("profil-name"), knopf("Speichern", () => setzeName(($app.querySelector('[data-k="profil-name"]') || {}).value), "profil-name-los", "klein")))),
+    S.cloud ? kontoBox() : null,
+    h("section", { class: "abschnitt" }, kopfzeile("Tagesziel", h("span", { class: "klein leise" }, "etwa " + aktuell[2])),
+      h("div", { class: "segment voll", role: "group", "aria-label": "Tagesziel" }, ZIELE.map(([n, name]) => h("button", { "data-k": "ziel-" + n, "aria-pressed": S.profil.ziel === n ? "true" : "false", onclick: () => setzeZiel(n) }, name)))),
+    IN_CLAUDE ? null : h("section", { class: "abschnitt" }, kopfzeile("Aussehen"), h("div", { class: "segment voll", role: "group", "aria-label": "Aussehen" }, [["system", "Automatisch"], ["hell", "Hell"], ["dunkel", "Dunkel"]].map(([v, t]) => h("button", { "data-k": "thema-" + v, "aria-pressed": S.opt.thema === v ? "true" : "false", onclick: () => setzeOpt({ thema: v }) }, t)))),
+    h("section", { class: "abschnitt" }, kopfzeile("Lernen"), liste(
+      an("Töne", null, S.opt.toene, () => setzeOpt({ toene: !S.opt.toene }), "opt-toene"),
+      an("Erst überlegen", "Antworten bleiben erst verdeckt", S.opt.denken, () => setzeOpt({ denken: !S.opt.denken }), "opt-denken"),
+      an("Zusammenfassung zuerst", "Vor den Fragen lesen", vorlesenAn(), () => setzeOpt({ vorlesen: !vorlesenAn() }), "opt-vorlesen"),
+      an("Karteikarten zeigen", null, kartenAn(), () => { S.opt.karten = !kartenAn(); einheitenNeuBauen(); setzeOpt({}); }, "opt-karten"),
+      an("Karten auch andersherum", "Manchmal zuerst die Erklärung", S.opt.rueck !== false, () => setzeOpt({ rueck: S.opt.rueck === false }), "opt-rueck"))),
+    h("section", { class: "abschnitt" }, kopfzeile("Mehr"), liste(
+      offen ? seite("info", "Gemeldete Aufgaben", "meldungen", meldungenListe, offen) : null,
+      zeile({ ic: "pfeil-u", t: "Lernstand als Datei sichern", k: "lernstand-sichern", pfeil: false, los: lernstandSichern }), // ab 5.87
+      seite("lampe", "Warum die App so lernt", "warum", warumText),
+      S.cloud ? seite("auge", "Datenschutz", "datenschutz", datenschutzText) : null)),
+    fuss()];
+}
+const warumText = () => h("ul", { class: "punkte klein" },
         h("li", null, h("strong", null, "Abrufen statt lesen. "), "Selbsttesten und verteiltes Wiederholen bringen am meisten, Markieren und Wiederlesen wenig (Dunlosky et al., 2013)."),
         h("li", null, h("strong", null, "Dreimal, dann mit Abstand. "), "Eine neue Karte gilt erst nach dreimal „Gewusst“ als gelernt und kommt nach 1, 3, 7, 14, 30 und 60 Tagen wieder (Rawson, Dunlosky & Sciartelli, 2013)."),
         h("li", null, h("strong", null, "Auf die Klausur ausgerichtet. "), "Reicht ein Abstand über den Beginn des Endspurts hinaus, kommt die Karte oder Aufgabe schon dann wieder. So siehst du alles kurz vor der Klausur noch einmal."),
         h("li", null, h("strong", null, "Erst überlegen. "), "Wer sich zuerst ohne Auswahl erinnert, übt den Abruf statt das Ausschlussverfahren (Learning Scientists, 2018)."),
         h("li", null, h("strong", null, "Geraten zählt nicht. "), "Rückmeldung hilft gerade bei richtigen, aber unsicheren Antworten (Butler, Karpicke & Roediger, 2008). Geratene Treffer kommen deshalb wieder."),
         h("li", null, h("strong", null, "Spielerisch, aber ehrlich. "), "Punkte, Serie und Stempel verbessern Lernen und Motivation leicht (Sailer & Homner, 2020). XP gibt es nur für echten Abruf."),
-        h("li", null, h("strong", null, "Kleine Hürde. "), "Für die Serie reicht eine kurze Lektion am Tag. Bei Duolingo blieben so mehr Menschen dran als mit einem hohen Pflichtziel (Yu, 2020)."))),
-    lernstandKarte(), // ab 5.87
-    S.cloud ? h("details", { class: "blatt" }, h("summary", { "data-k": "datenschutz" }, ic("info"), "Datenschutz"),
-      h("ul", { class: "klein" },
+        h("li", null, h("strong", null, "Kleine Hürde. "), "Für die Serie reicht eine kurze Lektion am Tag. Bei Duolingo blieben so mehr Menschen dran als mit einem hohen Pflichtziel (Yu, 2020)."));
+const datenschutzText = () => h("ul", { class: "punkte klein" },
         h("li", null, "Ohne Anmeldung bleibt dein Lernstand nur in diesem Browser."),
         h("li", null, "Mit Anmeldung landen Lernstand, Verlauf, XP und Serie in Fabians Firebase-Projekt bei Google. Firebase führt dazu Name und E-Mail deines Google-Kontos in seiner Nutzerliste."),
         h("li", null, "Lesen und ändern kann deinen Stand nur dein eigenes Konto. Beim Abmelden wird er aus diesem Browser entfernt."),
@@ -565,6 +618,4 @@ function viewProfil() {
         h("li", null, "Schriften, Grafiken und das Anmeldeprogramm liegen auf dieser Seite. Damit sich die Google-Anmeldung beim ersten Tippen öffnet, bereitet die Seite sie vor. Auf Handys und in Safari lädt sie dazu schon vorher ein unsichtbares Fenster von Firebase (Google). Lernstände gehen dabei nicht hinaus."),
         h("li", null, "KI-Chat (nur mit Anmeldung): Deine Fragen und der bisherige Chat gehen an die KI-Zentrale dieser Seite und von dort an KI-Anbieter (Groq in den USA, für Fabian auch Google). Gespeichert wird der Chat nur in diesem Browser. Bitte gib dort nichts Persönliches ein."),
         h("li", null, "Fehler melden (KI-Antwort oder Aufgabe): Frage, Antwort und deine Notiz gehen ohne Namen und Konto als Meldung in Fabians privates GitHub-Projekt. Eine KI prüft sie an den Folien. Bestätigte Fehler werden zu kurzen Regeln, die allen Nutzern bessere Antworten geben."),
-        h("li", null, "Wenn du deinen Stand löschen lassen willst, sag Fabian Bescheid."))) : null,
-    fuss()];
-}
+        h("li", null, "Wenn du deinen Stand löschen lassen willst, sag Fabian Bescheid."));

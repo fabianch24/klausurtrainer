@@ -8,6 +8,24 @@ function fundstelle(d) {
   return { haupt: "Vorlesung " + d.vl + (stelle ? " · " + folien : ""), zusatz: m && m[2] ? aus(m[2]) : "" };
 }
 const folieChip = (d, kurz) => { const f = fundstelle(d); return h("span", { class: "folie", title: "Fundstelle in den Folien" }, f.haupt + (f.zusatz && !kurz ? " (" + f.zusatz + ")" : "")); };
+// Drei Punkte in der Lektion (ab 7.0): Merken, Erklären, Melden standen vorher unter jeder Antwort
+function aufgabenMenue() {
+  const L = S.lektion, st = akt(); if (!L || !st || st.typ === "p") return [{ t: "Lektion beenden", ic: "x", k: "lm-ende", los: () => { L.fragtZu = true; zeichneLektion(); } }];
+  const an = gemerkt(st.id);
+  return [{ t: an ? "Nicht mehr merken" : "Merken", ic: "stern", k: "merken", los: () => { merkUmschalten(st.id); zeichneLektion(); } },
+    kiSichtbar() && (L.fb || st.offen) ? { t: "Erklären lassen", sub: "Beendet die Lektion", ic: "chat", k: "lm-erklaeren", los: () => { const p = pruefung(L.pid), id = st.id; beendeLektion(true); erklaerenLassen(p, id); } } : null,
+    { t: "Fehler melden", ic: "info", k: "melden", los: () => { L.meldet = true; zeichneLektion(); } }];
+}
+// Karteikarte wischen: rechts gewusst, links nicht gewusst. Die Knöpfe darunter bleiben.
+function karteWischen(el) {
+  let x0 = null, y0 = 0, dx = 0;
+  const zeig = () => { el.style.transform = dx ? "translateX(" + dx + "px) rotate(" + (dx / 28).toFixed(2) + "deg)" : ""; el.dataset.wisch = dx > 70 ? "gewusst" : dx < -70 ? "nicht" : ""; };
+  el.addEventListener("pointerdown", (ev) => { if (ev.pointerType === "mouse" || ev.target.closest("button, a")) return; x0 = ev.clientX; y0 = ev.clientY; dx = 0; el.classList.add("zieht"); });
+  el.addEventListener("pointermove", (ev) => { if (x0 == null) return; dx = ev.clientX - x0; if (Math.abs(dx) < 10 || Math.abs(ev.clientY - y0) > Math.abs(dx)) dx = 0; zeig(); });
+  const los = (ev) => { if (x0 == null) return; x0 = null; el.classList.remove("zieht"); const w = ev.type === "pointerup" ? dx : 0; dx = 0; if (Math.abs(w) > 70) { brumm(8); bewerte(w > 0 ? 2 : 0); } else zeig(); };
+  el.addEventListener("pointerup", los); el.addEventListener("pointercancel", los);
+  return el;
+}
 function zeichneLektion() {
   const L = S.lektion; if (!L) return;
   const p = pruefung(L.pid);
@@ -17,7 +35,7 @@ function zeichneLektion() {
       h("div", { class: "spiel-kopf" }, h("div", { class: "innen" },
         h("button", { class: "schliessen", "data-k": "l-zu", "aria-label": "Lektion beenden", onclick: () => { if (!S.lektion) return; S.lektion.fragtZu = !S.lektion.fragtZu; zeichneLektion(); } }, ic("x")),
         h("div", { class: "balken", role: "progressbar", "aria-label": "Fortschritt der Lektion", "aria-valuemin": 0, "aria-valuemax": 100 }, h("i")),
-        h("span", { class: "lauf aus", "data-k": "lauf", title: "Richtige in Folge" }))),
+        h("span", { class: "lauf aus", "data-k": "lauf", title: "Richtige in Folge" }), mehrKnopf("l-mehr", null, aufgabenMenue))),
       h("div", { class: "spiel-mitte" }, h("div", { class: "innen" })),
       h("div", { class: "spiel-fuss" }, h("div", { class: "innen" })));
     $app.replaceChildren(shell);
@@ -41,7 +59,6 @@ function zeichneLektion() {
     return;
   }
   const { typ, d } = st.typ === "p" ? { typ: "p", d: null } : S.items[st.id];
-  const meldeKnopf = () => h("button", { class: "text-knopf klein", "data-k": "melden", onclick: () => { L.meldet = true; zeichneLektion(); } }, "Melden");
   const kopf = (icon, text) => h("div", { class: "art" }, ic(icon), text);
   const teile = [], fussTeile = [];
   if (typ === "k") {
@@ -52,7 +69,7 @@ function zeichneLektion() {
         h("div", { class: "ecke" }, h("span", { class: "mini leiser" }, st.offen ? folieChip(d, true) : "Erst erinnern"), st.ziel > 1 ? h("span", { class: "punkte3", title: st.ok + " von " + st.ziel + " mal gewusst" }, Array.from({ length: st.ziel }, (_, i) => h("i", { class: i < st.ok ? "an" : "" }))) : null),
         inline(st.rueck ? d.hinten : d.vorne, "div", "vorne" + (st.rueck ? " rueck" : "")), st.offen ? h("div", { class: "hinten" }, hinten, fundstelle(d).zusatz ? h("p", { class: "mini leise zusatz" }, fundstelle(d).zusatz + ".") : null) : null));
     if (!st.offen) fussTeile.push(knopf("Aufdecken", aufdecken, "aufdecken", "gross breit"));
-    else fussTeile.push(h("div", { class: "fb-zeile karte-melden" }, meldeKnopf(), merkKnopf(st.id, zeichneLektion)), h("div", { class: "bewertung" },
+    else fussTeile.push(h("div", { class: "bewertung" },
       knopf(["Nicht gewusst", h("small", null, "1")], () => bewerte(0), "r0", "rot"), knopf(["Unsicher", h("small", null, "2")], () => bewerte(1), "r1", "gelb"), knopf(["Gewusst", h("small", null, "3")], () => bewerte(2), "r2", "gruen")));
   } else if (typ === "f") {
     teile.push(kopf("ziel", d.mehrfach ? "Kreuze alle zutreffenden an" : st.wdh ? "Nochmal" : "Was trifft zu?"));
@@ -93,9 +110,10 @@ function zeichneLektion() {
       h("div", { class: "fb-titel" }, ic(fb.ok ? "check" : "x"), fb.geraten ? "Als geraten gemerkt" : fb.text, fb.ok && fb.xp ? h("span", { class: "marker" }, "+" + fb.xp + " XP") : null),
       loesung, d.erklaerung ? inline(d.erklaerung, "div", "fb-text") : null,
       h("div", { class: "fb-zeile" }, folieChip(d), fb.ok && !st.wdh && !fb.geraten ? h("button", { class: "text-knopf klein", "data-k": "geraten", onclick: geratenMarkieren }, "War geraten") : null,
-        !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null, meldeKnopf(), merkKnopf(st.id, zeichneLektion))),
+        !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null)),
       knopf("Weiter", weiter, "weiter", "gross breit " + (fb.ok ? "gruen" : "rot")));
   }
+  if (typ === "k" && st.offen) { const k = teile.find((x) => x && x.classList && x.classList.contains("kkarte")); if (k) karteWischen(k); }
   mitte.replaceChildren(...teile.filter(Boolean)); fussIn.replaceChildren(...fussTeile.filter(Boolean));
 }
 
@@ -122,7 +140,7 @@ function viewErgebnis() {
   const xpEl = h("span", null, "+0"), quote = proz(E.richtig, E.versuche);
   const kachel = (cls, titel, icon, inhalt) => h("div", { class: "kachel " + cls }, h("span", { class: "oben" }, titel), h("span", { class: "wert" }, ic(icon), inhalt));
   setTimeout(() => hochzaehlen(xpEl, E.xp, "+"), 150);
-  const zurPruefung = () => geh("pruefung", { pid: E.pid });
+  const zurPruefung = () => nachLektion(E.pid);
   return h("div", { class: "spiel " + fachKlasse(p) }, h("div", { class: "spiel-mitte" }, h("div", { class: "innen ergebnis", "data-k": "ergebnis" },
     figur(E.perfekt || quote >= 80 ? "jubel" : "froh"),
     h("div", { class: "stapel", style: "gap:4px;align-items:center" }, h("h1", null, mitName(E.perfekt ? "Perfekt!" : quote >= 80 ? "Lektion geschafft!" : "Geschafft, dranbleiben!")), h("p", { class: "leise" }, [E.unter, E.titel].filter(Boolean).join(" · "))),
@@ -133,7 +151,7 @@ function viewErgebnis() {
     meldungen(E), fehlRueckblick(E, p))),
     h("div", { class: "spiel-fuss" }, h("div", { class: "innen" },
       z && E.key ? knopf("Nächste Lektion", () => { S.ergebnis = null; startePfadLektion(p, z.E, z.l); }, "naechste", "gross breit") : null,
-      knopf(z && E.key ? "Zum Lernpfad" : "Weiter", zurPruefung, "fertig", "gross breit " + (z && E.key ? "zweit" : "")))));
+      knopf(z && E.key ? "Fertig" : "Weiter", zurPruefung, "fertig", "gross breit " + (z && E.key ? "zweit" : "")))));
 }
 
 /* ---------- Test unter Klausurbedingungen ---------- */
@@ -183,7 +201,7 @@ function viewKlausurErgebnis() {
     !p.klausur && felderSaetze(p).length ? knopf([ic("ziel"), "Teil 2: drei Sätze im Feldermodell"], () => felderStart(p, "probe"), "teil-felder", "gross breit") : null, // wie in der Klausur
     offenNachTest(p) ? knopf([ic("stift"), "Teil 2: offene Fragen"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "teil-offen", "gross breit") : null,
     falsche.length ? knopf("Fehler jetzt üben · " + falsche.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: falsche.slice(0, 20).map((it) => schritt(it.id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
-    knopf("Zur Prüfungsseite", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
+    knopf("Zum Fach", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
     falscheMerkenKnopf(falsche.map((it) => it.id)), // ab 6.15
     testNachVorlesung(E), // ab 5.99
     h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("span", { class: "label" }, "Auswertung"),
@@ -193,6 +211,7 @@ function viewKlausurErgebnis() {
 
 /* ---------- Tastatur ---------- */
 document.addEventListener("keydown", (e) => {
+  if (MENUE || BLATT) return;
   const t = e.target;
   if (e.ctrlKey || e.metaKey || e.altKey || (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
   const L = S.lektion, K = S.klausur, aufKnopf = t && t.tagName === "BUTTON", zahl = /^[1-6]$/.test(e.key) ? Number(e.key) - 1 : -1;

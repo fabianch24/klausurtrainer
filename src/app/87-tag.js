@@ -256,15 +256,13 @@ function stundenplanTeil() {
   const inhalt = S.tag.planEdit ? planEditor()
     : teilFehler(roh) ? h("p", { class: "fehler klein" }, "Stundenplan nicht lesbar.")
     : !p ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
-    : !p.eintraege.length ? h("p", { class: "klein leise" }, "Noch keine Veranstaltungen. Tippe auf Bearbeiten und trag deine festen Termine ein.")
+    : !p.eintraege.length ? h("p", { class: "klein leise" }, "Noch keine Veranstaltungen. Tippe auf die drei Punkte und dann auf Bearbeiten.")
     : h("div", { class: "stapel", style: "gap:10px" },
       frei ? h("p", { class: "klein", "data-k": "plan-frei" }, (frei.text || "Vorlesungsfrei") + " bis " + tagName(frei.bis) + ".") : null,
       naechste ? planTag(naechste.key) : h("p", { class: "klein leise" }, "Keine Veranstaltungen mehr in diesem Semester."),
-      planRaster(), planOffenTeil(),
-      h("p", { class: "mini leise" }, "Tippe auf eine Veranstaltung: Vorlesungen öffnen ihre Folien, die Mathe-Übung ihre Übungsblätter."));
+      planRaster(), planOffenTeil());
   return h("section", { class: "blatt stapel", "data-k": "tag-stundenplan" },
-    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("h2", { class: "tag-titel dehn" }, ic("kalender"), "Stundenplan"),
-      p && !S.tag.planEdit ? knopf("Bearbeiten", () => { S.tag.planEdit = JSON.parse(JSON.stringify(p.eintraege)); S.tag.planMeldung = null; render(); }, "plan-bearbeiten", "klein zweit") : null),
+    kopfzeile("Stundenplan", p && !S.tag.planEdit ? mehrKnopf("plan-mehr", null, [{ t: "Bearbeiten", ic: "stift", k: "plan-bearbeiten", los: planBearbeiten }]) : null),
     inhalt,
     S.tag.planMeldung ? h("p", { class: "klein " + (S.tag.planMeldung.fehler ? "fehler" : "ok-text"), "data-k": "plan-meldung", role: "status" }, S.tag.planMeldung.text) : null,
     p && p.quelle && !S.tag.planEdit ? h("p", { class: "mini leise" }, (p.quelle === "App" ? "Von dir geändert" : "Aus deinem " + p.quelle) + ", Stand " + new Date(String(p.stand).slice(0, 10) + "T12:00:00").toLocaleDateString("de-DE") + ".") : null);
@@ -299,15 +297,16 @@ async function abhaken(x, an) {
   catch (e) { x.erledigt = !an; S.tag.abMeldung = { fehler: true, text: e.meldung }; }
   S.tag.hakt = null; render();
 }
-async function fristEintragen(form) {
+async function fristEintragen(form, alt) {
   const d = Object.fromEntries(new FormData(form));
   if (!String(d.titel || "").trim() || !d.datum) { S.tag.abMeldung = { fehler: true, text: TAG_FEHLER.eingabe }; return render(); }
   S.tag.fristSendet = true; S.tag.abMeldung = null; render();
   try {
     abgabenSetzen(await brueckeRuf({ was: "frist", titel: d.titel, fach: d.fach, datum: d.datum }));
     S.tag.abMeldung = { fehler: false, text: "Eingetragen: „" + String(d.titel).trim() + "“, fällig " + tagName(d.datum) + "." };
-    S.tag.fristEntwurf = null; S.tag.fristAuf = false;
-  } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; S.tag.fristEntwurf = d; }
+    if (alt) { abgabenSetzen(await brueckeRuf({ was: "frist-weg", id: alt })); S.tag.abMeldung = null; toast("Frist geändert"); }
+    S.tag.fristEntwurf = null; blattZu();
+  } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; S.tag.fristEntwurf = { ...d, alt }; }
   S.tag.fristSendet = false; render();
 }
 // Fristen von Folien (ab 5.51, Fabians Wunsch): Die Lernpfad-Automatik liest Fristen mit Datum aus neuen Folien
@@ -357,7 +356,10 @@ async function fristWeg(x) {
 }
 function abgabeZeile(x) {
   const n = fristTage(x.faellig), offen = !x.erledigt, k = "abg-" + x.id;
-  return h("div", { class: "abgabe" + fachFarbe(x.fach) + (offen ? (n < 0 && !x.unsicher ? " ueber" : "") : " erledigt"), "data-k": k },
+  const menueE = () => [{ t: x.erledigt ? "Wieder offen" : "Erledigt", ic: "check", k: k + "-m-haken", aus: !!x.abgegeben, los: () => abhaken(x, !x.erledigt) },
+    x.url ? { t: "In Moodle öffnen", ic: "welt", k: k + "-m-url", los: () => window.open(x.url, "_blank", "noopener") } : null,
+    x.eigen ? ["-", { t: "Bearbeiten", ic: "stift", k: k + "-m-edit", los: () => fristBlatt(x) }, { t: "Löschen", ic: "muell", rot: true, k: k + "-weg", los: () => fristLoeschen(x) }] : null];
+  const el = h("div", { class: "abgabe" + fachFarbe(x.fach) + (offen ? (n < 0 && !x.unsicher ? " ueber" : "") : " erledigt"), "data-k": k },
     h("input", { type: "checkbox", id: k + "-c", class: "abgabe-haken", "data-k": k + "-haken", checked: !!x.erledigt, disabled: !!x.abgegeben || !!S.tag.hakt, onchange: (ev) => abhaken(x, ev.target.checked) }),
     h("label", { class: "dehn stapel", for: k + "-c", style: "gap:1px" },
       h("span", { class: "fett" }, umbrechbar(x.titel)),
@@ -365,11 +367,34 @@ function abgabeZeile(x) {
       offen && x.unsicher ? h("span", { class: "klein leise" }, "Stand unklar, Moodle ist gerade nicht verbunden")
         : offen ? h("span", { class: "klein" + (n < 0 ? " fehler" : n <= 3 ? " fett" : " leise") }, fristWann(x) + (x.ab && Date.parse(x.ab) > jetzt() ? " · abgeben ab " + tagName(lokalerTag(Date.parse(x.ab))) : ""))
         : h("span", { class: "mini ok-text" }, x.abgegeben ? "In Moodle abgegeben" : "Erledigt")),
-    x.url ? h("a", { class: "knopf klein zweit abgabe-knopf", href: x.url, target: "_blank", rel: "noopener", "aria-label": "In Moodle öffnen: " + x.titel }, "Moodle") : null,
-    x.eigen && x.erledigt ? h("button", { class: "knopf klein zweit abgabe-knopf", type: "button", "data-k": k + "-weg", disabled: !!S.tag.hakt, "aria-label": "Aus der Liste nehmen: " + x.titel, title: "Aus der Liste nehmen", onclick: () => fristWeg(x) }, ic("x")) : null);
+    mehrKnopf(k + "-mehr", x.titel, menueE));
+  return halten(el, x.titel, menueE);
+}
+async function fristLoeschen(x) { // mit „Rückgängig“: trägt dieselbe Frist wieder ein
+  const alt = { titel: x.titel, fach: x.fach, datum: fristKey(x.faellig) };
+  await fristWeg(x);
+  if (S.tag.abMeldung && S.tag.abMeldung.fehler) return;
+  toast("Frist gelöscht", { t: "Rückgängig", los: async () => { try { abgabenSetzen(await brueckeRuf({ was: "frist", ...alt })); } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; } render(); } });
+}
+// Eigene Frist eintragen oder bearbeiten (ab 7.0 im Blatt). Das Skript kennt kein Ändern: erst die neue eintragen, dann die alte entfernen.
+function fristBlatt(x) {
+  if (x) S.tag.fristEntwurf = { alt: x.id, titel: x.titel, fach: x.fach, datum: fristKey(x.faellig) }; else if (S.tag.fristEntwurf && S.tag.fristEntwurf.alt) S.tag.fristEntwurf = null;
+  S.tag.abMeldung = null;
+  blattAuf({ titel: x ? "Frist bearbeiten" : "Frist eintragen", k: "abg-blatt", inhalt: fristForm });
+}
+function fristForm() {
+  const e = S.tag.fristEntwurf || {}, alt = e.alt, faecher = FRIST_FAECHER.includes(e.fach) || !e.fach ? FRIST_FAECHER : [e.fach, ...FRIST_FAECHER];
+  return [h("form", { class: "stapel tag-form", "data-k": "abg-form", oninput: (ev) => { S.tag.fristEntwurf = { ...Object.fromEntries(new FormData(ev.currentTarget)), alt }; }, onsubmit: (ev) => { ev.preventDefault(); if (document.activeElement) document.activeElement.blur(); fristEintragen(ev.currentTarget, alt); } },
+      h("label", { class: "stapel", style: "gap:4px" }, h("span", { class: "klein fett" }, "Was?"), h("input", { class: "eingabe", name: "titel", "data-k": "abg-was", maxlength: "120", placeholder: "z. B. Feedbackaufgabe 4", value: e.titel || "", required: true })),
+      h("div", { class: "eingabe-zeile" },
+        h("label", { class: "stapel", style: "gap:4px;flex:1 1 160px" }, h("span", { class: "klein fett" }, "Fach"),
+          h("select", { class: "eingabe", name: "fach", "data-k": "abg-fach" }, faecher.map((f) => h("option", { value: f, selected: (e.fach || "G1 Arithmetik") === f ? true : null }, fachAnzeige(f))))),
+        h("label", { class: "stapel", style: "gap:4px;flex:1 1 140px" }, h("span", { class: "klein fett" }, "Fällig am"), h("input", { class: "eingabe", type: "date", name: "datum", "data-k": "abg-datum", value: e.datum || lokalerTag(jetzt() + 7 * 864e5), required: true }))),
+      h("button", { class: "knopf breit", type: "submit", "data-k": "abg-eintragen", disabled: S.tag.fristSendet }, S.tag.fristSendet ? "Speichert …" : alt ? "Speichern" : "Eintragen")),
+    S.tag.abMeldung && S.tag.abMeldung.fehler ? h("p", { class: "klein fehler", role: "status" }, S.tag.abMeldung.text) : null];
 }
 function abgabenTeil() {
-  const a = S.tag.daten && S.tag.daten.abgaben, liste = abgabenListe(), e = S.tag.fristEntwurf || {};
+  const a = S.tag.daten && S.tag.daten.abgaben, liste = abgabenListe();
   const offen = (liste || []).filter((x) => !x.erledigt), fertig = (liste || []).filter((x) => x.erledigt).reverse();
   const inhalt = teilFehler(a) ? h("p", { class: "fehler klein" }, "Abgaben nicht lesbar.")
     : !a ? h("p", { class: "klein leise" }, S.tag.laedt ? "Lädt …" : "Noch nichts geladen.")
@@ -379,22 +404,12 @@ function abgabenTeil() {
       fertig.length ? h("details", { class: "abgabe-mehr", open: S.tag.erledigtAuf || null, ontoggle: (ev) => { S.tag.erledigtAuf = ev.currentTarget.open; } },
         h("summary", { class: "klein fett", "data-k": "abg-erledigt" }, "Erledigt (" + fertig.length + ")"),
         h("div", { class: "stapel", style: "gap:8px;margin-top:8px" }, fertig.map(abgabeZeile))) : null);
-  const form = h("details", { class: "abgabe-mehr", open: S.tag.fristAuf || null, ontoggle: (ev) => { S.tag.fristAuf = ev.currentTarget.open; } },
-    h("summary", { class: "klein fett", "data-k": "abg-neu" }, "Eigene Frist eintragen"),
-    h("form", { class: "stapel tag-form", style: "margin-top:8px", "data-k": "abg-form", oninput: (ev) => { S.tag.fristEntwurf = Object.fromEntries(new FormData(ev.currentTarget)); }, onsubmit: (ev) => { ev.preventDefault(); fristEintragen(ev.currentTarget); } },
-      h("label", { class: "stapel", style: "gap:4px" }, h("span", { class: "klein fett" }, "Was?"), h("input", { class: "eingabe", name: "titel", "data-k": "abg-was", maxlength: "120", placeholder: "z. B. Feedbackaufgabe 4", value: e.titel || "", required: true })),
-      h("div", { class: "eingabe-zeile" },
-        h("label", { class: "stapel", style: "gap:4px;flex:1 1 160px" }, h("span", { class: "klein fett" }, "Fach"),
-          h("select", { class: "eingabe", name: "fach", "data-k": "abg-fach" }, FRIST_FAECHER.map((f) => h("option", { value: f, selected: (e.fach || "G1 Arithmetik") === f ? true : null }, fachAnzeige(f))))),
-        h("label", { class: "stapel", style: "gap:4px;flex:1 1 140px" }, h("span", { class: "klein fett" }, "Fällig am"), h("input", { class: "eingabe", type: "date", name: "datum", "data-k": "abg-datum", value: e.datum || lokalerTag(jetzt() + 7 * 864e5), required: true }))),
-      h("div", null, h("button", { class: "knopf", type: "submit", "data-k": "abg-eintragen", disabled: S.tag.fristSendet }, S.tag.fristSendet ? "Trage ein …" : "Frist eintragen"))));
   return h("section", { class: "blatt stapel", "data-k": "tag-abgaben" },
-    h("h2", { class: "tag-titel" }, ic("check"), "Abgaben", offen.length ? h("span", { class: "marker" }, offen.length + " offen") : null),
+    kopfzeile("Abgaben", liste ? h("button", { type: "button", class: "rund", "data-k": "abg-plus", "aria-label": "Frist eintragen", title: "Frist eintragen", onclick: () => fristBlatt() }, ic("plus")) : null),
     a && a.hinweis ? moodleHinweis(a.hinweis, a.moodleStand) : null,
     inhalt,
     S.tag.abMeldung ? h("p", { class: "klein " + (S.tag.abMeldung.fehler ? "fehler" : "ok-text"), "data-k": "abg-meldung", role: "status" }, S.tag.abMeldung.text) : null,
-    liste ? form : null,
-    h("p", { class: "mini leise" }, "Aus Moodle mit Fälligkeit und deine eigenen Fristen. Abgehakt gilt auf allen Geräten, in Moodle Abgegebenes hakt sich selbst ab."));
+    null);
 }
 // Klausuren (ab 5.51, Fabians Wunsch): zwei Wochen vorher steht jede Klausur in Mein Tag (ganz oben) und auf der Startkarte, mit dem
 // Termin aus den Unterlagen (index.json „pruefungen“, gepflegt in src/daten.py) und einem Knopf zum Lernen. Fächer ohne Klausur nie.
@@ -448,18 +463,25 @@ async function tagSuchen(q) {
 function viewTag() {
   tagFrisch(5);
   const d = S.tag.daten || {};
-  const kopf = h("section", { class: "stapel" }, h("span", { class: "label" }, "Persönlich"), h("h1", null, "Mein Tag"),
-    h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" }, h("span", { class: "leise dehn" }, tagDatum(jetzt())),
-      knopf(S.tag.laedt ? "Lädt …" : "Aktualisieren", () => tagLaden(), "tag-neu", "klein zweit", { disabled: S.tag.laedt })),
-    S.tag.fehler ? h("p", { class: "fehler klein", "data-k": "tag-fehler" }, S.tag.fehler) : null,
-    d.stand ? h("span", { class: "mini leiser" }, "Stand " + tagUhr(d.stand) + " Uhr") : null);
+  const planBearbeitbar = planDaten() && !S.tag.planEdit;
+  const kopf = [mehrKnopf("tag-mehr", null, () => [
+      { t: S.tag.laedt ? "Lädt …" : "Aktualisieren", sub: d.stand ? "Stand " + tagUhr(d.stand) + " Uhr" : null, ic: "wdh", k: "tag-neu", aus: S.tag.laedt, los: () => tagLaden() },
+      { t: "Unterlagen suchen", ic: "lupe", k: "tag-suche-auf", los: tagSucheBlatt },
+      { t: "Frist eintragen", ic: "plus", k: "abg-neu", los: () => fristBlatt() },
+      planBearbeitbar ? { t: "Stundenplan bearbeiten", ic: "stift", k: "plan-bearbeiten", los: planBearbeiten } : null], "kopf-mehr"),
+    h("p", { class: "leise", "data-k": "tag-datum" }, tagDatum(jetzt()), S.tag.laedt ? " · lädt …" : null),
+    S.tag.fehler ? h("p", { class: "fehler klein", "data-k": "tag-fehler" }, S.tag.fehler) : null];
+  // ab 5.66: „Diese Woche“ und „Neu aus Moodle und OLAT“ entfallen (Fabian: unnötig), die Folien öffnet der Stundenplan
+  return [kopf, klausurenTeil(), abgabenTeil(), stundenplanTeil()];
+}
+function planBearbeiten() { S.tag.planEdit = JSON.parse(JSON.stringify(planDaten().eintraege)); S.tag.planMeldung = null; render(); const el = $app.querySelector('[data-k="tag-stundenplan"]'); if (el) el.scrollIntoView({ block: "start" }); }
+function tagSucheBlatt() { blattAuf({ titel: "Unterlagen suchen", k: "tag-suche-blatt", inhalt: () => tagSucheTeil() }); }
+function tagSucheTeil() {
   const tr = S.tag.treffer;
-  const suche = h("section", { class: "blatt stapel", "data-k": "tag-suche" }, h("h2", { class: "tag-titel" }, ic("lupe"), "Unterlagen suchen"),
+  return h("section", { class: "stapel", "data-k": "tag-suche" },
     h("form", { class: "eingabe-zeile", onsubmit: (ev) => { ev.preventDefault(); tagSuchen(ev.currentTarget.q.value); } },
       h("input", { class: "eingabe", name: "q", "data-k": "tag-q", placeholder: "Name oder Inhalt, z. B. Stellenwert", value: S.tag.q, minlength: "2", "aria-label": "Suche in Drive › Studium", oninput: (ev) => { S.tag.q = ev.target.value; } }),
       h("button", { class: "knopf klein", type: "submit", "data-k": "tag-suchen", disabled: S.tag.sucht }, S.tag.sucht ? "Sucht …" : "Suchen")),
     tr && tr.fehler ? h("p", { class: "fehler klein" }, tr.fehler) : Array.isArray(tr) ? (tr.length ? h("div", { class: "stapel", style: "gap:6px" }, tr.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
       h("span", { class: "fett" }, umbrechbar(f.name)), h("span", { class: "mini leise" }, umbrechbar(f.pfad))))) : h("p", { class: "klein leise" }, "Nichts gefunden.")) : h("p", { class: "mini leise" }, "Sucht in Google Drive › Studium, auch im Text der PDFs."));
-  // ab 5.66: „Diese Woche“ und „Neu aus Moodle und OLAT“ entfallen (Fabian: unnötig), die Folien öffnet der Stundenplan
-  return [kopf, suche, klausurenTeil(), abgabenTeil(), stundenplanTeil()];
 }

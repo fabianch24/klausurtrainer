@@ -56,6 +56,11 @@ const ICONS = {
   "pfeil-r": ["M5 12h14M13 6l6 6-6 6"],
   "pfeil-u": ["M12 5v14M6 13l6 6 6-6"],
   "chevron-l": ["M15 5l-7 7 7 7"],
+  "chevron-r": ["M9 5l7 7-7 7"],
+  punkte: ["M5 13.6a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM12 13.6a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM19 13.6a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2z", 1],
+  hut: ["M12 5L2.5 9.5 12 14l9.5-4.5L12 5zM6 11.5V16c1.6 1.5 3.6 2.2 6 2.2s4.4-.7 6-2.2v-4.5M21.5 9.5V15"],
+  regler: ["M4 7h9M17 7h3M4 17h3M11 17h9M15 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM9 19.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"],
+  rechner: ["M6.5 3.5h11a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19V5a1.5 1.5 0 0 1 1.5-1.5zM8.5 7.5h7M8.7 12h.01M12 12h.01M15.3 12h.01M8.7 16h.01M12 16h.01M15.3 16h.01"],
   buch: ["M12 6.5C10.5 5 8 4.5 4 4.5v13c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-13c-4 0-6.5.5-8 2zM12 6.5v13"],
   karten: ["M7 8h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM8 4.5h9"],
   ziel: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01"],
@@ -188,8 +193,8 @@ function konfetti() {
   })(start);
 }
 let toastZeit = null;
-function toast(text) {
+function toast(text, aktion) { // aktion { t, los }: Knopf in der Meldung, z. B. „Rückgängig“ (ab 7.0)
   $lage.querySelectorAll(".toast").forEach((x) => x.remove());
-  const el = h("div", { class: "toast", role: "status" }, text);
-  $lage.append(el); clearTimeout(toastZeit); toastZeit = setTimeout(() => el.remove(), 2600);
+  const el = h("div", { class: "toast", role: "status" }, h("span", null, text), aktion ? h("button", { type: "button", "data-k": "toast-los", onclick: () => { el.remove(); aktion.los(); } }, aktion.t) : null);
+  $lage.append(el); clearTimeout(toastZeit); toastZeit = setTimeout(() => el.remove(), aktion ? 6000 : 2600);
 }

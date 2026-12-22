@@ -1,13 +1,14 @@
-# Baut die App aus ihren Teilen: app/stil.css + app/rumpf.html + app/NN-*.js  ->  ../index.html (Artifact-Format, ohne HTML-Rahmen).
+# Baut die App aus ihren Teilen: app/farben.css + app/stil.css + app/rumpf.html + app/NN-*.js  ->  ../index.html (Artifact-Format, ohne HTML-Rahmen).
 # Aufruf: python3 bauen.py            nur die App
 #         python3 bauen.py alles      App + Lerndaten (daten.py) + Website (website.py)
 # Die Schriften (src/fonts/*.woff2, OFL) werden als data-URI eingebettet. So lädt die Seite nichts von fremden Servern.
-import base64, glob, os, subprocess, sys
+import base64, glob, os, re, subprocess, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.join(HIER, "app")
 TITEL = "Fabians Klausurtrainer"
-SCHRIFTEN = []  # ab 5.24 Systemschrift (auf Apple-Geräten SF Pro), nichts mehr einbetten
+# ab 7.0 (Geminis Entwurf 1): Fraunces für Überschriften, Plus Jakarta Sans für alles andere (beide OFL, nur lateinische Zeichen)
+SCHRIFTEN = [("Fraunces", "fraunces-600.woff2", "600"), ("Plus Jakarta Sans", "jakarta.woff2", "200 800")]
 
 
 def lies(pfad):
@@ -25,8 +26,19 @@ def schriften_css():
     return "\n".join(out)
 
 
+def farben_css():
+    """@hell und @dunkel aus farben.css in echte Regeln übersetzen (dunkel: nach Gerät und nach Einstellung)."""
+    def regel(m):
+        art, wahl, inhalt = m.group(1), m.group(2).strip(), m.group(3)
+        if art == "hell":
+            return f'{wahl or ":root"} {{{inhalt}}}'
+        return (f'@media (prefers-color-scheme: dark) {{ :root:not([data-theme="light"]) {wahl} {{{inhalt}}} }}\n'
+                f':root[data-theme="dark"] {wahl} {{{inhalt}}}')
+    return re.sub(r"^@(hell|dunkel)([^{]*)\{([^}]*)\}", regel, lies(os.path.join(APP, "farben.css")), flags=re.M)
+
+
 def baue():
-    css = lies(os.path.join(APP, "stil.css")).replace("/*SCHRIFTEN*/", schriften_css())
+    css = lies(os.path.join(APP, "stil.css")).replace("/*SCHRIFTEN*/", schriften_css() + "\n" + farben_css())
     js = "\n".join(lies(p).rstrip() + "\n" for p in sorted(glob.glob(os.path.join(APP, "[0-9][0-9]-*.js"))))
     if "</script" in js.lower():
         raise SystemExit("Abbruch: </script> im JavaScript")

@@ -198,7 +198,7 @@ function sichtHinweis() {
   if (!S.nutzer || !kannFreunde() || S.profil.hinweis) return null;
   return h("section", { class: "blatt hinweis-karte", "data-k": "sicht-hinweis" },
     h("div", { class: "stapel", style: "gap:4px" }, h("strong", null, S.profil.privat ? "Dein Fortschritt ist privat" : "Dein Fortschritt ist sichtbar"),
-      h("span", { class: "klein" }, S.profil.privat ? "Niemand sieht dich in der Rangliste. Ändern kannst du das unter „Freunde“."
+      h("span", { class: "klein" }, S.profil.privat ? "Niemand sieht dich in der Rangliste. Ändern kannst du das unter „Freunde“, drei Punkte."
         : "Angemeldete sehen deinen Namen, dein Level, deine XP, deine Serie und deinen Fortschritt in Prozent. Antworten und Fehler sieht niemand.")),
     h("div", { class: "zeile", style: "gap:8px" }, knopf(S.profil.privat ? "Okay" : "Verstanden", hinweisGelesen, "hinweis-ok", "klein"),
       S.profil.privat ? null : knopf("Lieber privat", () => setzePrivat(true), "hinweis-privat", "klein zweit")));
@@ -236,11 +236,13 @@ function rangZeile(e, rang) {
   const details = offen ? h("div", { class: "rz-details" },
     h("div", { class: "zeile mini leise", style: "gap:12px" }, h("span", null, e.titel), h("span", null, e.xp + " XP gesamt"), h("span", null, e.stempel + " Stempel")),
     e.ich ? knopf("Profil öffnen", () => geh("profil"), "rang-profil", "klein zweit")
-      : freund ? (S.gem.entfernen === e.id ? knopf("Ja, entfernen", () => entfreunden(e.id), "entfernen-ja-" + e.id, "klein rot") : knopf("Als Freund:in entfernen", () => { S.gem.entfernen = e.id; render(); }, "entfernen-" + e.id, "klein zweit"))
+      : freund ? null
       : knopf([ic("freunde"), "Als Freund:in hinzufügen"], () => befreunden(e.id, e.name), "befreunden-" + e.id, "klein")) : null;
-  return h("div", { class: "rz" + (e.ich ? " ich" : "") + (offen ? " offen" : ""), "data-k": e.ich ? "zeile-ich" : "zeile-" + e.id },
+  const menueE = [freund ? { t: "Als Freund:in entfernen", ic: "muell", rot: true, k: "entfernen-" + e.id, los: async () => { await entfreunden(e.id); if (!freundUids().has(e.id)) toast(e.name + " entfernt", { t: "Rückgängig", los: () => befreunden(e.id, e.name) }); } } : { t: "Als Freund:in hinzufügen", ic: "plus", k: "befreunden-m-" + e.id, los: () => befreunden(e.id, e.name) }];
+  const el = h("div", { class: "rz" + (e.ich ? " ich" : "") + (offen ? " offen" : ""), "data-k": e.ich ? "zeile-ich" : "zeile-" + e.id },
     kopf, fortschrittBalken(e.pr), details,
-    !e.ich && S.gem.ansicht === "alle" && !offen ? h("button", { class: "rz-plus" + (freund ? " ist" : ""), "data-k": (freund ? "ist-freund-" : "plus-") + e.id, "aria-label": freund ? e.name + " ist schon befreundet" : e.name + " hinzufügen", disabled: freund ? true : null, onclick: () => befreunden(e.id, e.name) }, ic(freund ? "check" : "plus")) : null);
+    !e.ich && S.gem.ansicht === "alle" && !offen ? h("button", { class: "rz-plus" + (freund ? " ist" : ""), "data-k": (freund ? "ist-freund-" : "plus-") + e.id, "aria-label": freund ? e.name + " ist schon befreundet" : e.name + " hinzufügen", disabled: freund ? true : null, onclick: () => befreunden(e.id, e.name) }, ic(freund ? "check" : "plus")) : !e.ich && freund ? mehrKnopf("rz-mehr-" + e.id, e.name, menueE) : null);
+  return e.ich ? el : halten(el, e.name, menueE);
 }
 function podest(eintraege) {
   const [a, b, c] = eintraege, wert = (e) => (S.gem.sort === "gesamt" ? e.xp : wocheVon(e));
@@ -260,7 +262,7 @@ function eintraegeFuer(ansicht) {
   return liste.sort((x, y) => wert(y) - wert(x) || (y.xp || 0) - (x.xp || 0));
 }
 function viewFreunde() {
-  const g = S.gem, out = [h("section", { class: "stapel", style: "gap:4px" }, h("h1", null, "Freunde und Rangliste"), h("p", { class: "leise" }, "Wer lernt diese Woche am meisten?"))];
+  const g = S.gem, out = [zurueck("Ich", () => geh("erfolge")), h("h1", null, "Freunde")];
   if (!kannFreunde()) {
     out.push(h("div", { class: "blatt stapel" }, h("p", null, "Freund:innen und die Rangliste gibt es auf der Website ", h("strong", null, "prufungstrainer.netlify.app"), ". Dort meldest du dich mit Google an."),
       h("p", { class: "klein leise" }, "Hier in der Claude-App bleibt dein Lernstand in deinem Claude-Konto. Er ist von dem auf der Website getrennt.")));
@@ -271,7 +273,10 @@ function viewFreunde() {
     return [...out, fuss()];
   }
   gemeinschaftLaden(false);
-  out.push(sichtHinweis());
+  out.push(mehrKnopf("freunde-mehr", null, () => [{ t: "Einladungslink kopieren", ic: "teilen", k: "link-kopieren", los: () => kopieren(einladungsLink(), "Einladungslink") },
+    { t: S.aktualisiert || g.laedt ? "Lädt …" : "Aktualisieren", ic: "wdh", k: "freunde-neu", aus: !!S.aktualisiert, los: aktualisieren }, "-",
+    { t: "Mein Fortschritt ist sichtbar", sub: S.profil.privat ? "Niemand sieht dich" : "Für alle Angemeldeten", an: !S.profil.privat, k: "sichtbar", los: () => setzePrivat(!S.profil.privat) }], "kopf-mehr"), sichtHinweis());
+  if (g.schreibFehler) out.push(h("p", { class: "klein fehler" }, "Dein Profil konnte nicht gespeichert werden (" + g.schreibFehler + ")."));
   if (S.einladung && S.einladung.uid && !freundUids().has(S.einladung.uid)) out.push(h("section", { class: "blatt banner einladung", "data-k": "einladung" },
     avatar(S.einladung.name),
     h("div", { class: "stapel dehn", style: "gap:2px;flex:1 1 160px" }, h("strong", null, S.einladung.name + " lädt dich ein"), h("span", { class: "klein leise" }, "Ihr seht dann gegenseitig euren Fortschritt.")),
@@ -285,24 +290,16 @@ function viewFreunde() {
     [["woche", "Diese Woche"], ["gesamt", "Gesamt"]].map(([id, text]) => h("button", { "data-k": "sort-" + id, "aria-pressed": g.sort === id ? "true" : "false", onclick: () => { g.sort = id; render(); } }, text)));
   const eintraege = eintraegeFuer(g.ansicht);
   const liste = h("section", { class: "blatt stapel rangblatt" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, sortierung,
-      h("button", { class: "textknopf klein", "data-k": "freunde-neu", disabled: S.aktualisiert ? true : null, onclick: aktualisieren }, S.aktualisiert || g.laedt ? "Lädt …" : "Aktualisieren")),
+    sortierung,
     g.ansicht === "alle" ? (() => { const f = h("input", { class: "eingabe", type: "search", placeholder: "Name suchen", "data-k": "suche", "aria-label": "Name suchen", autocomplete: "off" }); f.value = g.suche;
       f.addEventListener("input", () => { g.suche = f.value; const pos = f.selectionStart; render(); const neu = $app.querySelector('[data-k="suche"]'); if (neu) { neu.focus(); try { neu.setSelectionRange(pos, pos); } catch (e) {} } }); return f; })() : null,
     g.fehler ? h("p", { class: "klein fehler", "data-k": "gem-fehler" }, g.fehler === "permission-denied" ? "Die Rangliste ist noch nicht freigeschaltet (Firebase-Regeln fehlen)." : "Laden hat nicht geklappt (" + g.fehler + ").") : null,
     eintraege.length >= 3 && !g.suche ? podest(eintraege) : null,
     legende(),
     h("div", { class: "rangliste", "data-k": "rangliste" }, eintraege.map((e, i) => rangZeile(e, i + 1))),
-    g.ansicht === "freunde" && !anzahlFreunde ? h("p", { class: "klein leise", "data-k": "keine-freunde" }, "Noch keine Freund:innen. Tippe bei „Alle“ auf das Plus, oder schick deinen Einladungslink.") : null,
+    g.ansicht === "freunde" && !anzahlFreunde ? h("p", { class: "klein leise", "data-k": "keine-freunde" }, "Noch keine Freund:innen. Tippe bei „Alle“ auf das Plus, oder schick über die drei Punkte deinen Einladungslink.") : null,
     g.ansicht === "freunde" && privatFreunde() ? h("p", { class: "mini leise", "data-k": "freunde-privat" }, mehrzahl(privatFreunde(), "Freund:in hat", "Freund:innen haben") + " den Fortschritt privat gestellt.") : null,
     g.liste && g.liste.length >= RANG_MAX && g.ansicht === "alle" ? h("p", { class: "mini leise" }, "Gezeigt werden die " + RANG_MAX + " mit den meisten XP.") : null);
   out.push(reiter, liste);
-  out.push(h("section", { class: "blatt stapel" }, h("h2", null, "Freund:innen einladen"),
-    h("p", { class: "klein leise" }, "Wer den Link öffnet und sich anmeldet, ist sofort mit dir befreundet."),
-    h("div", { class: "zeile", style: "gap:8px" }, knopf([ic("klick"), "Einladungslink kopieren"], () => kopieren(einladungsLink(), "Einladungslink"), "link-kopieren", "klein zweit"))));
-  out.push(h("section", { class: "blatt" }, h("div", { class: "einstellung" },
-    h("div", { class: "dehn stapel", style: "gap:1px" }, h("span", { class: "fett" }, "Mein Fortschritt ist sichtbar"), h("span", { class: "klein leise" }, S.profil.privat ? "Aus: Niemand sieht deinen Fortschritt, auch Freund:innen nicht." : "An: Angemeldete sehen Name, Level, XP, Serie und Fortschritt in Prozent.")),
-    schalter(!S.profil.privat, () => setzePrivat(!S.profil.privat), "sichtbar", "Mein Fortschritt ist sichtbar")),
-    g.schreibFehler ? h("p", { class: "klein fehler" }, "Dein Profil konnte nicht gespeichert werden (" + g.schreibFehler + ").") : null));
   return [...out, fuss()];
 }
