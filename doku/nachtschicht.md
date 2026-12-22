@@ -35,3 +35,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 
 ## Verlauf
 - 6.34, 6.35, 6.36 über Netlify veröffentlicht (Tests grün). Live-Kontrolle: Netzsperre in der Sitzung, Netlify meldet „ready“.
+- Nicht live geprüft: Inhalt und Bedienung von 6.34–6.36 auf prufungstrainer.netlify.app (Seite in der Sitzung gesperrt, keine Freigabe nachts). Geprüft sind nur Tests lokal und der Netlify-Status „ready“. Bitte am Handy ansehen.
