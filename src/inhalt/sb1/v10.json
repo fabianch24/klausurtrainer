@@ -392,6 +392,196 @@
    "mehrfach": false,
    "erklaerung": "Das Gruppenpuzzle wurde von Aronson et al. (1978) entwickelt; Slavin entwickelte u. a. die Gruppenrallye und Johnson & Johnson die Konstruktive Kontroverse.",
    "folie": 30
+  },
+  {
+   "id": "sb1-v10-f13",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "In einer Gruppe denkt Ben: „Das merkt doch keiner, wenn ich mich nicht anstrenge.“ Welches Problem von Gruppenarbeit ist das?",
+   "antworten": [
+    "Soziales Faulenzen",
+    "Gimpel-Effekt",
+    "Status-Effekt",
+    "Trittbrettfahrer-Effekt",
+    "Koordinationsschwierigkeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim sozialen Faulenzen strengt man sich weniger an, weil die eigene Leistung nicht auffällt. Beim Trittbrettfahrer-Effekt hält man den eigenen Beitrag dagegen für unwichtig.",
+   "folie": 14
+  },
+  {
+   "id": "sb1-v10-f14",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Alle schweigen, sobald Oliver mit der Eins in Mathe spricht: „Der wird es schon am besten wissen.“ Welcher Effekt liegt vor?",
+   "antworten": [
+    "Status-Effekt",
+    "Gimpel-Effekt",
+    "Trittbrettfahrer-Effekt",
+    "Soziales Faulenzen",
+    "Koordinationsschwierigkeit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Beim Status-Effekt schreibt man einem Mitglied wegen seines Ansehens die größte Kompetenz zu und überlässt ihm die Führung.",
+   "folie": 14
+  },
+  {
+   "id": "sb1-v10-f15",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Bei welcher Aufgabe entsteht das Gruppenergebnis erst aus dem Ganzen der einzelnen Beiträge?",
+   "antworten": [
+    "Konjunktive Aufgabe",
+    "Disjunktive Aufgabe",
+    "Additive Aufgabe",
+    "Lückenproblem",
+    "Widerspruchsproblem"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Konjunktiv: Erst alle Beiträge zusammen ergeben das Ergebnis. Additiv wäre die bloße Summe, disjunktiv kann ein Einzelner allein lösen.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v10-f16",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Ein Hundert-Meter-Lauf dient als Bild für negative Interdependenz. Was drückt es aus?",
+   "antworten": [
+    "Der Erfolg der einen Person bedeutet den Misserfolg der anderen",
+    "Alle erreichen das Ziel nur dann, wenn es jeder Einzelne erreicht",
+    "Die Leistungen aller werden zu einem Gruppenwert zusammengezählt",
+    "Jede Person hat nur einen Teil der nötigen Informationen",
+    "Jedes Mitglied übernimmt in der Gruppe eine feste Rolle"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei negativer Interdependenz erreicht man sein Ziel nur auf Kosten anderer. Die Seilschaft steht dagegen für positive Interdependenz.",
+   "folie": 21
+  },
+  {
+   "id": "sb1-v10-f17",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Frau Yilmaz will bei der Gruppenarbeit individuelle Verantwortlichkeit herstellen. Welche Maßnahme passt dazu?",
+   "antworten": [
+    "Jedes Kind schreibt am Ende einen eigenen kurzen Leistungstest",
+    "Die ganze Gruppe erhält eine gemeinsame Note für das Plakat",
+    "Die Gruppen werden auf sechs bis acht Kinder vergrößert",
+    "Die Aufgabe wird so gestellt, dass eine Person sie lösen kann",
+    "Die Gruppe gibt sich einen Namen und ein eigenes Motto"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Individuelle Verantwortlichkeit heißt, dass sichtbar ist, wer was beigetragen hat, zum Beispiel durch individuelle Tests, Teilaufgaben oder Berichte. Kleine Gruppen helfen dabei.",
+   "folie": 25
+  },
+  {
+   "id": "sb1-v10-f18",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Wie soll mit sozialen Fähigkeiten beim kooperativen Lernen nach der Vorlesung umgegangen werden?",
+   "antworten": [
+    "Sie werden vorher ausdrücklich geübt, die Lehrkraft ist Vorbild",
+    "Sie entstehen von selbst, sobald die Kinder in Gruppen sitzen",
+    "Sie werden erst nach der Gruppenarbeit mit einer Note geprüft",
+    "Sie werden vorausgesetzt, sonst entfällt die Methode",
+    "Sie spielen nur beim Wettbewerb zwischen Gruppen eine Rolle"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Aktives Zuhören, Feedback oder Konflikte lösen werden vor kooperativen Formaten explizit entwickelt, etwa durch Rollenspiele; die Lehrkraft ist Modell.",
+   "folie": 27
+  },
+  {
+   "id": "sb1-v10-f19",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welche Phasen hat entdeckendes Lernen typischerweise (zum Beispiel nach Bruner, 1961)?",
+   "antworten": [
+    "Konfrontation, Entdeckung, Präsentation",
+    "Instruktion, Übung, Leistungstest",
+    "Planung, Stationen, Wochenrückblick",
+    "Vorwissen, Vortrag, Zusammenfassung",
+    "Aufgabe, Einzelarbeit, Korrektur"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zuerst ein echtes Problem (Konfrontation), dann Erkunden (Exploration), dann Vorstellen und Besprechen der Lösungen.",
+   "folie": 49
+  },
+  {
+   "id": "sb1-v10-f20",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "„Woher kommt das Regenwasser?“ Welche Problemsituation nach Aebli (1981) ist das?",
+   "antworten": [
+    "Lückenproblem",
+    "Widerspruchsproblem",
+    "Komplexitätsproblem",
+    "Disjunktives Problem",
+    "Transferproblem"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Lückenprobleme haben eine Ablaufstruktur, deren Schritte geklärt werden, wie beim Weg vom Korn zum Brot. Widerspruchsprobleme verletzen Erwartungen.",
+   "folie": 50
+  },
+  {
+   "id": "sb1-v10-f21",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Wochenplan in Klasse 3: Was gehört nach der Vorlesung dazu?",
+   "antworten": [
+    "Pflicht-, Wahlpflicht- und Zusatzaufgaben für einen festen Zeitraum",
+    "Ausschließlich frei gewählte Aktivitäten ohne festen Zeitraum",
+    "Ein gemeinsamer Lehrkraftvortrag für jeden Tag der Woche",
+    "Die gleiche Aufgabe für alle in derselben Reihenfolge",
+    "Nur Aufgaben aus einem einzigen Lernbereich"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Ein Wochenplan ist ein schriftlicher Plan über einen festen Zeitraum mit Aufgaben aus verschiedenen Lernbereichen, aufgeteilt in Pflicht, Wahlpflicht und Zusatz.",
+   "folie": 58
+  },
+  {
+   "id": "sb1-v10-f22",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Was gilt als Vorteil des adaptiven Unterrichts (Hardy, Decristan & Klieme, 2019)?",
+   "antworten": [
+    "Er verbindet Planung im Großen mit Unterstützung in der Situation",
+    "Er verzichtet vollständig auf die Steuerung durch die Lehrkraft",
+    "Er trennt die Kinder dauerhaft in Leistungsgruppen",
+    "Er braucht keine Diagnostik vor und während des Unterrichts",
+    "Seine Prinzipien sind einheitlich definiert und vollständig erforscht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Makro- und Mikroebene werden verknüpft, mit Fokus auf Diagnostik und hoher Steuerung. Die Definitionen sind jedoch uneinheitlich.",
+   "folie": 55
   }
  ],
  "aussagen": [
