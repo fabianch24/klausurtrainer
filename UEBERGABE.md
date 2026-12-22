@@ -17,10 +17,10 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
-- **Live: 6.38 (22.12.2026), Zweig `claude/project-thread-h21thr`, NICHT auf main.** Neue Arbeit und jeder Deploy müssen davon ausgehen, sonst geht Live-Stand verloren (vorher `git log origin/main` auf Neueres prüfen). Nach main nur per Squash (Branch-Verlauf enthält große Prüfdateien). Fabian hat noch nicht entschieden, ob nach main.
-- Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.38): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
-- Offen: FD1 Vorlesung 8 (keine Folien-PDF in Drive); Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.38 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
-- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft; Stichpunkte zum Abhaken beim Selbstvergleich.
+- **Live: 6.39 (22.12.2026), Zweig `claude/project-thread-h21thr`, NICHT auf main.** Neue Arbeit und jeder Deploy müssen davon ausgehen, sonst geht Live-Stand verloren (vorher `git log origin/main` auf Neueres prüfen). Nach main nur per Squash (Branch-Verlauf enthält große Prüfdateien). Fabian hat noch nicht entschieden, ob nach main.
+- Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.39): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
+- Offen: FD1 Vorlesung 8 (keine Folien-PDF in Drive); Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.39 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
+- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Regeln für alle Projekte (Kurzfassung)

@@ -40,3 +40,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 - Zusammenfassungen („Einfach erklärt“) Literatur- und Sprachdidaktik mit den Folien abgeglichen (Gratis-KI, grob; FW1 V9 selbst gelesen): keine echten Fehler.
 - 6.37: 14 offene Fragen zum Erklären/Vergleichen für Literaturdidaktik (Idee: Prüfungsformat üben).
 - 6.38: drei Feldermodell-Sätze mit Nachfeld (FW1 V9, Folie 55/57).
+- 6.39: Stichpunkte beim Selbstvergleich abhakbar.

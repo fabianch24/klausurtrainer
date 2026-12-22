@@ -65,7 +65,7 @@ function viewOffen(p) {
   if (!e) return [...kopf, frage];
   if (e.selbst) return [...kopf, frage, h("section", { class: "blatt stapel", "data-k": "offen-ergebnis" },
     h("div", { class: "stapel", style: "gap:2px", "data-k": "offen-muster" }, h("span", { class: "klein fett" }, it.typ === "o" ? "Musterlösung (Stichpunkte aus den Folien)" : "Musterlösung (Karteikarte)"),
-      Array.isArray(d.hinten) ? h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, d.hinten.map((x) => inline(x, "li"))) : mitStil(inline(d.hinten, "p", "klein"), "margin:0"),
+      Array.isArray(d.hinten) ? h("div", { class: "stapel", style: "gap:0", "data-k": "offen-punkte" }, h("span", { class: "mini leise" }, "Hake ab, was in deiner Antwort vorkam."), d.hinten.map((x) => h("label", { class: "klein offen-punkt" }, h("input", { type: "checkbox" }), inline(x, "span")))) : mitStil(inline(d.hinten, "p", "klein"), "margin:0"),
       h("span", { class: "mini leise" }, fs.haupt + (fs.zusatz ? " · " + fs.zusatz : ""))),
     h("span", { class: "klein" }, "Wie gut war deine Antwort?"),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },

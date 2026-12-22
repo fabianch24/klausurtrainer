@@ -1330,3 +1330,5 @@ button, .opt { -webkit-touch-callout: none; }
 .lz-lekt-text > summary { cursor: pointer; font-weight: 700; }
 .lz-lekt-text > * + * { margin-top: 8px; }
 .lz-lekt-text ul { padding-left: 1.1em; display: flex; flex-direction: column; gap: 4px; }
+.offen-punkt { display: flex; gap: 10px; align-items: flex-start; min-height: 36px; padding: 6px 0; cursor: pointer; }
+.offen-punkt input { width: 20px; height: 20px; flex: none; margin: 0; }
