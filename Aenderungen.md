@@ -4,7 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
-- **6.48 Originalfolien bei „Folie für Folie“ (22.12.2026):** Zu jedem Eintrag steht die echte Folie aus der Vorlesungs-PDF, antippen vergrößert. Nur mit Fabians Anmeldung: Die PDF kommt über das Google-Skript aus Drive, wird auf dem Gerät gemerkt und steht weder in der Website noch im Repo. Mit Folien gibt es eigene Notizen.
+- **6.48 Originalfolien bei „Folie für Folie“ (22.12.2026):** Zu jedem Eintrag steht die echte Folie aus der Vorlesungs-PDF, antippen vergrößert; die Stichpunkte darunter entfallen dann. Nur mit Fabians Anmeldung: Die PDF kommt über das Google-Skript aus Drive, wird auf dem Gerät gemerkt und steht weder in der Website noch im Repo. Mit Folien gibt es eigene Notizen.
 - **6.47 Drei offene Fragen Literaturdidaktik (22.12.2026):** zu Diagnostik (Vorlesung 2) und Kinderliteratur (Vorlesung 8), je mit Folie.
 - **6.46 Neun Fragen Literaturdidaktik (22.12.2026):** fünf zur Erzählkompetenz (Vorlesung 9), vier zu Vielfalt (Vorlesung 10), je mit Folie. Zwei Tippfehler in BWA-Mitlesen.
 - **6.45 Vier Fragen Literaturdidaktik Vorlesung 2 (22.12.2026):** Entwicklungsmodell, Prozess- und Erziehungsmodelle, Diagnostik; je mit Folie.

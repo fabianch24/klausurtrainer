@@ -6,7 +6,7 @@ Diese Datei sichert das Wissen aus dem alten Claude-Projekt „Assistent“. Die
 Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.app (Netlify-Seite prufungstrainer, Site-ID eac656a9-cb38-4ca3-a80b-2b7acb5c74a2). Für Fabian zweitrangig hinter dem Kraftbuch.
 
 ## Arbeitsweise
-- Code nur im Repo fabianch24/klausurtrainer (main; Stand 22.12. öffentlich sichtbar). Seit 11.12. getrennt: Kraftbuch in fabianch24/kraftbuch, Connector KI-Zentrale in fabianch24/ki-zentrale. Hier nichts unter gym/ oder netlify/functions/mcp/ ändern; netlify/functions/ki (KI-Chat der App) bleibt hier.
+- Code nur im Repo fabianch24/klausurtrainer (main; öffentlich, so gewollt). Seit 11.12. getrennt: Kraftbuch in fabianch24/kraftbuch, Connector KI-Zentrale in fabianch24/ki-zentrale. Hier nichts unter gym/ oder netlify/functions/mcp/ ändern; netlify/functions/ki (KI-Chat der App) bleibt hier.
 - Klonen, `bash tests/ci.sh voll` (Playwright, ~4 Min) muss grün sein, vor dem Push rebasen.
 - Veröffentlichen ohne Actions: lokal bauen und testen, Ordner nur mit website/, netlify/, netlify.toml anlegen, Netlify-Werkzeug deploy-site (siteId oben), gelieferten `npx -y @netlify/mcp@latest …`-Befehl in dem Ordner mit `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=~/.ccr/ca-bundle.crt` ausführen (Token 30 Min). Netlify baut nichts, bündelt nur Funktionen.
 - Neue Vorlesungen landen im Connector erst nach einem neuen Deploy der KI-Zentrale.
@@ -19,7 +19,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 ## Stand
 - **Live: 6.48 (22.12.2026 abends), Zweig `claude/project-thread-4d6t2s`** (baut auf main auf, noch nicht nach main). Vor jedem Deploy von diesem Stand ausgehen.
 - 6.48 Originalfolien bei „Folie für Folie“: PDF kommt nur mit Fabians Anmeldung über das Google-Skript (`folien-pdf`, Version 24), wird nie in Website oder Repo gelegt. Am iPhone noch ungeprüft.
-- Offen: **Das Repo ist öffentlich** (nicht privat) und enthält Folientexte, Buchtexte (wissen/) und Dateinamen mit Fabians Namen. Fabian ist informiert.
+- Das Repo ist öffentlich; Fabian (22.12.): bleibt so, die Folien sind ohnehin öffentlich verfügbar.
 - Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.47): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
 - Offen: FD1 Vorlesung 8 (keine Folien-PDF in Drive); Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.47 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
 - Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.

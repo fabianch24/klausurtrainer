@@ -373,11 +373,11 @@ function infoBox(p) {
 // Folie für Folie (ab 5.56, Fabians Wunsch „der Vorlesung in der App folgen“): jede Folie mit Text, Titel und Stichpunkte
 function mitlesenBlatt(p, v) {
   const z = folienBildAn(v) ? folienStand(v) : null, bilder = z && z.status === "da" ? z : null; // ab 6.48: Originalfolien aus Drive
-  return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t, i) => h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
+  return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t, i) => { const bild = bilder ? folieBild(bilder, bilder.nummern ? bilder.nummern[i] : t.bis) : null; return h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
     h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
-    bilder ? folieBild(bilder, bilder.nummern ? bilder.nummern[i] : t.bis) : null,
-    t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null,
-    h("div", { class: "folie-schreibraum", "aria-hidden": "true" }))));  // ab 5.62 (Fabian: „mehr Platz zum Schreiben bei Folie für Folie“): liniertes Feld unter jeder Folie
+    bild,
+    !bild && t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null,
+    h("div", { class: "folie-schreibraum", "aria-hidden": "true" })); }));  // ab 5.62 (Fabian: „mehr Platz zum Schreiben bei Folie für Folie“): liniertes Feld unter jeder Folie
 }
 // Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Knopf zur PDF in Google Drive, nur für Fabian (wie Mein Tag, tagSichtbar). Die Dateien sind in
 // Drive nicht freigegeben, ein anderes Konto bekäme dort nur „Zugriff anfordern“. Kennungen aus wissen/folien.json (daten.py → v.pdf).
