@@ -80,7 +80,7 @@
    "titel": "Bedeutungsunterscheidung von Lauten",
    "punkte": [
     "Laute meist bedeutungslose, aber häufig bedeutungsunterscheidend (Minimalpaare)",
-    "Beispiele: Wand–Wald [n]–[l]; Dorf–Torf [d]–[t]; Tasse–Tasche [s]–[S]",
+    "Beispiele: Wand–Wald [n]–[l]; Dorf–Torf [d]–[t]; Tasse–Tasche [s]–[ʃ]",
     "Phonologie untersucht funktionale Rolle, **Phonetik** untersucht messbare physiologische/physikalische Eigenschaften"
    ]
   },
@@ -244,9 +244,9 @@
    "titel": "Konsonanten im Deutschen",
    "punkte": [
     "Labiale: bilabial [p,b,m] – Puppe, Bube, Mumie; labiodental [f,v] – Phase, Vase",
-    "Koronale: alveolare [t,d,s,z,n,l,(r)] – Tüte, Dorn, City, …; postalveolare [S,Z] – Schuh, Gelee",
-    "Dorsale: palatale [ç,j] – China, ja; velare [k,g,x] – Kai, Gau, Ach; uvulare [K] – Ritter",
-    "Zusätzlich: [h, PGlottalerPlosiv] – Hallo, Au (glottal, laryngal)"
+    "Koronale: alveolare [t,d,s,z,n,l,(r)] – Tüte, Dorn, City, …; postalveolare [ʃ,ʒ] – Schuh, Gelee",
+    "Dorsale: palatale [ç,j] – China, ja; velare [k,g,x] – Kai, Gau, Ach; uvulare [ʁ] – Ritter",
+    "Zusätzlich: [h, ʔ] (Glottalplosiv) – Hallo, Au (glottal, laryngal)"
    ]
   },
   {
@@ -264,10 +264,10 @@
    "bis": 37,
    "titel": "Konsonanten – Klassifikation nach Art & Artikulator",
    "punkte": [
-    "Plosive: labial [p,b]; koronal [t,d]; dorsal [k,g]; glottal [P]",
-    "Frikative: labial [f,v]; koronal [s,z,S,Z]; dorsal [x,X,K]; glottal [h]",
-    "Vibranten (Trills): dorsal [K]; koronal [r]; labial [B] (paralinguistisch)",
-    "Nasale, Laterale, Approximanten: Nasale labial [m]; koronal [n]; dorsal [N]; Laterale [l]; Approximanten labial [w]; koronal [ô]"
+    "Plosive: labial [p,b]; koronal [t,d]; dorsal [k,g]; glottal [ʔ]",
+    "Frikative: labial [f,v]; koronal [s,z,ʃ,ʒ]; dorsal [x,χ,ʁ]; glottal [h]",
+    "Vibranten (Trills): dorsal [ʁ]; koronal [r]; labial [ʙ] (paralinguistisch)",
+    "Nasale, Laterale, Approximanten: Nasale labial [m]; koronal [n]; dorsal [ŋ]; Laterale [l]; Approximanten labial [w]; koronal [ɹ]"
    ]
   },
   {
@@ -288,7 +288,7 @@
     "Velum (weicher Gaumen) entscheidet über Nasalität",
     "Gesenktes Velum: Luft strömt durch Nase, Mundraum geschlossen",
     "Gehobenes Velum: Nasalweg versperrt",
-    "Beispiel: Deutscher nasaler [N] in Anker; andere Sprachen (Französisch, Polnisch, Portugiesisch) haben produktive Vokalnasale"
+    "Beispiel: Deutscher nasaler [ŋ] in Anker; andere Sprachen (Französisch, Polnisch, Portugiesisch) haben produktive Vokalnasale"
    ]
   },
   {
@@ -350,9 +350,9 @@
    "bis": 48,
    "titel": "Phon vs. Phonem – Notationskonvention",
    "punkte": [
-    "Objektiv unterschiedliche Phone: Kuh [k] vs. Kiel [kh] (aspiriertes k)",
-    "gerolltes Zungenspitzen‑r [r] vs. gerolltes Zäpfchen‑r [K]",
-    "Stella [t] vs. Teller [th]",
+    "Objektiv unterschiedliche Phone: Kuh [k] vs. Kiel [kʰ] (aspiriertes k)",
+    "gerolltes Zungenspitzen‑r [r] vs. gerolltes Zäpfchen‑r [ʁ]",
+    "Stella [t] vs. Teller [tʰ]",
     "Phoneme werden in Schrägstrichen notiert: /k/ /r/ /t/ …"
    ]
   },
@@ -403,9 +403,9 @@
    "titel": "Aufgaben – Umlaut",
    "punkte": [
     "Überlegung zum Umlaut anhand des deutschen Vokalinventars",
-    "Gemeinsame artikulatorische Eigenschaften der betroffenen Vokale [a,u:,o:,U,O] und [E,y:,ø,Y,œ]",
+    "Gemeinsame artikulatorische Eigenschaften der betroffenen Vokale [a,uː,oː,ʊ,ɔ] und [ɛ,yː,ø,ʏ,œ]",
     "Beispiele: a. Huhn – Hü hner; b. Holz – Hö lzer; c. Kahn – Kä hne; d. Mutter – Mütter; e. hohl – Höhle",
-    "Warum keine Alternation für [e], [i] und [I:]?"
+    "Warum keine Alternation für [e], [i] und [ɪː]?"
    ]
   }
  ]

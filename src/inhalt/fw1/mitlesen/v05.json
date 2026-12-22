@@ -223,9 +223,9 @@
    "bis": 29,
    "titel": "Graphem und Phonem",
    "punkte": [
-    "/a:/ ↔ <a> (Wal), <aa> (Saal), <ah> (kahl)",
+    "/aː/ ↔ <a> (Wal), <aa> (Saal), <ah> (kahl)",
     "/a/ ↔ <a> (matt)",
-    "/e:/ ↔ <e> (Met), <ee> (Beet), <eh> (Wehr)"
+    "/eː/ ↔ <e> (Met), <ee> (Beet), <eh> (Wehr)"
    ]
   },
   {
@@ -333,7 +333,7 @@
    "titel": "Morphologisches Prinzip",
    "punkte": [
     "Ziel des **morphologischen Prinzips**: gleiche Schreibweise für verschiedene Vorkommen eines Wortes („Schemakonstanz“).",
-    "Führt zu unterschiedlichen Schreibweisen durch Auslautverhärtung: Kind – Kinder, [kInt] ∼ [kInd5], <*kint> ∼ <*kinda>, <kind> ∼ <kinder>.",
+    "Führt zu unterschiedlichen Schreibweisen durch Auslautverhärtung: Kind – Kinder, [kɪnt] ∼ [kɪndɐ], <*kint> ∼ <*kinda>, <kind> ∼ <kinder>.",
     "Im Mittelhochdeutschen wurde Auslautverhärtung noch schriftlich dargestellt (z.B. Tag als <tac>, Tage als <tage>)."
    ]
   },

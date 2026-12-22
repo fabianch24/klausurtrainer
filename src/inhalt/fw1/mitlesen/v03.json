@@ -60,8 +60,8 @@
    "bis": 8,
    "titel": "Aufgaben",
    "punkte": [
-    "Überlegen Sie anhand des deutschen Vokalinventars, wie das Phänomen Umlaut erfasst werden kann. Welche gemeinsamen artikulatorischen Eigenschaften haben die von Umlaut betroffenen Vokale [a,u:,o:,U,O] sowie die Umlaute [E,y,ø,Y,œ]?",
-    "Beispiele: a. Huhn – Hühner b. Holz – Hölzer c. Krahn – Krähne d. Mutter – Mütter e. hohl – Höhle Warum gibt es keine Alternation für [e], [i] und [I]?"
+    "Überlegen Sie anhand des deutschen Vokalinventars, wie das Phänomen Umlaut erfasst werden kann. Welche gemeinsamen artikulatorischen Eigenschaften haben die von Umlaut betroffenen Vokale [a,uː,oː,ʊ,ɔ] sowie die Umlaute [ɛ,y,ø,ʏ,œ]?",
+    "Beispiele: a. Huhn – Hühner b. Holz – Hölzer c. Krahn – Krähne d. Mutter – Mütter e. hohl – Höhle Warum gibt es keine Alternation für [e], [i] und [ɪ]?"
    ]
   },
   {
@@ -75,7 +75,7 @@
    "bis": 10,
    "titel": "Aufgaben",
    "punkte": [
-    "Alle Umlaute sind gerundet bei vorderer Zungenlage. Die Vokale [e], [i] und [I:] werden schon vorne artikuliert. Daher kann hier keine weitere Umlautbildung stattfinden."
+    "Alle Umlaute sind gerundet bei vorderer Zungenlage. Die Vokale [e], [i] und [ɪː] werden schon vorne artikuliert. Daher kann hier keine weitere Umlautbildung stattfinden."
    ]
   },
   {
@@ -117,7 +117,7 @@
    "bis": 16,
    "titel": "Phonem vs. Phon",
    "punkte": [
-    "Ein Phonem kann mehreren Phonen entsprechen: /ç/ – [ç, x, X, S, kh]",
+    "Ein Phonem kann mehreren Phonen entsprechen: /ç/ – [ç, x, χ, ʃ, kʰ]",
     "Beispiele: China, Macht, Kuchen, China (idiolektale/dialektale Variante)"
    ]
   },
@@ -233,8 +233,8 @@
    "titel": "Elision",
    "punkte": [
     "Tilgung von Segmenten in der Aussprache, beeinflusst durch Sprechtempo, rhythmische Gliederung und segmentelle Umgebung",
-    "Unterarten: **Synkope** (Ausfall im Wortinneren, z.B. Schwa‑Tilgung vor Nasal [ge:n] für ‘gehen’)",
-    "Unterarten: **Apokope** (Ausfall am Wortende, z.B. [nIç] für ‘nicht’)"
+    "Unterarten: **Synkope** (Ausfall im Wortinneren, z.B. Schwa‑Tilgung vor Nasal [geːn] für ‘gehen’)",
+    "Unterarten: **Apokope** (Ausfall am Wortende, z.B. [nɪç] für ‘nicht’)"
    ]
   },
   {
@@ -243,8 +243,8 @@
    "titel": "Epenthese",
    "punkte": [
     "Einfügung von Stützkonsonanten oder -vokalen zur Lauterleichterung",
-    "Typisch: glottaler Plosiv am Anfang vokal‑anlautender Wörter und zwischen zwei Vokalen ([Pu:t@], [Pauto] …)",
-    "Plosivepenthese zwischen Nasal‑Frikativ‑Sequenzen: /fYnf/ → [fYmpf]; /hans/ → [hants]"
+    "Typisch: glottaler Plosiv am Anfang vokal‑anlautender Wörter und zwischen zwei Vokalen ([ʔuːtə], [ʔauto] …)",
+    "Plosivepenthese zwischen Nasal‑Frikativ‑Sequenzen: /fʏnf/ → [fʏmpf]; /hans/ → [hants]"
    ]
   },
   {
@@ -253,8 +253,8 @@
    "titel": "Assimilation",
    "punkte": [
     "Angleichung eines Lautes an Umgebungslaut, meist Artikulationsort, teilweise Stimmhaftigkeit",
-    "**Regressive Assimilation**: Angleichung des vorangehenden Lautes an den folgenden (z.B. [fYmpf] für 5, [baNk])",
-    "**Progressive Assimilation**: Angleichung des folgenden Lautes an den vorangehenden (häufig bei /en/), Beispiele [le:bm, re:gN, pakN]"
+    "**Regressive Assimilation**: Angleichung des vorangehenden Lautes an den folgenden (z.B. [fʏmpf] für 5, [baŋk])",
+    "**Progressive Assimilation**: Angleichung des folgenden Lautes an den vorangehenden (häufig bei /en/), Beispiele [leːbm, reːgŋ, pakŋ]"
    ]
   },
   {
@@ -281,7 +281,7 @@
    "titel": "Metathese",
    "punkte": [
     "Lautumstellung innerhalb eines Wortes (z.B. Roland → Orlando → Ronaldo, brennen → burn)",
-    "Häufig in Kindersprache und bei Legasthenie (z.B. ‘Ulrike’ → [u:Kilk@], ‘Salagne’ für ‘Lasagne’)"
+    "Häufig in Kindersprache und bei Legasthenie (z.B. ‘Ulrike’ → [uːʁilkə], ‘Salagne’ für ‘Lasagne’)"
    ]
   },
   {
@@ -290,8 +290,8 @@
    "titel": "Auslautverhärtung",
    "punkte": [
     "Unterart der **Neutralisierung**: stimmhafte Obstruenten (Plosive, Frikative) werden am Silbenrand stimmlos ausgesprochen",
-    "Führt zu Diskrepanz zwischen Lautschrift und Orthografie (z.B. Hund: [hUnt] vs. Schreibweise)",
-    "Weitere Beispiele: Maus [maUs], doof [do:f], Weg [ve:k]"
+    "Führt zu Diskrepanz zwischen Lautschrift und Orthografie (z.B. Hund: [hʊnt] vs. Schreibweise)",
+    "Weitere Beispiele: Maus [maʊs], doof [doːf], Weg [veːk]"
    ]
   },
   {
@@ -299,7 +299,7 @@
    "bis": 45,
    "titel": "Auslautverhärtung (Ausnahmen)",
    "punkte": [
-    "Stimmhafte Obstruenten bleiben innerhalb eines Wortes erhalten, wenn sie Silbenanfang der nächsten Silbe bilden (z.B. Hund – Hunde [hUnt – hUnd@])",
+    "Stimmhafte Obstruenten bleiben innerhalb eines Wortes erhalten, wenn sie Silbenanfang der nächsten Silbe bilden (z.B. Hund – Hunde [hʊnt – hʊndə])",
     "Nicht an Silben‑ oder Wortgrenzen: Beispiele Mäuse, doofe, Nässe",
     "Stimmhafte Obstruenten existieren nur im Silbenansatz"
    ]
