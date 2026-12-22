@@ -42,3 +42,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 - 6.38: drei Feldermodell-Sätze mit Nachfeld (FW1 V9, Folie 55/57).
 - 6.39: Stichpunkte beim Selbstvergleich abhakbar.
 - Neue Runde: „Einfach erklärt“ Bildungswissenschaften und Lektüre-Zahlen (Fischer, Gold) gegengeprüft: keine Fehler gefunden.
+- 6.41: 12 Tippfehler im Semesterüberblick.

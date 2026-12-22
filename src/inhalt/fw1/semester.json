@@ -60,7 +60,7 @@
   },
   {
    "titel": "Phonetik: Die Physik der Laute",
-   "erklaerung": "Die Phonetik untersucht die konkreten, messbaren physikalischen und körperlichen Eigenschaften menschlicher Sprachlaute. Sie unterteilt sich in drei Teilbereiche: die artikulatorische Phonetik (Lauterzeugung im Körper), die akustische Phonetik (Schallwellen) und die auditive Phonetik (Wahrnehmung im Ohr). Die Entstehung eines Lautes verläuft in drei Schritten: Initiation (Erzeugung des Luftstroms beim Ausatmen), Phonation (Erzeugung eines Grundtons durch die Stimmlippen in der Stimmritze) und Artikulation (Formung des Lautes im Ansatzrohr oberhalb des Kehlkopfs). Bewegliche Organe wie die Zunge heißen aktive Artikulatoren, unbewegliche wie die Zähne passive Artikulatoren. Man unterscheidet grundsätzlich Vokale, bei denen die Luft ungehindert ausströmt, von Konsonanten, bei denen Verengungen oder Verschlüsse gebildet werden. Konsonanten werden nach drei Parametern klassifiziert: Artikulationsort, Artikulationsart und Stimmhaftigkeit. Je nach Behinderung des Luftstroms unterscheidet man Geräuschlaute wie Plosive und Frikative von klangreichen Sonoranten wie Nasalen, Lateralen und Vibranten. Stimmhaftigkeit bedeutet, dass die Stimmlippen während der Lautbildung vibrieren. Zur exakten Darstellung von Lauten verwendet man das Internationales Phonetisches Alphabet, das Laute stets in eckige Klammern setzt.",
+   "erklaerung": "Die Phonetik untersucht die konkreten, messbaren physikalischen und körperlichen Eigenschaften menschlicher Sprachlaute. Sie unterteilt sich in drei Teilbereiche: die artikulatorische Phonetik (Lauterzeugung im Körper), die akustische Phonetik (Schallwellen) und die auditive Phonetik (Wahrnehmung im Ohr). Die Entstehung eines Lautes verläuft in drei Schritten: Initiation (Erzeugung des Luftstroms beim Ausatmen), Phonation (Erzeugung eines Grundtons durch die Stimmlippen in der Stimmritze) und Artikulation (Formung des Lautes im Ansatzrohr oberhalb des Kehlkopfs). Bewegliche Organe wie die Zunge heißen aktive Artikulatoren, unbewegliche wie die Zähne passive Artikulatoren. Man unterscheidet grundsätzlich Vokale, bei denen die Luft ungehindert ausströmt, von Konsonanten, bei denen Verengungen oder Verschlüsse gebildet werden. Konsonanten werden nach drei Parametern klassifiziert: Artikulationsort, Artikulationsart und Stimmhaftigkeit. Je nach Behinderung des Luftstroms unterscheidet man Geräuschlaute wie Plosive und Frikative von klangreichen Sonoranten wie Nasalen, Lateralen und Vibranten. Stimmhaftigkeit bedeutet, dass die Stimmlippen während der Lautbildung vibrieren. Zur exakten Darstellung von Lauten verwendet man das Internationale Phonetische Alphabet, das Laute stets in eckige Klammern setzt.",
    "beispiel": "Beim Aussprechen des Lautes [f] wird die untere Lippe an die oberen Schneidezähne gelegt, sodass ein Reibelaut ohne Stimmbandvibration entsteht.",
    "begriffe": [
     {
@@ -89,7 +89,7 @@
     },
     {
      "begriff": "IPA",
-     "einfach": "Ein internationales länderspezifisch unabhängiges Alphabet zur exakten phonetischen Transkription von Lauten."
+     "einfach": "Ein internationales länderunabhängiges Alphabet zur exakten phonetischen Transkription von Lauten."
     },
     {
      "begriff": "Obstruenten",
@@ -161,7 +161,7 @@
   },
   {
    "titel": "Phonologie II: Silbenstruktur und Prosodie",
-   "erklaerung": "Die Silbe ist die kleinste übergeordnete Sprecheinheit der Phonologie. Jede Silbe besteht aus festen Bausteinen: dem meist durch einen Vokal gebildeten Silbenkern, dem vorangehenden Anfangsrand und dem nachfolgenden Endrand. Silbenkern und Endrand bilden zusammen den Silbenreim. Die Sonoritätshierarchie regelt die Abfolge der Laute: Die Schallfülle muss von den Rändern der Silbe zum Silbenkern hin ansteigen und danach wieder abfallen. Reicht die Kapazität im Silbenkern nicht aus oder liegt ein ungespannter Kurzvokal vor, gelten strikte Regeln für die Komplexität des Endrands. Eine Besonderheit des Deutschen ist das Silbengelenk, auch Ambisyllabizität genannt. Dabei gehört ein Konsonant nach einem Kurzvokal phonologisch gleichzeitig zum Endrand der ersten und zum Anfangsrand der zweiten Silbe. Andere Sprachen weisen ganz eigene silbische Muster auf. Das Hawaiianische erlaubt beispielsweise prinzipfältig keine Konsonanten am Silbenende. Das Japanische wiederum misst Sprachrhythmus nicht primär in Silben, sondern in Moren als Gewichtseinheiten. Das Türkische nutzt das Prinzip der Vokalharmonie, bei dem sich nachfolgende Vokale an die Merkmale des vorangehenden Vokals anpassen.",
+   "erklaerung": "Die Silbe ist die kleinste übergeordnete Sprecheinheit der Phonologie. Jede Silbe besteht aus festen Bausteinen: dem meist durch einen Vokal gebildeten Silbenkern, dem vorangehenden Anfangsrand und dem nachfolgenden Endrand. Silbenkern und Endrand bilden zusammen den Silbenreim. Die Sonoritätshierarchie regelt die Abfolge der Laute: Die Schallfülle muss von den Rändern der Silbe zum Silbenkern hin ansteigen und danach wieder abfallen. Reicht die Kapazität im Silbenkern nicht aus oder liegt ein ungespannter Kurzvokal vor, gelten strikte Regeln für die Komplexität des Endrands. Eine Besonderheit des Deutschen ist das Silbengelenk, auch Ambisyllabizität genannt. Dabei gehört ein Konsonant nach einem Kurzvokal phonologisch gleichzeitig zum Endrand der ersten und zum Anfangsrand der zweiten Silbe. Andere Sprachen weisen ganz eigene silbische Muster auf. Das Hawaiianische erlaubt beispielsweise grundsätzlich keine Konsonanten am Silbenende. Das Japanische wiederum misst Sprachrhythmus nicht primär in Silben, sondern in Moren als Gewichtseinheiten. Das Türkische nutzt das Prinzip der Vokalharmonie, bei dem sich nachfolgende Vokale an die Merkmale des vorangehenden Vokals anpassen.",
    "beispiel": "Im Wort „Kippe“ bildet das [p] ein Silbengelenk, weil es die erste kurze Silbe schließt und die zweite beginnt.",
    "begriffe": [
     {
@@ -352,7 +352,7 @@
     },
     {
      "begriff": "Rektionskomposition",
-     "einfach": "Ein Kompositum, bei dem der erste Bestandteil das Objekt des verblen zweiten Bestandteils bildet."
+     "einfach": "Ein Kompositum, bei dem der erste Bestandteil das Objekt des verbalen zweiten Bestandteils bildet."
     }
    ],
    "vorlesungen": [
@@ -470,7 +470,7 @@
    "v": 1
   },
   {
-   "text": "Phonetik untersucht die physikalischen Eigenschaft von Lauten, während Phonologie deren Funktion im Sprachsystem analysiert.",
+   "text": "Phonetik untersucht die physikalischen Eigenschaften von Lauten, während Phonologie deren Funktion im Sprachsystem analysiert.",
    "v": 2
   },
   {
@@ -506,7 +506,7 @@
    "v": 6
   },
   {
-   "text": "Flexion erzeugt verschiedene Wortformen eines Lemma ohne Wortartwechsel, während Wortbildung neue Lemmata bildet.",
+   "text": "Flexion erzeugt verschiedene Wortformen eines Lemmas ohne Wortartwechsel, während Wortbildung neue Lemmata bildet.",
    "v": 6
   },
   {

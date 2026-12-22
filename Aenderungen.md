@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **6.41 Tippfehler im Semesterüberblick (22.12.2026):** 12 Tipp- und Grammatikfehler in Literaturdidaktik, Bildungs- und Sprachwissenschaft behoben.
 - **6.40 Datum unten stimmt (22.12.2026):** Unten in der App steht jetzt „Stand 22.12.2026“ (vorher das Datum der letzten automatisch erzeugten Vorlesung), damit man sieht, ob die neue Fassung angekommen ist.
 - **6.39 Stichpunkte abhaken (22.12.2026):** Beim Vergleichen der offenen Fragen ohne KI kann man die Stichpunkte der Musterlösung abhaken, um zu sehen, was in der eigenen Antwort fehlte.
 - **6.38 Mehr Sätze mit Nachfeld (22.12.2026):** Drei neue Sätze im Feldermodell-Trainer (Komplement-, Relativ- und weil-Satz im Nachfeld, nach Vorlesung 9, Folie 55/57).
