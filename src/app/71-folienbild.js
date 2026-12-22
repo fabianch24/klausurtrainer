@@ -29,6 +29,27 @@ async function folienSeiten(d) {
   for (let n = 1; n <= doc.numPages; n++) { const s = await doc.getPage(n), g = s.getViewport({ scale: 1 }); seiten.push({ seite: s, breite: g.width, hoehe: g.height, url: null, laeuft: null }); }
   return seiten;
 }
+// Andere Fassung der PDF (Seitenzahl weicht ab, z. B. Sprachwissenschaft V1: 59 statt 51): Einträge nach ihrem Text den Seiten zuordnen.
+// Reihenfolge bleibt erhalten; bei Gleichstand gewinnt die Seite nahe der erwarteten Stelle.
+const folienWoerter = (s) => (String(s).normalize("NFKC").toLowerCase().match(/[a-zäöüß0-9]{4,}/g) || []).map((w) => w.slice(0, 5));
+function folienZuordnen(eintraege, texte, folienzahl) {
+  const seiten = texte.map((t) => new Set(folienWoerter(t))), n = seiten.length;
+  let wert = new Array(n).fill(0); const woher = [];
+  for (const t of eintraege) {
+    const w = folienWoerter(t.titel + " " + t.punkte.join(" ")), soll = (t.bis * n) / (folienzahl || n) - 1, her = new Array(n), neu = new Array(n);
+    let best = -Infinity, wo = 0;
+    for (let p = 0; p < n; p++) {
+      if (wert[p] > best) { best = wert[p]; wo = p; }
+      const punkte = w.length ? w.filter((x) => seiten[p].has(x)).length / w.length : 0;
+      her[p] = wo; neu[p] = best + punkte - (0.2 * Math.abs(p - soll)) / n;
+    }
+    woher.push(her); wert = neu;
+  }
+  let p = wert.indexOf(Math.max(...wert));
+  const aus = new Array(eintraege.length);
+  for (let i = eintraege.length - 1; i >= 0; i--) { aus[i] = p + 1; p = woher[i][p]; }
+  return aus;
+}
 // Welche PDF passt: die mit genau so vielen Seiten wie die Folientexte; sonst alle hintereinander, wenn die Summe passt; sonst die erste.
 async function folienLaden(v, z) {
   try {
@@ -41,6 +62,12 @@ async function folienLaden(v, z) {
     }
     const summe = alle.flat();
     z.seiten = alle.length > 1 && summe.length !== v.folienzahl ? alle[0] : summe;
+    z.nummern = null;
+    if (v.folienzahl && z.seiten.length !== v.folienzahl) {
+      const texte = [];
+      for (const x of z.seiten) texte.push((await x.seite.getTextContent()).items.map((i) => i.str).join(" "));
+      z.nummern = folienZuordnen(v.mitlesen, texte, v.folienzahl);
+    }
     z.status = "da";
   } catch (e) { z.status = "fehler"; z.meldung = (e && e.meldung) || "Die PDF ließ sich nicht öffnen."; }
   renderWennRuhig();
@@ -91,5 +118,5 @@ function folienBildLeiste(v) {
     z && z.status === "laedt" ? h("p", { class: "mini leise", "data-k": "folienbild-laedt", role: "status" }, "Folien werden geladen …") : null,
     z && z.status === "fehler" ? h("p", { class: "mini fehler", "data-k": "folienbild-fehler", role: "alert" }, z.meldung + " ",
       h("button", { type: "button", class: "text-knopf", "data-k": "folienbild-neu", onclick: () => { FOLIENBILD.vorl.delete(v.pdf.map((d) => d.id).join("|")); render(); } }, "Nochmal versuchen")) : null,
-    z && z.status === "da" && v.folienzahl && z.seiten.length !== v.folienzahl ? h("p", { class: "mini leise", "data-k": "folienbild-abweichung" }, "Die PDF in Drive hat " + z.seiten.length + " Seiten, die Stichpunkte " + v.folienzahl + " Folien. Die Zuordnung kann verrutscht sein.") : null);
+    z && z.status === "da" && v.folienzahl && z.seiten.length !== v.folienzahl ? h("p", { class: "mini leise", "data-k": "folienbild-abweichung" }, "Die PDF in Drive ist eine andere Fassung (" + z.seiten.length + " statt " + v.folienzahl + " Seiten). Die Folien sind nach ihrem Text zugeordnet.") : null);
 }
