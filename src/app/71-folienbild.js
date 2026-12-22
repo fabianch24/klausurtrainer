@@ -1,11 +1,10 @@
-/* ---------- Originalfolien bei Folie für Folie (ab 6.48) ---------- */
+/* ---------- „Folie für Folie“: die Originalfolien zum Mitschreiben (ab 6.48, ab 6.50 ohne nachgeschriebenen Text) ---------- */
 // Fabian (22.12.2026): „kann ich bei folie für folie die richtigen folien aus dem pdfs haben?“ Die Folien sind Material der Lehrenden und kommen
 // deshalb NICHT in die Website oder ins Repo: Die App holt die PDF über das Google-Skript aus Fabians Drive (nur sein Konto, wie „Mein Tag“),
 // merkt sie auf dem Gerät (Cache „folien-pdf“) und zeichnet die Seiten selbst mit pdf.js. Folie n = Seite n (so liest auch neu.mjs die Folien).
 const PDFJS_VERSION = "4.10.38"; // muss zu PDFJS_VERSION in website.py passen
 const FOLIENBILD = { vorl: new Map(), schlange: Promise.resolve(), lib: null };
 const folienBildMoeglich = (v) => !!(v.pdf && v.pdf.length && tagSichtbar());
-const folienBildAn = (v) => folienBildMoeglich(v) && S.opt.folienbild !== false;
 
 async function pdfjs() {
   if (!FOLIENBILD.lib) FOLIENBILD.lib = import(new URL("pdfjs/" + PDFJS_VERSION + "/pdf.min.mjs", location.href).href).then((lib) => {
@@ -13,69 +12,62 @@ async function pdfjs() {
   }).catch((e) => { FOLIENBILD.lib = null; throw { meldung: "Die Folienanzeige ließ sich nicht laden. Bist du online?" }; });
   return FOLIENBILD.lib;
 }
-async function folienPdfBytes(d) {
-  const adresse = new URL("folien-pdf/" + encodeURIComponent(d.id), location.href).href;
-  let speicher = null;
-  try { speicher = await caches.open("folien-pdf"); const x = await speicher.match(adresse); if (x) return new Uint8Array(await x.arrayBuffer()); } catch (e) { speicher = null; }
-  const j = await brueckeRuf({ was: "folien-pdf", id: d.id }, 180000);
+// Neueste Fassung (ab 6.50, Fabian: „es soll immer die neueste Fassung da sein“): Moodle (Google-Skript) und OLAT (GitHub-Ablauf) legen neue
+// Fassungen selbst in Drive ab. Die App fragt Drive nach Datei und Änderungszeit („suche“) und lädt neu, wenn sich etwas geändert hat.
+async function folienNeueste(d) {
+  const q = (/^\d{1,2}\.\s*(Vorlesung|Übung)/i.exec(d.name) || [d.name.replace(/\.pdf$/i, "")])[0];
+  const j = await brueckeRuf({ was: "suche", q });
+  const gleich = (n) => String(n).replace(/ \(neue Fassung\)/, "") === d.name;
+  const t = (j.treffer || []).filter((x) => gleich(x.name)).sort((a, b) => String(b.zeit).localeCompare(String(a.zeit)));
+  const id = t.length && (/\/d\/([\w-]+)/.exec(t[0].url) || [])[1];
+  return id ? { id, stand: id + "|" + t[0].zeit } : null;
+}
+const folienAdresse = (d) => new URL("folien-pdf/" + encodeURIComponent(d.id), location.href).href;
+async function folienGemerkt(d) {
+  try { const x = await (await caches.open("folien-pdf")).match(folienAdresse(d)); return x ? { bytes: new Uint8Array(await x.arrayBuffer()), stand: x.headers.get("X-Stand") || "" } : null; }
+  catch (e) { return null; }
+}
+async function folienHolen(d, neu) {
+  const j = await brueckeRuf({ was: "folien-pdf", id: neu ? neu.id : d.id }, 180000);
   const roh = atob(j.daten), bytes = new Uint8Array(roh.length);
   for (let i = 0; i < roh.length; i++) bytes[i] = roh.charCodeAt(i);
-  if (speicher) try { await speicher.put(adresse, new Response(bytes.slice(), { headers: { "Content-Type": "application/pdf" } })); } catch (e) { /* Speicher voll: dann jedes Mal neu */ }
+  try { await (await caches.open("folien-pdf")).put(folienAdresse(d), new Response(bytes.slice(), { headers: { "Content-Type": "application/pdf", "X-Stand": neu ? neu.stand : "" } })); }
+  catch (e) { /* Speicher voll: dann jedes Mal neu */ }
   return bytes;
 }
-async function folienSeiten(d) {
-  const lib = await pdfjs(), bytes = await folienPdfBytes(d);
+async function folienSeiten(bytes) {
+  const lib = await pdfjs();
   const doc = await lib.getDocument({ data: bytes, isEvalSupported: false }).promise, seiten = [];
-  for (let n = 1; n <= doc.numPages; n++) { const s = await doc.getPage(n), g = s.getViewport({ scale: 1 }); seiten.push({ seite: s, breite: g.width, hoehe: g.height, url: null, laeuft: null }); }
+  for (let n = 1; n <= doc.numPages; n++) {
+    const s = await doc.getPage(n), g = s.getViewport({ scale: 1 });
+    seiten.push({ seite: s, breite: g.width, hoehe: g.height, text: (await s.getTextContent()).items.map((i) => i.str).join(" "), url: null, laeuft: null });
+  }
   return seiten;
 }
-// Andere Fassung der PDF (Seitenzahl weicht ab, z. B. Sprachwissenschaft V1: 59 statt 51): Einträge nach ihrem Text den Seiten zuordnen.
-// Reihenfolge bleibt erhalten; bei Gleichstand gewinnt die Seite nahe der erwarteten Stelle.
-const folienWoerter = (s) => (String(s).normalize("NFKC").toLowerCase().match(/[a-zäöüß0-9]{4,}/g) || []).map((w) => w.slice(0, 5));
-function folienZuordnen(eintraege, texte, folienzahl) {
-  const seiten = texte.map((t) => new Set(folienWoerter(t))), n = seiten.length;
-  let wert = new Array(n).fill(0); const woher = [];
-  for (const t of eintraege) {
-    const w = folienWoerter(t.titel + " " + t.punkte.join(" ")), soll = (t.bis * n) / (folienzahl || n) - 1, her = new Array(n), neu = new Array(n);
-    let best = -Infinity, wo = 0;
-    for (let p = 0; p < n; p++) {
-      if (wert[p] > best) { best = wert[p]; wo = p; }
-      const punkte = w.length ? w.filter((x) => seiten[p].has(x)).length / w.length : 0;
-      her[p] = wo; neu[p] = best + punkte - (0.2 * Math.abs(p - soll)) / n;
-    }
-    woher.push(her); wert = neu;
-  }
-  let p = wert.indexOf(Math.max(...wert));
-  const aus = new Array(eintraege.length);
-  for (let i = eintraege.length - 1; i >= 0; i--) { aus[i] = p + 1; p = woher[i][p]; }
-  return aus;
-}
-// Welche PDF passt: die mit genau so vielen Seiten wie die Folientexte; sonst alle hintereinander, wenn die Summe passt; sonst die erste.
+// Alle PDFs einer Vorlesung hintereinander (selten zwei). Erst das Gemerkte zeigen, dann nach einer neueren Fassung fragen.
 async function folienLaden(v, z) {
+  const zeigen = (teile) => { z.seiten = teile.flat(); z.status = "da"; renderWennRuhig(); };
   try {
-    const alle = [];
-    for (const d of v.pdf) {
-      const s = await folienSeiten(d);
-      if (s.length === v.folienzahl) { alle.length = 0; alle.push(s); break; }
-      alle.push(s);
-      if (!v.folienzahl) break;
+    const gemerkt = await Promise.all(v.pdf.map(folienGemerkt));
+    let teile = null;
+    if (gemerkt.every(Boolean)) { teile = await Promise.all(gemerkt.map((g) => folienSeiten(g.bytes.slice()))); zeigen(teile); }
+    let neu = false;
+    const frisch = [];
+    for (let i = 0; i < v.pdf.length; i++) {
+      let n = null;
+      try { n = await folienNeueste(v.pdf[i]); } catch (e) { /* offline oder Suche gestört: beim Gemerkten bleiben */ }
+      if (gemerkt[i] && (!n || n.stand === gemerkt[i].stand)) { frisch.push(teile ? teile[i] : await folienSeiten(gemerkt[i].bytes)); continue; }
+      try { frisch.push(await folienSeiten(await folienHolen(v.pdf[i], n))); neu = true; }
+      catch (e) { if (!gemerkt[i]) throw e; frisch.push(teile ? teile[i] : await folienSeiten(gemerkt[i].bytes)); }
     }
-    const summe = alle.flat();
-    z.seiten = alle.length > 1 && summe.length !== v.folienzahl ? alle[0] : summe;
-    z.nummern = null;
-    if (v.folienzahl && z.seiten.length !== v.folienzahl) {
-      const texte = [];
-      for (const x of z.seiten) texte.push((await x.seite.getTextContent()).items.map((i) => i.str).join(" "));
-      z.nummern = folienZuordnen(v.mitlesen, texte, v.folienzahl);
-    }
-    z.status = "da";
-  } catch (e) { z.status = "fehler"; z.meldung = (e && e.meldung) || "Die PDF ließ sich nicht öffnen."; }
-  renderWennRuhig();
+    if (neu || !teile) zeigen(frisch);
+  } catch (e) { if (z.status !== "da") { z.status = "fehler"; z.meldung = (e && e.meldung) || "Die PDF ließ sich nicht öffnen."; renderWennRuhig(); } }
 }
 function folienStand(v) {
   const key = v.pdf.map((d) => d.id).join("|");
   let z = FOLIENBILD.vorl.get(key);
-  if (!z) { z = { status: "laedt", seiten: [], meldung: "" }; FOLIENBILD.vorl.set(key, z); folienLaden(v, z); }
+  // nach einer Stunde neu prüfen (die App bleibt auf dem Handy oft tagelang offen)
+  if (!z || (z.status === "da" && jetzt() - z.zeit > 36e5)) { z = { status: "laedt", seiten: [], meldung: "", zeit: jetzt() }; FOLIENBILD.vorl.set(key, z); folienLaden(v, z); }
   return z;
 }
 // Eine Seite nach der anderen zeichnen (spart Speicher auf dem Handy), als JPEG merken
@@ -98,10 +90,7 @@ function folieGross(url, nr) {
     h("button", { type: "button", class: "knopf klein zweit", "data-k": "folie-gross-zu" }, "Schließen"));
   document.addEventListener("keydown", taste); document.body.appendChild(ov);
 }
-// Bild zu einem Eintrag: bei „Folie 2–3“ (schrittweise aufgebaut) die letzte Folie, sie zeigt alles
-function folieBild(z, nr) {
-  const x = z.seiten[nr - 1];
-  if (!x) return null;
+function folieBild(x, nr) {
   const img = h("img", { alt: "Folie " + nr, "data-k": "folie-bild-" + nr, onclick: () => { if (x.url) folieGross(x.url, nr); } });
   const rahmen = h("div", { class: "folie-bild", style: "aspect-ratio:" + x.breite + "/" + x.hoehe }, img);
   const zeige = () => folienSeiteBild(x).then((url) => { img.src = url; }).catch(() => { rahmen.textContent = "Diese Folie ließ sich nicht zeichnen."; });
@@ -110,13 +99,79 @@ function folieBild(z, nr) {
   else zeige();
   return rahmen;
 }
-function folienBildLeiste(v) {
-  if (!folienBildMoeglich(v)) return null;
-  const an = folienBildAn(v), z = an ? folienStand(v) : null;
-  return h("div", { class: "folienbild-leiste stapel", "data-k": "folienbild-leiste" },
-    h("button", { type: "button", class: "knopf klein zweit", "data-k": "folienbild", "aria-pressed": an ? "true" : "false", onclick: () => setzeOpt({ folienbild: !an }) }, ic("heft"), an ? "Originalfolien ausblenden" : "Originalfolien zeigen"),
-    z && z.status === "laedt" ? h("p", { class: "mini leise", "data-k": "folienbild-laedt", role: "status" }, "Folien werden geladen …") : null,
-    z && z.status === "fehler" ? h("p", { class: "mini fehler", "data-k": "folienbild-fehler", role: "alert" }, z.meldung + " ",
-      h("button", { type: "button", class: "text-knopf", "data-k": "folienbild-neu", onclick: () => { FOLIENBILD.vorl.delete(v.pdf.map((d) => d.id).join("|")); render(); } }, "Nochmal versuchen")) : null,
-    z && z.status === "da" && v.folienzahl && z.seiten.length !== v.folienzahl ? h("p", { class: "mini leise", "data-k": "folienbild-abweichung" }, "Die PDF in Drive ist eine andere Fassung (" + z.seiten.length + " statt " + v.folienzahl + " Seiten). Die Folien sind nach ihrem Text zugeordnet.") : null);
+/* Notizen je Folie: Schlüssel aus dem Text der Seite, nicht aus der Nummer. So bleiben sie an ihrer Folie, wenn eine neue Fassung Seiten einfügt.
+   Wurde der Text einer beschriebenen Folie geändert, wandern die Notizen zur ähnlichsten Seite ohne Notizen. */
+const folienWorte = (s) => (String(s).normalize("NFKC").toLowerCase().match(/[a-zäöüß0-9]{4,}/g) || []).slice(0, 60);
+function folienSchluessel(seiten) {
+  const zaehler = {};
+  return seiten.map((x) => {
+    let n = 5381; const t = x.text.normalize("NFKC").replace(/\s+/g, "");
+    for (let i = 0; i < t.length; i++) n = ((n * 33) ^ t.charCodeAt(i)) >>> 0;
+    zaehler[n] = (zaehler[n] || 0) + 1;
+    return "s" + n.toString(36) + "-" + zaehler[n];
+  });
+}
+function folienNotizenUmziehen(mid, nr, seiten, keys) {
+  const merk = "kt-seiten|" + mid + "|" + nr, alt = ls.get(merk, []);
+  for (const a of Array.isArray(alt) ? alt : []) {
+    const von = notizKey(mid, nr, a.k), striche = notizStriche(von);
+    if (keys.includes(a.k) || !striche.length) continue;
+    let ziel = -1, best = 0.5;
+    const w = new Set(a.w);
+    seiten.forEach((x, i) => { if (notizStriche(notizKey(mid, nr, keys[i])).length) return; const n = folienWorte(x.text), q = n.filter((y) => w.has(y)).length / Math.max(w.size, n.length, 1); if (q > best) { best = q; ziel = i; } });
+    if (ziel >= 0) { ls.set(notizKey(mid, nr, keys[ziel]), striche); ls.del(von); }
+  }
+  // nur beschriebene Folien merken, deren Notizen noch nicht zugeordnet werden konnten, bleiben stehen
+  ls.set(merk, keys.map((k, i) => ({ k, w: folienWorte(seiten[i].text) })).concat((Array.isArray(alt) ? alt : []).filter((a) => !keys.includes(a.k) && notizStriche(notizKey(mid, nr, a.k)).length)));
+}
+// Das Blatt „Folie für Folie“: jede Seite der PDF mit Platz zum Schreiben darunter
+function folienBlatt(p, mid, nr, v) {
+  const z = folienStand(v);
+  if (z.status === "laedt") return h("p", { class: "klein leise", "data-k": "folienbild-laedt", role: "status" }, "Folien werden geladen …");
+  if (z.status === "fehler") return h("p", { class: "klein fehler", "data-k": "folienbild-fehler", role: "alert" }, z.meldung + " ",
+    h("button", { type: "button", class: "text-knopf", "data-k": "folienbild-neu", onclick: () => { FOLIENBILD.vorl.delete(v.pdf.map((d) => d.id).join("|")); render(); } }, "Nochmal versuchen"));
+  const keys = folienSchluessel(z.seiten);
+  folienNotizenUmziehen(mid, nr, z.seiten, keys);
+  return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, z.seiten.map((x, i) => h("section", { class: "folie-eintrag", "data-k": "folie-" + (i + 1) },
+    h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, "Folie " + (i + 1))),
+    notizFlaeche(mid, nr, h("div", null, folieBild(x, i + 1), h("div", { class: "folie-schreibraum", "aria-hidden": "true" })), keys[i]))));
+}
+
+/* ---------- Neue Vorlesungen: Folien da, Lerneinheit noch nicht (ab 6.50, Fabian: „dass die originalen Folien immer zur Vorlesung selbst erscheinen“) ---------- */
+const FOLIEN_ORDNER = { "bwa-sb1": "BW-A Sb1", "bwa-sb2": "BW-A Sb2", "fd1-lit": "FD1 Literaturdidaktik", "fw1-spr": "FW1 Sprachwissenschaft", "g1-ari": "G1 Arithmetik" };
+const folienNeu = () => ls.get("kt-folienneu", {});
+function folienMerken(mid, nr, dateien) { const n = folienNeu(); n[mid + "|" + nr] = dateien; ls.set("kt-folienneu", n); }
+const folienDatei = (t) => ({ id: (/\/d\/([\w-]+)/.exec(t.url) || [])[1], name: t.name });
+// Fragt Drive nach den zwei nächsten Nummern nach der letzten Lerneinheit (höchstens alle 2 Minuten)
+function folienNeueSuchen(p) {
+  FOLIENBILD.gesucht = FOLIENBILD.gesucht || {};
+  for (const m of modsVon(p)) {
+    const fach = FOLIEN_ORDNER[m.id];
+    if (!fach || jetzt() - (FOLIENBILD.gesucht[m.id] || 0) < 120000) continue;
+    FOLIENBILD.gesucht[m.id] = jetzt();
+    const letzte = Math.max(0, ...(S.einheiten[m.id] || []).filter((E) => E.v && E.v.pdf && E.v.pdf.length).map((E) => E.nr));
+    for (const nr of [letzte + 1, letzte + 2]) planSucheRoh(String(nr).padStart(2, "0") + ". Vorlesung").frisch.then((l) => {
+      const da = planFilter(l, "Studium › " + fach + " › Vorlesungen", nr).map(folienDatei).filter((d) => d.id);
+      if (da.length && JSON.stringify(folienNeu()[m.id + "|" + nr]) !== JSON.stringify(da)) { folienMerken(m.id, nr, da); renderWennRuhig(); }
+    }).catch(() => {});
+  }
+}
+function folienNeueKarte(p) {
+  if (!tagSichtbar()) return null;
+  folienNeueSuchen(p);
+  const n = folienNeu(), neue = [];
+  for (const m of modsVon(p)) for (const key of Object.keys(n)) {
+    const [mid, nr] = key.split("|");
+    if (mid === m.id && !(S.einheiten[m.id] || []).some((E) => E.nr === Number(nr) && E.v && E.v.pdf && E.v.pdf.length)) neue.push({ m, nr: Number(nr) });
+  }
+  if (!neue.length) return null;
+  return h("div", { class: fachKlasse(p), "data-k": "folien-neu" }, liste(neue.sort((a, b) => a.nr - b.nr).map(({ m, nr }) =>
+    zeile({ ic: "heft", farbe: "gold", t: (modsVon(p).length > 1 ? m.kurz + " · " : "") + "Vorlesung " + nr, sub: "Neue Folien zum Mitschreiben", k: "folien-neu-" + m.id + "-" + nr, los: () => geh("folien", { pid: p.id, mid: m.id, nr }) }))));
+}
+function viewFolien(p, m, nr) {
+  const E = (S.einheiten[m.id] || []).find((x) => x.nr === nr), pdf = (E && E.v && E.v.pdf && E.v.pdf.length && E.v.pdf) || folienNeu()[m.id + "|" + nr];
+  if (!pdf || !tagSichtbar()) return viewPruefung(p);
+  return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Folie für Folie"), h("h1", null, pdf[0].name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, ""))),
+    notizLeiste(m.id, nr, "s"), folienBlatt(p, m.id, nr, { pdf })];
 }

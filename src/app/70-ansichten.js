@@ -1,7 +1,7 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
 // Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
-const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "faecher", "pruefung", "vorlesung", "tag", "recap", "lernzettel", "suche"]);
+const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "faecher", "pruefung", "vorlesung", "tag", "recap", "folien", "lernzettel", "suche"]);
 const ansichtKey = (a) => JSON.stringify(a || {});
 const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
@@ -73,7 +73,7 @@ function render() {
   $app.classList.toggle("auftritt", seit < 1100); $app.style.setProperty("--seit", Math.round(Math.max(0, seit)) + "ms");
   if (seit < 1100) auftrittUhr = setTimeout(() => $app.classList.remove("auftritt"), 1150 - seit);
   // Der Himmel nimmt die Farbe der offenen Prüfung an.
-  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "vorlesung", "recap", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
+  if ($himmel) { const a = S.ansicht || {}, pid = (S.lektion || S.klausur || S.ergebnis || (["pruefung", "vorlesung", "recap", "folien", "ueben", "test", "lernzettel", "blitz", "sprint", "leiter", "felder", "druck", "fehlerheft", "merkliste"].includes(a.name) ? a : {})).pid; $himmel.className = pid ? "fach-" + pid : ""; }
   if (S.lektion) return zeichneLektion();
   const zeige = (x) => $app.replaceChildren(...[x].flat(Infinity).filter(Boolean));
   if (S.klausur) { zeige(viewKlausur()); startTimer(); }
@@ -84,6 +84,7 @@ function render() {
     else if (a.name === "vorlesung" && p && S.einheiten[a.mid]) zeige(viewVorlesung(p, a.mid, a.nr));
     else if (a.name === "faecher") zeige(viewFaecher());
     else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr, a.danach));
+    else if (a.name === "folien" && p && S.module[a.mid]) zeige(viewFolien(p, S.module[a.mid], a.nr));
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
     else if (a.name === "ueben" && p) zeige(viewUeben(p));
     else if (a.name === "test" && p) zeige(viewTestStart(p));
@@ -125,7 +126,7 @@ function zeichneRahmen() {
       mehr)));
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
   const reiter = [["start", "Lernen", "hut", ["start"]],
-    ["faecher", "Fächer", "buch", ["faecher", "pruefung", "vorlesung", "recap", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
+    ["faecher", "Fächer", "buch", ["faecher", "pruefung", "vorlesung", "recap", "folien", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
     meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null,
     ["erfolge", "Ich", "person", ["erfolge", "freunde", "profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
@@ -216,10 +217,10 @@ function lernweg({ p, next }) {
     h("div", { class: "weg" }, alle.slice(ab, ab + 4).map((E) => vorlesungZeile(p, E, E.nr === next.E.nr))));
 }
 function vorlesungMenue(p, E) {
-  const ue = { pid: p.id, mid: E.mid, nr: E.nr }, next = E.lektionen.find((l) => !lektFertig(E, l)), pdf = E.v.pdf && E.v.pdf.length && tagSichtbar();
+  const ue = { pid: p.id, mid: E.mid, nr: E.nr }, next = E.lektionen.find((l) => !lektFertig(E, l)), pdf = folienBildMoeglich(E.v);
   return [next ? { t: "Weiterlernen", sub: next.titel, ic: "pfeil-r", k: "vm-weiter", los: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, next); } } : null,
     E.v.recap ? { t: "Zusammenfassung", ic: "buch", k: "vm-recap", los: () => { S.opt.mitlesen = false; ls.set("kt-opt", S.opt); geh("recap", ue); } } : null,
-    pdf || (E.v.mitlesen && E.v.mitlesen.length) ? { t: "Folien", ic: "heft", k: "vm-folien", los: () => { S.opt.mitlesen = true; ls.set("kt-opt", S.opt); geh("recap", ue); } } : null, "-",
+    pdf ? { t: "Folien", ic: "heft", k: "vm-folien", los: () => { S.opt.mitlesen = true; ls.set("kt-opt", S.opt); geh("recap", ue); } } : null, "-",
     einstufungMoeglich(E) ? { t: "Kann ich schon", sub: "Kurz testen und abhaken", ic: "check", k: "einstufen-" + E.mid + "-" + E.nr, los: () => starteEinstufung(p, E) } : null,
     kiSichtbar() ? { t: "Mit der KI üben", ic: "chat", k: "vm-ki", los: () => kiUeben(p, E.mid, E.nr) } : null];
 }
@@ -320,7 +321,7 @@ const teilWahl = (ms, mid, los, k, beide) => ms.length < 2 ? null : h("div", { c
 function fachVorlesungen(p, ms) {
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
   const next = naechsteLektion(p, mid), dran = next && next.E.mid === mid ? next.E.nr : null;
-  return [teilWahl(ms, mid, (id) => { ls.set("kt-mid", id); render(); }, "tab-"),
+  return [teilWahl(ms, mid, (id) => { ls.set("kt-mid", id); render(); }, "tab-"), folienNeueKarte(p),
     h("div", { class: "weg " + fachKlasse(p) }, S.einheiten[mid].map((E) => vorlesungZeile(p, E, E.nr === dran)))];
 }
 function fachUeben(p, ms, st) {
@@ -350,7 +351,7 @@ function viewVorlesung(p, mid, nr) {
   const E = (S.einheiten[mid] || []).find((x) => x.nr === nr); if (!E) return viewPruefung(p);
   const se = standEinheit(E), ms = modsVon(p), m = S.module[mid], next = E.lektionen.find((l) => l.typ !== "recap" && !lektFertig(E, l)), ue = E.lektionen.find((l) => l.typ === "recap");
   const lesen = (folien) => { S.opt.mitlesen = folien; ls.set("kt-opt", S.opt); geh("recap", { pid: p.id, mid, nr }); };
-  const folien = (E.v.mitlesen && E.v.mitlesen.length) || folienBildAn(E.v);
+  const folien = folienBildMoeglich(E.v);
   const alle = S.einheiten[mid].filter((x) => x.lektionen.length).map((x) => x.nr), i = alle.indexOf(nr);
   const nachbar = (n, text, k) => n == null ? h("span") : h("button", { type: "button", class: "text-knopf klein", "data-k": k, onclick: () => geh("vorlesung", { pid: p.id, mid, nr: n }) }, text);
   return [zurueck(p.kurz, () => { ls.set("kt-mid", mid); geh("pruefung", { pid: p.id }); }),
@@ -418,18 +419,6 @@ function resetBlatt(p) { // löscht auf allen Geräten, lässt sich nicht rückg
 }
 
 /* ---------- Recap ---------- */
-// Folie für Folie (ab 5.56, Fabians Wunsch „der Vorlesung in der App folgen“): jede Folie mit Text, Titel und Stichpunkte
-function mitlesenBlatt(p, v) {
-  const z = folienBildAn(v) ? folienStand(v) : null, bilder = z && z.status === "da" ? z : null; // ab 6.48: Originalfolien aus Drive
-  // Folien ohne eigenen Eintrag (reine Bilder, Schaubilder) zeigen wir mit Originalfolie trotzdem; nur bei passender Seitenzahl sicher zuzuordnen.
-  const nurBilder = (von, bis) => bilder && !bilder.nummern && bis >= von ? Array.from({ length: bis - von + 1 }, (_, i) => von + i).map((n) => h("section", { class: "folie-eintrag", "data-k": "folie-nur-" + n },
-    h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, "Folie " + n)), folieBild(bilder, n), h("div", { class: "folie-schreibraum", "aria-hidden": "true" }))) : [];
-  return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, v.mitlesen.map((t, i) => { const bild = bilder ? folieBild(bilder, bilder.nummern ? bilder.nummern[i] : t.bis) : null; return [nurBilder(i ? v.mitlesen[i - 1].bis + 1 : 1, t.von - 1), h("section", { class: "folie-eintrag", "data-k": "folie-" + t.von },
-    h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, t.bis > t.von ? "Folie " + t.von + "–" + t.bis : "Folie " + t.von), h("strong", null, t.titel)),
-    bild,
-    !bild && t.punkte.length ? h("ul", null, t.punkte.map((x) => inline(x, "li"))) : null,
-    h("div", { class: "folie-schreibraum", "aria-hidden": "true" }))]; }), nurBilder(v.mitlesen.length ? v.mitlesen[v.mitlesen.length - 1].bis + 1 : 1, bilder ? bilder.seiten.length : 0));  // ab 5.62 (Fabian: „mehr Platz zum Schreiben bei Folie für Folie“): liniertes Feld unter jeder Folie
-}
 // Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Knopf zur PDF in Google Drive, nur für Fabian (wie Mein Tag, tagSichtbar). Die Dateien sind in
 // Drive nicht freigegeben, ein anderes Konto bekäme dort nur „Zugriff anfordern“. Kennungen aus wissen/folien.json (daten.py → v.pdf).
 function folienKnoepfe(v) {
@@ -451,20 +440,17 @@ function recapNachbarn(p, m, nr, ort) {
 function viewRecap(p, m, nr, danach) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
-  const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(v.mitlesen && v.mitlesen.length && S.opt.mitlesen);
+  const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(folienBildMoeglich(v) && S.opt.mitlesen);
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
-  // Notizen liegen als Zeichnung über dem Blatt: mit Folienbildern ist es höher, deshalb eigene Notizen (ab 6.48)
-  const notizArt = folienweise ? (folienBildAn(v) ? "folie-bild" : "folie") : "";
   return [zurueck("Vorlesung " + nr, () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     recapNachbarn(p, m, nr, ""),
-    v.mitlesen && v.mitlesen.length ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
+    folienBildMoeglich(v) ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
       h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
       h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), folienweise ? folienBildLeiste(v) : null, notizLeiste(m.id, nr, notizArt),
-    notizArt === "folie-bild" && notizStriche(notizKey(m.id, nr, "folie")).length ? h("p", { class: "mini leise" }, "Deine früheren Notizen siehst du, wenn du die Originalfolien ausblendest.") : null,
-    notizFlaeche(m.id, nr, folienweise ? mitlesenBlatt(p, v) : h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), notizArt),
+    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), notizLeiste(m.id, nr, folienweise ? "s" : ""),
+    folienweise ? folienBlatt(p, m.id, nr, v) : notizFlaeche(m.id, nr, h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), ""),
     v.datei ? h("p", { class: "mini leiser" }, ["Quelle: " + v.datei.split("/").pop(), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     recapNachbarn(p, m, nr, "-unten"),
     knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),

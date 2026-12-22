@@ -204,6 +204,15 @@ function planAusApp(e, key, nr) { // Folien aus den App-Daten (nur Vorlesungen, 
   const vl = planEinheit(e, key, nr), pdf = vl && vl.E.v && vl.E.v.pdf;
   return (pdf || []).map((d) => ({ name: d.name, url: "https://drive.google.com/file/d/" + encodeURIComponent(d.id) + "/view" }));
 }
+// Vorlesungsfolien aus dem Stundenplan öffnen sich in der App zum Mitschreiben (ab 6.50), Übungsblätter weiter in Drive
+function planFolienOeffnen(ev, o, f) {
+  const ziel = !o.ue && moduleZuFach(o.e.fach)[0], d = folienDatei(f), nr = o.vorher || o.nr;
+  if (!ziel || !d.id || !nr || !/\.pdf$/i.test(f.name)) return;
+  ev.preventDefault();
+  const E = (S.einheiten[ziel.m.id] || []).find((x) => x.nr === nr);
+  if (E && E.v && E.v.recap && E.v.pdf && E.v.pdf.some((x) => x.id === d.id)) { setzeOpt({ mitlesen: true }); return geh("recap", { pid: ziel.p.id, mid: ziel.m.id, nr }); }
+  folienMerken(ziel.m.id, nr, [d]); geh("folien", { pid: ziel.p.id, mid: ziel.m.id, nr });
+}
 async function planOeffnen(e, key) {
   if (planOffenIst(e, key)) { S.tag.offen = null; return render(); }
   const ue = planUebung(e), nr = planNummer(e, key), o = { id: e.id, key, e, nr, ue, laedt: true, treffer: [] };
@@ -242,7 +251,7 @@ function planOffenTeil() {
     o.laedt ? h("p", { class: "klein leise" }, "Sucht in Drive …")
       : o.frischt && !o.treffer.length ? h("p", { class: "klein leise" }, "Schaut in Drive nach, ob es schon Neues gibt …")
       : o.fehler ? h("p", { class: "fehler klein" }, o.fehler)
-      : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener" },
+      : o.treffer.length ? h("div", { class: "stapel", style: "gap:6px", "data-k": "plan-offen-dateien" }, o.treffer.map((f) => h("a", { class: "tag-link", href: f.url, target: "_blank", rel: "noopener", onclick: (ev) => planFolienOeffnen(ev, o, f) },
           h("span", { class: "fett" }, umbrechbar(f.name.replace(/\.pdf$/i, ""))), h("span", { class: "mini leise" }, o.ue ? (o.vorher ? "Letztes Blatt (Übung " + o.vorher + "), das neue ist noch nicht da" : "Übung " + o.nr + " in Drive") : o.vorher ? "Neueste Folien (Nummer " + o.vorher + "). Die Foliensätze zählen anders als die Termine." : "Folien in Drive"))))
       : h("p", { class: "klein leise", "data-k": "plan-offen-leer" }, o.ue ? "Noch keine Übungsblätter in Drive." : kommt ? "Die Folien kommen zur Vorlesung. Die App schaut kurz nach Beginn und nach dem Ende nach." : "Die Folien zu Vorlesung " + o.nr + " sind noch nicht in Drive. Moodle und OLAT werden zu den Vorlesungszeiten und morgens und abends abgefragt."),
     h("div", { class: "zeile", style: "gap:8px;flex-wrap:wrap" },
