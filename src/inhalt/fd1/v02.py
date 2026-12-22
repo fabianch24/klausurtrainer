@@ -123,3 +123,15 @@ E.F("10", 2, "Was bedeutet Lesekompetenz, wenn man Weinerts Kompetenzbegriff zug
      "Die Regeln der Rechtschreibung kennen und beim Schreiben sicher anwenden",
      "Literarische Texte nach festen Kriterien der Fachwissenschaft deuten"],
     "Weinerts Kompetenz umfasst kognitive Fähigkeiten und motivationale, volitionale und soziale Bereitschaften. Lesen ist dann Problemlösen an Texten.", 3)
+E.F("11", 2, "Welches Entwicklungsmodell des Leseerwerbs stellt die Vorlesung vor und worauf stützt es sich?",
+    ["Klicpera et al. (2010), gestützt auf die Wiener Lese-Längsschnittstudie", "Lenhard (2019), gestützt auf Daten der IGLU-Studie", "Rosebrock und Nix (2025), gestützt auf Lehrpläne", "Weinert (2001), gestützt auf Interviews mit Kindern"],
+    "Das Modell von Klicpera et al. beschreibt Phasen vom präliteralen Stadium bis zum vollautomatisierten Lesen; Grundlage ist die Wiener Lese-Längsschnittstudie der 1990er Jahre.", 7)
+E.F("12", 2, "Wozu dienen Prozessmodelle des Lesens nach der Vorlesung besonders?",
+    ["Als Grundlage für diagnostisch gültige Messverfahren", "Als Grundlage für politische Entscheidungen über Schulen", "Als grobe Orientierung, in welchem Jahr was gelehrt wird", "Als Beschreibung der familiären Lesesozialisation"],
+    "Prozessmodelle erklären, welche Leistungen nötig sind und wie sie zusammenwirken; daraus lassen sich Messverfahren entwickeln.", 9)
+E.F("13", 2, "Welche Funktion haben Erziehungsmodelle im Unterschied zu einer punktuellen Reparatur?",
+    ["Sie geben Impulse für systematische schulische Leseförderung", "Sie vergleichen Schulen statistisch mit dem Durchschnitt", "Sie bestimmen das Lesetempo jedes einzelnen Kindes", "Sie ordnen die Erwerbsphasen nach dem Alter der Kinder"],
+    "Erziehungsmodelle beziehen die ganze Person, die Umgebung und das System ein.", 11)
+E.F("14", 3, "Frau Kurt hat ein leistungsstarkes Kind in der Klasse, das im Unterricht kaum auffällt. Was sagt die Vorlesung dazu?",
+    ["Leistungsstarke werden oft übersehen; Diagnostik ist Voraussetzung der Förderung", "Leistungsstarke brauchen keine Diagnostik, weil sie allein zurechtkommen", "Diagnostik ist nur für Kinder mit Risikofaktoren vorgesehen", "Förderung sollte erst beginnen, wenn Noten sichtbar absinken"],
+    "Leistungsstarke werden häufig übersehen und unzureichend gefördert; Diagnostik ist die zentrale Voraussetzung für passende Förderung.", 15)

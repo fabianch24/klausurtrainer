@@ -46,3 +46,4 @@ Schon in der App: Abstands-Wiederholen (höchstens 28 pro Runde), Probeklausur m
 - 6.42: 10 Fragen zu Bildungswissenschaften 1, Vorlesung 10 (Folien 14–58).
 - 6.43: je 5 Fragen zu Literaturdidaktik V3 und V4; „Wörter pro Sekunde“ (Folienfehler) in Mitlesen V4 berichtigt.
 - 6.44: Lautschrift in Mitlesen FW1 V2–V5 (SAMPA aus der PDF-Schrift → IPA), 2 Tippfehler FD1 V5. Fallstrick: Folientexte in material/fw1-* enthalten die Lautschrift so verstümmelt.
+- 6.45: 4 Fragen Literaturdidaktik V2.
