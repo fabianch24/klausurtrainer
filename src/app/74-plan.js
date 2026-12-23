@@ -185,7 +185,7 @@ function viewSuche() {
           t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · Vorlesung " + t.vl, schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
   });
   return [
-    zurueck("Fächer", () => geh("faecher")),
+    zurueck("Lernen", () => geh("start")),
     h("section", { class: "stapel", style: "gap:10px" }, h("h1", null, "Suchen"),
       feld,
       ps.length > 1 ? h("div", { class: "chips", role: "group", "aria-label": "Prüfung" },

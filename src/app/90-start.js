@@ -41,17 +41,17 @@ function offlineHilfe() {
   const imScrollbereich = (el) => { for (; el && el !== document.body; el = el.parentElement) if (el.scrollTop > 0) return true; return false; };
   const zeige = (px) => {
     if (!balken) {
-      balken = document.createElement("div");
-      balken.setAttribute("aria-hidden", "true");
-      balken.style.cssText = "position:fixed;left:50%;top:0;z-index:99999;transform:translate(-50%,-100%);padding:6px 14px;border-radius:0 0 14px 14px;background:#0071E3;color:#fff;font:600 13px system-ui,sans-serif;pointer-events:none;transition:transform .15s";
+      balken = h("div", { class: "zieh", "aria-hidden": "true" }, h("span", { class: "zieh-rund" }, ic("wdh")), h("span", { class: "zieh-text" }));
       document.body.appendChild(balken);
     }
-    balken.textContent = px >= SCHWELLE ? "Loslassen zum Aktualisieren" : "Zum Aktualisieren ziehen";
-    balken.style.transform = "translate(-50%," + (Math.min(px, 120) / 2) + "px)";
+    const bereit = px >= SCHWELLE;
+    balken.classList.toggle("bereit", bereit);
+    balken.lastChild.textContent = bereit ? "Loslassen" : "Aktualisieren";
+    balken.style.setProperty("--zug", Math.min(px, 130) / 130);
   };
   const weg = () => { if (balken) { balken.remove(); balken = null; } };
   const neuLaden = async () => {
-    if (balken) balken.textContent = "Aktualisiere …";
+    if (balken) { balken.classList.add("laedt"); balken.lastChild.textContent = "Lädt …"; }
     try {
       const reg = "serviceWorker" in navigator ? await navigator.serviceWorker.getRegistration() : null;
       if (reg) await Promise.race([reg.update(), new Promise((ok) => setTimeout(ok, 4000))]);

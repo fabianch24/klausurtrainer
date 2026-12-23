@@ -1107,7 +1107,8 @@ strong, b, .fett { font-weight: 700; }
   .wrap, #kopf .innen { max-width: 720px; }
   .wrap { padding-bottom: 60px; }
   body.im-spiel { padding-left: var(--rand); }
-  body[data-seite="start"] :is(.wrap, #kopf .innen), body[data-seite="faecher"] :is(.wrap, #kopf .innen) { max-width: 1040px; }
+  body[data-seite="start"] :is(.wrap, #kopf .innen) { max-width: 1040px; }
+  .spalten:not(.eine) .faecher { grid-template-columns: minmax(0, 1fr); }
   .spalten:not(.eine) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
 }
 /* Tablet quer und hoch: Inhalt darf breiter werden, Fächer nebeneinander */
@@ -1307,3 +1308,20 @@ button.zl-knopf:hover:not(:disabled), .liste > .station:hover { background: colo
 :root[data-theme="dark"] .toast button { color: var(--blau-hell); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .toast button { color: var(--blau-hell); } }
 @media print { .menue-grund, .unten-grund { display: none !important; } }
+
+/* Herunterziehen zum Aktualisieren (ab 7.1 im Design der App, 90-start.js): --zug läuft von 0 bis 1 */
+.zieh { position: fixed; left: 50%; top: env(safe-area-inset-top, 0px); z-index: 99; display: flex; align-items: center; gap: 8px; padding: 6px 16px 6px 6px; border-radius: 999px; background: var(--blatt); border: 1px solid var(--linie); box-shadow: var(--schatten-hoch); color: var(--tinte); font-weight: 700; font-size: .85rem; white-space: nowrap; pointer-events: none; opacity: calc(var(--zug, 0) * 2.5); transform: translate(-50%, calc(var(--zug, 0) * 76px - 36px)); }
+.zieh-rund { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--blau-hell); color: var(--blau); }
+.zieh-rund .ic { width: 18px; height: 18px; transform: rotate(calc(var(--zug, 0) * 360deg)); }
+.zieh.bereit .zieh-rund { background: var(--blau); color: var(--auf-blau); }
+.zieh.laedt .zieh-rund .ic { animation: zieh-dreh .8s linear infinite; }
+@keyframes zieh-dreh { to { transform: rotate(360deg); } }
+
+/* KI-Chat (ab 7.1, Fabian): das Textfeld sitzt ganz unten über den Reitern, auch wenn der Chat noch leer ist */
+body[data-seite="ki"] { display: flex; flex-direction: column; min-height: 100dvh; }
+body[data-seite="ki"] .wrap { flex: 1 0 auto; width: 100%; padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+body[data-seite="ki"] .ki-eingabe { margin-top: auto; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 1000px) {
+  body[data-seite="ki"] .wrap { padding-bottom: 16px; }
+  body[data-seite="ki"] .ki-eingabe { bottom: 16px; }
+}

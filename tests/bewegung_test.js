@@ -42,25 +42,25 @@ const fertig = (p) => p.waitForFunction(() => window.__vt.length && window.__vt.
   await p.waitForTimeout(1300);
   ok(!(await p.evaluate(() => document.getElementById('app').classList.contains('auftritt'))), 'Auftritt endet nach gut einer Sekunde');
   // Kachel wird zur Kopfkarte der Prüfung
-  await p.click(k('nav-faecher')); await p.waitForSelector(k('p-bwa')); await fertig(p);
+  await p.waitForSelector(k('p-bwa'));
   await p.click(k('p-bwa'));
   await p.waitForTimeout(120); await p.screenshot({ path: `${OUT}/bewegung-1-mitten.png` });
   await p.waitForSelector('.pkopf'); await fertig(p);
   let vt = await p.evaluate(() => window.__vt.slice());
-  ok(vt.length === 2 && vt[1].ok === true && vt[1].held === 1, 'Fachkarte verwandelt sich in die Kopfkarte (' + JSON.stringify(vt) + ')');
+  ok(vt.length === 1 && vt[0].ok === true && vt[0].held === 1, 'Fachkarte verwandelt sich in die Kopfkarte (' + JSON.stringify(vt) + ')');
   ok(await p.evaluate(() => !document.querySelector('[style*="view-transition-name"]')), 'Nach dem Wechsel trägt kein Element mehr einen Übergangsnamen');
   // zurück zum Start, Reiter wechseln
   await p.click(k('zurueck')); await p.waitForSelector(k('p-bwa')); await fertig(p);
   await p.click(k('nav-erfolge')); await p.waitForSelector('[data-k="nav-erfolge"][aria-current="page"]'); await fertig(p);
   await p.click(k('nav-start')); await p.waitForSelector(k('weiter')); await fertig(p);
   vt = await p.evaluate(() => window.__vt.slice());
-  ok(vt.length === 5 && vt.every((e) => e.ok === true), 'Alle Bildschirmwechsel laufen als Übergang (' + vt.map((e) => e.ok).join(', ') + ')');
+  ok(vt.length === 4 && vt.every((e) => e.ok === true), 'Alle Bildschirmwechsel laufen als Übergang (' + vt.map((e) => e.ok).join(', ') + ')');
   ok(await p.evaluate(() => document.querySelectorAll('.tab-pille').length === 1 && !!document.querySelector('[data-k="nav-start"] .tab-pille')), 'Genau eine Reitermarkierung, beim aktiven Reiter');
   // Lektion starten und zurück
   await p.click(k('lernweg-alle')); await p.waitForSelector('.pkopf'); await fertig(p);
   await p.click(k('vl-bwa-sb1-2')); await p.waitForSelector('.vkopf'); await fertig(p);
   await p.click(k('st-bwa-sb1-2-f1')); await p.waitForSelector('.spiel.lektion'); await fertig(p);
-  ok(await p.evaluate(() => document.body.classList.contains('im-spiel') && window.__vt.length === 8 && window.__vt[7].ok === true), 'Lektion gleitet herein');
+  ok(await p.evaluate(() => document.body.classList.contains('im-spiel') && window.__vt.length === 7 && window.__vt[6].ok === true), 'Lektion gleitet herein');
   await p.click(k('l-zu')); await p.click(k('l-zu-ja')); await p.waitForSelector('.vkopf'); await fertig(p);
   ok(await p.evaluate(() => window.__vt.every((e) => e.ok === true)), 'Beenden der Lektion als Übergang');
   // KI-Leuchtrand (ohne Anmeldung gibt es keine KI: nur die Regel prüfen)

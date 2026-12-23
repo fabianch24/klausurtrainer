@@ -23,7 +23,7 @@ async function seite(b, opts) {
   ok(antwort.status() === 200 && info.mode === 'CSS1Compat' && info.lang === 'de', 'Seite lädt im Standardmodus (HTTP ' + antwort.status() + ')');
   ok(info.w === 390 && info.sw <= 390, 'Handy 390 px ohne Querscrollen (' + info.sw + ')');
   ok(/Fraunces/.test(info.font) && info.held, 'Design 7.0 ist online (Schrift ' + info.font.split(',')[0] + ', Startkarte da)');
-  ok(info.reiter.includes('Fächer') && !info.bewegt, 'Neuer Aufbau ist online (Reiter ' + info.reiter + ', im Test ohne Bewegung)');
+  ok(info.reiter.includes('Lernen') && !info.reiter.includes('Fächer') && !info.bewegt, 'Neuer Aufbau ist online (Reiter ' + info.reiter + ', im Test ohne Bewegung)');
   ok(info.hy === 'auto' && info.kurz.join() === 'Literaturdidaktik,Bildungswissenschaften,Sprachwissenschaft,Arithmetik', 'Version 5.6 ist online (Silbentrennung an, Prüfungen ausgeschrieben)');
   ok(info.mods.includes('fw1-spr'), 'Lerndaten online: ' + info.mods.join(', ') + ' · Stand ' + info.stand);
   await p.waitForSelector('[data-k="anmelden"]', { timeout: 10000 }).catch(() => {});

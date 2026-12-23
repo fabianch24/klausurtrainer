@@ -228,7 +228,7 @@ function recapGelesen(p, E, danach) {
 function nachLektion(pid) {
   const a = S.ansicht || {};
   if (a.name === "recap") return geh("vorlesung", { pid: a.pid, mid: a.mid, nr: a.nr });
-  if (["start", "faecher", "vorlesung", "pruefung"].includes(a.name)) return geh(a.name, { ...a, name: undefined });
+  if (["start", "vorlesung", "pruefung"].includes(a.name)) return geh(a.name, { ...a, name: undefined });
   geh("pruefung", { pid });
 }
 
