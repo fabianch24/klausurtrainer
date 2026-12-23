@@ -162,7 +162,7 @@ const oeffne = async (page, st) => {
   await page.evaluate(([mid, nr]) => window.__kt.geh('vorlesung', { pid: window.__kt.S.index.pruefungen.find((x) => x.module.includes(mid)).id, mid, nr }), [mid, Number(nr)]);
   await page.click(k(st));
 };
-const zumFach = async (page, pid, reiter) => { await page.click(k('nav-faecher')); await page.click(k('p-' + pid)); await page.waitForSelector('.pkopf'); if (reiter) await page.click(k('fr-' + reiter)); };
+const zumFach = async (page, pid, reiter) => { await page.click(k('nav-start')); await page.click(k('p-' + pid)); await page.waitForSelector('.pkopf'); if (reiter) await page.click(k('fr-' + reiter)); };
 const zuFreunden = async (page) => { await page.click(k('nav-erfolge')); await page.click(k('nav-freunde')); };
 const zumProfil = async (page) => { await page.click(k('nav-erfolge')); await page.click(k('nav-profil')); };
 const imMenue = async (page, mehr, punkt) => { await page.click(k(mehr)); await page.click(k(punkt)); };

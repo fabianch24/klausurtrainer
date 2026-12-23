@@ -26,22 +26,27 @@ const mitte = (p, sel) => p.$eval(sel, (e) => { const r = e.getBoundingClientRec
     p.on('pageerror', (e) => fehler.push(e.message));
     await p.goto(URL); await p.waitForSelector(k('weiter'));
     // Drei-Punkte-Menü
-    await p.tap(k('nav-faecher')); await p.waitForSelector(k('p-bwa'));
+    await p.tap(k('nav-start')); await p.waitForSelector(k('p-bwa'));
     await p.tap(k('fach-mehr-bwa')); await p.waitForSelector('.menue');
     ok(await imBild(p, '.menue'), w + ': Menü liegt ganz im Bild');
     const r = await p.evaluate(ueberlauf, '.menue'); ok(!r.length, w + ': Menü ohne Überlauf' + (r.length ? ': ' + r.slice(0, 2).join(' | ') : ''));
     await p.touchscreen.tap(5, 5); await weg(p, '.menue-grund');
-    ok(await p.evaluate(() => window.__kt.S.ansicht.name === 'faecher' && !document.getElementById('app').inert), w + ': Tippen daneben schließt das Menü und löst sonst nichts aus');
+    ok(await p.evaluate(() => window.__kt.S.ansicht.name === 'start' && !document.getElementById('app').inert), w + ': Tippen daneben schließt das Menü und löst sonst nichts aus');
     // langes Drücken: dasselbe Menü, der Klick darunter wird geschluckt
     const m = await mitte(p, k('p-bwa'));
     await finger(ctx, p, [m], 600); await p.waitForSelector('.menue'); await p.waitForTimeout(80);
-    ok(await p.evaluate(() => window.__kt.S.ansicht.name === 'faecher'), w + ': langes Drücken öffnet das Menü statt des Fachs');
+    ok(await p.evaluate(() => window.__kt.S.ansicht.name === 'start'), w + ': langes Drücken öffnet das Menü statt des Fachs');
     await p.tap(k('fm-ueben')); await p.waitForSelector('[data-k="fr-ueben"][aria-selected="true"]');
     ok(!(await p.$('.menue')), w + ': Menüpunkt führt zu „Üben“ und schließt das Menü');
     // kurzes Tippen und Scrollen öffnen kein Menü
-    await p.tap(k('nav-faecher')); await p.waitForSelector(k('p-bwa'));
+    await p.tap(k('nav-start')); await p.waitForSelector(k('p-bwa'));
     await finger(ctx, p, [m, [m[0], m[1] - 40], [m[0], m[1] - 80]], 60); await p.waitForTimeout(550);
     ok(!(await p.$('.menue')), w + ': Scrollen öffnet kein Menü');
+    // Herunterziehen zeigt die Anzeige im Design der App (ab 7.1); losgelassen wird vor der Schwelle
+    await p.tap(k('nav-erfolge')); await p.evaluate(() => scrollTo(0, 0));
+    const z = await p.evaluate(() => { const t = (y) => new Touch({ identifier: 1, target: document.body, clientX: 100, clientY: y }), ev = (n, y) => dispatchEvent(new TouchEvent(n, { touches: n === 'touchend' ? [] : [t(y)] }));
+      ev('touchstart', 100); ev('touchmove', 160); const el = document.querySelector('.zieh'), r = { da: !!el && !el.classList.contains('bereit') && !!el.querySelector('.ic') }; ev('touchmove', 220); r.bereit = el.classList.contains('bereit'); ev('touchmove', 110); ev('touchend', 110); r.weg = !document.querySelector('.zieh'); return r; });
+    ok(z.da && z.bereit && z.weg, w + ': Ziehen zum Aktualisieren ' + JSON.stringify(z));
     // Blatt von unten: öffnen, Griff nach unten ziehen, Zurück-Geste
     await p.tap(k('nav-erfolge')); await p.tap(k('stempel-alle')); await p.waitForSelector('.unten'); await p.waitForTimeout(450);
     ok(await imBild(p, '.unten'), w + ': Blatt liegt ganz im Bild');

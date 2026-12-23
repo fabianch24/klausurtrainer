@@ -1,7 +1,7 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
 // Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
-const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "faecher", "pruefung", "vorlesung", "tag", "recap", "folien", "lernzettel", "suche"]);
+const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "vorlesung", "tag", "recap", "folien", "lernzettel", "suche"]);
 const ansichtKey = (a) => JSON.stringify(a || {});
 const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
 function geh(name, extra) {
@@ -13,8 +13,8 @@ function geh(name, extra) {
   S.ergebnis = null; S.offen = {};
   // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.
   const kachel = (pid) => () => { const k = pid && $app.querySelector('[data-k="p-' + pid + '"]'); return k && k.closest(".fach-karte"); }, kopf = () => $app.querySelector(".pkopf");
-  const held = name === "pruefung" && vorher.name === "faecher" ? { alt: kachel(S.ansicht.pid), neu: kopf }
-    : vorher.name === "pruefung" && name === "faecher" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
+  const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
+    : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
   const ziel = BILDLAUF_ZURUECK.has(name) ? BILDLAUF[ansichtKey(S.ansicht)] || 0 : 0;
   wechsel(() => { render(); window.scrollTo(0, ziel); zurueckFalleSetzen(); }, held);
 }
@@ -64,6 +64,7 @@ function setzeThema() {
 }
 function render() {
   if (!S.index) return;
+  if (S.ansicht && S.ansicht.name === "faecher") S.ansicht.name = "start"; // gemerkter Reiter von vor 7.1
   const fokus = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.k : null;
   const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion") || (S.blitz && !S.blitz.vorbei && S.ansicht && S.ansicht.name === "blitz" && S.ansicht.pid === S.blitz.pid) || (S.sprint && !S.sprint.vorbei && S.ansicht && S.ansicht.name === "sprint" && S.ansicht.pid === S.sprint.pid) || (S.leiter && !S.leiter.vorbei && S.ansicht && S.ansicht.name === "leiter" && S.ansicht.pid === S.leiter.pid));
   document.body.classList.toggle("im-spiel", vollbild);
@@ -82,7 +83,6 @@ function render() {
     const a = S.ansicht || {}, p = a.pid && pruefung(a.pid);
     if (a.name === "pruefung" && p) zeige(viewPruefung(p));
     else if (a.name === "vorlesung" && p && S.einheiten[a.mid]) zeige(viewVorlesung(p, a.mid, a.nr));
-    else if (a.name === "faecher") zeige(viewFaecher());
     else if (a.name === "recap" && p && S.module[a.mid]) zeige(viewRecap(p, S.module[a.mid], a.nr, a.danach));
     else if (a.name === "folien" && p && S.module[a.mid]) zeige(viewFolien(p, S.module[a.mid], a.nr));
     else if (a.name === "lernzettel" && p && modsVon(p).length) zeige(viewLernzettel(p));
@@ -110,7 +110,7 @@ function render() {
 }
 // Kopf und Reiter (ab 7.0): Hauptseiten haben einen großen Titel, Unterseiten wie in iOS links „Zurück“ und rechts die drei Punkte.
 // Beides legen die Seiten als erste Bausteine an (zurueck(), mehrKnopf(… "kopf-mehr")), hier wandern sie in die Kopfleiste.
-const HAUPTSEITEN = { start: () => (jetztStunde() < 5 ? "Gute Nacht" : jetztStunde() < 11 ? "Guten Morgen" : jetztStunde() < 18 ? "Hallo" : "Guten Abend") + (meinName() ? ", " + meinName().split(/\s+/)[0] : ""), faecher: () => "Deine Fächer", tag: () => "Mein Tag", ki: () => "KI-Chat", erfolge: () => "Ich" };
+const HAUPTSEITEN = { start: () => (jetztStunde() < 5 ? "Gute Nacht" : jetztStunde() < 11 ? "Guten Morgen" : jetztStunde() < 18 ? "Hallo" : "Guten Abend") + (meinName() ? ", " + meinName().split(/\s+/)[0] : ""), tag: () => "Mein Tag", ki: () => "KI-Chat", erfolge: () => "Ich" };
 const jetztStunde = () => new Date(jetzt()).getHours();
 function zeichneRahmen() {
   const se = serieStand(), lg = lage(), a = (S.ansicht || {}).name || "start", haupt = HAUPTSEITEN[a];
@@ -125,8 +125,7 @@ function zeichneRahmen() {
         h("button", { class: "xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, lg.heute + "/" + lg.ziel)),
       mehr)));
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
-  const reiter = [["start", "Lernen", "hut", ["start"]],
-    ["faecher", "Fächer", "buch", ["faecher", "pruefung", "vorlesung", "recap", "folien", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
+  const reiter = [["start", "Lernen", "hut", ["start", "pruefung", "vorlesung", "recap", "folien", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
     meinTag ? ["tag", "Mein Tag", "kalender", ["tag"]] : null, kiSichtbar() ? ["ki", "KI", "chat", ["ki"]] : null,
     ["erfolge", "Ich", "person", ["erfolge", "freunde", "profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
@@ -170,7 +169,6 @@ function fachMenue(p) { // Drei Punkte oder langes Drücken auf einem Fach
 function viewStart() {
   const out = [], z = ziel(), a = aktiveKlausur(), af = allesFaellig();
   out.push(mehrKnopf("start-mehr", null, () => [
-    { t: "Im Stoff suchen", ic: "lupe", k: "suche", los: () => geh("suche") },
     fokusStand() ? null : { t: "Fokus " + FOKUS_MIN + (fokusRundenHeute() ? " · " + fokusRundenHeute() + "×" : ""), sub: FOKUS_MIN + " Minuten am Stück lernen", ic: "uhr", k: "fokus-start", los: () => fokusStart() },
     af.je.length > 1 ? { t: "Alles Fällige mischen", sub: af.n + " aus " + af.je.length + " Fächern", ic: "wdh", k: "alles-faellig", los: () => starteAllesFaellig(z && z.p.id) } : null], "kopf-mehr"));
   if (a) out.push(h("div", { class: "streifen" }, h("span", { class: "dehn" }, h("strong", null, "Angefangener Test"), h("small", null, pruefung(a.pid).kurz + " · Aufgabe " + (a.idx + 1) + " von " + a.items.length)),
@@ -181,6 +179,7 @@ function viewStart() {
   if (S.speicherFehler) out.push(h("p", { class: "klein fehler" }, "Speichern online hat nicht geklappt (" + S.speicherFehler + "). Dein Stand bleibt in diesem Browser."));
   if (z) out.push(heldKarte(z));
   out.push(neuKarte(), tagesfrageZeile());
+  out.push(faecherListe()); // ab 7.1: Fächer stehen hier statt in einem eigenen Reiter
   const rechts = [z && z.next ? lernweg(z) : null, S.cloud && !S.nutzer ? kontoBox() : null].filter(Boolean);
   const kopf = out.shift(); // die drei Punkte wandern in die Kopfleiste
   return [kopf, h("div", { class: "spalten" + (rechts.length ? "" : " eine") }, h("div", { class: "spalte" }, out), rechts.length ? h("div", { class: "spalte" }, rechts) : null)]; // am PC nebeneinander
@@ -235,9 +234,10 @@ function vorlesungZeile(p, E, aktuell) {
 }
 
 /* ---------- Fächer ---------- */
-function viewFaecher() {
+function faecherListe() {
   const ps = (S.index.pruefungen || []).slice().sort((x, y) => (x.ohneKlausur ? 1 : 0) - (y.ohneKlausur ? 1 : 0) || x.datum.localeCompare(y.datum));
-  return [h("button", { type: "button", class: "suchfeld", "data-k": "suche", onclick: () => geh("suche") }, ic("lupe"), "Im Stoff suchen"),
+  return h("section", { class: "abschnitt" },
+    kopfzeile("Deine Fächer", h("button", { type: "button", class: "text-knopf klein", "data-k": "suche", onclick: () => geh("suche") }, "Im Stoff suchen")),
     h("div", { class: "faecher" }, ps.map((p) => {
       const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, plan = hat && klausurPlan(p), pensum = plan && plan.phase === "lernen" ? plan : null;
       const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { day: "numeric", month: "long" });
@@ -249,7 +249,7 @@ function viewFaecher() {
             hat && (pensum || st.faellig) ? h("span", { class: "fach-heute", "data-k": "heute-" + p.id }, pensum ? h("span", null, pensum.geschafft ? "Heute geschafft" : "Heute " + Math.min(pensum.heuteFertig, pensum.proTag) + " von " + pensum.proTag) : null, st.faellig ? h("span", null, st.faellig + " fällig") : null) : null)),
         hat ? h("div", { class: "fach-rechts" }, h("span", { class: "fach-proz" }, proz(st.ok, st.n) + " %"), mehrKnopf("fach-mehr-" + p.id, p.kurz, () => fachMenue(p))) : null);
       return hat ? halten(el, p.kurz, () => fachMenue(p)) : el;
-    }))];
+    })));
 }
 
 function fuss() {
@@ -300,7 +300,7 @@ function viewPruefung(p) {
   const ms = modsVon(p), st = standPruefung(p), hat = ms.length && st.lekt;
   S.fachReiter = S.fachReiter || {};
   const reiter = (S.ansicht && S.ansicht.name === "pruefung" && S.ansicht.reiter) || S.fachReiter[p.id] || "vl"; S.fachReiter[p.id] = reiter;
-  const out = [zurueck("Fächer", () => geh("faecher"))];
+  const out = [zurueck("Lernen", () => geh("start"))];
   out.push(mehrKnopf("fach-mehr", p.kurz, () => [
     hat ? { t: "Lernzettel", ic: "buch", k: "fm-lernzettel", los: () => geh("lernzettel", { pid: p.id }) } : null,
     { t: "Infos zur Prüfung", ic: "info", k: "infos", los: () => infoBlatt(p) },

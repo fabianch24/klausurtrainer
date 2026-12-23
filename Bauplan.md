@@ -49,7 +49,7 @@ Quiz-App/
 
 ## Aufbau der App (Version 5)
 - **Aussehen (ab 7.0, „Papier“, Geminis Entwurf 1):** Creme, weiße Karten, Tannengrün, Honiggold, Überschriften Fraunces, Text Plus Jakarta Sans; dunkel Tafelblau mit Minze. Alle Farben stehen in `src/app/farben.css` (`@hell`, `@dunkel`, je Fach) und lassen sich dort in einem Zug austauschen; Formen stehen am Ende von `stil.css`. Kleine Schichten davor sind älter. Regel: je Seite eine Sache und höchstens eine farbige Fläche (`.held`), Seltenes ins Drei-Punkte-Menü.
-- **Aufbau der Seiten (ab 7.0):** Reiter Lernen, Fächer, Mein Tag (nur Fabian), KI, Ich (darunter Freunde, Statistik, Einstellungen); ab 1000 px links. Fächer → Fach (Vorlesungen, Üben, Plan) → Vorlesung (`viewVorlesung`) → Lektion.
+- **Aufbau der Seiten (ab 7.0):** Reiter Lernen (seit 7.1 samt Fächerliste), Mein Tag (nur Fabian), KI, Ich (darunter Freunde, Statistik, Einstellungen); ab 1000 px links. Lernen → Fach (Vorlesungen, Üben, Plan) → Vorlesung (`viewVorlesung`) → Lektion.
 - **Bedienung (ab 7.0, `68-bedienung.js`):** `menue`, `mehrKnopf`, `halten` (langes Drücken), `blattAuf` (Blatt von unten), `toast` mit „Rückgängig“, `zeile`/`liste`; Karten wischen in `75-spielansicht.js`. Bildschirmwechsel mit View Transitions (`wechsel()`).
 - **Namen statt Kürzel (Fabians Regel):** Prüfungen heißen Literaturdidaktik, Bildungswissenschaften, Sprachwissenschaft; Kürzel (FD1, BW-A, FW1, Sb1, Sb2) nur dahinter. „F12“ in Quellen wird beim Bauen zu „Folie 12“ (`daten.py`), Fundstellen wie „V4, F7“ schreibt die App aus.
 - **Start:** eine Karte (Fach, nächste Lektion, Tage bis zur Klausur, Wiederholen), Frage des Tages, vier Vorlesungen des Lernwegs. Serie und Tagesziel oben rechts.

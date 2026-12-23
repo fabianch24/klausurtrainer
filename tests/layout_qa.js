@@ -20,7 +20,7 @@ function allesPruefen() {
   S.profil.name = 'Maximilian-Alexander'; S.profil.ziel = 150;
   for (let i = 0; i < 400; i++) { const d = new Date(heute); d.setDate(d.getDate() - i); S.profil.tage[key(d)] = { qa: { x: i ? 160 : 1234, k: 40, f: 20, l: 3, p: 1, e: i % 30 ? 0 : 1 } }; }
   S.profil.lvG = 999; // kein Glückwunsch zwischendurch
-  const seiten = [['start'], ['faecher'], ['erfolge'], ['profil'], ['freunde']];
+  const seiten = [['start'], ['erfolge'], ['profil'], ['freunde']];
   for (const p of S.index.pruefungen) seiten.push(['pruefung', { pid: p.id, reiter: 'vl' }], ['pruefung', { pid: p.id, reiter: 'ueben' }], ['pruefung', { pid: p.id, reiter: 'plan' }], ['ueben', { pid: p.id }], ['test', { pid: p.id }]);
   for (const [name, extra] of seiten) { kt.geh(name, extra); zaehler.seiten++; pruef(name + (extra ? ' ' + extra.pid : '')); }
   // Infos und Datenschutz aufgeklappt

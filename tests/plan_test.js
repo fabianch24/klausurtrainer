@@ -72,7 +72,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
     await p.evaluate(() => { window.__zeit = 0; });
     // Heute dran: steht ab 7.0 bei jedem Fach (vorher eigene Karte auf der Startseite)
-    await p.evaluate(() => window.__kt.geh('faecher')); await p.waitForSelector('[data-k^="p-"]');
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector('[data-k^="p-"]');
     const hd = await p.evaluate(() => [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.textContent));
     ok(hd.length >= 2 && hd.every((t) => /Heute (geschafft|\d+ von \d+)|fällig/.test(t)), w + ': Fächer zeigen, was heute dran ist (' + JSON.stringify(hd) + ')');
     await layout(p, w + ': Fächer');
@@ -82,7 +82,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(lk.felder === 182 && lk.voll > 30 && lk.heute === 1, w + ': Lernkalender mit 26 Wochen, gefüllten Tagen und heute markiert (' + JSON.stringify(lk) + ')');
     await layout(p, w + ': Statistik mit Lernkalender');
     // Stoffsuche
-    await p.evaluate(() => window.__kt.geh('faecher')); await p.waitForSelector(k('suche'));
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('suche'));
     await p.click(k('suche')); await p.waitForSelector(k('such-feld'));
     await layout(p, w + ': Suche leer mit Vorschlägen');
     await p.fill(k('such-feld'), 'leseflüssigkeit');
