@@ -1,0 +1,88 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v4-w01",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche Lautfolgen sind nach der Sonorität mögliche Silben des Deutschen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "`[tʁalk]`",
+    "`[kalm]`",
+    "`[pflaʊ]`",
+    "`[lpat]`",
+    "`[ntaʁ]`"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Zum Nukleus hin muss die Sonorität steigen. Bei `[lp…]` und `[nt…]` fällt sie im Ansatz vom Liquid bzw. Nasal zum Plosiv.",
+   "folie": 36
+  },
+  {
+   "id": "fw1-spr-v4-w02",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "„Strand“ `[ʃtʁant]`: Welche Aussagen zur Silbenstruktur stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "`[ʃtʁ]` ist der Ansatz",
+    "`[a]` ist der Nukleus",
+    "`[ant]` ist der Reim",
+    "`[ʃtʁa]` ist der Reim",
+    "`[t]` allein ist die Koda"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Der Reim besteht aus Nukleus `[a]` und Koda `[nt]`. Der Ansatz gehört nicht zum Reim.",
+   "folie": 18
+  },
+  {
+   "id": "fw1-spr-v4-w03",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Welche Aussagen zum Aufbau der Silbe stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Der Nukleus ist der Silbengipfel",
+    "Nasale sind sonorer als Frikative",
+    "Eine Silbe kann ohne Koda auskommen",
+    "Ansatz und Nukleus bilden den Reim",
+    "Die Sonorität nimmt zu den Silbenrändern hin zu"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Nukleus und Koda bilden den Reim; die Sonorität steigt zum Nukleus hin und fällt zu den Rändern.",
+   "folie": 33
+  },
+  {
+   "id": "fw1-spr-v4-w04",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche Aussagen zum Silbenansatz stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Ei“ wird am Anfang mit Glottalverschluss `[ʔ]` gesprochen",
+    "Der Glottalverschluss besetzt dann den Ansatz",
+    "Die zweite Silbe von „Theo“ hat keinen Ansatz",
+    "„Ei“ ist ein Beispiel für eine ansatzlose Silbe am Wortanfang",
+    "Komplexe Ansätze gibt es im Deutschen nicht"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Im Deutschen hat jedes Wort am Anfang einen Ansatz; ohne sichtbaren Konsonanten steht der Glottalverschluss. Ansatzlos sind nur Fälle wie die zweite Silbe in „Bea“ oder „Theo“.",
+   "folie": 30
+  }
+ ]
+}

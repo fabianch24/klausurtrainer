@@ -1,0 +1,67 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v3-w01",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Welche Wortpaare sind Minimalpaare (sie unterscheiden sich in genau einem Laut)? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Kahn“ und „Lahn“",
+    "„Haus“ und „Maus“",
+    "„Rose“ und „Dose“",
+    "„Bach“ und „Bäche“",
+    "„Tanne“ und „Tannen“"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Bei „Bach – Bäche“ ändern sich Vokal und Konsonant und es kommt ein Laut dazu, bei „Tanne – Tannen“ kommt nur ein Laut dazu.",
+   "folie": 21
+  },
+  {
+   "id": "fw1-spr-v3-w02",
+   "vl": 3,
+   "stufe": 1,
+   "frage": "Welche Angaben zur Notation sind richtig verwendet? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "`/t/` steht für ein Phonem",
+    "`[ç]` und `[x]` stehen für Phone",
+    "`<sch>` steht für ein Graphem",
+    "`[a]` steht für ein Graphem",
+    "`/b/` steht für einen Buchstaben"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Phoneme stehen in Schrägstrichen, Phone in eckigen Klammern, Grapheme in spitzen Klammern.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-spr-v3-w03",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Welche Beispiele sind dem richtigen phonologischen Prozess zugeordnet? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„ist“ wird zu `[ɪs]`: Elision",
+    "„Hans“ wird zu `[hants]`: Epenthese",
+    "„haben“ wird zu `[haːbm̩]`: progressive Assimilation",
+    "„Rad“ wird zu `[ʁaːt]`: Metathese",
+    "„fünf“ wird zu `[fʏmpf]`: nur progressive Assimilation"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "„Rad“ zeigt Auslautverhärtung. Bei „fünf“ gleicht sich der Nasal an den folgenden Laut an (regressiv) und ein `[p]` wird eingefügt (Epenthese).",
+   "folie": 36
+  }
+ ]
+}

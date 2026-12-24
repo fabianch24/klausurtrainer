@@ -62,6 +62,69 @@
    "mehrfach": true,
    "erklaerung": "Verschiebbare Wortfolgen sind Konstituenten.",
    "folie": 35
+  },
+  {
+   "id": "fw1-spr-v8-w01",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "„Die kleine Tochter meiner Nachbarin liest abends im Bett.“ Welche Wortfolgen sind Konstituenten? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Die kleine Tochter meiner Nachbarin“",
+    "„meiner Nachbarin“",
+    "„im Bett“",
+    "„Tochter meiner Nachbarin liest“",
+    "„abends im“"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Prüfen mit Tests: Ersatz („Sie liest“), Frage („Wo liest sie? Im Bett“), Umstellung. Die falschen Folgen lassen sich so nicht behandeln.",
+   "folie": 27
+  },
+  {
+   "id": "fw1-spr-v8-w02",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welcher Konstituententest ist richtig benannt? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Der alte Mann schläft.“ → „Er schläft.“: Pronominalisierung",
+    "„Ich sah gestern Ada.“ → „Gestern sah ich Ada.“: Verschiebeprobe (Permutation)",
+    "„Wann kommt ihr? Am Montag.“: Frageprobe",
+    "„Ida kocht und singt.“: Weglassprobe",
+    "„Den Kuchen aß Tom.“: Koordinationstest"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "„kocht und singt“ zeigt Koordination; „Den Kuchen“ vor dem finiten Verb ist Topikalisierung.",
+   "folie": 28
+  },
+  {
+   "id": "fw1-spr-v8-w03",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche Angaben zur Wertigkeit der Verben stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„geben“: dreiwertig",
+    "„reparieren“: zweiwertig",
+    "„regnen“: nullwertig (nur expletives „es“)",
+    "„schlafen“: zweiwertig",
+    "„schenken“: einwertig"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "„schlafen“ fordert nur ein Subjekt, „schenken“ Subjekt, Dativ- und Akkusativobjekt.",
+   "folie": 57
   }
  ],
  "aussagen": [

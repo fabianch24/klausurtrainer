@@ -83,6 +83,111 @@
    "mehrfach": true,
    "erklaerung": "Die Bedeutung eines Kompositums folgt nicht aus einer festen Regel. Sie wird oft durch den Kontext festgelegt (Goldesel produziert Gold).",
    "folie": 75
+  },
+  {
+   "id": "fw1-spr-v7-w01",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "„-heit“ oder „-keit“: Welche Bildungen verstoßen gegen die phonologische Beschränkung? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "*Schönkeit",
+    "*Klugkeit",
+    "*Dankbarheit",
+    "Trockenheit",
+    "Ewigkeit"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Nach betonter Silbe steht `-heit` (Schönheit, Klugheit), nach unbetonter `-keit` (Dankbarkeit). „Trocken“ endet auf eine Schwa-Silbe, dort geht beides.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-spr-v7-w02",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche Aussagen zu Beschränkungen bei Derivationsaffixen stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "*„schlafbar“ scheitert, weil „schlafen“ kein Objekt hat (syntaktisch)",
+    "*„Gekenne“ scheitert, weil „kennen“ einen Zustand bezeichnet (semantisch)",
+    "*„Stehler“ ist blockiert, weil es schon „Dieb“ gibt (lexikalisch)",
+    "*„Geverkaufe“ scheitert an der Betonung von „-e“ (phonologisch)",
+    "*„grünbar“ ist möglich, weil „-bar“ an Adjektive tritt"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "`Ge-…-e` geht nicht bei präfigierten Verben (morphologisch). `-bar` verbindet sich in der Regel mit Verben.",
+   "folie": 24
+  },
+  {
+   "id": "fw1-spr-v7-w03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussagen zur Produktivität stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„-bar“ ist produktiv",
+    "„-tum“ ist nur gelegentlich produktiv",
+    "Produktivität ist graduell, nicht nur ja oder nein",
+    "„-t“ wie in „Fahrt“ ist sehr produktiv",
+    "Ein produktives Affix bildet keine neuen Wörter mehr"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Produktiv heißt: Mit dem Affix entstehen spontan neue Wörter (z. B. „chatgpt-bar“). `-t` wie in „Fahrt“ ist unproduktiv.",
+   "folie": 27
+  },
+  {
+   "id": "fw1-spr-v7-w04",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "Welche Wörter sind durch Konversion (Wortartwechsel ohne Affix) entstanden? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "(das) Lesen",
+    "(das) Rennen",
+    "(das) Treffen",
+    "(die) Lesung",
+    "verlesen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Bei der Konversion kommt kein Affix dazu. „Lesung“ und „verlesen“ sind mit Affix abgeleitet.",
+   "folie": 29
+  },
+  {
+   "id": "fw1-spr-v7-w05",
+   "vl": 7,
+   "stufe": 1,
+   "frage": "„Haustürschlüssel“: Welche Aussagen stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Schlüssel“ ist der Kopf",
+    "Der Kopf bestimmt das Genus: maskulin",
+    "Es ist ein Determinativkompositum",
+    "„Haus“ bestimmt die Wortart",
+    "Es ist ein Kopulativkompositum"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Im Deutschen steht der Kopf rechts und bestimmt Wortart und Genus. Die linken Teile bestimmen ihn näher.",
+   "folie": 39
   }
  ],
  "aussagen": [

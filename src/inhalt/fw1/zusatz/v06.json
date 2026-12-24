@@ -82,6 +82,90 @@
    "mehrfach": true,
    "erklaerung": "Mütter hat nur Umlaut, Stäbe Umlaut plus Affix. Staaten und Boote haben nur ein Affix, Rudel eine Nullmarkierung.",
    "folie": 56
+  },
+  {
+   "id": "fw1-spr-v6-w01",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Wörter enthalten ein Flexionsmorphem? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "(die) Kinder",
+    "(du) gehst",
+    "(des) Hundes",
+    "Lehrerin",
+    "unschön"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Flexionsmorpheme bilden Wortformen (Plural, Person, Kasus). `-in` und `un-` bilden neue Wörter (Derivation).",
+   "folie": 41
+  },
+  {
+   "id": "fw1-spr-v6-w02",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Verbformen sind infinit (ohne Person, Numerus und Modus)? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "gesungen",
+    "lachend",
+    "(zu) lesen",
+    "lachte",
+    "(du) singst"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Infinit sind Infinitiv und Partizipien. „lachte“ und „singst“ sind finit.",
+   "folie": 62
+  },
+  {
+   "id": "fw1-spr-v6-w03",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Nomen bilden den Plural mit Nullallomorph? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "der Löffel",
+    "das Fenster",
+    "der Lehrer",
+    "die Mutter",
+    "der Staat"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Beim Nullallomorph bleibt die Form gleich (die Löffel). „Mütter“ hat Umlaut, „Staaten“ die Endung `-en`.",
+   "folie": 24
+  },
+  {
+   "id": "fw1-spr-v6-w04",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Morpheme sind frei (können allein als Wortform stehen)? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Tisch",
+    "blau",
+    "und",
+    "ver-",
+    "-keit"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "`ver-` und `-keit` kommen nur zusammen mit anderen Morphemen vor, sie sind gebunden.",
+   "folie": 31
   }
  ],
  "aussagen": [
