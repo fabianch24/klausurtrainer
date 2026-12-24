@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.19 Erklärungen statt „Folie X“ (24.12.2026):** 228 Fragen und Aussagen der drei Februarklausuren nannten nach der Antwort nur eine Folie. Jetzt steht dort, warum die Antwort stimmt und was an den falschen nicht passt (aus den Folien geschrieben). In der Probeklausur nennt „richtig oder falsch“ zu jeder Korrektur die Aussage.
+
 - **7.18 Feldermodell: Fehler verstehen (24.12.2026):** Nach einem falschen Feld steht da, wohin der Baustein gehört und wo er lag, warum (mit den Klammerwörtern dieses Satzes) und die Regel zum Merken (Folien V9). Nach dem Satz steht noch einmal, was daneben war; in der Probeaufgabe steht die Erklärung unter jedem Satz.
 
 - **7.17 Wiederholen nach der Probeklausur (24.12.2026):** Die Auswertung „Nach Vorlesung“ steht jetzt über den Knöpfen, nennt die bis zu drei schwächsten Vorlesungen (unter drei Viertel richtig), und ein Tipp auf eine Vorlesung öffnet ihre Zusammenfassung. Auf der Fachseite bleibt „Wiederholen“ mit bis zu drei davon stehen, bis dort nichts mehr wackelt; die nächsten rücken nach. Dafür merkt sich der Verlaufseintrag eines Tests das Feld `vl` (ältere Ergebnisse haben es nicht).

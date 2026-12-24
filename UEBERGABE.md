@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.19 (24.12.): Bessere Erklärungen in `src/inhalt/<kz>/erklaerungen.json` (Kennung → [Frageanfang, Text], überlebt die Automatik). Neue Vorlesungen der Automatik können wieder „Folie X“ als Erklärung haben: dann dort ergänzen.
 - 7.18 (24.12.): Feldermodell erklärt jeden Fehler (`felderWarum`, `FELD_MERKE`, `felderFehlerText` in 83-felder.js; Begriffe wie Folien V9, F45–61). Neue Sätze in felder.json brauchen keine eigene Fehlererklärung.
 - 7.17 (24.12.): „Wiederholen“ nach Test/Probeklausur (`testGruppen`, `wiederholenBlock`, `zurZusammenfassung` in 77-extras.js; Feld `vl` im Verlauf). Erscheint erst nach dem nächsten Test.
 - 7.16 (24.12.): Startkarte hat „Heute“ für alle Klausurfächer (`heutePlan`, `heuteFach` in 74-plan.js; Wahl des Tages in `kt-held`).
