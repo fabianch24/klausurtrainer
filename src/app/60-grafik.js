@@ -11,7 +11,7 @@ const inlineHtml = (x) => esc(x)
   .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
   .replace(/(^|[^*\w])\*(?!\s)(.+?)\*(?!\w)/g, "$1<em>$2</em>")
   .replace(/(\p{L})\/(?=\p{L})/gu, "$1/<wbr>"); // „Handlungen/Operationen“ darf nach dem Schrägstrich umbrechen (ab 5.35)
-function inline(text, tag = "span", cls) { const el = h(tag, { class: cls }); el.innerHTML = inlineHtml(text == null ? "" : text); return el; }
+function inline(text, tag = "span", cls) { const el = h(tag, { class: cls }); el.innerHTML = Array.isArray(text) ? text.map((x) => "• " + inlineHtml(x)).join("<br>") : inlineHtml(text == null ? "" : text); return el; } // Karten mit Stichpunkten: je Punkt eine Zeile
 
 function kasten(z) {
   const [a, b] = z.split("::").map((x) => x.trim());

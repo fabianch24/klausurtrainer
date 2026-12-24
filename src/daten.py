@@ -15,6 +15,33 @@ sys.path.insert(0, os.path.join(HIER, "inhalt"))
 LAENGE = json.load(open(os.path.join(HIER, "inhalt", "laenge.json"), encoding="utf-8")) if os.path.exists(os.path.join(HIER, "inhalt", "laenge.json")) else {}
 
 
+# Rechnungen stehen in den automatisch erstellten Einheiten als LaTeX ($6 \\cdot 30$). Die App zeigt keine Formeln an, also lesbare Zeichen daraus machen.
+LATEX = {"cdot": "·", "times": "×", "div": "÷", "pm": "±", "neq": "≠", "leq": "≤", "geq": "≥", "approx": "≈", "in": "∈", "subset": "⊂", "to": "→",
+         "rightarrow": "→", "Rightarrow": "⇒", "Leftrightarrow": "⇔", "dots": "…", "ldots": "…", "cdots": "…"}
+MENGEN = {"N": "ℕ", "Z": "ℤ", "Q": "ℚ", "R": "ℝ"}
+HOCH = str.maketrans("0123456789n+-", "⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻")
+
+
+def _formel(m):
+    t = m.group(1)
+    t = re.sub(r"\\mathbb\{(\w)\}", lambda x: MENGEN.get(x.group(1), x.group(1)), t)
+    t = re.sub(r"\\(?:text|mathrm)\{([^{}]*)\}", r"\1", t)
+    t = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", lambda x: "/".join(p if len(p) == 1 or p.isdigit() else "(" + p + ")" for p in x.groups()), t)
+    t = re.sub(r"\^\{?([0-9n+-]+)\}?", lambda x: x.group(1).translate(HOCH), t)
+    t = re.sub(r"\\([a-zA-Z]+)", lambda x: LATEX.get(x.group(1), x.group(0)), t)
+    return re.sub(r"\\([%{}])", r"\1", t).replace("\\,", " ")
+
+
+def formeln(x):
+    if isinstance(x, str):
+        return re.sub(r"\$\$?([^$\n]+)\$\$?", _formel, x)
+    if isinstance(x, list):
+        return [formeln(v) for v in x]
+    if isinstance(x, dict):
+        return {k: formeln(v) for k, v in x.items()}
+    return x
+
+
 def lade(pfad, name):
     spec = importlib.util.spec_from_file_location(name, pfad)
     mod = importlib.util.module_from_spec(spec)
@@ -256,6 +283,7 @@ if __name__ == "__main__":
     for m in module:
         fehler, hinweise = pruefen(m, ids)
         alle_fehler += fehler
+        m.update(formeln(m))  # erst nach dem Prüfen: laenge.json vergleicht den Text der Quellen
         with open(os.path.join(OUT, m["id"] + ".json"), "w", encoding="utf-8") as fh:
             json.dump(m, fh, ensure_ascii=False, separators=(",", ":"))
         for art in summe: summe[art] += len(m[art])

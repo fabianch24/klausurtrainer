@@ -32,7 +32,7 @@ const lzText = (t) => String(t || "").replace(/https?:\/\/[^\s)]+/g, (u) => "Lin
 function lernzettelBegriffe(karten) {
   if (!karten.length) return null;
   return h("details", { class: "lz-begriffe", open: true }, h("summary", null, "Begriffe (" + karten.length + ")"),
-    h("dl", null, karten.map((k) => h("div", { class: "lz-begriff" }, inline(k.vorne, "dt"), inline(k.hinten, "dd"), k.folie ? h("span", { class: "mini leise" }, folienAusschreiben(String(k.folie))) : null))));
+    h("dl", null, karten.map((k) => h("div", { class: "lz-begriff" }, inline(k.vorne, "dt"), inline(k.hinten, "dd"), k.folie ? h("span", { class: "mini leise" }, folienAusschreiben(/^[\d–-]+$/.test(String(k.folie)) ? "Folie " + k.folie : String(k.folie))) : null))));
 }
 function lernzettelDrucken() { $app.querySelectorAll("details").forEach((d) => { d.open = true; }); setTimeout(() => window.print(), 50); }
 // Semesterüberblick (ab 5.72): ein zusammenhängender Überblick über das ganze Fach, nach Sachzusammenhang statt nach Vorlesung.
