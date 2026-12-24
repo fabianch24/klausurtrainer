@@ -64,6 +64,329 @@
    "mehrfach": true,
    "erklaerung": "Genannt werden die thematische, die ästhetische und die leseanimatorische Funktion.",
    "folie": 20
+  },
+  {
+   "id": "fd1-v8-zf01",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Eine Studentin sagt: „Kinder- und Jugendliteratur ist ein eigenes Genre, so wie der Krimi.“ Was ist daran nach Ewers (2012) falsch?",
+   "antworten": [
+    "Sie ist kein Genre, sondern umfasst Texte sehr verschiedener Genres.",
+    "Sie ist zwar ein Genre, aber nur für Bilderbücher, Comics und Hörbücher.",
+    "Sie ist ein Genre, das erst durch den Unterricht entsteht.",
+    "Sie ist eine Gattung wie Lyrik, nicht wie der Krimi."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 4 hält ausdrücklich fest: „Kein Genre!“. Ewers bestimmt Kinder- und Jugendliteratur danach, wer liest, wer etwas für geeignet hält oder für wen geschrieben und verlegt wird.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-zf02",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Formen der Kinderliteratur nennt die Vorlesung schon für die Zeit seit dem Mittelalter?",
+   "antworten": [
+    "Kinderlieder und Kinderfabeln",
+    "Realistische Kinderromane",
+    "Antipädagogische Jugendbücher",
+    "Serien in Medienverbünden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5: Kinderlieder und Kinderfabeln gibt es seit dem Mittelalter. Realistische, kritisch-antipädagogische und serialisierte Kinder- und Jugendliteratur kommen viel später.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-zf03",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Ordne ein: Was steht laut Vorlesung für die Kinder- und Jugendliteratur seit den 1970er Jahren?",
+   "antworten": [
+    "Kritische und antipädagogische Texte",
+    "Die Märchensammlungen der Brüder Grimm",
+    "Die erste Ausdifferenzierung in Genres",
+    "Kästner und die autonome Kindheit"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5 nennt seit den 1970ern die kritische und antipädagogische Kinder- und Jugendliteratur. Grimm gehört zur Romantik, die Genre-Ausdifferenzierung beginnt im späten 19. Jahrhundert, Kästner steht für realistische Literatur.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-zf04",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Reihenfolge entspricht der Geschichte der Kinder- und Jugendliteratur in der Vorlesung?",
+   "antworten": [
+    "Aufklärung – Romantik – Genre-Ausdifferenzierung – kritische Literatur ab 1970",
+    "Romantik – Aufklärung – kritische Literatur ab 1970 – Genre-Ausdifferenzierung",
+    "Genre-Ausdifferenzierung – Aufklärung – Romantik – kritische Literatur ab 1970",
+    "Aufklärung – kritische Literatur ab 1970 – Romantik – Genre-Ausdifferenzierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5: intentionale Literatur der Aufklärung, dann Romantik (Brüder Grimm), dann Genre-Ausdifferenzierung ab dem späten 19. Jahrhundert, später die kritische Literatur seit den 1970ern.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-zf05",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche beiden Teilsysteme unterscheidet der systemtheoretische Blick auf Kinder- und Jugendliteratur (Ewers 2012)?",
+   "antworten": [
+    "Symbolsystem und Handlungssystem",
+    "Faktisches und originäres System",
+    "Bildsystem und Textsystem",
+    "Schulsystem und Freizeitsystem"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 7: Ewers trennt das Symbolsystem (wie die Texte gemacht sind) vom Handlungssystem (wer sie schreibt, verbreitet und liest).",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v8-zf06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welches Merkmal schreibt die Vorlesung dem Symbolsystem der Kinder- und Jugendliteratur in Bezug auf die Struktur zu?",
+   "antworten": [
+    "Häufige Parallelismen und Oppositionen",
+    "Fast immer streng lineare Ich-Erzählungen",
+    "Verzicht auf jede Wiederholung",
+    "Grundsätzlich offene Enden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 8: strukturell oft Parallelismen und Oppositionen. Die anderen Merkmale nennt die Folie nicht.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v8-zf07",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Warum ändern sich nach der Vorlesung die Themen, mit denen Kinderbücher Entwicklungsaufgaben aufgreifen?",
+   "antworten": [
+    "Weil sich die Vorstellungen von Kindheit wandeln",
+    "Weil Verlage nur Themen nach Jahreszeiten wählen",
+    "Weil Kinder keine Entwicklungsaufgaben mehr haben",
+    "Weil die Schule die Themen verbindlich festlegt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 8: Inhaltlich geht es oft um Entwicklungsaufgaben der Kindheit, aber die Vorstellungen von Kindheit wandeln sich.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v8-zf08",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Ein Bilderbuch wirbt mit Klappentext, Titelbild und Widmung. Welcher Dimension nach Staiger (2014) lässt sich das zuordnen?",
+   "antworten": [
+    "Paratextuelle Dimension",
+    "Piktoriale Dimension",
+    "Narrative Dimension",
+    "Intermodale Dimension von Text und Bild"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Staigers sieben Dimensionen (Folie 9) enthalten die paratextuelle: alles, was den eigentlichen Text umgibt. Piktorial meint die Bilder, narrativ das Erzählen, intermodal das Zusammenspiel von Text und Bild.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-zf09",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "In einem Bilderbuch ist das Wort „BUMM“ riesig und schräg gesetzt. Welche Dimension nach Staiger wird hier vor allem genutzt?",
+   "antworten": [
+    "Typographische Dimension",
+    "Kontextuelle Dimension",
+    "Verbale Dimension",
+    "Paratextuelle Dimension des Buches"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gestaltung der Schrift gehört zur typographischen Dimension (Folie 9). Die verbale Dimension meint den Wortlaut, nicht sein Aussehen.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-zf10",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Text und Bild erzählen Gegenteiliges: Der Text sagt „Alles war ruhig“, das Bild zeigt ein Chaos. Welcher Typ passt am besten?",
+   "antworten": [
+    "Kontradiktorische Beziehung",
+    "Symmetrische Beziehung",
+    "Komplementäre Beziehung der Teile",
+    "Erweiternde Beziehung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11 nennt kontradiktorisch/sylleptisch: Text und Bild widersprechen sich. Symmetrisch erzählen beide dasselbe, komplementär ergänzen sie sich, erweiternd fügt eines dem anderen Neues hinzu.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-zf11",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Der Text sagt „Ein Hund sitzt vor der Tür“ und das Bild zeigt genau einen Hund vor der Tür. Welcher Typ der Text-Bild-Relation ist das?",
+   "antworten": [
+    "Symmetrische Beziehung",
+    "Kontrapunktische Beziehung",
+    "Kontradiktorische Beziehung",
+    "Erweiternde Beziehung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bei der symmetrischen Beziehung zeigen Text und Bild im Kern dasselbe (Folien 11 und 12). Bei den anderen Typen ergibt sich zusätzlich Neues oder ein Spannungsverhältnis.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-zf12",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Eine Lehrkraft wählt ein Buch, weil es den Kindern Lust aufs Lesen machen soll. Welche Funktion nach Rosebrock (1997) steht im Vordergrund?",
+   "antworten": [
+    "Leseanimatorisch-didaktische Funktion",
+    "Thematisch-didaktische Funktion",
+    "Ästhetisch-didaktische Funktion",
+    "Diagnostisch-förderdidaktische Funktion"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20 nennt drei Funktionen: thematisch, ästhetisch und leseanimatorisch. „Diagnostisch“ gehört nicht dazu.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-zf13",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aufzählung gehört nach der Vorlesung zum Handlungssystem der Kinder- und Jugendliteratur?",
+   "antworten": [
+    "Autorschaft, Distribution über Verlage und Rezeption in Freizeit und Schule",
+    "Multimodalität, Genrehybridität, Parallelismen und Oppositionen in den Texten",
+    "Verbale, piktoriale und typographische Gestaltung der Seiten",
+    "Symmetrische, komplementäre und kontrapunktische Relationen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20: Zum Handlungssystem gehören Autorschaft, Distribution und Rezeption. Die anderen Aufzählungen beschreiben die Texte selbst, also das Symbolsystem.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-mc04",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche der folgenden sind Dimensionen des Bilderbuchs nach Staiger (2014)?",
+   "antworten": [
+    "kontextuelle Dimension",
+    "intermodale Dimension",
+    "narrative Dimension",
+    "auditive Dimension",
+    "didaktische Dimension"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Staiger nennt sieben Dimensionen: kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal und narrativ. Auditiv und didaktisch gehören nicht dazu.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-mc05",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussagen zur Geschichte der Kinder- und Jugendliteratur sind nach der Vorlesung richtig?",
+   "antworten": [
+    "Kinderlieder und Fabeln gibt es schon seit dem Mittelalter.",
+    "In der Romantik stehen unter anderem die Brüder Grimm.",
+    "Ab dem späten 19. Jahrhundert differenzieren sich die Genres aus.",
+    "Kritische und antipädagogische Texte prägen vor allem die Aufklärung.",
+    "Serien in Medienverbünden sind eine Erfindung der Romantik."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die kritische und antipädagogische Literatur beginnt in den 1970er Jahren, nicht in der Aufklärung. Serialisierung in Medienverbünden gehört zur Gegenwart.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-mc06",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Merkmale nennt die Vorlesung für das Symbolsystem der Kinder- und Jugendliteratur?",
+   "antworten": [
+    "oft multimodal",
+    "vielfältige und oft gemischte Genres",
+    "oft Parallelismen und Gegensätze",
+    "immer ein moralisches Lehrstück am Ende",
+    "ausschließlich Alltagsthemen Erwachsener"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Folie 8: oft multimodal, vielfältige und oft hybridisierte Genres, Parallelismen und Oppositionen, inhaltlich oft Entwicklungsaufgaben der Kindheit. Ein moralischer Schluss oder reine Erwachsenenthemen sind nicht genannt.",
+   "folie": 8
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v8-za01",
+   "vl": 8,
+   "text": "Kästner und Lindgren stehen in der Vorlesung für die kritisch-antipädagogische Literatur seit den 1970ern.",
+   "wahr": false,
+   "erklaerung": "Sie stehen für die realistische Kinder- und Jugendliteratur mit autonomer Kindheit. Die kritische und antipädagogische Literatur beginnt erst seit den 1970ern.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-za02",
+   "vl": 8,
+   "text": "Ewers betrachtet Kinder- und Jugendliteratur als Symbolsystem und als Handlungssystem.",
+   "wahr": true,
+   "erklaerung": "Folie 7: systemtheoretischer Blick mit Symbolsystem und Handlungssystem.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v8-za03",
+   "vl": 8,
+   "text": "Zur Verbreitung von Kinder- und Jugendliteratur gehören spezialisierte Verlage, wobei „All Age“ das ergänzt.",
+   "wahr": true,
+   "erklaerung": "Folie 20: Distribution über spezialisierte Verlage, mit der Einschränkung „aber: all age“.",
+   "folie": 20
   }
  ]
 }

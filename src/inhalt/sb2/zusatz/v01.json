@@ -1,0 +1,77 @@
+{
+ "fragen": [
+  {
+   "id": "sb2-v1-zf01",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Um welche Themen geht es in den inhaltlichen Bereichen Erziehung und Innovation der Vorlesung Sb2 unter anderem?",
+   "antworten": [
+    "Bildungsauftrag, Aufwachsen, Bildungspolitik und Schulentwicklung",
+    "Lerntheorien, Klassenführung, Methoden und Qualität des Unterrichts",
+    "Testgütekriterien, Leistungsmessung, Beratung und Diagnostik",
+    "Fachdidaktik von Deutsch, Mathematik und Sachunterricht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 15: Bildungs- und Erziehungsauftrag, Bedingungen des Aufwachsens, politische Gestaltung des Systems und Entwicklung der Schule. Lernen und Diagnostik gehören zu Sb1.",
+   "folie": 15
+  },
+  {
+   "id": "sb2-v1-zf02",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "In welche drei Blöcke gliedert die Vorlesung ihre Inhalte?",
+   "antworten": [
+    "Grundbegriffe, Bildungssystem und Schule als Organisation",
+    "Unterricht, Leistungsdiagnostik und Beratung in der Grundschule",
+    "Lernen, Lehren und Prüfen",
+    "Kindheit, Jugend und Alter"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16: Grundbegriffe (Bildung, Erziehung, Sozialisation …), Schule im Bildungssystem und Schule als Institution und Organisation.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v1-zf03",
+   "vl": 1,
+   "stufe": 3,
+   "frage": "Welches Querschnittsthema behandelt, welche Akteure und Faktoren Bildungssysteme beeinflussen?",
+   "antworten": [
+    "Macht, Herrschaft und Partizipation",
+    "Ungleichheiten in modernen Gesellschaften",
+    "Institutioneller und sozialer Wandel",
+    "Lehren und Lernen mit Medien"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 17: Die Fragen nach Einfluss, Demokratie, Partizipation und Macht gehören zu „Macht, Herrschaft und Partizipation“.",
+   "folie": 17
+  },
+  {
+   "id": "sb2-v1-zf04",
+   "vl": 1,
+   "stufe": 1,
+   "frage": "Wie wird das Modul BW-A abgeschlossen?",
+   "antworten": [
+    "Durch eine gemeinsame Klausur über beide Vorlesungen",
+    "Durch zwei getrennte Klausuren, eine für jeden Studienbereich",
+    "Durch eine Hausarbeit im Online-Tutorium",
+    "Durch ein Portfolio ohne Prüfung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14: Die Modulprüfung ist eine gemeinsame Klausur über Sb1 und Sb2.",
+   "folie": 14
+  }
+ ],
+ "aussagen": []
+}

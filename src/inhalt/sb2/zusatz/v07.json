@@ -35,6 +35,60 @@
    "mehrfach": false,
    "erklaerung": "Familie, Schule, Freunde, Medien und Vereine wirken auf die Persönlichkeit ein. Später wird das Kind als aktiv verarbeitend gesehen.",
    "folie": 8
+  },
+  {
+   "id": "sb2-v7-zf03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Was versteht die Vorlesung unter Persönlichkeitsentwicklung (Hurrelmann & Bauer)?",
+   "antworten": [
+    "Veränderung wesentlicher Elemente der Persönlichkeit im Lebenslauf",
+    "Entfaltung eines schon bei der Geburt vollständig festgelegten Charakters",
+    "Vermittlung von Schulwissen durch die Lehrkraft",
+    "Anpassung an Noten und Prüfungsanforderungen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5: Persönlichkeit ist die individuelle Struktur körperlicher und psychischer Merkmale; Entwicklung ist die Veränderung wesentlicher Elemente im Verlauf des Lebens.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v7-zf04",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Von welchen zwei Arten von Ansprüchen an Rollen spricht die Vorlesung bei Dahrendorf?",
+   "antworten": [
+    "Rollenverhalten und Rollenattribute",
+    "Rollenkonflikt und Rollendistanz im Alltag",
+    "Rollenspiel und Rollenwechsel",
+    "Muss- und Kann-Rollen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 16: An Trägerinnen und Träger von Positionen gehen Ansprüche an das Rollenverhalten und an Rollenattribute.",
+   "folie": 16
+  },
+  {
+   "id": "sb2-v7-zf05",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wer steht in der Vorlesung für den ökosystemischen Ansatz der Sozialisation?",
+   "antworten": [
+    "Urie Bronfenbrenner",
+    "Ralf Dahrendorf",
+    "Émile Durkheim",
+    "Albert Bandura"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20: Der ökosystemische Ansatz stammt von Bronfenbrenner. Dahrendorf steht für den Homo sociologicus, Durkheim für die Internalisierung von Normen, Bandura für soziales Lernen.",
+   "folie": 20
   }
  ],
  "aussagen": []
