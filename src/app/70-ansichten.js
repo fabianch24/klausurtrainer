@@ -457,6 +457,15 @@ function recapNachbarn(p, m, nr, ort) {
   return h("nav", { class: "recap-nachbarn", "aria-label": "Andere Vorlesung" },
     k(alle[i - 1], alle[i - 1] == null ? "‹ Zurück" : "‹ Vorlesung " + alle[i - 1], "vorige"), k(alle[i + 1], alle[i + 1] == null ? "Weiter ›" : "Vorlesung " + alle[i + 1] + " ›", "naechste"));
 }
+// Ab 7.8: „Einfach erklärt“ und Lektüre stehen zugeklappt über der Zusammenfassung, sonst begann diese erst nach vielen Bildschirmlängen.
+// Wer „Einfach erklärt“ aufklappt, bekommt es auch bei den nächsten Vorlesungen offen; die Lektüre bleibt nur bei dieser Vorlesung offen.
+const LEKTUERE_AUF = new Set();
+function recapZusatz(v, schluessel) {
+  const einfach = einfachBlock(v, !!ls.get("kt-einfach-auf", false)), lekt = lektuereBlock(v, LEKTUERE_AUF.has(schluessel));
+  if (einfach) einfach.firstChild.addEventListener("click", () => ls.set("kt-einfach-auf", !einfach.open)); // beim Klick gilt noch der alte Zustand
+  if (lekt) lekt.firstChild.addEventListener("click", () => (lekt.open ? LEKTUERE_AUF.delete(schluessel) : LEKTUERE_AUF.add(schluessel)));
+  return [einfach, lekt];
+}
 function viewRecap(p, m, nr, danach) {
   const E = S.einheiten[m.id].find((x) => x.nr === nr), v = E && E.v;
   if (!v || !v.recap) return viewPruefung(p);
@@ -464,13 +473,13 @@ function viewRecap(p, m, nr, danach) {
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
   const kurz = danach ? 0 : kurzIds(E).length;
   return [zurueck("Vorlesung " + nr, () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
-    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folien" : "Zusammenfassung")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     recapNachbarn(p, m, nr, ""),
     folienBildMoeglich(v) ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
-      h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Überblick"),
-      h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folie für Folie")) : null,
-    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : einfachBlock(v, true), lektuereBlock(v, true), notizLeiste(m.id, nr, folienweise ? "s" : ""),
+      h("button", { "data-k": "recap-ueberblick", "aria-pressed": folienweise ? "false" : "true", onclick: () => setzeArt(false) }, "Zusammenfassung"),
+      h("button", { "data-k": "recap-folien", "aria-pressed": folienweise ? "true" : "false", onclick: () => setzeArt(true) }, "Folien")) : null,
+    folienKnoepfe(v), folienweise ? null : recapStimmeKnoepfe(m, nr, v), folienweise ? null : recapZusatz(v, m.id + "-" + nr), notizLeiste(m.id, nr, folienweise ? "s" : ""),
     folienweise ? folienBlatt(p, m.id, nr, v) : notizFlaeche(m.id, nr, h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), ""),
     v.datei ? h("p", { class: "mini leiser", style: "overflow-wrap:anywhere" }, ["Quelle: " + v.datei.split("/").pop().replace(/_/g, "_\u200b"), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     recapNachbarn(p, m, nr, "-unten"),

@@ -35,10 +35,15 @@ function vorbereiten() {
     if (OUT) await p.screenshot({ path: OUT + '/lernzettel-' + name + '-' + thema + '.png', fullPage: true });
     await p.evaluate((n) => window.__kt.geh('recap', { pid: 'fd1', mid: 'fd1-lit', nr: n }), nr);
     await p.waitForSelector('[data-k="einfach"]');
-    ok(/Einfach erklärt/.test(await p.textContent('[data-k="einfach"]')) && await p.evaluate(() => document.querySelector('[data-k="einfach"]').open), name + ': Einfach erklärt offen im Überblick der Vorlesung');
+    const auf = () => p.evaluate(() => document.querySelector('[data-k="einfach"]').open);
+    ok(/Einfach erklärt/.test(await p.textContent('[data-k="einfach"]')) && !(await auf()), name + ': Einfach erklärt zugeklappt über der Zusammenfassung');
+    ok(await p.evaluate(() => document.querySelector('.recap-text').getBoundingClientRect().top < innerHeight), name + ': Zusammenfassung beginnt auf dem ersten Bildschirm');
+    await p.click('[data-k="einfach"] > summary'); await p.evaluate(() => window.__kt.render());
+    ok(await auf(), name + ': aufgeklapptes Einfach erklärt bleibt offen');
     // Lektüre zur nächsten Sitzung (ab 6.32): echte Zusammenfassungen, Vorlesung 6 (Spinner und Freudenberg)
     await p.evaluate(() => window.__kt.geh('recap', { pid: 'fd1', mid: 'fd1-lit', nr: 6 }));
     await p.waitForSelector('[data-k="lektuere"]');
+    await p.click('[data-k="lektuere"] > summary');
     const lk = await p.evaluate(() => ({ offen: document.querySelector('[data-k="lektuere"]').open, n: document.querySelectorAll('[data-k="lektuere-text"]').length, text: document.querySelector('[data-k="lektuere"]').textContent, funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }));
     ok(lk.offen && lk.n === 2 && /Spinner/.test(lk.text) && /Freudenberg/.test(lk.text), name + ': Lektüre-Zusammenfassung zeigt beide Texte von Vorlesung 6');
     ok(!lk.funde.length && lk.quer <= 0, name + ': Lektüre ohne Überlauf' + (lk.funde.length ? ': ' + lk.funde.slice(0, 3).join(' | ') : ''));
