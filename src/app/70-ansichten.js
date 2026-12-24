@@ -242,12 +242,13 @@ function vorlesungMenue(p, E) {
     einstufungMoeglich(E) ? { t: "Kann ich schon", sub: "Kurz testen und abhaken", ic: "check", k: "einstufen-" + E.mid + "-" + E.nr, los: () => starteEinstufung(p, E) } : null,
     kiSichtbar() ? { t: "Mit der KI üben", ic: "chat", k: "vm-ki", los: () => kiUeben(p, E.mid, E.nr) } : null];
 }
+const sitzZeile = (st, cls) => h("span", { class: "sitz " + cls, "data-k": "sitz" }, st.wort ? h("strong", { class: st.art }, st.wort) : null, st.wort ? " · " : null, st.rest);
 function vorlesungZeile(p, E, aktuell) {
-  const se = standEinheit(E), leer = !E.lektionen.length, fertig = !leer && se.fertig === se.lektionen;
+  const se = standEinheit(E), leer = !E.lektionen.length, fertig = !leer && se.fertig === se.lektionen, sitz = sitzStand(E);
   const el = h("div", { class: "einheit weg-zeile" + (aktuell ? " aktuell" : "") + (fertig ? " fertig" : ""), "data-k": "einheit-" + E.mid + "-" + E.nr },
     h("button", { type: "button", class: "weg-knopf", "data-k": "vl-" + E.mid + "-" + E.nr, onclick: () => { ls.set("kt-pid", p.id); geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }); } },
       ring(leer ? 0 : se.fertig / se.lektionen, fertig ? ic("check") : E.nr),
-      h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? proz(se.ok, se.n) + " % sicher" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
+      h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), sitz ? sitzZeile(sitz, "zl-sub") : h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? proz(se.ok, se.n) + " % sicher" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
     leer ? null : mehrKnopf("vlm-" + E.mid + "-" + E.nr, "Vorlesung " + E.nr, () => vorlesungMenue(p, E)));
   return leer ? el : halten(el, "Vorlesung " + E.nr, () => vorlesungMenue(p, E));
 }
@@ -368,7 +369,7 @@ function fachPlan(p) { return [planKarte(p) || (p.ohneKlausur ? h("p", { class: 
 /* ---------- Eine Vorlesung: erst lesen, dann üben (ab 7.0, vorher stand der ganze Weg auf der Fachseite) ---------- */
 function viewVorlesung(p, mid, nr) {
   const E = (S.einheiten[mid] || []).find((x) => x.nr === nr); if (!E) return viewPruefung(p);
-  const se = standEinheit(E), ms = modsVon(p), m = S.module[mid], next = E.lektionen.find((l) => l.typ !== "recap" && !lektFertig(E, l)), ue = E.lektionen.find((l) => l.typ === "recap");
+  const se = standEinheit(E), sitz = sitzStand(E), ms = modsVon(p), m = S.module[mid], next = E.lektionen.find((l) => l.typ !== "recap" && !lektFertig(E, l)), ue = E.lektionen.find((l) => l.typ === "recap");
   const lesen = (folien) => { S.opt.mitlesen = folien; ls.set("kt-opt", S.opt); geh("recap", { pid: p.id, mid, nr }); };
   const folien = folienBildMoeglich(E.v);
   const alle = S.einheiten[mid].filter((x) => x.lektionen.length).map((x) => x.nr), i = alle.indexOf(nr);
@@ -376,7 +377,7 @@ function viewVorlesung(p, mid, nr) {
   return [zurueck(p.kurz, () => { ls.set("kt-mid", mid); geh("pruefung", { pid: p.id }); }),
     mehrKnopf("vl-mehr", "Vorlesung " + nr, () => [vorlesungMenue(p, E), "-", lernSchalter()], "kopf-mehr"),
     h("section", { class: "vkopf " + fachKlasse(p) }, h("span", { class: "label" }, "Vorlesung " + nr + (ms.length > 1 && m.code ? " · " + m.code : "")), h("h1", null, E.titel),
-      E.lektionen.length ? h("div", { class: "vkopf-stand" }, leiste(se.fertig / se.lektionen, "fach"), h("span", { class: "klein leise" }, se.fertig + "/" + se.lektionen)) : null),
+      E.lektionen.length ? h("div", { class: "vkopf-stand" }, leiste(se.fertig / se.lektionen, "fach"), h("span", { class: "klein leise" }, se.fertig + "/" + se.lektionen)) : null, sitz ? sitzZeile(sitz, "klein leise") : null),
     E.v.recap || folien ? h("div", { class: "lesen " + fachKlasse(p) },
       E.v.recap ? h("button", { type: "button", class: "lesen-karte station " + (ue && lektFertig(E, ue) ? "fertig" : "offen"), "data-k": ue ? "st-" + mid + "-" + nr + "-" + ue.lid : "recap-" + mid + "-" + nr, onclick: () => lesen(false) }, ic("buch"), h("strong", null, "Zusammenfassung"), ue && lektFertig(E, ue) ? ic("check", "haken") : null) : null,
       folien ? h("button", { type: "button", class: "lesen-karte", "data-k": "vl-folien", onclick: () => lesen(true) }, ic("heft"), h("strong", null, "Folien")) : null) : null,

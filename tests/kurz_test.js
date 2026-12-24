@@ -17,6 +17,13 @@ const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; //
   pruefe(L && L.gelesen, 'Überblick gilt als gelesen');
   await p.goBack(); await p.waitForTimeout(900);
   pruefe(await p.evaluate(() => !window.__kt.S.lektion && window.__kt.S.ansicht.name === 'recap'), 'Zurück führt zur Zusammenfassung');
+  // ab 7.7: das Ergebnis steht an der Vorlesung (Seite und Liste)
+  await p.evaluate(() => { const S = window.__kt.S, E = S.einheiten[S.ansicht.mid].find((x) => x.nr === S.ansicht.nr), ids = [...E.fragen, ...E.aussagen];
+    S.prog.fragen[ids[0]] = { n: 1, r: 1, l: 1, t: Date.now(), s: 1 }; S.prog.fragen[ids[1]] = { n: 1, r: 0, l: 0, t: Date.now(), s: 0 }; });
+  await p.goBack(); await p.waitForTimeout(900);
+  pruefe(/1 wackelt · 1 von \d+ sitzen/.test(await p.locator('[data-k="sitz"]').first().innerText()), 'Vorlesung zeigt, was sitzt');
+  await p.goBack(); await p.waitForTimeout(900);
+  pruefe(/1 wackelt/.test(await p.locator('[data-k="sitz"]').first().innerText()), 'Liste zeigt, was sitzt');
   pruefe(!fehler.length, 'keine Fehler ' + fehler.join(' | '));
   await b.close(); process.exit(fehler.length ? 1 : 0);
 })();

@@ -151,6 +151,14 @@ function standEinheit(E) {
   const fertig = E.lektionen.filter((l) => lektFertig(E, l)).length;
   return { ok, n, fertig, lektionen: E.lektionen.length, anteil: n ? ok / n : E.lektionen.length ? fertig / E.lektionen.length : 0 };
 }
+// Ab 7.7: was von den Fragen einer Vorlesung schon sitzt (ohne Karteikarten). null, solange noch keine beantwortet ist.
+function sitzStand(E) {
+  const es = ungemeldet([...E.fragen, ...E.aussagen]).map((id) => S.prog.fragen[id]), n = es.length;
+  const ok = es.filter(frageSicher).length, offen = es.filter(frageOffen).length;
+  if (!ok && !offen) return null;
+  if (offen) return { art: "wackelt", wort: offen + (offen === 1 ? " wackelt" : " wackeln"), rest: ok + " von " + n + " sitzen" };
+  return ok >= 0.8 * n ? { art: "sitzt", wort: "Sitzt", rest: ok + " von " + n + " Fragen" } : { art: "teils", wort: null, rest: ok + " von " + n + " Fragen sitzen" };
+}
 function standPruefung(p) {
   const st = { kFaellig: [], fOffen: [], fFaellig: [], kGelernt: 0, kGesamt: 0, fSicher: 0, fGesamt: 0, lekt: 0, lektFertig: 0 };
   for (const E of einheitenVon(p)) {
