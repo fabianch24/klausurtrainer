@@ -7,7 +7,7 @@ import glob, hashlib, importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
-STAND = "2026-12-22"  # Datum unten in der App; bei neuen Inhalten von Hand hochsetzen
+STAND = "2026-12-24"  # Datum unten in der App; bei neuen Inhalten von Hand hochsetzen
 REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 # Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
 FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
@@ -232,6 +232,8 @@ PRUEFUNGEN = [
          "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Die Folien nennen das Aufgabenformat nicht. Die Altklausur vom Sommer 2025 (Fotos, 3 von 8 Seiten, in deinem Drive) zeigt nur Ankreuzaufgaben: eine oder mehrere richtige Antworten und richtig/falsch. Die Probeklausur ist danach aufgebaut, die Fragen sind eigene Übungsfragen.",
          "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
          "Zur Klausurrelevanz sagen die Folien nichts Einzelnes. Als Orientierung gilt, was in den Überblicken und Karten steht, dazu die Pflichttexte aus der Vorlesung.",
+         "In der Altklausur 2025 war von „Spinners 11 Aspekten“ die Rede (ältere Fassung). Die Vorlesung dieses Semesters nennt zehn Aspekte für die Grundschule. Maiwald und Lösener, nach denen dort gefragt wurde, kommen in den Folien bisher nicht vor.",
+         "Auch Handlungs- und Produktionsorientierung und Literaturgespräche standen in der Altklausur. Diese Vorlesungen kommen erst im Januar und fehlen in der Probeklausur noch.",
          "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
     {"id": "bwa", "kurz": "Bildungswissenschaften", "code": "BW-A", "titel": "Bildungswissenschaften", "art": "Zwei Teile, eine Klausur",
      "datum": "2027-02-16", "termin": "Di 16.02.2027 · Zeitslots 8–18 Uhr · Westend",
