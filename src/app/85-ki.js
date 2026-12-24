@@ -146,7 +146,7 @@ function kiBuchen(text) {
       bewertung = b; a.stand[b]++;
       if (it && (it.typ === "f" || it.typ === "a") && !a.gebucht.includes(id)) { // wie eine Antwort in der Lektion, nur einmal je Abfrage
         const e = S.prog.fragen[id] || { n: 0, r: 0, l: 0, t: 0, s: 0 }, ok = b === "richtig";
-        S.prog.fragen[id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: ok ? folgeF(e) + 1 : 0 };
+        S.prog.fragen[id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: neueFolge(e, ok, jetzt()) };
         a.gebucht.push(id); if (ok) buche(XP.frage, { f: 1 });
         speichern(new Set([modulVon(id)]), false, ok);
       }
@@ -165,7 +165,7 @@ const KI_PLANFRAGE = /lern(en|plan|stand)|heute|morgen|woche|wiederhol|klausur|p
 function kiLernstand() {
   const zeilen = (S.index.pruefungen || []).map((p) => {
     const st = standPruefung(p), tage = p.datum ? Math.ceil((keyZuMs(p.datum) - jetzt()) / TAG) : null;
-    return p.kurz + ": " + (p.ohneKlausur ? "keine Klausur in diesem Semester, " : "") + (p.datum && !p.ohneKlausur ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + proz(st.ok, st.n) + " % gelernt, " + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
+    return p.kurz + ": " + (p.ohneKlausur ? "keine Klausur in diesem Semester, " : "") + (p.datum && !p.ohneKlausur ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + Math.round(st.anteil * 100) + " % gelernt, " + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
   });
   const lg = lage();
   return zeilen.join("\n") + "\nSerie: " + mehrzahl(serieStand().serie, "Tag", "Tage") + ". Heute " + lg.heute + " von " + lg.ziel + " XP.";

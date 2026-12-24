@@ -32,6 +32,18 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   ok(!r.vorGrenze.k && r.ab.k, 'Karte mit 60 Tagen Abstand wird zum Endspurt fällig, nicht erst nach der Klausur (' + JSON.stringify(r) + ')');
   ok(!r.f34.f && r.f35.f, 'Aufgabe mit 35 Tagen Abstand bleibt bei 35 Tagen, wenn das vor dem Endspurt liegt');
   ok(!r.end1 && r.end3, 'Im Endspurt gelernt: feste Abstände (3 Tage)');
+  // 7.23: Am selben Tag zählt ein richtiger Treffer nur einmal, „Sitzt“ erst nach zwei verschiedenen Tagen
+  const z = await p.evaluate(() => {
+    const K = window.__kt, S = K.S, TAG = 86400000;
+    const id = S.einheiten['fw1-spr'].flatMap((E) => E.aussagen)[0], w = S.items[id].d.wahr;
+    const antworten = (tag, richtig) => { window.__zeit = tag * TAG; S.lektion = null; K.zeigeAufgabe(id); document.querySelector('[data-k="' + ((richtig ? w : !w) ? 'wahr' : 'falsch') + '"]').click(); return S.prog.fragen[id].s; };
+    delete S.prog.fragen[id];
+    const out = { erst: antworten(0, true), gleich: antworten(0, true), morgen: antworten(1, true), falsch: antworten(1, false), neu: antworten(1, true) };
+    S.prog.fragen[id] = { n: 3, r: 3, l: 1, s: 3, t: Date.now() }; out.alt = antworten(0, true); // alter Stand bleibt
+    window.__zeit = 0; S.lektion = null; delete S.prog.fragen[id]; K.geh('start');
+    return out;
+  });
+  ok(z.erst === 1 && z.gleich === 1 && z.morgen === 2 && z.falsch === 0 && z.neu === 1 && z.alt === 3, 'Je Tag zählt ein Treffer, falsch setzt zurück, alter Stand bleibt (' + JSON.stringify(z) + ')');
   // 5.95: Test mit Zeit
   const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => !x.klausur).id);
   await p.evaluate((pid) => window.__kt.geh('test', { pid }), pid); await p.waitForSelector('[data-k="testzeit-0"]');

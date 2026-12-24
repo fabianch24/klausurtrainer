@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.23 „Sitzt“ erst nach zwei Tagen (24.12.2026):** Wer eine Frage mehrmals am selben Tag richtig hat, bekommt dafür nur noch einen Treffer. „Sitzt“ heißt jetzt: an mindestens zwei verschiedenen Tagen richtig. Davor steht „Heute richtig · morgen nochmal, dann sitzt es“ (später „Einmal richtig“). In Prozentwerten und in der Klausurreife zählt „erst an einem Tag“ halb, die Wissenslandkarte zeigt diesen Teil blass. Der gespeicherte Lernstand bleibt unverändert; Aufgaben mit zwei oder mehr Treffern gelten weiter als sicher.
+
 - **7.20 Neue Vorlesungen gleich mit Erklärung (24.12.2026):** Die Automatik verlangt jetzt Erklärungen, die sagen, warum die Lösung stimmt und was an den falschen Antworten nicht passt. Steht nur eine Folie oder ein Stichwort da, wird die Erklärung nachgeschrieben (sonst fällt die Aufgabe weg, solange genug bleiben). Neu ist eine Gegenprobe: Ein zweites Modell löst Fragen und Aussagen ohne Lösung; nur wenn ein drittes denselben Widerspruch hat, fliegt die Aufgabe raus (`werkzeug/vorlesung/neu.mjs`). Vorhandene Inhalte bleiben unverändert.
 
 - **7.19 Erklärungen statt „Folie X“ (24.12.2026):** 228 Fragen und Aussagen der drei Februarklausuren nannten nach der Antwort nur eine Folie. Jetzt steht dort, warum die Antwort stimmt und was an den falschen nicht passt (aus den Folien geschrieben). In der Probeklausur nennt „richtig oder falsch“ zu jeder Korrektur die Aussage.

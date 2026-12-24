@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.23 (24.12.): Je Tag zählt nur ein sicherer Treffer (`neueFolge` in 20-daten.js), `s` = Tage in Folge; „Sitzt“ ab `s` 2 (`frageFest`), erst an einem Tag zählt halb. Alte Einträge mit `s` ab 2 bleiben „sicher“, auch wenn sie vom selben Tag stammen.
 - 7.20 (24.12.): Die Automatik sichert Erklärungen (`erklaerungenNachholen`) und Lösungen (`blindPruefung`, zwei Modelle müssen widersprechen) ab. Nur mit nachgestellten und Gratis-Modellen geprüft: die erste echte Vorlesung im Januar gegenlesen (Protokollzeile „Gegenprobe“, `meta.modelle.gegenprobe`). FD1-Mehrfachfragen (`-mc`) weiter von Hand.
 - 7.19 (24.12.): Bessere Erklärungen in `src/inhalt/<kz>/erklaerungen.json` (Kennung → [Frageanfang, Text], überlebt die Automatik). Neue Vorlesungen der Automatik können wieder „Folie X“ als Erklärung haben: dann dort ergänzen.
 - 7.18 (24.12.): Feldermodell erklärt jeden Fehler (`felderWarum`, `FELD_MERKE`, `felderFehlerText` in 83-felder.js; Begriffe wie Folien V9, F45–61). Neue Sätze in felder.json brauchen keine eigene Fehlererklärung.
@@ -47,7 +48,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Fabian: Sprachwissenschaft hat seit 18.12. Selbsttests in Moodle (Kurs 9883, Projekt WELL), nur mit seiner Anmeldung. Wenn die Fragen gespeichert vorliegen: Denkweise in die Fragen übernehmen.
 - FD1-Altklausur liegt nur mit 3 von 8 Seiten vor (Aufgabenzahl angenommen).
 - Idee (24.12.): Bei „Frei üben“ die Vorlesungsauswahl zuklappen (Start steht seit 7.9 oben).
-- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
+- Ideen: offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 
 ## Regeln für alle Projekte (Kurzfassung)
 - Deutsch, kurz und einfach, Abkürzungen ausschreiben. Volle Entscheidungsfreiheit: umsetzen, hinterher berichten (Änderungen + Ideenliste). Fragen nur bei großen Folgen, Blockern oder Kosten.
