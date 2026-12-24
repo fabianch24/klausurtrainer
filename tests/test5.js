@@ -325,25 +325,29 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   // zwei Tage Pause: Serie reißt ab
   await zeitreise(page, 4);
   ok((await page.textContent(k('serie'))).trim() === '0', 'Nach zwei verpassten Tagen ohne Joker: Serie 0');
-  // Gemischter Test FW1
+  // Probeklausur FW1 (ab 7.13, nach der Altklausur): 12 Aufgaben in vier Bereichen, 90 Minuten
   await zumFach(page, 'fw1', 'ueben'); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('.k-punkte');
-  ok(await page.locator('.k-punkte button').count() === 20 && await page.locator('#timer').count() === 0, 'FW1-Test: 20 Aufgaben ohne Zeitvorgabe');
-  for (let i = 0; i < 20; i++) {
-    if (i % 4 !== 3) for (const o of await page.locator('.opt[data-r="1"]').all()) await o.click(); else await page.locator('.opt:not([data-r="1"])').first().click();
+  ok(await page.locator('.k-punkte button').count() === 12 && await page.locator('#timer').count() === 1, 'FW1-Probeklausur: 12 Aufgaben mit Zeit');
+  ok(/Phonetik und Phonologie · 15 Punkte/.test(await page.textContent(k('k-abschnitt'))), 'Probeklausur nennt Bereich und Punkte');
+  for (let i = 0; i < 12; i++) {
+    const falsch = page.locator('.opt:not([data-r="1"])');
+    if (i % 4 === 3 && await falsch.count()) await falsch.first().click(); else { const r = await page.locator('.opt[data-r="1"]').all(); for (const o of i % 4 === 3 ? r.slice(1) : r) await o.click(); }
     if (i === 2) await page.check(k('k-geraten'));
-    if (i < 19) await page.click(k('k-weiter'));
+    if (i < 11) await page.click(k('k-weiter'));
   }
   await breit(page, 'Test');
   await page.click(k('k-ende')); await page.click(k('k-abgeben-ja')); await page.waitForSelector(k('ergebnis')); await popupWeg(page);
-  ok((await page.textContent(k('ergebnis'))).includes('15 von 20 richtig'), 'Test ausgewertet: 15 von 20, davon 1 geraten');
-  await page.click(k('rev-fehler')); ok(await page.locator('.rev-eintrag').count() === 6, 'Auswertung: Filter zeigt 5 Fehler und 1 Geratenes');
-  await page.click(k('rev-0')).catch(() => {}); await breit(page, 'Auswertung');
+  ok((await page.textContent(k('ergebnis'))).includes('9 von 12 richtig'), 'Probeklausur ausgewertet: 9 von 12, davon 1 geraten');
+  ok(await page.locator(k('test-bereiche') + ' .tnv-zeile').count() === 4 && /ab 35 von 70/.test(await page.textContent(k('test-bereiche'))), 'Auswertung nach Klausurbereich mit Bestehensgrenze');
+  await page.click(k('rev-fehler')); ok(await page.locator('.rev-eintrag').count() === 4, 'Auswertung: Filter zeigt 3 Fehler und 1 Geratenes');
+  await breit(page, 'Auswertung');
   // ab 6.15: Stern in der Auswertung und „Fehler merken“
-  if (!(await page.locator('.rev-eintrag .merk-knopf').count())) await page.locator('.rev-eintrag > button').first().click();
+  await page.click(k('rev-2'));
   ok(await page.locator('.rev-eintrag .merk-knopf').count() === 1, 'Auswertung: aufgeklappte Aufgabe hat „Merken“');
-  ok(/Fehler merken · 6/.test(await page.textContent(k('falsche-merken'))), 'Knopf „Fehler merken · 6“');
+  const zahl = Number((await page.textContent(k('falsche-merken'))).match(/Fehler merken · (\d+)/)[1]);
+  ok(zahl >= 4, 'Knopf „Fehler merken“ zählt einzelne Fragen und Aussagen: ' + zahl);
   await page.click(k('falsche-merken')); await page.waitForSelector(k('falsche-gemerkt'));
-  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kt-merk') || '[]').length) === 6, '„Fehler merken“ setzt 6 Aufgaben auf die Merkliste');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('kt-merk') || '[]').length) === zahl, '„Fehler merken“ setzt diese Aufgaben auf die Merkliste');
   ok(await page.getAttribute('.rev-eintrag .merk-knopf', 'aria-pressed') === 'true', 'Stern in der Auswertung zeigt „Gemerkt“');
   await breit(page, 'Auswertung mit gemerkten Fehlern');
   await page.click(k('fehler-ueben')); await page.waitForSelector('.spiel.lektion'); await page.click(k('l-zu')); await page.click(k('l-zu-ja')); await page.waitForSelector('.pkopf');

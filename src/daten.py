@@ -210,10 +210,17 @@ def modul(kz):
 PRUEFUNGEN = [
     {"id": "fd1", "kurz": "Literaturdidaktik", "code": "FD1", "titel": "Lese- und Literaturdidaktik", "art": "Studienleistung",
      "datum": "2027-02-11", "termin": "Do 11.02.2027 · eventuell verlegt auf Fr 12.02.",
-     "format": "Klausur · 90 Minuten · vermutlich Ankreuzen und offene Fragen gemischt",
+     "format": "Klausur · 90 Minuten · Ankreuzen (so in der Altklausur Sommer 2025)",
      "module": ["fd1-lit"],
+     # Probeklausur (ab 7.13) nach der Altklausur vom 22.07.2025: Einfachwahl, Mehrfachwahl und richtig/falsch, nach Themen geordnet.
+     "klausur": {"minuten": 90, "offen": True,
+                 "abschnitte": [{"modul": "fd1-lit", "vl": [n], "fragen": 2, "gruppen": 1} for n in range(1, 11)],
+                 "hinweise": [
+                     "Aufbau nach der Altklausur Sommer 2025: nach Themen geordnet, Ankreuzen mit einer oder mehreren richtigen Antworten und richtig/falsch.",
+                     "Angenommen: 30 Aufgaben (3 je Vorlesung). Von der Altklausur liegen nur 3 von 8 Seiten vor.",
+                     "Ohne Teilpunkte gewertet: Eine Aufgabe zählt nur, wenn alles stimmt."]},
      "details": [
-         "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Das Aufgabenformat steht in den Folien bisher nicht, du rechnest mit Ankreuzen und offenen Fragen gemischt. Offene Antworten übst du am besten mit den Karteikarten. Die Fragen hier sind Übungsfragen, kein Abbild der Klausur.",
+         "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Die Folien nennen das Aufgabenformat nicht. Die Altklausur vom Sommer 2025 (Fotos, 3 von 8 Seiten, in deinem Drive) zeigt nur Ankreuzaufgaben: eine oder mehrere richtige Antworten und richtig/falsch. Die Probeklausur ist danach aufgebaut, die Fragen sind eigene Übungsfragen.",
          "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
          "Zur Klausurrelevanz sagen die Folien nichts Einzelnes. Als Orientierung gilt, was in den Überblicken und Karten steht, dazu die Pflichttexte aus der Vorlesung.",
          "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
@@ -234,10 +241,21 @@ PRUEFUNGEN = [
      "datum": "2027-02-17", "termin": "Mi 17.02.2027 · 14–16 Uhr · Bockenheim H V + H VI",
      "format": "Schriftliche Klausur · größtenteils Multiple Choice",
      "module": ["fw1-spr"],
+     # Probeklausur (ab 7.13) nach der Altklausur vom 21.07.2025: fünf Bereiche mit Punkten, Aufgabenzahl wie dort, Feldermodell als Teil 2.
+     "klausur": {"minuten": 90, "bestanden": [35, 70],
+                 "abschnitte": [
+                     {"modul": "fw1-spr", "titel": "Phonetik und Phonologie", "punkte": 15, "vl": [2, 3, 4], "fragen": 3, "gruppen": 1},
+                     {"modul": "fw1-spr", "titel": "Sprache und Schrift", "punkte": 10, "vl": [5], "fragen": 1, "gruppen": 1},
+                     {"modul": "fw1-spr", "titel": "Morphologie", "punkte": 15, "vl": [6, 7], "fragen": 3, "gruppen": 1},
+                     {"modul": "fw1-spr", "titel": "Syntax", "punkte": 15, "vl": [8, 9], "fragen": 1, "gruppen": 1}],
+                 "hinweise": [
+                     "Aufbau nach der Altklausur Sommer 2025: Phonetik und Phonologie (15 Punkte), Sprache und Schrift (10), Morphologie (15), Syntax (15, mit drei Sätzen im Feldermodell), Semantik und Pragmatik (15). Bestanden ab 35 von 70.",
+                     "Semantik und Pragmatik fehlen noch: Die Vorlesungen kommen erst im Januar.",
+                     "Angenommen: 90 Minuten. Die Dauer steht nicht auf den Fotos."]},
      "details": [
          "Format und Termin stehen in Vorlesung 1, Folien 13–14. Die Nachholklausur ist laut Vorlesung 7, Folie 3 am Di 23.03.2027, 10–12 Uhr in IG 411 (Vorlesung 1 nannte noch Mi 24.03.).",
-         "Fotos eines alten Klausurbogens (inoffiziell, Claude/Lernzettel) zeigen zwei Aufgabenarten: „Kreuzen Sie alle zutreffenden Aussagen an“ zu einem konkreten Beispiel und Aussagen mit wahr/falsch. Die Fragen hier sind danach gebaut.",
-         "Wie viele Aufgaben die Klausur hat und wie sie bepunktet wird, steht in den Unterlagen nicht.",
+         "Die Altklausur vom 21.07.2025 (Fotos, in deinem Drive) zeigt: fünf Bereiche mit zusammen 70 Punkten, bestanden ab 35. Meist „Kreuzen Sie alle zutreffenden an“, dazu wahr/falsch und drei Sätze im Feldermodell. Die Probeklausur ist danach aufgebaut, die Fragen sind eigene Übungsfragen.",
+         "Bei Ankreuzaufgaben kann es Teilpunkte geben (Hinweis auf der Altklausur). Die Probeklausur rechnet ohne.",
          "Auf Folien ausdrücklich als Klausuraufgabe gekennzeichnet: Stimmhaftigkeit von Lauten (Vorlesung 3, Folie 51, wiederholt in Vorlesung 4, Folie 8)."]},
     # Arithmetik (ab 5.35): keine Klausur in diesem Semester. datum nur zum Sortieren (ganz hinten), die App zeigt „ohne Klausur“.
     {"id": "g1", "kurz": "Arithmetik", "code": "G1", "titel": "Arithmetik", "art": "Vorlesung und Übung", "ohneKlausur": True,

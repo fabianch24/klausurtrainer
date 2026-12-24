@@ -226,13 +226,13 @@ function lernzeitKarte() {
 function testNachVorlesung(E) {
   const p = pruefung(E.pid), gruppen = new Map();
   for (const it of E.items) {
-    const x = S.items[it.id]; if (!x) continue;
+    const x = S.items[teileVon(it.id)[0]]; if (!x) continue;
     const key = x.mid + "|" + x.d.vl;
     if (!gruppen.has(key)) {
       const ein = (S.einheiten[x.mid] || []).find((e) => String(e.nr) === String(x.d.vl));
       gruppen.set(key, { mid: x.mid, nr: x.d.vl, titel: ein ? ein.titel : "", r: 0, n: 0, fehler: [] });
     }
-    const g = gruppen.get(key), ok = itemRichtig(it) && !it.geraten; g.n++; if (ok) g.r++; else g.fehler.push(it.id);
+    const g = gruppen.get(key), ok = itemRichtig(it) && !it.geraten; g.n++; if (ok) g.r++; else g.fehler.push(...(it.geraten ? teileVon(it.id) : falscheTeile(it)));
   }
   const liste = [...gruppen.values()];
   if (liste.length < 2) return null;
