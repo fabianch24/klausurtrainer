@@ -119,7 +119,7 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .segment.teile3 { display: grid; grid-template-columns: auto 1fr 1fr; width: 100%; }
 .segment.teile3 button { line-height: 1.2; text-wrap: balance; font-size: .82rem; padding-inline: 8px; }
 .segment.teile button small { font-family: var(--font-body); font-size: .7rem; color: var(--tinte-2); font-weight: 500; }
-.segment button[aria-pressed="true"] { background: var(--blatt); color: var(--tinte); box-shadow: inset 0 0 0 1px var(--linie-2); }
+.segment button[aria-pressed="true"], .segment button[aria-selected="true"] { background: var(--blatt); color: var(--tinte); box-shadow: inset 0 0 0 1px var(--linie-2); }
 /* Handschriftliche Notizen auf dem Recap (ab 5.58) */
 .notiz-leiste { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .notiz-leiste.an { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 62px); z-index: 6; padding: 8px; border-radius: 16px; border: 1px solid var(--linie); background: color-mix(in srgb, var(--papier) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
@@ -296,6 +296,7 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .md { display: flex; flex-direction: column; gap: 10px; font-size: 1rem; line-height: 1.55; }
 .md h2 { margin-top: 8px; color: var(--fach); font-size: 1.05rem; }
 /* Lernzettel (5.68) */
+.lz-vl, .lz-semester, .lz-alle { overflow-wrap: anywhere; } /* lange Dateinamen und Wortketten dürfen am Handy umbrechen */
 .lz-titel { font-size: 1.25rem; margin: 2px 0 6px; }
 .lz-kopf, .lz-verz, .lz-vl, .lz-luecken { display: flex; flex-direction: column; gap: 10px; }
 .lz-liste { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
@@ -1150,7 +1151,7 @@ strong, b, .fett { font-weight: 700; }
 .marker { font-weight: 700; padding: 2px 9px; background: var(--gelb-hell); color: var(--gelb-tief); }
 .segment { border: 0; border-radius: 15px; background: var(--blatt-2); padding: 4px; gap: 2px; }
 .segment button { font-weight: 600; font-size: .9rem; padding: 8px 12px; border-radius: 12px; min-height: 38px; }
-.segment button[aria-pressed="true"] { font-weight: 700; box-shadow: 0 1px 4px rgba(20, 30, 25, .12); }
+.segment button[aria-pressed="true"], .segment button[aria-selected="true"] { font-weight: 700; box-shadow: 0 1px 4px rgba(20, 30, 25, .12); }
 .segment.voll { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
 .segment.voll button { padding-inline: 4px; }
 .chip { font-weight: 600; }

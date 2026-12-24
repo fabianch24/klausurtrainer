@@ -141,7 +141,7 @@ function zeichneRahmen() {
     h("div", { class: "status" },
       h("div", { class: "stand-pille" + (lg.heute >= lg.ziel ? " voll" : ""), style: "--anteil:" + Math.round(100 * Math.min(1, lg.ziel ? lg.heute / lg.ziel : 0)) + "%" },
         h("button", { class: "serie" + (se.heuteOk ? "" : " aus"), "data-k": "serie", onclick: () => geh("erfolge"), title: se.heuteOk ? "Serie, heute schon gelernt" : "Serie, heute noch offen", "aria-label": "Serie: " + mehrzahl(se.serie, "Tag", "Tage") }, ic("flamme"), se.serie),
-        h("button", { class: "xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + " von " + lg.ziel + " XP heute" }, lg.heute + "/" + lg.ziel)),
+        h("button", { class: "xp", "data-k": "xp-heute", onclick: () => geh("erfolge"), title: "XP heute und Tagesziel", "aria-label": lg.heute + "/" + lg.ziel + " XP heute" }, lg.heute + "/" + lg.ziel)),
       mehr)));
   const meinTag = typeof tagSichtbar === "function" && tagSichtbar();
   const reiter = [["start", "Lernen", "hut", ["start", "pruefung", "vorlesung", "recap", "folien", "ueben", "test", "lernzettel", "suche", "blitz", "sprint", "leiter", "felder", "offen", "druck", "fehlerheft", "merkliste"].concat(meinTag ? [] : ["tag"])],
@@ -330,7 +330,7 @@ function viewPruefung(p) {
   out.push(h("section", { class: "pkopf " + fachKlasse(p) }, h("span", { class: "fach-ic" }, ic(fachIcon(p))),
     h("div", { class: "dehn" }, h("h1", null, p.titel), h("p", { class: "klein leise" }, [p.ohneKlausur ? "ohne Klausur" : "Klausur " + bisText(p.datum), st.n ? proz(st.ok, st.n) + " % sicher" : null].filter(Boolean).join(" · ")))));
   if (!hat) return [...out, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff.")];
-  out.push(h("div", { class: "segment voll", role: "tablist", "aria-label": "Bereich" }, FACH_REITER.map(([id, name]) => h("button", { type: "button", role: "tab", "data-k": "fr-" + id, "aria-selected": id === reiter ? "true" : "false", "aria-pressed": id === reiter ? "true" : "false",
+  out.push(h("div", { class: "segment voll", role: "tablist", "aria-label": "Bereich" }, FACH_REITER.map(([id, name]) => h("button", { type: "button", role: "tab", "data-k": "fr-" + id, "aria-selected": id === reiter ? "true" : "false",
     onclick: () => { S.fachReiter[p.id] = id; ansichtErsetzen({ ...S.ansicht, reiter: id }); render(); } }, name))));
   if (reiter === "vl") out.push(fachVorlesungen(p, ms)); else if (reiter === "ueben") out.push(fachUeben(p, ms, st)); else out.push(fachPlan(p));
   return out;
@@ -382,7 +382,7 @@ function viewVorlesung(p, mid, nr) {
       folien ? h("button", { type: "button", class: "lesen-karte", "data-k": "vl-folien", onclick: () => lesen(true) }, ic("heft"), h("strong", null, "Folien")) : null) : null,
     h("section", { class: "abschnitt einheit " + fachKlasse(p) }, kopfzeile("Üben"),
       E.lektionen.length ? h("div", { class: "liste" }, E.lektionen.filter((l) => l.typ !== "recap").map((l) => { const fertig = lektFertig(E, l), dran = l === next;
-        return h("button", { type: "button", class: "station " + (fertig ? "fertig" : dran ? "offen aktuell" : "offen"), "data-k": "st-" + mid + "-" + nr + "-" + l.lid, "aria-label": l.titel + (fertig ? ", geschafft" : ""), onclick: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, l); } },
+        return h("button", { type: "button", class: "station " + (fertig ? "fertig" : dran ? "offen aktuell" : "offen"), "data-k": "st-" + mid + "-" + nr + "-" + l.lid, "aria-label": [l.titel, lektText(l), fertig ? "geschafft" : dran ? "Start" : ""].join(" ").trim(), onclick: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, l); } },
           h("span", { class: "zl-ic" }, ic(fertig ? "check" : LEKT_ICON[l.typ])), h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, l.titel), h("span", { class: "zl-sub" }, lektText(l))),
           dran ? h("span", { class: "start-fahne" }, "Start") : ic("chevron-r", "zl-pfeil")); })) : h("p", { class: "leise" }, "Noch kein Stoff.")),
     alle.length > 1 ? h("nav", { class: "vl-nachbarn", "aria-label": "Andere Vorlesung" }, nachbar(alle[i - 1], "‹ Vorlesung " + alle[i - 1], "vl-vorige"), nachbar(alle[i + 1], "Vorlesung " + alle[i + 1] + " ›", "vl-naechste")) : null];
@@ -407,7 +407,7 @@ function lernpaketText(p) {
     const zu = (feld) => (m[feld] || []).filter((d) => d.vl === v.nr), k = zu("karten"), f = zu("fragen"), a = zu("aussagen"), r = zu("reihen");
     z.push("## " + teilName(m) + " · Vorlesung " + v.nr + ": " + v.titel);
     if (v.recap) z.push("### Überblick\n" + md(v.recap));
-    if (k.length) z.push("### Karten\n" + k.map((d) => "- **" + d.vorne + "**: " + d.hinten).join("\n"));
+    if (k.length) z.push("### Karten\n" + k.map((d) => "- **" + d.vorne + "**: " + [].concat(d.hinten).join("; ")).join("\n"));
     if (f.length) z.push("### Übungsfragen\n" + f.map((d, i) => { // Antworten fest gemischt (gespeichert steht die richtige zuerst)
       const o = d.antworten.map((_, j) => j).sort((x, y) => lernpaketHash(x + "|" + d.id) - lernpaketHash(y + "|" + d.id));
       return (i + 1) + ". " + d.frage + "\n" + o.map((j, n) => "   " + abc[n] + ") " + d.antworten[j]).join("\n")
