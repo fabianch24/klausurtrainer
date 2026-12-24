@@ -157,9 +157,9 @@
   {
    "id": "sb1-v6-kz10",
    "vl": 6,
-   "vorne": "Inklusionsquote 2022?",
-   "hinten": "3,3 % (Förderquote 7,5 %, Exklusionsquote 4,2 %).",
-   "folie": 28
+   "vorne": "Wie hoch ist die Inklusionsquote in Deutschland?",
+   "hinten": "3,4 % (Förderquote 7,6 %, Exklusionsquote 4,2 %).",
+   "folie": 33
   },
   {
    "id": "sb1-v6-kz11",
@@ -180,14 +180,14 @@
    "vl": 6,
    "vorne": "WHO: bio-psycho-sozialer Behinderungsbegriff?",
    "hinten": "Mehrdimensional, aus der Interaktion von Mensch und Umwelt (Impairment, Activity, Participation).",
-   "folie": 13
+   "folie": 16
   },
   {
    "id": "sb1-v6-kz14",
    "vl": 6,
    "vorne": "Wirkt Inklusion negativ auf Kinder ohne Förderbedarf?",
    "hinten": "Nein, schwach positiv (d = 0,12), Metaanalyse Szumski et al. 2017.",
-   "folie": 40
+   "folie": 43
   }
  ],
  "fragen": [
@@ -366,7 +366,7 @@
    "id": "sb1-v6-f10",
    "vl": 6,
    "stufe": 2,
-   "frage": "Welches Ergebnis erab die Befundlage zu Kindern mit SPF an allgemeinen Schulen im Vergleich zu Förderschulen?",
+   "frage": "Welches Ergebnis ergab die Befundlage zu Kindern mit SPF an allgemeinen Schulen im Vergleich zu Förderschulen?",
    "antworten": [
     "Sie weisen einen Leistungsvorsprung von etwa 0,5 bis 1 Schuljahr auf.",
     "Sie zeigen deutlich verschlechterte Werte im akademischen Selbstkonzept.",
@@ -435,8 +435,8 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 10: Folgen sind Aktionspläne, geänderte Schulgesetze und der Ressourcenvorbehalt.",
-   "folie": 10
+   "erklaerung": "Folie 13: Folgen sind Aktionspläne, geänderte Schulgesetze und der Ressourcenvorbehalt.",
+   "folie": 13
   },
   {
    "id": "sb1-v6-fz11",
@@ -454,8 +454,8 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Folien 10 und 35: In Hessen ist der Ressourcenvorbehalt im Gesetz verankert.",
-   "folie": 10
+   "erklaerung": "Folien 13 und 39: In Hessen ist der Ressourcenvorbehalt im Gesetz verankert.",
+   "folie": 13
   },
   {
    "id": "sb1-v6-fz12",
@@ -473,8 +473,8 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 12 (Prengel, 2019).",
-   "folie": 12
+   "erklaerung": "Folie 15 (Prengel, 2019).",
+   "folie": 15
   },
   {
    "id": "sb1-v6-fz13",
@@ -492,8 +492,8 @@
     2
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 11.",
-   "folie": 11
+   "erklaerung": "Folie 14.",
+   "folie": 14
   },
   {
    "id": "sb1-v6-fz14",
@@ -511,14 +511,14 @@
     2
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 13. Bio-psycho-sozial: Behinderung entsteht aus der Interaktion von Mensch und Umwelt (WHO, 2001).",
-   "folie": 13
+   "erklaerung": "Folie 16. Bio-psycho-sozial: Behinderung entsteht aus der Interaktion von Mensch und Umwelt (WHO, 2001).",
+   "folie": 16
   },
   {
    "id": "sb1-v6-fz15",
    "vl": 6,
    "stufe": 2,
-   "frage": "An welchem Aspekt setzt Inklusion laut Folie 13 an?",
+   "frage": "An welchem Aspekt setzt Inklusion laut Folie 16 an?",
    "antworten": [
     "Nur an der Leistung",
     "Am sozialen Aspekt: Minimierung sozialer Diskriminierung, Maximierung gesellschaftlicher Teilhabe",
@@ -530,8 +530,8 @@
     1
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 13.",
-   "folie": 13
+   "erklaerung": "Folie 16.",
+   "folie": 16
   },
   {
    "id": "sb1-v6-fz16",
@@ -549,8 +549,8 @@
     2
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 15. Es gibt außerdem einen Zusammenhang zwischen sozioökonomischem Status und der Attestierung (Sturm, 2024).",
-   "folie": 15
+   "erklaerung": "Folie 18. Es gibt außerdem einen Zusammenhang zwischen sozioökonomischem Status und der Attestierung (Sturm, 2016).",
+   "folie": 18
   },
   {
    "id": "sb1-v6-fz17",
@@ -568,8 +568,8 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 16.",
-   "folie": 16
+   "erklaerung": "Folie 20.",
+   "folie": 20
   },
   {
    "id": "sb1-v6-fz18",
@@ -651,20 +651,20 @@
    "id": "sb1-v6-fz22",
    "vl": 6,
    "stufe": 2,
-   "frage": "Wie hoch war 2022 die Inklusionsquote in Deutschland, wie hoch die Förderquote?",
+   "frage": "Wie hoch sind laut der Vorlesung die Inklusionsquote und die Förderquote in Deutschland?",
    "antworten": [
-    "Inklusionsquote 7,5 %, Förderquote 3,3 %",
-    "Inklusionsquote 3,3 %, Förderquote 7,5 % (Exklusionsquote 4,2 %)",
-    "Beide 10 %",
-    "Förderquote 1 %",
-    "Inklusionsquote 50 %"
+    "Inklusionsquote 3,4 %, Förderquote 7,6 % (Exklusionsquote 4,2 %)",
+    "Inklusionsquote 7,6 %, Förderquote 3,4 % (Exklusionsquote 4,2 %)",
+    "Inklusionsquote 4,2 %, Förderquote 7,6 % (Exklusionsquote 3,4 %)",
+    "Inklusionsquote 3,4 %, Förderquote 15 % (Exklusionsquote 11,6 %)",
+    "Inklusionsquote 34 %, Förderquote 76 % (Exklusionsquote 42 %)"
    ],
    "richtig": [
     1
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 28: Inklusionsquote = SuS mit SPF im inklusiven Setting; Exklusionsquote = an Förderschulen.",
-   "folie": 28
+   "erklaerung": "Folie 33: Inklusionsquote = Kinder mit Förderbedarf an allgemeinen Schulen, Exklusionsquote = an Förderschulen, jeweils gemessen an allen Schülerinnen und Schülern.",
+   "folie": 33
   },
   {
    "id": "sb1-v6-fz23",
@@ -682,8 +682,8 @@
     1
    ],
    "mehrfach": false,
-   "erklaerung": "Folien 34–35.",
-   "folie": 34
+   "erklaerung": "Folien 38–39.",
+   "folie": 38
   },
   {
    "id": "sb1-v6-fz24",
@@ -701,14 +701,14 @@
     3
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 40: 47 Studien, N = 4.733.985.",
-   "folie": 40
+   "erklaerung": "Folie 43: 47 Studien, N = 4.733.985.",
+   "folie": 43
   },
   {
    "id": "sb1-v6-fz25",
    "vl": 6,
    "stufe": 2,
-   "frage": "Was ist für den inklusiven Unterricht laut Folie 36 zentral?",
+   "frage": "Was ist für den inklusiven Unterricht laut Folie 32 zentral?",
    "antworten": [
     "Die Tiefenstrukturen des Regelunterrichts gelten weiter; Methodenvielfalt; Einstellung und Selbstwirksamkeit der Lehrkräfte sind bedeutsam",
     "Nur Frontalunterricht",
@@ -720,8 +720,8 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Folie 36.",
-   "folie": 36
+   "erklaerung": "Folie 32.",
+   "folie": 32
   }
  ],
  "aussagen": [
@@ -819,23 +819,23 @@
    "text": "Die UN-Behindertenrechtskonvention wurde 2009 vom Bundestag ratifiziert.",
    "wahr": true,
    "erklaerung": "Folie 10.",
-   "folie": 10
+   "folie": 13
   },
   {
    "id": "sb1-v6-az12",
    "vl": 6,
    "text": "Inklusiver Unterricht senkt nachweislich die Leistung der Kinder ohne Förderbedarf.",
    "wahr": false,
-   "erklaerung": "Metaanalyse: kein negativer Effekt (F40).",
-   "folie": 40
+   "erklaerung": "Metaanalyse: kein negativer Effekt (F43).",
+   "folie": 43
   },
   {
    "id": "sb1-v6-az13",
    "vl": 6,
    "text": "Der Förderschwerpunkt Lernen hat den höchsten Anteil.",
    "wahr": true,
-   "erklaerung": "Etwa 40 % (F15).",
-   "folie": 15
+   "erklaerung": "Etwa 40 % (F18).",
+   "folie": 18
   },
   {
    "id": "sb1-v6-az14",

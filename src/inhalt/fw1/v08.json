@@ -202,7 +202,7 @@
    "frage": "Welche der folgenden Aussagen beschreiben die Aufgaben der Syntax laut den Vorlesungsfolien korrekt?",
    "antworten": [
     "Sie ermittelt, welche Bestandteile nötig sind, um einen Satz zu bilden.",
-    "Sie beschreibt, welche Abfolgen von Wörter erlaubt sind und welche nicht.",
+    "Sie beschreibt, welche Abfolgen von Wörtern erlaubt sind und welche nicht.",
     "Sie klassifiziert Lautstrukturen nach Phonemen.",
     "Sie analysiert ausschließlich die innere Struktur komplexer Wörter."
    ],
@@ -344,7 +344,7 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Daslement, das eine Valenz fordert, heißt Regens, das abhängige Element Dependens (F60).",
+   "erklaerung": "Das Element, das eine Valenz fordert, heißt Regens, das abhängige Element Dependens (F60).",
    "folie": 60
   },
   {

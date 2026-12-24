@@ -530,6 +530,8 @@ async function verarbeite(K, d, kz, modul) {
     const m = path.join(K.wurzel, "material", `${kz}-v${zwei(v.nr)}.k.txt`);
     if (fs.existsSync(m) && aehnlichkeit(alles, fs.readFileSync(m, "utf8")) >= 0.5) {
       // ab 5.54: Ähnliche, aber geänderte Folien sind eine neue Fassung (z. B. „(2)“ im Eingang). Das KI-Material bekommt den neuen Text, die Einheit bleibt.
+      // ab 7.9: „(Fassung …)“ ist eine zweite Fassung neben der eigentlichen (z. B. aus dem Vorjahr) und ersetzt das KI-Material nicht
+      if (/\(Fassung /i.test(d.name)) return { ergebnis: "schon-da", nr: v.nr, grund: "andere Fassung von Vorlesung " + v.nr };
       const neuText = kTxt(seiten);
       if (neuText !== fs.readFileSync(m, "utf8")) { fs.writeFileSync(m, neuText); return { ergebnis: "schon-da", nr: v.nr, neu: true, aufgefrischt: true, dateien: [path.relative(K.wurzel, m)], grund: "neue Fassung von Vorlesung " + v.nr + " ins KI-Material" }; }
       return { ergebnis: "schon-da", nr: v.nr, grund: "gleiche Folien wie Vorlesung " + v.nr };

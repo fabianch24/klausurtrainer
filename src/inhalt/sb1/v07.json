@@ -880,15 +880,14 @@
   {
    "id": "sb1-v7-r01",
    "vl": 7,
-   "frage": "In welcher Reihenfolge sollten die grundlegenden Schritte zur Etablierung von Klassenführung durchgeführt werden?",
+   "frage": "Ordne die Reaktionen auf Unterrichtsstörungen nach Wettstein & Scherzinger (2018) von der mildesten zur deutlichsten.",
    "schritte": [
-    "Regeln und Routinen gemeinsam mit den Schüler*innen erarbeiten",
-    "Monitoring etablieren, um das Verhalten zu beobachten",
-    "Umgang mit Störungen planen (Interventionen festlegen)",
-    "Arbeitsbündnis zwischen Lehrkraft und Schüler*innen stärken"
+    "Beiläufige Intervention (nonverbal, Präsenz zeigen)",
+    "Direkte, knappe Intervention (kurze Ermahnung)",
+    "Ausdrückliche Intervention (klare Grenzziehung)"
    ],
-   "erklaerung": "Die Reihenfolge orientiert sich an den Komponenten der Klassenführung (F18, 31, 42) – zuerst klare Regeln, dann Beobachtung, dann Reaktionsstrategien, zuletzt die Beziehung festigen.",
-   "folie": "31–42"
+   "erklaerung": "Eine Reaktion soll nie mehr stören als die Störung selbst. Die ausdrückliche Intervention folgt erst, wenn die milderen Maßnahmen wirkungslos bleiben (F42).",
+   "folie": "42"
   }
  ]
 }

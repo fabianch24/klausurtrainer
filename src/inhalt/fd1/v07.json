@@ -248,7 +248,7 @@
    "id": "fd1-v7-f04",
    "vl": 7,
    "stufe": 2,
-   "frage": "Welcher Aspekt des literarischen Lernens beinhaltet das Hören?",
+   "frage": "Welche Aussage zum Hören passt zu Spinners Modell des literarischen Lernens?",
    "antworten": [
     "Literarisches Lernen schließt das Hören ein",
     "Literarisches Lernen schließt das Hören aus",
@@ -284,7 +284,7 @@
    "id": "fd1-v7-f06",
    "vl": 7,
    "stufe": 3,
-   "frage": "Schüler*innen sollen eine Szene aus einem Roman in modernem Jugendslang nacherzählen. Welcher Aspekt wird damit gefördert?",
+   "frage": "Die Klasse liest Nonsens-Verse mit Wortverdrehungen und lässt sich auf den ungewohnten Klang ein. Welcher Aspekt nach Spinner wird damit gefördert?",
    "antworten": [
     "Ungewohnte Sprache",
     "Subjektive Beteiligung",
@@ -295,7 +295,7 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Das Umsetzen in ungewohnte (moderne) Sprache spricht den Aspekt „ungewohnte Sprache“ an (F6).",
+   "erklaerung": "Sich auf Sprache einzulassen, die vom gewohnten Gebrauch abweicht, ist der Aspekt „ungewohnte Sprache“ (F6).",
    "folie": 6
   },
   {
@@ -338,7 +338,7 @@
    "id": "fd1-v7-f09",
    "vl": 7,
    "stufe": 1,
-   "frage": "In welchem Jahr erschien Spinners „Ein Verkaufsschlager“ ursprünglich?",
+   "frage": "Spinners Text zum literarischen Lernen wird als Spinner (2007) zitiert. In welchem Jahr erschien er laut Folie ursprünglich?",
    "antworten": [
     "2006",
     "2007",
@@ -349,7 +349,7 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Der Originalverlag war 2006; 2007 ist das Auflage-Jahr für die Grundschule (F6).",
+   "erklaerung": "Die Folie nennt 2006 als ursprüngliches Jahr, 2007 ist die Neuauflage für die Grundschule (F6).",
    "folie": 6
   },
   {
@@ -691,7 +691,7 @@
    "vl": 7,
    "text": "Literarisches Verstehen erfordert keine Sinneswahrnehmung.",
    "wahr": false,
-   "erklaerung": "Im Modell wird Sinneswahrnehmung ausdrücklich als Voraussetzung genannt (F6).",
+   "erklaerung": "Spinner sagt ausdrücklich: Literarisches Verstehen hat mit Sinneswahrnehmung zu tun (F6).",
    "folie": 6
   },
   {

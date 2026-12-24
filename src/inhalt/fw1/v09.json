@@ -277,7 +277,7 @@
     "Würde Frau S. im Sommer nach Florenz abreisen?",
     "Frau S. würde im Sommer nach Florenz abreisen.",
     "Frau S. im Sommer nach Florenz abreisen würde?",
-    "Würde im Sommer Frau S. nach Florenz abreisen?"
+    "Würde abreisen Frau S. im Sommer nach Florenz?"
    ],
    "richtig": [
     0
@@ -294,8 +294,8 @@
    "antworten": [
     "Maria trinkt gerne Kaffee.",
     "Maria gerne trinkt Kaffee.",
-    "Gerne Kaffee trinkt Maria.",
-    "Kaffee trinkt Maria gerne."
+    "Gerne Maria trinkt Kaffee.",
+    "Kaffee gerne trinkt Maria."
    ],
    "richtig": [
     0
@@ -331,7 +331,7 @@
     "Der Bauer gefällt dem Traktor.",
     "Der Traktor gefällt dem Bauern.",
     "Der Bauer gedenkt des alten Traktors.",
-    "Der Traktor repariert den Bauern."
+    "Der Bauer repariert den alten Traktor."
    ],
    "richtig": [
     0
