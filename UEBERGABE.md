@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.15 (24.12.): Gesamtprüfung nach 7.2–7.14: keine größeren Fehler, Tempo und Zurückwischen in Ordnung (Chromium; echtes iPhone ungeprüft). Nicht wiederholen. Die Meldungen „null“, „Leere Seite“ aus zufallsklicks.js und „<er>“ aus rundgang.js sind Fehlalarme.
 - 7.14 (24.12.): Literaturdidaktik hat 30 Mehrfachwahl-Fragen (`zusatz/vNN.json`, Kennung `-mc`, nur aus Folien, nicht aus Pflichttexten). Probeklausur: `abschnitte.mehrfach` in src/daten.py. Die Automatik baut neue FD1-Vorlesungen weiter mit nur einer richtigen Antwort, also für V11–14 im Januar von Hand ergänzen.
 - 7.13 (24.12.): Probeklausuren FW1 und FD1 nach den Altklausuren (Drive: Fach/Altklausuren, Fotos; nie ins Repo). Im Januar Bereich „Semantik und Pragmatik“ (15 Punkte) bei FW1 ergänzen.
 - 7.12 (24.12.): Tabellen-Grafiken (`:::matrix`) lesbar, am Handy mit Spaltenname je Angabe. In der Kopfzeile bei leerer Ecke mit `|` beginnen, sonst nicht; alle Zeilen gleich viele Zellen.
@@ -28,7 +29,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - 7.6 (24.12.): „Kurz prüfen · 5 Fragen“ am Ende jeder Zusammenfassung (`kurzPruefen` in 50-lektion.js, Test tests/kurz_test.js). Dauerauftrag läuft: je Thread eine Verbesserung.
 - 7.5 (24.12.): Lücken im Lernstoff gefüllt (`src/inhalt/<kz>/zusatz/`, Feldermodell 50 Sätze). Lücken finden: Folien mit Text, auf die keine Aufgabe verweist. Noch nicht da: Semantik und Pragmatik (kommen ab Januar).
 - 7.4 (24.12.): Fehlersuche durch die ganze App (Formeln, Stichpunkt-Karten, Überstand, Speicher, Vorlese-Beschriftungen). Werkzeuge dazu: werkzeug/rundgang.js, werkzeug/zufallsklicks.js.
-- **Live: 7.5 (24.12.2026), auf main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
+- **Live ist immer der Stand von main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
 - 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen).
 - „Folie für Folie“ = Originalfolien (src/app/71-folienbild.js): nur mit Fabians Anmeldung, PDF über das Google-Skript (`folien-pdf`, Version 24), nie in Website oder Repo. Neue Fassungen erkennt die App über `suche` (Änderungszeit). Notizen je Seite, Schlüssel aus dem Seitentext.
 - mitlesen/*.json wird weiter gebaut, aber nicht mehr angezeigt.
