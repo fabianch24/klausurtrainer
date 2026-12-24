@@ -1,6 +1,6 @@
 // Bedienung wie in einer App (ab 7.0): Drei-Punkte-Menü, langes Drücken, Blatt von unten, Karte wischen, Zurück-Geste.
 // Aufruf: node tests/bedienung_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;
@@ -53,6 +53,10 @@ const mitte = (p, sel) => p.$eval(sel, (e) => { const r = e.getBoundingClientRec
     const g = await p.$eval('.unten-kopf h2', (e) => { const q = e.getBoundingClientRect(); return [q.left + 10, q.top + 8]; });
     await finger(ctx, p, [g, [g[0], g[1] + 60], [g[0], g[1] + 140]]); await weg(p, '.unten-grund');
     ok(true, w + ': Blatt nach unten ziehen schließt es');
+    // Unter dem offenen Blatt bleibt die Seite stehen, auch wenn man am Kopf des Blatts nach oben zieht
+    await p.evaluate(() => scrollTo(0, 0)); await p.tap(k('stempel-alle')); await p.waitForSelector('.unten'); await p.waitForTimeout(450); const vorY = await p.evaluate(() => scrollY);
+    await finger(ctx, p, [[g[0], g[1]], [g[0], g[1] - 60], [g[0], g[1] - 120]]); await p.waitForTimeout(150);
+    ok(await p.evaluate((y) => scrollY === y, vorY) && !!(await p.$('.unten')), w + ': Seite scrollt nicht unter dem Blatt'); await p.tap(k('blatt-zu')); await weg(p, '.unten-grund');
     await p.tap(k('stempel-alle')); await p.waitForSelector('.unten'); await p.evaluate(() => history.back()); await weg(p, '.unten-grund');
     ok(await p.evaluate(() => window.__kt.S.ansicht.name === 'erfolge'), w + ': Zurück-Geste schließt nur das Blatt');
     // Karte wischen: rechts gewusst, links nicht gewusst

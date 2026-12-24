@@ -2,7 +2,7 @@
 // (Vorderseite, Rückseite, Rückmeldung) bei 360 px und 390 px (Handys) und 1280 px (PC), hell und dunkel.
 // Gemeldet wird Text, der aus seinem Kasten oder dem Bildschirm ragt oder abgeschnitten ist (tests/layout.js).
 // Aufruf: bash tests/start.sh <tmp>, dann node tests/layout_qa.js [bilderordner]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { einbauen } = require('./layout');
 const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
 const BREITEN = [

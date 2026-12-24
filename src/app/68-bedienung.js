@@ -82,6 +82,8 @@ function blattAuf(b) {
   const kopf = h("div", { class: "unten-kopf" }, h("span", { class: "unten-griff", "aria-hidden": "true" }), h("h2", null, b.titel), h("button", { type: "button", class: "rund", "data-k": "blatt-zu", "aria-label": "Schließen", onclick: () => blattZu() }, ic("x")));
   const karte = h("section", { class: "unten " + (b.cls || ""), role: "dialog", "aria-modal": "true", "aria-label": b.titel, "data-k": b.k || "blatt", tabindex: "-1" }, kopf, inhalt);
   const el = h("div", { class: "unten-grund", onpointerdown: (ev) => { if (ev.target === el) blattZu(); } }, karte);
+  // Unter dem offenen Blatt scrollt die Seite nicht mit (ab 7.3): Nur der Inhalt des Blatts bewegt sich, und nur wenn er länger ist als das Blatt.
+  el.addEventListener("touchmove", (ev) => { if (ev.cancelable && !ev.target.closest("input, textarea, select") && (!inhalt.contains(ev.target) || inhalt.scrollHeight <= inhalt.clientHeight)) ev.preventDefault(); }, { passive: false });
   let y0 = null, zug = 0; // am Griff nach unten ziehen schließt
   kopf.addEventListener("pointerdown", (ev) => { if (ev.target.closest("button")) return; y0 = ev.clientY; zug = 0; karte.classList.add("zieht"); try { kopf.setPointerCapture(ev.pointerId); } catch (e) {} });
   kopf.addEventListener("pointermove", (ev) => { if (y0 == null) return; zug = Math.max(0, ev.clientY - y0); karte.style.transform = "translateY(" + zug + "px)"; });

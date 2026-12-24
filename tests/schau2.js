@@ -1,5 +1,5 @@
 // Bilder einzelner Ansichten: Recaps mit Grafiken, Zuordnen, Reihenfolge. Aufruf: node schau2.js <Ordner> [hell|dunkel]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const OUT = process.argv[2], SCHEMA = process.argv[3] === 'dunkel' ? 'dark' : 'light';
 const k = (x) => `[data-k="${x}"]`;
 (async () => {

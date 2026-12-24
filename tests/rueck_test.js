@@ -1,6 +1,6 @@
 // Karten andersherum (ab 5.90): Wiederholung zeigt die Erklärung, Aufdecken den Begriff; neue Karten nie; im Profil abschaltbar.
 // Aufruf: node tests/rueck_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

@@ -17,15 +17,20 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
-- **Live: 7.2 (24.12.2026), auf main** (Verlauf, Übergänge und Start wie in einer App, `src/app/67-verlauf.js`; am echten iPhone noch ungeprüft). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
-- 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen); am echten iPhone noch ungeprüft.
-- „Folie für Folie“ = Originalfolien (src/app/71-folienbild.js): nur mit Fabians Anmeldung, PDF über das Google-Skript (`folien-pdf`, Version 24), nie in Website oder Repo. Neue Fassungen erkennt die App über `suche` (Änderungszeit). Notizen je Seite, Schlüssel aus dem Seitentext. Am iPhone noch ungeprüft.
+- **Live: 7.3 (24.12.2026), auf main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
+- 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen).
+- „Folie für Folie“ = Originalfolien (src/app/71-folienbild.js): nur mit Fabians Anmeldung, PDF über das Google-Skript (`folien-pdf`, Version 24), nie in Website oder Repo. Neue Fassungen erkennt die App über `suche` (Änderungszeit). Notizen je Seite, Schlüssel aus dem Seitentext.
 - mitlesen/*.json wird weiter gebaut, aber nicht mehr angezeigt.
 - Repo ist öffentlich und bleibt so (Fabian, 22.12.).
 - Nachtschicht 22.12. (Details doku/nachtschicht.md, Versionen 6.34–6.47): Antwortlängen angeglichen, Inhalte mit Folien abgeglichen, offene Fragen (auch ohne Anmeldung), Lektüre-Zusammenfassungen FD1 vollständig, Feldermodell-Sätze mit Nachfeld.
-- Offen: Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian; Pull-to-refresh und 6.34–6.47 am echten iPhone ungeprüft (Seite war in der Sitzung gesperrt).
-- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
+
+## Offen
+- Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (App einmal vom Home-Bildschirm löschen und neu hinzufügen), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
+- Eigener Thread geplant: Fehlersuche durch die ganze App. Hinweise der Geräte-Prüfung: Beschriftung (`aria-label`) und sichtbarer Text passen bei XP-Pille und Lektionszeilen nicht zusammen, `aria-pressed` an den Reitern im Fach ist überflüssig.
+- Eigener Thread geplant: Lernzettel und Fragen für die Klausuren im Februar ausbauen.
+- Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian.
+- Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 
 ## Regeln für alle Projekte (Kurzfassung)
 - Deutsch, kurz und einfach, Abkürzungen ausschreiben. Volle Entscheidungsfreiheit: umsetzen, hinterher berichten (Änderungen + Ideenliste). Fragen nur bei großen Folgen, Blockern oder Kosten.

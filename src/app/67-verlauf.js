@@ -22,7 +22,11 @@ function wegHier(e) { WEG[wegNr] = e; const n = wegNr; wegSichern(); wegBrowser(
 function wegRunter(um, e) { // um Einträge zurück, dort e hinlegen; das popstate dazu ist unseres
   if (um <= 0) { if (e) wegHier(e); return; }
   wegNr -= um; if (e) WEG[wegNr] = e; const n = wegNr; wegSichern();
-  wegBrowser(() => { wegWartet = setTimeout(wegWeiter, 700); wegSchlange.unshift(() => history.replaceState({ kt: n }, "")); history.go(-um); });
+  wegBrowser(() => {
+    const ist = history.state && history.state.kt; // wo der Browser wirklich steht: nie weiter zurück als bis in die App
+    if (!(ist > n)) return history.replaceState({ kt: n }, "");
+    wegWartet = setTimeout(wegWeiter, 700); wegSchlange.unshift(() => history.replaceState({ kt: n }, "")); history.go(n - ist);
+  });
 }
 function wegStart() {
   try { history.scrollRestoration = "manual"; } catch (e) {}

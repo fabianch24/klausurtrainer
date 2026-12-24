@@ -1,6 +1,6 @@
 // Wissensleiter (ab 6.07): 10 Stufen, 50:50-Joker, erste falsche Antwort beendet, unter Stufe 5 zählt es nicht, Bestwert, Lernstand unverändert.
 // Aufruf: node tests/leiter_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

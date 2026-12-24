@@ -4,6 +4,7 @@
    Namen von früher: --blau ist die Hauptfarbe der App (hell Tannengrün, dunkel Minze), --gelb der Honigton.
    --fach / --fach-hell: Schrift, Symbole und zarte Flächen eines Fachs · --fach-flaeche: große Farbfläche mit heller Schrift. */
 @hell {
+  color-scheme: light;
   --papier: #FBF7F0; --blatt: #FFFFFF; --blatt-2: #F3ECE0;
   --tinte: #222B26; --tinte-2: #4C564F; --tinte-3: #636D66;
   --linie: #EBE4D9; --linie-2: #DAD2C5;

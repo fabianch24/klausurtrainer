@@ -1,6 +1,6 @@
 // „Mein Tag“ (87-tag.js): Ablauf mit nachgestelltem Google-Skript und Layout-Prüfung (360, 390, 1280 px, hell und dunkel).
 // Aufruf: bash tests/start.sh <tmp>, dann node tests/tag_test.js [bilderordner]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { einbauen } = require('./layout');
 const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
 const BRUECKE = 'https://script.google.com/macros/s/**';

@@ -1,6 +1,6 @@
 // Offene Fragen üben (ab 5.52): Antwort schreiben, die KI-Zentrale (nachgestellt) vergleicht mit Karteikarte und Folien.
 // Aufruf: node tests/offen_test.js [bilderordner]   (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { einbauen } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/', OUT = process.argv[2];
 let fehler = 0; const ok = (b, t) => { console.log((b ? 'OK   ' : 'FEHLER ') + t); if (!b) fehler++; };

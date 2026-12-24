@@ -1,5 +1,5 @@
 // Bildertour durch die App (zum Ansehen, kein Test). Aufruf: node tests/schau.js <Ausgabeordner> [light|dark] [breite] [Muster für Bildnamen]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const [,, OUT, SCHEMA = 'light', W = '390', NUR = ''] = process.argv;
 (async () => { const b = await chromium.launch(); const w=+W;
  const ctx = await b.newContext({ viewport: { width: w, height: w<600?844:900 }, isMobile: w<600, hasTouch: w<600, colorScheme: SCHEMA });

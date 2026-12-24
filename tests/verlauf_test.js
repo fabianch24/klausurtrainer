@@ -1,14 +1,15 @@
 // Verlauf und Ruhe wie in einer App (ab 7.2, src/app/67-verlauf.js): Zurückwischen landet auf der vorigen Seite an derselben Stelle,
 // der Verlauf wächst nicht durch Reiter, Lektion und Test lassen sich fortsetzen, Neuzeichnen im Hintergrund verschiebt nichts.
 // Aufruf: node tests/verlauf_test.js (Testseite auf Port 8770, siehe tests/start.sh). history.back() steht für die Wischgeste des iPhones.
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;
 const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };
 const k = (x) => `[data-k="${x}"]`;
 (async () => {
   const b = await chromium.launch();
-  const ctx = await b.newContext({ viewport: { width: 390, height: 700 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
+  // Eigenes Profil statt Privatfenster: WebKit vergisst den Gerätespeicher (Cache) im Privatfenster bei jedem Neuladen
+  const ctx = await chromium.launchPersistentContext(require('fs').mkdtempSync(require('os').tmpdir() + '/kt-'), { viewport: { width: 390, height: 700 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
   await ctx.addInitScript(() => {
     window.__kt_test = true; window.__kt_vt = true; window.__vt = 0; window.__push = [];
     const vt = Document.prototype.startViewTransition; if (vt) Document.prototype.startViewTransition = function (f) { window.__vt++; return vt.call(this, f); };
@@ -81,18 +82,26 @@ const k = (x) => `[data-k="${x}"]`;
   const t0 = Date.now(); await p.reload(); await p.waitForSelector(k('weiter')); const dauer = Date.now() - t0;
   ok(dauer < 1400 && await y() === y5, 'Neustart ohne Warten aufs Netz an derselben Stelle (' + dauer + ' ms, ' + y5 + ')');
   await p.waitForTimeout(1900); ok(netz === 1, 'danach nur die Übersicht geprüft (' + netz + ' Abruf)');
+  // Dauerfeuer: Auch wenn der Browser Einträge ablehnt (Safari ab 100 in 10 Sekunden), führt nichts aus der App hinaus
+  await p.unroute('**/fragen/*.json*');
+  await p.evaluate(async () => { for (let i = 0; i < 90; i++) { window.__kt.geh(i % 2 ? 'start' : 'pruefung', i % 2 ? {} : { pid: 'fw1' }); await new Promise((r) => setTimeout(r, 15)); } }); await p.waitForTimeout(1500);
+  ok(await name() === 'start' && p.url().startsWith(URL), 'Sehr schnelles Hin und Her bleibt in der App');
+  // Feste Farbe gewählt: Statusleiste folgt
+  await p.evaluate(() => localStorage.setItem('kt-opt', JSON.stringify({ thema: 'dunkel' }))); await p.reload(); await p.waitForSelector(k('weiter'));
+  const farben = await p.evaluate(() => [...document.querySelectorAll('meta[name="theme-color"]')].map((m) => m.content.toLowerCase()).concat(getComputedStyle(document.documentElement).getPropertyValue('--papier').trim().toLowerCase()));
+  ok(new Set(farben).size === 1, 'Dunkel gewählt: Statusleiste in derselben Farbe (' + farben.join(', ') + ')');
   ok(!fehler.length, 'keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
   // Start, wenn zuletzt jemand angemeldet war: alle Reiter und „Mein Tag“ sofort, nicht erst nach der Prüfung durch Google. Schlägt sie fehl, verschwinden sie.
   const c2 = await b.newContext({ viewport: { width: 390, height: 700 }, isMobile: true, hasTouch: true }), q = await c2.newPage();
   await c2.addInitScript(() => { window.__kt_test = true; const s = (k, v) => localStorage.setItem(k, JSON.stringify(v)); if (sessionStorage.da) return; sessionStorage.da = 1;
     s('kt-fb', true); s('kt-uid', 'u1'); s('kt-cloud', { apiKey: 'test', projectId: 'test', appId: 'test' }); s('kt-ki-status', { erlaubt: true, stufe: 'voll', modi: [], uid: 'u1', t: Date.now() }); s('kt-ansicht5', { name: 'tag' });
     s('kt-tag', { abgaben: { liste: [] }, eingang: [], stundenplan: { eintraege: [] }, stand: new Date().toISOString() }); });
-  await c2.route('**/firebase/**', async (r) => { await new Promise((x) => setTimeout(x, 1500)); await r.abort().catch(() => {}); });
+  await c2.route('**/firebase/**', async (r) => { await new Promise((x) => setTimeout(x, 4000)); await r.abort().catch(() => {}); });
   await q.goto(URL.replace('8770', '8771')); await q.waitForSelector(k('nav-start'));
   const s1 = await q.evaluate(() => ({ reiter: document.querySelectorAll('#tabs .tab').length, titel: document.querySelector('.kopf-titel').textContent }));
   ok(s1.reiter === 4 && s1.titel === 'Mein Tag', 'Start mit Anmeldung: sofort alle Reiter und die letzte Seite ' + JSON.stringify(s1));
-  ok(await q.waitForFunction(() => !document.querySelector('[data-k="nav-tag"]'), null, { timeout: 6000 }).then(() => true, () => false), 'Anmeldung schlägt fehl: „Mein Tag“ verschwindet wieder');
-  await b.close();
+  ok(await q.waitForFunction(() => !document.querySelector('[data-k="nav-tag"]'), null, { timeout: 12000 }).then(() => true, () => false), 'Anmeldung schlägt fehl: „Mein Tag“ verschwindet wieder');
+  await ctx.close(); await b.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Verlauf: alles ok');
   process.exit(fehlerZahl ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
