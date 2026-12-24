@@ -56,6 +56,9 @@ Vokale :: am sonorsten, Silbengipfel
 - Kippe `[kɪpə]` vs. Kiepe `[kiːpə]`: In Kippe ist `[p]` zugleich Koda der ersten und Ansatz der zweiten Silbe, ein **Silbengelenk** (keine Geminate wie ital. città) (F45–46).
 - Betonte Silben müssen mindestens **zwei Reimpositionen** besetzen: Langvokal oder Kurzvokal mit Koda (F46).
 
+### Übung: mögliche deutsche Wörter?
+Möglich: *Tumpf, Pfimp*. Unmöglich: *\*Bmakf, \*Fpim, \*Kanl*, weil sie die Sonoritätshierarchie verletzen (Lösung aus Sitzung 5).
+
 ### Andere Sprachen
 - **Hawaiianisch** und **Japanisch** erlauben (fast) keine Koda: ticket → kikiki, Starbucks → sutābakkusu. Der eingefügte Vokal ist eine **Epenthese** (F48–49).
 - Japanisch zählt **Moren** statt Silben: kekkon hat 2 Silben, aber 4 Moren (ke-k-ko-n) (F50).

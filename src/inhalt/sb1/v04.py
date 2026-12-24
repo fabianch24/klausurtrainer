@@ -6,7 +6,7 @@ E.recap("""
 ### Klausurrelevant: Das musst du können
 - **Wartezeit** nach Fragen: weniger als 3 Sekunden ist üblich, mehr bringt bessere Beteiligung und Antworten (F18–20).
 - Die **drei Sichtweisen auf Lernen** unterscheiden: Black Box (klassisch/operant), Piaget (Aufbau), Wygotski (im Austausch) (F24–56).
-- **Piaget**: Assimilation und Akkomodation, kognitive Umstrukturierung an Beispielen erkennen (F28–35).
+- **Piaget**: Assimilation und Akkommodation, kognitive Umstrukturierung an Beispielen erkennen (F28–35).
 - **Wygotski**: Zone der proximalen Entwicklung, Internalisation, **Scaffolding** und **Fading** (F40–47).
 - Die **vier Prinzipien** konstruktivistischer Lerntheorien für den Unterricht (F49–54).
 
