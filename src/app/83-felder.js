@@ -2,7 +2,8 @@
    Für die Klausur in Sprachwissenschaft (FW1): drei Sätze im topologischen Feldermodell analysieren (V9, F49–65).
    Jeder Satz ist in Bausteine (Konstituenten) zerlegt, die den fünf Feldern zugeordnet werden: Vorfeld, linke Satzklammer, Mittelfeld,
    rechte Satzklammer, Nachfeld. Getrennt nach V2-, V1- und Verbletzt-Sätzen (VL), die Sätze werden schwerer. Training: sofortige Rückmeldung,
-   dann die Erklärung. Probeaufgabe: drei Sätze wie in der Klausur, ohne Rückmeldung, am Ende die Lösung mit Erklärung.
+   dann die Erklärung. Probeaufgabe: drei Sätze wie in der Klausur (ab 7.26 selbst zerlegen: einzelne Wörter in Satzreihenfolge,
+   mehrere auf einmal wählbar), ohne Rückmeldung, am Ende die Lösung mit Erklärung.
    Ein Spiel wie Blitzrunde und Sprint: Der Lernstand bleibt, es gibt XP. Sätze: src/inhalt/fw1/felder.json (Feld „felder“ im Modul). */
 const FELDER = [["VF", "Vorfeld"], ["LSK", "linke Satzklammer"], ["MF", "Mittelfeld"], ["RSK", "rechte Satzklammer"], ["NF", "Nachfeld"]];
 const FELD_NAME = Object.fromEntries(FELDER);
@@ -39,15 +40,17 @@ function felderFehlerText(teile, daneben, typ, nebensatz) {
       h("p", null, felderWarum(teile, i, typ, nebensatz)))),
     [...new Set(nr.map((i) => teile[i][1]))].map((f) => h("p", { class: "ft-merke" }, h("b", null, "Merke: "), FELD_MERKE[f]))];
 }
-S.felder = null; // { pid, modus, ids, i, runde, ordnung, platz, wahl, fehlerS, sauber, fehler, fertig, bereit, log, vorbei, xp, stempel }
+S.felder = null; // { pid, modus, ids, i, runde, platz, wahl, fehlerS, sauber, fehler, fertig, bereit, log, vorbei, xp, stempel }
 const felderSaetze = (p) => modsVon(p).flatMap((m) => m.felder || []);
 const felderRekorde = () => ls.get("kt-felder", {}) || {};
+// In der Probeaufgabe zerlegt man den Satz selbst: jedes Wort einzeln, mit dem Feld seines Bausteins
+const felderWoerter = (bausteine) => bausteine.flatMap(([t, f]) => t.split(" ").map((w) => [w, f]));
 function felderAufgabe(F) { // aktuelle Teilaufgabe: erst der Satz, dann (wenn vorhanden) sein Nebensatz
-  const d = F.ids.map((id) => F.satz[id])[F.i];
-  return F.runde === 0 ? { d, teile: d.teile, erkl: d.erkl, nebensatz: false } : { d, teile: d.ns.teile, erkl: d.ns.erkl, nebensatz: true };
+  const d = F.ids.map((id) => F.satz[id])[F.i], nebensatz = F.runde !== 0, q = nebensatz ? d.ns : d;
+  return { d, teile: F.modus === "probe" ? felderWoerter(q.teile) : q.teile, erkl: q.erkl, nebensatz };
 }
 function felderRunde(F) { const a = felderAufgabe(F); F.platz = a.teile.map(() => null); F.wahl = null; F.fertig = false; F.bereit = false; F.meldung = null; F.daneben = {};
-  F.ordnung = a.teile.map((_, i) => i); if (F.modus === "probe") F.ordnung = shuffle(F.ordnung); }
+}
 function felderWaehle(p, modus) {
   const alle = felderSaetze(p), satz = Object.fromEntries(alle.map((x) => [x.id, x]));
   let ids;
@@ -66,13 +69,16 @@ function felderStart(p, modus) {
 function felderChip(i) {
   const F = S.felder; if (!F || F.vorbei || F.fertig) return;
   if (F.platz[i] != null) { if (F.modus === "probe") { F.platz[i] = null; F.bereit = false; render(); } return; }
-  F.wahl = F.wahl === i ? null : i; ton("klick"); render();
+  if (F.modus !== "probe") F.wahl = F.wahl === i ? null : i;
+  else { const w = F.wahl || [], neu = w.includes(i) ? w.filter((x) => x !== i) : [...w, i]; F.wahl = neu.length ? neu : null; }
+  ton("klick"); render();
 }
 function felderFeld(f) {
   const F = S.felder; if (!F || F.vorbei || F.fertig || F.wahl == null) return;
-  const a = felderAufgabe(F), i = F.wahl, richtig = a.teile[i][1];
+  const i = F.wahl, richtig = F.modus === "probe" ? null : felderAufgabe(F).teile[i][1]; // Probeaufgabe: i ist eine Liste
   if (F.modus !== "probe" && f !== richtig) { F.fehlerS++; F.fehler++; F.meldung = { [i]: f }; if (!(i in F.daneben)) F.daneben[i] = f; ton("falsch"); render(); return; }
-  F.platz[i] = f; F.wahl = null; F.meldung = null;
+  for (const n of [].concat(i)) F.platz[n] = f;
+  F.wahl = null; F.meldung = null;
   if (F.platz.every((x) => x != null)) { if (F.modus === "probe") F.bereit = true; else { F.fertig = true; ton("ok"); } } else ton("klick");
   render();
 }
@@ -90,7 +96,7 @@ function felderEnde() {
   const F = S.felder; F.vorbei = true;
   const rek = felderRekorde(), r = rek[F.pid] || {};
   if (F.modus === "probe") {
-    let ok = 0, n = 0; for (const e of F.log) { const t = e.nebensatz ? F.satz[e.id].ns.teile : F.satz[e.id].teile; t.forEach(([, f], i) => { n++; if (e.platz[i] === f) ok++; }); }
+    let ok = 0, n = 0; for (const e of F.log) { const t = felderWoerter(e.nebensatz ? F.satz[e.id].ns.teile : F.satz[e.id].teile); t.forEach(([, f], i) => { n++; if (e.platz[i] === f) ok++; }); }
     F.ok = ok; F.n = n; F.xp = Math.round(ok / Math.max(1, n) * 10); F.rekordAlt = r.probe || 0; F.rekord = Math.round(ok / Math.max(1, n) * 100) > F.rekordAlt; r.probe = Math.max(F.rekordAlt, Math.round(ok / Math.max(1, n) * 100));
   } else {
     F.xp = F.sauber * 2 + (F.ids.length - F.sauber); F.rekordAlt = r[F.modus] || 0; F.rekord = F.sauber > F.rekordAlt; r[F.modus] = Math.max(F.rekordAlt, F.sauber);
@@ -121,8 +127,9 @@ function viewFelder(p) {
   if (!F || F.pid !== p.id) return viewFelderStart(p);
   if (F.vorbei) return viewFelderEnde(p, F);
   const a = felderAufgabe(F), probe = F.modus === "probe", frei = a.teile.map((_, i) => i).filter((i) => F.platz[i] == null);
+  const gewaehlt = (i) => [].concat(F.wahl).includes(i);
   const kopfTitel = (probe ? "Probeaufgabe" : FELD_TYPEN.find((x) => x[0] === F.modus)[1]) + " · Satz " + (F.i + 1) + " von " + F.ids.length + (a.nebensatz ? " · Nebensatz" : "") + (!probe ? " · Stufe " + a.d.stufe : "");
-  const satzText = a.teile.slice().map((t) => t[0]).join(" ");
+  const satzText = a.teile.map((t) => t[0]).join(" ");
   const loesungsfeld = F.fertig ? h("section", { class: "blatt stapel ft-loesung", "data-k": "felder-loesung" }, h("span", { class: "label" }, F.fehlerS ? "Geschafft, mit " + mehrzahl(F.fehlerS, "Fehlgriff", "Fehlgriffen") : "Fehlerfrei!"),
     inline(a.erkl, "p", "klein"), leereFelder(a.teile),
     F.fehlerS && Object.keys(F.daneben).length ? h("div", { class: "ft-rueckblick", "data-k": "felder-rueckblick" }, h("span", { class: "label" }, "Das war daneben"), felderFehlerText(a.teile, F.daneben, a.d.typ, a.nebensatz)) : null,
@@ -130,10 +137,10 @@ function viewFelder(p) {
   return [
     h("div", { class: "zeile", style: "justify-content:space-between" }, zurueck("Aufhören", () => { S.felder = null; geh("felder", { pid: p.id }); }), h("span", { class: "marker leer" }, probe ? "ohne Rückmeldung" : F.fehler + " Fehlgriffe")),
     h("section", { class: "blatt stapel felder-satz " + fachKlasse(p), "data-k": "felder-satz" }, h("span", { class: "label" }, kopfTitel),
-      h("p", { class: "ft-satz", "data-k": "felder-text" }, satzText + (a.nebensatz ? "" : "")),
-      a.nebensatz ? h("p", { class: "mini leise" }, "Der Nebensatz aus dem Nachfeld wird jetzt für sich in die Felder zerlegt.") : null,
-      !F.fertig ? h("p", { class: "mini leise" }, frei.length ? (F.wahl == null ? "Tippe einen Baustein an, dann das Feld, in das er gehört." : "Jetzt das passende Feld antippen (oder Taste 1–5).") : "Alles zugeordnet.") : null,
-      !F.fertig ? h("div", { class: "ft-pool", "data-k": "felder-pool" }, F.ordnung.filter((i) => frei.includes(i)).map((i) => h("button", { class: "ft-chip" + (F.wahl === i ? " gewaehlt" : ""), "data-k": "fchip-" + i, "data-r": window.__kt_test ? a.teile[i][1] : null, onclick: () => felderChip(i), "aria-pressed": F.wahl === i ? "true" : "false" }, inline(a.teile[i][0], "span")))) : null,
+      h("p", { class: "ft-satz", "data-k": "felder-text" }, satzText),
+      a.nebensatz ? h("p", { class: "mini leise" }, "Der Nebensatz wird jetzt für sich in die Felder zerlegt.") : null,
+      !F.fertig ? h("p", { class: "mini leise" }, frei.length ? (F.wahl != null ? "Jetzt das passende Feld antippen (oder Taste 1–5)." : probe ? "Zerlege den Satz selbst: Tippe die Wörter eines Felds an (auch mehrere), dann das Feld." : "Tippe einen Baustein an, dann das Feld, in das er gehört.") : "Alles zugeordnet.") : null,
+      !F.fertig ? h("div", { class: "ft-pool", "data-k": "felder-pool" }, frei.map((i) => h("button", { class: "ft-chip" + (gewaehlt(i) ? " gewaehlt" : ""), "data-k": "fchip-" + i, "data-r": window.__kt_test ? a.teile[i][1] : null, onclick: () => felderChip(i), "aria-pressed": gewaehlt(i) ? "true" : "false" }, inline(a.teile[i][0], "span")))) : null,
       F.meldung ? h("p", { class: "ft-meldung", role: "status", "data-k": "felder-meldung" }, ic("x"), h("div", null, felderFehlerText(a.teile, F.meldung, a.d.typ, a.nebensatz))) : null,
       felderTafel(a.teile, F.platz, { aktiv: !F.fertig, wahl: F.wahl, zurueck: probe && !F.fertig, k: "felder-tafel" }),
       probe && F.bereit ? knopf(F.i + 1 >= F.ids.length && !(!a.nebensatz && a.d.ns) ? "Abgeben und auswerten" : !a.nebensatz && a.d.ns ? "Weiter: der Nebensatz" : "Nächster Satz", felderWeiter, "felder-weiter", "gross breit") : null),
@@ -154,24 +161,27 @@ function viewFelderStart(p) {
       h("div", { class: "stapel", style: "gap:8px;width:100%" }, FELD_TYPEN.map(karte)),
       h("div", { class: "stapel", style: "gap:6px;width:100%" }, h("span", { class: "label" }, "Wie in der Klausur"),
         knopf([ic("pokal"), "Probeaufgabe mit drei Sätzen"], () => felderStart(p, "probe"), "felder-probe", "gross breit"),
-        h("p", { class: "mini leise" }, "Drei Sätze ohne Rückmeldung, am Ende siehst du die Lösung mit Erklärung." + (rek.probe ? " Bestwert: " + rek.probe + " % richtig." : ""))),
+        h("p", { class: "mini leise" }, "Drei ganze Sätze, die du selbst zerlegst, ohne Rückmeldung. Am Ende siehst du die Lösung mit Erklärung." + (rek.probe ? " Bestwert: " + rek.probe + " % richtig." : ""))),
       h("p", { class: "mini leise" }, "Ein Spiel: Dein Lernstand ändert sich nicht, du bekommst XP.")),
     fuss()];
 }
 function viewFelderEnde(p, F) {
   const probe = F.modus === "probe", proz = probe ? Math.round(F.ok / Math.max(1, F.n) * 100) : null;
   const sätze = F.log.map((e, k) => { const d = F.satz[e.id], t = e.nebensatz ? d.ns.teile : d.teile, erkl = e.nebensatz ? d.ns.erkl : d.erkl;
+    const woerter = probe ? felderWoerter(t) : t;
+    let daneben = e.daneben;
+    if (probe) { let w = 0; daneben = {}; t.forEach(([text, f], j) => { for (let n = text.split(" ").length; n > 0; n--, w++) if (e.platz[w] !== f && !(j in daneben)) daneben[j] = e.platz[w]; }); } // Erklärung je Baustein
     return h("section", { class: "blatt stapel flach", "data-k": "felder-ergebnis-" + k }, h("span", { class: "label" }, (e.nebensatz ? "Nebensatz zu: " : "") + t.map((x) => x[0]).join(" ")),
-      felderTafel(t, null, { loesung: true, gegeben: probe ? e.platz : null, k: "felder-tafel-" + k }), inline(erkl, "p", "klein"), leereFelder(t), felderFehlerText(t, probe ? Object.fromEntries(t.map((x, i) => [i, e.platz[i]]).filter(([i, f]) => f !== t[i][1])) : e.daneben, d.typ, e.nebensatz)); });
+      felderTafel(woerter, null, { loesung: true, gegeben: probe ? e.platz : null, k: "felder-tafel-" + k }), inline(erkl, "p", "klein"), leereFelder(t), felderFehlerText(t, daneben, d.typ, e.nebensatz)); });
   return [zurueck(p.kurz, () => { S.felder = null; geh("felder", { pid: p.id }); }),
     h("section", { class: "blatt stapel blitz-ende " + fachKlasse(p), "data-k": "felder-ende" },
       h("span", { class: "label" }, probe ? (F.rekord ? "Neuer Bestwert!" : "Ausgewertet") : F.sauber === F.ids.length ? "Alles fehlerfrei!" : "Geschafft"),
-      h("div", { class: "blitz-gross" }, probe ? F.ok : F.sauber, h("small", null, probe ? " von " + F.n + " Zuordnungen richtig" : " von " + F.ids.length + " Sätzen fehlerfrei")),
+      h("div", { class: "blitz-gross" }, probe ? F.ok : F.sauber, h("small", null, probe ? " von " + F.n + " Wörtern richtig" : " von " + F.ids.length + " Sätzen fehlerfrei")),
       h("div", { class: "zeile", style: "gap:8px;justify-content:center" }, F.xp ? h("span", { class: "marker" }, "+" + F.xp + " XP") : null, probe ? h("span", { class: "marker leer" }, proz + " %") : null),
       spielStempel(F.stempel),
       h("div", { class: "aktionen-zeile", style: "justify-content:center" }, knopf([ic("wdh"), "Nochmal"], () => felderStart(p, F.modus), "felder-nochmal", "klein"),
         knopf("Andere Übung", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-andere", "klein zweit"))),
-    probe ? h("p", { class: "klein leise" }, "Rot markierte Bausteine standen bei dir im falschen Feld; die Lösung zeigt sie im richtigen. Unter jedem Satz steht, warum.") : null,
+    probe ? h("p", { class: "klein leise" }, "Rot markierte Wörter standen bei dir im falschen Feld; die Lösung zeigt sie im richtigen. Unter jedem Satz steht, warum.") : null,
     ...sätze, fuss()];
 }
 document.addEventListener("keydown", (e) => {

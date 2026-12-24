@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.26 Feldermodell wie in der Klausur (25.12.2026):** In der Probeaufgabe steht der ganze Satz als einzelne Wörter da, man zerlegt ihn selbst (mehrere Wörter auf einmal wählbar). Ausgewertet wird jedes Wort, erklärt wird je Baustein. Das Üben mit fertigen Bausteinen (Verbzweit, Verberst, Verbletzt) bleibt. Der Hinweis zur Nebensatz-Runde nennt nicht mehr fälschlich immer das Nachfeld.
 - **7.25 Lernplan geht bis Februar auf (25.12.2026):** Unter „Heute“ steht je Fach eine Portion Wiederholungen (mindestens 20, kurz vor der Klausur so viele, dass alles Fällige einmal drankommt) statt aller fälligen. Eine Wiederholungsrunde hat bis zu 20 statt 14 Aufgaben, zuerst was erst an einem Tag richtig war. Wer im Endspurt noch offene Vorlesungen hat, bekommt sie weiter in den Tagesplan. Lernstand bleibt erhalten.
 
 - **7.24 Sprachwissenschaft wie in den Moodle-Selbsttests (24.12.2026):** 29 neue Mehrfachfragen mit Erklärung zu Vorlesung 2–9 (Phonetik bis Syntax), als eigene Anwendungsfragen nach dem Stoff der acht Selbsttests im Uni-Kurs WELL (nicht wörtlich übernommen). Lernstand bleibt erhalten.
