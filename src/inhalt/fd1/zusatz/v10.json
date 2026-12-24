@@ -1,0 +1,32 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v10-zf01",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Pflichttext Bay, Holder und Maier 2024: Was ist das Ziel eines „dezenten Supports“ wie des Passepartout-Aufgabensets?",
+   "antworten": [
+    "Verstehen stützen, ohne das eintauchende Lesen zu stören",
+    "ein langes Strategieprogramm vor jedem Lesen",
+    "das Lesetempo mit der Stoppuhr steigern",
+    "alle Leseschwierigkeiten sehr schwacher Kinder lösen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Fünf wiederkehrende Aufgaben zu Handlung und Perspektive. Für sehr schwache Leser reicht er nicht.",
+   "folie": 19
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v10-za01",
+   "vl": 10,
+   "text": "Pflichttext Bay, Holder und Maier 2024: Der dezente Support reicht laut Studie auch für sehr schwache Leserinnen und Leser aus.",
+   "wahr": false,
+   "erklaerung": "Er ist keine Lösung für sehr schwache oder sehr starke Leser.",
+   "folie": 19
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fragen": [
+  {
+   "id": "sb2-v7-zf01",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Ein Kind erwirbt nach und nach Selbstständigkeit und eigenes Wissen. Welcher Begriff passt nach der Gegenüberstellung der Vorlesung am besten?",
+   "antworten": [
+    "Bildung",
+    "Erziehung",
+    "Sozialisation als reine Prägung",
+    "Schulpflicht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Bildung: Erlangung von Eigenständigkeit und Selbstbestimmung. Erziehung: gezielte, bewusste Einflüsse durch eine Erzieherperson.",
+   "folie": 7
+  },
+  {
+   "id": "sb2-v7-zf02",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Frage stellte die Sozialisationsforschung klassisch in den Mittelpunkt?",
+   "antworten": [
+    "Wie die Umwelt die Persönlichkeitsentwicklung prägt",
+    "Wie Gene die Intelligenz eines Kindes festlegen",
+    "Wie Lehrkräfte Noten vergeben",
+    "Wie Kinder ihr Umfeld frei erfinden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Familie, Schule, Freunde, Medien und Vereine wirken auf die Persönlichkeit ein. Später wird das Kind als aktiv verarbeitend gesehen.",
+   "folie": 8
+  }
+ ],
+ "aussagen": []
+}

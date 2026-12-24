@@ -1,0 +1,68 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v2-zf01",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Pflichttext Fischer und Gasteiger-Klicpera 2013: Was misst der Frühe-Lesefähigkeiten-Test (FLT) in seinen vier Untertests?",
+   "antworten": [
+    "Buchstabenkenntnis, bekannte Wörter, unbekannte Wörter, Pseudowörter",
+    "Textverstehen, Lesemotivation, Wortschatz und die Rechtschreibung",
+    "Lesetempo, Betonung, Vorwissen, Arbeitsgedächtnis",
+    "Reime, Silben, Satzbau, Lesefreude"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Der FLT prüft zu zwei Zeitpunkten diese frühen Teilfertigkeiten.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v2-zf02",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Pflichttext Lenhard und Richter 2024: Tom liest ein neues Wort Buchstabe für Buchstabe und ordnet Laute zu. Welchen Weg der Worterkennung nutzt er?",
+   "antworten": [
+    "die indirekte, sublexikalische Route",
+    "die direkte, lexikalische Route",
+    "das Situationsmodell",
+    "die globale Kohärenzbildung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Unbekannte Wörter werden über phonologische Rekodierung erlesen. Mit Übung wird die direkte Route automatisiert.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v2-zf03",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Pflichttext Lenhard und Richter 2024: Wie erklärt der Simple View of Reading das Leseverstehen?",
+   "antworten": [
+    "als Produkt aus Dekodieren und Sprachverstehen",
+    "als Summe aus Lesemotivation und Vorwissen",
+    "als Folge fester Phasen der Entwicklung",
+    "als Zusammenspiel von Familie und Schule"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gough und Tunmer (1986): Fehlt eine der beiden Fähigkeiten, gelingt das Verstehen nicht.",
+   "folie": 21
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v2-za01",
+   "vl": 2,
+   "text": "Pflichttext Fischer und Gasteiger-Klicpera 2013: Schwache Leser bleiben nach Fischer und Gasteiger-Klicpera oft beim logographischen Lesen hängen.",
+   "wahr": true,
+   "erklaerung": "Sie kennen weniger Buchstaben und haben Mühe beim Synthetisieren.",
+   "folie": 21
+  }
+ ]
+}

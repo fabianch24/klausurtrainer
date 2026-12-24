@@ -1,0 +1,105 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v6-zf01",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Kreuzen Sie alle zutreffenden Aussagen zum Wortbegriff der Vorlesung an.",
+   "antworten": [
+    "Ein Wort ist typischerweise ein komplexes sprachliches Zeichen",
+    "Es ist aus Morphemen aufgebaut",
+    "Es kann Teil größerer Zeichenkomplexe sein",
+    "Ein Wort ist die kleinste Einheit mit Bedeutung",
+    "Ein Wort hat immer genau eine Silbe"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die kleinste bedeutungstragende Einheit ist das Morphem. Wörter bestehen aus Morphemen und bauen selbst Sätze auf.",
+   "folie": 12
+  },
+  {
+   "id": "fw1-spr-v6-zf02",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Nach welchen Gesichtspunkten ordnet die Vorlesung Morpheme ein? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "nach dem semantischen Gehalt (Inhalts- oder Funktionsmorphem)",
+    "nach der Selbstständigkeit (frei oder gebunden)",
+    "nach der Funktion (Stamm, Derivation, Flexion, Fugenelement)",
+    "nach der Silbenzahl (ein- oder mehrsilbig)",
+    "nach der Betonung (betont oder unbetont)"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die drei Klassifikationen sind Gehalt, Selbstständigkeit und funktionale Rolle.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-spr-v6-zf03",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "In welchen Beispielen leitet ein Affix ein Adjektiv ab oder gehört zu einem Adjektiv? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "trinkbar",
+    "lustig",
+    "urkomisch",
+    "verkaufen",
+    "eimerweise"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "-bar, -ig und ur- stehen in der Vorlesung bei den Adjektiven. ver- gehört zu Verben, -weise zu Adverbien.",
+   "folie": 40
+  },
+  {
+   "id": "fw1-spr-v6-zf04",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "In welchen Beispielen wird der Plural (auch) durch Umlaut markiert? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Mutter – Mütter",
+    "Stab – Stäbe",
+    "Staat – Staaten",
+    "Boot – Boote",
+    "Rudel – Rudel"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Mütter hat nur Umlaut, Stäbe Umlaut plus Affix. Staaten und Boote haben nur ein Affix, Rudel eine Nullmarkierung.",
+   "folie": 56
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-spr-v6-za01",
+   "vl": 6,
+   "text": "„Rudel – Rudel“ und „Gebirge – Gebirge“ sind Beispiele für eine Nullmarkierung des Plurals.",
+   "wahr": true,
+   "erklaerung": "Der Plural wird hier nicht sichtbar markiert.",
+   "folie": 56
+  },
+  {
+   "id": "fw1-spr-v6-za02",
+   "vl": 6,
+   "text": "Jedes Wort lässt sich in mindestens zwei Morpheme zerlegen.",
+   "wahr": false,
+   "erklaerung": "Nur komplexe Wörter lassen sich in kleinere Einheiten zerteilen.",
+   "folie": 17
+  }
+ ]
+}

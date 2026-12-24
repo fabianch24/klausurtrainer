@@ -1,0 +1,32 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v7-zf01",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Pflichttext Standke 2022: Wie ordnet Standke die Kinder- und Jugendliteratur ein?",
+   "antworten": [
+    "als adressatenspezifische Korpusbezeichnung, nicht als eigene Gattung",
+    "als eigene literarische Gattung neben Epik, Lyrik und Dramatik",
+    "als Sammelname nur für Bilderbücher",
+    "als Literatur, die ausschließlich Kinder lesen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Durch Altersentgrenzung lesen auch Erwachsene solche Bücher.",
+   "folie": 14
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v7-za01",
+   "vl": 7,
+   "text": "Pflichttext Standke 2022: Zum Handlungssystem der Kinder- und Jugendliteratur gehören Autoren, Verlage, Preise und Vermittlung.",
+   "wahr": true,
+   "erklaerung": "Das Symbolsystem sind dagegen die Texte und Medien selbst.",
+   "folie": 14
+  }
+ ]
+}

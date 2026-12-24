@@ -1120,6 +1120,441 @@
     ],
     "erkl": "Nebensatz: „weil“ besetzt die LSK, das finite Verb steht in der RSK (Verbletzt)."
    }
+  },
+  {
+   "id": "fw1-fe-v216",
+   "typ": "V2",
+   "stufe": 2,
+   "teile": [
+    [
+     "Danach",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "er",
+     "MF"
+    ],
+    [
+     "zwei Bier",
+     "MF"
+    ],
+    [
+     "im Zug",
+     "MF"
+    ],
+    [
+     "getrunken",
+     "RSK"
+    ]
+   ],
+   "erkl": "„Danach“ steht allein im Vorfeld, „hat“ in der linken Satzklammer, das Partizip „getrunken“ in der rechten.",
+   "folie": 69
+  },
+  {
+   "id": "fw1-fe-v217",
+   "typ": "V2",
+   "stufe": 1,
+   "teile": [
+    [
+     "Die Maus",
+     "VF"
+    ],
+    [
+     "findet",
+     "LSK"
+    ],
+    [
+     "den Käse",
+     "MF"
+    ]
+   ],
+   "erkl": "So wird aus dem Nebensatz „dass die Maus den Käse findet“ ein Hauptsatz: Finitumvoranstellung, dann Topikalisierung.",
+   "folie": 65
+  },
+  {
+   "id": "fw1-fe-v218",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Ich",
+     "VF"
+    ],
+    [
+     "weiß",
+     "LSK"
+    ],
+    [
+     "dass Peter krank ist",
+     "NF"
+    ]
+   ],
+   "erkl": "„weiß“ steht in der linken Satzklammer, der dass-Satz (Objektsatz) im Nachfeld.",
+   "folie": 69,
+   "ns": {
+    "von": 2,
+    "teile": [
+     [
+      "dass",
+      "LSK"
+     ],
+     [
+      "Peter",
+      "MF"
+     ],
+     [
+      "krank",
+      "MF"
+     ],
+     [
+      "ist",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „dass“ in der linken, das finite Verb „ist“ in der rechten Satzklammer."
+   }
+  },
+  {
+   "id": "fw1-fe-v219",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Dass Peter krank ist",
+     "VF"
+    ],
+    [
+     "weiß",
+     "LSK"
+    ],
+    [
+     "ich",
+     "MF"
+    ]
+   ],
+   "erkl": "Der ganze dass-Satz ist eine Konstituente und steht im Vorfeld.",
+   "folie": 69,
+   "ns": {
+    "von": 0,
+    "teile": [
+     [
+      "Dass",
+      "LSK"
+     ],
+     [
+      "Peter",
+      "MF"
+     ],
+     [
+      "krank",
+      "MF"
+     ],
+     [
+      "ist",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „Dass“ in der linken, „ist“ in der rechten Satzklammer."
+   }
+  },
+  {
+   "id": "fw1-fe-v220",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Tim",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "sie",
+     "MF"
+    ],
+    [
+     "gefragt",
+     "RSK"
+    ],
+    [
+     "ob sie ein Geschenk besorgen kann",
+     "NF"
+    ]
+   ],
+   "erkl": "Partizip „gefragt“ bildet die rechte Satzklammer, der ob-Satz steht im Nachfeld.",
+   "folie": 25,
+   "ns": {
+    "von": 4,
+    "teile": [
+     [
+      "ob",
+      "LSK"
+     ],
+     [
+      "sie",
+      "MF"
+     ],
+     [
+      "ein Geschenk",
+      "MF"
+     ],
+     [
+      "besorgen kann",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „ob“ in der linken Satzklammer, der Verbalkomplex „besorgen kann“ in der rechten."
+   }
+  },
+  {
+   "id": "fw1-fe-v221",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Eva",
+     "VF"
+    ],
+    [
+     "kommt",
+     "LSK"
+    ],
+    [
+     "nach",
+     "RSK"
+    ],
+    [
+     "sobald sie ihre Arbeit erledigt hat",
+     "NF"
+    ]
+   ],
+   "erkl": "Die abgetrennte Partikel „nach“ bildet die rechte Satzklammer, der sobald-Satz folgt im Nachfeld.",
+   "folie": 28,
+   "ns": {
+    "von": 3,
+    "teile": [
+     [
+      "sobald",
+      "LSK"
+     ],
+     [
+      "sie",
+      "MF"
+     ],
+     [
+      "ihre Arbeit",
+      "MF"
+     ],
+     [
+      "erledigt hat",
+      "RSK"
+     ]
+    ],
+    "erkl": "Nebensatz: „sobald“ in der linken, „erledigt hat“ in der rechten Satzklammer."
+   }
+  },
+  {
+   "id": "fw1-fe-v222",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Er",
+     "VF"
+    ],
+    [
+     "hat",
+     "LSK"
+    ],
+    [
+     "ein Urteil",
+     "MF"
+    ],
+    [
+     "bekommen",
+     "RSK"
+    ],
+    [
+     "das sehr hart ausfällt",
+     "NF"
+    ]
+   ],
+   "erkl": "Der Relativsatz steht im Nachfeld, hinter „bekommen“.",
+   "folie": 28,
+   "ns": {
+    "von": 4,
+    "teile": [
+     [
+      "das",
+      "VF"
+     ],
+     [
+      "sehr hart",
+      "MF"
+     ],
+     [
+      "ausfällt",
+      "RSK"
+     ]
+    ],
+    "erkl": "Relativsatz: Er beginnt mit einem Pronomen, das im Vorfeld steht (Tutorium 8, Folie 24). Die linke Satzklammer bleibt leer, „ausfällt“ steht in der rechten."
+   }
+  },
+  {
+   "id": "fw1-fe-v223",
+   "typ": "V2",
+   "stufe": 3,
+   "teile": [
+    [
+     "Ich",
+     "VF"
+    ],
+    [
+     "wartete",
+     "LSK"
+    ],
+    [
+     "ab",
+     "RSK"
+    ],
+    [
+     "sie ins Kino einzuladen",
+     "NF"
+    ]
+   ],
+   "erkl": "„ab“ ist die rechte Satzklammer, die Infinitivgruppe steht im Nachfeld.",
+   "folie": 28
+  },
+  {
+   "id": "fw1-fe-v112",
+   "typ": "V1",
+   "stufe": 1,
+   "teile": [
+    [
+     "Schließ",
+     "LSK"
+    ],
+    [
+     "die Tür",
+     "MF"
+    ]
+   ],
+   "erkl": "Imperativ: Verberststellung, das Vorfeld bleibt leer.",
+   "folie": 25
+  },
+  {
+   "id": "fw1-fe-v113",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Richtet",
+     "LSK"
+    ],
+    [
+     "Hans",
+     "MF"
+    ],
+    [
+     "die Feier",
+     "MF"
+    ],
+    [
+     "morgen",
+     "MF"
+    ],
+    [
+     "aus",
+     "RSK"
+    ]
+   ],
+   "erkl": "Entscheidungsfrage: „Richtet“ in der linken Satzklammer, „aus“ in der rechten.",
+   "folie": 69
+  },
+  {
+   "id": "fw1-fe-v114",
+   "typ": "V1",
+   "stufe": 2,
+   "teile": [
+    [
+     "Bleib",
+     "LSK"
+    ],
+    [
+     "Du",
+     "MF"
+    ],
+    [
+     "mir",
+     "MF"
+    ],
+    [
+     "schön brav",
+     "MF"
+    ]
+   ],
+   "erkl": "Imperativ: Das Verb eröffnet den Satz, alles Weitere steht im Mittelfeld.",
+   "folie": 69
+  },
+  {
+   "id": "fw1-fe-vl12",
+   "typ": "VL",
+   "stufe": 2,
+   "teile": [
+    [
+     "ob",
+     "LSK"
+    ],
+    [
+     "Hans",
+     "MF"
+    ],
+    [
+     "wohl",
+     "MF"
+    ],
+    [
+     "die Feier",
+     "MF"
+    ],
+    [
+     "ausrichtet",
+     "RSK"
+    ]
+   ],
+   "erkl": "„ob“ besetzt die linke Satzklammer, das finite Verb steht deshalb am Ende.",
+   "folie": 69
+  },
+  {
+   "id": "fw1-fe-vl13",
+   "typ": "VL",
+   "stufe": 1,
+   "teile": [
+    [
+     "dass",
+     "LSK"
+    ],
+    [
+     "die Maus",
+     "MF"
+    ],
+    [
+     "den Käse",
+     "MF"
+    ],
+    [
+     "findet",
+     "RSK"
+    ]
+   ],
+   "erkl": "Nebensatzstellung: Nach Drach liegt sie den anderen Satzformen zugrunde.",
+   "folie": 27
   }
  ]
 }
