@@ -18,9 +18,11 @@ function klausurPlan(p) {
   const heute = tagNr(jetzt());
   let heuteFertig = 0;
   for (const E of einheitenVon(p)) for (const l of E.lektionen) { const e = S.prog.lekt[lektKey(E.mid, E.nr, l.lid)]; if (e && e.t && tagNr(e.t) === heute) heuteFertig++; }
-  const offen = st.lekt - st.lektFertig, lernTage = Math.max(1, tage - planPuffer());
+  const offen = st.lekt - st.lektFertig;
+  // Ab 7.25: Wer im Endspurt noch offene Vorlesungen hat, bekommt sie auf die Resttage verteilt (vorher fielen sie weg).
+  const lernTage = Math.max(1, tage > planPuffer() ? tage - planPuffer() : tage);
   // Pensum bleibt über den Tag gleich: heute Geschafftes zählt zum Tagesziel, nicht zu „weniger übrig“
-  const proTag = offen + heuteFertig ? Math.ceil((offen + heuteFertig) / lernTage) : 0;
+  const proTag = tage && offen + heuteFertig ? Math.ceil((offen + heuteFertig) / lernTage) : 0;
   const pfad = st.lektFertig / st.lekt, frisch = st.ok ? 1 - Math.min(1, st.faellig / st.ok) : 0;
   // Klausurreife: sicher Gewusstes zählt am meisten, dazu der Lernpfad und dass nichts liegen bleibt
   const reife = Math.round(100 * (0.6 * st.anteil + 0.25 * pfad + 0.15 * frisch));
@@ -28,14 +30,27 @@ function klausurPlan(p) {
   return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
 }
 
+/* Wiederholungen je Tag (ab 7.25): Nach ein paar Wochen sind Hunderte Aufgaben fällig, „nichts fällig“ ist dann nicht mehr
+   zu schaffen. Für heute zählt deshalb eine Portion: mindestens WDH_TAG, und so viel, dass bis zur Klausur alles Fällige
+   einmal drankommt. e.w = in einer Wiederholung beantwortet (50-lektion.js). */
+const WDH_TAG = 20;
+function wdhHeute(p, k) {
+  const heute = tagNr(jetzt());
+  let hat = 0;
+  for (const E of einheitenVon(p)) for (const [ids, ort] of [[[...E.fragen, ...E.aussagen], S.prog.fragen], [E.karten, S.prog.karten]])
+    for (const id of ids) { const e = ort[id]; if (e && e.w && tagNr(e.t) === heute) hat++; }
+  const alle = hat + k.st.faellig, soll = Math.min(alle, Math.max(WDH_TAG, Math.ceil(alle / Math.max(1, k.tage))));
+  return { hat: Math.min(hat, soll), soll: k.st.faellig ? soll : Math.min(hat, soll) };
+}
+
 /* Heute (ab 7.16): was an diesem Tag in allen Klausurfächern dran ist, nach Klausurtermin sortiert. Ein Fach ist fertig,
-   wenn das Pensum geschafft und nichts fällig ist. Die Startseite zeigt von selbst das erste offene Fach. */
+   wenn das Pensum und die Wiederholungs-Portion geschafft sind. Die Startseite zeigt von selbst das erste offene Fach. */
 function heutePlan() {
   return (S.index.pruefungen || []).filter((p) => modsVon(p).length && !p.ohneKlausur)
     .sort((a, b) => a.datum.localeCompare(b.datum)).map((p) => {
       const k = klausurPlan(p); if (!k) return null;
-      const soll = k.phase === "lernen" ? k.proTag : 0, hat = Math.min(k.heuteFertig, soll), faellig = k.st.faellig;
-      return { p, k, soll, hat, faellig, fertig: hat >= soll && !faellig };
+      const soll = k.phase !== "festigen" ? k.proTag : 0, hat = Math.min(k.heuteFertig, soll), wdh = wdhHeute(p, k);
+      return { p, k, soll, hat, wdh, fertig: hat >= soll && wdh.hat >= wdh.soll };
     }).filter(Boolean);
 }
 /* Reihenfolge: heute selbst gewähltes Fach, dann das zuletzt benutzte, solange dort noch etwas offen ist, dann das nächste
@@ -59,7 +74,7 @@ function heuteListe(plan, aktiv) {
   return h("div", { class: "heute-liste", role: "group", "aria-label": "Heute dran", "data-k": "heute" },
     h("span", { class: "heute-kopf" }, alles ? "Heute alles geschafft" : "Heute"),
     plan.map((x) => {
-      const teile = [x.soll ? (x.hat >= x.soll ? null : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.faellig ? x.faellig + " fällig" : null].filter(Boolean);
+      const teile = [x.soll ? (x.hat >= x.soll ? null : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.wdh.hat < x.wdh.soll ? x.wdh.hat + " von " + x.wdh.soll + " wiederholt" : null].filter(Boolean);
       const text = teile.length ? teile.join(" · ") : x.k.phase === "endspurt" ? "Probeklausur" : "geschafft";
       return h("button", { type: "button", class: "heute-zeile" + (x.fertig ? " fertig" : ""), "data-k": "heute-" + x.p.id, "aria-pressed": x.p.id === aktiv.id ? "true" : "false", onclick: () => heuteWaehlen(x.p.id, plan) },
         h("span", { class: "heute-haken", "aria-hidden": "true" }, x.fertig ? ic("check") : null),
@@ -80,12 +95,13 @@ function planKarte(p) {
   reifeMerken(p, k.reife); // ab 6.10
   const next = naechsteLektion(p);
   const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? "Pensum für heute geschafft" : "Dein Plan bis zur Klausur";
+  const lektionen = k.phase === "lernen" || (k.phase === "endspurt" && k.offen > 0 && k.tage > 0); // heute sind Lektionen dran
   const text = k.phase === "endspurt"
-    ? (k.tage === 0 ? "Heute ist die Klausur. Viel Erfolg!" : "Jetzt nur noch wiederholen und eine Probeklausur schreiben.")
+    ? (k.tage === 0 ? "Heute ist die Klausur. Viel Erfolg!" : k.offen ? "Noch " + mehrzahl(k.offen, "Lektion", "Lektionen") + " offen: heute " + k.proTag + ", dazu wiederholen und eine Probeklausur." : "Jetzt nur noch wiederholen und eine Probeklausur schreiben.")
     : k.phase === "festigen" ? "Jeden Tag die fälligen Wiederholungen, dazu ab und zu ein Test."
     : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - planPuffer() === 1 ? "morgen" : planPuffer() + " Tage vorher") + " durch.";
   const knoepfe = [];
-  if (k.phase === "lernen" && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
+  if (lektionen && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
   if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length ? " zweit" : "")));
   if (k.st.faellig && stimmeKannVorlesen()) knoepfe.push(faelligAnhoerenKnopf(p, k.st)); // ab 6.05
   if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
@@ -94,7 +110,7 @@ function planKarte(p) {
       h("div", { class: "stapel dehn", style: "gap:3px;flex:1;min-width:0" },
         h("span", { class: "label" }, "Klausurreife · " + (k.tage === 0 ? "heute" : k.tage === 1 ? "morgen" : "noch " + k.tage + " Tage")),
         h("strong", null, titel), h("span", { class: "klein leise" }, text))),
-    k.phase === "lernen" ? h("div", { class: "kplan-heute", "aria-label": "Heute " + k.heuteFertig + " von " + k.proTag + " Lektionen" },
+    lektionen ? h("div", { class: "kplan-heute", "aria-label": "Heute " + k.heuteFertig + " von " + k.proTag + " Lektionen" },
       Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
       h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,

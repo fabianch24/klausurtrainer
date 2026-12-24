@@ -1,4 +1,4 @@
-# Übergabe Klausurtrainer (Stand 24.12.2026)
+# Übergabe Klausurtrainer (Stand 25.12.2026)
 
 Diese Datei sichert das Wissen aus dem alten Claude-Projekt „Assistent“. Die eigentliche Anleitung bleibt Bauplan.md (nur abschnittsweise lesen); das Änderungsprotokoll steht in Aenderungen.md (neue Einträge oben).
 
@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.25 (25.12.): Lernplan Tag für Tag bis 17.02. durchgespielt. Behoben: „Heute“ zählt Wiederholungen als Portion (`wdhHeute` in 74-plan.js, Feld `w` im Lernstand), Runde bis 20 Aufgaben, offene Lektionen bleiben im Endspurt. Ergebnis: bis Ende Januar etwa 60 bis 75 Minuten am Tag, in den letzten zwei Wochen 2 bis 3 Stunden, alle Vorlesungen kommen dran. Nicht wiederholen.
 - 7.24 (24.12.): Fragen nach den Moodle-Selbsttests (siehe „Offen“).
 - 7.23 (24.12.): Je Tag zählt nur ein sicherer Treffer (`neueFolge` in 20-daten.js), `s` = Tage in Folge; „Sitzt“ ab `s` 2 (`frageFest`), erst an einem Tag zählt halb. Alte Einträge mit `s` ab 2 bleiben „sicher“, auch wenn sie vom selben Tag stammen.
 - 7.22 (24.12.): Drive durchgesehen (nicht wiederholen): drei Lernzettel vom 24.12. (BW ist aus den App-Inhalten erzeugt, nichts Neues), ältere Lernzettel/Studocu (Vorjahr, nichts übernommen), Altklausuren. Zweiter Sprachwissenschaft-Bogen: Drive „Lernzettel (inoffiziell)/FW1/Klausurbogen-Fotos“ (andere Aufgaben als 21.07.2025, Stoff ist abgedeckt). FD1-Altklausur weiter nur 3 von 8 Seiten.

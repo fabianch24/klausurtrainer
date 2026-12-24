@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.25 Lernplan geht bis Februar auf (25.12.2026):** Unter „Heute“ steht je Fach eine Portion Wiederholungen (mindestens 20, kurz vor der Klausur so viele, dass alles Fällige einmal drankommt) statt aller fälligen. Eine Wiederholungsrunde hat bis zu 20 statt 14 Aufgaben, zuerst was erst an einem Tag richtig war. Wer im Endspurt noch offene Vorlesungen hat, bekommt sie weiter in den Tagesplan. Lernstand bleibt erhalten.
+
 - **7.24 Sprachwissenschaft wie in den Moodle-Selbsttests (24.12.2026):** 29 neue Mehrfachfragen mit Erklärung zu Vorlesung 2–9 (Phonetik bis Syntax), als eigene Anwendungsfragen nach dem Stoff der acht Selbsttests im Uni-Kurs WELL (nicht wörtlich übernommen). Lernstand bleibt erhalten.
 
 - **7.23 „Sitzt“ erst nach zwei Tagen (24.12.2026):** Wer eine Frage mehrmals am selben Tag richtig hat, bekommt dafür nur noch einen Treffer. „Sitzt“ heißt jetzt: an mindestens zwei verschiedenen Tagen richtig. Davor steht „Heute richtig · morgen nochmal, dann sitzt es“ (später „Einmal richtig“). In Prozentwerten und in der Klausurreife zählt „erst an einem Tag“ halb, die Wissenslandkarte zeigt diesen Teil blass. Der gespeicherte Lernstand bleibt unverändert; Aufgaben mit zwei oder mehr Treffern gelten weiter als sicher.

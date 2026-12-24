@@ -74,7 +74,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     // Heute dran: ab 7.16 gesammelt in der oberen Karte der Startseite (vorher eine Zeile je Fach)
     await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute'));
     const hd = await p.evaluate(() => [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.textContent));
-    ok(hd.length >= 2 && hd.every((t) => /geschafft|\d+ von \d+ Lektion|fällig|Probeklausur/.test(t)), w + ': obere Karte zeigt, was heute in jedem Fach dran ist (' + JSON.stringify(hd) + ')');
+    ok(hd.length >= 2 && hd.every((t) => /geschafft|\d+ von \d+ Lektion|wiederholt|Probeklausur/.test(t)), w + ': obere Karte zeigt, was heute in jedem Fach dran ist (' + JSON.stringify(hd) + ')');
     // Ist das Pensum des gezeigten Fachs geschafft, rückt die Karte von selbst zum nächsten offenen Fach
     const lauf = await p.evaluate(() => {
       const S = window.__kt.S, ids = [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.dataset.k.slice(6));
@@ -91,6 +91,22 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(await p.textContent('.held h2') === lauf.erst, w + ': ein fertiges Fach lässt sich antippen und bleibt stehen');
     await p.evaluate((alt) => { window.__kt.S.prog = JSON.parse(alt); localStorage.removeItem('kt-held'); window.__kt.render(); }, lauf.alt);
     await layout(p, w + ': Fächer');
+    // 7.25: Wiederholungen als Tagesportion, offene Lektionen auch im Endspurt
+    const t = await p.evaluate((pid) => {
+      const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), alt = JSON.stringify(S.prog), jetzt = Date.now();
+      const ids = pr.module.flatMap((m) => S.einheiten[m]).flatMap((E) => [...E.fragen, ...E.aussagen]);
+      for (const id of ids) S.prog.fragen[id] = { n: 1, r: 1, l: 1, s: 1, t: jetzt - 3 * 86400000 };
+      window.__kt.render();
+      const zeile = () => document.querySelector('[data-k="heute-' + pid + '"]').textContent, vor = zeile();
+      for (const id of ids.slice(0, 200)) S.prog.fragen[id] = { n: 2, r: 2, l: 1, s: 2, t: jetzt, w: 1 };
+      window.__kt.render(); const nach = zeile();
+      S.prog = JSON.parse(alt); window.__zeit = Date.parse(pr.datum + 'T10:00:00') - 2 * 86400000 - jetzt; window.__kt.render();
+      const end = zeile(); window.__zeit = 0; S.prog = JSON.parse(alt); window.__kt.render();
+      return { vor, nach, end };
+    }, lauf.pid);
+    ok(/0 von \d+ wiederholt/.test(t.vor) && +t.vor.match(/0 von (\d+) wiederholt/)[1] < 100, w + ': nur eine Portion Wiederholungen für heute (' + t.vor + ')');
+    ok(!/wiederholt/.test(t.nach), w + ': Portion geschafft, keine Wiederholungen mehr offen (' + t.nach + ')');
+    ok(/\d+ von \d+ Lektion/.test(t.end), w + ': im Endspurt bleiben offene Lektionen im Tagesplan (' + t.end + ')');
     // Lernkalender
     await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('statistik')); await p.waitForSelector(k('lernkalender'));
     const lk = await p.evaluate(() => ({ felder: document.querySelectorAll('.lk-gitter .lk-tag').length, voll: document.querySelectorAll('.lk-gitter .lk-tag.s1, .lk-gitter .lk-tag.s2, .lk-gitter .lk-tag.s3, .lk-gitter .lk-tag.s4').length, heute: document.querySelectorAll('.lk-gitter .lk-tag.heute').length }));
