@@ -506,6 +506,7 @@ function viewUeben(p) {
     h("button", { "data-k": "w-" + feld + "-" + v, "aria-pressed": String(wert) === String(v) ? "true" : "false", onclick: () => setzeWahl(p.id, { [feld]: v, ...(feld === "teil" ? { vls: null } : {}) }) }, text)));
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, "Frei üben")),
+    knopf(ids.length ? "Starten · " + ids.length + (w.art === "karten" ? " Karten" : " Schritte") : "Nichts ausgewählt", () => starteLektion({ pid: p.id, titel: "Frei üben", art: "ueben", schritte: ids.map((id) => schritt(id)), unter: p.kurz }), "ueben-start", "gross breit", { disabled: !ids.length }),
     h("section", { class: "blatt auswahl " + fachKlasse(p) },
       ms.length > 1 ? seg([["alle", "Beide"], ...ms.map((m) => [m.id, teilName(m, true)])], w.teil, "teil", "Teil") : null,
       einzeln ? h("div", { class: "checks" }, S.einheiten[einzeln.id].filter((E) => nrs.includes(E.nr)).map((E) => {
@@ -515,8 +516,7 @@ function viewUeben(p) {
         } }), h("span", null, h("span", { class: "mono" }, pad(E.nr)), " ", E.titel));
       })) : null,
       seg([["mix", "Gemischt"], ["karten", "Karten"], ["aufgaben", "Aufgaben"]], w.art, "art", "Art"),
-      seg([[10, "10"], [20, "20"], [30, "30"]], w.anzahl, "anzahl", "Anzahl")),
-    knopf(ids.length ? "Starten · " + ids.length + (w.art === "karten" ? " Karten" : " Schritte") : "Nichts ausgewählt", () => starteLektion({ pid: p.id, titel: "Frei üben", art: "ueben", schritte: ids.map((id) => schritt(id)), unter: p.kurz }), "ueben-start", "gross breit", { disabled: !ids.length })];
+      seg([[10, "10"], [20, "20"], [30, "30"]], w.anzahl, "anzahl", "Anzahl"))];
 }
 
 /* ---------- Test starten ---------- */

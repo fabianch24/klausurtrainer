@@ -60,7 +60,7 @@ UEBER_VL = re.compile(r"\b" + _VL + r"\b[^.?!]{0,50}\b(?:aufbau|aufgebaut|gliede
                       r"|\b(?:aufbau|gliederung|ablauf|methodische vorgehen|handzeichen)\b[^.?!]{0,50}\b(?:der|dieser|in der) " + _VL, re.I)
 FOLIE_IM_TEXT = re.compile(r"\s*\((?:Folien?|F\.?)\s*\d+(?:\s*[–-]\s*\d+)?\)|\s+(?:laut|auf|siehe)\s+(?:der\s+)?Folie\s*\d+\b", re.I)
 FRAGEFELDER = ("frage", "vorne", "text", "antworten", "schritte", "paar")
-OHNE = {"sb2-v5-k09", "sb1-v6-r01"}  # Karte zu den Handzeichen der Vorlesung, Phasen des Planspiels in der Sitzung
+OHNE = {"sb2-v5-k09", "sb2-v5-a05", "sb1-v6-r01"}  # Karte und Aussage zu den Handzeichen der Vorlesung, Phasen des Planspiels in der Sitzung
 # Gemeinsam lernen (ab 5.59): Aufgaben, die jemand gemeldet hat und die die Prüfung an den Folien als falsch bestätigt hat (werkzeug/lernen)
 try:
     OHNE |= set(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "material", "ki-lernen.json"), encoding="utf-8")).get("aus", []))

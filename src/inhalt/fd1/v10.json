@@ -189,7 +189,7 @@
    "frage": "Welches bildungspolitische Ziel verfolgten die sozialdemokratischen Reformversuche in Deutschland ab 1969 laut den Folien?",
    "antworten": [
     "Das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln.",
-    "Die Einführung von rein Leistungsorientierten DEI-Maßnahmen im Grundschulbereich.",
+    "Die Einführung von rein leistungsorientierten DEI-Maßnahmen im Grundschulbereich.",
     "Die vollständige Entkopplung von Sprachförderung und Regelschulunterricht.",
     "Die Durchsetzung der UN-Behindertenrechtskonvention im tertiären Bildungsbereich."
    ],
@@ -511,7 +511,7 @@
   {
    "id": "fd1-v10-a10",
    "vl": 10,
-   "text": "Die Arbeiterbildungsvereine und Sufragetten kämpften im 19. und frühen 20. Jahrhundert für Frauenrechte auf Bildung.",
+   "text": "Arbeiterbildungsvereine und Suffragetten kämpften im 19. und frühen 20. Jahrhundert für Rechte auf Bildung, die Suffragetten besonders für Frauen.",
    "wahr": true,
    "erklaerung": "Dies wird auf Folie 4 als historischer Ausgangspunkt des Kampfes für Teilhabe genannt.",
    "folie": 4
@@ -523,11 +523,12 @@
    "vl": 10,
    "frage": "In welcher chronologischen Reihenfolge entwickelten sich die historischen Etappen des Kampfes für kulturelle Teilhabe?",
    "schritte": [
-    "Arbeiterbildungsvereine und Sufragetten-Kampf im 19./frühen 20. Jh.",
-    "Bürgerrechtsbewegung in US und sozialdemokratische Bildungssystemreformen (1969ff.)",
+    "Arbeiterbildungsvereine und Suffragetten (19. und frühes 20. Jahrhundert)",
+    "Schwarze Bürgerrechtsbewegung in den USA (1950er und 1960er Jahre)",
     "1968er-Bewegung mit „Klassikersturz“ und Hinwendung zur Populärkultur",
-    "UN-Behindertenrechtskonvention (2006/2009) im 21. Jh.",
-    "Neue Welle dekonstruktiver/postkolonialer Kulturkritik in den 2010ern"
+    "Sozialdemokratische Bildungsreformen (ab 1969)",
+    "UN-Behindertenrechtskonvention (2006, in Deutschland 2009)",
+    "Neue Welle dekonstruktiver und postkolonialer Kulturkritik (2010er Jahre)"
    ],
    "erklaerung": "Diese Reihenfolge bildet die historische Chronologie auf Folie 4 exakt ab.",
    "folie": 4
