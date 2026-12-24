@@ -461,6 +461,7 @@ function viewRecap(p, m, nr, danach) {
   if (!v || !v.recap) return viewPruefung(p);
   const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(folienBildMoeglich(v) && S.opt.mitlesen);
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
+  const kurz = danach ? 0 : kurzIds(E).length;
   return [zurueck("Vorlesung " + nr, () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
     h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folie für Folie" : "Überblick")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
@@ -472,7 +473,8 @@ function viewRecap(p, m, nr, danach) {
     folienweise ? folienBlatt(p, m.id, nr, v) : notizFlaeche(m.id, nr, h("article", { class: "blatt recap-text " + fachKlasse(p) }, md(folienAusschreiben(v.recap))), ""),
     v.datei ? h("p", { class: "mini leiser", style: "overflow-wrap:anywhere" }, ["Quelle: " + v.datei.split("/").pop().replace(/_/g, "_\u200b"), v.datum ? "Vorlesung vom " + v.datum : null, v.moodle ? "auf Moodle: " + v.moodle : null].filter(Boolean).join(" · ")) : null,
     recapNachbarn(p, m, nr, "-unten"),
-    knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", "gross breit"),
+    kurz >= 3 ? knopf([ic("ziel"), "Kurz prüfen · " + kurz + " Fragen"], () => kurzPruefen(p, E), "kurz-pruefen", "gross breit") : null,
+    knopf(danach ? "Verstanden, weiter zu den Fragen" : gelesen ? "Zurück zum Lernpfad" : ["Verstanden", h("span", { class: "marker" }, "+" + XP.recap + " XP")], () => recapGelesen(p, E, danach), "gelesen", kurz >= 3 ? "zweit breit" : "gross breit"),
     kiSichtbar() ? knopf([ic("chat"), "Dazu abfragen lassen"], () => kiUeben(p, m.id, nr), "ki-recap", "zweit breit") : null];
 }
 

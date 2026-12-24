@@ -230,13 +230,22 @@ function sammleStempel() {
   for (const id of ["frueh", "nacht"]) if (S.profil.abz[id] === 0) { S.profil.abz[id] = jetzt(); neu.push(STEMPEL.find((x) => x.id === id)); }
   return [...neu, ...pruefeStempel(false)];
 }
-function recapGelesen(p, E, danach) {
+function recapMerken(E) {
   const key = lektKey(E.mid, E.nr, "ue");
   if (!S.prog.lekt[key]) {
     S.prog.lekt[key] = { t: jetzt(), p: 100 };
     buche(XP.recap); questPruefen(); pruefeStempel(false);
     speichern([E.mid], false, true); toast("+" + XP.recap + " XP · Überblick gelesen");
   }
+}
+// Ab 7.6: direkt nach der Zusammenfassung abrufen (Nachlesen allein hält schlecht). Höchstens 5 Fragen der Vorlesung, ohne Karten; Falsches und Neues zuerst.
+const kurzIds = (E) => priorisiere(ungemeldet([...E.fragen, ...E.aussagen])).slice(0, 5);
+function kurzPruefen(p, E) {
+  recapMerken(E);
+  starteLektion({ pid: p.id, titel: "Kurz prüfen", art: "kurz", schritte: kurzIds(E).map((id) => schritt(id)), unter: "Vorlesung " + E.nr + " · " + E.titel });
+}
+function recapGelesen(p, E, danach) {
+  recapMerken(E);
   const l = danach && E.lektionen.find((x) => x.lid === danach);
   if (l) return startePfadLektion(p, E, l, true);
   geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr });
