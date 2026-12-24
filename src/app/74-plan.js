@@ -150,7 +150,7 @@ function sucheTreffer(q, pid) {
   }
   return treffer.sort((a, b) => a.rang - b.rang).slice(0, 60);
 }
-const SUCH_ART = { ueberblick: "Überblick", k: "Karte", f: "Aufgabe", a: "Aussage", r: "Reihenfolge" };
+const SUCH_ART = { ueberblick: "Zusammenfassung", k: "Karte", f: "Aufgabe", a: "Aussage", r: "Reihenfolge" };
 const sucheAnzeige = (x) => String(x || "").replace(/\s+/g, " ");
 // Treffer markieren: jedes Zeichen einzeln normalisieren (ä wird ae), damit die Stellen im Originaltext stimmen
 function markiereText(text, q) {
@@ -181,7 +181,7 @@ function viewSuche() {
         offen ? null : h("span", { class: "klein leise such-vorschau" }, markiereText(kurz.length > 140 ? kurz.slice(0, 140) + " …" : kurz, Q.q))),
       offen ? h("div", { class: "such-mehr stapel" }, h("p", { class: "klein" }, markiereText(kurz, Q.q)),
         h("div", { class: "aktionen-zeile" },
-          knopf([ic("buch"), "Zum Überblick"], () => geh("recap", { pid: t.p.id, mid: t.m.id, nr: t.vl }), "treffer-recap", "klein zweit"),
+          knopf([ic("buch"), "Zur Zusammenfassung"], () => geh("recap", { pid: t.p.id, mid: t.m.id, nr: t.vl }), "treffer-recap", "klein zweit"),
           t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · Vorlesung " + t.vl, schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
   });
   return [

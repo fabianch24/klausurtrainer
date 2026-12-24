@@ -19,7 +19,7 @@ function lektuereBlock(v, offen) {
   if (!(v.lektuere && v.lektuere.length)) return null;
   return h("details", { class: "lz-einfach lz-lektuere", open: !!offen, "data-k": "lektuere" }, h("summary", null, "Lektüre bis zur nächsten Sitzung (" + v.lektuere.length + " " + (v.lektuere.length === 1 ? "Text" : "Texte") + ", KI-Zusammenfassung)"),
     h("p", { class: "mini leiser" }, "Von der KI zusammengefasst, nicht geprüft. Zum einmaligen Durchlesen; der Originaltext bleibt maßgeblich."),
-    h("div", { class: "lz-einfachliste" }, v.lektuere.map((t) => h("details", { class: "lz-lekt-text", open: !!offen, "data-k": "lektuere-text" }, h("summary", null, t.titel),
+    h("div", { class: "lz-einfachliste" }, v.lektuere.map((t) => h("details", { class: "lz-lekt-text", open: true, "data-k": "lektuere-text" }, h("summary", null, t.titel),
       h("p", { class: "mini leiser" }, t.quelle + (t.seiten ? " (" + t.seiten + ")" : "")),
       inline(t.kern, "p"),
       t.abschnitte.map((a) => h("section", { class: "lz-einfach-teil" }, h("h3", null, a.titel), h("ul", null, a.punkte.map((q) => inline(q, "li"))))),
@@ -78,7 +78,7 @@ function viewLernzettel(p) {
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
   if (luecken.length) einzeln.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
-    h("p", { class: "klein" }, "Zu diesen Vorlesungen gibt es noch keinen Überblick in der App. Sie fehlen hier:"),
+    h("p", { class: "klein" }, "Zu diesen Vorlesungen gibt es noch keine Zusammenfassung in der App. Sie fehlen hier:"),
     h("ul", { class: "klein" }, luecken.map(([m, v]) => h("li", null, (teile.length > 1 ? teilName(m, true) + " · " : "") + "Vorlesung " + v.nr + ": " + v.titel)))));
   out.push(h("details", { class: "lz-alle", open: !hatSemester, "data-k": "lz-alle" },
     h("summary", null, hatSemester ? "Alles im Einzelnen, Vorlesung für Vorlesung (zum Nachschlagen)" : "Alles im Einzelnen, Vorlesung für Vorlesung"), h("div", { class: "stapel" }, einzeln)));

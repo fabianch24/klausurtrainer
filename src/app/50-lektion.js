@@ -235,7 +235,7 @@ function recapMerken(E) {
   if (!S.prog.lekt[key]) {
     S.prog.lekt[key] = { t: jetzt(), p: 100 };
     buche(XP.recap); questPruefen(); pruefeStempel(false);
-    speichern([E.mid], false, true); toast("+" + XP.recap + " XP · Überblick gelesen");
+    speichern([E.mid], false, true); toast("+" + XP.recap + " XP · Zusammenfassung gelesen");
   }
 }
 // Ab 7.6: direkt nach der Zusammenfassung abrufen (Nachlesen allein hält schlecht). Höchstens 5 Fragen der Vorlesung, ohne Karten; Falsches und Neues zuerst.

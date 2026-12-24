@@ -120,7 +120,7 @@ function baueEinheit(m, v) {
   const F = reihe(stuecke(fs, 6, 3), "f", "fragen", "Anwenden");
   const A = reihe(stuecke(as, 8, 4), "a", "wf", "Wahr oder falsch");
   const L = [];
-  if (v.recap) L.push({ lid: "ue", typ: "recap", titel: "Überblick", ids: [] });
+  if (v.recap) L.push({ lid: "ue", typ: "recap", titel: "Zusammenfassung", ids: [] });
   for (let i = 0; i < Math.max(K.length, F.length, A.length); i++) { if (K[i]) L.push(K[i]); if (F[i]) L.push(F[i]); if (A[i]) L.push(A[i]); }
   if (fs.length + as.length >= 6) L.push({ lid: "x", typ: "abschluss", titel: "Abschluss", ids: [...fs, ...as] });
   return { mid: m.id, nr: v.nr, titel: v.titel, v, lektionen: L, karten: ks, fragen: fs, aussagen: as };
