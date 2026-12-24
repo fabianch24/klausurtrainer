@@ -1,0 +1,68 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v4-zf01",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Pflichttext Gold 2018: Welche Aufteilung von Lesestrategien nimmt Gold vor?",
+   "antworten": [
+    "kognitive, metakognitive und Stützstrategien",
+    "direkte, indirekte und lexikalische Strategien",
+    "hierarchieniedere, mittlere und hohe Ebenen",
+    "familiale, schulische und Peer-Strategien"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kognitiv: organisieren, elaborieren, wiederholen. Metakognitiv: planen, überwachen, regulieren.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v4-zf02",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Pflichttext Willingham und Lovette 2014: Was folgern Willingham und Lovette für den Unterricht?",
+   "antworten": [
+    "Strategien kurz zeigen, mehr Zeit für Wissen und Wortschatz",
+    "Strategien möglichst lange und oft trainieren",
+    "Auf Wortschatzarbeit zugunsten der Strategien verzichten",
+    "Nur das Dekodieren üben, Verstehen kommt von selbst"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Strategien sind schnell gelernt, langes Üben bringt keinen Zusatznutzen.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v4-zf03",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Was bezeichnet „Lesbarkeit“?",
+   "antworten": [
+    "sprachliche Oberflächenmerkmale, die flüssiges Lesen erleichtern oder erschweren",
+    "die Fähigkeit eines Kindes, einen Text fehlerfrei und betont vorzulesen",
+    "die Deutungsoffenheit literarischer Texte, die mehrere Lesarten erlauben",
+    "die Motivation, ein Buch zu Ende zu lesen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Dazu gehören Typografie, Wortlänge, Satzlänge und Worthäufigkeit.",
+   "folie": 24
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v4-za01",
+   "vl": 4,
+   "text": "Pflichttext Gold 2018: Reziprokes Lehren übt vier Lesestrategien in Rollen.",
+   "wahr": true,
+   "erklaerung": "Nach Palincsar und Brown (1984).",
+   "folie": 32
+  }
+ ]
+}

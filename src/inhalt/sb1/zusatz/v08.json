@@ -1,0 +1,24 @@
+{
+ "fragen": [
+  {
+   "id": "sb1-v8-zf01",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Was ist Feedback nach Lipowsky (2015)?",
+   "antworten": [
+    "Jede Rückmeldung zu Leistung oder Verständnis, auch von Mitschülern oder Medien",
+    "Nur die Note, die die Lehrkraft am Ende eines Schuljahres im Zeugnis einträgt",
+    "Nur mündliches Lob direkt nach einer richtigen Antwort",
+    "Ausschließlich die schriftliche Rückmeldung der Lehrkraft an die ganze Klasse",
+    "Die Bewertung des Unterrichts durch die Kinder"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Feedback kann von Lehrperson, Mitschüler, Schüler selbst oder Medium kommen und fördert Lernen stark.",
+   "folie": 71
+  }
+ ],
+ "aussagen": []
+}

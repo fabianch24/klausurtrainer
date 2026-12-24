@@ -1,0 +1,109 @@
+{
+ "fragen": [
+  {
+   "id": "sb1-v10-zf01",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Methode nennt die Vorlesung als Beispiel für den Basisfaktor „direkte Interaktion“?",
+   "antworten": [
+    "Das Leseband, ein Lautlesetandem",
+    "Die Stillarbeit mit einem gestuften Arbeitsblatt",
+    "Den Lehrkraftvortrag mit kurzen Nachfragen",
+    "Das Einzellernen mit Lernkartei",
+    "Die Klassenarbeit mit Rückgabe"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kooperatives Lernen lebt von Austausch: Erklären, Fragen und Feedback, unterstützt durch wechselnde Rollen.",
+   "folie": 26
+  },
+  {
+   "id": "sb1-v10-zf02",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Frau Demir lässt jede Gruppe nach der Arbeit mit Leitfragen besprechen, was gut lief und was sie ändern will. Welcher Faktor kooperativen Lernens ist das?",
+   "antworten": [
+    "Reflexion und Prozessbewertung",
+    "Positive Interdependenz",
+    "Individuelle Verantwortlichkeit",
+    "Direkte Interaktion",
+    "Gruppenbelohnung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zuerst reflektiert die Gruppe im geschützten Rahmen, gegebenenfalls danach die Klasse.",
+   "folie": 28
+  },
+  {
+   "id": "sb1-v10-zf03",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welches ist nach der Vorlesung ein kognitiver (nicht motivationaler) Vorteil von Gruppenarbeit?",
+   "antworten": [
+    "Erklären und Fragen stellen regt zur Elaboration an",
+    "Mehr soziale Eingebundenheit in der Klasse",
+    "Belohnung für die ganze Gruppe",
+    "Wettbewerb zwischen den einzelnen Gruppen",
+    "Zusammensein mit Gleichaltrigen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Kognitiv: Konflikte, Diskurs, Perspektivenwechsel, Elaboration. Die anderen sind motivational.",
+   "folie": 13
+  },
+  {
+   "id": "sb1-v10-zf04",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Grundannahme begründet individualisierende Methoden?",
+   "antworten": [
+    "Viel Selbstbestimmung unterstützt Motivation und Auseinandersetzung mit Inhalten",
+    "Alle Kinder lernen am besten, wenn sie im gleichen Tempo und am gleichen Stoff arbeiten",
+    "Lernen gelingt vor allem durch enge Lenkung",
+    "Hilfe der Lehrkraft ist dabei nicht vorgesehen",
+    "Wiederholen im Chor festigt das Wissen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Reformpädagogisch (Montessori, Dewey) und sozial-konstruktivistisch begründet; Begleitung durch die Lehrkraft gehört dazu.",
+   "folie": 42
+  },
+  {
+   "id": "sb1-v10-zf05",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was kennzeichnet Freiarbeit nach Wallrabenstein (1991)?",
+   "antworten": [
+    "Kinder wählen aus einem Angebot selbst Aktivitäten und folgen ihren Lernbedürfnissen",
+    "Alle bearbeiten zur gleichen Zeit dieselbe Aufgabe und vergleichen danach die Lösungen",
+    "Die Lehrkraft legt jede Aktivität einzeln fest",
+    "Die Gruppe verteilt feste Rollen für ein Puzzle und erklärt sich gegenseitig die Teile",
+    "Es gibt nur Pflichtaufgaben ohne Auswahl"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Freie Arbeit ist ein Leitbegriff der Reformpädagogik.",
+   "folie": 59
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb1-v10-za01",
+   "vl": 10,
+   "text": "Kooperatives Lernen ist gut erforscht und wirkt positiv auf Fachwissen, Einstellungen und Motivation, wenn es angemessen umgesetzt wird.",
+   "wahr": true,
+   "erklaerung": "Die Wirkung hängt von der Umsetzung ab.",
+   "folie": 37
+  }
+ ]
+}

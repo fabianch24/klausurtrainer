@@ -1,0 +1,68 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v3-zf01",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Pflichttext Gold 2018: Welche Merkmale gehören nach Gold zur Leseflüssigkeit?",
+   "antworten": [
+    "fehlerfrei, automatisiert, schnell, betont und segmentiert",
+    "leise, langsam, wortweise und mit dem Finger unter der Zeile",
+    "interpretierend, kritisch, kreativ und mit eigener Deutung",
+    "lautlos, allein, ohne Pausen, ohne Korrektur"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Leseflüssigkeit ist die Brücke zwischen Worterkennung und Textverstehen.",
+   "folie": 30
+  },
+  {
+   "id": "fd1-v3-zf02",
+   "vl": 3,
+   "stufe": 3,
+   "frage": "Pflichttext Gold 2018: Frau Aydin lässt die Klasse reihum je einen Satz vorlesen. Wie bewertet die Forschung nach Gold dieses Verfahren?",
+   "antworten": [
+    "als unwirksam: wenig Wiederholung und sozialer Druck",
+    "als besonders wirksames Verfahren unter den Lautleseverfahren",
+    "als beste Methode, um den Förderbedarf jedes Kindes zu erkennen",
+    "als Ersatz für Lautlesetandems"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Wirksam sind Lautleseverfahren mit Lenkung, Korrektur und wiederholtem Lesen, etwa Tandems.",
+   "folie": 30
+  },
+  {
+   "id": "fd1-v3-zf03",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Pflichttext Gold 2018: Ab welchen Werten spricht man nach Gold vom Frustrationsniveau?",
+   "antworten": [
+    "unter 40 Wörtern pro Minute oder über 20 Prozent Fehler",
+    "über 100 Wörter pro Minute und über 95 Prozent richtig gelesen",
+    "genau 100 Wörter pro Minute",
+    "unter 150 Wörtern pro Minute oder über 5 Prozent Fehler"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Unabhängigkeitsniveau liegt dagegen über 100 Wörtern pro Minute mit über 95 Prozent richtig.",
+   "folie": 30
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v3-za01",
+   "vl": 3,
+   "text": "Pflichttext Gold 2018: Leseschwache Kinder profitieren vom stillen Viellesen ohne Anleitung besonders stark.",
+   "wahr": false,
+   "erklaerung": "Sie profitieren kaum. Lautleseverfahren helfen mehr.",
+   "folie": 30
+  }
+ ]
+}

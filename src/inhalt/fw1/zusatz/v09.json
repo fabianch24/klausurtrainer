@@ -1,0 +1,259 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v9-zf01",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Bei welchen Sätzen ist der falsche Kasus der Grund für die Ungrammatikalität? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "*Der Bauer gefällt den Traktor.",
+    "*Der Traktor repariert dem Bauern.",
+    "*Der Bauer repariert des alten Traktors.",
+    "??? Der Traktor repariert den Bauern.",
+    "??? Der Traktor gedenkt des Bauern."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "reparieren verlangt Akkusativ, gefallen Dativ, gedenken Genitiv. Bei den ??? -Sätzen stimmt der Kasus, aber die thematische Rolle passt nicht.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-spr-v9-zf02",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "„Der Bund der Steuerzahler veröffentlicht sein Schwarzbuch.“ Kreuzen Sie alle zutreffenden Aussagen an.",
+   "antworten": [
+    "„Der Bund der Steuerzahler“ ist Subjekt",
+    "„der Steuerzahler“ ist Attribut",
+    "„sein Schwarzbuch“ ist Objekt",
+    "„der Steuerzahler“ ist ein zweites Subjekt",
+    "„veröffentlicht“ ist Adverbial"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Das Attribut steckt innerhalb des Subjekts.",
+   "folie": 28
+  },
+  {
+   "id": "fw1-spr-v9-zf03",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "„Der hier kaum bekannte Mann aus London hustet wegen eines Virusinfekts.“ Welche Teile sind Attribute? Kreuzen Sie alle an.",
+   "antworten": [
+    "hier kaum bekannte",
+    "aus London",
+    "wegen eines Virusinfekts",
+    "hustet",
+    "der Mann"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "„wegen eines Virusinfekts“ ist adverbial (Grund). Die Attribute beschreiben den Mann näher.",
+   "folie": 29
+  },
+  {
+   "id": "fw1-spr-v9-zf04",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Zuordnung von Nebensatz und Funktion stimmt? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Dass Kim gewonnen hat, freut mich. → Subjektsatz",
+    "Wenn Toni Witze erzählt, lache ich. → Adverbialsatz",
+    "Die Frage, ob Mika Tee trinkt, beschäftigt mich. → Attributsatz",
+    "Dass Luca abgesagt hat, bedaure ich. → Subjektsatz",
+    "Dass Kim gewonnen hat, freut mich. → Objektsatz"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Bei „bedaure ich“ ist der dass-Satz Objekt (wen oder was bedaure ich?), bei „freut mich“ ist er Subjekt.",
+   "folie": 31
+  },
+  {
+   "id": "fw1-spr-v9-zf05",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Kreuzen Sie alle zutreffenden Aussagen zu Parataxe und Hypotaxe an.",
+   "antworten": [
+    "„Ich gehe ins Kino, das macht Spaß“ ist eine Parataxe ohne Konjunktion",
+    "„Ich gehe ins Kino und danach gehe ich ins Bett“ ist eine syndetische Parataxe",
+    "„Ich gehe ins Kino, weil ich den Film sehen will“ ist eine Hypotaxe",
+    "Eine Parataxe besteht aus Haupt- und Nebensatz",
+    "Asyndetisch heißt: mit Konjunktion verbunden"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Parataxe: gleichberechtigte Hauptsätze. Hypotaxe: ein abhängiger Nebensatz.",
+   "folie": 33
+  },
+  {
+   "id": "fw1-spr-v9-zf06",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Sätze sind nach der Vorlesung ungrammatisch? Kreuzen Sie alle an.",
+   "antworten": [
+    "Frau Schulz nach Florenz wird im Sommer reisen.",
+    "Im Sommer reisen wird Frau Schulz nach Florenz.",
+    "Nach Florenz wird Frau Schulz im Sommer reisen.",
+    "Reisen wird Frau Schulz im Sommer nach Florenz.",
+    "Im Sommer wird Frau Schulz nach Florenz reisen."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Vor dem finiten Verb darf im Aussagesatz nur eine Konstituente stehen.",
+   "folie": 44
+  },
+  {
+   "id": "fw1-spr-v9-zf07",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Kreuzen Sie alle zutreffenden Aussagen zum Nachfeld an.",
+   "antworten": [
+    "Es wird oft durch Komplement- und Relativsätze gefüllt",
+    "Es steht hinter der rechten Satzklammer",
+    "Solche Sätze sind im Mittelfeld möglich, dort aber markiert",
+    "Es muss in jedem Satz besetzt sein",
+    "Es enthält das finite Verb"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Vergleiche „??Marianne hat gestern, dass Peter ein Buch gekauft hat, behauptet“ mit der Variante mit Nachfeld.",
+   "folie": 55
+  },
+  {
+   "id": "fw1-spr-v9-zf08",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Verbstellung zeigen diese Ausrufe? Kreuzen Sie alle richtigen Zuordnungen an.",
+   "antworten": [
+    "War das ein schöner Urlaub! → Verberststellung",
+    "Endlich zuhören soll die Bande! → Verbzweitstellung",
+    "Immer hübsch die Ohren gespitzt! → Verbendstellung",
+    "War das ein schöner Urlaub! → Verbzweitstellung",
+    "Immer hübsch die Ohren gespitzt! → Verberststellung"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Ausrufe kommen mit allen drei Verbstellungen vor.",
+   "folie": 60
+  },
+  {
+   "id": "fw1-spr-v9-zf09",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Kreuzen Sie alle zutreffenden Aussagen zu den Drach’schen Regeln an.",
+   "antworten": [
+    "Zugrunde liegt die Verbendstellung",
+    "Die Finitumvoranstellung verschiebt das finite Verb in die linke Satzklammer",
+    "Die Topikalisierung stellt eine Konstituente ins Vorfeld",
+    "Zugrunde liegt die Verberststellung",
+    "Die Topikalisierung verschiebt das finite Verb ins Vorfeld"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Vom Nebensatz aus: erst Finitumvoranstellung, dann Topikalisierung.",
+   "folie": 64
+  },
+  {
+   "id": "fw1-spr-v9-zf10",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "„Wenn ich doch nur mehr Geld hätte!“ und „Hätte ich doch nur mehr Geld!“ Kreuzen Sie alle zutreffenden Aussagen an.",
+   "antworten": [
+    "Im ersten Satz besetzt „wenn“ die linke Satzklammer",
+    "Im ersten Satz steht „hätte“ in der rechten Satzklammer",
+    "Im zweiten Satz steht „hätte“ in der linken Satzklammer",
+    "In beiden Sätzen steht „hätte“ in der rechten Satzklammer",
+    "Im zweiten Satz steht „ich“ im Vorfeld"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Konjunktion und finites Verb sind komplementär verteilt: Wo die Konjunktion steht, kann das finite Verb nicht stehen.",
+   "folie": 58
+  },
+  {
+   "id": "fw1-spr-v9-zf11",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Aus „(dass) Maria Spanisch lernt“ soll mit den Drach’schen Regeln „Spanisch lernt Maria“ werden. Was passiert? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„lernt“ rückt in die linke Satzklammer",
+    "„Spanisch“ rückt ins Vorfeld",
+    "„Maria“ bleibt im Mittelfeld",
+    "„Maria“ rückt ins Vorfeld",
+    "„lernt“ bleibt in der rechten Satzklammer"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Schritt 1 Finitumvoranstellung, Schritt 2 Topikalisierung von „Spanisch“.",
+   "folie": 65
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-spr-v9-za01",
+   "vl": 9,
+   "text": "Im deutschen Hauptsatz können Teile des Verbalkomplexes getrennt voneinander stehen.",
+   "wahr": true,
+   "erklaerung": "Zum Beispiel „reist … ab“: Das nennt man diskontinuierlich.",
+   "folie": 43
+  },
+  {
+   "id": "fw1-spr-v9-za02",
+   "vl": 9,
+   "text": "Für viele syntaktische Tests im Deutschen werden Nebensätze herangezogen.",
+   "wahr": true,
+   "erklaerung": "Deutsch hat eine gemischte Verbstellung (V2 und Verbend), Nebensätze gelten dabei als Testgrundlage.",
+   "folie": 47
+  },
+  {
+   "id": "fw1-spr-v9-za03",
+   "vl": 9,
+   "text": "Das Feldermodell darf man nur auf den ganzen Satz anwenden, nicht auf eingebettete Sätze.",
+   "wahr": false,
+   "erklaerung": "Eingebettete Sätze können jeweils noch einmal analysiert werden.",
+   "folie": 56
+  }
+ ]
+}

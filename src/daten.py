@@ -130,6 +130,15 @@ def modul(kz):
                 raise SystemExit(f"{pfad}: Frist ohne Text, Datum (JJJJ-MM-TT) oder Folie: {t}")
             m["fristen"].append({"id": f'{kz}-v{nr}-{t["datum"]}-f{t["folie"]}', "fach": FRIST_FACH.get(kz, "Sonstiges"), "vl": nr, "folie": str(t["folie"]),
                                  "was": t["was"].strip(), "datum": t["datum"], **({"uhrzeit": t["uhrzeit"]} if t.get("uhrzeit") else {})})
+    # Zusätze (ab 7.5): Aufgaben zu Lücken, src/inhalt/<kz>/zusatz/vNN.json. Eigene Dateien, damit sie bleiben, wenn die Automatik eine Vorlesung neu baut.
+    for pfad in sorted(glob.glob(os.path.join(ordner, "zusatz", "v[0-9][0-9].json"))):
+        nr = int(os.path.basename(pfad)[1:3])
+        if nr in vls:
+            jz = json.load(open(pfad, encoding="utf-8"))
+            # Baut die Automatik die Vorlesung neu (andere Folienzahl), fallen Zusätze mit nicht mehr vorhandenen Folien weg, statt die Prüfung rot zu machen
+            passt = lambda d: all(int(z) <= (vls[nr].get("folien") or 10 ** 6) for z in re.findall(r"\d+", str(d.get("folie", ""))))
+            for art in ("fragen", "karten", "aussagen", "reihen"):
+                m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in filter(None, map(stoff, filter(passt, jz.get(art, []))))]
     # Folie für Folie (ab 5.56, werkzeug/vorlesung/mitlesen.mjs): gilt für automatische und von Hand geschriebene Einheiten
     for pfad in sorted(glob.glob(os.path.join(ordner, "mitlesen", "v[0-9][0-9].json"))):
         nr = int(os.path.basename(pfad)[1:3])

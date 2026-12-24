@@ -1,0 +1,41 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v5-zf01",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Pflichttext Pieper 2019: Welche Instanzen prägen nach Pieper die Lesesozialisation vor allem?",
+   "antworten": [
+    "Familie, Schule und Peers",
+    "Verlage, Bibliotheken und Buchhandel",
+    "Medienaufsicht, Politik und Verbände",
+    "Tests, Noten und Lehrpläne"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Familie ist die erste Instanz, Peers werden mit dem Alter wichtiger.",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v5-zf02",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Pflichttext Rosebrock und Scherf 2019: Eine Klasse sammelt in Antolin Punkte für jedes gelesene Buch. Was zeigen Studien zu solchen Vielleseverfahren?",
+   "antworten": [
+    "kaum Verbesserung bei Leseflüssigkeit oder Motivation",
+    "deutliche Gewinne bei Leseflüssigkeit und Motivation",
+    "Erfolge nur bei schwachen Leserinnen und Lesern",
+    "sie ersetzen Lautleseverfahren vollständig"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Rosebrock et al. (2010). Nach dem Erwartungs-Wert-Modell braucht Motivation Zutrauen und Wert.",
+   "folie": 24
+  }
+ ],
+ "aussagen": []
+}

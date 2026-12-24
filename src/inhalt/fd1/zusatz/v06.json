@@ -1,0 +1,32 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v6-zf01",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Pflichttext Freudenberg 2014: Was meint Freudenberg mit „Stolperkompetenz“?",
+   "antworten": [
+    "Irritationen beim Lesen bemerken und aushalten, statt sie schnell zu glätten",
+    "schwierige Wörter schnell überlesen und ohne Stocken weitermachen",
+    "Lesefehler beim Vorlesen selbst korrigieren",
+    "für jeden literarischen Text eine einzige richtige Deutung finden"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Ziel ist Ambiguitätstoleranz: Mehrdeutigkeit aushalten.",
+   "folie": 35
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v6-za01",
+   "vl": 6,
+   "text": "Pflichttext Spinner 2007: Unvorbereitetes Reihumlesen fördert nach Spinner das literarische Hören besonders gut.",
+   "wahr": false,
+   "erklaerung": "Es stört das Hören.",
+   "folie": 35
+  }
+ ]
+}

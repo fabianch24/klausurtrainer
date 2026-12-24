@@ -1,0 +1,85 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v8-zf01",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Kreuzen Sie alle zutreffenden Aussagen zur Wortstellung an.",
+   "antworten": [
+    "„Kim beobachtet Luca und Alex“ und „Luca beobachtet Kim und Alex“ bedeuten Verschiedenes",
+    "„Die Schülerin hat der Lehrer gelobt“ kann dasselbe heißen wie „Der Lehrer hat die Schülerin gelobt“",
+    "„*Manu gerne trinkt Kaffee“ ist ungrammatisch",
+    "Im Deutschen ist jede Wortreihenfolge grammatisch",
+    "Eine andere Wortstellung ändert immer die Bedeutung"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Reihenfolge beeinflusst oft, aber nicht immer die Bedeutung. Und nicht jede Reihenfolge ergibt einen Satz.",
+   "folie": 18
+  },
+  {
+   "id": "fw1-spr-v8-zf02",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Zuordnung stimmt bei „Kim liebt Alex und Manu“? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Kim ist Subjekt",
+    "liebt ist Prädikat",
+    "Alex und Manu ist (Akkusativ-)Objekt",
+    "Manu ist Subjekt",
+    "liebt Alex ist Adverbial"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Mehrere Wörter wie „Alex und Manu“ können zusammen eine syntaktische Funktion haben.",
+   "folie": 20
+  },
+  {
+   "id": "fw1-spr-v8-zf03",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "„Er hat den Sekt, den du haben wolltest, nicht bekommen.“ → „Er hat den Sekt nicht bekommen, den du haben wolltest.“ Was trifft zu? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Das ist eine Verschiebeprobe (Permutation)",
+    "Was verschoben werden kann, hat Konstituentenstatus",
+    "Der Relativsatz „den du haben wolltest“ wird verschoben",
+    "Das ist eine Ersatzprobe",
+    "„Sekt nicht“ wird als Konstituente nachgewiesen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Verschiebbare Wortfolgen sind Konstituenten.",
+   "folie": 35
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-spr-v8-za01",
+   "vl": 8,
+   "text": "Im Strukturbaum der Vorlesung gilt das Verb als Kopf, der seine Eigenschaften auf die Verbalphrase überträgt.",
+   "wahr": true,
+   "erklaerung": "Am Beispiel „Ute rennt“: Das Verb projiziert seine Eigenschaften auf die VP.",
+   "folie": 51
+  },
+  {
+   "id": "fw1-spr-v8-za02",
+   "vl": 8,
+   "text": "Gleichartige Wortfolgen haben immer dieselbe syntaktische Funktion.",
+   "wahr": false,
+   "erklaerung": "Die Vorlesung betont das Gegenteil: Gleiche Abfolgen können unterschiedlichen Status haben.",
+   "folie": 19
+  }
+ ]
+}

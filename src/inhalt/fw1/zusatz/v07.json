@@ -1,0 +1,106 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v7-zf01",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Bei welchen Ableitungen ändert sich die Wortart nicht? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "kaufen – verkaufen",
+    "Busch – Gebüsch",
+    "Frau – Frauchen",
+    "Gesetz – gesetzlich",
+    "zerstören – Zerstörung"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Verkaufen bleibt Verb, Gebüsch und Frauchen bleiben Nomen. Gesetzlich wird Adjektiv, Zerstörung Nomen.",
+   "folie": 17
+  },
+  {
+   "id": "fw1-spr-v7-zf02",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Warum ist „*schlafbar“ nicht wohlgeformt, „erkennbar“ aber schon? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "-bar verbindet sich meist mit transitiven Verben",
+    "„schlafen“ hat kein Objekt, ist also intransitiv",
+    "Es ist eine syntaktische Beschränkung",
+    "-bar verbindet sich nur mit Nomen",
+    "Es ist ein Problem der Rechtschreibung"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Beschränkung liegt an den syntaktischen Eigenschaften der Basis. Die Vorlesung nennt Ausnahmen wie „brennbar“.",
+   "folie": 24
+  },
+  {
+   "id": "fw1-spr-v7-zf03",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Was trifft auf den Aufbau von „Zählbarkeit“ zu? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "zähl ist eine verbale Basis",
+    "-bar macht daraus ein Adjektiv",
+    "-keit ist der Kopf, deshalb ist das Wort ein Nomen",
+    "zähl ist der Kopf, deshalb ist das Wort ein Verb",
+    "-bar bestimmt die Wortart des ganzen Wortes"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Erst zähl + bar (Adjektiv), dann + keit (Nomen). Das letzte Suffix bestimmt die Wortart.",
+   "folie": 43
+  },
+  {
+   "id": "fw1-spr-v7-zf04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Beziehung zwischen den Teilen ist richtig beschrieben? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Goldkette: Kette aus Gold",
+    "Goldwaage: Waage zum Wiegen von Gold",
+    "Goldhändler: Händler, der mit Gold handelt",
+    "Goldwaage: Waage aus Gold",
+    "Goldesel: Esel aus Gold"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Bedeutung eines Kompositums folgt nicht aus einer festen Regel. Sie wird oft durch den Kontext festgelegt (Goldesel produziert Gold).",
+   "folie": 75
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-spr-v7-za01",
+   "vl": 7,
+   "text": "Derivationsaffixe lassen sich mit jedem beliebigen Stamm kombinieren.",
+   "wahr": false,
+   "erklaerung": "Es gelten unter anderem morphologische, phonologische, semantische und syntaktische Beschränkungen.",
+   "folie": 18
+  },
+  {
+   "id": "fw1-spr-v7-za02",
+   "vl": 7,
+   "text": "In „Wildschwein“ bestimmt der Kopf Wortart und Genus, der Kern die Bedeutung.",
+   "wahr": true,
+   "erklaerung": "Kopf: grammatische Eigenschaften. Kern: semantische Eigenschaften (eine Art Schwein).",
+   "folie": 60
+  }
+ ]
+}

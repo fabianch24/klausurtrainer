@@ -17,8 +17,9 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.5 (24.12.): Lücken im Lernstoff gefüllt (`src/inhalt/<kz>/zusatz/`, Feldermodell 50 Sätze). Lücken finden: Folien mit Text, auf die keine Aufgabe verweist. Noch nicht da: Semantik und Pragmatik (kommen ab Januar), Folien zu Literaturdidaktik V8.
 - 7.4 (24.12.): Fehlersuche durch die ganze App (Formeln, Stichpunkt-Karten, Überstand, Speicher, Vorlese-Beschriftungen). Werkzeuge dazu: werkzeug/rundgang.js, werkzeug/zufallsklicks.js.
-- **Live: 7.4 (24.12.2026), auf main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
+- **Live: 7.5 (24.12.2026), auf main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
 - 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen).
 - „Folie für Folie“ = Originalfolien (src/app/71-folienbild.js): nur mit Fabians Anmeldung, PDF über das Google-Skript (`folien-pdf`, Version 24), nie in Website oder Repo. Neue Fassungen erkennt die App über `suche` (Änderungszeit). Notizen je Seite, Schlüssel aus dem Seitentext.
 - mitlesen/*.json wird weiter gebaut, aber nicht mehr angezeigt.
@@ -28,7 +29,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 
 ## Offen
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
-- Eigener Thread geplant: Lernzettel und Fragen für die Klausuren im Februar ausbauen.
+- Fabian: Sprachwissenschaft hat seit 18.12. Selbsttests in Moodle (Kurs 9883, Projekt WELL), nur mit seiner Anmeldung. Wenn die Fragen gespeichert vorliegen: Denkweise in die Fragen übernehmen.
 - Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian.
 - Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 

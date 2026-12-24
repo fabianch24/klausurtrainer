@@ -1,0 +1,41 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v9-zf01",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Pflichttext Schulze 2023: Was leisten Kinderbücher nach Schulzes Einleitung in Bezug auf Ungleichheit?",
+   "antworten": [
+    "Sie können Ungleichheiten reproduzieren oder aufbrechen",
+    "Sie bilden die Gesellschaft stets neutral ab",
+    "Sie wirken nur auf die Sprache, nicht auf Werte",
+    "Sie haben erst ab der Sekundarstufe Einfluss"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Stereotype und Auslassungen reproduzieren, bewusste Auswahl kann aufbrechen.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v9-zf02",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Pflichttext Dannecker: Was beschreibt Intersektionalität?",
+   "antworten": [
+    "wie sich Ungleichheitsdimensionen überkreuzen",
+    "wie Texte in verschiedenen Medien erscheinen",
+    "wie Kinder Laute und Buchstaben verbinden",
+    "wie Lehrpläne Lesestufen festlegen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Zum Beispiel können Geschlecht und Herkunft zusammenwirken.",
+   "folie": 16
+  }
+ ],
+ "aussagen": []
+}
