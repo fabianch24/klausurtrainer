@@ -228,6 +228,69 @@
    "mehrfach": true,
    "erklaerung": "Schritt 1 Finitumvoranstellung, Schritt 2 Topikalisierung von „Spanisch“.",
    "folie": 65
+  },
+  {
+   "id": "fw1-spr-v9-w01",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "„Der Stuhl liest dem Fenster einen Brief vor.“ Welche Aussagen stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Die Kasus stimmen: Nominativ, Dativ, Akkusativ",
+    "Der Satz verletzt die Forderungen an die thematischen Rollen",
+    "Die quantitative Valenz von „vorlesen“ ist erfüllt",
+    "Der Satz ist wegen eines falschen Kasus ungrammatisch",
+    "Es fehlt ein gefordertes Objekt"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Anzahl und Kasus passen, aber ein Stuhl kann nicht lesen und ein Fenster nicht zuhören: merkwürdig wegen der qualitativen (semantischen) Valenz.",
+   "folie": 16
+  },
+  {
+   "id": "fw1-spr-v9-w02",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Nebensätze sind der richtigen Funktion zugeordnet? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„**Ob er kommt**, weiß niemand.“: Objektsatz",
+    "„**Dass du da bist**, hilft uns.“: Subjektsatz",
+    "„**Weil es schneit**, bleiben wir hier.“: Adverbialsatz",
+    "„Der Hund, **der bellt**, ist klein.“: Objektsatz",
+    "„**Wer zu spät kommt**, wartet draußen.“: Attributsatz"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Der Relativsatz „der bellt“ ist Attributsatz. „Wer zu spät kommt“ ist Subjektsatz (wer wartet?).",
+   "folie": 31
+  },
+  {
+   "id": "fw1-spr-v9-w03",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "„Morgen will Nele ihre Oma in Kassel besuchen.“ Welche Aussagen zum Feldermodell stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Morgen“ steht im Vorfeld",
+    "„will“ bildet die linke Satzklammer",
+    "„besuchen“ bildet die rechte Satzklammer",
+    "„Nele“ steht im Vorfeld",
+    "Das Nachfeld ist besetzt"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Vor dem finiten Verb steht genau eine Konstituente. „Nele ihre Oma in Kassel“ ist das Mittelfeld, das Nachfeld bleibt leer.",
+   "folie": 45
   }
  ],
  "aussagen": [

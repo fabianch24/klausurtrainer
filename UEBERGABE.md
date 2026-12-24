@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.24 (24.12.): Fragen nach den Moodle-Selbsttests (siehe „Offen“).
 - 7.23 (24.12.): Je Tag zählt nur ein sicherer Treffer (`neueFolge` in 20-daten.js), `s` = Tage in Folge; „Sitzt“ ab `s` 2 (`frageFest`), erst an einem Tag zählt halb. Alte Einträge mit `s` ab 2 bleiben „sicher“, auch wenn sie vom selben Tag stammen.
 - 7.22 (24.12.): Drive durchgesehen (nicht wiederholen): drei Lernzettel vom 24.12. (BW ist aus den App-Inhalten erzeugt, nichts Neues), ältere Lernzettel/Studocu (Vorjahr, nichts übernommen), Altklausuren. Zweiter Sprachwissenschaft-Bogen: Drive „Lernzettel (inoffiziell)/FW1/Klausurbogen-Fotos“ (andere Aufgaben als 21.07.2025, Stoff ist abgedeckt). FD1-Altklausur weiter nur 3 von 8 Seiten.
 - 7.21 (24.12.): Fragenlücken gefüllt (FD1 V8, Sb2 V10 und einzelne Punkte; `src/inhalt/<kz>/zusatz/`). Zahl je Vorlesung: `python3 src/daten.py`. Die übrigen Vorlesungen der Februarklausuren sind abgedeckt, nicht wiederholen.
@@ -48,7 +49,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 ## Offen
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
-- Fabian: Sprachwissenschaft hat seit 18.12. Selbsttests in Moodle (Kurs 9883, Projekt WELL), nur mit seiner Anmeldung. Wenn die Fragen gespeichert vorliegen: Denkweise in die Fragen übernehmen.
+- Moodle-Selbsttests Sprachwissenschaft (WELL, Kurs 9883) sind seit 7.24 eingearbeitet (`fw1/zusatz`, Kennung `-w`, eigene Fragen; Uni-Fragen nie wörtlich ins öffentliche Repo). Semantik und Pragmatik waren am 24.12. noch gesperrt, Input 1–3 (Unterrichtsbezug) auch: im Januar nachsehen. Fabian ist eingeschrieben; 8 Testversuche sind offen, nichts abgegeben.
 - FD1-Altklausur liegt nur mit 3 von 8 Seiten vor (Aufgabenzahl angenommen).
 - Idee (24.12.): Bei „Frei üben“ die Vorlesungsauswahl zuklappen (Start steht seit 7.9 oben).
 - Ideen: offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.

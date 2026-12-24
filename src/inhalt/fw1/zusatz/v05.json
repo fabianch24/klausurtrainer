@@ -1,0 +1,88 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v5-w01",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "In welchen Wörtern wird das `<h>` wirklich als Laut `[h]` gesprochen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Uhu",
+    "Behörde",
+    "Ahorn",
+    "Sahne",
+    "Kuh"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "In „Sahne“ und „Kuh“ ist das `<h>` nur Dehnungszeichen. In „Uhu“, „Be-hörde“ und „A-horn“ beginnt mit ihm eine Silbe, dort wird es gesprochen.",
+   "folie": 38
+  },
+  {
+   "id": "fw1-spr-v5-w02",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Beispiele sind dem richtigen Schreibprinzip zugeordnet? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Wald“ mit `<d>` wegen „Wälder“: morphologisches Prinzip",
+    "„Bäume“ mit `<äu>` wegen „Baum“: morphologisches Prinzip",
+    "„Theater“ mit `<th>`: etymologisches Prinzip",
+    "Großschreibung von Nomen: phonographisches Prinzip",
+    "„Sie“ als Anrede groß: etymologisches Prinzip"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Verwandte Wörter schreibt man ähnlich (morphologisch), die Herkunft bleibt erkennbar (etymologisch). Nomen großschreiben ist syntaktisch, die Anrede „Sie“ pragmatisch.",
+   "folie": 41
+  },
+  {
+   "id": "fw1-spr-v5-w03",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Zerlegungen in Grapheme sind richtig? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Schuh: `<sch><u><h>`",
+    "Buch: `<b><u><ch>`",
+    "Quark: `<qu><a><r><k>`",
+    "Tasche: `<t><a><s><c><h><e>`",
+    "Stein: `<sch><t><e><i><n>`"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "`<sch>`, `<ch>` und `<qu>` sind je ein Graphem. In „Stein“ steht am Anfang `<s>`, auch wenn man `[ʃ]` hört.",
+   "folie": 32
+  },
+  {
+   "id": "fw1-spr-v5-w04",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Aussagen sprechen für die Dependenzhypothese (Schrift hängt von der Lautsprache ab)? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Viele Sprachgemeinschaften haben keine Schrift",
+    "Man kann eine Sprache sprechen, ohne ihre Schrift zu beherrschen",
+    "Meist bildet die Schrift die Lautsprache ab",
+    "Abkürzungen wie „ZDF“ werden nach den Buchstabennamen gesprochen",
+    "Nomen werden großgeschrieben, ohne dass man das hört"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die beiden letzten Beispiele zeigen das Gegenteil: eigene Gesetze der Schrift (Autonomie).",
+   "folie": 14
+  }
+ ]
+}

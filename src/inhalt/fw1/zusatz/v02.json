@@ -1,0 +1,67 @@
+{
+ "fragen": [
+  {
+   "id": "fw1-spr-v2-w01",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Zuordnungen zu den Artikulatoren stimmen? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Der Zungenrücken ist ein aktiver Artikulator (dorsal)",
+    "Die Oberlippe ist ein passiver Artikulator (labial)",
+    "Das Gaumenzäpfchen wird mit „uvular“ bezeichnet",
+    "Der harte Gaumen wird mit „velar“ bezeichnet",
+    "Die Zahntaschen (Alveolen) sind aktive Artikulatoren"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Aktiv sind die beweglichen Organe (Unterlippe, Zunge, Stimmritze), passiv die unbeweglichen. Harter Gaumen = palatal, velar ist der weiche Gaumen.",
+   "folie": 26
+  },
+  {
+   "id": "fw1-spr-v2-w02",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Konsonantenbeschreibungen sind richtig? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "`[k]`: stimmloser velarer Plosiv",
+    "`[z]`: stimmhafter alveolarer Frikativ",
+    "`[m]`: stimmhafter bilabialer Nasal",
+    "`[f]`: stimmloser bilabialer Plosiv",
+    "`[d]`: stimmloser alveolarer Plosiv"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "`[f]` ist ein stimmloser labiodentaler Frikativ, `[d]` ist stimmhaft (das stimmlose Gegenstück ist `[t]`).",
+   "folie": 35
+  },
+  {
+   "id": "fw1-spr-v2-w03",
+   "vl": 2,
+   "stufe": 1,
+   "frage": "Welche Parameter beschreiben Vokale, aber nicht Konsonanten? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Lippenrundung",
+    "Vertikale Zungenlage",
+    "Gespanntheit",
+    "Artikulationsart",
+    "Stimmhaftigkeit"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Vokale: vertikale und horizontale Zungenlage, Lippenrundung, gespannt/ungespannt. Konsonanten: Artikulationsart, Artikulationsort, Stimmhaftigkeit.",
+   "folie": 44
+  }
+ ]
+}
