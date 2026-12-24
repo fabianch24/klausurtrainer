@@ -17,11 +17,12 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.10 (24.12.): Folienansicht zeigt keine „(Fassung …)“-Dateien mehr und sucht nur im Fach der Vorlesung; neu.mjs ersetzt nie mit „(Fassung …)“ oder Folien aus früherem Jahr (`istVorjahr`). Alle Lernstoff-Folientexte mit den Drive-PDFs verglichen (außer Sb2 V2, zu groß, nur Text gelesen).
 - 7.9 (24.12.): Fragen der Februarklausuren gegen die Folien geprüft (automatisch erzeugte Vorlesungen VL5+ und Zusatzaufgaben gelesen; handgeschriebene VL1–4 und Karteikarten nur stichprobenweise). Falle: Sb1 V6 liegt in Drive zweimal, „(Fassung Prof. Frey)“ ist das Vorjahr; `neu.mjs` überschreibt damit nicht mehr.
 - 7.8 (24.12.): Zusammenfassung zuerst, „Einfach erklärt“ und Lektüre zugeklappt (`recapZusatz` in 70-ansichten.js). Namen in der App: „Zusammenfassung“ und „Folien“.
 - 7.7 (24.12.): Stand je Vorlesung in Liste und Vorlesung (`sitzStand` in 20-daten.js).
 - 7.6 (24.12.): „Kurz prüfen · 5 Fragen“ am Ende jeder Zusammenfassung (`kurzPruefen` in 50-lektion.js, Test tests/kurz_test.js). Dauerauftrag läuft: je Thread eine Verbesserung.
-- 7.5 (24.12.): Lücken im Lernstoff gefüllt (`src/inhalt/<kz>/zusatz/`, Feldermodell 50 Sätze). Lücken finden: Folien mit Text, auf die keine Aufgabe verweist. Noch nicht da: Semantik und Pragmatik (kommen ab Januar), Folien zu Literaturdidaktik V8.
+- 7.5 (24.12.): Lücken im Lernstoff gefüllt (`src/inhalt/<kz>/zusatz/`, Feldermodell 50 Sätze). Lücken finden: Folien mit Text, auf die keine Aufgabe verweist. Noch nicht da: Semantik und Pragmatik (kommen ab Januar).
 - 7.4 (24.12.): Fehlersuche durch die ganze App (Formeln, Stichpunkt-Karten, Überstand, Speicher, Vorlese-Beschriftungen). Werkzeuge dazu: werkzeug/rundgang.js, werkzeug/zufallsklicks.js.
 - **Live: 7.5 (24.12.2026), auf main** (7.2/7.3: Verlauf, Übergänge, Start und Antippen wie in einer App, `src/app/67-verlauf.js`). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
 - 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen).

@@ -5,7 +5,7 @@ E = einheit("sb1", 2)
 E.recap("""
 ### Klausurrelevant: Das musst du können
 - **Bildung** als Prozess und Ergebnis erklären; Humboldt (Selbstbildung, nie abgeschlossen) und Kant (frei handelnde Wesen) unterscheiden (F6–9).
-- Die **pädagogischen Traditionen** Pestalozzi (Kopf, Herz, Hand), Montessori (Selbsttätigkeit, „Hilf mir, es selbst zu tun“) und weitere den Personen zuordnen (F17).
+- Die **pädagogischen Traditionen** Pestalozzi (Kopf, Herz, Hand), Montessori (Selbsttätigkeit, „Hilf mir, es selbst zu tun“) und weitere den Personen zuordnen (F17–24).
 - **Ziele von Unterricht**: Bildungsziele, Kompetenz (Weinert 2000), Klafkis fünf Grundfragen, kategoriale Bildung (F26–34).
 - **Steuerung**: Bildungsstandards der KMK (2003, Deutsch und Mathematik, Klasse 4), Kompetenz- statt Unterrichtsstandards, Kerncurricula in Hessen, IQB-Bildungstrend (F31–46).
 - **Hattie**: Visible Learning, Durchschnittseffekt d = .40, Befunde richtig einordnen (F47–54).

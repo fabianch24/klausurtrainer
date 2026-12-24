@@ -95,7 +95,7 @@ export function txtDatei(d, teile) {
 }
 
 // Offizielle Folien (ab 5.60, Leitfaden Aufgabe 13): Drive-Kennungen der PDFs in <Fach>/Vorlesungen („NN. Vorlesung – …“) als wissen/folien.json,
-// { kz: { nr: [{ id, name }] } }, kürzester Name zuerst (die datierte Fassung vor „Fassung Prof. …“). daten.py hängt sie als pdf an die Vorlesung,
+// { kz: { nr: [{ id, name }] } }, kürzester Name zuerst, ohne „(Fassung …)“, wenn es die eigentliche Datei gibt. daten.py hängt sie als pdf an die Vorlesung,
 // die App zeigt nur Fabian einen Knopf zur Datei in Drive. Die Dateien sind dort nicht freigegeben, also nur mit seinem Konto zu öffnen.
 export function folienListe(dateien) {
   const aus = {};
@@ -108,7 +108,11 @@ export function folienListe(dateien) {
   const sortiert = {};
   for (const kz of Object.keys(aus).sort()) {
     sortiert[kz] = {};
-    for (const nr of Object.keys(aus[kz]).sort((a, b) => a - b)) sortiert[kz][nr] = aus[kz][nr].sort((a, b) => a.name.length - b.name.length || a.name.localeCompare(b.name));
+    for (const nr of Object.keys(aus[kz]).sort((a, b) => a - b)) {
+      // „(Fassung …)“ neben der eigentlichen Datei ist eine zweite Fassung (meist vom Vorjahr) und kommt nicht in die App
+      const eigentliche = aus[kz][nr].filter((d) => !/\(Fassung /i.test(d.name));
+      sortiert[kz][nr] = (eigentliche.length ? eigentliche : aus[kz][nr]).sort((a, b) => a.name.length - b.name.length || a.name.localeCompare(b.name));
+    }
   }
   return sortiert;
 }

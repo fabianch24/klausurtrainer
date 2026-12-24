@@ -18,7 +18,9 @@ async function folienNeueste(d) {
   const q = (/^\d{1,2}\.\s*(Vorlesung|Übung)/i.exec(d.name) || [d.name.replace(/\.pdf$/i, "")])[0];
   const j = await brueckeRuf({ was: "suche", q });
   const gleich = (n) => String(n).replace(/ \(neue Fassung\)/, "") === d.name;
-  const t = (j.treffer || []).filter((x) => gleich(x.name)).sort((a, b) => String(b.zeit).localeCompare(String(a.zeit)));
+  // nur Treffer aus dem Fach dieser Vorlesung: „01. Vorlesung – Einführung.pdf“ gibt es zweimal
+  const imFach = (x) => !d.ordner || String(x.pfad || "").split(" › ").includes(d.ordner);
+  const t = (j.treffer || []).filter((x) => gleich(x.name) && imFach(x)).sort((a, b) => String(b.zeit).localeCompare(String(a.zeit)));
   const id = t.length && (/\/d\/([\w-]+)/.exec(t[0].url) || [])[1];
   return id ? { id, stand: id + "|" + t[0].zeit } : null;
 }

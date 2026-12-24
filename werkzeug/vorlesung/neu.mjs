@@ -249,6 +249,20 @@ export function anwenden(einheit, probleme, { kz, nr }) {
   return { ...einheit, recap, karten: neu(einheit.karten, "k"), fragen: neu(einheit.fragen, "f"), aussagen: neu(einheit.aussagen, "a"), reihen: neu(einheit.reihen, "r"), fristen: neu(einheit.fristen || [], "t"), entfernt: raus.size };
 }
 
+// Jüngstes Jahr unter den Datums- und Semesterangaben der Folien (nicht Jahreszahlen aus der Literatur), 0 = keine Angabe.
+export function folienJahr(t) {
+  let max = 0;
+  const muster = /\b[0-3]?\d\.[01]?\d\.((?:20)?2\d)(?!\d)|(?:januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|wintersemester|sommersemester|wise|sose|ws)[ ./]*(20\d\d)/gi;
+  for (const m of String(t).matchAll(muster)) { const j = +(m[1] || m[2]); max = Math.max(max, j < 100 ? 2000 + j : j); }
+  return max;
+}
+// Darf ein neuer Text das KI-Material ersetzen? Nie eine „(Fassung …)“ und nie Folien, die sichtbar aus einem früheren Jahr sind.
+export function istVorjahr(name, neu, alt) {
+  if (/\(Fassung /i.test(name)) return true;
+  const a = folienJahr(neu), b = folienJahr(alt);
+  return a > 0 && b > 0 && a < b;
+}
+
 export const kTxt = (seiten) => seiten.map((t, i) => `## F${i + 1}\n${String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim()}`).join("\n\n") + "\n";
 const folientext = (seiten, max = 1500, gesamt = 90000) => {
   let aus = ""; for (let i = 0; i < seiten.length && aus.length < gesamt; i++) aus += `=== Folie ${i + 1} ===\n${String(seiten[i]).replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, max)}\n`;
@@ -500,6 +514,7 @@ async function nurMaterial(K, d, kz) {
   const ziel = path.join(K.wurzel, "material", `${kz}${art === "v" ? "" : art}-v${zwei(nr)}.k.txt`);
   if (fs.existsSync(ziel) && aehnlichkeit(alles, fs.readFileSync(ziel, "utf8")) >= 0.5) {
     const neuText = kTxt(seiten); // ab 5.54: ähnlich, aber geändert = neue Fassung, der neue Text gilt
+    if (istVorjahr(d.name, neuText, fs.readFileSync(ziel, "utf8"))) return { ergebnis: "schon-da", nr, grund: "andere oder ältere Fassung" };
     if (neuText !== fs.readFileSync(ziel, "utf8")) { fs.writeFileSync(ziel, neuText); return { ergebnis: "schon-da", nr, neu: true, aufgefrischt: true, dateien: [path.relative(K.wurzel, ziel)], grund: "neue Fassung ins KI-Material" }; }
     return { ergebnis: "schon-da", nr, grund: "schon im KI-Material" };
   }
@@ -531,8 +546,8 @@ async function verarbeite(K, d, kz, modul) {
     if (fs.existsSync(m) && aehnlichkeit(alles, fs.readFileSync(m, "utf8")) >= 0.5) {
       // ab 5.54: Ähnliche, aber geänderte Folien sind eine neue Fassung (z. B. „(2)“ im Eingang). Das KI-Material bekommt den neuen Text, die Einheit bleibt.
       // ab 7.9: „(Fassung …)“ ist eine zweite Fassung neben der eigentlichen (z. B. aus dem Vorjahr) und ersetzt das KI-Material nicht
-      if (/\(Fassung /i.test(d.name)) return { ergebnis: "schon-da", nr: v.nr, grund: "andere Fassung von Vorlesung " + v.nr };
       const neuText = kTxt(seiten);
+      if (istVorjahr(d.name, neuText, fs.readFileSync(m, "utf8"))) return { ergebnis: "schon-da", nr: v.nr, grund: "andere oder ältere Fassung von Vorlesung " + v.nr };
       if (neuText !== fs.readFileSync(m, "utf8")) { fs.writeFileSync(m, neuText); return { ergebnis: "schon-da", nr: v.nr, neu: true, aufgefrischt: true, dateien: [path.relative(K.wurzel, m)], grund: "neue Fassung von Vorlesung " + v.nr + " ins KI-Material" }; }
       return { ergebnis: "schon-da", nr: v.nr, grund: "gleiche Folien wie Vorlesung " + v.nr };
     }
@@ -627,6 +642,7 @@ async function auffrischen(K, d, kz, alt) {
   fs.writeFileSync(tmp, Buffer.from(daten, "base64"));
   const seiten = K.seitenAus(tmp), vorher = fs.readFileSync(m, "utf8"), neuText = kTxt(seiten);
   if (neuText === vorher) return { ...basis, grund: "unverändert" };
+  if (istVorjahr(d.name, neuText, vorher)) return { ...basis, grund: "andere oder ältere Fassung, nichts geändert" };
   if (aehnlichkeit(seiten.join("\n"), vorher) < 0.5) return { ...basis, grund: "neuer Inhalt passt nicht zu Vorlesung " + alt.nr + ", nichts geändert" };
   fs.writeFileSync(m, neuText);
   return { ...basis, neu: true, aufgefrischt: true, grund: "neue Fassung von Vorlesung " + alt.nr + " ins KI-Material" };

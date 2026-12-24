@@ -21,7 +21,7 @@ ok(W.ueberspringen({ name: "03. Vorlesung – Zahlaspekte.pdf", pfad: "G1 Arithm
 ok(W.dateiName({ name: "Standke 2022 – Übersicht.pdf", id: "1AbC/dEf" }) === "standke-2022-ubersicht-1AbCdEf.txt", "Dateiname lesbar und mit Kennung");
 const fl = W.folienListe([{ id: "a", name: "06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "b", name: "06. Vorlesung – Inklusion (19.11.2026).pdf", pfad: "BW-A Sb1/Vorlesungen/Vorlesung 06" },
   { id: "c", name: "Aufgabe 1.pdf", pfad: "BW-A Sb1/Vorlesungen" }, { id: "d", name: "01. Vorlesung – Musik.pdf", pfad: "Ästhetische Bildung/Vorlesungen" }, { id: "e", name: "07. Vorlesung – Morphologie II.pdf", pfad: "Eingang/FW1 Sprachwissenschaft" }]);
-ok(JSON.stringify(fl) === '{"sb1":{"6":[{"id":"b","name":"06. Vorlesung – Inklusion (19.11.2026).pdf"},{"id":"a","name":"06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf"}]}}', "Folienliste: nur Vorlesungen der Lernfächer, datierte Fassung zuerst (" + JSON.stringify(fl) + ")");
+ok(JSON.stringify(fl) === '{"sb1":{"6":[{"id":"b","name":"06. Vorlesung – Inklusion (19.11.2026).pdf"}]}}', "Folienliste: nur Vorlesungen der Lernfächer, keine zweite „(Fassung …)“ (" + JSON.stringify(fl) + ")");
 // Ganzer Lauf
 const wurzel = path.join(tmp, "repo"); fs.mkdirSync(path.join(wurzel, "vorlesungen"), { recursive: true });
 fs.writeFileSync(path.join(wurzel, "vorlesungen", "verarbeitet.json"), JSON.stringify({ dateien: { v1: { ergebnis: "einheit" } } }));
