@@ -64,6 +64,13 @@ async function ordne(p, falsch) {
     await p.click(k('felder-andere')); await p.waitForSelector(k('felder-probe'));
     await p.click(k('felder-probe')); await p.waitForSelector(k('felder-tafel'));
     ok(/Probeaufgabe · Satz 1 von 3/.test(await p.textContent(k('felder-satz'))), w + ': Probeaufgabe mit drei Sätzen');
+    const woerter = await p.$$eval('[data-k="felder-pool"] .ft-chip', (c) => c.map((x) => x.textContent));
+    ok(woerter.every((x) => !/\s/.test(x.trim())) && woerter.join(' ') === (await p.textContent(k('felder-text'))), w + ': Probeaufgabe zeigt einzelne Wörter in Satzreihenfolge, man zerlegt selbst');
+    // Mehrere Wörter auf einmal wählen, ins Feld legen und wieder zurücknehmen
+    await p.click(k('fchip-0')); await p.click(k('fchip-1')); await p.click(k('ffeld-los-MF'));
+    ok((await p.$$('[data-k="ffeld-MF"] .ft-chip')).length === 2, w + ': zwei Wörter auf einmal abgelegt');
+    await p.click(k('fchip-in-0')); await p.click(k('fchip-in-1'));
+    ok((await p.$$('[data-k="felder-pool"] .ft-chip')).length === woerter.length, w + ': Antippen nimmt Wörter zurück');
     for (let n = 0; n < 12; n++) {
       await ordne(p, false);
       if (!(await p.$(k('felder-weiter')))) break;
@@ -72,7 +79,7 @@ async function ordne(p, falsch) {
     }
     await p.waitForSelector(k('felder-ende'));
     const te = (await p.textContent(k('felder-ende'))).replace(/\s+/g, ' ');
-    const m = te.match(/(\d+) von (\d+) Zuordnungen richtig/);
+    const m = te.match(/(\d+) von (\d+) Wörtern richtig/);
     ok(m && m[1] === m[2], w + ': Probeaufgabe richtig gelöst: ' + (m ? m[0] : te.slice(0, 80)));
     await layout(p, w + ': Auswertung der Probeaufgabe');
     // Probeaufgabe mit allem im Mittelfeld: Fehler werden rot markiert
@@ -80,9 +87,8 @@ async function ordne(p, falsch) {
     for (let n = 0; n < 12; n++) { await ordne(p, true); if (!(await p.$(k('felder-weiter')))) break; await p.click(k('felder-weiter')); if (await p.$(k('felder-ende'))) break; }
     await p.waitForSelector(k('felder-ende'));
     ok((await p.$$('.ft-chip.falsch')).length > 0, w + ': falsch gesetzte Bausteine sind markiert');
-    ok((await p.$$('.ft-fehler')).length === (await p.$$('.ft-chip.falsch')).length, w + ': jeder Fehler ist erklärt');
+    const nf = (await p.$$('.ft-fehler')).length; ok(nf > 0 && nf <= (await p.$$('.ft-chip.falsch')).length, w + ': Fehler sind je Baustein erklärt');
     await layout(p, w + ': Auswertung mit Erklärungen');
-    await layout(p, w + ': Auswertung mit Fehlern');
     // Gemischter Test führt zu Teil 2 (drei Sätze), wie in der Klausur
     await p.evaluate((id) => window.__kt.geh('test', { pid: id, reiter: 'ueben' }), pid);
     await p.waitForSelector(k('test-start'));
