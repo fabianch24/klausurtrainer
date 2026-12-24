@@ -53,7 +53,7 @@ function fehlRueckblick(E, p) {
   if (!ids.length) return null;
   const ki = kiSichtbar();
   return h("details", { class: "blatt fehl-rueck", "data-k": "fehl-rueck", open: !!E.fehlOffen, ontoggle: (e) => { E.fehlOffen = e.target.open; } },
-    h("summary", null, ic("liste"), h("span", { class: "dehn" }, mehrzahl(ids.length, "Aufgabe saß", "Aufgaben saßen") + " noch nicht"), h("span", { class: "mini leise" }, "mit Lösung")),
+    h("summary", null, ic("liste"), h("span", { class: "dehn" }, mehrzahl(ids.length, "Aufgabe saß", "Aufgaben saßen") + " noch nicht"), h("span", { class: "mini leise", style: "white-space:nowrap" }, "mit Lösung")),
     h("div", { class: "stapel", style: "gap:10px;margin-top:10px" }, ids.slice(0, 8).map((id) => {
       const f = fehlerLoesung(id);
       return h("div", { class: "fh-eintrag", "data-k": "fr-" + id }, h("p", { class: "klein fett" }, inline(f.frage)),
