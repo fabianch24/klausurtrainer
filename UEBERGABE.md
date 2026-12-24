@@ -26,7 +26,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Offen
-- Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (App einmal vom Home-Bildschirm löschen und neu hinzufügen), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
+- Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
 - Eigener Thread geplant: Fehlersuche durch die ganze App. Hinweise der Geräte-Prüfung: Beschriftung (`aria-label`) und sichtbarer Text passen bei XP-Pille und Lektionszeilen nicht zusammen, `aria-pressed` an den Reitern im Fach ist überflüssig.
 - Eigener Thread geplant: Lernzettel und Fragen für die Klausuren im Februar ausbauen.
 - Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian.
