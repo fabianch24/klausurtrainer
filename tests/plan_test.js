@@ -121,7 +121,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
       window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('wissen'));
     const wk = await p.evaluate(() => ({ n: document.querySelectorAll('.wk-saeule').length, voll: [...document.querySelectorAll('.wk-balken i')].filter((i) => parseInt(i.style.height) > 4).length, txt: document.querySelector('[data-k="wissen"]').textContent }));
-    ok(wk.n >= 2 && wk.voll >= 2 && /Am wenigsten sicher: Vorlesung/.test(wk.txt), w + ': Wissenslandkarte mit Säulen je Vorlesung (' + JSON.stringify({ n: wk.n, voll: wk.voll }) + ')');
+    ok(wk.n >= 2 && wk.voll >= 2 && /Am wenigsten gelernt: Vorlesung/.test(wk.txt), w + ': Wissenslandkarte mit Säulen je Vorlesung (' + JSON.stringify({ n: wk.n, voll: wk.voll }) + ')');
     await layout(p, w + ': Prüfungsseite mit Wissenslandkarte');
     await p.click('.wk-saeule'); await p.waitForFunction(() => window.__kt.S.ansicht.name === 'vorlesung');
     ok(true, w + ': Säule öffnet die Vorlesung');

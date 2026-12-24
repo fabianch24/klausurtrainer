@@ -1555,6 +1555,9 @@
    ],
    "erkl": "Nebensatzstellung: Nach Drach liegt sie den anderen Satzformen zugrunde.",
    "folie": 27
-  }
+  },
+  {"id": "fw1-fe-v224", "typ": "V2", "stufe": 2, "teile": [["Die Nachbarin aus Kassel", "VF"], ["singt", "LSK"]], "erkl": "„aus Kassel“ ist ein Attribut zu „Die Nachbarin“ und gehört zur selben Konstituente. Deshalb steht alles zusammen im Vorfeld. Mittelfeld, rechte Satzklammer und Nachfeld bleiben leer.", "folie": 45},
+  {"id": "fw1-fe-v225", "typ": "V2", "stufe": 2, "teile": [["Im Keller", "VF"], ["wird", "LSK"], ["heute", "MF"], ["geputzt", "RSK"]], "erkl": "Passiv ohne Subjekt: Die Ortsangabe „Im Keller“ besetzt das Vorfeld, das finite „wird“ steht in der LSK, das Partizip „geputzt“ in der RSK.", "folie": 44},
+  {"id": "fw1-fe-v226", "typ": "V2", "stufe": 3, "teile": [["Dass du angerufen hast", "VF"], ["hat", "LSK"], ["mich", "MF"], ["sehr", "MF"], ["gefreut", "RSK"]], "erkl": "Der ganze dass-Satz ist als Subjekt eine einzige Konstituente und steht im Vorfeld.", "folie": 69, "ns": {"von": 0, "teile": [["Dass", "LSK"], ["du", "MF"], ["angerufen hast", "RSK"]], "erkl": "Nebensatz: „Dass“ in der linken, „angerufen hast“ in der rechten Satzklammer."}}
  ]
 }

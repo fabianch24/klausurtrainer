@@ -4,7 +4,11 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
-- **7.22 Sprachwissenschaft wie in den Moodle-Selbsttests (24.12.2026):** 29 neue Mehrfachfragen mit Erklärung zu Vorlesung 2–9 (Phonetik bis Syntax), als eigene Anwendungsfragen nach dem Stoff der acht Selbsttests im Uni-Kurs WELL (nicht wörtlich übernommen). Lernstand bleibt erhalten.
+- **7.24 Sprachwissenschaft wie in den Moodle-Selbsttests (24.12.2026):** 29 neue Mehrfachfragen mit Erklärung zu Vorlesung 2–9 (Phonetik bis Syntax), als eigene Anwendungsfragen nach dem Stoff der acht Selbsttests im Uni-Kurs WELL (nicht wörtlich übernommen). Lernstand bleibt erhalten.
+
+- **7.23 „Sitzt“ erst nach zwei Tagen (24.12.2026):** Wer eine Frage mehrmals am selben Tag richtig hat, bekommt dafür nur noch einen Treffer. „Sitzt“ heißt jetzt: an mindestens zwei verschiedenen Tagen richtig. Davor steht „Heute richtig · morgen nochmal, dann sitzt es“ (später „Einmal richtig“). In Prozentwerten und in der Klausurreife zählt „erst an einem Tag“ halb, die Wissenslandkarte zeigt diesen Teil blass. Der gespeicherte Lernstand bleibt unverändert; Aufgaben mit zwei oder mehr Treffern gelten weiter als sicher.
+
+- **7.22 Aus Altklausuren und Lernzetteln in Drive (24.12.2026):** Drei neue Sätze im Feldermodell-Trainer (Attribut im Vorfeld, Passiv ohne Subjekt, dass-Satz im Vorfeld), eine Frage zum Lesen von Wortbäumen und in der Literaturdidaktik zwei Hinweise zur Altklausur (ältere Fassung mit 11 Aspekten nach Spinner; Themen, die erst im Januar kommen).
 
 - **7.21 Lücken bei den Fragen (24.12.2026):** 46 neue Fragen und Aussagen, vor allem Literaturdidaktik V8 (Kinder- und Jugendliteratur, jetzt 27 Fragen statt 11) und Bildungswissenschaften Sb2 V10 (Kindheit und Jugend, 24 statt 12), dazu einzelne ungefragte Punkte in Sb1 V2 und V8 sowie Sb2 V1, V6 und V7. Alle aus den aktuellen Folien, mit Erklärung. Die übrigen Vorlesungen der Februarklausuren waren schon gut abgedeckt.
 
