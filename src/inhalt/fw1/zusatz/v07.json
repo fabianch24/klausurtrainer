@@ -83,7 +83,8 @@
    "mehrfach": true,
    "erklaerung": "Die Bedeutung eines Kompositums folgt nicht aus einer festen Regel. Sie wird oft durch den Kontext festgelegt (Goldesel produziert Gold).",
    "folie": 75
-  }
+  },
+  {"id": "fw1-spr-v7-zh01", "vl": 7, "stufe": 2, "frage": "Ein Baum für „Holzspielzeugkiste“ fasst zuerst „Holz“ und „Spielzeug“ zusammen: [[Holz Spielzeug] Kiste]. Welche Lesart zeigt er?", "antworten": ["Eine Kiste für Holzspielzeug", "Eine Spielzeugkiste aus Holz", "Eine Holzkiste, die selbst ein Spielzeug ist", "Holz, das in einer Spielzeugkiste liegt"], "richtig": [0], "mehrfach": false, "erklaerung": "Was im Baum zuerst verbunden ist, gehört zusammen: „Holzspielzeug“ bestimmt dann „Kiste“. Die „Spielzeugkiste aus Holz“ wäre [Holz [Spielzeug Kiste]]. Der Kopf „Kiste“ steht in beiden Fällen rechts.", "folie": 71}
  ],
  "aussagen": [
   {
