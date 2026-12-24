@@ -66,6 +66,20 @@ function setzeThema() {
   if (IN_CLAUDE) return; // in Claude bestimmt die Umgebung hell oder dunkel
   const t = S.opt.thema, r = document.documentElement;
   if (t === "hell") r.setAttribute("data-theme", "light"); else if (t === "dunkel") r.setAttribute("data-theme", "dark"); else r.removeAttribute("data-theme");
+  const farbe = getComputedStyle(r).getPropertyValue("--papier").trim(); // Statusleiste passend zur gewählten Farbe, nicht nur zum Gerät
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.dataset.von = m.dataset.von || m.content; m.content = t === "hell" || t === "dunkel" ? farbe : m.dataset.von; });
+  startbild(farbe);
+}
+// Startbild (ab 7.3): Beim Öffnen vom Home-Bildschirm zeigt das iPhone sonst kurz eine weiße Fläche, bevor irgendetwas von der App läuft. Es nimmt
+// das Bild einmal, wenn man die App zum Home-Bildschirm hinzufügt. Deshalb nur in Safari auf dem iPhone, in der Farbe des Papiers und genau in Bildschirmgröße.
+function startbild(farbe) {
+  if (!/iPhone/.test(navigator.userAgent) || navigator.standalone) return;
+  try {
+    const c = document.createElement("canvas"), d = window.devicePixelRatio || 1; c.width = Math.round(screen.width * d); c.height = Math.round(screen.height * d);
+    const x = c.getContext("2d"); x.fillStyle = farbe; x.fillRect(0, 0, c.width, c.height);
+    let l = document.querySelector('link[rel="apple-touch-startup-image"]'); if (!l) { l = document.createElement("link"); l.rel = "apple-touch-startup-image"; document.head.append(l); }
+    l.href = c.toDataURL("image/png"); c.width = c.height = 0;
+  } catch (e) {}
 }
 function render() {
   if (!S.index) return;

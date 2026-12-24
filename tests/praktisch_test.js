@@ -1,6 +1,6 @@
 // Praktischer (ab 5.38): „Verklickt“ nimmt eine falsche Antwort einmal zurück, „Melden“ nimmt falsche oder unklare Aufgaben
 // aus dem Lernen, die Liste im Profil bringt sie zurück. Aufruf: node tests/praktisch_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;
 const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if (!b) fehlerZahl++; };

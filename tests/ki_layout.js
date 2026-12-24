@@ -1,7 +1,7 @@
 // Layout-Prüfung des KI-Chats (Dauerregel): 360 px, 390 px, 1280 px, hell und dunkel.
 // Zeigt den Chat mit nachgestelltem Zustand (leer, mit langen Antworten, Tabelle, Quellen, Prüferhinweis, Fehler, „läuft“, Infobox).
 // Aufruf: bash tests/start.sh <tmp>, dann node tests/ki_layout.js [bilderordner]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { einbauen } = require('./layout');
 const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
 const BREITEN = [

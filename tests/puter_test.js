@@ -2,7 +2,7 @@
 // Prüft: Auswahl in den Einstellungen, Anfrage mit nurAuftrag, neuestes Claude-Modell, Antwort ohne Prüfer,
 // Rückfall auf die Gratis-Modelle bei aufgebrauchtem Kontingent und ohne Anmeldung, sparsamer Modus „Automatisch“ (ab 5.35).
 // Aufruf: node tests/puter_test.js   (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { einbauen } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

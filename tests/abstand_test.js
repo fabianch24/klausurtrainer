@@ -1,7 +1,7 @@
 // Klausurnahe Abstände (ab 5.94): Lange Abstände enden am Beginn des Endspurts, im Endspurt gelten die festen Abstände.
 // Gemischter Test mit Zeit (ab 5.95): Zeitvorgabe wählbar, gemerkt je Prüfung.
 // Aufruf: node tests/abstand_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

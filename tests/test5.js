@@ -1,7 +1,7 @@
 // Funktionstest Version 5: Lernpfad, alle Aufgabentypen, XP/Serie/Stempel, Test, Speicherung (Claude-Konto nachgebaut, Firebase nachgebaut, zwei Geräte).
 // Vorbereitung: Kopie von website/ mit cloud.json = {} auf Port 8770, Kopie mit Test-cloud.json auf Port 8771 (python3 -m http.server).
 // Aufruf: node test5.js <Bilderordner>
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const OHNE = 'http://localhost:8770/', MIT = 'http://localhost:8771/', OUT = process.argv[2];
 const fehler = [];

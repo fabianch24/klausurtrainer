@@ -1,7 +1,7 @@
 // Bewegung (ab 5.33): Bildschirmwechsel mit View Transitions, Himmel, Auftritt, KI-Leuchtrand.
 // Die anderen Tests messen ohne Bewegung (BEWEGT in 10-kern.js); dieser schaltet sie mit window.__kt_vt ein.
 // Aufruf: node tests/bewegung_test.js <bilderordner>   (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const OUT = process.argv[2] || '.';
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;
@@ -11,6 +11,7 @@ async function seite(b, mehr) {
   const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, colorScheme: 'dark', ...(mehr || {}) });
   await ctx.addInitScript(() => {
     window.__kt_test = true; window.__kt_vt = true; window.__vt = [];
+    new MutationObserver(() => { const a = document.getElementById('app'); if (a && a.classList.contains('auftritt')) window.__auftritt = true; }).observe(document, { subtree: true, attributes: true, attributeFilter: ['class'] });
     const orig = Document.prototype.startViewTransition;
     if (orig) Document.prototype.startViewTransition = function (cb) {
       const e = { held: document.querySelectorAll('[style*="view-transition-name"]').length, ok: null };
@@ -33,7 +34,7 @@ const fertig = (p) => p.waitForFunction(() => window.__vt.length && window.__vt.
   await p.goto(URL); await p.waitForSelector(k('weiter'));
   const start = await p.evaluate(() => ({
     bewegt: document.documentElement.classList.contains('bewegt'),
-    auftritt: document.getElementById('app').classList.contains('auftritt'),
+    auftritt: !!window.__auftritt, // gemerkt: WebKit unter Linux rechnet beim ersten Bild über eine Sekunde an der Silbentrennung
     vt: typeof document.startViewTransition,
   }));
   ok(start.bewegt, 'Bewegung ist an');

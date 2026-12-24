@@ -1,5 +1,5 @@
 // Spiele getrennt nach Teil (Sb1/Sb2) bei Bildungswissenschaften. Aufruf: node tests/spielteil_test.js (Testseite Port 8770)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let f = 0; const ok = (b, t) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + t); if (!b) f++; };
 const k = (x) => `[data-k="${x}"]`;

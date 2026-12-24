@@ -1,6 +1,6 @@
 // Fokus-Runde (ab 5.89): 25 Minuten mit Uhr über alle Seiten, Ende mit Pause-Angebot, Runden pro Tag, vorzeitig beenden.
 // Aufruf: node tests/fokus_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

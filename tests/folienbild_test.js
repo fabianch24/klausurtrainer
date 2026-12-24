@@ -1,14 +1,16 @@
 // Originalfolien bei „Folie für Folie“ (ab 6.48) mit nachgestelltem Google-Skript. Aufruf: bash tests/start.sh <tmp>, dann node tests/folienbild_test.js [bilderordner]
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const SEITE = 'http://localhost:8770/', OUT = process.argv[2];
 let fehler = 0; const ok = (b, t) => { console.log((b ? 'OK   ' : 'FEHLER ') + t); if (!b) fehler++; };
 const k = (x) => '[data-k="' + x + '"]';
 (async () => {
   const b = await chromium.launch();
   const d = await b.newPage();
-  const seitenPdf = async (l) => { await d.setContent(l.map((n) => '<div style="page-break-after:always;font:60px sans-serif">Originalfolie ' + n + ' Thema' + n + ' Begriff' + n + '</div>').join('')); return (await d.pdf({ width: '960px', height: '540px', printBackground: true })).toString('base64'); };
+  // PDFs kann nur Chromium drucken: Es legt sie in alt/ ab (nur lokal, nicht im Repo), der Lauf mit WebKit nimmt sie von dort. Also vorher einmal mit Chromium laufen lassen.
+  const fs = require('fs'), pfad = require('path'), ablage = (l) => pfad.join(__dirname, '..', 'alt', 'test-' + l.join('-') + '.pdf.txt');
+  const seitenPdf = async (l) => { if (process.env.KT_BROWSER === 'webkit') return fs.readFileSync(ablage(l), 'utf8'); await d.setContent(l.map((n) => '<div style="page-break-after:always;font:60px sans-serif">Originalfolie ' + n + ' Thema' + n + ' Begriff' + n + '</div>').join('')); const pdf = (await d.pdf({ width: '960px', height: '540px', printBackground: true })).toString('base64'); fs.mkdirSync(pfad.dirname(ablage(l)), { recursive: true }); fs.writeFileSync(ablage(l), pdf); return pdf; };
   let daten = await seitenPdf([1, 2, 3]);
-  const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' }), p = await ctx.newPage();
+  const ctx = await chromium.launchPersistentContext(fs.mkdtempSync(require('os').tmpdir() + '/kt-'), { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' }), p = await ctx.newPage();
   const seitenfehler = [], anfragen = []; let kaputt = true, driveZeit = '2026-12-01T10:00:00Z'; p.on('pageerror', (e) => seitenfehler.push(e.message));
   await ctx.addInitScript(() => { window.__kt_test = true; window.__kt_ausweis = 'test-ausweis'; });
   await ctx.route('https://script.google.com/macros/s/**', (r) => { const q = JSON.parse(r.request().postData() || '{}'); if (q.was === 'folien-pdf') anfragen.push(q);

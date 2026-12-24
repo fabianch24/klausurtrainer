@@ -1,6 +1,6 @@
 // Begriffe-Sprint (ab 5.79): drei Runden Zuordnen auf Zeit, Fehlgriff kostet Zeit, Bestzeit, Lernstand unverändert, Teilen.
 // Aufruf: node tests/sprint_test.js (Testseite auf Port 8770, siehe tests/start.sh)
-const { chromium } = require('playwright');
+const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
 const URL = process.env.KT_URL || 'http://localhost:8770/';
 let fehlerZahl = 0;

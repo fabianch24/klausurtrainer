@@ -50,6 +50,9 @@ async function laden() {
     return x.json();
   }));
   datenUebernehmen(index, mods); // erst übernehmen, wenn alles da ist (auch beim Nachladen im laufenden Betrieb)
+  datenAufsGeraet(index, mods); // ohne darauf zu warten: Ein klemmender Gerätespeicher darf die App nicht aufhalten
+}
+async function datenAufsGeraet(index, mods) {
   if (APP_ID) try { const c = await caches.open("lerndaten"); await c.put("lerndaten", new Response(JSON.stringify({ app: APP_ID, index, mods }))); } catch (e) {}
 }
 // Sofortstart (ab 7.2): Die Lerndaten vom letzten Mal liegen auf dem Gerät, die App zeigt sie ohne „Lädt …“ und fragt gleich danach nach neueren
@@ -58,7 +61,8 @@ const APP_ID = (document.querySelector('meta[name="kt-app"]') || {}).content || 
 async function ladenVomGeraet() {
   if (!APP_ID || !window.caches) return false;
   try {
-    const r = await (await caches.open("lerndaten")).match("lerndaten"), x = r && await r.json();
+    const holen = async () => { const r = await (await caches.open("lerndaten")).match("lerndaten"); return r && r.json(); };
+    const x = await Promise.race([holen(), new Promise((ok) => setTimeout(ok, 1500))]);
     if (!x || x.app !== APP_ID || !x.index || !x.mods.length) return false;
     datenUebernehmen(x.index, x.mods); return true;
   } catch (e) { return false; }
