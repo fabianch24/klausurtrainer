@@ -39,12 +39,14 @@ async function ordne(p, falsch) {
     const falsch = richtig === 'NF' ? 'VF' : 'NF';
     await erstes.click(); await p.click(k('ffeld-los-' + falsch));
     ok(!!(await p.$(k('felder-meldung'))), w + ': falsches Feld gibt einen Hinweis');
+    ok(/gehört (ins|in die) .+, nicht (ins|in die) .+Merke: /.test((await p.textContent(k('felder-meldung'))).replace(/\s+/g, ' ')), w + ': Hinweis nennt richtiges Feld, gewähltes Feld und Merkregel');
     await layout(p, w + ': Hinweis');
     await p.click(k('ffeld-los-' + richtig));
     ok(!(await p.$(k('felder-meldung'))), w + ': richtiges Feld nimmt den Baustein auf');
     await ordne(p);
     await p.waitForSelector(k('felder-loesung'));
     ok(/Geschafft, mit 1 Fehlgriff/.test(await p.textContent(k('felder-loesung'))), w + ': Lösung mit Erklärung und einem Fehlgriff');
+    ok(/Das war daneben/.test(await p.textContent(k('felder-rueckblick'))), w + ': die Lösung wiederholt den Fehlgriff mit Grund');
     await layout(p, w + ': Erklärung');
     // Alle V2-Sätze (mit Nebensatz-Runden) durchspielen
     const gesamt = await p.evaluate(() => window.__kt.S.module['fw1-spr'].felder.filter((x) => x.typ === 'V2').length);
@@ -78,6 +80,8 @@ async function ordne(p, falsch) {
     for (let n = 0; n < 12; n++) { await ordne(p, true); if (!(await p.$(k('felder-weiter')))) break; await p.click(k('felder-weiter')); if (await p.$(k('felder-ende'))) break; }
     await p.waitForSelector(k('felder-ende'));
     ok((await p.$$('.ft-chip.falsch')).length > 0, w + ': falsch gesetzte Bausteine sind markiert');
+    ok((await p.$$('.ft-fehler')).length === (await p.$$('.ft-chip.falsch')).length, w + ': jeder Fehler ist erklärt');
+    await layout(p, w + ': Auswertung mit Erklärungen');
     await layout(p, w + ': Auswertung mit Fehlern');
     // Gemischter Test führt zu Teil 2 (drei Sätze), wie in der Klausur
     await p.evaluate((id) => window.__kt.geh('test', { pid: id, reiter: 'ueben' }), pid);
