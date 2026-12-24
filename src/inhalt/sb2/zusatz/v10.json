@@ -1,0 +1,246 @@
+{
+ "fragen": [
+  {
+   "id": "sb2-v10-zf01",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welchen Anteil der Jugendlichen nennt die Shell-Jugendstudie 2024 laut Vorlesung für Angst vor dem Klimawandel?",
+   "antworten": [
+    "81 %",
+    "57 %",
+    "40 %",
+    "25 %"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 2: 81 % Angst vor dem Klimawandel, 57 % Sorge um die wirtschaftliche Zukunft, 40 % fühlen sich politisch nicht vertreten.",
+   "folie": 2
+  },
+  {
+   "id": "sb2-v10-zf02",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was meint Familialisierung als Prozess, der Kindheit im 19./20. Jahrhundert formt?",
+   "antworten": [
+    "Aufwachsen vor allem in der Kleinfamilie, Eltern gelten als verantwortlich",
+    "Die Schule übernimmt die ganze Erziehung, und die Eltern werden aus ihr verdrängt",
+    "Kinder leben überwiegend in Großfamilien mit vielen Bezugspersonen",
+    "Die Kindheit wird zu einer öffentlichen Aufgabe allein des Staates"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 9: Familialisierung heißt Aufwachsen vorwiegend in der Kleinfamilie, Eltern werden für die „richtige“ Kindheit verantwortlich gemacht, Kindheit wird privatisiert.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v10-zf03",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Ein Kind muss nach der Schule Hausaufgaben erledigen, die den Familienalltag bestimmen. Welcher Prozess zeigt sich hier?",
+   "antworten": [
+    "Scholarisierung",
+    "Familialisierung",
+    "Individualisierung",
+    "Verrechtlichung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 9: Scholarisierung macht die Schule zur strukturierenden Instanz des Aufwachsens; mit Hausaufgaben greift sie in den Familienalltag ein.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v10-zf04",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welches Strukturmerkmal der Jugendphase nennt die Vorlesung?",
+   "antworten": [
+    "Verlängerte Schul- und Ausbildungsphasen",
+    "Früher Eintritt in die volle Erwerbsarbeit",
+    "Gleiche Jugendzeit für alle Milieus",
+    "Keine politischen und sozialen Rechte"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 11: Jugend ist eine gesellschaftliche Konstruktion, historisch variabel; ein Strukturmerkmal sind verlängerte Schul- und Ausbildungsphasen.",
+   "folie": 11
+  },
+  {
+   "id": "sb2-v10-zf05",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Aussage passt zu Siegfried Bernfelds Sicht auf die Jugend?",
+   "antworten": [
+    "Phase der Unruhe, aber auch der Offenheit für Neues",
+    "Phase, in der die Sozialisation bereits abgeschlossen ist",
+    "Phase ohne psychosexuelle Entwicklung",
+    "Phase, die erst mit dem Beruf beginnt"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 12: Bernfeld sieht Jugend als Phase der Unruhe und Verwirrung, aber auch der Energie und Offenheit für Kunst, Natur und Ideen.",
+   "folie": 12
+  },
+  {
+   "id": "sb2-v10-zf06",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Wie viele Entwicklungsstufen mit Krisen und Aufgaben unterscheidet Erikson?",
+   "antworten": [
+    "Acht",
+    "Vier",
+    "Sechs",
+    "Zwölf"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 13: 8 Entwicklungsstufen; in der Adoleszenz geht es um Identität und das Moratorium.",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v10-zf07",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Was gehört nach Hummrich und anderen zu den Erfahrungen, die Möglichkeitsräume bespielbar machen?",
+   "antworten": [
+    "Anerkennung, Zugehörigkeit und gerechte Ordnungen",
+    "Noten, Ranglisten und frühe Selektion",
+    "Strenge Regeln, Strafen und Kontrolle",
+    "Rückzug aus Schule, Familie und Gruppen von Gleichaltrigen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 14: Erfahrungen von Anerkennung, Zugehörigkeit, gerechten Ordnungen und Empowerment.",
+   "folie": 14
+  },
+  {
+   "id": "sb2-v10-zf08",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "„Schule bleibt auf Distanz“ – welche pädagogische Antinomie nach Helsper wird an Haftbefehls Schulerfahrung gezeigt?",
+   "antworten": [
+    "Nähe und Distanz",
+    "Autonomie und Heteronomie",
+    "Organisation und Interaktion",
+    "Homogenisierung und Differenzierung"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20: Helsper, Antinomie von Nähe und Distanz. Die anderen Paare stehen ebenfalls auf der Antinomien-Folie, werden hier aber nicht gemeint.",
+   "folie": 20
+  },
+  {
+   "id": "sb2-v10-zf09",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was gilt nach Helsper und Hummrich für pädagogische Antinomien?",
+   "antworten": [
+    "Sie sind unauflösbar und brauchen reflektiertes Austarieren",
+    "Sie verschwinden ganz, sobald die Lehrkraft genug Erfahrung hat",
+    "Sie entstehen nur bei Unterrichtsstörungen",
+    "Sie lassen sich durch feste Regeln vollständig lösen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24: unauflösbare Spannungen schulischen Handelns, keine Lösung, nur reflektiertes Austarieren.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v10-zf10",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft überlegt, ob alle dieselbe Aufgabe bekommen oder jedes Kind eine passende. Welche Antinomie ist das?",
+   "antworten": [
+    "Homogenisierung und Differenzierung",
+    "Autonomie und Heteronomie",
+    "Nähe und Distanz",
+    "Organisation und Interaktion im Unterricht"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 24 nennt u. a. Homogenisierung/Differenzierung: gleiche Behandlung aller gegenüber Anpassung an Einzelne.",
+   "folie": 24
+  },
+  {
+   "id": "sb2-v10-zf11",
+   "vl": 10,
+   "stufe": 3,
+   "frage": "Was spricht laut Vorlesung gegen Haftbefehl im Unterricht?",
+   "antworten": [
+    "Problematische Inhalte ohne Rahmung sind riskant",
+    "Die Lebenswelt marginalisierter Jugendlicher wird sichtbar",
+    "Kulturelle Vielfalt wird zum Thema gemacht",
+    "Alle Erfahrungswelten zählen gleich viel"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 25: Dagegen sprechen problematische Inhalte (Sexismus, Gewalt), der erhöhte Kompetenzbedarf und die Gefahr der Folklorisierung. Die anderen Punkte sprechen dafür.",
+   "folie": 25
+  },
+  {
+   "id": "sb2-v10-zf12",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Schrittfolge beschreibt pädagogische Professionalität in der Vorlesung?",
+   "antworten": [
+    "Situation erkennen, Antinomie benennen, austarieren, reflektieren",
+    "Regel nachschlagen, anwenden, streng kontrollieren und dann bewerten",
+    "Störung beenden, Kind bestrafen, Eltern informieren",
+    "Wissen vermitteln, abfragen, benoten, selektieren"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 26: Situation erkennen → Antinomie benennen → reflektiert austarieren → handeln und reflektieren.",
+   "folie": 26
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "sb2-v10-za01",
+   "vl": 10,
+   "text": "Scholarisierung und Familialisierung regulieren sozial mit, welche Kindheit als normal erscheint.",
+   "wahr": true,
+   "erklaerung": "Folie 9: Beide Prozesse regulieren, wer als Kind gilt und welche Kindheit normal erscheint.",
+   "folie": 9
+  },
+  {
+   "id": "sb2-v10-za02",
+   "vl": 10,
+   "text": "Für Erikson ist das Moratorium der Adoleszenz ein gesellschaftlich gebilligter Aufschub der vollen Verantwortung.",
+   "wahr": true,
+   "erklaerung": "Folie 13: eine Zeit zum Erproben verschiedener Identitäten.",
+   "folie": 13
+  },
+  {
+   "id": "sb2-v10-za03",
+   "vl": 10,
+   "text": "Pädagogische Antinomien zwischen Nähe und Distanz lassen sich durch eine klare Regel auf Dauer auflösen.",
+   "wahr": false,
+   "erklaerung": "Folie 24: Die Spannungen sind unauflösbar; möglich ist nur reflektiertes Austarieren.",
+   "folie": 24
+  }
+ ]
+}

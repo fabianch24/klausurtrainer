@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.21 (24.12.): Fragenlücken gefüllt (FD1 V8, Sb2 V10 und einzelne Punkte; `src/inhalt/<kz>/zusatz/`). Zahl je Vorlesung: `python3 src/daten.py`. Die übrigen Vorlesungen der Februarklausuren sind abgedeckt, nicht wiederholen.
 - 7.20 (24.12.): Die Automatik sichert Erklärungen (`erklaerungenNachholen`) und Lösungen (`blindPruefung`, zwei Modelle müssen widersprechen) ab. Nur mit nachgestellten und Gratis-Modellen geprüft: die erste echte Vorlesung im Januar gegenlesen (Protokollzeile „Gegenprobe“, `meta.modelle.gegenprobe`). FD1-Mehrfachfragen (`-mc`) weiter von Hand.
 - 7.19 (24.12.): Bessere Erklärungen in `src/inhalt/<kz>/erklaerungen.json` (Kennung → [Frageanfang, Text], überlebt die Automatik). Neue Vorlesungen der Automatik können wieder „Folie X“ als Erklärung haben: dann dort ergänzen.
 - 7.18 (24.12.): Feldermodell erklärt jeden Fehler (`felderWarum`, `FELD_MERKE`, `felderFehlerText` in 83-felder.js; Begriffe wie Folien V9, F45–61). Neue Sätze in felder.json brauchen keine eigene Fehlererklärung.
