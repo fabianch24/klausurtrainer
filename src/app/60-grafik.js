@@ -55,12 +55,14 @@ const GRAFIK = {
   // Erste Zeile: Spaltenköpfe (erste Zelle ist die Ecke und darf leer sein). Danach: Zeilenkopf | Zelle | Zelle.
   matrix(zeilen) {
     const rows = zeilen.map((z) => z.split("|").map((x) => x.trim()));
-    // Spalten nie schmaler als das längste Wortstück (mit Silbentrennung), die Zeilenköpfe mindestens 80 px, damit lange
-    // Begriffe wie „Fixationsdauer“ höchstens einmal getrennt werden. Reicht die Breite nicht, scrollt die Tabelle seitlich.
-    const box = h("div", { class: "g-matrix", style: "grid-template-columns: minmax(max(80px, min-content), .7fr) repeat(" + (rows[0].length - 1) + ", minmax(min-content, 1fr))" });
+    // Spalten nie schmaler als das längste Wortstück (mit Silbentrennung). Reicht die Breite nicht, scrollt die Tabelle
+    // seitlich. Auf dem Handy wird jede Zeile ein eigener Block, dann steht über jeder Angabe ihr Spaltenname (data-spalte).
+    const box = h("div", { class: "g-matrix", style: "grid-template-columns: minmax(min-content, .7fr) repeat(" + (rows[0].length - 1) + ", minmax(min-content, 1fr))" });
+    const namen = [];
     rows.forEach((r, i) => r.forEach((c, j) => {
-      if (i === 0 || j === 0) return box.append(c ? inline(c, "div", "kopf") : h("div", { class: "leer" }));
-      const [a, b] = c.split("::").map((x) => x.trim()), el = h("div", { class: "zelle" });
+      if (i === 0) { const el = c ? inline(c, "div", "kopf spalte") : h("div", { class: "leer" }); namen[j] = el.textContent; return box.append(el); }
+      if (j === 0) return box.append(c ? inline(c, "div", "kopf zeile") : h("div", { class: "leer" }));
+      const [a, b] = c.split("::").map((x) => x.trim()), el = h("div", { class: "zelle", "data-spalte": namen[j] || "" });
       if (b) el.append(inline(a, "b"), inline(b)); else el.append(inline(a));
       box.append(el);
     }));

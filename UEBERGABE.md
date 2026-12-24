@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.12 (24.12.): Tabellen-Grafiken (`:::matrix`) lesbar, am Handy mit Spaltenname je Angabe. In der Kopfzeile bei leerer Ecke mit `|` beginnen, sonst nicht; alle Zeilen gleich viele Zellen.
 - 7.11 (24.12.): Alle Zusammenfassungen der drei Februarklausuren sind jetzt einmal gegen die Folien gelesen (Sb1, Sb2, Fd1, Fw1 V1–9). Fd1-Trilemma (Boger) wird auf den Folien nicht erklärt. Nachlesen ist erledigt, nicht wiederholen; neue Vorlesungen der Automatik aber prüfen (Sb1 V7 und Fw1 V9 waren schlecht).
 - 7.10 (24.12.): Folienansicht zeigt keine „(Fassung …)“-Dateien mehr und sucht nur im Fach der Vorlesung; neu.mjs ersetzt nie mit „(Fassung …)“ oder Folien aus früherem Jahr (`istVorjahr`). Alle Lernstoff-Folientexte mit den Drive-PDFs verglichen (außer Sb2 V2, zu groß, nur Text gelesen).
 - 7.9 (24.12.): Fragen der Februarklausuren gegen die Folien geprüft (automatisch erzeugte Vorlesungen VL5+ und Zusatzaufgaben gelesen; handgeschriebene VL1–4 und Karteikarten nur stichprobenweise). Falle: Sb1 V6 liegt in Drive zweimal, „(Fassung Prof. Frey)“ ist das Vorjahr; `neu.mjs` überschreibt damit nicht mehr.
