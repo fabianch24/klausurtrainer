@@ -263,7 +263,7 @@ function alsFrage(id) { // Aussagen werden im Test zu Fragen mit „Wahr“ und 
   if (istGruppe(id)) { // ab 7.13: vier Aussagen als eine Ankreuzaufgabe, wie „richtig oder falsch“ in den Altklausuren
     const ds = teileVon(id).map((x) => S.items[x].d);
     return { frage: "Welche Aussagen sind richtig?", antworten: ds.map((x) => x.text), richtig: ds.map((x, i) => (x.wahr ? i : -1)).filter((i) => i >= 0), mehrfach: true,
-      erklaerung: ds.filter((x) => !x.wahr).map((x) => "- " + x.erklaerung).join("\n"), folie: ds[0].folie, vl: ds[0].vl };
+      erklaerung: ds.filter((x) => !x.wahr).map((x) => "- „" + x.text + "“ " + x.erklaerung).join("\n"), folie: ds[0].folie, vl: ds[0].vl };
   }
   const { typ, d } = S.items[id];
   return typ === "a" ? { frage: d.text, antworten: ["Wahr", "Falsch"], richtig: [d.wahr ? 0 : 1], mehrfach: false, erklaerung: d.erklaerung, folie: d.folie, vl: d.vl, fest: true } : d;

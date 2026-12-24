@@ -148,6 +148,15 @@ def modul(kz):
             passt = lambda d: all(int(z) <= (vls[nr].get("folien") or 10 ** 6) for z in re.findall(r"\d+", str(d.get("folie", ""))))
             for art in ("fragen", "karten", "aussagen", "reihen"):
                 m[art] += [{k: (ausschreiben(v) if k in TEXTFELDER else v) for k, v in d.items()} for d in filter(None, map(stoff, filter(passt, jz.get(art, []))))]
+    # Erklärungen (ab 7.19): ersetzt Erklärungen, die nur „Folie X“ nannten. Eigene Datei, damit sie den Neubau durch die Automatik überlebt.
+    # Eintrag: Kennung -> [Anfang der Frage, Erklärung]. Passt der Anfang nicht mehr (Aufgabe neu erzeugt), bleibt die neue Erklärung stehen.
+    pfad = os.path.join(ordner, "erklaerungen.json")
+    if os.path.exists(pfad):
+        besser = json.load(open(pfad, encoding="utf-8"))
+        for d in m["fragen"] + m["aussagen"]:
+            e = besser.get(d["id"])
+            if e and (d.get("frage") or d.get("text", "")).startswith(e[0]):
+                d["erklaerung"] = ausschreiben(e[1])
     # Folie für Folie (ab 5.56, werkzeug/vorlesung/mitlesen.mjs): gilt für automatische und von Hand geschriebene Einheiten
     for pfad in sorted(glob.glob(os.path.join(ordner, "mitlesen", "v[0-9][0-9].json"))):
         nr = int(os.path.basename(pfad)[1:3])
