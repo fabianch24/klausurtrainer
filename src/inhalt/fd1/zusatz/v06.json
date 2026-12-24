@@ -17,6 +17,69 @@
    "mehrfach": false,
    "erklaerung": "Ziel ist Ambiguitätstoleranz: Mehrdeutigkeit aushalten.",
    "folie": 35
+  },
+  {
+   "id": "fd1-v6-mc01",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Welche Sozialisationsinstanzen liegen auf der Meso-Ebene?",
+   "antworten": [
+    "Familie",
+    "Peergroup",
+    "Schule und Klasse",
+    "gesellschaftliche Normen",
+    "das Individuum"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Gesellschaftliche Normen bilden die Makro-Ebene, das Individuum die Mikro-Ebene.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-mc02",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Welche Aussagen zur Antolin-Studie (Meier 2019) sind richtig?",
+   "antworten": [
+    "Bei den meisten Kindern änderte sich die intrinsische Lesemotivation nicht.",
+    "Bei manchen Kindern ging die intrinsische Lesemotivation sogar zurück.",
+    "Als Erklärung gilt, dass Kontrolle durch die Lehrkraft Leistungsorientierung vor Genuss stellt.",
+    "Bei fast allen Kindern stieg die intrinsische Lesemotivation deutlich.",
+    "Untersucht wurden Gymnasialklassen der Oberstufe."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "60 % ohne Veränderung, 20 % Rückgang, 20 % Zunahme, untersucht in sieben vierten Klassen.",
+   "folie": 31
+  },
+  {
+   "id": "fd1-v6-mc03",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Aussagen zu stillen Lesezeiten (Sustained Silent Reading) und Lautleseverfahren treffen für 12- bis 13-jährige schwache Lesende zu?",
+   "antworten": [
+    "Stille Lesezeiten zeigten keine messbaren Effekte auf die Leseflüssigkeit.",
+    "Lautleseverfahren wirken deutlich auf Leseflüssigkeit und Textverstehen.",
+    "Bei stillen Lesezeiten wählen die Kinder ihr Buch selbst.",
+    "Stille Lesezeiten sind den Lautleseverfahren empirisch klar überlegen.",
+    "Lautleseverfahren sind empirisch kaum belegt."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Für Lautleseverfahren gibt es klare Belege, für Vielleseverfahren nur uneindeutige.",
+   "folie": "32–33"
   }
  ],
  "aussagen": [

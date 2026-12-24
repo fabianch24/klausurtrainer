@@ -53,6 +53,70 @@
    "mehrfach": false,
    "erklaerung": "Gough und Tunmer (1986): Fehlt eine der beiden Fähigkeiten, gelingt das Verstehen nicht.",
    "folie": 21
+  },
+  {
+   "id": "fd1-v2-mc01",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Zuordnungen von Modelltyp und Leistung sind richtig?",
+   "antworten": [
+    "Erwerbsmodelle skizzieren einen idealtypischen Verlauf von Phasen des Kompetenzerwerbs.",
+    "Prozessmodelle bestimmen die kognitiven Teilleistungen beim Lesen und erklären ihr Zusammenwirken.",
+    "Erziehungsmodelle erklären, warum und unter welchen Bedingungen jemand eine Kompetenz (nicht) erwirbt.",
+    "Messmodelle beschreiben, in welcher Reihenfolge Kinder das Lesen lernen.",
+    "Prozessmodelle vergleichen die Leistungen ganzer Länder mit Durchschnittswerten."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Reihenfolge des Lernens beschreiben Erwerbsmodelle. Leistungen unterscheiden und Gruppen oder Länder vergleichbar machen ist Aufgabe der Messmodelle.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v2-mc02",
+   "vl": 2,
+   "stufe": 1,
+   "frage": "Was gehört nach der Kompetenzdefinition von Weinert (2001) zu einer Kompetenz?",
+   "antworten": [
+    "kognitive Fähigkeiten und Fertigkeiten, um Probleme zu lösen",
+    "motivationale Bereitschaften",
+    "volitionale (willentliche) Bereitschaften",
+    "soziale Bereitschaften und Fähigkeiten",
+    "angeborene Eigenschaften, die sich nicht erwerben lassen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Weinert nennt verfügbare oder erwerbbare kognitive Fähigkeiten sowie motivationale, volitionale und soziale Bereitschaften. Nicht Erwerbbares gehört gerade nicht dazu.",
+   "folie": 3
+  },
+  {
+   "id": "fd1-v2-mc03",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welche Aussagen zu den IGLU-Ergebnissen aus der Vorlesung treffen zu?",
+   "antworten": [
+    "Rund ein Viertel der Viertklässlerinnen und Viertklässler liest nicht ausreichend gut.",
+    "Dieser Anteil ist gegenüber 2016 gestiegen.",
+    "Der Anteil sehr starker Leserinnen und Leser ist gesunken.",
+    "Der Anteil auf der untersten Stufe hat sich seit 2016 halbiert.",
+    "Der Anteil sehr starker Leserinnen und Leser liegt inzwischen bei einem Viertel."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "25,4 % lesen nicht ausreichend (2016: etwa ein Fünftel). Stufe 5 sank von 11 % auf 8,9 %, Stufe 1 stieg leicht von 5,5 % auf 6 %.",
+   "folie": 17
   }
  ],
  "aussagen": [

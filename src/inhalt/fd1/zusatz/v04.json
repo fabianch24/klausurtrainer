@@ -53,6 +53,71 @@
    "mehrfach": false,
    "erklaerung": "Dazu gehören Typografie, Wortlänge, Satzlänge und Worthäufigkeit.",
    "folie": 24
+  },
+  {
+   "id": "fd1-v4-mc01",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Welche Merkmale machen nach Rasinski (2004) Leseflüssigkeit aus?",
+   "antworten": [
+    "Geschwindigkeit",
+    "Genauigkeit",
+    "Prosodie (sinngebende Betonung)",
+    "Kenntnis literarischer Gattungen",
+    "Deutung der Absicht eines Textes"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Zur Leseflüssigkeit gehören Tempo, Genauigkeit und sinngebendes Betonen. Gattungswissen und Deutung sind Leistungen auf höheren Ebenen.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v4-mc02",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Wodurch zeichnen sich Lautleseverfahren gegenüber Vielleseverfahren aus?",
+   "antworten": [
+    "Wiederholung",
+    "ein Lesemodell",
+    "Kontrolle",
+    "Korrektur",
+    "freie Buchwahl ohne Rückmeldung"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Wiederholung, Modell, Kontrolle und Korrektur kennzeichnen Lautleseverfahren. Freie Wahl ohne Rückmeldung passt zu den stillen Lesezeiten.",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v4-mc03",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche Merkmale der sprachlichen Oberfläche bestimmen die Lesbarkeit eines Textes?",
+   "antworten": [
+    "typografische Merkmale",
+    "Wortlänge",
+    "Satzlänge",
+    "lexikalische Frequenz (wie häufig Wörter sind)",
+    "die Deutungsoffenheit des Textes"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Lesbarkeit meint nur die sprachliche Oberfläche. Deutungsoffenheit betrifft die Verständnisebene. Der Lesbarkeitsindex (LIX) erfasst davon nur Wort- und Satzlänge.",
+   "folie": 21
   }
  ],
  "aussagen": [

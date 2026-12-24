@@ -17,6 +17,70 @@
    "mehrfach": false,
    "erklaerung": "Durch Altersentgrenzung lesen auch Erwachsene solche Bücher.",
    "folie": 14
+  },
+  {
+   "id": "fd1-v7-mc01",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche der folgenden Punkte sind Aspekte literarischen Lernens nach Spinner (2007)?",
+   "antworten": [
+    "sich auf ungewohnte Sprache einlassen",
+    "psychologisches Erkunden",
+    "über Fiktion und Wirklichkeit nachdenken",
+    "symbolische Bedeutungen erschließen",
+    "die Lesegeschwindigkeit steigern"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Lesetempo gehört zur Leseflüssigkeit, nicht zu den zehn Aspekten literarischen Lernens.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-mc02",
+   "vl": 7,
+   "stufe": 3,
+   "frage": "Welche Fragen zielen nach König (2020) auf die paratextuelle Fiktionswahrnehmung oder auf Prototypen faktualen Erzählens?",
+   "antworten": [
+    "„Kann man das auch schon merken, wenn man das Buch in die Hand nimmt?“",
+    "„Von wem stammt denn die Geschichte?“",
+    "„Wie kann man eine erfundene Geschichte von einer echten unterscheiden?“",
+    "„Hat Mias Papa die Geschichte von Prima erfunden?“",
+    "„Wie schnell hast du die Seite gelesen?“"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Frage nach Mias Papa zielt auf die Fiktion innerhalb der Geschichte (intradiegetisch). Das Lesetempo hat mit Fiktionsverstehen nichts zu tun.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-mc03",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussagen zu Freudenbergs (2014) „Stolperkompetenz“ sind richtig?",
+   "antworten": [
+    "Literatur soll irritieren können.",
+    "Kinder sollen Irritationsbereitschaft ausbilden.",
+    "Freudenberg stellt sich gegen das Kompetenzparadigma.",
+    "Irritationen sollen möglichst rasch durch eine richtige Deutung aufgelöst werden.",
+    "Der Ansatz stützt sich auf Modelle der Leseflüssigkeit."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Freudenberg knüpft an Kunstverständnisse der Abweichung an (Šklovskij, Rosa), nicht an Lesemodelle, und will Irritation gerade nicht glätten.",
+   "folie": 12
   }
  ],
  "aussagen": [

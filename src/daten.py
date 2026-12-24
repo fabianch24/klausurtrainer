@@ -214,10 +214,10 @@ PRUEFUNGEN = [
      "module": ["fd1-lit"],
      # Probeklausur (ab 7.13) nach der Altklausur vom 22.07.2025: Einfachwahl, Mehrfachwahl und richtig/falsch, nach Themen geordnet.
      "klausur": {"minuten": 90, "offen": True,
-                 "abschnitte": [{"modul": "fd1-lit", "vl": [n], "fragen": 2, "gruppen": 1} for n in range(1, 11)],
+                 "abschnitte": [{"modul": "fd1-lit", "vl": [n], "fragen": 2, "mehrfach": 1, "gruppen": 1} for n in range(1, 11)],
                  "hinweise": [
                      "Aufbau nach der Altklausur Sommer 2025: nach Themen geordnet, Ankreuzen mit einer oder mehreren richtigen Antworten und richtig/falsch.",
-                     "Angenommen: 30 Aufgaben (3 je Vorlesung). Von der Altklausur liegen nur 3 von 8 Seiten vor.",
+                     "Angenommen: 30 Aufgaben (3 je Vorlesung: eine richtige Antwort, mehrere richtige, richtig oder falsch). Von der Altklausur liegen nur 3 von 8 Seiten vor.",
                      "Ohne Teilpunkte gewertet: Eine Aufgabe zählt nur, wenn alles stimmt."]},
      "details": [
          "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Die Folien nennen das Aufgabenformat nicht. Die Altklausur vom Sommer 2025 (Fotos, 3 von 8 Seiten, in deinem Drive) zeigt nur Ankreuzaufgaben: eine oder mehrere richtige Antworten und richtig/falsch. Die Probeklausur ist danach aufgebaut, die Fragen sind eigene Übungsfragen.",
@@ -296,8 +296,9 @@ def pruefen(m, alle_ids):
         if len(f["richtig"]) == len(a): hinweise.append(i + ": alle Antworten richtig")
         if f["stufe"] not in (1, 2, 3): fehler.append(i + ": stufe")
         if any(not s.strip() for s in a + [f["frage"], f["erklaerung"]]): fehler.append(i + ": leerer Text")
-        if fmt.get("optionen") and len(a) not in fmt["optionen"]: hinweise.append(f"{i}: {len(a)} Antworten statt {fmt['optionen']}")
-        if fmt.get("einfach") and f["mehrfach"]: hinweise.append(i + ": mehrere richtige Antworten")
+        zusatz_mc = "-mc" in i  # ab 7.14: Mehrfachwahl wie in der Altklausur, von Hand, 4 bis 6 Antworten
+        if not zusatz_mc and fmt.get("optionen") and len(a) not in fmt["optionen"]: hinweise.append(f"{i}: {len(a)} Antworten statt {fmt['optionen']}")
+        if not zusatz_mc and fmt.get("einfach") and f["mehrfach"]: hinweise.append(i + ": mehrere richtige Antworten")
         if not f["mehrfach"]:
             L = [len(x) for x in a]
             if len(f["richtig"]) == 1 and L[f["richtig"][0]] == max(L) and sorted(L)[-2] * 1.25 < max(L): hinweise.append(i + ": richtige Antwort ist deutlich die längste")

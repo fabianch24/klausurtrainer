@@ -17,6 +17,69 @@
    "mehrfach": false,
    "erklaerung": "Fünf wiederkehrende Aufgaben zu Handlung und Perspektive. Für sehr schwache Leser reicht er nicht.",
    "folie": 19
+  },
+  {
+   "id": "fd1-v10-mc01",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Was kritisiert Schulze (2023) zufolge eine machtkritische Sicht an Kinder- und Jugendliteratur?",
+   "antworten": [
+    "Armut und Lebenswelten der Arbeiterklasse bleiben oft unsichtbar.",
+    "Weibliche Figuren werden geschlechterstereotyp dargestellt.",
+    "Nicht-weiße Figuren werden exotisiert.",
+    "Kinderbücher enthalten zu wenige Reime.",
+    "Bilderbücher arbeiten zu oft mit Text und Bild zugleich."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Kritisiert werden fehlende und abwertende oder stereotype Darstellungen benachteiligter Gruppen, nicht die Form der Bücher.",
+   "folie": "7–8"
+  },
+  {
+   "id": "fd1-v10-mc02",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "Welche drei Pole bilden das Inklusions-Trilemma nach Boger (2016)?",
+   "antworten": [
+    "Anerkennung von Differenz",
+    "Universalisierung von Gleichheit",
+    "Dekonstruktion von Differenzkategorien",
+    "Selektion nach Leistung",
+    "Standardisierung der Lesetests"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Das Trilemma besteht aus Anerkennung, Gleichheit (Universalisierung) und Dekonstruktion.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-mc03",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Entwicklungen gehören laut Vorlesung zum Kampf um kulturelle Teilhabe und Repräsentation?",
+   "antworten": [
+    "Arbeiterbildungsvereine und der Kampf der Sufragetten",
+    "der Kampf der US-Bürgerrechtsbewegung gegen getrennte Schulen",
+    "die UN-Behindertenrechtskonvention und das Inklusionsparadigma",
+    "die preußische Zensur als Förderung von Vielfalt",
+    "die Einführung standardisierter Lesetests"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Genannt werden außerdem der „Klassikersturz“ der 1968er und feministische sowie interkulturelle Forderungen.",
+   "folie": 4
   }
  ],
  "aussagen": [

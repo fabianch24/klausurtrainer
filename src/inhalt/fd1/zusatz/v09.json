@@ -35,6 +35,69 @@
    "mehrfach": false,
    "erklaerung": "Zum Beispiel können Geschlecht und Herkunft zusammenwirken.",
    "folie": 16
+  },
+  {
+   "id": "fd1-v9-mc01",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was kennzeichnet Erzählungen bis zum Ende der Grundschulzeit?",
+   "antworten": [
+    "zunehmend adressatenorientierte Gestaltung",
+    "klar erkennbare Exposition und Planbruch",
+    "mündliches Erzählen ist dem schriftlichen noch deutlich voraus",
+    "Erzählungen sind meist nur eine ungeordnete Aufzählung einzelner Elemente.",
+    "Schriftliches Erzählen ist dem mündlichen weit überlegen."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Formelhaft und ungeordnet erzählen Kinder eher im Vorschulalter. Der Vorsprung des Mündlichen besteht am Ende der Grundschule noch.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v9-mc02",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Ein Kind schreibt: klare Einleitung, deutlicher Planbruch, klare Pointe, Er-Form im Präteritum, wörtliche Rede in Szenen. Was spricht nach dem Modell von Boueke und Augst für die höchste Stufe?",
+   "antworten": [
+    "Aufbau mit Rahmen, Szenen, Planbruch und klarer Pointe",
+    "mehr Er-Erzählungen im Präteritum mit Dialogen",
+    "adressaten- und musterorientierter Spannungsaufbau",
+    "Einzelelemente ohne Planbruch",
+    "viele „und dann“ bei höchstens ahnbarem Planbruch"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Einzelelemente gehören zu Stufe 1, die „und dann“-Reihe zu Stufe 2.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-mc03",
+   "vl": 9,
+   "stufe": 3,
+   "frage": "Welche Konsequenzen für den Unterricht zieht die Vorlesung zur Erzählkompetenz?",
+   "antworten": [
+    "Peers nutzen, etwa durch Tutoring und Ko-Konstruktion",
+    "schriftliches Erzählen prozess- und ressourcenorientiert unterstützen",
+    "Merkmale guten Erzählens mit den Kindern „erforschen“",
+    "mündliche Erzählkreise als wirksamstes Mittel einsetzen",
+    "Kinder erst schreiben lassen, wenn sie fehlerfrei erzählen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Erzählkreise unterstützen den Erwerb wahrscheinlich nicht, weil Leistungssituation und Mitteilungsbedürfnis im Konflikt stehen.",
+   "folie": "14–15"
   }
  ],
  "aussagen": []
