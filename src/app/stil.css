@@ -1061,6 +1061,9 @@ button.ft-chip { cursor: pointer; }
 .ft-inhalt { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 6px 8px; min-width: 0; }
 .ft-leer { color: var(--leise, #888); font-size: .8rem; font-style: italic; }
 .ft-meldung { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--rot, #d33) 12%, var(--blatt)); font-size: .88rem; }
+.ft-meldung p, .ft-fehler p, .ft-merke { margin: 0; }
+.ft-meldung > div, .ft-rueckblick { display: flex; flex-direction: column; gap: 6px; }
+.ft-fehler, .ft-merke { font-size: .88rem; }
 .ft-start-karte { text-align: left; }
 @media (min-width: 900px) {
   .ft { grid-template-columns: repeat(5, minmax(0, 1fr)); }

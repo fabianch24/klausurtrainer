@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.18 (24.12.): Feldermodell erklärt jeden Fehler (`felderWarum`, `FELD_MERKE`, `felderFehlerText` in 83-felder.js; Begriffe wie Folien V9, F45–61). Neue Sätze in felder.json brauchen keine eigene Fehlererklärung.
 - 7.17 (24.12.): „Wiederholen“ nach Test/Probeklausur (`testGruppen`, `wiederholenBlock`, `zurZusammenfassung` in 77-extras.js; Feld `vl` im Verlauf). Erscheint erst nach dem nächsten Test.
 - 7.16 (24.12.): Startkarte hat „Heute“ für alle Klausurfächer (`heutePlan`, `heuteFach` in 74-plan.js; Wahl des Tages in `kt-held`).
 - 7.15 (24.12.): Gesamtprüfung nach 7.2–7.14: keine größeren Fehler, Tempo und Zurückwischen in Ordnung (Chromium; echtes iPhone ungeprüft). Nicht wiederholen. Die Meldungen „null“, „Leere Seite“ aus zufallsklicks.js und „<er>“ aus rundgang.js sind Fehlalarme.

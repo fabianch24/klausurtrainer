@@ -7,13 +7,38 @@
 const FELDER = [["VF", "Vorfeld"], ["LSK", "linke Satzklammer"], ["MF", "Mittelfeld"], ["RSK", "rechte Satzklammer"], ["NF", "Nachfeld"]];
 const FELD_NAME = Object.fromEntries(FELDER);
 const FELD_TYPEN = [["V2", "Verbzweit (V2)", "Aussagesätze: genau eine Konstituente vor dem finiten Verb"], ["V1", "Verberst (V1)", "Entscheidungsfragen, Imperative, Wunsch- und Ausrufesätze"], ["VL", "Verbletzt (VL)", "Nebensätze mit Konjunktion in der linken Satzklammer"]];
-const FELD_HINWEIS = {
-  VF: "Vor dem finiten Verb steht im Aussagesatz genau eine (beliebig komplexe) Konstituente: das Vorfeld.",
-  LSK: "Das finite Verb (im Nebensatz die einleitende Konjunktion) steht in der linken Satzklammer.",
-  MF: "Alles zwischen den beiden Satzklammern gehört ins Mittelfeld.",
-  RSK: "Infinitiv, Partizip und abgetrennte Partikeln (im Nebensatz auch das finite Verb) bilden die rechte Satzklammer.",
-  NF: "Nach der rechten Satzklammer steht das Nachfeld, meist mit Nebensätzen gefüllt.",
+/* Erklärung eines Fehlers (ab 7.18), in der Sprache der Folien (V9, F45–61): welches Feld, warum gerade hier (mit den Klammerwörtern
+   dieses Satzes) und die Regel zum Merken. */
+const FELD_MERKE = {
+  VF: "Vorfeld = vor der linken Klammer. Im Aussagesatz genau eine Konstituente (V2).",
+  LSK: "Linke Klammer = finites Verb oder Konjunktion, nie beides.",
+  MF: "Mittelfeld = zwischen den Klammern. Zuerst beide Klammern suchen.",
+  RSK: "Rechte Klammer = Infinitiv, Partizip, Partikel; im Nebensatz auch das finite Verb.",
+  NF: "Nachfeld = nach der rechten Klammer, vor allem Nebensätze.",
 };
+const FELD_INS = { VF: "ins Vorfeld", LSK: "in die linke Satzklammer", MF: "ins Mittelfeld", RSK: "in die rechte Satzklammer", NF: "ins Nachfeld" };
+function felderWarum(teile, i, typ, nebensatz) {
+  const [wort, richtig] = teile[i], ende = nebensatz || typ === "VL", q = "„" + wort + "“";
+  const klammer = (f) => teile.filter((t) => t[1] === f).map((t) => "„" + t[0] + "“").join(" ");
+  const lsk = klammer("LSK"), rsk = klammer("RSK");
+  if (richtig === "LSK") return ende ? q + " ist die Konjunktion, die den Nebensatz einleitet." : q + " ist das finite (gebeugte) Verb.";
+  if (richtig === "RSK") return ende ? q + " ist der Verbteil am Satzende. Im Nebensatz gehört auch das finite Verb hierher." : q + " gehört zum Verb, ist aber nicht finit (Infinitiv, Partizip oder abgetrennte Partikel).";
+  if (richtig === "VF") return ende ? q + " ist das Pronomen am Anfang des Relativsatzes und steht vor der (hier leeren) linken Klammer."
+    : typ === "V1" ? "Beim Imperativ kann das Vorfeld gefüllt sein: " + q + " steht vor dem Verb " + lsk + "."
+    : q + " steht vor dem finiten Verb " + lsk + (/ /.test(wort) ? ". Mehrere Wörter können zusammen eine Konstituente sein." : ".");
+  if (richtig === "MF") return lsk && rsk ? q + " steht zwischen " + lsk + " und " + rsk + "."
+    : lsk ? q + " steht nach " + lsk + ". Die rechte Klammer bleibt hier leer, es ist trotzdem das Mittelfeld."
+    : q + " steht vor " + rsk + ". Die linke Klammer bleibt hier leer.";
+  return rsk ? q + " steht hinter der rechten Klammer " + rsk + "." : "Die rechte Klammer ist hier leer. " + q + " ist ein Nebensatz am Satzende und steht trotzdem im Nachfeld.";
+}
+/* daneben: { Baustein-Nummer: gewähltes Feld }. Jede Merkregel nur einmal, auch bei mehreren Fehlern desselben Felds. */
+function felderFehlerText(teile, daneben, typ, nebensatz) {
+  const nr = Object.keys(daneben).map(Number); if (!nr.length) return null;
+  return [nr.map((i) => h("div", { class: "ft-fehler" },
+      h("p", null, h("b", null, "„" + teile[i][0] + "“ gehört " + FELD_INS[teile[i][1]] + ","), " nicht " + FELD_INS[daneben[i]] + "."),
+      h("p", null, felderWarum(teile, i, typ, nebensatz)))),
+    [...new Set(nr.map((i) => teile[i][1]))].map((f) => h("p", { class: "ft-merke" }, h("b", null, "Merke: "), FELD_MERKE[f]))];
+}
 S.felder = null; // { pid, modus, ids, i, runde, ordnung, platz, wahl, fehlerS, sauber, fehler, fertig, bereit, log, vorbei, xp, stempel }
 const felderSaetze = (p) => modsVon(p).flatMap((m) => m.felder || []);
 const felderRekorde = () => ls.get("kt-felder", {}) || {};
@@ -21,7 +46,7 @@ function felderAufgabe(F) { // aktuelle Teilaufgabe: erst der Satz, dann (wenn v
   const d = F.ids.map((id) => F.satz[id])[F.i];
   return F.runde === 0 ? { d, teile: d.teile, erkl: d.erkl, nebensatz: false } : { d, teile: d.ns.teile, erkl: d.ns.erkl, nebensatz: true };
 }
-function felderRunde(F) { const a = felderAufgabe(F); F.platz = a.teile.map(() => null); F.wahl = null; F.fertig = false; F.bereit = false; F.meldung = null;
+function felderRunde(F) { const a = felderAufgabe(F); F.platz = a.teile.map(() => null); F.wahl = null; F.fertig = false; F.bereit = false; F.meldung = null; F.daneben = {};
   F.ordnung = a.teile.map((_, i) => i); if (F.modus === "probe") F.ordnung = shuffle(F.ordnung); }
 function felderWaehle(p, modus) {
   const alle = felderSaetze(p), satz = Object.fromEntries(alle.map((x) => [x.id, x]));
@@ -46,7 +71,7 @@ function felderChip(i) {
 function felderFeld(f) {
   const F = S.felder; if (!F || F.vorbei || F.fertig || F.wahl == null) return;
   const a = felderAufgabe(F), i = F.wahl, richtig = a.teile[i][1];
-  if (F.modus !== "probe" && f !== richtig) { F.fehlerS++; F.fehler++; F.meldung = { chip: a.teile[i][0], gewaehlt: f, hinweis: FELD_HINWEIS[richtig] }; ton("falsch"); render(); return; }
+  if (F.modus !== "probe" && f !== richtig) { F.fehlerS++; F.fehler++; F.meldung = { [i]: f }; if (!(i in F.daneben)) F.daneben[i] = f; ton("falsch"); render(); return; }
   F.platz[i] = f; F.wahl = null; F.meldung = null;
   if (F.platz.every((x) => x != null)) { if (F.modus === "probe") F.bereit = true; else { F.fertig = true; ton("ok"); } } else ton("klick");
   render();
@@ -54,7 +79,7 @@ function felderFeld(f) {
 function felderWeiter() {
   const F = S.felder; if (!F || F.vorbei) return;
   const a = felderAufgabe(F);
-  F.log.push({ id: a.d.id, nebensatz: a.nebensatz, platz: F.platz.slice() });
+  F.log.push({ id: a.d.id, nebensatz: a.nebensatz, platz: F.platz.slice(), daneben: F.daneben });
   if (!a.nebensatz && a.d.ns) { F.runde = 1; felderRunde(F); return render(); } // danach der Nebensatz
   if (F.modus !== "probe" && F.fehlerS === 0) F.sauber++;
   F.fehlerS = 0; F.i++; F.runde = 0;
@@ -100,6 +125,7 @@ function viewFelder(p) {
   const satzText = a.teile.slice().map((t) => t[0]).join(" ");
   const loesungsfeld = F.fertig ? h("section", { class: "blatt stapel ft-loesung", "data-k": "felder-loesung" }, h("span", { class: "label" }, F.fehlerS ? "Geschafft, mit " + mehrzahl(F.fehlerS, "Fehlgriff", "Fehlgriffen") : "Fehlerfrei!"),
     inline(a.erkl, "p", "klein"), leereFelder(a.teile),
+    F.fehlerS && Object.keys(F.daneben).length ? h("div", { class: "ft-rueckblick", "data-k": "felder-rueckblick" }, h("span", { class: "label" }, "Das war daneben"), felderFehlerText(a.teile, F.daneben, a.d.typ, a.nebensatz)) : null,
     knopf(F.i + 1 >= F.ids.length && !(!a.nebensatz && a.d.ns) ? "Zum Ergebnis" : !a.nebensatz && a.d.ns ? "Weiter: der Nebensatz" : "Nächster Satz", felderWeiter, "felder-weiter", "gross breit")) : null;
   return [
     h("div", { class: "zeile", style: "justify-content:space-between" }, zurueck("Aufhören", () => { S.felder = null; geh("felder", { pid: p.id }); }), h("span", { class: "marker leer" }, probe ? "ohne Rückmeldung" : F.fehler + " Fehlgriffe")),
@@ -108,7 +134,7 @@ function viewFelder(p) {
       a.nebensatz ? h("p", { class: "mini leise" }, "Der Nebensatz aus dem Nachfeld wird jetzt für sich in die Felder zerlegt.") : null,
       !F.fertig ? h("p", { class: "mini leise" }, frei.length ? (F.wahl == null ? "Tippe einen Baustein an, dann das Feld, in das er gehört." : "Jetzt das passende Feld antippen (oder Taste 1–5).") : "Alles zugeordnet.") : null,
       !F.fertig ? h("div", { class: "ft-pool", "data-k": "felder-pool" }, F.ordnung.filter((i) => frei.includes(i)).map((i) => h("button", { class: "ft-chip" + (F.wahl === i ? " gewaehlt" : ""), "data-k": "fchip-" + i, "data-r": window.__kt_test ? a.teile[i][1] : null, onclick: () => felderChip(i), "aria-pressed": F.wahl === i ? "true" : "false" }, inline(a.teile[i][0], "span")))) : null,
-      F.meldung ? h("p", { class: "ft-meldung", role: "status", "data-k": "felder-meldung" }, ic("x"), h("span", null, "„" + F.meldung.chip + "“ gehört nicht ins " + FELD_NAME[F.meldung.gewaehlt] + ". " + F.meldung.hinweis)) : null,
+      F.meldung ? h("p", { class: "ft-meldung", role: "status", "data-k": "felder-meldung" }, ic("x"), h("div", null, felderFehlerText(a.teile, F.meldung, a.d.typ, a.nebensatz))) : null,
       felderTafel(a.teile, F.platz, { aktiv: !F.fertig, wahl: F.wahl, zurueck: probe && !F.fertig, k: "felder-tafel" }),
       probe && F.bereit ? knopf(F.i + 1 >= F.ids.length && !(!a.nebensatz && a.d.ns) ? "Abgeben und auswerten" : !a.nebensatz && a.d.ns ? "Weiter: der Nebensatz" : "Nächster Satz", felderWeiter, "felder-weiter", "gross breit") : null),
     loesungsfeld, fuss()];
@@ -136,7 +162,7 @@ function viewFelderEnde(p, F) {
   const probe = F.modus === "probe", proz = probe ? Math.round(F.ok / Math.max(1, F.n) * 100) : null;
   const sätze = F.log.map((e, k) => { const d = F.satz[e.id], t = e.nebensatz ? d.ns.teile : d.teile, erkl = e.nebensatz ? d.ns.erkl : d.erkl;
     return h("section", { class: "blatt stapel flach", "data-k": "felder-ergebnis-" + k }, h("span", { class: "label" }, (e.nebensatz ? "Nebensatz zu: " : "") + t.map((x) => x[0]).join(" ")),
-      felderTafel(t, null, { loesung: true, gegeben: probe ? e.platz : null, k: "felder-tafel-" + k }), inline(erkl, "p", "klein"), leereFelder(t)); });
+      felderTafel(t, null, { loesung: true, gegeben: probe ? e.platz : null, k: "felder-tafel-" + k }), inline(erkl, "p", "klein"), leereFelder(t), felderFehlerText(t, probe ? Object.fromEntries(t.map((x, i) => [i, e.platz[i]]).filter(([i, f]) => f !== t[i][1])) : e.daneben, d.typ, e.nebensatz)); });
   return [zurueck(p.kurz, () => { S.felder = null; geh("felder", { pid: p.id }); }),
     h("section", { class: "blatt stapel blitz-ende " + fachKlasse(p), "data-k": "felder-ende" },
       h("span", { class: "label" }, probe ? (F.rekord ? "Neuer Bestwert!" : "Ausgewertet") : F.sauber === F.ids.length ? "Alles fehlerfrei!" : "Geschafft"),
@@ -145,7 +171,7 @@ function viewFelderEnde(p, F) {
       spielStempel(F.stempel),
       h("div", { class: "aktionen-zeile", style: "justify-content:center" }, knopf([ic("wdh"), "Nochmal"], () => felderStart(p, F.modus), "felder-nochmal", "klein"),
         knopf("Andere Übung", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-andere", "klein zweit"))),
-    probe ? h("p", { class: "klein leise" }, "Rot markierte Bausteine standen bei dir im falschen Feld; die Lösung zeigt sie im richtigen.") : null,
+    probe ? h("p", { class: "klein leise" }, "Rot markierte Bausteine standen bei dir im falschen Feld; die Lösung zeigt sie im richtigen. Unter jedem Satz steht, warum.") : null,
     ...sätze, fuss()];
 }
 document.addEventListener("keydown", (e) => {
