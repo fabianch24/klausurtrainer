@@ -37,7 +37,7 @@ const fertig = (p) => p.waitForFunction(() => window.__vt.length && window.__vt.
     vt: typeof document.startViewTransition,
   }));
   ok(start.bewegt, 'Bewegung ist an');
-  ok(start.auftritt, 'Startbildschirm tritt nacheinander auf');
+  ok(start.auftritt, 'Startbildschirm blendet ein');
   ok(start.vt === 'function', 'Browser kann View Transitions');
   await p.waitForTimeout(1300);
   ok(!(await p.evaluate(() => document.getElementById('app').classList.contains('auftritt'))), 'Auftritt endet nach gut einer Sekunde');

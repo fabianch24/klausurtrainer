@@ -161,7 +161,9 @@ function einladungAusAdresse() {
   const m = location.hash.match(/^#freund-([A-Za-z0-9-]{10,40})$/);
   if (!m) return;
   S.einladung = { id: m[1].replace(/-/g, "") }; S.ansicht = { name: "freunde" };
+  if (WEG.length) { WEG.length = wegNr + 1; WEG.push(null); wegNr++; } // der Link hat selbst einen Eintrag angelegt
   try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  ansichtErsetzen(S.ansicht);
   if (S.fb) einladungAufloesen();
 }
 window.addEventListener("hashchange", () => { if (/^#freund-/.test(location.hash)) { einladungAusAdresse(); if (S.index) render(); } });

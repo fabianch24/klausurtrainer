@@ -49,7 +49,22 @@ async function laden() {
     if (!x.ok) throw new Error(m.id);
     return x.json();
   }));
-  S.index = index; // erst übernehmen, wenn alles da ist (auch beim Nachladen im laufenden Betrieb)
+  datenUebernehmen(index, mods); // erst übernehmen, wenn alles da ist (auch beim Nachladen im laufenden Betrieb)
+  if (APP_ID) try { const c = await caches.open("lerndaten"); await c.put("lerndaten", new Response(JSON.stringify({ app: APP_ID, index, mods }))); } catch (e) {}
+}
+// Sofortstart (ab 7.2): Die Lerndaten vom letzten Mal liegen auf dem Gerät, die App zeigt sie ohne „Lädt …“ und fragt gleich danach nach neueren
+// (aufNeuesPruefen beim Start). Nur wenn sie zu genau dieser App-Version gehören (Kennung im Kopf der Website, website.py).
+const APP_ID = (document.querySelector('meta[name="kt-app"]') || {}).content || "";
+async function ladenVomGeraet() {
+  if (!APP_ID || !window.caches) return false;
+  try {
+    const r = await (await caches.open("lerndaten")).match("lerndaten"), x = r && await r.json();
+    if (!x || x.app !== APP_ID || !x.index || !x.mods.length) return false;
+    datenUebernehmen(x.index, x.mods); return true;
+  } catch (e) { return false; }
+}
+function datenUebernehmen(index, mods) {
+  S.index = index;
   for (const m of mods) {
     S.module[m.id] = m;
     for (const [feld, typ] of TYPEN) { m[feld] = m[feld] || []; for (const d of m[feld]) S.items[d.id] = { mid: m.id, typ, d }; }
@@ -63,10 +78,11 @@ const vorlesenAn = () => (S.opt.vorlesen === undefined ? !window.__kt_test : !!S
 function einheitenNeuBauen() { for (const id of Object.keys(S.einheiten)) { const m = S.module[id]; if (m) S.einheiten[id] = m.vorlesungen.map((v) => baueEinheit(m, v)); } }
 
 // Neue Inhalte, während die App offen ist: Die Lernpfad-Automatik ergänzt Vorlesungen jederzeit, und am Handy bleibt die App oft
-// tagelang offen. Kommt man nach mindestens 20 Minuten zurück, holt die App die Übersicht neu (fragen/index.json, Kennungen „app“
-// und „daten“ aus src/daten.py). Neue Lerndaten lädt sie still nach. Eine neue App-Version lädt die Seite neu, aber nur, wenn
+// tagelang offen. Beim Start und wenn man nach mindestens 20 Minuten zurückkommt, holt die App die Übersicht neu (fragen/index.json, Kennungen „app“
+// und „daten“ aus src/daten.py). Neue Lerndaten lädt sie still nach. Eine neue App-Version lädt die Seite neu (ab 7.2 erst beim
+// nächsten Weglegen der App, nicht vor den Augen; Herunterziehen holt sie sofort), aber nur, wenn
 // gerade keine Lektion, Klausur, Auswertung, KI-Antwort oder Eingabe läuft. Ansicht und Chat bleiben dabei erhalten (localStorage).
-let inhaltGeprueft = Date.now();
+let inhaltGeprueft = Date.now(), neueFassung = false;
 async function aufNeuesPruefen(sofort) {
   if (!S.index || (!sofort && Date.now() - inhaltGeprueft < 20 * 60000)) return;
   inhaltGeprueft = Date.now();
@@ -74,11 +90,16 @@ async function aufNeuesPruefen(sofort) {
     const r = await fetch("fragen/index.json", { cache: "no-store" }); if (!r.ok) return;
     const neu = await r.json(), ruhig = !imSpiel() && !S.ergebnis && !(S.ki && (S.ki.laeuft || S.ki.entwurf));
     if (!ruhig) { inhaltGeprueft = 0; return; } // beim nächsten Zurückkommen erneut
-    if (neu.app && S.index.app && neu.app !== S.index.app) return location.reload();
+    if (neu.app && S.index.app && neu.app !== (APP_ID || S.index.app)) { if (sofort === true) return location.reload(); neueFassung = true; return; }
     if (neu.daten !== S.index.daten || neu.stand !== S.index.stand) { await laden(); renderWennRuhig(); }
   } catch (e) {}
 }
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") aufNeuesPruefen(); });
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") return aufNeuesPruefen();
+  pauseAbschliessen(); stelleSichern();
+  const ruhig = !imSpiel() && !S.ergebnis && !S.blitz && !S.sprint && !S.leiter && !S.felder && !BLATT && !fokusStand() && !(S.stimme && S.stimme.n) && !(S.ki && (S.ki.laeuft || S.ki.entwurf)) && !(S.tag && (S.tag.planEdit || S.tag.fristEntwurf));
+  if (neueFassung && ruhig) location.reload();
+});
 
 /* ---------- Lernpfad: Einheit = Vorlesung, darin kurze Lektionen ---------- */
 const stuecke = (arr, gr, minRest) => {

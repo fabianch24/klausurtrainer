@@ -1,49 +1,43 @@
 /* ---------- Navigation und Rahmen ---------- */
 const IN_CLAUDE = !!(window.claude && typeof window.claude.use === "function");
-// Ab 5.56 (Fabian: nach dem Zurückgehen nicht wieder ganz oben): Bildlaufstand je Ansicht merken, auf Listen-Ansichten wiederherstellen.
-const BILDLAUF = {}, BILDLAUF_ZURUECK = new Set(["start", "pruefung", "vorlesung", "tag", "recap", "folien", "lernzettel", "suche"]);
-const ansichtKey = (a) => JSON.stringify(a || {});
-const bildlaufMerken = () => { if (S.ansicht) BILDLAUF[ansichtKey(S.ansicht)] = window.scrollY; };
+// Eine Seite öffnen. Verlauf, Zurück-Geste und Bildlaufstand: 67-verlauf.js
+const BILDLAUF_WIEDER = new Set(["start", "tag", "ki", "erfolge", "pruefung", "vorlesung", "recap", "folien", "lernzettel", "suche"]); // beim erneuten Öffnen an der letzten Stelle, zurück immer
 function geh(name, extra) {
-  const vorher = S.ansicht || {};
-  menueZu(); blattZu(true);
+  const ziel = wegZiel; wegZiel = null; // Zurück (Wischen oder Knopf): Es geht zur vorigen Seite, egal welche der Aufruf nennt
+  let a = { ...(extra || {}), name }; const vorher = S.ansicht || {};
+  if (ziel && (ziel.still || seiteKey(a) !== seiteKey(vorher))) a = ziel.a;
+  menueZu(); blattZu(true, true);
   if (!S.lektion && !S.ergebnis && !S.bildlaufAus) bildlaufMerken(); // während und nach einer Lektion gilt der Stand vom Start der Lektion
   S.bildlaufAus = false;
-  S.ansicht = { ...(extra || {}), name }; ls.set("kt-ansicht5", S.ansicht);
-  S.ergebnis = null; S.offen = {};
+  const richtung = ziel && ziel.still ? "zurueck" : wegGehen(a);
+  S.ansicht = a; ls.set("kt-ansicht5", a);
+  S.ergebnis = null;
+  const stelle = richtung === "zurueck" || richtung === "zu" || BILDLAUF_WIEDER.has(a.name) ? BILDLAUF[bildlaufKey(a)] : null;
+  const zeigen = () => { render(); bildlaufHerstellen(stelle); };
+  if (ziel && ziel.still) { auftrittAb = -1e9; return zeigen(); } // beim Wischen hat das Telefon die Bewegung schon gezeigt
   // Die angetippte Prüfungskachel wird zur Kopfkarte der Prüfung, beim Zurückgehen wieder zur Kachel.
   const kachel = (pid) => () => { const k = pid && $app.querySelector('[data-k="p-' + pid + '"]'); return k && k.closest(".fach-karte"); }, kopf = () => $app.querySelector(".pkopf");
-  const held = name === "pruefung" && vorher.name === "start" ? { alt: kachel(S.ansicht.pid), neu: kopf }
-    : vorher.name === "pruefung" && name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
-  const ziel = BILDLAUF_ZURUECK.has(name) ? BILDLAUF[ansichtKey(S.ansicht)] || 0 : 0;
-  wechsel(() => { render(); window.scrollTo(0, ziel); zurueckFalleSetzen(); }, held);
+  const held = a.name === "pruefung" && vorher.name === "start" ? { alt: kachel(a.pid), neu: kopf }
+    : vorher.name === "pruefung" && a.name === "start" ? { alt: kopf, neu: kachel(vorher.pid) } : null;
+  wechsel(zeigen, held, richtung);
 }
-// Zurück wie in einer App (ab 5.62, Fabian: „auf dem iPhone geht Wischen nach rechts zurück, kann man das in den Web-Apps einbauen?“):
-// Auf Seiten mit Zurück-Knopf liegt ein Eintrag im Browser-Verlauf. Die Zurück-Geste des Systems (Safari-Wischen, Android-Zurück) drückt dann den
-// Zurück-Knopf der App, statt die Seite zu verlassen. Als App vom Home-Bildschirm (dort gibt es keine Geste) wischt man vom linken Rand nach rechts.
-let zurueckFalle = false;
-function zurueckFalleSetzen(immer) { if (!zurueckFalle && (immer || document.querySelector("[data-k=zurueck]"))) { try { history.pushState({ kt: 1 }, ""); zurueckFalle = true; } catch (e) {} } }
-window.addEventListener("popstate", () => { if (!zurueckFalle) return; zurueckFalle = false; zurueckEins(); setTimeout(() => zurueckFalleSetzen(), 80); });
-function zurueckEins() { if (MENUE) return menueZu(true); if (BLATT) return blattZu(); const b = document.querySelector("[data-k=zurueck]"); if (b) b.click(); }
-(() => {
-  const app = (window.navigator && navigator.standalone) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
-  let x0 = null, y0 = 0, t0 = 0;
-  document.addEventListener("touchstart", (e) => { const t = e.touches[0]; x0 = app && e.touches.length === 1 && t.clientX < 28 ? t.clientX : null; y0 = t.clientY; t0 = Date.now(); }, { passive: true });
-  document.addEventListener("touchend", (e) => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = Math.abs(t.clientY - y0); x0 = null;
-    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) zurueckEins(); }, { passive: true });
-})();
-// Bildschirmwechsel (ab 5.33): Mit View Transitions gleitet der neue Bildschirm herein und held (alt, neu) verwandelt
-// ein Element ins andere. Ohne View Transitions tauchen die Bausteine nacheinander auf (.auftritt in stil.css).
+// Bildschirmwechsel (ab 5.33, Richtungen ab 7.2 wie auf dem iPhone): „vor“ schiebt die neue Seite von rechts herein, „zurueck“ schiebt sie wieder
+// hinaus, „reiter“ blendet nur kurz über, „auf“ und „zu“ fahren eine Lektion von unten hoch und wieder hinunter (stil.css, data-richtung).
+// held (alt, neu) verwandelt ein Element ins andere. Ohne View Transitions blendet der Inhalt kurz ein (.auftritt).
 // Bei „Bewegung reduzieren“ und in automatischen Tests (BEWEGT, 10-kern.js) sofort.
 const BEWEGUNG_AUS = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
 let auftrittAb = -1e9, auftrittUhr = 0;
-function wechsel(aendern, held) {
+let uebergang = null;
+function uebergangFertig() { if (uebergang) try { uebergang.skipTransition(); } catch (e) {} uebergang = null; }
+function wechsel(aendern, held, richtung) {
+  uebergangFertig();
   const vt = BEWEGT && !!document.startViewTransition && !BEWEGUNG_AUS.matches && !document.hidden;
   if (!vt) { if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); return aendern(); }
   const alt = held && held.alt(); let neu = null;
   if (alt) alt.style.viewTransitionName = "held";
+  document.documentElement.dataset.richtung = alt ? "held" : richtung || "vor";
   try {
-    const t = document.startViewTransition(() => {
+    const t = uebergang = document.startViewTransition(() => {
       if (alt) alt.style.viewTransitionName = "";
       aendern();
       neu = held && held.neu();
@@ -51,10 +45,21 @@ function wechsel(aendern, held) {
     });
     t.ready.catch(() => {});
     t.updateCallbackDone.catch((e) => console.error(e));
-    t.finished.then(() => { if (neu) neu.style.viewTransitionName = ""; }, () => {});
-  } catch (e) { if (alt) alt.style.viewTransitionName = ""; aendern(); }
+    const ende = () => { if (neu) neu.style.viewTransitionName = ""; if (uebergang === t) uebergang = null; };
+    t.finished.then(ende, ende);
+  } catch (e) { uebergang = null; if (alt) alt.style.viewTransitionName = ""; aendern(); }
 }
-const zurueck = (text, onclick) => h("button", { class: "zurueck", "data-k": "zurueck", onclick }, ic("chevron-l"), text);
+// Zurück-Knopf: führt zur vorigen Seite und nennt sie (wie beim iPhone), ohne Verlauf zur Elternseite aus onclick. „Abbrechen“ und „Aufhören“ behalten ihren Namen.
+const SEITEN_NAMEN = { start: "Lernen", tag: "Mein Tag", ki: "KI-Chat", erfolge: "Ich", suche: "Suche", freunde: "Freunde", profil: "Einstellungen", lernzettel: "Lernzettel", test: "Test", ueben: "Üben", fehlerheft: "Fehlerheft", merkliste: "Gemerkt", offen: "Offene Fragen", recap: "Zusammenfassung", folien: "Folien" };
+const seitenName = (a) => (a.name === "pruefung" ? pruefung(a.pid) && pruefName(pruefung(a.pid)) : a.name === "vorlesung" ? "Vorlesung " + a.nr : SEITEN_NAMEN[a.name]) || "Zurück";
+function zurueck(text, onclick) {
+  const v = wegNr > 0 && wegOben().art === "seite" ? WEG[wegNr - 1] : null;
+  const el = h("button", { class: "zurueck", "data-k": "zurueck", onclick: () => {
+    const z = wegNr > 0 && wegOben().art === "seite" ? (wegZiel = { a: WEG[wegNr - 1].a }) : null;
+    onclick(); if (z && wegZiel === z) wegZiel = null;
+  } }, ic("chevron-l"), v && !/^(Abbrechen|Aufhören)$/.test(text) ? seitenName(v.a) : text);
+  el.auf = onclick; return el;
+}
 const knopf = (text, onclick, k, cls, mehr) => h("button", { class: "knopf " + (cls || ""), "data-k": k, onclick, ...(mehr || {}) }, text);
 function setzeOpt(patch) { Object.assign(S.opt, patch); ls.set("kt-opt", S.opt); setzeThema(); render(); }
 function setzeThema() {
@@ -67,7 +72,7 @@ function render() {
   if (S.ansicht && S.ansicht.name === "faecher") S.ansicht.name = "start"; // gemerkter Reiter von vor 7.1
   const fokus = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.k : null;
   const vollbild = !!(S.lektion || S.klausur || (S.ergebnis && S.ergebnis.art === "lektion") || (S.blitz && !S.blitz.vorbei && S.ansicht && S.ansicht.name === "blitz" && S.ansicht.pid === S.blitz.pid) || (S.sprint && !S.sprint.vorbei && S.ansicht && S.ansicht.name === "sprint" && S.ansicht.pid === S.sprint.pid) || (S.leiter && !S.leiter.vorbei && S.ansicht && S.ansicht.name === "leiter" && S.ansicht.pid === S.leiter.pid));
-  document.body.classList.toggle("im-spiel", vollbild);
+  document.body.classList.toggle("im-spiel", vollbild); $app.classList.toggle("leise", leise);
   clearInterval(tick);
   // Auftritt der Bausteine (siehe wechsel); wird währenddessen neu gezeichnet, laufen die Animationen an der gleichen Stelle weiter.
   const seit = performance.now() - auftrittAb; clearTimeout(auftrittUhr);
@@ -172,7 +177,7 @@ function viewStart() {
     fokusStand() ? null : { t: "Fokus " + FOKUS_MIN + (fokusRundenHeute() ? " · " + fokusRundenHeute() + "×" : ""), sub: FOKUS_MIN + " Minuten am Stück lernen", ic: "uhr", k: "fokus-start", los: () => fokusStart() },
     af.je.length > 1 ? { t: "Alles Fällige mischen", sub: af.n + " aus " + af.je.length + " Fächern", ic: "wdh", k: "alles-faellig", los: () => starteAllesFaellig(z && z.p.id) } : null], "kopf-mehr"));
   if (a) out.push(h("div", { class: "streifen" }, h("span", { class: "dehn" }, h("strong", null, "Angefangener Test"), h("small", null, pruefung(a.pid).kurz + " · Aufgabe " + (a.idx + 1) + " von " + a.items.length)),
-    knopf("Fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "klein"),
+    knopf("Fortsetzen", () => testZeigen(a), "test-weiter", "klein"),
     mehrKnopf("test-mehr", "Angefangener Test", [{ t: "Verwerfen", ic: "muell", rot: true, k: "test-weg", los: () => { ls.del("kt-aktiv"); render(); toast("Test verworfen", { t: "Rückgängig", los: () => { ls.set("kt-aktiv", a); render(); } }); } }])));
   out.push(klausurTagKarte()); // ab 6.03: Vortag und Klausurtag ganz oben
   out.push(nameKarte(), sichtHinweis(), fokusPauseKarte());
@@ -180,7 +185,7 @@ function viewStart() {
   if (z) out.push(heldKarte(z));
   out.push(neuKarte(), tagesfrageZeile());
   out.push(faecherListe()); // ab 7.1: Fächer stehen hier statt in einem eigenen Reiter
-  const rechts = [z && z.next ? lernweg(z) : null, S.cloud && !S.nutzer ? kontoBox() : null].filter(Boolean);
+  const rechts = [z && z.next ? lernweg(z) : null, S.cloud && !S.nutzer && !angemeldetErwartet() ? kontoBox() : null].filter(Boolean);
   const kopf = out.shift(); // die drei Punkte wandern in die Kopfleiste
   return [kopf, h("div", { class: "spalten" + (rechts.length ? "" : " eine") }, h("div", { class: "spalte" }, out), rechts.length ? h("div", { class: "spalte" }, rechts) : null)]; // am PC nebeneinander
 }
@@ -312,7 +317,7 @@ function viewPruefung(p) {
     h("div", { class: "dehn" }, h("h1", null, p.titel), h("p", { class: "klein leise" }, [p.ohneKlausur ? "ohne Klausur" : "Klausur " + bisText(p.datum), st.n ? proz(st.ok, st.n) + " % sicher" : null].filter(Boolean).join(" · ")))));
   if (!hat) return [...out, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff.")];
   out.push(h("div", { class: "segment voll", role: "tablist", "aria-label": "Bereich" }, FACH_REITER.map(([id, name]) => h("button", { type: "button", role: "tab", "data-k": "fr-" + id, "aria-selected": id === reiter ? "true" : "false", "aria-pressed": id === reiter ? "true" : "false",
-    onclick: () => { S.fachReiter[p.id] = id; S.ansicht = { ...S.ansicht, reiter: id }; ls.set("kt-ansicht5", S.ansicht); render(); } }, name))));
+    onclick: () => { S.fachReiter[p.id] = id; ansichtErsetzen({ ...S.ansicht, reiter: id }); render(); } }, name))));
   if (reiter === "vl") out.push(fachVorlesungen(p, ms)); else if (reiter === "ueben") out.push(fachUeben(p, ms, st)); else out.push(fachPlan(p));
   return out;
 }
@@ -504,7 +509,7 @@ function viewTestStart(p) {
         h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."),
         !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null,
         offenNachTest(p) ? h("li", { "data-k": "test-offen-hinweis" }, "Die Klausur hat vermutlich auch offene Fragen: danach geht es mit solchen weiter.") : null)),
-    a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => { S.klausur = a; render(); }, "test-weiter", "gross breit") : null,
+    a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => testZeigen(a), "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
     n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08
     testVerlauf(p)]; // ab 5.77

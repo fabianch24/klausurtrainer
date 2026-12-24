@@ -645,11 +645,9 @@ select.eingabe { appearance: auto; }
 .knopf:active:not(:disabled), .opt:active:not(:disabled), .spiel-karte:active, .lesen-karte:active, .ki-vorschlag:active, .tab:active, .rund:active, .dreipunkt:active {
   transform: scale(.95); transition-duration: .12s; }
 
-/* Auftritt: Beim Öffnen eines Bildschirms (ohne View Transitions) und beim Start tauchen die Bausteine nacheinander auf.
+/* Auftritt: Beim Öffnen eines Bildschirms (ohne View Transitions) und beim Start blendet der Inhalt kurz ein, ohne zu wandern (ab 7.2).
    --seit verschiebt die Animation, wenn der Bildschirm währenddessen neu gezeichnet wird, damit nichts springt. */
-.auftritt > * { --i: 6; animation: auftauchen .7s var(--feder-weich) backwards; animation-delay: calc(var(--i) * 50ms - var(--seit, 0ms)); }
-.auftritt > :nth-child(1) { --i: 0; } .auftritt > :nth-child(2) { --i: 1; } .auftritt > :nth-child(3) { --i: 2; }
-.auftritt > :nth-child(4) { --i: 3; } .auftritt > :nth-child(5) { --i: 4; } .auftritt > :nth-child(6) { --i: 5; }
+.auftritt > * { animation: vt-her .22s ease backwards; animation-delay: calc(0ms - var(--seit, 0ms)); }
 @keyframes auftauchen { from { opacity: 0; translate: 0 22px; scale: .97; } }
 .auftritt .ring .wert { animation: ring-fuellen 1.2s var(--feder-weich) backwards; animation-delay: calc(.3s - var(--seit, 0ms)); }
 @keyframes ring-fuellen { from { stroke-dashoffset: 163.4; } }
@@ -673,14 +671,36 @@ select.eingabe { appearance: auto; }
 @keyframes ki-kreis { to { --winkel: 360deg; } }
 @keyframes ki-glut { 0%, 100% { box-shadow: 0 0 28px -6px rgba(77, 163, 255, .75); } 33% { box-shadow: 0 0 28px -6px rgba(191, 90, 242, .75); } 66% { box-shadow: 0 0 28px -6px rgba(255, 107, 154, .75); } }
 
-/* Bildschirmwechsel (View Transitions): alter Bildschirm tritt zurück, neuer gleitet federnd herein */
-::view-transition-group(*) { animation-duration: .5s; animation-timing-function: var(--feder-weich); }
-::view-transition-old(root) { animation: vt-raus .22s ease both; mix-blend-mode: normal; }
-::view-transition-new(root) { animation: vt-rein .5s var(--feder-weich) both; mix-blend-mode: normal; }
+/* Bildschirmwechsel (View Transitions, ab 7.2 wie auf dem iPhone): Die Seite schiebt sich waagerecht, Kopf und Reiter bleiben stehen und blenden über.
+   data-richtung setzt wechsel() (70-ansichten.js): vor, zurueck, reiter, auf, zu, held. Am PC und beim Reiterwechsel nur Überblenden. */
+:root { --schieben: cubic-bezier(.32, .72, 0, 1); }
+::view-transition { background: var(--papier); }
+::view-transition-group(*) { animation-duration: .34s; animation-timing-function: var(--schieben); }
+::view-transition-group(kopf), ::view-transition-group(tabs) { z-index: 3; }
+::view-transition-group(held) { z-index: 2; } ::view-transition-group(toast) { z-index: 4; }
+::view-transition-old(root) { animation: vt-weg .16s ease both; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: vt-her .16s ease both; mix-blend-mode: normal; }
+@media (max-width: 999px) {
+  :root[data-richtung="vor"]::view-transition-old(root) { animation: vt-links-weg .34s var(--schieben) both; }
+  :root[data-richtung="vor"]::view-transition-new(root) { animation: vt-von-rechts .34s var(--schieben) both; }
+  :root[data-richtung="zurueck"]::view-transition-old(root) { z-index: 1; animation: vt-nach-rechts .34s var(--schieben) both; }
+  :root[data-richtung="zurueck"]::view-transition-new(root) { animation: vt-von-links .34s var(--schieben) both; }
+}
+:root[data-richtung="auf"]::view-transition-old(root) { animation: vt-steht .36s both; }
+:root[data-richtung="auf"]::view-transition-new(root) { animation: vt-von-unten .36s var(--schieben) both; }
+:root[data-richtung="zu"]::view-transition-old(root) { z-index: 1; animation: vt-nach-unten .3s var(--schieben) both; }
+:root[data-richtung="zu"]::view-transition-new(root) { animation: vt-steht .3s both; }
+@keyframes vt-von-rechts { from { transform: translateX(100%); } }
+@keyframes vt-nach-rechts { to { transform: translateX(100%); } }
+@keyframes vt-links-weg { to { transform: translateX(-28%); opacity: .6; } }
+@keyframes vt-von-links { from { transform: translateX(-28%); opacity: .6; } }
+@keyframes vt-von-unten { from { transform: translateY(100%); } }
+@keyframes vt-nach-unten { to { transform: translateY(100%); } }
+@keyframes vt-steht { to { opacity: 1; } }
 ::view-transition-old(*):only-child { animation: vt-weg .2s ease both; }
 ::view-transition-new(*):only-child { animation: vt-her .35s ease both; }
-@keyframes vt-raus { to { opacity: 0; transform: scale(.985); } }
-@keyframes vt-rein { from { opacity: 0; transform: translateY(18px); } }
+/* Im Hintergrund neu gezeichnet (renderWennRuhig): nichts tritt noch einmal auf */
+.leise .meldung, .leise .fb { animation: none !important; }
 @keyframes vt-weg { to { opacity: 0; } }
 @keyframes vt-her { from { opacity: 0; } }
 
@@ -1097,7 +1117,7 @@ strong, b, .fett { font-weight: 700; }
 .tab { position: relative; isolation: isolate; border: 0; border-radius: 16px; padding: 6px 2px 5px; gap: 3px; font-size: .72rem; font-weight: 600; color: var(--tinte-3); }
 .tab .ic { width: 24px; height: 24px; }
 .tab[aria-current="page"] { background: none; color: var(--blau); font-weight: 700; }
-.tab-pille { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--tab-pille); view-transition-name: tab-pille; }
+.tab-pille { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--tab-pille); }
 @media (min-width: 1000px) {
   body { padding-left: 232px; }
   #kopf { margin-left: 0; padding-left: 0; }
@@ -1304,7 +1324,8 @@ button.zl-knopf:hover:not(:disabled), .liste > .station:hover { background: colo
 .unten-grund.zu { background: transparent; transition: background .24s; pointer-events: none; } .unten-grund.zu .unten { transform: translateY(105%) !important; }
 @keyframes unten-auf { from { transform: translateY(100%); } }
 @media (min-width: 700px) { .unten-grund { align-items: center; } .unten { width: 520px; max-height: 82dvh; border-radius: 28px; } .unten-griff { display: none; } }
-.toast { display: flex; align-items: center; gap: 14px; border-radius: 16px; font-weight: 600; } .toast button { flex: none; padding: 4px 2px; border: 0; background: none; color: var(--gold-1); font-weight: 700; }
+.toast { display: flex; align-items: center; gap: 14px; width: max-content; view-transition-name: toast; border-radius: 16px; font-weight: 600; } .toast button { flex: none; padding: 4px 2px; border: 0; background: none; color: var(--gold-1); font-weight: 700; }
+.toast button { pointer-events: auto; padding: 10px 8px; margin: -8px -6px; } /* #lage lässt sonst alles durch, „Rückgängig“ war bis 7.1 nicht antippbar */
 :root[data-theme="dark"] .toast button { color: var(--blau-hell); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .toast button { color: var(--blau-hell); } }
 @media print { .menue-grund, .unten-grund { display: none !important; } }

@@ -58,7 +58,7 @@ async function kiRuf(daten) {
   if (window.__kt_test && typeof window.__kt_ruf === "function") return window.__kt_ruf(daten); // nachgestellte KI-Zentrale (tests/puter_test.js)
   let r;
   try {
-    const fb = fbBereit || await firebase(), u = fb.auth.currentUser;
+    const u = await angemeldeter();
     if (!u) throw new Error("abgemeldet");
     r = await fetch(KI_PFAD, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + (await u.getIdToken()) }, body: JSON.stringify(daten), signal: AbortSignal.timeout ? AbortSignal.timeout(40000) : undefined });
   } catch (e) { throw { fehler: "netz", meldung: e && e.message === "abgemeldet" ? "Bitte melde dich neu an." : "Keine Verbindung zur KI. Bist du online?" }; }
@@ -439,7 +439,7 @@ function viewKi() {
       puterWahl(),
       st.allgemein ? h("div", { class: "zeile ki-zeile" }, h("p", { class: "mini leise dehn" }, "Websuche immer an (sonst nur bei aktuellen Themen)"),
         h("button", { class: "ki-schalter", type: "button", "data-k": "ki-websuche", "aria-pressed": S.ki.websuche ? "true" : "false", onclick: () => { S.ki.websuche = !S.ki.websuche; ls.set("kt-ki-websuche", S.ki.websuche); render(); } }, ic("welt"), "Websuche")) : null) : null];
-  if (!S.nutzer) return [kopf, h("section", { class: "blatt leise" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, um den KI-Chat zu nutzen.")];
+  if (!S.nutzer && !angemeldetErwartet()) return [kopf, h("section", { class: "blatt leise" }, S.anmeldung ? "Anmeldung läuft …" : "Melde dich an, um den KI-Chat zu nutzen.")];
   let info = null;
   if (S.ki.info) {
     const t = S.ki.test && typeof S.ki.test === "object" ? S.ki.test : null;

@@ -83,6 +83,7 @@ def main():
     quelle = re.sub(r'<meta name="claude:[^>]*>\n?', "", quelle)
     if "fonts.googleapis" in quelle or "fonts.gstatic" in quelle:
         raise SystemExit("Abbruch: externe Google Fonts in index.html")
+    app = json.load(open(os.path.join(WURZEL, "fragen", "index.json"), encoding="utf-8"))["app"]
     kopf, rumpf = (t.strip() for t in quelle.split("<!--APP-->", 1))
     html = ("<!doctype html>\n<html lang=\"de\">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n"
@@ -96,6 +97,8 @@ def main():
             # Anmelde-Bibliothek gleich mitladen (eigene Seite, nichts von Google), damit sich das Google-Fenster im ersten Tippen öffnet
             f"<link rel=\"modulepreload\" href=\"firebase/{FIREBASE_VERSION}/firebase-app.js\">\n"
             f"<link rel=\"modulepreload\" href=\"firebase/{FIREBASE_VERSION}/firebase-auth.js\">\n"
+            # Kennung dieser App-Version wie „app“ in fragen/index.json (daten.py): Sofortstart mit den Lerndaten vom Gerät (20-daten.js)
+            f"<meta name=\"kt-app\" content=\"{app}\">\n"
             f"{kopf}\n</head>\n<body>\n{rumpf}\n</body>\n</html>\n")
     if os.path.exists(ZIEL):
         shutil.rmtree(ZIEL)

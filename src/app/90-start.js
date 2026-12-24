@@ -15,15 +15,19 @@ if (window.__kt_test) Object.assign(window.__kt, {
 });
 (async () => {
   setzeThema();
-  try { await laden(); }
+  if (ls.get("kt-fb", false)) S.cloud = ls.get("kt-cloud", null); // Reiter und Seiten gleich vollständig (angemeldetErwartet)
+  const vomGeraet = await ladenVomGeraet();
+  try { if (!vomGeraet) await laden(); }
   catch (e) { $app.replaceChildren(h("div", { class: "blatt stapel" }, h("p", { class: "fehler" }, "Die Lerndaten konnten nicht geladen werden. Bist du online?"), knopf("Neu laden", () => location.reload(), "neu-laden"))); return; }
   const lokal = ls.get("kt-prog", null), profil = ls.get("kt-profil", null);
   if (lokal) S.prog = mergeProg(leer(), lokal);
   if (profil) S.profil = mergeProfil(leerProfil(), profil);
   if (S.ansicht && S.ansicht.pid && !pruefung(S.ansicht.pid)) S.ansicht = { name: "start" };
   einladungAusAdresse();
-  if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); // Eröffnung: die Bausteine tauchen nacheinander auf
-  render();
+  wegStart(); stelleLaden();
+  if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); // Eröffnung: der Inhalt blendet kurz ein
+  render(); bildlaufHerstellen(BILDLAUF[bildlaufKey(S.ansicht)]);
+  if (vomGeraet) aufNeuesPruefen("start");
   offlineHilfe();
   await initSpeicher();
 })();
@@ -56,7 +60,7 @@ function offlineHilfe() {
       const reg = "serviceWorker" in navigator ? await navigator.serviceWorker.getRegistration() : null;
       if (reg) await Promise.race([reg.update(), new Promise((ok) => setTimeout(ok, 4000))]);
     } catch (e) { /* offline: trotzdem neu laden */ }
-    location.reload();
+    BILDLAUF = {}; location.reload();
   };
   addEventListener("touchstart", (e) => {
     const t = e.target;

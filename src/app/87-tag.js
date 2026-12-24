@@ -8,11 +8,11 @@
    Abgaben (ab 5.21): fällige Moodle-Aufgaben und eigene Fristen, abhakbar; gespeichert im Google-Skript, gleich auf allen Geräten. */
 const BRUECKE = "https://script.google.com/macros/s/AKfycbw8qGL_2ooRcPt2hhEBnpM047w_ORZHtj9-3R-qmagGQlj9CbOYD6IGIU1biz3Vfeib/exec";
 S.tag = { daten: ls.get("kt-tag", null), laedt: false, fehler: null, sendet: false, meldung: null, q: "", treffer: null, sucht: false };
-const tagSichtbar = () => !!(S.cloud && S.uid && kiVoll());
+const tagSichtbar = () => !!(S.cloud && kiVoll() && (S.uid || (angemeldetErwartet() && S.ki.status.uid === ls.get("kt-uid", null))));
 const TAG_FEHLER = { anmeldung: "Mein Tag gibt es nur für dein eigenes Konto.", eingabe: "Bitte gib einen Text und ein Datum an.", was: "Das Google-Skript kennt diese Aktion noch nicht.", intern: "Das Google-Skript hatte einen Fehler." };
 async function ausweis() {
   if (window.__kt_test && window.__kt_ausweis) return window.__kt_ausweis; // nur Tests (tests/tag_test.js)
-  const fb = fbBereit || await firebase(), u = fb.auth.currentUser;
+  const u = await angemeldeter();
   if (!u) throw new Error("abgemeldet");
   return u.getIdToken();
 }
