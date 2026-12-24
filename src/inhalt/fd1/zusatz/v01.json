@@ -1,0 +1,67 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v1-mc01",
+   "vl": 1,
+   "stufe": 1,
+   "frage": "Welche Konfliktlinien der heutigen Lese- und Literaturdidaktik nennt die Vorlesung?",
+   "antworten": [
+    "gegenstandsorientierte Literatur- und Mediendidaktik",
+    "kompetenzorientierte Lese-, Literatur- und Mediendidaktik",
+    "machtkritische Deutschdidaktik",
+    "psychoanalytische Deutschdidaktik",
+    "behavioristische Lesedidaktik"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Genannt werden gegenstandsorientiert, kompetenzorientiert, machtkritisch und die methoden- und vermittlungsorientierten Pragmatiker. Psychoanalytisch und behavioristisch kommen nicht vor.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v1-mc02",
+   "vl": 1,
+   "stufe": 1,
+   "frage": "Welche Aussagen zur Geschichte des Faches sind richtig?",
+   "antworten": [
+    "Germanistik und muttersprachlicher Unterricht an Gymnasien entstanden im Zusammenhang der preußischen Reformen.",
+    "Die Ausbildung der Volksschullehrkräfte folgte lange eigenen, „seminaristischen“ Traditionen.",
+    "Lesen und Leseerwerb wurden lange nur von der Psychologie erforscht.",
+    "Der Deutschunterricht an Gymnasien entstand erst nach 1945.",
+    "Reformpädagogik und kritische Erziehungswissenschaft blieben ohne Einfluss auf das Fach."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Der gymnasiale Deutschunterricht geht auf die preußischen Reformen zurück; 1945 gab es Neuanfänge, nicht den Beginn. Reformpädagogik und kritische Erziehungswissenschaft werden ausdrücklich als Einflüsse genannt.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v1-mc03",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Welche Einflüsse auf die Lese- und Literaturdidaktik nennt die Vorlesung?",
+   "antworten": [
+    "Reformpädagogik",
+    "kritische Erziehungswissenschaft",
+    "politisch-administrative Vorgaben",
+    "die Hirnforschung der Romantik",
+    "Vorgaben der Buchverlage für den Lehrplan"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Folie nennt Reformpädagogik, kritische Erziehungswissenschaft und politisch-administrative Vorgaben, damals und heute.",
+   "folie": 7
+  }
+ ]
+}

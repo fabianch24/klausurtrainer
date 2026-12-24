@@ -277,7 +277,10 @@ const abschnittVon = (p, id) => { const x = S.items[teileVon(id)[0]]; return (p.
 function abschnittIds(a) { // Fragen eines Bereichs, dann Gruppen aus bis zu vier Aussagen derselben Vorlesung (mit richtigen und falschen)
   const m = S.module[a.modul]; if (!m) return [];
   const drin = (q) => a.vl.includes(Number(q.vl)) && !gemeldet(q.id);
-  const ids = shuffle(m.fragen.filter(drin)).slice(0, a.fragen).map((q) => q.id), alle = m.aussagen.filter(drin);
+  // ab 7.14: a.mehrfach = so viele davon mit mehreren richtigen Antworten
+  const misch = shuffle(m.fragen.filter(drin)), viele = misch.filter((q) => q.mehrfach).slice(0, a.mehrfach || 0);
+  const rest = misch.filter((q) => !viele.includes(q) && (!a.mehrfach || !q.mehrfach));
+  const ids = shuffle(viele.concat(rest.slice(0, a.fragen - viele.length))).map((q) => q.id), alle = m.aussagen.filter(drin);
   for (const vl of shuffle(a.vl.slice())) {
     if (ids.length >= a.fragen + a.gruppen) break;
     const s = shuffle(alle.filter((x) => Number(x.vl) === vl)), wahr = s.find((x) => x.wahr), falsch = s.find((x) => !x.wahr);

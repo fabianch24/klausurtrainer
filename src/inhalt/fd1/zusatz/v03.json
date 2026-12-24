@@ -53,6 +53,71 @@
    "mehrfach": false,
    "erklaerung": "Unabhängigkeitsniveau liegt dagegen über 100 Wörtern pro Minute mit über 95 Prozent richtig.",
    "folie": 30
+  },
+  {
+   "id": "fd1-v3-mc01",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Was kennzeichnet den Leseprozess von Leseanfängerinnen und Leseanfängern im Vergleich zu geübten Lesenden?",
+   "antworten": [
+    "kleinere Sakkaden (Blicksprünge)",
+    "häufigere Fixationen",
+    "häufigere Regressionen (Rücksprünge)",
+    "stärkere Orientierung am einzelnen Buchstaben",
+    "kürzere Fixationsdauer"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Anfänger fixieren länger, nicht kürzer: im 1. Schuljahr im Mittel 355 Millisekunden, Erwachsene 233 (Folie 12).",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v3-mc02",
+   "vl": 3,
+   "stufe": 1,
+   "frage": "Welche Probleme liegen auf der basalen Leseebene?",
+   "antworten": [
+    "mangelnde phonologische Bewusstheit",
+    "langsamer Wortabruf",
+    "unsichere Graphem-Phonem-Korrespondenz",
+    "Probleme beim Aufbau eines Sichtwortschatzes",
+    "Darstellungsabsichten eines Textes nicht erkennen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Darstellungsabsichten gehören zum Textverstehen auf höherer Ebene, die anderen vier zum basalen Lesen.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v3-mc03",
+   "vl": 3,
+   "stufe": 3,
+   "frage": "Eine Lehrkraft will prüfen, ob ein Kind Buchstaben und Laute sicher zuordnet und Wörter schnell abrufen kann. Welche Zuordnungen von Test und geprüfter Leistung stimmen?",
+   "antworten": [
+    "Pseudowörter lesen (PWL): Graphem-Phonem-Korrespondenz",
+    "Schnelles Benennen (ZLT-II SB): Wortabrufgeschwindigkeit",
+    "Pseudowörter nachsprechen (PWN): phonologisches Rekodieren",
+    "Wortlesetest (WLT): globale Kohärenz",
+    "Silbentrennung mündlich (STM): Textverstehen"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Der Wortlesetest prüft die Worterkennung, die mündliche Silbentrennung die Silbenerkennung. Textverstehen prüft der Textabschnitt mit Fragen.",
+   "folie": 15
   }
  ],
  "aussagen": [

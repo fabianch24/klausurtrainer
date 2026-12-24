@@ -35,6 +35,70 @@
    "mehrfach": false,
    "erklaerung": "Rosebrock et al. (2010). Nach dem Erwartungs-Wert-Modell braucht Motivation Zutrauen und Wert.",
    "folie": 24
+  },
+  {
+   "id": "fd1-v5-mc01",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Aussagen entsprechen der Position von Willingham und Lovette (2014)?",
+   "antworten": [
+    "Textverstehen hängt am stärksten vom vorhandenen Wissen ab.",
+    "Strategietrainings können bewusst machen, dass Verstehen eine aktive Konstruktion ist, die scheitern kann.",
+    "Fehlt nötiges Vorwissen, können Strategien kein Verstehen herstellen.",
+    "Möglichst viele Strategien sollten über Jahre intensiv trainiert werden.",
+    "Wissen ist für das Textverstehen nachrangig."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Sie empfehlen, gezielt, kumulativ und vernetzt Wissen zu vermitteln, statt Strategietraining auszuweiten.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-mc02",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Dimensionen der Textschwierigkeit nennen Sander und Rosebrock (2016)?",
+   "antworten": [
+    "Lesbarkeit der sprachlichen Oberfläche",
+    "Anforderungen an lokale und globale Kohärenz",
+    "Anforderungen an das Erkennen von Superstrukturen",
+    "subjektive Zugänglichkeit",
+    "Verkaufszahlen des Buches"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Außerdem gehört die Interpretation von Darstellungsabsichten dazu. Verkaufszahlen sagen nichts über die Anforderungen eines Textes.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v5-mc03",
+   "vl": 5,
+   "stufe": 3,
+   "frage": "Was schränkt laut Vorlesung die Studie von Grissmer und anderen (2023) zum „core curriculum“ ein oder wird am Konzept kritisiert?",
+   "antworten": [
+    "Die Rolle des Elternhauses ist offen, weil alle Schulen ihre Plätze per Los vergaben.",
+    "Der Wissenskanon selbst wird kritisiert.",
+    "Die Lehrkräfte müssen das Programm sehr genau umsetzen.",
+    "Es gab nur eine einzige Messung ohne Längsschnitt.",
+    "Die Interventionsgruppe schnitt schlechter ab als der Landesdurchschnitt."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Es war ein echter Längsschnitt mit 2310 Kindern, und die Interventionsgruppe lag 16 Prozentpunkte höher.",
+   "folie": 18
   }
  ],
  "aussagen": []

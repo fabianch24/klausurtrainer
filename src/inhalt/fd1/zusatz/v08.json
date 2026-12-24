@@ -1,0 +1,69 @@
+{
+ "fragen": [
+  {
+   "id": "fd1-v8-mc01",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche Aussagen zum Begriff Kinder- und Jugendliteratur (Ewers 2012) sind richtig?",
+   "antworten": [
+    "Kinder- und Jugendliteratur ist keine Gattung.",
+    "Faktische Kinder- und Jugendliteratur ist, was Kinder und Jugendliche tatsächlich lesen.",
+    "Intentionale Kinder- und Jugendliteratur ist, was als für sie geeignet gilt.",
+    "Originäre Kinder- und Jugendliteratur ist jeder Text, der im Unterricht gelesen wird.",
+    "Faktische und intentionale Kinder- und Jugendliteratur sind immer dieselben Texte."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Originär ist, was eigens von Autorinnen und Autoren für Kinder geschrieben und von spezialisierten Verlagen verlegt wird.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-mc02",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Welche der folgenden sind Text-Bild-Beziehungen im Bilderbuch, wie sie die Vorlesung unterscheidet?",
+   "antworten": [
+    "symmetrisch",
+    "komplementär",
+    "erweiternd",
+    "kontrapunktisch",
+    "chorisch",
+    "reziprok"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Dazu kommt noch kontradiktorisch beziehungsweise sylleptisch. „Chorisch“ ist ein Lautleseverfahren, „reziprok“ gehört zum reziproken Lehren.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-mc03",
+   "vl": 8,
+   "stufe": 1,
+   "frage": "Welche didaktischen Funktionen kann Kinder- und Jugendliteratur nach Rosebrock (1997) haben?",
+   "antworten": [
+    "thematisch-didaktisch",
+    "ästhetisch-didaktisch",
+    "leseanimatorisch-didaktisch",
+    "orthografisch-didaktisch",
+    "diagnostisch-statistisch"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Genannt werden die thematische, die ästhetische und die leseanimatorische Funktion.",
+   "folie": 20
+  }
+ ]
+}

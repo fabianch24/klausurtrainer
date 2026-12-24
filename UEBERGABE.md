@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.14 (24.12.): Literaturdidaktik hat 30 Mehrfachwahl-Fragen (`zusatz/vNN.json`, Kennung `-mc`, nur aus Folien, nicht aus Pflichttexten). Probeklausur: `abschnitte.mehrfach` in src/daten.py. Die Automatik baut neue FD1-Vorlesungen weiter mit nur einer richtigen Antwort, also für V11–14 im Januar von Hand ergänzen.
 - 7.13 (24.12.): Probeklausuren FW1 und FD1 nach den Altklausuren (Drive: Fach/Altklausuren, Fotos; nie ins Repo). Im Januar Bereich „Semantik und Pragmatik“ (15 Punkte) bei FW1 ergänzen.
 - 7.12 (24.12.): Tabellen-Grafiken (`:::matrix`) lesbar, am Handy mit Spaltenname je Angabe. In der Kopfzeile bei leerer Ecke mit `|` beginnen, sonst nicht; alle Zeilen gleich viele Zellen.
 - 7.11 (24.12.): Alle Zusammenfassungen der drei Februarklausuren sind jetzt einmal gegen die Folien gelesen (Sb1, Sb2, Fd1, Fw1 V1–9). Fd1-Trilemma (Boger) wird auf den Folien nicht erklärt. Nachlesen ist erledigt, nicht wiederholen; neue Vorlesungen der Automatik aber prüfen (Sb1 V7 und Fw1 V9 waren schlecht).
