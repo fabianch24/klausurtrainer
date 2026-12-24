@@ -1,0 +1,41 @@
+{
+ "fragen": [
+  {
+   "id": "sb2-v6-zf01",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Eigenschaft gehört laut Vorlesung (Abendschön 2007) zum „mündigen Bürger“?",
+   "antworten": [
+    "Kompromissbereitschaft und aktive Toleranz",
+    "Gehorsam gegenüber jeder Autorität",
+    "Verzicht auf eigene Interessen in der Politik",
+    "Handeln ausschließlich nach dem eigenen Nutzen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 5 nennt u. a. Kompromissbereitschaft, aktive Toleranz und die Bereitschaft, nicht nur interessengeleitet, sondern demokratisch zu handeln.",
+   "folie": 5
+  },
+  {
+   "id": "sb2-v6-zf02",
+   "vl": 6,
+   "stufe": 3,
+   "frage": "Was sind nach Wahl (2015) die aktuellen Mittel, um moralisches Verhalten zu fördern?",
+   "antworten": [
+    "Persönlichkeitsentwicklung durch Kompetenz- und Verhaltensförderung",
+    "Ausschließlich Werteerziehung durch Wissensvermittlung im Ethikunterricht",
+    "Strengere Strafen bei Regelverstößen",
+    "Auswendiglernen der wichtigsten Werte"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 39: Der traditionellen Werteerziehung stellt Wahl die Persönlichkeitsentwicklung mit Kompetenz- und Verhaltensförderung gegenüber.",
+   "folie": 39
+  }
+ ],
+ "aussagen": []
+}

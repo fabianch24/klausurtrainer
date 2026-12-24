@@ -1,0 +1,62 @@
+{
+ "fragen": [
+  {
+   "id": "sb1-v2-zf01",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Nach Herbart (1804) kann der Erzieher die innere Kraft des Zöglings nicht selbst erschaffen. Was ist dann seine Aufgabe?",
+   "antworten": [
+    "Sie in eine Lage bringen, in der sie sich selbst erhebt",
+    "Sie durch Belohnung und Strafe von außen formen",
+    "Sie vollkommen unberührt lassen, damit sie ganz frei wachsen kann",
+    "Sie durch festes Auswendiglernen ersetzen",
+    "Sie möglichst früh an die Berufswelt anpassen"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 18: Der Erzieher fordert zur Selbsttätigkeit auf und unterstützt; die Bildung geschieht im Zögling selbst.",
+   "folie": 18
+  },
+  {
+   "id": "sb1-v2-zf02",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Welches Verständnis von „gutem Unterricht“ gehört zur traditionellen Schulpädagogik (Herbart)?",
+   "antworten": [
+    "Heranführen an Gegenstände und Auseinandersetzung mit Inhalten",
+    "Ganzheitliche, altersangemessene Entfaltung der Persönlichkeit",
+    "Systematischer Aufbau messbarer Kompetenzen nach Standards",
+    "Freie Wahl der Kinder ohne inhaltliche Vorgaben",
+    "Vermittlung von Wissen über digitale Medien und Spiele"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 20: Die traditionelle Schulpädagogik stellt die Auseinandersetzung mit Inhalten in den Mittelpunkt (mit pädagogischem Takt). Die Entfaltung gehört zur Reformpädagogik, der Kompetenzaufbau zur Lernziel- und Kompetenzorientierung.",
+   "folie": 20
+  },
+  {
+   "id": "sb1-v2-zf03",
+   "vl": 2,
+   "stufe": 3,
+   "frage": "Welche Erziehungsidee kennzeichnet den Jenaplan von Peter Petersen?",
+   "antworten": [
+    "Erziehung in der Gemeinschaft mit Gespräch, Spiel, Arbeit und Feier",
+    "Lernen in stiller Einzelarbeit mit streng getrennten Jahrgangsklassen",
+    "Frontalunterricht mit festem Stundenplan und häufigen Tests",
+    "Selbststudium zu Hause, Schule nur für die Prüfungen",
+    "Vermittlung vorgegebener Lehrsätze durch die Lehrkraft"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folie 23: Erziehung in der Gemeinschaft, Sinnerfüllung durch Leben in der Gemeinschaft; Bildungsgrundformen sind Gespräch, Spiel, Arbeit und Feier.",
+   "folie": 23
+  }
+ ],
+ "aussagen": []
+}

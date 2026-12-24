@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.21 Lücken bei den Fragen (24.12.2026):** 46 neue Fragen und Aussagen, vor allem Literaturdidaktik V8 (Kinder- und Jugendliteratur, jetzt 27 Fragen statt 11) und Bildungswissenschaften Sb2 V10 (Kindheit und Jugend, 24 statt 12), dazu einzelne ungefragte Punkte in Sb1 V2 und V8 sowie Sb2 V1, V6 und V7. Alle aus den aktuellen Folien, mit Erklärung. Die übrigen Vorlesungen der Februarklausuren waren schon gut abgedeckt.
+
 - **7.20 Neue Vorlesungen gleich mit Erklärung (24.12.2026):** Die Automatik verlangt jetzt Erklärungen, die sagen, warum die Lösung stimmt und was an den falschen Antworten nicht passt. Steht nur eine Folie oder ein Stichwort da, wird die Erklärung nachgeschrieben (sonst fällt die Aufgabe weg, solange genug bleiben). Neu ist eine Gegenprobe: Ein zweites Modell löst Fragen und Aussagen ohne Lösung; nur wenn ein drittes denselben Widerspruch hat, fliegt die Aufgabe raus (`werkzeug/vorlesung/neu.mjs`). Vorhandene Inhalte bleiben unverändert.
 
 - **7.19 Erklärungen statt „Folie X“ (24.12.2026):** 228 Fragen und Aussagen der drei Februarklausuren nannten nach der Antwort nur eine Folie. Jetzt steht dort, warum die Antwort stimmt und was an den falschen nicht passt (aus den Folien geschrieben). In der Probeklausur nennt „richtig oder falsch“ zu jeder Korrektur die Aussage.
