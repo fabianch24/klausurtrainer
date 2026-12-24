@@ -25,8 +25,8 @@ ok(r.includes(":::vergleich Gut (F2)") && !r.includes("(F99)") && !r.includes(":
 // Einheit aus einer Rohantwort
 const roh = (k = 10, f = 8, a = 6) => ({ titel: "Morphologie I", recap: "### Morphem\n- **Morphem**: kleinste bedeutungstragende Einheit (F3).\n:::baum Morpheme (F4)\nMorphem\n  frei :: Haus\n  gebunden :: -heit\n:::\n### Wortbildung\n- Komposition und Derivation (F6–7). " + "Mehr Text zur Länge. ".repeat(15),
   karten: Array.from({ length: k }, (_, i) => ({ vorne: "Begriff " + i, hinten: "Bedeutung " + i, folie: String(1 + (i % 12)), paar: i < 6 })),
-  fragen: Array.from({ length: f }, (_, i) => ({ stufe: 1 + (i % 3), frage: "Frage " + i + "?", richtig: i === 0 ? ["A", "B"] : ["A"], falsch: ["C", "D", "E"], erklaerung: "Weil A.", folie: "5-6" })),
-  aussagen: Array.from({ length: a }, (_, i) => ({ text: "Aussage " + i, wahr: i % 2 === 0, erklaerung: "So steht es da.", folie: 7 })),
+  fragen: Array.from({ length: f }, (_, i) => ({ stufe: 1 + (i % 3), frage: "Frage " + i + "?", richtig: i === 0 ? ["A", "B"] : ["A"], falsch: ["C", "D", "E"], erklaerung: "A trifft zu, weil die Folie genau das sagt.", folie: "5-6" })),
+  aussagen: Array.from({ length: a }, (_, i) => ({ text: "Aussage " + i, wahr: i % 2 === 0, erklaerung: "So steht es auf der Folie zu Morphemen.", folie: 7 })),
   reihen: [{ frage: "Reihenfolge?", schritte: ["eins", "zwei", "drei"], erklaerung: "So.", folie: "9" }, { frage: "Zu kurz", schritte: ["a", "b"], erklaerung: "x", folie: 2 }] });
 const fw1 = V.baueEinheit(roh(), { kz: "fw1", nr: 6, folien: 12, format: { optionen: [4, 5, 6], einfach: false } });
 ok(fw1.genug && fw1.einheit.karten.length === 10 && fw1.einheit.karten[0].id === "fw1-v6-k01" && fw1.einheit.karten[0].paar && !fw1.einheit.karten[7].paar, "Karten mit IDs und Zuordnungspaaren");
@@ -113,6 +113,13 @@ const holen = async (url, opt = {}) => {
     return antwort({ probleme: [{ id: "k02", urteil: "falsch", grund: "steht so nicht da" }] });
   }
   if (/prüfst einen Überblick/.test(system)) return antwort({ probleme: /FALSCHER ABSCHNITT/.test(body.contents[0].parts[0].text) ? [{ id: "u2", urteil: "falsch", grund: "verdreht" }] : [] }); // Zweitprüfung (ab 5.37)
+  if (/löst Aufgaben allein/.test(system)) { // Gegenprobe (ab 7.20): löst die Liste so, wie es die Einheit vorsieht, nur f02 ist „unklar“
+    const t = body.contents[0].parts[0].text, loesungen = [];
+    ok(!/richtig:|falsch:|\(wahr\)/.test(t), "Gegenprobe sieht keine Lösungen");
+    for (const m of t.matchAll(/\[(f\d\d)\] Frage: .*\n((?:  [A-F]\) .*\n?)+)/g)) loesungen.push(m[1] === "f02" ? { id: m[1], unklar: true } : { id: m[1], richtig: [...m[2].matchAll(/([A-F])\) [AB]$/gm)].map((x) => x[1]) });
+    for (const m of t.matchAll(/\[(a\d\d)\] Aussage: Aussage (\d+)/g)) loesungen.push({ id: m[1], wahr: +m[2] % 2 === 0 });
+    return antwort({ loesungen });
+  }
   return new Response("?", { status: 500 });
 };
 const MODULE = { fw1: { id: "fw1-spr", titel: "Einführung in die Sprachwissenschaft", format: { optionen: [4, 5, 6], einfach: false },
@@ -127,9 +134,9 @@ const titelG1 = JSON.parse(fs.readFileSync(path.join(tmp, "material", "g1-titel.
 ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "g1-v05.k.txt"), "utf8")) && titelG1.v5, "Arithmetik: Vorlesung 5 kommt ohne Modell ins KI-Material, mit Titel");
 ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" && fs.existsSync(path.join(tmp, "material", "fw1tut-v04.k.txt")), "Neue Vorlesung wird Einheit 6, Tutorium 4 kommt ins KI-Material");
 const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
-ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 1, "Einheit gespeichert, beanstandete Karte entfernt");
+ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 2 && e6.fragen.length === 9 && /flash-lite/.test(e6.meta.modelle.gegenprobe || ""), "Einheit gespeichert, beanstandete Karte und in der Gegenprobe unklare Frage entfernt");
 ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "fw1-v06.k.txt"), "utf8")), "Folientext fürs KI-Material im Format ## F<n>");
-ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 4, "Genau vier Modellaufrufe (Einordnen, Bauen, Prüfen, Zweitprüfung), Ausgabe für den Workflow");
+ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 6, "Genau sechs Modellaufrufe (Einordnen, Bauen, Prüfen, Gegenprobe, Bestätigung der unklaren Frage, Zweitprüfung), Ausgabe für den Workflow");
 ok(e6.meta.modelle && e6.meta.modelle.geprueft && /flash-lite/.test(e6.meta.modelle.zweit || ""), "Überblick zweimal geprüft, zweites Mal mit einem anderen Modell (" + JSON.stringify(e6.meta.modelle) + ")");
 const vorher = aufrufe.length;
 await V.lauf(K);
@@ -234,5 +241,25 @@ ok(V.istVorjahr("06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", "x", "y"
   && V.istVorjahr("Inklusion (2).pdf", "Sitzung am 20.11.2025", "Sitzung am 18.11.2026")
   && !V.istVorjahr("Inklusion (2).pdf", "Quelle (Zugriff 21.11.2024), 12. Oktober 2026", "12. Oktober 2026")
   && !V.istVorjahr("Neu.pdf", "Busemeyer 2015, ohne Datum", "18.11.2026"), "Vorjahresfolien und „(Fassung …)“ ersetzen das KI-Material nicht");
+// ab 7.20: Erklärungen, die nur eine Folie nennen, werden nachgeschrieben oder die Aufgabe fällt weg
+ok(["Folie 27.", "Folien 21–24.", "F11.", "Frageprobe, F33.", "Genau eine (F40).", "Folie 29 (Mehan, 1979; Pauli, 2006)."].every(V.schwacheErklaerung)
+  && !V.schwacheErklaerung("Der Kopf vererbt seine Eigenschaften an die Phrase (F45).") && !V.schwacheErklaerung("10 · 16² = 2560 (F3)"), "Schwache Erklärungen erkannt");
+{
+  const E = V.baueEinheit(roh(10, 8, 8), { kz: "fw1", nr: 6, folien: 12 }).einheit;
+  E.fragen[0] = { ...E.fragen[0], erklaerung: "Folie 5." }; E.aussagen[0] = { ...E.aussagen[0], erklaerung: "F7." };
+  const K3 = { env: { GEMINI_API_KEY: "t", GEMINI_BASIS: "https://gemini.test" }, warte: async () => {}, log: () => {},
+    holen: async () => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify({ erklaerungen: [{ id: "f01", erklaerung: "A passt, weil es die Folie so festlegt, C nicht." }] }) }] } }] })) };
+  const r = await V.erklaerungenNachholen(K3, E, ["x"]);
+  ok(r.neu === 1 && r.entfernt === 1 && /^A passt/.test(r.einheit.fragen[0].erklaerung) && r.einheit.aussagen.length === E.aussagen.length - 1, "Erklärung nachgeholt, die weiter schwache Aussage fällt weg");
+  // Gegenprobe, die fast allem widerspricht, ändert nichts
+  const K4 = { ...K3, holen: async () => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify({ loesungen: E.fragen.map((f, i) => ({ id: "f0" + (i + 1), unklar: true })) }) }] } }] })) };
+  const b = await V.blindPruefung(K4, E, Array(12).fill("Text ".repeat(60)));
+  ok(b.abweichend === 8 && b.probleme.length === 0, "Unbrauchbare Gegenprobe wird verworfen");
+  // Widerspruch nur beim ersten Modell: Aufgabe bleibt
+  let k = 0;
+  const K5 = { ...K3, holen: async () => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify({ loesungen: [k++ ? { id: "a01", wahr: E.aussagen[0].wahr } : { id: "a01", wahr: !E.aussagen[0].wahr }, { id: "a02", wahr: E.aussagen[1].wahr }, { id: "a03", wahr: E.aussagen[2].wahr }] }) }] } }] })) };
+  const c = await V.blindPruefung(K5, E, Array(12).fill("Text ".repeat(60)));
+  ok(k === 2 && c.probleme.length === 0, "Nicht bestätigter Widerspruch entfernt nichts");
+}
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);

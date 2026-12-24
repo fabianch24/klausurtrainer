@@ -6,6 +6,8 @@
 // 3. Liest die Folien (pdftotext, eine PDF-Seite = eine Folie). Ein Modell ordnet ein (Vorlesung? welche Nummer?), ein starkes
 //    Modell baut die Einheit nach Fabians Regeln (Bauplan, „Regeln für gute Aufgaben“), ein Prüfdurchgang vergleicht jede Aufgabe
 //    mit den Folien. Strittiges fliegt raus. Kostenlose Modelle: Gemini (PDF und Text), Ausweichen auf Groq (nur Text).
+//    Ab 7.20: Erklärungen, die nur eine Folie nennen, werden nachgeschrieben, und ein zweites Modell löst Fragen und Aussagen
+//    blind (Gegenprobe gegen falsche und mehrdeutige Aufgaben).
 // 4. Schreibt src/inhalt/<kürzel>/vNN.json und material/<kürzel>-vNN.k.txt. Bauen, Prüfen, Veröffentlichen macht der Workflow.
 // Aufruf: node werkzeug/vorlesung/neu.mjs          neue Vorlesungen verarbeiten
 //         node werkzeug/vorlesung/neu.mjs --rot    Prüfungen waren rot: neue Dateien verwerfen, als Fehler merken
@@ -249,6 +251,13 @@ export function anwenden(einheit, probleme, { kz, nr }) {
   return { ...einheit, recap, karten: neu(einheit.karten, "k"), fragen: neu(einheit.fragen, "f"), aussagen: neu(einheit.aussagen, "a"), reihen: neu(einheit.reihen, "r"), fristen: neu(einheit.fristen || [], "t"), entfernt: raus.size };
 }
 
+// Erklärung ohne echten Inhalt (ab 7.20): nur eine Folienangabe oder ein, zwei Stichwörter. Rechenwege mit „=“ zählen.
+export function schwacheErklaerung(t) {
+  if (/=/.test(String(t || ""))) return false;
+  const rest = String(t || "").replace(/\([^()]*\)/g, " ").replace(/\b(?:Folien?|F)\s?\.?\s?\d+(?:\s?[–-]\s?\d+)?/g, " ");
+  return (rest.match(/[A-Za-zÄÖÜäöüß]{2,}/g) || []).length < 5;
+}
+
 // Jüngstes Jahr unter den Datums- und Semesterangaben der Folien (nicht Jahreszahlen aus der Literatur), 0 = keine Angabe.
 export function folienJahr(t) {
   let max = 0;
@@ -276,7 +285,7 @@ Regeln:
 2. Jede Karte, Frage, Aussage und Reihenfolge nennt in "folie" die Folie, auf der der Inhalt steht: eine Zahl ("12") oder einen Bereich ("12-14").
 3. Rollen: Karten fragen Begriffe, Definitionen, Namen, Zahlen. Auswahlfragen prüfen Anwenden und Abgrenzen, am besten mit einer kurzen Unterrichtssituation oder einem Fallbeispiel (zwei bis drei Sätze, gern mit Namen). Aussagen prüfen typische Verwechslungen.
 4. Falsche Antworten sind plausible Fehlvorstellungen: Begriffe derselben Folie oder Begriffsfamilie, der verwechselte Nachbarbegriff, die umgedrehte Richtung. Keine Unsinn-Optionen. Alle Antworten etwa gleich lang und gleich gebaut; die richtige ist nicht die längste. Absolute Wörter („immer“, „nie“) sparsam.
-5. Fragestamm so, dass man die Antwort selbst erinnern kann („Welches Prinzip zeigt sich hier?“). Erklärung: ein bis zwei Sätze, warum die Lösung stimmt und warum die verlockendste falsche Antwort nicht stimmt.
+5. Fragestamm so, dass man die Antwort selbst erinnern kann („Welches Prinzip zeigt sich hier?“). Erklärung: zwei bis drei Sätze in eigenen Worten: warum die Lösung stimmt und was an den falschen Antworten nicht passt (die falsche Antwort beim Inhalt nennen, nie „Antwort B“, die Reihenfolge wird gemischt). Bei Aussagen: warum sie stimmt, bei falschen, was stattdessen gilt. Nie nur eine Folienangabe wie „Folie 12“.
 6. Fachbegriffe genau wie auf den Folien. Mehrdeutige Begriffe auseinanderhalten (Wort: Wortform, syntaktisches Wort, Lexem; Laut: Phon, Phonem; Buchstabe: Graph, Graphem).
 7. Kürzel von Modulen oder Prüfungen (z. B. FD1, BW-A, Sb1) nie allein, sondern ausgeschrieben. Jede andere Abkürzung beim ersten Auftreten in jeder Karte, Frage, Aussage und im Überblick ausschreiben, z. B. „IGLU (Internationale Grundschul-Lese-Untersuchung)“; steht die Langform nicht auf den Folien, die Abkürzung nur benutzen, wenn sie allgemein bekannt ist. Deutsch, kurz, nur das Wesentliche. Keine Dopplungen zwischen Karte, Aussage und Frage.
 8. Nur Stoff, nicht die Veranstaltung: keine Karten, Fragen oder Reihenfolgen zu Aufbau, Gliederung oder Ablauf der Vorlesung, zu Handzeichen, Übungen, Spielen oder Aufgaben in der Sitzung, zu Terminen oder Organisation. Das kann man ohne die Folie nicht wissen, und es hat nichts mit dem Beruf zu tun. Keine Foliennummern in Fragen, Karten und Aussagen (die Folie steht nur im Feld "folie").
@@ -361,15 +370,21 @@ export function ueberblickOhne(recap, probleme) {
 }
 // ersteller: Modell, das den Überblick geschrieben hat. War es GPT-OSS (Cloudflare, Groq), prüft zuerst Gemini, damit ein anderes Modell prüft.
 export async function zweitPruefung(K, recap, seiten, ersteller = "") {
-  const text = "Überblick:\n" + abschnitte(recap).map((a) => `[${a.id}] ${a.text.replace(/\n/g, " ").slice(0, 1500)}`).join("\n") + "\n\nFolien:\n" + folienFuer(recap, seiten), fehler = [];
-  const cf = () => cloudflare(K, { system: ZWEIT, text }), ge = () => gemini(K, LEICHT, { system: ZWEIT, teile: [{ text }], maxTokens: 6000 }),
-    gq = () => (text.length <= 18000 ? groq(K, { system: ZWEIT, text, maxTokens: 4000 }) : Promise.reject(new Error("Groq: zu groß für das Kontingent pro Minute")));
-  const wege = /gpt-oss/.test(String(ersteller)) ? [ge, cf, gq] : [cf, gq, ge];
-  for (const weg of wege) {
-    try { const p = await weg(), probleme = [p.daten && p.daten.probleme, p.daten].find(Array.isArray); if (probleme) return { probleme, modell: p.modell }; fehler.push(p.modell + ": keine Liste"); }
+  const inhalt = "Überblick:\n" + abschnitte(recap).map((a) => `[${a.id}] ${a.text.replace(/\n/g, " ").slice(0, 1500)}`).join("\n") + "\n\nFolien:\n" + folienFuer(recap, seiten);
+  try { const p = await anderesModell(K, { system: ZWEIT, text: inhalt, ersteller, liste: "probleme" }); return { probleme: p.daten, modell: p.modell }; }
+  catch (e) { throw new Error("Zweitprüfung gerade nicht möglich, Kontingent der Modelle (" + e.message + ")"); }
+}
+// Ein anderes Modell als das, das geschrieben hat: GPT-OSS über Cloudflare, Groq (nur kleine Anfragen), Gemini Flash-Lite.
+// Liefert die Liste daten[liste] und das Modell.
+async function anderesModell(K, { system, text: inhalt, ersteller, liste }) {
+  const fehler = [];
+  const cf = () => cloudflare(K, { system, text: inhalt, maxTokens: 8000 }), ge = () => gemini(K, LEICHT, { system, teile: [{ text: inhalt }], maxTokens: 8000 }),
+    gq = () => (inhalt.length <= 18000 ? groq(K, { system, text: inhalt, maxTokens: 4000 }) : Promise.reject(new Error("Groq: zu groß für das Kontingent pro Minute")));
+  for (const weg of /gpt-oss/.test(String(ersteller)) ? [ge, cf, gq] : [cf, gq, ge]) {
+    try { const p = await weg(), treffer = [p.daten && p.daten[liste], p.daten].find(Array.isArray); if (treffer) return { daten: treffer, modell: p.modell }; fehler.push(p.modell + ": keine Liste"); }
     catch (e) { fehler.push(String(e.message).slice(0, 120)); }
   }
-  throw new Error("Zweitprüfung gerade nicht möglich, Kontingent der Modelle (" + fehler.join("; ") + ")");
+  throw new Error(fehler.join("; "));
 }
 // Übungsstil (ab 5.37): Hat ein Fach Übungsblätter im KI-Material (Arithmetik), sollen die Fragen wie in der Übung sein.
 export function uebungsVorbild(wurzel, kz, nr) {
@@ -381,6 +396,76 @@ export function uebungsVorbild(wurzel, kz, nr) {
 Übungsblatt als Vorbild:
 ${lies("ueb", n).slice(0, 6000)}${loesung ? "\nLösungsskizze dazu:\n" + loesung.slice(0, 3000) : ""}
 `;
+}
+
+/* ---------- Erklärungen und Lösungen absichern (ab 7.20) ---------- */
+const NACHHOLEN = `Du schreibst zu Lernaufgaben die fehlende Erklärung, allein anhand der Folien. Zwei bis drei Sätze in eigenen Worten: warum die Lösung stimmt und was an den falschen Antworten nicht passt (beim Inhalt nennen, nie „Antwort B“). Bei Aussagen: warum sie stimmt, bei falschen, was stattdessen gilt. Nie nur eine Folienangabe. Steht es nicht auf den Folien, lass das Element weg.
+Gib NUR JSON zurück: {"erklaerungen": [{"id": "f03", "erklaerung": "…"}]}.`;
+const BLIND = `Du löst Aufgaben allein anhand der Folien. Die Lösungen kennst du nicht. Für jede Frage: die Buchstaben ALLER Antworten, die laut den Folien richtig sind. Für jede Aussage: wahr oder falsch. Entscheiden die Folien es nicht eindeutig (zwei Antworten passen gleich gut, oder keine), dann "unklar": true.
+Gib NUR JSON zurück: {"loesungen": [{"id": "f01", "richtig": ["B"]}, {"id": "a01", "wahr": false}, {"id": "f02", "unklar": true}]}.`;
+const kurzId = (d) => d.id.split("-").pop();
+const elementId = (x) => { const m = /([fa])0*(\d{1,3})\]?\s*$/i.exec(String(x || "").trim()); return m ? m[1].toLowerCase() + String(+m[2]).padStart(2, "0") : ""; };
+
+// Schwache Erklärungen nachschreiben lassen. Was danach noch schwach ist, fällt weg, solange genug Aufgaben bleiben.
+export async function erklaerungenNachholen(K, E, seiten) {
+  const schwach = [...E.fragen, ...E.aussagen].filter((d) => schwacheErklaerung(d.erklaerung));
+  if (!schwach.length) return { einheit: E, neu: 0, entfernt: 0 };
+  const neu = new Map();
+  try {
+    const liste = schwach.map((d) => d.antworten
+      ? `[${kurzId(d)}] Frage: ${d.frage} | richtig: ${d.antworten.filter((_, i) => d.richtig.includes(i)).join(" / ")} | falsch: ${d.antworten.filter((_, i) => !d.richtig.includes(i)).join(" / ")} (Folie ${d.folie})`
+      : `[${kurzId(d)}] Aussage (${d.wahr ? "wahr" : "falsch"}): ${d.text} (Folie ${d.folie})`).join("\n");
+    const p = await frage(K, { modelle: STARK, system: NACHHOLEN, maxTokens: 8000, text: "Elemente:\n" + liste + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
+    for (const x of (p.daten && p.daten.erklaerungen) || []) { const t = text(x && x.erklaerung, 700); if (t && !schwacheErklaerung(t)) neu.set(elementId(x.id), t); }
+  } catch (e) { K.log("Erklärungen nachholen ging nicht: " + String(e.message).slice(0, 200)); }
+  const setze = (d) => (schwacheErklaerung(d.erklaerung) && neu.has(kurzId(d)) ? { ...d, erklaerung: neu.get(kurzId(d)) } : d);
+  const alle = { ...E, fragen: E.fragen.map(setze), aussagen: E.aussagen.map(setze) };
+  const gut = (d) => !schwacheErklaerung(d.erklaerung);
+  const ohne = { ...alle, fragen: alle.fragen.filter(gut), aussagen: alle.aussagen.filter(gut) };
+  if (!genug(ohne)) return { einheit: alle, neu: neu.size, entfernt: 0 };
+  return { einheit: ohne, neu: neu.size, entfernt: alle.fragen.length + alle.aussagen.length - ohne.fragen.length - ohne.aussagen.length };
+}
+
+// Gegenprobe: Ein anderes Modell löst Fragen und Aussagen, ohne die Lösung zu kennen. Kommt etwas anderes heraus oder ist es
+// „unklar“, löst ein weiteres Modell genau diese Aufgaben noch einmal (kostenlose Modelle irren auch selbst). Nur was beide nicht
+// wie vorgesehen lösen, gilt als falsch oder mehrdeutig. Bleiben so über 40 % übrig, taugt die Gegenprobe nicht und ändert nichts.
+export async function blindPruefung(K, E, seiten, ersteller = "", einfach = false) {
+  const erst = await loeseBlind(K, E, seiten, ersteller, einfach);
+  let probleme = erst.probleme, modell = erst.modell;
+  if (probleme.length) {
+    const strittig = new Set(probleme.map((p) => p.id)), nur = { fragen: E.fragen.filter((d) => strittig.has(kurzId(d))), aussagen: E.aussagen.filter((d) => strittig.has(kurzId(d))) };
+    const zweit = await loeseBlind(K, nur, seiten, erst.modell, einfach), auch = new Set(zweit.probleme.map((p) => p.id));
+    probleme = probleme.filter((p) => auch.has(p.id)); modell += " + " + zweit.modell;
+  }
+  return { probleme: probleme.length > erst.geprueft * 0.4 ? [] : probleme, abweichend: probleme.length, geprueft: erst.geprueft, modell };
+}
+async function loeseBlind(K, E, seiten, ersteller, einfach) {
+  const soll = new Map(), zeilen = [], folien = [];
+  for (const f of E.fragen) {
+    // Antworten drehen: die richtige steht in der Einheit immer vorn
+    const n = f.antworten.length, start = [...f.frage].reduce((a, c) => a + c.charCodeAt(0), 0) % n;
+    const reihe = f.antworten.map((_, i) => (i + start) % n);
+    soll.set(kurzId(f), { richtig: reihe.map((i, pos) => (f.richtig.includes(i) ? "ABCDEF"[pos] : "")).join(""), folie: f.folie });
+    zeilen.push(`[${kurzId(f)}] Frage: ${f.frage}\n` + reihe.map((i, pos) => `  ${"ABCDEF"[pos]}) ${f.antworten[i]}`).join("\n"));
+    folien.push("F" + f.folie);
+  }
+  for (const a of E.aussagen) { soll.set(kurzId(a), { wahr: a.wahr, folie: a.folie }); zeilen.push(`[${kurzId(a)}] Aussage: ${a.text}`); folien.push("F" + a.folie); }
+  const inhalt = (einfach ? "Bei jeder Frage ist genau eine Antwort richtig.\n" : "Bei einer Frage können eine oder mehrere Antworten richtig sein.\n")
+    + zeilen.join("\n") + "\n\nFolien:\n" + folienFuer(folien.join(" "), seiten, 70000);
+  const { daten, modell } = await anderesModell(K, { system: BLIND, text: inhalt, ersteller, liste: "loesungen" });
+  // Unklar zählt nur, wenn die Folie genug Text hat (Bildfolien kann die Gegenprobe nicht lesen)
+  const lesbar = (f) => String(seiten[parseInt(f, 10) - 1] || "").replace(/\s/g, "").length >= 150;
+  const probleme = []; let geprueft = 0;
+  for (const x of daten) {
+    const id = elementId(x && x.id), s = soll.get(id); if (!s) continue;
+    soll.delete(id); geprueft++;
+    if (x.unklar === true) { if (lesbar(s.folie)) probleme.push({ id, urteil: "mehrdeutig" }); continue; }
+    if (s.richtig !== undefined) {
+      const ist = [...new Set((Array.isArray(x.richtig) ? x.richtig : [x.richtig]).map((b) => String(b || "").trim().charAt(0).toUpperCase()))].filter(Boolean).sort().join("");
+      if (ist && ist !== s.richtig) probleme.push({ id, urteil: "falsch" });
+    } else if (typeof x.wahr === "boolean" && x.wahr !== s.wahr) probleme.push({ id, urteil: "falsch" });
+  }
+  return { probleme, geprueft, modell };
 }
 
 /* ---------- Modelle ---------- */
@@ -578,8 +663,10 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
     bau = baueEinheit(roh, { kz, nr, folien: seiten.length, format: modul.format });
   }
   if (!bau.genug) throw new Error(`zu wenig brauchbare Aufgaben (Karten ${bau.einheit.karten.length}, Fragen ${bau.einheit.fragen.length}, Aussagen ${bau.einheit.aussagen.length})`);
+  // Fehlende Erklärungen nachholen, dann prüfen (so sieht der Prüfer auch die neuen)
+  const nachgeholt = await erklaerungenNachholen(K, bau.einheit, seiten);
   // Prüfen
-  const E = bau.einheit, kurz = (x) => x.id.split("-").pop();
+  const E = nachgeholt.einheit, kurz = (x) => x.id.split("-").pop();
   const elemente = [
     ...E.karten.map((k) => `[${kurz(k)}] Karte: ${k.vorne} → ${k.hinten} (Folie ${k.folie})`),
     ...E.fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage} | richtig: ${f.antworten.filter((_, i) => f.richtig.includes(i)).join(" / ")} | falsch: ${f.antworten.filter((_, i) => !f.richtig.includes(i)).join(" / ")} | Erklärung: ${f.erklaerung} (Folie ${f.folie})`),
@@ -590,13 +677,23 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
   const p = await frage(K, { modelle: STARK, system: PRUEFEN, maxTokens: 8000, text: "Elemente:\n" + elemente + (vorbild ? "\n\nHinweis: Aufgaben im Übungsstil mit neuen Zahlen sind belegt, wenn das Verfahren auf den Folien steht. Rechne sie nach." : "") + "\n\nFolien:\n" + folientext(seiten, 1200, 70000) });
   const probleme = [p.daten && p.daten.probleme, p.daten && p.daten.problems, p.daten].find(Array.isArray);
   if (!probleme) throw new Error("Prüfdurchgang ohne gültiges Ergebnis (keine Liste „probleme“)");
-  const fertig = anwenden(E, probleme, { kz, nr });
+  let fertig = anwenden(E, probleme, { kz, nr });
+  fertig.entfernt += nachgeholt.entfernt;
   if (!genug(fertig)) throw new Error(`nach der Prüfung zu wenig übrig (${probleme.length} beanstandet)`);
+  // Gegenprobe: fällt sie aus, bleibt die Einheit trotzdem (der erste Prüfdurchgang war erfolgreich)
+  let gegenprobe = null;
+  try {
+    gegenprobe = await blindPruefung(K, fertig, seiten, modell, !!(modul.format || {}).einfach);
+    const rest = anwenden(fertig, gegenprobe.probleme, { kz, nr });
+    rest.entfernt += fertig.entfernt;
+    K.log(`Gegenprobe (${gegenprobe.modell}): ${gegenprobe.abweichend} von ${gegenprobe.geprueft} abweichend, ${rest.entfernt - fertig.entfernt} entfernt`);
+    if (genug(rest)) fertig = rest;
+  } catch (e) { K.log("Gegenprobe nicht möglich: " + String(e.message).slice(0, 200)); }
   const z2 = await zweitPruefung(K, fertig.recap, seiten, modell), ohne = ueberblickOhne(fertig.recap, z2.probleme);
   fertig.recap = ohne.recap; fertig.entfernt += ohne.entfernt;
   if (!genug(fertig)) throw new Error(`nach der Zweitprüfung zu wenig Überblick übrig (${ohne.entfernt} Abschnitte beanstandet)`);
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
-    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}) };
+    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell, ...(gegenprobe ? { gegenprobe: gegenprobe.modell } : {}) }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}) };
   const ziel = path.join(K.wurzel, "src", "inhalt", kz, `v${zwei(nr)}.json`), mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
   fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen,
     ...(fertig.fristen.length ? { fristen: fertig.fristen } : {}) }, null, 1) + "\n");
