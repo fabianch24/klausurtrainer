@@ -169,9 +169,9 @@ const leiste = (anteil, cls) => { const el = h("div", { class: "leiste " + (cls 
 
 /* ---------- Lernen (Startseite): was jetzt dran ist und der Lernweg des Fachs, sonst nichts ---------- */
 function ziel() { // Was als Nächstes dran ist: [Prüfung, Art, Lektion]
-  const p = aktivePruefung(); if (!p) return null;
+  const plan = heutePlan(), p = heuteFach(plan); if (!p) return null;
   const st = standPruefung(p), next = naechsteLektion(p, ls.get("kt-mid", null));
-  return { p, st, next };
+  return { p, st, next, plan };
 }
 function starteWiederholen(p) { starteLektion({ pid: p.id, titel: "Wiederholen", art: "wdh", schritte: wiederholSchritte(p), unter: p.kurz }); }
 const zumFach = (p, reiter) => { ls.set("kt-pid", p.id); geh("pruefung", { pid: p.id, ...(reiter ? { reiter } : {}) }); };
@@ -203,18 +203,19 @@ function viewStart() {
   const kopf = out.shift(); // die drei Punkte wandern in die Kopfleiste
   return [kopf, h("div", { class: "spalten" + (rechts.length ? "" : " eine") }, h("div", { class: "spalte" }, out), rechts.length ? h("div", { class: "spalte" }, rechts) : null)]; // am PC nebeneinander
 }
-function heldKarte({ p, st, next }) {
-  const faecher = lerntFaecher(), tage = p.ohneKlausur ? null : tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
+function heldKarte({ p, st, next, plan }) {
+  const faecher = lerntFaecher(), heute = plan.find((x) => x.p.id === p.id), genug = !!heute && heute.fertig, tage = p.ohneKlausur ? null : tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
   const knoepfe = [];
   if (st.faellig > 0) knoepfe.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig)], () => starteWiederholen(p), "wdh-start", "gold gross breit"));
-  if (next) knoepfe.push(knopf([knoepfe.length ? "Weiter im Lernweg" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", knoepfe.length ? "durchsichtig breit" : "gold gross breit"));
+  if (next) knoepfe.push(knopf([knoepfe.length ? "Weiter im Lernweg" : genug && heute.soll ? "Noch eine Lektion" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", knoepfe.length ? "durchsichtig breit" : "gold gross breit"));
   if (!knoepfe.length) knoepfe.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gold gross breit"));
   const karte = h("section", { class: "held " + fachKlasse(p), "data-k": "held" },
     h("h2", null, p.kurz),
     h("div", { class: "held-oben" }, h("p", { class: "dehn" }, next ? ["Vorlesung " + next.E.nr, h("br"), next.l.titel] : st.faellig ? "Nur noch wiederholen" : "Alles geschafft"),
       heldBild(), tage != null && tage >= 0 ? h("div", { class: "held-tage" }, h("strong", null, tage === 0 ? "heute" : tage), tage === 0 ? "Klausur" : tage === 1 ? "Tag" : "Tage") : null),
     h("div", { class: "held-knoepfe" }, knoepfe),
-    faecher.length > 1 ? h("button", { type: "button", class: "held-wechsel", "data-k": "fach-wechseln", "aria-haspopup": "menu", onclick: (ev) => menue(ev.currentTarget, "Was lernst du gerade?", faecher.map((f) => ({ t: f.kurz, an: f.id === p.id, k: "wechsel-" + f.id, los: () => { ls.set("kt-pid", f.id); render(); } }))) }, "Fach wechseln") : null);
+    heuteListe(plan, p),
+    faecher.length > 1 && faecher.some((f) => !plan.some((x) => x.p.id === f.id)) ? h("button", { type: "button", class: "held-wechsel", "data-k": "fach-wechseln", "aria-haspopup": "menu", onclick: (ev) => menue(ev.currentTarget, "Was lernst du gerade?", faecher.map((f) => ({ t: f.kurz, an: f.id === p.id, k: "wechsel-" + f.id, los: () => heuteWaehlen(f.id, plan) }))) }, "Fach wechseln") : null);
   return halten(karte, p.kurz, () => fachMenue(p));
 }
 // Zeichnung aus Geminis Entwurf: Heft mit Trieb
@@ -259,14 +260,14 @@ function faecherListe() {
   return h("section", { class: "abschnitt" },
     kopfzeile("Deine Fächer", h("button", { type: "button", class: "text-knopf klein", "data-k": "suche", onclick: () => geh("suche") }, "Im Stoff suchen")),
     h("div", { class: "faecher" }, ps.map((p) => {
-      const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, plan = hat && klausurPlan(p), pensum = plan && plan.phase === "lernen" ? plan : null;
+      const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, ohnePlan = hat && !klausurPlan(p);
       const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { day: "numeric", month: "long" });
       const el = h("div", { class: "fach-karte " + fachKlasse(p) },
         h("button", { type: "button", class: "fach-knopf", "data-k": "p-" + p.id, onclick: () => zumFach(p) },
           h("span", { class: "fach-ic" }, ic(fachIcon(p))),
           h("span", { class: "zl-mitte" }, h("span", { class: "fach-name" }, p.kurz), h("span", { class: "zl-sub" }, p.ohneKlausur ? "ohne Klausur" : "Klausur " + d),
             hat ? leiste(st.anteil, "fach") : h("span", { class: "zl-sub" }, "Noch kein Stoff"),
-            hat && (pensum || st.faellig) ? h("span", { class: "fach-heute", "data-k": "heute-" + p.id }, pensum ? h("span", null, pensum.geschafft ? "Heute geschafft" : "Heute " + Math.min(pensum.heuteFertig, pensum.proTag) + " von " + pensum.proTag) : null, st.faellig ? h("span", null, st.faellig + " fällig") : null) : null)),
+            ohnePlan && st.faellig ? h("span", { class: "fach-heute" }, h("span", null, st.faellig + " fällig")) : null)),
         hat ? h("div", { class: "fach-rechts" }, h("span", { class: "fach-proz" }, proz(st.ok, st.n) + " %"), mehrKnopf("fach-mehr-" + p.id, p.kurz, () => fachMenue(p))) : null);
       return hat ? halten(el, p.kurz, () => fachMenue(p)) : el;
     })));

@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.16 (24.12.): Startkarte hat „Heute“ für alle Klausurfächer (`heutePlan`, `heuteFach` in 74-plan.js; Wahl des Tages in `kt-held`).
 - 7.15 (24.12.): Gesamtprüfung nach 7.2–7.14: keine größeren Fehler, Tempo und Zurückwischen in Ordnung (Chromium; echtes iPhone ungeprüft). Nicht wiederholen. Die Meldungen „null“, „Leere Seite“ aus zufallsklicks.js und „<er>“ aus rundgang.js sind Fehlalarme.
 - 7.14 (24.12.): Literaturdidaktik hat 30 Mehrfachwahl-Fragen (`zusatz/vNN.json`, Kennung `-mc`, nur aus Folien, nicht aus Pflichttexten). Probeklausur: `abschnitte.mehrfach` in src/daten.py. Die Automatik baut neue FD1-Vorlesungen weiter mit nur einer richtigen Antwort, also für V11–14 im Januar von Hand ergänzen.
 - 7.13 (24.12.): Probeklausuren FW1 und FD1 nach den Altklausuren (Drive: Fach/Altklausuren, Fotos; nie ins Repo). Im Januar Bereich „Semantik und Pragmatik“ (15 Punkte) bei FW1 ergänzen.
