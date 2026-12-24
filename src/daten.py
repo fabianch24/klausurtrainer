@@ -71,6 +71,15 @@ try:
     FOLIEN = json.load(open(os.path.join(os.path.dirname(HIER), "wissen", "folien.json"), encoding="utf-8"))
 except (OSError, ValueError):
     FOLIEN = {}
+DRIVE_ORDNER = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
+
+
+def ohne_zweitfassung(liste):
+    """„(Fassung …)“ liegt neben der eigentlichen Datei (z. B. aus dem Vorjahr) und erscheint nicht in der App, wenn es die eigentliche gibt."""
+    rest = [d for d in liste if "(fassung " not in str(d.get("name", "")).lower()]
+    return rest or liste
+
+
 # Ersatz (5.60.1): Liegt keine „NN. Vorlesung – …“-PDF im Vorlesungsordner, den das Google-Skript sieht, gilt die Datei, aus der die Einheit gebaut wurde
 # (vorlesungen/verarbeitet.json, Feld dateien). Grund: Seit 27.11. landen am PC einsortierte Dateien in einem zweiten Studium-Ordner in Drive.
 try:
@@ -183,11 +192,14 @@ def modul(kz):
                                     **({"teil": t["teil"]} if t.get("teil") else {})} for t in je.get("texte", [])]
     for nr, liste in (FOLIEN.get(kz) or {}).items():
         if str(nr).isdigit() and int(nr) in vls:
-            vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in liste if d.get("id")]
+            vls[int(nr)]["pdf"] = [{"id": str(d["id"]), "name": str(d.get("name", ""))} for d in ohne_zweitfassung(liste) if d.get("id")]
     for v in vls.values():
         q = QUELLE.get(f"src/inhalt/{kz}/v{v['nr']:02d}.json") or QUELLE.get(f"src/inhalt/{kz}/v{v['nr']:02d}.py")
         if q and not v.get("pdf"):
             v["pdf"] = [q]
+    for v in vls.values():  # Fach-Ordner in Drive: Gleiche Dateinamen gibt es in zwei Fächern („01. Vorlesung – Einführung.pdf“)
+        if v.get("pdf") and kz in DRIVE_ORDNER:
+            v["pdf"] = [{**d, "ordner": DRIVE_ORDNER[kz]} for d in v["pdf"]]
     m["vorlesungen"] = sorted(vls.values(), key=lambda v: v["nr"])
     return m
 

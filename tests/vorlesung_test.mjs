@@ -230,5 +230,9 @@ ok(V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-28T10:00Z") }, altEint
     && bekannt.neu1.zeit === "2026-12-03T12:00" && !bekannt.neu2 && !bekannt.neu3 && !V.neuerAlsVerarbeitet({ geaendert: Date.parse("2026-11-27T23:46Z") }, bekannt.neu1),
     "Umzug: Kopie übernimmt den Stand, Fehler und neue Dateien nicht, keine unnötige Auffrischung");
 }
+ok(V.istVorjahr("06. Vorlesung – Inklusion (Fassung Prof. Frey).pdf", "x", "y")
+  && V.istVorjahr("Inklusion (2).pdf", "Sitzung am 20.11.2025", "Sitzung am 18.11.2026")
+  && !V.istVorjahr("Inklusion (2).pdf", "Quelle (Zugriff 21.11.2024), 12. Oktober 2026", "12. Oktober 2026")
+  && !V.istVorjahr("Neu.pdf", "Busemeyer 2015, ohne Datum", "18.11.2026"), "Vorjahresfolien und „(Fassung …)“ ersetzen das KI-Material nicht");
 console.log(fehler ? `Lernpfad: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Lernpfad: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
