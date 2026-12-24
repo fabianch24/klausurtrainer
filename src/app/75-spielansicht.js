@@ -204,10 +204,10 @@ function viewKlausurErgebnis() {
     bereicheErgebnis(p, E),
     felderSaetze(p).length ? knopf([ic("ziel"), "Teil 2: drei Sätze im Feldermodell"], () => felderStart(p, "probe"), "teil-felder", "gross breit") : null, // wie in der Klausur
     offenNachTest(p) ? knopf([ic("stift"), "Teil 2: offene Fragen"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "teil-offen", "gross breit") : null,
+    testNachVorlesung(E), // ab 5.99, seit 7.17 vor den Knöpfen
     nochmal.length ? knopf("Fehler jetzt üben · " + nochmal.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: nochmal.slice(0, 20).map((id) => schritt(id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
     knopf("Zum Fach", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
     falscheMerkenKnopf(nochmal), // ab 6.15
-    testNachVorlesung(E), // ab 5.99
     h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("span", { class: "label" }, "Auswertung"),
       falsche.length ? h("div", { class: "segment" }, h("button", { "data-k": "rev-alle", "aria-pressed": E.nurFehler ? "false" : "true", onclick: () => { E.nurFehler = false; render(); } }, "Alle"), h("button", { "data-k": "rev-fehler", "aria-pressed": E.nurFehler ? "true" : "false", onclick: () => { E.nurFehler = true; render(); } }, "Fehler und Geratenes")) : null),
       h("div", { class: "rev" }, liste))];

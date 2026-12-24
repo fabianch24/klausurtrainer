@@ -952,6 +952,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .tnv-zeile { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--linie); }
 .tnv-zeile:first-of-type { border-top: 0; }
 .tnv-titel { overflow-wrap: anywhere; }
+.tnv-lesen { gap: 2px; flex: 1; min-width: 0; padding: 2px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .tnv-spur { display: block; height: 6px; margin-top: 3px; border-radius: 999px; background: var(--linie); overflow: hidden; }
 .tnv-spur i { display: block; height: 100%; border-radius: 999px; background: var(--gelb); }
 .tnv-zeile.gut .tnv-spur i { background: var(--gruen); }
