@@ -72,7 +72,7 @@ function bewerte(stufe) { // 0 nicht gewusst, 1 unsicher, 2 gewusst
   else { treffer(false, stufe === 0 && !c.neu); ton("klick"); }
   if (c.ok >= c.ziel) {
     const e = S.prog.karten[c.id] || { s: 0, n: 0, f: 0, t: 0 };
-    S.prog.karten[c.id] = { s: !e.s || c.fehl ? 1 : Math.min(e.s + 1, ABSTAND_KARTEN.length - 1), n: (e.n || 0) + c.n, f: (e.f || 0) + (c.fehl ? 1 : 0), t: jetzt() };
+    S.prog.karten[c.id] = { s: !e.s || c.fehl ? 1 : tagNr(e.t) === tagNr(jetzt()) ? e.s : Math.min(e.s + 1, ABSTAND_KARTEN.length - 1), n: (e.n || 0) + c.n, f: (e.f || 0) + (c.fehl ? 1 : 0), t: jetzt() };
     L.mods.add(modulVon(c.id)); L.k++; lokalSichern();
   } else L.queue.splice(Math.min(L.queue.length, 3), 0, c); // später in derselben Lektion nochmal
   naechster();
@@ -101,7 +101,7 @@ function antwort(st, ok) {
   treffer(ok);
   if (!st.wdh) { // nur der erste Versuch zählt für den Lernstand
     const e = S.prog.fragen[st.id] || { n: 0, r: 0, l: 0, t: 0, s: 0 };
-    S.prog.fragen[st.id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: ok ? folgeF(e) + 1 : 0 };
+    S.prog.fragen[st.id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: ok ? 1 : 0, t: jetzt(), s: neueFolge(e, ok, jetzt()) };
     L.mods.add(modulVon(st.id)); lokalSichern();
   }
   const xp = !ok ? 0 : st.wdh ? XP.wdh : st.typ === "a" ? XP.aussage : XP.frage;
@@ -334,7 +334,7 @@ function klausurAbgeben() {
     const daneben = falscheTeile(it);
     for (const id of teileVon(it.id)) { // eine Gruppe zählt im Lernstand je Aussage
       const e = S.prog.fragen[id] || { n: 0, r: 0, l: 0, t: 0, s: 0 }, gut = !daneben.includes(id), fest = gut && !it.geraten;
-      S.prog.fragen[id] = { n: e.n + 1, r: e.r + (gut ? 1 : 0), l: fest ? 1 : 0, t, s: fest ? folgeF(e) + 1 : 0 };
+      S.prog.fragen[id] = { n: e.n + 1, r: e.r + (gut ? 1 : 0), l: fest ? 1 : 0, t, s: neueFolge(e, fest, t) };
       mods.add(modulVon(id));
     }
   }

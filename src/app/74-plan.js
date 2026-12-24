@@ -327,15 +327,16 @@ function wissenKarte(p) {
   const stufe = (a) => (a < 0.4 ? "rot" : a < 0.75 ? "gelb" : "gruen");
   const schwach = werte.filter((x) => x.st.anteil < 1).sort((a, b) => a.st.anteil - b.st.anteil)[0];
   const saeule = ({ E, st }) => h("button", { class: "wk-saeule " + stufe(st.anteil), role: "listitem", "data-k": "wk-" + E.mid + "-" + E.nr,
-    title: "Vorlesung " + E.nr + ": " + E.titel + " · " + proz(st.ok, st.n) + " % sicher", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + "Vorlesung " + E.nr + ", " + proz(st.ok, st.n) + " Prozent sicher",
+    title: "Vorlesung " + E.nr + ": " + E.titel + " · " + st.fest + " von " + st.n + " sitzen", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + "Vorlesung " + E.nr + ", " + st.fest + " von " + st.n + " sitzen, " + (st.ok - st.fest) + " erst an einem Tag richtig",
     onclick: () => geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }) },
-    h("span", { class: "wk-balken" }, h("i", { style: "height:" + Math.max(4, Math.round(st.anteil * 100)) + "%" })), h("span", { class: "mini wk-name" }, String(E.nr)));
+    h("span", { class: "wk-balken" }, st.ok > st.fest ? h("i", { class: "einmal", style: "height:" + Math.round(((st.ok - st.fest) / st.n) * 100) + "%" }) : null, h("i", { style: "height:" + Math.max(st.ok > st.fest ? 0 : 4, Math.round((st.fest / st.n) * 100)) + "%" })), h("span", { class: "mini wk-name" }, String(E.nr)));
   return h("section", { class: "blatt stapel wissen-karte " + fachKlasse(p), "data-k": "wissen" },
-    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Wissenslandkarte"), h("span", { class: "klein leise" }, "sicher je Vorlesung")),
+    h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Wissenslandkarte"), h("span", { class: "klein leise" }, "je Vorlesung")),
     h("div", { class: "wk-saeulen" }, mids.map((mid) => { const w = werte.filter((x) => x.E.mid === mid);
       return h("div", { class: "wk-gruppe", style: "flex-grow:" + w.length, role: "list", "aria-label": mehrTeile ? code(mid) : "Vorlesungen" },
         mehrTeile ? h("span", { class: "mini leise wk-teil" }, code(mid)) : null, h("div", { class: "wk-reihe" }, w.map(saeule))); })),
-    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten sicher: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + proz(schwach.st.ok, schwach.st.n) + " %).") : null);
+    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten gelernt: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + Math.round(schwach.st.anteil * 100) + " %).") : null,
+    werte.some((x) => x.st.ok > x.st.fest) ? h("p", { class: "mini leise", style: "margin:0", "data-k": "wk-legende" }, "Blass: erst an einem Tag richtig. Kräftig: an zwei Tagen, sitzt.") : null);
 }
 
 /* Wiederholungs-Vorschau (ab 6.00): wie viele Karten und Aufgaben an den nächsten 7 Tagen fällig werden (wie die Vorschau in Anki).

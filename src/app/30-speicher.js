@@ -1,7 +1,7 @@
 /* ---------- Speicher ----------
    Online (Claude-Konto oder Firebase), privat pro Person:
      fortschritt-<modul-id>  {fragen: {<id>: {n, r, l, t, s}}, karten: {<id>: {s, n, f, t}}, lekt: {<modul|vl|lektion>: {t, p}}, reset}
-         fragen (auch Aussagen und Reihenfolgen): n Versuche, r richtig, l letzter Versuch sicher richtig (1/0), t Zeit, s sicher in Folge
+         fragen (auch Aussagen und Reihenfolgen): n Versuche, r richtig, l letzter Versuch sicher richtig (1/0), t Zeit, s Tage in Folge sicher richtig (ab 2 „sitzt“)
          karten: s Stufe (0 neu, ab 1 gelernt), n Abrufe, f davon nicht gewusst, t Zeit
          lekt: abgeschlossene Lektionen im Lernpfad, t Zeit, p bestes Ergebnis in Prozent
          reset: Zeitpunkt des letzten Zurücksetzens. Ältere Einträge (z. B. von einem anderen Gerät) gelten nicht mehr.
