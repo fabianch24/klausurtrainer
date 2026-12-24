@@ -1,4 +1,4 @@
-# Übergabe Klausurtrainer (Stand 22.12.2026)
+# Übergabe Klausurtrainer (Stand 24.12.2026)
 
 Diese Datei sichert das Wissen aus dem alten Claude-Projekt „Assistent“. Die eigentliche Anleitung bleibt Bauplan.md (nur abschnittsweise lesen); das Änderungsprotokoll steht in Aenderungen.md (neue Einträge oben).
 
@@ -17,7 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
-- **Live: 7.1 (23.12.2026), auf main** (Lernen und Fächer in einem Reiter, KI-Feld unten). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
+- **Live: 7.2 (24.12.2026), auf main** (Verlauf, Übergänge und Start wie in einer App, `src/app/67-verlauf.js`; am echten iPhone noch ungeprüft). Jeder Push auf main und „Neue Vorlesungen“ prüfen und veröffentlichen selbst von main (GitHub Actions, kostenlos), nie mehr von Hand von einem Zweig deployen.
 - 7.0 = neues Design und neuer Seitenaufbau (Bauplan „Aufbau der App“). Farben nur in src/app/farben.css, Menüs und Blätter in src/app/68-bedienung.js. Fabian wollte danach keine weiteren Verbesserungen suchen (Nutzung sparen); am echten iPhone noch ungeprüft.
 - „Folie für Folie“ = Originalfolien (src/app/71-folienbild.js): nur mit Fabians Anmeldung, PDF über das Google-Skript (`folien-pdf`, Version 24), nie in Website oder Repo. Neue Fassungen erkennt die App über `suche` (Änderungszeit). Notizen je Seite, Schlüssel aus dem Seitentext. Am iPhone noch ungeprüft.
 - mitlesen/*.json wird weiter gebaut, aber nicht mehr angezeigt.

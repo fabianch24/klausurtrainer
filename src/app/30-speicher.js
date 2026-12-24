@@ -62,7 +62,6 @@ function mergeProfil(a, b) {
 }
 const mitFrist = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej({ code: "timeout" }), ms))]);
 const imSpiel = () => !!(S.lektion || S.klausur);
-const renderWennRuhig = () => { if (!imSpiel() && !S.ergebnis) render(); };
 function zuBrowser() { if (!S.store) { S.speicher = "browser"; renderWennRuhig(); } }
 const lokalSichern = () => { ls.set("kt-prog", S.prog); ls.set("kt-profil", S.profil); };
 
@@ -171,7 +170,7 @@ async function initSpeicher() {
     return zuBrowser();
   }
   // 2) Auf der Website: Google-Anmeldung über Firebase, sobald eine cloud.json daneben liegt
-  S.cloud = await ladeCloud();
+  S.cloud = await ladeCloud(); ls.set("kt-cloud", S.cloud);
   if (S.cloud && ls.get("kt-fb", false)) return googleStart();
   zuBrowser(); anmeldungVorladen();
 }
@@ -226,6 +225,10 @@ async function googleStart() {
   } catch (e) { S.anmeldeFehler = fehlerCode(e); }
   S.anmeldung = null; zuBrowser(); renderWennRuhig();
 }
+// War zuletzt jemand angemeldet, zeigt die App Reiter und Seiten sofort, während die Anmeldung im Hintergrund prüft (ab 7.2).
+// Sonst springt die Leiste beim Öffnen von zwei auf vier Reiter. Daten gibt es trotzdem erst mit gültigem Ausweis.
+const angemeldetErwartet = () => !S.nutzer && S.speicher === "laedt" && !S.anmeldeFehler && !!S.cloud && !!ls.get("kt-fb", false) && !!ls.get("kt-uid", null);
+async function angemeldeter() { const fb = fbBereit || await firebase(); if (!fb.auth.currentUser && fb.auth.authStateReady) await fb.auth.authStateReady(); return fb.auth.currentUser; }
 let anmeldeVersuch = 0;
 function anmelden() {
   // Das SDK ist vorgeladen, also öffnet signInWithPopup das Fenster noch im Klick. Nur falls nicht, wird jetzt geladen.

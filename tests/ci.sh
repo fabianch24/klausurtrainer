@@ -31,6 +31,7 @@ if [ "$ART" = "voll" ]; then
   node tests/offen_test.js "$B" # Offene Fragen üben (ab 5.52)
   node tests/bedienung_test.js # Menüs, langes Drücken, Blätter, Wischen (ab 7.0)
   node tests/bewegung_test.js "$B" # Bildschirmwechsel und Auftritt (ab 5.33)
+  node tests/verlauf_test.js # Zurückwischen, Verlauf, leises Neuzeichnen, Sofortstart (ab 7.2)
   node tests/puter_test.js # Claude und ChatGPT über Puter (ab 5.34)
   node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
   node tests/plan_test.js # Klausurplan, Baustellen, Stoffsuche, Lernkalender (ab 5.74)

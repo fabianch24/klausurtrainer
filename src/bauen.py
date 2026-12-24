@@ -21,7 +21,7 @@ def schriften_css():
     for name, datei, gewicht in SCHRIFTEN:
         with open(os.path.join(HIER, "fonts", datei), "rb") as fh:
             b64 = base64.b64encode(fh.read()).decode("ascii")
-        out.append(f'@font-face {{ font-family: "{name}"; font-style: normal; font-weight: {gewicht}; font-display: swap; '
+        out.append(f'@font-face {{ font-family: "{name}"; font-style: normal; font-weight: {gewicht}; font-display: block; '
                    f'src: url(data:font/woff2;base64,{b64}) format("woff2"); }}')
     return "\n".join(out)
 

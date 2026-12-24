@@ -69,15 +69,15 @@ function halten(el, titel, eintraege) { HALTEN.set(el, { titel, eintraege }); el
 })();
 
 /* Blatt von unten: { titel, inhalt: () => Elemente, k } */
-function blattZu(still) {
+function blattZu(still, wegBleibt) { // wegBleibt: Der Aufrufer ändert den Verlauf selbst (67-verlauf.js)
   if (!BLATT) return;
-  const { el, zuletzt, beimZu } = BLATT; BLATT = null; menueZu(); schicht(false);
+  const { el, zuletzt, beimZu } = BLATT; BLATT = null; menueZu(); schicht(false); if (!wegBleibt) wegBlattZu();
   if (!still && BEWEGT && !BEWEGUNG_AUS.matches) { el.classList.add("zu"); setTimeout(() => el.remove(), 260); } else el.remove();
   if (beimZu) beimZu();
   const z = zuletzt && $app.querySelector('[data-k="' + zuletzt + '"]'); if (z) z.focus({ preventScroll: true });
 }
 function blattAuf(b) {
-  blattZu(true); menueZu();
+  blattZu(true, true); menueZu();
   const inhalt = h("div", { class: "unten-inhalt stapel" });
   const kopf = h("div", { class: "unten-kopf" }, h("span", { class: "unten-griff", "aria-hidden": "true" }), h("h2", null, b.titel), h("button", { type: "button", class: "rund", "data-k": "blatt-zu", "aria-label": "Schließen", onclick: () => blattZu() }, ic("x")));
   const karte = h("section", { class: "unten " + (b.cls || ""), role: "dialog", "aria-modal": "true", "aria-label": b.titel, "data-k": b.k || "blatt", tabindex: "-1" }, kopf, inhalt);
@@ -90,7 +90,7 @@ function blattAuf(b) {
   const fok = document.activeElement;
   BLATT = { ...b, el, box: inhalt, zuletzt: fok && fok.dataset ? fok.dataset.k : null };
   document.body.append(el); blattFuellen(true); schicht(true); karte.focus({ preventScroll: true });
-  zurueckFalleSetzen(true);
+  wegBlatt();
 }
 function blattFuellen(erstes) {
   if (!BLATT) return;

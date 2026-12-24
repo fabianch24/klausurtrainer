@@ -91,13 +91,14 @@ function folieGross(url, nr) {
   document.addEventListener("keydown", taste); document.body.appendChild(ov);
 }
 function folieBild(x, nr) {
+  if (x.rahmen && x.rahmenNr === nr) return x.rahmen; // beim Neuzeichnen dasselbe Bild weiterbenutzen, sonst blitzt es weiß auf (ab 7.2)
   const img = h("img", { alt: "Folie " + nr, "data-k": "folie-bild-" + nr, onclick: () => { if (x.url) folieGross(x.url, nr); } });
   const rahmen = h("div", { class: "folie-bild", style: "aspect-ratio:" + x.breite + "/" + x.hoehe }, img);
-  const zeige = () => folienSeiteBild(x).then((url) => { img.src = url; }).catch(() => { rahmen.textContent = "Diese Folie ließ sich nicht zeichnen."; });
+  const zeige = () => folienSeiteBild(x).then((url) => { img.src = url; }).catch(() => { x.rahmen = null; rahmen.textContent = "Diese Folie ließ sich nicht zeichnen."; });
   if (x.url) img.src = x.url;
   else if (window.IntersectionObserver) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); zeige(); } }, { rootMargin: "800px" }); io.observe(rahmen); }
   else zeige();
-  return rahmen;
+  x.rahmen = rahmen; x.rahmenNr = nr; return rahmen;
 }
 /* Notizen je Folie: Schlüssel aus dem Text der Seite, nicht aus der Nummer. So bleiben sie an ihrer Folie, wenn eine neue Fassung Seiten einfügt.
    Wurde der Text einer beschriebenen Folie geändert, wandern die Notizen zur ähnlichsten Seite ohne Notizen. */

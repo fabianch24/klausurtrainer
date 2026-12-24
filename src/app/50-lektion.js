@@ -34,10 +34,11 @@ function wiederholSchritte(p) {
 }
 function starteLektion(cfg) { // cfg: { pid, titel, art, schritte, key?, danach? }
   if (!cfg.schritte.length) return;
+  pauseAbschliessen();
   S.lektion = { ...cfg, queue: cfg.schritte, gesamt: cfg.schritte.reduce((a, x) => a + (x.typ === "k" ? x.ziel : 1), 0), fort: 0,
     xp: 0, richtig: 0, versuche: 0, fehler: 0, lauf: 0, k: 0, start: jetzt(), fb: null, mods: new Set(), fragtZu: false, vorher: lage() };
-  S.ergebnis = null; ls.set("kt-pid", cfg.pid); bildlaufMerken(); S.bildlaufAus = true; // ab 5.56: nach der Lektion zurück an dieselbe Stelle im Pfad
-  wechsel(() => { render(); window.scrollTo(0, 0); });
+  S.ergebnis = null; ls.set("kt-pid", cfg.pid); wegSpiel(); // ab 5.56: nach der Lektion zurück an dieselbe Stelle im Pfad
+  wechsel(() => { render(); window.scrollTo(0, 0); }, null, "auf");
 }
 function startePfadLektion(p, E, l, ohneLesen) {
   if (l.typ === "recap") return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr });
@@ -179,6 +180,29 @@ function paarWahl(seite, id) {
 }
 
 /* Ende einer Lektion */
+function lektionBuchen(L) {
+  const quest = questPruefen(); if (quest) L.xp += XP.quest;
+  if (L.versuche) buche(0, { z: lernSekunden(jetzt() - L.start) }); // Lernzeit (ab 5.81)
+  if (L.versuche) {
+    S.prog.verlauf.unshift({ ts: jetzt(), datum: datumLang(jetzt()), p: L.pid, titel: L.titel, modus: L.art, r: L.richtig, n: L.versuche, xp: L.xp });
+    S.prog.verlauf = S.prog.verlauf.slice(0, 60);
+  }
+  const stempel = sammleStempel();
+  speichern([...L.mods], L.versuche > 0, true);
+  return { quest, stempel };
+}
+// Aus der Lektion hinausgewischt (ab 7.2): Sie bleibt kurz liegen und lässt sich fortsetzen, danach zählt sie wie beendet.
+let PAUSE = null;
+function lektionPause() {
+  const L = S.lektion; L.fragtZu = false; S.lektion = null; pauseAbschliessen();
+  PAUSE = { L, uhr: setTimeout(pauseAbschliessen, 6200) };
+  toast("Lektion unterbrochen", { t: "Weitermachen", los: () => {
+    if (!PAUSE || PAUSE.L !== L) return;
+    clearTimeout(PAUSE.uhr); PAUSE = null; wegSpiel(); S.lektion = L; S.ergebnis = null; wechsel(() => { render(); window.scrollTo(0, 0); }, null, "auf");
+  } });
+}
+function pauseAbschliessen() { if (!PAUSE) return; const { L, uhr } = PAUSE; clearTimeout(uhr); PAUSE = null; if (L.versuche) { lektionBuchen(L); renderWennRuhig(); } }
+window.addEventListener("pagehide", pauseAbschliessen);
 function beendeLektion(abbruch) {
   const L = S.lektion; if (!L) return;
   let bonus = 0, perfekt = false;
@@ -192,20 +216,13 @@ function beendeLektion(abbruch) {
     if (std < 8 && !S.profil.abz.frueh) S.profil.abz.frueh = 0; // 0 = verdient, noch nicht gefeiert (siehe unten)
     if (std >= 22 && !S.profil.abz.nacht) S.profil.abz.nacht = 0;
   }
-  const quest = questPruefen(); if (quest) L.xp += XP.quest;
-  if (L.versuche) buche(0, { z: lernSekunden(jetzt() - L.start) }); // Lernzeit (ab 5.81)
-  if (L.versuche) {
-    S.prog.verlauf.unshift({ ts: jetzt(), datum: datumLang(jetzt()), p: L.pid, titel: L.titel, modus: L.art, r: L.richtig, n: L.versuche, xp: L.xp });
-    S.prog.verlauf = S.prog.verlauf.slice(0, 60);
-  }
-  const stempel = sammleStempel();
-  speichern([...L.mods], L.versuche > 0, true);
+  const { quest, stempel } = lektionBuchen(L);
   S.lektion = null;
   if (abbruch) return nachLektion(L.pid);
   const nachher = lage(), feier = perfekt || nachher.level > L.vorher.level || (nachher.heute >= nachher.ziel && L.vorher.heute < L.vorher.ziel) || stempel.length;
   S.ergebnis = { art: "lektion", pid: L.pid, titel: L.titel, unter: L.unter, xp: L.xp, perfekt, richtig: L.richtig, versuche: L.versuche, dauer: jetzt() - L.start, vorher: L.vorher, nachher, stempel, quest, key: L.key, einstufung: L.einstErgebnis || null, fehlIds: L.fehlIds || [] };
   ton(nachher.level > L.vorher.level ? "level" : "fertig"); if (feier) konfetti();
-  wechsel(() => { render(); window.scrollTo(0, 0); });
+  wechsel(() => { render(); window.scrollTo(0, 0); }, null, "reiter");
 }
 // Neue Stempel einsammeln. Uhrzeit-Stempel sind mit 0 vorgemerkt und bekommen hier ihr Datum.
 function sammleStempel() {
@@ -257,8 +274,11 @@ function starteKlausur(p) {
   const min = p.klausur ? klausurMinuten(p, ids.length) : testZeitWahl(p); // ab 5.95: gemischter Test wahlweise mit Zeit
   S.klausur = { pid: p.id, titel: p.klausur ? "Probeklausur" : "Gemischter Test", echt: !!p.klausur, idx: 0, start: jetzt(), ende: min ? jetzt() + min * 60000 : null, fragt: false,
     items: ids.map((id) => { const q = alsFrage(id); return { id, order: q.fest ? [0, 1] : shuffle(q.antworten.map((_, i) => i)), sel: [], geraten: false, markiert: false }; }) };
-  S.ergebnis = null; ls.set("kt-pid", p.id); sichereAktiv(); render(); window.scrollTo(0, 0);
+  S.ergebnis = null; ls.set("kt-pid", p.id); sichereAktiv(); testZeigen(S.klausur);
 }
+function testZeigen(K) { wegSpiel(); S.klausur = K; wechsel(() => { render(); window.scrollTo(0, 0); }, null, "auf"); }
+// Aus dem Test hinausgewischt: Er ist gespeichert und läuft weiter wie nach „Pausieren“
+function testPause() { clearInterval(tick); sichereAktiv(); S.klausur = null; toast("Test pausiert", { t: "Weitermachen", los: () => { const a = aktiveKlausur(); if (a) testZeigen(a); } }); }
 function sichereAktiv() { if (!S.klausur) return ls.del("kt-aktiv"); ls.set("kt-aktiv", { ...S.klausur, fragt: false }); }
 function aktiveKlausur() {
   const a = ls.get("kt-aktiv", null);
