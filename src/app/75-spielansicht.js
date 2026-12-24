@@ -174,7 +174,9 @@ function viewKlausur() {
       h("span", { class: "bst" }, BUCHST[pos]), inline(q.antworten[oi], "span", "txt"));
   }));
   const haken = (text, an, fn, k) => h("label", { class: "check", style: "flex:1 1 140px" }, h("input", { type: "checkbox", "data-k": k, id: k, checked: an, onchange: () => setz(fn) }), h("span", { class: "klein" }, text));
+  const ab = abschnittVon(p, it.id);
   return h("div", { class: "wrap " + fachKlasse(p), style: "padding-block:0 40px;gap:14px" }, kopf,
+    ab && ab.titel ? h("span", { class: "label", "data-k": "k-abschnitt" }, ab.titel + " · " + ab.punkte + " Punkte") : null,
     h("div", { class: "art" }, ic(q.fest ? "wf" : "ziel"), q.fest ? "Wahr oder falsch?" : q.mehrfach ? "Kreuze alle zutreffenden an" : "Eine Antwort ist richtig"),
     q.grafik ? grafikAusText(q.grafik) : null,
     inline(q.frage, "div", "frage" + (q.frage.length > 170 ? " lang" : "")), opts,
@@ -186,27 +188,40 @@ function viewKlausur() {
 function viewKlausurErgebnis() {
   const E = S.ergebnis, p = pruefung(E.pid), quote = proz(E.r, E.n);
   const falsche = E.items.filter((it) => !itemRichtig(it) || it.geraten);
+  const nochmal = falsche.flatMap((it) => (it.geraten ? teileVon(it.id) : falscheTeile(it))); // einzelne Fragen und Aussagen
   const liste = (E.nurFehler ? falsche : E.items).map((it) => {
     const q = alsFrage(it.id), ok = itemRichtig(it), nr = E.items.indexOf(it), auf = !!E.offen[it.id];
     return h("div", { class: "rev-eintrag " + (ok ? (it.geraten ? "geraten" : "ok") : "falsch") },
       h("button", { "data-k": "rev-" + nr, "aria-expanded": auf ? "true" : "false", onclick: () => { E.offen[it.id] = !auf; render(); } }, ic(ok ? (it.geraten ? "lampe" : "check") : "x"), h("span", { class: "dehn klein", style: "flex:1" }, h("span", { class: "mono leiser" }, pad(nr + 1) + " "), inline(q.frage.length > 110 && !auf ? q.frage.slice(0, 108) + " …" : q.frage))),
       auf ? h("div", { class: "inhalt" }, h("ul", null, it.order.map((oi) => { const r = q.richtig.includes(oi), g = it.sel.includes(oi); return h("li", { class: r ? "r" : g ? "f" : "" }, inline(q.antworten[oi]), g ? " (deine Wahl)" : ""); })),
-        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, folieChip(q), merkKnopf(it.id, render, "rev-merken-" + nr))) : null); // Stern ab 6.15
+        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, folieChip(q), istGruppe(it.id) ? null : merkKnopf(it.id, render, "rev-merken-" + nr))) : null); // Stern ab 6.15
   });
   const kachel = (cls, titel, icon, inhalt) => h("div", { class: "kachel " + cls }, h("span", { class: "oben" }, titel), h("span", { class: "wert" }, ic(icon), inhalt));
   return [h("section", { class: "ergebnis", "data-k": "ergebnis", style: "padding-top:4px" }, figur(quote >= 80 ? "jubel" : quote >= 50 ? "froh" : "mut"),
       h("div", { class: "stapel", style: "gap:4px;align-items:center" }, h("h1", null, E.r + " von " + E.n + " richtig"), h("p", { class: "leise" }, p.kurz + " · " + E.titel + (E.g ? " · davon " + E.g + " geraten" : ""))),
       h("div", { class: "kacheln" }, kachel("gelb", "XP", "blitz", "+" + E.xp), kachel("gruen", "Treffer", "ziel", quote + " %"), kachel("blau", "Zeit", "uhr", fmtZeit(E.dauer))),
       meldungen(E)),
-    !p.klausur && felderSaetze(p).length ? knopf([ic("ziel"), "Teil 2: drei Sätze im Feldermodell"], () => felderStart(p, "probe"), "teil-felder", "gross breit") : null, // wie in der Klausur
+    bereicheErgebnis(p, E),
+    felderSaetze(p).length ? knopf([ic("ziel"), "Teil 2: drei Sätze im Feldermodell"], () => felderStart(p, "probe"), "teil-felder", "gross breit") : null, // wie in der Klausur
     offenNachTest(p) ? knopf([ic("stift"), "Teil 2: offene Fragen"], () => { S.offeneFragen = null; geh("offen", { pid: p.id }); }, "teil-offen", "gross breit") : null,
-    falsche.length ? knopf("Fehler jetzt üben · " + falsche.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: falsche.slice(0, 20).map((it) => schritt(it.id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
+    nochmal.length ? knopf("Fehler jetzt üben · " + nochmal.length, () => starteLektion({ pid: E.pid, titel: "Fehler üben", art: "fehler", schritte: nochmal.slice(0, 20).map((id) => schritt(id)), unter: p.kurz }), "fehler-ueben", "gross breit") : null,
     knopf("Zum Fach", () => geh("pruefung", { pid: E.pid }), "fertig", "gross breit zweit"),
-    falscheMerkenKnopf(falsche.map((it) => it.id)), // ab 6.15
+    falscheMerkenKnopf(nochmal), // ab 6.15
     testNachVorlesung(E), // ab 5.99
     h("section", { class: "abschnitt" }, h("div", { class: "zeile", style: "justify-content:space-between" }, h("span", { class: "label" }, "Auswertung"),
       falsche.length ? h("div", { class: "segment" }, h("button", { "data-k": "rev-alle", "aria-pressed": E.nurFehler ? "false" : "true", onclick: () => { E.nurFehler = false; render(); } }, "Alle"), h("button", { "data-k": "rev-fehler", "aria-pressed": E.nurFehler ? "true" : "false", onclick: () => { E.nurFehler = true; render(); } }, "Fehler und Geratenes")) : null),
       h("div", { class: "rev" }, liste))];
+}
+
+// ab 7.13: Treffer je Klausurbereich mit dessen Punktzahl und die Bestehensgrenze (nur, wo die Altklausur Punkte nennt)
+function bereicheErgebnis(p, E) {
+  const b = p.klausur && p.klausur.bestanden; if (!b) return null;
+  const zeilen = p.klausur.abschnitte.map((a) => { const xs = E.items.filter((it) => abschnittVon(p, it.id) === a); return xs.length ? { a, r: xs.filter(itemRichtig).length, n: xs.length } : null; }).filter(Boolean);
+  return h("section", { class: "blatt stapel tnv", "data-k": "test-bereiche" }, h("h2", null, "Nach Klausurbereich"),
+    zeilen.map((z) => h("div", { class: "tnv-zeile " + (z.r === z.n ? "gut" : z.r / z.n < 0.5 ? "schwach" : "mittel") },
+      h("div", { class: "stapel", style: "gap:2px;flex:1;min-width:0" }, h("span", { class: "klein fett" }, z.a.titel), h("span", { class: "mini leise" }, z.a.punkte + " Punkte in der Klausur"), h("span", { class: "tnv-spur" }, h("i", { style: "width:" + proz(z.r, z.n) + "%" }))),
+      h("span", { class: "mini tnv-wert" }, z.r + "/" + z.n))),
+    h("p", { class: "mini leise", style: "margin:0" }, "Bestanden ist die Klausur ab " + b[0] + " von " + b[1] + " Punkten, also der Hälfte."));
 }
 
 /* ---------- Tastatur ---------- */

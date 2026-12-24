@@ -33,7 +33,7 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   ok(!r.f34.f && r.f35.f, 'Aufgabe mit 35 Tagen Abstand bleibt bei 35 Tagen, wenn das vor dem Endspurt liegt');
   ok(!r.end1 && r.end3, 'Im Endspurt gelernt: feste Abstände (3 Tage)');
   // 5.95: Test mit Zeit
-  const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => !x.klausur && !x.ohneKlausur).id);
+  const pid = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => !x.klausur).id);
   await p.evaluate((pid) => window.__kt.geh('test', { pid }), pid); await p.waitForSelector('[data-k="testzeit-0"]');
   ok(await p.getAttribute('[data-k="testzeit-0"]', 'aria-pressed') === 'true', 'Gemischter Test startet ohne Zeit');
   await p.click('[data-k="testzeit-20"]'); await p.waitForSelector('[data-k="testzeit-20"][aria-pressed="true"]');
@@ -61,7 +61,7 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.ergebnis = null; window.__kt.S.klausur = null; window.__kt.geh('test', { pid: 'fd1' }); });
   await p.waitForSelector('[data-k="test-druck"]'); await p.click('[data-k="test-druck"]'); await p.waitForSelector('[data-k="druck"]');
   const dr = await p.evaluate(() => ({ n: document.querySelectorAll('.druck-aufgabe').length, l: document.querySelectorAll('.druck-schluessel li').length, box: document.querySelectorAll('.druck-box').length }));
-  ok(dr.n === 20 && dr.l === 20 && dr.box >= 40, 'Druckbogen mit 20 Aufgaben, Kästchen und Lösungsschlüssel (' + JSON.stringify(dr) + ')');
+  ok(dr.n === 30 && dr.l === 30 && dr.box >= 40, 'Druckbogen mit 30 Aufgaben, Kästchen und Lösungsschlüssel (' + JSON.stringify(dr) + ')');
   const ue3 = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ue3.length, 'Druckbogen ohne Überlauf' + (ue3.length ? ': ' + ue3.slice(0, 2).join(' | ') : ''));
   const ersteFrage = await p.evaluate(() => document.querySelector('.druck-frage').textContent);
   await p.evaluate(() => window.__kt.render());

@@ -260,12 +260,37 @@ function nachLektion(pid) {
 
 /* ---------- Test unter Klausurbedingungen ---------- */
 function alsFrage(id) { // Aussagen werden im Test zu Fragen mit „Wahr“ und „Falsch“ (so stehen sie auch im FW1-Klausurbogen)
+  if (istGruppe(id)) { // ab 7.13: vier Aussagen als eine Ankreuzaufgabe, wie „richtig oder falsch“ in den Altklausuren
+    const ds = teileVon(id).map((x) => S.items[x].d);
+    return { frage: "Welche Aussagen sind richtig?", antworten: ds.map((x) => x.text), richtig: ds.map((x, i) => (x.wahr ? i : -1)).filter((i) => i >= 0), mehrfach: true,
+      erklaerung: ds.filter((x) => !x.wahr).map((x) => "- " + x.erklaerung).join("\n"), folie: ds[0].folie, vl: ds[0].vl };
+  }
   const { typ, d } = S.items[id];
   return typ === "a" ? { frage: d.text, antworten: ["Wahr", "Falsch"], richtig: [d.wahr ? 0 : 1], mehrfach: false, erklaerung: d.erklaerung, folie: d.folie, vl: d.vl, fest: true } : d;
 }
-const klausurSoll = (p) => (p.klausur ? p.klausur.teile.reduce((a, t) => a + t.anzahl, 0) : 20);
+const istGruppe = (id) => id.startsWith("w:");
+const teileVon = (id) => (istGruppe(id) ? id.slice(2).split(",") : [id]);
+// Aussagen, die in dieser Aufgabe falsch eingeschätzt wurden (ohne jede Antwort: alle)
+const falscheTeile = (it) => (!istGruppe(it.id) ? (itemRichtig(it) ? [] : [it.id]) : teileVon(it.id).filter((x, i) => !it.sel.length || it.sel.includes(i) !== S.items[x].d.wahr));
+const klausurSoll = (p) => (p.klausur ? (p.klausur.teile || p.klausur.abschnitte).reduce((a, t) => a + (t.anzahl || t.fragen + t.gruppen), 0) : 20);
+const abschnittVon = (p, id) => { const x = S.items[teileVon(id)[0]]; return (p.klausur && p.klausur.abschnitte || []).find((a) => a.modul === x.mid && a.vl.includes(Number(x.d.vl))) || null; };
+function abschnittIds(a) { // Fragen eines Bereichs, dann Gruppen aus bis zu vier Aussagen derselben Vorlesung (mit richtigen und falschen)
+  const m = S.module[a.modul]; if (!m) return [];
+  const drin = (q) => a.vl.includes(Number(q.vl)) && !gemeldet(q.id);
+  const ids = shuffle(m.fragen.filter(drin)).slice(0, a.fragen).map((q) => q.id), alle = m.aussagen.filter(drin);
+  for (const vl of shuffle(a.vl.slice())) {
+    if (ids.length >= a.fragen + a.gruppen) break;
+    const s = shuffle(alle.filter((x) => Number(x.vl) === vl)), wahr = s.find((x) => x.wahr), falsch = s.find((x) => !x.wahr);
+    if (s.length < 3 || !wahr) continue;
+    const vier = [wahr, ...(falsch ? [falsch] : [])];
+    vier.push(...s.filter((x) => !vier.includes(x)).slice(0, 4 - vier.length));
+    ids.push("w:" + shuffle(vier).map((x) => x.id).join(","));
+  }
+  return ids;
+}
 function klausurIds(p) {
   if (!p.klausur) return shuffle(ungemeldet(einheitenVon(p).flatMap((E) => [...E.fragen, ...E.aussagen.filter((id) => S.items[id].typ === "a")]))).slice(0, 20);
+  if (p.klausur.abschnitte) return p.klausur.abschnitte.flatMap(abschnittIds);
   let ids = [];
   for (const t of p.klausur.teile) {
     const m = S.module[t.modul]; if (!m) continue;
@@ -291,7 +316,7 @@ function testPause() { clearInterval(tick); sichereAktiv(); S.klausur = null; to
 function sichereAktiv() { if (!S.klausur) return ls.del("kt-aktiv"); ls.set("kt-aktiv", { ...S.klausur, fragt: false }); }
 function aktiveKlausur() {
   const a = ls.get("kt-aktiv", null);
-  return a && Array.isArray(a.items) && a.items.length && a.items.every((it) => S.items[it.id]) && pruefung(a.pid) ? a : null;
+  return a && Array.isArray(a.items) && a.items.length && a.items.every((it) => teileVon(it.id).every((x) => S.items[x])) && pruefung(a.pid) ? a : null;
 }
 const itemRichtig = (it) => { const q = alsFrage(it.id); return it.sel.length === q.richtig.length && q.richtig.every((i) => it.sel.includes(i)); };
 let tick = null;
@@ -301,11 +326,14 @@ function klausurAbgeben() {
   const t = jetzt(), vorher = lage(), mods = new Set();
   let r = 0, g = 0;
   for (const it of K.items) {
-    const ok = itemRichtig(it), sicher = ok && !it.geraten;
+    const ok = itemRichtig(it);
     if (ok) r++; if (ok && it.geraten) g++;
-    const e = S.prog.fragen[it.id] || { n: 0, r: 0, l: 0, t: 0, s: 0 };
-    S.prog.fragen[it.id] = { n: e.n + 1, r: e.r + (ok ? 1 : 0), l: sicher ? 1 : 0, t, s: sicher ? folgeF(e) + 1 : 0 };
-    mods.add(modulVon(it.id));
+    const daneben = falscheTeile(it);
+    for (const id of teileVon(it.id)) { // eine Gruppe zählt im Lernstand je Aussage
+      const e = S.prog.fragen[id] || { n: 0, r: 0, l: 0, t: 0, s: 0 }, gut = !daneben.includes(id), fest = gut && !it.geraten;
+      S.prog.fragen[id] = { n: e.n + 1, r: e.r + (gut ? 1 : 0), l: fest ? 1 : 0, t, s: fest ? folgeF(e) + 1 : 0 };
+      mods.add(modulVon(id));
+    }
   }
   const n = K.items.length, xp = r * XP.klausurJe + XP.klausur;
   buche(xp, { e: 1, f: r, z: lernSekunden(t - K.start, 120) });

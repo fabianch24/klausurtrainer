@@ -37,7 +37,7 @@ function offenSelbst(p, urteil) {
   offenNeu(p); render(); window.scrollTo(0, 0);
 }
 // Prüfungen, deren Format offene Fragen nennt (Literaturdidaktik): nach dem Test dorthin
-const offenNachTest = (p) => !p.klausur && /offene Fragen/.test(p.format || "") && offenPool(p).length > 0;
+const offenNachTest = (p) => !!(p.klausur && p.klausur.offen) && offenPool(p).length > 0;
 function offenListe(titel, punkte, k, cls) {
   return punkte && punkte.length ? h("div", { class: "stapel", style: "gap:2px", "data-k": k }, h("span", { class: "klein fett " + (cls || "") }, titel),
     h("ul", { class: "klein", style: "margin:0;padding-left:1.1rem" }, punkte.map((x) => h("li", null, umbrechbar(x))))) : null;

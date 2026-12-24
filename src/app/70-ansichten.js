@@ -526,6 +526,7 @@ function viewTestStart(p) {
     h("section", { class: "stapel" }, h("span", { class: "label" }, p.kurz), h("h1", null, p.klausur ? "Probeklausur" : "Gemischter Test")),
     h("section", { class: "blatt stapel" },
       h("p", null, p.klausur ? p.format : "Das genaue Format der echten Klausur ist nicht bekannt. Der Test mischt Aufgaben aus allen Vorlesungen." + (p.format ? " Bekannt ist: " + p.format + "." : "")),
+      p.klausur && p.klausur.hinweise ? h("ul", { class: "klein", "data-k": "test-aufbau", style: "margin:0;padding-left:1.1rem" }, p.klausur.hinweise.map((x) => h("li", null, x))) : null,
       p.klausur ? null : h("div", { class: "kplan-puffer", role: "group", "aria-label": "Zeitvorgabe" }, h("span", { class: "mini leise" }, "Zeit"),
         TEST_ZEITEN.map((z) => h("button", { class: "chip", "data-k": "testzeit-" + z, "aria-pressed": (testZeitWahl(p) || 0) === z ? "true" : "false",
           onclick: () => { const w = ls.get("kt-testzeit", {}) || {}; w[p.id] = z; ls.set("kt-testzeit", w); render(); } }, z ? z + " Minuten" : "Ohne Zeit"))),
@@ -533,8 +534,8 @@ function viewTestStart(p) {
         h("li", null, mehrzahl(n, "Aufgabe", "Aufgaben") + (min ? " in " + min + " Minuten" : "") + (p.klausur && n < klausurSoll(p) ? " (der Pool wächst noch, die Zeit ist anteilig gekürzt)" : "")),
         h("li", null, "Auswertung erst am Ende, wie in der Prüfung."),
         h("li", null, "Du kannst Aufgaben markieren und „geraten“ ankreuzen. Geratene Treffer kommen später wieder."),
-        !p.klausur && felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null,
-        offenNachTest(p) ? h("li", { "data-k": "test-offen-hinweis" }, "Die Klausur hat vermutlich auch offene Fragen: danach geht es mit solchen weiter.") : null)),
+        felderSaetze(p).length ? h("li", { "data-k": "test-felder-hinweis" }, "Danach, wie in der Klausur, drei Sätze im Topologischen Feldermodell.") : null,
+        offenNachTest(p) ? h("li", { "data-k": "test-offen-hinweis" }, "Ob offene Fragen drankommen, ist nicht sicher: Danach kannst du freiwillig welche üben.") : null)),
     a && a.pid === p.id ? knopf("Angefangenen Test fortsetzen", () => testZeigen(a), "test-weiter", "gross breit") : null,
     knopf(a && a.pid === p.id ? "Neu starten" : "Starten", () => starteKlausur(p), "test-start", "gross breit " + (a && a.pid === p.id ? "zweit" : ""), { disabled: !n }),
     n ? h("button", { class: "text-knopf klein druck-knopf", "data-k": "test-druck", onclick: () => druckStart(p) }, ic("heft"), "Als Bogen zum Ausdrucken") : null, // ab 6.08

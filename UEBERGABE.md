@@ -13,10 +13,11 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 
 ## Fabians Entscheidungen
 - Erfolge/Stempel im Klausurtrainer BEHALTEN (anders als im Kraftbuch).
-- Kein FSRS; keine erfundene Probeklausur für FD1/FW1.
+- Kein FSRS; keine erfundene Probeklausur (FD1/FW1 haben seit 7.13 eine nach den echten Altklausuren; Aufbau in src/daten.py `PRUEFUNGEN`).
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.13 (24.12.): Probeklausuren FW1 und FD1 nach den Altklausuren (Drive: Fach/Altklausuren, Fotos; nie ins Repo). Im Januar Bereich „Semantik und Pragmatik“ (15 Punkte) bei FW1 ergänzen.
 - 7.12 (24.12.): Tabellen-Grafiken (`:::matrix`) lesbar, am Handy mit Spaltenname je Angabe. In der Kopfzeile bei leerer Ecke mit `|` beginnen, sonst nicht; alle Zeilen gleich viele Zellen.
 - 7.11 (24.12.): Alle Zusammenfassungen der drei Februarklausuren sind jetzt einmal gegen die Folien gelesen (Sb1, Sb2, Fd1, Fw1 V1–9). Fd1-Trilemma (Boger) wird auf den Folien nicht erklärt. Nachlesen ist erledigt, nicht wiederholen; neue Vorlesungen der Automatik aber prüfen (Sb1 V7 und Fw1 V9 waren schlecht).
 - 7.10 (24.12.): Folienansicht zeigt keine „(Fassung …)“-Dateien mehr und sucht nur im Fach der Vorlesung; neu.mjs ersetzt nie mit „(Fassung …)“ oder Folien aus früherem Jahr (`istVorjahr`). Alle Lernstoff-Folientexte mit den Drive-PDFs verglichen (außer Sb2 V2, zu groß, nur Text gelesen).
@@ -37,7 +38,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 ## Offen
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
 - Fabian: Sprachwissenschaft hat seit 18.12. Selbsttests in Moodle (Kurs 9883, Projekt WELL), nur mit seiner Anmeldung. Wenn die Fragen gespeichert vorliegen: Denkweise in die Fragen übernehmen.
-- Format der FD1-/FW1-Klausur unbekannt bis auf „vermutlich“/laut Fabian.
+- FD1-Altklausur liegt nur mit 3 von 8 Seiten vor (Aufgabenzahl angenommen).
 - Idee (24.12.): Bei „Frei üben“ die Vorlesungsauswahl zuklappen (Start steht seit 7.9 oben).
 - Ideen: „sitzt erst an 2–3 Tagen“ sichtbar machen; offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 
