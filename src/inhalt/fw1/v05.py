@@ -6,7 +6,7 @@ E.recap("""
 ### Klausurrelevant: Das musst du können
 - **Graphematik vs. Orthographie**; Dependenz-, Autonomie- und Interdependenzhypothese (F13–16).
 - **Schriftsysteme**: logographisch vs. phonographisch, Silben- und Alphabetschriften, flache vs. tiefe Systeme (F19–24).
-- **Graph, Graphem, Allograph**; Wörter in Grapheme zerlegen (z. B. Woche: 5, Häschen: 6) (F27–39).
+- **Graph, Graphem, Allograph**; Wörter in Grapheme zerlegen (z. B. Woche: 4, Häschen: 6) (F27–39).
 - **Vokallänge in der Schrift**: Schärfung (Doppelkonsonant) und Dehnung; quantitätsbasierter vs. silbenbasierter Ansatz (F34–38).
 - Die **Schreibprinzipien**: phonographisch, morphologisch (Schemakonstanz), etymologisch, ästhetisch, syntaktisch, pragmatisch (F41–46).
 

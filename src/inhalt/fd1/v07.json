@@ -13,7 +13,7 @@
   },
   "entfernt": 3
  },
- "recap": "### Klausurrelevant: Das musst du können\n- Die **zehn Aspekte literarischen Lernens** nach Spinner (2006) nennen und an Beispielen erkennen (F6).\n- **Kompetenzdiskurs vs. Stolperkompetenz** (Freudenberg): Fähigkeiten vs. Irritationsbereitschaft (F12).\n- **Fiktionsverstehen** diagnostizieren: intradiegetisch, extradiegetisch, paratextuell, Prototyp-Fragen (F10).\n- Anwendung im Unterricht an einem Beispiel (F11).\n\n### Einführung\n- **Literarisches Lernen** umfasst Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, besondere Gesprächskultur, Nachdenken über Fiktion / Wirklichkeit, Erschließung symbolischer Bedeutungen und Schreiben nach literarischen Mustern (F6).\n\n### Freudenberg und Stolperkompetenz (F12)\n- **Kompetenzdiskurs** will Können vermitteln; **Stolperkompetenz** betont Irritationsbereitschaft (Ostranenie, Resonanzverlangen) (F12).\n\n:::vergleich Kompetenz vs. Stolperkompetenz (F12)\n# Kompetenzdiskurs\n- Fokus auf Fähigkeiten und Orientierung\n# Stolperkompetenz\n- Ziel: Irritation erzeugen, kritisches Denken fördern\n:::\n\n### Diagnostisches Verfahren: Fiktionsverstehen (F10)\n- Intradiagetisch, extradiagetisch, paratextuell und Prototyp-Fragen prüfen das Erkennen von Fiktion.\n\n### Anwendung im Unterricht (F11)\n- Beispiel: Fontanes Ballade „Herr von Ribbeck…“ dient zur Analyse der zehn Aspekte.\n\n### Weitere Folieninhalte\n- **Fiktionsverstehen diagnostizieren** (informelles Verfahren nach König 2020): intradiegetische Fiktionswahrnehmung („Hat Mias Papa die Geschichte erfunden?“), extradiegetische („Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“), paratextuelle („Kann man das schon merken, wenn man das Buch in die Hand nimmt?“) und Prototypen faktualer Narration („Gibt es auch Geschichten, die wahr sind?“), jeweils mit „Woran hast du das gemerkt?“ (F10).\n",
+ "recap": "### Klausurrelevant: Das musst du können\n- Die **zehn Aspekte literarischen Lernens** nach Spinner (2006) nennen und an Beispielen erkennen (F6).\n- **Kompetenzdiskurs vs. Stolperkompetenz** (Freudenberg): Fähigkeiten vs. Irritationsbereitschaft (F12).\n- **Fiktionsverstehen** diagnostizieren: intradiegetisch, extradiegetisch, paratextuell, Prototyp-Fragen (F10).\n- Anwendung im Unterricht an einem Beispiel (F11).\n\n### Einführung\n- **Literarisches Lernen** umfasst Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, besondere Gesprächskultur, Nachdenken über Fiktion / Wirklichkeit, Erschließung symbolischer Bedeutungen und Schreiben nach literarischen Mustern (F6).\n\n### Freudenberg und Stolperkompetenz (F12)\n- **Kompetenzdiskurs** will Können vermitteln; **Stolperkompetenz** betont Irritationsbereitschaft (Ostranenie, Resonanzverlangen) (F12).\n\n:::vergleich Kompetenz vs. Stolperkompetenz (F12)\n# Kompetenzdiskurs\n- Fokus auf Fähigkeiten und Orientierung\n# Stolperkompetenz\n- Literatur muss irritieren können\n- Schüler:innen sollen Irritationsbereitschaft ausprägen\n:::\n\n### Diagnostisches Verfahren: Fiktionsverstehen (F10)\n- Intradiegetisch, extradiegetisch, paratextuell und Prototyp-Fragen prüfen das Erkennen von Fiktion.\n\n### Anwendung im Unterricht (F11)\n- Beispiel: Fontanes Ballade „Herr von Ribbeck…“ dient zur Analyse der zehn Aspekte.\n\n### Weitere Folieninhalte\n- **Fiktionsverstehen diagnostizieren** (informelles Verfahren nach König 2020): intradiegetische Fiktionswahrnehmung („Hat Mias Papa die Geschichte erfunden?“), extradiegetische („Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“), paratextuelle („Kann man das schon merken, wenn man das Buch in die Hand nimmt?“) und Prototypen faktualer Narration („Gibt es auch Geschichten, die wahr sind?“), jeweils mit „Woran hast du das gemerkt?“ (F10).\n\n### Einordnung von Spinner (F4–5)\nSpinner will zwischen zwei alten, rivalisierenden Richtungen Brücken bauen: **Aufklärung** (Überblick, kritische Urteilsfähigkeit) und **Empfindsamkeit/Romantik** (Öffnung für die verändernde Kraft erhabener Kunst). **Freudenberg** (2014) stellt sich dagegen eindeutig gegen das Kompetenzparadigma.",
  "karten": [
   {
    "id": "fd1-v7-k02",
@@ -230,10 +230,10 @@
    "id": "fd1-v7-f03",
    "vl": 7,
    "stufe": 2,
-   "frage": "Wie unterscheidet sich die intradiagetische von der extradiagetischen Fiktionswahrnehmung?",
+   "frage": "Wie unterscheidet sich die intradiegetische von der extradiegetischen Fiktionswahrnehmung?",
    "antworten": [
-    "Intradiagetisch fragt, was Figuren glauben; extradiagetisch fragt, was Leser glauben.",
-    "Intradiagetisch fragt nach dem Buchcover; extradiagetisch nach dem Autor.",
+    "Intradiegetisch: Ist etwas innerhalb der Geschichte erfunden? Extradiegetisch: Ist die ganze Geschichte erfunden?",
+    "Intradiegetisch fragt nach dem Buchcover; extradiegetisch nach dem Autor.",
     "Beide fragen nur nach der Handlung.",
     "Beide beziehen sich ausschließlich auf Paratext."
    ],
@@ -241,7 +241,7 @@
     0
    ],
    "mehrfach": false,
-   "erklaerung": "Intradiagetisch bezieht sich auf die Sicht der Figuren im Text, extradiagetisch auf die Sicht der Lesenden (F10).",
+   "erklaerung": "Beispiel intradiegetisch: „Hat Mias Papa die Geschichte erfunden?“ Extradiegetisch: „Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“ (F10).",
    "folie": 10
   },
   {
@@ -713,9 +713,9 @@
   {
    "id": "fd1-v7-a05",
    "vl": 7,
-   "text": "Die intradiagetische Fiktionswahrnehmung fragt, ob die Geschichte real ist.",
+   "text": "Die intradiegetische Fiktionswahrnehmung fragt, ob die Geschichte real ist.",
    "wahr": false,
-   "erklaerung": "Sie fragt, ob die Figuren im Text die Geschichte für echt halten (F10).",
+   "erklaerung": "Sie fragt, ob etwas innerhalb der Geschichte erfunden ist (F10). Ob die ganze Geschichte erfunden ist, fragt die extradiegetische.",
    "folie": 10
   },
   {
