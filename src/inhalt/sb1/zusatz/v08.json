@@ -18,6 +18,25 @@
    "mehrfach": false,
    "erklaerung": "Feedback kann von Lehrperson, Mitschüler, Schüler selbst oder Medium kommen und fördert Lernen stark.",
    "folie": 71
+  },
+  {
+   "id": "sb1-v8-zf02",
+   "vl": 8,
+   "stufe": 3,
+   "frage": "Was wurde in der TIMS-Videostudie (1995) laut Vorlesung für den Mathematikunterricht verglichen?",
+   "antworten": [
+    "Die Art der Aufgaben und ihrer Umsetzung in Japan, den USA und Deutschland",
+    "Die Höhe der Gehälter und die Ausbildung der Lehrkräfte in Japan, den USA und Deutschland",
+    "Die Klassengrößen an Grundschulen in ganz Europa",
+    "Die Zahl der Hausaufgaben pro Woche in der Oberstufe",
+    "Die Zufriedenheit der Eltern mit der Schule"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Folien 37 und 38: Anteile von Aufgaben (Problemlösen, Operationen, Definitionen) bei Stellung und Umsetzung im 8. Schuljahr in Japan, USA und Deutschland.",
+   "folie": 37
   }
  ],
  "aussagen": []
