@@ -223,9 +223,12 @@ function lernzeitKarte() {
 
 /* Test nach Vorlesung (ab 5.99): Auswertung einer Probeklausur oder eines Tests je Vorlesung, schwächste zuerst.
    „Üben“ startet eine Lektion mit genau den Fehlern dieser Vorlesung. */
-function testNachVorlesung(E) {
-  const p = pruefung(E.pid), gruppen = new Map();
-  for (const it of E.items) {
+/* Ab 7.17: Was nach dem Test wiederholt werden sollte (unter drei Viertel richtig) steht oben, führt zur Zusammenfassung und
+   bleibt beim Fach stehen (im Verlaufseintrag, Feld vl), bis von der Vorlesung nichts mehr wackelt. */
+const WIEDER_GRENZE = 0.75, WIEDER_ZUERST = 3; // mehr auf einmal hilft nicht: die schwächsten zuerst, die nächsten rücken nach
+function testGruppen(items) {
+  const gruppen = new Map();
+  for (const it of items) {
     const x = S.items[teileVon(it.id)[0]]; if (!x) continue;
     const key = x.mid + "|" + x.d.vl;
     if (!gruppen.has(key)) {
@@ -234,15 +237,37 @@ function testNachVorlesung(E) {
     }
     const g = gruppen.get(key), ok = itemRichtig(it) && !it.geraten; g.n++; if (ok) g.r++; else g.fehler.push(...(it.geraten ? teileVon(it.id) : falscheTeile(it)));
   }
-  const liste = [...gruppen.values()];
+  return [...gruppen.values()].sort((a, b) => a.r / a.n - b.r / b.n || b.n - a.n);
+}
+const testWiederholen = (items) => testGruppen(items).filter((g) => g.r / g.n < WIEDER_GRENZE).map((g) => ({ m: g.mid, nr: g.nr }));
+function zurZusammenfassung(pid, mid, nr) {
+  const E = (S.einheiten[mid] || []).find((e) => e.nr === nr);
+  if (!E || !E.v.recap) return geh("vorlesung", { pid, mid, nr });
+  S.opt.mitlesen = false; ls.set("kt-opt", S.opt); geh("recap", { pid, mid, nr });
+}
+/* Beim Fach: aus dem letzten Test oder der letzten Probeklausur, was davon noch wackelt */
+function wiederholenBlock(p) {
+  const v = S.prog.verlauf.find((x) => x.p === p.id && x.modus === "klausur"); if (!v || !v.vl) return null;
+  const xs = v.vl.map((w) => (S.einheiten[w.m] || []).find((e) => e.nr === w.nr)).filter((E) => E && (sitzStand(E) || {}).art === "wackelt");
+  if (!xs.length) return null;
+  const mehrTeile = modsVon(p).length > 1, code = (E) => (mehrTeile && S.module[E.mid] && S.module[E.mid].code ? S.module[E.mid].code + " · " : "");
+  return h("section", { class: "blatt stapel wiederholen " + fachKlasse(p), "data-k": "wiederholen" },
+    h("div", { class: "stapel", style: "gap:2px" }, h("h2", null, "Wiederholen"), h("span", { class: "klein leise" }, "schwach " + (v.titel === "Probeklausur" ? "in der letzten Probeklausur" : "im letzten Test") + (xs.length > WIEDER_ZUERST ? " · " + (xs.length - WIEDER_ZUERST) + " weitere danach" : ""))),
+    h("div", { class: "chips" }, xs.slice(0, WIEDER_ZUERST).map((E) => h("button", { type: "button", class: "chip", "data-k": "wdh-" + E.mid + "-" + E.nr, "aria-label": code(E) + "Vorlesung " + E.nr + " lesen: " + E.titel,
+      onclick: () => zurZusammenfassung(p.id, E.mid, E.nr) }, code(E) + "Vorlesung " + E.nr))));
+}
+function testNachVorlesung(E) {
+  const p = pruefung(E.pid), liste = testGruppen(E.items);
   if (liste.length < 2) return null;
-  liste.sort((a, b) => a.r / a.n - b.r / b.n || b.n - a.n);
+  const wdh = liste.filter((g) => g.r / g.n < WIEDER_GRENZE);
   const mehrTeile = new Set(liste.map((g) => g.mid)).size > 1;
   const name = (g) => (mehrTeile && S.module[g.mid] && S.module[g.mid].code ? S.module[g.mid].code + " · " : "") + "Vorlesung " + g.nr;
   return h("section", { class: "blatt stapel tnv", "data-k": "test-vorlesungen" },
     h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Nach Vorlesung"), h("span", { class: "klein leise" }, "schwächste zuerst")),
+    h("p", { class: "klein", "data-k": "tnv-rat", style: "margin:0" }, wdh.length ? "Lies zuerst: " + wdh.slice(0, WIEDER_ZUERST).map(name).join(", ") + (wdh.length > WIEDER_ZUERST ? " (dann " + (wdh.length - WIEDER_ZUERST) + " weitere)" : "") + ". Antippen öffnet die Zusammenfassung." : "Keine Vorlesung fällt deutlich ab. Antippen öffnet die Zusammenfassung."),
     liste.map((g) => h("div", { class: "tnv-zeile " + (g.r === g.n ? "gut" : g.r / g.n < 0.5 ? "schwach" : "mittel"), "data-k": "tnv-" + g.mid + "-" + g.nr },
-      h("div", { class: "stapel", style: "gap:2px;flex:1;min-width:0" }, h("span", { class: "klein fett" }, name(g)), g.titel ? h("span", { class: "mini leise tnv-titel" }, g.titel) : null,
+      h("button", { type: "button", class: "tnv-lesen stapel", "data-k": "tnv-lesen-" + g.mid + "-" + g.nr, onclick: () => zurZusammenfassung(E.pid, g.mid, g.nr) },
+        h("span", { class: "klein fett" }, name(g) + " ›"), g.titel ? h("span", { class: "mini leise tnv-titel" }, g.titel) : null,
         h("span", { class: "tnv-spur" }, h("i", { style: "width:" + proz(g.r, g.n) + "%" }))),
       h("span", { class: "mini tnv-wert" }, g.r + "/" + g.n),
       g.fehler.length ? h("button", { class: "knopf klein zweit", "data-k": "tnv-ueben-" + g.mid + "-" + g.nr,

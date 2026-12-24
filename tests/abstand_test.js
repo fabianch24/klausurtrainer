@@ -50,6 +50,18 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   const tv = await p.evaluate(() => { const z = [...document.querySelectorAll('.tnv-zeile')]; const w = z.map((e) => e.querySelector('.tnv-wert').textContent.split('/').map(Number)); return { n: z.length, w, sum: w.reduce((a, x) => a + x[1], 0) }; });
   ok(tv.n >= 2 && tv.sum === 20 && tv.w.every((x, i) => !i || x[0] / x[1] >= tv.w[i - 1][0] / tv.w[i - 1][1]), 'Auswertung nach Vorlesung, schwächste zuerst, zusammen 20 Aufgaben (' + JSON.stringify(tv.w) + ')');
   const ue2 = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ue2.length, 'Ergebnis mit Auswertung nach Vorlesung ohne Überlauf' + (ue2.length ? ': ' + ue2.slice(0, 2).join(' | ') : ''));
+  // 7.17: von der Auswertung zur Zusammenfassung, und beim Fach bleibt stehen, was zu wiederholen ist
+  await p.evaluate(() => { window.__erg = window.__kt.S.ergebnis; });
+  ok(/Lies zuerst: /.test(await p.textContent('[data-k="tnv-rat"]')), 'Auswertung sagt, was zu wiederholen ist');
+  await p.click('.tnv-lesen'); await p.waitForSelector('.recap-text');
+  ok(true, 'Vorlesung in der Auswertung öffnet die Zusammenfassung');
+  await p.evaluate((pid) => window.__kt.geh('pruefung', { pid }), pid); await p.waitForSelector('[data-k="wiederholen"]');
+  const chips = await p.locator('[data-k="wiederholen"] .chip').count();
+  ok(chips >= 1 && chips <= 3, 'Beim Fach steht „Wiederholen“ (' + chips + ' Vorlesungen)');
+  const ueW = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ueW.length, 'Fachseite mit Wiederholen ohne Überlauf' + (ueW.length ? ': ' + ueW.slice(0, 2).join(' | ') : ''));
+  await p.click('[data-k="wiederholen"] .chip'); await p.waitForSelector('.recap-text');
+  ok(true, 'Chip öffnet die Zusammenfassung');
+  await p.evaluate(() => { window.__kt.S.ergebnis = window.__erg; window.__kt.render(); }); await p.waitForSelector('.tnv-zeile .knopf');
   const erste = tv.w[0][1] - tv.w[0][0];
   await p.click('.tnv-zeile .knopf'); await p.waitForSelector('.spiel.lektion');
   ok(await p.evaluate(() => window.__kt.S.lektion.queue.length) === erste, '„Üben“ startet genau die Fehler dieser Vorlesung (' + erste + ')');

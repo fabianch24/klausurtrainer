@@ -342,7 +342,7 @@ const teilWahl = (ms, mid, los, k, beide) => ms.length < 2 ? null : h("div", { c
 function fachVorlesungen(p, ms) {
   let mid = ls.get("kt-mid", null); if (!ms.some((m) => m.id === mid)) mid = ms[0].id;
   const next = naechsteLektion(p, mid), dran = next && next.E.mid === mid ? next.E.nr : null;
-  return [teilWahl(ms, mid, (id) => { ls.set("kt-mid", id); render(); }, "tab-"), folienNeueKarte(p),
+  return [wiederholenBlock(p), teilWahl(ms, mid, (id) => { ls.set("kt-mid", id); render(); }, "tab-"), folienNeueKarte(p),
     h("div", { class: "weg " + fachKlasse(p) }, S.einheiten[mid].map((E) => vorlesungZeile(p, E, E.nr === dran)))];
 }
 function fachUeben(p, ms, st) {
