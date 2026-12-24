@@ -71,10 +71,25 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.waitForSelector(k('plan'));
     ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
     await p.evaluate(() => { window.__zeit = 0; });
-    // Heute dran: steht ab 7.0 bei jedem Fach (vorher eigene Karte auf der Startseite)
-    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector('[data-k^="p-"]');
+    // Heute dran: ab 7.16 gesammelt in der oberen Karte der Startseite (vorher eine Zeile je Fach)
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute'));
     const hd = await p.evaluate(() => [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.textContent));
-    ok(hd.length >= 2 && hd.every((t) => /Heute (geschafft|\d+ von \d+)|fällig/.test(t)), w + ': Fächer zeigen, was heute dran ist (' + JSON.stringify(hd) + ')');
+    ok(hd.length >= 2 && hd.every((t) => /geschafft|\d+ von \d+ Lektion|fällig|Probeklausur/.test(t)), w + ': obere Karte zeigt, was heute in jedem Fach dran ist (' + JSON.stringify(hd) + ')');
+    // Ist das Pensum des gezeigten Fachs geschafft, rückt die Karte von selbst zum nächsten offenen Fach
+    const lauf = await p.evaluate(() => {
+      const S = window.__kt.S, ids = [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.dataset.k.slice(6));
+      const erst = document.querySelector('.held h2').textContent, pid = ids.find((i) => S.index.pruefungen.find((x) => x.id === i).kurz === erst);
+      const pr = S.index.pruefungen.find((x) => x.id === pid), jetzt = Date.now(), alt = JSON.stringify(S.prog);
+      for (const mid of pr.module) for (const E of S.einheiten[mid]) for (const l of E.lektionen) S.prog.lekt[mid + '|' + E.nr + '|' + l.lid] = { t: jetzt, p: 100 };
+      for (const id in S.prog.fragen) S.prog.fragen[id] = { n: 1, r: 1, l: 1, s: 1, t: jetzt };
+      window.__kt.render();
+      const r = { erst, dann: document.querySelector('.held h2').textContent, zeile: document.querySelector('[data-k="heute-' + pid + '"]').textContent };
+      return { ...r, pid, alt };
+    });
+    ok(lauf.erst !== lauf.dann && /geschafft/.test(lauf.zeile), w + ': nach dem Pensum kommt das nächste Fach (' + lauf.erst + ' → ' + lauf.dann + ')');
+    await p.click(k('heute-' + lauf.pid));
+    ok(await p.textContent('.held h2') === lauf.erst, w + ': ein fertiges Fach lässt sich antippen und bleibt stehen');
+    await p.evaluate((alt) => { window.__kt.S.prog = JSON.parse(alt); localStorage.removeItem('kt-held'); window.__kt.render(); }, lauf.alt);
     await layout(p, w + ': Fächer');
     // Lernkalender
     await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('statistik')); await p.waitForSelector(k('lernkalender'));

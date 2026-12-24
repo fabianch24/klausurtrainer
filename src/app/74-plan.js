@@ -28,6 +28,45 @@ function klausurPlan(p) {
   return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
 }
 
+/* Heute (ab 7.16): was an diesem Tag in allen Klausurfächern dran ist, nach Klausurtermin sortiert. Ein Fach ist fertig,
+   wenn das Pensum geschafft und nichts fällig ist. Die Startseite zeigt von selbst das erste offene Fach. */
+function heutePlan() {
+  return (S.index.pruefungen || []).filter((p) => modsVon(p).length && !p.ohneKlausur)
+    .sort((a, b) => a.datum.localeCompare(b.datum)).map((p) => {
+      const k = klausurPlan(p); if (!k) return null;
+      const soll = k.phase === "lernen" ? k.proTag : 0, hat = Math.min(k.heuteFertig, soll), faellig = k.st.faellig;
+      return { p, k, soll, hat, faellig, fertig: hat >= soll && !faellig };
+    }).filter(Boolean);
+}
+/* Reihenfolge: heute selbst gewähltes Fach, dann das zuletzt benutzte, solange dort noch etwas offen ist, dann das nächste
+   offene nach Klausurtermin. War das gewählte Fach beim Antippen schon fertig (oder hat keinen Plan), bleibt es stehen. */
+function heuteFach(plan) {
+  const offen = (id) => plan.some((x) => x.p.id === id && !x.fertig);
+  const wahl = ls.get("kt-held", null);
+  if (wahl && wahl.tag === heuteKey() && (wahl.frei || offen(wahl.pid))) { const p = (S.index.pruefungen || []).find((x) => x.id === wahl.pid && modsVon(x).length); if (p) return p; }
+  const zuletzt = aktivePruefung(), gemerkt = zuletzt && ls.get("kt-pid", null) === zuletzt.id;
+  if (gemerkt && (zuletzt.ohneKlausur || offen(zuletzt.id))) return zuletzt;
+  const x = plan.find((y) => !y.fertig);
+  return x ? x.p : zuletzt;
+}
+function heuteWaehlen(pid, plan) {
+  ls.set("kt-held", { tag: heuteKey(), pid, frei: !plan.some((x) => x.p.id === pid && !x.fertig) });
+  ls.set("kt-pid", pid); render();
+}
+function heuteListe(plan, aktiv) {
+  if (!plan.length) return null;
+  const alles = plan.every((x) => x.fertig);
+  return h("div", { class: "heute-liste", role: "group", "aria-label": "Heute dran", "data-k": "heute" },
+    h("span", { class: "heute-kopf" }, alles ? "Heute alles geschafft" : "Heute"),
+    plan.map((x) => {
+      const teile = [x.soll ? (x.hat >= x.soll ? null : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.faellig ? x.faellig + " fällig" : null].filter(Boolean);
+      const text = teile.length ? teile.join(" · ") : x.k.phase === "endspurt" ? "Probeklausur" : "geschafft";
+      return h("button", { type: "button", class: "heute-zeile" + (x.fertig ? " fertig" : ""), "data-k": "heute-" + x.p.id, "aria-pressed": x.p.id === aktiv.id ? "true" : "false", onclick: () => heuteWaehlen(x.p.id, plan) },
+        h("span", { class: "heute-haken", "aria-hidden": "true" }, x.fertig ? ic("check") : null),
+        h("span", { class: "heute-fach" }, x.p.kurz), h("span", { class: "heute-stand" }, text));
+    }));
+}
+
 function reifeRing(wert) {
   const r = 26, u = 2 * Math.PI * r, anteil = Math.max(0, Math.min(1, wert / 100));
   return h("div", { class: "ring reife-ring" + (wert >= 80 ? " voll" : ""), role: "img", "aria-label": "Klausurreife " + wert + " Prozent" },
