@@ -157,6 +157,15 @@ def modul(kz):
             e = besser.get(d["id"])
             if e and (d.get("frage") or d.get("text", "")).startswith(e[0]):
                 d["erklaerung"] = ausschreiben(e[1])
+    # Aussagen ohne verräterische Wörter (ab 7.28): „immer“, „nur“ usw. standen fast nur in falschen Aussagen. Eintrag: Kennung -> [alter Text, neuer Text].
+    # Passt der alte Text nicht mehr (Aufgabe neu erzeugt), bleibt die neue Aussage stehen.
+    pfad = os.path.join(ordner, "aussagen.json")
+    if os.path.exists(pfad):
+        fair = json.load(open(pfad, encoding="utf-8"))
+        for d in m["aussagen"]:
+            e = fair.get(d["id"])
+            if e and d["text"] == e[0]:
+                d["text"] = ausschreiben(e[1])
     # Folie für Folie (ab 5.56, werkzeug/vorlesung/mitlesen.mjs): gilt für automatische und von Hand geschriebene Einheiten
     for pfad in sorted(glob.glob(os.path.join(ordner, "mitlesen", "v[0-9][0-9].json"))):
         nr = int(os.path.basename(pfad)[1:3])

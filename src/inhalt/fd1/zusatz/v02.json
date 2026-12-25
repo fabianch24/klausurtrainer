@@ -105,14 +105,13 @@
    "antworten": [
     "Rund ein Viertel der Viertklässlerinnen und Viertklässler liest nicht ausreichend gut.",
     "Dieser Anteil ist gegenüber 2016 gestiegen.",
-    "Der Anteil sehr starker Leserinnen und Leser ist gesunken.",
     "Der Anteil auf der untersten Stufe hat sich seit 2016 halbiert.",
-    "Der Anteil sehr starker Leserinnen und Leser liegt inzwischen bei einem Viertel."
+    "Der Anteil sehr starker Leserinnen und Leser liegt inzwischen bei einem Viertel.",
+    "Der Anteil sehr starker Leserinnen und Leser ist seit 2016 gestiegen."
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
    "erklaerung": "25,4 % lesen nicht ausreichend (2016: etwa ein Fünftel). Stufe 5 sank von 11 % auf 8,9 %, Stufe 1 stieg leicht von 5,5 % auf 6 %.",
