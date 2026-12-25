@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.54 (25.12.): Nur noch „Klausurreife“ als Gesamtzahl je Fach (Fabians Ja vom 25.12.; `reifeVon` in 74-plan.js). Fächer ohne anstehende Klausur zeigen in der Liste nur den Balken. Anzeigen je Vorlesung bleiben. Damit ist der Vorschlag aus 7.45 erledigt.
 - 7.53 (25.12.): Lernpausen durchgespielt (3/7/14 Tage, Einstieg 15.1. und 1.2.; nicht wiederholen). Bei täglichem Folgen geht alles bis zur Klausur durch, außer bei 7–14 Tagen Pause direkt davor oder Start im Februar (dann bleiben nur Abschluss-Runden übrig). Neu: über 150 geschätzte Minuten am Tag „Es wird knapp“ (`planMinuten`, `KNAPP_AB` in 74-plan.js; 25 s je Aufgabe geschätzt), neue Lektionen zuerst.
 - 7.52 (25.12.): Mein Tag, KI, Originalfolien mit nachgestellten Antworten geprüft (voll, leer, ohne Netz, lange Texte; nicht wiederholen). Falle: Was beim Zeichnen nachlädt, muss gebremst sein (`tagFrisch`), sonst Dauerschleife ohne Netz. `tests/ki_layout.js` meldet unter WebKit/Linux „Mikrofon fehlt“ und „Als Audio“ (Testumgebung, kein Anzeigefehler).
 - 7.51 (25.12.): Gesamtprüfung nach 7.30 (PR 61–81, Handy/Tablet/PC, hell und dunkel; nicht wiederholen). Falle: Auf Handys wächst bei Überstand die ganze Seitenbreite mit, der Überlauf-Test in tests/layout.js merkt das nicht; Breite (`scrollWidth`) eigens prüfen, auch bei 360 px. Feldermodell: neue Sätze mit Nebensatz brauchen `satz` (mit Kommas).
