@@ -96,10 +96,13 @@ const k = (x) => `[data-k="${x}"]`;
   await c2.addInitScript(() => { window.__kt_test = true; const s = (k, v) => localStorage.setItem(k, JSON.stringify(v)); if (sessionStorage.da) return; sessionStorage.da = 1;
     s('kt-fb', true); s('kt-uid', 'u1'); s('kt-cloud', { apiKey: 'test', projectId: 'test', appId: 'test' }); s('kt-ki-status', { erlaubt: true, stufe: 'voll', modi: [], uid: 'u1', t: Date.now() }); s('kt-ansicht5', { name: 'tag' });
     s('kt-tag', { abgaben: { liste: [] }, eingang: [], stundenplan: { eintraege: [] }, stand: new Date().toISOString() }); });
-  await c2.route('**/firebase/**', async (r) => { await new Promise((x) => setTimeout(x, 4000)); await r.abort().catch(() => {}); });
+  // Die Anmeldung erst scheitern lassen, wenn der erste Blick gemessen ist (mit fester Wartezeit kam sie auf langsamen Läufen davor)
+  let scheitern; const tor = new Promise((x) => { scheitern = x; });
+  await c2.route('**/firebase/**', async (r) => { await tor; await r.abort().catch(() => {}); });
   await q.goto(URL.replace('8770', '8771')); await q.waitForSelector(k('nav-start'));
   const s1 = await q.evaluate(() => ({ reiter: document.querySelectorAll('#tabs .tab').length, titel: document.querySelector('.kopf-titel').textContent }));
   ok(s1.reiter === 4 && s1.titel === 'Mein Tag', 'Start mit Anmeldung: sofort alle Reiter und die letzte Seite ' + JSON.stringify(s1));
+  scheitern();
   ok(await q.waitForFunction(() => !document.querySelector('[data-k="nav-tag"]'), null, { timeout: 12000 }).then(() => true, () => false), 'Anmeldung schlägt fehl: „Mein Tag“ verschwindet wieder');
   await ctx.close(); await b.close();
   console.log(fehlerZahl ? fehlerZahl + ' Fehler' : 'Verlauf: alles ok');

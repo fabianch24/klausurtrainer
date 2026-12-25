@@ -151,7 +151,20 @@ const DATEN = {
     ok(!seitenfehler.length, 'Keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }
-  // 2) Layout
+  // 2) Ohne Netz (bis 7.51 lud „Mein Tag“ dann in Dauerschleife neu) und lange Meldungen am schmalen Handy
+  {
+    const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage(); let n = 0;
+    await ctx.addInitScript(() => { window.__kt_test = true; window.__kt_ausweis = 'test-ausweis'; });
+    await ctx.route(BRUECKE, (route) => { n++; route.abort(); });
+    await p.goto(SEITE); await p.waitForSelector('[data-k="weiter"]');
+    await p.evaluate(() => { const S = window.__kt.S; S.cloud = { apiKey: 'x', projectId: 'prufungstrainer', appId: 'x' }; S.uid = 'u-fabian'; S.ki.status = { erlaubt: true, stufe: 'voll', modi: [], modelle: [] }; window.__kt.geh('tag'); });
+    await p.waitForSelector('[data-k="tag-fehler"]'); await p.waitForTimeout(1500);
+    ok(n === 1, 'Ohne Netz: ein Versuch statt Dauerschleife (' + n + ' Anfragen)');
+    await p.evaluate(() => { window.__kt.S.tag.abMeldung = { fehler: false, text: 'x'.repeat(200) }; window.__kt.S.tag.daten = { abgaben: { liste: [] } }; window.__kt.render(); });
+    ok(await p.evaluate(() => document.documentElement.scrollWidth) <= 360, 'Lange Meldung ohne Leerzeichen verbreitert die Seite nicht');
+    await ctx.close();
+  }
+  // 3) Layout
   const BREITEN = [['360', { viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true }], ['390', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }], ['1280', { viewport: { width: 1280, height: 900 } }]];
   for (const [name, opts] of BREITEN) for (const thema of ['light', 'dark']) {
     const ctx = await b.newContext({ ...opts, colorScheme: thema }), p = await ctx.newPage();
