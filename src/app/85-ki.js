@@ -165,7 +165,7 @@ const KI_PLANFRAGE = /lern(en|plan|stand)|heute|morgen|woche|wiederhol|klausur|p
 function kiLernstand() {
   const zeilen = (S.index.pruefungen || []).map((p) => {
     const st = standPruefung(p), tage = p.datum ? Math.ceil((keyZuMs(p.datum) - jetzt()) / TAG) : null;
-    return p.kurz + ": " + (p.ohneKlausur ? "keine Klausur in diesem Semester, " : "") + (p.datum && !p.ohneKlausur ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + Math.round(st.anteil * 100) + " % gelernt, " + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
+    return p.kurz + ": " + (p.ohneKlausur ? "keine Klausur in diesem Semester, " : "") + (p.datum && !p.ohneKlausur ? "Klausur am " + p.datum.split("-").reverse().join(".") + " (in " + tage + " Tagen), " : "") + (reifeVon(p) == null ? "" : "Klausurreife " + reifeVon(p) + " %, ") + st.lektFertig + " von " + st.lekt + " Lektionen fertig, " + st.faellig + " Wiederholungen fällig";
   });
   const lg = lage();
   return zeilen.join("\n") + "\nSerie: " + mehrzahl(serieStand().serie, "Tag", "Tage") + ". Heute " + lg.heute + " von " + lg.ziel + " XP.";

@@ -1,4 +1,4 @@
-/* ---------- Notizen im Konto (ab 7.54) ----------
+/* ---------- Notizen im Konto (ab 7.55) ----------
    Fabian (25.12.2026): handschriftliche Notizen auch auf anderen Geräten sehen. Firestore nutzer/<uid>/daten/z-notiz|<modul>|<nr>[|s…][~teil], also unter
    der vorhandenen Regel „nur die eigene Person“: {k Schlüssel, d Striche als Text, w gelöschte Kennungen, t Wörter der Folie, mehr weiterer Teil, nt Serverzeit}.
    - Jeder Strich hat eine Kennung und ändert sich nie. Zusammenführen heißt: alle Striche beider Seiten ohne die gelöschten. So geht bei zwei Geräten nichts verloren.
@@ -40,7 +40,7 @@ const textZuStriche = (t) => (typeof t === "string" && t ? t.split(";") : []).ma
   const [i, f, b, m, w, p] = x.split(","); if (!i || !p) return null;
   const s = { i, f: +f, b: +b, ...(+m ? { m: 1 } : {}), ...(+w ? { w: +w } : {}), p: textPunkte(p) }; NZ_TEXT.set(s, x); return s;
 }).filter(Boolean);
-// Notizen von vor 7.54 bekommen Kennungen aus Platz und Inhalt: Jedes Lesen ergibt dieselben, auch bevor sie zum ersten Mal gespeichert sind
+// Notizen von vor 7.55 bekommen Kennungen aus Platz und Inhalt: Jedes Lesen ergibt dieselben, auch bevor sie zum ersten Mal gespeichert sind
 const notizAlt = (l) => l.filter((s) => s && Array.isArray(s.p) && s.p.length > 1).map((s, n) => {
   if (s.i) return s;
   let x = 5381; for (const v of s.p) x = ((x * 33) ^ v) >>> 0;
@@ -124,7 +124,7 @@ function notizZugriff(fb, uid) {
   };
 }
 // Wem gehören die Notizen auf diesem Gerät? Meldet sich jemand anderes an, werden sie weggelegt und kommen mit der richtigen Person zurück.
-// Beim ersten Mal nach 7.54 wird alles Vorhandene zum Hochladen vorgemerkt.
+// Beim ersten Mal nach 7.55 wird alles Vorhandene zum Hochladen vorgemerkt.
 function notizKonto(vorher, uid) {
   const wem = ls.get("kt-notizkonto", null) || vorher || uid, NAMEN = /^kt-(notiz\||notizweg\||notizoffen$|notizstand$)/;
   if (wem !== uid) {

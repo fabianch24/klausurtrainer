@@ -105,7 +105,7 @@ function folieBild(x, nr) {
   x.rahmen = rahmen; x.rahmenNr = nr; return rahmen;
 }
 /* Notizen je Folie: Schlüssel aus dem Text der Seite, nicht aus der Nummer. So bleiben sie an ihrer Folie, wenn eine neue Fassung Seiten einfügt.
-   Wurde der Text einer beschriebenen Folie geändert, erscheinen ihre Notizen auf der ähnlichsten Seite. Ab 7.54 werden sie dafür nicht mehr umgelagert:
+   Wurde der Text einer beschriebenen Folie geändert, erscheinen ihre Notizen auf der ähnlichsten Seite. Ab 7.55 werden sie dafür nicht mehr umgelagert:
    Zwei Geräte mit verschiedenen Fassungen würden sie sich sonst gegenseitig wegnehmen. Der Schlüssel bleibt, nur die Anzeige sucht die passende Seite. */
 const folienWorte = (s) => (String(s).normalize("NFKC").toLowerCase().match(/[a-zäöüß0-9]{4,}/g) || []).slice(0, 60);
 function folienSchluessel(seiten) {

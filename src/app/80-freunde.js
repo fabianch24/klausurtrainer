@@ -33,7 +33,7 @@ function profilDaten() {
   const lg = lage(), lv = levelVon(lg.xp), heute = heuteKey(), tage = {};
   for (let i = 0; i < 7; i++) { const d = tagDanach(heute, -i), x = tagSumme(d); if (x) tage[d] = Math.round(x); }
   const pr = {};
-  for (const p of S.index.pruefungen || []) { const st = standPruefung(p); if (st.n) pr[p.id] = Math.round(st.anteil * 100); }
+  for (const p of S.index.pruefungen || []) { const st = standPruefung(p); if (st.n) pr[p.id] = reifeVon(p) ?? Math.round(st.anteil * 100); }
   // Nur ganze Zahlen: Die Firestore-Regeln prüfen die Felder auf int.
   return { name: oeffentlicherName(), level: lv.level, titel: lv.titel, xp: Math.round(lg.xp), tage, serie: Math.round(lg.serie || 0), pr,
     stempel: STEMPEL.filter((x) => S.profil.abz[x.id]).length, ziel: Math.round(lg.ziel || 0), t: Math.round(jetzt()), datum: heute };

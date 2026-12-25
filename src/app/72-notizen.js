@@ -1,6 +1,6 @@
 /* ---------- Handschriftliche Notizen auf dem Recap (ab 5.58) ---------- */
 // Fabian (01.12.2026): Notizen während der Vorlesung direkt auf der Zusammenfassung, mit dem Samsung Pen auf dem Samsung Tab.
-// Gespeichert in diesem Browser („kt-notiz|<modul>|<nr>“) und ab 7.54 mit Anmeldung auch im Konto (72-notizkonto.js). Punkte relativ zur Breite der Fläche (x und y geteilt durch
+// Gespeichert in diesem Browser („kt-notiz|<modul>|<nr>“) und ab 7.55 mit Anmeldung auch im Konto (72-notizkonto.js). Punkte relativ zur Breite der Fläche (x und y geteilt durch
 // die Breite, mal 10000), damit die Notizen beim Drehen des Tablets mitwachsen. Im Notizmodus zeichnen Stift und Maus, der Finger blättert
 // weiter (selbst gescrollt, weil die Fläche touch-action: none braucht, sonst scrollt der Stift). Seitentaste des Stifts oder Radierer-Ende radiert.
 const NOTIZ = { an: false, werkzeug: "stift", farbe: 0, loeschen: false, key: null };
@@ -9,7 +9,7 @@ const NOTIZ_FARBEN = ["#2563eb", "#dc2626", "#16a34a", "#111827"], NOTIZ_FARBNAM
 // der Überblick behält den alten Schlüssel.
 const notizKey = (mid, nr, art) => "kt-notiz|" + mid + "|" + nr + (art ? "|" + art : "");
 // Ein Strich: p Punkte, f Farbe, b Breite, m Marker, i Kennung, w Breite der Fläche beim Schreiben (nur Zusammenfassung). Gespeichert als kurzer Text
-// (ab 7.54, siehe 72-notizkonto.js), ältere Notizen liegen noch als Liste da und werden beim nächsten Speichern umgewandelt.
+// (ab 7.55, siehe 72-notizkonto.js), ältere Notizen liegen noch als Liste da und werden beim nächsten Speichern umgewandelt.
 const notizStriche = (key) => { const s = ls.get(key, ""); return Array.isArray(s) ? notizAlt(s) : textZuStriche(s); };
 const notizDa = (key) => { const s = ls.get(key, ""); return !!(s && s.length); };
 // Werkzeugleiste an der Seite wie in Samsung Notes (ab 5.62, Fabians Wunsch): im Notizmodus senkrecht am rechten Rand, Werkzeuge als Symbol mit kurzem Wort.
@@ -42,7 +42,7 @@ function notizLeiste(mid, nr, art) {
 // Seitentaste des Stifts: Radierer-Ende (button 5, buttons 32) oder Seitentaste (button 2, buttons 2). Manche Android-Browser melden den S Pen mit
 // gedrückter Taste als Maus mit rechter Taste. Hinweis: Ist auf dem Tablet „Air Actions“ oder „Air Command“ für die Taste an, kommt sie nicht im Browser an.
 const seitenTaste = (e) => e.button === 5 || !!(e.buttons & 32) || ((e.pointerType === "pen" || e.pointerType === "mouse") && (e.button === 2 || !!(e.buttons & 2)));
-// Die Zusammenfassung bricht auf dem Handy anders um als auf dem Tablet, Notizen lägen dort neben der falschen Zeile. Darum (ab 7.54): Wurde sie auf einem
+// Die Zusammenfassung bricht auf dem Handy anders um als auf dem Tablet, Notizen lägen dort neben der falschen Zeile. Darum (ab 7.55): Wurde sie auf einem
 // deutlich anderen Bildschirm beschrieben, sind die Notizen erst ausgeblendet, eingeblendet erscheint das Blatt in der Breite von damals, passend verkleinert.
 const notizBreite = () => Math.min($app.clientWidth, 720); // die Startseite ist am PC breiter
 function notizWeit(key) {
@@ -78,7 +78,7 @@ function notizFlaeche(mid, nr, inhalt, art, auch) {
     for (let i = 2; i < p.length; i += 2) ctx.lineTo(p[i] * f, p[i + 1] * f);
     ctx.stroke();
   };
-  // Ab 7.54: Beim Schreiben wird nicht jedes Mal alles neu gezeichnet (auf vollen Seiten ruckelte das). Der Stift malt nur das neue Stück weiter,
+  // Ab 7.55: Beim Schreiben wird nicht jedes Mal alles neu gezeichnet (auf vollen Seiten ruckelte das). Der Stift malt nur das neue Stück weiter,
   // Marker (durchscheinend) und Radierer nur den betroffenen Ausschnitt.
   let dpr = 1, stelle = null;
   const male = (k) => {

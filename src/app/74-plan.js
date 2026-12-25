@@ -32,6 +32,9 @@ function klausurPlan(p, roh) { // roh: ohne die Kürzung bei knapper Zeit (für 
   return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
 }
 
+// Ab 7.54 ist die Klausurreife die einzige Gesamtzahl je Fach. null, wenn keine Klausur mehr ansteht.
+const reifeVon = (p) => { const k = klausurPlan(p, true); return k ? k.reife : null; };
+
 /* Zeit, die der Plan heute für alle Klausurfächer braucht (ab 7.53): z. B. nach Lernpausen. Geschätzt 25 Sekunden je Aufgabe und
    4 Minuten je Zusammenfassung. Über KNAPP_AB Minuten sagt die App, dass es knapp wird; neue Lektionen kommen dann zuerst. */
 const KNAPP_AB = 150;

@@ -1,4 +1,4 @@
-// Handschriftliche Notizen im Konto (ab 7.54): mehrere Geräte, ohne Netz, Radieren, viel Handschrift, zweites Konto. Nur Testdaten.
+// Handschriftliche Notizen im Konto (ab 7.55): mehrere Geräte, ohne Netz, Radieren, viel Handschrift, zweites Konto. Nur Testdaten.
 // Aufruf: node tests/notizkonto_test.js [bilderordner] (nach bash tests/start.sh). Ohne weiteres mit nachgebautem Firestore.
 // Mit dem echten SDK und den echten Regeln: Firestore-Emulator starten (java -jar cloud-firestore-emulator.jar --port 8085 --rules src/firestore.rules),
 // dann KT_EMULATOR=127.0.0.1:8085 davorsetzen.

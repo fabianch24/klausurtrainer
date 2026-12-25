@@ -53,7 +53,7 @@ const k = (x) => '[data-k="' + x + '"]';
   const nach = await notizen(), pos = await p.evaluate(() => [...document.querySelectorAll('.folie-eintrag')].findIndex((e) => e.querySelector('canvas').width > 0) + 1);
   ok(nach.length === 1 && nach[0] === vorher[0] && pos === 3, 'Neue Fassung geladen, Notiz bleibt bei ihrer Folie (Folie ' + pos + ')');
   // Der Text der beschriebenen Folie ändert sich („2+“): Die Notiz erscheint auf ihr, neu Geschriebenes kommt dazu. Ein Gerät mit der alten Fassung
-  // zeigt beides weiter auf seiner Folie 2, denn die Notizen behalten ihren Schlüssel (ab 7.54, sonst nähmen sich zwei Geräte die Notizen weg)
+  // zeigt beides weiter auf seiner Folie 2, denn die Notizen behalten ihren Schlüssel (ab 7.55, sonst nähmen sich zwei Geräte die Notizen weg)
   const fassung = async (l, zeit) => { daten = await seitenPdf(l); driveZeit = zeit; await p.reload(); await p.waitForSelector('[data-k="weiter"], .md, ' + k('mitlesen')); await anmelden(); await recap(); await p.waitForFunction((n) => document.querySelectorAll('.folie-eintrag').length === n, l.length, { timeout: 30000 }); await p.waitForTimeout(300); };
   const wo = () => p.evaluate(() => [...document.querySelectorAll('.folie-eintrag')].map((e, i) => (e.querySelector('canvas').width > 0 ? i + 1 : 0)).filter(Boolean).join()), anzahl = async () => (await p.evaluate((n) => n.map((x) => window.__kt.sicher.notizStriche(x).length), await notizen())).join();
   await fassung(['neu', 'vorn', 1, '2+', 3], '2026-12-10T10:00:00Z');
