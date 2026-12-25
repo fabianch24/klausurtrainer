@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.29 (25.12.): 7.28 gegen die Folien nachgelesen und korrigiert (nicht wiederholen). Falle: Signalwort nicht mechanisch streichen, „keinerlei“ verneint.
 - 7.28 (25.12.): Februar-Fragen auf erratbare Lösungen geprüft und ausgeglichen (`laenge.json`, neu `<kz>/aussagen.json`). Nicht wiederholen. Neue Fragen: eine falsche Antwort darf die längste sein, „immer/nur/ausschließlich“ nicht bloß in falschen, Mehrfachfragen mit 2 bis 4 richtigen.
 - 7.27 (25.12.): Fragen aus 7.21, 7.22, 7.24 gegen die Folien gelesen (nicht wiederholen). Bei neuen Mehrfachfragen die Zahl der richtigen Antworten mischen (2 bis 4).
 - 7.26 (25.12.): Feldermodell-Probeaufgabe wie in der Klausur: ganze Sätze als Wörter, selbst zerlegen (`felderWoerter` in 83-felder.js). Altklausur 5.3: Sätze in die Tabelle mit fünf Feldern, Nachfeld dort nicht gebraucht; 53 Sätze reichen. Nicht wiederholen. Nebenbei: tests/fokus_test.js schlägt kurz vor 0 Uhr UTC fehl (Tageswechsel, kein App-Fehler).
