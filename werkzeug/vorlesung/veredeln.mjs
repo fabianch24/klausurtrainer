@@ -28,7 +28,7 @@ export function erratbar(f) {
 }
 
 const FAIR = `Du überarbeitest Prüfungsaufgaben, bei denen man die Lösung an der Form errät. Grundlage sind die Folien.
-Fragen: Schreibe NUR die falschen Antworten neu (gleiche Anzahl, gleiche Fehlvorstellung). Sie werden so lang und so genau gebaut wie die richtige, eine darf die längste sein. Sie müssen eindeutig falsch bleiben. Keine Wörter wie „immer“, „nur“, „ausschließlich“, „nie“.
+Fragen: Schreibe NUR die falschen Antworten neu (gleiche Anzahl, gleiche Fehlvorstellung). Sie werden so lang und so genau gebaut wie die richtige, eine darf die längste sein. Sie müssen eindeutig falsch bleiben. Fehlerfreies, natürliches Deutsch, keine gestelzten Umschreibungen. Keine Wörter wie „immer“, „nur“, „ausschließlich“, „nie“.
 Aussagen (alle falsch): Formuliere dieselbe falsche Aussage ohne solche Wörter. Sie muss eindeutig falsch bleiben.
 Gib NUR JSON zurück: {"fragen": [{"id": "f03", "falsch": ["…", "…", "…"]}], "aussagen": [{"id": "a02", "text": "…"}]}.`;
 
@@ -37,7 +37,7 @@ async function fair(K, E, seiten, ctx) {
   if (!fragen.length && !aussagen.length) return "nichts zu tun";
   const text = fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage}\n  richtig: ${richtige(f)[0]}\n  falsch: ${falsche(f).join(" || ")}`).join("\n")
     + "\n" + aussagen.map((a) => `[${kurz(a)}] Aussage (falsch): ${a.text} | richtig ist: ${a.erklaerung}`).join("\n") + "\n\nFolien:\n" + folientext(seiten, 1000, 50000);
-  const { daten } = await frage(K, { modelle: LEICHT, system: FAIR, text, maxTokens: 8000 });
+  const { daten } = await frage(K, { modelle: STARK, system: FAIR, text, maxTokens: 8000 });
   const neuF = new Map(), neuA = new Map();
   for (const x of liste(daten && daten.fragen)) {
     const f = fragen.find((q) => kurz(q) === elementId(x && x.id)); if (!f) continue;
