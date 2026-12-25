@@ -253,7 +253,7 @@ function vorlesungZeile(p, E, aktuell) {
   const el = h("div", { class: "einheit weg-zeile" + (aktuell ? " aktuell" : "") + (fertig ? " fertig" : ""), "data-k": "einheit-" + E.mid + "-" + E.nr },
     h("button", { type: "button", class: "weg-knopf", "data-k": "vl-" + E.mid + "-" + E.nr, onclick: () => { ls.set("kt-pid", p.id); geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }); } },
       ring(leer ? 0 : se.fertig / se.lektionen, fertig ? ic("check") : E.nr),
-      h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), sitz ? sitzZeile(sitz, "zl-sub") : h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? Math.round(se.anteil * 100) + " % gelernt" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
+      h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), sitz ? sitzZeile(sitz, "zl-sub") : h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? "Geschafft" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
     leer ? null : mehrKnopf("vlm-" + E.mid + "-" + E.nr, "Vorlesung " + E.nr, () => vorlesungMenue(p, E)));
   return leer ? el : halten(el, "Vorlesung " + E.nr, () => vorlesungMenue(p, E));
 }
@@ -264,15 +264,15 @@ function faecherListe() {
   return h("section", { class: "abschnitt" },
     kopfzeile("Deine Fächer", h("button", { type: "button", class: "text-knopf klein", "data-k": "suche", onclick: () => geh("suche") }, "Im Stoff suchen")),
     h("div", { class: "faecher" }, ps.map((p) => {
-      const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, ohnePlan = hat && !klausurPlan(p);
+      const st = standPruefung(p), hat = modsVon(p).length > 0 && st.lekt > 0, reife = hat ? reifeVon(p) : null, ohnePlan = hat && reife == null;
       const d = new Date(p.datum + "T12:00:00").toLocaleDateString("de-DE", { day: "numeric", month: "long" });
       const el = h("div", { class: "fach-karte " + fachKlasse(p) },
         h("button", { type: "button", class: "fach-knopf", "data-k": "p-" + p.id, onclick: () => zumFach(p) },
           h("span", { class: "fach-ic" }, ic(fachIcon(p))),
           h("span", { class: "zl-mitte" }, h("span", { class: "fach-name" }, p.kurz), h("span", { class: "zl-sub" }, p.ohneKlausur ? "ohne Klausur" : "Klausur " + d),
-            hat ? leiste(st.anteil, "fach") : h("span", { class: "zl-sub" }, "Noch kein Stoff"),
+            hat ? leiste(reife == null ? st.anteil : reife / 100, "fach") : h("span", { class: "zl-sub" }, "Noch kein Stoff"),
             ohnePlan && st.faellig ? h("span", { class: "fach-heute" }, h("span", null, st.faellig + " fällig")) : null)),
-        hat ? h("div", { class: "fach-rechts" }, h("span", { class: "fach-proz" }, Math.round(st.anteil * 100) + " %"), mehrKnopf("fach-mehr-" + p.id, p.kurz, () => fachMenue(p))) : null);
+        hat ? h("div", { class: "fach-rechts" }, reife == null ? null : h("span", { class: "fach-proz", title: "Klausurreife" }, reife + " %", h("small", null, "reif")), mehrKnopf("fach-mehr-" + p.id, p.kurz, () => fachMenue(p))) : null);
       return hat ? halten(el, p.kurz, () => fachMenue(p)) : el;
     })));
 }
@@ -334,7 +334,7 @@ function viewPruefung(p) {
     hat ? [{ t: "Lernpaket für ChatGPT", ic: "teilen", k: "lernpaket", los: () => lernpaketTeilen(p) }, { t: "Karten für Anki", ic: "karten", k: "anki-export", los: () => ankiTeilen(p) }, "-", // ab 6.06
       { t: "Lernstand zurücksetzen", ic: "muell", rot: true, k: "reset", los: () => resetBlatt(p) }] : null], "kopf-mehr"));
   out.push(h("section", { class: "pkopf " + fachKlasse(p) }, h("span", { class: "fach-ic" }, ic(fachIcon(p))),
-    h("div", { class: "dehn" }, h("h1", null, p.titel), h("p", { class: "klein leise" }, [p.ohneKlausur ? "ohne Klausur" : "Klausur " + bisText(p.datum), st.n ? Math.round(st.anteil * 100) + " % gelernt" : null].filter(Boolean).join(" · ")))));
+    h("div", { class: "dehn" }, h("h1", null, p.titel), h("p", { class: "klein leise" }, p.ohneKlausur ? "ohne Klausur" : "Klausur " + bisText(p.datum)))));
   if (!hat) return [...out, h("p", { class: "leise" }, "Für diese Prüfung gibt es noch keinen Stoff.")];
   out.push(h("div", { class: "segment voll", role: "tablist", "aria-label": "Bereich" }, FACH_REITER.map(([id, name]) => h("button", { type: "button", role: "tab", "data-k": "fr-" + id, "aria-selected": id === reiter ? "true" : "false",
     onclick: () => { S.fachReiter[p.id] = id; ansichtErsetzen({ ...S.ansicht, reiter: id }); render(); } }, name))));
