@@ -165,7 +165,7 @@
   {
    "id": "u11",
    "titel": "Felder in anderen Satztypen (Folie 51–60)",
-   "kurz": "Im Aussagesatz ist das Vorfeld immer gefüllt. In anderen Satztypen sind die Felder anders besetzt. Nebensätze lassen sich ebenfalls mit dem Feldermodell analysieren. Die Konjunktion steht in der linken Satzklammer, das finite Verb in der rechten. Beides zusammen kommt nicht vor.",
+   "kurz": "Im Aussagesatz ist das Vorfeld immer gefüllt. In anderen Satztypen sind die Felder anders besetzt. Nebensätze lassen sich ebenfalls mit dem Feldermodell analysieren. Im Nebensatz mit Konjunktion steht die Konjunktion in der linken Satzklammer und das finite Verb in der rechten. In der linken Satzklammer steht also entweder eine Konjunktion oder das finite Verb, nie beides.",
    "beispiel": "„Dass ich das noch erleben darf!“ hat „dass“ links. „Hätte ich doch nur mehr Geld!“ hat das Verb links und keine Konjunktion.",
    "begriffe": [
     {

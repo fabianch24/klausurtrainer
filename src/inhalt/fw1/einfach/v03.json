@@ -9,7 +9,7 @@
   {
    "id": "u2",
    "titel": "Phon, Phonem, Allophon",
-   "kurz": "Dieser Abschnitt erklärt den Unterschied zwischen Phone und Phoneme. Ein Phonem ist eine gedankliche Einheit von Lauten, die Bedeutungen unterscheidet. Ein Phon ist der tatsächlich gesprochene Laut. Das ist wichtig, um zu verstehen, wie wir Sprachlaute im Geist ordnen.",
+   "kurz": "Dieser Abschnitt erklärt den Unterschied zwischen Phon und Phonem. Ein Phonem ist eine gedankliche Einheit von Lauten, die Bedeutungen unterscheidet. Ein Phon ist der tatsächlich gesprochene Laut. Das ist wichtig, um zu verstehen, wie wir Sprachlaute im Geist ordnen.",
    "beispiel": "Wenn wir in 'Wald' den ersten Laut austauschen, entsteht 'Wand'. Weil sich die Bedeutung ändert, sind [l] und [n] verschiedene Phoneme.",
    "begriffe": [
     {
@@ -57,8 +57,8 @@
   {
    "id": "u4",
    "titel": "Auslautverhärtung",
-   "kurz": "Dieser Abschnitt behandelt eine feste Regel der deutschen Aussprache am Ende einer Silbe. Wenn ein weicher Laut am Silbenende steht, wird er automatisch hart und ohne Stimmbandseptum gesprochen. Das erklärt, warum Kinder oft Fehler beim Schreiben machen.",
-   "beispiel": "Das Wort 'Hund' wird am Ende mit einem harten 't' gesprochen, aber man schreibt es mit 'd', weil die Mehrzahl 'Hunde' mit einem weichen 'd' beginnt.",
+   "kurz": "Dieser Abschnitt behandelt eine feste Regel der deutschen Aussprache am Ende einer Silbe. Wenn ein stimmhafter Laut wie [b], [d] oder [g] am Silbenende steht, wird er automatisch stimmlos gesprochen, also ohne Schwingung der Stimmlippen. Das erklärt, warum Kinder oft Fehler beim Schreiben machen.",
+   "beispiel": "Das Wort 'Hund' wird am Ende mit einem harten 't' gesprochen, aber man schreibt es mit 'd', weil man in der Mehrzahl 'Hunde' ein stimmhaftes 'd' hört: Dort steht es nicht mehr am Silbenende.",
    "begriffe": [
     {
      "begriff": "Auslautverhärtung",

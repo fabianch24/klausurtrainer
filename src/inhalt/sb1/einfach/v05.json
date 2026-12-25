@@ -10,7 +10,7 @@
    "id": "u1",
    "titel": "Klausurrelevant: Das musst du können",
    "kurz": "Dieser Abschnitt fasst zusammen, welche Fähigkeiten, sprachlichen Merkmale und Beweggründe die Schulkinder zum Lernen mitbringen. Es geht darum zu verstehen, wie Kinder sich beim Denken unterscheiden und wie Lehrkräfte den Unterricht darauf anpassen können. Das ist wichtig, um jedes Kind im Schulalltag fair und passend zu fördern.",
-   "beispiel": "Eine Lehrkraft plant eine Mahestunde und überlegt vorab, welche Kinder extra Hilfestellungen beim Rechnen brauchen und welche Kinder schnellere Zusatzaufgaben bekommen.",
+   "beispiel": "Eine Lehrkraft plant eine Mathestunde und überlegt vorab, welche Kinder extra Hilfestellungen beim Rechnen brauchen und welche Kinder schnellere Zusatzaufgaben bekommen.",
    "begriffe": [
     {
      "begriff": "Kognitive Voraussetzungen",
@@ -118,7 +118,7 @@
    "id": "u5",
    "titel": "Formen der Differenzierung",
    "kurz": "Kinder in einer Schulklasse lernen unterschiedlich schnell und gut, worauf Lehrkräfte mit Differenzierung reagieren müssen. Man unterscheidet feste schulische Vorgaben von der laufenden Anpassung direkt in der Klasse. In der Klasse selbst kann man Aufgaben zum Beispiel nach der Menge, der Schwierigkeit, der Hilfestellung oder der Bearbeitungszeit anpassen.",
-   "beispiel": "Schnellere Kinder bekommen in Mathematik die Aufgabe, so viele Zusatzaufgaben wie möglich zu erfinden, während langsamere Kinder eine feste Zeitvorgabe nutzen.",
+   "beispiel": "Schnellere Kinder rechnen in Mathematik mehr Aufgaben, langsamere weniger, bei gleichem Schwierigkeitsgrad.",
    "begriffe": [
     {
      "begriff": "äußere Differenzierung",
@@ -126,7 +126,7 @@
     },
     {
      "begriff": "innere Differenzierung",
-     "einfach": "Das ist die gelenkete Anpassung von Aufgaben und Hilfen direkt innerhalb einer gemeinsamen Unterrichtsstunde."
+     "einfach": "Das ist die gelenkte Anpassung von Aufgaben und Hilfen direkt innerhalb einer gemeinsamen Unterrichtsstunde."
     },
     {
      "begriff": "Quantitative Differenzierung",

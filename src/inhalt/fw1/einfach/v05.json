@@ -38,7 +38,7 @@
    "id": "u3",
    "titel": "Schriftsysteme",
    "kurz": "Schriftsysteme können Zeichen für Bedeutungen (logographisch) oder für Laute (phonographisch) benutzen. Bei phonographischen Systemen gibt es Silbenschriften wie das japanische Kana und Alphabetschriften wie das lateinische Alphabet. Flache Alphabetschriften haben einen engen Laut‑Buchstaben‑Zusammenhang, tiefe Systeme nicht. So entstehen Unterschiede zwischen Schreibweise und Aussprache.",
-   "beispiel": "Im Deutschen schreibt man „Boot“ mit <oo>, obwohl das <oo> nicht wie ein einzelner Laut klingt.",
+   "beispiel": "Im Deutschen schreibt man „Boot“ mit <oo>, obwohl nur ein einziger, langer Laut [oː] zu hören ist.",
    "begriffe": [
     {
      "begriff": "Logographisch",
@@ -122,7 +122,7 @@
    "id": "u6",
    "titel": "Schreibprinzipien (Folie 41–46)",
    "kurz": "Schreibprinzipien beschreiben, warum Wörter so geschrieben werden. Das phonographische Prinzip will die Lautung abbilden, das morphologische Prinzip gleiche Wortformen gleich schreiben, das etymologische Prinzip die Herkunft sichtbar machen, das ästhetische Prinzip ein einheitliches Aussehen sichern und das syntaktische Prinzip Wortart und Satzfunktion zeigen. Oft stehen diese Prinzipien im Konflikt.",
-   "beispiel": "Man schreibt „Kinder“ mit <er> weil das morphologische Prinzip die Wortfamilie Kind‑Kinder zusammenhält, obwohl das <er> nicht lautlich zu <i> passt.",
+   "beispiel": "Man schreibt „Kind“ mit <d>, obwohl man am Ende [t] hört: Das morphologische Prinzip hält die Schreibung wie in „Kinder“ gleich.",
    "begriffe": [
     {
      "begriff": "phonographisch",

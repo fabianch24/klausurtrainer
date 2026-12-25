@@ -38,7 +38,7 @@
    "id": "u2",
    "titel": "Lernen und Bildung (Hummrich & Kramer, 2017)",
    "kurz": "Lernen bedeutet, neues Wissen zu erwerben und Kompetenzen aufzubauen, das lässt sich messen und prüfen. Bildung bedeutet, dass sich das Verhältnis zum Selbst und zur Welt verändert, das ist ungewiss und nicht vollständig steuerbar. Im Chemieunterricht kann ein Schüler zeigen, dass er etwas weiß, aber ob er sich dabei verändert hat, bleibt offen. Kinderzeichnungen können zeigen, wie sich das Selbst‑ und Weltverhältnis durch Bildung verändert.",
-   "beispiel": "Erik kann im Chemieunterricht erklären, warum Kohlensäure keine echte Säure ist – das ist Lernen; ob er dadurch seine Sicht auf die Natur ändert, ist Bildung.",
+   "beispiel": "Erik kann im Chemieunterricht richtig antworten, warum Kohlensäure hier nicht als echte Säure gilt (es fehlt das Hydroniumion) – das ist Lernen; ob er dadurch seine Sicht auf die Natur ändert, ist Bildung.",
    "begriffe": [
     {
      "begriff": "Lernen",
@@ -125,8 +125,8 @@
   {
    "id": "u6",
    "titel": "Schule, Sozialisation und Differenz",
-   "kurz": "Schulische Sozialisation beschreibt, wie Kinder durch die Schule zu Schüler*innen und zu bestimmten Bildungssubjekten werden. In einer Migrationsgesellschaft treffen unterschiedliche Biographien und Sprachen aufeinander, und nicht alle gelten als normal oder bildsam. Bildung produziert dabei Differenz, weil sie bestimmte Biographien privilegiert und andere unsichtbar lässt. Das Bildungskapital, das außerhalb der Schule erworben wird, wird oft nicht anerkannt.",
-   "beispiel": "Schüler*innen aus Zentralamerika lernen in ihrer Familie handwerkliche Fähigkeiten, doch diese werden in der Schule nicht als Bildung anerkannt.",
+   "kurz": "Schulische Sozialisation beschreibt, wie Kinder durch die Schule zu Schüler*innen und zu bestimmten Bildungssubjekten werden. In einer Migrationsgesellschaft treffen unterschiedliche Biographien und Sprachen aufeinander, und nicht alle gelten als normal oder bildsam. Bildung produziert dabei Differenz, weil sie bestimmte Biographien privilegiert und andere unsichtbar lässt. Was außerhalb der Schule gelernt wurde, wird oft nicht als Bildungskapital anerkannt.",
+   "beispiel": "Schüler*innen aus Zentralamerika haben in ihrer Heimat oft gearbeitet, statt zur Schule zu gehen, und dabei viel gelernt. Ihre neue Schule erkennt das nicht als Bildung an.",
    "begriffe": [
     {
      "begriff": "Schulische Sozialisation",
@@ -142,7 +142,7 @@
     },
     {
      "begriff": "Bildungskapital",
-     "einfach": "Wissen und Fähigkeiten, die außerhalb der formalen Schule erworben werden."
+     "einfach": "Wissen und Abschlüsse, die als Bildung zählen und Vorteile bringen. Was außerhalb der Schule gelernt wurde, wird oft nicht dazugerechnet."
     }
    ]
   }

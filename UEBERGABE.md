@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.33 (25.12.): „Einfach erklärt“ aller Februar-Vorlesungen und die 51 Sprint-Paare gegen die Folien geprüft, 31 Stellen korrigiert (nicht wiederholen; neue Vorlesungen der Automatik gegenlesen, deren „Einfach erklärt“ hatte Wortunfälle). Nebenbei: Folie Fd1 V4 F3 sagt „> 100 Wörter pro Sekunde“, richtig ist pro Minute (so in der App).
 - 7.32 (25.12.): Lernspiele geprüft: Stoff aller Vorlesungen in Blitzrunde und Leiter, Erklärungen überall vorhanden. Behoben: falsch in Blitz/Leiter kommt beim Wiederholen (`spielFehler`, 76-blitz.js), 51 Sprint-Paare ergänzt (`<kz>/paare.json`; nach neuen Vorlesungen im Januar Paare je Vorlesung zählen). Nicht wiederholen.
 - 7.31 (25.12.): Gesamtstoff vor der Klausur: Lernzettel → „Schnelldurchgang“ (`schnellDurchgang` in 73-lernzettel.js; Merksätze aus semester.json + „Klausurrelevant“ der Zusammenfassung), Endspurt-Knopf „Stoff durchgehen“. Nicht wiederholen.
 - 7.30 (25.12.): Gesamtprüfung nach 7.16–7.29 (alle Wege, gefüllter Stand, Handy/Tablet/PC, offline; nicht wiederholen). Falle: Anzeigen mit gefülltem Lernstand im Bild ansehen, der Überlauf-Test merkt gequetschten Text nicht.

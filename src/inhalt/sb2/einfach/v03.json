@@ -30,7 +30,7 @@
    "id": "u2",
    "titel": "Warum unterscheiden sich Bildungssysteme?",
    "kurz": "Bildungssysteme unterscheiden sich, weil Länder verschiedene historische und aktuelle Bedingungen haben. Das Beispiel Deutschland und Schweden zeigt Unterschiede bei Kita‑Nutzung, frühem oder spätem Tracking (Frühzeitige oder späte Aufteilung nach Schulformen), dualer bzw. schulischer Berufsbildung, Akademisierung und Bildungsausgaben. Die drei Gruppen von Erklärungen – sozio‑ökonomische Faktoren, politische Akteure und Institutionen – fassen die wichtigsten Einflussgrößen zusammen.",
-   "beispiel": "In Schweden gehen mehr Kinder in die Kita und das Schultrennen (Tracking) erfolgt erst mit 16 Jahren, während in Deutschland nur wenige Kinder Kita‑Besuch haben und das Tracking bereits mit 10 Jahren beginnt.",
+   "beispiel": "In Schweden gehen mehr Kinder in die Kita und das Schultrennen (Tracking) erfolgt erst mit 16 Jahren, während in Deutschland traditionell wenige Kinder in die Kita gingen (früher etwa 10 %, heute etwa 35 %) und das Tracking bereits mit 10 Jahren beginnt.",
    "begriffe": [
     {
      "begriff": "Demographie",
@@ -46,7 +46,7 @@
     },
     {
      "begriff": "Akademisierung",
-     "einfach": "Früher und stärkeres Angebot von Hochschulbildung."
+     "einfach": "Entwicklung dahin, dass immer mehr Menschen studieren."
     },
     {
      "begriff": "Bildungsausgaben",
@@ -114,7 +114,7 @@
    "id": "u5",
    "titel": "3. Institutionen: die „Spielregeln“ der Politik",
    "kurz": "Institutionen sind die „Spielregeln“ der Bildungspolitik. Mehrebenensysteme verteilen Zuständigkeiten auf nationale, regionale und supranationale Ebenen und erzeugen mehr Ungleichheit und Wettbewerb. Korporatismus bedeutet, dass Staat, Gewerkschaften und Arbeitgeber zusammen Entscheidungen treffen – das erklärt die duale Ausbildung. Pfadabhängigkeit beschreibt, dass einmal etablierte Institutionen schwer zu ändern sind, weil sie positive Rückkopplungen erzeugen. Das Wahlsystem (Verhältniswahl oder Mehrheitswahl) beeinflusst, ob ein Mehrparteiensystem mit Koalitionen oder ein Zweiparteiensystem entsteht.",
-   "beispiel": "In einem Land mit Korporatismus verpflichten Unternehmen die Ausbildung von Lehrlingen, während die Gewerkschaften auf höhere Löhne verzichten und der Staat die Prüfungen standardisiert.",
+   "beispiel": "In einem Land mit Korporatismus verpflichten sich Unternehmen zur Ausbildung von Lehrlingen, während die Gewerkschaften auf höhere Löhne verzichten und der Staat die Prüfungen standardisiert.",
    "begriffe": [
     {
      "begriff": "Mehrebenensysteme",
