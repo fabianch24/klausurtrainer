@@ -32,7 +32,7 @@ async function brueckeRuf(daten, frist) {
 }
 async function tagLaden(still) {
   if (!tagSichtbar() || S.tag.laedt) return;
-  S.tag.laedt = true; S.tag.fehler = null;
+  S.tag.laedt = true; S.tag.fehler = null; S.tag.versucht = jetzt();
   if (!still) renderWennRuhig();
   try {
     const j = await brueckeRuf({ was: "tag" });
@@ -42,8 +42,9 @@ async function tagLaden(still) {
   S.tag.laedt = false; renderWennRuhig();
   if (!S.tag.fehler) folienFristen();
 }
-// Beim Öffnen auffrischen, wenn der Stand älter als ein paar Minuten ist
-function tagFrisch(minuten) { const d = S.tag.daten; if (!d || jetzt() - Date.parse(d.stand || 0) > minuten * 60000) tagLaden(true); }
+// Beim Öffnen auffrischen, wenn der Stand älter als ein paar Minuten ist. Höchstens ein Versuch je halbe Minute: ohne Netz
+// bleibt der Stand alt, und jeder Fehlschlag zeichnet neu und käme sonst gleich wieder hier an (Dauerschleife, bis 7.51).
+function tagFrisch(minuten) { const d = S.tag.daten; if (jetzt() - (S.tag.versucht || 0) < 30000) return; if (!d || jetzt() - Date.parse(d.stand || 0) > minuten * 60000) tagLaden(true); }
 const tagDatum = (ms) => new Date(ms).toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" });
 const tagUhr = (iso) => new Date(iso).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
 const lokalerTag = (ms) => { const d = new Date(ms); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
@@ -312,7 +313,7 @@ async function fristEintragen(form, alt) {
   S.tag.fristSendet = true; S.tag.abMeldung = null; render();
   try {
     abgabenSetzen(await brueckeRuf({ was: "frist", titel: d.titel, fach: d.fach, datum: d.datum }));
-    S.tag.abMeldung = { fehler: false, text: "Eingetragen: „" + String(d.titel).trim() + "“, fällig " + tagName(d.datum) + "." };
+    S.tag.abMeldung = { fehler: false, text: "Eingetragen: „" + String(d.titel).trim() + "“, fällig " + tagName(d.datum).replace(/\.$/, "") + "." };
     if (alt) { abgabenSetzen(await brueckeRuf({ was: "frist-weg", id: alt })); S.tag.abMeldung = null; toast("Frist geändert"); }
     S.tag.fristEntwurf = null; blattZu();
   } catch (e) { S.tag.abMeldung = { fehler: true, text: e.meldung }; S.tag.fristEntwurf = { ...d, alt }; }
