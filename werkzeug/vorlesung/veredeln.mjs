@@ -121,7 +121,7 @@ async function zusammenfassung(K, E, seiten, ctx) {
   return `${k.length} „Das musst du können“, ${dazu.length} Ergänzungen`;
 }
 
-const MEHRFACH = `Du schreibst Ankreuzaufgaben mit MEHREREN richtigen Antworten wie in einer Klausur (Lehramt Grundschule), allein anhand der Folien. 6 Fragen, je 5 Antworten, davon 2 bis 4 richtig (die Zahl wechselt von Frage zu Frage). Falsche Antworten sind plausible Verwechslungen, eindeutig falsch. Alle Antworten etwa gleich lang, ohne „immer“, „nur“, „nie“. Erklärung: zwei bis drei Sätze, warum die richtigen stimmen und was an den falschen nicht passt. Frage nach Stoff, nie nach der Vorlesung selbst. Wiederhole die vorhandenen Fragen nicht.
+const MEHRFACH = `Du schreibst Ankreuzaufgaben mit MEHREREN richtigen Antworten wie in einer Klausur (Lehramt Grundschule), allein anhand der Folien. 6 Fragen, je 5 Antworten, davon 2 oder 3 richtig (die Zahl wechselt von Frage zu Frage). Falsche Antworten sind plausible Verwechslungen, eindeutig falsch. Alle Antworten etwa gleich lang, ohne „immer“, „nur“, „nie“. Erklärung: zwei bis drei Sätze, warum die richtigen stimmen und was an den falschen nicht passt. Frage nach Stoff, nie nach der Vorlesung selbst. Wiederhole die vorhandenen Fragen nicht.
 Gib NUR JSON zurück: {"fragen": [{"frage": "…", "richtig": ["…", "…"], "falsch": ["…", "…", "…"], "erklaerung": "…", "folie": "12"}]}.`;
 
 async function mehrfach(K, E, seiten, ctx) {
@@ -133,7 +133,7 @@ async function mehrfach(K, E, seiten, ctx) {
   for (const q of liste(daten && daten.fragen)) {
     const fr = flach(q && q.frage), erkl = flach(q && q.erklaerung), f = folie(q && q.folie, seiten.length);
     const r = liste(q && q.richtig).map(flach).filter(Boolean), falsch = liste(q && q.falsch).map(flach).filter(Boolean), alle = [...r, ...falsch];
-    if (!fr || f == null || schwacheErklaerung(erkl) || r.length < 2 || r.length > 4 || !falsch.length || alle.length < 4 || alle.length > 6 || new Set(alle).size !== alle.length) continue;
+    if (!fr || f == null || schwacheErklaerung(erkl) || r.length < 2 || r.length > 4 || falsch.length < 2 || alle.length < 4 || alle.length > 6 || new Set(alle).size !== alle.length) continue;
     roh.push({ id: `${ctx.kz}-v${ctx.nr}-f${90 + roh.length}`, vl: ctx.nr, stufe: 2, frage: fr, antworten: alle, richtig: r.map((_, i) => i), mehrfach: true, erklaerung: erkl, folie: f });
   }
   if (roh.length < 3) throw new Error("zu wenig brauchbare Mehrfachfragen (" + roh.length + ")");
@@ -149,7 +149,7 @@ async function mehrfach(K, E, seiten, ctx) {
 }
 
 // 7.46: Sätze nur zu Fachbegriffen, nicht zu ganzen Beschreibungen
-const istBegriff = (a) => a.length <= 60 && a.split(/\s+/).length <= 6 && !/[.?!]$/.test(a);
+const istBegriff = (a) => /^\p{L}/u.test(a) && a.length <= 60 && a.split(/\s+/).length <= 6 && !/[.?!]$/.test(a);
 const FALSCH = `Lernende haben bei einer Frage eine falsche Antwort gewählt. Du schreibst dazu je EINEN Satz, der erklärt, was dieser gewählte Begriff wirklich bedeutet, damit man ihn nicht mehr verwechselt, z. B. "Syntax": "Die Syntax beschreibt den Satzbau: wie Wörter zu Sätzen zusammengesetzt werden."
 NUR für verwechselbare Fachbegriffe, Modelle, Personen oder Konzepte, die auf den Folien erklärt sind (die Antwort ist der Begriff selbst, kein ganzer Satz). Keine Anmerkungen dazu, ob oder wie der Begriff auf den Folien vorkommt. Für offensichtlich Falsches, ganze Fallbeschreibungen oder Begriffe ohne Folienerklärung schreibst du NICHTS. Nie „die Antwort ist falsch“ schreiben.
 Gib NUR JSON zurück: {"saetze": [{"id": "f03", "antwort": "B", "satz": "…"}]}.`;
