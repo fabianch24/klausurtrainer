@@ -43,6 +43,12 @@ function wdhHeute(p, k) {
   return { hat: Math.min(hat, soll), soll: k.st.faellig ? soll : Math.min(hat, soll) };
 }
 
+// Zahl an den „Wiederholen“-Knöpfen (ab 7.45): was davon heute noch dran ist, wie unter „Heute“. 0 = Portion geschafft.
+function wdhRest(p, st) {
+  const k = klausurPlan(p); if (!k) return st.faellig;
+  const w = wdhHeute(p, k); return Math.max(0, w.soll - w.hat);
+}
+
 /* Heute (ab 7.16): was an diesem Tag in allen Klausurfächern dran ist, nach Klausurtermin sortiert. Ein Fach ist fertig,
    wenn das Pensum und die Wiederholungs-Portion geschafft sind. Die Startseite zeigt von selbst das erste offene Fach. */
 function heutePlan() {
@@ -103,7 +109,7 @@ function planKarte(p) {
     : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - planPuffer() === 1 ? "morgen" : planPuffer() + " Tage vorher") + " durch.";
   const knoepfe = [];
   if (lektionen && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
-  if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length && !(k.geschafft && wdhOffen) ? " zweit" : "")));
+  if (k.st.faellig) knoepfe.push(knopf("Wiederholen" + (wdh.soll > wdh.hat ? " · " + (wdh.soll - wdh.hat) : ""), () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length && !(k.geschafft && wdhOffen) ? " zweit" : "")));
   if (k.st.faellig && stimmeKannVorlesen()) knoepfe.push(faelligAnhoerenKnopf(p, k.st)); // ab 6.05
   if (k.phase === "endspurt") knoepfe.push(knopf("Stoff durchgehen", () => geh("lernzettel", { pid: p.id, art: "kurz" }), "plan-kurz", "klein zweit")); // ab 7.31
   if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
@@ -412,7 +418,7 @@ function faelligAnhoerenKnopf(p, st) {
   const n = (FAELLIG_STIMME[p.id] = FAELLIG_STIMME[p.id] || { fehlerheft: "faellig-" + p.id, t: "" });
   n.t = ["Fällige Wiederholungen " + p.kurz + "."].concat(ids.map((id) => { const f = fehlerLoesung(id); return "Frage: " + f.frage + " … Antwort: " + f.loesung + "."; })).join("\n\n");
   const an = S.stimme.n === n;
-  return knopf([ic(an ? "stopp" : "kopfhoerer"), an ? "Stopp" : "Anhören"], () => { stimmeVorlesen(n); render(); }, "plan-anhoeren", "klein zweit", { "aria-pressed": an ? "true" : "false" });
+  return knopf([ic(an ? "stopp" : "kopfhoerer"), an ? "Stopp" : "Fällige anhören"], () => { stimmeVorlesen(n); render(); }, "plan-anhoeren", "klein zweit", { "aria-pressed": an ? "true" : "false" });
 }
 if (window.__kt_test) window.__ktFaelligText = (pid) => { const p = S.index.pruefungen.find((x) => x.id === pid); faelligAnhoerenKnopf(p, standPruefung(p)); return FAELLIG_STIMME[pid].t; };
 
