@@ -667,5 +667,18 @@ const ruf = async (w, daten, tok = T) => w.z.bearbeite({ token: tok, daten });
   ok(n === 3, "Fehler melden: höchstens 15 pro Person und Tag");
 }
 
+// 7.36: Genitiv, Folienverweis aus der Zusammenfassung, Drive verdrängt keine Folien
+{
+  const st = [
+    { i: "z", m: "fd1-lit", v: 7, a: "z", t: "Die zehn Aspekte literarischen Lernens nach Spinner nennen (Folie 6)." },
+    { i: "f6", m: "fd1-lit", v: 7, f: 6, a: "f", t: "Das Hören gehört dazu, ebenso Vorstellungsbildung." },
+    ...[1, 2, 3, 4].map((n) => ({ i: "l" + n, m: "fd1-lit", v: 0, f: n, k: "S", a: "l", u: "Text " + n, t: "Spinner Aspekte literarischen Lernens, Seite " + n })),
+    { i: "f9", m: "fd1-lit", v: 8, f: 1, a: "f", t: "Aspekte literarischen Lernens im Unterricht." },
+  ];
+  const r = suche(baueIndex({ module: material.module, stuecke: st }), { frage: "Was sind Spinners Aspekte literarischen Lernens?", fach: ["fd1-lit"], mitDrive: true });
+  ok(r.some((s) => s.i === "f6"), "Suche: die Folie, auf die die Zusammenfassung verweist, kommt mit");
+  ok(r.findIndex((s) => s.i === "f9") >= 0 && r.findIndex((s) => s.i === "f9") < r.findIndex((s) => s.i === "l3"), "Suche: ab der dritten Drive-Datei kommen erst die Folien");
+}
+
 console.log(fehler.length ? "\n" + fehler.length + " von " + anzahl + " Prüfungen fehlgeschlagen." : "Kern der KI-Zentrale: alle " + anzahl + " Prüfungen bestanden.");
 process.exit(fehler.length ? 1 : 0);
