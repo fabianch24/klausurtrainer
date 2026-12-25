@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.49 Zahl aus dem Folienbild berichtigt (25.12.2026):** Karte zum IQB-Bildungstrend: In Hessen verfehlten 2024 in Mathematik 39,5 % (nicht 38,5 %) der Neuntklässler den Mindeststandard für den MSA (Diagramm auf Sb1 V2 Folie 42).
 - **7.48 Ältere Fragen gegen die Folien gelesen (25.12.2026):** Die von Hand geschriebenen Vorlesungen der Februarklausuren (Bildungswissenschaften und Literaturdidaktik 1–4, Sprachwissenschaft 1–5) Stück für Stück mit den Folientexten verglichen: 903 Fragen, Aussagen, Reihen und Karteikarten, dazu 5 offene Fragen. Ein Fehler: Bei der Frage nach der Abfolge in der Koda war auch eine als falsch markierte Antwort richtig (Obstruent–Obstruent wie in „Obst“). Dazu eine verunglückte Formulierung zu tiefen Schriftsystemen. Kennungen unverändert, der Lernstand bleibt.
 - **7.47 Neue Vorlesungen kommen vollständig (25.12.2026):** Die Automatik ergänzt jetzt selbst „Das musst du können“ (Schnelldurchgang), Erklärungen zu allem, was die Aufgaben abfragen, weniger erratbare Lösungen, Sätze „Zu deiner Wahl“ und bei Literaturdidaktik Mehrfachfragen (`werkzeug/vorlesung/veredeln.mjs`). Jede Änderung prüft ein zweites kostenloses Modell. Ausgefallene Schritte holt ein späterer Lauf nach. Der Schritt „Mitlesen“ ist aus dem Ablauf entfernt. Probelauf ohne Schreiben: `node werkzeug/vorlesung/probe.mjs fd1:10`.
 
