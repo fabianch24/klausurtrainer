@@ -8,17 +8,16 @@
    "antworten": [
     "Kinder- und Jugendliteratur ist keine Gattung.",
     "Faktische Kinder- und Jugendliteratur ist, was Kinder und Jugendliche tatsächlich lesen.",
-    "Intentionale Kinder- und Jugendliteratur ist, was als für sie geeignet gilt.",
     "Originäre Kinder- und Jugendliteratur ist jeder Text, der im Unterricht gelesen wird.",
-    "Faktische und intentionale Kinder- und Jugendliteratur sind immer dieselben Texte."
+    "Faktische und intentionale Kinder- und Jugendliteratur sind immer dieselben Texte.",
+    "Intentionale Kinder- und Jugendliteratur ist, was Kinder und Jugendliche selbst verfasst haben."
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Originär ist, was eigens von Autorinnen und Autoren für Kinder geschrieben und von spezialisierten Verlagen verlegt wird.",
+   "erklaerung": "Intentional ist, was als für Kinder geeignet gilt, nicht was sie selbst schreiben. Originär ist, was eigens von Autorinnen und Autoren für Kinder geschrieben und von spezialisierten Verlagen verlegt wird.",
    "folie": 4
   },
   {

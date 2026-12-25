@@ -69,14 +69,13 @@
    "antworten": [
     "Literatur soll irritieren können.",
     "Kinder sollen Irritationsbereitschaft ausbilden.",
-    "Freudenberg stellt sich gegen das Kompetenzparadigma.",
     "Irritationen sollen möglichst rasch durch eine richtige Deutung aufgelöst werden.",
-    "Der Ansatz stützt sich auf Modelle der Leseflüssigkeit."
+    "Der Ansatz stützt sich auf Modelle der Leseflüssigkeit.",
+    "Freudenberg versteht seinen Ansatz als Ausbau des Kompetenzparadigmas."
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
    "erklaerung": "Freudenberg knüpft an Kunstverständnisse der Abweichung an (Šklovskij, Rosa), nicht an Lesemodelle, und will Irritation gerade nicht glätten.",

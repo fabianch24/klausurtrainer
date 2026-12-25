@@ -87,17 +87,16 @@
    "antworten": [
     "Die Rolle des Elternhauses ist offen, weil alle Schulen ihre Plätze per Los vergaben.",
     "Der Wissenskanon selbst wird kritisiert.",
-    "Die Lehrkräfte müssen das Programm sehr genau umsetzen.",
     "Es gab nur eine einzige Messung ohne Längsschnitt.",
-    "Die Interventionsgruppe schnitt schlechter ab als der Landesdurchschnitt."
+    "Die Interventionsgruppe schnitt schlechter ab als der Landesdurchschnitt.",
+    "Die Lehrkräfte dürfen das Programm nach eigenem Ermessen frei abwandeln."
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Es war ein echter Längsschnitt mit 2310 Kindern, und die Interventionsgruppe lag 16 Prozentpunkte höher.",
+   "erklaerung": "Die Lehrkräfte mussten das Programm sehr genau umsetzen. Es war ein echter Längsschnitt mit 2310 Kindern, und die Interventionsgruppe lag 16 Prozentpunkte höher.",
    "folie": 18
   }
  ],

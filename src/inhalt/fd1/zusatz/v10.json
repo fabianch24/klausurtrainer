@@ -26,14 +26,13 @@
    "antworten": [
     "Armut und Lebenswelten der Arbeiterklasse bleiben oft unsichtbar.",
     "Weibliche Figuren werden geschlechterstereotyp dargestellt.",
-    "Nicht-weiße Figuren werden exotisiert.",
     "Kinderbücher enthalten zu wenige Reime.",
-    "Bilderbücher arbeiten zu oft mit Text und Bild zugleich."
+    "Bilderbücher arbeiten zu oft mit Text und Bild zugleich.",
+    "Nicht-weiße Figuren stehen zu oft als Hauptfiguren im Mittelpunkt."
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
    "erklaerung": "Kritisiert werden fehlende und abwertende oder stereotype Darstellungen benachteiligter Gruppen, nicht die Form der Bücher.",
