@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.40 Spinners Aspekte an der Quelle geprüft (25.12.2026):** Erklärungen und Fragen mit Spinners Aufsatz von 2007 verglichen; sechs Karten berichtigt, in der Zusammenfassung steht jetzt, dass die Folie nur die Namen nennt.
+
 - **7.39 Zusammenfassungen decken die Fragen ab (25.12.2026):** Alle Vorlesungen der drei Februarklausuren wurden mit ihren Übungsfragen abgeglichen. Wissen, das abgefragt wurde, aber in der Zusammenfassung fehlte, steht jetzt knapp an der passenden Stelle (19 Vorlesungen, z. B. Spinners zehn Aspekte, Wochenplan und Freiarbeit, Edelstein, Shell-Jugendstudie).
 
 - **7.38 Neue Folien rechtzeitig (25.12.2026):** (1) Folien, die noch wie in Moodle oder OLAT heißen, erschienen erst nach dem Umbenennen oder mit der fertigen Lerneinheit, also oft Stunden nach der Vorlesung. Jetzt zeigt die Fachseite sie sofort zum Mitschreiben (Liste der zuletzt abgelegten Dateien, Nummer aus dem Namen). (2) Eine ersetzte Datei „Name (2).pdf“ gilt als neue Fassung, die neueste wird gezeigt. (3) Die Automatik hielt „Aufgabenorientierte Methoden“ für ein Aufgabenblatt. (4) Der Wächter legt eine offene Meldung nicht doppelt an. (5) Google-Skript (wirkt erst nach dem Einspielen): In Moodle ersetzte Dateien überschreiben die vorhandene, statt als zweite Datei zu landen. Dazu in der KI-Zentrale: Montag- und Dienstagvormittag wird jede halbe Stunde abgeholt.
