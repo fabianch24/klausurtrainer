@@ -1,4 +1,4 @@
-// Wissensleiter (ab 6.07): 10 Stufen, 50:50-Joker, erste falsche Antwort beendet, unter Stufe 5 zählt es nicht, Bestwert, Lernstand unverändert.
+// Wissensleiter (ab 6.07): 10 Stufen, 50:50-Joker, erste falsche Antwort beendet, unter Stufe 5 zählt es nicht, Bestwert, richtige ändern den Lernstand nicht, die falsche kommt beim Wiederholen wieder.
 // Aufruf: node tests/leiter_test.js (Testseite auf Port 8770, siehe tests/start.sh)
 const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
@@ -45,6 +45,12 @@ async function richtig(p) { const s = await stufe(p); await p.click('.leiter-opt
     ok(/Ganz oben/.test(await p.textContent(k('leiter-ende'))), w + ': „Ganz oben!“');
     ok(await p.evaluate((pid) => JSON.parse(localStorage.getItem('kt-leiter'))[pid] === 10, pid), w + ': Bestwert gespeichert');
     ok(await p.evaluate((v) => JSON.stringify(window.__kt.S.prog.fragen) === v, vorher), w + ': Lernstand der Aufgaben unverändert');
+    // ab 7.32: die falsche Frage wird offen (Wiederholen), die Stufe bleibt
+    await p.click(k('leiter-nochmal')); await p.waitForSelector(k('leiter'));
+    const id = await p.evaluate(() => { const S = window.__kt.S, id = S.leiter.ids[0]; S.prog.fragen[id] = { n: 1, r: 1, l: 1, t: Date.now(), s: 1 }; return id; });
+    await p.click('.leiter-opt:not([data-r="1"]):not(.weg)'); await p.waitForSelector(k('leiter-ende'));
+    const e = await p.evaluate((id) => window.__kt.S.prog.fragen[id], id);
+    ok(e.l === 0 && e.s === 1 && e.n === 2, w + ': falsche Frage ist wieder offen, Stufe bleibt (' + JSON.stringify(e) + ')');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

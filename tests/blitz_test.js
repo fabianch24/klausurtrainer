@@ -1,4 +1,4 @@
-// Blitzrunde (ab 5.75): Start, Antworten, Strafe, Ende mit Bestwert und Fehlerliste, Lernstand unverändert.
+// Blitzrunde (ab 5.75): Start, Antworten, Strafe, Ende mit Bestwert und Fehlerliste; richtige ändern den Lernstand nicht, falsche kommen beim Wiederholen wieder.
 // Aufruf: node tests/blitz_test.js (Testseite auf Port 8770, siehe tests/start.sh)
 const chromium = require('playwright')[process.env.KT_BROWSER || 'chromium']; // KT_BROWSER=webkit: iPhone-Technik (tests/webkit.sh)
 const { ueberlauf } = require('./layout');
@@ -51,6 +51,13 @@ const wahrheit = (p) => p.evaluate(() => { const B = window.__kt.S.blitz; return
     await p.evaluate(() => { window.__kt.S.blitz.ende = Date.now() + 200; });
     await p.waitForSelector(k('spiel-stempel'), { timeout: 5000 });
     ok(/Blitzmerker/.test(await p.textContent(k('spiel-stempel'))) && await p.evaluate(() => !!window.__kt.S.profil.abz.blitz20), w + ': Stempel „Blitzmerker“ bei 20 Punkten');
+    // ab 7.32: falsch im Spiel wird offen (Wiederholen), die Stufe bleibt
+    await p.evaluate((pid) => { window.__kt.S.blitz = null; window.__kt.geh('blitz', { pid }); }, pid);
+    await p.click(k('blitz-los')); await p.waitForSelector(k('blitz-aussage'));
+    const id = await p.evaluate(() => { const S = window.__kt.S, id = S.blitz.pool[S.blitz.idx]; S.prog.fragen[id] = { n: 2, r: 2, l: 1, t: Date.now(), s: 2, w: 1 }; return id; });
+    await p.click(k((await wahrheit(p)) ? 'blitz-falsch' : 'blitz-wahr'));
+    const e = await p.evaluate((id) => window.__kt.S.prog.fragen[id], id);
+    ok(e.l === 0 && e.s === 2 && e.n === 3 && e.r === 2 && !e.w, w + ': falsche Aussage ist wieder offen, Stufe bleibt (' + JSON.stringify(e) + ')');
     ok(!fehler.length, w + ': keine Fehler auf der Seite' + (fehler.length ? ': ' + fehler.join(' | ') : ''));
     await ctx.close();
   }

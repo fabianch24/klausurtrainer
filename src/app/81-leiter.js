@@ -2,7 +2,7 @@
    Zehn Stufen, je eine Ankreuzaufgabe mit genau einer richtigen Antwort. Jede richtige Antwort bringt eine Stufe höher,
    die erste falsche beendet den Aufstieg. Einmal pro Runde hilft der 50:50-Joker (zwei falsche Antworten verschwinden).
    Erst ab Stufe 5 zählt der Aufstieg: Wer vorher scheitert, kommt auf 0 (XP gibt es trotzdem je geschaffter Stufe). Ein Spiel wie Blitzrunde und Sprint:
-   Der Lernstand bleibt, es gibt XP (eine je Stufe) und einen Bestwert je Prüfung (Browser und profil.rek „leiter-<prüfung>“). */
+   Richtige ändern den Lernstand nicht, die falsche kommt ab 7.32 beim Wiederholen wieder. Es gibt XP (eine je Stufe) und einen Bestwert je Prüfung (Browser und profil.rek „leiter-<prüfung>“). */
 const LEITER_STUFEN = 10, LEITER_SICHER = 5;
 S.leiter = null; // { pid, ids, stufe, wahl, joker, weg, vorbei, ergebnis, rekordAlt, rekord, xp, stempel, fehler }
 function leiterPool(p) {
@@ -33,7 +33,7 @@ function leiterWahl(i) {
   setTimeout(() => {
     if (S.leiter !== T) return;
     if (ok) { T.stufe++; T.wahl = null; T.weg = []; if (T.stufe >= LEITER_STUFEN) leiterEnde(true); else render(); }
-    else { T.fehler = T.ids[T.stufe]; leiterEnde(false); }
+    else { T.fehler = T.ids[T.stufe]; spielFehler(T.fehler); leiterEnde(false); }
   }, ok ? 650 : 1100);
 }
 function leiterEnde(geschafft) {
@@ -77,7 +77,7 @@ function viewLeiterStart(p) {
       h("p", { class: "leise" }, LEITER_STUFEN + " Stufen, je eine Frage. Jede richtige Antwort bringt dich eine Stufe höher, die erste falsche beendet den Aufstieg. Einmal hilft der 50:50-Joker."),
       h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "marker leer" }, mehrzahl(n, "Frage", "Fragen") + " im Topf"), rek ? h("span", { class: "marker" }, ic("krone"), "Bestwert Stufe " + rek) : null),
       knopf([ic("pokal"), "Aufsteigen"], () => leiterStart(p), "leiter-los", "gross breit", { disabled: n < LEITER_STUFEN }),
-      h("p", { class: "mini leise" }, "Ein Spiel: Dein Lernstand ändert sich nicht, du bekommst eine XP je Stufe.")),
+      h("p", { class: "mini leise" }, "Ein Spiel mit einer XP je Stufe. Eine falsche Frage aus gelernten Vorlesungen kommt beim Wiederholen wieder.")),
     fuss()];
 }
 function viewLeiterEnde(p, T) {
