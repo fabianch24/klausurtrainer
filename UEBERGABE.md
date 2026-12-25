@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.30 (25.12.): Gesamtprüfung nach 7.16–7.29 (alle Wege, gefüllter Stand, Handy/Tablet/PC, offline; nicht wiederholen). Falle: Anzeigen mit gefülltem Lernstand im Bild ansehen, der Überlauf-Test merkt gequetschten Text nicht.
 - 7.29 (25.12.): 7.28 gegen die Folien nachgelesen und korrigiert (nicht wiederholen). Falle: Signalwort nicht mechanisch streichen, „keinerlei“ verneint.
 - 7.28 (25.12.): Februar-Fragen auf erratbare Lösungen geprüft und ausgeglichen (`laenge.json`, neu `<kz>/aussagen.json`). Nicht wiederholen. Neue Fragen: eine falsche Antwort darf die längste sein, „immer/nur/ausschließlich“ nicht bloß in falschen, Mehrfachfragen mit 2 bis 4 richtigen.
 - 7.27 (25.12.): Fragen aus 7.21, 7.22, 7.24 gegen die Folien gelesen (nicht wiederholen). Bei neuen Mehrfachfragen die Zahl der richtigen Antworten mischen (2 bis 4).

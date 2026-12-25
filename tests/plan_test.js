@@ -106,6 +106,15 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     }, lauf.pid);
     ok(/0 von \d+ wiederholt/.test(t.vor) && +t.vor.match(/0 von (\d+) wiederholt/)[1] < 100, w + ': nur eine Portion Wiederholungen für heute (' + t.vor + ')');
     ok(!/wiederholt/.test(t.nach), w + ': Portion geschafft, keine Wiederholungen mehr offen (' + t.nach + ')');
+    // 7.30: lange Stände dürfen den Fachnamen nicht zusammenquetschen (stand Buchstabe für Buchstabe untereinander)
+    const eng = await p.evaluate((pid) => {
+      const S = window.__kt.S, alt = JSON.stringify(S.prog);
+      for (const E of window.__kt.pruefung(pid).module.flatMap((m) => S.einheiten[m])) for (const id of E.fragen) S.prog.fragen[id] = { n: 1, r: 1, l: 1, s: 1, t: Date.now() - 3 * 86400000 };
+      window.__kt.render();
+      const namen = [...document.querySelectorAll('.heute-fach')].map((e) => Math.round(e.getBoundingClientRect().height));
+      S.prog = JSON.parse(alt); window.__kt.render(); return namen;
+    }, lauf.pid);
+    ok(eng.length >= 2 && eng.every((x) => x < 30), w + ': Fachnamen unter „Heute“ stehen in einer Zeile (' + eng + ')');
     ok(/\d+ von \d+ Lektion/.test(t.end), w + ': im Endspurt bleiben offene Lektionen im Tagesplan (' + t.end + ')');
     // Lernkalender
     await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('statistik')); await p.waitForSelector(k('lernkalender'));

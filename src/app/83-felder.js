@@ -153,12 +153,12 @@ function leereFelder(teile) {
 function viewFelderStart(p) {
   const alle = felderSaetze(p), rek = felderRekorde()[p.id] || {};
   const karte = ([t, name, sub]) => { const n = alle.filter((x) => x.typ === t).length;
-    return h("button", { class: "aktion ft-start-karte", "data-k": "felder-" + t, onclick: () => felderStart(p, t) }, ic("ziel"), h("span", { class: "aktion-titel" }, name), h("span", { class: "aktion-sub" }, sub + " · " + n + " Sätze" + (rek[t] ? " · fehlerfrei bis jetzt " + rek[t] : ""))); };
+    return zeile({ ic: "ziel", t: name, sub: sub + " · " + n + " Sätze" + (rek[t] ? " · fehlerfrei bis jetzt " + rek[t] : ""), k: "felder-" + t, los: () => felderStart(p, t) }); };
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
     h("section", { class: "blatt stapel blitz-start " + fachKlasse(p) },
       h("div", { class: "blitz-logo" }, ic("ziel")), h("h1", null, "Feldermodell-Trainer"),
       h("p", { class: "leise" }, "In der Klausur analysierst du drei Sätze im topologischen Feldermodell. Hier ordnest du Bausteine den fünf Feldern zu: Vorfeld, linke Satzklammer, Mittelfeld, rechte Satzklammer, Nachfeld. Die Sätze werden schwerer, jede Lösung wird erklärt."),
-      h("div", { class: "stapel", style: "gap:8px;width:100%" }, FELD_TYPEN.map(karte)),
+      h("div", { class: "ft-start-liste" }, liste(FELD_TYPEN.map(karte))),
       h("div", { class: "stapel", style: "gap:6px;width:100%" }, h("span", { class: "label" }, "Wie in der Klausur"),
         knopf([ic("pokal"), "Probeaufgabe mit drei Sätzen"], () => felderStart(p, "probe"), "felder-probe", "gross breit"),
         h("p", { class: "mini leise" }, "Drei ganze Sätze, die du selbst zerlegst, ohne Rückmeldung. Am Ende siehst du die Lösung mit Erklärung." + (rek.probe ? " Bestwert: " + rek.probe + " % richtig." : ""))),
