@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.41 Genannte Begriffe erklärt (25.12.2026):** Drei Stellen, an denen die Zusammenfassung nur Namen nannte, sind jetzt erklärt: die vier Verstehensanforderungen (Literaturdidaktik V5, nach Rosebrock & Nix 2025), die drei Funktionen der Kinder- und Jugendliteratur (V8, nach Standke 2022) und die vier Öffnungsstufen (Bildungswissenschaften Sb1 V10, stand auf der Folie selbst).
+
 - **7.40 Spinners Aspekte an der Quelle geprüft (25.12.2026):** Erklärungen und Fragen mit Spinners Aufsatz von 2007 verglichen; sechs Karten berichtigt, in der Zusammenfassung steht jetzt, dass die Folie nur die Namen nennt.
 
 - **7.39 Zusammenfassungen decken die Fragen ab (25.12.2026):** Alle Vorlesungen der drei Februarklausuren wurden mit ihren Übungsfragen abgeglichen. Wissen, das abgefragt wurde, aber in der Zusammenfassung fehlte, steht jetzt knapp an der passenden Stelle (19 Vorlesungen, z. B. Spinners zehn Aspekte, Wochenplan und Freiarbeit, Edelstein, Shell-Jugendstudie).
