@@ -30,6 +30,7 @@ async function ordne(p, falsch) {
     ok(true, w + ': Knopf „Feldermodell-Trainer“ auf der Prüfungsseite');
     await p.click(k('felder-start')); await p.waitForSelector(k('felder-V2'));
     ok(!!(await p.$(k('felder-V1'))) && !!(await p.$(k('felder-VL'))) && !!(await p.$(k('felder-probe'))), w + ': V2, V1, VL und Probeaufgabe zur Wahl');
+    ok(await p.$eval(k('felder-V2'), (e) => e.classList.contains('zl-knopf') && getComputedStyle(e).borderTopWidth === '0px'), w + ': die Wahl sieht aus wie die übrigen Listen');
     await layout(p, w + ': Startseite');
     // Training V2: erster Satz, ein Fehlgriff, dann richtig
     await p.click(k('felder-V2')); await p.waitForSelector(k('felder-tafel'));

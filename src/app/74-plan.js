@@ -94,7 +94,8 @@ function planKarte(p) {
   reifeMeilenstein(p, k.reife); // ab 5.85
   reifeMerken(p, k.reife); // ab 6.10
   const next = naechsteLektion(p);
-  const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? "Pensum für heute geschafft" : "Dein Plan bis zur Klausur";
+  const wdh = wdhHeute(p, k), wdhOffen = wdh.hat < wdh.soll; // dieselbe Portion wie unter „Heute“ auf der Startseite
+  const titel = k.phase === "endspurt" ? "Endspurt" : k.phase === "festigen" ? "Alles gelernt, jetzt festigen" : k.geschafft ? (wdhOffen ? "Lektionen geschafft, noch wiederholen" : "Pensum für heute geschafft") : "Dein Plan bis zur Klausur";
   const lektionen = k.phase === "lernen" || (k.phase === "endspurt" && k.offen > 0 && k.tage > 0); // heute sind Lektionen dran
   const text = k.phase === "endspurt"
     ? (k.tage === 0 ? "Heute ist die Klausur. Viel Erfolg!" : k.offen ? "Noch " + mehrzahl(k.offen, "Lektion", "Lektionen") + " offen: heute " + k.proTag + ", dazu wiederholen und eine Probeklausur." : "Jetzt nur noch wiederholen und eine Probeklausur schreiben.")
@@ -102,7 +103,7 @@ function planKarte(p) {
     : mehrzahl(k.offen, "Lektion", "Lektionen") + " offen. Mit " + mehrzahl(k.proTag, "Lektion", "Lektionen") + " am Tag bist du " + (k.tage - planPuffer() === 1 ? "morgen" : planPuffer() + " Tage vorher") + " durch.";
   const knoepfe = [];
   if (lektionen && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
-  if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length ? " zweit" : "")));
+  if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length && !(k.geschafft && wdhOffen) ? " zweit" : "")));
   if (k.st.faellig && stimmeKannVorlesen()) knoepfe.push(faelligAnhoerenKnopf(p, k.st)); // ab 6.05
   if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
   return h("section", { class: "blatt kplan " + fachKlasse(p), "data-k": "plan" },
@@ -110,9 +111,10 @@ function planKarte(p) {
       h("div", { class: "stapel dehn", style: "gap:3px;flex:1;min-width:0" },
         h("span", { class: "label" }, "Klausurreife · " + (k.tage === 0 ? "heute" : k.tage === 1 ? "morgen" : "noch " + k.tage + " Tage")),
         h("strong", null, titel), h("span", { class: "klein leise" }, text))),
-    lektionen ? h("div", { class: "kplan-heute", "aria-label": "Heute " + k.heuteFertig + " von " + k.proTag + " Lektionen" },
-      Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })),
-      h("span", { class: "mini leise" }, "Heute " + Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag)) : null,
+    lektionen || wdh.soll ? h("div", { class: "kplan-heute" },
+      lektionen ? Array.from({ length: Math.min(k.proTag, 12) }, (_, i) => h("i", { class: i < k.heuteFertig ? "an" : "" })) : null,
+      h("span", { class: "mini leise" }, "Heute " + [lektionen ? Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag + (k.proTag === 1 ? " Lektion" : " Lektionen") : null,
+        wdh.soll ? wdh.hat + " von " + wdh.soll + " wiederholt" : null].filter(Boolean).join(" · "))) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
     vorschauZeile(p), // ab 6.00
     reifeVerlauf(p), // ab 6.10
@@ -351,7 +353,7 @@ function wissenKarte(p) {
     h("div", { class: "wk-saeulen" }, mids.map((mid) => { const w = werte.filter((x) => x.E.mid === mid);
       return h("div", { class: "wk-gruppe", style: "flex-grow:" + w.length, role: "list", "aria-label": mehrTeile ? code(mid) : "Vorlesungen" },
         mehrTeile ? h("span", { class: "mini leise wk-teil" }, code(mid)) : null, h("div", { class: "wk-reihe" }, w.map(saeule))); })),
-    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten gelernt: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + Math.round(schwach.st.anteil * 100) + " %).") : null,
+    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten gelernt: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + Math.round(schwach.st.anteil * 100) + "\u00a0%).") : null,
     werte.some((x) => x.st.ok > x.st.fest) ? h("p", { class: "mini leise", style: "margin:0", "data-k": "wk-legende" }, "Blass: erst an einem Tag richtig. Kräftig: an zwei Tagen, sitzt.") : null);
 }
 
@@ -362,7 +364,8 @@ function faelligVorschau(p, tage = 7) {
   const zaehle = (tag) => { const i = Math.max(0, tag - heute); if (i < tage) n[i]++; };
   for (const E of einheitenVon(p)) {
     for (const id of ungemeldet(E.karten)) { const e = S.prog.karten[id]; if (gelernt(e)) zaehle(faelligAb(e.t, ABSTAND_KARTEN[Math.min(e.s, 6)], id)); }
-    for (const id of ungemeldet([...E.fragen, ...E.aussagen])) { const e = S.prog.fragen[id]; if (frageSicher(e)) zaehle(faelligAb(e.t, ABSTAND_FRAGEN[Math.min(folgeF(e), 5)], id)); }
+    // Wackelnde sind sofort fällig, damit „heute“ zur Zahl auf „Wiederholen“ passt
+    for (const id of ungemeldet([...E.fragen, ...E.aussagen])) { const e = S.prog.fragen[id]; if (frageSicher(e)) zaehle(faelligAb(e.t, ABSTAND_FRAGEN[Math.min(folgeF(e), 5)], id)); else if (frageOffen(e)) zaehle(heute); }
   }
   return n;
 }
