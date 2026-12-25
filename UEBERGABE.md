@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.37 (25.12.): Tempo am Handy gemessen (nicht wiederholen; Werte in Aenderungen.md). Offline-Hilfe wartet bei der Seite nur noch 1,5 s aufs Netz (Lerndaten weiter 6 s); `tagNr`/`keyZuMs` und die Suchschreibweisen werden gemerkt.
 - 7.36 (25.12.): KI-Chat geprüft (Suche, Folienverweise, Feldermodell-Regeln in kern.mjs; Details Aenderungen.md). Prüfweg ohne App-Kontingent: Kern lokal mit `nurAuftrag` und nachgestelltem `pruefeToken` laufen lassen, Antworten mit ki_frage. Gratis-Modelle erfinden Listen, wenn die Folie fehlt: zuerst die Suche prüfen. Nicht wiederholen.
 - 7.35 (25.12.): Probeklausuren nehmen zuerst neue Fragen (`frischZuerst` in 50-lektion.js, Verlauf-Feld `ids`, `verlaufKappen`); FD1 16 Mehrfachfragen und 36 Aussagen ergänzt. Januar: neue Vorlesungen FD1 brauchen je etwa 5 Mehrfachfragen und 13 Aussagen.
 - 7.34 (25.12.): Lernstand sicher (ohne Netz, zwei Geräte, voller Speicher; `tests/sicherung_test.js`, nicht wiederholen). Online wird nur nach gelesenem Stand und mit `merge` geschrieben (neue Felder nie durch Weglassen löschen, sondern mit Zeit oder `weg`). `ls` hat einen Überlauf in IndexedDB (kt-ueberlauf), für Schlüssellisten `ls.keys()`. Offen für Fabian: siehe „Offen“.

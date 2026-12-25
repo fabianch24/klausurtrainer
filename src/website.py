@@ -31,7 +31,7 @@ HEADERS = """/*
   Cache-Control: no-cache
 """
 # Offline-Hilfe (Service Worker). Online gilt immer der neueste Stand: Seite und Lerndaten kommen zuerst aus dem Netz,
-# der Speicher springt nur ein, wenn das Netz fehlt oder länger als 6 Sekunden braucht. KI, Anmeldung und Datenbank laufen
+# der Speicher springt nur ein, wenn das Netz fehlt oder zu lange braucht (Seite: 1,5 Sekunden, Lerndaten: 6 Sekunden). KI, Anmeldung und Datenbank laufen
 # nie über diesen Speicher (andere Adressen oder /.netlify/). Jede neue Version (anderer Inhalt) ersetzt den alten Speicher.
 SW = """// Offline-Hilfe des Klausurtrainers, erzeugt von src/website.py. Version __V__
 const SPEICHER = "kt-__V__", VORAB = __LISTE__;
@@ -45,7 +45,8 @@ self.addEventListener("fetch", (e) => {
   if (u.pathname.startsWith("/firebase/") || u.pathname.startsWith("/pdfjs/") || /[.](png|woff2)$/.test(u.pathname)) { e.respondWith(caches.match(r).then((x) => x || fetch(r).then((a) => merke(r, a)))); return; }
   const netz = fetch(r).then((a) => merke(r, a));
   e.waitUntil(netz.catch(() => null));
-  const frist = new Promise((ok) => setTimeout(ok, 6000)).then(() => ausSpeicher(r));
+  // Seite: nur kurz warten, sonst bleibt der Start bei hängendem Netz weiß. Die Antwort aus dem Netz wird trotzdem gemerkt.
+  const frist = new Promise((ok) => setTimeout(ok, r.mode === "navigate" ? 1500 : 6000)).then(() => ausSpeicher(r));
   e.respondWith(Promise.race([netz.catch(() => null), frist]).then((x) => x || netz.catch(() => ausSpeicher(r)).then((y) => y || Response.error())));
 });
 """
