@@ -79,6 +79,49 @@
    "mehrfach": true,
    "erklaerung": "Genannt werden außerdem der „Klassikersturz“ der 1968er und feministische sowie interkulturelle Forderungen.",
    "folie": 4
+  },
+  {
+   "id": "fd1-v10-mc04",
+   "vl": 10,
+   "stufe": 1,
+   "frage": "In welchen Hinsichten sind Deutsch-Lerngruppen laut Vorlesung unter anderem vielfältig?",
+   "antworten": [
+    "Sprachen und kulturelle Prägungen",
+    "einheitliches Vorwissen durch denselben Lehrplan",
+    "körperliche und geistige Lernvoraussetzungen",
+    "Geschlechter und geschlechtsbezogene Orientierungen",
+    "sozioökonomischer Status"
+   ],
+   "richtig": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Vorlesung nennt Sprache und Kultur, Lernvoraussetzungen, Geschlecht und geschlechtsbezogene Orientierung sowie den sozioökonomischen Status.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v10-mc05",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Kritik an Kinder- und Jugendliteratur gehört zur machtkritischen Sicht (Schulze 2023)?",
+   "antworten": [
+    "Kinderbücher zeigen zu viele Figuren aus der Arbeiterklasse.",
+    "Behinderungen und chronische Krankheiten bleiben oft unsichtbar.",
+    "Bücher sind zu leicht lesbar, um Vielfalt darzustellen.",
+    "Armut wird kulturalisiert, individualisiert oder moralisiert.",
+    "Nicht-weiße Figuren werden exotisiert."
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Kritisiert werden zwei Dinge: dass benachteiligte Gruppen fehlen und dass sie abwertend oder stereotyp dargestellt werden.",
+   "folie": 6
   }
  ],
  "aussagen": [
@@ -89,6 +132,38 @@
    "wahr": false,
    "erklaerung": "Er ist keine Lösung für sehr schwache oder sehr starke Leser.",
    "folie": 19
+  },
+  {
+   "id": "fd1-v10-za02",
+   "vl": 10,
+   "text": "Intersektionale Kritik betrachtet, wie mehrere Formen der Benachteiligung zusammenwirken.",
+   "wahr": true,
+   "erklaerung": "Genannt werden race, class, gender und body.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v10-za03",
+   "vl": 10,
+   "text": "Das Inklusionsparadigma entstand schon im 19. Jahrhundert mit den Arbeiterbildungsvereinen.",
+   "wahr": false,
+   "erklaerung": "Es prägt die Bildungspolitik im 21. Jahrhundert.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za04",
+   "vl": 10,
+   "text": "Vielfalt in Deutsch-Lerngruppen betrifft laut Vorlesung nur die Herkunftssprachen.",
+   "wahr": false,
+   "erklaerung": "Genannt werden auch Lernvoraussetzungen, Geschlecht und sozioökonomischer Status.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v10-za05",
+   "vl": 10,
+   "text": "Ein machtkritischer Ansatz kann Kinder befähigen, mit problematischen Texten kritisch umzugehen.",
+   "wahr": true,
+   "erklaerung": "Die Vorlesung stellt dies neben das Aussortieren und Suchen besserer Beispiele.",
+   "folie": 9
   }
  ]
 }

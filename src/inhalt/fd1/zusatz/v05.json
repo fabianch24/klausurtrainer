@@ -98,7 +98,81 @@
    "mehrfach": true,
    "erklaerung": "Die Lehrkräfte mussten das Programm sehr genau umsetzen. Es war ein echter Längsschnitt mit 2310 Kindern, und die Interventionsgruppe lag 16 Prozentpunkte höher.",
    "folie": 18
+  },
+  {
+   "id": "fd1-v5-mc04",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Befunde zu Lesestrategietrainings nennt die Vorlesung?",
+   "antworten": [
+    "Trainings wirken nur bei besonders starken Lesenden.",
+    "In kontrollierten Studien zeigten sich positive Effekte auf das Leseverstehen.",
+    "Wer viele Strategien kennt, wendet sie auch von selbst sicher an.",
+    "Strategien lassen sich sowohl mit schwachen als auch mit durchschnittlichen Lesenden trainieren.",
+    "Bei PISA 2018 war das Strategiewissen deutscher Schülerinnen und Schüler sehr hoch, das Textverstehen nur durchschnittlich."
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Trainings können wirken. Dass viel Strategiewissen nicht automatisch zu gutem Verstehen führt, zeigt aber das PISA-Ergebnis von 2018.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v5-mc05",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Was zeigt das Experiment von Bransford und Johnson (1972)?",
+   "antworten": [
+    "Wer das Thema vorher kennt, versteht und behält den Text deutlich besser.",
+    "Ein Text aus einfachen Sätzen wird auch ohne Thema gut verstanden.",
+    "Das Thema erst nach dem Lesen zu nennen, half nicht.",
+    "Das Thema hilft gleich gut, egal ob man es vorher oder nachher erfährt.",
+    "Ohne Thema wurde im Schnitt fast die volle Punktzahl erreicht."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Gruppe mit Thema vorher erreichte im Schnitt 4,50 von 7 Punkten, ohne Thema 2,29 und mit Thema danach 2,12. Verstehen ist Konstruktion und braucht Vorwissen.",
+   "folie": 9
   }
  ],
- "aussagen": []
+ "aussagen": [
+  {
+   "id": "fd1-v5-za01",
+   "vl": 5,
+   "text": "Ohne Angabe des Themas kann ein Text aus lauter verständlichen Sätzen kaum verständlich sein.",
+   "wahr": true,
+   "erklaerung": "Der Text von Bransford und Johnson zeigt, dass Verstehen Vorwissen braucht.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v5-za02",
+   "vl": 5,
+   "text": "Willingham und Lovette halten Strategietrainings für den wichtigsten Weg zu dauerhaft besserem Verstehen.",
+   "wahr": false,
+   "erklaerung": "Sie setzen auf gezielte und vernetzte Wissensvermittlung.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-za03",
+   "vl": 5,
+   "text": "Die Studie von Grissmer und anderen begleitete über 2000 Schülerinnen und Schüler über mehrere Jahre.",
+   "wahr": true,
+   "erklaerung": "Es war eine Längsschnittstudie mit 2310 Kindern an neun Schulen.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-za04",
+   "vl": 5,
+   "text": "Nach Sander und Rosebrock entscheidet allein die sprachliche Oberfläche darüber, wie schwer ein Text ist.",
+   "wahr": false,
+   "erklaerung": "Dazu kommen Kohärenz, Superstrukturen, Darstellungsabsichten und subjektive Zugänglichkeit.",
+   "folie": 20
+  }
+ ]
 }

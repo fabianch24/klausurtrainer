@@ -96,7 +96,82 @@
    "mehrfach": true,
    "erklaerung": "Erzählkreise unterstützen den Erwerb wahrscheinlich nicht, weil Leistungssituation und Mitteilungsbedürfnis im Konflikt stehen. Merkmale guten Erzählens sollen die Kinder selbst erforschen statt sie als Regelliste zu lernen.",
    "folie": "14–15"
+  },
+  {
+   "id": "fd1-v9-mc04",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Was trifft auf das Dortmunder Beobachtungsinstrument DOBINE zu?",
+   "antworten": [
+    "Das Kind schreibt zu Hause ein Märchen, das benotet wird.",
+    "Es ist für Kinder von 4 bis 7 Jahren gedacht.",
+    "Beurteilt wird nur die Rechtschreibung der Erzählung.",
+    "Das Kind erzählt von einem zuvor nachgestellten Vorfall.",
+    "Die Erzählung wird auf Video aufgenommen und ausgewertet."
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Lehrkraft war beim Vorfall nicht dabei, das Kind erzählt ihr also etwas Neues. Analysiert wird globalstrukturell, globalsemantisch und globalformal.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-mc05",
+   "vl": 9,
+   "stufe": 1,
+   "frage": "Was gilt für „Erzählen“ im engeren, fachsprachlichen Sinn (nach Ehlich 1980)?",
+   "antworten": [
+    "Wiedergegeben wird ein vergangenes oder erfundenes Ereignis.",
+    "Jedes Berichten und Erklären zählt dazu.",
+    "Das Ereignis ist erzählwürdig, etwa weil etwas Ungewöhnliches passiert.",
+    "Erzählungen sind immer erfunden.",
+    "Erzählt werden kann mündlich oder schriftlich."
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Im Alltag heißt auch Berichten oder Erklären „erzählen“. Fachsprachlich braucht es ein erzählwürdiges Ereignis, das faktual oder fiktional sein kann.",
+   "folie": 4
   }
  ],
- "aussagen": []
+ "aussagen": [
+  {
+   "id": "fd1-v9-za01",
+   "vl": 9,
+   "text": "Fachsprachlich ist jede Wegbeschreibung eine Erzählung.",
+   "wahr": false,
+   "erklaerung": "Eine Erzählung gibt ein vergangenes oder erfundenes erzählwürdiges Ereignis wieder.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v9-za02",
+   "vl": 9,
+   "text": "Bis zum Ende der Grundschulzeit ist das mündliche Erzählen dem schriftlichen noch deutlich voraus.",
+   "wahr": true,
+   "erklaerung": "Das hält die Vorlesung trotz wachsender Gestaltung fest.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v9-za03",
+   "vl": 9,
+   "text": "Erwachsene können die Erzählentwicklung durch Scaffolding stützen.",
+   "wahr": true,
+   "erklaerung": "Scaffolding führt auf dem Weg zum gemeinsamen Erzählen.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v9-za04",
+   "vl": 9,
+   "text": "Bei DOBINE stellt die eigene Lehrkraft den Vorfall nach, während das Kind zusieht.",
+   "wahr": false,
+   "erklaerung": "Zwei Untersuchungsleitungen stellen ihn ohne die Lehrkraft nach.",
+   "folie": 13
+  }
+ ]
 }

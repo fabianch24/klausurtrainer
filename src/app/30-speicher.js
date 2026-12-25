@@ -37,7 +37,7 @@ function mergeProg(a, b) {
     if (seen.has(k) || (out.vreset[v.p || "bwa"] || 0) >= (v.ts || 0)) continue;
     seen.add(k); out.verlauf.push(v);
   }
-  out.verlauf = out.verlauf.slice(0, 60);
+  out.verlauf = verlaufKappen(out.verlauf);
   for (const src of [a, b]) for (const [id, m] of Object.entries(src.meldungen || {})) { const x = out.meldungen[id]; if (m && (!x || (m.t || 0) > (x.t || 0))) out.meldungen[id] = m; }
   return out;
 }

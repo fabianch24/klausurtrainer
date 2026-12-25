@@ -188,7 +188,7 @@ function lektionBuchen(L) {
   if (L.versuche) buche(0, { z: lernSekunden(jetzt() - L.start) }); // Lernzeit (ab 5.81)
   if (L.versuche) {
     S.prog.verlauf.unshift({ ts: jetzt(), datum: datumLang(jetzt()), p: L.pid, titel: L.titel, modus: L.art, r: L.richtig, n: L.versuche, xp: L.xp });
-    S.prog.verlauf = S.prog.verlauf.slice(0, 60);
+    S.prog.verlauf = verlaufKappen(S.prog.verlauf);
   }
   const stempel = sammleStempel();
   speichern([...L.mods], L.versuche > 0, true);
@@ -277,16 +277,27 @@ const teileVon = (id) => (istGruppe(id) ? id.slice(2).split(",") : [id]);
 const falscheTeile = (it) => (!istGruppe(it.id) ? (itemRichtig(it) ? [] : [it.id]) : teileVon(it.id).filter((x, i) => !it.sel.length || it.sel.includes(i) !== S.items[x].d.wahr));
 const klausurSoll = (p) => (p.klausur ? (p.klausur.teile || p.klausur.abschnitte).reduce((a, t) => a + (t.anzahl || t.fragen + t.gruppen), 0) : 20);
 const abschnittVon = (p, id) => { const x = S.items[teileVon(id)[0]]; return (p.klausur && p.klausur.abschnitte || []).find((a) => a.modul === x.mid && a.vl.includes(Number(x.d.vl))) || null; };
+// Ab 7.35: Probeklausuren merken sich im Testverlauf ihre Fragen (ids). Die nächste nimmt zuerst noch nie gestellte, dann die am längsten zurückliegenden.
+const klausurGestellt = () => { const alt = {}; for (const v of S.prog.verlauf) for (const id of v.ids || []) alt[id] = Math.max(alt[id] || 0, v.ts || 0); return alt; };
+// Frische zuerst, innerhalb dessen gleichmäßig über die Vorlesungen (jede nach der Größe ihres Fragenbestands)
+function frischZuerst(liste, alt) {
+  const je = {}, platz = new Map();
+  for (const q of shuffle(liste)) (je[q.vl] = je[q.vl] || []).push(q);
+  for (const l of Object.values(je)) l.forEach((q, i) => platz.set(q, (i + Math.random()) / l.length));
+  return liste.slice().sort((x, y) => (alt[x.id] || 0) - (alt[y.id] || 0) || platz.get(x) - platz.get(y));
+}
 function abschnittIds(a) { // Fragen eines Bereichs, dann Gruppen aus bis zu vier Aussagen derselben Vorlesung (mit richtigen und falschen)
   const m = S.module[a.modul]; if (!m) return [];
   const drin = (q) => a.vl.includes(Number(q.vl)) && !gemeldet(q.id);
   // ab 7.14: a.mehrfach = so viele davon mit mehreren richtigen Antworten
-  const misch = shuffle(m.fragen.filter(drin)), viele = misch.filter((q) => q.mehrfach).slice(0, a.mehrfach || 0);
+  const alt = klausurGestellt(), misch = frischZuerst(m.fragen.filter(drin), alt), viele = misch.filter((q) => q.mehrfach).slice(0, a.mehrfach || 0);
   const rest = misch.filter((q) => !viele.includes(q) && (!a.mehrfach || !q.mehrfach));
   const ids = shuffle(viele.concat(rest.slice(0, a.fragen - viele.length))).map((q) => q.id), alle = m.aussagen.filter(drin);
-  for (const vl of shuffle(a.vl.slice())) {
+  // Vorlesungen, deren Aussagen noch am wenigsten dran waren, bekommen die Gruppe
+  const dran = (vl) => { const l = alle.filter((x) => Number(x.vl) === vl); return l.filter((x) => alt[x.id]).length / (l.length || 1); };
+  for (const vl of shuffle(a.vl.slice()).sort((x, y) => dran(x) - dran(y))) {
     if (ids.length >= a.fragen + a.gruppen) break;
-    const s = shuffle(alle.filter((x) => Number(x.vl) === vl)), wahr = s.find((x) => x.wahr), falsch = s.find((x) => !x.wahr);
+    const s = frischZuerst(alle.filter((x) => Number(x.vl) === vl), alt), wahr = s.find((x) => x.wahr), falsch = s.find((x) => !x.wahr);
     if (s.length < 3 || !wahr) continue;
     const vier = [wahr, ...(falsch ? [falsch] : [])];
     vier.push(...s.filter((x) => !vier.includes(x)).slice(0, 4 - vier.length));
@@ -300,7 +311,8 @@ function klausurIds(p) {
   let ids = [];
   for (const t of p.klausur.teile) {
     const m = S.module[t.modul]; if (!m) continue;
-    ids = ids.concat(shuffle(m.fragen.filter((q) => (!p.klausur.nurEinfach || !q.mehrfach) && !gemeldet(q.id)).map((q) => q.id)).slice(0, t.anzahl));
+    const frisch = frischZuerst(m.fragen.filter((q) => (!p.klausur.nurEinfach || !q.mehrfach) && !gemeldet(q.id)), klausurGestellt()).slice(0, t.anzahl);
+    ids = ids.concat(shuffle(frisch).map((q) => q.id));
   }
   return ids;
 }
@@ -345,8 +357,8 @@ function klausurAbgeben() {
   buche(xp, { e: 1, f: r, z: lernSekunden(t - K.start, 120) });
   if (K.echt) S.profil.rek.klausur = Math.max(S.profil.rek.klausur || 0, proz(r, n));
   const quest = questPruefen();
-  S.prog.verlauf.unshift({ ts: t, datum: datumLang(t), p: K.pid, titel: K.titel, modus: "klausur", r, n, g, xp, vl: testWiederholen(K.items) });
-  S.prog.verlauf = S.prog.verlauf.slice(0, 60);
+  S.prog.verlauf.unshift({ ts: t, datum: datumLang(t), p: K.pid, titel: K.titel, modus: "klausur", r, n, g, xp, vl: testWiederholen(K.items), ...(K.echt ? { ids: K.items.flatMap((it) => teileVon(it.id)) } : {}) });
+  S.prog.verlauf = verlaufKappen(S.prog.verlauf);
   const stempel = sammleStempel();
   speichern([...mods], true, true);
   S.ergebnis = { art: "klausur", pid: K.pid, titel: K.titel, items: K.items, r, g, n, xp: xp + (quest ? XP.quest : 0), dauer: t - K.start, vorher, nachher: lage(), stempel, quest, offen: {}, nurFehler: false };

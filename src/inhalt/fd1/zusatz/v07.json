@@ -80,6 +80,47 @@
    "mehrfach": true,
    "erklaerung": "Freudenberg knüpft an Kunstverständnisse der Abweichung an (Šklovskij, Rosa), nicht an Lesemodelle, und will Irritation gerade nicht glätten.",
    "folie": 12
+  },
+  {
+   "id": "fd1-v7-mc04",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Welche Aussagen zum Fiktionsverstehen nach König (2020) treffen zu?",
+   "antworten": [
+    "Es handelt sich um einen standardisierten Test mit Normwerten.",
+    "Die Kinder werden auch gefragt, woran sie etwas gemerkt haben.",
+    "Die Kinder sollen die zehn Aspekte Spinners auswendig nennen.",
+    "Intradiegetisch wird zum Beispiel gefragt, ob eine Figur die Geschichte erfunden hat.",
+    "Paratextuell geht es um Hinweise, die man schon beim Buch selbst findet."
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Königs Verfahren ist informell: Gespräche mit Nachfragen zur Fiktion innerhalb der Geschichte, außerhalb davon und am Buch.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-mc05",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie verortet die Vorlesung die Positionen von Spinner und Freudenberg?",
+   "antworten": [
+    "Spinner versucht, zwischen zwei alten, rivalisierenden Orientierungen Brücken zu bauen.",
+    "Freudenberg will Spinners Aspekte in ein messbares Stufenmodell überführen.",
+    "Freudenberg wendet sich klar gegen das Kompetenzdenken.",
+    "Spinner lehnt jede Förderung literarischen Verstehens in der Grundschule ab.",
+    "Beide übernehmen die Modelle der Lesekompetenz unverändert."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Spinner vermittelt zwischen einer aufklärerischen und einer romantischen Orientierung. Freudenberg setzt gegen das Kompetenzparadigma die Irritationsbereitschaft.",
+   "folie": 5
   }
  ],
  "aussagen": [
@@ -90,6 +131,38 @@
    "wahr": true,
    "erklaerung": "Das Symbolsystem sind dagegen die Texte und Medien selbst.",
    "folie": 14
+  },
+  {
+   "id": "fd1-v7-za02",
+   "vl": 7,
+   "text": "Die Frage „Von wem stammt denn die Geschichte?“ zielt auf Wissen rund um das Buch.",
+   "wahr": true,
+   "erklaerung": "Sie gehört bei König zur paratextuellen Fiktionswahrnehmung.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-za03",
+   "vl": 7,
+   "text": "Freudenberg möchte, dass Texte Kindern möglichst wenig Widerstand bieten.",
+   "wahr": false,
+   "erklaerung": "Literatur soll irritieren können.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v7-za04",
+   "vl": 7,
+   "text": "Freudenberg gilt in der Vorlesung als Verfechterin des Kompetenzparadigmas.",
+   "wahr": false,
+   "erklaerung": "Sie stellt sich eindeutig dagegen.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v7-za05",
+   "vl": 7,
+   "text": "Vorstellungen zu entwickeln, spielt nach Spinner für das literarische Verstehen keine Rolle.",
+   "wahr": false,
+   "erklaerung": "Literarisches Verstehen setzt Vorstellungsbildung voraus.",
+   "folie": 6
   }
  ]
 }

@@ -118,6 +118,48 @@
    "mehrfach": true,
    "erklaerung": "Der Wortlesetest prüft die Worterkennung, die mündliche Silbentrennung die Silbenerkennung. Textverstehen prüft der Textabschnitt mit Fragen.",
    "folie": 15
+  },
+  {
+   "id": "fd1-v3-mc04",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Welche Zuordnungen von Problem und Förderverfahren nennt die Vorlesung?",
+   "antworten": [
+    "Silbenlesen: Antolin",
+    "phonologische Bewusstheit: Würzburger Sprachtraining",
+    "Buchstaben-Laut-Zuordnung: Salzburger Lese-Screening",
+    "Buchstaben-Laut-Zuordnung: Lautarium",
+    "Silbenlesen: PotsBlitz"
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Gefördert wird passend zum diagnostizierten Problem. Antolin gehört zu den Vielleseverfahren, das Salzburger Lese-Screening ist ein Test und keine Förderung.",
+   "folie": 19
+  },
+  {
+   "id": "fd1-v3-mc05",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Was zeigen die Daten zur Blicksteuerung (Rayner und andere 2006) von der 1. Klasse bis zum Erwachsenenalter?",
+   "antworten": [
+    "Die Fixationen werden im Durchschnitt kürzer.",
+    "Die Zahl der Fixationen bleibt gleich, nur ihre Dauer ändert sich.",
+    "Für 100 Wörter sind weniger Fixationen nötig.",
+    "Ab der 2. Klasse treten keine Regressionen mehr auf.",
+    "Erwachsene springen seltener zurück als Kinder der 1. Klasse."
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Fixationsdauer sinkt von 355 auf 233 Millisekunden, die Fixationen je 100 Wörter von 191 auf 94 und der Anteil der Regressionen von 28 auf 14 Prozent.",
+   "folie": 12
   }
  ],
  "aussagen": [
@@ -128,6 +170,38 @@
    "wahr": false,
    "erklaerung": "Sie profitieren kaum. Lautleseverfahren helfen mehr.",
    "folie": 30
+  },
+  {
+   "id": "fd1-v3-za02",
+   "vl": 3,
+   "text": "Das Würzburger Sprachtraining fördert die phonologische Bewusstheit.",
+   "wahr": true,
+   "erklaerung": "So nennt es die Vorlesung als passendes Förderverfahren.",
+   "folie": 19
+  },
+  {
+   "id": "fd1-v3-za03",
+   "vl": 3,
+   "text": "Häufige Rücksprünge im Text sind ein Merkmal besonders flüssiger Leserinnen und Leser.",
+   "wahr": false,
+   "erklaerung": "Häufige Regressionen zeigen sich bei Leseanfängern und schwachen Lesern.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v3-za04",
+   "vl": 3,
+   "text": "Ein Wortlesetest wie der WLT prüft die Worterkennung.",
+   "wahr": true,
+   "erklaerung": "Die Übersicht der Diagnoseverfahren ordnet den WLT der Worterkennung zu.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v3-za05",
+   "vl": 3,
+   "text": "Die Aufgabe „Pseudowörter nachsprechen“ prüft vor allem das Textverstehen.",
+   "wahr": false,
+   "erklaerung": "Sie prüft das phonologische Rekodieren.",
+   "folie": 15
   }
  ]
 }

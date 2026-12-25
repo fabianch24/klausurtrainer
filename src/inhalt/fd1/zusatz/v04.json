@@ -118,6 +118,47 @@
    "mehrfach": true,
    "erklaerung": "Lesbarkeit meint nur die sprachliche Oberfläche. Deutungsoffenheit betrifft die Verständnisebene. Der Lesbarkeitsindex (LIX) erfasst davon nur Wort- und Satzlänge.",
    "folie": 21
+  },
+  {
+   "id": "fd1-v4-mc04",
+   "vl": 4,
+   "stufe": 1,
+   "frage": "Welche Verfahren zur Diagnose der Leseflüssigkeit nennt die Vorlesung?",
+   "antworten": [
+    "standardisierte Tests wie das Salzburger Lese-Screening (SLS)",
+    "den Lesbarkeitsindex LIX",
+    "das informelle Lautleseprotokoll",
+    "das Lesetheater",
+    "das Tandemlesen"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Diagnostiziert wird mit dem SLS oder dem Lautleseprotokoll. Der LIX misst die Lesbarkeit von Texten, Lesetheater und Tandemlesen sind Lautleseverfahren zur Förderung.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v4-mc05",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Welche Wege nennt die Vorlesung, um in heterogenen Lerngruppen passende Texte vorzulegen?",
+   "antworten": [
+    "allen Kindern denselben Text in gleicher Fassung geben",
+    "passende Texte gezielt auswählen oder erzeugen",
+    "schwächeren Kindern ganz auf Texte verzichten lassen",
+    "bestehende Texte vereinfachen",
+    "den Wortschatz eines Textes vorentlasten"
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Ziel sind Texte, die flüssig lesbar sind und trotzdem genug Neues bieten: durch Auswahl oder Erzeugen, Vereinfachen oder lexikalisches Vorentlasten.",
+   "folie": 28
   }
  ],
  "aussagen": [
@@ -128,6 +169,38 @@
    "wahr": true,
    "erklaerung": "Nach Palincsar und Brown (1984).",
    "folie": 32
+  },
+  {
+   "id": "fd1-v4-za02",
+   "vl": 4,
+   "text": "Zur Leseflüssigkeit gehören nur Geschwindigkeit und Genauigkeit, die Betonung nicht.",
+   "wahr": false,
+   "erklaerung": "Auch die Prosodie, also sinngebende Betonung, gehört dazu.",
+   "folie": 3
+  },
+  {
+   "id": "fd1-v4-za03",
+   "vl": 4,
+   "text": "Fehlen Probleme auf der basalen Ebene, hängt Leseflüssigkeit eng mit dem Wachsen des Sichtwortschatzes zusammen.",
+   "wahr": true,
+   "erklaerung": "Dazu kommen worterkennendes Lesen und Sprachkenntnisse für das Satzverstehen.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v4-za04",
+   "vl": 4,
+   "text": "Die Lesbarkeit eines Textes beschreibt, wie schwer seine Deutung ist.",
+   "wahr": false,
+   "erklaerung": "Lesbarkeit meint nur Merkmale der sprachlichen Oberfläche, die flüssiges Lesen erleichtern oder erschweren.",
+   "folie": 21
+  },
+  {
+   "id": "fd1-v4-za05",
+   "vl": 4,
+   "text": "Das Lesetheater gehört zu den Lautleseverfahren.",
+   "wahr": true,
+   "erklaerung": "Ebenso wiederholtes Lesen, chorisches Lesen und Tandemlesen.",
+   "folie": 19
   }
  ]
 }
