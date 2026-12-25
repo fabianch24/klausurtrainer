@@ -121,6 +121,7 @@ const holen = async (url, opt = {}) => {
     return antwort({ loesungen });
   }
   // Feinschliff (ab 7.47)
+  if (/Korrektur/.test(system)) return antwort({ korrekturen: [] });
   if (/an der Form errät/.test(system)) return antwort({ fragen: [], aussagen: [] });
   if (/vervollständigst eine Lernzusammenfassung/.test(system)) return antwort({ koennen: ["Das **Morphem** als kleinste Einheit (F3).", "Die **Komposition** von Wörtern (F6–7).", "Die **Derivation** mit Affixen (F6–7).", "Ohne Folienangabe fällt weg."],
     ergaenzungen: [{ abschnitt: "u1", punkte: ["**Allomorph**: Variante eines Morphems (F4).", "Folie gibt es nicht (F99)."] }] });
@@ -141,7 +142,7 @@ ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" 
 const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
 ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 2 && e6.fragen.length === 9 && /flash-lite/.test(e6.meta.modelle.gegenprobe || ""), "Einheit gespeichert, beanstandete Karte und in der Gegenprobe unklare Frage entfernt");
 ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "fw1-v06.k.txt"), "utf8")), "Folientext fürs KI-Material im Format ## F<n>");
-ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 10, "Genau zehn Modellaufrufe (Einordnen, Bauen, Prüfen, Gegenprobe, Bestätigung der unklaren Frage, Zweitprüfung; Zusammenfassung und falsche Antworten mit je einer Prüfung), Ausgabe für den Workflow");
+ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 12, "Genau zwölf Modellaufrufe (Einordnen, Bauen, Prüfen, Gegenprobe, Bestätigung der unklaren Frage, Zweitprüfung; Zusammenfassung und falsche Antworten mit je Korrekturlesen und Prüfung), Ausgabe für den Workflow");
 ok(!e6.meta.offen && /^### Klausurrelevant: Das musst du können\n- Das \*\*Morphem/.test(e6.recap) && /\*\*Allomorph\*\*/.test(e6.recap) && !/F99|fällt weg/.test(e6.recap), "Feinschliff: „Das musst du können“ und Ergänzung, ohne gültige Folie fällt weg");
 ok(Object.keys(e6.fragen[0].falsch || {}).join() === "C", "Feinschliff: Satz zur falschen Antwort, nicht zur richtigen");
 ok(e6.meta.modelle && e6.meta.modelle.geprueft && /flash-lite/.test(e6.meta.modelle.zweit || ""), "Überblick zweimal geprüft, zweites Mal mit einem anderen Modell (" + JSON.stringify(e6.meta.modelle) + ")");
@@ -169,11 +170,14 @@ fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: 
   const F = await import("../werkzeug/vorlesung/veredeln.mjs");
   const f = { antworten: ["die lange und ganz genaue richtige Antwort mit allen Einzelheiten", "kurz", "knapp", "kaum"], richtig: [0] };
   ok(F.erratbar(f) && !F.erratbar({ antworten: ["Haus", "Baum", "Maus"], richtig: [0] }) && F.erratbar({ antworten: ["manchmal so", "immer anders", "nur dies"], richtig: [0] }), "Erratbare Lösungen: längste Antwort oder Signalwörter");
+  ok(F.passendLang("Das Erkennen von Antinomien", ["Das Befolgen aller Vorgaben", "Das Auflösen der Widersprüche"]) && !F.passendLang("Das Erkennen von Antinomien", ["Das dauerhafte Auflösen struktureller Widersprüche mithilfe nachgewiesener Methoden", "kurz und knapp so"]), "Neue falsche Antworten sind etwa so lang wie die richtige");
+  ok(F.kleinGeaendert("Das Ververzichten auf ordnende Maßnahmen im Unterricht.", "Das Verzichten auf ordnende Maßnahmen im Unterricht.") && !F.kleinGeaendert("Eins (F3).", "Eins (F4)."), "Korrekturlesen: nur kleine Änderungen, Folien bleiben");
   const seiten = Array.from({ length: 12 }, (_, i) => "Folie " + i + " " + "Stoff zur Lektüre und zum Lesen in der Grundschule. ".repeat(5));
   const E = { recap: "### Klausurrelevant: Das musst du können\n- x (F1)\n### A\ny (F2)", karten: [], aussagen: [], fragen: [{ id: "fd1-v11-f01", frage: "Frage?", antworten: f.antworten, richtig: [0], folie: 2 }] };
   const stelle = (kaputt) => async (url, opt) => {
     const b = JSON.parse(opt.body), system = b.systemInstruction.parts[0].text, text = b.contents[0].parts[0].text;
     const a = (o) => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify(o) }] } }] }));
+    if (/Korrektur/.test(system)) return a({ korrekturen: [{ nr: 1, text: "ganz anderer Inhalt, den das Korrekturlesen nicht übernehmen darf" }] });
     if (/an der Form errät/.test(system)) return a({ fragen: [{ id: "f01", falsch: ["eine ebenso lange und genaue falsche Antwort mit Einzelheiten", "eine zweite falsche Antwort, die auch genau gebaut ist", "eine dritte falsche Antwort mit ähnlich vielen Wörtern"] }] });
     if (/MEHREREN/.test(system)) return kaputt ? new Response("x", { status: 500 }) : a({ fragen: [1, 2, 3].map((n) => ({ frage: "Mehrfach " + n + "?", richtig: ["eins", "zwei"], falsch: ["drei", "vier", "fünf"], erklaerung: "Eins und zwei stehen so auf der Folie genannt.", folie: "3" })) });
     if (/löst Aufgaben allein/.test(system)) return a({ loesungen: [...text.matchAll(/\[(f\d\d)\] Frage: .*\n((?:  [A-F]\) .*\n?)+)/g)].map((m) => ({ id: m[1], richtig: [...m[2].matchAll(/([A-F])\) (?:eins|zwei|die lange[^\n]*)$/gm)].map((x) => x[1]) })) });

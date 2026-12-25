@@ -27,36 +27,62 @@ export function erratbar(f) {
   return !VERRAET.test(r) && fs.filter((x) => VERRAET.test(x)).length >= 2;
 }
 
-const FAIR = `Du überarbeitest Prüfungsaufgaben, bei denen man die Lösung an der Form errät. Grundlage sind die Folien.
-Fragen: Schreibe NUR die falschen Antworten neu (gleiche Anzahl, gleiche Fehlvorstellung). Sie werden so lang und so genau gebaut wie die richtige, eine darf die längste sein. Sie müssen eindeutig falsch bleiben. Fehlerfreies, natürliches Deutsch, keine gestelzten Umschreibungen. Keine Wörter wie „immer“, „nur“, „ausschließlich“, „nie“.
-Aussagen (alle falsch): Formuliere dieselbe falsche Aussage ohne solche Wörter. Sie muss eindeutig falsch bleiben.
-Gib NUR JSON zurück: {"fragen": [{"id": "f03", "falsch": ["…", "…", "…"]}], "aussagen": [{"id": "a02", "text": "…"}]}.`;
+// Korrekturlesen (Probelauf 25.12.: „Das Ververzichten“, „rebellious Verhalten“). Nur kleine Änderungen werden übernommen.
+const KORREKTUR = `Du liest deutsche Sätze Korrektur. Verbessere NUR Rechtschreibung, Grammatik, erfundene oder englische Wörter. Inhalt, Wortwahl und Länge bleiben. Folienangaben wie (F12) bleiben.
+Gib NUR JSON zurück, nur für fehlerhafte Sätze: {"korrekturen": [{"nr": 3, "text": "…"}]}.`;
+export function kleinGeaendert(alt, neu) {
+  const w = (s) => new Set(s.toLowerCase().match(/[a-zäöüß0-9]+/g) || []), a = w(alt), b = w(neu);
+  return !!neu && Math.abs(neu.length - alt.length) <= Math.max(6, alt.length * 0.12) && [...a].filter((x) => b.has(x)).length >= a.size * 0.7
+    && (alt.match(/F\d+/g) || []).join() === (neu.match(/F\d+/g) || []).join();
+}
+async function korrektur(K, texte) {
+  if (!texte.length) return texte;
+  try {
+    const { daten } = await frage(K, { modelle: LEICHT, system: KORREKTUR, text: texte.map((t, i) => `${i + 1}: ${t}`).join("\n"), maxTokens: 8000 });
+    const aus = [...texte];
+    for (const x of liste(daten && daten.korrekturen)) { const i = x && x.nr - 1, t = flach(x && x.text); if (aus[i] && kleinGeaendert(aus[i], t)) aus[i] = t; }
+    return aus;
+  } catch (e) { K.log("Korrekturlesen nicht möglich: " + String(e.message).slice(0, 120)); return texte; }
+}
 
+// Neue falsche Antworten müssen etwa so lang sein wie die richtige, sonst verrät die Länge die Lösung in die andere Richtung
+const spanne = (r) => [Math.round(Math.min(r.length * 0.6, r.length - 10)), Math.round(Math.max(r.length * 1.2, r.length + 8))];
+export function passendLang(r, fs) {
+  const [von, bis] = spanne(r);
+  return fs.every((x) => x.length >= von && x.length <= bis) && Math.min(...fs.map((x) => x.length)) <= r.length * 1.05 + 3;
+}
+
+const FAIR = `Du überarbeitest Prüfungsfragen, bei denen man die Lösung an der Form errät. Grundlage sind die Folien.
+Schreibe NUR die falschen Antworten neu (gleiche Anzahl, gleiche Fehlvorstellung). Jede ist so knapp und so gebaut wie die richtige und hält die angegebene Zeichenzahl ein; nicht ausschmücken. Sie müssen eindeutig falsch bleiben. Fehlerfreies, natürliches Deutsch. Keine Wörter wie „immer“, „nur“, „ausschließlich“, „nie“.
+Gib NUR JSON zurück: {"fragen": [{"id": "f03", "falsch": ["…", "…", "…"]}]}.`;
+
+// Aussagen werden bewusst nicht umformuliert: Ohne „nur“ oder „stets“ wird eine falsche Aussage leicht halb wahr (Probelauf 25.12.).
 async function fair(K, E, seiten, ctx) {
-  const fragen = E.fragen.filter(erratbar), aussagen = E.aussagen.filter((a) => !a.wahr && VERRAET.test(a.text));
-  if (!fragen.length && !aussagen.length) return "nichts zu tun";
-  const text = fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage}\n  richtig: ${richtige(f)[0]}\n  falsch: ${falsche(f).join(" || ")}`).join("\n")
-    + "\n" + aussagen.map((a) => `[${kurz(a)}] Aussage (falsch): ${a.text} | richtig ist: ${a.erklaerung}`).join("\n") + "\n\nFolien:\n" + folientext(seiten, 1000, 50000);
+  const fragen = E.fragen.filter(erratbar);
+  if (!fragen.length) return "nichts zu tun";
+  const text = fragen.map((f) => `[${kurz(f)}] Frage: ${f.frage}\n  richtig (${richtige(f)[0].length} Zeichen): ${richtige(f)[0]}\n  falsch (neu je ${spanne(richtige(f)[0]).join(" bis ")} Zeichen): ${falsche(f).join(" || ")}`).join("\n")
+    + "\n\nFolien:\n" + folientext(seiten, 1000, 50000);
   const { daten } = await frage(K, { modelle: STARK, system: FAIR, text, maxTokens: 8000 });
-  const neuF = new Map(), neuA = new Map();
+  const roh = [];
   for (const x of liste(daten && daten.fragen)) {
-    const f = fragen.find((q) => kurz(q) === elementId(x && x.id)); if (!f) continue;
-    const fs = liste(x.falsch).map(flach).filter(Boolean), r = richtige(f)[0];
-    if (fs.length !== f.antworten.length - 1 || new Set([r, ...fs]).size !== fs.length + 1) continue;
-    const g = { ...f, antworten: f.antworten.map((a, i) => (f.richtig.includes(i) ? a : null)) };
-    let k = 0; g.antworten = g.antworten.map((a) => (a === null ? fs[k++] : a));
-    if (!erratbar(g)) neuF.set(kurz(f), g);
+    const f = fragen.find((q) => kurz(q) === elementId(x && x.id)), fs = liste(x && x.falsch).map(flach).filter(Boolean);
+    if (f && fs.length === f.antworten.length - 1) roh.push({ f, fs });
   }
-  for (const x of liste(daten && daten.aussagen)) {
-    const a = aussagen.find((q) => kurz(q) === elementId(x && x.id)), t = flach(x && x.text);
-    if (a && t.length >= 20 && t.length <= 400 && !VERRAET.test(t)) neuA.set(kurz(a), { ...a, text: t });
+  const gelesen = await korrektur(K, roh.flatMap((x) => x.fs));
+  const neu = new Map();
+  let k = 0;
+  for (const { f, fs: alt } of roh) {
+    const fs = gelesen.slice(k, (k += alt.length)), r = richtige(f)[0];
+    if (new Set([r, ...fs]).size !== fs.length + 1 || !passendLang(r, fs)) continue;
+    let i = 0; const g = { ...f, antworten: f.antworten.map((a, n) => (f.richtig.includes(n) ? a : fs[i++])) };
+    if (!erratbar(g)) neu.set(kurz(f), g);
   }
-  if (!neuF.size && !neuA.size) return "nichts übernommen";
-  const p = await blindPruefung(K, { fragen: [...neuF.values()], aussagen: [...neuA.values()] }, seiten, ctx.ersteller, ctx.einfach);
+  if (!neu.size) return "nichts übernommen";
+  const p = await blindPruefung(K, { fragen: [...neu.values()], aussagen: [] }, seiten, ctx.ersteller, ctx.einfach);
   if (p.abweichend && !p.probleme.length) return "Gegenprobe unsicher, nichts übernommen";
-  for (const x of p.probleme) { neuF.delete(x.id); neuA.delete(x.id); }
-  E.fragen = E.fragen.map((f) => neuF.get(kurz(f)) || f); E.aussagen = E.aussagen.map((a) => neuA.get(kurz(a)) || a);
-  return `${neuF.size} Fragen, ${neuA.size} Aussagen neu formuliert`;
+  for (const x of p.probleme) neu.delete(x.id);
+  E.fragen = E.fragen.map((f) => neu.get(kurz(f)) || f);
+  return `${neu.size} von ${fragen.length} Fragen neu formuliert`;
 }
 
 // Jeder Punkt wird als eigener Abschnitt geprüft, damit nur Beanstandetes wegfällt
@@ -88,7 +114,7 @@ async function zusammenfassung(K, E, seiten, ctx) {
     for (const p of liste(x.punkte).map(gut).filter(Boolean)) if (neu.length < 12 && !neu.some((y) => y.p === p)) neu.push({ nr, p });
   }
   if (!hat && koennen.length < 3) throw new Error("kein „Das musst du können“ bekommen");
-  const ok = await gepruefte(K, [...koennen, ...neu.map((x) => x.p)], seiten, ctx.ersteller);
+  const ok = await gepruefte(K, await korrektur(K, [...koennen, ...neu.map((x) => x.p)]), seiten, ctx.ersteller);
   const k = ok.slice(0, koennen.length).filter(Boolean), dazu = neu.filter((_, i) => ok[koennen.length + i]);
   const rumpf = teile.map((t, i) => { const p = dazu.filter((x) => x.nr === i + 1).map((x) => "- " + x.p); return p.length ? t.text.trimEnd() + "\n" + p.join("\n") + "\n" : t.text; }).join("\n");
   E.recap = ((k.length >= 2 ? "### Klausurrelevant: Das musst du können\n" + k.map((t) => "- " + t).join("\n") + "\n\n" : "") + rumpf).replace(/\n{3,}/g, "\n\n").trim();
@@ -111,6 +137,9 @@ async function mehrfach(K, E, seiten, ctx) {
     roh.push({ id: `${ctx.kz}-v${ctx.nr}-f${90 + roh.length}`, vl: ctx.nr, stufe: 2, frage: fr, antworten: alle, richtig: r.map((_, i) => i), mehrfach: true, erklaerung: erkl, folie: f });
   }
   if (roh.length < 3) throw new Error("zu wenig brauchbare Mehrfachfragen (" + roh.length + ")");
+  const gelesen = await korrektur(K, roh.flatMap((f) => [f.frage, f.erklaerung, ...f.antworten]));
+  let k = 0;
+  for (const f of roh) { f.frage = gelesen[k++]; f.erklaerung = gelesen[k++]; f.antworten = f.antworten.map(() => gelesen[k++]); }
   const p = await blindPruefung(K, { fragen: roh, aussagen: [] }, seiten, "", false);
   if (p.abweichend && !p.probleme.length) throw new Error("Gegenprobe der Mehrfachfragen zu unsicher");
   const raus = new Set(p.probleme.map((x) => x.id)), rest = roh.filter((f) => !raus.has(kurz(f)));
@@ -119,8 +148,10 @@ async function mehrfach(K, E, seiten, ctx) {
   return rest.length + " Mehrfachfragen";
 }
 
+// 7.46: Sätze nur zu Fachbegriffen, nicht zu ganzen Beschreibungen
+const istBegriff = (a) => a.length <= 60 && a.split(/\s+/).length <= 6 && !/[.?!]$/.test(a);
 const FALSCH = `Lernende haben bei einer Frage eine falsche Antwort gewählt. Du schreibst dazu je EINEN Satz, der erklärt, was dieser gewählte Begriff wirklich bedeutet, damit man ihn nicht mehr verwechselt, z. B. "Syntax": "Die Syntax beschreibt den Satzbau: wie Wörter zu Sätzen zusammengesetzt werden."
-NUR für verwechselbare Fachbegriffe, Modelle, Personen oder Konzepte, die auf den Folien erklärt sind. Für offensichtlich Falsches, ganze Fallbeschreibungen oder Begriffe ohne Folienerklärung schreibst du NICHTS. Nie „die Antwort ist falsch“ schreiben.
+NUR für verwechselbare Fachbegriffe, Modelle, Personen oder Konzepte, die auf den Folien erklärt sind (die Antwort ist der Begriff selbst, kein ganzer Satz). Keine Anmerkungen dazu, ob oder wie der Begriff auf den Folien vorkommt. Für offensichtlich Falsches, ganze Fallbeschreibungen oder Begriffe ohne Folienerklärung schreibst du NICHTS. Nie „die Antwort ist falsch“ schreiben.
 Gib NUR JSON zurück: {"saetze": [{"id": "f03", "antwort": "B", "satz": "…"}]}.`;
 
 async function falschSaetze(K, E, seiten, ctx) {
@@ -131,10 +162,11 @@ async function falschSaetze(K, E, seiten, ctx) {
   for (const x of liste(daten && daten.saetze)) {
     const f = E.fragen.find((q) => kurz(q) === elementId(x && x.id)); if (!f) continue;
     const i = "ABCDEF".indexOf(String(x.antwort || "").trim().charAt(0).toUpperCase()), t = flach(x.satz);
-    if (i < 0 || i >= f.antworten.length || f.richtig.includes(i) || t.length < 30 || t.length > 260 || /antwort/i.test(t)) continue;
+    if (i < 0 || i >= f.antworten.length || f.richtig.includes(i) || !istBegriff(f.antworten[i]) || t.length < 30 || t.length > 260 || /antwort/i.test(t)) continue;
     saetze.push({ f, a: f.antworten[i], t });
   }
-  const ok = await gepruefte(K, saetze.map((s) => `${s.a}: ${s.t} (F${String(s.f.folie).replace("–", "–")})`), seiten, ctx.ersteller);
+  (await korrektur(K, saetze.map((s) => s.t))).forEach((t, i) => { saetze[i].t = t; });
+  const ok = await gepruefte(K, saetze.map((s) => `${s.a}: ${s.t} (F${s.f.folie})`), seiten, ctx.ersteller);
   const je = new Map();
   saetze.forEach((s, i) => { if (ok[i]) je.set(s.f.id, { ...(je.get(s.f.id) || {}), [s.a]: s.t }); });
   E.fragen = E.fragen.map((f) => (je.has(f.id) ? { ...f, falsch: je.get(f.id) } : f));
