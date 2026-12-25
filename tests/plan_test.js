@@ -73,6 +73,21 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.click(k('plan-kurz')); await p.waitForSelector(k('lz-kurz-info'));
     ok(await p.getAttribute(k('lz-art-kurz'), 'aria-pressed') === 'true', w + ': im Endspurt führt „Stoff durchgehen“ in den Schnelldurchgang');
     await p.evaluate(() => { window.__zeit = 0; });
+    // ab 7.45: „Wiederholen“ nennt nur die heutige Portion; ist sie geschafft, steht die Lektion vorn
+    await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute'));
+    const marke = () => p.evaluate(() => { const e = document.querySelector('[data-k="wdh-start"] .marker'); return e ? Number(e.textContent) : 0; });
+    ok((await marke()) <= 20, w + ': „Wiederholen“ zeigt höchstens die heutige Portion');
+    const vorher = await p.evaluate(() => {
+      const S = window.__kt.S, alt = JSON.stringify(S.prog.fragen), pid = document.querySelector('[data-k="heute"] [aria-pressed="true"]').dataset.k.slice(6);
+      const pr = S.index.pruefungen.find((x) => x.id === pid), ids = pr.module.flatMap((m) => S.einheiten[m].flatMap((E) => E.fragen)).slice(0, 40);
+      ids.forEach((id) => { S.prog.fragen[id] = { n: 1, r: 1, l: 1, s: 1, w: 1, t: Date.now() }; });
+      const x = S.prog.fragen[ids[0]]; x.t = Date.now() - 9 * 86400000; delete x.w; // eines bleibt fällig
+      localStorage.setItem('kt-held', JSON.stringify({ tag: new Date().toLocaleDateString('sv'), pid, frei: true })); window.__kt.render();
+      return alt;
+    });
+    const knopfReihe = await p.evaluate(() => [...document.querySelectorAll('[data-k="weiter"], [data-k="wdh-start"]')].map((e) => e.dataset.k));
+    ok(knopfReihe.join() === 'weiter,wdh-start' && (await marke()) === 0, w + ': Portion geschafft → Lektion zuerst, Wiederholen ohne Zahl (' + knopfReihe + ')');
+    await p.evaluate((alt) => { window.__kt.S.prog.fragen = JSON.parse(alt); localStorage.removeItem('kt-held'); window.__kt.render(); }, vorher);
     // Heute dran: ab 7.16 gesammelt in der oberen Karte der Startseite (vorher eine Zeile je Fach)
     await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute'));
     const hd = await p.evaluate(() => [...document.querySelectorAll('[data-k^="heute-"]')].map((e) => e.textContent));

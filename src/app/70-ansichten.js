@@ -206,8 +206,12 @@ function viewStart() {
 function heldKarte({ p, st, next, plan }) {
   const faecher = lerntFaecher(), heute = plan.find((x) => x.p.id === p.id), genug = !!heute && heute.fertig, tage = p.ohneKlausur ? null : tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
   const knoepfe = [];
-  if (st.faellig > 0) knoepfe.push(knopf(["Wiederholen", h("span", { class: "marker" }, st.faellig)], () => starteWiederholen(p), "wdh-start", "gold gross breit"));
-  if (next) knoepfe.push(knopf([knoepfe.length ? "Weiter im Lernweg" : genug && heute.soll ? "Noch eine Lektion" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", knoepfe.length ? "durchsichtig breit" : "gold gross breit"));
+  // ab 7.45: Ist die Wiederholungs-Portion für heute geschafft, kommt die Lektion zuerst und Wiederholen ohne Zahl darunter
+  const rest = st.faellig ? wdhRest(p, st) : 0, wdhZuerst = st.faellig > 0 && (rest > 0 || !next);
+  const wdhKnopf = (cls) => knopf(["Wiederholen", rest ? h("span", { class: "marker" }, rest) : null], () => starteWiederholen(p), "wdh-start", cls);
+  if (wdhZuerst) knoepfe.push(wdhKnopf("gold gross breit"));
+  if (next) knoepfe.push(knopf([wdhZuerst ? "Weiter im Lernweg" : genug && heute.soll ? "Noch eine Lektion" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", wdhZuerst ? "durchsichtig breit" : "gold gross breit"));
+  if (st.faellig > 0 && !wdhZuerst) knoepfe.push(wdhKnopf("durchsichtig breit"));
   if (!knoepfe.length) knoepfe.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gold gross breit"));
   const karte = h("section", { class: "held " + fachKlasse(p), "data-k": "held" },
     h("h2", null, p.kurz),
@@ -355,7 +359,7 @@ function fachUeben(p, ms, st) {
     felderSaetze(p).length ? spiel("regler", "Feldermodell", "Sätze zerlegen", () => { S.felder = null; geh("felder", { pid: p.id }); }, "felder-start") : null].filter(Boolean);
   const ids = merkIds(p), b = baustellen(p).reduce((a, x) => a + x.n, 0), mid = ls.get("kt-mid", null);
   return [h("div", { class: fachKlasse(p) }, liste(
-      zeile({ ic: "wdh", t: "Wiederholen", sub: st.faellig ? null : "Gerade nichts fällig", wert: st.faellig ? h("span", { class: "marker" }, st.faellig) : null, k: "wdh", aus: !st.faellig, los: () => starteWiederholen(p) }),
+      zeile({ ic: "wdh", t: "Wiederholen", sub: !st.faellig ? "Gerade nichts fällig" : wdhRest(p, st) ? null : "Für heute geschafft", wert: st.faellig && wdhRest(p, st) ? h("span", { class: "marker" }, wdhRest(p, st)) : null, k: "wdh", aus: !st.faellig, los: () => starteWiederholen(p) }),
       zeile({ ic: "medaille", t: p.klausur ? "Probeklausur" : "Test", sub: p.klausur ? "Wie in der Klausur" : "20 gemischte Aufgaben" + (testZeitWahl(p) ? " · " + testZeitWahl(p) + " Min." : ""), k: "test", aus: !st.fGesamt, los: () => geh("test", { pid: p.id }) }),
       offenPool(p).length ? zeile({ ic: "stift", t: "Offene Fragen", sub: "Selbst formulieren", k: "offen-start", los: () => { S.offeneFragen = null; geh("offen", { pid: p.id }); } }) : null, // ab 5.52, ohne Anmeldung ab 6.35
       kiSichtbar() ? zeile({ ic: "chat", t: "Mit der KI üben", k: "ki-ueben", los: () => kiUeben(p, ms.length > 1 && ms.some((m) => m.id === mid) ? mid : null) }) : null, // ab 5.29

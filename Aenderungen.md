@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.45 Lerntag einfacher (25.12.2026):** „Wiederholen“ zeigt nur noch, was heute dran ist (z. B. 20 statt 74), wie unter „Heute“. Ist das geschafft, steht „Weiterlernen“ oben und Wiederholen ohne Zahl darunter. Nach einer Probeklausur steht bei „Fehler jetzt üben“ keine Zahl mehr, die größer ist als die Klausur. „Anhören“ im Plan heißt „Fällige anhören“.
+
 - **7.44 Feldermodell: schwere Sätze (25.12.2026):** Acht neue Verbzweit-Sätze (jetzt 61 Sätze) zu dem, was in Altklausur, Folien und Tutorium vorkommt und in der App selten war oder fehlte: Nebensatz im Vorfeld (wenn, nachdem, obwohl), Nebensatz als Teil des Vorfelds („Die Frage, ob …“, Relativsatz), Infinitiv im Vorfeld, Nebensatz im Mittelfeld und zwei ineinander geschachtelte Nebensätze.
 
 - **7.43 Neue Lerninhalte gegengelesen (25.12.2026):** Fragen und Ergänzungen aus 7.35 und 7.39 bis 7.42 noch einmal gegen Folien und Quellen gelesen, inhaltlich kein Fehler. Behoben: In den neuen Wahr/Falsch-Aussagen der Literaturdidaktik verrieten Wörter wie „nur“ oder „keine“ die falschen; elf umformuliert.
