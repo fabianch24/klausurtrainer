@@ -1,6 +1,7 @@
 {
  "quelle": "9ba83029eb96cea3",
  "art": 2,
+ "geprueft": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
  "erstellt": "2026-12-17",
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
@@ -144,7 +145,7 @@
   },
   {
    "titel": "Literarisches Lernen und Kinderliteratur",
-   "erklaerung": "Literarisches Lernen geht über das reine Textverstehen hinaus und beinhaltet nach Spinner zehn Aspekte, wie das Erschließen symbolischer Bedeutungen oder die Vorstellungsbildung. Im Gegensatz zum reinen Kompetenzdiskurs fordert das Konzept der Stolperkompetenz die Bereitschaft zur Irritation durch Literatur. Zur Diagnose des Fiktionsverstehens werden intradiegetische, extradiegetische und paratextuelle Fragen genutzt, um das Verständnis erfundener Welten zu prüfen. Die Kinder- und Jugendliteratur (KJL) unterscheidet sich in faktische, intentionale und originäre KJL. Als Symbolsystem ist KJL oft multimodal und nutzt hybridisierte Genres. Speziell beim Bilderbuch spielen nach Staiger verschiedene Text-Bild-Relationen eine Rolle, etwa symmetrische, komplementäre, kontrapunktische oder kontradiktorische Verhältnisse, bei denen Text und Bild gegensätzliche Informationen transportieren.",
+   "erklaerung": "Literarisches Lernen geht über das reine Textverstehen hinaus und beinhaltet nach Spinner zehn Aspekte, wie das Erschließen symbolischer Bedeutungen oder die Vorstellungsbildung. Im Gegensatz zum reinen Kompetenzdiskurs fordert das Konzept der Stolperkompetenz die Bereitschaft zur Irritation durch Literatur. Zur Diagnose des Fiktionsverstehens werden intradiegetische, extradiegetische und paratextuelle Fragen genutzt, um das Verständnis erfundener Welten zu prüfen. Die Kinder- und Jugendliteratur (KJL) unterscheidet sich in faktische, intentionale und originäre KJL. Als Symbolsystem ist KJL oft multimodal und nutzt hybridisierte Genres. Speziell beim Bilderbuch spielen nach Staiger verschiedene Text-Bild-Relationen eine Rolle, etwa symmetrische, komplementäre, erweiternde, kontrapunktische und kontradiktorische. Bei den kontradiktorischen widersprechen sich Text und Bild.",
    "beispiel": "Im Bilderbuch steht im Text 'Ein ruhiger Tag', während das Bild ein völlig verwüstetes Zimmer zeigt.",
    "begriffe": [
     {
@@ -251,7 +252,7 @@
    "v": 7
   },
   {
-   "text": "Text-Bild-Relationen in Bilderbüchern reichen von symmetrischer Ergänzung bis hin zu kontradiktorischen Widersprüchen.",
+   "text": "Text-Bild-Relationen im Bilderbuch sind symmetrisch (Text und Bild zeigen Ähnliches), komplementär, erweiternd, kontrapunktisch oder kontradiktorisch (widersprüchlich).",
    "v": 8
   },
   {

@@ -1,6 +1,7 @@
 {
  "quelle": "c95c0e9d283d15c3",
  "art": 2,
+ "geprueft": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
  "erstellt": "2026-12-16",
  "modell": "gemini-flash-latest",
  "zweit": "gemini-3.5-flash-lite",
@@ -376,7 +377,7 @@
   },
   {
    "titel": "Kindheit, Jugend und Generationenverhältnisse",
-   "erklaerung": "Kindheit und Jugend sind keine rein biologischen Tatsachen, sondern historisch gewachsene und sozial konstruierte Lebensphasen. Nach Philippe Ariès entstand Kindheit als eigene Lebensphase erst mit der Einführung der Schulpflicht und der bürgerlichen Familie in der Moderne. Wesentlich geformt wurde dieses Aufwachsen durch Scholarisierung, also die zunehmende Einbindung in schulische Leistungslogiken, und Familialisierung, welche die Verantwortung in die Kleinfamilie verlagerte. Nach Siegfried Bernfeld und Erik H. Erikson gilt die Jugend als psychosoziales Moratorium, das Heranwachsenden einen gesellschaftlich anerkannten Schonraum bietet, um Identitäten ohne volle Verantwortung zu erproben. Im Beziehungsgefüge unterscheidet man die direkte Generationsbeziehung in Familie oder Klasse von übergeordneten Generationsverhältnissen in der Gesamtgesellschaft. Nach Ulrich Oevermann ist Jugendprotest funktional und notwendig für das Erwachsenwerden und die gesellschaftliche Erneuerung. Wenn Schule die alltäglichen Lebenswelten und Subkulturen der Jugendlichen ignoriert, entsteht nach Miranda Fricker epistemische Ungerechtigkeit, da deren eigene Wissensbestände im Unterricht entwertet werden.",
+   "erklaerung": "Kindheit und Jugend sind keine rein biologischen Tatsachen, sondern historisch gewachsene und sozial konstruierte Lebensphasen. Nach Philippe Ariès entstand Kindheit als eigene Lebensphase erst mit der Einführung der Schulpflicht und der bürgerlichen Familie in der Moderne. Wesentlich geformt wurde dieses Aufwachsen durch Scholarisierung, also die zunehmende Einbindung in schulische Leistungslogiken, und Familialisierung, welche die Verantwortung in die Kleinfamilie verlagerte. Siegfried Bernfeld beschreibt die Jugend als Zeit von Unruhe, aber auch Energie und Freiraum. Nach Erik H. Erikson ist sie ein psychosoziales Moratorium, das Heranwachsenden einen gesellschaftlich anerkannten Schonraum bietet, um Identitäten ohne volle Verantwortung zu erproben. Im Beziehungsgefüge unterscheidet man die direkte Generationsbeziehung in Familie oder Klasse von übergeordneten Generationsverhältnissen in der Gesamtgesellschaft. Nach Ulrich Oevermann ist Jugendprotest funktional und notwendig für das Erwachsenwerden und die gesellschaftliche Erneuerung. Wenn Schule die alltäglichen Lebenswelten und Subkulturen der Jugendlichen ignoriert, entsteht nach Miranda Fricker epistemische Ungerechtigkeit, da deren eigene Wissensbestände im Unterricht entwertet werden.",
    "beispiel": "Wenn Jugendliche freitags für den Klimaschutz demonstrieren, nutzen sie ihre Jugendphase als Moratorium und tragen einen notwendigen Generationskonflikt mit der Erwachsenenwelt aus.",
    "begriffe": [
     {
@@ -423,7 +424,7 @@
    "v": 2
   },
   {
-   "text": "In den meisten Staaten übersteigen die öffentlichen Sozialausgaben für Renten das gesamte staatliche Bildungsbudget um ein Vielfaches.",
+   "text": "Fast alle Staaten geben mehr für Renten als für Bildung aus.",
    "v": 2
   },
   {

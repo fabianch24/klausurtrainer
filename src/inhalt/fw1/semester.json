@@ -1,6 +1,7 @@
 {
  "quelle": "3f200205b49e7ef8",
  "art": 2,
+ "geprueft": [1, 2, 3, 4, 5, 6, 7, 8, 9],
  "erstellt": "2026-12-17",
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
@@ -10,7 +11,7 @@
  "themen": [
   {
    "titel": "Grundlagen der Linguistik und Sprachbegriff",
-   "erklaerung": "Die Linguistik ist die wissenschaftliche Erforschung der natürlichen menschlichen Sprache inklusive der Gebärdensprachen. Nach Ferdinand de Saussure unterscheidet man drei Ebenen: den angeborenen Sprachinstinkt, das abstrakte Regelwerk einer Einzelsprache und das konkrete Sprechen einer Person. Die allgemeine Sprachwissenschaft befasst sich mit Regeln und Mustern, die allen Sprachen gemein sind. Die generative Linguistik fragt gezielt, wie sprachliches Wissen im Geist repräsentiert ist und wie Kinder ein so komplexes System in wenigen Jahren erlernen. Jede Sprachtheorie muss drei zentrale Eigenschaften erklären: Kreativität, Systemcharakter und Lernbarkeit. Kreativität bedeutet, dass Menschen mit endlichen Mitteln unendlich viele neue Sätze bilden können. Der Systemcharakter verweist darauf, dass Sprache ein striktes Regelsystem bildet, welches von Sprechern unbewusst angewendet wird. Neben der Grammatik betrachten Nachbardisziplinen Sprache aus verschiedenen Blickwinkeln: Die Pragmalinguistik untersucht Sprachhandeln, die Soziolinguistik den Sprachgebrauch in sozialen Gruppen, die historische Linguistik den Laut- und Sprachwandel, die Psycholinguistik den Spracherwerb und die Neurolinguistik die neuronale Verarbeitung im Gehirn.",
+   "erklaerung": "Die Linguistik ist die wissenschaftliche Erforschung der natürlichen menschlichen Sprache inklusive der Gebärdensprachen. Nach Ferdinand de Saussure unterscheidet man drei Begriffe: die angeborene Sprachfähigkeit (Faculté de langage), das Regelsystem einer Einzelsprache (Langue) und das konkrete Sprechen einer Person (Parole). Die allgemeine Sprachwissenschaft befasst sich mit Regeln und Mustern, die allen Sprachen gemein sind. Die generative Linguistik fragt gezielt, wie sprachliches Wissen im Geist repräsentiert ist und wie Kinder ein so komplexes System in wenigen Jahren erlernen. Jede Sprachtheorie muss drei zentrale Eigenschaften erklären: Kreativität, Systemcharakter und Lernbarkeit. Kreativität bedeutet, dass Menschen mit endlichen Mitteln unendlich viele neue Sätze bilden können. Der Systemcharakter verweist darauf, dass Sprache ein striktes Regelsystem bildet, welches von Sprechern unbewusst angewendet wird. Neben der Grammatik betrachten Nachbardisziplinen Sprache aus verschiedenen Blickwinkeln: Die Pragmalinguistik untersucht Sprachhandeln, die Soziolinguistik den Sprachgebrauch in sozialen Gruppen, die historische Linguistik den Laut- und Sprachwandel, die Psycholinguistik den Spracherwerb und die Neurolinguistik die neuronale Verarbeitung im Gehirn.",
    "beispiel": "Ein Kind hört in seinen ersten Lebensjahren nie alle möglichen Sätze einer Sprache, kann aber trotzdem spontan völlig neue Sätze wie „Der blaue Bär fliegt zum Mond“ bilden.",
    "begriffe": [
     {
@@ -97,7 +98,7 @@
     },
     {
      "begriff": "Sonoranten",
-     "einfach": "Stimmhafte Konsonanten ohne Luftstau, die primär einen Klang erzeugen."
+     "einfach": "Spontan stimmhafte Konsonanten, bei denen kein Geräusch, sondern ein Klang entsteht (Nasale, Laterale, Vibranten)."
     },
     {
      "begriff": "Phon",
@@ -161,7 +162,7 @@
   },
   {
    "titel": "Phonologie II: Silbenstruktur und Prosodie",
-   "erklaerung": "Die Silbe ist die kleinste übergeordnete Sprecheinheit der Phonologie. Jede Silbe besteht aus festen Bausteinen: dem meist durch einen Vokal gebildeten Silbenkern, dem vorangehenden Anfangsrand und dem nachfolgenden Endrand. Silbenkern und Endrand bilden zusammen den Silbenreim. Die Sonoritätshierarchie regelt die Abfolge der Laute: Die Schallfülle muss von den Rändern der Silbe zum Silbenkern hin ansteigen und danach wieder abfallen. Reicht die Kapazität im Silbenkern nicht aus oder liegt ein ungespannter Kurzvokal vor, gelten strikte Regeln für die Komplexität des Endrands. Eine Besonderheit des Deutschen ist das Silbengelenk, auch Ambisyllabizität genannt. Dabei gehört ein Konsonant nach einem Kurzvokal phonologisch gleichzeitig zum Endrand der ersten und zum Anfangsrand der zweiten Silbe. Andere Sprachen weisen ganz eigene silbische Muster auf. Das Hawaiianische erlaubt beispielsweise grundsätzlich keine Konsonanten am Silbenende. Das Japanische wiederum misst Sprachrhythmus nicht primär in Silben, sondern in Moren als Gewichtseinheiten. Das Türkische nutzt das Prinzip der Vokalharmonie, bei dem sich nachfolgende Vokale an die Merkmale des vorangehenden Vokals anpassen.",
+   "erklaerung": "Die Silbe ist die kleinste übergeordnete Sprecheinheit der Phonologie. Jede Silbe besteht aus festen Bausteinen: dem meist durch einen Vokal gebildeten Silbenkern, dem vorangehenden Anfangsrand und dem nachfolgenden Endrand. Silbenkern und Endrand bilden zusammen den Silbenreim. Die Sonoritätshierarchie regelt die Abfolge der Laute: Die Schallfülle muss von den Rändern der Silbe zum Silbenkern hin ansteigen und danach wieder abfallen. Ein mehrteiliger Endrand steht nur nach einem einfachen Silbenkern, also einem ungespannten Kurzvokal. Ein komplexer Silbenkern erlaubt höchstens einen Konsonanten im Endrand; zusätzlich dürfen [s] oder [t] folgen, wie in „Mond“. Eine Besonderheit des Deutschen ist das Silbengelenk, auch Ambisyllabizität genannt. Dabei gehört ein Konsonant nach einem Kurzvokal phonologisch gleichzeitig zum Endrand der ersten und zum Anfangsrand der zweiten Silbe. Andere Sprachen weisen ganz eigene silbische Muster auf. Das Hawaiianische erlaubt beispielsweise grundsätzlich keine Konsonanten am Silbenende. Das Japanische wiederum misst Sprachrhythmus nicht primär in Silben, sondern in Moren als Gewichtseinheiten. Das Türkische nutzt das Prinzip der Vokalharmonie, bei dem sich nachfolgende Vokale an die Merkmale des vorangehenden Vokals anpassen.",
    "beispiel": "Im Wort „Kippe“ bildet das [p] ein Silbengelenk, weil es die erste kurze Silbe schließt und die zweite beginnt.",
    "begriffe": [
     {
@@ -311,7 +312,7 @@
   },
   {
    "titel": "Morphologie II: Prozesse der Wortbildung",
-   "erklaerung": "Im Gegensatz zur Flexion erzeugt die Wortbildung neue eigenständige Wörter und Grundbegriffe (Lemmata). Die beiden Haupttypen der Wortbildung sind Komposition und Derivation. Bei der Komposition werden mehrere lexikalische Morpheme zu einem neuen Wort zusammengefügt. Bei der Derivation entstehen neue Wörter durch das Anfügen von Affixen an Stammmorpheme. Die Konversion wiederum wechselt die Wortart eines Stammes ohne sichtbares Affix. Die Kombination von Affixen unterliegt strengen Beschränkungen: Suffixe verlangen bestimmte Wortarten des Stammes wie Deverbativa von Verben oder Deadjektiva von Adjektiven. Die innere Struktur eines Wortes ist hierarchisch geordnet. Nach der Right-Hand-Head-Rule steht der grammatische Kopf im Deutschen immer rechts. Dieser vererbt seine grammatischen Eigenschaften wie Genus und Wortart über das Kopfvererbungsprinzip auf das gesamte Wortprodukt. Man unterscheidet endozentrische Komposita, bei denen das Gesamtwort eine Unterart des Rechten Elements bildet, von exozentrischen Komposita, deren Bedeutung außerhalb der Teilwörter liegt. Eine Sonderform bildet die Rektionskomposition, bei der das erste Wortglied als syntaktisches Objekt des zweiten fungiert.",
+   "erklaerung": "Im Gegensatz zur Flexion erzeugt die Wortbildung neue eigenständige Wörter und Grundbegriffe (Lemmata). Die beiden Haupttypen der Wortbildung sind Komposition und Derivation. Bei der Komposition werden mehrere lexikalische Morpheme zu einem neuen Wort zusammengefügt. Bei der Derivation entstehen neue Wörter durch das Anfügen von Affixen an Stammmorpheme. Die Konversion wiederum wechselt die Wortart eines Stammes ohne sichtbares Affix. Die Kombination von Affixen unterliegt strengen Beschränkungen: Suffixe verlangen bestimmte Wortarten des Stammes wie Deverbativa von Verben oder Deadjektiva von Adjektiven. Die innere Struktur eines Wortes ist hierarchisch geordnet. Nach der Right-Hand-Head-Rule steht der grammatische Kopf im Deutschen immer rechts. Dieser vererbt seine grammatischen Eigenschaften wie Genus und Wortart über das Kopfvererbungsprinzip auf das gesamte Wortprodukt. Man unterscheidet endozentrische Komposita, bei denen das Gesamtwort eine Unterart des rechten Elements bildet, von exozentrischen Komposita, deren Bedeutung außerhalb der Teilwörter liegt. Eine Sonderform bildet die Rektionskomposition, bei der das erste Wortglied als syntaktisches Objekt des zweiten fungiert.",
    "beispiel": "Bei „Holztisch“ bestimmt das rechte Wort „Tisch“ als Kopf das männliche Genus und die Grundbedeutung, während „Holz“ das Material näher bestimmt.",
    "begriffe": [
     {
@@ -448,7 +449,7 @@
     },
     {
      "begriff": "Verberststellung",
-     "einfach": "Die Verbstellung in Fragesätzen oder Imperativen mit dem finiten Verb an erster Stelle."
+     "einfach": "Die Verbstellung mit dem finiten Verb an erster Stelle, etwa in Entscheidungsfragen und Aufforderungen."
     },
     {
      "begriff": "komplementäre Distribution",
