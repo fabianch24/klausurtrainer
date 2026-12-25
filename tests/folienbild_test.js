@@ -8,7 +8,7 @@ const k = (x) => '[data-k="' + x + '"]';
   const d = await b.newPage();
   // PDFs kann nur Chromium drucken: Es legt sie in alt/ ab (nur lokal, nicht im Repo), der Lauf mit WebKit nimmt sie von dort. Also vorher einmal mit Chromium laufen lassen.
   const fs = require('fs'), pfad = require('path'), ablage = (l) => pfad.join(__dirname, '..', 'alt', 'test-' + l.join('-') + '.pdf.txt');
-  const seitenPdf = async (l) => { if (process.env.KT_BROWSER === 'webkit') return fs.readFileSync(ablage(l), 'utf8'); await d.setContent(l.map((n) => '<div style="page-break-after:always;font:60px sans-serif">Originalfolie ' + n + ' Thema' + n + ' Begriff' + n + '</div>').join('')); const pdf = (await d.pdf({ width: '960px', height: '540px', printBackground: true })).toString('base64'); fs.mkdirSync(pfad.dirname(ablage(l)), { recursive: true }); fs.writeFileSync(ablage(l), pdf); return pdf; };
+  const seitenPdf = async (l) => { if (process.env.KT_BROWSER === 'webkit') return fs.readFileSync(ablage(l), 'utf8'); await d.setContent(l.map((x) => [String(x).replace('+', ''), /\+/.test(x) ? ' Zusatz' : '']).map(([n, dazu]) => '<div style="page-break-after:always;font:60px sans-serif">Originalfolie ' + n + ' Thema' + n + ' Begriff' + n + dazu + '</div>').join('')); const pdf = (await d.pdf({ width: '960px', height: '540px', printBackground: true })).toString('base64'); fs.mkdirSync(pfad.dirname(ablage(l)), { recursive: true }); fs.writeFileSync(ablage(l), pdf); return pdf; };
   let daten = await seitenPdf([1, 2, 3]);
   const ctx = await chromium.launchPersistentContext(fs.mkdtempSync(require('os').tmpdir() + '/kt-'), { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block' }), p = await ctx.newPage();
   const seitenfehler = [], anfragen = []; let kaputt = true, driveZeit = '2026-12-01T10:00:00Z'; p.on('pageerror', (e) => seitenfehler.push(e.message));
@@ -49,8 +49,27 @@ const k = (x) => '[data-k="' + x + '"]';
   daten = await seitenPdf(['neu', 1, 2, 3]); driveZeit = '2026-12-09T10:00:00Z';
   await p.reload(); await p.waitForSelector('[data-k="weiter"], .md, ' + k('mitlesen')); await anmelden(); await recap();
   await p.waitForSelector(k('folie-bild-4'), { timeout: 30000, state: 'attached' });
+  await p.waitForFunction(() => { const c = [...document.querySelectorAll('.folie-eintrag canvas')]; return c.length === 4 && c.every((x) => x.style.height); }, null, { timeout: 10000 });
   const nach = await notizen(), pos = await p.evaluate(() => [...document.querySelectorAll('.folie-eintrag')].findIndex((e) => e.querySelector('canvas').width > 0) + 1);
   ok(nach.length === 1 && nach[0] === vorher[0] && pos === 3, 'Neue Fassung geladen, Notiz bleibt bei ihrer Folie (Folie ' + pos + ')');
+  // Der Text der beschriebenen Folie ändert sich („2+“): Die Notiz erscheint auf ihr, neu Geschriebenes kommt dazu. Ein Gerät mit der alten Fassung
+  // zeigt beides weiter auf seiner Folie 2, denn die Notizen behalten ihren Schlüssel (ab 7.54, sonst nähmen sich zwei Geräte die Notizen weg)
+  const fassung = async (l, zeit) => { daten = await seitenPdf(l); driveZeit = zeit; await p.reload(); await p.waitForSelector('[data-k="weiter"], .md, ' + k('mitlesen')); await anmelden(); await recap(); await p.waitForFunction((n) => document.querySelectorAll('.folie-eintrag').length === n, l.length, { timeout: 30000 }); await p.waitForTimeout(300); };
+  const wo = () => p.evaluate(() => [...document.querySelectorAll('.folie-eintrag')].map((e, i) => (e.querySelector('canvas').width > 0 ? i + 1 : 0)).filter(Boolean).join()), anzahl = async () => (await p.evaluate((n) => n.map((x) => window.__kt.sicher.notizStriche(x).length), await notizen())).join();
+  await fassung(['neu', 'vorn', 1, '2+', 3], '2026-12-10T10:00:00Z');
+  ok(await wo() === '4', 'Folie leicht geändert: Notiz erscheint auf der geänderten Folie (Folie ' + await wo() + ')');
+  if (!(await p.$(k('notiz-stift')))) await p.click(k('notiz-an'));
+  await p.waitForFunction(() => { const c = document.querySelectorAll('[data-k="notiz-canvas"]')[3]; return c && c.style.height; });
+  await p.evaluate(() => { const c = document.querySelectorAll('[data-k="notiz-canvas"]')[3], r = c.getBoundingClientRect(), y = r.height - 10;
+    [['pointerdown', 20, y, 1], ['pointermove', 80, y, 1], ['pointerup', 80, y, 0]].forEach(([t, x, y, b]) => c.dispatchEvent(new PointerEvent(t, { pointerId: 3, pointerType: 'pen', clientX: r.left + x, clientY: r.top + y, buttons: b, button: 0 }))); });
+  ok(await anzahl() === '2', 'Neu Geschriebenes kommt zu denselben Notizen (' + await anzahl() + ')');
+  await fassung([1, 2], '2026-12-11T10:00:00Z');
+  ok(await wo() === '2' && await anzahl() === '2', 'Gerät mit anderer Fassung: beide Striche auf der passenden Folie (Folie ' + await wo() + ')');
+  // Am Handy ganz unten im Schreibraum geschrieben: Am breiteren Bildschirm wächst die Fläche mit, nichts ist abgeschnitten
+  await p.setViewportSize({ width: 900, height: 1000 }); await p.waitForFunction(() => { const c = document.querySelectorAll('[data-k="notiz-canvas"]')[1]; return c.clientWidth > 500 && c.clientHeight > 545; }, null, { timeout: 8000 }).catch(() => {});
+  const platz = await p.evaluate(() => { const c = document.querySelectorAll('[data-k="notiz-canvas"]')[1], S = window.__kt.sicher, n = Object.keys(localStorage).filter((x) => x.startsWith('kt-notiz|fw1-spr|1|s')).flatMap((x) => S.notizStriche(x)); return [Math.max(...n.flatMap((s) => s.p.filter((v, i) => i % 2))) * c.clientWidth / 10000, c.clientHeight]; });
+  ok(platz[0] > 550 && platz[0] < platz[1], 'Breiter Bildschirm: tief Geschriebenes bleibt sichtbar (' + platz.map(Math.round).join(' von ') + ')');
+  await p.setViewportSize({ width: 390, height: 844 });
   // Neue Vorlesung ohne Lerneinheit: Karte auf der Fachseite öffnet die Folien
   await p.evaluate(() => { window.__kt.S.ansicht = { name: 'pruefung', pid: 'fw1' }; window.__kt.render(); });
   await p.waitForSelector(k('folien-neu'), { timeout: 20000 }); await p.click(k('folien-neu') + ' button');

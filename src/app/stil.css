@@ -133,6 +133,10 @@ details.blatt ul { margin: 0; padding-left: 1.15rem; display: flex; flex-directi
 .notiz-farbe { width: 30px; height: 30px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--tinte, #fff) 45%, transparent); cursor: pointer; padding: 0; }
 .notiz-hilfe { flex-basis: 100%; }
 .notiz-flaeche { position: relative; }
+/* Zusammenfassung mit Notizen von einem anderen Bildschirm (ab 7.54): Blatt in der Breite von damals, passend verkleinert. Darum gelten die Handy-Regeln
+   für Grafiken und Tabellen darin nicht (:not(.notiz-weit *)). */
+.notiz-huelle { overflow: hidden; }
+.notiz-weit { transform-origin: 0 0; }
 /* Ab 5.62: Schreibraum unter jeder Folie (Folie für Folie) und Werkzeugleiste an der Seite (Samsung-Notes-Stil) */
 .folie-schreibraum { height: 150px; margin-top: 8px; border-radius: 10px; background: repeating-linear-gradient(to bottom, transparent 0 29px, color-mix(in srgb, var(--linie) 70%, transparent) 29px 30px); }
 .notiz-werkzeug { display: inline-flex; align-items: center; gap: 6px; }
@@ -339,7 +343,7 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .g-reihe .g-kasten { padding: 7px 4px; hyphens: auto; overflow-wrap: break-word; } .g-reihe .g-kasten b { font-size: .8rem; } .g-reihe .g-kasten small { font-size: .9rem; color: var(--fach); font-weight: 700; }
 .g-pfeil { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; color: var(--fach); font-size: .7rem; font-weight: 700; max-width: 92px; text-align: center; line-height: 1.15; }
 .g-pfeil svg { width: 26px; height: 14px; margin: 0; color: var(--fach); }
-@media (max-width: 560px) { .g-kette { flex-direction: column; align-items: center; } .g-kette .g-kasten { flex: none; width: 100%; max-width: 320px; } .g-pfeil { flex-direction: row; gap: 6px; max-width: none; } .g-pfeil svg { transform: rotate(90deg); } }
+@media (max-width: 560px) { .g-kette:where(:not(.notiz-weit *)) { flex-direction: column; align-items: center; } .g-kette .g-kasten:where(:not(.notiz-weit *)) { flex: none; width: 100%; max-width: 320px; } .g-pfeil:where(:not(.notiz-weit *)) { flex-direction: row; gap: 6px; max-width: none; } .g-pfeil svg:where(:not(.notiz-weit *)) { transform: rotate(90deg); } }
 .g-baum, .g-baum ul { list-style: none; margin: 0; padding: 0; }
 .g-baum { display: flex; justify-content: center; }
 .g-baum ul { display: flex; justify-content: center; gap: 8px; padding-top: 16px; position: relative; }
@@ -365,11 +369,11 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 .g-matrix .kopf strong { background: none; }
 /* Handy: Zeile für Zeile untereinander, der Spaltenname steht bei jeder Angabe. */
 @media (max-width: 560px) {
-  .g-matrix { grid-template-columns: minmax(0, 1fr) !important; gap: 4px; }
-  .g-matrix .spalte, .g-matrix .leer { display: none; }
-  .g-matrix .zeile { justify-content: start; text-align: left; }
-  .g-matrix .zeile:not(:first-child) { margin-top: 8px; }
-  .g-matrix .zelle[data-spalte]:not([data-spalte=""])::before { content: attr(data-spalte); display: block; margin-bottom: 1px; font-size: .72rem; font-weight: 700; color: var(--tinte-2); }
+  .g-matrix:where(:not(.notiz-weit *)) { grid-template-columns: minmax(0, 1fr) !important; gap: 4px; }
+  .g-matrix .spalte:where(:not(.notiz-weit *)), .g-matrix .leer:where(:not(.notiz-weit *)) { display: none; }
+  .g-matrix .zeile:where(:not(.notiz-weit *)) { justify-content: start; text-align: left; }
+  .g-matrix .zeile:not(:first-child):where(:not(.notiz-weit *)) { margin-top: 8px; }
+  .g-matrix .zelle[data-spalte]:not([data-spalte=""]):where(:not(.notiz-weit *))::before { content: attr(data-spalte); display: block; margin-bottom: 1px; font-size: .72rem; font-weight: 700; color: var(--tinte-2); }
 }
 .g-stufen { display: flex; flex-direction: column-reverse; gap: 5px; }
 .g-stufen > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 7px 11px; border-radius: 10px; background: var(--blatt); border: 2px solid var(--fach); width: calc(46% + var(--i) * (54% / var(--max))); min-width: min(100%, 210px); }
@@ -428,8 +432,8 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
   .kacheln { gap: 7px; } .kachel .wert { font-size: 1.12rem; }
   .zahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .heute .figur { width: 76px; height: 86px; }
-  .md table { font-size: .82rem; } .md th, .md td { padding: 6px 7px; }
-  .md ul, .md ol { padding-left: 1rem; }
+  .md table:where(:not(.notiz-weit *)) { font-size: .82rem; } .md th:where(:not(.notiz-weit *)), .md td:where(:not(.notiz-weit *)) { padding: 6px 7px; }
+  .md ul:where(:not(.notiz-weit *)), .md ol:where(:not(.notiz-weit *)) { padding-left: 1rem; }
 }
 
 /* ---------- Name ---------- */
