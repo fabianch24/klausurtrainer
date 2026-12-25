@@ -108,13 +108,19 @@ function zeichneLektion() {
       : !fb.ok && typ === "r" ? h("div", { class: "fb-text" }, h("strong", null, "Richtige Reihenfolge: "), d.schritte.map((x, n) => [n ? " → " : "", inline(x)])) : null;
     fussTeile.push(h("div", { class: "fb", "data-k": "fb", "data-ok": fb.ok ? "1" : "0" },
       h("div", { class: "fb-titel" }, ic(fb.ok ? "check" : "x"), fb.geraten ? "Als geraten gemerkt" : fb.text, fb.ok && fb.xp ? h("span", { class: "marker" }, "+" + fb.xp + " XP") : null),
-      loesung, d.erklaerung ? inline(d.erklaerung, "div", "fb-text") : null,
+      !fb.ok && typ === "f" ? warumFalsch(d, st.sel) : null, loesung, d.erklaerung ? inline(d.erklaerung, "div", "fb-text") : null,
       h("div", { class: "fb-zeile" }, folieChip(d), fb.ok && !st.wdh && !fb.geraten ? h("button", { class: "text-knopf klein", "data-k": "geraten", onclick: geratenMarkieren }, "War geraten") : null,
         !fb.ok && !st.wdh && !st.verklickt ? h("button", { class: "text-knopf klein", "data-k": "verklickt", onclick: verklickt }, "Verklickt") : null)),
       knopf("Weiter", weiter, "weiter", "gross breit " + (fb.ok ? "gruen" : "rot")));
   }
   if (typ === "k" && st.offen) { const k = teile.find((x) => x && x.classList && x.classList.contains("kkarte")); if (k) karteWischen(k); }
   mitte.replaceChildren(...teile.filter(Boolean)); fussIn.replaceChildren(...fussTeile.filter(Boolean));
+}
+
+/* Ab 7.46: Was die gewählte falsche Antwort eigentlich meint, nur für verwechselbare Fachbegriffe (falsch.json). */
+function warumFalsch(d, gewaehlt) {
+  const saetze = d.warum ? gewaehlt.filter((i) => d.warum[i]).map((i) => d.warum[i]) : [];
+  return saetze.length ? h("div", { class: "fb-text", "data-k": "warum" }, h("strong", null, "Zu deiner Wahl: "), saetze.map((x, n) => [n ? " " : "", inline(x)])) : null;
 }
 
 /* ---------- Ergebnis einer Lektion ---------- */
@@ -194,7 +200,7 @@ function viewKlausurErgebnis() {
     return h("div", { class: "rev-eintrag " + (ok ? (it.geraten ? "geraten" : "ok") : "falsch") },
       h("button", { "data-k": "rev-" + nr, "aria-expanded": auf ? "true" : "false", onclick: () => { E.offen[it.id] = !auf; render(); } }, ic(ok ? (it.geraten ? "lampe" : "check") : "x"), h("span", { class: "dehn klein", style: "flex:1" }, h("span", { class: "mono leiser" }, pad(nr + 1) + " "), inline(q.frage.length > 110 && !auf ? q.frage.slice(0, 108) + " …" : q.frage))),
       auf ? h("div", { class: "inhalt" }, h("ul", null, it.order.map((oi) => { const r = q.richtig.includes(oi), g = it.sel.includes(oi); return h("li", { class: r ? "r" : g ? "f" : "" }, inline(q.antworten[oi]), g ? " (deine Wahl)" : ""); })),
-        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, folieChip(q), istGruppe(it.id) ? null : merkKnopf(it.id, render, "rev-merken-" + nr))) : null); // Stern ab 6.15
+        !it.sel.length ? h("span", { class: "leise" }, "Nicht beantwortet.") : null, warumFalsch(q, it.sel), q.erklaerung ? inline(q.erklaerung, "div") : null, h("div", { class: "zeile", style: "gap:12px;flex-wrap:wrap" }, folieChip(q), istGruppe(it.id) ? null : merkKnopf(it.id, render, "rev-merken-" + nr))) : null); // Stern ab 6.15
   });
   const kachel = (cls, titel, icon, inhalt) => h("div", { class: "kachel " + cls }, h("span", { class: "oben" }, titel), h("span", { class: "wert" }, ic(icon), inhalt));
   return [h("section", { class: "ergebnis", "data-k": "ergebnis", style: "padding-top:4px" }, figur(quote >= 80 ? "jubel" : quote >= 50 ? "froh" : "mut"),
