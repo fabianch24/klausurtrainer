@@ -144,7 +144,7 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     ok(/Nichts gefunden/.test(await p.textContent('#app')), w + ': ohne Treffer ein Hinweis');
     // 5.97: Wissenslandkarte
     await p.evaluate((pid) => { const S = window.__kt.S, pr = S.index.pruefungen.find((x) => x.id === pid), es = S.einheiten[pr.module[0]];
-      es[0].karten.slice(0, 8).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; }); es[1].karten.slice(0, 2).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; });
+      es[0].karten.slice(0, 8).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; }); es[1].karten.slice(0, 5).forEach((id) => { S.prog.karten[id] = { s: 3, n: 3, f: 0, t: Date.now() }; });
       window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('wissen'));
     const wk = await p.evaluate(() => ({ n: document.querySelectorAll('.wk-saeule').length, voll: [...document.querySelectorAll('.wk-balken i')].filter((i) => parseInt(i.style.height) > 4).length, txt: document.querySelector('[data-k="wissen"]').textContent }));

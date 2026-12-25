@@ -386,6 +386,38 @@
    "wahr": true,
    "erklaerung": "Folie 20: Distribution über spezialisierte Verlage, mit der Einschränkung „aber: all age“.",
    "folie": 20
+  },
+  {
+   "id": "fd1-v8-za04",
+   "vl": 8,
+   "text": "Faktische Kinder- und Jugendliteratur meint das, was Kinder und Jugendliche tatsächlich lesen.",
+   "wahr": true,
+   "erklaerung": "So unterscheidet Ewers.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-za05",
+   "vl": 8,
+   "text": "In einer symmetrischen Text-Bild-Beziehung widersprechen sich Text und Bild.",
+   "wahr": false,
+   "erklaerung": "Widersprüche kennzeichnen die kontradiktorische Beziehung.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-za06",
+   "vl": 8,
+   "text": "Rosebrock nennt neben der thematischen auch eine ästhetische und eine leseanimatorische Funktion.",
+   "wahr": true,
+   "erklaerung": "Das sind die drei didaktischen Funktionen der Kinder- und Jugendliteratur.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-za07",
+   "vl": 8,
+   "text": "Kinder- und Jugendliteratur gibt es erst seit der Zeit der Romantik.",
+   "wahr": false,
+   "erklaerung": "Kinderlieder und Fabeln gab es schon seit dem Mittelalter.",
+   "folie": 5
   }
  ]
 }

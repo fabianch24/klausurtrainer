@@ -55,7 +55,9 @@ function felderWaehle(p, modus) {
   const alle = felderSaetze(p), satz = Object.fromEntries(alle.map((x) => [x.id, x]));
   let ids;
   if (modus === "probe") { // drei Sätze wie in der Klausur: ein V2-, ein VL- und ein weiterer Satz, eher schwer
-    const nimm = (typen, ab) => { const t = shuffle(alle.filter((x) => typen.includes(x.typ) && x.stufe >= ab && !ids.includes(x.id))); return t[0] ? t[0].id : null; };
+    // ab 7.35: Sätze, die noch in keiner Probeaufgabe dran waren, zuerst (sonst die am längsten zurückliegenden)
+    const alt = ls.get("kt-felder-probe", {}) || {};
+    const nimm = (typen, ab) => { const t = shuffle(alle.filter((x) => typen.includes(x.typ) && x.stufe >= ab && !ids.includes(x.id))).sort((a, b) => (alt[a.id] || 0) - (alt[b.id] || 0)); return t[0] ? t[0].id : null; };
     ids = []; for (const [typen, ab] of [[["V2"], 2], [["VL"], 2], [["V1", "V2", "VL"], 3]]) { const x = nimm(typen, ab); if (x) ids.push(x); }
     ids = shuffle(ids);
   } else ids = alle.filter((x) => x.typ === modus).sort((a, b) => a.stufe - b.stufe).map((x) => x.id);
@@ -63,6 +65,7 @@ function felderWaehle(p, modus) {
 }
 function felderStart(p, modus) {
   const { ids, satz } = felderWaehle(p, modus); if (!ids.length) return;
+  if (modus === "probe") ls.set("kt-felder-probe", { ...(ls.get("kt-felder-probe", {}) || {}), ...Object.fromEntries(ids.map((id) => [id, jetzt()])) });
   S.felder = { pid: p.id, modus, ids, satz, i: 0, runde: 0, fehlerS: 0, sauber: 0, fehler: 0, log: [], vorbei: false, start: jetzt() };
   felderRunde(S.felder); geh("felder", { pid: p.id });
 }

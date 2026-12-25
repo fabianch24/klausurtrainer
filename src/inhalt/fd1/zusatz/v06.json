@@ -78,6 +78,48 @@
    "mehrfach": true,
    "erklaerung": "Bei stillen Lesezeiten wählen die Kinder selbst. Für Lautleseverfahren gibt es klare Belege, für Vielleseverfahren nur uneindeutige.",
    "folie": "32–33"
+  },
+  {
+   "id": "fd1-v6-mc04",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Was gilt laut Vorlesung für den Zusammenhang von sozialer Klasse und Lesesozialisation?",
+   "antworten": [
+    "Bourdieu unterscheidet ökonomisches, soziales, kulturelles und symbolisches Kapital.",
+    "Die Weitergabe kulturellen Kapitals in der Familie geschieht offen und ist leicht zu erkennen.",
+    "Kinder haben ungleiche Chancen, beiläufig zu Lesenden zu werden.",
+    "Die soziale Herkunft spielt ab dem Schuleintritt keine Rolle mehr.",
+    "Auch im Literaturunterricht kann es Erfahrungen von Auslese und Abwertung geben."
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Nach Bourdieu ist die Weitergabe inkorporierten kulturellen Kapitals die am besten verschleierte Form der Vererbung. Die Schule hebt die Unterschiede nicht von selbst auf.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-mc05",
+   "vl": 6,
+   "stufe": 1,
+   "frage": "Was kennzeichnet stille Lesezeiten (Sustained Silent Reading)?",
+   "antworten": [
+    "lautes Lesen zu zweit mit Tutor und Tutand",
+    "freie Lektüre während der Unterrichtszeit",
+    "Punkte und Quizfragen nach jedem Buch",
+    "ein selbst gewähltes Buch",
+    "nur wenig Kontrolle bei anregender Buchauswahl"
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Stille Lesezeiten: dreimal pro Woche 20 Minuten über ein Halbjahr, eigene Buchwahl, minimale Kontrolle. Lesen mit Tutor sind Lautlesetandems, Quizfragen gehören zu Antolin.",
+   "folie": 32
   }
  ],
  "aussagen": [
@@ -88,6 +130,38 @@
    "wahr": false,
    "erklaerung": "Es stört das Hören.",
    "folie": 35
+  },
+  {
+   "id": "fd1-v6-za02",
+   "vl": 6,
+   "text": "Die Peergroup gehört zur Makro-Ebene der Lesesozialisation.",
+   "wahr": false,
+   "erklaerung": "Sie gehört zur Meso-Ebene. Auf der Makro-Ebene liegen gesellschaftliche Normen.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v6-za03",
+   "vl": 6,
+   "text": "Unterschiede zwischen den Geschlechtern zeigen sich unter anderem darin, wie oft und was gelesen wird.",
+   "wahr": true,
+   "erklaerung": "Sie gelten als kulturell geprägt und wandelbar.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v6-za04",
+   "vl": 6,
+   "text": "Bei stillen Lesezeiten lesen alle dasselbe Buch unter enger Kontrolle.",
+   "wahr": false,
+   "erklaerung": "Jedes Kind wählt sein Buch selbst, die Kontrolle ist minimal.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v6-za05",
+   "vl": 6,
+   "text": "Ein schwärmerisch inszenierter Lesezauber kann bildungsferne Kinder außen vor lassen.",
+   "wahr": true,
+   "erklaerung": "Er führt Begeisterung als Gewohnheit einer Schicht vor, der sie nicht angehören.",
+   "folie": 22
   }
  ]
 }

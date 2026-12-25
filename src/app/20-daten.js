@@ -27,6 +27,8 @@ const gelernt = (e) => !!e && e.s > 0;
 const karteFaellig = (e, id) => gelernt(e) && tagNr(jetzt()) >= faelligAb(e.t, ABSTAND_KARTEN[Math.min(e.s, 6)], id);
 
 /* ---------- Zustand ---------- */
+// Testverlauf: die 60 neuesten Einträge, dazu ältere Probeklausuren (höchstens 12), damit ihre Fragen nicht zu früh wiederkommen (ab 7.35)
+const verlaufKappen = (liste) => { let p = 0; return liste.filter((v, i) => (v.ids ? ++p <= 12 : false) || i < 60); };
 function leer() { return { fragen: {}, karten: {}, lekt: {}, verlauf: [], reset: {}, vreset: {}, meldungen: {} }; }
 // Gemeldete Aufgaben (ab 5.38): kommen nicht mehr dran und zählen nicht mit, bis die Meldung zurückgenommen ist
 const gemeldet = (id) => { const m = S.prog.meldungen && S.prog.meldungen[id]; return !!(m && !m.weg); };

@@ -116,6 +116,47 @@
    "mehrfach": true,
    "erklaerung": "25,4 % lesen nicht ausreichend (2016: etwa ein Fünftel). Stufe 5 sank von 11 % auf 8,9 %, Stufe 1 stieg leicht von 5,5 % auf 6 %.",
    "folie": 17
+  },
+  {
+   "id": "fd1-v2-mc04",
+   "vl": 2,
+   "stufe": 1,
+   "frage": "Welche Stufen gehören zum Entwicklungsmodell des Leseerwerbs nach Klicpera und anderen (2010)?",
+   "antworten": [
+    "die präliterale Phase",
+    "die Phase der Lesebiografie nach der Kindheit",
+    "die alphabetische Phase mit lautierendem Lesen",
+    "die Stufe des Bildungs-Monitorings durch Vergleichsstudien",
+    "die vollautomatisiert-integrierte Phase"
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Das Modell beschreibt den Erwerb von der präliteralen über die alphabetische und die orthographische (ansatzweise automatisierte) Phase bis zur vollautomatisiert-integrierten Phase.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v2-mc05",
+   "vl": 2,
+   "stufe": 2,
+   "frage": "Warum ist pädagogische Diagnostik laut Vorlesung notwendig?",
+   "antworten": [
+    "Sie ersetzt die Förderung, weil das Messen allein schon die Leistung verbessert.",
+    "Leistungsstarke Kinder werden häufig übersehen und nur unzureichend gefördert.",
+    "Sie dient vor allem dazu, Kinder dauerhaft in feste Leistungsgruppen einzuteilen.",
+    "Kinder mit Risikofaktoren werden häufig nicht richtig erkannt.",
+    "Sie ist erst ab der weiterführenden Schule sinnvoll einsetzbar."
+   ],
+   "richtig": [
+    1,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Diagnostik ist die zentrale Voraussetzung für passende Förderung, Lernprozessbegleitung und Unterrichtsgestaltung. Sie hilft bei starken wie bei gefährdeten Kindern.",
+   "folie": 15
   }
  ],
  "aussagen": [
@@ -126,6 +167,38 @@
    "wahr": true,
    "erklaerung": "Sie kennen weniger Buchstaben und haben Mühe beim Synthetisieren.",
    "folie": 21
+  },
+  {
+   "id": "fd1-v2-za02",
+   "vl": 2,
+   "text": "Das Entwicklungsmodell nach Klicpera und anderen stützt sich auf die Wiener Lese-Längsschnittstudie.",
+   "wahr": true,
+   "erklaerung": "Die empirische Grundlage ist diese Studie aus den 1990er-Jahren.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v2-za03",
+   "vl": 2,
+   "text": "Im Modell nach Klicpera und anderen folgt die präliterale Phase auf die alphabetische Phase.",
+   "wahr": false,
+   "erklaerung": "Die präliterale Phase steht am Anfang, vor dem lautierenden Lesen.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v2-za04",
+   "vl": 2,
+   "text": "Messmodelle dienen auch dazu, die Ergebnisse des Bildungssystems zu beobachten.",
+   "wahr": true,
+   "erklaerung": "Neben der Diagnose Einzelner dienen sie dem Monitoring, das politische Entscheidungen stützt.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v2-za05",
+   "vl": 2,
+   "text": "Nach Weinert gehören nur kognitive Fähigkeiten zu einer Kompetenz, die Motivation nicht.",
+   "wahr": false,
+   "erklaerung": "Weinert zählt auch motivationale, volitionale und soziale Bereitschaften dazu.",
+   "folie": 3
   }
  ]
 }
