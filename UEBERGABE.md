@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.44 (25.12.): Feldermodell um schwere Sätze ergänzt (61 Sätze; Nebensatz im Vorfeld/Mittelfeld, verschachtelt). Altklausur-Typen damit abgedeckt, nicht wiederholen. Koordination bewusst nicht (dafür hat das Folienschema kein Feld).
 - 7.43 (25.12.): 7.35 und 7.39–7.42 unabhängig gegengelesen (Folien, Spinner, Standke, Rosebrock & Nix, WiReLex, TH Köln): inhaltlich richtig, nicht wiederholen. Neue Aussagen: „nur/alle/keine“ auch in wahre setzen.
 - 7.41 (25.12.): Nur genannte Begriffe der Februarfächer gesucht und drei erklärt (nicht wiederholen). 7.42 (25.12.): den Rest mit Web-Quellen ergänzt, als „Über die Folie hinaus“ gekennzeichnet (nicht wiederholen). Offen bleiben nur Staigers kontextuelle, paratextuelle und typografische Dimension (FD1 V8): die gefundene Fassung von 2014 hat fünf Dimensionen, die Folie sieben.
 - 7.39 (25.12.): Zusammenfassungen gegen alle Februar-Fragen abgeglichen und ergänzt (nicht wiederholen). Weg für neue Vorlesungen: je Vorlesung Zusammenfassung plus Fragen in eine Datei, kostenloses Modell nennt Fehlendes (`repo_lesen` mit `frage`), dazu Wortvergleich, da das Modell oft zu milde „nichts“ sagt.
