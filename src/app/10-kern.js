@@ -58,9 +58,12 @@ const pad = (n) => String(n).padStart(2, "0");
 const jetzt = () => Date.now() + (window.__zeit || 0); // __zeit: nur für Tests (Tage vorspulen)
 const fmtZeit = (ms) => { const x = Math.max(0, Math.round(ms / 1000)); return pad(Math.floor(x / 60)) + ":" + pad(x % 60); };
 const datumLang = (ms) => new Date(ms).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
-const tagNr = (ms) => Math.floor((ms - new Date(ms).getTimezoneOffset() * 60000) / TAG);
+// gemerkt (ab 7.37): Startseite und Plan rechnen das je Aufgabe, Date neu anzulegen kostete am Handy spürbar Zeit
+const ZONE = new Map(), MITTAG = new Map();
+function zone(ms) { const k = Math.floor(ms / 3600000); let z = ZONE.get(k); if (z === undefined) ZONE.set(k, (z = new Date(ms).getTimezoneOffset() * 60000)); return z; }
+const tagNr = (ms) => Math.floor((ms - zone(ms)) / TAG);
 const datumKey = (ms) => { const d = new Date(ms); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); };
-const keyZuMs = (k) => new Date(k + "T12:00:00").getTime();
+const keyZuMs = (k) => { let t = MITTAG.get(k); if (t === undefined) MITTAG.set(k, (t = new Date(k + "T12:00:00").getTime())); return t; };
 const tagDanach = (k, n = 1) => datumKey(keyZuMs(k) + n * TAG);
 const heuteKey = () => datumKey(jetzt());
 const mehrzahl = (n, eins, viele) => n + " " + (n === 1 ? eins : viele);

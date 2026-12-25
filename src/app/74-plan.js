@@ -187,12 +187,15 @@ function baustellenKarte(p) {
 const sucheNorm = (x) => String(x || "").toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 // zweite Schreibweise: Umlaut ohne e (wer „Leseflussigkeit“ tippt, findet auch „Leseflüssigkeit“)
 const sucheNorm2 = (x) => String(x || "").toLowerCase().replace(/ß/g, "ss").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+// beide Schreibweisen je Text nur einmal bilden (ab 7.37), sonst rechnet jeder Buchstabe alles neu
+const SUCH_FORM = new Map();
+function sucheForm(text) { let f = SUCH_FORM.get(text); if (!f) SUCH_FORM.set(text, (f = [sucheNorm(text), sucheNorm2(text)])); return f; }
 S.suche = { q: "", pid: null, offen: null };
 function sucheTreffer(q, pid) {
   const woerter = sucheNorm(q).split(/\s+/).filter((w) => w.length > 1);
   if (!woerter.length) return [];
   const ps = (S.index.pruefungen || []).filter((p) => !pid || p.id === pid), treffer = [];
-  const passt = (text) => { const t = sucheNorm(text), t2 = sucheNorm2(text); return woerter.every((w) => t.includes(w) || t2.includes(w)); };
+  const passt = (text) => { const [t, t2] = sucheForm(text); return woerter.every((w) => t.includes(w) || t2.includes(w)); };
   for (const p of ps) for (const m of modsVon(p)) {
     for (const v of m.vorlesungen || []) if (v.recap) for (const teil of String(v.recap).split(/\n(?=###\s)/)) {
       const kopf = (teil.match(/^###\s+(.+)/) || [])[1];
