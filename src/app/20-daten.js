@@ -36,7 +36,7 @@ const GID = (() => { let g = ls.get("kt-gid", null); if (!g) { g = Math.random()
 const S = {
   index: null, module: {}, items: {}, einheiten: {}, vorgelesen: new Set(),
   prog: leer(), profil: leerProfil(), herkunft: {},
-  speicher: "laedt", speicherFehler: null, store: null, cloud: null, nutzer: null, anmeldung: null, anmeldeFehler: null,
+  speicher: "laedt", speicherFehler: null, ohneNetz: false, store: null, cloud: null, nutzer: null, anmeldung: null, anmeldeFehler: null,
   ansicht: ls.get("kt-ansicht5", { name: "start" }) || { name: "start" }, lektion: null, klausur: null, ergebnis: null,
   opt: { toene: true, denken: true, thema: "system", ...ls.get("kt-opt", {}) },
   wahl: ls.get("kt-wahl5", {}), offen: {},

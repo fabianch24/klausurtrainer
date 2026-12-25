@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.34 (25.12.): Lernstand sicher (ohne Netz, zwei Geräte, voller Speicher; `tests/sicherung_test.js`, nicht wiederholen). Online wird nur nach gelesenem Stand und mit `merge` geschrieben (neue Felder nie durch Weglassen löschen, sondern mit Zeit oder `weg`). `ls` hat einen Überlauf in IndexedDB (kt-ueberlauf), für Schlüssellisten `ls.keys()`. Offen für Fabian: siehe „Offen“.
 - 7.33 (25.12.): „Einfach erklärt“ aller Februar-Vorlesungen und die 51 Sprint-Paare gegen die Folien geprüft, 31 Stellen korrigiert (nicht wiederholen; neue Vorlesungen der Automatik gegenlesen, deren „Einfach erklärt“ hatte Wortunfälle). Nebenbei: Folie Fd1 V4 F3 sagt „> 100 Wörter pro Sekunde“, richtig ist pro Minute (so in der App).
 - 7.32 (25.12.): Lernspiele geprüft: Stoff aller Vorlesungen in Blitzrunde und Leiter, Erklärungen überall vorhanden. Behoben: falsch in Blitz/Leiter kommt beim Wiederholen (`spielFehler`, 76-blitz.js), 51 Sprint-Paare ergänzt (`<kz>/paare.json`; nach neuen Vorlesungen im Januar Paare je Vorlesung zählen). Nicht wiederholen.
 - 7.31 (25.12.): Gesamtstoff vor der Klausur: Lernzettel → „Schnelldurchgang“ (`schnellDurchgang` in 73-lernzettel.js; Merksätze aus semester.json + „Klausurrelevant“ der Zusammenfassung), Endspurt-Knopf „Stoff durchgehen“. Nicht wiederholen.
@@ -56,6 +57,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Offen
+- Fabian entscheiden lassen: (a) handschriftliche Notizen liegen nur auf dem Gerät; bei gelöschten Browserdaten oder neuem Gerät sind sie weg. Abgleich übers Konto wäre kostenlos (eigene Regeln reichen), aber ein neuer Weg für die Daten. (b) Abmelden ohne Netz löscht den noch nicht hochgeladenen Stand (`abmelden` in 30-speicher.js; Änderung an der Anmeldung).
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
 - Moodle-Selbsttests Sprachwissenschaft (WELL, Kurs 9883) sind seit 7.24 eingearbeitet (`fw1/zusatz`, Kennung `-w`, eigene Fragen; Uni-Fragen nie wörtlich ins öffentliche Repo). Semantik und Pragmatik waren am 24.12. noch gesperrt, Input 1–3 (Unterrichtsbezug) auch: im Januar nachsehen. Fabian ist eingeschrieben; 8 Testversuche sind offen, nichts abgegeben.

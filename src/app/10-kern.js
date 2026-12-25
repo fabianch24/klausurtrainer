@@ -25,10 +25,33 @@ function s(tag, attrs, ...kids) {
   return el;
 }
 const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+// Voller Browserspeicher (ab 7.34): localStorage fasst nur etwa 5 MB, handschriftliche Notizen füllen das bis zur Klausur. Was nicht mehr
+// hineinpasst, liegt in der größeren Datenbank des Browsers (IndexedDB „kt-ueberlauf“) und hat dann Vorrang. Nichts wird umgezogen.
+const UEBER = new Map(), ueberNeu = new Set();
+let ueberDb = null;
+const ueberOeffnen = () => ueberDb || (ueberDb = new Promise((ok, nein) => { const r = indexedDB.open("kt-ueberlauf", 1); r.onupgradeneeded = () => r.result.createObjectStore("w"); r.onsuccess = () => { r.result.onversionchange = () => { r.result.close(); ueberDb = null; }; ok(r.result); }; r.onerror = () => nein(r.error); }));
+function ueberSchreiben(k, v) {
+  const voll = () => { if (v !== undefined && typeof toast === "function") toast("Speicher voll: Das Letzte ist auf diesem Gerät nicht gesichert."); };
+  ueberOeffnen().then((db) => { const t = db.transaction("w", "readwrite"); if (v === undefined) t.objectStore("w").delete(k); else t.objectStore("w").put(v, k); t.onabort = voll; }).catch(voll);
+}
+function ueberlaufLaden() {
+  const lesen = ueberOeffnen().then((db) => new Promise((ok) => {
+    const r = db.transaction("w").objectStore("w").openCursor();
+    r.onerror = () => ok();
+    r.onsuccess = () => { const c = r.result; if (!c) return ok(); if (!ueberNeu.has(c.key)) UEBER.set(c.key, c.value); c.continue(); };
+  })).catch(() => {});
+  return Promise.race([lesen, new Promise((ok) => setTimeout(ok, 1500))]);
+}
 const ls = {
-  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
-  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+  get(k, d) { try { const v = UEBER.has(k) ? UEBER.get(k) : localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) {
+    let t; try { t = JSON.stringify(v); } catch (e) { return; }
+    ueberNeu.add(k);
+    try { localStorage.setItem(k, t); if (UEBER.delete(k)) ueberSchreiben(k); }
+    catch (e) { if (window.indexedDB) { UEBER.set(k, t); ueberSchreiben(k, t); } }
+  },
+  del(k) { ueberNeu.add(k); try { localStorage.removeItem(k); } catch (e) {} if (UEBER.delete(k)) ueberSchreiben(k); },
+  keys() { try { return [...new Set([...Object.keys(localStorage), ...UEBER.keys()])]; } catch (e) { return [...UEBER.keys()]; } },
 };
 const BUCHST = "ABCDEF", TAG = 86400000;
 const pad = (n) => String(n).padStart(2, "0");

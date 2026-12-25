@@ -48,6 +48,7 @@ if [ "$ART" = "voll" ]; then
   node tests/spielteil_test.js # Spiele getrennt nach Teil (ab 6.16)
   node tests/merken_test.js # Merken und Merkliste (ab 6.12)
   node tests/lesen_test.js # Zusammenfassung vor den Fragen, Karten ausblendbar (ab 6.21)
+  node tests/sicherung_test.js # ohne Netz, zwei Geräte, voller Speicher (ab 7.34)
   node tests/felder_test.js # Feldermodell-Trainer (ab 6.22)
 fi
 echo "Alle Prüfungen bestanden ($ART)."

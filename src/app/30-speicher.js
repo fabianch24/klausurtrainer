@@ -102,17 +102,29 @@ function hochladen(store, { remote, rProfil }) {
   lokalSichern();
   return schreibeDocs(store, [...mods], verlaufNeu, stabil(S.profil) !== stabil(rProfil), meldNeu);
 }
+// Ohne Netz (ab 7.34): Nie auf Grund eines veralteten Stands schreiben, sonst verschwindet online, was ein anderes Gerät inzwischen
+// gelernt hat. Alles bleibt in diesem Browser; sobald der Online-Stand wieder lesbar ist, wird zusammengeführt und hochgeladen.
+const ohneNetz = (e) => /unavailable|timeout/.test((e && e.code) || "");
 async function verbinde(store) {
-  const stand = await holen(store);
-  S.store = store; S.speicher = store.art;
-  schreibKette = schreibKette.then(() => hochladen(store, stand));
+  let stand = null;
+  try { stand = await holen(store); }
+  catch (e) { if (!ohneNetz(e)) throw e; letzterAbgleich = 0; }
+  S.store = store; S.speicher = store.art; S.ohneNetz = !stand;
+  if (stand) schreibKette = schreibKette.then(() => hochladen(store, stand));
 }
+function abgleichen(store) {
+  schreibKette = schreibKette.then(async () => { try { const stand = await holen(store); S.ohneNetz = false; await hochladen(store, stand); pruefeStempel(true); renderWennRuhig(); } catch (e) {} });
+}
+addEventListener("online", () => { if (S.store) abgleichen(S.store); });
 function speichern(mods, mitVerlauf, mitProfil, mitMeldungen) {
   lokalSichern();
   const store = S.store; if (!store) return;
   schreibKette = schreibKette.then(async () => {
     // Liegt der letzte Abgleich länger zurück, erst den Online-Stand holen. So überschreibt ein lange offenes Gerät nichts Neueres.
-    if (Date.now() - letzterAbgleich > 90000) { try { await holen(store); lokalSichern(); } catch (e) {} }
+    if (Date.now() - letzterAbgleich > 90000) {
+      try { const stand = await holen(store); S.ohneNetz = false; await hochladen(store, stand); }
+      catch (e) { if (ohneNetz(e)) { S.ohneNetz = true; return; } }
+    }
     await schreibeDocs(store, mods, mitVerlauf, mitProfil, mitMeldungen);
   });
 }
@@ -132,6 +144,9 @@ async function schreibeDocs(store, mods, mitVerlauf, mitProfil, mitMeldungen) {
   for (const [id, body] of auftraege) await schreibe(store, id, body);
   if (mitProfil && store.art === "google") profilVeroeffentlichen(); // öffentliches Profil mitziehen (oder löschen, wenn privat)
 }
+// Leere Objekte weglassen: Beim Zusammenführen würde Firestore damit das ganze Feld online leeren.
+const ohneLeere = (o) => (!o || typeof o !== "object" || Array.isArray(o) ? o
+  : Object.fromEntries(Object.entries(o).map(([k, v]) => [k, ohneLeere(v)]).filter(([, v]) => !(v && typeof v === "object" && !Array.isArray(v) && !Object.keys(v).length))));
 async function schreibe(store, id, body) {
   const sauber = JSON.parse(JSON.stringify(body)); // Firestore nimmt keine undefined-Werte
   for (let versuch = 0; versuch < 2; versuch++) {
@@ -148,7 +163,7 @@ document.addEventListener("visibilitychange", () => {
   if (document.visibilityState !== "visible" || !S.index) return;
   const store = S.store;
   if (store && Date.now() - letzterAbgleich > 60000) {
-    schreibKette = schreibKette.then(async () => { try { const stand = await holen(store); await hochladen(store, stand); pruefeStempel(true); renderWennRuhig(); } catch (e) {} });
+    abgleichen(store);
   } else renderWennRuhig();
 });
 
@@ -254,11 +269,12 @@ async function nachAnmeldung(fb, user) {
   S.nutzer = { name: user.displayName || user.email || "Google-Konto", vorname: String(user.displayName || "").trim().split(/\s+/)[0] || "" }; S.uid = user.uid;
   try {
     await datenbank(fb);
-    const { collection, doc, getDocs, setDoc } = fb.fsM, pfad = ["nutzer", user.uid, "daten"];
+    const { collection, doc, getDocsFromServer, setDoc } = fb.fsM, pfad = ["nutzer", user.uid, "daten"];
     S.fb = gemeinschaft(fb, user.uid);
     await verbinde({ art: "google",
-      liste: async () => (await getDocs(collection(fb.db, ...pfad))).docs.map((d) => ({ id: d.id, data: d.data() || {} })),
-      schreibe: (id, body) => setDoc(doc(fb.db, ...pfad, id), body) });
+      liste: async () => (await getDocsFromServer(collection(fb.db, ...pfad))).docs.map((d) => ({ id: d.id, data: d.data() || {} })),
+      // zusammenführen statt ersetzen: Ein Schreiben, das ohne Netz gewartet hat, nimmt online nichts weg
+      schreibe: (id, body) => setDoc(doc(fb.db, ...pfad, id), ohneLeere(body), { merge: true }) });
     pruefeStempel(true);
     nachAnmeldungGemeinschaft();
     kiStatusLaden(true); // kurz und ohne Modell; der gespeicherte Stand zeigt den Reiter schon vorher
