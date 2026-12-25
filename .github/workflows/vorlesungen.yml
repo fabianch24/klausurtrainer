@@ -7,7 +7,7 @@
 name: Neue Vorlesungen
 # Bis 11.12.2026 (jetzt abgeschaltet, siehe schedule) – ab 5.63 (Fabian: „Ich habe feste Zeiten, vielleicht kannst du das in GitHub einbauen“): zusätzlich kurze Läufe zu den Vorlesungszeiten
 # aus dem Stundenplan (Uhrzeit Frankfurt), jeweils 25 Minuten nach Beginn und 45 Minuten nach Ende, kurz nachdem das Google-Skript die Folien
-# aus Moodle geholt hat (10 Minuten nach Beginn, 30 Minuten nach Ende). Kurze Läufe bauen nur neue Vorlesungen; Drive-Wissen, Mitlesen und
+# aus Moodle geholt hat (10 Minuten nach Beginn, 30 Minuten nach Ende). Kurze Läufe bauen nur neue Vorlesungen; Drive-Wissen und
 # Lernen laufen in den zwei vollen Läufen am Morgen und am Abend. Ändern sich die Zeiten, hier und in Code.gs (STUNDENPLAN_START) anpassen.
 #   Montag 10–12 Arithmetik, 12–14 Sprachwissenschaft · Dienstag 8–10 Sb2 und Übung, 10–12 Ästhetische Bildung
 #   Mittwoch 10–12 Sb2 · Donnerstag 10–12 Sb1, 12–14 Literaturdidaktik
@@ -92,14 +92,6 @@ jobs:
         if: env.SCHNELL != '1'
         continue-on-error: true
         run: node werkzeug/wissen/drive.mjs
-      - name: Folie für Folie (Mitlesen, ab 5.56)
-        id: mitlesen
-        if: env.SCHNELL != '1'
-        continue-on-error: true
-        env:
-          MITLESEN_MAX: "6"
-          MITLESEN_MINUTEN: "15"
-        run: node werkzeug/vorlesung/mitlesen.mjs
       # Ab 5.71: Einfach erklärt (Erklärung in Alltagssprache, Beispiel, Fachbegriffe je Abschnitt des Überblicks, mit Zweitprüfung gegen die Folien)
       - name: Einfach erklärt (ab 5.71)
         id: einfach
@@ -127,7 +119,7 @@ jobs:
         run: python3 src/bauen.py alles > /dev/null && python3 src/ki_material.py > /dev/null && node werkzeug/lernen/lernen.mjs # fragen/index.json entsteht erst beim Bauen
       - name: Etwas Neues?
         id: alles
-        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.mitlesen.outputs.neu == '1' || steps.einfach.outputs.neu == '1' || steps.semester.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
+        run: echo "neu=${{ (steps.neu.outputs.neu == '1' || steps.wissen.outputs.neu == '1' || steps.einfach.outputs.neu == '1' || steps.semester.outputs.neu == '1' || steps.lernen.outputs.neu == '1') && '1' || '0' }}" >> "$GITHUB_OUTPUT"
       - name: Browser aus dem Zwischenspeicher
         if: steps.alles.outputs.neu == '1'
         uses: actions/cache@v4
@@ -150,9 +142,6 @@ jobs:
         run: |
           node werkzeug/vorlesung/neu.mjs --rot
           gh issue create --title "Lernpfad: neue Einheit nicht übernommen" --body "Die automatisch erstellte Einheit hat die Prüfungen der App nicht bestanden und wurde verworfen. Nächster Versuch beim nächsten Lauf (höchstens 3). Protokoll: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
-      - name: Mitlesen bei Rot zurücknehmen
-        if: steps.mitlesen.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
-        run: (git checkout -- 'src/inhalt/*/mitlesen' 2>/dev/null || true) && git clean -fdq src/inhalt/*/mitlesen
       - name: Einfach erklärt bei Rot zurücknehmen
         if: steps.einfach.outputs.neu == '1' && steps.pruefen.outcome == 'failure'
         run: (git checkout -- 'src/inhalt/*/einfach' 2>/dev/null || true) && git clean -fdq src/inhalt/*/einfach
@@ -176,10 +165,9 @@ jobs:
           if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
           MSG="${{ steps.neu.outputs.nachricht }}"
           if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" = "1" ]; then MSG="${{ steps.wissen.outputs.nachricht }}"; fi
-          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.mitlesen.outputs.nachricht }}"; fi
-          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ]; then MSG="${{ steps.einfach.outputs.nachricht }}"; fi
-          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ] && [ "${{ steps.einfach.outputs.neu }}" != "1" ]; then MSG="${{ steps.semester.outputs.nachricht }}"; fi
-          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.mitlesen.outputs.neu }}" != "1" ] && [ "${{ steps.einfach.outputs.neu }}" != "1" ] && [ "${{ steps.semester.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ]; then MSG="${{ steps.einfach.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.einfach.outputs.neu }}" != "1" ]; then MSG="${{ steps.semester.outputs.nachricht }}"; fi
+          if [ "${{ steps.neu.outputs.neu }}" != "1" ] && [ "${{ steps.wissen.outputs.neu }}" != "1" ] && [ "${{ steps.einfach.outputs.neu }}" != "1" ] && [ "${{ steps.semester.outputs.neu }}" != "1" ]; then MSG="${{ steps.lernen.outputs.nachricht }}"; fi
           [ -n "$MSG" ] || MSG="Lernpfad: Stand der Verarbeitung aktualisiert" # nur verarbeitet.json oder olat-stand.json geändert
           git commit -q -m "$MSG"
           git pull -q --rebase origin main

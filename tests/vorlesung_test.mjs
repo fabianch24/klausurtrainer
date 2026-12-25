@@ -120,6 +120,11 @@ const holen = async (url, opt = {}) => {
     for (const m of t.matchAll(/\[(a\d\d)\] Aussage: Aussage (\d+)/g)) loesungen.push({ id: m[1], wahr: +m[2] % 2 === 0 });
     return antwort({ loesungen });
   }
+  // Feinschliff (ab 7.47)
+  if (/an der Form errät/.test(system)) return antwort({ fragen: [], aussagen: [] });
+  if (/vervollständigst eine Lernzusammenfassung/.test(system)) return antwort({ koennen: ["Das **Morphem** als kleinste Einheit (F3).", "Die **Komposition** von Wörtern (F6–7).", "Die **Derivation** mit Affixen (F6–7).", "Ohne Folienangabe fällt weg."],
+    ergaenzungen: [{ abschnitt: "u1", punkte: ["**Allomorph**: Variante eines Morphems (F4).", "Folie gibt es nicht (F99)."] }] });
+  if (/falsche Antwort gewählt/.test(system)) return antwort({ saetze: [{ id: "f01", antwort: "C", satz: "C bezeichnet laut Folie einen anderen Begriff der Wortbildung." }, { id: "f01", antwort: "A", satz: "Die richtige Lösung bekommt keinen Satz dazu, sie fällt weg." }] });
   return new Response("?", { status: 500 });
 };
 const MODULE = { fw1: { id: "fw1-spr", titel: "Einführung in die Sprachwissenschaft", format: { optionen: [4, 5, 6], einfach: false },
@@ -136,7 +141,9 @@ ok(z.d2.ergebnis === "einheit" && z.d2.nr === 6 && z.d5.ergebnis === "tutorium" 
 const e6 = JSON.parse(fs.readFileSync(path.join(tmp, "src", "inhalt", "fw1", "v06.json"), "utf8"));
 ok(e6.meta.nr === 6 && e6.meta.folien === 12 && e6.meta.datei === "Eingang/FW1 Sprachwissenschaft/EV6_morpho1.pdf" && e6.karten.length === 11 && e6.meta.entfernt === 2 && e6.fragen.length === 9 && /flash-lite/.test(e6.meta.modelle.gegenprobe || ""), "Einheit gespeichert, beanstandete Karte und in der Gegenprobe unklare Frage entfernt");
 ok(/^## F1\n/.test(fs.readFileSync(path.join(tmp, "material", "fw1-v06.k.txt"), "utf8")), "Folientext fürs KI-Material im Format ## F<n>");
-ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 6, "Genau sechs Modellaufrufe (Einordnen, Bauen, Prüfen, Gegenprobe, Bestätigung der unklaren Frage, Zweitprüfung), Ausgabe für den Workflow");
+ok(ausgabe.neu === "1" && /fw1 Vorlesung 6 \(Morphologie I\)/.test(ausgabe.nachricht) && aufrufe.filter((x) => x === "gemini").length === 10, "Genau zehn Modellaufrufe (Einordnen, Bauen, Prüfen, Gegenprobe, Bestätigung der unklaren Frage, Zweitprüfung; Zusammenfassung und falsche Antworten mit je einer Prüfung), Ausgabe für den Workflow");
+ok(!e6.meta.offen && /^### Klausurrelevant: Das musst du können\n- Das \*\*Morphem/.test(e6.recap) && /\*\*Allomorph\*\*/.test(e6.recap) && !/F99|fällt weg/.test(e6.recap), "Feinschliff: „Das musst du können“ und Ergänzung, ohne gültige Folie fällt weg");
+ok(Object.keys(e6.fragen[0].falsch || {}).join() === "C", "Feinschliff: Satz zur falschen Antwort, nicht zur richtigen");
 ok(e6.meta.modelle && e6.meta.modelle.geprueft && /flash-lite/.test(e6.meta.modelle.zweit || ""), "Überblick zweimal geprüft, zweites Mal mit einem anderen Modell (" + JSON.stringify(e6.meta.modelle) + ")");
 const vorher = aufrufe.length;
 await V.lauf(K);
@@ -158,6 +165,33 @@ ok(py.status === 0 && v6 && v6.auto === true && /Folie/.test(v6.recap) && m.frag
 const nrn = m.vorlesungen.map((v) => v.nr);
 ok(nrn.includes(6) && nrn.every((n, i) => i === 0 || nrn[i - 1] < n), "Vorlesungen nach Nummer sortiert (" + nrn.join() + ")");
 fs.rmSync(tmp, { recursive: true, force: true }); fs.rmSync(kopie, { recursive: true, force: true });
+{ // Feinschliff: erratbare Lösungen, Mehrfachfragen, ausgefallene Schritte nachholen
+  const F = await import("../werkzeug/vorlesung/veredeln.mjs");
+  const f = { antworten: ["die lange und ganz genaue richtige Antwort mit allen Einzelheiten", "kurz", "knapp", "kaum"], richtig: [0] };
+  ok(F.erratbar(f) && !F.erratbar({ antworten: ["Haus", "Baum", "Maus"], richtig: [0] }) && F.erratbar({ antworten: ["manchmal so", "immer anders", "nur dies"], richtig: [0] }), "Erratbare Lösungen: längste Antwort oder Signalwörter");
+  const seiten = Array.from({ length: 12 }, (_, i) => "Folie " + i + " " + "Stoff zur Lektüre und zum Lesen in der Grundschule. ".repeat(5));
+  const E = { recap: "### Klausurrelevant: Das musst du können\n- x (F1)\n### A\ny (F2)", karten: [], aussagen: [], fragen: [{ id: "fd1-v11-f01", frage: "Frage?", antworten: f.antworten, richtig: [0], folie: 2 }] };
+  const stelle = (kaputt) => async (url, opt) => {
+    const b = JSON.parse(opt.body), system = b.systemInstruction.parts[0].text, text = b.contents[0].parts[0].text;
+    const a = (o) => new Response(JSON.stringify({ candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify(o) }] } }] }));
+    if (/an der Form errät/.test(system)) return a({ fragen: [{ id: "f01", falsch: ["eine ebenso lange und genaue falsche Antwort mit Einzelheiten", "eine zweite falsche Antwort, die auch genau gebaut ist", "eine dritte falsche Antwort mit ähnlich vielen Wörtern"] }] });
+    if (/MEHREREN/.test(system)) return kaputt ? new Response("x", { status: 500 }) : a({ fragen: [1, 2, 3].map((n) => ({ frage: "Mehrfach " + n + "?", richtig: ["eins", "zwei"], falsch: ["drei", "vier", "fünf"], erklaerung: "Eins und zwei stehen so auf der Folie genannt.", folie: "3" })) });
+    if (/löst Aufgaben allein/.test(system)) return a({ loesungen: [...text.matchAll(/\[(f\d\d)\] Frage: .*\n((?:  [A-F]\) .*\n?)+)/g)].map((m) => ({ id: m[1], richtig: [...m[2].matchAll(/([A-F])\) (?:eins|zwei|die lange[^\n]*)$/gm)].map((x) => x[1]) })) });
+    if (/falsche Antwort gewählt/.test(system)) return a({ saetze: [] });
+    return new Response("?", { status: 500 });
+  };
+  const w = fs.mkdtempSync(path.join(os.tmpdir(), "schliff-"));
+  fs.mkdirSync(path.join(w, "src", "inhalt", "fd1"), { recursive: true }); fs.mkdirSync(path.join(w, "material"));
+  const offen = await F.veredeln({ ...K, wurzel: w, holen: stelle(true) }, E, seiten, { kz: "fd1", nr: 11, einfach: true }, ["fair", "mehrfach"]);
+  ok(offen.join() === "mehrfach" && /ebenso lange/.test(E.fragen[0].antworten[1]) && E.fragen[0].antworten[0] === f.antworten[0], "Umformuliert und gegengeprüft, ausgefallener Schritt bleibt offen");
+  fs.writeFileSync(path.join(w, "src", "inhalt", "fd1", "v11.json"), JSON.stringify({ meta: { nr: 11, titel: "Neu", offen }, ...E }));
+  fs.writeFileSync(path.join(w, "material", "fd1-v11.k.txt"), V.kTxt(seiten));
+  const n = await V.nachholen({ ...K, wurzel: w, holen: stelle(false) }, { fd1: { format: { einfach: true } } });
+  const j = JSON.parse(fs.readFileSync(path.join(w, "src", "inhalt", "fd1", "v11.json"), "utf8"));
+  ok(n.length === 1 && !j.meta.offen && j.fragen.filter((q) => /-mc0\d$/.test(q.id) && q.mehrfach && q.richtig.length === 2).length === 3, "Nachholen: Mehrfachfragen der Literaturdidaktik kommen später dazu");
+  ok((await V.nachholen({ ...K, wurzel: w, holen: stelle(false) }, {})).length === 0, "Fertige Einheiten werden nicht mehr angefasst");
+  fs.rmSync(w, { recursive: true, force: true });
+}
 { // Prüfer nennt Kennungen in anderer Schreibweise: trotzdem anwenden
   const E = { recap: "### A\nx\n### B\ny", karten: [{ id: "fw1-v6-k01" }, { id: "fw1-v6-k02" }], fragen: [{ id: "fw1-v6-f01" }], aussagen: [{ id: "fw1-v6-a01" }, { id: "fw1-v6-a02" }], reihen: [] };
   const r = V.anwenden(E, [{ id: "fw1-v6-k01", urteil: "falsch" }, { id: "[A2]", urteil: "unbelegt" }, { id: "U2", urteil: "falsch" }, { id: "f1", urteil: "ok" }], { kz: "fw1", nr: 6 });
