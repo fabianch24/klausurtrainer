@@ -9,6 +9,7 @@ E.recap("""
 - **Bildungsexpansion**: Primar im 19., Sekundar im 20. Jh., Hochschulen in der 2. Hälfte des 20. Jh.; Tertiarisierung; duale Ausbildung (F18).
 - **Bildungsausgaben**: öffentlich vs. privat, wo private Ausgaben anfallen (F20–29).
 - **Governance**: Tracking (je früher, desto größer der Einfluss des Elternhauses), Dezentralisierung, Föderalismus, Schulautonomie, Privatisierung (F31–46).
+- **Governance** heißt Steuerung und Regelung (frz. *gouverner*, lat. *gubernare*) und ergänzt den Begriff des Regierens (F31).
 - **Deutschland im Vergleich**: sehr frühes Tracking, Bildungsföderalismus (F47–53).
 
 ### Was ist ein Bildungssystem?
