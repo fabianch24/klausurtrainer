@@ -63,6 +63,8 @@ button:disabled { cursor: default; }
 .tab[aria-current="page"] { color: var(--blau); background: var(--blau-hell); border-color: var(--blau); }
 body.im-spiel #kopf, body.im-spiel #tabs { display: none; }
 body.im-spiel .wrap { padding-block: 0; max-width: none; }
+/* Tablet und PC: Test und Spiele bleiben so breit wie die übrigen Seiten; die Lektion (.spiel) regelt das selbst */
+body.im-spiel #app > :not(.spiel) { width: 100%; max-width: 720px; margin-inline: auto; }
 
 /* ---------- Knöpfe ---------- */
 .knopf { --k: var(--blau); --k-tief: var(--blau-tief); --k-text: var(--auf-blau);
@@ -386,6 +388,9 @@ figure.grafik svg { display: block; max-width: 100%; height: auto; margin: 0 aut
 /* ---------- Probeklausur ---------- */
 .k-kopf { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--papier); padding: 10px 0; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--linie); }
 .k-kopf .timer { font-family: var(--font-mono); font-weight: 700; padding: 4px 10px; border-radius: 9px; background: var(--blatt); border: 1px solid var(--linie-2); }
+/* schmale Handys (360 px): Titel, Zeit und „Abgeben“ passen in eine Zeile, sonst bricht sie um statt überzustehen */
+.k-kopf { flex-wrap: wrap; }
+@media (max-width: 420px) { .k-kopf { gap: 7px; font-size: .92rem; } .k-kopf .timer { padding: 4px 7px; } .k-kopf .knopf.klein { padding: 7px 11px; } }
 .k-kopf .timer.knapp { color: var(--rot); border-color: var(--rot); }
 .k-punkte { display: flex; flex-wrap: wrap; gap: 5px; }
 .k-punkte button { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--linie-2); background: var(--blatt); font-size: .75rem; font-weight: 700; color: var(--tinte-2); padding: 0; font-variant-numeric: tabular-nums; }
@@ -865,7 +870,7 @@ select.eingabe { appearance: auto; }
 .recap-stimme .knopf .ic { width: 18px; height: 18px; }
 .recap-stimme .knopf[aria-pressed="true"] { --k: var(--blau); --k-text: var(--auf-blau); box-shadow: none; }
 /* Begriffe-Sprint (ab 5.79) */
-.sprint-logo { background: linear-gradient(135deg, var(--aurora-4), var(--blau)); box-shadow: 0 8px 24px color-mix(in srgb, var(--blau) 35%, transparent); }
+.sprint-logo { background: linear-gradient(135deg, var(--fach-flaeche), var(--fach-flaeche-2)); box-shadow: 0 8px 24px color-mix(in srgb, var(--blau) 35%, transparent); }
 .sprint-punkte { display: flex; gap: 5px; }
 .sprint-punkte i { width: 26px; height: 8px; border-radius: 999px; background: var(--blatt-2); box-shadow: inset 0 0 0 1px var(--linie-2); }
 .sprint-punkte i.fertig { background: var(--gruen); box-shadow: none; }

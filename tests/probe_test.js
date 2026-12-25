@@ -17,7 +17,14 @@ const k = (x) => `[data-k="${x}"]`;
     let doppelt = [], anzahl = 0;
     for (let r = 0; r < runden; r++) {
       await p.evaluate((m) => window.__kt.geh('test', { pid: window.__kt.S.index.pruefungen.find((x) => x.module.includes(m)).id }), modul);
-      await p.click(k('test-start')); await p.click(k('k-abgeben')); await p.click(k('k-abgeben-ja'));
+      await p.click(k('test-start'));
+      if (!r) { // schmale Handys: die Kopfzeile der Klausur darf nicht überstehen
+        await p.setViewportSize({ width: 360, height: 740 });
+        const b360 = await p.evaluate(() => document.documentElement.scrollWidth);
+        ok(b360 <= 360, `${modul}: Probeklausur passt auf 360 px (${b360})`);
+        await p.setViewportSize({ width: 390, height: 800 });
+      }
+      await p.click(k('k-abgeben')); await p.click(k('k-abgeben-ja'));
       const ids = await p.evaluate(() => window.__kt.S.prog.verlauf.find((v) => v.ids).ids);
       // einzelne Fragen (Aussagen in Gruppen werden knapper und sind hier nicht mitgezählt)
       const fragen = await p.evaluate((l) => l.filter((i) => window.__kt.S.items[i].typ !== 'a'), ids);

@@ -246,7 +246,7 @@
    "folie": 50
   },
   {
-   "id": "fw1-fe-v210",
+   "id": "fw1-fe-v210", "satz": "Marianne hat gestern behauptet, dass Peter ein Buch gekauft hat",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -297,7 +297,7 @@
    }
   },
   {
-   "id": "fw1-fe-v211",
+   "id": "fw1-fe-v211", "satz": "Hans fragt, ob Maria Spanisch lernt",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -527,7 +527,7 @@
    "folie": 53
   },
   {
-   "id": "fw1-fe-v107",
+   "id": "fw1-fe-v107", "satz": "Fahr im Sommer nach Florenz, wenn du es dir leisten kannst",
    "typ": "V1",
    "stufe": 2,
    "teile": [
@@ -578,7 +578,7 @@
    }
   },
   {
-   "id": "fw1-fe-v108",
+   "id": "fw1-fe-v108", "satz": "Pack die Badehose ein, Du Knilch",
    "typ": "V1",
    "stufe": 3,
    "teile": [
@@ -603,7 +603,7 @@
    "folie": 53
   },
   {
-   "id": "fw1-fe-v109",
+   "id": "fw1-fe-v109", "satz": "Wenn du es dir leisten kannst, fahr nach Florenz",
    "typ": "V1",
    "stufe": 3,
    "teile": [
@@ -995,7 +995,7 @@
    "folie": 60
   },
   {
-   "id": "fw1-fe-v213",
+   "id": "fw1-fe-v213", "satz": "Frau Schulz hat gehofft, dass sie im Sommer verreisen kann",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1042,7 +1042,7 @@
    }
   },
   {
-   "id": "fw1-fe-v214",
+   "id": "fw1-fe-v214", "satz": "Peter wird morgen das Buch lesen, das Maria ihm geschenkt hat",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1075,7 +1075,7 @@
    "folie": 55
   },
   {
-   "id": "fw1-fe-v215",
+   "id": "fw1-fe-v215", "satz": "Der Hans hat sich gefreut, weil die Bücher angekommen sind",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1176,7 +1176,7 @@
    "folie": 65
   },
   {
-   "id": "fw1-fe-v218",
+   "id": "fw1-fe-v218", "satz": "Ich weiß, dass Peter krank ist",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1219,7 +1219,7 @@
    }
   },
   {
-   "id": "fw1-fe-v219",
+   "id": "fw1-fe-v219", "satz": "Dass Peter krank ist, weiß ich",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1262,7 +1262,7 @@
    }
   },
   {
-   "id": "fw1-fe-v220",
+   "id": "fw1-fe-v220", "satz": "Tim hat sie gefragt, ob sie ein Geschenk besorgen kann",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1313,7 +1313,7 @@
    }
   },
   {
-   "id": "fw1-fe-v221",
+   "id": "fw1-fe-v221", "satz": "Eva kommt nach, sobald sie ihre Arbeit erledigt hat",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1360,7 +1360,7 @@
    }
   },
   {
-   "id": "fw1-fe-v222",
+   "id": "fw1-fe-v222", "satz": "Er hat ein Urteil bekommen, das sehr hart ausfällt",
    "typ": "V2",
    "stufe": 3,
    "teile": [
@@ -1558,14 +1558,14 @@
   },
   {"id": "fw1-fe-v224", "typ": "V2", "stufe": 2, "teile": [["Die Nachbarin aus Kassel", "VF"], ["singt", "LSK"]], "erkl": "„aus Kassel“ ist ein Attribut zu „Die Nachbarin“ und gehört zur selben Konstituente. Deshalb steht alles zusammen im Vorfeld. Mittelfeld, rechte Satzklammer und Nachfeld bleiben leer.", "folie": 45},
   {"id": "fw1-fe-v225", "typ": "V2", "stufe": 2, "teile": [["Im Keller", "VF"], ["wird", "LSK"], ["heute", "MF"], ["geputzt", "RSK"]], "erkl": "Passiv ohne Subjekt: Die Ortsangabe „Im Keller“ besetzt das Vorfeld, das finite „wird“ steht in der LSK, das Partizip „geputzt“ in der RSK.", "folie": 44},
-  {"id": "fw1-fe-v226", "typ": "V2", "stufe": 3, "teile": [["Dass du angerufen hast", "VF"], ["hat", "LSK"], ["mich", "MF"], ["sehr", "MF"], ["gefreut", "RSK"]], "erkl": "Der ganze dass-Satz ist als Subjekt eine einzige Konstituente und steht im Vorfeld.", "folie": 69, "ns": {"von": 0, "teile": [["Dass", "LSK"], ["du", "MF"], ["angerufen hast", "RSK"]], "erkl": "Nebensatz: „Dass“ in der linken, „angerufen hast“ in der rechten Satzklammer."}},
-  {"id": "fw1-fe-v227", "typ": "V2", "stufe": 3, "teile": [["Wenn Toni Witze erzählt", "VF"], ["lache", "LSK"], ["ich", "MF"]], "erkl": "Der ganze wenn-Satz (Adverbialsatz) ist eine einzige Konstituente und steht im Vorfeld. Darum folgt direkt das finite Verb „lache“, das Subjekt „ich“ steht erst danach im Mittelfeld.", "folie": 31, "ns": {"von": 0, "teile": [["Wenn", "LSK"], ["Toni", "MF"], ["Witze", "MF"], ["erzählt", "RSK"]], "erkl": "Nebensatz: „Wenn“ in der linken, „erzählt“ in der rechten Satzklammer."}},
-  {"id": "fw1-fe-v228", "typ": "V2", "stufe": 3, "teile": [["Die Frage", "VF"], ["ob Mika Tee trinkt", "VF"], ["beschäftigt", "LSK"], ["mich", "MF"]], "erkl": "„Die Frage, ob Mika Tee trinkt“ ist zusammen eine Konstituente: Der ob-Satz ist Attribut zu „Frage“. Beides steht im Vorfeld, der ob-Satz gehört also nicht ins Nachfeld.", "folie": 31, "ns": {"von": 1, "teile": [["ob", "LSK"], ["Mika", "MF"], ["Tee", "MF"], ["trinkt", "RSK"]], "erkl": "Nebensatz: „ob“ in der linken, „trinkt“ in der rechten Satzklammer."}},
-  {"id": "fw1-fe-v229", "typ": "V2", "stufe": 3, "teile": [["Der Nachbar", "VF"], ["den ich kenne", "VF"], ["schnarcht", "LSK"]], "erkl": "Der Relativsatz gehört zu „Der Nachbar“. Beides zusammen ist eine Konstituente im Vorfeld; dahinter folgt nur noch das finite Verb in der linken Satzklammer.", "folie": 31, "ns": {"von": 1, "teile": [["den", "VF"], ["ich", "MF"], ["kenne", "RSK"]], "erkl": "Relativsatz: Er beginnt mit einem Pronomen, das im Vorfeld steht (Tutorium 8, Folie 24). Die linke Satzklammer bleibt leer."}},
-  {"id": "fw1-fe-v230", "typ": "V2", "stufe": 3, "teile": [["Nachdem Lea gegessen hat", "VF"], ["ist", "LSK"], ["sie", "MF"], ["ins Bett", "MF"], ["gegangen", "RSK"]], "erkl": "Der Nachdem-Satz füllt als eine Konstituente das Vorfeld. „ist“ und „gegangen“ bilden die Satzklammer.", "folie": 31, "ns": {"von": 0, "teile": [["Nachdem", "LSK"], ["Lea", "MF"], ["gegessen hat", "RSK"]], "erkl": "Nebensatz: „Nachdem“ in der linken, „gegessen hat“ in der rechten Satzklammer."}},
-  {"id": "fw1-fe-v231", "typ": "V2", "stufe": 3, "teile": [["Obwohl es stark regnet", "VF"], ["will", "LSK"], ["Paul", "MF"], ["mit dem Rad", "MF"], ["fahren", "RSK"]], "erkl": "Der Obwohl-Satz steht als eine Konstituente im Vorfeld. „will“ (finit) und „fahren“ (Infinitiv) klammern das Mittelfeld.", "folie": 31, "ns": {"von": 0, "teile": [["Obwohl", "LSK"], ["es", "MF"], ["stark", "MF"], ["regnet", "RSK"]], "erkl": "Nebensatz: „Obwohl“ in der linken, „regnet“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v226", "satz": "Dass du angerufen hast, hat mich sehr gefreut", "typ": "V2", "stufe": 3, "teile": [["Dass du angerufen hast", "VF"], ["hat", "LSK"], ["mich", "MF"], ["sehr", "MF"], ["gefreut", "RSK"]], "erkl": "Der ganze dass-Satz ist als Subjekt eine einzige Konstituente und steht im Vorfeld.", "folie": 69, "ns": {"von": 0, "teile": [["Dass", "LSK"], ["du", "MF"], ["angerufen hast", "RSK"]], "erkl": "Nebensatz: „Dass“ in der linken, „angerufen hast“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v227", "satz": "Wenn Toni Witze erzählt, lache ich", "typ": "V2", "stufe": 3, "teile": [["Wenn Toni Witze erzählt", "VF"], ["lache", "LSK"], ["ich", "MF"]], "erkl": "Der ganze wenn-Satz (Adverbialsatz) ist eine einzige Konstituente und steht im Vorfeld. Darum folgt direkt das finite Verb „lache“, das Subjekt „ich“ steht erst danach im Mittelfeld.", "folie": 31, "ns": {"von": 0, "teile": [["Wenn", "LSK"], ["Toni", "MF"], ["Witze", "MF"], ["erzählt", "RSK"]], "erkl": "Nebensatz: „Wenn“ in der linken, „erzählt“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v228", "satz": "Die Frage, ob Mika Tee trinkt, beschäftigt mich", "typ": "V2", "stufe": 3, "teile": [["Die Frage", "VF"], ["ob Mika Tee trinkt", "VF"], ["beschäftigt", "LSK"], ["mich", "MF"]], "erkl": "„Die Frage, ob Mika Tee trinkt“ ist zusammen eine Konstituente: Der ob-Satz ist Attribut zu „Frage“. Beides steht im Vorfeld, der ob-Satz gehört also nicht ins Nachfeld.", "folie": 31, "ns": {"von": 1, "teile": [["ob", "LSK"], ["Mika", "MF"], ["Tee", "MF"], ["trinkt", "RSK"]], "erkl": "Nebensatz: „ob“ in der linken, „trinkt“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v229", "satz": "Der Nachbar, den ich kenne, schnarcht", "typ": "V2", "stufe": 3, "teile": [["Der Nachbar", "VF"], ["den ich kenne", "VF"], ["schnarcht", "LSK"]], "erkl": "Der Relativsatz gehört zu „Der Nachbar“. Beides zusammen ist eine Konstituente im Vorfeld; dahinter folgt nur noch das finite Verb in der linken Satzklammer.", "folie": 31, "ns": {"von": 1, "teile": [["den", "VF"], ["ich", "MF"], ["kenne", "RSK"]], "erkl": "Relativsatz: Er beginnt mit einem Pronomen, das im Vorfeld steht (Tutorium 8, Folie 24). Die linke Satzklammer bleibt leer."}},
+  {"id": "fw1-fe-v230", "satz": "Nachdem Lea gegessen hat, ist sie ins Bett gegangen", "typ": "V2", "stufe": 3, "teile": [["Nachdem Lea gegessen hat", "VF"], ["ist", "LSK"], ["sie", "MF"], ["ins Bett", "MF"], ["gegangen", "RSK"]], "erkl": "Der Nachdem-Satz füllt als eine Konstituente das Vorfeld. „ist“ und „gegangen“ bilden die Satzklammer.", "folie": 31, "ns": {"von": 0, "teile": [["Nachdem", "LSK"], ["Lea", "MF"], ["gegessen hat", "RSK"]], "erkl": "Nebensatz: „Nachdem“ in der linken, „gegessen hat“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v231", "satz": "Obwohl es stark regnet, will Paul mit dem Rad fahren", "typ": "V2", "stufe": 3, "teile": [["Obwohl es stark regnet", "VF"], ["will", "LSK"], ["Paul", "MF"], ["mit dem Rad", "MF"], ["fahren", "RSK"]], "erkl": "Der Obwohl-Satz steht als eine Konstituente im Vorfeld. „will“ (finit) und „fahren“ (Infinitiv) klammern das Mittelfeld.", "folie": 31, "ns": {"von": 0, "teile": [["Obwohl", "LSK"], ["es", "MF"], ["stark", "MF"], ["regnet", "RSK"]], "erkl": "Nebensatz: „Obwohl“ in der linken, „regnet“ in der rechten Satzklammer."}},
   {"id": "fw1-fe-v232", "typ": "V2", "stufe": 3, "teile": [["Endlich zuhören", "VF"], ["soll", "LSK"], ["die Bande", "MF"]], "erkl": "Ausruf mit Verbzweit: „Endlich zuhören“ steht zusammen im Vorfeld, das finite „soll“ in der linken Satzklammer. Die rechte Satzklammer ist leer, weil der Infinitiv nach vorn gestellt wurde.", "folie": 60},
-  {"id": "fw1-fe-v233", "typ": "V2", "stufe": 3, "teile": [["Sie", "VF"], ["hat", "LSK"], ["als sie von der Party kam", "MF"], ["ein Taxi", "MF"], ["genommen", "RSK"]], "erkl": "Hier steht der als-Satz im Mittelfeld: Er liegt zwischen den Klammern „hat“ und „genommen“. Ein Nebensatz steht also nicht immer im Vorfeld oder Nachfeld.", "folie": 55, "ns": {"von": 2, "teile": [["als", "LSK"], ["sie", "MF"], ["von der Party", "MF"], ["kam", "RSK"]], "erkl": "Nebensatz: „als“ in der linken, „kam“ in der rechten Satzklammer."}},
-  {"id": "fw1-fe-v234", "typ": "V2", "stufe": 3, "teile": [["Sie", "VF"], ["hat", "LSK"], ["den Mann", "MF"], ["angerufen", "RSK"], ["der sie gestern als sie von der Party kam heimgefahren hat", "NF"]], "erkl": "Verschachtelt: Der Relativsatz steht hinter „angerufen“ im Nachfeld. In ihm steckt noch ein als-Satz.", "folie": 56, "ns": {"von": 4, "teile": [["der", "VF"], ["sie", "MF"], ["gestern", "MF"], ["als sie von der Party kam", "MF"], ["heimgefahren hat", "RSK"]], "erkl": "Relativsatz: „der“ ist das Pronomen im Vorfeld, die linke Satzklammer bleibt leer. Der eingebettete als-Satz steht im Mittelfeld des Relativsatzes. Für sich zerlegt: „als“ in der linken Satzklammer, „sie“ und „von der Party“ im Mittelfeld, „kam“ in der rechten."}}
+  {"id": "fw1-fe-v233", "satz": "Sie hat, als sie von der Party kam, ein Taxi genommen", "typ": "V2", "stufe": 3, "teile": [["Sie", "VF"], ["hat", "LSK"], ["als sie von der Party kam", "MF"], ["ein Taxi", "MF"], ["genommen", "RSK"]], "erkl": "Hier steht der als-Satz im Mittelfeld: Er liegt zwischen den Klammern „hat“ und „genommen“. Ein Nebensatz steht also nicht immer im Vorfeld oder Nachfeld.", "folie": 55, "ns": {"von": 2, "teile": [["als", "LSK"], ["sie", "MF"], ["von der Party", "MF"], ["kam", "RSK"]], "erkl": "Nebensatz: „als“ in der linken, „kam“ in der rechten Satzklammer."}},
+  {"id": "fw1-fe-v234", "satz": "Sie hat den Mann angerufen, der sie gestern, als sie von der Party kam, heimgefahren hat", "typ": "V2", "stufe": 3, "teile": [["Sie", "VF"], ["hat", "LSK"], ["den Mann", "MF"], ["angerufen", "RSK"], ["der sie gestern als sie von der Party kam heimgefahren hat", "NF"]], "erkl": "Verschachtelt: Der Relativsatz steht hinter „angerufen“ im Nachfeld. In ihm steckt noch ein als-Satz.", "folie": 56, "ns": {"von": 4, "satz": "der sie gestern, als sie von der Party kam, heimgefahren hat", "teile": [["der", "VF"], ["sie", "MF"], ["gestern", "MF"], ["als sie von der Party kam", "MF"], ["heimgefahren hat", "RSK"]], "erkl": "Relativsatz: „der“ ist das Pronomen im Vorfeld, die linke Satzklammer bleibt leer. Der eingebettete als-Satz steht im Mittelfeld des Relativsatzes. Für sich zerlegt: „als“ in der linken Satzklammer, „sie“ und „von der Party“ im Mittelfeld, „kam“ in der rechten."}}
  ]
 }
