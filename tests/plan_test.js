@@ -133,6 +133,15 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     }, lauf.pid);
     ok(eng.length >= 2 && eng.every((x) => x < 30), w + ': Fachnamen unter „Heute“ stehen in einer Zeile (' + eng + ')');
     ok(/\d+ von \d+ Lektion/.test(t.end), w + ': im Endspurt bleiben offene Lektionen im Tagesplan (' + t.end + ')');
+    // 7.53: nach langer Pause sagt die App, dass es knapp wird, und stellt neue Lektionen nach vorn
+    ok(!(await p.$(k('knapp'))), w + ': im Dezember kein „Es wird knapp“');
+    await p.evaluate(() => { window.__zeit = Date.parse('2027-02-01T10:00:00') - Date.now(); window.__kt.geh('start'); window.__kt.render(); });
+    ok(/Es wird knapp.*Stunden/.test(await p.textContent(k('knapp'))), w + ': Einstieg erst im Februar → „Es wird knapp“');
+    const reihe = await p.evaluate(() => [...document.querySelectorAll('[data-k="weiter"], [data-k="wdh-start"]')].map((e) => e.dataset.k));
+    ok(reihe[0] === 'weiter', w + ': wird es knapp, steht die neue Lektion vorn (' + reihe + ')');
+    await layout(p, w + ': Start mit „Es wird knapp“');
+    if (process.env.KT_BILD) await p.screenshot({ path: process.env.KT_BILD + '/knapp-' + breite + schema + '.png', fullPage: true });
+    await p.evaluate(() => { window.__zeit = 0; window.__kt.render(); });
     // Lernkalender
     await p.evaluate(() => window.__kt.geh('erfolge')); await p.click(k('statistik')); await p.waitForSelector(k('lernkalender'));
     const lk = await p.evaluate(() => ({ felder: document.querySelectorAll('.lk-gitter .lk-tag').length, voll: document.querySelectorAll('.lk-gitter .lk-tag.s1, .lk-gitter .lk-tag.s2, .lk-gitter .lk-tag.s3, .lk-gitter .lk-tag.s4').length, heute: document.querySelectorAll('.lk-gitter .lk-tag.heute').length }));

@@ -1193,6 +1193,7 @@ strong, b, .fett { font-weight: 700; }
 .held-knoepfe { display: grid; gap: 8px; }
 .heute-liste { display: grid; gap: 4px; padding-top: 14px; border-top: 1px solid rgba(251, 247, 240, .22); }
 .heute-kopf { font-size: .84rem; font-weight: 600; opacity: .8; padding: 0 10px 2px; }
+.knapp-hinweis { margin: 6px 0 0; padding: 0 10px; line-height: 1.45; }
 .heute-zeile { display: grid; grid-template-columns: 18px minmax(0, 1fr); align-items: center; gap: 1px 10px; min-height: 40px; width: 100%; padding: 8px 10px; border: 0; border-radius: 12px; background: none; color: inherit; font: inherit; font-size: .9rem; text-align: left; cursor: pointer; }
 .heute-zeile[aria-pressed="true"] { background: rgba(251, 247, 240, .16); }
 .heute-haken { grid-row: span 2; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid rgba(251, 247, 240, .55); }

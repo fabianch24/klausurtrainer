@@ -187,7 +187,14 @@ function standPruefung(p) {
 }
 function naechsteLektion(p, zuerst) {
   const ms = modsVon(p).slice().sort((a, b) => (b.id === zuerst) - (a.id === zuerst));
-  for (const m of ms) for (const E of S.einheiten[m.id]) for (const l of E.lektionen) if (!lektFertig(E, l)) return { E, l };
+  // Ab 7.53, wenn es knapp wird: erst neuer Stoff (Abschluss-Runden zuletzt) und bei zwei Teilen der, der weiter zurückliegt
+  const knapp = !p.ohneKlausur && typeof knappMinuten === "function" && knappMinuten() > 0;
+  if (knapp && ms.length > 1) {
+    const anteil = (m) => { const es = S.einheiten[m.id], alle = es.flatMap((E) => E.lektionen.map((l) => lektFertig(E, l))); return alle.filter(Boolean).length / (alle.length || 1); };
+    ms.sort((a, b) => anteil(a) - anteil(b));
+  }
+  for (const ohne of knapp ? ["abschluss", null] : [null])
+    for (const m of ms) for (const E of S.einheiten[m.id]) for (const l of E.lektionen) if (l.typ !== ohne && !lektFertig(E, l)) return { E, l };
   return null;
 }
 function aktivePruefung() {

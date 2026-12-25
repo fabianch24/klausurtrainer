@@ -207,7 +207,7 @@ function heldKarte({ p, st, next, plan }) {
   const faecher = lerntFaecher(), heute = plan.find((x) => x.p.id === p.id), genug = !!heute && heute.fertig, tage = p.ohneKlausur ? null : tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
   const knoepfe = [];
   // ab 7.45: Ist die Wiederholungs-Portion für heute geschafft, kommt die Lektion zuerst und Wiederholen ohne Zahl darunter
-  const rest = st.faellig ? wdhRest(p, st) : 0, wdhZuerst = st.faellig > 0 && (rest > 0 || !next);
+  const rest = st.faellig ? wdhRest(p, st) : 0, wdhZuerst = st.faellig > 0 && (rest > 0 || !next) && !(next && knappMinuten()); // ab 7.53: wird es knapp, zuerst neuer Stoff
   const wdhKnopf = (cls) => knopf(["Wiederholen", rest ? h("span", { class: "marker" }, rest) : null], () => starteWiederholen(p), "wdh-start", cls);
   if (wdhZuerst) knoepfe.push(wdhKnopf("gold gross breit"));
   if (next) knoepfe.push(knopf([wdhZuerst ? "Weiter im Lernweg" : genug && heute.soll ? "Noch eine Lektion" : st.anteil || st.fertig ? "Weiterlernen" : "Loslegen", ic("pfeil-r")], () => { ls.set("kt-mid", next.E.mid); startePfadLektion(p, next.E, next.l); }, "weiter", wdhZuerst ? "durchsichtig breit" : "gold gross breit"));

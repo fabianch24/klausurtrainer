@@ -10,7 +10,7 @@ const PLAN_PUFFER = 4; // Standard; ab 5.88 einstellbar (2, 4 oder 7 Tage, nur i
 const PUFFER_WAHL = [2, 4, 7];
 function planPuffer() { const v = ls.get("kt-puffer", PLAN_PUFFER); return PUFFER_WAHL.includes(v) ? v : PLAN_PUFFER; }
 
-function klausurPlan(p) {
+function klausurPlan(p, roh) { // roh: ohne die Kürzung bei knapper Zeit (für die Zeitschätzung)
   if (!p || p.ohneKlausur || !p.datum) return null;
   const tage = tagNr(keyZuMs(p.datum)) - tagNr(jetzt());
   if (tage < 0) return null;
@@ -18,7 +18,9 @@ function klausurPlan(p) {
   const heute = tagNr(jetzt());
   let heuteFertig = 0;
   for (const E of einheitenVon(p)) for (const l of E.lektionen) { const e = S.prog.lekt[lektKey(E.mid, E.nr, l.lid)]; if (e && e.t && tagNr(e.t) === heute) heuteFertig++; }
-  const offen = st.lekt - st.lektFertig;
+  // Ab 7.53: Wird es knapp, zählen die Abschluss-Runden (dieselben Aufgaben noch einmal) nicht zum Pensum.
+  const knapp = !roh && knappMinuten() > 0;
+  const offen = st.lekt - st.lektFertig - (knapp ? einheitenVon(p).reduce((a, E) => a + E.lektionen.filter((l) => l.typ === "abschluss" && !lektFertig(E, l)).length, 0) : 0);
   // Ab 7.25: Wer im Endspurt noch offene Vorlesungen hat, bekommt sie auf die Resttage verteilt (vorher fielen sie weg).
   const lernTage = Math.max(1, tage > planPuffer() ? tage - planPuffer() : tage);
   // Pensum bleibt über den Tag gleich: heute Geschafftes zählt zum Tagesziel, nicht zu „weniger übrig“
@@ -28,6 +30,34 @@ function klausurPlan(p) {
   const reife = Math.round(100 * (0.6 * st.anteil + 0.25 * pfad + 0.15 * frisch));
   const phase = tage <= planPuffer() ? "endspurt" : offen === 0 ? "festigen" : "lernen";
   return { tage, offen, proTag, heuteFertig, reife, phase, st, geschafft: proTag > 0 && heuteFertig >= proTag };
+}
+
+/* Zeit, die der Plan heute für alle Klausurfächer braucht (ab 7.53): z. B. nach Lernpausen. Geschätzt 25 Sekunden je Aufgabe und
+   4 Minuten je Zusammenfassung. Über KNAPP_AB Minuten sagt die App, dass es knapp wird; neue Lektionen kommen dann zuerst. */
+const KNAPP_AB = 150;
+function planMinuten() {
+  let sek = 0;
+  for (const p of S.index.pruefungen || []) {
+    const k = klausurPlan(p, true); if (!k) continue;
+    const heute = tagNr(jetzt()); let aufg = 0, zus = 0;
+    for (const E of einheitenVon(p)) for (const l of E.lektionen) {
+      const e = S.prog.lekt[lektKey(E.mid, E.nr, l.lid)];
+      if (e && tagNr(e.t) !== heute) continue; // heute Geschafftes zählt mit, damit die Schätzung über den Tag gleich bleibt
+      aufg += l.ids.length; if (l.typ === "recap") zus++;
+    }
+    const lernTage = Math.max(1, k.tage > planPuffer() ? k.tage - planPuffer() : k.tage);
+    if (k.tage) sek += (aufg * 25 + zus * 240) / lernTage + wdhHeute(p, k).soll * 25;
+  }
+  return Math.round(sek / 60);
+}
+const knappMinuten = () => { const m = planMinuten(); return m > KNAPP_AB ? m : 0; }; // 0 = passt
+function knappHinweis() {
+  const m = knappMinuten(); if (!m) return null;
+  const std = String(Math.round(m / 30) / 2).replace(".", ",");
+  const lekt = (S.index.pruefungen || []).some((p) => { const k = klausurPlan(p); return k && k.offen > 0; });
+  return h("p", { class: "klein knapp-hinweis", "data-k": "knapp" }, h("strong", null, "Es wird knapp: "), "Alles für heute wären rund " + std + " Stunden. " +
+    (lekt ? "Mach zuerst die neuen Lektionen und wiederhole, soweit die Zeit reicht. Abschluss-Runden zählen gerade nicht mit."
+      : "Du musst nicht alles schaffen: Was zuletzt falsch war, kommt beim Wiederholen zuerst."));
 }
 
 /* Wiederholungen je Tag (ab 7.25): Nach ein paar Wochen sind Hunderte Aufgaben fällig, „nichts fällig“ ist dann nicht mehr
@@ -79,6 +109,7 @@ function heuteListe(plan, aktiv) {
   const alles = plan.every((x) => x.fertig);
   return h("div", { class: "heute-liste", role: "group", "aria-label": "Heute dran", "data-k": "heute" },
     h("span", { class: "heute-kopf" }, alles ? "Heute alles geschafft" : "Heute"),
+    alles ? null : knappHinweis(),
     plan.map((x) => {
       const teile = [x.soll ? (x.hat >= x.soll ? null : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.wdh.hat < x.wdh.soll ? x.wdh.hat + " von " + x.wdh.soll + " wiederholt" : null].filter(Boolean);
       const text = teile.length ? teile.join(" · ") : x.k.phase === "endspurt" ? "Probeklausur" : "geschafft";
@@ -123,6 +154,7 @@ function planKarte(p) {
       h("span", { class: "mini leise" }, "Heute " + [lektionen ? Math.min(k.heuteFertig, k.proTag) + " von " + k.proTag + (k.proTag === 1 ? " Lektion" : " Lektionen") : null,
         wdh.soll ? wdh.hat + " von " + wdh.soll + " wiederholt" : null].filter(Boolean).join(" · "))) : null,
     knoepfe.length ? h("div", { class: "aktionen-zeile" }, knoepfe) : null,
+    k.tage ? knappHinweis() : null, // ab 7.53
     vorschauZeile(p), // ab 6.00
     reifeVerlauf(p), // ab 6.10
     k.phase !== "endspurt" ? h("div", { class: "kplan-puffer", role: "group", "aria-label": "Wann der Stoff durch sein soll" },
