@@ -147,7 +147,7 @@ E.F("05", 2, "`<draußen>` – `<draussen>`: Was liegt hier vor?",
     "Der Austausch ändert die Bedeutung nicht. Es sind Realisierungsvarianten eines Graphems, also Allographen.", 31)
 E.F("06", 3, "Im Finnischen entspricht fast jeder Buchstabe genau einem Laut, im Englischen nicht. Welche Aussagen treffen zu?",
     ["Finnisch hat ein flaches, Englisch ein tiefes Schriftsystem.",
-     "Tiefe Systeme waren oft früher flach, weil späterer Lautwandel nicht in die Schrift kam.",
+     "Tiefe Systeme waren oft früher flach. Späterer Lautwandel kam dann nicht in die Schrift.",
      "Englisch hat ein flaches, Finnisch ein tiefes Schriftsystem.",
      "Tiefe Systeme sind logographische Schriften.",
      "Flache Systeme gibt es nur bei Silbenschriften."],
