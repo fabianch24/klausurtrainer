@@ -95,7 +95,7 @@ function viewLeiterEnde(p, T) {
         T.ergebnis ? teilenKnopf("Ich bin auf der Wissensleiter " + p.kurz + " bis Stufe " + T.ergebnis + " von " + LEITER_STUFEN + " gekommen. Schaffst du mehr?", "leiter-teilen") : null,
         T.fehler ? knopf("Diese Frage üben", () => { const id = T.fehler; S.leiter = null; starteLektion({ pid: p.id, titel: "Frage von der Wissensleiter", art: "fehler", unter: p.kurz, schritte: [schritt(id, true)] }); }, "leiter-fehler-ueben", "klein zweit") : null)),
     f ? h("section", { class: "blatt flach stapel", style: "gap:4px", "data-k": "leiter-loesung" }, h("span", { class: "label" }, "Hier ging es nicht weiter"), inline(f.frage, "p", "klein fett"),
-      h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.antworten[f.richtig[0]]))), f.erklaerung ? inline(f.erklaerung, "p", "mini leise") : null) : null,
+      h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.antworten[f.richtig[0]]))), warumFalsch(f, [T.wahl]), f.erklaerung ? inline(f.erklaerung, "p", "mini leise") : null) : null,
     fuss()];
 }
 

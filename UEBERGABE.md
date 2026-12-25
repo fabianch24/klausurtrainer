@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.46 (25.12.): Gewählte falsche Antwort erklärt („Zu deiner Wahl“, `src/inhalt/<kz>/falsch.json`), nur bei verwechselbaren Fachbegriffen der Februarfächer (nicht wiederholen). Neue Vorlesungen im Januar ergänzen; offensichtlich Falsches und Begriffe ohne Folienerklärung (z. B. Lesertypen im SSR) bewusst ohne Satz.
 - 7.45 (25.12.): Lerntag am Handy durchgespielt (nicht wiederholen). „Wiederholen“-Zahl = Rest der heutigen Portion (`wdhRest` in 74-plan.js). Vorschlag für Fabian: „Klausurreife“ (Plan) und „% gelernt“ (Kopf) sind zwei Maße, eines könnte weg.
 - 7.44 (25.12.): Feldermodell um schwere Sätze ergänzt (61 Sätze; Nebensatz im Vorfeld/Mittelfeld, verschachtelt). Altklausur-Typen damit abgedeckt, nicht wiederholen. Koordination bewusst nicht (dafür hat das Folienschema kein Feld).
 - 7.43 (25.12.): 7.35 und 7.39–7.42 unabhängig gegengelesen (Folien, Spinner, Standke, Rosebrock & Nix, WiReLex, TH Köln): inhaltlich richtig, nicht wiederholen. Neue Aussagen: „nur/alle/keine“ auch in wahre setzen.

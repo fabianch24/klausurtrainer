@@ -157,6 +157,15 @@ def modul(kz):
             e = besser.get(d["id"])
             if e and (d.get("frage") or d.get("text", "")).startswith(e[0]):
                 d["erklaerung"] = ausschreiben(e[1])
+    # Falsche Antworten (ab 7.46): warum eine gewählte falsche Antwort nicht passt, nur für verwechselbare Fachbegriffe.
+    # Eintrag: Kennung -> [Anfang der Frage, {Antworttext: Satz}]. Am Antworttext festgemacht, weil Antworten gemischt angezeigt werden.
+    pfad = os.path.join(ordner, "falsch.json")
+    if os.path.exists(pfad):
+        falsch = json.load(open(pfad, encoding="utf-8"))
+        for d in m["fragen"]:
+            e = falsch.get(d["id"])
+            if e and d["frage"].startswith(e[0]):
+                d["_falsch"] = {t: ausschreiben(satz) for t, satz in e[1].items()}
     # Begriffspaare für den Begriffe-Sprint (ab 7.32): ergänzt Vorlesungen, die dort kaum oder gar nicht vorkamen.
     # Eintrag: Kennung der Karte -> [Anfang der Vorderseite, Begriff, Bedeutung]. Passt der Anfang nicht mehr (Karte neu erzeugt), entfällt das Paar.
     pfad = os.path.join(ordner, "paare.json")
@@ -318,6 +327,11 @@ def pruefen(m, alle_ids):
         neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
         if neu and len(neu) == len(f["antworten"]) and len(f["richtig"]) == 1 and neu[0] == f["antworten"][f["richtig"][0]]:
             r = f["richtig"][0]; f["antworten"] = neu[1:r + 1] + neu[:1] + neu[r + 1:]
+        w = f.pop("_falsch", None)
+        if w:
+            warum = {str(k): w[t] for k, t in enumerate(f["antworten"]) if t in w and k not in f["richtig"]}
+            if warum: f["warum"] = warum
+            if len(warum) < len(w): hinweise.append(f["id"] + ": Satz zu einer falschen Antwort passt nicht mehr (falsch.json)")
         i, a = f["id"], f["antworten"]
         if not (2 <= len(a) <= 6): fehler.append(i + ": Antwortzahl")
         if len(set(a)) != len(a): fehler.append(i + ": doppelte Antwort")

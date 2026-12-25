@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.46 Falsche Antworten erklärt (25.12.2026):** Bei rund 100 Ankreuzfragen der Februarfächer, deren falsche Antworten echte Fachbegriffe sind, steht nach einer falschen Wahl zusätzlich „Zu deiner Wahl: …“ mit dem, was der gewählte Begriff meint. Nur zur gewählten Antwort, in Lektion, Testauswertung und Wissensleiter. Sätze in `src/inhalt/<kz>/falsch.json` (Kennung → [Frageanfang, {Antworttext: Satz}]). Neue Vorlesungen haben noch keine Sätze.
+
 - **7.45 Lerntag einfacher (25.12.2026):** „Wiederholen“ zeigt nur noch, was heute dran ist (z. B. 20 statt 74), wie unter „Heute“. Ist das geschafft, steht „Weiterlernen“ oben und Wiederholen ohne Zahl darunter. Nach einer Probeklausur steht bei „Fehler jetzt üben“ keine Zahl mehr, die größer ist als die Klausur. „Anhören“ im Plan heißt „Fällige anhören“.
 
 - **7.44 Feldermodell: schwere Sätze (25.12.2026):** Acht neue Verbzweit-Sätze (jetzt 61 Sätze) zu dem, was in Altklausur, Folien und Tutorium vorkommt und in der App selten war oder fehlte: Nebensatz im Vorfeld (wenn, nachdem, obwohl), Nebensatz als Teil des Vorfelds („Die Frage, ob …“, Relativsatz), Infinitiv im Vorfeld, Nebensatz im Mittelfeld und zwei ineinander geschachtelte Nebensätze.
