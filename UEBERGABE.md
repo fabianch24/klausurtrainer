@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.38 (25.12.): Weg der Folien geprüft (nicht wiederholen). App zeigt neue Folien auch unter dem Moodle/OLAT-Namen (`folienAusEingang` in 71-folienbild.js). Abholen an Vorlesungsvormittagen: `FENSTER` in ki-zentrale/netlify/functions/abholen-wache (bei neuen Stundenplanzeiten anpassen). Notizen auf reinen Bildfolien ohne Text hängen an der Reihenfolge: eine neu eingefügte Bildfolie kann sie um eins verschieben (nicht geändert).
 - 7.37 (25.12.): Tempo am Handy gemessen (nicht wiederholen; Werte in Aenderungen.md). Offline-Hilfe wartet bei der Seite nur noch 1,5 s aufs Netz (Lerndaten weiter 6 s); `tagNr`/`keyZuMs` und die Suchschreibweisen werden gemerkt.
 - 7.36 (25.12.): KI-Chat geprüft (Suche, Folienverweise, Feldermodell-Regeln in kern.mjs; Details Aenderungen.md). Prüfweg ohne App-Kontingent: Kern lokal mit `nurAuftrag` und nachgestelltem `pruefeToken` laufen lassen, Antworten mit ki_frage. Gratis-Modelle erfinden Listen, wenn die Folie fehlt: zuerst die Suche prüfen. Nicht wiederholen.
 - 7.35 (25.12.): Probeklausuren nehmen zuerst neue Fragen (`frischZuerst` in 50-lektion.js, Verlauf-Feld `ids`, `verlaufKappen`); FD1 16 Mehrfachfragen und 36 Aussagen ergänzt. Januar: neue Vorlesungen FD1 brauchen je etwa 5 Mehrfachfragen und 13 Aussagen.
@@ -60,6 +61,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Offen
+- Am PC: `werkzeug/abruf/Code.gs` in das Google-Skript „Studium-Abruf“ einfügen und als neue Version bereitstellen (7.38: `stabilKey_`). Vorher mit dem laufenden Stand vergleichen. Ohne das landet eine in Moodle ersetzte Datei als zweite Datei unter dem Moodle-Namen, und bei umbenannten Folien zeigt die App die alte.
 - Fabian entscheiden lassen: (a) handschriftliche Notizen liegen nur auf dem Gerät; bei gelöschten Browserdaten oder neuem Gerät sind sie weg. Abgleich übers Konto wäre kostenlos (eigene Regeln reichen), aber ein neuer Weg für die Daten. (b) Abmelden ohne Netz löscht den noch nicht hochgeladenen Stand (`abmelden` in 30-speicher.js; Änderung an der Anmeldung).
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Achtung: Fabian NICHT raten, die App vom Home-Bildschirm zu löschen, handschriftliche Notizen liegen nur auf dem Gerät und wären weg), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.

@@ -74,6 +74,12 @@ const datumText = (k) => new Date(k + "T12:00:00Z").toLocaleDateString("de-DE", 
 async function issue(K, titel, text) { // GitHub-Issue mit Erwähnung: GitHub schickt Fabian eine Mail
   const { env, holen } = K;
   if (!env.GH_TOKEN || !env.GITHUB_REPOSITORY) { K.log("[wächter] (kein GitHub-Zugang, Meldung nur im Protokoll) " + titel); return null; }
+  // Schon offen? Scheitert danach ein Schritt, bleibt waechter.json ungespeichert, sonst käme alle paar Stunden dieselbe Meldung.
+  try {
+    const offen = await (await holen("https://api.github.com/repos/" + env.GITHUB_REPOSITORY + "/issues?state=open&per_page=50", { headers: { authorization: "Bearer " + env.GH_TOKEN, accept: "application/vnd.github+json" } })).json();
+    const schon = Array.isArray(offen) && offen.find((x) => x.title === titel);
+    if (schon) { K.log("[wächter] Schon gemeldet: " + titel); return schon.number; }
+  } catch (e) { /* dann eben melden */ }
   const r = await holen("https://api.github.com/repos/" + env.GITHUB_REPOSITORY + "/issues", { method: "POST", headers: { authorization: "Bearer " + env.GH_TOKEN, accept: "application/vnd.github+json", "content-type": "application/json" },
     body: JSON.stringify({ title: titel, body: text + "\n\n@fabianch24 · Meldung des Wächters im Ablauf „Neue Vorlesungen“." }) });
   const j = await r.json().catch(() => ({}));

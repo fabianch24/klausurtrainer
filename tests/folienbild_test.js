@@ -60,6 +60,16 @@ const k = (x) => '[data-k="' + x + '"]';
   await recap(); await p.click(k('recap-naechste')); await p.waitForFunction(() => window.__kt.S.ansicht.nr === 2);
   await p.click(k('recap-vorige')); await p.waitForFunction(() => window.__kt.S.ansicht.nr === 1);
   ok(await p.locator(k('recap-vorige') + '[disabled]').count() === 1, 'Zurück zur ersten: kein „vorige“ mehr');
+  // Ganz neue Folien unter dem Moodle-Namen (noch nicht umbenannt) und eine ersetzte Datei „(2)“
+  const neu = await p.evaluate(() => { const S = window.__kt.S, l = Math.max(...S.einheiten['fw1-spr'].filter((E) => E.v && E.v.pdf && E.v.pdf.length).map((E) => E.nr), 0), e = (name, id) => ({ name, fach: 'FW1 Sprachwissenschaft', url: 'https://drive.google.com/file/d/' + id + '/view', zeit: '2027-01-11T08:00:00Z' });
+    S.tag.daten = { stand: new Date().toISOString(), eingang: [e('EV' + (l + 2) + '_Semantik.pdf', 'roh1'), e((l + 3) + '. Tut_Semantik.pdf', 'tut'), e('Aufgabe ' + (l + 1) + '.pdf', 'auf')] };
+    S.ansicht = { name: 'pruefung', pid: 'fw1' }; window.__kt.render(); window.__kt.render();
+    const n = JSON.parse(localStorage.getItem('kt-folienneu') || '{}'); return { l, roh: n['fw1-spr|' + (l + 2)], alle: JSON.stringify(n) }; });
+  ok(neu.roh && neu.roh[0].id === 'roh1' && !/"tut"|"auf"/.test(neu.alle), 'Neue Folien unter Moodle-Namen erscheinen, Tutorium und Aufgabe nicht');
+  driveZeit = '2026-12-20T10:00:00Z';
+  await p.evaluate(() => { const S = window.__kt.S, v = S.einheiten['fw1-spr'].find((x) => x.nr === 1).v; v.pdf = [{ id: 'alt', name: 'x (2).pdf' }]; S.opt.mitlesen = true; S.ansicht = { name: 'recap', pid: 'fw1', mid: 'fw1-spr', nr: 1 }; window.__kt.render(); });
+  await p.waitForFunction(() => document.querySelectorAll('.folie-bild img[src]').length > 0, null, { timeout: 20000 });
+  ok(anfragen.some((q) => q.id === 'testpdf'), 'Ersetzte Datei: „x (2).pdf“ und „x.pdf“ gelten als dieselbe, die neueste wird geladen');
   ok(!seitenfehler.length, 'Keine Seitenfehler ' + seitenfehler.join(' | '));
   await b.close(); process.exit(fehler ? 1 : 0);
 })();

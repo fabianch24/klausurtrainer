@@ -53,7 +53,7 @@ export function zaehltAlsVersuch(fehler) {
 export function regelUrteil(name, kz) {
   const n = name.normalize("NFC");
   if (/(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)/i.test(n)) return { ergebnis: kz === "fw1" ? "tutorium" : "kein-lernpfad", grund: "Tutorium" };
-  if (/aufgabe|übung|uebung|selbsteinsch|vorlage|lösung|loesung|protokoll|klausur|handout|reader|leitfaden|anleitung|formular|bogen|zulassung|termine/i.test(n))
+  if (/aufgabe(?!n?orient)|übung|uebung|selbsteinsch|vorlage|lösung|loesung|protokoll|klausur|handout|reader|leitfaden|anleitung|formular|bogen|zulassung|termine/i.test(n))
     return { ergebnis: "keine-vorlesung", grund: "Dateiname: Aufgabe oder Material" };
   if (/\b(19|20)\d\d\b/.test(n) && !/vorlesung|sitzung|folien|\bv\s?\d|ev\s?\d/i.test(n)) return { ergebnis: "keine-vorlesung", grund: "Dateiname: Literatur" };
   return null;
