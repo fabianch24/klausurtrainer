@@ -62,6 +62,11 @@ mstand = "05.12.2026 21:11 · 0 neu · 41 Dateien gesehen"; await lauf(K);
 ok(issues.some((i) => /Moodle-Abruf läuft nicht/.test(i.title) && /05\.12\. um 21:11/.test(i.body)), "Moodle-Abruf still: Issue mit letzter Zeit");
 await lauf(K);
 ok(issues.filter((i) => /Moodle/.test(i.title)).length === 1, "Moodle-Meldung höchstens einmal am Tag");
+// Offene Meldung mit gleichem Titel (waechter.json ging nach einem roten Lauf verloren): nicht noch einmal
+{ let neu = 0; const h = async (u, o = {}) => { if (/state=open/.test(u)) return { ok: true, json: async () => [{ number: 7, title: "Moodle-Abruf läuft nicht" }] }; if (o.method === "POST") neu++; return { ok: true, json: async () => ({ number: 8 }) }; };
+  fs.rmSync(path.join(tmp, "vorlesungen", "waechter.json"), { force: true });
+  await lauf({ ...K, holen: h, jetzt: Date.parse("2027-01-02T12:00:00Z"), webApp: async (_k, b) => (b.was === "liste" ? { dateien: [] } : { stand: "01.01.2027 01:00" }) });
+  ok(neu === 0, "Schon offene Meldung wird nicht doppelt angelegt"); }
 fs.rmSync(tmp, { recursive: true, force: true });
 
 if (fehler) { console.log(fehler + " Wächter-Prüfungen fehlgeschlagen"); process.exit(1); }

@@ -14,10 +14,12 @@ async function pdfjs() {
 }
 // Neueste Fassung (ab 6.50, Fabian: „es soll immer die neueste Fassung da sein“): Moodle (Google-Skript) und OLAT (GitHub-Ablauf) legen neue
 // Fassungen selbst in Drive ab. Die App fragt Drive nach Datei und Änderungszeit („suche“) und lädt neu, wenn sich etwas geändert hat.
+// Ab 7.38: Ersetzt jemand eine Datei in Moodle, legt das Google-Skript sie als „Name (2).pdf“ daneben. Das ist dieselbe Datei in neuer Fassung.
+const folienName = (n) => String(n).replace(/ \(neue Fassung\)| \(\d{1,2}\)(?=\.pdf$)/gi, "");
 async function folienNeueste(d) {
-  const q = (/^\d{1,2}\.\s*(Vorlesung|Übung)/i.exec(d.name) || [d.name.replace(/\.pdf$/i, "")])[0];
+  const q = (/^\d{1,2}\.\s*(Vorlesung|Übung)/i.exec(d.name) || [folienName(d.name).replace(/\.pdf$/i, "")])[0];
   const j = await brueckeRuf({ was: "suche", q });
-  const gleich = (n) => String(n).replace(/ \(neue Fassung\)/, "") === d.name;
+  const gleich = (n) => folienName(n) === folienName(d.name);
   // nur Treffer aus dem Fach dieser Vorlesung: „01. Vorlesung – Einführung.pdf“ gibt es zweimal
   const imFach = (x) => !d.ordner || String(x.pfad || "").split(" › ").includes(d.ordner);
   const t = (j.treffer || []).filter((x) => gleich(x.name) && imFach(x)).sort((a, b) => String(b.zeit).localeCompare(String(a.zeit)));
@@ -145,6 +147,31 @@ const FOLIEN_ORDNER = { "bwa-sb1": "BW-A Sb1", "bwa-sb2": "BW-A Sb2", "fd1-lit":
 const folienNeu = () => ls.get("kt-folienneu", {});
 function folienMerken(mid, nr, dateien) { const n = folienNeu(); n[mid + "|" + nr] = dateien; ls.set("kt-folienneu", n); }
 const folienDatei = (t) => ({ id: (/\/d\/([\w-]+)/.exec(t.url) || [])[1], name: t.name });
+// Je Datei nur die neueste Fassung
+const folienFrischeste = (l) => Object.values([...l].sort((a, b) => String(a.zeit).localeCompare(String(b.zeit))).reduce((o, t) => (o[folienName(t.name)] = t, o), {}));
+// Ab 7.38: Ganz neue Folien heißen noch wie in Moodle oder OLAT („EV11_Semantik.pdf“), umbenannt werden sie erst später. Damit sie trotzdem
+// gleich zur Vorlesung da sind, liest die App auch die Liste der zuletzt abgelegten Dateien (Nummer aus dem Namen, wie neu.mjs).
+function folienNummer(name) {
+  if (!/\.pdf$/i.test(name) || /(^|[^a-zäöü])tut(orium|orien)?([^a-zäöü]|$)|aufgabe(?!n?orient)|abgabe|übung|uebung|üb\d|selbst|lösung|loesung|vorlage|protokoll|klausur|handout|literatur|\(zu /i.test(name)) return null;
+  for (const m of [/(?:^|[^a-z])ev\s?(\d{1,2})(?!\d)/i, /sitzung\s*(\d{1,2})(?!\d)/i, /(\d{1,2})\.?\s*vorlesung/i, /vorlesung\s*(\d{1,2})(?!\d)/i, /(?:^|[_\s-])v(\d{1,2})(?=[_\s.-]|$)/i, /^(\d{1,2})(?=[\s._-])/]) {
+    const t = m.exec(name); if (t && +t[1] >= 1 && +t[1] <= 40) return +t[1];
+  }
+  return null;
+}
+const folienLetzte = (mid) => Math.max(0, ...(S.einheiten[mid] || []).filter((E) => E.v && E.v.pdf && E.v.pdf.length).map((E) => E.nr));
+function folienAusEingang(m, fach) {
+  const letzte = folienLetzte(m.id), je = {};
+  for (const x of (S.tag.daten && Array.isArray(S.tag.daten.eingang) ? S.tag.daten.eingang : [])) {
+    const nr = x.fach === fach && folienNummer(x.name);
+    if (nr && nr > letzte && nr <= letzte + 3) (je[nr] = je[nr] || []).push(x);
+  }
+  for (const nr in je) {
+    const alt = folienNeu()[m.id + "|" + nr];
+    if (alt && alt.some((d) => /^\d{1,2}\.\s*Vorlesung/i.test(d.name))) continue; // die einsortierte Fassung gilt
+    const da = folienFrischeste(je[nr]).map(folienDatei).filter((d) => d.id);
+    if (da.length && JSON.stringify(alt) !== JSON.stringify(da)) folienMerken(m.id, Number(nr), da);
+  }
+}
 // Fragt Drive nach den zwei nächsten Nummern nach der letzten Lerneinheit (höchstens alle 2 Minuten)
 function folienNeueSuchen(p) {
   FOLIENBILD.gesucht = FOLIENBILD.gesucht || {};
@@ -152,15 +179,17 @@ function folienNeueSuchen(p) {
     const fach = FOLIEN_ORDNER[m.id];
     if (!fach || jetzt() - (FOLIENBILD.gesucht[m.id] || 0) < 120000) continue;
     FOLIENBILD.gesucht[m.id] = jetzt();
-    const letzte = Math.max(0, ...(S.einheiten[m.id] || []).filter((E) => E.v && E.v.pdf && E.v.pdf.length).map((E) => E.nr));
+    const letzte = folienLetzte(m.id);
     for (const nr of [letzte + 1, letzte + 2]) planSucheRoh(String(nr).padStart(2, "0") + ". Vorlesung").frisch.then((l) => {
-      const da = planFilter(l, "Studium › " + fach + " › Vorlesungen", nr).map(folienDatei).filter((d) => d.id);
+      const da = folienFrischeste(planFilter(l, "Studium › " + fach + " › Vorlesungen", nr)).map(folienDatei).filter((d) => d.id);
       if (da.length && JSON.stringify(folienNeu()[m.id + "|" + nr]) !== JSON.stringify(da)) { folienMerken(m.id, nr, da); renderWennRuhig(); }
     }).catch(() => {});
   }
 }
 function folienNeueKarte(p) {
   if (!tagSichtbar()) return null;
+  if (jetzt() - (FOLIENBILD.tag || 0) > 18e5) { FOLIENBILD.tag = jetzt(); tagFrisch(10); } // gebremst: ohne Netz zeichnet jeder Fehlschlag neu
+  for (const m of modsVon(p)) if (FOLIEN_ORDNER[m.id]) folienAusEingang(m, FOLIEN_ORDNER[m.id]);
   folienNeueSuchen(p);
   const n = folienNeu(), neue = [];
   for (const m of modsVon(p)) for (const key of Object.keys(n)) {

@@ -249,6 +249,8 @@ moodleKaputt = false;
 const blattF = { getLastRow: () => 4, getRange: () => ({ getValues: () => [["https://drive.google.com/file/d/AAAAAAAAAAAAAAAAAAAAAAAA/view", "M|https://moodle.test/webservice/pluginfile.php/1/a.pdf|1700000000"],
   ["", "M|https://moodle.test/webservice/pluginfile.php/2/b.pdf|1700000000"], ["https://drive.google.com/file/d/BBBBBBBBBBBBBBBBBBBBBBBB/view", "M|https://moodle.test/webservice/pluginfile.php/1/a.pdf|1700000500"]] }) };
 const st = vm.runInContext("stabil_", ctx)(blattF), sa = st["M|https://moodle.test/webservice/pluginfile.php/1/a.pdf"];
+const sk = vm.runInContext("stabilKey_", ctx); // ab 7.38: Moodles Fassungszähler in der Adresse
+ok(sk("M|https://m/webservice/pluginfile.php/7/mod_resource/content/3/A.pdf?forcedownload=1|170") === sk("M|https://m/webservice/pluginfile.php/7/mod_resource/content/4/A.pdf?forcedownload=1|180") && sk("M|https://m/webservice/pluginfile.php/7/mod_folder/content/3/u/A.pdf|1") !== sk("M|https://m/webservice/pluginfile.php/8/mod_folder/content/3/u/A.pdf|1"), "Ersetzte Moodle-Datei wird als neue Fassung erkannt");
 ok(sa && sa.id === "BBBBBBBBBBBBBBBBBBBBBBBB" && sa.zeit === 1700000500000 && !st["M|https://moodle.test/webservice/pluginfile.php/2/b.pdf"], "Neue Fassungen: neueste geladene Datei je Moodle-Datei, ohne Link nichts");
 const hochgeladen = [], fetchVorErsetzen = ctx.UrlFetchApp.fetch, driveVorErsetzen = ctx.DriveApp;
 const dateiAlt = { getName: () => "07 Klassenführung.pdf", getUrl: () => "https://drive.google.com/file/d/alt", isTrashed: () => false };

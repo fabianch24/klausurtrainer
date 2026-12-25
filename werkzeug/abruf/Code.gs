@@ -116,8 +116,9 @@ function lauf_() {
     if (bekannt[d.schluessel]) continue;
     bekannt[d.schluessel] = true;
     // Neue Fassung einer schon geladenen Moodle-Datei (ab 5.40): ersetzt den Inhalt der vorhandenen Datei, auch wenn sie längst einsortiert ist
-    var vorher = stabil[d.schluessel.replace(/\|\d+$/, '')];
+    var vorher = stabil[stabilKey_(d.schluessel)];
     if (vorher && d.geaendert > vorher.zeit) { d.ersetzt = vorher.id; offen.push(d); continue; }
+    if (vorher) { zeilen.push(zeile_(d, 'unverändert', '')); continue; } // nur die Adresse ist neu (Moodle zählt sie bei jeder Änderung im Ordner hoch)
     if (!(d.quelle in start)) start[d.quelle] = !p.getProperty('START_' + d.quelle);
     if (start[d.quelle] && d.geaendert && d.geaendert < alt) zeilen.push(zeile_(d, 'war schon vorher da', ''));
     else offen.push(d);
@@ -161,11 +162,13 @@ function stabil_(blatt) {
   blatt.getRange(2, 7, n, 2).getValues().forEach(function (z) {
     var m = /^(M\|.+)\|(\d+)$/.exec(String(z[1] || '')), id = (/\/d\/([\w-]{20,})/.exec(String(z[0] || '')) || [])[1];
     if (!m || !id) return;
-    var zeit = Number(m[2]) * 1000;
-    if (!aus[m[1]] || aus[m[1]].zeit < zeit) aus[m[1]] = { id: id, zeit: zeit };
+    var zeit = Number(m[2]) * 1000, k = stabilKey_(z[1]);
+    if (!aus[k] || aus[k].zeit < zeit) aus[k] = { id: id, zeit: zeit };
   });
   return aus;
 }
+// Ab 7.38: Ohne Stand und ohne Moodles Fassungszähler in der Adresse (…/mod_resource/content/3/Datei.pdf), sonst gilt eine ersetzte Datei als neu
+function stabilKey_(s) { return String(s).replace(/\|\d+$/, '').replace(/(\/mod_(?:resource|folder)\/content)\/\d+\//, '$1/'); }
 // Ab 5.61: Die Tabelle merkt sich Dateien aus dem alten Studium-Ordner. Liegt die gemerkte Datei nicht im aktuellen Studium-Ordner,
 // gilt die gleichnamige Kopie dort (Name oder ursprünglicher Name). Gibt es keine, null: Die neue Fassung wird dann neu abgelegt.
 function imStudium_(id) {
