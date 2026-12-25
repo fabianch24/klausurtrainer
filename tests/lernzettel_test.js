@@ -32,7 +32,18 @@ function vorbereiten() {
     ok(await p.locator('.lz-einfach').count() >= 1, name + ': Einfach erklärt auf dem Lernzettel');
     const r = await p.evaluate(() => ({ funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }));
     ok(!r.funde.length && r.quer <= 0, name + ': Layout ohne Überlauf' + (r.funde.length ? ': ' + r.funde.slice(0, 3).join(' | ') : ''));
-    if (OUT) await p.screenshot({ path: OUT + '/lernzettel-' + name + '-' + thema + '.png', fullPage: true });
+    if (OUT) await p.screenshot({ path: OUT + '/lernzettel-' + name + '-' + thema + '.png', fullPage: !process.env.KT_BROWSER });
+    // Schnelldurchgang (ab 7.31): jede Vorlesung mit Zusammenfassung, mit Inhalt, Weg zur ganzen Zusammenfassung und zurück
+    await p.evaluate(() => window.__kt.geh('lernzettel', { pid: 'fd1' }));
+    await p.click('[data-k="lz-art-kurz"]'); await p.waitForSelector('[data-k^="kurz-fd1-lit-"]');
+    const k = await p.evaluate(() => { const vl = window.__kt.S.module['fd1-lit'].vorlesungen.filter((x) => x.recap), el = [...document.querySelectorAll('section[data-k^="kurz-"]')];
+      return { soll: vl.length, ist: el.length, leer: el.filter((e) => !e.querySelector('li')).length, funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }; });
+    ok(k.ist === k.soll && !k.leer, name + ': Schnelldurchgang hat jede Vorlesung mit Inhalt (' + k.ist + '/' + k.soll + ', leer ' + k.leer + ')');
+    ok(!k.funde.length && k.quer <= 0, name + ': Schnelldurchgang ohne Überlauf' + (k.funde.length ? ': ' + k.funde.slice(0, 3).join(' | ') : ''));
+    if (OUT) await p.screenshot({ path: OUT + '/kurz-' + name + '-' + thema + '.png' }); // nicht fullPage: WebKit kann keine so hohen Bilder
+    await p.click('[data-k="kurz-voll-fd1-lit-3"]'); await p.waitForSelector('.recap-text');
+    await p.click('[data-k="zurueck"]'); await p.waitForSelector('[data-k="kurz-fd1-lit-3"]');
+    ok(true, name + ': von der ganzen Zusammenfassung zurück in den Schnelldurchgang');
     await p.evaluate((n) => window.__kt.geh('recap', { pid: 'fd1', mid: 'fd1-lit', nr: n }), nr);
     await p.waitForSelector('[data-k="einfach"]');
     const auf = () => p.evaluate(() => document.querySelector('[data-k="einfach"]').open);
@@ -47,7 +58,7 @@ function vorbereiten() {
     const lk = await p.evaluate(() => ({ offen: document.querySelector('[data-k="lektuere"]').open, n: document.querySelectorAll('[data-k="lektuere-text"]').length, text: document.querySelector('[data-k="lektuere"]').textContent, funde: window.__ueberlauf(), quer: document.documentElement.scrollWidth - innerWidth }));
     ok(lk.offen && lk.n === 2 && /Spinner/.test(lk.text) && /Freudenberg/.test(lk.text), name + ': Lektüre-Zusammenfassung zeigt beide Texte von Vorlesung 6');
     ok(!lk.funde.length && lk.quer <= 0, name + ': Lektüre ohne Überlauf' + (lk.funde.length ? ': ' + lk.funde.slice(0, 3).join(' | ') : ''));
-    if (OUT) await p.screenshot({ path: OUT + '/lektuere-' + name + '-' + thema + '.png', fullPage: true });
+    if (OUT) await p.screenshot({ path: OUT + '/lektuere-' + name + '-' + thema + '.png', fullPage: !process.env.KT_BROWSER });
     ok(!seitenfehler.length, name + ': keine Fehler auf der Seite (' + seitenfehler.join(' | ') + ')');
     await ctx.close();
   }

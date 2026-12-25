@@ -105,6 +105,7 @@ function planKarte(p) {
   if (lektionen && next) knoepfe.push(knopf(k.geschafft ? "Noch eine Lektion" : k.heuteFertig ? "Weiter mit dem Pensum" : "Pensum starten", () => startePfadLektion(p, next.E, next.l), "plan-los", "klein" + (k.geschafft ? " zweit" : "")));
   if (k.st.faellig) knoepfe.push(knopf("Wiederholen · " + k.st.faellig, () => starteWiederholen(p), "plan-wdh", "klein" + (knoepfe.length && !(k.geschafft && wdhOffen) ? " zweit" : "")));
   if (k.st.faellig && stimmeKannVorlesen()) knoepfe.push(faelligAnhoerenKnopf(p, k.st)); // ab 6.05
+  if (k.phase === "endspurt") knoepfe.push(knopf("Stoff durchgehen", () => geh("lernzettel", { pid: p.id, art: "kurz" }), "plan-kurz", "klein zweit")); // ab 7.31
   if (k.phase !== "lernen" && k.st.fGesamt) knoepfe.push(knopf(p.klausur ? "Probeklausur" : "Test", () => geh("test", { pid: p.id }), "plan-test", "klein zweit"));
   return h("section", { class: "blatt kplan " + fachKlasse(p), "data-k": "plan" },
     h("div", { class: "kplan-oben" }, reifeRing(k.reife),
