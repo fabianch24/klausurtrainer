@@ -41,13 +41,15 @@ const FAKE = {
     export function doc(db, ...s) { return { path: s.join("/") }; }
     export function where(f, op, v) { return { art: "where", f, op, v }; }
     export function orderBy(f, dir) { return { art: "orderBy", f, dir: dir || "asc" }; }
+    export function documentId() { return '__id'; }
     export function limit(n) { return { art: "limit", n }; }
     export function query(c, ...q) { return { path: c.path, q: [...(c.q || []), ...q] }; }
     export async function getDocs(c) { const r = await ruf("list", c.path, undefined, c.q); return { docs: r.docs.map(([id, d]) => ({ id, data: () => d })) }; }
     export const getDocsFromServer = getDocs;
     export async function getDoc(r) { const x = await ruf("get", r.path); return { id: r.path.split("/").pop(), exists: () => !!x.data, data: () => x.data }; }
     export async function setDoc(r, d) { await ruf("set", r.path, d); }
-    export async function deleteDoc(r) { await ruf("del", r.path); }`,
+    export async function deleteDoc(r) { await ruf("del", r.path); }
+    export class Timestamp {} export function serverTimestamp() {} export async function runTransaction() { const e = new Error("aus"); e.code = "unavailable"; throw e; }`,
 };
 // Nachbau von src/firestore.rules (vereinfacht, aber mit denselben Grenzen)
 const PROFIL_FELDER = ['name', 'level', 'titel', 'xp', 'tage', 'serie', 'pr', 'stempel', 'ziel', 't', 'datum'];
@@ -79,7 +81,7 @@ function erlaubt(op, pfad, d, u, q) {
 function abfrage(col, q) {
   let docs = Object.entries(cloud).filter(([p]) => p.startsWith(col + '/') && !p.slice(col.length + 1).includes('/')).map(([p, d]) => [p.split('/').pop(), d]);
   for (const x of q) {
-    if (x.art === 'where') docs = docs.filter(([, d]) => d[x.f] === x.v);
+    if (x.art === 'where') docs = docs.filter(([id, d]) => (x.f === '__id' ? id < x.v : x.op === '>' ? false : d[x.f] === x.v)); // „>“: nur die Notizen (tests/notizkonto_test.js)
     if (x.art === 'orderBy') docs = docs.filter(([, d]) => d[x.f] !== undefined).sort((a, b) => (x.dir === 'desc' ? -1 : 1) * (a[1][x.f] - b[1][x.f]));
     if (x.art === 'limit') docs = docs.slice(0, x.n);
   }
@@ -208,7 +210,7 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   const stift = (punkte, tasten) => page.evaluate(([pk, tk]) => { const c = document.querySelector('[data-k="notiz-canvas"]'), r = c.getBoundingClientRect();
     const ev = (typ, [x, y], b) => c.dispatchEvent(new PointerEvent(typ, { pointerId: 7, pointerType: 'pen', clientX: r.left + x, clientY: r.top + y, buttons: b, button: typ === 'pointerdown' ? (b & 2 ? 2 : 0) : -1, bubbles: true, cancelable: true }));
     ev('pointerdown', pk[0], tk[0]); pk.slice(1).forEach((q, i) => ev('pointermove', q, tk[Math.min(i + 1, tk.length - 1)])); ev('pointerup', pk[pk.length - 1], 0); }, [punkte, tasten]);
-  const striche = () => page.evaluate(() => (JSON.parse(localStorage.getItem('kt-notiz|fw1-spr|1') || '[]')).length);
+  const striche = () => page.evaluate(() => window.__kt.sicher.notizStriche('kt-notiz|fw1-spr|1').length);
   await stift([[20, 20], [60, 40], [100, 60]], [1]); await stift([[20, 120], [60, 130], [100, 140]], [1]);
   ok(await striche() === 2, 'Stift schreibt auf dem Recap');
   await stift([[60, 40], [62, 42]], [2]);

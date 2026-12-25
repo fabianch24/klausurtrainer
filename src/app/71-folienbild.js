@@ -105,7 +105,8 @@ function folieBild(x, nr) {
   x.rahmen = rahmen; x.rahmenNr = nr; return rahmen;
 }
 /* Notizen je Folie: Schlüssel aus dem Text der Seite, nicht aus der Nummer. So bleiben sie an ihrer Folie, wenn eine neue Fassung Seiten einfügt.
-   Wurde der Text einer beschriebenen Folie geändert, wandern die Notizen zur ähnlichsten Seite ohne Notizen. */
+   Wurde der Text einer beschriebenen Folie geändert, erscheinen ihre Notizen auf der ähnlichsten Seite. Ab 7.55 werden sie dafür nicht mehr umgelagert:
+   Zwei Geräte mit verschiedenen Fassungen würden sie sich sonst gegenseitig wegnehmen. Der Schlüssel bleibt, nur die Anzeige sucht die passende Seite. */
 const folienWorte = (s) => (String(s).normalize("NFKC").toLowerCase().match(/[a-zäöüß0-9]{4,}/g) || []).slice(0, 60);
 function folienSchluessel(seiten) {
   const zaehler = {};
@@ -116,18 +117,17 @@ function folienSchluessel(seiten) {
     return "s" + n.toString(36) + "-" + zaehler[n];
   });
 }
-function folienNotizenUmziehen(mid, nr, seiten, keys) {
-  const merk = "kt-seiten|" + mid + "|" + nr, alt = ls.get(merk, []);
-  for (const a of Array.isArray(alt) ? alt : []) {
-    const von = notizKey(mid, nr, a.k), striche = notizStriche(von);
-    if (keys.includes(a.k) || !striche.length) continue;
-    let ziel = -1, best = 0.5;
-    const w = new Set(a.w);
-    seiten.forEach((x, i) => { if (notizStriche(notizKey(mid, nr, keys[i])).length) return; const n = folienWorte(x.text), q = n.filter((y) => w.has(y)).length / Math.max(w.size, n.length, 1); if (q > best) { best = q; ziel = i; } });
-    if (ziel >= 0) { ls.set(notizKey(mid, nr, keys[ziel]), striche); ls.del(von); }
-  }
-  // nur beschriebene Folien merken, deren Notizen noch nicht zugeordnet werden konnten, bleiben stehen
-  ls.set(merk, keys.map((k, i) => ({ k, w: folienWorte(seiten[i].text) })).concat((Array.isArray(alt) ? alt : []).filter((a) => !keys.includes(a.k) && notizStriche(notizKey(mid, nr, a.k)).length)));
+// Gibt je Seite die Schlüssel zurück, deren Notizen dort erscheinen. Auf den ersten kommt neu Geschriebenes.
+// „kt-seiten“ merkt sich zu jedem Schlüssel die Wörter der Seite, der Abgleich im Konto bringt sie für Seiten mit, die nur ein anderes Gerät kannte.
+function folienNotizenZuordnen(mid, nr, seiten, keys) {
+  const merk = "kt-seiten|" + mid + "|" + nr, alt = ls.get(merk, []), worte = seiten.map((x) => folienWorte(x.text)), belegt = keys.map((k) => notizDa(notizKey(mid, nr, k)));
+  const ohne = (Array.isArray(alt) ? alt : []).filter((a) => !keys.includes(a.k) && notizDa(notizKey(mid, nr, a.k))), je = keys.map(() => []);
+  const paare = ohne.flatMap((a) => { const w = new Set(a.w); return worte.map((n, i) => ({ a, i, q: n.filter((y) => w.has(y)).length / Math.max(w.size, n.length, 1) })); });
+  const fertig = new Set();
+  // Seiten mit eigenen Notizen nur, wenn es deutlich dieselbe Folie ist
+  for (const { a, i, q } of paare.sort((x, y) => y.q - x.q)) if (q > (belegt[i] || je[i].length ? 0.8 : 0.5) && !fertig.has(a)) { fertig.add(a); je[i].push(a.k); }
+  ls.set(merk, keys.map((k, i) => ({ k, w: worte[i] })).concat(ohne));
+  return keys.map((k, i) => (belegt[i] || !je[i].length ? [k, ...je[i]] : [...je[i], k]));
 }
 // Das Blatt „Folie für Folie“: jede Seite der PDF mit Platz zum Schreiben darunter
 function folienBlatt(p, mid, nr, v) {
@@ -135,11 +135,10 @@ function folienBlatt(p, mid, nr, v) {
   if (z.status === "laedt") return h("p", { class: "klein leise", "data-k": "folienbild-laedt", role: "status" }, "Folien werden geladen …");
   if (z.status === "fehler") return h("p", { class: "klein fehler", "data-k": "folienbild-fehler", role: "alert" }, z.meldung + " ",
     h("button", { type: "button", class: "text-knopf", "data-k": "folienbild-neu", onclick: () => { FOLIENBILD.vorl.delete(v.pdf.map((d) => d.id).join("|")); render(); } }, "Nochmal versuchen"));
-  const keys = folienSchluessel(z.seiten);
-  folienNotizenUmziehen(mid, nr, z.seiten, keys);
+  const keys = folienNotizenZuordnen(mid, nr, z.seiten, folienSchluessel(z.seiten));
   return h("article", { class: "blatt mitlesen " + fachKlasse(p), "data-k": "mitlesen" }, z.seiten.map((x, i) => h("section", { class: "folie-eintrag", "data-k": "folie-" + (i + 1) },
     h("div", { class: "folie-kopf" }, h("span", { class: "folie-nr" }, "Folie " + (i + 1))),
-    notizFlaeche(mid, nr, h("div", null, folieBild(x, i + 1), h("div", { class: "folie-schreibraum", "aria-hidden": "true" })), keys[i]))));
+    notizFlaeche(mid, nr, h("div", null, folieBild(x, i + 1), h("div", { class: "folie-schreibraum", "aria-hidden": "true" })), keys[i][0], keys[i].slice(1)))));
 }
 
 /* ---------- Neue Vorlesungen: Folien da, Lerneinheit noch nicht (ab 6.50, Fabian: „dass die originalen Folien immer zur Vorlesung selbst erscheinen“) ---------- */

@@ -199,7 +199,7 @@ async function ladeCloud() {
 }
 
 /* ---------- Firebase (nur auf der Website) ----------
-   Firestore: nutzer/<google-uid>/daten/<fortschritt-…|verlauf|profil> (privat), profile/<uid> (öffentliches Profil),
+   Firestore: nutzer/<google-uid>/daten/<fortschritt-…|verlauf|profil|meldungen|z-notiz…> (privat), profile/<uid> (öffentliches Profil),
    freundschaften/<von>_<an>. Regeln: src/firestore.rules.
    Das SDK liegt auf der eigenen Seite (firebase/<version>/), nicht bei Google. App und Anmeldung werden kurz nach dem Laden
    vorgeladen, damit sich das Google-Fenster direkt im Klick öffnet. Safari erlaubt Popups nur ungefähr eine Sekunde nach dem
@@ -265,16 +265,19 @@ async function nachAnmeldung(fb, user) {
   // Hat zuletzt jemand anderes in diesem Browser gelernt, wird dessen Stand nicht in dieses Konto gemischt.
   const vorher = ls.get("kt-uid", null);
   if (vorher && vorher !== user.uid) { S.prog = leer(); S.profil = leerProfil(); ls.del("kt-prog"); ls.del("kt-profil"); ls.del("kt-aktiv"); }
+  notizKonto(vorher, user.uid);
   ls.set("kt-uid", user.uid); ls.set("kt-fb", true);
   S.nutzer = { name: user.displayName || user.email || "Google-Konto", vorname: String(user.displayName || "").trim().split(/\s+/)[0] || "" }; S.uid = user.uid;
   try {
     await datenbank(fb);
-    const { collection, doc, getDocsFromServer, setDoc } = fb.fsM, pfad = ["nutzer", user.uid, "daten"];
+    const { collection, doc, documentId, getDocsFromServer, query, setDoc, where } = fb.fsM, pfad = ["nutzer", user.uid, "daten"];
     S.fb = gemeinschaft(fb, user.uid);
     await verbinde({ art: "google",
-      liste: async () => (await getDocsFromServer(collection(fb.db, ...pfad))).docs.map((d) => ({ id: d.id, data: d.data() || {} })),
+      // ohne die handschriftlichen Notizen („z-notiz|…“, eigener Weg in 72-notizkonto.js), sonst kämen sie bei jedem Abgleich alle mit
+      liste: async () => (await getDocsFromServer(query(collection(fb.db, ...pfad), where(documentId(), "<", "z-notiz")))).docs.map((d) => ({ id: d.id, data: d.data() || {} })),
       // zusammenführen statt ersetzen: Ein Schreiben, das ohne Netz gewartet hat, nimmt online nichts weg
       schreibe: (id, body) => setDoc(doc(fb.db, ...pfad, id), ohneLeere(body), { merge: true }) });
+    S.notizen = notizZugriff(fb, user.uid); NOTIZ_KONTO.geholt = 0; notizAbgleich();
     pruefeStempel(true);
     nachAnmeldungGemeinschaft();
     kiStatusLaden(true); // kurz und ohne Modell; der gespeicherte Stand zeigt den Reiter schon vorher
@@ -303,6 +306,7 @@ async function abmelden() {
   try { const fb = await firebase(); await fb.authM.signOut(fb.auth); } catch (e) {}
   // Auf geteilten Geräten soll nach dem Abmelden nichts vom Stand zurückbleiben. Online ist alles gesichert.
   S.store = null; S.nutzer = null; S.anmeldeFehler = null; S.speicher = "browser"; S.prog = leer(); S.profil = leerProfil();
+  S.notizen = null; // die Notizen selbst bleiben auf dem Gerät
   S.fb = null; S.uid = null; S.gem = leereGemeinschaft(); S.einladung = null; kiVergessen();
   ls.del("kt-prog"); ls.del("kt-profil"); ls.del("kt-aktiv"); ls.del("kt-fb");
   render();

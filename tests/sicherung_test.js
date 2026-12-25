@@ -19,7 +19,7 @@ const FAKE = {
     export async function signInWithPopup() {} export async function signOut() {}`,
   'firebase-firestore.js': `export function getFirestore() { return {}; }
     export function collection(db, ...s) { return { path: s.join("/") }; } export function doc(db, ...s) { return { path: s.join("/") }; }
-    export function where() {} export function orderBy() {} export function limit() {} export function query(c) { return c; }
+    export function where() {} export function documentId() {} export class Timestamp {} export function serverTimestamp() {} export async function runTransaction() { throw { code: 'unavailable' }; } export function orderBy() {} export function limit() {} export function query(c) { return c; }
     const docs = (r) => ({ docs: r.map(([id, d]) => ({ id, data: () => d })) });
     export async function getDocs(c) { if (!c.path.startsWith("nutzer")) return docs([]); return docs(await window.__netz() ? await window.__liste(c.path) : []); }
     export async function getDocsFromServer(c) { if (!await window.__netz()) { const e = new Error("offline"); e.code = "unavailable"; throw e; } return docs(await window.__liste(c.path)); }
