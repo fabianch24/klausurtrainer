@@ -1,0 +1,129 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Textverstehen als aktive Konstruktion** erklären (Folie 8–9).
+- Die **Erklärungsansätze** für Verstehensschwierigkeiten unterscheiden: strategietheoretisch (Miller/Seyer, Konditionalisierung, reziprokes Lehren) vs. wissenstheoretisch (Willingham & Lovette, Core Curriculum) (Folie 13–16).
+- **Kritik am Core-Curriculum-Ansatz** (Folie 17–18).
+- **Dimensionen der Textverständlichkeit** (Folie 20).
+
+### Übersicht der Sitzung
+In Sitzung 5 wird der Themenblock **Lesekompetenz** mit den Schwerpunkten **Textverstehen von Sachtexten** und **Textverständlichkeit** abgeschlossen (Folie 1–Folie 3).
+
+### Textverstehen als aktive Konstruktion
+Textverstehen ist ein aktiver **Konstruktionsprozess** (Folie 8). Das Experiment von Bransford & Johnson (1972) zeigt die Rolle des Vorwissens bzw. des Titels/Themas vor dem Lesen:
+
+:::matrix Bransford & Johnson (1972) Verstehensscores (Folie 9)
+ | Treatment | Ø-Score (von 7)
+I. | no topic (kein Thema) | 2,29
+II. | topic after (Thema danach) | 2,12
+III. | topic before (Thema davor) | 4,50
+:::
+
+Ein Thema *vor* dem Lesen verdoppelt nahezu den Verstehenswert, wogegen ein Thema *nach* dem Lesen keinen nennenswerten Vorteil bringt (Folie 9).
+
+### Erklärungsansätze für Verstehensschwierigkeiten
+Obwohl Lesestrategien nachweislich trainierbar sind, zeigten deutsche Schüler:innen bei PISA 2018 hohes Strategiewissen, aber nur durchschnittliches Textverstehen (Folie 13). Zur Erklärung gibt es zwei Richtungen:
+- **Strategietheoretisch 1 (Miller/Seyer 1994):** Bei der ersten Nutzung neuer Strategien fällt die Leseleistung zunächst in ein **Motivationstal** (Folie 14).
+- **Strategietheoretisch 2 (Konditionalisierung):** Strategieunterricht erzeugt oft nur **deklaratives Wissen**. Die situationsangemessene Anwendung erfordert Vorbilder (z. B. **reziprokes Lehren**) (Folie 15).
+- **Wissenstheoretisch (Willingham & Lovette 2014):** Verstehen hängt primär vom Vorwissen ab. Strategien erzeugen ein Bewusstsein für aktive Konstruktion, ersetzen aber kein fehlendes Wissen. Gefordert wird ein **Core Curriculum** zur gezielten Wissensvermittlung (Folie 16).
+
+:::vergleich Strategie- vs. Wissensansatz (Folie 15–Folie 16)
+# Strategieorientierung
+- Fokus auf kognitive/metakognitive Techniken
+- Benötigt Vorbilder (reziprokes Lehren)
+- Gefahr: Nur deklaratives Wissen ohne Anwendung
+# Wissensorientierung (Core Curriculum)
+- Fokus auf kumulativen Wissensaufbau
+- Bewusstsein für Konstruktionsarbeit schaffen
+- Strategien bringen nichts ohne Vorwissen
+:::
+
+### Befunde und Kritik am Core-Curriculum-Ansatz
+Eine Längsschnittstudie von Grissmer et al. (2023) an *Core Knowledge charter schools* zeigte signifikant bessere Leseverstehensleistungen (+16 Prozentpunkte) (Folie 17). Limitationen und Kritikpunkte betreffen den Wissenskanon, die Rolle von *lottery schools* (Elternhaus), Mobilitätshürden und die notwendige Lehrkraft-Fidelity (Folie 18).
+
+### Dimensionen der Textverständlichkeit
+Nach Sander & Rosebrock (2016) bestimmen sechs Faktoren die Verständlichkeit bzw. Schwierigkeit von Texten (Folie 20):
+- Lesbarkeit der sprachlichen Oberfläche
+- Anforderungen an die Etablierung lokaler Kohärenz
+- Anforderungen an die Etablierung globaler Kohärenz
+- Anforderungen an die Erkennung von Superstrukturen
+- Anforderungen an die Interpretation von Darstellungsintentionen
+- Subjektive Zugänglichkeit
+### Lektüre Lese- und literarische Sozialisation
+Der Text erklärt, wie Kinder und Jugendliche zu Lesern werden: in Phasen und durch Instanzen wie Familie, Schule und Gleichaltrige. Soziale Herkunft spielt eine große Rolle.
+- Das **Märchenalter** nach Charlotte Bühler koppelt Reifung an Lektürestufen.
+- In den 1960er/70er-Jahren rückten schichtspezifische Bildungschancen und die **Lesepraxis** in den Blick.
+- Werner Graf beschreibt Stufen von der **primären literarischen Sozialisation** bis zur **literarischen Pubertät**.
+- Garbe et al. unterscheiden drei **Plateaus** von der Emergenz bis zur diskursiven Literarität.
+- **Familie**, **Schule** und **Peers** prägen die Lesesozialisation.
+- Nach Hurrelmann und Bourdieu (**kulturelles Kapital**, **Habitus**) beeinflusst die soziale Schicht die Bildungschancen stark.
+- Später wird Lesen weitgehend selbstständig; Hurrelmann spricht von **Selbstsozialisation**; wichtig bleibt die **Anschlusskommunikation**.
+- Mädchen lesen lieber und in Leistungsstudien besser.
+- Fünf Achsen der Differenz (Philipp/Garbe 2007): Häufigkeit, Lesestoffe, Lesemodus, Anschlusskommunikation, Lesefreude und -kompetenz.
+- Jungen eher Sachbücher und Computerspiele, Mädchen eher fiktionale Texte.
+- Familie ist die erste Sozialisationsinstanz; Leseklima hängt mit der Schicht zusammen.
+- Frühe Kindheit: Vorlesen und Bilderbuch-Routinen fördern Spracherwerb und phonologische Bewusstheit.
+- Grundschule: Lesefreude in der Krise des Schriftspracherwerbs bewahren, Eltern als Gesprächspartner.
+- Jugend: Ablösung und Selbstsozialisation, das Buch verliert Lesezeit; Gymnasiasten und Mädchen lesen häufiger.
+- Zwei Aufgaben in Spannung: Lesekompetenz als Teil der Persönlichkeit fördern und zugleich leistungsgerecht auslesen.
+- In der Grundschule noch relativ harmonisch, später mehr Spannung.
+- Die Lesemotivation sinkt schon zwischen Klasse 2 und 4 deutlich (Richter/Plath); IGLU zeigt Rückgang der Lesekompetenz.
+- Kinder aus schwächeren Familien haben häufiger Probleme mit Bildungssprache.
+- Zielsystem nach Christmann und Rosebrock: Persönlichkeit, Kompetenzen und Selbstkonzept, Inhalte.
+- Methoden: Textanalyse und Interpretation, handlungs- und produktionsorientierter Unterricht, Leseunterricht.
+- In der Praxis dominieren traditionelle Verfahren (z. B. Gattermeier 1999).
+- Gleichaltrige werden als informelle Instanz wichtiger.
+- Sie bieten Freiräume, Probehandeln und Identitätsentwürfe; das Gespräch über Gelesenes fördert die Lesemotivation.
+- Mädchen sprechen mehr über Lektüre.
+Märchenalter: Nach Bühler Phase etwa zwischen 4 und 8 Jahren.
+Primäre literarische Sozialisation: Früheste Begegnung mit Literatur, vor allem durch Vorlesen in der Familie.
+Literarische Pubertät: Jugendphase mit „Leseknick“ und neuen Interessen.
+Kulturelles Kapital: Bildungsgüter und Wissen nach Bourdieu.
+Habitus: Durch Herkunft geprägte Haltungen und Gewohnheiten.
+Selbstsozialisation: Lesen und Literaturerwerb weitgehend ohne Vermittler.
+Lesen entwickelt sich nicht nur durch Reifung, sondern vor allem durch Familie, Schule, Medien und soziale Herkunft.
+### Lektüre Lesemotivation: Leseanimation und Vielleseverfahren
+Leseanimation kann Motivation wecken, reicht aber für schwächere Leser nicht. Vielleseverfahren erhöhen die Lesemenge, bringen aber wenig für Kompetenz und Motivation.
+- Beispiele: **Lesenacht**, Bücherkisten, Literaturzeitungen.
+- Kritik: In der Forschung geht es meist ums Sachtextverstehen statt um Literatur.
+- Motivation entsteht aus **Erwartung** (Ich kann das) und **Wert** (Es macht Spaß oder nützt).
+- Negative Erfahrungen fördern ein Gefühl der Unzulänglichkeit, positive die Selbstwirksamkeit.
+- Beispiele: **Antolin**, Leseolympiaden. Erfolg wird an Menge und Punkten gemessen.
+- Studien (Rosebrock et al. 2010) zeigen kaum Verbesserung bei Leseflüssigkeit oder Motivation.
+- **Bücherwürmer** (hoch motiviert), **Genre-Leser** (lesen gern Serien), **unmotivierte** Leser, die gezielte Unterstützung brauchen.
+- Das Engagement beim Lesen beobachten, metakognitive Strategien fördern, Freizeitlektüre begleiten und Leseerfahrungen austauschen.
+Leseanimation: Aktionen, die Lust aufs Lesen machen.
+Erwartungs-Wert-Modell: Motivation = Erfolgserwartung plus Wert der Tätigkeit.
+Selbstkonzept: Wie gut man sich selbst als Leser einschätzt.
+Vielleseverfahren: Programme, bei denen Kinder viel lesen und Punkte sammeln.
+Metakognition: Über das eigene Lesen nachdenken und es prüfen.
+Lesemotivation braucht mehr als Aktionen und Punktelisten: Leseschwächere brauchen zusätzlich gezielte, begleitete Förderung.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 9) Welches Ergebnis erbrachte das Experiment zum Textverstehen von Bransford & Johnson (1972)? => Die Gruppe 'topic before' erzielte signifikant höhere Verstehensscores als 'no topic' oder 'topic after'. | Laut den Folien erzielte die Gruppe 'topic before' einen Ø-Score von 4,50, während 'no topic' (2,29) und 'topic after' (2,12) deutlich darunter lagen.
+[2] (Folie 13) Was besagt das Befundmuster der PISA-Studie 2018 bezüglich deutscher Schülerinnen und Schüler? => Sie wiesen Spitzenleistungen im Lesestrategiewissen auf, aber nur durchschnittliche Textverstehensleistungen. | Folie 13 dokumentiert genau diese Diskrepanz zwischen hohem Strategiewissen und durchschnittlichem Verstehen.
+[3] (Folie 15) Eine Lehrkraft stellt fest, dass ihre Schützlinge zwar alle Namen von Lesestrategien aufzählen können, diese beim selbstständigen Lesen aber nicht nutzen. Welches methodische Vorgehen wird auf den Folien zur Behebung genannt? => Einsatz von Lernen an Vorbildern durch reziprokes Lehren. | Folie 15 erklärt, dass bloßes deklaratives Wissen oft nicht zur Anwendung führt und Lernen an Vorbildern (reziprokes Lehren) erfordert.
+[4] (Folie 16) Welche Grundannahme vertreten Willingham & Lovette (2014) hinsichtlich des Textverstehens? => Textverstehen hängt am stärksten vom vorhandenen Wissen ab. | Willingham & Lovette (2014) betonen auf Folie 16, dass Textverstehen primär vom Wissen abhängt und Strategien kein fehlendes Vorwissen ersetzen können.
+[5] (Folie 17) Welcher Befund ergab sich in der Längsschnittstudie von Grissmer et al. (2023) an 'Core Knowledge charter schools'? => Die Leseverstehensleistungen der Interventionsgruppe lagen 16 Prozentpunkte höher im Landesvergleich. | Grissmer et al. (2023) zeigten hoch signifikant bessere Leistungen (16 Prozentpunkte höher im Landesvergleich) für die gesamte Interventionsgruppe (Folie 17).
+[6] (Folie 20) Welcher der folgenden Punkte gehört laut Sander & Rosebrock (2016) NICHT zu den Dimensionen der Textverständlichkeit bzw. Textschwierigkeit? => Geschwindigkeit des peripheren Sehens beim Dekodieren | Auf Folie 20 sind Lesbarkeit der Oberfläche, lokale/globale Kohärenz, Superstrukturen, Darstellungsintentionen und subjektive Zugänglichkeit gelistet.
+[7] (Folie 15) Was besagt die zweite strategietheoretische Erklärung (Konditionalisierung)? => Strategien werden zwar gewusst, aber die situationsangemessene Auswahl und das Zusammenspiel gelingen nicht spontan; es braucht Lernen an Vorbildern (reziprokes Lehren) | Konditionalisierung heißt wissen, wann welche Strategie passt. Die Strategien sind also bekannt, aber Auswahl und Zusammenspiel klappen nicht von selbst; das lernt man am Vorbild (reziprokes Lehren) (Folie 15).
+[8] (Folie 16) Welche Aussagen entsprechen der Position von Willingham und Lovette (2014)? => Textverstehen hängt am stärksten vom vorhandenen Wissen ab. Strategietrainings können bewusst machen, dass Verstehen eine aktive Konstruktion ist, die scheitern kann. Fehlt nötiges Vorwissen, können Strategien kein Verstehen herstellen. | Sie empfehlen, gezielt, kumulativ und vernetzt Wissen zu vermitteln, statt Strategietraining auszuweiten.
+[9] (Folie 18) Was schränkt laut Vorlesung die Studie von Grissmer und anderen (2023) zum „core curriculum“ ein oder wird am Konzept kritisiert? => Die Rolle des Elternhauses ist offen, weil alle Schulen ihre Plätze per Los vergaben. Der Wissenskanon selbst wird kritisiert. | Die Lehrkräfte mussten das Programm sehr genau umsetzen. Es war ein echter Längsschnitt mit 2310 Kindern, und die Interventionsgruppe lag 16 Prozentpunkte höher.
+[10] (Folie 13) Welche Befunde zu Lesestrategietrainings nennt die Vorlesung? => In kontrollierten Studien zeigten sich positive Effekte auf das Leseverstehen. Strategien lassen sich sowohl mit schwachen als auch mit durchschnittlichen Lesenden trainieren. Bei PISA 2018 war das Strategiewissen deutscher Schülerinnen und Schüler sehr hoch, das Textverstehen nur durchschnittlich. | Trainings können wirken. Dass viel Strategiewissen nicht automatisch zu gutem Verstehen führt, zeigt aber das PISA-Ergebnis von 2018.
+[11] (Folie 9) Was zeigt das Experiment von Bransford und Johnson (1972)? => Wer das Thema vorher kennt, versteht und behält den Text deutlich besser. Das Thema erst nach dem Lesen zu nennen, half nicht. | Die Gruppe mit Thema vorher erreichte im Schnitt 4,50 von 7 Punkten, ohne Thema 2,29 und mit Thema danach 2,12. Verstehen ist Konstruktion und braucht Vorwissen.
+[12] (Folie 12)  => (Aussage falsch) | Stützstrategien beinhalten das günstige Gestalten der Leseumgebung und das Bereithalten von Hilfsmitteln.
+[13] (Folie 13)  => (Aussage falsch) | Wirksamkeitsstudien zeigen positive Effekte sowohl bei leseschwachen (Suggate 2010) als auch durchschnittlichen Schüler:innen (Fukkink/de Glopper 1998; Mayer/Marks 2019).
+[14] (Folie 14)  => (Aussage falsch) | Der Ersteinsatz führt zunächst zu einem Leistungsabfall, dem sogenannten 'Motivationstal'.
+[15] (Folie 16)  => (Aussage falsch) | Sie betonen ausdrücklich: Strategien können kein Verstehen herstellen, wo nötiges Vorwissen fehlt.
+[16] (Folie 17)  => In der Längsschnittstudie von Grissmer et al. (2023) zeigten auch Kinder an der untersuchten Low-Income-School extrem hohe Zuwächse im Leseverstehen. | Trotz kleiner Stichprobengröße waren die Zuwächse an der Low-Income-School noch signifikant.
+[17] (Folie 16)  => (Aussage falsch) | Es hat den stärksten Einfluss (Folie 16).
+[18] (Folie 13)  => Strategietrainings zeigten in kontrollierten Studien positive Effekte. | Stimmt: Kontrollierte Studien zeigen positive Effekte auf das Leseverstehen, bei schwachen und durchschnittlichen Lernenden (Folie 13).
+[19] (Folie 8) Ohne Angabe des Themas kann ein Text aus lauter verständlichen Sätzen kaum verständlich sein. => Ohne Angabe des Themas kann ein Text aus lauter verständlichen Sätzen kaum verständlich sein. | Der Text von Bransford und Johnson zeigt, dass Verstehen Vorwissen braucht.
+[20] (Folie 17) Die Studie von Grissmer und anderen begleitete über 2000 Schülerinnen und Schüler über mehrere Jahre. => Die Studie von Grissmer und anderen begleitete über 2000 Schülerinnen und Schüler über mehrere Jahre. | Es war eine Längsschnittstudie mit 2310 Kindern an neun Schulen.
+[21] (Folie 4–20) Was ist **lokale Kohärenz** beim Textverstehen? => Bedeutungsbeziehungen zwischen aufeinanderfolgenden Sätzen herstellen. | 
+[22] (Folie 4–20) Was ist **globale Kohärenz** beim Textverstehen? => Den durchgehenden Textzusammenhang herstellen und einen Gesamtsinn aufbauen. | 
+[23] (Folie 16) Was ist die Hauptaussage von Willingham und Lovette (2014) zum Textverstehen? => Textverstehen hängt am stärksten vom vorhandenen Wissen ab, nicht von Strategien. | 
+[24] (Folie 18) Was wird am Core-Curriculum-Ansatz kritisiert? => Der Wissenskanon, die hohe nötige Programmtreue der Lehrkräfte (Fidelity) und mögliche Hürden bei Schulwechseln (Mobilität). | 
+[25] (Folie 14) Was beschreibt das **Motivationstal** nach Miller und Seyer (1994)? => Einen vorübergehenden Abfall der Leseleistung, wenn man eine neue Lesestrategie zum ersten Mal nutzt. | 
+[26] (Folie 15) Warum wenden Kinder vermittelte Lesestrategien oft nicht an, und was hilft dann? => Die passende Auswahl und das Zusammenspiel der Strategien gelingen nicht spontan. Sie müssen an Vorbildern gelernt werden, zum Beispiel im reziproken Lehren (Konditionalisierung). | 
+[27] (Folie 17) Was fanden Grissmer et al. (2023) zum Leseverstehen? => Die Interventionsgruppe erreichte 16 Prozentpunkte höhere Leseverstehensleistungen. | 
+[28] (Folie 4) In welcher Reihenfolge steigen die Hierarchieebenen der Leseprozesse nach Lenhard & Lenhard (2019) im Mehrebenenmodell auf? => Allgemeine kognitive Voraussetzungen (Arbeitsgedächtnis, Vorwissen) Hierarchieniedrigere Prozesse (Rekodieren, Dekodieren, Lokale Kohärenz) Hierarchiehohe Prozesse (Vorwissen aktivieren, Selbstregulation, Globale Kohärenz, Inferenzen) Situationsmodell | Das Modell baut von den allgemeinen Voraussetzungen über die niederen und höheren Prozesse bis zum finalen Situationsmodell auf (Folie 4, 10).

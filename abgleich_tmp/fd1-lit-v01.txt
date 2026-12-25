@@ -1,0 +1,79 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- Die **Grundkonzeptionen** der Lese- und Literaturdidaktik und ihre Herkunft (preußische Reformen, Volksschullehrerausbildung, Hiecke/Wackernagel) kennen (Folie 6–7).
+- Wissen, dass Lesen und Leseerwerb nicht nur von Psycholog:innen erforscht werden, sondern ein didaktisches Feld sind (Folie 7).
+
+### Grundkonzeptionen der Lese- und Literaturdidaktik
+:::vergleich Vier Konfliktlinien der Gegenwart (Folie 6)
+# gegenstandsorientiert
+- Literatur- und Mediendidaktik vom Gegenstand aus
+# kompetenzorientiert
+- Lese-, Literatur- und Mediendidaktik von den Kompetenzen aus
+# machtkritisch
+- kritische Deutschdidaktik
+# pragmatisch
+- methoden- und vermittlungsorientiert
+:::
+
+### Woher das kommt (Folie 7)
+- Germanistik und muttersprachlicher Unterricht an Gymnasien entstehen im Kontext der **preußischen Reformen** als Reaktion auf die Französische Revolution. Danach: Kontroverse **Hiecke / Wackernagel** (1840er), Radikalisierung des Nationalismus, Neuanfänge in zwei deutschen Staaten nach 1945, Erweiterung des Textbegriffs.
+- Die **Volksschullehrerausbildung** stand lange in einer ganz anderen, „seminaristischen“ Tradition.
+- **Lesen und Leseerwerb** wurden lange **nur von Psycholog:innen** erforscht.
+- Weitere Einflüsse: Reformpädagogik, kritische Erziehungswissenschaft, politisch-administrative Vorgaben.
+### Lektüre Entwicklungsmodell des Lesens
+Der Text beschreibt, wie Kinder lesen und rechtschreiben lernen. Im Mittelpunkt steht das Kompetenzentwicklungsmodell: Es verbindet die Voraussetzungen des Kindes mit dem Leseunterricht.
+- **Buchstabenkenntnis** und **phonologische Bewusstheit** beeinflussen den Start stark; die Buchstabenkenntnis zu Schulbeginn ist international sehr unterschiedlich.
+- **Ehri**: eine präalphabetische und drei alphabetische Phasen.
+- **Frith**: logographische, alphabetische und orthographische Phase.
+- Es orientiert sich an erwerbbaren Kompetenzen statt an starren Phasen.
+- Es berücksichtigt individuelle Voraussetzungen und die **Instruktion**, also den Unterricht.
+- Geübte Leser greifen direkt auf das **mentale Lexikon** zu; unbekannte Wörter werden über **phonologische Rekodierung** erlesen.
+- Beim **partiell lexikalischen Lesen** nutzt man größere Buchstabengruppen und wird schneller.
+- Lautorientierter Unterricht ermöglicht früh das Erlesen auch von **Pseudowörtern**.
+- Eine logographische Phase ist im Deutschen meist kurz oder kaum zu beobachten.
+- Schreibanfänge zeigen sich schon vor der Schule: Vorschulkinder unterscheiden Schriftzeichen von Zeichnungen.
+Phonologische Bewusstheit: Laute in gesprochener Sprache erkennen und unterscheiden können.
+Phonologische Rekodierung: Ein Wort erlesen, indem man Buchstaben in Laute übersetzt und zusammenzieht.
+Mentales Lexikon: Der innere Wortspeicher, in dem bekannte Wörter als Ganzes gespeichert sind.
+Instruktion: Der Unterricht und die gezielte Förderung.
+Logographisches Lesen: Wörter an Bild, Farbe oder Form erkennen statt an den Buchstaben.
+Pseudowörter: Erfundene Wörter ohne Bedeutung, die man nur durch Erlesen lesen kann.
+Präalphabetische Phase: Vorstufe, in der Kinder noch keine Buchstaben-Laut-Zuordnung nutzen.
+Leseentwicklung verläuft eher fließend als in starren Phasen; wie Kinder lesen lernen, hängt stark vom Erstleseunterricht und von der phonologischen Rekodierung ab.
+### Lektüre Prozessmodell des Lesens
+Lesen ist ein komplexer, interaktiver Prozess: Viele Teilprozesse von der Worterkennung bis zum Textverstehen greifen ineinander. Das Kapitel unterscheidet hierarchieniedere und hierarchiehohe Prozesse.
+- Für das Leseverständnis müssen viele Teilprozesse zusammenwirken, bis ein geistiges Abbild des Textes entsteht.
+- Die **Theorie der verbalen Effizienz** betont die Worterkennung, der **Simple View of Reading** das Hörverstehen.
+- Unterste Ebene: Buchstaben entschlüsseln und Buchstaben mit Lauten verbinden (**Graphem-Phonem-Zuordnung**).
+- Mit Übung greifen Leser auf die **Zwei-Wege-Theorie** zurück: direkte und indirekte Route.
+- Wörter werden über die Syntax zu Sätzen verbunden (**Parsing**).
+- **Kohäsionsmittel** wie Konjunktionen oder Pronomen verknüpfen Sätze.
+- Sie verarbeiten längere Texteinheiten auf höherem Abstraktionsniveau.
+- Das **Construction-Integration-Modell** beschreibt, wie eine einheitliche Bedeutung entsteht.
+- Wissen ist in **semantischen Netzen** organisiert.
+- In der Integrationsphase werden Widersprüche beseitigt und ein **Situationsmodell** gebildet.
+Graphem: Buchstabe oder Buchstabengruppe als Schriftzeichen.
+Phonem: Laut der gesprochenen Sprache.
+Parsing: Die Satzstruktur (Grammatik) beim Lesen erfassen.
+Kohäsionsmittel: Sprachliche Bindeglieder wie Pronomen oder Konjunktionen.
+Inferenz: Schlussfolgerung, die über das direkt Gesagte hinausgeht.
+Situationsmodell: Das geistige Bild von dem, wovon der Text handelt.
+Lesen ist kein strenger Ablauf, sondern ein paralleles Zusammenspiel von basalen Lesefertigkeiten und höheren Verstehensprozessen unter Nutzung von Vorwissen.
+### Lektüre Erziehungsmodell des Lesens (Mehrebenenmodell)
+Rosebrock und Nix beschreiben Lesekompetenz in einem Mehrebenenmodell. Lesen ist danach ein kognitiver Prozess, aber auch von der lesenden Person und vom sozialen Umfeld abhängig. Leseförderung muss alle drei Ebenen im Blick haben.
+- Systematische Leseförderung braucht einen theoretischen Begriff von Lesekompetenz.
+- Der **PISA**-Begriff von Lesekompetenz greift für didaktische Zwecke zu kurz.
+- Das **Mehrebenenmodell** verbindet drei Ebenen: Prozessebene, Subjektebene und soziale Ebene.
+- Lesen ist ein konstruktiver Vorgang mit fünf Anforderungen: Worterkennung, **lokale Kohärenz**, **globale Kohärenz**, **Superstrukturen** und Darstellungsstrategien.
+- Wichtig sind Beteiligung und Emotion, das **lesebezogene Selbstkonzept** und die **Selbstregulation**, besonders beim Lesen am Bildschirm.
+- Lesegewohnheiten entstehen durch soziale Teilhabe und **Anschlusskommunikation**; die Lesesozialisation beginnt mit dem Vorlesen in der Familie.
+Lesekompetenz: Fähigkeit, Texte zu verstehen, zu nutzen und sich mit ihnen auseinanderzusetzen.
+Lokale Kohärenz: Zusammenhang zwischen benachbarten Sätzen.
+Globale Kohärenz: Zusammenhang des ganzen Textes, sein Thema.
+Superstrukturen: Wissen über den typischen Aufbau von Textsorten.
+Lesebezogenes Selbstkonzept: Was jemand von den eigenen Leseleistungen glaubt.
+Selbstregulation: Den eigenen Leseprozess steuern und kontrollieren.
+Lesekompetenz besteht aus dem Leseprozess, der lesenden Person und dem sozialen Kontext; alle drei Ebenen greifen im Unterricht ineinander.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 7)  => Lesen und Leseerwerb wurden lange vor allem von Psychologinnen und Psychologen erforscht. | Die Folie nennt das als eine der historischen Wurzeln des Fachs.

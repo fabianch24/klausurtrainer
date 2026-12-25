@@ -1,0 +1,87 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Kognitive Voraussetzungen**: Arbeitsgedächtnis, Verarbeitungsgeschwindigkeit, Vorwissen, Intelligenz (Binet-Test 1905, Wechsler 1964); Zusammenhang Intelligenz und Schulleistung (Folie 9–11).
+- **Sprachliche Voraussetzungen**: Sprache als Voraussetzung, Lernziel und Lernmedium; **Bildungssprache** als Hürde (Folie 21–22).
+- **Motivation** nach Schiefele (2009): aktuelle vs. überdauernde Motivation, intrinsisch/extrinsisch (Kontinuum nach Ryan & Deci), Interesse (individuell vs. situational), Zielorientierungen, Fähigkeitsselbstkonzept (Folie 26–34).
+- **Differenzierung**: äußere vs. innere, quantitative vs. qualitative (Folie 46–47).
+- **ATI-Forschung** (Cronbach & Snow 1977) und **Adaptivität** auf Makro- und Mikroebene (Folie 48–50).
+
+### Kognitive Voraussetzungen
+Schülerinnen und Schüler unterscheiden sich in kognitiven Merkmalen wie **Arbeitsgedächtniskapazität**, **Verarbeitungsgeschwindigkeit**, **Vorwissen**, **metakognitivem Wissen** und **Intelligenz** (Folie 9). Intelligenz wird definiert als zusammengesetzte oder globale Fähigkeit des Individuums, zweckvoll zu handeln, vernünftig zu denken und sich mit seiner Umgebung wirkungsvoll auseinanderzusetzen (Wechsler, 1964; Folie 10). Der Binet-Simon-Test wurde 1905 entwickelt, um förderbedürftige Kinder im schulischen Kontext zu identifizieren (Folie 11). Während Intelligenz stark mit Schulleistungen zusammenhängt, wird dieser Zusammenhang im Verlauf der Schullaufbahn geringer, da **bereichsspezifisches Vorwissen** an Bedeutung gewinnt und Unterschiede in der Intelligenz kompensieren kann (Schneider, Körkel & Weinert, 1989; Folie 11–16).
+
+:::vergleich Vorwissen vs. Intelligenz (Folie 11–16)
+# Bereichsspezifisches Vorwissen
+- Gewinnt im Verlauf der Schullaufbahn an Bedeutung
+- Kann Unterschiede in Intelligenz kompensieren
+# Generelle Intelligenz
+- Starker Zusammenhang mit Schulleistung zu Beginn
+- Zusammenhang wird im Verlauf der Schullaufbahn geringer
+:::
+
+### Sprachliche Voraussetzungen
+Sprache dient im Unterricht gleichzeitig als **individuelle Lernvoraussetzung**, als **Lernziel** (Erwerb von Fachsprache, kommunikativer Fähigkeit und Redemitteln) sowie als **Lernmedium** (Folie 21). Die **Bildungssprache** („Sprache der Schule“) zeichnet sich durch Fachwortschatz, fächerübergreifenden Wortschatz mit Komposita, komplexe Verben und spezifische grammatikalische Strukturen aus (Folie 22). Sie stellt eine besondere Hürde für Kinder mit niedriger Sprachkompetenz, mehrsprachige Kinder und Kinder aus bildungsfernen Familien dar (Folie 22).
+
+### Motivationale Voraussetzungen
+Motivation wird verstanden als Verhaltensbereitschaft, welche die Zielrichtung, Ausdauer und Intensität von Verhalten beeinflusst (Schiefele, 2009; Folie 26). Man unterscheidet zwischen **aktueller Motivation** (z. B. Anstrengungsbereitschaft, Neugier, intrinsisch/extrinsisch) und **überdauernder Motivation** bzw. motivationalen Orientierungen (z. B. individuelles Interesse, Fähigkeitsselbstkonzept, Zielorientierungen) (Folie 28, Folie 34).
+
+:::baum Motivationale Konstrukte (Folie 28, Folie 34–37)
+Motivation
+  Aktuelle Motivation :: Wie motiviert bin ich gerade? (Neugier, Anstrengungsbereitschaft)
+  Überdauernde Motivation :: Motivationale Orientierungen (relativ stabil)
+    Individuelles Interesse :: Dauerhafte Wertschätzung eines Gegenstandsfeldes
+    Fähigkeitsselbstkonzept :: Kognitive Repräsentationen der eigenen Fähigkeiten
+    Zielorientierungen :: Lernziel- vs. Leistungszielorientierung
+:::
+
+### Formen der Differenzierung
+Um der Heterogenität in heterogenen Lerngruppen zu begegnen, unterscheidet man **äußere Differenzierung** (administrative Vorgaben/strukturelle Bedingungen wie Schulformen, Fördermaßnahmen oder Neigungsdifferenzierung) von **innerer Differenzierung** innerhalb der Klasse (Folie 46–47).
+
+:::matrix
+Differenzierungsform | Merkmale & Beispiele (Folie 47)
+Quantitative Differenzierung | Aufgabenumfang („mache so viele Umkehraufgaben wie dir einfallen“)
+Qualitative Differenzierung | Schwierigkeits- und Komplexitätsgrad
+Methodische Differenzierung | Methodeneinsatz und Grad an Lehrerhilfe
+Mediale Differenzierung | Abstraktionsgrad der Unterrichtsmittel/Repräsentationen
+Zeitliche Differenzierung | Staffelung der Lern-/Bearbeitungszeit
+:::
+
+### Adaptivität von Unterricht
+Die **Aptitude-Treatment-Interaction (ATI)**-Forschung zeigt, dass Unterricht nicht für alle Lernenden gleichermaßen wirksam ist (Folie 48). Schülerinnen und Schüler mit geringeren kognitiven Voraussetzungen profitieren von einem höheren Grad an Strukturierung (Folie 48). **Adaptiver Unterricht** passt Unterrichtsangebote auf der **Makroebene** (Planung, Gruppierung, Methoden) und der **Mikroebene** (laufende Interaktionsanpassung, Scaffolding, Impulse) an die Lernenden an (Folie 50).
+
+:::vergleich Adaptivität: Fähigkeit und Struktur (Folie 49)
+# Geringere Fähigkeit
+- höhere Struktur
+- direkte Instruktion, Modellierung
+- kognitives Strategietraining
+# Höhere Fähigkeit
+- geringere Struktur
+- entdeckendes Lernen, offenes Lernangebot
+- Begleitung und Strukturierung bleiben, Ziel ist Selbstregulation
+:::
+
+### Motivation: Begriffe (Folie 29–37)
+- **Intrinsisch**: Die Gründe liegen in der Handlung selbst, sie ist interessant oder spannend (Folie 29). **Extrinsisch**: um positive Folgen zu erreichen oder negative zu vermeiden (Folie 30). Extrinsisch ist nicht immer ungünstig: Kontinuum nach Ryan & Deci bis zur autonomen Motivation (Folie 31).
+- **Aktuelle Motivation fördern**: Autonomieerleben, Kompetenzerleben, soziale Eingebundenheit, Interessantheit, Bedeutsamkeit, Nützlichkeit, Belohnung (Folie 32).
+- **Individuelles Interesse**: dauerhafte Wertschätzung eines Gebiets. **Situationales Interesse**: ein von außen ausgelöster Zustand, z. B. durch einen spannenden Vortrag (Folie 35). Hohes Fachinteresse geht mit besseren Leistungen, tieferer Verarbeitung und anspruchsvolleren Kursen einher (Folie 36).
+- **Fähigkeitsselbstkonzept**: Vorstellungen über die eigenen Fähigkeiten. **Zielorientierung**: Lernziel (verstehen wollen) oder Leistungsziel (besser sein oder nicht negativ auffallen) (Folie 37).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 29–30) Wie unterscheiden sich intrinsische und extrinsische Motivation primär nach den Vorlesungsfolien? => Bei intrinsischer Motivation liegt der Grund in der Handlung selbst, bei extrinsischer außerhalb der Handlung. | Intrinsisch bedeutet, dass die Handlung selbst Belohnung/interessant ist; extrinsisch bedeutet, dass die Gründe außerhalb der Handlung liegen (externe Folgen/Belohnungen) (Folie 29–30).
+[2] (Folie 37) Was ist das Fähigkeitsselbstkonzept? => Kognitive Repräsentationen über die eigenen Fähigkeiten, mit Facetten je nach Fach (z. B. sprachlich vs. mathematisch-naturwissenschaftlich) | Das Fähigkeitsselbstkonzept ist das Bild, das jemand von den eigenen Fähigkeiten hat, je nach Fach verschieden. Es ist nicht die gemessene Intelligenz, nicht das Vorwissen, nicht das Interesse und nicht die Erwartung der Lehrkraft (Folie 37).
+[3] (Folie 36) Was folgt für Schüler:innen mit hohem Fachinteresse laut Vorlesung? => Bessere Noten und Testleistungen, tiefere Verarbeitungsstrategien und anspruchsvollere Kurswahlen | Hohes Fachinteresse wirkt breit: bessere Noten und Testleistungen, tiefere Verarbeitung, anspruchsvollere Kurswahl. Es bleibt nicht bei Stimmung oder Mitarbeitsnote, und die Intelligenz ändert es nicht (Folie 36).
+[4] (Folie 36)  => Schülerinnen und Schüler mit hohem Fachinteresse wählen in der Regel tiefere Verarbeitungsstrategien. | Hohes individuelles Interesse führt laut Schiefele & Schaffner (2020) zu tieferen Verarbeitungsstrategien und nachhaltigerem Lernen.
+[5] (Folie 46)  => (Aussage falsch) | Sie sind erfolgreich, wenn sie strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont durchgeführt werden.
+[6] (Folie 48)  => Schüler:innen mit geringeren kognitiven Voraussetzungen profitieren laut ATI-Forschung von einem höheren Grad an Strukturierung. | Dies ist ein zentrales Ergebnis der ATI-Forschung (z. B. Tetzlaff et al., 2025; Folie 48).
+[7] (Folie 50)  => (Aussage falsch) | Spontane Interaktionen und Scaffolding gehören zur Mikroebene. Die Makroebene umfasst geplante Maßnahmen auf Klassenebene und Unterrichtsplanung.
+[8] (Folie 44)  => Laut der KMK-Gesamtstrategie (2016) gehört der Umgang mit Heterogenität zu den Schlüsselfragen der Schul- und Unterrichtsentwicklung. | Dies wird auf Folie 44 explizit aus der KMK-Gesamtstrategie zitiert.
+[9] (Folie 26)  => Niemand ist ohne Motivation. | Folie 26: Es gibt unterschiedliche Facetten.
+[10] (Folie 31)  => (Aussage falsch) | Siehe Kontinuum nach Ryan und Deci (Folie 31).
+[11] (Folie 51)  => Adaptiver Unterricht erfordert flexiblen Umgang mit Schüler:innenbedarfen und Reflexion. | Stimmt: Adaptiver Unterricht heißt, flexibel auf unterschiedliche Bedarfe zu reagieren und den eigenen Unterricht zu reflektieren (Parson et al., 2018; Folie 51).
+[12] (Folie 29) Was ist **intrinsische** Motivation? => Wunsch oder Absicht, eine Handlung durchzuführen, weil die Handlung selbst als interessant, spannend oder herausfordernd erscheint. | 
+[13] (Folie 30) Was ist **extrinsische** Motivation? => Wunsch oder Absicht, eine Handlung durchzuführen, um positive Folgen herbeizuführen oder negative Folgen zu vermeiden. | 
+[14] (Folie 35) Was ist **individuelles** Interesse? => Relativ dauerhaftes, dispositionales Merkmal einer Person; drückt sich in Wertschätzung eines Gegenstandsbereichs aus. | 
+[15] (Folie 35) Was ist **situationales** Interesse? => Durch äußere Umstände hervorgerufener Zustand des Interessiertseins mit erhöhter Aufmerksamkeit, Neugier und Faszination. | 
+[16] (Folie 37) Welche drei Bezugsnormen nutzen Selbstkonzept-Skalen? => Individuelle, kriteriale und soziale Bezugsnorm. | 
+[17] (Folie 46) Was macht Fördermaßnahmen nach Klieme und Warwas (2011) erfolgreich? => Strategisch ausgerichtet, feedbackgebend, gut strukturiert und übungsbetont. | 
+[18] (Folie 11) Wann und durch wen wurde der erste moderne Intelligenztest entwickelt? => 1905 von Alfred Binet und Théodore Simon im Auftrag des französischen Unterrichtsministeriums. | 
+[19] (Folie 11) Wer entwickelte 1905 den ersten modernen Intelligenztest? => Binet und Simon, im Auftrag des französischen Unterrichtsministeriums. | 

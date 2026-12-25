@@ -1,0 +1,89 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Lernen** definieren (überdauernde Änderung im Verhaltenspotenzial durch Erfahrung) und von Reifung, Fluktuation und Degeneration abgrenzen (Folie 11).
+- **Gedächtnisformen** (episodisch, semantisch, prozedural) an Beispielen erkennen (Folie 15).
+- **Mehr-Speicher-Modell**: Sensorisches Register, Arbeitsgedächtnis, Langzeitgedächtnis nach Zeit, Kapazität und Fokus unterscheiden (Folie 20–36).
+- **Cognitive Load** (Sweller): was die Belastung steuert, reduziert und verstärkt (Folie 27).
+- **Aktive Informationsverarbeitung**: Aufmerksamkeit, Lernstrategien (Wiederholen, Organisieren, Elaborieren) bewerten, **Metakognition** (Planung, Überwachung, Bewertung, Regulation) (Folie 39–53).
+
+### Was ist Lernen?
+- Lernen ist ein Prozess, bei dem es zu **überdauernden Änderungen im Verhaltenspotenzial als Folge von Erfahrungen** kommt (Hasselhorn & Gold, 2022, S. 35; Folie 11).
+- Abgrenzen von **Fluktuation** (kurzfristige Schwankung) und von **Reifung oder Degeneration** (nicht durch Erfahrung). Das Gelernte muss nicht immer im Verhalten sichtbar sein (Folie 11).
+
+### Gedächtnisformen
+:::baum Explizites und implizites Gedächtnis (Folie 15–17)
+Gedächtnis
+  Explizit (deklarativ) :: „Wissen, dass“, sprachlich mitteilbar
+    Episodisch :: Ereignisse mit Kontext, z. B. letzter Urlaub
+    Semantisch :: Fakten und Regeln ohne Lernkontext, z. B. H₂O = Wasser
+  Implizit (nicht-deklarativ) :: „Wissen, wie“
+    Prozedural :: Fertigkeiten und Routinen, z. B. Lesen, Radfahren
+    Perzeptuell :: Wiedererkennen und Einordnen von Strukturen
+:::
+
+### Mehr-Speicher-Modell
+:::kette Mehr-Speicher-Modell nach Atkinson & Shiffrin (1968) mit den Phasen der Verarbeitung (Folie 20, Folie 36)
+Sensorisches Gedächtnis :: Ikon und Echo
+-> Aufmerksamkeit, Selegieren
+Arbeitsgedächtnis :: aktive Verarbeitung
+-> Integrieren, Speichern
+Langzeitgedächtnis :: Abruf zurück ins Arbeitsgedächtnis
+:::
+
+:::matrix Merkmale der drei Speicher (Folie 34)
+ | Kapazität | Dauer
+Sensorisches Register | groß, dem Reiz ähnlich | sehr kurz, unter 5 s
+Arbeitsgedächtnis | klein, ca. 7 ± 2 Einheiten | kurz, ca. 30–60 s
+Langzeitgedächtnis | praktisch unbegrenzt | bis zu vielen Jahren
+:::
+
+- Das Arbeitsgedächtnis ist begrenzt in **Zeit, Kapazität und Fokus**. Ablenkungen und aufgabenirrelevante Informationen kosten Kapazität (Folie 25).
+- Im Langzeitgedächtnis liegt Wissen als **semantisches Netzwerk** aus Knoten und Verbindungen (Folie 31). Gut erinnert wird, was **eingebettet** (verknüpft, reorganisiert) und **häufig abgerufen** wird (Folie 33).
+
+### Cognitive Load (Sweller et al., 2011)
+:::vergleich Drei Arten kognitiver Belastung und was guter Unterricht tut (Folie 27–28)
+# Intrinsisch
+- kommt aus der Komplexität des Inhalts
+- **steuern**: Vorwissen aufbauen, in Teilschritte zerlegen
+# Extrinsisch
+- kommt aus Ablenkung, schlechten Erklärungen, irrelevanten Infos
+- **reduzieren**
+# Lernrelevant
+- kommt aus der Denkarbeit zum Verstehen
+- **verstärken**: eigene Wiedergabe, Lösungswege vergleichen
+:::
+
+### Aktive Informationsverarbeitung
+- **Aufmerksamkeit** hängt ab von Vorwissen, Interesse und Motivation und **Bedeutsamkeit** (Cocktailparty-Phänomen) (Folie 39).
+- **Lernstrategien** setzen beim Auswählen, Verstehen und Einprägen an (Folie 43):
+
+| Strategie | Was man tut | Bewertung |
+|---|---|---|
+| **Wiederholen** | mehrmals wiederholen, besser verteilt | erste Strategie von Kindern, relativ ineffektiv |
+| **Organisieren** | ordnen, gruppieren, Oberbegriffe, Mindmap | effektiv, wenn eine Struktur herzustellen ist |
+| **Elaborieren** | an Vorwissen anknüpfen, Beispiele, sich selbst fragen | am besten für langfristiges Lernen, aber am anstrengendsten |
+
+- **Metakognition** ist „Kognition über Kognition“: **Planung, Überwachung, Bewertung und Regulation** des eigenen Lernens. Deklarativ: Strategien kennen, prozedural: sie anwenden. Metakognitives Wissen **kann vermittelt werden** (Folie 47–48).
+- Nach Renkl (2020) eher im **Arbeitsgedächtnis**: Selegieren, Interpretieren, Organisieren. Eher im **Langzeitgedächtnis**: Elaborieren, Stärken, Generieren (Folie 53).
+- **Abruf fördern**: an Vorwissen anknüpfen, bis zur Beherrschung und darüber hinaus lernen (Mastery Learning, Überlernen), häufig anwenden, Abrufhinweise geben (Folie 51).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 11) Welche der folgenden Veränderungen ist nach Hasselhorn und Gold (2022) Lernen? => Jana kann nach einem Ferienkurs dauerhaft schwimmen, auch wenn sie es gerade nicht zeigt. | Lernen ist eine überdauernde Änderung des Verhaltenspotenzials durch Erfahrung. Reifung, Degeneration und kurzfristige Schwankungen (Fluktuation) sind kein Lernen.
+[2] (Folie 47–48) Welche Aussage zur Metakognition trifft laut Vorlesung zu? => Metakognitives Wissen kann Schülerinnen und Schülern vermittelt werden. | Metakognitives Wissen ist vermittelbar und geht mit besseren Leistungen einher. Es gibt individuelle und Entwicklungsunterschiede, und es umfasst Kennen (deklarativ) und Anwenden (prozedural).
+[3] (Folie 20, 39) Peter unterhält sich auf einer lauten Party. Am Nebentisch fällt sein Name, und er hört sofort hin. Wie erklärt die Vorlesung das? => Der Name ist bedeutsam und gelangt deshalb aus dem sensorischen Gedächtnis ins Arbeitsgedächtnis. | Aufmerksamkeit hängt von Bedeutsamkeit ab (Cocktailparty-Phänomen). Nur Beachtetes gelangt ins Arbeitsgedächtnis.
+[4] (Folie 11)  => Das Produkt des Lernens muss nicht immer im Verhalten sichtbar sein. | Lernen verändert das Verhaltenspotenzial, nicht unbedingt das gezeigte Verhalten.
+[5] (Folie 20)  => (Aussage falsch) | Nur was beachtet und ausgewählt wird, gelangt ins Arbeitsgedächtnis. Der Rest wird vergessen (Selbsttest Thema 2).
+[6] (Folie 33)  => Passendes Vorwissen erleichtert die Speicherung neuer Informationen. | Informationen, die mit anderen verknüpft werden, werden besser erinnert (Selbsttest Thema 2).
+[7] (Folie 46)  => Elaborieren ist besonders wirksam, verlangt aber auch die meiste Anstrengung. | So bewertet die Vorlesung das Elaborieren.
+[8] (Folie 48)  => (Aussage falsch) | Metakognitives Wissen kann vermittelt werden. Gutes metakognitives Wissen geht mit besseren Leistungen einher.
+[9] (Folie 30)  => (Aussage falsch) | Es ist auch unbewusst über Wahrnehmung und Motorik aktivierbar (implizites Gedächtnis).
+[10] (Folie 16) **Episodisches** Gedächtnis => Ereignisse mit ihren Umständen, autobiografisch (z. B. der letzte Urlaub) | 
+[11] (Folie 16) **Semantisches** Gedächtnis => Fakten, Regeln und Tatsachen, meist ohne Bezug zur Lerngeschichte | 
+[12] (Folie 17) **Prozedurales** Gedächtnis => Fertigkeiten, Routinen, Handlungsabläufe (z. B. Lesen, Radfahren, Tanzen) | 
+[13] (Folie 21, 34) Was leistet das **sensorische Gedächtnis**? => Es hält den Reiz sehr kurz fest (unter 5 s), optisch als Ikon, akustisch als Echo. So hat die Wahrnehmung Zeit, sich zu bilden. | 
+[14] (Folie 25) In welcher dreifachen Hinsicht ist das Arbeitsgedächtnis begrenzt? => Zeit (wenige Sekunden), Kapazität (meist sieben Einheiten, Miller 1956), Fokus (Aufmerksamkeit meist nur auf eine Sache). | 
+[15] (Folie 30) Was kennzeichnet das **Langzeitgedächtnis**? => Dauer bis zu vielen Jahren, praktisch unbegrenzte Kapazität, alle Arten von Inhalten. Bewusst über das Arbeitsgedächtnis aktivierbar, unbewusst über Wahrnehmung und Motorik. | 
+[16] (Folie 31) Was ist ein **semantisches Netzwerk**? => Die Darstellung von Wissen im Langzeitgedächtnis als Knoten (Konzepte) und Verbindungen zwischen ihnen. | 
+[17] (Folie 33) Was entscheidet darüber, wie gut etwas im Langzeitgedächtnis erinnert wird? => Die Einbettung (verknüpfen, reorganisieren) und die Häufigkeit des Abrufs (oft abrufen, Abrufhilfen). | 
+[18] (Folie 27) **Intrinsische** Belastung => entsteht durch die Komplexität des Inhalts | 
+[19] (Folie 27) **Extrinsische** Belastung => entsteht durch unnötige Ablenkung und schlechte Darstellung | 

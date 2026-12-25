@@ -1,0 +1,119 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Mediensozialisation, literarische Sozialisation, Lesesozialisation** unterscheiden; Makro-, Meso- und Mikro-Ebene (Folie 4–13).
+- **Klassen- und geschlechtsspezifische Aspekte**: Habitus (Folie 13–16).
+- **Lesemotivation**: Erwartungs-Wert-Modell, Engelskreis (Folie 24–25).
+- **Leseanimation und Vielleseverfahren** (Folie 21–33).
+
+### Begriffsklärungen und Sozialisation
+Sozialisationsprozesse beim Lesen lassen sich in **Mediensozialisation**, **literarische Sozialisation** und **Lesesozialisation** unterteilen (Folie 4). Instanzen der Sozialisation wirken auf drei Ebenen:
+- **Makro-Ebene**: Gesellschaftliche Normen (Folie 13)
+- **Meso-Ebene**: Familie, Peer group, Schule, Klasse, Geschlecht (Folie 13)
+- **Mikro-Ebene**: Individuum (Folie 13)
+
+### Klassenspezifische und geschlechtsspezifische Aspekte
+Nach Pierre Bourdieu (1979) existieren vier Kapitalien: ökonomisches, soziales, kulturelles und symbolisches Kapital (Folie 14). Die Weitergabe inkorporierten kulturellen Kapitals als **Habitus** gilt als verschleierte Form erblicher Übertragung (Folie 14). Geschlechterdifferenzen zeigen sich in Lesequantität, Stoffauswahl und Modus (Folie 16).
+
+:::vergleich Lesesozialisation und Bourdieu (Folie 13–14)
+# Kapazitäten / Instanzen
+- Makro-, Meso-, Mikro-Ebene
+- Kapitalformen nach Bourdieu
+# Auswirkung auf das Lesen
+- Ungleiche Chancen auf beiläufigen Erwerb
+- Verschleierung durch Habitus-Übertragung
+:::
+
+### Lesemotivation und Erwartungs-Wert-Modell
+Das Erwartungs-Wert-Modell von Möller/Schiefele (2004) unterscheidet kognitive, motivationale und Umweltfaktoren (Folie 24). Der **Engelskreis** verbindet Selbstkonzept, Lesenwollen, Viellesen und Lesenkönnen (Folie 25).
+
+:::baum Erwartungs-Wert-Modell (Folie 24)
+Lesemotivation
+  Intrinsisch :: gegenstands- und tätigkeitsbezogen
+  Extrinsisch :: sozialer Vergleich, Anerkennung, äußerer Druck, Noten
+:::
+
+### Leseanimation und Vielleseverfahren
+**Leseanimationsverfahren** werben für das Lesen, beinhalten aber kein faktisches Lesen (Folie 21). Sie bergen das Risiko eines naiven Motivationsverständnisses (Folie 22). **Vielleseverfahren** wie SSR (Sustained Silent Reading) beinhalten freie Lektüre bei minimaler Kontrolle (Folie 32), zeigen bei 12–13-jährigen schwachen Lesenden jedoch keine messbaren Effekte auf Leseflüssigkeit und Textverstehen im Vergleich zu Lautleseverfahren (Folie 33).
+
+### Weitere Folieninhalte
+- **ANTOLIN-Studie** (Meier 2019, 7 vierte Klassen): Effekt auf die intrinsische Lesemotivation bei 60 % keine Veränderung, bei 20 % Rückgang, bei 20 % Zunahme. Deutung: Genussorientierung wird besonders bei Kontrolle durch die Lehrkraft von Leistungsorientierung überlagert (Folie 31).
+- **Typologie des Leseverhaltens im SSR** (Kelley/Clausen-Grace 2010): Bücherwürmer, Genre-Leser, Sachtext-Leser, Folgsame Leser, Unmotivierte Leser, Möchtegern-Leser, Überforderte Leser, Als-ob-Leser (Folie 34).
+- Qualitatives Beispiel: idealtypischer Verlauf der Lesebiografie nach Graf (2004) (Folie 12, nur als Grafik auf der Folie).
+
+### Lektüre Aspekte literarischen Lernens in der Grundschule
+Spinner fragt, was Kinder speziell beim literarischen Lesen lernen sollen, das über Lesemotivation und informationsentnehmende Lesestrategien hinausgeht. Er nennt zehn Aspekte, vom Hören bis zum Schreiben nach Mustern. Das ist die „Mainstream-Position“.
+- Heute wird Lesekompetenz stark als nützliche **Schlüsselqualifikation** gesehen; Lesestrategien dienen dem informationsentnehmenden Lesen.
+- Literarisches Lernen meint mehr als Lesefreude: den Erwerb **literaturbezogener Kompetenzen**.
+- **1. Hören:** Zuhören beim Vorlesen schafft Konzentration; literarisches Lernen beginnt vor dem Lesenlernen. Unvorbereitetes Reihumlesen stört das Hören.
+- **2. Sinneswahrnehmung:** Klang und Rhythmus von Sprache erleben (Reime, Lautmalerei), ohne trockene Analyse.
+- **3. Vorstellungsbildung:** Texte werden im Kopf lebendig; unterstützt durch Malen, Weiterschreiben, szenisches Spiel, Bilderbücher.
+- **4. Ungewohnte Sprache:** sich auf Wortspiele, Wiederholungen und kunstvolle Formulierungen einlassen; Schreiben nach Mustern hilft.
+- **5. Subjektive Beteiligung:** Lesen als Selbstverstehen; Wechselspiel von Betroffensein und aufmerksamer Lektüre (z. B. **Lesetagebuch**).
+- **6. Psychologisches Erkunden:** Gefühle und Motive von Figuren nachvollziehen (Empathie), z. B. durch inneren Monolog oder Figurentagebuch.
+- **7. Gesprächskultur:** das **literarische Gespräch** (Eindrücke teilen, Deutungsspielraum, Konjunktiv „könnte bedeuten“).
+- **8. Fiktion und Wirklichkeit:** Bezüge zwischen erfundener und echter Welt bedenken (Märchen, Fabel, Sage).
+- **9. Symbolische Bedeutungen:** Symbole immer im Textzusammenhang erschließen.
+- **10. Schreiben nach literarischen Mustern:** Imitation lässt literarische Formen vertraut werden.
+- Literarisches Lernen soll in einen Unterricht eingebettet sein, der ästhetisches Wahrnehmen und Gestalten ermöglicht (Gedichte an der Wand, Leseecke).
+Literarisches Lernen: Erwerb von Fähigkeiten speziell für den Umgang mit literarischen Texten.
+Vorstellungsbildung: Beim Lesen innere Bilder entwickeln.
+Alteritätserfahrung: Begegnung mit Ungewohntem, Fremdem im Text.
+Lesetagebuch: Heft für Leseeindrücke, Lieblingsstellen und eigene Kapitel.
+Literarisches Gespräch: Austausch von Leseeindrücken ohne Zwang zu einer einzigen Lösung.
+Empathie: Gefühle und Einstellungen von Figuren nachempfinden.
+Imitierendes Schreiben: Nach literarischen Vorbildern selbst schreiben.
+Literarisches Lernen = Hören, Sinnlichkeit, Vorstellung, ungewohnte Sprache, eigene Beteiligung, Figuren verstehen, Gespräch, Fiktion, Symbole, Schreiben nach Mustern.
+### Lektüre „Arme, arme Schlange!“ – Irritationsbereitschaft
+Das ist die kritische Gegenposition. Freudenberg fordert, dass Kinder lernen, sich von Texten irritieren zu lassen: Wer sein Nicht-Verstehen bemerkt, kann Fragen stellen und literarisch lernen. Beispiel ist das Gedicht „Beinchen“ von Ringelnatz.
+- **Irritationsbereitschaft** (eine „Stolperkompetenz“) gehört zur literarischen Kompetenz; sie steht in keinem Lehrplan.
+- Literarische Texte unterlaufen Erwartungen bewusst; ein guter Leser hält das aus, statt Widerstände zu glätten.
+- Verstehen heißt, auch den Text und den eigenen Verstehensprozess zu befragen (Bildungsstandard Primarstufe: bei Verständnisschwierigkeiten nachfragen).
+- Wer nicht bemerkt, dass er etwas nicht versteht, fragt nicht.
+- Zwölf Verse handeln von Beinchen, die stehen, gehen und froh sind; der 13. Vers „Arme, arme Schlange!“ bricht den Zusammenhang.
+- Man bietet zunächst den Text ohne den letzten Vers an und lässt die Schüler vermuten, wie es weitergeht, um die Irritation zu verstärken.
+- Erst die Verwirrung wahrnehmen, dann dem schnellen Glätten misstrauen (z. B. „die Schlange hat keine Beine, deshalb arm“).
+- Dann prüfen: Stimmt das? Ist die Schlange wirklich arm? Der Text spielt auch mit Wörtern (arm/Arme).
+- Das Bild von Norman Junge (Beine ohne Körper, Tiere mit Beinen, Krakenwesen) macht mentale Ergänzungs- und Reduktionsprozesse sichtbar.
+- Ziel ist **Ambiguitätstoleranz**: Mehrdeutigkeit aushalten, statt eine einzige „Lösung“ zu verlangen.
+Irritationsbereitschaft: Bereit sein, sich von einem Text verwirren zu lassen.
+Stolperkompetenz: Fähigkeit, Brüche im Text zu bemerken und ihnen nachzugehen.
+Ambiguitätstoleranz: Mehrdeutigkeit aushalten.
+Globale Kohärenz: Der Zusammenhang des ganzen Textes.
+Anthropomorphisierung: Dinge oder Tiere menschlich darstellen.
+Anders als Spinners „Mainstream“ betont Freudenberg: Literarisches Lernen braucht Irritation. Nicht schnell glätten, sondern Verwirrung bemerken, nachfragen und Deutungen offen halten.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 21) Warum stehen reine Leseanimationsverfahren in der Kritik, wenn es um leistungsschwächere Grundschulkinder geht? => Weil für das Lesen geworben wird, ohne dass faktisch gelesen wird. | Leseanimationsverfahren werben zwar für das Lesen, führen aber oft nicht zu tatsächlicher Leseaktivität (Folie 21).
+[2] (Folie 34) In einer Grundschulklasse liest Jonas während der SSR-Zeit (Sustained Silent Reading) ein Buch, tut jedoch nur so, als würde er lesen, und blättert ohne Textverständnis um. Welchem Typus nach Kelley/Claussen-Grace (2010) entspricht Jonas? => Als-ob-Leser | Der Typus des 'Als-ob-Lesers' täuscht die Leseaktivität während der stillen Lesezeit lediglich vor (Folie 34).
+[3] (Folie 26) Ein Schüler sagt nach einer misslungenen Leseaufgabe: „Auch wenn ich mich anstrenge, schaffe ich den Text nicht.“ Welchem Konstrukt aus dem Modell von Möller/Schiefele lässt sich diese Aussage zuordnen? => Niedrige lesebezogene Selbstwirksamkeit | Die Aussage drückt das Gefühl aus, trotz Anstrengung keinen Erfolg haben zu können, was eine niedrige Lese-Selbstwirksamkeit spiegelt (Folie 26).
+[4] (Folie 12) In welchem Entwicklungsalter tritt nach Graf (2004) idealtypisch der Motivationseinbruch bzw. die literarische Pubertät auf? => ab ca. 10/12 Jahre | Nach Graf (2004) erfolgt der Motivationseinbruch im Alter von ca. 10–12 Jahren (Folie 12).
+[5] (Folie 21–29) Was unterscheidet Leseanimationsverfahren von Vielleseverfahren? => Leseanimation wirbt für das Lesen, während bei Vielleseverfahren tatsächlich große Textmengen gelesen werden. | Leseanimation beinhaltet Werbung für das Lesen ohne faktisches Lesen (Folie 21), Vielleseverfahren basieren auf dem Lesen großer Textmengen (Folie 29).
+[6] (Folie 29) Was besagt der Begriff 'wide reading' im Rahmen von Vielleseverfahren? => Das freie Lesen unterschiedlichster Texte und Genres in großem Umfang. | Wide reading ist ein Grundprinzip von Vielleseverfahren, das auf breiter Lektürevielfalt aufbaut (Folie 29).
+[7] (Folie 16) Welche Geschlechterunterschiede nennt die Vorlesung beim Lesen? => Unterschiede in Lesequantität und -frequenz, Auswahl der Lesestoffe und eventuell im Lesemodus; sie sind kulturelle Konstruktionen mit Wandel | Unterschiede zeigen sich bei Lesemenge, Lesestoffen und vielleicht Lesemodus. Sie gelten als kulturelle, wandelbare Konstruktionen, also nicht als biologisch festgelegt und nicht als verschwunden (Folie 16).
+[8] (Folie 21) Was ist das Problem von Leseanimationsverfahren? => Für das Lesen wird geworben, aber nicht faktisch gelesen; eigenständiges Lesen ist voraussetzungsreich, schwache Leser:innen werden nicht erreicht | Folien 21–22: Ein „schwärmerisch inszenierter Lesezauber“ führt bildungsfernen und schwachen Leser:innen einen Habitus vor, dem sie nicht angehören; naives Verständnis von Lesemotivation.
+[9] (Folie 25) Was beschreibt der „Engelskreis“ des eigenständigen Lesens? => Wirkungskette: gute Lesekompetenz, Erfolg, positive Motivation, mehr Lesen, noch bessere Kompetenz (der Teufelskreis umgekehrt) | Engelskreis: Können bringt Erfolg, Erfolg bringt Lust, Lust bringt mehr Lesen und mehr Können. Misserfolg und Vermeiden wäre der Teufelskreis, also die Umkehrung (Folie 25).
+[10] (Folie 27) Welche Komponenten zählen im Erwartungs-Wert-Modell zur intrinsischen Lesemotivation? => Individuelles Interesse (gegenstandsbezogen), tätigkeitsbezogener Wert (Vergnügen) | Intrinsisch ist, was aus der Sache oder dem Lesen selbst kommt: Interesse am Gegenstand und Vergnügen an der Tätigkeit. Noten, Zwang und Anerkennung durch andere sind extrinsisch (Folie 24).
+[11] (Folie 29) Welche Prinzipien kennzeichnen Vielleseverfahren? => Große Textmengen, Unterstützung durch Begleitung, „wide reading“; z. B. Leseolympiade, Büchertürme, stille Lesezeiten, Antolin | Viellesen heißt große Textmengen mit Begleitung („wide reading“). Wiederholtes lautes Lesen kurzer Texte ist dagegen Lautlesetraining, gründliches Arbeiten mit Strategien ist Strategietraining (Folie 29).
+[12] (Folie 32) Wie sieht SSR (Sustained Silent Reading) aus? => Freie Lektüre in der Unterrichtszeit, dreimal wöchentlich je 20 Minuten über ein Halbjahr, Buch eigener Wahl, minimale Kontrolle, anregende Buchauswahl | SSR: freie Lektüre in der Unterrichtszeit, 3-mal 20 Minuten pro Woche über ein Halbjahr, eigenes Buch, kaum Kontrolle. Kein lautes Tandemlesen und keine Hausaufgabe (Folie 32).
+[13] (Folie 33) Welche Wirksamkeit zeigen Stille Lesezeiten im Vergleich zu Lautleseverfahren (bei 12–13-jährigen schwachen Leser:innen)? => Stille Lesezeiten: keine messbaren Effekte auf Leseflüssigkeit und Textverstehen; Lautlesen: sehr deutliche Effekte | Bei schwachen 12- bis 13-Jährigen bringt stilles Lesen keine messbaren Effekte, Lautleseverfahren dagegen sehr deutliche. Die Antwort mit vertauschten Rollen ist die Falle (Folie 33).
+[14] (Folie 31) Welche Aussagen zur Antolin-Studie (Meier 2019) sind richtig? => Bei den meisten Kindern änderte sich die intrinsische Lesemotivation nicht. Als Erklärung gilt, dass Kontrolle durch die Lehrkraft Leistungsorientierung vor Genuss stellt. | 60 % ohne Veränderung, 20 % Rückgang, 20 % Zunahme, untersucht in sieben vierten Klassen.
+[15] (Folie 32–33) Welche Aussagen zu stillen Lesezeiten (Sustained Silent Reading) und Lautleseverfahren treffen für 12- bis 13-jährige schwache Lesende zu? => Stille Lesezeiten zeigten keine messbaren Effekte auf die Leseflüssigkeit. Lautleseverfahren wirken deutlich auf Leseflüssigkeit und Textverstehen. | Bei stillen Lesezeiten wählen die Kinder selbst. Für Lautleseverfahren gibt es klare Belege, für Vielleseverfahren nur uneindeutige.
+[16] (Folie 32) Was kennzeichnet stille Lesezeiten (Sustained Silent Reading)? => freie Lektüre während der Unterrichtszeit ein selbst gewähltes Buch nur wenig Kontrolle bei anregender Buchauswahl | Stille Lesezeiten: dreimal pro Woche 20 Minuten über ein Halbjahr, eigene Buchwahl, minimale Kontrolle. Lesen mit Tutor sind Lautlesetandems, Quizfragen gehören zu Antolin.
+[17] (Folie 6)  => (Aussage falsch) | KIM-Studien liefern einen quantitativen Überblick über die kindliche Mediensozialisation und Mediennutzung.
+[18] (Folie 12)  => Der idealtypische Verlauf einer Lesebiografie nach Graf (2004) nennt die Phase der 'kindlichen Viellesephase' bei ca. 9 Jahren. | Diese Phase ist im Schema von Graf bei ca. 9 Jahren eingeordnet.
+[19] (Folie 22)  => Leseanimationsverfahren bergen das Risiko, schwachen Lesenden Leseenthusiasmus lediglich vorzuführen. | Ein schwärmerischer 'Lesezauber' führt Enthusiasmus oft nur als Habitus einer fremden Schicht vor (Folie 22).
+[20] (Folie 24)  => Lesebezogene Selbstwirksamkeit bezeichnet die subjektive Wahrscheinlichkeit, einen Text verstehen zu können. | Dies entspricht der Definition im Modell von Möller/Schiefele (Folie 24, 26).
+[21] (Folie 33)  => Lautleseverfahren weisen laut Empirie klare Belege für ihren Erfolg bei der Förderung von Leseflüssigkeit und Textverstehen auf. | Folie 33 belegt die empirischen Erfolge von Lautleseverfahren eindeutig.
+[22] (Folie 21)  => (Aussage falsch) | Eigenständiges Lesen ist voraussetzungsreich (Folie 21).
+[23] (Folie 33)  => Lautleseverfahren haben klare empirische Belege für Erfolg. | Stimmt: Für Lautleseverfahren gibt es klare Belege, für Vielleseverfahren nur uneindeutige (Folie 33).
+[24] (Folie 16)  => (Aussage falsch) | Historisch wandlungsfähige Konstruktionen (Folie 16).
+[25] (Folie 16) Unterschiede zwischen den Geschlechtern zeigen sich unter anderem darin, wie oft und was gelesen wird. => Unterschiede zwischen den Geschlechtern zeigen sich unter anderem darin, wie oft und was gelesen wird. | Sie gelten als kulturell geprägt und wandelbar.
+[26] (Folie 32) Bei stillen Lesezeiten lesen alle dasselbe Buch unter enger Kontrolle. => (Aussage falsch) | Jedes Kind wählt sein Buch selbst, die Kontrolle ist minimal.
+[27] (Folie 22) Ein schwärmerisch inszenierter Lesezauber kann bildungsferne Kinder außen vor lassen. => Ein schwärmerisch inszenierter Lesezauber kann bildungsferne Kinder außen vor lassen. | Er führt Begeisterung als Gewohnheit einer Schicht vor, der sie nicht angehören.
+[28] (Folie 29) Welches Grundprinzip kennzeichnet Vielleseverfahren? => Große Textmengen, Unterstützung durch Begleitung und wide reading. | 
+[29] (Folie 29) Was ist **Sustained Silent Reading** (SSR)? => Ein Vielleseverfahren mit stillen Lesezeiten. | 
+[30] (Folie 24) Welche Wert-Komponenten nennt das Erwartungs-Wert-Modell der Lesemotivation von Möller und Schiefele (2004)? => Vergnügen, Wichtigkeit, Nützlichkeit und Kosten. | 
+[31] (Folie 12) In welchem Alter verortet Graf (2004) die kindliche Viellesephase? => Bei ca. 9 Jahren. | 
+[32] (Folie 21) Leseanimation vs. Vielleseverfahren? => Leseanimation wirbt fürs Lesen (ohne faktisches Lesen). Vielleseverfahren: viel tatsächliches Lesen mit Begleitung. | 
+[33] (Folie 25) Engelskreis des Lesens? => Gute Lesekompetenz führt zu Erfolg, Motivation und mehr Lesen, das die Kompetenz weiter steigert. | 
+[34] (Folie 12) In welcher chronologischen Abfolge verläuft die Lesebiografie nach Graf (2004)? => Primäre literarische Initiation (ab ca. 1 Jahr) „Krise“ des Schriftspracherwerbs (ca. 6 Jahre) Kindliche Viellesephase (ca. 9 Jahre) Literarische Pubertät / Motivationseinbruch (ab ca. 10/12 Jahre) Wiedereinstieg ins Lesen (ab ca. 16/17 Jahre) | Dies entspricht dem zeitlichen Verlauf der Lesebiografie nach Graf (2004).

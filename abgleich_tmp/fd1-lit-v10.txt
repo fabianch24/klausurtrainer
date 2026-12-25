@@ -1,0 +1,101 @@
+=== ZUSAMMENFASSUNG ===
+### Geschichte des Kampfes für kulturelle Teilhabe und Repräsentation
+Der Kampf um kulturelle Teilhabe erstreckt sich von Arbeiterbildungsvereinen und der Frauenrechtsbewegung im 19./frühen 20. Jahrhundert über die Bürgerrechtsbewegung („affirmative action“) und Versuche zur Schulsystemreform (1969ff.) bis hin zum „Klassikersturz“ der 1968er-Bewegung (Folie 4). Im 21. Jahrhundert prägen das bildungspolitische Inklusionsparadigma (UN-Behindertenrechtskonvention 2006, in Deutschland seit 2009 in Kraft) sowie dekonstruktive und postkoloniale Kulturkritiken („wokeness“, „critical whiteness“) den Diskurs (Folie 4).
+
+### Intersektionale Kritik der Marginalisierung
+Die intersektionale Perspektive nach Crenshaw (1989) sowie Degele und Winker (2010) analysiert die Überschneidung verschiedener Diskriminierungs- und Machtkategorien (Folie 5):
+- **race** (Rasse / ethnische Herkunft)
+- **class** (soziale Herkunft / Klasse)
+- **body** (Körper / Behinderung / Gesundheit)
+- **gender** (Geschlecht)
+
+:::baum Intersektionale Kategorien (Folie 5)
+Marginalisierungskritik
+  race :: ethnische Herkunft und Rassismuserfahrungen
+  class :: soziokultureller und sozioökonomischer Status
+  body :: körperliche und geistige Voraussetzungen / Gesundheit
+  gender :: Geschlechtsidentität und geschlechtsbezogene Orientierung
+:::
+
+### Machtkritische Perspektiven auf Kinder- und Jugendliteratur
+Nach Schulze (2023) richtet sich die Kritik an Kinder- und Jugendliteratur (KJL) auf zwei Hauptprobleme (Folie 6–Folie 8):
+1. **Nicht-Repräsentation**: Unsichtbarkeit von Armut, Lebenswelten der Arbeiterklasse, Behinderungen, chronischen Krankheiten, Neurodivergenz und nicht-cis-heterosexuellen Lebensweisen (Folie 7).
+2. **Abwertende/stereotypen Repräsentationen**: Geschlechterstereotype Darstellungen weiblicher Figuren, Kulturalisierung, Individualisierung und Moralisierung von Armut sowie Exotisierung nicht-weißer Figuren (Folie 8).
+
+:::vergleich Machtkritik an KJL nach Schulze 2023 (Folie 7–Folie 8)
+# Nicht-Repräsentation
+- Unsichtbarkeit der Arbeiterklasse und Armut
+- Unsichtbarkeit von Neurodivergenz & Krankheiten
+- Fehlen nicht-cis-heterosexueller Lebensweisen
+# Stereotype Repräsentation
+- Geschlechterstereotype Darstellungen
+- Exotisierung nicht-weißer Figuren
+- Moralisierung / Individualisierung von Armut
+:::
+
+### Literaturdidaktische Ansätze & Kritisches Lesen
+In der Literaturdidaktik stehen sich zwei Ansätze gegenüber (Folie 9–Folie 12):
+- Diskriminierende Literatur canceln/aussortieren und bessere Beispiele suchen.
+- Schüler:innen zum kritischen Umgang mit problematischen Texten befähigen.
+
+Das Modell zum **kritischen Lesen mit und gegen Texte** (nach Sander 2024, S. 187) beschreibt ein Beziehungsdreieck zwischen **Leser:in**, **Text** und **gesellschaftlichen Lebenswelten**, die jeweils im Verhältnis des Lesens „mit“ oder „gegen“ zueinander stehen (Folie 13).
+
+### Das Inklusions-Trilemma nach Boger
+Das Inklusions-Trilemma nach Mai-Anh Boger (2016) beschreibt drei Spannungsfelder für kulturelle Agency in diversen Lerngruppen (Folie 15–Folie 17):
+- **Anerkennung von Differenz**
+- **Universalisierung von Gleichheit**
+- **Dekonstruktion von Differenzkategorien**
+
+:::baum Inklusions-Trilemma nach Boger 2016 (Folie 15)
+Inklusions-Trilemma
+  Anerkennung von Differenz :: Wahrnehmung und Wertschätzung spezifischer Bedürfnisse
+  Universalisierung von Gleichheit :: Gleiche Rechte und Zugänge für alle Personen
+  Dekonstruktion von Differenzkategorien :: Hinterfragen und Auflösen von Kategorisierungen
+:::
+
+### Vielfalt in Deutsch-Lerngruppen (Folie 16)
+Sprachen und kulturelle Prägungen, körperliche und geistige Lernvoraussetzungen, Geschlechter, sozioökonomischer Status.
+### Lektüre Dezenter Support für eigenständiges Lesen
+Die Autorinnen und Autoren stellen Aufgaben vor, die beim eigenständigen Lesen literarischer Texte unaufdringlich helfen, ohne das Eintauchen in die Geschichte zu stören. Eine Pilotstudie mit Viertklässlern zeigt gute Effekte.
+- Strategieprogramme sind oft zu abstrakt und stören das **immersive Lesen**.
+- Gesucht wird ein dezenter Support.
+- Fünf wiederkehrende Aufgaben zu Handlung und Perspektive (**Superstruktur**).
+- Grundlage ist das Geschichtenschema nach Jesch.
+- Eine Einheit von acht Stunden mit der Comic-Reihe „Kiste“: Einzellesen, Logbucheinträge und Partnergespräche.
+- Pilotierung in zwei vierten Klassen (N = 50) im **Design-based Research**.
+- Erhoben wurden die Bearbeitung der Logbücher (**Adhärenz**) und **Retell-Tests** vor und nach der Einheit.
+- Etwa 95 % der Kinder bearbeiteten die Aufgaben sinnvoll; das Verstehen verbesserte sich deutlich (signifikant).
+- Der Support ist keine Lösung für sehr schwache oder sehr starke Leser.
+- Unterstützung soll auf die mentalen Operationen beim Lesen zielen und am konkreten Text ansetzen.
+- Aufgaben müssen zwischen Kompetenz- und Gegenstandsorientierung vermitteln.
+- Verstehensprozesse sollen durch Vormachen und Üben gestützt werden.
+- Offen bleibt, ob das ein Strategietraining ist oder eine Einübung literarischer Lesehandlungen.
+Dezenter Support: Unaufdringliche Lesehilfe.
+Passepartout-Aufgaben: Immer gleiche Aufgaben, die zu jedem erzählenden Text passen.
+Superstruktur: Übergeordneter Aufbau einer Geschichte.
+Immersives Lesen: In die Geschichte eintauchen.
+Design-based Research: Forschung, die Unterricht und Theorie verbindet.
+Retell-Test: Wiedergabe einer gelesenen Geschichte als Verstehenstest.
+Passende Aufgaben zur Handlungsstruktur verbessern das eigenständige Verstehen von Viertklässlern, ohne den Lesefluss zu stören.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 4) Wann wurde die UN-Behindertenrechtskonvention verabschiedet und seit wann ist sie in Deutschland rechtsgültig? => Verabschiedet 2006, rechtsgültig in Deutschland seit 2009. | Die UN-Behindertenrechtskonvention wurde 2006 verabschiedet und gilt in Deutschland seit 2009. Die falschen Antworten verschieben nur die Jahre (Folie 4).
+[2] (Folie 4) Welches bildungspolitische Ziel verfolgten die sozialdemokratischen Reformversuche in Deutschland ab 1969 laut den Folien? => Das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln. | Die sozialdemokratischen Reformen ab 1969 wollten das gegliederte, auslesende Schulsystem integrativer machen. DEI-Programme oder die UN-Konvention gehören nicht in diese Zeit (Folie 4).
+[3] (Folie 4) Was bedeutete der Begriff „Klassikersturz“ im Kontext der 1968er-Bewegung? => Das Streben nach weniger einseitig bildungsbürgerlich geprägten Lerngegenständen und die Hinwendung zur Populärkultur. | Folie 4 beschreibt den Klassikersturz als Streben nach weniger einseitig bildungsbürgerlichen Lerngegenständen und Hinwendung zu Populärkultur.
+[4] (Folie 4) Was zeichnet die „neue Welle“ der Kulturkritik in den 2010er Jahren aus? => Dekonstruktiv und postkolonial geprägte Kritik sowie Forderung nach gerechter Repräsentation. | Folie 4 nennt für die 2010er Jahre eine neue Welle (dekonstruktiv und postkolonial geprägter) Kulturkritik („wokeness“, „cancel culture“, „critical whiteness“).
+[5] (Folie 4) Welches Ziel hatte der Kampf der schwarzen Bürgerrechtsbewegung um das US-Bildungssystem? => Die Desegregation des Bildungssystems, später auch „affirmative action“ | Ziel war die Aufhebung der Rassentrennung im Bildungssystem; anschließend folgte „affirmative action“.
+[6] (Folie 4) Welche Entwicklungen gehören laut Vorlesung zum Kampf um kulturelle Teilhabe und Repräsentation? => Arbeiterbildungsvereine und der Kampf der Sufragetten der Kampf der US-Bürgerrechtsbewegung gegen getrennte Schulen die UN-Behindertenrechtskonvention und das Inklusionsparadigma | Genannt werden außerdem der „Klassikersturz“ der 1968er und feministische sowie interkulturelle Forderungen.
+[7] (Folie 4)  => Die UN-Behindertenrechtskonvention wurde im Jahr 2006 verabschiedet und ist seit 2009 in Deutschland rechtsgültig. | Diese Angaben stehen genau so auf Folie 4.
+[8] (Folie 5)  => Die Entstehung der intersektionalen Kritik geht unter anderem auf Kimberlé Crenshaw (1989) zurück. | Folie 5 nennt Crenshaw 1989 als Referenz für die intersektionale Kritik.
+[9] (Folie 4)  => (Aussage falsch) | Er strebte nach WENIGER einseitig bildungsbürgerlich geprägten Gegenständen und einer Hinwendung zur Populärkultur (Folie 4).
+[10] (Folie 16)  => In Deutsch-Lerngruppen der Grundschule findet sich Vielfalt unter anderem im Hinblick auf den sozioökonomischen Status. | Folie 16 listet den sozioökonomischen Status als eine der Dimensionen von Vielfalt auf.
+[11] (Folie 15)  => (Aussage falsch) | Ein Trilemma bezeichnet ein Spannungsverhältnis bzw. einen Zielkonflikt zwischen den drei Polen, die nicht gleichzeitig konfliktfrei erfüllt werden können (Folie 15).
+[12] (Folie 4)  => Arbeiterbildungsvereine und Suffragetten kämpften im 19. und frühen 20. Jahrhundert für Rechte auf Bildung, die Suffragetten besonders für Frauen. | Dies wird auf Folie 4 als historischer Ausgangspunkt des Kampfes für Teilhabe genannt.
+[13] (Folie 5) Intersektionale Kritik betrachtet, wie mehrere Formen der Benachteiligung zusammenwirken. => Intersektionale Kritik betrachtet, wie mehrere Formen der Benachteiligung zusammenwirken. | Genannt werden race, class, gender und body.
+[14] (Folie 9) Ein machtkritischer Ansatz kann Kinder befähigen, mit problematischen Texten kritisch umzugehen. => Ein machtkritischer Ansatz kann Kinder befähigen, mit problematischen Texten kritisch umzugehen. | Die Vorlesung stellt dies neben das Aussortieren und Suchen besserer Beispiele.
+[15] (Folie 4) Was bewirkte der sogenannte „Klassikersturz“ der 1968er-Bewegung laut den Vorlesungsfolien? => Er führte zum Streben nach weniger einseitig bildungsbürgerlich geprägten kulturellen Lerngegenständen. Hinwendung zur Populärkultur. | 
+[16] (Folie 4) In welchem Jahrzehnt verortet die Vorlesung das Aufkommen von Begriffen wie „wokeness“, „cancel culture“ und „critical whiteness“? => In den 2010er Jahren. Neue Welle der Kulturkritik. | 
+[17] (Folie 8) Was versteht man unter der Exotisierung nicht-weißer Figuren in der Kinder- und Jugendliteratur? => Eine stereotype Darstellung, die nicht-weiße Figuren als fremdartig oder besonders herausstellt. Exotisierung. | 
+[18] (Folie 4) Was zeichnet sozialdemokratische Bildungspolitik ab 1969 laut den historischen Hintergründen aus? => Versuche, das selektive Bildungssystem Deutschlands in ein integrativeres zu verwandeln. Bildungssystemreform. | 
+[19] (Folie 4) Welche Rechte wurden im 19. und frühen 20. Jahrhundert durch Sufragetten erkämpft? => Frauenrechte auf Bildung. Sufragettenbewegung. | 
+[20] (Folie 4) In welcher chronologischen Reihenfolge entwickelten sich die historischen Etappen des Kampfes für kulturelle Teilhabe? => Arbeiterbildungsvereine und Suffragetten (19. und frühes 20. Jahrhundert) Schwarze Bürgerrechtsbewegung in den USA (1950er und 1960er Jahre) 1968er-Bewegung mit „Klassikersturz“ und Hinwendung zur Populärkultur Sozialdemokratische Bildungsreformen (ab 1969) UN-Behindertenrechtskonvention (2006, in Deutschland 2009) Neue Welle dekonstruktiver und postkolonialer Kulturkritik (2010er Jahre) | Diese Reihenfolge bildet die historische Chronologie auf Folie 4 exakt ab.

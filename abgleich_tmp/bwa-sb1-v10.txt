@@ -1,0 +1,99 @@
+=== ZUSAMMENFASSUNG ===
+### Schüler:innenorientierte Unterrichtsmethoden im Überblick
+Unterrichtsmethoden stellen übergeordnete Muster zur Planung und Umsetzung längerer, in sich geschlossener Unterrichtssequenzen dar (Folie 6). Schüler:innenorientierte Methoden verorten sich im Kontinuum von Vermittlungsstil (expositorisch bis entdeckend) und Unterrichtssteuerung hin zu einer stärkeren Schülerlenkung (Folie 7–10). Zu den zentralen Ansätzen zählen das **kooperative Lernen**, **individualisierende Methoden** sowie das **entdeckende Lernen** (Folie 10).
+
+### Gruppenarbeit versus Kooperatives Lernen
+Während einfache **Gruppenarbeit** lediglich eine Sozialform beschreibt, bei der Lernende in Kleingruppen arbeiten, ohne dass Aufgabenstruktur oder Interaktionsformen vorgegeben sind, basiert **kooperatives Lernen** auf klaren Strukturen, Rollenverteilungen und verbindlichen Verantwortlichkeiten (Folie 15). Reine Gruppenarbeiten scheitern häufig an Dysfunktionalitäten wie dem *Trittbrettfahrer-Effekt*, *sozialem Faulenzen*, dem *Gimpel-Effekt*, dem *Status-Effekt* oder schlichten *Koordinationsschwierigkeiten* (Folie 14).
+
+:::vergleich Kooperation vs. Gruppenarbeit (Folie 14–15)
+# Gruppenarbeit
+- Sozialform ohne feste Vorgaben
+- Häufig Trittbrettfahren oder soziales Faulenzen
+- Geringe Verbindlichkeit für Einzelne
+# Kooperatives Lernen
+- Verbindliche Rollen und klare Struktur
+- Positive Interdependenz und individuelle Verantwortlichkeit
+- Begleitete Interaktion und Reflexion
+:::
+
+### Kernelemente kooperativer Unterrichtsmethoden
+Damit kooperative Methoden wirksam werden, bedarf es fünf zentraler Faktoren auf der Grundlage echter Gruppenaufgaben (Folie 17–28):
+- **Echte Gruppenaufgaben**: Geeignet sind *additive* und vor allem *konjunktive Aufgaben* (Gesamtergebnis entsteht erst gemeinsam); *disjunktive Aufgaben* sind ungeeignet, da sie durch eine einzige Person lösbar sind (Folie 18).
+- **Faktor 1: Positive Interdependenz**: Das Erreichen der eigenen Ziele ist an den Erfolg der Gruppenmitglieder gekoppelt („Seilschaft-Metapher“) (Folie 19–21). Sie wird erzeugt durch gemeinsame Ziel-, Belohnungs-, Ressourcen-, Rollen-, Aufgabeninterdependenz oder Intergruppen-Wettbewerb (Folie 23).
+- **Faktor 2: Individuelle Verantwortlichkeit**: Individuelle Beiträge sind sichtbar und messbar (z. B. durch Teilleistungen, Beobachtung oder individuelle Tests) (Folie 24–25).
+- **Faktor 3: Direkte Interaktion**: Reziproker Diskurs, Feedback und Reglementierung (Folie 26).
+- **Faktor 4: Interpersonale Fähigkeiten**: Vorherige explizite Einübung sozialer Kompetenzen (Folie 27).
+- **Faktor 5: Reflexionsphasen**: Gezielte Prozessbewertung im Gruppen- oder Klassenrahmen (Folie 28).
+
+### Formate des kooperativen Lernens
+Bekannte Formate systematisieren Zusammenarbeit gezielt:
+- **Gruppenpuzzle** (Aronson et al., 1978): Arbeit in Stamm- und Expertengruppen mit anschließender individueller Wissensprüfung (Folie 30).
+- **Gruppenrallye** & **Gruppenturnier** (Slavin / DeVries & Slavin): Gemeinsames Erarbeiten, gefolgt von individuellen Tests oder homogen besetzten Wettkämpfen (Folie 30, Folie 33–34).
+- **Konstruktive Kontroverse** (Johnson & Johnson, 2000): Argumentation, anschließender Positionswechsel und Standpunkterarbeitung (Folie 31).
+- **Reziprokes Lehren & Lernen** sowie **Peer-tutorielles Lernen / Lautlesetandem**: Rollenbasierte Tandems („Trainer“ / „Sportler“) fördern Leseflüssigkeit und Textverstehen (Folie 32, Folie 35–36).
+
+:::kette Phasen beim Gruppenturnier (Folie 33–34)
+1. Wissensaneignung :: Einzelarbeit, wechselseitiges Abfragen und Vertiefen in Stammgruppen
+-> Wechsel in Wettkampfgruppen
+2. Wettkampf :: Homogene Tische; Rollen: Spielleiter, Prüfling, Protokollant
+-> Rückkehr zur Stammgruppe
+3. Auswertung :: Addition der Punkte zum Gruppenergebnis, Siegerehrung
+-> Metakognition
+4. Reflektion :: Eigene Erfahrungen, Lernprozess und Probleme analysieren
+:::
+
+### Individualisierende Ansätze: Offenheit, Struktur und Wirksamkeit
+Individualisierende Ansätze streben Selbstbestimmung und Passung an (Folie 42). Bohl und Kucharz (2010) systematisieren vier hierarchische Öffnungsstufen: organisatorisch, methodisch, inhaltlich und sozial (Folie 46). Das **entdeckende Lernen** strukturiert Probleme (Lücken-, Widerspruchs- oder Komplexitätsprobleme nach Aebli) in die Phasen *Konfrontation*, *Entdeckung* und *Präsentation* (Folie 49–50). **Adaptiver Unterricht** verknüpft Makro- (Unterrichtsplanung, Aufgabenpools) und Mikroebene (situative Unterstützung, Lerncoaching) (Folie 53–55).
+Empirische Studien zeigen deutlich: Reine Öffnung ohne Anleitung führt kaum zu Leistungszuwächsen. Lernen erfordert *Scaffolding*, klare Strukturierung und Vermeidung bloßen Verhaltenshandelns („Doing ≠ Learning!“) (Folie 62–66).
+
+:::matrix Dimensionen individualisierender Ansätze (Folie 43)
+ | Pädagogischer Fokus | Lenkung durch Lehrkraft | Grad der Selbstständigkeit
+Offener Unterricht | Selbstbestimmung & Eigenverantwortung | Gering | Hoch
+Differenzierter Unterricht | Leistungsheterogenität berücksichtigen | Hoch | Mittel
+Adaptiver Unterricht | Anpassung an aktuellen Lernstand | Sehr hoch (dynamisch) | Variabel
+:::
+
+### Wirkung des kooperativen Lernens (Folie 23, Folie 37–38)
+- Gut erforscht: positive Effekte auf Fachwissen, Einstellungen und Motivation, **wenn es gut umgesetzt wird** (Folie 37).
+- Eignet sich auch für inklusive Klassen: Peer Tutoring nutzt die Heterogenität (Folie 38).
+- Positive Interdependenz kann auch über eine **Gruppenidentität** entstehen (Name, Motto) (Folie 23).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 14) In einer Gruppenarbeit merkt Schülerin Anna, dass zwei Mitschüler überhaupt nichts zur Aufgabe beitragen. Sie beschließt: „Ich mache jetzt auch nichts mehr, ich bin doch nicht die Dumme, die für alle die Arbeit macht!“ Welcher Effekt liegt vor? => Gimpel-Effekt | Beim Gimpel-Effekt verringert jemand den eigenen Einsatz aus dem Gefühl heraus, nicht von den anderen Gruppenmitgliedern ausgenutzt werden zu wollen. Trittbrettfahren hingegen beschreibt das bewusste Sich-Verlassen auf die Arbeit anderer.
+[2] (Folie 18) Warum gelten rein disjunktive Aufgabenstellungen als ungeeignet für kooperative Lernformen? => Weil die Gesamtaufgabe bereits durch den Beitrag eines einzigen Mitglieds gelöst werden kann. | Disjunktive Aufgaben erlauben es einer einzigen kompetenten Person, die Aufgabe allein zu lösen, wodurch die übrigen Gruppenmitglieder passiv bleiben können. Konjunktive Aufgaben hingegen erfordern zwingend das Zusammenwirken aller.
+[3] (Folie 23) Herr Becker verteilt für eine Gruppenarbeit zu Getreidearten je Gruppe vier verschiedene Infotexte. Jedes Kind erhält genau einen Text, der für die Gesamtaufgabe unentbehrlich ist. Durch welchen Mechanismus stellt Herr Becker hier positive Interdependenz her? => Ressourcen | Indem jedes Mitglied nur einen Teil der nötigen Informationen bzw. Materialien besitzt und gegenseitiges Aushelfen zwingend ist, wird positive Interdependenz über Ressourcen erzeugt.
+[4] (Folie 30) Was unterscheidet das Gruppenturnier (DeVries & Slavin, 1978) von der Gruppenrallye (Slavin, 1994)? => Beim Gruppenturnier treten Lernende an homogenen Wettkampftischen gegeneinander an, während bei der Gruppenrallye ein individueller Wissenstest im Anschluss geschrieben wird. | Das Gruppenturnier nutzt Wettkampftische mit homogenem Leistungsstand, bei denen Schüler aus verschiedenen Teams gegeneinander antreten; die Gruppenrallye schließt hingegen mit einem individuellen schriftlichen Test für alle ab.
+[5] (Folie 62) Welches Ergebnis zeigen bildungswissenschaftliche Studien zu reinen offenen Unterrichtsmethoden bezüglich Leistung und Motivation (z. B. Hattie, 2009; Giaconia & Hedges, 1982)? => Sie zeigen eine positive Wirkung mittlerer Ausprägung auf Motivation, jedoch nur geringe Effekte auf die tatsächliche Leistung. | Offene Methoden zeigen oft positive motivationale Effekte mittlerer Stärke, weisen jedoch nur geringe Wirkungen auf schulische Leistungen auf, wenn klare Strukturierung fehlt.
+[6] (Folie 43) Wie wird der Begriff „Adaptiver Unterricht“ nach Kunter & Trautwein (2026) bzw. Dumont (2019) im Hinblick auf Lenkung und Fokus charakterisiert? => Der pädagogische Fokus liegt auf der dynamischen Anpassung an den aktuellen Lernstand bei sehr hoher lehrkraftseitiger Steuerung. | Adaptiver Unterricht passt das Angebot fortlaufend dynamisch an den diagnostizierten Lernstand an und erfordert eine sehr hohe (dynamische) Steuerung durch die Lehrperson.
+[7] (Folie 66) Im Sachunterricht basteln die Schülerinnen und Schüler aufwändige Papierhüte, während das eigentliche Thema „Wetter und Wasserkreislauf“ lautet. Die Lehrkraft stellt fest, dass inhaltlich kaum etwas gelernt wurde. Welcher didaktische Grundsatz aus der Kritik individualisierender Methoden trifft diesen Befund? => Doing ≠ Learning: Handlungen ohne direkten Stoffbezug lenken von mentaler Aktivität ab. | Unter „Doing ≠ Learning“ wird beschrieben, dass reine Verhaltensaktivität nicht mit mental-kognitiver Aktivierung gleichzusetzen ist und sachfremde Tätigkeiten vom Lernstoff ablenken.
+[8] (Folie 21) Ein Hundert-Meter-Lauf dient als Bild für negative Interdependenz. Was drückt es aus? => Der Erfolg der einen Person bedeutet den Misserfolg der anderen | Bei negativer Interdependenz erreicht man sein Ziel nur auf Kosten anderer. Die Seilschaft steht dagegen für positive Interdependenz.
+[9] (Folie 25) Frau Yilmaz will bei der Gruppenarbeit individuelle Verantwortlichkeit herstellen. Welche Maßnahme passt dazu? => Jedes Kind schreibt am Ende einen eigenen kurzen Leistungstest | Individuelle Verantwortlichkeit heißt, dass sichtbar ist, wer was beigetragen hat, zum Beispiel durch individuelle Tests, Teilaufgaben oder Berichte. Kleine Gruppen helfen dabei.
+[10] (Folie 27) Wie soll mit sozialen Fähigkeiten beim kooperativen Lernen nach der Vorlesung umgegangen werden? => Sie werden vorher ausdrücklich geübt, die Lehrkraft ist Vorbild | Aktives Zuhören, Feedback oder Konflikte lösen werden vor kooperativen Formaten explizit entwickelt, etwa durch Rollenspiele; die Lehrkraft ist Modell.
+[11] (Folie 49) Welche Phasen hat entdeckendes Lernen typischerweise (zum Beispiel nach Bruner, 1961)? => Konfrontation, Entdeckung, Präsentation | Zuerst ein echtes Problem (Konfrontation), dann Erkunden (Exploration), dann Vorstellen und Besprechen der Lösungen.
+[12] (Folie 50) „Woher kommt das Regenwasser?“ Welche Problemsituation nach Aebli (1981) ist das? => Lückenproblem | Lückenprobleme haben eine Ablaufstruktur, deren Schritte geklärt werden, wie beim Weg vom Korn zum Brot. Widerspruchsprobleme verletzen Erwartungen.
+[13] (Folie 58) Ein Wochenplan in Klasse 3: Was gehört nach der Vorlesung dazu? => Pflicht-, Wahlpflicht- und Zusatzaufgaben für einen festen Zeitraum | Ein Wochenplan ist ein schriftlicher Plan über einen festen Zeitraum mit Aufgaben aus verschiedenen Lernbereichen, aufgeteilt in Pflicht, Wahlpflicht und Zusatz.
+[14] (Folie 55) Was gilt als Vorteil des adaptiven Unterrichts (Hardy, Decristan & Klieme, 2019)? => Er verbindet Planung im Großen mit Unterstützung in der Situation | Makro- und Mikroebene werden verknüpft, mit Fokus auf Diagnostik und hoher Steuerung. Die Definitionen sind jedoch uneinheitlich.
+[15] (Folie 26) Welche Methode nennt die Vorlesung als Beispiel für den Basisfaktor „direkte Interaktion“? => Das Leseband, ein Lautlesetandem | Kooperatives Lernen lebt von Austausch: Erklären, Fragen und Feedback, unterstützt durch wechselnde Rollen.
+[16] (Folie 13) Welches ist nach der Vorlesung ein kognitiver (nicht motivationaler) Vorteil von Gruppenarbeit? => Erklären und Fragen stellen regt zur Elaboration an | Kognitiv: Konflikte, Diskurs, Perspektivenwechsel, Elaboration. Die anderen sind motivational.
+[17] (Folie 42) Welche Grundannahme begründet individualisierende Methoden? => Viel Selbstbestimmung unterstützt Motivation und Auseinandersetzung mit Inhalten | Reformpädagogisch (Montessori, Dewey) und sozial-konstruktivistisch begründet; Begleitung durch die Lehrkraft gehört dazu.
+[18] (Folie 59) Was kennzeichnet Freiarbeit nach Wallrabenstein (1991)? => Kinder wählen aus einem Angebot selbst Aktivitäten und folgen ihren Lernbedürfnissen | Freie Arbeit ist ein Leitbegriff der Reformpädagogik.
+[19] (Folie 18)  => Bei additiven Aufgabenstellungen ergibt sich das Gruppenergebnis aus der Summe der einzelnen Beiträge aller Mitglieder. | Additive Aufgaben summieren die Einzelleistungen aller Gruppenmitglieder auf und sind daher als echte Gruppenaufgaben geeignet.
+[20] (Folie 20)  => (Aussage falsch) | Die Seilschaft-Metapher veranschaulicht die positive Interdependenz: Der Einzelne erreicht den Gipfel nur, wenn es allen anderen auch gelingt.
+[21] (Folie 23)  => Positive Interdependenz kann unter anderem durch das gezielte Zuteilen unvollständiger Materialien (Ressourcen) geschaffen werden. | Wenn jedes Gruppenmitglied nur Teilinformationen oder Teilmaterialien besitzt, sind alle zur Zusammenarbeit gezwungen.
+[22] (Folie 38)  => (Aussage falsch) | Empirische Studien (z. B. Büttner et al., 2012; Adl-Amini, 2022) belegen, dass gerade kooperative Tandems wie Peer Tutoring von Heterogenität profitieren.
+[23] (Folie 31)  => Beim Verfahren der Konstruktiven Kontroverse erarbeiten Zweierteams innerhalb einer Vierergruppe zunächst Pro- und Kontra-Argumente und wechseln danach die Positionen. | Nach dem ersten Vortrag wechseln die Paare bewusst ihre Position, um danach einen gemeinsamen Standpunkt zu formulieren.
+[24] (Folie 46)  => (Aussage falsch) | Sozialform und Raum gehören zur Stufe 1 (Organisatorische Öffnung); Stufe 3 bezeichnet die inhaltliche Öffnung (Lerninhalte und Gegenstände wählbar).
+[25] (Folie 62)  => (Aussage falsch) | Befunde (z. B. Mayer, 2004; Kirschner et al., 2006) zeigen, dass ungeführtes entdeckendes Lernen per se keine besseren Erfolge erzielt als konventioneller Unterricht.
+[26] (Folie 63–64)  => In der Unterrichtsstudie von Hardy et al. (2006) zeigte die Gruppe mit hoher Strukturierung und lehrkraftseitiger Unterstützung bessere Leistungen als jene mit geringer Strukturierung. | Die Studie belegt, dass konstruktivistische Lernumgebungen bei hohem Scaffolding und strukturierender Begleitung signifikant wirksamer sind.
+[27] (Folie 65)  => (Aussage falsch) | Individualisierender Unterricht ist kein Laissez-Faire; die Lehrkraft agiert aktiv als strukturierender Moderator und bietet lernbegleitendes Scaffolding an.
+[28] (Folie 58)  => Der Begriff 'Wochenplan' bezeichnet einen schriftlich fixierten Plan über Pflicht-, Wahlpflicht- und Zusatzarbeiten für einen festgelegten Zeitraum. | Genau so wird der Wochenplan definiert: schriftlich fixierte Aufgaben aus verschiedenen Lernbereichen, aufgeteilt in Pflicht- und Wahlanteile.
+[29] (Folie 19–20) Was bedeutet **positive Interdependenz** beim kooperativen Lernen? => Ziele sind kompatibel; der Einzelne erreicht sein Ziel nur, wenn alle anderen es auch erreichen. | 
+[30] (Folie 18) Was kennzeichnet **disjunktive Aufgaben** bei Gruppenarbeiten? => Die Gesamtaufgabe kann durch den Beitrag eines einzelnen Mitglieds allein gelöst werden. | 
+[31] (Folie 14) Was bezeichnet der **Trittbrettfahrer-Effekt** bei Gruppenarbeiten? => Gruppenmitglieder reduzieren ihren Beitrag, weil sie denken, ihre Leistung spiele keine Rolle. | 
+[32] (Folie 14) Was bezeichnet der **Gimpel-Effekt**? => Gruppenmitglieder reduzieren ihre Anstrengung, um nicht von anderen ausgenutzt zu werden. | 
+[33] (Folie 14) Was beschreibt der **Status-Effekt** in Gruppenarbeiten? => Leistungsstärkeren Personen wird automatisch die größte Kompetenz und Führung zugeschrieben. | 
+[34] (Folie 50) Was ist ein **Widerspruchsproblem** nach Aebli (1981)? => Ein Phänomen, das den bisherigen Erwartungen der Lernenden widerspricht. | 
+[35] (Folie 50) Was ist ein **Lückenproblem** nach Aebli (1981)? => Ein Problem, das eine ablaufbezogene Struktur vervollständigen soll. | 
+[36] (Folie 66) Was besagt die Formel **Doing ≠ Learning** für individualisierenden Unterricht? => Bloße Handlungsaktivität führt nicht automatisch zu kognitiver Auseinandersetzung. | 
+[37] (Folie 33–34) In welcher Reihenfolge laufen die vier Hauptphasen eines Gruppenturniers (DeVries & Slavin) nach dem Vorlesungsbeispiel ab? => Aneignung des Wissens in Stammgruppen Wettkampf an gemischten Wettkampftischen mit festen Rollen Auswertung und Punkteaddition in der Stammgruppe samt Siegerehrung Reflektion über Lernerfahrungen, Motivation und Probleme | Zuerst eignen sich die Schüler den Stoff in der Stammgruppe an, treten dann an Wettkampftischen gegeneinander an, kehren zur Punkteauswertung in die Stammgruppe zurück und reflektieren abschließend die Methode.
+[38] (Folie 46) Bringe die hierarchischen Stufen der Öffnung von Unterricht nach Bohl & Kucharz (2010) in die richtige Reihenfolge (von der niedrigsten zur anspruchsvollsten Stufe): => Organisatorische Öffnung (Zeit, Raum, Sozialform, Reihenfolge wählbar) Methodische Öffnung (Lernweg und Materialien wählbar) Inhaltliche Öffnung (Lerninhalte und Gegenstände wählbar) Soziale Öffnung (partizipative Unterrichtsgestaltung) | Das Stufenmodell baut hierarchisch auf: 1) Organisatorisch, 2) Methodisch, 3) Inhaltlich und 4) Sozial.

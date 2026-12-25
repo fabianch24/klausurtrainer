@@ -1,0 +1,103 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Lesekompetenz** definieren: Kompetenz im Umgang mit schriftsprachlichen Texten (Folie 3).
+- Die **vier Typen von Modellen** der Lesekompetenz unterscheiden: Phasen, Teilleistungen, Warum-Modelle, Niveaus; Wiener Lese-Längsschnittstudie (Folie 5–12).
+- **Warum Diagnostik?**: Leseprobleme werden übersehen; IGLU-Befunde (Folie 15–17).
+
+### Lesekompetenz
+- **Kompetenz** (Weinert, 2001, S. 26): kognitive Fähigkeiten und Fertigkeiten, variable Probleme zu lösen, plus die motivationalen, volitionalen und sozialen Bereitschaften, sie verantwortungsvoll einzusetzen.
+- **Lesekompetenz** heißt dann: Probleme lösen, **deren Gestalt schriftsprachliche Texte sind** (Folie 3).
+
+### Vier Typen von Modellen
+:::vergleich Was jedes Modell leistet und wofür es gut ist (Folie 5–13)
+# Erwerbsmodell
+- idealtypische **Phasen** des Erwerbs
+- grobe Orientierung für Unterricht und Förderung
+- Beispiel: Klicpera et al. (2010)
+# Prozessmodell
+- alle kognitiven **Teilleistungen** und ihr Zusammenwirken
+- Grundlage für valide Diagnoseverfahren
+- Beispiel: Lenhard (2019)
+# Erziehungsmodell
+- **warum** und unter welchen Bedingungen jemand die Kompetenz (nicht) erwirbt
+- ganze Person, Umgebung, System → systematische Förderung statt punktueller Reparatur
+- Beispiel: Rosebrock / Nix (2025)
+# Messmodell
+- statistisch unterscheidbare Teilleistungen und **Niveaus**, Vergleich mit Durchschnitten
+- Diagnose (Förderung) und Bildungsmonitoring (Politik)
+- Beispiel: IGLU
+:::
+
+:::stufen Entwicklungsmodell des Leseerwerbs nach Klicpera et al. (2010) (Folie 7)
+Präliterale Phase
+Alphabetische Phase :: lautierendes Lesen
+Orthographische Phase :: ansatzweise automatisiert, Flüssigkeitserwerb
+Integrierte Phase :: vollautomatisiert
+:::
+- Vorläufer ist unter anderem Frith (1985), Grundlage ist die **Wiener Lese-Längsschnittstudie** der 1990er (Folie 7).
+
+:::stufen Mehrebenenmodell der Lesekompetenz nach Rosebrock / Nix (2025) (Folie 12)
+Soziale Ebene :: Familie, Schule, Peers, kulturelles Leben (Handlungszusammenhang)
+Subjektebene :: Wissen, Beteiligung, Motivation, Reflexion, Selbstregulation, Selbstkonzept als (Nicht-)Leser:in
+Prozessebene :: Wort- und Satzidentifikation, lokale und globale Kohärenz, Superstrukturen, Darstellungsstrategien
+:::
+
+### Warum Diagnostik?
+- Leistungsstarke werden oft **übersehen**, Kinder mit Risikofaktoren oft **nicht erkannt**. Diagnostik ist die zentrale Voraussetzung für Förderung (Folie 15).
+- **IGLU**: Ein Viertel (**25,4 %**) der Viertklässler liest nicht ausreichend gut (2016: ein Fünftel). Auf Stufe 5 nur noch **8,9 %** (2016: 11 %) (Folie 17).
+### Lektüre Prävention von Leseschwierigkeiten
+Der Text zeigt, wie man Leseschwierigkeiten im Anfangsunterricht früh erkennt und ihnen vorbeugt. Dazu stellen die Autorinnen den Frühe-Lesefähigkeiten-Test (FLT) vor.
+- Lesen besteht aus **phonologischer Rekodierung** und **Textverstehen**.
+- Das **Kompetenzentwicklungsmodell** unterscheidet die präalphabetische und die alphabetische Phase.
+- Schwache Leser kennen weniger Buchstaben und bleiben beim **logographischen Lesen** hängen.
+- Probleme beim **Synthetisieren** und ein langsames Lesetempo erschweren den Aufbau des **mentalen Lexikons**.
+- Der **Frühe-Lesefähigkeiten-Test** prüft zu zwei Zeitpunkten wichtige Teilfertigkeiten.
+- Vier Untertests: Buchstabenkenntnis, bekannte Wörter, unbekannte Wörter, **Pseudowörter**.
+- Mit Lesekategorien wird protokolliert, wie ein Kind liest (z. B. silbisch erlesen, Wort sofort erkennen).
+- Der Test gilt als zuverlässig (**Reliabilität**) und gültig (**Validität**).
+- Der FLT misst frühes Lesen zuverlässig (Gesamtreliabilität .926); er wurde 2006–2007 an 163 Kindern aus acht ersten Klassen normiert.
+- Zusammenhang mit dem Lesetest SLRT vier Monate später: .65 bis .73.
+- Nach der 10. Schulwoche lesen Kinder bekannte Wörter im Schnitt in 7–11 s, nach der 15. Woche in etwa 3–5 s.
+- Die Förderung ist an die Diagnose gebunden, individuell und differenziert, mit Blick auf Entwicklung, Schriftspracherwerb und Strategien.
+- Material: fünf Fördereinheiten als Stationenarbeit, z. B. Buchstabenkenntnis (Station 1), silbisches Lesen (Station 3), Lesetempo und Verstehen (Stationen 4/5).
+- Beispiel „Max“: Das alphabetische Prinzip ist noch nicht sicher; er übt Buchstaben und alphabetisches Lesen (Stationen 1 und 2).
+- Hohes Lesetempo kann schaden, weil es Fehler verdeckt.
+- Frühe, systematische Diagnose und Förderung beugen dauerhaften Leseschwächen vor; schwache Leserinnen und Leser verbessern sich durch gezielte Unterstützung.
+Phonologische Bewusstheit: Die Lautstruktur gesprochener Sprache erkennen.
+Graphem-Phonem-Korrespondenz: Zuordnung von Buchstaben zu Lauten.
+Logographisches Lesen: Wörter an optischen Merkmalen wiedererkennen.
+Synthetisieren: Einzelne Laute zu einem Wort verbinden.
+Pseudowörter: Sinnlose, aber lesbare Wörter, die man nur lautierend lesen kann.
+Mentales Lexikon: Innerer Wortspeicher für Bedeutung, Klang und Schriftbild.
+Mit einer frühen, systematischen Diagnose wie dem FLT lassen sich Leseschwierigkeiten rechtzeitig erkennen und gezielt fördern, bevor eine „Abwärtsspirale“ entsteht.
+### Lektüre Leseverständnis: Worterkennung und Simple View of Reading
+Wörter werden auf zwei Wegen erkannt: direkt und ganz oder Buchstabe für Buchstabe. Der Simple View of Reading erklärt Leseverstehen als Zusammenspiel von Dekodieren und Sprachverstehen.
+- Ein bekanntes Wort wird sofort als Ganzes erkannt; Bedeutung und Aussprache stehen sofort bereit.
+- Das entspricht dem **Dual Route Cascaded Model** (Coltheart et al., 2001).
+- Unbekannte Wörter werden über die Zuordnung von Buchstaben zu Lauten entschlüsselt (**phonologische Rekodierung**).
+- Das kostet Arbeitsgedächtnis, ist fehleranfälliger und langsamer.
+- Anfangs dominiert die indirekte Route, weil das Wortgedächtnis noch klein ist.
+- Mit Übung wird die direkte Route automatisiert.
+- Leseverstehen = **Dekodieren × Sprachverstehen** (Gough & Tunmer, 1986).
+- Ein Komponentenmodell ergänzt einen **Geschwindigkeitsfaktor** (Joshi & Aaron, 2000).
+Lexikalische Prozesse: Wörter als Ganzes erkennen.
+Sublexikalische Prozesse: Wörter Stück für Stück entschlüsseln.
+Direkte Route: Schneller Weg über das gespeicherte Wort.
+Indirekte Route: Langsamerer Weg über Buchstaben und Laute.
+Simple View of Reading: Leseverstehen entsteht aus Dekodieren und Sprachverstehen.
+Geschwindigkeitsfaktor: Wie schnell ein Kind Wörter dekodiert.
+Gutes Leseverstehen braucht schnelle Worterkennung und das Verstehen der gesprochenen Sprache; fehlt eines von beiden, bricht es ein.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 12) Amira versteht jeden einzelnen Satz, kann aber den roten Faden einer Geschichte nicht wiedergeben. Welche Anforderung der Prozessebene fällt ihr schwer? => Globale Kohärenz herstellen | Satzübergreifende Zusammenhänge über den ganzen Text sind globale Kohärenz. Lokale Kohärenz verbindet benachbarte Sätze. Selbstregulation gehört zur Subjektebene.
+[2] (Folie 11) Welche Funktion haben Erziehungsmodelle im Unterschied zu einer punktuellen Reparatur? => Sie geben Impulse für systematische schulische Leseförderung | Erziehungsmodelle beziehen die ganze Person, die Umgebung und das System ein.
+[3] (Folie 21) Pflichttext Lenhard und Richter 2024: Wie erklärt der Simple View of Reading das Leseverstehen? => als Produkt aus Dekodieren und Sprachverstehen | Gough und Tunmer (1986): Fehlt eine der beiden Fähigkeiten, gelingt das Verstehen nicht.
+[4] (Folie 5) Welche Zuordnungen von Modelltyp und Leistung sind richtig? => Erwerbsmodelle skizzieren einen idealtypischen Verlauf von Phasen des Kompetenzerwerbs. Prozessmodelle bestimmen die kognitiven Teilleistungen beim Lesen und erklären ihr Zusammenwirken. Erziehungsmodelle erklären, warum und unter welchen Bedingungen jemand eine Kompetenz (nicht) erwirbt. | Die Reihenfolge des Lernens beschreiben Erwerbsmodelle. Leistungen unterscheiden und Gruppen oder Länder vergleichbar machen ist Aufgabe der Messmodelle.
+[5] (Folie 17) Welche Aussagen zu den IGLU-Ergebnissen aus der Vorlesung treffen zu? => Rund ein Viertel der Viertklässlerinnen und Viertklässler liest nicht ausreichend gut. Dieser Anteil ist gegenüber 2016 gestiegen. | 25,4 % lesen nicht ausreichend (2016: etwa ein Fünftel). Stufe 5 sank von 11 % auf 8,9 %, Stufe 1 stieg leicht von 5,5 % auf 6 %.
+[6] (Folie 15) Warum ist pädagogische Diagnostik laut Vorlesung notwendig? => Leistungsstarke Kinder werden häufig übersehen und nur unzureichend gefördert. Kinder mit Risikofaktoren werden häufig nicht richtig erkannt. | Diagnostik ist die zentrale Voraussetzung für passende Förderung, Lernprozessbegleitung und Unterrichtsgestaltung. Sie hilft bei starken wie bei gefährdeten Kindern.
+[7] (Folie 9)  => Prozessmodelle liefern die Grundlage für diagnostisch valide Messverfahren. | Sie erklären, welche Teilleistung die Grundlage für welche andere bildet.
+[8] (Folie 11)  => Erziehungsmodelle beziehen die ganze Person, ihre Umgebung und das System ein. | Daraus ergeben sich Impulse für systematische schulische Leseförderung statt punktueller Reparaturen.
+[9] (Folie 12)  => (Aussage falsch) | Es ist das Beispiel der Vorlesung für ein Erziehungsmodell.
+[10] (Folie 12)  => (Aussage falsch) | Sie gehören zur Prozessebene.
+[11] (Folie 17)  => (Aussage falsch) | Er ist gesunken: 8,9 % gegenüber 11 % im Jahr 2016.
+[12] (Folie 16) Messmodelle dienen auch dazu, die Ergebnisse des Bildungssystems zu beobachten. => Messmodelle dienen auch dazu, die Ergebnisse des Bildungssystems zu beobachten. | Neben der Diagnose Einzelner dienen sie dem Monitoring, das politische Entscheidungen stützt.

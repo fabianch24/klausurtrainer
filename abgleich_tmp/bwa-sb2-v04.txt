@@ -1,0 +1,79 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Bildung als Allheilmittel?**: individuelle und gesellschaftliche Ziele, Zielkonflikte, kein perfektes Bildungssystem (Folie 7–13).
+- **Bildungs- und Sozialpolitik**: komplementär vs. substituierend; liberale, konservative, sozialdemokratische Wohlfahrtsstaaten; De-Kommodifizierung und Stratifizierung (Folie 16–26).
+- **Varieties of Capitalism**: liberale vs. koordinierte Marktwirtschaften; generelle vs. spezifische Qualifikation; institutionelle Komplementaritäten (Folie 39–51).
+
+### Bildung als Allheilmittel?
+- Bildung wirkt vielfach positiv (Folie 7): **individuell** höhere Löhne (Mincer, 1958), bessere Arbeitsbedingungen und geringere Arbeitslosigkeit (duale Ausbildung → geringe Jugendarbeitslosigkeit, Breen, 2005), mehr politische Partizipation (Mettler, 2002), sozialer Aufstieg, höhere Lebenserwartung. **Gesellschaftlich** mehr Wachstum (Barro, 2001), Zusammenhalt (Green et al., 2006), stabilere Demokratien.
+- Aber es gibt **immer Zielkonflikte**:
+
+:::vergleich Zwei Beispiele für Zielkonflikte (Folie 9)
+# Starke duale Ausbildung
+- + niedrige Jugendarbeitslosigkeit, geringere Lohnungleichheit
+- + „diversified quality production“ (Streeck)
+- − höhere Bildungs- und Geschlechterungleichheit
+- − anfälliger bei Deindustrialisierung
+# Niedrige Studiengebühren
+- + weniger Schulden, geringere Hürden, weniger Bildungsungleichheit
+- − weniger Geld für die Hochschulen
+- − höhere Steuern, gegebenenfalls „negative Umverteilung“
+:::
+- Weitere Zielkonflikte: niedrige öffentliche gegen niedrige private Kosten, hohes Enrollment gegen hohe Qualität (Folie 10).
+- **Fazit**: Es gibt **kein perfektes Bildungssystem**. Was maximiert werden soll, ist eine **normative**, keine wissenschaftliche Frage. Es bleibt immer politisch (Folie 13).
+
+### Bildungspolitik und Sozialpolitik
+- Bildungssysteme lassen sich nur im Zusammenspiel mit dem Wohlfahrtsstaat verstehen. Nach Heidenheimer wirken beide **komplementär** (Skandinavien) oder **substituierend** (angelsächsisch: Bildung > Sozialpolitik, Kontinentaleuropa: Sozialpolitik > Bildung) (Folie 16).
+
+:::kette Von alten zu neuen sozialen Risiken (Folie 21)
+Industrielles Zeitalter :: „alte“ soziale Risiken
+-> Antwort
+Kompensierende Sozialpolitik
+Postindustrielles Zeitalter :: „neue“ soziale Risiken
+-> Antwort
+Sozialinvestitionen :: Fähigkeiten schaffen, erhalten, mobilisieren
+:::
+- Bildungspolitik wird so zum **Kernbestandteil des modernen Wohlfahrtsstaats** (Folie 21, Folie 26).
+- Esping-Andersen (1990): drei Welten, **sozialdemokratisch** (Skandinavien), **liberal** (angelsächsisch), **konservativ** (Kontinentaleuropa). Unterschieden nach **De-Kommodifizierung** (wie leicht man unabhängig vom Markt einen akzeptierten Lebensstandard erreicht) und **Stratifizierung** (wie der Staat Ungleichheit erzeugt) (Folie 24).
+
+### Bildung und Kapitalismus (Varieties of Capitalism)
+:::vergleich Hall & Soskice (2001): zwei Spielarten des Kapitalismus (Folie 39–51)
+# Koordiniert (z. B. Deutschland)
+- Logik: **Kooperation**
+- duale Ausbildung, **spezifische** Skills
+- starke Gewerkschaften, Mitbestimmung, Kündigungsschutz
+- Hausbanken, „geduldiges Kapital“
+- hohe soziale Sicherung
+- **inkrementelle** Innovation
+# Liberal (z. B. USA)
+- Logik: **Markt**
+- akademisch, „on the job“, **generelle** Skills
+- schwache Gewerkschaften, hire and fire
+- Kapitalmärkte, Shareholder
+- niedrige soziale Sicherung
+- **radikale** Innovation
+:::
+- **Institutionelle Komplementaritäten**: Die Institutionen verstärken sich gegenseitig. Deshalb lassen sich einzelne Institutionen wie die duale Ausbildung nicht einfach „verpflanzen“, und Reformen sind schwierig (Folie 51–52).
+- **Komparative Vorteile**: Keine Spielart ist besser, jede hat eigene Vor- und Nachteile (Folie 51).
+- Spezifische Skills lohnen sich nur, wenn die Investition **nicht riskant** ist, also bei hoher sozialer Sicherung (Folie 48).
+- Ursprung (Thelen, 2004): in koordinierten Ländern Industrialisierung unter autoritären Systemen mit eingebundenen Handwerksgilden, in liberalen unter liberaleren Systemen ohne (USA) oder mit zerstörten Gilden (UK) (Folie 42).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 9) Ein Land schafft die Studiengebühren ab. Welcher Nachteil kann laut Vorlesung entstehen? => Den Hochschulen fehlt Geld, und die Steuern steigen. | Niedrige Gebühren senken Schulden, Hürden und Ungleichheit. Der Zielkonflikt: weniger Geld im System, höhere Steuern, gegebenenfalls negative Umverteilung.
+[2] (Folie 51–52) Ein US-Bundesstaat will die deutsche duale Ausbildung übernehmen. Warum wird das nach Varieties of Capitalism schwierig? => Weil sich Institutionen gegenseitig verstärken und die nötigen Partnerinstitutionen fehlen | Institutionelle Komplementaritäten: Ohne Kooperation der Sozialpartner, Kündigungsschutz und soziale Sicherung fehlen die Anreize. Keine Spielart ist an sich besser.
+[3] (Folie 13) Welche Schlussfolgerung zieht die Vorlesung zum „perfekten Bildungssystem“? => Es gibt keins; Bildung hat viele positive Effekte, aber immer Zielkonflikte | Ein perfektes System gibt es nicht: Bildung bringt viel, aber immer mit Zielkonflikten. Was man maximiert, ist eine normative, politische Frage (Folie 13).
+[4] (Folie 21) Was kennzeichnet Sozialinvestitionen? => Sie zielen darauf, menschliche Fähigkeiten zu schaffen, zu erhalten und zu mobilisieren; Bildungspolitik ist ein Kernbestandteil des modernen Wohlfahrtsstaats | Sozialinvestitionen wollen Fähigkeiten schaffen, erhalten und nutzbar machen, deshalb ist Bildung zentral. Bloße Geldtransfers wären die alte, kompensierende Sozialpolitik (Folie 21).
+[5] (Folie 44) Welche Arbeitsbeziehungen kennzeichnen koordinierte Marktwirtschaften? => Starke Gewerkschaften und Arbeitgeberverbände, Lohnverhandlung oberhalb der Unternehmensebene, Mitbestimmung, Kündigungsschutz | Koordiniert heißt: starke Verbände, Löhne oberhalb des Betriebs verhandelt, Mitbestimmung, Kündigungsschutz. Schwache Gewerkschaften und hire-and-fire sind die liberale Variante (Folie 44).
+[6] (Folie 46) Was kennzeichnet das Finanzsystem koordinierter und liberaler Marktwirtschaften? => Koordiniert: geduldiges Kapital (Hausbanken), Stakeholder capitalism. Liberal: Kapitalmärkte, Streubesitz, Shareholder capitalism | Koordiniert: geduldiges Kapital der Hausbanken, Stakeholder (alle Beteiligten). Liberal: Börse, Streubesitz, Shareholder (Aktionäre). Die falschen Antworten vertauschen die beiden (Folie 46).
+[7] (Folie 48) Warum beeinflusst das Sozialsystem die Bereitschaft, in spezifische Skills zu investieren? => Hohe soziale Sicherung (Dekommodifizierung) macht spezifische Investitionen weniger riskant; niedrige Sicherung setzt Anreize für generelle Skills | Spezielle Fähigkeiten lohnen nur, wenn man bei Jobverlust abgesichert ist. Darum passt hohe soziale Sicherung zu spezifischen, niedrige zu allgemeinen Skills (Folie 48).
+[8] (Folie 51) Was sind institutionelle Komplementaritäten? => Das Funktionieren einer Institution beeinflusst das Funktionieren der anderen; Institutionen verstärken sich gegenseitig | Komplementarität heißt: Institutionen wie Ausbildung, Arbeitsbeziehungen, Finanzen und Sozialsystem passen zusammen und verstärken sich. Sie wirken nicht unabhängig voneinander (Folie 51).
+[9] (Folie 13)  => (Aussage falsch) | Es hängt davon ab, was maximiert werden soll. Das ist eine normative Frage.
+[10] (Folie 44)  => (Aussage falsch) | Mitbestimmung (Betriebsrat, Aufsichtsrat) kennzeichnet koordinierte Marktwirtschaften.
+[11] (Folie 53)  => Neben koordinierten und liberalen gibt es weitere Spielarten, etwa abhängige Marktwirtschaften in Mittel- und Osteuropa. | Außerdem hierarchische (Lateinamerika), netzwerkbasierte (Nordostasien) und staatlich geführte (China, Südasien).
+[12] (Folie 13)  => (Aussage falsch) | Nein; Zielkonflikte bleiben (Folie 13).
+[13] (Folie 44)  => Koordinierte Marktwirtschaften haben starke Gewerkschaften und Mitbestimmung. | Stimmt: Koordinierte Marktwirtschaften haben starke Gewerkschaften und Mitbestimmung in Betrieb und Unternehmen (Folie 44).
+[14] (Folie 44)  => Liberale Marktwirtschaften setzen auf Hire-and-fire und generelle Skills. | Stimmt: Liberale Marktwirtschaften haben hire-and-fire und setzen auf allgemeine, überall einsetzbare Skills (Folie 41, Folie 44).
+[15] (Folie 51) Was sind **institutionelle Komplementaritäten**? => Das Funktionieren einer Institution beeinflusst das der anderen: Die Institutionen verstärken sich gegenseitig (Markt oder Kooperation). | 
+[16] (Folie 16) Was heißt es, wenn Bildung und Sozialpolitik **komplementär** sind? => Beides ist stark ausgebaut, zum Beispiel in Skandinavien. | 
+[17] (Folie 16) Was heißt es, wenn Bildung und Sozialpolitik **substituierend** wirken? => Ein Land setzt auf eines statt auf das andere: angelsächsische Länder auf Bildung, kontinentaleuropäische auf Sozialpolitik. | 
+[18] (Folie 41) Spezifische vs. generelle Skills? => Spezifisch: auf Betrieb/Beruf zugeschnitten (koordiniert). Generell: breit einsetzbar (liberal). | 

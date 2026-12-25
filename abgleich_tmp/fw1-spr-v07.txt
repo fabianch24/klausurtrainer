@@ -1,0 +1,104 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Wortbildung** vs. Flexion; **Derivation** (Präfix, Suffix, Konversion, Derivationsbeschränkungen, Deverbativa, Deadjektiva) (Folie 14–29).
+- **Köpfe und Hierarchie** der Wortstruktur: Right-Hand-Head-Rule, Kopfvererbungsprinzip, Projektion (Folie 34–59).
+- **Kompositionstypen**: Determinativkomposita, Rektionskomposita, Kopulativkomposita, Possessivkomposita; endozentrisch vs. exozentrisch (Folie 55–66).
+- Wortstrukturbäume **zeichnen und deuten**.
+
+### Wortbildung und Derivation
+
+Die Morphologie gliedert sich in Wortbildung und **Flexion** (Wortformbildung). Die Wortbildung unterteilt sich wiederum in **Komposition** und **Derivation** (Folie 14–16).
+
+- **Derivation**: Bildung neuer Lexikoneinträge (**Lemmata**) durch Affixe (Folie 16).
+- **Konversion**: Änderung der Wortart ohne Derivationsaffix, z. B. *(das) Treffen* oder *(das) Grün* (Folie 29).
+- **Derivationsbeschränkungen**: Affixe sind nicht frei kombinierbar (Folie 18–26):
+  - *Morphologisch*: *-bar* tritt meist an Verben (**Deverbativa**), *-heit/-keit* an Adjektive (**Deadjektiva**) (Folie 19).
+  - *Phonologisch*: Nach betonter Silbe steht *-heit*, nach unbetonter Silbe *-keit* (Folie 23).
+  - *Lexikalisch/Blockierung*: Existiert bereits ein Lemma mit derselben Bedeutung (z. B. *Koch*), ist die Derivation (*#Kocher*) blockiert (Folie 26).
+
+:::baum Wortbildung im Überblick (Folie 14)
+Morphologie
+  Wortbildung :: Bildung neuer Lemmata
+    Komposition :: Kombination lexikalischer Morpheme
+    Derivation :: Bildung durch Affixe / Konversion
+  Flexion :: Bildung von Wortformen
+:::
+
+### Köpfe und Hierarchie der Wortstruktur
+
+Der **Kopf** eines Wortbildungsprodukts bestimmt dessen grammatische Eigenschaften (Wortart, Genus) (Folie 48, Folie 59).
+
+- **Right-Hand-Head-Rule** (Kopfparameter): Im Deutschen steht der Kopf bei Wortbildungen immer rechts (Folie 48).
+- **Kopfvererbungsprinzip**: Eigenschaften des Kopfes werden auf das Gesamtwort (**Projektion**) projiziert (Folie 48).
+- Derivationssuffixe sind Köpfe und bestimmen Wortart und Genus (z. B. *-chen* vererbt Neutrum an *Frauchen*) (Folie 34, Folie 47).
+
+### Kompositionstypen und Semantik
+
+Komposition entsteht durch Kombination von lexikalischen (meist freien) Morphemen (Folie 55). Ist das Kompositum **endozentrisch**, gilt Kopf = Kern (Folie 61).
+
+:::matrix
+Kompositionstyp | Merkmal | Beispiele
+**Determinativkomposition** | Zweites Element ist Kern und Kopf (*Determinatum*); erstes Element (*Determinans*) bestimmt näher (Folie 63). | *Schulheft*, *Computerprogramm*
+**Rektionskomposition** | Unterklasse der Determinativkomposita; 1. Glied verhält sich wie ein syntaktisches Objekt des 2. Glieds (Folie 64). | *Autofahrer*, *Wetterbeobachter*
+**Kopulativkomposition** | Beide Bestandteile sind gleichberechtigt/nebengeordnet (**parataktisch**) (Folie 65). | *blau-grün*, *süß-sauer*
+**Possessivkomposition** | Immer **exozentrisch** („kernlos“): 2. Element ist Kopf, aber nicht Kern (Folie 61, Folie 66). | *Rotkehlchen*, *Dummkopf*
+:::
+
+:::vergleich Endozentrisch vs. Exozentrisch (Folie 61)
+# Endozentrisch (Kopf = Kern)
+- Gesamtwort ist eine Unterart des Kopfes
+- Beispiel: *Wildschwein* (ist ein Schwein)
+# Exozentrisch (kernlos)
+- Gesamtwort verweist auf etwas Außerhalb liegendes
+- Beispiel: *Grünschnabel* (ist kein Schnabel)
+:::
+
+### Weitere Folieninhalte
+- **Produktivität** ist gradient: unproduktiv (-t in Fahrt, -er in Alter), gelegentlich produktiv (-nis, -tum), produktiv (-ung, -bar) (Folie 27).
+- **Sonderfälle:** Amalgamierung oder Kofferwort (Brunch, Teuro), Blending (Amtsschimmelpilz), Kontamination (verschlimmbessern). Keine Komposition sind Kurzwörter (Auto, PKW) und multisegmentale Kurzwörter (Schiri, Vokuhila) (Folie 78).
+- **Reduplikation:** Komposition von Allomorphen mit lautlicher Variation, zum Beispiel Hickhack, Mischmasch, Schickimicki (Folie 79).
+
+### Ergänzungen
+- **Weitere Derivationsbeschränkungen**: Nach Schwa-Silbe kann *-heit* oder *-keit* stehen (Folie 23). *-bar* meist an transitive Verben (*erkennbar*, nicht *\*lachbar*; Ausnahme *brennbar*) (Folie 24). *Ge- -e* nicht mit Partikel-, Präfix- oder statischen Verben (*\*Gewisse*) (Folie 21–22). **Pragmatisch**: Bei *-er* muss die Person durch die Tätigkeit eindeutig bestimmbar sein (*#Sager*, aber *Jasager*) (Folie 25).
+- **Univerbierung** (Grenzfall der Komposition): häufige Wortgruppen wachsen zusammen, *aufgrund, anstelle, mithilfe*; der Kopf ist unklar (Folie 67).
+- **Ambiguität**: *Rotweinglaskiste* ist eine Kiste für Rotweingläser oder eine Glaskiste für Rotwein; zwei verschiedene Bäume (Folie 70–72).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 16) Welche Eigenschaften unterscheiden die Derivation von der Komposition und der Flexion? => Im Gegensatz zur Flexion entsteht bei der Derivation ein neues Lemma. Im Gegensatz zur Komposition beteiligen sich an der Derivation gebundene, nicht-lexikalische Morpheme. | Derivation bildet neue Lemmata (Unterschied zur Flexion, die Wortformen bildet) unter Einsatz gebundener Morpheme (Unterschied zur Komposition).
+[2] (Folie 19) Welches Beispiel illustriert eine morphologische Beschränkung bei der Derivation mit dem Suffix '-bar'? => *-bar verbindet sich typischerweise mit Verben, weshalb Adjektivbildungen wie '*grün-bar' nicht wohlgeformt sind. | Morphologisch verbindet sich '-bar' in der Regel mit Verben (zur Bildung von Deverbativa). Bildungen an Adjektivstämme wie '*grün-bar' verstoßen dagegen.
+[3] (Folie 26) Warum ist das Wort '#Stehler' (für eine Person, die stiehlt) im deutschen Lexikon blockiert? => Weil es bereits ein etabliertes Lemma ('Dieb') mit derselben Bedeutung gibt. | Existiert bereits ein Lemma (hier 'Dieb'), das die durch '-er'-Suffigierung erzeugte Bedeutung trägt, ist die Neubildung blockiert.
+[4] (Folie 29) Was versteht man unter Konversion in der Morphologie? => Eine Wortartänderung ohne Verwendung eines Derivationsaffixes. | Konversion ist die Änderung der Wortart ohne Derivationsaffix und gilt als Unterart der Derivation.
+[5] (Folie 70–72) Warum entstehen beim Kompositum „Rotweinglaskiste“ strukturelle Ambiguitäten? => Weil es als [[Rotweinglas] Kiste] (Kiste für Rotweingläser) strukturiert werden kann. Weil es als [[Rotwein] [Glaskiste]] (Glaskiste für Rotwein) strukturiert werden kann. | Komplexe Komposita können unterschiedliche hierarchische Strukturbäume aufweisen, woraus unterschiedliche Bedeutungen resultieren.
+[6] (Folie 39) Warum ist „untragbar“ ein Adjektiv, obwohl das Präfix „un-“ links steht? => Der Kopf ist das Suffix -bar (rechts); un- bestimmt die Wortart nicht. | Folien 37–39: tragbar ({A}) = trag ({V}) + bar; un- + tragbar. Derivationssuffixe entscheiden über die Wortart, Präfixe nicht unbedingt (ver- steht bei Verb, Nomen und Adjektiv: verlaufen, Verwunderung, verwundbar).
+[7] (Folie 59) Was ist der Unterschied zwischen Kopf und Kern? => Der Kopf bestimmt die grammatischen Eigenschaften (Wortart, Genus), der Kern trägt die Grundbedeutung. | Folien 59–61: Normalfall Kopf = Kern (endozentrisch). Bei kernlosen (exozentrischen) Komposita wie Untertasse, Grünschnabel, Wandervogel ist Kopf ≠ Kern: Untertasse ist keine Art Tasse im Sinne des Kerns.
+[8] (Folie 61) Welche der Komposita sind exozentrisch (kernlos)? => Grünschnabel Wandervogel Silberfisch | Folie 61: Grünschnabel, Wandervogel, Silberfisch und Untertasse sind kernlos. Eine Hauskatze ist eine Katze (endozentrisch).
+[9] (Folie 21) Warum ist „*Geverkaufe“ (als Ge-…-e-Nominalisierung) nicht wohlgeformt? => Ge-…-e verbindet sich nicht mit präfigierten Verben (morphologische Beschränkung). | Folie 21: Das Zirkumfix Ge-…-e geht nicht mit Partikelverben oder präfigierten Verben (*Geherumrenne, *Geverkaufe). Auf Folie 22 geht es dagegen um die semantische Beschränkung: nicht mit statischen Verben (*Gewohne, *Gekenne).
+[10] (Folie 23) Welche Regel gilt für -heit und -keit? => Nach betonter Silbe steht -heit, nach unbetonter -keit; nach Schwa-Silbe ist beides möglich. | Folie 23 (nach Eisenberg 2020): Berühmtheit, Frechheit (betont: -heit); Dankbarkeit, Eitelkeit (unbetont: -keit); Trockenheit/Sicherheit nach Schwa.
+[11] (Folie 26) Wie ist der Begriff Blockierung (lexikalische Beschränkung) zu verstehen? => Existiert bereits ein Lemma mit der Bedeutung, ist die Ableitung mit -er blockiert, weil sie redundant wäre (Koch statt #Kocher). | Folie 26: Das blockierte Wort kann wohlgeformt sein, ist aber redundant und deshalb nicht im Lexikon (Dieb statt #Stehler).
+[12] (Folie 27) Was sagt der Begriff Produktivität aus? => Wie wahrscheinlich es ist, dass ein Affix spontan neue Wörter bildet; er ist gradient. | Folie 27: unproduktiv (-t in Fahrt), gelegentlich (-nis, -tum), produktiv (-ung, -bar, -er; auch chatgpt-bar).
+[13] (Folie 78) Wodurch unterscheidet sich Amalgamierung (Kofferwort) von echter Komposition? => Teile der Wörter werden verschmolzen oder abgeschnitten (Brunch = breakfast + lunch). | Folie 78: Brunch, Teuro, Kamelefant; Kontamination: Demokratur. Kurzwörter (Auto, PKW, Schiri, Kripo) sind keine Komposition.
+[14] (Folie 17) Bei welchen Ableitungen ändert sich die Wortart nicht? Kreuzen Sie alle zutreffenden an. => kaufen – verkaufen Busch – Gebüsch Frau – Frauchen | Verkaufen bleibt Verb, Gebüsch und Frauchen bleiben Nomen. Gesetzlich wird Adjektiv, Zerstörung Nomen.
+[15] (Folie 24) Warum ist „*schlafbar“ nicht wohlgeformt, „erkennbar“ aber schon? Kreuzen Sie alle zutreffenden an. => -bar verbindet sich meist mit transitiven Verben „schlafen“ hat kein Objekt, ist also intransitiv Es ist eine syntaktische Beschränkung | Die Beschränkung liegt an den syntaktischen Eigenschaften der Basis. Die Vorlesung nennt Ausnahmen wie „brennbar“.
+[16] (Folie 43) Was trifft auf den Aufbau von „Zählbarkeit“ zu? Kreuzen Sie alle zutreffenden an. => zähl ist eine verbale Basis -bar macht daraus ein Adjektiv -keit ist der Kopf, deshalb ist das Wort ein Nomen | Erst zähl + bar (Adjektiv), dann + keit (Nomen). Das letzte Suffix bestimmt die Wortart.
+[17] (Folie 75) Welche Beziehung zwischen den Teilen ist richtig beschrieben? Kreuzen Sie alle zutreffenden an. => Goldkette: Kette aus Gold Goldwaage: Waage zum Wiegen von Gold Goldhändler: Händler, der mit Gold handelt | Die Bedeutung eines Kompositums folgt nicht aus einer festen Regel. Sie wird oft durch den Kontext festgelegt (Goldesel produziert Gold).
+[18] (Folie 71) Ein Baum für „Holzspielzeugkiste“ fasst zuerst „Holz“ und „Spielzeug“ zusammen: [[Holz Spielzeug] Kiste]. Welche Lesart zeigt er? => Eine Kiste für Holzspielzeug | Was im Baum zuerst verbunden ist, gehört zusammen: „Holzspielzeug“ bestimmt dann „Kiste“. Die „Spielzeugkiste aus Holz“ wäre [Holz [Spielzeug Kiste]]. Der Kopf „Kiste“ steht in beiden Fällen rechts.
+[19] (Folie 23) „-heit“ oder „-keit“: Welche Bildungen verstoßen gegen die phonologische Beschränkung? Kreuzen Sie alle zutreffenden an. => *Schönkeit *Klugkeit *Dankbarheit | Nach betonter Silbe steht `-heit` (Schönheit, Klugheit), nach unbetonter `-keit` (Dankbarkeit). „Trocken“ endet auf eine Schwa-Silbe, dort geht beides.
+[20] (Folie 24) Welche Aussagen zu Beschränkungen bei Derivationsaffixen stimmen? Kreuzen Sie alle zutreffenden an. => *„schlafbar“ scheitert, weil „schlafen“ kein Objekt hat (syntaktisch) *„Gekenne“ scheitert, weil „kennen“ einen Zustand bezeichnet (semantisch) *„Stehler“ ist blockiert, weil es schon „Dieb“ gibt (lexikalisch) | `Ge-…-e` geht nicht bei präfigierten Verben (morphologisch). `-bar` verbindet sich in der Regel mit Verben.
+[21] (Folie 29) Welche Wörter sind durch Konversion (Wortartwechsel ohne Affix) entstanden? Kreuzen Sie alle zutreffenden an. => (das) Lesen (das) Rennen | Bei der Konversion kommt kein Affix dazu. „Schönheit“, „Lesung“ und „verlesen“ sind mit Affix abgeleitet.
+[22] (Folie 39) „Haustürschlüssel“: Welche Aussagen stimmen? Kreuzen Sie alle zutreffenden an. => „Schlüssel“ ist der Kopf Der Kopf bestimmt das Genus: maskulin Es ist ein Determinativkompositum „Haustür“ bestimmt „Schlüssel“ näher | Im Deutschen steht der Kopf rechts und bestimmt Wortart und Genus. Die linken Teile bestimmen ihn näher (Determinativkompositum).
+[23] (Folie 16)  => Die Derivation unterscheidet sich von der Flexion dadurch, dass sie ein neues Lemma und nicht nur eine neue Wortform bildet. | Derivation ist Wortbildung (neues Lemma), Flexion ist Wortformbildung.
+[24] (Folie 25)  => (Aussage falsch) | Das Wort '#Sager' ist pragmatisch auffällig, aber Bezeichnungen wie 'Jasager' oder 'Frühaufsteher' sind wohlgeformt, da die Eigenschaft habituell ist.
+[25] (Folie 67)  => Bei der Univerbierung wachsen Präposition und Nomen im Laufe eines Grammatikalisierungsprozesses zusammen. | Beispiele wie 'aufgrund' oder 'mithilfe' zeigen diesen Prozess der Univerbierung.
+[26] (Folie 76)  => Die Semantik von Komposita drückt eine allgemeine Verbindung aus und wird häufig kontextuell festgelegt. | Ein Begriff wie 'Fischfrau' kann je nach Kontext 'Frau eines Fisches', 'Fischverkäuferin' oder 'Sternzeichen Fische' bedeuten.
+[27] (Folie 55)  => Flexion bildet neue Wortformen, Komposition ein neues Lemma. | Stimmt: Flexion bildet nur eine andere Form desselben Wortes, Komposition ein neues Wort (Lemma) (Folie 55).
+[28] (Folie 58)  => (Aussage falsch) | Rotwein ist Nomen, weinrot Adjektiv (Folie 58).
+[29] (Folie 70)  => Rotweinglaskiste ist strukturell mehrdeutig. | Kiste für Rotweingläser oder Glaskiste für Rotwein (Folie 70–72).
+[30] (Folie 19) Was ist ein **Deverbativum**? => Ein Wort, das von einem Verb abgeleitet ist. | 
+[31] (Folie 19) Was ist ein **Deadjektivum**? => Ein Wort, das von einem Adjektiv abgeleitet ist. | 
+[32] (Folie 48) Was ist der **Kopf** eines Wortbildungsprodukts? => Der Teil, der die grammatischen Eigenschaften des ganzen Wortes bestimmt. | 
+[33] (Folie 59) Was ist der **Kern** eines Kompositums? => Der Träger der Grundbedeutung. | 
+[34] (Folie 67) Was ist **Univerbierung**? => Zusammenwachsen von Präposition und Nomen (z. B. aufgrund). | 
+[35] (Folie 26) Was ist **lexikalische Blockierung**? => Ein bereits vorhandenes Lemma verhindert eine neue morphologische Ableitung desselben Inhalts. | 
+[36] (Folie 48) Kopfvererbungsprinzip? => Die morphosyntaktischen Eigenschaften (Wortart, Genus) eines komplexen Wortes werden durch seinen Kopf bestimmt. | 
+[37] (Folie 19) Nenne vier Beschränkungen der Derivation mit Beispiel. => morphologisch (*grün-bar), phonologisch (Berühmtheit/*Berühmtkeit), semantisch (*Gewohne), syntaktisch (*lachbar), lexikalisch/Blockierung (#Stehler). | 
+[38] (Folie 36–39) In welcher Reihenfolge verläuft der Analyse-Schritt bei der hierarchischen Derivationsanalyse des Adjektivs 'untragbar' (vom Ausgangspunkt zur Baumstruktur)? => Zerlegung in die einzelnen Morpheme: un + trag + bar Bestimmung des verbalen Stamms 'trag' Verknüpfung von Stamm 'trag' + Suffix 'bar' zu Adjektiv 'tragbar' Verknüpfung von Präfix 'un' + Adjektiv 'tragbar' zu Gesamtwort 'untragbar' | Zunächst werden die Morpheme zerlegt. Da '*un-trag' nicht existiert, verbindet sich zuerst der verbale Stamm 'trag' mit '-bar' zu 'tragbar' {A}, woran anschließend das Präfix 'un-' antritt.

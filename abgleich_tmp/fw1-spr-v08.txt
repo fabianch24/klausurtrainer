@@ -1,0 +1,96 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Syntax** als Lehre vom Satzbau (Folie 14–15).
+- **Hierarchische Struktur** und **Konstituenten**; Konstituententests (Folie 24–27).
+- **Phrasen und Köpfe**; Distribution und Wortarten (Folie 44–46).
+- **Valenz, Regens und Dependens** (Folie 56–60); **Argumente vs. Modifikatoren** (Folie 61).
+
+### Allgemeines zur Syntax
+Die **Syntax** ist ein System von Regeln, aus dem aus einem Grundinventar kleinerer Einheiten wohlgeformte Sätze einer Sprache abgeleitet werden (Folie 14). Ein Satz ist eine grammatisch abgeschlossene Einheit und die größte Einheit, die man mit den Regeln der Syntax bilden kann (Folie 15).
+
+### Hierarchische Struktur und Konstituenten
+Ein Satz ist nicht nur eine lineare Wortfolge, sondern weist eine **hierarchische Struktur** auf (Folie 24). Eine **Konstituente** ist eine kohärente Wortgruppe mit syntaktischer Funktion und/oder Bedeutung (Folie 25). Einzelwörter sowie der gesamte Satz sind ebenfalls Konstituenten (Folie 24, Folie 25).
+
+:::vergleich Konstituententests (Folie 27–36)
+# Ersetzung & Pronominalisierung
+- Austausch einer Wortfolge durch ein Einzelwort oder Pronomen (z. B. *sie*, *dort*, *es*)
+# Topikalisierung & Verschiebung
+- Bewegung der Wortgruppe vor das finite Verb ins Vorfeld oder Umstellung im Satz
+# Frage- & Koordinationstest
+- Antwort auf ein Fragewort oder Verknüpfung mittels Konjunktion (*und*)
+:::
+
+### Phrasen und Köpfe
+Jede Konstituente enthält einen **Kopf**, der seine Eigenschaften auf die gesamte **Phrase** projiziert (Folie 45). Die Zuordnung erfolgt über die Wortart des Kopfes und die **Distribution** (Verteilung) im Satz (Folie 44, Folie 45).
+
+:::baum Phrasenarten (Folie 46–50)
+Phrasen
+  Nominalphrase :: Kopf ist ein Nomen (z. B. *die grüne Ente*)
+  Verbalphrase :: Kopf ist ein Verb (z. B. *gehen ins Schwimmbad*)
+  Adjektivphrase :: Kopf ist ein Adjektiv (z. B. *außerordentlich schlau*)
+  Adverbphrase :: Kopf ist ein Adverb (z. B. *jeden Tag*)
+  Präpositionalphrase :: Enthält eine Präposition, die Kasus fordert (z. B. *in Berlin*)
+:::
+
+### Valenz, Regens und Dependens
+**Valenz** bezeichnet das obligatorische oder fakultative Binden anderer Konstituenten im Satz (Folie 56). Das fordernde Element heißt **Regens**, das abhängige Element **Dependens** (Folie 60).
+
+:::matrix Valenz von Verben (Folie 57)
+ | Wertigkeit | Geforderte Leerstellen | Beispiel
+Nullwertig | 0-wertig | Subjektstelle durch expletives *es* besetzt | *schneien*
+Einwertig | 1-wertig | Nur Subjekt (intransitiv) | *schlafen*
+Zweiwertig | 2-wertig | Subjekt und Objekt (transitiv) | *reparieren*
+Dreiwertig | 3-wertig | Subjekt, direktes und indirektes Objekt (ditransitiv) | *schenken*
+:::
+
+### Argumente vs. Modifikatoren
+- **Argumente**: Obligatorische Ergänzungen, die genau so oft auftreten, wie das Regens verlangt (Folie 61).
+- **Modifikatoren**: Optionale Angaben (Attribute, Adverbiale), die theoretisch unendlich oft hinzugefügt werden können (Folie 61).
+
+### Weglassprobe und Ambiguität
+- **Weglassprobe**: Was sich weglassen lässt (Ellipse), kann eine Konstituente sein. Unzuverlässig, weil auch mehrere nebeneinanderstehende Konstituenten zugleich wegfallen können (Folie 27, Folie 31–32).
+- **Syntaktische Ambiguität**: *Der Mörder hat den Koch mit dem Messer getötet.* Das Messer ist Tatwaffe oder gehört zum Koch, also zwei Strukturen (Folie 39).
+- **Auflösen mit Tests**: *Wen hat der Mörder getötet?* „Den Koch“ oder „Den Koch mit dem Messer“. *Den Koch hat der Mörder mit dem Messer getötet* lässt nur die Tatwaffe zu (Folie 40).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 21) Welche der folgenden Aussagen beschreiben die Aufgaben der Syntax laut den Vorlesungsfolien korrekt? => Sie ermittelt, welche Bestandteile nötig sind, um einen Satz zu bilden. Sie beschreibt, welche Abfolgen von Wörtern erlaubt sind und welche nicht. | Die Syntax beschäftigt sich mit der Kombination von Wörtern zu Sätzen, deren Funktionen sowie erlaubten Wortabfolgen (Folie 21). Phoneme gehören zur Phonologie, Wortstrukturen zur Morphologie.
+[2] (Folie 30) Warum ist die Pronominalisierung als Konstituententest teilweise problematisch? => Weil es ein relativ grober Test ist, da sich viele Konstituententypen prinzipiell nicht pronominalisieren lassen. | Auf Folie 30 wird explizit genannt, dass der Pronominalisierungstest relativ grob ist, da sich viele Konstituententypen prinzipiell nicht pronominalisieren lassen.
+[3] (Folie 36–50) Fabian möchte im Unterricht untersuchen, ob die Wortgruppe 'auf dem Dachboden der Villa' in Satz 'Peter wohnt auf dem Dachboden der Villa' eine Konstituente bildet. Welcher Test und welche Analyse treffen hierzu zu? => Durch die Topikalisierung 'Auf dem Dachboden der Villa wohnt Peter' zeigt sich, dass die Wortgruppe als eine Konstituente vor das finite Verb wandern kann. Es handelt sich um eine Präpositionalphrase, da sie von einer Präposition eingeleitet wird und dieselbe Distribution wie 'in Berlin' aufweist. | Die Wortgruppe kann als ganze Einheit vor das finite Verb geschoben werden (Topikalisierung, Folie 36) und besitzt als Präpositionalphrase dieselbe Distribution wie andere Präpositionalargumente/Angaben (Folie 50).
+[4] (Folie 39–41) In einer Schulstunde wird der Satz 'Der Schüler beobachtet die Lehrerin mit dem Fernglas' analysiert. Welche syntaktischen Interpretationen sind möglich? => Es liegt eine Ambiguität vor: 'mit dem Fernglas' kann als Modifikator zum Verb (Instrument) oder als Attribut zur Nominalphrase 'die Lehrerin' gehören. Mithilfe von Konstituententests wie der Topikalisierung ('Mit dem Fernglas hat der Schüler...') lassen sich die zwei unterschiedlichen Lesarten strukturieren. | Syntaktische Ambiguitäten wie diese beruhen auf unterschiedlichen Konstituentenstrukturen (Folie 39-41). Je nachdem, ob die Präpositionalphrase das Verb oder das Nomen modifiziert, ergeben sich verschiedene Lesarten.
+[5] (Folie 27) Welche der aufgeführten Tests gehören zu den klassischen Konstituententests? => Ersetzungsprobe (Substitution) Koordinationstest Verschiebeprobe (Permutation) | Folie 27 nennt explizit Ersetzung, Pronominalisierung, Weglassen, Fragen, Koordination, Verschieben und Topikalisieren als Konstituententests.
+[6] (Folie 44–46) Was besagt das Konzept der Distribution bei der Klassifikation von Konstituenten? => Konstituenten mit derselben Verteilung/Verwendung im Satz gehören derselben Phrasenkategorie an. Die Distribution bestimmt zusammen mit den Wortarten den Wortarten- und Phrasenstatus. | Die Distribution entspricht der Verteilung/Verwendung im Satz. Konstituenten mit gleicher Distribution wie ein Nomen sind Nominalphrasen (Folie 44, Folie 46).
+[7] (Folie 27) Welche Tests zählt die Vorlesung zu den Konstituententests? => Ersetzungsprobe Frageprobe Koordinationstest | Folie 27 nennt Ersetzung, Pronominalisierung, Weglassen, Fragen, Koordination, Verschieben und Topikalisieren. Eine Reimprobe gibt es nicht.
+[8] (Folie 36) Was prüft die Topikalisierung, und warum klappt sie im Deutschen? => Sie stellt eine Konstituente ins Vorfeld vor das finite Verb; das geht wegen der V2-Stellung im Hauptsatz. | Folie 36: Topikalisierung ist eine besondere Umstellung. Die Konstituente wandert vor das finite Verb im Hauptsatz und besetzt das Vorfeld. Voraussetzung ist die V2-Stellung (Verb an zweiter Stelle).
+[9] (Folie 32) Warum ist die Weglassprobe nicht immer zuverlässig? => Es können mehrere nebeneinander stehende Konstituenten gleichzeitig getilgt werden, sodass das Ergebnis täuscht. | Folie 32: Man kann mehr als eine Konstituente zugleich tilgen, wenn sie beieinander stehen („… und Anne schenkt ? Manu ein Buch“). Dann ist nicht klar, was genau die Konstituente war.
+[10] (Folie 40) „Der Mörder hat den Koch mit dem Messer getötet.“ Welche Aussagen stimmen? => Der Satz ist ambig: Das Messer kann Tötungsinstrument oder Besitz des Kochs sein. Die Verschiebeprobe („Den Koch mit dem Messer hat der Mörder getötet“) stützt die Lesart, in der „mit dem Messer“ zum Koch gehört. Die Pronominalisierung „… hat ihn mit dem Messer getötet“ stützt die Lesart, in der „den Koch“ allein eine Konstituente ist. | Folien 39–40: Je nach Lesart ergeben sich verschiedene Konstituentenstrukturen. Gehört das Messer zum Koch, ist „den Koch mit dem Messer“ eine Konstituente (verschiebbar, erfragbar). Ist es Instrument, ist nur „den Koch“ eine Konstituente („ihn“).
+[11] (Folie 53) „Peter gibt Anna das Buch für seine Kinder.“ Welche Zuordnung stimmt? => Anna = Dativobjekt, das Buch = Akkusativobjekt | Folie 53: Peter = Subjekt (NP), gibt = Prädikat (VP), Anna = Dativobjekt/indirektes Objekt (NP), das Buch = Akkusativobjekt/direktes Objekt (NP), für seine Kinder = Präpositionalobjekt (PP). Kategorie und Funktion korrelieren, sind aber nicht dasselbe (Folie 52).
+[12] (Folie 57) Wie viele Mitspieler (Stellen) fordert ein nullwertiges Verb wie „schneien“? => Keine echte Ergänzung; die Subjektstelle wird nur durch das expletive „es“ gefüllt. | Folie 57: schlafen einwertig, reparieren zweiwertig, schenken dreiwertig, schneien nullwertig. Das „es“ ist ein Pseudoaktant.
+[13] (Folie 58) Welche Beispiele zeigen, dass auch Nicht-Verben Valenz haben? => *Peter ist auf. – Peter ist auf dem Berg (Präposition) *Peter ist ähnlich. – Peter ist seinem Vater ähnlich (Adjektiv) ?Peter ist Neffe. – Peter ist Herberts Neffe (Relationsnomen) | Folien 58–59: Präpositionen, manche Adjektive und Relationsnomen (Neffe, Bruder, Onkel) eröffnen Leerstellen. Das Adverb im vierten Beispiel ist nur ein Modifikator.
+[14] (Folie 67) Warum ist „*Peter öffnet eine Tür ein Fenster.“ ungrammatisch? => „öffnen“ ist zweiwertig; für ein drittes Objekt gibt es keine Valenzstelle. | Folie 67: Ein Verb bindet nur so viele Ergänzungen, wie seine Valenz fordert. Mit „und“ (Koordination) wäre „eine Tür und ein Fenster“ dagegen eine Konstituente.
+[15] (Folie 18) Kreuzen Sie alle zutreffenden Aussagen zur Wortstellung an. => „Kim beobachtet Luca und Alex“ und „Luca beobachtet Kim und Alex“ bedeuten Verschiedenes „Die Schülerin hat der Lehrer gelobt“ kann dasselbe heißen wie „Der Lehrer hat die Schülerin gelobt“ „*Manu gerne trinkt Kaffee“ ist ungrammatisch | Die Reihenfolge beeinflusst oft, aber nicht immer die Bedeutung. Und nicht jede Reihenfolge ergibt einen Satz.
+[16] (Folie 20) Welche Zuordnung stimmt bei „Kim liebt Alex und Manu“? Kreuzen Sie alle zutreffenden an. => Kim ist Subjekt liebt ist Prädikat Alex und Manu ist (Akkusativ-)Objekt | Mehrere Wörter wie „Alex und Manu“ können zusammen eine syntaktische Funktion haben.
+[17] (Folie 35) „Er hat den Sekt, den du haben wolltest, nicht bekommen.“ → „Er hat den Sekt nicht bekommen, den du haben wolltest.“ Was trifft zu? Kreuzen Sie alle zutreffenden an. => Das ist eine Verschiebeprobe (Permutation) Was verschoben werden kann, hat Konstituentenstatus Der Relativsatz „den du haben wolltest“ wird verschoben | Verschiebbare Wortfolgen sind Konstituenten.
+[18] (Folie 27) „Die kleine Tochter meiner Nachbarin liest abends im Bett.“ Welche Wortfolgen sind Konstituenten? Kreuzen Sie alle zutreffenden an. => „Die kleine Tochter meiner Nachbarin“ „meiner Nachbarin“ „im Bett“ „abends“ | Prüfen mit Tests: Ersatz („Sie liest“), Frage („Wann liest sie? Abends“), Umstellung. „Tochter meiner Nachbarin liest“ besteht keinen Test.
+[19] (Folie 28) Welcher Konstituententest ist richtig benannt? Kreuzen Sie alle zutreffenden an. => „Der alte Mann schläft.“ → „Er schläft.“: Pronominalisierung „Ich sah gestern Ada.“ → „Gestern sah ich Ada.“: Verschiebeprobe (Permutation) „Wann kommt ihr? Am Montag.“: Frageprobe | Das Ersetzen durch „darauf“ ist Pronominalisierung, nicht Koordination. „Den Kuchen“ vor dem finiten Verb ist Topikalisierung.
+[20] (Folie 14)  => (Aussage falsch) | Morpheme sind listenförmig gespeichert, Sätze hingegen werden mithilfe von Regelwissen dynamisch generiert (Folie 14).
+[21] (Folie 24)  => Jeder einzelne Satz stellt selbst eine komplexe Konstituente dar. | Alle Einzelwörter sind Konstituenten und der ganze Satz ist eine komplexe Konstituente (Folie 24).
+[22] (Folie 32)  => (Aussage falsch) | Sie führt nicht immer zu verlässlichen Ergebnissen, da manchmal mehr als eine Konstituente gleichzeitig getilgt werden kann (Folie 32).
+[23] (Folie 36)  => Bei der Topikalisierung wandert eine Konstituente vor das finite Verb im Hauptsatz und besetzt das Vorfeld. | Dies ist die Definition der Topikalisierung im Deutschen durch die V2-Stellung (Folie 36).
+[24] (Folie 52)  => (Aussage falsch) | Kategorie und Funktion korrelieren zwar, sind aber ausdrücklich nicht gleichzusetzen (Folie 52).
+[25] (Folie 58–59)  => (Aussage falsch) | Auch Präpositionen, manche Adjektive und Relationsnomen besitzen eine Valenz (Folie 58, Folie 59).
+[26] (Folie 61)  => Argumente sind obligatorische Ergänzungen, deren Anzahl vom Regens vorgegeben wird. | Argumente müssen zwingend ausgedrückt werden und zwar genau so viele, wie das Regens fordert (Folie 61).
+[27] (Folie 59)  => Nomen wie 'Neffe' oder 'Fahrer' bezeichnet man auch als Relationsnomen. | Relationsnomen eröffnen Leerstellen für Ergänzungen (z. B. 'Herberts Neffe', Folie 59).
+[28] (Folie 24)  => (Aussage falsch) | Konstituenten werden oft, aber nicht immer mit Satzgliedern gleichgesetzt; auch Einzelwörter und Zwischenstufen („dem Nachbarn“) sind Konstituenten (Folie 24).
+[29] (Folie 33)  => Was sich erfragen lässt, hat Konstituentenstatus. | Stimmt: Die Frageprobe ist ein Konstituententest: Was man erfragen kann, bildet eine Einheit (Folie 33).
+[30] (Folie 52)  => (Aussage falsch) | Sie korrelieren, sind aber nicht gleichzusetzen (Folie 52). Eine NP kann Subjekt oder Objekt sein.
+[31] (Folie 51) Im Strukturbaum der Vorlesung gilt das Verb als Kopf, der seine Eigenschaften auf die Verbalphrase überträgt. => Im Strukturbaum der Vorlesung gilt das Verb als Kopf, der seine Eigenschaften auf die Verbalphrase überträgt. | Am Beispiel „Ute rennt“: Das Verb projiziert seine Eigenschaften auf die VP.
+[32] (Folie 19) Gleichartige Wortfolgen haben immer dieselbe syntaktische Funktion. => (Aussage falsch) | Die Vorlesung betont das Gegenteil: Gleiche Abfolgen können unterschiedlichen Status haben.
+[33] (Folie 14) Was bezeichnet der Begriff Syntax in der Sprachwissenschaft? => Ein Regelsystem zur Ableitung wohlgeformter Sätze aus kleineren Einheiten. | 
+[34] (Folie 25) Was versteht man unter der IC-Analyse? => Die Ermittlung von Konstituenten mithilfe von Konstituententests. | 
+[35] (Folie 45) Was ist ein Kopf innerhalb einer Phrase? => Das zentrale Element, das seine kategorialen Eigenschaften projiziert. | 
+[36] (Folie 44) Was bedeutet Distribution in der Syntax? => Die Verteilung und Verwendbarkeit von Konstituenten im Satz. | 
+[37] (Folie 56) Was ist Valenz in der Linguistik? => Fähigkeit von Wörtern, Leerstellen zu eröffnen und Mitspieler zu binden. | 
+[38] (Folie 57) Was versteht man unter einem expletiven 'es'? => Ein fehlendes syntaktisches Subjekt auffüllender Pseudoaktant bei nullwertigen Verben. | 
+[39] (Folie 31) Was passiert bei einer Ellipse im Rahmen der Weglassprobe? => In geeigneten Konstruktionen werden tilgbare Konstituenten weggelassen. | 
+[40] (Folie 56) Was ist Valenz? => Das obligatorische Binden anderer Konstituenten (Mitspieler); der Begriff stammt aus der Chemie. Besonders deutlich am Verb. | 
+[41] (Folie 25) Was ist IC-Analyse? => Immediate constituent analysis = Konstituentenanalyse, beruht auf den Konstituententests. | 

@@ -1,0 +1,106 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- Die **zehn Aspekte literarischen Lernens** nach Spinner (2006) nennen und an Beispielen erkennen (Folie 6).
+- **Kompetenzdiskurs vs. Stolperkompetenz** (Freudenberg): Fähigkeiten vs. Irritationsbereitschaft (Folie 12).
+- **Fiktionsverstehen** diagnostizieren: intradiegetisch, extradiegetisch, paratextuell, Prototyp-Fragen (Folie 10).
+- Anwendung im Unterricht an einem Beispiel (Folie 11).
+
+### Einführung
+- **Literarisches Lernen** umfasst Hören, Sinneswahrnehmung, Vorstellungsbildung, ungewohnte Sprache, subjektive Beteiligung, psychologisches Erkunden, besondere Gesprächskultur, Nachdenken über Fiktion / Wirklichkeit, Erschließung symbolischer Bedeutungen und Schreiben nach literarischen Mustern (Folie 6).
+
+### Freudenberg und Stolperkompetenz (Folie 12)
+- **Kompetenzdiskurs** will Können vermitteln; **Stolperkompetenz** betont Irritationsbereitschaft (Ostranenie, Resonanzverlangen) (Folie 12).
+
+:::vergleich Kompetenz vs. Stolperkompetenz (Folie 12)
+# Kompetenzdiskurs
+- Fokus auf Fähigkeiten und Orientierung
+# Stolperkompetenz
+- Literatur muss irritieren können
+- Schüler:innen sollen Irritationsbereitschaft ausprägen
+:::
+
+### Diagnostisches Verfahren: Fiktionsverstehen (Folie 10)
+- Intradiegetisch, extradiegetisch, paratextuell und Prototyp-Fragen prüfen das Erkennen von Fiktion.
+
+### Anwendung im Unterricht (Folie 11)
+- Beispiel: Fontanes Ballade „Herr von Ribbeck…“ dient zur Analyse der zehn Aspekte.
+
+### Weitere Folieninhalte
+- **Fiktionsverstehen diagnostizieren** (informelles Verfahren nach König 2020): intradiegetische Fiktionswahrnehmung („Hat Mias Papa die Geschichte erfunden?“), extradiegetische („Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“), paratextuelle („Kann man das schon merken, wenn man das Buch in die Hand nimmt?“) und Prototypen faktualer Narration („Gibt es auch Geschichten, die wahr sind?“), jeweils mit „Woran hast du das gemerkt?“ (Folie 10).
+
+### Einordnung von Spinner (Folie 4–5)
+Spinner will zwischen zwei alten, rivalisierenden Richtungen Brücken bauen: **Aufklärung** (Überblick, kritische Urteilsfähigkeit) und **Empfindsamkeit/Romantik** (Öffnung für die verändernde Kraft erhabener Kunst). **Freudenberg** (2014) stellt sich dagegen eindeutig gegen das Kompetenzparadigma.
+### Lektüre Kinder- und Jugendliteratur
+Kinder- und Jugendliteratur (KJL) umfasst die für Heranwachsende gedachten oder von ihnen gelesenen Medien. Sie dient im Deutschunterricht der Leseförderung, der Identitätsbildung und der medienästhetischen Bildung.
+- Seit den 1970er-Jahren hat KJL einen festen Platz im Deutschunterricht.
+- Durch **Altersentgrenzung** lesen auch Erwachsene Kinder- und Jugendbücher.
+- KJL ist keine eigene Gattung, sondern eine **adressatenspezifische Korpusbezeichnung**.
+- Ewers unterscheidet drei Ebenen: faktische, intendierte und **originäre KJL**.
+- Kinderliteratur (bis etwa 12 Jahre) und Jugendliteratur (bis etwa 18 Jahre).
+- Man versteht KJL als **Symbolsystem** (Texte, Medien) und **Handlungssystem** (Autoren, Verlage, Preise, Vermittlung durch Schule).
+- KJL gibt es visuell, auditiv, audiovisuell und digital.
+- Im **Medienverbund** erscheint dieselbe Geschichte in mehreren Medien; **serielles Erzählen** nimmt zu.
+- Nach Rosebrock: **thematische Funktion**, medienästhetische Bildung, Leseförderung.
+- KJL unterstützt Identitätsfindung, Fremdverstehen und Lesemotivation.
+- Wichtige Genres: Bilderbuch, **Kinderroman**, Kinderlyrik.
+- KJL hilft im inklusiven Unterricht, mit Heterogenität umzugehen.
+- Zwei Erzählmodelle: **Abenteuermodell** und **Adoleszenzmodell** (Sinnsuche, widersprüchliche Figuren).
+- Realistische Jugendliteratur greift Liebe, Freundschaft, Generationenkonflikte sowie Krankheit, sexuelle Vielfalt und Interkulturalität auf.
+- Sie passt zur Lebenswelt und kann zum Lesen motivieren; Schülerinnen und Schüler sollen bei der Textauswahl mitreden.
+- Jugendliteratur steckt im Medienverbund, den der Unterricht einbeziehen soll.
+- Für Jugendlyrik nimmt man oft Song- oder Raptexte; Jugendtheater ist im Deutschunterricht kaum etabliert.
+KJL: Für Kinder und Jugendliche geschriebene oder von ihnen genutzte Literatur.
+Altersentgrenzung: Alle Altersgruppen lesen dieselben Bücher (z. B. Harry Potter).
+Symbolsystem: Gesamtheit der Texte, Medien und Regeln.
+Handlungssystem: Produktion, Vertrieb, Vermittlung und Bewertung von KJL.
+Medienverbund: Eine Geschichte in mehreren Medien.
+Thematische Funktion: KJL bietet Lebensthemen wie Freundschaft oder Identität.
+Adoleszenzmodell: Erzählform über die Zeit des Erwachsenwerdens mit innerer Suche.
+KJL ist mehr als Freizeitlektüre: Sie verbindet Leseförderung, literarische Sozialisation und ästhetische Bildung mit Themen aus der Lebenswelt.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 6) Welcher Aspekt ist KEIN Teil von Spinners Modell des literarischen Lernens? => Analytisches Schreiben | Analytisches Schreiben wird nicht in der Aufzählung der zehn Aspekte (Folie 6) genannt; die anderen drei sind dort gelistet.
+[2] (Folie 10) Wie unterscheidet sich die intradiegetische von der extradiegetischen Fiktionswahrnehmung? => Intradiegetisch: Ist etwas innerhalb der Geschichte erfunden? Extradiegetisch: Ist die ganze Geschichte erfunden? | Beispiel intradiegetisch: „Hat Mias Papa die Geschichte erfunden?“ Extradiegetisch: „Ist die Geschichte von Mia und ihrem Papa dann auch erfunden?“ (Folie 10).
+[3] (Folie 12) Welches Kernkritik-Argument richtet Freudenberg gegen den Kompetenzdiskurs? => Er vernachlässigt die Entwicklung von Irritationsbereitschaft | Freudenberg kritisiert, dass der Kompetenzdiskurs die Fähigkeit zur Irritation nicht fördert (Folie 12).
+[4] (Folie 6) Die Klasse malt Bilder zu den Szenen eines Gedichts. Welcher Aspekt des literarischen Lernens wird damit besonders unterstützt? => Vorstellungsbildung | Das bildliche Darstellen von Szenen stärkt die bildhafte Vorstellung (Folie 6).
+[5] (Folie 6) Welche Aussage trifft auf die „besondere Gesprächskultur“ zu? => Sie fördert dialogische Auseinandersetzung mit literarischen Texten | Der Aspekt beschreibt dialogische, reflektierende Gespräche (Folie 6).
+[6] (Folie 6) Warum ist unvorbereitetes Laut-Lesen einzelner Kinder in der Klasse laut Spinner wenig hilfreich? => Lesefehler, Stocken oder zu schnelles Lesen stören das Hören; Vorlesen sollte vorbereitet sein | Spinner geht es beim literarischen Lernen zuerst ums Hören: Unvorbereitetes Vorlesen mit Stocken, Fehlern oder Hetzen verstellt den Text für alle. Deshalb soll Vorlesen vorbereitet sein.
+[7] (Folie 6) Was meint „Literarisches Verstehen hat mit Sinneswahrnehmung zu tun“? => Die sinnliche Erfahrung von Sprache, vor allem Klang und Rhythmus (z. B. Reime, Metrum, Lautmalerei, ausdrucksstarkes Vortragen) | Aspekt 2: Man soll sich aber vor trockener Analyse hüten, die das erlebende Wahrnehmen behindert.
+[8] (Folie 6) Wie lässt sich Vorstellungsbildung nach Spinner unterstützen? => Durch produktionsorientierte Verfahren: Weiterschreiben, Malen zu Texten, szenisches Spielen, Vorlesen im Sitzkreis, Antizipationen und Bilderbücher | Aspekt 3: Der Text soll in seiner Anschaulichkeit ernst genommen werden, nicht nur eine Autorintention herausgearbeitet werden.
+[9] (Folie 6) Was gehört zum Aspekt „ungewohnte Sprache“? => Sich auch auf Sprache einzulassen, die vom gewohnten Gebrauch abweicht, z. B. Nonsens-Verse, Wortverdrehungen, Wiederholungen und Parallelismen | Aspekt 4: Beispiele Preußler (Hörbe) und Nilsson (Hej, Milena). Wiederholungen sind in der Literatur Stilmittel (Lypp: Wiederholungen, Parallelismen, Oppositionen als elementare Strukturen).
+[10] (Folie 7) Wie ist subjektive Beteiligung als Aspekt gemeint? => Als Wechselspiel von persönlichem Angesprochensein und aufmerksamer Lektüre, nicht als beliebiges Erzählen eigener Erlebnisse | Aspekt 5: Hilfreich sind Lieblingsstellen, Lesetagebücher und Textauswahl mit Anknüpfungspunkten und Alteritätserfahrung.
+[11] (Folie 7) Was ist ein Lesetagebuch laut Spinner? => Ein Heft, in dem Kinder Leseeindrücke festhalten, Textstellen abschreiben, persönlich werten und eigene Kapitel schreiben | Beim Lesetagebuch halten Kinder Eindrücke, Textstellen, Wertungen und eigene Kapitel fest. Es ist weder Leseprotokoll zur Kontrolle noch Faktenfragenheft oder gemeinsame Musterdeutung.
+[12] (Folie 8) Was bedeutet psychologisches Erkunden? => Innere Regungen, Wünsche und Beziehungen der Figuren nachvollziehen (Empathie), auch ambivalente Gefühle; z. B. innerer Monolog, Figurentagebuch, szenisches Spiel | Aspekt 6: Kinder achten zunächst vor allem auf das äußere Geschehen; Unterricht soll zur inneren Handlung führen.
+[13] (Folie 9) Was kennzeichnet das literarische Gespräch (Aspekt 7)? => Die Beteiligten teilen Leseeindrücke, werden ernst genommen, akzeptieren unterschiedliche Deutungen; Konjunktiv II und Suchbewegung statt Ergebnisorientierung | Aspekt 7: Das Gespräch ist selbst Zieldimension (Kretschmer 2004: Auslegbarkeit).
+[14] (Folie 9) Was gehört zum Aspekt „Nachdenken über Fiktion und Wirklichkeit“? => Literarische Texte verweisen nicht direkt auf die Wirklichkeit; Kinder lernen, Fiktion und Wirklichkeitsaussage zu unterscheiden und Wirklichkeitsbezüge (z. B. Zeitkolorit) zu erkennen | Aspekt 8: Beispiel Boie (Der kleine Ritter Trenk), Gattungen wie Märchen, Fabel, Sage.
+[15] (Folie 10) Was ist beim Erschließen symbolischer Bedeutungen wichtig? => Symbolische Bedeutungen immer im Textzusammenhang erschließen, z. B. über die Bedeutung eines Gegenstands oder Ortes für eine Figur; Leitmotive | Aspekt 9: Beispiel Thor (Ein rotes Herz, ein blauer Schmetterling). Kinder verstehen literarische Texte noch sehr wörtlich.
+[16] (Folie 10) Was bewirkt Schreiben nach literarischen Mustern (Aspekt 10)? => Imitierendes Schreiben macht mit literarischen Formen vertraut; implizites Lernen ist mindestens so wichtig wie explizite Analyse | Aspekt 10: Verbindung von Lesen und Schreiben, literarische Formen vom Unsinnsgedicht bis zum inneren Monolog.
+[17] (Folie 5) Worin sieht Spinner den Unterschied zwischen Lesemotivation und literarischem Lernen? => Literarisches Lernen meint den Erwerb literaturbezogener Kompetenzen, nicht nur das Wecken von Lesefreude | Einleitung: Lesemotivation ist nötig, aber noch kein literarisches Lernen. Der Diskurs reagiert auf die Dominanz des pragmatisch orientierten Begriffs der Lesekompetenz.
+[18] (Folie 5) Wie unterscheidet sich literarisches Lesen laut Spinner vom informationsermittelnden Lesen? => Aufgaben zu literarischen Texten ähneln in Tests oft Sachtext-Aufgaben und werden literarästhetischen Aspekten kaum gerecht; literarisches Lesen braucht eigene Kompetenzen | Aufgaben zu literarischen Texten sehen in Tests oft aus wie Sachtextaufgaben und erfassen das Ästhetische kaum. Literarisches Lesen ist also mehr als Informationen finden und braucht eigene Kompetenzen.
+[19] (Folie 10) Welche Fragen zielen nach König (2020) auf die paratextuelle Fiktionswahrnehmung oder auf Prototypen faktualen Erzählens? => „Kann man das auch schon merken, wenn man das Buch in die Hand nimmt?“ „Von wem stammt denn die Geschichte?“ „Wie kann man eine erfundene Geschichte von einer echten unterscheiden?“ | Die Frage nach Mias Papa zielt auf die Fiktion innerhalb der Geschichte (intradiegetisch). Das Lesetempo hat mit Fiktionsverstehen nichts zu tun.
+[20] (Folie 12) Welche Aussagen zu Freudenbergs (2014) „Stolperkompetenz“ sind richtig? => Literatur soll irritieren können. Kinder sollen Irritationsbereitschaft ausbilden. | Freudenberg knüpft an Kunstverständnisse der Abweichung an (Šklovskij, Rosa), nicht an Lesemodelle, und will Irritation gerade nicht glätten.
+[21] (Folie 10) Welche Aussagen zum Fiktionsverstehen nach König (2020) treffen zu? => Die Kinder werden auch gefragt, woran sie etwas gemerkt haben. Intradiegetisch wird zum Beispiel gefragt, ob eine Figur die Geschichte erfunden hat. Paratextuell geht es um Hinweise, die man schon beim Buch selbst findet. | Königs Verfahren ist informell: Gespräche mit Nachfragen zur Fiktion innerhalb der Geschichte, außerhalb davon und am Buch.
+[22] (Folie 10)  => (Aussage falsch) | Sie fragt, ob etwas innerhalb der Geschichte erfunden ist (Folie 10). Ob die ganze Geschichte erfunden ist, fragt die extradiegetische.
+[23] (Folie 12)  => Ostranenie ist ein Konzept von Šklovsky aus 1916. | Der Begriff wird im Kontext von Freudenbergs Stolperkompetenz genannt (Folie 12).
+[24] (Folie 12)  => Resonanzverlangen stammt von Rosa aus 2018. | Auch dieses Konzept wird im Zusammenhang mit Stolperkompetenz erwähnt (Folie 12).
+[25] (Folie 6)  => (Aussage falsch) | Subjektive Beteiligung meint aktive emotionale Einbindung, nicht Passivität (Folie 6).
+[26] (Folie 6)  => (Aussage falsch) | Sie meint dialogische, mündliche Auseinandersetzung (Folie 6).
+[27] (Folie 6)  => (Aussage falsch) | Es beginnt lange davor (Hören, Vorlesen).
+[28] (Folie 10)  => (Aussage falsch) | Sie sind im Textzusammenhang zu erschließen.
+[29] (Folie 7)  => (Aussage falsch) | Erst das Wechselspiel mit aufmerksamer Lektüre macht literarisches Lernen aus.
+[30] (Folie 9)  => Das literarische Gespräch akzeptiert, dass nicht immer ein einheitliches Urteil erreicht wird. | Stimmt: Zur besonderen Gesprächskultur gehört, dass im literarischen Gespräch Deutungen offen nebeneinander stehen dürfen (Spinner, Aspekt 7).
+[31] (Folie 10) Die Frage „Von wem stammt denn die Geschichte?“ zielt auf Wissen rund um das Buch. => Die Frage „Von wem stammt denn die Geschichte?“ zielt auf Wissen rund um das Buch. | Sie gehört bei König zur paratextuellen Fiktionswahrnehmung.
+[32] (Folie 6) Vorstellungen zu entwickeln, spielt nach Spinner für das literarische Verstehen keine Rolle. => (Aussage falsch) | Literarisches Verstehen setzt Vorstellungsbildung voraus.
+[33] (Folie 3) Was ist **literarische Sozialisation**? => Der Erwerb sozial geprägter ästhetischer Praktiken. Er gelingt vielen nicht von selbst, deshalb ist explizites Lernen in der Schule nötig. | 
+[34] (Folie 10) Was fragt man bei der **intradiegetischen** Fiktionswahrnehmung (König, 2020)? => Ob innerhalb der Geschichte etwas erfunden ist, zum Beispiel: Hat Mias Papa die Geschichte von Prima erfunden? | 
+[35] (Folie 6) Warum ist **Vorstellungsbildung** für literarisches Verstehen wichtig (Spinner, 2007)? => Literarisches Verstehen setzt voraus, dass man sich Textinhalte bildhaft vorstellt. | 
+[36] (Folie 6) Was heißt es, sich beim literarischen Lernen auf **ungewohnte Sprache** einzulassen (Spinner, 2007)? => Sich mit fremdartiger oder anspruchsvoller Sprache auseinandersetzen. | 
+[37] (Folie 6) Was meint **subjektive Beteiligung** beim literarischen Lernen (Spinner, 2007)? => Die persönliche, emotionale Einbindung in das literarische Erleben. | 
+[38] (Folie 6) Was meint **psychologisches Erkunden** beim literarischen Lernen (Spinner, 2007)? => Die Psychologie der Figuren und der Lesenden im literarischen Kontext erkunden. | 
+[39] (Folie 6) Was gehört zum Erschließen **symbolischer Bedeutungen** (Spinner, 2007)? => Metaphern, Symbole und indirekte Aussagen im Text deuten. | 
+[40] (Folie 12) Was meint **Ostranenie** bei Šklovsky (1916)? => Verfremdung: Gewohntes soll neu erscheinen. Freudenberg (2014) knüpft daran an. | 
+[41] (Folie 12) Was meint **Resonanzverlangen** bei Rosa (2018)? => Das Verlangen nach emotionaler Resonanz. Freudenberg (2014) knüpft daran an. | 
+[42] (Folie 7) Alteritätserfahrung? => Begegnung mit Ungewohntem im Text (z. B. überraschende Perspektive); zusammen mit Anknüpfungspunkten an eigene Erfahrung wichtig für die Textauswahl. | 
+[43] (Folie 9) Literarisches Gespräch? => Austausch über Leseeindrücke mit Begründungen; Deutungsspielraum, Suchbewegung; selbst ein Ziel (Spinner). | 
+[44] (Folie 6) Welche Verfahren fördern Vorstellungsbildung? => Weiterschreiben, Malen, szenisches Spielen, Vorlesen im Sitzkreis, Antizipationen, Bilderbücher. | 
+[45] (Folie 8) Psychologisches Erkunden: Methoden? => Innerer Monolog, Tagebuch einer Figur, szenisches Spiel, Gespräch über Handlungsmotive. | 

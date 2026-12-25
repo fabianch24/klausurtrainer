@@ -1,0 +1,78 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Soziale Ungleichheit** und **Bildungsungleichheit** definieren; soziale Kategorien (Folie 4–6).
+- **Familiäre Einflussfaktoren**: Kohn (Erziehungsstile nach Schicht), Bourdieu (Kapitalarten), Mittelschicht-Bias, Boudon (primäre und sekundäre Herkunftseffekte) (Folie 23–32).
+- **Schulische Einflussfaktoren**: Lehrererwartungseffekt (Rosenthal), **indirekte institutionelle Diskriminierung** (Folie 36–45).
+
+### Soziale Ungleichheit und Bildungsungleichheit
+**Soziale Kategorie** meint eine Menge von Personen, die ein sozial relevantes Merkmal gemeinsam haben (Folie 4). **Soziale Ungleichheit** liegt vor, wenn Menschen als Zugehörige sozialer Kategorien ungleichen Zugang zu sozialen Positionen haben und diese mit vorteilhaften oder nachteiligen Lebensbedingungen verbunden sind (Folie 5).
+
+:::matrix Grundschema (Folie 6)
+ | Determinanten (Input) | Dimensionen (Output)
+Definition | Merkmale sozialer Kategorien (askriptiv / erworbene) | Arten von Vor- und Nachteilen
+Beispiele | Geschlecht, Herkunft, Beruf | Bildung, Gesundheit, Einkommen
+:::
+
+### Familiäre Einflussfaktoren
+- **Melvin Kohn (1969)**: Schichtspezifische Erziehungswerte (Konformität vs. Selbstbestimmtheit) beeinflussen Erziehungsstile und schulische Leistungen (Folie 23).
+- **Pierre Bourdieu (1983, 1977)**: Kulturelles Kapital existiert in drei Formen (inkorporiert, objektiviert, institutionalisiert) (Folie 25). Es wird in der Familie sozialisiert (Folie 28); die Schule verlangt dieses Kapital im **Mittelschicht-Bias**, ohne es selbst zu vermitteln (Folie 29).
+- **Raymond Boudon (1974)**: Unterscheidet den **primären Herkunftseffekt** (Schulische Leistungen variieren nach Schicht/Hintergrund) vom **sekundären Herkunftseffekt** (Bildungsentscheidungen variieren nach Abwägung von Kosten und Erträgen selbst bei gleicher Leistung) (Folie 31, Folie 32).
+
+:::baum Formen von kulturellem Kapital (Folie 25, Folie 27)
+Kulturelles Kapital nach Bourdieu
+  Inkorporiertes Kapital :: Personengebundenes Wissen, Benehmen, Sprechweise
+  Objektiviertes Kapital :: Kulturelle Güter wie Bücher oder Kunstgegenstände
+  Institutionalisiertes Kapital :: Bildungsabschlüsse und Zertifikate
+:::
+
+### Schulische Einflussfaktoren und Diskriminierung
+Lehrkräfte beeinflussen Leistungen über den **Lehrererwartungseffekt** (Pygmalion-Effekt / Self-fulfilling prophecy) (Folie 36–Folie 38). Erwartungen speisen sich häufig aus Stereotypen (Folie 39–Folie 40).
+
+:::matrix Formen von Diskriminierung (Folie 42, Folie 43, Folie 44)
+ | Institutionalisierung Niedrig | Institutionalisierung Hoch
+Intentionalität Niedrig | Unintendierte individuelle Diskriminierung | Indirekte institutionelle Diskriminierung
+Intentionalität Hoch | Intendierte individuelle Diskriminierung | Direkte institutionelle Diskriminierung
+:::
+
+- **Indirekte institutionelle Diskriminierung**: Entsteht durch eigentlich neutrale Normen, die bei Ungleichen zu Nachteilen führen („gleiche Behandlung von Ungleichen“) (Folie 44, Folie 45).
+
+### Ergänzungen
+- **Bildungsungleichheit** ist ein Spezialfall sozialer Ungleichheit: Die Dimension ist Bildung, z. B. Kompetenzen, Noten, Übergänge, Abschlüsse (Folie 7).
+- **Rosenthal & Jacobson**: Lehrkräften wurde für zufällig gewählte 20 % der Kinder ein großer Fortschritt angekündigt. Nach 8 Monaten stieg deren IQ um 12,2 Punkte, in der Kontrollgruppe um 8,4 (Folie 36–37).
+- **Direkte institutionelle Diskriminierung**: Verfahren behandeln Gruppen verschieden. **Indirekte**: Die Regeln sind für alle gleich, benachteiligen aber bestimmte Gruppen (Folie 44).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 27) Was versteht Pierre Bourdieu unter inkorporiertem kulturellem Kapital? => Personengebundene Fertigkeiten, Verhaltens- und Sprechweisen, die in einem zeitintensiven Verinnerlichungsprozess erworben werden. | Inkorporiertes kulturelles Kapital ist personengebunden und verinnerlicht (z. B. Sprechweise, Benehmen, Wissen). Bücher gehören zum objektivierten Kapital, Abschlüsse zum institutionalisierten Kapital (Folie 25, Folie 27).
+[2] (Folie 36) Wie verlief das klassische Experiment zum Pygmalion-Effekt von Rosenthal und Jacobson (1966, 1971)? => Lehrkräften wurde bei zufällig ausgewählten 20 % der Schulkinder vorab mitgeteilt, dass diese im Schuljahr große Fortschritte machen würden. | Rosenthal und Jacobson gaben den Lehrkräften fiktive Rückmeldungen zu zufällig ausgewählten 20 % der Schülerinnen und Schüler, woraufhin diese nach 8 Monaten einen signifikant höheren IQ-Zuwachs zeigten (Folie 36).
+[3] (Folie 6) Was unterscheidet zugeschriebene (ascribed) von erworbenen (achieved) Determinanten sozialer Ungleichheit nach Solga et al.? => Zugeschriebene Merkmale wie das Geschlecht sind vorgegeben, während erworbene Merkmale wie der Beruf im Lebenslauf erlangt werden. | Zugeschriebene (ascribed) Merkmale sind Geburtseigenschaften wie Geschlecht oder Herkunft; erworbene (achieved) Merkmale umfassen das eigene Bildungsniveau oder den Beruf (Folie 6).
+[4] (Folie 17) Wie hoch ist laut den Daten von 2024 der Anteil von Personen mit Migrationshintergrund bei den 0- bis 2-jährigen Kindern in Frankfurt am Main? => 75,0 % | In Frankfurt am Main hatten 2024 in der Altersgruppe der 0- bis 2-Jährigen genau 75,0 % einen Migrationshintergrund (Folie 17).
+[5] (Folie 10) Wie wird der sozioökonomische Status der Eltern meist definiert? => Durch Bildung, berufliche Stellung und Einkommen | Folie 10: Multidimensionales Bündel von Eigenschaften.
+[6] (Folie 23) Was beschreibt Kohn (1969) in seiner Theorie der schichtspezifischen Sozialisation? => Bildung und berufliche Position der Eltern prägen Wertvorstellungen (Selbstbestimmtheit vs. Konformität), diese prägen Erziehungsstile und damit schulische Leistungen | Folien 22–24: Der Status wird (unbewusst) „vererbt“; es entsteht ein zirkelförmiger Verlauf und Reproduktion sozialer Ungleichheit.
+[7] (Folie 26) Was verbindet laut Bourdieu Klassenlage und Lebensstil? => Der Habitus als Vermittlungsinstanz | Folie 26: Menge und Zusammensetzung des Kapitals → Position im sozialen Raum → Lebensstil; dazwischen der Habitus.
+[8] (Folie 29) Was ist mit dem „Mittelschicht-Bias“ der Schule nach Bourdieu (1977) gemeint? => Die Schule setzt kulturelles Kapital voraus und belohnt es, obwohl sie es nicht vermittelt; das verfestigt bestehende Ungleichheit | Mittelschicht-Bias: Die Schule verlangt kulturelles Kapital, das sie selbst nicht vermittelt, und belohnt es. So bleibt Ungleichheit bestehen (Folie 29).
+[9] (Folie 37) Was zeigte das Experiment von Rosenthal und Jacobson (1966)? => Schüler:innen, bei denen Lehrkräfte fiktiv einen Leistungsschub erwarteten, hatten einen größeren IQ-Zuwachs (12,2 vs. 8,4) | Folien 36–38: Selbsterfüllende Prophezeiung: Erwartung → Verhalten der Lehrkraft → Leistung.
+[10] (Folie 43) Was kennzeichnet individuelle Diskriminierung laut Vorlesung? => Ungleichbehandlung aufgrund askriptiver Merkmale durch einzelne Personen; sie muss nicht beabsichtigt sein | Folie 43: z. B. Lehrererwartungseffekte, meist unabsichtlich.
+[11] (Folie 40) Was ist ein Stereotyp laut Pendry (2014)? => Eine kognitive Struktur mit Wissen, Überzeugungen und Erwartungen über eine soziale Gruppe | Folie 40: Stereotype können Wahrnehmung beeinflussen und automatisch, unbewusst wirken.
+[12] (Folie 16) Wie ist Einwanderungsgeschichte laut Statistischem Bundesamt definiert? => Selbst oder beide Elternteile sind seit 1950 in das heutige Gebiet Deutschlands eingewandert | Einwanderungsgeschichte hat, wer selbst oder dessen beide Elternteile seit 1950 nach Deutschland eingewandert ist. Ein Großelternteil, nur ein Elternteil oder die Familiensprache reichen nicht (Folie 16).
+[13] (Folie 10)  => Der sozioökonomische Status von Eltern wird üblicherweise über die drei Komponenten Bildung, berufliche Stellung und Einkommen definiert. | Der sozioökonomische Status ist multidimensional und stützt sich primär auf Bildung, Beruf und Einkommen der Eltern (Folie 10).
+[14] (Folie 13)  => (Aussage falsch) | Im Jahr 2023 lag der Anteil der Frauen an den Personen mit allgemeiner Hochschulreife aus allgemeinbildenden Schulen bei 54,6 % und damit höher als der der Männer (45,4 %) (Folie 13).
+[15] (Folie 14)  => Der Anteil von Frauen an den Abschlussprüfungen im Lehramt Primarbereich ist mit über 80 % deutlich höher als der von Männern. | Laut Statistischem Bundesamt lag der Frauenanteil bei den Abschlussprüfungen im Lehramt Primarbereich 2023 bei 86,2 % (Folie 14).
+[16] (Folie 28)  => (Aussage falsch) | Nach Bourdieu kann sich die Transmission von kulturellem Kapital völlig unbewusst und ohne gezielte Maßnahmen im Zuge der familiären Sozialisation vollziehen (Folie 28).
+[17] (Folie 37)  => Im Experiment von Rosenthal und Jacobson (1966) erzielte die Experimentalgruppe mit positiven Erwartungen der Lehrkräfte einen höheren IQ-Zuwachs als die Kontrollgruppe. | Die Experimentalgruppe erzielte einen durchschnittlichen Zuwachs im IQ-Test von 12,2 Punkten im Vergleich zu 8,4 Punkten in der Kontrollgruppe (Folie 37).
+[18] (Folie 40)  => (Aussage falsch) | Stereotype können automatisch aktiviert werden, unbewusst wirken und die Informationsverarbeitung sowie Wahrnehmung verzerrt beeinflussen (Folie 40).
+[19] (Folie 49)  => Auf der Mikroebene der Entstehung von Bildungsungleichheiten spielen schichtspezifische Erziehungswerte und Lehrererwartungseffekte eine zentrale Rolle. | Die Mikroebene betrifft das Handeln einzelner Individuen wie Eltern, Schülerinnen, Schüler und Lehrkräfte (Folie 49).
+[20] (Folie 28)  => Kulturelles Kapital wird laut Bourdieu oft unbewusst in der Familie weitergegeben. | Stimmt: Nach Bourdieu wird kulturelles Kapital in der Familie oft ganz unbewusst weitergegeben (Folie 28).
+[21] (Folie 43)  => (Aussage falsch) | Sie muss nicht beabsichtigt sein (Folie 43).
+[22] (Folie 26)  => Der Habitus vermittelt zwischen Klassenlage und Lebensstil. | Stimmt: Der Habitus vermittelt zwischen Klassenlage und Lebensstil (Folie 26).
+[23] (Folie 10) Woraus setzt sich der sozioökonomische Status der Eltern meist zusammen? => Aus Bildung, beruflicher Stellung und Einkommen der Eltern. Sozioökonomischer Status. | 
+[24] (Folie 16) Was bedeutet Einwanderungsgeschichte nach der Definition des Statistischen Bundesamtes? => Alle Personen, die selbst oder deren beide Elternteile seit 1950 nach Deutschland zugewandert sind. Einwanderungsgeschichte. | 
+[25] (Folie 23) Welche Erziehungswerte unterscheiden sich nach Melvin Kohn je nach Schicht? => Konformität gegenüber Selbstbestimmtheit. Schichtspezifische Wertvorstellungen. | 
+[26] (Folie 25) Welche drei Kapitalformen unterscheidet Pierre Bourdieu? => Ökonomisches, kulturelles und soziales Kapital. Kapitelsorten. | 
+[27] (Folie 27) Was kennzeichnet inkorporiertes kulturelles Kapital? => Es ist personengebunden und erfordert einen zeitintensiven Verinnerlichungsprozess. Inkorporiertes kulturelles Kapital. | 
+[28] (Folie 29) Was beschreibt der Mittelschicht-Bias der Schule nach Bourdieu? => Dass das Schulsystem kulturelles Kapital bei allen voraussetzt und belohnt, das es selbst nicht vermittelt. Mittelschicht-Bias. | 
+[29] (Folie 36–37) Was zeigte das Experiment von Rosenthal und Jacobson (1966, 1971)? => Fiktive positive Leistungserwartungen von Lehrkräften führten zu einem höheren IQ-Zuwachs bei den betroffenen Grundschulkindern. Rosenthal-Effekt. | 
+[30] (Folie 40) Was ist ein Stereotyp nach Pendry (2014)? => Eine kognitive Struktur, die Wissen, Überzeugungen und Erwartungen über eine soziale Gruppe enthält. Stereotyp. | 
+[31] (Folie 6) Ascribed vs. achieved? => Zugeschrieben (Geschlecht, Klasse der Eltern) vs. erworben (Bildungsniveau, Beruf). | 
+[32] (Folie 23) Kohn: Wertvorstellungen? => Selbstbestimmtheit vs. Konformität, abhängig von Bildung und beruflicher Position der Eltern. | 
+[33] (Folie 23) In welcher Reihenfolge verläuft das Modell der schichtspezifischen Sozialisation nach Melvin Kohn (1969)? => Bildung und berufliche Position der Eltern Ausprägung von Wertvorstellungen Entwicklung von Erziehungswerten und Erziehungsstilen Einfluss auf die schulischen Leistungen des Kindes | Nach Kohn führt die berufliche Position zu Wertvorstellungen (Konformität vs. Selbstbestimmtheit), diese prägen die Erziehungsstile und wirken sich letztlich auf die schulischen Leistungen aus (Folie 23).
+[34] (Folie 38) Wie verläuft die Wirkungskette eines Lehrererwartungseffekts (Self-fulfilling prophecy) in der Schule? => Formierung von Erwartungen der Lehrkräfte an die Leistung von Schülerinnen und Schülern Veränderung des Verhaltens der Lehrkräfte gegenüber den Schülerinnen und Schülern Anpassung der tatsächlichen Leistung der Schülerinnen und Schüler | Die Erwartungen der Lehrkräfte schlagen sich in ihrem konkreten Unterrichtsverhalten nieder, was wiederum die schulische Leistung der Kinder beeinflusst (Folie 38).

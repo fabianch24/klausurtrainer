@@ -1,0 +1,94 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Klassenführung** definieren und als Tiefenmerkmal erklären (Folie 10, Folie 17).
+- **Komponenten**: Steuerung des Unterrichtsflusses, Interaktionsordnung, Konflikte (Folie 18).
+- Die **Merkmale nach Kounin** an Beispielen erkennen (Folie 21–27).
+- **Regeln und Routinen** (Folie 30–34), **Störungen, Prävention und Intervention** (Folie 39–44).
+- **Forschungsbefunde** und Erlernbarkeit (Folie 49–55).
+
+### Was ist Klassenführung?
+„Alle Handlungen und Strategien, die dazu dienen, **Ordnungsstrukturen** im Klassenzimmer herzustellen und aufrechtzuerhalten, um **Lernzeit zu maximieren**“ (Kunter & Trautwein 2026, Folie 17). Sie ist neben kognitiver Aktivierung und konstruktiver Unterstützung ein Tiefenmerkmal (Folie 10).
+- **Time on Task** (Zeit, in der sich Lernende mit dem Stoff beschäftigen) ist der wichtigste Prädiktor für Lernerfolg. Ihr Anteil schwankt stark zwischen Klassen und Lehrkräften (Folie 16).
+
+:::baum Komponenten der Klassenführung (Folie 18)
+Klassenführung
+  Steuerung des Unterrichtsflusses :: Planung, Strukturierung, Monitoring, Aktivierung
+  Etablierung einer Interaktionsordnung :: Regeln, Routinen, Rituale, Arbeitsbündnis
+  Bearbeitung von Konflikten :: Problem benennen, Konflikt lösen
+:::
+
+### Kounins Merkmale (Folie 20–26)
+Kounin untersuchte, wie man viel Lernverhalten und wenig Störungen erreicht (Folie 20).
+- **Disziplinierung**: später als weniger wichtig erwiesen (Folie 21).
+- **Allgegenwärtigkeit** („Withitness“, Augen im Hinterkopf) und **Überlappung** (mehrere Dinge gleichzeitig regeln) (Folie 22).
+- **Reibungslosigkeit und Schwung**: wenige Unterbrechungen, keine thematischen oder organisatorischen Brüche. Negativbeispiel: beim Austeilen und Ermahnen den Faden verlieren (Folie 23–24).
+- **Gruppenmobilisierung**: die ganze Gruppe bleibt aktiv, z. B. Pause vor dem Aufrufen oder offen lassen, wer drankommt (Folie 25).
+- **Abwechslung und Herausforderung**: anregende Aktivitäten, Bedeutsamkeit, kognitive Herausforderung (Folie 26).
+
+**Kernaussage:** Prävention ist wichtiger als die Reaktion auf Störungen. Schüler sollen **vorher** wissen, welches Verhalten erwünscht ist (Folie 27).
+
+### Interaktionsordnung, Regeln und Anfang
+- **Interaktionsordnungen**: Interaktionen zwischen Lernenden, Lerngegenstand und Lehrperson, die nach Regeln ablaufen (Folie 30).
+- **Regeln**: konkrete Verhaltensanforderungen (*Wir akzeptieren das Eigentum anderer*). **Routinen**: wiederkehrende Abläufe (Morgenkreis, Beginn der Gruppenarbeit). Regeln gemeinsam erarbeiten und sichtbar halten (Folie 31).
+- **Die ersten Tage** entscheiden über das Schuljahr: vorbereitet sein, Regeln früh einführen, konsequent sein (Folie 34).
+
+### Unterrichtsfluss lenken (Folie 37–38)
+Vorausschau und Advance Organizer, Ziele nennen, Phasen kennzeichnen, klare Signale für Übergänge. Aufmerksamkeit lenken: Name erst nach der Frage, Meldekette, Losverfahren, Handzeichen.
+
+### Störungen
+- **Definition** (Lohmann 2007): Ereignisse, die den Lehr-Lern-Prozess beeinträchtigen, unterbrechen oder unmöglich machen. Sie entstehen im Zusammenwirken von Lehrkraft und Schülern, nicht allein beim Schüler (Folie 39).
+- **Primärer Handlungsvektor**: die geplante Unterrichtsaktivität. **Sekundäre**: eigene, konkurrierende Aktivitäten der Schüler (Schwätzen, Tagträumen). Ziel: den primären stabilisieren (Folie 41).
+- **Grundsatz**: Die Reaktion darf nie mehr stören als die Störung selbst (Folie 42).
+
+:::kette Stufen der Intervention (Folie 42)
+Beiläufig :: nonverbal, Präsenz zeigen
+-> wenn das nicht reicht
+Direkt und knapp :: kurze Ermahnung, wenig Zeitverlust
+-> wenn das nicht reicht
+Ausdrücklich :: klare Grenze ziehen
+:::
+
+- **Weitere Maßnahmen** (Folie 44): Lob und Tadel, Tokenpläne, direkte negative Konsequenzen (Umsetzen, Zusatzaufgabe), Gruppenkonsequenzen, Eltern einbeziehen.
+- **Konflikte** (verschiedene Werte und Interessen) außerhalb des Unterrichtsflusses lösen: Problem benennen, alle Sichtweisen hören, Lösung oder Kompromiss (Folie 45).
+- **Beziehung**: wertschätzend, aber asymmetrisch. Autorität braucht **Dominanz** (klare Erwartungen, Regeln umsetzen) und **Kooperation** (Interesse, Positives anerkennen, Klassenklima) (Folie 46–47).
+
+### Forschung und Lernbarkeit
+- Metaanalysen bestätigen: Klassenführung wirkt auf die Leistung (Hattie 2023; Seidel & Shavelson 2007; Wang et al. 1993; Koerpershoek et al. 2026), auch auf die Motivation. Klarheit und Strukturierung gehen mit weniger Störungen einher (Folie 49).
+- **Klassenführung kann man lernen** (Folie 51). **COMP** (Evertson): Workshops mit sieben Themen: Klassenraum organisieren, Regeln und Prozeduren, Bewertung, Konsequenzen, Planung, Engagement, Schuljahresanfang (Folie 53–54).
+- Effekte von Trainings (KODEK, COMP): Lehrkräfte fühlen sich sicherer und nutzen mehr Strategien; Klassen sind motivierter, stören weniger und lernen mehr (Folie 55).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 22) Was unterscheidet Allgegenwart von Überlappung? => Allgegenwart bedeutet, alles im Blick zu haben; Überlappung bezeichnet die gleichzeitige Aufmerksamkeit für mehrere Bereiche. | Folien 22 beschreiben beide Begriffe klar. Die falschen Antworten vermischen andere Konzepte.
+[2] (Folie 31) Welcher Unterschied besteht zwischen einer Regel und einer Routine? => Regeln sind konkrete Verhaltensanforderungen, Routinen wiederkehrende Verhaltensmuster. | Definitionen aus Folie 31. Die falschen Optionen verwechseln Zuständigkeiten und Formate.
+[3] (Folie 42) Frau Müller bemerkt, dass in ihrer 3. Klasse häufig Gespräche neben dem Unterricht stattfinden. Welcher Interventionsstil nach Wettstein & Scherzinger (2018) ist am geeignetsten, wenn sie die Störung schnell beenden möchte? => Direkte knappe Intervention | Direkte knappe Interventionen sind laut Folie 42 für schnelle, kurze Ermahnungen gedacht. Beiläufige sind zu subtil, ausdrückliche zu stark, und die anderen Optionen verzögern die Reaktion.
+[4] (Folie 16) Was versteht man unter 'Time on Task'? => Zeit, in der Lernende aktiv am Lernstoff arbeiten. | Definition aus Folie 16. Andere Optionen beschreiben andere Zeitbegriffe.
+[5] (Folie 18) Welches der folgenden Elemente ist KEIN Bestandteil der Komponenten der Klassenführung nach Ophardt & Thiel (2022)? => Technologieeinsatz | Die Auflistungen (Folie 18, 29, 36) enthalten Planung, Störungen, Regeln, Arbeitsbündnis, aber keinen expliziten Punkt zu Technologie.
+[6] (Folie 53–55) Welches Programm richtet sich an Lehrkräfte zur Professionalisierung von Klassenführung? => Classroom Organization Management Program (COMP) | COMP wird auf den Folien 53-55 beschrieben. Die anderen Programme gehören nicht zum Thema Klassenführung.
+[7] (Folie 22) Was versteht man unter „Withitness“? => Allgegenwärtigkeit: die Lehrkraft hat „Augen im Hinterkopf“ und bemerkt, was in der Klasse geschieht | Folie 22. Überlappung = sich um mehrere Bereiche gleichzeitig kümmern.
+[8] (Folie 25) Was bedeutet Gruppenmobilisierung? => Die Lerngruppe als Ganzes bleibt im Fokus, alle sind aktiviert und erhalten Aufmerksamkeit (z. B. Spannung vor dem Aufrufen) | Gruppenmobilisierung (Kounin) heißt: Auch wenn eine Person dran ist, bleiben alle beteiligt, etwa weil niemand weiß, wer als Nächstes aufgerufen wird. Mit Gruppenarbeit oder Bewegung hat der Begriff nichts zu tun (Folie 25).
+[9] (Folie 27) Was war Kounins zentrale Erkenntnis für den Umgang mit Störungen? => Prävention und proaktive Steuerung sind wichtiger als die Reaktion auf Störungen | Kounins Punkt: Vorbeugen ist wichtiger als Reagieren. Die Kinder sollen schon vorher wissen, was erwünscht ist. Strafen oder Ignorieren sind Reaktionen und damit nicht der Kern (Folie 27).
+[10] (Folie 30) Was beschreiben Interaktionsordnungen? => Interaktionen zwischen Lernenden, Gegenstand und Lehrperson, die nach bestimmten Regeln ablaufen und den Rahmen für erwünschtes Verhalten bieten | Interaktionsordnungen sind Regeln dafür, wie Lernende, Gegenstand und Lehrperson miteinander umgehen. Sie sind weder Sitzordnung noch Notenrangfolge, Behördenvorgabe oder Phasenplan (Folie 30).
+[11] (Folie 38) Welche Maßnahme dient der Aufmerksamkeitslenkung? => Fragen an die ganze Klasse stellen und Namen erst nach der Frage nennen | Erst die Frage an alle, dann der Name: So müssen alle mitdenken. Nennt man den Namen zuerst oder geht der Reihe nach, können die anderen abschalten (Folie 38).
+[12] (Folie 45) Was gilt für Konflikte im Unterricht? => Es treffen unterschiedliche Werte und Interessen aufeinander; man tritt aus dem Interaktionsfluss heraus und löst sie außerhalb des Unterrichts | Konflikte sind aufeinandertreffende Werte und Interessen, kein Beweis für schlechte Klassenführung oder ein Normverstoß. Man klärt sie außerhalb des laufenden Unterrichts: Problem benennen, alle Sichtweisen hören, Lösung finden (Folie 45).
+[13] (Folie 53) Was ist die Grundidee des COMP-Programms? => Mehrtägige Workshops für Lehrkräfte mit Theorie, Techniken und Übungen; sieben Kernthemen (Raum, Regeln, Bewertung, Schülerverhalten …) | Folien 53–55: Positive Effekte: Lehrkräfte fühlen sich sicherer, setzen mehr Strategien ein, Klassen zeigen mehr Motivation.
+[14] (Folie 22)  => Allgegenwart bedeutet, dass die Lehrkraft jederzeit die gesamte Klasse im Blick hat. | Folien 22 definieren Allgegenwart als „Withitness“, also das ständige Beobachten aller Schüler*innen.
+[15] (Folie 22)  => (Aussage falsch) | Überlappung bezeichnet die Fähigkeit, mehrere Bereiche gleichzeitig zu beobachten, nicht dasselbe wie Allgegenwart (Folie 22).
+[16] (Folie 23)  => (Aussage falsch) | Reibungslosigkeit meint einen fließenden Unterricht, nicht das Fehlen von Pausen (Folie 23-24).
+[17] (Folie 25)  => Gruppenmobilisierung fokussiert darauf, die gesamte Lerngruppe zu aktivieren. | Definition aus Folie 25: Fokus auf die Gesamtheit der Lernenden.
+[18] (Folie 26)  => Abwechslung und Herausforderung sollen Überdruss im Unterricht verhindern. | Folien 26 beschreiben, dass abwechslungsreiche, herausfordernde Aufgaben Überdruss vermeiden.
+[19] (Folie 16)  => (Aussage falsch) | Folien 16 betonen, dass Time on Task ein wichtiger Prädiktor ist.
+[20] (Folie 54)  => Das COMP-Programm besteht aus sieben Kernthemen, darunter Organisation des Klassenraums und Bewertungssysteme. | Stimmt: COMP hat sieben Kernthemen, unter anderem Klassenzimmer organisieren, Regeln und Abläufe, Bewertungssysteme und den Schuljahresanfang planen (Folie 54).
+[21] (Folie 21)  => Kounins Merkmal 'Disziplinierung' wurde in späteren Studien als unwichtig befunden. | Hinweis auf Folie 21, dass Disziplinierung in Folgestudien weniger relevant war.
+[22] (Folie 46)  => Die Lehrkraft-Schüler:innen-Beziehung ist asymmetrisch, die Lehrkraft trägt besondere Verantwortung. | Stimmt: Die Beziehung ist respektvoll, aber nicht auf Augenhöhe: Die Lehrkraft verantwortet Anleitung, Lernen und Wohlergehen (Folie 46).
+[23] (Folie 44)  => Tokenpläne sind Systeme, in denen Punkte gesammelt und später gegen Belohnungen getauscht werden. | Stimmt: Beim Tokenplan sammelt man Punkte, die später gegen Belohnungen oder Privilegien getauscht werden (Folie 44).
+[24] (Folie 17) Was ist **Klassenführung**? => Alle Handlungen und Strategien, die Ordnungsstrukturen im Klassenzimmer herstellen und erhalten, um die Lernzeit zu maximieren (Helmke, 2012). | 
+[25] (Folie 31) Was ist eine **Routine** im Unterricht? => Ein wiederkehrendes Verhaltensmuster in bestimmten Situationen. | 
+[26] (Folie 42) Was ist eine **ausdrückliche Intervention** bei Unterrichtsstörungen? => Eine klare Grenzziehung, wenn leichtere Maßnahmen nicht gewirkt haben. | 
+[27] (Folie 18) Was meint **Monitoring** als Komponente der Klassenführung? => Die Lehrkraft beobachtet das Lernverhalten fortlaufend und passt den Unterricht an. | 
+[28] (Folie 22) Was bedeutet **Überlappung** in der Klassenführung nach Kounin? => Sich um mehrere Bereiche im Klassenzimmer gleichzeitig kümmern können. | 
+[29] (Folie 23) Was bedeutet **Reibungslosigkeit** in der Klassenführung nach Kounin? => Der Unterricht läuft flüssig, ohne Unterbrechungen. | 
+[30] (Folie 25) Was bedeutet **Gruppenmobilisierung** in der Klassenführung nach Kounin? => Die ganze Lerngruppe wird aktiviert, alle bekommen Aufmerksamkeit. | 
+[31] (Folie 26) Was bedeutet **Abwechslung und Herausforderung** in der Klassenführung nach Kounin? => Abwechslungsreiche, anspruchsvolle Lernaktivitäten, damit kein Überdruss entsteht. | 
+[32] (Folie 53–55) Was ist das **COMP-Programm** (Classroom Organization Management Program)? => Mehrtägige Workshops, in denen Lehrkräfte ihre Klassenführung professionalisieren. | 
+[33] (Folie 31) Regel vs. Routine? => Regel: konkrete Verhaltensanforderung/Vereinbarung. Routine: wiederkehrende Verhaltensweise in bestimmten Situationen. | 
+[34] (Folie 48) PAUER-Haus? => Modell der Klassenführung: Präsenz, Aktivierung, Unterrichtsfluss, Empathie, Regeln (Kiel et al., 2013). | 

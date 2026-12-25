@@ -1,0 +1,82 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Wartezeit** nach Fragen: weniger als 3 Sekunden ist üblich, mehr bringt bessere Beteiligung und Antworten (Folie 18–20).
+- Die **drei Sichtweisen auf Lernen** unterscheiden: Black Box (klassisch/operant), Piaget (Aufbau), Wygotski (im Austausch) (Folie 24–56).
+- **Piaget**: Assimilation und Akkommodation, kognitive Umstrukturierung an Beispielen erkennen (Folie 28–35).
+- **Wygotski**: Zone der proximalen Entwicklung, Internalisation, **Scaffolding** und **Fading** (Folie 40–47).
+- Die **vier Prinzipien** konstruktivistischer Lerntheorien für den Unterricht (Folie 49–54).
+
+### Abruf braucht Zeit
+- Die typische **Wartezeit** nach Lehrerfragen beträgt meistens **weniger als 3 Sekunden** (Folie 18).
+- Längere Wartezeit (Cazden, 2001; Folie 20): **mehr Beteiligung**, **bessere Antworten**, **komplexere Lehrerfragen**, **mehr Flexibilität** im Unterricht. Die Kinder brauchen Zeit, um zu verarbeiten und an Vorwissen anzuknüpfen.
+
+### Drei Sichtweisen auf Lernen
+:::vergleich Lerntheorien im Überblick (Folie 24–26, Folie 56)
+# Behaviorismus
+- nur beobachtbares Verhalten, das Innere ist eine **Black Box**
+- **klassisch** (Pawlow, 1927): Reiz wird mit Reaktion gekoppelt
+- **operant** (Skinner, 1954): Verstärkung und Bestrafung
+# Kognitiver Konstruktivismus
+- Grundlage: **Piaget**
+- Lernen als individueller **Aufbau** von Wissen
+- Fokus: wie Wissen aufgebaut wird
+# Soziokonstruktivismus
+- Grundlage: **Wygotski**
+- Lernen geschieht fast immer **im Austausch** mit anderen
+- Fokus: Lernen durch soziale Interaktion
+:::
+
+- Beispiele (Folie 24): Angst beim Betreten des Schulgebäudes (klassisch), Lob für richtige Antworten oder strenger Blick bei Stören (operant).
+- Konstruktivismus: Menschen haben **keinen direkten Zugriff auf eine objektive Wirklichkeit**. Wahrnehmung und Wissen sind individuelle Konstruktionen (Folie 25).
+
+### Piaget: Lernen durch Adaptation
+:::baum Wie Schemata sich anpassen (Folie 28, Folie 34; Siegler et al., 2021)
+Adaptation
+  Assimilation :: Neues so deuten, dass es zu vorhandenen Konzepten passt
+  Akkommodation :: vorhandene Wissensstrukturen an neue Erfahrungen anpassen
+  Äquilibration :: beides ausbalancieren, damit stabile Strukturen entstehen
+:::
+- Im Bilderbuch „Fisch ist Fisch“ (Lionni, 1972) stellt sich der Fisch alles, wovon der Frosch erzählt, als Fisch vor (Folie 30–33).
+- **Kognitive Umstrukturierung**: Ein Reiskorn wiegt für Vorschulkinder „nichts“, erst ab etwa 12 Jahren „ein bisschen“ (Carey, 1991). Ähnlich: mentale Modelle der Erde (Vosniadou & Brewer, 1992) (Folie 35–36).
+
+### Wygotski: Lernen im Austausch
+- Lernen ist Aneignung der **„Werkzeuge“ des Denkens** (Sprache, Mathematik, Zeichen). Höhere geistige Funktionen treten zuerst **interpersonal** auf und werden durch **Internalisation** intrapersonal (Folie 41).
+- Lernen auf drei Ebenen: individuell, interpersonell, gemeinschaftlich (Rogoff, 1991; Folie 40).
+
+:::stufen Zone der proximalen Entwicklung (Folie 42)
+Kann das Kind allein :: ohne Hilfe
+Zone der proximalen Entwicklung :: schafft es mit optimaler Unterstützung
+Noch außer Reichweite :: auch mit Hilfe nicht
+:::
+
+- **Scaffolding** (Folie 45): gemeinsames Verständnis der Aufgabe herstellen, ständig diagnostizieren, abgestimmt strukturieren, Unterstützung langsam ausblenden (**Fading**).
+- **Adaptive Lernunterstützung** nach Krammer (2010; Folie 46): **emotional** (Motivation, Frustration), **prozedural** (Lösungsprozess strukturieren, fokussieren), **inhaltlich** (Hinweise auf wichtige Merkmale, Lösungsschritte zeigen).
+- Funktionen (Kempert et al., 2019; Folie 47–48): **kognitiv** (Vorwissen aktivieren, Fragen, Vergleichen, Transfer) und **sprachlich** (Modellieren, implizite Korrektur, Elaboration, Feedback, offene Fragen).
+
+### Vier Prinzipien für den Unterricht (Folie 49–54)
+1. Wissen wird **aktiv aufgebaut**: Neues wird vor dem Hintergrund von Vorwissen und **Präkonzepten** gedeutet (Schiff aus Eisen, Hardy et al., 2006).
+2. **Soziale Interaktion** ist ein Hilfsmittel: Wissen ist geteiltes Wissen (Resnick, 1991), Produkt gemeinsamer Interaktion (Sfard, 1998).
+3. Lernen ist **selbstgesteuert**: Lernende entscheiden über ihren Aufwand.
+4. **Authentische, herausfordernde Probleme** motivieren und aktivieren Vorwissen.
+
+### Weitere Folieninhalte
+- **Phasen der Informationsverarbeitung:** Selektion, Konstruktion und Integration, Abruf. Weg: Reizaufnahme, sensorisches Gedächtnis, Arbeitsgedächtnis (Aufmerksamkeit), Langzeitgedächtnis (Folie 16).
+- **Langzeitgedächtnis:** deklarativ (semantisch und episodisch) und nicht-deklarativ (prozedural und perzeptuell). Lernen lässt sich mit Lern- und Gedächtnisstrategien steuern (Metakognition) (Folie 21).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 24) Leon hat in der ersten Klasse mehrfach Ärger erlebt. Inzwischen bekommt er schon beim Betreten des Schulgebäudes Bauchweh vor Angst. Welche Lerntheorie erklärt das am besten? => Klassische Konditionierung | Das Schulgebäude ist mit dem Erleben von Angst gekoppelt worden. Das ist das Beispiel der Vorlesung für klassische Konditionierung (Pawlow).
+[2] (Folie 24) Eine Lehrerin lobt Emma jedes Mal sofort, wenn sie sich meldet, statt hineinzurufen. Emma meldet sich daraufhin häufiger. Welches Lernprinzip zeigt sich? => Operante Konditionierung durch Verstärkung | Erwünschtes Verhalten wird durch die Folge (Lob) bekräftigt und tritt häufiger auf. Das ist operante Konditionierung (Skinner).
+[3] (Folie 42) Lukas kann einfache Textaufgaben allein lösen. Zweischrittige schafft er nur, wenn seine Lehrerin gezielt nachfragt, Dreischrittige auch dann nicht. Wo liegen die zweischrittigen Aufgaben? => In seiner Zone der proximalen Entwicklung | Die Zone der proximalen Entwicklung liegt zwischen dem, was das Kind allein kann, und dem, was es mit optimaler Unterstützung schafft.
+[4] (Folie 49–52) Eine Klasse untersucht in Gruppen, warum ein schweres Eisenschiff schwimmt. Die Kinder vergleichen ihre Vermutungen und korrigieren sie gemeinsam. Welche Aussage passt zur soziokonstruktivistischen Sicht? => In der Interaktion werden Konzepte aufgebaut, präzisiert und korrigiert. | Soziale Interaktion ist ein Hilfsmittel, um Verständnis aufzubauen: Wissen ist Produkt gemeinsamer Interaktion (Sfard, 1998).
+[5] (Folie 35) Vorschulkinder sagen, ein Reiskorn wiege nichts. Erst ab etwa 12 Jahren sagen Kinder, es wiege ein bisschen (Carey, 1991). Wie erklärt die Vorlesung diese Veränderung? => Durch kognitive Umstrukturierung infolge von Wissenserwerb und Vernetzung | Durch Wissenserwerb und Vernetzung mit weiteren Begriffen strukturiert sich das Verständnis um.
+[6] (Folie 18)  => Lehrkräfte warten nach einer Frage meistens weniger als drei Sekunden. | Das zeigen mehrere empirische Studien (Borich, Cazden, Lipowsky).
+[7] (Folie 24)  => Lob für eine richtige Antwort ist ein Beispiel für operante Konditionierung. | Erwünschtes Verhalten wird bekräftigt (Skinner).
+[8] (Folie 24)  => Wenn ein Kind beim Betreten der Schule Angst empfindet, kann das durch klassische Konditionierung entstanden sein. | Das ist das Beispiel der Vorlesung: Das Gebäude ist mit dem Erleben von Angst gekoppelt.
+[9] (Folie 42)  => Entwicklung findet am wahrscheinlichsten statt, wenn das Denken eines Kindes auf geringfügig höherem Niveau unterstützt wird. | So beschreibt die Vorlesung die Zone der proximalen Entwicklung.
+[10] (Folie 45)  => (Aussage falsch) | Ein Element ist gerade das langsame Ausblenden der Unterstützung (Fading).
+[11] (Folie 50)  => (Aussage falsch) | Neues wird vor dem Hintergrund unterschiedlicher Erfahrungen gedeutet. Deshalb laufen Lernprozesse interindividuell unterschiedlich ab.
+[12] (Folie 53)  => Die Selbststeuerung des Lernens hängt mit der Anwendung kognitiver und metakognitiver Strategien zusammen. | Sie ist interindividuell unterschiedlich und hängt mit diesen Strategien zusammen.
+[13] (Folie 29) Was ist ein **Konzept** (Siegler et al., 2021)? => Eine allgemeine Vorstellung, mit der man ähnliche Gegenstände, Ereignisse oder Sachverhalte zu Klassen zusammenfasst. | 
+[14] (Folie 50–51) Was sind **Präkonzepte**? => Vorwissen und Vorstellungen, vor deren Hintergrund Neues gedeutet wird. Sie können mehr oder weniger anschlussfähig und korrekt sein (z. B. Erklärungen, warum ein Eisenschiff schwimmt). | 
+[15] (Folie 46) Was tut die Lehrkraft beim Scaffolding auf der **emotionalen** Ebene (Krammer, 2010)? => Sie weckt und hält die Motivation und hilft bei Frustration. | 
+[16] (Folie 46) Was tut die Lehrkraft beim Scaffolding auf der **inhaltlichen** Ebene (Krammer, 2010)? => Sie weist auf lösungsrelevante Merkmale hin und zeigt Lösungsschritte. | 

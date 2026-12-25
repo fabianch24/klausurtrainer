@@ -1,0 +1,94 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Sätze im topologischen Feldermodell analysieren**: Vorfeld, linke Satzklammer (LSK), Mittelfeld, rechte Satzklammer (RSK), Nachfeld (Folie 49–61).
+- **Drach’sche Regeln**: Welche Wortstellung liegt zugrunde, und wie entsteht daraus der Satz? (Folie 63–65)
+- **Qualitative Valenz**: Kasus und thematische Rollen (Folie 13–23).
+- **Satzfunktionen und Satzarten**: Subjekt, Objekt, Attribut, Adverb; Parataxe, Hypotaxe, Matrixsatz (Folie 26–33).
+
+### Das topologische Feldermodell
+- **Satzklammer**: Die Teile des Verbalkomplexes klammern den Satz ein (Folie 45). Präfixe und infinite Formen können getrennt vom finiten Verb stehen (Folie 43).
+- **LSK**: finites Verb **oder** nebensatzeinleitende Konjunktion (dass, weil, ob, wenn, als …), nie beides (Folie 57, Folie 59, Folie 61).
+- **RSK**: Infinitiv, Partizip, abtrennbare Partikel **oder**, im Nebensatz, das finite Verb (Folie 49, Folie 59, Folie 61). Auch ein ganzer Verbalkomplex kann dort stehen (*gesehen haben wird*, Folie 59).
+- **Vorfeld**: vor der LSK. Im Aussagesatz steht dort genau **eine** (beliebig lange) Konstituente, deshalb Verbzweitstellung, V2 (Folie 40, Folie 45, Folie 51).
+- **Mittelfeld**: zwischen LSK und RSK. **Nachfeld**: nach der RSK, vor allem Nebensätze (Folie 55, Folie 61).
+
+**Beispielanalysen (Folie 50–59)**
+VF = Vorfeld, MF = Mittelfeld, NF = Nachfeld. Nicht genannte Felder sind leer.
+
+- **Aussagesatz:** VF *Frau Schulz* · LSK *wird* · MF *im Sommer nach Florenz* · RSK *abreisen*
+- **Aussagesatz:** VF *Im Sommer* · LSK *reist* · MF *Frau Schulz nach Florenz* · RSK *ab*
+- **Aussagesatz:** VF *Nach Florenz abreisen* · LSK *wird* · MF *Frau Schulz im Sommer*
+- **Entscheidungsfrage:** LSK *Ist* · MF *Frau Schulz nach Florenz* · RSK *abgereist*
+- **Imperativ:** LSK *Pack* · MF *die Badehose* · RSK *ein*
+- **Imperativ mit Vorfeld:** VF *Wenn du es dir leisten kannst* · LSK *fahr* · MF *nach Florenz*
+- **Nebensatz:** LSK *dass* · MF *Peter ein Buch* · RSK *gekauft hat*
+- **Mit Nachfeld:** VF *Marianne* · LSK *hat* · MF *gestern* · RSK *behauptet* · NF *dass Peter ein Buch gekauft hat*
+
+**So gehst du vor** (aus den Regeln oben abgeleitet): 1. Alle Verbteile und Konjunktionen suchen. 2. Damit LSK und RSK festlegen. 3. Davor, dazwischen und danach sind Vorfeld, Mittelfeld, Nachfeld. 4. Eingebettete Sätze noch einmal einzeln analysieren (Folie 56).
+
+### Satztypen und Verbstellung
+- **V1** (Vorfeld leer): Entscheidungsfrage (*Reist Frau Schulz nach Florenz ab?*) und Imperativ, dort kann das Vorfeld auch gefüllt sein (Folie 52–54).
+- **V2**: Aussagesatz (Folie 45). **Verbend**: Nebensatz (Folie 46).
+- **Ausrufe**: V1, V2 oder Verbend (*War das ein schöner Urlaub!*), auch ohne Satzbau (*Heidewitzka!*) (Folie 60).
+- Alleinstehende Nebensätze: *Wenn er doch nur pünktlich käme!* Gegenprobe: *Wenn ich doch mehr Geld hätte!* oder *Hätte ich doch mehr Geld!* (Folie 58).
+- Deutsch hat eine gemischte Verbstellung; für viele Tests nimmt man Nebensätze (Folie 47).
+
+### Drach’sche Regeln (Folie 63–65)
+Idee (Drach 1937): Die Satztypen lassen sich auf zwei Beziehungen zurückführen. **Verbendstellung liegt allem zugrunde** (Folie 64).
+
+:::kette Von der Verbendstellung zum Aussagesatz (Folie 65)
+Zugrunde liegend :: (dass) Maria Spanisch lernt
+-> Finitumvoranstellung in die LSK
+V1 :: Lernt Maria Spanisch? (Entscheidungsfrage, Imperativ)
+-> Topikalisierung ins Vorfeld
+V2 :: Maria lernt Spanisch. / Spanisch lernt Maria.
+:::
+
+### Valenz und qualitative Valenz (Folie 13–23)
+- **Valenz** (quantitativ): Zahl der Mitspieler. *schneien* null (expletives *es*), *schlafen* eins, *reparieren* zwei, *schenken* drei (Folie 13).
+- **Kasus**: Das Verb verlangt ihn. *reparieren* Akkusativ, *gefallen* Dativ, *gedenken* Genitiv (Folie 19). Falscher Kasus ist **ungrammatisch** (Folie 23).
+- **Thematische Rollen** sind semantisch: Wer gedenkt, muss mentale Zustände haben können (Folie 22). Verstöße (*Der Traktor gedenkt des Bauern*) sind grammatisch, aber semantisch nicht akzeptabel, Zeichen # (Folie 23).
+
+### Konstituenten und Funktionen (Folie 26–31)
+- **Konstituente**: zusammenhängende Wortgruppe mit syntaktischer Funktion und/oder Bedeutung; auch Einzelwörter und der ganze Satz (Folie 10, Folie 26).
+- *Der Bund der Steuerzahler veröffentlicht sein Schwarzbuch*: Subjekt *der Bund der Steuerzahler* (darin Attribut *der Steuerzahler*), Prädikat, Objekt *sein Schwarzbuch* (Folie 28).
+- Funktionen als Nebensatz: **Subjektsatz** (*Dass Kim gewonnen hat, freut mich*), **Objektsatz**, **Adverbialsatz** (*Wenn Toni Witze erzählt, lache ich*), **Attributsatz** (*die Frage, ob Mika Tee trinkt*) (Folie 31).
+
+### Parataxe und Hypotaxe (Folie 32–33)
+- **Nebensatz**: abhängig, kann nicht allein stehen. Er kann von einem anderen Nebensatz abhängen; der nächsthöhere Satz ist der **Matrixsatz** (Folie 32).
+- **Parataxe**: gleichberechtigte Hauptsätze, ohne Konjunktion (asyndetisch) oder mit (syndetisch). **Hypotaxe**: mit abhängigem Nebensatz (Folie 33).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 65) Anna möchte den Kuchen essen. Welcher Satz ist nach dem topologischen Feldermodell korrekt, wenn das Vorfeld mit *den Kuchen* gefüllt wird? => Den Kuchen will Anna essen. | Durch Topikalisierung wird *den Kuchen* ins Vorfeld gestellt, danach folgt LSK (finites Verb) und restliche Felder (Folie 65).
+[2] (Folie 65) Welcher Satz entspricht der Drach’schen Regel der Topikalisierung, wenn die Konstituente *Morgen* vorangestellt wird? => Morgen fährt Maria nach Berlin. | Schritt 2 der Drach’schen Regeln: Vorfeld-Besetzung durch eine Konstituente, danach LSK (Folie 65).
+[3] (Folie 52) Welcher Satz ist ein korrektes Beispiel für eine Entscheidungsfrage im Deutschen? => Würde Frau S. im Sommer nach Florenz abreisen? | Entscheidungsfragen haben leeres Vorfeld und Verb an erster Stelle (V1, Folie 52).
+[4] (Folie 41) Welcher Satz zeigt die korrekte Verbzweitstellung (V2) im deutschen Hauptsatz? => Maria trinkt gerne Kaffee. | Nur eine Konstituente (hier *Maria*) steht vor dem finiten Verb, danach folgt das Verb (V2, Folie 40).
+[5] (Folie 23) Welcher Satz ist semantisch unakzeptabel, weil die thematische Rolle nicht passt, obwohl der Kasus korrekt ist? => Der Bauer gefällt dem Traktor. | „gefallen“ verlangt Dativ, aber das Subjekt muss etwas Ästhetisches sein; hier fehlt die passende thematische Rolle (Folie 23).
+[6] (Folie 14) Was bedeutet qualitative Valenz? => Das Verb bestimmt nicht nur die Zahl, sondern auch Kasus und thematische Rolle seiner Argumente | Folien 14–15: Auch wenn alle Leerstellen besetzt sind, ist der Satz nicht automatisch grammatisch.
+[7] (Folie 23) Warum ist „Der Traktor repariert den Bauern“ nur merkwürdig (???), „Der Traktor repariert dem Bauern“ aber ungrammatisch (*)? => Der Kasus stimmt im ersten Satz, nur die thematische Rolle passt semantisch nicht; im zweiten ist der Kasus falsch | Folien 18, 23: Kasusverletzungen sind ungrammatisch, Abweichungen von thematischen Rollen oft nur semantisch merkwürdig.
+[8] (Folie 22) Was fordern thematische Rollen am Beispiel „reparieren“? => Das Objekt sollte etwas Reparierbares (künstlicher Gegenstand) sein | Thematische Rollen sind Bedeutungsforderungen: Repariert werden kann nur etwas Reparierbares. Um Kasus oder Passiv geht es dabei nicht (Folie 22).
+[9] (Folie 45) Was besagt die Satzklammer? => Die Bestandteile des Verbalkomplexes umschließen den Satz: linke und rechte Satzklammer | Die Verbteile rahmen den Satz: finites Verb links, restlicher Verbalkomplex rechts („hat … gekauft“). Satzzeichen oder ein Verb in der Mitte sind nicht gemeint (Folie 45).
+[10] (Folie 52) Wo steht das finite Verb in der Entscheidungsfrage? => Am Satzanfang in der LSK (V1), das Vorfeld bleibt leer | Die Entscheidungsfrage hat ein leeres Vorfeld, das finite Verb steht vorn in der LSK (V1): „Lernt Maria Spanisch?“ (Folie 52).
+[11] (Folie 53) Wo steht das Verb im Imperativ? => In der LSK, das Vorfeld ist meist leer (V1) | Folie 53; das Vorfeld kann aber gefüllt sein: [Wenn du es dir leisten kannst], fahr nach Florenz!
+[12] (Folie 55) Was füllt oft das Nachfeld? => Komplement- und Relativsätze | Folie 55: im Mittelfeld sind sie markiert (??).
+[13] (Folie 27) Welche Satzglieder sind in „Rita schiebt die Schubkarre“ Subjekt, Prädikat, Objekt? => Rita: Subjekt; schiebt: Prädikat; die Schubkarre: Objekt | Subjekt ist, wer schiebt (Rita), Prädikat das Verb (schiebt), Objekt das, was geschoben wird (die Schubkarre) (Folie 27).
+[14] (Folie 29) „Der hier kaum bekannte Mann aus London hustet wegen eines Virusinfekts.“ Welche Teile sind Attribute? Kreuzen Sie alle an. => hier kaum bekannte aus London | „wegen eines Virusinfekts“ ist adverbial (Grund). Die Attribute beschreiben den Mann näher.
+[15] (Folie 55) Kreuzen Sie alle zutreffenden Aussagen zum Nachfeld an. => Es wird oft durch Komplement- und Relativsätze gefüllt Es steht hinter der rechten Satzklammer Solche Sätze sind im Mittelfeld möglich, dort aber markiert | Vergleiche „??Marianne hat gestern, dass Peter ein Buch gekauft hat, behauptet“ mit der Variante mit Nachfeld.
+[16] (Folie 60) Welche Verbstellung zeigen diese Ausrufe? Kreuzen Sie alle richtigen Zuordnungen an. => War das ein schöner Urlaub! → Verberststellung Endlich zuhören soll die Bande! → Verbzweitstellung Immer hübsch die Ohren gespitzt! → Verbendstellung | Ausrufe kommen mit allen drei Verbstellungen vor.
+[17] (Folie 58) „Wenn ich doch nur mehr Geld hätte!“ und „Hätte ich doch nur mehr Geld!“ Kreuzen Sie alle zutreffenden Aussagen an. => Im ersten Satz besetzt „wenn“ die linke Satzklammer Im ersten Satz steht „hätte“ in der rechten Satzklammer Im zweiten Satz steht „hätte“ in der linken Satzklammer | Konjunktion und finites Verb sind komplementär verteilt: Wo die Konjunktion steht, kann das finite Verb nicht stehen.
+[18] (Folie 65) Aus „(dass) Maria Spanisch lernt“ soll mit den Drach’schen Regeln „Spanisch lernt Maria“ werden. Was passiert? Kreuzen Sie alle zutreffenden an. => „lernt“ rückt in die linke Satzklammer „Spanisch“ rückt ins Vorfeld „Maria“ bleibt im Mittelfeld | Schritt 1 Finitumvoranstellung, Schritt 2 Topikalisierung von „Spanisch“.
+[19] (Folie 16) „Der Stuhl liest dem Fenster einen Brief vor.“ Welche Aussagen stimmen? Kreuzen Sie alle zutreffenden an. => Die Kasus stimmen: Nominativ, Dativ, Akkusativ Der Satz verletzt die Forderungen an die thematischen Rollen Die quantitative Valenz von „vorlesen“ ist erfüllt | Anzahl und Kasus passen, aber ein Stuhl kann nicht lesen und ein Fenster nicht zuhören: merkwürdig wegen der qualitativen (semantischen) Valenz.
+[20] (Folie 31) Welche Nebensätze sind der richtigen Funktion zugeordnet? Kreuzen Sie alle zutreffenden an. => „**Ob er kommt**, weiß niemand.“: Objektsatz „**Weil es schneit**, bleiben wir hier.“: Adverbialsatz | „Dass du da bist“ ist Subjektsatz (was hilft?), „der bellt“ Attributsatz, und „Wer zu spät kommt“ Subjektsatz (wer wartet?).
+[21] (Folie 45) „Morgen will Nele ihre Oma in Kassel besuchen.“ Welche Aussagen zum Feldermodell stimmen? Kreuzen Sie alle zutreffenden an. => „Morgen“ steht im Vorfeld „will“ bildet die linke Satzklammer „besuchen“ bildet die rechte Satzklammer „Nele ihre Oma in Kassel“ steht im Mittelfeld | Vor dem finiten Verb steht genau eine Konstituente, hier „Morgen“. Deshalb steht „Nele“ im Mittelfeld; das Nachfeld bleibt leer.
+[22] (Folie 19)  => Das Verb *gefallen* verlangt ein Dativobjekt. | Kasus-Regel: *gefallen* regiert Dativ (Folie 19).
+[23] (Folie 13)  => Ein nullwertiges Verb hat immer ein expletives Subjekt. | Bei *schneien* wird das Subjekt durch das expletive „es“ besetzt (Folie 13).
+[24] (Folie 22)  => (Aussage falsch) | Thematische Rollen bestimmen semantische Eigenschaften, nicht die reine Wortstellung (Folie 22).
+[25] (Folie 52)  => Entscheidungsfragen haben ein leeres Vorfeld und das finite Verb steht an Satzanfang. | Typisch für Entscheidungs-/Imperativfragen: V1, leeres Vorfeld (Folie 52).
+[26] (Folie 57)  => (Aussage falsch) | Komplementär distribuiert (Folie 57).
+[27] (Folie 22)  => Eine thematische Rolle bestimmt, welche Art Argument ein Verb semantisch erwartet. | Stimmt: Das Verb regelt nicht nur Zahl und Kasus, sondern auch, welche Art von Argument semantisch passt (Folie 22).
+[28] (Folie 52)  => Die Entscheidungsfrage hat Verberststellung. | Stimmt: Entscheidungsfragen haben das finite Verb an erster Stelle (V1) (Folie 52).
+[29] (Folie 13) Was versteht man unter Valenz? => Eigenschaft einer Konstituente, weitere Konstituenten zu binden – Valenz | 
+[30] (Folie 49) Was bezeichnet das Vorfeld im topologischen Feldermodell? => Bereich vor der linken Satzklammer – Vorfeld | 
+[31] (Folie 13) Nenne ein Beispiel für ein nullwertiges Verb. => schneien – nullwertiges Verb | 
+[32] (Folie 37) Wie heißt die Struktur, in der ein Satzbaum mit NP und VP dargestellt wird? => Strukturbaum – Strukturbaum | 
+[33] (Folie 57) Welcher Begriff bezeichnet die Verteilung von Konjunktion und finitem Verb? => Komplementäre Distribution – komplementäre Distribution | 

@@ -1,0 +1,88 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Demokratie** als Herrschafts-, Gesellschafts- und Lebensform; **Demokratiekompetenz** (Wissen, Können, Dispositionen) (Folie 4–13).
+- **Erziehungs- und Bildungsauftrag** der Schule: UN-Kinderrechtskonvention, Hessisches Schulgesetz (§ 1, § 2), Brezinka, Fend, Enkulturation (Folie 15–23).
+- **Beutelsbacher Konsens**: Überwältigungsverbot, Kontroversitätsgebot, Schülerorientierung (Folie 27–42).
+- **Werteerziehung**: Top-down vs. Bottom-up; Sozialisation, Erziehung, Bildung unterscheiden (Folie 35–44).
+
+### 1. Demokratie und Demokratiekompetenz
+- **Demokratie** gliedert sich nach Himmelmann (2007) in drei Dimensionen: **Herrschaftsform** (Menschenrechte, Rechtsstaat, Wahlen, Gewaltenteilung), **Gesellschaftsform** (Pluralismus, Zivilgesellschaft, friedliche Konfliktregelung) und **Lebensform** (Fairness, Toleranz, Chancengerechtigkeit, Solidarität) (Folie 4).
+- Der **mündige Bürger** zeichnet sich unter anderem durch Kenntnisse des Rechtsstaats, Verständnis der freiheitlich-demokratischen Grundordnung, Kompromissbereitschaft und demokratische Handlungskompetenz aus (Folie 5, Folie 13).
+- **Kompetenz** wird nach Weinert (2002) als Zusammenspiel von **Wissen/Kenntnissen**, **Können/Fähigkeiten** sowie **Dispositionen/Orientierungen** zur Bewältigung variabler Situationen definiert (Folie 6). Demokratische Kompetenzen dienen der Aufrechterhaltung der Demokratie in allen drei Dimensionen (Folie 7).
+- Autoritätsexperimente wie das **Milgram-Experiment** (1963) und seine Replikation durch Burger (2009) verdeutlichen die menschliche Anfälligkeit für Gehorsam und unterstreichen die Notwendigkeit demokratischer Bildung (Folie 9–12).
+
+:::vergleich Dimensionen der Demokratie nach Himmelmann (Folie 4)
+# Herrschaftsform
+- Menschenrechte, Rechtsstaat
+- Wahlen, Volkssouveränität
+- Parlamentarismus, Gewaltenteilung
+# Gesellschaftsform
+- Pluralismus, Zivilgesellschaft
+- soziale Differenzierung
+- friedliche Konfliktregelung
+# Lebensform
+- Fairness, Toleranz
+- Vielfalt der Lebensstile
+- Chancengerechtigkeit, Solidarität
+:::
+
+### 2. Erziehungs- und Bildungsauftrag der Schule
+- Die **UN-Kinderrechtskonvention** (1989 verabschiedet, 1992 in Deutschland in Kraft getreten) verankert das **Recht auf Bildung** in Artikel 28 und **Bildungsziele** (z. B. Entfaltung der Persönlichkeit, Achtung der Menschenrechte und anderer Kulturen) in Artikel 29 (Folie 15–16).
+- Im **Hessischen Schulgesetz** ist der Bildungs- und Erziehungsauftrag in **§ 1** (Recht auf schulische Bildung) und **§ 2** (Befähigung zur Wahrnehmung von Grundrechten, staatsbürgerlicher Verantwortung, Toleranz, Gleichberechtigung und Erhalt der Lebensgrundlagen) gesetzlich normiert (Folie 17–20).
+- Nach **Brezinka (1978)** ist Erziehung die von Erziehern als wertvoll beurteilte Einwirkung auf den Educanden zur Ausprägung bestimmter Persönlichkeitsmerkmale gemäß einer Wertordnung (Folie 21).
+- Nach **Fend (2008)** erfüllt die Schule vier wesentliche gesellschaftliche Funktionen: **Enkulturation**, **Qualifikation**, **Allokation** sowie **Integration und Legitimation** (Folie 23–24).
+
+:::matrix Schulfunktionen nach Fend (Folie 23)
+ Funktion | Wirkungsbereich / Ziel
+Enkulturation | Kulturelle Teilhabe und kulturelle Reproduktion
+Qualifikation | Berufsrelevante Fähigkeiten und Fertigkeiten
+Allokation | Stellung in der schulischen Leistungshierarchie / Berechtigungen
+Integration & Legitimation | Soziale Identität, politische Bildung und Akzeptanz von Herrschaftsformen
+:::
+
+### 3. Erwerb von demokratischen Kompetenzen & Beutelsbacher Konsens
+- Die Kultusministerkonferenz (KMK, 2018) betont, dass demokratische Erziehung eine **Querschnittsaufgabe** für Schule und Unterricht ist. Schulen müssen Lerngelegenheiten für gelebte Demokratie bieten (Folie 27, Folie 29).
+- Demokratische Kompetenzen werden über unterschiedliche schulische Kontexte vermittelt: Wissen im Unterricht, Können und Dispositionen über die **Schulkultur** und Mitbestimmungsmöglichkeiten (z. B. Klassenrat) (Folie 30–33).
+- Der **Beutelsbacher Konsens** (Wehling, 1977) legt drei Kernprinzipien fest: **Überwältigungsverbot** (keine Überrumpelung), **Kontroversitätsgebot** (Was in Wissenschaft/Politik kontrovers ist, muss im Unterricht kontrovers erscheinen) und **Schülerorientierung** (Befähigung zur eigenen Interessenanalyse) (Folie 42).
+
+:::baum Prinzipien des Beutelsbacher Konsenses (Folie 42)
+Beutelsbacher Konsens (1977)
+  Überwältigungsverbot :: Schüler dürfen nicht im Sinne erwünschter Meinungen überrumpelt werden
+  Kontroversitätsgebot :: Kontroverse Themen müssen auch im Unterricht kontrovers dargestellt werden
+  Schülerorientierung :: Schüler müssen befähigt werden, politische Lagen eigenständig zu analysieren
+:::
+
+### 4. Werteerziehung (Top-down vs. Bottom-up) und Sozialisation
+- Die traditionelle **Top-down-Perspektive** der Werteerziehung nimmt an, dass die Vermittlung abstrakter Werte direkt zu besseren Moralvorstellungen und Handlungen führt (Folie 35). Studien (z. B. Darley & Batson, 1973) zeigen jedoch, dass Verhaltungssituationen (wie Zeitdruck) oft stärker wirken als verinnerlichte Werte oder Religiosität (Folie 36–37).
+- Die moderne **Bottom-up-Perspektive** (Wahl, 2015) rückt die Förderung von Grundbedürfnissen, Emotionen, Selbst- und Sozialkompetenzen sowie Persönlichkeitsentwicklung in den Mittelpunkt, um moralisches Verhalten zu ermöglichen (Folie 38–40).
+- **Sozialisation** umfasst die Gesamtheit aller Einflüsse (inklusive unbewusster/ungeplanter) auf die Persönlichkeitsentwicklung. **Erziehung** meint gezielte, bewusste Einflüsse, während **Bildung** das normative Ziel des Gebildet-Seins darstellt (Folie 44).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 42) Lehrerin Frau Weber möchte in ihrer 4. Klasse über ein aktuelles lokales Bauprojekt sprechen. Um dem Kontroversitätsgebot des Beutelsbacher Konsenses gerecht zu werden, sollte sie wie vorgehen? => Sowohl Argumente der Befürworter als auch der Gegner im Unterricht ausgewogen darstellen lassen. | Das Kontroversitätsgebot verlangt, dass Themen, die in Gesellschaft/Politik kontrovers sind, auch im Unterricht kontrovers dargestellt werden müssen (Folie 42).
+[2] (Folie 36) Frau Jung stellt fest, dass ihre Grundschüler im Ethikunterricht zwar Merksätze wie 'Wir müssen einander helfen' auswendig aufsagen können, sich auf dem Pausenhof aber unsozial verhalten. Welcher Befund aus der Vorlesung erklärt dieses Phänomen? => Der Befund von Wahl (2015), dass zwischen abstrakten Werten und konkretem Verhalten nur ein mäßiger Zusammenhang besteht. | Abstrakte Werte garantieren kein praktisches Handeln; konkretes Verhalten wird stark von Emotionen, Intuitionen und der jeweiligen Situation beeinflusst (Folie 36).
+[3] (Folie 37) In einem Experiment zur Hilfsbereitschaft stehen Studierende unter unterschiedlichem Zeitdruck. Was zeigt die Studie von Darley & Batson (1973) bezüglich des Helfereffekts? => Hoher Zeitdruck verringert die Hilfsbereitschaft drastisch, unabhängig von der Religiosität der Personen. | Die Situation (Zeitdruck) dominierte das Verhalten. Das Vortragsthema (Samariter) hatte kaum Einfluss, und die Religiosität zeigte keinen Effekt (Folie 37).
+[4] (Folie 30) Welche Erwerbsgelegenheit passt nach Edelstein (2007) zur Vermittlung von 'Wissen / Kenntnissen' im Kontext demokratischer Kompetenzen? => Politikunterricht und gesellschaftskundliche Fächer | Wissen/Kenntnisse werden primär in Fachunterricht und gesellschaftskundlichen Fächern erworben, während Können und Dispositionen vor allem durch Schulkultur und Partizipation entstehen (Folie 30).
+[5] (Folie 7–26) Warum erfordert die Aufrechterhaltung der Demokratie laut Schmid & Watermann (2016) demokratische Kompetenzen? => Weil Demokratie als Herrschafts-, Gesellschafts- und Lebensform nicht von selbst besteht, sondern aktiver Kompetenzen bedarf. | Demokratie ist keine Selbstverständlichkeit ('Demokraten fallen nicht vom Himmel'); sie muss auf allen drei Ebenen durch entsprechende Kompetenzen getragen werden (Folie 7, Folie 26).
+[6] (Folie 11) Wie viele der 40 Versuchspersonen gingen bei Milgram (1963) bis zum höchsten Schock (450 V)? => 26 | Folie 11: Die Mehrheit erwies sich als gehorsam; ähnliche Ergebnisse auch bei deutlichen Schreien des „Schülers“.
+[7] (Folie 12) Was zeigte die Replikation von Burger (2009)? => Auch heute zeigen Menschen ähnlichen Gehorsam (Abbruch aus ethischen Gründen bei 150 Volt) | Burger (2009) wiederholte Milgram mit Abbruch bei 150 Volt und fand ähnlich viel Gehorsam wie damals. Die Hoffnung, heute würden fast alle verweigern, bestätigte sich nicht (Folie 12).
+[8] (Folie 15) Was wurde 1989 von der UN verabschiedet und trat 1992 in Deutschland in Kraft? => Die UN-Kinderrechtskonvention („Übereinkommen über die Rechte des Kindes“) | Folie 15. Artikel 28: Recht auf Bildung, Artikel 29: Bildungsziele.
+[9] (Folie 44) Wie definiert Brezinka Erziehung im Kern? => Als gezielte Einflussnahme, die bei den Educanden bestimmte Fähigkeiten, Kenntnisse und Einstellungen bewirken will | Folie 21; Folie 44: Sozialisation umfasst alle auch ungeplanten und unbewussten Einflüsse, Erziehung gezielte und bewusste.
+[10] (Folie 37) Was zeigt das Experiment von Darley & Batson (1973)? => Der Zeitdruck beeinflusste die Hilfsbereitschaft stark; das Thema (barmherziger Samariter) und die Religiosität hatten keinen Effekt | Folie 37: Die Situation prägt das Verhalten; abstrakte Werte hängen nur mäßig mit konkretem Verhalten zusammen (Folie 36).
+[11] (Folie 36) Was kritisiert die Bottom-up-Perspektive an der traditionellen Werteerziehung? => Der Zusammenhang zwischen abstrakten Werten und konkretem Verhalten ist nur mäßig; Verhalten entsteht auch aus Emotionen, Situation und Dispositionen | Bottom-up sagt: Abstrakte Werte bestimmen das Verhalten nur mäßig; Emotionen, Situation und Dispositionen zählen mit. Darum reicht es nicht, Werte von oben zu vermitteln (Folie 36, Folie 38).
+[12] (Folie 30) Wie fördert die Schule demokratische Dispositionen und Orientierungen laut Edelstein (2007)? => Durch Gelegenheiten zur Partizipation, zur Übernahme von Verantwortung und zur Mitarbeit im Gemeinwesen | Folie 30: Wissen: Politikunterricht und gesellschaftskundliche Fächer; Können: Schulkultur, Gestaltung des Schullebens.
+[13] (Folie 5) Welche Eigenschaft gehört laut Vorlesung (Abendschön 2007) zum „mündigen Bürger“? => Kompromissbereitschaft und aktive Toleranz | Folie 5 nennt u. a. Kompromissbereitschaft, aktive Toleranz und die Bereitschaft, nicht nur interessengeleitet, sondern demokratisch zu handeln.
+[14] (Folie 11)  => Das Experiment von Milgram (1963) zeigte, dass eine Mehrheit der Versuchspersonen bereit war, Stromschläge bis zur maximalen Volt-Zahl zu verabreichen. | 26 von 40 Versuchspersonen verabreichten den maximalen Schock von 450 Volt.
+[15] (Folie 12)  => In der Replikation des Milgram-Experiments durch Burger (2009) wurde das Experiment aus ethischen Gründen bei 150 Volt abgebrochen. | Burger wählte 150 Volt als Abbruchgrenze für die Probanden.
+[16] (Folie 20)  => (Aussage falsch) | In § 2 Abs. 2 Nr. 8 wird explizit gefordert, die Auswirkungen auf die natürlichen Lebensgrundlagen zu erkennen und sie für folgende Generationen zu erhalten.
+[17] (Folie 23)  => Nach Fend (2008) bezeichnet 'Allokation' die schulische Funktion, Berechtigungen zu vergeben und Stellungen in der Leistungshierarchie zuzuweisen. | Allokation betrifft Prüfungen, Zuweisungen und schulische Berechtigungen im Positionssystem.
+[18] (Folie 37)  => (Aussage falsch) | Die Religiosität hatte keinen statistischen Effekt auf die Hilfsbereitschaft.
+[19] (Folie 35–39)  => (Aussage falsch) | Wahl kritisiert die Top-down-Perspektive, da abstrakte Werte Verhalten nur mäßig beeinflussen; er präferiert den Bottom-up-Ansatz zur Persönlichkeitsförderung.
+[20] (Folie 26)  => Niemand wird als Demokrat geboren. | Stimmt: „Niemand wird als Demokrat geboren“, Demokratie muss gelernt werden (Folie 26).
+[21] (Folie 36)  => (Aussage falsch) | Nur mäßig (Folie 36).
+[22] (Folie 21) Was versteht Brezinka (1978) unter Erziehung? => Das Handeln, durch das Erzieher im Educanden eine von ihnen als wertvoll beurteilte Persönlichkeitsverfassung hervorbringen wollen. | 
+[23] (Folie 30) Welcher schulische Bereich fördert laut Edelstein (2007) primär Dispositionen und Können? => Schulkultur, Gestaltung des Schullebens, Kooperationen und Partizipationsangebote. | 
+[24] (Folie 35–36) Was kritisiert Wahl (2015) an der traditionellen Werteerziehung (Top-down)? => Es gibt nur einen mäßigen Zusammenhang zwischen abstrakten Werten und konkretem Handeln. | 
+[25] (Folie 37) Was zeigte das Experiment von Darley & Batson (1973) zur Hilfsbereitschaft? => Konkreter Zeitdruck hatte einen starken Einfluss auf das Helfen, während das Vortragsthema oder die Religiosität keinen wesentlichen Effekt zeigten. | 
+[26] (Folie 11) Milgram 1963: Ergebnis? => 26 von 40 gingen bis 450 V; hoher Gehorsam gegenüber Autorität. | 
+[27] (Folie 31) Wie verläuft der Wirkungszusammenhang beim Erleben von Demokratie in der Schule nach Weinert (2000)? => Gestaltung der Schulkultur Subjektives Erleben von Demokratie im Schulalltag Erwerb demokratischer Kompetenzen | Eine demokratische Schulkultur ermöglicht das konkrete Erleben von Demokratie, was wiederum den Erwerb von demokratischen Kompetenzen bedingt (Folie 31).
+[28] (Folie 35) In welcher Reihenfolge verläuft die Wirkungskette der traditionellen Top-down-Werteerziehung nach Wahl (2015)? => Werteerziehung Internalisierte Werte Moral und Normen Besseres moralisches Handeln | Die traditionelle Top-down-Perspektive nimmt an, dass Werteerziehung zu internalisierten Werten führt, welche über Normen besseres Handeln bewirken (Folie 35).

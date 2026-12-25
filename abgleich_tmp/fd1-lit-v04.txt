@@ -1,0 +1,103 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Leseflüssigkeit** besteht aus Geschwindigkeit, Genauigkeit (bis ca. 5 Verlesungen auf 100 Wörter) und Prosodie (Folie 3).
+- Warum sie fürs **Verstehen** zählt: Wortüberlegenheitseffekt, Sichtwortschatz (Folie 6–17).
+- **Diagnose**: standardisiert (Lesequotient, 100 = Durchschnitt) vs. informell (Lautleseprotokoll) (Folie 10–14).
+- **Förderung**: Wiederholtes Lesen, Modell, Kontrolle und Korrektur; Lautlesetandem (Folie 17–20).
+- **Lesbarkeit** von Texten: Wortlänge, Satzlänge, Wortfrequenz, LIX; Texte auswählen, vereinfachen, vorentlasten (Folie 21–28).
+
+### Was Leseflüssigkeit ausmacht
+:::dreieck Drei Dimensionen der Leseflüssigkeit nach Rasinski (2004) (Folie 3–5)
+Geschwindigkeit
+Genauigkeit
+Prosodie
+Leseflüssigkeit
+:::
+- **Geschwindigkeit**: flüssig ab über 100 Wörtern pro Minute. *Auf der Folie steht „pro Sekunde“, gemeint ist sicher die Minute (eigene Anmerkung).*
+- **Genauigkeit**: weniger als **5 Verlesungen auf 100 Wörter**.
+- **Prosodie**: **sinngebende Betonung**.
+
+### Warum Flüssigkeit fürs Verstehen zählt
+- **Wortüberlegenheitseffekt**: Geübte lesen nicht Buchstabe für Buchstabe, sondern Wörter als Ganzes. Deshalb lässt sich sogar ein Text mit vertauschten Buchstaben lesen. Dafür braucht es **Sichtwortschatz** und **Wortschatz** (Folie 6–8).
+- Ohne basale Probleme hängt Flüssigkeit am größeren Sichtwortschatz, am Sprung zum worterkennenden Lesen (größere Sakkaden) und an morphosyntaktischen Sprachkenntnissen (Folie 17).
+
+### Diagnose
+- **Standardisiert**: Salzburger Lese-Screening (SLS 1–4 oder 2–9). Beispiel Lauri, 4. Klasse: 50 Items in 3 Minuten, **Lesequotient 103 = durchschnittlich** (Folie 10–13).
+- **Informell**: **Lautleseprotokoll**, ausgewertet nach Rasinski (Abgabeaufgabe „Jan und Lisa“) (Folie 14–16).
+
+### Förderung
+:::vergleich Viel lesen oder laut lesen? (Folie 17–19)
+# Vielleseverfahren
+- z. B. sustained silent reading
+- Metastudie USA (2000): **kaum Effekte beim schwächeren Drittel**
+# Lautleseverfahren
+- deutlich wirksamer (Kuhn & Stahl, 2003; Frankfurter Hauptschulstudie; Walter et al., 2012)
+- **Wiederholung, Modell, Kontrolle, Korrektur**
+- wiederholtes Lesen, chorisches Lesen, Lesetheater, **Lautlesetandem**
+:::
+- Im **Lautlesetandem** liest ein Tutor („Trainer“) mit einem Tutanden („Sportler“) (Folie 20).
+
+### Lesbarkeit
+- Ein Maß für **sprachliche Oberflächenmerkmale**, die flüssiges Lesen erleichtern oder erschweren: Typografie, **Wortlänge**, **Satzlänge**, **lexikalische Frequenz** (Folie 21).
+- Der **LIX** (Lesbarkeitsindex) misst Wort- und Satzlänge, die Frequenz zeigt z. B. das Online-Frequenzlexikon der Uni Leipzig (Folie 22, Folie 25).
+- Für heterogene Klassen: Texte **gezielt auswählen oder generieren**, **vereinfachen** (Diederichs, 2025), **lexikalisch vorentlasten**. KI-Variante: TRILL-Projekt (Bay & Jünger, 2025) (Folie 28–31).
+### Lektüre Förderung des Textverstehens durch Strategien
+Textverstehen baut auf flüssigem Lesen auf und verlangt höhere Prozesse wie Vorwissen nutzen und Schlüsse ziehen. Lesestrategien lassen sich mit Trainingsprogrammen vermitteln.
+- Voraussetzung ist sicheres Erkennen der Wörter.
+- Textverstehen verlangt **Vorwissen aktivieren**, **Schlussfolgerungen ziehen** und globale Zusammenhänge erkennen.
+- **Kognitive Strategien**: organisieren, elaborieren, wiederholen.
+- **Metakognitive Strategien**: planen, überwachen, regulieren.
+- **Stützstrategien** helfen indirekt.
+- Formelle Tests wie **ELFE II** oder **FLVT 5–6** messen das Textverstehen.
+- Lernverlaufsmessungen zeigen die Entwicklung.
+- Typischer Ablauf: erklären, vormachen (modellieren), angeleitet üben, selbstständig üben.
+- **Reziprokes Lehren** (Palincsar & Brown, 1984): Vier Strategien werden in Rollen geübt.
+- **Wir werden Textdetektive** vermittelt sieben Lesestrategien; **Wir werden Lesedetektive** ist eine einfachere Version für schwächere Kinder.
+- **Käpt’n Carlo** (Spörer et al., 2016) arbeitet mit reziprokem Lesen an Sachtexten.
+- Käpt’n Carlo: die Lehrperson macht vier Strategien durch lautes Denken vor, dazu Lerntagebücher.
+- Lesen im Leseteam: vier Strategien in Kleingruppen (Klassen 3/4) mit vorgeschaltetem „Blitzlesen“; bei Leseschwachen geringere Effekte.
+- Burg Adlerstein: Klassen 4–6, Selbstregulationszyklus in sieben Stufen, 30–35 Stunden.
+- TRAIL: Tandemlesen plus Strategien, mit genauen Anweisungen für Lehrpersonen.
+- conText: Computerprogramm zum Üben des Zusammenfassens; erfasst Syntax kaum, ungeeignet bei Rechtschreibschwäche.
+- Lesen macht stark: Konzept aus Schleswig-Holstein für Klasse 1–8 mit Diagnose, Material und Fortbildung.
+- Strategietrainings sind im Allgemeinen wirksam.
+- Besonders wirksam: kooperatives Lernen, explizite Vermittlung, Vormachen.
+- Programme, die Lehrpersonen nicht für machbar halten, werden schlecht umgesetzt.
+- Auch basale Fertigkeiten wie das Worterkennen müssen gefördert werden.
+- Wissen über Textsorten und ihren Aufbau erleichtert das Verstehen.
+- Sachtexte: darstellende Lehrtexte, argumentierende Texte und Instruktionstexte.
+- Literarische Texte: Fiktionalität und Deutungsoffenheit.
+- Förderprogramme nur dafür gibt es nicht, Übungen dazu wirken aber (vor allem bei Sachtexten).
+Textverstehen: Inhalt und Aussage eines Textes erfassen.
+Kognitive Strategien: Wege, Textinhalt direkt zu verarbeiten.
+Metakognitive Strategien: Das eigene Verstehen planen und kontrollieren.
+Organisierende Strategien: Informationen verdichten, z. B. zusammenfassen.
+Elaborierende Strategien: Informationen mit Vorwissen verknüpfen.
+Reziprokes Lehren: Gemeinsames Lesen in festen Rollen mit vier Strategien.
+Lesestrategien (kognitiv und metakognitiv) kann man gezielt trainieren, etwa mit Textdetektiven oder reziprokem Lehren.
+### Lektüre Can Reading Comprehension Be Taught?
+Die Autoren argumentieren, dass Lesestrategien keine allgemeine Lesefähigkeit aufbauen. Man lernt sie schnell; wichtiger sind Hintergrundwissen und Wortschatz.
+- Sicheres Dekodieren reicht nicht, wenn der Wortschatz fehlt.
+- Kinder prüfen ihr Verstehen oft zu wenig und bilden zu wenig **Inferenzen**, obwohl Autoren vieles nicht ausschreiben.
+- Strategien geben Denkanstöße, etwa: Was will der Text sagen? Sie funktionieren eher wie eine Bauanleitung als wie Sporttraining.
+- Strategien sind schnell gelernt; langes Üben bringt keinen Zusatznutzen.
+- Kurzes, ausdrückliches Zeigen der Strategien genügt.
+- Die Zeit sollte lieber in **Hintergrundwissen** und Wortschatz fließen.
+Dekodierung: Buchstaben zu Wörtern entschlüsseln.
+Inferenz: Schlussfolgerung aus dem Text.
+Lesestrategien: Denkhilfen beim Lesen.
+Hintergrundwissen: Vorwissen über ein Thema.
+Wortschatz: Vorrat an bekannten Wörtern.
+Dagegen zu Gold: Strategietraining ist nützlich, aber schnell erledigt; wirklichen Fortschritt bringt vor allem Wissen.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 13) Lauri (4. Klasse) erreicht im Salzburger Lese-Screening einen Lesequotienten von 103. Wie ist das einzuordnen? => Als durchschnittliche Leseleistung | Der Lesequotient ist um 100 normiert. 103 liegt im Durchschnitt.
+[2] (Folie 19) Welches gehört nicht zu den Lautleseverfahren, die die Vorlesung nennt? => Stille Lesezeiten | Lautleseverfahren sind wiederholtes Lesen, chorisches Lesen, Lesetheater und Tandemlesen. Stille Lesezeiten sind ein Vielleseverfahren.
+[3] (Folie 18) Wodurch zeichnen sich Lautleseverfahren gegenüber Vielleseverfahren aus? => Wiederholung ein Lesemodell Kontrolle Korrektur | Wiederholung, Modell, Kontrolle und Korrektur kennzeichnen Lautleseverfahren. Freie Wahl ohne Rückmeldung passt zu den stillen Lesezeiten.
+[4] (Folie 28) Welche Wege nennt die Vorlesung, um in heterogenen Lerngruppen passende Texte vorzulegen? => passende Texte gezielt auswählen oder erzeugen bestehende Texte vereinfachen den Wortschatz eines Textes vorentlasten | Ziel sind Texte, die flüssig lesbar sind und trotzdem genug Neues bieten: durch Auswahl oder Erzeugen, Vereinfachen oder lexikalisches Vorentlasten.
+[5] (Folie 3)  => Flüssiges Lesen erlaubt weniger als 5 Verlesungen auf 100 Wörter. | Das ist das Kriterium für Genauigkeit.
+[6] (Folie 18)  => Lautleseverfahren haben sich international und in Deutschland als wirksam erwiesen. | Z. B. Kuhn & Stahl (2003), Frankfurter Hauptschulstudie (Rosebrock et al., 2010), Walter et al. (2012).
+[7] (Folie 13)  => Ein Lesequotient von 103 im Salzburger Lese-Screening entspricht einer durchschnittlichen Leseleistung. | So ordnet die Folie das Beispiel Lauri ein.
+[8] (Folie 17) Fehlen Probleme auf der basalen Ebene, hängt Leseflüssigkeit eng mit dem Wachsen des Sichtwortschatzes zusammen. => Fehlen Probleme auf der basalen Ebene, hängt Leseflüssigkeit eng mit dem Wachsen des Sichtwortschatzes zusammen. | Dazu kommen worterkennendes Lesen und Sprachkenntnisse für das Satzverstehen.
+[9] (Folie 4) Was meint **Prosodie** als Teil der Leseflüssigkeit? => Eine sinngebende Betonung beim Vorlesen. | 
+[10] (Folie 25) Was zeigt das **Frequenzlexikon** der Universität Leipzig? => Wie häufig ein Wort ist. | 

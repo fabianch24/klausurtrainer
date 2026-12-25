@@ -1,0 +1,103 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Morphologie** und ihre Teilgebiete: Wortbildung (Komposition, Derivation) und Flexion (Folie 7–10).
+- **Morphem, Morph, Allomorph**, Nullallomorph (Folie 20–24).
+- **Klassifikation der Morpheme**: Inhalts- vs. Funktionsmorpheme, frei vs. gebunden, Stamm- und Derivationsmorpheme (Folie 26–35).
+- **Flexion**: Nominal- (Deklination) und Verbalflexion (Konjugation), Flexionsparadigma, Fusion (Folie 48–60).
+- Wörter in Morpheme **segmentieren** können.
+
+### Gegenstand und Teilgebiete der Morphologie
+Die **Morphologie** ist die Lehre von Aufbau, Struktur und Bildung von Wörtern (Folie 7, Folie 9). Sie gliedert sich in zwei Hauptgebiete: die **Wortbildung** (Erzeugung und Struktur komplexer Lemmata über **Komposition** und **Derivation**) und die **Flexion** bzw. Wortformbildung (Erzeugung neuer Wortformen zu bestehenden Lemmata) (Folie 9, Folie 10).
+
+:::baum Teilgebiete der Morphologie (Folie 10)
+Morphologie
+  Wortbildung :: Komposition (z. B. Lehrstück) und Derivation (z. B. unglaublich)
+  Flexion :: Bildung von Wortformen (z. B. Haus – Hauses, gehen – gingst)
+:::
+
+### Morphem, Morph und Allomorph
+Ein **Morphem** ist nach Wurzel (1984) die kleinste, formal einheitlich identifizierbare Folge von Segmenten (Einzellauten), der mindestens eine einheitliche außerphonologische Eigenschaft zugeordnet ist; reine grammatische Funktion genügt (Folie 20). Morpheme werden in geschwungenen Klammern notiert (z. B. `{Bett} + {en}`) (Folie 20). Ein konkretes **Morph** ist die lautliche oder graphische Einheit (Folie 22). Treten für dieselbe semantische oder grammatische Funktion unterschiedliche Realisierungsvarianten auf, spricht man von **Allomorphen** (Folie 21). Bleibt ein Merkmal ohne lautliches Segment realisiert (wie der Plural bei *Kabel*), liegt ein **Nullallomorph** `{∅}` vor (Folie 24).
+
+### Klassifikation der Morpheme
+Morpheme werden nach drei Schemata eingeteilt (Folie 26):
+- **Semantischer Gehalt**: **Inhaltsmorpheme** (haben eigene Bedeutung oder verändern sie) vs. **Funktionsmorpheme** / Grammeme (rein grammatische Funktion) (Folie 28, Folie 29).
+- **Selbständigkeit**: **freie Morpheme** (können allein als Wortform auftreten) vs. **gebundene Morpheme** (treten nur gebunden auf, z. B. Affixe, Konfixe, unikale Morpheme wie *Schorn-*, *-lier*) (Folie 31, Folie 32).
+- **Funktionale Rolle**: **Stammmorpheme**, **Derivationsmorpheme**, **Flexionsmorpheme** und **Fugenelemente** (Folie 35).
+
+:::vergleich Morphemtypen nach Selbständigkeit (Folie 31–32)
+# Freie Morpheme
+- Können allein als Wortform stehen
+- Beispiele: *Haus*, *rot*, *hier*, *dass*
+# Gebundene Morpheme
+- Benötigen andere Morpheme
+- Beispiele: Affixe (*-bar*, *ver-*), Konfixe (*thermo-*), unikale Morpheme (*Him-*)
+:::
+
+### Flexion: Nominal- und Verbalflexion
+Flexion ist **kategorieerhaltend**; sie verändert weder Wortart noch lexikalische Grundbedeutung (Folie 48). Ein lexikalisches Wort umfasst eine Menge von Wortformen, das sogenannte **Flexionsparadigma** (Folie 49). Werden durch einen einzigen Exponenten mehrere grammatische Merkmale gleichzeitig ausgedrückt (wie *-st* für 2. Person, Singular, Indikativ, Präsens), liegt **Fusion** vor (Folie 50).
+
+:::matrix
+Bereich | Fachbegriff | Flektierte Kategorien / Merkmale (Folie 53, Folie 58, Folie 60)
+Nomen / Nominalflexion | **Deklination** | Kasus, Numerus (Genus ist beim Nomen inhärent fest!)
+Begleiter / Adjektive | Deklination | Kasus, Numerus, Genus; Adjektive zudem Komparation
+Verben / Verbalflexion | **Konjugation** | Person, Numerus, Tempus, Modus, Genus verbi
+:::
+
+### Weitere Folieninhalte
+- **Wortbegriff:** Je nach Definition zählt man in einer Satzreihe mit „Turm“ verschieden viele Wörter: phonologische oder grafische Definition, syntaktische Definition (jede Wortform), lexikalische Definition (ein Lexem TURM) (Folie 14).
+- **Stamm und Wurzel:** Probleme sind der Ablaut (finde, fand, gefunden: drei Stämme) und die Suppletion (bin, ist, war; gut, besser). Konvention: bei Verben die 2. Person Plural Indikativ Präsens (find- aus ihr findet), bei Adjektiven der Positiv (gut) (Folie 37).
+- **Singularetantum** (nur Singular, Massennomen wie Mehl, Sand, Liebe) und **Pluraletantum** (nur Plural, zum Beispiel Eltern, Leute, Kosten, Ferien, Anden). Das ist etwas anderes als Nullmarkierung (Folie 57).
+- **Finitheit:** Finite Verbformen markieren Person, Numerus und Modus (du sing-st). Infinite Formen sind Infinitiv (mit oder ohne zu), Partizip II (gearbeitet), Partizip I (liebend) und Gerundivum (zu liebend-er) (Folie 62).
+- **Wortarten nach Flexion:** Unflektierbar sind Adverbien, Interjektionen, Konjunktionen, Partikeln und Präpositionen. Flektierbare Wörter sind konjugierbar (nach Tempus) oder deklinierbar (nach Kasus) (Folie 65).
+
+
+=== PRÜFPUNKTE ===
+[1] (Folie 19–20) Warum ist die klassische Definition ('Morphem = kleinster Wortbestandteil mit eigener Bedeutung') linguistisch problematisch? => Weil es Morpheme gibt, die lediglich eine grammatische Funktion erfüllen, aber keine lexikalische Bedeutung tragen. Weil Einheiten wie Konjunktionen (z. B. 'dass') oder Infinitivendungen (z. B. '-en' in 'bauen') schwerlich eine eigenständige Bedeutung besitzen. | Klassisch wird Bedeutung verlangt; Funktionswörter oder reine Flexionsmarker (wie das Infinitiv-Suffix) besitzen jedoch oft nur grammatische Funktion, weshalb Wurzel (1984) außerphonologische Eigenschaften ansetzt.
+[2] (Folie 43–55) In einer Deutscharbeit schreibt ein Schüler: 'Der Liebesbrief enthält das Fugen-s, weil es der Genitiv von Liebe ist.' Warum trifft diese Erklärung sprachwissenschaftlich nicht zu? => Fugenelemente sind morphologische Grenzfälle und keine Flexionsformen des Erstglieds. Das Wort 'Liebe' bildet im femininen Genitiv Singular standardsprachlich überhaupt keine Endung auf '-s' aus. | Feminina flektieren im Singular endungslos (der Liebe); eine Wortform *Liebes existiert im Paradigma gar nicht. Daher ist das Fugen-s hier keine Genitivform, sondern ein phonologisches Fugenelement.
+[3] (Folie 38–39) Welche der folgenden Elemente zählen zu den Affixen? => Präfixe Suffixe Zirkumfixe Infixe | Folien 38–39 führen Präfixe, Suffixe, Zirkumfixe und Infixe explizit als Affixe an. Konfixe sind stammähnliche Einheiten.
+[4] (Folie 54–55) Welche morphologische Besonderheit gilt für feminine Substantive im Deutschen bezüglich der Kasusflexion im Singular? => Feminina flektieren im Singular überhaupt nicht (sie sind im Singular endungslos). | Laut der Übersicht zur Nominalflexion gilt ausnahmslos: Feminina flektieren im Singular nicht (Nullendung in allen vier Kasus).
+[5] (Folie 60) Welche Tempora werden im Deutschen synthetisch (ohne Hilfsverb) gebildet? => Präsens Präteritum | Nur Präsens und Präteritum werden synthetisch am Verb markiert; Perfekt, Plusquamperfekt und die Futurtpora werden periphrastisch mit Hilfsverben gebildet.
+[6] (Folie 65) Anhand welcher Flexionskriterien lassen sich Wortarten im Deutschen morphologisch klassifizieren? => Flektierbarkeit vs. Unflektierbarkeit Konjugierbarkeit (nach Tempus) vs. Deklinierbarkeit (nach Kasus) Festes Genus vs. Flexion nach Genus Komparierbarkeit vs. Nicht-Komparierbarkeit | Folie 65 nutzt genau diese vier Kriterien zur systematischen Wortartenunterscheidung.
+[7] (Folie 18) Wie viele verschiedene Morpheme stecken in „schreibst“, und wie viele Silben hat das Wort? => 2 Morpheme (schreib + st), 1 Silbe | Folie 18: Silben- und Morphemgrenzen fallen nicht zusammen. schreibst = 1 Silbe, 2 Morpheme; Rabe = 2 Silben (Ra.be), 1 Morphem. Morpheme sind keine Silben.
+[8] (Folie 29) Inhalts- oder Funktionsmorphem? Ordne zu. => {Haus}, {rot} und {gestern} sind Inhaltsmorpheme {-en} (Infinitiv) und das „es“ in „es regnet“ sind Funktionsmorpheme | Folien 28–29: Inhaltsmorpheme haben Bedeutung oder verändern die Bedeutung anderer (un-, -bar, -ei gehören dazu). Funktionsmorpheme haben nur grammatische Funktion (-en Infinitiv, es, -heit/-keit, bestimmte Flexionsendungen).
+[9] (Folie 32) Welche der folgenden Morpheme sind gebunden? => ver- -lich les- (in lesen) | Folie 32: Affixe (Präfixe/Suffixe) und viele Stämme sind gebunden. Haus ist ein freies Morphem.
+[10] (Folie 36) Was sind Konfixe und unikale Morpheme? => Sonderfälle von Stämmen: Konfixe (sonder-, mega-, bio-) und unikale Morpheme (Schorn-, zimper-) kommen nicht als einfache Wortform vor. | Folie 36: Stammmorpheme kommen in der Regel als einfache Wortformen vor; Konfixe und unikale Morpheme sind die Ausnahme.
+[11] (Folie 41) Wodurch unterscheiden sich Flexionsmorpheme von Derivationsmorphemen? => Flexionsmorpheme ändern weder Bedeutung noch Wortart, werden syntaktisch verlangt (Kongruenz) und stehen am Wortrand nach den Derivationsmorphemen. | Folien 38–41: Derivationsmorpheme ändern Bedeutung und/oder Wortart. Beispiele Flexion: schreib-st, aufgib-t.
+[12] (Folie 43) Was trifft auf Fugenelemente zu (Bauer+n+hof, Leben+s+lust)? => Sie werden meist aus phonologischen Gründen (Lauterleichterung) eingefügt, ihre Funktion ist nicht erkennbar. | Folien 42–43: Oft hält man sie für Genitiv/Plural, das ist aber nicht der Fall (Flaschenhals: semantisch Singular; Hühnerei). Einige Affixe verlangen ein s (Gesundheitsreform, Wohnungsschlüssel).
+[13] (Folie 55) Was bedeutet Synkretismus in der Nominalflexion? => Formenzusammenfall: Verschiedene Kasus-Numerus-Kombinationen haben dieselbe Form; kein Paradigma ist voll spezifiziert. | Folie 55: Feminina flektieren im Singular nicht; nur schwache Maskulina (Bär) sind im Akkusativ Singular flektiert.
+[14] (Folie 58) In „ein schneller Junge“ vs. „der schnelle Junge“ unterscheidet sich die Adjektivendung. Wovon hängt das ab? => Von der Bestimmtheit des Artikels (Kongruenz nach Kasus, Numerus, Genus). | Folie 58: Adjektive und Artikel flektieren nach Kasus, Numerus und Genus; die Adjektivflexion variiert mit dem Artikel (ein schnell-er / der schnell-e).
+[15] (Folie 12) Kreuzen Sie alle zutreffenden Aussagen zum Wortbegriff der Vorlesung an. => Ein Wort ist typischerweise ein komplexes sprachliches Zeichen Es ist aus Morphemen aufgebaut Es kann Teil größerer Zeichenkomplexe sein | Die kleinste bedeutungstragende Einheit ist das Morphem. Wörter bestehen aus Morphemen und bauen selbst Sätze auf.
+[16] (Folie 40) In welchen Beispielen leitet ein Affix ein Adjektiv ab oder gehört zu einem Adjektiv? Kreuzen Sie alle zutreffenden an. => trinkbar lustig urkomisch | -bar, -ig und ur- stehen in der Vorlesung bei den Adjektiven. ver- gehört zu Verben, -weise zu Adverbien.
+[17] (Folie 56) In welchen Beispielen wird der Plural (auch) durch Umlaut markiert? Kreuzen Sie alle zutreffenden an. => Mutter – Mütter Stab – Stäbe | Mütter hat nur Umlaut, Stäbe Umlaut plus Affix. Staaten und Boote haben nur ein Affix, Rudel eine Nullmarkierung.
+[18] (Folie 41) Welche Wörter enthalten ein Flexionsmorphem? Kreuzen Sie alle zutreffenden an. => (die) Kinder (du) gehst | Flexionsmorpheme bilden Wortformen (Plural, Person, Kasus). `-er` in „Bäcker“, `-in` und `un-` bilden neue Wörter (Derivation).
+[19] (Folie 62) Welche Verbformen sind infinit (ohne Person, Numerus und Modus)? Kreuzen Sie alle zutreffenden an. => gesungen lachend (zu) lesen geschlafen | Infinit sind Infinitiv und Partizipien. „singst“ ist finit (2. Person Singular).
+[20] (Folie 24) Welche Nomen bilden den Plural mit Nullallomorph? Kreuzen Sie alle zutreffenden an. => der Löffel das Fenster | Beim Nullallomorph bleibt die Form gleich (die Löffel). „Kinder“ hat `-er`, „Mütter“ Umlaut, „Staaten“ die Endung `-en`.
+[21] (Folie 18)  => (Aussage falsch) | 'Rabe' besteht phonologisch aus zwei Silben (Ra.be), morphologisch jedoch aus nur einem Morphem; Morpheme sind keine Silben.
+[22] (Folie 20)  => Nach Wurzel (1984) ist das Vorhandensein einer semantischen Bedeutung keine notwendige Bedingung für ein Morphem; eine grammatische Funktion reicht aus. | Wurzel definiert das Morphem über außerphonologische Eigenschaften, wozu auch reine grammatische Funktionen wie Infinitivmarkierungen zählen.
+[23] (Folie 21–22)  => (Aussage falsch) | Umgekehrt: Morpheme sind abstrakte Einheiten, während Morphe bzw. Allomorphe deren konkrete lautliche oder graphische Realisierungen darstellen.
+[24] (Folie 44)  => Bei der Komposition im Deutschen verlangen Suffixe wie '-heit', '-keit' oder '-ung' regelmäßig das Fugenelement '-s'. | Beispiele auf den Folien belegen: Gesundheitsreform, Schönheitschirurg, Wohnungsschlüssel verlangen obligatorisch ein Fugen-s.
+[25] (Folie 60)  => Das Passiv wird im deutschen Verbalsystem ausschließlich periphrastisch gebildet. | Das deutsche Passiv kann nicht synthetisch flektiert werden, sondern verlangt stets Hilfsverben (periphrastische Bildung).
+[26] (Folie 54–55)  => Schwache Maskulina wie 'Bär' zeichnen sich dadurch aus, dass sie im Akkusativ Singular eine Flexionsendung tragen. | Im Gegensatz zu starken Maskulina (die im Akkusativ Singular endungslos bleiben: den Hund-0) flektieren schwache Maskulina (den Bär-en).
+[27] (Folie 63)  => (Aussage falsch) | Aspekt wird im Deutschen nur lexikalisch ausgedrückt, nicht durch Flexion.
+[28] (Folie 65)  => Pronomen unterscheiden sich von Adjektiven unter anderem dadurch, dass sie nicht komparierbar sind. | Während Adjektive gesteigert werden können (Positiv, Komparativ, Superlativ), sind Pronomen nicht komparierbar.
+[29] (Folie 55)  => (Aussage falsch) | Kein Paradigma bei deutschen Nomina ist voll spezifiziert; Synkretismus (Formenzusammenfall) ist der Normalfall.
+[30] (Folie 65)  => Adverbien, Präpositionen und Konjunktionen gehören zu den unflektierbaren Wortarten. | Diese Wortarten weisen im Deutschen keinerlei Flexionsformen auf.
+[31] (Folie 20)  => (Aussage falsch) | Morpheme tragen (wenigstens) eine Bedeutung/Funktion; Phoneme sind die bedeutungsunterscheidenden Einheiten ohne eigene Bedeutung.
+[32] (Folie 55)  => Feminina flektieren im Deutschen im Singular nicht (am Nomen). | Stimmt: Feminine Nomen haben im Singular in allen vier Kasus dieselbe Form (die Frau, der Frau) (Folie 55).
+[33] (Folie 60)  => (Aussage falsch) | Nur Präsens und Präteritum sind synthetisch (Folie 60).
+[34] (Folie 51)  => Wörter lassen sich anhand ihrer Flexionskategorien Wortarten zuordnen. | Stimmt: Wortarten unterscheiden sich darin, wonach sie flektieren (Kasus, Tempus, Komparation usw.) (Folie 51, Folie 66).
+[35] (Folie 56) „Rudel – Rudel“ und „Gebirge – Gebirge“ sind Beispiele für eine Nullmarkierung des Plurals. => „Rudel – Rudel“ und „Gebirge – Gebirge“ sind Beispiele für eine Nullmarkierung des Plurals. | Der Plural wird hier nicht sichtbar markiert.
+[36] (Folie 17) Damit etwas ein Wort ist, muss es aus mindestens zwei Morphemen bestehen. => (Aussage falsch) | Nur komplexe Wörter lassen sich in kleinere Einheiten zerteilen.
+[37] (Folie 21) Was ist ein **Allomorph**? => Realisierungsvariante desselben zugrundeliegenden Morphems. | 
+[38] (Folie 32) Was ist ein **gebundenes** Morphem? => Morphem, das nicht selbständig als Wort vorkommen kann. | 
+[39] (Folie 41) Was ist ein **Flexionsmorphem**? => Affix an der Wortperipherie, das durch syntaktische Regeln gefordert wird. | 
+[40] (Folie 42) Was ist ein **Fugenelement**? => Aus phonologischen Gründen (Lauterleichterung) in Komposita eingefügtes Element ohne grammatische Funktion. | 
+[41] (Folie 37) Was ist **Suppletion**? => Formenbildung durch völlig verschiedene Wortstämme im Paradigma (z. B. gut – besser; bin – war). | 
+[42] (Folie 49) Was ist ein **Flexionsparadigma**? => Die Gesamtheit aller flektierten Wortformen eines lexikalischen Wortes. | 
+[43] (Folie 57) Was ist ein **Singularetantum**? => Nomen, das ausschließlich im Singular existiert (z. B. Mehl, Sand, Milch). | 
+[44] (Folie 60) Kategorien der Verbalflexion? => Person, Numerus, Tempus (synthetisch nur Präsens/Präteritum), Modus, Genus verbi (Passiv nur periphrastisch). | 
+[45] (Folie 61) Starke vs. schwache Verben? => Schwach: Präteritum mit -te (arbeitete). Stark: Vokalwechsel aus eigener Kraft (singen – sang – gesungen). | 
+[46] (Folie 42) Fugenelement? => Morph in Komposita zwischen Gliedern (Bauer+n+hof), meist Lauterleichterung, Grenzfall der Morphologie. | 
+[47] (Folie 54) Flexionsklasse? => Gruppe von Wörtern mit demselben Flexionsparadigma (Staat, Mann, Hund …). | 
+[48] (Folie 39) Zirkumfix? => Umfix, das den Stamm umschließt: ge-spiel-t. | 
+[49] (Folie 37) Suppletion? => Wechsel des Stammes selbst: bin – ist – war; gut – besser. | 

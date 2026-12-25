@@ -1,0 +1,112 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Graphematik vs. Orthographie**; Dependenz-, Autonomie- und Interdependenzhypothese (Folie 13–16).
+- **Schriftsysteme**: logographisch vs. phonographisch, Silben- und Alphabetschriften, flache vs. tiefe Systeme (Folie 19–24).
+- **Graph, Graphem, Allograph**; Wörter in Grapheme zerlegen (z. B. Woche: 4, Häschen: 6) (Folie 27–39).
+- **Vokallänge in der Schrift**: Schärfung (Doppelkonsonant) und Dehnung; quantitätsbasierter vs. silbenbasierter Ansatz (Folie 34–38).
+- Die **Schreibprinzipien**: phonographisch, morphologisch (Schemakonstanz), etymologisch, ästhetisch, syntaktisch, pragmatisch (Folie 41–46).
+
+### Sprache und Schrift
+- **Graphematik**: das Schriftsystem mit seinen Regularitäten, die sich in einer Sprachgemeinschaft spontan herausgebildet haben. **Orthographie**: das „richtige Schreiben“, von Institutionen in amtlichen Regelwerken normiert (Folie 13).
+
+:::vergleich Wie hängen Laut und Schrift zusammen? (Folie 14–16)
+# Dependenz
+- Schrift ist **sekundär**, sie bildet die Lautsprache ab
+- es gibt Sprachen ohne Schrift
+- man kann sprechen, ohne schreiben zu können
+# Autonomie
+- Schrift hat **eigene** Regeln
+- Großschreibung von Satzanfängen und Nomen
+- Akronyme (ARD, ZDF) spricht man nach der Schrift
+# Interdependenz
+- **gegenseitige** Abhängigkeit
+- mit Vorrang der gesprochenen Sprache (Glück, 2010)
+:::
+
+### Schriftsysteme
+:::baum Logographisch und phonographisch (Folie 19–23)
+Schriftsysteme
+  Logographisch :: Zeichen für Konzepte, ohne Lautbezug: Hieroglyphen, chin. 一 二 三, auch & + @
+  Phonographisch :: Bezug zur Lautung
+    Silbenschrift :: z. B. Vai, Japanisch
+    Alphabetschrift :: flach (Türkisch, Finnisch) oder tief (Englisch, Französisch)
+:::
+- **Tiefe** Systeme waren früher oft **flach**: Die Norm gilt lange, späterer Lautwandel kommt nicht in die Schrift (Folie 24).
+
+### Graph, Graphem, Allograph
+:::matrix Parallel zur Phonologie (Folie 27–31)
+ | Laut | Schrift
+konkrete Einheit | Phon `[a]` | Graph (Buchstabe)
+bedeutungsunterscheidend | Phonem `/a/` | Graphem `<a>`, `<sch>`
+Variante | Allophon | Allograph `<ü>`/`<ue>`, A/a
+:::
+- **Grapheme** sind die kleinsten **bedeutungsunterscheidenden** Einheiten der Schrift, nachweisbar mit Minimalpaaren: `<kippen>` – `<wippen>` (Folie 28). Ein Graphem kann aus mehreren Buchstaben bestehen: `<ch>`, `<sch>`, `<qu>` (Folie 27, Folie 32).
+- Die Beziehung Phonem–Graphem ist komplex: `/aː/` als `<a>` (Wal), `<aa>` (Saal), `<ah>` (kahl) (Folie 29).
+- Klammern: Phone `[ ]`, Phoneme `/ /`, Grapheme `< >` (Folie 48).
+
+### Vokallänge in der Schrift
+- Über 20 Vokalphoneme (mit Diphthongen), aber nur **8 Vokalbuchstaben**. Die Länge zeigt meist der **Kontext** (Folie 34).
+
+:::vergleich Schärfung und Dehnung (Folie 35–38)
+# Schärfung (Kurzvokal)
+- Doppelkonsonanz: Koppel, Flamme, Waffel
+- statt *kk → `<ck>`, statt *zz → `<tz>`
+- nie bei `<h>`, `<ch>`, `<sch>`
+# Dehnung (Langvokal)
+- Vokalverdopplung: Saat, Beet, Boot (nie *ii, *uu)
+- Dehnungs-h: Naht, Mohn, kühl
+- Dehnungs-e: Sieb, Lied, hier
+:::
+- **Quantitätsbasiert**: Folgt ein Konsonant, ist der betonte Vokal lang, folgen mehrere (oder eine Schreibgeminate), ist er kurz. Ausnahmen: Job, Chip, ab, mit (Folie 36).
+- **Silbenbasiert**: Die Doppelkonsonanz markiert ein **Silbengelenk**, wie `[p]` in Kippe (Folie 37).
+
+### Schreibprinzipien (Folie 41–46)
+| Prinzip | Idee | Beispiel |
+|---|---|---|
+| **phonographisch** | Schrift zeigt die Lautung („Schreib, wie du sprichst“) | Ideal, nie ganz erreicht |
+| **morphologisch** | verwandte Formen gleich schreiben (Schemakonstanz) | Kind wegen Kinder, nicht *Kint |
+| **etymologisch** | Herkunft bleibt erkennbar | Philosophie, aber Keks aus cakes |
+| **ästhetisch** | System einheitlich, keine Mischformen | Fotografie, nicht *Fotographie |
+| **syntaktisch** | Wortart und Funktion zeigen | Nomen und Satzanfang groß |
+| **pragmatisch** | Anrede zeigen | Sie, Ihnen |
+
+=== PRÜFPUNKTE ===
+[1] (Folie 43) Welches Prinzip der deutschen Orthographie ist verantwortlich dafür, dass das Wort `<Wind>` nicht *`<Wint>` geschrieben wird? => Das morphologische Prinzip (auch: Stammprinzip) | Aufgabe vom alten Klausurbogen. Die Form wird so geschrieben wie in Winde, obwohl man `[vɪnt]` spricht (Schemakonstanz, wie Kind – Kinder).
+[2] (Folie 38) In welchen der folgenden Wörter kommt das `<e>` als Dehnungszeichen vor? => lieben Papier | Aufgabe vom alten Klausurbogen (Kreuze dort ungeprüft), gelöst nach Folie 38: Dehnungs-e steht in `<ie>` wie in Lied. In Fe.ri.en gehört das e zu einer eigenen Silbe, Seele hat Vokalverdopplung, be-eilen zwei Wortteile, edel gar keins.
+[3] (Folie 39) Wie viele Grapheme hat das Wort „Häschen“? => 6 | `<h>` `<ä>` `<s>` `<ch>` `<e>` `<n>`: Hier ist es kein `<sch>`, denn s und ch gehören zu Häs- und -chen.
+[4] (Folie 14–15) Welche Beispiele zeigen die Autonomie der Schrift gegenüber der Lautsprache? => Nomen werden im Deutschen großgeschrieben. Akronyme wie ZDF spricht man nach den Buchstabennamen aus. | Großschreibung und Akronyme folgen eigenen Regeln der Schrift. Die anderen Aussagen stützen die Dependenzhypothese.
+[5] (Folie 37) Wie erklärt der silbenbasierte Ansatz das `<pp>` in „Kippe“? => Es markiert einen ambisilbischen Konsonanten, ein Silbengelenk. | `[p]` ist zugleich Koda der ersten und Ansatz der zweiten Silbe. Der quantitätsbasierte Ansatz erklärt dasselbe über die Vokallänge.
+[6] (Folie 44) „Philosophie“ behält das `<ph>` des Griechischen, „Keks“ (von engl. cakes) wurde ganz angepasst. Welches Prinzip ist hier im Spiel? => Etymologisches Prinzip | Bei Entlehnungen aus Prestigesprachen bleibt die Schreibung oft erhalten. Je häufiger ein Wort benutzt wird, desto stärker wird es angepasst.
+[7] (Folie 48) Welche Schreibweisen sind korrekt? => `[fɪlm]` für eine phonetische Umschrift `/z/` für ein Phonem `<sch>` für ein Graphem | Phone stehen in eckigen Klammern, Phoneme zwischen Schrägstrichen, Grapheme in spitzen Klammern.
+[8] (Folie 15) Welches Beispiel spricht für die Autonomie der Graphematik? => Großschreibung von Nomen und Satzanfängen (hat keine Entsprechung in der Lautung) | Folie 15: auch Akronyme wie ARD oder ZDF, deren Aussprache sich nach der Schrift richtet.
+[9] (Folie 16) Was meint Interdependenz von Laut- und Schriftsprache? => Gegenseitige Abhängigkeit, bei synchroner Dominanz der gesprochenen Sprachform | Laut und Schrift hängen voneinander ab, aber im heutigen Zustand (synchron) führt die gesprochene Sprache (Folie 16).
+[10] (Folie 20) Welches Schriftsystem ist die Vai-Schrift? => Eine Silbenschrift (Liberia) | Folie 20; auch das Japanische nutzt Silbenschriften (Folie 21).
+[11] (Folie 24) Warum gelten heute „tiefe“ Systeme als tief, obwohl sie früher flach waren? => Die Schrift wurde normiert und blieb konstant, während spätere Lautwandelprozesse nicht mehr abgebildet wurden | Folie 24: Normierung über Dialektgrenzen hinweg nivelliert Unterschiede.
+[12] (Folie 48) In welchen Klammern stehen Grapheme? => In spitzen Klammern <…> | Folie 48: Phone in eckigen, Phoneme in Schrägstrichen, Grapheme in spitzen Klammern.
+[13] (Folie 39) Wie viele Grapheme hat das Wort „schief“? => 4: <sch> <i> <e> <f> | So zählt es die Vorlesung bei „schief“: <sch> ist ein einziges Graphem, <i> und <e> zählen einzeln, dazu <f>, also vier. <sch> darf man nicht in <s> <c> <h> zerlegen (Folie 32, Folie 39).
+[14] (Folie 31) Was sind Allographen? => Verschiedene Realisierungsvarianten eines Graphems ohne Bedeutungsunterschied, z. B. <draußen> – <draussen> | Allographen sind Schreibvarianten eines Graphems ohne Bedeutungsunterschied, auch Groß- und Kleinbuchstaben. Rad/Rat ändert die Bedeutung und ist darum kein Fall davon (Folie 31).
+[15] (Folie 35) Was ist Schärfungsschreibung? => Doppelkonsonanz (Schreibgeminate) markiert den vorangehenden Vokal als kurz/ungespannt, z. B. Kittel, Halle | Folie 35. Ausnahmen: kein *Ehhe, *Bechcher.
+[16] (Folie 43) Welches Prinzip steht hinter „Kind – Kinder“ (statt *<kint>)? => Morphologisches Prinzip (Schemakonstanz) trotz Auslautverhärtung | Folie 43: Im Mittelhochdeutschen wurde die Auslautverhärtung noch geschrieben.
+[17] (Folie 43) Was bedeutet „Schemakonstanz“? => Verschiedene Vorkommen eines Wortes (Wortformen) sollen gleich geschrieben werden | Schemakonstanz: Ein Wort behält in allen Formen seine Gestalt (Kind wie Kinder, obwohl man [kɪnt] spricht) (Folie 43).
+[18] (Folie 44) Was fordert das etymologische Prinzip? => Bei Entlehnungen aus Prestigesprachen wird die Originalschreibung übernommen (Philosophie, Phänotyp) | Folie 44: mit der Zeit Anpassung (engl. cakes → Keks).
+[19] (Folie 42) Warum erreicht die Schrift nie das Ideal „Schreib wie du sprichst“? => Weil andere Prinzipien entgegenstehen und Schrift konservativ ist, während sich Sprache wandelt | Schrift folgt auch anderen Prinzipien (z. B. morphologisch) und ist konservativ: Die Aussprache wandelt sich, die Schreibung bleibt oft (Folie 42).
+[20] (Folie 38) In welchen Wörtern wird das `<h>` wirklich als Laut `[h]` gesprochen? Kreuzen Sie alle zutreffenden an. => Uhu Behörde Ahorn | In „Sahne“ und „Kuh“ ist das `<h>` nur Dehnungszeichen. In „Uhu“, „Be-hörde“ und „A-horn“ beginnt mit ihm eine Silbe, dort wird es gesprochen.
+[21] (Folie 32) Welche Zerlegungen in Grapheme sind richtig? Kreuzen Sie alle zutreffenden an. => Schuh: `<sch><u><h>` Buch: `<b><u><ch>` Quark: `<qu><a><r><k>` Tasche: `<t><a><sch><e>` | `<sch>`, `<ch>` und `<qu>` sind je ein Graphem. In „Stein“ steht am Anfang `<s>`, auch wenn man `[ʃ]` hört.
+[22] (Folie 14) Welche Aussagen sprechen für die Dependenzhypothese (Schrift hängt von der Lautsprache ab)? Kreuzen Sie alle zutreffenden an. => Viele Sprachgemeinschaften haben keine Schrift Man kann eine Sprache sprechen, ohne ihre Schrift zu beherrschen Meist bildet die Schrift die Lautsprache ab | Die beiden letzten Beispiele zeigen das Gegenteil: eigene Gesetze der Schrift (Autonomie).
+[23] (Folie 28)  => (Aussage falsch) | Aufgabe vom alten Klausurbogen. Grapheme sind bedeutungsunterscheidend, nicht bedeutungstragend.
+[24] (Folie 27, 32)  => Das Wort „Asche“ hat bei fünf Buchstaben nur drei Grapheme. | Aufgabe vom alten Klausurbogen: `<a>` `<sch>` `<e>`. `<sch>` ist ein Graphem aus drei Buchstaben (eigene Lösung nach Folie 27, Folie 32).
+[25] (Folie 14)  => Man kann kompetenter Sprecher einer Sprache sein, ohne ihre Schrift zu beherrschen. | Das stützt die Dependenzhypothese: Schrift ist sekundär.
+[26] (Folie 15)  => Die Aussprache von Akronymen wie ARD zeigt die Autonomie der Schrift. | Hier richtet sich die Aussprache nach den Buchstabennamen.
+[27] (Folie 31)  => Großbuchstaben werden als Allographen der Kleinbuchstaben aufgefasst. | Sie sind kontextuell vorhersagbar (Satzanfang, Nomen).
+[28] (Folie 31)  => (Aussage falsch) | Die Bedeutung ändert sich nicht. Es sind Allographen.
+[29] (Folie 45)  => Vor der Rechtschreibreform schrieb man „Schiffahrt“ mit nur zwei `<f>`. | Das war eine ästhetische Schreibnorm. Heute: Schifffahrt.
+[30] (Folie 44)  => (Aussage falsch) | Die Schreibung des Originals bleibt erhalten: etymologisches Prinzip.
+[31] (Folie 48)  => (Aussage falsch) | Grapheme in spitzen Klammern, Phoneme in Schrägstrichen (Folie 48).
+[32] (Folie 32)  => <ch> ist im Deutschen ein einzelnes Graphem. | Stimmt: <ch> steht in der Graphemliste als ein Graphem, obwohl es zwei Buchstaben sind (Folie 32).
+[33] (Folie 31) Was sind **Allographen**? => Realisierungsvarianten eines Graphems, die die Bedeutung nicht ändern: `<kühl>` – `<kuehl>`, auch Groß- und Kleinbuchstaben. | 
+[34] (Folie 23) Was ist ein **tiefes** Schriftsystem? => Laut und Buchstabe entsprechen sich unregelmäßig (Englisch, Französisch). | 
+[35] (Folie 24) Warum werden flache Schriftsysteme mit der Zeit tief? => Die Norm gilt über lange Zeiträume, späterer Lautwandel wird nicht in die Schrift übernommen. Außerdem wird nur ein Dialekt zum Standard. | 
+[36] (Folie 14) Was besagt die **Dependenzhypothese**? => Schrift ist ein sekundäres System, das auf der Lautsprache beruht (Primat des Mündlichen). | 
+[37] (Folie 44) Was besagt das **etymologische** Prinzip der Rechtschreibung? => Die Herkunft eines Wortes bleibt sichtbar: Philosophie. | 
+[38] (Folie 32) Welche Mehrbuchstaben-Grapheme hat das Deutsche? => `<qu>`, `<ch>`, `<sch>`. Dazu `<c>` und `<y>` nur in Fremdwörtern. | 
+[39] (Folie 43) Wie schrieb man Tag im Mittelhochdeutschen? => `<tac>`, aber Tage als `<tage>`: Die Auslautverhärtung stand noch in der Schrift. Heute gilt das morphologische Prinzip. | 

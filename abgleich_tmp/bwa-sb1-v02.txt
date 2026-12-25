@@ -1,0 +1,135 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Bildung** als Prozess und Ergebnis erklären; Humboldt (Selbstbildung, nie abgeschlossen) und Kant (frei handelnde Wesen) unterscheiden (Folie 6–9).
+- Die **pädagogischen Traditionen** Pestalozzi (Kopf, Herz, Hand), Montessori (Selbsttätigkeit, „Hilf mir, es selbst zu tun“) und weitere den Personen zuordnen (Folie 17–24).
+- **Ziele von Unterricht**: Bildungsziele, Kompetenz (Weinert 2000), Klafkis fünf Grundfragen, kategoriale Bildung (Folie 26–34).
+- **Steuerung**: Bildungsstandards der KMK (2003, Deutsch und Mathematik, Klasse 4), Kompetenz- statt Unterrichtsstandards, Kerncurricula in Hessen, IQB-Bildungstrend (Folie 31–46).
+- **Hattie**: Visible Learning, Durchschnittseffekt d = .40, Befunde richtig einordnen (Folie 47–54).
+- **Angebots-Nutzungs-Modell** und die Merkmale von Unterricht nach Doyle (Folie 57–62).
+
+### Bildung
+- Bildung ist **Prozess und Ergebnis** zugleich (Folie 7). Im Alltag meint sie Wissen, in der Erziehungswissenschaft **Persönlichkeitsentfaltung, Teilhabe, Selbst- und Mitbestimmung** (Folie 6).
+- **Humboldt (1792):** „Anregung aller Kräfte des Menschen“, die sich über die Aneignung der Welt zu einer selbstbestimmten Persönlichkeit entfalten. Bildung ist **Selbstbildung und nie abgeschlossen** (Folie 8–9).
+- **Kant (1803):** Erziehung zur Persönlichkeit, zu einem **frei handelnden Wesen** (Folie 8).
+
+| Humboldts Bildungskategorie | Bedeutung (Folie 9) |
+|---|---|
+| **Individualität** | einzigartige Ausgestaltung der eigenen Fähigkeiten und Haltungen |
+| **Totalität** | alle Kräfte des Menschen kommen zur Entfaltung |
+| **Universalität** | Teilhabe an allen Lebens- und Kulturbereichen |
+
+### Was ist guter Unterricht?
+:::kette Guter, wirksamer und qualitätvoller Unterricht nach Berliner (2005) (Folie 13–14)
+Guter Unterricht :: entspricht den Wertvorstellungen
+-> und
+Wirksamer Unterricht :: erreicht die Lernziele
+-> ergibt
+Qualitätvoller Unterricht :: ist beides
+:::
+
+- Drei **Perspektiven** (Terhart, 2002; Folie 12): **Allgemeine Didaktik** (Erziehungswissenschaft, Modelle der Unterrichtsgestaltung), **Lehr-Lernforschung** (vor allem Pädagogische Psychologie, viele Lernsituationen, meist quantitativ, Effekte), **Fachdidaktik** (domänenspezifische Lernprozesse).
+
+### Pädagogische Traditionen
+:::vergleich Drei Wertvorstellungen von gutem Unterricht (Folie 17–24)
+# Traditionelle Schulpädagogik
+- Herbart: Aufforderung zur **Selbsttätigkeit**, pädagogischer Takt
+- Pestalozzi: **Kopf, Herz, Hand**
+- Lehrkraft unterstützt Interessen und Fähigkeiten
+# Reformpädagogik (ab 1900)
+- Montessori: „Hilf mir, es selbst zu tun.“
+- Petersen (Jenaplan): Gespräch, Spiel, Arbeit, Feier
+- **Kindgemäßheit, Lebensnähe, Selbsttätigkeit**
+# Lernziel- und Kompetenzorientierung (seit 1960ern)
+- systematischer Aufbau von Wissen, Können, Verstehen
+- **Zielorientierung, Strukturiertheit, Wissenschaftsorientierung**
+:::
+
+### Ziele von Unterricht
+- **Zielkriterien** (Helmke, 2009; Folie 26): individuell oder kollektiv, Fachwissen oder fachübergreifend, kognitiv oder emotional-motivational, kurz- oder langfristig.
+- **Bildungsziele** (Weinert, 2000; Folie 27): intelligentes und anschlussfähiges Wissen, Schlüsselqualifikationen, Lernen lernen, soziale Kompetenzen, Werteorientierungen.
+- **Kompetenz** (Weinert, 2001; Folie 28): kognitive Fähigkeiten und Fertigkeiten, um Probleme zu lösen, **plus** die motivationalen, volitionalen und sozialen Bereitschaften, die Lösungen in variablen Situationen verantwortlich zu nutzen.
+- **Klafkis fünf Grundfragen** (1985; Folie 34): exemplarische Bedeutung, Gegenwartsbedeutung, Zukunftsbedeutung, Struktur, Zugänglichkeit. Grundlage ist die **kategoriale Bildung**. Nicht jeder Inhalt hat Bildungsgehalt.
+
+### Steuerung von Unterricht
+:::matrix Vom Lehrplan zu Bildungsstandards (Folie 31–37)
+ | Was steht drin? | Steuerung
+Lehrplan | staatlich verbindliche Lehrinhalte und -ziele (Wiater, 2009) | Input (Push)
+Curriculum | erwarteter Qualifikationserwerb, Lernbedingungen, Vermittlungsformen | Input (Push)
+Bildungsstandards | zu erreichende Kompetenzen zu Schulabschlüssen, kein Unterricht | Output (Pull)
+:::
+
+- **KMK 2003:** länderübergreifend verbindlich, für die Grundschule in **Deutsch und Mathematik, Klasse 4**. Es sind **Kompetenz-, keine Unterrichtsstandards** (Folie 38).
+- Funktionen: **Orientierung**, **Evaluation** als Diagnoseinstrument für Unterrichtsqualität, **Bildungsmonitoring** (IQB-Bildungstrend) (Folie 39–41).
+- **Hessen:** Kerncurricula seit 2011/12, mischen Bildungsstandards und Inhalte, dazu überfachliche Kompetenzen (Folie 43).
+- Standards zeigen, **ob** Ziele erreicht werden, aber nicht, **wie**. Das untersucht die Lehr-Lernforschung (Folie 46).
+
+### Was wirkt? Hattie
+- **Visible Learning (2009):** Synthese von Metaanalysen aus über 50.000 Studien. 2015: fast 1200 Metaanalysen, 195 Faktoren (Folie 47–49).
+- „**Almost everything works**“. Interessant ist, was über dem **Durchschnittseffekt d = .40** liegt (Folie 54).
+
+:::stufen Ausgewählte Effekte nach Hattie (2015), von schwach (unten) bis stark (oben) (Folie 51)
+Klassenwiederholung :: negativer Effekt
+Schülerkontrolle über das Lernen :: kaum Effekt
+Hausaufgaben :: positiv, unter d = .40
+Peer Tutoring, Time on Task :: über d = .40
+Formative Evaluation, problemlösender Unterricht :: hoch
+Micro Teaching :: höchster Wert der Auswahl
+:::
+
+### Unterricht ist komplex
+:::reihe Merkmale von Unterricht nach Doyle (2006) (Folie 57)
+mehr­dimensional
+simultan
+unmittelbar
+nicht vorher­sagbar
+öffentlich
+geschichtlich
+:::
+
+:::dreieck Didaktisches Dreieck nach Reusser (2005) (Folie 58)
+Lehrperson
+Lernende
+Gegenstand
+oben-links: Beziehung
+oben-rechts: Ausrichtung
+links-rechts: Aneignungsprozess
+:::
+- Lehrperson und Lernende verbindet die **pädagogische Beziehung**, Lehrperson und Gegenstand die **fachliche und fachdidaktische Ausrichtung**, Lernende und Gegenstand der **Aneignungsprozess**.
+
+### Angebots-Nutzungs-Modell
+:::kette Unterricht wirkt nur über die Nutzung (Kunter & Trautwein, 2026, nach Helmke, 2012) (Folie 60–62)
+Lehrperson
+Unterricht :: Angebot
+-> wird genutzt
+Lernaktivitäten :: Nutzung, getragen von Motivation und Anstrengung
+Wirkungen :: Erträge
+:::
+- Lernen ist ein **aktiver Prozess**. Die Nutzung bestimmen letztlich die Lernenden selbst, und sie unterscheidet sich zwischen ihnen (Folie 62).
+- Weitere Einflüsse: Familie, individuelles Lernpotenzial (Vorwissen, Intelligenz, Motivation, Selbstregulation), Schul- und Klassenmerkmale, kulturelle Rahmenbedingungen (Folie 60–61).
+- Tiefenmerkmale des Angebots: **Klassenführung, kognitive Aktivierung, konstruktive Unterstützung** (Folie 61).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 22) Auf einem Plakat im Klassenzimmer steht „Hilf mir, es selbst zu tun.“ Welche Zuordnung von Person und Tradition ist richtig? => Maria Montessori, Reformpädagogik | Der Satz stammt von Montessori, einer Vertreterin der Reformpädagogik. Petersen gehört ebenfalls dazu, steht aber für den Jenaplan.
+[2] (Folie 38–43) Welche Aussage zu den Bildungsstandards der KMK (2003) trifft zu? => Für die Primarstufe gibt es sie in Deutsch und Mathematik für Jahrgangsstufe 4. | Für die Grundschule gibt es Standards nur in Deutsch und Mathematik. Es sind Kompetenzstandards, und die Länder sind verpflichtet, sie umzusetzen.
+[3] (Folie 51–54) Ein Kollege sagt: „Hausaufgaben haben laut Hattie einen positiven Effekt, also gehören sie zu den wirksamsten Maßnahmen.“ Was ist an der Folgerung falsch? => Fast alles wirkt positiv. Interessant ist erst ein Effekt über d = .40, und Hausaufgaben liegen darunter. | „Almost everything works“: Ein positiver Effekt allein sagt wenig. Hausaufgaben liegen in der Auswahl unter dem Durchschnittseffekt von d = .40.
+[4] (Folie 60–62) Frau Zander hat eine sorgfältig geplante Stunde zur Zelle gehalten. Einige Kinder lernen trotzdem kaum etwas, weil sie sich nicht anstrengen. Wie erklärt das Angebots-Nutzungs-Modell diesen Befund? => Unterricht ist ein Angebot. Ob gelernt wird, hängt von der Nutzung durch die Lernenden ab. | Lernen ist ein aktiver Prozess. Die Nutzung des Angebots bestimmen die Lernenden selbst, mitgetragen von Motivation und Anstrengungsbereitschaft.
+[5] (Folie 14) Ein Lehrer erreicht seine Lernziele zuverlässig, stellt dabei aber schwache Kinder regelmäßig vor der Klasse bloß. Wie ist sein Unterricht nach Berliner (2005) einzuordnen? => Wirksam, aber nicht gut und damit nicht qualitätvoll | Er erreicht die Ziele (wirksam), verletzt aber Wertvorstellungen (nicht gut). Qualitätvoll ist nur, was beides erfüllt.
+[6] (Folie 19) Welche Idee vertrat Pestalozzi? => Erziehung vermittelt zwischen Natur und Kultur und bildet Kopf, Herz und Hand. | Kopf, Herz und Hand stehen für Pestalozzi. Die Grundformen stammen aus Petersens Jenaplan, die vorbereitete Umgebung von Montessori, die Grundfragen von Klafki.
+[7] (Folie 18) Nach Herbart (1804) kann der Erzieher die innere Kraft des Zöglings nicht selbst erschaffen. Was ist dann seine Aufgabe? => Sie in eine Lage bringen, in der sie sich selbst erhebt | Folie 18: Der Erzieher fordert zur Selbsttätigkeit auf und unterstützt; die Bildung geschieht im Zögling selbst.
+[8] (Folie 20) Welches Verständnis von „gutem Unterricht“ gehört zur traditionellen Schulpädagogik (Herbart)? => Heranführen an Gegenstände und Auseinandersetzung mit Inhalten | Folie 20: Die traditionelle Schulpädagogik stellt die Auseinandersetzung mit Inhalten in den Mittelpunkt (mit pädagogischem Takt). Die Entfaltung gehört zur Reformpädagogik, der Kompetenzaufbau zur Lernziel- und Kompetenzorientierung.
+[9] (Folie 14)  => (Aussage falsch) | Wirksam heißt: erreicht die Ziele. Gut heißt: entspricht den Wertvorstellungen. Erst beides zusammen ist qualitätvoll.
+[10] (Folie 20)  => Montessori, Petersen und Dewey stehen für die Reformpädagogik, die um 1900 aufkam. | So ordnet die Vorlesung die drei ein.
+[11] (Folie 51)  => (Aussage falsch) | Hausaufgaben wirken positiv, liegen aber deutlich unter d = .40.
+[12] (Folie 34)  => (Aussage falsch) | Klafki betont ausdrücklich, dass nicht jeder Inhalt einen Bildungsgehalt aufweist.
+[13] (Folie 62)  => (Aussage falsch) | Die Nutzung durch die Lernenden ist entscheidend, und sie hängt von Motivation, Lernpotenzial und Kontext ab.
+[14] (Folie 19)  => (Aussage falsch) | Er schreibt das Gegenteil: Erziehung muss Hindernissen einer angemessenen Entwicklung entgegenwirken.
+[15] (Folie 6) Was meint Bildung in der Erziehungswissenschaft (im Unterschied zum Alltag)? => Persönlichkeitsentfaltung und umfassende Teilhabe, Selbst- und Mitbestimmungsfähigkeit. Im Alltag meint Bildung eher Wissen und Zugang zur „Hochkultur“. | 
+[16] (Folie 8) Was ist Erziehung für Kant (1803)? => Erziehung zur Persönlichkeit, zu einem frei handelnden Wesen, das sich selbst erhalten und Glied der Gesellschaft sein kann. | 
+[17] (Folie 37) Was sind **Bildungsstandards**? => Eine Auflistung der Kompetenzen, die zu bestimmten Schulabschlüssen erreicht sein sollen. Sie legen den Unterricht nicht fest (Outputorientierung). | 
+[18] (Folie 33) Was ist ein **Lehrplan** (Wiater, 2009)? => Eine staatlich verbindliche, geordnete Zusammenfassung von Lehrinhalten und Lehrzielen für bestimmte Zeiträume, Schulformen und Fächer. | 
+[19] (Folie 31) Was unterscheidet ein **Curriculum** vom Lehrplan? => Es beschreibt den erwarteten Qualifikationserwerb für einen Zeitraum und nennt dazu Fächer, Lernbedingungen und Vermittlungsformen. | 
+[20] (Folie 12) Was kennzeichnet die **Allgemeine Didaktik** als Perspektive auf Unterricht? => Teil der Erziehungswissenschaft, Theorie und Praxis der Unterrichtsgestaltung, oft Modelle. | 
+[21] (Folie 19) Wofür steht Pestalozzi? => Erziehung vermittelt zwischen Natur und Kultur. Naturgemäße Erziehung bildet Kopf (intellektuell), Herz (sittlich) und Hand (praktisch). | 
+[22] (Folie 38) Für welche Fächer gibt es in der Grundschule Bildungsstandards der Kultusministerkonferenz (KMK)? => Für Deutsch und Mathematik, Jahrgangsstufe 4 (Beschluss 2003). | 
+[23] (Folie 41–42) Was zeigt der **IQB-Bildungstrend** (Institut zur Qualitätsentwicklung im Bildungswesen)? => Ob die Bildungsstandards erreicht werden (turnusmäßige Überprüfung). Mindeststandard für den Mittleren Schulabschluss ist Kompetenzstufe 2. 2024 verfehlten ihn in Hessen in Mathematik 38,5 % der Neuntklässler. | 
+[24] (Folie 47–48) Was ist Hatties „Visible Learning“ (2009)? => Eine Synthese von Metaanalysen zur Frage „What works?“ aus über 50.000 Studien mit mehr als 83 Millionen Lernenden, geordnet zu einer Rangreihe von Einflussfaktoren. | 

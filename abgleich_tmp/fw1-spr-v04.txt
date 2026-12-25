@@ -1,0 +1,88 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Silbenaufbau**: Ansatz, Nukleus, Koda; Nukleus + Koda = Reim (Folie 12–23).
+- **Regeln**: komplexe Koda → einfacher Nukleus; Ausnahme koronale Obstruenten; Ansatzmaximierung; Sonoritätsabfolgebeschränkung und -hierarchie; Affrikaten (Folie 28–42).
+- **Ambisyllabizität** (Silbengelenk, z. B. Kippe) (Folie 45–46).
+- **Andere Sprachen**: Hawaiianisch und Japanisch (Moren), Vokalharmonie im Türkischen (Folie 48–51).
+- Silbenstrukturen und mögliche/unmögliche Wörter **selbst bestimmen** können (Übungsaufgaben Folie 55).
+
+### Die Silbe
+- Die Silbe gilt als **kleinste suprasegmentale Sprecheinheit**. Prosodische Struktur bildet Domänen für Regeln: Auslautverhärtung in Mund `[mʊnt]`, aber Mun.des `[mʊndəs]` (Folie 12–13).
+- Jede Silbe hat mindestens einen **Nukleus** (Silbenkern, meist ein Vokal): Be.a `[beː.a]` (Folie 13).
+- Meist gibt es einen **Ansatz** (Onset, Anfangsrand), oft eine **Koda** (Endrand). Beide können komplex sein: schlank `[ʃlaŋk]`, Rumpf `[ʁʊmpf]` (Folie 14).
+- **Nukleus + Koda = Reim**. Deshalb reimen sich Saum, Raum, Baum: Nukleus und Koda hängen eng zusammen, Ansatz und Nukleus nicht (Folie 17–18).
+
+:::silbe Silbenstruktur von „Rumpf“ (nach Folie 23)
+Ansatz: ʁ
+Nukleus: ʊ
+Koda: m pf
+:::
+
+### Regeln für die Silbe
+- **Komplexe Koda → einfacher Nukleus** (ungespannter Kurzvokal): Hanf `[hanf]`, aber nicht *`[haːnf]`. **Komplexer Nukleus → keine oder höchstens einfache Koda** (Folie 28).
+- Ausnahme: **koronale Obstruenten** `[s, t]` dürfen dazukommen: Mond `[moːnt]`, Haupt, Jagd, Obst, oft bei flektierten Formen wie (du) steigst (Folie 29).
+- **Ansatzmaximierung**: Silben sollen einen Ansatz haben, und komplexe Ansätze werden bevorzugt: Ma.tro.se `[ma.tʁoː.zə]`, nicht *`[mat.ʁoː.zə]`, We.ge `[veː.gə]` (Folie 30). Auch der Glottalverschluss in `[ʔaːbɐ]` füllt den Ansatz (Folie 14).
+
+:::stufen Sonoritätshierarchie: zum Nukleus hin steigt die Sonorität (Folie 33–34)
+Plosive :: am wenigsten sonor
+Frikative
+Nasale
+Liquide
+Vokale :: am sonorsten, Silbengipfel
+:::
+
+- **Sonoritätsabfolgebeschränkung**: Von den Rändern zum Nukleus nimmt die Sonorität zu, zu den Rändern hin ab. Deshalb gibt es `[amt]` und `[alm]`, aber nicht *`[atm]` und *`[aml]` (Folie 33, Folie 42).
+
+:::vergleich Komplexe Ansätze und Kodas im Deutschen (Folie 36–39)
+# Ansatz
+- ✓ Obstruent + Sonorant: Blau, Traum, Pflaume
+- ✓ selten Plosiv + Nasal: knapp, gnädig
+- ✓ Frikativ + Plosiv nur mit `[s]`/`[ʃ]`: Skat, Spiel
+- ✗ *dl, *tl, *sn, *sl, *fn (engl. Snack)
+# Koda
+- ✓ Sonorant + Obstruent: stark, Sumpf
+- ✓ Liquid + Nasal: Film, Wurm
+- ✓ Frikativ + Plosiv: Haft, acht, Ast
+- ✗ *fk, *sk, *fp, *sp (engl. ask, wasp)
+:::
+
+- **Affrikaten** sind homorgan gebildete Plosiv-Frikativ-Abfolgen: `[pf]`, `[ts]`, `[tʃ]` (Topf, Hatz, Matsch). In der Koda würden sie die Sonoritätsabfolge verletzen, deshalb werten manche sie als **ein** Segment (umstritten) (Folie 40).
+
+### Ambisyllabizität
+- Kippe `[kɪpə]` vs. Kiepe `[kiːpə]`: In Kippe ist `[p]` zugleich Koda der ersten und Ansatz der zweiten Silbe, ein **Silbengelenk** (keine Geminate wie ital. città) (Folie 45–46).
+- Betonte Silben müssen mindestens **zwei Reimpositionen** besetzen: Langvokal oder Kurzvokal mit Koda (Folie 46).
+
+### Übung: mögliche deutsche Wörter?
+Möglich: *Tumpf, Pfimp*. Unmöglich: *\*Bmakf, \*Fpim, \*Kanl*, weil sie die Sonoritätshierarchie verletzen (Lösung aus Sitzung 5).
+
+### Andere Sprachen
+- **Hawaiianisch** und **Japanisch** erlauben (fast) keine Koda: ticket → kikiki, Starbucks → sutābakkusu. Der eingefügte Vokal ist eine **Epenthese** (Folie 48–49).
+- Japanisch zählt **Moren** statt Silben: kekkon hat 2 Silben, aber 4 Moren (ke-k-ko-n) (Folie 50).
+- **Vokalharmonie** im Türkischen: dal – dal**lar**, diş – diş**ler**. Nach hinteren Vokalen *-lar*, nach vorderen *-ler* (Folie 51).
+
+=== PRÜFPUNKTE ===
+[1] (Folie 14, 28, 34) Kreuzen Sie alle Aussagen an, die für die Silbenstruktur des Wortes „Film“ `[fɪlm]` zutreffen. => Der Nukleus enthält einen Kurzvokal. Der Silbenreim enthält den Vokal im Nukleus und eine doppelt besetzte Koda. Die Sonorität der Laute `[l]` und `[m]` in der Koda ist höher als die des Frikativs im Ansatz. | Aufgabe von einem alten Klausurbogen, gelöst nach den Folien: einsilbig, Ansatz `[f]`, Reim `[ɪlm]` (drei Laute) mit Kurzvokal und komplexer Koda. Liquide und Nasale sind sonorer als Frikative.
+[2] (Folie 42) Warum gibt es Silben wie `[amt]` und `[alm]`, aber nicht `[atm]` und `[aml]`? => In der Koda muss die Sonorität vom Nukleus weg abnehmen, bei `[tm]` und `[ml]` stiege sie wieder. | Vokale > Liquide > Nasale > Frikative > Plosive. In der Koda muss die Sonorität abnehmen: `[m]` vor `[t]` geht, `[t]` vor `[m]` nicht.
+[3] (Folie 30) Warum wird „Matrose“ als `[ma.tʁoː.zə]` und nicht als `[mat.ʁoː.zə]` silbifiziert? => Ansatzmaximierung: Ein komplexer Ansatz wird einfacher Koda plus einfachem Ansatz vorgezogen. | Das ist das Beispiel der Vorlesung für die Ansatzmaximierung. `[t]` darf sehr wohl in der Koda stehen (Mond, Haft).
+[4] (Folie 36–37) Welche Konsonantenfolgen sind im Deutschen als komplexer Ansatz erlaubt? => `[bl]` wie in Blau `[ʃt]` wie in Steuer `[kn]` wie in knapp | Obstruent + Sonorant ist der Normalfall, Plosiv + Nasal selten, Frikativ + Plosiv nur mit `[s]`/`[ʃ]`. *tl, *sn und *fn gibt es nicht.
+[5] (Folie 49) Im Japanischen wird „Starbucks“ zu sutābakkusu. Welche Aussagen treffen zu? => Die eingefügten Vokale vermeiden konsonantische Kodas. Das Einfügen eines Stützvokals ist eine Epenthese. | Japanisch erlaubt außer `/n/` und Geminaten keine Kodas, deshalb wird oft `/u/` eingefügt. Das Einfügen eines Lauts ist eine Epenthese.
+[6] (Folie 51) Türkisch: dal – dallar (Zweig – Zweige), diş – dişler (Zahn – Zähne). Was zeigt sich hier? => Vokalharmonie: Die Pluralendung richtet sich nach dem Vokal des Stamms. | Nach hinteren Vokalen steht -lar, nach vorderen -ler. Die Varianten sind nicht frei austauschbar.
+[7] (Folie 13) Welche Silbenbestandteile sind in „Bea“ [beː.a] in der zweiten Silbe vorhanden? => Nur ein vokalischer Nukleus | Folie 13: Jede Silbe hat mindestens einen Nukleus (i. d. R. ein Vokal).
+[8] (Folie 17) Warum reimen sich Saum, Raum, Baum, kaum? => Nukleus und Koda (also der Reim) stimmen überein | Folie 17: Nukleus und Koda sind voneinander abhängig, Ansatz und Nukleus nicht.
+[9] (Folie 29) Welche Ausnahme gilt für „überkomplexe“ Silben wie Mond [moːnt] oder Obst? => Koronale Obstruenten ([s], [t]) dürfen zusätzlich im Reim stehen | Folie 29; gilt oft für flektierte Wörter wie (des) Arzts.
+[10] (Folie 38) Welche Abfolge ist in der Koda unproblematisch? => Sonorant–Obstruent (z. B. Berg, Bank, Sumpf) | Folie 38: In der Koda läuft die Sonorität umgekehrt wie im Ansatz.
+[11] (Folie 40) Was ist eine Affrikate? => Eine Verbindung aus Plosiv und homorganem Frikativ, die wie ein Laut behandelt wird (z. B. [pf], [ts]) | Affrikate = Plosiv plus Frikativ am selben Artikulationsort ([pf], [ts]), oft als ein Segment gezählt, weil sie sonst die Sonoritätsabfolge in der Koda verletzen würde (Folie 40).
+[12] (Folie 51) Was ist die Vokalharmonie im Türkischen? => Die Pluralendung passt sich dem Stammvokal an (dal–dallar, diş–dişler) | Folie 51: Domäne für phonologische Prozesse.
+[13] (Folie 30) Welche Aussagen zum Silbenansatz stimmen? Kreuzen Sie alle zutreffenden an. => „Ei“ wird am Anfang mit Glottalverschluss `[ʔ]` gesprochen Der Glottalverschluss besetzt dann den Ansatz Die zweite Silbe von „Theo“ hat keinen Ansatz | Im Deutschen hat jedes Wort am Anfang einen Ansatz; ohne sichtbaren Konsonanten steht der Glottalverschluss. Ansatzlos sind nur Fälle wie die zweite Silbe in „Bea“ oder „Theo“.
+[14] (Folie 14)  => Nukleus und Koda bilden zusammen den Reim. | Deshalb reimen sich Saum, Raum und Baum.
+[15] (Folie 29)  => „Mond“ `[moːnt]` verstößt nicht gegen die Silbenregeln, weil `[t]` ein koronaler Obstruent ist. | Koronale Obstruenten `[s, t]` dürfen im Reim überkomplexer Silben stehen.
+[16] (Folie 34)  => Liquide sind sonorer als Nasale. | Vokale > Liquide > Nasale > Frikative > Plosive.
+[17] (Folie 34)  => (Aussage falsch) | Plosive stehen in der Hierarchie ganz unten.
+[18] (Folie 42)  => Die Silbe `[atm]` ist im Deutschen nicht möglich, weil die Sonorität in der Koda wieder ansteigen würde. | Der Nasal `[m]` ist sonorer als der Plosiv `[t]`. In der Koda muss die Sonorität abnehmen.
+[19] (Folie 36)  => (Aussage falsch) | Sie fehlen im Deutschen (nur in Fremdwörtern wie Snack).
+[20] (Folie 40)  => (Aussage falsch) | In manchen Darstellungen werden sie als ein Segment gewertet, das ist aber umstritten.
+[21] (Folie 46)  => (Aussage falsch) | Es ist ein Silbengelenk: ein Laut, der zu zwei Silben gehört, keine doppelte Artikulation.
+[22] (Folie 49)  => Das Japanische erlaubt außer `/n/` und Geminaten keine Kodas. | Daraus ergeben sich regelmäßige KV-, V- oder KVV-Silben.
+[23] (Folie 13)  => (Aussage falsch) | Pflicht ist nur der Nukleus (Folie 13).
+[24] (Folie 38)  => (Aussage falsch) | Dort gilt Sonorant–Obstruent (Folie 38).
+[25] (Folie 46) Silbengelenk? => Ambisilbischer Konsonant (z. B. /p/ in Kippe), gehört zu zwei Silben, keine Geminate. | 

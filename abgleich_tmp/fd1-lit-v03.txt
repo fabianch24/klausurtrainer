@@ -1,0 +1,97 @@
+=== ZUSAMMENFASSUNG ===
+### Klausurrelevant: Das musst du können
+- **Basale Leseprozesse**: Dual Cascaded Route Model, Sichtwortschatz, Graphem-Phonem-Korrespondenz (Folie 4–5).
+- **Probleme auf der basalen Ebene**: phonologische Bewusstheit, Wortabruf, Buchstabenerkennung, silbisches Lesen (Folie 7).
+- **Blicksteuerung** schwacher Leser: kleine Sakkaden, häufige Fixationen und Regressionen (Folie 12–13).
+- **Diagnose und Förderung** auf der basalen Ebene (Folie 15–23).
+
+### Modelle basaler Leseprozesse
+- **Dual Cascaded Route Model** (Coltheart et al., 2001): Wörter werden über den **Sichtwortschatz** direkt erkannt oder über die **Graphem-Phonem-Korrespondenz (GPK)** erlesen. Beteiligt sind unter anderem Sehfähigkeit, Buchstabenerkennung, phonologische Bewusstheit (z. B. Silbenerkennen), Wortabrufgeschwindigkeit und Wortschatz (Folie 4).
+
+:::kette Simple View of Reading (Gough & Tunmer, 1986), wie auf der Folie (Folie 5)
+Decodierfähigkeit :: Wörter erlesen
+-> und
+Hörverstehen :: Sprache verstehen
+-> ergibt
+Leseverstehen
+:::
+- Auf der Folie steht „Hörverstehen + Decodierfähigkeit“. *Im Original ist es ein Produkt: Fehlt einer der beiden Teile, entsteht kein Leseverstehen (eigene Ergänzung).*
+
+### Probleme auf der basalen Ebene (Folie 7)
+- mangelnde **phonologische Bewusstheit**, langsamer **Wortabruf**, Probleme bei der **Buchstabenerkennung**, mangelnde **GPK**, verzögertes **silbisches Lesen**, Probleme beim Aufbau eines **Sichtwortschatzes**.
+
+### Blicksteuerung
+:::matrix Entwicklung der Blicksteuerung (Rayner et al., 2006) (Folie 12)
+ | 1. Klasse | 4. Klasse | Erwachsene
+Fixationsdauer | 355 ms | 266 ms | 233 ms
+Fixationen pro 100 Wörter | 191 | 121 | 94
+Regressionen | 28 % | 26 % | 14 %
+:::
+- Leseanfänger und schwache Leser: **kleine Sakkaden, häufige Fixationen, häufige Regressionen**, stark am einzelnen Buchstaben orientiert. Bei flüssigen Lesern (oft schon ab Klasse 2) läuft das unbewusst (Folie 13).
+
+### Diagnose und Förderung
+:::matrix Diagnoseverfahren für die basale Ebene (Folie 15)
+ | getestetes Konstrukt
+ZLT-II: Schnelles Benennen (SB) | Wortabrufgeschwindigkeit
+ZLT-II: Pseudowörter nachsprechen (PWN) | phonologisches Rekodieren
+ZLT-II: Silbentrennung mündlich (STM) | phonologische Verarbeitung, Silbenerkennung
+ZLT-II: Wortlesetest (WLT) | Worterkennung
+ZLT-II: Pseudowörter lesen (PWL) | GPK
+TEPHOBE-R | phonologische Bewusstheit, Wortabrufgeschwindigkeit
+AiDe-L in KOMPASS | Buchstabenerkennung, Worterkennung
+:::
+
+:::matrix Passende Förderverfahren (Folie 19–22)
+ | als wirksam getestet
+phonologische Bewusstheit | Würzburger Sprachtraining (WST)
+Buchstabenerkennung und GPK | Lautarium
+Silbenlesen | PotsBlitz
+Wortschatz und Sprachkenntnisse | Verfahren der DaF/DaZ-Didaktik
+:::
+- Weitere Materialien: Anlaut-Puzzle, Wortfächer, Silben-Wickelkarten, Wortmaschine, Halli-Galli (Folie 23–28).
+### Lektüre Förderung der Leseflüssigkeit
+Leseflüssigkeit ist die Brücke zwischen Worterkennung und Textverstehen. Gold zeigt, wie man sie diagnostiziert und fördert. Ergebnis: Gezielte Lautleseverfahren helfen schwachen Lesern mehr als reines Viellesen.
+- Leseflüssigkeit heißt: **fehlerfrei**, **automatisiert**, **schnell** und angemessen **betont und segmentiert** lesen.
+- Als Mindesttempo für flüssiges Lesen gelten 100 Wörter pro Minute (**WPM**).
+- Es gibt drei Niveaus: **Unabhängigkeitsniveau** (über 100 WPM, über 95 % korrekt), Instruktionsniveau und **Frustrationsniveau** (unter 40 WPM oder über 20 % Fehler).
+- Formelle Verfahren sind normierte Tests wie **WLLP-R**, **SLS 2–9** oder **ELFE II**.
+- Informelle Verfahren wie **Lautleseprotokolle** zeigen schnell den Förderbedarf.
+- Stilles, ungesteuertes Lesen soll den Sichtwortschatz erweitern.
+- Leseschwache Kinder profitieren ohne Anleitung kaum davon.
+- Sie arbeiten mit Lenkung, Kontrolle und Korrektur und mit wiederholtem Lesen.
+- Das **Reihumlesen** gilt als unwirksam (keine Wiederholung, sozialer Druck).
+- Beim **Paired Reading** üben ein stärkeres und ein schwächeres Kind gemeinsam.
+- **Scaffolding**: Der „Lese-Trainer“ hilft dem „Lese-Sportler“ und baut die Hilfe nach und nach ab.
+- Lese-Trainer und Lese-Sportler lesen gemeinsam auf ein Zeichen hin.
+- Bei Fehlern lobt und korrigiert der Trainer innerhalb von vier Sekunden, dann Neustart am Satzanfang.
+- Wer sicher ist, gibt ein Signal und liest allein weiter.
+- Jeder Text wird mindestens viermal fehlerfrei gelesen (Stempel der Lehrperson).
+- Peer-Tutoring mit wiederholtem Lautlesen verbessert Leseflüssigkeit und Sichtwortschatz.
+- Frankfurter Studien (Gold & Rosebrock 2017), über 500 Sechstklässler: deutliche Verbesserung mit Transfer aufs Textverstehen.
+- Bei Drittklässlern waren die Effekte geringer; 30 % fanden das Training langweilig, 20 % zu schwierig (zu wenig angepasst).
+- „Lese-Sportler“ (Kawohl 2015) verbindet Lese-Sprints mit Tandems und reziprokem Lesen (Zusammenfassen, Vorhersagen, Klären).
+- Müller et al. (2013) verbinden Leseflüssigkeit, Strategien und silbenbasiertes Worttraining in 25 Sitzungen.
+Leseflüssigkeit: Schnell, fehlerfrei und betont lesen können.
+WPM: Wörter pro Minute, Maß für das Lesetempo.
+Frustrationsniveau: Lesen ist überfordernd: unter 40 WPM oder über 20 % Fehler.
+Formelle Verfahren: Genormte, standardisierte Tests.
+Vielleseverfahren: Viel und still lesen, um Wortschatz und Routine aufzubauen.
+Lautleseverfahren: Gelenktes, wiederholtes lautes Lesen.
+Scaffolding: Hilfe geben und schrittweise wieder zurücknehmen.
+Leseflüssigkeit trägt das Textverstehen; schwache Leser brauchen begleitetes, wiederholtes Lautlesen statt ungestützten Viellesens.
+
+=== PRÜFPUNKTE ===
+[1] (Folie 12) Wie verändert sich die Zahl der Fixationen pro 100 Wörter von der 1. Klasse bis zum Erwachsenenalter (Rayner et al., 2006)? => Sie sinkt etwa auf die Hälfte, von 191 auf 94. | 191 Fixationen in Klasse 1, 94 bei Erwachsenen.
+[2] (Folie 4) Nach dem Dual Cascaded Route Model gibt es zwei Wege zum Wort. Was braucht man vor allem für den direkten Weg? => Einen Sichtwortschatz gespeicherter Wörter | Bekannte Wörter werden direkt aus dem Sichtwortschatz erkannt, unbekannte über Graphem-Phonem-Zuordnung erlesen.
+[3] (Folie 12) Wie verändert sich laut der Tabelle von Rayner et al. (2006) die Fixationsdauer von der 1. Klasse bis zum Erwachsenenalter? => Sie sinkt von etwa 355 auf etwa 233 Millisekunden | Die Fixationsdauer sinkt von 355 auf 233 ms. 191 und 94 sind die Fixationen pro 100 Wörter.
+[4] (Folie 12) Was zeigen die Daten zur Blicksteuerung (Rayner und andere 2006) von der 1. Klasse bis zum Erwachsenenalter? => Die Fixationen werden im Durchschnitt kürzer. Für 100 Wörter sind weniger Fixationen nötig. Erwachsene springen seltener zurück als Kinder der 1. Klasse. | Die Fixationsdauer sinkt von 355 auf 233 Millisekunden, die Fixationen je 100 Wörter von 191 auf 94 und der Anteil der Regressionen von 28 auf 14 Prozent.
+[5] (Folie 13)  => Leseanfänger machen kleine Sakkaden und fixieren häufig. | Dazu kommen häufige Regressionen.
+[6] (Folie 12)  => (Aussage falsch) | Auch Erwachsene springen zurück, aber seltener: 14 % gegenüber 28 % in Klasse 1.
+[7] (Folie 15)  => (Aussage falsch) | Er prüft die Wortabrufgeschwindigkeit. Textverstehen prüft der Textabschnitt mit Fragen.
+[8] (Folie 15) Ein Wortlesetest wie der WLT prüft die Worterkennung. => Ein Wortlesetest wie der WLT prüft die Worterkennung. | Die Übersicht der Diagnoseverfahren ordnet den WLT der Worterkennung zu.
+[9] (Folie 15) Die Aufgabe „Pseudowörter nachsprechen“ prüft vor allem das Textverstehen. => (Aussage falsch) | Sie prüft das phonologische Rekodieren.
+[10] (Folie 7) Was ist die **Graphem-Phonem-Korrespondenz** (GPK)? => Die Zuordnung von Schriftzeichen (Graphemen) zu Lauten (Phonemen). | 
+[11] (Folie 11) Was ist eine **Fixation** beim Lesen? => Der Blick verweilt kurz auf einer Stelle. | 
+[12] (Folie 12) Was ist eine **Regression** beim Lesen? => Der Blick springt im Text zurück. | 
+[13] (Folie 15) Der Zürcher Lesetest (ZLT-II) ist ein Diagnoseverfahren mit mehreren Untertests. Was misst der Untertest **Schnelles Benennen**? => Die Wortabrufgeschwindigkeit, also wie schnell ein Kind Wörter aus dem Gedächtnis abruft. | 
+[14] (Folie 15) Zürcher Lesetest (ZLT-II): Was misst der Untertest **Pseudowörter lesen** (erfundene Wörter vorlesen)? => Die Graphem-Phonem-Korrespondenz (GPK), also die Zuordnung von Buchstaben zu Lauten. | 
