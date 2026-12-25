@@ -187,7 +187,7 @@
   {
    "id": "fd1-v2-za04",
    "vl": 2,
-   "text": "Messmodelle dienen auch dazu, die Ergebnisse des Bildungssystems zu beobachten.",
+   "text": "Messmodelle dienen nicht nur der Diagnose, sondern auch der Beobachtung der Ergebnisse des Bildungssystems.",
    "wahr": true,
    "erklaerung": "Neben der Diagnose Einzelner dienen sie dem Monitoring, das politische Entscheidungen stützt.",
    "folie": 16
@@ -195,7 +195,7 @@
   {
    "id": "fd1-v2-za05",
    "vl": 2,
-   "text": "Nach Weinert gehören nur kognitive Fähigkeiten zu einer Kompetenz, die Motivation nicht.",
+   "text": "Nach Weinert gehören zu einer Kompetenz kognitive Fähigkeiten, die Motivation zählt dagegen nicht dazu.",
    "wahr": false,
    "erklaerung": "Weinert zählt auch motivationale, volitionale und soziale Bereitschaften dazu.",
    "folie": 3

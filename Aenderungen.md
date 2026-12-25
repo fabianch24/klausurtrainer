@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.43 Neue Lerninhalte gegengelesen (25.12.2026):** Fragen und Ergänzungen aus 7.35 und 7.39 bis 7.42 noch einmal gegen Folien und Quellen gelesen, inhaltlich kein Fehler. Behoben: In den neuen Wahr/Falsch-Aussagen der Literaturdidaktik verrieten Wörter wie „nur“ oder „keine“ die falschen; elf umformuliert.
+
 - **7.42 Begriffe mit Quellen aus dem Netz (25.12.2026):** Über die Folie hinaus erklärt und so gekennzeichnet: Text-Bild-Relationen und vier der sieben Bilderbuch-Dimensionen (FD1 V8), Inklusions-Trilemma (FD1 V10), Coleman-Boot und Bronfenbrenner (Sb2 V7). Quellen: WiReLex, Backwinkel zu Staiger 2014, TH Köln, Jakob & Eifler 2022, Universität Lancaster.
 
 - **7.41 Genannte Begriffe erklärt (25.12.2026):** Drei Stellen, an denen die Zusammenfassung nur Namen nannte, sind jetzt erklärt: die vier Verstehensanforderungen (Literaturdidaktik V5, nach Rosebrock & Nix 2025), die drei Funktionen der Kinder- und Jugendliteratur (V8, nach Standke 2022) und die vier Öffnungsstufen (Bildungswissenschaften Sb1 V10, stand auf der Folie selbst).

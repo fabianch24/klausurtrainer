@@ -145,7 +145,7 @@
   {
    "id": "fd1-v5-za01",
    "vl": 5,
-   "text": "Ohne Angabe des Themas kann ein Text aus lauter verständlichen Sätzen kaum verständlich sein.",
+   "text": "Auch wenn jeder Satz für sich verständlich ist, kann ein Text ohne Angabe des Themas kaum verständlich sein.",
    "wahr": true,
    "erklaerung": "Der Text von Bransford und Johnson zeigt, dass Verstehen Vorwissen braucht.",
    "folie": 8
@@ -169,7 +169,7 @@
   {
    "id": "fd1-v5-za04",
    "vl": 5,
-   "text": "Nach Sander und Rosebrock entscheidet allein die sprachliche Oberfläche darüber, wie schwer ein Text ist.",
+   "text": "Nach Sander und Rosebrock ergibt sich die Schwierigkeit eines Textes vollständig aus seiner sprachlichen Oberfläche.",
    "wahr": false,
    "erklaerung": "Dazu kommen Kohärenz, Superstrukturen, Darstellungsabsichten und subjektive Zugänglichkeit.",
    "folie": 20
