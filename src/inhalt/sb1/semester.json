@@ -1,6 +1,7 @@
 {
  "quelle": "2a469b9b44165974",
  "art": 2,
+ "geprueft": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
  "erstellt": "2026-12-17",
  "modell": "gemini-3.6-flash",
  "zweit": "gemini-3.5-flash-lite",
@@ -19,7 +20,7 @@
     },
     {
      "begriff": "Fachleute für das Lernen",
-     "einfach": "Offizielle Berufsbezeichnung für Lehrkräfte, die Lernprozesse professionell planen, begleiten und auswerten."
+     "einfach": "Berufsbild der Lehrkraft (2001): Sie plant, organisiert, reflektiert, bewertet und evaluiert Lernprozesse."
     },
     {
      "begriff": "Individualität",
@@ -235,7 +236,7 @@
   },
   {
    "titel": "Inklusion und Sonderpädagogischer Förderbedarf",
-   "erklaerung": "Inklusion beschreibt als soziologischer Begriff eine Gesellschaft, in der alle Menschen unabhängig von Behinderungen oder Herkunft gleichberechtigt teilhaben können. Die 2009 in Deutschland ratifizierte UN-Behindertenrechtskonvention verankert das Recht auf inklusive Bildung gesetzlich. Während die Integration nach Hinz einzelner Kinder in ein bestehendes System anstrebt und von zwei getrennten Gruppen ausgeht, richtet sich Inklusion systemorientiert an eine heterogene Gruppe aller Kinder. Nach Prengel bedingen sich Gleichheit und Differenz im Konzept der egalitären Differenz gegenseitig. Das bio-psycho-soziale Behinderungsmodell der WHO unterscheidet drei Ebenen: Impairment meint die funktionelle oder körperliche Schädigung, Activity betrifft Einschränkungen bei der Aufgabenbewältigung, und Participation beschreibt Nachteile bei der gesellschaftlichen Teilhabe durch Barrieren. Sonderpädagogischer Förderbedarf liegt vor, wenn Kinder an allgemeinen Schulen ohne spezielle Unterstützung nicht hinreichend gefördert werden können, wobei der Förderschwerpunkt Lernen mit etwa 40 % der am häufigsten vergebene ist. Ein zentrales Problem ist das Etikettierungs-Ressourcen-Dilemma, da zusätzliche Ressourcen an Schulen nur vergeben werden, wenn ein Kind durch eine offizielle Diagnose etikettiert wird. Die Förderquote gibt den Anteil aller Kinder mit Förderbedarf an, die Exklusionsquote den Anteil an Förderschulen und die Inklusionsquote den Anteil an allgemeinen Schulen. Empirische Befunde belegen, dass Kinder mit Förderbedarf an allgemeinen Schulen deutliche Leistungsvorsprünge erzielen und auch Kinder ohne Förderbedarf schwach positiv in ihrer Leistung beeinflusst werden. Für die unterrichtliche Umsetzung bietet Heinzel kompensatorische, integrative und inklusive Ansätze.",
+   "erklaerung": "Inklusion beschreibt als soziologischer Begriff eine Gesellschaft, in der alle Menschen unabhängig von Behinderungen oder Herkunft gleichberechtigt teilhaben können. Die 2009 in Deutschland ratifizierte UN-Behindertenrechtskonvention verankert das Recht auf inklusive Bildung gesetzlich. Während die Integration nach Hinz einzelne Kinder in ein bestehendes System eingliedert und von zwei Gruppen ausgeht, richtet sich Inklusion systemorientiert an eine heterogene Gruppe aller Kinder. Nach Prengel bedingen sich Gleichheit und Differenz im Konzept der egalitären Differenz gegenseitig. Das bio-psycho-soziale Behinderungsmodell der WHO unterscheidet drei Ebenen: Impairment meint die funktionelle oder körperliche Schädigung, Activity betrifft Einschränkungen bei der Aufgabenbewältigung, und Participation beschreibt Nachteile bei der gesellschaftlichen Teilhabe durch Barrieren. Sonderpädagogischer Förderbedarf liegt vor, wenn Kinder an allgemeinen Schulen ohne spezielle Unterstützung nicht hinreichend gefördert werden können, wobei der Förderschwerpunkt Lernen mit etwa 40 % der am häufigsten vergebene ist. Ein zentrales Problem ist das Etikettierungs-Ressourcen-Dilemma, da zusätzliche Ressourcen an Schulen nur vergeben werden, wenn ein Kind durch eine offizielle Diagnose etikettiert wird. Die Förderquote gibt den Anteil aller Kinder mit Förderbedarf an, die Exklusionsquote den Anteil an Förderschulen und die Inklusionsquote den Anteil an allgemeinen Schulen. Empirische Befunde belegen, dass Kinder mit Förderbedarf an allgemeinen Schulen höhere Leistungen erzielen als an Förderschulen (Vorsprung etwa ein halbes bis ein Schuljahr) und auch Kinder ohne Förderbedarf schwach positiv in ihrer Leistung beeinflusst werden. Für die unterrichtliche Umsetzung bietet Heinzel kompensatorische, integrative und inklusive Ansätze.",
    "beispiel": "Ein Grundschulkind mit Sehbeeinträchtigung erhält vergrößerte Arbeitsblätter und verbleibt in seiner Stammklasse, anstatt eine Förderschule besuchen zu müssen.",
    "begriffe": [
     {
@@ -244,7 +245,7 @@
     },
     {
      "begriff": "UN-Behindertenrechtskonvention",
-     "einfach": "Völkerrechtlicher Vertrag, der allen Menschen mit Behinderung das Recht auf inklusiver Bildung garantiert."
+     "einfach": "Völkerrechtlicher Vertrag, der allen Menschen mit Behinderung das Recht auf inklusive Bildung garantiert."
     },
     {
      "begriff": "Integration",
@@ -351,7 +352,7 @@
   },
   {
    "titel": "Kognitive Aktivierung und Konstruktive Unterstützung",
-   "erklaerung": "Unterrichtsmerkmale lassen sich in beobachtbare Oberflächenmerkmale wie Methoden oder Arbeitsformen und tiefgreifende Tiefenmerkmale unterteilen. Zu den zentralen Tiefenmerkmalen gehören neben der Klassenführung die kognitive Aktivierung und die konstruktive Unterstützung. Kognitive Aktivierung beschreibt den mentalen Prozess der vertieften geistigen Auseinandersetzung mit Lerninhalten, während das Potenzial zur kognitiven Aktivierung den Aufgabenanspruch bezeichnet. Dabei unterscheidet sich Aufgabenselektion als Auswahl vernetzender Probleme von Aufgabenselektion und Aufgabenimplementation als Begleitung der Denkprozesse im Klassengespräch. Kognitive Aktivierung ist nicht mit hoher Verhaltensaktivität zu verwechseln, denn echtes Verstehen erfordert Learning by Thinking statt bloßes Learning by Doing. Zudem ist kognitive Aktivierung unabhängig vom Leistungsniveau auf jedem Fähigkeitsniveau möglich. Konstruktive Unterstützung umfasst die didaktische und emotional-motivationale Hilfestellung bei Verständnisproblemen. Sie nutzt Scaffolding innerhalb der Zone der proximalen Entwicklung und gliedert sich in diagnostische Strategien wie gezieltes Nachfragen und instruktionale Strategien wie Modellieren, Erklären und Hinweisen. Ergänzend wirkt qualifiziertes Feedback: Elaborierte Rückmeldungen, die Lösungsansätze und Denkwege aufzeigen, erzielen hohe Lerneffekte, während einfache Richtig-Falsch-Rückmeldungen kaum wirken.",
+   "erklaerung": "Unterrichtsmerkmale lassen sich in beobachtbare Oberflächenmerkmale wie Methoden oder Arbeitsformen und tiefgreifende Tiefenmerkmale unterteilen. Zu den zentralen Tiefenmerkmalen gehören neben der Klassenführung die kognitive Aktivierung und die konstruktive Unterstützung. Kognitive Aktivierung beschreibt den mentalen Prozess der vertieften geistigen Auseinandersetzung mit Lerninhalten, während das Potenzial zur kognitiven Aktivierung den Aufgabenanspruch bezeichnet. Dabei unterscheidet man die Aufgabenselektion, also die Auswahl vernetzender Probleme, von der Aufgabenimplementation, also der Begleitung der Denkprozesse im Klassengespräch. Kognitive Aktivierung ist nicht mit hoher Verhaltensaktivität zu verwechseln, denn echtes Verstehen erfordert Learning by Thinking statt bloßes Learning by Doing. Zudem ist kognitive Aktivierung unabhängig vom Leistungsniveau auf jedem Fähigkeitsniveau möglich. Konstruktive Unterstützung umfasst die didaktische und emotional-motivationale Hilfestellung bei Verständnisproblemen. Sie nutzt Scaffolding innerhalb der Zone der proximalen Entwicklung und gliedert sich in diagnostische Strategien wie gezieltes Nachfragen und instruktionale Strategien wie Modellieren, Erklären und Hinweisen. Ergänzend wirkt qualifiziertes Feedback: Elaborierte Rückmeldungen, die Lösungsansätze und Denkwege aufzeigen, erzielen hohe Lerneffekte, während einfache Richtig-Falsch-Rückmeldungen kaum wirken.",
    "beispiel": "Anstatt nur zu sagen 'Das Ergebnis ist falsch', fordert der Lehrer ein Kind auf, seinen Rechenweg Schritt für Schritt laut zu erklären, um den Denkfehler gemeinsam zu finden.",
    "begriffe": [
     {
@@ -443,7 +444,7 @@
   },
   {
    "titel": "Schüler:innenorientierte Unterrichtsmethoden",
-   "erklaerung": "Schülerinnenorientierte Methoden bewegen sich auf einem Kontinuum hin zu stärkerer Schülerlenkung und Selbststeuerung. Während einfache Gruppenarbeit lediglich eine Sozialform ohne feste Rollen- oder Aufgabenstruktur darstellt, zeichnet sich kooperatives Lernen durch Verbindlichkeit und klare Steuerung aus. Unstrukturierte Gruppenarbeiten scheitern häufig an Dysfunktionen wie dem Trittbrettfahrer-Effekt, sozialem Faulenzen, dem Gimpel-Effekt, Status-Effekten oder Koordinationsproblemen. Damit kooperatives Lernen gelingt, braucht es echte Gruppenaufgaben: Besonders geeignet sind konjunktive Aufgaben, bei denen das Gesamtergebnis nur gemeinsam erzielt werden kann, während disjunktive Aufgaben von Einzelnen gelöst werden können. Wirksames kooperatives Lernen beruht auf fünf zentralen Faktoren: 1. Positive Interdependenz (Erfolg ist aneinander gekoppelt), 2. Individuelle Verantwortlichkeit (Beiträge Einzelner sind messbar), 3. Direkte Interaktion, 4. Interpersonale Fähigkeiten (explizit eingeübte soziale Kompetenzen) und 5. Reflexionsphasen über den Arbeitsprozess. Klassische Formate sind das Gruppenpuzzle mit Stamm- und Expertengruppen, die Gruppenrallye, das Gruppenturnier mit Wettkampftischen homogenen Leistungsniveaus sowie die Konstruktive Kontroverse. Individualisierende Methoden streben Lernpassung an. Nach Bohl und Kucharz lässt sich offener Unterricht auf vier Stufen öffnen: organisatorisch, methodisch, inhaltlich und sozial. Entdeckendes Lernen gliedert sich nach Aebli in die Phasen Konfrontation, Entdeckung und Präsentation. Die Lehr-Lernforschung belegt jedoch eindrücklich, dass reine Methodenöffnung ohne Scaffolding und kognitive Strukturierung nicht zu Lernerfolgen führt.",
+   "erklaerung": "Schülerinnenorientierte Methoden bewegen sich auf einem Kontinuum hin zu stärkerer Schülerlenkung und Selbststeuerung. Während einfache Gruppenarbeit lediglich eine Sozialform ohne feste Rollen- oder Aufgabenstruktur darstellt, zeichnet sich kooperatives Lernen durch Verbindlichkeit und klare Steuerung aus. Unstrukturierte Gruppenarbeiten scheitern häufig an Dysfunktionen wie dem Trittbrettfahrer-Effekt, sozialem Faulenzen, dem Gimpel-Effekt, Status-Effekten oder Koordinationsproblemen. Damit kooperatives Lernen gelingt, braucht es echte Gruppenaufgaben: Besonders geeignet sind konjunktive Aufgaben, bei denen das Gesamtergebnis nur gemeinsam erzielt werden kann, während disjunktive Aufgaben von Einzelnen gelöst werden können. Wirksames kooperatives Lernen beruht auf fünf zentralen Faktoren: 1. Positive Interdependenz (Erfolg ist aneinander gekoppelt), 2. Individuelle Verantwortlichkeit (Beiträge Einzelner sind messbar), 3. Direkte Interaktion, 4. Interpersonale Fähigkeiten (explizit eingeübte soziale Kompetenzen) und 5. Reflexionsphasen über den Arbeitsprozess. Klassische Formate sind das Gruppenpuzzle mit Stamm- und Expertengruppen, die Gruppenrallye, das Gruppenturnier mit Wettkampftischen homogenen Leistungsniveaus sowie die Konstruktive Kontroverse. Individualisierende Methoden streben Lernpassung an. Nach Bohl und Kucharz lässt sich offener Unterricht auf vier Stufen öffnen: organisatorisch, methodisch, inhaltlich und sozial. Entdeckendes Lernen geht von Problemen aus, nach Aebli etwa Lücken- oder Widerspruchsproblemen, und verläuft in den Phasen Konfrontation, Entdeckung und Präsentation. Die Lehr-Lernforschung belegt jedoch eindrücklich, dass reine Methodenöffnung ohne Scaffolding und kognitive Strukturierung kaum zu Lernzuwächsen führt.",
    "beispiel": "Beim Gruppenpuzzle erarbeiten Kinder Expertenwissen zu einem Tier und kehren dann in ihre Stammgruppe zurück, um die anderen Kinder als Lehrkräfte zu unterrichten.",
    "begriffe": [
     {
@@ -586,7 +587,7 @@
    "v": 10
   },
   {
-   "text": "Eine reine Öffnung des Unterrichts ohne strukturierende Anleitung und Scaffolding führt zu keinen spürbaren Leistungszuwächsen.",
+   "text": "Eine reine Öffnung des Unterrichts ohne strukturierende Anleitung und Scaffolding führt kaum zu Leistungszuwächsen.",
    "v": 10
   }
  ]

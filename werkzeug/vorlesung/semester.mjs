@@ -74,6 +74,18 @@ export async function bauen(K, vls, modulTitel) {
   return { ...s, modell: r.modell, zweit: z.modell };
 }
 
+// „geprueft“ (Vorlesungsnummern) heißt: diese Fassung ist von Hand gegen die Folien gelesen (25.12.2026). Sie bleibt stehen, auch wenn sich ein Überblick ändert.
+// Kommen neue Vorlesungen dazu, wird nur deren Teil ergänzt.
+export function zusammenfuehren(alt, neu) {
+  const g = (alt && alt.geprueft) || [];
+  if (!g.length) return neu;
+  const nurNeu = (a) => a.length > 0 && a.every((n) => !g.includes(n));
+  const altesThema = (t) => !nurNeu(t.vorlesungen || []);
+  return { ...neu, geprueft: g, worum: alt.worum, faden: alt.faden,
+    themen: [...alt.themen.filter(altesThema), ...neu.themen.filter((t) => nurNeu(t.vorlesungen || []))],
+    merken: [...alt.merken.filter((m) => !m.v || g.includes(m.v)), ...neu.merken.filter((m) => m.v && !g.includes(m.v))] };
+}
+
 export function offen(wurzel) {
   const liste = [];
   for (const kz of FAECHER) {
@@ -83,7 +95,8 @@ export function offen(wurzel) {
     if (vls.length < 2) continue;
     const ziel = path.join(wurzel, "src", "inhalt", kz, "semester.json"), h = hashVon(vls.map((v) => v.nr + "|" + v.recap).join("\n"));
     let alt = null; try { alt = JSON.parse(fs.readFileSync(ziel, "utf8")); } catch (e) {}
-    if (!alt || alt.quelle !== h || alt.art !== ART) liste.push({ kz, vls, ziel, h, titel: m.titel });
+    if (alt && alt.geprueft && vls.every((v) => alt.geprueft.includes(v.nr))) continue;
+    if (!alt || alt.quelle !== h || alt.art !== ART) liste.push({ kz, vls, ziel, h, alt, titel: m.titel });
   }
   return liste;
 }
@@ -95,7 +108,7 @@ export async function lauf(K, { max = 5, minuten = 15 } = {}) {
     try {
       const e = await bauen(K, x.vls, x.titel), { modell, zweit, entfernt, ...inhalt } = e;
       fs.mkdirSync(path.dirname(x.ziel), { recursive: true });
-      fs.writeFileSync(x.ziel, JSON.stringify({ quelle: x.h, art: ART, erstellt: new Date().toISOString().slice(0, 10), modell, zweit, entfernt, ...inhalt }, null, 1) + "\n");
+      fs.writeFileSync(x.ziel, JSON.stringify(zusammenfuehren(x.alt, { quelle: x.h, art: ART, erstellt: new Date().toISOString().slice(0, 10), modell, zweit, entfernt, ...inhalt }), null, 1) + "\n");
       fertig.push(x.kz); K.log("fertig:", x.kz, inhalt.themen.length, "Themen,", entfernt, "entfernt");
     } catch (err) { K.log("übersprungen:", x.kz, err.message); }
   }

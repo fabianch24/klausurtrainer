@@ -1,6 +1,9 @@
 // Semesterüberblick (ab 5.72): Säubern, Zahlenprüfung, Prüftext, Beanstandetes entfernen
 import assert from "node:assert/strict";
-import { saeubern, pruefText, ohneBeanstandete, hashVon, ueberblicke } from "../werkzeug/vorlesung/semester.mjs";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { saeubern, pruefText, ohneBeanstandete, hashVon, ueberblicke, offen, zusammenfuehren } from "../werkzeug/vorlesung/semester.mjs";
 const quelle = "## Vorlesung 2: Lernen\n- Lernen ist dauerhaft, Hattie fand 800 Metaanalysen.";
 const lang = (s) => s + " Das ist ein einfacher Satz zur Erklärung für Einsteiger, der lang genug ist, damit er als brauchbar gilt.";
 const roh = {
@@ -24,4 +27,19 @@ const o = ohneBeanstandete(s, [{ id: "t1", urteil: "falsch" }, { id: "[m2]", urt
 assert.equal(o.themen.length, 0); assert.equal(o.merken.length, 1); assert.equal(o.faden, ""); assert.ok(o.worum); assert.equal(o.entfernt, 3);
 assert.equal(hashVon("a"), hashVon("a"));
 assert.match(ueberblicke([{ nr: 4, titel: "T", recap: ":::kette Titel (F3)\nA :: b\n:::\ntext" }]), /^## Vorlesung 4: T\n\*\*Titel \(F3\)\*\*/);
+// Von Hand geprüfte Fassung (Feld „geprueft“) bleibt, nur neue Vorlesungen kommen dazu
+const alt = { geprueft: [1, 2], worum: "alt", faden: "alt", themen: [{ titel: "A", vorlesungen: [1, 2] }], merken: [{ text: "gelesen", v: 1 }] };
+const neu = { worum: "neu", faden: "neu", themen: [{ titel: "A neu", vorlesungen: [1] }, { titel: "B", vorlesungen: [3] }], merken: [{ text: "anders", v: 2 }, { text: "dazu", v: 3 }] };
+const z = zusammenfuehren(alt, neu);
+assert.deepEqual([z.worum, z.themen.map((x) => x.titel), z.merken.map((x) => x.text), z.geprueft], ["alt", ["A", "B"], ["gelesen", "dazu"], [1, 2]]);
+assert.deepEqual(zusammenfuehren(z, neu).merken.map((x) => x.text), ["gelesen", "dazu"], "nichts doppelt beim nächsten Mal");
+assert.equal(zusammenfuehren(null, neu), neu);
+const w = fs.mkdtempSync(path.join(os.tmpdir(), "sem-"));
+fs.mkdirSync(path.join(w, "fragen")); fs.mkdirSync(path.join(w, "src", "inhalt", "fd1"), { recursive: true });
+const vl = (nr) => ({ nr, recap: "x".repeat(400) });
+const schreib = (nrs) => fs.writeFileSync(path.join(w, "fragen", "fd1-lit.json"), JSON.stringify({ titel: "T", vorlesungen: nrs.map(vl) }));
+fs.writeFileSync(path.join(w, "src", "inhalt", "fd1", "semester.json"), JSON.stringify({ quelle: "veraltet", art: 2, geprueft: [1, 2] }));
+schreib([1, 2]); assert.equal(offen(w).length, 0, "geprüft: geänderter Überblick schreibt nicht neu");
+schreib([1, 2, 3]); assert.equal(offen(w).length, 1, "neue Vorlesung: ergänzen");
+
 console.log("Semesterüberblick: alle Prüfungen bestanden");
