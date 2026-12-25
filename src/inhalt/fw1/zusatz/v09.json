@@ -257,18 +257,17 @@
    "frage": "Welche Nebensätze sind der richtigen Funktion zugeordnet? Kreuzen Sie alle zutreffenden an.",
    "antworten": [
     "„**Ob er kommt**, weiß niemand.“: Objektsatz",
-    "„**Dass du da bist**, hilft uns.“: Subjektsatz",
+    "„**Dass du da bist**, hilft uns.“: Adverbialsatz",
     "„**Weil es schneit**, bleiben wir hier.“: Adverbialsatz",
     "„Der Hund, **der bellt**, ist klein.“: Objektsatz",
     "„**Wer zu spät kommt**, wartet draußen.“: Attributsatz"
    ],
    "richtig": [
     0,
-    1,
     2
    ],
    "mehrfach": true,
-   "erklaerung": "Der Relativsatz „der bellt“ ist Attributsatz. „Wer zu spät kommt“ ist Subjektsatz (wer wartet?).",
+   "erklaerung": "„Dass du da bist“ ist Subjektsatz (was hilft?), „der bellt“ Attributsatz, und „Wer zu spät kommt“ Subjektsatz (wer wartet?).",
    "folie": 31
   },
   {
@@ -281,15 +280,16 @@
     "„will“ bildet die linke Satzklammer",
     "„besuchen“ bildet die rechte Satzklammer",
     "„Nele“ steht im Vorfeld",
-    "Das Nachfeld ist besetzt"
+    "„Nele ihre Oma in Kassel“ steht im Mittelfeld"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    4
    ],
    "mehrfach": true,
-   "erklaerung": "Vor dem finiten Verb steht genau eine Konstituente. „Nele ihre Oma in Kassel“ ist das Mittelfeld, das Nachfeld bleibt leer.",
+   "erklaerung": "Vor dem finiten Verb steht genau eine Konstituente, hier „Morgen“. Deshalb steht „Nele“ im Mittelfeld; das Nachfeld bleibt leer.",
    "folie": 45
   }
  ],

@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.27 Neue Fragen gegen die Folien nachgeprüft (25.12.2026):** Die 80 Fragen, Aussagen und Feldermodell-Sätze aus 7.21, 7.22 und 7.24 gegen die Folien gelesen, keine falsche Lösung. Zwei Fragen waren mehrdeutig oder verrieten die Antwort (Antinomie Nähe/Distanz, Minimalpaare), bei den Mehrfachfragen waren fast immer genau drei richtig (jetzt zwei, drei oder vier), dazu kleine Schärfungen. Kennungen unverändert, der Lernstand bleibt.
 - **7.26 Feldermodell wie in der Klausur (25.12.2026):** In der Probeaufgabe steht der ganze Satz als einzelne Wörter da, man zerlegt ihn selbst (mehrere Wörter auf einmal wählbar). Ausgewertet wird jedes Wort, erklärt wird je Baustein. Das Üben mit fertigen Bausteinen (Verbzweit, Verberst, Verbletzt) bleibt. Der Hinweis zur Nebensatz-Runde nennt nicht mehr fälschlich immer das Nachfeld.
 - **7.25 Lernplan geht bis Februar auf (25.12.2026):** Unter „Heute“ steht je Fach eine Portion Wiederholungen (mindestens 20, kurz vor der Klausur so viele, dass alles Fällige einmal drankommt) statt aller fälligen. Eine Wiederholungsrunde hat bis zu 20 statt 14 Aufgaben, zuerst was erst an einem Tag richtig war. Wer im Endspurt noch offene Vorlesungen hat, bekommt sie weiter in den Tagesplan. Lernstand bleibt erhalten.
 

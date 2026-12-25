@@ -39,7 +39,7 @@
     2
    ],
    "mehrfach": true,
-   "erklaerung": "Verwandte Wörter schreibt man ähnlich (morphologisch), die Herkunft bleibt erkennbar (etymologisch). Nomen großschreiben ist syntaktisch, die Anrede „Sie“ pragmatisch.",
+   "erklaerung": "Verwandte Wörter schreibt man ähnlich (morphologisch), die Herkunft bleibt erkennbar (etymologisch). Die Großschreibung von Nomen und Anrede lässt sich weder aus der Lautung noch aus der Herkunft erklären.",
    "folie": 41
   },
   {
@@ -51,13 +51,14 @@
     "Schuh: `<sch><u><h>`",
     "Buch: `<b><u><ch>`",
     "Quark: `<qu><a><r><k>`",
-    "Tasche: `<t><a><s><c><h><e>`",
+    "Tasche: `<t><a><sch><e>`",
     "Stein: `<sch><t><e><i><n>`"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "mehrfach": true,
    "erklaerung": "`<sch>`, `<ch>` und `<qu>` sind je ein Graphem. In „Stein“ steht am Anfang `<s>`, auch wenn man `[ʃ]` hört.",

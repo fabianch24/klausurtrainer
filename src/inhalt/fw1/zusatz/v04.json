@@ -8,17 +8,16 @@
    "antworten": [
     "`[tʁalk]`",
     "`[kalm]`",
-    "`[pflaʊ]`",
+    "`[ʁpaʊ]`",
     "`[lpat]`",
     "`[ntaʁ]`"
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Zum Nukleus hin muss die Sonorität steigen. Bei `[lp…]` und `[nt…]` fällt sie im Ansatz vom Liquid bzw. Nasal zum Plosiv.",
+   "erklaerung": "Zum Nukleus hin muss die Sonorität steigen. Bei `[ʁp…]`, `[lp…]` und `[nt…]` fällt sie im Ansatz zum Plosiv hin.",
    "folie": 36
   },
   {
