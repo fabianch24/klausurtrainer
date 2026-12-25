@@ -1,10 +1,20 @@
 /* ---------- Blitzrunde (ab 5.75) ----------
    60 Sekunden Wahr oder falsch aus den Aussagen einer Prüfung (Idee: Zeitspiele wie „Match“ bei Quizlet oder die Speed-Runden
    in Duolingo). Richtig gibt einen Punkt, ab 5 Richtigen in Folge zwei. Falsch kostet 3 Sekunden und die Serie.
-   Die Runde ist ein Spiel: Sie verändert den Lernstand der Aussagen nicht, bringt aber XP (höchstens BLITZ_XP_MAX) und zeigt am Ende
+   Die Runde ist ein Spiel: Richtige Antworten ändern den Lernstand nicht (unter Zeitdruck oft geraten), falsche kommen ab 7.32 beim Wiederholen
+   wieder (spielFehler). Sie bringt XP (höchstens BLITZ_XP_MAX) und zeigt am Ende
    die Fehler mit Erklärung. Bestwert je Prüfung in diesem Browser (localStorage „kt-blitz“).
    Aussagen aus Vorlesungen, in denen schon eine Lektion geschafft ist; sind das unter 15, alle Aussagen der Prüfung. */
 const BLITZ_S = 60, BLITZ_STRAFE = 3, BLITZ_XP_MAX = 15;
+/* Falsch im Spiel (ab 7.32): Die Aufgabe steht danach bei „Wiederholen“ und im Fehlerheft. Nur, wenn sie schon einen Stand hat oder in der
+   Vorlesung eine Lektion geschafft ist. Die Stufe s bleibt: Einmal richtig, und sie steht wieder so da wie vorher (plus eins). */
+function spielFehler(id) {
+  const alt = S.prog.fragen[id];
+  if (!alt && !Object.values(S.einheiten).flat().some((E) => (E.fragen.includes(id) || E.aussagen.includes(id)) && E.lektionen.some((l) => lektFertig(E, l)))) return;
+  const { w, ...e } = alt || { n: 0, r: 0, s: 0 };
+  S.prog.fragen[id] = { ...e, n: e.n + 1, l: 0, t: jetzt() };
+  speichern(new Set([modulVon(id)]));
+}
 S.blitz = null; // { pid, pool, idx, punkte, richtig, falsch, folge, ende, fehler, vorbei, rekordAlt, rekord, fb }
 let blitzUhr = null;
 function blitzPool(p) {
@@ -41,7 +51,7 @@ function blitzAntwort(wahr) {
   const B = S.blitz; if (!B || B.vorbei) return;
   const id = B.pool[B.idx % B.pool.length], d = S.items[id].d, richtig = d.wahr === wahr;
   if (richtig) { B.richtig++; B.folge++; B.punkte += B.folge >= 5 ? 2 : 1; ton("ok"); }
-  else { B.falsch++; B.folge = 0; B.ende -= BLITZ_STRAFE * 1000; if (!B.fehler.includes(id)) B.fehler.push(id); ton("falsch"); }
+  else { B.falsch++; B.folge = 0; B.ende -= BLITZ_STRAFE * 1000; if (!B.fehler.includes(id)) { B.fehler.push(id); spielFehler(id); } ton("falsch"); }
   B.fb = { richtig, n: B.idx };
   B.idx++;
   if (B.idx % B.pool.length === 0) B.pool = shuffle(B.pool);
@@ -90,7 +100,7 @@ function viewBlitzStart(p) {
       h("p", { class: "leise" }, BLITZ_S + " Sekunden, so viele Aussagen wie möglich: wahr oder falsch? Falsch kostet " + BLITZ_STRAFE + " Sekunden, ab 5 Richtigen in Folge gibt es doppelte Punkte."),
       h("div", { class: "zeile", style: "gap:8px" }, h("span", { class: "marker leer" }, mehrzahl(pool.length, "Aussage", "Aussagen")), rek ? h("span", { class: "marker" }, ic("krone"), "Bestwert " + rek) : null),
       knopf([ic("blitz"), "Los geht's"], () => blitzStart(p), "blitz-los", "gross breit", { disabled: !pool.length }),
-      h("p", { class: "mini leise" }, "Ein Spiel zum Aufwärmen: Dein Lernstand ändert sich nicht, du bekommst aber bis zu " + BLITZ_XP_MAX + " XP.")),
+      h("p", { class: "mini leise" }, "Ein Spiel zum Aufwärmen mit bis zu " + BLITZ_XP_MAX + " XP. Was du aus gelernten Vorlesungen falsch hast, kommt beim Wiederholen wieder.")),
     fuss()];
 }
 function viewBlitzErgebnis(p, B) {

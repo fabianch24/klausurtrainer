@@ -157,6 +157,15 @@ def modul(kz):
             e = besser.get(d["id"])
             if e and (d.get("frage") or d.get("text", "")).startswith(e[0]):
                 d["erklaerung"] = ausschreiben(e[1])
+    # Begriffspaare für den Begriffe-Sprint (ab 7.32): ergänzt Vorlesungen, die dort kaum oder gar nicht vorkamen.
+    # Eintrag: Kennung der Karte -> [Anfang der Vorderseite, Begriff, Bedeutung]. Passt der Anfang nicht mehr (Karte neu erzeugt), entfällt das Paar.
+    pfad = os.path.join(ordner, "paare.json")
+    if os.path.exists(pfad):
+        paare = json.load(open(pfad, encoding="utf-8"))
+        for d in m["karten"]:
+            e = paare.get(d["id"])
+            if e and d["vorne"].startswith(e[0]):
+                d["paar"] = [e[1], e[2]]
     # Aussagen ohne verräterische Wörter (ab 7.28): „immer“, „nur“ usw. standen fast nur in falschen Aussagen. Eintrag: Kennung -> [alter Text, neuer Text].
     # Passt der alte Text nicht mehr (Aufgabe neu erzeugt), bleibt die neue Aussage stehen.
     pfad = os.path.join(ordner, "aussagen.json")
