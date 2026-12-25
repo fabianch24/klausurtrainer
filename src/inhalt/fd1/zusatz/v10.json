@@ -136,7 +136,7 @@
   {
    "id": "fd1-v10-za02",
    "vl": 10,
-   "text": "Intersektionale Kritik betrachtet, wie mehrere Formen der Benachteiligung zusammenwirken.",
+   "text": "Intersektionale Kritik betrachtet, wie mehrere Formen der Benachteiligung zusammenwirken, statt jede nur für sich zu sehen.",
    "wahr": true,
    "erklaerung": "Genannt werden race, class, gender und body.",
    "folie": 5
@@ -152,7 +152,7 @@
   {
    "id": "fd1-v10-za04",
    "vl": 10,
-   "text": "Vielfalt in Deutsch-Lerngruppen betrifft laut Vorlesung nur die Herkunftssprachen.",
+   "text": "Mit Vielfalt in Deutsch-Lerngruppen meint die Vorlesung die Herkunftssprachen, weitere Merkmale zählen nicht dazu.",
    "wahr": false,
    "erklaerung": "Genannt werden auch Lernvoraussetzungen, Geschlecht und sozioökonomischer Status.",
    "folie": 16
