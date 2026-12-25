@@ -14,6 +14,7 @@ E.recap("""
 
 ### Was sind Bildungswissenschaften?
 - Die wissenschaftlichen Disziplinen, die sich mit **Bildungs- und Erziehungsprozessen**, mit **Bildungssystemen** und mit deren **Rahmenbedingungen** befassen (KMK, 2004, S. 4; F13).
+- Die vier Bereiche der Vorlesungsreihe: **Unterricht**, **Erziehung**, **Diagnostik und Beratung**, **Innovation** (F13).
 """)
 
 # ---------------------------------------------------------------- Karten

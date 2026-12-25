@@ -17,6 +17,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.39 (25.12.): Zusammenfassungen gegen alle Februar-Fragen abgeglichen und ergänzt (nicht wiederholen). Weg für neue Vorlesungen: je Vorlesung Zusammenfassung plus Fragen in eine Datei, kostenloses Modell nennt Fehlendes (`repo_lesen` mit `frage`), dazu Wortvergleich, da das Modell oft zu milde „nichts“ sagt.
 - 7.38 (25.12.): Weg der Folien geprüft (nicht wiederholen). App zeigt neue Folien auch unter dem Moodle/OLAT-Namen (`folienAusEingang` in 71-folienbild.js). Abholen an Vorlesungsvormittagen: `FENSTER` in ki-zentrale/netlify/functions/abholen-wache (bei neuen Stundenplanzeiten anpassen). Notizen auf reinen Bildfolien ohne Text hängen an der Reihenfolge: eine neu eingefügte Bildfolie kann sie um eins verschieben (nicht geändert).
 - 7.37 (25.12.): Tempo am Handy gemessen (nicht wiederholen; Werte in Aenderungen.md). Offline-Hilfe wartet bei der Seite nur noch 1,5 s aufs Netz (Lerndaten weiter 6 s); `tagNr`/`keyZuMs` und die Suchschreibweisen werden gemerkt.
 - 7.36 (25.12.): KI-Chat geprüft (Suche, Folienverweise, Feldermodell-Regeln in kern.mjs; Details Aenderungen.md). Prüfweg ohne App-Kontingent: Kern lokal mit `nurAuftrag` und nachgestelltem `pruefeToken` laufen lassen, Antworten mit ki_frage. Gratis-Modelle erfinden Listen, wenn die Folie fehlt: zuerst die Suche prüfen. Nicht wiederholen.

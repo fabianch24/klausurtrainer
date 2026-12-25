@@ -13,6 +13,7 @@ E.recap("""
 ### Was ist Sprache?
 - **Sprache** ist nach Bußmann (2008) ein Mittel zum Ausdruck und Austausch von Gedanken und zum Weitergeben von Wissen. Sie beruht auf kognitiven Prozessen, ist gesellschaftlich bedingt und verändert sich historisch (F23).
 - Das Wort „Sprache“ meint je nach Satz etwas anderes, zum Beispiel Einzelsprache (Fremdsprache), Sprachstil (Sprache Goethes) oder ein künstliches Zeichensystem (Programmiersprache) (F24–25).
+- Beispiele: „durch einen Unfall die Sprache verloren“ meint die **neurophysiologische** Grundlage, „Jugendsprache“ den soziologischen Aspekt (F24–25).
 
 :::baum Drei Begriffe nach de Saussure (F26)
 Sprache
@@ -26,6 +27,8 @@ Sprache
 
 ### Was macht die Linguistik?
 - Gegenstand ist die **natürliche menschliche Sprache**. Die allgemeine Sprachwissenschaft will Phänomene in allen Sprachen erklären, auch in Gebärdensprachen (F31).
+- Die Linguistik arbeitet auch **naturwissenschaftlich**: falsifizierbare Hypothesen, systematisch erhobene Daten (F32).
+- Die **historische Linguistik** zeichnet Lautwandel nach, z. B. mhd. *zimber* → nhd. *Zimmer* (F45).
 - **Generative Linguistik** (Chomsky) fragt: Wie ist sprachliches Wissen im Geist repräsentiert, und wie kommt es dorthin? (F35)
 
 :::vergleich Drei Eigenschaften, die jede Theorie erklären muss (F35–41)

@@ -38,6 +38,7 @@ Qualitätvoller Unterricht :: ist beides
 # Traditionelle Schulpädagogik
 - Herbart: Aufforderung zur **Selbsttätigkeit**, pädagogischer Takt
 - Pestalozzi: **Kopf, Herz, Hand**
+- Pestalozzi: Erziehung ist kein bloßes Gewährenlassen, sie wirkt Hindernissen der Entwicklung entgegen (F19)
 - Lehrkraft unterstützt Interessen und Fähigkeiten
 # Reformpädagogik (ab 1900)
 - Montessori: „Hilf mir, es selbst zu tun.“

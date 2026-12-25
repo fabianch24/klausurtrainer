@@ -46,6 +46,7 @@ Variante | Allophon | Allograph `<ü>`/`<ue>`, A/a
 :::
 - **Grapheme** sind die kleinsten **bedeutungsunterscheidenden** Einheiten der Schrift, nachweisbar mit Minimalpaaren: `<kippen>` – `<wippen>` (F28). Ein Graphem kann aus mehreren Buchstaben bestehen: `<ch>`, `<sch>`, `<qu>` (F27, F32).
 - Die Beziehung Phonem–Graphem ist komplex: `/aː/` als `<a>` (Wal), `<aa>` (Saal), `<ah>` (kahl) (F29).
+- `<h>` ist in *Sahne* und *Kuh* nur Dehnungszeichen. Als `[h]` spricht man es am Silbenanfang: *Uhu*, *Be-hörde*, *A-horn* (F38).
 - Klammern: Phone `[ ]`, Phoneme `/ /`, Grapheme `< >` (F48).
 
 ### Vokallänge in der Schrift

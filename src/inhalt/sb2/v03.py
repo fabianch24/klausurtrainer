@@ -29,8 +29,10 @@ Einflüsse auf Bildungssysteme
 ### 1. Sozio-ökonomische Faktoren
 - **Demographie**: direkt über die Zahl der Schülerinnen und Schüler und der Erwerbstätigen, indirekt über politische Einstellungen (F8).
 - **Wagner's law** (1876): Wohlstand → mehr Staatskapazität (Steuern) → höhere Bildungsausgaben (F13). Umgekehrt fördert Bildung das Wachstum: **Mincer** (1981, Bildung → Einkommen), **Barro** (2001, mehr Bildung → mehr Wachstum) (F17). Kausal ist das ein **Henne-Ei-Problem** (Holland, 1986; F20).
+- **Endogene Wachstumstheorie** (Barro, 2001): Länder mit mehr Bildung wachsen stärker (F17).
 - **Technologischer Wandel**: Industrialisierung und Deindustrialisierung verändern die Anforderungen an Bildung (F21). Neuere Forschung: Effekte hängen von der **Routinisierbarkeit** ab, die Mitte schrumpft („decline of the middle“, Goos & Manning, 2007; F26).
 - **Frauenerwerbstätigkeit** steigt seit den 60ern. Frauen profitieren als Lernende, als Mütter (frühkindliche Bildung, „dual earner, dual care“) und als Arbeitnehmerinnen (F31–33).
+- **Globalisierung** hat drei Dimensionen: ökonomisch (Handel, Finanzen, Migration), sozial-kulturell (Kulturgüter wie Netflix) und politisch (Machtverschiebung, z. B. zur EU) (F27).
 
 :::vergleich Zwei Thesen zur Globalisierung (F27)
 # Effizienztheorie
