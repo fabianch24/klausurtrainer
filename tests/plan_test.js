@@ -70,6 +70,8 @@ const layout = async (p, was) => { const r = (await p.evaluate(ueberlauf, '#app'
     await p.evaluate((pid) => { const pr = window.__kt.S.index.pruefungen.find((x) => x.id === pid); window.__zeit = new Date(pr.datum + 'T09:00:00').getTime() - 2 * 86400000 - Date.now(); window.__kt.geh('pruefung', { pid, reiter: 'plan' }); }, pid);
     await p.waitForSelector(k('plan'));
     ok(/Endspurt/.test(await p.textContent(k('plan'))) && !!(await p.$(k('plan-test'))), w + ': zwei Tage vorher heißt es „Endspurt“ mit Test-Knopf');
+    await p.click(k('plan-kurz')); await p.waitForSelector(k('lz-kurz-info'));
+    ok(await p.getAttribute(k('lz-art-kurz'), 'aria-pressed') === 'true', w + ': im Endspurt führt „Stoff durchgehen“ in den Schnelldurchgang');
     await p.evaluate(() => { window.__zeit = 0; });
     // Heute dran: ab 7.16 gesammelt in der oberen Karte der Startseite (vorher eine Zeile je Fach)
     await p.evaluate(() => window.__kt.geh('start')); await p.waitForSelector(k('heute'));

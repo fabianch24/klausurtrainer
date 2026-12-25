@@ -53,9 +53,43 @@ function semesterBlock(m, p, mehrere) {
     s.merken && s.merken.length ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Das solltest du am Ende wissen"),
       h("ol", null, s.merken.map((x) => h("li", null, x.text + (x.v ? " (Vorlesung " + x.v + ")" : ""))))) : null);
 }
+/* Schnelldurchgang (ab 7.31, für die letzten Tage vor der Klausur): je Vorlesung nur die Merksätze aus dem Semesterüberblick und
+   „Das musst du können“ aus der Zusammenfassung, darunter der Weg zur ganzen Zusammenfassung. Nichts neu geschrieben, neue Vorlesungen
+   kommen von selbst dazu. In den letzten Tagen (Endspurt) ist er die Voreinstellung. */
+function schnellStoff(m, v) {
+  const merke = ((m.semester && m.semester.merken) || []).filter((x) => x.v === v.nr).map((x) => x.text);
+  const teile = String(v.recap).split(/^(?=### )/m), k = teile.find((t) => /^### Klausurrelevant/.test(t));
+  const koennen = k ? k.replace(/^### .*\n/, "").trim() : "";
+  // Fehlt „Das musst du können“ (manche Vorlesungen der Automatik), stehen dort die Zwischenüberschriften als Themenliste
+  const themen = koennen ? [] : teile.map((t) => (/^### (.*)/.exec(t) || [])[1]).filter(Boolean).map((t) => t.replace(/\s*\(Folie[^)]*\)\s*$/, ""));
+  return { merke, koennen, themen };
+}
+function schnellDurchgang(p, teile) {
+  const out = [], alle = [];
+  for (const { m, vls } of teile) for (const { v } of vls) if (v.recap) alle.push({ m, v, st: schnellStoff(m, v) });
+  const woerter = alle.reduce((n, { st }) => n + [...st.merke, st.koennen, ...st.themen].join(" ").split(/\s+/).length, 0);
+  out.push(h("p", { class: "klein leiser", "data-k": "lz-kurz-info" }, "Je Vorlesung nur das Wichtigste, in etwa " + Math.max(1, Math.round(woerter / 150)) + " Minuten durch. Wo du hängst, öffne die ganze Zusammenfassung."));
+  for (const { m, v, st } of alle) out.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "kurz-" + m.id + "-" + v.nr },
+    h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr),
+    h("h2", { class: "lz-titel" }, v.titel),
+    st.merke.length ? md(st.merke.map((t) => "- " + t).join("\n")) : null,
+    st.koennen ? h("strong", { class: "klein" }, "Das musst du können") : null,
+    st.koennen ? md(lzText(folienAusschreiben(st.koennen))) : null,
+    st.themen.length ? h("strong", { class: "klein" }, "Themen") : null,
+    st.themen.length ? md(st.themen.map((t) => "- " + t).join("\n")) : null,
+    h("button", { type: "button", class: "text-knopf klein", "data-k": "kurz-voll-" + m.id + "-" + v.nr,
+      onclick: () => { S.opt.mitlesen = false; ls.set("kt-opt", S.opt); geh("recap", { pid: p.id, mid: m.id, nr: v.nr }); } }, ic("buch"), "Ganze Zusammenfassung")));
+  const fehlt = teile.flatMap(({ m, vls }) => vls.filter(({ v }) => !v.recap).map(({ v }) => (teile.length > 1 ? teilName(m, true) + " · " : "") + "Vorlesung " + v.nr));
+  if (fehlt.length) out.push(h("p", { class: "klein", "data-k": "lz-kurz-fehlt" }, "Noch ohne Zusammenfassung: " + fehlt.join(", ") + "."));
+  return out;
+}
 function viewLernzettel(p) {
   const teile = lernzettelStoff(p), out = [zurueck(p.kurz, () => geh("pruefung", { pid: p.id }))];
   out.push(h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, "Lernzettel"), h("h1", null, p.titel)));
+  const a = S.ansicht || {}, plan = klausurPlan(p), kurz = a.art ? a.art === "kurz" : !!(plan && plan.phase === "endspurt");
+  out.push(h("div", { class: "segment voll", role: "group", "aria-label": "Umfang" }, [["kurz", "Schnelldurchgang"], ["alles", "Ausführlich"]].map(([id, name]) =>
+    h("button", { type: "button", "data-k": "lz-art-" + id, "aria-pressed": (id === "kurz") === kurz ? "true" : "false", onclick: () => { a.art = id; render(); window.scrollTo(0, 0); } }, name))));
+  if (kurz) return out.concat(schnellDurchgang(p, teile));
   const luecken = [], verz = [];
   for (const { m, vls } of teile) for (const { v } of vls) { if (v.recap) verz.push([m, v]); else luecken.push([m, v]); }
   out.push(h("article", { class: "blatt lz-kopf " + fachKlasse(p) },
