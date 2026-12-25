@@ -4,6 +4,8 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.44 Feldermodell: schwere Sätze (25.12.2026):** Acht neue Verbzweit-Sätze (jetzt 61 Sätze) zu dem, was in Altklausur, Folien und Tutorium vorkommt und in der App selten war oder fehlte: Nebensatz im Vorfeld (wenn, nachdem, obwohl), Nebensatz als Teil des Vorfelds („Die Frage, ob …“, Relativsatz), Infinitiv im Vorfeld, Nebensatz im Mittelfeld und zwei ineinander geschachtelte Nebensätze.
+
 - **7.43 Neue Lerninhalte gegengelesen (25.12.2026):** Fragen und Ergänzungen aus 7.35 und 7.39 bis 7.42 noch einmal gegen Folien und Quellen gelesen, inhaltlich kein Fehler. Behoben: In den neuen Wahr/Falsch-Aussagen der Literaturdidaktik verrieten Wörter wie „nur“ oder „keine“ die falschen; elf umformuliert.
 
 - **7.42 Begriffe mit Quellen aus dem Netz (25.12.2026):** Über die Folie hinaus erklärt und so gekennzeichnet: Text-Bild-Relationen und vier der sieben Bilderbuch-Dimensionen (FD1 V8), Inklusions-Trilemma (FD1 V10), Coleman-Boot und Bronfenbrenner (Sb2 V7). Quellen: WiReLex, Backwinkel zu Staiger 2014, TH Köln, Jakob & Eifler 2022, Universität Lancaster.

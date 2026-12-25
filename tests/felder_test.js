@@ -51,7 +51,7 @@ async function ordne(p, falsch) {
     await layout(p, w + ': Erklärung');
     // Alle V2-Sätze (mit Nebensatz-Runden) durchspielen
     const gesamt = await p.evaluate(() => window.__kt.S.module['fw1-spr'].felder.filter((x) => x.typ === 'V2').length);
-    for (let n = 0; n < 40; n++) {
+    for (let n = 0; n < 100; n++) { // jeder Satz und jeder Nebensatz ist ein Durchgang
       if (await p.$(k('felder-ende'))) break;
       await p.click(k('felder-weiter')); 
       if (await p.$(k('felder-ende'))) break;
