@@ -274,7 +274,7 @@ function faecherListe() {
 }
 
 function fuss() {
-  const text = { konto: "Gespeichert in deinem Claude-Konto.", google: "Online gespeichert.", laedt: "Lernstand wird geladen …", browser: IN_CLAUDE || !S.cloud ? "Gespeichert in diesem Browser." : "Ohne Anmeldung nur in diesem Browser gespeichert." }[S.speicher] || "";
+  const text = { konto: "Gespeichert in deinem Claude-Konto.", google: S.ohneNetz ? "Kein Netz: in diesem Browser gespeichert, wird später hochgeladen." : "Online gespeichert.", laedt: "Lernstand wird geladen …", browser: IN_CLAUDE || !S.cloud ? "Gespeichert in diesem Browser." : "Ohne Anmeldung nur in diesem Browser gespeichert." }[S.speicher] || "";
   return h("div", { class: "fuss-info" }, h("span", null, text),
     S.speicherFehler ? h("span", { class: "fehler" }, "Speichern online hat nicht geklappt (" + S.speicherFehler + "). Dein Stand bleibt in diesem Browser.") : null,
     h("span", null, "Stand " + S.index.stand.split("-").reverse().join(".")));

@@ -15,7 +15,7 @@ function notizLeiste(mid, nr, art) {
   const key = notizKey(mid, nr, art);
   if (NOTIZ.key !== key) { NOTIZ.key = key; NOTIZ.an = false; NOTIZ.loeschen = false; NOTIZ.zuletzt = null; }
   // art "s": Originalfolien, jede Folie hat eigene Notizen (kt-notiz|<modul>|<nr>|s…); Rückgängig trifft die zuletzt beschriebene, Löschen alle
-  const folien = art === "s", alle = () => (folien ? Object.keys(localStorage).filter((k) => k.startsWith(notizKey(mid, nr, "s"))) : [key]);
+  const folien = art === "s", alle = () => (folien ? ls.keys().filter((k) => k.startsWith(notizKey(mid, nr, "s"))) : [key]);
   const zuletzt = () => (folien ? NOTIZ.zuletzt : key), vorhanden = () => alle().some((k) => notizStriche(k).length);
   const w = (id, symbol, text) => h("button", { type: "button", class: "knopf klein zweit notiz-werkzeug", "aria-pressed": NOTIZ.werkzeug === id ? "true" : "false", "data-k": "notiz-" + id, title: text, onclick: () => { NOTIZ.werkzeug = id; NOTIZ.loeschen = false; render(); } }, ic(symbol), h("span", null, text));
   return h("div", { class: "notiz-leiste" + (NOTIZ.an ? " an" : ""), "data-k": "notiz-leiste" },

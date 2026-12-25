@@ -8,6 +8,7 @@ if (window.__kt_test) Object.assign(window.__kt, {
   zeigePaare: (ids) => { S.lektion = null; S.ergebnis = null; starteLektion({ pid: (S.index.pruefungen || [])[0].id, titel: "Layout", art: "test", schritte: [paarSchritt(ids)] }); },
   levelUp: (n) => { S.levelUp = n; render(); },
   lektionSchritte, standPruefung, // Melden (tests/praktisch_test.js)
+  sicher: { ls, speichern, jetzt, zuruecksetzen, notizStriche }, // tests/sicherung_test.js
   aufNeues: () => aufNeuesPruefen(true),
   lernpaket: lernpaketText,
   ki: { kiSchwaechen, kiBuchen, kiOhneMarken }, // Üben mit der KI (tests/test5.js)
@@ -15,6 +16,9 @@ if (window.__kt_test) Object.assign(window.__kt, {
 });
 (async () => {
   setzeThema();
+  await ueberlaufLaden();
+  // Notizen liegen nur auf dem Gerät: den Browser bitten, den Speicher bei Platzmangel nicht zu leeren (Firefox würde nachfragen)
+  if (navigator.storage && navigator.storage.persist && !/Firefox/.test(navigator.userAgent)) navigator.storage.persist().catch(() => {});
   if (ls.get("kt-fb", false)) S.cloud = ls.get("kt-cloud", null); // Reiter und Seiten gleich vollständig (angemeldetErwartet)
   const vomGeraet = await ladenVomGeraet();
   try { if (!vomGeraet) await laden(); }

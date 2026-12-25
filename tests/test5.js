@@ -44,6 +44,7 @@ const FAKE = {
     export function limit(n) { return { art: "limit", n }; }
     export function query(c, ...q) { return { path: c.path, q: [...(c.q || []), ...q] }; }
     export async function getDocs(c) { const r = await ruf("list", c.path, undefined, c.q); return { docs: r.docs.map(([id, d]) => ({ id, data: () => d })) }; }
+    export const getDocsFromServer = getDocs;
     export async function getDoc(r) { const x = await ruf("get", r.path); return { id: r.path.split("/").pop(), exists: () => !!x.data, data: () => x.data }; }
     export async function setDoc(r, d) { await ruf("set", r.path, d); }
     export async function deleteDoc(r) { await ruf("del", r.path); }`,
