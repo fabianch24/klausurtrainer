@@ -159,6 +159,10 @@ def modul(kz):
                 d["erklaerung"] = ausschreiben(e[1])
     # Falsche Antworten (ab 7.46): warum eine gewählte falsche Antwort nicht passt, nur für verwechselbare Fachbegriffe.
     # Eintrag: Kennung -> [Anfang der Frage, {Antworttext: Satz}]. Am Antworttext festgemacht, weil Antworten gemischt angezeigt werden.
+    for d in m["fragen"]:  # ab 7.47: die Automatik schreibt die Sätze direkt an die Frage
+        w = d.pop("falsch", None)
+        if isinstance(w, dict) and w:
+            d["_falsch"] = {t: ausschreiben(satz) for t, satz in w.items()}
     pfad = os.path.join(ordner, "falsch.json")
     if os.path.exists(pfad):
         falsch = json.load(open(pfad, encoding="utf-8"))

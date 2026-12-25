@@ -15,6 +15,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { veredeln } from "./veredeln.mjs";
 
 export const FAECHER = { "BW-A Sb1": "sb1", "BW-A Sb2": "sb2", "FD1 Literaturdidaktik": "fd1", "FW1 Sprachwissenschaft": "fw1", "G1 Arithmetik": "g1" };
 // Fächer nur fürs KI-Material (ab 5.20): keine Einheit im Lernpfad, kein Modell. Die KI kann damit während der Übung antworten.
@@ -273,7 +274,7 @@ export function istVorjahr(name, neu, alt) {
 }
 
 export const kTxt = (seiten) => seiten.map((t, i) => `## F${i + 1}\n${String(t).replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim()}`).join("\n\n") + "\n";
-const folientext = (seiten, max = 1500, gesamt = 90000) => {
+export const folientext = (seiten, max = 1500, gesamt = 90000) => {
   let aus = ""; for (let i = 0; i < seiten.length && aus.length < gesamt; i++) aus += `=== Folie ${i + 1} ===\n${String(seiten[i]).replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, max)}\n`;
   return aus;
 };
@@ -310,7 +311,7 @@ Antworte mit genau diesem JSON:
  "reihen": [{"frage": "In welcher Reihenfolge …?", "schritte": ["…", "…", "…"], "erklaerung": "…", "folie": "20"}],
  "fristen": [{"was": "Abgabeaufgabe 4: Lernziel hochladen", "datum": "JJJJ-MM-TT", "uhrzeit": "12:00", "folie": "13"}]}
 Fristen ("fristen"): nur was Studierende bis zu einem Kalenderdatum erledigen müssen und was so auf den Folien steht (Abgabe, Hochladen, Anmeldung, Einreichung). Keine Sitzungstermine, keinen Klausurtermin, keine Fristen ohne Datum. "was" höchstens 80 Zeichen, "uhrzeit" leer, wenn keine genannt ist. Fehlt das Jahr, ergänze es passend (heute ist der ${heute}). Keine Fristen auf den Folien: leere Liste.
-Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": Begriff höchstens 40 Zeichen, Bedeutung höchstens 90 Zeichen, sonst "paar" weglassen), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3), 10 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
+Mengen: 15 bis 25 Karten (mindestens 6 mit "paar": Begriff höchstens 40 Zeichen, Bedeutung höchstens 90 Zeichen, sonst "paar" weglassen), 12 bis 16 Fragen (stufe 1 Wissen, 2 Verstehen/Abgrenzen, 3 Anwenden an einem neuen Beispiel; mindestens 4 mit stufe 3; wo mehrere richtig sein dürfen, mal 1, mal 2 bis 4 richtige), 13 bis 16 Aussagen (etwa halb wahr, halb falsch; bei falschen sagt die Erklärung, was stattdessen stimmt), 0 bis 2 Reihenfolgen (nur wenn die Folien eine echte Abfolge zeigen, 3 bis 6 Schritte).
 
 Überblick ("recap"): 4 bis 7 Abschnitte, jeder beginnt mit "### Überschrift". Listen mit "- ", **fett** für Fachbegriffe, Tabellen mit | Spalte | Spalte |. Folienangaben im Text als (F12) oder (F12–14).
 Dazu 2 bis 4 Grafiken, genau in dieser Form (Zeilen ohne Einrückung, außer beim Baum):
@@ -692,8 +693,10 @@ vorlesung = Foliensatz einer Vorlesungssitzung dieses Kurses. nr = Nummer der Si
   const z2 = await zweitPruefung(K, fertig.recap, seiten, modell), ohne = ueberblickOhne(fertig.recap, z2.probleme);
   fertig.recap = ohne.recap; fertig.entfernt += ohne.entfernt;
   if (!genug(fertig)) throw new Error(`nach der Zweitprüfung zu wenig Überblick übrig (${ohne.entfernt} Abschnitte beanstandet)`);
+  // Feinschliff (ab 7.47): fällt ein Schritt aus, holt ihn ein späterer Lauf nach (meta.offen)
+  const offen = await veredeln(K, fertig, seiten, { kz, nr, einfach: !!(modul.format || {}).einfach, ersteller: modell, ende: K.ende });
   const meta = { nr, titel: E.titel || text(e.titel, 60) || "Vorlesung " + nr, datum: E.datum || text(e.datum, 30), datei: d.ort + "/" + d.name, folien: seiten.length,
-    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell, ...(gegenprobe ? { gegenprobe: gegenprobe.modell } : {}) }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}) };
+    erstellt: new Date().toISOString().slice(0, 10), modelle: { erstellt: modell, geprueft: p.modell, zweit: z2.modell, ...(gegenprobe ? { gegenprobe: gegenprobe.modell } : {}) }, entfernt: fertig.entfernt, ...(vorbild ? { uebungsstil: true } : {}), ...(offen.length ? { offen } : {}) };
   const ziel = path.join(K.wurzel, "src", "inhalt", kz, `v${zwei(nr)}.json`), mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
   fs.writeFileSync(ziel, JSON.stringify({ meta, recap: fertig.recap, karten: fertig.karten, fragen: fertig.fragen, aussagen: fertig.aussagen, reihen: fertig.reihen,
     ...(fertig.fristen.length ? { fristen: fertig.fristen } : {}) }, null, 1) + "\n");
@@ -719,6 +722,28 @@ export async function nachpruefen(K, max = 2, ende = Infinity) {
       j.recap = ohne.recap; j.meta.modelle = { ...(j.meta.modelle || {}), zweit: z.modell }; j.meta.nachgeprueft = new Date().toISOString().slice(0, 10); j.meta.entfernt = (j.meta.entfernt || 0) + ohne.entfernt;
       fs.writeFileSync(pfad, JSON.stringify(j, null, 1) + "\n");
       aus.push({ id: "nach-" + kz + "-" + nr, kz, nr, ergebnis: "nachgeprueft", titel: j.meta.titel, entfernt: ohne.entfernt, dateien: [] });
+    }
+  }
+  return aus;
+}
+
+// ab 7.47: Ausgefallene Schritte des Feinschliffs nachholen (nur Einheiten mit meta.offen), höchstens max pro Lauf.
+export async function nachholen(K, module, max = 2, ende = Infinity) {
+  const aus = [], wurzel = path.join(K.wurzel, "src", "inhalt");
+  if (!fs.existsSync(wurzel)) return aus;
+  for (const kz of fs.readdirSync(wurzel).sort()) {
+    const ordner = path.join(wurzel, kz); if (!fs.statSync(ordner).isDirectory()) continue;
+    for (const f of fs.readdirSync(ordner).filter((x) => /^v\d\d\.json$/.test(x)).sort()) {
+      if (aus.length >= max || Date.now() > ende) return aus;
+      const pfad = path.join(ordner, f), j = JSON.parse(fs.readFileSync(pfad, "utf8")), meta = j.meta || {}, nr = meta.nr;
+      const mat = path.join(K.wurzel, "material", `${kz}-v${zwei(nr)}.k.txt`);
+      if (!nr || !(meta.offen || []).length || !fs.existsSync(mat)) continue;
+      const seiten = fs.readFileSync(mat, "utf8").split(/^## F\d+\n/m).slice(1), vorher = meta.offen;
+      const offen = await veredeln(K, j, seiten, { kz, nr, einfach: !!((module[kz] || {}).format || {}).einfach, ersteller: (meta.modelle || {}).erstellt, ende }, vorher);
+      if (offen.length === vorher.length) return aus; // nichts ging: meist Kontingent, nächster Lauf
+      if (offen.length) meta.offen = offen; else delete meta.offen;
+      fs.writeFileSync(pfad, JSON.stringify(j, null, 1) + "\n");
+      aus.push({ id: "holen-" + kz + "-" + nr, kz, nr, ergebnis: "nachgeholt", titel: meta.titel, dateien: [path.relative(K.wurzel, pfad)] });
     }
   }
   return aus;
@@ -768,6 +793,7 @@ export async function lauf(K) {
   const merke = (d, x) => { const alt = zustand.dateien[d.id] || {}; const { zaehltNicht, ...y } = x; zustand.dateien[d.id] = { name: d.name, ort: d.ort, ...y, stufe: 2, versuche: (alt.versuche || 0) + (x.ergebnis === "fehler" && !zaehltNicht ? 1 : 0), zeit: new Date().toISOString().slice(0, 16) }; geaendert = true; };
   // Zeitgrenze (ab 5.37.4): Der Job darf 50 Minuten laufen, Bauen, Prüfen und Veröffentlichen brauchen danach etwa 10
   const start = Date.now(), frist = (Number(K.env.VORLESUNG_MINUTEN) || 25) * 60000;
+  K.ende = start + frist + 5 * 60000;
   let geaendert = false, ausgelastet = false; const kandidaten = [], bericht = [], neu = [];
   let frischZahl = 0;
   const uebernommen = uebernehmen(zustand.dateien, dateien);
@@ -806,12 +832,14 @@ export async function lauf(K) {
   if (!ausgelastet) {
     try { for (const x of await nachpruefen(K, 2, start + frist + 5 * 60000)) { neu.push(x); bericht.push(`${x.kz} Vorlesung ${x.nr}: Überblick nachgeprüft, ${x.entfernt} Abschnitte entfernt`); } }
     catch (e) { bericht.push("Nachprüfung: " + String(e.message).slice(0, 200)); }
+    try { for (const x of await nachholen(K, module, 2, K.ende)) if (!neu.some((y) => y.kz === x.kz && y.nr === x.nr)) { neu.push(x); bericht.push(`${x.kz} Vorlesung ${x.nr}: Feinschliff nachgeholt`); } }
+    catch (e) { bericht.push("Nachholen: " + String(e.message).slice(0, 200)); }
   }
   if (mitModell.length > max) bericht.push(`${mitModell.length - max} weitere Dateien kommen beim nächsten Lauf.`);
   if (geaendert) { fs.mkdirSync(path.dirname(zustandPfad), { recursive: true }); fs.writeFileSync(zustandPfad, JSON.stringify(zustand, null, 1) + "\n"); }
   fs.writeFileSync(path.join(K.wurzel, "vorlesungen", "letzter-lauf.json"), JSON.stringify({ neu, bericht }, null, 1) + "\n");
   const einheiten = neu.filter((x) => x.ergebnis === "einheit");
-  const nach = neu.filter((x) => x.ergebnis === "nachgeprueft"), material = neu.filter((x) => x.ergebnis !== "nachgeprueft");
+  const nach = neu.filter((x) => /^nachge/.test(x.ergebnis)), material = neu.filter((x) => !/^nachge/.test(x.ergebnis));
   const nachricht = einheiten.length ? "Lernpfad: " + einheiten.map((x) => `${x.kz} Vorlesung ${x.nr} (${x.titel})`).join(", ") + " automatisch erstellt"
     : material.length ? "Lernpfad: neues KI-Material (" + [...new Set(material.map((x) => x.kz))].join(", ") + ")"
     : nach.length ? "Lernpfad: Überblick nachgeprüft (" + nach.map((x) => `${x.kz} Vorlesung ${x.nr}`).join(", ") + ")" : "Lernpfad: Stand der Folien";
@@ -827,6 +855,7 @@ export function rot(wurzel) {
   let zahl = 0;
   for (const x of lauf.neu) {
     if (x.ergebnis === "nachgeprueft" || x.ergebnis === "aufgefrischt") continue; // nur Abschnitte weggelassen oder neuer Folientext, nichts zu verwerfen
+    if (x.ergebnis === "nachgeholt") { spawnSync("git", ["checkout", "--", ...x.dateien], { cwd: wurzel }); continue; } // vorhandene Einheit: alten Stand zurückholen
     zahl++;
     for (const f of x.dateien || []) fs.rmSync(path.join(wurzel, f), { force: true });
     const alt = z.dateien[x.id] || {}; z.dateien[x.id] = { ...alt, ergebnis: "fehler", grund: "Prüfungen der App waren rot", versuche: (alt.versuche || 0) + 1 };
