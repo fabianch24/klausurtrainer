@@ -199,8 +199,9 @@ def modul(kz):
     pf = os.path.join(ordner, "felder.json")
     if os.path.exists(pf):
         jf = json.load(open(pf, encoding="utf-8"))
-        m["felder"] = [{**x, "teile": [[ausschreiben(t), f] for t, f in x["teile"]], "erkl": ausschreiben(x["erkl"]),
-                        **({"ns": {**x["ns"], "teile": [[ausschreiben(t), f] for t, f in x["ns"]["teile"]], "erkl": ausschreiben(x["ns"]["erkl"])}} if x.get("ns") else {})} for x in jf["saetze"]]
+        # „satz“: derselbe Satz mit Kommas für die Anzeige (die Bausteine bleiben ohne)
+        m["felder"] = [{**x, **({"satz": ausschreiben(x["satz"])} if x.get("satz") else {}), "teile": [[ausschreiben(t), f] for t, f in x["teile"]], "erkl": ausschreiben(x["erkl"]),
+                        **({"ns": {**x["ns"], **({"satz": ausschreiben(x["ns"]["satz"])} if x["ns"].get("satz") else {}), "teile": [[ausschreiben(t), f] for t, f in x["ns"]["teile"]], "erkl": ausschreiben(x["ns"]["erkl"])}} if x.get("ns") else {})} for x in jf["saetze"]]
     # Offene Übungsfragen (ab 6.37): src/inhalt/<kz>/offen.json, nur für „Offene Fragen üben“ (kein Teil des Lernpfads)
     po = os.path.join(ordner, "offen.json")
     if os.path.exists(po):

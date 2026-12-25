@@ -66,7 +66,7 @@ async function ordne(p, falsch) {
     await p.click(k('felder-probe')); await p.waitForSelector(k('felder-tafel'));
     ok(/Probeaufgabe · Satz 1 von 3/.test(await p.textContent(k('felder-satz'))), w + ': Probeaufgabe mit drei Sätzen');
     const woerter = await p.$$eval('[data-k="felder-pool"] .ft-chip', (c) => c.map((x) => x.textContent));
-    ok(woerter.every((x) => !/\s/.test(x.trim())) && woerter.join(' ') === (await p.textContent(k('felder-text'))), w + ': Probeaufgabe zeigt einzelne Wörter in Satzreihenfolge, man zerlegt selbst');
+    ok(woerter.every((x) => !/\s/.test(x.trim())) && woerter.join(' ') === (await p.textContent(k('felder-text'))).replace(/,/g, ''), w + ': Probeaufgabe zeigt einzelne Wörter in Satzreihenfolge, man zerlegt selbst');
     // Mehrere Wörter auf einmal wählen, ins Feld legen und wieder zurücknehmen
     await p.click(k('fchip-0')); await p.click(k('fchip-1')); await p.click(k('ffeld-los-MF'));
     ok((await p.$$('[data-k="ffeld-MF"] .ft-chip')).length === 2, w + ': zwei Wörter auf einmal abgelegt');

@@ -45,9 +45,10 @@ const felderSaetze = (p) => modsVon(p).flatMap((m) => m.felder || []);
 const felderRekorde = () => ls.get("kt-felder", {}) || {};
 // In der Probeaufgabe zerlegt man den Satz selbst: jedes Wort einzeln, mit dem Feld seines Bausteins
 const felderWoerter = (bausteine) => bausteine.flatMap(([t, f]) => t.split(" ").map((w) => [w, f]));
+const felderSatz = (q) => q.satz || q.teile.map((t) => t[0]).join(" "); // „satz“: mit Kommas
 function felderAufgabe(F) { // aktuelle Teilaufgabe: erst der Satz, dann (wenn vorhanden) sein Nebensatz
   const d = F.ids.map((id) => F.satz[id])[F.i], nebensatz = F.runde !== 0, q = nebensatz ? d.ns : d;
-  return { d, teile: F.modus === "probe" ? felderWoerter(q.teile) : q.teile, erkl: q.erkl, nebensatz };
+  return { d, teile: F.modus === "probe" ? felderWoerter(q.teile) : q.teile, erkl: q.erkl, satz: felderSatz(q), nebensatz };
 }
 function felderRunde(F) { const a = felderAufgabe(F); F.platz = a.teile.map(() => null); F.wahl = null; F.fertig = false; F.bereit = false; F.meldung = null; F.daneben = {};
 }
@@ -132,7 +133,7 @@ function viewFelder(p) {
   const a = felderAufgabe(F), probe = F.modus === "probe", frei = a.teile.map((_, i) => i).filter((i) => F.platz[i] == null);
   const gewaehlt = (i) => [].concat(F.wahl).includes(i);
   const kopfTitel = (probe ? "Probeaufgabe" : FELD_TYPEN.find((x) => x[0] === F.modus)[1]) + " · Satz " + (F.i + 1) + " von " + F.ids.length + (a.nebensatz ? " · Nebensatz" : "") + (!probe ? " · Stufe " + a.d.stufe : "");
-  const satzText = a.teile.map((t) => t[0]).join(" ");
+  const satzText = a.satz;
   const loesungsfeld = F.fertig ? h("section", { class: "blatt stapel ft-loesung", "data-k": "felder-loesung" }, h("span", { class: "label" }, F.fehlerS ? "Geschafft, mit " + mehrzahl(F.fehlerS, "Fehlgriff", "Fehlgriffen") : "Fehlerfrei!"),
     inline(a.erkl, "p", "klein"), leereFelder(a.teile),
     F.fehlerS && Object.keys(F.daneben).length ? h("div", { class: "ft-rueckblick", "data-k": "felder-rueckblick" }, h("span", { class: "label" }, "Das war daneben"), felderFehlerText(a.teile, F.daneben, a.d.typ, a.nebensatz)) : null,
@@ -174,7 +175,7 @@ function viewFelderEnde(p, F) {
     const woerter = probe ? felderWoerter(t) : t;
     let daneben = e.daneben;
     if (probe) { let w = 0; daneben = {}; t.forEach(([text, f], j) => { for (let n = text.split(" ").length; n > 0; n--, w++) if (e.platz[w] !== f && !(j in daneben)) daneben[j] = e.platz[w]; }); } // Erklärung je Baustein
-    return h("section", { class: "blatt stapel flach", "data-k": "felder-ergebnis-" + k }, h("span", { class: "label" }, (e.nebensatz ? "Nebensatz zu: " : "") + t.map((x) => x[0]).join(" ")),
+    return h("section", { class: "blatt stapel flach", "data-k": "felder-ergebnis-" + k }, h("span", { class: "label" }, (e.nebensatz ? "Nebensatz zu: " : "") + felderSatz(e.nebensatz ? d.ns : d)),
       felderTafel(woerter, null, { loesung: true, gegeben: probe ? e.platz : null, k: "felder-tafel-" + k }), inline(erkl, "p", "klein"), leereFelder(t), felderFehlerText(t, daneben, d.typ, e.nebensatz)); });
   return [zurueck(p.kurz, () => { S.felder = null; geh("felder", { pid: p.id }); }),
     h("section", { class: "blatt stapel blitz-ende " + fachKlasse(p), "data-k": "felder-ende" },

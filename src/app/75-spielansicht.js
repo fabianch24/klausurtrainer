@@ -167,7 +167,7 @@ function viewKlausur() {
   const gehe = (i) => setz(() => { K.idx = Math.max(0, Math.min(K.items.length - 1, i)); K.fragt = false; });
   const kopf = h("div", { class: "k-kopf" },
     h("button", { class: "schliessen", "data-k": "k-pause", "aria-label": "Pausieren", title: "Pausieren", onclick: () => { clearInterval(tick); S.klausur = null; geh("pruefung", { pid: K.pid }); } }, ic("x")),
-    h("span", { class: "fett dehn", style: "flex:1;min-width:0" }, K.titel, h("span", { class: "klein leise", style: "display:block;white-space:nowrap" }, "Aufgabe " + (K.idx + 1) + " von " + K.items.length)),
+    h("span", { class: "fett dehn", style: "flex:1 1 auto" }, K.titel, h("span", { class: "klein leise", style: "display:block;white-space:nowrap" }, "Aufgabe " + (K.idx + 1) + " von " + K.items.length)),
     K.ende ? h("span", { class: "timer", id: "timer" }, fmtZeit(K.ende - jetzt())) : null,
     knopf("Abgeben", () => setz(() => { K.fragt = true; }), "k-abgeben", "klein"));
   if (K.fragt) return h("div", { class: "wrap " + fachKlasse(p), style: "padding-block:0 40px;gap:14px" }, kopf,
