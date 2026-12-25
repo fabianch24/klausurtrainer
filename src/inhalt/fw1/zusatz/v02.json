@@ -9,16 +9,17 @@
     "Der Zungenrücken ist ein aktiver Artikulator (dorsal)",
     "Die Oberlippe ist ein passiver Artikulator (labial)",
     "Das Gaumenzäpfchen wird mit „uvular“ bezeichnet",
-    "Der harte Gaumen wird mit „velar“ bezeichnet",
+    "Der weiche Gaumen wird mit „velar“ bezeichnet",
     "Die Zahntaschen (Alveolen) sind aktive Artikulatoren"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "mehrfach": true,
-   "erklaerung": "Aktiv sind die beweglichen Organe (Unterlippe, Zunge, Stimmritze), passiv die unbeweglichen. Harter Gaumen = palatal, velar ist der weiche Gaumen.",
+   "erklaerung": "Aktiv sind die beweglichen Organe (Unterlippe, Zunge, Stimmritze), passiv die unbeweglichen, also auch die Alveolen. Harter Gaumen = palatal, weicher Gaumen = velar.",
    "folie": 26
   },
   {
@@ -29,17 +30,16 @@
    "antworten": [
     "`[k]`: stimmloser velarer Plosiv",
     "`[z]`: stimmhafter alveolarer Frikativ",
-    "`[m]`: stimmhafter bilabialer Nasal",
+    "`[m]`: stimmloser bilabialer Nasal",
     "`[f]`: stimmloser bilabialer Plosiv",
     "`[d]`: stimmloser alveolarer Plosiv"
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "`[f]` ist ein stimmloser labiodentaler Frikativ, `[d]` ist stimmhaft (das stimmlose Gegenstück ist `[t]`).",
+   "erklaerung": "`[m]` ist stimmhaft. `[f]` ist ein stimmloser labiodentaler Frikativ, `[d]` ist stimmhaft (das stimmlose Gegenstück ist `[t]`).",
    "folie": 35
   },
   {

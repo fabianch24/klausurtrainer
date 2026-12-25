@@ -10,7 +10,7 @@
     "„Haus“ und „Maus“",
     "„Rose“ und „Dose“",
     "„Bach“ und „Bäche“",
-    "„Tanne“ und „Tannen“"
+    "„Tisch“ und „Tasse“"
    ],
    "richtig": [
     0,
@@ -18,7 +18,7 @@
     2
    ],
    "mehrfach": true,
-   "erklaerung": "Bei „Bach – Bäche“ ändern sich Vokal und Konsonant und es kommt ein Laut dazu, bei „Tanne – Tannen“ kommt nur ein Laut dazu.",
+   "erklaerung": "Bei „Bach – Bäche“ ändern sich Vokal und Konsonant und es kommt ein Laut dazu, bei „Tisch – Tasse“ unterscheiden sich mehrere Laute.",
    "folie": 21
   },
   {

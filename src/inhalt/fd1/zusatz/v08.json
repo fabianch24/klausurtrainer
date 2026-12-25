@@ -309,15 +309,16 @@
     "intermodale Dimension",
     "narrative Dimension",
     "auditive Dimension",
-    "didaktische Dimension"
+    "piktoriale Dimension"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    4
    ],
    "mehrfach": true,
-   "erklaerung": "Staiger nennt sieben Dimensionen: kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal und narrativ. Auditiv und didaktisch gehören nicht dazu.",
+   "erklaerung": "Staiger nennt sieben Dimensionen: kontextuell, paratextuell, verbal, piktorial, typographisch, intermodal und narrativ. Auditiv gehört nicht dazu.",
    "folie": 9
   },
   {
@@ -327,18 +328,17 @@
    "frage": "Welche Aussagen zur Geschichte der Kinder- und Jugendliteratur sind nach der Vorlesung richtig?",
    "antworten": [
     "Kinderlieder und Fabeln gibt es schon seit dem Mittelalter.",
-    "In der Romantik stehen unter anderem die Brüder Grimm.",
+    "Die Brüder Grimm stehen für die Literatur der Aufklärung.",
     "Ab dem späten 19. Jahrhundert differenzieren sich die Genres aus.",
     "Kritische und antipädagogische Texte prägen vor allem die Aufklärung.",
     "Serien in Medienverbünden sind eine Erfindung der Romantik."
    ],
    "richtig": [
     0,
-    1,
     2
    ],
    "mehrfach": true,
-   "erklaerung": "Die kritische und antipädagogische Literatur beginnt in den 1970er Jahren, nicht in der Aufklärung. Serialisierung in Medienverbünden gehört zur Gegenwart.",
+   "erklaerung": "Die Brüder Grimm gehören zur Romantik. Die kritische und antipädagogische Literatur beginnt in den 1970er Jahren, die Serialisierung in Medienverbünden gehört zur Gegenwart.",
    "folie": 5
   },
   {
@@ -383,7 +383,7 @@
   {
    "id": "fd1-v8-za03",
    "vl": 8,
-   "text": "Zur Verbreitung von Kinder- und Jugendliteratur gehören spezialisierte Verlage, wobei „All Age“ das ergänzt.",
+   "text": "Kinder- und Jugendliteratur wird über spezialisierte Verlage verbreitet, wobei „All Age“ diese Grenze aufweicht.",
    "wahr": true,
    "erklaerung": "Folie 20: Distribution über spezialisierte Verlage, mit der Einschränkung „aber: all age“.",
    "folie": 20

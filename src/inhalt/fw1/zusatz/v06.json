@@ -91,17 +91,16 @@
    "antworten": [
     "(die) Kinder",
     "(du) gehst",
-    "(des) Hundes",
+    "(der) Bäcker",
     "Lehrerin",
     "unschön"
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Flexionsmorpheme bilden Wortformen (Plural, Person, Kasus). `-in` und `un-` bilden neue Wörter (Derivation).",
+   "erklaerung": "Flexionsmorpheme bilden Wortformen (Plural, Person, Kasus). `-er` in „Bäcker“, `-in` und `un-` bilden neue Wörter (Derivation).",
    "folie": 41
   },
   {
@@ -113,16 +112,17 @@
     "gesungen",
     "lachend",
     "(zu) lesen",
-    "lachte",
+    "geschlafen",
     "(du) singst"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    3
    ],
    "mehrfach": true,
-   "erklaerung": "Infinit sind Infinitiv und Partizipien. „lachte“ und „singst“ sind finit.",
+   "erklaerung": "Infinit sind Infinitiv und Partizipien. „singst“ ist finit (2. Person Singular).",
    "folie": 62
   },
   {
@@ -133,17 +133,16 @@
    "antworten": [
     "der Löffel",
     "das Fenster",
-    "der Lehrer",
+    "das Kind",
     "die Mutter",
     "der Staat"
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Beim Nullallomorph bleibt die Form gleich (die Löffel). „Mütter“ hat Umlaut, „Staaten“ die Endung `-en`.",
+   "erklaerung": "Beim Nullallomorph bleibt die Form gleich (die Löffel). „Kinder“ hat `-er`, „Mütter“ Umlaut, „Staaten“ die Endung `-en`.",
    "folie": 24
   },
   {

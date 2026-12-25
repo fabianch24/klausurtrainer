@@ -73,15 +73,16 @@
     "„meiner Nachbarin“",
     "„im Bett“",
     "„Tochter meiner Nachbarin liest“",
-    "„abends im“"
+    "„abends“"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    4
    ],
    "mehrfach": true,
-   "erklaerung": "Prüfen mit Tests: Ersatz („Sie liest“), Frage („Wo liest sie? Im Bett“), Umstellung. Die falschen Folgen lassen sich so nicht behandeln.",
+   "erklaerung": "Prüfen mit Tests: Ersatz („Sie liest“), Frage („Wann liest sie? Abends“), Umstellung. „Tochter meiner Nachbarin liest“ besteht keinen Test.",
    "folie": 27
   },
   {
@@ -93,7 +94,7 @@
     "„Der alte Mann schläft.“ → „Er schläft.“: Pronominalisierung",
     "„Ich sah gestern Ada.“ → „Gestern sah ich Ada.“: Verschiebeprobe (Permutation)",
     "„Wann kommt ihr? Am Montag.“: Frageprobe",
-    "„Ida kocht und singt.“: Weglassprobe",
+    "„Ida wartet auf den Bus.“ → „Ida wartet darauf.“: Koordinationstest",
     "„Den Kuchen aß Tom.“: Koordinationstest"
    ],
    "richtig": [
@@ -102,7 +103,7 @@
     2
    ],
    "mehrfach": true,
-   "erklaerung": "„kocht und singt“ zeigt Koordination; „Den Kuchen“ vor dem finiten Verb ist Topikalisierung.",
+   "erklaerung": "Das Ersetzen durch „darauf“ ist Pronominalisierung, nicht Koordination. „Den Kuchen“ vor dem finiten Verb ist Topikalisierung.",
    "folie": 28
   },
   {

@@ -133,7 +133,7 @@
     "*„Gekenne“ scheitert, weil „kennen“ einen Zustand bezeichnet (semantisch)",
     "*„Stehler“ ist blockiert, weil es schon „Dieb“ gibt (lexikalisch)",
     "*„Geverkaufe“ scheitert an der Betonung von „-e“ (phonologisch)",
-    "*„grünbar“ ist möglich, weil „-bar“ an Adjektive tritt"
+    "„-bar“ tritt in der Regel an Substantive"
    ],
    "richtig": [
     0,
@@ -173,17 +173,16 @@
    "antworten": [
     "(das) Lesen",
     "(das) Rennen",
-    "(das) Treffen",
+    "(die) Schönheit",
     "(die) Lesung",
     "verlesen"
    ],
    "richtig": [
     0,
-    1,
-    2
+    1
    ],
    "mehrfach": true,
-   "erklaerung": "Bei der Konversion kommt kein Affix dazu. „Lesung“ und „verlesen“ sind mit Affix abgeleitet.",
+   "erklaerung": "Bei der Konversion kommt kein Affix dazu. „Schönheit“, „Lesung“ und „verlesen“ sind mit Affix abgeleitet.",
    "folie": 29
   },
   {
@@ -196,15 +195,16 @@
     "Der Kopf bestimmt das Genus: maskulin",
     "Es ist ein Determinativkompositum",
     "„Haus“ bestimmt die Wortart",
-    "Es ist ein Kopulativkompositum"
+    "„Haustür“ bestimmt „Schlüssel“ näher"
    ],
    "richtig": [
     0,
     1,
-    2
+    2,
+    4
    ],
    "mehrfach": true,
-   "erklaerung": "Im Deutschen steht der Kopf rechts und bestimmt Wortart und Genus. Die linken Teile bestimmen ihn näher.",
+   "erklaerung": "Im Deutschen steht der Kopf rechts und bestimmt Wortart und Genus. Die linken Teile bestimmen ihn näher (Determinativkompositum).",
    "folie": 39
   }
  ],
