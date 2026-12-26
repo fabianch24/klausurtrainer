@@ -34,6 +34,7 @@ if [ "$ART" = "voll" ]; then
   node tests/warum_test.js "$B" # gewählte falsche Antwort erklärt (ab 7.46)
   node tests/bewegung_test.js "$B" # Bildschirmwechsel und Auftritt (ab 5.33)
   node tests/verlauf_test.js # Zurückwischen, Verlauf, leises Neuzeichnen, Sofortstart (ab 7.2)
+  node tests/wisch_test.js # Zurückwischen mit Bewegung in der iPhone-App (ab 7.56)
   node tests/puter_test.js # Claude und ChatGPT über Puter (ab 5.34)
   node tests/praktisch_test.js # Verklickt und Melden in der Lektion (ab 5.38)
   node tests/plan_test.js # Klausurplan, Baustellen, Stoffsuche, Lernkalender (ab 5.74)

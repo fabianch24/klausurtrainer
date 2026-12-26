@@ -1,7 +1,7 @@
 #!/bin/bash
 # Prüfungen mit WebKit, der Browsertechnik des iPhones (ab 7.3). Holt das fertige Playwright-Abbild von mcr.microsoft.com (etwa 950 MB, 1 Minute)
 # und startet die Tests darin. Braucht Linux mit root (Claude-Sitzung), läuft nicht in GitHub Actions.
-# Aufruf: bash tests/start.sh <temp>, dann   bash tests/webkit.sh verlauf_test.js bewegung_test.js layout_qa.js
+# Aufruf: bash tests/start.sh <temp>, dann   bash tests/webkit.sh verlauf_test.js wisch_test.js bewegung_test.js layout_qa.js
 # Nicht nachstellbar bleiben: Wischgeste mit Vorschaubild, Tastatur, Startbild und Leisten von iOS. Tests mit echtem Finger (bedienung_test.js) nur in Chromium.
 set -e
 W=$(cd "$(dirname "$0")/.." && pwd); D=${KT_WEBKIT:-/tmp/kt-webkit}; V=$(node -p "require('$(npm root -g)/playwright/package.json').version")

@@ -31,6 +31,7 @@ let uebergang = null;
 function uebergangFertig() { if (uebergang) try { uebergang.skipTransition(); } catch (e) {} uebergang = null; }
 function wechsel(aendern, held, richtung) {
   uebergangFertig();
+  if (wischStill) return aendern(); // die Wischgeste hat die Bewegung schon gezeigt
   const vt = BEWEGT && !!document.startViewTransition && !BEWEGUNG_AUS.matches && !document.hidden;
   if (!vt) { if (BEWEGT && !BEWEGUNG_AUS.matches) auftrittAb = performance.now(); return aendern(); }
   const alt = held && held.alt(); let neu = null;
