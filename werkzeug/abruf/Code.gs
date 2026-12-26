@@ -985,7 +985,7 @@ function claude_(d) {
     if (CLAUDE_TEXT.test(name)) {
       var alt = claudeText_(f.getBlob()), neuText = typeof d.text === 'string' ? d.text.replace(/\r\n/g, '\n') : textErsetzen_(alt.text, d.ersetzen);
       if (alt.crlf) neuText = neuText.replace(/\n/g, '\r\n');
-      blob = Utilities.newBlob((alt.bom ? '﻿' : '') + neuText, f.getMimeType() || 'text/plain', name);
+      blob = Utilities.newBlob((alt.bom ? '\uFEFF' : '') + neuText, f.getMimeType() || 'text/plain', name);
     } else if (CLAUDE_DOCX.test(name)) {
       var doc = docxXml_(f.getBlob());
       if (!Array.isArray(d.absaetze) || !d.absaetze.length) return { ok: false, fehler: 'absaetze fehlt' };
@@ -1014,7 +1014,7 @@ function claudeOrdner_(teile) {
   return o;
 }
 function claudeText_(blob) {
-  var t = blob.getDataAsString('UTF-8'), bom = t.charAt(0) === '﻿';
+  var t = blob.getDataAsString('UTF-8'), bom = t.charAt(0) === '\uFEFF';
   if (bom) t = t.slice(1);
   return { text: t.replace(/\r\n/g, '\n'), crlf: /\r\n/.test(t), bom: bom };
 }
