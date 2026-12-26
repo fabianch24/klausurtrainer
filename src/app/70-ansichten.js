@@ -150,9 +150,11 @@ function zeichneRahmen() {
     ["erfolge", "Ich", "person", ["erfolge", "freunde", "profil"]]].filter(Boolean);
   // Bewegung wie im Kraftbuch (ab 5.66): Symbol gibt beim Tippen nach und hüpft, wenn der Reiter wechselt (nur beim Wechsel, nicht bei jedem Neuzeichnen)
   const aktiv = (reiter.find(([, , , namen]) => namen.includes(a)) || [])[0], gewechselt = aktiv !== zeichneRahmen.zuletzt; zeichneRahmen.zuletzt = aktiv;
+  const pilleVorher = $tabs.querySelector(".tab-pille"), pilleLage = pilleVorher && pilleVorher.getBoundingClientRect();
   $tabs.replaceChildren(h("div", { class: "innen", style: "--n:" + reiter.length }, reiter.map(([ziel, text, icon, namen]) => { const an = namen.includes(a) && !S.ergebnis;
     return h("button", { class: "tab" + (gewechselt && ziel === aktiv && !S.ergebnis ? " neu" : ""), "data-k": "nav-" + ziel, "aria-current": an ? "page" : null, onclick: () => (an && a === ziel ? window.scrollTo({ top: 0, behavior: BEWEGUNG_AUS.matches ? "auto" : "smooth" }) : geh(ziel)) },
       an ? h("span", { class: "tab-pille", "aria-hidden": "true" }) : null, ic(icon), h("span", null, text)); })));
+  if (gewechselt) pilleGleiten(pilleLage);
 }
 const fachKlasse = (p) => "fach-" + p.id;
 const FACH_ICON = { bwa: "hut", fd1: "buch", fw1: "chat", g1: "rechner" };
