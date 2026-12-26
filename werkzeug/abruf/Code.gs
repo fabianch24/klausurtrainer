@@ -948,10 +948,15 @@ function automatikAus_() { ScriptApp.getProjectTriggers().forEach(function (t) {
      stand: geaendert aus claude-lesen; passt es nicht mehr, wird nichts geschrieben (fehler „geaendert“).
      neu: true legt eine fehlende Textdatei an (der Ordner muss es geben).
      absaetze (docx, Nummern ab 1 wie bei claude-lesen, jeweils nach den vorigen Schritten gezählt):
-       {op: "text", nr, text} · {op: "weg", nr} · {op: "verschieben", nr, nach} (nach 0 = an den Anfang) · {op: "neu", nach, text, wie?} (Format wie Absatz wie, sonst wie nach) */
+       {op: "text", nr, text} · {op: "weg", nr} · {op: "verschieben", nr, nach} (nach 0 = an den Anfang) · {op: "neu", nach, text, wie?} (Format wie Absatz wie, sonst wie nach)
+   {was: "claude-ersetzen", pfad, stand | neu: true, daten (Base64)} -> {ok, name, geaendert, neu?} (ab 26.12.2026): eine ganze Datei (PDF, Bild, Word …)
+     austauschen oder neu anlegen. Die bisherige Fassung wird vorher dauerhaft im Versionsverlauf behalten; klappt das nicht, wird nichts geschrieben. */
 var CLAUDE = '1YCjUjouvj7rYeveWrVk1Wv445nTGIBP8';
 var CLAUDE_TEXT = /\.(md|txt|json|csv|tsv|gs|js|mjs|html|css|ya?ml|xml|log|ini)$/i, CLAUDE_DOCX = /\.docx$/i;
 var DOCX_TYP = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+var CLAUDE_TYPEN = { pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', docx: DOCX_TYP,
+  xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+  zip: 'application/zip', mp4: 'video/mp4', mp3: 'audio/mpeg', md: 'text/markdown', txt: 'text/plain', csv: 'text/csv', html: 'text/html', json: 'application/json' };
 function claude_(d) {
   try {
     if (d.was === 'claude-ordnen') return claudeOrdnen_(d); // ab 18.12.2026, Funktion in Ordnen.gs
@@ -974,6 +979,7 @@ function claude_(d) {
       if (f.getSize() > 5 * 1024 * 1024) return { ok: false, fehler: 'zu gross' };
       kopf.daten = Utilities.base64Encode(f.getBlob().getBytes()); return kopf;
     }
+    if (d.was === 'claude-ersetzen') return claudeErsetzen_(d, ordner, f, name, teile);
     if (d.was !== 'claude-schreiben') return { ok: false, fehler: 'was' };
     if (!f) {
       if (!d.neu || typeof d.text !== 'string' || !CLAUDE_TEXT.test(name)) return { ok: false, fehler: 'datei fehlt: ' + teile.join('/') };
@@ -996,6 +1002,32 @@ function claude_(d) {
     f = DriveApp.getFileById(f.getId());
     return { ok: true, name: f.getName(), geaendert: f.getLastUpdated().toISOString() };
   } catch (e) { return { ok: false, fehler: String((e && e.message) || e).slice(0, 200) }; }
+}
+function claudeErsetzen_(d, ordner, f, name, teile) {
+  var daten = String(d.daten || '');
+  if (!daten || daten.length > 8 * 1024 * 1024) return { ok: false, fehler: daten ? 'zu gross' : 'daten fehlt' };
+  if (d.neu === true) {
+    if (f) return { ok: false, fehler: 'gibt es schon: ' + teile.join('/') };
+    var n = ordner.createFile(Utilities.newBlob(Utilities.base64Decode(daten), CLAUDE_TYPEN[name.split('.').pop().toLowerCase()] || 'application/octet-stream', name));
+    return { ok: true, name: n.getName(), geaendert: n.getLastUpdated().toISOString(), neu: true };
+  }
+  if (!f) return { ok: false, fehler: 'datei fehlt: ' + teile.join('/') };
+  if (!d.stand) return { ok: false, fehler: 'stand fehlt' };
+  if (f.getLastUpdated().toISOString() !== String(d.stand)) return { ok: false, fehler: 'geaendert', geaendert: f.getLastUpdated().toISOString() };
+  var typ = f.getMimeType();
+  if (/^application\/vnd\.google-apps/.test(typ)) return { ok: false, fehler: 'Google-Dokumente gehen so nicht' };
+  claudeFassungBehalten_(f.getId());
+  ersetzen_(f.getId(), Utilities.newBlob(Utilities.base64Decode(daten), typ, name));
+  f = DriveApp.getFileById(f.getId());
+  return { ok: true, name: f.getName(), geaendert: f.getLastUpdated().toISOString() };
+}
+// Drive räumt alte Fassungen binärer Dateien nach 30 Tagen weg. keepForever hält die jetzige Fassung fest, bevor sie ersetzt wird.
+function claudeFassungBehalten_(id) {
+  var basis = 'https://www.googleapis.com/drive/v3/files/' + encodeURIComponent(id), kopf = { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() };
+  var r = UrlFetchApp.fetch(basis + '?fields=headRevisionId', { headers: kopf, muteHttpExceptions: true });
+  var rev = r.getResponseCode() === 200 && JSON.parse(r.getContentText()).headRevisionId;
+  if (rev) r = UrlFetchApp.fetch(basis + '/revisions/' + encodeURIComponent(rev), { method: 'patch', contentType: 'application/json', payload: '{"keepForever":true}', headers: kopf, muteHttpExceptions: true });
+  if (!rev || r.getResponseCode() !== 200) throw new Error('alte Fassung nicht gesichert (Drive ' + r.getResponseCode() + '), nichts geschrieben');
 }
 function claudeTeile_(pfad) {
   var t = String(pfad || '').replace(/\\/g, '/').split('/').map(function (x) { return x.trim(); }).filter(Boolean);
