@@ -6,6 +6,7 @@ Diese Datei sichert das Wissen aus dem alten Claude-Projekt „Assistent“. Die
 Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.app (Netlify-Seite prufungstrainer, Site-ID eac656a9-cb38-4ca3-a80b-2b7acb5c74a2). Für Fabian zweitrangig hinter dem Kraftbuch.
 
 ## Arbeitsweise
+- Google-Skript „Studium-Abruf“ (seit 26.12.2026 ohne PC): `werkzeug/abruf/` ändern, auf main bringen, dann in der KI-Zentrale `skript_aktualisieren` (vergleich ansehen, veroeffentlichen mit stand). Live ist Version 25 (`stabilKey_`). Nie direkt im Google-Editor ändern.
 - Code nur im Repo fabianch24/klausurtrainer (main; öffentlich, so gewollt). Seit 11.12. getrennt: Kraftbuch in fabianch24/kraftbuch, Connector KI-Zentrale in fabianch24/ki-zentrale. Hier nichts unter gym/ oder netlify/functions/mcp/ ändern; netlify/functions/ki (KI-Chat der App) bleibt hier.
 - Klonen, `bash tests/ci.sh voll` (Playwright, ~4 Min) muss grün sein, vor dem Push rebasen.
 - Veröffentlichen ohne Actions: lokal bauen und testen, Ordner nur mit website/, netlify/, netlify.toml anlegen, Netlify-Werkzeug deploy-site (siteId oben), gelieferten `npx -y @netlify/mcp@latest …`-Befehl in dem Ordner mit `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=~/.ccr/ca-bundle.crt` ausführen (Token 30 Min). Netlify baut nichts, bündelt nur Funktionen.
@@ -75,7 +76,6 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Offen
-- Am PC: `werkzeug/abruf/Code.gs` in das Google-Skript „Studium-Abruf“ einfügen und als neue Version bereitstellen (7.38: `stabilKey_`). Vorher mit dem laufenden Stand vergleichen. Ohne das landet eine in Moodle ersetzte Datei als zweite Datei unter dem Moodle-Namen, und bei umbenannten Folien zeigt die App die alte.
 - Fabian entscheiden lassen: Abmelden ohne Netz löscht den noch nicht hochgeladenen Stand (`abmelden` in 30-speicher.js; Änderung an der Anmeldung).
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
 - Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Vor dem Löschen der App vom Home-Bildschirm muss bei den Notizen „Auch in deinem Konto gesichert“ stehen), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
