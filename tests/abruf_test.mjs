@@ -301,5 +301,25 @@ ok(texte(DOC) === "Machen|Punkt A|Punkt B & C|Noch nicht machen|", "Ablage: Word
 const neuDoc = ctx.docxAendern_(DOC, [{ op: "verschieben", nr: 2, nach: 4 }, { op: "neu", nach: 4, text: "Neu <1>" }, { op: "text", nr: 1, text: "Tun" }]);
 ok(texte(neuDoc) === "Tun|Punkt B & C|Noch nicht machen|Punkt A|Neu <1>|" && neuDoc.includes('<w:pStyle w:val="H1"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Tun</w:t>') && neuDoc.endsWith("<w:sectPr/></w:body></w:document>"), "Ablage: Absätze verschieben, einfügen und ändern, Format bleibt");
 
+// Ganze Dateien ersetzen (claude-ersetzen, ab 26.12.2026): alte Fassung zuerst festhalten
+{ const log = [], dat = { pdf: { getId: () => "p1", getName: () => "a.pdf", getMimeType: () => "application/pdf", getLastUpdated: () => new Date("2026-12-26T10:00:00Z"), isTrashed: () => false } };
+  let sperre = 200;
+  ctx.ScriptApp = { getOAuthToken: () => "tok" };
+  ctx.UrlFetchApp = { fetch: (url, opt) => { log.push((opt.method || "get") + " " + url); const code = /revisions/.test(url) ? sperre : 200; return { getResponseCode: () => code, getContentText: () => JSON.stringify({ headRevisionId: "r7" }) }; } };
+  ctx.DriveApp = { getFileById: () => dat.pdf };
+  ctx.Utilities = { ...ctx.Utilities, base64Decode: (s) => [...Buffer.from(s, "base64")], newBlob: (b, typ, name) => ({ getContentType: () => typ, getBytes: () => b, name }) };
+  const ordner = { createFile: (b) => { log.push("neu " + b.name + " " + b.getContentType()); return { getName: () => b.name, getLastUpdated: () => new Date() }; } };
+  const er = (d, f = dat.pdf, name = "a.pdf") => { try { return ctx.claudeErsetzen_(d, ordner, f, name, [name]); } catch (e) { return { ok: false, fehler: e.message }; } };
+  const stand = "2026-12-26T10:00:00.000Z", daten = Buffer.from("%PDF").toString("base64");
+  ok(er({ daten }).fehler === "stand fehlt" && er({ daten, stand: "alt" }).fehler === "geaendert" && er({ stand }).fehler === "daten fehlt" && er({ daten, neu: true }).fehler.startsWith("gibt es schon") && !log.length, "Ersetzen: ohne passenden Stand wird nichts angefasst");
+  ok(er({ daten, stand }).ok === true && /revisions\/r7$/.test(log[1]) && log[1].startsWith("patch ") && /uploadType=media/.test(log[2]) && log.length === 3, "Ersetzen: erst alte Fassung festhalten, dann hochladen");
+  log.length = 0; sperre = 403;
+  ok(/nichts geschrieben/.test(er({ daten, stand }).fehler) && !log.some((x) => /uploadType/.test(x)), "Ersetzen: ohne Sicherung der alten Fassung kein Schreiben");
+  log.length = 0;
+  ok(er({ daten, neu: true }, null, "neu.png").neu === true && log[0] === "neu neu.png image/png", "Ersetzen: neue Datei mit passendem Typ");
+  dat.pdf.getMimeType = () => "application/vnd.google-apps.document";
+  ok(/Google-Dokumente/.test(er({ daten, stand }).fehler), "Ersetzen: Google-Dokumente bleiben unberührt");
+}
+
 console.log(fehler ? `Google-Skript: ${fehler} von ${n} Prüfungen fehlgeschlagen.` : `Google-Skript: alle ${n} Prüfungen bestanden.`);
 process.exit(fehler ? 1 : 0);
