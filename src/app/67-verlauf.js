@@ -2,12 +2,16 @@
    Fabian (24.12.2026): Beim Zurückwischen ruckelt die Seite, springt nach oben oder lädt neu, „so mehr wie eine App und nicht wie eine Website“.
    Jede geöffnete Seite ist ein echter Eintrag im Browser-Verlauf. Beim Wischen vom Rand zeigt das iPhone (Safari und App vom Home-Bildschirm)
    selbst ein Bild der vorigen Seite; WEG sagt, welche das ist, und popstate zeichnet genau diese an derselben Stelle, ohne eigene Bewegung dazu.
+   Ab 7.56 gilt das für Safari und Android; die iPhone-App vom Home-Bildschirm wischt selbst (69-wischen.js).
    Regeln, damit das hält:
    - pushState nur direkt im Tippen (nicht in setTimeout oder View Transition): Einträge ohne Berührung überspringt WebKit beim Wischen.
    - Der Browser stellt den Bildlauf nicht selbst her (scrollRestoration), das macht zeigeSeite().
    - Reiter wechseln legt nichts dazu, es geht zurück auf den ersten Eintrag. Zurück-Knopf und Wischen führen immer auf dieselbe Seite.
    art: "seite", "spiel" (Lektion, Test, Auswertung über der Seite) oder "blatt" (Blatt von unten). */
 const WEG = [];
+// Die App vom Home-Bildschirm auf dem iPhone zeigt beim Zurückwischen keine Bewegung. Dort macht die App die Geste selbst (69-wischen.js) und
+// legt keine Einträge im Browser-Verlauf an, sonst wischte das System zusätzlich mit.
+const EIGEN_WISCHEN = !!(window.navigator && navigator.standalone === true);
 let wegNr = 0, wegWartet = 0, wegZiel = null;
 const wegSchlange = [];
 const seiteKey = (a) => [a.name, a.pid, a.mid, a.nr].map((x) => (x == null ? "" : x)).join("|");
@@ -17,14 +21,14 @@ const wegSichern = () => { try { sessionStorage.setItem("kt-weg", JSON.stringify
 const wegOben = () => WEG[wegNr] || { art: "seite", a: S.ansicht };
 function wegBrowser(los) { if (wegWartet) wegSchlange.push(los); else try { los(); } catch (e) {} }
 function wegWeiter() { clearTimeout(wegWartet); wegWartet = 0; while (!wegWartet && wegSchlange.length) try { wegSchlange.shift()(); } catch (e) {} }
-function wegDazu(e) { WEG.length = wegNr + 1; WEG.push(e); const n = ++wegNr; wegSichern(); wegBrowser(() => history.pushState({ kt: n }, "")); }
+function wegDazu(e) { wischMerken(); WEG.length = wegNr + 1; WEG.push(e); const n = ++wegNr; wegSichern(); wegBrowser(() => (EIGEN_WISCHEN ? history.replaceState({ kt: n }, "") : history.pushState({ kt: n }, ""))); }
 function wegHier(e) { WEG[wegNr] = e; const n = wegNr; wegSichern(); wegBrowser(() => history.replaceState({ kt: n }, "")); }
 function wegRunter(um, e) { // um Einträge zurück, dort e hinlegen; das popstate dazu ist unseres
   if (um <= 0) { if (e) wegHier(e); return; }
   wegNr -= um; if (e) WEG[wegNr] = e; const n = wegNr; wegSichern();
   wegBrowser(() => {
     const ist = history.state && history.state.kt; // wo der Browser wirklich steht: nie weiter zurück als bis in die App
-    if (!(ist > n)) return history.replaceState({ kt: n }, "");
+    if (EIGEN_WISCHEN || !(ist > n)) return history.replaceState({ kt: n }, "");
     wegWartet = setTimeout(wegWeiter, 700); wegSchlange.unshift(() => history.replaceState({ kt: n }, "")); history.go(n - ist);
   });
 }
@@ -63,9 +67,8 @@ function wegBlatt() { if (wegOben().art !== "blatt") wegDazu({ art: "blatt", a: 
 // erst nach dem Tippen: Öffnet derselbe Knopf gleich eine Seite, nimmt sie den Platz des Blatts ein
 function wegBlattZu() { setTimeout(() => { if (!BLATT && wegNr > 0 && wegOben().art === "blatt") wegRunter(1); }, 0); }
 
-window.addEventListener("popstate", (ev) => {
-  if (wegWartet) return wegWeiter(); // unser eigenes history.go
-  const n = ev.state && ev.state.kt; if (n == null || !WEG[n] || n === wegNr) return;
+// Einen Schritt im Verlauf zeigen, ohne eigene Bewegung: nach dem Wischen des Telefons (popstate) oder der eigenen Geste
+function wegZeigen(n) {
   const von = wegNr, blatt = wegOben().art === "blatt"; wegNr = n; wegSichern();
   uebergangFertig(); menueZu(); blattZu(true, true);
   if (blatt && n === von - 1) return; // nur das Blatt war offen, die Seite darunter steht schon richtig
@@ -73,15 +76,12 @@ window.addEventListener("popstate", (ev) => {
   if (n < von && S.lektion) lektionPause(); else if (S.klausur) testPause();
   else if (n < von && !S.ergebnis) { const b = document.querySelector("[data-k=zurueck]"); if (b && b.auf) b.auf(); } // räumt auch Spiele auf
   if (wegZiel === z) geh(z.a.name, z.a);
+}
+window.addEventListener("popstate", (ev) => {
+  if (wegWartet) return wegWeiter(); // unser eigenes history.go
+  const n = ev.state && ev.state.kt; if (n == null || !WEG[n] || n === wegNr) return;
+  wegZeigen(n);
 });
-// Als App vom Home-Bildschirm frisch auf einer Unterseite gestartet: Es gibt noch keinen Verlauf, also auch keine Geste vom System.
-(() => {
-  const app = (window.navigator && navigator.standalone) || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
-  let x0 = null, y0 = 0, t0 = 0;
-  document.addEventListener("touchstart", (e) => { const t = e.touches[0]; x0 = app && !wegNr && e.touches.length === 1 && t.clientX < 28 ? t.clientX : null; y0 = t.clientY; t0 = Date.now(); }, { passive: true });
-  document.addEventListener("touchend", (e) => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = Math.abs(t.clientY - y0); x0 = null;
-    if (dx > 70 && dy < dx * 0.6 && Date.now() - t0 < 900) { const b = document.querySelector("[data-k=zurueck]"); if (MENUE) menueZu(true); else if (b) b.click(); } }, { passive: true });
-})();
 
 /* ---------- Bildlaufstand je Seite (ab 5.56, ab 7.2 auch über Neustarts) ----------
    Das iPhone beendet Apps im Hintergrund oft. Beim nächsten Öffnen am selben Tag steht die Seite wieder an derselben Stelle. */

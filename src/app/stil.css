@@ -1392,3 +1392,11 @@ body[data-seite="ki"] .ki-eingabe { margin-top: auto; bottom: calc(76px + env(sa
 [data-k="abg-meldung"], [data-k="moodle-hinweis"], [data-k="tag-fehler"], .abgabe { overflow-wrap: anywhere; min-width: 0; }
 /* Puter-Hinweis: am Handy kommt „Anmelden“ darunter, statt den Text in eine schmale Spalte zu drücken */
 .ki-zeile > p.dehn { flex-basis: 220px; }
+
+/* Zurückwischen (69-wischen.js): zwei Kopien, die vorige Seite unten, die offene oben. Die Reiter bleiben darüber stehen. */
+.wisch-seite { position: fixed; inset: 0; z-index: 9; overflow: hidden; will-change: transform; }
+.wisch-seite #kopf, .wisch-seite #app { view-transition-name: none; }
+.wisch-seite *, .wisch-seite *::before, .wisch-seite *::after { animation: none !important; }
+.wisch-seite.vorne { box-shadow: -8px 0 24px rgba(0, 0, 0, .16); }
+.wisch-seite.hinten::after { content: ""; position: absolute; inset: 0; z-index: 20; background: #000; opacity: var(--dunkel, 0); }
+body.wischt #tabs { z-index: 10; }
