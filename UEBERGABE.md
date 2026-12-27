@@ -77,7 +77,6 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Bericht-Doc: https://claude.ai/artifact/CmaruJ7bdtdAWMkHqsu6JC
 
 ## Offen
-- Fabian entscheiden lassen: Abmelden ohne Netz löscht den noch nicht hochgeladenen Stand (`abmelden` in 30-speicher.js; Änderung an der Anmeldung).
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
 - Moodle-Selbsttests Sprachwissenschaft (WELL, Kurs 9883) sind seit 7.24 eingearbeitet (`fw1/zusatz`, Kennung `-w`, eigene Fragen; Uni-Fragen nie wörtlich ins öffentliche Repo). Semantik und Pragmatik waren am 24.12. noch gesperrt, Input 1–3 (Unterrichtsbezug) auch: im Januar nachsehen. Fabian ist eingeschrieben; 8 Testversuche sind offen, nichts abgegeben.
 

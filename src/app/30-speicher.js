@@ -302,9 +302,25 @@ function gemeinschaft(fb, uid) {
     alteKarteLoeschen: (code) => deleteDoc(doc(db, "karten", code)),
   };
 }
-async function abmelden() {
+// Vor dem Abmelden alles hochladen (ab 7.58). Gelingt das nicht, fragt die App, statt den neuen Stand still zu löschen.
+async function allesGesichert() {
+  const store = S.store; if (!store || navigator.onLine === false) return false;
+  S.speicherFehler = null;
+  const lauf = schreibKette.then(async () => hochladen(store, await holen(store)));
+  schreibKette = lauf.catch(() => {});
+  try { await mitFrist(lauf, 8000); } catch (e) { return false; }
+  return !S.speicherFehler;
+}
+async function abmelden(trotzdem) {
+  if (trotzdem !== true) {
+    if (S.abmeldeStand === "prueft") return;
+    S.abmeldeStand = "prueft"; render();
+    const gesichert = await allesGesichert();
+    if (!gesichert) { S.abmeldeStand = "fragt"; render(); return; }
+  }
+  S.abmeldeStand = null;
   try { const fb = await firebase(); await fb.authM.signOut(fb.auth); } catch (e) {}
-  // Auf geteilten Geräten soll nach dem Abmelden nichts vom Stand zurückbleiben. Online ist alles gesichert.
+  // Auf geteilten Geräten soll nach dem Abmelden nichts vom Stand zurückbleiben.
   S.store = null; S.nutzer = null; S.anmeldeFehler = null; S.speicher = "browser"; S.prog = leer(); S.profil = leerProfil();
   S.notizen = null; // die Notizen selbst bleiben auf dem Gerät
   S.fb = null; S.uid = null; S.gem = leereGemeinschaft(); S.einladung = null; kiVergessen();
