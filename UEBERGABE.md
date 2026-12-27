@@ -79,10 +79,11 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 ## Offen
 - Fabian entscheiden lassen: Abmelden ohne Netz löscht den noch nicht hochgeladenen Stand (`abmelden` in 30-speicher.js; Änderung an der Anmeldung).
 - Januar: Probeklausur Literaturdidaktik um V11–14 erweitern (src/daten.py `range(1, 11)`); Altklausur fragte Handlungs-/Produktionsorientierung und Literaturgespräche (Pflichttexte in Drive). Maiwald/Lösener (Spinner-Kritik) kommen in den Unterlagen dieses Semesters nicht vor.
-- Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Vor dem Löschen der App vom Home-Bildschirm muss bei den Notizen „Auch in deinem Konto gesichert“ stehen), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
 - Moodle-Selbsttests Sprachwissenschaft (WELL, Kurs 9883) sind seit 7.24 eingearbeitet (`fw1/zusatz`, Kennung `-w`, eigene Fragen; Uni-Fragen nie wörtlich ins öffentliche Repo). Semantik und Pragmatik waren am 24.12. noch gesperrt, Input 1–3 (Unterrichtsbezug) auch: im Januar nachsehen. Fabian ist eingeschrieben; 8 Testversuche sind offen, nichts abgegeben.
+
+## Nur Merkliste (kein Auftrag, nichts für Fabian zu tun)
+- Am echten iPhone ansehen (geht nur dort): Wischgeste, Tastatur im KI-Chat und in Blättern, Startbild (gilt nur für neu hinzugefügte Symbole. Vor dem Löschen der App vom Home-Bildschirm muss bei den Notizen „Auch in deinem Konto gesichert“ stehen), Originalfolien, Herunterziehen. Mit WebKit unter Linux ist der Rest geprüft: `bash tests/start.sh /tmp/kt`, dann `bash tests/webkit.sh verlauf_test.js layout_qa.js …`.
 - FD1-Altklausur liegt nur mit 3 von 8 Seiten vor (Aufgabenzahl angenommen).
-- Idee (24.12.): Bei „Frei üben“ die Vorlesungsauswahl zuklappen (Start steht seit 7.9 oben).
 - Ideen: offene Fragen auch für Bildungswissenschaften/Sprachwissenschaft.
 
 ## Regeln für alle Projekte (Kurzfassung)
