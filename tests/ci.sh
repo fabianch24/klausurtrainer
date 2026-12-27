@@ -52,6 +52,7 @@ if [ "$ART" = "voll" ]; then
   node tests/lesen_test.js # Zusammenfassung vor den Fragen, Karten ausblendbar (ab 6.21)
   node tests/sicherung_test.js # ohne Netz, zwei Geräte, voller Speicher (ab 7.34)
   node tests/notizkonto_test.js # Notizen im Konto, mehrere Geräte (ab 7.55)
+  node tests/abmelden_test.js # Abmelden ohne Netz fragt nach (ab 7.58)
   node tests/felder_test.js # Feldermodell-Trainer (ab 6.22)
   node tests/probe_test.js # neue Probeklausuren mit neuen Fragen (ab 7.35)
 fi
