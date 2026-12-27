@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.59 Zeichen wechseln weich (27.12.2026):** Ändert sich beim Antippen das Zeichen eines Knopfs, blendet das neue ein und pulst kurz (src/app/66-gleiten.js).
 - **7.58 Abmelden ohne Netz (27.12.2026):** Vor dem Abmelden lädt die App den Stand hoch. Geht das nicht (kein Netz), fragt sie erst, statt den neuesten Lernstand zu löschen.
 - **7.57 Kleine Bewegungen (26.12.2026):** Unten in der Leiste gleitet die Markierung zum neuen Reiter, die Vorderkante zuerst. Der Knopf im Schalter zieht sich beim Umlegen kurz in die Länge. Nur bei eingeschalteter Bewegung (src/app/66-gleiten.js).
 - **7.56 Zurückwischen mit Bewegung (26.12.2026):** In der App vom Home-Bildschirm auf dem iPhone folgt die Seite beim Wischen vom linken Rand jetzt dem Finger, die vorige Seite kommt darunter hervor, beim Loslassen gleitet sie fertig oder zurück. Man landet wie bisher an derselben Stelle. In Safari bleibt die Bewegung des Telefons.
