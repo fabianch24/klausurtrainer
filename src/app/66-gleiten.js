@@ -4,6 +4,14 @@ const gleitKanten = (el, a, b) => { // a, b: {left,right,top,bottom} als Abstän
   for (const [k, gegen] of [["left", "right"], ["right", "left"]]) if (a[k] !== b[k])
     el.animate([{ [k]: a[k] + "px" }, { [k]: b[k] + "px" }], { duration: a[k] - b[k] > a[gegen] - b[gegen] ? vor : nach, easing: weich });
 };
+const zeichenWechsel = (kn, alt) => { // neues Zeichen im selben Knopf: weich überblenden, mit kurzem Puls
+  const wahl = ["data-k", "data-act", "data-id", "data-i"].filter((a) => kn.hasAttribute(a)).map((a) => `[${a}="${CSS.escape(kn.getAttribute(a))}"]`).join("");
+  if (!/data-(k|act)=/.test(wahl)) return;
+  requestAnimationFrame(() => {
+    const da = document.querySelectorAll("button" + wahl), s = da.length === 1 && da[0].querySelector("svg");
+    if (s && s.innerHTML !== alt) s.animate([{ opacity: 0, filter: "blur(4px)", transform: "scale(.6)" }, { opacity: 1, filter: "blur(0)", transform: "scale(1.18)", offset: .65 }, { opacity: 1, filter: "blur(0)", transform: "none" }], { duration: 340, easing: "ease-out" });
+  });
+};
 const schalterStauchen = (i, an) => { // nach dem Neuzeichnen: derselbe Schalter, jetzt umgelegt
   const s = document.querySelectorAll('[role="switch"]')[i];
   if (!s || s.getAttribute("aria-checked") === an) return;
@@ -14,6 +22,8 @@ const schalterStauchen = (i, an) => { // nach dem Neuzeichnen: derselbe Schalter
 };
 document.addEventListener("click", (ev) => {
   if (!(BEWEGT && !BEWEGUNG_AUS.matches) || !ev.target.closest) return;
+  const kn = ev.target.closest("button"), sym = kn && kn.querySelector("svg");
+  if (sym) zeichenWechsel(kn, sym.innerHTML);
   const s = ev.target.closest('[role="switch"]');
   if (s) { const i = [...document.querySelectorAll('[role="switch"]')].indexOf(s), an = s.getAttribute("aria-checked"); requestAnimationFrame(() => schalterStauchen(i, an)); return; }
 }, true);
