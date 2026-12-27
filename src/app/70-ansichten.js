@@ -296,7 +296,12 @@ function kontoBox() {
   })[S.anmeldeFehler] || "Das hat nicht geklappt (" + S.anmeldeFehler + ").") : null;
   if (S.nutzer) return h("div", { class: "blatt flach konto" },
     h("span", { class: "dehn" }, "Angemeldet als ", h("strong", null, S.nutzer.name)),
-    knopf([ic("aus"), "Abmelden"], abmelden, "abmelden", "klein zweit"), fehler);
+    S.abmeldeStand === "fragt" ? null : knopf([ic("aus"), S.abmeldeStand ? "Sichert …" : "Abmelden"], abmelden, "abmelden", "klein zweit"),
+    S.abmeldeStand === "fragt" ? h("div", { class: "abmelde-frage", role: "alert", style: "flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px" },
+      h("p", { class: "klein", style: "flex-basis:100%" }, "Dein neuester Lernstand konnte nicht online gesichert werden. Meldest du dich jetzt ab, kann er verloren gehen."),
+      knopf("Angemeldet bleiben", () => { S.abmeldeStand = null; render(); }, "abmelden-nein", "klein"),
+      knopf("Trotzdem abmelden", () => abmelden(true), "abmelden-ja", "klein zweit")) : null,
+    fehler);
   // In App-Browsern (Instagram, Facebook …) blockiert Google die Anmeldung grundsätzlich.
   const inApp = IN_APP_BROWSER ? h("div", { class: "hinweis-box klein", "data-k": "in-app" }, h("strong", null, "Bitte im Browser öffnen. "),
     "Du bist im Browser einer App. Google lässt die Anmeldung dort nicht zu. Öffne die Seite über „…“ › „Im Browser öffnen“ in Safari oder Chrome.") : null;
