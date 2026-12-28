@@ -360,6 +360,46 @@
    "mehrfach": true,
    "erklaerung": "Folie 8: oft multimodal, vielfältige und oft hybridisierte Genres, Parallelismen und Oppositionen, inhaltlich oft Entwicklungsaufgaben der Kindheit. Ein moralischer Schluss oder reine Erwachsenenthemen sind nicht genannt.",
    "folie": 8
+  },
+  {
+   "id": "fd1-v8-mc07",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Ein für Erwachsene geschriebener Roman wird von vielen Jugendlichen gern gelesen und steht auf keiner Empfehlungsliste. Welche Einordnungen stimmen nach Ewers?",
+   "antworten": [
+    "Er bildet damit ein neues Genre.",
+    "Er ist keine originäre KJL.",
+    "Er ist allein deshalb intentionale KJL.",
+    "Er gehört für diese Jugendlichen zur faktischen KJL."
+   ],
+   "richtig": [
+    1,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Faktisch zählt das tatsächliche Lesen; originär wäre er nur, wenn er als KJL entstanden wäre.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-mc08",
+   "vl": 8,
+   "stufe": 2,
+   "frage": "Mit welchen Fragen untersucht man das Handlungssystem der Kinder- und Jugendliteratur?",
+   "antworten": [
+    "Wer schreibt für Kinder, und wie unterscheidet sich das von anderer Autorschaft?",
+    "Wird ein Buch zu Hause oder im Unterricht gelesen?",
+    "Über welche Verlage werden die Bücher verbreitet?",
+    "Welche Gegensätze bauen die Figuren der Geschichte auf?",
+    "Wie verhalten sich Text und Bild zueinander?"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Autorschaft, Distribution und Rezeption gehören zum Handlungssystem; Aufbau und Text-Bild-Bezug zum Symbolsystem.",
+   "folie": 20
   }
  ],
  "aussagen": [
@@ -418,6 +458,94 @@
    "wahr": false,
    "erklaerung": "Kinderlieder und Fabeln gab es schon seit dem Mittelalter.",
    "folie": 5
+  },
+  {
+   "id": "fd1-v8-za08",
+   "vl": 8,
+   "text": "Originäre Kinder- und Jugendliteratur entsteht in einem eigenen Handlungsfeld mit spezialisierten Verlagen und eigenen Vermarktungswegen.",
+   "wahr": true,
+   "erklaerung": "So beschreibt die Folie die originäre KJL.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-za09",
+   "vl": 8,
+   "text": "Intentionale Kinder- und Jugendliteratur ist das, was Kinder und Jugendliche von sich aus tatsächlich lesen.",
+   "wahr": false,
+   "erklaerung": "Das ist die faktische KJL. Intentional ist, was als geeignet gilt.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v8-za10",
+   "vl": 8,
+   "text": "Die realistische Kinderliteratur mit dem Bild einer autonomen Kindheit verbindet die Vorlesung unter anderem mit Kästner und Lindgren.",
+   "wahr": true,
+   "erklaerung": "So die Folie zur Geschichte.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-za11",
+   "vl": 8,
+   "text": "Die Brüder Grimm ordnet die Vorlesung der kritischen und antipädagogischen Kinderliteratur zu.",
+   "wahr": false,
+   "erklaerung": "Sie stehen für die Romantik.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-za12",
+   "vl": 8,
+   "text": "In die Aufklärung fällt nach der Vorlesung eine intentionale Kinder- und Jugendliteratur, die mit bestimmten Kindheitsbildern verbunden ist.",
+   "wahr": true,
+   "erklaerung": "So die zweite Station der Geschichte.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v8-za13",
+   "vl": 8,
+   "text": "Das Symbolsystem der Kinder- und Jugendliteratur zeichnet sich laut Vorlesung durch klar getrennte, unvermischte Genres aus.",
+   "wahr": false,
+   "erklaerung": "Die Genres sind vielfältig und oft hybridisiert.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v8-za14",
+   "vl": 8,
+   "text": "Wie Kinder- und Jugendliteratur in Schulen kam, gehört laut Vorlesung zum Symbolsystem.",
+   "wahr": false,
+   "erklaerung": "Das gehört zum Handlungssystem.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-za15",
+   "vl": 8,
+   "text": "Die Rezeption in der Freizeit und in der Schule gehört zum Handlungssystem der Kinder- und Jugendliteratur.",
+   "wahr": true,
+   "erklaerung": "Neben Autorschaft und Distribution.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v8-za16",
+   "vl": 8,
+   "text": "Die Vorlesung fasst „kontradiktorisch“ und „sylleptisch“ als einen Typ der Text-Bild-Relation zusammen.",
+   "wahr": true,
+   "erklaerung": "So die Liste der fünf Typen.",
+   "folie": 11
+  },
+  {
+   "id": "fd1-v8-za17",
+   "vl": 8,
+   "text": "Staiger beschreibt das Bilderbuch nach der Vorlesung mit den zwei Dimensionen Text und Bild.",
+   "wahr": false,
+   "erklaerung": "Es sind sieben Dimensionen, darunter verbale, piktoriale, typografische und intermodale.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v8-za18",
+   "vl": 8,
+   "text": "Bei einer komplementären Text-Bild-Beziehung zeigen Bild und Text nach der üblichen Unterscheidung dasselbe noch einmal.",
+   "wahr": false,
+   "erklaerung": "Das ist die symmetrische Beziehung. Komplementär heißt, dass sich beide gegenseitig ergänzen.",
+   "folie": 11
   }
  ]
 }

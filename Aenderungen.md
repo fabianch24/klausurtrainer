@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.61 Mehr Probeklausuren Literaturdidaktik (28.12.2026):** Aus den Vorlesungen 1 bis 10 neu: 106 richtig/falsch-Aussagen, 20 Mehrfachfragen, 3 Einfachfragen (`fd1/zusatz`, mit Folien abgeglichen). Simulation: 6 Probeklausuren mit höchstens etwa 10 % Wiederholung (vorher 3; die 4. hatte 32 %, die 5. 58 %). Engpass danach: Aussagen und Vorlesung 1 (wenig Stoff).
 - **7.60 Semantik und Pragmatik vorab (28.12.2026):** Zwei Einheiten „Vorab 1“ und „Vorab 2“ in Sprachwissenschaft (Vorbereitung ohne Folien, eigene Fragen nach den Themen der Altklausur) und der Teil mit 15 Punkten in der Probeklausur.
 - **7.59 Zeichen wechseln weich (27.12.2026):** Ändert sich beim Antippen das Zeichen eines Knopfs, blendet das neue ein und pulst kurz (src/app/66-gleiten.js).
 - **7.58 Abmelden ohne Netz (27.12.2026):** Vor dem Abmelden lädt die App den Stand hoch. Geht das nicht (kein Netz), fragt sie erst, statt den neuesten Lernstand zu löschen.

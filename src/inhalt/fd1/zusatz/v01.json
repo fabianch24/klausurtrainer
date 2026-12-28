@@ -62,6 +62,176 @@
    "mehrfach": true,
    "erklaerung": "Die Folie nennt Reformpädagogik, kritische Erziehungswissenschaft und politisch-administrative Vorgaben, damals und heute.",
    "folie": 7
+  },
+  {
+   "id": "fd1-v1-mc04",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Welche Verfahren des Literaturunterrichts stehen im dritten Themenblock des Sitzungsplans?",
+   "antworten": [
+    "stilles Viellesen",
+    "literarische Verstehensunterstützung",
+    "Lautleseverfahren",
+    "handlungs- und produktionsorientierter Literaturunterricht",
+    "Gespräche über Literatur"
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Block 3 nennt Verstehensunterstützung, Handlungs- und Produktionsorientierung, Literaturgespräche sowie Analyse und Interpretation.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v1-mc05",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Welche Themen gehören im Sitzungsplan zum ersten Block, „Lesekompetenz“?",
+   "antworten": [
+    "basales Lesen",
+    "Erzählen lehren und lernen",
+    "flüssiges Lesen",
+    "Gespräche über Literatur",
+    "Textverstehen von Sachtexten"
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Block 1 reicht von den Lesemodellen über basales und flüssiges Lesen bis zum Textverstehen. Erzählen gehört zu Block 2, Literaturgespräche zu Block 3.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v1-zf01",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "An welchem Beispielthema wird laut Sitzungsplan der handlungs- und produktionsorientierte Literaturunterricht gezeigt?",
+   "antworten": [
+    "Film",
+    "Bilderbuch",
+    "Lyrik",
+    "Kinderroman"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "Sitzung 12 arbeitet am Beispielthema Lyrik; Kinderroman, Bilderbuch und Film gehören zu anderen Sitzungen.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v1-zf02",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "An welchem Beispielthema werden laut Sitzungsplan Gespräche über Literatur behandelt?",
+   "antworten": [
+    "Hörspiele",
+    "Bilderbücher",
+    "Kurzgeschichten",
+    "Comics"
+   ],
+   "richtig": [
+    1
+   ],
+   "mehrfach": false,
+   "erklaerung": "Sitzung 13 nennt Bilderbücher als Beispielthema.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v1-zf03",
+   "vl": 1,
+   "stufe": 2,
+   "frage": "Was ist laut Organisatorischem nötig, damit die aktive Teilnahme verbucht wird?",
+   "antworten": [
+    "die Klausur am Ende mit mindestens ausreichend bestehen",
+    "zu jedem Lektüretext ein Protokoll einreichen",
+    "Aufgaben und Einschätzungsbögen fristgerecht abgeben",
+    "alle drei Tutorien vollständig besuchen"
+   ],
+   "richtig": [
+    2
+   ],
+   "mehrfach": false,
+   "erklaerung": "So steht es auf Folie 11.",
+   "folie": 11
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fd1-v1-za01",
+   "vl": 1,
+   "text": "Die Kontroverse zwischen Hiecke und Wackernagel fällt in die 1840er-Jahre.",
+   "wahr": true,
+   "erklaerung": "Die Folie ordnet sie nach der Entstehung der Germanistik im Kontext der preußischen Reformen ein.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v1-za02",
+   "vl": 1,
+   "text": "Die Folie zur Fachgeschichte beschreibt den Neuanfang nach 1945 als Sache eines einzigen deutschen Staates.",
+   "wahr": false,
+   "erklaerung": "Genannt sind Neuanfänge in zwei deutschen Staaten nach 1945.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v1-za03",
+   "vl": 1,
+   "text": "Zur Entwicklung des Faches nach 1945 gehört laut Vorlesung eine Erweiterung des Textbegriffs.",
+   "wahr": true,
+   "erklaerung": "Auf der Folie folgen „Theory“ und die Erweiterung des Textbegriffs.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v1-za04",
+   "vl": 1,
+   "text": "Die „methoden- und vermittlungsorientierten Pragmatiker“ werden in der Vorlesung als Vorgänger der Germanistik im 19. Jahrhundert beschrieben.",
+   "wahr": false,
+   "erklaerung": "Sie sind eine der Konfliktlinien der Gegenwart.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v1-za05",
+   "vl": 1,
+   "text": "„Gegenstandsorientierte“ und „kompetenzorientierte“ Didaktik stehen sich laut Vorlesung als gegenwärtige Positionen gegenüber.",
+   "wahr": true,
+   "erklaerung": "Beide sind als Konfliktlinien der Gegenwart genannt.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v1-za06",
+   "vl": 1,
+   "text": "Politisch-administrative Vorgaben spielten laut Vorlesung für das Fach früher eine Rolle, heute nicht mehr.",
+   "wahr": false,
+   "erklaerung": "Die Folie nennt „politisch-administrative Vorgaben, damals und heute“.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v1-za07",
+   "vl": 1,
+   "text": "Die Modellierung der Lesekompetenz gehört im Sitzungsplan zum Block Lesekompetenz, das literarische Lernen zum Block über literarische Praktiken.",
+   "wahr": true,
+   "erklaerung": "Block 1 ist Lesekompetenz, Block 2 literarische Praktiken in Erwerbsperspektive.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v1-za08",
+   "vl": 1,
+   "text": "Der dritte Themenblock der Vorlesung behandelt Verfahren zur Diagnose des basalen Lesens.",
+   "wahr": false,
+   "erklaerung": "Block 3 behandelt Verfahren des Literaturunterrichts; basales Lesen steht in Block 1.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v1-za09",
+   "vl": 1,
+   "text": "Laut Sitzungsplan gehören Abgabeaufgaben und ein Tutorium zum Themenblock über Lesekompetenz.",
+   "wahr": true,
+   "erklaerung": "Block 1 ist „inkl. Abgabeaufgaben und Tutorium“.",
+   "folie": 8
   }
  ]
 }

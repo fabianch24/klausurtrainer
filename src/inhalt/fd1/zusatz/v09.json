@@ -138,6 +138,49 @@
    "mehrfach": true,
    "erklaerung": "Im Alltag heißt auch Berichten oder Erklären „erzählen“. Fachsprachlich braucht es ein erzählwürdiges Ereignis, das faktual oder fiktional sein kann.",
    "folie": 4
+  },
+  {
+   "id": "fd1-v9-mc06",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Kategorien nutzt DOBINE zur Analyse der aufgenommenen Erzählung?",
+   "antworten": [
+    "orthografisch",
+    "globalsemantisch",
+    "satzgrammatisch",
+    "globalstrukturell",
+    "globalformal"
+   ],
+   "richtig": [
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die drei Kategorien beziehen sich auf die Erzählung als Ganzes.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-mc07",
+   "vl": 9,
+   "stufe": 2,
+   "frage": "Welche Bezeichnungen gehören zu den Stufen des Entwicklungsmodells nach Boueke und Augst?",
+   "antworten": [
+    "evaluativ-involvierend",
+    "alphabetisch-lautierend",
+    "isoliert-enumerativ",
+    "kontrastiv-diskontinuierlich",
+    "linear-sequenziell"
+   ],
+   "richtig": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "So heißen die vier Stufen; alphabetisch gehört zum Lesemodell von Klicpera.",
+   "folie": 9
   }
  ],
  "aussagen": [
@@ -172,6 +215,94 @@
    "wahr": false,
    "erklaerung": "Zwei Untersuchungsleitungen stellen ihn ohne die Lehrkraft nach.",
    "folie": 13
+  },
+  {
+   "id": "fd1-v9-za05",
+   "vl": 9,
+   "text": "Nach Ehlich kann auch ein erfundenes Ereignis Gegenstand des Erzählens im engeren Sinn sein.",
+   "wahr": true,
+   "erklaerung": "Wiedergegeben wird ein vergangenes oder fiktives erzählwürdiges Ereignis.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v9-za06",
+   "vl": 9,
+   "text": "Fachsprachlich ist Erzählen nach der Vorlesung monologisch; im Gespräch gemeinsam Erzähltes zählt nicht dazu.",
+   "wahr": false,
+   "erklaerung": "Erzählt wird monologisch und dialogisch.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v9-za07",
+   "vl": 9,
+   "text": "Schon im Vorschulalter entwickeln sich mündliche Erzählungen sprunghaft, bleiben aber oft formelhaft und ungeordnet.",
+   "wahr": true,
+   "erklaerung": "So die erste Stufe der Folie zum Erwerb.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v9-za08",
+   "vl": 9,
+   "text": "Zu Beginn des Grundschulalters erzählen Kinder vor allem Sachberichte, in denen Figurenrede noch fehlt.",
+   "wahr": false,
+   "erklaerung": "Es sind vor allem Phantasiegeschichten, inklusive Figurenrede.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v9-za09",
+   "vl": 9,
+   "text": "Auf Stufe 2 des Entwicklungsmodells ist ein Planbruch allenfalls zu ahnen, eine Pointe fehlt noch.",
+   "wahr": true,
+   "erklaerung": "So die Spalte zur Stufe 2.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-za10",
+   "vl": 9,
+   "text": "Ich-Erzählungen mit einzelnen, teils unvollendeten Erzählformeln sind typisch für Stufe 4 des Entwicklungsmodells.",
+   "wahr": false,
+   "erklaerung": "Sie kennzeichnen Stufe 1.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-za11",
+   "vl": 9,
+   "text": "Auf Stufe 3 versuchen Kinder teilweise schon, Spannung aufzubauen.",
+   "wahr": true,
+   "erklaerung": "Der adressaten- und musterorientierte Spannungsaufbau folgt auf Stufe 4.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v9-za12",
+   "vl": 9,
+   "text": "Phantasieerzählungen von Kindern orientieren sich laut Vorlesung an Fiktionen, die sie selbst gelesen, gehört oder gesehen haben.",
+   "wahr": true,
+   "erklaerung": "Sie orientieren sich an rezipierten Fiktionen.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v9-za13",
+   "vl": 9,
+   "text": "Bei DOBINE wird die Erzählung des Kindes aus dem Gedächtnis bewertet, eine Aufnahme ist nicht vorgesehen.",
+   "wahr": false,
+   "erklaerung": "Die Erzählung wird videografiert und dann analysiert.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v9-za14",
+   "vl": 9,
+   "text": "Als Grund gegen Erzählkreise nennt die Vorlesung auch den Widerspruch zwischen schulischer Leistungssituation und persönlichem Mitteilungsbedürfnis.",
+   "wahr": true,
+   "erklaerung": "Dazu kommen Zielkonflikte der Lehrperson.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v9-za15",
+   "vl": 9,
+   "text": "Lessmanns „Schreibgeheimnisse“ werden in der Vorlesung als Test zur Messung der mündlichen Erzählkompetenz vorgestellt.",
+   "wahr": false,
+   "erklaerung": "Es ist ein Konzept, mit dem Kinder Merkmale guten Erzählens erforschen.",
+   "folie": 15
   }
  ]
 }

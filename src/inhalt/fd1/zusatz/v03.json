@@ -160,6 +160,46 @@
    "mehrfach": true,
    "erklaerung": "Die Fixationsdauer sinkt von 355 auf 233 Millisekunden, die Fixationen je 100 Wörter von 191 auf 94 und der Anteil der Regressionen von 28 auf 14 Prozent.",
    "folie": 12
+  },
+  {
+   "id": "fd1-v3-mc06",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Welche Schwierigkeiten eines Zweitklässlers zählt die Vorlesung zu den Problemen auf der basalen Ebene?",
+   "antworten": [
+    "Er liest noch nicht in Silben.",
+    "Er erkennt die Absicht der Autorin nicht.",
+    "Er ruft bekannte Wörter nur langsam ab.",
+    "Er kann die Handlung nicht bewerten.",
+    "Er sieht keine Ironie."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Basale Probleme betreffen Laute, Buchstaben, Silben und Wörter.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v3-mc07",
+   "vl": 3,
+   "stufe": 2,
+   "frage": "Welche Aussagen über die Förderverfahren auf der basalen Ebene entsprechen der Vorlesung?",
+   "antworten": [
+    "Das Verfahren wird passend zum diagnostizierten Problem gewählt.",
+    "Ein einziges Verfahren deckt alle basalen Probleme ab.",
+    "Das Würzburger Sprachtraining setzt an der phonologischen Bewusstheit an.",
+    "Die Tabelle führt Verfahren auf, die als wirksam getestet sind."
+   ],
+   "richtig": [
+    0,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Folie ordnet jeder Leseprozessebene passende, als wirksam getestete Verfahren zu.",
+   "folie": 19
   }
  ],
  "aussagen": [
@@ -202,6 +242,94 @@
    "wahr": false,
    "erklaerung": "Sie prüft das phonologische Rekodieren.",
    "folie": 15
+  },
+  {
+   "id": "fd1-v3-za06",
+   "vl": 3,
+   "text": "Nach dem Simple View of Reading setzt sich Leseverstehen aus Hörverstehen und Decodierfähigkeit zusammen.",
+   "wahr": true,
+   "erklaerung": "So die Formel nach Gough und Tunmer (1986).",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v3-za07",
+   "vl": 3,
+   "text": "Nach den Daten von Rayner und anderen nehmen die Regressionen von der 1. bis zur 6. Klasse in jedem Schuljahr deutlich ab.",
+   "wahr": false,
+   "erklaerung": "Sie liegen lange bei etwa 25 bis 28 Prozent; erst bei Erwachsenen sind es 14 Prozent.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v3-za08",
+   "vl": 3,
+   "text": "Ein Viertklässler braucht nach Rayner und anderen für 100 Wörter im Schnitt mehr Fixationen als ein Erwachsener.",
+   "wahr": true,
+   "erklaerung": "121 gegenüber 94 Fixationen.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v3-za09",
+   "vl": 3,
+   "text": "Laut den Daten von Rayner und anderen dauert eine Fixation bei Erwachsenen länger als in der 1. Klasse.",
+   "wahr": false,
+   "erklaerung": "Sie sinkt von 355 auf 233 Millisekunden.",
+   "folie": 12
+  },
+  {
+   "id": "fd1-v3-za10",
+   "vl": 3,
+   "text": "Leseanfängerinnen und Leseanfänger haben laut Vorlesung noch Schwierigkeiten beim Zusammenlauten.",
+   "wahr": true,
+   "erklaerung": "Sie orientieren sich stark am einzelnen Buchstaben.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v3-za11",
+   "vl": 3,
+   "text": "Der Silbentrennungstest (STM) prüft laut Vorlesung das Textverstehen.",
+   "wahr": false,
+   "erklaerung": "Er prüft die phonologische Verarbeitung, nämlich die Silbenerkennung.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v3-za12",
+   "vl": 3,
+   "text": "Der Untertest „Textabschnitt + Fragen“ (TA) prüft lokale und globale Kohärenzbildung.",
+   "wahr": true,
+   "erklaerung": "Sein Konstrukt ist das Textverstehen.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v3-za13",
+   "vl": 3,
+   "text": "TEPHOBE-R ist laut Vorlesung ein Test für das Textverstehen ab Klasse 3.",
+   "wahr": false,
+   "erklaerung": "TEPHOBE-R prüft phonologische Bewusstheit und Wortabrufgeschwindigkeit.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v3-za14",
+   "vl": 3,
+   "text": "AiDe-L in KOMPASS prüft laut Vorlesung Buchstabenerkennung und Worterkennung.",
+   "wahr": true,
+   "erklaerung": "So die Tabelle der Diagnoseverfahren.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v3-za15",
+   "vl": 3,
+   "text": "PotsBlitz wird in der Vorlesung als Training der Buchstaben-Laut-Zuordnung vorgestellt.",
+   "wahr": false,
+   "erklaerung": "PotsBlitz fördert das Silbenlesen; für Buchstaben und Laute steht Lautarium.",
+   "folie": 19
+  },
+  {
+   "id": "fd1-v3-za16",
+   "vl": 3,
+   "text": "Für den Aufbau von Wortschatz und Sprachkenntnissen verweist die Vorlesung auf Verfahren der DaF/DaZ-Didaktik.",
+   "wahr": true,
+   "erklaerung": "So die Tabelle der Förderverfahren.",
+   "folie": 19
   }
  ]
 }

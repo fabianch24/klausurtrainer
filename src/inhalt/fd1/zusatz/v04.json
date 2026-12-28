@@ -159,6 +159,46 @@
    "mehrfach": true,
    "erklaerung": "Ziel sind Texte, die flüssig lesbar sind und trotzdem genug Neues bieten: durch Auswahl oder Erzeugen, Vereinfachen oder lexikalisches Vorentlasten.",
    "folie": 28
+  },
+  {
+   "id": "fd1-v4-mc06",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Ein Drittklässler ohne basale Probleme soll flüssiger lesen. Womit hängt das laut Vorlesung zusammen?",
+   "antworten": [
+    "Seine Sakkaden werden größer.",
+    "Er springt häufiger im Text zurück.",
+    "Sein Sichtwortschatz wächst.",
+    "Er liest jedes Wort wieder Buchstabe für Buchstabe.",
+    "Seine Kenntnisse in Wort- und Satzbau festigen sich."
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Sichtwortschatz, worterkennendes Lesen mit größeren Sakkaden und morphosyntaktische Kenntnisse.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v4-mc07",
+   "vl": 4,
+   "stufe": 2,
+   "frage": "Bei welchen Situationen hilft ein Lautleseprotokoll, wie es die Vorlesung als informelles Verfahren vorsieht?",
+   "antworten": [
+    "Ein Lehrer will hören, ob Lisa sinngebend betont.",
+    "Eine Lehrerin will sehen, an welchen Stellen Jan sich verliest.",
+    "Ein Lehrer will die Wortlänge eines Schulbuchtextes bestimmen.",
+    "Eine Schule will Klassen mit einem Normwert als Lesequotient vergleichen."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Das Protokoll hält das laute Lesen eines Kindes fest; Normwerte liefert das SLS, Textmerkmale der LIX.",
+   "folie": 16
   }
  ],
  "aussagen": [
@@ -201,6 +241,102 @@
    "wahr": true,
    "erklaerung": "Ebenso wiederholtes Lesen, chorisches Lesen und Tandemlesen.",
    "folie": 19
+  },
+  {
+   "id": "fd1-v4-za06",
+   "vl": 4,
+   "text": "Beim Wortüberlegenheitseffekt zeigt sich, dass geübte Lesende Wörter als Ganze verarbeiten.",
+   "wahr": true,
+   "erklaerung": "Die Folie folgert: Wir lesen nicht Buchstabe für Buchstabe, sondern die Wörter als Ganzes.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v4-za07",
+   "vl": 4,
+   "text": "Größere Sakkaden gehen laut Vorlesung mit dem Sprung zum worterkennenden Lesen einher.",
+   "wahr": true,
+   "erklaerung": "Beides nennt die Folie beim Erwerb der Leseflüssigkeit.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v4-za08",
+   "vl": 4,
+   "text": "Die Festigung morphosyntaktischer Sprachkenntnisse hängt laut Vorlesung genauso direkt von der gelesenen Textmenge ab wie der Sichtwortschatz.",
+   "wahr": false,
+   "erklaerung": "Dieser dritte Faktor hängt nur teilweise von der Menge ab.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v4-za09",
+   "vl": 4,
+   "text": "Für die Leseflüssigkeit ist es laut Vorlesung unerheblich, wie schwer die gelesenen Texte auf der sprachlichen Oberfläche sind.",
+   "wahr": false,
+   "erklaerung": "Entscheidend ist die Menge gelesener Texte eines passenden Herausforderungsniveaus.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v4-za10",
+   "vl": 4,
+   "text": "Die US-Metastudie aus dem Jahr 2000 fand große Effekte von „sustained silent reading“ gerade beim schwächeren Drittel.",
+   "wahr": false,
+   "erklaerung": "Sie fand kaum Effekte auf die Leseflüssigkeit des schwächeren Drittels.",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v4-za11",
+   "vl": 4,
+   "text": "Die Frankfurter Hauptschulstudie gehört zu den Belegen, die die Vorlesung für Lautleseverfahren anführt.",
+   "wahr": true,
+   "erklaerung": "Genannt nach Rosebrock und anderen (2010).",
+   "folie": 18
+  },
+  {
+   "id": "fd1-v4-za12",
+   "vl": 4,
+   "text": "Beim Salzburger Lese-Screening geht es darum, in begrenzter Zeit möglichst viele Items richtig zu bearbeiten.",
+   "wahr": true,
+   "erklaerung": "Lauri bearbeitet in 3 Minuten 50 Items richtig.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v4-za13",
+   "vl": 4,
+   "text": "Stilles Viellesen steht in der Übersicht der Vorlesung neben Tandemlesen und Lesetheater als Lautleseverfahren.",
+   "wahr": false,
+   "erklaerung": "Genannt sind wiederholtes, chorisches und Tandemlesen sowie das Lesetheater.",
+   "folie": 19
+  },
+  {
+   "id": "fd1-v4-za14",
+   "vl": 4,
+   "text": "Der Lesbarkeitsindex LIX misst nach der Vorlesung die typografischen Merkmale eines Textes.",
+   "wahr": false,
+   "erklaerung": "Er misst Wortlänge und Satzlänge.",
+   "folie": 22
+  },
+  {
+   "id": "fd1-v4-za15",
+   "vl": 4,
+   "text": "Passende Texte sollen nach der Vorlesung flüssig lesbar sein und trotzdem hinreichend neuen Input bieten.",
+   "wahr": true,
+   "erklaerung": "So beschreibt die Folie „passende Texte“.",
+   "folie": 28
+  },
+  {
+   "id": "fd1-v4-za16",
+   "vl": 4,
+   "text": "Die Vereinfachung und Vorentlastung von Texten ist laut Vorlesung für die Leseförderung gedacht, für den Fachunterricht dagegen nicht.",
+   "wahr": false,
+   "erklaerung": "Sie soll in jeglichem Lese- und Fachunterricht helfen, insbesondere in der Förderung.",
+   "folie": 28
+  },
+  {
+   "id": "fd1-v4-za17",
+   "vl": 4,
+   "text": "Im TRILL-Projekt werden mithilfe von KI Texte für Lautlesetandems erzeugt, die zum Sprachstand und zu Interessen passen.",
+   "wahr": true,
+   "erklaerung": "Sprachstandsdiagnostik wird mit thematisch-motivationalen Aspekten kombiniert.",
+   "folie": 31
   }
  ]
 }
