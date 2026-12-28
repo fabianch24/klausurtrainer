@@ -253,15 +253,15 @@ function wiederholenBlock(p) {
   const mehrTeile = modsVon(p).length > 1, code = (E) => (mehrTeile && S.module[E.mid] && S.module[E.mid].code ? S.module[E.mid].code + " · " : "");
   return h("section", { class: "blatt stapel wiederholen " + fachKlasse(p), "data-k": "wiederholen" },
     h("div", { class: "stapel", style: "gap:2px" }, h("h2", null, "Wiederholen"), h("span", { class: "klein leise" }, "schwach " + (v.titel === "Probeklausur" ? "in der letzten Probeklausur" : "im letzten Test") + (xs.length > WIEDER_ZUERST ? " · " + (xs.length - WIEDER_ZUERST) + " weitere danach" : ""))),
-    h("div", { class: "chips" }, xs.slice(0, WIEDER_ZUERST).map((E) => h("button", { type: "button", class: "chip", "data-k": "wdh-" + E.mid + "-" + E.nr, "aria-label": code(E) + "Vorlesung " + E.nr + " lesen: " + E.titel,
-      onclick: () => zurZusammenfassung(p.id, E.mid, E.nr) }, code(E) + "Vorlesung " + E.nr))));
+    h("div", { class: "chips" }, xs.slice(0, WIEDER_ZUERST).map((E) => h("button", { type: "button", class: "chip", "data-k": "wdh-" + E.mid + "-" + E.nr, "aria-label": code(E) + vlName(E.nr) + " lesen: " + E.titel,
+      onclick: () => zurZusammenfassung(p.id, E.mid, E.nr) }, code(E) + vlName(E.nr)))));
 }
 function testNachVorlesung(E) {
   const p = pruefung(E.pid), liste = testGruppen(E.items);
   if (liste.length < 2) return null;
   const wdh = liste.filter((g) => g.r / g.n < WIEDER_GRENZE);
   const mehrTeile = new Set(liste.map((g) => g.mid)).size > 1;
-  const name = (g) => (mehrTeile && S.module[g.mid] && S.module[g.mid].code ? S.module[g.mid].code + " · " : "") + "Vorlesung " + g.nr;
+  const name = (g) => (mehrTeile && S.module[g.mid] && S.module[g.mid].code ? S.module[g.mid].code + " · " : "") + vlName(g.nr);
   return h("section", { class: "blatt stapel tnv", "data-k": "test-vorlesungen" },
     h("div", { class: "zeile", style: "justify-content:space-between;gap:8px;flex-wrap:wrap" }, h("h2", null, "Nach Vorlesung"), h("span", { class: "klein leise" }, "schwächste zuerst")),
     h("p", { class: "klein", "data-k": "tnv-rat", style: "margin:0" }, wdh.length ? "Lies zuerst: " + wdh.slice(0, WIEDER_ZUERST).map(name).join(", ") + (wdh.length > WIEDER_ZUERST ? " (dann " + (wdh.length - WIEDER_ZUERST) + " weitere)" : "") + ". Antippen öffnet die Zusammenfassung." : "Keine Vorlesung fällt deutlich ab. Antippen öffnet die Zusammenfassung."),
@@ -281,7 +281,7 @@ function einstufungPool(E) { return ungemeldet([...E.fragen, ...E.aussagen]).fil
 function einstufungMoeglich(E) { return E.lektionen.some((l) => l.typ !== "recap" && !lektFertig(E, l)) && einstufungPool(E).length >= EINSTUFUNG_N; }
 function starteEinstufung(p, E) {
   const ids = shuffle(einstufungPool(E)).slice(0, EINSTUFUNG_N);
-  starteLektion({ pid: p.id, titel: "Kann ich schon?", art: "einstufung", unter: "Vorlesung " + E.nr, schritte: ids.map((id) => schritt(id)), einstufung: { mid: E.mid, nr: E.nr } });
+  starteLektion({ pid: p.id, titel: "Kann ich schon?", art: "einstufung", unter: vlName(E.nr), schritte: ids.map((id) => schritt(id)), einstufung: { mid: E.mid, nr: E.nr } });
 }
 function einstufungAuswerten(L) {
   if (!L.einstufung) return null;
@@ -302,7 +302,7 @@ function ankiFeld(t) {
 function ankiText(p) {
   const zeilen = ["#separator:tab", "#html:true", "#tags column:3", "#deck:Klausurtrainer::" + p.kurz.replace(/\s+/g, "_")];
   for (const E of einheitenVon(p)) {
-    const m = S.module[E.mid], tag = (p.code || p.kurz).replace(/\s+/g, "_") + "::" + ((m && m.code) ? m.code + "_" : "") + "V" + pad(E.nr);
+    const m = S.module[E.mid], tag = (p.code || p.kurz).replace(/\s+/g, "_") + "::" + ((m && m.code) ? m.code + "_" : "") + "V" + vlZahl(E.nr);
     for (const id of ungemeldet(E.karten)) { const d = S.items[id].d; zeilen.push([ankiFeld(d.vorne), Array.isArray(d.hinten) ? d.hinten.map((x) => "• " + ankiFeld(x)).join("<br>") : ankiFeld(d.hinten), tag].join("\t")); }
     for (const id of ungemeldet([...E.fragen, ...E.aussagen])) {
       const x = S.items[id]; if (!x) continue; const d = x.d;

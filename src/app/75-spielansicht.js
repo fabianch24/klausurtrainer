@@ -5,7 +5,7 @@ function fundstelle(d) {
   const roh = String(d.folie == null ? "" : d.folie), m = roh.match(/^([^(]*?)\s*(?:\((.*)\))?$/), stelle = (m ? m[1] : roh).trim();
   const aus = (t) => t.replace(/\bV(\d+)\b/g, "Vorlesung $1").replace(/\bF(\d+(?:[–-]\d+)?)\b/g, "Folie $1");
   const folien = /^\d/.test(stelle) ? (/[,–-]/.test(stelle) ? "Folien " : "Folie ") + stelle : aus(stelle);
-  return { haupt: "Vorlesung " + d.vl + (stelle ? " · " + folien : ""), zusatz: m && m[2] ? aus(m[2]) : "" };
+  return { haupt: vlName(d.vl) + (stelle ? " · " + folien : ""), zusatz: m && m[2] ? aus(m[2]) : "" };
 }
 const folieChip = (d, kurz) => { const f = fundstelle(d); return h("span", { class: "folie", title: "Fundstelle in den Folien" }, f.haupt + (f.zusatz && !kurz ? " (" + f.zusatz + ")" : "")); };
 // Drei Punkte in der Lektion (ab 7.0): Merken, Erklären, Melden standen vorher unter jeder Antwort
@@ -152,8 +152,8 @@ function viewErgebnis() {
     h("div", { class: "stapel", style: "gap:4px;align-items:center" }, h("h1", null, mitName(E.perfekt ? "Perfekt!" : quote >= 80 ? "Lektion geschafft!" : "Geschafft, dranbleiben!")), h("p", { class: "leise" }, [E.unter, E.titel].filter(Boolean).join(" · "))),
     h("div", { class: "kacheln" }, kachel("gelb", "XP", "blitz", xpEl), kachel("gruen", "Treffer", "ziel", quote + " %"), kachel("blau", "Zeit", "uhr", fmtZeit(E.dauer))),
     E.einstufung ? h("p", { class: "blatt klein einst-ergebnis " + (E.einstufung.ok ? "ok" : "noch"), "data-k": "einstufung-ergebnis" },
-      E.einstufung.ok ? (E.einstufung.n ? "Sitzt! " + mehrzahl(E.einstufung.n, "Lektion", "Lektionen") + " aus Vorlesung " + E.einstufung.nr + " sind jetzt abgehakt." : "Sitzt! Vorlesung " + E.einstufung.nr + " war schon geschafft.")
-        : mehrzahl(E.einstufung.fehler, "Fehler", "Fehler") + ", da lohnt sich der Lernpfad. Die Lektionen von Vorlesung " + E.einstufung.nr + " bleiben offen.") : null,
+      E.einstufung.ok ? (E.einstufung.n ? "Sitzt! " + mehrzahl(E.einstufung.n, "Lektion", "Lektionen") + " aus " + vlName(E.einstufung.nr) + " sind jetzt abgehakt." : "Sitzt! " + vlName(E.einstufung.nr) + " war schon geschafft.")
+        : mehrzahl(E.einstufung.fehler, "Fehler", "Fehler") + ", da lohnt sich der Lernpfad. Die Lektionen von " + vlName(E.einstufung.nr) + " bleiben offen.") : null,
     meldungen(E), fehlRueckblick(E, p))),
     h("div", { class: "spiel-fuss" }, h("div", { class: "innen" },
       z && E.key ? knopf("Nächste Lektion", () => { S.ergebnis = null; startePfadLektion(p, z.E, z.l); }, "naechste", "gross breit") : null,

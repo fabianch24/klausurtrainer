@@ -328,21 +328,21 @@ const ohneUeberlauf = async (page, name) => { const r = await page.evaluate(uebe
   // zwei Tage Pause: Serie reißt ab
   await zeitreise(page, 4);
   ok((await page.textContent(k('serie'))).trim() === '0', 'Nach zwei verpassten Tagen ohne Joker: Serie 0');
-  // Probeklausur FW1 (ab 7.13, nach der Altklausur): 12 Aufgaben in vier Bereichen, 90 Minuten
+  // Probeklausur FW1 (ab 7.13, nach der Altklausur): 17 Aufgaben in fünf Bereichen, 90 Minuten
   await zumFach(page, 'fw1', 'ueben'); await page.click(k('test')); await page.click(k('test-start')); await page.waitForSelector('.k-punkte');
-  ok(await page.locator('.k-punkte button').count() === 12 && await page.locator('#timer').count() === 1, 'FW1-Probeklausur: 12 Aufgaben mit Zeit');
+  ok(await page.locator('.k-punkte button').count() === 17 && await page.locator('#timer').count() === 1, 'FW1-Probeklausur: 17 Aufgaben mit Zeit');
   ok(/Phonetik und Phonologie · 15 Punkte/.test(await page.textContent(k('k-abschnitt'))), 'Probeklausur nennt Bereich und Punkte');
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 17; i++) {
     const falsch = page.locator('.opt:not([data-r="1"])');
     if (i % 4 === 3 && await falsch.count()) await falsch.first().click(); else { const r = await page.locator('.opt[data-r="1"]').all(); for (const o of i % 4 === 3 ? r.slice(1) : r) await o.click(); }
     if (i === 2) await page.check(k('k-geraten'));
-    if (i < 11) await page.click(k('k-weiter'));
+    if (i < 16) await page.click(k('k-weiter'));
   }
   await breit(page, 'Test');
   await page.click(k('k-ende')); await page.click(k('k-abgeben-ja')); await page.waitForSelector(k('ergebnis')); await popupWeg(page);
-  ok((await page.textContent(k('ergebnis'))).includes('9 von 12 richtig'), 'Probeklausur ausgewertet: 9 von 12, davon 1 geraten');
-  ok(await page.locator(k('test-bereiche') + ' .tnv-zeile').count() === 4 && /ab 35 von 70/.test(await page.textContent(k('test-bereiche'))), 'Auswertung nach Klausurbereich mit Bestehensgrenze');
-  await page.click(k('rev-fehler')); ok(await page.locator('.rev-eintrag').count() === 4, 'Auswertung: Filter zeigt 3 Fehler und 1 Geratenes');
+  ok((await page.textContent(k('ergebnis'))).includes('13 von 17 richtig'), 'Probeklausur ausgewertet: 13 von 17, davon 1 geraten');
+  ok(await page.locator(k('test-bereiche') + ' .tnv-zeile').count() === 5 && /ab 35 von 70/.test(await page.textContent(k('test-bereiche'))), 'Auswertung nach Klausurbereich mit Bestehensgrenze');
+  await page.click(k('rev-fehler')); ok(await page.locator('.rev-eintrag').count() === 5, 'Auswertung: Filter zeigt 4 Fehler und 1 Geratenes');
   await breit(page, 'Auswertung');
   // ab 6.15: Stern in der Auswertung und „Fehler merken“
   await page.click(k('rev-2'));

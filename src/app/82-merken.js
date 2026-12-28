@@ -34,7 +34,7 @@ function viewMerkliste(p) {
       const f = fehlerLoesung(id), typ = S.items[id].typ;
       const weg = [{ t: "Nicht mehr merken", ic: "stern", k: "merk-weg-" + id, los: () => { merkUmschalten(id); render(); toast("Nicht mehr gemerkt", { t: "Rückgängig", los: () => { merkUmschalten(id); render(); } }); } }, kiSichtbar() ? { t: "Erklären lassen", ic: "chat", k: "merk-ki-" + id, los: () => erklaerenLassen(p, id) } : null];
       return halten(h("div", { class: "fh-eintrag", "data-k": "merk-" + id },
-        h("div", { class: "fh-oben" }, h("span", { class: "mini such-art" }, SUCH_ART[typ] + " · Vorlesung " + nr[id].nr), mehrKnopf("merk-mehr-" + id, null, weg, "kein-druck")), h("p", { class: "klein fett" }, inline(f.frage)),
+        h("div", { class: "fh-oben" }, h("span", { class: "mini such-art" }, SUCH_ART[typ] + " · " + vlName(nr[id].nr)), mehrKnopf("merk-mehr-" + id, null, weg, "kein-druck")), h("p", { class: "klein fett" }, inline(f.frage)),
         h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null), null, weg);
     })) : null,
     fuss()];

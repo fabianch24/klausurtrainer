@@ -131,7 +131,7 @@ function kiSchwaechen() {
     .map(([, , d]) => "- [" + d.id + "] " + (d.frage || d.text) + " | Lösung: " + lernpaketLoesung(d) + (d.erklaerung ? " | " + d.erklaerung.slice(0, 160) : ""));
 }
 function kiUeben(p, mid, nr) {
-  const m = mid && S.module[mid], wo = p.kurz + (m && modsVon(p).length > 1 ? ", " + teilName(m, true) : "") + (nr ? ", Vorlesung " + nr : "");
+  const m = mid && S.module[mid], wo = p.kurz + (m && modsVon(p).length > 1 ? ", " + teilName(m, true) : "") + (nr ? ", " + vlName(nr) : "");
   S.ki.abfrage = { pid: p.id, mid: mid || null, nr: nr || null, wo, t: jetzt(), gefragt: [], gebucht: [], stand: { richtig: 0, teilweise: 0, falsch: 0 } };
   if (!["auto", "lernen"].includes(S.ki.bwahl)) S.ki.bwahl = "auto";
   geh("ki"); kiSenden("Frag mich ab: " + wo + ". Fang mit meinen schwachen Stellen an.");

@@ -4,6 +4,7 @@ Neueste Version oben. Für den Überblick reicht `head -c 4000 Aenderungen.md`; 
 
 ## Änderungsprotokoll
 
+- **7.60 Semantik und Pragmatik vorab (28.12.2026):** Zwei Einheiten „Vorab 1“ und „Vorab 2“ in Sprachwissenschaft (Vorbereitung ohne Folien, eigene Fragen nach den Themen der Altklausur) und der Teil mit 15 Punkten in der Probeklausur.
 - **7.59 Zeichen wechseln weich (27.12.2026):** Ändert sich beim Antippen das Zeichen eines Knopfs, blendet das neue ein und pulst kurz (src/app/66-gleiten.js).
 - **7.58 Abmelden ohne Netz (27.12.2026):** Vor dem Abmelden lädt die App den Stand hoch. Geht das nicht (kein Netz), fragt sie erst, statt den neuesten Lernstand zu löschen.
 - **7.57 Kleine Bewegungen (26.12.2026):** Unten in der Leiste gleitet die Markierung zum neuen Reiter, die Vorderkante zuerst. Der Knopf im Schalter zieht sich beim Umlegen kurz in die Länge. Nur bei eingeschalteter Bewegung (src/app/66-gleiten.js).
