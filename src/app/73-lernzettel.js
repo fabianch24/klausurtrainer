@@ -39,7 +39,7 @@ function lernzettelDrucken() { $app.querySelectorAll("details").forEach((d) => {
 // Erklärung und Begriffe stammen aus den Überblicken (gegen die Folien geprüft), Beispiele sind Veranschaulichungen und so beschriftet.
 function semesterBlock(m, p, mehrere) {
   const s = m.semester; if (!s) return null;
-  const vl = (a) => (a && a.length ? "Aus Vorlesung " + a.join(", ") : null);
+  const vl = (a) => (a && a.length ? "Aus " + a.map(vlName).join(", ") : null);
   return h("section", { class: "blatt lz-semester " + fachKlasse(p), "data-k": "semester-" + m.id },
     h("span", { class: "label" }, "Semesterüberblick" + (mehrere ? " · " + teilName(m) : "")),
     s.worum ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Worum geht es?"), inline(s.worum, "p")) : null,
@@ -51,7 +51,7 @@ function semesterBlock(m, p, mehrere) {
       t.begriffe.length ? h("dl", null, t.begriffe.map((b) => h("div", { class: "lz-begriff" }, inline(b.begriff, "dt"), inline(b.einfach, "dd")))) : null,
       vl(t.vorlesungen) ? h("p", { class: "mini leise" }, vl(t.vorlesungen)) : null)),
     s.merken && s.merken.length ? h("div", { class: "stapel" }, h("h2", { class: "lz-titel" }, "Das solltest du am Ende wissen"),
-      h("ol", null, s.merken.map((x) => h("li", null, x.text + (x.v ? " (Vorlesung " + x.v + ")" : ""))))) : null);
+      h("ol", null, s.merken.map((x) => h("li", null, x.text + (x.v ? " (" + vlName(x.v) + ")" : ""))))) : null);
 }
 /* Schnelldurchgang (ab 7.31, für die letzten Tage vor der Klausur): je Vorlesung nur die Merksätze aus dem Semesterüberblick und
    „Das musst du können“ aus der Zusammenfassung, darunter der Weg zur ganzen Zusammenfassung. Nichts neu geschrieben, neue Vorlesungen
@@ -70,7 +70,7 @@ function schnellDurchgang(p, teile) {
   const woerter = alle.reduce((n, { st }) => n + [...st.merke, st.koennen, ...st.themen].join(" ").split(/\s+/).length, 0);
   out.push(h("p", { class: "klein leiser", "data-k": "lz-kurz-info" }, "Je Vorlesung nur das Wichtigste, in etwa " + Math.max(1, Math.round(woerter / 150)) + " Minuten durch. Wo du hängst, öffne die ganze Zusammenfassung."));
   for (const { m, v, st } of alle) out.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "kurz-" + m.id + "-" + v.nr },
-    h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr),
+    h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + vlName(v.nr)),
     h("h2", { class: "lz-titel" }, v.titel),
     st.merke.length ? md(st.merke.map((t) => "- " + t).join("\n")) : null,
     st.koennen ? h("strong", { class: "klein" }, "Das musst du können") : null,
@@ -79,7 +79,7 @@ function schnellDurchgang(p, teile) {
     st.themen.length ? md(st.themen.map((t) => "- " + t).join("\n")) : null,
     h("button", { type: "button", class: "text-knopf klein", "data-k": "kurz-voll-" + m.id + "-" + v.nr,
       onclick: () => { S.opt.mitlesen = false; ls.set("kt-opt", S.opt); geh("recap", { pid: p.id, mid: m.id, nr: v.nr }); } }, ic("buch"), "Ganze Zusammenfassung")));
-  const fehlt = teile.flatMap(({ m, vls }) => vls.filter(({ v }) => !v.recap).map(({ v }) => (teile.length > 1 ? teilName(m, true) + " · " : "") + "Vorlesung " + v.nr));
+  const fehlt = teile.flatMap(({ m, vls }) => vls.filter(({ v }) => !v.recap).map(({ v }) => (teile.length > 1 ? teilName(m, true) + " · " : "") + vlName(v.nr)));
   if (fehlt.length) out.push(h("p", { class: "klein", "data-k": "lz-kurz-fehlt" }, "Noch ohne Zusammenfassung: " + fehlt.join(", ") + "."));
   return out;
 }
@@ -106,14 +106,14 @@ function viewLernzettel(p) {
   for (const { m, vls } of teile) for (const { v, karten } of vls) {
     if (!v.recap) continue;
     einzeln.push(h("section", { class: "blatt lz-vl " + fachKlasse(p), "data-k": "lz-" + m.id + "-" + v.nr },
-      h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + "Vorlesung " + v.nr + (v.datum ? " · " + v.datum : "")),
+      h("span", { class: "label" }, (teile.length > 1 ? teilName(m) + " · " : "") + vlName(v.nr) + (v.datum ? " · " + v.datum : "")),
       h("h2", { class: "lz-titel" }, v.titel),
       einfachBlock(v, false), lektuereBlock(v, false), md(lzText(folienAusschreiben(v.recap))), lernzettelBegriffe(karten),
       v.datei ? h("p", { class: "mini leiser" }, "Quelle: " + v.datei.split("/").pop()) : null));
   }
   if (luecken.length) einzeln.push(h("section", { class: "blatt lz-luecken", "data-k": "lz-luecken" }, h("h2", { class: "lz-titel" }, "Lücken"),
     h("p", { class: "klein" }, "Zu diesen Vorlesungen gibt es noch keine Zusammenfassung in der App. Sie fehlen hier:"),
-    h("ul", { class: "klein" }, luecken.map(([m, v]) => h("li", null, (teile.length > 1 ? teilName(m, true) + " · " : "") + "Vorlesung " + v.nr + ": " + v.titel)))));
+    h("ul", { class: "klein" }, luecken.map(([m, v]) => h("li", null, (teile.length > 1 ? teilName(m, true) + " · " : "") + vlName(v.nr) + ": " + v.titel)))));
   out.push(h("details", { class: "lz-alle", open: !hatSemester, "data-k": "lz-alle" },
     h("summary", null, hatSemester ? "Alles im Einzelnen, Vorlesung für Vorlesung (zum Nachschlagen)" : "Alles im Einzelnen, Vorlesung für Vorlesung"), h("div", { class: "stapel" }, einzeln)));
   out.push(h("p", { class: "mini leiser" }, "Themen, die noch gar nicht als Vorlesung in der App sind, stehen hier nicht. Sobald neue Vorlesungen dazukommen, erscheinen sie automatisch."));

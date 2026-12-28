@@ -7,7 +7,7 @@ import glob, hashlib, importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HIER, "..", "fragen")
-STAND = "2026-12-25"  # Datum unten in der App; bei neuen Inhalten von Hand hochsetzen
+STAND = "2026-12-28"  # Datum unten in der App; bei neuen Inhalten von Hand hochsetzen
 REIHENFOLGE = ["sb1", "sb2", "fd1", "fw1", "g1"]  # Ordner unter inhalt/
 # Fristen von Folien (ab 5.51): Fach so, wie „Mein Tag“ und das Google-Skript es nennen (FRIST_FAECHER in 87-tag.js)
 FRIST_FACH = {"sb1": "BW-A Sb1", "sb2": "BW-A Sb2", "fd1": "FD1 Literaturdidaktik", "fw1": "FW1 Sprachwissenschaft", "g1": "G1 Arithmetik"}
@@ -139,6 +139,14 @@ def modul(kz):
                 raise SystemExit(f"{pfad}: Frist ohne Text, Datum (JJJJ-MM-TT) oder Folie: {t}")
             m["fristen"].append({"id": f'{kz}-v{nr}-{t["datum"]}-f{t["folie"]}', "fach": FRIST_FACH.get(kz, "Sonstiges"), "vl": nr, "folie": str(t["folie"]),
                                  "was": t["was"].strip(), "datum": t["datum"], **({"uhrzeit": t["uhrzeit"]} if t.get("uhrzeit") else {})})
+    # Vorbereitung ohne Folien (ab 7.60): src/inhalt/<kz>/vorab/vNN.json, Nummern ab 91, damit sie keiner echten Vorlesung in die Quere kommen.
+    # Nicht in --liste, die Automatik kennt sie also nicht. Ersetzen: Ordner bzw. Datei löschen (UEBERGABE.md).
+    for pfad in sorted(glob.glob(os.path.join(ordner, "vorab", "v[0-9][0-9].json"))) if "--liste" not in sys.argv else []:
+        j = json.load(open(pfad, encoding="utf-8"))
+        nr = j["meta"]["nr"]
+        vls[nr] = {**j["meta"], "recap": j["recap"], "einfach": j.get("einfach", [])}
+        for art in ("fragen", "karten", "aussagen"):
+            m[art] += [dict(d) for d in j.get(art, [])]
     # Zusätze (ab 7.5): Aufgaben zu Lücken, src/inhalt/<kz>/zusatz/vNN.json. Eigene Dateien, damit sie bleiben, wenn die Automatik eine Vorlesung neu baut.
     for pfad in sorted(glob.glob(os.path.join(ordner, "zusatz", "v[0-9][0-9].json"))):
         nr = int(os.path.basename(pfad)[1:3])
@@ -290,10 +298,12 @@ PRUEFUNGEN = [
                      {"modul": "fw1-spr", "titel": "Phonetik und Phonologie", "punkte": 15, "vl": [2, 3, 4], "fragen": 3, "gruppen": 1},
                      {"modul": "fw1-spr", "titel": "Sprache und Schrift", "punkte": 10, "vl": [5], "fragen": 1, "gruppen": 1},
                      {"modul": "fw1-spr", "titel": "Morphologie", "punkte": 15, "vl": [6, 7], "fragen": 3, "gruppen": 1},
-                     {"modul": "fw1-spr", "titel": "Syntax", "punkte": 15, "vl": [8, 9], "fragen": 1, "gruppen": 1}],
+                     {"modul": "fw1-spr", "titel": "Syntax", "punkte": 15, "vl": [8, 9], "fragen": 1, "gruppen": 1},
+                     # 91 und 92 sind die Vorbereitung ohne Folien; echte Vorlesungen mit diesem Titel kommen beim Bauen dazu
+                     {"modul": "fw1-spr", "titel": "Semantik und Pragmatik", "punkte": 15, "vl": [91, 92], "dazu": "Semantik|Pragmatik", "fragen": 4, "mehrfach": 3, "gruppen": 1}],
                  "hinweise": [
                      "Aufbau nach der Altklausur Sommer 2025: Phonetik und Phonologie (15 Punkte), Sprache und Schrift (10), Morphologie (15), Syntax (15, mit drei Sätzen im Feldermodell), Semantik und Pragmatik (15). Bestanden ab 35 von 70.",
-                     "Semantik und Pragmatik fehlen noch: Die Vorlesungen kommen erst im Januar.",
+                     "Semantik und Pragmatik ist eine Vorbereitung ohne Folien: Die Vorlesungen kommen erst im Januar.",
                      "Angenommen: 90 Minuten. Die Dauer steht nicht auf den Fotos."]},
      "details": [
          "Format und Termin stehen in Vorlesung 1, Folien 13–14. Die Nachholklausur ist laut Vorlesung 7, Folie 3 am Di 23.03.2027, 10–12 Uhr in IG 411 (Vorlesung 1 nannte noch Mi 24.03.).",
@@ -326,7 +336,7 @@ def pruefen(m, alle_ids):
             if i in alle_ids:
                 fehler.append("doppelte ID " + i)
             alle_ids.add(i)
-            if not folie_ok(x["folie"], folien[x["vl"]]):
+            if x["vl"] <= 90 and not folie_ok(x["folie"], folien[x["vl"]]):
                 fehler.append(f"{i}: Folie {x['folie']} gibt es nicht (Vorlesung {x['vl']} hat {folien[x['vl']]})")
     for f in m["fragen"]:
         neu = LAENGE.get(f["id"])  # ausgeglichene falsche Antworten (6.23, src/inhalt/laenge.json): richtige bleibt gleich und vorn
@@ -380,6 +390,11 @@ if __name__ == "__main__":
         if hinweise and "-v" in sys.argv: print("  Hinweise:", "; ".join(hinweise))
         elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
     pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
+    for p in pruefungen:
+        for a in (p.get("klausur") or {}).get("abschnitte", []):
+            dazu = a.pop("dazu", None)
+            if dazu:
+                a["vl"] = sorted(set(a["vl"]) | {v["nr"] for m in module if m["id"] == a["modul"] for v in m["vorlesungen"] if re.search(dazu, v["titel"])})
     # Kennungen für die offene App (20-daten.js): Ändern sich die Lerndaten, lädt sie sie still nach; ändert sich die App, lädt sie neu.
     daten_hash = hashlib.sha256(("".join(open(os.path.join(OUT, m["id"] + ".json"), encoding="utf-8").read() for m in module) + json.dumps(fristen)).encode("utf-8")).hexdigest()[:12]
     app_datei = os.path.join(os.path.dirname(HIER), "index.html")

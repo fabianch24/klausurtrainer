@@ -48,7 +48,7 @@ function startePfadLektion(p, E, l, ohneLesen) {
   // ab 6.21: Zuerst die Zusammenfassung der Vorlesung lesen (einmal je Vorlesung und Sitzung), dann die Fragen.
   const vk = E.mid + "|" + E.nr;
   if (!ohneLesen && E.v.recap && vorlesenAn() && l.typ !== "karten" && !S.vorgelesen.has(vk)) { S.vorgelesen.add(vk); return geh("recap", { pid: p.id, mid: E.mid, nr: E.nr, danach: l.lid }); }
-  starteLektion({ pid: p.id, titel: l.titel, art: l.typ, schritte: lektionSchritte(l), key: lektKey(E.mid, E.nr, l.lid), unter: "Vorlesung " + E.nr + " · " + E.titel });
+  starteLektion({ pid: p.id, titel: l.titel, art: l.typ, schritte: lektionSchritte(l), key: lektKey(E.mid, E.nr, l.lid), unter: vlName(E.nr) + " · " + E.titel });
 }
 const akt = () => (S.lektion ? S.lektion.queue[0] : null);
 function punkte(xp, mehr) { S.lektion.xp += xp; buche(xp, mehr); }
@@ -245,7 +245,7 @@ function recapMerken(E) {
 const kurzIds = (E) => priorisiere(ungemeldet([...E.fragen, ...E.aussagen])).slice(0, 5);
 function kurzPruefen(p, E) {
   recapMerken(E);
-  starteLektion({ pid: p.id, titel: "Kurz prüfen", art: "kurz", schritte: kurzIds(E).map((id) => schritt(id)), unter: "Vorlesung " + E.nr + " · " + E.titel });
+  starteLektion({ pid: p.id, titel: "Kurz prüfen", art: "kurz", schritte: kurzIds(E).map((id) => schritt(id)), unter: vlName(E.nr) + " · " + E.titel });
 }
 function recapGelesen(p, E, danach) {
   recapMerken(E);

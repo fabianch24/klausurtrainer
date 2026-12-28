@@ -131,6 +131,9 @@ function baueEinheit(m, v) {
   if (fs.length + as.length >= 6) L.push({ lid: "x", typ: "abschluss", titel: "Abschluss", ids: [...fs, ...as] });
   return { mid: m.id, nr: v.nr, titel: v.titel, v, lektionen: L, karten: ks, fragen: fs, aussagen: as };
 }
+// Vorbereitung ohne Folien (ab 7.60) hat Nummern ab 91 und heißt „Vorab 1“, „Vorab 2“ statt „Vorlesung 91“
+const vlName = (nr) => (Number(nr) > 90 ? "Vorab " + (nr - 90) : "Vorlesung " + nr);
+const vlZahl = (nr) => (Number(nr) > 90 ? "+" + (nr - 90) : pad(nr));
 const lektKey = (mid, nr, lid) => mid + "|" + nr + "|" + lid;
 const lektFertig = (E, l) => !!S.prog.lekt[lektKey(E.mid, E.nr, l.lid)];
 

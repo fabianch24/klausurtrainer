@@ -77,7 +77,7 @@ export function offen(wurzel) {
     const datei = path.join(wurzel, "fragen", MODUL[kz] + ".json");
     if (!fs.existsSync(datei)) continue;
     for (const v of JSON.parse(fs.readFileSync(datei, "utf8")).vorlesungen || []) {
-      if (!v.recap || v.recap.length < 300) continue;
+      if (v.vorab || !v.recap || v.recap.length < 300) continue;
       const nr = String(v.nr).padStart(2, "0"), ziel = path.join(wurzel, "src", "inhalt", kz, "einfach", `v${nr}.json`), mat = path.join(wurzel, "material", `${kz}-v${nr}.k.txt`);
       if (!fs.existsSync(mat)) continue;
       let alt = null; try { alt = JSON.parse(fs.readFileSync(ziel, "utf8")); } catch (e) {}

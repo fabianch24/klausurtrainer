@@ -91,7 +91,7 @@ export function offen(wurzel) {
   for (const kz of FAECHER) {
     const datei = path.join(wurzel, "fragen", MODUL[kz] + ".json");
     if (!fs.existsSync(datei)) continue;
-    const m = JSON.parse(fs.readFileSync(datei, "utf8")), vls = (m.vorlesungen || []).filter((v) => v.recap && v.recap.length >= 300);
+    const m = JSON.parse(fs.readFileSync(datei, "utf8")), vls = (m.vorlesungen || []).filter((v) => !v.vorab && v.recap && v.recap.length >= 300);
     if (vls.length < 2) continue;
     const ziel = path.join(wurzel, "src", "inhalt", kz, "semester.json"), h = hashVon(vls.map((v) => v.nr + "|" + v.recap).join("\n"));
     let alt = null; try { alt = JSON.parse(fs.readFileSync(ziel, "utf8")); } catch (e) {}

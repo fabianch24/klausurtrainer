@@ -1,0 +1,451 @@
+{
+ "meta": {
+  "nr": 91,
+  "titel": "Semantik (vorab)",
+  "datum": "11./13. und 18./20.01.2027",
+  "vorab": true
+ },
+ "recap": "**Vorbereitung ohne Folien:** Die Vorlesung kommt erst im Januar und kann Begriffe anders fassen. Grundlage sind die Altklausur 2025 und übliches Einführungswissen.\n\n### Klausurrelevant: Das musst du können\n- **Lexikalische** und **strukturelle Mehrdeutigkeit** unterscheiden.\n- **Sinnrelationen** erkennen: Synonymie, Antonymie, Hyponymie, Kohyponymie.\n- **Polysemie** und **Homonymie** unterscheiden.\n- **Denotation** und **Konnotation** trennen.\n\n### Bedeutung und Semantik\nDie **Semantik** untersucht die Bedeutung von Wörtern und Sätzen, unabhängig von der einzelnen Situation. Was jemand in einer Situation damit meint, untersucht die Pragmatik.\n- **Denotation**: die Grundbedeutung, also worauf sich ein Ausdruck beziehen kann. *Pferd* und *Gaul* bezeichnen dieselben Tiere.\n- **Konnotation**: die mitschwingende Wertung oder Färbung. *Gaul* ist abwertend, *Pferd* ist neutral.\n- **Kompositionalität**: Die Satzbedeutung ergibt sich aus den Bedeutungen der Teile und der Art, wie sie verbunden sind (Frege-Prinzip).\n\n### Mehrdeutigkeit (Ambiguität)\n:::vergleich Zwei Arten von Mehrdeutigkeit\n# Lexikalisch\n- ein **Wort** hat mehrere Bedeutungen\n- *Er sitzt auf der Bank.* (Möbel oder Geldhaus)\n- Umstellen hilft nicht\n# Strukturell\n- der **Satzbau** erlaubt mehrere Gliederungen\n- *Tim beobachtet den Mann mit der Kamera.*\n- Umstellen kann eindeutig machen\n:::\n- Im Beispiel kann *mit der Kamera* **Attribut** zu *Mann* sein (er hat die Kamera) oder **adverbiale Bestimmung** zu *beobachten* (Tim benutzt sie).\n- **Umstellprobe**: *Mit der Kamera beobachtet Tim den Mann.* Allein im Vorfeld ist die Wortgruppe ein eigenes Satzglied, also adverbial. *Den Mann mit der Kamera beobachtet Tim.* Nun ist sie Attribut.\n- Auch wenn *den Mann* allein im Vorfeld steht (*Den Mann beobachtet Tim mit der Kamera*), ist die Wortgruppe nicht mehr Teil davon.\n\n### Sinnrelationen\n| Relation | Bedeutung | Beispiel |\n|---|---|---|\n| **Synonymie** | (fast) gleiche Bedeutung | Samstag, Sonnabend |\n| **Antonymie** | gegensätzliche Bedeutung | heiß, kalt |\n| **Hyponymie** | Unterbegriff zu Oberbegriff | Rose ist Hyponym zu Blume |\n| **Hyperonymie** | Oberbegriff | Blume zu Rose |\n| **Kohyponymie** | Unterbegriffe desselben Oberbegriffs | Sofa, Schrank (Möbel) |\n| **Meronymie** | Teil und Ganzes | Rad, Fahrrad |\n- Gegensätze gibt es in Arten: **komplementär** (*tot* oder *lebendig*, nichts dazwischen), **graduierbar** (*groß*, *klein*, mit Zwischenstufen), **konvers** (*kaufen*, *verkaufen*, derselbe Vorgang aus zwei Blickwinkeln).\n\n### Polysemie und Homonymie\n:::vergleich Ein Ausdruck, mehrere Bedeutungen\n# Polysemie\n- **ein** Wort mit verwandten Bedeutungen\n- *Universität*: Gebäude, Einrichtung, Menschen\n- systematisch: ebenso *Kirche*, *Museum*\n# Homonymie\n- **zwei** Wörter mit gleicher Form\n- Bedeutungen ohne erkennbaren Zusammenhang\n- *Kiefer*: Baum oder Knochen\n:::",
+ "einfach": [
+  {
+   "titel": "Bedeutung und Semantik",
+   "kurz": "Die Semantik fragt, was ein Wort oder Satz an sich bedeutet. Die Grundbedeutung heißt Denotation. Eine mitschwingende Wertung heißt Konnotation.",
+   "beispiel": "Beispiel: „Gaul“ meint ein Pferd, wertet es aber zugleich ab.",
+   "begriffe": [
+    {
+     "begriff": "Denotation",
+     "einfach": "Grundbedeutung"
+    },
+    {
+     "begriff": "Konnotation",
+     "einfach": "mitschwingende Wertung"
+    }
+   ]
+  },
+  {
+   "titel": "Mehrdeutigkeit (Ambiguität)",
+   "kurz": "Ein Satz kann zwei Bedeutungen haben. Liegt es an einem Wort, ist es lexikalisch. Liegt es daran, wie die Teile zusammengehören, ist es strukturell.",
+   "beispiel": "Beispiel: „Sie fotografiert das Kind mit dem Handy.“ Wer hat das Handy?",
+   "begriffe": [
+    {
+     "begriff": "Ambiguität",
+     "einfach": "Mehrdeutigkeit"
+    }
+   ]
+  },
+  {
+   "titel": "Sinnrelationen",
+   "kurz": "Wörter stehen in Beziehungen zueinander: gleich, gegensätzlich, Unterbegriff, Geschwisterbegriff oder Teil vom Ganzen.",
+   "beispiel": "Beispiel: „Apfel“ und „Birne“ sind Geschwister unter „Obst“.",
+   "begriffe": [
+    {
+     "begriff": "Hyponym",
+     "einfach": "Unterbegriff"
+    },
+    {
+     "begriff": "Kohyponym",
+     "einfach": "Geschwisterbegriff"
+    }
+   ]
+  },
+  {
+   "titel": "Polysemie und Homonymie",
+   "kurz": "Bei Polysemie hängen die Bedeutungen eines Wortes zusammen. Bei Homonymie sehen zwei Wörter zufällig gleich aus.",
+   "beispiel": "Beispiel: „Zug“ (Eisenbahn, Luftzug) zeigt Verwandtschaft über das Ziehen.",
+   "begriffe": [
+    {
+     "begriff": "Polysemie",
+     "einfach": "verwandte Bedeutungen"
+    },
+    {
+     "begriff": "Homonymie",
+     "einfach": "zufällig gleiche Form"
+    }
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fw1-v91-f01",
+   "vl": 91,
+   "stufe": 3,
+   "frage": "„Die Polizistin verfolgt den Radfahrer mit dem Motorrad.“ Welche Aussagen treffen zu? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Der Satz ist strukturell mehrdeutig.",
+    "„mit dem Motorrad“ kann Attribut zu „den Radfahrer“ sein.",
+    "„mit dem Motorrad“ kann adverbiale Bestimmung zu „verfolgt“ sein.",
+    "Die Mehrdeutigkeit liegt an zwei Bedeutungen des Wortes „Motorrad“."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Offen ist, ob die Wortgruppe zum Nomen oder zum Verb gehört. Das ist eine Frage des Satzbaus."
+  },
+  {
+   "id": "fw1-v91-f02",
+   "vl": 91,
+   "stufe": 3,
+   "frage": "„Mit dem Teleskop hat Mia den Nachbarn beobachtet.“ Welche Lesart bleibt nach dieser Umstellung?",
+   "antworten": [
+    "Mia benutzt das Teleskop zum Beobachten.",
+    "Der Nachbar hält das Teleskop in der Hand.",
+    "Beide Lesarten bleiben gleich gut möglich.",
+    "Der Satz wird dadurch ungrammatisch."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Allein im Vorfeld steht genau ein Satzglied. Die Wortgruppe ist also nicht Teil von „den Nachbarn“, sondern adverbial."
+  },
+  {
+   "id": "fw1-v91-f03",
+   "vl": 91,
+   "stufe": 3,
+   "frage": "Welche Sätze sind lexikalisch mehrdeutig? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Das Schloss ist alt.",
+    "Sie steht vor der Bank.",
+    "Er schlug den Mann mit dem Schirm.",
+    "Alte Männer und Frauen warten."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "„Schloss“ und „Bank“ haben je mehrere Bedeutungen. Die anderen beiden Sätze sind wegen des Satzbaus mehrdeutig."
+  },
+  {
+   "id": "fw1-v91-f04",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Woran erkennt man eine strukturelle Mehrdeutigkeit?",
+   "antworten": [
+    "Die Wörter lassen sich verschieden gruppieren.",
+    "Ein Wort im Satz steht im Wörterbuch mit mehreren Bedeutungen.",
+    "Der Satz enthält Wörter wie „ich“ oder „hier“.",
+    "Der Satz setzt etwas unausgesprochen voraus."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Strukturell heißt: Die Ursache ist die Gliederung. Die anderen Antworten beschreiben lexikalische Mehrdeutigkeit, Deixis und Präsupposition."
+  },
+  {
+   "id": "fw1-v91-f05",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Welche Aussagen über „Pferd“ und „Gaul“ treffen zu? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Sie können dieselben Tiere bezeichnen (gleiche Denotation).",
+    "Sie unterscheiden sich in der Konnotation.",
+    "Sie sind Antonyme.",
+    "„Gaul“ ist ein Oberbegriff zu „Pferd“."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Referentenmenge ist gleich, die Wertung verschieden."
+  },
+  {
+   "id": "fw1-v91-f06",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Welche Wortpaare sind Kohyponyme zum angegebenen Oberbegriff? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Gabel, Löffel (Besteck)",
+    "Amsel, Meise (Vogel)",
+    "Geige, Cello (Streichinstrument)",
+    "Finger, Hand (Körperteil und Ganzes)",
+    "Blume, Tulpe (Pflanze)"
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Kohyponyme liegen auf derselben Stufe unter einem gemeinsamen Oberbegriff. „Finger“ ist Teil der Hand, „Tulpe“ ist Unterbegriff von „Blume“."
+  },
+  {
+   "id": "fw1-v91-f07",
+   "vl": 91,
+   "stufe": 1,
+   "frage": "Welche Relation besteht zwischen „Eiche“ und „Baum“?",
+   "antworten": [
+    "„Eiche“ ist Hyponym zu „Baum“.",
+    "„Eiche“ ist Hyperonym zu „Baum“.",
+    "Die beiden Wörter sind Kohyponyme.",
+    "„Eiche“ ist Meronym zu „Baum“."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Jede Eiche ist ein Baum, aber nicht jeder Baum eine Eiche."
+  },
+  {
+   "id": "fw1-v91-f08",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Welches Paar ist ein komplementärer Gegensatz?",
+   "antworten": [
+    "anwesend – abwesend",
+    "warm – kalt",
+    "kaufen – verkaufen",
+    "groß – winzig"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Komplementär heißt: Das eine schließt das andere aus und es gibt nichts dazwischen."
+  },
+  {
+   "id": "fw1-v91-f09",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Welches Paar ist ein konverser Gegensatz?",
+   "antworten": [
+    "Chefin von – Angestellte von",
+    "tot – lebendig",
+    "laut – leise",
+    "Stuhl – Sessel"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Dieselbe Beziehung wird aus zwei Blickwinkeln benannt."
+  },
+  {
+   "id": "fw1-v91-f10",
+   "vl": 91,
+   "stufe": 3,
+   "frage": "Welche Aussagen über Sinnrelationen sind korrekt? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "„Museum“ ist systematisch mehrdeutig (Gebäude, Einrichtung).",
+    "„Rad“ ist Meronym zu „Auto“.",
+    "„blau“ und „rot“ sind Synonyme.",
+    "„Witwe“ und „verwitwete Frau“ sind Antonyme.",
+    "„Hammer“ und „Säge“ sind Kohyponyme zu „Möbel“."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "„blau“ und „rot“ sind Kohyponyme zu „Farbe“, „Witwe“ und „verwitwete Frau“ bedeuten dasselbe."
+  },
+  {
+   "id": "fw1-v91-f11",
+   "vl": 91,
+   "stufe": 2,
+   "frage": "Was unterscheidet Polysemie von Homonymie?",
+   "antworten": [
+    "Bei Polysemie hängen die Bedeutungen erkennbar zusammen.",
+    "Bei Polysemie klingen die Wörter verschieden.",
+    "Homonymie betrifft Sätze, Polysemie einzelne Laute.",
+    "Bei Homonymie sind die Bedeutungen fast gleich."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Polysemie: ein Wort, verwandte Bedeutungen. Homonymie: zwei Wörter, zufällig gleiche Form."
+  },
+  {
+   "id": "fw1-v91-f12",
+   "vl": 91,
+   "stufe": 1,
+   "frage": "Was besagt das Prinzip der Kompositionalität (Frege-Prinzip)?",
+   "antworten": [
+    "Teile und Verknüpfung ergeben die Bedeutung.",
+    "Jedes Wort hat genau eine Bedeutung.",
+    "Die Bedeutung eines Satzes hängt allein vom Sprecher ab.",
+    "Zusammengesetzte Wörter haben keine eigene Bedeutung."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Deshalb verstehen wir auch Sätze, die wir noch nie gehört haben."
+  }
+ ],
+ "karten": [
+  {
+   "id": "fw1-v91-k01",
+   "vl": 91,
+   "vorne": "Was ist **Denotation**?",
+   "hinten": "Die Grundbedeutung eines Ausdrucks, der Bezug auf Dinge.",
+   "paar": [
+    "Denotation",
+    "Grundbedeutung eines Ausdrucks"
+   ]
+  },
+  {
+   "id": "fw1-v91-k02",
+   "vl": 91,
+   "vorne": "Was ist **Konnotation**?",
+   "hinten": "Die mitschwingende Wertung oder Färbung.",
+   "paar": [
+    "Konnotation",
+    "mitschwingende Wertung"
+   ]
+  },
+  {
+   "id": "fw1-v91-k03",
+   "vl": 91,
+   "vorne": "Was ist ein **Hyponym**?",
+   "hinten": "Ein Unterbegriff, z. B. Rose zu Blume.",
+   "paar": [
+    "Hyponym",
+    "Unterbegriff"
+   ]
+  },
+  {
+   "id": "fw1-v91-k04",
+   "vl": 91,
+   "vorne": "Was ist ein **Hyperonym**?",
+   "hinten": "Ein Oberbegriff, z. B. Blume zu Rose.",
+   "paar": [
+    "Hyperonym",
+    "Oberbegriff"
+   ]
+  },
+  {
+   "id": "fw1-v91-k05",
+   "vl": 91,
+   "vorne": "Was sind **Kohyponyme**?",
+   "hinten": "Unterbegriffe desselben Oberbegriffs.",
+   "paar": [
+    "Kohyponyme",
+    "gleicher Oberbegriff"
+   ]
+  },
+  {
+   "id": "fw1-v91-k06",
+   "vl": 91,
+   "vorne": "Was ist **Polysemie**?",
+   "hinten": "Ein Wort mit mehreren verwandten Bedeutungen.",
+   "paar": [
+    "Polysemie",
+    "verwandte Bedeutungen"
+   ]
+  },
+  {
+   "id": "fw1-v91-k07",
+   "vl": 91,
+   "vorne": "Was ist **Homonymie**?",
+   "hinten": "Gleiche Form, Bedeutungen ohne Zusammenhang.",
+   "paar": [
+    "Homonymie",
+    "zufällig gleiche Form"
+   ]
+  },
+  {
+   "id": "fw1-v91-k08",
+   "vl": 91,
+   "vorne": "Was ist **strukturelle Ambiguität**?",
+   "hinten": "Mehrdeutigkeit durch verschiedene Gliederungen des Satzes.",
+   "paar": [
+    "strukturelle Ambiguität",
+    "mehrdeutiger Satzbau"
+   ]
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-v91-a01",
+   "vl": 91,
+   "text": "Bei lexikalischer Mehrdeutigkeit hat ein Wort im Satz mehrere Bedeutungen.",
+   "wahr": true,
+   "erklaerung": "Zum Beispiel „Bank“."
+  },
+  {
+   "id": "fw1-v91-a02",
+   "vl": 91,
+   "text": "Eine strukturelle Mehrdeutigkeit entsteht durch die Bedeutungen eines einzelnen Wortes.",
+   "wahr": false,
+   "erklaerung": "Sie entsteht durch verschiedene Gliederungen des Satzes."
+  },
+  {
+   "id": "fw1-v91-a03",
+   "vl": 91,
+   "text": "Manche strukturell mehrdeutigen Sätze werden durch Umstellen eindeutig.",
+   "wahr": true,
+   "erklaerung": "Die Umstellprobe zeigt, was zusammen ein Satzglied ist."
+  },
+  {
+   "id": "fw1-v91-a04",
+   "vl": 91,
+   "text": "Die Konnotation ist die Menge der Dinge, auf die ein Ausdruck zutrifft.",
+   "wahr": false,
+   "erklaerung": "Das ist die Denotation (im Sinn der Bezugsmenge). Konnotation ist die Mitbedeutung."
+  },
+  {
+   "id": "fw1-v91-a05",
+   "vl": 91,
+   "text": "„Sofa“ und „Schrank“ sind Kohyponyme zu „Möbel“.",
+   "wahr": true,
+   "erklaerung": "Beide sind Unterbegriffe derselben Stufe."
+  },
+  {
+   "id": "fw1-v91-a06",
+   "vl": 91,
+   "text": "„Möbel“ ist ein Hyponym zu „Schrank“.",
+   "wahr": false,
+   "erklaerung": "„Möbel“ ist der Oberbegriff (Hyperonym)."
+  },
+  {
+   "id": "fw1-v91-a07",
+   "vl": 91,
+   "text": "„blau“ und „rot“ sind Synonyme.",
+   "wahr": false,
+   "erklaerung": "Sie sind Kohyponyme zu „Farbe“."
+  },
+  {
+   "id": "fw1-v91-a08",
+   "vl": 91,
+   "text": "Zwischen graduierbaren Antonymen wie „heiß“ und „kalt“ gibt es Zwischenstufen.",
+   "wahr": true,
+   "erklaerung": "Etwas kann lauwarm sein."
+  },
+  {
+   "id": "fw1-v91-a09",
+   "vl": 91,
+   "text": "„Kirche“ ist polysem: Gebäude, Einrichtung und Gottesdienst hängen zusammen.",
+   "wahr": true,
+   "erklaerung": "Das ist systematische Polysemie."
+  },
+  {
+   "id": "fw1-v91-a10",
+   "vl": 91,
+   "text": "„Kiefer“ (Baum) und „Kiefer“ (Knochen) sind ein typischer Fall von Polysemie.",
+   "wahr": false,
+   "erklaerung": "Die Bedeutungen hängen nicht erkennbar zusammen: Homonymie."
+  },
+  {
+   "id": "fw1-v91-a11",
+   "vl": 91,
+   "text": "„Geschwisterkind“ und „Bruder oder Schwester“ sind Antonyme.",
+   "wahr": false,
+   "erklaerung": "Sie bedeuten (fast) dasselbe."
+  },
+  {
+   "id": "fw1-v91-a12",
+   "vl": 91,
+   "text": "Die Semantik befasst sich mit der Bedeutung von Wörtern und Sätzen.",
+   "wahr": true,
+   "erklaerung": "Die situationsgebundene Verwendung ist Sache der Pragmatik."
+  }
+ ],
+ "reihen": []
+}

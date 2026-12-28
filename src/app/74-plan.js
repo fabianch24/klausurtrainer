@@ -219,7 +219,7 @@ function baustellenKarte(p) {
     h("div", { class: "zeile", style: "justify-content:space-between" }, h("h2", null, "Deine Baustellen"),
       h("button", { class: "such-knopf", "data-k": "fehlerheft", onclick: () => geh("fehlerheft", { pid: p.id }) }, ic("liste"), "Fehlerheft · " + alle.length)),
     h("div", { class: "stapel", style: "gap:8px" }, b.slice(0, 3).map((x) => h("div", { class: "baustelle" },
-      h("span", { class: "nr" }, pad(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
+      h("span", { class: "nr" }, vlZahl(x.E.nr)), h("div", { class: "dehn stapel", style: "gap:4px;min-width:0" }, h("span", { class: "klein fett baustelle-titel" }, x.E.titel), leiste(x.n / max, "rot")),
       h("span", { class: "marker leer" }, x.n)))),
     knopf([ic("ziel"), "Baustellen üben"], () => starteLektion({ pid: p.id, titel: "Baustellen", art: "baustellen", unter: "Was zuletzt nicht saß", schritte: shuffle(alle).slice(0, 12).map((id) => schritt(id, true)) }), "baustellen-los", "breit"));
 }
@@ -278,13 +278,13 @@ function viewSuche() {
     const offen = Q.offen === i, kurz = sucheAnzeige(t.text);
     return h("div", { class: "such-treffer " + fachKlasse(t.p) + (offen ? " offen" : "") },
       h("button", { class: "such-kopf", "data-k": "treffer-" + i, "aria-expanded": offen ? "true" : "false", onclick: () => { Q.offen = offen ? null : i; render(); } },
-        h("span", { class: "mini such-wo" }, h("span", { class: "such-art" }, SUCH_ART[t.art]), t.p.kurz + " · Vorlesung " + t.vl),
+        h("span", { class: "mini such-wo" }, h("span", { class: "such-art" }, SUCH_ART[t.art]), t.p.kurz + " · " + vlName(t.vl)),
         h("span", { class: "such-titel" }, markiereText(t.titel, Q.q)),
         offen ? null : h("span", { class: "klein leise such-vorschau" }, markiereText(kurz.length > 140 ? kurz.slice(0, 140) + " …" : kurz, Q.q))),
       offen ? h("div", { class: "such-mehr stapel" }, h("p", { class: "klein" }, markiereText(kurz, Q.q)),
         h("div", { class: "aktionen-zeile" },
           knopf([ic("buch"), "Zur Zusammenfassung"], () => geh("recap", { pid: t.p.id, mid: t.m.id, nr: t.vl }), "treffer-recap", "klein zweit"),
-          t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · Vorlesung " + t.vl, schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
+          t.id ? knopf("Jetzt üben", () => starteLektion({ pid: t.p.id, titel: "Aus der Suche", art: "suche", unter: t.p.kurz + " · " + vlName(t.vl), schritte: [schritt(t.id, true)] }), "treffer-ueben", "klein") : null)) : null);
   });
   return [
     zurueck("Lernen", () => geh("start")),
@@ -340,7 +340,7 @@ function fehlerLoesung(id) {
 const FH_STIMME = {};
 function fehlerheftSprechtext(p, b) {
   const teile = ["Fehlerheft " + p.kurz + "."];
-  for (const x of b) { teile.push("Vorlesung " + x.E.nr + ": " + x.E.titel + ".");
+  for (const x of b) { teile.push(vlName(x.E.nr) + ": " + x.E.titel + ".");
     for (const id of x.ids) { const f = fehlerLoesung(id); teile.push("Frage: " + f.frage + " … Antwort: " + f.loesung + "." + (f.mehr ? " " + f.mehr : "")); } }
   return teile.join("\n\n");
 }
@@ -356,7 +356,7 @@ function eselsbruecke(p, E, f) {
   const ohne = (t) => String(t || "").replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim();
   geh("ki");
   kiSenden("Gib mir eine kurze, einprägsame Eselsbrücke (höchstens zwei Sätze), damit ich mir das für die Klausur " + p.kurz +
-    " merke (Vorlesung " + E.nr + ": " + ohne(E.titel) + "). Frage: " + ohne(f.frage) + " Lösung: " + ohne(f.loesung));
+    " merke (" + vlName(E.nr) + ": " + ohne(E.titel) + "). Frage: " + ohne(f.frage) + " Lösung: " + ohne(f.loesung));
 }
 function viewFehlerheft(p) {
   const b = baustellen(p).sort((x, y) => x.E.nr - y.E.nr || String(x.E.mid).localeCompare(String(y.E.mid))), n = b.reduce((a, x) => a + x.n, 0);
@@ -369,7 +369,7 @@ function viewFehlerheft(p) {
       knopf("Drucken", () => window.print(), "fehlerheft-drucken", "klein zweit"),
       ...fehlerheftStimme(p, b)) : null,
     b.map((x) => h("section", { class: "blatt stapel fehlerheft-vl " + fachKlasse(p), "data-k": "fh-" + x.E.mid + "-" + x.E.nr },
-      h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, "Vorlesung " + x.E.nr + ": " + x.E.titel), h("span", { class: "marker leer" }, x.n)),
+      h("div", { class: "zeile", style: "justify-content:space-between;gap:8px" }, h("h2", null, vlName(x.E.nr) + ": " + x.E.titel), h("span", { class: "marker leer" }, x.n)),
       x.ids.map((id) => { const f = fehlerLoesung(id), typ = S.items[id].typ; return h("div", { class: "fh-eintrag" },
         h("span", { class: "mini such-art" }, SUCH_ART[typ]), h("p", { class: "klein fett" }, inline(f.frage)),
         h("p", { class: "klein fh-loesung" }, ic("check"), h("span", null, inline(f.loesung))), f.mehr ? h("p", { class: "mini leise" }, inline(f.mehr)) : null,
@@ -390,7 +390,7 @@ function wissenKarte(p) {
   const stufe = (a) => (a < 0.4 ? "rot" : a < 0.75 ? "gelb" : "gruen");
   const schwach = werte.filter((x) => x.st.anteil < 1).sort((a, b) => a.st.anteil - b.st.anteil)[0];
   const saeule = ({ E, st }) => h("button", { class: "wk-saeule " + stufe(st.anteil), role: "listitem", "data-k": "wk-" + E.mid + "-" + E.nr,
-    title: "Vorlesung " + E.nr + ": " + E.titel + " · " + st.fest + " von " + st.n + " sitzen", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + "Vorlesung " + E.nr + ", " + st.fest + " von " + st.n + " sitzen, " + (st.ok - st.fest) + " erst an einem Tag richtig",
+    title: vlName(E.nr) + ": " + E.titel + " · " + st.fest + " von " + st.n + " sitzen", "aria-label": (mehrTeile ? code(E.mid) + ", " : "") + vlName(E.nr) + ", " + st.fest + " von " + st.n + " sitzen, " + (st.ok - st.fest) + " erst an einem Tag richtig",
     onclick: () => geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }) },
     h("span", { class: "wk-balken" }, st.ok > st.fest ? h("i", { class: "einmal", style: "height:" + Math.round(((st.ok - st.fest) / st.n) * 100) + "%" }) : null, h("i", { style: "height:" + Math.max(st.ok > st.fest ? 0 : 4, Math.round((st.fest / st.n) * 100)) + "%" })), h("span", { class: "mini wk-name" }, String(E.nr)));
   return h("section", { class: "blatt stapel wissen-karte " + fachKlasse(p), "data-k": "wissen" },
@@ -398,7 +398,7 @@ function wissenKarte(p) {
     h("div", { class: "wk-saeulen" }, mids.map((mid) => { const w = werte.filter((x) => x.E.mid === mid);
       return h("div", { class: "wk-gruppe", style: "flex-grow:" + w.length, role: "list", "aria-label": mehrTeile ? code(mid) : "Vorlesungen" },
         mehrTeile ? h("span", { class: "mini leise wk-teil" }, code(mid)) : null, h("div", { class: "wk-reihe" }, w.map(saeule))); })),
-    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten gelernt: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + "Vorlesung " + schwach.E.nr + " (" + schwach.E.titel + ", " + Math.round(schwach.st.anteil * 100) + "\u00a0%).") : null,
+    schwach ? h("p", { class: "mini leise", style: "margin:0" }, "Am wenigsten gelernt: " + (mehrTeile ? code(schwach.E.mid) + ", " : "") + vlName(schwach.E.nr) + " (" + schwach.E.titel + ", " + Math.round(schwach.st.anteil * 100) + "\u00a0%).") : null,
     werte.some((x) => x.st.ok > x.st.fest) ? h("p", { class: "mini leise", style: "margin:0", "data-k": "wk-legende" }, "Blass: erst an einem Tag richtig. Kräftig: an zwei Tagen, sitzt.") : null);
 }
 

@@ -53,7 +53,7 @@ function viewOffen(p) {
   const d = it.d, E = (S.einheiten[modulVon(o.id)] || []).find((x) => x.karten.includes(o.id) || (it.typ === "o" && x.nr === d.vl)), e = o.erg, u = e && (OFFEN_URTEIL[e.urteil] || OFFEN_URTEIL.unklar);
   const mitStil = (el, stil) => { el.style.cssText = stil; return el; }, fs = fundstelle(d);
   const frage = h("section", { class: "blatt stapel " + fachKlasse(p), "data-k": "offen-frage" },
-    E ? h("span", { class: "mini leise" }, "Vorlesung " + E.nr + " · " + E.titel) : null,
+    E ? h("span", { class: "mini leise" }, vlName(E.nr) + " · " + E.titel) : null,
     mitStil(inline(d.vorne, "p", "fett"), "font-size:1.1rem;margin:0"),
     h("textarea", { class: "eingabe", rows: "6", maxlength: "3000", "data-k": "offen-antwort", placeholder: "Deine Antwort in eigenen Worten …", "aria-label": "Deine Antwort",
       disabled: o.laeuft || !!e, oninput: (ev) => { o.antwort = ev.target.value; } }, o.antwort),

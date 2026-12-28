@@ -52,7 +52,7 @@ function wechsel(aendern, held, richtung) {
 }
 // Zurück-Knopf: führt zur vorigen Seite und nennt sie (wie beim iPhone), ohne Verlauf zur Elternseite aus onclick. „Abbrechen“ und „Aufhören“ behalten ihren Namen.
 const SEITEN_NAMEN = { start: "Lernen", tag: "Mein Tag", ki: "KI-Chat", erfolge: "Ich", suche: "Suche", freunde: "Freunde", profil: "Einstellungen", lernzettel: "Lernzettel", test: "Test", ueben: "Üben", fehlerheft: "Fehlerheft", merkliste: "Gemerkt", offen: "Offene Fragen", recap: "Zusammenfassung", folien: "Folien" };
-const seitenName = (a) => (a.name === "pruefung" ? pruefung(a.pid) && pruefName(pruefung(a.pid)) : a.name === "vorlesung" ? "Vorlesung " + a.nr : SEITEN_NAMEN[a.name]) || "Zurück";
+const seitenName = (a) => (a.name === "pruefung" ? pruefung(a.pid) && pruefName(pruefung(a.pid)) : a.name === "vorlesung" ? vlName(a.nr) : SEITEN_NAMEN[a.name]) || "Zurück";
 function zurueck(text, onclick) {
   const v = wegNr > 0 && wegOben().art === "seite" ? WEG[wegNr - 1] : null;
   const el = h("button", { class: "zurueck", "data-k": "zurueck", onclick: () => {
@@ -218,7 +218,7 @@ function heldKarte({ p, st, next, plan }) {
   if (!knoepfe.length) knoepfe.push(knopf("Frei üben", () => geh("ueben", { pid: p.id }), "weiter", "gold gross breit"));
   const karte = h("section", { class: "held " + fachKlasse(p), "data-k": "held" },
     h("h2", null, p.kurz),
-    h("div", { class: "held-oben" }, h("p", { class: "dehn" }, next ? ["Vorlesung " + next.E.nr, h("br"), next.l.titel] : st.faellig ? "Nur noch wiederholen" : "Alles geschafft"),
+    h("div", { class: "held-oben" }, h("p", { class: "dehn" }, next ? [vlName(next.E.nr), h("br"), next.l.titel] : st.faellig ? "Nur noch wiederholen" : "Alles geschafft"),
       heldBild(), tage != null && tage >= 0 ? h("div", { class: "held-tage" }, h("strong", null, tage === 0 ? "heute" : tage), tage === 0 ? "Klausur" : tage === 1 ? "Tag" : "Tage") : null),
     h("div", { class: "held-knoepfe" }, knoepfe),
     heuteListe(plan, p),
@@ -255,10 +255,10 @@ function vorlesungZeile(p, E, aktuell) {
   const se = standEinheit(E), leer = !E.lektionen.length, fertig = !leer && se.fertig === se.lektionen, sitz = sitzStand(E);
   const el = h("div", { class: "einheit weg-zeile" + (aktuell ? " aktuell" : "") + (fertig ? " fertig" : ""), "data-k": "einheit-" + E.mid + "-" + E.nr },
     h("button", { type: "button", class: "weg-knopf", "data-k": "vl-" + E.mid + "-" + E.nr, onclick: () => { ls.set("kt-pid", p.id); geh("vorlesung", { pid: p.id, mid: E.mid, nr: E.nr }); } },
-      ring(leer ? 0 : se.fertig / se.lektionen, fertig ? ic("check") : E.nr),
+      ring(leer ? 0 : se.fertig / se.lektionen, fertig ? ic("check") : E.nr > 90 ? "+" + (E.nr - 90) : E.nr),
       h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, E.titel), sitz ? sitzZeile(sitz, "zl-sub") : h("span", { class: "zl-sub" }, leer ? "Noch kein Stoff" : fertig ? "Geschafft" : se.fertig ? se.fertig + " von " + se.lektionen + " geschafft" : mehrzahl(se.lektionen, "Lektion", "Lektionen")))),
-    leer ? null : mehrKnopf("vlm-" + E.mid + "-" + E.nr, "Vorlesung " + E.nr, () => vorlesungMenue(p, E)));
-  return leer ? el : halten(el, "Vorlesung " + E.nr, () => vorlesungMenue(p, E));
+    leer ? null : mehrKnopf("vlm-" + E.mid + "-" + E.nr, vlName(E.nr), () => vorlesungMenue(p, E)));
+  return leer ? el : halten(el, vlName(E.nr), () => vorlesungMenue(p, E));
 }
 
 /* ---------- Fächer ---------- */
@@ -388,8 +388,8 @@ function viewVorlesung(p, mid, nr) {
   const alle = S.einheiten[mid].filter((x) => x.lektionen.length).map((x) => x.nr), i = alle.indexOf(nr);
   const nachbar = (n, text, k) => n == null ? h("span") : h("button", { type: "button", class: "text-knopf klein", "data-k": k, onclick: () => geh("vorlesung", { pid: p.id, mid, nr: n }) }, text);
   return [zurueck(p.kurz, () => { ls.set("kt-mid", mid); geh("pruefung", { pid: p.id }); }),
-    mehrKnopf("vl-mehr", "Vorlesung " + nr, () => [vorlesungMenue(p, E), "-", lernSchalter()], "kopf-mehr"),
-    h("section", { class: "vkopf " + fachKlasse(p) }, h("span", { class: "label" }, "Vorlesung " + nr + (ms.length > 1 && m.code ? " · " + m.code : "")), h("h1", null, E.titel),
+    mehrKnopf("vl-mehr", vlName(nr), () => [vorlesungMenue(p, E), "-", lernSchalter()], "kopf-mehr"),
+    h("section", { class: "vkopf " + fachKlasse(p) }, h("span", { class: "label" }, vlName(nr) + (ms.length > 1 && m.code ? " · " + m.code : "")), h("h1", null, E.titel),
       E.lektionen.length ? h("div", { class: "vkopf-stand" }, leiste(se.fertig / se.lektionen, "fach"), h("span", { class: "klein leise" }, se.fertig + "/" + se.lektionen)) : null, sitz ? sitzZeile(sitz, "klein leise") : null),
     E.v.recap || folien ? h("div", { class: "lesen " + fachKlasse(p) },
       E.v.recap ? h("button", { type: "button", class: "lesen-karte station " + (ue && lektFertig(E, ue) ? "fertig" : "offen"), "data-k": ue ? "st-" + mid + "-" + nr + "-" + ue.lid : "recap-" + mid + "-" + nr, onclick: () => lesen(false) }, ic("buch"), h("strong", null, "Zusammenfassung"), ue && lektFertig(E, ue) ? ic("check", "haken") : null) : null,
@@ -399,7 +399,7 @@ function viewVorlesung(p, mid, nr) {
         return h("button", { type: "button", class: "station " + (fertig ? "fertig" : dran ? "offen aktuell" : "offen"), "data-k": "st-" + mid + "-" + nr + "-" + l.lid, "aria-label": [l.titel, lektText(l), fertig ? "geschafft" : dran ? "Start" : ""].join(" ").trim(), onclick: () => { ls.set("kt-pid", p.id); startePfadLektion(p, E, l); } },
           h("span", { class: "zl-ic" }, ic(fertig ? "check" : LEKT_ICON[l.typ])), h("span", { class: "zl-mitte" }, h("span", { class: "zl-titel" }, l.titel), h("span", { class: "zl-sub" }, lektText(l))),
           dran ? h("span", { class: "start-fahne" }, "Start") : ic("chevron-r", "zl-pfeil")); })) : h("p", { class: "leise" }, "Noch kein Stoff.")),
-    alle.length > 1 ? h("nav", { class: "vl-nachbarn", "aria-label": "Andere Vorlesung" }, nachbar(alle[i - 1], "‹ Vorlesung " + alle[i - 1], "vl-vorige"), nachbar(alle[i + 1], "Vorlesung " + alle[i + 1] + " ›", "vl-naechste")) : null];
+    alle.length > 1 ? h("nav", { class: "vl-nachbarn", "aria-label": "Andere Vorlesung" }, nachbar(alle[i - 1], "‹ " + vlName(alle[i - 1]), "vl-vorige"), nachbar(alle[i + 1], vlName(alle[i + 1]) + " ›", "vl-naechste")) : null];
 }
 // Lernpaket für ChatGPT (ab 5.28, Fabian lernt am liebsten mit ChatGPT): alles aus den Lektionen dieser Prüfung als eine Markdown-Datei,
 // immer auf dem neuesten Stand, mit Anleitung für den Lernpartner und den zuletzt falsch oder geraten beantworteten Fragen zuerst.
@@ -419,7 +419,7 @@ function lernpaketText(p) {
   if (unsicher.length) z.push("## Noch unsicher (zuletzt falsch oder geraten)\n" + unsicher.slice(0, 40).map((d) => "- " + (d.frage || d.text) + " Lösung: " + lernpaketLoesung(d)).join("\n"));
   for (const m of ms) for (const v of m.vorlesungen || []) {
     const zu = (feld) => (m[feld] || []).filter((d) => d.vl === v.nr), k = zu("karten"), f = zu("fragen"), a = zu("aussagen"), r = zu("reihen");
-    z.push("## " + teilName(m) + " · Vorlesung " + v.nr + ": " + v.titel);
+    z.push("## " + teilName(m) + " · " + vlName(v.nr) + ": " + v.titel);
     if (v.recap) z.push("### Überblick\n" + md(v.recap));
     if (k.length) z.push("### Karten\n" + k.map((d) => "- **" + d.vorne + "**: " + [].concat(d.hinten).join("; ")).join("\n"));
     if (f.length) z.push("### Übungsfragen\n" + f.map((d, i) => { // Antworten fest gemischt (gespeichert steht die richtige zuerst)
@@ -468,7 +468,7 @@ function recapNachbarn(p, m, nr, ort) {
   const k = (ziel, text, name) => h("button", { type: "button", class: "knopf klein zweit", "data-k": "recap-" + name + ort, disabled: ziel == null ? "disabled" : null,
     onclick: () => geh("recap", { pid: p.id, mid: m.id, nr: ziel }) }, text);
   return h("nav", { class: "recap-nachbarn", "aria-label": "Andere Vorlesung" },
-    k(alle[i - 1], alle[i - 1] == null ? "‹ Zurück" : "‹ Vorlesung " + alle[i - 1], "vorige"), k(alle[i + 1], alle[i + 1] == null ? "Weiter ›" : "Vorlesung " + alle[i + 1] + " ›", "naechste"));
+    k(alle[i - 1], alle[i - 1] == null ? "‹ Zurück" : "‹ " + vlName(alle[i - 1]), "vorige"), k(alle[i + 1], alle[i + 1] == null ? "Weiter ›" : vlName(alle[i + 1]) + " ›", "naechste"));
 }
 // Ab 7.8: „Einfach erklärt“ und Lektüre stehen zugeklappt über der Zusammenfassung, sonst begann diese erst nach vielen Bildschirmlängen.
 // Wer „Einfach erklärt“ aufklappt, bekommt es auch bei den nächsten Vorlesungen offen; die Lektüre bleibt nur bei dieser Vorlesung offen.
@@ -485,8 +485,8 @@ function viewRecap(p, m, nr, danach) {
   const gelesen = !!S.prog.lekt[lektKey(m.id, nr, "ue")], folienweise = !!(folienBildMoeglich(v) && S.opt.mitlesen);
   const setzeArt = (an) => { setzeOpt({ mitlesen: an }); };
   const kurz = danach ? 0 : kurzIds(E).length;
-  return [zurueck("Vorlesung " + nr, () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
-    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · " + (folienweise ? "Folien" : "Zusammenfassung")), h("h1", null, v.titel),
+  return [zurueck(vlName(nr), () => geh("vorlesung", { pid: p.id, mid: m.id, nr })),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · " + vlName(nr) + " · " + (folienweise ? "Folien" : "Zusammenfassung")), h("h1", null, v.titel),
       danach ? h("p", { class: "klein leiser", "data-k": "recap-danach" }, "Lies zuerst die Zusammenfassung, danach kommen die Fragen dazu.") : null),
     recapNachbarn(p, m, nr, ""),
     folienBildMoeglich(v) ? h("div", { class: "segment", role: "group", "aria-label": "Ansicht" },
@@ -526,7 +526,7 @@ function viewUeben(p) {
         const id = "vl-" + einzeln.id + "-" + E.nr;
         return h("label", { class: "check", for: id }, h("input", { type: "checkbox", id, "data-k": id, checked: gew.includes(E.nr), onchange: (ev) => {
           const set = new Set(gew); ev.target.checked ? set.add(E.nr) : set.delete(E.nr); setzeWahl(p.id, { vls: [...set].sort((x, y) => x - y) });
-        } }), h("span", null, h("span", { class: "mono" }, pad(E.nr)), " ", E.titel));
+        } }), h("span", null, h("span", { class: "mono" }, vlZahl(E.nr)), " ", E.titel));
       })) : null,
       seg([["mix", "Gemischt"], ["karten", "Karten"], ["aufgaben", "Aufgaben"]], w.art, "art", "Art"),
       seg([[10, "10"], [20, "20"], [30, "30"]], w.anzahl, "anzahl", "Anzahl"))];

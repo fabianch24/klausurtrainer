@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "nr": 92,
+  "titel": "Pragmatik (vorab)",
+  "datum": "25./27.01.2027",
+  "vorab": true
+ },
+ "recap": "**Vorbereitung ohne Folien:** Die Vorlesung kommt erst im Januar und kann Begriffe anders fassen. Grundlage sind die Altklausur 2025 und übliches Einführungswissen.\n\n### Klausurrelevant: Das musst du können\n- **Satzbedeutung**, **Äußerungsbedeutung** und **Sprecherbedeutung** unterscheiden.\n- **Deiktische Ausdrücke** erkennen.\n- **Präsuppositionen** finden und mit dem Verneinungstest prüfen.\n- **Implikaturen** erklären: Kooperationsprinzip, Maximen, streichbar und bekräftigbar.\n\n### Drei Ebenen der Bedeutung\n:::baum Vom Satz zum Gemeinten\nBedeutung\n  Satzbedeutung :: was die Wörter und der Satzbau hergeben, ohne Situation\n  Äußerungsbedeutung :: was in der Situation gesagt ist: wer, wann, wo ist geklärt\n  Sprecherbedeutung :: was gemeint ist, etwa eine Bitte hinter „Es zieht“\n:::\n- Die **Pragmatik** untersucht, wie Sprache in Situationen verwendet wird.\n\n### Deixis\n**Deiktische Ausdrücke** bekommen ihren Bezug erst aus der Sprechsituation.\n| Art | Beispiele |\n|---|---|\n| **Personaldeixis** | ich, du, wir |\n| **Lokaldeixis** | hier, dort, links |\n| **Temporaldeixis** | jetzt, morgen, gestern |\n- *Ich bin morgen hier.* Ohne Sprecher, Zeit und Ort bleibt offen, was genau gesagt ist.\n\n### Präsupposition\nEine **Präsupposition** ist eine unausgesprochene Voraussetzung, damit eine Äußerung überhaupt passt. Sie **bleibt bei Verneinung und Frage erhalten**.\n- *Ben hat aufgehört zu rauchen.* / *Ben hat nicht aufgehört zu rauchen.* Beides setzt voraus: Ben hat geraucht.\n| Auslöser | Beispiel | Voraussetzung |\n|---|---|---|\n| faktive Verben (wissen, bedauern) | Sie bedauert, dass er geht. | Er geht. |\n| Zustandswechsel (aufhören, anfangen) | Er fängt wieder an. | Er hat es früher getan. |\n| wieder, auch, noch | Sie ist wieder krank. | Sie war schon krank. |\n| bestimmte Kennzeichnung | Mein Bruder kommt. | Ich habe einen Bruder. |\n- **Nicht faktiv** sind *glauben*, *meinen*, *hoffen*: *Er glaubt, dass es regnet* setzt nicht voraus, dass es regnet.\n\n### Implikatur und Grice\nEine **Implikatur** ist etwas Mitgemeintes, das nicht gesagt wird. Grice erklärt es mit dem **Kooperationsprinzip**: Wir nehmen an, dass der andere sinnvoll zum Gespräch beiträgt.\n| Maxime | Forderung |\n|---|---|\n| **Quantität** | so informativ wie nötig, nicht mehr |\n| **Qualität** | nichts sagen, was man für falsch hält oder nicht belegen kann |\n| **Relation** | zur Sache reden |\n| **Modalität** | klar, eindeutig, knapp, **der Reihe nach** |\n- *Sie zog die Schuhe an und ging los.* Mitgemeint: in dieser Reihenfolge (Modalität).\n- *Einige kamen.* Mitgemeint: nicht alle (Quantität).\n\n### Eigenschaften der Implikatur\n- **streichbar**: *Einige kamen, sogar alle.* Kein Widerspruch.\n- **bekräftigbar**: *Sie zog die Schuhe an und ging los, und zwar in dieser Reihenfolge.* Klingt nicht doppelt.\n- **abhängig vom Gesagten**: Wird die Reihenfolge vertauscht (*Sie ging los und zog die Schuhe an*), ändert sich die Implikatur.\n:::vergleich Nicht verwechseln\n# Präsupposition\n- ist vorausgesetzt\n- **überlebt die Verneinung**\n# Implikatur\n- ist mitgemeint\n- lässt sich **zurücknehmen**\n:::",
+ "einfach": [
+  {
+   "titel": "Drei Ebenen der Bedeutung",
+   "kurz": "Erst gibt es den Satz an sich, dann das in der Situation Gesagte, dann das eigentlich Gemeinte.",
+   "beispiel": "Beispiel: „Kannst du das Fenster zumachen?“ ist der Form nach eine Frage, gemeint ist eine Bitte.",
+   "begriffe": [
+    {
+     "begriff": "Sprecherbedeutung",
+     "einfach": "das Gemeinte"
+    }
+   ]
+  },
+  {
+   "titel": "Deixis",
+   "kurz": "Wörter wie „ich“, „hier“ oder „jetzt“ zeigen auf etwas in der Sprechsituation. Ohne die Situation weiß man nicht, worauf.",
+   "beispiel": "Beispiel: Ein Zettel „Bin gleich zurück“ ohne Uhrzeit hilft wenig.",
+   "begriffe": [
+    {
+     "begriff": "Deixis",
+     "einfach": "sprachliches Zeigen"
+    }
+   ]
+  },
+  {
+   "titel": "Präsupposition",
+   "kurz": "Manches wird stillschweigend vorausgesetzt. Probe: Den Satz verneinen. Bleibt die Voraussetzung, ist es eine Präsupposition.",
+   "beispiel": "Beispiel: „Hast du dein Zimmer wieder nicht aufgeräumt?“ setzt voraus, dass das schon einmal vorkam.",
+   "begriffe": [
+    {
+     "begriff": "Präsupposition",
+     "einfach": "stille Voraussetzung"
+    }
+   ]
+  },
+  {
+   "titel": "Implikatur und Grice",
+   "kurz": "Wir schließen aus dem Gesagten mehr, weil wir annehmen, dass der andere mitarbeitet.",
+   "beispiel": "Beispiel: „Wie war das Essen?“ – „Die Teller waren sauber.“ Gemeint ist: Das Essen war nicht gut.",
+   "begriffe": [
+    {
+     "begriff": "Implikatur",
+     "einfach": "Mitgemeintes"
+    }
+   ]
+  },
+  {
+   "titel": "Eigenschaften der Implikatur",
+   "kurz": "Eine Implikatur kann man zurücknehmen oder ausdrücklich dazusagen, ohne dass es seltsam wird.",
+   "beispiel": "Beispiel: „Ich habe zwei Geschwister, sogar drei.“",
+   "begriffe": [
+    {
+     "begriff": "streichbar",
+     "einfach": "man kann es zurücknehmen"
+    }
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "id": "fw1-v92-f01",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "„Morgen erkläre ich dir das hier.“ Welche Ausdrücke sind deiktisch? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "morgen",
+    "ich",
+    "dir",
+    "hier",
+    "erkläre",
+    "das Wort „Morgen“ als Name für den Vormittag"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Ihr Bezug hängt davon ab, wer wann wo zu wem spricht."
+  },
+  {
+   "id": "fw1-v92-f02",
+   "vl": 92,
+   "stufe": 2,
+   "frage": "Warum bleibt „Ich warte jetzt dort“ auf einem Zettel ohne Absender unklar?",
+   "antworten": [
+    "„Ich“, „jetzt“, „dort“ bleiben ohne Bezug.",
+    "Der Satz ist strukturell mehrdeutig.",
+    "Der Satz enthält ein Homonym.",
+    "Der Satz verletzt die Regeln des Satzbaus."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Die Satzbedeutung ist klar, die Äußerungsbedeutung nicht."
+  },
+  {
+   "id": "fw1-v92-f03",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "Bei welchen Paaren ist der zweite Satz eine Präsupposition des ersten? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Lea weiß, dass der Laden zu ist. – Der Laden ist zu.",
+    "Tom hat das Fenster wieder geöffnet. – Das Fenster war schon einmal offen.",
+    "Lea hofft, dass der Laden zu ist. – Der Laden ist zu.",
+    "Tom behauptet, dass er krank war. – Er war krank."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "„wissen“ und „wieder“ setzen etwas voraus, „hoffen“ und „behaupten“ nicht."
+  },
+  {
+   "id": "fw1-v92-f04",
+   "vl": 92,
+   "stufe": 2,
+   "frage": "Welcher Test zeigt eine Präsupposition am besten?",
+   "antworten": [
+    "Sie bleibt bestehen, wenn man den Satz verneint.",
+    "Sie verschwindet, wenn man den Satz verneint.",
+    "Man kann sie im selben Atemzug problemlos zurücknehmen.",
+    "Sie entsteht durch Vertauschen zweier Wörter."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Negationstest: Auch „nicht aufgehört zu rauchen“ setzt das frühere Rauchen voraus."
+  },
+  {
+   "id": "fw1-v92-f05",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "„Die Professorin hat aufgehört, montags zu lehren.“ Was wird vorausgesetzt? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Es gibt eine bestimmte Professorin.",
+    "Sie hat früher montags gelehrt.",
+    "Sie lehrt jetzt an keinem Tag mehr.",
+    "Sie lehrt jetzt dienstags."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "mehrfach": true,
+   "erklaerung": "Kennzeichnung („die Professorin“) und Zustandswechsel („aufgehört“) lösen die Voraussetzungen aus."
+  },
+  {
+   "id": "fw1-v92-f06",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "„Nora kochte Tee und setzte sich an den Schreibtisch.“ Welche Aussagen treffen zu? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Nahegelegt wird: erst kochen, dann setzen.",
+    "Der Zusatz „und zwar in dieser Reihenfolge“ bekräftigt das.",
+    "Die Implikatur geht auf die Maxime der Modalität zurück.",
+    "Vertauscht man die Teilsätze, bleibt die nahegelegte Reihenfolge gleich.",
+    "Die Implikatur entsteht durch eine Verletzung der Maxime der Qualität."
+   ],
+   "richtig": [
+    0,
+    1,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "„Der Reihe nach berichten“ gehört zur Modalität. Vertauschen kehrt die Reihenfolge um."
+  },
+  {
+   "id": "fw1-v92-f07",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "A: „Kommt Paul zur Party?“ B: „Er schreibt morgen eine Klausur.“ Was nutzt A, um daraus „eher nicht“ zu schließen?",
+   "antworten": [
+    "Die Annahme, dass B zur Sache antwortet (Maxime der Relation).",
+    "Die Annahme, dass B absichtlich Falsches sagt.",
+    "Die Satzbedeutung allein, denn „nein“ ist darin enthalten.",
+    "Eine Präsupposition, die die Verneinung überlebt."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Scheinbar Abseitiges wird als relevante Antwort gedeutet."
+  },
+  {
+   "id": "fw1-v92-f08",
+   "vl": 92,
+   "stufe": 2,
+   "frage": "„Einige Studierende haben bestanden.“ Welche Implikatur liegt nahe?",
+   "antworten": [
+    "Nicht alle haben bestanden.",
+    "Niemand ist durchgefallen.",
+    "Die meisten haben bestanden.",
+    "Alle haben bestanden."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Quantität: Wer „alle“ wüsste, hätte „alle“ gesagt."
+  },
+  {
+   "id": "fw1-v92-f09",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "Womit lässt sich die Implikatur von „Einige haben bestanden“ streichen?",
+   "antworten": [
+    "„… ja sogar alle.“",
+    "„… und zwar nicht alle.“",
+    "„… das ist wahr.“",
+    "„… einige, wie gesagt.“"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Streichen heißt: ohne Widerspruch zurücknehmen. „und zwar nicht alle“ bekräftigt sie dagegen."
+  },
+  {
+   "id": "fw1-v92-f10",
+   "vl": 92,
+   "stufe": 1,
+   "frage": "Welche gehören zu den Konversationsmaximen von Grice? Kreuzen Sie alle zutreffenden an.",
+   "antworten": [
+    "Quantität",
+    "Qualität",
+    "Relation",
+    "Modalität",
+    "Höflichkeit",
+    "Kompositionalität"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die vier Maximen führen das Kooperationsprinzip aus."
+  },
+  {
+   "id": "fw1-v92-f11",
+   "vl": 92,
+   "stufe": 2,
+   "frage": "Was verlangt die Maxime der Qualität?",
+   "antworten": [
+    "Sage nichts Falsches oder Unbelegtes.",
+    "Sage so viel wie möglich.",
+    "Sprich in wohlgeformten ganzen Sätzen.",
+    "Berichte Ereignisse in ihrer Reihenfolge."
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Qualität betrifft die Wahrheit. Die Reihenfolge gehört zur Modalität."
+  },
+  {
+   "id": "fw1-v92-f12",
+   "vl": 92,
+   "stufe": 3,
+   "frage": "„Es ist kalt hier“, sagt jemand neben dem offenen Fenster und meint: Mach es zu. Welche Ebene ist diese Bitte?",
+   "antworten": [
+    "Sprecherbedeutung",
+    "Satzbedeutung",
+    "Äußerungsbedeutung",
+    "Denotation"
+   ],
+   "richtig": [
+    0
+   ],
+   "mehrfach": false,
+   "erklaerung": "Gesagt ist eine Feststellung über Ort und Zeit, gemeint ist eine Bitte."
+  }
+ ],
+ "karten": [
+  {
+   "id": "fw1-v92-k01",
+   "vl": 92,
+   "vorne": "Was ist **Deixis**?",
+   "hinten": "Ausdrücke, deren Bezug erst aus der Sprechsituation folgt.",
+   "paar": [
+    "Deixis",
+    "Bezug aus der Situation"
+   ]
+  },
+  {
+   "id": "fw1-v92-k02",
+   "vl": 92,
+   "vorne": "Was ist eine **Präsupposition**?",
+   "hinten": "Eine stille Voraussetzung, die auch bei Verneinung bleibt.",
+   "paar": [
+    "Präsupposition",
+    "stille Voraussetzung"
+   ]
+  },
+  {
+   "id": "fw1-v92-k03",
+   "vl": 92,
+   "vorne": "Was ist eine **Implikatur**?",
+   "hinten": "Etwas Mitgemeintes, das nicht gesagt wird.",
+   "paar": [
+    "Implikatur",
+    "Mitgemeintes"
+   ]
+  },
+  {
+   "id": "fw1-v92-k04",
+   "vl": 92,
+   "vorne": "Was besagt das **Kooperationsprinzip**?",
+   "hinten": "Gestalte deinen Beitrag so, wie es dem Gespräch dient.",
+   "paar": [
+    "Kooperationsprinzip",
+    "sinnvoll zum Gespräch beitragen"
+   ]
+  },
+  {
+   "id": "fw1-v92-k05",
+   "vl": 92,
+   "vorne": "Was fordert die Maxime der **Quantität**?",
+   "hinten": "So informativ wie nötig, nicht mehr.",
+   "paar": [
+    "Maxime der Quantität",
+    "so viel Information wie nötig"
+   ]
+  },
+  {
+   "id": "fw1-v92-k06",
+   "vl": 92,
+   "vorne": "Was fordert die Maxime der **Modalität**?",
+   "hinten": "Klar, eindeutig, knapp und geordnet reden.",
+   "paar": [
+    "Maxime der Modalität",
+    "klar und geordnet reden"
+   ]
+  },
+  {
+   "id": "fw1-v92-k07",
+   "vl": 92,
+   "vorne": "Was ist die **Sprecherbedeutung**?",
+   "hinten": "Das, was jemand mit der Äußerung meint.",
+   "paar": [
+    "Sprecherbedeutung",
+    "das Gemeinte"
+   ]
+  }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-v92-a01",
+   "vl": 92,
+   "text": "Deiktische Ausdrücke wie „jetzt“ brauchen die Sprechsituation für ihren Bezug.",
+   "wahr": true,
+   "erklaerung": "Das gilt für Person, Ort und Zeit."
+  },
+  {
+   "id": "fw1-v92-a02",
+   "vl": 92,
+   "text": "„heute“ ist ein Beispiel für Lokaldeixis.",
+   "wahr": false,
+   "erklaerung": "Es ist Temporaldeixis."
+  },
+  {
+   "id": "fw1-v92-a03",
+   "vl": 92,
+   "text": "Die Äußerungsbedeutung klärt, wer wann und wo mit „ich“, „jetzt“ und „hier“ gemeint ist.",
+   "wahr": true,
+   "erklaerung": "Die Satzbedeutung lässt das offen."
+  },
+  {
+   "id": "fw1-v92-a04",
+   "vl": 92,
+   "text": "Eine Präsupposition bleibt meist erhalten, wenn man den Satz verneint.",
+   "wahr": true,
+   "erklaerung": "Darauf beruht der Negationstest."
+  },
+  {
+   "id": "fw1-v92-a05",
+   "vl": 92,
+   "text": "„Er glaubt, dass es schneit“ setzt voraus, dass es schneit.",
+   "wahr": false,
+   "erklaerung": "„glauben“ ist nicht faktiv."
+  },
+  {
+   "id": "fw1-v92-a06",
+   "vl": 92,
+   "text": "„Sie bedauert, dass es schneit“ setzt voraus, dass es schneit.",
+   "wahr": true,
+   "erklaerung": "„bedauern“ ist faktiv."
+  },
+  {
+   "id": "fw1-v92-a07",
+   "vl": 92,
+   "text": "„Ada ist wieder da“ setzt voraus, dass Ada schon einmal da war.",
+   "wahr": true,
+   "erklaerung": "„wieder“ ist ein Auslöser."
+  },
+  {
+   "id": "fw1-v92-a08",
+   "vl": 92,
+   "text": "Eine konversationelle Implikatur lässt sich nicht zurücknehmen, ohne sich zu widersprechen.",
+   "wahr": false,
+   "erklaerung": "Sie ist streichbar."
+  },
+  {
+   "id": "fw1-v92-a09",
+   "vl": 92,
+   "text": "Eine Implikatur kann man bekräftigen, ohne dass es überflüssig wirkt.",
+   "wahr": true,
+   "erklaerung": "Zum Beispiel „und zwar in dieser Reihenfolge“."
+  },
+  {
+   "id": "fw1-v92-a10",
+   "vl": 92,
+   "text": "Die Forderung, der Reihe nach zu berichten, gehört zur Maxime der Modalität.",
+   "wahr": true,
+   "erklaerung": "Daraus entsteht die Lesart „und dann“."
+  },
+  {
+   "id": "fw1-v92-a11",
+   "vl": 92,
+   "text": "Nach dem Kooperationsprinzip nehmen Zuhörende an, dass Beiträge sinnvoll zum Gespräch gemeint sind.",
+   "wahr": true,
+   "erklaerung": "Daraus schließen sie auf Mitgemeintes."
+  },
+  {
+   "id": "fw1-v92-a12",
+   "vl": 92,
+   "text": "Was eine Implikatur mitteilt, steht wörtlich im Satz.",
+   "wahr": false,
+   "erklaerung": "Es wird erschlossen."
+  }
+ ],
+ "reihen": []
+}

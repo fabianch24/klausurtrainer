@@ -86,7 +86,7 @@ function viewBlitz(p) {
         B.folge >= 3 ? h("span", { class: "marker blitz-folge" }, ic("flamme"), B.folge + " in Folge" + (B.folge >= 5 ? " · ×2" : "")) : null,
         h("div", { class: "stapel", style: "gap:0;text-align:right" }, h("span", { class: "label" }, "Bestwert"), h("strong", null, Math.max(B.rekordAlt, B.punkte)))),
       h("div", { class: "blitz-karte" + (B.fb ? (B.fb.richtig ? " war-richtig" : " war-falsch") : ""), "data-k": "blitz-aussage" },
-        h("span", { class: "mini leise" }, "Vorlesung " + d.vl + " · Stimmt das?"), h("p", null, inline(d.text))),
+        h("span", { class: "mini leise" }, vlName(d.vl) + " · Stimmt das?"), h("p", null, inline(d.text))),
       h("div", { class: "blitz-knoepfe" },
         h("button", { class: "blitz-knopf falsch", "data-k": "blitz-falsch", onclick: () => blitzAntwort(false) }, ic("x"), "Falsch", h("small", null, "← oder F")),
         h("button", { class: "blitz-knopf wahr", "data-k": "blitz-wahr", onclick: () => blitzAntwort(true) }, ic("check"), "Wahr", h("small", null, "→ oder W")))),

@@ -197,12 +197,12 @@ function folienNeueKarte(p) {
   }
   if (!neue.length) return null;
   return h("div", { class: fachKlasse(p), "data-k": "folien-neu" }, liste(neue.sort((a, b) => a.nr - b.nr).map(({ m, nr }) =>
-    zeile({ ic: "heft", farbe: "gold", t: (modsVon(p).length > 1 ? m.kurz + " · " : "") + "Vorlesung " + nr, sub: "Neue Folien zum Mitschreiben", k: "folien-neu-" + m.id + "-" + nr, los: () => geh("folien", { pid: p.id, mid: m.id, nr }) }))));
+    zeile({ ic: "heft", farbe: "gold", t: (modsVon(p).length > 1 ? m.kurz + " · " : "") + vlName(nr), sub: "Neue Folien zum Mitschreiben", k: "folien-neu-" + m.id + "-" + nr, los: () => geh("folien", { pid: p.id, mid: m.id, nr }) }))));
 }
 function viewFolien(p, m, nr) {
   const E = (S.einheiten[m.id] || []).find((x) => x.nr === nr), pdf = (E && E.v && E.v.pdf && E.v.pdf.length && E.v.pdf) || folienNeu()[m.id + "|" + nr];
   if (!pdf || !tagSichtbar()) return viewPruefung(p);
   return [zurueck(p.kurz, () => geh("pruefung", { pid: p.id })),
-    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · Vorlesung " + nr + " · Folie für Folie"), h("h1", null, pdf[0].name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, ""))),
+    h("section", { class: "stapel " + fachKlasse(p) }, h("span", { class: "label" }, teilName(m) + " · " + vlName(nr) + " · Folie für Folie"), h("h1", null, pdf[0].name.replace(/^\d+\.\s*Vorlesung\s*[–-]\s*/i, "").replace(/\.pdf$/i, ""))),
     notizLeiste(m.id, nr, "s"), folienBlatt(p, m.id, nr, { pdf })];
 }
