@@ -122,6 +122,46 @@
    "mehrfach": true,
    "erklaerung": "Kritisiert werden zwei Dinge: dass benachteiligte Gruppen fehlen und dass sie abwertend oder stereotyp dargestellt werden.",
    "folie": 6
+  },
+  {
+   "id": "fd1-v10-mc06",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Welche Forderungen oder Bewegungen ordnet die Vorlesung feministischen und interkulturellen Denkerinnen und Denkern zu?",
+   "antworten": [
+    "Literatur von Migrantinnen und Migranten soll gelesen werden.",
+    "Leseflüssigkeit soll standardisiert gemessen werden.",
+    "Rassismus in Literatur und Medien wird kritisiert.",
+    "Literatur von Frauen soll gelesen werden.",
+    "Klassiker sollen wieder allein den Kanon bilden."
+   ],
+   "richtig": [
+    0,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Sie fordern Literatur von Frauen und Migrantinnen und Migranten und kritisieren Stereotype und Rassismus.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-mc07",
+   "vl": 10,
+   "stufe": 2,
+   "frage": "Eine Klasse prüft eine Bücherkiste: Welche Funde passen zur Kritik an der Nicht-Repräsentation nach Schulze?",
+   "antworten": [
+    "In keinem Buch kommt eine arme Familie vor.",
+    "Eine nicht-weiße Figur wird als besonders exotisch beschrieben.",
+    "In keinem Buch hat jemand eine chronische Krankheit.",
+    "Ein Mädchen wird als ängstlich und putzsüchtig gezeigt."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Fehlende Gruppen sind Nicht-Repräsentation; Klischees sind Kritik an der Darstellung.",
+   "folie": 7
   }
  ],
  "aussagen": [
@@ -163,6 +203,86 @@
    "text": "Ein machtkritischer Ansatz kann Kinder befähigen, mit problematischen Texten kritisch umzugehen.",
    "wahr": true,
    "erklaerung": "Die Vorlesung stellt dies neben das Aussortieren und Suchen besserer Beispiele.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v10-za06",
+   "vl": 10,
+   "text": "„Affirmative action“ ordnet die Vorlesung in die Zeit nach dem Kampf um die Aufhebung der Trennung im US-Bildungssystem ein.",
+   "wahr": true,
+   "erklaerung": "Auf die Desegregation folgte „affirmative action“.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za07",
+   "vl": 10,
+   "text": "Die sozialdemokratischen Reformversuche ab 1969 wollten das gegliederte deutsche Bildungssystem stärker nach Leistung trennen.",
+   "wahr": false,
+   "erklaerung": "Sie wollten es integrativer machen.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za08",
+   "vl": 10,
+   "text": "Zum „Klassikersturz“ gehörte laut Vorlesung eine Hinwendung zur Populärkultur und zur kritischen Urteilsbildung.",
+   "wahr": true,
+   "erklaerung": "So die Folie zu den 1968ern.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za09",
+   "vl": 10,
+   "text": "DEI-Maßnahmen werden in der Vorlesung als Teil der Reformpädagogik um 1900 genannt.",
+   "wahr": false,
+   "erklaerung": "Sie gehören ins 21. Jahrhundert, in den Arbeitsmarkt.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za10",
+   "vl": 10,
+   "text": "Die Kulturkritik der 2010er-Jahre ist laut Vorlesung dekonstruktiv und postkolonial geprägt und fordert gerechte Repräsentation.",
+   "wahr": true,
+   "erklaerung": "Stichworte: „wokeness“, „cancel culture“, „critical whiteness“.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v10-za11",
+   "vl": 10,
+   "text": "Zu den oft unsichtbaren Gruppen in der Kinderliteratur zählt die Vorlesung auch neurodivergente Menschen.",
+   "wahr": true,
+   "erklaerung": "Neben Behinderungen und chronischen Krankheiten.",
+   "folie": 7
+  },
+  {
+   "id": "fd1-v10-za12",
+   "vl": 10,
+   "text": "Die Moralisierung von Armut zählt nach Schulze zur Kritik an fehlender Repräsentation, nicht an der Art der Darstellung.",
+   "wahr": false,
+   "erklaerung": "Sie gehört zur Kritik an abwertenden oder stereotypen Darstellungen.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v10-za13",
+   "vl": 10,
+   "text": "Das Intersektionalitäts-Schema der Vorlesung nennt als vierte Kategorie neben race, class und gender die Religion.",
+   "wahr": false,
+   "erklaerung": "Die vierte Kategorie ist body.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v10-za14",
+   "vl": 10,
+   "text": "Bogers Trilemma betrachtet die Vorlesung im Zusammenhang damit, wie kulturelle Teilhabe für alle in vielfältigen Klassen gelingen kann.",
+   "wahr": true,
+   "erklaerung": "Die Folie steht unter „Kulturelle Agency für alle“.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v10-za15",
+   "vl": 10,
+   "text": "Die Vorlesung stellt das Streichen diskriminierender Literatur und die Befähigung zum kritischen Umgang als zwei Ansätze gegenüber.",
+   "wahr": true,
+   "erklaerung": "Die Folie fragt, welcher Weg gewählt werden soll.",
    "folie": 9
   }
  ]

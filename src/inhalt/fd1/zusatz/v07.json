@@ -121,6 +121,45 @@
    "mehrfach": true,
    "erklaerung": "Spinner vermittelt zwischen einer aufklärerischen und einer romantischen Orientierung. Freudenberg setzt gegen das Kompetenzparadigma die Irritationsbereitschaft.",
    "folie": 5
+  },
+  {
+   "id": "fd1-v7-mc06",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Eine Lehrerin fragt nach einem Bilderbuch: „Ist die Geschichte von Mia und ihrem Papa dann auch erfunden? Woran hast du das gemerkt?“ Was trifft nach König zu?",
+   "antworten": [
+    "Sie prüft die extradiegetische Fiktionswahrnehmung.",
+    "Sie prüft die intradiegetische Fiktionswahrnehmung.",
+    "Die Begründung des Kindes gehört zur Diagnose dazu.",
+    "Sie prüft die Leseflüssigkeit."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "mehrfach": true,
+   "erklaerung": "Gefragt wird nach der Geschichte als Ganzes, nicht nach einer Erzählung innerhalb der Geschichte.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-mc07",
+   "vl": 7,
+   "stufe": 2,
+   "frage": "Wie ordnet die Vorlesung die Frage nach den Zielen literarischen Lernens ein?",
+   "antworten": [
+    "Die Ziele ergeben sich aus den IGLU-Kompetenzstufen.",
+    "Zu den Zielen werden passende Texte und Medien gesucht.",
+    "Die Autorinnen und Autoren grenzen sich auch von Lesekompetenz-Modellen ab.",
+    "Die Ziele geben an, worauf Unterrichtsverfahren ausgerichtet sind."
+   ],
+   "richtig": [
+    1,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "So die Kontextualisierung auf Folie 3.",
+   "folie": 3
   }
  ],
  "aussagen": [
@@ -163,6 +202,86 @@
    "wahr": false,
    "erklaerung": "Literarisches Verstehen setzt Vorstellungsbildung voraus.",
    "folie": 6
+  },
+  {
+   "id": "fd1-v7-za06",
+   "vl": 7,
+   "text": "Die Vorlesung begründet explizites literarisches Lernen in der Schule damit, dass die literarische Sozialisation vielen nicht gelingt.",
+   "wahr": true,
+   "erklaerung": "So die Kontextualisierung auf Folie 3.",
+   "folie": 3
+  },
+  {
+   "id": "fd1-v7-za07",
+   "vl": 7,
+   "text": "Die Ziele literarischen Lernens sind laut Vorlesung das, worauf die Verfahren des Literaturunterrichts ausgerichtet sein sollen.",
+   "wahr": true,
+   "erklaerung": "Für sie werden dann passende Gegenstände gesucht.",
+   "folie": 3
+  },
+  {
+   "id": "fd1-v7-za08",
+   "vl": 7,
+   "text": "Die beiden alten Orientierungen, zwischen denen Spinner vermittelt, setzen einerseits auf Aufklärung und Urteilsfähigkeit, andererseits auf die verändernde Kraft der Kunst.",
+   "wahr": true,
+   "erklaerung": "So stehen sie auf der Folie zum disziplinären Diskurs.",
+   "folie": 4
+  },
+  {
+   "id": "fd1-v7-za09",
+   "vl": 7,
+   "text": "Freudenberg versucht nach der Vorlesung, zwischen Kompetenzparadigma und Kunsterfahrung zu vermitteln.",
+   "wahr": false,
+   "erklaerung": "Sie stellt sich eindeutig gegen das Kompetenzparadigma; Brücken will Spinner bauen.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v7-za10",
+   "vl": 7,
+   "text": "Spinners zehn Aspekte sehen Schreiben erst für die Sekundarstufe vor; in der Grundschule geht es um Hören und Sprechen.",
+   "wahr": false,
+   "erklaerung": "Schreiben nach literarischen Mustern ist einer der zehn Aspekte.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-za11",
+   "vl": 7,
+   "text": "Zu Spinners zehn Aspekten gehört, dass literarisches Verstehen Vorstellungsbildung voraussetzt.",
+   "wahr": true,
+   "erklaerung": "So die Liste auf Folie 6.",
+   "folie": 6
+  },
+  {
+   "id": "fd1-v7-za12",
+   "vl": 7,
+   "text": "Bei König zielt die Frage, ob Mias Papa die Geschichte von Prima erfunden hat, auf die paratextuelle Fiktionswahrnehmung.",
+   "wahr": false,
+   "erklaerung": "Sie gehört zur intradiegetischen Fiktionswahrnehmung.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-za13",
+   "vl": 7,
+   "text": "König erhebt beim Fiktionsverstehen das Urteil der Kinder und verzichtet bewusst auf Begründungen.",
+   "wahr": false,
+   "erklaerung": "Zu den Fragen gehört „Woran hast du das gemerkt?“.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-za14",
+   "vl": 7,
+   "text": "Das Verfahren von König ist in der Vorlesung als informelles diagnostisches Verfahren für einen einzelnen Aspekt vorgestellt.",
+   "wahr": true,
+   "erklaerung": "So die Folie zum Fiktionsverstehen.",
+   "folie": 10
+  },
+  {
+   "id": "fd1-v7-za15",
+   "vl": 7,
+   "text": "Freudenberg stützt ihre Forderung nach Stolperkompetenz vor allem auf Lesekompetenzmodelle wie das von Rosebrock und Nix.",
+   "wahr": false,
+   "erklaerung": "Sie knüpft an deviationsästhetische Kunstverständnisse an, etwa Šklovsky und Rosa.",
+   "folie": 12
   }
  ]
 }

@@ -139,6 +139,48 @@
    "mehrfach": true,
    "erklaerung": "Die Gruppe mit Thema vorher erreichte im Schnitt 4,50 von 7 Punkten, ohne Thema 2,29 und mit Thema danach 2,12. Verstehen ist Konstruktion und braucht Vorwissen.",
    "folie": 9
+  },
+  {
+   "id": "fd1-v5-mc06",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Welche Angaben zur Studie von Grissmer und anderen (2023) stimmen?",
+   "antworten": [
+    "Untersucht wurden „Core Knowledge charter schools“ in Colorado.",
+    "Die Studie prüfte ein Training von Lesestrategien.",
+    "An der Schule im Low-Income-Bezirk waren die Zuwächse trotz kleiner Stichprobe signifikant.",
+    "Sie begleitete die Kinder im Längsschnitt über mehrere Jahre."
+   ],
+   "richtig": [
+    0,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Geprüft wurde die „core curriculum“-Instruktion.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-mc07",
+   "vl": 5,
+   "stufe": 2,
+   "frage": "Eine Lehrkraft will einschätzen, warum ein Text schwer ist. Welche Fragen passen zu den Dimensionen nach Sander und Rosebrock?",
+   "antworten": [
+    "Muss man erkennen, wie der Text als Ganzes aufgebaut ist?",
+    "Muss man herausfinden, was mit der Darstellung bezweckt wird?",
+    "Wie viele Kinder haben den Text schon gelesen?",
+    "Passt der Text zu dem, was die Kinder kennen und interessiert?",
+    "Muss man Sätze selbst miteinander verknüpfen?"
+   ],
+   "richtig": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Subjektive Zugänglichkeit, Superstrukturen, lokale Kohärenz und Darstellungsintentionen.",
+   "folie": 20
   }
  ],
  "aussagen": [
@@ -172,6 +214,86 @@
    "text": "Nach Sander und Rosebrock ergibt sich die Schwierigkeit eines Textes vollständig aus seiner sprachlichen Oberfläche.",
    "wahr": false,
    "erklaerung": "Dazu kommen Kohärenz, Superstrukturen, Darstellungsabsichten und subjektive Zugänglichkeit.",
+   "folie": 20
+  },
+  {
+   "id": "fd1-v5-za05",
+   "vl": 5,
+   "text": "Beim Waschtext von Bransford und Johnson sind die einzelnen Sätze sprachlich einfach, das Thema bleibt aber unklar.",
+   "wahr": true,
+   "erklaerung": "Daran zeigt die Vorlesung, dass Verstehen Konstruktion ist.",
+   "folie": 8
+  },
+  {
+   "id": "fd1-v5-za06",
+   "vl": 5,
+   "text": "Die Versuchsgruppe mit dem Thema vor dem Text erreichte im Schnitt mehr als vier von sieben Punkten.",
+   "wahr": true,
+   "erklaerung": "4,50 gegenüber 2,29 ohne Thema und 2,12 mit Thema danach.",
+   "folie": 9
+  },
+  {
+   "id": "fd1-v5-za07",
+   "vl": 5,
+   "text": "Bei PISA 2018 schnitten deutsche Schülerinnen und Schüler beim Strategiewissen schwach, beim Textverstehen aber sehr gut ab.",
+   "wahr": false,
+   "erklaerung": "Es war umgekehrt: Spitze beim Strategiewissen, nur Durchschnitt beim Verstehen.",
+   "folie": 13
+  },
+  {
+   "id": "fd1-v5-za08",
+   "vl": 5,
+   "text": "Wenn Strategievermittlung nur deklaratives Wissen hinterlässt, kann das laut Vorlesung daran liegen, dass Auswahl und Zusammenspiel der Strategien nicht spontan gelingen.",
+   "wahr": true,
+   "erklaerung": "Deshalb braucht es Lernen an Vorbildern.",
+   "folie": 15
+  },
+  {
+   "id": "fd1-v5-za09",
+   "vl": 5,
+   "text": "Willingham und Lovette meinen, dass Strategietrainings bestenfalls fehlendes Wissen über das Thema ersetzen.",
+   "wahr": false,
+   "erklaerung": "Sie können bestenfalls bewusst machen, dass Verstehen aktive Konstruktion ist.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-za10",
+   "vl": 5,
+   "text": "Aus der Position von Willingham und Lovette leitet die Vorlesung ab, Wissen gezielt, kumulativ und vernetzt zu vermitteln.",
+   "wahr": true,
+   "erklaerung": "Das ist die Idee des „Core Curriculum“.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v5-za11",
+   "vl": 5,
+   "text": "In der Studie von Grissmer und anderen wurde die Interventionsgruppe mit ausgelosten Kindern ohne Schulplatz aus denselben Klassen verglichen.",
+   "wahr": false,
+   "erklaerung": "Verglichen wurde mit dem Durchschnitt in bundesstaatsweiten Lesetests.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-za12",
+   "vl": 5,
+   "text": "Die meisten der von Grissmer und anderen untersuchten Schulen lagen in Bezirken mit niedrigem Einkommen.",
+   "wahr": false,
+   "erklaerung": "8 der 9 lagen in Bezirken mit mittlerem oder hohem Einkommen.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-za13",
+   "vl": 5,
+   "text": "Die Interventionsgruppe bei Grissmer und anderen lag im Landesvergleich 16 Prozentpunkte höher.",
+   "wahr": true,
+   "erklaerung": "So die Folie zu den Befunden.",
+   "folie": 17
+  },
+  {
+   "id": "fd1-v5-za14",
+   "vl": 5,
+   "text": "Die Anforderung, Darstellungsintentionen zu interpretieren, ist bei Sander und Rosebrock eine Dimension der Textschwierigkeit.",
+   "wahr": true,
+   "erklaerung": "Sie ist eine der sechs Dimensionen.",
    "folie": 20
   }
  ]

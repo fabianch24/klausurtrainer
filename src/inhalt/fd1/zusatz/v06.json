@@ -120,6 +120,49 @@
    "mehrfach": true,
    "erklaerung": "Stille Lesezeiten: dreimal pro Woche 20 Minuten über ein Halbjahr, eigene Buchwahl, minimale Kontrolle. Lesen mit Tutor sind Lautlesetandems, Quizfragen gehören zu Antolin.",
    "folie": 32
+  },
+  {
+   "id": "fd1-v6-mc06",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Größen stehen im Erwartungs-Wert-Modell auf der Seite der Erwartung oder der Überzeugungen über sich selbst?",
+   "antworten": [
+    "lesebezogene Selbstwirksamkeit",
+    "Lesemenge",
+    "subjektive Wahrscheinlichkeit, einen Text verstehen zu können",
+    "lesebezogenes Selbstkonzept",
+    "Büchertürme"
+   ],
+   "richtig": [
+    0,
+    2,
+    3
+   ],
+   "mehrfach": true,
+   "erklaerung": "Selbstkonzept, Selbstwirksamkeit und Erwartung beschreiben, was das Kind sich zutraut.",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-mc07",
+   "vl": 6,
+   "stufe": 2,
+   "frage": "Welche Typen nennt die Typologie des Leseverhaltens im SSR nach Kelley und Claussen-Grace?",
+   "antworten": [
+    "Bücherwürmer",
+    "Möchtegern-Leser",
+    "Als-ob-Leser",
+    "Lesedetektive",
+    "Überforderte Leser"
+   ],
+   "richtig": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "mehrfach": true,
+   "erklaerung": "Die Typologie beschreibt, wie Kinder die stille Lesezeit tatsächlich nutzen.",
+   "folie": 34
   }
  ],
  "aussagen": [
@@ -162,6 +205,94 @@
    "wahr": true,
    "erklaerung": "Er führt Begeisterung als Gewohnheit einer Schicht vor, der sie nicht angehören.",
    "folie": 22
+  },
+  {
+   "id": "fd1-v6-za06",
+   "vl": 6,
+   "text": "Zur Geschichte der Lesesozialisationsforschung gehören laut Gliederung der Folie Lesealter-Modelle und der Einfluss kritischer Soziologie.",
+   "wahr": true,
+   "erklaerung": "Dazu kommen quantitative und qualitative Verfahren der modernen Forschung.",
+   "folie": 5
+  },
+  {
+   "id": "fd1-v6-za07",
+   "vl": 6,
+   "text": "Bourdieu unterscheidet neben ökonomischem, sozialem und kulturellem auch symbolisches Kapital.",
+   "wahr": true,
+   "erklaerung": "Das sind die vier Kapitalien.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-za08",
+   "vl": 6,
+   "text": "Forschungen zum „hidden curriculum“ zeigen laut Vorlesung, dass der Literaturunterricht Unterschiede der Herkunft von selbst ausgleicht.",
+   "wahr": false,
+   "erklaerung": "Genannt sind Selektions- und Abwertungserfahrungen und relativ ohnmächtige Abwehrstrategien.",
+   "folie": 14
+  },
+  {
+   "id": "fd1-v6-za09",
+   "vl": 6,
+   "text": "Weiblicher und männlicher Mediengebrauch gelten nach Groeben und Hurrelmann als kulturelle Konstruktionen, die sich historisch wandeln können.",
+   "wahr": true,
+   "erklaerung": "So die Folie zu Geschlecht und Lesesozialisation.",
+   "folie": 16
+  },
+  {
+   "id": "fd1-v6-za10",
+   "vl": 6,
+   "text": "Das grundsätzliche Problem leseanimierender Verfahren sieht die Vorlesung in einem naiven Verständnis von Lesemotivation.",
+   "wahr": true,
+   "erklaerung": "So die Folie zu Leseanimation und Motivation.",
+   "folie": 22
+  },
+  {
+   "id": "fd1-v6-za11",
+   "vl": 6,
+   "text": "Im Erwartungs-Wert-Modell beeinflusst die soziale Umwelt das Leseverhalten unmittelbar, ohne subjektive Verarbeitung.",
+   "wahr": false,
+   "erklaerung": "Zwischen Umwelt und Motivation liegt die subjektive Verarbeitung.",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-za12",
+   "vl": 6,
+   "text": "Sozialer Vergleich, Anerkennung und Noten zählen im Erwartungs-Wert-Modell zur intrinsischen Lesemotivation.",
+   "wahr": false,
+   "erklaerung": "Sie gehören zur extrinsischen Lesemotivation.",
+   "folie": 24
+  },
+  {
+   "id": "fd1-v6-za13",
+   "vl": 6,
+   "text": "Im Erwartungs-Wert-Modell gehört zu den Werten auch, welche Kosten das Lesen für ein Kind hat.",
+   "wahr": true,
+   "erklaerung": "Neben Vergnügen, Wichtigkeit und Nützlichkeit stehen die Kosten.",
+   "folie": 27
+  },
+  {
+   "id": "fd1-v6-za14",
+   "vl": 6,
+   "text": "Stille Lesezeiten nach dem SSR-Prinzip arbeiten mit Texten, die die Lehrkraft vorgibt und eng kontrolliert.",
+   "wahr": false,
+   "erklaerung": "Die Kinder wählen ihr Buch selbst, die Kontrolle ist minimal.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v6-za15",
+   "vl": 6,
+   "text": "Die in der Vorlesung beschriebenen stillen Lesezeiten finden dreimal pro Woche je 20 Minuten über ein Halbjahr statt.",
+   "wahr": true,
+   "erklaerung": "So die Folie zu SSR.",
+   "folie": 32
+  },
+  {
+   "id": "fd1-v6-za16",
+   "vl": 6,
+   "text": "Laut Meier (2019) stieg die intrinsische Lesemotivation durch Antolin bei den meisten Kindern, bei wenigen sank sie.",
+   "wahr": false,
+   "erklaerung": "Bei 60 Prozent änderte sich nichts, je 20 Prozent stiegen oder sanken.",
+   "folie": 31
   }
  ]
 }
