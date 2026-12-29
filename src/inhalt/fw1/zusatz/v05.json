@@ -85,5 +85,151 @@
    "erklaerung": "Die beiden letzten Beispiele zeigen das Gegenteil: eigene Gesetze der Schrift (Autonomie).",
    "folie": 14
   }
+ ],
+ "aussagen": [
+  {
+   "id": "fw1-v5-za01",
+   "vl": 5,
+   "text": "Auch <ch> und <sch> werden nach kurzem Vokal verdoppelt geschrieben.",
+   "wahr": false,
+   "erklaerung": "Sie gehören zu den Ausnahmen der Schärfungsschreibung, ebenso <h>.",
+   "folie": 35
+  },
+  {
+   "id": "fw1-v5-za02",
+   "vl": 5,
+   "text": "Die Dependenzhypothese besagt, dass die Lautsprache von der Schrift abhängt.",
+   "wahr": false,
+   "erklaerung": "Es ist umgekehrt: Die Schrift gilt als sekundäres System, das auf der Lautsprache basiert.",
+   "folie": 14
+  },
+  {
+   "id": "fw1-v5-za03",
+   "vl": 5,
+   "text": "Jede Sprachgemeinschaft verfügt über eine eigene Schrift.",
+   "wahr": false,
+   "erklaerung": "Viele Sprachgemeinschaften haben keine eigene Schrift.",
+   "folie": 14
+  },
+  {
+   "id": "fw1-v5-za04",
+   "vl": 5,
+   "text": "Die Großschreibung von Nomen ist ein Beispiel dafür, dass die Schrift eigene Gesetzmäßigkeiten entwickelt.",
+   "wahr": true,
+   "erklaerung": "Die Folie nennt sie als Beispiel für die Autonomie der Graphematik.",
+   "folie": 15
+  },
+  {
+   "id": "fw1-v5-za05",
+   "vl": 5,
+   "text": "Logogramme bilden die Lautung eines Wortes ab.",
+   "wahr": false,
+   "erklaerung": "Logogramme stehen für Konzepte und haben keinen Bezug zur Lautebene. Das leisten Phonogramme.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v5-za06",
+   "vl": 5,
+   "text": "Auch die deutsche Schrift nutzt ergänzend Logogramme wie „&“ und „@“.",
+   "wahr": true,
+   "erklaerung": "Solche Zeichen stehen für Konzepte, nicht für Laute.",
+   "folie": 19
+  },
+  {
+   "id": "fw1-v5-za07",
+   "vl": 5,
+   "text": "Türkisch und Finnisch gelten als Beispiele für flache Schriftsysteme.",
+   "wahr": true,
+   "erklaerung": "In flachen Systemen ist der Bezug zwischen Laut und Buchstabe sehr eng.",
+   "folie": 23
+  },
+  {
+   "id": "fw1-v5-za08",
+   "vl": 5,
+   "text": "Ein Schriftsystem, das heute als tief gilt, war früher ein flaches System.",
+   "wahr": true,
+   "erklaerung": "Die Schrift bleibt normiert, während sich die Lautung weiter wandelt.",
+   "folie": 24
+  },
+  {
+   "id": "fw1-v5-za09",
+   "vl": 5,
+   "text": "Minimalpaare wie <kippen> und <wippen> dienen dazu, Grapheme nachzuweisen.",
+   "wahr": true,
+   "erklaerung": "Wie in der Lautsprache zeigt der Austausch einer Einheit, dass sich die Bedeutung ändert.",
+   "folie": 28
+  },
+  {
+   "id": "fw1-v5-za10",
+   "vl": 5,
+   "text": "Großbuchstaben müssen im Grapheminventar alle als eigene Grapheme aufgelistet werden.",
+   "wahr": false,
+   "erklaerung": "Sie sind vorhersagbare Allographen der Kleinbuchstaben und werden nicht extra gelistet.",
+   "folie": 31
+  },
+  {
+   "id": "fw1-v5-za11",
+   "vl": 5,
+   "text": "<c> und <y> kommen im Deutschen nur in heimischen Erbwörtern vor.",
+   "wahr": false,
+   "erklaerung": "Beide stehen nur in Fremdwörtern.",
+   "folie": 32
+  },
+  {
+   "id": "fw1-v5-za12",
+   "vl": 5,
+   "text": "Statt <kk> schreibt man im Deutschen in der Regel <ck>.",
+   "wahr": true,
+   "erklaerung": "<ck> ersetzt die Verdoppelung von <k>, entsprechend <tz> für <zz>.",
+   "folie": 35
+  },
+  {
+   "id": "fw1-v5-za13",
+   "vl": 5,
+   "text": "Folgt im quantitätsbasierten Ansatz auf den betonten Vokal nur ein Konsonant, wird der Vokal kurz gesprochen.",
+   "wahr": false,
+   "erklaerung": "Dann wird er in der Regel lang gesprochen. Kurz ist er bei mehreren Konsonanten oder Doppelkonsonanz.",
+   "folie": 36
+  },
+  {
+   "id": "fw1-v5-za14",
+   "vl": 5,
+   "text": "Im silbenbasierten Ansatz markiert die Doppelkonsonanz einen ambisilbischen Konsonanten.",
+   "wahr": true,
+   "erklaerung": "Er gehört zu zwei Silben, wie das [p] in „Kippe“.",
+   "folie": 37
+  },
+  {
+   "id": "fw1-v5-za15",
+   "vl": 5,
+   "text": "Das phonographische Prinzip verlangt, dass verwandte Wörter möglichst ähnlich geschrieben werden.",
+   "wahr": false,
+   "erklaerung": "Das ist das morphologische Prinzip. Das phonographische zielt darauf, dass die Schrift die Lautung anzeigt.",
+   "folie": 41
+  },
+  {
+   "id": "fw1-v5-za16",
+   "vl": 5,
+   "text": "Dass man „Kind“ trotz der Aussprache [kɪnt] mit <d> schreibt, sichert die Schemakonstanz.",
+   "wahr": true,
+   "erklaerung": "Das morphologische Prinzip schreibt „Kind“ wie in „Kinder“.",
+   "folie": 43
+  },
+  {
+   "id": "fw1-v5-za17",
+   "vl": 5,
+   "text": "Entlehnte Wörter behalten in jedem Fall die Schreibung der Ausgangssprache.",
+   "wahr": false,
+   "erklaerung": "Manche werden völlig angepasst, etwa „Keks“ aus englisch „cakes“.",
+   "folie": 44
+  },
+  {
+   "id": "fw1-v5-za18",
+   "vl": 5,
+   "text": "Die Großschreibung der Anrede „Sie“ wird dem pragmatischen Prinzip zugeordnet.",
+   "wahr": true,
+   "erklaerung": "Anredepronomen werden aus pragmatischen Gründen großgeschrieben.",
+   "folie": 46
+  }
  ]
 }
