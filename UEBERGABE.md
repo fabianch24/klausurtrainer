@@ -18,6 +18,7 @@ Fabians Lern-App fürs Lehramtsstudium. Website https://prufungstrainer.netlify.
 - Puffer vor der Klausur: 4 Tage Standard, im Plan wählbar (2/4/7).
 
 ## Stand
+- 7.65 (30.12.): Lernstart ab 1.1. durchgespielt (erster Tag und Tageswechsel, Lernplan Tag für Tag bis 17.02., alle Seiten Handy/Tablet/PC, Zufallsklicks; nicht wiederholen). Plan geht bei täglichem Folgen auf; ab etwa 8.2. zeigt er „Es wird knapp“ (viel zu wiederholen, so gewollt). Einzige Änderung: „Heute“ zeigt „Lektionen geschafft“. Probeklausur Literaturdidaktik mit 42 Aufgaben ist laut Altklausur nicht länger als die echte (dort mindestens 13 Themenblöcke auf 8 Seiten), nichts geändert.
 - 7.64 (30.12.): Neue Vorlesungen kommen von selbst in die Probeklausur (`klausur_anpassen` in src/daten.py, Test tests/klausur_test.py); echte Semantik/Pragmatik lösen „Vorab“ ab (Titel oder Dateiname). Nichts von Hand eintragen. Nach der ersten Januar-Vorlesung nur nachsehen, ob sie in der Probeklausur steht; fehlt Vorab nicht, Titel prüfen. Prüfungen dürfen keine feste Zahl an Vorlesungen voraussetzen, sonst verwirft die Automatik neue Vorlesungen.
 - 7.63 (30.12.): Aufgaben aus 7.60–7.62 unabhängig gegengelesen (nicht wiederholen).
 - 7.62 (29.12.): Sprachwissenschaft V5 +18 Aussagen; aus V1–9 bis zur 8. Probeklausur ohne Wiederholung (nicht wiederholen). Wiederholt wird ab der 4. nur der Teil Semantik/Pragmatik (vorab). Januar: die echten Vorlesungen dazu brauchen zusammen etwa 18 Mehrfachfragen, 6 Einfachfragen und 24 Aussagen für 6 Probeklausuren.
