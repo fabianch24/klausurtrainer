@@ -114,7 +114,7 @@ function heuteListe(plan, aktiv) {
     h("span", { class: "heute-kopf" }, alles ? "Heute alles geschafft" : "Heute"),
     alles ? null : knappHinweis(),
     plan.map((x) => {
-      const teile = [x.soll ? (x.hat >= x.soll ? null : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.wdh.hat < x.wdh.soll ? x.wdh.hat + " von " + x.wdh.soll + " wiederholt" : null].filter(Boolean);
+      const teile = [x.soll ? (x.hat >= x.soll ? (x.wdh.hat < x.wdh.soll ? "Lektionen geschafft" : null) : x.hat + " von " + x.soll + (x.soll === 1 ? " Lektion" : " Lektionen")) : null, x.wdh.hat < x.wdh.soll ? x.wdh.hat + " von " + x.wdh.soll + " wiederholt" : null].filter(Boolean);
       const text = teile.length ? teile.join(" · ") : x.k.phase === "endspurt" ? "Probeklausur" : "geschafft";
       return h("button", { type: "button", class: "heute-zeile" + (x.fertig ? " fertig" : ""), "data-k": "heute-" + x.p.id, "aria-pressed": x.p.id === aktiv.id ? "true" : "false", onclick: () => heuteWaehlen(x.p.id, plan) },
         h("span", { class: "heute-haken", "aria-hidden": "true" }, x.fertig ? ic("check") : null),
