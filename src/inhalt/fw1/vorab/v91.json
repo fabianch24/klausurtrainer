@@ -5,7 +5,7 @@
   "datum": "11./13. und 18./20.01.2027",
   "vorab": true
  },
- "recap": "**Vorbereitung ohne Folien:** Die Vorlesung kommt erst im Januar und kann Begriffe anders fassen. Grundlage sind die Altklausur 2025 und übliches Einführungswissen.\n\n### Klausurrelevant: Das musst du können\n- **Lexikalische** und **strukturelle Mehrdeutigkeit** unterscheiden.\n- **Sinnrelationen** erkennen: Synonymie, Antonymie, Hyponymie, Kohyponymie.\n- **Polysemie** und **Homonymie** unterscheiden.\n- **Denotation** und **Konnotation** trennen.\n\n### Bedeutung und Semantik\nDie **Semantik** untersucht die Bedeutung von Wörtern und Sätzen, unabhängig von der einzelnen Situation. Was jemand in einer Situation damit meint, untersucht die Pragmatik.\n- **Denotation**: die Grundbedeutung, also worauf sich ein Ausdruck beziehen kann. *Pferd* und *Gaul* bezeichnen dieselben Tiere.\n- **Konnotation**: die mitschwingende Wertung oder Färbung. *Gaul* ist abwertend, *Pferd* ist neutral.\n- **Kompositionalität**: Die Satzbedeutung ergibt sich aus den Bedeutungen der Teile und der Art, wie sie verbunden sind (Frege-Prinzip).\n\n### Mehrdeutigkeit (Ambiguität)\n:::vergleich Zwei Arten von Mehrdeutigkeit\n# Lexikalisch\n- ein **Wort** hat mehrere Bedeutungen\n- *Er sitzt auf der Bank.* (Möbel oder Geldhaus)\n- Umstellen hilft nicht\n# Strukturell\n- der **Satzbau** erlaubt mehrere Gliederungen\n- *Tim beobachtet den Mann mit der Kamera.*\n- Umstellen kann eindeutig machen\n:::\n- Im Beispiel kann *mit der Kamera* **Attribut** zu *Mann* sein (er hat die Kamera) oder **adverbiale Bestimmung** zu *beobachten* (Tim benutzt sie).\n- **Umstellprobe**: *Mit der Kamera beobachtet Tim den Mann.* Allein im Vorfeld ist die Wortgruppe ein eigenes Satzglied, also adverbial. *Den Mann mit der Kamera beobachtet Tim.* Nun ist sie Attribut.\n- Auch wenn *den Mann* allein im Vorfeld steht (*Den Mann beobachtet Tim mit der Kamera*), ist die Wortgruppe nicht mehr Teil davon.\n\n### Sinnrelationen\n| Relation | Bedeutung | Beispiel |\n|---|---|---|\n| **Synonymie** | (fast) gleiche Bedeutung | Samstag, Sonnabend |\n| **Antonymie** | gegensätzliche Bedeutung | heiß, kalt |\n| **Hyponymie** | Unterbegriff zu Oberbegriff | Rose ist Hyponym zu Blume |\n| **Hyperonymie** | Oberbegriff | Blume zu Rose |\n| **Kohyponymie** | Unterbegriffe desselben Oberbegriffs | Sofa, Schrank (Möbel) |\n| **Meronymie** | Teil und Ganzes | Rad, Fahrrad |\n- Gegensätze gibt es in Arten: **komplementär** (*tot* oder *lebendig*, nichts dazwischen), **graduierbar** (*groß*, *klein*, mit Zwischenstufen), **konvers** (*kaufen*, *verkaufen*, derselbe Vorgang aus zwei Blickwinkeln).\n\n### Polysemie und Homonymie\n:::vergleich Ein Ausdruck, mehrere Bedeutungen\n# Polysemie\n- **ein** Wort mit verwandten Bedeutungen\n- *Universität*: Gebäude, Einrichtung, Menschen\n- systematisch: ebenso *Kirche*, *Museum*\n# Homonymie\n- **zwei** Wörter mit gleicher Form\n- Bedeutungen ohne erkennbaren Zusammenhang\n- *Kiefer*: Baum oder Knochen\n:::",
+ "recap": "**Vorbereitung ohne Folien:** Die Vorlesung kommt erst im Januar und kann Begriffe anders fassen. Grundlage sind die Altklausur 2025 und übliches Einführungswissen.\n\n### Klausurrelevant: Das musst du können\n- **Lexikalische** und **strukturelle Mehrdeutigkeit** unterscheiden.\n- **Sinnrelationen** erkennen: Synonymie, Antonymie, Hyponymie, Kohyponymie.\n- **Polysemie** und **Homonymie** unterscheiden.\n- **Denotation** und **Konnotation** trennen.\n\n### Bedeutung und Semantik\nDie **Semantik** untersucht die Bedeutung von Wörtern und Sätzen, unabhängig von der einzelnen Situation. Was jemand in einer Situation damit meint, untersucht die Pragmatik.\n- **Denotation**: die Grundbedeutung, also worauf sich ein Ausdruck beziehen kann. *Pferd* und *Gaul* bezeichnen dieselben Tiere.\n- **Konnotation**: die mitschwingende Wertung oder Färbung. *Gaul* ist abwertend, *Pferd* ist neutral.\n- **Kompositionalität**: Die Satzbedeutung ergibt sich aus den Bedeutungen der Teile und der Art, wie sie verbunden sind (Frege-Prinzip).\n\n### Mehrdeutigkeit (Ambiguität)\n:::vergleich Zwei Arten von Mehrdeutigkeit\n# Lexikalisch\n- ein **Wort** hat mehrere Bedeutungen\n- *Er sitzt auf der Bank.* (Möbel oder Geldhaus)\n- Umstellen hilft nicht\n# Strukturell\n- der **Satzbau** erlaubt mehrere Gliederungen\n- *Tim beobachtet den Mann mit der Kamera.*\n- Umstellen kann eindeutig machen\n:::\n- Im Beispiel kann *mit der Kamera* **Attribut** zu *Mann* sein (er hat die Kamera) oder **adverbiale Bestimmung** zu *beobachten* (Tim benutzt sie).\n- **Umstellprobe**: *Mit der Kamera beobachtet Tim den Mann.* Allein im Vorfeld ist die Wortgruppe ein eigenes Satzglied, also adverbial. *Den Mann mit der Kamera beobachtet Tim.* Nun ist sie Attribut.\n- Steht *den Mann* ohne die Wortgruppe im Vorfeld (*Den Mann beobachtet Tim mit der Kamera*), gehört *mit der Kamera* nicht zu *Mann*: adverbiale Bestimmung.\n\n### Sinnrelationen\n| Relation | Bedeutung | Beispiel |\n|---|---|---|\n| **Synonymie** | (fast) gleiche Bedeutung | Samstag, Sonnabend |\n| **Antonymie** | gegensätzliche Bedeutung | heiß, kalt |\n| **Hyponymie** | Unterbegriff zu Oberbegriff | Rose ist Hyponym zu Blume |\n| **Hyperonymie** | Oberbegriff | Blume zu Rose |\n| **Kohyponymie** | Unterbegriffe desselben Oberbegriffs | Sofa, Schrank (Möbel) |\n| **Meronymie** | Teil und Ganzes | Rad, Fahrrad |\n- Gegensätze gibt es in Arten: **komplementär** (*tot* oder *lebendig*, nichts dazwischen), **graduierbar** (*groß*, *klein*, mit Zwischenstufen), **konvers** (*kaufen*, *verkaufen*, derselbe Vorgang aus zwei Blickwinkeln).\n\n### Polysemie und Homonymie\n:::vergleich Ein Ausdruck, mehrere Bedeutungen\n# Polysemie\n- **ein** Wort mit verwandten Bedeutungen\n- *Universität*: Gebäude, Einrichtung, Menschen\n- systematisch: ebenso *Kirche*, *Museum*\n# Homonymie\n- **zwei** Wörter mit gleicher Form\n- Bedeutungen ohne erkennbaren Zusammenhang\n- *Kiefer*: Baum oder Knochen\n:::",
  "einfach": [
   {
    "titel": "Bedeutung und Semantik",
@@ -163,7 +163,7 @@
     "Gabel, Löffel (Besteck)",
     "Amsel, Meise (Vogel)",
     "Geige, Cello (Streichinstrument)",
-    "Finger, Hand (Körperteil und Ganzes)",
+    "Rad, Fahrrad (Fahrzeug)",
     "Blume, Tulpe (Pflanze)"
    ],
    "richtig": [
@@ -172,7 +172,7 @@
     2
    ],
    "mehrfach": true,
-   "erklaerung": "Kohyponyme liegen auf derselben Stufe unter einem gemeinsamen Oberbegriff. „Finger“ ist Teil der Hand, „Tulpe“ ist Unterbegriff von „Blume“."
+   "erklaerung": "Kohyponyme liegen auf derselben Stufe unter einem gemeinsamen Oberbegriff. Das „Rad“ ist nur ein Teil des Fahrrads, „Tulpe“ ist Unterbegriff von „Blume“."
   },
   {
    "id": "fw1-v91-f07",
@@ -217,7 +217,7 @@
     "Chefin von – Angestellte von",
     "tot – lebendig",
     "laut – leise",
-    "Stuhl – Sessel"
+    "Küchenstuhl – Schreibtischstuhl"
    ],
    "richtig": [
     0
