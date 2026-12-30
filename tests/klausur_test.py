@@ -1,4 +1,4 @@
-# Probeklausur passt sich an neue Vorlesungen an (ab 7.63). Aufruf: python3 tests/klausur_test.py
+# Probeklausur passt sich an neue Vorlesungen an (ab 7.64). Aufruf: python3 tests/klausur_test.py
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 import daten

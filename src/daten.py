@@ -115,7 +115,7 @@ def vorlesung_zu(woerter, vorlesungen):
 
 
 def klausur_anpassen(p, module):
-    """Probeklausur an die vorhandenen Vorlesungen anpassen (ab 7.63), damit neue ohne Handarbeit dazukommen."""
+    """Probeklausur an die vorhandenen Vorlesungen anpassen (ab 7.64), damit neue ohne Handarbeit dazukommen."""
     k = dict(p.get("klausur") or {})
     if "abschnitte" not in k:
         return p  # BW-A zieht aus dem ganzen Modul
@@ -179,7 +179,7 @@ def modul(kz):
     for pfad in sorted(glob.glob(os.path.join(ordner, "vorab", "v[0-9][0-9].json"))) if "--liste" not in sys.argv else []:
         j = json.load(open(pfad, encoding="utf-8"))
         nr = j["meta"]["nr"]
-        # Gibt es die echte Vorlesung zum Thema, entfällt die Vorbereitung samt Zusätzen (ab 7.63). Der Lernstand dazu bleibt gespeichert.
+        # Gibt es die echte Vorlesung zum Thema, entfällt die Vorbereitung samt Zusätzen (ab 7.64). Der Lernstand dazu bleibt gespeichert.
         if vorlesung_zu(THEMA.findall(j["meta"]["titel"]), vls.values()):
             continue
         vls[nr] = {**j["meta"], "recap": j["recap"], "einfach": j.get("einfach", [])}
