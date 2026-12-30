@@ -85,7 +85,9 @@ const ok = (b, text) => { console.log((b ? 'ok   ' : 'FEHLT') + ' ' + text); if 
   await p.evaluate(() => { window.__kt.S.lektion = null; window.__kt.S.ergebnis = null; window.__kt.S.klausur = null; window.__kt.geh('test', { pid: 'fd1' }); });
   await p.waitForSelector('[data-k="test-druck"]'); await p.click('[data-k="test-druck"]'); await p.waitForSelector('[data-k="druck"]');
   const dr = await p.evaluate(() => ({ n: document.querySelectorAll('.druck-aufgabe').length, l: document.querySelectorAll('.druck-schluessel li').length, box: document.querySelectorAll('.druck-box').length }));
-  ok(dr.n === 30 && dr.l === 30 && dr.box >= 40, 'Druckbogen mit 30 Aufgaben, Kästchen und Lösungsschlüssel (' + JSON.stringify(dr) + ')');
+  // 3 Aufgaben je Vorlesung: kommen neue Vorlesungen dazu, wächst die Probeklausur mit
+  const soll = await p.evaluate(() => window.__kt.S.index.pruefungen.find((x) => x.id === 'fd1').klausur.abschnitte.reduce((a, t) => a + t.fragen + t.gruppen, 0));
+  ok(soll >= 30 && dr.n === soll && dr.l === soll && dr.box >= 40, 'Druckbogen mit ' + soll + ' Aufgaben, Kästchen und Lösungsschlüssel (' + JSON.stringify(dr) + ')');
   const ue3 = (await p.evaluate(ueberlauf, '#app')).filter((x) => !/himmel/.test(x)); ok(!ue3.length, 'Druckbogen ohne Überlauf' + (ue3.length ? ': ' + ue3.slice(0, 2).join(' | ') : ''));
   const ersteFrage = await p.evaluate(() => document.querySelector('.druck-frage').textContent);
   await p.evaluate(() => window.__kt.render());
