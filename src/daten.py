@@ -104,6 +104,41 @@ def ausschreiben(x):
     return x
 
 
+# Themen, die es vorab gibt (src/inhalt/fw1/vorab). Eine echte Vorlesung erkennt man am Titel oder Dateinamen.
+THEMA = re.compile(r"Semantik|Pragmatik")
+
+
+def vorlesung_zu(woerter, vorlesungen):
+    """Nummern der echten Vorlesungen, in deren Titel oder Dateinamen eines der Wörter steht."""
+    muster = "|".join(woerter)
+    return [v["nr"] for v in vorlesungen if muster and not v.get("vorab") and re.search(muster, v["titel"] + " " + os.path.basename(v.get("datei", "")), re.I)]
+
+
+def klausur_anpassen(p, module):
+    """Probeklausur an die vorhandenen Vorlesungen anpassen (ab 7.64), damit neue ohne Handarbeit dazukommen."""
+    k = dict(p.get("klausur") or {})
+    if "abschnitte" not in k:
+        return p  # BW-A zieht aus dem ganzen Modul
+    vls = {m["id"]: m["vorlesungen"] for m in module}
+    abschnitte = [dict(a) for a in k["abschnitte"]]
+    vorab = []
+    for a in abschnitte:
+        dazu = a.pop("dazu", None)
+        if dazu and a["modul"] in vls:
+            da = {v["nr"] for v in vls[a["modul"]]}
+            a["vl"] = sorted({n for n in a["vl"] if n in da} | set(vorlesung_zu([dazu], vls[a["modul"]])))
+            vorab = [v["titel"].replace(" (vorab)", "") for v in vls[a["modul"]] if v["nr"] in a["vl"] and v.get("vorab")]
+    jede = k.pop("jede_weitere", None)  # Literaturdidaktik: jede weitere Vorlesung bekommt ihren eigenen Abschnitt
+    if jede and jede["modul"] in vls:
+        belegt = {n for a in abschnitte if a["modul"] == jede["modul"] for n in a["vl"]}
+        abschnitte += [{**jede, "vl": [v["nr"]]} for v in vls[jede["modul"]] if v["nr"] not in belegt and not v.get("vorab")]
+    aufgaben = sum(a["fragen"] + a["gruppen"] for a in abschnitte)
+    hinweise = [h.replace("{aufgaben}", str(aufgaben)) for h in k.get("hinweise", [])]
+    if vorab:
+        hinweise.insert(1, " und ".join(vorab) + (" ist eine Vorbereitung" if len(vorab) == 1 else " sind eine Vorbereitung") + " ohne Folien: Die Vorlesungen kommen erst im Januar.")
+    return {**p, "klausur": {**k, "abschnitte": abschnitte, "hinweise": hinweise}}
+
+
 def modul(kz):
     ordner = os.path.join(HIER, "inhalt", kz)
     if not os.path.exists(os.path.join(ordner, "modul.py")):
@@ -144,6 +179,9 @@ def modul(kz):
     for pfad in sorted(glob.glob(os.path.join(ordner, "vorab", "v[0-9][0-9].json"))) if "--liste" not in sys.argv else []:
         j = json.load(open(pfad, encoding="utf-8"))
         nr = j["meta"]["nr"]
+        # Gibt es die echte Vorlesung zum Thema, entfällt die Vorbereitung samt Zusätzen (ab 7.64). Der Lernstand dazu bleibt gespeichert.
+        if vorlesung_zu(THEMA.findall(j["meta"]["titel"]), vls.values()):
+            continue
         vls[nr] = {**j["meta"], "recap": j["recap"], "einfach": j.get("einfach", [])}
         for art in ("fragen", "karten", "aussagen"):
             m[art] += [dict(d) for d in j.get(art, [])]
@@ -264,16 +302,17 @@ PRUEFUNGEN = [
      # Probeklausur (ab 7.13) nach der Altklausur vom 22.07.2025: Einfachwahl, Mehrfachwahl und richtig/falsch, nach Themen geordnet.
      "klausur": {"minuten": 90, "offen": True,
                  "abschnitte": [{"modul": "fd1-lit", "vl": [n], "fragen": 2, "mehrfach": 1, "gruppen": 1} for n in range(1, 11)],
+                 "jede_weitere": {"modul": "fd1-lit", "fragen": 2, "mehrfach": 1, "gruppen": 1},  # Vorlesungen ab Januar
                  "hinweise": [
                      "Aufbau nach der Altklausur Sommer 2025: nach Themen geordnet, Ankreuzen mit einer oder mehreren richtigen Antworten und richtig/falsch.",
-                     "Angenommen: 30 Aufgaben (3 je Vorlesung: eine richtige Antwort, mehrere richtige, richtig oder falsch). Von der Altklausur liegen nur 3 von 8 Seiten vor.",
+                     "Angenommen: {aufgaben} Aufgaben (3 je Vorlesung: eine richtige Antwort, mehrere richtige, richtig oder falsch). Von der Altklausur liegen nur 3 von 8 Seiten vor.",
                      "Ohne Teilpunkte gewertet: Eine Aufgabe zählt nur, wenn alles stimmt."]},
      "details": [
          "Termin und mögliche Verlegung stehen in Vorlesung 3, Folie 2. Die Folien nennen das Aufgabenformat nicht. Die Altklausur vom Sommer 2025 (Fotos, 3 von 8 Seiten, in deinem Drive) zeigt nur Ankreuzaufgaben: eine oder mehrere richtige Antworten und richtig/falsch. Die Probeklausur ist danach aufgebaut, die Fragen sind eigene Übungsfragen.",
          "Zulassung: alle Abgabeaufgaben und Selbsteinschätzungsbögen fristgerecht (Vorlesung 1, Folie 11).",
          "Zur Klausurrelevanz sagen die Folien nichts Einzelnes. Als Orientierung gilt, was in den Überblicken und Karten steht, dazu die Pflichttexte aus der Vorlesung.",
          "In der Altklausur 2025 war von „Spinners 11 Aspekten“ die Rede (ältere Fassung). Die Vorlesung dieses Semesters nennt zehn Aspekte für die Grundschule. Maiwald und Lösener, nach denen dort gefragt wurde, kommen in den Folien bisher nicht vor.",
-         "Auch Handlungs- und Produktionsorientierung und Literaturgespräche standen in der Altklausur. Diese Vorlesungen kommen erst im Januar und fehlen in der Probeklausur noch.",
+         "Auch Handlungs- und Produktionsorientierung und Literaturgespräche standen in der Altklausur. Vorlesungen, die erst im Januar kommen, nimmt die Probeklausur von selbst auf, sobald sie da sind.",
          "Von dir als Studienleistung gewählt. Die Modulprüfung folgt später in der Sprachdidaktik (Modulteil FD 1.2, Lesefassung Deutsch L1-Kurzfach 2025, S. 7)."]},
     {"id": "bwa", "kurz": "Bildungswissenschaften", "code": "BW-A", "titel": "Bildungswissenschaften", "art": "Zwei Teile, eine Klausur",
      "datum": "2027-02-16", "termin": "Di 16.02.2027 · Zeitslots 8–18 Uhr · Westend",
@@ -299,11 +338,10 @@ PRUEFUNGEN = [
                      {"modul": "fw1-spr", "titel": "Sprache und Schrift", "punkte": 10, "vl": [5], "fragen": 1, "gruppen": 1},
                      {"modul": "fw1-spr", "titel": "Morphologie", "punkte": 15, "vl": [6, 7], "fragen": 3, "gruppen": 1},
                      {"modul": "fw1-spr", "titel": "Syntax", "punkte": 15, "vl": [8, 9], "fragen": 1, "gruppen": 1},
-                     # 91 und 92 sind die Vorbereitung ohne Folien; echte Vorlesungen mit diesem Titel kommen beim Bauen dazu
+                     # 91 und 92 sind die Vorbereitung ohne Folien; echte Vorlesungen zum Thema kommen beim Bauen dazu und lösen sie ab
                      {"modul": "fw1-spr", "titel": "Semantik und Pragmatik", "punkte": 15, "vl": [91, 92], "dazu": "Semantik|Pragmatik", "fragen": 4, "mehrfach": 3, "gruppen": 1}],
                  "hinweise": [
                      "Aufbau nach der Altklausur Sommer 2025: Phonetik und Phonologie (15 Punkte), Sprache und Schrift (10), Morphologie (15), Syntax (15, mit drei Sätzen im Feldermodell), Semantik und Pragmatik (15). Bestanden ab 35 von 70.",
-                     "Semantik und Pragmatik ist eine Vorbereitung ohne Folien: Die Vorlesungen kommen erst im Januar.",
                      "Angenommen: 90 Minuten. Die Dauer steht nicht auf den Fotos."]},
      "details": [
          "Format und Termin stehen in Vorlesung 1, Folien 13–14. Die Nachholklausur ist laut Vorlesung 7, Folie 3 am Di 23.03.2027, 10–12 Uhr in IG 411 (Vorlesung 1 nannte noch Mi 24.03.).",
@@ -389,12 +427,7 @@ if __name__ == "__main__":
         print(f'{m["id"]}: {len(m["fragen"])} Fragen, {len(m["karten"])} Karten, {len(m["aussagen"])} Aussagen, {len(m["reihen"])} Reihen · pro Vorlesung (F/K/A/R): {pro_vl}')
         if hinweise and "-v" in sys.argv: print("  Hinweise:", "; ".join(hinweise))
         elif hinweise: print(f"  {len(hinweise)} Hinweise (mit -v anzeigen)")
-    pruefungen = [dict(p, module=[i for i in p["module"] if i in vorhanden]) for p in PRUEFUNGEN]
-    for p in pruefungen:
-        for a in (p.get("klausur") or {}).get("abschnitte", []):
-            dazu = a.pop("dazu", None)
-            if dazu:
-                a["vl"] = sorted(set(a["vl"]) | {v["nr"] for m in module if m["id"] == a["modul"] for v in m["vorlesungen"] if re.search(dazu, v["titel"])})
+    pruefungen = [klausur_anpassen(dict(p, module=[i for i in p["module"] if i in vorhanden]), module) for p in PRUEFUNGEN]
     # Kennungen für die offene App (20-daten.js): Ändern sich die Lerndaten, lädt sie sie still nach; ändert sich die App, lädt sie neu.
     daten_hash = hashlib.sha256(("".join(open(os.path.join(OUT, m["id"] + ".json"), encoding="utf-8").read() for m in module) + json.dumps(fristen)).encode("utf-8")).hexdigest()[:12]
     app_datei = os.path.join(os.path.dirname(HIER), "index.html")

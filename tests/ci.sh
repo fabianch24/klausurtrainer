@@ -7,6 +7,7 @@ cd "$(dirname "$0")/.."
 ART=${1:-voll}
 python3 src/bauen.py alles
 python3 src/ki_material.py
+python3 tests/klausur_test.py # Probeklausur wächst mit neuen Vorlesungen (ab 7.64)
 node tests/ki_kern_test.mjs
 node tests/olat_helfer_test.mjs
 node tests/olat_abruf_test.mjs # OLAT ohne PC (ab 5.65)
